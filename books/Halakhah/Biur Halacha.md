@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Biur Halacha (Segments: 3468, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 13)
+Version (En): Sefaria Community Translation (Segments: 12)
 
 
 ## Siman 1
@@ -21365,9 +21365,6 @@ Several ahronim agree that this is only is the two of them are equal. However if
 
 
 **ומתקצרין בקצתן וכו'** - עיין מ"ב במש"כ דאפילו אם אין בכל משך המבוי וכו' דין זה נובע ממ"מ בשם הרשב"א בעבודת הקודש ולא הזכיר כאן שיהא מפולש משני צדדי' לר"ה משמע לכאורה דאפילו אם רק מצד אחד מפולש לר"ה ג"כ שם ר"ה עליה כיון שנמשך לאורך ר"ה הרי הוא כחלק ממנו אבל מדברי התוספות והרשב"א בחידושיו וש"ס שהביאו בשם ר"י משמע דלא הוי ר"ה אא"כ המבוי מפולש משני צדדים לר"ה וכן העתיק המחבר בס"ט:
-
-
-Et on raccourcit quelque peu... Il faut se référer au Mishna Berura, où il est mentionné que même si l'ensemble du passage (mavoï) n'a pas le statut de domaine public, ce principe vient du Magen Avraham au nom du Rosh, dans le travail du Kodesh. Il n'a pas mentionné ici que le passage doive être ouvert des deux côtés au domaine public, ce qui laisse à penser que même si le passage est ouvert d'un seul côté au domaine public, il est aussi considéré comme un domaine public, puisque sa longueur suit le domaine public et fait partie de celui-ci. Cependant, selon les propos des Tossafot, du Rosh dans ses commentaires, et du Shulchan Aruch qui a cité l'opinion de R. Yitzhak, il semble que cela ne soit pas considéré comme un domaine public à moins que le passage soit ouvert des deux côtés au domaine public, comme l'a rapporté l'auteur dans le paragraphe 9
 
 
 

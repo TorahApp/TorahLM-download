@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Zohar Ruth - Midrash HaNe'elam (Segments: 7559, License: unknown)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology; Otzar Midrashim, New York, 1915; British library (Segments: 463)
+Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology; Otzar Midrashim, New York, 1915; British library (Segments: 461)
 
 
 ## Midrash Abba Gorion
@@ -34807,18 +34807,12 @@ footnotes:
 **אח״כ נכנס קו"ף** ועמדה לפני הקב״ה ואמרה, רבש״ע! רצונך שתברא בי את עולמך, שבי קוראין לפניך לעתיד לבא קדושה משולשת, שנאמר וקרא זה אל זה ואמר קדוש קדוש קדוש ה׳ צבאות וגו׳ (ישעיהו ו׳:ג׳), השיב הקב״ה וא״ל, לאו. אמרה לו, למה? א״ל מפני שבך עתידין קללות לבא בעולם בבני דור המבול, שנאמר קַל הוּא עַל פְּנֵי מַיִם תְּקֻלַּל חֶלְקָתָם בָּאָרֶץ וגו׳ (איוב כ״ד:י״ח). מיד יצתה מלפניו בפחי נפש.
 
 
-Traducido por Jaim Yoel Ben Avraham "Después entró la letra Qof y se presentó ante el Bendito, diciendo: '¡{El Nombre sagrado} del Universo! ¿Deseas crear Tu mundo a través de mí, para que en el futuro se te invoque con una santidad triple, como está escrito: "Y el uno al otro daba voces, diciendo: Santo, Santo, Santo,{El nombre sagrado} de los ejércitos" (Isaías 6:3)?' El Bendito respondió: 'No'. Ella le preguntó: '¿Por qué?', y Él respondió: 'Porque a través de ti vendrán el descenso {Kalela} al mundo en los días del Mabul, como está escrito: "Ligera es sobre las aguas su porción, descendida {Kalela} será su heredad en la tierra" (Job 24:18).' Inmediatamente, salió de Su presencia con el alma afligida."
-
-
 ###### Otzar Midrashim, Midrashim of Rabbi Akiba, Aleph Bet of Rabbi Akiba (Version 2) 7
 
 [https://torahapp.org/share/book/Otzar%20Midrashim/s/Midrashim%20of%20Rabbi%20Akiba,_Aleph%20Bet%20of%20Rabbi%20Akiba%20%28Version%202%29/r/7](https://torahapp.org/share/book/Otzar%20Midrashim/s/Midrashim%20of%20Rabbi%20Akiba,_Aleph%20Bet%20of%20Rabbi%20Akiba%20%28Version%202%29/r/7)
 
 
 **אח״כ נכנס צדי"ק** ועמדה לפני הקב״ה ואמרה, רבש״ע! רצונך שתברא בי את עולמך, שבי נאמר לעתיד בכל יום צדקתך, שנאמר צדקתך כהררי אל וגו׳ (תהילים קי״ט:קל״ז), צדיק אתה ה׳ וישר וגו׳, כי צדיק ה׳ צדקות אהב וגו׳ (שם י״א). השיב הקב״ה וא״ל, לאו. א״ל, למה? א״ל מפני שבך עתידין לבוא צרות רבות לישראל, שנאמר אשר הראיתני צרות רבות וגו׳ (שם ע״א), ואמר הוי כי גדול היום ההוא מאין כמוהו ועת צרה היא ליעקב וגו׳ (ירמיהו ל׳:ז׳). ואומר, וייראו ממערב את שם ה׳ וממזרח שמש את כבודו כי יבא כנהר צר (ישעיהו נ״ט:י״ט), וכיון ששמע צדי"ק הדבר הזה, מיד יצאה בפחי נפש.
-
-
-Trad. Jaim Yoel Ben Avraham "Después entró la letra Pe y se presentó ante el Bendito, diciendo: '¡{EL nombre sagrado} del Universo! ¿Deseas crear Tu mundo a través de mí, para que se te invoque con los versos "Los mandamientos de {El nombre sagrado} son rectos, alegrando el corazón" (Salmos 19:8), que alegran el corazón del hombre, y además porque yo soy el principio de Tu Nombre, el cual es Redentor'? El Bendito respondió: 'No'. Ella le preguntó: '¿Por qué?', y Él respondió: 'Porque a través de ti, Israel se apartará hacia ídolos, como está escrito (Éxodo 32:1) "Y vio Moisés al pueblo que estaba desenfrenado; porque Aarón lo había apartado para vergüenza entre sus enemigos"; y "shmitza" (como en la expresión rabínica "shmitza pasul") significa idolatría'. Inmediatamente, salió de Su presencia con el alma afligida."
 
 
 ###### Otzar Midrashim, Midrashim of Rabbi Akiba, Aleph Bet of Rabbi Akiba (Version 2) 8

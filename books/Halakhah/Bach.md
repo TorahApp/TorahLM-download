@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Tur Orach Chaim, Vilna, 1923 (Segments: 12548, License: Public Domain)
 
-Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 11)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 10)
 
 
 ## Orach Chayim
@@ -44,9 +44,6 @@ Traducción al Español
 
 
 ומ"ש וכן אמר ריב"ז וכו' פ' ת"ה (דף כ"ח) כלו' אין לתמוה למה צריך להזהיר ע"ז כי אין אדם שיניח מלעשות המצוה מפני המלעיגין לז"א וכן אמר ריב"ז אצל המורא וכן הוא לענין הבושה:
-
-
-"Y lo que está escrito, 'y así dijo Rabí Iojanán ben Zakai, etc.' en el capítulo 'Ta'anit' (página 28), significa que no hay que asombrarse de por qué es necesario advertir sobre esto, ya que no hay persona que se abstenga de cumplir el mandamiento por causa de los burladores. Esto es lo que dijo Rabí Iojanán ben Zakai con respecto al temor, y lo mismo se aplica a la vergüenza."...
 
 
 ###### Bach, Orach Chayim 1:3:1

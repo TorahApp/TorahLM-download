@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Kol Yaakov References (Segments: 29972, License: unknown)
 
-Version (En): Sefaria Community Translation (Segments: 19)
+Version (En): Sefaria Community Translation (Segments: 14)
 
 # Kaf HaChayim on Shulchan Arukh, Orach Chayim — part 2 of 5
 
@@ -24799,9 +24799,6 @@ Version (En): Sefaria Community Translation (Segments: 19)
 **א) [סעיף א'] על הירקות מברך פה"א.**ואם טעה ובירך על הירקות בורא מיני דשאים יצא בדיעבד. הרב ראשון לציון בשיטתו די"ד סוף ע"א. ולפ"ז ה"ה אם בירך על הקטניות בורא מיני זרעים יצא בדיעבד אך יש להסתפק אם בירך על הירקות בורא מיני זרעים אם יצא. ברכ"י אות ד' אבל השע"ת אות א' פשיטא ליה דיצא מדכתיב וכגנה זרועיה תצמיח יעו"ש:
 
 
-Sur les légumes, on bénit "Boré Péri Haadama". Et si on s’est trompé et qu’on a béni sur les légumes "Boré Miné Deshaïm" (Créateur des différentes herbes), on est quitte a posteriori. Le Rav Richon LeTsion dans sa méthode, Yoreh Deah fin du chapitre 71. Et selon cela, il en va de même si on a béni sur les légumineuses "Boré Miné Zéraïm" (Créateur des différentes graines), on est quitte a posteriori. Mais il y a un doute si on a béni sur les légumes "Boré Miné Zéraïm" (au lieu de "Boré Péri Haadama"), si l’on est quitte. Voir Birkei Yosef, paragraphe 4, mais le Shaarei Teshuva, paragraphe 1, pense que c’est évident qu’on est quitte, car il est écrit : "Et comme un jardin fait pousser ses semences", voir là-bas.
-
-
 
 ### Seif Katan 2
 
@@ -24855,9 +24852,6 @@ Sur les légumes, on bénit "Boré Péri Haadama". Et si on s’est trompé et q
 
 
 **ו) שם. אבל קרא וסילקא וכרוב וכו'.**ואם הוא כבוש ראוי לאוכלו חי ומברך פה"א. של"ה שם והביאו מ"א סק"ב. וכ"כ הט"ז סק"א. וכ"כ בש"ע לקמן סס"י זה גבי לפת. וכתב שם המ"א דמשמע בגמרא דמליח דינו כמבושל לענין זה וחזינן ג"כ שהיא טוב יותר כשהוא מלוח עכ"ל. וכ"כ הר"ז אות ג':
-
-
-"Mais la courge, la betterave et le chou, etc." Et s’ils sont marinés, ils sont considérés comme consommables crus et on bénira "Boré Péri Haadama". Voir Shlah, qui a été cité par le Maguen Avraham, paragraphe 2. Et ainsi a écrit le Taz, paragraphe 1. Et ainsi est écrit dans le Shoulkhan Aroukh plus loin dans ce chapitre concernant le navet. Et le Maguen Avraham a écrit là-bas que d’après la Guemara, un aliment salé est comme cuit pour cette question. Et on voit aussi qu’il est meilleur lorsqu’il est salé.
 
 
 

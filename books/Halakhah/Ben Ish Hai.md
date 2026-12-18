@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ben Ish Hai -- Wikisource (Segments: 3261, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Ben Ish Chai  by Yosef Chayim, translated by Wikisource (Segments: 111)
+Version (En): Sefaria Community Translation; Ben Ish Chai  by Yosef Chayim, translated by Wikisource (Segments: 110)
 
 
 ## Introduction
@@ -6508,9 +6508,6 @@ And a man of Levi went, and took a daughter of Levi - it appears to me, with the
 
 
 **והיה כי תבא אל הארץ אשר ה' אלהיך נותן לך נחלה וירשתה וישבת בה** נ"ל בס"ד ע"פ מ"ש רבינו האר"י ז"ל בסוד הכתוב ביום ההוא יהיה ה' אחד דלעתיד יתעלה שם הוי"ה שאז אות וא"ו דשם הוי"ה הוא בסוד יו"ד ואז השם הוא יהי"ה שעולה מספר שלושים ובזה פרשתי בס"ד רמז הכתוב ביה שמו ועלזו לפניו ר"ל כאשר ב' י"ה שמו ששמו יהי ב"פ י"ה שהוא יהי"ה אז עלזו לפניו שתהיה שמחה שלימה כי עתה אסור למלאת אדם פיו שחוק וז"ש אז ימלא שחוק פינו ולשונינו רנה אז יאמרו בגוים הגדיל ה' וכו' הגדיל דייקא שנעשה מספר שלושים וידוע מ"ש בגמרא דבתרא דף ע"ה אר"ל עתיד הקב"ה להוסיף על ירושלים אלף טפף גינאות ואלף קפל מגדלים ואלף ליצוי בירינות ואלף ושני שילה טוטפראות וכל אחת ואחת כצפורי בשלותה וכו' ע"ש נמצא עתיד הקב"ה ליתן לנו תוספת מרובה על ארצינו שיעור גדול מאד וז"ש והיה כי תיבת והי"ה אותיות הוי"ה כאשר יתעלה ויהיה מספר כ"י שהוא מספר שלושים ופרט היו"ד להורות על מקום העלוי אז אותו זמן תבא אל הארץ אשר ה' אלהיך נותן לך נחלה שהוא נותן לך תוספת ארץ על מדת הארץ אשר תכבשו אותה בידכם והיא התוספת דנקיט ר"ל בגמרא וגם אותו זמן תזכה ג"כ לזה והוא וירשתה וישבת בה שלא יהיה לך עוד גירוש וגלות ממנה אלא בסוג ירושה שאין לה הפסק ליטול ולא ליפוק:
-
-
-Acontecio que entraras en la tierra que hashem tu Di.s te ha de heredar, y la heredaras, y habitaras en ella segun el rebe del Ari, en el secreto de ese dia, el señor sera uno. HASHEM, que aparece en el libro de genesis, aparece al final del libro del genesis.
 
 
 ###### Ben Ish Hai, Drashot, Ki Tavo 2

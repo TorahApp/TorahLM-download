@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): eu5 text (Segments: 17418, License: unknown)
 
-Version (En): Sefaria Community Translation; Mishnah Berura Amud Yomi; Mishnah Berurah temp; Mishnah Berurah 625:1 English; Natan Waingortin; English (Segments: 976)
+Version (En): Sefaria Community Translation; Mishnah Berura Amud Yomi; Mishnah Berurah temp; Mishnah Berurah 625:1 English; English (Segments: 974)
 
 # Mishnah Berurah — part 2 of 2
 

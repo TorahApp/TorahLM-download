@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Kol Yaakov References (Segments: 29972, License: unknown)
 
-Version (En): Sefaria Community Translation (Segments: 19)
+Version (En): Sefaria Community Translation (Segments: 14)
 
 # Kaf HaChayim on Shulchan Arukh, Orach Chayim — part 1 of 5
 
@@ -33,9 +33,6 @@ Version (En): Sefaria Community Translation (Segments: 19)
 **א) [סעיף א'] יתגבר כארי וכו'**שיהא הוא מעורר השחר. בשל"ה כתוב סוד לחבר יום ולילה בתורה או בתפלה הן בבוקר הן בערב. מ"א סע"ק א' א"ר או' א' כס"א או' א' ר"ז או' ח:
 
 
-Sobre la Sección 1 del Shulján Arúj, que dice]: "Uno debe fortalecerse como un león [para levantarse por la mañana al servicio de su Creador], de modo que sea él quien despierte al alba".
-
-
 
 ### Seif Katan 2
 
@@ -47,9 +44,6 @@ Sobre la Sección 1 del Shulján Arúj, que dice]: "Uno debe fortalecerse como u
 **ב) שם.**בהג"ה. שויתי ה' לנגדי תמיד וכו' יצייר שם הוי"ה תמיד נגד עיניו שזה תועלת גדול ליראת ה'. וגם לזכך הנפש. שער רוה"ק יחוד כ"א.
 
 
-Sobre la Glosa del Rema que dice]: "Y también aquel que no puede madrugar, etc.":
-
-
 
 ### Seif Katan 3
 
@@ -59,9 +53,6 @@ Sobre la Glosa del Rema que dice]: "Y también aquel que no puede madrugar, etc.
 
 
 **ג) שם.**בהג"ה. ולא יתבייש מפני בני אדם וכו' ועכ"פ לא יתקוטט עמהם. ב"י. מג"א סע"ק ב':
-
-
-Sobre lo escrito en el Shulján Arúj]: "Y todo lo que uno añada en súplicas y peticiones, etc.":
 
 
 

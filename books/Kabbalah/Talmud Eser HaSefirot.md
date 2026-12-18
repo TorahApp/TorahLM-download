@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Jerusalem, 1956-1966 (Segments: 9919, License: Public Domain)
 
-Version (En): The Sefaria Sulam, 2023; Sefaria Community Translation (Segments: 454)
+Version (En): The Sefaria Sulam, 2023 (Segments: 443)
 
 
 ## Introduction
@@ -618,7 +618,7 @@ The reason is that **the light within the Torah illuminates only for a believer,
 טו) והנה נתבאר היטב, שאין לו לאדם, לצפות, שהעסק בתורה ומצות שלא לשמה, יביאהו לשמה, רק בזמן, שידע בנפשו, שזכה באמונת השי"ת ותורתו כראוי. כי אז "המאור שבה, מחזירו למוטב", ויזכה ל"יום ה', שכולו אור". כי קדושת האמונה, מזככת את העינים של האדם, שתהנינה מאורו ית', עד ש"המאור שבתורה מחזירו למוטב".
 
 
-تت-واو (پانزده) به طور کامل روشن شد که انسان نباید انتظار داشته باشد که اشتغال به تورات و میتسوت نه برای خودش (شِلو لِشِمَه) او را به حالت برای خودش (لِشِمَه) برساند، مگر آنکه در درون خود بداند که شایستگی ایمان کامل به خدا و تورات او را کسب کرده است. تنها در این صورت است که نور درون تورات او را به راه راست بازمی‌گرداند و شایسته روز خدا خواهد شد، روزی که سراسر نور است. قداست ایمان، چشم‌های انسان را تطهیر می‌کند تا از نور خدا لذت ببرند، تا زمانی که نور تورات او را به راه راست بازگرداند.
+**15. It has thus been thoroughly clarified that a person should anticipate that engaging in the Torah and mitzvot not for** their **own sake will bring him** to perform them **for** their **own sake only if he knows within himself that he has merited the proper faith in God and His Torah.** Only **then will the light it contains restore him to the right** path, **and he will merit the day of the Lord, which is entirely light. The holiness of faith purifies a person’s eyes so that they can enjoy His light, until the light of the Torah restores him to the right** path.
 
 
 ###### Talmud Eser HaSefirot, Introduction 55
@@ -629,7 +629,7 @@ The reason is that **the light within the Torah illuminates only for a believer,
 אמנם, מחוסרי אמונה, דומים לעטלפים, אשר לא יוכלו להסתכל באור היום. כי נהפך להם, אור היום לחושך, נורא יותר מחשכת ליל. כי אינם ניזונים, אלא בחושך הלילה.
 
 
-کسانی که ایمان ندارند، خدای ناکرده، مانند خفاش‌ها هستند که نمی‌توانند به نور روز نگاه کنند، زیرا نور روز برای آن‌ها به تاریکی‌ای تبدیل شده است که ترسناک‌تر از تاریکی شب است، زیرا آن‌ها تنها از تاریکی شب تغذیه می‌شوند
+**By contrast, those who lack faith are like bats, which cannot look at the light of day, for the light of day has been transformed for them into a darkness more terrible than the darkness of night, because they are nourished only by the darkness of night.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 56
@@ -640,7 +640,7 @@ The reason is that **the light within the Torah illuminates only for a believer,
 כן מחוסרי אמונה, עיניהם מתעוורות כלפי אור ה'. ע"כ נהפך להם האור לחושך, ו"סמא דחיי" נהפך להם ל"סמא דמותא". ועליהם אמר הכתוב: "הוי המתאוים את יום ה', למה זה לכם יום ה', הוא חושך ולא אור". אלא, שצריכים מקודם, להשתלם באמונה שלמה, כמבואר.
 
 
-کسانی که ایمان ندارند، خدای ناکرده، چشمانشان در برابر نور خدا کور می‌شود و بنابراین نور برای آن‌ها به تاریکی تبدیل می‌گردد، و «اکسیر حیات» برایشان به «اکسیر مرگ» تبدیل می‌شود. دربارهٔ چنین افرادیست که آیه می‌گوید: «ای کسانی که مشتاق روز خدا هستید، چرا این روز خدا برای شماست؟ آن تاریکی است، نه نور» (عاموس ۵:۱۸). بلکه آن‌ها پیش از این باید خود را کامل کنند و به ایمان کامل برسند، همان‌طور که توضیح داده شد.
+**So too those who lack faith, their eyes are blinded in relation to the light of God, and therefore the light is turned into darkness for them, and the “elixir of life” becomes for them an elixir of death. It is with regard to them** that **the verse states: “Woe to you who desire the day of the Lord. Why would you have this day of the Lord? It is darkness, and not light” (Amos 5:18). Rather, they must first complete themselves by** attaining **complete faith, as explained.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 57
@@ -651,7 +651,7 @@ The reason is that **the light within the Torah illuminates only for a believer,
 טז) ובאמור, מתורצת קושית התוספות (תענית, דף ז', ד"ה "וכל"), דאמרינן שם: "כל, העוסק בתורה לשמה, תורתו נעשית לו סם חיים. וכל, העוסק בתורה שלא לשמה, נעשית לו סם המות". והקשו: והלא אמרינן: "לעולם יעסוק אדם בתורה, אע"ג שאינה לשמה, שמתוך שלא לשמה בא לשמה". ולפי המבואר, יש לחלק בפשטות, כי כאן, בעוסק בתורה "לשם מצות לימוד התורה", עכ"פ להיותו מאמין בשכר ועונש, אלא שמשתף הנאתו ותועלתו עצמו, עם הכונה דלעשות נ"ר ליוצרו, ע"כ "המאור שבה מחזירו למוטב", ובא לשמה.
 
 
-تت-زاین (شانزده) و در این گفته، اشکال توصافات (تائنیّت، صفحه ۷، د.ه. "وکل") توضیح داده شده است، جایی که گفته‌اند: «هر کس که در تورات برای خودش (لشمه) مشغول است، تورات او برایش آب حیات می‌شود، و هر کس که در تورات برای خودش مشغول نیست (شلوه لشمه)، برایش سم مرگ می‌شود». اما سؤال پیش آمد: مگر نگفتیم که «همیشه باید انسان در تورات مشغول باشد، حتی اگر برای خودش نباشد، زیرا از شلوه لشمه، به لشمه می‌رسد». و مطابق توضیح بالا، باید به سادگی تقسیم کرد: اینجا، کسی که در تورات «به خاطر فرمان مطالعه تورات» مشغول است، حداقل معتقد به پاداش و کیفر است، اما لذت و سود خود را نیز همراه با قصد برای خشنودی خالقش مشارکت می‌دهد، بنابراین «نور موجود در آن او را به راه راست بازمی‌گرداند»، و او به قصد واقعی تورات می‌رسد (لشمه).
+**16. This resolves a difficulty** raised **by *Tosafot* (*Ta’anit* 7a, s.v., “*ve’khol*).** I**t is stated** in the Talmud **there: “Anyone who engages in Torah for its own sake, his Torah** study **will become an elixir of life for him... And anyone who engages in Torah not for its own sake, it becomes an elixir of death for him.”** The Tosafot commentary **raised** the following **difficulty: But don’t we say** that **a person should always engage in Torah even not for its own sake, since through** Torah **not for its own sake** one **comes** to study it **for its own sake (see there)? In accordance with** the above **explanation, one can distinguish** between the cases **in a simple manner. Here** it is referring **to one who at least engages in the Torah for the sake of the mitzva of Torah study, since he believes in reward and punishment. Only, he incorporates his own pleasure and advantage** together **with the intent of giving satisfaction to his Creator. Therefore, the light it contains restores him to the right** path, **and he comes** to study Torah **for its own sake.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 58
@@ -662,7 +662,7 @@ The reason is that **the light within the Torah illuminates only for a believer,
 וכאן, בעוסק בתורה שלא "לשם מצות לימוד התורה", כי אינו מאמין בשכר ועונש, בשיעור הזה, עד שבשבילה יתיגע כל כך, אלא רק לשם הנאתו עצמו מתיגע, ועל כן נעשית לו סם המות, כי "האור שבה נהפך לו לחושך", כמבואר.
 
 
-در حالت دیگر، منظور کسی است که در تورات مشغول است نه به خاطر «برای خودش» انجام فرمان مطالعه تورات، زیرا او به پاداش و کیفر به اندازه‌ای که باید برای آن چنین تلاش کند، ایمان ندارد. بلکه تنها برای لذت و سود خود تلاش می‌کند و به همین دلیل برایش سم مرگ می‌شود، زیرا «نور موجود در آن برای او به تاریکی تبدیل می‌شود»، همان‌طور که توضیح داده شد.
+**In the other case,** by contrast, it is referring **to one who engages in the Torah not for the sake of the mitzva of Torah study, for he does not believe in reward and punishment to such an extent that he should toil so hard for it. Rather, he toils only for the sake of his own benefit, and therefore it becomes an elixir of death for him. The light within it is turned into darkness for him, as explained.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 59
@@ -673,7 +673,7 @@ The reason is that **the light within the Torah illuminates only for a believer,
 יז) ולפיכך, מתחייב הלומד, בטרם הלימוד, להתחזק באמונת השי"ת ובהשגחתו בשכר ועונש, כמ"ש חז"ל: "נאמן בעל מלאכתך, שישלם לך שכר פעולתך". ויכוון את היגיעה שלו, שיהיה "לשם מצות התורה". ובדרך הזה, יזכה ליהנות מהמאור שבה, שגם אמונתו תתחזק ותתגדל בסגולת המאור הזה, כמ"ש: "רפאות תהי לשרך, ושקוי לעצמותיך" (משלי ג', ח').
 
 
-یود-زاین (هفده) بنابراین، شاگرد موظف است پیش از شروع مطالعه، ایمان خود به خدا و تدبیر او در پاداش و کیفر را تقویت کند، همان‌طور که حکما گفته‌اند: «کارفرمای تو امین است که مزد کار تو را بپردازد». او باید قصد داشته باشد که تلاشش «به خاطر فرمان مطالعه تورات» باشد و به این طریق مستحق بهره‌مندی از نور موجود در آن خواهد شد، به گونه‌ای که ایمان او نیز از طریق ویژگی‌های خاص این نور تقویت و بزرگ شود، همان‌طور که نوشته شده است: «شفا برای ناف تو و مغز استخوان‌هایت»....
+**17. Therefore, a scholar is obligated, before studying, to strengthen himself in his faith in God and His Providence** as expressed **through reward and punishment, as the Sages have stated (*Avot* 2:16): “And your Employer is faithful to pay you the reward of your labors.” He should have the intention that his toil will be for the sake of the mitzva of the** study of **Torah, and in this manner he will merit to derive benefit from the light within it,** such **that his faith will also be strengthened and magnified through the special qualities of this light, as it is written: “It shall be health to your navel and marrow to your bones” (Proverbs 3:8).**
 
 
 ###### Talmud Eser HaSefirot, Introduction 60
@@ -684,7 +684,8 @@ The reason is that **the light within the Torah illuminates only for a believer,
 ואז, יהיה נכון לבו בטוח, כי "מתוך שלא לשמה יבא לשמה". באופן, אפילו מי שיודע בעצמו, שעדיין לא זכה ח"ו לאמונה, יש לו תקוה גם כן, על ידי עסק התורה. כי אם ישים לבו ודעתו, לזכות על ידה, לאמונת השי"ת, כבר אין לך מצוה גדולה מזו, כמ"ש חז"ל: "בא חבקוק והעמידן על אחת "צדיק באמונתו יחיה" (מכות, כ"ד).
 
 
-یود-زاین (هجده) و آنگاه دل او استوار خواهد شد، با اعتماد به خدا، زیرا «متوسط شلوه لشمه یاب بشمه»؛ یعنی از طریق مطالعه تورات نه به خاطر خودش، به لشمه خواهد رسید. بنابراین، حتی کسی که خود می‌داند هنوز به ایمان نرسیده است، خدای ناکرده، او نیز از طریق اشتغال به تورات امید دارد. اگر دل و ذهن خود را متمرکز کند تا از طریق آن به ایمان به خدا برسد، هیچ فرمانی بزرگ‌تر از این نیست، همان‌طور که حکما گفته‌اند (مکوت ۲۴): «حبقوق آمد و همه ۶۱۳ فرمان را بر یکی مستقر ساخت، همان‌طور که آمده است: «صالح به ایمان خود زندگی خواهد کرد» (حبقوق ۲:۴).»...
+**Then his heart will be steadfast, trusting** in the Lord, **since through** studying Torah **not for its own sake,** he **will come** to study it **for its own sake.**
+**Thus, even** in the case of **one who knows about himself that he has not yet merited faith, God forbid, he too has hope by means of engaging in the Torah. If he focuses his heart and mind on meriting faith in God through** his study, **there is no greater mitzva than this, as the Sages stated (*Makkot* 24a): “Habakkuk came and established** the 613 mitzvot **upon one,** as it is stated: **‘The righteous person shall live by his faith’ (Habakkuk 2:4).”**
 
 
 ###### Talmud Eser HaSefirot, Introduction 61
@@ -695,7 +696,7 @@ The reason is that **the light within the Torah illuminates only for a believer,
 ולא עוד, אלא שאין לו עצה אחרת מזו, כמו שאיתא (ב"ב דף ט"ז, ע"א): "אמר רבא, ביקש איוב, לפטור את כל העולם כולו מן הדין. אמר לפניו: "רבש"ע, בראת צדיקים, בראת רשעים, מי מעכב על ידך?"
 
 
-و علاوه بر این، او هیچ راهنمایی دیگری جز این ندارد، همان‌طور که در تعلیمات آمده است (بابا باترا ۱۶الف): «رابا می‌گوید: ایوب خواست همهٔ جهان را از داوری رها کند، و پیش خدا گفت: پروردگار جهان… تو درستکاران را آفریدی و بدکاران را آفریدی؛ چه کسی می‌تواند تو را بازدارد؟»...
+**What is more, he has no counsel other than this, as it is taught (in Tractate *Bava Batra* 16a): “Rava says: Job sought to exempt the whole world from judgment,** for he **said before** God: **Master of the Universe…You created righteous people** and **You created wicked people; who can restrain You?”**
 
 
 ###### Talmud Eser HaSefirot, Introduction 62
@@ -706,7 +707,8 @@ The reason is that **the light within the Torah illuminates only for a believer,
 ופירש"י שם: "בראת צדיקים, על ידי יצר טוב, בראת רשעים, על ידי יצר הרע. לפיכך, אין ניצול מידך. כי מי יעכב? אנוסין הן החוטאין. ומאי אהדרו ליה חבריה דאיוב [ומה השיבו לו חבריו של איוב]: "אף אתה תפר יראה, ותגרע שיחה לפני אל. ברא הקב"ה יצר הרע, ברא לו תורה תבלין (איוב ט"ו).
 
 
-راشی در آنجا توضیح می‌دهد: «تو درستکاران را آفریدی، با یِصرِت توو (میل نیک)؛ شریران را آفریدی، با یِصرِت را (میل بد). بنابراین، هیچ گریز از دست تو نیست، زیرا چه کسی می‌تواند خود را باز دارد؛ گناهکاران به اجبار شرایطی که از کنترلشان خارج است، گناه می‌کنند.»و ادامه گمارا: «دوستان ایوب چگونه به او پاسخ دادند؟ ‹تو ترس را از بین می‌بری و ارتباط با خدا را تضعیف می‌کنی› (ایوب ۱۵:۴). درست است، خدای متعال میل بد را آفرید، اما همچنین تورات را به عنوان داروی ضد آن آفرید.»
+**Rashi there explains: “You created righteous people, with the good inclination; You created wicked people, with the evil inclination. Therefore, there is no escape from Your hand, for who can restrain** themselves; **sinners are compelled by circumstances beyond their control.”**
+The Talmud continues: **“And how did Job’s friends answer him? ‘You do away with fear and impair devotion before God’ (Job 15:4).** True, **the Holy One, Blessed be He, created the evil inclination,** but **He** also **created the Torah** as **an antidote.”**
 
 
 ###### Talmud Eser HaSefirot, Introduction 63
@@ -717,7 +719,7 @@ The reason is that **the light within the Torah illuminates only for a believer,
 ופירש"י שם: "ברא לו תורה, שהם תבלין, שהיא מבטלת את "הרהורי עבירה", כדאמר בעלמא: "אם פגע בך מנוול זה, משכהו לבית המדרש, אם אבן הוא נימוח וכו', הלכך לאו אנוסין ננהו [ולכן לא אנוסים הם], שהרי יכולין להציל עצמן (קידושין דף ל'), ע"ש ודו"ק.
 
 
-راشی در آنجا توضیح می‌دهد: «خدا تورات را آفرید تا آن را خنثی کند، که آن دارو است، زیرا افکار گناه را بی‌اثر می‌کند، همان‌طور که به طور کلی در گمارا (کیدوشین ۳۰ب) آمده است: ‹اگر این شریر، یعنی یِصرِت را (میل بد)، به تو برخورد کرد، او را به خانه مطالعه ببر. اگر سنگ است، ذوب خواهد شد و …›. بنابراین، آنها قربانی شرایط خارج از کنترل خود نیستند، زیرا می‌توانند خود را نجات دهند.»
+**Rashi there explains: “He created** the Torah to counter **it, which is an antidote, for it nullifies ‘thoughts of transgression,’ as it is stated more generally in *Kiddushin* 30b): ‘If this wretched one,** the evil inclination, **encounters you, pull it into the study hall. If it is a stone, it will melt etc.’ Therefore, they are not victims of circumstances beyond their control, for they can save themselves.” See there, and examine** this teaching **carefully.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 64
@@ -728,7 +730,7 @@ The reason is that **the light within the Torah illuminates only for a believer,
 יח) וזה ברור, שאינם יכולים, לפטור את עצמם מן הדין, אם יאמרו, שקבלו התבלין הזה, ועדיין יש להם הרהורי עבירה. כלומר, שמתגוררים עוד בספיקות ח"ו, ועדיין היצר הרע לא נמוח. כי הבורא ב"ה, שברא אותו, ונתן לו ליצה"ר את תוקפו, ברור, שידע גם כן, לברוא את התרופה והתבלין, הנאמנים להתיש כחו של היצה"ר, ולמחותו כליל.
 
 
-یود-حِت (هجده) و روشن است که انسان‌ها نمی‌توانند خود را از داوری مستثنی بدانند اگر بگویند که این داروی ضد تأثیر (تِبلیِن) را دریافت کرده‌اند ولی هنوز افکار گناه در ذهنشان هست، یعنی هنوز در تردید به سر می‌برند، خدای ناکرده، و گرایش بد (יצר הרע) هنوز از بین نرفته است. روشن است که خالق، که گرایش بد را آفرید و به آن قدرت داد، همچنین می‌دانست چگونه داروی مطمئن و ضد آن را خلق کند، که قدرت گرایش بد را تضعیف کرده و آن را کاملاً نابود می‌کند.
+**18. It is** thus **clear that** people **cannot exempt themselves from judgment if they say that they received this antidote but they still have thoughts of transgression, that is, they still harbor doubts, God forbid, and the evil inclination has not yet melted** away. **It is clear that the Creator who created** the evil inclination **and gave the evil inclination its power also knew how to create the reliable cure and antidote,** which serves **to weaken the strength of the evil inclination and melt it entirely away.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 65
@@ -739,7 +741,7 @@ The reason is that **the light within the Torah illuminates only for a believer,
 ואם מי שהוא, עסק בתורה, ולא הצליח להעביר היצה"ר ממנו, אין זה, אלא:
 
 
-و اگر کسی باشد که در تورات مشغول بوده، اما نتوانسته گرایش بد (یِتسَر هَرَع) را از خود دور کند، این تنها به این معناست که:
+**If** there is **someone who engaged in the Torah but was unable to remove the evil inclination from himself, this is either**
 
 
 ###### Talmud Eser HaSefirot, Introduction 66
@@ -750,7 +752,7 @@ The reason is that **the light within the Torah illuminates only for a believer,
 או שהתרשל, לתת את היגיעה והעמל, המחויב ליתן בעסק התורה, כמ"ש: "לא יגעתי ומצאתי, אל תאמין".
 
 
-یا اینکه کوتاهی کرده است در صرف تلاش و زحمتی که موظف است در مطالعه تورات انجام دهد، همان‌طور که آمده است: «اگر کسی گفت: من زحمت نکشیدم و با این حال موفق شدم، به او ایمان نیاورید» (مگیلا ۶ب).
+because **he neglected to put in the necessary time and labor for engaging in the Torah – as it is written:** “If someone says, **I have not labored but** nevertheless **I have found** success, **do not believe** him” **(*Megilla* 6b)** –
 
 
 ###### Talmud Eser HaSefirot, Introduction 67
@@ -761,7 +763,7 @@ The reason is that **the light within the Torah illuminates only for a believer,
 או יכול להיות, שמילאו את "כמות" היגיעה הנדרשת, אלא שהתרשלו ב"איכות", כלומר, שלא נתנו דעתם ולבם, במשך זמן העסק בתורה, לזכות להמשיך את המאור שבתורה, המביא האמונה בלב האדם, אלא שעסקו בהסח הדעת, מאותו העיקר הנדרש מהתורה, שהוא המאור, המביא לידי האמונה, כאמור. ואע"פ, שכיוונו לו מתחילה, הסיחו דעתם ממנו, בעת הלימוד.
 
 
-یا ممکن است چنین افرادی مقدار لازم از زحمت (כמות – کموت) را صرف کرده باشند، اما در کیفیت (איכות – ای‌کوت) آن کوتاهی کرده‌اند. به عبارت دیگر، هنگام اشتغال به مطالعه تورات، ذهن و دل خود را متمرکز نکرده‌اند تا مستحق بهره‌گیری از نوری شوند که در تورات است و ایمان را در دل انسان می‌آورد. بلکه توجه خود را از اصل مهمی که باید از تورات به دست آورد، که همان نور است و به ایمان می‌انجامد، منحرف کرده‌اند، همان‌طور که گفته شد. حتی اگر در ابتدا چنین نیتی داشتند، در هنگام مطالعه از آن منحرف شدند.
+**or perhaps** such individuals **put in the required “quantity” of toil, but were negligent with regard to** its **“quality.” In other words, they did not focus their minds and hearts when engaging in Torah** study **to merit drawing forth the light within the Torah that brings faith into the heart of man. Rather, they engaged in distraction from the main thing that must be sought from the Torah, which is the light that leads to faith, as stated. Even if they had that intention at the outset, they became distracted from it during** their **studies.**
 
 
 ###### Talmud Eser HaSefirot, Introduction 68
@@ -772,7 +774,8 @@ The reason is that **the light within the Torah illuminates only for a believer,
 ובין כך ובין כך, אין ליפטור את עצמו מן הדין, בטענת אונס, אחר שמחייבים חז"ל בטענה "בראתי יצה"ר, בראתי לו תורה תבלין". כי אם היה בזה איזה יוצא מהכלל, הרי הקושיא של איוב במקומה עומדת, ח"ו. ודו"ק.
 
 
-و در هر صورت، انسان نمی‌تواند خود را از داوری معاف بداند با این ادعا که قربانی شرایطی فراتر از کنترلش است، پس از آن که حکما تضمین کرده‌اند که درمانی موجود است با این بیان که «من خصلت بد را آفریدم، و همچنین تورات را به عنوان داروی آن آفریدم» (کیدوشین ۳۰ب). اگر در این باره استثنایی وجود داشت، مشکل ایوب در جای خود باقی می‌ماند، خدای ناکرده. این استدلال را با دقت بررسی کنید. حکمت حقیقت بیشتر برای استخراج نور موجود در تورات منظور شده است.
+**Either way, one cannot exempt himself from judgment by claiming that he is a victim of circumstances beyond his control, after the Sages have pledged** that a cure is available **with the claim** that **“I created the evil inclination,** but **I** also **created the Torah** as **an antidote” (*Kiddushin* 30b). If there was an exception in this regard, Job’s difficulty would remain in place, God forbid. Examine** this argument **carefully.**
+**The wisdom of truth is more intended for drawing forth the light within the Torah**
 
 
 ###### Talmud Eser HaSefirot, Introduction 69
@@ -4941,9 +4944,6 @@ footnotes:
 ¹ עץ חיים שער א' ענף ב'.
 
 
-1. **Explaining the concept of the initial contraction, where the Infinite Light contracted in order to emanate the emanated and create the created. And within it are five aspects:** Before the contraction, there was the Infinite, filling all of existence. *The Tree of Life, Gate 1, Branch 2. Know that before the emanation of the emanated and the creation of the created, there was a simple, supreme light filling all of existence. There was no empty space, void, or vacuum; rather, everything was filled with that simple, undifferentiated light. It had neither beginning nor end, but everything was a single, equal, and undifferentiated light, which is called the Infinite Light.
-
-
 ###### Talmud Eser HaSefirot, Section I 1:2
 
 [https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/1:2](https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/1:2)
@@ -4951,9 +4951,6 @@ footnotes:
 
 סיבת הבריאה היתה כדי לגלות שמותיו וכינויו.
 וכאשר עלה ברצונו הפשוט, לברוא העולמות ולהאציל הנאצלים. להוציא לאור שלימות פעולותיו ושמותיו וכינויו, אשר זאת היה סיבת בריאת העולמות.
-
-
-2. The reason for creation was to reveal His names and attributes. And when His simple Will arose to create the worlds and emanate the emanated, to manifest the completeness of His actions and His names and attributes, that was the reason for the creation of the worlds.
 
 
 ###### Talmud Eser HaSefirot, Section I 1:3
@@ -4965,9 +4962,6 @@ footnotes:
 והנה אז צמצם את עצמו א"ס בנקודה האמצעית, אשר בו באמצע ממש, וצמצם האור ההוא, ונתרחק אל צדדי סביבות הנקודה האמצעית.
 
 
-3. The contraction of light from the surroundings of the central point. At that moment, the Infinite Light contracted itself into the central point, which is in the exact middle, and that light contracted, moving away to the sides surrounding the central point.
-
-
 ###### Talmud Eser HaSefirot, Section I 1:4
 
 [https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/1:4](https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/1:4)
@@ -4977,9 +4971,6 @@ footnotes:
 ואז נשאר: מקום פנוי, ואויר, וחלל ריקני, מנקודה האמצעית ממש. והנה הצמצום הזה, היה בהשואה א' בסביבות הנקודה האמצעית ריקנית ההיא, באופן שמקום החלל ההוא, היה עגול מכל סביבותיו בהשואה גמורה, ולא היה בתמונת מרובע בעל זוית נצבת, לפי, שגם א"ס צמצם עצמו בבחינת עגול, בהשואה א' מכל הצדדים.
 
 
-4. The space that remained after the contraction was circular. So what remained was an empty space, air, and a vacant void, from the central point itself. And this contraction was a perfect circle around that empty central point, in such a way that the space of that void was circular in every direction in a complete equality, and it was not in the form of a square with standing corners. This is because the Infinite contracted itself in a circular manner, equally from all sides.
-
-
 ###### Talmud Eser HaSefirot, Section I 1:5
 
 [https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/1:5](https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/1:5)
@@ -4987,9 +4978,6 @@ footnotes:
 
 לפי שאור אין סוף הוא בהשואה, היה הצמצום ג"כ בהשואה שהוא סוד העגול
 והסבה היתה, לפי שכיון שאור הא"ס שוה בהשואה גמורה הוכרח ג"כ, שיצמצם עצמו בהשואה א' מכל הצדדים, ולא שיצמצם עצמו מצד א' יותר משאר צדדים. ונודע בחכמת השיעור שאין תמונה כל כך שוה כמו תמונת העיגול, משא"כ, בתמונת מרובע בעל זוית נצבת בולטת, וכן תמונת המשולש וכיוצא בשאר התמונות. וע"כ מוכרח הוא להיות צמצום הא"ס בבחינת עיגול.
-
-
-5. As the Infinite Light is in equality, the contraction was also in equality, which is the secret of the circle. And the reason was that, since the light of the Infinite is perfectly equal, it necessitated that the contraction also be in perfect equality, contracting itself equally from all sides, and not more from one side than the others. It is known in the wisdom of measurement that there is no shape as equal as the shape of a circle, unlike a square with standing corners, or the shape of a triangle and other shapes. Therefore, the contraction of the Infinite had to be in the form of a circle.
 
 
 ###### Talmud Eser HaSefirot, Section I 2:1
@@ -5003,9 +4991,6 @@ footnotes:
 והנה אחר הצמצום הנ"ל, אשר אז נשאר מקום החלל ואויר פנוי וריקני באמצע אור הא"ס ממש כנ"ל, הנה כבר היה מקום שיוכלו להיות שם הנאצלים והנבראים והיצורים והנעשים. ואז המשיך מן אור א"ס, קו א' ישר מן האור העגול שלו מלמעלה למטה, ומשתלשל, ויורד תוך החלל ההוא.
 
 
-1.**Explaining that the light of the Infinite continued a line of light to the worlds, which emanated and were created in the space that contracted. And within it are five aspects:<b> From the Infinite, a line of light extended into the space. Now, after the mentioned contraction, which left a space with empty air and void in the midst of the light of the Infinite as described above, there was already a place where the emanated and the created could exist. At that point, a straight line extended from the Infinite Light, descending from above to below, and it continued to unfold as it entered that space.**</b>
-
-
 ###### Talmud Eser HaSefirot, Section I 2:2
 
 [https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/2:2](https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/2:2)
@@ -5013,9 +4998,6 @@ footnotes:
 
 ראש הקו נוגע באין סוף ולא סיומו
 וראש העליון של הקו, נמשך מן הא"ס עצמו ונוגע בו, אמנם סיום הקו הזה למטה בסופו אינו נוגע באור א"ס.
-
-
-2. The fire of the line touches the Infinite, and its end is limitless. The top of the line extends from the Infinite itself and touches it, although the end of this line below, at its conclusion, does not touch the light of the Infinite.
 
 
 ###### Talmud Eser HaSefirot, Section I 2:3
@@ -5027,9 +5009,6 @@ footnotes:
 ודרך הקו הזה נמשך ונתפשט אור א"ס למטה.
 
 
-3. The line, soft, spreads the light of the Infinite to the worlds, and through this line, the light of the Infinite continues to extend and spread downward.
-
-
 ###### Talmud Eser HaSefirot, Section I 2:4
 
 [https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/2:4](https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/2:4)
@@ -5037,9 +5016,6 @@ footnotes:
 
 כל העולמות הם במקום החלל ההוא שנצטמצם
 ובמקום החלל ההוא, האציל וברא, ויצר ועשה כל העולמות כולם.
-
-
-4. All the worlds are in that contracted space, and in that space, He emanated, created, formed, and made all the worlds.
 
 
 ###### Talmud Eser HaSefirot, Section I 2:5
@@ -5052,9 +5028,6 @@ footnotes:
 
 footnotes:
 ¹ שער מאמרי רז"ל שבת ד"ה ולהבין.
-
-
-5. Before the contraction, He and His name were one, and no intellect could comprehend Him. * Gate of the sayings of our Sages, Shabbat, regarding 'and to understand'. Prior to these four worlds, there was the Infinite, He is One and His name is One, in a wondrous and concealed unity, for there is no power, even in the closest angels to Him, and they have no understanding of the Infinite, for there is no created intellect that can comprehend Him, as He has no place, boundary, or name.
 
 
 
@@ -70994,9 +70967,6 @@ footnotes:
 
 
 ובחי' הב' היא, כי אחר שנתקן פרצוף רחל עצמו, ע"י הצדקה ומתנות לאביונים. עוד צריך הארה שתתקיים בה, בסוד המוחין עצמן שלו המתלבשין תוך פרצוף י"ס שלה בעת הדורמיטא, כנודע. וצריך שתתקיים הארה הנזכרת במוחין שלה כל הימים ההם הנקרא פורים וישאר קיימת שם אף גם אם יסתלקו המוחין דאו"א אחר הדורמיטא ותחזור פב"פ ועכ"ז תשאר הארת המוחין ההם קיימים במוחין שלה, ולא יסתלקו לגמרי, כבשאר הזמנים, כנ"ל, וענין זה תלוי בקיום מצוה אחרת, והיא לעשות סעודת פורים משתה ושמחה.
-
-
-And the second aspect is that after the face (*partzuf*) itself of Rachel is rectified through the charity and gifts to the poor, there still needs to an enlightenment occurring within her, in the secret of its actual minds that are clothed within the face of her ten emanations at the time of slumber, as is known. So it is necessary for this enlightenment in her minds just mentioned to remain for all of these days called Purim, and to remain in existence there even if the minds of Father and Mother (*Abba veIma*) depart after the slumber and return to being face to face. But even with all of this, the enlightenment of those minds must remain in existence in her minds and not completely depart as at other times, as mentioned above. But this matter is dependent upon fulfillment of another commandment, and that is to have a Purim meal, a party and a joyous occasion.
 
 
 ###### Talmud Eser HaSefirot, Section XV 224

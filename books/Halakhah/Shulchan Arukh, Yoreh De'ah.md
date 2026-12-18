@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (Segments: 3701)
 
-Version (En): Sefaria Community Translation; Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955; Asher Meza (without commentary); Ritual of Judaism. Derived from French translation by Jean de Pavly & M.A.Neviasky, 1898; Section on Charity, trans. Louis Feinberg. N.Y. School of Philanthropy, 1915; Wikisource Shulchan Aruch - English; Shulchan Aruch by Yosef Karo, translated from Hebrew by Wikisource; Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888; Translation v.1; Shulchan Aruch de Yosef Karo , traduit de l'hébreu par Wikisource (Segments: 1737)
+Version (En): Sefaria Community Translation; Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955; Asher Meza (without commentary); Ritual of Judaism. Derived from French translation by Jean de Pavly & M.A.Neviasky, 1898; Section on Charity, trans. Louis Feinberg. N.Y. School of Philanthropy, 1915; Wikisource Shulchan Aruch - English; Shulchan Aruch by Yosef Karo, translated from Hebrew by Wikisource; Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888; Translation v.1; Wikisource Shulchan Aruch; Shulchan Aruch de Yosef Karo , traduit de l'hébreu par Wikisource (Segments: 1738)
 
 
 ## Siman 1
@@ -9097,6 +9097,9 @@ Exposed beverages were forbidden by the rabbis because they feared that snakes w
 
 
 צריך ליזהר שלא לאכול בשר ודג ביחד מפני שקשה לצרעת: הגה וכן אין לצלות בשר עם דג משום ריחא מיהו בדיעבד אינו אסור (ארוך כלל ל"ט דין כ"ה):
+
+
+One needs to be careful not to eat meat and fish together because it is hard for [i.e. causes and/or exacerbates] plague. Rema: Also one shouldn't roast meat with fish due to vapors, however after the fact it's not a prohibition (Arukh 39:25)
 
 
 ###### Shulchan Arukh, Yoreh De'ah 116:3

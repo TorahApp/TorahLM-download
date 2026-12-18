@@ -16,25 +16,9 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Tur Orach Chaim, Vilna, 1923 (Segments: 12548, License: Public Domain)
 
-Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 11)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 10)
 
 # Bach — part 2 of 5
-
-###### Bach, Orach Chayim 468:12:1
-
-[https://torahapp.org/share/book/Bach/s/Orach%20Chayim/r/468:12:1](https://torahapp.org/share/book/Bach/s/Orach%20Chayim/r/468:12:1)
-
-
-מוליכין ומביאין כלים וכו' משנה שם:
-
-
-###### Bach, Orach Chayim 468:13:1
-
-[https://torahapp.org/share/book/Bach/s/Orach%20Chayim/r/468:13:1](https://torahapp.org/share/book/Bach/s/Orach%20Chayim/r/468:13:1)
-
-
-ומ"ש כל היום נראה שדעתו מדאמר לשם תנן מוליכין ומביאין כלים מבית האומן ורמינהי אין מביאין כלים מבית האומן ומשני ל"ק כאן בי"ד כאן בח"ה ומדלא משני הא והא בי"ד וכאן קודם חצות וכאן לאחר חצות אלמא דבי"ד כל היום מותר:
-
 
 ###### Bach, Orach Chayim 468:14:1
 
@@ -21771,5 +21755,21 @@ And each one must send portions to his fellow, etc. [That is] in the first chapt
 
 
 ומ"ש אפי' הוא יבש וכו' כ"כ הרא"ש בתשובה דבכלי שאין מכניסו לקיום עד שלא ידיח ונשתמש בהם מותר אם יבשים הם אלמא דבמכניסו לקיום אסור אפילו הוא יבש. ומ"ש דבאין מכניסו לקיום כתב הרא"ש דאינו נאסר בפחות מכ"ד שעות בפ' א"מ אמתניתין דנודות הנכרים וקנקניהם וכו' כתב שאלוני כמה ישהה היין בנוד ובקנקן ויאסור וכו' והאריך ומסקנתו דצונן בצונן פליט ובלע בשהיית מע"ל כמו בבשול ונפלט כל היין שבדופני הכלי ואוסר היין אף לר"ת דסתם יינן בטל בס' ושכן כתב אבי העזרי אבל בפחות ממע"ל לא נאסר דיעבד אבל לכתחלה ודאי לא:
+
+
+###### Bach, Yoreh De'ah 137:3:1
+
+[https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/137:3:1](https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/137:3:1)
+
+
+ומ"ש אבל בדבר שמכניסו לקיום יראה מלשון רש"י וכו' ג"ז מדברי הרא"ש לשם שכתב שאין לשון רש"י מוכיח כן אלא שיראה כן מלשונו ע"ש:
+
+
+###### Bach, Yoreh De'ah 137:4:1
+
+[https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/137:4:1](https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/137:4:1)
+
+
+וכתב הרשב"א שאם נתן בו קיתון של מים וכו' פי' אם נתן דיעבד שרי אבל לכתחלה אסור ליתן דאין מבטלין איסור לכתחלה ועיין במ"ש בסימן קל"ד ס"ג בדין זה:
 
 

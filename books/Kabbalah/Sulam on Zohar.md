@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Zohar with Sulam commentary, Jerusalem 1945 (Segments: 20697, License: unknown)
 
-Version (En): The Sefaria Sulam, 2023; Sefaria Community Translation (Segments: 1487)
+Version (En): The Sefaria Sulam, 2023; Sefaria Community Translation (Segments: 1473)
 
 
 ## Introduction
@@ -70454,18 +70454,12 @@ Rabbi Yitzchak said, etc.: Rabbi Yitzchak, all of this is above, that is, in the
 **ואלה שמות בני ישראל וגו':** הוקשה לו, שהכתוב מתחיל בישראל וגומר ביעקב, וכן מה ענין גלות מצרים בפנימיות. ועל זה מביא הכתוב, והמשכילים יזהירו וגו', שעם ביאור הכתוב הזה יובנו השאלות הנ"ל.
 
 
-Y estos son los nombres de los hijos de Israel, etc.: Le fue difícil, que la escritura comienza con Israel y termina con Jacob, y también, ¿cuál es el asunto del exilio en Egipto en la interioridad? Y sobre esto trae la escritura, "Y los que entienden, entenderán", etc., que con la explicación de esta escritura, se aclararán las preguntas mencionadas anteriormente.
-
-
 ###### Sulam on Zohar, Shemot 1:2
 
 [https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Shemot/r/1:2](https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Shemot/r/1:2)
 
 
 **והמשכילים יזהירו כזהר הרקיע וגו':** והמשכילים, הם אותם המסתכלים בסוד החכמה, כלומר, אותם שהשיגו סוד החכמה, כי חכמה מכונה אור העינים, והשגתה מכונה הסתכלות. יזהירו, הוקשה לו למה לא כתוב יאירו. ואומר, שפירושו, שמאירים ומתנוצצים **בזיוה** של החכמה העליונה. כי עצם חכמה עליונה, אינם יכולים להשיג, אלא רק מבינה שחזרה להיות חכמה, על ידי חזרתה לראש א"א, שזה נחשב רק **לזיו** חכמה העליונה, שנבחן רק **לזוהר**, ולא עצם אור החכמה. וע"כ נאמר **יזהירו**, ולא נאמר יאירו. **כזהר**, פירושו, הארה והתנוצצות של הנהר היוצא מעדן, שה"ס בינה הנ"ל, שיצאה מראש דא"א שהוא חכמה הנקראת עדן (כמ"ש בהקסה"ז דף ט"ו ד"ה אות י"ג והענין עש"ה) שבחזרתה לראש א"א נעשתה לחכמה (כמ"ש שם בדף ט"ז אות י"ד ד"ה ואגליף ע"ש כל ההמשך) וחכמה זו שבה נבחנת רק לזיו החכמה כנ"ל, וע"כ נאמר עליה **כזהר,** שהיא לשון זיו כנ"ל.
-
-
-Y los que entienden, entenderán como el resplandor del firmamento, etc.: Y los que entienden, son aquellos que se ocupan del secreto de la sabiduría, es decir, aquellos que han alcanzado el secreto de la sabiduría, porque la sabiduría se llama la luz de los ojos, y su comprensión se llama la contemplación. Entenderán, se le dificultó, ¿por qué no está escrito "iluminarán"? Y dice, que su significado es que brillan y resplandecen con el resplandor de la sabiduría superior. Porque ellos no pueden alcanzar la esencia de la sabiduría superior, sino solo desde la Biná que ha vuelto a ser sabiduría, mediante su retorno a la cabeza de Arich Anpin, que se considera solo como el resplandor de la sabiduría superior, que se examina solo como Zohar, y no como la esencia de la luz de la sabiduría. Y por lo tanto, se dice "entenderán", y no se dice "iluminarán". Como el resplandor, su significado es la iluminación y el resplandor del río que sale del Edén, que es la Biná mencionada anteriormente, que salió de la cabeza de Arich Anpin, que es la sabiduría llamada Edén (como se menciona en la Hakdamat HaZohar, folio 15, y el asunto es así), que en su retorno a la cabeza de Arich Anpin se convirtió en sabiduría (como se menciona allí, en el folio 16, y todo el resto), y esta sabiduría que en ella se examina solo como el resplandor de la sabiduría, como se mencionó anteriormente, y por lo tanto, se dice sobre ella "como el resplandor", que es un término de resplandor, como se mencionó anteriormente.
 
 
 ###### Sulam on Zohar, Shemot 1:3
@@ -70476,9 +70470,6 @@ Y los que entienden, entenderán como el resplandor del firmamento, etc.: Y los 
 **ודא איהו רזא וכו':** וזה הוא סוד הסתום שנקרא **רקיע**, שה"ס המסך של צמצום ב' המוציא את הבינה לחוץ מראש דא"א, ע"י עליתו למקומה, וכן מחזירה לראש דא"א ע"י חזרתו למטה למקום המלכות דראש א"א (כמ"ש בהקסה"ז דף ט"ז אות י"ד ד"ה ואגליף ע"ש). וזשה"כ **כזהר הרקיע,** היינו הכלים והמוחין המתגלים ע"י הרקיע, כי בו נמצאים הכוכבים, שהם ג"ר דמוחין, והמזלות שה"ס ו"ק דמוחין, שמשא, שהוא ז"א, וסיהרא, שהיא הנוקבא, וכל אלו נרות המאירים, שהם כל האורות שבבי"ע, כי כל האורות שבד' עולמות אבי"ע הם יוצאים על המסך דצמצום ב' שנקרא רקיע. (עי' לעיל בראשית א' דף ז' אות ג' ד"ה והמשכילים).
 
 
-Y ciertamente, esto es un secreto, etc.: Y esto es el secreto del velo llamado firmamento, que es el velo del tzimtzum que saca a Biná afuera de la cabeza de Arich Anpin, mediante su ascenso a su lugar, y también la devuelve a la cabeza de Arich Anpin mediante su retorno abajo al lugar del Malkut de la cabeza de Arich Anpin (como se menciona en la Hakdamat HaZohar, folio 16, y todo el resto). Y así, como el resplandor del firmamento, es decir, las vasijas y las inteligencias que se revelan mediante el firmamento, porque en él se encuentran los planetas, que son las tres líneas de las inteligencias, y los signos del zodíaco, que son las seis direcciones de las inteligencias, el sol, que es Zeir Ainpin, y la luna, que es la Nukva, y todos estos son las luces que iluminan, que son todas las luces en el Bei'a, porque todas las luces en los cuatro mundos de ABiYA salen del velo del tzimtzum llamado firmamento. (Ver arriba, en Bereshit, folio 7, y todo el resto).
-
-
 ###### Sulam on Zohar, Shemot 2:1
 
 [https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Shemot/r/2:1](https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Shemot/r/2:1)
@@ -70487,18 +70478,12 @@ Y ciertamente, esto es un secreto, etc.: Y esto es el secreto del velo llamado f
 **זהר דהאי רקיע וכו':** הזהר של רקיע הזה, מאיר בהארתו על הגן, שהוא מלכות, ועץ החיים, שהוא ת"ת, עומד באמצע הגן, דהיינו בקו האמצעי, וענפיו, דהיינו ספירותיו, מכסים על כל הצורות שהם הנפשות, ואילנות, שהם הרוחות, ובשמים, שהם הנשמות, שבגן, בכלים ישרים, כלומר שמתוקנים בג' הקוין ימין שמאל ואמצע. ובצלו מסתופפים כל חיות השדה, שהם מלאכים החיצונים. וכל עוף השמים, דהיינו מלאכים הפנימים, ישבו תחת ענפיו.
 
 
-Zohar de este firmamento, etc.: El resplandor de este firmamento ilumina con su luz sobre el jardín, que es Malkut, y el árbol de la vida, que es Tiferet, se encuentra en el centro del jardín, es decir, en la línea media, y sus ramas, es decir, sus sefirot, cubren todas las formas que son las almas, y los árboles, que son los espíritus, y en los cielos, que son las neshamot, que están en el jardín, en vasijas rectas, es decir, que están rectificadas en las tres líneas, derecha, izquierda y media. Y bajo su sombra se reúnen todos los animales del campo, que son los ángeles externos. Y todos los pájaros del cielo, es decir, los ángeles internos, se sientan bajo sus ramas.
-
-
 ###### Sulam on Zohar, Shemot 3:1
 
 [https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Shemot/r/3:1](https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Shemot/r/3:1)
 
 
 **זהר איבא דאילנא וכו':** זהר הפירות של האילן, שהם הנשמות הנולדות ממנו, נותן חיים לכל. קיומו הוא לעולם ולעולמי עולמים. צד האחר של הטומאה אינו שורה בו, כלומר שאין לס"א שום יניקה בעץ החיים, שהוא ז"א בגדלות, אלא צד הקדושה בלבד. אשרי חלקם של הטועמים ממנו, שהם חיים לעולם ולעולמי עולמים. כמ"ש, ולקח גם מעץ החיים ואכל וחי לעולם. הם נקראים משכילים, וזוכים בחיים בעולם הזה ובעולם הבא.
-
-
-Zohar Iba de Ilana, etc.: El resplandor de los frutos del árbol, que son las almas que nacen de él, da vida a todos. Su existencia es para siempre y para siempre jamás. El lado opuesto de la impureza no gobierna en él, es decir, que no hay absolutamente ninguna influencia de la impureza en el árbol de la vida, que es Zeir Ainpin en Gadlut, sino solo el lado de la santidad. Felices son su porción los que prueban de él, que viven para siempre y para siempre jamás. Como se dice, "y tomó también del árbol de la vida y comió y vivió para siempre". Ellos se llaman "mishakilim" (los que entienden), y merecen la vida en este mundo y en el mundo venidero.
 
 
 ###### Sulam on Zohar, Shemot 4:1
@@ -74040,9 +74025,6 @@ Another explanation, “And Elokim spoke”: It is the severity of judgment, bec
 **ואמר ר' יוסי וכו':** ואר"י, משה אם לא היה בעלו של הבית, כמ"ש עליו, תפלה למשה איש האלהים, היה נענש על מה שאמר לאדנ"י, למה הרעות לעם הזה וגו'. אבל בשביל זה שהיה בעלו של הבית לא נענש. בדומה לאדם שנפל לו מריבה עם אשתו, שהיתה בת מלך, ואמר לה דברים שאינם הגונים, התחילה היא להתרעם, כיון שהתחילה לומר דבר, היה שם המלך, לקח לו המלך את הדבר, והיא שתקה ופסקה מלדבר. אמר לו המלך לבעלה, וכי לא ידעת שאני מלך, ולפני דברת דברים אלו. כביכול אף משה כן, שכתוב, וישב משה אל ה' ויאמר אדנ"י למה הרעתה וגו', מיד **וידבר אלקים אל משה,** שהיא מדת הדין, כי הבת מלך התחילה להתרעם, מיד לקח המלך את הדבר, **ויאמר אליו אני הויה,** הכי לא ידעת שאני מלך, ומלפני דברת דברים אלו.
 
 
-Y dijo Rabi Yosi... Y dijo Rabi Yosi: "Moisés, si no hubiera sido el dueño de la casa, como está escrito sobre él: 'Oración de Moisés, el hombre de Dios', habría sido castigado por lo que dijo a ADNI: '¿Por qué has tratado mal a este pueblo?' Pero debido a que era el dueño de la casa, no fue castigado. Es como un hombre que tuvo una disputa con su esposa, que era hija de un rey, y le dijo cosas que no eran apropiadas. Ella comenzó a quejarse, y cuando empezó a hablar, el rey estaba allí, y el rey se hizo cargo de la situación, y ella se calló y dejó de hablar. El rey le dijo a su esposo: '¿No sabías que soy el rey, y ante mí has hablado de esta manera?' De la misma manera, Moisés, que está escrito: 'Y Moisés volvió a HaShem y dijo: ADNI, ¿por qué has tratado mal...?', inmediatamente 'Y Dios habló a Moisés', que es la medida del juicio, porque la hija del rey había comenzado a quejarse, y el rey se hizo cargo de la situación, y le dijo: 'Yo soy HaShem, ¿no sabías que soy el rey, y ante mí has hablado de esta manera?'".
-
-
 ###### Sulam on Zohar, Vaera 13:1
 
 [https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Vaera/r/13:1](https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Vaera/r/13:1)
@@ -74051,18 +74033,12 @@ Y dijo Rabi Yosi... Y dijo Rabi Yosi: "Moisés, si no hubiera sido el dueño de 
 **וארא אל אברהם וגו' באל שדי:** שואל, למה שינה את השם כאן, מהשמות של מעלה שהם אדנ"י הויה אלקים, וכאן אמר אל שדי. ומשיב, אלא בדומה, למלך שהיה לו בת בלתי נשואה, והיה לו אוהב. כשרצה המלך לדבר עם האוהב שלח את בתו לדבר עמו, והיה המלך מדבר עמו על ידי בתו. הגיע זמנה של בתו להנשא. באותו יום שנישאה, אמר המלך, קראו לה מטרוניתא יקרה. ואמר לה, עד עתה דברתי על ידך למי שדברתי, מכאן ולהלאה, אני אומר לבעלך, והוא יאמר למי שצריך. לימים אמר לה בעלה דברי ריב לפני המלך, עד שהיא התחילה לדבר, לקח לו המלך את הדבר, אמר לו, וכי איני המלך, אשר עד יום הזה לא דיבר איש עמי אלא על ידי בתי, ואני נתתי לך את בתי, ודברתי עמך בגלוי, מה שלא עשיתי לאדם אחר.
 
 
-Y se apareció a Abraham... Y se apareció a Abraham, y así sucesivamente, con "El Shaddai". Pregunta: ¿Por qué cambió el nombre aquí, de los nombres de arriba que son ADNI, HaShem, Elohim, y aquí dice "El Shaddai"? Y responde: Es como un rey que tenía una hija soltera, y tenía un amigo. Cuando el rey quería hablar con el amigo, enviaba a su hija a hablar con él, y el rey hablaba con él a través de su hija. Llegó el momento en que su hija se casó. El día de su boda, el rey dijo: llamen “La Matronita querida". Y le dijo: "Hasta ahora he hablado a través de ti con quien he hablado, de ahora en adelante, yo hablaré con tu esposo, y él dirá a quien sea necesario". Pasaron los días, y su esposo le dijo palabras de disputa ante el rey, hasta que ella comenzó a hablar. El rey se hizo cargo de la situación, y le dijo: "¿No soy el rey, que hasta este día nadie ha hablado conmigo excepto a través de mi hija, y yo te di a mi hija, y hablé contigo abiertamente, lo que no hice con nadie más?"
-
-
 ###### Sulam on Zohar, Vaera 14:1
 
 [https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Vaera/r/14:1](https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Vaera/r/14:1)
 
 
 **כך, וארא אל וגו' באל שדי:** שהוא שם המלכות, מטרם שנזדווגה עם ז"א פנים בפנים. ופירושו, וארא אל האבות באל שדי שהיא המלכות, כשהיתה בביתי ולא נשאה, ולא דברו עמי פנים בפנים כמו שעשיתי לך, ואתה בהתחלת דיבורך, אמרת לבתי בפני דברים כאלו. אלא על כך כתוב, וארא אל אברהם אל יצחק ואל יעקב באל שדי ושמי הוי"ה לא נודעתי להם, דהיינו לדבר עמהם במדרגה זו שדברתי עמך.
-
-
-Así, "Y se apareció a... con El Shaddai": que es el nombre de Maljut, antes de que se uniera con Zeir Ainpin Panim ve Panim. Y su explicación es: "Y se apareció a los padres con El Shaddai", que es Maljut, cuando estaba en mi casa y no se había casado, y no hablaron conmigo Panim ve Panim como lo hice contigo, y tú al comienzo de tu discurso, le dijiste a mi hija en mi presencia cosas como estas. Sino que por eso está escrito: "Y se apareció a Abraham, a Isaac y a Jacob con El Shaddai, y mi nombre HaShem no les fue conocido", es decir, hablar con ellos en este nivel en que hablé contigo.
 
 
 ###### Sulam on Zohar, Vaera 15:1
@@ -92546,9 +92522,6 @@ And Malchut receives strength from the upper world, etc.: And Malchut receives s
 **ואי תימא ותקנא וגו':** ואם תאמר, מהו הפירוש ותקנא רחל באחותה, אם הכתוב מדבר בשני העולמות, לאה ורחל, שהן בחינת בינה ומלכות שנכללו יחד, איזה קנאה יש כאן. ומשיב, כך הוא ודאי, כי עולם התחתון, רחל, כל חשקה אינה יותר אלא להיות כעין עולם העליון, לאה, שהיא בינה, ולרשת מקומה. במקום אחר, יש קנאת סופרים תרבה חכמה, (ב"ב כא.) וכאן יש גם כן קנאת סופרים, משום שיש ספר וספר, שהם אבא ואמא, שמהם נמשך החכמה, וע"כ ע"י קנאה באלו הסופרים, מרבים המשכת החכמה אצלם.
 
 
-Y si dijeras, ¿y se enojó Raquel con su hermana?: Y si dijeras, ¿cuál es el significado de "y se enojó Raquel con su hermana"? Si la escritura habla de los dos mundos, Leá y Raquel, que son la perspectiva de Biná y Maljut, que están incluidas juntas, ¿qué tipo de celos hay aquí? Y responde, así es ciertamente, porque el mundo inferior, Raquel, todo su deseo no es más que ser como el mundo superior, Leá, que es Biná, y heredar su lugar. En otro lugar, hay celos de los sabios, "aquel que aumenta la sabiduría, aumenta el dolor" (Bava Batra 21a), y aquí también hay celos de los sabios, porque hay un libro y otro libro, que son ABA y IMA, de los cuales se extrae la sabiduría, y por lo tanto, a través de los celos de estos sabios, aumentan la extracción de la sabiduría en ellos.
-
-
 ###### Sulam on Zohar, Terumah 6:1
 
 [https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Terumah/r/6:1](https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Terumah/r/6:1)
@@ -92628,9 +92601,6 @@ And this light, which is very subtle, closed due to lack of mercy, was maintaine
 
 
 **שאר בני עלמא וכו':** שאר בני העולם, חוץ מיעקב, לא ניתנה להם רשות לעלות כך אל הבינה להתדבק **בי"ה** כמו יעקב, אלא לסגולתו, בלבדה, שהיא המקום שמקבלת ואוספת הכל, וזו היא מדרגה שלמטה, דהיינו המלכות, ומתוך המלכות מקבלים הארת החסדים שלמעלה בבינה, שהיא בחינת לאה, בסתימת הרצון. אבל לא בגלוי כמו שלוקח יעקב, ז"ש ויקחו לי תרומה. פירוש, כי יעקב עלה ונתחבר ב **י"ה** עצמו ומקבל משם הארת החסדים שבבינה, שה"ס זווג יעקב ולאה. וע"כ שאר בני העולם אסורים בשתי אחיות, שיש בהם משום גילוי ערוה, להיותם ממשיכים הארת הבינה, שהיא לאה, במקום מלכות שהיא רחל. אבל יעקב שעלה למעלה במקום בינה עצמה, הותר לו זאת, אפילו בחיי אחותה רחל. וז"ש ויקחו לי תרומה. דהיינו ששאר כל בני העולם, יקחו וירימו את המלכות, ולא ישאו שתי אחיות, כי אז יחללו אותה, בגילוי ערוה, דהיינו הדינין, והוא מטעם היותם בעצמם ממקום המלכות, שהיא מקום הדינים.
-
-
-Los demás hijos del mundo, etc.: Los demás hijos del mundo, excepto Yaacov, no se les dio permiso para ascender así a la comprensión para unirse con YH como Yaacov, sino solo a su característica, que es el lugar que recibe y reúne todo, y esta es la categoría de abajo, es decir, Malchut, y de dentro de Malchut reciben la iluminación de la misericordia de arriba en la comprensión, que es la categoría de Lea, en el cierre de la voluntad. Pero no abiertamente como toma Yaacov, como está escrito "y tomarán para mí una ofrenda". Explicación: porque Yaacov ascendió y se unió con YH mismo y recibe de allí la iluminación de la misericordia que está en la comprensión, que es la unión de Yaacov y Lea. Y por lo tanto, los demás hijos del mundo están prohibidos de tener relaciones con las dos hermanas, porque en ellas hay algo de revelar la desnudez, para ser conductores de la iluminación de la comprensión, que es Lea, en lugar de Malchut que es Raquel. Pero Yaacov, que ascendió a lo alto en el lugar de la comprensión misma, se le permitió esto, incluso en vida de su hermana Raquel. Y como está escrito "y tomarán para mí una ofrenda". Es decir, que todos los demás hijos del mundo tomarán y elevarán a Malchut, y no se casarán con las dos hermanas, porque entonces las profanarían, revelando la desnudez, es decir, los juicios, y es porque ellos mismos son del lugar de Malchut, que es el lugar de los juicios.
 
 
 ###### Sulam on Zohar, Terumah 14:1
@@ -101897,9 +101867,6 @@ And this Yod, which is wisdom, remains without a body, meaning it does not have 
 
 
 פירוש. שמתרץ, שהמדובר הוא כאן, מבחינת הארת החכמה, אשר בבחינת הג"ר נחשבים המוחין בציור מרובע שהיא **ם',** שהכונה על ד' בחינות חו"ב חו"ג, שבג' קוין חב"ד העליונים דאו"א עלאין, שהם נרמזים ביוד דהויה, שכל אחת כלולה מעשרה והם **ם,** במרובע, ונחשבים ל **ם'** סתומה על היותם בחסדים נעלמים. שקו האמצעי, שהוא דעת, אינו מגלה בהם החכמה, וע"כ נחשב קו אמצעי לב' בחינות, חסד וגבורה. אבל לתתא, דהיינו בחב"ד דישסוית שה"ס **הי** ראשונה דהויה, הם בעגול, כלומר שהם בחי' **ל'** דצלם, שהיא עגול. כי קו האמצעי שבהם, להיותו מיחד את ב' הקוין ומגלה החכמה, נתיחדו החסד וגבורה שבקו אמצעי לבחינה אחת (כנ"ל תרומה אות כ"ז ע"ש) והם רק ג' בחינות חכמה בינה דעת. שבכל אחת עשר ספירות, שהם **ל.** שהיא עגולה. ומה שלעיל (תרומה אות כ"ב) אומר ש **ה'** ראשונה הוא **ם'** סתומה. וה **י'** היא **ס',** המדובר הוא שם לענין מציאות הארת החסדים, שהם באו"א עלאין בזווג דלא פסיק. שזה נוהג בחב"ד חג"ת דבינה, וע"כ הם **ס',** שש ספירות, שבכל אחת עשר. וישסו"ת שהם **ה'** ראשונה דהויה, הם ד' ספירות נהי"מ דאו"א, שה"ס **ם** סתומה שלהיותם חכמה בלי חסדים, היא נסתמת ואינה יכולה להאיר.
-
-
-Explicación: que la explicación es que aquí se trata de la iluminación de la sabiduría, que en la característica de la letra Gimel, se consideran los cerebros en la forma cuadrada que es la letra Mem, que se refiere a las cuatro características de Jov, que en los tres ejes de JaBaD superior de ABA ve IMA, se aluden en la Yud de HaShem, cada una de las cuales está compuesta de diez, y son Mem en cuadrado, y se consideran como Mem cerrada sobre su ser en la misericordia oculta. Porque la línea media, que es Daat, no revela en ellos la sabiduría, y por lo tanto se considera la línea media para las dos características de Jésed y Guéburá. Pero para la inferior, es decir, en JaBaD de YESHUT, que es la primera Hei de HaShem, ellos están en redondo, es decir, que están en la característica de la letra Lamed, que es redonda. Porque la línea media que está en ellos, por ser la que une las dos líneas y revela la sabiduría, se unieron la misericordia y la fuerza que están en la línea media en una característica (como se explicó en la ofrenda, letra 27), y son solo tres características: sabiduría, inteligencia y conocimiento. Que en cada una de las diez sefirot, que son la letra Lamed, que es redonda. Y lo que se dijo anteriormente (en la ofrenda, letra 22), que la primera Hei de HaShem es Mem cerrada. Y la Yud es Samej, la explicación es que se trata del asunto de la existencia de la iluminación de la misericordia, que son en ABA ve IMA superior en la unión sin interrupción. Que esto es lo que sucede en JaBaD, JaGaT de Biná, y por lo tanto son Samej, seis sefirot, que en cada una de ellas hay diez. Y YESHUT, que es la primera Hei de HaShem, son las cuatro sefirot NeHYM de ABA ve IMA, que la Mem cerrada de ellas es porque son sabiduría sin misericordia, se cierra y no puede brillar.
 
 
 ###### Sulam on Zohar, Tetzaveh 10:1
@@ -136516,9 +136483,6 @@ Rabbi Yehuda said, etc.: Certainly the Holy One, Blessed Be He, always watches o
 **ת״ח בלק חכים וכו׳:** בוא וראה, בלק חכם היה, וגדול המכשפים היה במעשי ידיו, יותר מן בלעם. וכך למדתי, כל מה שרוצה האדם בעולם הזה בעבודת הקב״ה, צריך לעורר במעשה שלמטה. כי במעשה שלמטה מתעורר המעשה למעלה. ומעשה זה, שלמטה, צריך להיות בקדושה. וכבר העמידוהו. ובמקום שאין מעשה יש דבור, ובדבור הפה תלוי, לעורר המעשה למעלה. וכמו שצריכים לעורר קדושה עליונה במעשה ובדבור, כך אלו הבאים מצד הטומאה, צריכים לעורר הצד שלהם, במעשה ובדבור פה.
 
 
-Ven y mira, Balak era sabio, etc.: Ven y mira, Balak era sabio y era el más grande de los hechiceros en sus obras manuales, más que Balaam. Y así aprendí que todo lo que el hombre quiere en este mundo en el servicio del Santo, Bendito Sea, necesita ser despertado por una acción abajo. Porque por la acción abajo se despierta la acción arriba. Y esta acción de abajo necesita ser en santidad. Y ya lo establecieron. Y en el lugar donde no hay acción, hay palabra, y la palabra de la boca depende de despertar la acción arriba. Y así como necesitamos despertar la santidad suprema con acción y palabra, así también aquellos que vienen del lado de la impureza necesitan despertar su lado con acción y palabra de la boca.
-
-
 ###### Sulam on Zohar, Bechukotai 6:1
 
 [https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Bechukotai/r/6:1](https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Bechukotai/r/6:1)
@@ -136602,9 +136566,6 @@ Like this example, "And God came to Laban the Aramean," etc.: Like this, "And Go
 
 
 **וע״ד בכלהו כתיב וכו׳:** וע״כ בכולם כתוב אלהים, ולא הויה, שכתוב, ויבא אלהים אל בלעם. ויבא אלהים אל לבן. ויבא אלהים אל אבימלך. שאלהים פירושו הממונה הנ״ל, הוא בא אליהם ולא הם אליו. כי אין לממונים האלו מקום מוכן. ואם תאמר, הרי כתוב אלהים. ואיך נאמר, שהוא סטרא אחרא. ומשיב, אלא שם הזה אלהים הוא משותף לכל, ואפילו עבודה זרה נקרא גם כן אלהים, דהיינו אלהים אחרים. ובכלל אלהים אחרים הם ממונים האלו, וכיון שהם בכלל זה, על כן נקראים כך, בשם אלהים. ואותו רשע היה אמר בכשפים וקרא אותו ובא אליו. ומשום כך כתוב, לינו פה הלילה והשיבותי אתכם דבר כאשר ידבר הוי״ה אלי. ולא כתוב אלהים. כי אותו רשע היה משבח עצמו, ואמר הוי״ה, שהרי לא כתוב בו, אלא, ויבא אלהים.
-
-
-Y por lo tanto, en todos ellos está escrito, etc.: Y por lo tanto, en todos ellos está escrito "Elohim", y no "HaShem", como está escrito: "Y vino Elohim a Bil'am", "Y vino Elohim a Labán", "Y vino Elohim a Abimelec". Porque "Elohim" se refiere al ángel designado mencionado anteriormente, él viene a ellos y no ellos a él. Porque estos ángeles designados no tienen un lugar preparado. Y si dices, ¿no está escrito "Elohim"? ¿Y cómo podemos decir que es el lado opuesto? Y responde: Sino que este nombre "Elohim" es común a todos, y incluso la idolatría se llama también "Elohim", es decir, "dioses ajenos". Y dentro de los "dioses ajenos" están estos ángeles designados, y como están incluidos en esto, por lo tanto se llaman así, con el nombre de "Elohim". Y ese malvado decía con hechizos y lo llamaba y venía a él. Y por eso está escrito: "Pasad la noche aquí y os responderé la palabra que HaShem me habla". Y no está escrito "Elohim". Porque ese malvado se alababa a sí mismo y decía "HaShem", ya que no está escrito allí, sino "Y vino Elohim".
 
 
 ###### Sulam on Zohar, Bechukotai 14:1
@@ -144780,9 +144741,6 @@ They walked all that... They walked all that day. When night fell, they went up 
 
 
 **שמע ר' יוסי** וכו': שמע ר"י ושמח. בא אל ר' אלעזר, א"ל רבי אלעזר. נכנס, כי הקב"ה הקדים אותנו ביום הזה לעשות לנו נסים. נכנסו. כיון שנכנסו ראו שני בני אדם שהיו עוסקים בתורה. א"ר אלעזר מה יקר חסדך אלקים ובני אדם בצל כנפיך יחסיון. קמו אלו. וישבו כולם ושמחו כולם. א"ר אלעזר, מה יקר חסדך אלקים שמצאתי אתכם. חסד עשה לנו הקב"ה במקום הזה. עתה הדליקו הנרות. כלומר שיאמרו דברי תורה להעלות מ"ן להדליק ספירות המלכות מאמא. כמו שאמרו לעיל.
-
-
-Rabí Yosei escuchó... Rabí Yosei escuchó y se alegró. Fue a Rabí Elazar y le dijo: Rabí Elazar dijo: Entramos, porque el Santo, Bendito Sea, nos ha precedido en este día para hacer milagros para nosotros. Entraron. Tan pronto como entraron, vieron a dos hombres que estaban ocupados en la Torá. Rabí Elazar dijo: ¡Cuán precioso es tu bondad, Dios! Y los hijos de los hombres se refugian a la sombra de tus alas. Aquellos se levantaron y todos se sentaron y se alegraron. Rabí Elazar dijo: ¡Cuán precioso es tu bondad, Dios, que os he encontrado! El Santo, Bendito Sea, nos ha hecho un favor en este lugar. Ahora encended las velas, es decir, que digan palabras de la Torá para elevar MAN y encender las sefirot de Maljut desde la Madre, como dijeron anteriormente.
 
 
 ###### Sulam on Zohar, Beha'alotcha 22:1

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): eu5 text (Segments: 17418, License: unknown)
 
-Version (En): Sefaria Community Translation; Mishnah Berura Amud Yomi; Mishnah Berurah temp; Mishnah Berurah 625:1 English; Natan Waingortin; English (Segments: 976)
+Version (En): Sefaria Community Translation; Mishnah Berura Amud Yomi; Mishnah Berurah temp; Mishnah Berurah 625:1 English; English (Segments: 974)
 
 
 ## Introduction
@@ -13145,9 +13145,6 @@ The chazzan...: in order that he should be able to say Kaddish immediately and s
 
 
 (ו) אם התחיל - וה"ה בכל דבר שצריך עשרה כגון נ"כ וקריאת התורה והפטרה בנביא גומרין כל מה ששייך לענין זה כיון שכבר התחילו בו בעשרה אבל לא מתחילין מה שהוא ענין אחר:
-
-
-MB 2:6 - Si ya empezó: Esto es válido para todas aquellas cosas que requieren de 10, como Nesiat Kapaim (Birkat Kohanim), para la lectura de la Torá, y la lectura de los profetas en la Haftará. Se completa todo lo relacionado a ese “asunto”, por cuanto ya fue iniciado con 10. Sin embargo no se inicia lo que sea de otro “asunto”.
 
 
 ###### Mishnah Berurah 55:7
@@ -27713,9 +27710,6 @@ From Rosh Chodesh until after Shavuos. There are places that omit Tachnun for si
 
 
 (ו) גומרין - היינו בחול כל השלשה וביו"ט חמשה ובשבת כל השבעה קרואים אבל לא יוסיפו על זה ואומרים קדיש שאחר הקריאה אבל למפטיר לא יקרא דהוא ענין אחר ולא נגרר בתר קריאת התורה וכ"ש שלא יפטיר אח"כ בנביא ויש שכתבו שמ"מ טוב לומר הפטרה בנביא בלא ברכותיה. ובהפטרה נמי דינא הכי דאם התחילו ברכות של הפטרה בעשרה ויצאו מקצתן גומרין לומר ההפטרה עם ברכותיה שאחר כך:
-
-
-“Se completa (la lectura)”: Esto aplica para las tres Aliot (de lunes, jueves y Minjá de Shabat), las cinco Aliot de Iom Tov y con los siete que se llaman en Shabat. Pero no se puede agregar más Aliot (cosa que con Minián sí se podría). Se dice Jatzí Kadish al terminar la lectura. Sin embargo no se lee Maftir, ya que es otro “asunto” (…) y con más razón no se lee (la Haftará) de los profetas. Hay quienes escribieron que de todas formas es bueno pronunciar la Haftará, aunque sin sus Brajot. Todo esto también rige también para la Haftará, que si se empezó la Brajá previa con diez personas, y luego salieron algunos, se completa la lectura de la Haftará con la Brajá posterior.
 
 
 ###### Mishnah Berurah 143:7

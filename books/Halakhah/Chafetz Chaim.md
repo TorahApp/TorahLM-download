@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Chofetz Chaim (Segments: 447, License: CC-BY-SA)
 
-Version (En): Chofetz Chaim, Silverstein translation; Sefaria Community Translation (Segments: 359)
+Version (En): Chofetz Chaim, Silverstein translation (Segments: 359)
 
 
 ## Preface
