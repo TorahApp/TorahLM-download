@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Jerusalem, 1956-1966 (Segments: 9919, License: Public Domain)
 
-Version (En): The Sefaria Sulam, 2023 (Segments: 443)
+Version (En): The Sefaria Sulam, 2023; Sefaria Community Translation (Segments: 454)
 
 # Talmud Eser HaSefirot — part 1 of 2
 
@@ -4945,6 +4945,9 @@ footnotes:
 ¹ עץ חיים שער א' ענף ב'.
 
 
+1. **Explaining the concept of the initial contraction, where the Infinite Light contracted in order to emanate the emanated and create the created. And within it are five aspects:** Before the contraction, there was the Infinite, filling all of existence. *The Tree of Life, Gate 1, Branch 2. Know that before the emanation of the emanated and the creation of the created, there was a simple, supreme light filling all of existence. There was no empty space, void, or vacuum; rather, everything was filled with that simple, undifferentiated light. It had neither beginning nor end, but everything was a single, equal, and undifferentiated light, which is called the Infinite Light.
+
+
 ###### Talmud Eser HaSefirot, Section I 1:2
 
 [https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/1:2](https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/1:2)
@@ -4952,6 +4955,9 @@ footnotes:
 
 סיבת הבריאה היתה כדי לגלות שמותיו וכינויו.
 וכאשר עלה ברצונו הפשוט, לברוא העולמות ולהאציל הנאצלים. להוציא לאור שלימות פעולותיו ושמותיו וכינויו, אשר זאת היה סיבת בריאת העולמות.
+
+
+2. The reason for creation was to reveal His names and attributes. And when His simple Will arose to create the worlds and emanate the emanated, to manifest the completeness of His actions and His names and attributes, that was the reason for the creation of the worlds.
 
 
 ###### Talmud Eser HaSefirot, Section I 1:3
@@ -4963,6 +4969,9 @@ footnotes:
 והנה אז צמצם את עצמו א"ס בנקודה האמצעית, אשר בו באמצע ממש, וצמצם האור ההוא, ונתרחק אל צדדי סביבות הנקודה האמצעית.
 
 
+3. The contraction of light from the surroundings of the central point. At that moment, the Infinite Light contracted itself into the central point, which is in the exact middle, and that light contracted, moving away to the sides surrounding the central point.
+
+
 ###### Talmud Eser HaSefirot, Section I 1:4
 
 [https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/1:4](https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/1:4)
@@ -4972,6 +4981,9 @@ footnotes:
 ואז נשאר: מקום פנוי, ואויר, וחלל ריקני, מנקודה האמצעית ממש. והנה הצמצום הזה, היה בהשואה א' בסביבות הנקודה האמצעית ריקנית ההיא, באופן שמקום החלל ההוא, היה עגול מכל סביבותיו בהשואה גמורה, ולא היה בתמונת מרובע בעל זוית נצבת, לפי, שגם א"ס צמצם עצמו בבחינת עגול, בהשואה א' מכל הצדדים.
 
 
+4. The space that remained after the contraction was circular. So what remained was an empty space, air, and a vacant void, from the central point itself. And this contraction was a perfect circle around that empty central point, in such a way that the space of that void was circular in every direction in a complete equality, and it was not in the form of a square with standing corners. This is because the Infinite contracted itself in a circular manner, equally from all sides.
+
+
 ###### Talmud Eser HaSefirot, Section I 1:5
 
 [https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/1:5](https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/1:5)
@@ -4979,6 +4991,9 @@ footnotes:
 
 לפי שאור אין סוף הוא בהשואה, היה הצמצום ג"כ בהשואה שהוא סוד העגול
 והסבה היתה, לפי שכיון שאור הא"ס שוה בהשואה גמורה הוכרח ג"כ, שיצמצם עצמו בהשואה א' מכל הצדדים, ולא שיצמצם עצמו מצד א' יותר משאר צדדים. ונודע בחכמת השיעור שאין תמונה כל כך שוה כמו תמונת העיגול, משא"כ, בתמונת מרובע בעל זוית נצבת בולטת, וכן תמונת המשולש וכיוצא בשאר התמונות. וע"כ מוכרח הוא להיות צמצום הא"ס בבחינת עיגול.
+
+
+5. As the Infinite Light is in equality, the contraction was also in equality, which is the secret of the circle. And the reason was that, since the light of the Infinite is perfectly equal, it necessitated that the contraction also be in perfect equality, contracting itself equally from all sides, and not more from one side than the others. It is known in the wisdom of measurement that there is no shape as equal as the shape of a circle, unlike a square with standing corners, or the shape of a triangle and other shapes. Therefore, the contraction of the Infinite had to be in the form of a circle.
 
 
 ###### Talmud Eser HaSefirot, Section I 2:1
@@ -4992,6 +5007,9 @@ footnotes:
 והנה אחר הצמצום הנ"ל, אשר אז נשאר מקום החלל ואויר פנוי וריקני באמצע אור הא"ס ממש כנ"ל, הנה כבר היה מקום שיוכלו להיות שם הנאצלים והנבראים והיצורים והנעשים. ואז המשיך מן אור א"ס, קו א' ישר מן האור העגול שלו מלמעלה למטה, ומשתלשל, ויורד תוך החלל ההוא.
 
 
+1.**Explaining that the light of the Infinite continued a line of light to the worlds, which emanated and were created in the space that contracted. And within it are five aspects:<b> From the Infinite, a line of light extended into the space. Now, after the mentioned contraction, which left a space with empty air and void in the midst of the light of the Infinite as described above, there was already a place where the emanated and the created could exist. At that point, a straight line extended from the Infinite Light, descending from above to below, and it continued to unfold as it entered that space.**</b>
+
+
 ###### Talmud Eser HaSefirot, Section I 2:2
 
 [https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/2:2](https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/2:2)
@@ -4999,6 +5017,9 @@ footnotes:
 
 ראש הקו נוגע באין סוף ולא סיומו
 וראש העליון של הקו, נמשך מן הא"ס עצמו ונוגע בו, אמנם סיום הקו הזה למטה בסופו אינו נוגע באור א"ס.
+
+
+2. The fire of the line touches the Infinite, and its end is limitless. The top of the line extends from the Infinite itself and touches it, although the end of this line below, at its conclusion, does not touch the light of the Infinite.
 
 
 ###### Talmud Eser HaSefirot, Section I 2:3
@@ -5010,6 +5031,9 @@ footnotes:
 ודרך הקו הזה נמשך ונתפשט אור א"ס למטה.
 
 
+3. The line, soft, spreads the light of the Infinite to the worlds, and through this line, the light of the Infinite continues to extend and spread downward.
+
+
 ###### Talmud Eser HaSefirot, Section I 2:4
 
 [https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/2:4](https://torahapp.org/share/book/Talmud%20Eser%20HaSefirot/s/Section%20I/r/2:4)
@@ -5017,6 +5041,9 @@ footnotes:
 
 כל העולמות הם במקום החלל ההוא שנצטמצם
 ובמקום החלל ההוא, האציל וברא, ויצר ועשה כל העולמות כולם.
+
+
+4. All the worlds are in that contracted space, and in that space, He emanated, created, formed, and made all the worlds.
 
 
 ###### Talmud Eser HaSefirot, Section I 2:5
@@ -5029,6 +5056,9 @@ footnotes:
 
 footnotes:
 ¹ שער מאמרי רז"ל שבת ד"ה ולהבין.
+
+
+5. Before the contraction, He and His name were one, and no intellect could comprehend Him. * Gate of the sayings of our Sages, Shabbat, regarding 'and to understand'. Prior to these four worlds, there was the Infinite, He is One and His name is One, in a wondrous and concealed unity, for there is no power, even in the closest angels to Him, and they have no understanding of the Infinite, for there is no created intellect that can comprehend Him, as He has no place, boundary, or name.
 
 
 

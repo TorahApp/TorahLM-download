@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat Emet (Segments: 4786, License: CC-BY-NC)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology; Rabbi Dr. David Mevorach Seidenberg, from "Kabbalah and Ecology" (Segments: 90)
+Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology; Rabbi Dr. David Mevorach Seidenberg, from "Kabbalah and Ecology" (Segments: 89)
 
 
 ## Remez 1
@@ -32643,9 +32643,6 @@ R' Shim'on ben Lakish said, "Pinhas is Eliahu. The Holy One, Blessed be He, said
 
 
 **פרשת מסעי**
-
-
-Parashat Masei
 
 
 ###### Yalkut Shimoni on Torah 786:16

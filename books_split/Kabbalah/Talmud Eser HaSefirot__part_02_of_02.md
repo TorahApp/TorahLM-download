@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Jerusalem, 1956-1966 (Segments: 9919, License: Public Domain)
 
-Version (En): The Sefaria Sulam, 2023 (Segments: 443)
+Version (En): The Sefaria Sulam, 2023; Sefaria Community Translation (Segments: 454)
 
 # Talmud Eser HaSefirot — part 2 of 2
 
@@ -8080,6 +8080,9 @@ footnotes:
 
 
 ובחי' הב' היא, כי אחר שנתקן פרצוף רחל עצמו, ע"י הצדקה ומתנות לאביונים. עוד צריך הארה שתתקיים בה, בסוד המוחין עצמן שלו המתלבשין תוך פרצוף י"ס שלה בעת הדורמיטא, כנודע. וצריך שתתקיים הארה הנזכרת במוחין שלה כל הימים ההם הנקרא פורים וישאר קיימת שם אף גם אם יסתלקו המוחין דאו"א אחר הדורמיטא ותחזור פב"פ ועכ"ז תשאר הארת המוחין ההם קיימים במוחין שלה, ולא יסתלקו לגמרי, כבשאר הזמנים, כנ"ל, וענין זה תלוי בקיום מצוה אחרת, והיא לעשות סעודת פורים משתה ושמחה.
+
+
+And the second aspect is that after the face (*partzuf*) itself of Rachel is rectified through the charity and gifts to the poor, there still needs to an enlightenment occurring within her, in the secret of its actual minds that are clothed within the face of her ten emanations at the time of slumber, as is known. So it is necessary for this enlightenment in her minds just mentioned to remain for all of these days called Purim, and to remain in existence there even if the minds of Father and Mother (*Abba veIma*) depart after the slumber and return to being face to face. But even with all of this, the enlightenment of those minds must remain in existence in her minds and not completely depart as at other times, as mentioned above. But this matter is dependent upon fulfillment of another commandment, and that is to have a Purim meal, a party and a joyous occasion.
 
 
 ###### Talmud Eser HaSefirot, Section XV 224

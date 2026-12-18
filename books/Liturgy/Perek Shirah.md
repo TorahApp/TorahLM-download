@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He):  Perek Shirah (Segments: 103, License: unknown)
 
-Version (En):  Perek Shirah, translation and adaptation by Aharon N. Varady and Rabbi Natan Slifkin (Segments: 100)
+Version (En):  Perek Shirah, translation and adaptation by Aharon N. Varady and Rabbi Natan Slifkin; Sefaria Community Translation (Segments: 103)
 
 
 ## Introductory Text
@@ -1150,6 +1150,9 @@ The Dogs are saying, “Come, let us worship and bow down; let us kneel before Y
 **בַּקָּשָׁה לְאַחַר אֲמִירַת פֶּרֶק שִׁירָה**
 
 
+After reciting the chapter of Shirah:
+
+
 ###### Perek Shirah, Concluding Prayer 2
 
 [https://torahapp.org/share/book/Perek%20Shirah/s/Concluding%20Prayer/r/2](https://torahapp.org/share/book/Perek%20Shirah/s/Concluding%20Prayer/r/2)
@@ -1158,10 +1161,16 @@ The Dogs are saying, “Come, let us worship and bow down; let us kneel before Y
 רִבּוֹן כֹּל הָעוֹלָמִים, יְהִי רָצוֹן מִלְּפָנֶיךָ יי אֱלֹהַי וֶאֱלֹהֵי אֲבוֹתַי, שֶׁבִּזְכוּת "פֶּרֶק שִׁירָה שֶׁקָּרָאתִי, שֶׁהוּא שִׁירַת הַדּוֹמֵם הַצּוֹמֵחַ וְהַחַי, וְהַמַּלְאָכִים הַמְּמֻנִּים עֲלֵיהֶם מֵאֵת ד' יִתְבָּרֵךְ, שֶׁתְּהֵא אֲמִירָתוֹ כְּהַקְרָבַת קָרְבָּן עַל גַּבֵּי הַמִּזְבֵּחַ. שֶׁתְּהֵא שָׁעָה זוּ שְׁעַת רַחֲמִים, שְׁעַת הַקְשָׁבָה, שְׁעַת הַאֲזָנָה, וְנִקְרָאֲךָ וּתְעַנִּינוּ, נַעְתִּיר לְךָ וְהֵעָתֵר לָנוּ.
 
 
+Master of all worlds, may it be Your will before You, Lord my God and the God of my ancestors, that in the merit of "the chapter of Shirah" that I have recited – which is the song of the mute, the growing, and the living, and the appointed angels over them from the blessed God – may its recitation be like bringing an offering upon the altar. May this moment be a time of mercy, a time of heeding, a time of listening, and may You be called upon and answer us. We implore You and beseech You to hear our plea....
+
+
 ###### Perek Shirah, Concluding Prayer 3
 
 [https://torahapp.org/share/book/Perek%20Shirah/s/Concluding%20Prayer/r/3](https://torahapp.org/share/book/Perek%20Shirah/s/Concluding%20Prayer/r/3)
 
 
 שֶׁתִּהְיֶה עוֹלָה לְפָנֶיךָ אֲמִירַת פֶּרֶק שִׁירָה כְּאִלּוּ הִשַּׂגְנוּ כֹּל הַסּוֹדוֹת הַנִּפְלָאוֹת וְהַנּוֹרָאוֹת אֲשֶׁר הֵם חֲתוּמִים בּוֹ בְּכֹל תְּנָאָיו. הַחְזִירֵנוּ בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶיךָ, וְנִזְכֶּה לְמָקוֹם שֶׁהַנְּפָשׁוֹת הָרוּחוֹת וְהַנְשָׁמוֹת נֶחְצָבוֹת מִשַּׁם, וּכְאִלּוּ עָשִׂינוּ כֹּל אַשֵּׁר מוּטָל עָלֵינוּ לְהַשִּׂיג, בֵּין בְּגִלְגּוּל זֶה בֵּין בְּגִלְגּוּלִים אֲחֵרִים, וּמַלֵּא כֹּל מִשְׁאֲלוֹת לִבֵּנוּ לְטוֹבָה (כָּאן יוֹסִיף בִּפְרָטִיּוּת מַה שֶׁנִּצְרַךְ) וְתִשְׁלַח בְּרָכָה הַצְלָחָה וְהַרְוָחָה בְּכֹל מֵעֲשֵׂה יָדֵינוּ, וְנִזְכֶּה לְשׁוֹרֵר לַעֲתִיד לָבוֹא, וְתַשִּׁיב שְׁכִינָתְךָ לְעִיר קָדְשְׁךָ בִּמְהֵרָה בְּיָמֵינוּ אָמֵן. (מעובד מהרב רבי מרדכי גרוס שליט"א)
+
+
+May the recitation of the chapter of Shirah be presented before You as if we had comprehended all the wondrous and awe-inspiring secrets sealed within it, in all its details. Return us in complete repentance before You, and may we merit a place where the soaring souls and spirits are stationed, as if we have accomplished all that is incumbent upon us to achieve, whether in this reincarnation or in subsequent ones. Fulfill all the desires of our hearts for good (here add specific requests as needed), and send blessings, success, and tranquility in all the works of our hands. May we merit to rule in the future, and may You swiftly restore Your divine presence to Your holy city. Amen. (Adapted from Rabbi Mordechai Gross, shlita)
 

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 489, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 3)
+Version (En): Sefaria Community Translation (Segments: 1)
 
 
 ## Daf 1a
@@ -29,18 +29,12 @@ Version (En): Sefaria Community Translation (Segments: 3)
 (דף ב.) **מאימתי** קורין את שמע בערבין משעה שהכהנים נכנסין לאכול בתרומתן עד סוף האשמורה הראשונה דברי ר' אליעזר וחכמים אומרים עד חצות רבן גמליאל אומר עד שיעלה עמוד השחר:
 
 
-De kioma horo oni legas la Ŝema-legaĵon en la vesperoj? Ekde la horo kiam la pastroj venas por manĝi sian terumon ĝis la unua deĵoro. Tiel diras Rabeno Eliezero. Kaj la Saĝuloj diras: Ĝis meznokto. Rabeno Gamlielo diras: Ĝis tagiĝo.
-
-
 ###### Rif Berakhot 1a:2
 
 [https://torahapp.org/share/book/Rif%20Berakhot/r/1a:2](https://torahapp.org/share/book/Rif%20Berakhot/r/1a:2)
 
 
 **גמ'** (דף ב:) תנו רבנן מאימתי מתחילין לקרות קריאת שמע בערבין משעה שבני אדם נכנסין לאכול פתן בערבי שבתות דברי ר"מ וחכמים אומרים משעה שהכהנים זכאין לאכול בתרומתן
-
-
-La rabenoj instruis [en barajto]: De kioma horo oni komencas legi la Ŝema-legaĵon en la vesperoj? Ekde la horo kiam homoj venas por manĝi sian panon vendrede. Tiel diras Rabeno Meiro. Kaj la Saĝuloj diras: Ekde la horo kiam la pastroj rajtas manĝi sian terumon.
 
 
 

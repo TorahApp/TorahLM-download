@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Even HaEzer, Vilna, 1923 (Segments: 6005, License: Public Domain)
 
-Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 137)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 136)
 
 # Tur — part 2 of 2
 

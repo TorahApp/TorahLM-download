@@ -16,6 +16,8 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Seder Olam Zuta, Rabbi M. Grossberg. London, 1910 (Segments: 10, License: Public Domain)
 
+Version (En): Sefaria Community Translation (Segments: 1)
+
 
 ## Chapter 1
 
@@ -47,6 +49,9 @@ Version (He): Seder Olam Zuta, Rabbi M. Grossberg. London, 1910 (Segments: 10, L
 
 
 שם חיה עד שנולד ארפכשד מאה שנה. שנתים אחר המבול. היא שנת אלף תרנ״ח ליצירה וכל ימיו של שם שש מאות שנה. ארפכשד חיה עד שנולד שלח שלשים וחמש שנה. היא שנת אלף תרצ״ג ליצירה וכל ימיו שמונה ושלשים וארבע מאות שנה. שלח חיה שלשים שנה עד שנולד עבר. היא שנת אלף תשכ״ג ליצירה וכל ימיו שלש ושלשים וארבע מאות שנה. עבר חיה עד שנולד פלג ארבע ושלשים שנה. היא שנת אלף תשנ״ז ליצירה. ותפש בית המדרש וישיבה והוא אבי כל בני עבר וכל ימיו ארבע וששים וארבע מאות שנה. פלג חיה עד שנולד רעו שלשים שנה. היא שנת אלף תשפ״ז ליצירה ושני חייו מאתים ושלשים ותשע שנה. רעו חיה עד שנולד שרוג שלשים ושתים שנה. היא שנת אלף תתי״ט ליצירה ושני חייו תשע ושלשים ומאתים שנה. שרוג חיה עד שנולד נחור שלשים שנה. היא שנת אלף תתמ״ט ליצירה ושני חייו שלשים שנה ומאתים שנה. נחור חיה עד שנולד תרח תשע ועשרים שנה. היא שנת אלף תתע״ח ליצירה ושני חייו שמונה וארבעים ומאה שנה. תרח חיה עד שנולד אברהם אבינו ע׳ שנה. היא שנת אלף תתקמ״ח ליצירה ושני חייו מאתים וחמש שנים. היא שנת ב׳ אלפים פ״ג ליצירה. הרי עשרה דורות.
+
+
+Shem (son of Noah) lived until Arpachshad was born, a hundred years. Two years after the flood. He lived 600 years, and all the days of Shem were 600 years. Arpachshad lived until Shelah was born, 135 years. He lived 438 years, and all the days of Arpachshad were 438 years. Shelah lived until Eber was born, 130 years. He lived 433 years, and all the days of Shelah were 433 years. Eber lived until Peleg was born, 34 years. He lived 464 years, and all the days of Eber were 464 years. Peleg lived until Reu was born, 30 years. He lived 239 years, and all the days of Peleg were 239 years. Reu lived until Serug was born, 32 years. He lived 239 years and 342 years. Serug lived until Nahor was born, 30 years. He lived 230 years and 132 years. Nahor lived until Terah was born, 29 years. He lived 148 years and 79 years. Terah lived until Abraham was born, 70 years. He lived 205 years and 148 years. It is the year 2008 (according to the Jewish calendar). Thus, there were ten generations.
 
 
 

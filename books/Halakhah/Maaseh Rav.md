@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Wikisource (Segments: 250, License: CC-BY-SA)
 
-Version (En): Sefaria Community Translation (Segments: 78)
+Version (En): Sefaria Community Translation (Segments: 77)
 
 
 ## Siman 1
@@ -503,9 +503,6 @@ One should daven communally and skip like was written in Shulchan Aruch. And on 
 
 
 יש לענות אמן כששומע הברכה אפי' אחר יוצר אור באיזה אמן שירצה חוץ לאחר שפתח בשירה חדשה:
-
-
-One is able to answer 'Amen' when he hears the blessing even after 'Yotzer Ohr' to whichever 'Amen' he desires except for after 'Shira Chadasha' (prior to Shemonah Esrei) is begun.
 
 
 

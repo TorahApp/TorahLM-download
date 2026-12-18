@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Even HaEzer, Vilna, 1923 (Segments: 6005, License: Public Domain)
 
-Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 137)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 136)
 
 
 ## Orach Chayim
@@ -3993,9 +3993,6 @@ We do not begin to occupy ourselves with the bread (matzah) on the fourteenth [o
 
 
 מותר לחרוך ב' שבלים ביחד ולא חיישינן שמא יצאו מים מאחת לחבירתה ותחמיץ דהוה ליה מי פירות ואין מחמיצין הלכך ותיקא שהוא תבשיל העשוי משמן ומלח עם קמח שרי אבל העשוי ממים ומלח עם קמח אסור: אין מוללין הקדירות פירוש שנותנין קמח בתוך המאכל להקפותו בין אם יתן הקמח תחלה בין אם יתן החומץ תחלה ואפי' בקמחא דאבישונא שהוא קמח העשוי מקליות שנתייבשו בתנור ואין מחמיצין אפ"ה אסור דחיישינן שמא לא נתייבשו כל צרכן ומחמיצין אבל במצה אפויה וטחונה מותר ולא חיישינן דילמא אתי לאחלופי בקמח וכן בקמח עדשים ושאר קטניות שרי שאינו מחמיץ ורי"ף וכן א"א ז"ל כתבו סתמא להיתרא במצה אפויה ובגמרא קאמר דאפי' במצה אפויה אסור היכא דאיכא עבדי שמזלזלין במצות או כיוצא בזה דאיכא למיחש דאתי לשרויי אף בקמחא:
-
-
-Tur, Orach Chayim 463
 
 
 ###### Tur, Orach Chayim 464:1

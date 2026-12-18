@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Tur Orach Chaim, Vilna, 1923 (Segments: 12548, License: Public Domain)
 
-Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 10)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 9)
 
 # Bach — part 5 of 5
 
