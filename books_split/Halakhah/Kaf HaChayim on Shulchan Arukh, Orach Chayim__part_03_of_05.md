@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Kol Yaakov References (Segments: 29972, License: unknown)
 
-Version (En): Sefaria Community Translation (Segments: 33)
+Version (En): Sefaria Community Translation (Segments: 14)
 
 # Kaf HaChayim on Shulchan Arukh, Orach Chayim — part 3 of 5
 

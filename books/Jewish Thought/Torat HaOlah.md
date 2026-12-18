@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat HaOlah, based on Prague, 1570 and Lemberg, 1858 editions  (Segments: 1610, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 27)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 27)
 
 
 ## Author's Introduction

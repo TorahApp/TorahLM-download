@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Turin National University Library, Turin, Italy Ms. A II 29 (Segments: 1772, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 505)
+Version (En): Rabbi Mark Greenspan, 2023; Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 505)
 
 
 ## Introduction

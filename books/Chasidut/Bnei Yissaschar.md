@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Bnei Yisaschar, Piotrkow 1883 (Segments: 2100, License: Public Domain)
 
-Version (En): The Yeshiva (Segments: 19)
+Version (En): Sefaria Community Translation; Ami Silver, 2020; The Yeshiva (Segments: 19)
 
 
 ## Introduction

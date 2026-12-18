@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 1343, License: Public Domain)
 
-Version (En): Tanslation by Rabbi Ephraim Piekarski (Segments: 499)
+Version (En): Tanslation by Rabbi Ephraim Piekarski; Sefaria Community Translation (Segments: 499)
 
 # Tosafot on Bava Batra — part 1 of 2
 

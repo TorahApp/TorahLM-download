@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): New York, 1952 (Segments: 838, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 3)
-
 
 ## Daf 2a
 
@@ -29,9 +27,6 @@ Version (En): Sefaria Community Translation (Segments: 3)
 במשנה האשה נקנית בשלש דרכים הכא קתני האשה בה"א ומעשה קודם המנין ובאתרוג שוה לאילן בג' דרכים, וגבי זב הקדים המעשה למנין בז' דרכים בודקים הזב ולא הקפיד התנא לשנות בסיגנון אחד אלא כמו שהיתה משנתו שגורה בפיו.
 
 
-Traducción Literal por Jaim Yoel ben Avraham "En la Mishná donde se dice 'la mujer se adquiere de tres maneras', aquí se menciona a la mujer con el artículo 'ha' (la), y un acto precede al recuento, y en el caso del etrog que equivale a un árbol en tres maneras, y en el caso del zav (inmundo por flujo seminal) se antepone el acto al recuento en siete maneras, examinamos al zav y no fue exigente el Tana a cambiar en un solo estilo, sino que como su Mishná estaba arraigada en su boca, así la dijo."
-
-
 ###### Tosafot HaRosh on Kiddushin 2a:2
 
 [https://torahapp.org/share/book/Tosafot%20HaRosh%20on%20Kiddushin/r/2a:2](https://torahapp.org/share/book/Tosafot%20HaRosh%20on%20Kiddushin/r/2a:2)
@@ -40,18 +35,12 @@ Traducción Literal por Jaim Yoel ben Avraham "En la Mishná donde se dice 'la m
 ובמס' עדיות תני לה גבי חומרי ב"ה וקולי ב"ש דאם נתקדשה בפחות מדינר הויא לב"ה אשת איש ולב"ש פנויה ואע"ג דאם קבלה קידושין מאחר הוי ב"ש לחומרא מיהו התם לא איתשיל אלא לענין קידושין הרא' כדאמרי' ביומא כי איתשיל לענין עוג מלך הבשן איתשיל:
 
 
-"En el tratado 'Eduyot se enseña con respecto a la materia de Beit Shammai y Beit Hillel que si se casó con menos de un dinar, para Beit Shammai es una mujer casada y para Beit Hillel es soltera. Y aunque si ella aceptó un kiddushin de otro, según Beit Shammai es riguroso considerarla casada, sin embargo, allí (en otro contexto) se anuló solo con respecto al kiddushin, como se dice en Yoma, que se anula con respecto a Og, rey de Bashán, se anula."
-
-
 ###### Tosafot HaRosh on Kiddushin 2a:3
 
 [https://torahapp.org/share/book/Tosafot%20HaRosh%20on%20Kiddushin/r/2a:3](https://torahapp.org/share/book/Tosafot%20HaRosh%20on%20Kiddushin/r/2a:3)
 
 
 בפרוטה ובשוה פרוטה תימא דלא ה"ל למי' אלא בשוה פרוטה כדתנן בהזהב גבי ה' פרוטות הן דקתני ההודאה בשוה פרוטה והאשה מתקדשת בשוה פרוטה ופרוטה ל"ל למיתני דכיון דמתקדשת בשוה פרוטה כ"ש בפרוטה שלמה. וי"ל משום דתנא כאן בכסף מפ' באיזה כסף דינר לב"ש ופרוטה לב"ה ולפי שלא נטעה לומר כסף דוקא משום דילפי' קיחה קיחה משדה עפרון דכתיב ביה כסף מפ' דשוה כסף ככסף, וא"ת מנ"ל דש ה כסף ככסף דהא לקמן מיבעיא לן קרא גבי עבד עברי ישיב גאולתו לרבות שוה כסף ככסף ובפדיון הבן נמי כתיב כסף ואמרי' לקמן רב כהנא שקל סודרא בפדיון הבן וכן בהקדש נמי כתיב ונתן הכסף וקם לו ותנן בערכין בפ' המקדיש שדהו שהקדש נפדה בכסף ובשוה כסף מנ"ל דשוה כסף ככסף ומיהא בפדיון הבן ניחא דבפ"ק דשבועות ובפ' יש בכור דריש כלל ופרט וכלל לרבות כל דבר המטלטל וגופו ממון ובהקדשות נמי (אי) אפשר דדרשינן כלל ופרט וכלל דהא אין הקדש נפדה בקרקע כדאמרינן בפ' הזהב הרי אמרו אין הקדש מתחלל על הקרקע דרח' אמר ונתן הכסף וקם לו. ולקמן נמי אמרינן אין פודין הקדשות בשכר ובפ' יש בכור תנן ולא בהקדשות ומפ' בגמ' ולא הקדשות בכולן פי' בשטר ובקרקע אבל הכא גבי קידושין מנ"ל דשוה כסף ככסף וכן גבי ערכין דכתיב ביה ככף ואמרינן במס' ערכין דשוה כסף ככסף וי"ל דבכל דוכתא ילפי' מעבד עברי דרבי ביה קרא שוה כסף וה"ה בכל דוכתא דכתיב ביה כסף והא דאצטריך כלל ופרט וכלל גבי פדיון הבן והקדשות לא לרבות שוה כסף אלא למעט קרקעות ושטרות שאין פודין בהם והא דמבעיא לן גבי ניזקין ישיב לרבות שוה כסף ככסף בפ"ק דב"ק היינו טעמא לפי שמצינו שהקפיד הכתוב לענין מיטב ס"ד נמי דכסף דוקא וגבי עבד עברי ומי איצטריך דלא (תימא) מצי יליף מניזקי' [דה"א] כי מקני בקרקע ליבעי מיסב:
-
-
-"En una prutah y en el valor de una prutah, se podría decir que uno sólo debe decir 'en el valor de una prutah', como aprendimos en el caso del oro, donde dice 'cinco prutot', y menciona explícitamente 'el reconocimiento en el valor de una prutah', y una mujer es consagrada con el valor de una prutah, y es innecesario mencionar una sola prutah, ya que si ella es consagrada con el valor de una prutah, mucho más con una prutah completa. Y uno podría sugerir que esto es porque se dijo aquí acerca de 'dinero de plata', implicando cualquier tipo de plata, un dinar para Beit Shammai y una prutah para Beit Hillel. Y como no dijo explícitamente 'plata' solamente, es porque se infiere de la adquisición del campo de Efrón, donde está escrito 'dinero de plata', lo que significa que 'dinero de plata' es equivalente a 'plata'. Y podrías preguntar, '¿De dónde sabemos que 'dinero de plata' es equivalente a 'plata', ya que más tarde no estamos seguros acerca del versículo sobre un esclavo hebreo, 'él restaurará su redención', para incluir 'el valor de la plata como plata'? Y en la redención de un hijo, también está escrito 'plata', y decimos más tarde que Rav Kahana pagó un sudar por la redención de un hijo, y de la misma manera en el caso de una dedicación, está escrito 'y él dará el dinero y será suyo', y aprendimos en 'Arakin en el capítulo de aquel que dedica su campo' que una dedicación se redime con plata y el valor de la plata. ¿De dónde sabemos que 'el valor de la plata' es equivalente a 'plata'? Y al menos en la redención de un hijo, es satisfactorio, porque al comienzo de Shevuot y en el capítulo 'Yesh Bejor' derivamos un principio general, un caso particular y un principio general para incluir todo objeto movible cuya sustancia es dinero. Y En las consagraciones también es posible derivar un principio general, un caso particular y un principio general, ya que una consagración no se redime con tierra, como decimos en el capítulo del oro, “dijeron, una consagración no se vuelve impura por la tierra”, porque Rava dijo, “y él dará el dinero y será suyo”. Y más adelante también decimos que las consagraciones no se redimen con salarios, y en el capítulo “Yesh Bechor” aprendimos “no en las consagraciones”, y se explica en la Guemará “no en las consagraciones en todos los casos”, es decir, por un documento o tierra, pero aquí, en el caso de una consagración, ¿de dónde sabemos que “el valor de la plata” es equivalente a “plata”? Y lo mismo en “Arakin”, donde está escrito “como plata”, y decimos en el tratado “Arakin” que “el valor de la plata” es equivalente a “plata”. Y se podría sugerir que en todos los casos se infiere del esclavo hebreo, donde el versículo dice "el valor de la plata", y lo mismo en todos los casos donde está escrito "plata". Y la razón por la que necesitábamos un principio general, un caso particular y un principio general en el caso de la redención de un hijo y las dedicaciones no es para incluir "el valor de la plata", sino para excluir las tierras y los documentos, que no pueden ser redimidos con ellos. Y la razón por la que no estamos seguros acerca del versículo sobre los daños, "deberá restituir", para incluir "el valor de la plata como plata" en el comienzo de Baba Kamma, es porque encontramos que la escritura era particular acerca de lo mejor, por lo que tal vez se refiere específicamente a la plata. Y en el caso de un esclavo hebreo, ¿por qué es necesario, ya que no puede inferirse de los daños, porque para una adquisición de tierras, se requiere una escritura?"
 
 
 ###### Tosafot HaRosh on Kiddushin 2a:4

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Zohar with Sulam commentary, Jerusalem 1945 (Segments: 20697, License: unknown)
 
-Version (En): The Sefaria Sulam, 2023 (Segments: 1487)
+Version (En): The Sefaria Sulam, 2023; Sefaria Community Translation (Segments: 1473)
 
 # Sulam on Zohar — part 4 of 5
 
@@ -18554,9 +18554,6 @@ Rabbi Yehuda said, etc.: Certainly the Holy One, Blessed Be He, always watches o
 **ת״ח בלק חכים וכו׳:** בוא וראה, בלק חכם היה, וגדול המכשפים היה במעשי ידיו, יותר מן בלעם. וכך למדתי, כל מה שרוצה האדם בעולם הזה בעבודת הקב״ה, צריך לעורר במעשה שלמטה. כי במעשה שלמטה מתעורר המעשה למעלה. ומעשה זה, שלמטה, צריך להיות בקדושה. וכבר העמידוהו. ובמקום שאין מעשה יש דבור, ובדבור הפה תלוי, לעורר המעשה למעלה. וכמו שצריכים לעורר קדושה עליונה במעשה ובדבור, כך אלו הבאים מצד הטומאה, צריכים לעורר הצד שלהם, במעשה ובדבור פה.
 
 
-Ven y mira, Balak era sabio, etc.: Ven y mira, Balak era sabio y era el más grande de los hechiceros en sus obras manuales, más que Balaam. Y así aprendí que todo lo que el hombre quiere en este mundo en el servicio del Santo, Bendito Sea, necesita ser despertado por una acción abajo. Porque por la acción abajo se despierta la acción arriba. Y esta acción de abajo necesita ser en santidad. Y ya lo establecieron. Y en el lugar donde no hay acción, hay palabra, y la palabra de la boca depende de despertar la acción arriba. Y así como necesitamos despertar la santidad suprema con acción y palabra, así también aquellos que vienen del lado de la impureza necesitan despertar su lado con acción y palabra de la boca.
-
-
 ###### Sulam on Zohar, Bechukotai 6:1
 
 [https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Bechukotai/r/6:1](https://torahapp.org/share/book/Sulam%20on%20Zohar/s/Bechukotai/r/6:1)
@@ -18640,9 +18637,6 @@ Like this example, "And God came to Laban the Aramean," etc.: Like this, "And Go
 
 
 **וע״ד בכלהו כתיב וכו׳:** וע״כ בכולם כתוב אלהים, ולא הויה, שכתוב, ויבא אלהים אל בלעם. ויבא אלהים אל לבן. ויבא אלהים אל אבימלך. שאלהים פירושו הממונה הנ״ל, הוא בא אליהם ולא הם אליו. כי אין לממונים האלו מקום מוכן. ואם תאמר, הרי כתוב אלהים. ואיך נאמר, שהוא סטרא אחרא. ומשיב, אלא שם הזה אלהים הוא משותף לכל, ואפילו עבודה זרה נקרא גם כן אלהים, דהיינו אלהים אחרים. ובכלל אלהים אחרים הם ממונים האלו, וכיון שהם בכלל זה, על כן נקראים כך, בשם אלהים. ואותו רשע היה אמר בכשפים וקרא אותו ובא אליו. ומשום כך כתוב, לינו פה הלילה והשיבותי אתכם דבר כאשר ידבר הוי״ה אלי. ולא כתוב אלהים. כי אותו רשע היה משבח עצמו, ואמר הוי״ה, שהרי לא כתוב בו, אלא, ויבא אלהים.
-
-
-Y por lo tanto, en todos ellos está escrito, etc.: Y por lo tanto, en todos ellos está escrito "Elohim", y no "HaShem", como está escrito: "Y vino Elohim a Bil'am", "Y vino Elohim a Labán", "Y vino Elohim a Abimelec". Porque "Elohim" se refiere al ángel designado mencionado anteriormente, él viene a ellos y no ellos a él. Porque estos ángeles designados no tienen un lugar preparado. Y si dices, ¿no está escrito "Elohim"? ¿Y cómo podemos decir que es el lado opuesto? Y responde: Sino que este nombre "Elohim" es común a todos, y incluso la idolatría se llama también "Elohim", es decir, "dioses ajenos". Y dentro de los "dioses ajenos" están estos ángeles designados, y como están incluidos en esto, por lo tanto se llaman así, con el nombre de "Elohim". Y ese malvado decía con hechizos y lo llamaba y venía a él. Y por eso está escrito: "Pasad la noche aquí y os responderé la palabra que HaShem me habla". Y no está escrito "Elohim". Porque ese malvado se alababa a sí mismo y decía "HaShem", ya que no está escrito allí, sino "Y vino Elohim".
 
 
 ###### Sulam on Zohar, Bechukotai 14:1
@@ -26818,9 +26812,6 @@ They walked all that... They walked all that day. When night fell, they went up 
 
 
 **שמע ר' יוסי** וכו': שמע ר"י ושמח. בא אל ר' אלעזר, א"ל רבי אלעזר. נכנס, כי הקב"ה הקדים אותנו ביום הזה לעשות לנו נסים. נכנסו. כיון שנכנסו ראו שני בני אדם שהיו עוסקים בתורה. א"ר אלעזר מה יקר חסדך אלקים ובני אדם בצל כנפיך יחסיון. קמו אלו. וישבו כולם ושמחו כולם. א"ר אלעזר, מה יקר חסדך אלקים שמצאתי אתכם. חסד עשה לנו הקב"ה במקום הזה. עתה הדליקו הנרות. כלומר שיאמרו דברי תורה להעלות מ"ן להדליק ספירות המלכות מאמא. כמו שאמרו לעיל.
-
-
-Rabí Yosei escuchó... Rabí Yosei escuchó y se alegró. Fue a Rabí Elazar y le dijo: Rabí Elazar dijo: Entramos, porque el Santo, Bendito Sea, nos ha precedido en este día para hacer milagros para nosotros. Entraron. Tan pronto como entraron, vieron a dos hombres que estaban ocupados en la Torá. Rabí Elazar dijo: ¡Cuán precioso es tu bondad, Dios! Y los hijos de los hombres se refugian a la sombra de tus alas. Aquellos se levantaron y todos se sentaron y se alegraron. Rabí Elazar dijo: ¡Cuán precioso es tu bondad, Dios, que os he encontrado! El Santo, Bendito Sea, nos ha hecho un favor en este lugar. Ahora encended las velas, es decir, que digan palabras de la Torá para elevar MAN y encender las sefirot de Maljut desde la Madre, como dijeron anteriormente.
 
 
 ###### Sulam on Zohar, Beha'alotcha 22:1

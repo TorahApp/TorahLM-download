@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ibn Ezra on Proverbs -- Daat (Segments: 1349, License: Public Domain)
 
-Version (En): Ibn Ezra on Proverbs -- Daat (Segments: 20)
+Version (En): Sefaria Community Translation; Ibn Ezra on Proverbs -- Daat (Segments: 20)
 
 
 ## Chapter 1

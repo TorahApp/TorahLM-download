@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sefer HaYashar, Livorno 1870 (Segments: 308, License: Public Domain)
 
-Version (En): Sefer ha-Yashar,  trans. Edward B.M. Browne, New York, 1876 (Segments: 305)
+Version (En): Sefer ha-Yashar,  trans. Edward B.M. Browne, New York, 1876; Sefer ha-Yashar sacred text translation (Segments: 305)
 
 
 ## Introduction

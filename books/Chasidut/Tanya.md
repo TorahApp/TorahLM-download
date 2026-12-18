@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Kehot Publication Society (Segments: 1623, License: CC-BY-NC)
 
-Version (En): Kehot Publication Society (English Translation) (Segments: 1623)
+Version (En): Kehot Publication Society (English Translation); steinzaltz (Segments: 1623)
 
 
 ## Part I; Likkutei Amarim

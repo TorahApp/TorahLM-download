@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Chovat HaTalmidim, Warsaw 1932 (Segments: 362, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 252)
+Version (En): Sefaria Edition 2021, Translated by Rabbi Francis Nataf.; Sefaria Community Translation (Segments: 252)
 
 
 ## Introduction

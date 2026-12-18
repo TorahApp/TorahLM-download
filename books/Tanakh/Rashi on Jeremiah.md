@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sefaria vocalized edition (Segments: 1392, License: unknown)
 
-Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. Rosenberg (Segments: 1356)
+Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. Rosenberg; Sefaria Community Translation (Segments: 1356)
 
 
 ## Chapter 1

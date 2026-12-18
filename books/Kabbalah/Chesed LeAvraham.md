@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Chesed le-Avraham -- grimoar (Segments: 1349, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 405)
+Version (En): Sefaria Community Translation; chat gpt (Segments: 403)
 
 
 ## Introduction
@@ -8435,18 +8435,12 @@ And you should know that Abraham and Nahor were brothers, and Isaac the son of A
 נהר כה - בגלגול קצת תנאים וצדיקים זלה"ה:
 
 
-NAHAR 25 - Les GUILGOULIM de quelques TANAÏM et TSADIKIM que leur souvenir soit une bénédiction éternellement
-
-
 ###### Chesed LeAvraham, Even Shetiya 5:25:2
 
 [https://torahapp.org/share/book/Chesed%20LeAvraham/s/Even%20Shetiya/r/5:25:2](https://torahapp.org/share/book/Chesed%20LeAvraham/s/Even%20Shetiya/r/5:25:2)
 
 
 דע כי יוכבד היתה גלגול חוה, ואולי כי גם עמרם גלגולו של אדם הראשון, ולכן פירש מאשתו ק"ל שנה ואח"כ הוליד משה, שהם כנגד ק"ל שנה שנולדו כל אותם הניצוצות, ואחר שנשלמו נולד משה שהוא שת. ודע כי ראובן היה גלגול קין ולא נתקן, וביתרו נתגלגלה נשמתו ונתקן. ודע כי בלעם הוא הרע של הבל ומשה הוא הטוב של הבל, ולזה כשתסיר כמנין הב"ל ממש"ה ישאר קר"ח, כי בהבל לא היו אלא ל"ז ניצוצות טובות ונתקנו במשה, ואותם הש"ח רעות [היו קר"ח]. וכן יתרו הוא הטוב של קין ובלק הוא הרע של קין. וכן עמלק הוא הרע של קין. וגם כן בישראל היו ב' מינים, כי ישראל היו סוד כללות משה הבא מן הבל, וערב רב שבו הם מן קין. ודע כי יתרו נשמת קין, ושמואל רוח קין, ונדב ואביהו הם נפש ורוח, ושניהם נתלבשו בשמואל. ודע כי סוד אברהם הוא סוד אדם הראשון שעבד ע"ז, ולכן נתגלגל בטיפת תרח העובד ע"ז לכפר עליו, ותרח הוא משורש נשמת אברהם בנו והיה בחינת פסולת של שורש נשמת אברהם, ולכן נתגלגל הדבר להתקן על ידו. ודע כי גלגול תרח ואשתו שהם אביו ואמו של אברהם נתגלגלו באיוב ואשתו, כי אמו של אברהם אמתלאי בת כרנבו נתגלגלה בדינה בת לאה ונשאת לאיוב:
-
-
-Sache que YOKHEVED était le GUILGOUL de HAVAH et peut-être qu’aussi AMRAM était le GUILGOUL d’ADAM haRICHON et c’est la raison pour laquelle il s’est séparé de sa femme 130 ans et ensuite il a donné naissance à MOCHE en correspondance avec les 130 années durant lesquelles ont été créées les NITSOTSOT et à l’issue, est né MOCHE qui est CHET. Et sache que REOUVEN était GUILGOUL de KAÏN et n’a pas été réparé et sa NECHAMAH s’est réincarnée dans YITRO et elle a été réparée. Et sache que BILAAM est le côté mauvais d’HEVEL et MOCHE est le bon côté de HEVEL et c’est ainsi que quand tu soustrais la valeur de HEVEL (37) de celle de MOCHE (345), il reste KORAH (308) car en HEVEL, il n’y avait que 37 NITSOTSOT TOVOT et elles ont été réparées en MOCHE et les 308 mauvaises étaient celle de KORAH. Et de même YITRO est le bon côté de KAÏN et BALAK est le côté mauvais de KAÏN. Et de même AMALEK est le mauvais côté de KAÏN. Et aussi parmi les HEBREUX, il y avait deux catégories car ISRAEL est le secret de la KLALOUT (collectif) de MOCHE qui vient d’HEVEL et le EREV RAV est issu de KAÏN. Et sache que YITRO est la NECHAMAH de KAÏN et CHEMOUEL, le ROUAH de KAÏN et NADV et AVIHOU sont respectivement le NEFECH et le ROUAH et les deux se sont habillés dans l’âme de CHMOUEL. Et sache que le secret d’AVRAHAM est le secret d’ADAM haRICHON qui a pratiqué l’idolâtrie et c’est la raison pour laquelle une infime partie s’est réincarnée dans TERAH qui était un idolâtre pour expier sa faute et TERAH était de la racine de la NECHAMAH d’AVRAHAM et ils se sont réincarnés dans IYOV et dans sa femme car la mère d’AVRAHAM s’appelait AMTALAÏ BAT KARNEBO et elle s’est réincarnée dans DINAH bat LEAH qui s’est mariée avec IYOV.
 
 
 ###### Chesed LeAvraham, Even Shetiya 5:25:3

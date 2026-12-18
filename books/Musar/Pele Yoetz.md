@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat Emet (Segments: 1777, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 118)
+Version (En): Sefaria Community Translation; itorah.com/pele-yoetz (Segments: 118)
 
 
 ## Introduction

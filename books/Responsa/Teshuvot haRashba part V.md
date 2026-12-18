@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna, 1885 (Segments: 636, License: Public Domain)
 
-Version (En): YU Torah miTzion Beit Midrash (Segments: 2)
+Version (En): YU Torah miTzion Beit Midrash; Sefaria Community Translation (Segments: 2)
 
 
 ## Teshuva 1

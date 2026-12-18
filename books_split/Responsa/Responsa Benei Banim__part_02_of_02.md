@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Responsa Benei Banim, Jerusalem 1981-2005 (Segments: 3872, License: CC-BY-NC)
 
-Version (En): Responsa on contemporary Jewish women's issues. Yehuda Henkin, Ktav 2003 (Segments: 344)
+Version (En): Responsa on contemporary Jewish women's issues. Yehuda Henkin, Ktav 2003; Sefaria Community Translation (Segments: 344)
 
 # Responsa Benei Banim — part 2 of 2
 

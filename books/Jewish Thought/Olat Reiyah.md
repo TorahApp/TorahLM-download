@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Rav Kook public files (Segments: 978, License: unknown)
 
-Version (En): Sefaria Community Translation (Segments: 69)
+Version (En): Trans. Rabbi Mike Feuer, 2019; Sefaria Community Translation (Segments: 69)
 
 
 ## Introduction

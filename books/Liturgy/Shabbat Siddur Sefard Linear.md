@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): The Metsudah Siddur, Metsudah Publications, 1981 - HE (Segments: 14818, License: CC-BY)
 
-Version (En): The Metsudah Siddur, Metsudah Publications, 1981 - EN (Segments: 14600)
+Version (En): The Metsudah Siddur, Metsudah Publications, 1981 - EN; Sefaria Community Translation (Segments: 14600)
 
 
 ## Eiruv Tavshilin

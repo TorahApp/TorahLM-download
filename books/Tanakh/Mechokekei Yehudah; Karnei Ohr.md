@@ -18,8 +18,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Piotrkow, 1907-1911 (Segments: 2674, License: Public Domain)
 
-Version (En): Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 1)
-
 
 ## Genesis
 
@@ -2115,9 +2113,6 @@ Version (En): Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 1)
 
 
 [לד] חוקרי הלשון יבדילו בין פתה, השיא, הסית, המפתה מראה לאדם ההנאה אשר תבא לו בעשותו הדבר והנפתה עושה הדבר בעבור הטוב אשר יקוה ממעשהו, "וכי יפתה איש בתולה" (שמות כב טו) "מי יפתה את אחאב" (דה"ב יח יט) פי' מי ייפה הדבר בעיניו ויבטיחהו על הנצחון, המשיא מסיר היראה ממי שהיה נמנע מעשות הדבר מפני היראה, "הנחש השיאני" (לא מות תמותון) "אל ישיא לכם חזקיהו" (ד' יצילנו), המסית אומר כי טוב הדבר לעשותו, לא להנאה נמשכת ממנו רק למען האמת והצדק, כי יסיתך אחיך בן אמך (דבר' יג ז) פי' שיאמר כי כן נכון והגון לעבוד ע"ז פלונית, כי ראויה היא להיות נעבדת, "אם ד' הסיתך בי" (ש"א כו יט) נתן בלבך כי בן מות אני, ויפה פי' הח' ז"ל כי פה היה ההשאה והפתוי, ההשאה שהנחש הסיר ממנה הפחד ואמר "לא מות תמותון", והפתוי שהראה לחוה ההנאה והתועלת "והייתם כאלהים":
-
-
-[34] Os estudiosos da linguagem distinguem entre “patah” (induzir), “hashiá” (enganar), “hasit” (instigar) e “hamapté” (seduzir). O que seduz mostra ao homem o prazer ou benefício que ele obterá ao fazer algo, e o seduzido age motivado pelo bem que espera de seu ato. "E se um homem seduzir uma virgem" (Shemot 22:15); "Quem enganou a Achav" (Divrei HaYamim II 18:19), significando: quem tornou a coisa atraente aos seus olhos e lhe prometeu vitória. Aquele que engana (“masi”) remove o medo de quem estava hesitante em fazer algo por causa do medo: "A serpente me enganou" (Bereishit 3:13, literalmente: não morrerás); "Que Chizkiáhu não vos engane" (Melachim II 19:10, literalmente: D'us nos salvará). Aquele que instiga diz que é correto ou justo fazer tal coisa, não pelo benefício que possa advir, mas pela verdade e justiça. "Se teu irmão, filho de tua mãe, instigar-te" (Devarim 13:7), significando que ele afirma ser correto e adequado servir àquela divindade específica, pois ela merece ser adorada. "Se Adonai te incitou contra mim" (Shmuel I 26:19), ou seja, colocou em teu coração que sou digno de morte. E excelente é a explicação dos Sábios (Chazal), que aqui houve tanto engano quanto sedução: o engano foi quando a serpente removeu dela o medo, dizendo: "Certamente não morrerás", e a sedução foi quando mostrou a Chava o prazer e o benefício, dizendo: "Sereis como Elohim".
 
 
 ###### Mechokekei Yehudah; Karnei Ohr, Genesis 3:35:1

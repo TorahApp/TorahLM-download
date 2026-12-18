@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): R' Zadok -- Resisei Layla (Segments: 149, License: Public Domain)
 
-Version (En): Ami Silver, 2020 (Segments: 3)
+Version (En): Sefaria Community Translation; Ami Silver, 2020 (Segments: 3)
 
 
 ## Chapter 1

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Shaarei Orah, grimoar (Segments: 1559, License: Public Domain)
 
-Version (En): Gates of Light, trans. by Rabbi Amiram Markel and Rabbi Yehudah S. Markel, 2023 (Segments: 1559)
+Version (En): Gates of Light, trans. by Rabbi Amiram Markel and Rabbi Yehudah S. Markel, 2023 (Segments: 1558)
 
 
 ## Introduction
@@ -15651,9 +15651,6 @@ The following are the names and titles relating to the *Sefirah* of Might-*Gevur
 
 
 נחש.
-
-
-Nahaş (yılan).
 
 
 ###### Sha'arei Orah, Sixth Gate, Fifth Sefirah 131

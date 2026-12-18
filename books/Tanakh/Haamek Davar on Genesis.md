@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ha'amek Davar (Segments: 2180, License: Public Domain)
 
-Version (En): Introductions to Ha'amek Davar. Trans. by Elchanan Greenman, 2019 (Segments: 266)
+Version (En): Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Introductions to Ha'amek Davar. Trans. by Elchanan Greenman, 2019 (Segments: 266)
 
 
 ## Kidmat Ha'Emek

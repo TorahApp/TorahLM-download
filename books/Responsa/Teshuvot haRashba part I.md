@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Teshuvot haRashba I, Wien 1812 (Segments: 12, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 6)
+Version (En): Sefaria Responsa Anthology; Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 6)
 
 
 ## Teshuva 150

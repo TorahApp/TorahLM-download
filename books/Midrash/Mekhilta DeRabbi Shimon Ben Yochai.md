@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Mechilta de-Rabbi Simon b. Jochai, Dr. D. Hoffman, Frankfurt 1905 (Segments: 382, License: Public Domain)
 
-Version (En): Lauterbach (Segments: 27)
+Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology; Lauterbach (Segments: 27)
 
 
 ## Chapter 3

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): OYW (Segments: 510, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 499)
+Version (En): Tales of Rabbi Nachman -- Wikisource; Sefaria Community Translation (Segments: 499)
 
 
 ## Chapter 1

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015 (Segments: 587, License: CC-BY)
 
-Version (En): The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015 (Segments: 587)
+Version (En): The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015 (Segments: 586)
 
 
 ## Chapter 1
@@ -5344,12 +5344,6 @@ footnotes:
 
 
 **הלכה:** מָה טַעְמָא דְּרַבִּי לִיעֶזֶר. מָה מְגַדֵּף עַל יְדֵי שֶׁנִּסְקַל נִתְלָה. אַף אֲנִי אָבִיא שְׁאָר כָּל הַנִּסְקָלִין שֶׁיְּהוּ נִתְלִין. מָה טַעְמוּן דְּרַבָּנִן. מָה הַמְּגַדֵּף עַל יְדֵי שֶׁפָּשַׁט יָדוֹ בְּעִיקַּר נִתְלָה. אַף אֲנִי אַרְבֶּה שְׁאָר כָּל הַפּוֹשְׁטִין יְדֵיהֶן בְּעִיקַּר לִהְיוֹת נִתְלִין.
-
-
-Quel est le motif de R. Eliézer? Comme le blasphémateur, après être lapidé doit être pendu, de même on pendra tous les condamnés à la lapidation. Les autres sages au contraire disent: la Bible prescrit la pendaison pour le blasphémateur seul, parce qu’il touche à la question essentielle du culte (à la croyance en Dieu); aussi cette nouvelle pénalité est seulement applicable aux criminels de cet ordre (soit l’idolâtre outre le blasphémateur) –¹⁷³.
-
-footnotes:
-¹⁷³ Tout le reste du est traduit (Hagiga 2, 2).
 
 
 ###### Jerusalem Talmud Sanhedrin 6:6:3

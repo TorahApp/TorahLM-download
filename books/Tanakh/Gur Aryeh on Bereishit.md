@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Gur Aryeh, Machon Yerushalyim, 1989-1995 (Segments: 1416, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 25)
+Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 24)
 
 
 ## Chapter 1
@@ -1316,9 +1316,6 @@ Version (En): Sefaria Community Translation (Segments: 25)
 
 
 **השאני הטעני.** לא לשון הסתה, דאין זה תשובה לחוטא שאומרים לו למה חטאת – והוא ישיב פלוני הסית אותי:
-
-
-A diferença é a questão. Não é uma linguagem de incitação, pois não é uma resposta para o pecador quando dizem a ele: "Por que pecaste?" – e ele responde: "Fulano me incitou."
 
 
 

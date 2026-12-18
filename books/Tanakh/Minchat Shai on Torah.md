@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Minchat Shai on Torah (Segments: 3358, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 7)
+Version (En): Sefaria Community Translation (Segments: 6)
 
 
 ## Genesis
@@ -457,9 +457,6 @@ Version (En): Sefaria Community Translation (Segments: 7)
 
 
 **עשית.** התי"ו בלא שוא:
-
-
-Fez. O *tav* sem *shva*:
 
 
 ###### Minchat Shai on Torah, Genesis 3:14:1

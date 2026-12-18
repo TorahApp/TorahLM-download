@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 (Segments: 1988)
 
-Version (En): Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975 (Segments: 1961)
+Version (En): Sefaria Community Translation; Hilchot Kidushin, trans. by Steven H. Garten. HUC, 1975; Wikisource English Shulchan Aruch; Wikisource Shulchan Aruch; Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975 (Segments: 1961)
 
 
 ## Siman 1

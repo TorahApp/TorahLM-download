@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Venice, 1565 (Segments: 7, License: unknown)
 
-Version (En): Sefaria Community Translation [fr] (Segments: 7)
+Version (En): Sefaria Community Translation (Segments: 7)
 
 
 ## Paragraph 1
@@ -29,7 +29,7 @@ Version (En): Sefaria Community Translation [fr] (Segments: 7)
 אלה דברי הצעיר יוסף קארו
 
 
-Voici les paroles du jeune Yossef Karo,
+These are the words of the young Yosef Karo,
 
 
 
@@ -43,7 +43,7 @@ Voici les paroles du jeune Yossef Karo,
 בן הה"ר אפרים בן הה"ר יוסף קארו זלה"ה
 
 
-fils de l’éminent Rabbi Ephraïm, fils de l’éminent Rabbi Yossef Karo, que leur souvenir soit une bénédiction :
+son of the honorable Rabbi Ephraim, son of the honorable Rabbi Yosef Karo, may their memory be a blessing:
 
 
 
@@ -57,7 +57,7 @@ fils de l’éminent Rabbi Ephraïm, fils de l’éminent Rabbi Yossef Karo, que
 אודה ה' מאד בפי ובתוך רבים אהללנו ומשירי אהודנו:
 
 
-Je remercierai vivement l’Éternel par ma bouche, je Le louerai parmi la multitude, et je Le célébrerai par mes chants.
+I will greatly thank the Lord with my mouth, and in the midst of many I will praise Him, and with my songs I will extol Him.
 
 
 
@@ -71,7 +71,7 @@ Je remercierai vivement l’Éternel par ma bouche, je Le louerai parmi la multi
 במה אקדם ה' אכף לאלקי מרום, אשר ממעון קדשו מן השמים הופיע ברוב רחמיו וחסדיו, והשפיע מטובו על שפל אנשים כמוני, לחבר ספר הנותן אמרי שפר, החיבור הגדול שחברתי על הארבעה טורים, אשר קראתיו בית יוסף, אשר כללתי בו כל הדינים הנמצאים בכל הפוסקים, חדשים גם ישנים, עם מקומות מושבותם בחצריהם ובטירותם, בתלמוד בבלי ובתלמוד ירושלמי ובתוספתא, בספרא ובסיפרי, במכילתא ודברי המפרשים והפוסקים ובעלי התשובות, חדשים גם ישנים. ונתבאר שם כל דין ודין באר היטב, דבר דבור על אופניו, וארמון על משפטו ישב, תלוי עליו כל שלטי הגיבורים, אנשי השם אשר מעולם.
 
 
-Comment pourrais-je me présenter devant l’Éternel, m’incliner devant le Dieu Très-Haut, Lui qui, depuis Sa sainte demeure céleste, S’est manifesté dans Son immense miséricorde et Sa bonté, déversant de Ses bienfaits sur une humble créature comme moi, pour composer un livre aux paroles raffinées ? Je parle du grand ouvrage que j’ai rédigé sur les Arba’a Tourim (« Quatre Colonnes »), que j’ai intitulé Beit Yossef. J’y ai inclus toutes les lois présentes chez tous les décisionnaires, anciens comme récents, en indiquant clairement leurs origines, leurs sources précises dans le Talmud de Babylone et le Talmud de Jérusalem, dans la Tossefta, le Sifra, le Sifri, la Mekhilta, ainsi que les écrits des commentateurs, des décisionnaires et des maîtres de responsa, aussi bien anciens que nouveaux. Chaque loi y est expliquée clairement, chaque parole mise en ordre précis ; l’édifice repose fermement sur ses fondations, et tous les boucliers des héros, ces sages renommés de jadis, y sont accrochés.
+How shall I come before the Lord, bow before the God on high, who from His holy dwelling from the heavens appeared in His abundant mercy and kindness, and bestowed His goodness upon a lowly man like myself, to compose a book that offers elegant words? I speak of the great work I compiled on the Arba'a Turim ('Four Columns'), which I titled Beit Yosef. In it, I included all the laws found among all the decisors, both new and old, with their dwelling places in their courts and their citadels, in the Babylonian Talmud and the Jerusalem Talmud, in the Tosefta, the Sifra, the Sifri, the Mekhilta, as well as the writings of the commentators, the decisors, and the authors of responsa, both new and old. Each law is clearly explained therein, each word properly arranged in its context, and the palace stands firmly on its foundation, with all the shields of the mighty hanging upon it, men of renown from ancient times.
 
 
 
@@ -85,7 +85,7 @@ Comment pourrais-je me présenter devant l’Éternel, m’incliner devant le Di
 ראיתי אני בלבי, כי טוב ללקוט שושני ספירי אמריו בדרך קצרה ולשון צח וכולל, יפה ונעים, למען תהיה תורת ה' תמימה שגורה בפי כל איש ישראל. כי כאשר ישאלו לתלמיד חכם דבר הלכה, לא יגמגם בה, אלא יאמר לחכמה אחותי את, כשם שברור לו שאחותו אסורה לו כך יהיה ברור לו כל דין שישאל עליו הלכה למעשה, בהיותו שגור בפיו ספר זה הבנוי לתלפיות, תל שהכל פונים בו, לחלקו לחלקים שלושים, ללמוד בו בכל יום חלק, ונמצא שבכל חודש הוא חוזר תלמודו, ויאמר עליו אשרי מי שבא לכאן ותלמודו בידו:
 
 
-J’ai ressenti au fond de mon cœur qu’il était bon de cueillir les roses précieuses de Ses enseignements, en les exposant de manière brève et concise, dans un langage clair, élégant et agréable, afin que la Torah parfaite de l’Éternel soit toujours familière sur les lèvres de chaque membre du peuple d’Israël. Ainsi, lorsqu’on interrogera un érudit sur une question de halakha, il ne balbutiera pas, mais pourra dire à la sagesse : « Tu es ma sœur ! ». Car de même qu’il sait avec évidence que sa sœur lui est interdite, chaque loi sur laquelle on l’interrogera lui apparaîtra évidente dans la pratique, puisqu’il aura constamment en bouche ce livre, conçu comme une forteresse vers laquelle tous se tournent. Il est structuré en trente parties, afin qu’on puisse en étudier une chaque jour, et ainsi terminer son étude chaque mois ; et l’on dira alors : « Heureux celui qui se présente ici avec son étude bien maîtrisée. »
+I saw in my heart that it would be good to gather the sapphire lilies of its sayings in a concise manner and with clear, comprehensive, beautiful and pleasant language, so that the perfect Torah of the Lord might be fluent in the mouth of every Israelite. Thus, when a Torah scholar is asked a matter of law, he will not stammer, but will say to wisdom: "You are my sister!" Just as it is clear to him that his sister is forbidden to him, so will every law be clear to him when he is asked about practical application, since he will have this book fluent on his lips, built as a stronghold that all turn to. It is divided into thirty sections, so one can study a section each day, and thus review his learning each month; and it will be said of him: "Fortunate is one who comes here with his learning in hand."
 
 
 
@@ -99,7 +99,7 @@ J’ai ressenti au fond de mon cœur qu’il était bon de cueillir les roses pr
 זאת ועוד, התלמידים הקטנים יהגו תמיד וישננו לשונו על פה, ותהיה גירסא דינקותא מסודרת בפיהם מקטנותם הלכה למעשה, וגם כי יזקינו לא יסורו ממנה. והמשכילים יזהירו כזוהר הרקיע, בהניח להם מעצבם ומיגיע כפם, ישעשעו נפשם בהגותם בספר זה, אשר כלו מחמדים, הלכה פסוקה, באין אומר ואין דברים.
 
 
-De plus, les jeunes élèves réciteront sans cesse ce livre, ils en apprendront les termes par cœur, si bien que leur apprentissage dès l’enfance sera clairement ordonné sur leurs lèvres et orienté vers la pratique concrète de la halakha ; même devenus âgés, ils ne s’en écarteront jamais. Les érudits, quant à eux, brilleront comme l’éclat du firmament ; lorsqu’ils pourront enfin délaisser leurs préoccupations et le dur labeur quotidien, ils trouveront plaisir et joie à méditer sur ce livre, entièrement rempli de délices, une halakha tranchée et définitive, sans discussions ni débats inutiles.
+Furthermore, young students will constantly meditate upon it and memorize its language, so that their childhood learning will be ordered in their mouths from their youth for practical application, and even when they grow old, they will not depart from it. The wise will shine like the brightness of the firmament; when they rest from their troubles and the labor of their hands, they will delight their souls by studying this book, which is entirely precious, containing definitive law, without unnecessary discourse or debate.
 
 
 
@@ -113,5 +113,5 @@ De plus, les jeunes élèves réciteront sans cesse ce livre, ils en apprendront
 וקראתי שם ספר זה שלחן ערוך, כי בו ימצא ההוגה כל מינין, מטעמים ערוכים בכל ושמורים, סדורים וברורים. ומובטח אני בחסד עליון, כי על ידי ספר זה תמלא הארץ דעה את ה' הקטנים עם הגדולים, תלמיד עם מבין, חכם חרשים ונבון לחש. ובכן אפרוש כפי אל ה', יעזרני על דבר כבוד שמו, להיות ממצדיקי הרבים, ויזכני החל וגמור להיות מסודר בהלכתו, מתוקן ומקובל וטוב ויפה. והנני מתחיל לעשות כאשר יעדתי וה' יהיה בעזרי:
 
 
-J’ai intitulé ce livre Choul’han Aroukh (« Table dressée »), car celui qui l’étudie y trouvera toutes sortes de mets raffinés, soigneusement apprêtés, préservés avec soin, organisés et exposés clairement. Je suis confiant, par la grâce divine, qu’à travers ce livre, la terre entière se remplira de la connaissance de l’Éternel, des petits comme des grands, des élèves comme des érudits, des sages artisans comme des initiés aux secrets. Je tends donc mes mains vers l’Éternel : qu’Il m’aide, pour l’honneur de Son Nom, à être compté parmi ceux qui enseignent la justice à la multitude, et qu’Il m’accorde le mérite d’entreprendre et d’achever cet ouvrage, afin qu’il soit pleinement ordonné selon Sa loi, juste, accepté, bon et beau. Voici que je commence à réaliser ce que j’ai décidé, et puisse l’Éternel être à mes côtés.
+I have called this book Shulchan Aruch ('Set Table'), for in it the student will find all kinds of delicacies, properly arranged and preserved, orderly and clear. I am confident, through the grace of the Most High, that through this book the earth will be filled with the knowledge of the Lord—the small as well as the great, the student as well as the learned, the skilled craftsman as well as the one who understands whispers. Therefore, I spread my hands to the Lord, may He help me for the sake of His name's honor, to be among those who bring righteousness to the many, and may He grant me the merit to begin and complete it, so that it may be arranged according to His law, correct, accepted, good, and beautiful. And I now begin to do as I have promised, and may the Lord be my help.
 

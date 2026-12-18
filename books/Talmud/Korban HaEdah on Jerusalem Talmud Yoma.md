@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Piotrków, 1898-1900 (Segments: 1966, License: Public Domain)
 
-Version (En): [fr] (Segments: 2)
-
 
 ## Chapter 1
 
@@ -10745,18 +10743,12 @@ Version (En): [fr] (Segments: 2)
 **היה זקן אחד.** כינוי להקב"ה כדמסיק וכן כתיב בדניאל ועתיק יומין יתיב וגו':
 
 
-"Il y avait un vieillard — c’est une appellation pour le Saint Béni soit-Il, comme il est conclu plus loin. Et il est aussi écrit dans Daniel : ‘Et l’Ancien des jours s’assit’, etc.
-
-
 ###### Korban HaEdah on Jerusalem Talmud Yoma 5:2:7:2
 
 [https://torahapp.org/share/book/Korban%20HaEdah%20on%20Jerusalem%20Talmud%20Yoma/r/5:2:7:2](https://torahapp.org/share/book/Korban%20HaEdah%20on%20Jerusalem%20Talmud%20Yoma/r/5:2:7:2)
 
 
 **אפי' אותן שכתוב בהם ודמות פניהם וגו'.** דכל אדם לרבויי קאתי א"כ כיון שאין מלאך רשאי להיות שם בשעת הקטורה מי היה הזקן שהיה עמו שם:
-
-
-Même ceux dont il est dit : ‘et leur visage avait une apparence humaine’, car ‘tout homme’ vient inclure [même les anges] — si aucun ange n’a le droit d’être là au moment de l’encens, qui était donc ce vieillard qui était avec lui là-bas ?"
 
 
 

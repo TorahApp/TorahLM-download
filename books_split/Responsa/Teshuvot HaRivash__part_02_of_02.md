@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Rivash Responsa, Vilna, 1879 (Segments: 1573, License: Public Domain)
 
-Version (En): [fr] (Segments: 18)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 14)
 
 # Teshuvot HaRivash — part 2 of 2
 

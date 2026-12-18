@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Wikisource (Segments: 416, License: CC-BY-SA)
 
-Version (En): Sefaria Community Translation (Segments: 12)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 12)
 
 
 ## Lights from Darkness

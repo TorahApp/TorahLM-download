@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vocalized Edition (Segments: 2367, License: Public Domain)
 
-Version (En): Duties of the Heart, trans. Rabbi Yosef Sebag (Segments: 2316)
+Version (En): Duties of the Heart, trans. Rabbi Yosef Sebag; Duties of the Heart, trans. by Rabbi Moses Hyamson, New York, 1925 (Segments: 2316)
 
 
 ## Introduction of the Author

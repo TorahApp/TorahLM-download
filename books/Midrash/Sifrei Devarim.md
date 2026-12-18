@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sifrei Devarim, Hebrew (Segments: 2357, License: Public Domain)
 
-Version (En): Trans. by Marty Jaffee, 2015 (Segments: 2357)
+Version (En): Trans. by Marty Jaffee, 2015; Sifrei by Rabbi Shraga Silverstein (Segments: 2357)
 
 
 ## Paragraph 1

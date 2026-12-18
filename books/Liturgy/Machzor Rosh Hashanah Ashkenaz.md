@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): The Metsudah Machzor. Metsudah Publications, New York -- he (paragraph ed.) (Segments: 1488)
 
-Version (En): Majzor para Rosh Hashaná y Iom Kipur, Marcos Edery, Marshall T. Meyer, Seminario Rabínico Latinoamericano. 2020 [es] (Segments: 1427)
+Version (En): The Metsudah Machzor. Metsudah Publications, New York -- en (paragraph ed.) (Segments: 1319)
 
 
 ## Annullment of Vows
@@ -4408,9 +4408,6 @@ footnotes:
 אוֹר עוֹלָם בְּאוֹצַר חַיִּים אוֹרוֹת מֵאֹֽפֶל אָמַר וַיֶּֽהִי:
 
 
-¡Dios! Luz del Universo, Fuente de toda vida, Por Su Verbo, de las tinieblas la luz surgió.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, First Day of Rosh Hashana, Yishtabach 19
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/19](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/19)
@@ -4425,9 +4422,6 @@ footnotes:
 
 
 מֶֽלֶךְ אֱלֹהֵי עוֹלָם. הִמְלִיכֽוּהוּ עַם עוֹלָם. יְהֹוָה יִמְלֹךְ לְעֹלָם. קָדוֹשׁ:
-
-
-¡Oh Rey!, Dios de todo el Universo, proclamado Soberano por Su pueblo eterno, Adonai reinará eternamente; Él es Santo.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, First Day of Rosh Hashana, Yishtabach 22
@@ -5785,9 +5779,6 @@ footnotes:
 תָּעִיר וְתָרִֽיעַ. לְהַכְרִית כָּל מֵרִֽיעַ. וְתֻקְדַּשׁ בְּיוֹדְעֵי לְהָרִֽיעַ. קָדוֹשׁ:
 
 
-Tu poder ha de manifestarse con el son del Shofar para frustrar las fuerzas del mal. Santificado has de ser por aquellos que al son del Shofar proclaman Tu Santidad.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, First Day of Rosh Hashana, Reader's Repetition 27
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/27](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/27)
@@ -5973,9 +5964,6 @@ footnotes:
 שְׁמוֹ מְפָאֲרִים עֲדַת חֶבְלוֹ. וְנַעֲרָץ בְּאֶרְאֶלֵּי קֹֽדֶשׁ הִלּוּלוֹ. וּבְהֵיכָלוֹ כָּבוֹד אוֹמֵר כֻּלּוֹ. קָדוֹשׁ:
 
 
-Su nombre es glorificado por la Congregación de Israel. Por los seres celestiales es venerado. “En Su Santuario todos proclaman Su Gloria”.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, First Day of Rosh Hashana, Reader's Repetition 45
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/45](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/45)
@@ -6006,9 +5994,6 @@ Su nombre es glorificado por la Congregación de Israel. Por los seres celestial
 
 
 שׁוֹמְרֵי מִצְוֹתָיו עוֹד יְשׁוּבוּן לְבִצָּרוֹן. נִדְבָּרִים יְרֵאָיו בְּהַכְשֵׁר וְיִתָּרוֹן. וַיַּקְשֵׁב יְהֹוָה וַיִּשְׁמַע וַיִּכָּתֵב סֵֽפֶר זִכָּרוֹן. קָדוֹשׁ:
-
-
-Los que observan Sus mandatos recobrarán fortaleza. Los que Lo veneran meditan en Su Torá con dedicación. Adonai los escucha y los inscribe en libro recordatorio, oh Santo.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, First Day of Rosh Hashana, Reader's Repetition 49
@@ -6043,9 +6028,6 @@ Los que observan Sus mandatos recobrarán fortaleza. Los que Lo veneran meditan 
 שַׁפְּרוּ מַעֲשֵׂיכֶם וּבְרִית לֹא תוּפָר. נַאֲקַתְכֶם יַאֲזִין שְׁחָקִים שִׁפַּר. וְתִיטַב לַיהֹוָה מִשּׁוֹר פָּר. קָדוֹשׁ:
 
 
-Enmendad vuestras acciones, no rompáis el Pacto. Desde los cielos el Creador oirá vuestro gemido. Nuestra oración será más grata ante Él que una ofrenda, oh Santo.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, First Day of Rosh Hashana, Reader's Repetition 53
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/53](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/53)
@@ -6076,9 +6058,6 @@ Enmendad vuestras acciones, no rompáis el Pacto. Desde los cielos el Creador oi
 
 
 שִׁבְטֵי מְקוֹרָאֲךָ עַלֵּה וְהַמְשֵׁל. נְטִישׁוֹת צָרִים בְּהַתִּיזְךָ לְנַשֵּׁל. כִּי לַיהֹוָה הַמְּלוּכָה וּמוֹשֵׁל. קָדוֹשׁ:
-
-
-Enaltece al pueblo que ha respondido a Tu llamado, otórgales su soberanía. Corta el ramaje del reino del mal. Pues de Adonai es el Reino, Él es el Soberano, oh Santo.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, First Day of Rosh Hashana, Reader's Repetition 57
@@ -6113,18 +6092,12 @@ Enaltece al pueblo que ha respondido a Tu llamado, otórgales su soberanía. Cor
 שְׁבוּתֵֽנוּ מִמֶּרְחָק עֲלוֹת לְהַר קָדְשׁוֹ. וּנְפָאֲרֶנּוּ תָמִיד בִּדְבִיר מִקְדָּשׁוֹ. כִּי זָכַר אֶת דְּבַר קָדְשׁוֹ. קָדוֹשׁ:
 
 
-Reúne nuestros cautivos desde las lejanías, condúcelos hacia la montaña de Tu Santuario. Allí, en los atrios de Tu Templo, proclamaremos Tu Gloria; pues Tú, oh Dios, recuerdas Tu sagrada promesa, oh Santo.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, First Day of Rosh Hashana, Reader's Repetition 61
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/61](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_First%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/61)
 
 
 **חזן: קִרְיַת מָשׂוֹשׂ הֵיכָל וְאוּלָם. מִזְבֵּֽחַ יָשִׁיב וּכְלֵי שָׁרֵת כֻּלָּם. קהל: יְהֹוָה יִמְלֹךְ לְעֹלָם:**
-
-
-Entonces, la ciudad del regocijo será restaurada, Tu Santuario en su esplendor será reconstruido.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, First Day of Rosh Hashana, Reader's Repetition 62
@@ -6149,9 +6122,6 @@ Entonces, la ciudad del regocijo será restaurada, Tu Santuario en su esplendor 
 
 
 כָּל ישְׁבֵי תֵבֵל וְשֹֽׁכְנֵי אָֽרֶץ. יֹאמְרוּ תָמִיד הִגְדִּיל יְהֹוָה לַעֲשׂוֹת בָּאָֽרֶץ. וְהָיָה יְהֹוָה לְמֶֽלֶךְ עַל כָּל הָאָֽרֶץ. קָדוֹשׁ:
-
-
-Todos los habitantes de la tierra y los moradores del Universo, repetirán con constancia: “Grande es la obra de Dios en la tierra”. Pues Dios será el Soberano de toda la tierra, ¡oh Santo!
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, First Day of Rosh Hashana, Reader's Repetition 65
@@ -6190,9 +6160,6 @@ He is One and who can refute Him? Whatever He desires, He does. Awesome and holy
 
 
 יִשְׁפּוֹט תֵּבֵל בְּצֶֽדֶק. וּלְאֻמִּים בְּמֵישָׁרִים. הָאֵל קָדוֹשׁ:
-
-
-Él juzgará al mundo con equidad; y a los pueblos con rectitud. Oh Santo.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, First Day of Rosh Hashana, Reader's Repetition 70
@@ -7292,21 +7259,12 @@ footnotes:
 אוֹר עוֹלָם בְּאוֹצַר חַיִּים אוֹרוֹת מֵאֹֽפֶל אָמַר וַיֶּֽהִי:
 
 
-¡Dios! Luz del Universo, Fuente de toda vida, Por Su Verbo, de las tinieblas la luz surgió.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Yishtabach 16
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/16](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/16)
 
 
 מֶֽלֶךְ אָמוֹן מַאֲמָרְךָ מֵרָחוֹק מֻצָּב. שִׁמְךָ יִתְפָּאַר בַּעֲדָתְךָ יִתְיַצָּב. לְעוֹלָם יְהֹוָה דְּבָרְךָ נִצָּב: מֶֽלֶךְ בְּכַלּוֹתְךָ הַיּוֹם מַֽעַשׂ אֻמָּנוּתֶֽךָ. מִדִּין הִצַּֽלְתָּ מְרֻקָּם בִּתְמוּנָתֶֽךָ. לְדוֹר וָדוֹר אֱמוּנָתֶֽךָ: מֶֽלֶךְ גָּזַֽרְתָּ כְמוֹ כֵן לְצֶאֱצָאֵֽימוֹ פִדְיוֹם. עֲבוּר לְהִמָּלֵט מִשְּׂאֵתְךָ אָיוֹם. לְמִשְׁפָּטֶֽיךָ עָמְדוּ הַיּוֹם: שׁוֹמְרֵי מִצְוֹת עֵדֶֽיךָ וְעוֹבְדֶֽיךָ. נַטְּלֵם וְנַשְּׂאֵם לְהַרְבּוֹת כְּבוֹדֶֽךָ. כִּי הַכֹּל עֲבָדֶֽיךָ. קָדוֹשׁ:
-
-
-*Para el segundo día de Rosh Hashaná*
-¡Oh Rey!, Tú eres eterno, y Tu Verbo es inconmovible a través de los tiempos. Tu glorificado nombre es incólume en el seno de Tu congregación. “Tu palabra, Oh Dios, perdura eternamente”. ¡Oh Rey!, en este día culminaste la obra de Tu creación, liberando de la rigidez del Juicio, al hombre creado a Tu semejanza. Pues “Tu fidelidad perdura a través de las generaciones”. ¡Oh Rey!, asimismo concediste redención para sus descendientes. Gracias a ella podrán superar el rigor de Tu juicio. Pues “Ante Tu Divina justicia se presentan hoy”. 
- *Para el segundo día de Rosh Hashaná*
-Tus hijos observan Tus mandamientos, ellos son Tus testigos. Sostenlos y elévalos para que ellos invoquen Tu gloria. Pues: “Todos son Tus servidores”. Tú eres Santo.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Yishtabach 17
@@ -7317,18 +7275,12 @@ Tus hijos observan Tus mandamientos, ellos son Tus testigos. Sostenlos y eléval
 זְכֹר דּוֹרְשֶֽׁיךָ לְתֶֽחִי לְעוֹדְדֵם. וְהָרֵם קַרְנָם בְּרַחֲמֶֽיךָ לְהַקְדֵּם. זְכֹר עֲדָתְךָ קָנִֽיתָ קֶּֽדֶם: זְכֹר הַמְּשׁוּכָה אַחֲרֶֽיךָ בְּאַֽהַב לְחַלּוֹתֶֽךָ. נִסְמֶֽכֶת בְּשַׁעֲשֽׁוּעַ דַּת גַּחַלְתֶּֽךָ. גָּאַֽלְתָּ שֵֽׁבֶט נַחֲלָתֶֽךָ: זְכֹר וּמַהֵר יוֹם יִשְׁעֲךָ לְקָרְבוֹ. בִּדְבִירְךָ לְהִשְׁתַּחֲוֹת וּבְמִשְׁכְּנוֹתֶֽיךָ לָבוֹא. הַר צִיּוֹן זֶה שָׁכַֽנְתָּ בּוֹ: בְּרַחֲמִים יַקֵּר צְעִירֵי הַצֹּאן. חֻקָּם הַטְרִיפֵם פְּנִימִי וְחִיצוֹן. וַאֲנִי תְפִלָּתִי לְךָ יְהֹוָה עֵת רָצוֹן. קָדוֹשׁ:
 
 
-Recuerda a los que Te invocan, perpetúalos y concédeles la vida. Elévalos con fortaleza, mas hazlo con Tu misericordia. “Recuerda a Tu Congregación que formaste antaño”. Recuerda a Tu pueblo que Te invoca atado a Ti por vínculos de amor. Que halla aliento y sosiego en la Divina llama de Tu Torá. Pues: “Tú redimirás al pueblo de Tu heredad”. Recuerda el día de la salvación, acércalo, oh Dios! En Tu Santuario nos prosternaremos, a Tus atrios afluiremos. “El monte Sión es lugar de Tu augusta Residencia”. Concede Tu amor a las ovejas de Tu rebaño; otórgales alimento para su cuerpo y alma, pues: “Mi oración a Ti elevo, acéptala” (Kadosh).
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Yishtabach 18
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/18](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/18)
 
 
 שׁוֹפָר זְמַנּוֹ בָּא תְּקֽוֹעַ בְּעִנְיָנָיו. בְּקֶֽרֶן אַֽיִל לְהִזָּכֵר לִבְחוּנָיו. אַחַר נֶאֱחַז בַּסְּבַךְ בְּקַרְנָיו: שׁוֹפָר חָרַד הַמַּחֲנֶה מֵרָחוֹק לַעֲמֹד. רַחוּם זָכְרֵֽהוּ וּלְצַדְּקֵֽנוּ תַחְמֹד. הַשּׁוֹפָר הוֹלֵךְ וְחָזֵק מְאֹד: שׁוֹפָר טִכַּֽסְתָּ בַּכֶּֽסֶה לְמִי מָנָה עָפָר. יְשׁוּבוּן מֵאָֽוֶן בְּכִפּוּר לְהִתְכַּפָּר. תִּקְעוּ בַחֹֽדֶשׁ שׁוֹפָר: אֵל חָנַן נַחֲלָתוֹ בְּנֹֽעַם לְהַשְׁפַּר. יִדְעָם קְרוֹא קָרְבְּנוֹתָיו בְּמִסְפָּר. וְתִיטַב לַיהֹוָה מִשּׁוֹר פָּר. קָדוֹשׁ:
-
-
-Ya ha llegado la hora de hacer oír el Shofar que recordarte ha, el sacrificio de Abraham. Pues él Te ofreció “El cordero que por sus cuernos quedó atrapado en las espesuras de la vegetación”. Al sonido del Shofar, el Monte Sinaí se estremeció y tembló. Todo el pueblo se conmovió y retrocedió. Recuérdalo, oh Dios, y concédenos Tu indulgencia, pues; “La voz del Shofar se oía en ritmo creciente”. Tu Verbo prescribió el uso del Shofar en el plenilunio, a Tu pueblo Israel. Su sonido nos ha de recordar la voz que clama: “Perdonaré vuestros errores”. Pues Tú antaño dijiste: “Tocad el shofar en el novilunio”. Tú, oh Dios, agraciaste a Tu pueblo con la belleza de la santidad. Pediste a Tu pueblo sacrificios varios, pero enseñaste también que “Prefiere Adonai la oración más que el sacrificio” {Kadosh).
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Yishtabach 19
@@ -7339,20 +7291,12 @@ Ya ha llegado la hora de hacer oír el Shofar que recordarte ha, el sacrificio d
 מֶֽלֶךְ יִשְׁפֹּט עַמִּים בְּמֵישָׁרִים לְנַשְּׂאוֹ. צוֹפֶה לְדַקְדֵּק דִּינָם בְּהִתְנַשְּׂאוֹ. כּוֹנֵן לַמִּשְׁפָּט כִּסְאוֹ: מֶֽלֶךְ כַּבִּיר נִקְדַּשׁ בִּצְדָקָה לְבַדּוֹ. חַי יִגְבַּהּ בַּמִּשְׁפָּט בְּהִתְכַּבְּדוֹ. לַעֲשׂוֹת מִשְׁפַּט עַבְדּוֹ: מֶֽלֶךְ לְרֹֽגֶז רַחֵם יִזְכֹּר כְּנָאֳמוֹ. קָרוֹב לְהַצְדִיק עַם הַמְּיַחֲדִים שְׁמוֹ. עַמּוֹ יִשְׂרָאֵל דְּבַר יוֹם בְּיוֹמוֹ: יֵרָאֶה פָעֳלֶֽךָ וַהֲדָרְךָ לִתְמִימִים. חֲיוֹת בְּצִלְּךָ לְאֹֽרֶךְ יָמִים. מַלְכוּתְךָ מַלְכוּת כָּל עוֹלָמִים. קָדוֹשׁ:
 
 
-¡Oh Rey!, Tú juzgarás a los pueblos con rectitud por eso serás exaltado. Desde Tus alturas, Tu Providencia los juzgará con equidad. Pues Él “Ha establecido Su Trono sobre la justicia”. ¡Oh Rey, magnánimo! Tu justicia proclama Tu Santidad. El derecho proclama la gloria del Eterno, pues Él: “Sacará a luz la justicia de Su servidor”. ¡Oh Rey!, en Tu ira Tu misericordia has de recordar pues así lo dijiste. Él justificará al pueblo que proclama la Unicidad de Su Nombre. “La justicia de Su pueblo Israel, durante todos los días de su existencia”. 
-*Para el segundo día de Rosh Hashaná*
-¡Oh Santo! Revela el esplendor de Tu obra a los hombres íntegros. Extiende sobre ellos Tu protección, concede significado a su vida. “Pues Tu Reino es eterno”.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Yishtabach 20
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/20](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/20)
 
 
 זְכֹר מְקַוֶּֽיךָ נַֽחַת שֻׁלְחָנְךָ לְעָרְכָה. אֶֽדֶר תְּהִלָּתְךָ בְּפִֽימוֹ לְהִתְבָּרְכָה. זֵֽכֶר צַדִּיק לִבְרָכָה: זְכֹר נְדִיבֵי עַמִּים אֲבוֹת הָעוֹלָם. חֲשׂוֹךְ עֲבָדֶֽיךָ מִזָּדוֹן וְנֶעְלָם. וְחֶֽסֶד יְהֹוָה מֵעוֹלָם וְעַד עוֹלָם: זְכֹר סֻכַּת שָׁלֵם הַיּוֹשֶֽׁבֶת בְּדוּדָה. חֽוּשָׁה לְהָכִין אוֹתָהּ וּלְסַעֲדָהּ. יִשְׂמַח הַר צִיּוֹן תָּגֵֽלְנָה בְּנוֹת יְהוּדָה: לְחַיֵּי עוֹלָם יִכָּתְבוּ אֱמוּנַי. יִזְכּוּ לַחֲזוֹת בְּנֹֽעַם יְהֹוָה. לְזִכָּרוֹן בְּהֵיכַל יְהֹוָה. קָדוֹשׁ:
-
-
-Recuerda a los que en Ti depositan su esperanza, concédeles quietud, favorécelos con Tu bien. Pues ellos proclaman Tu majestuosa gloria. Bendícelos. “Pues la memoria del justo, es la bendición”. Recuerda, oh Dios, a los nobles hijos de los pueblos de la tierra, a los patriarcas de la humanidad. Evítanos a nosotros, Tus servidores, toda culpa; no nos hagas víctimas del error. Pues “Tu merced, Adonai perdura desde la eternidad hasta la eternidad”. Recuerda a Jerusalem, ciudad de paz, observa su desolación. Restaura su gloria pasada, oh Dios y entonces: “Se regocijará el Monte Sión. Prorrumpirán en cánticos las ciudades de Judea”. Concede la vida eterna a los hombres de fe, para que puedan percibir Tu gracia, oh Dios. Por eso invocan Tu nombre en Tu Santuario, oh Adonai.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Yishtabach 21
@@ -7363,18 +7307,12 @@ Recuerda a los que en Ti depositan su esperanza, concédeles quietud, favorécel
 שׁוֹפָר עֲבָרַת קוֹלוֹ נִשְׁמַע בְּאִשּׁוּר. לְהֵעָטוֹת שִׂמְחַת עוֹלָם בְּקִשּׁוּר. וּבָֽאוּ הָאֹבְדִים בְּאֶֽרֶץ אַשּׁוּר: שׁוֹפָר פִּצֵּץ קוֹלוֹ בְּעֶבְרֵי נַהֲרַֽיִם. חֵרוּת לְהַשְׁמִֽיעַ יְהוּדָה וְאֶפְרַֽיִם. וְהַנִּדָּחִים בְּאֶֽרֶץ מִצְרָֽיִם: שׁוֹפָר צָרְפַת וּסְפָרַד יִצְרַח לְהִתְקַדֵּשׁ. נְפוּצִים בְּאַרְבַּע נֶֽצַח יְחַדֵּשׁ. וְהִשְׁתַּחֲווּ לַיהֹוָה בְּהַר הַקֹּֽדֶשׁ: אִמְרֵי נִחוּמֶֽיךָ יְשַׁעְשְׁעֽוּנִי בְּכִפְלַֽיִם. סֶֽלָה לְעָבְדְּךָ בְּכָל גְּבוּלַֽיִם. בְּהַר הַקֹּֽדֶשׁ בִּירוּשָׁלָֽיִם. קָדוֹשׁ:
 
 
-¡Oh Dios! haznos percibir el sonido del Shofar, que habrá de cubrir el mundo con regocijo y alegría, porque al son del Shofar “retornarán los dispersos por extrañas tierras”. La voz del Shofar habrá de tronar por los confines de la tierra, para anunciar la libertad de las tribus de mi pueblo, y así retornarán “los exilados en las tierras de la esclavitud”. Por todo el universo el Shofar despertará a los dispersos, su sonido estridente la sagrada libertad proclamará. Desde los confines de la tierra como antaño a Tu culto volverán y “se prosternarán ante Adonai en Tu Sagrado Santuario en Jerusalem”. Entonces Tu mensaje reconfortará nuestro corazón, Tu palabra será nuestro deleite. Para siempre, Te loaremos en “la sagrada ciudad de Jerusalem, ¡oh Santo”!
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Yishtabach 22
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/22](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Yishtabach/r/22)
 
 
 מֶֽלֶךְ קָדוֹשׁ שׁוֹכֵן שְׁמֵי עֶֽרֶץ. נַחֵץ מְבַשֵּׂר עֲלוֹת הַפּוֹרֵץ. יְהֹוָה מָלָךְ תָּגֵל הָאָֽרֶץ: מֶֽלֶךְ רָם וְנִשָּׂא הַיּוֹדֵֽעַ וָעֵד. בְּנֵה קִרְיָתְךָ כִּי בָא מוֹעֵד. יְהֹוָה יִמְלֹךְ לְעוֹלָם וָעֶד: מֶֽלֶךְ שִׁלְטוֹנְךָ לָעַד בַּכֹּל מָשְׁלָם. יַשֵּׁר לִירֵאֶֽיךָ דֶּֽרֶךְ לְהוֹעִילָם. יִמְלֹךְ יְהֹוָה לְעוֹלָם: תְּנַהֲגֵֽנוּ בְּאַרְצוֹת הַחַיִּים לְהִתְהַלְּכָה. בְּאוֹר יְהֹוָה לְכוּ וְנֵלְכָה. וְהָיְתָה לַיהֹוָה הַמְּלוּכָה. קָדוֹשׁ:
-
-
-Oh Dios, desde Tus alturas acelera el plazo de nuestra redención, haznos oír las nuevas que anuncien nuestra salvación, que se clame: “Adonai reina, regocijóse la tierra”. Oh Rey Altísimo, Tú que eres testigo de nuestras tribulaciones, reconstruye Tu ciudad, pues el plazo ya ha llegado para que se proclame: “Adonai reinará hasta la eternidad”. Oh Rey, Tu Soberanía rige por doquier, Tu Reino es eterno. Señala a Tus creyentes la senda de la rectitud para que ellos puedan decir: “Adonai reinará por siempre jamás”. Oh Dios, guía nuestros pasos hacia la tierra de la vida, andemos todos a la luz de Adonai: “Pues el Reino será de Adonai”.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Yishtabach 23
@@ -8488,9 +8426,6 @@ All inhabitants of the world and dwellers of the earth, will proclaim continuall
 שְׁמוֹ מְפָאֲרִים עֲדַת חֶבְלוֹ. וְנַעֲרָץ בְּאֶרְאֶלֵּי קֹֽדֶשׁ הִלּוּלוֹ. וּבְהֵיכָלוֹ כָּבוֹד אוֹמֵר כֻּלּוֹ. קָדוֹשׁ:
 
 
-Su nombre es glorificado por la Congregación de Israel. Por los seres celestiales es venerado. “En Su Santuario todos proclaman Su Gloria”.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Reader's Repetition 40
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/40](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/40)
@@ -8521,9 +8456,6 @@ Su nombre es glorificado por la Congregación de Israel. Por los seres celestial
 
 
 שׁוֹמְרֵי מִצְוֹתָיו עוֹד יְשׁוּבוּן לְבִצָּרוֹן. נִדְבָּרִים יְרֵאָיו בְּהַכְשֵׁר וְיִתָּרוֹן. וַיַּקְשֵׁב יְהֹוָה וַיִּשְׁמַע וַיִּכָּתֵב סֵֽפֶר זִכָּרוֹן. קָדוֹשׁ:
-
-
-Los que observan Sus mandatos recobrarán fortaleza. Los que Lo veneran meditan en Su Torá con dedicación. Adonai los escucha y los inscribe en libro recordatorio, oh Santo.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Reader's Repetition 44
@@ -8558,9 +8490,6 @@ Los que observan Sus mandatos recobrarán fortaleza. Los que Lo veneran meditan 
 שַׁפְּרוּ מַעֲשֵׂיכֶם וּבְרִית לֹא תוּפָר. נַאֲקַתְכֶם יַאֲזִין שְׁחָקִים שִׁפַּר. וְתִיטַב לַיהֹוָה מִשּׁוֹר פָּר. קָדוֹשׁ:
 
 
-Enmendad vuestras acciones, no rompáis el Pacto. Desde los cielos el Creador oirá vuestro gemido. Nuestra oración será más grata ante Él que una ofrenda, oh Santo.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Reader's Repetition 48
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/48](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/48)
@@ -8591,9 +8520,6 @@ Enmendad vuestras acciones, no rompáis el Pacto. Desde los cielos el Creador oi
 
 
 שִׁבְטֵי מְקוֹרָאֲךָ עֲלֵּה וְהַמְשֵׁל. נְטִישׁוֹת צָרִים בְּהַתִּיזְךָ לְנַשֵּׁל. כִּי לַיהֹוָה הַמְּלוּכָה וּמוֹשֵׁל. קָדוֹשׁ:
-
-
-Enaltece al pueblo que ha respondido a Tu llamado, otórgales su soberanía. Corta el ramaje del reino del mal. Pues de Adonai es el Reino, Él es el Soberano, oh Santo.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Reader's Repetition 52
@@ -8628,9 +8554,6 @@ Enaltece al pueblo que ha respondido a Tu llamado, otórgales su soberanía. Cor
 שְׁבוּתֵֽנוּ מִמֶּרְחָק עֲלוֹת לְהַר קָדְשׁוֹ. וּנְפָאֲרֶנּוּ תָמִיד בִּדְבִיר מִקְדָּשׁוֹ. כִּי זָכַר אֶת דְּבַר קָדְשׁוֹ. קָדוֹשׁ:
 
 
-Reúne nuestros cautivos desde las lejanías, condúcelos hacia la montaña de Tu Santuario. Allí, en los atrios de Tu Templo, proclamaremos Tu Gloria; pues Tú, oh Dios, recuerdas Tu sagrada promesa, oh Santo.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Reader's Repetition 56
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/56](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/56)
@@ -8661,9 +8584,6 @@ Reúne nuestros cautivos desde las lejanías, condúcelos hacia la montaña de T
 
 
 כָּל ישְׁבֵי תֵבֵל וְשֹֽׁכְנֵי אָֽרֶץ. יֹאמְרוּ תָמִיד הִגְדִּיל יְהֹוָה לַעֲשׂוֹת בָּאָֽרֶץ. וְהָיָה יְהֹוָה לְמֶֽלֶךְ עַל כָּל הָאָֽרֶץ. קָדוֹשׁ:
-
-
-Todos los habitantes de la tierra y los moradores del Universo, repetirán con constancia: “Grande es la obra de Dios en la tierra”. Pues Dios será el Soberano de toda la tierra, ¡oh Santo!
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Reader's Repetition 60
@@ -8704,9 +8624,6 @@ He is One and who can refute Him? Whatever He desires, He does. Awesome and Holy
 יִשְׁפּוֹט תֵּבֵל בְּצֶֽדֶק. וּלְאֻמִּים בְּמֵישָׁרִים. הָאֵל קָדוֹשׁ:
 
 
-Él juzgará al mundo con equidad; y a los pueblos con rectitud. Oh Santo.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Reader's Repetition 65
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/65](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/The%20Morning%20Prayers,_Second%20Day%20of%20Rosh%20Hashana,_Reader%27s%20Repetition/r/65)
@@ -8736,9 +8653,6 @@ footnotes:
 
 
 תָּעִיר וְתָרִֽיעַ. לְהַכְרִית כָּל מֵרִֽיעַ. וְתֻקְדַּשׁ בְּיוֹדְעֵי לְהָרִֽיעַ. קָדוֹשׁ:
-
-
-Tu poder ha de manifestarse con el son del Shofar para frustrar las fuerzas del mal. Santificado has de ser por aquellos que al son del Shofar proclaman Tu Santidad.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Second Day of Rosh Hashana, Reader's Repetition 68
@@ -10702,19 +10616,12 @@ Blessed are You, Adonoy, our God, King of the Universe Who has kept us alive and
 תקיעה. שׁברים תרועה. תקיעה
 
 
-*Se toca el Shofar, siempre que la festividad no acaezca en Shabat*
-TEKIA, SHEVARIM TERUA, TEKIA
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Sounding of the Shofar 28
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Sounding%20of%20the%20Shofar/r/28](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Sounding%20of%20the%20Shofar/r/28)
 
 
 תקיעה. שׁברים תרועה. תקיעה
-
-
-TEKIA, SHEVARIM TERUA, TEKIA
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Sounding of the Shofar 29
@@ -10725,18 +10632,12 @@ TEKIA, SHEVARIM TERUA, TEKIA
 תקיעה. שׁברים תרועה. תקיעה
 
 
-TEKIA, SHEVARIM TERUA, TEKIA
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Sounding of the Shofar 30
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Sounding%20of%20the%20Shofar/r/30](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Sounding%20of%20the%20Shofar/r/30)
 
 
 יְהִי רָצוֹן מִלְפָנֶיךָ, שֶׁתְּקִיעַת תשר"ת שֶׁאֲנַחְנוּ תּוֹקְעִין, תְּהֵא מְרוּקֶּמֶת בִּירִיעָה, עַל יְדֵי הַמְּמוּנֶּה (טרטיאל), כְּשֵׁם שֶׁקִּבַּלְתָּ עַל יְדֵי אֵלִיָהוּ ז"ל (וִישׁוּעַ שַׂר הַפָּנִים) וְשַׂר מט"ט, וּתְמַלֵּא עָלֵינוּ בְּרַחֲמִים. בָּרוּךְ אַתָּה בַּעַל הָרַחֲמִים:
-
-
-... Bendito eres Tú, oh Señor misericordioso.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Sounding of the Shofar 31
@@ -10747,18 +10648,12 @@ TEKIA, SHEVARIM TERUA, TEKIA
 תקיעה. שׁברים. תקיעה:
 
 
-TEKIA, SHEVARIM, TEKIA
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Sounding of the Shofar 32
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Sounding%20of%20the%20Shofar/r/32](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Sounding%20of%20the%20Shofar/r/32)
 
 
 תקיעה. שׁברים. תקיעה:
-
-
-TEKIA, SHEVARIM, TEKIA
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Sounding of the Shofar 33
@@ -10769,18 +10664,12 @@ TEKIA, SHEVARIM, TEKIA
 תקיעה. שׁברים. תקיעה:
 
 
-TEKIA, SHEVARIM, TEKIA
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Sounding of the Shofar 34
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Sounding%20of%20the%20Shofar/r/34](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Sounding%20of%20the%20Shofar/r/34)
 
 
 יְהִי רָצוֹן מִלְפָנֶיךָ, שֶׁתְּקִיעַת תש"ת שֶׁאֲנַחְנוּ תּוֹקְעִים, שֶׁתַּעֲשֶׂה עֲטָרָה מִמֶּנָּה, לִהְיוֹת עוֹלָה וְיוֹשֵב בְּרֹאשׁ אֱלֹהֵי הַצְּבָאוֹת, וְיַעֲשֶׂה עִמָנוּ אוֹת לְטוֹבָה, וּתְמַלֵא עָלֵינוּ בְּרַחֲמִים. בָּרוּךְ אַתָּה בַּעַל הָרַחֲמִים:
-
-
-... Bendito eres Tú, oh Señor misericordioso.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Sounding of the Shofar 35
@@ -10791,18 +10680,12 @@ TEKIA, SHEVARIM, TEKIA
 תקיעה. תרועה. תקיעה:
 
 
-TEKIA, TERUA, TEKIA
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Sounding of the Shofar 36
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Sounding%20of%20the%20Shofar/r/36](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Sounding%20of%20the%20Shofar/r/36)
 
 
 תקיעה. תרועה. תקיעה:
-
-
-TEKIA, TERUA, TEKIA
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Sounding of the Shofar 37
@@ -10813,18 +10696,12 @@ TEKIA, TERUA, TEKIA
 תקיעה. תרועה. תקיעה גדוֹלה:
 
 
-TEKIA, TERUA, TEKIA GEDOLA
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Sounding of the Shofar 38
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Sounding%20of%20the%20Shofar/r/38](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Sounding%20of%20the%20Shofar/r/38)
 
 
 וּבְכֵן יְהִי רָצוֹן מִלְפָנֶיךָ, יְיָ אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, שֶׁיַּעֲלוּ אֵלּוּ הַמַּלְאָכִים, הַיּוֹצְאִים מִן הַשּׁוֹפָר, וּמִן הַתְּקִיעָה, וּמִן הַשְּׁבָרִים, וּמִן הַתְּרוּעָה, וּמִן תשר"ת וּמִן תש"ת, וּמִן תר"ת, לִפְנֵי כִסֵּא כְבוֹדֶךָ, וְיַמְלִיצוּ טוֹב בַּעֲדֵנוּ, לְכַפֵּר עַל כָּל חַטֹּאתֵינוּ:
-
-
-Sea Tu voluntad, oh Dios nuestro y de nuestros padres, que los sonidos emitidos por el Shofar, lleguen hasta Tu glorioso reino intercedan ante Ti, y nos concedas la absolución de todos nuestros errores.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Sounding of the Shofar 41
@@ -12683,9 +12560,6 @@ Who is perfect and completely just with those who are perfect [with Him:] And al
 תֻּשְׂגַּב לְבַדְּךָ וְתִמְלֹךְ עַל כֹּל בְּיִחוּד: כַּכָּתוּב עַל יַד נְבִיאֶֽךָ וְהָיָה יְהֹוָה לְמֶֽלֶךְ עַל כָּל הָאָֽרֶץ בַּיּוֹם הַהוּא יִהְיֶה יְהֹוָה אֶחָד וּשְׁמוֹ אֶחָד:
 
 
-Únicamente Tú eres exaltado, y Tu Unidad reina sobre toda la creación; pues así está escrito en la visión de Tu profeta: “Dios reinará sobre todo el Universo, en aquel día el Eterno será Único, y Su nombre Único.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Kedushah 39
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/39](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Kedushah/r/39)
@@ -12975,10 +12849,6 @@ footnotes:
 תקיעה: שברים תרועה: תקיעה:
 
 
-*Se toca el Shofar, siempre que la festividad no acaezca en Shabat*
-TEKIA, SHEVARIM TERUA, TEKIA
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Malkhuyot 17
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/17](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/17)
@@ -13060,10 +12930,6 @@ footnotes:
 תקיעה: שברים תרועה: תקיעה:1
 
 
-*Se toca el Shofar, siempre que la festividad no acaezca en Shabat*
-TEKIA, SHEVARIM TERUA, TEKIA
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Zikhronot 6
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/6](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/6)
@@ -13140,10 +13006,6 @@ On this day, the world came into being; On this day, He makes stand in judgment�
 
 
 תקיעה: שברים תרועה: תקיעה:1
-
-
-*Se toca el Shofar, siempre que la festividad no acaezca en Shabat*
-TEKIA, SHEVARIM TERUA, TEKIA
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Shofarot 6
@@ -13904,18 +13766,12 @@ footnotes:
 חזן אַנְעִים זְמִירוֹת וְשִׁירִים אֶאֱרוֹג. כִּי אֵלֶֽיךָ נַפְשִׁי תַעֲרוֹג:
 
 
-Entono melodías y compongo poesías Porque mi alma, Dios mío, Te anhela.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 3
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/3](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/3)
 
 
 **קהל נַפְשִׁי חָמְדָה בְּצֵל יָדֶֽיךָ. לָדַֽעַת כָּל רָז סוֹדֶֽךָ:**
-
-
-Mi alma añora la protección de Tu poder, Desea develar la profundidad de Tus misterios.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 4
@@ -13926,18 +13782,12 @@ Mi alma añora la protección de Tu poder, Desea develar la profundidad de Tus m
 חזן מִדֵּי דַבְּרִי בִּכְבוֹדֶֽךָ. הוֹמֶה לִבִּי אֶל דּוֹדֶֽיךָ:
 
 
-Cuando mi boca canta Tu gloria Mi corazón gime por Tu amor.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 5
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/5](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/5)
 
 
 **קהל עַל כֵּן אֲדַבֵּר בְּךָ נִכְבָּדוֹת. וְשִׁמְךָ אֲכַבֵּד בְּשִׁירֵי יְדִידוֹת:**
-
-
-Por eso proclamo Tus loores Y consagraré, a Tu gloria, cantos de amor.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 6
@@ -13948,18 +13798,12 @@ Por eso proclamo Tus loores Y consagraré, a Tu gloria, cantos de amor.
 חזן אֲסַפְּרָה כְּבוֹדְךָ וְלֹא רְאִיתִֽיךָ. אֲדַמְּךָ אֲכַנְּךָ וְלֹא יְדַעְתִּֽיךָ:
 
 
-Relato Tu magnificencia, aunque no Te he visto, Te imagino y Te invoco, aunque desconozco Tu esencia.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 7
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/7](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/7)
 
 
 **קהל בְּיַד נְבִיאֶֽיךָ בְּסוֹד עֲבָדֶֽיךָ. דִּמִּֽיתָ הֲדַר כְּבוֹד הוֹדֶֽךָ:**
-
-
-Por medio de Tus profetas, Tus nobles servidores, Nos revelaste el esplendor de Tu majestad.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 8
@@ -13970,18 +13814,12 @@ Por medio de Tus profetas, Tus nobles servidores, Nos revelaste el esplendor de 
 חזן גְּדֻלָּתְךָ וּגְבוּרָתֶֽךָ. כִּנּוּ לְתֹקֶף פְּעֻלָּתֶֽךָ:
 
 
-Tu grandeza y poder descubrieron Por la magnitud de Tu creación.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 9
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/9](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/9)
 
 
 **קהל דִּמּוּ אוֹתְךָ וְלֹא כְּפִי יֶשְׁךָ. וַיַּשְׁוֽוּךָ לְפִי מַעֲשֶֽׂיךָ:**
-
-
-Te imaginaron, sin conocer Tu esencia, Te describieron en consonancia con Tus obras.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 10
@@ -13992,18 +13830,12 @@ Te imaginaron, sin conocer Tu esencia, Te describieron en consonancia con Tus ob
 חזן הִמְשִׁילֽוּךָ בְּרוֹב חֶזְיוֹנוֹת. הִנְּךָ אֶחָד בְּכָל דִּמְיוֹנוֹת:
 
 
-Te concibieron en múltiples visiones, Más eres Único en todas Tus manifestaciones.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 11
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/11](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/11)
 
 
 **קהל וַיֶּחֱזוּ בְךָ זִקְנָה וּבַחֲרוּת. וּשְׂעַר רֹאשְׁךָ בְּשֵׂיבָה וְשַׁחֲרוּת:**
-
-
-Te imaginaron como anciano y como joven, Describieron Tu juventud y Tu vejez.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 12
@@ -14014,18 +13846,12 @@ Te imaginaron como anciano y como joven, Describieron Tu juventud y Tu vejez.
 חזן זִקְנָה בְּיוֹם דִּין וּבַחֲרוּת בְּיוֹם קְרָב. כְּאִישׁ מִלְחָמוֹת יָדָיו לוֹ רָב:
 
 
-Te concibieron cual anciano, en el día del juicio, Y como joven en el campo de batalla.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 13
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/13](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/13)
 
 
 **קהל חָבַשׁ כּוֹבַע יְשׁוּעָה בְּרֹאשׁוֹ. הוֹשִֽׁיעָה לוֹ יְמִינוֹ וּזְרֽוֹעַ קָדְשׁוֹ:**
-
-
-Cual guerrero poderoso e invencible Portando el casco de la salvación en su cabeza Cuando Tu diestra traía la victoria.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 14
@@ -14036,18 +13862,12 @@ Cual guerrero poderoso e invencible Portando el casco de la salvación en su cab
 חזן טַלְלֵי אוֹרוֹת רֹאשׁוֹ נִמְלָא. קְוֻצּוֹתָיו רְסִיסֵי לָֽיְלָה:
 
 
-Te imaginaron envuelto en rocío radiante Con bucles impregnados del rocío nocturno.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 15
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/15](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/15)
 
 
 **קהל יִתְפָּאֵר בִּי כִּי חָפֵץ בִּי. וְהוּא יִהְיֶה לִי לַעֲטֶֽרֶת צְבִי:**
-
-
-Me eleva prodigándome Su amor, Siendo para mí, cual corona de belleza.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 16
@@ -14058,18 +13878,12 @@ Me eleva prodigándome Su amor, Siendo para mí, cual corona de belleza.
 חזן כֶּֽתֶם טָהוֹר פָּז דְּמוּת רֹאשוֹ. וְחַק עַל מֵֽצַח כְּבוֹד שֵׁם קָדְשׁוֹ:
 
 
-Diviso Su cabeza resplandeciente cual oro, Con Su sagrado nombre grabado en la frente.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 17
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/17](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/17)
 
 
 **קהל לְחֵן וּלְכָבוֹד צְבִי תִפְאָרָה. אֻמָּתוֹ לוֹ עִטְּרָה עֲטָרָה:**
-
-
-Su pueblo Le confiere una corona de gloria. Testimonio a Su majestad y gracia.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 18
@@ -14088,18 +13902,12 @@ Su pueblo Le confiere una corona de gloria. Testimonio a Su majestad y gracia.
 **קהל נְוֵה הַצֶּֽדֶק צְבִי תִפְאַרְתּוֹ. יַעֲלֶה נָא עַל רֹאשׁ שִׂמְחָתוֹ:**
 
 
-Jerusalem, sede de la justicia, Es Su regocijo y suprema felicidad.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 20
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/20](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/20)
 
 
 חזן סְגֻלָּתוֹ תְּהִי בְיָדוֹ עֲטֶֽרֶת. וּצְנִיף מְלוּכָה צְבִי תִפְאֶֽרֶת:
-
-
-Su pueblo predilecto Será Su corona, Cual diadema real y ornamento de gloria.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 21
@@ -14110,18 +13918,12 @@ Su pueblo predilecto Será Su corona, Cual diadema real y ornamento de gloria.
 **קהל עֲמוּסִים נְשָׂאָם עֲטֶרֶת עִנְּדָם. מֵאֲשֶׁר יָקְרוּ בְּעֵינָיו כִּבְּדָם:**
 
 
-Elevó a Su pueblo y lo revistió con corona, Con Su gran amor, lo ha honrado.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 22
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/22](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/22)
 
 
 חזן פְּאֵרוֹ עָלַי וּפְאֵרִי עָלָיו. וְקָרוֹב אֵלַי בְּקָרְאִי אֵלָיו:
-
-
-Yo proclamo Su unidad, Él declara mi gloria Él me asiste cuando Lo invoco.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 23
@@ -14132,18 +13934,12 @@ Yo proclamo Su unidad, Él declara mi gloria Él me asiste cuando Lo invoco.
 **קהל צַח וְאָדוֹם לִלְבוּשׁוֹ אָדוֹם. פּוּרָה בְּדָרְכוֹ בְּבוֹאוֹ מֵאֱדוֹם:**
 
 
-Como el fuego rojo aparecerá entre los pueblos En el día del juicio, entonces los purificará.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 24
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/24](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/24)
 
 
 חזן קֶֽשֶׁר תְּפִלִּין הֶרְאָה לֶעָנָו. תְּמוּנַת יְהֹוָה לְנֶֽגֶד עֵינָיו:
-
-
-Símbolos de Su esencia, reveló a Moisés, humilde servidor, C uando la visión Divina, Él presenció.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 25
@@ -14154,18 +13950,12 @@ Símbolos de Su esencia, reveló a Moisés, humilde servidor, C uando la visión
 **קהל רוֹצֶה בְּעַמּוֹ עֲנָוִים יְפָאֵר. יוֹשֵׁב תְּהִלּוֹת בָּם לְהִתְפָּאֵר:**
 
 
-Ama a Su pueblo, por su humildad. Él, que es alabado, se glorifica con Su grey.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 26
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/26](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/26)
 
 
 חזן רֹאשׁ דְּבָרְךָ אֱמֶת קוֹרֵא מֵרֹאשׁ. דּוֹר וָדוֹר עַם דּוֹרֶשְׁךָ דְּרוֹשׁ:
-
-
-La esencia de Tu verbo es la verdad. Prevees el fin de las cosas desde el principio. Busca a Tu pueblo, que Te invoca a través de los siglos.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 27
@@ -14176,18 +13966,12 @@ La esencia de Tu verbo es la verdad. Prevees el fin de las cosas desde el princi
 **קהל שִׁית הֲמוֹן שִׁירַי עָלֶֽיךָ. וְרִנָּתִי תִּקְרַב אֵלֶֽיךָ:**
 
 
-Lleguen hacia Ti mis numerosos cantos, Acepta mi oración que a Ti dirijo.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 28
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/28](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/28)
 
 
 חזן תְּהִלָּתִי תְהִי לְרֹאשְׁךָ עֲטֶֽרֶת. וּתְפִלָּתִי תִּכּוֹן קְטֹֽרֶת:
-
-
-Recibe mis loores cual corona para Tu cabeza, Acepta mis plegarias como aromático incienso.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 29
@@ -14198,18 +13982,12 @@ Recibe mis loores cual corona para Tu cabeza, Acepta mis plegarias como aromáti
 **קהל תִּיקַר שִׁירַת רָשׁ בְּעֵינֶֽיךָ. כַּשִּׁיר יוּשַׁר עַל קָרְבָּנֶֽיךָ:**
 
 
-Plázcate recibir mi humilde cántico Cual canto de los Levitas en Tu Templo.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 30
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/30](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/30)
 
 
 חזן בִּרְכָתִי תַעֲלֶה לְרֹאשׁ מַשְׁבִּיר. מְחוֹלֵל וּמוֹלִיד צַדִּיק כַּבִּיר:
-
-
-Lleguen hasta Tu trono mis oraciones, Augusto Soberano, Creador de todo.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 31
@@ -14228,18 +14006,12 @@ Lleguen hasta Tu trono mis oraciones, Augusto Soberano, Creador de todo.
 חזן יֶעֱרַב נָא שִׂיחִי עָלֶיךָ. כִּי נַפְשִׁי תַעֲרוֹג אֵלֶיךָ:
 
 
-Sean agradables ante Ti, mis meditaciones Pues mi alma, oh Dios, Te anhela.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, First Day of Rosh Hashana, Hymn of Glory 33
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/33](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_First%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/33)
 
 
 לְךָ יְהֹוָה הַגְּדֻלָּה וְהַגְּבוּרָה וְהַתִּפְאֶֽרֶת וְהַנֵּֽצַח וְהַהוֹד כִּי כֹל בַּשָּׁמַֽיִם וּבָאָֽרֶץ. לְךָ יְהֹוָה הַמַּמְלָכָה וְהַמִּתְנַשֵּׂא לְכֹל לְרֹאשׁ. מִי יְמַלֵּל גְּבוּרוֹת יְהֹוָה יַשְׁמִֽיעַ כָּל־תְּהִלָּתוֹ:
-
-
-Tuyos son, oh Dios, la grandeza y el poder, la gloria, la victoria y el resplandor: pues todo lo que hay en los cielos y en la tierra es Tuyo. Tuyo es el reino y Tú eres exaltado y supremo sobre todos. ¿Podrá el hombre contar la magnitud de Dios o expresar todos Sus loores?
 
 
 
@@ -15588,9 +15360,6 @@ Who is perfect and completely just with those who are perfect [with Him:] And al
 תֻּשְׂגַּב לְבַדְּךָ וְתִמְלֹךְ עַל כֹּל בְּיִחוּד: כַּכָּתוּב עַל יַד נְבִיאֶֽךָ וְהָיָה יְהֹוָה לְמֶֽלֶךְ עַל כָּל הָאָֽרֶץ בַּיּוֹם הַהוּא יִהְיֶה יְהֹוָה אֶחָד וּשְׁמוֹ אֶחָד:
 
 
-Únicamente Tú eres exaltado, y Tu Unidad reina sobre toda la creación; pues así está escrito en la visión de Tu profeta: “Dios reinará sobre todo el Universo, en aquel día el Eterno será Único, y Su nombre Único.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Kedushah 40
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/40](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Kedushah/r/40)
@@ -15822,10 +15591,6 @@ Our God and God of our fathers, be with the mouths of those who have been sent b
 תקיעה: שברים תרועה: תקיעה:1
 
 
-*Se toca el Shofar, siempre que la festividad no acaezca en Shabat*
-TEKIA, SHEVARIM TERUA, TEKIA
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Malkhuyot 15
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/15](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Malkhuyot/r/15)
@@ -15906,10 +15671,6 @@ May the utterance of our lips be pleasing unto You, Almighty, Most High and Upli
 תקיעה: שברים תרועה: תקיעה:
 
 
-*Se toca el Shofar, siempre que la festividad no acaezca en Shabat*
-TEKIA, SHEVARIM TERUA, TEKIA
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Zikhronot 6
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/6](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Zikhronot/r/6)
@@ -15985,10 +15746,6 @@ May the utterance of our lips be pleasing unto You, Almighty, Most High and Upli
 
 
 תקיעה: שברים תרועה: תקיעה:
-
-
-*Se toca el Shofar, siempre que la festividad no acaezca en Shabat*
-TEKIA, SHEVARIM TERUA, TEKIA*Se toca el Shofar, siempre que la festividad no acaezca en Shabat*
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Shofarot 6
@@ -16640,18 +16397,12 @@ footnotes:
 חזן אַנְעִים זְמִירוֹת וְשִׁירִים אֶאֱרוֹג. כִּי אֵלֶֽיךָ נַפְשִׁי תַעֲרוֹג:
 
 
-Entono melodías y compongo poesías Porque mi alma, Dios mío, Te anhela.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 3
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/3](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/3)
 
 
 **קהל נַפְשִׁי חָמְדָה בְּצֵל יָדֶֽיךָ. לָדַֽעַת כָּל רָז סוֹדֶֽךָ:**
-
-
-Mi alma añora la protección de Tu poder, Desea develar la profundidad de Tus misterios.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 4
@@ -16662,18 +16413,12 @@ Mi alma añora la protección de Tu poder, Desea develar la profundidad de Tus m
 חזן מִדֵּי דַבְּרִי בִּכְבוֹדֶֽךָ. הוֹמֶה לִבִּי אֶל דּוֹדֶֽיךָ:
 
 
-Cuando mi boca canta Tu gloria Mi corazón gime por Tu amor.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 5
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/5](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/5)
 
 
 **קהל עַל כֵּן אֲדַבֵּר בְּךָ נִכְבָּדוֹת. וְשִׁמְךָ אֲכַבֵּד בְּשִׁירֵי יְדִידוֹת:**
-
-
-Por eso proclamo Tus loores Y consagraré, a Tu gloria, cantos de amor.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 6
@@ -16684,18 +16429,12 @@ Por eso proclamo Tus loores Y consagraré, a Tu gloria, cantos de amor.
 חזן אֲסַפְּרָה כְּבוֹדְךָ וְלֹא רְאִיתִֽיךָ. אֲדַמְּךָ אֲכַנְּךָ וְלֹא יְדַעְתִּֽיךָ:
 
 
-Relato Tu magnificencia, aunque no Te he visto, Te imagino y Te invoco, aunque desconozco Tu esencia.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 7
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/7](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/7)
 
 
 **קהל בְּיַד נְבִיאֶֽיךָ בְּסוֹד עֲבָדֶֽיךָ. דִּמִּֽיתָ הֲדַר כְּבוֹד הוֹדֶֽךָ:**
-
-
-Por medio de Tus profetas, Tus nobles servidores, Nos revelaste el esplendor de Tu majestad.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 8
@@ -16706,18 +16445,12 @@ Por medio de Tus profetas, Tus nobles servidores, Nos revelaste el esplendor de 
 חזן גְּדֻלָּתְךָ וּגְבוּרָתֶֽךָ. כִּנּוּ לְתֹקֶף פְּעֻלָּתֶֽךָ:
 
 
-Tu grandeza y poder descubrieron Por la magnitud de Tu creación.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 9
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/9](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/9)
 
 
 **קהל דִּמּוּ אוֹתְךָ וְלֹא כְּפִי יֶשְׁךָ. וַיַּשְׁוֽוּךָ לְפִי מַעֲשֶֽׂיךָ:**
-
-
-Te imaginaron, sin conocer Tu esencia, Te describieron en consonancia con Tus obras.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 10
@@ -16728,18 +16461,12 @@ Te imaginaron, sin conocer Tu esencia, Te describieron en consonancia con Tus ob
 חזן הִמְשִׁילֽוּךָ בְּרוֹב חֶזְיוֹנוֹת. הִנְּךָ אֶחָד בְּכָל דִּמְיוֹנוֹת:
 
 
-Te concibieron en múltiples visiones, Más eres Único en todas Tus manifestaciones.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 11
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/11](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/11)
 
 
 **קהל וַיֶּחֱזוּ בְךָ זִקְנָה וּבַחֲרוּת. וּשְׂעַר רֹאשְׁךָ בְּשֵׂיבָה וְשַׁחֲרוּת:**
-
-
-Te imaginaron como anciano y como joven, Describieron Tu juventud y Tu vejez.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 12
@@ -16750,18 +16477,12 @@ Te imaginaron como anciano y como joven, Describieron Tu juventud y Tu vejez.
 חזן זִקְנָה בְּיוֹם דִּין וּבַחֲרוּת בְּיוֹם קְרָב. כְּאִישׁ מִלְחָמוֹת יָדָיו לוֹ רָב:
 
 
-Te concibieron cual anciano, en el día del juicio, Y como joven en el campo de batalla.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 13
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/13](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/13)
 
 
 **קהל חָבַשׁ כּוֹבַע יְשׁוּעָה בְּרֹאשׁוֹ. הוֹשִֽׁיעָה לוֹ יְמִינוֹ וּזְרֽוֹעַ קָדְשׁוֹ:**
-
-
-Cual guerrero poderoso e invencible Portando el casco de la salvación en su cabeza Cuando Tu diestra traía la victoria.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 14
@@ -16772,18 +16493,12 @@ Cual guerrero poderoso e invencible Portando el casco de la salvación en su cab
 חזן טַלְלֵי אוֹרוֹת רֹאשׁוֹ נִמְלָא. קְוֻצּוֹתָיו רְסִיסֵי לָֽיְלָה:
 
 
-Te imaginaron envuelto en rocío radiante Con bucles impregnados del rocío nocturno.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 15
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/15](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/15)
 
 
 **קהל יִתְפָּאֵר בִּי כִּי חָפֵץ בִּי. וְהוּא יִהְיֶה לִי לַעֲטֶֽרֶת צְבִי:**
-
-
-Me eleva prodigándome Su amor, Siendo para mí, cual corona de belleza.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 16
@@ -16794,18 +16509,12 @@ Me eleva prodigándome Su amor, Siendo para mí, cual corona de belleza.
 חזן כֶּֽתֶם טָהוֹר פָּז דְּמוּת רֹאשוֹ. וְחַק עַל מֵֽצַח כְּבוֹד שֵׁם קָדְשׁוֹ:
 
 
-Diviso Su cabeza resplandeciente cual oro, Con Su sagrado nombre grabado en la frente.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 17
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/17](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/17)
 
 
 **קהל לְחֵן וּלְכָבוֹד צְבִי תִפְאָרָה. אֻמָּתוֹ לוֹ עִטְּרָה עֲטָרָה:**
-
-
-Su pueblo Le confiere una corona de gloria. Testimonio a Su majestad y gracia.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 18
@@ -16824,18 +16533,12 @@ Su pueblo Le confiere una corona de gloria. Testimonio a Su majestad y gracia.
 **קהל נְוֵה הַצֶּֽדֶק צְבִי תִפְאַרְתּוֹ. יַעֲלֶה נָא עַל רֹאשׁ שִׂמְחָתוֹ:**
 
 
-Jerusalem, sede de la justicia, Es Su regocijo y suprema felicidad.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 20
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/20](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/20)
 
 
 חזן סְגֻלָּתוֹ תְּהִי בְיָדוֹ עֲטֶֽרֶת. וּצְנִיף מְלוּכָה צְבִי תִפְאֶֽרֶת:
-
-
-Su pueblo predilecto Será Su corona, Cual diadema real y ornamento de gloria.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 21
@@ -16846,18 +16549,12 @@ Su pueblo predilecto Será Su corona, Cual diadema real y ornamento de gloria.
 **קהל עֲמוּסִים נְשָׂאָם עֲטֶרֶת עִנְּדָם. מֵאֲשֶׁר יָקְרוּ בְּעֵינָיו כִּבְּדָם:**
 
 
-Elevó a Su pueblo y lo revistió con corona, Con Su gran amor, lo ha honrado.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 22
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/22](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/22)
 
 
 חזן פְּאֵרוֹ עָלַי וּפְאֵרִי עָלָיו. וְקָרוֹב אֵלַי בְּקָרְאִי אֵלָיו:
-
-
-Yo proclamo Su unidad, Él declara mi gloria Él me asiste cuando Lo invoco.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 23
@@ -16868,18 +16565,12 @@ Yo proclamo Su unidad, Él declara mi gloria Él me asiste cuando Lo invoco.
 **קהל צַח וְאָדוֹם לִלְבוּשׁוֹ אָדוֹם. פּוּרָה בְּדָרְכוֹ בְּבוֹאוֹ מֵאֱדוֹם:**
 
 
-Como el fuego rojo aparecerá entre los pueblos En el día del juicio, entonces los purificará.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 24
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/24](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/24)
 
 
 חזן קֶֽשֶׁר תְּפִלִּין הֶרְאָה לֶעָנָו. תְּמוּנַת יְהֹוָה לְנֶֽגֶד עֵינָיו:
-
-
-Símbolos de Su esencia, reveló a Moisés, humilde servidor, C uando la visión Divina, Él presenció.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 25
@@ -16890,18 +16581,12 @@ Símbolos de Su esencia, reveló a Moisés, humilde servidor, C uando la visión
 **קהל רוֹצֶה בְּעַמּוֹ עֲנָוִים יְפָאֵר. יוֹשֵׁב תְּהִלּוֹת בָּם לְהִתְפָּאֵר:**
 
 
-Ama a Su pueblo, por su humildad. Él, que es alabado, se glorifica con Su grey.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 26
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/26](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/26)
 
 
 חזן רֹאשׁ דְּבָרְךָ אֱמֶת קוֹרֵא מֵרֹאשׁ. דּוֹר וָדוֹר עַם דּוֹרֶשְׁךָ דְּרוֹשׁ:
-
-
-La esencia de Tu verbo es la verdad. Prevees el fin de las cosas desde el principio. Busca a Tu pueblo, que Te invoca a través de los siglos.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 27
@@ -16912,18 +16597,12 @@ La esencia de Tu verbo es la verdad. Prevees el fin de las cosas desde el princi
 **קהל שִׁית הֲמוֹן שִׁירַי עָלֶֽיךָ. וְרִנָּתִי תִּקְרַב אֵלֶֽיךָ:**
 
 
-Lleguen hacia Ti mis numerosos cantos, Acepta mi oración que a Ti dirijo.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 28
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/28](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/28)
 
 
 חזן תְּהִלָּתִי תְהִי לְרֹאשְׁךָ עֲטֶֽרֶת. וּתְפִלָּתִי תִּכּוֹן קְטֹֽרֶת:
-
-
-Recibe mis loores cual corona para Tu cabeza, Acepta mis plegarias como aromático incienso.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 29
@@ -16934,18 +16613,12 @@ Recibe mis loores cual corona para Tu cabeza, Acepta mis plegarias como aromáti
 **קהל תִּיקַר שִׁירַת רָשׁ בְּעֵינֶֽיךָ. כַּשִּׁיר יוּשַׁר עַל קָרְבָּנֶֽיךָ:**
 
 
-Plázcate recibir mi humilde cántico Cual canto de los Levitas en Tu Templo.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 30
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/30](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/30)
 
 
 חזן בִּרְכָתִי תַעֲלֶה לְרֹאשׁ מַשְׁבִּיר. מְחוֹלֵל וּמוֹלִיד צַדִּיק כַּבִּיר:
-
-
-Lleguen hasta Tu trono mis oraciones, Augusto Soberano, Creador de todo.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 31
@@ -16964,18 +16637,12 @@ Lleguen hasta Tu trono mis oraciones, Augusto Soberano, Creador de todo.
 חזן יֶעֱרַב נָא שִׂיחִי עָלֶיךָ. כִּי נַפְשִׁי תַעֲרוֹג אֵלֶיךָ:
 
 
-Sean agradables ante Ti, mis meditaciones Pues mi alma, oh Dios, Te anhela.
-
-
 ###### Machzor Rosh Hashanah Ashkenaz, Musaf, Second Day of Rosh Hashana, Hymn of Glory 33
 
 [https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/33](https://torahapp.org/share/book/Machzor%20Rosh%20Hashanah%20Ashkenaz/s/Musaf,_Second%20Day%20of%20Rosh%20Hashana,_Hymn%20of%20Glory/r/33)
 
 
 לְךָ יְהֹוָה הַגְּדֻלָּה וְהַגְּבוּרָה וְהַתִּפְאֶֽרֶת וְהַנֵּֽצַח וְהַהוֹד כִּי כֹל בַּשָּׁמַֽיִם וּבָאָֽרֶץ. לְךָ יְהֹוָה הַמַּמְלָכָה וְהַמִּתְנַשֵּׂא לְכֹל לְרֹאשׁ. מִי יְמַלֵּל גְּבוּרוֹת יְהֹוָה יַשְׁמִֽיעַ כָּל־תְּהִלָּתוֹ:
-
-
-Tuyos son, oh Dios, la grandeza y el poder, la gloria, la victoria y el resplandor: pues todo lo que hay en los cielos y en la tierra es Tuyo. Tuyo es el reino y Tú eres exaltado y supremo sobre todos. ¿Podrá el hombre contar la magnitud de Dios o expresar todos Sus loores?
 
 
 
@@ -17212,9 +16879,6 @@ May the Father of mercy have compassion on the people borne by Him, and may He r
 
 
 הַֽאֲזִ֥ינוּ הַשָּׁמַ֖יִם וַֽאֲדַבֵּ֑רָה וְתִשְׁמַ֥ע הָאָ֖רֶץ אִמְרֵי־פִֽי: יַֽעֲרֹ֤ף כַּמָּטָר֙ לִקְחִ֔י תִּזַּ֥ל כַּטַּ֖ל אִמְרָתִ֑י כִּשְׂעִירִ֣ם עֲלֵי־דֶ֔שֶׁא וְכִרְבִיבִ֖ים עֲלֵי־עֵֽשֶׂב: כִּ֛י שֵׁ֥ם יְהֹוָ֖ה אֶקְרָ֑א הָב֥וּ גֹ֖דֶל לֵֽאלֹהֵֽינוּ: (לוי) הַצּוּר֙ תָּמִ֣ים פָּֽעֳל֔וֹ כִּ֥י כָל־דְּרָכָ֖יו מִשְׁפָּ֑ט אֵ֤ל אֱמוּנָה֙ וְאֵ֣ין עָ֔וֶל צַדִּ֥יק וְיָשָׁ֖ר הֽוּא: שִׁחֵ֥ת ל֛וֹ לֹ֖א בָּנָ֣יו מוּמָ֑ם דּ֥וֹר עִקֵּ֖שׁ וּפְתַלְתֹּֽל: הַלְיְהֹוָה֙ תִּגְמְלוּ־זֹ֔את עַ֥ם נָבָ֖ל וְלֹ֣א חָכָ֑ם הֲלוֹא־הוּא֙ אָבִ֣יךָ קָּנֶ֔ךָ ה֥וּא עָֽשְׂךָ֖ וַֽיְכֹֽנְנֶֽךָ: (ישראל) זְכֹר֙ יְמ֣וֹת עוֹלָ֔ם בִּ֖ינוּ שְׁנ֣וֹת דֹּר־וָדֹ֑ר שְׁאַ֤ל אָבִ֨יךָ֙ וְיַגֵּ֔דְךָ זְקֵנֶ֖יךָ וְיֹ֥אמְרוּ לָֽךְ: בְּהַנְחֵ֤ל עֶלְיוֹן֙ גּוֹיִ֔ם בְּהַפְרִיד֖וֹ בְּנֵ֣י אָדָ֑ם יַצֵּב֙ גְּבֻלֹ֣ת עַמִּ֔ים לְמִסְפַּ֖ר בְּנֵ֥י יִשְׂרָאֵֽל: כִּ֛י חֵ֥לֶק יְהֹוָ֖ה עַמּ֑וֹ יַֽעֲקֹ֖ב חֶ֥בֶל נַֽחֲלָתֽוֹ: יִמְצָאֵ֨הוּ֙ בְּאֶ֣רֶץ מִדְבָּ֔ר וּבְתֹ֖הוּ יְלֵ֣ל יְשִׁמֹ֑ן יְסֹֽבְבֶ֨נְהוּ֙ יְב֣וֹנְנֵ֔הוּ יִצְּרֶ֖נְהוּ כְּאִישׁ֥וֹן עֵינֽוֹ: כְּנֶ֨שֶׁר֙ יָעִ֣יר קִנּ֔וֹ עַל־גּֽוֹזָלָ֖יו יְרַחֵ֑ף יִפְרֹ֤שׂ כְּנָפָיו֙ יִקָּחֵ֔הוּ יִשָּׂאֵ֖הוּ עַל־אֶבְרָתֽוֹ: יְהֹוָ֖ה בָּדָ֣ד יַנְחֶ֑נּוּ וְאֵ֥ין עִמּ֖וֹ אֵ֥ל נֵכָֽר:
-
-
-Escuchad, cielos y hablaré, oiga la tierra las palabras de mi boca. Caiga mi doctrina como gotas de lluvia, destile cual rocío mi palabra; como llovizna sobre la hierba, como las gotas de lluvia sobre el césped. Porque voy a invocar el nombre de Dios, atribuid pues, Gloria a nuestro Dios. Él nuestro Protector, Sus obras son perfectas, pues todos Sus caminos son Justicia; Él es Dios de la verdad, en Él no hay iniquidad. Él es justo y recto. ¿Lo contrarían con su corrupción? No; de Sus hijos es el defecto; generación sinuosa y perversa. ¿Así retribuís a Adonai? Pueblo necio y ciertamente no sabio. ¿No es Él Tu Padre que te creó, el que Te hizo y Te formó? Rememora tiempos pretéritos, considera los años de generaciones pasadas, pregunta a tu padre y te enseñará, a tus ancianos y te dirán. Cuando el Altísimo concedió a los pueblos sus heredades, cuando separó a los hijos de los hombres; estableció los límites de los pueblos, según el número de los hijos de Israel. Pues la porción de Adonai es Su pueblo; Jacob es Su heredad, lo halló en tierra desierta, en región inculta entre aullidos de soledad. Lo circundó con Sus enseñanzas y le concedió discernimiento cuidándolo como a la niña de Sus ojos. Cual águila que despierta a su nido, cuando planea piadosamente sobre sus polluelos, así Él extendió Sus alas y los cobijó, transportolos sobre su plumaje. Adonai sólo lo guiaba, no estaba con Él ninguna divinidad extraña.
 
 
 ###### Machzor Rosh Hashanah Ashkenaz, Mincha, Berich Shemei 16

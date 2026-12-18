@@ -16,17 +16,9 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Tur Orach Chaim, Vilna, 1923 (Segments: 12548, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 11)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 9)
 
 # Bach — part 2 of 5
-
-###### Bach, Orach Chayim 468:13:1
-
-[https://torahapp.org/share/book/Bach/s/Orach%20Chayim/r/468:13:1](https://torahapp.org/share/book/Bach/s/Orach%20Chayim/r/468:13:1)
-
-
-ומ"ש כל היום נראה שדעתו מדאמר לשם תנן מוליכין ומביאין כלים מבית האומן ורמינהי אין מביאין כלים מבית האומן ומשני ל"ק כאן בי"ד כאן בח"ה ומדלא משני הא והא בי"ד וכאן קודם חצות וכאן לאחר חצות אלמא דבי"ד כל היום מותר:
-
 
 ###### Bach, Orach Chayim 468:14:1
 
@@ -21771,5 +21763,13 @@ And each one must send portions to his fellow, etc. [That is] in the first chapt
 
 
 ומ"ש אבל בדבר שמכניסו לקיום יראה מלשון רש"י וכו' ג"ז מדברי הרא"ש לשם שכתב שאין לשון רש"י מוכיח כן אלא שיראה כן מלשונו ע"ש:
+
+
+###### Bach, Yoreh De'ah 137:4:1
+
+[https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/137:4:1](https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/137:4:1)
+
+
+וכתב הרשב"א שאם נתן בו קיתון של מים וכו' פי' אם נתן דיעבד שרי אבל לכתחלה אסור ליתן דאין מבטלין איסור לכתחלה ועיין במ"ש בסימן קל"ד ס"ג בדין זה:
 
 

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Venice 1545 (Segments: 2765, License: unknown)
 
-Version (En): Sifra by Rabbi Shraga Silverstein (Segments: 2742)
+Version (En): Sifra by Rabbi Shraga Silverstein; Sefaria Community Translation (Segments: 2742)
 
 
 ## Baraita DeRabbi Yishmael

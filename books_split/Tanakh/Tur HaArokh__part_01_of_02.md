@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Perush al ha-Torah, Hanover, 1838 (Segments: 2843, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 2790)
+Version (En): Tur on the Torah, trans. Eliyahu Munk; Sefaria Community Translation (Segments: 2790)
 
 # Tur HaArokh — part 1 of 2
 

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 3694, License: Public Domain)
 
-Version (En): Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955 (Segments: 577)
+Version (En): Sefaria Community Translation; Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955; Wikisource Shulchan Aruch (Segments: 577)
 
 
 ## Siman 1

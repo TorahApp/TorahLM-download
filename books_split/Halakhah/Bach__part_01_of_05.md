@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Tur Orach Chaim, Vilna, 1923 (Segments: 12548, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 11)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 9)
 
 # Bach — part 1 of 5
 
@@ -36,18 +36,12 @@ Version (En): Sefaria Community Translation (Segments: 11)
 יהודה בן תימא אומר הוי עז כנמר וכו'. נמר הוא מה שקורין בל"א רי"ש ולא כטועין שהיא לביאה נקבה: פרט ד' דברים כו' נראה דמשום דלכאורה משמע שאלו הדברים הארבעה לא באו אלא לעורר את האדם דרך כלל שיהא זהיר וזריז לעשות רצון אביו שבשמים ולכן הזהירו בלשון כפול ומשולש ומרובע הוי עז כנמר וכו'. אבל אין הדברים מורין על גוף העבודה ופרטיה וא"כ קשה דהו"ל להסמיך עז כנמר לגבור כארי שהם ענין אחד ע"כ פי' דאלו הדברים הם להורות על ד' פרטים בגוף העבודה דלפי זה לא קשיא כאשר יתבאר בסייעתא דשמיא. וגם בכלל זה לומר דאע"פ דבמילי דעלמא שתים הן דקל כנשר היינו ענין רץ כצבי ועז כנמר היינו ענין גבור כארי מ"מ בעבודת הבורא יתב' ארבעה עניינים הן כמו שיתבאר בס"ד ולפי זה נמשך להקשות למה התחיל בעז כנמר הניחא אם היינו מפרשים שהדברים כולם מורים על הזירוז בלבד לקיים עבודת הש"י דרך כלל ליכא קושיא מהתחלת עז כנמר דמ"ש הא מהא אבל כיון שבא לפרט פרטי העבודה ומשמעו' עז כנמר הוא לומר שיהא עז בשעה שעושה עבודתו שלא יפסוק ממנה בשום פנים לפ"ז קשה דמאחר דקל כנשר ורץ כצבי משמעותן הוא שיהא קל ורץ לעבודתו יתברך א"כ הו"ל להקדימן דהלא מקודם הוא קל ורץ ואח"כ עוסק בעבודה ואמר לפי שהוא כלל גדול כו' כלומר עניינו אינו כי אם אזהרה על שיעיז פניו כנגד המלעיגין כו' והוא כלל גדול שצריך להזהיר עליו בתחלה. ואמר ואל תמנע מלעשות המצוה כלומר אינו לדבר להם דברי עזות אלא לענין שלא ימנע מלעשות המצוה:
 
 
-Traducción al Español
-
-
 ###### Bach, Orach Chayim 1:2:1
 
 [https://torahapp.org/share/book/Bach/s/Orach%20Chayim/r/1:2:1](https://torahapp.org/share/book/Bach/s/Orach%20Chayim/r/1:2:1)
 
 
 ומ"ש וכן אמר ריב"ז וכו' פ' ת"ה (דף כ"ח) כלו' אין לתמוה למה צריך להזהיר ע"ז כי אין אדם שיניח מלעשות המצוה מפני המלעיגין לז"א וכן אמר ריב"ז אצל המורא וכן הוא לענין הבושה:
-
-
-"Y lo que está escrito, 'y así dijo Rabí Iojanán ben Zakai, etc.' en el capítulo 'Ta'anit' (página 28), significa que no hay que asombrarse de por qué es necesario advertir sobre esto, ya que no hay persona que se abstenga de cumplir el mandamiento por causa de los burladores. Esto es lo que dijo Rabí Iojanán ben Zakai con respecto al temor, y lo mismo se aplica a la vergüenza."...
 
 
 ###### Bach, Orach Chayim 1:3:1
@@ -21025,5 +21019,13 @@ And the same law applies to men and women, in that they are obligated in the Kid
 
 
 מוליכין ומביאין כלים וכו' משנה שם:
+
+
+###### Bach, Orach Chayim 468:13:1
+
+[https://torahapp.org/share/book/Bach/s/Orach%20Chayim/r/468:13:1](https://torahapp.org/share/book/Bach/s/Orach%20Chayim/r/468:13:1)
+
+
+ומ"ש כל היום נראה שדעתו מדאמר לשם תנן מוליכין ומביאין כלים מבית האומן ורמינהי אין מביאין כלים מבית האומן ומשני ל"ק כאן בי"ד כאן בח"ה ומדלא משני הא והא בי"ד וכאן קודם חצות וכאן לאחר חצות אלמא דבי"ד כל היום מותר:
 
 

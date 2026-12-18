@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Hebrew books (Segments: 1551, License: unknown)
 
-Version (En): Sefaria Community Translation (Segments: 48)
+Version (En): Sefaria Community Translation; automated translation (Segments: 48)
 
 
 ## Daf 2a

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 452, License: Public Domain)
 
-Version (En): Natan Waingortin, Spanish [es] (Segments: 18)
+Version (En): Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 12)
 
 
 ## Chapter 1
@@ -513,18 +513,12 @@ Amor Lahem = tell them (God commands Moses to tell the Kohanim): Tell = Amor, th
 **יברכך ה' וישמרך** התחלת התיבות עולה כ"ו כנגד השם של ד' אותיות וסוף התיבות כה"ך עולה מ"ה כנגד השם של מ"ה תיבות וזהו ה' ישמר צאתך ובואך. וג' תיבות בפסוק כדי להזכיר זכות ג' אבות ובהם ט"ו אותיות על שם האבות שראו זה את זה שלשתן ביחד ט"ו שנים וזכות השבטים עם האבות הם ט"ו. יברכך בזכות אברהם דכתיב ביה וה' ברך את אברהם בכל וג' תיבות בפ' כנגד ג' ברכות שנאמרו בו ואברכך. והיה ברכה. ואברכה מברכיך:
 
 
-Yebarejejá H veishmereja = Que D’s te bendiga y te cuide: Las iniciales de estas 3 palabras suman 26 (iud=10, iud=10, vav=6), como el Nombre de letras de Dios (iud=10, hei=5, vav=6, hei=5). Y las últimas letras de las tres palabras suman 45 (jaf=20, hei=5, jaf=20), como el Nombre Divino de 45 palabras. Por eso dice “Que Dios ‘cuide’ tu salida y tu venida” (Salmos 121:8). 3 palabras tiene este pasuk, para evocar el mérito de los 3 Patriarcas. 15 letras tiene este pasuk, porque durante 15 años llegaron a vivir los 3 juntos. Y sumando el mérito de las 12 tribus con los 3 patriarcas, da 15. Yebarejejá = que te bendiga: Por mérito de Abraham, como está escrito: “Y Dios bendijo a Abraham en todo” (Bereshit 24:1). El pasuk tiene 3 palabras, como las 3 Berajot que recibió Abraham: “vaabarejá”, “veheié berajá” y “vaabarejá mebarejeja” (12:2-3)
-
-
 ###### Kitzur Ba'al HaTurim on Numbers 6:24:2
 
 [https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Numbers/r/6:24:2](https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Numbers/r/6:24:2)
 
 
 **יברכך ה'** בגי' בנכסים ובגוף:
-
-
-Yebarejejá H’ = Que te bendiga Dios: En Guematria, esto equivale a “banesajim ubaguf”, que significa “(que D’s te bendiga) en lo material y en la salud”
 
 
 
@@ -538,9 +532,6 @@ Yebarejejá H’ = Que te bendiga Dios: En Guematria, esto equivale a “banesaj
 **יאר** כנגד יצחק שראה העקידה ומת והאיר הקב"ה את עיניו והחייהו כדאיתא בפרקי דר"א. יאר להפך ראי שהיה עולת ראיה ויש בו ה' תיבות וכ' אותיות כיצחק שהיה אחר כ' דורות ושמר ה' חומשי תורה:
 
 
-Yaer = que te ilumine: Esto refiere a Itzjak, que en la Akedá (atadura/sacrificio) murió. Pero D’s iluminó sus ojos y lo revivió. Así dice el Midrash (Pirkei deRabi Eliezer 31). Yaer (iud-alef-reish) El revés se lee “Reí”, porque fue un “Sacrificio de Reiá”. El Pasuk tiene 5 palabras y 20 letras. Itzjak vivió en la 20va generación de la humanidad, y cuidó-cumplió con los 5 libros de la Torá.
-
-
 
 ### Verse 26
 
@@ -552,9 +543,6 @@ Yaer = que te ilumine: Esto refiere a Itzjak, que en la Akedá (atadura/sacrific
 **ישא** כנגד יעקב וישא יעקב רגליו וכתיב ביה ושבתי בשלום ויש בו ז' תיבות כנגד השבטים אשר נולדו רובן בז' שנים וכ"ה אותיות כנגד כה תאמר לבית יעקב:
 
 
-Isá: Como Yaakov, que dice la Torá: “Vaisá=alzó Yaakov sus pies…” (Bereshit 29:1), y también dice: “Y volveré en Paz-Shalom” (28:21). El pasuk tiene 7 palabras, como las Tribus que nacieron en el lapso de 7 años. Y 25 letras, como está escrito “Ko=25=así le dirás a la Casa de Yaakov” (Shemot 19:3).
-
-
 ###### Kitzur Ba'al HaTurim on Numbers 6:26:2
 
 [https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Numbers/r/6:26:2](https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Numbers/r/6:26:2)
@@ -563,18 +551,12 @@ Isá: Como Yaakov, que dice la Torá: “Vaisá=alzó Yaakov sus pies…” (Ber
 **וישם** יש בו ז' תגין שבז' דרכים ישם לך שלום על שם בז' דרכים ינוסו לפניך:
 
 
-Veiasem: Esta palabra tiene 7 Taguin (coronitas en las letras de la Torá), porque por 7 caminos te dará la paz. “Por 7 caminos escaparán de ti [tus enemigos]” (Devarim 28:7).
-
-
 ###### Kitzur Ba'al HaTurim on Numbers 6:26:3
 
 [https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Numbers/r/6:26:3](https://torahapp.org/share/book/Kitzur%20Ba%27al%20HaTurim%20on%20Numbers/r/6:26:3)
 
 
 **שלום** בגימ' עשו לרמז הוי מקדים שלום לכל אדם ואפי' בשלום נכרי:
-
-
-Shalom: Shin=300, Lamed=30, Vav=6, Mem=40. En Guematria es igual a Eisav (Ain=70, Sin=300, Vav=6). Esto nos enseña: Procura desear la paz a todo ser humano, incluso la paz para con el no judío. [Eisav es hermano mellizo de Yaakov, de quien desciende el Imperio Romano y luego el cristianismo. Y a su vez, al emparentarse con Ishmael, engloba también al islam, abarcando lo “no judío”].
 
 
 

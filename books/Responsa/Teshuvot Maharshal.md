@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Teshuvot Maharshal, Lublin, 1574 (Segments: 473, License: Public Domain)
 
-Version (En): Sefaria Responsa Anthology (Segments: 432)
+Version (En): The Responsa of Solomon Luria, by Simon Hurwitz, N.Y., 1938; Sefaria Responsa Anthology (Segments: 432)
 
 
 ## Teshuva 1

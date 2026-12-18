@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015 (Segments: 104, License: CC-BY)
 
-Version (En): The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015 (Segments: 104)
+Version (En): The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015 (Segments: 98)
 
 
 ## Chapter 1
@@ -1856,9 +1856,6 @@ footnotes:
 **משנה** בנות צדוקין בזמן שנהגו ללכת בדרכי אבותן הרי הן ככותיות פירשו ללכת בדרכי ישראל הרי הן כישראל רבי יוסי אומר לעולם הן כישראל עד שיפרשו ללכת בדרכי אבותן:
 
 
-Les Sadducéennes, qui se rattachent aux usages de leurs ancêtres, sont égales aux Samaritaines. Si clics se distinguent d’eux et observent formellement les usages des Israélites, on les considère do même.
-
-
 
 ### Halakhah 3
 
@@ -1868,9 +1865,6 @@ Les Sadducéennes, qui se rattachent aux usages de leurs ancêtres, sont égales
 
 
 **משנה** דם נכרית ודם טהרה של מצורעת בית שמאי מטהרין ובית הלל אומרים כרוקה וכמימי רגליה דם יולדת שלא טבלה בית שמאי אומרים כרוקה וכמימי רגליה ובית הלל אומרים מטמא לח ויבש ומודין ביולדת בזוב שהוא מטמא לח ויבש:
-
-
-Le sang vu par une païenne et l’écoulement sanguin pur d’une femme lépreuse restent purs, selon l‘école de Schammaï ; d'après l’écolo do Hillci, il équivaut à la salive de celle femme (est impur), ou à son urine. Le sang d'une accouchée qui n’a pas encore pris le bain de purification, selon l’école de Schammaï, équivaut à sa salive ou à son urine (impure) ; selon l'école de Hillel, il rend impur soit humide, soit sec. Ils reconnaissent tous que si la femme accoucho pendant qu’elle csL atteinte d’un flux de gonorrhée, elle rend impur ce qui est humide ou sec.
 
 
 
@@ -1884,9 +1878,6 @@ Le sang vu par une païenne et l’écoulement sanguin pur d’une femme lépreu
 **משנה** המקשה נידה קישת שלשה ימים מתוך אחד עשר שפת מעת לעת וילדה הרי זו כיולדת בזוב דברי רבי אליעזר ר' יהושע אומר לילה ויום כלילי שבת ויומו ששפת מן הצער אבל לא מן הדם:
 
 
-Si une femme a des pertes accompagnées de douleurs avant l’accouchement, et s’il y a rémission de ces douleurs pendant 24 heures entières avant l’accouchement, on doit admettre que la perle ne venait pas de l’accouchement, quoique la perte n'ait pas cessé; s’il n’y a pas de rémission de douleurs pendant 24 heures, les douleurs et la perte doivent être considérées comme déterminées par l'accouchement,
-
-
 
 ### Halakhah 5
 
@@ -1896,9 +1887,6 @@ Si une femme a des pertes accompagnées de douleurs avant l’accouchement, et s
 
 
 **משנה** וכמה היא קשויה רבי מאיר אומר אפילו ארבעים וחמשים יום רבי יהודה אומר דייה חדשה רבי יוסי ורבי שמעון אומר אין קישוי יותר משתי שבתות:
-
-
-quand même elles auraient commencé 40 ou 50 jours avant l’accouchement ; c'est l'opinion de R. Meir. R. Juda dit qu'on ne peut attribuer à l’accouchement que les douleurs et la perto qui arrivent le 9° mois ; R. Yossé et R. Simon réduisent le terme à 2 semaines.
 
 
 
@@ -1912,9 +1900,6 @@ quand même elles auraient commencé 40 ou 50 jours avant l’accouchement ; c'e
 **משנה** המקשה בתוך שמונים של נקיבה כל דמים שהיא רואה טהורין עד שיצא הוולד ור' ליעזר מטמא אמרו לו לרבי ליעזר מה אם במקום שהחמיר בדם השופי היקל בדם הקושי מקום שהיקל בדם השופי אינו דין שנקל בדם הקושי אמר להן דיו לבא מן הדין להיות כנדון ממה היקל עליה מטומאת זיבה אבל טמיאה היא טומאת לידה:
 
 
-Si une femme a des douleurs avant que soit passé le 80" jour après la naissance de sa fille, tout sang qu'elle verra sera pur jusqu'à la naissance d’un enfant. R. Eliézer le déclare impur. On objecta à R. Eliézer : si traitant avec sévérité le sang vu pendant le repos, l’on est moins sévère pour le sang vu durant les douleurs ; à plus forte raison on devra l’être si l’on est peu sévère pour le sang vu pendant le repos. C'est bien assez, répliqua-t-il, que ce qui est déduit d’une règle soit égal au principe. Or, on l’a allégé (déclaré pur) d’après l’impureté du flux, mais l’impureté par menstrues subsiste.
-
-
 
 ### Halakhah 7
 
@@ -1924,7 +1909,4 @@ Si une femme a des douleurs avant que soit passé le 80" jour après la naissanc
 
 
 **משנה** כל אחד עשר בחזקת טהרה ישבה לה ולא בדקה שגגה נאנסה הזידה ולא בדקה הרי זו טהורה הגיע שעת ווסתה ולא בדקה הרי זו טמיאה רבי מאיר אומר אם היתה במחבא הגיעה שעת ווסתה ולא בדקה הרי זו טהורה שחרדה מסלקת הדמים אבל ימי הזב והזבה ושומרת יום כנגד יום הרי אילו בחזקת טומאה:
-
-
-Pendant les onze jours d’intervalle entre une période et l’autre, la femme est dans un état présumé pur. Si elle a omis de s’examiner, soit par mégardc, soit par violence, ou volontairement, elle reste pure. Mais si le moment de ses époques arrive et quelle néglige de regarder, elle est supposée impure. R. Meir dit : si elle se trouvait dans une cachette lorsque arrive le moment de ses époques et que, par suite, elle n’ait pas pu s’examiner, elle reste pure, car la peur est une cause d’arrêt du sang. Pendant les 7 jours qu’observent le gonorrhéen ou la gonorrhéenne, ou pendant le moment que la femme attend d'un jour à l’autre, la présomption est qu’ils sont impurs.
 

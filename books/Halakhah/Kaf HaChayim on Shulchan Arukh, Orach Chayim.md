@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Kol Yaakov References (Segments: 29972, License: unknown)
 
-Version (En): Sefaria Community Translation (Segments: 33)
+Version (En): Sefaria Community Translation (Segments: 14)
 
 
 ## Siman 1
@@ -32,9 +32,6 @@ Version (En): Sefaria Community Translation (Segments: 33)
 **א) [סעיף א'] יתגבר כארי וכו'**שיהא הוא מעורר השחר. בשל"ה כתוב סוד לחבר יום ולילה בתורה או בתפלה הן בבוקר הן בערב. מ"א סע"ק א' א"ר או' א' כס"א או' א' ר"ז או' ח:
 
 
-Sobre la Sección 1 del Shulján Arúj, que dice]: "Uno debe fortalecerse como un león [para levantarse por la mañana al servicio de su Creador], de modo que sea él quien despierte al alba".
-
-
 
 ### Seif Katan 2
 
@@ -46,9 +43,6 @@ Sobre la Sección 1 del Shulján Arúj, que dice]: "Uno debe fortalecerse como u
 **ב) שם.**בהג"ה. שויתי ה' לנגדי תמיד וכו' יצייר שם הוי"ה תמיד נגד עיניו שזה תועלת גדול ליראת ה'. וגם לזכך הנפש. שער רוה"ק יחוד כ"א.
 
 
-Sobre la Glosa del Rema que dice]: "Y también aquel que no puede madrugar, etc.":
-
-
 
 ### Seif Katan 3
 
@@ -58,9 +52,6 @@ Sobre la Glosa del Rema que dice]: "Y también aquel que no puede madrugar, etc.
 
 
 **ג) שם.**בהג"ה. ולא יתבייש מפני בני אדם וכו' ועכ"פ לא יתקוטט עמהם. ב"י. מג"א סע"ק ב':
-
-
-Sobre lo escrito en el Shulján Arúj]: "Y todo lo que uno añada en súplicas y peticiones, etc.":
 
 
 
@@ -8217,9 +8208,6 @@ Sobre lo escrito en el Shulján Arúj]: "Y todo lo que uno añada en súplicas y
 
 
 **כו) [סעיף ג'] הרא"ש היה מסדר הברכות עד עוטר ישראל בתפארה ואז היה מניח תפילין וכו'**מיהו האר"י ז"ל היה מסדר כל הברכות של שחר עד פרשת העקידה. ואח"כ היה מתעטף בטלית ומניח תפילין ואח"כ היה מתחיל תפלתו מן פרשת העקידה ואילך. כמ"ש בשער הכוונות דף א' ע"ג וכן סידר הרש"ש ז"ל בס' נה"ש הנד"מ דף י"ז ע"ב ודף י"ט ע"ב. לומר הח"י ברכות מן הנותן לשכוי בינה עד סוף ברכת התורה ואח"כ להתעטף בטלית ולהניח תפילין ויעו"ש סודם של דברים:
-
-
-(26) [§3] Le Rosh avait l'habitude d’ordonner les bénédictions jusqu’à « Qui couronne Israël de splendeur », puis il mettait les téfilines, etc. Toutefois, l’Arizal ordonnait toutes les bénédictions du matin jusqu’au passage de la ‘Aqéda. Ensuite, il se drapait dans le talit et mettait les téfilines, puis il commençait sa prière à partir du passage de la ‘Aqéda et au-delà, comme cela est écrit dans le Sha’ar HaKavanot, page 1, colonne 3. C’est aussi ainsi que le Rashash a ordonné dans le Nehar Shalom imprimé, page 17, colonne 2 et page 19, colonne 2 : dire les dix-huit bénédictions depuis « Qui donne au coq l’intelligence » jusqu’à la fin des bénédictions sur la Torah, ensuite se draper dans le talit, mettre les téfilines, et là-bas sont expliqués les secrets de ces choses.
 
 
 
@@ -19144,9 +19132,6 @@ Sobre lo escrito en el Shulján Arúj]: "Y todo lo que uno añada en súplicas y
 **י) [סעיף ד'] יש אומרים שאין מצות צריכות כוונה. וי"א שצריכות כוונה וכו'**וכן הלכה. ודוקא במצות דאורייתא אבל במצות דרבנן אין צריכות כוונה. הרדב"ז ח"א סי' ך' משפט צדק ח"ב סי' ס"ב. כנה"ג בהגה"ט סס"י תקפ"ט. מ"א סק"ג. א"ר אות ג'. ועיין להפר"ח סי' תפ"ט אות ד' שכתב דכן הוא נמי דעת מרן ז"ל אבל הוא ז"ל ס"ל דגם במצות דרבנן בעי כוונה ואי לא לא נפיק יעו"ש. אמנם מהרח"א ז"ל בס' מקראי קודש חלק על הפר"ח וכתב דדעת מרן ז"ל גם במצות דרבנן צריך כוונה יעו"ש והביאו ברכי סי' תפ"ט אות י"ג. ועיין שם בברכ"י מה שהאריך בזה ועיין ער"ה בזה הסי' אות א' ומ"ש הפרמ"ג בא"א אות ג' וית' עוד מזה לקמן סי' תע"ה על סעי' ד' יעו"ש. נמצא דדבר זה בפלוגתא שניא. ולפי דברי האר"י ז"ל כל מצוה שהיא בלא כוונה כגוף בלא נשמה שכתב בע"ח בשער מ' פ"ב וז"ל דע כי כל בחי' מצות מעשיות וברכותיהם כמו ציצית ותפילין ואכילת מצה וסוכה ולולב וכיוצא בזה כולם הם בחיציניות העולמות אעפ"י שיש בהם בחי' מוחין הם בחיצוניות וכל מצוה שהיא בדיבור לבד כמו תפלה הכל הוא בפנימיות וכו' אור פנימי כנגד מעמה ואור מקיף כנגד הברכה. כמו ג' סעודות דשבת אכילת מצה בפסח וקדוש שבת שעל היין וציצית וסוכה ולולב ותפילין. אכן כל דבר התלוי בפה לבדו כגון התפלה ועסק התורה הכל תלוי בפנימיות. ואמנם הכוונה במחשבה הוא הנשמה בין בחיציניות כמו כוונת עשיית המצות שהוא בחיצוניות וכן הוא נשמה לפנימיות כגון כוונת התפילות וכו' כי החיצוניות והפנימות הכל הוא בבחי' הכלים. וכיוצא בו בנשמות יש חיצוניות ופנימיות שהוא נשמת חיצוניות. לכלי חיצוניות ונשמת פנימיות לכלי פנימיות. וכ"ז בבחי' אור פנימי וכנגדן בבחי' אור מקיף עכ"ל. הרי ידעת כי על ידי עשיית המצות בין אם היא על ידי מעשה כגון סוכה ולולב וכו' בין אם היא על ידי הדיבור כגון תפלה ות"ת וכו' על ידי עשיית גוף המצוה נעשה בחי' הגוף כלי שהוא בחי' וע"י כוונת המחשבה נעשה בחי' נשמה אבל אם לא יכוין במחשבה הויא עשיית המצוה כגוף בלא נשמה. וכן כתב הרב שם בע"ח שער מ"ט פ"ה לא נתן הקב"ה תורה ומצות לישראל אלא לברר ולצרף ולהסיר הסוגים מן הכסף שהם לבוש הנשמה וט"י כונת האדם בתורה ובמצות נגמר לבוש הנשמה יעו"ש:
 
 
-(10) [§4] Certains disent que les mitsvot n’exigent pas d’intention. Et d’autres disent qu’elles exigent une intention, etc., et telle est la halakha. Mais cela ne concerne que les mitsvot de la Torah, tandis que les mitsvot d'ordre rabbinique n’exigent pas d’intention. Voir Radbaz, vol. I, §20 ; Michpat Tsédek, vol. II, §62 ; Kénesset Haguédola sur les glosses du Tour, fin du §589 ; Maguen Avraham, §3 ; Elef Hamaguén, lettre ג. Voir aussi le Péri H’adach §589 lettre ד qui écrit que telle est également l’opinion de Maran (R. Yossef Caro), mais selon lui même les mitsvot rabbiniques exigent une intention, sinon on ne s’acquitte pas. Cependant le Mahara’h Hida, dans son livre Mikraé Kodesh, conteste le Péri H’adach et écrit que selon Maran, même les mitsvot rabbiniques requièrent une intention, cf. là-bas, et il est rapporté dans le Birké Yossef §589, lettre יג. Voir également ce qu’il développe dans le Birké Yossef à ce sujet, ainsi que dans le Or Hachama’h, §1, et ce qu’écrit le Peri Megadim dans le Eshel Avraham, lettre ג. Cela sera encore expliqué plus loin au §475, §4, cf. là-bas. Il en ressort que cette question est sujette à controverse. Et selon les paroles du Ari zal, toute mitsva accomplie sans kavana (intention) est comme un corps sans âme, comme il est écrit dans le Ets Haim, Shaar 40, chap. 2 : « Sache que toutes les mitsvot pratiques et leurs bénédictions comme le tsitsit, les téfilines, la matsa, la soukka, le loulav, etc., sont du domaine de l’extériorité des mondes. Bien qu’il y ait en elles un aspect intellectuel, elles relèvent de l’extériorité. Et toute mitsva faite par la parole seule, comme la prière, relève de l’intériorité, etc. ; la lumière intérieure correspond à l’acte, et la lumière environnante à la bénédiction. Par exemple, les trois repas de Shabbat, la consommation de matsa à Pessa’h, le kiddoush de Shabbat sur le vin, le tsitsit, la soukka, le loulav et les téfilines. En revanche, tout ce qui dépend exclusivement de la parole, comme la prière et l’étude de la Torah, dépend entièrement de l’intériorité. Or, l’intention dans la pensée est comme l’âme, que ce soit dans l’extériorité (comme l’intention dans l’acte des mitsvot, qui est extérieure) ou dans l’intériorité (comme l’intention dans la prière, etc.). Car l’extériorité et l’intériorité sont toutes deux dans la catégorie des « réceptacles ». Et il en va de même pour les âmes, il y a une extériorité et une intériorité : une âme extérieure pour un réceptacle extérieur, et une âme intérieure pour un réceptacle intérieur. Et tout cela correspond à la lumière intérieure, et en parallèle, à la lumière environnante. » Fin de citation. Tu as donc appris que par l’accomplissement des mitsvot, qu’il s’agisse d’actes comme la soukka, le loulav, etc., ou de paroles comme la prière et l’étude de la Torah, c’est l’acte qui forme le corps, le réceptacle, et l’intention forme l’âme. Mais s’il n’y a pas d’intention dans la pensée, alors l’acte de la mitsva est comme un corps sans âme. C’est aussi ce qu’écrit le Ari zal dans le Ets Haim, Shaar 49, chap. 5 : le Saint Béni Soit-Il n’a donné la Torah et les mitsvot à Israël que pour raffiner, purifier et ôter les scories de l’argent, qui sont les vêtements de l’âme, et par l’intention de l’homme dans la Torah et les mitsvot, l’habit de l’âme est complété, cf. là-bas.
-
-
 
 ### Seif Katan 11
 
@@ -19156,9 +19141,6 @@ Sobre lo escrito en el Shulján Arúj]: "Y todo lo que uno añada en súplicas y
 
 
 **יא) שם**וי"א שצריכות כונה וכו'. עיין בס' התיקונים תיקון ו' שכתב וז"ל דבזמנא דישראל משתדלין באורייתא דבכתב ובאורייתא דבעל פה ברחימו ודחילו אתמר בהון לא תקח האם על הבנים. ובזמנא דלא משתדלין בהון ברחימו ודחילו אתמר בהון שלח תשלח את האם. בזמנא דישראל נטרין שבתא בזכור ושמור בדחילו ורחימו אתמר בהון לא תקח האם על הבנים וכו' יעו"ש. וכתב הרב בשער רוה"ק די"ב שקודם שהאדם יעשה איזה מצוה או צדקה יאמר לייחדא שמא דקב"ה ושכינתיה בדחילו ורחימו ורחימו ודחילו בשם כל ישראל. ויכוין לחבר שם י"ה שהם דחילו ורחימו עם ו"ה שהם קב"ה ושכינתיה עכ"ל ומזה נתפשט המנהג לומר לשם יחוד קוב"ה וכו' קודם כל מצוה ותפלה. ואין לחלק בזה בין ימי העומר ובין ימים שבין ר"ה ויוה"כ שאין נוהגים חסידי בית אל יכב"ץ לכיון בתפילות ומצות הכונות השייכים להם ע"פ דברי הרב לשאר ימות השנה כי בכל זמן ועדן צריך לומר הלשם יחוד וכו' קודם כל מצוה ותפילה כמו שהוכחתי בתשו' בסה"ק באר מים חיים יעוש"ב, וכן מנהג בית אל יכב"ץ שבתוך עיר קדשנו ירושת"ו, אמנם צריך ליזהר מאד לומר הלשם יחוד בכוונה גדולה כי הוא מיחד השם הנכבד והנורא ולא ח"ו אחר שיתרגל בה יבא לאומרה בלא דעת ותבונה כמ"ש שם והחי יתן אל לבו ליזהר מאד ולא יעבור עליו תמיד:
-
-
-(11) Là-bas : « Et certains disent qu’il faut de l’intention », etc. – Voir dans le Séfer HaTiqounim, Tiqoun 6, où il est écrit : « À l’époque où Israël s’adonne à la Torah écrite et à la Torah orale avec amour et crainte, il est dit à leur sujet : “Tu ne prendras pas la mère sur les enfants”. Mais à l’époque où ils ne s’y adonnent pas avec amour et crainte, il est dit à leur sujet : “Tu renverras la mère”. À l’époque où Israël garde le Shabbat par “Zakhor” (souviens-toi) et “Shamor” (garde-le), avec crainte et amour, il est dit à leur sujet : “Tu ne prendras pas la mère sur les enfants” », etc. Cf. là-bas. Et le Rav a écrit dans Shaar Rouaḥ HaQodech (porte 12) que, avant d’accomplir une mitsva ou de faire une tsédaqa, il faut dire : « Pour unir le Nom du Saint Béni Soit-Il et Sa Présence, avec crainte et amour, amour et crainte, au nom de tout Israël », et avoir l’intention de relier les lettres י״ה (qui représentent crainte et amour) avec les lettres ו״ה (qui représentent le Saint Béni Soit-Il et Sa Présence), fin de citation. Et c’est de là qu’est né l’usage de réciter « Léchèm Yiḥoud Qoudsha Bérikh Hou » avant chaque mitsva et prière. Il ne faut pas faire de distinction à ce sujet entre les jours du Omer et les jours entre Roch Hachana et Yom Kippour, car les hassidim de Beit El (que Dieu les préserve) n'ont pas pour coutume de changer les intentions dans les prières et mitsvot durant ces périodes, selon les paroles du Ari, par rapport au reste de l’année : en tout temps et en toute circonstance, il faut dire « Léchèm Yiḥoud » avant chaque mitsva et prière, comme je l’ai prouvé dans mes responsa dans le saint livre Be'er Mayim Hayim, cf. là-bas. Et tel est l’usage de Beit El (que Dieu la protège), dans notre ville sainte, héritage de Dieu. Cependant, il faut faire très attention à dire le « Léchèm Yiḥoud » avec grande intention, car on unit ainsi le Nom saint et redoutable, et il ne faut surtout pas – Dieu nous en préserve – qu’à force d’habitude on en vienne à le dire sans conscience et sans intelligence, comme c’est écrit là-bas. Que le vivant prenne à cœur de faire très attention et que cela ne devienne pas une routine.
 
 
 
@@ -67892,9 +67874,6 @@ Sobre lo escrito en el Shulján Arúj]: "Y todo lo que uno añada en súplicas y
 **א) [סעיף א'] י"א שבהמ"ז טעונה כוס אפילו ביחיד וי"א שאינה טעונה כוס אלא בג' וי"א שאינה טעונה כוס כלל וכו'**הנה משהניח מרן ז"ל ס' שלישית באחרונה משמע שכן דעתו לפסוק לענין דינא וכמ"ש לעיל סימן י"ג אות ז' יעו"ש ועוד משום דזה הוא ס' הרי"פ והרמב"ם כמ"ש בב"י וידוע דמרן ז"ל אזיל לפסק הלכה כדעת הרוב של ג' עמודי הוראה שהם הרי"פ והרמב"ם והרא"ש. אמנם דעת הזוה"ק והאר"י ז"ל בס' ב' דדוקא בג' טעונה כוס ולא ביחיד ונתני לזה טעם בסוד כמ"ש בזוה"ק פ' תרומה דף זק"ן ע"ב וז"ל כוס של ברכה לא הוי אלא בתלתא בגין דהא מרזא דתלת אבהן קא מתברכא ועל דא לא אצטריך כוס אלא בתלתא וכ"כ בפ' פנחס דף רמ"ו ע"א וז"ל לתלתא צריך כוס אמאי בינה איהי תליתאה מעשר ספירן (ר"ל דסדר עשר ספירות הם כתר חכמה בינה וכו' נמצא דבינה היא ג') מעילא לתתא ובגין דא פחות מג' לא צריך כוס יעו"ש. וכ"כ בשה"מ פ' עקב דאם הוא יחידי לא יברך בהמ"ז על הכוס כנז' בפ' תרומה ואם הם ג' ויש יין אז תברך ברהמ"ז על היין יעו"ש. וכ"כ הרמ"פ בס' אור צדיקים סימן כ"ג אות ל"ג בג' יברך ברהמ"ז בכוס ואם אין ג' אין כוס עכ"ל וכ"כ שם הרמ"פ בקו' דרך סעודה דכשמברך בהמ"ז בלא זימון ג' אסור ליקח כוס של בהמ"ז בידו ע"פ הקבלה יעו"ש. נמצא דדעת הזוה"ק והאר"י ז"ל דדוקא בג' מברכין בהמ"ז על הכוס אבל היחיד אינו יכול לברך על הכוס וכבר כתבנו לעיל סימן כ"ה אות ע"ה דדבר שלא נזכר בהדיא בגמ' ונחלקו בו הפוסקים דעת המקו' יכריע יעו"ש ועוד משמע מדבר הזוה"ק הנז' דלא יש חילוק בין שבת לחול ודלא כמי שכתב דבשבת יברך על הכוס אפילו ביחיד והביאו הזכ"ל אות ך' וכ"מ בש' הכוו' שלא כתב בדרושי סעודות שבת דיברך בהמ"ז על הכוס ומשמע דסמך עמ"ש בשעה"מ פ' עקב דדוקא בג' מברכין על הכוס ודוק. ומיהו אם יש עמו ג' אנשים שאכלו כאחד ואין שם יין אפ"ה יברכו ברכת הזימון ואעפ"י שאין שם יין. שה"מ שם:
 
 
-[Sur le §1] Certains disent que le Birkat Hamazon nécessite une coupe même lorsqu’on est seul ; d’autres disent qu’elle n’est requise qu’à trois ; et d’autres encore qu’elle n’est jamais requise. Puisque notre maître Maran z’’l (Rabbi Yossef Caro) a placé en dernier la troisième opinion, il semble que ce soit celle qu’il tranche comme la règle pratique, comme il l’écrit plus haut au siman 13, lettre 7 – voir là-bas. De plus, cette opinion est celle du Rif et du Rambam, comme l’écrit le Beit Yossef, et il est connu que Maran tranche selon la majorité des trois piliers de la halakha : le Rif, le Rambam et le Rosh. Toutefois, selon le Zohar et l’Arizal (z’’l), dans la deuxième opinion, ce n’est qu’en présence de trois que la coupe est requise, et non pour un individu. Ils en donnent une explication ésotérique, comme il est dit dans le Zohar, paracha Terouma (page 147b) : « La coupe de bénédiction n’existe que parmi trois, car c’est par le mérite des trois patriarches qu’elle est bénie, et c’est pourquoi la coupe n’est requise qu’en présence de trois. » Il en est de même dans la paracha Pinḥas (page 246a) : « La coupe est requise à trois, pourquoi ? Car la sefira de Bina est la troisième des dix sefirot (c’est-à-dire : Keter, Ḥokhma, Bina, etc., donc Bina est la troisième) de haut en bas, et c’est pourquoi en-dessous de trois, on ne bénit pas avec la coupe » – voir là-bas. Il est également écrit dans le Sha’ar HaMitzvot, paracha Ekev, que si l’on est seul, on ne fait pas le Birkat Hamazon avec une coupe, comme mentionné dans la paracha Terouma, mais si l’on est trois et qu’il y a du vin, alors on bénit le Birkat Hamazon sur le vin – voir là-bas. C’est aussi ce qu’écrit Rabbi Menaḥem Azaria de Pano dans Or Tzaddikim (§23, lettre 33) : « Quand on est trois, on fait le Birkat Hamazon avec une coupe ; s’il n’y en a pas trois, on ne le fait pas avec une coupe. » C’est aussi ce qu’il écrit dans son livret Derekh Se’uda, que lorsqu’on fait le Birkat Hamazon sans zimoun (donc sans trois), il est interdit de prendre la coupe du Birkat Hamazon à la main, selon la Kabbale – voir là-bas. Il en ressort que selon le Zohar et l’Arizal (z’’l), ce n’est que lorsqu’on est trois qu’on fait le Birkat Hamazon sur la coupe, mais un individu ne peut pas le faire. Et nous avons déjà écrit plus haut au siman 25, lettre 75, que lorsque la chose n’est pas mentionnée explicitement dans la Guemara et que les décisionnaires sont partagés, l’opinion des maîtres de la Kabbale tranche – voir là-bas. Il ressort également des paroles du Zohar cité que l’on ne fait pas de différence entre Shabbat et les jours de semaine, contrairement à ceux qui ont écrit qu’à Shabbat on bénit sur une coupe même seul – cela est rapporté dans le Zikhronot leKhol Ḥai, lettre 20. Et il en ressort aussi du Sha’ar HaKavanot qu’il ne mentionne pas, dans les discours sur les repas de Shabbat, qu’on fasse le Birkat Hamazon sur la coupe, ce qui montre qu’il s’appuie sur ce qui est écrit dans le Sha’ar HaMitzvot, paracha Ekev, à savoir que ce n’est qu’à trois que l’on bénit sur la coupe – examine bien cela. Toutefois, s’il y a avec lui deux autres personnes qui ont mangé ensemble, même s’il n’y a pas de vin, on fera quand même le Birkat HaZimoun, même s’il n’y a pas de vin – c’est ce qu’écrit le Sha’ar HaMitzvot là-bas.
-
-
 
 ### Seif Katan 2
 
@@ -75939,9 +75918,6 @@ Sobre lo escrito en el Shulján Arúj]: "Y todo lo que uno añada en súplicas y
 **א) [סעיף א'] על הירקות מברך פה"א.**ואם טעה ובירך על הירקות בורא מיני דשאים יצא בדיעבד. הרב ראשון לציון בשיטתו די"ד סוף ע"א. ולפ"ז ה"ה אם בירך על הקטניות בורא מיני זרעים יצא בדיעבד אך יש להסתפק אם בירך על הירקות בורא מיני זרעים אם יצא. ברכ"י אות ד' אבל השע"ת אות א' פשיטא ליה דיצא מדכתיב וכגנה זרועיה תצמיח יעו"ש:
 
 
-Sur les légumes, on bénit "Boré Péri Haadama". Et si on s’est trompé et qu’on a béni sur les légumes "Boré Miné Deshaïm" (Créateur des différentes herbes), on est quitte a posteriori. Le Rav Richon LeTsion dans sa méthode, Yoreh Deah fin du chapitre 71. Et selon cela, il en va de même si on a béni sur les légumineuses "Boré Miné Zéraïm" (Créateur des différentes graines), on est quitte a posteriori. Mais il y a un doute si on a béni sur les légumes "Boré Miné Zéraïm" (au lieu de "Boré Péri Haadama"), si l’on est quitte. Voir Birkei Yosef, paragraphe 4, mais le Shaarei Teshuva, paragraphe 1, pense que c’est évident qu’on est quitte, car il est écrit : "Et comme un jardin fait pousser ses semences", voir là-bas.
-
-
 
 ### Seif Katan 2
 
@@ -75951,9 +75927,6 @@ Sur les légumes, on bénit "Boré Péri Haadama". Et si on s’est trompé et q
 
 
 **ב) שם ואפילו בשלם.**והיינו שטובים חיים ומבושלים אבל אם הם חשובים יותר כשהם מבושלים אז כשהם חיים יברך שהכל ומבושלים פה"א וכן אם הוא בהיפך והם חשובים יותר כשהם חיים אז חיים יברך פה"א ומבושלים שהכל וכמ"ש אח"כ. וכ"ז הוא אם אוכלם לבדם אבל אם אוכלם עם פת תוך הסעודה אין לברך עליהם כלל דפת פוטרתן וכמ"ש לעיל סימן קע"ז יעו"ש:
-
-
-"Et même cuits". Cela signifie qu’ils sont bons aussi bien crus que cuits. Mais s’ils sont plus importants cuits que crus, alors crus on bénira "Shehakol" et cuits "Boré Péri Haadama". Et de même à l’inverse, s’ils sont plus importants crus, alors crus on bénira "Boré Péri Haadama" et cuits "Shehakol", comme il est écrit ensuite. Et tout cela concerne lorsqu’on les mange seuls. Mais si on les mange avec du pain durant le repas, on ne bénira pas du tout sur eux, car le pain les dispense, comme il est écrit plus haut au Siman 177, voir là-bas.
 
 
 
@@ -75967,9 +75940,6 @@ Sur les légumes, on bénit "Boré Péri Haadama". Et si on s’est trompé et q
 **ג) שם וכן כל פירות וקטניות וכו'**הפולין הלחין בין חיים בין שלוקין פה"א. יבשין האוכלן חיים מברך שהכל. ריא"ז הב"ד בשה"ג פ' כ"מ. כנה"ג בהגה"ט וכ"כ המ"א סק"א דעל הקטניות יבשים האוכלם חיים מברך שהכל עכ"ל משמע הא אם אוכלם לחים חיים מברך פה"א. מיהו המנהג לברך על פולין לחים חיים שהכל וכן על השעועית שקורין בערבי לובי"א (כמ"ש הרמב"ם בריש כלאים) וכן על הפצוליי"א וכן על כל מין זרעין שדרכן לבשלן מברכין עליהם כשהן חיים שהכל וכשהם מבושלים פה"א. ונ"ל הטעם ע"פ מ"ש הרי"ף פ' כ"מ דכל מידי דלאו אורחינהו דאינשי למכלנהו בחיותייהו מברכינן עלייהו שהכל ואי שליק להו מברכינן עלייהו פה"א עכ"ל והני נמי אין אורחייהו למכלנהו כ"א מבושלים כידוע וגם דלא נטעי להו אינשי כ"א ע"ד לבשלם וע"כ אין מברכין עליהם כשהם חיים אלא שהכל:
 
 
-"Et ainsi tous les fruits et légumineuses, etc." Les fèves fraîches, aussi bien crues que cuites, on bénit "Boré Péri Haadama". Sèches, si on les mange crues, on bénit "Shehakol". Voir Riaz cité dans le Beit Yossef au chapitre "Kol Hamivarekh". Le Knesset Hagdola dans ses notes. Et ainsi a écrit le Maguen Avraham, paragraphe 1, que sur les légumineuses sèches consommées crues, on bénit "Shehakol", ce qui signifie que si on les mange fraîches et crues, on bénit "Boré Péri Haadama". Toutefois, la coutume est de bénir "Shehakol" sur les fèves fraîches crues, et de même sur les haricots appelés en arabe "Lubiya" (comme mentionné par le Rambam au début de Kilayim), ainsi que sur les "Petzuliya" (un autre type de légumineuses), et sur toute sorte de graines qui sont habituellement consommées cuites, on bénira "Shehakol" si elles sont crues, et "Boré Péri Haadama" si elles sont cuites. Et il me semble que la raison est ce qu’a écrit le Rif dans "Kol Hamivarekh", que toute chose que les gens n’ont pas l’habitude de manger crue, on bénit "Shehakol", et si on la cuit, on bénit "Boré Péri Haadama". Et ainsi, ces aliments ne sont pas consommés crus habituellement, et ils ne sont plantés que dans l’intention d’être cuits. C’est pourquoi, on ne bénit que "Shehakol" sur eux lorsqu’ils sont crus.
-
-
 
 ### Seif Katan 4
 
@@ -75979,9 +75949,6 @@ Sur les légumes, on bénit "Boré Péri Haadama". Et si on s’est trompé et q
 
 
 **ד) שם. וקטניות וכו'.**קטניות שעשה אותן קליות כגון פולין ועדשין והדור"א וכיוצא בהם מברך עליהם פה"א. ברכ"י אות א' בשם מהר"י בנימין בכ"י. וכ"כ השל"ה בשער האותיות דצ"ד ע"ב כלל ה' אות י"ג וכן על התרמס אחר ששולקין אותו מברכין עליו פה"א. ברכות נ"ח ע"ב. והוא מין קטניות כמ"ש רש"י ז"ל במס' ביצה כ"ה ע"ב. וכן הוא בריש במס' כלאים ועיין בהר"ש שם. ודלא כמי שכתב שהיא בכלל פירות האילן דליתא שהוא נגד הגמרא. ועיין דב"מ בהגה"ט אות א':
-
-
-"Et les légumineuses, etc." Les légumineuses qui ont été grillées, comme les fèves, lentilles et pois chiches, on bénit dessus "Boré Péri Haadama". Voir Birkei Yosef, paragraphe 1, au nom de Rabbi Yossef Binyamin dans un manuscrit. Et ainsi a écrit le Shlah dans "Shaar HaOtiyot", partie Tsadi Dalet, colonne 2, règle 5, paragraphe 13. De même, sur le lupin après l’avoir fait cuire, on bénit "Boré Péri Haadama", comme mentionné dans Brakhot 58b. C’est une sorte de légumineuse, comme l’a écrit Rashi dans Beitza 25b, et ainsi il est mentionné au début de Kilayim, et voir le commentaire de Rabbi Shimshon là-bas. Et non pas comme certains qui ont écrit que cela fait partie des fruits de l’arbre, ce qui est incorrect, car cela contredit la Guemara. Voir Darkhei Moshe, notes paragraphe 1.
 
 
 
@@ -75995,9 +75962,6 @@ Sur les légumes, on bénit "Boré Péri Haadama". Et si on s’est trompé et q
 **ה) שם. שטובים חיים ומבושלים וכו'.**ר"ל שהוא כ"כ טוב מבושל כמו חי וחי כמו מבושל. של"ה שם דצ"ד ע"א. מיהו המ"א סק"ג כתב כשהן טובים חיים אעפ"י שהן יותר טובים כשהן מבושלים מברך חיים פה"א יעו"ש. והיינו אם רוב בני אדם אוכלים אותם חיים וכמ"ש לעיל סימן ר"ב אות ח"ף יעו"ש. וכ"כ א"א בזה הסי' אות ג'. ר"ז אות א':
 
 
-"S’ils sont aussi bons crus que cuits, etc." Cela signifie qu’ils sont aussi bons cuits que crus, et aussi bons crus que cuits. Voir Shlah, Tsadi Dalet, colonne 1. Toutefois, le Maguen Avraham, paragraphe 3, a écrit que s’ils sont bons crus, même s’ils sont meilleurs cuits, on bénira sur eux crus "Boré Péri Haadama". Et cela concerne le cas où la majorité des gens les mangent crus, comme écrit plus haut au Siman 202, paragraphe 80, voir là-bas. Et ainsi a écrit Eliyah Rabba dans ce chapitre, paragraphe 3, ainsi que le Rav Zérahia, paragraphe 1.
-
-
 
 ### Seif Katan 6
 
@@ -76007,9 +75971,6 @@ Sur les légumes, on bénit "Boré Péri Haadama". Et si on s’est trompé et q
 
 
 **ו) שם. אבל קרא וסילקא וכרוב וכו'.**ואם הוא כבוש ראוי לאוכלו חי ומברך פה"א. של"ה שם והביאו מ"א סק"ב. וכ"כ הט"ז סק"א. וכ"כ בש"ע לקמן סס"י זה גבי לפת. וכתב שם המ"א דמשמע בגמרא דמליח דינו כמבושל לענין זה וחזינן ג"כ שהיא טוב יותר כשהוא מלוח עכ"ל. וכ"כ הר"ז אות ג':
-
-
-"Mais la courge, la betterave et le chou, etc." Et s’ils sont marinés, ils sont considérés comme consommables crus et on bénira "Boré Péri Haadama". Voir Shlah, qui a été cité par le Maguen Avraham, paragraphe 2. Et ainsi a écrit le Taz, paragraphe 1. Et ainsi est écrit dans le Shoulkhan Aroukh plus loin dans ce chapitre concernant le navet. Et le Maguen Avraham a écrit là-bas que d’après la Guemara, un aliment salé est comme cuit pour cette question. Et on voit aussi qu’il est meilleur lorsqu’il est salé.
 
 
 
@@ -76023,9 +75984,6 @@ Sur les légumes, on bénit "Boré Péri Haadama". Et si on s’est trompé et q
 **ז) ודע**דשיעור כבוש ומליח של כאן אינו תלוי כמו לענין איסורין במעת לעת או עד שיתנו על האור וירתיח כמ"ש ביו"ד סי' ק"ד וק"ה אלא הכא בשנוייא תליא מילתא ועד שישתנה טעמו ממה שהיה והיה טוב למאכל אז מברכין עליו ברכה הראויה לו. ופעמים בא בארוכה ופעמים בקצרה דהיינו כשעושין סלאט"ה שמחתכין את הפרי ונותנין עליו מלח ומעצרין אותו ונותנין עליו חומץ אז הוא תיכף כמו חצי שעה ישתנה טעמו שמחמת שמלחו אותו ועצרו אותו הוא מקבל תיכף טעם החומץ ומשתנה טעמו אבל כשנותנין הפרי לתוך המי מלח או לתוך החומץ כמו שהוא אז ימשך שנים או שלשה ימים עד שיתבשל וישתנה טעמו כידוע בחוש הראות:
 
 
-Sache que la durée du marinage et du salage ici n’est pas comme pour les lois de kashrut (qui nécessitent 24 heures ou jusqu’à ce que l’on chauffe et fasse bouillir), comme écrit dans Yoreh Deah, chapitres 104 et 105. Ici, tout dépend du changement de goût : dès que le goût change et devient bon à la consommation, on bénit dessus la bénédiction appropriée. Parfois cela prend longtemps, et parfois peu de temps, comme lorsqu’on prépare une salade en coupant le fruit, en ajoutant du sel et en pressant dessus du vinaigre – alors en une demi-heure environ, le goût change grâce au sel et au vinaigre. Mais si on plonge simplement le fruit dans de l’eau salée ou du vinaigre sans autre préparation, cela peut prendre deux ou trois jours pour qu’il se "cuise" et change de goût, comme on peut le constater.
-
-
 
 ### Seif Katan 8
 
@@ -76035,9 +75993,6 @@ Sache que la durée du marinage et du salage ici n’est pas comme pour les lois
 
 
 **ח) שם וכרוב וכו'**ודע שיש שני מיני כרוב דאלו הקטנים הנמצאים אצלנו בירושת"ו ובקיץ ובחורף יהיו אלו אינם ראוים לאכילה חיים ולא נטעי להו אלא אדעתא לבשלם וזה המין הרוצה לאוכלו חיים אינו מברך אלא שהכל ומבושלים בלא תוך סעודה פה"א אבל אותם הכרוב המביאים בימות החורף המגדל עלין רבים וגדולים נוהגין בכל ארץ בבל ואגפיה לברך עליהם כשהם חיים פה"א ושחיינו מפני שהם מתוקים ורוב בני אדם אוכלים אותם שם כשהם חיים ונטעי להו אדעתא דהכי:
-
-
-"Et le chou, etc." Sache qu’il y a deux types de chou. Ceux qui sont petits, présents à Jérusalem en été et en hiver, ne sont pas consommables crus et ne sont plantés que pour être cuits. Donc, si on veut les manger crus, on ne bénira que "Shehakol", et cuits, on bénira "Boré Péri Haadama". Mais les grands choux d’hiver, qui poussent avec de nombreuses feuilles et sont sucrés, sont consommés crus dans toute la Babylonie. Sur eux, on bénira "Boré Péri Haadama" et "Shehecheyanu", car ils sont sucrés et consommés crus par la majorité des gens.
 
 
 
@@ -79399,9 +79354,6 @@ Sache que la durée du marinage et du salage ici n’est pas comme pour les lois
 **יד) שם הגה. ועונין אמן אחר עכו"ם וכו'**מיהו בכ"מ כתב דדעת הרמב"ם דאף בעכו"ם אין עונין אפילו שמע כל הברכה ודלא כירושלמי. וכ"כ הב"ח. מ"א סק"ג. וכ"כ המט"י מדהשמיט הש"ע דין העכו"ם מוכח דדינו ככותי. ומור"ם ז"ל בהגה ודאי חולק והו"ל לכתוב וי"א אלא דכן דרכו בכמה מקומות לכתוב כמה דינים בסתם אעפ"י שהש"ע חולק עליו ודלא כלבוש שהשווה אותם יעו"ש. וכ"כ הא"א שם דלדעת הש"ע כותי ועכו"ם אפילו שמע מהם כל הברכה אין עונים אחריהם אמן יעו"ש ואף לדעת הסוברים עונים אחר עכו"ם אינו אלא רשות ט"ז סק"ג מש"ז אות ב':
 
 
-Là-bas, dans le gloss (REMA) :Il est dit que l'on répond "Amen" après un non-juif, etc. Cependant, dans Beit Yosef, il est écrit que, selon Maïmonide, même pour un non-juif, on ne répond pas "Amen" — même si l'on a entendu toute la bénédiction — contrairement à l'opinion du Talmud de Jérusalem. Le Beit Hadash (Ba"ch) ainsi que le Magen Avraham (au début du §3) écrivent de même. Ainsi a également écrit le Matté Yehonatan, en se fondant sur le fait que le Choulhan Aroukh a omis de mentionner la loi concernant un non-juif, ce qui prouve qu’il considère son statut comme identique à celui d’un Kouti (samaritain). Quant au Rema, certes il a écrit dans sa gloss de répondre "Amen", ce qui constitue une divergence ; il aurait dû formuler "et certains disent" (yesh omrim). Cependant, telle est sa méthode dans plusieurs endroits : écrire différentes opinions de manière simple, même si le Choulhan Aroukh n’est pas d’accord avec lui, contrairement au Levush qui harmonise les deux. (Cf. là-bas.) De même, l'Eliyah Rabba écrit que, selon le Choulhan Aroukh, on ne répond pas "Amen" après un Kouti ou un non-juif, même si l’on a entendu toute la bénédiction. (Cf. là-bas.) Et même selon ceux qui estiment qu'on peut répondre "Amen" après un non-juif, cela n’est qu'une permission (reshut), comme l'ont écrit le Taz (§3) et le Shaar HaTziyun (lettre ב).
-
-
 
 ### Seif Katan 15
 
@@ -79411,9 +79363,6 @@ Là-bas, dans le gloss (REMA) :Il est dit que l'on répond "Amen" après un non-
 
 
 **טו) ואם**שומע הברכה כתיקון ז"ל מפי ישמעאל אעפ"י שאומרה בלשון ערבי עונה אחריו שכוונתו לשי"ת ולא לע"ז כלל. מהריק"ש ז"ל. י"א בהגה"ט:
-
-
-Et si l'on entend une bénédiction correctement formulée, mot pour mot, de la bouche d'un Ismaélite (musulman), même s’il la récite en langue arabe, on répond "Amen" après lui, car son intention est dirigée vers le Saint Béni Soit-Il et non vers une idole. Ainsi a écrit le Maharikash (ז"ל). Cela est également mentionné dans les Hagahot Maimoniyot.
 
 
 
@@ -276847,9 +276796,6 @@ It is proper to be cautious and avoid smelling it One should also be cautious ab
 **יא) [סעיף ב'] י"א שלא התירו וכו'**אלא מעט מעט. כ"כ ב"י בשם הגמ"י ורוקח וז"ל הרוקח סי' ר"ט טעימם זו בחיך ולרוקקו מיד שלא תעבור מן החיך ולא רביעית בחיך בפעם אחד כ"א מעט מעט ולרוקקו עכ"ל ומ"כ בס' ישן בשם רי"ץ גיאות שבכל היום כולו מצטרף לרביעית ויותר מכאן אסור. מ"א סק"ד. וכתב הא"א או' ד' די"א אלו פליגי בתרתי למ"ד בפעם א' רביעית אסור רק מעט מעט ש"מ יותר מרביעית אסור אף מעט מעט וכל היום מצטרף משא"כ למ"ד רביעית פעם א' שרי ו"ל כל היום שרי בכל פעם רביעית ואין מצטרפין וכמ"ש מ"א סק"ה יעו"ש. ועיין באו' שאח"ז:
 
 
-11) [§2] Il y en a qui disent qu'on n’a permis [de goûter en jeûne] que peu à peu. Ainsi a écrit le Beit Yossef au nom du Hagahot Maimoniyot et du Rokeaḥ. Voici les termes du Rokeaḥ, section 209 : « Goûter cela sur ton palais et le recracher immédiatement, afin que cela ne passe pas du palais, et ne pas mettre une révi’it (environ 86 ml) sur le palais en une seule fois, mais seulement peu à peu, et recracher. » Fin de citation. Et ainsi est rapporté dans un ancien livre au nom de Ritsba Gaon, que durant toute la journée les quantités se cumulent pour faire une révi’it, et qu’il est interdit d’en dépasser cette mesure. Voir Michna Beroura, commentaire 4. Et l’Elya Rabba, §4, écrit que ces deux opinions divergent sur deux points : selon l’avis que [boire] une révi’it en une seule fois est interdit, et qu’on ne permet que peu à peu, il en ressort que plus d’une révi’it est interdite même peu à peu, et que toute la journée les quantités se cumulent. Tandis que pour celui qui pense qu’une révi’it en une seule fois est permise, il en est de même à chaque fois où il en goûte une révi’it — cela est permis, et les quantités ne se cumulent pas. Comme l’écrit le Michna Beroura au commentaire 5, voir là-bas. Et vois encore dans le paragraphe suivant.
-
-
 
 ### Seif Katan 12
 
@@ -276859,9 +276805,6 @@ It is proper to be cautious and avoid smelling it One should also be cautious ab
 
 
 **יב) שם.**וי"א שאפי' בפעם אחת וכו' ומותר לטעום כמה פעמים כל פעם רביעית. הרשב"א בתשו' סי' רס"ז. מ"א סק"ה. וכן הסכים א"ר או' ב' כסברא זו האחרונה שכתב בש"ע. וכ"כ השו"ג או' ד' דכבר ידעת די"א וי"א הלכה כבתרא כנז' בכללים וכן סתם הלבוש כי"א בתרא. מיהו ח"א כלל קל"ב או' י"ט פסק כי"א קמא. והב"ד מ"ב או' ח' ומ"מ כבר כתבנו לעיל סי' י"ג או' ז' דהגם כשמביא הש"ע י"א וי"א דעתו לפסוק כסברא ב' מ"מ כשי"א קמא להחמיר חושש להם לכתחלה יעו"ש:
-
-
-12) Là-bas. Et certains disent que même en une seule fois, etc., et qu’il est permis de goûter plusieurs fois, chaque fois une révi’it. Le Rashba, dans une responsa, section 267, et le Michna Beroura, commentaire 5. Et de même, l’Elya Rabba, §2, a tranché selon cette dernière opinion, comme celle qu’a retenue le Choulḥan Aroukh. Et ainsi a écrit le Sha’ar haGola, §4, que tu sais déjà que lorsque deux opinions sont rapportées (il y en a qui disent… et il y en a qui disent…), la halakha suit la seconde, comme mentionné dans les règles. Et le Levouch aussi a tranché comme la deuxième opinion. Toutefois, le Hayé Adam, règle 132 §19, tranche comme la première opinion. Et le Biour Halakha, §8, néanmoins, nous avons déjà écrit plus haut, §13, §7, que bien que le Choulḥan Aroukh rapporte deux opinions et tranche comme la seconde, lorsqu’il s’agit d’une opinion première plus rigoureuse, il convient d’en tenir compte a priori. Voir là-bas.
 
 
 

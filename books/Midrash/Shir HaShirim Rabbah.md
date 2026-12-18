@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Midrash Rabbah -- TE (Segments: 264, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 264)
+Version (En): The Sefaria Midrash Rabbah, 2022; Sefaria Community Translation (Segments: 264)
 
 
 ## Parasha 1

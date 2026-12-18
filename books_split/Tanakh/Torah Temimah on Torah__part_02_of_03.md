@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torah Temimah, APP VERSION with embedded footnotes, Vilna, 1904 (Segments: 9585, License: unknown)
 
-Version (En): Sefaria Community Translation (Segments: 21)
+Version (En): Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 21)
 
 # Torah Temimah on Torah — part 2 of 3
 

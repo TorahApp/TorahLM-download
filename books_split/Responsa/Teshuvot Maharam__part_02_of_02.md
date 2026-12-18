@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sefer She'elot uTeshuvot, Kremonah, 1557 (Segments: 3375, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 994)
+Version (En): Rabbi Meir of Rothenburg, his life and his works, by Irving A. Agus. Philadelphia, 1947; Sefaria Responsa Anthology; Sefaria Community Translation (Segments: 994)
 
 # Teshuvot Maharam — part 2 of 2
 

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Bekhor Shor, HaTzofeh LeHokhmat Yisrael VIII, Budapest, 1928 (Segments: 3933, License: Public Domain)
 
-Version (En): Translated by Rb. Eliyahu Munk (Segments: 142)
+Version (En): Sefaria Community Translation; Translated by Rb. Eliyahu Munk; abbreviated (Segments: 142)
 
 
 ## Genesis

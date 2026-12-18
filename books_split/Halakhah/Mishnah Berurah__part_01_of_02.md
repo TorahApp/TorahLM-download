@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): eu5 text (Segments: 17418, License: unknown)
 
-Version (En): Mishnah Berurah temp (Segments: 1025)
+Version (En): Sefaria Community Translation; Mishnah Berura Amud Yomi; Mishnah Berurah temp; Mishnah Berurah 625:1 English; English (Segments: 974)
 
 # Mishnah Berurah — part 1 of 2
 
@@ -13148,9 +13148,6 @@ The chazzan...: in order that he should be able to say Kaddish immediately and s
 (ו) אם התחיל - וה"ה בכל דבר שצריך עשרה כגון נ"כ וקריאת התורה והפטרה בנביא גומרין כל מה ששייך לענין זה כיון שכבר התחילו בו בעשרה אבל לא מתחילין מה שהוא ענין אחר:
 
 
-MB 2:6 - Si ya empezó: Esto es válido para todas aquellas cosas que requieren de 10, como Nesiat Kapaim (Birkat Kohanim), para la lectura de la Torá, y la lectura de los profetas en la Haftará. Se completa todo lo relacionado a ese “asunto”, por cuanto ya fue iniciado con 10. Sin embargo no se inicia lo que sea de otro “asunto”.
-
-
 ###### Mishnah Berurah 55:7
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/55:7](https://torahapp.org/share/book/Mishnah%20Berurah/r/55:7)
@@ -14399,18 +14396,12 @@ MB 2:6 - Si ya empezó: Esto es válido para todas aquellas cosas que requieren 
 (ז) יש אומרים - דע דלפי המתבאר מן הפוסקים שני כונות יש למצוה א' כונת הלב למצוה עצמה וב' כונה לצאת בה דהיינו שיכוין לקיים בזה כאשר צוה ד' כמו שכתב הב"ח בסי' ח' וכונת המצוה שנזכר בזה הסעיף אין תלוי כלל בכונת הלב למצוה עצמה שיכוין בלבו למה שהוא מוציא מפיו ואל יהרהר בלבו לד"א כגון בק"ש ותפילה ובהמ"ז וקידוש וכדומה דזה לכו"ע לכתחילה מצוה שיכוין בלבו ובדיעבד אם לא כיון יצא לבד מפסוק ראשון של ק"ש וברכת אבות של תפילה כמו שמבואר לקמן רק שמחולקים בענין אם חייב לכוין קודם שמתחיל המצוה לצאת בעשיית אותה המצוה. ולמצוה מן המובחר כו"ע מודים דצריך כונה כדאיתא בנדרים ראב"צ אומר עשה דברים לשם פועלם ונאמר ותהי יראתם אותי מצות אנשים מלומדה וכמו שכתב הגר"א על הא דאיתא בסימן ח' עי"ש:
 
 
-(7) « Certains disent » – Sache que selon ce qui ressort des décisionnaires, une mitsva implique deux types d’intention : premièrement, l’intention du cœur pour la mitsva elle-même ; deuxièmement, l’intention de s’acquitter de son obligation, c’est-à-dire d’avoir l’intention d’accomplir ce que Dieu a ordonné, comme l’a écrit le Baḥ au §8. Et l’intention mentionnée dans ce paragraphe ne concerne pas du tout l’intention du cœur envers la mitsva elle-même, à savoir : penser intérieurement à ce que l’on prononce, sans avoir d'autres pensées, comme dans le cas du Chema, de la prière, du Birkat Hamazon, du kiddoush, etc. – car pour cela, tout le monde s’accorde à dire que, a priori, il faut avoir l’intention du cœur, et que si on ne l’a pas eue, on est quand même quitte a posteriori, sauf pour le premier verset du Chema et la première bénédiction de la ‘Amida, comme cela sera expliqué plus loin. Le désaccord porte uniquement sur la question de savoir si l’on est tenu, avant de commencer la mitsva, d’avoir l’intention explicite de s’en acquitter par cet acte. Et pour accomplir la mitsva de manière optimale, tout le monde reconnaît qu’il faut l’intention, comme il est dit dans le traité Nedarim : Rabbi Eliezer ben Yaakov dit : « Fais les choses pour Celui qui les a ordonnées », et il est dit : « Leur crainte de Moi n’est qu’un commandement appris par routine », comme l’explique le Gaon de Vilna sur ce qui est rapporté au §8, cf. là-bas.
-
-
 ###### Mishnah Berurah 60:8
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/60:8](https://torahapp.org/share/book/Mishnah%20Berurah/r/60:8)
 
 
 (ח) שצריכות כונה - ואם לא כיון לצאת ידי חובתו בעשיית המצוה לא יצא מן התורה וצריך לחזור ולעשותה. ואפילו אם ספק לו אם כיון אם הוא מצוה דאורייתא ספיקא לחומרא כ"כ הפמ"ג בסימן תקפ"ט עי"ש. ונ"ל דלא יברך אז על המצוה דבלא"ה יש כמה דיעות בענין הברכה אפילו אם ודאי לא כיון בראשונה:
-
-
-(8) « Qu’elles exigent une intention » – Et si l’on n’a pas eu l’intention de s’acquitter de son obligation en accomplissant la mitsva, on n’est pas quitte selon la Torah et il faut recommencer. Et même s’il a un doute s’il a eu l’intention ou non, s’il s’agit d’une mitsva d’ordre toranique, le doute doit être tranché avec rigueur. C’est ce qu’écrit le Peri Megadim au §589, cf. là-bas. Il me semble néanmoins qu’il ne faudra pas réciter de bénédiction à nouveau sur la mitsva, car de toute façon, il existe plusieurs avis sur la question de la bénédiction, même dans le cas où l’on est certain de ne pas avoir eu l’intention la première fois.
 
 
 ###### Mishnah Berurah 60:9
@@ -14421,18 +14412,12 @@ MB 2:6 - Si ya empezó: Esto es válido para todas aquellas cosas que requieren 
 (ט) לצאת - לפיכך התוקע להתלמד או המברך בהמ"ז עם קטנים לחנכם במצות והוא היה ג"כ חייב בבהמ"ז ושכח אז להתכוין לצאת בה ג"כ עבור עצמו וכן כה"ג בכל המצות שעשאם לשום איזה ענין לא יצא ידי חובתו ועיין בט"ז בסימן תפ"ט שמוכח מדבריו דהמברך עם קטנים הנ"ל לא יצא אפילו למ"ד מצות אין צריכות כוונה דהוי כמכוין בפירוש שלא לצאת ואם כונתו בעשיית המצוה לשום איזה ענין וגם לצאת בה ידי המצוה יצא:
 
 
-(9) « Pour s’acquitter » – C’est pourquoi, quelqu’un qui sonne du shofar pour s’exercer, ou qui récite le Birkat Hamazon avec des enfants afin de les éduquer aux mitsvot, et qui, en même temps, était lui-même tenu de réciter le Birkat Hamazon, mais a oublié d’avoir l’intention de s’en acquitter aussi pour lui-même, ou dans tout cas semblable où la mitsva est accomplie pour une autre raison, n’est pas quitte de son obligation. Voir le Taz au §589, d’où il ressort que celui qui récite la bénédiction avec des enfants, comme ci-dessus, n’est pas quitte même selon l’opinion qui dit que les mitsvot ne nécessitent pas d’intention, car c’est comme s’il avait eu explicitement l’intention de ne pas s’en acquitter. En revanche, si son intention dans l’accomplissement de la mitsva est à la fois de la faire pour l’autre raison et de s’en acquitter lui-même, il est quitte.
-
-
 ###### Mishnah Berurah 60:10
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/60:10](https://torahapp.org/share/book/Mishnah%20Berurah/r/60:10)
 
 
 (י) וכן הלכה - כתב המ"א בשם הרדב"ז דזה דוקא במצוה דאורייתא אבל במצוה דרבנן א"צ כונה. ולפ"ז כל הברכות שהם ג"כ דרבנן לבד מבהמ"ז אם לא כיון בהם לצאת יצא בדיעבד אך מכמה מקומות בשו"ע משמע שהוא חולק ע"ז וכן מבאור הגר"א בסימן תפ"ט משמע ג"כ שאין לחלק בין מצוה דאורייתא למצוה דרבנן. ודע דכתב המ"א לקמן בסימן תפ"ט סק"ח דאף דהשו"ע פסק להלכה דמצות צריכות כונה וא"כ היכא שלא כיון בפעם ראשונה צריך לחזור ולעשות המצוה אעפ"כ לא יברך עוד עליה שלענין ברכה צריך לחוש לדעת הי"א שאין צריך כונה ועי' בבה"ל. ודע עוד דכתב הח"א בכלל ס"ח דמה דמצרכינן ליה לחזור ולעשות המצוה היינו במקום שיש לתלות שעשייה הראשונה לא היתה לשם מצוה כגון בתקיעה שהיתה להתלמד או בק"ש שהיתה דרך לימודו וכדומה אבל אם קורא ק"ש כדרך שאנו קורין בסדר תפילה וכן שאכל מצה או תקע ונטל לולב אע"פ שלא כיון לצאת יצא שהרי משום זה עושה כדי לצאת אע"פ שאינו מכוין עכ"ל ור"ל היכא שמוכח לפי הענין שעשייתו הוא כדי לצאת אע"פ שלא כיון בפירוש יצא אבל בסתמא בודאי לא יצא כדאיתא בתוס' סוכה [דף ל"ט ע"א ד"ה עובר עי"ש] וכ"ז לענין בדיעבד אבל לכתחילה ודאי צריך ליזהר לכוין קודם כל מצוה לצאת ידי חובת המצוה וכן העתיקו כל האחרונים בספריהם עיין בח"א בכלל כ"א ובדה"ח הלכות ק"ש ובמעשה רב:
-
-
-(10) « Et telle est la halakha » – Le Maguen Avraham rapporte au nom du Radbaz que cela ne concerne que les mitsvot de la Torah, mais que pour une mitsva d’ordre rabbinique, l’intention n’est pas requise. Selon cela, pour toutes les bénédictions qui sont elles aussi d’ordre rabbinique – à l’exception du Birkat Hamazon – si l’on n’a pas eu l’intention de s’en acquitter, on est malgré tout quitte a posteriori. Cependant, de plusieurs endroits dans le Choulḥan ‘Aroukh, il ressort qu’il est en désaccord avec cela, et il ressort aussi du commentaire du Gaon de Vilna au §589 que l’on ne doit pas faire de distinction entre une mitsva d’ordre toranique et une mitsva rabbinique. Et sache que le Maguen Avraham écrit plus loin, au §589, note 8, que bien que le Choulḥan ‘Aroukh tranche que les mitsvot nécessitent une intention, et donc que s’il n’a pas eu l’intention la première fois, il doit recommencer la mitsva, malgré cela, il ne récitera pas de bénédiction de nouveau, car en matière de bénédiction, on doit craindre l’avis de ceux qui estiment qu’il n’y a pas besoin d’intention – cf. là-bas dans le Biour Halakha. Et sache encore que le Ḥayé Adam (règle 68) écrit que l’exigence de refaire la mitsva ne vaut que dans les cas où l’on peut supposer que l’accomplissement initial n’était pas à des fins de mitsva – par exemple, une sonnerie de shofar pour s’exercer, ou une lecture du Chema à titre d’étude. Mais si l’on lit le Chema dans le cadre de la prière comme nous le faisons, ou si l’on a mangé la matsa, ou sonné du shofar, ou pris le loulav, même sans avoir eu explicitement l’intention de s’en acquitter, on est quitte – car c’est précisément pour cela qu’on l’a fait, même sans intention explicite. Fin de citation. Cela signifie que lorsque les circonstances indiquent que l’action a été faite pour s’acquitter, on est quitte, même sans avoir formulé d’intention explicite. Mais dans un cas neutre, assurément on n’est pas quitte, comme l’indiquent les Tossafot dans Soukka 39a s.v. « Over » – cf. là-bas. Et tout cela ne vaut qu’a posteriori. Mais a priori, il faut absolument veiller à avoir l’intention de s’acquitter de la mitsva avant de l’accomplir. C’est ce qu’ont repris tous les Aḥaronim dans leurs ouvrages – cf. le Ḥayé Adam, règle 21 ; le Da‘at Kedoshim sur les lois du Chema ; et le Ma‘assé Rav.
 
 
 ###### Mishnah Berurah 60:11
@@ -15215,9 +15200,6 @@ MB 2:6 - Si ya empezó: Esto es válido para todas aquellas cosas que requieren 
 
 
 (ב) שואל בשלום - אפילו בלשון לע"ז. ודוקא בפנים חדשות שואל ומשיב שאם לא ישיב יבא לידי שנאה ובספר החינוך ג"כ כתב דמי שלא ראינו שיקפיד על חבירו כלל לא יפסיק אפילו בין הפרקים ע"כ לפי מנהגנו כהיום שאין אנו נוהגין לשאול בשלום בבהכ"נ בעת התפלה חלילה לשאול או להשיב אפילו ד"ת לא בין הפרקים ולא בפסוקי דזמרה. אם עבר והפסיק בק"ש אפילו במקום שאין רשאי להפסיק ולא שהה כדי לגמור את כולה לכו"ע אינו חוזר רק לאותו הפסוק וי"א לאותו התיבה שפסק ממנה אם הוא במקום דסליק ענינא:
-
-
-(2) On peut saluer (souhaiter "shalom") – même dans une langue étrangère. Et cela concerne uniquement une personne qu'on n’a pas vue depuis longtemps ; dans ce cas, on peut à la fois saluer et répondre, car s’il ne répond pas, cela risque de susciter de la haine. Et dans le Sefer HaHinoukh, il est également écrit que celui dont on n’a jamais vu qu’il se formalise contre autrui, on ne doit pas interrompre (la lecture du Chema) même entre les paragraphes. C’est pourquoi, selon notre coutume actuelle où nous n’avons pas l’habitude d’échanger des salutations dans la synagogue durant la prière, il est interdit, à plus forte raison, de saluer ou de répondre, même avec des paroles de Torah, ni entre les paragraphes ni durant les Pessouké Dezimra. Si quelqu’un a malgré tout interrompu durant le Kriyat Shema, même à un endroit où cela n’est pas permis, mais qu’il n’a pas interrompu assez longtemps pour pouvoir terminer tout le Kriyat Shema, selon l’avis de tous, il ne reprend que depuis le verset où il s’est interrompu ; et certains disent : seulement depuis le mot où il a interrompu, à condition que ce soit à un endroit où le sujet s’achève.
 
 
 ###### Mishnah Berurah 66:3
@@ -27729,9 +27711,6 @@ From Rosh Chodesh until after Shavuos. There are places that omit Tachnun for si
 
 
 (ו) גומרין - היינו בחול כל השלשה וביו"ט חמשה ובשבת כל השבעה קרואים אבל לא יוסיפו על זה ואומרים קדיש שאחר הקריאה אבל למפטיר לא יקרא דהוא ענין אחר ולא נגרר בתר קריאת התורה וכ"ש שלא יפטיר אח"כ בנביא ויש שכתבו שמ"מ טוב לומר הפטרה בנביא בלא ברכותיה. ובהפטרה נמי דינא הכי דאם התחילו ברכות של הפטרה בעשרה ויצאו מקצתן גומרין לומר ההפטרה עם ברכותיה שאחר כך:
-
-
-“Se completa (la lectura)”: Esto aplica para las tres Aliot (de lunes, jueves y Minjá de Shabat), las cinco Aliot de Iom Tov y con los siete que se llaman en Shabat. Pero no se puede agregar más Aliot (cosa que con Minián sí se podría). Se dice Jatzí Kadish al terminar la lectura. Sin embargo no se lee Maftir, ya que es otro “asunto” (…) y con más razón no se lee (la Haftará) de los profetas. Hay quienes escribieron que de todas formas es bueno pronunciar la Haftará, aunque sin sus Brajot. Todo esto también rige también para la Haftará, que si se empezó la Brajá previa con diez personas, y luego salieron algunos, se completa la lectura de la Haftará con la Brajá posterior.
 
 
 ###### Mishnah Berurah 143:7
@@ -45710,18 +45689,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (א) ילדה וכו' - ואפילו לא ראה בעצמו רק שמע כשהיה בעיר אחרת וכן במה שמבואר בס"ב:
 
 
-(1) Elle a enfanté, etc. — Même s’il ne l’a pas vue lui-même, mais seulement entendu dire alors qu’il était dans une autre ville, et cela est expliqué dans le Sifte Beit HaOrot.
-
-
 ###### Mishnah Berurah 223:2
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:2](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:2)
 
 
 (ב) זכר - מדסתמו הפוסקים משמע דאפילו היו לו כמה זכרים ותאב שיולד לו בת כדי שיקיים מצות פו"ר אפ"ה אם נולד בת אין מברך ע"ז ומ"מ נ"ל פשוט דבפעם ראשון כשרואה אותה מברך ברכת שהחיינו דמי גרע ממי שרואה את חברו לאחר ל' יום ושמח בראייתו דמברך שהחיינו כדלקמן בסימן רכ"ה ס"א:
-
-
-(2) Un garçon — D’après la coutume des posek, cela signifie que même s’il avait plusieurs garçons et désirait avoir une fille pour accomplir la mitzvah de péorer, néanmoins, si une fille naît, on ne bénit pas pour cela. Cependant, il est évident que lorsqu’il la voit pour la première fois, il bénit la bénédiction du Shehecheyanu, ce qui est comparable à quelqu’un qui voit son ami après trente jours et se réjouit de sa vue, et bénit le Shehecheyanu, comme expliqué plus loin au chapitre 275, paragraphe 1.
 
 
 ###### Mishnah Berurah 223:3
@@ -45732,18 +45705,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (ג) מברך הטוב והמטיב - הטוב לו דניחא ליה בזכר וגם טוב לה שגם לה ניחא בבן זכר ואפילו היה להם כבר כמה בנים. ועיין בפמ"ג דאפילו אם לא בירך תיכף כששמע ג"כ יברך לכו"ע דעדיין הטובה נמשכת:
 
 
-(3) Il bénit "Hatov Vehametiv" — La bénédiction est pour le garçon ; c’est correct pour lui, et c’est aussi bien pour la fille, puisque c’est agréable aussi pour elle d’avoir un garçon, même s’ils ont déjà plusieurs fils. Voir au paragraphe 143 qu’il bénit aussi même s’il n’a pas récité immédiatement la bénédiction en entendant la nouvelle, car la faveur continue. ...
-
-
 ###### Mishnah Berurah 223:4
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:4](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:4)
 
 
 (ד) ואם מתה אשתו וכו' - יש אומרים דהמחבר פליג ע"ז וס"ל דאפילו מתה אשתו בלדתה מברך הטוב והמטיב וכזה ס"ל ג"כ הט"ז לדינא וטעמו של הט"ז דמ"מ יש לה טובה שהשאירה זכר בעולם ע"ש אבל במור וקציעה פליג ע"ז דברכת הטוב והמטיב נתקן רק על הנאה גשמיית ולא על הנאה רוחניית לבד וכן בלחם חמודות ולבוש וח"א כולם העתיקו לדינא כהרמ"א:
-
-
-(4) Et si sa femme est morte, etc. — Certains disent que l’auteur est en désaccord là-dessus et dit que même si sa femme est morte à la naissance, il bénit "Hatov Vehametiv". Le Taz est aussi de cet avis halachiquement et explique que tout de même il y a un bienfait, car elle a laissé une descendance dans le monde. Toutefois, le Mor Uketzia est en désaccord et dit que la bénédiction "Hatov Vehametiv" est réservée à un plaisir matériel et non à un plaisir spirituel seul, de même qu’avec le pain, les vêtements, etc., tous ont adopté la halakha selon le Rama. ...
 
 
 ###### Mishnah Berurah 223:5
@@ -45754,18 +45721,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (ה) בלידתה - מלשון זה משמע לכאורה דאם מתה איזה שעות אחר לידתה מברך הטוב והמטיב דמכל מקום ניחא היה לה מקודם שמתה ועיין בבה"ל:
 
 
-(5) À la naissance — Cette expression semble indiquer que si elle est morte quelques heures après la naissance, on bénit "Hatov Vehametiv", car en tout cas elle a eu du plaisir auparavant en vivant. Voir dans le Be’er HaLevi.
-
-
 ###### Mishnah Berurah 223:6
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:6](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:6)
 
 
 (ו) מברך שהחיינו - על לידת הבן אלא שמתחלה צריך להקדים לברך דיין האמת על מיתתה דברכת דיין האמת היא חובה כדלעיל בסימן רכ"ב ס"ג וברכה זו דשהחיינו י"א שאינה אלא רשות וכדלקמיה:
-
-
-(6) Il bénit "Shehecheyanu" — pour la naissance d’un fils, mais il faut d’abord commencer par bénir "Dayan Haemet" pour sa mort, car la bénédiction "Dayan Haemet" est une obligation comme vu plus haut au chapitre 222, paragraphe 3, tandis que la bénédiction "Shehecheyanu", certains disent qu’elle n’est qu’une permission, comme cela sera expliqué plus loin.
 
 
 ###### Mishnah Berurah 223:7
@@ -45776,18 +45737,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (ז) בברכה זו - פי' בברכת שהחיינו מפני שהיא רק רשות [שעיקר ברכת שהחיינו נתקן על דבר הבא מזמן לזמן כמועדים וכדומה] ומזה נתפשט שרבים מקילים בכל הברכות כיוצא באלו אבל אינו נכון דמאי דאיתמר בגמרא שהיא רשות איתמר:
 
 
-(7) Cette bénédiction — c’est-à-dire celle de "Shehecheyanu", car elle n’est qu’une permission [car la bénédiction "Shehecheyanu" a été instituée pour ce qui survient de temps à autre comme les fêtes, etc.], et c’est de là que s’est répandue la pratique laxiste de nombreux fidèles concernant toutes les bénédictions de ce type, mais cela n’est pas correct, car ce que dit la Guémara que c’est une permission, c’est uniquement dans ce contexte qu’il a été dit.
-
-
 ###### Mishnah Berurah 223:8
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:8](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:8)
 
 
 (ח) מת אביו - וה"ה שאר אדם כשר שאדם מצטער עליו דהוא בכלל שמועות רעות מיהו העולם נוהגין לברך בלא שם ומלכות ואינו נכון ועכ"פ על ת"ח שמת שצריך בודאי להתאונן ולהתמרמר ע"ז וכן על קרוביו שחייב להתאבל עליהם ודאי יזכור הברכה בשם ומלכות:
-
-
-(8) Son père est mort — et il en est de même pour toute personne honorable dont on est affligé par la perte, car cela fait partie des mauvaises nouvelles. Toutefois, la coutume est de bénir sans mentionner le Nom de Dieu ni Sa royauté, et ce n’est pas correct ; en tout cas, pour un talmid ḥakham décédé, sur lequel on doit à coup sûr s’endeuiller et se lamenter, ainsi que pour ses proches pour lesquels on est tenu de faire le deuil, on doit assurément réciter la bénédiction avec le Nom de Dieu et Sa royauté.
 
 
 ###### Mishnah Berurah 223:9
@@ -45798,18 +45753,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (ט) ג"כ שהחיינו - היינו מתחלה דיין האמת כנ"ל באות ו' ואח"כ שהחיינו על הנכסים שנשארו לו מאתו [רמב"ם] ואף דיותר היה מתרצה שלא ימות אביו ולא יירשנו מ"מ יכול לברך שהחיינו דאין ברכה זו תלויה בשמחה אלא בדבר שמגיע לו תועלת ממנו ואע"פ שמתערב עמה צער ואנחה [ת' הרשב"א סי' רמ"ה]:
 
 
-(9) Également "Shehecheyanu" — c’est-à-dire d’abord "Dayan Haemet", comme mentionné au paragraphe 6, puis "Shehecheyanu" pour les biens hérités de son père [selon le Rambam]. Et bien qu’il aurait préféré que son père ne meure pas et ne pas hériter de lui, il peut tout de même bénir "Shehecheyanu", car cette bénédiction ne dépend pas de la joie mais du bénéfice qu’il en tire, même si cette joie est mêlée de peine et de soupir [cf. la responsa du Rashba, section 245].
-
-
 ###### Mishnah Berurah 223:10
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:10](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:10)
 
 
 (י) במקום שהחיינו - ר"ל ששוב לא יברך שהחיינו כיון שיש בזה טובה גם לאחיו ויוכל לברך ברכת טוב ומטיב. א"ל שמתה אשתו והניחה ממון מברך דיין האמת על מיתתה ושהחיינו על ירושתה:
-
-
-(10) À la place de "Shehecheyanu" — c’est-à-dire qu’il ne dira plus "Shehecheyanu", car le bénéfice revient aussi à ses frères, et il pourra réciter la bénédiction "Hatov Vehametiv". De même, si sa femme est morte et lui a laissé de l’argent, il dira "Dayan Haemet" pour sa mort et "Shehecheyanu" pour l’héritage.
 
 
 ###### Mishnah Berurah 223:11
@@ -45820,18 +45769,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (יא) בנה וכו' - וה"ה אם קנה בית ודוקא כשבנה או קנה לעצמו אבל אם יש לו שותפות בגוה כ"א מהשותפים מברך הטוב והמטיב [גמרא] וע"כ קהל שבנו או קנו בהכ"נ יעמוד ש"ץ ויברך בקול רם הטוב והמטיב להוציא את כולם:
 
 
-(11) Il a construit, etc. — Il en est de même s’il a acheté une maison, et cela uniquement s’il l’a construite ou achetée pour lui-même, mais s’il en est copropriétaire, chacun des associés dira "Hatov Vehametiv" [Guémara]. C’est pourquoi, lorsqu’une communauté construit ou achète une synagogue, le hazzan dira à voix haute "Hatov Vehametiv" pour acquitter tout le monde.
-
-
 ###### Mishnah Berurah 223:12
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:12](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:12)
 
 
 (יב) בית חדש - ה"ה אם נשרף וחזר ובנאו אבל אם סתרו וחזר ובנאו יש דעות באחרונים בזה וספיקו להקל. ואם הוסיף בו איזה שורה בגובה לכו"ע יש לברך:
-
-
-(12) Maison neuve — Il en est de même si elle a été brûlée puis reconstruite, mais si on l’a démolie volontairement puis reconstruite, les avis sont partagés chez les Aḥaronim, et en cas de doute on est indulgent (on ne bénit pas). Mais s’il y a eu un ajout en hauteur (même une rangée), alors tout le monde est d’accord pour dire qu’il faut bénir.
 
 
 ###### Mishnah Berurah 223:13
@@ -45842,18 +45785,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (יג) כלים חדשים - בין מלבושים ובין כלי תשמיש ושתיה ואכילה וכיו"ב אם הם דברים שלב האדם שמח בהם עני בראוי לו ועשיר בראוי לו ועיין בסעיף וי"ו אכן אם הוא עשיר גדול שאפילו כלים יקרים וחשובים אין נחשבים לו ואין שמח בהן לא יברך. ובקניית ספרים יש דעות בין האחרונים אם יברך עליהם משום דמצות לאו ליהנות ניתנו ובח"א מצדד דאם היה מהדר אחר זה הספר ושמח בקנייתו דמברך שהרי ברכה זו נתקנה על השמחה ולא על התשמיש וכדלקמיה בס"ד וכ"כ במור וקציעה וע"כ אין למחות ביד המברך:
 
 
-(13) Ustensiles neufs — que ce soit des vêtements, des ustensiles d’usage, de boisson ou de nourriture, etc., si ce sont des objets qui procurent de la joie au cœur, le pauvre selon ce qui lui convient, le riche selon ce qui lui convient. Voir au paragraphe 6. Toutefois, s’il s’agit d’un homme très riche, pour qui même des objets précieux ne comptent pas et ne lui procurent aucune joie, il ne doit pas bénir. Concernant l’achat de livres, les Aḥaronim sont partagés : certains disent qu’il ne faut pas bénir car les mitsvot n’ont pas été données pour le plaisir, mais le Ḥayé Adam soutient que si la personne désirait particulièrement ce livre et se réjouit de l’avoir acquis, elle peut bénir, car cette bénédiction a été instituée pour la joie, non pour l’usage utilitaire, comme ce sera expliqué plus loin, et ainsi écrit aussi le Mor Uketzia ; c’est pourquoi il ne faut pas empêcher celui qui bénit.
-
-
 ###### Mishnah Berurah 223:14
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:14](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:14)
 
 
 (יד) היה לו וכו' - מירושת אבותיו דמ"מ כלי זה חדש הוא לענין קניה וכתב עוד דאפילו קנה וחזר וקנה דבזה אף לענין קניה לאו חדש הוא שהרי יש לו כלים כאלו קנויות מכבר אפ"ה כלי זו חדשה היא אצלו:
-
-
-(14) Il en avait, etc. — par héritage de ses pères, car malgré tout, cet ustensile est nouveau pour lui en ce qui concerne l’acquisition. Il a aussi écrit que même s’il l’a acheté, puis revendu, puis racheté, et donc qu’en termes d’acquisition ce n’est pas nouveau puisqu’il a déjà des objets semblables, malgré cela, cet objet est considéré comme nouveau pour lui.
 
 
 ###### Mishnah Berurah 223:15
@@ -45864,18 +45801,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (טו) שהחיינו - ויזהר לברך תיכף קודם שיתרגל ויסתלק השמחה ממנו:
 
 
-(15) "Shehecheyanu" — et il faut prendre garde de bénir immédiatement, avant de s’habituer à l’objet et que la joie ne disparaisse.
-
-
 ###### Mishnah Berurah 223:16
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:16](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:16)
 
 
 (טז) לאפוקי אם מכרן וכו' - ואפילו אם הם חדשים שלא נשתמש בהם עדיין מ"מ כיון שכבר דש בהן לית בהן שמחה:
-
-
-(16) Pour exclure le cas où il les a vendus, etc. — même s’ils sont neufs et n’ont jamais été utilisés, puisque l’habitude a déjà été prise avec eux, il n’y a plus de joie.
 
 
 ###### Mishnah Berurah 223:17
@@ -45886,18 +45817,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (יז) בשעת הקנין וכו' - ודוקא אם קנה בגד שראוי ללובשו תיכף אבל אם קנה שום דבר שאינו ראוי ללובשו או להשתמש בו כמו שהוא רק שצריך ליתן לאומן לתקן לא יברך שהחיינו עד שעה שילבש הבגד או ישתמש בהכלי:
 
 
-(17) Au moment de l’acquisition, etc. — cela ne s’applique que s’il a acheté un vêtement qu’on peut porter immédiatement, mais s’il a acheté quelque chose qu’on ne peut pas porter ou utiliser tel quel et qu’il faut donner à un artisan pour le réparer, il ne dira pas "Shehecheyanu" avant le moment où il portera le vêtement ou utilisera l’ustensile.
-
-
 ###### Mishnah Berurah 223:18
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:18](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:18)
 
 
 (יח) מלביש ערומים - היינו קודם שהחיינו. אכן אם לובש הבגד שחרית יכול לצאת בברכת מלביש ערומים שמברך בברכת השחר [אחרונים]:
-
-
-(18) "Il habille ceux qui sont nus" — cela se dit avant la bénédiction "Shehecheyanu". Cependant, s’il porte le vêtement le matin, il peut se rendre quitte par la bénédiction "Malbish ‘Arumim" qu’il dit dans les bénédictions du matin [Aḥaronim].
 
 
 ###### Mishnah Berurah 223:19
@@ -45908,18 +45833,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (יט) הוא ובני ביתו - אבל אם קנה כלים לו וכלים לב"ב מברך על שלו שהחיינו ועל של ב"ב מברך הטוב והמטיב דטוב הוא לדידיה שזכה שיהיו ב"ב מלובשים במלבושי כבוד והמטיב לאחריני הם ב"ב שנהנין בטובה זו ודוקא אם קנה בשביל אשתו וזרעו אבל אם קנה בשביל עבדו ושפחתו לא מקרי טוב לדידיה דהוי כאלו מכר להם בשכרן שמגיע להם אם לא שגם הוא משתמש בהכלים האלו:
 
 
-(19) Lui et les membres de sa maison — mais s’il a acheté des objets pour lui-même et d’autres pour les membres de sa famille, il dira "Shehecheyanu" pour ce qui est à lui, et "Hatov Vehametiv" pour ce qui est pour sa famille, car c’est un bienfait pour lui d’avoir réussi à vêtir sa famille de vêtements honorables, et un bienfait aussi pour les autres qui en profitent ; cela ne vaut toutefois que s’il a acheté pour sa femme et ses enfants, mais s’il a acheté pour ses serviteurs, cela ne s’appelle pas un bienfait pour lui, car c’est comme s’il leur avait vendu en contrepartie de leur salaire, sauf s’il utilise lui-même ces objets.
-
-
 ###### Mishnah Berurah 223:20
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:20](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:20)
 
 
 (כ) במתנה - היינו דוקא כלים או בגדים שהמקבל משמח בזה אבל לא מעות שעי"ז מתבייש יותר ולא יוכל ע"ז לברך:
-
-
-(20) En cadeau — cela ne concerne que des objets ou vêtements dont le bénéficiaire se réjouit, mais pas de l’argent, car cela l’embarrasse davantage, et il ne pourra pas dire une bénédiction à ce sujet.
 
 
 ###### Mishnah Berurah 223:21
@@ -45930,18 +45849,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (כא) לו ולנותן - שאם המקבל עני הוא טובה לנותן שזיכהו הש"י לעשות צדקה ואם המקבל עשיר שמח הנותן שמקבל ממנו והוי טובה גם לנותן [הרא"ש בביאור דברי הירושלמי]. והנה יש מאחרונים שחולקים על פסק זה וס"ל דלפי מסקנת גמרא דידן לא נתקנה ברכה זו כ"א בדאית להו לאחריני ג"כ טובה גשמיית ולפ"ז כשניתן לו כלים במתנה צריך המקבל לברך ברכת שהחיינו ולא ברכת הטוב ויש דנקטי לדינא כפסק השו"ע ויברך ברכת הטוב ולא שהחיינו ולמעשה נראה דטוב יותר לנהוג בזה לברך ברכת שהחיינו ולא ברכת הטוב כאשר ביררנו בבה"ל ומ"מ במקום שנוהגין שעושין הלבשה לנערים יתומים כ"א מהיתומים יברך מלביש ערומים וברכת הטוב והמטיב דהא איכא בזה טובה עוד לכמה נערים וברכת שהחיינו לא יברכו דבמקום שמברכין ברכת הטוב ס"ל לרוב הפוסקים דאין מברכין שהחיינו:
 
 
-(21) Pour lui et pour le donateur — car si le bénéficiaire est pauvre, c’est un bienfait pour le donateur que Dieu lui ait permis de faire la tsédaka, et si le bénéficiaire est riche, le donateur est heureux que le riche accepte de lui, et c’est donc un bienfait aussi pour lui [le Rosh, expliquant les paroles du Yeroushalmi]. Certains Aḥaronim contestent toutefois ce jugement et estiment qu’après la conclusion du Talmud de Babylone, cette bénédiction n’a été instituée que lorsqu’il y a aussi un bienfait matériel pour d’autres ; selon eux, lorsqu’on reçoit un objet en cadeau, le bénéficiaire dira "Shehecheyanu" et non "Hatov Vehametiv". D’autres maintiennent le jugement du Choulḥan ‘Aroukh et diront "Hatov Vehametiv" et non "Shehecheyanu". En pratique, il semble préférable de dire "Shehecheyanu" et non "Hatov", comme expliqué dans le Biour Halakha. Toutefois, dans les endroits où l’on habille des orphelins, chacun des orphelins dira "Malbish ‘Arumim" et "Hatov Vehametiv", car il y a un bienfait pour plusieurs enfants ; mais on ne dira pas "Shehecheyanu", car là où l’on dit "Hatov", la plupart des décisionnaires estiment qu’on ne dit pas "Shehecheyanu".
-
-
 ###### Mishnah Berurah 223:22
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:22](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:22)
 
 
 (כב) כגון חלוק וכו' - וה"ה שאר כלים שאין חשובים ואין דרך לשמוח בהם:
-
-
-(22) Par exemple une tunique, etc. — cela vaut également pour d’autres objets qui ne sont pas considérés comme importants et qui ne sont pas faits pour en tirer de la joie.
 
 
 ###### Mishnah Berurah 223:23
@@ -45952,9 +45865,6 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (כג) וי"א דאפילו עני וכו' - ס"ל דדוקא בגד צמר וכדומה דבר שיש בהם חשיבות קצת דמי לדבר הבא מזמן לזמן דסתם ב"א מתחדשים להם לפרקים מועטים ושייך ע"ז שהחיינו משא"כ אלו שרגילים תמיד להתחדש לסתם ב"א ואין שייך ע"ז לברך שהחיינו לזמן הזה:
 
 
-(23) Et certains disent que même un pauvre, etc. — ils estiment que cela ne vaut que pour un vêtement en laine ou autre chose ayant une certaine importance, car cela est comparable à ce qui revient de temps en temps, que la plupart des gens renouvellent à intervalles plus ou moins réguliers, ce qui correspond à la bénédiction "Shehecheyanu", mais ce n’est pas le cas pour des objets que les gens remplacent constamment, et il ne convient pas de bénir pour cela de nos jours.
-
-
 ###### Mishnah Berurah 223:24
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:24](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:24)
@@ -45963,18 +45873,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (כד) וכן נוהגין - עיין במ"א וביאור הגר"א שהרדב"ז מכריע לעני לברך ועיין בפמ"ג ובדה"ח שפסקו דלמעשה יש לנהוג דאפילו עני לא יברך על כלים שאינם חשובים כאלו:
 
 
-(24) Et ainsi est l’usage — voir le Magen Avraham et le commentaire du Gaon de Vilna, qui rapporte que le Radbaz tranche qu’un pauvre doit bénir, mais voir aussi le Pri Megadim et le Divrei Ḥayim qui concluent qu’en pratique, même un pauvre ne doit pas bénir pour des objets non importants comme ceux-là.
-
-
 ###### Mishnah Berurah 223:25
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:25](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:25)
 
 
 (כה) בהמה - אפי' טמאה ואפי' הוא ממין אחר רק שתפור תחתיו מעורות בהמה:
-
-
-(25) Bête — même impure, et même s’il s’agit d’une autre espèce, du moment que le vêtement est cousu en dessous avec des peaux de bêtes.
 
 
 
@@ -45988,18 +45892,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (א) מרקוליס - היא ע"ג שעובדין אותה עי"ז שזורקין לה אבנים. ושמה העצמה קילוס ומפני שאסור להזכיר ע"ג בשמה לכך כינו אותה בשם קוליס ומר הוא חילוף בלשון ארמי ופירושו הוא חילוף קילוס:
 
 
-(א) « Merkoulis » – Il s’agit d’une forme d’idolâtrie qu’on vénère en lui lançant des pierres. Son nom véritable est « Kilous », mais comme il est interdit de mentionner une idole par son vrai nom, on l’a désignée par un surnom : « Koliss », et le mot « Mar » est une substitution en araméen. Cela signifie donc une permutation du mot « Kilous ».
-
-
 ###### Mishnah Berurah 224:2
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:2](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:2)
 
 
 (ב) או שאר ע"ג - אפילו בית ע"ג [ב"י] וב"ח פי' דוקא כשרואה אותה בגלוי:
-
-
-(ב) « Ou toute autre forme d’idolâtrie » – Même un temple d’idolâtrie [selon le Beit Yossef]. Le Ba”h (Bayit Hadash) explique que cela ne s’applique que si on la voit de manière claire et ouverte.
 
 
 ###### Mishnah Berurah 224:3
@@ -46010,18 +45908,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (ג) והאידנא וכו' - שהרי אנו רואין אותה תמיד וכתבו האחרונים דאפילו הולך לעיר אחרת וראה שם ע"ג אינו מברך כיון דראה את מין זה תוך למ"ד בעירו ואפשר עוד דאפילו קטן שהגדיל א"צ לברך כיון שראה אותה בקטנותו ובא"ר כתב עוד מילתא חדתי דאפילו הוא לא ראה אותה תוך למ"ד כיון שיש רוב העולם שהוא שוכן ביניהם שרואין אותה. כתב הב"ח בשם ספר האשכול השמר לך לראות קנגיאות של כותים וה"ה מחולתם או שום דבר שמחתם ואם תשמע קול כותים שמחים האנח ותצער על חורבן ירושלים ותתפלל להקב"ה עליה. ואיתא בגמרא דאפילו ההולך לקניגיאות ולטיטראות של ישראל ה"ז מושב לצים:
 
 
-(ג) « Et de nos jours, etc. » – Car nous les voyons constamment. Les A’haronim (décisionnaires postérieurs) écrivent que même si l’on se rend dans une autre ville et que l’on y voit une idole, on ne dit pas la bénédiction si on a vu le même type d’idole dans sa propre ville au cours des 30 jours. Il est même possible que, pour un enfant qui devient adulte, il ne soit pas tenu de réciter la bénédiction s’il l’a déjà vue durant son enfance. Le Elya Rabba rapporte encore une idée nouvelle : même si la personne elle-même ne l’a pas vue dans les 30 derniers jours, du moment que la majorité des gens de l’endroit où elle réside la voient régulièrement, elle ne récitera pas la bénédiction.
-
-
 ###### Mishnah Berurah 224:4
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:4](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:4)
 
 
 (ד) אם הוא בא"י וכו' - אפילו רק ממקום אחד:
-
-
-Le Ba”h, au nom du Sefer HaEshkol, écrit : « Prends garde de regarder les kengeiot (processions ou statues) des idolâtres, et il en va de même pour leurs danses ou tout autre objet de leur réjouissance. Et si tu entends des idolâtres en fête, soupire et afflige-toi pour la destruction de Jérusalem, et prie Dieu à ce sujet. »
 
 
 ###### Mishnah Berurah 224:5
@@ -46032,18 +45924,12 @@ Le Ba”h, au nom du Sefer HaEshkol, écrit : « Prends garde de regarder les ke
 (ה) ועל מקום שנתנוה - היינו אם יש שלשים יום שלא ראה אותה וכנ"ל:
 
 
-Et il est enseigné dans la Guemara : même celui qui se rend à des kengeiot (spectacles) et à des théâtres, même juifs, cela est considéré comme fréquentant une assemblée de moqueurs....
-
-
 ###### Mishnah Berurah 224:6
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:6](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:6)
 
 
 (ו) או כבשן האש - היינו החפירה שהוסק בה אז האש לחנניה מישאל ועזריה:
-
-
-(ו) « Ou la fournaise ardente » – Il s’agit de la fosse dans laquelle un feu avait été allumé à l’époque pour Hanania, Mishaël et Azaria.
 
 
 ###### Mishnah Berurah 224:7
@@ -46054,18 +45940,12 @@ Et il est enseigné dans la Guemara : même celui qui se rend à des kengeiot (s
 (ז) ברוך אומר ועושה וכו' - היינו בשם ומלכות. בגמרא הגירסא ברוך אומר ועושה גוזר ומקיים:
 
 
-(ז) « Béni soit Celui qui dit et accomplit, etc. » – On récite cette bénédiction avec le Nom divin et la royauté (« Béni sois-Tu, Éternel notre Dieu, Roi du monde... »). Dans la Guemara, la version du texte est : « Béni soit Celui qui dit et accomplit, qui décrète et maintient. »
-
-
 ###### Mishnah Berurah 224:8
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:8](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:8)
 
 
 (ח) חכם הרזים - שאין דעתן דומין זה לזה ואין פרצופיהן דומין זה לזה והוא יודע מה בלב כל אלו האוכלוסין:
-
-
-(ח) « Sage des secrets » – Car les esprits des hommes ne se ressemblent pas, pas plus que leurs visages, et pourtant Dieu connaît ce qui est dans le cœur de chacun de ces innombrables individus.
 
 
 ###### Mishnah Berurah 224:9
@@ -46076,18 +45956,12 @@ Et il est enseigné dans la Guemara : même celui qui se rend à des kengeiot (s
 (ט) שחלק - שעם ד' הם חלק אלוה ודבקים בו לכן אמר שחלק משא"כ לקמיה בס"ז:
 
 
-(ט) « Qui a partagé » – Car le peuple d’Israël fait partie de Dieu, ils Lui sont attachés. C’est pourquoi il est dit qu’Il a partagé Sa sagesse avec ceux qui Le craignent, ce qui ne s’applique pas au paragraphe suivant (sur les sages des nations).
-
-
 ###### Mishnah Berurah 224:10
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:10](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:10)
 
 
 (י) בחכמות העולם - היינו בהשבע חכמות לאפוקי אם הם חכמים בדתם ע"ז אינו מברך כלל:
-
-
-(י) « En sagesse du monde » – Cela se réfère aux sept sciences (les « sept sagesses »). En revanche, s’ils sont sages uniquement dans leur religion idolâtre, on ne récite pas de bénédiction.
 
 
 ###### Mishnah Berurah 224:11
@@ -46098,18 +45972,12 @@ Et il est enseigné dans la Guemara : même celui qui se rend à des kengeiot (s
 (יא) ועל מלכי וכו' - ומשמע בגמרא אפילו סומא כשיודע שהמלך עובר מברך ועיין בפמ"ג שמצדד דאם הוא סומא שלא ראה מאורות מימיו יברך בלא שם ומלכות:
 
 
-(יא) « Sur les rois... » – La Guemara donne à comprendre que même un aveugle, s’il sait que c’est le roi qui passe, peut dire la bénédiction. Le Peri Megadim penche pour dire que si c’est un aveugle de naissance qui n’a jamais vu la lumière, il dira la bénédiction sans le Nom divin ni la royauté.
-
-
 ###### Mishnah Berurah 224:12
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:12](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:12)
 
 
 (יב) ברוך שנתן מכבודו וכו' - השלטונים שאין עול מלך עליהם לשנות דבריהם ודן והורג במשפט מברך עליהם. ועל השרים שממנה המלך בכל עיר ועיר טוב וישר לברך בלא שם ומלכות:
-
-
-(יב) « Béni soit Celui qui a donné de Sa gloire... » – Sur les gouverneurs qui ne sont pas soumis à une autorité supérieure, qui peuvent modifier les lois ou juger et condamner à mort, on récite cette bénédiction (avec le Nom). Mais sur les ministres nommés par le roi dans chaque ville, il est bon et juste de réciter la bénédiction sans le Nom divin ni la royauté.
 
 
 ###### Mishnah Berurah 224:13
@@ -46120,18 +45988,12 @@ Et il est enseigné dans la Guemara : même celui qui se rend à des kengeiot (s
 (יג) לראות מלכים אפי' וכו' - ומותר לטמא בטומאה של דבריהן מפני כבודן בין למלכי ישראל ובין למלכי או"ה וכן מפני כבוד הבריות כגון לילך לנחם אבלים. אם רואה פ"א המלך לא יבטל יותר מלימודו לראותו אם לא שבא בחיל יותר ובכבוד גדול יותר:
 
 
-(יג) « S’efforcer de voir les rois, même ceux des nations » – Il est même permis de se rendre impur (en cas d’impureté rabbinique) en leur honneur, que ce soit pour les rois d’Israël ou ceux des nations. De même, pour l’honneur dû aux créatures, par exemple pour aller consoler des endeuillés. Si on a déjà vu le roi une fois, on ne doit pas interrompre son étude pour le voir à nouveau, sauf s’il vient avec encore plus de troupes ou avec davantage de gloire.
-
-
 ###### Mishnah Berurah 224:14
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:14](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:14)
 
 
 (יד) בתי ישראל - פי' בתי עשירי ישראל שמיושבים בתוקף ובגבורה כגון בישוב בית שני [רש"י] ואפשר דוקא בא"י ובזמן בית שני קאמר אבל בזה"ז אפילו בא"י לא [ב"י] ויש שמפרשים כונת רש"י דאפילו אם הם מיושבים עתה כמו בבית שני ג"כ מברכין והרי"ף פי' בתי ישראל בישובן היינו בתי כנסיות שמתפללין בתוכן וכן נהגו העולם שאין מברכין על שארי בתים כ"א על בהכ"נ כשרואה אותה ביפיה ובתיקונה וכתב בא"ר דאין חילוק בין א"י לחו"ל ואפילו בזה"ז ובפמ"ג מצדד דבזה"ז טוב לברך ברוך מציב גבול אלמנה בלא שם ומלכות:
-
-
-(יד) « Maisons d’Israël » – Cela fait référence aux demeures des riches d’Israël, bien établies, puissantes, comme à l’époque du Second Temple [d’après Rachi]. Il est possible que cela ne s’applique que pour la Terre d’Israël et à l’époque du Second Temple [d’après le Beit Yossef]. Mais certains expliquent que selon Rachi, même aujourd’hui, si elles sont établies comme à l’époque du Second Temple, on dit aussi la bénédiction. Le Rif explique que « maisons d’Israël » désigne les synagogues où l’on prie, et ainsi est la coutume : on ne bénit que pour les synagogues, quand on les voit dans leur beauté et leur bon état. Le Elya Rabba écrit qu’il n’y a pas de différence entre Eretz Israël et l’étranger, même de nos jours. Le Peri Megadim estime qu’il est bon de réciter « Béni soit Celui qui établit la frontière de la veuve » sans le Nom divin ni la royauté.
 
 
 ###### Mishnah Berurah 224:15
@@ -46142,9 +46004,6 @@ Et il est enseigné dans la Guemara : même celui qui se rend à des kengeiot (s
 (טו) הרואה בתי וכו' - לפירש"י הנ"ל היינו בתי כותים שיושבים בשלוה והשקט ועושר ולהרי"ף היינו בתי תפלה שלהם:
 
 
-(טו) « Qui voit les maisons... » – Selon Rachi (voir plus haut), il s’agit des maisons des non-Juifs qui sont en paix, dans le calme et la richesse. Selon le Rif, il s’agit de leurs lieux de culte.
-
-
 ###### Mishnah Berurah 224:16
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:16](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:16)
@@ -46153,18 +46012,12 @@ Et il est enseigné dans la Guemara : même celui qui se rend à des kengeiot (s
 (טז) קברי ישראל - ואם היה שם רק קבר אחד י"א שאין לומר ברכה זו כי נתקנה בלשון רבים:
 
 
-(טז) « Tombes d’Israël » – Et si l’on voit seulement une seule tombe, certains disent qu’on ne récite pas cette bénédiction, car elle a été instituée au pluriel.
-
-
 ###### Mishnah Berurah 224:17
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:17](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:17)
 
 
 (יז) אותו דבר - ודוקא כשראה אותו מלך אבל אם ראה מלך אחר צריך לברך [מ"א בשם רדב"ז] וה"ה לענין ההיא דסי"ב ברואה קבר אחר וכל כיו"ב אמנם בא"ר סוף סימן רכ"ה כתב דהמ"א בעצמו בסקי"ט שם משמע דלא ס"ל הכי ועיין בפתחי תשובה מה שכתב בשם ספר עמודי אור בזה:
-
-
-(יז) « La même chose » – Cela ne s’applique que si c’est le même roi qu’on revoit. Mais si c’est un autre roi, on doit réciter la bénédiction [Maguen Avraham au nom du Radbaz]. Il en va de même pour les tombes mentionnées plus haut : si l’on voit une tombe différente, on bénit de nouveau. Cependant, le Elya Rabba à la fin du Siman 225 note que d’après le Maguen Avraham lui-même (§19), il ressort qu’il ne pense pas ainsi. Voir aussi le Pithei Teshouva qui cite le Sefer Amoudei Or à ce sujet.
 
 
 
@@ -47809,18 +47662,12 @@ Even to speak words of wisdom: And all the more so, if his speaking is about buy
 (א) אין שליח צבור וכו' - שאין תפלת ערבית חובה רק מצוה ולא נתחייב בה אדם שיצטרך הש"ץ להוציאו ידי חובתו [רמב"ם] ואפילו האידנא דקבעוה חובה מ"מ לא אלים מנהגא לשויוה חובה כדי לאטרוחי צבורא להחזיר הש"ץ התפלה [ל"ח וא"ר]:
 
 
-(1) "Le Chaliaḥ Tsibbour [officiant] ne répète pas la ‘Amida…" – Parce que la prière d’Arvit n’est pas une obligation stricte, mais une mitsva, et aucun homme n’y est tenu au point que le chaliaḥ tsibbour doive l’en acquitter [Rambam]. Et même de nos jours, où l’on a instauré qu’elle soit considérée comme obligatoire, malgré tout, la force du minhag (coutume) n’est pas suffisante pour en faire une véritable obligation qui justifierait d’imposer à l’assemblée l’effort de faire répéter la ‘Amida par l’officiant [Levouch ha-ḥour et Eliyah Rabba].
-
-
 ###### Mishnah Berurah 237:2
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/237:2](https://torahapp.org/share/book/Mishnah%20Berurah/r/237:2)
 
 
 (ב) ואין נופלין וכו' - וכ"כ הב"ח ומ"א. ואפילו התפללו ערבית מבע"י אין נופלין דכבר שויא לילה. ואפילו תפלה שהוא מתפלל לשם תשלומין של תפלת מנחה ג"כ אין ליפול [פמ"ג]. כתב ש"ג ריש ברכות נהגו בקצת מקומות לומר שיר המעלות הנה ברכו וכו' קודם מעריב משום דאמרינן רגיל לקרות קורא דצריך לקרות שמע מתוך ד"ת והא דאמרינן מזמור זה יותר מאחרים משום דכתיב ביה העומדים בבית ה' בלילות א"נ משום דכתיב שאו ידיכם קודש וברכו את ה' [א"ר ע"ש עוד]:
-
-
-(2) "Et on ne tombe pas sur la face…" – Ainsi ont écrit le Baḥ et le Ma’amar Avraham.Et même si l’on a prié Arvit avant la tombée de la nuit (depuis la fin de l’après-midi), on ne fait pas Nefilat Apayim, car cette prière est déjà considérée comme une prière nocturne. Même si l’on prie à ce moment une ‘Amida comme remplacement de celle de Minḥa (compensation d’une prière manquée), on ne fait pas non plus Nefilat Apayim [Pri Mégadim]. Le Shiyouré Knesset ha-Guedola écrit, au début de Berakhot, que dans certains endroits, on avait l’habitude de dire le psaume "Chir hama’alot, hiné barékhou…" avant Arvit, parce qu’il est dit que celui qui est habitué à lire le Qeriat Shema doit le faire en sortant d’un contexte de paroles de Torah. Et pourquoi avoir choisi particulièrement ce psaume parmi d’autres ? Parce qu’il est écrit dans ce psaume : "ceux qui se tiennent dans la Maison de l’Éternel pendant les nuits", ou bien parce qu’il est écrit : "Levez vos mains vers le sanctuaire et bénissez l’Éternel" [Eliyah Rabba, voir là-bas pour d'autres raisons].
 
 
 
@@ -72531,6 +72378,657 @@ When there is a dispute whether something is prohibited, b’dieved it is not pr
 
 
 (מא) לסלק התבן וכו' - דכשהוא רב רוצה לסלקו כדי שלא ידרסנו השור ברעי ואסור משום דבודאי יש בו מה שנמאס כבר במדרס רגליו ולא חזי לטלטול:
+
+
+
+## Siman 325
+
+###### Mishnah Berurah 325:1
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:1](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:1)
+
+
+(א) לזמן א"י בשבת - אף דביו"ט אסור לזמן א"י לאכול עמו גזירה שמא ירבה לבשל בשבילו כדלקמן בסימן תקי"ב בשבת דאין לחוש לזה שרי:
+
+
+###### Mishnah Berurah 325:2
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:2](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:2)
+
+
+(ב) ומותר ליתן וכו' - אף דאסור לטרוח בשבת בשביל מי שאין מזונותן עליו כדלעיל בסימן שכ"ד אינו יהודי חשיב מזונותן עליו לענין שמותר לטרוח בשבילו משום דמפרנסין עניי א"י עם עניי ישראל מפני דרכי שלום [תוס']:
+
+
+###### Mishnah Berurah 325:3
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:3](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:3)
+
+
+(ג) לפניו בחצר - כתבו הפוסקים דדוקא ליתן לפניו והוא יקחם בעצמו שרי אבל ליתן לידו אסור דשמא יוציא לר"ה ונמצא למפרע דהישראל עשה העקירה מרה"י דאסור וכדלקמן בסימן שמ"ז. ודעת הא"ר דמותר ליתן לו אף בידו כשהוא בחצר כיון שאין נותן לו ע"מ להוציאו דכיון דהא"י עומד בפנים כשיוציא לחוץ חשוב עושה בעצמו העקירה ויש להקל בזה כדבריו וכמ"ש בבה"ל ואם הישראל אינו מוסר לידו אלא הא"י לוקח מיד הישראל לכו"ע מותר כשלוקח ע"מ לאכול בחצר דאף כשיוציא הלא לא עשה ישראל העקירה כלל:
+
+
+###### Mishnah Berurah 325:4
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:4](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:4)
+
+
+(ד) לאכלן - אפילו אם אינו מפרש לו שיאכל ג"כ שרי דמסתמא יאכל שם אלא בא לאפוקי אם אין רשות בידו לאכלן שם או שהוא הרבה שא"א לאכלן שם אסור ליתנם לפניו דהוי כאלו נותנו ע"מ להוציא ויש בו משום מראית העין שיאמרו שמוציא בשביל ישראל ובשליחותו וכמבואר בסימן רמ"ז [מ"א בשם ש"ג וכן הוא באו"ז]:
+
+
+###### Mishnah Berurah 325:5
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:5](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:5)
+
+
+(ה) ופשט ידו לפנים - ובזה אפילו לא יתנם הישראל לידו אלא יקבלם מיד הישראל דאין עושה הישראל שום עקירה אפ"ה אסור דכיון שידוע שיוציאנו יאמרו דבשליחותו מוציא וכ"ש למסור לידו דאסור משום העקירה וכדלקמן בסימן שמ"ז:
+
+
+###### Mishnah Berurah 325:6
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:6](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:6)
+
+
+(ו) או ליתן לו - ואפילו לא יתנם לידו אלא יניח לפניו בחצר כיון שידוע שיוציא אסור דיאמרו דבשליחותו מוציא וכנ"ל בסק"ד:
+
+
+###### Mishnah Berurah 325:7
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:7](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:7)
+
+
+(ז) אפילו אם החפצים של א"י - בטור איתא או אפילו וכו' ופירשו דאדלעיל קאי דהא"י עומד בחוץ ופושט ידו לפנים דבזה אפילו אם החפצים של א"י יש מראית עין שיאמרו דשל ישראל הם שמוסר לידו אבל כשעומד בחצר מותר לתת לפניו דלא גזרינן כולי האי בחפצים של א"י ואמרינן דהרואה אותו שמוציא אח"כ ידע שהחפצים של א"י הם:
+
+
+###### Mishnah Berurah 325:8
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:8](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:8)
+
+
+(ח) בייחד לו מקום - היינו אם היה החפץ ממושכן אצל ישראל אף שייחד לו מקום על החפץ שיבוא ויטלנו כל זמן שירצה אפ"ה אסור להניחו שיטלנו בשבת דחפץ הממושכן אצל ישראל הוי כשלו ומה שייחד לו מקום לא מהני דשכירות לא קניא ועדיין ברשות הישראל הוא ואיכא משום מ"ע:
+
+
+###### Mishnah Berurah 325:9
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:9](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:9)
+
+
+(ט) משום דרכי שלום - כגון א"י שחלה ושלח אחר מאכל ישראל:
+
+
+###### Mishnah Berurah 325:10
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:10](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:10)
+
+
+(י) או בא"י אלם - ומבקש חפציו ואף שאין חשש סכנה בדבר:
+
+
+###### Mishnah Berurah 325:11
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:11](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:11)
+
+
+(יא) וה"ה לצורך מצוה - ואף דאסור ליתן לא"י אם יודע שיוציא החפצים מביתו לר"ה בשבת אף שלא בשליחות ישראל וכ"ש כשהוא בשליחותו מ"מ התירו בכל אלו משום דלדידן להרבה פוסקים אין לנו ר"ה דאורייתא ואינו אלא שבות דשבות והתירו במקום מצוה או מפני דרכי שלום וכה"ג ומ"מ צריך ליזהר בכל אלו שלא למסור ליד א"י דיעשה הישראל עקירה דהא אפשר לבקש להא"י שיקחנה בעצמו ואפילו אם הא"י מבקש שיתנו לתוך כליו יש ליזהר שיעמידנו בבית ואחר שישפוך הישראל לתוכו יקחנו:
+
+
+###### Mishnah Berurah 325:12
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:12](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:12)
+
+
+(יב) חמץ מביתו - כגון ע"פ שחל בשבת [מרדכי]:
+
+
+###### Mishnah Berurah 325:13
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:13](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:13)
+
+
+(יג) דרך מלבוש - דאל"ה אסור כשאר חפצים של ישראל כיון שממושכנין אצלו דיאמרו דהישראל צוה להוציאו וכנ"ל בסק"ח מיהו אם הא"י אלם ואינו רוצה לקחת בדרך מלבוש מותר בכל גווני וכנ"ל:
+
+
+###### Mishnah Berurah 325:14
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:14](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:14)
+
+
+(יד) ויניח אחר - כתב באגודה ה"ה אם הא"י מניח המעות ונוטל המשכון נמי שרי ובלבד שלא יחשב הישראל עמו ולא יגע בם [מ"א ותו"ש] ובא"ר משמע דהוא סובר דכשמניח מעות מחזי כמשא ומתן ולדידיה אין להקל בזה כ"א כשהא"י אלם ומ"מ נראה דאם יוכל להגיע לו מזה הפסד כגון שאין משכון שוה הכסף וכדומה יש לסמוך על המ"א ותו"ש:
+
+
+###### Mishnah Berurah 325:15
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:15](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:15)
+
+
+(טו) ולא יגע - בשום אחד מהמשכונות לא בהישן ולא בהחדש מיהו בישראל כה"ג יש להקל שיגע בו דבישראל לא מחזי כמו"מ אלא כמשאילו ואם בא הא"י ליטול משכונו ואין הישראל מאמין לו אין ישראל אחר רשאי לערב עבורו דאסור משום ממצוא חפצך:
+
+
+###### Mishnah Berurah 325:16
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:16](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:16)
+
+
+(טז) יש אוסרים - שמא היתה ביה"ש קמח או עיסה שאינו ראוי לכוס ואיתקצאי לביה"ש ואפילו אם נאמר דהיו אז חטים דראוי לכוס מ"מ אין ראוים לאכול באותו ענין שנעשו לבסוף לאחר שנעשה בו איסורא דאורייתא שנעשה לחם והו"ל נולד ויש שאוסרין מטעם אחר שמא יאמר לא"י לבשל ואע"ג דא"י שהדליק נר לעצמו לא גזרינן כמ"ש סימן רע"ו במידי דאכילה דלהוט ביותר גזרינן טפי וכתב המ"א בסימן תקי"ז דמדברי המחבר שם משמע דס"ל כטעם הזה:
+
+
+###### Mishnah Berurah 325:17
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:17](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:17)
+
+
+(יז) ויש מתירים - דלא מחלקי בין מידי דבר אכילה ללאו בר אכילה כיון שמ"מ עשהו בשביל עצמו ולענין מוקצה ס"ל כיון שהיה יכולת ביד הא"י לגמרו אין ע"ז שם מוקצה ונולד. כתב ב"י בשם או"ז שלדברי הכל אם בישל או אפה עבד ישראל בשבת אפילו לצורך עצמו ואפילו בשבת ראשונה ובפעם ראשונה שאין העבד יודע אם אדונו יאכל מזה אם לאו אפ"ה אסור מפני שהוא מכירו ומרגילו לשבת אחרת ע"ש שהביא לזה ראיה מתוספתא ועיין לקמן בסי"א מה שנכתוב בזה:
+
+
+###### Mishnah Berurah 325:18
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:18](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:18)
+
+
+(יח) ובשעת הדחק - כגון שדר בכפר יחידי שא"א לשאול פת מחבירו [אחרונים]:
+
+
+###### Mishnah Berurah 325:19
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:19](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:19)
+
+
+(יט) על המתירין - ומ"מ יזהר שלא לקרוא אותו לביתו לפרוע לו דמיו דהוי מקח וממכר ועיין לעיל בסימן שכ"ג ס"ד [רי"ו הובא בב"י]:
+
+
+###### Mishnah Berurah 325:20
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:20](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:20)
+
+
+(כ) ליתן לו מעות וכו' - דזה אסור לד"ה ואפילו לצורך מצוה:
+
+
+###### Mishnah Berurah 325:21
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:21](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:21)
+
+
+(כא) שצד דגים וכו' - ובזה כו"ע מודו דאסור משום דהוא ודאי מוקצה שנצודו בשבת ולא היו מזומנים מאתמול [וכ"ש האוסרין גם בפת בס"ד] ולאו דוקא שצדן א"י דה"ה אם נצודו מאליהן בשבת בהמצודה שפרסו מע"ש:
+
+
+###### Mishnah Berurah 325:22
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:22](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:22)
+
+
+(כב) או ליקט פירות - ג"כ משום מוקצה דמחוברין היו ביה"ש וגם דגזרינן בזה שמא יעלה ויתלוש כמו שגזרו על פירות הנושרין בשבת כדלעיל בסימן שכ"ב [משום דאדם להוט אחריהן וגם בקל הוא לתולשן] וה"ה כאן שנתלשו ע"י א"י דלא גריעי דשניהן נתלשו שלא ע"י ישראל:
+
+
+###### Mishnah Berurah 325:23
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:23](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:23)
+
+
+(כג) אסורים לישראל - בין באכילה בין בטלטול:
+
+
+###### Mishnah Berurah 325:24
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:24](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:24)
+
+
+(כד) ואפילו ספק - דספק מוכן אסור ואפילו המתירין לקמן בס"ז בספק לענין מו"ש בזה מודי וכדלקמיה ודוקא בספק הוא דאסור דתלינן דבו ביום נצודו ונתלשו אבל אם ניכר דנתלשו מע"ש כגון פירות שנכמשו וכן בדגים בכה"ג שרי וכדלקמן בסימן תקט"ו עי"ש בב"י:
+
+
+###### Mishnah Berurah 325:25
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:25](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:25)
+
+
+(כה) לערב מותרין מיד - דדוקא כשעשה המלאכה בשביל ישראל הוא דגזרו לאסור בערב עד כדי שיעשו כדלקמיה בסעיף שאח"ז אבל כשעשה לעצמו לא שייך למגזר [אחרונים]:
+
+
+###### Mishnah Berurah 325:26
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:26](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:26)
+
+
+(כו) אם ליקט וצד - וה"ה בכל המלאכות דאורייתא שעשה הא"י בשביל ישראל ואפילו עשה מעצמו בלא צווי הישראל כדלקמן בסימן תקט"ו ע"ש בב"י:
+
+
+###### Mishnah Berurah 325:27
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:27](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:27)
+
+
+(כז) בשביל ישראל וא"י - כגון שהיה מחצה ישראל ומחצה א"י או בידוע שגם לישראל צד וליקט אף דהרוב היו א"י [מלקמן סימן תקט"ו סעיף ו' בהג"ה] ועיין במש"כ לעיל סימן רע"ו בבה"ל:
+
+
+###### Mishnah Berurah 325:28
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:28](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:28)
+
+
+(כח) צריך להמתין וכו' - והיינו אפילו ישראל אחר שלא נלקט בשבילו כיון דעשה מלאכה דאורייתא בשביל ישראל אסור לכל ליהנות עד מו"ש בכדי שיעשו [ובשבת גופא בטלטול נמי אסור כבסימן תקט"ו] ולאו דוקא בצד דה"ה בכל המלאכות וכנ"ל להטעם דאסרו לכל עד בכדי שיעשו שלא יהנו ממלאכה הנעשית בשביל ישראל בשבת וגם דגזרו דכשיהיה מותר מיד במו"ש יאמרו לא"י בשבת להכין שיהיה מזומן על מו"ש מיד:
+
+
+###### Mishnah Berurah 325:29
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:29](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:29)
+
+
+(כט) בכדי שיעשו - מבואר לקמן סימן תקט"ו דהיינו שיעור שילך הא"י במו"ש למקום שלקט וילקוט שם אחרים ויחזור לכאן ואם אינו ידוע מהיכן הביאו שיעורן בכדי שיביא מחוץ לתחום ואם בתחלה בשבת הביאן על סוס משערינן ג"כ דרך רכיבה [מ"א בשם כנה"ג] ולענין אם נאמן א"י במסיח לפי תומו שנלקטו מע"ש עיין במש"כ שם ובסימן תקי"ג:
+
+
+###### Mishnah Berurah 325:30
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:30](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:30)
+
+
+(ל) ספק אם לקטן וכו' - כגון שהא"י אמר לישראל ליתן לו פירות בשבת והלך לבית הא"י ונתן לו פירות דספק אם לקט אלו בשבילו או חשב ללקוט אחרים בשבילו ואלו לקט לעצמו מתחלה אבל א"י שהביא דורון לישראל לא הוי ספק דאמרינן דודאי בשבילו לקטן וכן אם הביא פת חמה לישראל אמרינן דודאי בשבילו אפה [מ"א ותו"ש וש"א דלא כב"ח]:
+
+
+###### Mishnah Berurah 325:31
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:31](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:31)
+
+
+(לא) ואין ידוע וכו' - גם זה לאו בהביא דורון מיירי דבהביא דורון [או הביא למכור] חשבינן כודאי תלשן בשבת דמסתמא הביא מן המשובחין שנלקטו היום ואסורין במו"ש בכדי שיעשו לכו"ע:
+
+
+###### Mishnah Berurah 325:32
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:32](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:32)
+
+
+(לב) אסורין בו ביום ולערב וכו' - והטעם דאסרו מספק אף שהוא מלתא דרבנן דספיקא לקולא משום דהוא דבר שיש לו מתירין שאפשר להמתין עד מו"ש. ואם היו שני הספיקות יחד אם תלשן בשבת וגם אם תלשן בשביל הישראל בשבת גופא אסור דהא אפילו ודאי לא בשביל ישראל לקטן אסור בשבת משום ספק מוכן כנ"ל בס"ה אבל במו"ש יש להתיר בזה מיד משום ס"ס [תו"ש ופמ"ג וח"א]:
+
+
+###### Mishnah Berurah 325:33
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:33](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:33)
+
+
+(לג) וי"א דלערב יד מותר מיד - דס"ל דלא אסרו רבנן בזה מספיקא ומ"מ בשבת גופא דאיסורו משום מוקצה מודו דאין להתיר אפילו היכא דרק ספק אם נלקטו בשבת דבספק מוכן החמירו יותר משאר ספיקות דרבנן וכנ"ל בס"ה ולדינא כתב הא"ר דמשמע מאחרונים דיש לסמוך על הי"א הזה דאין להחמיר למו"ש אבל בח"א כתב דאין להקל רק לצורך מצוה וכן משמע מא"א סקי"ח שאין להקל בזה ושכן הכריע הב"י בסימן תקט"ו:
+
+
+###### Mishnah Berurah 325:34
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:34](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:34)
+
+
+(לד) שאין בו חשש - כגון דברים אחרים שאין שייך בהם צידה ולקיטה או אפילו בהני אלא שניכרין שלא נצודו ונלקטו בשבת כנ"ל וכדלקמן סימן תקט"ו:
+
+
+###### Mishnah Berurah 325:35
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:35](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:35)
+
+
+(לה) מותר - היינו אף באכילה ואפילו להאוסרין בס"ד בכל המלאכות של אכילה שעשה הא"י בשביל עצמו באיסור תחומין שרי ואף בתחומין די"ב מיל וכדלקמיה:
+
+
+###### Mishnah Berurah 325:36
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:36](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:36)
+
+
+(לו) מותר לטלטל - דהא מחמת עצמן אין בהן איסור מוקצה שלא נצודו בשבת ואף דבאכילה אסורין לאותו ישראל כיון שלישראל אחר מותרין אין עליהם שם מוקצה דהא ראוים לישראל אחר [הרא"ש]:
+
+
+###### Mishnah Berurah 325:37
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:37](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:37)
+
+
+(לז) אבל לאכול אסור וכו' - ואם הביאו בשביל שני בני אדם שני דברים אסורין להחליף כדי להתיר באכילה דאם יהיו מותרין יבואו לומר לא"י לכתחלה להביא להם. ולמכור לאחר שלא הובא בשבילו מותר [והיינו באופן ההיתר המבואר בסימן שכ"ג] ובלבד שלא ירויח למכור ביוקר ממה שלקח [כנה"ג]:
+
+
+###### Mishnah Berurah 325:38
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:38](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:38)
+
+
+(לח) למי שהובא בשבילו - ומבואר לקמן בסימן תקט"ו דה"ה לב"ב דאסור [וה"ה לאורחים שהיו מזומנים אצלו בשבת עיין שם במ"ב] ואם הביא למכור בעיר שרובה ישראל אסור לכל דבשביל כולם הביא ובעיר שרובה א"י כתוב בשו"ע שם דמותר ועי"ש במ"א. ודע דאם הובא בספינה למעלה מיו"ד שרי דאין תחומין למעלה מיו"ד [מ"א] ועיין בסימן ת"ד דהיינו שלא היה ביבשה בבין השמשות וגם לא היה למטה מעשרה פעם אחד דאם היה למטה פ"א ויצא משם חוץ לתחום אף שהיה אח"כ כל הדרך למעלה מעשרה וכ"ש אם היה ביבשה ביה"ש אסור לטלטל חוץ לד"א עי"ש:
+
+
+###### Mishnah Berurah 325:39
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:39](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:39)
+
+
+(לט) בכדי שיעשו - הכל לפי הענין שנעשה מלאכה בשבת דאם הביא הא"י דרך רכיבה על הסוס צריך לשער ג"כ באופן זה. ואם הביא ממקום רחוק הרבה ושהה ג' ימים א"צ להמתין רק יום אחד כנגד הזמן שהלך בשבת והיינו בידוע מאיזה מקום הביא אבל כשאין ידוע משערינן לעולם כמו שהביאן חוץ לתחום:
+
+
+###### Mishnah Berurah 325:40
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:40](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:40)
+
+
+(מ) ויש אומרים וכו' - לפי שאין רגילות להביא בלילה ממקום רחוק וא"כ אכתי נהנה הישראל במה שהביאו ביום וע"כ צריך להמתין שיעור ההבאה למחר ביום ודוקא בזה שהובאו ממקום רחוק דהוא חוץ לתחום ס"ל כן משום דאין דרך להביאו בלילה משם אבל לעיל כשהיא תוך התחום אלא שלקטו או צדו בשבת גם לדעה זו סגי להמתין בכדי שיעשו בלילה וכתב המ"א דהיש"ש פסק כסברא ראשונה להקל וכן מסתבר דאין להחמיר בזה דהא להי"א השני מתירין לגמרי וכ"ש לצורך אורחים או שאר דבר מצוה בודאי יש להקל אבל אם היה בו גם איסור דאורייתא שלקט ממחובר חוץ לתחום יש להחמיר מ"מ לדבר מצוה יש להקל בכל גווני:
+
+
+###### Mishnah Berurah 325:41
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:41](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:41)
+
+
+(מא) ולאחרים מותר - דבתחומין דרבנן לא אסרו לאחרים רק למי שהובאו בשבילו וכן בשאר איסור דרבנן כדלקמיה בס"י [ואם הביא גם דרך ר"ה עיין לקמן סי"ד סקע"ה] ואפילו בתחומין די"ב מיל להסוברין דהיא דאורייתא כיון שאינו מפורש בקרא לא החמירו בו [מ"א בשם תה"ד בסימן תקט"ו]:
+
+
+###### Mishnah Berurah 325:42
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:42](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:42)
+
+
+(מב) מותר לערב מיד - דס"ל דבאיסורי דרבנן א"צ להחמיר בכדי שיעשו אף למי שהובא בשבילו ולדינא יש להחמיר כסברא ראשונה [א"ר בשם ב"ח ומהרש"ל וכתב שכן משמע מסתימת השו"ע לקמן סימן תקט"ו] וכ"ש בתחומין די"ב מיל די"א דהוא דאורייתא:
+
+
+###### Mishnah Berurah 325:43
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:43](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:43)
+
+
+(מג) בתוך ד"א - דכל דבר שיצא חוץ לתחום אסור לטלטל חוץ לד"א אף שמותר באכילה במקומם אם לא בעיר שמוקפת מחיצה דנחשב כל העיר כד"א:
+
+
+###### Mishnah Berurah 325:44
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:44](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:44)
+
+
+(מד) מוקפת חומה - וה"ה כשנתקן בצורת הפתח דחשיב נמי כל העיר כד"א וכ"ש בית וחצר דנחשב כל ההיקף כד"א:
+
+
+###### Mishnah Berurah 325:45
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:45](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:45)
+
+
+(מה) והוא שתהא מוקפת וכו' - דאם אינה מוקפת לדירה או שהניח הא"י בשדה אין להחפץ רק ד"א ואם טלטל אותו אחד אמה או שתים שוב אין רשאי אחר לטלטלו רק עד תשלום ד"א [מ"א ותו"ש וש"א]:
+
+
+###### Mishnah Berurah 325:46
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:46](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:46)
+
+
+(מו) ועיין לקמן סימן ת"א - היינו דשם כתב לכאורה היפך זה אבל הט"ז כבר יישב שם דלא סתרי אהדדי ע"ש:
+
+
+###### Mishnah Berurah 325:47
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:47](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:47)
+
+
+(מז) אם הוא ספק וכו' - ואף דספיקא דרבנן לקולא אסור בזה משום דהוי דבר שיש לו מתירין דאפשר להמתין עד ערב וכנ"ל [רמב"ן במלחמות פרק כ"ב והה"מ וכן העתיקו האחרונים]:
+
+
+###### Mishnah Berurah 325:48
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:48](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:48)
+
+
+(מח) אסור - סתם בזה כדעת הגאונים דאוסרין בספק וכן סתם בסעיף ט"ו [ודלא כדעת המתירין המובא בב"י והוא דעת הי"א שבסעיף ז'] והנה אף דלדעתם אף במו"ש אסור בזה בכדי שיעשה מ"מ הסכימו האחרונים דלענין מו"ש אין להחמיר בזה דהא אפילו בודאי חוץ לתחום יש אומרים דא"צ להמתין בכדי שיעשה וכנ"ל בס"ח ע"כ בספק עכ"פ יש לסמוך על המתירין:
+
+
+###### Mishnah Berurah 325:49
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:49](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:49)
+
+
+(מט) אין לחוש מספק - שהפירות האלו הביאן חוץ לתחום דאדרבא דאמרינן כאן נמצאו כאן היו:
+
+
+###### Mishnah Berurah 325:50
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:50](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:50)
+
+
+(נ) ואפילו וכו' - ואף דבזה יש לספק שהביא מהבית שיש לו חוץ לתחום מ"מ תלינן להקל דעד כאן לא אסרינן מספק אלא בא"י שאין לו דירה כלל בתוך התחום חיישינן דשמא חוץ לתחום הביאו בשבת אבל בזה שיש לו בית בתוך התחום לא מספקינן כלל שמא הביאו מחוץ דאמרינן כאן נמצאו כאן היו היינו בהבית שבתוך התחום:
+
+
+###### Mishnah Berurah 325:51
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:51](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:51)
+
+
+(נא) שאין הא"י מכירו - דבמכירו אף שהא"י עשה לעצמו אסור דגזרו שמא ירבה הא"י לדלות בשבילו ועיין לקמיה בס"ק ס"ו דאפילו דלה שלא בפני ישראל אסור ואך עכ"פ בעינן שידע הא"י שהישראל צריך לאותה המלאכה דאז נוכל לומר שיכוין להרבות בשבילו במכירו וע"ש עוד מה שכתוב בזה:
+
+
+###### Mishnah Berurah 325:52
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:52](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:52)
+
+
+(נב) בכל מיני תשמיש - היינו דלא מבעיא לשתיה דעקרו עומד לכך בודאי אסור אלא אפילו שאר תשמישין נמי אסור להשתמש בם [תוס']:
+
+
+###### Mishnah Berurah 325:53
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:53](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:53)
+
+
+(נג) אפילו ישראל אחר - דכיון דאתעביד בהו מלאכה דאורייתא בשביל ישראל אסור לכל ישראל וכנ"ל בס"ו ואפילו לערב במו"ש יהיה אסור עד בכדי שיהיה שהות לדלות חדשים וכנ"ל:
+
+
+###### Mishnah Berurah 325:54
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:54](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:54)
+
+
+(נד) לכרמלית - דאינו אלא מלאכה דרבנן מותר לישראל אחר וכנ"ל בס"ח:
+
+
+###### Mishnah Berurah 325:55
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:55](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:55)
+
+
+(נה) הואיל ואפשר - דלא חשיב נהנה ממלאכת הא"י בשבת כיון דאפשר לו לירד לתוך הבור ולשתות בהיתר בלא חילול שבת דדוקא בבהמתו אסור דא"א לה לשתות מתוך הבור ובבהמה נמי אם הביא מים מנהר שאפשר לה לשתות משם גופא או שהביא מבור העומד ברה"י שהיה אפשר להכניסה שם ולהשקותה בלא חילול שבת ג"כ יהיה מותר דאף דהא"י הביא דרך ר"ה באיסור לא חשיב נהנה ממלאכת שבת כיון דאותה ההנאה היה יכול ליהנות בלא חילול שבת אבל אם בפעם הזה הביא הא"י מים לבהמתו מבור שהוא רה"י העומד בר"ה דאלו המים א"א להשקותה בהיתר וכנ"ל אף שיש שם גם נהר שהיה אפשר להשקותה משם אסור דעכ"פ מים אלו הביא ממקום שא"א לה לשתות בהיתר:
+
+
+###### Mishnah Berurah 325:56
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:56](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:56)
+
+
+(נו) לילך שם - ואם אין הישראל יכול לילך שם מפני סכנת דרכים אסור גם לדעה זו ופשוט דה"ה להדיח כלים בהמים או לעשות בם שאר תשמישין שלא היה אפשר לעשות שם בתוך הבור דינו כבהמתו ואסור גם לדעה זו ולענין דינא העיקר כדעה ראשונה דהוא דעת כל הראשונים וכן משמע מהגר"א ותו"ש ורק לצורך גדול או לצורך שבת יש לסמוך ע"ז להקל ובמו"ש יש להתיר מיד בכל גווני:
+
+
+###### Mishnah Berurah 325:57
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:57](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:57)
+
+
+(נז) ויש מתירין - האחרונים נדחקו מאד בטעם הדבר דהא אף היש מקילין דבסמוך לא מצינו שהקילו רק לענין דיעבד אבל לא לכתחלה להתיר אמירה לא"י אפילו בכרמלית וכ"ש בר"ה וגם מה שציין המציין ע"ז כלבו כתב המ"א דלא נמצא זה בכל בו והגר"א כתב דהוא דעת ראבי"ה המובא בב"י בסימן ש"ז ע"ש:
+
+
+###### Mishnah Berurah 325:58
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:58](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:58)
+
+
+(נח) או שאר דברים - היינו דבר שהוא צורך שבת קצת:
+
+
+###### Mishnah Berurah 325:59
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:59](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:59)
+
+
+(נט) דרך כרמלית - ובד"מ משמע דנהגו להקל אף בר"ה דילן:
+
+
+###### Mishnah Berurah 325:60
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:60](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:60)
+
+
+(ס) ואע"פ שיש להחמיר - דמטעם שבות דשבות אין מתירין לכתחלה רק בצורך גדול או לדבר מצוה גמורה כגון שהוא צריך המשקה לקידוש או להביא התבשיל החם שהוכן לסעודות שבת:
+
+
+###### Mishnah Berurah 325:61
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:61](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:61)
+
+
+(סא) אין למחות - ועכ"פ לא יתן מעות לא"י ע"ז [מ"א] וגם לא יתן לו הכלי לידו ולא יקבלם מידו בעת הבאתו כדי שלא יעשה הישראל העקירה וההנחה [אחרונים]:
+
+
+###### Mishnah Berurah 325:62
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:62](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:62)
+
+
+(סב) לצורך שבת - כתבו האחרונים דמ"מ אין להקל אלא בשכר וכיו"ב מהדברים הצריכים בשבת שא"א להיות בלעדם אלא בדוחק קצת אבל דברים שא"צ כ"כ כגון פירות וכיו"ב אין להקל ואפילו אם הוא רוצה להתענג בהם לכבוד שבת ולא יפה עושין המשלחין ע"י א"י מגדנות לאורח ולחתן חוץ לעירוב:
+
+
+###### Mishnah Berurah 325:63
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:63](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:63)
+
+
+(סג) ובשעת הדחק - היינו או בשעת הדחק [כ"מ בד"מ]:
+
+
+###### Mishnah Berurah 325:64
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:64](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:64)
+
+
+(סד) לצורך בהמתו - ולדעת היש מקילין הנ"ל אף כשלקטן לצורך בהמת ישראל מותר כיון שיכולה לאכול במחובר אם לא שהיה בעבר הנהר שאינה יכולה לאכול משם או שהיו העשבים מועטין שאין דרך להאכיל במחובר אבל שארי פוסקים לא חלקו בזה והעיקר כמותם וכנ"ל אך אם הוא שעת הדחק שאין לישראל עשבים כתב הח"א דיכול לסמוך על דעת היש מקילין הנ"ל ולומר לא"י שיאכילנה לבהמתו אפילו אם לקטן לצורך ישראל וכן במילא הא"י מים מן הנהר במקום שיכולה הבהמה בעצמה לילך ולשתות ואין לו מים אחרים ליתן לה אע"ג שמלאן א"י בשביל ישראל מותר אבל לומר לא"י ללקט עשבים בכל ענין אסור דהוי מלאכה דאורייתא וכן לומר לא"י למלאות מים מן הבור שהוא רה"י לר"ה בכל ענין אסור אך אם סביב הבור הוא כרמלית מתיר שם בכלל ס"ב ע"י א"י משום צער בעלי חיים ודוקא פעם אחד ביום ולא יותר וע"י ישראל לעולם אסור:
+
+
+###### Mishnah Berurah 325:65
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:65](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:65)
+
+
+(סה) מאכיל אחריו ישראל - דמוקצה מותר בהנאה:
+
+
+###### Mishnah Berurah 325:66
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:66](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:66)
+
+
+(סו) אבל אם מכירו וכו' - מדסתם המחבר משמע דאף אם שלא בפני הישראל ליקט אסור אם מכירו וכן פסקו כמה אחרונים ועכ"פ בעינן שידע הא"י בשעת מלאכתו שצריך לזה הישראל המכירו דאז שייך למגזר שיכוין להרבות בשבילו ויש פוסקין המחמירין שסוברין דאפילו אם כבר עשה הא"י ולא ידע אז שהישראל צריך אסור אם מכירו דאף דאין בזה חשש שירבה בשבילו בשבת זו גזרינן דבמה שיהנה ממלאכתו ירגילו להרבות בשבילו לשבת אחרת ולעת הצורך יש להקל בזה:
+
+
+###### Mishnah Berurah 325:67
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:67](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:67)
+
+
+(סז) אסור - היינו רק עד הערב וא"צ להמתין בכדי שיעשו [מ"א]:
+
+
+###### Mishnah Berurah 325:68
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:68](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:68)
+
+
+(סח) מותר - דאף להסוברין לאסור משום שבת אחרת לא חיישינן בזה שיעשה בשביל ישראל עצמו לשבת אחרת דדוקא בדבר שיעשה לעצמו חיישינן שמא ירבה בשביל ישראל אבל לא שיעשה בשביל ישראל לבדו:
+
+
+###### Mishnah Berurah 325:69
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:69](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:69)
+
+
+(סט) אם אומר בפירוש - ר"ל ואסור אפילו אם השתמש מתחלה בעצמו ג"כ וכדלעיל בסעיף וי"ו:
+
+
+###### Mishnah Berurah 325:70
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:70](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:70)
+
+
+(ע) והלך וכו' - ולא נשתמש בו מאומה ומשמע דאם לא היה הא"י הולך היה מותר לישראל להשתמש תיכף משהדליק הנר אף קודם שהשתמש בו הא"י משום דתלינן דמסתמא הדליק אדעתא שישתמש בו אח"כ ועיין בעו"ש ובבה"ל בס"י ד"ה להשקות:
+
+
+###### Mishnah Berurah 325:71
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:71](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:71)
+
+
+(עא) א"צ למחות בידו - מללקט ולהאכיל לבהמתו כיון שאינו עושה זה בצווי ישראל אלא מעצמו ואמרינן דלאו להנאת ישראל מכוין אלא אדעתא דנפשיה עושה כדי להרויח ולכן א"צ למחות בו וכדלקמן בסימן של"ד סכ"ה לענין דליקה שא"צ למחות בא"י כשבא מעצמו לכבות משא"כ בסי"א שהישראל בעצמו מאכיל אסור כיון שנהנה בידים וה"ה כשהא"י מאכיל בצוויו ג"כ אסור אף שליקט מעצמו מתחלה:
+
+
+###### Mishnah Berurah 325:72
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:72](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:72)
+
+
+(עב) אבל אם רגיל וכו' - דהוא רק הערמה בעלמא ואסור:
+
+
+###### Mishnah Berurah 325:73
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:73](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:73)
+
+
+(עג) עולמית - ואע"ג דבכל מלאכות שנעשה בשביל ישראל אינו אסור רק בכדי שיעשה הכא דהוא מילתא דפרהסיא וכדלקמיה החמירו בו חכמים טפי וה"ה בכל מילי דפרהסיא שנעשה בשביל ישראל אסור לו עולמית [מ"א בשם הרמב"ם] אבל מדברי הט"ז בשם הר"ן משמע דדוקא הכא החמירו חכמים לאסור עולמית משום שגנאי הוא לישראל שיקבר בקבר מפורסם שנתחלל בו שבת בשבילו אבל בשאר מלאכות בכל גווני אינו אסור רק בכדי שיעשה ועיין סוף סימן תרס"ד וכדברי הר"ן מצאתי עוד בכמה ראשונים וע"כ אין להחמיר בעת הצורך:
+
+
+###### Mishnah Berurah 325:74
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:74](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:74)
+
+
+(עד) והוא שימתין וכו' - ואע"ג דלאחר לא שייך למגזר שמא יאמר לא"י בשבת לעשות כדי שיהיה מוכן למו"ש מ"מ לא חילקו בדבר שנעשית בו מלאכה גמורה בשביל ישראל. ודע דבכל המלאכות שנעשית בשביל ישראל דאמרינן דצריך להמתין בכדי שיעשו אפילו אם אמר לו לא"י שיעשה עבורו אף דעבד איסורא בזה אפ"ה אין צריך להמתין במו"ש רק עד כדי שיעשו משום שלא יהנה ממלאכת שבת ולא יותר [מ"א]:
+
+
+###### Mishnah Berurah 325:75
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:75](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:75)
+
+
+(עה) שהביא בשבת וכו' - מיירי שהביאן מחוץ לתחום וגם היה דרך ר"ה שנעשה איסור תורה דאם לא היה דרך ר"ה היה מותר לאחרים לערב מיד:
+
+
+###### Mishnah Berurah 325:76
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:76](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:76)
+
+
+(עו) ממקום קרוב - דהיינו מחוץ לתחום ואם הביאן דרך סרטיא גדולה שהוא מפורסם אסור לו עולמית כמ"ש סי"ד לגבי ארון וקבר:
+
+
+###### Mishnah Berurah 325:77
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:77](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:77)
+
+
+(עז) ואם ידע בודאי וכו' - בין להחמיר וכגון שהוא הרבה יותר מתחום ובין להקל כגון שהוא בתוך התחום ומחמת שהביאן דרך ר"ה לכך צריך להמתין עד כדי שיביאו מאותו מקום שלא יהנה ממלאכת שבת:
+
+
+###### Mishnah Berurah 325:78
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:78](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:78)
+
+
+(עח) ימתין לערב כדי וכו' - ר"ל אפילו הוא דבר המצוי במקום קרוב כיון שבא עתה מרחוק צריך להמתין בכדי שיבוא ממקום שבא [ב"י]:
+
+
+###### Mishnah Berurah 325:79
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:79](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:79)
+
+
+(עט) וה"מ כשהביאם וכו' - קאי אתוך התחום לכך מותר כשהביאן דרך כרמלית אפילו לו לערב מיד דאם היה מחוץ לתחום אפילו דרך כרמלית היה אסור לו בכדי שיביאו ולאחרים מיד וכמו שסתם לקמן בסימן תקט"ו ס"ה ואף דעל כרמלית יש ג"כ איסור דרבנן כמו על תחומין מ"מ הקילו בו משום שאינו מתהנה כ"כ בהבאת הא"י מתוך התחום:
+
+
+###### Mishnah Berurah 325:80
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:80](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:80)
+
+
+(פ) ספק אם הובאו וכו' - וגם כאן שייכי הני תנאים שנזכרו בס"ט [ט"ז]:
+
+
+###### Mishnah Berurah 325:81
+
+[https://torahapp.org/share/book/Mishnah%20Berurah/r/325:81](https://torahapp.org/share/book/Mishnah%20Berurah/r/325:81)
+
+
+(פא) חוששין שמא וכו' - וע"כ צריך ג"כ להמתין בערב כדי שיביאו מחוץ לתחום:
 
 
 

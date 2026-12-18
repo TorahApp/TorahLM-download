@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Brit Mila Additions  (Segments: 65, License: Public Domain)
 
-Version (En): The Holy Scriptures, published by JPS -- Chapter 137 (Segments: 63)
+Version (En): The Standard Prayer Book, tr. by Simeon Singer, [1915]; The Holy Scriptures, published by JPS -- Chapter 137 (Segments: 63)
 
 
 ## Preliminary Psalms

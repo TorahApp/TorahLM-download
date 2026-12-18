@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Shaarei Kedusha (Segments: 461, License: Public Domain)
 
-Version (En): Gates of Holiness, translated by Rabbi Amiram Markel, 2013 (Segments: 450)
+Version (En): Gates of Holiness, translated by Rabbi Amiram Markel, 2013; Sefaria Community Translation (Segments: 450)
 
 
 ## Introduction

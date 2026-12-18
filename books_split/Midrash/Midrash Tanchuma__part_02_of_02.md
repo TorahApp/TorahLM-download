@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Midrash Tanchuma -- Torat Emet (Segments: 2122, License: Public Domain)
 
-Version (En): Townsend 1989 translation of Midrash Tanhuma, S. Buber Recension, edited and supplemented by R. Francis Nataf (Segments: 2122)
+Version (En): Midrash Tanhuma-Yelammedenu, trans. Samuel A. Berman; Townsend 1989 translation of Midrash Tanhuma, S. Buber Recension, edited and supplemented by R. Francis Nataf; Sefaria Community Translation (Segments: 2122)
 
 # Midrash Tanchuma — part 2 of 2
 

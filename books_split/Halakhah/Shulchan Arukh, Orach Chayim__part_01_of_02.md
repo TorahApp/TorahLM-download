@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (Segments: 4171)
 
-Version (En): Hilkhot Yom ha-Kippurim, trans. by Jan M. Brahms. HUC, 1976 (Segments: 3931)
+Version (En): Sefaria Community Translation; Wikisource Shulchan Aruch; Hilkhot Yom ha-Kippurim, trans. by Jan M. Brahms. HUC, 1976; Translated by Jay Dinovitser; Mishna Berura Yomi; Wiki Translation (Segments: 3880)
 
 # Shulchan Arukh, Orach Chayim — part 1 of 2
 
@@ -11732,18 +11732,12 @@ The revi'it that said is both for the hands of an adult and for the hands of a c
 צריך ליזהר מחציצה שכל דבר שחוצץ בטבילה חוצץ בנטילה כגון צואה שתחת הציפורן שלא כנגד הבשר ובצק שתחת הציפורן אפילו כנגד הבשר ורטיה שעל בשרו וטיט היון וטיט היוצרים אבל במיעוטו שאינו מקפיד אין לחוש: הגה ומשום הכי לא נהגו לנקר הטיט שתחת הצפרנים לנטילה משום דהוי כמיעוטו שאין מקפיד כי אין מקפידים על זה לנטילה (הגהות סמ"ק והגהות אשיר"י פרק אלו דברים) אבל אם היה מקפיד הוא צריך לנקר וכן עיקר ואפשר שנהגו להקל בחציצה לענין נטילה כי יש אומרים שאין שייך חציצה לנטילה אבל העיקר כסברא ראשונה:
 
 
-Lois concernant la barrière (חציצה) pour la netilat yadayim (lavage des mains). Ce passage comprend dix-sept points : Il faut faire attention à toute barrière qui bloque la tévilah (immersion rituel), car tout ce qui fait obstacle à la tévilah bloque aussi la netilat yadayim, par exemple des excréments sous l'ongle qui ne touchent pas la chair, de la pâte sous l’ongle même si elle touche la chair, une humidité sur la peau, de la boue grecque (טיט היון) ou la boue des artisans, mais si c’est en petite quantité et qu’on n’est pas strict, on ne s’en inquiète pas. Note marginale : c’est pour cela qu’on ne pratique pas le grattage de la boue sous les ongles pour la netilat yadayim, car c’est considéré comme une petite quantité dont on ne se soucie pas pour la netilat yadayim (notes du Siman Katan et des Hagahot Ashiri sur ce chapitre). Mais si la personne est stricte, elle doit gratter. C’est d’ailleurs l’essentiel. Il est possible que la coutume soit d’être laxiste sur la barrière pour la netilat yadayim, car certains disent qu’il n’y a pas de barrière qui bloque la netilat yadayim, mais en principe, c’est la première opinion qui prévaut.
-
-
 ###### Shulchan Arukh, Orach Chayim 161:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/161:2](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/161:2)
 
 
 כל דבר שאינו מקפיד עליו אינו חוצץ היה דרכו של זה להקפיד וזה אין דרכו להקפיד למי שדרכו להקפיד חוצץ למי שאין דרכו להקפיד אינו חוצץ כיצד היה אחד צבע והיו ידיו צבועות אין הצבע חוצץ על ידיו אע"פ שיש על ידיו מממשות של צבעונים לא היה צבע אם היו ידיו צבועות ויש מממש הצבע על ידיו הרי זה חוצץ שהדיו היבש חוצץ והלח אינו חוצץ וכן הנשים שדרכן לצבוע ידיהם לנוי וכיוצא בזה אין אותו צבע חוצץ (גלדי מכה שעל ידיו אם אינו מקפיד עליו אין חוצצים) (ספר התרומה):
-
-
-Tout ce dont une personne ne fait pas une stricte habitude n’est pas considéré comme une barrière. Celui qui a l’habitude d’être strict, cela bloque (la pureté), mais celui qui n’a pas cette habitude, cela ne bloque pas. Par exemple, un teinturier dont les mains sont teintes : la teinture ne bloque pas la pureté des mains même s’il y a des traces de teintures sur ses mains, car ce n’est pas considéré comme une teinture réelle. Mais si ses mains sont réellement teintées et qu’il y a une teinture bien visible dessus, cela constitue une barrière, car l’encre sèche bloque, mais l’encre humide ne bloque pas. De même pour les femmes qui ont l’habitude de teindre leurs mains pour l’ornement, ce type de teinture ne bloque pas. (Par exemple, une blessure sur les mains si la personne n’y fait pas attention ne constitue pas une barrière.) (Sefer HaTerouma)
 
 
 ###### Shulchan Arukh, Orach Chayim 161:3
@@ -11754,18 +11748,12 @@ Tout ce dont une personne ne fait pas une stricte habitude n’est pas considér
 צריך להסיר הטבעת מעל ידו בשעת נטילת ידים: ואפי' הוא רפוי (ב"י) ואפי' אינו מקפיד עליו בשעת נטילה הואיל ומקפיד עליו בשעה שעושה מלאכה שלא יטנפו (הרא"ש פ' תינוקת) ונהגו קצת להקל אם הוא רפוי אבל יש להחמיר כי אין אנו בקיאים איזה מקרי רפוי:
 
 
-Il faut enlever la bague de sa main au moment de la netilat yadayim, même si elle est lâche, et même si la personne n’est pas stricte à ce sujet lors de la netilat, puisqu’elle y fait attention lorsqu’elle travaille pour ne pas se salir (Rosh, chapitre Tinokot). Certains ont pour habitude d’être plus laxistes si la bague est lâche, mais il faut être strict car nous ne savons pas précisément quels cas relèvent du lâche.
-
-
 ###### Shulchan Arukh, Orach Chayim 161:4
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/161:4](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/161:4)
 
 
 שיעור נ"י כל היד עד הקנה של זרוע וי"א עד מקום חיבור האצבעות לכף היד וראוי לנהוג כדעת הראשון:
-
-
-La mesure de la netilat yadayim (נטילת ידים) est toute la main jusqu’au début de l’avant-bras selon une opinion, et selon une autre jusqu’à l’endroit où les doigts se joignent à la paume. Il est préférable de suivre l’avis de la première opinion.
 
 
 
@@ -12787,18 +12775,12 @@ If one put food in his mouth without reciting a beracha and it would not be repu
 בין בשר לדגים חובה ליטול משום דקשה לדבר אחר וחמירא סכנתא מאיסורא (ועי' י"ד סי' קי"ז):
 
 
-Entre la viande et le poisson, il est obligatoire de se laver les mains, car cela est dangereux et la gravité du danger est plus sévère que celle d’une interdiction (voir Yoré Déa, chap. 117).
-
-
 ###### Shulchan Arukh, Orach Chayim 173:3
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/173:3](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/173:3)
 
 
 כל הדברים הנוהגים באחרונים נוהגים באמצעיים בין להקל בין להחמיר חוץ מהיסח הדעת שפוסל באמצעיים מפני שעדיין רוצה לאכול וידיו צריכים שימור וחוץ מניגוב הידים שאמצעיים צריכים נגוב כראשונים הגה ויש שאמרו שאמצעיים צריכים דוקא מים מה שאין כן באחרונים כדלקמן סי' קפ"א (ב"י בשם אורחות חיים):
-
-
-Toutes les règles qui s’appliquent à l’ablution finale s’appliquent aussi à celle intermédiaire, que ce soit pour être indulgent ou strict, à l’exception de deux différences : Le fait d’avoir détourné sa pensée invalide l’ablution finale, mais pas l’intermédiaire, car la personne a encore l’intention de manger et ses mains doivent rester surveillées. L’essuyage des mains : pour les ablutions intermédiaires, il faut essuyer les mains comme pour les premières. Rema : Certains disent que pour les ablutions intermédiaires, il faut obligatoirement de l’eau, contrairement à celles de fin de repas comme nous le verrons au chapitre 181 (Beit Yossef au nom de Orḥot Ḥayyim).
 
 
 
@@ -12813,18 +12795,12 @@ Toutes les règles qui s’appliquent à l’ablution finale s’appliquent auss
 יין שבתוך הסעודה מברך עליו בורא פרי הגפן ואין הפת פוטרו:
 
 
-Si on boit du vin pendant le repas, on récite sur lui la bénédiction Boré péri haguéfen, et le pain ne l’exempte pas.
-
-
 ###### Shulchan Arukh, Orach Chayim 174:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/174:2](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/174:2)
 
 
 יין פוטר כל מיני משקין: הגה אפילו מברכה ראשונה (הר"י פרק כיצד מברכין וב"י בשם הפוסקים):
-
-
-Le vin dispense de la bénédiction sur toutes les autres boissons. Rema : Même pour la bénédiction initiale (cf. R. Yona au chapitre Kétsad mévarékhine et Beit Yossef au nom des décisionnaires).
 
 
 ###### Shulchan Arukh, Orach Chayim 174:3
@@ -12846,18 +12822,12 @@ If one has only one cup [of wine], set it aside until following the meal, and bl
 אם קבע לשתות לפני המזון אין צריך לברך על יין שבתוך המזון דיין שלפני המזון פוטרו וכן יין של קידוש פוטר יין שבתוך המזון וכן המבדיל על השלחן פוטר היין שבתוך המזון ויש אומרים שאין ברכת יין הבדלה פוטר אא"כ נטל ידיו קודם הבדלה הלכך המבדיל קודם נטילה יכוין שלא להוציא יין (וע"ל סי' רצ"ט סעיף ז') שבתוך הסעודה ובדיעבד שלא כיון כך פוטר יין שבתוך הסעודה דספק ברכות דרבנן להקל:
 
 
-Si on s’est fixé pour boire du vin avant le repas, on ne récite pas de bénédiction sur le vin bu pendant le repas, car celui d’avant le dispense. Il en va de même pour le vin du kiddouch : il dispense le vin du repas. De même, celui qui fait la havdala à table dispense aussi le vin bu pendant le repas. Mais certains estiment que la bénédiction de la havdala ne dispense le vin du repas que s’il s’est lavé les mains avant la havdala ; c’est pourquoi celui qui fait la havdala avant de se laver les mains devra avoir l’intention de ne pas acquitter le vin du repas. A posteriori, s’il n’a pas eu cette intention, cela acquitte malgré tout le vin du repas, car en cas de doute sur une bénédiction rabbinique, on est indulgent.
-
-
 ###### Shulchan Arukh, Orach Chayim 174:5
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/174:5](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/174:5)
 
 
 כל מה ששותה בתוך הסעודה די לו בברכה אחת אא"כ כשבירך לא היה דעתו לשתות אלא אותו הכוס ונמלך לשתות אחר: הגה וכן מי שבא לסעודה ומושיטין לו הרבה כוסות מברך על כל אחד ואח' דהוי נמלך (כל בו) וע"ל סי' קע"ט. וכן מי שבירך על כוס ברכת נישואין ואין יודע להיכן יגיע הכוס כל אחד צריך לברך דמקרי נמלך: (אגודה פרק ערבי פסחים וע"ל סי' ק"צ):
-
-
-Tout ce qu’on boit durant le repas est couvert par une seule bénédiction, sauf si au moment de bénir on n’avait l’intention de boire qu’un seul verre et qu’ensuite on a changé d’avis pour en boire un autre. Rema : De même, celui qui vient à un repas et à qui on tend plusieurs coupes devra réciter une bénédiction pour chacune, car il est considéré comme ayant changé d’avis à chaque fois. (cf. Kolbo, et aussi Siman 179). De même, celui qui a récité une bénédiction sur la coupe des bénédictions nuptiales, et qui ignore où elle parviendra, chacun devra réciter sa propre bénédiction car cela est considéré comme un changement d’intention (cf. Agouda, Arvé Pessaḥim, et Siman 190).
 
 
 ###### Shulchan Arukh, Orach Chayim 174:6
@@ -13890,18 +13860,12 @@ If one was eating and Shabbat ended, one still mentions Shabbat in Grace After M
 ברכה רביעית לא יאמר תתברך ולא יאמר בה החי כי אם בבית האבל ואומר בה ג' מלכיות בא"י אלהינו מלך העולם האל אבינו מלכנו כו' המלך הטוב וג' הטבות הוא הטיב לנו הוא מטיב לנו והוא ייטיב לנו. ושלשה גמולות הוא גמלנו הוא גומלנו הוא יגמלנו:
 
 
-Texte de la quatrième bénédiction et ses lois. Il y a ici deux paragraphes : Dans la quatrième bénédiction, on ne dira pas "Tu seras béni" (תתברך), ni "le Vivant" (החי), sauf dans une maison de deuil. On y mentionne trois royautés : "Béni sois-Tu Hachem notre Dieu, Roi du monde, le Dieu, notre Père, notre Roi…" "le Roi bon", et trois expressions de bienfaisance : "Il nous a fait du bien", "Il nous fait du bien", "Il nous fera du bien". Et trois expressions de bienfaits : "Il nous a comblés", "Il nous comble", "Il nous comblera".
-
-
 ###### Shulchan Arukh, Orach Chayim 189:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/189:2](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/189:2)
 
 
 בבית האבל אומר ברוך אתה ה' אלהינו מלך העולם האל אבינו מלכנו בוראנו גואלנו קדושנו קדוש יעקב המלך החי הטוב והמטיב אל אמת דיין אמת וכו' (ועיין בי"ד סי' שע"ט):
-
-
-Dans une maison de deuil, on dit : "Béni sois-Tu Hachem notre Dieu, Roi du monde, le Dieu, notre Père, notre Roi, notre Créateur, notre Libérateur, notre Sanctificateur, le Saint de Jacob, le Roi vivant, bon et bienfaisant, Dieu de vérité, Juge de vérité", etc. (voir Yoreh De'a, chapitre 379).
 
 
 
@@ -14218,9 +14182,6 @@ A zimun cannot be made with a person that had less than a cazayit (olive's volum
 שנים שאכלו כא' וגמרו ובא שלישי כל היכא דאי מייתי להו מידי מצו למיכל מיניה מצטרף בהדייהו וחייבים ליתן לו לאכול כדי שיצטרף עמהם והוא שבא עד שלא אמרו הב לן ונברך אבל אם אמרו הב לן ונברך ואח"כ בא הג' אינו מצטרף עמהם: הגה ונטילת מים אחרונים כהב לן ונברך דמי (מרדכי פ"ג שאכלו) ועיין לעיל סימן קע"ט:
 
 
-Lois de l’association pour le zimoun de trois ou de dix – comportant 4 paragraphes : Deux personnes qui ont mangé ensemble et ont terminé, et un troisième est arrivé – dans tous les cas où, s’ils recevaient à manger, ils pourraient encore en consommer, il s’associe avec eux et ils sont tenus de lui donner à manger afin qu’il puisse s’associer avec eux, à condition qu’il soit arrivé avant qu’ils aient dit « Hav lan venevarekh » (« Apportez [le vin], et bénissons »). Mais s’ils ont dit « Hav lan venevarekh » et qu’ensuite le troisième est arrivé, il ne s’associe pas avec eux. Rema : Le fait de se laver les mains pour mayim aḥaronim (eaux finales) est considéré comme équivalent à « Hav lan venevarekh » (Mordekhaï, chapitre « Cheakhlou »). Voir plus haut, au siman 179.
-
-
 ###### Shulchan Arukh, Orach Chayim 197:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/197:2](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/197:2)
@@ -14229,18 +14190,12 @@ Lois de l’association pour le zimoun de trois ou de dix – comportant 4 parag
 תשעה שאכלו דגן וא' אכל כזית ירק מצטרפין להזכיר השם ואפי' לא טיבל עמהם אלא בציר או לא שתה עמהם אלא כוס אחד שיש בו רביעית מכל משקה חוץ מן המים מצטרף עמהם והוא שיהיה המברך אחד מאוכלי הפת ואפילו שבעה אכלו דגן ושלשה ירק מצטרפין אבל ו' לא דרובא דמינכר בעינן:
 
 
-Neuf personnes ont mangé du pain, et une a mangé un kazaït de légume : ils peuvent s’associer pour mentionner le Nom (de Dieu dans le zimoun avec « Eloqénou »). Et même s’il n’a trempé (son aliment) avec eux que dans de la saumure, ou qu’il n’a bu avec eux qu’un seul verre contenant un quart de log (reviiʿt) de toute boisson sauf de l’eau, il s’associe avec eux, à condition que celui qui fait la bénédiction soit un de ceux qui ont mangé du pain. Et même si sept ont mangé du pain et trois ont mangé des légumes, ils s’associent. Mais si six (seulement) ont mangé du pain, cela ne suffit pas, car il faut que la majorité soit reconnaissable.
-
-
 ###### Shulchan Arukh, Orach Chayim 197:3
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/197:3](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/197:3)
 
 
 המצטרף צריך לברך ברכה אחרונה על מה שאכל ואינו נפטר בברכת המזון של אלו במה דברים אמורים דסגי בכל מאכל להצטרף לעשרה אבל לשלשה אינו מצטרף עד שיאכל כזית פת וי"א דבכזית דגן מהני אפי' אינו פת ויש אומרים דבירק ובכל מאכל מהני הילכך שנים שאכלו ובא שלישי אם יכולים להזקיקו שיאכל כזית פת מוטב ואם אינו רוצה לא יתנו לו לשתות ולא מאכל אחר; ואם אירע שנתנו לו לשתות או מאכל אחר יזמנו עמו אע"פ שאינו רוצה לאכול פת:
-
-
-Celui qui s’associe (au zimoun) doit réciter la bénédiction finale sur ce qu’il a mangé, et il n’est pas quitte par le Birkat haMazon de ceux qui ont mangé du pain. De quoi s’agit-il ? De ce qu’il suffit d’avoir consommé n’importe quelle nourriture pour s’associer à dix (afin de dire le Nom de Dieu dans le zimoun). Mais pour trois, on ne peut s’associer que s’il a mangé un kazaït de pain. Certains disent qu’un kazaït de céréales suffit, même si ce n’est pas du pain. Et d’autres disent que même des légumes ou tout aliment suffisent. Par conséquent, si deux ont mangé et qu’un troisième arrive, s’ils peuvent l’amener à manger un kazaït de pain, c’est préférable. Et s’il ne veut pas, ils ne doivent ni lui donner à boire ni lui offrir un autre aliment ; mais s’il est arrivé qu’ils lui ont donné à boire ou à manger autre chose, ils feront le zimoun avec lui même s’il ne veut pas manger de pain.
 
 
 ###### Shulchan Arukh, Orach Chayim 197:4
@@ -14264,9 +14219,6 @@ HAGAH: And there are some who say that one is not obligated to bless from a Tora
 
 **אחד נכנס אצל שלשה שאכלו. ובו סעיף אחד:**
 שלשה שאכלו והם מברכין ונכנס א' שלא אכל אם נכנס כשאומר המברך נברך שאכלנו משלו עונה אחריו ברוך ומבורך שמו תמיד לעולם ועד ואם נכנס כשאחרים עונים ברוך שאכלנו משלו עונה אחריהם אמן: הגה וכן בכל הברכו' שאדם שומע חייב לענות אמן (טור ב"י בשם בה"ג וסמ"ג) ואם הם י' אומר ברוך אלהינו ומבורך שמו תמיד לעולם ועד וה"ה אם היה שם כשגמרו מלאכול ולא אכל עמהם כך הוא עונה אחר המברך ואחר העונים:
-
-
-Quelqu’un entre chez trois personnes qui ont mangé. Il y a un paragraphe à ce sujet : Trois personnes ont mangé et elles font la bénédiction. Un quatrième qui n’a pas mangé entre. S’il entre au moment où celui qui bénit dit « Nivrak sheachalnu » (« Béni soit Celui dont nous avons mangé »), il répond après lui « Baroukh oumevorakh shmo tamid le’olam va’ed » (« Béni et loué soit Son nom à jamais »). S’il entre alors que les autres répondent « Baroukh sheachalnu mishelo » (« Béni soit Celui dont nous avons mangé »), il répond après eux « Amen ». REMA: De même, dans toutes les bénédictions qu’une personne entend, elle est obligée de répondre « Amen » (Tur, Beit Yossef au nom du Be’er Hagolah et Semag). Et si ils sont dix, qu’ils disent « Baroukh Eloheinu oumevorakh shmo tamid le’olam va’ed », il en est de même si celui qui est là est arrivé quand ils ont fini de manger et qu’il n’a pas mangé avec eux : il répond après le bénisseur et après ceux qui répondent.
 
 
 
@@ -15592,18 +15544,12 @@ One who smells the etrog used for the mitzvah of Sukkot should recite a blessing
 הנכנס לחנותו של בשם שיש בו מיני בשמים מברך בורא מיני בשמים ישב שם כל היום אינו מברך אלא אחת נכנס ויוצא נכנס ויוצא מברך על כל פעם ודוקא שלא היה בדעתו לחזור אבל היה דעתו לחזור לא יברך:
 
 
-Bénédiction sur les parfums. (6 paragraphes) .Celui qui entre dans une boutique où il y a plusieurs sortes de parfums récite la bénédiction Boré Minei Besamim (qui crée diverses sortes de parfums). S’il reste toute la journée dans la boutique, il ne bénira qu’une seule fois. Mais s’il entre et sort à plusieurs reprises, il devra bénir à chaque fois, à condition qu’il n’ait pas l’intention de revenir. S’il a l’intention de revenir, il ne bénira pas de nouveau.
-
-
 ###### Shulchan Arukh, Orach Chayim 217:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/217:2](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/217:2)
 
 
 אין מברכין על הריח אא"כ נעשה להריח הילכך אין מברכין על בשמים של מתים הנתונים למעלה מהמטה שאינם אלא להעביר סרחונו של מת אבל נתונים למטה מברכין שאני אומר לכבוד החיים הם עשויים וכן אין מברכין על בשמים של ב"ה ולא על שמן העשוי להעביר את הזוהמא:
-
-
-On ne récite pas de bénédiction sur une odeur, sauf si elle est destinée à être sentie. C’est pourquoi on ne bénit pas les parfums des morts qui sont placés au-dessus du lit de deuil, car ils servent seulement à éloigner la mauvaise odeur du deuilleur. Mais si les parfums sont placés en bas, on bénit, car on les utilise pour honorer les vivants. De même, on ne bénit pas les parfums d’encens, ni sur une huile destinée à éliminer les impuretés.
 
 
 ###### Shulchan Arukh, Orach Chayim 217:3
@@ -15614,18 +15560,12 @@ On ne récite pas de bénédiction sur une odeur, sauf si elle est destinée à 
 מוגמר שמגמרין בו את הכלים אין מברכין עליו לפי שלא נעשה להריח בעצמו של מוגמר אלא כדי ליתן ריח בכלים וכן המריח בכלים שהם מגומרים אינו מברך לפי שאין עיקר אלא ריח בלא עיקר:
 
 
-Un mugmar avec lequel on parfume les objets ne fait pas l'objet d'une bénédiction, car il n’est pas fait pour être senti lui-même, mais uniquement pour donner une odeur aux objets. De même, celui qui sent les objets parfumés avec un mugmar ne bénit pas, car ce qui prévaut est uniquement l’odeur, sans substance principale à sentir directement.
-
-
 ###### Shulchan Arukh, Orach Chayim 217:4
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/217:4](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/217:4)
 
 
 בשמים של ערוה כגון קופה של בשמים תלוי בצוארה או אוחזת בידה או בפיה אין מברכין עליהם לפי שאסור להריח בהם שמא יבא לידי הרגל נשיקה או קירוב בשר:
-
-
-Les parfums portés sur la personne en tant qu’ornement, comme un flacon de parfum suspendu au cou, tenu à la main ou dans la bouche, ne font pas l’objet d’une bénédiction, car il est interdit de les sentir afin d’éviter qu’ils ne deviennent une occasion de contact intime ou de proximité charnelle.
 
 
 ###### Shulchan Arukh, Orach Chayim 217:5
@@ -15636,18 +15576,12 @@ Les parfums portés sur la personne en tant qu’ornement, comme un flacon de pa
 בשמים של עכו"ם אין מברכין עליהם לפי שאסור להריח בהם:
 
 
-On ne récite pas de bénédiction sur les parfums des non-Juifs, car il est interdit de les sentir....
-
-
 ###### Shulchan Arukh, Orach Chayim 217:6
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/217:6](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/217:6)
 
 
 מסיבה של עובדי עכו"ם אין מברכין על בשמים שלהם דסתם מסיבתן לעכו"ם:
-
-
-Lors d’une fête d’idolâtres, on ne bénit pas leurs parfums, car leur fête est généralement destinée aux idolâtres.
 
 
 ###### Shulchan Arukh, Orach Chayim 217:7
@@ -15658,18 +15592,12 @@ Lors d’une fête d’idolâtres, on ne bénit pas leurs parfums, car leur fêt
 היה הולך חוץ לכרך והריח ריח טוב אם רוב העיר עע"א אינו מברך ואם רוב ישראל מברך:
 
 
-S’il se promène en dehors de la ville et sent une bonne odeur, s’il y a une majorité d’idolâtres dans la ville, il ne bénit pas, mais si la majorité est juive, il bénit.
-
-
 ###### Shulchan Arukh, Orach Chayim 217:8
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/217:8](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/217:8)
 
 
 נתערב ריח שמברכין עליו בריח שאין מברכין עליו הולכים אחר הרוב:
-
-
-Lorsque des odeurs se mélangent, dont l’une nécessite une bénédiction et l’autre non, on suit la majorité pour décider s’il faut bénir ou non.
 
 
 
@@ -16068,18 +15996,12 @@ For something not particularly significant — such as a shirt, shoes, or light 
 הרואה מרקוליס או שאר עכו"ם אומר ברוך אתה ה' אלהינו מלך העולם שנתן ארך אפים לעוברי רצונו ואם רואה אותו בתוך ל' יום אינו חוזר ומברך: הגה והאידנא אין מברכים זאת הברכה שהרי אנו מגודלים ביניהם ורואים אותו תמיד:
 
 
-Celui qui voit une idole de Mercure (Merkoulis) ou d'autres formes d'idolâtrie dit : Baroukh ata Adonaï Eloheïnou melekh ha'olam ché-natan érekh appaïm la'ovré rétsono. (Béni sois-Tu, Éternel notre Dieu, Roi du monde, qui accorde patience à ceux qui transgressent Sa volonté.) Et s'il l’a déjà vue dans les 30 derniers jours, il ne récite pas de nouveau la bénédiction. Note du Réma : De nos jours, on ne récite pas cette bénédiction, car nous sommes élevés parmi eux et les voyons constamment.
-
-
 ###### Shulchan Arukh, Orach Chayim 224:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/224:2](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/224:2)
 
 
 הרואה מקום שנעקרה ממנה עכו"ם אם הוא בארץ ישראל אומר ברוך אתה ה' אלהינו מלך העולם שעקר ע"א מארצנו ואם הוא בחוצה לארץ אומר שעקר ע"א מהמקום הזה ואומר בשתיהן כשם שעקרת אותה מהמקום הזה כן תעקור אותה מכל המקומות והשב לב עובדיהם לעבדך: הגה ואם נעקרה עכו"ם ממקום א' ונתנוה במקום אחר מברך על מקום שנעקרה שעקר עכו"ם ועל מקום שנתנוה לשם שנתן ארך אפים (ב"י בשם תוס' ירוש'):
-
-
-Celui qui voit un lieu d'où l'idolâtrie a été éradiquée : s'il est en terre d'Israël, il dit : Baroukh ata Adonaï Eloheïnou melekh ha'olam ché‘akar avoda zara méartsénou. (…qui a déraciné l'idolâtrie de notre terre.) S’il est en dehors d’Israël, il dit : ché‘akar avoda zara mimakom hazé (…qui a déraciné l’idolâtrie de ce lieu). Dans les deux cas, on ajoute : Kéchem ché‘akarta ota mimakom hazé, kakh ta‘akor ota mikol hamekomot, véhachév lev ‘ovdéhem la‘avdécha. (De même que Tu l’as déracinée de ce lieu, déracine-la de tous les lieux et ramène le cœur de ses adorateurs à Te servir.) Note du Réma : Si l’idolâtrie a été retirée d’un lieu et placée ailleurs, on récite sur le lieu d'où elle a été ôtée : ché‘akar avoda zara (…qui a déraciné l’idolâtrie), et sur le lieu où elle a été placée : ché’natan érekh appaïm (…qui accorde patience) (selon le Beit Yossef au nom des Tosafot de Jérusalem).
 
 
 ###### Shulchan Arukh, Orach Chayim 224:3
@@ -16090,9 +16012,6 @@ Celui qui voit un lieu d'où l'idolâtrie a été éradiquée : s'il est en terr
 הרואה בבל הרשעה אומר ברוך אתה ה' אלהינו מלך העולם שהחריב בבל הרשעה. ראה ביתו של נבוכדנצר אומר ברוך שהחריב ביתו של נבוכדנצר הרשע. ראה גוב אריות או כבשן האש אומר ברוך שעשה נס לצדיקים במקום הזה: (וע"ל סי' רי"ח סעיף ז):
 
 
-Celui qui voit Babylone la perverse dit : Baroukh ata Adonaï Eloheïnou melekh ha'olam ché’heriv Bavel harésha‘a. (…qui a détruit Babylone la perverse.) Celui qui voit la maison de Nabuchodonosor dit : Baroukh ché’heriv beto shel Nevoukhanetsar harasha‘. (…qui a détruit la maison de Nabuchodonosor le méchant.) Celui qui voit la fosse aux lions ou la fournaise ardente dit : Baroukh ché‘assa nés latsadikim bamakom hazé. (…qui a fait un miracle aux justes en ce lieu.) (Voir aussi au chapitre 218 §7.)
-
-
 ###### Shulchan Arukh, Orach Chayim 224:4
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/224:4](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/224:4)
@@ -16101,18 +16020,12 @@ Celui qui voit Babylone la perverse dit : Baroukh ata Adonaï Eloheïnou melekh 
 ראה מקום שיש בבבל שכל בהמה שתעבור עליו אינה יכולה לזוז משם אם לא יתנו עליה מעפר המקום ההוא והיא סימן קללה לה דכתיב וטאטאתיה במטאטי (פירוש מכבדות הבית שקובל"י בלע"ז) השמד אומר ברוך אומר ועושה ברוך גוזר ומקיים:
 
 
-Celui qui voit un lieu en Babylonie où tout animal qui y passe ne peut s’en extraire, sauf si on met sur lui de la poussière de ce lieu – c’est un signe de malédiction, comme il est dit : « Je la balayerai avec le balai de destruction » – dit : Baroukh omer vé’ossé, baroukh gozer oumekayem. (Béni soit Celui qui dit et fait, béni soit Celui qui décrète et réalise.)
-
-
 ###### Shulchan Arukh, Orach Chayim 224:5
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/224:5](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/224:5)
 
 
 הרואה ששים רבוא מישראל ביחד אומר ברוך אתה ה' אמ"ה חכם הרזים ואם הם עכו"ם אומר (ירמיה נ' יב) בושה אמכם חפרה יולדתכם הנה אחרית גוים מדבר ציה וערבה:
-
-
-Celui qui voit six cent mille Juifs rassemblés dit : Baroukh ata Adonaï Eloheïnou melekh ha'olam ‘hakhame hara’zim. (…qui est le Sage des secrets.) Et s’il s’agit de non-Juifs, il dit : « Honte à ta mère, confusion à celle qui t’a enfanté ; voilà la fin des nations, un désert, une steppe et une lande » (Jérémie 50,12).
 
 
 ###### Shulchan Arukh, Orach Chayim 224:6
@@ -16167,9 +16080,6 @@ It is a mitzvah to make an effort to see a king, even a gentile king
 הרואה בתי ישראל ביישובן כגון בישוב בית שני אומר בא"י אמ"ה מציב גבול אלמנה. הרואה בחורבנן אומר ברוך דיין האמת:
 
 
-Celui qui voit des maisons d’Israël habitées (comme à l’époque du Second Temple) dit : Baroukh ata Adonaï Eloheïnou melekh ha'olam matsil gevoul almana. (…qui protège les limites de la veuve.) Celui qui les voit en ruine dit : Baroukh dayan haémèt. (Béni soit le Juge de vérité.)
-
-
 ###### Shulchan Arukh, Orach Chayim 224:11
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/224:11](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/224:11)
@@ -16178,18 +16088,12 @@ Celui qui voit des maisons d’Israël habitées (comme à l’époque du Second
 הרואה בתי עכו"ם בישובן אומר בית גאים יסח ה' בחרבנן אומר אל נקמות ה':
 
 
-Celui qui voit les maisons des non-Juifs habitées dit : Bet geïm yissakh Hachem. (La maison des orgueilleux, Hachem la déracinera.) Et quand elles sont en ruine, il dit : El nekamot Hachem. (Dieu des vengeances est Hachem.)
-
-
 ###### Shulchan Arukh, Orach Chayim 224:12
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/224:12](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/224:12)
 
 
 הרואה קברי ישראל אומר בא"י אמ"ה אשר יצר אתכם בדין וכו' ועל קברי עכו"ם אומר בושה אמכם וגו':
-
-
-Celui qui voit les tombes d’Israël dit : Baroukh ata Adonaï Eloheïnou melekh ha'olam asher yatsar etkhem badin… (…qui vous a formés avec justice, etc.). Et sur les tombes des non-Juifs il dit : « Honte à ta mère… » (cf. Jérémie).
 
 
 ###### Shulchan Arukh, Orach Chayim 224:13
@@ -16684,9 +16588,6 @@ After "shomér amo yisra'él la'ad" [at the end of Hashkivénu], one should say 
 אין ש"צ חוזר התפלה בתפלת ערבית (ואין נופלין על פניהם לאחר ערבית):
 
 
-Ordre de la prière d’Arvit (du soir). Ce chapitre contient un seul paragraphe : Le Chaliaḥ Tsibbour (officiant) ne répète pas la ‘Amida lors de la prière d’Arvit. (Et on ne tombe pas sur la face – Nefilat Apayim – après Arvit.)
-
-
 
 ## Siman 238
 
@@ -16726,18 +16627,12 @@ If a person has a fixed daily portion of study and was preoccupied during the da
 קורא על מטתו פרשה ראשונה של שמע ומברך המפיל חבלי שינה על עיני וכו': הגה ויקרא ק"ש סמוך למטתו ואין אוכלים ושותים ולא מדברים אחר קריאת שמע על מטתו אלא ישן מיד שנאמר אמרו בלבבכם על משכבכם ודומו סלה (כל בו רוקח ורבינו ירוחם נ"ב ח"ב) ועיין לעיל סי' ס"ג אי מותר לקרות כשהוא שוכב ואם קרא קריאת שמע ולא יוכל לישן מיד אז חוזר וקורא כמה פעמים זה אחר זה עד שישתקע בשינה ושיהיה קריאתו סמוך לשינתו (הגהות מיי' פ"ז) ואין מברכין על ק"ש של ערבית (הגהות מיי' פ"ז וב"י בשם תוס' פ' כל הבשר) ואומר יושב בסתר עליון ואומר ה' מה רבו צרי עד לה' הישועה ואומר ברוך ה' ביום ברוך ה' בלילה ברוך ה' בשכבנו ברוך ה' בקומנו ויאמר ה' אל השטן יגער ה' בך השטן וכו' ה' שומרך וכו' מעתה ועד עולם בידך אפקיד רוחי וכו' יברכך ה' וכו' עד וישם לך שלום ואומ' השכיבנו עד סמוך לחתימה:
 
 
-La lecture de la première parasha du Shema sur son lit : il doit lire la première parasha du Shema et bénir "Hapil" (qui fait tomber les chaînes du sommeil sur ses yeux, etc.). Il doit lire le Shema immédiatement avant de se coucher, et il est interdit de manger, boire ou parler après avoir lu le Shema avant de s'endormir. Cela est basé sur le verset "Dites en vous-mêmes sur votre couche, et taisez-vous, selah" (Psaumes 4:5), comme expliqué dans le Kol Bo, le Rokeach et le Rabbeinu Yerucham. Et on se réfère également à la section précédente du chapitre 63 concernant la permission de lire le Shema en étant allongé. Si une personne lit le Shema mais ne peut pas immédiatement s'endormir, elle doit recommencer à lire le Shema plusieurs fois de suite jusqu'à ce qu'elle s'endorme, l'idée étant que la lecture du Shema doit être proche du moment de l'endormissement. Il n'y a pas de bénédiction sur la lecture du Shema du soir (comme précisé par les Hagahot Maimonides et le Beit Yosef citant les Tosafot sur le traité Kol HaBassar). En plus de cela, l'individu peut réciter les prières suivantes : "Celui qui habite dans le secret du Très-Haut" (Psaumes 91:1), "Que mes ennemis soient nombreux", "Béni soit Hachem, le jour", "Béni soit Hachem, la nuit", "Béni soit Hachem, lorsque nous nous couchons" et "Béni soit Hachem, lorsque nous nous levons", et "Que Hachem réprimande le Satan". Il termine par "Hachem, protège-moi", "Je remets mon âme entre Tes mains", "Hachem, bénis-moi", jusqu'à "Qu'Il mette la paix en toi", et il termine avec la prière "Hachkivenu" jusqu’à la fin de la prière du coucher.
-
-
 ###### Shulchan Arukh, Orach Chayim 239:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/239:2](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/239:2)
 
 
 כשיפשוט חלוקו לא יהפכנו ממטה למעלה שאם כן נמצא גופו ערום אלא יפשטנו דרך ראשו ויכסה עצמו בסדינו מתחת ויכנס במטתו:
-
-
-Lorsqu'il enlève sa chemise, il ne doit pas la retourner de bas en haut, car dans ce cas, son corps serait exposé. Il doit plutôt l'enlever par la tête, et se couvrir avec son drap en dessous avant d'entrer dans son lit.
 
 
 
@@ -16774,18 +16669,12 @@ A man shouldn't drink from one cup (Have relations with one woman) and be gazing
 וברותי מכם המורדים והפושעים בי אלו בני תשע' מדות בני אנוס' בני שנואה בני נידוי בני תמורה בני מורדת בני שכרות בני גרושת הלב בני ערבוביא בני חצופה:
 
 
-.Et parmi vous, ceux qui se révoltent et qui pèchent contre moi, ce sont les fils des neuf mauvaises sortes : les fils des violés, les fils des haïes, les fils des excommuniés, les fils des substitués, les fils des femmes rebelles, les fils des ivrognes, les fils des femmes divorcées par le cœur, les fils des mélangés, les fils des effrontés.
-
-
 ###### Shulchan Arukh, Orach Chayim 240:4
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:4](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:4)
 
 
 אסור להסתכל באותו מקום שכל המסתכל שם אין לו בושת פנים ועובר על והצנע לכת ומעביר הבושה מעל פניו שכל המתבייש אינו חוטא דכתיב ובעבור תהי' יראתו על פניכם זו הבושה לבלתי תחטאו ועוד דקא מגרי יצר הרע בנפשי' וכל שכן הנושק שם שעובר על כל אלה ועוד שעובר על בל תשקצו את נפשותיכם:
-
-
-Il est interdit de regarder cet endroit (ie organe genital de la femme, car toute personne qui le regarde perd la honte de son visage et transgresse le verset « Et marche avec discrétion », et enlève la honte de devant lui — or quiconque a de la pudeur ne faute pas, comme il est écrit : « Et afin que sa crainte soit sur vos visages » — cela fait référence à la honte, pour que vous ne fautiez pas. De plus, il excite son mauvais penchant. À plus forte raison, celui qui embrasse cet endroit transgresse toutes ces choses, et en plus transgresse l’interdiction de « Ne rendez pas vos âmes abominables ».
 
 
 ###### Shulchan Arukh, Orach Chayim 240:5
@@ -16796,18 +16685,12 @@ Il est interdit de regarder cet endroit (ie organe genital de la femme, car tout
 הוא למטה והיא למעלה זו דרך עזות שמשו שניהם כאחד זה דרך עקש:
 
 
-Lui en bas et elle au-dessus — c’est une manière effrontée ; s’ils ont eu un rapport tous deux également (c’est-à-dire en même temps dans l’initiative ou l’acte), c’est une manière perverse....
-
-
 ###### Shulchan Arukh, Orach Chayim 240:6
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:6](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:6)
 
 
 אסור לאדם לשמש מטתו בפני כל אדם אם הוא נעור ואפי' ע"י הפסק מחיצה עשרה ובפני תינוק שאין יודע לדבר מותר בית שיש בו ס"ת או חומשים העשוים בגלילה אסור לשמש בו עד שיהי' בפניו מחיצ' [ולענין לעשותה בשבת ע"ל ריש סי' שט"ו] ואם יש לו בית אחר אסור עד שיוציאנו ואם יש בו תפילין או ספרים אפילו של גמרא אסור עד שיתנם בכלי בתוך כלי והוא שלא יהא השני מיוחד להם [וע"ל סי' מ' סעיף ב'] אבל אם הוא מיוחד להם אפילו מאה כחד חשיבי ואם פירש טלית על גבי ארגז חשוב ככלי בתוך כלי:
-
-
-Il est interdit à un homme d’avoir des relations conjugales en présence de quiconque, même si cette personne est éveillée, et même avec l’interposition d’une cloison de dix [tefaḥim]. En présence d’un nourrisson qui ne sait pas encore parler, cela est permis. Une maison dans laquelle se trouve un Sefer Torah ou des ḥoumachim en rouleau : il est interdit d’y avoir un rapport conjugal tant qu’une cloison n’est pas dressée devant eux [et concernant la possibilité d’en faire une le Shabbat, voir au début du chapitre 315]. Et s’il a une autre pièce, il est interdit [d’avoir un rapport] avant d’avoir sorti le Sefer Torah de là. Et s’il y a des téfilines ou des livres, même de Guemara, il est interdit d’avoir un rapport tant qu’ils ne sont pas placés dans un récipient à l’intérieur d’un autre récipient, à condition que le second ne soit pas destiné spécifiquement à ces objets [voir plus haut, chap. 40 §2]. Mais s’il leur est destiné, même cent récipients sont considérés comme un seul. Et si l’on a étendu un talit sur le coffre, cela est considéré comme un récipient dans un récipient.
 
 
 ###### Shulchan Arukh, Orach Chayim 240:7
@@ -16818,18 +16701,12 @@ Il est interdit à un homme d’avoir des relations conjugales en présence de q
 לא ישמש בתחלת הליל' ולא בסופה כדי שלא ישמע קול בני אדם ויבא לחשוב באשה אחרת אלא באמצע הלילה:
 
 
-Il ne doit pas avoir de relations au début de la nuit ni à la fin, afin que le bruit des gens ne soit pas entendu et qu'il ne vienne pas à penser à une autre femme. Il est préférable de le faire au milieu de la nuit.
-
-
 ###### Shulchan Arukh, Orach Chayim 240:8
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:8](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:8)
 
 
 וישמש באימה ובירא' כמ"ש על ר"א שהיה מגל' טפח ומכסה טפח ודומה כמי שכפאו שד פי' באימה וביראה כאלו כפאו שד ויש מפרשים מגלה טפח ומכסה טפח שלא היה ממרק האבר בשעת תשמיש כדי למעט הנאתו ודומ' כמו שכפאו שד שעושה הדבר באונס ויש מפרשים מגלה טפח שבאשה כלומ' עכשיו מגלה אותו לצורך תשמיש ועכשיו מכסה אות' כלומר שלא הי' מאריך באותו מעש' ודומ' לו כמו שבעתו השד ונבעת והניח המעש' כל כך היה מקצר בתשמיש ויש מפרשים מגלה טפח על הסינר שהית' חוגרת בו שאף בשע' תשמיש הי' מצריכה לחוגרו ומגלה רק טפח ממנה ומכס' מיד כדי למעט הנאתו וכולהו פירושי איתנהו וצריך בעל נפש ליזהר בהם:
-
-
-Il doit avoir des relations avec crainte et révérence, comme il est dit à propos de Rabbi Eliezer qui découvrait un tefaḥ et en couvrait un tefaḥ, ce qui ressemble à quelqu'un qu'un démon aurait forcé. Cela signifie qu’il doit avoir des relations avec crainte et révérence, comme si un démon le forçait. Certains expliquent qu’il découvrait un tefaḥ et en couvrait un tefaḥ pour ne pas frotter l’organe pendant l’acte, afin de minimiser le plaisir, ce qui ressemble à un acte forcé. D’autres expliquent qu’il découvrait un tefaḥ chez la femme, c'est-à-dire qu'il la découvrait dans le but d'avoir des relations et la recouvrait ensuite, ce qui montre qu'il ne prolongeait pas l'acte, et cela ressemble à la manière dont un démon effraie une personne et la fait arrêter l’action rapidement. D'autres expliquent qu'il découvrait un tefaḥ de son tablier qu'il portait, et même pendant l'acte, il se l’obligeait à le porter, ne découvrant que ce tefaḥ et le recouvrant immédiatement pour minimiser son plaisir. Toutes ces interprétations sont valides, et il est important pour celui qui désire être prudent de veiller à ces pratiques.
 
 
 ###### Shulchan Arukh, Orach Chayim 240:9
@@ -16840,18 +16717,12 @@ Il doit avoir des relations avec crainte et révérence, comme il est dit à pro
 לא יספר עמה בדברים שאינם מעניני תשמיש ולא בשעת תשמיש ולא קודם לכן שלא יתן דעתו באשה אחרת ואם סיפר עמה ושימש אמרו עליו מגיד לאדם מה שיחו אפילו שיחה קלה שבין אדם לאשתו מגידין לו בשעת הדין:
 
 
-Il ne doit pas parler avec elle de sujets qui ne concernent pas l’acte conjugal, ni pendant l’acte, ni avant, afin qu’il ne se laisse pas distraire par la pensée d’une autre femme. Et s’il parle avec elle et a des relations, on dit de lui qu'il révèle à l’homme ce qu’il a dit, même une conversation légère entre un homme et sa femme, ils lui révèleront cela lors du jugement.
-
-
 ###### Shulchan Arukh, Orach Chayim 240:10
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:10](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:10)
 
 
 אם הי' לו כעס עמה אסור לשמש עד שיפייסנה ויכול לספר עמה קודם תשמיש כדי לרצות':
-
-
-S'il a eu un conflit avec elle, il est interdit d'avoir des relations avant de la réconcilier. Cependant, il peut lui parler avant l'acte pour la satisfaire et la réconcilier.
 
 
 ###### Shulchan Arukh, Orach Chayim 240:11
@@ -16862,18 +16733,12 @@ S'il a eu un conflit avec elle, il est interdit d'avoir des relations avant de l
 אסור לשמש לאור הנר אע"פ שמאפיל בטליתו: הגה אבל אם עושה מחיצ' גבוה עשרה לפני הנר [הגהות מיי' פ"ג מה' י"ט] אע"פ שהאור נראה דרך המחיצה כגון שהפסיק בסדין שרי כן נ"ל מדברי רש"י בפרק ב' דמס' ביצה דף כ"ב גם אמרי' התם דשרי כשכופה כלי על הנר ואם מותר לעשות מחיצה זו בשבת ע"ל ריש סימן שט"ו וכן אסור לשמש ביום אא"כ הוא בית אפל: הגה ות"ח מאפיל בטליתו ושרי [טור]:
 
 
-Il est interdit d’avoir des relations à la lumière d'une bougie, même si l'on s'assombrit avec son talit. Cependant, si l'on fait une cloison d'une hauteur de dix tefaḥim devant la bougie [selon les glosses de Maïmonide, P. 3, Hilkhot Yom Tov], même si la lumière passe à travers la cloison, comme si l'on avait suspendu un drap, cela est permis. Cela semble être l'avis de Rashi dans le deuxième chapitre de la tractate Beitza, page 22. Il est également dit là-bas que cela est permis lorsqu'un récipient est posé sur la bougie. Quant à savoir si une telle cloison est permise à faire pendant le Shabbat, cela dépend de la règle du début du chapitre 315. En outre, il est interdit d’avoir des relations pendant la journée, sauf si la maison est dans l'obscurité. Cependant, un talmid hakham peut s'assombrir avec son talit et cela est permis, comme le dit le Tour.
-
-
 ###### Shulchan Arukh, Orach Chayim 240:12
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:12](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:12)
 
 
 אסור לשמש מטתו בשני רעבון אלא לחשוכי בנים [פירוש מי שאין לו בנים] הגה וע"ל סי' תקע"ד ס"ד וה"ה בשאר צרות שהם כרעבון [ירושלמי דתענית]:
-
-
-Il est interdit d'avoir des relations conjugales en période de famine, sauf pour ceux qui sont sans enfants [c’est-à-dire ceux qui n'ont pas d'enfants]. Selon le glossaire, et voir également dans le chapitre 114, §4. De même, cela s'applique à d'autres situations de grande détresse qui sont comparables à la famine [Talmud de Jérusalem, Traité Ta'anit]
 
 
 ###### Shulchan Arukh, Orach Chayim 240:13
@@ -16884,18 +16749,12 @@ Il est interdit d'avoir des relations conjugales en période de famine, sauf pou
 אכסנאי אסור לשמש ואם יחדו לו ולאשתו בית מותר ובלבד שלא יישן בטליתו של בעל הבית:
 
 
-Un hôte est interdit d'avoir des relations conjugales, à moins que l'on lui attribue une maison séparée pour lui et sa femme, et ce, à condition qu'il ne dorme pas dans le talit du propriétaire de la maison.
-
-
 ###### Shulchan Arukh, Orach Chayim 240:14
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:14](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:14)
 
 
 שכבת זרע הוא כח הגוף ומאור העינים וכל זמן שתצא ביותר הגוף כלה וחייו אובדי' וכל השטוף בבעילה זקנה קופצת עליו וכחו תשש ועיניו כהות וריח רע נודף מפיו ושער ראשו וגבות עיניו וריסי עיניו נושרים ושער זקנו ושחיו ושער רגליו רבה ושיניו נושרו' והרב' כאבים חוץ מאלו באים עליו אמרו חכמי הרופאים אחד מאלף מת משאר חלאי' והאלף מרוב תשמיש לפיכך צריך אדם ליזהר:
-
-
-Le sperme est la force du corps et la lumière des yeux. Tant que celui-ci sort en excès, le corps se consume et sa vie est en danger. Toute personne qui se livre à des rapports excessifs voit sa vigueur diminuer ; sa force faiblit, ses yeux deviennent troubles, une mauvaise haleine se dégage de sa bouche, les cheveux de sa tête, ses sourcils et ses cils tombent, les poils de sa barbe, de ses jambes et de son corps se font abondants, et ses dents se détériorent. De plus, de nombreuses douleurs surviennent. Les sages médecins disent qu'un sur mille meurt des maladies liées à l'excès, et mille souffrent de ces maladies à cause de l'abus des rapports sexuels. Par conséquent, il est important pour une personne de se préserver de ces excès.
 
 
 ###### Shulchan Arukh, Orach Chayim 240:15
@@ -16906,9 +16765,6 @@ Le sperme est la force du corps et la lumière des yeux. Tant que celui-ci sort 
 לא יבעול והוא שבע או רעב אלא כשיתעכל המזון שבמעיו ולא יבעול מעומד ולא מיושב ולא בבית המרחץ ולא ביום שנכנס למרחץ ולא ביום הקזה ולא ביום יציאה לדרך או ביאה מן הדרך ולא לפניהם ולא לאחריהם: [והא דבריש הסימן שחייב לפוקדה איירי כשהוא רוכב או יושב בקרון וכאן איירי במהלך] [מהרש"ל]:
 
 
-Il ne doit pas avoir de relations sexuelles lorsqu'il est rassasié ou affamé, mais seulement après que la nourriture dans ses entrailles ait été digérée. Il ne doit pas avoir de relations en position debout, ni assis, ni dans un bain public, ni le jour où il entre dans le bain, ni le jour où il effectue une saignée, ni le jour où il part en voyage ou revient de voyage, ni avant ces événements ni après eux. [Il est précisé, dans le début du chapitre, qu'il est question de l'obligation de procéder à un examen lorsque l'on est en train de voyager ou assis dans un véhicule, et ici, il est question de l'activité pendant le voyage lui-même.] [Selon le Maharshal].
-
-
 ###### Shulchan Arukh, Orach Chayim 240:16
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:16](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:16)
@@ -16917,18 +16773,12 @@ Il ne doit pas avoir de relations sexuelles lorsqu'il est rassasié ou affamé, 
 המשמש מטתו על מטה שתינוק ישן עליה אותו תינוק נכפה ולא אמרן אלא דלא הוי בר שתא אבל הוי בר שתא לית לן בה ולא אמרן אלא דגני להדי כרעיה [פי' שישן לרגליו] אבל גני להדי רישיה לית לן בה ולא אמרן אלא דלא מנח ידיה עליה אבל מנח ידיה עליה לית לן בה:
 
 
-Celui qui a des relations sur un lit où un enfant dort dessus, cet enfant sera affecté. Cela est dit seulement si l’enfant n’est pas encore un âge où il a conscience (c'est-à-dire un enfant très jeune), mais si l’enfant est à un âge où il peut comprendre, il n'y a pas de problème. Cela est dit uniquement lorsque l’enfant dort près des pieds de la personne, mais si l’enfant dort près de la tête, il n'y a pas de problème. Cela est dit seulement si la personne ne pose pas sa main sur l’enfant pendant l’acte, mais si elle la pose sur lui, il n’y a pas de problème.
-
-
 ###### Shulchan Arukh, Orach Chayim 240:17
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:17](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/240:17)
 
 
 מטה שישן בה עם אשתו צריך שתהא ראשה ומרגלותיה זה לצפון וזה לדרום:
-
-
-Le lit sur lequel un homme dort avec sa femme doit être disposé de manière à ce que sa tête et ses pieds soient orientés respectivement vers le nord et le sud.
 
 
 
@@ -16941,9 +16791,6 @@ Le lit sur lequel un homme dort avec sa femme doit être disposé de manière à
 
 **שלא להשתין ערום בפני מטתו. ובו סעיף אחד:**
 אחד מהדברים ששונא הקב"ה המשתין בפני מטתו ערום המשתין לפני מטתו ערום מביא לידי עניות ולא אמרן אלא דמהדר אפיה לפוריא [פי' למטה] אבל לבראי לית לן בה ודמהדר אפיה לפוריא נמי לא אמרן אלא בארעא אבל במנא לית לן בה:
-
-
-Il est interdit d'uriner nu devant son lit. Dans ce chapitre, il est expliqué qu'une des choses que Hachem déteste est celui qui urine nu devant son lit. Uriner nu devant son lit conduit à la pauvreté. Cela n’est dit que lorsque l'on tourne son visage vers le lit (c'est-à-dire lorsqu’on se positionne face à celui-ci), mais cela ne s’applique pas lorsque l’on se tourne vers l'extérieur. Et cela n’est dit que sur la terre, mais si l'on est sur un vêtement, il n’y a pas de problème.
 
 
 
@@ -43774,6 +43621,351 @@ footnotes:
 ⁸⁵ Agudah
 ⁸⁶ Minḥah
 ⁸⁷ Da'at Aẓmo
+
+
+
+## Siman 612
+
+###### Shulchan Arukh, Orach Chayim 612:1
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:1](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:1)
+
+
+**איסור אכילה ביו"כ ושיעור כמותה. ובו י סעיפים:**
+האוכל ביום הכפורים ככותב' הגסה חייב והוא פחו' מכביצה מעט ושיעור זה שוה לכל אדם בין לננס בין לעוג מלך הבשן:
+
+
+**“It is forbidden to eat on Yom Kippur, and the measure of its quantity” - Containing ten paragraphs.**
+One who eats on Yom Kippur as much as the size of a big date is guilty of the punishment of *karet*.⁸⁸, כרת; see footnote 78. (The amount of a big date) is a little less than (the quantity of) an egg, and this quantity applies equally to everybody, whether a dwarf (midget) or whether (one is the size of) Og, King of Bashan.⁸⁹
+
+footnotes:
+⁸⁸ Karet
+⁸⁹ Og, King of Bashan was a very large, fat individual who lived in what is today the Golan Heights.
+
+
+###### Shulchan Arukh, Orach Chayim 612:2
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:2](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:2)
+
+
+כל האוכלים מצטרפים לשיעור זה אפי' מלח שעל הבשר וציר שעל ירק אבל אכילה ושתיה אינן מצטרפות:
+
+
+All the food (that one eats) is combined to this measure (of less than a date), even salt that is on meat and juice that is on a vegetable, but eating and drinking are not being combined (they do not add together to get the quantity of a date, they are measured separately).
+
+
+###### Shulchan Arukh, Orach Chayim 612:3
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:3](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:3)
+
+
+אכל וחזר ואכל אם יש מתחלת אכילה ראשונה עד סוף אכילה אחרונה כדי אכילת פרס מצטרפין ואם לאו אין מצטרפין:
+
+
+One who ate and ate again, if from the beginning of the first eating until the end of the last eating there was so much time as is needed to eat half a loaf of bread, then the food is being combined (to the above measure which was a date), but if not (if it took him longer than the time needed to eat half a loaf of bread) it is not combined (to the size of a date).
+
+
+###### Shulchan Arukh, Orach Chayim 612:4
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:4](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:4)
+
+
+שיעור אכילת פרס י"א ד' ביצים וי"א ג' ביצים (שוחקות רשב"א):
+
+
+The (time) measure for eating a half a loaf of bread - some say it equals four eggs, and there are those who say it equals three eggs, (״שוחקות״ רשב״א).⁹⁰ (*Rashba*), (רשב״א) שוחקות, the word *Soḥakot* is a talmudic term of measure meaning large eggs. The reference is made that according to *Rashba* big eggs are to be considered when establishing the time that is required for eating in this case either three or four eggs. *Rashba* stipulated that these had to be large eggs and not another size.
+*Rashba* as he is known, is the acronym for a Spanish rabbi named Solomon ben Abraham Adret who lived from around 1235 until approximately 1310. He was one of the foremost Jewish scholars of his day and he was a member of a well-to-do family in Barcelona where he lived all his life. He studied principlely under Jonah b. Abraham Gerondi and also under Naḥmanides. After a short career in business he became a rabbi in Barcelona for over forty years. He quickly became a well respected authority among Spanish Jewry and beyond. Adret gave responsa to questions addressed to him from all over the Jewish world. His responsa were gathered into collections and served as sources of guidance. He had the ability to simplify and clarify difficult material, and he wrote over one thousand responsa. His responsa serve as a picture of the type of life around his time both for Jews and non-Jews because of his knowledge of Roman law and local Spanish legal practice. Adret knew philosophy and science but was fearful to let the masses study it and not the Torah. He therefore placed a ban on secular studies for Jews. He criticized the influence of mysticism in Judaism and the allegorical method of interpreting the Bible which was popular in southern France and Spain. Adret also defended Judaism against non-Jewish challengers.
+In addition to his numerous responsa Adret headed a yeshivah to which students flocked from as far away as Germany. Adret wrote novellae to seventeen tractates of the Talmud that made up his academy lectures. Adret commented on *aggadot* (non-legal material) in the Talmud and he wrote a special work on the subject called *Ḥiddushei Aggadot ha-Shas*, published in Tel Aviv in 1966. Adret also wrote two legal manuals. *Torat ha-Bayit* deals with most ritual observances such as ritual slaughter of animals for food, forbidden foods, gentile wines, and laws of *niddah*. It was published in Venice in 1607. The second and lesser work is called *Sha'ar ha-Mayim*, which contains the laws of the *mikveh*, (see footnote 30) first published in Budapest in 1930. These two sections which comprise one book are divided into seven parts which contain detailed halakhic discussions. Adret decided between opposing views and added his own opinion. As a practical guide Asher wrote a shorter version which he called *Torat ha-Bayit ha-Kaẓer*, published in 1556 in Cremona. Adret wrote a code on the laws of the Sabbath and festivals called *Avodat ha-Kodesh* and one on the laws relating to *ḥallah* called *Piskei Ḥallah* published in Constantinople in 1516.
+The responsa of Adret had great influence and were a major source used by Caro in his compilation of the Shulḥan Arukh.
+Simha Assaf and Editorial Staff, *E*. *J*., v. 2, pp. 305-08.
+
+footnotes:
+⁹⁰ Soḥakot
+
+
+###### Shulchan Arukh, Orach Chayim 612:5
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:5](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:5)
+
+
+הא דבעינן שיעור היינו לחיוב כרת או חטאת אבל איסורא איכא בכל שהוא:
+
+
+The rule that we require (for the prohibition) of the (above mentioned) quantity refers to the guilt of the *karet*⁹¹, כרת; see footnote 78. punishment or the requirement of a sin offering⁹², a divinely enacted early death (see footnote 78). But if a person committed one of the thirty-six transgressions of the Torah inadvertently, he was required to make a sin offering to atone for that sin. Some of the sins which are included in the thirty-six toraitic transgressions are eating forbidden foods, eating leaven on Passover, violating the Sabbath, and other serious transgressions without being warned prior to their commitments. The more severe the sin the more possible that even a sin offering would not achieve atonement, for example idol worship or desecration of the Sabbath. Sin offerings only atoned for man's transgression against God, not man's transgressions against his fellow man which required atonement from the person wronged., but the prohibition exists even with the least (bit of food).
+
+footnotes:
+⁹¹ Karet
+⁹² A sin offering was the means by which a worshipper sought atonement when sacrifice was in existence. The person offering the animal (usually a bull or a lamb) would place his hands on the head of the animal being sacrificed, thus transferring the sins of the man symbolically on to the animal.If a person committed one of the thirty-six transgressions stated in the Torah intentionally then he would suffer karet
+
+
+###### Shulchan Arukh, Orach Chayim 612:6
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:6](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:6)
+
+
+אכל אוכלים שאינם ראוים לאכילה או שאכל אכילה גסה כגון מיד על אכילה שאכל ערב יום הכפורים עד שקץ במזונו פטור: הגה ואם אכל מאכלים מבושמים או מטובלים על אכילתו חייב דרווחא לבסומי שכיחא (כל בו) ואסור בי"כ לטעום דבר להפליט אפי' עצי בשמים וע"ל סי' תקס"ז סעיף ג' בהג"ה:
+
+
+If one eats (on Yom Kippur) food that is not suitable for eating or they eat excessive food immediately after the food which they ate on the Eve of Yom Kippur until one gets sick of his food, he is exempt.
+*Hagah*: If one eats artificially scented food or spiced food in addition to his meal, he is guilty (for eating on Yom Kippur) because there is always some room for some special delicacy, (כל בו).⁹³, כל בו, see footnote 34. And it is forbidden on Yom Kippur to taste anything in order to spit it out, even spicy woods. See above in section 567, paragraph three in the *Hagah*.⁹⁴ is found in the laws of fasting, *Hilkhot Ta'anit*. The *halakhah* discussed concerns whether one is permitted to rinse out one's mouth on a fast day if one usually does this in the morning. A comment by Isserles is as follows: "It is permissible to chew on cinnamon sticks and other spices as well as chewing gum to freshen (moisten) one's throat and to (then) spit it out, but on Yom Kippur this is forbidden". ( ‘מרדכי דתענית והגהות מיימוני פרק א). This comment was based on *Mordekhai's* commentary to the Talmud tractate *Ta'anit* which concerns fasting, and the Notes to the *Mishneh Torah* by Maimonides, chapter one.
+For *Mordekhai*, מרדכי; see footnote 24.
+For *Hagahot Maimuniyyot*, הגהות מיימוני; see footnote 27.
+
+footnotes:
+⁹³ Kol Bo
+⁹⁴ The note that Isserles added to paragraph three of chapter 567 in the Shulḥan Arukh, Oraḥ Ḥayyim
+
+
+###### Shulchan Arukh, Orach Chayim 612:7
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:7](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:7)
+
+
+אכל עלי קנים פטור ולולבי גפנים שלבלבו קודם ר"ה פטור דעץ בעלמא הם ואם לבלבו (בארץ ישראל) מראש השנה עד יום הכפורים חייב:
+
+
+One who eats the leaves of reeds is free (from punishment) and the sprouts of grape-vine that blossomed before Rosh HaShanah are free (from punishment when eaten) for they are merely wood, but if they budded (in the Land of Israel) between Rosh HaShanah and Yom Kippur, one is guilty (of punishment for eating them).
+
+
+###### Shulchan Arukh, Orach Chayim 612:8
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:8](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:8)
+
+
+כס (פי' שכסס ופצע אותם בשיניו) פלפלי או זנגבילא אם הם יבשים פטור דלא חזו לאכילה ואם הם רטובים חייב:
+
+
+“Kas” (literally, chewed) if chewed (namely, if one chewed and mashed them with his teeth) pepper or ginger, if they are dry one is free (from punishment) since they are not suitable for eating, but if they are moist (fresh) (and one chews them) one is guilty (of punishment).
+
+
+###### Shulchan Arukh, Orach Chayim 612:9
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:9](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:9)
+
+
+השותה ביום הכפורים מלא לוגמיו (פי' מלא פיו) חייב ומשערים בכל אדם לפי מה שהוא הגדול לפי גדלו והקטן לפי קטנו ולא מלא לוגמיו ממש אלא כדי שיסלקנו לצד אחד בפיו ויראה כמלא לוגמיו והוא פחו' מרביעי' באדם בינוני וכל המשקים מצטרפים לכשיעור: הגה שתה משקין שאינן ראוין לשתיה כגון ציר או מורייס וחומץ חי פטור אבל חומץ מזוג חייב. (טור):
+
+
+One who drinks on Yom Kippur *melo lugmav* (meaning (in simple Hebrew), a mouthful) is guilty (of punishment), and they measure it for everybody according to his size (what he is), the large person according to his largeness and the small person according to his smallness and not literally a mouthful, rather so that he pushes (the drink) to one side of his mouth and it will look as if he has a mouthful; and this is less than a fourth (of a log) for an average person. And all drinks are combined for the prescribed measure, (i.e., a mouthful).
+*Hagah*: One who drinks a drink that is not suitable for drinking, like sauce or brine and undiluted vinegar is free (from punishment), but (if he drinks) diluted vinegar he is guilty (of punishment), (טור).⁹⁵, טור; see footnote 23.
+
+footnotes:
+⁹⁵ Tur
+
+
+###### Shulchan Arukh, Orach Chayim 612:10
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:10](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/612:10)
+
+
+שתה מעט וחזר ושתה אם יש מתחלת שתיה ראשונ' עד סוף שתיה אחרונה כדי שתיית רביעי' מצטרפין לכשיעור ואם לאו אין מצטרפין ויש אומרים ששיעור צירוף השתיו' כדי אכיל' פרס כמו צירוף אכילו': הגה מותר ליגע ביוה"כ באוכלים ומשקים ליתן לקטנים ולא חיישינן שיאכל או ישתה אם יגע (תה"ד סי' קמ"ז):
+
+
+One who drinks a little and drinks (again) if there is from the beginning of the first drinking until the end of the last drinking the amount of time needed to drink a quarter of a log, they are combined to the stated measure (i.e., he is guilty of punishment), but (if it takes longer) they are not combined. There are those who say that the measure of time that combines the drinkings is the time needed to eat a half a loaf of bread, just as is the case with the combination of different foods, (see above 612:3).
+*Hagah*: It is permissible on Yom Kippur to touch foods and drinks to give them to the children, and one should not fear that he might eat or drink them if he touches them, (תה״ד, chapter 147).⁹⁶, תה״ד, is a collection of responsa by Israel ben Pethahiah Isserlein who lived from 1390 until 1460. He was the foremost fifteenth century rabbi of Germany. He is mostly known for his chief work, *Terumat ha-Deshen*. Isserlein was born in Regensburg. He finally settled in Wiener-Neustadt after the death of most of his relatives. In 1445 he was appointed chief rabbi and *av bet din*, head of the rabbinical court, of that city and the surrounding area. He taught in Wiener-Neustadt and attracted many students. His halakhic decisions were well sought and well respected.
+Isserlein lived a life of piety and ascetism. He refused to accept a salary from the community. He admired and used *Sefer ḥasidim* as a basis for many of his rulings. His work, *Terumat ha-Deshen* contains 354 responsa (the numerical value of the word דשן equals 354). They are examples of practical halakhic rulings. They reflect a true picture of Jewish life during his time. His decisions were based on the Talmud and the works of French and German scholars. He also relied on Spanish scholars such as Alfasi, Maimonides, and Naḥmanides. Isserlein strove to restore the study of Talmud which had given way to a reliance on the study of Talmud which had given way to a reliance on decisions of *posekim*, scholars who made halakhic decisions. Isserlein usually decided according to the opinions of earlier as opposed to later scholars. Isserlein, for the most part, was strict in matters of Biblical prohibition while he was lenient in other matters so as to establish a good relationship with the Christians.
+In addition to *Terumat ha-Deshen*, Isserlein wrote other responsa which were collected by his pupils called *Pesakim u-Khetavim*, *Be'urin*, which were expositions to Rashi's Biblical commentary, and *She'arin* which is on the laws of *issur ve-hetter*. Isserlein also wrote some liturgical poems, *piyyutim* and prayers.
+Simḥa Katz, *E*. *J*., v. 9, pp. 1080-81.
+
+footnotes:
+⁹⁶ Terumat ha-Deshen
+
+
+
+## Siman 613
+
+###### Shulchan Arukh, Orach Chayim 613:1
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:1](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:1)
+
+
+**איסור רחיצה ביום כפור. ובו יב סעיפים:**
+אסור לרחוץ ביום הכפורים בין בחמין בין בצונן ואפי' להושיט אצבעו במים אסור ואם היו ידיו או רגליו או שאר גופו מלוכלכי' בטיט או בצואה או שנטף דם מחוטמו מותר לרחצם שלא אסרו אלא רחיצה של תענוג:
+
+
+**“The prohibition of washing on Yom Kippur” - Containing twelve paragraphs.**
+It is forbidden to wash on Yom Kippur whether with hot water or with cold water, and even sticking one’s finger in water is forbidden. But if one’s hands or feet or the rest of his body is dirty with mud or with excrement or if one has blood flowing from his nose, he is permitted to wash them (those parts which are dirty), because the only type of washing that is forbidden is washing for pleasure.
+
+
+###### Shulchan Arukh, Orach Chayim 613:2
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:2](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:2)
+
+
+נוטל אדם ידיו שחרי' ומברך על נטיל' ידים ויזהר שלא יטול אלא עד סוף קשרי אצבעותיו (ולא יכוין להנאת רחיצה רק להעביר הרוח רעה מעל הידים (הגהות מיימוני):
+
+
+A man washes his hands in the morning and makes the blessing over the washing of hands.⁹⁷ He should be careful not to wash his hands beyond the joints of his fingers.
+*Hagah*: He must not intend enjoyment of the washing, only to get rid of the evil spirits⁹⁸ on his hands, (הגהות מיימוני).⁹⁹, הגהרת מיימוני; see footnote 27.
+
+footnotes:
+⁹⁷ When hands are washed the following blessing is recited "Blessed art Thou, Lord our God, King of the Universe, who hast has sanctified us with Thy commandments, and commanded us concerning the washing of the hands".
+⁹⁸ The washing of one's hands in the morning was not necessary because they were dirty and had to be cleaned, but rather the washing of one's hands in the morning was of a symbolic nature to remove the evil spirits which were believed to cling to the fingers at night while one was asleep. The washing of the hands rinses the evil spirits away so they can not enter the body, (Alexander Guttmann).
+⁹⁹ Hagahot Maiuniyyot
+
+
+###### Shulchan Arukh, Orach Chayim 613:3
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:3](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:3)
+
+
+אם הטיל מים ושפשף בידו או עשה צרכיו וקנח מותר לרחוץ דהוי ליה ידיו מלוכלכות (ורוחץ עד סוף קשרי אצבעותיו) ואם רוצה להתפלל אפילו לא קנח נמי מותר ליטול עד סוף קשרי אצבעותיו: הגה וכן כהן העולה לדוכן נוטל ידיו אע"פ שהן טהורות דכל רוב רחיצה שאינו מכוין בה לתענוג מותרת (הגהות מיימוני פ"ב מהל' י"כ ומהרי"ל) ולכן אפי' בא מן הדרך ורגליו כהות מותר לרחצן (ב"י בשם הגהות מיימוני וסמ"ג וטור הלכות ט"ב):
+
+
+If one urinates and handles it (his penis) with his hands or he goes to the bathroom and he wipes himself, he is permitted to wash since his hands are dirty. (*Hagah*: and he washes up to the ends of the joints of his fingers.) And if he wants to pray, even if he did not wipe himself, he is also permitted to wash (his fingers in water) up to the ends of the joints of his fingers.
+*Hagah*: And so it is with a priest who goes up to recite the priestly benediction,¹⁰⁰, ברכת כהנים, was also known as the *Nesi'at Kapayim*, נשיאת כפים, or the lifting of the hands. It was part of the daily service in the Temple every morning and evening before the thanks-offering the priests would raise their hands up and pronounce the three-fold priestly blessing from a special platform called a *dukhan*, דוכן. Therefore the ceremony has also been referred to as the *dukhenen*. The ceremony was transferred into the daily service in the synagogue. In Ashkenazi communities it is restricted to the *Musaf*, Additional Service (see footnote 166) of festivals but is omitted on Simḥat Torah because the *Kohanim* might be drunk and when the festival falls on the Sabbath. It is said during the *Amidah* (see footnote 43) of the *Musaf* Service during the fifth (of seven) benediction which calls for the restoration of the Temple Sacrifice Service where the priests served in performing the sacrifices for the people to God.
+The Hebrew text of the blessing Numbers 6:24, consists of three short verses of three, five, and seven words respectively. It mounts in gradual stages from the petition for material blessing and protection, to that of a divine favor as a spiritual blessing, and it climaxes in a petition for God's most consummate gift of peace, which encompasses the welfare of all material and spiritual wellbeing. These fifteen words have a rhythmic beauty to them. They are introduced by a reminder of the Temple Sacrifice Service and a prayer for its reestablishment. The blessing was only spoken by Aaron but it was a blessing of God.
+The words that the descendents of the priests chanted in front of the congregation from the ark covered by their prayer shawls with their fingers separated in the middle are as follows:
+*
+The Lord bless thee and keep thee:
+The Lord make his face to shine upon thee, and be gracious unto thee:
+The Lord turn his face unto thee, and give thee peace.
+And the congregation responds "Amen" to each blessing.
+Hertz, op*. *cit*., pp. 834-37. he washes his hands even though they are clean because the majority of (the instances of) washing which are not intended for pleasure are permitted, (הגהות מיימוני פ״ב מהל׳ י״כ ומהרי״ל).¹⁰¹, chapter two from the *Laws of Yom Kippur* and *Maharil*, הגהות מיימוני פ״ב מהל׳ י״כ ומהרי״ל.
+For *Hagahot Maimuniyyot*, הגהות מיימוני; see footnote 27.
+For *Maharil*, מהרי״ל; see footnote 8. Therefore even if one comes from the street and his feet are dirty, it is permissible to wash them, (ב״י בשם הגהות מיימוני וסמ״ג וטור הלכות ט״ב).¹⁰² in the name of *Hagahot Maimuniyyot* and *Sefer Mitzvot Gadol* and *Tur* on the *Laws of Tishah be-Av*, ב"י בשם הגהות מיימוני דסס"ג וטור הלכות ט"ב.
+For the *Beit Yosef*, ב״י; see footnote 20.
+For *Hagahot Maimuniyyot*, הגהות מיימוני; see footnote 27.
+*Sefer Mitzvot Gadol*, סמ״ג, is also known by its acronym SeMaG for *Se*fer *M*itzvot *G*adol. It was written by Moses ben Jacob of Coucy, a thirteenth century French scholar and tosafist. Moses of Coucy was the first French Jew to serve as an itinerant preacher, who wandered from town to town and from country to country trying to inspire Jews to renew their faith in God. He began his work in Spain in 1236 apparently after he received some mystical revelation. He excited people to renew their following of the commandments of *tefillin* (prayer phylacteries), *mezuzah* (*Shema* prayers placed on the doorpost), and *ẓiẓit* (garment fringes) which they had been lax in observing. He also spoke against a practice that had become common among Jews of Spain, having sexual relations with Gentile women. He stressed the value of the study of Torah and all positive commandments which had declined in Spain along with the allegorization of the Bible as a result of the philisophic writings of Maimonides which had become popular in the thirteenth century. Because of his vast sermonizing he received the name of Moses ha-Darshan, Moses the Sermonizer.
+The SeMaG, *Sefer Mitzvot Gadol*, is Moses of Coucy's most extensive and important work, and it was first published before 1480 probably in Rome and again in Italy in 1547. The work is unique among the rabbinic writings of the period because of its style and arrangement. It contains the essence of the Oral Law, and it is arranged in order of the precepts divided into two parts, the positive and the negative precepts. Coucy based his work on the *Mishneh Torah* of Maimonides (see footnote 59) and he quoted from it directly on almost every page. He basically added to the words of Maimonides using as his source the Babylonian and Jerusalem Talmuds as well as many *midrashim*, halakhic and aggadic commentaries on the Bible. He also employed the works of French and German *rishonim*, early scholars (see footnote 16). Coucy changed the language of the *midrashim* to fit in with the style of Maimonides. The order to the SeMaG is different than that of the *Mishneh Torah* and even different than Maimonides' *Sefer ha-Mitzvot* (see footnote 59) which also lists the 613 commandments in positive and negative precepts because Coucy was not familiar with this work by Maimonides. At the end of his book Coucy included rabbinic precepts so as to instruct the people in the way of the Lord, which had been his original aim. To reach this aim, Coucy also separated those precepts which had practical value from those which were no longer applicable. The work of Moses of Coucy, because of his travels in Spain and his discovery of the works of Maimonides, helped bring Maimonides to the awareness of the French Jewish community. It is ironic that the allegorization of the Bible that Moses of Coucy fought so hard against was the result of the philosophy of Maimonides whom, as a halakhist, Moses of Coucy respected so much.
+Moses of Coucy employed the following style in *Sefer Mitzvot Gadol*: he began with a scriptural verse touching on the subject, he then sighted interpretations of the verse found in the Talmuds and the halakhic *midrashim*. He then gave explanations based on commentators and halakhic scholars, and finally he summarized the *halakhah*. He weaved into the discussions aggadic and homiletic aspects, many of which were his own creation that displayed a love of God and his fellow man. The SeMaG became quite a popular and well known work among Jewish scholars for many generations. Isaac of Corbeil who had the title of "Head of the Yeshivot of France" compiled a book that was completely dependent on the SeMaG and he called it *Sefer Mitzvot Katan*, SeMaK, (see footnote 27), and he made it compulsory daily learning for every Jew. The SeMaG was the most accepted halakhic code among Ashkenazi and Sephardi Jewry until its position was taken over by the Shulḥan Arukh. (For an explanation of the SeMaG and how it fits into the entire picture of codification literature, see the introduction to this thesis).
+Israel Moses Ta-Shma, *E*. *J*., v. 12, pp. 418-20.
+The *Tur*, on the laws concerning the Ninth Day of the month of Av, טור הלכות ט״ב.
+*Tishah Be-Av* is a fast day which commemorates the destruction of both the first Temple (586 B. C. E.) by the Babylonians and the second Temple (70 C. E.) by the Romans in Jerusalem which traditionally occurred on this date, (M. Ta'anit 4:6). (Actually records show that the major destruction of both Temples was on the tenth of *Av* but the Talmud proclaimed the Ninth Day of *Av* as the official day of mourning). It is a national day of mourning for the Jewish people. The rules regarding washing one's feet only if they are dirty (for cleansing purposes) are the same on *Tisha Be-Av* as they are on Yom Kippur.
+The Mishna, *loc*. *cit*., also points out other calamities that befell the Jewish people on the Ninth Day of *Av*. It was on that day that the children of Israel were told they could not enter the Promised Land following their exodus from Egypt. On the Ninth of *Av* Bethar, the last stronghold of the leaders of the Bar Kokhba revolt was captured in 135 C.E. and exactly one year later the Roman Emperor, Hadrian, established a heathen temple on the site of the Temple in Jerusalem and made the city a pagan city which the Jews were not permitted to enter. The Jews later were expelled from Spain in 1492 on *Tishah be-Av*. This day then became a symbol for the persecutions and misfortunes of the Jews throughout history.
+Fasting on the Ninth Day of *Av* as a day of mourning might have even been in practice during the second Temple period, and it was certainly part of the Jewish life in mishnaic times. It is a fast like Yom Kippur, from sunset to sunset.
+In some places it is customary to eat a boiled egg during the last meal before *Tishah be-Av* sprinkled with ashes to symbolize mourning. No meat or wine is to be included prior to the fast. It is a day of national fasting and mourning. The laws of fasting are very similar to those of Yom Kippur and the laws of mourning parallel those that apply to one who has just lost a close relative after the burial. Lamentations are read as part of the Evening Service. While studying is prohibited, the Book of Job, curses in Leviticus (26:14-42) Jeremiah 39, and stories in the Talmud on the destruction of Jerusalem (Git. 55b-58a) may be read.
+Supposedly *Tishah be-Av* will eventually again become a day of joy as the Messiah is to be born on this day.
+Meir Ydit, *E*. *J*., v. 3, pp. 936-40.
+For thr *Tur*, טור; see footnote 23.
+
+footnotes:
+¹⁰⁰ The priestly benediction, Birkhat Khohanim
+¹⁰¹ Hagahot Maimuniyyot
+¹⁰² Beit Yosef
+
+
+###### Shulchan Arukh, Orach Chayim 613:4
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:4](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:4)
+
+
+מי שהוא אסטניס ואין דעתו מיושבת עליו עד שיקנח פניו במים מותר: הגה ונהגו בזה להחמיר ואפילו ברחיצת העינים שהיא קצת רפואה נהגו להחמיר (מהרי"ל) ואסור לרחוץ פיו ביום הכפורים כמו שנתבאר לעיל סימן תקס"ז סעיף ג':
+
+
+One who is ailing and does not feel well until he rinses his face with water is permitted (to do so).
+*Hagah*: It is customary for us to be strict in this (matter) for even the washing of the eyes which is a little bit medicinal, it is customary to be strict with this, (מהרי״ל),¹⁰³, מהרי״ל; see footnote 8. and it was forbidden to wash one’s mouth on Yom Kippur as was explained above in section 567, paragraph three.¹⁰⁴
+
+footnotes:
+¹⁰³ Maharil
+¹⁰⁴ See footnote 94 for the explanation to this section which Isserles made reference to.
+
+
+###### Shulchan Arukh, Orach Chayim 613:5
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:5](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:5)
+
+
+ההולך לבית המדרש או להקביל פני אביו או רבו או מי שגדול ממנו בחכמה או לצרכי מצוה יכול לעבור במים עד צוארו בין בהליכה בין בחזרה ובלבד שלא יוציא ידו מתחת שפת חלוקו להגביה שולי חלוקו על זרועו והוא שלא יהיו המים רודפים דאם כן אף בחול אסור מפני הסכנה אפי' אם אינם מגיעים אלא עד מתנים:
+
+
+One who goes to the house of study or to visit one’s father or his rabbi or one who is greater than him in wisdom, or for the need of performing a *mitzvah* (a good deed), is able to pass through water up to his neck going and coming provided that he does not take his hand from under the edge of his shirt to lift up the edges of his shirt over his arms and provided that the water does not flow rapidly, for if so, even on a weekday this would be prohibited because of the danger, even if the water only reaches his hips.
+
+
+###### Shulchan Arukh, Orach Chayim 613:6
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:6](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:6)
+
+
+הא דשרי לעבור בגופו במים לדבר מצוה דוקא לעבור בגופו במים עצמן אבל לעבור בספינה קטנה יש מי שאוסר:
+
+
+The fact that it is permissible to pass bodily through the water to perform a *mitzvah*, this is only to pass bodily through the water itself, but to pass through water in a small boat, this is, according to some, prohibited.
+
+
+###### Shulchan Arukh, Orach Chayim 613:7
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:7](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:7)
+
+
+הרב אסור לעבור במים כדי לילך אצל תלמידו:
+
+
+A rabbi is forbidden to pass through water in order to go to his student.
+
+
+###### Shulchan Arukh, Orach Chayim 613:8
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:8](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:8)
+
+
+ההולך לשמור פרותיו מותר לעבור במים בהליכה אבל לא בחזרה: הגה וכל מקום דמותר לעבור במים אפי' היה לו דרך שיכול להקיף ביבשה מותר לעבור דלמעט בהילוך עדיף טפי: (א"ז)
+
+
+One who is going to guard his fruit is permitted to pass through water in his going, but not his return.
+*Hagah*: In each instance where it is permitted to pass through water, even if there was a way for him to be able to circle around by way of dry ground, he is permitted to pass (through water), since to shorten his walk is more preferable.
+
+
+###### Shulchan Arukh, Orach Chayim 613:9
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:9](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:9)
+
+
+אסור להצטנן בטיט לח אם הוא טופח על מנת להטפיח ואסור להצטנן בכלים שיש בהם מים אפילו הם חסרים בין של חרס בין של מתכת אבל אם הם ריקים מותר וכן בפירות ובתינוק: הגה ואסור לשרות מפה מבעוד יום ולעשותה כמין כלים נגובים ולהצטנן בה בי"כ דחיישינן שמא לא תנגב יפה ויבא לידי סחיטה (הגהות מיימוני פ"ב ומרדכי וסמ"ק ומנהגים) החולה רוחץ כדרכו אע"פ שאינו מסוכן (רמב"ם):
+
+
+It is forbidden for one to cool oneself in moist mud if he moistens it so as to dabble, and it is forbidden to cool oneself in vessels that contain water even if they are pottery, clay, or metal, but if they are empty, it is permissible and the same holds true for fruits and babies (to cool them).
+*Hagah*: It is prohibited to soak a tablecloth when it is still day (before Yom Kippur) and to use it like a sort of moist vessel in order to cool off with it on Yom Kippur because we are afraid that it might not dry well enough and one might squeeze it (and squeezing is prohibited on Yom Kippur), (הגהות מיימוני פ״ב ומרדכי וסמ״ק ומנהגים).¹⁰⁵, chapter two, and *Mordekhai*, and *Sefer Mitzvot Katan*, and *Minhagim*, ומרדכי וסמ״ק ומנהגים הגהות מיימוני פ״ב.
+For *Hagahot Maimuniyyot*, הגהות מיימוני; see footnote 27.
+For *Mordekhai*, מרדכי; see footnote 24.
+For *Sefer Mitzvot Katan*, סמ״ק; see footnote 27.
+For *Minhagim*, מנהגים; see footnote 13. One who is sick washes as he usually does even though he is not dangerously ill, (רמב״ם).¹⁰⁶, רמב״ם, Moses Maimonides; see footnote 59.
+
+footnotes:
+¹⁰⁵ Hagahot Maimuniyyot
+¹⁰⁶ Rambam
+
+
+###### Shulchan Arukh, Orach Chayim 613:10
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:10](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:10)
+
+
+כלה כל שלשים יום מותר' לרחוץ פניה:
+
+
+A bride is permitted to wash her face all the (first) thirty days (of her marriage).
+
+
+###### Shulchan Arukh, Orach Chayim 613:11
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:11](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:11)
+
+
+מי שראה קרי בזמן הזה ביום הכפורים אם לח הוא מקנחו במפה ודיו ואם יבש הוא או שנתלכלך רוחץ מקומו' המלוכלכים בו לבד ומתפלל ואסור לרחוץ גופו או לטבול אע"פ שבשאר ימו' השנ' הוא רגיל לטבול לתפלה:
+
+
+One who sees (his) semen at this time (Caro’s time and later) on Yom Kippur, if it is moist he wipes it off with a piece of cloth, this is sufficient; if it is dry or it made him dirty, he washes only the dirty spots and prays.¹⁰⁷ (see footnote 17) Prayers for Yom Kippur, but one is not to recite the prayer that would normally be recited over washing and immersion which would have been required in this instance had it not been Yom Kippur, (see footnote 30 for the prayer required upon immersion in the *mikveh*. It is forbidden for him to wash his body or to immerse himself (inaritual bath),¹⁰⁸, מקוה; see footnote 30. even though on all other days of the year he used to immerse (in a ritual bath) in order to pray.¹⁰⁹
+
+footnotes:
+¹⁰⁷ "One prays" meaning one may then pray the Morning, Shaḥarit
+¹⁰⁸ Mikveh
+¹⁰⁹ see footnote 107.
+
+
+###### Shulchan Arukh, Orach Chayim 613:12
+
+[https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:12](https://torahapp.org/share/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/613:12)
+
+
+בזמן הזה אסור לאשה לטבול ביום הכפורים אפי' הגיע זמן טבילתה בו ביום:
+
+
+At this time it is forbidden for a wife to immerse herself (in a ritual bath)¹¹⁰, מקוה, see footnote 30. on Yom Kippur even if the time for her immersion arrived on that day.¹¹¹ (see footnote 30). Therefore if her flow stops any time prior to the fifth day after she begins her menstruation she immerses in the *Mikveh* a minimum of twelve days after her flow has begun. If a woman's menstral flow should continue more than five days she must begin her counting of seven days from the day her menstral flow stops. Her required immersion, therefore could possibly take place on the thirteenth, fourteenth, and so on, day after her menstruation began provided it is seven days after the menstruation has stopped if the menstruation lasted for more than five days. Twelve days would be the absolute minimum in all cases.
+
+footnotes:
+¹¹⁰ Mikveh
+¹¹¹ When a woman begins her menstruation regardless of how short a menstruation period she might have, she waits a minimum of five days from the time she begins her menstruation, and provided her flow has stopped, she begins to count seven days from the fifth day after her menstruation began, and on that day (provided it is not Yom Kippur) she must immerse herself in the Mikveh
 
 
 

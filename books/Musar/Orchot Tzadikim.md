@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Orchot Tzadikim -- Vocalized (Segments: 909, License: CC-BY-SA)
 
-Version (En): Sefaria Community Translation (Segments: 883)
+Version (En): Orchot Tzaddikim, trans. Seymour J. Cohen, Ktav Pub House, 1982; Sefaria Community Translation (Segments: 883)
 
 
 ## Introduction

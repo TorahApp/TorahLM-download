@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat Emet 357 (Segments: 2765, License: Public Domain)
 
-Version (En): Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996 (Segments: 2765)
+Version (En): Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996; Kitzur Shulchan Aruch, translated by Eli Rubin.  (Segments: 2765)
 
 
 ## Siman 1

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): The Metsudah Machzor. Metsudah Publications, New York (Segments: 17895, License: CC-BY)
 
-Version (En): The Metsudah Machzor. Metsudah Publications, New York (Segments: 16976)
+Version (En): The Metsudah Machzor. Metsudah Publications, New York; Sefaria Community Translation (Segments: 16976)
 
 
 ## Kaporos
