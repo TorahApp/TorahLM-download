@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sefer Baal Shem Tov. Lodz, 1938 (Segments: 1715, License: Public Domain)
 
-Version (En): Baal Shem Tov; mystical teachings on the weekly Torah portion; by Rabbi Eliezer Shore. 2012; Sefaria Community Translation; Ami Silver, 2020 (Segments: 769)
+Version (En): Baal Shem Tov; mystical teachings on the weekly Torah portion; by Rabbi Eliezer Shore. 2012; Sefaria Community Translation; Ami Silver, 2020 (Segments: 768)
 
 
 ## Introduction
@@ -17344,9 +17344,6 @@ footnotes:
 
 **ועתה ישראל מה ה' אלהיך שואל מעמך כי אם ליראה את ה' אלהיך וגו'.**ואיתא בגמרא (ברכות דל"ג ע"ב) אטו יראת שמים מלתא זוטרתא הוא וכו', אין לגבי משה מלתא זוטרתא הוא ע"ש, שמעתי ממורי ביאור ש"ס אין לגבי משה וכו' והקושיא מפורסמת הא לישראל אמר דבר זה, וביאר דכתב מהרש"א את ה' אלהיך תירא לרבות תלמידי חכמים (ב"ק דמ"א ע"ב), כי אין בור ירא חטא, ועל ידי שהוא תלמיד חכם בא ליראת ה', ושפיר דרשו לרבות תלמידי חכמים וכו', והנה במשה מצינו (בפ' תשא) ויראו מגשת אליו, אם כן כבר נכנסו ליראת תלמיד חכם, אז בנקל יוכלו לבא ליראת ה', וזהו, שאמרו אין לגבי משה מלתא זוטרא, ר"ל מאחר שכבר נכנסו ביראת תלמיד חכם, שהוא לגבי משה שנאמר וייראו מגשת אליו, אם כן מלתא זוטרתא הוא לבא גם כן ליראת ה', שזה נמשך מזה, ודפח"ח:
 (תוי"י דר"ח ע"ג).
-
-
-Traducción al Español: Por Jaim Yoel ben Avraham
 
 
 ###### Ba'al Shem Tov, Eikev 13:1
