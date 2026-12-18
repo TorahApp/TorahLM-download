@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Dyhernfurth, 1692 (Segments: 6438, License: unknown)
 
-Version (En): Moshe Ifrah; Sefaria Community Translation; [fr[; Hadar Egalitarianism Tshuva (Segments: 257)
+Version (En): Moshe Ifrah; Sefaria Community Translation; Hadar Egalitarianism Tshuva (Segments: 256)
 
 
 ## An Introduction by the Author's Son
@@ -4780,9 +4780,6 @@ On new vessels. However, one does not recite the Shehecheyanu blessing on the mi
 
 
 **וכן הלכה**. ודוקא במצות דאורייתא אבל מצות דרבנן א"צ כוונ' [רדב"ז ח"א כ' /ח"ד אלף צד/ ומ"צ ח"ב ס"ב כ"ה סי' תקפ"ט]:
-
-
-Et telle est la halakha : ce n’est que pour les mitsvot de la Torah qu’il faut une intention, mais les mitsvot d’ordre rabbinique n’exigent pas d’intention [Radbaz, vol. I, §20 / vol. IV, §1040 ; Michpat Tsédek, vol. II, §62 ; Kenesset Haguédola, fin du §589].
 
 
 ###### Magen Avraham 60:4

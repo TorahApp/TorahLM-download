@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Constantinople, 1740 (Segments: 3364, License: CC-BY-NC)
 
-Version (En): Tiqqunei ha-Zohar, trans. by David Solomon. Margalya Press; Melbourne, 2024; Sefaria Community Translation (Segments: 2035)
+Version (En): Tiqqunei ha-Zohar, trans. by David Solomon. Margalya Press; Melbourne, 2024; Sefaria Community Translation; Rabbi Dr. David Mevorach Seidenberg, from "Kabbalah and Ecology" (Segments: 2035)
 
 
 ## Daf 1a

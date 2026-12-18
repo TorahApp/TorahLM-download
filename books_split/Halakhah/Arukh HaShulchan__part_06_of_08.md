@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Arukh HaShulchan, Yoreh De'ah -- Wikisource (Segments: 25265, License: CC-BY-SA)
 
-Version (En): Sefaria Community Translation; Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975; Wikisource; YU Torah miTzion Beit Midrash; [fr] (Segments: 276)
+Version (En): Sefaria Community Translation; Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975; Wikisource; YU Torah miTzion Beit Midrash (Segments: 273)
 
 # Arukh HaShulchan — part 6 of 8
 
@@ -22441,18 +22441,12 @@ If he accepts testimony of an Arab [i.e. gentile], it is as effective as if he a
 המקלל דיין קבוע עובר בלאו דאלקים לא תקלל נוסף על הלאו של כל ישראל והמקלל אחד מישראל אפילו מקלל לחרש שאינו שומע ואינו מצטער מזה כלל מ"מ עובר בלאו שנאמר לא תקלל חרש כלומר אפילו חרש וכ"ש לאינו חרש ובדיין עובר בשני לאוין מלבד שהוא עלבון כלל התורה אחרי שדנו ד"ת כשמבזה הדיין כמבזה התורה ח"ו ואיסור גדול יש כשמבזה את הדיין באיזה דיבור של גנאי או מקללו באיזה מין קללה שהוא אך מלקות אינו חייב רק כשמקללו בשם או בכינוי ואף בשמות לע"ז שקוראים להקב"ה האומות חייב מלקות בזמן המקדש אם היה בעדים והתראה ואפילו מחל המתקלל אבל בלא התראה או שקילל בלי שם וכינוי או שהקללה באה משלילת הברכה כגון שאמר אל יהי פלוני ברוך לד' או מקלל את המת אינו חייב מלקות אבל איסור גדול יש בזה וכן המקלל את עצמו האיסור כמו מקלל לאחרים ואם חירף לת"ח עונשים אותו והרשות בידם לעשות כשכוונתם לשמים ואף כשחירף לע"ה עונשין אותו כפי ראות עיניהם כשיש יכולת בידם [עתה אין נוהגים דינים אלו]:
 
 
-Qu’il est interdit de maudire un juge ou quiconque – Ce chapitre comporte trois paragraphes: Celui qui maudit un juge attitré transgresse un interdit supplémentaire : « Tu ne maudiras pas un dieu [=juge] » (Exode 22, 27), en plus de l’interdit général concernant tout Israélite. Et celui qui maudit un simple Juif, même s’il s’agit d’un sourd qui n’entend pas et ne souffre donc pas de l’insulte, transgresse tout de même un interdit, comme il est dit : « Tu ne maudiras pas un sourd » (Lévitique 19, 14) — c’est-à-dire : même un sourd, et à plus forte raison quelqu’un qui entend. Quant à celui qui maudit un juge, il transgresse deux interdits, en plus du fait qu’il offense la Torah dans son ensemble, car rabaisser un juge équivaut à mépriser la Torah, à Dieu ne plaise. Il y a une grande interdiction à mépriser un juge, que ce soit par une parole injurieuse ou par n’importe quelle forme de malédiction. Toutefois, on n’est passible de flagellation (malkout) que si l’on a maudit en utilisant le Nom divin ou un substitut du Nom. Même si la malédiction est faite au moyen des noms que les nations attribuent à Dieu (en dehors de la Terre d’Israël), cela entraîne flagellation à l’époque du Temple, à condition qu’il y ait eu des témoins et un avertissement préalable, même si ensuite celui qui a été maudit pardonne. Mais s’il n’y a pas eu d’avertissement, ou si la malédiction a été prononcée sans le Nom divin ou son substitut, ou si la malédiction consiste à nier la bénédiction (par exemple : « Qu’un tel ne soit pas béni par Dieu »), ou si l’on maudit une personne décédée — alors, il n’y a pas de flagellation, mais cela reste une très grande interdiction. De même, celui qui se maudit lui-même est dans l’interdit tout comme celui qui maudit les autres. Et s’il insulte un talmid ḥakham (savant en Torah), on peut le punir, et les sages ont autorité pour agir s’ils le font pour l’honneur du Ciel. Même lorsqu’il insulte un juif ignorant (‘am haarets), il peut être puni selon la gravité des faits, dans la mesure où les autorités en ont la capacité. [De nos jours, ces lois ne sont plus appliquées.]
-
-
 ###### Arukh HaShulchan, Choshen Mishpat 27:2
 
 [https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/27:2](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/27:2)
 
 
 מי שנתחייב עונש מפני שהפקר בב"ד או בשארי ת"ח ורוצים למחול על כבודם הרשות בידם ודווקא כשלא יהיה בזה הפסד בכבוד ד' ותורתו הקדושה כמו אם ימנעו מלהענישו יהיה בזה פירצה לפני ההמון וכיוצא בזה [ג"ז אין נוהג עתה כי אין לנו רשות על זה מהממשלה הרוממה]:
-
-
-Celui qui s’est rendu passible d’une punition en raison d’un mépris exprimé envers un tribunal ou envers des sages peut se voir pardonner si ceux-ci veulent renoncer à leur honneur. Mais cela est permis uniquement s’il n’y a pas, ce faisant, atteinte à l’honneur de Dieu et de Sa sainte Torah — par exemple, si renoncer à punir engendre une brèche dans le respect dû par le public (et autres cas similaires). [Mais cela non plus ne s’applique pas de nos jours, car nous n’avons pas autorité dans ce domaine, en vertu des lois gouvernementales.]
 
 
 ###### Arukh HaShulchan, Choshen Mishpat 27:3
@@ -22462,9 +22456,6 @@ Celui qui s’est rendu passible d’une punition en raison d’un mépris expri
 
 הרבה גדולים צווחו ככרוכיא על מה שמזכירין שם שמים במכתבי חול שכותבים איש לרעהו הן שמזכירים בלה"ק הן בלשון חול או באיזה לשון שהוא כי אח"כ המכתבים מוטלים באשפה ובאים שמות לידי בזיון ועניות ירדה לעולם בהעון הגדול הזה והרי אבותינו קבעו יו"ט כשחדלו מלהזכיר שם שמים בשטרות מפני חששא זו שלמחר זה פורע חובו ומוטל השטר באשפה [ר"ה י"ח:] ולכן כידוע שאצל נשים ועמי הארץ רגיל עון זה לכן יזהר כל אחד שלא להשתמש במכתבים שום דבר של גנאי ובזיון ועון חמור הוא עד מאד ועל כיוצא בזה נאמר כי מכבדי אכבד ובוזי יקלו ולכן טוב לבער מכתבי חול בכבוד ולשורפם אמנם אם ידוע שכתוב בהם שם ה' אסור לשורפם ע"כ יחתוך השמות ויגנזם בכבוד והשומע תבא עליו ברכת טוב אמן ואמן: 
 סליק הלכות דיינים בס"ד
-
-
-De nombreux grands sages ont crié comme des grues à propos de ceux qui mentionnent le Nom divin dans des lettres profanes qu’ils s’échangent, que ce soit en hébreu ou dans une langue étrangère, car ces lettres finissent souvent jetées aux ordures et les Noms saints y sont alors profanés. Ce péché grave a attiré la pauvreté sur le monde. En effet, nos ancêtres avaient institué un jour de fête quand on cessa de mentionner le Nom divin dans les contrats, par crainte que ceux-ci soient jetés après remboursement de la dette, ce qui entraînerait une profanation (Roch Hachana 18b). Il est bien connu que ce péché est fréquent chez les femmes et les personnes ignorantes ; chacun devra donc être vigilant de ne pas utiliser dans ses lettres des expressions indignes ou susceptibles d’entraîner un manque de respect. C’est une faute extrêmement grave. Il est dit à ce propos : « Car ceux qui Me glorifient, Je les glorifierai ; et ceux qui Me méprisent seront méprisés. » Il est donc bon de faire disparaître les lettres profanes de manière honorable, en les brûlant. Toutefois, si l’on sait que le Nom divin y est écrit, il est interdit de les brûler ; on devra découper les parties contenant le Nom et les enterrer avec respect. Et qu’une bonne bénédiction repose sur celui qui agit ainsi. Amen, amen. Fin des lois relatives aux juges, avec l’aide de Dieu.
 
 
 ###### Arukh HaShulchan, Choshen Mishpat 28:1
@@ -27428,5 +27419,45 @@ De nombreux grands sages ont crié comme des grues à propos de ceux qui mention
 
 
 אם כופר הלוה ואומר שאין זו חתימתו ומזוייף הוא צריך לקיימו בב"ד וכתב הטור בשם רב שרירא גאון דמקיימין אותה ע"פ עדים שיעידו בב"ד שהוא כתב ידו אבל אם קיימוהו משני שטרות או משתי כתובות לא כיון דקיום שטרות מדרבנן היכא דאיתמר איתמר היכא דלא איתמר לא איתמר והטור השיג עליו וכתב שאין לחלק בין קיום דהכא לשארי קיומים עכ"ל וי"א דדעת הגאון הוא דרק בקיום עדים הקילו חז"ל בכמה מיני קיומים כמ"ש בסי' מ"ו משום דמן התורה עדים החתומים על השטר כמי שנחקרה עדותן בב"ד ורבנן הוא דאצרכו קיום אבל חתימת הלוה עצמו צריך קיום מן התורה לפיכך צריך קיום גמור ע"פ העדאת עדים שהוא כת"י [ב"ח וש"ך] ולפי הטעמים שכתבנו שם אין לחלק בזה ולי נראה דדעת הגאון הוא דכשהבע"ד טוען מזוייף הוא צריך קיום מן התורה וכמ"ש שם די"א כן ע"ש וגדולי האחרונים הסכימו לסברא זו [ב"ש אה"ע סי' מ"ב ואו"ת בסי' מ"ו] ולפ"ז אם אין הלוה טוען מזוייף וגובין מיתומים כגון שהוא תוך זמנו מקיימים אותו כשארי קיומים [שם] וכשהעידו עדים על חתימתו הוחזק כפרן ומשלם ואינו נאמן לומר פרעתי אפילו לא כפר בההלואה רק שטוען שההלואה אמת והשטר שקר ג"כ הוחזק כפרן [נה"מ] ואם לא נתקיימה חתימתו וטוען שלא לוה כלל נשבע היסת ונפטר ואפילו יש בשטר נאמנות צריך קיום דמה מועיל הנאמנות כיון שטוען מזוייף הוא:
+
+
+###### Arukh HaShulchan, Choshen Mishpat 69:3
+
+[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:3](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:3)
+
+
+ואם טוען ואומר אמת חתימתי הוא אבל מעולם לא לויתי ממנו ונזכרתי שחתמתי שמי בסוף הנייר ושכחתי שביכולת לבא קלקול מזה ואפשר שמצא זה הנייר וכתב עליו שט"ח למעלה מחתימתי נאמן בשבועת היסת במיגו דאי בעי אמר פרעתי ולפ"ז אם הוא בתוך הזמן שאינו נאמן לומר פרעתי כמ"ש בסי' ע"ח אינו נאמן גם בטענה זו [נ"ל] וגם אינו נאמן בטענה זו אפילו אחר זמנו רק כשטוען טענת וודאי שלא לוה ממנו ולא חתם א"ע על הלואה זו אבל אם טוען טענת שמא כגון שאומר כמדומה לי שאיני זוכר כלל מהלואה זו ומסתמא לא לויתי ממנו ואולי יש איזה סיבה בחתימה זו חייב לשלם דאין ספיקו מוציא מידי וודאי חתימתו אך יכול להשביע להמלוה כפי ראות עיני ב"ד וכן נאמן לומר אמנה היתה ביני לבינו שהאמנתי לו שלא יתבע ממני ג"כ נאמן כשיש לו מיגו דפרעתי וכמ"ש אבל אינו נאמן לומר שהכין השטר ללות בו ונפל ממנו ומצאו זה דלנפילה כזו שהוא יאבדנו וזה המלוה עצמו ימצאנו לא חיישינן אפילו כשיש לו מיגו דפרעתי דהוה מילתא דלא שכיחא כלל ועוד דמסתמא מיד כשנכתב נמסר להמלוה דאין דרך לכתוב שט"ח על עצמו כשאין ההלואה מוכן ומזומן [ע' ש"ך ונה"מ] וכל טענות אלו אין טוענין ב"ד בעדו אא"כ טוען הוא בעצמו:
+
+
+###### Arukh HaShulchan, Choshen Mishpat 69:4
+
+[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:4](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:4)
+
+
+אין חילוק בכת"י בין שכתב בעצמו אני פלוני הבא על החתום או אני הח"מ מודה שאני חייב לפלוני מנה וחתם שמו למטה ובין שכל השטר כתוב בכתב ידי אחר והוא חתם א"ע למטה וכן אם כל השטר בשיטה אחת שבראש השיטה כתוב אני הח"מ חייב לפלוני מנה וחתם א"ע בסוף השיטה כשר [ש"ך] וכן אם לא חתם א"ע למטה כלל אלא כתב אני פב"פ חייב לפלוני או לכל מוכ"ז מנה אלא שבזה יש חילוק שכשחתם למטה אפילו כל השטר הוא מכת"י אחר הוה שטרא מעליא אבל כשחתם למעלה ולא למטה צריך שיהא כל השטר בכתב ידו ולא סגי במה שחתם שמו בראש הנייר מפני דאין אדם נזהר מלחתום שמו בראש הנייר וחיישינן שמא מצאו זה וכתב שטר תחתיו ובזה אפילו לא טען טענינן בעדו מפני שאין דרך שטר כן ולכן מצרכינן שיהא כל השטר בכתב ידו של הלוה ואם השטר נכתב בשיטה אחת וחת"י בשיטה שנייה או שהשטר וחת"י בשיטה אחת וכשר אפילו כשהשטר אינו מכתב ידו וטוען הלוה שהיה חתום בעד על שט"ח של אחר וזה התובע חתך כל השטר ובריוח שבין השטר לעד כתב שט"ח עליו טענתו טענה ונשבע היסת ונפטר אבל אנן לא טענינן ליה טענה זו:
+
+
+###### Arukh HaShulchan, Choshen Mishpat 69:5
+
+[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:5](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:5)
+
+
+כתב רבינו הב"י דאפילו לא כתב שמו כלל אלא שכתב אני חייב לפלוני כך וכך כיון שהוא כתב ידו חייב לפיכך הפתקות ששותפין מוציאין זה על זה הואיל שהוא כתב ידם אפילו אין בו שם כלל אלא שכתוב קבלתי ביום פלוני מעסק השותפות כך וכך גובין בו מבני חורין ואינו נאמן לומר להד"ם עכ"ל ויש חולקין בזה דוודאי שותפים מנהגן כן הוא אבל בשט"ח כיון שאין מנהג העולם כן איך נוציא ממון בזה והרי יכול לטעון שלטופס בעלמא כתבו ולא לשם שטר [ש"ך] וכן הסכימו האחרונים ויראה לי דאם לא טען בעצמו טענה זו אנן לא טענינן ליה אלא הב"ד אומרים לו והלא כתב ידך הוא אם משיב שלטופס בעלמא כתבו נשבע היסת ופוטרין אותו ואם לא טען אומרים לו שצריך לשלם ויכול להשביע להתובע שמגיע לו כך וכך:
+
+
+###### Arukh HaShulchan, Choshen Mishpat 69:6
+
+[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:6](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:6)
+
+
+שטר בחת"י הלוה ועדים ג"כ חתומים בו אם אין העדים מעידים על גוף ההלואה אלא מעידים שזו היא חתימתו אין לו דין שטר בעדים אבל כשעדים מעידים על גוף המעשה שכותבים אנחנו מעידים שפלוני לוה מפלוני ובפנינו חתם הלוה א"ע יש לזה כל דין שטר ואינו נאמן לומר פרעתי וגובה ממשועבדים ואפילו כשכל השטר הוא לשון של הלוה שכתוב בו מודה אני הח"מ ולא לשון עדים מ"מ כיון שהעדים חתמו א"ע על גוף המעשה יש לזה כל דין מלוה בשטר בעדים:
+
+
+###### Arukh HaShulchan, Choshen Mishpat 69:7
+
+[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:7](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:7)
+
+
+כתב רבינו הב"י פנקס שחתמו עליו בעלי הדברים והחתימו עד אחד עמהם אינו נאמן לומר פרעתי כל זמן שהפנקס ביד חבירו עכ"ל ויש חולקין בזה דלפי הטעם שנתבאר בסעי' א' דכל שהשטר בלא עדים לא חשש להניחו בידו א"כ גם בפנקס זה לא חשש להניחו בידו כיון שאינו גובה בו ממשועבדים ודיעה ראשונה סוברת דהטעם מה שנאמן לומר פרעתי בשטר בכתב ידו הוא מפני שיכול לומר כיון שאין עדים על השטר שכחתי עליו וטעם זה לא שייך בפנקס תמידי אבל באמת עיקר הטעם היא כמ"ש [ש"ך] אמנם העיקר תלוי לפי ראות עיני הדיינים ולפי המנהג דיש לפעמים ששותפים עושים פנקס לכתחלה לכתוב שם קבלות כל אחד ואחד וכיון שעשוי לכך מתחלה הוה ראיה גמורה וכן יש סוחרים וחנונים שנותנים סחורה בהקפה ויש להם פנקס שמקבל הסחורה כותב בהפנקס בכת"י קבלתי כך וכך סחורה וכשמשלם מוחק מן הפנקס פנקס כזה וודאי דהוה ראיה גמורה וכיוצא בזה צריכים הדיינים להבין דרכי המסחור וערך הבע"ד לפי אמונתם ועשרם ותהיה אז ביכולתם להוציא הדין לאמיתו ואם אין ביכולת לברר זאת ע"פ הבנתם ישבע הנתבע היסת ויפטר:
 
 

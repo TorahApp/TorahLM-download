@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Berakhah Meshuleshet, Warsaw, 1863. (Segments: 634, License: Public Domain)
 
-Version (En): Sefaria Community Translation; [fr] (Segments: 5)
+Version (En): Sefaria Community Translation (Segments: 3)
 
 
 ## Daf 2a
@@ -3956,18 +3956,12 @@ And the halakha follows the Sages regarding ha-motzi ("who brings forth"). This 
 **הני סיגלי.** פירוש עשבים רכים בעלי ריח בגופן מברכין עלייהו בורא עשבי בשמים. נרקום דגינוניתא, פירוש עשבים בעלי ריח והם קשים מברכין עלייהו בורא עצי בשמים. דדברא, שהן רכים בורא עשבי בשמים אבל בפרחים בין בשל אילן בין בשל עשבים בכולהו מברכין בריחן ברוך שנתן ריח טוב בפירות כדכתיבנא לעיל:
 
 
-Ces sigli (סיגלי) – ce sont des herbes tendres qui ont une odeur corporelle – on récite sur elles la bénédiction « qui crée des herbes odoriférantes » (boré isbé besamim). Le narkom de ginonita – ce sont des herbes odorantes mais dures – on récite sur elles la bénédiction « qui crée des arbres odoriférants » (boré atsé besamim). Le d’davra – qui est tendre – on récite dessus boré isbé besamim. Mais pour les fleurs, qu’elles poussent sur un arbre ou sur une herbe, dans tous les cas, on récite sur leur parfum la bénédiction « Béni soit Celui qui a donné une bonne odeur aux fruits » (Baroukh shenatan reach tov baferot), comme nous l’avons écrit plus haut :
-
-
 ###### Ritva on Berakhot 43b:3
 
 [https://torahapp.org/share/book/Ritva%20on%20Berakhot/r/43b:3](https://torahapp.org/share/book/Ritva%20on%20Berakhot/r/43b:3)
 
 
 **האי מאן דמורח באתרוגא או בחבושא מברך ברוך שנתן ריח טוב בפירות.** פירוש ואעפ"י שעקרן לאכילה ולא עביד לריחא כיון שמתכוין להריח מברך, הא בשאינו מתכוין להריח אעפ"י שמריח ונהנה אינו מברך אלא במידי דעביד לריחא כדמוכח לקמן:
-
-
-Celui qui sent un étrog ou une pomme de coing récite : Baroukh shenatan reach tov baferot. C’est-à-dire : bien que leur usage principal soit pour la consommation et qu’ils ne soient pas faits pour le parfum, puisque l’on a l’intention de les sentir, on récite la bénédiction. Mais si l’on n’a pas l’intention de sentir, même si on perçoit et profite de l’odeur, on ne récite pas de bénédiction – sauf dans le cas d’une chose faite spécifiquement pour le parfum, comme cela sera démontré plus loin.
 
 
 ###### Ritva on Berakhot 43b:4

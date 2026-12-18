@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Kol HaTor: Chapter 3 (Segments: 228)
 
-Version (En): Kol HaTor (Segments: 217)
+Version (En): Kol HaTor; Kol HaTor : Chapter 3 (Segments: 217)
 
 
 ## Chapter 1

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Arukh HaShulchan, Yoreh De'ah -- Wikisource (Segments: 25265, License: CC-BY-SA)
 
-Version (En): Sefaria Community Translation; Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975; Wikisource; YU Torah miTzion Beit Midrash; [fr] (Segments: 276)
+Version (En): Sefaria Community Translation; Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975; Wikisource; YU Torah miTzion Beit Midrash (Segments: 273)
 
 # Arukh HaShulchan — part 2 of 8
 

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Seder HaChachamim. Oxford, 1888 (Segments: 154, License: Public Domain)
 
-Version (En): Sefaria Community Translation; French translation by Léo Landau, Anvers, 1904 [fr] (Segments: 154)
+Version (En): Sefaria Community Translation (Segments: 150)
 
 
 ## Question 1
@@ -29,24 +29,12 @@ Version (En): Sefaria Community Translation; French translation by Léo Landau, 
 וששאלתם כיצד נכתבה המשנה אם אנשי כנסת הגדולה התחילו לכתבה וכתבו מקצתה חכמי כל דור ודור עד שבא רבי וחתמה. הרי רוב סתמא היא וסתם מתניתין ר' מאיר היא. ורוב חכמי התלמוד ששמותם מפורשין בה ר' מאיר ור' יהודה ור' יוסי ור' שמעון כולם תלמידי ר' עקיבא הוו. והכללות שלמדנו רז"ל בתלמוד הלכה כר' עקיבא מחבירו וכר' יוסי מחביריו וכר' מחבירו וכולן היו בסוף בית שני: ומאי טעמא שבקו רבנן קמאי רובא לבתראי וכל שכן אם לא נכתב כלום [מן המשנה] עד סוף ימיו של רבי: ועוד אם סדור הסדרים מסודר כהוגן סדר המסכתות מה טעם עשו בזה הענין. מה טעם הקדימו יומא לשקלים וסוכה ליום טוב ושתיהן לראש השנה וכן כל מסכתא שלא נסדרה עם חבירתה בענין: ותו התוספתא ששמענו שר' חייא כתבה לאחר חתימת המשנה נכתבה או בזמן אחד עמה. ומה ראה ר' חייא לכתבה. אם עשה בה תוספת דברים שהן מפרשין את עניני המשנה אמאי הניחן רבי ולא כתבן והלא משם חכמי המשנה (הם) אמורין: וכן הברייתות כיצד נכתבו. וכן התלמוד כיצד נכתב. וכן רבנן סבוראי כיצד נסדרו אחרי רבינא ומי מלך אחריהם וכמה שנים מלכו מאותו הזמן ועד עכשיו:
 
 
-Vous avez demandé : de quelle manière la Mischna a-t-elle été écrite ? Les savants de la grande synagogue ont-ils commencé à l’écrire et leurs successeurs jusqu’à Rabbi qui l’a clôturée, l’ont-ils continuée ; la plus grande partie de la Mischna est anonyme, une Mischna anonyme provient cependant de R. Méir, la plupart des docteurs qui y sont mentionnés, R. Méir, R. Juda, R. José et R. Simon, étaient tous des disciples de R. Aqiba ; nos maîtres de sainte mémoire nous ont enseigné cependant comme règles du Talmud : la Halakha est décidée d’après R. Aqiba contre l’avis d’un seul docteur, d’après R. José même contre l’avis de plusieurs et d’après Rabbi contre un seul adversaire¹, mais tous ceux-là vécurent seulement à la fin du deuxième Temple, pourquoi donc les anciens savants ont-ils laissé la plus grande partie de ce travail à faire à leurs successeurs ? La question devient plus grave encore, si [de la Mischna] rien n’a été écrit jusqu’à la fin de l’époque de Rabbi. Ensuite, si l’on classe les Sédarim dans l’ordre qui leur convient, pourquoi les traités ont-ils été disposés de cette manière : pourquoi Jôma précède-t-il Scheqalim, Soucca Jom Tob et tous deux Rôsch ha-Schana ? de même pour chaque traité, qui n’a pas été rangé suivant l’ordre qui lui convient ? Puis, la Thosephta dont nous avons appris que R. Chiyya est l’auteur, a-t-elle été écrite après la clôture de la Mischna ou en même temps que celle-ci ? Qu’est-ce qui a déterminé R. Chiyya, à l’écrire ? A-t-il fourni par là un commentaire de la Mischna ? Pourquoi Rabbi a-t-il négligé de l’écrire lui-même, puisqu’elle provient cependant des docteurs de la Mischna ? Comment les Baraïthoth et le Talmud ont-ils été écrits ? Quel est ensuite l’ordre successif des Saboraïm après Rabina ? Qui fonctionna après eux et pendant combien de temps fonctionnèrent-ils depuis cette époque à ce jour ?
-
-footnotes:
-¹ Eroubin, 46.
-
-
 ###### Epistle of Rav Sherira Gaon 1:2
 
 [https://torahapp.org/share/book/Epistle%20of%20Rav%20Sherira%20Gaon/r/1:2](https://torahapp.org/share/book/Epistle%20of%20Rav%20Sherira%20Gaon/r/1:2)
 
 
 **תשובה:** הכין חזינא דודאי שיתא סדרי משנה (כולהון) רבינו הקדוש תרצינון כי היכי דגרסי להו הלכתא דבתר הלכתא אין להוסיף ואין לגרוע. והכי אמרינן בגמרא דיבמות בפ' הבא על יבמתו מתני' אימת איתקין ביומי ר'.
-
-
-RÉPONSE. Ainsi nous avons vu que sans aucun doute notre Saint Maître a rédigé (toutes) les six parties de la Mischna, comme on les a enseignées, Halakha après Halakha, sans y ajouter ni retrancher quelque chose. Ainsi, nous voyons aussi dans la Guemara Jebamoth² au chapitre הבא על יבמתו : «  Quand la Mischna fut-elle rédigée ? au temps de Rabbi  ».
-
-footnotes:
-² 64b.
 
 
 ###### Epistle of Rav Sherira Gaon 1:3
@@ -57,24 +45,12 @@ footnotes:
 ודקא אמריתו מאי טעמא שבקו (רבנן) קמאי רובא לבתראי לא שבקו (להון) קמאי רובא לבתראי אלא כולהון בתראי מילי דקמאי גרסין וטעמיהון מתנו. דהא הילל הזקן כשמינוהו בני בתירא נשיא עליהן הכי קאמר להו מי גרם לכם שאהיה נשיא עליכם עצלות שהיתה בכם שלא שמשתם שני גדולי הדור שמעיה ואבטליון.
 
 
-La question, pourquoi les anciens (docteurs) ont laissé la majeure partie à faire à leurs successeurs, n’est nullement exacte. En réalité les anciens n’ont pas laissé la majeure partie à leurs successeurs, mais tous ceux-ci enseignèrent seulement les doctrines de leurs prédécesseurs en y ajoutant les principes de celles-ci. Car le savant Hillel disait aux Bené Bethyra quand ils l’élurent Nassi³ : Qu’est-ce qui a donné lieu à ce que je devins votre Nassi ? Votre inertie, puisque vous n’êtes pas restés en relations avec les deux grands docteurs du siècle, Schemaya et Abtalyon.
-
-footnotes:
-³ Pessahim, 66a.
-
-
 ###### Epistle of Rav Sherira Gaon 1:4
 
 [https://torahapp.org/share/book/Epistle%20of%20Rav%20Sherira%20Gaon/r/1:4](https://torahapp.org/share/book/Epistle%20of%20Rav%20Sherira%20Gaon/r/1:4)
 
 
 והכי הויא מילתא דראשונים לא איתידעו שמהתהון אלא [שמותן] של נשיאים ושל אבות ב"ד בלבד משום דלא הוה מחלוקת ביניהון אלא כל טעמי דאורייתא הוו ידעין להון ידיעה ברורה. ותלמודא נמי הוה ידיע להון ידיעה ברורה והוו הוויי ודקדוקי במשנתם על כל דבר ודבר דהא תנו רבנן בפ' יש נוחלין שמונים תלמידים היו לו להלל הזקן שלשים מהם ראויין שתשרה שכינה עליהן כמשה רבנו ושלשים מהן ראויים שתעמוד להן חמה כיהושע בן נון ועשרים בינוניים. גדול שבכולן יונתן בן עוזיאל קטון שבכולן רבן יוחנן בן זכאי. אמרו עליו על רבן יוחנן בן זכאי שלא הניח לא מקרא ולא משנה ולא תלמוד לא הלכות ולא הגדות דקדודי תורה ודקדוקי סופרים קלים וחמורים וגזרות שוות תקופות וגימטריאות ומשלי כובסים ומשלי שועלים שיחת דקלים שיחת שדים שיחת מלאכי השרת דבר גדול ודבר קטון. דבר גדול מעשה מרכבה דבר קטון הויא דאביי ורבא. להודיעך דאפי' הוייא דאביי ורבא לאו מדעתייהו הוו אלא כולהו נהירן לראשונים.
-
-
-Ainsi, chez les anciens c’était l’usage de ne pas publier leurs noms, sauf ceux [les noms] des Président et Vice-Président du Sanhédrin, parce que parmi eux, il n’y avait pas de controverse, tous connaissant à fond les règles de même que le Talmud, ils ont dans leur étude soutenu des thèses et fait des recherches sur chaque mot. Car les Rabbins enseignaient au chapitre יש נוחלין⁴: Hillel, le savant avait 80 disciples ; trente parmi eux auraient été dignes que la Schechina reposât sur eux comme sur Moïse, 30 autres auraient été dignes que le soleil s’arrêtât à leur ordre comme à l’ordre de Josué, fils de Noun, et les 20 qui restaient étaient de mérite moyen. Le plus important de tous était Jonathan ben Ouziél, le moins important Rabban Jochanan ben Zaccaï. On rapporte de R. Jochanan ben Zaccaï qu’il n’avait négligé d’étudier ni un passage de la Bible, de la Mischna, ni du Talmud, pas un écrit des Halakhoth, de l’Agada, ni une recherche de Rabbins, pas une des conclusions *a minori ad maius*, par analogie, pas un calcul solaire ni lunaire, pas une fable des blanchisseurs ni des renards, ni le langage des arbres, des démons ou des anges ni «  une grande chose  », c’est la Théosophie ni «  une petite chose  », ce sont les thèses d’Abayi et de Rabba. Cela prouve que même les thèses dénommées d’après Abayi et Rabba ne provenaient pas d’eux mais appartenaient toutes ensemble à de plus anciens.
-
-footnotes:
-⁴ Baba Bathra, 134a.
 
 
 ###### Epistle of Rav Sherira Gaon 1:5

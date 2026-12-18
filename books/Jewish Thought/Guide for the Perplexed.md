@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Makbili Edition, Mif'al Mishneh Torah, 2024 (Segments: 1473, License: unknown)
 
-Version (En): Guide des égarés, trans. by Salomon Munk, Paris, 1856 [fr] (Segments: 1454)
+Version (En): Guide for the Perplexed, English Translation, Friedlander (1903) (Segments: 1450)
 
 
 ## Introduction of Ibn Tibon
@@ -7544,10 +7544,6 @@ Having thus discussed the arguments of the Mutakallemim, we shall now proceed to
 נשלם חלק זה הראשון, ואחריו יבוא החלק השני, בפרק שתחילתו: "ההנחות הדרושות".
 
 
-FIN DE LA PREMIÈRE PARTIE 
-DU GUIDE DES ÉGARÉS.
-
-
 
 ## Part 2
 
@@ -7560,9 +7556,6 @@ DU GUIDE DES ÉGARÉS.
 
 
 בְּשֵׁם יי אֵל עוֹלָם (בראשית כא,לג)
-
-
-AU NOM DE L’ÉTERNEL DIEU DE L’UNIVERS
 
 
 ###### Guide for the Perplexed, Part 2, Introduction 2
@@ -13018,10 +13011,6 @@ This is the conclusion of the treatise on Prophecy, its allegories and language.
 
 
 נשלם חלק זה השני, ואחריו תבוא בחלק השלישי הקדמה.
-
-
-FIN DE LA DEUXIÈME PARTIE 
-DU GUIDE DES ÉGARÉS.
 
 
 
@@ -19590,7 +19579,4 @@ God is near to all who call Him, if they call Him in truth, and turn to Him. He 
 
 
 נשלם החלק השלישי בעזרת האלוה ובהישלמו נשלם מורה הנבוכים:
-
-
-FIN DE LA TROISIÈME ET DERNIÈRE PARTIE DU *GUIDE DES ÉGARÉS*.
 

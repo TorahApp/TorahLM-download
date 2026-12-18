@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He):  Shaliehsaboo Edition (Segments: 3380, License: CC0)
 
-Version (En): Sefaria Community Translation; Publicado em 5784, Saymon Pires da Silva [pt]; Wikipedia, by Musashiaharon; Koren Jerusalem Bible (Segments: 1095)
+Version (En): Sefaria Community Translation; Wikipedia, by Musashiaharon; Koren Jerusalem Bible; Tanakh: The Holy Scriptures, published by JPS (Segments: 683)
 
 
 ## Preparatory Prayers
@@ -475,9 +475,6 @@ Please L·rd, Our G·d and G·d of Our Fathers – Let Our Prayer come before Yo
 **מַה־נֹּאמַר** לְפָנֶיךָ יוֹשֵׁב מָרוֹם, וּמַה־נְסַפֵּר לְפָנֶיךָ שׁוֹכֵן שְׁחָקִים, הֲלֹא כָּל־הַנִּסְתָּרוֹת וְהַנִּגְלוֹת אַתָּה יוֹדֵעַ, אַתָּה יוֹדֵעַ רָזֵי עוֹלָם, וְתַעֲלוּמוֹת סִתְרֵי כָּל־חָי, אַתָּה חוֹפֵשׂ כָּל־חַדְרֵי בָטֶן, רוֹאֶה כְלָיוֹת וְלֵב, אֵין דָּבָר נֶעְלָם מִמְּךָּ, וְאֵין נִסְתָּר מִנֶּגֶד עֵינֶיךָ: יְהִי רָצוֹן מִלְּפָנֶיךָ, יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, שֶתִמְחוֹל לָנוּ אֶת־כָּל־חַטְּאוֹתֵינוּ, וּתְכַפֵּר לָנוּ אֶת־כָּל־עֲוֹנוֹתֵינוּ, וְתִמְחוֹל וְתִסְלַח לְכָל־פְּשָׁעֵינוּ:
 
 
-Mah-nomar lefanecha yoshev marom, u’mah-nesaper lefanecha shochêin shechakim? Halo chol-hanistarot v’haniglot atah yodea, atah yodea razei olam, v’ta’alumot siteri chol-chai, atah chofer chol-chadrei beten, roêh chelavot v’lev, ein davar ne’elam mimmecha, v’ein nistar mineged einecha. Yehi ratzon milfanecha, Adonai Eloheinu v’Elohei avoteinu, shetimchol lanu et-kol-chatateinu, utchapeir lanu et-kol-avonoteinu, v’timchol v’tislah l’chol-pesha’einu.
-
-
 
 ### Tikkun Rachel
 
@@ -487,9 +484,6 @@ Mah-nomar lefanecha yoshev marom, u’mah-nesaper lefanecha shochêin shechakim?
 
 
 **תיקון רחל**
-
-
-Tikum Rachel(Correção de Raquel)
 
 
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Rachel 2
@@ -511,18 +505,12 @@ By the rivers (Psalm 137) of Bavel, there we sat down, yea, we wept, when we rem
 **מִזְמ֗וֹר** לְאָ֫סָ֥ף אֱֽלֹהִ֡ים בָּ֤אוּ גוֹיִ֨ם ׀ בְּֽנַחֲלָתֶ֗ךָ טִ֭מְּאוּ אֶת־הֵיכַ֣ל קׇדְשֶׁ֑ךָ שָׂ֖מוּ אֶת־יְרֽוּשָׁלַ֣‍ִם לְעִיִּֽים׃ נָתְנ֡וּ אֶת־נִבְלַ֬ת עֲבָדֶ֗יךָ מַ֭אֲכָל לְע֣וֹף הַשָּׁמָ֑יִם בְּשַׂ֥ר חֲ֝סִידֶ֗יךָ לְחַיְתוֹ־אָֽרֶץ׃ שָׁפְכ֬וּ דָמָ֨ם ׀ כַּמַּ֗יִם סְֽבִ֘יב֤וֹת יְֽרוּשָׁלָ֗‍ִם וְאֵ֣ין קוֹבֵֽר׃ הָיִ֣ינוּ חֶ֭רְפָּה לִשְׁכֵנֵ֑ינוּ לַ֥עַג וָ֝קֶ֗לֶס לִסְבִיבוֹתֵֽינוּ׃ עַד־מָ֣ה יְ֭הֹוָה תֶּאֱנַ֣ף לָנֶ֑צַח תִּבְעַ֥ר כְּמוֹ־אֵ֗֝שׁ קִנְאָתֶֽךָ׃ שְׁפֹ֤ךְ חֲמָתְךָ֗ אֶֽל־הַגּוֹיִם֮ אֲשֶׁ֢ר לֹא־יְדָ֫ע֥וּךָ וְעַ֥ל מַמְלָכ֑וֹת אֲשֶׁ֥ר בְּ֝שִׁמְךָ֗ לֹ֣א קָרָֽאוּ׃ כִּ֭י אָכַ֣ל אֶֽת־יַעֲקֹ֑ב וְֽאֶת־נָוֵ֥הוּ הֵשַֽׁמּוּ׃ אַֽל־תִּזְכׇּר־לָנוּ֮ עֲוֺנֹ֢ת רִאשֹׁ֫נִ֥ים מַ֭הֵר יְקַדְּמ֣וּנוּ רַחֲמֶ֑יךָ כִּ֖י דַלּ֣וֹנוּ מְאֹֽד׃ עׇזְרֵ֤נוּ ׀ אֱלֹ֘הֵ֤י יִשְׁעֵ֗נוּ עַֽל־דְּבַ֥ר כְּבֽוֹד־שְׁמֶ֑ךָ וְהַצִּילֵ֥נוּ וְכַפֵּ֥ר עַל־חַ֝טֹּאתֵ֗ינוּ לְמַ֣עַן שְׁמֶֽךָ׃ לָ֤מָּה ׀ יֹאמְר֣וּ הַגּוֹיִם֮ אַיֵּ֢ה אֱֽלֹהֵ֫יהֶ֥ם יִוָּדַ֣ע בַּגֹּיִ֣ים לְעֵינֵ֑ינוּ נִ֝קְמַ֗ת דַּֽם־עֲבָדֶ֥יךָ הַשָּׁפֽוּךְ׃ תָּ֤ב֣וֹא לְפָנֶיךָ֮ אֶנְקַ֢ת אָ֫סִ֥יר כְּגֹ֥דֶל זְרוֹעֲךָ֑ ה֝וֹתֵ֗ר בְּנֵ֣י תְמוּתָֽה׃ וְהָ֘שֵׁ֤ב לִשְׁכֵנֵ֣ינוּ שִׁ֭בְעָתַיִם אֶל־חֵיקָ֑ם חֶרְפָּ֘תָ֤ם אֲשֶׁ֖ר חֵרְפ֣וּךָ אֲדֹנָֽי׃ וַאֲנַ֤חְנוּ עַמְּךָ֨ ׀ וְצֹ֥אן מַרְעִיתֶךָ֮ נ֤וֹדֶ֥ה לְּךָ֗ לְע֫וֹלָ֥ם לְד֥וֹר וָדֹ֑ר נְ֝סַפֵּ֗ר תְּהִלָּתֶֽךָ׃
 
 
-Mizmor leAsaf: Elohim, ba'u goyim benachalatecha tim'u et heichal kodshecha samu et Yerushalayim leiei. Natnu et nevlat avadecha ma'achal leof hashamayim, besar chasidecha lechayat ha'aretz. Shafchu damam kamayim svivot Yerushalayim ve'ein kover. Hayinu cherpa lishcheneinu, laag vakeles lisvivoteinu. Ad matai Adonai te'anaf l'anetzach? Tivaer kemo eish kinat'cha. Shfoch chamatecha el hagoyim asher lo yedauchah ve'al mamlechot asher beshimcha lo karau. Ki achal et Yaakov ve'et navehu hashamu. Al tizkor lanu avonot rishonim, mahaer yekadmuna rachameicha ki dalnu meod. Ozerênu Elohei yisheinu al davar kavod shimcha vehatzileinu vechapeir al chatoteinu lema'an shimcha. Lamah yomru hagoyim: "Ayei Eloheihem?" Yivada bagoyim le'eineinu nekamat dam avadecha hashafuch. Tavo lefanêcha enkat asir, kegodel zeroa'echa hoter benei temutah. Vehashiv lishcheneinu shivatayim el cheikam cherpatam asher cherfucah Adonai. Vanachnu amecha vetzon mar'itecha nodeh lach le'olam ledor vador nesapper tehilatecha.
-
-
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Rachel 4
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Rachel/r/4](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Rachel/r/4)
 
 
 **זְכֹ֤ר**יְהֹוָה֙ מֶֽה־הָ֣יָה לָ֔נוּ הביט [הַבִּ֖יטָה] וּרְאֵ֥ה אֶת־חֶרְפָּתֵֽנוּ׃ נַחֲלָתֵ֙נוּ֙ נֶֽהֶפְכָ֣ה לְזָרִ֔ים בָּתֵּ֖ינוּ לְנׇכְרִֽים׃ יְתוֹמִ֤ים הָיִ֙ינוּ֙ אין [וְאֵ֣ין] אָ֔ב אִמֹּתֵ֖ינוּ כְּאַלְמָנֽוֹת׃ מֵימֵ֙ינוּ֙ בְּכֶ֣סֶף שָׁתִ֔ינוּ עֵצֵ֖ינוּ בִּמְחִ֥יר יָבֹֽאוּ׃ עַ֤ל צַוָּארֵ֙נוּ֙ נִרְדָּ֔פְנוּ יָגַ֖עְנוּ לא [וְלֹ֥א] הֽוּנַֽח־לָֽנוּ׃ מִצְרַ֙יִם֙ נָתַ֣נּוּ יָ֔ד אַשּׁ֖וּר לִשְׂבֹּ֥עַֽ לָֽחֶם׃ אֲבֹתֵ֤ינוּ חָֽטְאוּ֙ אינם [וְאֵינָ֔ם] אנחנו [וַאֲנַ֖חְנוּ] עֲוֺנֹתֵיהֶ֥ם סָבָֽלְנוּ׃ עֲבָדִים֙ מָ֣שְׁלוּ בָ֔נוּ פֹּרֵ֖ק אֵ֥ין מִיָּדָֽם׃ בְּנַפְשֵׁ֙נוּ֙ נָבִ֣יא לַחְמֵ֔נוּ מִפְּנֵ֖י חֶ֥רֶב הַמִּדְבָּֽר׃ עוֹרֵ֙נוּ֙ כְּתַנּ֣וּר נִכְמָ֔רוּ מִפְּנֵ֖י זַלְעֲפ֥וֹת רָעָֽב׃ נָשִׁים֙ בְּצִיּ֣וֹן עִנּ֔וּ בְּתֻלֹ֖ת בְּעָרֵ֥י יְהוּדָֽה׃ שָׂרִים֙ בְּיָדָ֣ם נִתְל֔וּ פְּנֵ֥י זְקֵנִ֖ים לֹ֥א נֶהְדָּֽרוּ׃ בַּחוּרִים֙ טְח֣וֹן נָשָׂ֔אוּ וּנְעָרִ֖ים בָּעֵ֥ץ כָּשָֽׁלוּ׃ זְקֵנִים֙ מִשַּׁ֣עַר שָׁבָ֔תוּ בַּחוּרִ֖ים מִנְּגִינָתָֽם׃ שָׁבַת֙ מְשׂ֣וֹשׂ לִבֵּ֔נוּ נֶהְפַּ֥ךְ לְאֵ֖בֶל מְחֹלֵֽנוּ׃ נָֽפְלָה֙ עֲטֶ֣רֶת רֹאשֵׁ֔נוּ אֽוֹי־נָ֥א לָ֖נוּ כִּ֥י חָטָֽאנוּ׃ עַל־זֶ֗ה הָיָ֤ה דָוֶה֙ לִבֵּ֔נוּ עַל־אֵ֖לֶּה חָשְׁכ֥וּ עֵינֵֽינוּ׃ עַ֤ל הַר־צִיּוֹן֙ שֶׁשָּׁמֵ֔ם שׁוּעָלִ֖ים הִלְּכוּ־בֽוֹ׃ אַתָּ֤ה יְהֹוָה֙ לְעוֹלָ֣ם תֵּשֵׁ֔ב כִּסְאֲךָ֖ לְד֥וֹר וָדֽוֹר׃ לָ֤מָּה לָנֶ֙צַח֙ תִּשְׁכָּחֵ֔נוּ תַּֽעַזְבֵ֖נוּ לְאֹ֥רֶךְ יָמִֽים׃ הֲשִׁיבֵ֨נוּ יְהֹוָ֤ה ׀ אֵלֶ֙יךָ֙ ונשוב [וְֽנָשׁ֔וּבָה] חַדֵּ֥שׁ יָמֵ֖ינוּ כְּקֶֽדֶם׃ כִּ֚י אִם־מָאֹ֣ס מְאַסְתָּ֔נוּ קָצַ֥פְתָּ עָלֵ֖ינוּ עַד־מְאֹֽד׃ הֲשִׁיבֵ֨נוּ יְהֹוָ֤ה ׀ אֵלֶ֙יךָ֙ ונשוב [וְֽנָשׁ֔וּבָה] חַדֵּ֥שׁ יָמֵ֖ינוּ כְּקֶֽדֶם׃
-
-
-Zchor Adonai meh haya lanu, habet ureh et cherpateinu. Nachalateinu nehafchah lezarim, batteinu lenochrim. Yatomim hayinu ve'ein av, imoteinu ke'almanot. Meimeinu bechesef shat'inu, etzeinu bemechir yavo'u. Al tzavareinu nirdafnu, yaga'nu velo hunach lanu. Mitzrayim natnu yad, Ashur lisseva lechem. Avoteinu chat'u ve'einam, vanachnu avonoteihem sabalnu. Avadim mashlu vanu, porek ein miyadam. Benafshenu navim lachmeinu mipnei cherev hamidbar. Orênu ketanur nichmaru mipnei zalafot ra'av. Nashim betziyon inu, betulot be'arei Yehudah. Sarim beyadam nitlu, penei zekenim lo nehedaru. Bachurim techon nasau, vene'arim ba'etz kashalu. Zekenim mish'ar shabatu, bachurim mineginatam. Shavat mesos livaveinu, nehefach le'avel mecholênu. Nafelah ateret roshênu, oyi na lanu ki chatanu. Al zeh haya daveh libênu, al eleh chashchu eineinu. Al har Tziyon sheshameim, shualim halchu vo. Atah Adonai le'olam teshev, kis'acha ledor vador. Lamah l'anetzach tishkacheinu ta'azveinu le'orech yamim. Hashiveinu Adonai eilecha venashuvah, chadesh yameinu kekedem. Ki im ma'os me'as'tanu, katzafta aleinu ad meod. Hashiveinu Adonai eilecha venashuvah, chadesh yameinu kekedem.
 
 
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Rachel 5
@@ -533,18 +521,12 @@ Zchor Adonai meh haya lanu, habet ureh et cherpateinu. Nachalateinu nehafchah le
 **הַבֵּ֤ט** מִשָּׁמַ֙יִם֙ וּרְאֵ֔ה מִזְּבֻ֥ל קׇדְשְׁךָ֖ וְתִפְאַרְתֶּ֑ךָ אַיֵּ֤ה קִנְאָֽתְךָ֙ וּגְב֣וּרֹתֶ֔ךָ הֲמ֥וֹן מֵעֶ֛יךָ וְֽרַחֲמֶ֖יךָ אֵלַ֥י הִתְאַפָּֽקוּ׃ כִּֽי־אַתָּ֣ה אָבִ֔ינוּ כִּ֤י אַבְרָהָם֙ לֹ֣א יְדָעָ֔נוּ וְיִשְׂרָאֵ֖ל לֹ֣א יַכִּירָ֑נוּ אַתָּ֤ה יְהֹוָה֙ אָבִ֔ינוּ גֹּאֲלֵ֥נוּ מֵעוֹלָ֖ם שְׁמֶֽךָ׃ לָ֣מָּה תַתְעֵ֤נוּ יְהֹוָה֙ מִדְּרָכֶ֔יךָ תַּקְשִׁ֥יחַ לִבֵּ֖נוּ מִיִּרְאָתֶ֑ךָ שׁ֚וּב לְמַ֣עַן עֲבָדֶ֔יךָ שִׁבְטֵ֖י נַחֲלָתֶֽךָ׃ לַמִּצְעָ֕ר יָרְשׁ֖וּ עַם־קׇדְשֶׁ֑ךָ צָרֵ֕ינוּ בּוֹסְס֖וּ מִקְדָּשֶֽׁךָ׃
 
 
-Habet mishamayim ureh, mizbul kodshêcha vetifartecha. Ayei kinatcha ugvurotecha? Hamon me'echa verachamecha eilai hitapaku? Ki atah avinu, ki Avraham lo yeda'anu, v'Yisrael lo yachireinu. Atah Adonai avinu, go'aleinu meiolam shemecha. Lamah tat'enu Adonai midrachecha? Takshi'ach libênu miyir'atecha. Shuv lema'an avadecha, shivtei nachalatecha. Lamit'ear yarasu am kodshêcha, tzareinu bos'su mikdashecha.
-
-
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Rachel 6
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Rachel/r/6](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Rachel/r/6)
 
 
 **וְעַתָּ֥ה** יְהֹוָ֖ה אָבִ֣ינוּ אָ֑תָּה אֲנַ֤חְנוּ הַחֹ֙מֶר֙ וְאַתָּ֣ה יֹצְרֵ֔נוּ וּמַעֲשֵׂ֥ה יָדְךָ֖ כֻּלָּֽנוּ׃ אַל־תִּקְצֹ֤ף יְהֹוָה֙ עַד־מְאֹ֔ד וְאַל־לָעַ֖ד תִּזְכֹּ֣ר עָוֺ֑ן הֵ֥ן הַבֶּט־נָ֖א עַמְּךָ֥ כֻלָּֽנוּ׃ עָרֵ֥י קׇדְשְׁךָ֖ הָי֣וּ מִדְבָּ֑ר צִיּוֹן֙ מִדְבָּ֣ר הָיָ֔תָה יְרוּשָׁלַ֖‍ִם שְׁמָמָֽה׃ בֵּ֧ית קׇדְשֵׁ֣נוּ וְתִפְאַרְתֵּ֗נוּ אֲשֶׁ֤ר הִֽלְל֙וּךָ֙ אֲבֹתֵ֔ינוּ הָיָ֖ה לִשְׂרֵ֣פַת אֵ֑שׁ וְכׇל־מַחֲמַדֵּ֖ינוּ הָיָ֥ה לְחׇרְבָּֽה׃ הַעַל־אֵ֥לֶּה תִתְאַפַּ֖ק יְהֹוָ֑ה תֶּחֱשֶׁ֥ה וּתְעַנֵּ֖נוּ עַד־מְאֹֽד׃
-
-
-Ve'atah Adonai avinu, ata. Anachnu hachomer ve'atah yotzerênu, umaaseh yadecha culanu. Al tiktzof Adonai ad meod, ve'al la'ad tizkor avon. Hen habeit na amcha culanu. Arei kodshêcha hayu midbar, Tziyon midbar haytah, Yerushalayim shamamah. Beit kodshênu vetifarteinu asher hillucha avoteinu hayah lisrefat eish, vechol machmadênu hayah lechorvah. Ha'al eleh titapak Adonai? Techeseh uta'anênu ad meod.
 
 
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Rachel 7
@@ -556,9 +538,6 @@ Ve'atah Adonai avinu, ata. Anachnu hachomer ve'atah yotzerênu, umaaseh yadecha 
 **אוֹי** לִי עַל גָּלוּת הַשְּׁכִינָה, אוֹי לִי עַל חֻרְבַּן בֵּית הַמִּקְדָּשׁ, אוֹי לִי עַל שְׂרֵיפַת הַתּוֹרָה, אוֹי לִי עַל הַרִיגַת הַצַּדִּיקִים, אוֹי לִי עַל חִלוּל שְׁמוֹ הַגָּדוֹל וְתוֹרָתוֹ הַקְּדוֹשָׁה, אוֹי לִי עַל כִּי גָבַר אוֹיֵב, אוֹי לִי עַל צַֽעַר כָּל־הָעוֹלָמוֹת, אוֹי לִי עַל צַֽעַר הָאָבוֹת הַקְּדוֹשִׁים וְהָאִמָּהוֹת הַקְּדוֹשׁוֹת, אוֹי לִי עַל צַֽעַר הַנְּבִיאִים וְהַחֲסִידִים וְהַצַּדִּיקִים אֲשֶׁר בְּגַן עֵֽדֶן, אוֹי לִי עַל צַעֲרוֹ שֶׁל מָשִֽׁיחַ. עֲוֹנוֹתֵֽינוּ הִטּוּ אֵֽלֶּה וּפְשָׁעֵֽינוּ הֶאֱרִֽיכוּ קִצֵּֽנוּ, וְחַטֹּאתֵֽינוּ מָֽנְעֽוּ הַטּוֹב מִמֶּֽנּוּ, אוֹי לָהֶם לַבָּנִים שֶׁגָּלוּ מֵעַל שֻׁלְחַן אֲבִיהֶם זֶה כַּמָּה אֽוֹרֶךְ יָמִים וְשָׁנִים רַבִּים וְרָעִים, כָּל־דּוֹר שֶׁלֹּא נִבְנָה בֵּית הַמִּקְדָּשׁ בְּיָמָיו כְּאִלּוּ נֶחֱרַב בְּיָמָיו:
 
 
-No final dos versículos das lamentações, deve-se dizer (Moshe bebetsér [45]): Oy li al galut haShechiná, oy li al churban Beit HaMikdash, oy li al sereifat haTorá, oy li al harigat hatsadikim, oy li al chillul Shemo hagadol vetorato hakdoshah, oy li al ki gavar oyev, oy li al tzaar kol haolamot, oy li al tzaar haAvot hakdoshim vehaImahot hakdoshot, oy li al tzaar haNeviim vehachassidim vehatzadikim asher bagan Éden, oy li al tzaaro shel Mashiach. Avonoteinu hitu eleh ufshayeinu hearchíu kitzenu, vechatotainu manu hatov mimenu, oy lahem labanim shegalu meal shulchan Avihem zeh chamah orech yamim veshanim rabbim veraim, kol dor shelo nivnah Beit HaMikdash beyamav keilu necherav beyamav.
-
-
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Rachel 8
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Rachel/r/8](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Rachel/r/8)
@@ -567,18 +546,12 @@ No final dos versículos das lamentações, deve-se dizer (Moshe bebetsér [45])
 **עַל־חֽוֹמֹתַ֣יִךְ** יְרוּשָׁלַ֗‍ִם הִפְקַ֙דְתִּי֙ שֹֽׁמְרִ֔ים כׇּל־הַיּ֧וֹם וְכׇל־הַלַּ֛יְלָה תָּמִ֖יד לֹ֣א יֶחֱשׁ֑וּ הַמַּזְכִּרִים֙ אֶת־יְהֹוָ֔ה אַל־דֳּמִ֖י לָכֶֽם׃ וְאַֽל־תִּתְּנ֥וּ דֳמִ֖י ל֑וֹ עַד־יְכוֹנֵ֞ן וְעַד־יָשִׂ֧ים אֶת־יְרוּשָׁלַ֛‍ִם תְּהִלָּ֖ה בָּאָֽרֶץ׃ נִשְׁבַּ֧ע יְהֹוָ֛ה בִּימִינ֖וֹ וּבִזְר֣וֹעַ עֻזּ֑וֹ אִם־אֶתֵּן֩ אֶת־דְּגָנֵ֨ךְ ע֤וֹד מַֽאֲכָל֙ לְאֹ֣יְבַ֔יִךְ וְאִם־יִשְׁתּ֤וּ בְנֵֽי־נֵכָר֙ תִּֽירוֹשֵׁ֔ךְ אֲשֶׁ֥ר יָגַ֖עַתְּ בּֽוֹ׃ כִּ֤י מְאַסְפָיו֙ יֹאכְלֻ֔הוּ וְהִֽלְל֖וּ אֶת־יְהֹוָ֑ה וּמְקַבְּצָ֥יו יִשְׁתֻּ֖הוּ בְּחַצְר֥וֹת קׇדְשִֽׁי׃
 
 
-Al-chomotayich Yerushaláim, hipkadeti shomrim, kol-hayom v'chol-halaila tamid lo yecheshu, hamazkirim et-Hashem, al-domi lachem. V'al titnu domi lo, ad-y'chonen v'ad yasim et-Yerushaláim tehilah ba'aretz. Nishba Hashem bimino uvizroa ozó, im-et-dganeich od ma'achal l'oiveich, v'im yishtu vnei-nechar tirosheich, asher yaga'at bo. Ki m'aspav yocheiluhu, v'hilu et-Hashem, um'kabtzav yishtuhu b'chatzrot kodshi.
-
-
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Rachel 9
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Rachel/r/9](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Rachel/r/9)
 
 
 **אַתָּ֣ה** תָ֭קוּם תְּרַחֵ֣ם צִיּ֑וֹן כִּי־עֵ֥ת לְ֝חֶֽנְנָ֗הּ כִּי־בָ֥א מוֹעֵֽד׃ כִּי־רָצ֣וּ עֲ֭בָדֶיךָ אֶת־אֲבָנֶ֑יהָ וְֽאֶת־עֲפָרָ֥הּ יְחֹנֵֽנוּ׃ בּוֹנֵ֣ה יְרֽוּשָׁלַ֣‍ִם יְהֹוָ֑ה נִדְחֵ֖י יִשְׂרָאֵ֣ל יְכַנֵּֽס:
-
-
-Atah takum t'racheim Tzion, ki-eit l'chenenah ki-va mo'ed. Ki ratzu avadeicha et-avaneha, v'et-afarah y'chonenú. Boneh Yerushaláim Hashem, nidchei Yisra'el y'kannes.
 
 
 
@@ -590,9 +563,6 @@ Atah takum t'racheim Tzion, ki-eit l'chenenah ki-va mo'ed. Ki ratzu avadeicha et
 
 
 **תיקון לאה**
-
-
-Tikun Leah
 
 
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Leah 2
@@ -614,18 +584,12 @@ To the chief Musician, A Maskil, for the sons of Qoraĥ. 2As the hart pants afte
 **שׇׁפְטֵ֤נִי** אֱלֹהִ֨ים ׀ וְרִ֘יבָ֤ה רִיבִ֗י מִגּ֥וֹי לֹֽא־חָסִ֑יד מֵ֤אִישׁ מִרְמָ֖ה וְעַוְלָ֣ה תְפַלְּטֵֽנִי׃ כִּֽי־אַתָּ֤ה ׀ אֱלֹהֵ֣י מָֽעוּזִּי֮ לָמָ֢ה זְנַ֫חְתָּ֥נִי לָֽמָּה־קֹדֵ֥ר אֶתְהַלֵּ֗ךְ בְּלַ֣חַץ אוֹיֵֽב׃ שְׁלַח־אוֹרְךָ֣ וַ֭אֲמִתְּךָ הֵ֣מָּה יַנְח֑וּנִי יְבִיא֥וּנִי אֶל־הַֽר־קׇ֝דְשְׁךָ֗ וְאֶל־מִשְׁכְּנוֹתֶֽיךָ׃ וְאָב֤וֹאָה ׀ אֶל־מִזְבַּ֬ח אֱלֹהִ֗ים אֶל־אֵל֮ שִׂמְחַ֢ת גִּ֫ילִ֥י וְאוֹדְךָ֥ בְכִנּ֗וֹר אֱלֹהִ֥ים אֱלֹהָֽי׃ מַה־תִּשְׁתּ֬וֹחֲחִ֨י ׀ נַפְשִׁי֮ וּֽמַה־תֶּהֱמִ֢י עָ֫לָ֥י הוֹחִ֣ילִי לֵ֭אלֹהִים כִּי־ע֣וֹד אוֹדֶ֑נּוּ יְשׁוּעֹ֥ת פָּ֝נַ֗י וֵאלֹהָֽי׃
 
 
-Shofetêni Elohim veriva riví bemalchut lo chasid, mei'ish mirma va'avlah tefalletêni. Ki ata Elohei ma'uzzi, lamah zanachtani? Lamah kodêr et'halech balachatz oyeiv? Shlach orcha ve'amitecha hemah yanichuni, yevi'uneni el har kodshêcha uveit mishknotecha. Ve'avoah el mizbei'ach Elohim, el-El simchat gilai, ve'odecha bechinor Elohim Elohai. Mah tishtochachi nafshi utemehemi alai, hachili leElohim, ki od odeynu, yeshuot panai veilohei.
-
-
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Leah 4
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Leah/r/4](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Leah/r/4)
 
 
 בימים שאין אומרים תחנון לא יאמר מזמור זה
-
-
-Nos dias em que não se diz Tachanun, este salmo não deve ser dito.
 
 
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Leah 5
@@ -636,9 +600,6 @@ Nos dias em que não se diz Tachanun, este salmo não deve ser dito.
 **לַמְנַצֵּ֗חַ** מִזְמ֥וֹר לְדָוִֽד׃ יַֽעַנְךָ֣ יְ֭הֹוָה בְּי֣וֹם צָרָ֑ה יְ֝שַׂגֶּבְךָ֗ שֵׁ֤ם ׀ אֱלֹהֵ֬י יַעֲקֹֽב׃ יִשְׁלַֽח־עֶזְרְךָ֥ מִקֹּ֑דֶשׁ וּ֝מִצִּיּ֗וֹן יִסְעָדֶֽךָּ׃ יִזְכֹּ֥ר כׇּל־מִנְחֹתֶ֑ךָ וְעוֹלָתְךָ֖ יְדַשְּׁנֶ֣ה סֶֽלָה׃ יִֽתֶּן־לְךָ֥ כִלְבָבֶ֑ךָ וְֽכׇל־עֲצָתְךָ֥ יְמַלֵּֽא׃ נְרַנְּנָ֤ה ׀ בִּ֘ישׁ֤וּעָתֶ֗ךָ וּבְשֵֽׁם־אֱלֹהֵ֥ינוּ נִדְגֹּ֑ל יְמַלֵּ֥א יְ֝הֹוָ֗ה כׇּל־מִשְׁאֲלוֹתֶֽיךָ׃ עַתָּ֤ה יָדַ֗עְתִּי כִּ֤י הוֹשִׁ֥יעַ ׀ יְהֹוָ֗ה מְשִׁ֫יח֥וֹ יַ֭עֲנֵהוּ מִשְּׁמֵ֣י קׇדְשׁ֑וֹ בִּ֝גְבֻר֗וֹת יֵ֣שַׁע יְמִינֽוֹ׃ אֵ֣לֶּה בָ֭רֶכֶב וְאֵ֣לֶּה בַסּוּסִ֑ים וַאֲנַ֓חְנוּ ׀ בְּשֵׁם־יְהֹוָ֖ה אֱלֹהֵ֣ינוּ נַזְכִּֽיר׃ הֵ֭מָּה כָּרְע֣וּ וְנָפָ֑לוּ וַאֲנַ֥חְנוּ קַּ֝֗מְנוּ וַנִּתְעוֹדָֽד׃ יְהֹוָ֥ה הוֹשִׁ֑יעָה הַ֝מֶּ֗לֶךְ יַעֲנֵ֥נוּ בְיוֹם־קׇרְאֵֽנוּ׃
 
 
-Lamnatsêach mizmor ledavid. Ya'anêcha Adonai beyom tzarah, yesagevcha shem Elohei Yaakov. Yishlach ezrecha mikodesh umitzion yisadeka. Yizkor chol minchotecha ve'olah tzedoshcha selah. Yiten lach kilvavecha vecol atzatecha yemale. Niranenah vishu'atcha uveshem Eloheinu nidgol; yemale Adonai chol mish'alotecha. Atta yadati ki yoshi'a Adonai meshicho ya'anehu mishmei kodsho bigvurot yeshua yemino. Eleh barchev ve'eleh vasusim, ve'anachnu besheim Adonai Eloheinu nazkir. Hemah kar'u vanafalu, ve'anachnu kamnu vanithoded. Adonai hoshi'ah, hamelech ya'aneinu beyom kareinu.
-
-
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Leah 6
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Leah/r/6](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Leah/r/6)
@@ -647,18 +608,12 @@ Lamnatsêach mizmor ledavid. Ya'anêcha Adonai beyom tzarah, yesagevcha shem Elo
 **לְדָוִ֗ד** מִ֫זְמ֥וֹר לַֽ֭יהֹוָה הָאָ֣רֶץ וּמְלוֹאָ֑הּ תֵּ֝בֵ֗ל וְיֹ֣שְׁבֵי בָֽהּ׃ כִּי־ה֭וּא עַל־יַמִּ֣ים יְסָדָ֑הּ וְעַל־נְ֝הָר֗וֹת יְכוֹנְנֶֽהָ׃ מִֽי־יַעֲלֶ֥ה בְהַר־יְהֹוָ֑ה וּמִי־יָ֝קוּם בִּמְק֥וֹם קׇדְשֽׁוֹ׃ נְקִ֥י כַפַּ֗יִם וּֽבַר־לֵ֫בָ֥ב אֲשֶׁ֤ר ׀ לֹא־נָשָׂ֣א לַשָּׁ֣וְא נַפְשִׁ֑י וְלֹ֖א נִשְׁבַּ֣ע לְמִרְמָֽה׃ יִשָּׂ֣א בְ֭רָכָה מֵאֵ֣ת יְהֹוָ֑ה וּ֝צְדָקָ֗ה מֵאֱלֹהֵ֥י יִשְׁעֽוֹ׃ זֶ֭ה דּ֣וֹר דֹּרְשָׁ֑ו מְבַקְשֵׁ֨י פָנֶ֖יךָ יַעֲקֹ֣ב סֶֽלָה׃ שְׂא֤וּ שְׁעָרִ֨ים ׀ רָֽאשֵׁיכֶ֗ם וְֽ֭הִנָּשְׂאוּ פִּתְחֵ֣י עוֹלָ֑ם וְ֝יָב֗וֹא מֶ֣לֶךְ הַכָּבֽוֹד׃ מִ֥י זֶה֮ מֶ֤לֶךְ הַכָּ֫ב֥וֹד יְ֭הֹוָה עִזּ֣וּז וְגִבּ֑וֹר יְ֝הֹוָ֗ה גִּבּ֥וֹר מִלְחָמָֽה׃ שְׂא֤וּ שְׁעָרִ֨ים ׀ רָֽאשֵׁיכֶ֗ם וּ֭שְׂאוּ פִּתְחֵ֣י עוֹלָ֑ם וְ֝יָבֹ֗א מֶ֣לֶךְ הַכָּבֽוֹד׃ מִ֤י ה֣וּא זֶה֮ מֶ֤לֶךְ הַכָּ֫ב֥וֹד יְהֹוָ֥ה צְבָא֑וֹת ה֤וּא מֶ֖לֶךְ הַכָּב֣וֹד סֶֽלָה׃
 
 
-Ledavid mizmor, layhovah ha'aretz umele'ah tevel veyoshevai bah. Ki hu al yamim yesadah ve'al neharot yechonenah. Mi ya'aleh behar Adonai, ume yavo bemekom kodsho? Neki chapayim uvar levav asher lo nasa lashav nafshi velo nishba l'mirma. Yisa veracha me'et Adonai utzdakah me'Elohei yish'i. Ze dor dorshav mevakshei fanêcha Yaakov selah. Sa'u shearim rosheichem vehinas'u petchei olam v'yavo melech hakavod. Mi zeh melech hakavod? Adonai azuz ugvir Adonai gvir milchama. Sa'u shearim rosheichem use'u petchei olam v'yavo melech hakavod. Mi hu zeh melech hakavod? Adonai tzva'ot hu melech hakavod selah.
-
-
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Leah 7
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Leah/r/7](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Leah/r/7)
 
 
 **לַמְנַצֵּ֥חַ** בִּנְגִינֹ֗ת מִזְמ֥וֹר שִֽׁיר׃ אֱֽלֹהִ֗ים יְחׇנֵּ֥נוּ וִיבָרְכֵ֑נוּ יָ֤אֵֽר פָּנָ֖יו אִתָּ֣נוּ סֶֽלָה׃ לָדַ֣עַת בָּאָ֣רֶץ דַּרְכֶּ֑ךָ בְּכׇל־גּ֝וֹיִ֗ם יְשׁוּעָתֶֽךָ׃ יוֹד֖וּךָ עַמִּ֥ים ׀ אֱלֹהִ֑ים י֝וֹד֗וּךָ עַמִּ֥ים כֻּלָּֽם׃ יִ֥שְׂמְח֥וּ וִירַנְּנ֗וּ לְאֻ֫מִּ֥ים כִּֽי־תִשְׁפֹּ֣ט עַמִּ֣ים מִישֹׁ֑ר וּלְאֻמִּ֓ים ׀ בָּאָ֖רֶץ תַּנְחֵ֣ם סֶֽלָה׃ יוֹד֖וּךָ עַמִּ֥ים ׀ אֱלֹהִ֑ים י֝וֹד֗וּךָ עַמִּ֥ים כֻּלָּֽם׃ אֶ֭רֶץ נָתְנָ֣ה יְבוּלָ֑הּ יְ֝בָרְכֵ֗נוּ אֱלֹהִ֥ים אֱלֹהֵֽינוּ׃ יְבָרְכֵ֥נוּ אֱלֹהִ֑ים וְיִֽירְא֥וּ א֝וֹת֗וֹ כׇּל־אַפְסֵי־אָֽרֶץ׃
-
-
-Lamnatsêach binginot mizmor shir. Elohim yechaneinu uvayvarecheinu, ya'ir panav itanu selah. Ladat ba'aretz darcha uvechol goyim yeshu'atcha. Yoduchah amim Elohim yoduchah amim kulam. Yismachu viranenu legoyim ki tishpot amim mishor ul'amim ba'aretz tanchêm selah. Yoduchah amim Elohim yoduchah amim kulam. Eretz natnah yevulah yevarecheinu Elohim Eloheinu. Yevarecheinu Elohim uveyiru oto chol afsei aretz.
 
 
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Leah 8
@@ -671,18 +626,12 @@ Lamnatsêach binginot mizmor shir. Elohim yechaneinu uvayvarecheinu, ya'ir panav
 **נ֣וֹעַ** תָּנ֤וּעַ אֶ֙רֶץ֙ כַּשִּׁכּ֔וֹר וְהִֽתְנוֹדְדָ֖ה כַּמְּלוּנָ֑ה וְכָבַ֤ד עָלֶ֙יהָ֙ פִּשְׁעָ֔הּ וְנָפְלָ֖ה וְלֹא־תֹסִ֥יף קֽוּם׃ וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא יִפְקֹ֧ד יְהֹוָ֛ה עַל־צְבָ֥א הַמָּר֖וֹם בַּמָּר֑וֹם וְעַל־מַלְכֵ֥י הָאֲדָמָ֖ה עַל־הָאֲדָמָֽה׃
 
 
-Halleluyah! Odeh Adonai bechol levavi besod yesharim ve'edah. Gdoli ma'asei Adonai derushim lechol chefzteihem. Hod vehadar po'olo vetsidkato omedet la'ad. Zecher asah leniflotav chanun verachum Adonai. Teref natan lire'av yizkor le'olam brito. Choch ma'asei yadav emet umishpat ne'emanim col pikudeihem. Semuchim la'ad le'olam asuyim be'emmet veyashar. Pedut shalach le'ammo tzivah le'olam berito kadosh venora shemo. Rêshit chochmah yirat Adonai seichel tov lechol oseihem tehilato omedet la'ad. Noa tanua aretz kashechor vehitnodadah camelunah vecavad aleha pisha ve'nafalah velo tosif kom. Vehayah bayom hahu yifkod Adonai al tzeva hamaron bamaron ve'al malchei ha'adamah al ha'adamah.
-
-
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Leah 9
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Leah/r/9](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Leah/r/9)
 
 
 **לַמְנַצֵּ֗חַ** מִזְמ֥וֹר לְדָוִֽד׃ בְּֽבוֹא־אֵ֭לָיו נָתָ֣ן הַנָּבִ֑יא כַּאֲשֶׁר־בָּ֗֝א אֶל־בַּת־שָֽׁבַע׃ חׇנֵּ֣נִי אֱלֹהִ֣ים כְּחַסְדֶּ֑ךָ כְּרֹ֥ב רַ֝חֲמֶ֗יךָ מְחֵ֣ה פְשָׁעָֽי׃ הרבה [הֶ֭רֶב] כַּבְּסֵ֣נִי מֵעֲוֺנִ֑י וּֽמֵחַטָּאתִ֥י טַהֲרֵֽנִי׃ כִּֽי־פְ֭שָׁעַי אֲנִ֣י אֵדָ֑ע וְחַטָּאתִ֖י נֶגְדִּ֣י תָמִֽיד׃ לְךָ֤ לְבַדְּךָ֨ ׀ חָטָאתִי֮ וְהָרַ֥ע בְּעֵינֶ֗יךָ עָ֫שִׂ֥יתִי לְ֭מַעַן תִּצְדַּ֥ק בְּדׇבְרֶ֗ךָ תִּזְכֶּ֥ה בְשׇׁפְטֶֽךָ׃ הֵן־בְּעָו֥וֹן חוֹלָ֑לְתִּי וּ֝בְחֵ֗טְא יֶחֱמַ֥תְנִי אִמִּֽי׃ הֵן־אֱ֭מֶת חָפַ֣צְתָּ בַטֻּח֑וֹת וּ֝בְסָתֻ֗ם חׇכְמָ֥ה תוֹדִיעֵֽנִי׃ תְּחַטְּאֵ֣נִי בְאֵז֣וֹב וְאֶטְהָ֑ר תְּ֝כַבְּסֵ֗נִי וּמִשֶּׁ֥לֶג אַלְבִּֽין׃ תַּ֭שְׁמִיעֵנִי שָׂשׂ֣וֹן וְשִׂמְחָ֑ה תָּ֝גֵ֗לְנָה עֲצָמ֥וֹת דִּכִּֽיתָ׃ הַסְתֵּ֣ר פָּ֭נֶיךָ מֵחֲטָאָ֑י וְֽכׇל־עֲוֺ֖נֹתַ֣י מְחֵֽה׃ לֵ֣ב טָ֭הוֹר בְּרָא־לִ֣י אֱלֹהִ֑ים וְר֥וּחַ נָ֝כ֗וֹן חַדֵּ֥שׁ בְּקִרְבִּֽי׃ אַל־תַּשְׁלִיכֵ֥נִי מִלְּפָנֶ֑יךָ וְר֥וּחַ קׇ֝דְשְׁךָ֗ אַל־תִּקַּ֥ח מִמֶּֽנִּי׃ הָשִׁ֣יבָה לִּ֭י שְׂשׂ֣וֹן יִשְׁעֶ֑ךָ וְר֖וּחַ נְדִיבָ֣ה תִסְמְכֵֽנִי׃ אֲלַמְּדָ֣ה פֹשְׁעִ֣ים דְּרָכֶ֑יךָ וְ֝חַטָּאִ֗ים אֵלֶ֥יךָ יָשֽׁוּבוּ׃ הַצִּ֘ילֵ֤נִי מִדָּמִ֨ים ׀ אֱֽלֹהִ֗ים אֱלֹהֵ֥י תְּשׁוּעָתִ֑י תְּרַנֵּ֥ן לְ֝שׁוֹנִ֗י צִדְקָתֶֽךָ׃ אֲ֭דֹנָי שְׂפָתַ֣י תִּפְתָּ֑ח וּ֝פִ֗י יַגִּ֥יד תְּהִלָּתֶֽךָ׃ כִּ֤י ׀ לֹא־תַחְפֹּ֣ץ זֶ֣בַח וְאֶתֵּ֑נָה ע֝וֹלָ֗ה לֹ֣א תִרְצֶֽה׃ זִ֥בְחֵ֣י אֱלֹהִים֮ ר֤וּחַ נִשְׁבָּ֫רָ֥ה לֵב־נִשְׁבָּ֥ר וְנִדְכֶּ֑ה אֱ֝לֹהִ֗ים לֹ֣א תִבְזֶֽה׃ הֵיטִ֣יבָה בִ֭רְצוֹנְךָ אֶת־צִיּ֑וֹן תִּ֝בְנֶ֗ה חוֹמ֥וֹת יְרוּשָׁלָֽ‍ִם׃ אָ֤ז תַּחְפֹּ֣ץ זִבְחֵי־צֶ֭דֶק עוֹלָ֣ה וְכָלִ֑יל אָ֤ז יַעֲל֖וּ עַל־מִזְבַּחֲךָ֣ פָרִֽים׃
-
-
-Lamnatsêach mizmor ledavid. Bevo elav natan hanavi ka'asher ba el bat-sheva. Chaneni Elohim kechasdecha kerov rachamecha mechey pish'ai. Harbeh kab'sênai me'avoni umechatta'ati tahareini. Ki pish'ai ani eda vehata'ati negdi tamid. Lecha levadecha chatati vehara be'inecha asiti lema'an titzdek bedab'recha tizkeh beshoftecha. Hen be'avon cholalti uvechattat yechmatni imi. Hen emet chafatzta vatuchot uvesatum chochmah todieini. Techate'eini be'ezov vetaher techab'seini umisheleg albin. Tashmi'eini sasson vesimchah tagelna atzmot dichita. Hastir paneicha mechata'ai ucol avonotai mechey. Lev tahor bara li Elohim veruach nachon chadesh bekirbi. Al tashlichaini mil'fanecha veruach kadsh'cha al tikach mimeni. Hashiva li sason yish'echa veruach nedivah tism'cheni. Alam'dah fosh'im derachecha ve'chata'im eilecha yashuvu. Hatzileni midamim Elohim Elohei teshuatî teranen leshoni tzedekatcha. Adonai sfatay tiftach ufî yagid tehilatecha. Ki lo tachpotz zevach ve'etenah olah lo tirzeh. Zivchei Elohim ruach nishbarah; lev nishbar venidkeh Elohim lo tivzeh. Heiteivah beretzoncha et Tzion tivenê chomot Yerushalaim. Az tachpotz zivchei tzedek olah uchalil az ya'alu al mizbe'achcha parim.
 
 
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Leah 10
@@ -693,18 +642,12 @@ Lamnatsêach mizmor ledavid. Bevo elav natan hanavi ka'asher ba el bat-sheva. Ch
 בימים שאין אומרים תחנון לא יאמר
 
 
-Nos dias em que não se diz Tachanun, não deve ser dito.
-
-
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Leah 11
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Leah/r/11](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Leah/r/11)
 
 
 עַד אָנָה בִּכְיָה בְּצִיּוֹן וּמִסְפֵּד בִּירוּשָׁלָיִם:
-
-
-Ad anah bechiyah betsion umisped biyerushalayim:
 
 
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Leah 12
@@ -715,18 +658,12 @@ Ad anah bechiyah betsion umisped biyerushalayim:
 תָּקוּם תְּרַחֵם צִיּוֹן, תִּבְנֶה חוֹמוֹת יְרוּשָׁלָיִם:
 
 
-Takum terachem Tzion, tivenê chomot Yerushalayim.
-
-
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Leah 13
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Leah/r/13](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Leah/r/13)
 
 
 מנהג לומר אחר סיום תיקון לאה מלך רחמן וכו' ומזמור בשוב וכו' כדי לפסוק בנחמה (בא"ח וישלח הי"ב)
-
-
-É costume dizer, após a conclusão de Tikkun Leah, "Malkh Ramjan etc." e o salmo "Beshuv etc.", para concluir com consolo (BeAh"Kh Vayishlach He"yb).
 
 
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Leah 14
@@ -737,18 +674,12 @@ Takum terachem Tzion, tivenê chomot Yerushalayim.
 **אֱלֹהֵינוּ** וֵאלֹהֵי אֲבוֹתֵינוּ, מֶלֶךְ רַחֲמָן רַחֵם עָלֵינוּ, טוֹב וּמֵטִיב הִדָּרֶשׁ לָנוּ, שׁוּבָה עָלֵינוּ בַּהֲמוֹן רַחֲמֶיךָ, בִּגְלַל אָבוֹת שֶׁעָשׂוּ רְצוֹנֶךָ, בְּנֵה בֵיתְךָ כְּבַתְּחִלָּה, כּוֹנֵן בֵּית מִקְדָּשְׁךָ עַל מְכוֹנוֹ, הַרְאֵנוּ בְּבִנְיָנוֹ, שַׂמְּחֵנוּ בְּתִקּוּנוֹ, וְהָשֵׁב שְׁכִינָתְךָ לְתוֹכוֹ, וְהָשֵׁב כֹּהֲנִים לַעֲבוֹדָתָם, וּלְוִיִּים לְדוּכָנָם, לְשִׁירָם וּלְזִמְרָם, וְהָשֵׁב יִשְׂרָאֵל לִנְוֵיהֶם. וְשָׁם נַעֲלֶה וְנֵרָאֶה וְנִשְׁתַּחֲוֶה לְפָנֶיךָ: יְהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבֹתֵינוּ, שֶׁתַּעֲלֵנוּ בְּשִׂמְחָה לְאַרְצֵנוּ, וְתִטָּעֵנוּ בִּגְבוּלֵנוּ, וְשָׁם נַעֲשֶׂה לְפָנֶיךָ אֶת קָרְבְּנוֹת חֹבֹתֵינוּ, תְּמִידִים כְּסִדְרָם וּמוּסָפִים כְּהִלְכָתָם:
 
 
-Eloheinu veilohei avoteinu, melech rachaman racheim aleinu, tov umeitiv hadarêsh lanu, shuvah aleinu b'hamon rachamecha, biglal avot she'asu retzonecha, beneh beitechah kevatchilah, konein beit mikdash'cha al mechono, hareinu bevinyano, samcheinu betiku'no, vehashiv Shechinatcha letôcho, vehashiv kohanim le'avodatam, uleviyim ledouchanam, leshiram uzmiram, vehashiv Yisrael linvehem. Vesam na'aleh venir'eh venishtachaveh lefanêcha: Yehi ratzon milfanecha Adonai Eloheinu veilohei avoteinu, she'ta'aleinu besimchah le'artzeinu, vetita'einu bigvuleinu, vesam na'aseh lefanêcha et korbanotei chovoteinu, temidim kesidram umusafim kehilchatam.
-
-
 ###### Siddur Edot HaMizrach, The Midnight Rite, Tikkun Leah 15
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Leah/r/15](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/The%20Midnight%20Rite,_Tikkun%20Leah/r/15)
 
 
 **שִׁ֗יר** הַֽמַּ֫עֲל֥וֹת בְּשׁ֣וּב יְ֭הֹוָה אֶת־שִׁיבַ֣ת צִיּ֑וֹן הָ֝יִ֗ינוּ כְּחֹלְמִֽים׃ אָ֤ז יִמָּלֵ֪א שְׂח֡וֹק פִּינוּ֮ וּלְשׁוֹנֵ֢נוּ רִ֫נָּ֥ה אָ֭ז יֹאמְר֣וּ בַגּוֹיִ֑ם הִגְדִּ֥יל יְ֝הֹוָ֗ה לַעֲשׂ֥וֹת עִם־אֵֽלֶּה׃ הִגְדִּ֣יל יְ֭הֹוָה לַעֲשׂ֥וֹת עִמָּ֗נוּ הָיִ֥ינוּ שְׂמֵחִֽים׃ שׁוּבָ֣ה יְ֭הֹוָה אֶת־[שְׁבִיתֵ֑נוּ] שבותנו כַּאֲפִיקִ֥ים בַּנֶּֽגֶב׃ הַזֹּרְעִ֥ים בְּדִמְעָ֗ה בְּרִנָּ֥ה יִקְצֹֽרוּ׃ הָ֘ל֤וֹךְ יֵלֵ֨ךְ ׀ וּבָכֹה֮ נֹשֵׂ֢א מֶשֶׁךְ־הַ֫זָּ֥רַע בֹּא־יָבֹ֥א בְרִנָּ֑ה נֹ֝שֵׂ֗א אֲלֻמֹּתָֽיו׃
-
-
-Shir hama'alot, beshuv Adonai et shivat Tzion hayinu kecholmim. Az yimalê sichok pinu uleshoneinu rinah, az yomru vagoyim higdil Adonai la'asot im eleh. Higdil Adonai la'asot imanu, hayinu samechim. Shuvah Adonai et [shivteynu] shivteynu ca'afikim banegêv. Hazore'im bedim'ah birinah yiktzoru. Haloch yelech uvacho nosei meshech hazara bo yavo birinah nosei alumotav.
 
 
 
@@ -765,9 +696,6 @@ Shir hama'alot, beshuv Adonai et shivat Tzion hayinu kecholmim. Az yimalê sicho
 **תפילת שחרית לימי החול**
 
 
-Oração Matinal para os Dias Úteis
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Petichat Eliyahu 2
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Petichat%20Eliyahu/r/2](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Petichat%20Eliyahu/r/2)
@@ -776,18 +704,12 @@ Oração Matinal para os Dias Úteis
 **פתיחת אליהו**
 
 
-Abertura de Eliyahu
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Petichat Eliyahu 3
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Petichat%20Eliyahu/r/3](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Petichat%20Eliyahu/r/3)
 
 
 אחר המזמורים של תיקון לאה המנהג לומר פתיחת אליהו (בא"ח וישלח הי"ב)
-
-
-Após os Salmos de Tikkun Leah, é costume dizer a Abertura de Eliyahu (em Orech Chaim e Yishlach HaYav).
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Petichat Eliyahu 4
@@ -842,18 +764,12 @@ Master of the Worlds! You are He Who is the Cause of causes and the Source of so
 **קָם** רַבִּי שִׁמְעוֹן פָּתַח וְאָמַר, לְךָ֣ יְ֠הֹוָ֠ה הַגְּדֻלָּ֨ה וְהַגְּבוּרָ֤ה וְהַתִּפְאֶ֙רֶת֙ וְהַנֵּ֣צַח וְהַה֔וֹד כִּי־כֹ֖ל בַּשָּׁמַ֣יִם וּבָאָ֑רֶץ לְךָ֤ יְהֹוָה֙ הַמַּמְלָכָ֔ה וְהַמִּתְנַשֵּׂ֖א לְכֹ֥ל ׀ לְרֹֽאשׁ, עִלָּאִין שִׁמְעוּ אִינוּן דְמִיכִין דְּחֶבְרוֹן, וְרַעְיָא מְהֵימְנָא אִתְּעָרוּ מִשְּׁנַתְכוֹן, הָקִיצוּ וְרַנְּנוּ שׁוֹכְנֵי עָפָר, אִלֵּין אִינוּן צַדִּיקַיָּא דְּאִינוּן מִסִּטְרָא דְּהַהִיא דְּאִתְמַר בָּהּ אֲנִ֥י יְשֵׁנָ֖ה וְלִבִּ֣י עֵ֑ר, וְלָאו אִינוּן מֵתִים, וּבְגִין דָּא אִתְמַר בְּהוֹן הָקִיצוּ וְרַנְּנוּ וְכוּ', רַעְיָא מְהֵימְנָא, אַנְתְּ וַאֲבָהָן הָקִיצוּ וְרַנְּנוּ לְאִתְּעָרוּתָא דִּשְׁכִינְתָּא, דְּאִיהִי יְשֵׁנָהּ בְּגָלוּתָא, דְּעַד כְּעַן צַדִּיקַיָּא כֻּלְּהוּ דְמִיכִין וְשִׁנְתָּא בְּחוֹרֵיהוֹן: מִיַּד יְהִיבַת שְׁכִינְתָּא תְּלָת קָלִין לְגַבֵּי רַעְיָא מְהֵימְנָא, וְיֵימָא לֵיהּ קוּם רַעְיָא מְהֵימְנָא, דְּהָא עֲלָךְ אִתְמַר ק֣וֹל ׀ דּוֹדִ֣י דוֹפֵ֗ק לְגַבָּאי בְּאַרְבַּע אַתְוָן דִּילֵיהּ, וְיֵימָא בְּהוֹן, פִּתְחִי־לִ֞י אֲחֹתִ֤י רַעְיָתִי֙ יוֹנָתִ֣י תַמָּתִ֔י, דְּהָא תַּם־עֲוֺנֵךְ֙ בַּת־צִיּ֔וֹן, לֹ֥א יוֹסִ֖יף לְהַגְלוֹתֵ֑ךְ: שֶׁרֹּאשִׁי֙ נִמְלָא־טָ֔ל, מַאי נִמְלָא טָל, אֶלָּא אָמַר קוּדְשָׁא בְּרִיךְ הוּא, אַנְתְּ חָשַׁבְתְּ דְּמִיּוֹמָא דְאִתְחָרַב בֵּי מַקְדְּשָׁא דְּעָֽאלְנָא בְּבֵיתָא דִילִי, וְעָֽאלְנָא בְיִשּׁוּבָא, לָאו הָכִי, דְּלָא עָֽאלְנָא כָּל זִמְנָא דְּאַנְתְּ בְּגָלוּתָא, הֲרֵי לְךָ סִימָנָא, שֶׁרֹּאשִׁי֙ נִמְלָא־טָ֔ל, הֵ"א שְׁכִינְתָּא בְּגָלוּתָא, שְׁלִימוּ דִילָהּ וְחַיִּים דִילָהּ אִיהוּ טַ"ל, וְדָא אִיהוּ [אוֹת] יוֹ"ד [וְאוֹת] הֵ"א [וְאוֹת] וָא"ו, וְהֵ"א אִיהִי שְׁכִינְתָּא דְּלָא מֵחֻשְׁבָּן טָ"ל, אֶלָּא [אוֹת] יוֹ"ד [וְאוֹת] הֵ"א [וְאוֹת] וָא"ו, דִּסְלִיקוּ אַתְוָן לְחֻשְׁבָּן טָ"ל, דְּאִיהִי מַלְיָא לִשְׁכִינְתָּא מִנְּבִיעוּ דְכָל־מְקוֹרִין עִלָּאִין, מִיַּד קָם רַעְיָא מְהֵימְנָא, וַאֲבָהָן קַדִּישִׁין עִמֵּיהּ, עַד כָּאן רָזָא דְיִחוּדָא. בָּר֖וּךְ יְהֹוָ֥ה לְ֝עוֹלָ֗ם אָ֘מֵ֥ן ׀ וְאָמֵֽן:
 
 
-Kam Rabi Shimon patach v'amár, L'cha Hashém hag'dulá v'hag'vurá v'hatif'eret v'hanetzach v'had hod ki chol bashamayim uvááretz. L'cha Hashém hamamlachá v'hamitnassé l'chol l'rosh. Ila'in shm'u ilêyn d'michin d'chavrón, v'ra'ya m'haymaná itt'aru mish'natchon, hakitzu v'ran'nu shoch'nei afar. Ilêyn ilêyn tzadikaya d'ilêyn misitra d'hiy d'itamar bah Ani y'shená v'libi ér, v'lo ilêyn m'eitim, u'vgin da itamar b'chon hakitzu v'ran'nu v'cu', ra'ya m'haymaná, ant v'avahán hakitzu v'ran'nu l'itt'aruta dish'chin'tá, d'hi y'shenáh b'galutá, d'ad kan tzadikaya kúl'hu d'michin v'shintá b'chorêhon: Miyad yehivat sh'chin'tá t'lat kalim l'gabêy ra'ya m'haymaná, v'yêyma lêy Kúm ra'ya m'haymaná, d'ha alach itamar kol dodí dofêk l'gabai b'arba atvan dilêy, v'yêyma b'chon, P'tchi-li achoti ra'yati yonati tammati, d'ha tam avoneich bat Tziyon, lo yosif l'haglotêch: Sh'roshi nimlá-tal, mai nimlá tal, ela amar Kudsha Brich Hu, Ant chashavt d'miyoma d'itcharav bei mikdashá d'alna b'veita dili, v'alna byishuvá, lo hachi, d'lo alna kol z'mna d'ant b'galutá, harei l'cha simaná, sh'roshi nimlá-tal, Hei sh'chin'tá b'galutá, shlímú dilá v'chayim dilá hu tal, v'da iyu [oht] Yud [v'oht] Hei [v'oht] Vav, v'Hei iyu sh'chin'tá d'lo m'chushbán tal, ela [oht] Yud [v'oht] Hei [v'oht] Vav, d'saliku atvan l'chushbán tal, d'ihu mal'á lish'chin'tá min n'vi'u d'chol m'korin ila'in. Miyad kam ra'ya m'haymaná, v'avahán kadishin imêy, ad kan razá d'yichudá. Baruch Hashém l'olam Amen v'Amen.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Petichat Eliyahu 9
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Petichat%20Eliyahu/r/9](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Petichat%20Eliyahu/r/9)
 
 
 יְהֵא רַעֲוָא מִן קֳדָם עַתִּיקָא קַדִּישָׁא דְכָל־קַדִּישִׁין. טְמִירָא דְּכָל־טְמִירִין סְתִימָא דְכֹֽלָּא דְּיִתְמְשָׁךְ טַלָּא עִלָּאָה מִנֵּיהּ לְמַלְיָא רֵישֵׁיהּ דִזְעֵיר אַנְפִּין וּלְהַטִּיל לַחֲקַל תַּפּוּחִין קַדִּישִׁין בִּנְהִֽירוּ דְּאַנְפִּין בְּרַעֲוָא וּבְחֶדְוָתָא דְכֹֽלָּא. וְיִתְמְשָָׁךְ מִן קֳדָם עַתִּיקָא קַדִּישָׁא דְכָל־קַדִּישִׁין טְמִירָא דְכָל־טְמִירִין סְתִימָא דְכֹֽלָא רְעוּתָא וְרַחֲמֵי חִנָּא וְחִסְדָּא בִּנְהִֽירוּ עִלָּאָה בִּרְעוּתָא וְחֶדְוָא עָלַי וְעַל־כָּל־בְּנֵי בֵֽיתִי וְעַל־כָּל־הַנִּלְוִים אֵלַי וְעַל־כָּל־יִשְׂרָאֵל עַמֵּיהּ. וְיִפְרְקִינָן מִכָּל־עַקְתִין בִּישִׁין דְּיֵיתוּן לְעָֽלְמָא וְיַזְמִין וְיִתְיְהִיב לָֽנָא וּלְכָל־נַפְשָׁתָֽנָא חִנָּא וְחִסְדָּא וְחַיֵּי אֲרִיכֵי וּמְזוֹנֵי רְוִיחֵי וְרַחֲמֵי מִן קֳדָמֵיהּ. אָמֵן כֵּן יְהִי רָצוֹן אָמֵן וְאָמֵן:
-
-
-Yehê ra'avá min kodam Atiká Kadišá d'khol-kadišin, tmirá d'khol-tmírin stímá d'khóla d'yit'mashakh talá ila'á minnei l'malyá reišei d'Zeir Anpin ul'háttil l'ḥakal tappuḥin kadišin b'nehiru d'anfin b'ra'avá uv'ḥedváta d'khóla. V'yit'mashakh min kodam Atiká Kadišá d'khol-kadišin, tmirá d'khol-tmírin stímá d'khóla, re'utá v'rakhaméi ḥiná v'ḥisdá b'nehiru ila'á b're'utá v'ḥedvá alai v'al-khol-b'nei veiti v'al-khol-hanilvim eilai v'al-khol-Yisra'el amei. V'yifr'kinan mikol-ak'tin bišin d'yeytun l'ol'má v'yazmin v'yityehiv laná u'l'khol-nafshotána ḥiná v'ḥisdá v'ḥayei arikhei u'm'zonéi revikhei v'rakhaméi min kodamei. Amen. Ken yehi ratzon. Amen v'Amen.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Petichat Eliyahu 10
@@ -864,18 +780,12 @@ Yehê ra'avá min kodam Atiká Kadišá d'khol-kadišin, tmirá d'khol-tmírin s
 אחר פתיחת אליהו זכור לטוב יאמרו מאמר רבי שמעון בר יוחאי הכתוב בזוהר הקדוש פרשת נח דף ס״ה ופקודי דף רס״ה: (בא״ח וישלח י״ב)
 
 
-Após a abertura de Eliyahu Zechor Latov, dirão as palavras de Rabbi Shimon bar Yochai, conforme escrito no Zohar HaKadosh, Parashat Noach, página 65, e Pekudei, página 265: (BeAh "Vayishlach" 12).
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Petichat Eliyahu 11
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Petichat%20Eliyahu/r/11](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Petichat%20Eliyahu/r/11)
 
 
 **אָמַר** רִבִּי שִׁמְעוֹן: אֲרִימִית יְדָאי בִּצְלוֹתִין לְעֵֽלָא, דְּכַד רְעוּתָא עִלָּאָה לְעֵֽלָא לְעֵֽלָא קַיְמָא עַל הַהוּא רְעוּתָא דְּלָא אִתְיְדַע וְלָא אִתְפַס כְּלָל לְעָֽלְמִֽין, רֵישָׁא דְסָתִים יַתִּיר לְעֵֽלָא, וְהַהוּא רֵישָׁא אַפִּיק מָאי דְּאַפִּיק וְלָא יְדִֽיעַ, וְנָהִיר מָאי דְּנָהִיר כֹּֽלָּא בִּסְתִֽימוּ, רְעוּ דְּמַחֲשָׁבָה עִלָּאָה לְמִרְדַּף אֲבַּתְרֵיהּ וּלְאִתְנַהֲרָא מִנֵּיהּ. חָד פְּרִֽיסוּ אִתְפְּרִיס, וּמִגּוֹ הַהוּא פְרִיסָא בִּרְדִיפוּ דְּהַהִיא מַחֲשָׁבָה עִלָּאָה מָטֵי וְלָא מָטֵי, עַד הַהוּא פְרִיסָא נָהִיר מָאי דְּנָהִיר, וּכְדֵין הַהוּא מַחֲשָׁבָה עִלָּאָה נָהִיר בִּנְהִירוּ סָתִים דְּלָא יְדִֽיעַ, וְהַהוּא מַחֲשָׁבָה לָא יָדַע, כְּדֵין בָּטַשׁ הַאי נְהִֽירוּ דְמַחֲשָׁבָה דְּלָא אִתְיְדַע בִּנְהִֽירוּ דְפַרְסָא דְּקָיְמָא דְּנָהִיר מִמָּה דְלָא יְדִֽיעַ וְלָא אִתְיְדַע וְלָא אִתְגַּלְיָא, וּכְדֵין דָּא נְהִֽירוּ דְמַחֲשָׁבָה דְּלָא אִתְיְדַע בָּטַשׁ בִּנְהִֽירוּ דִפְרִסָא וְנַהֲרִין כַּחֲדָא, וְאִתְעֲבִֽידוּ תִּשְׁעָה הֵיכָלִין. וְהֵיכָלִין לָאו אִנּוּן נְהוֹרִין, וְלָאו אִנּוּן רוּחִין, וְלָאו אִנּוּן נִשְׁמָתִין, וְלָא אִית מָאן דְּקַיְמָא בְהוּ. רְעוּתָא דְכָל־תִּשְׁעָה נְהוֹרִין דְּקַיְמֵי כֻלְּהוּ בְּמַחֲשָׁבָה, דְּאִֽיהוּ חָד מִנַּֽיְהוּ בְּחוּשְׁבָּנָא, כֻלְּהוּ לְמִרְדַּף בַּתְרַֽיְהוּ, בְּשַׁעְתָּא דְקַיְמֵי בְמַחֲשָׁבָה וְלָא מִתְדַּבְּקָן וְלָא אִתְיְדָֽעוּ, וְאִלֵּין לָא קַיְמֵי לָא בִרְעוּתָא וְלָא בְמַחֲשָׁבָה עִלָּאָה תַּפְסִין בָּהּ וְלָא תַּפְסִין, בְּאִלֵּין קַיְמֵי כָּל־רָזֵי דִמְהֵימְנוּתָא. וְכָל־אִנּוּן נְהוֹרִין מֵרָזָא דְמַחֲשָׁבָה עִלָּאָה וּלְתַתָּא, כֻּלְּהוּ אִקְּרוּן אֵין סוֹף. עַד הָכָא מָטוּ נְהוֹרִין, וְלָא מָטוּן וְלָא אִתְיְדָֽעוּ, לָאו הָכָא רְעוּתָא וְלָא מַחֲשָׁבָה כַּד נָהִיר מַחֲשָׁבָה וְלָא אִתְיְדַע מִמָּאן דְּנָהִיר, כְּדֵין אִתְלַבַּשׁ וְאַסְתִּים גּוֹ בִינָה, וְנָהִיר לְמָאן דְּנָהִיר, וְאָעִיל דָּא בְדָא, עַד דְּאִתְכְּלִֽילוּ כֻּלְּהוּ כַּחֲדָא. וּבְרָזָא דְקָרְבָּנָא כַּד סָלִיק, כֹּלָּא אִתְקְשַׁר דָּא בְדָא, וְנָהִיר דָּא בְדָא, כְּדֵין קַיְמֵי כֻלְּהוּ בִּסְלִֽיקוּ וּמַחֲשָׁבָה אִתְעַטָּר בְּאֵין סוֹף. הַהוּא נְהִֽירוּ דְּאִתְנְהִיר מִנֵּיהּ מַחֲשָׁבָה עִלָּאָה (דְּלָא אִתְיְדַע בָּהּ כְּלָל) אִקְּרֵי אֵין סוֹף, דְּמִנֵּיהּ אִשְׁתַּכַּח וְקַיְמָא וְנָהִיר לְמָאן דְּנָהִיר, וְעַל דָּא כֹּֽלָּא קָאִים. זַכָּאָה חוּלָקֵיהוֹן דְּצַדִּיקַיָא בְּעָֽלְמָא דֵין וּבְעָֽלְמָא דְאָתֵי:
-
-
-Amár Ribí Shim'on: Arimít yedái bitslotín le'elá, dechad re'utá iláá le'elá le'elá kaymá al hahu re'utá delo ityadá ve lo itpás kelál le'olamín, réishá desatím iatír le'elá, vehahu réishá afík maí de'afík velo yediá, venahir maí denahir kólá bis'timú, re'ú demachshavá iláá limradáf avateréih ul'itnahará minnéih. Chad parísu itparís, umigo hahu parisá biradifú dehahi machshavá iláá mateí velo mateí, ad hahu parisá nahir maí denahir, uchdein hahu machshavá iláá nahir binehiro s'tím delo yediá, vehahu machshavá lo yadá, chdein batsash hai nehiro demachshavá delo ityadá binehiro defarsá dekaymá denahir mimah delo yediá velo ityadá velo itgal'yá, uchdein dá nehiro demachshavá delo ityadá batsash binehiro diprisá veneharín kachadá, veit'avídu tish'á heichalín. Veheichalín lav innún nehorín, velav innún ruchín, velav innún nishmatín, velo it mán dekaymá b'hon. Re'utá dechol-tish'á nehorín dekayméi chul'hon bemachshavá, dei hu chad minnáhon bechushbáná, chul'hon limradáf batr'aihon, besha'atá dekayméi bemachshavá velo mitdabkán velo ityad'u, veilín lo kayméi lo bire'utá velo bemachshavá iláá tafsín bah velo tafsín, beilín kayméi chol-razei dimheimnutá. Vechol-innún nehorín merazá demachshavá iláá uletatá, chull'hon ik'rún ein sof. Ad hachá matú nehorín, velo matún velo ityad'u, lav hachá re'utá velo machshavá kad nahir machshavá velo ityadá mimman denahir, chdein itlavash v'astím go biná, venahir lemán denahir, ve'ail dá vedá, ad deitch'lílu chull'hon kachadá. Uverazá dekarbaná kad salík, kólá itch'shar dá vedá, venahir dá vedá, chdein kayméi chull'hon bis'likú umachshavá it'atar be'ein sof. Hahu nehiro de'itnehir minnéih machshavá iláá (delo ityadá bah kelál) ik'rei ein sof, deminnéih ishtachách vekaymá venahir lemán denahir, ve'al dá kólá ka'im. Zakáá chul'kéihon d'tzadikáya be'olmá dein uv'olmá de'atéi.
 
 
 
@@ -900,9 +810,6 @@ Order of Enwrapping with Tzitzit
 **לְשֵׁם** יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּיהּ, בִּדְחִילוּ וּרְחִימוּ, וּרְחִימוּ וּדְחִילוּ, לְיַחֲדָא שֵׁם יוֹ"ד קֵ"י בְּוָא"ו קֵ"י בְּיִחוּדָא שְׁלִים (יהוה) בְּשֵׁם כָּל־יִשְׂרָאֵל. הֲרֵינִי מוּכָן לְקַיֵּם מִצְוַת עֲשֵׂה לִלְבֹּשׁ טַלִּית מְצֻיֶּצֶת כְּהִלְכָתָהּ, כְּמוֹ שֶׁצִּוָּנוּ יְהֹוָה אֱלֹהֵֽינוּ בְּתוֹרָתוֹ הַקְּדוֹשָׁה: (במדבר טו לח) וְעָשׂ֨וּ לָהֶ֥ם צִיצִ֛ת עַל־כַּנְפֵ֥י בִגְדֵיהֶ֖ם. כְדֵי שֶׁנִּזְכֹּר כָּל־מִצְוֹתָיו לַעֲשׂוֹתָם שֶׁנֶּאֱמַר (במדבר טו לט) וּרְאִיתֶ֣ם אֹת֗וֹ וּזְכַרְתֶּם֙ אֶת־כׇּל־מִצְוֺ֣ת יְהֹוָ֔ה וַעֲשִׂיתֶ֖ם אֹתָ֑ם. וַהֲרֵינִי מוּכָן לְבָרֵךְ עַל עֲטִיפַת הַטָּלִית כְּתִקּוּן רַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה. וַהֲרֵינִי מְכַוֵּן לִפְטֹר בִּבְרָכָה זוֹ גַּם טַלִּית הַקָּטָן שֶׁעָלַי. כְּדֵי לַעֲשׂוֹת נַֽחַת רֽוּחַ לְיֽוֹצְרֵֽנוּ וְלַעֲשׂוֹת רְצוֹן בּֽוֹרְאֵֽנוּ. וִיהִ֤י ׀ נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ׃
 
 
-Leshem iechud Kudsha Brich Hu ushchintêhu, bidchilu urêchimô, urêchimô udchilu, lêiachadá shêm Yud Kei uvav ô vav Kei bêi'ichudá shelêm (Yud Hei Vav Hei) bêshêm col Israêl. Harêini muchân lêkayêm mitzvat assêh lilbôs Talit metsuiêtsêt kihilchatá, kemo shêtsivânu Yud Hei Vav Hei Eloheinu bêtorató hakdoshah: (Bamidbar 15:38) Veassu lahêm tzitzit al canfê vigdêhem. Kedêi shê nizcor col mitzvotav laassotam sheneemar (Bamidbar 15:39) Ureitem oto uzchartem et col mitzvot Yud Hei Vav Hei vaassitem otam. Vaarêini muchân lêvarech al atifat hatalit ketikun rabotênu zichronam livrachah. Vaarêini mechaven liftor bibrachah zo gam talit hakatan shealai. Kedei laassôt nachat rûach lyotzerênu ulaassôt retson boreinu. Vihî noam Adonai Eloheinu aleinu umaassei yadeinu conênah aleinu umaassei yadeinu conenêhu.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Order of Talit 3
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Order%20of%20Talit/r/3](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Order%20of%20Talit/r/3)
@@ -925,18 +832,12 @@ Blessed are You, L-rd, Our G-d, King of the Universe, that sanctified us with Hi
 **סדר הנחת תפילין**
 
 
-Ordem da Colocação dos Tefilin
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Order of Tefillin 2
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Order%20of%20Tefillin/r/2](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Order%20of%20Tefillin/r/2)
 
 
 **לְשֵׁם** יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּיהּ, בִּדְחִילוּ וּרְחִימוּ, וּרְחִימוּ וּדְחִילוּ, לְיַחֲדָא שֵׁם יוֹ"ד קֵ"י בְּוָא"ו קֵ"י בְּיִחוּדָא שְׁלִים (יהוה) בְּשֵׁם כָּל־יִשְׂרָאֵל. הֲרֵינִי מוּכָן לְקַיֵּם מִצְוַת עֲשֵׂה לְהָנִיחַ תְּפִלִּין בְּיָדִי וּבְרֹאשִׁי, כְּמוֹ שֶׁצִּוָּנוּ יְהֹוָה אֱלֹהֵֽינוּ: (דברים יא יח) וּקְשַׁרְתֶּ֨ם אֹתָ֤ם לְאוֹת֙ עַל־יֶדְכֶ֔ם וְהָי֥וּ לְטוֹטָפֹ֖ת בֵּ֥ין עֵינֵיכֶֽם. וְצִוָּנוּ הַקָּדוֹשׁ בָּרוּךְ הוּא לְהָנִיחַ אַרְבַּע פַּרְשִׁיּוֹת אֵלּוּ שֶׁיֵּשׁ בָּהֶם יִחוּד שְׁמוֹ וִיצִיאַת מִצְרַיִם עַל הַזְּרוֹעַ כְּנֶגֶד הַלֵּב, וְעַל הָרֹאשׁ כְּנֶגֶד הַמֹּחַ, כְּדֵי שֶׁנִּזְכֹּר נִסִּים וְנִפְלָאוֹת שֶׁעָשָׂה עִמָּנוּ. וַהֲרֵינִי מוּכָן לְבָרֵךְ הַבְּרָכָה שֶׁתִּקְנוּ רַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה עַל מִצְוַת הַתְּפִלִּין, וַהֲרֵינִי מְכַוֵּן לִפְטֹר בִּבְרָכָה זוֹ תְּפִלִּין שֶׁל יָד וּתְפִלִּין שֶׁל רֹאשׁ, וְיַעֲלֶה לְפָנֶיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלהֵי אֲבוֹתֵינוּ כְּאִלּוּ כִּוַּנְתִּי בְּכָל הַכַּוָּנוֹת הָרְאוּיוֹת לְכַוֵּן בַּהֲנָחַת הַתְּפִלִּין וּבַבְּרָכָה. וִיהִ֤י ׀ נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ׃
-
-
-Em nome da união de Kudsha Brich Hu e Sheckintei, com temor e amor, e com amor e temor, para unir o Nome Yud Kei Vav Kei em união completa (YHWH) no nome de todo Yisrael. Eis que estou preparado para cumprir o mandamento positivo de colocar os tefilin na minha mão e na minha cabeça, como Yehovah Eloheinu nos ordenou: (Devarim 11:18) "E os atareis como um sinal sobre vossas mãos, e eles serão como frontais entre vossos olhos." E o Santo Bendito Seja Ele nos ordenou a colocar estas quatro porções que contêm a unidade do Seu Nome e a saída de Mitzrayim no braço, oposto ao coração, e na cabeça, oposta ao cérebro, para que nos lembremos dos milagres e maravilhas que Ele fez conosco. E eis que estou preparado para abençoar a bênção instituída por nossos Rabbanim, que sua memória seja abençoada, sobre o mandamento dos tefilin, e eis que intenciono cumprir com esta bênção tanto os tefilin da mão quanto os tefilin da cabeça, e que suba diante de Ti, Yehovah Eloheinu e Elohim de nossos avós, como se eu tivesse concentrado em todas as intenções apropriadas durante a colocação dos tefilin e na bênção. E seja o favor de Adonai Eloheinu sobre nós, e estabeleça a obra de nossas mãos sobre nós; sim, estabeleça a obra de nossas mãos.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Order of Tefillin 3
@@ -962,9 +863,6 @@ Blessed are You, L-rd, Our G-d, King of the Universe, that sanctified us with Hi
 וְאֵרַשְׂתִּ֥יךְ לִ֖י לְעוֹלָ֑ם וְאֵרַשְׂתִּ֥יךְ לִי֙ בְּצֶ֣דֶק וּבְמִשְׁפָּ֔ט וּבְחֶ֖סֶד וּֽבְרַחֲמִֽים׃ וְאֵרַשְׂתִּ֥יךְ לִ֖י בֶּאֱמוּנָ֑ה וְיָדַ֖עַתְּ אֶת־יְהֹוָֽה׃
 
 
-Após colocar os tefilin da cabeça, imediatamente deve-se completar a colocação dos tefilin da mão com três voltas ao redor do dedo médio, chamado de amá, fazendo uma volta na junta média do dedo e duas voltas na junta inferior, e ao fazer as voltas mencionadas deve-se dizer (Orach Chaim Veira 16): Veerashtich li leolam veerashtich li betzedek uvmishpat uvechesed uverachamim. Veerashtich li beemunah vedayata et Adonai.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Order of Tefillin 5
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Order%20of%20Tefillin/r/5](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Order%20of%20Tefillin/r/5)
@@ -974,18 +872,12 @@ Após colocar os tefilin da cabeça, imediatamente deve-se completar a colocaç�
 **וַיְדַבֵּ֥ר** יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃ קַדֶּשׁ־לִ֨י כׇל־בְּכ֜וֹר פֶּ֤טֶר כׇּל־רֶ֙חֶם֙ בִּבְנֵ֣י יִשְׂרָאֵ֔ל בָּאָדָ֖ם וּבַבְּהֵמָ֑ה לִ֖י הֽוּא׃ וַיֹּ֨אמֶר מֹשֶׁ֜ה אֶל־הָעָ֗ם זָכ֞וֹר אֶת־הַיּ֤וֹם הַזֶּה֙ אֲשֶׁ֨ר יְצָאתֶ֤ם מִמִּצְרַ֙יִם֙ מִבֵּ֣ית עֲבָדִ֔ים כִּ֚י בְּחֹ֣זֶק יָ֔ד הוֹצִ֧יא יְהֹוָ֛ה אֶתְכֶ֖ם מִזֶּ֑ה וְלֹ֥א יֵאָכֵ֖ל חָמֵֽץ׃ הַיּ֖וֹם אַתֶּ֣ם יֹצְאִ֑ים בְּחֹ֖דֶשׁ הָאָבִֽיב׃ וְהָיָ֣ה כִֽי־יְבִיאֲךָ֣ יְהֹוָ֡ה אֶל־אֶ֣רֶץ הַֽ֠כְּנַעֲנִ֠י וְהַחִתִּ֨י וְהָאֱמֹרִ֜י וְהַחִוִּ֣י וְהַיְבוּסִ֗י אֲשֶׁ֨ר נִשְׁבַּ֤ע לַאֲבֹתֶ֙יךָ֙ לָ֣תֶת לָ֔ךְ אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָ֑שׁ וְעָבַדְתָּ֛ אֶת־הָעֲבֹדָ֥ה הַזֹּ֖את בַּחֹ֥דֶשׁ הַזֶּֽה׃ שִׁבְעַ֥ת יָמִ֖ים תֹּאכַ֣ל מַצֹּ֑ת וּבַיּוֹם֙ הַשְּׁבִיעִ֔י חַ֖ג לַיהֹוָֽה׃ מַצּוֹת֙ יֵֽאָכֵ֔ל אֵ֖ת שִׁבְעַ֣ת הַיָּמִ֑ים וְלֹֽא־יֵרָאֶ֨ה לְךָ֜ חָמֵ֗ץ וְלֹֽא־יֵרָאֶ֥ה לְךָ֛ שְׂאֹ֖ר בְּכׇל־גְּבֻלֶֽךָ׃ וְהִגַּדְתָּ֣ לְבִנְךָ֔ בַּיּ֥וֹם הַה֖וּא לֵאמֹ֑ר בַּעֲב֣וּר זֶ֗ה עָשָׂ֤ה יְהֹוָה֙ לִ֔י בְּצֵאתִ֖י מִמִּצְרָֽיִם׃ וְהָיָה֩ לְךָ֨ לְא֜וֹת עַל־יָדְךָ֗ וּלְזִכָּרוֹן֙ בֵּ֣ין עֵינֶ֔יךָ לְמַ֗עַן תִּהְיֶ֛ה תּוֹרַ֥ת יְהֹוָ֖ה בְּפִ֑יךָ כִּ֚י בְּיָ֣ד חֲזָקָ֔ה הוֹצִֽאֲךָ֥ יְהֹוָ֖ה מִמִּצְרָֽיִם׃ וְשָׁמַרְתָּ֛ אֶת־הַחֻקָּ֥ה הַזֹּ֖את לְמוֹעֲדָ֑הּ מִיָּמִ֖ים יָמִֽימָה׃
 
 
-Após colocar os tefilin, deve-se recitar as parashiot de Kadesh e Ve'hayah Ki Yeviacha para completar as quatro parashiot todos os dias. Se não for possível recitá-las antes da oração, deve-se dizê-las após a oração (Orach Chaim Veira 25): Vayedaber Adonai el Moshe lemor. Kadesh li chol bechor petter chol rechem bivnei Yisrael baadam uvabehemah li hu. Vayomer Moshe el haam zacor et hayom hazeh asher yetzatem mimitzrayim mibeit avadim ki bechozeq yad hotzi Adonai etchem mizeh velo yeachel chometz. Hayom atem yotzim bachodesh haaviv. Vehayah ki yeviacha Adonai el eretz hacnaani vehachiti vehaemori vehachivi vehayevusi asher nishba laavotecha latet lach eretz zavat chalav udvash veavadeta et haavodah hazot bachodesh hazeh. Shivat yamim tochel matzot uvayom hashvi’i chag laAdonai. Matzot yeachel et shivat hayamim velo yerá lach chometz velo yerá lach seor bekhol gevulecha. Vehigadeta levinkha bayom hahu lemor baavur zeh asah Adonai li betzetí mimitzrayim. Vehayah lach leot al yadecha ulezikaron bein eineicha lemaan tihyeh torat Adonai beficha ki beyad chazakah hotziacha Adonai mimitzrayim. Vesamarta et hachukah hazot lemoado mimyamim yamimah.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Order of Tefillin 6
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Order%20of%20Tefillin/r/6](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Order%20of%20Tefillin/r/6)
 
 
 **וְהָיָ֞ה** כִּֽי־יְבִאֲךָ֤ יְהֹוָה֙ אֶל־אֶ֣רֶץ הַֽכְּנַעֲנִ֔י כַּאֲשֶׁ֛ר נִשְׁבַּ֥ע לְךָ֖ וְלַֽאֲבֹתֶ֑יךָ וּנְתָנָ֖הּ לָֽךְ׃ וְהַעֲבַרְתָּ֥ כׇל־פֶּֽטֶר־רֶ֖חֶם לַֽיהֹוָ֑ה וְכׇל־פֶּ֣טֶר ׀ שֶׁ֣גֶר בְּהֵמָ֗ה אֲשֶׁ֨ר יִהְיֶ֥ה לְךָ֛ הַזְּכָרִ֖ים לַיהֹוָֽה׃ וְכׇל־פֶּ֤טֶר חֲמֹר֙ תִּפְדֶּ֣ה בְשֶׂ֔ה וְאִם־לֹ֥א תִפְדֶּ֖ה וַעֲרַפְתּ֑וֹ וְכֹ֨ל בְּכ֥וֹר אָדָ֛ם בְּבָנֶ֖יךָ תִּפְדֶּֽה׃ וְהָיָ֞ה כִּֽי־יִשְׁאׇלְךָ֥ בִנְךָ֛ מָחָ֖ר לֵאמֹ֣ר מַה־זֹּ֑את וְאָמַרְתָּ֣ אֵלָ֔יו בְּחֹ֣זֶק יָ֗ד הוֹצִיאָ֧נוּ יְהֹוָ֛ה מִמִּצְרַ֖יִם מִבֵּ֥ית עֲבָדִֽים׃ וַיְהִ֗י כִּֽי־הִקְשָׁ֣ה פַרְעֹה֮ לְשַׁלְּחֵ֒נוּ֒ וַיַּהֲרֹ֨ג יְהֹוָ֤ה כׇּל־בְּכוֹר֙ בְּאֶ֣רֶץ מִצְרַ֔יִם מִבְּכֹ֥ר אָדָ֖ם וְעַד־בְּכ֣וֹר בְּהֵמָ֑ה עַל־כֵּן֩ אֲנִ֨י זֹבֵ֜חַ לַֽיהֹוָ֗ה כׇּל־פֶּ֤טֶר רֶ֙חֶם֙ הַזְּכָרִ֔ים וְכׇל־בְּכ֥וֹר בָּנַ֖י אֶפְדֶּֽה׃ וְהָיָ֤ה לְאוֹת֙ עַל־יָ֣דְכָ֔ה וּלְטוֹטָפֹ֖ת בֵּ֣ין עֵינֶ֑יךָ כִּ֚י בְּחֹ֣זֶק יָ֔ד הוֹצִיאָ֥נוּ יְהֹוָ֖ה מִמִּצְרָֽיִם׃
-
-
-Vehayah ki yeviacha Adonai el eretz hakenaani kaasher nishba lecha velavotecha venatanah lach. Vehaavarta chol peter rechem laAdonai vechol peter sheger behemah asher yihyeh lach hazecharim laAdonai. Vechol peter chamor tipdeh vaseh veim lo tipdeh vaarapto vechol bechor adam bivaneicha tipdeh. Vehayah ki yishalkha vincha machar lemor mah zot veamarta eilav bechozek yad hotziánu Adonai mimitzrayim mibeit avadim. Vayehi ki hikshah Paroh lesalecheinu vayaharog Adonai chol bechor beeretz mitzrayim mibechor adam ve’ad bechor behemah al ken ani zoveach laAdonai chol peter rechem hazecharim vechol bechor banei afdeh. Vehayah leot al yadecha uletotafot bein eineicha ki bechozek yad hotziánu Adonai mimitzrayim.
 
 
 
@@ -999,18 +891,12 @@ Vehayah ki yeviacha Adonai el eretz hakenaani kaasher nishba lecha velavotecha v
 **תפילת חנה**
 
 
-A Tefilat Chana
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Hanna's Prayer 2
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hanna%27s%20Prayer/r/2](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hanna%27s%20Prayer/r/2)
 
 
 **וַתִּתְפַּלֵּ֤ל** חַנָּה֙ וַתֹּאמַ֔ר עָלַ֤ץ לִבִּי֙ בַּֽיהֹוָ֔ה רָ֥מָה קַרְנִ֖י בַּֽיהֹוָ֑ה רָ֤חַב פִּי֙ עַל־א֣וֹיְבַ֔י כִּ֥י שָׂמַ֖חְתִּי בִּישׁוּעָתֶֽךָ׃ אֵין־קָד֥וֹשׁ כַּיהֹוָ֖ה כִּ֣י אֵ֣ין בִּלְתֶּ֑ךָ וְאֵ֥ין צ֖וּר כֵּאלֹהֵֽינוּ׃ אַל־תַּרְבּ֤וּ תְדַבְּרוּ֙ גְּבֹהָ֣ה גְבֹהָ֔ה יֵצֵ֥א עָתָ֖ק מִפִּיכֶ֑ם כִּ֣י אֵ֤ל דֵּעוֹת֙ יְהֹוָ֔ה ולא [וְל֥וֹ] נִתְכְּנ֖וּ עֲלִלֽוֹת׃ קֶ֥שֶׁת גִּבֹּרִ֖ים חַתִּ֑ים וְנִכְשָׁלִ֖ים אָ֥זְרוּ חָֽיִל׃ שְׂבֵעִ֤ים בַּלֶּ֙חֶם֙ נִשְׂכָּ֔רוּ וּרְעֵבִ֖ים חָדֵ֑לּוּ עַד־עֲקָרָה֙ יָלְדָ֣ה שִׁבְעָ֔ה וְרַבַּ֥ת בָּנִ֖ים אֻמְלָֽלָה׃ יְהֹוָ֖ה מֵמִ֣ית וּמְחַיֶּ֑ה מוֹרִ֥יד שְׁא֖וֹל וַיָּֽעַל׃ יְהֹוָ֖ה מוֹרִ֣ישׁ וּמַעֲשִׁ֑יר מַשְׁפִּ֖יל אַף־מְרוֹמֵֽם׃ מֵקִ֨ים מֵעָפָ֜ר דָּ֗ל מֵֽאַשְׁפֹּת֙ יָרִ֣ים אֶבְי֔וֹן לְהוֹשִׁיב֙ עִם־נְדִיבִ֔ים וְכִסֵּ֥א כָב֖וֹד יַנְחִלֵ֑ם כִּ֤י לַֽיהֹוָה֙ מְצֻ֣קֵי אֶ֔רֶץ וַיָּ֥שֶׁת עֲלֵיהֶ֖ם תֵּבֵֽל׃ רַגְלֵ֤י חֲסִידָו֙ יִשְׁמֹ֔ר וּרְשָׁעִ֖ים בַּחֹ֣שֶׁךְ יִדָּ֑מּוּ כִּי־לֹ֥א בְכֹ֖חַ יִגְבַּר־אִֽישׁ׃ יְהֹוָ֞ה יֵחַ֣תּוּ מְרִיבָ֗ו עָלָו֙ בַּשָּׁמַ֣יִם יַרְעֵ֔ם יְהֹוָ֖ה יָדִ֣ין אַפְסֵי־אָ֑רֶץ וְיִתֶּן־עֹ֣ז לְמַלְכּ֔וֹ וְיָרֵ֖ם קֶ֥רֶן מְשִׁיחֽוֹ׃ אָת֙וֹהִי֙ כְּמָ֣ה רַבְרְבִ֔ין וְתִמְה֖וֹהִי כְּמָ֣ה תַקִּיפִ֑ין מַלְכוּתֵהּ֙ מַלְכ֣וּת עָלַ֔ם וְשׇׁלְטָנֵ֖הּ עִם־דָּ֥ר וְדָֽר: וַאֲנַ֤חְנוּ עַמְּךָ֨ ׀ וְצֹ֥אן מַרְעִיתֶךָ֮ נ֤וֹדֶ֥ה לְּךָ֗ לְע֫וֹלָ֥ם לְד֥וֹר וָדֹ֑ר נְ֝סַפֵּ֗ר תְּהִלָּתֶֽךָ: עֶ֤רֶב וָבֹ֣קֶר וְ֭צׇהֳרַיִם אָשִׂ֣יחָה וְאֶֽהֱמֶ֑ה וַיִּשְׁמַ֥ע קוֹלִֽי: בְּרׇן־יַ֭חַד כּ֣וֹכְבֵי בֹ֑קֶר וַ֝יָּרִ֗יעוּ כׇּל־בְּנֵ֥י אֱלֹהִֽים: לֹֽא־אִ֭ירָא מֵרִבְב֥וֹת עָ֑ם אֲשֶׁ֥ר סָ֝בִ֗יב שָׁ֣תוּ עָלָֽי: וַֽאֲנִי֙ בַּיהֹוָ֣ה אֲצַפֶּ֔ה אוֹחִ֖ילָה לֵאלֹהֵ֣י יִשְׁעִ֑י יִשְׁמָעֵ֖נִי אֱלֹהָֽי: בשבת ויום טוב אין אומרים פסוק זה אַֽל־תִּשְׂמְחִ֤י אֹיַ֙בְתִּי֙ לִ֔י כִּ֥י נָפַ֖לְתִּי קָ֑מְתִּי כִּֽי־אֵשֵׁ֣ב בַּחֹ֔שֶׁךְ יְהֹוָ֖ה א֥וֹר לִֽי: כִּֽי־לְךָ֣ יְהֹוָ֣ה הוֹחָ֑לְתִּי אַתָּ֥ה תַ֝עֲנֶ֗ה אֲדֹנָ֥י אֱלֹהָֽי: רַ֭גְלִי עָמְדָ֣ה בְמִישׁ֑וֹר בְּ֝מַקְהֵלִ֗ים אֲבָרֵ֥ךְ יְהֹוָֽה:
-
-
-E Chana titpaleil e tomá: "Alátz libí b'Adonai, ramáh karní b'Adonai; racháf pi al oyvái, ki samáchti viyshuató. Eín kadósh kaAdonai, ki eín biltecha; ve'ein tzur k'Eloheinu. Al tarbu t'dabru g'vohá g'vohá, yetzei aták mifíchém, ki El d'ot Adonai, velo nitkenu alilot. Keshét giborím chatím, venichshalím azru chayil. S'veím balechem nischáru, ur'reim chadélu. Ad akará yaldá shivá, verabát baním umlalá. Adonai memit um'chayé, morid sh'ol vaya'al. Adonai morish uma'asir, mashpil af maromém. Mekim meafár dal, meashpot yarim evyon, l'hoshiv im nedivim, v'chisei chavod yanachilém, ki laAdonai metzukei aretz, vayasheyt aleihem teivel. Ragléi chasidav yishmor, ur'sha'im bachoshech yidammu, ki lo vecho'ach yigbar ish. Adonai yechatu merivav, alav bashamáyim yara'em, Adonai yadin afsei aretz, veyiten oz l'malko, veyerem keren meshicho." Atóhi kemá ravrevím, vetimhóhi kemá takífím! Malchutei malchut olam, veshaltano im dor vagor. Va'anachnu am'cha vetzon mareitecha, nodé lecha leolám ledor vador, nesaper tehilatecha. Erev vavoker vetzohoráim asicha véhemeh, vayishma kolí. Beran yachad cochvei boker, vayari'u chol bnei Elohim. Lo irá merivvót am, asher savív shatu alai. Va'ani b'Adonai atzapeh, ochilah l'Eilohei yish'i; yishma'eini Elohai. (Em Shabat e Yom Tov este versículo não é recitado) Al tism'chi oyavti li, ki nafálti kamtí; ki eshev bachoshech, Adonai or li. Ki lecha Adonai hochalti, ata taaneh, Adonai Elohai. Raglí amda bemishor, bimak'helím avarech Adonai.
 
 
 
@@ -1024,9 +910,6 @@ E Chana titpaleil e tomá: "Alátz libí b'Adonai, ramáh karní b'Adonai; rach�
 **תפילת שחרית**
 
 
-A oração da manhã
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 2
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/2](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/2)
@@ -1035,9 +918,6 @@ A oração da manhã
 יזהר כל אדם לומר קודם פרשת העקידה נוסח זה, ובזה הנוסח שאומר האדם בכל יום קודם תפלה יהיה מוצל מלטותא דרבי שמעון בר יוחאי דלייט באדרא רבא דף קמ"א עמוד ב (ח"ג קמא, ב), וה' לא ימנע טוב להולכים בתמים (בא"ח מקץ י"ב)
 **רִבּוֹן** עָֽלְמָא יְהֵא רַעֲוָא קַמָּךְ לְמֵיהַב לָן חֵילָא לְאִתְעֲרָא בִּיקָרָךְ, וּלְמֶעְבַּד רְעוּתָךְ, וּלְסַדְּרָא כֹֽלָּא כִּדְקָא יָאוּת. וְאַף עַל גַּב דְּלֵית אֲנַן יָֽדְעִֽין לְשַׁוְּאָה רְעוּתָא וְלִבָּא לְתַקְּנָא כֹֽלָּא, יְהֵא רַעֲוָא קַמָּךְ דְּתִתְרְעֵי בְמִלִּין וּצְלוֹתָא דִּילָן, לְתַקָּנָא תִּקּוּנָא דִלְעֵֽלָּא כִּדְקָא יָאוּת, וְלֶהֱווּ הֵיכָלִין עִלָּאִין, וְרוּחִין עִלָּאִין עַיְלֵי הֵיכָלָא בְּהֵיכָלָא, וְרוּחָא בְּרוּחָא, עַד דְּמִתְחַבְּרָן בְּדוּכְתַּיְהוּ כִּדְקָא חָזֵי, שַׁיְפָא בְשַׁיְפָא, וְאִשְׁתְּלִימוּ דָּא בְדָא, וְאִתְיַחֲדוּ דָּא בְדָא עַד אִנּוּן חָד, וְנַהֲרִין דָּא בְדָא, וּכְדֵין נִשְׁמְתָא עִלָּאָה דְכֹלָּא אַתְיָא מִלְּעֵלָּא וְנָהִיר לוֹן, וְלֶהֱווּ נְהִירִין כֻּלְּהוּ בוֹצִינִין בִּשְׁלִימוּ כִּדְקָא חָזֵי, עַד דְּהַהוּא נְהוֹרָא עִלָּאָה אִתְּעַר, וְכֹלָּא אָעִיל לְגַבֵּי קֹדֶשׁ קָדָשִׁים, וְאִתְבָּרְכָא וְאִתְמַלְיָא כְּבֵירָא דְמַיִּין נָבְעִין וְלָא פָסְקִין, וְכֻלְּהוּ מִתְבָּרְכָן לְעֵלָּא וְתַתָּא, וְהַהוּא דְלָּא אִתְיְדַע וְלָא אָעִיל בְּחוּשְׁבָּנָא רְעוּתָא דְלָא אִתְּפַס לְעָלְמִין בָּסִים לְגוֹ לְגוֹ בְּגַוָּיְהוּ וְלָא אִתְיְדַע הַהוּא רְעוּתָא וְלָא אִתְּפַס לְמִנְדַּע, וּכְדֵין כֹּלָּא רְעוּתָא חֲדָא עַד אֵין סוֹף וְכֹלָּא אִיהוּ בִּשְׁלִימוּ מִלְּתַתָּא וּמִגּוֹ לְגוֹ עַד דְּאִתְעָבִיד כֹּלָּא חָד, וְאִתְמַלְיָא כֹּלָּא וְאִשְׁתְּלִים כֹּלָּא וְאִתְנְהִיר וְאִתְבַּסָּם כֹּלָּא כִּדְקָא יָאוּת:
 **רִבּוֹן** עָֽלְמָא יְהֵא רְעוּתָךְ עִם עַמָּךְ יִשְׂרָאֵל לְעָלַם, וּפֻרְקַן יְמִינָךְ אַחֲזֵי לְעַמָּךְ בְּבֵית מַקְדְּשָׁךְ, וּלְאַמְטוּיֵי לָנָא מִטּוּב נְהוֹרָךְ, וּלְקַבְּלָא צְלוֹתָנָא בְּרַחֲמֵי, יְהֵא רַעֲוָא קַמָּךְ דְּתֶהֱוֵי סָעִיד וְסָמִיךְ לָן, דְּנֵימָא מִלִּין בְּאֹרַח מֵישַׁר, בְּתִקּוּנָא דִלְעֵלָּא, בְּתִקּוּנִין דְּמַלְכָּא קַדִּישָׁא וּמַטְרוֹנִיתָא קַדִּישָׁא, וּלְמֶעְבַּד יִחוּדָא שְׁלִים, לְאַשְׁלָפָא לְהַהִיא נִשְׁמְתָה דְכָל־חַיֵי מִדַּרְגָּא לְדַרְגָּא עַד סוֹפָא דְכָל־דַּרְגִּין, בְּגִין דְּתֶהֱוֵי הַהִיא נִשְׁמְתָא מִשְׁתַּכְּחָא בְּכֹלָּא וּמִתְפַּשְּׁטָא בְּכֹלָּא, דְּהָא עֵילָּא וְתַתָּא תַּלְיָן בְּהַהִיא נִשְׁמְתָא וּמִתְקַיְּמֵי בָהּ:
-
-
-Cada pessoa deve ter o cuidado de recitar este texto antes da Parashá do Laço, e com este texto que uma pessoa diz todos os dias antes da oração será protegida do perigo pela Meritíssima Prece de Rabi Shimon bar Yochai, que está no Idra Rabá, página 141b (Parte 3, página inicial, b), e Hashem não negará o bem àqueles que andam na integridade (Orach Chaim 180:12). Ribon Olamá, Yehei Ra'avá Kammákh Lan Chailá Le'itar Bikará, Uleme'abd Re'utá, Ulesadra Kholá Kidká Ya'út. V'af Al Gab Delá Anan Yada'in Leshavá Re'utá Vilbá Letaken Kholá, Yehei Ra'avá Kammákh Detit'rei Bemilin Utzlotán, Letakana Tikuná Dil'eilá Kidká Ya'út, Vel'havu Heikhalin Ilá'in, Veruchin Ilá'in Ayli Heikhala Beheikhala, Veruchá Beruchá, Ad Demitchabran Beduchteihon Kidká Chazé, Sháifá Besháifá, Ve'ishtlimu Dá Bedá, Ve'it'yachadu Dá Bedá Ad Innun Chad, Venaharin Dá Bedá, Uchedein Nishmátá Ilá'á Dekholá Atiá Mil'eilá Venahir Lon, Vel'havu Nehirin Kulhon Votzin Beshlimú Kidká Chazé, Ad Dehahu Nehorá Ilá'á It'ar, Vekholá A'il Legabei Kodésh Kodashim, Ve'itvareichá Ve'itmalyá Kevirá Demayin Nav'in Velá Faskin, Vekulhon Mitvarechin Le'eilá Vetattá, Vehahu Delá Ityadá Velá A'il Bichushbená Re'utá Delá Itfas Le'olmin Basim Legó Legó Begaváihon Velá Ityadá Hahu Re'utá Velá Itfas Limdá, Uchedein Kholá Re'utá Chadá Ad Ein Sof Vekholá Ihu Bishlimú Milletatá Umigó Legó Ad De'it'avíd Kholá Chad, Ve'itmalyá Kholá Ve'ishtlim Kholá Ve'itnehir Ve'itvasám Kholá Kidká Ya'út. Ribon Olamá, Yehei Re'utá Im Ammá Yisra'el Le'olám, Ufirkán Yeminá Achazi Le'amá Beveit Mikdashá, Ul'amtuí Lan Mituv Nihorá, Ulkabelá Tzlotán Berachaméi, Yehei Ra'avá Kammákh Detehévi Sa'id Vesámich Lan, Denimá Milin Be'orách Meishár, Betikuná Dil'eilá, Betikunin Demalká Kadoshá Umatronaitá Kadoshá, Ul'me'abd Yichudá Shlem, Leshaláfá Lehahu Nishmátá Dekhol Chayei Midargá Ledargá Ad Sofá Dekhol Dargin, Bigín Detehévi Hahu Nishmátá Mishtachechá Bekholá Umitfashetá Bekholá, Dehá Eilá Vetattá Talin Behahu Nishmátá Umitkayméi Bah.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 3
@@ -1050,18 +930,12 @@ Cada pessoa deve ter o cuidado de recitar este texto antes da Parashá do Laço,
 וַהֲרֵינִי מְקַבֵּל עָלַי מִצְוַת עֲשֵׂה שֶׁל "וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ" וַהֲרֵינִי אוֹהֵב כָּל אֶחָד מִבְּנֵי יִשְׂרָאֵל כְּנַפְשִׁי וּמְאוֹדִי, וַהֲרֵינִי מְזַמֵּן אֶת פִּי לְהִתְפַּלֵּל לִפְנֵי מֶלֶךְ מַלְכֵי הַמְּלָכִים, הַקָּדוֹשׁ בָּרוּךְ הוּא:
 
 
-Para unir Kudsha Brich Hu e Sh'chinatêh com temor e amor, e amor e temor, para unir o Nome Yud Kei Vav Kei em união completa, no nome de todo Yisra'el. Eis que nós viemos para rezar a tefilá de Shacharit, que Avraham nosso pai, sobre ele a paz, estabeleceu, juntamente com todos os mitzvot nela contidas, para corrigir sua raiz no lugar elevado, para proporcionar Nachat Ruach ao nosso Criador e para cumprir a vontade do nosso Criador. E seja o favor de Adonai nosso Elohim sobre nós, e a obra de nossas mãos estabelecida sobre nós, sim, a obra de nossas mãos estabeleça-a. E eis que aceito sobre mim a mitzvat aseh de "V'ahavta l're'acha kamocha" (amarás ao teu próximo como a ti mesmo), e eis que amo a cada um dos filhos de Yisra'el como a minha própria alma e extremamente, e eis que dirijo meus lábios para rezar diante do Rei dos reis dos reis, o Kadosh Baruch Hu.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 4
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/4](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/4)
 
 
 **אֱלֹהֵינוּ** וֵאלֹהֵי אֲבוֹתֵינוּ, זָכְרֵנוּ בְּזִכְרוֹן טוֹב מִלְּפָנֶיךָ, וּפָקְדֵנוּ בִּפְקֻדַת יְשׁוּעָה וְרַחֲמִים מִשְּׁמֵי שְׁמֵי קֶדֶם, וּזְכֹר־לָנוּ יְהֹוָה אֱלֹהֵינוּ אַהֲבַת הַקַּדְמוֹנִים אַבְרָהָם יִצְחָק וְיִשְׂרָאֵל עֲבָדֶיךָ, אֶת הַבְּרִית וְאֶת הַחֶסֶד וְאֶת הַשְּׁבוּעָה שֶׁנִּשְׁבַּעְתָּ לְאַבְרָהָם אָבִינוּ בְּהַר הַמּוֹרִיָּה, וְאֶת הָעֲקֵדָה שֶׁעָקַד אֶת יִצְחָק בְּנוֹ עַל־גַּבֵּי הַמִּזְבֵּחַ כַּכָּתוּב בְּתוֹרָתָךְ:
-
-
-Eloheinu veElohei avoteinu, zachreinu bezichron tov mil'fanecha, ufakeidenu bifkudat yeshuah verachamim mishemei shemei kedem, uzchor-lanu Hashem Eloheinu ahavat hakadmonim Avraham Yitzchak veYisrael avadecha, et habrit ve'et hachesed ve'et hashvuah shenishbata leAvraham avinu behar Hamoriyah, ve'et haakeidah she'akad et Yitzchak bno al-gabei hamizbei'ach kakatuv beToratecha:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 5
@@ -1072,18 +946,12 @@ Eloheinu veElohei avoteinu, zachreinu bezichron tov mil'fanecha, ufakeidenu bifk
 **וַיְהִ֗י** אַחַר֙ הַדְּבָרִ֣ים הָאֵ֔לֶּה וְהָ֣אֱלֹהִ֔ים נִסָּ֖ה אֶת־אַבְרָהָ֑ם וַיֹּ֣אמֶר אֵלָ֔יו אַבְרָהָ֖ם וַיֹּ֥אמֶר הִנֵּֽנִי׃ וַיֹּ֡אמֶר קַח־נָ֠א אֶת־בִּנְךָ֨ אֶת־יְחִֽידְךָ֤ אֲשֶׁר־אָהַ֙בְתָּ֙ אֶת־יִצְחָ֔ק וְלֶ֨ךְ־לְךָ֔ אֶל־אֶ֖רֶץ הַמֹּרִיָּ֑ה וְהַעֲלֵ֤הוּ שָׁם֙ לְעֹלָ֔ה עַ֚ל אַחַ֣ד הֶֽהָרִ֔ים אֲשֶׁ֖ר אֹמַ֥ר אֵלֶֽיךָ׃ וַיַּשְׁכֵּ֨ם אַבְרָהָ֜ם בַּבֹּ֗קֶר וַֽיַּחֲבֹשׁ֙ אֶת־חֲמֹר֔וֹ וַיִּקַּ֞ח אֶת־שְׁנֵ֤י נְעָרָיו֙ אִתּ֔וֹ וְאֵ֖ת יִצְחָ֣ק בְּנ֑וֹ וַיְבַקַּע֙ עֲצֵ֣י עֹלָ֔ה וַיָּ֣קׇם וַיֵּ֔לֶךְ אֶל־הַמָּק֖וֹם אֲשֶׁר־אָֽמַר־ל֥וֹ הָאֱלֹהִֽים׃ בַּיּ֣וֹם הַשְּׁלִישִׁ֗י וַיִּשָּׂ֨א אַבְרָהָ֧ם אֶת־עֵינָ֛יו וַיַּ֥רְא אֶת־הַמָּק֖וֹם מֵרָחֹֽק׃ וַיֹּ֨אמֶר אַבְרָהָ֜ם אֶל־נְעָרָ֗יו שְׁבוּ־לָכֶ֥ם פֹּה֙ עִֽם־הַחֲמ֔וֹר וַאֲנִ֣י וְהַנַּ֔עַר נֵלְכָ֖ה עַד־כֹּ֑ה וְנִֽשְׁתַּחֲוֶ֖ה וְנָשׁ֥וּבָה אֲלֵיכֶֽם׃ וַיִּקַּ֨ח אַבְרָהָ֜ם אֶת־עֲצֵ֣י הָעֹלָ֗ה וַיָּ֙שֶׂם֙ עַל־יִצְחָ֣ק בְּנ֔וֹ וַיִּקַּ֣ח בְּיָד֔וֹ אֶת־הָאֵ֖שׁ וְאֶת־הַֽמַּאֲכֶ֑לֶת וַיֵּלְכ֥וּ שְׁנֵיהֶ֖ם יַחְדָּֽו׃ וַיֹּ֨אמֶר יִצְחָ֜ק אֶל־אַבְרָהָ֤ם אָבִיו֙ וַיֹּ֣אמֶר אָבִ֔י וַיֹּ֖אמֶר הִנֶּ֣נִּֽי בְנִ֑י וַיֹּ֗אמֶר הִנֵּ֤ה הָאֵשׁ֙ וְהָ֣עֵצִ֔ים וְאַיֵּ֥ה הַשֶּׂ֖ה לְעֹלָֽה׃ וַיֹּ֙אמֶר֙ אַבְרָהָ֔ם אֱלֹהִ֞ים יִרְאֶה־לּ֥וֹ הַשֶּׂ֛ה לְעֹלָ֖ה בְּנִ֑י וַיֵּלְכ֥וּ שְׁנֵיהֶ֖ם יַחְדָּֽו׃ וַיָּבֹ֗אוּ אֶֽל־הַמָּקוֹם֮ אֲשֶׁ֣ר אָֽמַר־ל֣וֹ הָאֱלֹהִים֒ וַיִּ֨בֶן שָׁ֤ם אַבְרָהָם֙ אֶת־הַמִּזְבֵּ֔חַ וַֽיַּעֲרֹ֖ךְ אֶת־הָעֵצִ֑ים וַֽיַּעֲקֹד֙ אֶת־יִצְחָ֣ק בְּנ֔וֹ וַיָּ֤שֶׂם אֹתוֹ֙ עַל־הַמִּזְבֵּ֔חַ מִמַּ֖עַל לָעֵצִֽים׃ וַיִּשְׁלַ֤ח אַבְרָהָם֙ אֶת־יָד֔וֹ וַיִּקַּ֖ח אֶת־הַֽמַּאֲכֶ֑לֶת לִשְׁחֹ֖ט אֶת־בְּנֽוֹ׃ וַיִּקְרָ֨א אֵלָ֜יו מַלְאַ֤ךְ יְהֹוָה֙ מִן־הַשָּׁמַ֔יִם וַיֹּ֖אמֶר אַבְרָהָ֣ם ׀ אַבְרָהָ֑ם וַיֹּ֖אמֶר הִנֵּֽנִי׃ וַיֹּ֗אמֶר אַל־תִּשְׁלַ֤ח יָֽדְךָ֙ אֶל־הַנַּ֔עַר וְאַל־תַּ֥עַשׂ ל֖וֹ מְא֑וּמָה כִּ֣י ׀ עַתָּ֣ה יָדַ֗עְתִּי כִּֽי־יְרֵ֤א אֱלֹהִים֙ אַ֔תָּה וְלֹ֥א חָשַׂ֛כְתָּ אֶת־בִּנְךָ֥ אֶת־יְחִידְךָ֖ מִמֶּֽנִּי׃ וַיִּשָּׂ֨א אַבְרָהָ֜ם אֶת־עֵינָ֗יו וַיַּרְא֙ וְהִנֵּה־אַ֔יִל אַחַ֕ר נֶאֱחַ֥ז בַּסְּבַ֖ךְ בְּקַרְנָ֑יו וַיֵּ֤לֶךְ אַבְרָהָם֙ וַיִּקַּ֣ח אֶת־הָאַ֔יִל וַיַּעֲלֵ֥הוּ לְעֹלָ֖ה תַּ֥חַת בְּנֽוֹ׃ וַיִּקְרָ֧א אַבְרָהָ֛ם שֵֽׁם־הַמָּק֥וֹם הַה֖וּא יְהֹוָ֣ה ׀ יִרְאֶ֑ה אֲשֶׁר֙ יֵאָמֵ֣ר הַיּ֔וֹם בְּהַ֥ר יְהֹוָ֖ה יֵרָאֶֽה׃ וַיִּקְרָ֛א מַלְאַ֥ךְ יְהֹוָ֖ה אֶל־אַבְרָהָ֑ם שֵׁנִ֖ית מִן־הַשָּׁמָֽיִם׃ וַיֹּ֕אמֶר בִּ֥י נִשְׁבַּ֖עְתִּי נְאֻם־יְהֹוָ֑ה כִּ֗י יַ֚עַן אֲשֶׁ֤ר עָשִׂ֙יתָ֙ אֶת־הַדָּבָ֣ר הַזֶּ֔ה וְלֹ֥א חָשַׂ֖כְתָּ אֶת־בִּנְךָ֥ אֶת־יְחִידֶֽךָ׃ כִּֽי־בָרֵ֣ךְ אֲבָרֶכְךָ֗ וְהַרְבָּ֨ה אַרְבֶּ֤ה אֶֽת־זַרְעֲךָ֙ כְּכוֹכְבֵ֣י הַשָּׁמַ֔יִם וְכַח֕וֹל אֲשֶׁ֖ר עַל־שְׂפַ֣ת הַיָּ֑ם וְיִרַ֣שׁ זַרְעֲךָ֔ אֵ֖ת שַׁ֥עַר אֹיְבָֽיו׃ וְהִתְבָּרְכ֣וּ בְזַרְעֲךָ֔ כֹּ֖ל גּוֹיֵ֣י הָאָ֑רֶץ עֵ֕קֶב אֲשֶׁ֥ר שָׁמַ֖עְתָּ בְּקֹלִֽי׃ וַיָּ֤שׇׁב אַבְרָהָם֙ אֶל־נְעָרָ֔יו וַיָּקֻ֛מוּ וַיֵּלְכ֥וּ יַחְדָּ֖ו אֶל־בְּאֵ֣ר שָׁ֑בַע וַיֵּ֥שֶׁב אַבְרָהָ֖ם בִּבְאֵ֥ר שָֽׁבַע׃
 
 
-Vayehi achar hadevarim ha'eleh veha'Elohim nissah et-Avraham vayomer eilav Avraham vayomer hineni. Vayomer kach-na et-bincha et-yechidecha asher ahavta et-Yitzchak velech-lecha el-eretz Hamoriyah veha'aleihu sham leolah al echad heharim asher omar eilecha. Vayashkem Avraham baboker vayachavosh et-chamoro vayikach et-shenei nearav ito ve'et Yitzchak bno vayevake'ah atzei olah vayakam vayeilech el-hamakom asher amar-lo ha'Elohim. Bayom hashlishi vayisa Avraham et-einav vayar et-hamakom meirachok. Vayomer Avraham el-ne'arav shevu-lachem poh im-hachamor va'ani vehana'ar neilechah ad-ko venishtachaveh venashuvah aleichem. Vayikach Avraham et-atzei haolah vayasem al-Yitzchak bno vayikach beyado et-ha'eish ve'et-hama'achelet vayelchu sheneihem yachdav. Vayomer Yitzchak el-Avraham aviv vayomer avi vayomer hineni beni vayomer hinei ha'eish veha'etzim ve'ayeh hasheh leolah? Vayomer Avraham Elohim yireh-lo haseh leolah beni vayelchu sheneihem yachdav. Vayavo'u el-hamakom asher amar-lo ha'Elohim vayiven sham Avraham et-hamizbei'ach vaya'aroch et-ha'etzim vaya'akod et-Yitzchak bno vayasem oto al-hamizbei'ach mima'al la'etzim. Vayishlach Avraham et-yado vayikach et-hama'achelet lishchot et-beno. Vayikra eilav mal'ach Hashem min-hashamayim vayomer Avraham Avraham vayomer hineni. Vayomer al-tishlach yadecha el-hana'ar ve'al-ta'aseh lo meumah ki atah yada'ti ki yerei Elohim ata velo chasachta et-bincha et-yechidecha mimmeni. Vayisa Avraham et-einav vayar vehinei-ayil achar ne'echaz basvach bekarnav vayelech Avraham vayikach et-ha'ayil vaya'aleihu leolah tachat beno. Vayikra Avraham shem-hamakom hahu Hashem Yir'eh asher ye'amair hayom behar Hashem yera'eh. Vayikra mal'ach Hashem el-Avraham shenit min-hashamayim. Vayomer bi nishbati ne'um-Hashem ki ya'an asher asita et-hadavar hazeh velo chasachta et-bincha et-yechidecha. Ki-varuch avarechecha veharbah arbeh et-zar'acha kechokhvei hashamayim vecachol asher al-sefat hayam ve'irash zarecha et-sha'ar oyevav. Vehitbarechu vezar'echa kol goyei ha'aretz eikev asher shamata bekoli. Vayashav Avraham el-ne'arav vayakumu vayelchu yachdav el-Be'er Sheva vayeishev Avraham biVe'er Sheva.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 6
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/6](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/6)
 
 
 יש נוהגים לומר את הקטע הבא
-
-
-Alguns têm o costume de recitar a seguinte passagem:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 7
@@ -1094,18 +962,12 @@ Alguns têm o costume de recitar a seguinte passagem:
 וְשָׁחַ֨ט אֹת֜וֹ עַ֣ל יֶ֧רֶךְ הַמִּזְבֵּ֛חַ צָפֹ֖נָה לִפְנֵ֣י יְהֹוָ֑ה וְזָרְק֡וּ בְּנֵי֩ אַהֲרֹ֨ן הַכֹּהֲנִ֧ים אֶת־דָּמ֛וֹ עַל־הַמִּזְבֵּ֖חַ סָבִֽיב:
 
 
-Veshachat oto al yerech hamizbei'ach tzafonah lifnei Hashem vezarku venei Aharon hakahanim et-damo al-hamizbei'ach saviv.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 8
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/8](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/8)
 
 
 יְהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, שֶׁתִּתְמַלֵּא רַחֲמִים עָלֵינוּ, וּבְכֵן בְּרוֹב רַחֲמֶיךָ תִּזְכּוֹר לָנוּ עֲקֵדָתוֹ שֶׁל יִצְחָק אָבִינוּ בֶּן אַבְרָהָם אָבִינוּ עָלָיו הַשָּׁלוֹם, כְּאִלּוּ אֶפְרוֹ צָבוּר וּמֻנָּח עַל גַּבֵּי הַמִּזְבֵּחַ, וְתַבִּיט בְּאֶפְרוֹ לְרַחֵם עָלֵינוּ, וּלְבַטֵּל מֵעָלֵינוּ כָּל־גְּזֵירוֹת קָשׁוֹת וְרָעוֹת, וּתְזַכֵּנוּ לָשׁוּב בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶיךָ, וְתַצִּילֵנוּ מִיֵּצֶר הָרָע וּמִכָּל חֵטְא וְעָוֹן, וְתַאֲרִיךְ יָמֵינוּ בַּטּוֹב וּשְׁנוֹתֵינוּ בַּנְּעִימִים:
-
-
-Yehi ratzon milefanecha Hashem Eloheinu veilohei avoteinu, shetimale rachamim aleinu, uvechein berov rachamecha tizkor lanu akeidato shel Yitzchak avinu ben Avraham avinu aleihem hashalom, ke'ilu eifro tsaveur umunach al gabei hamizbei'ach, vetabit be'eifro lirachem aleinu, ulevatteil me'aleinu kol-gezirot kashot verau'ot, utezakeinu lashuv beteshuvah sheleimah lefanecha, vetatzileinu miyetzer hara umikkol chet ve'avon, vet'arich yameinu batov ushenoteinu banne'imim.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 9
@@ -1116,18 +978,12 @@ Yehi ratzon milefanecha Hashem Eloheinu veilohei avoteinu, shetimale rachamim al
 **רִבּוֹנוֹ** שֶׁל עוֹלָם, כְּמוֹ שֶׁכָּבַשׁ אַבְרָהָם אָבִינוּ אֶת רַחֲמָיו לַעֲשׂוֹת רְצוֹנְךָ בְּלֵבָב שָׁלֵם, כֵּן יִכְבְּשׁוּ רַחֲמֶיךָ אֶת כַּעַסֶֽךָ, וְיִּגֹּלוּ רַחֲמֶיךָ עַל מִדּוֹתֶיךָ, וְתִתְנַהֵג עִמָּנוּ יְהֹוָה אֱלֹהֵינוּ בְּמִדַּת הַחֶסֶד וּבְמִדַּת הָרַחֲמִים, וְתִכָּנֵס לָנוּ לִפְנִים מִשּׁוּרַת הַדִּין, וּבְטוּבְךָ הַגָּדוֹל יָשׁוּב חֲרוֹן אַפָּךְ, מֵעַמָּךְ וּמֵעִירָךְ וּמֵאַרְצָךְ וּמִנַּחֲלָתָךְ, וְקַיֵם לָנוּ יְהֹוָה אֱלֹהֵינוּ אֶת הַדָּבָר שֶׁהִבְטַחְתָּנוּ בְּתוֹרָתָךְ עַל יְדֵי מֹשֶׁה עַבְדָּךְ כָּאָמוּר: וְזָכַרְתִּ֖י אֶת־בְּרִיתִ֣י יַעֲק֑וֹב וְאַף֩ אֶת־בְּרִיתִ֨י יִצְחָ֜ק וְאַ֨ף אֶת־בְּרִיתִ֧י אַבְרָהָ֛ם אֶזְכֹּ֖ר וְהָאָ֥רֶץ אֶזְכֹּֽר: וְנֶאֱמַר: וְאַף־גַּם־זֹ֠את בִּֽהְיוֹתָ֞ם בְּאֶ֣רֶץ אֹֽיְבֵיהֶ֗ם לֹֽא־מְאַסְתִּ֤ים וְלֹֽא־גְעַלְתִּים֙ לְכַלֹּתָ֔ם לְהָפֵ֥ר בְּרִיתִ֖י אִתָּ֑ם כִּ֛י אֲנִ֥י יְהֹוָ֖ה אֱלֹהֵיהֶֽם: וְזָכַרְתִּ֥י לָהֶ֖ם בְּרִ֣ית רִאשֹׁנִ֑ים אֲשֶׁ֣ר הוֹצֵֽאתִי־אֹתָם֩ מֵאֶ֨רֶץ מִצְרַ֜יִם לְעֵינֵ֣י הַגּוֹיִ֗ם לִהְי֥וֹת לָהֶ֛ם לֵאלֹהִ֖ים אֲנִ֥י יְהֹוָֽה: וְנֶאֱמַר: וְשָׁ֨ב יְהֹוָ֧ה אֱלֹהֶ֛יךָ אֶת־שְׁבוּתְךָ֖ וְרִחֲמֶ֑ךָ וְשָׁ֗ב וְקִבֶּצְךָ֙ מִכׇּל־הָ֣עַמִּ֔ים אֲשֶׁ֧ר הֱפִֽיצְךָ֛ יְהֹוָ֥ה אֱלֹהֶ֖יךָ שָֽׁמָּה: אִם־יִהְיֶ֥ה נִֽדַּחֲךָ֖ בִּקְצֵ֣ה הַשָּׁמָ֑יִם מִשָּׁ֗ם יְקַבֶּצְךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ וּמִשָּׁ֖ם יִקָּחֶֽךָ: וֶהֱבִיאֲךָ֞ יְהֹוָ֣ה אֱלֹהֶ֗יךָ אֶל־הָאָ֛רֶץ אֲשֶׁר־יָרְשׁ֥וּ אֲבֹתֶ֖יךָ וִֽירִשְׁתָּ֑הּ וְהֵיטִֽבְךָ֥ וְהִרְבְּךָ֖ מֵאֲבֹתֶֽיךָ: וְנֶאֱמַר עַל יְדֵי נְבִיאֶךָ: יְהֹוָ֥ה חׇנֵּ֖נוּ לְךָ֣ קִוִּ֑ינוּ הֱיֵ֤ה זְרֹעָם֙ לַבְּקָרִ֔ים אַף־יְשׁוּעָתֵ֖נוּ בְּעֵ֥ת צָרָֽה: וְנֶאֱמַר: וְעֵֽת־צָרָ֥ה הִיא֙ לְיַֽעֲקֹ֔ב וּמִמֶּ֖נָּה יִוָּשֵֽׁעַ: וְנֶאֱמַר: בְּֽכׇל־צָרָתָ֣ם ׀ לא [ל֣וֹ] צָ֗ר וּמַלְאַ֤ךְ פָּנָיו֙ הוֹשִׁיעָ֔ם בְּאַהֲבָת֥וֹ וּבְחֶמְלָת֖וֹ ה֣וּא גְאָלָ֑ם וַֽיְנַטְּלֵ֥ם וַֽיְנַשְּׂאֵ֖ם כׇּל־יְמֵ֥י עוֹלָֽם: וְנֶאֱמַר: יכוין לי"ג מדות מִי־אֵ֣ל כָּמ֗וֹךָ אל נֹשֵׂ֤א עָוֺן֙ רחום וְעֹבֵ֣ר עַל־פֶּ֔שַׁע וחנון לִשְׁאֵרִ֖ית נַחֲלָת֑וֹ ארך לֹֽא־הֶחֱזִ֤יק לָעַד֙ אַפּ֔וֹ אפים כִּֽי־חָפֵ֥ץ חֶ֖סֶד הֽוּא ורב חסד: יָשׁ֣וּב יְרַחֲמֵ֔נוּ ואמת יִכְבֹּ֖שׁ עֲוֺנֹתֵ֑ינוּ נצר חסד וְתַשְׁלִ֛יךְ בִּמְצֻל֥וֹת יָ֖ם כׇּל־חַטֹּאותָֽם לאלפים: תִּתֵּ֤ן אֱמֶת֙ לְיַֽעֲקֹ֔ב נושא עון חֶ֖סֶד לְאַבְרָהָ֑ם ופשע אֲשֶׁר־נִשְׁבַּ֥עְתָּ לַאֲבֹתֵ֖ינוּ וחטאה מִ֥ימֵי קֶֽדֶם ונקה: וְנֶאֱמַר: וַהֲבִיאוֹתִ֞ים אֶל־הַ֣ר קׇדְשִׁ֗י וְשִׂמַּחְתִּים֙ בְּבֵ֣ית תְּפִלָּתִ֔י עוֹלֹתֵיהֶ֧ם וְזִבְחֵיהֶ֛ם לְרָצ֖וֹן עַֽל־מִזְבְּחִ֑י כִּ֣י בֵיתִ֔י בֵּית־תְּפִלָּ֥ה יִקָּרֵ֖א לְכׇל־הָעַמִּֽים:
 
 
-Ribono shel olam, kemosh shekavesh Avraham avinu et rachamav la'asot retzonecha beleivav shalem, kein yikveshu rachamecha et-ka'asecha, veyigolu rachamecha al midotecha, vetitnahag imanu Hashem Eloheinu bemiddat hachesed uvemiddat harachamim, vetichanes lanu lifnim mishurat hadin, uvetovcha hagadol yashuv charon apecha, meal'ammecha ume'ircha ume'artzacha uminachalatecha, vekayeim lanu Hashem Eloheinu et-hadavar shehivtachtanu batorah al yedei Moshe avdecha ka'amar: vezacharti et-briti Yaakov ve'af et-briti Yitzchak ve'af et-briti Avraham ezkor veha'aretz ezkor. Venomar: ve'af gam-zot biheyotam be'eretz oyveihem lo-me'astim velo-ge'altem lechalotam lehaper briti itam ki ani Hashem Eloheihem. Venomar: vezacharti lahem brit rishonim asher hotzeitim me'eretz Mitzrayim le'einei hagoyim lihyot lahem leilohim ani Hashem. Venomar: veshev Hashem Eloheicha et-shevutcha verachamecha veshev vekibetzcha mikol-ha'amim asher hefitzcha Hashem Eloheicha shamah. Im-yihye nidachecha biketzeh hashamayim misham yekavetzcha Hashem Elohecha umisham yikachecha. Vehaviacha Hashem Elohecha el-ha'aretz asher-yarshu avotecha virishtah vehetivcha vehirbecha me'avotecha. Venomar al yedei neviecha: Hashem chanenu lach kivinu heye z'ro'am labekarim af yeshuatenu be'et tzarah. Venomar: ve'et-tzarah hi leYaakov umimenah yivashae. Venomar: bekhol-tzaratam lo tzar vel'mal'ach panav hoshiam be'ahavato uvechemlato hu gealam vayenatlem vayenase'em kol-yemei olam. Venomar: yachin ley"g middot Mi-el kamocha El nosei avon verachum ve'over al-pesha vechanun lish'erit nachalato erech lo-hechezik la'ad apo ki chafetz chesed hu verav chesed. Yashuv yerachameinu ve'emet yichbosh avonoteinu notzer chesed utashlich bimtzulot yam chol-chatotam le'alafim. Titain emet leYaakov nosei avon chesed leAvraham ufash'ah asher nishbata la'avoteinu vechat'ah mimei kedem venakeh. Venomar: vahavi'otim el-har kodshi v'simachtim bevait tefilati oloteihem vezivcheihem leratzon al-mizbei'ach ki veiti beit-tefilah yikare lechol-ha'amim.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 10
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/10](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/10)
 
 
 **אֵלּוּ** דְבָרִים שֶׁאֵין לָהֶם שִׁעוּר: הַפֵּאָה, וְהַבִּכּוּרִים, וְהָרֵאָיוֹן, וּגְמִילוּת חֲסָדִים, וְתַלְמוּד תּוֹרָה: אֵלּוּ דְבָרִים שֶׁאָדָם עוֹשֶׂה אוֹתָם וְאוֹכֵל פֵּרוֹתֵיהֶם בָּעוֹלָם הַזֶּה, וְהַקֶּרֶן קַיֶּמֶת לָעוֹלָם הַבָּא: וְאֵלּוּ הֵן: כִּבּוּד אָב וָאֵם, וּגְמִילוּת חֲסָדִים, וּבִקּוּר חוֹלִים, וְהַכְנָסַת אוֹרְחִים, וְהַשְׁכָּמַת בֵּית הַכְּנֶסֶת, וַהֲבָאַת שָׁלוֹם בֵּין אָדָם לַחֲבֵרוֹ וּבֵין אִישׁ לְאִשְׁתוֹ וְתַלְמוּד תּוֹרָה כְּנֶגֶד כֻּלָּם.
-
-
-Elu devarim she'ein lahem shiur: Hape'ah, vehabikkurim, veharea'yon, ug'milut chasadim, vetalmud torah. Elu devarim she'adam oseihem ve'ochel pe'roteihem ba'olam hazeh, vehakeren kayemet la'olam haba: v'elu hen: kibud av va'em, ug'milut chasadim, uvikur cholim, vehachnasat or'chim, vehashkamat beit hakneset, v'hava'at shalom bein adam lachavero uvein ish le'ishto vetalmud torah keneged kulam.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 11
@@ -1138,18 +994,12 @@ Elu devarim she'ein lahem shiur: Hape'ah, vehabikkurim, veharea'yon, ug'milut ch
 **לְעוֹלָם** יְהֵא אָדָם יְרֵא שָׁמַיִם בַּסֵּתֶר כְּבַגָּלוּי, וּמוֹדֶה עַל הָאֱמֶת, וְדוֹבֵר אֱמֶת בִּלְבָבוֹ, וְיַשְׁכִּים וְיֹאמַר: רִבּוֹן הָעוֹלָמִים וַאֲדוֹנֵי הָאֲדוֹנִים, לֹא עַל צִּדְקוֹתֵינוּ אֲנַחְנוּ מַפִּילִים תַּחֲנוּנֵינוּ לְפָנֶיךָ כִּי עַל רַחֲמֶיךָ הָרַבִּים: אֲדֹנָ֤י ׀ שְׁמָ֙עָה֙ אֲדֹנָ֣י ׀ סְלָ֔חָה אֲדֹנָ֛י הַֽקְשִׁ֥יבָה וַעֲשֵׂ֖ה אַל־תְּאַחַ֑ר לְמַֽעַנְךָ֣ אֱלֹהַ֔י כִּֽי־שִׁמְךָ֣ נִקְרָ֔א עַל־עִירְךָ֖ וְעַל־עַמֶּֽךָ׃ מָה אֲנַחְנוּ, מַה חַיֵּינוּ, מַה חַסְדֵנוּ, מַה־צִּדְקוֹתֵינוּ, מַה־כֹּחֵנוּ, מַה־גְּבוּרָתֵנוּ. מַה נֹּאמַר לְפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, הֲלֹא כָּל־הַגִבּוֹרִים כְּאַיִן לְפָנֶיךָ, וְאַנְשֵׁי הַשֵּׁם כְּלֹא הָיוּ, וַחֲכָמִים כִּבְלִי מַדָּע, וּנְבוֹנִים כִּבְלִי הַשְׂכֵּל, כִּי כָל־מַעֲשֵֽׂינוּ תֹֽהוּ, וִימֵי חַיֵּינוּ הֶבֶֶל לְפָנֶיךָ, וּמוֹתַ֨ר הָאָדָ֤ם מִן־הַבְּהֵמָה֙ אָ֔יִן כִּ֥י הַכֹּ֖ל הָֽבֶל׃ לְבַד הַנְּשָׁמָה הַטְּהוֹרָה שֶׁהִיא עֲתִידָה לִתֵּן דִּין וְחֶשְׁבּוֹן לִפְנֵי כִסֵּא כְבוֹדֶךָ. וְכָל־הַגּוֹיִם כְּאַיִן נֶגְדֶּךָ, שֶׁנֶּאֱמַר: הֵ֤ן גּוֹיִם֙ כְּמַ֣ר מִדְּלִ֔י וּכְשַׁ֥חַק מֹאזְנַ֖יִם נֶחְשָׁ֑בוּ הֵ֥ן אִיִּ֖ים כַּדַּ֥ק יִטּֽוֹל׃ אֲבָל אֲנַחְנוּ עַמְּךָ בְּנֵי בְרִיתֶךָ, בְּנֵי אַבְרָהָם אֹהֲבֶךָ שֶׁנִּשְׁבַּעְתָּ־לוֹ בְּהַר הַמּוֹרִיָּה, זֶרַע יִצְחָק עֲקֵדֶךָ שֶׁנֶּעֱקַד עַל־גַּבֵּי הַמִּזְבֵּחַ, עֲדַת יַעֲקֹב בִּנְךָ בְכוֹרֶךָ, שֶׁמֵּאַהֲבָתְךָ שֶׁאָהַבְתָּ אוֹתוֹ, וּמִשִּׂמְחָתְךָ שֶׁשָּׂמַחְתָּ־בּוֹ, קָרָאתָ אוֹתוֹ יִשְׂרָאֵל וִישֻׁרוּן:
 
 
-Le'olam yehi adam yerei shamayim baseter kevagalu, uemode al ha'emet, vedoveir emet bilvavo, v'yashkim v'yomar: Ribono shel olamim va'adonei ha'adonim, lo al tzidkoteinu anachnu mafillim tachanuneinu lefanecha ki al rachamecha harabbim. Adonai sha'ma Adonai solach Adonai hakshivah va'aseh al te'acher lema'an'cha Elohai ki shimcha nikra al-ir'cha ve'al ammecha. Mah anachnu, mah chayyeinu, mah chasdeinu, mah-tzidkoteinu, mah-kocheinu, mah-g'vurateinu. Mah nomar lefanecha Hashem Eloheinu veilohei avoteinu, halo kol-hagiborim ke'ayin lefanecha, ve'an'shei hashem ke'lo hayu, vachachamim kivil madua, unevonim kivil haskel, ki chol-ma'aseinu tohu, v'yemei chayyeinu hevel lefanecha, umotar ha'adam min-habehemah ayin ki hakol havel. Levad haneshamah hatt'horah shehi atidah litain din v'cheshbon lifnei kissai kvodecha. V'chol-hagoyim ke'ayin negdecha, shene'emar: Hen goyim kemar mid'li uk'shachak moznayim nech'shavu hen iyyim kadak yitol. Aval anachnu am'mecha b'nei britecha, b'nei Avraham ohavecha shenishba'ta-lo b'har hamoriyah, zera Yitzchak ake'decha shene'ekad al-gabei hamizbei'ach, adat Yaakov bin'cha bechor'cha, sheme'ahavatcha she'ahavta oto, umisimatcha shesamachta-bo, karata oto Yisrael viShurun.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 12
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/12](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/12)
 
 
 **לְפִיכָךְ** אֲנַחְנוּ חַיָּבִים לְהוֹדוֹת לָךְ, וּלְשַׁבְּחָךְ וּלְפָאֲרָךְ וּלְרוֹמְמָךְ, וְלִתֵּן שִׁיר שֶׁבַח וְהוֹדָאָה לְשִׁמְךָ הַגָּדוֹל בְּכָל יוֹם תָּמִיד. אַשְׁרֵינוּ, מַה טוֹב חֶלְקֵינוּ, וּמַה נָעִים גּוֹרָלֵנוּ, וּמַה יָפָה מְאוֹד יְרוּשָׁתֵינוּ, אַשְׁרֵינוּ כְּשֶׁאֲנַחְנוּ מַשְׁכִּימִים וּמַעֲרִיבִים בְּבָתֵּי כְּנֵסִיּוֹת וּבְבָתֵּי מִדְרָשׁוֹת וּמְיַחֲדִים שִׁמְךָ בְּכָל יוֹם תָּמִיד אוֹמְרִים פַּעֲמַיִם בְּאַהֲבָה:
-
-
-Lefichach anachnu chayavim lehodot lach, uleshabe'achacha ulfa'arecha ulromemcha, v'litain shir shevach v'hoda'ah lishmecha haggadol bechol yom tamid. Ashreinu, mah tov chelekenu, u'mah na'im goraleinu, u'mah yafeh me'od yerushateinu, ashreinu keshe'anachnu mashkimim uma'arivim bebatei kenesi'ot uvbatei midrashot ume'yachdim shimecha bechol yom tamid omrim pa'amayim be'ahava.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 13
@@ -1160,18 +1010,12 @@ Lefichach anachnu chayavim lehodot lach, uleshabe'achacha ulfa'arecha ulromemcha
 כשיגיע לקריאת שמע קודם פרשת התמיד יזהר לומר פסוקים שמע ישראל וברוך בכונה גדולה כמו קריאת שמע דיוצר (בא"ח מקץ ה"ז), ואם רואה שזמן קריאת שמע עובר יאמר כאן קריאת שמע כולה
 
 
-Quando chegar à leitura do Shemá antes da Parashá do Tamid, deve-se tomar cuidado para recitar os versículos de Shemá Israel e Baruch com grande intenção, como na leitura do Shemá do Yotzer (BeAch 46:7). E se perceber que o tempo da leitura do Shemá está passando, deve recitá-la aqui por completo.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 14
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/14](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/14)
 
 
 **שְׁמַ֖ע יִשְׂרָאֵ֑ל יְהֹוָ֥ה אֱלֹהֵ֖ינוּ יְהֹוָ֥ה ׀ אֶחָֽד**׃
-
-
-Shemá Yisra'el, Hashem Elohênu, Hashem Echad.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 15
@@ -1182,18 +1026,12 @@ Shemá Yisra'el, Hashem Elohênu, Hashem Echad.
 ואומר בלחש בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:
 
 
-E diz em voz baixa: Baruch shem kevod malchuto l'olam va'ed.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 16
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/16](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/16)
 
 
 **אַתָּה** הוּא אֶחָד קוֹדֵם שֶׁבָּרָאתָ הָעוֹלָם, וְאַתָּה הוּא אֶחָד לְאַחַר שֶׁבָּרָאתָ הָעוֹלָם, אַתָּה הוּא אֵל בָּעוֹלָם הַזֶּה, וְאַתָּה הוּא אֵל בָּעוֹלָם הַבָּא, וְאַתָּה־ה֑וּא וּ֝שְׁנוֹתֶ֗יךָ לֹ֣א יִתָּֽמּוּ׃ קַדֵּשׁ שְׁמָךְ בְּעוֹלָמָךְ עַל־עַם מְקַדְּשֵׁי שְׁמֶךָ, וּבִישׁוּעָתְךָ מַלְכֵּנוּ תָּרוּם וְתַגְבִּיהַּ קַרְנֵנוּ, וְתוֹשִׁיעֵנוּ בְּקָרוֹב לְמַעַן שְׁמֶךָ, בָּרוּךְ הַמְקַדֵּשׁ שְׁמוֹ בָּרַבִּים:
-
-
-Atá hu Echad kodém shebaráta haolám, veatá hu Echad leáchar shebaráta haolám, atá hu El baolám hazé, veatá hu El baolám habá, veatá-Hu ushnótêcha lo yitamu. Kadésh shemá beolamá al am mekadshei shemácha, uvishuatá Malkeinu tarum vetagbiáh karnénu, vetoshiénu bekarov lemaán shemácha, baruch hamkadesh shemó barabim.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 17
@@ -1204,9 +1042,6 @@ Atá hu Echad kodém shebaráta haolám, veatá hu Echad leáchar shebaráta hao
 **אַתָּה** הוּא יְהֹוָה הָאֱלֹהִים בַּשָּׁמַיִם מִמַּעַל וְעַל־הָאָרֶץ מִתַּחַת, בִּשְׁמֵי הַשָּׁמַיִם הָעֶלְיוֹנִים וְהַתַּחְתּוֹנִים, אַתָּה הוּא רִאשׁוֹן וְאַתָּה הוּא אַחֲרוֹן וּמִבַּלְעָדֶיךָ אֵין אֱלֹהִים. קַבֵּץ נְפוּצוֹת קֹוֶיךָ מֵאַרְבַּע כַּנְפוֹת הָאָרֶץ. יַכִּירוּ וְיֵדְעוּ כָּל בָּאֵי עוֹלָם כִּי אַתָּה הוּא הָאֱלֹהִים לְבַדְּךָ לְכָל מַמְלְכוֹת הָאָרֶץ, אַתָּה עָשִׂיתָ אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ, אֶת הַיָּם וְאֶת כָּל אֲשֶׁר בָּם, וּמִי בְּכָל מַעֲשֵׂה יָדֶיךָ בָּעֶלְיוֹנִים וּבַתַּחְתּוֹנִים שֶׁיֹּאמַר לָךְ מַה־תַּעֲשֶׂה וּמַה־תִּפְעָל. אָבִינוּ שֶׁבַּשָּׁמַיִם חַי וְקַיָּם, עֲשֵׂה עִמָּנוּ חֶסֶד בַּעֲבוּר כְּבוֹד שִׁמְךָ הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא שֶׁנִּקְרָא עָלֵינוּ, וְקַיֵּם לָנוּ יְהֹוָה אֱלֹהֵינוּ אֶת הַדָּבָר שֶׁהִבְטַחְתָּנוּ עַל יְדֵי צְפַנְיָה חוֹזָךְ כָּאָמוּר: בָּעֵ֤ת הַהִיא֙ אָבִ֣יא אֶתְכֶ֔ם וּבָעֵ֖ת קַבְּצִ֣י אֶתְכֶ֑ם כִּֽי־אֶתֵּ֨ן אֶתְכֶ֜ם לְשֵׁ֣ם וְלִתְהִלָּ֗ה בְּכֹל֙ עַמֵּ֣י הָאָ֔רֶץ בְּשׁוּבִ֧י אֶת־שְׁבוּתֵיכֶ֛ם לְעֵינֵיכֶ֖ם אָמַ֥ר יְהֹוָֽה:
 
 
-Atá hu Hashem HaElohim bashamáyim mima'al veal ha'aretz mitachat, bishméi hashamáyim haelyonim vehatachtónim, atá hu rishon veatá hu acharón umibal'adecha ein Elohim. Kabétz nafutzot kovecha me'arba kanfot ha'aretz. Yakiíru veyedaú kol baéi olám ki atá hu HaElohim levadécha lechol mamlechot ha'aretz, atá asita et hashamáyim veet ha'aretz, et hayám veet col asher bam, umi becol ma'asei yadécha baelyonim uva'tachtónim sheyomar lach má ta'aseh uma tipol. Avinu shebashamáyim chai vekayam, ase imánu chésed ba'avur kvod shimchá hagadol hagibor venora she nikrá aleinu, vekayém lanu Hashem Eloheinu et hadavar shehitvachta lanu al yedei Tzfaniá chozécha ka'omar: Ba'et hahi avi etchem uva'et kabetzi etchem ki etén etchem lesheim velithilá bichol améi ha'aretz beshuvi et shivuteichem le'eineichem amar Hashem.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 18
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/18](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/18)
@@ -1215,18 +1050,12 @@ Atá hu Hashem HaElohim bashamáyim mima'al veal ha'aretz mitachat, bishméi has
 **יְהִי רָצוֹן** מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ שֶׁתְּרַחֵם עָלֵינוּ, וְתִמְחוֹל לָנוּ אֶת כָּל חַטְּאוֹתֵינוּ, וּתְכַפֵּר לָנוּ אֶת־כָּל־עֲוֹנוֹתֵינוּ, וְתִמְחוֹל וְתִסְלַח לְכָל פְּשָׁעֵינוּ, וְתִּבְנֶה בֵּית הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ, וְנַקְרִיב לְפָנֶיךָ קָרְבַּן הַתָּמִיד שֶׁיְּכַפֵּר בַּעֲדֵינוּ, כְּמוֹ שֶׁכָּתַבְתָּ עָלֵינוּ בְּתוֹרָתָךְ עַל יְדֵי מֹשֶׁה עַבְדָּךְ כָּאָמוּר:
 
 
-Yehi ratzon mil'fanecha Hashem Eloheinu veilohei avoteinu shetirachem aleinu, vetimchol lanu et col chatateinu, utchaper lanu et col avonoteinu, vetimchol vetislah lechol pesha'einu, vetivné Beit Hamikdash bimeiráh biyameinu, venakriv lefanecha korban hatamid sheyechaper badádeinu, kemo shekatavta aleinu betoratecha al yedei Moshe avdécha ka'omar:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Morning Prayer 19
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/19](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Morning%20Prayer/r/19)
 
 
 **וַיְדַבֵּ֥ר** יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃ צַ֚ו אֶת־בְּנֵ֣י יִשְׂרָאֵ֔ל וְאָמַרְתָּ֖ אֲלֵהֶ֑ם אֶת־קׇרְבָּנִ֨י לַחְמִ֜י לְאִשַּׁ֗י רֵ֚יחַ נִֽיחֹחִ֔י תִּשְׁמְר֕וּ לְהַקְרִ֥יב לִ֖י בְּמוֹעֲדֽוֹ׃ וְאָמַרְתָּ֣ לָהֶ֔ם זֶ֚ה הָֽאִשֶּׁ֔ה אֲשֶׁ֥ר תַּקְרִ֖יבוּ לַיהֹוָ֑ה כְּבָשִׂ֨ים בְּנֵֽי־שָׁנָ֧ה תְמִימִ֛ם שְׁנַ֥יִם לַיּ֖וֹם עֹלָ֥ה תָמִֽיד׃ אֶת־הַכֶּ֥בֶשׂ אֶחָ֖ד תַּעֲשֶׂ֣ה בַבֹּ֑קֶר וְאֵת֙ הַכֶּ֣בֶשׂ הַשֵּׁנִ֔י תַּעֲשֶׂ֖ה בֵּ֥ין הָֽעַרְבָּֽיִם׃ וַעֲשִׂירִ֧ית הָאֵיפָ֛ה סֹ֖לֶת לְמִנְחָ֑ה בְּלוּלָ֛ה בְּשֶׁ֥מֶן כָּתִ֖ית רְבִיעִ֥ת הַהִֽין׃ עֹלַ֖ת תָּמִ֑יד הָעֲשֻׂיָה֙ בְּהַ֣ר סִינַ֔י לְרֵ֣יחַ נִיחֹ֔חַ אִשֶּׁ֖ה לַֽיהֹוָֽה׃ וְנִסְכּוֹ֙ רְבִיעִ֣ת הַהִ֔ין לַכֶּ֖בֶשׂ הָאֶחָ֑ד בַּקֹּ֗דֶשׁ הַסֵּ֛ךְ נֶ֥סֶךְ שֵׁכָ֖ר לַיהֹוָֽה׃ וְאֵת֙ הַכֶּ֣בֶשׂ הַשֵּׁנִ֔י תַּעֲשֶׂ֖ה בֵּ֣ין הָֽעַרְבָּ֑יִם כְּמִנְחַ֨ת הַבֹּ֤קֶר וּכְנִסְכּוֹ֙ תַּעֲשֶׂ֔ה אִשֵּׁ֛ה רֵ֥יחַ נִיחֹ֖חַ לַיהֹוָֽה׃
-
-
-Vayedaber Hashem el-Moshe leimor. Tzav et-bnei Yisra'el ve'amarta aleihem et-korbani lachmi le'ishi rei'ach nichochi tishmeru lehakriv li bemo'ado. Ve'amarta lahem zeh ha'ishah asher takrivu laHashem kevasim bnei-shanah temimim shnayim layom olah tamid. Et hakeves echad ta'aseh baboker ve'et hakeves hasheni ta'aseh bein haarbayim. Ve'asirit ha'eifah solet leminchah belulah beshemen katit revi'it hahin. Olah tamid ha'asu'ah behar Sinai lerei'ach nicho'ach isheh laHashem. Venisko revi'it hahin lakeves ha'echad bakodesh hasech nesec shechar laHashem. Ve'et hakeves hasheni ta'aseh bein haarbayim keminchat haboker uchenisko ta'aseh isheh rei'ach nicho'ach laHashem.
 
 
 
@@ -1326,9 +1155,6 @@ Bar Kapara taught once every sixty or seventy years there were remains [of the s
 
 
 **אַבַּיֵּי** יפסיק מעט הֲוָה מְסַדֵּר סֵדֶר הַמַּעֲרָכָה מִשְּׁמָא דִגְמָרָא, וְאַלִבָּא דְאַבָּא שָׁאוּל. מַעֲרָכָה גְּדוֹלָה קוֹדֶמֶת לְמַעֲרָכָה שְׁנִיָּה שֶׁל קְטֹרֶת, וּמַעֲרָכָה שְׁנִיָּה שֶׁל קְטֹרֶת קוֹדֶמֶת לְסִדּוּר שְׁנֵי גְזִירֵי עֵצִים, וְסִדּוּר שְׁנֵי גְזִירֵי עֵצִים קוֹדֵם לְדִישּׁוּן מִזְבַּח הַפְּנִימִי, וְדִישּׁוּן מִזְבַּח הַפְּנִימִי קוֹדֵם לַהֲטָבַת חָמֵשׁ נֵרוֹת, וַהֲטָבַת חָמֵשׁ נֵרוֹת קוֹדֶמֶת לְדַם הַתָּמִיד, וְדַם הַתָּמִיד קוֹדֵם לַהֲטָבַת שְׁתֵּי נֵרוֹת, וַהֲטָבַת שְׁתֵּי נֵרוֹת קוֹדֶמֶת לִקְטֹרֶת, וּקְטֹרֶת לְאֵבָרִים, וְאֵבָרִים לְמִנְחָה, וּמִנְחָה לַחֲבִיתִּין, וַחֲבִיתִּין לִנְסָכִין, וּנְסָכִין לְמוּסָפִין, וּמוּסָפִין לְבָזִיכִין, וּבָזִיכִין קוֹדְמִין לְתָמִיד שֶׁל בֵּין הָעַרְבָּיִם, שֶׁנֶּאֱמַר: וְעָרַ֤ךְ עָלֶ֙יהָ֙ הָֽעֹלָ֔ה וְהִקְטִ֥יר עָלֶ֖יהָ חֶלְבֵ֥י הַשְּׁלָמִֽים: עָלֶיהָ הַשְׁלֵם כָּל הַקָּרְבָּנוֹת כֻּלָּם:
-
-
-Abaye Yafsik Me’at Hevi Mesader Sedér HaMa’arachah Mishemah Degemara, Ve’aliba De’aba Shaul. Ma’arachah Gedolah Kodemet LeMa’arachah Sheniyah Shel Ketoret, U’ma’arachah Sheniyah Shel Ketoret Kodemet Lesidur Sheney Gizirei Etzim, Vesidur Sheney Gizirei Etzim Kodem Ledishun Mizbe’ach Hapnimiy, Vedishun Mizbe’ach Hapnimiy Kodem La’hetavat Chamisha Nerot, Ve’hetavat Chamisha Nerot Kodemet Ledam Hatamid, Vedam Hatamid Kodem La’hetavat Shetei Nerot, Ve’hetavat Shetei Nerot Kodemet Liketoret, U’ketoret Le’eivarim, Ve’eivarim Le’minchah, U’minchah Le’chavitin, Ve’chavitin Lin’sachim, U’n’sachim Lemosafim, U’mosafim Lebazichin, U’bazichin Kod’mim Letamid Shele Bein Ha’arbayim, Shen’emar: Ve’arak Alav Ha’olah Vehiktir Alav Chelev Hashelamim. Alav Hashalem Kol Hakr’vanot Kulam.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 10
@@ -1449,18 +1275,12 @@ Exalted sanctified be His (G·d's) great Name. [cong. Amen.] In this world that 
 **לָכֵן** יְהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, שֶׁיְּהֵא שִׂיחַ שִׂפְתוֹתֵינוּ זֶה חָשׁוּב וּמְקֻבָּל וּמְרוּצֶה לְפָנֶיךָ כְּאִילוּ הִקְרַבְנוּ קָרְבַּן הַתָּמִיד בְּמוֹעֲדוֹ וְעָמַדְנוּ עַל מַעֲמָדוֹ, כְּמוֹ שֶׁנֶּאֱמַר: וּֽנְשַׁלְּמָ֥ה פָרִ֖ים שְׂפָתֵֽינוּ׃ וְנֶאֱמַר: וְשָׁחַ֨ט אֹת֜וֹ עַ֣ל יֶ֧רֶךְ הַמִּזְבֵּ֛חַ צָפֹ֖נָה לִפְנֵ֣י יְהֹוָ֑ה וְזָרְק֡וּ בְּנֵי֩ אַהֲרֹ֨ן הַכֹּהֲנִ֧ים אֶת־דָּמ֛וֹ עַל־הַמִּזְבֵּ֖חַ סָבִֽיב: וְנֶאֱמַר: זֹ֣את הַתּוֹרָ֗ה לָֽעֹלָה֙ לַמִּנְחָ֔ה וְלַֽחַטָּ֖את וְלָאָשָׁ֑ם וְלַ֨מִּלּוּאִ֔ים וּלְזֶ֖בַח הַשְּׁלָמִֽים:
 
 
-Lachen Yehi Ratzon Milfanecha Hashem Eloheinu VeElohei Avoteinu, SheYehi Siach Sifvoteinu Ze Chashuv Umechubal Umerutzeh Lifanecha Ke'ilu Hikravnu Korban Hatamid BeMoado Va'amadnu Al Ma'amado, Kemo Shen'emar: Uneshalmah Parim Sefateinu. Ven'emar: Veshachat Oto Al Yerech Hamizbe'ach Tzafonah Lifnei Hashem Uzar'ku Bnei Aharon Hacohanim Et Damo Al Hamizbe'ach Saviv. Ven'emar: Zot HaTorah La'olah Laminchah Velachatat Velasham Velamilu'im Ulezavach Hashelamim.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 21
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/21](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/21)
 
 
 **אֵיזֶהוּ** מְקוֹמָן שֶׁל זְבָחִים, קָדְשִׁי קָדָשִׁים שְׁחִיטָתָן בַּצָּפוֹן, פַּר וְשָׂעִיר שֶׁל יוֹם הַכִּפּוּרִים שְׁחִיטָתָן בַּצָּפון, וְקִבּוּל דָּמָן בִּכְלֵי שָׁרֵת בַּצָּפוֹן, וְדָמָן טָעוּן הַזָּיָה עַל בֵּין הַבַּדִּים וְעַל הַפָּרֹכֶת וְעַל מִזְבַּח הַזָּהָב. מַתָּנָה אַחַת מֵהֶן מְעַכֶּבֶת. שִׁיְּירֵי הַדָּם הָיָה שׁוֹפֵךְ עַל יְסוֹד מַעֲרָבִי שֶׁל מִזְבֵּחַ הַחִיצוֹן. אִם לֹא נָתַן, לֹא עִכֵּב:
-
-
-Eizehu Makoman Shel Zevachim? Kodshi Kadashim Shechitatam Batzafon, Par Vesair Shel Yom Hakippurim Shechitatam Batzafon, VeKibul Damam Bichlei Shareit Batzafon, Vedamam Tatzun Hazayah Al Bein Habadim Ve'al Haparochet Ve'al Mizbach Hazahav. Matanah Achat Mehen Me'achevet. Shiyirei Hadam Hayah Shophech Al Yesod Maaravi Shel Mizbe'ach Hachitzon. Im Lo Natan, Lo Ichev.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 22
@@ -1471,18 +1291,12 @@ Eizehu Makoman Shel Zevachim? Kodshi Kadashim Shechitatam Batzafon, Par Vesair S
 **פָּרִים** הַנִּשְׂרָפִים וּשְׂעִירִים הַנִּשְׂרָפִים שְׁחִיטָתָן בַּצָּפוֹן, וְקִבּוּל דָּמָן בִּכְלֵי שָׁרֵת בַּצָּפוֹן, וְדָמָן טָעוּן הַזָּיָה עַל הַפָּרֹכֶת וְעַל מִזְבַּח הַזָּהָב. מַתָּנָה אַחַת מֵהֶן מְעַכֶּבֶת. שִׁיְרֵי הַדָּם הָיָה שׁוֹפֵךְ עַל יְסוֹד מַעֲרָבִי שֶׁל מִזְבַּח הַחִיצוֹן. אִם לֹא נָתַן, לֹא עִכֵּב. אֵלּוּ וְאֵלּוּ נִשְׂרָפִין בְּבֵית הַדָּשֶׁן:
 
 
-Parim Hanisrafim Useirim Hanisrafim Shechitatam Batzafon, VeKibul Damam Bichlei Shareit Batzafon, Vedamam Tatzun Hazayah Al Haparochet Ve'al Mizbach Hazahav. Matanah Achat Mehen Me'achevet. Shiyirei Hadam Hayah Shophech Al Yesod Maaravi Shel Mizbe'ach Hachitzon. Im Lo Natan, Lo Ichev. Elu VeElu Nisrafim Beveit Hadashen.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 23
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/23](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/23)
 
 
 **חַטֹּאת** הַצִּבּוּר וְהַיָּחִיד. אֵלּוּ הֵן חַטֹּאת הַצִּבּוּר, שְׂעִירֵי רָאשֵׁי חֳדָשִׁים וְשֶׁל מוֹעֲדוֹת, שְׁחִיטָתָן בַּצָּפוֹן, וְקִבּוּל דָּמָן בִּכְלֵי שָׁרֵת בַּצָּפוֹן, וְדָמָן טָעוּן אַרְבַּע מַתָּנוֹת עַל אַרְבַּע קְרָנוֹת, כֵּיצַד, עָלָה בַכֶּבֶשׁ וּפָנָה לַסּוֹבֵב, וּבָא לוֹ לְקֶרֶן דְּרוֹמִית מִזְרָחִית, מִזְרָחִית צְפוֹנִית, צְפוֹנִית מַעֲרָבִית, מַעֲרָבִית דְּרוֹמִית. שְׁיָרֵי הַדָּם הָיָה שׁוֹפֵךְ עַל יְסוֹד דְרוֹמִי, וְנֶאֱכָלִין לִפָנִים מִן הַקְּלָעִים לְזִכְרֵי כְהֻנָּה בְּכָל מַאֲכָל לְיוֹם וָלַיְלָה עַד חֲצוֹת:
-
-
-Chatot HaTzibur Vehayachid. Elu Hen Chatot HaTzibur, Seirei Rashei Chodashim Vesel Mo'adot, Shechitatam Batzafon, VeKibul Damam Bichlei Shareit Batzafon, Vedamam Tatzun Arba Matanot Al Arba Kranot, Keitzad? Alah Bachelvesh Ufanah Lasovev, Uva Lo Lekeren Deromit Mizrit, Mizrit Tzfonit, Tzfonit Maaravit, Maaravit Deromit. Shiyarei Hadam Hayah Shophech Al Yesod Deromi, Ven'echalin Lifnim Min Hakela'im LeZichrei Cohunah BeChol Ma'achal Leyom Valailah Ad Chatzot.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 24
@@ -1493,18 +1307,12 @@ Chatot HaTzibur Vehayachid. Elu Hen Chatot HaTzibur, Seirei Rashei Chodashim Ves
 **הָעוֹלָה**, קֹדֶשׁ קָדָשִׁים, שְׁחִיטָתָהּ בַּצָּפוֹן, וְקִבּוּל דָּמָהּ בִּכְלֵי שָׁרֵת בַּצָּפוֹן, וְדָמָהּ טָעוּן שְׁתֵּי מַתָּנוֹת שֶׁהֵן אַרְבַּע, וּטְעוּנָה הֶפְשֵׁט וְנִתּוּחַ וְכָלִיל לָאִשִּׁים:
 
 
-HaOlah, Kodesh Kadashim, Shechitatah Batzafon, VeKibul Damah Bichlei Shareit Batzafon, VeDamah Tatzun Shtei Matanot Shehen Arba, Ut'teunah Hephet VeNituch VeChalil La'eishim.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 25
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/25](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/25)
 
 
 **זִבְחֵי** שַׁלְמֵי צִבּוּר וַאֲשָׁמוֹת. אֵלּוּ הֵן אֲשָׁמוֹת, אָשָׁם גְּזֵלוֹת, אָשָׁם מְעִילוֹת, אָשָׁם שִׁפְחָה חֲרוּפָה, אָשָׁם נָזִיר, אָשָׁם מְצוֹרָע, אָשָׁם תָּלוּי, שְׁחִיטָתָן בַּצָּפוֹן, וְקִבּוּל דָּמָן בִּכְלִי שָׁרֵת בַּצָּפוֹן, וְדָמָן טָעוּן שְׁתֵּי מַתָּנוֹת שֶׁהֵן אַרְבַּע, וְנֶאֱכָלִין לְפָנִים מִן הַקְּלָעִים לְזִכְרֵי כְהֻנָּה בְּכָל מַאֲכָל לְיוֹם וָלַיְלָה עַד חֲצוֹת:
-
-
-Zivchei Shalmei Tzibur VeAshamot. Elu Hen Ashamot, Asham Gezelot, Asham Meiilot, Asham Shifchah Charufah, Asham Nazir, Asham Metzora, Asham Talui, Shechitatam Batzafon, VeKibul Damam Bichli Shareit Batzafon, Vedamam Tatzun Shtei Matanot Shehen Arba, Ven'echalin Lifnim Min Hakela'im LeZichrei Cohunah BeChol Ma'achal Leyom Valailah Ad Chatzot.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 26
@@ -1515,18 +1323,12 @@ Zivchei Shalmei Tzibur VeAshamot. Elu Hen Ashamot, Asham Gezelot, Asham Meiilot,
 **הַתּוֹדָה** וְאֵיל נָזִיר, קָדָשִׁים קַלִּים, שְׁחִיטָתָן בְּכָל מָקוֹם בָּעֲזָרָה, וְדָמָן טָעוּן שְׁתֵּי מַתָּנוֹת שֶׁהֵן אַרְבַּע, וְנֶאֱכָלִין בְּכָל הָעִיר, לְכָל אָדָם, בְּכָל מַאֲכָל, לְיוֹם וָלַיְלָה עַד חֲצוֹת. הַמּוּרָם מֵהֶם כַּיּוֹצֵא בָהֶם, אֶלָּא שֶׁהַמּוּרָם נֶאֱכָל לַכֹּהֲנִים לִנְשֵׁיהֶם וְלִבְנֵיהֶם וּלְעַבְדֵיהֶם:
 
 
-Hatodah VeEil Nazir, Kodoshim Kalim, Shechitatam BeChol Makom Ba'Azarah, Vedamam Tatzun Shtei Matanot Shehen Arba, Ven'echalin BeChol Ha'ir, LeChol Adam, BeChol Ma'achal, Leyom Valailah Ad Chatzot. Hamuram Mehem Kayotze Bam, Elah SheHamuram Ne'echal Lakohanim Linshaihem UleVneihem UleAvdeihem.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 27
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/27](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/27)
 
 
 **שְׁלָמִים**, קָדָשִׁים קַלִּים, שְׁחִיטָתָן בְּכָל מָקוֹם בָּעֲזָרָה, וְדָמָן טָעוּן שְׁתֵּי מַתָּנוֹת שֶׁהֵן אַרְבַּע, וְנֶאֱכָלִין בְּכָל הָעִיר לְכָל אָדָם בְּכָל מַאֲכָל לִשְׁנֵי יָמִים וָלַיְלָה אֶחָד. הַמּוּרָם מֵהֶם כַּיּוֹצֵא בָּהֶם, אֶלָּא שֶׁהַמּוּרָם נֶאֱכָל לַכֹּהֲנִים, לִנְשֵׁיהֶם וְלִבְנֵיהֶם וּלְעַבְדֵיהֶם:
-
-
-Shelamim, Kodoshim Kalim, Shechitatam BeChol Makom Ba'Azarah, Vedamam Tatzun Shtei Matanot Shehen Arba, Ven'echalin BeChol Ha'ir LeChol Adam BeChol Ma'achal Lishnei Yamim Valailah Echad. Hamuram Mehem Kayotze Bahem, Elah SheHamuram Ne'echal Lakohanim, Linshaihem UleVneihem UleAvdeihem.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 28
@@ -1537,18 +1339,12 @@ Shelamim, Kodoshim Kalim, Shechitatam BeChol Makom Ba'Azarah, Vedamam Tatzun Sht
 **הַבְּכוֹר** וְהַמַּעֲשֵׂר וְהַפֶּסַח, קָדָשִׁים קַלִּים, שְׁחִיטָתָן בְּכָל מָקוֹם בָּעֲזָרָה, וְדָמָן טָעוּן מַתָּנָה אַחַת, וּבִלְבָד שֶׁיִּתֵּן כְּנֶגֶד הַיְסוֹד. שִׁנָּה בַאֲכִילָתָן, הַבְּכוֹר נֶאֱכָל לַכֹּהֲנִים, וְהַמַּעֲשֵׂר לְכָל אָדָם, וְנֶאֱכָלִין בְּכָל הָעִיר בְּכָל מַאֲכָל לִשְׁנֵי יָמִים וָלַיְלָה אֶחָד. הַפֶּסַח אֵינוֹ נֶאֱכָל אֶלָּא בַלַּיְלָה, וְאֵינוֹ נֶאֱכָל אֶלָּא עַד חֲצוֹת, וְאֵינוֹ נֶאֱכָל אֶלָּא לִמְנוּיָו, וְאֵינוֹ נֶאֱכָל אֶלָּא צָלִי:
 
 
-Habechor VeHaMaaser VehaPesach, Kodoshim Kalim, Shechitatam BeChol Makom Ba'Azarah, Vedamam Tatzun Matanah Achat, Uvilvad SheYiten Keneged HaYesod. Shinah BeAchilatan, Habechor Ne'echal Lakohanim, Vehamaaser LeChol Adam, Ven'echalin BeChol Ha'ir LeChol Adam BeChol Ma'achal Lishnei Yamim Valailah Echad. HaPesach Eino Ne'echal Elah Balailah, VeEino Ne'echal Elah Ad Chatzot, VeEino Ne'echal Elah Limnuyav, VeEino Ne'echal Elah Tzeli.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 29
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/29](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/29)
 
 
 **רִבִּי** יִשְׁמָעֵאל אוֹמֵר: בִּשְׁלֹשׁ עֶשְׂרֵה מִדּוֹת הַתּוֹרָה נִדְרֶשֶׁת: מִקַּל וָחוֹמֶר, מִגְּזֵרָה שָׁוֶה, מִבִּנְיַן אָב וְכָתוּב אֶחָד, וּמִבִּנְיַן אָב וּשְׁנֵי כְתוּבִים, מִכְּלָל וּפְרָט, מִפְּרָט וּכְלָל, כְּלָל וּפְרָט וּכְלָל, אֵי אַתָּה דָן אֶלָּא כְּעֵין הַפְּרָט, מִכְּלָל שֶׁהוּא צָרִיךְ לִפְרָט, וּמִפְּרָט שֶׁהוּא צָרִיךְ לִכְלַל, וְכָל דָּבָר שֶׁהָיָה בִכְלָל וְיָצָא מִן הַכְּלָל לְלַמֵּד, לֹא לְלַמֵּד עַל עַצְמוֹ יָצָא, אֶלָּא לְלַמֵּד עַל הַכְּלָל כֻּלּוֹ יָצָא, וְכָל דָּבָר שֶׁהָיָה בִכְלָל, וְיָצָא לִטְעוֹן טָעוּן אַחֵר שֶׁהוּא כְעִנְיָנוֹ, יָצָא לְהָקֵל וְלֹא לְהַחְמִיר, וְכָל דָּבָר שֶׁהָיָה בִּכְלָל, וְיָצָא לִטְעֹן טָעוּן אַחֵר שֶׁלֹּא כְעִנְיָנוֹ, יָצָא לְהָקֵל וּלְהַחְמִיר, וְכָל דָּבָר שֶׁהָיָה בִּכְלָל, וְיָצָא לִדּוֹן בְּדָבָר חָדָשׁ, אֵי אַתָּה יָכוֹל לְהַחֲזִירוֹ לִכְלָלוֹ עַד שֶׁיַּחֲזִירֶנּוּ הַכָּתוּב לִכְלָלוֹ בְפֵירוּשׁ, וְדָבָר הַלָּמֵד מֵעִנְיָנוֹ, וְדָבָר הַלָּמֵד מִסּוֹפוֹ, וְכַן שְׁנֵי כְתוּבִים הַמַּכְחִישִׁים זֶה אֶת זֶה, עַד שֶׁיָּבֹא הַכָּתוּב הַשְּׁלִישִׁי וְיַכְרִיעַ בְּנֵיהֶם:
-
-
-Rebbi Yishmael Omer: Bishelosh Esrei Midot HaTorah Nidreshet: Mikal Vachomer, Migezerah Shaveh, MiBinyan Av VeKatuv Echad, UMibinyan Av Ushnei Ketuvim, Miklal Ufrat, MiPrat Ukhlal, Klal Uprat Ukhlal, Ei Atah Dan Elah Ke'ein Haprut, Miklal Shehu Tzarich Liprat, UmiPrat Shehu Tzarich Likhlal, VeChol Davar Shehayah Bichlal Veyatzah Min Haklal Lilamed, Lo Lilamed Al Atzmo Yatzah, Elah Lilamed Al Haklal Kuloh Yatzah, VeChol Davar Shehayah Bichlal Veyatzah Lit'on To'un Acher Shehu Ke'in Aniano, Yatzah Lehakel Veloh Lehachmir, VeChol Davar Shehayah Bichlal Veyatzah Lit'on To'un Acher Shelo Ke'in Aniano, Yatzah Lehakel Ulehachmir, VeChol Davar Shehayah Bichlal Veyatzah Lidon Bedavar Chadash, Ei Atah Yachol Lehachziruhu Likhlalo Ad Shehachzirenu Hakatuv Likhlalo Beferush, Vedavar Halameid Mei'inyano, Vedavar Halameid Misof, Vechein Shenei Ketuvim Hamachchishim Zeh Et Zeh, Ad Sheyavo Hakatuv Hashlishi Veyachri'a Beineihem.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 30
@@ -1559,18 +1355,12 @@ Rebbi Yishmael Omer: Bishelosh Esrei Midot HaTorah Nidreshet: Mikal Vachomer, Mi
 **יְהוּדָה** בֶּן תֵּימָא אוֹמֵר, הֱוֵי עַז כַּנָּמֵר, וְקַל כַּנֶּשֶׁר, וְרָץ כַּצְּבִי, וְגִבּוֹר כַּאֲרִי לַעֲשׂוֹת רְצוֹן אָבִיךָ שֶׁבַּשָּׁמַיִם. הוּא הָיָה אוֹמֵר, עַז פָּנִים לַגֵּיהִנָּם, וּבוֹשֶׁת פָּנִים לְגַן עֵדֶן:
 
 
-Yehudah Ben Teima Omer, Hevei Az Kanamer, VeKal Kanesser, VeRatz Katzevi, VeGibor Ka'ari La'asot Retzonecha Shebashamayim. Hu Hayah Omer, Az Panim Lagehinom, Uvoshet Panim Legan Eden.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 31
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/31](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/31)
 
 
 **יְהִי** רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, שֶׁתִּבְנֶה בֵּית הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ, וְתֵן חֶלְקֵנוּ בְּתוֹרָתָךְ, לַעֲשׂוֹת חֻקֵּי רְצוֹנָךְ, וּלְעָבְדָךְ בְּלֵבָב שָׁלֵם:
-
-
-Yehi Ratzon Milfanecha Hashem Eloheinu VeElohei Avoteinu, SheTivneh Beit HaMikdash Bimeheirah Beyameinu, Vetain Chelekenu Betoratecha, La'asot Chukei Retzonecha, Ule'avdacha Belevav Shalem.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 32
@@ -1581,18 +1371,12 @@ Yehi Ratzon Milfanecha Hashem Eloheinu VeElohei Avoteinu, SheTivneh Beit HaMikda
 ואומרים כאן קדיש "על ישראל"
 
 
-E dizemos aqui o Kaddish "Al Yisrael".
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 33
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/33](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/33)
 
 
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
-
-
-Yitgadal veyitkadash shemeh rabba. [Amên] Bealma divra, kirvuteh, veyamlich malchuteh, veyatzmach purkaneh, vikarev meshicheh. [Amên] Bechayêchon uvêyomechon uvêchayê dechol beit Yisrael, baagalá uvizman kariv, veimru Amên. [Amên] Yehê shemeh rabba mevorach lealam ulalmê almaya yitbarach. Veyishtabach. Veyitpaar. Veyitromam. Veyitnasei. Veyithadar. Veyitaleh. Veyithalal shemeh dekudsha, bêrich hu. [Amên] Leela min kol birkhata shirata, tushb’chata venechemata, daamiran bealma, veimru Amên. [Amên]
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 34
@@ -1603,9 +1387,6 @@ Yitgadal veyitkadash shemeh rabba. [Amên] Bealma divra, kirvuteh, veyamlich mal
 **עַל** יִשְׂרָאֵל וְעַל רַבָּנָן. וְעַל תַּלְמִידֵיהוֹן וְעַל כָּל תַּלְמִידֵי תַלְמִידֵיהוֹן. דְּעָסְקִין בְּאוֹרַיְתָא קַדִּשְׁתָּא. דִּי בְאַתְרָא הָדֵין וְדִי בְכָל אֲתַר וַאֲתַר. יְהֵא לָנָא וּלְהוֹן וּלְכוֹן חִנָּא וְחִסְדָּא וְרַחֲמֵי. מִן קֳדָם מָארֵי שְׁמַיָּא וְאַרְעָא וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Al Yisrael veal Rabanân, veal Talmideihon veal kol Talmidei Talmideihon, deaskin beOraita Kedisha, divbêatara hadên vedichol atar veatar. Yehê laná ulhôn ulchôn chiná vechisdá verachamei, min kodam Marê shamayá vearets, veimru Amên. [Amên]
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Incense Offering 35
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/35](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Incense%20Offering/r/35)
@@ -1614,9 +1395,6 @@ Al Yisrael veal Rabanân, veal Talmideihon veal kol Talmidei Talmideihon, deaski
 **יְהֵא** שְׁלָמָא רַבָּא מִן שְׁמַיָּא. חַיִּים וְשָׂבָע וִישׁוּעָה וְנֶחָמָה. וְשֵׁיזָבָא וּרְפוּאָה וּגְאוּלָה וּסְלִיחָה וְכַפָּרָה וְרֶוַח וְהַצָּלָה לָנוּ וּלְכָל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. [אָמֵן]
 
 **עוֹשֶׂה** שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. [אָמֵן]
-
-
-Yehê shlamá rabbá min shamayá, chayim vesavá vishuá venchamá, veshezavá urfuá ugeulá uslichá vechapará veravach vhatzalá lanu ulchol amo Yisrael, veimru Amên. [Amên]. Osseh shalom bimromav, hu berachamav yaaseh shalom aleinu veal kol amo Yisrael, veimru Amên. [Amên]
 
 
 
@@ -1630,18 +1408,12 @@ Yehê shlamá rabbá min shamayá, chayim vesavá vishuá venchamá, veshezavá 
 **הודו**
 
 
-Hodu
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Hodu 2
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/2](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/2)
 
 
 **הוֹד֤וּ** לַֽיהֹוָה֙ קִרְא֣וּ בִשְׁמ֔וֹ	הוֹדִ֥יעוּ בָעַמִּ֖ים עֲלִילֹתָֽיו׃ שִׁ֤ירוּ לוֹ֙ זַמְּרוּ־ל֔וֹ שִׂ֖יחוּ בְּכׇל־נִפְלְאֹתָֽיו׃ הִֽתְהַלְלוּ֙ בְּשֵׁ֣ם קׇדְשׁ֔וֹ יִשְׂמַ֕ח לֵ֖ב מְבַקְשֵׁ֥י יְהֹוָֽה׃ דִּרְשׁ֤וּ יְהֹוָה֙ וְעֻזּ֔וֹ בַּקְּשׁ֥וּ פָנָ֖יו תָּמִֽיד׃ זִכְר֗וּ נִפְלְאֹתָיו֙ אֲשֶׁ֣ר עָשָׂ֔ה מֹפְתָ֖יו וּמִשְׁפְּטֵי־פִֽיהוּ׃ זֶ֚רַע יִשְׂרָאֵ֣ל עַבְדּ֔וֹ בְּנֵ֥י יַעֲקֹ֖ב בְּחִירָֽיו: ה֚וּא יְהֹוָ֣ה אֱלֹהֵ֔ינוּ בְּכׇל־הָאָ֖רֶץ מִשְׁפָּטָֽיו׃ זִכְר֤וּ לְעוֹלָם֙ בְּרִית֔וֹ דָּבָ֥ר צִוָּ֖ה לְאֶ֥לֶף דּֽוֹר׃ אֲשֶׁ֤ר כָּרַת֙ אֶת־אַבְרָהָ֔ם וּשְׁבוּעָת֖וֹ לְיִצְחָֽק׃ וַיַּעֲמִידֶ֤הָ לְיַֽעֲקֹב֙ לְחֹ֔ק לְיִשְׂרָאֵ֖ל בְּרִ֥ית עוֹלָֽם׃ לֵאמֹ֗ר לְךָ֙ אֶתֵּ֣ן אֶֽרֶץ־כְּנָ֔עַן חֶ֖בֶל נַחֲלַתְכֶֽם׃ בִּהְיֽוֹתְכֶם֙ מְתֵ֣י מִסְפָּ֔ר כִּמְעַ֖ט וְגָרִ֥ים בָּֽהּ׃ וַיִּֽתְהַלְּכוּ֙ מִגּ֣וֹי אֶל־גּ֔וֹי וּמִמַּמְלָכָ֖ה אֶל־עַ֥ם אַחֵֽר׃ לֹֽא־הִנִּ֤יחַ לְאִישׁ֙ לְעׇשְׁקָ֔ם וַיּ֥וֹכַח עֲלֵיהֶ֖ם מְלָכִֽים׃ אַֽל־תִּגְּעוּ֙ בִּמְשִׁיחָ֔י וּבִנְבִיאַ֖י אַל־תָּרֵֽעוּ׃
-
-
-Hodu la'Adonai, kir'u viShemo; hodi'u va'amim alilotav. Shiru lo, zamru lo; sichu v'chol niflotav. Hit'halelu biSheim kodsho; yismach lev mevakshei Adonai. Dirshu Adonai v'ozzo; bakshu fanav tamid. Zichru niflotav asher asah, mofetav u'mishpetei piv. Zera Yisrael avdo, bnei Yaakov bachirav: hu Adonai Eloheinu; b'chol ha'aretz mishpatav. Zichru l'olam brito, davar tziva l'elef dor, asher karat et Avraham, u'shvuato l'Yitzchak. Vaya'amideha l'Yaakov l'chok, l'Yisrael brit olam: leimor lach etein eretz Kena'an, chevel nachalatchem. Bi'heyotechem metei mispar, kim'at, v'geirim bah. Vayit'hallechu migoy el goy, u'mimamlacha el am acher. Lo hinich l'ish l'oskam, vayochich aleihem melachim. Al tig'u v'meshichai, u'v'neviei al tare'u.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Hodu 3
@@ -1652,18 +1424,12 @@ Hodu la'Adonai, kir'u viShemo; hodi'u va'amim alilotav. Shiru lo, zamru lo; sich
 **שִׁ֤ירוּ** לַֽיהֹוָה֙ כׇּל־הָאָ֔רֶץ בַּשְּׂר֥וּ מִיּֽוֹם־אֶל־י֖וֹם יְשׁוּעָתֽוֹ׃ סַפְּר֤וּ בַגּוֹיִם֙ אֶת־כְּבוֹד֔וֹ בְּכׇל־הָעַמִּ֖ים נִפְלְאֹתָֽיו׃ כִּי֩ גָד֨וֹל יְהֹוָ֤ה וּמְהֻלָּל֙ מְאֹ֔ד וְנוֹרָ֥א ה֖וּא עַל־כׇּל־אֱלֹהִֽים׃ כִּ֠י כׇּל־אֱלֹהֵ֤י הָֽעַמִּים֙ אֱלִילִ֔ים יפסיק מעט וַיהֹוָ֖ה שָׁמַ֥יִם עָשָֽׂה׃ ה֤וֹד וְהָדָר֙ לְפָנָ֔יו עֹ֥ז וְחֶדְוָ֖ה בִּמְקֹמֽוֹ׃ הָב֤וּ לַֽיהֹוָה֙ מִשְׁפְּח֣וֹת עַמִּ֔ים הָב֥וּ לַיהֹוָ֖ה כָּב֥וֹד וָעֹֽז׃ הָב֥וּ לַֽיהֹוָ֖ה כְּב֣וֹד שְׁמ֑וֹ שְׂא֤וּ מִנְחָה֙ וּבֹ֣אוּ לְפָנָ֔יו הִשְׁתַּחֲו֥וּ לַֽיהֹוָ֖ה בְּהַדְרַת־קֹֽדֶשׁ׃ חִ֤ילוּ מִלְּפָנָיו֙ כׇּל־הָאָ֔רֶץ אַף־תִּכּ֥וֹן תֵּבֵ֖ל בַּל־תִּמּֽוֹט׃ יִשְׂמְח֤וּ הַשָּׁמַ֙יִם֙ וְתָגֵ֣ל הָאָ֔רֶץ וְיֹאמְר֥וּ בַגּוֹיִ֖ם יְהֹוָ֥ה מָלָֽךְ׃ יִרְעַ֤ם הַיָּם֙ וּמְלוֹא֔וֹ יַעֲלֹ֥ץ הַשָּׂדֶ֖ה וְכׇל־אֲשֶׁר־בּֽוֹ׃ אָ֥ז יְרַנְּנ֖וּ עֲצֵ֣י הַיָּ֑עַר מִלִּפְנֵ֣י יְהֹוָ֔ה כִּי־בָ֖א לִשְׁפּ֥וֹט אֶת־הָאָֽרֶץ׃ הוֹד֤וּ לַֽיהֹוָה֙ כִּ֣י ט֔וֹב כִּ֥י לְעוֹלָ֖ם חַסְדּֽוֹ׃ וְאִמְר֕וּ הוֹשִׁיעֵ֙נוּ֙ אֱלֹהֵ֣י יִשְׁעֵ֔נוּ וְקַבְּצֵ֥נוּ וְהַצִּילֵ֖נוּ מִן־הַגּוֹיִ֑ם לְהֹדוֹת֙ לְשֵׁ֣ם קׇדְשֶׁ֔ךָ לְהִשְׁתַּבֵּ֖חַ בִּתְהִלָּתֶֽךָ׃ בָּר֤וּךְ יְהֹוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל מִן־הָעוֹלָ֖ם וְעַ֣ד הָעֹלָ֑ם וַיֹּאמְר֤וּ כׇל־הָעָם֙ אָמֵ֔ן וְהַלֵּ֖ל לַיהֹוָֽה׃
 
 
-Shiru la'Adonai kol ha'aretz; basru miyom el yom yeshuato. Sapp'ru vagoyim et k'vodo, b'chol ha'amim niflotav. Ki gadol Adonai u'mehulal me'od, v'nora hu al kol elohim. Ki chol elohai ha'amim elilim, v'Adonai shamayim asah. Hod v'hadar l'fanav, oiz v'chedvah bimkomo. Havu la'Adonai mishp'chot amim; havu la'Adonai kavod va'oz. Havu la'Adonai k'vod Shemo; sa'u minchah u'vo'u l'fanav, hishtachavu la'Adonai b'hadrat kodesh. Chilu mil'fanav kol ha'aretz, af tichon teivel bal timot. Yism'chu hashamayim v'tagel ha'aretz, v'yomru vagoyim Adonai malach. Yir'am hayam um'lo'o, ya'alot hasadeh v'chol asher bo. Az y'ranenu atzei ha'ya'ar mil'fanei Adonai ki va lishpot et ha'aretz. Hodu la'Adonai ki tov, ki l'olam chasdo. V'imru hoshia'einu Elohei yish'einu, v'kabetzeinu v'hatzileinu min hagoyim, l'hodot l'Sheim kod'shecha, l'hishtabech bit'hilatecha. Baruch Adonai Elohei Yisrael min ha'olam v'ad ha'olam, vayomru chol ha'am Amen, v'halleluyah.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Hodu 4
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/4](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/4)
 
 
 **רוֹמְמ֡וּ** יְהֹ֘וָ֤ה אֱלֹהֵ֗ינוּ וְֽ֭הִשְׁתַּחֲווּ לַהֲדֹ֥ם רַגְלָ֗יו קָד֥וֹשׁ הֽוּא: רוֹמְמ֡וּ יְהֹ֘וָ֤ה אֱלֹהֵ֗ינוּ וְֽ֭הִשְׁתַּחֲווּ לְהַ֣ר קׇדְשׁ֑וֹ כִּי־קָ֝ד֗וֹשׁ יְהֹוָ֥ה אֱלֹהֵֽינוּ: וְה֤וּא רַח֨וּם ׀ יְכַפֵּ֥ר עָוֺן֮ וְֽלֹא־יַֽ֫שְׁחִ֥ית וְ֭הִרְבָּה לְהָשִׁ֣יב אַפּ֑וֹ וְלֹא־יָ֝עִ֗יר כׇּל־חֲמָתֽוֹ׃ אַתָּ֤ה יְהֹוָ֗ה לֹֽא־תִכְלָ֣א רַחֲמֶ֣יךָ מִמֶּ֑נִּי חַסְדְּךָ֥ וַ֝אֲמִתְּךָ֗ תָּמִ֥יד יִצְּרֽוּנִי: זְכֹר־רַחֲמֶ֣יךָ יְ֭הֹוָה וַחֲסָדֶ֑יךָ כִּ֖י מֵעוֹלָ֣ם הֵֽמָּה: תְּנ֥וּ עֹ֗ז לֵאלֹ֫הִ֥ים עַֽל־יִשְׂרָאֵ֥ל גַּאֲוָת֑וֹ וְ֝עֻזּ֗וֹ בַּשְּׁחָקִֽים: נ֤וֹרָ֥א אֱלֹהִ֗ים מִֽמִּקְדָּ֫שֶׁ֥יךָ אֵ֤ל יִשְׂרָאֵ֗ל ה֤וּא נֹתֵ֨ן ׀ עֹ֖ז וְתַעֲצֻמ֥וֹת לָעָ֗ם בָּר֥וּךְ אֱלֹהִֽים:
-
-
-Romemu Adonai Eloheinu, v'hishtachavu lahadom raglav; kadosh hu. Romemu Adonai Eloheinu, v'hishtachavu l'har kodsho; ki kadosh Adonai Eloheinu. V'hu rachum, y'chapeir avon v'lo yashchit, v'hirbah l'hashiv apo v'lo ya'ir chol chamato. Atah Adonai lo tichlah rachamecha mimeinu; chasdecha v'amitecha tamid yatzruni. Z'chor rachamecha Adonai v'chasadecha ki meiolam hemah. T'nu oiz l'Elohim al Yisrael ga'avato, v'ozzo bashchakim. Nora Elohim mimikdashcha; Elohei Yisrael hu noten oiz v'ta'atzumot la'am. Baruch Elohim.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Hodu 5
@@ -1674,18 +1440,12 @@ Romemu Adonai Eloheinu, v'hishtachavu lahadom raglav; kadosh hu. Romemu Adonai E
 **אֵל־נְקָמ֥וֹת** יְהֹוָ֑ה אֵ֖ל נְקָמ֣וֹת הוֹפִֽיעַ: הִ֭נָּשֵׂא שֹׁפֵ֣ט הָאָ֑רֶץ הָשֵׁ֥ב גְּ֝מ֗וּל עַל־גֵּאִֽים: לַֽיהֹוָ֥ה הַיְשׁוּעָ֑ה עַֽל־עַמְּךָ֖ בִרְכָתֶ֣ךָ סֶּֽלָה: יְהֹוָ֣ה צְבָא֣וֹת עִמָּ֑נוּ מִשְׂגָּֽב־לָ֨נוּ אֱלֹהֵ֖י יַֽעֲקֹ֣ב סֶֽלָה׃ יְהֹוָ֥ה צְבָא֑וֹת אַֽשְׁרֵ֥י אָ֝דָ֗ם בֹּטֵ֥חַ בָּֽךְ׃ יְהֹוָ֥ה הוֹשִׁ֑יעָה הַ֝מֶּ֗לֶךְ יַעֲנֵ֥נוּ בְיוֹם־קׇרְאֵֽנוּ: הוֹשִׁ֤יעָה ׀ אֶת־עַמֶּ֗ךָ וּבָרֵ֥ךְ אֶת־נַחֲלָתֶ֑ךָ וּֽרְעֵ֥ם וְ֝נַשְּׂאֵ֗ם עַד־הָעוֹלָֽם: נַ֭פְשֵׁנוּ חִכְּתָ֣ה לַֽיהֹוָ֑ה עֶזְרֵ֖נוּ וּמָגִנֵּ֣נוּ הֽוּא: כִּי־ב֭וֹ יִשְׂמַ֣ח לִבֵּ֑נוּ כִּ֤י בְשֵׁ֖ם קׇדְשׁ֣וֹ בָטָֽחְנוּ: יְהִי־חַסְדְּךָ֣ יְהֹוָ֣ה עָלֵ֑ינוּ כַּ֝אֲשֶׁ֗ר יִחַ֥לְנוּ לָֽךְ: הַרְאֵ֣נוּ יְהֹוָ֣ה חַסְדֶּ֑ךָ וְ֝יֶשְׁעֲךָ֗ תִּתֶּן־לָֽנוּ: ק֭וּמָֽה עֶזְרָ֣תָה לָּ֑נוּ וּ֝פְדֵ֗נוּ לְמַ֣עַן חַסְדֶּֽךָ: אָֽנֹכִ֨י ׀ יְהֹ֘וָ֤ה אֱלֹהֶ֗יךָ הַֽ֭מַּעַלְךָ מֵאֶ֣רֶץ מִצְרָ֑יִם הַרְחֶב־פִּ֗֝יךָ וַאֲמַלְאֵֽהוּ: אַשְׁרֵ֣י הָ֭עָם שֶׁכָּ֣כָה לּ֑וֹ אַֽשְׁרֵ֥י הָ֝עָ֗ם שֱׁיְהֹוָ֥ה אֱלֹהָֽיו: וַאֲנִ֤י ׀ בְּחַסְדְּךָ֣ בָטַחְתִּי֮ יָ֤גֵ֥ל לִבִּ֗י בִּֽישׁוּעָ֫תֶ֥ךָ אָשִׁ֥ירָה לַֽיהֹוָ֑ה כִּ֖י גָמַ֣ל עָלָֽי:
 
 
-Eil nekamot Adonai, Eil nekamot hofia. Hinasei shofeit ha'aretz, hashiv g'mul al ge'im. La'Adonai hay'shuah; al amecha bir'chatecha selah. Adonai Tzva'ot imanu; misgav lanu Elohei Yaakov selah. Adonai Tzva'ot, ashrei adam botie'ach bach. Adonai hoshiah, hamelech ya'aneinu b'yom kareinu. Hoshi'ah et amecha u'vareich et nachalatecha, ur'eim v'nasa'eim ad ha'olam. Nafsheinu chiketa l'Adonai, ezreinu u'magineinu hu. Ki vo yismach libeinu, ki b'Sheim kodsho batuachnu. Y'hi chasdecha Adonai aleinu, ka'asher yichalnu lach. Har'einu Adonai chasdecha, v'yeshuatecha titen lanu. Kumah ezrat lanu uf'deinu l'ma'an chasdecha. Anochi Adonai Eloheicha, hamaga'leich me'eretz Mitzrayim, harchev picha, va'amaleihu. Ashrei ha'am she'chacha lo, ashrei ha'am she'Adonai Eloheihem. Va'ani b'chasdecha batuachti; yagel libi b'yishuatecha. Ashirah la'Adonai ki gamal alai.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Hodu 6
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/6](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/6)
 
 
 **אֲרוֹמִמְךָ֣** יְ֭הֹוָה כִּ֣י דִלִּיתָ֑נִי וְלֹֽא־שִׂמַּ֖חְתָּ אֹיְבַ֣י לִֽי׃ יְהֹוָ֥ה אֱלֹהָ֑י שִׁוַּ֥עְתִּי אֵ֝לֶ֗יךָ וַתִּרְפָּאֵֽנִי׃ יְֽהֹוָ֗ה הֶעֱלִ֣יתָ מִן־שְׁא֣וֹל נַפְשִׁ֑י חִ֝יִּיתַ֗נִי מיורדי [מִיׇּֽרְדִי]־בֽוֹר׃ זַמְּר֣וּ לַיהֹוָ֣ה חֲסִידָ֑יו וְ֝הוֹד֗וּ לְזֵ֣כֶר קׇדְשֽׁוֹ׃ כִּ֤י רֶ֨גַע ׀ בְּאַפּוֹ֮ חַיִּ֢ים בִּרְצ֫וֹנ֥וֹ בָּ֭עֶרֶב יָלִ֥ין בֶּ֗כִי וְלַבֹּ֥קֶר רִנָּֽה׃ וַ֭אֲנִי אָמַ֣רְתִּי בְשַׁלְוִ֑י בַּל־אֶמּ֥וֹט לְעוֹלָֽם׃ יְֽהֹוָ֗ה בִּרְצוֹנְךָ֮ הֶעֱמַ֢דְתָּה לְֽהַרְרִ֫י עֹ֥ז הִסְתַּ֥רְתָּ פָנֶ֗יךָ הָיִ֥יתִי נִבְהָֽל׃ אֵלֶ֣יךָ יְהֹוָ֣ה אֶקְרָ֑א וְאֶל־אֲ֝דֹנָ֗י אֶתְחַנָּֽן׃ מַה־בֶּ֥צַע בְּדָמִי֮ בְּרִדְתִּ֢י אֶ֫ל שָׁ֥חַת הֲיוֹדְךָ֥ עָפָ֑ר הֲיַגִּ֥יד אֲמִתֶּֽךָ׃ שְׁמַע־יְהֹוָ֥ה וְחׇנֵּ֑נִי יְ֝הֹוָ֗ה הֱֽיֵה־עֹזֵ֥ר לִֽי׃ הָפַ֣כְתָּ מִסְפְּדִי֮ לְמָח֢וֹל לִ֥י פִּתַּ֥חְתָּ שַׂקִּ֑י וַֽתְּאַזְּרֵ֥נִי שִׂמְחָֽה׃ לְמַ֤עַן ׀ יְזַמֶּרְךָ֣ כָ֭בוֹד וְלֹ֣א יִדֹּ֑ם יְהֹוָ֥ה אֱ֝לֹהַ֗י לְעוֹלָ֥ם אוֹדֶֽךָּ:
-
-
-Aromimecha Adonai ki dilitanu, v'lo simacht oyeivai li. Adonai Elohai shivati eilecha, vatirpa'eini. Adonai he'elita mei'sheol nafshi, chiyitanu miyordei bor. Zamru l'Adonai chasidav, v'hodu l'zecher kodsho. Ki rega b'apo, chayim birtzono; ba'erev yalin bechi, v'lavoker rinah. Va'ani amarti b'shalvi, bal emot l'olam. Adonai birtzonecha he'emadata l'harrei oz; histarta panecha hayiti nivhal. Eleicha Adonai ekra, v'el Adonai etchanan. Mah betza b'dami, b'ridati el shachat; hayodecha afar? Hayagid amitecha? Shema Adonai v'chaneni Adonai heyeh ozer li. Hafachta mispadi l'machol li; pitachta saki, v'ataz'reini simchah. L'ma'an y'zamercha kavod, v'lo yidom; Adonai Elohai l'olam odecha.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Hodu 7
@@ -1696,18 +1456,12 @@ Aromimecha Adonai ki dilitanu, v'lo simacht oyeivai li. Adonai Elohai shivati ei
 בעשרת ימי תשובה והושענא רבה אומרים
 
 
-Nos Dez Dias de Arrependimento e em Hoshana Rabá recitam-se:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Hodu 8
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/8](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/8)
 
 
 יְהֹוָה֙ ה֣וּא הָאֱלֹהִ֔ים יְהֹוָ֖ה ה֥וּא הָאֱלֹהִֽים׃ שתי פעמים
-
-
-"Adonai hu ha'Elohim, Adonai hu ha'Elohim." (Shtayim pe'amim)
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Hodu 9
@@ -1718,18 +1472,12 @@ Nos Dez Dias de Arrependimento e em Hoshana Rabá recitam-se:
 עומדים ואומרים (בא"ח ויגש ה"ב)
 
 
-[Em pé declara-se (Orach Chaim 582:2)]
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Hodu 10
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/10](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/10)
 
 
 **יְהֹוָה מֶֽלֶךְ, יְהֹוָה מָלָֽךְ יְהֹוָ֥ה ׀ יִמְלֹ֖ךְ לְעֹלָ֥ם וָעֶֽד:** שתי פעמים
-
-
-"Adonai malach, Adonai malach, Adonai yimloch l'olam va'ed." (Shtayim pe'amim)
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Hodu 11
@@ -1740,18 +1488,12 @@ Nos Dez Dias de Arrependimento e em Hoshana Rabá recitam-se:
 **וְהָיָ֧ה** יְהֹוָ֛ה לְמֶ֖לֶךְ עַל־כׇּל־הָאָ֑רֶץ בַּיּ֣וֹם הַה֗וּא יִהְיֶ֧ה יְהֹוָ֛ה אֶחָ֖ד וּשְׁמ֥וֹ אֶחָֽד:
 
 
-V'haya Adonai l'melech al kol ha'aretz; bayom hahu yihye Adonai echad u'Shemo echad.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Hodu 12
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/12](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/12)
 
 
 **הוֹשִׁיעֵ֨נוּ** ׀ יְהֹ֘וָ֤ה אֱלֹהֵ֗ינוּ וְקַבְּצֵנוּ֮ מִֽן־הַגּ֫וֹיִ֥ם לְ֭הֹדוֹת לְשֵׁ֣ם קׇדְשֶׁ֑ךָ לְ֝הִשְׁתַּבֵּ֗חַ בִּתְהִלָּתֶֽךָ: בָּ֤רֽוּךְ יְהֹוָ֨ה אֱלֹהֵ֪י יִשְׂרָאֵ֡ל מִן־הָ֤עוֹלָ֨ם ׀ וְעַ֬ד הָעוֹלָ֗ם וְאָמַ֖ר כׇּל־הָעָ֥ם אָמֵ֗ן הַֽלְלוּיָֽהּ: כֹּ֣ל הַ֭נְּשָׁמָה תְּהַלֵּ֥ל יָ֗הּ הַֽלְלוּיָֽהּ:
-
-
-Hoshia'einu Adonai Eloheinu, v'kabetzeinu min hagoyim, l'hodot l'Sheim kodshecha, l'hishtabech bit'hilatecha. Baruch Adonai Elohei Yisrael min ha'olam v'ad ha'olam, v'amru chol ha'am Amen, halleluyah. Kol haneshama tehalel Yah, halleluyah.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Hodu 13
@@ -1762,9 +1504,6 @@ Hoshia'einu Adonai Eloheinu, v'kabetzeinu min hagoyim, l'hodot l'Sheim kodshecha
 בשבת ממשיכים מזמור השמים מספרים
 
 
-No Shabat continua-se com o Mizmor Hashamayim mesaprim.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Hodu 14
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/14](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/14)
@@ -1773,18 +1512,12 @@ No Shabat continua-se com o Mizmor Hashamayim mesaprim.
 טוב לומר מזמור אלהים יחננו ויברכנו בצורת המנורה (בא"ח ויגש ה"ד)
 
 
-É bom recitar Mizmor Elohim yachanenu uvareichu na forma da Menorá (Orach Chaim 583:4):
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Hodu 15
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/15](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Hodu/r/15)
 
 
 **לַמְנַצֵּ֥חַ** (תהילים ס״ז:א׳-ג׳) בִּנְגִינֹ֗ת מִזְמ֥וֹר שִֽׁיר׃ אֱֽלֹהִ֗ים יְחׇנֵּ֥נוּ וִיבָרְכֵ֑נוּ יָ֤אֵֽר פָּנָ֖יו אִתָּ֣נוּ סֶֽלָה׃ לָדַ֣עַת בָּאָ֣רֶץ דַּרְכֶּ֑ךָ בְּכׇל־גּ֝וֹיִ֗ם יְשׁוּעָתֶֽךָ׃ יוֹד֖וּךָ עַמִּ֥ים ׀ אֱלֹהִ֑ים י֝וֹד֗וּךָ עַמִּ֥ים כֻּלָּֽם׃ יִ֥שְׂמְח֥וּ וִירַנְּנ֗וּ לְאֻ֫מִּ֥ים כִּֽי־תִשְׁפֹּ֣ט עַמִּ֣ים מִישֹׁ֑ר וּלְאֻמִּ֓ים ׀ בָּאָ֖רֶץ תַּנְחֵ֣ם סֶֽלָה׃ יוֹד֖וּךָ עַמִּ֥ים ׀ אֱלֹהִ֑ים י֝וֹד֗וּךָ עַמִּ֥ים כֻּלָּֽם׃ אֶ֭רֶץ נָתְנָ֣ה יְבוּלָ֑הּ יְ֝בָרְכֵ֗נוּ אֱלֹהִ֥ים אֱלֹהֵֽינוּ׃ יְבָרְכֵ֥נוּ אֱלֹהִ֑ים וְיִֽירְא֥וּ א֝וֹת֗וֹ כׇּל־אַפְסֵי־אָֽרֶץ׃
-
-
-Lamenatzeach(Tehilim 67:1-3) binginot mizmor shir. Elohim y’choneinu uvarecheinu, ya’er panav itanu selah. Ladat ba’aretz darcha, b’chol goyim y’shu’atecha. Yoducho amim Elohim, yoducho amim kulam. Yismechu viranenu l’umim, ki tishpot amim mishor, ul’umim ba’aretz tanchem selah. Yoducho amim Elohim, yoducho amim kulam. Eretz natnah y’vulah, y’varechenu Elohim Eloheinu. Y’varechenu Elohim, v’yiru oto chofsei ha’aretz.
 
 
 
@@ -1833,18 +1566,12 @@ A psalm for praise. Raise a shout for the LORD, all the earth; Worship the LORD 
 שמונה עשרה פסוקים של יהי כבוד, כנגד שמונה עשרה אותיות של ששה צרופי שד"י (בא"ח ויגש הי"א)
 
 
-Dezoito versículos de "Yehi Kavod", correspondendo às dezoito letras das seis combinações de Shaday (BA"CH Vayigash 11).
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 5
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/5](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/5)
 
 
 ש **יְהִ֤י כְב֣וֹד** יְהֹוָ֣ה לְעוֹלָ֑ם יִשְׂמַ֖ח יְהֹוָ֣ה בְּמַעֲשָֽׂיו: ד יְהִ֤י שֵׁ֣ם יְהֹוָ֣ה מְבֹרָ֑ךְ מֵ֝עַתָּ֗ה וְעַד־עוֹלָֽם: י מִמִּזְרַח־שֶׁ֥מֶשׁ עַד־מְבוֹא֑וֹ מְ֝הֻלָּ֗ל שֵׁ֣ם יְהֹוָֽה: ש רָ֖ם עַל־כָּל־גּוֹיִ֥ם ׀ יְהֹוָ֑ה עַ֖ל הַשָּׁמַ֣יִם כְּבוֹדֽוֹ: י יְ֭הֹוָה שִׁמְךָ֣ לְעוֹלָ֑ם יְ֝הֹוָ֗ה זִכְרְךָ֥ לְדֹר־וָדֹֽר: ד יְֽהֹוָ֗ה בַּ֭שָּׁמַיִם הֵכִ֣ין כִּסְא֑וֹ וּ֝מַלְכוּת֗וֹ בַּכֹּ֥ל מָשָֽׁלָה: ד יִשְׂמְח֤וּ הַשָּׁמַ֙יִם֙ וְתָגֵ֣ל הָאָ֔רֶץ וְיֹאמְר֥וּ בַגּוֹיִ֖ם יְהֹוָ֥ה מָלָֽךְ: ש יְהֹוָה מֶֽלֶךְ, יְהֹוָה מָלָֽךְ, יְהֹוָ֥ה ׀ יִמְלֹ֖ךְ לְעֹלָ֥ם וָעֶֽד: י יְהֹוָ֣ה מֶ֭לֶךְ עוֹלָ֣ם וָעֶ֑ד אָבְד֥וּ ג֝וֹיִ֗ם מֵאַרְצֽוֹ: ד יְֽהֹוָ֗ה הֵפִ֥יר עֲצַת־גּוֹיִ֑ם הֵ֝נִ֗יא מַחְשְׁב֥וֹת עַמִּֽים: י רַבּ֣וֹת מַחֲשָׁב֣וֹת בְּלֶב־אִ֑ישׁ וַעֲצַ֥ת יְ֝הֹוָ֗ה הִ֣יא תָקֽוּם: ש עֲצַ֣ת יְ֭הֹוָה לְעוֹלָ֣ם תַּעֲמֹ֑ד מַחְשְׁב֥וֹת לִ֝בּ֗וֹ לְדֹ֣ר וָדֹֽר: י כִּ֤י ה֣וּא אָמַ֣ר וַיֶּ֑הִי הֽוּא־צִ֝וָּ֗ה וַֽיַּעֲמֹֽד: ש כִּי־בָחַ֣ר יְהֹוָ֣ה בְּצִיּ֑וֹן אִ֝וָּ֗הּ לְמוֹשָׁ֥ב לֽוֹ: ד כִּֽי־יַעֲקֹ֗ב בָּחַ֣ר ל֣וֹ יָ֑הּ יִ֝שְׂרָאֵ֗ל לִסְגֻלָּתֽוֹ: י כִּ֤י ׀ לֹא־יִטֹּ֣שׁ יְהֹוָ֣ה עַמּ֑וֹ וְ֝נַחֲלָת֗וֹ לֹ֣א יַעֲזֹֽב: ד וְה֤וּא רַח֨וּם ׀ יְכַפֵּ֥ר עָוֺן֮ וְֽלֹא־יַֽ֫שְׁחִ֥ית וְ֭הִרְבָּה לְהָשִׁ֣יב אַפּ֑וֹ וְלֹא־יָ֝עִ֗יר כׇּל־חֲמָתֽוֹ: ש יְהֹוָ֥ה הוֹשִׁ֑יעָה הַ֝מֶּ֗לֶךְ יַעֲנֵ֥נוּ בְיוֹם־קׇרְאֵֽנוּ:
-
-
-Sh Yehi Kevod Adonai LeOlam, Yismach Adonai BeMa'asei'av: D Yehi Shem Adonai Mevorach meAta veAd Olam: Y Mimizrach Shemesh Ad Movo, Mehalal Shem Adonai: Sh Ram Al Kol Goyim Adonai, Al HaShamayim Kevodo: Y Adonai Shimecha LeOlam, Adonai Zichrecha LeDor vaDor: D Adonai BaShamayim Hechin Kis'o, uMalchuto BaKol Mashala: D Yismechu HaShamayim veTagel HaAretz, veYomru vagoyim Adonai Malach: Sh Adonai Malach, Adonai Malach, Adonai Yimloch LeOlam vaEd: Y Adonai Malach olam va'ed, Avadu Goyim meArtzo: D Adonai Hefer Etzat Goyim, Heini Machshavot Amim: Y Rabot Machashavot beLev Ish, veEtzat Adonai Hi Takum: Sh Etzat Adonai LeOlam Ta'amod, Machshevot Libo LeDor vaDor: Y Ki Hu Amar veHayah, Hu Tziva veYa'amod: Sh Ki Bachar Adonai BeTzion, Avah Lo Lemoshav Lo: D Ki Yaakov Bachar Lo Yah, Yisrael Lisgulato: Y Ki Lo Yitosh Adonai Amo, veNachalato Lo Ya'azov: D VeHu Rachum Yechaper Avon, veLo Yashchit veHarbia Lehashiv Apo, veLo Ya'ir Col Chamato: Sh Adonai Hoshia, HaMelech Ya'aneinu BeYom Kar'einu:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 6
@@ -1877,18 +1604,12 @@ A praise of David, I will exalt You my G·d, the King, I will bless Your Name fo
 **הַֽלְלוּיָ֡הּ** (תהילים קמ״ו:א׳-ג׳) הַֽלְלִ֥י נַ֝פְשִׁ֗י אֶת־יְהֹוָֽה׃ אֲהַלְלָ֣ה יְהֹוָ֣ה בְּחַיָּ֑י אֲזַמְּרָ֖ה לֵאלֹהַ֣י בְּעוֹדִֽי׃ אַל־תִּבְטְח֥וּ בִנְדִיבִ֑ים בְּבֶן־אָדָ֓ם ׀ שֶׁ֤אֵ֖ין ל֥וֹ תְשׁוּעָֽה׃ תֵּצֵ֣א ר֭וּחוֹ יָשֻׁ֣ב לְאַדְמָת֑וֹ בַּיּ֥וֹם הַ֝ה֗וּא אָבְד֥וּ עֶשְׁתֹּֽנֹתָֽיו׃ אַשְׁרֵ֗י שֶׁ֤אֵ֣ל יַעֲקֹ֣ב בְּעֶזְר֑וֹ שִׂ֝בְר֗וֹ עַל־יְהֹוָ֥ה אֱלֹהָֽיו׃ עֹשֶׂ֤ה ׀ שָׁ֘מַ֤יִם וָאָ֗רֶץ אֶת־הַיָּ֥ם וְאֶת־כׇּל־אֲשֶׁר־בָּ֑ם הַשֹּׁמֵ֖ר אֱמֶ֣ת לְעוֹלָֽם׃ עֹשֶׂ֤ה מִשְׁפָּ֨ט ׀ לָעֲשׁוּקִ֗ים נֹתֵ֣ן לֶ֭חֶם לָרְעֵבִ֑ים יְ֝הֹוָ֗ה מַתִּ֥יר אֲסוּרִֽים׃ יְהֹוָ֤ה ׀ פֹּ֘קֵ֤חַ עִוְרִ֗ים יְ֭הֹוָה זֹקֵ֣ף כְּפוּפִ֑ים יְ֝הֹוָ֗ה אֹהֵ֥ב צַדִּיקִֽים׃ יְהֹוָ֤ה ׀ שֹׁ֘מֵ֤ר אֶת־גֵּרִ֗ים יָת֣וֹם וְאַלְמָנָ֣ה יְעוֹדֵ֑ד וְדֶ֖רֶךְ רְשָׁעִ֣ים יְעַוֵּֽת׃ יִמְלֹ֤ךְ יְהֹוָ֨ה ׀ לְעוֹלָ֗ם אֱלֹהַ֣יִךְ צִ֭יּוֹן לְדֹ֥ר וָדֹ֗ר הַֽלְלוּיָֽהּ׃
 
 
-Haleluya (Tehilim 146:1-3) Haleli Nafshi Et Adonai. Ahalela Adonai BeChayai, Azamerah LeElohav BeOdai. Al Tivtechu BeNadivim, Beven Adam SheEin Lo Teshu'ah. Teitzei Rucho Yashuv LeAdamto, Bayom Hahu Avdu Esteinotav. Ashrei SheEil Yaakov BeAzro, Sivro Al Adonai Elohav. Oseh Shamayim veAretz Et HaYam veEt Kol Asher Bam, HaShomer Emet LeOlam. Oseh Mishpat LaAsukim, Noten Lechem LaRe'evim, Adonai Matir Asurim. Adonai Pokeach Ivrim, Adonai Zokef Kefufim, Adonai Ohev Tzadikim. Adonai Shomer Et Gerim, Yatom veAlmanah Ye'oded, veDerech Resha'im Ye'avet. Yimloch Adonai LeOlam, Elohai'ch Tziyon Ledor vaDor Haleluya.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 9
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/9](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/9)
 
 
 **הַ֥לְלוּיָ֨הּ** ׀ (תהילים קמ״ז:א׳-ב׳) כִּי־ט֭וֹב זַמְּרָ֣ה אֱלֹהֵ֑ינוּ כִּי־נָ֝עִ֗ים נָאוָ֥ה תְהִלָּֽה׃ בּוֹנֵ֣ה יְרֽוּשָׁלַ֣‍ִם יְהֹוָ֑ה נִדְחֵ֖י יִשְׂרָאֵ֣ל יְכַנֵּֽס׃ הָ֭רֹפֵא לִשְׁב֣וּרֵי לֵ֑ב וּ֝מְחַבֵּ֗שׁ לְעַצְּבוֹתָֽם׃ מוֹנֶ֣ה מִ֭סְפָּר לַכּוֹכָבִ֑ים לְ֝כֻלָּ֗ם שֵׁמ֥וֹת יִקְרָֽא׃ גָּד֣וֹל אֲדוֹנֵ֣ינוּ וְרַב־כֹּ֑חַ לִ֝תְבוּנָת֗וֹ אֵ֣ין מִסְפָּֽר׃ מְעוֹדֵ֣ד עֲנָוִ֣ים יְהֹוָ֑ה מַשְׁפִּ֖יל רְשָׁעִ֣ים עֲדֵי־אָֽרֶץ׃ עֱנ֣וּ לַֽיהֹוָ֣ה בְּתוֹדָ֑ה זַמְּר֖וּ לֵאלֹהֵ֣ינוּ בְכִנּֽוֹר׃ הַֽמְכַסֶּ֬ה שָׁמַ֨יִם ׀ בְּעָבִ֗ים הַמֵּכִ֣ין לָאָ֣רֶץ מָטָ֑ר הַמַּצְמִ֖יחַ הָרִ֣ים חָצִֽיר׃ נוֹתֵ֣ן לִבְהֵמָ֣ה לַחְמָ֑הּ לִבְנֵ֥י עֹ֝רֵ֗ב אֲשֶׁ֣ר יִקְרָֽאוּ׃ לֹ֤א בִגְבוּרַ֣ת הַסּ֣וּס יֶחְפָּ֑ץ לֹא־בְשׁוֹקֵ֖י הָאִ֣ישׁ יִרְצֶֽה׃ רוֹצֶ֣ה יְ֭הֹוָה אֶת־יְרֵאָ֑יו אֶת־הַֽמְיַחֲלִ֥ים לְחַסְדּֽוֹ׃ שַׁבְּחִ֣י יְ֭רוּשָׁלַ‍ִם אֶת־יְהֹוָ֑ה הַֽלְלִ֖י אֱלֹהַ֣יִךְ צִיּֽוֹן׃ כִּֽי־חִ֭זַּק בְּרִיחֵ֣י שְׁעָרָ֑יִךְ בֵּרַ֖ךְ בָּנַ֣יִךְ בְּקִרְבֵּֽךְ׃ הַשָּׂם־גְּבוּלֵ֥ךְ שָׁל֑וֹם חֵ֥לֶב חִ֝טִּ֗ים יַשְׂבִּיעֵֽךְ׃ הַשֹּׁלֵ֣חַ אִמְרָת֣וֹ אָ֑רֶץ עַד־מְ֝הֵרָ֗ה יָר֥וּץ דְּבָרֽוֹ׃ הַנֹּתֵ֣ן שֶׁ֣לֶג כַּצָּ֑מֶר כְּ֝פ֗וֹר כָּאֵ֥פֶר יְפַזֵּֽר׃ מַשְׁלִ֣יךְ קַֽרְח֣וֹ כְפִתִּ֑ים לִפְנֵ֥י קָ֝רָת֗וֹ מִ֣י יַעֲמֹֽד׃ יִשְׁלַ֣ח דְּבָר֣וֹ וְיַמְסֵ֑ם יַשֵּׁ֥ב ר֝וּח֗וֹ יִזְּלוּ־מָֽיִם׃ מַגִּ֣יד דְּבָרָ֣ו לְיַעֲקֹ֑ב חֻקָּ֥יו וּ֝מִשְׁפָּטָ֗יו לְיִשְׂרָאֵֽל׃ לֹ֘א עָ֤שָׂה כֵ֨ן ׀ לְכׇל־גּ֗וֹי וּמִשְׁפָּטִ֥ים בַּל־יְדָע֗וּם הַֽלְלוּיָֽהּ׃
-
-
-Haleluyah (Tehilim 147:1-2) Ki Tov Zamrah Eloheinu, Ki Na'im Nava Tehillah. Boneh Yerushalaim Adonai, Nidchei Yisrael Yechanes. Harofei Lishvorei Lev, uMechabesh LeAtzvotam. Monneh Mispar Lakochavim, LeChulam Shemot Yikra. Gadol Adoneinu veRav Koach, LeTvunato Ein Mispar. Me'odatei Anavim Adonai, Mashpil Resha'im Adei Aretz. Enoo Ladonai Betodah, Zamru LeEloheinu BeChinor. Hamchaseh Shamayim BeAvim, Hamchein LaAretz Matar, Hamatzmi'ach Harim Chatzir. Noten Livhemah Lachmah, Livnei Orev Asher Yikra'u. Lo BeGvurat HaSus Yechapes, Lo Bishokei HaIsh Yirtze. Rotzeh Adonai Et Yere'av, Et HaMyachelim LeChesdo. Shabchi Yerushalaim Et Adonai, Haleli Elohai Tziyon. Ki Chizak Berichei Sha'areich, Beirach Banayich Bekirbech. Hashem Gevulech Shalom, Chelev Chitim Yesabiech. Hasholeach Imrato Aretz, Ad Mehera Yarutz Davaro. Hanoten Sheleg KaTzemer, KeFor KaEfer Yefazer. Mashlich Karcho Kefitim, Lifnei Korato Mi Ya'amod. Yishlach Dvaro veYamsem, Yashiv Ruchu Yizzalu Mayim. Maggid Divarav LeYaakov, Chukav uMishpatav LeYisrael. Lo Asah Chen LeChol Goy veMishpatim Bal Yeda'um Haleluya.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 10
@@ -1899,18 +1620,12 @@ Haleluyah (Tehilim 147:1-2) Ki Tov Zamrah Eloheinu, Ki Na'im Nava Tehillah. Bone
 **הַ֥לְלוּיָ֨הּ** ׀ (תהלים קמח) הַֽלְל֣וּ אֶת־יְ֭הֹוָה מִן־הַשָּׁמַ֑יִם הַֽ֝לְל֗וּהוּ בַּמְּרוֹמִֽים׃ הַֽלְל֥וּהוּ כׇל־מַלְאָכָ֑יו הַ֝לְל֗וּהוּ כׇּל־צְבָאָֽו׃ הַֽ֭לְלוּהוּ שֶׁ֣מֶשׁ וְיָרֵ֑חַ הַֽ֝לְל֗וּהוּ כׇּל־כּ֥וֹכְבֵי אֽוֹר׃ הַֽ֭לְלוּהוּ שְׁמֵ֣י הַשָּׁמָ֑יִם וְ֝הַמַּ֗יִם אֲשֶׁ֤ר ׀ מֵעַ֬ל הַשָּׁמָֽיִם׃ יְֽ֭הַלְלוּ אֶת־שֵׁ֣ם יְהֹוָ֑ה כִּ֤י ה֖וּא צִוָּ֣ה וְנִבְרָֽאוּ׃ וַיַּעֲמִידֵ֣ם לָעַ֣ד לְעוֹלָ֑ם חׇק־נָ֝תַ֗ן וְלֹ֣א יַעֲבֽוֹר׃ הַֽלְל֣וּ אֶת־יְ֭הֹוָה מִן־הָאָ֑רֶץ תַּ֝נִּינִ֗ים וְכׇל־תְּהֹמֽוֹת׃ אֵ֣שׁ וּ֭בָרָד שֶׁ֣לֶג וְקִיט֑וֹר ר֥וּחַ סְ֝עָרָ֗ה עֹשָׂ֥ה דְבָרֽוֹ׃ הֶהָרִ֥ים וְכׇל־גְּבָע֑וֹת עֵ֥ץ פְּ֝רִ֗י וְכׇל־אֲרָזִֽים׃ הַחַיָּ֥ה וְכׇל־בְּהֵמָ֑ה רֶ֗֝מֶשׂ וְצִפּ֥וֹר כָּנָֽף׃ מַלְכֵי־אֶ֭רֶץ וְכׇל־לְאֻמִּ֑ים שָׂ֝רִ֗ים וְכׇל־שֹׁ֥פְטֵי אָֽרֶץ׃ בַּחוּרִ֥ים וְגַם־בְּתוּל֑וֹת זְ֝קֵנִ֗ים עִם־נְעָרִֽים׃ יְהַלְל֤וּ ׀ אֶת־שֵׁ֬ם יְהֹוָ֗ה כִּֽי־נִשְׂגָּ֣ב שְׁמ֣וֹ לְבַדּ֑וֹ ה֝וֹד֗וֹ עַל־אֶ֥רֶץ וְשָׁמָֽיִם׃ וַיָּ֤רֶם קֶ֨רֶן ׀ לְעַמּ֡וֹ תְּהִלָּ֤ה לְֽכׇל־חֲסִידָ֗יו לִבְנֵ֣י יִ֭שְׂרָאֵל עַ֥ם קְרֹב֗וֹ הַֽלְלוּיָֽהּ׃
 
 
-Haleluyah (Tehilim 148) Halelu Et Adonai Min HaShamayim, Haleluhu BaMeromim. Haleluhu Kol Malachav, Haleluhu Kol Tzeva'avo. Haleluhu Shemesh veYareach, Haleluhu Kol Kochvei Or. Haleluhu Shamayei HaShamayim, vehaMayim Asher Me'al HaShamayim. Yehalelu Et Shem Adonai, Ki Hu Tziva veNibreu. VaYa'amideim Le'ad LeOlam, Chok Natan veLo Ya'avor. Halelu Et Adonai Min HaAretz, Taninim veChol Tehomot. Esh uVarad Sheleg veKitor, Ruach Sa'arah Oseh Dvaro. HeHarim veChol Gva'ot, Etz Pri veChol Arazim. HaChayah veChol Behemah, Remes veTzipor Kanaf. Malchei Aretz veChol Leumim, Sarim veChol Shoftei Aretz. Bachurim uGam Betulot, Zekenim Im Ne'arim. Yehalelu Et Shem Adonai, Ki Nishgav Shemo Levado, Hod'o Al Aretz veShamayim. VaYarem Keren LeAmo, Tehillah LeChol Chasidav, LeBnei Yisrael Am Kerovo Haleluya.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 11
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/11](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/11)
 
 
 **הַ֥לְלוּיָ֨הּ** ׀ (תהילים קמ״ט:א׳-ב׳) שִׁ֣ירוּ לַֽ֭יהֹוָה שִׁ֣יר חָדָ֑שׁ תְּ֝הִלָּת֗וֹ בִּקְהַ֥ל חֲסִידִֽים׃ יִשְׂמַ֣ח יִשְׂרָאֵ֣ל בְּעֹשָׂ֑יו בְּנֵֽי־צִ֝יּ֗וֹן יָגִ֥ילוּ בְמַלְכָּֽם׃ יְהַלְל֣וּ שְׁמ֣וֹ בְמָח֑וֹל בְּתֹ֥ף וְ֝כִנּ֗וֹר יְזַמְּרוּ־לֽוֹ׃ כִּֽי־רוֹצֶ֣ה יְהֹוָ֣ה בְּעַמּ֑וֹ יְפָאֵ֥ר עֲ֝נָוִ֗ים בִּישׁוּעָֽה׃ יַעְלְז֣וּ חֲסִידִ֣ים בְּכָב֑וֹד יְ֝רַנְּנ֗וּ עַל־מִשְׁכְּבוֹתָֽם׃ רוֹמְמ֣וֹת אֵ֭ל בִּגְרוֹנָ֑ם וְחֶ֖רֶב פִּיפִיּ֣וֹת בְּיָדָֽם׃ לַעֲשׂ֣וֹת נְ֭קָמָה בַּגּוֹיִ֑ם תּ֝וֹכֵח֗וֹת בַּלְאֻמִּֽים׃ לֶאְסֹ֣ר מַלְכֵיהֶ֣ם בְּזִקִּ֑ים וְ֝נִכְבְּדֵיהֶ֗ם בְּכַבְלֵ֥י בַרְזֶֽל׃ לַעֲשׂ֤וֹת בָּהֶ֨ם ׀ מִשְׁפָּ֬ט כָּת֗וּב הָדָ֣ר ה֭וּא לְכׇל־חֲסִידָ֗יו הַֽלְלוּיָֽהּ׃
-
-
-Haleluyah (Tehilim 149:1-2) Shiru Ladonai Shir Chadash, Tehillato Bekhel Chasidim. Yismach Yisrael BeOso, Bnei Tzion Yagilu BeMalcham. Yehalelu Shemo BeMachol, BeTof veChinor Yezameru-lo. Ki Rotzeh Adonai BeAmo, Yefa'er Anavim BiYeshua. Yaelzu Chasidim BeChavod, Yerananu Al Mishkevotam. Romemot Eil Bigronam, veCherev Pipiyot BeYadam. La'asot Nekamah BaGoyim, Tochachot BaLeumim. La'asor Malcheihem Bizikkim, veNichbadeihem BeChavlei Barzel. La'asot Bahem Mishpat Katuv, Hadar Hu LeChol Chasidav Haleluya.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 12
@@ -1921,18 +1636,12 @@ Haleluyah (Tehilim 149:1-2) Shiru Ladonai Shir Chadash, Tehillato Bekhel Chasidi
 **הַ֥לְלוּיָ֨הּ** ׀ (תהילים ק״נ:א׳-ב׳) הַֽלְלוּ־אֵ֥ל בְּקָדְשׁ֑וֹ הַֽ֝לְל֗וּהוּ בִּרְקִ֥יעַ עֻזּֽוֹ׃ הַלְל֥וּהוּ בִגְבוּרֹתָ֑יו הַ֝לְל֗וּהוּ כְּרֹ֣ב גֻּדְלֽוֹ׃ הַ֭לְלוּהוּ בְּתֵ֣קַע שׁוֹפָ֑ר הַ֝לְל֗וּהוּ בְּנֵ֣בֶל וְכִנּֽוֹר׃ הַ֭לְלוּהוּ בְּתֹ֣ף וּמָח֑וֹל הַֽ֝לְל֗וּהוּ בְּמִנִּ֥ים וְעֻגָֽב׃ הַלְל֥וּהוּ בְצִלְצְלֵי־שָׁ֑מַע הַֽ֝לְל֗וּהוּ בְּֽצִלְצְלֵ֥י תְרוּעָֽה׃ כֹּ֣ל הַ֭נְּשָׁמָה תְּהַלֵּ֥ל יָ֗הּ הַֽלְלוּיָֽהּ׃ כֹּ֣ל הַ֭נְּשָׁמָה תְּהַלֵּ֥ל יָ֗הּ הַֽלְלוּיָֽהּ׃
 
 
-Haleluyah (Tehilim 150:1-2) Hallelu Eil Bekodsheho, Halleluhu Birki'a Uz'o. Halleluhu BeGvurotav, Halleluhu Cherov Gedul'o. Halleluhu BeTeika Shofar, Halleluhu BeNevel veChinor. Halleluhu BeTof uMachol, Halleluhu BeMinim veUgav. Halleluhu Betziltzlei Shama, Halleluhu Betziltzlei Teru'ah. Kol HaNeshama Tehalel Yah, Haleluya. Kol HaNeshama Tehalel Yah, Haleluya.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 13
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/13](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/13)
 
 
 **בָּר֖וּךְ** יְהֹוָ֥ה לְ֝עוֹלָ֗ם אָ֘מֵ֥ן ׀ וְאָמֵֽן: בָּ֘ר֤וּךְ יְהֹוָ֨ה ׀ מִצִּיּ֗וֹן שֹׁ֘כֵ֤ן יְֽרוּשָׁלָ֗‍ִם הַֽלְלוּיָֽהּ: בָּר֤וּךְ ׀ יְהֹוָ֣ה אֱ֭לֹהִים אֱלֹהֵ֣י יִשְׂרָאֵ֑ל עֹשֵׂ֖ה נִפְלָא֣וֹת לְבַדּֽוֹ: וּבָר֤וּךְ ׀ שֵׁ֥ם כְּבוֹד֗וֹ לְע֫וֹלָ֥ם וְיִמָּלֵ֣א כְ֭בוֹדוֹ אֶת־כֹּ֥ל הָאָ֗רֶץ אָ֘מֵ֥ן ׀ וְאָמֵֽן:
-
-
-Baruch Adonai LeOlam, Amen veAmen: Baruch Adonai MiTzion, Shochen Yerushalaim Haleluya: Baruch Adonai Elohim Elohei Yisrael, Oseh Niflat LeVado: uBaruch Shem Kevodo LeOlam veYimalai Kevodo Et Kol HaAretz, Amen veAmen:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 14
@@ -1943,18 +1652,12 @@ Baruch Adonai LeOlam, Amen veAmen: Baruch Adonai MiTzion, Shochen Yerushalaim Ha
 יאמר מעומד
 
 
-Será dito de pé.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 15
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/15](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/15)
 
 
 **וַיְבָ֤רֶךְ דָּוִיד֙** אֶת־יְהֹוָ֔ה לְעֵינֵ֖י כׇּל־הַקָּהָ֑ל וַיֹּ֣אמֶר דָּוִ֗יד בָּר֨וּךְ אַתָּ֤ה יְהֹוָה֙ אֱלֹהֵי֙ יִשְׂרָאֵ֣ל אָבִ֔ינוּ מֵעוֹלָ֖ם וְעַד־עוֹלָֽם׃ לְךָ֣ יְ֠הֹוָ֠ה הַגְּדֻלָּ֨ה וְהַגְּבוּרָ֤ה וְהַתִּפְאֶ֙רֶת֙ וְהַנֵּ֣צַח וְהַה֔וֹד כִּי־כֹ֖ל בַּשָּׁמַ֣יִם וּבָאָ֑רֶץ לְךָ֤ יְהֹוָה֙ הַמַּמְלָכָ֔ה וְהַמִּתְנַשֵּׂ֖א לְכֹ֥ל ׀ לְרֹֽאשׁ׃ וְהָעֹ֤שֶׁר וְהַכָּבוֹד֙ מִלְּפָנֶ֔יךָ וְאַתָּה֙ מוֹשֵׁ֣ל בַּכֹּ֔ל יתן צדקה שלש פרוטות, וימסור השתים בבת אחת, ואחריהם השלישית (בא"ח ויגש הי"ג) וּבְיָדְךָ֖ כֹּ֣חַ וּגְבוּרָ֑ה וּבְיָ֣דְךָ֔ לְגַדֵּ֥ל וּלְחַזֵּ֖ק לַכֹּֽל׃ וְעַתָּ֣ה אֱלֹהֵ֔ינוּ מוֹדִ֥ים אֲנַ֖חְנוּ לָ֑ךְ וּֽמְהַלְלִ֖ים לְשֵׁ֥ם תִּפְאַרְתֶּֽךָ׃ וִיבָֽרְכוּ֙ שֵׁ֣ם כְּבֹדֶ֔ךָ וּמְרוֹמַ֥ם עַל־כׇּל־בְּרָכָ֖ה וּתְהִלָּֽה׃ אַתָּה־ה֣וּא יְהֹוָה֮ לְבַדֶּ֒ךָ֒ את [אַתָּ֣ה] עָשִׂ֡יתָ אֶֽת־הַשָּׁמַ֩יִם֩ שְׁמֵ֨י הַשָּׁמַ֜יִם וְכׇל־צְבָאָ֗ם הָאָ֜רֶץ וְכׇל־אֲשֶׁ֤ר עָלֶ֙יהָ֙ הַיַּמִּים֙ וְכׇל־אֲשֶׁ֣ר בָּהֶ֔ם וְאַתָּ֖ה מְחַיֶּ֣ה אֶת־כֻּלָּ֑ם וּצְבָ֥א הַשָּׁמַ֖יִם לְךָ֥ מִשְׁתַּחֲוִֽים׃ אַתָּה־הוּא֙ יְהֹוָ֣ה הָאֱלֹהִ֔ים ר״ת אהיה. עד כאן מעומד (כה״ח נג:מג) אֲשֶׁ֤ר בָּחַ֙רְתָּ֙ בְּאַבְרָ֔ם וְהוֹצֵאת֖וֹ מֵא֣וּר כַּשְׂדִּ֑ים וְשַׂ֥מְתָּ שְּׁמ֖וֹ אַבְרָהָֽם׃ וּמָצָ֣אתָ אֶת־לְבָבוֹ֮ נֶאֱמָ֣ן לְפָנֶ֒יךָ֒ וְכָר֨וֹת עִמּ֜וֹ הַבְּרִ֗ית לָתֵ֡ת אֶת־אֶ֩רֶץ֩ הַכְּנַעֲנִ֨י הַחִתִּ֜י הָאֱמֹרִ֧י וְהַפְּרִזִּ֛י וְהַיְבוּסִ֥י וְהַגִּרְגָּשִׁ֖י לָתֵ֣ת לְזַרְע֑וֹ וַתָּ֙קֶם֙ אֶת־דְּבָרֶ֔יךָ כִּ֥י צַדִּ֖יק אָֽתָּה׃ וַתֵּ֛רֶא אֶת־עֳנִ֥י אֲבֹתֵ֖ינוּ בְּמִצְרָ֑יִם וְאֶת־זַעֲקָתָ֥ם שָׁמַ֖עְתָּ עַל־יַם־סֽוּף׃ וַ֠תִּתֵּ֠ן אֹתֹ֨ת וּמֹֽפְתִ֜ים בְּפַרְעֹ֤ה וּבְכׇל־עֲבָדָיו֙ וּבְכׇל־עַ֣ם אַרְצ֔וֹ כִּ֣י יָדַ֔עְתָּ כִּ֥י הֵזִ֖ידוּ עֲלֵיהֶ֑ם וַתַּֽעַשׂ־לְךָ֥ שֵׁ֖ם כְּהַיּ֥וֹם הַזֶּֽה׃ וְהַיָּם֙ בָּקַ֣עְתָּ לִפְנֵיהֶ֔ם וַיַּֽעַבְר֥וּ בְתוֹךְ־הַיָּ֖ם בַּיַּבָּשָׁ֑ה וְֽאֶת־רֹ֨דְפֵיהֶ֜ם הִשְׁלַ֧כְתָּ בִמְצוֹלֹ֛ת כְּמוֹ־אֶ֖בֶן בְּמַ֥יִם עַזִּֽים׃
-
-
-VaYivarech David Et Adonai LeEinei Kol HaKahal vaYomer David, Baruch Atah Adonai Elohei Yisrael Avinu me'Olam veAd Olam. Lecha Adonai HaGedulah veHaGevurah veHaTiferet veHaNetzach veHaHod, Ki Kol BaShamayim uvaAretz, Lecha Adonai HaMamlachah veHaMitnasei LeCol LeRoash. VeHaOsher veHaKavod Milifanecha, veAtah Mosheil BaCol, Yiten Tzedakah shelosh Prutot, veYemasheir et haShnayim b'Bat Achas, veAcharaihem haShlishit (BA"CH Vayigash 13) uVeyadcha Cho'ach uGevurah, uVeyadcha LeGadel uLeChazek LaCol. VeAtah Eloheinu Modim Anachnu Lach, uMehallelim LeShem Tifarteicha. ViVarchu Shem Kevodecha, uMromam Al Col Brachah uTehillah. Atah Hu Adonai Levadecha, Atah Asita Et HaShamayim Shemei HaShamayim veCol Tzeva'am HaAretz veCol Asher Aleiha HaYammim veCol Asher Bahem veAtah Mechaye Et Kulam, uTzeva HaShamayim Lach Mishatachvim. Atah Hu Adonai HaElohim, R"T Ehyeh. Até aqui de pé (KA"H CH 53:3) Asher Bacharta BeAvraham, veHotzeitu MeiUr Kasdim, veSamta Shemo Avraham. uMatzata Et Levavo Ne'eman LeFanecha, veCharota Ito HaBrit Latet Et Eretz HaCna'ani HaChiti HaEmori veHaPerizi veHaYevusi veHaGirgashi Latet LeZar'o, vaTaKem Et Dvar'echa Ki Tzadik Atah. VaTera Et Oni Avoteinu BeMitzrayim, veEt Ze'akatam Shamata Al Yam Soof. VaTitain Ot veMoftim BePar'o uBeChol Avadav uBeChol Am Artzo, Ki Yada'ta Ki Hezidu Aleihem, vaTa'aseh Lecha Shem KeHayom HaZeh. VeHaYam Bakata Lifneihem, vaYa'avru BeToch HaYam BaYabashah, veEt Rodfeihem Hislhacta BeMetzolot Kemoh Even BaMayim Azim.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 16
@@ -1965,9 +1668,6 @@ VaYivarech David Et Adonai LeEinei Kol HaKahal vaYomer David, Baruch Atah Adonai
 **וַיּ֨וֹשַׁע** (שמות יד ל) יְהֹוָ֜ה בַּיּ֥וֹם הַה֛וּא אֶת־יִשְׂרָאֵ֖ל מִיַּ֣ד מִצְרָ֑יִם וַיַּ֤רְא יִשְׂרָאֵל֙ אֶת־מִצְרַ֔יִם מֵ֖ת עַל־שְׂפַ֥ת הַיָּֽם׃ וַיַּ֨רְא יִשְׂרָאֵ֜ל אֶת־הַיָּ֣ד הַגְּדֹלָ֗ה אֲשֶׁ֨ר עָשָׂ֤ה יְהֹוָה֙ בְּמִצְרַ֔יִם וַיִּֽירְא֥וּ הָעָ֖ם אֶת־יְהֹוָ֑ה וַיַּֽאֲמִ֙ינוּ֙ בַּֽיהֹוָ֔ה וּבְמֹשֶׁ֖ה עַבְדּֽוֹ׃
 
 
-VaYosha (Shemot 14:30) Adonai BaYom HaHu Et Yisrael MiYad Mitzrayim, vaYar Yisrael Et Mitzrayim Met Al Sfat HaYam. vaYar Yisrael Et HaYad HaGedolah Asher Asah Adonai BeMitzrayim, vaYiru HaAm Et Adonai, vaYa'aminu BeAdonai uVeMoshe Avdo.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 17
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/17](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/17)
@@ -1976,18 +1676,12 @@ VaYosha (Shemot 14:30) Adonai BaYom HaHu Et Yisrael MiYad Mitzrayim, vaYar Yisra
 **אָ֣ז** (שמות ט״ו) יָשִֽׁיר־מֹשֶׁה֩ וּבְנֵ֨י יִשְׂרָאֵ֜ל אֶת־הַשִּׁירָ֤ה הַזֹּאת֙ לַֽיהֹוָ֔ה וַיֹּאמְר֖וּ לֵאמֹ֑ר אָשִׁ֤ירָה לַֽיהֹוָה֙ כִּֽי־גָאֹ֣ה גָּאָ֔ה ס֥וּס וְרֹכְב֖וֹ רָמָ֥ה בַיָּֽם׃ עָזִּ֤י וְזִמְרָת֙ יָ֔הּ וַֽיְהִי־לִ֖י לִֽישׁוּעָ֑ה זֶ֤ה אֵלִי֙ וְאַנְוֵ֔הוּ אֱלֹהֵ֥י אָבִ֖י וַאֲרֹמְמֶֽנְהוּ׃ יְהֹוָ֖ה אִ֣ישׁ מִלְחָמָ֑ה יְהֹוָ֖ה שְׁמֽוֹ׃ מַרְכְּבֹ֥ת פַּרְעֹ֛ה וְחֵיל֖וֹ יָרָ֣ה בַיָּ֑ם וּמִבְחַ֥ר שָֽׁלִשָׁ֖יו טֻבְּע֥וּ בְיַם־סֽוּף׃ תְּהֹמֹ֖ת יְכַסְיֻ֑מוּ יָרְד֥וּ בִמְצוֹלֹ֖ת כְּמוֹ־אָֽבֶן׃ יְמִֽינְךָ֣ יְהֹוָ֔ה נֶאְדָּרִ֖י בַּכֹּ֑חַ יְמִֽינְךָ֥ יְהֹוָ֖ה תִּרְעַ֥ץ אוֹיֵֽב׃ וּבְרֹ֥ב גְּאוֹנְךָ֖ תַּהֲרֹ֣ס קָמֶ֑יךָ תְּשַׁלַּח֙ חֲרֹ֣נְךָ֔ יֹאכְלֵ֖מוֹ כַּקַּֽשׁ׃ וּבְר֤וּחַ אַפֶּ֙יךָ֙ נֶ֣עֶרְמוּ מַ֔יִם נִצְּב֥וּ כְמוֹ־נֵ֖ד נֹזְלִ֑ים קָֽפְא֥וּ תְהֹמֹ֖ת בְּלֶב־יָֽם׃ אָמַ֥ר אוֹיֵ֛ב אֶרְדֹּ֥ף אַשִּׂ֖יג אֲחַלֵּ֣ק שָׁלָ֑ל תִּמְלָאֵ֣מוֹ נַפְשִׁ֔י אָרִ֣יק חַרְבִּ֔י תּוֹרִישֵׁ֖מוֹ יָדִֽי׃ נָשַׁ֥פְתָּ בְרוּחֲךָ֖ כִּסָּ֣מוֹ יָ֑ם צָֽלְלוּ֙ כַּֽעוֹפֶ֔רֶת בְּמַ֖יִם אַדִּירִֽים׃ מִֽי־כָמֹ֤כָה בָּֽאֵלִם֙ יְהֹוָ֔ה מִ֥י כָּמֹ֖כָה נֶאְדָּ֣ר בַּקֹּ֑דֶשׁ נוֹרָ֥א תְהִלֹּ֖ת עֹ֥שֵׂה פֶֽלֶא׃ נָטִ֙יתָ֙ יְמִ֣ינְךָ֔ תִּבְלָעֵ֖מוֹ אָֽרֶץ׃ נָחִ֥יתָ בְחַסְדְּךָ֖ עַם־ז֣וּ גָּאָ֑לְתָּ נֵהַ֥לְתָּ בְעׇזְּךָ֖ אֶל־נְוֵ֥ה קׇדְשֶֽׁךָ׃ שָֽׁמְע֥וּ עַמִּ֖ים יִרְגָּז֑וּן חִ֣יל אָחַ֔ז יֹשְׁבֵ֖י פְּלָֽשֶׁת׃ אָ֤ז נִבְהֲלוּ֙ אַלּוּפֵ֣י אֱד֔וֹם אֵילֵ֣י מוֹאָ֔ב יֹֽאחֲזֵ֖מוֹ רָ֑עַד נָמֹ֕גוּ כֹּ֖ל יֹשְׁבֵ֥י כְנָֽעַן׃ תִּפֹּ֨ל עֲלֵיהֶ֤ם אֵימָ֙תָה֙ וָפַ֔חַד בִּגְדֹ֥ל זְרוֹעֲךָ֖ יִדְּמ֣וּ כָּאָ֑בֶן עַד־יַעֲבֹ֤ר עַמְּךָ֙ יְהֹוָ֔ה עַֽד־יַעֲבֹ֖ר עַם־ז֥וּ קָנִֽיתָ׃ תְּבִאֵ֗מוֹ וְתִטָּעֵ֙מוֹ֙ בְּהַ֣ר נַחֲלָֽתְךָ֔ מָכ֧וֹן לְשִׁבְתְּךָ֛ פָּעַ֖לְתָּ יְהֹוָ֑ה מִקְּדָ֕שׁ אֲדֹנָ֖י כּוֹנְנ֥וּ יָדֶֽיךָ׃ יְהֹוָ֥ה ׀ יִמְלֹ֖ךְ לְעֹלָ֥ם וָעֶֽד׃ יְהֹוָ֥ה ׀ יִמְלֹ֖ךְ לְעֹלָ֥ם וָעֶֽד׃ יְהֹוָה מַלְכוּתֵהּ קָאִים לְעָלַם וּלְעָלְמֵי עָלְמַיָּא: כִּ֣י בָא֩ ס֨וּס פַּרְעֹ֜ה בְּרִכְבּ֤וֹ וּבְפָרָשָׁיו֙ בַּיָּ֔ם וַיָּ֧שֶׁב יְהֹוָ֛ה עֲלֵהֶ֖ם אֶת־מֵ֣י הַיָּ֑ם וּבְנֵ֧י יִשְׂרָאֵ֛ל הָלְכ֥וּ בַיַּבָּשָׁ֖ה בְּת֥וֹךְ הַיָּֽם׃
 
 
-Az (Shemot 15) Yashir Moshe uVnei Yisrael Et HaShirah HaZot LeAdonai, vaYomeru Leimor, Ashirah LeAdonai Ki Ga'oh Ga'ah, Sus veRochvo Rama BaYam. Azzi veZimrat Yah, vaYehi Li LiYeshu'ah, Zeh Eli veAnvehu, Elohei Avi vaAromemenhu. Adonai Ish Milchamah, Adonai Shemo. Markivot Par'o veCheilo Yarah BaYam, uMivchar Shalishav Tub'u BaYam Soof. Tehomot Yechasyumu, Yardu BeMetzolot Kemoh Even. Yemin'cha Adonai Ne'dari BaCho'ach, Yemin'cha Adonai Tire'atz Oyev. uVerov Ge'on'cha Taharos Kam'cha, Teshalach Charone'cha Yochlemu Chakash. uBeru'ach Api'cha Ne'er'mu Mayim, Nitzvu Kemoh Ned Nozlim, Kaf'u Tehomot BeLev Yam. Amar Oyev Erdof Asig Achalek Shalal, Timla'eimo Nafshi, Aric Charbi Torishemu Yadi. Nashaf'ta BeRu'ach'cha Kis'samu Yam, Tzal'lu ChaOf'eret BeMayim Adirim. Mi Chamocha BaElim Adonai, Mi Kamocha Ne'edar BaKodesh, Nora Tehilot Oseh Fele. Natita Yemin'cha, Tivla'eimo Aretz. Nachita BeChasdecha Am Zu Ga'alta, Nehalta BeOz'cha El Nevei Kodshecha. Sham'u Ammim Yir'gazun, Chil Achaz Yoshevei Pleshet. Az Nivhalu Alufei Edom, Eilei Mo'av Yachazeimo Ra'ad, Namogu Col Yoshevei Canaan. Tipol Aleihem Ematah vaPachad, Bigdol Zero'acha Yid'mu CaEven, Ad Ya'avor Am'cha Adonai, Ad Ya'avor Am Zu Kanita. Tivi'eimo veTitaeimo BeHar Nachalatecha, Machon LeShevtecha Pa'alta Adonai, Mikdash Adonai Konenu Yadecha. Adonai Yimloch LeOlam va'ed. Adonai Yimloch LeOlam va'ed. Adonai Malchuto Ka'im LeOlam uLeOlmei Olamaya: Ki Ba Sus Par'o BeRichbo uBeParashav BaYam, vaYashiv Adonai Aleihem Et Mei HaYam, uVnei Yisrael Halchu BaYabasha BeToch HaYam.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 18
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/18](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/18)
 
 
 **כִּ֣י** לַ֭יהֹוָה הַמְּלוּכָ֑ה וּ֝מֹשֵׁ֗ל בַּגּוֹיִֽם׃ וְעָל֤וּ מֽוֹשִׁעִים֙ בְּהַ֣ר צִיּ֔וֹן לִשְׁפֹּ֖ט אֶת־הַ֣ר עֵשָׂ֑ו וְהָיְתָ֥ה לַֽיהֹוָ֖ה הַמְּלוּכָֽה׃ וְהָיָ֧ה יְהֹוָ֛ה לְמֶ֖לֶךְ עַל־כׇּל־הָאָ֑רֶץ בַּיּ֣וֹם הַה֗וּא יִהְיֶ֧ה יְהֹוָ֛ה אֶחָ֖ד וּשְׁמ֥וֹ אֶחָֽד׃
-
-
-Ki Ladonai HaMeluchah uMosheil BaGoyim. VeAlu Moshi'im BeHar Tzion Lishpot Et Har Eisav, veHaytah Ladonai HaMeluchah. VeHayah Adonai LeMelech Al Col HaAretz, BaYom HaHu Yihyeh Adonai Echad uShemo Echad.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 19
@@ -2009,18 +1703,12 @@ May Your Name be Praised forever, our King, G·d, the Great Holy King in the hea
 בעשרת ימי תשובה מוסיפים
 
 
-Durante os Dez Dias de Arrependimento, adiciona-se
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 21
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/21](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/21)
 
 
 שִׁ֥יר הַֽמַּעֲל֑וֹת (תהילים ק״ל:א׳-ב׳) מִמַּעֲמַקִּ֖ים קְרָאתִ֣יךָ יְהֹוָֽה׃ אֲדֹנָי֮ שִׁמְעָ֢ה בְק֫וֹלִ֥י תִּהְיֶ֣ינָה אׇ֭זְנֶיךָ קַשֻּׁב֑וֹת לְ֝ק֗וֹל תַּחֲנוּנָֽי׃ אִם־עֲוֺנ֥וֹת תִּשְׁמׇר־יָ֑הּ אֲ֝דֹנָ֗י מִ֣י יַעֲמֹֽד׃ כִּֽי־עִמְּךָ֥ הַסְּלִיחָ֑ה לְ֝מַ֗עַן תִּוָּרֵֽא׃ קִוִּ֣יתִי יְ֭הֹוָה קִוְּתָ֣ה נַפְשִׁ֑י וְֽלִדְבָר֥וֹ הוֹחָֽלְתִּי׃ נַפְשִׁ֥י לַאדֹנָ֑י מִשֹּׁמְרִ֥ים לַ֝בֹּ֗קֶר שֹׁמְרִ֥ים לַבֹּֽקֶר׃ יַחֵ֥ל יִשְׂרָאֵ֗ל אֶל־יְהֹ֫וָ֥ה כִּֽי־עִם־יְהֹוָ֥ה הַחֶ֑סֶד וְהַרְבֵּ֖ה עִמּ֣וֹ פְדֽוּת׃ וְ֭הוּא יִפְדֶּ֣ה אֶת־יִשְׂרָאֵ֑ל מִ֝כֹּ֗ל עֲוֺנֹתָֽיו׃
-
-
-Shir HaMa'alot (Tehilim 130:1-2) Mimma'amakim Kirati'cha Adonai. Adonai Shima Bekoli, Tiheyena Aznecha Kashuvot LeKol Techinnai. Im Avonot Tishmar Yah, Adonai Mi Ya'amod. Ki Im'cha HaSelicha LeMa'an Tevare. Kiviti Adonai Kivitah Nafshi, veLiDvaro Hochalti. Nafshi LaAdonai MiShom'reem LaBoker, Shom'reim LaBoker. Yachel Yisrael El Adonai, Ki Im Adonai HaChesed, veHarbeh Imo Pedut. veHu Yifdeh Et Yisrael MiCol Avonotav.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 22
@@ -2031,18 +1719,12 @@ Shir HaMa'alot (Tehilim 130:1-2) Mimma'amakim Kirati'cha Adonai. Adonai Shima Be
 ואומר החזן חצי קדיש
 
 
-O chazan diz metade de Kaddish.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 23
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/23](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/23)
 
 
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
-
-
-Yitgadal veYitkadash Shemei Rabbah. [Amein] Be'almah di v'ra kirusneh, veYamlich Malchutei, veYatzmach Purkanei, viKarev Meshichei. [Amein] BeChayei'chon uV'yomei'chon uVeChayei deChol Beit Yisrael, BeAgala uViZman Kariv, veImru Amein. [Amein] Yehei Shemei Rabbah Mevarach Le'alam uLe'almei Almayah Yitbarach. veYishtabach. veYitpa'ar. veYitromam. veYitnasei. veYithadar. veYit'aleh. veYithalah Shemei deKudsha, Brikh Hu. [Amein] Le'ela min Kol Birchata Shirota, Tushbechata veNechemata, da'Amiran Be'almah, veImru Amein. [Amein].
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 24
@@ -2053,9 +1735,6 @@ Yitgadal veYitkadash Shemei Rabbah. [Amein] Be'almah di v'ra kirusneh, veYamlich
 ואומר החזן: בָּרְכוּ אֶת יְהֹוָה הַמְּבֹרָךְ:
 
 
-O chazan diz: Barachu Et Adonai HaMevorach.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 25
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/25](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/25)
@@ -2064,18 +1743,12 @@ O chazan diz: Barachu Et Adonai HaMevorach.
 ועונים הקהל: בָּרוּךְ יְהֹוָה הַמְּבֹרָךְ לְעוֹלָם וָעֵד:
 
 
-E a congregação responde: Baruch Adonai HaMevorach LeOlam va'ed.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Pesukei D'Zimra 26
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/26](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Pesukei%20D%27Zimra/r/26)
 
 
 ואומר החזן: בָּרוּךְ יְהֹוָה הַמְּבֹרָךְ לְעוֹלָם וָעֵד:
-
-
-O chazan diz: Baruch Adonai HaMevorach LeOlam va'ed.
 
 
 
@@ -2187,9 +1860,6 @@ Speedily Bring upon us Blessing and Peace (Gather the Tzitzit in ones left hand 
 
 
 קודם שיקרא קריאת שמע יכוין לקיים מצוות עשה שנצטוינו לקרא קריאת שמע שתי פעמים ביום, וגם יכוין לקיים מצות עשה ליחד את השם, ויסגור עיניו ביד ימינו בפסוק ראשון עד שישלים ברוך שם, וכן הוא כאן אומר שמע ישראל כלומר קבל דברים אלו והבינם ותדעם שתאמין בם והוא כי ה' הוא אלהינו, ועוד הנה הוא ה' אחד, ונמצא בזה יש קבלה והודאה בשתי דברים האחד הוא קבלת מלכות שמים באומרו ה' אלהינו דמודה שקבלנו אלהותו להיות לנו לאלוה ואנחנו עבדים לו, והשני הוא ענין יחוד השם באומרו ה' אחד שהוא בלי שיתוף אחר (בא"ח וארא ה"ו-ז)
-
-
-Antes de recitar Kriat Shema deve ter intenção de cumprir o mandamento positivo que fomos ordenados a recitar Kriat Shema duas vezes ao dia, e também deve ter intenção de cumprir o mandamento positivo de unificar o Nome, e deve fechar seus olhos com sua mão direita no primeiro versículo até completar Baruch Shem, e assim aqui diz Shema Yisrael, ou seja, aceite estas palavras, entenda-as e conheça-as para crer nelas, e isto porque o Adonai é nosso Deus, e ainda, Ele é o único Adonai, e neste ato há aceitação e confissão em duas coisas: uma é a aceitação do Reino dos Céus ao dizer Adonai Eloheinu, confessando que aceitamos Sua divindade para ser nosso Deus e nós somos Seus servos, e o segundo é o conceito da unicidade do Nome ao dizer Adonai echad, que é sem associar outro (BeÔH Vaera 5:6-7).
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, The Shema 11
@@ -2401,9 +2071,6 @@ Kedousha (said in repetition of Amida in quorum of 10 men – in prayer alone sk
 בחזרת הש"ץ אומרים
 
 
-Durante a repetição do Shaliach Tzibur, dizemos:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 9
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/9](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/9)
@@ -2478,9 +2145,6 @@ Behold, please, our affliction fight our battle, speedily redeem us, [with] a co
 בתענית ציבור השליח ציבור אומר בחזרה
 
 
-Durante o jejum coletivo, o shaliach tzibur (emissário da comunidade) repete em voz alta.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 16
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/16](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/16)
@@ -2489,18 +2153,12 @@ Durante o jejum coletivo, o shaliach tzibur (emissário da comunidade) repete em
 **עֲנֵֽנוּ** אָבִינוּ עֲנֵֽנוּ בְּיוֹם צוֹם הַתַּֽעֲנִית הַזֶּה, כִּי בְצָרָה גְדוֹלָה אֲנָֽחְנוּ. אַל־תֵּֽפֶן לְרִשְׁעֵֽנוּ, וְאַל־תִּתְעַלָּם מַלְכֵּֽנוּ מִבַּקָּשָׁתֵֽנוּ. הֱיֵה נָא קָרוֹב לְשַׁוְעָתֵֽנוּ, טֶֽרֶם נִקְרָא אֵלֶֽיךָ אַתָּה תַעֲנֶה, נְדַבֵּר וְאַתָּה תִשְׁמַע, כַּדָּבָר שֶׁנֶּאֱמַר: וְהָיָ֥ה טֶֽרֶם־יִקְרָ֖אוּ וַאֲנִ֣י אֶעֱנֶ֑ה ע֛וֹד הֵ֥ם מְדַבְּרִ֖ים וַאֲנִ֥י אֶשְׁמָֽע: כִּי אַתָּה יְהֹוָה פּוֹדֶה וּמַצִּיל, וְעוֹנֶה וּמְרַחֵם בְּכָל־עֵת צָרָה וְצוּקָה:
 
 
-Anênu Avinu anênu bêyom tsom hata'anit hazeh, ki vetsarah g'dolah anachnu. Al têfen lêrish'einu, v'al tit'alám Malkeinu mibakkashatênu. Heyeih na karov l'shav'atênu, terem nikra élêcha atah ta'aneh, n'dabêr v'atah tishma, kadavar shen'emar: v'hayah terem yikrá'u vaani e'eneh, od hem m'dabrim vaani eshma: ki atah Adonai pôdeh umatsil, v'ôneh um'rachêm b'chol êt tzarah v'tzukah.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 17
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/17](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/17)
 
 
 בָּרוּךְ אַתָּה יְהֹוָה הָעוֹנֶה לְעַמּוֹ יִשְׂרָאֵל בְּעֵת צָרָה:
-
-
-Baruch ata Adonai, Haoneh leamo Yisrael betzarah.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 18
@@ -2644,9 +2302,6 @@ Hear our voice L·rd our G·d, merciful Father, have pity mercy upon us, accept 
 **עֲנֵנוּ** אָבִינוּ עֲנֵנוּ בְּיוֹם צוֹם הַתַּֽעֲנִית הַזֶּה כִּי בְצָרָה גְדוֹלָה אֲנָֽחְנוּ. אַל־תֵּֽפֶן לְרִשְׁעֵֽנוּ, וְאַל־תִּתְעַלָּם מַלְכֵּֽנוּ מִבַּקָּשָׁתֵֽנוּ. הֱיֵה נָא קָרוֹב לְשַׁוְעָתֵֽנוּ. טֶֽרֶם נִקְרָא אֵלֶֽיךָ אַתָּה תַֽעֲנֶה, נְדַבֵּר וְאַתָּה תִשְׁמַע, כַּדָּבָר שֶׁנֶּאֱמַר: וְהָיָ֥ה טֶֽרֶם־יִקְרָ֖אוּ וַאֲנִ֣י אֶעֱנֶ֑ה ע֛וֹד הֵ֥ם מְדַבְּרִ֖ים וַאֲנִ֥י אֶשְׁמָֽע: כִּי אַתָּה יְהֹוָה פּוֹדֶה וּמַצִּיל וְעוֹנֶה וּמְרַחֵם בְּכָל־עֵת צָרָה וְצוּקָה.
 
 
-Durante o jejum, o indivíduo diz "Anênu", e da mesma forma o emissário da comunidade que esqueceu de recitá-lo entre a bênção de Goêl (Redentor) e Rofê (Curador) deve dizê-lo aqui sem a conclusão formal. Anênu Avinu, anênu bêYom Tzom hatTa'anit hazZeh ki vêtzaaráh gdolah anachnu. Al-têfen lêrishênu, vêal tit'alám Malchênu mibbakashatênu. Hêyeh na karov lêshav'atênu. Têrem nikrá êlecha Atah ta'aneh, nêdabêr vêAtah tishma, kadavar shêne'emar: vêhaya têrem yikrá'u vaAni e'eneh, ôd hêm m'dabrim vaAni eshma. Ki Atah Yud-Kê-Vav-Kê podeh umatzil vêôneh um'rachêm bêchol-êyt tzara vêtsuka.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 31
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/31](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/31)
@@ -2654,9 +2309,6 @@ Durante o jejum, o indivíduo diz "Anênu", e da mesma forma o emissário da com
 
 נוסח עננו בג׳ צומות (סנסן ליעיר ג:ט)
 **עֲנֵֽנוּ** אָבִֽינוּ עֲנֵֽנוּ בְּיוֹם צוֹם הַתַּֽעֲנִית הַזֶּה כִּי בְצָרָה גְדוֹלָה אֲנָֽחְנוּ, עַל כָּל־אֲשֶׁר חָטָֽאנוּ עָוִֽינוּ פָּשַֽׁעְנוּ אֲנַֽחְנוּ וַאֲבוֹתֵֽינוּ, וְעַל יְדֵי זֶה חָֽרְבָֽה עִירֵֽנוּ וְשָׁמֵם מִקְדָּשֵֽׁנוּ, אוֹי וַאֲבוֹי לָנוּ כִּי עֲוֹנֹתֵֽינוּ הִטּוּ אֵֽלֶּה וּפְשָׁעֵֽינוּ הֶאֱרִיכוּ קִצֵּֽנוּ, אֵין לָֽנוּ פֶּה לְהָשִׁיב וְלֹא מֵֽצַח לְהָרִים רֹאשׁ, וּכְמוֹ צַֽעַר בְּנַפְשֵֽׁנוּ עַל חֻרְבַּן בֵּית הַמִּקְדָּשׁ וּבִטּוּל תּוֹרָה וַעֲבוֹדָה זֶה כַּמָּה מֵאוֹת שָׁנִים וְזֶה צַֽעַ״ר הַשָּׁמָֽיִם, אֲהָהּ עָלֵֽינוּ. לָכֵן עַתָּה שַֽׁבְנוּ אֵלֶֽיךָ בְּבֹֽשֶׁת וְחֶרְפָּה וּכְלִמָּה וּבְדֶֽמַע לֵב נְבַקְשָׁה מֵאֱלֹהֵֽינוּ מְרַחֵם, אָֽנָּֽא יְהֹוָה, יְהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, שֶׁיְּהֵא מִעוּט חֶלְבֵּֽנוּ וְדָמֵֽינוּ הַמִּתְמָעֵט בְּתַעֲנִיתֵֽנוּ הַיּוֹם כַּחֵֽלֶב מֻנָּח עַל גַּבֵּי הַמִּזְבֵּֽחַ, שֶׁתְּכַפֵּר בּוֹ כָּל־חַטֹּאתֵֽינוּ עֲוֹנֹתֵֽינוּ וּפְשָׁעֵֽינוּ. הָאֵר פָּנֶֽיךָ עַל מִקְדָּֽשְׁךָֽ הַשָּׁמֵם לְמַֽעַן אֲדֹנָי, וּבָא לְצִיּוֹן גּוֹאֵל. אַל־תֵּֽפֶן לְרִשְׁעֵֽנוּ, וְאַל־תִּתְעַלָּם מַלְכֵּֽנוּ מִבַּקָּשָׁתֵֽנוּ. הֱיֵה נָא קָרוֹב לְשַׁוְעָתֵֽנוּ. טֶֽרֶם נִקְרָא אֵלֶֽיךָ אַתָּה תַֽעֲנֶה, נְדַבֵּר וְאַתָּה תִשְׁמַע, כַּדָּבָר שֶׁנֶּאֱמַר: וְהָיָ֥ה טֶֽרֶם־יִקְרָ֖אוּ וַאֲנִ֣י אֶעֱנֶ֑ה ע֛וֹד הֵ֥ם מְדַבְּרִ֖ים וַאֲנִ֥י אֶשְׁמָֽע: כִּי אַתָּה יְהֹוָה פּוֹדֶה וּמַצִּיל וְעוֹנֶה וּמְרַחֵם בְּכָל־עֵת צָרָה וְצוּקָה.
-
-
-Texto de "Anênu" nos três jejuns (Sofrim 3:9). Anênu Avinu anênu bêyom tsom hataaniit hazeh ki vêtzaráh g'dolah anachnu, al kol asher chatanu avinu pashanu anachnu vaavotênu, vêal yadê zeh charvah irênu vêsamêm mikdashênu, oyi vaavoy lanu ki avonotênu hitu êle vêfshâênu he'arichu kitsênu, êin lanu pêh lêhashiv vêlo mêtzach lêharim rosh, uchmo tsa'ar bênapshênu al churban Bêit Hamikdash uvitul Torah va'avodah zeh kamah meot shanim vêzeh tsa'ar hashamayim, aha alênu. Lachen ata shavnu êlecha bvoshet vêcherpah uchlammah uvdim'a lev nivakshah mêElohênu m'rachêm, anna Adonai, yêhi ratzon milfanêcha Adonai Eloheinu vêElohei avotênu, shêyêhi mi'ut chêlvênu vêdamênu hamitma'et bêtaaniitênu hayom kachêlev munach al gabêi hamizbê'ach, shêtichapêr bo chol chatotênu avonotênu ufshâênu. Ha'ir panêcha al mikdashcha hashamêm lêma'an Adonai, uvá lêtsiyyon go'el. Al têfen lêrishênu, vêal tit'alâm Malchênu mibakkashatênu. Hêyeh na karov lêshav'atênu. Têrem nikra êlecha atah ta'aneh, n'dabêr vêatah tishma, kadavar shêne'emar: vêhaya têrem yikra'u vaani e'eneh, od hem m'dabrim vaani eshma: ki ata Adonai podeh umatzil vêoneh um'rachêm bêchol êt tzarâh vêtsukah.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 32
@@ -2788,9 +2440,6 @@ We are grateful to You, that You are He Who is the L·rd, our G·d, G·d of our 
 **מודים דרבנן**
 
 
-Modim derabanan:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 44
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/44](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/44)
@@ -2799,18 +2448,12 @@ Modim derabanan:
 בחזרת הש"ץ כשהחזן אומר מודים, הקהל אומרים:
 
 
-Quando o chazan repete e diz "Modim", a congregação responde:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 45
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/45](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/45)
 
 
 מוֹדִים אֲנַחְנוּ לָךְ, שֶׁאַתָּה הוּא יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, אֱלֹהֵי כָל בָּשָׁר, יוֹצְרֵנוּ יוֹצֵר בְּרֵאשִׁית. בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ, עַל שֶׁהֶחֱיִיתָנוּ וְקִיַּמְתָּנוּ. כֵּן תְּחַיֵּנוּ וּתְחָנֵּנוּ וְתֶאֱסוֹף גָּלֻיּוֹתֵינוּ לְחַצְרוֹת קָדְשֶׁךָ, לִשְׁמֹר חֻקֶּיךָ וְלַעֲשׂוֹת רְצוֹנְךָ וּלְעָבְדְךָ בְלֵבָב שָׁלֵם, עַל שֶׁאֲנַחְנוּ מוֹדִים לָךְ, בָּרוּךְ אֵל הַהוֹדָאוֹת.
-
-
-Modim anachnu lach, shaata Hu Hashem E-loheinu veE-lohei avoteinu, E-lohei col bashar, yotzerênu yotzer bereshit. Berachot vehodaot lishmecha hagadol vehakadosh, al shehecheyitanu vekiyamtanu. Chen techayeynu utchanenu vetesof galuyoteinu lechatzrot kodshecha, lishmor chukecha velassot retzonecha uleavdecha belebab shalem, al sheanachnu modim lach. Baruch El hahodaot.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 46
@@ -2832,9 +2475,6 @@ Modim anachnu lach, shaata Hu Hashem E-loheinu veE-lohei avoteinu, E-lohei col b
 **עַל הַנִּסִּים** וְעַל הַפֻּרְקָן וְעַל הַגְּבוּרוֹת וְעַל הַתְּשׁוּעוֹת וְעַל הַנִּפְלָאוֹת וְעַל הַנֶּחָמוֹת שֶׁעָשִֽׂיתָ לַאֲבוֹתֵֽינוּ בַּיָּמִים הָהֵם בַּזְּמַן הַזֶּה:
 
 
-Al hanissim veal hapurkan veal hagevurot veal hateshuot veal haniflaot veal hanechamot sheasisa laavoteinu bayamim hahem bazman haze.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 48
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/48](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/48)
@@ -2843,18 +2483,12 @@ Al hanissim veal hapurkan veal hagevurot veal hateshuot veal haniflaot veal hane
 בחנוכה אומרים: **בִּימֵי מַתִּתְיָה** בֶן־יוֹחָנָן כֹּהֵן גָּדוֹל. חַשְׁמוֹנָאִי וּבָנָיו כְּשֶׁעָֽמְדָֽה מַלְכוּת יָוָן הָרְשָׁעָה עַל עַמְּךָ יִשְׂרָאֵל. לְשַׁכְּחָם תּוֹרָתָךְ וּלְהַעֲבִירָם מֵחֻקֵּי רְצוֹנָךְ. וְאַתָּה בְּרַחֲמֶֽיךָ הָרַבִּים עָמַֽדְתָּ לָהֶם בְּעֵת צָרָתָם. רַֽבְתָּ אֶת רִיבָם. דַּֽנְתָּ אֶת דִּינָם. נָקַֽמְתָּ אֶת נִקְמָתָם. מָסַֽרְתָּ גִבּוֹרִים בְּיַד חַלָּשִׁים. וְרַבִּים בְּיַד מְעַטִּים. וּרְשָׁעִים בְּיַד צַדִּיקִים. וּטְמֵאִים בְּיַד טְהוֹרִים. וְזֵדִים בְּיַד עֽוֹסְקֵֽי תוֹרָתֶֽךָ. לְךָ עָשִֽׂיתָ שֵׁם גָּדוֹל וְקָדוֹשׁ בְּעוֹלָמָךְ. וּלְעַמְּךָ יִשְׂרָאֵל עָשִֽׂיתָ תְּשׁוּעָה גְדוֹלָה וּפֻרְקָן כְּהַיּוֹם הַזֶּה. וְאַחַר כָּךְ בָּֽאוּ בָנֶֽיךָ לִדְבִיר בֵּיתֶֽךָ. וּפִנּוּ אֶת־הֵיכָלֶֽךָ. וְטִהֲרוּ אֶת־מִקְדָּשֶֽׁךָ. וְהִדְלִֽיקוּ נֵרוֹת בְּחַצְרוֹת קָדְשֶֽׁךָ. וְקָֽבְעֽוּ שְׁמוֹנַת יְמֵי חֲנֻכָּה אֵֽלּוּ בְּהַלֵּל וּבְהוֹדָאָה. וְעָשִֽׂיתָ עִמָּהֶם נִסִּים וְנִפְלָאוֹת וְנוֹדֶה לְשִׁמְךָ הַגָּדוֹל סֶֽלָה:
 
 
-Durante o Chanucá dizemos: Bimey Matityah ven-Yochanan kohen gadol, Chashmona'i uvanav keshe'amdah malkhut Yavan har'sha'ah al amecha Yisra'el, lesachcham Toratecha ulehava'iram mechukei retzonecha. Ve'atah berachamecha harabim amadta lahem be'et tzaratam, ravta et rivam, danta et dinam, nakamta et nikmatam. Masarta giborim beyad chalashim, verabim beyad me'atim, uredashim beyad tzadikim, utme'im beyad tehorim, vezedim beyad oskei Toratecha. Lecha asita shem gadol vekadosh be'olamecha, ule'amcha Yisra'el asita teshu'ah gedolah ufarqan kehayom hazeh. Ve'achar kach ba'u vanecha lidvir beitecha, ufino et-heichalecha, vetiharu et-mikdashecha, vehadliku nerot bechatzrot kodshecha, ve'kav'u shemonat yemei Chanukah eilu behallel uvehoda'ah. Ve'asita imahem nissim venifla'ot venevodeh lishimcha hagadol selah.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 49
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/49](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/49)
 
 
 בפורים אומרים **בִּימֵי מָרְדְּכַי** וְאֶסְתֵּר בְּשׁוּשַׁן הַבִּירָה. כְּשֶׁעָמַד עֲלֵיהֶם הָמָן הָרָשָׁע. בִּקֵּשׁ לְהַשְׁמִיד לַהֲרֹג וּלְאַבֵּד אֶת־כָּל־הַיְּהוּדִים מִנַּֽעַר וְעַד זָקֵן טַף וְנָשִׁים בְּיוֹם אֶחָד. בִּשְׁלֹשָׁה עָשָׂר לְחֹֽדֶשׁ שְׁנֵים עָשָׂר. הוּא חֹֽדֶשׁ אֲדָר. וּשְׁלָלָם לָבוֹז. וְאַתָּה בְּרַחֲמֶֽיךָ הָרַבִּים הֵפַֽרְתָּ אֶת־עֲצָתוֹ וְקִלְקַֽלְתָּ אֶת־מַחֲשַׁבְתּוֹ. וַהֲשֵׁבֽוֹתָ לּוֹ גְּמוּלוֹ בְרֹאשׁוֹ. וְתָלוּ אוֹתוֹ וְאֶת־בָּנָיו עַל הָעֵץ. וְעָשִֽׂיתָ עִמָּהֶם נֵס וָפֶֽלֶא וְנוֹדֶה לְשִׁמְךָ הַגָּדוֹל סֶֽלָה:
-
-
-Em Purim dizemos: Bimei Mordechai vEster beshushan habirah. Kshe'amad aleihem Haman harasha. Bikesh lehashmid, laharog uleabed et kol hayehudim mina'ar ve'ad zaken, taf venashim beyom echad. Bishloshah asar lechodesh shneim asar, hu chodesh Adar, ushelalam lavoze. Ve'ata berachamecha harabbim hefarta et atzato, vekilkalta et machashevato, vehashevota lo gemulo verosho. Vetalu oto ve'et banav al ha'etz. Ve'asita imahem nes vafele, veneodeh lesheimcha haggadol selah.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 50
@@ -2876,9 +2510,6 @@ Upon all of these, You are Blessed, You are Exalted Uplifted (in our mouths) alw
 ברכת כהנים
 
 
-Bênção dos Cohanim:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 52
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/52](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/52)
@@ -2886,9 +2517,6 @@ Bênção dos Cohanim:
 
 כשעוקר הכהן רגליו לישא כפיו יאמר (בא"ח תצוה י"ב)
 לְשֵׁם יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּיהּ. בִּדְחִֽילוּ וּרְחִֽימוּ. וּרְחִֽימוּ וּדְחִֽילוּ. לְיַחֲדָא שֵׁם יוֹ"ד קֵ"א בְּוָא"ו קֵ"א בְּיִחוּדָא שְׁלִים. בְּשֵׁם כָּל־יִשְׂרָאֵל הִנֵּה אָנֹכִי מוּכָן וּמְזוּמָן לְקַיֵּם מִצְוַת עֲשֵׂה לְבָרֵךְ אֶת יִשְׂרָאֵל בִּרְכַּת כֹּהַנִים בִּנְשִׂיאוּת כַּפַּיִם, לַעֲשׂוֹת נַֽחַת רֽוּחַ לְיֽוֹצְרֵֽנוּ וּלְהַמְשִׁיךְ שֶׁפַע וּבְרָכָה לְכָל־הָעוֹלָמוֹת וְלַעֲשׂוֹת רְצוֹן בּֽוֹרְאֵֽנוּ. וִיהִ֤י ׀ נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ:
-
-
-Quando o kohen se levanta para erguer suas mãos, ele diz (Bêrachot 12a). Leshem Yichud Kudsha Brich Hu Ushchinteih. Bidchilu Urechimu, Urechimu Udchilu. Leyachda Shem Yod Kei Bevav Kei Beyichuda Shelim. Beshem Kol Yisra'el. Hine Anochi Muchan Umezuman Likayem Mitzvat Aseh Levarech Et Yisra'el Birkat Cohanim Binisiut Kapayim, La'asot Nachat Ruach Leyotzereinu Ulhamshich Shefa Uvracha Lekol Ha'olamot Ula'asot Retzon Boreinu. Vihii No'am Adonai Eloheinu Aleinu Uma'aseh Yadeinu Konenah Aleinu Uma'aseh Yadeinu Konenehu.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 53
@@ -3077,9 +2705,6 @@ My G·d! Guard my tongue from Bad, my lips from [speaking] deceit. And those tha
 
 
 סגולה לומר פסוק המתחיל וגומר באות שמתחיל וגומר שמו לְ֭מַעַן יֵחָלְצ֣וּן יְדִידֶ֑יךָ הוֹשִׁ֖יעָה יְמִֽינְךָ֣ וַעֲנֵֽנִי:
-
-
-É uma segulá (prática espiritual) dizer um versículo que começa e termina com a mesma letra com que começa e termina o seu nome: Lema'an yechaltsun yedidecha, hoshia yeminecha ve'aneini.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 70
@@ -3500,9 +3125,6 @@ Our Father, Our King, do not return us empty-[handed] before You
 בימים שאין בהם תחנון אומרים
 
 
-Nos dias em que não há Tachanun, dizemos.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Amida 108
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/108](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Amida/r/108)
@@ -3511,9 +3133,6 @@ Nos dias em que não há Tachanun, dizemos.
 **יְהִ֤י** שֵׁ֣ם יְהֹוָ֣ה מְבֹרָ֑ךְ מֵ֝עַתָּ֗ה וְעַד־עוֹלָֽם׃ מִמִּזְרַח־שֶׁ֥מֶשׁ עַד־מְבוֹא֑וֹ מְ֝הֻלָּ֗ל שֵׁ֣ם יְהֹוָֽה׃ רָ֖ם עַל־כׇּל־גּוֹיִ֥ם ׀ יְהֹוָ֑ה עַ֖ל הַשָּׁמַ֣יִם כְּבוֹדֽוֹ׃ יְהֹוָ֥ה אֲדֹנֵ֑ינוּ מָה־אַדִּ֥יר שִׁ֝מְךָ֗ בְּכׇל־הָאָֽרֶץ׃
 
 ואחר כך אומר הש''צ חצי קדיש
-
-
-Yehi shêm Adonai mevorach me'atah ve'ad olam. Mimizrach shemesh ad mevo'o mehulal shêm Adonai. Ram al col goyim Adonai al hashamayim kevodo. Adonai Adonênu mah adir shimecha becol ha'aretz. E depois o chazan diz o Chatzi Kaddish.
 
 
 
@@ -3525,9 +3144,6 @@ Yehi shêm Adonai mevorach me'atah ve'ad olam. Mimizrach shemesh ad mevo'o mehul
 
 
 **וידוי**
-
-
-Vidui
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 2
@@ -3638,18 +3254,12 @@ Recall Your mercy L·rd and Your kindness, for they are eternal. May your kindne
 בתעניות ציבור אומרים כאן תחנונים נוספים שנמצאים ב"תעניות ואבילות"
 
 
-Em jejuns públicos, dizem-se aqui súplicas adicionais encontradas em "Taaniot veAveilut".
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 12
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/12](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/12)
 
 
 בימים שני וחמישי אין אומרים את הקדיש הזה וממשיכים באל מלך
-
-
-Nos dias de segunda e quinta, não se diz este Kaddish e continua-se com "El Melech".
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 13
@@ -3660,18 +3270,12 @@ Nos dias de segunda e quinta, não se diz este Kaddish e continua-se com "El Mel
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Yitgadal veyitkadash shemêh rabá. [Amên] Bealma divrá, kirvutêh, veyamlich malchutêh, veyatzmach purkanêh, vikarev meshichêh. [Amên] Bechayêchon uvêyomechon uvêchayê dechol beit Yisraél, baagalá uvizman kariv, veimru amên. [Amên] Yehê shemêh rabá mevorach lealam ulalmê almayá yitbarach. Veyishtabach. Veyitpaar. Veyitromam. Veyitnassê. Veyithadar. Veyitalê. Veyithalal shemêh dekudsha, bêrich hu. [Amên] Leela min chol birkatá, shiratá, tushbchatá venechematá, daamiran bealma, veimru amên. [Amên].
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 14
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/14](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/14)
 
 
 בימי שני וחמישי מוסיפים:
-
-
-Nos dias de segunda e quinta, adiciona-se:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 15
@@ -3682,18 +3286,12 @@ Nos dias de segunda e quinta, adiciona-se:
 **אֶל** מֶלֶךְ יוֹשֵׁב עַל כִּסֵּא רַחֲמִים וּמִתְנַהֵג בַּחֲסִידוּת, מוֹחֵל עֲוֹנוֹת עַמּוֹ, מַעֲבִיר רִאשׁוֹן רִאשׁוֹן. מַרְבֶּה מְחִילָה לַחַטָּאִים, וּסְלִיחָה לַפּוֹשְׁעִים, עוֹשֶׂה צְדָקוֹת עִם כָּל בָּשָׂר וְרוּחַ, לֹא כְרָעָתָם לָהֶם גּוֹמֵל, אֶל, הוֹרֵתָנוּ לוֹמַר מִדּוֹת שְׁלֹשׁ עֶשְׂרֵה, זְכוֹר לָנוּ הַיּוֹם בְּרִית שְׁלֹשׁ עֶשְׂרֵה כְּמוֹ שֶׁהוֹדַעְתָּ לֶעָנָו מִקֶּדֶם, וְכֵן כָּתוּב בְּתוֹרָתָךְ וַיֵּ֤רֶד יְהֹוָה֙ בֶּֽעָנָ֔ן וַיִּתְיַצֵּ֥ב עִמּ֖וֹ שָׁ֑ם וַיִּקְרָ֥א בְשֵׁ֖ם יְהֹוָֽה: וְשָׁם נֶאֱמַר:
 
 
-El Melech Yoshev al Kisse Rachamim uMitnahég baChasidut, Mocheil Avonot Amo, Ma'avir Rishon Rishon. Marbeh Mechilah laChata'im, uSelichah laPosh'im, Oseh Tzedakot im Kol Basar veRuach, Lo cheRa'atam Lahem Gomel, El, Horénu Lomar Midot Shloshah Esreh, Zechor Lanu Hayom Berit Shloshah Esreh keMo SheHodáta La'anav Mikdem, veChen Katuv beToratach Vayered Adonai be'Anan vaYityatzéve Imo Sham vaYikra veShem Adonai: veSham Ne'emar:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 16
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/16](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/16)
 
 
 **וַיַּעֲבֹ֨ר** יְהֹוָ֥ה ׀ עַל־פָּנָיו֮ וַיִּקְרָא֒ יְהֹוָ֣ה ׀ יְהֹוָ֔ה אֵ֥ל רַח֖וּם וְחַנּ֑וּן אֶ֥רֶךְ אַפַּ֖יִם וְרַב־חֶ֥סֶד וֶאֱמֶֽת׃ נֹצֵ֥ר‏ חֶ֙סֶד֙ לָאֲלָפִ֔ים נֹשֵׂ֥א עָוֺ֛ן וָפֶ֖שַׁע וְחַטָּאָ֑ה וְנַקֵּה֙:
-
-
-Vayaavor Adonai al-penei Moshe vayikra Adonai Adonai Kel rachum vechanun erech apayim verav-chesed veemet notzer chesed laalafim nose avon vafesha vechataah venakeh.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 17
@@ -3704,18 +3302,12 @@ Vayaavor Adonai al-penei Moshe vayikra Adonai Adonai Kel rachum vechanun erech a
 **אַנְשֵׁי** אֱמוּנָה אָבָדוּ, בָּאִים בְּכֹחַ מַעֲשֵׂיהֶם: גִּבּוֹרִים לַעֲמֹד בַּפֶּרֶץ, דּוֹחִים אֶת הַגְּזֵרוֹת: הָיוּ לָנוּ לְחוֹמָה, וּלְמַחְסֶה בְּיוֹם זָעַם: זוֹעֲכִים אַף בְּלַחֲשָׁם, חֵמָה עָצְרוּ בְּשַׁוְעָם: טֶרֶם קְרָאוּךָ עֲנִיתָם, יוֹדְעִים לַעֲתֹר וּלְרַצּוֹת: כְּאָב רִחַמְתָּ לְמַעֲנָם, לֹא הֱשִׁיבוֹתָ פְנֵיהֶם רֵיקָם: מֵרֹב עֲוֹנֵינוּ אֲבַדְנוּם, נֶאֶסְפוּ מֶנּוּ בַּחֲטָאֵינוּ: סָעוּ הֵמָּה לִמְנוּחוֹת, עָזְבוּ אוֹתָנוּ לַאֲנָחוֹת: פַּסּוּ גוֹדְרֵי גָדֵר, צֻמְּתוּ מְשִׁיבֵי חֵמָה: קָמִים בַּפֶּרֶץ אַיִן, רְאוּיִים לרַצּוֹתְךָ אָפֵסוּ: שׁוֹטַטְנוּ בְּאַרְבַּע פִּנּוֹת, תְּרוּפָה לֹא מָצָאנוּ: שַׁבְנוּ אֵלֶיךָ בּבֹשֶׁת פָּנֵינוּ, לְשַׁחֲרָךְ אֵל בְּעֵת צָרוֹתֵינוּ:
 
 
-Anshei Emunah Avadu, Ba'im Bechoch Ma'aseihem: Giborim La'amod Baperetz, Dochim Et Hagezerot: Hayu Lanu Lechomah, Ulemachseh Beyom Za'am: Zo'akim Af Belachasham, Chemah Atzru Beshava'am: Terem Keravucha Anitam, Yode'im La'atot Uleratzot: Ke'av Richamtam LeMa'anam, Lo Heshivotah Paneihem Reikam: Merov Avoneinu Avadnum, Ne'esfu Menú Bachata'einu: Sa'u Hemah Limnuchot, Azvu Otanu La'anachot: Pasu Godrei Gader, Tzumetu Meshivei Chemah: Kamim Baperetz Ayan, Re'uyim Leratzotcha Afesu: Shotatnu Bearba Pinot, Terufah Lo Matzanu: Shavnu Eilecha Bivoshet Paneinu, Leshacharcha El Be'et Tzaroteinu.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 18
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/18](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/18)
 
 
 **אֶל** מֶלֶךְ יוֹשֵׁב עַל כִּסֵּא רַחֲמִים וּמִתְנַהֵג בַּחֲסִידוּת, מוֹחֵל עֲוֹנוֹת עַמּוֹ, מַעֲבִיר רִאשׁוֹן רִאשׁוֹן. מַרְבֶּה מְחִילָה לַחַטָּאִים, וּסְלִיחָה לַפּוֹשְׁעִים, עוֹשֶׂה צְדָקוֹת עִם כָּל בָּשָׂר וְרוּחַ, לֹא כְרָעָתָם לָהֶם גּוֹמֵל, אֶל, הוֹרֵתָנוּ לוֹמַר מִדּוֹת שְׁלֹשׁ עֶשְׂרֵה, זְכוֹר לָנוּ הַיּוֹם בְּרִית שְׁלֹשׁ עֶשְׂרֵה כְּמוֹ שֶׁהוֹדַעְתָּ לֶעָנָו מִקֶּדֶם, וְכֵן כָּתוּב בְּתוֹרָתָךְ וַיֵּ֤רֶד יְהֹוָה֙ בֶּֽעָנָ֔ן וַיִּתְיַצֵּ֥ב עִמּ֖וֹ שָׁ֑ם וַיִּקְרָ֥א בְשֵׁ֖ם יְהֹוָֽה: וְשָׁם נֶאֱמַר:
-
-
-El Melech Yoshév Al Kisse Rachamim Umitnahég Bachesidút, Mocheil Avonot Amo, Ma'avir Rishon Rishon. Marbeh Mechilah Lachatatím, Uselichah Laposhe'im, Oseh Tzedakot Im Kol Basar Veru'ach, Lo Cheratam Lahem Gomel, El, Horétanu Lomar Midot Shlosha Esrei, Zechor Lanu Hayom Berit Shlosha Esrei Kemó Shehodáta La'anav Mikédem, Vechén Katuv Betoratecha Vayeréd Adonai Be'anan Vayityatzev Imo Sham, Vayikra Beshem Adonai: Vesham Ne'emar:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 19
@@ -3726,18 +3318,12 @@ El Melech Yoshév Al Kisse Rachamim Umitnahég Bachesidút, Mocheil Avonot Amo, 
 **וַיַּעֲבֹ֨ר** יְהֹוָ֥ה ׀ עַל־פָּנָיו֮ וַיִּקְרָא֒ יְהֹוָ֣ה ׀ יְהֹוָ֔ה אֵ֥ל רַח֖וּם וְחַנּ֑וּן אֶ֥רֶךְ אַפַּ֖יִם וְרַב־חֶ֥סֶד וֶאֱמֶֽת׃ נֹצֵ֥ר‏ חֶ֙סֶד֙ לָאֲלָפִ֔ים נֹשֵׂ֥א עָוֺ֛ן וָפֶ֖שַׁע וְחַטָּאָ֑ה וְנַקֵּה֙:
 
 
-Vayaavor Adonai al-penav vaikra Adonai Adonai Kel rachum vechanun erech apayim verav-chesed veemet notzer chesed laalafim nosei avon vapesha vechataah venakeh.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 20
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/20](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/20)
 
 
 **תָּמַהְנוּ** מֵרָעוֹת. תָּשַׁשׁ כֹּחֵנוּ מִצָּרוֹת. שַׁחְנוּ עַד לִמְאֹד, שָׁפַלְנוּ עַד עָפָר. רַחוּם כָּךְ הִיא מִדָּתֵנוּ, קְשֵׁי עֹרֶף וּמַמְרִים אֲנָחְנוּ. צָעַקְנוּ בְּפִינוּ חָטָאנוּ, פְּתַלְתּוֹל וְעִקֵּשׁ לִבֵּנוּ. עֶלְיוֹן, רַחֲמֶיךָ מֵעוֹלָם, סְלִיחָה עִמְּךָ הִיא. נִחָם עַל הָרָעָה, מַטֵּה כְּלַפֵּי חֶסֶד. לֹא תִתְעַלַּם בְּעִתּוֹת כָּאֵל, כִּי בְּצָרָה גְדוֹלָה אֲנָחְנוּ. יִוָּדַע לְעֵינֵי הַכֹּל, טוּבְךָ וְחַסְדְּךָ עִמָּנוּ. חֲתֹם פֶּה-שָׂטָן, וְאַל יַשְׂטִין עָלֵינוּ, זְעֹם בּוֹ וְיִדֹּם. וְיַעֲמֹד מֵלִיץ טוֹב לְצַדְּקֵנוּ, הוּא יַגִּיד יָשְׁרֵנוּ. דְּרָכֶיךָ רַחוּם וְחַנּוּן גִּלִּיתָ לְנֶאֱמַן בָּיִת. בְּבַקְשׁוֹ אָז מִלְּפָנֶיךָ, אֱמוּנָתְךָ הוֹדַעְתָּ לּוֹ:
-
-
-Tamahnu meRaot. Tashash kochenû mitzarot. Shachnu ad limod, shafalnu ad afar. Rachum kach hi middatenu, keshei oref umamrim anachnu. Tzaaknu befenu chatanu, petaltol veikesh libeinu. Elyon, rachamecha meiolam, selicha imcha hi. Nicham al haraah, matêh klapê chesed. Lo titallam beitot cael, ki betzarah gedolah anachnu. Yivada leEinei hakol, tovcha vechasdecha imanu. Chatom peh-satan, veal yastin aleinu, zaom bo veyidom. Veyaamod melitz tov letsadkênu, hu yagid yashreinu. Drachecha rachum vechanun gilita leneeman bayit. Bevaksho az mifanecha, emunatecha hodata lo.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 21
@@ -3748,18 +3334,12 @@ Tamahnu meRaot. Tashash kochenû mitzarot. Shachnu ad limod, shafalnu ad afar. R
 **אֶל מֶלֶךְ** יוֹשֵׁב עַל כִּסֵּא רַחֲמִים וּמִתְנַהֵג בַּחֲסִידוּת, מוֹחֵל עֲוֹנוֹת עַמּוֹ, מַעֲבִיר רִאשׁוֹן רִאשׁוֹן. מַרְבֶּה מְחִילָה לַחַטָּאִים, וּסְלִיחָה לַפּוֹשְׁעִים, עוֹשֶׂה צְדָקוֹת עִם כָּל בָּשָׂר וְרוּחַ, לֹא כְרָעָתָם לָהֶם גּוֹמֵל, אֶל, הוֹרֵתָנוּ לוֹמַר מִדּוֹת שְׁלֹשׁ עֶשְׂרֵה, זְכוֹר לָנוּ הַיּוֹם בְּרִית שְׁלֹשׁ עֶשְׂרֵה כְּמוֹ שֶׁהוֹדַעְתָּ לֶעָנָו מִקֶּדֶם, וְכֵן כָּתוּב בְּתוֹרָתָךְ וַיֵּ֤רֶד יְהֹוָה֙ בֶּֽעָנָ֔ן וַיִּתְיַצֵּ֥ב עִמּ֖וֹ שָׁ֑ם וַיִּקְרָ֥א בְשֵׁ֖ם יְהֹוָֽה: וְשָׁם נֶאֱמַר:
 
 
-El Melech yoshev al kisse rachamim umitnahég bachasidut, mochél avonot amo, ma'avir rishon rishon. Marbéh mechilah lachata'im, uslichah laposh'im, oseh tzedakot im kol basar veru'ach, lo cheratam lahem gomel, El, horétanu lomar midot shloshah esreh, zechor lanu hayom brite shloshah esreh kemoh shehodáta la'anav mikédem, vechen katuv betoratecha vayered Adonai be'anan vayityatzéiv imo sham, vayikra veshem Adonai: vesham ne'emar:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 22
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/22](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/22)
 
 
 **וַיַּעֲבֹ֨ר** יְהֹוָ֥ה ׀ עַל־פָּנָיו֮ וַיִּקְרָא֒ יְהֹוָ֣ה ׀ יְהֹוָ֔ה אֵ֥ל רַח֖וּם וְחַנּ֑וּן אֶ֥רֶךְ אַפַּ֖יִם וְרַב־חֶ֥סֶד וֶאֱמֶֽת׃ נֹצֵ֥ר‏ חֶ֙סֶד֙ לָאֲלָפִ֔ים נֹשֵׂ֥א עָוֺ֛ן וָפֶ֖שַׁע וְחַטָּאָ֑ה וְנַקֵּה֙:
-
-
-Vayaavor Adonai al-penav vaikra Adonai Adonai Kel rachum vechanun erech apayim verav-chesed veemet. Notzer chesed laalafim nosei avon vapesha vechataah venakeh.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 23
@@ -3770,18 +3350,12 @@ Vayaavor Adonai al-penav vaikra Adonai Adonai Kel rachum vechanun erech apayim v
 **אֱלֹהֵינוּ** וֵאלֹהֵי אֲבוֹתֵינוּ. אַל תַּעַשׂ עִמָּנוּ כָּלָה, תֹּאחֵז יָדְךָ בַּמִּשְׁפָּט. בְּבֹא תוֹכֵחָה נֶגְדֶּךָ, שְׁמֵנוּ מִסִּפְרְךָ אַל תֶּמַח. גִּשְׁתְּךָ לַחֲקֹר מוּסָר, רַחֲמֶיךָ יקַדְּמוּ רָגְזֶךָ. דַּלּוּת מַעֲשִׂים בְּשׁוּרֶךָ, קָרֵב צֶדֶק מֵאֵלֶיךָ. הוֹרֵנוּ, בְּזַעֲקֵנוּ לָךְ, צַו יְשׁוּעָתֵנוּ בְּמַפְגִּיעַ. וְתָשִׁיב שְׁבוּת אָהֳלֵי תָם, פְּתָחָיו רְאֵה כִּי שָׁמֵמוּ. זְכֹר נָאַמְתָּ, עֵדוּת לֹא תִשָּׁכַח מִפִּי זַרְעוֹ. חוֹתַם תְּעוּדָה תַּתִּיר, סוֹדְךָ שִׂים בְּלִמּוּדֶיךָ. טַבּוּר אַגַּן הַסַּהַר, נָא אַל יֶחְסַר הַמָּזֶג. יָהּ, דַּע אֶת יִשְׂרָאֵל אֲשֶׁר יְדָעוּךָ, מַגֵּר אֶת הַגּוֹיִם אֲשֶׁר לֹא יְדָעוּךָ. כִּי תָשִׁיב לְבִצָּרוֹן, לְכוּדִים אֲסִירֵי הַתִּקְוָה.
 
 
-Eloheinu veElohei avoteinu. Al taase imanu chalah, tochez yadcha bamishpat. Bevo tochachah negdecha, shemenu misifrecha al temach. Gishtecha lachkor musar, rachameicha yekadmuragezecha. Dalut maasim besurecha, karev tzedek meeleicha. Horeinu, bezakeinu lach, tzav yeshuateinu bemafgia. Vetashiv shevut aholei tam, petaichav reeh ki shamu. Zchor naamta, edut lo tishkach mipi zar'o. Chotam teudah tatir, sodcha sim bilumudeicha. Tabur agan hakah, na al yechsar hamazeg. Yah, da et Yisra'el asher yedauchah, mager et hagoyim asher lo yedauchah. Ki tashiv levitzaron, lechudim asirei hatikvah.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 24
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/24](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/24)
 
 
 **מַה** נֹּאמַר לְפָנֶיךָ יוֹשֵׁב מָרוֹם, וּמַה נְּסַפֵּר לְפָנֶיךָ שׁוֹכֵן שְׁחָקִים, הֲלֹא הַנִּסְתָּרוֹת וְהַנִּגְלוֹת אַתָּה יוֹדֵעַ, אַתָּה יוֹדֵעַ רָזֵי עוֹלָם, וְתַעֲלוּמוֹת סִתְרֵי כָּל חָי, אַתָּה חוֹפֵשׂ כָּל חַדְרֵי בָטֶן, רֹאֶה כְלָיוֹת וָלֵב. אֵין דָּבָר נֶעְלָם מִמָּךָּ, וְאֵין נִסְתָּר מִנֶּגֶד עֵינֶיךָ:
-
-
-Mah Nômar Lefanecha Yoshev Marom, UMah Nesapper Lefanecha Shokhen Shechakim, Halo Hanistarot Vehaniglot Atta Yodea, Atta Yodea Razei Olam, Vetaalumot Sitrei Col Chai, Atta Chofes Col Chadrei Beten, Roêh Clivôt Valev. Eín Dabar Neelam Mimmêca, Veên Nistar Minneged Einecha.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 25
@@ -3792,18 +3366,12 @@ Mah Nômar Lefanecha Yoshev Marom, UMah Nesapper Lefanecha Shokhen Shechakim, Ha
 **יְהִי** רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, שֶׁתִּמְחֹל לָנוּ אֶת-כָּל-חַטֹּאתֵינוּ, וּתְכַפֵּר לָנוּ אֶת-כָּל-עֲוֹנוֹתֵינוּ, וְתִמְחֹל וְתִסְלַח לְכָל פְּשָׁעֵינוּ, וְסָלַחְתָּ֛ לַעֲוֺנֵ֥נוּ וּלְחַטָּאתֵ֖נוּ וּנְחַלְתָּֽנוּ:
 
 
-Yehiyê ratsón milifanecha Yehová Eloheinu veElohei avoteinu, shetimchol lanu et chol chatoteinu, utchapper lanu et chol avonoteinu, vetimchol vetchas lachol pesháeinu, vesalachta laavoneinu ulechatateinu venechalatánu.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 26
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/26](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/26)
 
 
 **סְלַח** לָנוּ אָבִינוּ כִּי חָטָאנוּ, מְחֹל לָנוּ מַלְכֵּנוּ כִּי פָשָׁעְנוּ: כִּֽי־אַתָּ֣ה אֲ֭דֹנָי ט֣וֹב וְסַלָּ֑ח וְרַב־חֶ֗֝סֶד לְכׇל־קֹֽרְאֶֽיךָ׃ לְמַֽעַן־שִׁמְךָ֥ יְהֹוָ֑ה וְֽסָלַחְתָּ֥ לַ֝עֲוֺנִ֗י כִּ֣י רַב־הֽוּא׃ לְמַעַן־שִׁמְךָ֣ יְהֹוָ֣ה תְּחַיֵּ֑נִי בְּצִדְקָתְךָ֓ ׀ תּוֹצִ֖יא מִצָּרָ֣ה נַפְשִֽׁי׃ יְהֹוָ֣ה צְבָא֣וֹת עִמָּ֑נוּ מִשְׂגָּֽב־לָ֨נוּ אֱלֹהֵ֖י יַֽעֲקֹ֣ב סֶֽלָה׃ יְהֹוָ֥ה צְבָא֑וֹת אַֽשְׁרֵ֥י אָ֝דָ֗ם בֹּטֵ֥חַ בָּֽךְ׃ יְהֹוָ֥ה הוֹשִׁ֑יעָה הַ֝מֶּ֗לֶךְ יַעֲנֵ֥נוּ בְיוֹם־קׇרְאֵֽנוּ: הֲשִׁיבֵ֨נוּ יְהֹוָ֤ה ׀ אֵלֶ֙יךָ֙ ונשוב [וְֽנָשׁ֔וּבָה] חַדֵּ֥שׁ יָמֵ֖ינוּ כְּקֶֽדֶם׃
-
-
-Selach lanu Avinu ki chatanu, mechol lanu Malkeinu ki pasha'anu: ki ata Adonai tov vesalach, verav chesed lechol kore'echa. Le'ma'an shimecha Hashem, vesalachta la'avoni ki rav hu. Le'ma'an shimecha Hashem techayeni, betzidkatcha totzi mitzarah nafshi. Hashem Tzevaot imanu, misgav lanu Elohei Yaakov selah. Hashem Tzevaot, asheri adam botéach bach. Hashem hoshia, hamelech ya'aneinu be'yom koreinu. Hashiveinu Hashem eleicha venashuvah, chadesh yameinu ke'kedem.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 27
@@ -3814,18 +3382,12 @@ Selach lanu Avinu ki chatanu, mechol lanu Malkeinu ki pasha'anu: ki ata Adonai t
 **וְה֤וּא** רַח֨וּם ׀ יְכַפֵּ֥ר עָוֺן֮ וְֽלֹא־יַֽ֫שְׁחִ֥ית וְ֭הִרְבָּה לְהָשִׁ֣יב אַפּ֑וֹ וְלֹא־יָ֝עִ֗יר כׇּל־חֲמָתֽוֹ׃ אַתָּ֤ה יְהֹוָ֗ה לֹֽא־תִכְלָ֣א רַחֲמֶ֣יךָ מִמֶּ֑נִּי חַסְדְּךָ֥ וַ֝אֲמִתְּךָ֗ תָּמִ֥יד יִצְּרֽוּנִי׃ הוֹשִׁיעֵ֨נוּ ׀ יְהֹ֘וָ֤ה אֱלֹהֵ֗ינוּ וְקַבְּצֵנוּ֮ מִֽן־הַגּ֫וֹיִ֥ם לְ֭הֹדוֹת לְשֵׁ֣ם קׇדְשֶׁ֑ךָ לְ֝הִשְׁתַּבֵּ֗חַ בִּתְהִלָּתֶֽךָ: אִם־עֲוֺנ֥וֹת תִּשְׁמׇר־יָ֑הּ אֲ֝דֹנָ֗י מִ֣י יַעֲמֹֽד׃ כִּֽי־עִמְּךָ֥ הַסְּלִיחָ֑ה לְ֝מַ֗עַן תִּוָּרֵֽא׃ לֹ֣א כַ֭חֲטָאֵינוּ עָ֣שָׂה לָ֑נוּ וְלֹ֥א כַ֝עֲוֺנֹתֵ֗ינוּ גָּמַ֥ל עָלֵֽינוּ׃ אִם־עֲוֺנֵ֙ינוּ֙ עָ֣נוּ בָ֔נוּ יְהֹוָ֕ה עֲשֵׂ֖ה לְמַ֣עַן שְׁמֶ֑ךָ׃ זְכֹר־רַחֲמֶ֣יךָ יְ֭הֹוָה וַחֲסָדֶ֑יךָ כִּ֖י מֵעוֹלָ֣ם הֵֽמָּה׃ יַֽעַנְךָ֣ יְ֭הֹוָה בְּי֣וֹם צָרָ֑ה יְ֝שַׂגֶּבְךָ֗ שֵׁ֤ם ׀ אֱלֹהֵ֬י יַעֲקֹֽב׃ יְהֹוָ֥ה הוֹשִׁ֑יעָה הַ֝מֶּ֗לֶךְ יַעֲנֵ֥נוּ בְיוֹם־קׇרְאֵֽנוּ: אָבִינוּ מַלְכֵּנוּ, חָנֵּנוּ וַעֲנֵנוּ כִּי אֵין בָּנוּ מַעֲשִׂים. עֲשֵׂה עִמָּנוּ צְדָקָה כְּרֹב רַחֲמֶיךָ, וְהוֹשִׁיעֵנוּ לְמַעַן שְׁמֶךָ:
 
 
-Vehu Rachum Yechaper Avon Veloh Yashchit Vehirbah Lehashiv Apo Veloh Ya'ir Col Chamato. Atah Adonai Lo Tichlah Rachamecha Mimeni Chasdecha Va'amitecha Tamid Yitzruni. Hoshieinu Adonai Eloheinu Vekabetzeinu Min Hagoyim Lehodot Leshem Kodshecha Lehishabeach Bit'hilatecha. Im Avonot Tishmor Yah Adonai Mi Ya'amod. Ki Imcha Haslichah Le'ma'an Ti'vare. Lo Cha'chataneinu Asah Lanu Velo Cha'avonoteinu Gamal Aleinu. Im Avoneinu Anu Vanu Adonai Aseh Le'ma'an Shemecha. Zechor Rachamecha Adonai Vachasadecha Ki Me'olam Hemah. Ya'ancha Adonai Beyom Tzarah Yesagevcha Shem Elohei Yaakov. Adonai Hoshiah Hamel'ech Ya'aneinu Beyom Koreinu. Avinu Malkeinu Chanenu Va'aneinu Ki Ein Banu Ma'asim. Aseh Imanu Tzedakah Kerov Rachamecha Vehoshieinu Le'ma'an Shemecha.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 28
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/28](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/28)
 
 
 **וְעַתָּ֣ה ׀** (דניאל ט טו) אֲדֹנָ֣י אֱלֹהֵ֗ינוּ אֲשֶׁר֩ הוֹצֵ֨אתָ אֶֽת־עַמְּךָ֜ מֵאֶ֤רֶץ מִצְרַ֙יִם֙ בְּיָ֣ד חֲזָקָ֔ה וַתַּֽעַשׂ־לְךָ֥ שֵׁ֖ם כַּיּ֣וֹם הַזֶּ֑ה חָטָ֖אנוּ רָשָֽׁעְנוּ׃ אֲדֹנָ֗י כְּכׇל־צִדְקֹתֶ֙ךָ֙ יָֽשׇׁב־נָ֤א אַפְּךָ֙ וַחֲמָ֣תְךָ֔ מֵעִֽירְךָ֥ יְרוּשָׁלַ֖‍ִם הַר־קׇדְשֶׁ֑ךָ כִּ֤י בַחֲטָאֵ֙ינוּ֙ וּבַעֲוֺנ֣וֹת אֲבֹתֵ֔ינוּ יְרוּשָׁלַ֧‍ִם וְעַמְּךָ֛ לְחֶרְפָּ֖ה לְכָל־סְבִיבֹתֵֽינוּ׃ וְעַתָּ֣ה ׀ שְׁמַ֣ע אֱלֹהֵ֗ינוּ אֶל־תְּפִלַּ֤ת עַבְדְּךָ֙ וְאֶל־תַּ֣חֲנוּנָ֔יו וְהָאֵ֣ר פָּנֶ֔יךָ עַל־מִקְדָּשְׁךָ֖ הַשָּׁמֵ֑ם לְמַ֖עַן אֲדֹנָֽי׃ הַטֵּ֨ה אֱלֹהַ֥י ׀ אׇזְנְךָ֮ וּֽשְׁמָע֒ פקחה [פְּקַ֣ח] עֵינֶ֗יךָ וּרְאֵה֙ שֹֽׁמְמֹתֵ֔ינוּ וְהָעִ֕יר אֲשֶׁר־נִקְרָ֥א שִׁמְךָ֖ עָלֶ֑יהָ כִּ֣י ׀ לֹ֣א עַל־צִדְקֹתֵ֗ינוּ אֲנַ֨חְנוּ מַפִּילִ֤ים תַּחֲנוּנֵ֙ינוּ֙ לְפָנֶ֔יךָ כִּ֖י עַל־רַחֲמֶ֥יךָ הָרַבִּֽים׃ אֲדֹנָ֤י ׀ שְׁמָ֙עָה֙ אֲדֹנָ֣י ׀ סְלָ֔חָה אֲדֹנָ֛י הַֽקְשִׁ֥יבָה וַעֲשֵׂ֖ה אַל־תְּאַחַ֑ר לְמַֽעַנְךָ֣ אֱלֹהַ֔י כִּֽי־שִׁמְךָ֣ נִקְרָ֔א עַל־עִירְךָ֖ וְעַל־עַמֶּֽךָ׃
-
-
-Vea'atah(Daniel 9:15) Adonai Eloheinu asher hotzeit et amecha me'eretz Mitzrayim beyad chazakah vatase lecha shem kayom hazeh chatanu rasha'anu. Adonai kechol tzidkotecha yashov na apcha vachamatecha me'ircha Yerushalayim har kodshecha ki vachata'einu uvavonot avoteinu Yerushalayim ve'amcha lecherpah lechol sevivotainu. Ve'atah shema Eloheinu el tefilat avdecha ve'el techanutav veha'ir panecha al mikdashecha hashamem lema'an Adonai. Hateh Elohai ozncha ushema pkachah einecha ureh shomemoteinu vehair asher nikra shimecha aleha ki lo al tzidkoteinu anachnu mafili techunoteinu lefanecha ki al rachamecha harabim. Adonai shema'ah Adonai selachah Adonai hakshivah va'aseh al te'achar lema'an'cha Elohai ki shimecha nikra al ircha ve'al amecha.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 29
@@ -3836,18 +3398,12 @@ Vea'atah(Daniel 9:15) Adonai Eloheinu asher hotzeit et amecha me'eretz Mitzrayim
 **אָבִינוּ** אָב הָרַחֲמָן, הַרְאֵנוּ אוֹת לְטוֹבָה וְקַבֵּץ נְפוּצוֹתֵינוּ מֵאַרְבַּע כַּנְפוֹת הָאָרֶץ. יַכִּירוּ וְיֵדְעוּ כָּל הַגּוֹיִם כִּי אַתָּה יְהֹוָה אָבִינוּ אָתָּה. אֲנַחְנוּ הַחֹמֶר וְאַתָּה יֹצְרֵנוּ וּמַעֲשֵׂה יָדְךָ כֻּלָּנוּ:
 
 
-Avînu Av Harachamán, hareinu ot letová uqabetz nefutzoteinu me arbá kanfot haaretz. Yachîru veyêdu col hagoyim ki atah Adonai Avînu atah. Anachnu hachomer veatah yotzerênu umaaseh yadecha culanu.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 30
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/30](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/30)
 
 
 **אָבִינוּ** מַלְכֵּנוּ, צוּרֵנוּ וְגוֹאֲלֵנוּ, ח֧וּסָה יְהֹוָ֣ה עַל־עַמֶּ֗ךָ וְאַל־תִּתֵּ֨ן נַחֲלָתְךָ֤ לְחֶרְפָּה֙ לִמְשׇׁל־בָּ֣ם גּוֹיִ֔ם לָ֚מָּה יֹאמְר֣וּ בָעַמִּ֔ים אַיֵּ֖ה אֱלֹהֵיהֶֽם׃ יָדַעְנוּ יְהֹוָה כִּי חָטָאנוּ. וְאֵין מִי יַעֲמוֹד בַּעֲדֵנוּ אֶלָּא שִׁמְךָ הַגָּדוֹל יַעֲמוֹד לָנוּ בְּעֵת צָרָה. וּכְרַחֵם אָב עַל בָּנִים רַחֵם עָלֵינוּ. חֲמֹל עַל עַמָּךְ וְרַחֵם עַל נַחֲלָתָךְ. חוּסָה נָּא כְּרֹב רַחֲמֶיךָ חָנֵּנוּ מַלְכֵּנוּ וַעֲנֵנוּ. לְךָ יְהֹוָה הַצְּדָקָה עוֹשֵׂה נִפְלָאוֹת בְּכָל עֵת וָעֵת. הַבֵּט נָא וְהוֹשִׁיעָה נָּא צֹאן מַרְעִיתֶךָ. אַל יִמְשָׁל בָּנוּ קֶצֶף כִּי לְךָ יְהֹוָה הַיְשׁוּעָה בְּךָ תוֹחַלְתֵּנוּ. אֱלוֹהַּ סְלִיחוֹת אָנָּא סְלַח נָא. כִּי אֵל טוֹב וְסַלָּח אָתָּה:
-
-
-Avinu Malkeinu, Tzurênu vegoaleinu, chusah Adonai al amêcha veal titen nachalatecha lecherpah limshal bam goyim, lamah yomru vaamim ayei Eloheihem. Yadaanu Adonai ki chatanu, veen mi yaamod beadênu ela shimecha hagadol yaamod lanu beet tzarah. ucherechem av al banim racheim aleinu. Chamol al amecha veracheim al nachalatecha. Chusah na kerov rachamecha chanênu Malkeinu vaaneinu. Lecha Adonai hatzedakah oseh niflaot bichol et vaet. Habêit na vehoshiah na tson mareitecha. Al yimshol banu ketzef ki lecha Adonai hayeshuah becha tochlatênu. Eloah selichot ana selach na. Ki El tov vesalach atah.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 31
@@ -3858,18 +3414,12 @@ Avinu Malkeinu, Tzurênu vegoaleinu, chusah Adonai al amêcha veal titen nachala
 **אָנָּא** מֶלֶךְ רַחוּם וְחַנּוּן, זְכוֹר וְהַבֵּט לִבְרִית בֵּין הַבְּתָרִים. וְתֵרָאֶה לְפָנֶיךָ עֲקֵדַת יָחִיד. וּלְמַעַן יִשְׂרָאֵל אָבִינוּ. אַל תַּעַזְבֵנוּ אָבִינוּ. וְאַל תִּטְּשֵׁנוּ מַלְכֵּנוּ וְאַל תִּשְׁכָּחֵנוּ יוֹצְרֵנוּ. וְאַל תַּעַשׂ עִמָּנוּ כָלָה בְּגָלוּתֵינוּ. כִּי אֵל מֶלֶךְ חַנּוּן וְרַחוּם אָתָּה:
 
 
-Aná Melech rachum veChanun, zechor vehabét livrit bein habetarim. Veteiraé lefanêcha akeidat Yachid. Ulemáan Yisraél Avinu. Al taazvénu Avinu. Veal titshénu Malkeinu veal tishkachénu Yotzrénu. Veal taás imánu chaláh begaluteinu. Ki El Melech Chanun veRachum Atá.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 32
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/32](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/32)
 
 
 **אֵין כָּמוֹךָ** חַנּוּן וְרַחוּם אֱלֹהֵינוּ. אֵין כָּמוֹךָ אֵל אֶרֶךְ אַפַּיִם וְרַב חֶסֶד וֶאֱמֶת. הושִׁיעֵנוּ וְרַחֲמֵנוּ מֵרַעַשׁ וּמֵרֹגֶז הַצִּילֵנוּ: זְכֹר֙ לַעֲבָדֶ֔יךָ לְאַבְרָהָ֥ם לְיִצְחָ֖ק וּֽלְיַעֲקֹ֑ב אַל־תֵּ֗פֶן אֶל־קְשִׁי֙ הָעָ֣ם הַזֶּ֔ה וְאֶל־רִשְׁע֖וֹ וְאֶל־חַטָּאתֽוֹ׃ שׁ֚וּב מֵחֲר֣וֹן אַפֶּ֔ךָ וְהִנָּחֵ֥ם עַל־הָרָעָ֖ה לְעַמֶּֽךָ׃ וְהָסֵר מִמֶּנּוּ מַכַּת הַמָּוֶת כִּי רַחוּם אָתָּה. כִּי כֵן דַּרְכְּךָ לַעֲשׂוֹת חֶסֶד חִנָּם בְּכָל דּוֹר וָדוֹר: אָנָּ֣א יְ֭הֹוָה הוֹשִׁ֘יעָ֥ה נָּ֑א אָנָּ֥א יְ֝הֹוָ֗ה הַצְלִ֘יחָ֥ה נָֽא׃ אָנָּא יְהֹוָה עֲנֵנוּ בְיוֹם קָרְאֵנוּ: לְךָ יְהֹוָה קִוִּינוּ. לְךָ יְהֹוָה חִכִּינוּ. לְךָ יְהֹוָה נְיַחֵל אַל תֶּחֱשֶׁה וּתְעַנֵּנוּ. כִּי נָאֲמוּ גוֹיִם אָבְדָה תִקְוָתָם. כָּל בֶּרֶךְ לְךָ תִכְרַע וְכָל קוֹמָה לְפָנֶיךָ תִשְׁתַּחֲוֶה:
-
-
-Eín kamocha chanún verachum Eloheinu. Eín kamocha El erech apayim verav chesed veémet. Hoshíenu verachaménu meráash umerogez hatsílenu. Zchor laavadecha leAvraham leYitzchak uleYaakov al tefen el keshei haam haze veel rishéo veel chatatam. Shuv mecharon apecha vehinachém al haraah leamecha. Vehaser mimenú machat hamavet ki rachum atah. Ki chen darkécha laasót chesed chinam bekol dor vador. Ana Hashem hoshía na. Ana Hashem hatzlichah na. Ana Hashem anénu beyom karenu. Lecha Hashem kivinu. Lecha Hashem chikinu. Lecha Hashem neyachel al techesheh utéanenu. Ki naamu goyim avdah tikvátam. Kol berech lecha tichra vechol komah lefanécha tishtachaveh.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 33
@@ -3880,18 +3430,12 @@ Eín kamocha chanún verachum Eloheinu. Eín kamocha El erech apayim verav chese
 **הַפּוֹתֵחַ** יָד בִּתְשׁוּבָה לְקַבֵּל פּוֹשְׁעִים וְחַטָּאִים. נִבְהֲלָה נַפְשֵׁנוּ מֵרוֹב עִצְּבוֹנֵנוּ. אַל תִּשְׁכָּחֵנוּ נֶצַח קוּמָה וְהוֹשִׁיעֵנוּ. אַל תִּשְׁפּוֹךְ חֲרוֹנְךָ עָלֵינוּ כִּי עַמְּךָ אֲנַחְנוּ בְּנֵי בְרִיתֶךָ. אֵל הַבִּיטָה. דַּל כְּבוֹדֵנוּ בַגּוֹיִם וְשִׁקְּצוּנוּ כְּטֻמְאַת הַנִּדָּה. עַד מָתַי עֻזְּךָ בַּשְּׁבִי וְתִפְאַרְתְּךָ בְּיַד צָר. הֵמָּה יִרְאוּ וְיֵבשׁוּ וְיֵחַתּוּ מִגְּבוּרָתָם. עוֹרְרָה גְבוּרָתְךָ וְהוֹשִׁיעֵנוּ לְמַעַן שְׁמֶךָ. אַל יִמְעֲטוּ לְפָנֶיךָ תְּלָאוֹתֵינוּ מַהֵר יְקַדְּמוּנוּ רַחֲמֶיךָ בְּעֵת צָרוֹתֵנוּ. לֹא לְמַעֲנֵנוּ אֶלָּא לְמַעֲנָךְ פְּעֹל וְאַל תַּשְׁחֵת אֶת זֵכֶר שְׁאֵרִיתֵנוּ. כִּי לְךָ מְיַחֲלוֹת עֵינֵינוּ כִּי אֵל מֶלֶךְ חַנּוּן וְרַחוּם אָתָּה. וּזְכוֹר עֵדוּתֵינוּ בְּכָל יוֹם תָּמִיד אוֹמְרִים פַּעֲמַיִם בְּאַהֲבָה: שְׁמַ֖ע יִשְׂרָאֵ֑ל יְהֹוָ֥ה אֱלֹהֵ֖ינוּ יְהֹוָ֥ה ׀ אֶחָֽד׃
 
 
-Hapotêach yad bitshuvá lekabel poshím vechatáim. Nivhalá nafshenu merov itzevoneinu. Al tishkacheinu netsach kuma vehoshíeinu. Al tishpoch charonecha aleinu ki ammecha anachnu bnei brittecha. El habita. Dal kevodeinu bagoyim veshekketzunu ketumeat hanidá. Ad matai ozcha bashvi vetifartecha beyad tzar. Hemá yiru veyevoshu veyechatu migvurátem. Ora gevuratecha vehoshíeinu lemaan shemecha. Al yimeatu lefanecha telaoteinu maher yekadmunei rachamecha be'et tzaroteinu. Lo lema'aneinu ela lema'anacha peul ve'al tashchet et zecher she'eriteinu. Ki lecha meyachalot eineinu ki El Melech chanun verachum atá. Uzechor eduteinu bechol yom tamid omrim pa'amayim be'ahavá: Shema Yisra'el Adonai Elohênu Adonai echad.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Vidui 34
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/34](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Vidui/r/34)
 
 
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
-
-
-Yitgadal veyitkadash shemeh rabá. [Amén] Be'alma di vra, kirvutéh, veyamlich malchuteh, veyatzmach purkaneh, vikarev meshicheh. [Amén] Be'chayechon uv'yomeichon uv'chayei dechol beit Yisra'el, ba'agalá uvizman kariv, ve'imru amén. [Amén] Yéhe shemeh rabá mevarach le'alam ul'alméi almaya yitbarach. Veyishtabach. Veyitpa'ar. Veyitromam. Veyitnasei. Veyithadar. Veyit'aleh. Veyithalal shemeh dekudsha, barch hu. [Amén] Le'ela min chol birchata shirata, tushb'chata venechemata, da'amiran be'alma, ve'imru amén. [Amén]
 
 
 
@@ -3905,18 +3449,12 @@ Yitgadal veyitkadash shemeh rabá. [Amén] Be'alma di vra, kirvutéh, veyamlich 
 **ספר תורה**
 
 
-Sefer Torá:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 2
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/2](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/2)
 
 
 לפני הוצאת ספר תורה ביום שיש בו תחנון אומרים:
-
-
-Antes da retirada da Torá em um dia em que se reza Tachanun, diz-se:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 3
@@ -3927,18 +3465,12 @@ Antes da retirada da Torá em um dia em que se reza Tachanun, diz-se:
 **אֶל** אֶרֶךְ אַפַּיִם וְרַב חֶסֶד וֶאֱמֶת, אֶל בְּאַפְּךָ תוֹכִיחֵנוּ, חוּסָה יְהֹוָה עַל יִשְׂרָאֵל עַמֶּךָ, וְהוֹשִׁיעֵנוּ מִכָּל רָע, חָטָאנוּ לְךָ, אָדוֹן סְלַח נָא, כְּרֹב רַחֲמֶיךָ אֶל:
 
 
-El Erekh Apayim veRav Chesed veEmet, El beApecha tochicheinu, chusah Adonai al Yisra'el amecha, veHoshieinu michol ra, chatanu lecha, Adon selach na, kerov rachamecha el.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 4
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/4](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/4)
 
 
 **אֶל** אֶרֶךְ אַפַּיִם וּמַלֵּא רַחֲמִים, אֶל תַּסְתֵּר פָּנֶיךָ מִמֶּנּוּ, חוּסָה יְהֹוָה עַל שְׁאֵרִית יִשְׂרָאֵל עַמֶּךָ, וְהַצִּילֵנוּ מִכָּל רָע, חָטָאנוּ לְךָ, אֲדוֹן סְלַח נָא, כְּרֹב רַחֲמֶיךָ אֶל:
-
-
-El Erekh Apayim uMalei rachamim, El tastir panecha mimenu, chusah Adonai al she'erit Yisra'el amecha, vehatzileinu michol ra, chatanu lecha, Adon selach na, kerov rachamecha el.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 5
@@ -3949,18 +3481,12 @@ El Erekh Apayim uMalei rachamim, El tastir panecha mimenu, chusah Adonai al she'
 ביום שאין בו תחנון אומרים:
 
 
-Em um dia em que não se recita o Tachanun, diz-se:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 6
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/6](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/6)
 
 
 **יְהִ֨י** יְהֹוָ֤ה אֱלֹהֵ֙ינוּ֙ עִמָּ֔נוּ כַּאֲשֶׁ֥ר הָיָ֖ה עִם־אֲבֹתֵ֑ינוּ אַל־יַעַזְבֵ֖נוּ וְאַֽל־יִטְּשֵֽׁנוּ׃ הוֹשִׁ֤יעָה ׀ אֶת־עַמֶּ֗ךָ וּבָרֵ֥ךְ אֶת־נַחֲלָתֶ֑ךָ וּֽרְעֵ֥ם וְ֝נַשְּׂאֵ֗ם עַד־הָעוֹלָֽם׃ בַּֽ֭עֲבוּר דָּוִ֣ד עַבְדֶּ֑ךָ אַל־תָּ֝שֵׁ֗ב פְּנֵ֣י מְשִׁיחֶֽךָ׃
-
-
-Yehi Adonai Eloheinu imanu kaasher hayah im avoteinu al yaazveinu veal yitteinu. Hoshiah et amecha uvaerech et nachalatecha ureem venasseim ad haolam. Baavur David avdecha al tashéven pené meshichecha.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 7
@@ -3972,18 +3498,12 @@ Yehi Adonai Eloheinu imanu kaasher hayah im avoteinu al yaazveinu veal yitteinu.
 **בָּרוּךְ** הַמָּקוֹם שֶׁנָּתַן תּוֹרָה לְעַמּוֹ יִשְׂרָאֵל, בָּרוּךְ הוּא: אַשְׁרֵ֣י הָ֭עָם שֶׁכָּ֣כָה לּ֑וֹ אַֽשְׁרֵ֥י הָ֝עָ֗ם שֱׁיְהֹוָ֥ה אֱלֹהָֽיו׃ גַּדְּל֣וּ לַיהֹוָ֣ה אִתִּ֑י וּנְרוֹמְמָ֖ה שְׁמ֣וֹ יַחְדָּֽו׃ רוֹמְמ֡וּ יְהֹ֘וָ֤ה אֱלֹהֵ֗ינוּ וְֽ֭הִשְׁתַּחֲווּ לַהֲדֹ֥ם רַגְלָ֗יו קָד֥וֹשׁ הֽוּא׃ רוֹמְמ֡וּ יְהֹ֘וָ֤ה אֱלֹהֵ֗ינוּ וְֽ֭הִשְׁתַּחֲווּ לְהַ֣ר קׇדְשׁ֑וֹ כִּי־קָ֝ד֗וֹשׁ יְהֹוָ֥ה אֱלֹהֵֽינוּ׃ אֵין־קָד֥וֹשׁ כַּיהֹוָ֖ה כִּ֣י אֵ֣ין בִּלְתֶּ֑ךָ וְאֵ֥ין צ֖וּר כֵּאלֹהֵֽינוּ׃ כִּ֤י מִ֣י אֱ֭לוֹהַּ מִבַּלְעֲדֵ֣י יְהֹוָ֑ה וּמִ֥י צ֝֗וּר זוּלָתִ֥י אֱלֹהֵֽינוּ׃ תּוֹרָ֥ה צִוָּה־לָ֖נוּ מֹשֶׁ֑ה מוֹרָשָׁ֖ה קְהִלַּ֥ת יַעֲקֹֽב׃ עֵץ־חַיִּ֣ים הִ֭יא לַמַּחֲזִיקִ֣ים בָּ֑הּ וְֽתֹמְכֶ֥יהָ מְאֻשָּֽׁר׃ דְּרָכֶ֥יהָ דַרְכֵי־נֹ֑עַם וְֽכׇל־נְתִ֖יבוֹתֶ֣יהָ שָׁלֽוֹם׃ שָׁל֣וֹם רָ֭ב לְאֹהֲבֵ֣י תוֹרָתֶ֑ךָ וְאֵֽין־לָ֥מוֹ מִכְשֽׁוֹל׃ יְֽהֹוָ֗ה עֹ֭ז לְעַמּ֣וֹ יִתֵּ֑ן יְהֹוָ֓ה ׀ יְבָרֵ֖ךְ אֶת־עַמּ֣וֹ בַשָּׁלֽוֹם׃
 
 
-Ao retirar a Torá, dizem: Baruch hamakom shenatan torah leamo Yisra'el, baruch hu: Ashrei ha'am shekachah lo, ashrei ha'am sheAdonai Elohav. Gadlu laAdonai iti, unromemah shemo yachdav. Romemu Adonai Eloheinu vehishtachavu lahador raglav, kadosh hu. Romemu Adonai Eloheinu vehishtachavu lehar kodsho, ki kadosh Adonai Eloheinu. Ein kadosh k'Adonai, ki ein biltecha, ve'ein tzur k'Eloheinu. Ki mi Elohim mibaleadei Adonai, umei tzur zulatei Eloheinu. Torah tzivah lanu Moshe, morashah kehillat Ya'akov. Etz chayim hi lamachazikim bah, vetomcheha me'ushar. Deracheha darchei no'am, vechol netivoteha shalom. Shalom rav le'ohavei toratecha, ve'ein lamo michshol. Adonai oz le'amo yiten, Adonai yevarech et amo bashalom.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 8
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/8](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/8)
 
 
 כשמגיע לדוכן, מגביה את ספר התורה ומראה הכתב לקהל ואומרים
-
-
-Quando chega ao púlpito, ergue o Sefer Torá e mostra a escrita para a congregação, e dizem:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 9
@@ -3994,18 +3514,12 @@ Quando chega ao púlpito, ergue o Sefer Torá e mostra a escrita para a congrega
 **וְזֹ֖את** הַתּוֹרָ֑ה אֲשֶׁר־שָׂ֣ם מֹשֶׁ֔ה לִפְנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃ תּוֹרָ֥ה צִוָּה־לָ֖נוּ מֹשֶׁ֑ה מוֹרָשָׁ֖ה קְהִלַּ֥ת יַעֲקֹֽב׃ הָאֵל֮ תָּמִ֢ים דַּ֫רְכּ֥וֹ אִמְרַֽת־יְהֹוָ֥ה צְרוּפָ֑ה מָגֵ֥ן ה֝֗וּא לְכֹ֤ל ׀ הַחֹסִ֬ים בּֽוֹ׃
 
 
-Vezot Hatorah Asher Sam Moshe Lifnei Bnei Yisra'el. Torá Tzivá Lanu Moshe, Morashá Kehilat Ya'akov. Ha'El Tamim Darko, Imrat Adonai Tzerufá, Magen Hu Lekhol Hachosim Bo.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 10
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/10](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/10)
 
 
 ואומר העולה: הַשֵּׁם עִמָּכֶם:
-
-
-E o ofertante diz: Adonai Imachem.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 11
@@ -4016,18 +3530,12 @@ E o ofertante diz: Adonai Imachem.
 ועונים הקהל: יְבָרֶכְךָ הַשֵּׁם:
 
 
-E a congregação responde: Yevarechecha Adonai.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 12
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/12](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/12)
 
 
 ואומר העולה: בָּרְכוּ אֶת יְהֹוָה הַמְּבֹרָךְ:
-
-
-E o ofertante diz: Barechu et Adonai hamvorach.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 13
@@ -4038,18 +3546,12 @@ E o ofertante diz: Barechu et Adonai hamvorach.
 ועונים הקהל: בָּרוּךְ יְהֹוָה הַמְּבֹרָךְ לְעוֹלָם וָעֶד:
 
 
-E a congregação responde: Baruch Adonai hamevorach leolam va'ed.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 14
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/14](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/14)
 
 
 וחוזר העולה: בָּרוּךְ יְהֹוָה הַמְּבֹרָךְ לְעוֹלָם וָעֶד:
-
-
-E o ofertante repete: Baruch Adonai hamvorach leolam vaed.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 15
@@ -4060,18 +3562,12 @@ E o ofertante repete: Baruch Adonai hamvorach leolam vaed.
 ומברך העולה לפני הקריאה
 
 
-E o ofertante faz a bênção antes da leitura.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 16
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/16](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/16)
 
 
 **בָּרוּךְ** אַתָּה יְהֹוָה, אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר בָּחַר בָּנוּ מִכָּל הָעַמִּים וְנָתַן לָנוּ אֶת תּוֹרָתוֹ. בָּרוּךְ אַתָּה יְהֹוָה, נוֹתֵן הַתּוֹרָה: [אמן]
-
-
-Baruch ata Yehovah, Eloheinu melech haolam, asher bachar banu mikol haamim venatan lanu et Torato. Baruch ata Yehovah, noten haTorah. [Amein].
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 17
@@ -4082,18 +3578,12 @@ Baruch ata Yehovah, Eloheinu melech haolam, asher bachar banu mikol haamim venat
 אחר הקריאה מברך העולה
 
 
-Após a leitura, o ofertante faz a bênção.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 18
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/18](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/18)
 
 
 **בָּרוּךְ** אַתָּה יְהֹוָה, אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר נָתַן לָנוּ אֶת תּוֹרָתוֹ תּוֹרַת אֱמֶת, וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵנוּ. בָּרוּךְ אַתָּה יְהֹוָה, נוֹתֵן הַתּוֹרָה: [אמן]
-
-
-Baruch ata Adonai, Eloheinu melech haolam, asher natan lanu et Torato Torat emet, vechayei olam nata betocheinu. Baruch ata Adonai, noten haTorah. [Amein].
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 19
@@ -4104,9 +3594,6 @@ Baruch ata Adonai, Eloheinu melech haolam, asher natan lanu et Torato Torat emet
 ברכת הגומל נמצא בסדר קריאת התורה של שבת
 
 
-Baruch ata Adonai, Elohênu mêlech haolam, hanotêh lachayavim chayim.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 20
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/20](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/20)
@@ -4115,18 +3602,12 @@ Baruch ata Adonai, Elohênu mêlech haolam, hanotêh lachayavim chayim.
 העולה האחרון אומר חצי קדיש
 
 
-O último ofertante diz o Chatsi Kaddish.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Torah Reading 21
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/21](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Torah%20Reading/r/21)
 
 
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
-
-
-Yitgadal veyitkadash shemeh rabba. [Amen] Bealma divra, kiruteh, veyamlich malchuteh, veyatzmach purkaneh, vikarev meshicheh. [Amen] Bechayechon uvyomeichon uvchayei dechol beit Yisrael, baagalá uvizman kareev, veimru amen. [Amen] Yehê shemeh rabba mevarach lealam ulalmê almaya yitbarach. Veyishtabach. Veyitpaar. Veyitromam. Veyitnasei. Veyithadar. Veyitaleh. Veyithalal shemeh dekudsha, brikh hu. [Amen] Leela min chol birchata shirata, tushbechata venechemata, daamiran bealma, veimru amen. [Amen].
 
 
 
@@ -4149,9 +3630,6 @@ Ashrei Yoshvei Beitekha / Happy are those that dwell in Your house
 
 
 **יְהִי־חַסְדְּךָ֣** יְהֹוָ֣ה עָלֵ֑ינוּ כַּ֝אֲשֶׁ֗ר יִחַ֥לְנוּ לָֽךְ׃
-
-
-Yehiy chasdecha Yehovah aleinu kaa'sher yichalnu lach.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Ashrei 3
@@ -4184,18 +3662,12 @@ A praise of David, I will exalt You my G·d, the King, I will bless Your Name fo
 ביום שאין אומרים בו תחנון מדלגים למנצח
 
 
-Em um dia em que não se recita Tachanun, omite-se "Lamenatzeach".
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Ashrei 6
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Ashrei/r/6](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Ashrei/r/6)
 
 
 **לַמְנַצֵּ֗חַ** (תהילים כ׳:א׳-ג׳) מִזְמ֥וֹר לְדָוִֽד׃ יַֽעַנְךָ֣ יְ֭הֹוָה בְּי֣וֹם צָרָ֑ה יְ֝שַׂגֶּבְךָ֗ שֵׁ֤ם ׀ אֱלֹהֵ֬י יַעֲקֹֽב׃ יִשְׁלַֽח־עֶזְרְךָ֥ מִקֹּ֑דֶשׁ וּ֝מִצִּיּ֗וֹן יִסְעָדֶֽךָּ׃ יִזְכֹּ֥ר כׇּל־מִנְחֹתֶ֑ךָ וְעוֹלָתְךָ֖ יְדַשְּׁנֶ֣ה סֶֽלָה׃ יִֽתֶּן־לְךָ֥ כִלְבָבֶ֑ךָ וְֽכׇל־עֲצָתְךָ֥ יְמַלֵּֽא׃ נְרַנְּנָ֤ה ׀ בִּ֘ישׁ֤וּעָתֶ֗ךָ וּבְשֵֽׁם־אֱלֹהֵ֥ינוּ נִדְגֹּ֑ל יְמַלֵּ֥א יְ֝הֹוָ֗ה כׇּל־מִשְׁאֲלוֹתֶֽיךָ׃ עַתָּ֤ה יָדַ֗עְתִּי כִּ֤י הוֹשִׁ֥יעַ ׀ יְהֹוָ֗ה מְשִׁ֫יח֥וֹ יַ֭עֲנֵהוּ מִשְּׁמֵ֣י קׇדְשׁ֑וֹ בִּ֝גְבֻר֗וֹת יֵ֣שַׁע יְמִינֽוֹ׃ אֵ֣לֶּה בָ֭רֶכֶב וְאֵ֣לֶּה בַסּוּסִ֑ים וַאֲנַ֓חְנוּ ׀ בְּשֵׁם־יְהֹוָ֖ה אֱלֹהֵ֣ינוּ נַזְכִּֽיר׃ הֵ֭מָּה כָּרְע֣וּ וְנָפָ֑לוּ וַאֲנַ֥חְנוּ קַּ֝֗מְנוּ וַנִּתְעוֹדָֽד׃ יְהֹוָ֥ה הוֹשִׁ֑יעָה הַ֝מֶּ֗לֶךְ יַעֲנֵ֥נוּ בְיוֹם־קׇרְאֵֽנוּ׃
-
-
-Lamnatzeiach (Tehilim 20:1-9) Mizmor Ledavid. Yaanecha Hashem Beyom Tzarah, Yesagevcha Shem Elohei Yaakov. Yishlach Ezrecha Mikodesh, Umitzion Yisadecha. Yizkor Kol Minchotecha, Ve'olatcha Yedashneha Selah. Yiten Lecha Kilvavecha, Vecol Atzatcha Yemalei. Neranena Biyshuatecha, Uveshem Eloheinu Nidgal. Yemalei Hashem Col Mishalotecha. Atta Yadati Ki Hoshia Hashem Meshicho, Yaanehu Mishemei Kodsho, Bigvurot Yeshua Yemino. Eleh Barechev Ve'eleh Basusim, Ve'anachnu Beshem Hashem Eloheinu Nazkir. Hemah Kar'u Venafalu, Ve'anachnu Kamnu Vanitodad. Hashem Hoshiah, Hamel ech Yaaneinu Beyom Kareinu.
 
 
 
@@ -4209,18 +3681,12 @@ Lamnatzeiach (Tehilim 20:1-9) Mizmor Ledavid. Yaanecha Hashem Beyom Tzarah, Yesa
 **ובא לציון גואל**
 
 
-Uva LeTzion Goel(E um redentor virá a Tzion.).
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Uva LeSion 2
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Uva%20LeSion/r/2](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Uva%20LeSion/r/2)
 
 
 **וּבָ֤א** לְצִיּוֹן֙ גּוֹאֵ֔ל וּלְשָׁבֵ֥י פֶ֖שַׁע בְּיַֽעֲקֹ֑ב נְאֻ֖ם יְהֹוָֽה׃ וַאֲנִ֗י זֹ֣את בְּרִיתִ֤י אוֹתָם֙ אָמַ֣ר יְהֹוָ֔ה רוּחִי֙ אֲשֶׁ֣ר עָלֶ֔יךָ וּדְבָרַ֖י אֲשֶׁר־שַׂ֣מְתִּי בְּפִ֑יךָ לֹֽא־יָמ֡וּשׁוּ מִפִּ֩יךָ֩ וּמִפִּ֨י זַרְעֲךָ֜ וּמִפִּ֨י זֶ֤רַע זַרְעֲךָ֙ אָמַ֣ר יְהֹוָ֔ה מֵעַתָּ֖ה וְעַד־עוֹלָֽם׃ וְאַתָּ֥ה קָד֑וֹשׁ י֝וֹשֵׁ֗ב תְּהִלּ֥וֹת יִשְׂרָאֵֽל׃ וְקָרָ֨א זֶ֤ה אֶל־זֶה֙ וְאָמַ֔ר קָד֧וֹשׁ ׀ קָד֛וֹשׁ קָד֖וֹשׁ יְהֹוָ֣ה צְבָא֑וֹת מְלֹ֥א כׇל־הָאָ֖רֶץ כְּבוֹדֽוֹ׃ וּמְקַבְּלִין דֵּין מִן דֵּין וְאָֽמְרִין: קַדִּישׁ בִּשְׁמֵי מְרוֹמָא עִלָּאָה בֵּית שְׁכִינְתֵּהּ, קַדִּישׁ עַל אַרְעָא עוֹבַד גְּבוּרְתֵּהּ, קַדִּישׁ לְעָלַם וּלְעָֽלְמֵי עָֽלְמַיָּא. יְהֹוָה צְבָאוֹת מַלְיָא כָל-אַרְעָא זִיו יְקָרֵהּ: וַתִּשָּׂאֵ֣נִי ר֔וּחַ וָאֶשְׁמַ֣ע אַחֲרַ֔י ק֖וֹל רַ֣עַשׁ גָּד֑וֹל בָּר֥וּךְ כְּבוֹד־יְהֹוָ֖ה מִמְּקוֹמֽוֹ׃ וּנְטָלַֽתְנִי רוּחָא, וּשְׁמָעִית בַּתְרַי קַל זִֽיעַ שַׂגִּיא דִּמְשַׁבְּחִין וְאָֽמְרִין: בְּרִיךְ יְקָרָא דַֽיהֹוָה מֵֽאֲתַר בֵּית שְׁכִינְתֵּהּ: יְהֹוָ֥ה ׀ יִמְלֹ֖ךְ לְעֹלָ֥ם וָעֶֽד׃ יְהֹוָה מַלְכוּתֵיהּ קָאִים לְעָלַם וּלְעָֽלְמֵי עָֽלְמַיָּא: יְהֹוָ֗ה אֱ֠לֹהֵ֠י אַבְרָהָ֞ם יִצְחָ֤ק וְיִשְׂרָאֵל֙ אֲבֹתֵ֔ינוּ שׇׁמְרָה־זֹּ֣את לְעוֹלָ֔ם לְיֵ֥צֶר מַחְשְׁב֖וֹת לְבַ֣ב עַמֶּ֑ךָ וְהָכֵ֥ן לְבָבָ֖ם אֵלֶֽיךָ׃ וְה֤וּא רַח֨וּם ׀ יְכַפֵּ֥ר עָוֺן֮ וְֽלֹא־יַֽ֫שְׁחִ֥ית וְ֭הִרְבָּה לְהָשִׁ֣יב אַפּ֑וֹ וְלֹא־יָ֝עִ֗יר כׇּל־חֲמָתֽוֹ׃ כִּֽי־אַתָּ֣ה אֲ֭דֹנָי ט֣וֹב וְסַלָּ֑ח וְרַב־חֶ֗֝סֶד לְכׇל־קֹֽרְאֶֽיךָ׃ צִדְקָתְךָ֣ צֶ֣דֶק לְעוֹלָ֑ם וְֽתוֹרָתְךָ֥ אֱמֶֽת׃ תִּתֵּ֤ן אֱמֶת֙ לְיַֽעֲקֹ֔ב חֶ֖סֶד לְאַבְרָהָ֑ם אֲשֶׁר־נִשְׁבַּ֥עְתָּ לַאֲבֹתֵ֖ינוּ מִ֥ימֵי קֶֽדֶם׃ בָּ֤ר֣וּךְ אֲדֹנָי֮ י֤וֹם ׀ י֥֫וֹם יַעֲמָס־לָ֗נוּ הָ֘אֵ֤ל יְֽשׁוּעָתֵ֬נוּ סֶֽלָה׃ יְהֹוָ֣ה צְבָא֣וֹת עִמָּ֑נוּ מִשְׂגָּֽב־לָ֨נוּ אֱלֹהֵ֖י יַֽעֲקֹ֣ב סֶֽלָה׃ יְהֹוָ֥ה צְבָא֑וֹת אַֽשְׁרֵ֥י אָ֝דָ֗ם בֹּטֵ֥חַ בָּֽךְ׃ יְהֹוָ֥ה הוֹשִׁ֑יעָה הַ֝מֶּ֗לֶךְ יַעֲנֵ֥נוּ בְיוֹם־קׇרְאֵֽנוּ:
-
-
-Uva LeTzion Goel Uleshavei Pesha Beyaakov Neum Yehovah. Vaani Zot Beriti Itam Amar Yehovah Ruchi Asher Alecha Udvarai Asher Samti Beficha Lo Yamushu Mipicha Umipi Zaracha Umipi Zera Zaracha Amar Yehovah Meata Ve'ad Olam. Ve'ata Kadosh Yosheb Tehillot Yisra'el. Vekara Zeh El Zeh Ve'amar Kadosh Kadosh Kadosh Yehovah Tzeva'ot Melo Chol Ha'aretz Kevodo. Umevakelim Dein Min Dein Ve'omrim: Kadosh Bishmei Meroma Ila'a Beit Sh'khintei, Kadosh Al Ha'aretz Ovad Gevurtei, Kadosh Le'olam Ule'olmei Olamaya. Yehovah Tzeva'ot Malei Chol Ha'aretz Ziv Yekarei. Vatisa'eini Ruach Va'eshma Acharei Kol Ra'ash Gadol Baruch Kevod Yehovah Mimekomo. Un'talatni Ru'ach Ushema'it Batarai Kol Zia Sagii Dimshabchin Ve'omrim: Brich Yekara D'yehovah Mei'atar Beit Sh'khintei. Yehovah Yimloch Le'olam Va'ed. Yehovah Malchuto Ka'im Le'olam Ule'olmei Olamaya. Yehovah Elohei Avraham Yitzchak VeYisra'el Avoteinu Shemorah Zot Le'olam Leyeitzer Mach'shevot Levav Amecha V'hachen Levavam Eilecha. Vehu Rachum Yechaper Avon Veloh Yashchit Vehirba Leheshiv Apo Velo Ya'ir Col Chamato. Ki Atah Adonai Tov Vesalach Verav Chesed Lecol Kor'eicha. Tzedekatcha Tzedek Le'olam Vetoratecha Emes. Titain Emet Liyakov Chesed LeAvraham Asher Nishbata La'avoteinu Mimei Kedem. Baruch Adonai Yom Yom Ya'amas Lanu Ha'el Yeshu'ateinu Selah. Yehovah Tzeva'ot Immanu Misgav Lanu Elohei Yaakov Selah. Yehovah Tzeva'ot Ashrei Adam Botie'ach Bach. Yehovah Hoshiah Hammelech Ya'aneinu Beyom Kora'einu.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Uva LeSion 3
@@ -4231,18 +3697,12 @@ Uva LeTzion Goel Uleshavei Pesha Beyaakov Neum Yehovah. Vaani Zot Beriti Itam Am
 **בָּרוּךְ** אֱלֹהֵֽינוּ שֶׁבְּרָאָֽנוּ לִכְבוֹדוֹ, וְהִבְדִּילָֽנוּ מִן הַתּוֹעִים, וְנָֽתַן לָֽנוּ תּוֹרַת אֱמֶת, וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵֽנוּ. הוּא יִפְתַּח לִבֵּֽנוּ בְּתֽוֹרָתוֹ, וְיָשִׂים בְּלִבֵּֽנוּ אַֽהֲבָתוֹ וְיִרְאָתוֹ לַֽעֲשׂוֹת רְצוֹנוֹ, וּלְעָבְדוֹ בְּלֵבָב שָׁלֵם. לֹא נִיגַע לָרִיק, וְלֹא נֵלֵד לַבֶּֽהָלָה. יְהִי רָצוֹן מִלְּפָנֶֽיךָ, יְהֹוָה אֱלֹהֵֽינוּ וֵֽאלֹהֵי אֲבוֹתֵֽינוּ, שֶׁנִּשְׁמוֹר חֻקֶּֽיךָ וּמִצְוֹתֶֽיךָ בָּעוֹלָם הַזֶּה, וְנִזְכֶּה, וְנִחְיֶה, וְנִירַשׁ טוֹבָה וּבְרָכָה לְחַיֵּי הָעוֹלָם הַבָּא: לְמַ֤עַן ׀ יְזַמֶּרְךָ֣ כָ֭בוֹד וְלֹ֣א יִדֹּ֑ם יְהֹוָ֥ה אֱ֝לֹהַ֗י לְעוֹלָ֥ם אוֹדֶֽךָּ׃ יְהֹוָ֥ה חָפֵ֖ץ לְמַ֣עַן צִדְק֑וֹ יַגְדִּ֥יל תּוֹרָ֖ה וְיַאְדִּֽיר: וְיִבְטְח֣וּ בְ֭ךָ יוֹדְעֵ֣י שְׁמֶ֑ךָ כִּ֤י לֹֽא־עָזַ֖בְתָּ דֹרְשֶׁ֣יךָ יְהֹוָֽה: יְהֹוָ֥ה אֲדֹנֵ֑ינוּ מָה־אַדִּ֥יר שִׁ֝מְךָ֗ בְּכׇל־הָאָֽרֶץ׃ חִ֭זְקוּ וְיַאֲמֵ֣ץ לְבַבְכֶ֑ם כׇּל־הַ֝מְיַחֲלִ֗ים לַֽיהֹוָֽה:
 
 
-Baruch Elohênu sheberáanu likhvodo, vehivdilanu min hatóim, venatan lanu Torat emet, vechayye olam nata betocheinu. Hu yiftach libeinu betorato, veyasim bilebeinu ahavato veyirato laasot retzono, uleavdo belebab shalem. Lo nigá lariq, velo nelad labehala. Yehi ratzon milefanêcha, Adonai Elohênu veElohei avoteinu, shenishmor chukecha umitzvotecha baolam hazzeh, venizke, venechaye, veneirash tovah uvracha lechayye haolam haba: Le maan yezammercha kavod velo yidom, Adonai Elohai leolam odecha. Adonai chafeitz lemaan tzidko yagdil torah veyadír: Veyivtechu vecha yodei shemecha ki lo azavta doréshcha Adonai: Adonai Adoneinu mah addir shimecha bechol haaretz: Chizku veyametz levavchem kol hamyachalim laAdonai.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Uva LeSion 4
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Uva%20LeSion/r/4](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Uva%20LeSion/r/4)
 
 
 ואומר החזן קדיש תתקבל
-
-
-E o chazan diz o Kaddish Tiskabel.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Uva LeSion 5
@@ -4253,9 +3713,6 @@ E o chazan diz o Kaddish Tiskabel.
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Yitgadal veyitkadash shemêh rabá. [Amên] Bealma divrá, kirvutêh, veyamlich malchutêh, veyatzmach purkanêh, vikarev meshicheh. [Amên] Bechayêchon uvêmôchon uvêchayê dêchol beit Yisra'el, baagalá uvizman kareev, veimru amên. [Amên] Yehê shemêh rabá mevorach lealam ulalmê almayá yitbarach. Veyishtabach. Veyitpaar. Veyitromám. Veyitnassê. Veyithadar. Veyitaalê. Veyithalal shemêh dekudsha, bêrich hu. [Amên] Leela min chol birchatá, shiratá, tushb'chatá venechematá, daamiran bealma, veimru amên. [Amên].
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Uva LeSion 6
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Uva%20LeSion/r/6](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Uva%20LeSion/r/6)
@@ -4264,18 +3721,12 @@ Yitgadal veyitkadash shemêh rabá. [Amên] Bealma divrá, kirvutêh, veyamlich 
 **תִּתְקַבַּל** צְלוֹתָֽנָא וּבָֽעוּתָֽנָא, עִם צְלֽוֹתְהוֹן וּבָעֽוּתְהוֹן דְּכָל-בֵּית יִשְׂרָאֵל, קֳדָם אֲבוּנָא דְּבִשְׁמַיָּא וְאַרְעָא, וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Titkabal Tselotaná Uvaotaná, Im Tselotehon Uvautehon Déchal Beit Yisra'el, Kodam Avuná Débishmayá Ve'ará, Ve'imru Amen. [Amen].
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Uva LeSion 7
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Uva%20LeSion/r/7](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Uva%20LeSion/r/7)
 
 
 **יְהֵא** שְׁלָמָא רַבָּא מִן שְׁמַיָּא. חַיִּים וְשָׂבָע וִישׁוּעָה וְנֶחָמָה. וְשֵׁיזָבָא וּרְפוּאָה וּגְאוּלָה וּסְלִיחָה וְכַפָּרָה וְרֶוַח וְהַצָּלָה לָנוּ וּלְכָל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. [אָמֵן]
-
-
-Yehê shlamá raba min shmaya. Chayim vesava vishuá venechamá. Vesheizava urefuá ugeulá uslichá vecapará veravach vehatzala lanu ulchol amo Yisraél. Veimru amen. [Amen].
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Uva LeSion 8
@@ -4287,9 +3738,6 @@ Yehê shlamá raba min shmaya. Chayim vesava vishuá venechamá. Vesheizava uref
 **עוֹשֶׂה** שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Ele dá três passos para trás. Osseh shalom bimromav. Hu verachamav yaaseh shalom aleinu veal kol amo Yisra'el. Veimru amen. [Amen].
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Uva LeSion 9
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Uva%20LeSion/r/9](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Uva%20LeSion/r/9)
@@ -4298,18 +3746,12 @@ Ele dá três passos para trás. Osseh shalom bimromav. Hu verachamav yaaseh sha
 ומחזירין את ספר התורה למקומו ואומרים יהללו
 
 
-E devolvem o Sefer Torá ao seu lugar e dizem Halleluyah.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Uva LeSion 10
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Uva%20LeSion/r/10](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Uva%20LeSion/r/10)
 
 
 **יְהַלְל֤וּ** ׀ אֶת־שֵׁ֬ם יְהֹוָ֗ה כִּֽי־נִשְׂגָּ֣ב שְׁמ֣וֹ לְבַדּ֑וֹ ה֝וֹד֗וֹ עַל־אֶ֥רֶץ וְשָׁמָֽיִם׃ וַיָּ֤רֶם קֶ֨רֶן ׀ לְעַמּ֡וֹ תְּהִלָּ֤ה לְֽכׇל־חֲסִידָ֗יו לִבְנֵ֣י יִ֭שְׂרָאֵל עַ֥ם קְרֹב֗וֹ הַֽלְלוּיָֽהּ׃ יְהֹוָה הוּא הָאֱלֹהִים, יְהֹוָה֙ ה֣וּא הָֽאֱלֹהִ֔ים בַּשָּׁמַ֣יִם מִמַּ֔עַל וְעַל־הָאָ֖רֶץ מִתָּ֑חַת אֵ֖ין עֽוֹד: אֵין־כָּמ֖וֹךָ בָאֱלֹהִ֥ים ׀ אֲדֹנָ֗י וְאֵ֣ין כְּֽמַעֲשֶֽׂיךָ׃ הֲשִׁיבֵ֨נוּ יְהֹוָ֤ה ׀ אֵלֶ֙יךָ֙ ונשוב [וְֽנָשׁ֔וּבָה] חַדֵּ֥שׁ יָמֵ֖ינוּ כְּקֶֽדֶם׃
-
-
-Yehalelu et Shem Adonai, ki nisgav Shemo levado, hodô al eretz veShamayim. Vayarêm keren leAmo, tehillah lechol chasidav, livnei Yisra'el am krovô, haleluyah. Adonai hu haElohim, Adonai hu haElohim, baShamayim mima'al ve'al ha'aretz mitachat, ein od. Ein kamocha ba'Elohim Adonai, ve'ein kema'asecha. Hashiveinu Adonai elecha venashuvah, chadesh yameinu kekedem.
 
 
 
@@ -4323,18 +3765,12 @@ Yehalelu et Shem Adonai, ki nisgav Shemo levado, hodô al eretz veShamayim. Vaya
 **בית יעקב**
 
 
-Beit Yakov(Casa de Yaakov).
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Beit Yaakov 2
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Beit%20Yaakov/r/2](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Beit%20Yaakov/r/2)
 
 
 בימים שאין אומרים תחנון אין אומרים תפלה לדוד
-
-
-Em dias em que não se diz Tachanun, não se diz a oração de Tehilim de David.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Beit Yaakov 3
@@ -4345,9 +3781,6 @@ Em dias em que não se diz Tachanun, não se diz a oração de Tehilim de David.
 **תְּפִלָּ֗ה** (תהלים פו) לְדָ֫וִ֥ד הַטֵּֽה־יְהֹוָ֣ה אׇזְנְךָ֣ עֲנֵ֑נִי כִּֽי־עָנִ֖י וְאֶבְי֣וֹן אָֽנִי׃ שָׁ֥מְרָ֣ה נַפְשִׁי֮ כִּֽי־חָסִ֢יד אָ֥נִי הוֹשַׁ֣ע עַ֭בְדְּךָ אַתָּ֣ה אֱלֹהַ֑י הַבּוֹטֵ֥חַ אֵלֶֽיךָ׃ חׇנֵּ֥נִי אֲדֹנָ֑י כִּ֥י אֵלֶ֥יךָ אֶ֝קְרָ֗א כׇּל־הַיּֽוֹם׃ שַׂ֭מֵּחַ נֶ֣פֶשׁ עַבְדֶּ֑ךָ כִּ֥י אֵלֶ֥יךָ אֲ֝דֹנָ֗י נַפְשִׁ֥י אֶשָּֽׂא׃ כִּֽי־אַתָּ֣ה אֲ֭דֹנָי ט֣וֹב וְסַלָּ֑ח וְרַב־חֶ֗֝סֶד לְכׇל־קֹֽרְאֶֽיךָ׃ הַאֲזִ֣ינָה יְ֭הֹוָה תְּפִלָּתִ֑י וְ֝הַקְשִׁ֗יבָה בְּק֣וֹל תַּחֲנוּנוֹתָֽי׃ בְּי֣וֹם צָ֭רָתִ֥י אֶקְרָאֶ֗ךָּ כִּ֣י תַעֲנֵֽנִי׃ אֵין־כָּמ֖וֹךָ בָאֱלֹהִ֥ים ׀ אֲדֹנָ֗י וְאֵ֣ין כְּֽמַעֲשֶֽׂיךָ׃ כׇּל־גּוֹיִ֤ם ׀ אֲשֶׁ֥ר עָשִׂ֗יתָ יָב֤וֹאוּ ׀ וְיִשְׁתַּֽחֲו֣וּ לְפָנֶ֣יךָ אֲדֹנָ֑י וִ֖יכַבְּד֣וּ לִשְׁמֶֽךָ׃ כִּֽי־גָד֣וֹל אַ֭תָּה וְעֹשֵׂ֣ה נִפְלָא֑וֹת אַתָּ֖ה אֱלֹהִ֣ים לְבַדֶּֽךָ׃ ה֘וֹרֵ֤נִי יְהֹוָ֨ה ׀ דַּרְכֶּ֗ךָ אֲהַלֵּ֥ךְ בַּאֲמִתֶּ֑ךָ יַחֵ֥ד לְ֝בָבִ֗י לְיִרְאָ֥ה שְׁמֶֽךָ׃ אוֹדְךָ֤ ׀ אֲדֹנָ֣י אֱ֭לֹהַי בְּכׇל־לְבָבִ֑י וַאֲכַבְּדָ֖ה שִׁמְךָ֣ לְעוֹלָֽם׃ כִּֽי־חַ֭סְדְּךָ גָּד֣וֹל עָלָ֑י וְהִצַּ֥לְתָּ נַ֝פְשִׁ֗י מִשְּׁא֥וֹל תַּחְתִּיָּֽה׃ אֱלֹהִ֤ים ׀ זֵ֘דִ֤ים קָֽמוּ־עָלַ֗י וַעֲדַ֣ת עָ֭רִיצִים בִּקְשׁ֣וּ נַפְשִׁ֑י וְלֹ֖א שָׂמ֣וּךָ לְנֶגְדָּֽם׃ וְאַתָּ֣ה אֲ֭דֹנָי אֵל־רַח֣וּם וְחַנּ֑וּן אֶ֥רֶךְ אַ֝פַּ֗יִם וְרַב־חֶ֥סֶד וֶאֱמֶֽת׃ פְּנֵ֥ה אֵלַ֗י וְחָ֫נֵּ֥נִי תְּנָֽה־עֻזְּךָ֥ לְעַבְדֶּ֑ךָ וְ֝הוֹשִׁ֗יעָה לְבֶן־אֲמָתֶֽךָ׃ עֲשֵֽׂה־עִמִּ֥י א֗וֹת לְט֫וֹבָ֥ה וְיִרְא֣וּ שֹׂנְאַ֣י וְיֵבֹ֑שׁוּ כִּֽי־אַתָּ֥ה יְ֝הֹוָ֗ה עֲזַרְתַּ֥נִי וְנִחַמְתָּֽנִי׃
 
 
-Tefilah (Tehilim 86) leDavid. Hatteh-Adonai oznêcha anêni ki ani veEvyon ani. Shamerah nafshi ki chasid ani. Hoshia avdecha atah Elohai haboteach Eleicha. Chanêni Adonai ki eleicha ekra chol hayom. Sameach nefesh avdecha ki eleicha Adonai nafshi esa. Ki atah Adonai tov vesalach verav chesed lechol koreecha. Haazinah Adonai tefilati vehakshivah bekol tachanunotai. Beyom tzarati ekraecha ki taaneini. Ein chamocha baElohim Adonai veEin kemasecha. Col goyim asher asita yavo'u veyishtachavu lefanêcha Adonai vechabedu lishmecha. Ki gadol atah veoseh niflaot. Atah Elohim levadecha. Horeni Adonai darkecha ahalech beEmetêcha. Yached levavi lirot shemecha. Odecha Adonai Elohai bechol levavi vechabedah shimecha leolam. Ki chasdecha gadol alay vehatzalta nafshi meshoal tachtiah. Elohim zedim kamu alay veadat aritsim bikshu nafshi velo samucha lenegdam. Veata Adonai El rachum vechanun erech apayim verav chesed veEmet. Peneh eilay vechanêni tenah ozêcha leavdecha vehoshiya leven amatecha. Aseh imadi ot letovah veyiru sonai veyevoshu ki atah Adonai azartani venichamtani.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Beit Yaakov 4
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Beit%20Yaakov/r/4](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Beit%20Yaakov/r/4)
@@ -4356,18 +3789,12 @@ Tefilah (Tehilim 86) leDavid. Hatteh-Adonai oznêcha anêni ki ani veEvyon ani. 
 **בֵּ֖ית** יַעֲקֹ֑ב לְכ֥וּ וְנֵלְכָ֖ה בְּא֥וֹר יְהֹוָֽה׃ כִּ֚י כׇּל־הָ֣עַמִּ֔ים יֵלְכ֕וּ אִ֖ישׁ בְּשֵׁ֣ם אֱלֹהָ֑יו וַאֲנַ֗חְנוּ נֵלֵ֛ךְ בְּשֵׁם־יְהֹוָ֥ה אֱלֹהֵ֖ינוּ לְעוֹלָ֥ם וָעֶֽד׃ יְהִ֨י יְהֹוָ֤ה אֱלֹהֵ֙ינוּ֙ עִמָּ֔נוּ כַּאֲשֶׁ֥ר הָיָ֖ה עִם־אֲבֹתֵ֑ינוּ אַל־יַעַזְבֵ֖נוּ וְאַֽל־יִטְּשֵֽׁנוּ׃ לְהַטּ֥וֹת לְבָבֵ֖נוּ אֵלָ֑יו לָלֶ֣כֶת בְּכׇל־דְּרָכָ֗יו וְלִשְׁמֹ֨ר מִצְוֺתָ֤יו וְחֻקָּיו֙ וּמִשְׁפָּטָ֔יו אֲשֶׁ֥ר צִוָּ֖ה אֶת־אֲבֹתֵֽינוּ׃ וְיִֽהְי֨וּ דְבָרַ֜י אֵ֗לֶּה אֲשֶׁ֤ר הִתְחַנַּ֙נְתִּי֙ לִפְנֵ֣י יְהֹוָ֔ה קְרֹבִ֛ים אֶל־יְהֹוָ֥ה אֱלֹהֵ֖ינוּ יוֹמָ֣ם וָלָ֑יְלָה לַעֲשׂ֣וֹת ׀ מִשְׁפַּ֣ט עַבְדּ֗וֹ וּמִשְׁפַּ֛ט עַמּ֥וֹ יִשְׂרָאֵ֖ל דְּבַר־י֥וֹם בְּיוֹמֽוֹ׃ לְמַ֗עַן דַּ֚עַת כׇּל־עַמֵּ֣י הָאָ֔רֶץ כִּ֥י יְהֹוָ֖ה ה֣וּא הָאֱלֹהִ֑ים אֵ֖ין עֽוֹד׃
 
 
-Beit Yaakov, lechu venelcha beor Adonai. Ki chol haamim yelchu ish besheim Elohayv, veanachnu nelcha besheim Adonai Eloheinu leolam vaed. Yehi Adonai Eloheinu imanu kaasher hayah im avoteinu, al yaazveinu val yitshenu. Lehatot levaveinu eilav, lalachet bechol derachav, velishmor mitzvotav vechukav umishpatav asher tzivah et avoteinu. Veyihyu devarai eleh asher hitchananeti lifnei Adonai krovim el Adonai Eloheinu yomam valaylah, laasot mishpat avdo umishpat amo Yisrael devar yom beyomo. Leama'an daat chol amei haaretz ki Adonai hu HaElohim, ein od.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Beit Yaakov 5
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Beit%20Yaakov/r/5](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Beit%20Yaakov/r/5)
 
 
 **שִׁ֥יר** (תהילים קכ״ד:א׳-ב׳) הַֽמַּעֲל֗וֹת לְדָ֫וִ֥ד לוּלֵ֣י יְ֭הֹוָה שֶׁהָ֣יָה לָ֑נוּ יֹאמַר־נָ֗֝א יִשְׂרָאֵֽל׃ לוּלֵ֣י יְ֭הֹוָה שֶׁהָ֣יָה לָ֑נוּ בְּק֖וּם עָלֵ֣ינוּ אָדָֽם׃ אֲ֭זַי חַיִּ֣ים בְּלָע֑וּנוּ בַּחֲר֖וֹת אַפָּ֣ם בָּֽנוּ׃ אֲ֭זַי הַמַּ֣יִם שְׁטָפ֑וּנוּ נַ֗֝חְלָה עָבַ֥ר עַל־נַפְשֵֽׁנוּ׃ אֲ֭זַי עָבַ֣ר עַל־נַפְשֵׁ֑נוּ הַ֝מַּ֗יִם הַזֵּידוֹנִֽים׃ בָּר֥וּךְ יְהֹוָ֑ה שֶׁלֹּ֥א נְתָנָ֥נוּ טֶ֗֝רֶף לְשִׁנֵּיהֶֽם׃ נַפְשֵׁ֗נוּ כְּצִפּ֥וֹר נִמְלְטָה֮ מִפַּ֢ח י֫וֹקְשִׁ֥ים הַפַּ֥ח נִשְׁבָּ֗ר וַאֲנַ֥חְנוּ נִמְלָֽטְנוּ׃ עֶ֭זְרֵנוּ בְּשֵׁ֣ם יְהֹוָ֑ה עֹ֝שֵׂ֗ה שָׁמַ֥יִם וָאָֽרֶץ׃
-
-
-Shir (Tehilim 124:1-8) Hammaalot leDavid. Lulei Adonai shehayah lanu yomar na Yisrael. Lulei Adonai shehayah lanu bekum aleinu adam. Az chayim belaunu bacharot apam banu. Az hamayim shtafunnu nachalah avar al nafsheinu. Az avar al nafsheinu hamayim hazaidonim. Baruch Adonai shelo natananu teraf lishineihem. Nafsheinu ketzipor nimletah mipach yokshim hapach nishbar vaanachnu nimlatnu. Ezreinu besheim Adonai oseh shamayim vaaretz.
 
 
 
@@ -4381,18 +3808,12 @@ Shir (Tehilim 124:1-8) Hammaalot leDavid. Lulei Adonai shehayah lanu yomar na Yi
 **שיר של יום**
 
 
-Shir Shel Yom(Cântico do Dia)
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 2
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/2](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/2)
 
 
 בכל יום אומר המזמור השיך לאותו יום
-
-
-Todos os dias se diz o salmo correspondente àquele dia.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 3
@@ -4403,18 +3824,12 @@ Todos os dias se diz o salmo correspondente àquele dia.
 מזמור ליום ראשון הַיּוֹם יוֹם אֶחָד בְּשַׁבַּת קוֹדֶשׁ, הַשִּׁיר שֶׁהָיוּ הַלְוִיִּם אוֹמְרִים עַל הַדּוּכָן:
 
 
-Salmo para o primeiro dia. Hoje é o primeiro dia do Shabat Kodesh, a canção que os Leviim costumavam cantar sobre o ducan:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 4
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/4](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/4)
 
 
 **לְדָוִ֗ד** (תהילים כ״ד:א׳-ב׳) מִ֫זְמ֥וֹר לַֽ֭יהֹוָה הָאָ֣רֶץ וּמְלוֹאָ֑הּ תֵּ֝בֵ֗ל וְיֹ֣שְׁבֵי בָֽהּ׃ כִּי־ה֭וּא עַל־יַמִּ֣ים יְסָדָ֑הּ וְעַל־נְ֝הָר֗וֹת יְכוֹנְנֶֽהָ׃ מִֽי־יַעֲלֶ֥ה בְהַר־יְהֹוָ֑ה וּמִי־יָ֝קוּם בִּמְק֥וֹם קׇדְשֽׁוֹ׃ נְקִ֥י כַפַּ֗יִם וּֽבַר־לֵ֫בָ֥ב אֲשֶׁ֤ר ׀ לֹא־נָשָׂ֣א לַשָּׁ֣וְא נַפְשִׁ֑י וְלֹ֖א נִשְׁבַּ֣ע לְמִרְמָֽה׃ יִשָּׂ֣א בְ֭רָכָה מֵאֵ֣ת יְהֹוָ֑ה וּ֝צְדָקָ֗ה מֵאֱלֹהֵ֥י יִשְׁעֽוֹ׃ זֶ֭ה דּ֣וֹר דֹּרְשָׁ֑ו מְבַקְשֵׁ֨י פָנֶ֖יךָ יַעֲקֹ֣ב סֶֽלָה׃ שְׂא֤וּ שְׁעָרִ֨ים ׀ רָֽאשֵׁיכֶ֗ם וְֽ֭הִנָּשְׂאוּ פִּתְחֵ֣י עוֹלָ֑ם וְ֝יָב֗וֹא מֶ֣לֶךְ הַכָּבֽוֹד׃ מִ֥י זֶה֮ מֶ֤לֶךְ הַכָּ֫ב֥וֹד יְ֭הֹוָה עִזּ֣וּז וְגִבּ֑וֹר יְ֝הֹוָ֗ה גִּבּ֥וֹר מִלְחָמָֽה׃ שְׂא֤וּ שְׁעָרִ֨ים ׀ רָֽאשֵׁיכֶ֗ם וּ֭שְׂאוּ פִּתְחֵ֣י עוֹלָ֑ם וְ֝יָבֹ֗א מֶ֣לֶךְ הַכָּבֽוֹד׃ מִ֤י ה֣וּא זֶה֮ מֶ֤לֶךְ הַכָּ֫ב֥וֹד יְהֹוָ֥ה צְבָא֑וֹת ה֤וּא מֶ֖לֶךְ הַכָּב֣וֹד סֶֽלָה׃ וממשיך הושיענו
-
-
-Ledavid (Tehilim 24:1-2) Mizmor l’Adonai haaretz umeloah tevel veyoshevee vah. Ki hu al yamim yesadah v’al neharot yechonenah. Mi yaaleh v’har Adonai umi yakum bimkom kodsho. Neki chapayim uvar levav asher lo nasa lashav nafshi velo nishba l’mirmah. Yisa berachah me’eit Adonai utzedakah meiElohei yishuo. Zeh dor dorshav mevakshei fanekha Yaakov selah. Se’u shearim rasheichem v’hinase’u pitechei olam v’yavo melech hakavod. Mi zeh melech hakavod Adonai izuz v’gibor Adonai gibor milchamah. Se’u shearim rasheichem use’u pitechei olam v’yavo melech hakavod. Mi hu zeh melech hakavod Adonai Tzevaot hu melech hakavod selah. E continua: "Hoshieinu" (Salvai-nos).
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 5
@@ -4425,18 +3840,12 @@ Ledavid (Tehilim 24:1-2) Mizmor l’Adonai haaretz umeloah tevel veyoshevee vah.
 מזמור ליום שני הַיּוֹם יוֹם שֵׁנִי בְּשַׁבַּת קוֹדֶשׁ, הַשִּׁיר שֶׁהָיוּ הַלְוִיִּם אוֹמְרִים עַל הַדּוּכָן:
 
 
-Salmo para o segundo dia. Hoje é o segundo dia do Shabat Kodesh, a canção que os Leviim costumavam cantar sobre o ducan:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 6
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/6](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/6)
 
 
 **שִׁ֥יר** (תהילים מ״ח:א׳-ג׳) מִ֝זְמ֗וֹר לִבְנֵי־קֹֽרַח׃ גָּ֘ד֤וֹל יְהֹוָ֣ה וּמְהֻלָּ֣ל מְאֹ֑ד בְּעִ֥יר אֱ֝לֹהֵ֗ינוּ הַר־קׇדְשֽׁוֹ׃ יְפֵ֥ה נוֹף֮ מְשׂ֢וֹשׂ כׇּל־הָ֫אָ֥רֶץ הַר־צִ֭יּוֹן יַרְכְּתֵ֣י צָפ֑וֹן קִ֝רְיַ֗ת מֶ֣לֶךְ רָֽב׃ אֱלֹהִ֥ים בְּאַרְמְנוֹתֶ֗יהָ נוֹדַ֥ע לְמִשְׂגָּֽב׃ כִּֽי־הִנֵּ֣ה הַ֭מְּלָכִים נ֥וֹעֲד֑וּ עָבְר֥וּ יַחְדָּֽו׃ הֵ֣מָּה רָ֭אוּ כֵּ֣ן תָּמָ֑הוּ נִבְהֲל֥וּ נֶחְפָּֽזוּ׃ רְ֭עָדָה אֲחָזָ֣תַם שָׁ֑ם חִ֗֝יל כַּיּוֹלֵדָֽה׃ בְּר֥וּחַ קָדִ֑ים תְּ֝שַׁבֵּ֗ר אֳנִיּ֥וֹת תַּרְשִֽׁישׁ׃ כַּאֲשֶׁ֤ר שָׁמַ֨עְנוּ ׀ כֵּ֤ן רָאִ֗ינוּ בְּעִיר־יְהֹוָ֣ה צְ֭בָאוֹת בְּעִ֣יר אֱלֹהֵ֑ינוּ אֱלֹ֘הִ֤ים יְכוֹנְנֶ֖הָ עַד־עוֹלָ֣ם סֶֽלָה׃ דִּמִּ֣ינוּ אֱלֹהִ֣ים חַסְדֶּ֑ךָ בְּ֝קֶ֗רֶב הֵיכָלֶֽךָ׃ כְּשִׁמְךָ֤ אֱלֹהִ֗ים כֵּ֣ן תְּ֭הִלָּתְךָ עַל־קַצְוֵי־אֶ֑רֶץ צֶ֗֝דֶק מָלְאָ֥ה יְמִינֶֽךָ׃ יִשְׂמַ֤ח ׀ הַר־צִיּ֗וֹן תָּ֭גֵלְנָה בְּנ֣וֹת יְהוּדָ֑ה לְ֝מַ֗עַן מִשְׁפָּטֶֽיךָ׃ סֹ֣בּוּ צִ֭יּוֹן וְהַקִּיפ֑וּהָ סִ֝פְר֗וּ מִגְדָּלֶֽיהָ׃ שִׁ֤יתוּ לִבְּכֶ֨ם ׀ לְֽחֵילָ֗ה פַּסְּג֥וּ אַרְמְנוֹתֶ֑יהָ לְמַ֥עַן תְּ֝סַפְּר֗וּ לְד֣וֹר אַֽחֲרֽוֹן׃ כִּ֤י זֶ֨ה ׀ אֱלֹהִ֣ים אֱ֭לֹהֵינוּ עוֹלָ֣ם וָעֶ֑ד ה֖וּא יְנַהֲגֵ֣נוּ עַל־מֽוּת׃ וממשיך הושיענו
-
-
-Shir (Tehilim 48:1-14) Mizrôm Libnei Korach. Gadól Adonai umehulal meód beIr Eloheinu har kodsho. Yefê nof meshosh col haaretz har Tziyon yarchetei tzafon kiryat melech rav. Elohim bearmenoteha nodá lemisgav. Ki hineh hamelachim noadu avru yachdav. Hemá rau chen tamáhu nivhalu nechpazu. Readá achazatám sham chil kayoledá. Beruach kadim teshaber oniyot Tarshish. Kaasher shamánu chen raínu beIr Adonai Tzevaot beIr Eloheinu Elohim yechonená ad olam selá. Diminu Elohim chasdecha bekerev heichalecha. Keshimcha Elohim chen tehilatecha al katvei aretz tzedek malá yeminecha. Yismach har Tziyon tagelna bnot Yehudá lemaan mishpatecha. Sovu Tziyon vehakifuá sifru migdaleha. Shitu libchem lecheylá pasgu armenoteha lemaan tesapru ledor acharon. Ki zeh Elohim Eloheinu olam vaed hu yenahageinu al mot. E continua: "Hoshieinu" [Salve-nos].
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 7
@@ -4447,18 +3856,12 @@ Shir (Tehilim 48:1-14) Mizrôm Libnei Korach. Gadól Adonai umehulal meód beIr 
 מזמור ליום שלישי הַיּוֹם יוֹם שְׁלִישִׁי בְּשַׁבַּת קוֹדֶשׁ, הַשִּׁיר שֶׁהָיוּ הַלְוִיִּם אוֹמְרִים עַל הַדּוּכָן:
 
 
-Salmo para o terceiro dia. Hoje, o terceiro dia do Shabat Kodesh, a canção que os Leviim costumavam cantar sobre o ducan:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 8
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/8](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/8)
 
 
 **מִזְמ֗וֹר** (תהילים פ״ב:א׳-ב׳) לְאָ֫סָ֥ף אֱֽלֹהִ֗ים נִצָּ֥ב בַּעֲדַת־אֵ֑ל בְּקֶ֖רֶב אֱלֹהִ֣ים יִשְׁפֹּֽט׃ עַד־מָתַ֥י תִּשְׁפְּטוּ־עָ֑וֶל וּפְנֵ֥י רְ֝שָׁעִ֗ים תִּשְׂאוּ־סֶֽלָה׃ שִׁפְטוּ־דַ֥ל וְיָת֑וֹם עָנִ֖י וָרָ֣שׁ הַצְדִּֽיקוּ׃ פַּלְּטוּ־דַ֥ל וְאֶבְי֑וֹן מִיַּ֖ד רְשָׁעִ֣ים הַצִּֽילוּ׃ לֹ֤א יָדְע֨וּ ׀ וְלֹ֥א יָבִ֗ינוּ בַּחֲשֵׁכָ֥ה יִתְהַלָּ֑כוּ יִ֝מּ֗וֹטוּ כׇּל־מ֥וֹסְדֵי אָֽרֶץ׃ אֲֽנִי־אָ֭מַרְתִּי אֱלֹהִ֣ים אַתֶּ֑ם וּבְנֵ֖י עֶלְי֣וֹן כֻּלְּכֶֽם׃ אָ֭כֵן כְּאָדָ֣ם תְּמוּת֑וּן וּכְאַחַ֖ד הַשָּׂרִ֣ים תִּפֹּֽלוּ׃ קוּמָ֣ה אֱ֭לֹהִים שׇׁפְטָ֣ה הָאָ֑רֶץ כִּֽי־אַתָּ֥ה תִ֝נְחַ֗ל בְּכׇל־הַגּוֹיִֽם׃ וממשיך הושיענו
-
-
-Mizmor (Tehilim 82:1-2) LeAsaf Elohim nitsav baadat-Eil bekerem Elohim yishpot. Ad-matai tishpetu-avven uphenei resha'im tisu-selah. Shifhtu-dal veyatom ani vavarash hatzdiku. Paleitu-dal ve'evyon miyad resha'im hatzilu. Lo yade'u velo yavinu bachashechah yithalachu yimmotu chol-mosedei aretz. Ani-amarti Elohim atem uvenei Elyon kulchem. Achen ke'adam temutun uche'achad hasarim tipolu. Kumah Elohim shoftah ha'aretz ki-atah tinchal bekhol-hagoyim. E continua: "Hoshieinu" (Salvai-nos).
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 9
@@ -4469,18 +3872,12 @@ Mizmor (Tehilim 82:1-2) LeAsaf Elohim nitsav baadat-Eil bekerem Elohim yishpot. 
 מזמור ליום רביעי הַיּוֹם יוֹם רְבִיעִי בְּשַׁבַּת קוֹדֶשׁ, הַשִּׁיר שֶׁהָיוּ הַלְוִיִּם אוֹמְרִים עַל הַדּוּכָן:
 
 
-Salmo para o quarto dia. Este é o quarto dia da semana, no Shabat sagrado, a canção que os Leviim costumavam cantar sobre o ducan:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 10
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/10](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/10)
 
 
 **אֵל־נְקָמ֥וֹת** (תהילים צ״ד:א׳-ג׳) יְהֹוָ֑ה אֵ֖ל נְקָמ֣וֹת הוֹפִֽיעַ׃ הִ֭נָּשֵׂא שֹׁפֵ֣ט הָאָ֑רֶץ הָשֵׁ֥ב גְּ֝מ֗וּל עַל־גֵּאִֽים׃ עַד־מָתַ֖י רְשָׁעִ֥ים ׀ יְהֹוָ֑ה עַד־מָ֝תַ֗י רְשָׁעִ֥ים יַעֲלֹֽזוּ׃ יַבִּ֣יעוּ יְדַבְּר֣וּ עָתָ֑ק יִ֝תְאַמְּר֗וּ כׇּל־פֹּ֥עֲלֵי אָֽוֶן׃ עַמְּךָ֣ יְהֹוָ֣ה יְדַכְּא֑וּ וְֽנַחֲלָתְךָ֥ יְעַנּֽוּ׃ אַלְמָנָ֣ה וְגֵ֣ר יַהֲרֹ֑גוּ וִ֖יתוֹמִ֣ים יְרַצֵּֽחוּ׃ וַ֭יֹּ֣אמְרוּ לֹ֣א יִרְאֶה־יָּ֑הּ וְלֹא־יָ֝בִ֗ין אֱלֹהֵ֥י יַעֲקֹֽב׃ בִּ֭ינוּ בֹּעֲרִ֣ים בָּעָ֑ם וּ֝כְסִילִ֗ים מָתַ֥י תַּשְׂכִּֽילוּ׃ הֲנֹ֣טַֽע אֹ֭זֶן הֲלֹ֣א יִשְׁמָ֑ע אִֽם־יֹ֥צֵֽר עַ֗֝יִן הֲלֹ֣א יַבִּֽיט׃ הֲיֹסֵ֣ר גּ֭וֹיִם הֲלֹ֣א יוֹכִ֑יחַ הַֽמְלַמֵּ֖ד אָדָ֣ם דָּֽעַת׃ יְֽהֹוָ֗ה יֹ֭דֵעַ מַחְשְׁב֣וֹת אָדָ֑ם כִּי־הֵ֥מָּה הָֽבֶל׃ אַשְׁרֵ֤י ׀ הַגֶּ֣בֶר אֲשֶׁר־תְּיַסְּרֶ֣נּוּ יָּ֑הּ וּֽמִתּוֹרָתְךָ֥ תְלַמְּדֶֽנּוּ׃ לְהַשְׁקִ֣יט ל֭וֹ מִ֣ימֵי רָ֑ע עַ֤ד יִכָּרֶ֖ה לָרָשָׁ֣ע שָֽׁחַת׃ כִּ֤י ׀ לֹא־יִטֹּ֣שׁ יְהֹוָ֣ה עַמּ֑וֹ וְ֝נַחֲלָת֗וֹ לֹ֣א יַעֲזֹֽב׃ כִּֽי־עַד־צֶ֭דֶק יָשׁ֣וּב מִשְׁפָּ֑ט וְ֝אַחֲרָ֗יו כׇּל־יִשְׁרֵי־לֵֽב׃ מִֽי־יָק֣וּם לִ֭י עִם־מְרֵעִ֑ים מִי־יִתְיַצֵּ֥ב לִ֗֝י עִם־פֹּ֥עֲלֵי אָֽוֶן׃ לוּלֵ֣י יְ֭הֹוָה עֶזְרָ֣תָה לִּ֑י כִּמְעַ֓ט ׀ שָׁכְנָ֖ה דוּמָ֣ה נַפְשִֽׁי׃ אִם־אָ֭מַרְתִּי מָ֣טָה רַגְלִ֑י חַסְדְּךָ֥ יְ֝הֹוָ֗ה יִסְעָדֵֽנִי׃ בְּרֹ֣ב שַׂרְעַפַּ֣י בְּקִרְבִּ֑י תַּ֝נְחוּמֶ֗יךָ יְֽשַׁעַשְׁע֥וּ נַפְשִֽׁי׃ הַֽ֭יְחׇבְרְךָ כִּסֵּ֣א הַוּ֑וֹת יֹצֵ֖ר עָמָ֣ל עֲלֵי־חֹֽק׃ יָ֭גוֹדּוּ עַל־נֶ֣פֶשׁ צַדִּ֑יק וְדָ֖ם נָקִ֣י יַרְשִֽׁיעוּ׃ וַיְהִ֬י יְהֹוָ֣ה לִ֣י לְמִשְׂגָּ֑ב וֵ֝אלֹהַ֗י לְצ֣וּר מַחְסִֽי׃ וַיָּ֤שֶׁב עֲלֵיהֶ֨ם ׀ אֶת־אוֹנָ֗ם וּבְרָעָתָ֥ם יַצְמִיתֵ֑ם יַ֝צְמִיתֵ֗ם יְהֹוָ֥ה אֱלֹהֵֽינוּ׃ וממשיך הושיענו
-
-
-El-nekamot (Tehilim 94:1-23) Adonai El-nekamot hofía. Hinasei shofet haaretz, hashiv gemul al-geim. Ad-matai reshaim Adonai, ad-matai reshaim yaalu zu. Yabiu yedabru atak, yitamru chol poalei oven. Amecha Adonai yidakeu, venachalatecha yeaniu. Almanah vegeir yaharogu, viyatomim yeratzechu. Vayomeru lo yireh-Yah, velo-yavin Elohei Yaakov. Binu boarim baam, uchesilim matai taskilu. Hanota ozen halo yishma, im-yotzer ayan halo yabit. Hayoser goyim halo yokich, hamelamed adam daat. Adonai yodea machshvot adam, ki-hemah hevel. Ashrei hagever asher-teyasreinu Yah, umitoratecha telammedeinu. Lehaskit lo miméi ra, ad yikkareh larasha shachat. Ki lo-yitosh Adonai ammo, venachalato lo-yaazov. Ki-ad-tzedek yashuv mishpat, veacharav chol yishrei-lev. Mi yakum li im-mereim, mi yityatzev li im-poalei oven. Lulei Adonai ezratá li, kimat shachenah dumah nafshi. Im-amarti matah ragli, chasdecha Adonai yisadeini. Berov sareifai bekirbi, tanchumeicha yeshaashu nafshi. Haiychavrcha kisei havot, yotzer amal alai-chok. Yagodu al-nefesh tzadik, vedam naki yarshi'u. Vayehi Adonai li lmisgav, veElohai letzur machsi. Vayashev aleihem et-onam, uvraatem yatzmitém, yatzmitém Adonai Eloheinu. E continua: "Hoshieinu" (Salve-nos).
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 11
@@ -4491,9 +3888,6 @@ El-nekamot (Tehilim 94:1-23) Adonai El-nekamot hofía. Hinasei shofet haaretz, h
 מזמור ליום חמישי הַיּוֹם יוֹם חֲמִישִׁי בְּשַׁבַּת קוֹדֶשׁ, הַשִּׁיר שֶׁהָיוּ הַלְוִיִּם אוֹמְרִים עַל הַדּוּכָן:
 
 
-Salmo para o quinto dia. Este é o quinto dia da semana, no Shabat Kodesh. Esta é a canção que os Leviim costumavam cantar sobre o ducan:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 12
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/12](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/12)
@@ -4502,18 +3896,12 @@ Salmo para o quinto dia. Este é o quinto dia da semana, no Shabat Kodesh. Esta 
 **לַמְנַצֵּ֬חַ** ׀ (תהילים פ״א:א׳-ג׳) עַֽל־הַגִּתִּ֬ית לְאָסָֽף׃ הַ֭רְנִינוּ לֵאלֹהִ֣ים עוּזֵּ֑נוּ הָ֝רִ֗יעוּ לֵאלֹהֵ֥י יַעֲקֹֽב׃ שְֽׂאוּ־זִ֭מְרָה וּתְנוּ־תֹ֑ף כִּנּ֖וֹר נָעִ֣ים עִם־נָֽבֶל׃ תִּקְע֣וּ בַחֹ֣דֶשׁ שׁוֹפָ֑ר בַּ֝כֵּ֗סֶה לְי֣וֹם חַגֵּֽנוּ׃ כִּ֤י חֹ֣ק לְיִשְׂרָאֵ֣ל ה֑וּא מִ֝שְׁפָּ֗ט לֵאלֹהֵ֥י יַעֲקֹֽב׃ עֵ֤דוּת ׀ בִּיה֘וֹסֵ֤ף שָׂמ֗וֹ בְּ֭צֵאתוֹ עַל־אֶ֣רֶץ מִצְרָ֑יִם שְׂפַ֖ת לֹא־יָדַ֣עְתִּי אֶשְׁמָֽע׃ הֲסִיר֣וֹתִי מִסֵּ֣בֶל שִׁכְמ֑וֹ כַּ֝פָּ֗יו מִדּ֥וּד תַּעֲבֹֽרְנָה׃ בַּצָּרָ֥ה קָרָ֗אתָ וָאֲחַ֫לְּצֶ֥ךָּ אֶ֭עֶנְךָ בְּסֵ֣תֶר רַ֑עַם אֶבְחׇנְךָ֨ עַל־מֵ֖י מְרִיבָ֣ה סֶֽלָה׃ שְׁמַ֣ע עַ֭מִּי וְאָעִ֣ידָה בָּ֑ךְ יִ֝שְׂרָאֵ֗ל אִם־תִּֽשְׁמַֽע־לִֽי׃ לֹא־יִהְיֶ֣ה בְ֭ךָ אֵ֣ל זָ֑ר וְלֹ֥א תִ֝שְׁתַּחֲוֶ֗ה לְאֵ֣ל נֵכָֽר׃ אָֽנֹכִ֨י ׀ יְהֹ֘וָ֤ה אֱלֹהֶ֗יךָ הַֽ֭מַּעַלְךָ מֵאֶ֣רֶץ מִצְרָ֑יִם הַרְחֶב־פִּ֗֝יךָ וַאֲמַלְאֵֽהוּ׃ וְלֹֽא־שָׁמַ֣ע עַמִּ֣י לְקוֹלִ֑י וְ֝יִשְׂרָאֵ֗ל לֹא־אָ֥בָה לִֽי׃ וָ֭אֲשַׁלְּחֵהוּ בִּשְׁרִיר֣וּת לִבָּ֑ם יֵ֝לְכ֗וּ בְּֽמוֹעֲצ֖וֹתֵיהֶֽם׃ ל֗וּ עַ֭מִּי שֹׁמֵ֣עַֽ לִ֑י יִ֝שְׂרָאֵ֗ל בִּדְרָכַ֥י יְהַלֵּֽכוּ׃ כִּ֭מְעַט אוֹיְבֵיהֶ֣ם אַכְנִ֑יעַ וְעַ֥ל צָ֝רֵיהֶ֗ם אָשִׁ֥יב יָדִֽי׃ מְשַׂנְאֵ֣י יְ֭הֹוָה יְכַחֲשׁוּ־ל֑וֹ וִיהִ֖י עִתָּ֣ם לְעוֹלָֽם׃ וַֽ֭יַּאֲכִילֵהוּ מֵחֵ֣לֶב חִטָּ֑ה וּ֝מִצּ֗וּר דְּבַ֣שׁ אַשְׂבִּיעֶֽךָ׃ וממשיך הושיענו
 
 
-Lamenatzeach (Tehilim 81:1-16) Al-hagitit leAsaf. Harninu leElohim ozeinu, hariu leElohei Yaakov. Seu-zimrah utnu-tof, kinor naím im-navel. Tiku vachodesh shofar, bakeiseh leyom chageinu. Ki chok leYisrael hu, mishpat leElohei Yaakov. Eidut beYehosef samo, betzeto al-eretz Mitzrayim, safat lo-yadaati eshma. Hasiroti miseivel shichmo, kapav midud taavornah. Batzarah karata vaachaltzecha, eenecha beseter raam, evchancha al-mei merivah selah. Shema ami veoida bach, Yisrael im-tishma-li. Lo-yihye vecha El zar, velo tishtachaveh leEl nechar. Anochi Adonai Eloheicha, hamaalecha me'eretz Mitzrayim, harchev-picha vaamaleihu. Velo-shama ami lekolí, veYisrael lo-avah li. Vaashalchehu bishrirut libbam, yelechu bemoa'atoteihem. Lu ami shomea li, Yisrael bidrachai yeilechu. Kim'at oyveihem akni'ah, ve'al tzareihem ashiv yadi. Mesanei Adonai yechashu-lo, vihi ittam le'olam. Vayachilem mechelev chitah, umitzur devash asbi'eicha. E continua: "Hoshieinu" (Salve-nos).
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 13
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/13](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/13)
 
 
 מזמור ליום ששי הַיּוֹם יוֹם הַשִּׁשִּׁי בְּשַׁבַּת קוֹדֶשׁ, הַשִּׁיר שֶׁהָיוּ הַלְוִיִּם אוֹמְרִים עַל הַדּוּכָן:
-
-
-Salmo para o Sexto Dia: "Hoje é o sexto dia, no Shabat sagrado, a canção que os Leviim costumavam cantar sobre o ducan:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 14
@@ -4526,18 +3914,12 @@ Salmo para o Sexto Dia: "Hoje é o sexto dia, no Shabat sagrado, a canção que 
 **הוֹשִׁיעֵ֨נוּ** ׀ יְהֹ֘וָ֤ה אֱלֹהֵ֗ינוּ וְקַבְּצֵנוּ֮ מִֽן־הַגּ֫וֹיִ֥ם לְ֭הֹדוֹת לְשֵׁ֣ם קׇדְשֶׁ֑ךָ לְ֝הִשְׁתַּבֵּ֗חַ בִּתְהִלָּתֶֽךָ: בָּ֤רֽוּךְ יְהֹוָ֨ה אֱלֹהֵ֪י יִשְׂרָאֵ֡ל מִן־הָ֤עוֹלָ֨ם ׀ וְעַ֬ד הָעוֹלָ֗ם וְאָמַ֖ר כׇּל־הָעָ֥ם אָמֵ֗ן הַֽלְלוּיָֽהּ: בָּ֘ר֤וּךְ יְהֹוָ֨ה ׀ מִצִּיּ֗וֹן שֹׁ֘כֵ֤ן יְֽרוּשָׁלִָ֗ם הַֽלְלוּיָֽהּ: בָּר֤וּךְ ׀ יְהֹוָ֣ה אֱ֭לֹהִים אֱלֹהֵ֣י יִשְׂרָאֵ֑ל עֹשֵׂ֖ה נִפְלָא֣וֹת לְבַדּֽוֹ׃ וּבָר֤וּךְ ׀ שֵׁ֥ם כְּבוֹד֗וֹ לְע֫וֹלָ֥ם וְיִמָּלֵ֣א כְ֭בוֹדוֹ אֶת־כֹּ֥ל הָאָ֗רֶץ אָ֘מֵ֥ן ׀ וְאָמֵֽן:
 
 
-(Tehilim 93:1-5) Yehovah malach, geut lavesh; laveish Yehovah oz hitazáir, af tichon tevel bal timot. Nakhon kisacha meiaz; meiolam atah. Nasu neharot Yehovah, nasu neharot kolam, yisu neharot dachyam. Mikolot mayim rabim, adirim mishberei-yam, adir bammarom Yehovah. Edotecha neemnu meod, leveitcha naavah-kodesh, Yehovah leorech yamim. Hoshiêynu Adonai Eloheinu vekabtsêynu min-hagoyim lêhodot lêshêm kodshêkha lêhishtabêach bit'hilatêkha. Baruch Adonai Elohei Yisra'el min-ha'olam vê'ad ha'olam vê'amár khol-ha'am Amen Halleluyah. Baruch Adonai mitziyon shokhen Yerushalayim Halleluyah. Baruch Adonai Elohim Elohei Yisra'el osêh nifla'ot l'vado. Uvaruch shêm k'vodo l'olam v'yimalê khevodo et-khol ha'aretz Amen v'Amen.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 15
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/15](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/15)
 
 
 בצום גדליה ובעשרה בטבת אומרים
-
-
-No jejum de Gedalyah e no dia dez de Tevet, recitam-se.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 16
@@ -4548,18 +3930,12 @@ No jejum de Gedalyah e no dia dez de Tevet, recitam-se.
 שִׁ֖יר (תהילים פ״ג:א׳-ג׳) מִזְמ֣וֹר לְאָסָֽף׃ אֱלֹהִ֥ים אַל־דֳּמִי־לָ֑ךְ אַל־תֶּחֱרַ֖שׁ וְאַל־תִּשְׁקֹ֣ט אֵֽל׃ כִּֽי־הִנֵּ֣ה א֭וֹיְבֶיךָ יֶהֱמָי֑וּן וּ֝מְשַׂנְאֶ֗יךָ נָ֣שְׂאוּ רֹֽאשׁ׃ עַֽל־עַ֭מְּךָ יַעֲרִ֣ימוּ ס֑וֹד וְ֝יִתְיָעֲצ֗וּ עַל־צְפוּנֶֽיךָ׃ אָמְר֗וּ לְ֭כוּ וְנַכְחִידֵ֣ם מִגּ֑וֹי וְלֹֽא־יִזָּכֵ֖ר שֵֽׁם־יִשְׂרָאֵ֣ל עֽוֹד׃ כִּ֤י נוֹעֲצ֣וּ לֵ֣ב יַחְדָּ֑ו עָ֝לֶ֗יךָ בְּרִ֣ית יִכְרֹֽתוּ׃ אׇהֳלֵ֣י אֱ֭דוֹם וְיִשְׁמְעֵאלִ֗ים מוֹאָ֥ב וְהַגְרִֽים׃ גְּבָ֣ל וְ֭עַמּוֹן וַעֲמָלֵ֑ק פְּ֝לֶ֗שֶׁת עִם־יֹ֥שְׁבֵי צֽוֹר׃ גַּם־אַ֭שּׁוּר נִלְוָ֣ה עִמָּ֑ם הָ֤יֽוּ זְר֖וֹעַ לִבְנֵי־ל֣וֹט סֶֽלָה׃ עֲשֵֽׂה־לָהֶ֥ם כְּמִדְיָ֑ן כְּֽסִיסְרָ֥א כְ֝יָבִ֗ין בְּנַ֣חַל קִישֽׁוֹן׃ נִשְׁמְד֥וּ בְֽעֵין־דֹּ֑אר הָ֥יוּ דֹּ֗֝מֶן לָאֲדָמָֽה׃ שִׁיתֵ֣מוֹ נְ֭דִיבֵימוֹ כְּעֹרֵ֣ב וְכִזְאֵ֑ב וּֽכְזֶ֥בַח וּ֝כְצַלְמֻנָּ֗ע כׇּל־נְסִיכֵֽימוֹ׃ אֲשֶׁ֣ר אָ֭מְרוּ נִ֣ירְשָׁה לָּ֑נוּ אֵ֗֝ת נְא֣וֹת אֱלֹהִֽים׃ אֱֽלֹהַ֗י שִׁיתֵ֥מוֹ כַגַּלְגַּ֑ל כְּ֝קַ֗שׁ לִפְנֵי־רֽוּחַ׃ כְּאֵ֥שׁ תִּבְעַר־יָ֑עַר וּ֝כְלֶהָבָ֗ה תְּלַהֵ֥ט הָרִֽים׃ כֵּ֭ן תִּרְדְּפֵ֣ם בְּסַעֲרֶ֑ךָ וּבְסוּפָתְךָ֥ תְבַהֲלֵֽם׃ מַלֵּ֣א פְנֵיהֶ֣ם קָל֑וֹן וִיבַקְשׁ֖וּ שִׁמְךָ֣ יְהֹוָֽה׃ יֵבֹ֖שׁוּ וְיִבָּהֲל֥וּ עֲדֵי־עַ֗ד וְֽיַחְפְּר֥וּ וְיֹאבֵֽדוּ׃ וְֽיֵדְע֗וּ כִּֽי־אַתָּ֬ה שִׁמְךָ֣ יְהֹוָ֣ה לְבַדֶּ֑ךָ עֶ֝לְי֗וֹן עַל־כׇּל־הָאָֽרֶץ׃
 
 
-Shir (Tehilim 83:1-3) Mizmor LeAsaf. Elohim Al Domi Lach, Al Techeras VeAl Tishkot El. Ki Hinei Oyvecha Yehemayun UMeshan'eicha Nas'u Rosh. Al Amecha Ya'arimu Sod VeYitya'atzu Al Tzefuneicha. Amru Lechu VeNachchideim Migoy VeLo Yizacher Shem Yisrael Od. Ki No'atzu Lev Yachdav Alecha Brit Yichrotu. Ohalei Edom VeYishme'elim Mo'av VeHagrim. Geval VeAmmon VaAmalek P'leshet Im Yosh'vei Tzor. Gam Ashur Nilva Imam Hayu Zero'a Livnei Lot Selah. Aseh Lahem KeMidyan KeSisra KeYavin BeNachal Kishon. Nishmedu BeEin Dor Hayu Domem La'adamah. Shitem Nediveimo KeOrev VeKheZe'ev UcheZevach UcheTzalmunna Kol Nese'icheimo. Asher Amru Nirshah Lanu Et Ne'ot Elohim. Elohai Shitem Kegalgal KeKash Lifnei Ru'ach. KeEsh Tiv'ar Ya'ar Uchelahavah Telahet Harim. Chen Tirdem B'Sa'arecha Uv'Sufatcha Tevahalem. Malei Peneihem Kalon ViVakeshu Shimcha Adonai. Yevoshu ViYibahalu Adei Ad Veyachperu ViYoveidu. ViYede'u Ki Atah Shimcha Adonai Levadecha Elyon Al Kol Ha'aretz.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 17
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/17](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/17)
 
 
 למחרת יום הכיפורים אומרים
-
-
-No dia seguinte a Yom Kipur dizem:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 18
@@ -4570,18 +3946,12 @@ No dia seguinte a Yom Kipur dizem:
 לַמְנַצֵּ֬חַ ׀ (תהילים פ״ה:א׳-ג׳) לִבְנֵי־קֹ֬רַח מִזְמֽוֹר׃ רָצִ֣יתָ יְהֹוָ֣ה אַרְצֶ֑ךָ שַׁ֝֗בְתָּ שבות [שְׁבִ֣ית] יַעֲקֹֽב׃ נָ֭שָׂאתָ עֲוֺ֣ן עַמֶּ֑ךָ כִּסִּ֖יתָ כׇל־חַטָּאתָ֣ם סֶֽלָה׃ אָסַ֥פְתָּ כׇל־עֶבְרָתֶ֑ךָ הֱ֝שִׁיב֗וֹתָ מֵחֲר֥וֹן אַפֶּֽךָ׃ שׁ֭וּבֵנוּ אֱלֹהֵ֣י יִשְׁעֵ֑נוּ וְהָפֵ֖ר כַּעַסְךָ֣ עִמָּֽנוּ׃ הַלְעוֹלָ֥ם תֶּאֱנַף־בָּ֑נוּ תִּמְשֹׁ֥ךְ אַ֝פְּךָ֗ לְדֹ֣ר וָדֹֽר׃ הֲֽלֹא־אַ֭תָּה תָּשׁ֣וּב תְּחַיֵּ֑נוּ וְ֝עַמְּךָ֗ יִשְׂמְחוּ־בָֽךְ׃ הַרְאֵ֣נוּ יְהֹוָ֣ה חַסְדֶּ֑ךָ וְ֝יֶשְׁעֲךָ֗ תִּתֶּן־לָֽנוּ׃ אֶשְׁמְעָ֗ה מַה־יְדַבֵּר֮ הָאֵ֢ל ׀ יְהֹ֫וָ֥ה כִּ֤י ׀ יְדַבֵּ֬ר שָׁל֗וֹם אֶל־עַמּ֥וֹ וְאֶל־חֲסִידָ֑יו וְאַל־יָשׁ֥וּבוּ לְכִסְלָֽה׃ אַ֤ךְ קָר֣וֹב לִירֵאָ֣יו יִשְׁע֑וֹ לִשְׁכֹּ֖ן כָּב֣וֹד בְּאַרְצֵֽנוּ׃ חֶסֶד־וֶאֱמֶ֥ת נִפְגָּ֑שׁוּ צֶ֖דֶק וְשָׁל֣וֹם נָשָֽׁקוּ׃ אֱ֭מֶת מֵאֶ֣רֶץ תִּצְמָ֑ח וְ֝צֶ֗דֶק מִשָּׁמַ֥יִם נִשְׁקָֽף׃ גַּם־יְ֭הֹוָה יִתֵּ֣ן הַטּ֑וֹב וְ֝אַרְצֵ֗נוּ תִּתֵּ֥ן יְבוּלָֽהּ׃ צֶ֭דֶק לְפָנָ֣יו יְהַלֵּ֑ךְ וְיָשֵׂ֖ם לְדֶ֣רֶךְ פְּעָמָֽיו׃
 
 
-Lamnatseaĥ (Tehilim 85:1-3) Livnei-Korach Mizmor. Ratzita Hashem Artzecha Shavta Shivat Yaakov. Nasata Avon Amecha Kisita Kol-Chatatam Selah. Asafeta Kol-Evratecha Heshivota Mecharon Apacha. Shuvenu Elohei Yisheinu Vehaper Ka'ascha Imanu. Hale'olam Tea'nof-Banu Timshoch Apcha Ledor Vador. Haloh-Ata Tashuv Techayenu Ve'amcha Yismechu-Vach. Hareinu Adonai Chasdecha Veyish'acha Titen-Lanu. Eshme'a Mah-Yedaber Ha'el Adonai Ki Yedaber Shalom El-Ammo Ve'el-Chasidav Ve'al-Yashuvu Lechislah. Ach Karov Lire'av Yish'u Lishkon Kavod Be'artzeinu. Chesed Ve'emmet Nifgashu Tzedek Vishalom Nashaku. Emet Meeretz Titzmach Vetzedek Mishamayim Nishkaf. Gam-Hashem Yiten Hatov Ve'artzeinu Titen Yevulah. Tzedek Lefanav Yehalech Veyasem Lederech Pe'amav.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 19
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/19](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/19)
 
 
 בחנוכה אומרים
-
-
-Durante o Chanucá dizemos:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 20
@@ -4592,18 +3962,12 @@ Durante o Chanucá dizemos:
 מִזְמ֡וֹר (תהילים ל׳:א׳-ב׳) שִׁיר־חֲנֻכַּ֖ת הַבַּ֣יִת לְדָוִֽד׃ אֲרוֹמִמְךָ֣ יְ֭הֹוָה כִּ֣י דִלִּיתָ֑נִי וְלֹֽא־שִׂמַּ֖חְתָּ אֹיְבַ֣י לִֽי׃ יְהֹוָ֥ה אֱלֹהָ֑י שִׁוַּ֥עְתִּי אֵ֝לֶ֗יךָ וַתִּרְפָּאֵֽנִי׃ יְֽהֹוָ֗ה הֶעֱלִ֣יתָ מִן־שְׁא֣וֹל נַפְשִׁ֑י חִ֝יִּיתַ֗נִי מיורדי [מִיׇּֽרְדִי]־בֽוֹר׃ זַמְּר֣וּ לַיהֹוָ֣ה חֲסִידָ֑יו וְ֝הוֹד֗וּ לְזֵ֣כֶר קׇדְשֽׁוֹ׃ כִּ֤י רֶ֨גַע ׀ בְּאַפּוֹ֮ חַיִּ֢ים בִּרְצ֫וֹנ֥וֹ בָּ֭עֶרֶב יָלִ֥ין בֶּ֗כִי וְלַבֹּ֥קֶר רִנָּֽה׃ וַ֭אֲנִי אָמַ֣רְתִּי בְשַׁלְוִ֑י בַּל־אֶמּ֥וֹט לְעוֹלָֽם׃ יְֽהֹוָ֗ה בִּרְצוֹנְךָ֮ הֶעֱמַ֢דְתָּה לְֽהַרְרִ֫י עֹ֥ז הִסְתַּ֥רְתָּ פָנֶ֗יךָ הָיִ֥יתִי נִבְהָֽל׃ אֵלֶ֣יךָ יְהֹוָ֣ה אֶקְרָ֑א וְאֶל־אֲ֝דֹנָ֗י אֶתְחַנָּֽן׃ מַה־בֶּ֥צַע בְּדָמִי֮ בְּרִדְתִּ֢י אֶ֫ל שָׁ֥חַת הֲיוֹדְךָ֥ עָפָ֑ר הֲיַגִּ֥יד אֲמִתֶּֽךָ׃ שְׁמַע־יְהֹוָ֥ה וְחׇנֵּ֑נִי יְ֝הֹוָ֗ה הֱֽיֵה־עֹזֵ֥ר לִֽי׃ הָפַ֣כְתָּ מִסְפְּדִי֮ לְמָח֢וֹל לִ֥י פִּתַּ֥חְתָּ שַׂקִּ֑י וַֽתְּאַזְּרֵ֥נִי שִׂמְחָֽה׃ לְמַ֤עַן ׀ יְזַמֶּרְךָ֣ כָ֭בוֹד וְלֹ֣א יִדֹּ֑ם יְהֹוָ֥ה אֱ֝לֹהַ֗י לְעוֹלָ֥ם אוֹדֶֽךָּ׃
 
 
-Mizmóhr (Tehilim 30:1-2) Shir-Chanukkat Habáyit L'Dávid. Arómimchah Yehováh Ki Dillitani Velo Simachta Oyevai Li. Yehováh Elohai Shivati Eilecha Vatirpafeni. Yehováh Heélita Min-Sheol Nafshi Chiyiytani MiYordei-Bor. Zamru L'Yehováh Chasidav Vehodú L'Zécher Kodsho. Ki Réga B'Apo Chayim BiRtzonó Va'erev Yalin Bechi Velaboker Rinah. Va'ani Amarti Beshalvi Bal Emot Le'olam. Yehováh BiRtzoncha He'amadatah Lehari'i Oz Histarta Panecha Hayiti Nivhal. Eilecha Yehováh Ekra Ve'el-Adonai Etchanan. Mah Betza B'Dami Beridti El Shachat Hahodcha Afár Hahagid Amittecha. Shema-Yehováh VeChaneni Yehováh Heyeh-Ozer Li. Hafachta Mispedi Lemachol Li Fitcha Sakki Vate'azréni Simchah. LeMa'an Yezammercha Kavod Veló Yiddom Yehováh Elohai Le'olam Odecha.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 21
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/21](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/21)
 
 
 בתענית אסתר ובפורים אומרים
-
-
-No jejum de Ester e em Purim dizem:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 22
@@ -4614,18 +3978,12 @@ No jejum de Ester e em Purim dizem:
 לַ֭מְנַצֵּחַ (תהילים כ״ב:א׳-ב׳) עַל־אַיֶּ֥לֶת הַשַּׁ֗חַר מִזְמ֥וֹר לְדָוִֽד׃ אֵלִ֣י אֵ֭לִי לָמָ֣ה עֲזַבְתָּ֑נִי רָח֥וֹק מִֽ֝ישׁוּעָתִ֗י דִּבְרֵ֥י שַׁאֲגָתִֽי׃ אֱֽלֹהַ֗י אֶקְרָ֣א י֭וֹמָם וְלֹ֣א תַעֲנֶ֑ה וְ֝לַ֗יְלָה וְֽלֹא־דֻֽמִיָּ֥ה לִֽי׃ וְאַתָּ֥ה קָד֑וֹשׁ י֝וֹשֵׁ֗ב תְּהִלּ֥וֹת יִשְׂרָאֵֽל׃ בְּ֭ךָ בָּטְח֣וּ אֲבֹתֵ֑ינוּ בָּ֝טְח֗וּ וַֽתְּפַלְּטֵֽמוֹ׃ אֵלֶ֣יךָ זָעֲק֣וּ וְנִמְלָ֑טוּ בְּךָ֖ בָטְח֣וּ וְלֹא־בֽוֹשׁוּ׃ וְאָנֹכִ֣י תוֹלַ֣עַת וְלֹא־אִ֑ישׁ חֶרְפַּ֥ת אָ֝דָ֗ם וּבְז֥וּי עָֽם׃ כׇּל־רֹ֭אַי יַלְעִ֣גוּ לִ֑י יַפְטִ֥ירוּ בְ֝שָׂפָ֗ה יָנִ֥יעוּ רֹֽאשׁ׃ גֹּ֣ל אֶל־יְהֹוָ֣ה יְפַלְּטֵ֑הוּ יַ֝צִּילֵ֗הוּ כִּ֘י חָ֥פֵֽץ בּֽוֹ׃ כִּֽי־אַתָּ֣ה גֹחִ֣י מִבָּ֑טֶן מַ֝בְטִיחִ֗י עַל־שְׁדֵ֥י אִמִּֽי׃ עָ֭לֶיךָ הׇשְׁלַ֣כְתִּי מֵרָ֑חֶם מִבֶּ֥טֶן אִ֝מִּ֗י אֵ֣לִי אָֽתָּה׃ אַל־תִּרְחַ֣ק מִ֭מֶּנִּי כִּי־צָרָ֣ה קְרוֹבָ֑ה כִּי־אֵ֥ין עוֹזֵֽר׃ סְ֭בָבוּנִי פָּרִ֣ים רַבִּ֑ים אַבִּירֵ֖י בָשָׁ֣ן כִּתְּרֽוּנִי׃ פָּצ֣וּ עָלַ֣י פִּיהֶ֑ם אַ֝רְיֵ֗ה טֹרֵ֥ף וְשֹׁאֵֽג׃ כַּמַּ֥יִם נִשְׁפַּכְתִּי֮ וְהִתְפָּֽרְד֗וּ כׇּֽל־עַצְמ֫וֹתָ֥י הָיָ֣ה לִ֭בִּי כַּדּוֹנָ֑ג נָ֝מֵ֗ס בְּת֣וֹךְ מֵעָֽי׃ יָ֘בֵ֤שׁ כַּחֶ֨רֶשׂ ׀ כֹּחִ֗י וּ֭לְשׁוֹנִי מֻדְבָּ֣ק מַלְקוֹחָ֑י וְֽלַעֲפַר־מָ֥וֶת תִּשְׁפְּתֵֽנִי׃ כִּ֥י סְבָב֗וּנִי כְּלָ֫בִ֥ים עֲדַ֣ת מְ֭רֵעִים הִקִּיפ֑וּנִי כָּ֝אֲרִ֗י יָדַ֥י וְרַגְלָֽי׃ אֲסַפֵּ֥ר כׇּל־עַצְמוֹתָ֑י הֵ֥מָּה יַ֝בִּ֗יטוּ יִרְאוּ־בִֽי׃ יְחַלְּק֣וּ בְגָדַ֣י לָהֶ֑ם וְעַל־לְ֝בוּשִׁ֗י יַפִּ֥ילוּ גוֹרָֽל׃ וְאַתָּ֣ה יְ֭הֹוָה אַל־תִּרְחָ֑ק אֱ֝יָלוּתִ֗י לְעֶזְרָ֥תִי חֽוּשָׁה׃ הַצִּ֣ילָה מֵחֶ֣רֶב נַפְשִׁ֑י מִיַּד־כֶּ֝֗לֶב יְחִידָתִֽי׃ ה֭וֹשִׁיעֵנִי מִפִּ֣י אַרְיֵ֑ה וּמִקַּרְנֵ֖י רֵמִ֣ים עֲנִיתָֽנִי׃ אֲסַפְּרָ֣ה שִׁמְךָ֣ לְאֶחָ֑י בְּת֖וֹךְ קָהָ֣ל אֲהַלְלֶֽךָּ׃ יִרְאֵ֤י יְהֹוָ֨ה ׀ הַֽלְל֗וּהוּ כׇּל־זֶ֣רַע יַעֲקֹ֣ב כַּבְּד֑וּהוּ וְג֥וּרוּ מִ֝מֶּ֗נּוּ כׇּל־זֶ֥רַע יִשְׂרָאֵֽל׃ כִּ֤י לֹֽא־בָזָ֨ה וְלֹ֪א שִׁקַּ֡ץ עֱנ֬וּת עָנִ֗י וְלֹא־הִסְתִּ֣יר פָּנָ֣יו מִמֶּ֑נּוּ וּֽבְשַׁוְּע֖וֹ אֵלָ֣יו שָׁמֵֽעַ׃ מֵ֥אִתְּךָ֗ תְּֽהִלָּ֫תִ֥י בְּקָהָ֥ל רָ֑ב נְדָרַ֥י אֲ֝שַׁלֵּ֗ם נֶ֣גֶד יְרֵאָֽיו׃ יֹאכְל֬וּ עֲנָוִ֨ים ׀ וְיִשְׂבָּ֗עוּ יְהַֽלְל֣וּ יְ֭הֹוָה דֹּ֣רְשָׁ֑יו יְחִ֖י לְבַבְכֶ֣ם לָעַֽד׃ יִזְכְּר֤וּ ׀ וְיָשֻׁ֣בוּ אֶל־יְ֭הֹוָה כׇּל־אַפְסֵי־אָ֑רֶץ וְיִֽשְׁתַּחֲו֥וּ לְ֝פָנֶ֗יךָ כׇּֽל־מִשְׁפְּח֥וֹת גּוֹיִֽם׃ כִּ֣י לַ֭יהֹוָה הַמְּלוּכָ֑ה וּ֝מֹשֵׁ֗ל בַּגּוֹיִֽם׃ אָכְל֬וּ וַיִּֽשְׁתַּחֲו֨וּ ׀ כׇּֽל־דִּשְׁנֵי־אֶ֗רֶץ לְפָנָ֣יו יִ֭כְרְעוּ כׇּל־יוֹרְדֵ֣י עָפָ֑ר וְ֝נַפְשׁ֗וֹ לֹ֣א חִיָּֽה׃ זֶ֥רַע יַֽעַבְדֶ֑נּוּ יְסֻפַּ֖ר לַֽאדֹנָ֣י לַדּֽוֹר׃ יָ֭בֹאוּ וְיַגִּ֣ידוּ צִדְקָת֑וֹ לְעַ֥ם נ֝וֹלָ֗ד כִּ֣י עָשָֽׂה׃
 
 
-Lamnatseach (Tehilim 22:1-2) Al Ayeylet Hashachar Mizmor Ledavid. Eli Eli Lamah Azavtaní Rachok Mishuati Divrei Shaagati. Elohai Ekra Yomam Veló Taane Veleyla Veló Dumiyá Li. Veatah Kadosh Yoshév Tehilot Yisrael. Becha Vat'chu Avoteinu Vat'chu Vatefalteimo. Eleicha Zaaku Venimlatu Becha Vat'chu Veló Voshu. Veanchi Tolat Veló Ish Cherpat Adam Uvezi Am. Kol Roai Yalagú Li Yaptiru Vesafa Yaníu Rosh. Gol El Adonai Yifalteihu Yatzileihu Ki Chafetz Bo. Ki Atah Gochi Mibaten Mavtiachi Al Shedei Imi. Aleycha Hashlachtí Merachem Mibeten Imi Eli Atah. Al Tirkhak Mimeni Ki Tzarah Kerovah Ki Ein Ozeir. Sevavuni Parim Rabim Abirei Bashan Kitreuini. Patzu Alay Pihem Arye Toref Veshaeg. Kamayim Nishpachtí Vehitparedu Chol Atzmotai Hayah Libi Chadonag Namess Betoch Mei. Yavesh Kacheres Kochi Uleshoni Mudbak Malkochoi Velagafor mavet Tispeteni. Ki Sevavuni Kelavim Adat Mereim Hikifuni Kaari Yadi Veraglai. Asaper Col Atzmotai Hemmah Yabitú Yiru Bi. Yechallelu Vegadai Lahem Veal Levushí Yafillu Gorol. Veatah Adonai Al Tirchak Eyeluti Leezratí Chusha. Hatzila Mecherev Nafshi Miyad Kelev Yechidati. Hoshieini Mipi Arye Ume Karnéi Reim Anitani. Asaper Shimcha Leechái Betoch Kahal Ahallecha. Yirei Adonai Haleluhu Col Zerua Yaakov Kabedu Hu Veguru Mimenú Col Zerua Yisrael. Ki Lo Bazah Veló Shikatz Enut Ani Veló Histir Panav Mimenu Uveshavu Eilav Shamá. Meiitcha Tehilati Bekahal Rav Nedarai Ashaleim Neged Yereav. Yochelu Anavim Veyisbeu Yehalelu Adonai Dorshav Yechi Levavechem Laad. Yizkeru Veyashuvu El Adonai Col Afsei Aretz Veyishtachavu Lefanecha Col Mishpechot Goyim. Ki Ladonai Hameluchah Umóshel Bagoyim. Achlu Vayishtachu Col Dishnei Aretz Lefanav Yichreu Col Yordéi Afar Venafsho Lo Chiya. Zerua Yaavdenú Yesufar Laadonai Ladór. Yavo'u Veyagidu Tzidkato Leam Nolad Ki Asah.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 23
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/23](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/23)
 
 
 בשבעה עשר בתמוז אומרים
-
-
-No dia dezessete de Tammuz, dizemos:
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 24
@@ -4636,9 +3994,6 @@ No dia dezessete de Tammuz, dizemos:
 מִזְמ֗וֹר (תהילים ע״ט:א׳) לְאָ֫סָ֥ף אֱֽלֹהִ֡ים בָּ֤אוּ גוֹיִ֨ם ׀ בְּֽנַחֲלָתֶ֗ךָ טִ֭מְּאוּ אֶת־הֵיכַ֣ל קׇדְשֶׁ֑ךָ שָׂ֖מוּ אֶת־יְרֽוּשָׁלַ֣‍ִם לְעִיִּֽים׃ נָתְנ֡וּ אֶת־נִבְלַ֬ת עֲבָדֶ֗יךָ מַ֭אֲכָל לְע֣וֹף הַשָּׁמָ֑יִם בְּשַׂ֥ר חֲ֝סִידֶ֗יךָ לְחַיְתוֹ־אָֽרֶץ׃ שָׁפְכ֬וּ דָמָ֨ם ׀ כַּמַּ֗יִם סְֽבִ֘יב֤וֹת יְֽרוּשָׁלָ֗‍ִם וְאֵ֣ין קוֹבֵֽר׃ הָיִ֣ינוּ חֶ֭רְפָּה לִשְׁכֵנֵ֑ינוּ לַ֥עַג וָ֝קֶ֗לֶס לִסְבִיבוֹתֵֽינוּ׃ עַד־מָ֣ה יְ֭הֹוָה תֶּאֱנַ֣ף לָנֶ֑צַח תִּבְעַ֥ר כְּמוֹ־אֵ֗֝שׁ קִנְאָתֶֽךָ׃ שְׁפֹ֤ךְ חֲמָתְךָ֗ אֶֽל־הַגּוֹיִם֮ אֲשֶׁ֢ר לֹא־יְדָ֫ע֥וּךָ וְעַ֥ל מַמְלָכ֑וֹת אֲשֶׁ֥ר בְּ֝שִׁמְךָ֗ לֹ֣א קָרָֽאוּ׃ כִּ֭י אָכַ֣ל אֶֽת־יַעֲקֹ֑ב וְֽאֶת־נָוֵ֥הוּ הֵשַֽׁמּוּ׃ אַֽל־תִּזְכׇּר־לָנוּ֮ עֲוֺנֹ֢ת רִאשֹׁ֫נִ֥ים מַ֭הֵר יְקַדְּמ֣וּנוּ רַחֲמֶ֑יךָ כִּ֖י דַלּ֣וֹנוּ מְאֹֽד׃ עׇזְרֵ֤נוּ ׀ אֱלֹ֘הֵ֤י יִשְׁעֵ֗נוּ עַֽל־דְּבַ֥ר כְּבֽוֹד־שְׁמֶ֑ךָ וְהַצִּילֵ֥נוּ וְכַפֵּ֥ר עַל־חַ֝טֹּאתֵ֗ינוּ לְמַ֣עַן שְׁמֶֽךָ׃ לָ֤מָּה ׀ יֹאמְר֣וּ הַגּוֹיִם֮ אַיֵּ֢ה אֱֽלֹהֵ֫יהֶ֥ם יִוָּדַ֣ע בַּגֹּיִ֣ים לְעֵינֵ֑ינוּ נִ֝קְמַ֗ת דַּֽם־עֲבָדֶ֥יךָ הַשָּׁפֽוּךְ׃ תָּ֤ב֣וֹא לְפָנֶיךָ֮ אֶנְקַ֢ת אָ֫סִ֥יר כְּגֹ֥דֶל זְרוֹעֲךָ֑ ה֝וֹתֵ֗ר בְּנֵ֣י תְמוּתָֽה׃ וְהָ֘שֵׁ֤ב לִשְׁכֵנֵ֣ינוּ שִׁ֭בְעָתַיִם אֶל־חֵיקָ֑ם חֶרְפָּ֘תָ֤ם אֲשֶׁ֖ר חֵרְפ֣וּךָ אֲדֹנָֽי׃ וַאֲנַ֤חְנוּ עַמְּךָ֨ ׀ וְצֹ֥אן מַרְעִיתֶךָ֮ נ֤וֹדֶ֥ה לְּךָ֗ לְע֫וֹלָ֥ם לְד֥וֹר וָדֹ֑ר נְ֝סַפֵּ֗ר תְּהִלָּתֶֽךָ׃
 
 
-Mizmor (Tehilim 79:1) LeAsaf Elohim Ba'u Goyim BeNachalatecha Tim'u Et Heichal Kodsh'cha Samu Et Yerushalayim Le'Iyim. Natnu Et Nevlat Avadecha Ma'achal Le'Oaf HaShamayim Besar Chasidecha LeChayatoh Aretz. Shafchu Damam KaMayim Sevivot Yerushalayim VeEin Koveir. Hayinu Cherpat LiShecheneinu La'ag VaKheles LiSvivoteinu. Ad Matai Yudahovah Te'enaf Lanetzach Tiva'ar KeMo Esh Kin'atcha. Shfoch Chamatcha El Hagoyim Asher Lo Yeda'ucha Ve'al Mam'lachot Asher BeShimcha Lo Karau. Ki Achal Et Ya'akov Ve'et Nav'hu Heshamu. Al Tizkor Lanu Avonot Rishonim Maher Yekadmuna Rachamecha Ki Dalnu Me'od. Oznenu Elohei Yishe'einu Al Devar Chevod Shimcha VeHatzileinu VeChapeir Al Chatot'einu LeMa'an Shimcha. Lamah Yomru Hagoyim Ayeh Eloheihem Yivadah Bagoyim LeEineinu Nikmat Dam Avadecha Hashafuch. Tavo Lefanecha Enkat Asir KeGodel Zero'a'cha Hoter Bnei Temutah. VeHashev LiShecheneinu Shiv'atayim El Cheikam Cherpatam Asher Cherfu'cha Adonai. VaAnachnu Ammecha VeTzon Mar'itecha Nodeh Lach Le'Olam Ledor VaDor Nesaper Tehilatecha.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 25
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/25](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/25)
@@ -4647,18 +4002,12 @@ Mizmor (Tehilim 79:1) LeAsaf Elohim Ba'u Goyim BeNachalatecha Tim'u Et Heichal K
 בבית האבל אומרים
 
 
-Na casa do enlutado dizem:
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 26
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/26](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/26)
 
 
 לַמְנַצֵּ֬חַ ׀ (תהילים מ״ט:א׳-ג׳) לִבְנֵי־קֹ֬רַח מִזְמֽוֹר׃ שִׁמְעוּ־זֹ֭את כׇּל־הָעַמִּ֑ים הַ֝אֲזִ֗ינוּ כׇּל־יֹ֥שְׁבֵי חָֽלֶד׃ גַּם־בְּנֵ֣י אָ֭דָם גַּם־בְּנֵי־אִ֑ישׁ יַ֗֝חַד עָשִׁ֥יר וְאֶבְיֽוֹן׃ פִּ֭י יְדַבֵּ֣ר חׇכְמ֑וֹת וְהָג֖וּת לִבִּ֣י תְבוּנֽוֹת׃ אַטֶּ֣ה לְמָשָׁ֣ל אׇזְנִ֑י אֶפְתַּ֥ח בְּ֝כִנּ֗וֹר חִידָתִֽי׃ לָ֣מָּה אִ֭ירָא בִּ֣ימֵי רָ֑ע עֲוֺ֖ן עֲקֵבַ֣י יְסוּבֵּֽנִי׃ הַבֹּטְחִ֥ים עַל־חֵילָ֑ם וּבְרֹ֥ב עׇ֝שְׁרָ֗ם יִתְהַלָּֽלוּ׃ אָ֗ח לֹא־פָדֹ֣ה יִפְדֶּ֣ה אִ֑ישׁ לֹא־יִתֵּ֖ן לֵאלֹהִ֣ים כׇּפְרֽוֹ׃ וְ֭יֵקַר פִּדְי֥וֹן נַפְשָׁ֗ם וְחָדַ֥ל לְעוֹלָֽם׃ וִיחִי־ע֥וֹד לָנֶ֑צַח לֹ֖א יִרְאֶ֣ה הַשָּֽׁחַת׃ כִּ֤י יִרְאֶ֨ה ׀ חֲכָ֘מִ֤ים יָמ֗וּתוּ יַ֤חַד כְּסִ֣יל וָבַ֣עַר יֹאבֵ֑דוּ וְעָזְב֖וּ לַאֲחֵרִ֣ים חֵילָֽם׃ קִרְבָּ֤ם בָּתֵּ֨ימוֹ ׀ לְֽעוֹלָ֗ם מִ֭שְׁכְּנֹתָם לְד֣וֹר וָדֹ֑ר קָרְא֥וּ בִ֝שְׁמוֹתָ֗ם עֲלֵ֣י אֲדָמֽוֹת׃ וְאָדָ֣ם בִּ֭יקָר בַּל־יָלִ֑ין נִמְשַׁ֖ל כַּבְּהֵמ֣וֹת נִדְמֽוּ׃ זֶ֣ה דַ֭רְכָּם כֵּ֣סֶל לָ֑מוֹ וְאַחֲרֵיהֶ֓ם ׀ בְּפִיהֶ֖ם יִרְצ֣וּ סֶֽלָה׃ כַּצֹּ֤אן ׀ לִ֥שְׁא֣וֹל שַׁתּוּ֮ מָ֤וֶת יִ֫רְעֵ֥ם וַיִּרְדּ֘וּ בָ֤ם יְשָׁרִ֨ים ׀ לַבֹּ֗קֶר וצירם [וְ֭צוּרָם] לְבַלּ֥וֹת שְׁא֗וֹל מִזְּבֻ֥ל לֽוֹ׃ אַךְ־אֱלֹהִ֗ים יִפְדֶּ֣ה נַ֭פְשִׁי מִֽיַּד־שְׁא֑וֹל כִּ֖י יִקָּחֵ֣נִי סֶֽלָה׃ אַל־תִּ֭ירָא כִּֽי־יַעֲשִׁ֣ר אִ֑ישׁ כִּי־יִ֝רְבֶּ֗ה כְּב֣וֹד בֵּיתֽוֹ׃ כִּ֤י לֹ֣א בְ֭מוֹתוֹ יִקַּ֣ח הַכֹּ֑ל לֹֽא־יֵרֵ֖ד אַחֲרָ֣יו כְּבוֹדֽוֹ׃ כִּֽי־נַ֭פְשׁוֹ בְּחַיָּ֣יו יְבָרֵ֑ךְ וְ֝יוֹדֻ֗ךָ כִּי־תֵיטִ֥יב לָֽךְ׃ תָּ֭בוֹא עַד־דּ֣וֹר אֲבוֹתָ֑יו עַד־נֵ֗֝צַח לֹ֣א יִרְאוּ־אֽוֹר׃ אָדָ֣ם בִּ֭יקָר וְלֹ֣א יָבִ֑ין נִמְשַׁ֖ל כַּבְּהֵמ֣וֹת נִדְמֽוּ׃
-
-
-Lamnatseaḥ | (Tehilim 49:1-3) Livnei Korach Mizmor. Shime'u Zot Kol Ha'amim Ha'azinu Kol Yoshevei Chaled. Gam Bnei Adam Gam Bnei Ish Yachad Ashir Ve'evyon. Pi Yedaber Chochmot Ve'hagut Libi Tevunot. Atah Lemashal Ozni Eftach Bechinor Chidati. Lamah Ira Bimei Ra Avon Akevai Yesuveni. Habotchim Al Cheilam Uverov Osheram Yit'hallelu. Ach Lo Fado Yifdeh Ish Lo Yiten Leilohim Kforo. Ve'yekar Pidyon Nafsham Ve'chadal Le'olam. Vi'chi Od Lanetzach Lo Yireh Hashachat. Ki Yireh Chachamim Yamutu Yachad Kesil Vavaer Yovedu Ve'azvu Le'acherim Cheilam. Kirbam Bateihem Le'olam Mishchenotam Ledor Vador Kar'u Bishmotam Al Adamot. Ve'adam Biykar Bal Yalin Nimshal Kabehemot Nedmu. Zeh Darkam Kesel Lamo Ve'achareihem Be'fihem Yirtzu Selah. Katzon Lish'eol Shatu Mavet Yir'em Vayirdu Vam Yesharim Laboker Vetzirim [Ve'tzuram] Levalot Sheol Miz'evul Lo. Ach Elohim Yifdeh Nafshi Miyad Sheol Ki Yikacheini Selah. Al Tira Ki Ya'asir Ish Ki Yirbeh Kevod Beito. Ki Lo Bemoto Yikach Hakol Lo Yered Acharei Kevodo. Ki Nafsho Be'chayav Yevarech Ve'yoduca Ki Teitiv Lach. Tavo Ad Dor Avotav Ad Netzach Lo Yir'u Or. Adam Biykar Ve'lo Yavin Nimshal Kabehemot Nedmu.
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 27
@@ -4670,18 +4019,12 @@ Lamnatseaḥ | (Tehilim 49:1-3) Livnei Korach Mizmor. Shime'u Zot Kol Ha'amim Ha
 וּתְשׁוּעַ֣ת צַ֭דִּיקִים מֵיְהֹוָ֑ה מָ֝עוּזָּ֗ם בְּעֵ֣ת צָרָֽה׃ וַ֥יַּעְזְרֵ֥ם יְהֹוָ֗ה וַֽיְפַ֫לְּטֵ֥ם יְפַלְּטֵ֣ם מֵ֭רְשָׁעִים וְיוֹשִׁיעֵ֑ם כִּי־חָ֥סוּ בֽוֹ׃
 
 
-E há quem acrescente: Uteshu'at Tzadikim MeiAdonai Ma'ozam Be'et Tzarah. Vay'azeirem Adonai Vayefalletem Yefalletam Mereshaim Ve'yoshia'eim Ki Chasu Vo.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 28
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/28](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/28)
 
 
 ואומרים קדיש "יהא שלמא"
-
-
-E recitam o Kaddish "Yehê Shlammá".
 
 
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 29
@@ -4692,9 +4035,6 @@ E recitam o Kaddish "Yehê Shlammá".
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Yitgadal Ve'yitkadash Shmei Raba. [Amein] Be'alma Di Vra, Kir'utei, Ve'yamlich Malchutei, Ve'yatzmach Purkanei, Vi'karav Meshichei. [Amein] Be'chaiyeichon U've'yomeichon U've'chaiyei Dechol Beit Yisra'el, Ba'agala Uvizman Kariv, Ve'imru Amein. [Amein] Yehê Shmei Raba Mevarach Le'alam Ule'almei Almaya Yitbarach. Ve'yishtabach. Ve'yitpa'ar. Ve'yitromam. Ve'yitnasei. Ve'yithadar. Ve'yit'aleh. Ve'yithalal Shmei De'kudsha, Bric Hu. [Amein] Le'ela Min Kol Birkhata Shirata, Tushb'chata Ve'nechemata, Da'amiran Be'alma, Ve'imru Amein. [Amein].
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Song of the Day 30
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/30](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Song%20of%20the%20Day/r/30)
@@ -4702,9 +4042,6 @@ Yitgadal Ve'yitkadash Shmei Raba. [Amein] Be'alma Di Vra, Kir'utei, Ve'yamlich M
 
 **יְהֵא** שְׁלָמָא רַבָּא מִן שְׁמַיָּא. חַיִּים וְשָׂבָע וִישׁוּעָה וְנֶחָמָה. וְשֵׁיזָבָא וּרְפוּאָה וּגְאוּלָה וּסְלִיחָה וְכַפָּרָה וְרֶוַח וְהַצָּלָה לָנוּ וּלְכָל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. [אָמֵן]
 **עוֹשֶׂה** שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. [אָמֵן]
-
-
-Yehê Shlâmâ Rabbâ Min Shemayyâ. Chayyim VeSavâ VeYishuâh VeNechâmâ. VeShizavâ URefuâh UGeulâh USlichâh VeChaparâh VeRevach VeHatzalâh Lânou ULeChol Amo Yisrâêl. VeImru Amên. [Amên]. Osseh Shalôm Bimromâyv. Hu VeRachamayv Yaaseh Shalôm Aleinu VeAl Kol Amo Yisrâêl. VeImru Amên. [Amên]
 
 
 
@@ -4962,9 +4299,6 @@ Therefor, we will hope to You L·rd, our G·d to see speedily the glory of Your 
 וּבְתוֹרָתְךָ יְהֹוָה אֱלֹהֵינוּ כָּתוּב לֵּאמֹר. שְׁמַ֖ע יִשְׂרָאֵ֑ל יְהֹוָ֥ה אֱלֹהֵ֖ינוּ יְהֹוָ֥ה ׀ אֶחָֽד׃
 
 
-Uv'Toratecha Adonai Eloheinu catuv lêmor: Sh'ma Yisra'el, Adonai Eloheinu, Adonai Echad.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Alenu 5
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Alenu/r/5](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Alenu/r/5)
@@ -4973,18 +4307,12 @@ Uv'Toratecha Adonai Eloheinu catuv lêmor: Sh'ma Yisra'el, Adonai Eloheinu, Adon
 וַיֹּאמֶר֩ אִם־שָׁמ֨וֹעַ תִּשְׁמַ֜ע לְק֣וֹל ׀ יְהֹוָ֣ה אֱלֹהֶ֗יךָ וְהַיָּשָׁ֤ר בְּעֵינָיו֙ תַּעֲשֶׂ֔ה וְהַֽאֲזַנְתָּ֙ לְמִצְוֺתָ֔יו וְשָׁמַרְתָּ֖ כָּל־חֻקָּ֑יו כָּֽל־הַמַּֽחֲלָ֞ה אֲשֶׁר־שַׂ֤מְתִּי בְמִצְרַ֙יִם֙ לֹא־אָשִׂ֣ים עָלֶ֔יךָ כִּ֛י אֲנִ֥י יְהֹוָ֖ה רֹפְאֶֽךָ׃ עֵץ־חַיִּ֣ים הִ֭יא לַמַּחֲזִיקִ֣ים בָּ֑הּ וְֽתֹמְכֶ֥יהָ מְאֻשָּֽׁר׃ דְּרָכֶ֥יהָ דַרְכֵי־נֹ֑עַם וְֽכָל־נְתִ֖יבוֹתֶ֣יהָ שָׁלֽוֹם׃ מִגְדַּל־עֹ֭ז שֵׁ֣ם יְהֹוָ֑ה בּֽוֹ־יָר֖וּץ צַדִּ֣יק וְנִשְׂגָּֽב׃ כִּי־בִ֭י יִרְבּ֣וּ יָמֶ֑יךָ וְיוֹסִ֥יפוּ לְּ֝ךָ֗ שְׁנ֣וֹת חַיִּֽים׃
 
 
-Vayomer im shamoa tishma l'kol Adonai Elohecha v'hayashar b'einav ta'aseh v'ha'azanta l'mitzvotav v'shamarta col chukav col hamachalah asher samti b'Mitzrayim lo asim alecha ki ani Adonai rofecha. Etz chayim hi lamachazikim ba v'tomcheha meushar. Darcheihu darchei no'am v'chol netivoteha shalom. Migdal oz shem Adonai bo yarutz tzadik v'nissagav. Ki vi yirbu yamecha v'yosifu lecha shnot chayim.
-
-
 ###### Siddur Edot HaMizrach, Weekday Shacharit, Alenu 6
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Alenu/r/6](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Shacharit,_Alenu/r/6)
 
 
 לְדָוִ֨ד ׀ (תהילים כ״ז:א׳-ב׳) יְהֹוָ֤ה ׀ אוֹרִ֣י וְ֭יִשְׁעִי מִמִּ֣י אִירָ֑א יְהֹוָ֥ה מָֽעוֹז־חַ֝יַּ֗י מִמִּ֥י אֶפְחָֽד׃ בִּקְרֹ֤ב עָלַ֨י ׀ מְרֵעִים֮ לֶאֱכֹ֪ל אֶת־בְּשָׂ֫רִ֥י צָרַ֣י וְאֹיְבַ֣י לִ֑י הֵ֖מָּה כָשְׁל֣וּ וְנָפָֽלוּ׃ אִם־תַּחֲנֶ֬ה עָלַ֨י ׀ מַחֲנֶה֮ לֹֽא־יִירָ֪א לִ֫בִּ֥י אִם־תָּק֣וּם עָ֭לַי מִלְחָמָ֑ה בְּ֝זֹ֗את אֲנִ֣י בוֹטֵֽחַ׃ אַחַ֤ת ׀ שָׁאַ֣לְתִּי מֵֽאֵת־יְהֹוָה֮ אוֹתָ֪הּ אֲבַ֫קֵּ֥שׁ שִׁבְתִּ֣י בְּבֵית־יְ֭הֹוָה כָּל־יְמֵ֣י חַיַּ֑י לַחֲז֥וֹת בְּנֹֽעַם־יְ֝הֹוָ֗ה וּלְבַקֵּ֥ר בְּהֵיכָלֽוֹ׃ כִּ֤י יִצְפְּנֵ֨נִי ׀ בְּסֻכֹּה֮ בְּי֪וֹם רָ֫עָ֥ה יַ֭סְתִּרֵנִי בְּסֵ֣תֶר אָהֳל֑וֹ בְּ֝צ֗וּר יְרוֹמְמֵֽנִי׃ וְעַתָּ֨ה יָר֪וּם רֹאשִׁ֡י עַ֤ל אֹֽיְבַ֬י סְֽבִיבוֹתַ֗י וְאֶזְבְּחָ֣ה בְ֭אָהֳלוֹ זִבְחֵ֣י תְרוּעָ֑ה אָשִׁ֥ירָה וַ֝אֲזַמְּרָ֗ה לַיהֹוָֽה׃ שְׁמַע־יְהֹוָ֖ה קוֹלִ֥י אֶקְרָ֗א וְחָנֵּ֥נִי וַעֲנֵֽנִי׃ לְךָ֤ ׀ אָמַ֣ר לִ֭בִּי בַּקְּשׁ֣וּ פָנָ֑י אֶת־פָּנֶ֖יךָ יְהֹוָ֣ה אֲבַקֵּֽשׁ׃ אַל־תַּסְתֵּ֬ר פָּנֶ֨יךָ ׀ מִמֶּנִּי֮ אַֽל־תַּט־בְּאַ֗ף עַ֫בְדֶּ֥ךָ עֶזְרָתִ֥י הָיִ֑יתָ אַֽל־תִּטְּשֵׁ֥נִי וְאַל־תַּֽ֝עַזְבֵ֗נִי אֱלֹהֵ֥י יִשְׁעִֽי׃ כִּי־אָבִ֣י וְאִמִּ֣י עֲזָב֑וּנִי וַֽיהֹוָ֣ה יַֽאַסְפֵֽנִי׃ ה֤וֹרֵ֥נִי יְהֹוָ֗ה דַּ֫רְכֶּ֥ךָ וּ֭נְחֵנִי בְּאֹ֣רַח מִישׁ֑וֹר לְ֝מַ֗עַן שׁוֹרְרָֽי׃ אַֽל־תִּ֭תְּנֵנִי בְּנֶ֣פֶשׁ צָרָ֑י כִּ֥י קָֽמוּ־בִ֥י עֵֽדֵי־שֶׁ֝֗קֶר וִיפֵ֥חַ חָמָֽס׃ לוּלֵ֗א הֶ֭אֱמַנְתִּי לִרְא֥וֹת בְּֽטוּב־יְהֹוָ֗ה בְּאֶ֣רֶץ חַיִּֽים׃ קַוֵּ֗ה אֶל־יְהֹ֫וָ֥ה חֲ֭זַק וְיַאֲמֵ֣ץ לִבֶּ֑ךָ וְ֝קַוֵּ֗ה אֶל־יְהֹוָֽה׃
-
-
-L'David (Tehillim 27:1-2): Adonai ori v'yish'i mimmi ira, Adonai ma'oz chayai mimmi efchad. Bikrov alai m're'im l'echol et basari tzarai v'oivei li hemah cashlu v'nafalu. Im tachaneh alai machaneh lo yira libi im takum alai milchamah bezot ani votach. Achat shaalti mei'eit Adonai otah avakesh shivti b'veit Adonai col yemei chayai lachazot b'no'am Adonai ul'vaker b'heichalo. Ki yitzpeneini b'sukkah b'yom ra'ah yastireini b'seter ohalo b'tzur yerommeneini. V'atah yarum roshi al oivai svivotai v'ezb'cha b'oholo zivchei teru'ah ashira va'azam'rah laAdonai. Sh'ma Adonai koli ekra v'chaneni va'aneini. Lecha amar libi bakshu fanai et panecha Adonai avakesh. Al tastir panecha mimeni al tat ba'af avdecha ezrati hayita al tit'sheni v'al ta'azveni Elohei yish'i. Ki avi v'imi azavuni v'Adonai ya'aspeni. Horeini Adonai darkecha u'nechenu b'orach mishor l'ma'an shorerai. Al titteni benefesh tzarai ki kamu bi edei sheker vipeach chamas. Lule he'emanti lir'ot b'tov Adonai b'eretz chayim. Kave el Adonai chazak v'ya'ametz libecha v'kave el Adonai.
 
 
 
@@ -5037,18 +4365,12 @@ I believe with perfect faith the 13 principles of the Holy Torah: 1. That the Ho
 **עשר זכירות**
 
 
-Esrei Zechirot (Dez Lembranças).
-
-
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 2
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/2](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/2)
 
 
 לְשֵׁם יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּהּ, הֲרֵי אֲנִי מְקַיֵּם מִצְוַת עֶשֶׂר זְכִירוֹת שֶׁחַיָּב כָּל־אָדָם לִזְכֹּר בְּכָל־יוֹם, וְאֵלּוּ הֵם: א יְצִיאַת מִצְרַיִם, ב וְהַשַּׁבָּת, ג וְהַמָּן, ד וּמַעֲשֵׂה עֲמָלֵק, ה וּמַעֲמַד הַר סִינַי, ו וּמַה־שֶּׁהִקְצִיפוּ אֲבוֹתֵינוּ לְהַקָּדוֹשׁ בָּרוּךְ הוּא בַּמִּדְבָּר וּבִפְרָט בָּעֵגֶל, ז וּמַה־שֶּׁיָּעֲצוּ בָלָק וּבִלְעָם לַעֲשׂוֹת לַאֲבוֹתֵינוּ לְמַ֕עַן דַּ֖עַת צִדְק֥וֹת יְהֹוָֽה, ח וּמַעֲשֵׂה מִרְיָם הַנְּבִיאָה, ט וּמִצְוַת וְזָֽכַרְתָּ֙ אֶת־יְהֹוָ֣ה אֱלֹהֶ֔יךָ כִּ֣י ה֗וּא הַנֹּתֵ֥ן לְךָ֛ כֹּ֖חַ לַעֲשׂ֣וֹת חָ֑יִל, י וּזְכִירַת יְרוּשָׁלַיִם תִּבָּנֶה וְתִכּוֹנֵן בִּמְהֵרָה בְיָמֵינוּ אָמֵן:
-
-
-Para unir Kudsha Brich Hu e Sh'chinatêh, eis que estou cumprindo a mitzvá das dez lembranças que todo homem é obrigado a recordar todos os dias, e estas são: 1. Ietsiat Mitzrayim (a saída do Egito), 2. V’hashabat (o Shabat), 3. V’haman (o maná), 4. Umaaseh Amalek (o ato de Amalek), 5. Umaamad Har Sinai (o evento no Monte Sinai), 6. E como nossos antepassados provocaram a ira do Santíssimo, Baruch Hu, no deserto e especialmente com o bezerro de ouro, 7. E o conselho de Balak e Bil'am para fazer aos nossos antepassados, para que conheçamos as justiças de Yehovah, 8. U’maaseh Miryam Han’viá (o ato da profetisa Miriam), 9. A mitzvá de “V’zacharta et Yehovah Elohecha ki hu hanotên lecha choach laasot chayil” (e lembrarás de Yehovah teu Deus, pois Ele é quem te dá força para produzires riqueza), 10. E a lembrança de Yerushalayim, que será reconstruída e estabelecida em breve, em nossos dias, amém.
 
 
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 3
@@ -5059,18 +4381,12 @@ Para unir Kudsha Brich Hu e Sh'chinatêh, eis que estou cumprindo a mitzvá das 
 יש אומרים נוסח ערוכה שכתב החיד"א ז"ל בספר כף אחת
 
 
-Há quem diga que o texto foi organizado por Chid"a, de abençoada memória, no livro Kaf Achat.
-
-
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 4
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/4](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/4)
 
 
 לְשֵׁם יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּיהּ, בִּדְחִילוּ וּרְחִימוּ, וּרְחִימוּ וּדְחִילוּ, לְיַחֲדָא שֵׁם יוֹד קֵ"י בְּוָא"ו קֵ"י בְּיִחוּדָא שְׁלִים, בְּשֵׁם כָּל יִשְׂרָאֵל, הֲרֵינִי בָא לְקַיֵּם מִצְוַת הַזְכִירוֹת בַּפֶּה. לְתַקֵּן שֹׁרֶשׁ מִצְוֹת אֵלּוּ בְּמָקוֹם עֶלְיוֹן, לַעֲשֹוֹת נַחַת רוּחַ לְיּוֹצְרֵנוּ. וִיהִ֤י ׀ נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ׃
-
-
-Leshem yichud Kudsha Brich Hu ushchinteih, bidchilu urechimu, urechimu udchilu, leyachda shem Yod Kei uvav Kei biyichuda shleim, beshem col Yisra'el, hareini ba lekayem mitzvat hazchirot bapeh. Letaken shoresh mitzvot eleh bemakom elyon, la'asot nachat ruach leyotzreinu. Vihî no'am Adonai Elohênu aleinu uma'aseh yadeinu chonenah aleinu uma'aseh yadeinu chonenêhu.
 
 
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 5
@@ -5081,18 +4397,12 @@ Leshem yichud Kudsha Brich Hu ushchinteih, bidchilu urechimu, urechimu udchilu, 
 (א) הֲרֵינִי זוֹכֵר יְצִיאַת מִצְרַיִם, כְּמוֹ שֶׁנֶּאֱמַר (שמות יג ג) זָכ֞וֹר אֶת־הַיּ֤וֹם הַזֶּה֙ אֲשֶׁ֨ר יְצָאתֶ֤ם מִמִּצְרַ֙יִם֙ מִבֵּ֣ית עֲבָדִ֔ים כִּ֚י בְּחֹ֣זֶק יָ֔ד הוֹצִ֧יא יְהֹוָ֛ה אֶתְכֶ֖ם מִזֶּ֑ה:
 
 
-(1) Eis-me aqui a recordar a saída de Mitzrayim, como está dito (Shemot 13:3): "Lembra-te deste dia, em que saístes de Mitzrayim, da casa da servidão, pois com mão forte Adonai vos tirou de lá."
-
-
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 6
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/6](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/6)
 
 
 וִיהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ. שֶׁתִּתְמַלֵּא רַחֲמִים עָלֵינוּ לִכְבוֹד שְׁכִינָתְךָ. וְהָאֵ֣ר פָּנֶ֔יךָ עַל־מִקְדָּשְׁךָ֖ הַשָּׁמֵ֑ם לְמַ֖עַן אֲדֹנָֽי׃ וּכְשֵׁם שֶׁבְּחֲסָדֶּךָ הַמְרוּבִּים וְהַגְּדוֹלִים הִגְּדַלְתָּ אֶת חַסְדְּךָ עִמָּנוּ וּגְאַלְתָּנוּ וְגָאַלְתָּ אֶת אֲבוֹתֵינוּ מִמִּצְרָיִם, וְהֶעֱלִיתָ בְכֹחֲךָ כָּל־נִיצוֹצוֹת הַקְּדוּשָׁה אֲשֶׁר נָפוֹצוּ שָׁמָּה בְּמִצְרָיִם, וְלֹא נִשְׁאַר בָּהּ שׁוּם נִיצוֹץ קְדוּשָׁה. כֵּן בַּחֲסָדֶּךָ הַגְּדוֹלִים תּוֹצִיאֵנוּ מִגָּלוּת זֶה. תְּקַע בְּשׁוֹפָר גָּדוֹל לְחֵירוּתֵינוּ, וְקַבֵּץ נְפוּצוֹתֵינוּ מֵאַרְבַּע כַּנְפוֹת הָאָרֶץ, וְתוֹצִיא לָאוֹר כָּל־נִיצוֹצוֹת הַקְּדוּשָׁה אֲשֶׁר נִטְמְעוּ בֵּין הַקְלִיפּוֹת, חַיִל בָּלַע וַיְקִיאֶנּוּ מִ֝בִּטְנ֗וֹ יֹרִשֶׁ֥נּוּ אֵֽל׃ גַּלֵּה כְּבוֹד מַלְכוּתְךָ עָלֵינוּ מְהֵרָה, וּבָא לְצִיּוֹן גּוֹאֵל, וְתִבְנֶה בֵּית הַמִּקְדָּשׁ בִּמְהֵרָה בְיָמֵינוּ. עֲשֵׂה לְמַעַן שְׁמָךְ, עֲשֵׂה לְמַעַן יְמִינָךְ, עֲשֵׂה לְמַעַן קְדוּשָׁתָךְ, עֲשֵׂה לְמַעַן תּוֹרָתָךְ, עֲשֵׂה בִּזְכוּת אַבְרָהָם יִצְחָק וְיַעֲקֹב משֶׁה וְאַהֲרֹן יוֹסֵף וְדָּוִד. וְכִימֵי צֵאתֵנוּ מִמִּצְרַיִם הַרְאֵנוּ נִפְלָאוֹת. וְהָיָ֧ה יְהֹוָ֛ה לְמֶ֖לֶךְ עַל־כׇּל־הָאָ֑רֶץ בַּיּ֣וֹם הַה֗וּא יִהְיֶ֧ה יְהֹוָ֛ה אֶחָ֖ד וּשְׁמ֥וֹ אֶחָֽד׃
-
-
-Vihî ratson milifanecha Adonai Eloheinu veElohei avoteinu. SheTitmale rachamim aleinu likvod sh'chinatcha. Vehaír panecha al-mikdashcha hashamem l'maán Adonai. Uchesheim shebchasadecha hamrubeem vehagedolim higdalta et chasdecha imanu ugealtanu vegaalta et avoteinu mimitzrayim, vehaélita b'chochacha col-nitzotzei hakdushah asher nafotzu shamah bimitzrayim, velo nishar bah shum nitzotz kdushah. Ken bachasadecha hagedolim totziénu migalut zeh. Taka beshofar gadol l'cheirutenu, veKabetz n'futzoteinu me'arba kanfot haaretz, vetotzi l'or col-nitzotzei hakdushah asher nitme'u bein haklipot, chayil bala vay'kiénu mibitno yorishénu El. Galeh chevod malchutecha aleinu mehera, uva letzion goel, vetivneh beit hamikdash bimehera biyameinu. Aseh l'maán shemcha, aseh l'maán yemincha, aseh l'maán k'dushatcha, aseh l'maán toratcha, aseh bizchut Avraham Yitzchak vYaakov Moshe vAharon Yosef vDavid. Vechimei tzeitenu mimitzrayim hareinu niflaot. Vehaya Adonai lemélech al-col-haaretz bayom hahu yihye Adonai echad ushemo echad.
 
 
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 7
@@ -5103,18 +4413,12 @@ Vihî ratson milifanecha Adonai Eloheinu veElohei avoteinu. SheTitmale rachamim 
 (ב) הֲרֵינִי זוֹכֵר אֶת הַשַּׁבָּת, כְּמוֹ שֶׁנֶּאֱמַר (שמות כ ז) זָכ֛וֹר אֶת־י֥וֹם הַשַּׁבָּ֖ת לְקַדְּשֽׁוֹ׃
 
 
-(ב) Eis que estou lembrando o Shabat, como está escrito (Shemot 20:8): "Zachor et yom haShabat lekadesho."
-
-
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 8
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/8](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/8)
 
 
 וִיהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ. שֶׁתִּתְמַלֵּא רַחֲמִים עָלֵינוּ וְעַל כָּל־יִשְׂרָאֵל. וּתְזַכֵּנוּ לִשְׁמוֹר יוֹם הַשַּׁבָּת קֹדֶשׁ כֹּל־יְמֵי חַיֵּינוּ, בְּמַחֲשָׁבָה וּבְדִבּוּר וּבְמַעֲשֶׂה. וּתְזַכֵּנוּ לְהִתְעַנֵּג בּוֹ כְּמוֹ שֶׁנֶּאֱמַר וְקָרָ֨אתָ לַשַּׁבָּ֜ת עֹ֗נֶג לִקְד֤וֹשׁ יְהֹוָה֙ מְכֻבָּ֔ד. וְיִהְיוּ כָּל־מַעֲשֵׂינוּ לְשֵׁם שָׁמַיִם. וְתַצִּילֵנוּ מִלַּחֲטוֹא. וְלִשְׁמוֹר פִינוּ וּלְשׁוֹנֵנוּ שֶׁלֹּא נְדַבֵּר בַּשַׁבָּת דִיבּוּר שֶׁל חוֹל וְשׁוּם דִבּוּר אָסוּר. וְלֹא נֶחֱטָא בְּשׁוּם מַעֲשֵׂה אִיסוּר כְּלָל. וּתְזַכֵּנוּ לְיַחֵד זָכוֹר וְשָׁמוֹר שַׁבָּ"ת לַיהֹוָה, וּלְחַבֵּר הַדּוֹדִים יַחְדָּו. וְתַמְשִׁיךְ שֶׁפַע קְדוּשַׁת הַשַּׁבָּת, שֶׁיִמְשֹׁךְ עָלֵינוּ בִּימֵי הַחוֹל שֶׁפַע קְדוּשָׁה וְטָהֳרָה לַעֲשֹוֹת רְצוֹנְךָ כִּרְצוֹנֶךָ, וְלַעֲסוֹק בַּתּוֹרָה לִשְׁמָהּ וּבְמִצְוֹת וּגְמִילוּת חֲסָדִים. וְתִגְאָלֵנוּ גְאוּלָה שְׁלֵימָה לְמַעַן שְׁמֶ"ךָ. בִּמְהֵרָה בְיָמֵינוּ אָמֵן:
-
-
-Vehiye ratson milefanêcha Adonai Eloheinu veElohei avoteinu, shetimale rachamim aleinu veal col Yisra'el, utzachenû lishmor yom haShabbat kodesh col yemei chayeinu, bemachshava uvedibur uvema'aseh. Utzachenû lehit'aneg bo kemó she'ne'emar, vekaratá lashabbat oneg, likdosh Adonai mechubad. Veyih'yu col ma'aseinu lesheim shamayim, vetatzilenû milachato'o. Velishmor pinu uleshoneinu shelo nedaber bashabbat dibur shel chol veshum dibur asur. Veló nechetá beshum ma'aseh issur celal. Utzachenû leyached zechor veshamor Shabat laAdonai, ulechaber hadodim yachdav. Vetamshích shefa kedushat haShabbat, sheyimshóch aleinu biymei hachol shefa kedusha vetahora la'asót retzonecha kir'tzonecha, velaha'sok baTorah lishmah uvemitzvot ugemilut chasadim. Vetigalenû ge'ulah shlemah lema'an shemêcha. Bimeirá biyameinu, Amen.
 
 
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 9
@@ -5125,9 +4429,6 @@ Vehiye ratson milefanêcha Adonai Eloheinu veElohei avoteinu, shetimale rachamim
 (ג) וַהֲרֵינִי זוֹכֵר מַעֲמַד הַר סִינַי, כְּמוֹ שֶׁנֶּאֱמַר (דברים ד ט) רַ֡ק הִשָּׁ֣מֶר לְךָ֩ וּשְׁמֹ֨ר נַפְשְׁךָ֜ מְאֹ֗ד פֶּן־תִּשְׁכַּ֨ח אֶת־הַדְּבָרִ֜ים אֲשֶׁר־רָא֣וּ עֵינֶ֗יךָ וּפֶן־יָס֙וּרוּ֙ מִלְּבָ֣בְךָ֔ כֹּ֖ל יְמֵ֣י חַיֶּ֑יךָ וְהוֹדַעְתָּ֥ם לְבָנֶ֖יךָ וְלִבְנֵ֥י בָנֶֽיךָ׃ י֗וֹם אֲשֶׁ֨ר עָמַ֜דְתָּ לִפְנֵ֨י יְהֹוָ֣ה אֱלֹהֶ֘יךָ֮ בְּחֹרֵב֒ בֶּאֱמֹ֨ר יְהֹוָ֜ה אֵלַ֗י הַקְהֶל־לִי֙ אֶת־הָעָ֔ם וְאַשְׁמִעֵ֖ם אֶת־דְּבָרָ֑י אֲשֶׁ֨ר יִלְמְד֜וּן לְיִרְאָ֣ה אֹתִ֗י כׇּל־הַיָּמִים֙ אֲשֶׁ֨ר הֵ֤ם חַיִּים֙ עַל־הָ֣אֲדָמָ֔ה וְאֶת־בְּנֵיהֶ֖ם יְלַמֵּדֽוּן׃
 
 
-(3) E eis que estou lembrando o evento no Monte Sinai, como está dito (Devarim 4:9): "Apenas cuide de si mesmo e guarde sua alma diligentemente, para que não se esqueça das coisas que seus olhos viram, e para que não se desviem de seu coração todos os dias de sua vida; e as fará conhecer a seus filhos e aos filhos de seus filhos." O dia em que vocês se posicionaram diante de Hashem, seu Elohim, em Chorev, quando Hashem me disse: "Reúna para Mim o povo, e farei com que ouçam Minhas palavras, para que aprendam a temer-Me todos os dias que viverem sobre a terra, e ensinarão a seus filhos."
-
-
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 10
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/10](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/10)
@@ -5136,18 +4437,12 @@ Vehiye ratson milefanêcha Adonai Eloheinu veElohei avoteinu, shetimale rachamim
 וִיהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ. שֶׁתִּתְמַלֵּא רַחֲמִים עָלֵינוּ, וְתִטַּע אַהֲבָה וְאַחֲוָה שָׁלוֹם וְרֵיעוּת בֵּינֵינוּ וּבֵין כָּל־יִשְׂרָאֵל, וְנִהְיֶה לַאֲחָדִים, כְּשֵׁם שֶׁבְּהַר סִינַי הָיָה שָׁלוֹם בֵּינֵינוּ, כְּדִכְתִיב, וַיִּֽחַן־שָׁ֥ם יִשְׂרָאֵ֖ל נֶ֥גֶד הָהָֽר: כְּאִישׁ אֶחָד בְּאַחְדוּת גָמוּר, כֵּן בְּרַחֲמֶיךָ הָרַבִּים תְּזַכֵּנוּ לְהַעֲבִיר מִמֶּנּוּ שִׂנְאָה וְקִנְאָה וְתַחֲרוּת, וְנִהְיֶה אוֹהֲבִים זֶה לָזֶה, וְתָשִׂים שָׁלוֹם בֵּינֵינוּ. וּכְשֵׁם שֶׁבְּמַעֲמַד הַר סִינַי פָּסְקָה זוּהֲמָא מִמֶּנּוּ, וְזִכַּכְתָּ אוֹתָנוּ וְטִהַרְתָּנוּ מִכָּל־טוּמְאָה וְחֶלְאָה וְזוּהֲמָא, וְקִדַּשְׁתָּנוּ בִּקְדוּשָׁתֶךָ, כֵּן בְּרַחֲמֶיךָ הָרַבִּים תְּטַהֲרֵנוּ מִטוּמְאָתֵינוּ וּמִזוּהֲמָתֵינוּ, וּתְקַדְּשֵׁנוּ בְּמִצְוֹתֶיךָ, וּתְטַהֵר רַעְיוֹנֵינוּ וְלִבֵּנוּ לַעֲבוֹדָתֶךָ וּלְיִרְאָתֶךָ, וְתִטַּע תּוֹרָתְךָ בְּלִבֵּנוּ, וְתִהְיֶה יִרְאָתְךָ עַל פָּנֵינוּ לְבִלְתִּי נֶחֱטָא, וּתְעוֹרֵר לִבֵּנוּ לְאַהֲבַת תּוֹרָתֶךָ, וּבְכָל יוֹם יִהְיֶה בְּעֵינֵינוּ כְּאִלּוּ אָנוּ מְקַבְּלִים תּוֹרָתְךָ בִּדְבֵיקָה וַחֲשִׁיקָה וַחֲפִיצָה. וְהָאֵר עֵינֵינוּ בְּתוֹרָתֶךָ, וּתְדַבֵּק לִבֵּנוּ בְּמִצְוֹתֶיךָ, וּתְיַּחֵד לְבָבֵנוּ לְאַהֲבָה וּלְיִרְאָה אֶת שִׁמְךָ הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא. וְתִגְאָלֵנוּ לְמַעַן רַחֲמֶיךָ. וּתְזַכֵּנוּ לְקַבֵּל וְלִשְׁמוֹעַ תּוֹרָה מִפִּיךָ, כְּמוֹ שֶׁנֶּאֱמַר, וְכׇל־בָּנַ֖יִךְ לִמּוּדֵ֣י יְהֹוָ֑ה וְרַ֖ב שְׁל֥וֹם בָּנָֽיִךְ. בִּמְהֵרָה בְיָמֵינוּ אָמֵן כֵּן יְהִי רָצוֹן:
 
 
-Vihî ratson milifanecha Adonai Eloheinu veElohei avoteinu. She titmale rachamim aleinu, vetita ahavah veachvah, shalom veriut beineinu uvein col Yisraêl, venihyeh leachadim, kesheim shebehár Sinai hayah shalom beineinu, kedichtiv, vayichan sham Yisraêl neged hahar: keish echad beachdut gamur, chen berachamecha harabim tezakênu lehaavir mimenu sinah vekinah vetacharut, venihyeh ohevím zeh lazeh, vetasim shalom beineinu. Uchesheim shebemaamad har Sinai paskah zuhamá mimenu, vezichachtanu vetihartanu micol tumah vechelalah vezuhamá, vekidastanu bikdushatecha, chen berachamecha harabim tetaharenu mitumatênu umizuhamateinu, utekadshênu bemitzvotecha, utetaher raionênu velibênu laavodatecha uleyiratecha, utita Toratcha bilebênu, vetihyeh yiratcha al paneinu levilti nechetá, uteorér libênu leahavat Toratcha, uvcol yom yihyeh beêneinu keilu anu mekablim Toratcha bideiká vachashiká vachafitzá. Vehaer eineinu betoratecha, utedabek libênu bemitzvotecha, uteyacheid levaveinu leahavá ulyirah et shimcha hagadol hagibor vehanora. Vetigaalênu lemaan rachamecha. Utizakênu lekabel velishmoa Torah mipícha, kemó she neemar, vechol baneich limudei Adonai verav shalom banayich. Bimehera biyameinu amen chen yehi ratson.
-
-
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 11
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/11](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/11)
 
 
 (ד) וַהֲרֵינִי מְקַיֵם מִקְרָא שֶׁכָּתוּב (דברים ח יח) וְזָֽכַרְתָּ֙ אֶת־יְהֹוָ֣ה אֱלֹהֶ֔יךָ כִּ֣י ה֗וּא הַנֹּתֵ֥ן לְךָ֛ כֹּ֖חַ לַעֲשׂ֣וֹת חָ֑יִל:
-
-
-(4) E eis que estou cumprindo o versículo que está escrito (Devarim 8:18): "E lembrar-te-ás de YHVH teu Elohim, pois é Ele que te dá força para adquirir riqueza."
 
 
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 12
@@ -5159,18 +4454,12 @@ Vihî ratson milifanecha Adonai Eloheinu veElohei avoteinu. She titmale rachamim
 וִיהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ. שֶׁתִּתְמַלֵּא רַחֲמִים עָלֵינוּ וְתַשְׁפִּיעַ עָלֵינוּ שֶׁפַע יְשׁוּעָה וְרַחֲמִים. וְנִהְיֶה בְּרִיאִים בְּכָל רַמַ"ח אֵבָרֵינוּ וְשַׁסַ"הּ גִּידֵנוּ לַעֲבוֹדָתֶיךָ וּלְיִרְאָתֶךָ. וְתַצִּילֵנוּ מִכָּל חוֹלִי וּמִכָּל כְּאֵב וּמִכָּל מֵיחוֹשׁ וּמִכָּל מִדּוֹת רָעוֹת. רְפָאֵנוּ יְהֹוָה וְנֵרָפֵא הוֹשִׁיעֵנוּ וְנִוָּשֵׁעָה כִּי תְהִלָּתֵנוּ אָתָּה. וְתַשְׁפִּיעַ טַל הָעֶלְיוֹן מִתְּרֵין מַזָלִּין נוֹצֵר וְנַקֵּה דֶּרֶךְ חֵיךְ וְגָרוֹן לְאַבָּא וְאִימָא, וּמֵאַבָּא וְאִימָא לִזְעֵיר אַנְפִּין, וּמִזְּעֵיר אַנְפִּין לַחֲקַל תַּפּוּחִין קַדִּישִׁין, וּמִשָּׁם יִשְׁתַּלְשֵׁל וְיַגִּיעַ וְיֵרָאֶה שֶׁפַע יְשׁוּעָה וְרַחֲמִים בְּכָל־הָעוֹלָמוֹת, וְרַוֵּה פְּנֵי תֵבֵל, וְשַֹבַּע אֶת הָעוֹלָם כֻּלּוֹ מִטּוּבָךְ, וּמַלֵּא יָדֵינוּ מִבִּרְכוֹתֶיךָ וּמֵעוֹשֶׁר מַתְּנוֹת יָדֶיךָ, וּתְפַרְנְסֵנוּ לָנוּ וּלְכָל־בְּנֵי בֵיתֵנוּ פַּרְנָסָה טוֹבָה וְכַלְכָּלָה מִיָדְךָ הַמְּלֵאָה וְהָרְחָבָה, בְּרֵיוַח וְהֶתֵּר וְנַחַת, בְּלִי שׁוּם עַיִן הָרָע: וּבְרוֹב רַחֲמֶיךָ תַּצִּילֵנוּ מִכָּל חֵטְא וְהִרְהוּר וְאַשְׁמָה וָרֶשַׁע. וּתְזַכֵּנוּ לַחֲזוֹר בִּתְשׁוּבָה שְׁלֵימָה וְלַעֲסוֹק בַּתּוֹרָה לִשְׁמָהּ וּבְמִצְוֹת וּגְמִילוּת חֲסָדִים. וְנַעֲשֶֹה חָיִל מִתּוֹרָה וּמִצְוֹת. וְלֹא יִמָּצֵא בָנוּ וּבְזַרְעֵינוּ וּבְזֶרַע זַרְעֵינוּ שׁוּם פְּגַם וְשׁוּם פְּסוּל. וּתְקַיֵּם בָּנוּ מִקְרָא שֶׁכָּתוּב לֹֽא־יָמ֡וּשׁוּ מִפִּ֩יךָ֩ וּמִפִּ֨י זַרְעֲךָ֜ וּמִפִּ֨י זֶ֤רַע זַרְעֲךָ֙ אָמַ֣ר יְהֹוָ֔ה מֵעַתָּ֖ה וְעַד־עוֹלָֽם׃ אָמֵן כֵּן יְהִי רָצוֹן:
 
 
-Vehareini maamin shehakol mimenu yitbarach, vechol hatov sheyesh lanu bein tovat haguf bein tovat hanefesh, hakol meito yitbarach asher higidil chasdo imanu bechol tzidkotav, uchrov rachamav yitbarach veyitaaleh. Viyehi ratzon milfanecha Adonai Eloheinu veilohei avoteinu, sheetimalei rachamim aleinu vetashpia aleinu shefa yeshuah verachamim, venehiye biriim bechol ramach evareinu veshasah giddeinu laavodatecha uleyiratecha. Vetatzileinu michol cholei umichol keev umichol mechush umichol midot raot. Refaeinu Adonai venirafeh, hoshieinu venevashaeah ki tehilateinu atah. Vetashpia tal haelyon mitren mazalim notzer venakeh derech cheich vegaron leaba veima, umeaba veima lizeir anpin, umizeir anpin lachakal tapuchin kadishin, umisham yishtashel veyagiya veyerache sefa yeshuah verachamim bechol haolamot, veraveh pnei teivel, vasabea et haolam kuloh mituvacha, umalei yadeinu mibirkhotcha umeosher matnot yadecha, utfarneseinu lanu ulechol benei beiteinu parnasah tovah vecalkalah miyadcha hamaleah veharchavah, bereivuach veheter venachat, bli shum ayin hara. Uverov rachamecha tatzileinu michol chet vehirhur veashmah varesha. Utzakeneinu lachazor bitshuvah sheleimah velasaok batorah lishmah uvemitzvot ugemilut chasadim. Venaaseh chayil mitovah umitzvot. Veloh yimatze vanu uvezar'einu uvezera zar'einu shum pegam veshum pesul. Utkeim banu mikra shekatuv lo yamusu mipicha umipi zarecha umipi zera zarecha amar Adonai meatah veed olam. Amen ken yehi ratzon.
-
-
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 13
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/13](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/13)
 
 
 (ה) וַהֲרֵינִי זוֹכֵר בִּמְרִירוּת נֶפֶשׁ כֹּל אֲשֶׁר הִכְעִיסוּ אֲבוֹתֵינוּ לְהַקָּדוֹשׁ בָּרוּךְ הוּא בַּמִּדְבָּר וּבִפְרַט בָּעֵגֶל, כְּמוֹ שֶׁאָמַר הַכָּתוּב (דברים ט ז) זְכֹר֙ אַל־תִּשְׁכַּ֔ח אֵ֧ת אֲשֶׁר־הִקְצַ֛פְתָּ אֶת־יְהֹוָ֥ה אֱלֹהֶ֖יךָ בַּמִּדְבָּ֑ר לְמִן־הַיּ֞וֹם אֲשֶׁר־יָצָ֣אתָ ׀ מֵאֶ֣רֶץ מִצְרַ֗יִם עַד־בֹּֽאֲכֶם֙ עַד־הַמָּק֣וֹם הַזֶּ֔ה מַמְרִ֥ים הֱיִיתֶ֖ם עִם־יְהֹוָה׃
-
-
-(5) E eis que me recordo, com amargura de alma, de tudo o que nossos antepassados provocaram a ira do Santo, bendito seja Ele, no deserto e especialmente no bezerro de ouro, como está escrito (Devarim 9:7): "Lembra-te, não te esqueças de como provocaste à ira o Eterno, teu Elohim, no deserto; desde o dia em que saíste da terra de Mitzrayim até chegares a este lugar, fostes rebeldes contra o Eterno."
 
 
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 14
@@ -5182,18 +4471,12 @@ Vehareini maamin shehakol mimenu yitbarach, vechol hatov sheyesh lanu bein tovat
 וִיהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ. שֶׁתִּתְמַלֵּא רַחֲמִים עָלֵינוּ, וּתְזַכֵּנוּ לַחֲזוֹר אֵלֶיךָ בִּתְשׁוּבָה שְׁלֵימָה, וְתַצִּילֵנוּ מִיֵּצֶר הָרָע. וְאַתָּה בְּרוֹב רַחֲמֶיךָ תְטַהֵר אֶת כֹּל אֲשֶׁר פָּגַמְנוּ, וּתְתַקֵּן אֶת אֲשֶׁר עִוַּתְנוּ, וּתְלַקֵּט אֲשֶׁר פִּזַּרְנוּ, וּתְמַלֵּא אֶת כָּל־הַשֵּׁמוֹת שֶׁפָּגַמְנוּ בָהֶם. עׇזְרֵ֤נוּ ׀ אֱלֹ֘הֵ֤י יִשְׁעֵ֗נוּ עַֽל־דְּבַ֥"ר כְּבֽוֹ"ד־שְׁמֶ֑"ךָ וְהַצִּילֵ֥נוּ וְכַפֵּ֥ר עַל־חַ֝טֹּאתֵ֗ינוּ לְמַ֣עַן שְׁמֶֽךָ׃ יִֽהְי֥וּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי:
 
 
-Veharei anu bushim venechlamim meod al maase avoteinu, veal maaseinu hara’im, asher chata’anu avinu ufasheanu, veavarnu al chamah meraham mitzvot aseh, veal chamah mishashah lo taaseh, ufgamnu benafshenu rucheinu venishmateinu, ufgamnu bamidot haelyonot uvchol mesilot derech hashefa’a hanishpa’ah lenafshenu rucheinu venishmateinu. Oy vaavoy lanu, ein lanu peh lehashiv velo metzach leharim rosh. Veatah, beruach nishbarah venefesh nemuchah veguf kafuf anu modim lefanecha veomrim chata’anu avinu pasheanu anachnu veavoteinu, veharei anu shavim bitshuvah. Viyehi ratzon milefanecha Adonai Eloheinu veilohei avoteinu, sheetmalle rachamim aleinu, utesakeinu latchazor eilecha bitshuvah sheleimah, vetatzileinu miyetser hara. Veatah berov rachamecha tetaher et kol asher fgamnu, utetaken et asher ivatnu, utelaket et asher fizarnu, utemale et col hashemot shefgamnu bahem. Azreinu Elohei yisheinu al devarecha kedvoreshem shemecha, vehatzileinu vechapeir al chatoteinu lemaan shemecha. Yihyu leratzon imrei fi vehagyon libi lefanecha Adonai tzuri veg’ali.
-
-
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 15
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/15](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/15)
 
 
 (ו) וַהֲרֵינִי זוֹכֵר זְכִירַת הַמָּן שֶׁהֶאֱכֵיל הַקָּדוֹשׁ בָּרוּךְ הוּא אֶת אֲבוֹתֵינוּ בַּמִּדְבָּר, כְּמוֹ שֶׁנֶּאֱמַר (דברים ח ב) וְזָכַרְתָּ֣ אֶת־כׇּל־הַדֶּ֗רֶךְ אֲשֶׁ֨ר הוֹלִֽיכְךָ֜ יְהֹוָ֧ה אֱלֹהֶ֛יךָ זֶ֛ה אַרְבָּעִ֥ים שָׁנָ֖ה בַּמִּדְבָּ֑ר לְמַ֨עַן עַנֹּֽתְךָ֜ לְנַסֹּֽתְךָ֗ לָדַ֜עַת אֶת־אֲשֶׁ֧ר בִּֽלְבָבְךָ֛ הֲתִשְׁמֹ֥ר מִצְוֺתָ֖ו אִם־לֹֽא׃ וַֽיְעַנְּךָ֮ וַיַּרְעִבֶ֒ךָ֒ וַיַּֽאֲכִֽלְךָ֤ אֶת־הַמָּן֙ אֲשֶׁ֣ר לֹא־יָדַ֔עְתָּ וְלֹ֥א יָדְע֖וּן אֲבֹתֶ֑יךָ לְמַ֣עַן הוֹדִֽיעֲךָ֗ כִּ֠י לֹ֣א עַל־הַלֶּ֤חֶם לְבַדּוֹ֙ יִחְיֶ֣ה הָֽאָדָ֔ם:
-
-
-(6) E eis que estou lembrando a lembrança do maná com o qual o Santo, bendito seja Ele, alimentou nossos antepassados no deserto, como está dito (Devarim 8:2): "E te lembrarás de todo o caminho pelo qual o Eterno, teu Elohim, te conduziu nestes quarenta anos no deserto, para te humilhar e te provar, para saber o que estava em teu coração, se guardarias os Seus mandamentos ou não. E Ele te humilhou, e te deixou com fome, e te alimentou com o maná, que tu não conhecias, nem tampouco teus antepassados, para que Ele te fizesse saber que nem só de pão viverá o homem."
 
 
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 16
@@ -5204,18 +4487,12 @@ Veharei anu bushim venechlamim meod al maase avoteinu, veal maaseinu hara’im, 
 וִיהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ. שֶׁתִּתְמַלֵּא רַחֲמִים עָלֵינוּ, וּכְשֵׁם שֶׁרִחַמְתָּ עַל אֲבוֹתֵינוּ בַּמִּדְבָּר וּמַנְּךָ לֹא מָנַעְתָּ מִפִּיהֶם, וְהָיוּ פְּנוּיִים לַעֲסוֹק בַּתּוֹרָה, כֵּן בְּרַחֲמֶיךָ הָרַבִּים תַּצִילֵנוּ מִכָּל־טִרְדָּה וּמִכַּף כָּל־אוֹרֵב וְאוֹיֵב וּמִכָּל־חוֹלִי, וְנִהְיֶה פְּנוּיִים לַעֲסוֹק בְּתוֹרָתְךָ הַקְּדוֹשָׁה. וְאַתָּה בְּרוֹב רַחֲמֶיךָ תָּחוֹן וְתַחְמוֹל עָלֵינוּ, וְתִתֶּן לָנוּ וּלְכָל־בְּנֵי בֵיתֵנוּ לֶחֶם לֶאֱכוֹל וּבֶגֶד לִלְבּוֹשׁ, כְּשֵׁם שֶׁנָּתַתָּ פִּסַּת לֶחֶם לֶאֱכוֹל וּבֶגֶד לִלְבּוֹשׁ לְיַעֲקֹב אָבִינוּ הַנִּקְרָא אִישׁ תָּם, כִּי אַתָּה הָאֵל הַטּוֹב הַזָּן וּמְפַרְנֵס וּמְכַלְכֵּל בַּחֲסָדֶיךָ לְכָל־בְּרִיּוֹתֶיךָ, כְּדִכְתִיב, פּוֹתֵ֥חַ אֶת־יָדֶ֑ךָ וּמַשְׂבִּ֖יעַ לְכׇל־חַ֣י רָצֽוֹן׃ וּכְתִיב, נֹתֵ֣ן לֶ֭חֶם לְכׇל־בָּשָׂ֑ר, וּכְתִיב, טוֹב־יְהֹוָ֥ה לַכֹּ֑ל וְ֝רַחֲמָ֗יו עַל־כׇּל־מַעֲשָֽׂיו׃ וּבְכֵן יְהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, שֶׁנִּהְיֶה אֲנַחְנוּ וְכָל־בְּנֵי בֵיתֵנוּ בִּכְלַל הָרַחֲמִים וְהַחֶסֶד, שֶׁתִּתֵּן לָנוּ מְזוֹנוֹתֵינוּ בְּמִילוּי וּבְרֶוַח כִּי רַחוּם אָתָּה. יִֽהְי֥וּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי:
 
 
-Viyehi ratson milifanecha Adonai Eloheinu veElohei avoteinu. SheTitmale rachamim aleinu, ucheshem sherachamta al avoteinu bamidbar umancha lo manaata mipihem, vehayu pneiim laasok baTorah, chein berachamecha harabim tatzileinu michol tircha umikaf kol oreiv veoyev umichol choli, venihyeh pneiim laasok beToratecha hakdoshah. Veatah berov rachamecha tachon vetchamol aleinu, vetiten lanu ulechol benei veiteinu lechem leechol uveged lilbos, kesheim shenatata pisat lechem leechol uveged lilbos leYaakov avinu hanikra ish tam, ki ata HaEl hatov hazan umefarnes umechalkel bachasadecha lechol briyotecha, kedichtiv, poteach et yadecha umasbia lechol chai ratzon. Uchetiv, noten lechem lechol basar, uchetiv, tov Adonai lachol verachamav al chol maasav. Uvechen yehi ratson milifanecha Adonai Eloheinu veElohei avoteinu, shenihyeh anachnu vechol benei veiteinu bichlal harachamim vehachesed, shetiten lanu mezonoteinu bemilui uvirevach ki rachum atah. Yihyu leratson imrei fi vehagyon libi lefanecha Adonai tzuri vegooli.
-
-
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 17
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/17](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/17)
 
 
 (ז) וַהֲרֵינִי זוֹכֵר מַה שֶׁעָשָׂה הַקָּדוֹשׁ בָּרוּךְ הוּא לְמִרְיָם הַנְּבִיאָה, כְּמוֹ שֶׁנֶּאֱמַר (דברים כד ט) זָכ֕וֹר אֵ֧ת אֲשֶׁר־עָשָׂ֛ה יְהֹוָ֥ה אֱלֹהֶ֖יךָ לְמִרְיָ֑ם בַּדֶּ֖רֶךְ בְּצֵאתְכֶ֥ם מִמִּצְרָֽיִם׃
-
-
-(7) E eis que me recordo do que o Santo, bendito seja Ele, fez à profetisa Miriam, como está dito: (Devarim 24:9) "Lembra-te do que Hashem teu Elohim fez a Miriam, pelo caminho, quando saíeis de Mitzrayim."
 
 
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 18
@@ -5228,18 +4505,12 @@ Viyehi ratson milifanecha Adonai Eloheinu veElohei avoteinu. SheTitmale rachamim
 וִיהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ. שֶׁתִּמְחוֹל וְתִסְלַח וּתְכַפֵּר אֶת כָּל־חַטֹּאתֵינוּ וּפְשָׁעֵינוּ, וּתְזַכֵּנוּ לַחֲזוֹר אֵלֶיךָ בִּתְשׁוּבָה שְׁלֵמָה, וּתְזַכֵּנוּ לִשְׁמוֹר פִּינוּ וּלְשׁוֹנֵנוּ בַּכֹּל מִכֹּל כֹּל, וְיָשׁוּב לְאֵיתָנוֹ הָרִאשׁוֹן, וְלֹא יִדַּח מִמֶּנּוּ נִדָּח. אָמֵן כֵּן יְהִי רָצוֹן:
 
 
-Perush (haRambam z"l sof Hilchot Tum'at Tzara'at perek tza"s vahalacha hey) Hitbonenu mah eira leMiryam haNevi'ah sheDibrah beAchiha sheHayetah gdolah mimenu bashanim vegidlat oto al birkheiha vesichnah bezmam lehatsilô min hayam vehi lo dibrah bignuto eleh ta'atah shehisvato lish'ar nevi'im vehu lo hikpid, ve'af al pi chen miyad ne'enashah betsara'at: Uvechen yir'ah verad yavo vanu, al col asher chatanu avinu ufash'anu, vedibarnu lashon hara al chaverênu, ve'al hagedolim vetovim mimenu, ve'al chachmei Yisra'el. Oy lanu, ahah el nafshênu, ufagamnu balashon gam bashéker vechazav uletzanut vechanufah, vehayinu michelal arba' kutot she'einan mekablot pnei hashchinah. Al zeh hayah daveh libênu al eleh chashchu eineinu. Veharei anu mitchar'tim charatah gemurah vesha'vim beteshuvah, umevaksim mechilah uselichah vecapharah al asher no'alnu va'asher chatanu avinu ufash'anu: Viyehi ratzon milfanecha Adonai Elohênu veilohei avoteinu. SheTimchol vetislah utechaper et col chata'oteinu ufsha'einu, utizkeinu lachazor eilecha beteshuvah shlemah, utizkeinu lishmor pînu uleshonênu bakol mikol kol, veyashuv le'eitano harishon, velo yidach mimenu nidach. Amen ken yehi ratzon.
-
-
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 19
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/19](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/19)
 
 
 (ח) וַהֲרֵי אֲנִי מְקַיֵּם מִצְוַת זְכִירַת עֲמָלֵק, כְּמוֹ שֶׁנֶּאֱמַר (דברים כה יז) זָכ֕וֹר אֵ֛ת אֲשֶׁר־עָשָׂ֥ה לְךָ֖ עֲמָלֵ֑ק בַּדֶּ֖רֶךְ בְּצֵאתְכֶ֥ם מִמִּצְרָֽיִם׃ אֲשֶׁ֨ר קָֽרְךָ֜ בַּדֶּ֗רֶךְ וַיְזַנֵּ֤ב בְּךָ֙ כׇּל־הַנֶּחֱשָׁלִ֣ים אַֽחֲרֶ֔יךָ וְאַתָּ֖ה עָיֵ֣ף וְיָגֵ֑עַ וְלֹ֥א יָרֵ֖א אֱלֹהִֽים׃ וְהָיָ֡ה בְּהָנִ֣יחַ יְהֹוָ֣ה אֱלֹהֶ֣יךָ ׀ לְ֠ךָ֠ מִכׇּל־אֹ֨יְבֶ֜יךָ מִסָּבִ֗יב בָּאָ֙רֶץ֙ אֲשֶׁ֣ר יְהֹוָה־אֱ֠לֹהֶ֠יךָ נֹתֵ֨ן לְךָ֤ נַחֲלָה֙ לְרִשְׁתָּ֔הּ תִּמְחֶה֙ אֶת־זֵ֣כֶר עֲמָלֵ֔ק מִתַּ֖חַת הַשָּׁמָ֑יִם לֹ֖א תִּשְׁכָּֽח׃
-
-
-(8) E eis que estou cumprindo a mitzvá de lembrar o que Amalek fez, como está dito (Devarim 25:17): "Lembra-te do que te fez Amalek no caminho quando saíste de Mitzrayim. Como te atacou no caminho e cortou todos os fracos que ficaram para trás, e tu estavas cansado e exausto, e ele não temeu Elohim." E acontecerá, quando Hashem teu Elohim te der descanso de todos os teus inimigos ao redor na terra que Hashem teu Elohim te dá como herança para possuí-la, apagarás a memória de Amalek de debaixo dos céus; não te esquecerás.
 
 
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 20
@@ -5250,18 +4521,12 @@ Perush (haRambam z"l sof Hilchot Tum'at Tzara'at perek tza"s vahalacha hey) Hitb
 רִבּוֹנוֹ שֶׁל עוֹלָם. יֶחֱרַד לִבֵּנוּ וְיִתַּר מִמְּקוֹמוֹ. אֲשֶׁר כִּבְיָכוֹל אֵין הַשֵּׁם שָׁלֵם וְאֵין כִּסְאוֹ שָׁלֵם עַד שֶׁיִּמָּחֶה זֵכֵֶר עֲמָלֵק, זֶה כַּמָה מֵאוֹת שָׁנִים. אוֹי נָא לָנוּ כִּי חָטָאנוּ, וְהֵן בְּעָוֹן חוֹלָלְנוּ, חוּלִין הוּא לָנוּ, כִּי עֲוֹנוֹתֵינוּ הִטּוּ אֵלֶּה לְעַכֵּב מְחִיַּית עֲמָלֵק, מַה נְּדַבֵּר וּמַה נִּצְטַדָּק, וּבְלֵב נִשְׁבָּר וְנִדְכֶּה אָתָאנוּ לְחַלּוֹת פָּנֶיךָ. אָנָּא יְהֹוָה עֲשֵׂה לְמַעַן שִׁמְךָ הַגָּדוֹל, וְתַכְנִיעַ וְתִמְחֶה אֶת זֵכֵֶר עֲמָלֵק, וּתְאַבֵּד כָּל־זֵכֵֶר לָמוֹ. וַֽ֭יהֹוָה לְעוֹלָ֣ם יֵשֵׁ֑ב כּוֹנֵ֖ן לַמִּשְׁפָּ֣ט כִּסְאֽוֹ׃ בִּמְהֵרָה בְיָמֵינוּ אָמֵן:
 
 
-Ribono shel olam. Yecherad libênu veyitár mimmeqomô. Asher kivyachol ein hashêm shalem veêin kissô shalem ad sheyimacheh zêcher Amalek, zê kamá meot shanim. Oy na lanu ki chatanu, vehên beavon cholanu, chulin hu lanu, ki avonoteinu hittu ele leachêv mechiate Amalek, mah nedabêr umah nitzahek, uvlev nishbar venidkeh atanu lechalót panecha. Anna Adonai aseh lemaan shimcha hagadol, vetachnia vetimacheh et zêcher Amalek, uteabêd col-zêcher lamo. Veh' Adonai leolam yeshêv, konein lamishpat kissô. Bimehera beyameinu, amen.
-
-
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 21
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/21](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/21)
 
 
 (ט) וַהֲרֵינִי מְקַיֵּם מִצְוָה לִזְכּוֹר שֶׁהִצִּיל הַשֵׁם אֶת אֲבוֹתֵינוּ מִבָּלָק וּבִלְעָם, כְּמוֹ שֶׁנֶּאֱמַר (מיכה ו ה) עַמִּ֗י זְכׇר־נָא֙ מַה־יָּעַ֗ץ בָּלָק֙ מֶ֣לֶךְ מוֹאָ֔ב וּמֶה־עָנָ֥ה אֹת֖וֹ בִּלְעָ֣ם בֶּן־בְּע֑וֹר מִן־הַשִּׁטִּים֙ עַד־הַגִּלְגָּ֔ל לְמַ֕עַן דַּ֖עַת צִדְק֥וֹת יְהֹוָֽה׃
-
-
-(9) E eis que estou cumprindo a mitzvá de lembrar como o Nome salvou nossos antepassados de Balak e Bil'am, como está dito (Mikhah 6:5): "Povo meu, lembra agora do que planejou Balak, rei de Moav, e do que respondeu a ele Bil'am ben Beor, desde Shittim até Gilgal, para que conheçamos as justiças de Hashem."
 
 
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 22
@@ -5273,18 +4538,12 @@ Ribono shel olam. Yecherad libênu veyitár mimmeqomô. Asher kivyachol ein hash
 וִיהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ. שֶׁתִּתְמַלֵּא רַחֲמִים עָלֵינוּ. יְהִֽי־חַסְדְּךָ֣ יְהֹוָ֣ה עָלֵ֑ינוּ כַּ֝אֲשֶׁ֗ר יִחַ֥לְנוּ לָֽךְ: וְתָפֵר עֲצַת אוֹיְבֵינוּ, הָפֵר עֲצָתָם וְקַלְקֵל מַחְשְׁבוֹתָם, וְהָשֵׁב גְּמוּלָם בְּרֹאשָׁם, וְלֹא תַעֲשֶֹינָה יְדֵיהֶם תּוּשִׁיָּה. וּפְצֵנוּ וְהַצִּילֵנוּ מִכָּל צָרָה, כִּי בְךָ בָטָחְנוּ, וּבְחַסְדְּךָ הַגָּדוֹל בֶּאֱמֶת נִשְׁעָנְנוּ, וּבְשִׁמְךָ נֶעֱזָרְנוּ. הַטּוֹב כִּי לֹא כָלוּ רַחֲמֶיךָ, וְהַמְרַחֵם כִּי לֹא תַמּוּ חֲסָדֶיךָ, כִּי מֵעוֹלָם קִוִּינוּ לָךְ. חוּס וְרַחֵם כִּי שִׁמְךָ נִקְרָא עָלֵינוּ. וְקַיֵּם לָנוּ מַה שֶׁהִבְטַחְתָּנוּ וְאַף־גַּם־זֹ֠את בִּֽהְיוֹתָ֞ם בְּאֶ֣רֶץ אֹֽיְבֵיהֶ֗ם לֹֽא־מְאַסְתִּ֤ים וְלֹֽא־גְעַלְתִּים֙ לְכַלֹּתָ֔ם לְהָפֵ֥ר בְּרִיתִ֖י אִתָּ֑ם כִּ֛י אֲנִ֥י יְהֹוָ֖ה אֱלֹהֵיהֶֽם׃ יִֽהְי֥וּ לְרָצ֨וֹן ׀ אִמְרֵי־פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הֹוָ֗ה צוּרִ֥י וְגֹאֲלִֽי:
 
 
-Ribono shel olam. Modim anachnu lach al col hatovot vehanissim vehaniflaot sheasis imanu veim avoteinu, uvechelal rachamecha mah shehifleta laasôt laavoteinu bamidbar vehitzaltam mibalak uvilam, vehafarta atzatam vekilkalta machshavotam, velo nitkaas bayout hayem. Vecatuv, vaiyahafoc Adonai Eloheicha lecha et haklalah livracha ki ahavcha Adonai Eloheicha. Veal culam yitbarech veyitromem veyitnasê shimecha malkeinu leolam vaed. Vecol hachayim yoduchah selah. Veyehi ratzon milfanecha Adonai Eloheinu veilohei avoteinu. She titmale rahamim aleinu. Yehi chasdecha Adonai aleinu caasher yichalnu lach. Vetaper atzat oyveinu, hareir atzatam vekalkel machshavotam, vehashêv gemulam beroshâm, velo taaseinah yedeihem tusiah. Uftzeinu vehatzileinu micol tzarah, ki becha batadnu, uvechasdecha hagadol beemet nishanadnu, uveshimecha neezaradnu. Hatov ki lo chalu rachamecha, vehamracheim ki lo tamu chasadecha, ki meiolam kivvinu lach. Chus veracheim ki shimecha nikra aleinu. Vekayeim lanu mah shehibtachtanu veaf gam zot biheyotam beeretz oyveihem lo meastim velo gealtim lechalotam lehafer briti itam ki ani Adonai Eloheihem. Yihyu leratzon imrei fi vehagyon libi lefanecha Adonai tzuri vegôali.
-
-
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 23
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/23](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/23)
 
 
 (י) הֲרֵינִי זוֹכֵר אֶת יְרוּשָׁלַיִם, כְּמוֹ שֶׁנֶּאֱמַר (תהלים קלז ה) אִֽם־אֶשְׁכָּחֵ֥ךְ יְֽרוּשָׁלָ֗‍ִם תִּשְׁכַּ֥ח יְמִינִֽי׃ תִּדְבַּֽק־לְשׁוֹנִ֨י ׀ לְחִכִּי֮ אִם־לֹ֢א אֶ֫זְכְּרֵ֥כִי אִם־לֹ֣א אַ֭עֲלֶה אֶת־יְרוּשָׁלַ֑‍ִם עַ֗֝ל רֹ֣אשׁ שִׂמְחָתִֽי׃
-
-
-(10) Eis que estou lembrando de Yerushalayim, como está dito (Tehilim 137:5): "Se eu me esquecer de ti, Yerushalayim, que minha mão direita se esqueça. Minha língua se apegue ao meu céu da boca se eu não me lembrar de ti, se não elevar Yerushalayim acima da minha maior alegria."
 
 
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 24
@@ -5295,9 +4554,6 @@ Ribono shel olam. Modim anachnu lach al col hatovot vehanissim vehaniflaot sheas
 וִיהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ. שֶׁתְּרַחֵם עַל יְרוּשָׁלַיִם עִיר הַקוֹדֶשׁ, הָעִיר אֲשֶׁר בָּחַרְתָּ, וְעַל מִקְדָּשְׁךָ בְּרַחֲמֶיךָ הָרַבִּים. וְקַיֵּם לָנוּ מַה שֶׁהִבְטַחְתָּנוּ בּוֹנֵ֣ה יְרֽוּשָׁלַ֣‍ִם יְהֹוָ֑ה נִדְחֵ֖י יִשְׂרָאֵ֣ל יְכַנֵּֽס׃ אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ, מֶלֶךְ רַחֲמָן רַחֵם עָלֵינוּ, טוֹב וּמֵטִיב הִדָּרֶשׁ לָנוּ, שׁוּבָה עָלֵינוּ בַּהֲמוֹן רַחֲמֶיךָ, בִּגְלַל אָבוֹת שֶׁעָשֹוּ רְצוֹנֶךָ, כּוֹנֵן בֵּית מִקְדָּשְׁךָ עַל מְכוֹנוֹ, הַרְאֵינוּ בְּבִנְיָנוֹ, שַֹמְּחֵנוּ בְּתִקּוּנוֹ, וְהָשֵׁב שְׁכִינָתְךָ לְתוֹכוֹ, וְהָשֵׁב כֹּהֲנִים לַעֲבוֹדָתָם, וּלְוִיִּים לְשִׁירָם וּלְזִמְרָם. בִּמְהֵרָה בְיָמֵינוּ אָמֵן:
 
 
-Viyehi ratson milfanecha Adonai Eloheinu veElohei avoteinu, sheetrachêm al Yerushalayim ir hakodesh, hair asher bacharta, veal mikedashcha berachamecha harabim. Vekayeim lanu mah shehibtachtanu boneh Yerushalayim Adonai, nidchei Yisrael yechanes. Eloheinu veElohei avoteinu, melech rachaman rachêm aleinu, tov umeitiv hidarêsh lanu, shuvah aleinu bahamon rachamecha, biglal avot sheasu retzonecha, konein beit mikedashcha al mechono, hareinu bevinyano, samecheinu betikunô, vehashev Shechinatcha letôcho, vehashev cohanim leavodatam, uleviim leshiram ulzimram. Bimehera beyameinu, Amen.
-
-
 ###### Siddur Edot HaMizrach, Additions for Shacharit, Ten Remembrances 25
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/25](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Additions%20for%20Shacharit,_Ten%20Remembrances/r/25)
@@ -5305,9 +4561,6 @@ Viyehi ratson milfanecha Adonai Eloheinu veElohei avoteinu, sheetrachêm al Yeru
 
 כשיוצא מבית הכנסת אומר: 
 יְהֹוָ֤ה ׀ נְחֵ֬נִי בְצִדְקָתֶ֗ךָ לְמַ֥עַן שׁוֹרְרָ֑י הושר [הַיְשַׁ֖ר] לְפָנַ֣י דַּרְכֶּֽךָ׃ וְיַעֲקֹ֖ב הָלַ֣ךְ לְדַרְכּ֑וֹ וַיִּפְגְּעוּ־ב֖וֹ מַלְאֲכֵ֥י אֱלֹהִֽים׃ וַיֹּ֤אמֶר יַעֲקֹב֙ כַּאֲשֶׁ֣ר רָאָ֔ם מַחֲנֵ֥ה אֱלֹהִ֖ים זֶ֑ה וַיִּקְרָ֛א שֵֽׁם־הַמָּק֥וֹם הַה֖וּא מַֽחֲנָֽיִם׃
-
-
-Quando sai da sinagoga, diz: Adonai nachêni vetsidkatecha lemaan shorerai, hayasher lefanai darkecha. Veiakov halach ledarko vayifgeu vo malachei Elohim. Vayomer Yaakov chaasher raam machaneh Elohim zeh, vayikra shem hamakom hahu Machanaim.
 
 
 
@@ -5648,9 +4901,6 @@ Behold, please, our affliction fight our battle, speedily redeem us, [with] a co
 בתענית ציבור השליח ציבור אומר בחזרה
 
 
-No jejum público, o shaliach tzibur repete em voz alta.
-
-
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 15
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/15](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/15)
@@ -5659,18 +4909,12 @@ No jejum público, o shaliach tzibur repete em voz alta.
 **עֲנֵֽנוּ** אָבִינוּ עֲנֵֽנוּ בְּיוֹם צוֹם הַתַּֽעֲנִית הַזֶּה, כִּי בְצָרָה גְדוֹלָה אֲנָֽחְנוּ. אַל־תֵּֽפֶן לְרִשְׁעֵֽנוּ, וְאַל־תִּתְעַלָּם מַלְכֵּֽנוּ מִבַּקָּשָׁתֵֽנוּ. הֱיֵה נָא קָרוֹב לְשַׁוְעָתֵֽנוּ, טֶֽרֶם נִקְרָא אֵלֶֽיךָ אַתָּה תַעֲנֶה, נְדַבֵּר וְאַתָּה תִשְׁמַע, כַּדָּבָר שֶׁנֶּאֱמַר: וְהָיָ֥ה טֶֽרֶם־יִקְרָ֖אוּ וַאֲנִ֣י אֶעֱנֶ֑ה ע֛וֹד הֵ֥ם מְדַבְּרִ֖ים וַאֲנִ֥י אֶשְׁמָֽע: כִּי אַתָּה יְהֹוָה פּוֹדֶה וּמַצִּיל, וְעוֹנֶה וּמְרַחֵם בְּכָל־עֵת צָרָה וְצוּקָה:
 
 
-Anênu Avinu, anênu bêyom tsom hataaniit haze, ki vetsarah gêdolah anachnu. Al-têfen lêrishênu, veal-tit'alám malchênu mibakkashatênu. Heye na karov lêshavatênu, terem nikra êlecha atah taane, nêdaber veatah tishma, kadavar shenêemar: vehaya terem yikrá'u vaani eeneh, od hem m'dabrim vaani eshma. Ki atah Adonai podeh umatsil, veoneh um'rachêm bêchol-êt tsarah vêtsuka.
-
-
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 16
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/16](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/16)
 
 
 בָּרוּךְ אַתָּה יְהֹוָה הָעוֹנֶה לְעַמּוֹ יִשְׂרָאֵל בְּעֵת צָרָה:
-
-
-Baruch ata Adonai, haoneh leamô Yisra'el be'et tzarah.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 17
@@ -5791,9 +5035,6 @@ Dwell within Jerusalem Your city, as You spoke about, the throne of David, Your 
 **בתשעה באב** אומרים: **נַחֵם** יְהֹוָה אֱלֹהֵֽינוּ אֶת אֲבֵלֵי צִיּוֹן וְאֶת אֲבֵלֵי יְרוּשָׁלַיִם, וְאֶת הָעִיר הַחֲרֵבָה וְהַבְּזוּיָה, וְהַשּׁוֹמֵמָה, מִבְּלִי בָנֶֽיהָ הִיא יוֹשֶׁבֶת, וְרֹאשָׁהּ חָפוּי כְּאִשָּׁה עֲקָרָה שֶׁלֹא יָלָֽדָה. וַיְבַלְּעוּהָ לִגְיוֹנִים וַיִּירָשֽׁוּהָ, וַיַּטִּֽילוּ אֶת עַמְּךָ יִשְׂרָאֵל לַחֶֽרֶב, וַיַּהַרְגוּ בְזָדוֹן חֲסִידֵי עֶלְיוֹן. עַל־כֵּן צִיּוֹן בְּמֶֽרֶר תִּבְכֶּה, וִירֽוּשָׁלַֽיִם תִּתֵּן קוֹלָהּ: לִבִּי לִבִּי עַל חַלְלֵיהֶם, מֵעַי מֵעַי עַל הֲרוּגֵיהֶם: כִּי אַתָּה יְהֹוָה בָּאֵשׁ הֵצַתָּהּ, וּבָאֵשׁ אַתָּה עָתִיד לִבְנוֹתָהּ, כַּכָּתוּב: וַאֲנִ֤י אֶֽהְיֶה־לָּהּ֙ נְאֻם־יְהֹוָ֔ה ח֥וֹמַת אֵ֖שׁ סָבִ֑יב וּלְכָב֖וֹד אֶֽהְיֶ֥ה בְתוֹכָֽהּ׃
 
 
-No nono dia de Av dizemos: Nacheim Adonai Elohênu et avelei Tsiyon ve'et avelei Yerushaláim, ve'et haír hachareivah vehabzuyah, vehashomemah, mibeli vanéiha hi yoshévet, veroshája chafui k'ishshah akrarah sheilo yaladah. Vayevale'uha ligyonim vayirashuha, vayatilu et amecha Yisra'el lacherev, vayahargu vezadon chasidêi elyon. Al kein Tsiyon bamerer tivkeh, viYerushaláim titen kolah: Libbi libbi al chaleileihem, me'ay maiy ay al harugeihem. Ki ata Adonai ba'esh hetzatah, uvá'esh ata atid livnotah, kakanú: Vaani eh'yeh lah, ne'um Adonai, chomat ésh saviv, ulechavod eh'yeh betochah.
-
-
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 28
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/28](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/28)
@@ -5801,9 +5042,6 @@ No nono dia de Av dizemos: Nacheim Adonai Elohênu et avelei Tsiyon ve'et avelei
 
 בָּרוּךְ אַתָּה יְהֹוָה, מְנַחֵם צִיּוֹן בְּבִנְיַן יְרוּשָׁלַיִם: 
 וממשיכים "את צמח" וכו'
-
-
-Baruch ata Adonai, menacheim Tsiyon bivniyan Yerushalaim. E continuamos com "Et tzemach" etc.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 29
@@ -5848,9 +5086,6 @@ Hear our voice L·rd our G·d, merciful Father, have pity mercy upon us, accept 
 **עֲנֵנוּ** אָבִינוּ עֲנֵנוּ בְּיוֹם צוֹם הַתַּֽעֲנִית הַזֶּה כִּי בְצָרָה גְדוֹלָה אֲנָֽחְנוּ. אַל־תֵּֽפֶן לְרִשְׁעֵֽנוּ, וְאַל־תִּתְעַלָּם מַלְכֵּֽנוּ מִבַּקָּשָׁתֵֽנוּ. הֱיֵה נָא קָרוֹב לְשַׁוְעָתֵֽנוּ. טֶֽרֶם נִקְרָא אֵלֶֽיךָ אַתָּה תַֽעֲנֶה, נְדַבֵּר וְאַתָּה תִשְׁמַע, כַּדָּבָר שֶׁנֶּאֱמַר: וְהָיָ֥ה טֶֽרֶם־יִקְרָ֖אוּ וַאֲנִ֣י אֶעֱנֶ֑ה ע֛וֹד הֵ֥ם מְדַבְּרִ֖ים וַאֲנִ֥י אֶשְׁמָֽע: כִּי אַתָּה יְהֹוָה פּוֹדֶה וּמַצִּיל וְעוֹנֶה וּמְרַחֵם בְּכָל־עֵת צָרָה וְצוּקָה.
 
 
-Na oração de jejum, o indivíduo diz "Anenu", e também o emissário da congregação que esqueceu de recitá-la entre a Bênção do Redentor e a Bênção do Cura-dor deve dizer aqui “Anenu” sem encerramento. Anenu Avinu, anenu beYom tzom haTa'anit hazeh, ki vetzarah gedolah anachnu. Al-tenaf leRisheinu, veAl-tit'alam Malkeinu mibakkashateinu. Heyeh na karov lishav'ateinu. Terem nikkra elecha atah ta'aneh, nedaber veAtah tishma, kadavar shenemar: vehaya terem-yikra'u ve'ani e'eneh, od hem medabrimim ve'ani eshma. Ki Atah Adonai podeh umatzil veoneh umeracheim bekhol-eit tzarah vetzukah.
-
-
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 33
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/33](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/33)
@@ -5858,9 +5093,6 @@ Na oração de jejum, o indivíduo diz "Anenu", e também o emissário da congre
 
 נוסח עננו בג׳ צומות (סנסן ליעיר ג:ט)
 **עֲנֵֽנוּ** אָבִֽינוּ עֲנֵֽנוּ בְּיוֹם צוֹם הַתַּֽעֲנִית הַזֶּה כִּי בְצָרָה גְדוֹלָה אֲנָֽחְנוּ, עַל כָּל־אֲשֶׁר חָטָֽאנוּ עָוִֽינוּ פָּשַֽׁעְנוּ אֲנַֽחְנוּ וַאֲבוֹתֵֽינוּ, וְעַל יְדֵי זֶה חָֽרְבָֽה עִירֵֽנוּ וְשָׁמֵם מִקְדָּשֵֽׁנוּ, אוֹי וַאֲבוֹי לָנוּ כִּי עֲוֹנֹתֵֽינוּ הִטּוּ אֵֽלֶּה וּפְשָׁעֵֽינוּ הֶאֱרִיכוּ קִצֵּֽנוּ, אֵין לָֽנוּ פֶּה לְהָשִׁיב וְלֹא מֵֽצַח לְהָרִים רֹאשׁ, וּכְמוֹ צַֽעַר בְּנַפְשֵֽׁנוּ עַל חֻרְבַּן בֵּית הַמִּקְדָּשׁ וּבִטּוּל תּוֹרָה וַעֲבוֹדָה זֶה כַּמָּה מֵאוֹת שָׁנִים וְזֶה צַֽעַ״ר הַשָּׁמָֽיִם, אֲהָהּ עָלֵֽינוּ. לָכֵן עַתָּה שַֽׁבְנוּ אֵלֶֽיךָ בְּבֹֽשֶׁת וְחֶרְפָּה וּכְלִמָּה וּבְדֶֽמַע לֵב נְבַקְשָׁה מֵאֱלֹהֵֽינוּ מְרַחֵם, אָֽנָּֽא יְהֹוָה, יְהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, שֶׁיְּהֵא מִעוּט חֶלְבֵּֽנוּ וְדָמֵֽינוּ הַמִּתְמָעֵט בְּתַעֲנִיתֵֽנוּ הַיּוֹם כַּחֵֽלֶב מֻנָּח עַל גַּבֵּי הַמִּזְבֵּֽחַ, שֶׁתְּכַפֵּר בּוֹ כָּל־חַטֹּאתֵֽינוּ עֲוֹנֹתֵֽינוּ וּפְשָׁעֵֽינוּ. הָאֵר פָּנֶֽיךָ עַל מִקְדָּֽשְׁךָֽ הַשָּׁמֵם לְמַֽעַן אֲדֹנָי, וּבָא לְצִיּוֹן גּוֹאֵל. אַל־תֵּֽפֶן לְרִשְׁעֵֽנוּ, וְאַל־תִּתְעַלָּם מַלְכֵּֽנוּ מִבַּקָּשָׁתֵֽנוּ. הֱיֵה נָא קָרוֹב לְשַׁוְעָתֵֽנוּ. טֶֽרֶם נִקְרָא אֵלֶֽיךָ אַתָּה תַֽעֲנֶה, נְדַבֵּר וְאַתָּה תִשְׁמַע, כַּדָּבָר שֶׁנֶּאֱמַר: וְהָיָ֥ה טֶֽרֶם־יִקְרָ֖אוּ וַאֲנִ֣י אֶעֱנֶ֑ה ע֛וֹד הֵ֥ם מְדַבְּרִ֖ים וַאֲנִ֥י אֶשְׁמָֽע: כִּי אַתָּה יְהֹוָה פּוֹדֶה וּמַצִּיל וְעוֹנֶה וּמְרַחֵם בְּכָל־עֵת צָרָה וְצוּקָה.
-
-
-O texto do "Anenu" nos Três Jejuns (citado em Sanhedrin 3:9 ): Anênu Avinu, anênu beyom tsom hataanit hazeh, ki vetsarah gedolah anachnu. Al kol asher chata nu avinu pashanu anachnu vaavoteinu, veal yedei zeh charvah irênu veshamem mikdashênu. Oy vaavoy lanu, ki avonoteinu hitu eleh ufsheaneinu heerichu kitzênu. Ein lanu peh lehashiv velo metzach leharim rosh, uchemotsa'ar benafshênu al churban Beit Hamikdash uvittul Torah vaavodah, zeh kamah meot shanim, vezeh tza'ar hashamayim, ahah aleinu. Lachen ata shavnu eilecha bevoshet vecherpah uchlimah uvdeima lev nevakshah meEloheinu meracheim. Ana Adonai, yehi ratzon milfanecha Adonai Eloheinu veilohei avoteinu, sheyehi mi'ut chelevênu vedamênu hamitma'et beta'aniteinu hayom kachélev munach al gabbei hamizbe'ach, shtechefer bo chol chatoteinu avonoteinu ufsheaneinu. Ha'er panecha al mikdashecha hashamem lema'an Adonai, uvá letzion go'el. Al tefen lerisheinu, ve'al tit'alám Malkeinu mibakashateinu. Heye na karov lesha'avateinu. Terem nikra eilecha atah ta'aneh, nedabber ve'atah tishma, kadavar shene'emar: Vehayah terem yikra'u va'ani e'eneh, od hem medabrim va'ani eshma. Ki ata Adonai podeh umatzil ve'oneh umeracheim bechol et tzarah vetzukah.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 34
@@ -6060,18 +5292,12 @@ Upon all of these, You are Blessed, You are Exalted Uplifted (in our mouths) alw
 ברכת כהנים
 
 
-Birkat Cohanim:
-
-
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 52
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/52](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/52)
 
 
 בתענית ציבור כשמתפללים מנחה קטנה תוך חצי שעה סמוך לשקיעה, אומרים ברכת כהנים:
-
-
-Durante o jejum público, quando se reza a Minchá pequena dentro de meia hora próximo ao pôr do sol, diz-se a Birkat Cohanim:
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 53
@@ -6083,9 +5309,6 @@ Durante o jejum público, quando se reza a Minchá pequena dentro de meia hora p
 לְשֵׁם יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּיהּ. בִּדְחִֽילוּ וּרְחִֽימוּ. וּרְחִֽימוּ וּדְחִֽילוּ. לְיַחֲדָא שֵׁם יוֹ"ד קֵ"א בְּוָא"ו קֵ"א בְּיִחוּדָא שְׁלִים. בְּשֵׁם כָּל־יִשְׂרָאֵל הִנֵּה אָנֹכִי מוּכָן וּמְזוּמָן לְקַיֵּם מִצְוַת עֲשֵׂה לְבָרֵךְ אֶת יִשְׂרָאֵל בִּרְכַּת כֹּהַנִים בִּנְשִׂיאוּת כַּפַּיִם, לַעֲשׂוֹת נַֽחַת רֽוּחַ לְיֽוֹצְרֵֽנוּ וּלְהַמְשִׁיךְ שֶׁפַע וּבְרָכָה לְכָל־הָעוֹלָמוֹת וְלַעֲשׂוֹת רְצוֹן בּֽוֹרְאֵֽנוּ. וִיהִ֤י ׀ נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ:
 
 
-Quando o Cohen se levanta para erguer suas mãos [para abençoar], deve dizer (Ben Ish Chai, Tetzavê 12): Leshem yichud Kudsha Brich Hu ushchintêi. Bidchilu urchimu, urchimu udchilu. Leyachda shem Yod Kei uvav Kei biyichuda shleim. Beshem col Yisraêl, hinê anochi muchan umzuman lekayem mitzvat ase levarêch et Yisraêl birchat Cohanim binisiut capayim, laasot nachat ruach leyotzerênu ulhamsheech shefa uvracha lcol haolamot uleasot retzon boreênu. Vihii noam Adonai Eloheinu aleinu umaase yadeinu conenah aleinu umaase yadeinu conenêhu.
-
-
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 54
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/54](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/54)
@@ -6095,9 +5318,6 @@ Quando o Cohen se levanta para erguer suas mãos [para abençoar], deve dizer (B
 יְהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ שֶׁתִּהְיֶה בְּרָכָה זוֹ שֶׁצִּּוִיתָֽנוּ לְבָרֵךְ אֶת־עַמְּךָ יִשְׂרָאֵל בְּרָכָה שְׁלֵמָה וְלֹא יִהְיֶה בָהּ מִכְשׁוֹל וְעָוֹן מֵעַתָּה וְעַד עוֹלָם:
 
 
-E quando os Cohanim se colocam no duchan [após responderem Modim d'Rabbanan], dizem: Yehiyê ratson milifanecha Adonai Eloheinu veElohei avoteinu sheetihyeh berachá zo sheetzivitanu levarech et amecha Yisra'el berachá shlemá velo yihyeh bah michshol ve'avon me'ata ve'ad olam.
-
-
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 55
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/55](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/55)
@@ -6105,9 +5325,6 @@ E quando os Cohanim se colocam no duchan [após responderem Modim d'Rabbanan], d
 
 אם יש יותר מכהן אחד קורא להם החזן: כֹּהֲנִים: והכהנים מברכים: 
 בָּרוּךְ אַתָּה יְהֹוָה, אֱלֹהֵֽינוּ מֶֽלֶךְ הָֽעוֹלָם, אֲשֶׁר קִדְּשָֽׁנוּ בִּקְדֻשָּׁתוֹ שֶׁל־אַֽהֲרֹן, וְצִוָּֽנוּ לְבָרֵךְ אֶת־עַמּוֹ יִשְׂרָאֵל בְּאַֽהֲבָה: הקהל עונים אמן:
-
-
-Se houver mais de um Cohen presente, o chazan chama-os: Cohanim. E os Cohanim abençoam: Baruch ata Adonai, Eloheinu Melech haOlam, asher kidshanu bikdushato shel Aharon, vetzivanu levarech et amo Yisrael beAhava. A congregação responde: Amem.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 56
@@ -6154,18 +5371,12 @@ Se houver mais de um Cohen presente, o chazan chama-os: Cohanim. E os Cohanim ab
 אם אין כהנים אומר החזן:
 
 
-Se não houver kohanim, o chazan diz:
-
-
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 60
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/60](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/60)
 
 
 **אֱלֹהֵינוּ** וֵאלֹהֵי אֲבוֹתֵינוּ, בָּרְכֵנוּ בַּבְּרָכָה הַמְשֻׁלֶּשֶת בַּתּוֹרָה הַכְּתוּבָה עַל יְדֵי מֹשֶׁה עַבְדֶּֽךָ, הָאֲמוּרָה מִפִּי אַהֲרֹן וּבָנָיו הַכֹּהֲנִים עַם קְדוֹשֶׁיךָ כָּאָמוּר:
-
-
-Eloheinu veElohei avoteinu, barechenu habberachah hamushellet bahatorah hakktuvah al yedei Moshe avdecha, haamurah mipi Aharon uvanei hem haccohanim am kedoshecha kaamur:
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 61
@@ -6242,9 +5453,6 @@ My G·d! Guard my tongue from Bad, my lips from [speaking] deceit. And those tha
 סגולה לומר פסוק המתחיל וגומר באות שמתחיל וגומר שמו לְ֭מַעַן יֵחָלְצ֣וּן יְדִידֶ֑יךָ הוֹשִׁ֖יעָה יְמִֽינְךָ֣ וַעֲנֵֽנִי:
 
 
-É uma virtude dizer o versículo que começa e termina com a letra com a qual o nome dele começa e termina: "Lema'an yeichaltzun Yedidecha, hoshia yeminecha va'aneini."
-
-
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 68
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/68](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/68)
@@ -6256,9 +5464,6 @@ My G·d! Guard my tongue from Bad, my lips from [speaking] deceit. And those tha
 יְהִי רָצוֹן מִלְּפָנֶיךָ, יְהֹוָה אֱלהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, שֶׁתִתֶּן לָֽנוּ חַיִּים אֲרוּכִים, חַיִּים שֶׁל שָׁלוֹם, חַיִּים שֶׁל טוֹבָה, חַיִּים שֶׁל בְּרָכָה, חַיִּים שֶׁל פַּרְנָסָה, חַיִּים שֶׁל חִלּוּץ עֲצָמוֹת, חַיִּים שֶׁיֵשׁ בָּהֶם יִרְאַת חֵטְא, חַיִּים שֶׁאֵין בָּהֶם בּוּשָׁה וּכְלִמָּה, חַיִּים שֶׁל עֹֽשֶׁר וְכָבוֹד, חַיִּים שֶׁתְּהֵא בָֽנוּ אַהֲבַת תּוֹרָה וְיִרְאַת שָׁמַֽיִם, חַיִּים שֶׁתְּמַּלֵא אֶת־כָל־מִשְׁאֲלוֹת לִבֵּֽנוּ לְטוֹבָה:
 
 
-Yihyu leratzon imrei-fi vehagyon libi lefanêcha, Adonai tzuri vegóali. Yehi ratzon milfanêcha, Adonai Eloheinu veilohei avoteinu, shetiten lanu chayim aruchim, chayim shel shalom, chayim shel tovah, chayim shel brachah, chayim shel parnasah, chayim shel chilutz atzamot, chayim sheyesh bahem yirat chet, chayim sheein bahem bushah uchlumah, chayim shel osher vekavod, chayim shetehê bahem ahavat Torah veyirat shamayim, chayim shetemale et kol mishalot libeinu letovah.
-
-
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 69
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/69](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/69)
@@ -6266,9 +5471,6 @@ Yihyu leratzon imrei-fi vehagyon libi lefanêcha, Adonai tzuri vegóali. Yehi ra
 
 הרוצה להתענות תענית יחיד למחר, יקבל על עצמו את התענית בתפילת מנחה בנוסח זה 
 רִבּוֹן הָעוֹלָמִים, הֲרֵינִי לְפָנֶיךָ עַל תְּנַאי בְּתַעֲנִית נְדָבָה לְמָחָר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכוֹכָבִים, וְאִם לֹא אוּכַל אוֹ לֹא אֶרְצֶה, כְּשֶׁאוֹמֵר מִזְמוֹר לְדָוִד ה' רוֹעִי, אוּכַל לְהַפְסִיק, וְלֹא יִהְיֶה בִי שׁוּם עֲוֹן. אֲבָל יְהִי רָצוֹן מִלְּפָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי, שֶׁתִתֵּן בִּי כֹּחַ וּבְרִיאוּת, וְאֶזְכֶּה לְהִתְעַנּוֹת לְמָחָר, וּתְקַבְּלֵנִי בְּאַהֲבָה וּבְרָצוֹן, וּתְזַכֵּנִי לָשׁוּב בִּתְשׁוּבָה שְׁלֵמָה, וְתַעֲנֶה עֲתִירָתִי, וְתִשְׁמַע תְּפִלָּתִי, כִּי אַתָּה שׁוֹמֵעַ תְּפִלַּת כָּל־פֶּה, בָּרוּךְ שׁוֹמֵעַ תְּפִלָּה:
-
-
-Quem deseja jejuar um jejum individual no dia seguinte, deve aceitar o jejum durante a oração de Minchá com esta formulação: Ribon haolamim, hareini lefanêcha al tenai b'ta'anit nedavah lemáchar me'alot hashachar ad tset hakochavim, ve'im lo uchal o lo ertzeh, kesheomer mizmor ledavid Adonai roi, uchal lehafsiach, velo yihyê bi shum avon. Aval yehi ratzon milfanecha Adonai Elohái veilohei avotai, shetiten bi choach uvrirut, ve'ezke lehit'anot lemáchar, utkableni be'ahavah uveratzon, utzakêni lashuv bitshuvah shelemah, vet'aaneh atirati, vetishma tefilati, ki ata shome'a tefilat kol peh, baruch shome'a tefilah.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 70
@@ -6676,9 +5878,6 @@ Our Father, Our King, do not return us empty-[handed] before You
 בימים שאין בהם תחנון אומרים
 
 
-Yehi shem Adonai mevorách, meata veád olam. Mimizrach shemesh ad mevoó, mehulál shem Adonai. Ram al col goyim Adonai, al hashamáyim kevodó. Adonai adonênu, mah adir shimchá becol haaretz. E depois o chazan diz o Chatzi Kaddish.
-
-
 ###### Siddur Edot HaMizrach, Weekday Mincha, Amida 107
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/107](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Amida/r/107)
@@ -6870,9 +6069,6 @@ May He Who creates peace in His high places, may He with His mercy, make peace u
 בערב שבת אין אומרים "למנצח" ובחול המועד סוכות ופסח יש נוהגים לומר את מזמור החג במקום "למנצח"
 
 
-Na véspera de Shabat não se recita "Lamenatzeach", e durante Chol HaMoed de Sukot e Pesach, alguns têm o costume de recitar o salmo do festival em vez de "Lamenatzeach".
-
-
 ###### Siddur Edot HaMizrach, Weekday Mincha, Vidui 17
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Vidui/r/17](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Vidui/r/17)
@@ -6914,18 +6110,12 @@ The L·rd has reigned. He attired Himself in Majesty. The L·rd has attired gird
 בתענית ציבור אומרים
 
 
-Em um jejum coletivo, recita-se:
-
-
 ###### Siddur Edot HaMizrach, Weekday Mincha, Vidui 21
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Vidui/r/21](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Vidui/r/21)
 
 
 (תהילים ק״ב:א׳-ב׳) **תְּ֭פִלָּה** לְעָנִ֣י כִֽי־יַעֲטֹ֑ף וְלִפְנֵ֥י יְ֝הֹוָ֗ה יִשְׁפֹּ֥ךְ שִׂיחֽוֹ׃ יְ֭הֹוָה שִׁמְעָ֣ה תְפִלָּתִ֑י וְ֝שַׁוְעָתִ֗י אֵלֶ֥יךָ תָבֽוֹא׃ אַל־תַּסְתֵּ֬ר פָּנֶ֨יךָ ׀ מִמֶּנִּי֮ בְּי֢וֹם צַ֫ר לִ֥י הַטֵּֽה־אֵלַ֥י אׇזְנֶ֑ךָ בְּי֥וֹם אֶ֝קְרָ֗א מַהֵ֥ר עֲנֵֽנִי׃ כִּֽי־כָל֣וּ בְעָשָׁ֣ן יָמָ֑י וְ֝עַצְמוֹתַ֗י כְּמוֹקֵ֥ד נִחָֽרוּ׃ הוּכָּה־כָעֵ֣שֶׂב וַיִּבַ֣שׁ לִבִּ֑י כִּֽי־שָׁ֝כַ֗חְתִּי מֵאֲכֹ֥ל לַחְמִֽי׃ מִקּ֥וֹל אַנְחָתִ֑י דָּבְקָ֥ה עַ֝צְמִ֗י לִבְשָׂרִֽי׃ דָּ֭מִיתִי לִקְאַ֣ת מִדְבָּ֑ר הָ֝יִ֗יתִי כְּכ֣וֹס חֳרָבֽוֹת׃ שָׁקַ֥דְתִּי וָאֶהְיֶ֑ה כְּ֝צִפּ֗וֹר בּוֹדֵ֥ד עַל־גָּֽג׃ כׇּל־הַ֭יּוֹם חֵרְפ֣וּנִי אוֹיְבָ֑י מְ֝הוֹלָלַ֗י בִּ֣י נִשְׁבָּֽעוּ׃ כִּי־אֵ֭פֶר כַּלֶּ֣חֶם אָכָ֑לְתִּי וְ֝שִׁקֻּוַ֗י בִּבְכִ֥י מָסָֽכְתִּי׃ מִפְּנֵֽי־זַעַמְךָ֥ וְקִצְפֶּ֑ךָ כִּ֥י נְ֝שָׂאתַ֗נִי וַתַּשְׁלִיכֵֽנִי׃ יָ֭מַי כְּצֵ֣ל נָט֑וּי וַ֝אֲנִ֗י כָּעֵ֥שֶׂב אִיבָֽשׁ׃ וְאַתָּ֣ה יְ֭הֹוָה לְעוֹלָ֣ם תֵּשֵׁ֑ב וְ֝זִכְרְךָ֗ לְדֹ֣ר וָדֹֽר׃ אַתָּ֣ה תָ֭קוּם תְּרַחֵ֣ם צִיּ֑וֹן כִּי־עֵ֥ת לְ֝חֶֽנְנָ֗הּ כִּי־בָ֥א מוֹעֵֽד׃ כִּי־רָצ֣וּ עֲ֭בָדֶיךָ אֶת־אֲבָנֶ֑יהָ וְֽאֶת־עֲפָרָ֥הּ יְחֹנֵֽנוּ׃ וְיִֽירְא֣וּ ג֭וֹיִם אֶת־שֵׁ֣ם יְהֹוָ֑ה וְֽכׇל־מַלְכֵ֥י הָ֝אָ֗רֶץ אֶת־כְּבוֹדֶֽךָ׃ כִּֽי־בָנָ֣ה יְהֹוָ֣ה צִיּ֑וֹן נִ֝רְאָ֗ה בִּכְבוֹדֽוֹ׃ פָּ֭נָה אֶל־תְּפִלַּ֣ת הָעַרְעָ֑ר וְלֹא־בָ֝זָ֗ה אֶת־תְּפִלָּתָֽם׃ תִּכָּ֣תֶב זֹ֭את לְד֣וֹר אַחֲר֑וֹן וְעַ֥ם נִ֝בְרָ֗א יְהַלֶּל־יָֽהּ׃ כִּֽי־הִ֭שְׁקִיף מִמְּר֣וֹם קׇדְשׁ֑וֹ יְ֝הֹוָ֗ה מִשָּׁמַ֤יִם ׀ אֶל־אֶ֬רֶץ הִבִּֽיט׃ לִ֭שְׁמֹעַ אֶנְקַ֣ת אָסִ֑יר לְ֝פַתֵּ֗חַ בְּנֵ֣י תְמוּתָֽה׃ לְסַפֵּ֣ר בְּ֭צִיּוֹן שֵׁ֣ם יְהֹוָ֑ה וּ֝תְהִלָּת֗וֹ בִּירוּשָׁלָֽ‍ִם׃ בְּהִקָּבֵ֣ץ עַמִּ֣ים יַחְדָּ֑ו וּ֝מַמְלָכ֗וֹת לַעֲבֹ֥ד אֶת־יְהֹוָֽה׃ עִנָּ֖ה בַדֶּ֥רֶךְ כחו [כֹּחִ֗י] קִצַּ֥ר יָמָֽי׃ אֹמַ֗ר אֵלִ֗י אַֽל־תַּ֭עֲלֵנִי בַּחֲצִ֣י יָמָ֑י בְּד֖וֹר דּוֹרִ֣ים שְׁנוֹתֶֽיךָ׃ לְ֭פָנִים הָאָ֣רֶץ יָסַ֑דְתָּ וּֽמַעֲשֵׂ֖ה יָדֶ֣יךָ שָׁמָֽיִם׃ הֵ֤מָּה ׀ יֹאבֵדוּ֮ וְאַתָּ֢ה תַ֫עֲמֹ֥ד וְ֭כֻלָּם כַּבֶּ֣גֶד יִבְל֑וּ כַּלְּב֖וּשׁ תַּחֲלִיפֵ֣ם וְֽיַחֲלֹֽפוּ׃ וְאַתָּה־ה֑וּא וּ֝שְׁנוֹתֶ֗יךָ לֹ֣א יִתָּֽמּוּ׃ בְּנֵֽי־עֲבָדֶ֥יךָ יִשְׁכּ֑וֹנוּ וְ֝זַרְעָ֗ם לְפָנֶ֥יךָ יִכּֽוֹן׃
-
-
-(Tehilim 102:1-2). Tefilá leani ki ia'tof velifnei Adonai yishpoch sichó. Adonai shim'á tefilati veshaavatí elécha tavó. Al tastir panecha mimeni beyom tzar li haté elai oznécha beyom ekra maher anéni. Ki cholú veashán Yamai veatzmotái kemoked nicharu. Huká kaeisev vayivash libi ki shachachti meachol lachmi. Mikol anchatí davaqa atzmi livshari. Damiti likat midbar hayiti ketzippor bodéd al gag. Col haiom cherpuni oyevai meholalái bi nishbau. Ki eifer kalechem achalti vesiquvai bivechi masachti. Mipnei za'amcha ve'kitzefecha ki nesatani vatashlichéni. Yamai ketzel natui vaani ka'eisev ibash. Veata Adonai le'olam teshev vezichrecha ledor vador. Ata takum terachem Tzion ki et lechenenah ki va moed. Ki ratzu avadecha et avaneha ve'et afarah yechonenu. Veyiru goyim et shem Adonai vecol malchei ha'aretz et kevodecha. Ki vaná Adonai Tzion nirá bichvodo. Paná el tefilat ha'ar'ar velo vazá et tefilatam. Tikatev zot ledor acharón ve'am nivrá yehalel Yah. Ki hishkip mimrom kodesh Adonai mishamaim el eretz hibit. Lishmoa enkat asir lefateach benei temutá. Lesaper betzion shem Adonai ut'hilato birushaláim. Behikabetz amim yachdav umamlachot la'avod et Adonai. Iná baderech cochi kitza yamai. Omaír Eli al ta'aléni bachatsi yamai bedor dorim shnotécha. Lifaním ha'aretz yasadta ume'asei yadecha shamayim. Hemá yovédú veata ta'amod veculám kabeged yivlu kalbush tachalifém veyachalifu. Veata hu ushnotécha lo yitamu. Benei avadecha yishkonu vezar'am lefanecha yikon.
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Vidui 22
@@ -6936,18 +6126,12 @@ Em um jejum coletivo, recita-se:
 ואומרים קדיש "יהא שלמא"
 
 
-E dizem o Kaddish "Yehê Shlamei".
-
-
 ###### Siddur Edot HaMizrach, Weekday Mincha, Vidui 23
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Vidui/r/23](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Mincha,_Vidui/r/23)
 
 
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תִּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
-
-
-Yitgadal veyitkadash shemêh rabá. [Amên] Bealma divra, kirvuteh, veyamlich malchuteh, veyatzmach purkanêh, vikarev meshicheh. [Amên] Bechayêchon uvêyomeichon uvêchayê dechol beit Yisra'el, baagalá uvizman kariv, veimru amên. [Amên] Yehê shemêh rabá mevarach lealam ulalmê almayá yitbarach. Veyishtabach. Veyitpaar. Veyitromam. Veyitnasei. Veyithadar. Veyitaaleh. Veyithalal shemêh dekudsha, bêrich hu. [Amên] Leela min chol birchatá, shiratá, tishbachatá venechematá, daamiran bealma, veimru amên. [Amên].
 
 
 ###### Siddur Edot HaMizrach, Weekday Mincha, Vidui 24
@@ -6957,9 +6141,6 @@ Yitgadal veyitkadash shemêh rabá. [Amên] Bealma divra, kirvuteh, veyamlich ma
 
 **יְהֵא** שְׁלָמָא רַבָּא מִן שְׁמַיָּא. חַיִּים וְשָׂבָע וִישׁוּעָה וְנֶחָמָה. וְשֵׁיזָבָא וּרְפוּאָה וּגְאוּלָה וּסְלִיחָה וְכַפָּרָה וְרֶוַח וְהַצָּלָה לָנוּ וּלְכָל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. [אָמֵן]
 **עוֹשֶׂה** שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. [אָמֵן]
-
-
-Yehê shlamá raba min shmaya. Chayim vesava viyshuá venechamá. Veshezava urefuá ugeulá uselichá vechapará veravach vehatzalá lanu ulechol amo Yisra'el. Veimru amên. [Amên]. Osseh shalom bimromav. Hu berachamav yaaseh shalom aleinu veal kol amo Yisra'el. Veimru amên. [Amên]
 
 
 
@@ -7004,9 +6185,6 @@ Therefore, we will hope to You L·rd, our G·d to see speedily the glory of Your
 
 
 וּבְתוֹרָתְךָ יְהֹוָה אֱלֹהֵינוּ כָּתוּב לֵּאמֹר. שְׁמַ֖ע יִשְׂרָאֵ֑ל יְהֹוָ֥ה אֱלֹהֵ֖ינוּ יְהֹוָ֥ה ׀ אֶחָֽד׃
-
-
-Uv'Toratecha Adonai Eloheinu katuv le'emor: Shema Yisra'el, Adonai Eloheinu, Adonai Echad.
 
 
 
@@ -7180,9 +6358,6 @@ With Eternal Love of the House of Israel – Your people – you loved – Torah
 קודם שיקרא קריאת שמע יכוין לקיים מצוות עשה שנצטוינו לקרא קריאת שמע שתי פעמים ביום, וגם יכוין לקיים מצות עשה ליחד את השם, ויסגור עיניו ביד ימינו בפסוק ראשון עד שישלים ברוך שם, וכן הוא כאן אומר שמע ישראל כלומר קבל דברים אלו והבינם ותדעם שתאמין בם והוא כי ה' הוא אלהינו, ועוד הנה הוא ה' אחד, ונמצא בזה יש קבלה והודאה בשתי דברים האחד הוא קבלת מלכות שמים באומרו ה' אלהינו דמודה שקבלנו אלהותו להיות לנו לאלוה ואנחנו עבדים לו, והשני הוא ענין יחוד השם באומרו ה' אחד שהוא בלי שיתוף אחר (בא"ח וארא ה"ו-ז)
 
 
-Antes de recitar a Leitura do Shemá, deve ter a intenção de cumprir o mandamento positivo de recitar o Shemá duas vezes ao dia e também ter a intenção de cumprir o mandamento positivo de unificar o Nome. Fechará os olhos com sua mão direita no primeiro versículo até que complete “Baruch Shem”, e assim está escrito: “Shemá Yisrael” – ou seja, aceite estas palavras, compreenda-as e saiba que você crê nelas, pois Hashem é o nosso Elohim. E ainda, Ele é o único Hashem. Assim, há neste ato tanto uma aceitação quanto uma confissão em dois aspectos: o primeiro é a aceitação do Reino dos Céus, ao dizer “Hashem Eloheinu”, o que significa admitir que aceitamos Sua divindade para ser nosso Elohim e nós servimos a Ele; o segundo é o conceito da unicidade do Nome ao declarar “Hashem Echad”, que Ele é sem qualquer associação [com outro] (Berachot 13b).
-
-
 ###### Siddur Edot HaMizrach, Weekday Arvit, The Shema 5
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_The%20Shema/r/5](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_The%20Shema/r/5)
@@ -7267,9 +6442,6 @@ and [we have] Faith in all this – and it is established for us, for He is the 
 
 
 ואומר החזן חצי קדיש
-
-
-E o chazan diz o Chatzi Kaddish.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, The Shema 13
@@ -7382,18 +6554,12 @@ You graciously bestow knowledge to man, teach mortals understanding,
 במוצאי שבת ויום טוב אומרים
 
 
-Após o Shabat e o Yom Tov dizemos:
-
-
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 10
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/10](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/10)
 
 
 **אַתָּה** חוֹנַנְתָּנוּ יְהֹוָה אֱלֹהֵינוּ מַדָּע וְהַשְׂכֵּל, אַתָּה אָמַרְתָּ לְהַבְדִּיל בֵּין קֹדֶשׁ לְחֹל וּבֵין אוֹר לְחֹשֶׁךְ וּבֵין יִשְׂרָאֵל לָעַמִּים, וּבֵין יוֹם הַשְּׁבִיעִי לְשֵׁשֶׁת יְמֵי הַמַּעֲשֶׂה. כְּשֵׁם שֶׁהִבְדַּלְתָּנוּ יְהֹוָה אֱלֹהֵינוּ מֵעַמֵּי הָאֲרָצוֹת וּמִמִּשְׁפְּחוֹת הָאֲדָמָה, כָּךְ פְּדֵנוּ וְהַצִּילֵנוּ מִשָּׂטָן רָע וּמִפֶּגַע רָע, וּמִכָּל גְּזֵרוֹת קָשׁוֹת וְרָעוֹת הַמִּתְרַגְּשׁוֹת לָבֹא בָעוֹלָם.
-
-
-Atta chonantanu Adonai Eloheinu madaat vehaskel, ata amarta lehavdil bein kodesh lechol uvein or lechoshech uvein Yisra'el la'amim, uvein yom hashvi'i lesheishes yemei ha'ma'aseh. Kesheim shehivdalta Yisra'el Adonai Eloheinu me'ammei ha'aratzot umimishpechot ha'adamah, chach padeinu vehatzileinu misatan ra umifeg'a ra, umichol gezerot kashot ver'ot hamitragshót lavo va'olam.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 11
@@ -7581,9 +6747,6 @@ Hear our voice L·rd our G·d, merciful Father, have pity mercy upon us, accept 
 **עֲנֵנוּ** אָבִינוּ עֲנֵנוּ בְּיוֹם צוֹם הַתַּֽעֲנִית הַזֶּה כִּי בְצָרָה גְדוֹלָה אֲנָֽחְנוּ. אַל־תֵּֽפֶן לְרִשְׁעֵֽנוּ, וְאַל־תִּתְעַלָּם מַלְכֵּֽנוּ מִבַּקָּשָׁתֵֽנוּ. הֱיֵה נָא קָרוֹב לְשַׁוְעָתֵֽנוּ. טֶֽרֶם נִקְרָא אֵלֶֽיךָ אַתָּה תַֽעֲנֶה, נְדַבֵּר וְאַתָּה תִשְׁמַע, כַּדָּבָר שֶׁנֶּאֱמַר: וְהָיָ֥ה טֶֽרֶם־יִקְרָ֖אוּ וַאֲנִ֣י אֶעֱנֶ֑ה ע֛וֹד הֵ֥ם מְדַבְּרִ֖ים וַאֲנִ֥י אֶשְׁמָֽע: כִּי אַתָּה יְהֹוָה פּוֹדֶה וּמַצִּיל וְעוֹנֶה וּמְרַחֵם בְּכָל־עֵת צָרָה וְצוּקָה.
 
 
-Em Tisha B'Av, alguns dizem: Aneinu Avinu, aneinu beyom tsom hataanit hazeh, ki vetzarah gedolah anachnu. Al tefen lersheinu, veal titallam malkeinu mibakashateinu. Heye nah karov leshevateinu. Terem nikra elecha atah taaneh, nedaber veatah tishma, kadavar sheneemar: vehayah terem yikru vaani eeneh, od hem medabrim vaani eshma. Ki atah Adonai podeh umatzil veoneh umerachem bechol et tzarah vetsukah.
-
-
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 28
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/28](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/28)
@@ -7591,9 +6754,6 @@ Em Tisha B'Av, alguns dizem: Aneinu Avinu, aneinu beyom tsom hataanit hazeh, ki 
 
 נוסח עננו בג׳ צומות (סנסן ליעיר ג:ט)
 **עֲנֵֽנוּ** אָבִֽינוּ עֲנֵֽנוּ בְּיוֹם צוֹם הַתַּֽעֲנִית הַזֶּה כִּי בְצָרָה גְדוֹלָה אֲנָֽחְנוּ, עַל כָּל־אֲשֶׁר חָטָֽאנוּ עָוִֽינוּ פָּשַֽׁעְנוּ אֲנַֽחְנוּ וַאֲבוֹתֵֽינוּ, וְעַל יְדֵי זֶה חָֽרְבָֽה עִירֵֽנוּ וְשָׁמֵם מִקְדָּשֵֽׁנוּ, אוֹי וַאֲבוֹי לָנוּ כִּי עֲוֹנֹתֵֽינוּ הִטּוּ אֵֽלֶּה וּפְשָׁעֵֽינוּ הֶאֱרִיכוּ קִצֵּֽנוּ, אֵין לָֽנוּ פֶּה לְהָשִׁיב וְלֹא מֵֽצַח לְהָרִים רֹאשׁ, וּכְמוֹ צַֽעַר בְּנַפְשֵֽׁנוּ עַל חֻרְבַּן בֵּית הַמִּקְדָּשׁ וּבִטּוּל תּוֹרָה וַעֲבוֹדָה זֶה כַּמָּה מֵאוֹת שָׁנִים וְזֶה צַֽעַ״ר הַשָּׁמָֽיִם, אֲהָהּ עָלֵֽינוּ. לָכֵן עַתָּה שַֽׁבְנוּ אֵלֶֽיךָ בְּבֹֽשֶׁת וְחֶרְפָּה וּכְלִמָּה וּבְדֶֽמַע לֵב נְבַקְשָׁה מֵאֱלֹהֵֽינוּ מְרַחֵם, אָֽנָּֽא יְהֹוָה, יְהִי רָצוֹן מִלְּפָנֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ, שֶׁיְּהֵא מִעוּט חֶלְבֵּֽנוּ וְדָמֵֽינוּ הַמִּתְמָעֵט בְּתַעֲנִיתֵֽנוּ הַיּוֹם כַּחֵֽלֶב מֻנָּח עַל גַּבֵּי הַמִּזְבֵּֽחַ, שֶׁתְּכַפֵּר בּוֹ כָּל־חַטֹּאתֵֽינוּ עֲוֹנֹתֵֽינוּ וּפְשָׁעֵֽינוּ. הָאֵר פָּנֶֽיךָ עַל מִקְדָּֽשְׁךָֽ הַשָּׁמֵם לְמַֽעַן אֲדֹנָי, וּבָא לְצִיּוֹן גּוֹאֵל. אַל־תֵּֽפֶן לְרִשְׁעֵֽנוּ, וְאַל־תִּתְעַלָּם מַלְכֵּֽנוּ מִבַּקָּשָׁתֵֽנוּ. הֱיֵה נָא קָרוֹב לְשַׁוְעָתֵֽנוּ. טֶֽרֶם נִקְרָא אֵלֶֽיךָ אַתָּה תַֽעֲנֶה, נְדַבֵּר וְאַתָּה תִשְׁמַע, כַּדָּבָר שֶׁנֶּאֱמַר: וְהָיָ֥ה טֶֽרֶם־יִקְרָ֖אוּ וַאֲנִ֣י אֶעֱנֶ֑ה ע֛וֹד הֵ֥ם מְדַבְּרִ֖ים וַאֲנִ֥י אֶשְׁמָֽע: כִּי אַתָּה יְהֹוָה פּוֹדֶה וּמַצִּיל וְעוֹנֶה וּמְרַחֵם בְּכָל־עֵת צָרָה וְצוּקָה.
-
-
-Versão de "Aneinu" para os três jejuns (baseado em Sanhedrin 26b). Anenu Avinu, anenu beyom tzom hata'anit hazeh ki vetzarah gedolah anachnu. Al kol asher chatanu, avinu, pashanu anachnu va'avoteinu, ve'al yedei zeh charvah ir'einu vesha'mem mikdasheinu. Oy va'avoy lanu ki avonoteinu hitu eleh u'fshaeinu he'arichu kitzteinu. Ein lanu peh lehashiv velo metzach leharim rosh, u'chmo tza'ar benafsheinu al churban Beit Hamikdash uvittul Torah va'avodah zeh kamah me'ot shanim vezeh tza'ar hashamayim, ahahh alaynu. Lachen atah shavnu eilecha bevo'shet vecherpah uchlimah uvedema lev nevakshah me'Eloheinu meracheim. Ana Adonai, yehi ratzon milefaneycha Adonai Eloheinu ve'Elohei avoteinu, sheyehi mi'ut chelevainu vedameinu hamitma'et beta'aniteinu hayom kachelvei munach al gabei hamizbe'ach, sheet'chappr bo chol chatoteinu avonoteinu ufshaeinu. Ha'er panecha al mikdashecha hashameim lema'an Adonai, uva letziyon go'el. Al tefen lerisheinu, ve'al tit'allem Malkeinu mibakashateinu. Heyeh na karov lesha'avateinu. Terem nikra eilecha atah ta'aneh, nedabber ve'atah tishma, kadavar shene'emar: vehayah terem yikra'u va'ani e'eneh, od hem medabrim va'ani eshma. Ki atah Adonai podeh umatzil ve'oneh umeracheim bechol et tzarah vetzukah.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 29
@@ -7736,9 +6896,6 @@ We are grateful to You, that You are He Who is the L·rd, our G·d, G·d of our 
 **עַל הַנִּסִּים** וְעַל הַפֻּרְקָן וְעַל הַגְּבוּרוֹת וְעַל הַתְּשׁוּעוֹת וְעַל הַנִּפְלָאוֹת וְעַל הַנֶּחָמוֹת שֶׁעָשִֽׂיתָ לַאֲבוֹתֵֽינוּ בַּיָּמִים הָהֵם בַּזְּמַן הַזֶּה:
 
 
-Al hanissim ve'al hapurkan ve'al hagevurot ve'al hateshuot ve'al haniflaot ve'al hanechamot she'asita la'avoteinu bayamim hahem bazman hazeh:
-
-
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 42
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/42](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/42)
@@ -7747,18 +6904,12 @@ Al hanissim ve'al hapurkan ve'al hagevurot ve'al hateshuot ve'al haniflaot ve'al
 בחנוכה אומרים: **בִּימֵי מַתִּתְיָה** בֶן־יוֹחָנָן כֹּהֵן גָּדוֹל. חַשְׁמוֹנָאִי וּבָנָיו כְּשֶׁעָֽמְדָֽה מַלְכוּת יָוָן הָרְשָׁעָה עַל עַמְּךָ יִשְׂרָאֵל. לְשַׁכְּחָם תּוֹרָתָךְ וּלְהַעֲבִירָם מֵחֻקֵּי רְצוֹנָךְ. וְאַתָּה בְּרַחֲמֶֽיךָ הָרַבִּים עָמַֽדְתָּ לָהֶם בְּעֵת צָרָתָם. רַֽבְתָּ אֶת רִיבָם. דַּֽנְתָּ אֶת דִּינָם. נָקַֽמְתָּ אֶת נִקְמָתָם. מָסַֽרְתָּ גִבּוֹרִים בְּיַד חַלָּשִׁים. וְרַבִּים בְּיַד מְעַטִּים. וּרְשָׁעִים בְּיַד צַדִּיקִים. וּטְמֵאִים בְּיַד טְהוֹרִים. וְזֵדִים בְּיַד עֽוֹסְקֵֽי תוֹרָתֶֽךָ. לְךָ עָשִֽׂיתָ שֵׁם גָּדוֹל וְקָדוֹשׁ בְּעוֹלָמָךְ. וּלְעַמְּךָ יִשְׂרָאֵל עָשִֽׂיתָ תְּשׁוּעָה גְדוֹלָה וּפֻרְקָן כְּהַיּוֹם הַזֶּה. וְאַחַר כָּךְ בָּֽאוּ בָנֶֽיךָ לִדְבִיר בֵּיתֶֽךָ. וּפִנּוּ אֶת־הֵיכָלֶֽךָ. וְטִהֲרוּ אֶת־מִקְדָּשֶֽׁךָ. וְהִדְלִֽיקוּ נֵרוֹת בְּחַצְרוֹת קָדְשֶֽׁךָ. וְקָֽבְעֽוּ שְׁמוֹנַת יְמֵי חֲנֻכָּה אֵֽלּוּ בְּהַלֵּל וּבְהוֹדָאָה. וְעָשִֽׂיתָ עִמָּהֶם נִסִּים וְנִפְלָאוֹת וְנוֹדֶה לְשִׁמְךָ הַגָּדוֹל סֶֽלָה:
 
 
-Em Chanucá dizem: Bimei Matityahu ben Yochanan Kohen Gadol, Chashmonai u'vanav, keshe'amdah malchut Yavan har'sha'ah al ammecha Yisrael, leshachecham Toratecha uleha'aviram meichukei retzonecha. Ve'atah berachamecha harabim amadta lahem be'eit tzaratam, ravta et rivam, danta et dinam, nakamta et nikmatam, masarta giborim be'yad chalashim, verabim be'yad me'atim, uredashim be'yad tzadikim, uteme'im be'yad tehorim, vezedim be'yad osekai Toratecha. Lecha asita shem gadol vekadosh be'olamecha, ule'ammecha Yisrael asita teshu'ah gedolah u'purkan kehayom hazeh. Ve'achar kach ba'u vaneicha lider beitecha, ufinu et heichalecha, vetiharu et mikdashecha, vehidliku nerot be'chatzrot kodshecha, ve'kav'u shemonat yemei Chanukah eilu behallel uvehoda'ah. Ve'asita imahem nissim veniflaot, vene'odeh lishimcha hagadol selah.
-
-
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 43
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/43](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/43)
 
 
 בפורים אומרים **בִּימֵי מָרְדְּכַי** וְאֶסְתֵּר בְּשׁוּשַׁן הַבִּירָה. כְּשֶׁעָמַד עֲלֵיהֶם הָמָן הָרָשָׁע. בִּקֵּשׁ לְהַשְׁמִיד לַהֲרֹג וּלְאַבֵּד אֶת־כָּל־הַיְּהוּדִים מִנַּֽעַר וְעַד זָקֵן טַף וְנָשִׁים בְּיוֹם אֶחָד. בִּשְׁלֹשָׁה עָשָׂר לְחֹֽדֶשׁ שְׁנֵים עָשָׂר. הוּא חֹֽדֶשׁ אֲדָר. וּשְׁלָלָם לָבוֹז. וְאַתָּה בְּרַחֲמֶֽיךָ הָרַבִּים הֵפַֽרְתָּ אֶת־עֲצָתוֹ וְקִלְקַֽלְתָּ אֶת־מַחֲשַׁבְתּוֹ. וַהֲשֵׁבֽוֹתָ לּוֹ גְּמוּלוֹ בְרֹאשׁוֹ. וְתָלוּ אוֹתוֹ וְאֶת־בָּנָיו עַל הָעֵץ. וְעָשִֽׂיתָ עִמָּהֶם נֵס וָפֶֽלֶא וְנוֹדֶה לְשִׁמְךָ הַגָּדוֹל סֶֽלָה:
-
-
-Em Purim dizem: Bimei Mordechai ve'Esther b'Shushan habirah, keshe'amad aleihem Haman harasha, bikesh lehashmid, la'harog ule'abed et kol haYehudim mi'na'ar ve'ad zaken, taf ve'nashim, beyom echad, bishloshah asar lechodesh shneim asar, hu chodesh Adar, u'shelalam lavoze. Ve'atah berachamecha harabim hefarta et atzato ve'kilklta et machashto, v'hashevota lo gemulo b'rosho, ve'talu oto ve'et banav al ha'etz. Ve'asita imahem nes va'pele, vene'odeh lishimcha hagadol selah.
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 44
@@ -7811,9 +6962,6 @@ My G·d! Guard my tongue from Bad, my lips from [speaking] deceit. And those tha
 
 
 סגולה לומר פסוק המתחיל וגומר באות שמתחיל וגומר שמו לְ֭מַעַן יֵחָלְצ֣וּן יְדִידֶ֑יךָ הוֹשִׁ֖יעָה יְמִֽינְךָ֣ וַעֲנֵֽנִי:
-
-
-É uma prática valorosa recitar um versículo que começa e termina com a mesma letra com a qual o nome da pessoa começa e termina: "L'ma'an yeichaltzun y'didecha, hoshia y'mincha va'aneini."
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 49
@@ -7871,18 +7019,12 @@ May the Name of the L·rd be Blessed from Now and evermore. From the East of the
 בכל לילות החול מלבד מוצאי שבת מדלגים לקדיש תתקבל
 
 
-Em todas as noites dos dias comuns, exceto no Motza'ei Shabat, pula-se para o Kaddish Tiskabel.
-
-
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 54
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/54](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/54)
 
 
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
-
-
-Yitgadal veyitkadash shemeh rabba. [Amein] Be'alma di vra, kir'uteh, veyamlich malchuteh, veyatzmach purkaneh, vikarev meshicheh. [Amein] Bechayeychon uv'yomeychon uv'chayei dechol beit Yisrael, ba'agala uvizman kariv, ve'imru amein. [Amein] Yehê shemeh rabba mevorach le'alam ul'almei almaya yitbarach. Veyishtabach. Veyitpa'ar. Veyitromam. Veyitnasei. Veyithadar. Veyit'aleh. Veyithalal shemeh dekudsha, brikh hu. [Amein] Le'ela min kol birkhata shirata, tushb'chata venich'mata, da'amiran be'alma, ve'imru amein. [Amein].
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 55
@@ -7893,18 +7035,12 @@ Yitgadal veyitkadash shemeh rabba. [Amein] Be'alma di vra, kir'uteh, veyamlich m
 במוצאי שבת אומרים
 
 
-No Motza'ei Shabat dizem:
-
-
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 56
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/56](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/56)
 
 
 לפני "שובה" יש נוהגים לומר בקשה זו:
-
-
-Antes de "Shuvah", alguns têm o costume de dizer esta prece:
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 57
@@ -7970,18 +7106,12 @@ Blessed is our L·rd that created us in his honor, and separated us from those w
 ואומר החזן קדיש תתקבל
 
 
-E o Hazan diz: "Kaddish tatkabel".
-
-
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 63
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/63](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/63)
 
 
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
-
-
-Yitgadal veyitkadash shemeih raba. [Amen] bealmah di vera, kir'uteih, veyamlikh malkhuteih, veyatzmakh purkaneih, vikareiv meshikheih. [Amen] bechayei'khon uveyomei'khon uvechayei dechol beit Yisrael, ba'agala uvizman kariv, ve'imru amen. [Amen] Yehei shemeih raba mevarach le'alam ule'almei almaya yitbarach. Veyishtabach. Veyitpa'ar. Veyitromam. Veyitnasei. Veyithadar. Veyit'aleh. Veyithalal shemeih dekudsha, barikh hu. [Amen] le'ela min kol birchata shirata, tushbechata venechemata, da'amiran be'alma, ve'imru amen. [Amen].
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 64
@@ -7992,9 +7122,6 @@ Yitgadal veyitkadash shemeih raba. [Amen] bealmah di vera, kir'uteih, veyamlikh 
 **תִּתְקַבַּל** צְלוֹתָֽנָא וּבָֽעוּתָֽנָא, עִם צְלֽוֹתְהוֹן וּבָעֽוּתְהוֹן דְּכָל־בֵּית יִשְׂרָאֵל, קֳדָם אֲבוּנָא דְּבִשְׁמַיָּא וְאַרְעָא, וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Titkabel tzelotana uva'utana, im tzelotehon uva'utehon dekol beit Yisrael, kodam Avuna dishmaya ve'ara, ve'imru amen. [Amen].
-
-
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 65
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/65](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/65)
@@ -8003,18 +7130,12 @@ Titkabel tzelotana uva'utana, im tzelotehon uva'utehon dekol beit Yisrael, kodam
 **יְהֵא** שְׁלָמָא רַבָּא מִן שְׁמַיָּא. חַיִּים וְשָׂבָע וִישׁוּעָה וְנֶחָמָה. וְשֵׁיזָבָא וּרְפוּאָה וּגְאוּלָה וּסְלִיחָה וְכַפָּרָה וְרֶוַח וְהַצָּלָה לָנוּ וּלְכָל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Yehe shelama raba min shemaya, chayim vesava vishuah venechamah, vesheizaba urefuah ugeulah uslichah vekapparah verevach vehatzalah lanu ulchol amo Yisrael. Veimru amen. [Amen].
-
-
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 66
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/66](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/66)
 
 
 **עוֹשֶׂה** שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. [אָמֵן]
-
-
-Osseh shalom bimromav, hu berachamav yaaseh shalom aleinu veal kol amo Yisrael, veimru amen. [Amen].
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 67
@@ -8036,18 +7157,12 @@ A Song of Ascents - I raise my eyes [upward] towards the mountains – [to find]
 ואומרים כאן קדיש "יהא שלמא"
 
 
-E aqui dizem o Kadish "Yehé Shelama".
-
-
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 69
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/69](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/69)
 
 
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא. [אָמֵן] בְּעָלְמָא דִּי בְרָא, כִּרְעוּתֵה, וְיַמְלִיךְ מַלְכוּתֵה, וְיַצְמַח פֻּרְקָנֵה, וִיקָרֵב מְשִׁיחֵהּ. [אָמֵן] בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית יִשְׂרָאֵל, בַּעֲגָלָא וּבִזְמַן קָרִיב, וְאִמְרוּ אָמֵן. [אָמֵן] יְהֵא שְׁמֵיהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְמֵי עָלְמַיָּא יִתְבָּרַךְ. וְיִשְׁתַּבַּח. וְיִתְפָּאַר. וְיִתְרוֹמַם. וְיִתְנַשֵּׂא. וְיִתְהַדָּר. וְיִתְעַלֶּה. וְיִתְהַלָּל שְׁמֵהּ דְּקֻדְשָׁא, בְּרִיךְ הוּא. [אָמֵן] לְעֵלָּא מִן כָּל בִּרְכָתָא שִׁירָתָא, תֻּשְׁבְּחָתָא וְנֶחֱמָתָא, דַּאֲמִירָן בְּעָלְמָא, וְאִמְרוּ אָמֵן. [אָמֵן]
-
-
-Yitgadal veyitkadash shemeih raba. [Amen] bealma di vera, kir'uteih, veyamlikh malkhuteih, veyatzmach purkaneih, vikarev meshicheih. [Amen] bechayeichon uveyomeichon uvechayei dechol beit Yisrael, baagala uvizman kariv, veimru amen. [Amen] Yehe shemeih raba mevarach lealam ulealmei almaya yitbarach. Veyishtabach. Veyitpaar. Veyitromam. Veyitnasei. Veyithadar. Veyitaleh. Veyithalal shemeih dekudsha, barikh hu. [Amen] le'ela min kol birchata shirata, tushbechata venechemata, daamiran bealma, veimru amen. [Amen].
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 70
@@ -8060,18 +7175,12 @@ Yitgadal veyitkadash shemeih raba. [Amen] bealma di vera, kir'uteih, veyamlikh m
 **עוֹשֶׂה** שָׁלוֹם בִּמְרוֹמָיו. הוּא בְּרַחֲמָיו יַעֲשֶׂה שָׁלוֹם עָלֵינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל. וְאִמְרוּ אָמֵן. [אָמֵן]
 
 
-Yehe Shlama Raba Min Shemaya, Chayim Vesava Vishuah Venechama, Veshezava Urefuah Ugeulah Uslichah Ukapparah Verevach Vehatzalah Lanu Ulechol Amo Yisrael. Veimru Amen. [Amen].
-
-
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 71
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/71](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/71)
 
 
 אומרים: **בָּרְכוּ** אֶת יְהֹוָה הַמְּבֹרָךְ:
-
-
-Osseh shalom bimromav, hu berachamav yaaseh shalom aleinu veal kol amo Yisrael. Veimru amen. [Amen].
 
 
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 72
@@ -8082,18 +7191,12 @@ Osseh shalom bimromav, hu berachamav yaaseh shalom aleinu veal kol amo Yisrael. 
 והקהל עונים: **בָּרוּךְ** יְהֹוָה הַמְּבֹרָךְ לְעוֹלָם וָעֵד:
 
 
-Diz: Bare'chu et Adonai hamevorach.
-
-
 ###### Siddur Edot HaMizrach, Weekday Arvit, Amidah 73
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/73](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Weekday%20Arvit,_Amidah/r/73)
 
 
 וחוזרים: **בָּרוּךְ** יְהֹוָה הַמְּבֹרָךְ לְעוֹלָם וָעֵד:
-
-
-E a congregação responde: Baruch Adonai hamvorach leolam va'ed.
 
 
 
@@ -8138,9 +7241,6 @@ Therefore, we will hope to You L·rd, our G·d to see speedily the glory of Your
 
 
 וּבְתוֹרָתְךָ יְהֹוָה אֱלֹהֵינוּ כָּתוּב לֵּאמֹר. שְׁמַ֖ע יִשְׂרָאֵ֑ל יְהֹוָ֥ה אֱלֹהֵ֖ינוּ יְהֹוָ֥ה ׀ אֶחָֽד׃
-
-
-Uvetoratecha Adonai Eloheinu katuv lemor. Shema Yisrael Adonai Eloheinu Adonai Echad.
 
 
 
@@ -8228,18 +7328,12 @@ Today is Day One of the Omer
 **אנא** חסד שבחסד **אלהים** י
 
 
-Ana Chesed ShebeChesed Elohim Ya.
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 8
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/8](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/8)
 
 
 **י"ז ניסן**
-
-
-Y"Z Nisan.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 9
@@ -8261,18 +7355,12 @@ Today is Two Days of the Omer
 **בכח** גבורה שבחסד **יחננו** ש
 
 
-Bechoch Giburah ShebeChesed Yechonenu She
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 11
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/11](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/11)
 
 
 **י"ח ניסן**
-
-
-Y"Ch Nisan.
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 12
@@ -8294,18 +7382,12 @@ Today is Three Days of the Omer
 **גדולת** תפארת שבחסד **ויברכנו** מ
 
 
-Gedulat Tiferet ShebeChesed Veyevarchenu Me
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 14
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/14](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/14)
 
 
 **י"ט ניסן**
-
-
-Y"T Nisan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 15
@@ -8327,18 +7409,12 @@ Today is Four Days of the Omer
 **ימינך** נצח שבחסד **יאר** ח
 
 
-Yeminecha Netzach ShebeChesed Ya'er Cha
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 17
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/17](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/17)
 
 
 **כ ניסן**
-
-
-Kaf Nisan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 18
@@ -8358,9 +7434,6 @@ Today is Five Days of the Omer
 
 
 **תתיר** הוד שבחסד **פניו** ו
-
-
-Tatir Hod ShebeChesed Panav Ve
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 20
@@ -8393,18 +7466,12 @@ Today is Six Days of the Omer
 **צרורה** יסוד שבחסד **אתנו** ו
 
 
-Tzerurah Yesod ShebeChesed Itanu Ve
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 23
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/23](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/23)
 
 
 **כ"ב ניסן**
-
-
-Kaf-Beit Nisan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 24
@@ -8426,18 +7493,12 @@ Today is Seven Days of the Omer, which are One Week.
 **אב"ג ית"ץ** מַלְכוּת שבחסד **סלה** י
 
 
-AB"G YT"Z Malchut ShebeChesed Selah Ya
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 26
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/26](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/26)
 
 
 **כ"ג ניסן**
-
-
-Kaf-Gimel Nisan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 27
@@ -8459,18 +7520,12 @@ Today is Eight Days of the Omer, which are One Week One Day.
 **קבל** חסד שבגבורה **לדעת** ר
 
 
-Kabel Chesed ShebeGevurah Lada'at Ra
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 29
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/29](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/29)
 
 
 **כ"ד ניסן**
-
-
-Kaf-Dalet Nisan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 30
@@ -8492,18 +7547,12 @@ Today is Nine Days of the Omer, which are One Week Two Days.
 **רנת** גבורה שבגבורה **בארץ** נ
 
 
-Rinat Gevurah ShebeGevurah Ba'aretz Na
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 32
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/32](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/32)
 
 
 **כ"ה ניסן**
-
-
-Kaf-Hei Nisan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 33
@@ -8525,18 +7574,12 @@ Today is Ten Days of the Omer, which are One Week Three Days.
 **עמך** תפארת שבגבורה **דרכך** נ
 
 
-Amcha Tiferet ShebeGevurah Darchecha Na
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 35
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/35](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/35)
 
 
 **כ"ו ניסן**
-
-
-Kaf-Vav Nisan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 36
@@ -8558,18 +7601,12 @@ Today is Eleven Days of the Omer, which are One Week Four Days.
 **שגבנו** נצח שבגבורה **בכל** ו
 
 
-Segavenu Netzach ShebeGevurah Bechol Va
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 38
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/38](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/38)
 
 
 **כ"ז ניסן**
-
-
-Kaf-Zayin Nisan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 39
@@ -8591,18 +7628,12 @@ Today is Twelve Days of the Omer, which are One Week Five Days.
 **טהרנו** הוד שבגבורה **גוים** ל
 
 
-Taheranu Hod ShebeGevurah Goyim La
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 41
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/41](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/41)
 
 
 **כ"ח ניסן**
-
-
-Kaf-Chet Nisan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 42
@@ -8624,18 +7655,12 @@ Today is Thirteen Days of the Omer, which are One Week Six Days.
 **נוֹרָא** יסוד שבגבורה **ישועתך** א
 
 
-Nora Yesod ShebeGevurah Yeshuatecha A
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 44
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/44](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/44)
 
 
 **כ"ט ניסן**
-
-
-Kaf-Tet Nisan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 45
@@ -8657,18 +7682,12 @@ Today is Fourteen Days of the Omer, which are Two Weeks.
 **קר"ע שט"ן** מַלְכוּת שבגבורה **יודוך** מ
 
 
-KR"A SHT"N Malchut ShebeGevurah Yoducha Ma
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 47
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/47](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/47)
 
 
 **ל ניסן**
-
-
-Lamed Nisan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 48
@@ -8690,18 +7709,12 @@ Today is Fifteen Days of the Omer, which are Two Weeks One Day.
 **נא** חסד שבתפארת **עמים** י
 
 
-Na Chesed ShebeTiferet Amim Ya
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 50
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/50](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/50)
 
 
 **א אייר**
-
-
-Alef Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 51
@@ -8723,18 +7736,12 @@ Today is Sixteen Days of the Omer, which are Two Weeks Two Days.
 **גבור** גבורה שבתפארת **אלהים** ם
 
 
-Gibor Gevurah ShebeTiferet Elohim Me
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 53
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/53](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/53)
 
 
 **ב אייר**
-
-
-Beit Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 54
@@ -8756,18 +7763,12 @@ Today is Seventeen Days of the Omer, which are Two Weeks Three Days.
 **דורשי** תפארת שבתפארת **יודוך** כ
 
 
-Dorshei Tiferet ShebeTiferet Yoducha Cha
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 56
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/56](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/56)
 
 
 **ג אייר**
-
-
-Gimel Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 57
@@ -8789,18 +7790,12 @@ Today is Eighteen Days of the Omer, which are Two Weeks Four Days.
 **יחודך** נצח שבתפארת **עמים** י
 
 
-Yichudcha Netzach ShebeTiferet Amim Ya
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 59
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/59](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/59)
 
 
 **ד אייר**
-
-
-Dalet Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 60
@@ -8822,18 +7817,12 @@ Today is Nineteen Days of the Omer, which are Two Weeks Five Days.
 **כבבת** הוד שבתפארת **כלם** ת
 
 
-Kevavat Hod ShebeTiferet Kulam Ta
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 62
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/62](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/62)
 
 
 **ה אייר**
-
-
-Hei Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 63
@@ -8855,18 +7844,12 @@ Today is Twenty Days of the Omer, which are Two Weeks Six Days.
 **שמרם** יסוד שבתפארת **ישמחו** ש
 
 
-Shamram Yesod ShebeTiferet Yismechu She
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 65
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/65](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/65)
 
 
 **ו אייר**
-
-
-Vav Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 66
@@ -8888,18 +7871,12 @@ Today is Twenty-One Days of the Omer, which are Three Weeks.
 **נג"ד יכ"ש** מַלְכוּת שבתפארת **וירננו** פ
 
 
-NG"D YK"Sh Malchut ShebeTiferet Veyiranenu Pe
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 68
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/68](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/68)
 
 
 **ז אייר**
-
-
-Zayin Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 69
@@ -8921,18 +7898,12 @@ Today is Twenty-Two Days of the Omer, which are Three Weeks One Day.
 **ברכם** חסד שבנצח **לאמים** ו
 
 
-Barechem Chesed ShebeNetzach Le'amim Ve
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 71
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/71](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/71)
 
 
 **ח אייר**
-
-
-Chet Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 72
@@ -8954,18 +7925,12 @@ Today is Twenty-Three Days of the Omer, which are Three Weeks Two Days.
 **טהרם** גבורה שבנצח **כי** ט
 
 
-Taheram Gevurah ShebeNetzach Ki Te
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 74
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/74](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/74)
 
 
 **ט אייר**
-
-
-Tet Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 75
@@ -8987,18 +7952,12 @@ Today is Twenty-Four Days of the Omer, which are Three Weeks Three Days.
 **רחמי** תפארת שבנצח **תשפוט** ע
 
 
-Rachamei Tiferet ShebeNetzach Tishpot Am
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 77
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/77](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/77)
 
 
 **י אייר**
-
-
-Yud Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 78
@@ -9020,18 +7979,12 @@ Today is Twenty-Five Days of the Omer, which are Three Weeks Four Days.
 **צדקתך** נצח שבנצח **עמים** מ
 
 
-Tzidkatecha Netzach ShebeNetzach Amim Me
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 80
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/80](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/80)
 
 
 **י"א אייר**
-
-
-Yud-Alef Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 81
@@ -9053,18 +8006,12 @@ Today is Twenty-Six Days of the Omer, which are Three Weeks Five Days.
 **תמיד** הוד שבנצח **מישור** י
 
 
-Tamid Hod ShebeNetzach Meyshar Ya
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 83
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/83](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/83)
 
 
 **י"ב אייר**
-
-
-Yud-Beit Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 84
@@ -9086,18 +8033,12 @@ Today is Twenty-Seven Days of the Omer, which are Three Weeks Six Days.
 **גמלם** יסוד שבנצח **ולאמים** ם
 
 
-Gamlam Yesod ShebeNetzach Le'amim Me
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 86
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/86](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/86)
 
 
 **י"ג אייר**
-
-
-Yud-Gimel Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 87
@@ -9119,18 +8060,12 @@ Today is Twenty-Eight Days of the Omer, which are Four Weeks.
 **בט"ר צת"ג** מַלְכוּת שבנצח **בארץ** מ
 
 
-BT"R TzT"G Malchut ShebeNetzach Ba'aretz Ma
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 89
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/89](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/89)
 
 
 **י"ד אייר**
-
-
-Yud-Dalet Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 90
@@ -9152,18 +8087,12 @@ Today is Twenty-Nine Days of the Omer, which are Four Weeks One Day.
 **חסין** חסד שבהוד **תנחם** י
 
 
-Chasin Chesed ShebeHod Tanachem Ya
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 92
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/92](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/92)
 
 
 **ט"ו אייר**
-
-
-Tet-Vav Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 93
@@ -9185,18 +8114,12 @@ Today is Thirty Days of the Omer, which are Four Weeks Two Days.
 **קדוש** גבורה שבהוד **סלה** ש
 
 
-Kadosh Gevurah ShebeHod Selah She
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 95
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/95](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/95)
 
 
 **ט"ז אייר**
-
-
-Tet-Zayin Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 96
@@ -9218,18 +8141,12 @@ Today is Thirty-One Days of the Omer, which are Four Weeks Three Days.
 **ברב** תפארת שבהוד **יודוך** ו
 
 
-Berov Tiferet ShebeHod Yoducha Va
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 98
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/98](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/98)
 
 
 **י"ז אייר**
-
-
-Tet-Chet Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 99
@@ -9251,18 +8168,12 @@ Today is Thirty-Two Days of the Omer, which are Four Weeks Four Days.
 **טובך** נצח שבהוד **עמים** ר
 
 
-Tovecha Netzach ShebeHod Amim Ra
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 101
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/101](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/101)
 
 
 **י"ח אייר**
-
-
-Tet-Tet Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 102
@@ -9284,18 +8195,12 @@ Today is Thirty-Three Days of the Omer, which are Four Weeks Five Days.
 **נהל** הוד שבהוד **אלהים** ו
 
 
-Nahal Hod ShebeHod Elohim Va
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 104
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/104](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/104)
 
 
 **י"ט אייר**
-
-
-Kaf Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 105
@@ -9317,18 +8222,12 @@ Today is Thirty-Four Days of the Omer, which are Four Weeks Six Days.
 **עדתך** יסוד שבהוד **יודוך** ל
 
 
-Adatecha Yesod ShebeHod Yoducha La
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 107
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/107](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/107)
 
 
 **כ אייר**
-
-
-Kaf-Alef Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 108
@@ -9350,18 +8249,12 @@ Today is Thirty-Five Days of the Omer, which are Five Weeks.
 **חק"ב טנ"ע** מַלְכוּת שבהוד **עמים** א
 
 
-ChK"B TN"A Malchut ShebeHod Amim A
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 110
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/110](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/110)
 
 
 **כ"א אייר**
-
-
-Kaf-Beit Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 111
@@ -9383,18 +8276,12 @@ Today is Thirty-Six Days of the Omer, which are Five Weeks One Day.
 **יחיד** חסד שביסוד **כלם** מ
 
 
-Yachid Chesed ShebeYesod Kulam Ma
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 113
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/113](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/113)
 
 
 **כ"ב אייר**
-
-
-Kaf-Gimel Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 114
@@ -9416,18 +8303,12 @@ Today is Thirty-Seven Days of the Omer, which are Five Weeks Two Days.
 **גאה** גבורה שביסוד **ארץ** י
 
 
-Ge'ah Gevurah ShebeYesod Aretz Ya
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 116
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/116](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/116)
 
 
 **כ"ג אייר**
-
-
-Kaf-Dalet Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 117
@@ -9449,18 +8330,12 @@ Today is Thirty-Eight Days of the Omer, which are Five Weeks Three Days.
 **לעמך** תפארת שביסוד **נתנה** ם
 
 
-Le'amcha Tiferet ShebeYesod Netanah Me
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 119
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/119](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/119)
 
 
 **כ"ד אייר**
-
-
-Kaf-Hei Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 120
@@ -9482,18 +8357,12 @@ Thirty-Nine Days of the Omer, which are Five Weeks Four Days.
 **פנה** נצח שביסוד **יבולה** ב
 
 
-Paneh Netzach ShebeYesod Yevulah Ba
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 122
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/122](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/122)
 
 
 **כ"ה אייר**
-
-
-Kaf-Vav Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 123
@@ -9515,18 +8384,12 @@ Today is Fourty Days of the Omer, which are Five Weeks Five Days.
 **זוכרי** הוד שביסוד **יברכנו** א
 
 
-Zochrei Hod ShebeYesod Yevarchenu A
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 125
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/125](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/125)
 
 
 **כ"ו אייר**
-
-
-Kaf-Zayin Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 126
@@ -9548,18 +8411,12 @@ Today is Fourty-One Days of the Omer, which are Five Weeks Six Days.
 **קדושתך** יסוד שביסוד **אלהים** ר
 
 
-Kedushatecha Yesod ShebeYesod Elohim Ra
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 128
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/128](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/128)
 
 
 **כ"ז אייר**
-
-
-Kaf-Chet Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 129
@@ -9581,18 +8438,12 @@ Today is Fourty-Two Days of the Omer, which are Six Weeks.
 **יג"ל פז"ק** מלכות שביסוד **אלהינו** ץ
 
 
-YG"L PZ"K Malchut ShebeYesod Eloheinu Tz
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 131
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/131](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/131)
 
 
 **כ"ח אייר**
-
-
-Kaf-Tet Iyar
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 132
@@ -9614,18 +8465,12 @@ Today is Fourty-Three Days of the Omer, which are Six Weeks One Day.
 **שועתנו** חסד שבמלכות **יברכנו** ת
 
 
-Shu'ateinu Chesed ShebeMalchut Yevarchenu Ta
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 134
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/134](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/134)
 
 
 **כ"ט אייר**
-
-
-Alef Sivan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 135
@@ -9647,18 +8492,12 @@ Today is Fourty-Four Days of the Omer, which are Six Weeks Two Days.
 **קבל** גבורה שבמלכות **אלהים** נ
 
 
-Kabel Gevurah ShebeMalchut Elohim Na
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 137
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/137](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/137)
 
 
 **א סיון**
-
-
-Beit Sivan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 138
@@ -9680,18 +8519,12 @@ Fourty-Five Days of the Omer, which are Six Weeks Three Days.
 **ושמע** תפארת שבמלכות **וייראו** ח
 
 
-Veshma Tiferet ShebeMalchut Veyira'u Cha
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 140
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/140](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/140)
 
 
 **ב סיון**
-
-
-Gimel Sivan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 141
@@ -9713,18 +8546,12 @@ Today is Fourty-Six Days of the Omer, which are Six Weeks Four Days.
 **צעקתנו** נצח שבמלכות **אותו** ם
 
 
-Tza'akateinu Netzach ShebeMalchut Oto Me
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 143
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/143](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/143)
 
 
 **ג סיון**
-
-
-Dalet Sivan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 144
@@ -9746,18 +8573,12 @@ Today is Fourty-Seven Days of the Omer, which are Six Weeks Five Days.
 **יודע** הוד שבמלכות **כל** ס
 
 
-Yode'a Hod ShebeMalchut Kol Sa
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 146
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/146](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/146)
 
 
 **ד סיון**
-
-
-Hei Sivan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 147
@@ -9779,18 +8600,12 @@ Today is Fourty-Eight Days of the Omer, which are Six Weeks Six Days.
 **תעלומות** יסוד שבמלכות **אפסי** ל
 
 
-Ta'alumot Yesod ShebeMalchut Afsei La
-
-
 ###### Siddur Edot HaMizrach, Counting of the Omer 149
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/149](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Counting%20of%20the%20Omer/r/149)
 
 
 **ה סיון**
-
-
-Vav Sivan
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 150
@@ -9810,9 +8625,6 @@ Today is Fourty-Nine Days of the Omer, which are Seven Weeks.
 
 
 **שק"ו צי"ת** מַלְכוּת שבמלכות **ארץ** ה
-
-
-ShK"V TzY"T Malchut ShebeMalchut Aretz Ha
 
 
 ###### Siddur Edot HaMizrach, Counting of the Omer 152
@@ -10237,9 +9049,6 @@ Recitation of Shema' upon the Bed
 אם נשאר ער עד אחר חצות יקרא ק"ש שעל המטה חצי שעה לפני חצות, ואם שכח לקרוא קודם חצות יכול לקרוא כל סדר ק"ש אחר חצות (רב פעלים ח"ב ס"ב).
 
 
-Se permanecer acordado até depois da meia-noite lerá o Shema sobre a cama meia hora antes da meia-noite, e se esqueceu de ler antes da meia-noite pode ler toda a ordem do Shema depois da meia-noite (Rav Pealim Parte 2, Seção 2).
-
-
 ###### Siddur Edot HaMizrach, Bedtime Shema 3
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Bedtime%20Shema/r/3](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Bedtime%20Shema/r/3)
@@ -10257,9 +9066,6 @@ For the sake of the unification of the Holy One, Blessed be He, His Divine Prese
 
 
 קודם ברכת הַמַּפִּיל נוהגים לומר "רבונו של עולם הריני מוחל וסולח", ונוהגים לאומרו אף בשבתות וימים טובים, אבל בשבתות וימים טובים לא יאמר את מה שמופיע באותיות הקטנות
-
-
-Antes da bênção HaMapil costuma-se dizer "Senhor do Universo eis que perdôo e desculpo", e costuma-se dizê-lo mesmo em Shabatot e Yom Tovim (Dias Festivos), mas em Shabatot e Yom Tovim não dirá o que aparece nas letras pequenas
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 5
@@ -10441,18 +9247,12 @@ He who sits in the shelter of the Supreme One, in the Shadow of the L·rd will h
 **אָנָּא** יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ. תָּבֹא לְפָנֶיךָ תְּפִלָּתֵנוּ. וְאַל־תִּתְעַלַּם מַלְכֵּנוּ מִתְּחִנָּתֵנוּ. שֶׁאֵין אֲנַחְנוּ עַזֵּי פָנִים וּקְשֵׁי עֹרֶף לוֹמַר לְפָנֶיךָ יְהֹוָה אֱלֹהֵינוּ וֵאלֹהֵי אֲבוֹתֵינוּ צַדִּיקִים אֲנַחְנוּ וְלֹא חָטָאנוּ. אֲבָל חָטָאנוּ. עָוִינוּ. פָּשַׁעְנוּ. אֲנַחְנוּ וַאֲבוֹתֵינוּ וְאַנְשֵׁי בֵיתֵנוּ: **אָ**שַׁמְנוּ. **בָּ**גַדְנוּ. **גָּ**זַלְנוּ. **דִּ**בַּרְנוּ דֹפִי וְלָשׁוֹן הָרָע. **הֶ**עֱוִינוּ. **וְ**הִרְשַׁעְנוּ. **זַ**דְנוּ. **חָ**מַסְנוּ. **טָ**פַלְנוּ שֶׁקֶר וּמִרְמָה. **יָ**עַצְנוּ עֵצוֹת רָעוֹת. **כִּ**זַּבְנוּ. כָּעַסְנוּ. **לַ**צְנוּ. **מָ**רַדְנוּ. מָרִינוּ דְבָרֶיךָ. **נִ**אַצְנוּ. נִאַפְנוּ. **סָ**רַרְנוּ. **עָ**וִינוּ. **פָּ**שַׁעְנוּ. פָּגַמְנוּ. **צָ**רַרְנוּ. צִעַרְנוּ אָב וָאֵם. **קִ**שִּׁינוּ עֹרֶף. **רָ**שַׁעְנוּ. **שִׁ**חַתְנוּ. **תִּ**עַבְנוּ. תָּעִינוּ וְתִעֲתַעְנוּ. וְסַרְנוּ מִמִּצְוֹתֶיךָ וּמִמִּשְׁפָּטֶיךָ הַטּוֹבִים וְלֹא שָׁוָה לָנוּ. וְאַתָּה צַדִּיק עַל־כָּל־הַבָּא עָלֵינוּ. כִּי אֱמֶת עָשִׂיתָ. וַאֲנַחְנוּ הִרְשָׁעְנוּ:
 
 
-Por favor Hashem nosso Elohim e Elohim de nossos pais. Que venha diante de Ti a nossa oração. E não Te escondas nosso Rei da nossa súplica. Pois nós não somos insolentes e duros de cerviz para dizer diante de Ti, Hashem nosso Elohim e Elohim de nossos pais, nós somos retos (צ) e não pecamos. Mas nós pecamos. Cometemos iniquidade. Transgredimos. Nós e nossos pais e os homens da nossa casa: Fomos culpados (א). Traímos (ב). Roubamos (ג). Falamos calúnia (ד) e língua má (Lashon Hara). Cometemos iniquidade (ה). E agimos iniquamente (ו). Agimos com presunção (ז). Cometemos violência (ח). Forjamos (ט) mentira e engano. Demos maus conselhos (י). Mentimos (כ). Nos irritamos (כ). Zombamos (ל). Nos rebelamos (מ). Fomos rebeldes (מ) às Tuas palavras. Provocamos (נ). Adulteramos (נ). Nos desviamos (ס). Cometemos iniquidade (ע). Transgredimos (פ). Causamos defeito (פ). Oprimimos (צ). Causamos aflição (צ) a pai e mãe. Fomos duros de cerviz (ק). Agimos iniquamente (ר). Corrompemos (ש). Abominamos (ת). Erramos (ת) e fizemos errar (ת). E nos desviamos dos Teus mandamentos e dos Teus bons vereditos (ת) e não nos foi de proveito. E Tu és reto sobre tudo o que veio sobre nós. Pois verdade fizeste. E nós agimos iniquamente:
-
-
 ###### Siddur Edot HaMizrach, Bedtime Shema 21
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Bedtime%20Shema/r/21](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Bedtime%20Shema/r/21)
 
 
 אחר כך יאמר "אנא בכח" כולו בכל לילה, ואחר שגמר אותו יחזור לומר הפסוק שכנגד אותו הלילה ג' פעמים
-
-
-Depois dirá "Ana Bechoach" inteiro todas as noites, e depois que o terminar voltará a dizer o versículo correspondente àquela noite 3 vezes
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 22
@@ -10463,18 +9263,12 @@ Depois dirá "Ana Bechoach" inteiro todas as noites, e depois que o terminar vol
 ליל א אָֽנָּֽא בְּכֹֽחַ. גְּדוּלַת יְמִינֶֽךָ. תַּתִּיר צְרוּרָה: (אב"ג ית"ץ)
 
 
-noite 1 Por favor (א) com a força (ב). Grandeza (ג) da Tua direita (י). Liberta (ת) a prisioneira (צ): (אב"ג ית"ץ)
-
-
 ###### Siddur Edot HaMizrach, Bedtime Shema 23
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Bedtime%20Shema/r/23](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Bedtime%20Shema/r/23)
 
 
 ליל ב קַבֵּל רִנַּת. עַמֶּֽךָ שַׂגְּבֵֽנוּ. טַהֲרֵֽנוּ נוֹרָא: (קר"ע שט"ן)
-
-
-noite 2 Aceita (ק) o cântico (ר). Do Teu povo (ע) exalta-nos (ש). Purifica-nos (ט) o Temível (נ): (קר"ע שט"ן)
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 24
@@ -10485,18 +9279,12 @@ noite 2 Aceita (ק) o cântico (ר). Do Teu povo (ע) exalta-nos (ש). Purifica-
 ליל ג נָא גִבּוֹר. דּֽוֹרְשֵֽׁי יִחוּדֶֽךָ. כְּבָבַת שָׁמְרֵם: (נג"ד יכ"ש)
 
 
-noite 3 Por favor (נ) o Valente (ג). Os que buscam (ד) a Tua unificação (י). Como a pupila (כ) guarda-os (ש): (נג"ד יכ"ש)
-
-
 ###### Siddur Edot HaMizrach, Bedtime Shema 25
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Bedtime%20Shema/r/25](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Bedtime%20Shema/r/25)
 
 
 ליל ד בָּֽרְכֵֽם טַהֲרֵם. רַחֲמֵי צִדְקָתֶֽךָ. תָּמִיד גָּמְלֵם: (בט"ר צת"ג)
-
-
-noite 4 Abençoa-os (ב) purifica-os (ט). Misericórdias (ר) da Tua retidão (צ). Sempre (ת) concede-lhes (ג): (בט"ר צת"ג)
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 26
@@ -10507,18 +9295,12 @@ noite 4 Abençoa-os (ב) purifica-os (ט). Misericórdias (ר) da Tua retidão (
 ליל ה חֲסִין קָדוֹשׁ. בְּרֹב טֽוּבְךָֽ. נַהֵל עֲדָתֶֽךָ: (חק"ב טנ"ע)
 
 
-noite 5 Forte (ח) Sagrado (ק). Com a abundância (ב) da Tua bondade (ט). Guia (נ) a Tua congregação (ע): (חק"ב טנ"ע)
-
-
 ###### Siddur Edot HaMizrach, Bedtime Shema 27
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Bedtime%20Shema/r/27](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Bedtime%20Shema/r/27)
 
 
 ליל ו יָחִיד גֵּאֶה. לְעַמְּךָ פְנֵה. זֽוֹכְרֵֽי קְדֻשָּׁתֶֽךָ: (יג"ל פז"ק)
-
-
-noite 6 Único (י) Majestoso (ג). Para (ל) o Teu povo (פ) volta-Te (ז). Aos que lembram (ק) a Tua santidade: (יג"ל פז"ק)
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 28
@@ -10529,18 +9311,12 @@ noite 6 Único (י) Majestoso (ג). Para (ל) o Teu povo (פ) volta-Te (ז). Aos
 ליל שבת שַׁוְעָתֵֽנוּ קַבֵּל. וּשְׁמַע צַעֲקָתֵֽנוּ. יוֹדֵֽעַ תַּעֲלוּמוֹת: (שק"ו צי"ת)
 
 
-noite Shabat O nosso clamor (ש) aceita (ק). E (ו) ouve o nosso grito (צ). O que conhece (י) os segredos (ת): (שק"ו צי"ת)
-
-
 ###### Siddur Edot HaMizrach, Bedtime Shema 29
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Bedtime%20Shema/r/29](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Bedtime%20Shema/r/29)
 
 
 בלחש: בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:
-
-
-Em sussurro: Bendito o Nome do Seu glorioso Reinado (Malkhut) para todo o sempre:
 
 
 ###### Siddur Edot HaMizrach, Bedtime Shema 30
@@ -10580,9 +9356,6 @@ Order of Lighting Candles of Shabbat
 לְשֵׁם יִחוּד קֻדְשָׁא בְּרִיךְ הוּא וּשְׁכִינְתֵּיהּ, בִּדְחִילוּ וּרְחִימוּ, וּרְחִימוּ וּדְחִילוּ, לְיַחֲדָא שֵׁם יוֹ"ד קֵ"י בְּוָא"ו קֵ"י בְּיִחוּדָא שְׁלִים (יהוה) בְּשֵׁם כָּל־יִשְׂרָאֵל. הֲרֵֽינִי בָּא לְקַיֵּם מִצְוַת עֲשֵׂה דְּרַבָּנָן לְהַדְלִיק ב' נֵרוֹת לִכְבוֹד שַׁבָּת אֶחָד כְּנֶגֶד זָכוֹר וְאֶחָד כְּנֶגֶד שָׁמוֹר (ואם מדלקת ז' תאמר וְעוֹד הֲרֵינִי מַדְלֶקֶת ה' כְדֵי שֶׁיִהְיֶה סַךְ הַכֹּל ז' שֶׁהֵם כְּנֶגֶד ז' עוֹלִים לְסֵפֶר תוֹרָה) לְתַקֵּן אֶת שֽׁוֹרֶשׁ מִצְוָה זוֹ בְּמָקוֹם עֶלְיוֹן. וִיהִ֤י ׀ נֹ֤עַם אֲדֹנָ֥י אֱלֹהֵ֗ינוּ עָ֫לֵ֥ינוּ וּמַעֲשֵׂ֣ה יָ֭דֵינוּ כּוֹנְנָ֥ה עָלֵ֑ינוּ וּֽמַעֲשֵׂ֥ה יָ֝דֵ֗ינוּ כּוֹנְנֵֽהוּ׃
 
 
-Antes da [acendimento] das velas, você deve dar três prutot para tsedaka e dizer: Leshem Yichud Kudsha Brich Hu Ushchinteih, Bidchilu Urchimu, Urchimu Udchilu, Leyachda Shem Yod Kei Vav Kei Beyichuda Shleim (Adonai) Beshem Kol Yisra'el. Hareini Ba Lekayeim Mitzvat Aseh Shel Hatsdakah Vehareini Notenet B' Prutot Letsdakah Ve'od Hareini Notenet Prutah Achat Letsdakah Letaken Et Shoreresh Mitzvah Zo Ve'chol Taryag Mitzvot Haklulot Bam Bamakom Elyon. Vihii No'am Adonai Eloheinu Aleinu Uma'aseh Yadeinu Konenah Aleinu Uma'aseh Yadeinu Koneneihu. E depois disso dirás: Leshem Yichud Kudsha Brich Hu Ushchinteih, Bidchilu Urechimu, Urechimu Udchilu, Leyachada Shem Yod Kei Bevav Kei Beyichuda Shelim (Adonai) Beshem Kol Yisraeil. Hareini Ba Lekayem Mitzvat Aseh Derabanan Lehадlik Bet Nerot Likvod Shabbat Echad Keneged Zachor Ve'echad Keneged Shamor. (Se ela acender sete [velas], pode dizer: "Eis que estou acendendo mais uma, a quinta, para que o total seja sete, correspondendo aos sete olhos do Sefer Torah), Letaken et shoreresh mitzvah zo bemakom elyon. Vihii Noam Adonai Eloheinu aleinu umaaseh yadeinu konenah aleinu umaaseh yadeinu konenehu.
-
-
 ###### Siddur Edot HaMizrach, Shabbat Candle Lighting 3
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Shabbat%20Candle%20Lighting/r/3](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Shabbat%20Candle%20Lighting/r/3)
@@ -10606,9 +9379,6 @@ Blessed are You, Lord our God, King of the universe, who has sanctified us with 
 לפני הדלקת נר של יום טוב תברך:
 
 
-Antes do acendimento da vela de Yom Tov, você deverá recitar a berachá:
-
-
 ###### Siddur Edot HaMizrach, Shabbat Candle Lighting 5
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Shabbat%20Candle%20Lighting/r/5](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Shabbat%20Candle%20Lighting/r/5)
@@ -10628,18 +9398,12 @@ Blessed are You, L·rd, Our G·d, King of the Universe, Who sanctified us with H
 ביום טוב שאומרים שהחיינו בקידוש נוהגים הנשים גם לברך בהדלקת נרות
 
 
-Em Yom Tov em que se recita Shehecheyanu no Kidush, as mulheres também têm o costume de recitar essa berachá durante o acendimento das velas.
-
-
 ###### Siddur Edot HaMizrach, Shabbat Candle Lighting 7
 
 [https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Shabbat%20Candle%20Lighting/r/7](https://torahapp.org/share/book/Siddur%20Edot%20HaMizrach/s/Shabbat%20Candle%20Lighting/r/7)
 
 
 בָּרוּךְ אַתָּה יְהֹוָה, אֱלֹהֵֽינוּ מֶֽלֶךְ הָעוֹלָם, שֶׁהֶחֱיָֽנוּ וְקִיְּמָֽנוּ וְהִגִּיעָֽנוּ לַזְּמַן הַזֶּה:
-
-
-Baruch Atah Adonai, Eloheinu Melech haOlam, shehecheyanu vekiyemanu vehigiyanu lazman hazeh.
 
 
 

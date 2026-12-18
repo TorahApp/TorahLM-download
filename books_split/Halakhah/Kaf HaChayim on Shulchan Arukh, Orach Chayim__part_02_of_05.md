@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Kol Yaakov References (Segments: 29972, License: unknown)
 
-Version (En): Sefaria Community Translation; [fr] (Segments: 33)
+Version (En): Sefaria Community Translation (Segments: 19)
 
 # Kaf HaChayim on Shulchan Arukh, Orach Chayim — part 2 of 5
 
@@ -16755,9 +16755,6 @@ Version (En): Sefaria Community Translation; [fr] (Segments: 33)
 **א) [סעיף א'] י"א שבהמ"ז טעונה כוס אפילו ביחיד וי"א שאינה טעונה כוס אלא בג' וי"א שאינה טעונה כוס כלל וכו'**הנה משהניח מרן ז"ל ס' שלישית באחרונה משמע שכן דעתו לפסוק לענין דינא וכמ"ש לעיל סימן י"ג אות ז' יעו"ש ועוד משום דזה הוא ס' הרי"פ והרמב"ם כמ"ש בב"י וידוע דמרן ז"ל אזיל לפסק הלכה כדעת הרוב של ג' עמודי הוראה שהם הרי"פ והרמב"ם והרא"ש. אמנם דעת הזוה"ק והאר"י ז"ל בס' ב' דדוקא בג' טעונה כוס ולא ביחיד ונתני לזה טעם בסוד כמ"ש בזוה"ק פ' תרומה דף זק"ן ע"ב וז"ל כוס של ברכה לא הוי אלא בתלתא בגין דהא מרזא דתלת אבהן קא מתברכא ועל דא לא אצטריך כוס אלא בתלתא וכ"כ בפ' פנחס דף רמ"ו ע"א וז"ל לתלתא צריך כוס אמאי בינה איהי תליתאה מעשר ספירן (ר"ל דסדר עשר ספירות הם כתר חכמה בינה וכו' נמצא דבינה היא ג') מעילא לתתא ובגין דא פחות מג' לא צריך כוס יעו"ש. וכ"כ בשה"מ פ' עקב דאם הוא יחידי לא יברך בהמ"ז על הכוס כנז' בפ' תרומה ואם הם ג' ויש יין אז תברך ברהמ"ז על היין יעו"ש. וכ"כ הרמ"פ בס' אור צדיקים סימן כ"ג אות ל"ג בג' יברך ברהמ"ז בכוס ואם אין ג' אין כוס עכ"ל וכ"כ שם הרמ"פ בקו' דרך סעודה דכשמברך בהמ"ז בלא זימון ג' אסור ליקח כוס של בהמ"ז בידו ע"פ הקבלה יעו"ש. נמצא דדעת הזוה"ק והאר"י ז"ל דדוקא בג' מברכין בהמ"ז על הכוס אבל היחיד אינו יכול לברך על הכוס וכבר כתבנו לעיל סימן כ"ה אות ע"ה דדבר שלא נזכר בהדיא בגמ' ונחלקו בו הפוסקים דעת המקו' יכריע יעו"ש ועוד משמע מדבר הזוה"ק הנז' דלא יש חילוק בין שבת לחול ודלא כמי שכתב דבשבת יברך על הכוס אפילו ביחיד והביאו הזכ"ל אות ך' וכ"מ בש' הכוו' שלא כתב בדרושי סעודות שבת דיברך בהמ"ז על הכוס ומשמע דסמך עמ"ש בשעה"מ פ' עקב דדוקא בג' מברכין על הכוס ודוק. ומיהו אם יש עמו ג' אנשים שאכלו כאחד ואין שם יין אפ"ה יברכו ברכת הזימון ואעפ"י שאין שם יין. שה"מ שם:
 
 
-[Sur le §1] Certains disent que le Birkat Hamazon nécessite une coupe même lorsqu’on est seul ; d’autres disent qu’elle n’est requise qu’à trois ; et d’autres encore qu’elle n’est jamais requise. Puisque notre maître Maran z’’l (Rabbi Yossef Caro) a placé en dernier la troisième opinion, il semble que ce soit celle qu’il tranche comme la règle pratique, comme il l’écrit plus haut au siman 13, lettre 7 – voir là-bas. De plus, cette opinion est celle du Rif et du Rambam, comme l’écrit le Beit Yossef, et il est connu que Maran tranche selon la majorité des trois piliers de la halakha : le Rif, le Rambam et le Rosh. Toutefois, selon le Zohar et l’Arizal (z’’l), dans la deuxième opinion, ce n’est qu’en présence de trois que la coupe est requise, et non pour un individu. Ils en donnent une explication ésotérique, comme il est dit dans le Zohar, paracha Terouma (page 147b) : « La coupe de bénédiction n’existe que parmi trois, car c’est par le mérite des trois patriarches qu’elle est bénie, et c’est pourquoi la coupe n’est requise qu’en présence de trois. » Il en est de même dans la paracha Pinḥas (page 246a) : « La coupe est requise à trois, pourquoi ? Car la sefira de Bina est la troisième des dix sefirot (c’est-à-dire : Keter, Ḥokhma, Bina, etc., donc Bina est la troisième) de haut en bas, et c’est pourquoi en-dessous de trois, on ne bénit pas avec la coupe » – voir là-bas. Il est également écrit dans le Sha’ar HaMitzvot, paracha Ekev, que si l’on est seul, on ne fait pas le Birkat Hamazon avec une coupe, comme mentionné dans la paracha Terouma, mais si l’on est trois et qu’il y a du vin, alors on bénit le Birkat Hamazon sur le vin – voir là-bas. C’est aussi ce qu’écrit Rabbi Menaḥem Azaria de Pano dans Or Tzaddikim (§23, lettre 33) : « Quand on est trois, on fait le Birkat Hamazon avec une coupe ; s’il n’y en a pas trois, on ne le fait pas avec une coupe. » C’est aussi ce qu’il écrit dans son livret Derekh Se’uda, que lorsqu’on fait le Birkat Hamazon sans zimoun (donc sans trois), il est interdit de prendre la coupe du Birkat Hamazon à la main, selon la Kabbale – voir là-bas. Il en ressort que selon le Zohar et l’Arizal (z’’l), ce n’est que lorsqu’on est trois qu’on fait le Birkat Hamazon sur la coupe, mais un individu ne peut pas le faire. Et nous avons déjà écrit plus haut au siman 25, lettre 75, que lorsque la chose n’est pas mentionnée explicitement dans la Guemara et que les décisionnaires sont partagés, l’opinion des maîtres de la Kabbale tranche – voir là-bas. Il ressort également des paroles du Zohar cité que l’on ne fait pas de différence entre Shabbat et les jours de semaine, contrairement à ceux qui ont écrit qu’à Shabbat on bénit sur une coupe même seul – cela est rapporté dans le Zikhronot leKhol Ḥai, lettre 20. Et il en ressort aussi du Sha’ar HaKavanot qu’il ne mentionne pas, dans les discours sur les repas de Shabbat, qu’on fasse le Birkat Hamazon sur la coupe, ce qui montre qu’il s’appuie sur ce qui est écrit dans le Sha’ar HaMitzvot, paracha Ekev, à savoir que ce n’est qu’à trois que l’on bénit sur la coupe – examine bien cela. Toutefois, s’il y a avec lui deux autres personnes qui ont mangé ensemble, même s’il n’y a pas de vin, on fera quand même le Birkat HaZimoun, même s’il n’y a pas de vin – c’est ce qu’écrit le Sha’ar HaMitzvot là-bas.
-
-
 
 ### Seif Katan 2
 
@@ -24816,9 +24813,6 @@ Sur les légumes, on bénit "Boré Péri Haadama". Et si on s’est trompé et q
 **ב) שם ואפילו בשלם.**והיינו שטובים חיים ומבושלים אבל אם הם חשובים יותר כשהם מבושלים אז כשהם חיים יברך שהכל ומבושלים פה"א וכן אם הוא בהיפך והם חשובים יותר כשהם חיים אז חיים יברך פה"א ומבושלים שהכל וכמ"ש אח"כ. וכ"ז הוא אם אוכלם לבדם אבל אם אוכלם עם פת תוך הסעודה אין לברך עליהם כלל דפת פוטרתן וכמ"ש לעיל סימן קע"ז יעו"ש:
 
 
-"Et même cuits". Cela signifie qu’ils sont bons aussi bien crus que cuits. Mais s’ils sont plus importants cuits que crus, alors crus on bénira "Shehakol" et cuits "Boré Péri Haadama". Et de même à l’inverse, s’ils sont plus importants crus, alors crus on bénira "Boré Péri Haadama" et cuits "Shehakol", comme il est écrit ensuite. Et tout cela concerne lorsqu’on les mange seuls. Mais si on les mange avec du pain durant le repas, on ne bénira pas du tout sur eux, car le pain les dispense, comme il est écrit plus haut au Siman 177, voir là-bas.
-
-
 
 ### Seif Katan 3
 
@@ -24828,9 +24822,6 @@ Sur les légumes, on bénit "Boré Péri Haadama". Et si on s’est trompé et q
 
 
 **ג) שם וכן כל פירות וקטניות וכו'**הפולין הלחין בין חיים בין שלוקין פה"א. יבשין האוכלן חיים מברך שהכל. ריא"ז הב"ד בשה"ג פ' כ"מ. כנה"ג בהגה"ט וכ"כ המ"א סק"א דעל הקטניות יבשים האוכלם חיים מברך שהכל עכ"ל משמע הא אם אוכלם לחים חיים מברך פה"א. מיהו המנהג לברך על פולין לחים חיים שהכל וכן על השעועית שקורין בערבי לובי"א (כמ"ש הרמב"ם בריש כלאים) וכן על הפצוליי"א וכן על כל מין זרעין שדרכן לבשלן מברכין עליהם כשהן חיים שהכל וכשהם מבושלים פה"א. ונ"ל הטעם ע"פ מ"ש הרי"ף פ' כ"מ דכל מידי דלאו אורחינהו דאינשי למכלנהו בחיותייהו מברכינן עלייהו שהכל ואי שליק להו מברכינן עלייהו פה"א עכ"ל והני נמי אין אורחייהו למכלנהו כ"א מבושלים כידוע וגם דלא נטעי להו אינשי כ"א ע"ד לבשלם וע"כ אין מברכין עליהם כשהם חיים אלא שהכל:
-
-
-"Et ainsi tous les fruits et légumineuses, etc." Les fèves fraîches, aussi bien crues que cuites, on bénit "Boré Péri Haadama". Sèches, si on les mange crues, on bénit "Shehakol". Voir Riaz cité dans le Beit Yossef au chapitre "Kol Hamivarekh". Le Knesset Hagdola dans ses notes. Et ainsi a écrit le Maguen Avraham, paragraphe 1, que sur les légumineuses sèches consommées crues, on bénit "Shehakol", ce qui signifie que si on les mange fraîches et crues, on bénit "Boré Péri Haadama". Toutefois, la coutume est de bénir "Shehakol" sur les fèves fraîches crues, et de même sur les haricots appelés en arabe "Lubiya" (comme mentionné par le Rambam au début de Kilayim), ainsi que sur les "Petzuliya" (un autre type de légumineuses), et sur toute sorte de graines qui sont habituellement consommées cuites, on bénira "Shehakol" si elles sont crues, et "Boré Péri Haadama" si elles sont cuites. Et il me semble que la raison est ce qu’a écrit le Rif dans "Kol Hamivarekh", que toute chose que les gens n’ont pas l’habitude de manger crue, on bénit "Shehakol", et si on la cuit, on bénit "Boré Péri Haadama". Et ainsi, ces aliments ne sont pas consommés crus habituellement, et ils ne sont plantés que dans l’intention d’être cuits. C’est pourquoi, on ne bénit que "Shehakol" sur eux lorsqu’ils sont crus.
 
 
 
@@ -24844,9 +24835,6 @@ Sur les légumes, on bénit "Boré Péri Haadama". Et si on s’est trompé et q
 **ד) שם. וקטניות וכו'.**קטניות שעשה אותן קליות כגון פולין ועדשין והדור"א וכיוצא בהם מברך עליהם פה"א. ברכ"י אות א' בשם מהר"י בנימין בכ"י. וכ"כ השל"ה בשער האותיות דצ"ד ע"ב כלל ה' אות י"ג וכן על התרמס אחר ששולקין אותו מברכין עליו פה"א. ברכות נ"ח ע"ב. והוא מין קטניות כמ"ש רש"י ז"ל במס' ביצה כ"ה ע"ב. וכן הוא בריש במס' כלאים ועיין בהר"ש שם. ודלא כמי שכתב שהיא בכלל פירות האילן דליתא שהוא נגד הגמרא. ועיין דב"מ בהגה"ט אות א':
 
 
-"Et les légumineuses, etc." Les légumineuses qui ont été grillées, comme les fèves, lentilles et pois chiches, on bénit dessus "Boré Péri Haadama". Voir Birkei Yosef, paragraphe 1, au nom de Rabbi Yossef Binyamin dans un manuscrit. Et ainsi a écrit le Shlah dans "Shaar HaOtiyot", partie Tsadi Dalet, colonne 2, règle 5, paragraphe 13. De même, sur le lupin après l’avoir fait cuire, on bénit "Boré Péri Haadama", comme mentionné dans Brakhot 58b. C’est une sorte de légumineuse, comme l’a écrit Rashi dans Beitza 25b, et ainsi il est mentionné au début de Kilayim, et voir le commentaire de Rabbi Shimshon là-bas. Et non pas comme certains qui ont écrit que cela fait partie des fruits de l’arbre, ce qui est incorrect, car cela contredit la Guemara. Voir Darkhei Moshe, notes paragraphe 1.
-
-
 
 ### Seif Katan 5
 
@@ -24856,9 +24844,6 @@ Sur les légumes, on bénit "Boré Péri Haadama". Et si on s’est trompé et q
 
 
 **ה) שם. שטובים חיים ומבושלים וכו'.**ר"ל שהוא כ"כ טוב מבושל כמו חי וחי כמו מבושל. של"ה שם דצ"ד ע"א. מיהו המ"א סק"ג כתב כשהן טובים חיים אעפ"י שהן יותר טובים כשהן מבושלים מברך חיים פה"א יעו"ש. והיינו אם רוב בני אדם אוכלים אותם חיים וכמ"ש לעיל סימן ר"ב אות ח"ף יעו"ש. וכ"כ א"א בזה הסי' אות ג'. ר"ז אות א':
-
-
-"S’ils sont aussi bons crus que cuits, etc." Cela signifie qu’ils sont aussi bons cuits que crus, et aussi bons crus que cuits. Voir Shlah, Tsadi Dalet, colonne 1. Toutefois, le Maguen Avraham, paragraphe 3, a écrit que s’ils sont bons crus, même s’ils sont meilleurs cuits, on bénira sur eux crus "Boré Péri Haadama". Et cela concerne le cas où la majorité des gens les mangent crus, comme écrit plus haut au Siman 202, paragraphe 80, voir là-bas. Et ainsi a écrit Eliyah Rabba dans ce chapitre, paragraphe 3, ainsi que le Rav Zérahia, paragraphe 1.
 
 
 
@@ -24886,9 +24871,6 @@ Sur les légumes, on bénit "Boré Péri Haadama". Et si on s’est trompé et q
 **ז) ודע**דשיעור כבוש ומליח של כאן אינו תלוי כמו לענין איסורין במעת לעת או עד שיתנו על האור וירתיח כמ"ש ביו"ד סי' ק"ד וק"ה אלא הכא בשנוייא תליא מילתא ועד שישתנה טעמו ממה שהיה והיה טוב למאכל אז מברכין עליו ברכה הראויה לו. ופעמים בא בארוכה ופעמים בקצרה דהיינו כשעושין סלאט"ה שמחתכין את הפרי ונותנין עליו מלח ומעצרין אותו ונותנין עליו חומץ אז הוא תיכף כמו חצי שעה ישתנה טעמו שמחמת שמלחו אותו ועצרו אותו הוא מקבל תיכף טעם החומץ ומשתנה טעמו אבל כשנותנין הפרי לתוך המי מלח או לתוך החומץ כמו שהוא אז ימשך שנים או שלשה ימים עד שיתבשל וישתנה טעמו כידוע בחוש הראות:
 
 
-Sache que la durée du marinage et du salage ici n’est pas comme pour les lois de kashrut (qui nécessitent 24 heures ou jusqu’à ce que l’on chauffe et fasse bouillir), comme écrit dans Yoreh Deah, chapitres 104 et 105. Ici, tout dépend du changement de goût : dès que le goût change et devient bon à la consommation, on bénit dessus la bénédiction appropriée. Parfois cela prend longtemps, et parfois peu de temps, comme lorsqu’on prépare une salade en coupant le fruit, en ajoutant du sel et en pressant dessus du vinaigre – alors en une demi-heure environ, le goût change grâce au sel et au vinaigre. Mais si on plonge simplement le fruit dans de l’eau salée ou du vinaigre sans autre préparation, cela peut prendre deux ou trois jours pour qu’il se "cuise" et change de goût, comme on peut le constater.
-
-
 
 ### Seif Katan 8
 
@@ -24898,9 +24880,6 @@ Sache que la durée du marinage et du salage ici n’est pas comme pour les lois
 
 
 **ח) שם וכרוב וכו'**ודע שיש שני מיני כרוב דאלו הקטנים הנמצאים אצלנו בירושת"ו ובקיץ ובחורף יהיו אלו אינם ראוים לאכילה חיים ולא נטעי להו אלא אדעתא לבשלם וזה המין הרוצה לאוכלו חיים אינו מברך אלא שהכל ומבושלים בלא תוך סעודה פה"א אבל אותם הכרוב המביאים בימות החורף המגדל עלין רבים וגדולים נוהגין בכל ארץ בבל ואגפיה לברך עליהם כשהם חיים פה"א ושחיינו מפני שהם מתוקים ורוב בני אדם אוכלים אותם שם כשהם חיים ונטעי להו אדעתא דהכי:
-
-
-"Et le chou, etc." Sache qu’il y a deux types de chou. Ceux qui sont petits, présents à Jérusalem en été et en hiver, ne sont pas consommables crus et ne sont plantés que pour être cuits. Donc, si on veut les manger crus, on ne bénira que "Shehakol", et cuits, on bénira "Boré Péri Haadama". Mais les grands choux d’hiver, qui poussent avec de nombreuses feuilles et sont sucrés, sont consommés crus dans toute la Babylonie. Sur eux, on bénira "Boré Péri Haadama" et "Shehecheyanu", car ils sont sucrés et consommés crus par la majorité des gens.
 
 
 
@@ -28262,9 +28241,6 @@ Sache que la durée du marinage et du salage ici n’est pas comme pour les lois
 **יד) שם הגה. ועונין אמן אחר עכו"ם וכו'**מיהו בכ"מ כתב דדעת הרמב"ם דאף בעכו"ם אין עונין אפילו שמע כל הברכה ודלא כירושלמי. וכ"כ הב"ח. מ"א סק"ג. וכ"כ המט"י מדהשמיט הש"ע דין העכו"ם מוכח דדינו ככותי. ומור"ם ז"ל בהגה ודאי חולק והו"ל לכתוב וי"א אלא דכן דרכו בכמה מקומות לכתוב כמה דינים בסתם אעפ"י שהש"ע חולק עליו ודלא כלבוש שהשווה אותם יעו"ש. וכ"כ הא"א שם דלדעת הש"ע כותי ועכו"ם אפילו שמע מהם כל הברכה אין עונים אחריהם אמן יעו"ש ואף לדעת הסוברים עונים אחר עכו"ם אינו אלא רשות ט"ז סק"ג מש"ז אות ב':
 
 
-Là-bas, dans le gloss (REMA) :Il est dit que l'on répond "Amen" après un non-juif, etc. Cependant, dans Beit Yosef, il est écrit que, selon Maïmonide, même pour un non-juif, on ne répond pas "Amen" — même si l'on a entendu toute la bénédiction — contrairement à l'opinion du Talmud de Jérusalem. Le Beit Hadash (Ba"ch) ainsi que le Magen Avraham (au début du §3) écrivent de même. Ainsi a également écrit le Matté Yehonatan, en se fondant sur le fait que le Choulhan Aroukh a omis de mentionner la loi concernant un non-juif, ce qui prouve qu’il considère son statut comme identique à celui d’un Kouti (samaritain). Quant au Rema, certes il a écrit dans sa gloss de répondre "Amen", ce qui constitue une divergence ; il aurait dû formuler "et certains disent" (yesh omrim). Cependant, telle est sa méthode dans plusieurs endroits : écrire différentes opinions de manière simple, même si le Choulhan Aroukh n’est pas d’accord avec lui, contrairement au Levush qui harmonise les deux. (Cf. là-bas.) De même, l'Eliyah Rabba écrit que, selon le Choulhan Aroukh, on ne répond pas "Amen" après un Kouti ou un non-juif, même si l’on a entendu toute la bénédiction. (Cf. là-bas.) Et même selon ceux qui estiment qu'on peut répondre "Amen" après un non-juif, cela n’est qu'une permission (reshut), comme l'ont écrit le Taz (§3) et le Shaar HaTziyun (lettre ב).
-
-
 
 ### Seif Katan 15
 
@@ -28274,9 +28250,6 @@ Là-bas, dans le gloss (REMA) :Il est dit que l'on répond "Amen" après un non-
 
 
 **טו) ואם**שומע הברכה כתיקון ז"ל מפי ישמעאל אעפ"י שאומרה בלשון ערבי עונה אחריו שכוונתו לשי"ת ולא לע"ז כלל. מהריק"ש ז"ל. י"א בהגה"ט:
-
-
-Et si l'on entend une bénédiction correctement formulée, mot pour mot, de la bouche d'un Ismaélite (musulman), même s’il la récite en langue arabe, on répond "Amen" après lui, car son intention est dirigée vers le Saint Béni Soit-Il et non vers une idole. Ainsi a écrit le Maharikash (ז"ל). Cela est également mentionné dans les Hagahot Maimoniyot.
 
 
 

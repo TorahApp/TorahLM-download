@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Rashi Chumash, Metsudah Publications, 2009 (Segments: 2017, License: CC-BY)
 
-Version (En): Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934; Sefaria Edition; Rashi Chumash, Metsudah Publications, 2009; Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 2017)
+Version (En): Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934; Sefaria Edition; Rashi Chumash, Metsudah Publications, 2009 (Segments: 2017)
 
 
 ## Chapter 1

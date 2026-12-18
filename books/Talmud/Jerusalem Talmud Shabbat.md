@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): The Jerusalem Talmud, edition by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015 (Segments: 772, License: CC-BY)
 
-Version (En): The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015; Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr] (Segments: 772)
+Version (En): The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015 (Segments: 771)
 
 
 ## Chapter 1
@@ -11707,9 +11707,6 @@ footnotes:
 
 
 תַּנֵּי. כְּשֵׁם שֶׁמַּצִּילִין מִן הַדְּלֵיקָה כָּךְ מַצִּילִין מִיַּד הַגַּיִיס וּמִיַּד הַנָּהָר וּמִיַּד הַמַּפּוֹלֶת וּמִיַּד כָּל דָּבָר שֶׁאוֹבֵד.
-
-
-On a enseigné: comme il est permis de sauver les objets du feu, de même on pourra les soustraire à l’invasion des païens, ou à l’inondation des fleuves, ou à l’éboulement d’une maison, ou enfin à toute cause de perdition.
 
 
 

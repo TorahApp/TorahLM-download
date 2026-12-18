@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Mikraot Gedolot (Segments: 1291, License: Public Domain)
 
-Version (En): The Chaldee Paraphrase on the Prophet Isaiah, 1871 - revised (Segments: 1291)
+Version (En): London "Chaldee Paraphrase," 1871; The Chaldee Paraphrase on the Prophet Isaiah, 1871 - revised (Segments: 1291)
 
 
 ## Chapter 1

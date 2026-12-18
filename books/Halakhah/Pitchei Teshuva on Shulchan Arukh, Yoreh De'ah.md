@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (Segments: 2539)
 
-Version (En): Sefaria Community Translation; [fr] (Segments: 5)
+Version (En): Sefaria Community Translation (Segments: 4)
 
 
 ## Siman 1
@@ -13736,9 +13736,6 @@ One should not make. See the book Tiferet L'Moshe, where it is written that if a
 
 
 **תלמוד תורה גדול.**היינו דווקא אם צריך לילך חוץ לעיר (כמ"ש בסעיף כ"ה) אבל אם הוא בעיר צריך לשרת את האב ולחזור לתורתו כמ"ש בסי' רמ"ו סי"ח. כ"כ הפר"ח בלקוטים. ובזה מתורץ קושיית ס' המקנה בקדושין דף למ"ד ד"ה אסתייעא מלתא ע"ש:
-
-
-« L’étude de la Torah est plus importante. Cela ne s’applique que dans le cas où il faut sortir de la ville (comme cela a été écrit au paragraphe 25). Mais si l’on se trouve dans la même ville, on doit servir (s’occuper de) son père et ensuite revenir à son étude, comme cela est indiqué au chapitre 246, paragraphe 18. C’est aussi ce qu’écrit le פרי חדש dans ses gloses. Par cela, on répond à la difficulté soulevée dans le Sefer HaMekane sur le traité Kiddouchin 34a, début de la remarque אסתייעא מילתא ; voir là-bas. »
 
 
 ###### Pitchei Teshuva on Shulchan Arukh, Yoreh De'ah 240:9

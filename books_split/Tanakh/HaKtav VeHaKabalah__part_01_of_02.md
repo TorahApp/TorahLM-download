@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): HaKtav VeHaKabbalah, Frankfurt 1880 (Segments: 2915, License: Public Domain)
 
-Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation; Publicado em 5784, Saymon Pires da Silva [pt]; YU Torah miTzion Beit Midrash (Segments: 75)
+Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 74)
 
 # HaKtav VeHaKabalah — part 1 of 2
 
@@ -695,9 +695,6 @@ footnotes:
 
 
 **השיאני.**אינו לשון גרוי ושסוי כי לזה הונח לשון הסתה, אבל לשון השאה הוא ענין הטעיי' (איררע פיהרען), וכן תרגמו אונקלוס ויב"ע בכל מקום ואיננו נופל כי אם על טעות הלב והמחשבה (הרוו"ה), ורל"ש אמר המשיא בא להסיר יראת העונש מלב המושא, לא מות תמותון, אל ישיא אתכם יחזקיה לאמר לא יבא מלך בבל הנה, אל תשיאו בנפשכם לאמר שוב תשובו וגו' (טיישען), והמסית מיפה הרעה בעיני המוסת (רייצען) כמו ברוך בן נרי' מסית אותך בנו וכן אמרו המסית יאמר כך יפה לנו:
-
-
-O termo "hashiavani" não está no sentido de engano ou desvio, pois para isso foi colocado o termo "heset", mas o sentido de "hashaah" refere-se ao ato de induzir ao erro (irre fihren), e assim o traduziram Onkelos e Yehonatan em todos os lugares, e não se aplica senão ao erro do coração e do pensamento (Horowitz). E Rashi disse que aquele que induz busca remover o temor da punição do coração daquele que é induzido: "Não morrerás", para que Ezequias não vos induza a dizer que um rei da Bavel virá aqui; "não induzais vossas almas a dizer: Voltareis..." (taischen), e o incitador faz o mal parecer bom aos olhos de quem é incitado (reitzen), como Baruch ben Neriah que te incita, meu filho, e por isso disseram: O incitador dirá que será bom para nós.
 
 
 ###### HaKtav VeHaKabalah, Genesis 3:14:1

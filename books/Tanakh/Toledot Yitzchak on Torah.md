@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Toledot Yitzchak, Warsaw 1877 (Segments: 839, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 2)
+Version (En): Sefaria Community Translation (Segments: 1)
 
 
 ## Introduction
@@ -513,9 +513,6 @@ Version (En): Sefaria Community Translation; Publicado em 5784, Saymon Pires da 
 
 
 **ויאמר ה' אלהים לאשה מה זאת עשית**הקב"ה לא צוה לאשה ומעץ הדעת טוב ורע לא תאכל ממנו וא"כ למה העניש אותה. והתשובה כי כשצוה לו הקב"ה מעץ הדעת היתה חלק מגופו שאחר הצווי הזה אמר לא טוב היות האדם לבדו ויקח אחת מצלעותיו:
-
-
-E Adonai Elohim disse à mulher: "O que é isso que fizeste?" O Santo, bendito seja, não ordenou à mulher, e [quanto ao] "do fruto da árvore do conhecimento do bem e do mal não comerás", se assim for, por que Ele a puniu? E a resposta é que quando o Santo, bendito seja, ordenou isso ao homem, a ordem era parte de seu corpo; após este mandamento foi dito: "Não é bom que o homem esteja sozinho", e [então] Ele tomou uma de suas costelas.
 
 
 ###### Toledot Yitzchak on Torah, Genesis 3:14:1

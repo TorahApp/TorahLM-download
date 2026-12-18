@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He):  Noam Elimelech, Lvov, 1788. (Segments: 1555, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Tzetil Katan en français  (Segments: 208)
+Version (En): Sefaria Community Translation (Segments: 208)
 
 
 ## Introduction

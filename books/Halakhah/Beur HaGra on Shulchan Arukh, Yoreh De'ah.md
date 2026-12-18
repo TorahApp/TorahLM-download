@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (Segments: 7500)
 
-Version (En): [fr]; Sefaria Community Translation (Segments: 2)
+Version (En): Sefaria Community Translation (Segments: 1)
 
 
 ## Siman 1
@@ -29677,9 +29677,6 @@ And if a non-Jew [made it, etc.], and Rabbi Eliezer said, etc., and the form of 
 
 
 **ואע"פ כו'.**הרמב"ם וכ"כ בפי' המשנה לפ"ד דעבודת כוכבים אבל כל הבאים אחריו חלקו עליו שהרי הרבה לחשים נאמרו בגמרא והוא נמשך אחר הפלוסופיא ולכן כ' שכשפים ושמות ולחשים ושדים וקמיעות הכל הוא שקר אבל כבר הכו אותן על קדקדו שהרי מצינו הרבה מעשיות בגמ' ע"כ שמות וכשפים אמרה איהי מלתא ואסרתה לארבא אמרו כו' (שבת פ"א ב' חולין ק"ה ב') ובספ"ד מיתות ובירושלמי שם עובדא דר"א ור"י ובן בתירה וכן ר"ח ור"א דאיברו עיגלא תילתא ור' יהושע דאמר שם ואוקמיה בין שמיא לארעא (בכורות ח' ב') וכן אבישי בן צרויה (סנהדרין צ"ה א') והרבה כיוצא ואמרו (בספ"ד מיתות חולין ז' ב') למה נקרא שמן כשפים כו'. והתורה העידה ויהיו תנינים וע' זוהר שם וכן קמיעין בהרבה מקומות ולהשים רבו מלספר. והפלסופיא הטתו ברוב לקחה לפרש הגמרא הכל בדרך הלציי ולעקור אותם מפשטן וח"ו איני מאמין בהם ולא מהם ולא מהמונם אלא כל הדברים הם כפשטן אלא שיש בהם פנימיות לא פנימיות של בעלי הפלוסופיא שהם חצוניות אלא של בעלי האמת:
-
-
-Et bien que, etc. Le Rambam [Maïmonide], et il a écrit de même dans son commentaire sur le quatrième chapitre d’Avodah Zara, que tous ceux qui sont venus après lui ont contesté son avis, car de nombreux incantations sont mentionnées dans la Guemara. Et lui [le Rambam] s’est laissé entraîner par la philosophie. C’est pourquoi il a écrit que les sorcelleries, les noms [mystiques], les incantations, les démons et les amulettes, tout cela est mensonge. Mais on l’a déjà frappé sur la tête, car nous trouvons de nombreux récits dans la Guemara. Ainsi, en ce qui concerne les noms [divins] et les sorcelleries, il est dit : “Elle a prononcé un mot et a arrêté le bateau”, ont-ils dit, etc. (Chabbat 81b ; ‘Houlin 105b), et à la fin du chapitre Sanhédrin “Éxécutions”, et dans le Yeroushalmi là-bas, l’histoire de Rabbi Eléazar, Rabbi Yehoshoua et Ben Betera, ainsi que Rabbi ‘Hanina et Rabbi Eléazar qui ont créé un veau d’un tiers [de sa taille] par des noms [divins], et Rabbi Yehoshoua qui a dit un nom et l’a suspendu entre le ciel et la terre (Bekhorot 8b), ainsi qu’Avichaï ben Tsérouya (Sanhédrin 95a), et bien d’autres du même genre. Et ils ont dit (à la fin de Sanhédrin “Éxécutions”, ‘Houlin 7b) : pourquoi cela s’appelle-t-il keshafim (sorcelleries) ? etc. Et la Torah a elle-même témoigné : “ils devinrent des serpents”, et vois le Zohar à ce sujet. De même pour les amulettes mentionnées à de nombreux endroits, au point que cela dépasserait le cadre de l’énumération. Et la philosophie l’a trompé par la force de ses séductions pour interpréter toute la Guemara de manière moqueuse et pour déraciner son sens littéral. À Dieu ne plaise, je ne crois ni en eux, ni en leurs propos, ni en leurs disciples, mais toutes ces choses doivent être comprises selon leur sens littéral, bien qu’elles contiennent une intériorité — non pas celle des philosophes, qui n’est qu’extériorité, mais celle des hommes de vérité.
 
 
 ###### Beur HaGra on Shulchan Arukh, Yoreh De'ah 179:14

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Hakham Tzvi, Lviv, 1900 (Segments: 413, License: unknown)
 
-Version (En): Sefaria Community Translation; Sefaria Responsa Anthology; Teshuva 74 français ; Teshuva 74 italiano  (Segments: 7)
+Version (En): Sefaria Community Translation; Sefaria Responsa Anthology (Segments: 7)
 
 
 ## Teshuva 1

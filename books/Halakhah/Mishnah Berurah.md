@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): eu5 text (Segments: 17418, License: unknown)
 
-Version (En): Sefaria Community Translation; [fr]; Mishnah Berura Amud Yomi; Mishnah Berurah temp; Natan Waingortin; English (Segments: 1025)
+Version (En): Sefaria Community Translation; Mishnah Berura Amud Yomi; Mishnah Berurah temp; Mishnah Berurah 625:1 English; Natan Waingortin; English (Segments: 976)
 
 
 ## Introduction
@@ -14398,18 +14398,12 @@ MB 2:6 - Si ya empezó: Esto es válido para todas aquellas cosas que requieren 
 (ז) יש אומרים - דע דלפי המתבאר מן הפוסקים שני כונות יש למצוה א' כונת הלב למצוה עצמה וב' כונה לצאת בה דהיינו שיכוין לקיים בזה כאשר צוה ד' כמו שכתב הב"ח בסי' ח' וכונת המצוה שנזכר בזה הסעיף אין תלוי כלל בכונת הלב למצוה עצמה שיכוין בלבו למה שהוא מוציא מפיו ואל יהרהר בלבו לד"א כגון בק"ש ותפילה ובהמ"ז וקידוש וכדומה דזה לכו"ע לכתחילה מצוה שיכוין בלבו ובדיעבד אם לא כיון יצא לבד מפסוק ראשון של ק"ש וברכת אבות של תפילה כמו שמבואר לקמן רק שמחולקים בענין אם חייב לכוין קודם שמתחיל המצוה לצאת בעשיית אותה המצוה. ולמצוה מן המובחר כו"ע מודים דצריך כונה כדאיתא בנדרים ראב"צ אומר עשה דברים לשם פועלם ונאמר ותהי יראתם אותי מצות אנשים מלומדה וכמו שכתב הגר"א על הא דאיתא בסימן ח' עי"ש:
 
 
-(7) « Certains disent » – Sache que selon ce qui ressort des décisionnaires, une mitsva implique deux types d’intention : premièrement, l’intention du cœur pour la mitsva elle-même ; deuxièmement, l’intention de s’acquitter de son obligation, c’est-à-dire d’avoir l’intention d’accomplir ce que Dieu a ordonné, comme l’a écrit le Baḥ au §8. Et l’intention mentionnée dans ce paragraphe ne concerne pas du tout l’intention du cœur envers la mitsva elle-même, à savoir : penser intérieurement à ce que l’on prononce, sans avoir d'autres pensées, comme dans le cas du Chema, de la prière, du Birkat Hamazon, du kiddoush, etc. – car pour cela, tout le monde s’accorde à dire que, a priori, il faut avoir l’intention du cœur, et que si on ne l’a pas eue, on est quand même quitte a posteriori, sauf pour le premier verset du Chema et la première bénédiction de la ‘Amida, comme cela sera expliqué plus loin. Le désaccord porte uniquement sur la question de savoir si l’on est tenu, avant de commencer la mitsva, d’avoir l’intention explicite de s’en acquitter par cet acte. Et pour accomplir la mitsva de manière optimale, tout le monde reconnaît qu’il faut l’intention, comme il est dit dans le traité Nedarim : Rabbi Eliezer ben Yaakov dit : « Fais les choses pour Celui qui les a ordonnées », et il est dit : « Leur crainte de Moi n’est qu’un commandement appris par routine », comme l’explique le Gaon de Vilna sur ce qui est rapporté au §8, cf. là-bas.
-
-
 ###### Mishnah Berurah 60:8
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/60:8](https://torahapp.org/share/book/Mishnah%20Berurah/r/60:8)
 
 
 (ח) שצריכות כונה - ואם לא כיון לצאת ידי חובתו בעשיית המצוה לא יצא מן התורה וצריך לחזור ולעשותה. ואפילו אם ספק לו אם כיון אם הוא מצוה דאורייתא ספיקא לחומרא כ"כ הפמ"ג בסימן תקפ"ט עי"ש. ונ"ל דלא יברך אז על המצוה דבלא"ה יש כמה דיעות בענין הברכה אפילו אם ודאי לא כיון בראשונה:
-
-
-(8) « Qu’elles exigent une intention » – Et si l’on n’a pas eu l’intention de s’acquitter de son obligation en accomplissant la mitsva, on n’est pas quitte selon la Torah et il faut recommencer. Et même s’il a un doute s’il a eu l’intention ou non, s’il s’agit d’une mitsva d’ordre toranique, le doute doit être tranché avec rigueur. C’est ce qu’écrit le Peri Megadim au §589, cf. là-bas. Il me semble néanmoins qu’il ne faudra pas réciter de bénédiction à nouveau sur la mitsva, car de toute façon, il existe plusieurs avis sur la question de la bénédiction, même dans le cas où l’on est certain de ne pas avoir eu l’intention la première fois.
 
 
 ###### Mishnah Berurah 60:9
@@ -14420,18 +14414,12 @@ MB 2:6 - Si ya empezó: Esto es válido para todas aquellas cosas que requieren 
 (ט) לצאת - לפיכך התוקע להתלמד או המברך בהמ"ז עם קטנים לחנכם במצות והוא היה ג"כ חייב בבהמ"ז ושכח אז להתכוין לצאת בה ג"כ עבור עצמו וכן כה"ג בכל המצות שעשאם לשום איזה ענין לא יצא ידי חובתו ועיין בט"ז בסימן תפ"ט שמוכח מדבריו דהמברך עם קטנים הנ"ל לא יצא אפילו למ"ד מצות אין צריכות כוונה דהוי כמכוין בפירוש שלא לצאת ואם כונתו בעשיית המצוה לשום איזה ענין וגם לצאת בה ידי המצוה יצא:
 
 
-(9) « Pour s’acquitter » – C’est pourquoi, quelqu’un qui sonne du shofar pour s’exercer, ou qui récite le Birkat Hamazon avec des enfants afin de les éduquer aux mitsvot, et qui, en même temps, était lui-même tenu de réciter le Birkat Hamazon, mais a oublié d’avoir l’intention de s’en acquitter aussi pour lui-même, ou dans tout cas semblable où la mitsva est accomplie pour une autre raison, n’est pas quitte de son obligation. Voir le Taz au §589, d’où il ressort que celui qui récite la bénédiction avec des enfants, comme ci-dessus, n’est pas quitte même selon l’opinion qui dit que les mitsvot ne nécessitent pas d’intention, car c’est comme s’il avait eu explicitement l’intention de ne pas s’en acquitter. En revanche, si son intention dans l’accomplissement de la mitsva est à la fois de la faire pour l’autre raison et de s’en acquitter lui-même, il est quitte.
-
-
 ###### Mishnah Berurah 60:10
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/60:10](https://torahapp.org/share/book/Mishnah%20Berurah/r/60:10)
 
 
 (י) וכן הלכה - כתב המ"א בשם הרדב"ז דזה דוקא במצוה דאורייתא אבל במצוה דרבנן א"צ כונה. ולפ"ז כל הברכות שהם ג"כ דרבנן לבד מבהמ"ז אם לא כיון בהם לצאת יצא בדיעבד אך מכמה מקומות בשו"ע משמע שהוא חולק ע"ז וכן מבאור הגר"א בסימן תפ"ט משמע ג"כ שאין לחלק בין מצוה דאורייתא למצוה דרבנן. ודע דכתב המ"א לקמן בסימן תפ"ט סק"ח דאף דהשו"ע פסק להלכה דמצות צריכות כונה וא"כ היכא שלא כיון בפעם ראשונה צריך לחזור ולעשות המצוה אעפ"כ לא יברך עוד עליה שלענין ברכה צריך לחוש לדעת הי"א שאין צריך כונה ועי' בבה"ל. ודע עוד דכתב הח"א בכלל ס"ח דמה דמצרכינן ליה לחזור ולעשות המצוה היינו במקום שיש לתלות שעשייה הראשונה לא היתה לשם מצוה כגון בתקיעה שהיתה להתלמד או בק"ש שהיתה דרך לימודו וכדומה אבל אם קורא ק"ש כדרך שאנו קורין בסדר תפילה וכן שאכל מצה או תקע ונטל לולב אע"פ שלא כיון לצאת יצא שהרי משום זה עושה כדי לצאת אע"פ שאינו מכוין עכ"ל ור"ל היכא שמוכח לפי הענין שעשייתו הוא כדי לצאת אע"פ שלא כיון בפירוש יצא אבל בסתמא בודאי לא יצא כדאיתא בתוס' סוכה [דף ל"ט ע"א ד"ה עובר עי"ש] וכ"ז לענין בדיעבד אבל לכתחילה ודאי צריך ליזהר לכוין קודם כל מצוה לצאת ידי חובת המצוה וכן העתיקו כל האחרונים בספריהם עיין בח"א בכלל כ"א ובדה"ח הלכות ק"ש ובמעשה רב:
-
-
-(10) « Et telle est la halakha » – Le Maguen Avraham rapporte au nom du Radbaz que cela ne concerne que les mitsvot de la Torah, mais que pour une mitsva d’ordre rabbinique, l’intention n’est pas requise. Selon cela, pour toutes les bénédictions qui sont elles aussi d’ordre rabbinique – à l’exception du Birkat Hamazon – si l’on n’a pas eu l’intention de s’en acquitter, on est malgré tout quitte a posteriori. Cependant, de plusieurs endroits dans le Choulḥan ‘Aroukh, il ressort qu’il est en désaccord avec cela, et il ressort aussi du commentaire du Gaon de Vilna au §589 que l’on ne doit pas faire de distinction entre une mitsva d’ordre toranique et une mitsva rabbinique. Et sache que le Maguen Avraham écrit plus loin, au §589, note 8, que bien que le Choulḥan ‘Aroukh tranche que les mitsvot nécessitent une intention, et donc que s’il n’a pas eu l’intention la première fois, il doit recommencer la mitsva, malgré cela, il ne récitera pas de bénédiction de nouveau, car en matière de bénédiction, on doit craindre l’avis de ceux qui estiment qu’il n’y a pas besoin d’intention – cf. là-bas dans le Biour Halakha. Et sache encore que le Ḥayé Adam (règle 68) écrit que l’exigence de refaire la mitsva ne vaut que dans les cas où l’on peut supposer que l’accomplissement initial n’était pas à des fins de mitsva – par exemple, une sonnerie de shofar pour s’exercer, ou une lecture du Chema à titre d’étude. Mais si l’on lit le Chema dans le cadre de la prière comme nous le faisons, ou si l’on a mangé la matsa, ou sonné du shofar, ou pris le loulav, même sans avoir eu explicitement l’intention de s’en acquitter, on est quitte – car c’est précisément pour cela qu’on l’a fait, même sans intention explicite. Fin de citation. Cela signifie que lorsque les circonstances indiquent que l’action a été faite pour s’acquitter, on est quitte, même sans avoir formulé d’intention explicite. Mais dans un cas neutre, assurément on n’est pas quitte, comme l’indiquent les Tossafot dans Soukka 39a s.v. « Over » – cf. là-bas. Et tout cela ne vaut qu’a posteriori. Mais a priori, il faut absolument veiller à avoir l’intention de s’acquitter de la mitsva avant de l’accomplir. C’est ce qu’ont repris tous les Aḥaronim dans leurs ouvrages – cf. le Ḥayé Adam, règle 21 ; le Da‘at Kedoshim sur les lois du Chema ; et le Ma‘assé Rav.
 
 
 ###### Mishnah Berurah 60:11
@@ -15214,9 +15202,6 @@ MB 2:6 - Si ya empezó: Esto es válido para todas aquellas cosas que requieren 
 
 
 (ב) שואל בשלום - אפילו בלשון לע"ז. ודוקא בפנים חדשות שואל ומשיב שאם לא ישיב יבא לידי שנאה ובספר החינוך ג"כ כתב דמי שלא ראינו שיקפיד על חבירו כלל לא יפסיק אפילו בין הפרקים ע"כ לפי מנהגנו כהיום שאין אנו נוהגין לשאול בשלום בבהכ"נ בעת התפלה חלילה לשאול או להשיב אפילו ד"ת לא בין הפרקים ולא בפסוקי דזמרה. אם עבר והפסיק בק"ש אפילו במקום שאין רשאי להפסיק ולא שהה כדי לגמור את כולה לכו"ע אינו חוזר רק לאותו הפסוק וי"א לאותו התיבה שפסק ממנה אם הוא במקום דסליק ענינא:
-
-
-(2) On peut saluer (souhaiter "shalom") – même dans une langue étrangère. Et cela concerne uniquement une personne qu'on n’a pas vue depuis longtemps ; dans ce cas, on peut à la fois saluer et répondre, car s’il ne répond pas, cela risque de susciter de la haine. Et dans le Sefer HaHinoukh, il est également écrit que celui dont on n’a jamais vu qu’il se formalise contre autrui, on ne doit pas interrompre (la lecture du Chema) même entre les paragraphes. C’est pourquoi, selon notre coutume actuelle où nous n’avons pas l’habitude d’échanger des salutations dans la synagogue durant la prière, il est interdit, à plus forte raison, de saluer ou de répondre, même avec des paroles de Torah, ni entre les paragraphes ni durant les Pessouké Dezimra. Si quelqu’un a malgré tout interrompu durant le Kriyat Shema, même à un endroit où cela n’est pas permis, mais qu’il n’a pas interrompu assez longtemps pour pouvoir terminer tout le Kriyat Shema, selon l’avis de tous, il ne reprend que depuis le verset où il s’est interrompu ; et certains disent : seulement depuis le mot où il a interrompu, à condition que ce soit à un endroit où le sujet s’achève.
 
 
 ###### Mishnah Berurah 66:3
@@ -45709,18 +45694,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (א) ילדה וכו' - ואפילו לא ראה בעצמו רק שמע כשהיה בעיר אחרת וכן במה שמבואר בס"ב:
 
 
-(1) Elle a enfanté, etc. — Même s’il ne l’a pas vue lui-même, mais seulement entendu dire alors qu’il était dans une autre ville, et cela est expliqué dans le Sifte Beit HaOrot.
-
-
 ###### Mishnah Berurah 223:2
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:2](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:2)
 
 
 (ב) זכר - מדסתמו הפוסקים משמע דאפילו היו לו כמה זכרים ותאב שיולד לו בת כדי שיקיים מצות פו"ר אפ"ה אם נולד בת אין מברך ע"ז ומ"מ נ"ל פשוט דבפעם ראשון כשרואה אותה מברך ברכת שהחיינו דמי גרע ממי שרואה את חברו לאחר ל' יום ושמח בראייתו דמברך שהחיינו כדלקמן בסימן רכ"ה ס"א:
-
-
-(2) Un garçon — D’après la coutume des posek, cela signifie que même s’il avait plusieurs garçons et désirait avoir une fille pour accomplir la mitzvah de péorer, néanmoins, si une fille naît, on ne bénit pas pour cela. Cependant, il est évident que lorsqu’il la voit pour la première fois, il bénit la bénédiction du Shehecheyanu, ce qui est comparable à quelqu’un qui voit son ami après trente jours et se réjouit de sa vue, et bénit le Shehecheyanu, comme expliqué plus loin au chapitre 275, paragraphe 1.
 
 
 ###### Mishnah Berurah 223:3
@@ -45731,18 +45710,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (ג) מברך הטוב והמטיב - הטוב לו דניחא ליה בזכר וגם טוב לה שגם לה ניחא בבן זכר ואפילו היה להם כבר כמה בנים. ועיין בפמ"ג דאפילו אם לא בירך תיכף כששמע ג"כ יברך לכו"ע דעדיין הטובה נמשכת:
 
 
-(3) Il bénit "Hatov Vehametiv" — La bénédiction est pour le garçon ; c’est correct pour lui, et c’est aussi bien pour la fille, puisque c’est agréable aussi pour elle d’avoir un garçon, même s’ils ont déjà plusieurs fils. Voir au paragraphe 143 qu’il bénit aussi même s’il n’a pas récité immédiatement la bénédiction en entendant la nouvelle, car la faveur continue. ...
-
-
 ###### Mishnah Berurah 223:4
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:4](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:4)
 
 
 (ד) ואם מתה אשתו וכו' - יש אומרים דהמחבר פליג ע"ז וס"ל דאפילו מתה אשתו בלדתה מברך הטוב והמטיב וכזה ס"ל ג"כ הט"ז לדינא וטעמו של הט"ז דמ"מ יש לה טובה שהשאירה זכר בעולם ע"ש אבל במור וקציעה פליג ע"ז דברכת הטוב והמטיב נתקן רק על הנאה גשמיית ולא על הנאה רוחניית לבד וכן בלחם חמודות ולבוש וח"א כולם העתיקו לדינא כהרמ"א:
-
-
-(4) Et si sa femme est morte, etc. — Certains disent que l’auteur est en désaccord là-dessus et dit que même si sa femme est morte à la naissance, il bénit "Hatov Vehametiv". Le Taz est aussi de cet avis halachiquement et explique que tout de même il y a un bienfait, car elle a laissé une descendance dans le monde. Toutefois, le Mor Uketzia est en désaccord et dit que la bénédiction "Hatov Vehametiv" est réservée à un plaisir matériel et non à un plaisir spirituel seul, de même qu’avec le pain, les vêtements, etc., tous ont adopté la halakha selon le Rama. ...
 
 
 ###### Mishnah Berurah 223:5
@@ -45753,18 +45726,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (ה) בלידתה - מלשון זה משמע לכאורה דאם מתה איזה שעות אחר לידתה מברך הטוב והמטיב דמכל מקום ניחא היה לה מקודם שמתה ועיין בבה"ל:
 
 
-(5) À la naissance — Cette expression semble indiquer que si elle est morte quelques heures après la naissance, on bénit "Hatov Vehametiv", car en tout cas elle a eu du plaisir auparavant en vivant. Voir dans le Be’er HaLevi.
-
-
 ###### Mishnah Berurah 223:6
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:6](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:6)
 
 
 (ו) מברך שהחיינו - על לידת הבן אלא שמתחלה צריך להקדים לברך דיין האמת על מיתתה דברכת דיין האמת היא חובה כדלעיל בסימן רכ"ב ס"ג וברכה זו דשהחיינו י"א שאינה אלא רשות וכדלקמיה:
-
-
-(6) Il bénit "Shehecheyanu" — pour la naissance d’un fils, mais il faut d’abord commencer par bénir "Dayan Haemet" pour sa mort, car la bénédiction "Dayan Haemet" est une obligation comme vu plus haut au chapitre 222, paragraphe 3, tandis que la bénédiction "Shehecheyanu", certains disent qu’elle n’est qu’une permission, comme cela sera expliqué plus loin.
 
 
 ###### Mishnah Berurah 223:7
@@ -45775,18 +45742,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (ז) בברכה זו - פי' בברכת שהחיינו מפני שהיא רק רשות [שעיקר ברכת שהחיינו נתקן על דבר הבא מזמן לזמן כמועדים וכדומה] ומזה נתפשט שרבים מקילים בכל הברכות כיוצא באלו אבל אינו נכון דמאי דאיתמר בגמרא שהיא רשות איתמר:
 
 
-(7) Cette bénédiction — c’est-à-dire celle de "Shehecheyanu", car elle n’est qu’une permission [car la bénédiction "Shehecheyanu" a été instituée pour ce qui survient de temps à autre comme les fêtes, etc.], et c’est de là que s’est répandue la pratique laxiste de nombreux fidèles concernant toutes les bénédictions de ce type, mais cela n’est pas correct, car ce que dit la Guémara que c’est une permission, c’est uniquement dans ce contexte qu’il a été dit.
-
-
 ###### Mishnah Berurah 223:8
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:8](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:8)
 
 
 (ח) מת אביו - וה"ה שאר אדם כשר שאדם מצטער עליו דהוא בכלל שמועות רעות מיהו העולם נוהגין לברך בלא שם ומלכות ואינו נכון ועכ"פ על ת"ח שמת שצריך בודאי להתאונן ולהתמרמר ע"ז וכן על קרוביו שחייב להתאבל עליהם ודאי יזכור הברכה בשם ומלכות:
-
-
-(8) Son père est mort — et il en est de même pour toute personne honorable dont on est affligé par la perte, car cela fait partie des mauvaises nouvelles. Toutefois, la coutume est de bénir sans mentionner le Nom de Dieu ni Sa royauté, et ce n’est pas correct ; en tout cas, pour un talmid ḥakham décédé, sur lequel on doit à coup sûr s’endeuiller et se lamenter, ainsi que pour ses proches pour lesquels on est tenu de faire le deuil, on doit assurément réciter la bénédiction avec le Nom de Dieu et Sa royauté.
 
 
 ###### Mishnah Berurah 223:9
@@ -45797,18 +45758,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (ט) ג"כ שהחיינו - היינו מתחלה דיין האמת כנ"ל באות ו' ואח"כ שהחיינו על הנכסים שנשארו לו מאתו [רמב"ם] ואף דיותר היה מתרצה שלא ימות אביו ולא יירשנו מ"מ יכול לברך שהחיינו דאין ברכה זו תלויה בשמחה אלא בדבר שמגיע לו תועלת ממנו ואע"פ שמתערב עמה צער ואנחה [ת' הרשב"א סי' רמ"ה]:
 
 
-(9) Également "Shehecheyanu" — c’est-à-dire d’abord "Dayan Haemet", comme mentionné au paragraphe 6, puis "Shehecheyanu" pour les biens hérités de son père [selon le Rambam]. Et bien qu’il aurait préféré que son père ne meure pas et ne pas hériter de lui, il peut tout de même bénir "Shehecheyanu", car cette bénédiction ne dépend pas de la joie mais du bénéfice qu’il en tire, même si cette joie est mêlée de peine et de soupir [cf. la responsa du Rashba, section 245].
-
-
 ###### Mishnah Berurah 223:10
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:10](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:10)
 
 
 (י) במקום שהחיינו - ר"ל ששוב לא יברך שהחיינו כיון שיש בזה טובה גם לאחיו ויוכל לברך ברכת טוב ומטיב. א"ל שמתה אשתו והניחה ממון מברך דיין האמת על מיתתה ושהחיינו על ירושתה:
-
-
-(10) À la place de "Shehecheyanu" — c’est-à-dire qu’il ne dira plus "Shehecheyanu", car le bénéfice revient aussi à ses frères, et il pourra réciter la bénédiction "Hatov Vehametiv". De même, si sa femme est morte et lui a laissé de l’argent, il dira "Dayan Haemet" pour sa mort et "Shehecheyanu" pour l’héritage.
 
 
 ###### Mishnah Berurah 223:11
@@ -45819,18 +45774,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (יא) בנה וכו' - וה"ה אם קנה בית ודוקא כשבנה או קנה לעצמו אבל אם יש לו שותפות בגוה כ"א מהשותפים מברך הטוב והמטיב [גמרא] וע"כ קהל שבנו או קנו בהכ"נ יעמוד ש"ץ ויברך בקול רם הטוב והמטיב להוציא את כולם:
 
 
-(11) Il a construit, etc. — Il en est de même s’il a acheté une maison, et cela uniquement s’il l’a construite ou achetée pour lui-même, mais s’il en est copropriétaire, chacun des associés dira "Hatov Vehametiv" [Guémara]. C’est pourquoi, lorsqu’une communauté construit ou achète une synagogue, le hazzan dira à voix haute "Hatov Vehametiv" pour acquitter tout le monde.
-
-
 ###### Mishnah Berurah 223:12
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:12](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:12)
 
 
 (יב) בית חדש - ה"ה אם נשרף וחזר ובנאו אבל אם סתרו וחזר ובנאו יש דעות באחרונים בזה וספיקו להקל. ואם הוסיף בו איזה שורה בגובה לכו"ע יש לברך:
-
-
-(12) Maison neuve — Il en est de même si elle a été brûlée puis reconstruite, mais si on l’a démolie volontairement puis reconstruite, les avis sont partagés chez les Aḥaronim, et en cas de doute on est indulgent (on ne bénit pas). Mais s’il y a eu un ajout en hauteur (même une rangée), alors tout le monde est d’accord pour dire qu’il faut bénir.
 
 
 ###### Mishnah Berurah 223:13
@@ -45841,18 +45790,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (יג) כלים חדשים - בין מלבושים ובין כלי תשמיש ושתיה ואכילה וכיו"ב אם הם דברים שלב האדם שמח בהם עני בראוי לו ועשיר בראוי לו ועיין בסעיף וי"ו אכן אם הוא עשיר גדול שאפילו כלים יקרים וחשובים אין נחשבים לו ואין שמח בהן לא יברך. ובקניית ספרים יש דעות בין האחרונים אם יברך עליהם משום דמצות לאו ליהנות ניתנו ובח"א מצדד דאם היה מהדר אחר זה הספר ושמח בקנייתו דמברך שהרי ברכה זו נתקנה על השמחה ולא על התשמיש וכדלקמיה בס"ד וכ"כ במור וקציעה וע"כ אין למחות ביד המברך:
 
 
-(13) Ustensiles neufs — que ce soit des vêtements, des ustensiles d’usage, de boisson ou de nourriture, etc., si ce sont des objets qui procurent de la joie au cœur, le pauvre selon ce qui lui convient, le riche selon ce qui lui convient. Voir au paragraphe 6. Toutefois, s’il s’agit d’un homme très riche, pour qui même des objets précieux ne comptent pas et ne lui procurent aucune joie, il ne doit pas bénir. Concernant l’achat de livres, les Aḥaronim sont partagés : certains disent qu’il ne faut pas bénir car les mitsvot n’ont pas été données pour le plaisir, mais le Ḥayé Adam soutient que si la personne désirait particulièrement ce livre et se réjouit de l’avoir acquis, elle peut bénir, car cette bénédiction a été instituée pour la joie, non pour l’usage utilitaire, comme ce sera expliqué plus loin, et ainsi écrit aussi le Mor Uketzia ; c’est pourquoi il ne faut pas empêcher celui qui bénit.
-
-
 ###### Mishnah Berurah 223:14
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:14](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:14)
 
 
 (יד) היה לו וכו' - מירושת אבותיו דמ"מ כלי זה חדש הוא לענין קניה וכתב עוד דאפילו קנה וחזר וקנה דבזה אף לענין קניה לאו חדש הוא שהרי יש לו כלים כאלו קנויות מכבר אפ"ה כלי זו חדשה היא אצלו:
-
-
-(14) Il en avait, etc. — par héritage de ses pères, car malgré tout, cet ustensile est nouveau pour lui en ce qui concerne l’acquisition. Il a aussi écrit que même s’il l’a acheté, puis revendu, puis racheté, et donc qu’en termes d’acquisition ce n’est pas nouveau puisqu’il a déjà des objets semblables, malgré cela, cet objet est considéré comme nouveau pour lui.
 
 
 ###### Mishnah Berurah 223:15
@@ -45863,18 +45806,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (טו) שהחיינו - ויזהר לברך תיכף קודם שיתרגל ויסתלק השמחה ממנו:
 
 
-(15) "Shehecheyanu" — et il faut prendre garde de bénir immédiatement, avant de s’habituer à l’objet et que la joie ne disparaisse.
-
-
 ###### Mishnah Berurah 223:16
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:16](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:16)
 
 
 (טז) לאפוקי אם מכרן וכו' - ואפילו אם הם חדשים שלא נשתמש בהם עדיין מ"מ כיון שכבר דש בהן לית בהן שמחה:
-
-
-(16) Pour exclure le cas où il les a vendus, etc. — même s’ils sont neufs et n’ont jamais été utilisés, puisque l’habitude a déjà été prise avec eux, il n’y a plus de joie.
 
 
 ###### Mishnah Berurah 223:17
@@ -45885,18 +45822,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (יז) בשעת הקנין וכו' - ודוקא אם קנה בגד שראוי ללובשו תיכף אבל אם קנה שום דבר שאינו ראוי ללובשו או להשתמש בו כמו שהוא רק שצריך ליתן לאומן לתקן לא יברך שהחיינו עד שעה שילבש הבגד או ישתמש בהכלי:
 
 
-(17) Au moment de l’acquisition, etc. — cela ne s’applique que s’il a acheté un vêtement qu’on peut porter immédiatement, mais s’il a acheté quelque chose qu’on ne peut pas porter ou utiliser tel quel et qu’il faut donner à un artisan pour le réparer, il ne dira pas "Shehecheyanu" avant le moment où il portera le vêtement ou utilisera l’ustensile.
-
-
 ###### Mishnah Berurah 223:18
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:18](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:18)
 
 
 (יח) מלביש ערומים - היינו קודם שהחיינו. אכן אם לובש הבגד שחרית יכול לצאת בברכת מלביש ערומים שמברך בברכת השחר [אחרונים]:
-
-
-(18) "Il habille ceux qui sont nus" — cela se dit avant la bénédiction "Shehecheyanu". Cependant, s’il porte le vêtement le matin, il peut se rendre quitte par la bénédiction "Malbish ‘Arumim" qu’il dit dans les bénédictions du matin [Aḥaronim].
 
 
 ###### Mishnah Berurah 223:19
@@ -45907,18 +45838,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (יט) הוא ובני ביתו - אבל אם קנה כלים לו וכלים לב"ב מברך על שלו שהחיינו ועל של ב"ב מברך הטוב והמטיב דטוב הוא לדידיה שזכה שיהיו ב"ב מלובשים במלבושי כבוד והמטיב לאחריני הם ב"ב שנהנין בטובה זו ודוקא אם קנה בשביל אשתו וזרעו אבל אם קנה בשביל עבדו ושפחתו לא מקרי טוב לדידיה דהוי כאלו מכר להם בשכרן שמגיע להם אם לא שגם הוא משתמש בהכלים האלו:
 
 
-(19) Lui et les membres de sa maison — mais s’il a acheté des objets pour lui-même et d’autres pour les membres de sa famille, il dira "Shehecheyanu" pour ce qui est à lui, et "Hatov Vehametiv" pour ce qui est pour sa famille, car c’est un bienfait pour lui d’avoir réussi à vêtir sa famille de vêtements honorables, et un bienfait aussi pour les autres qui en profitent ; cela ne vaut toutefois que s’il a acheté pour sa femme et ses enfants, mais s’il a acheté pour ses serviteurs, cela ne s’appelle pas un bienfait pour lui, car c’est comme s’il leur avait vendu en contrepartie de leur salaire, sauf s’il utilise lui-même ces objets.
-
-
 ###### Mishnah Berurah 223:20
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:20](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:20)
 
 
 (כ) במתנה - היינו דוקא כלים או בגדים שהמקבל משמח בזה אבל לא מעות שעי"ז מתבייש יותר ולא יוכל ע"ז לברך:
-
-
-(20) En cadeau — cela ne concerne que des objets ou vêtements dont le bénéficiaire se réjouit, mais pas de l’argent, car cela l’embarrasse davantage, et il ne pourra pas dire une bénédiction à ce sujet.
 
 
 ###### Mishnah Berurah 223:21
@@ -45929,18 +45854,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (כא) לו ולנותן - שאם המקבל עני הוא טובה לנותן שזיכהו הש"י לעשות צדקה ואם המקבל עשיר שמח הנותן שמקבל ממנו והוי טובה גם לנותן [הרא"ש בביאור דברי הירושלמי]. והנה יש מאחרונים שחולקים על פסק זה וס"ל דלפי מסקנת גמרא דידן לא נתקנה ברכה זו כ"א בדאית להו לאחריני ג"כ טובה גשמיית ולפ"ז כשניתן לו כלים במתנה צריך המקבל לברך ברכת שהחיינו ולא ברכת הטוב ויש דנקטי לדינא כפסק השו"ע ויברך ברכת הטוב ולא שהחיינו ולמעשה נראה דטוב יותר לנהוג בזה לברך ברכת שהחיינו ולא ברכת הטוב כאשר ביררנו בבה"ל ומ"מ במקום שנוהגין שעושין הלבשה לנערים יתומים כ"א מהיתומים יברך מלביש ערומים וברכת הטוב והמטיב דהא איכא בזה טובה עוד לכמה נערים וברכת שהחיינו לא יברכו דבמקום שמברכין ברכת הטוב ס"ל לרוב הפוסקים דאין מברכין שהחיינו:
 
 
-(21) Pour lui et pour le donateur — car si le bénéficiaire est pauvre, c’est un bienfait pour le donateur que Dieu lui ait permis de faire la tsédaka, et si le bénéficiaire est riche, le donateur est heureux que le riche accepte de lui, et c’est donc un bienfait aussi pour lui [le Rosh, expliquant les paroles du Yeroushalmi]. Certains Aḥaronim contestent toutefois ce jugement et estiment qu’après la conclusion du Talmud de Babylone, cette bénédiction n’a été instituée que lorsqu’il y a aussi un bienfait matériel pour d’autres ; selon eux, lorsqu’on reçoit un objet en cadeau, le bénéficiaire dira "Shehecheyanu" et non "Hatov Vehametiv". D’autres maintiennent le jugement du Choulḥan ‘Aroukh et diront "Hatov Vehametiv" et non "Shehecheyanu". En pratique, il semble préférable de dire "Shehecheyanu" et non "Hatov", comme expliqué dans le Biour Halakha. Toutefois, dans les endroits où l’on habille des orphelins, chacun des orphelins dira "Malbish ‘Arumim" et "Hatov Vehametiv", car il y a un bienfait pour plusieurs enfants ; mais on ne dira pas "Shehecheyanu", car là où l’on dit "Hatov", la plupart des décisionnaires estiment qu’on ne dit pas "Shehecheyanu".
-
-
 ###### Mishnah Berurah 223:22
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:22](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:22)
 
 
 (כב) כגון חלוק וכו' - וה"ה שאר כלים שאין חשובים ואין דרך לשמוח בהם:
-
-
-(22) Par exemple une tunique, etc. — cela vaut également pour d’autres objets qui ne sont pas considérés comme importants et qui ne sont pas faits pour en tirer de la joie.
 
 
 ###### Mishnah Berurah 223:23
@@ -45951,9 +45870,6 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (כג) וי"א דאפילו עני וכו' - ס"ל דדוקא בגד צמר וכדומה דבר שיש בהם חשיבות קצת דמי לדבר הבא מזמן לזמן דסתם ב"א מתחדשים להם לפרקים מועטים ושייך ע"ז שהחיינו משא"כ אלו שרגילים תמיד להתחדש לסתם ב"א ואין שייך ע"ז לברך שהחיינו לזמן הזה:
 
 
-(23) Et certains disent que même un pauvre, etc. — ils estiment que cela ne vaut que pour un vêtement en laine ou autre chose ayant une certaine importance, car cela est comparable à ce qui revient de temps en temps, que la plupart des gens renouvellent à intervalles plus ou moins réguliers, ce qui correspond à la bénédiction "Shehecheyanu", mais ce n’est pas le cas pour des objets que les gens remplacent constamment, et il ne convient pas de bénir pour cela de nos jours.
-
-
 ###### Mishnah Berurah 223:24
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:24](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:24)
@@ -45962,18 +45878,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (כד) וכן נוהגין - עיין במ"א וביאור הגר"א שהרדב"ז מכריע לעני לברך ועיין בפמ"ג ובדה"ח שפסקו דלמעשה יש לנהוג דאפילו עני לא יברך על כלים שאינם חשובים כאלו:
 
 
-(24) Et ainsi est l’usage — voir le Magen Avraham et le commentaire du Gaon de Vilna, qui rapporte que le Radbaz tranche qu’un pauvre doit bénir, mais voir aussi le Pri Megadim et le Divrei Ḥayim qui concluent qu’en pratique, même un pauvre ne doit pas bénir pour des objets non importants comme ceux-là.
-
-
 ###### Mishnah Berurah 223:25
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/223:25](https://torahapp.org/share/book/Mishnah%20Berurah/r/223:25)
 
 
 (כה) בהמה - אפי' טמאה ואפי' הוא ממין אחר רק שתפור תחתיו מעורות בהמה:
-
-
-(25) Bête — même impure, et même s’il s’agit d’une autre espèce, du moment que le vêtement est cousu en dessous avec des peaux de bêtes.
 
 
 
@@ -45987,18 +45897,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (א) מרקוליס - היא ע"ג שעובדין אותה עי"ז שזורקין לה אבנים. ושמה העצמה קילוס ומפני שאסור להזכיר ע"ג בשמה לכך כינו אותה בשם קוליס ומר הוא חילוף בלשון ארמי ופירושו הוא חילוף קילוס:
 
 
-(א) « Merkoulis » – Il s’agit d’une forme d’idolâtrie qu’on vénère en lui lançant des pierres. Son nom véritable est « Kilous », mais comme il est interdit de mentionner une idole par son vrai nom, on l’a désignée par un surnom : « Koliss », et le mot « Mar » est une substitution en araméen. Cela signifie donc une permutation du mot « Kilous ».
-
-
 ###### Mishnah Berurah 224:2
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:2](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:2)
 
 
 (ב) או שאר ע"ג - אפילו בית ע"ג [ב"י] וב"ח פי' דוקא כשרואה אותה בגלוי:
-
-
-(ב) « Ou toute autre forme d’idolâtrie » – Même un temple d’idolâtrie [selon le Beit Yossef]. Le Ba”h (Bayit Hadash) explique que cela ne s’applique que si on la voit de manière claire et ouverte.
 
 
 ###### Mishnah Berurah 224:3
@@ -46009,18 +45913,12 @@ Like a flame to chaff - and in any case it's not obligatory to fast, and rather 
 (ג) והאידנא וכו' - שהרי אנו רואין אותה תמיד וכתבו האחרונים דאפילו הולך לעיר אחרת וראה שם ע"ג אינו מברך כיון דראה את מין זה תוך למ"ד בעירו ואפשר עוד דאפילו קטן שהגדיל א"צ לברך כיון שראה אותה בקטנותו ובא"ר כתב עוד מילתא חדתי דאפילו הוא לא ראה אותה תוך למ"ד כיון שיש רוב העולם שהוא שוכן ביניהם שרואין אותה. כתב הב"ח בשם ספר האשכול השמר לך לראות קנגיאות של כותים וה"ה מחולתם או שום דבר שמחתם ואם תשמע קול כותים שמחים האנח ותצער על חורבן ירושלים ותתפלל להקב"ה עליה. ואיתא בגמרא דאפילו ההולך לקניגיאות ולטיטראות של ישראל ה"ז מושב לצים:
 
 
-(ג) « Et de nos jours, etc. » – Car nous les voyons constamment. Les A’haronim (décisionnaires postérieurs) écrivent que même si l’on se rend dans une autre ville et que l’on y voit une idole, on ne dit pas la bénédiction si on a vu le même type d’idole dans sa propre ville au cours des 30 jours. Il est même possible que, pour un enfant qui devient adulte, il ne soit pas tenu de réciter la bénédiction s’il l’a déjà vue durant son enfance. Le Elya Rabba rapporte encore une idée nouvelle : même si la personne elle-même ne l’a pas vue dans les 30 derniers jours, du moment que la majorité des gens de l’endroit où elle réside la voient régulièrement, elle ne récitera pas la bénédiction.
-
-
 ###### Mishnah Berurah 224:4
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:4](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:4)
 
 
 (ד) אם הוא בא"י וכו' - אפילו רק ממקום אחד:
-
-
-Le Ba”h, au nom du Sefer HaEshkol, écrit : « Prends garde de regarder les kengeiot (processions ou statues) des idolâtres, et il en va de même pour leurs danses ou tout autre objet de leur réjouissance. Et si tu entends des idolâtres en fête, soupire et afflige-toi pour la destruction de Jérusalem, et prie Dieu à ce sujet. »
 
 
 ###### Mishnah Berurah 224:5
@@ -46031,18 +45929,12 @@ Le Ba”h, au nom du Sefer HaEshkol, écrit : « Prends garde de regarder les ke
 (ה) ועל מקום שנתנוה - היינו אם יש שלשים יום שלא ראה אותה וכנ"ל:
 
 
-Et il est enseigné dans la Guemara : même celui qui se rend à des kengeiot (spectacles) et à des théâtres, même juifs, cela est considéré comme fréquentant une assemblée de moqueurs....
-
-
 ###### Mishnah Berurah 224:6
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:6](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:6)
 
 
 (ו) או כבשן האש - היינו החפירה שהוסק בה אז האש לחנניה מישאל ועזריה:
-
-
-(ו) « Ou la fournaise ardente » – Il s’agit de la fosse dans laquelle un feu avait été allumé à l’époque pour Hanania, Mishaël et Azaria.
 
 
 ###### Mishnah Berurah 224:7
@@ -46053,18 +45945,12 @@ Et il est enseigné dans la Guemara : même celui qui se rend à des kengeiot (s
 (ז) ברוך אומר ועושה וכו' - היינו בשם ומלכות. בגמרא הגירסא ברוך אומר ועושה גוזר ומקיים:
 
 
-(ז) « Béni soit Celui qui dit et accomplit, etc. » – On récite cette bénédiction avec le Nom divin et la royauté (« Béni sois-Tu, Éternel notre Dieu, Roi du monde... »). Dans la Guemara, la version du texte est : « Béni soit Celui qui dit et accomplit, qui décrète et maintient. »
-
-
 ###### Mishnah Berurah 224:8
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:8](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:8)
 
 
 (ח) חכם הרזים - שאין דעתן דומין זה לזה ואין פרצופיהן דומין זה לזה והוא יודע מה בלב כל אלו האוכלוסין:
-
-
-(ח) « Sage des secrets » – Car les esprits des hommes ne se ressemblent pas, pas plus que leurs visages, et pourtant Dieu connaît ce qui est dans le cœur de chacun de ces innombrables individus.
 
 
 ###### Mishnah Berurah 224:9
@@ -46075,18 +45961,12 @@ Et il est enseigné dans la Guemara : même celui qui se rend à des kengeiot (s
 (ט) שחלק - שעם ד' הם חלק אלוה ודבקים בו לכן אמר שחלק משא"כ לקמיה בס"ז:
 
 
-(ט) « Qui a partagé » – Car le peuple d’Israël fait partie de Dieu, ils Lui sont attachés. C’est pourquoi il est dit qu’Il a partagé Sa sagesse avec ceux qui Le craignent, ce qui ne s’applique pas au paragraphe suivant (sur les sages des nations).
-
-
 ###### Mishnah Berurah 224:10
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:10](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:10)
 
 
 (י) בחכמות העולם - היינו בהשבע חכמות לאפוקי אם הם חכמים בדתם ע"ז אינו מברך כלל:
-
-
-(י) « En sagesse du monde » – Cela se réfère aux sept sciences (les « sept sagesses »). En revanche, s’ils sont sages uniquement dans leur religion idolâtre, on ne récite pas de bénédiction.
 
 
 ###### Mishnah Berurah 224:11
@@ -46097,18 +45977,12 @@ Et il est enseigné dans la Guemara : même celui qui se rend à des kengeiot (s
 (יא) ועל מלכי וכו' - ומשמע בגמרא אפילו סומא כשיודע שהמלך עובר מברך ועיין בפמ"ג שמצדד דאם הוא סומא שלא ראה מאורות מימיו יברך בלא שם ומלכות:
 
 
-(יא) « Sur les rois... » – La Guemara donne à comprendre que même un aveugle, s’il sait que c’est le roi qui passe, peut dire la bénédiction. Le Peri Megadim penche pour dire que si c’est un aveugle de naissance qui n’a jamais vu la lumière, il dira la bénédiction sans le Nom divin ni la royauté.
-
-
 ###### Mishnah Berurah 224:12
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:12](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:12)
 
 
 (יב) ברוך שנתן מכבודו וכו' - השלטונים שאין עול מלך עליהם לשנות דבריהם ודן והורג במשפט מברך עליהם. ועל השרים שממנה המלך בכל עיר ועיר טוב וישר לברך בלא שם ומלכות:
-
-
-(יב) « Béni soit Celui qui a donné de Sa gloire... » – Sur les gouverneurs qui ne sont pas soumis à une autorité supérieure, qui peuvent modifier les lois ou juger et condamner à mort, on récite cette bénédiction (avec le Nom). Mais sur les ministres nommés par le roi dans chaque ville, il est bon et juste de réciter la bénédiction sans le Nom divin ni la royauté.
 
 
 ###### Mishnah Berurah 224:13
@@ -46119,18 +45993,12 @@ Et il est enseigné dans la Guemara : même celui qui se rend à des kengeiot (s
 (יג) לראות מלכים אפי' וכו' - ומותר לטמא בטומאה של דבריהן מפני כבודן בין למלכי ישראל ובין למלכי או"ה וכן מפני כבוד הבריות כגון לילך לנחם אבלים. אם רואה פ"א המלך לא יבטל יותר מלימודו לראותו אם לא שבא בחיל יותר ובכבוד גדול יותר:
 
 
-(יג) « S’efforcer de voir les rois, même ceux des nations » – Il est même permis de se rendre impur (en cas d’impureté rabbinique) en leur honneur, que ce soit pour les rois d’Israël ou ceux des nations. De même, pour l’honneur dû aux créatures, par exemple pour aller consoler des endeuillés. Si on a déjà vu le roi une fois, on ne doit pas interrompre son étude pour le voir à nouveau, sauf s’il vient avec encore plus de troupes ou avec davantage de gloire.
-
-
 ###### Mishnah Berurah 224:14
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:14](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:14)
 
 
 (יד) בתי ישראל - פי' בתי עשירי ישראל שמיושבים בתוקף ובגבורה כגון בישוב בית שני [רש"י] ואפשר דוקא בא"י ובזמן בית שני קאמר אבל בזה"ז אפילו בא"י לא [ב"י] ויש שמפרשים כונת רש"י דאפילו אם הם מיושבים עתה כמו בבית שני ג"כ מברכין והרי"ף פי' בתי ישראל בישובן היינו בתי כנסיות שמתפללין בתוכן וכן נהגו העולם שאין מברכין על שארי בתים כ"א על בהכ"נ כשרואה אותה ביפיה ובתיקונה וכתב בא"ר דאין חילוק בין א"י לחו"ל ואפילו בזה"ז ובפמ"ג מצדד דבזה"ז טוב לברך ברוך מציב גבול אלמנה בלא שם ומלכות:
-
-
-(יד) « Maisons d’Israël » – Cela fait référence aux demeures des riches d’Israël, bien établies, puissantes, comme à l’époque du Second Temple [d’après Rachi]. Il est possible que cela ne s’applique que pour la Terre d’Israël et à l’époque du Second Temple [d’après le Beit Yossef]. Mais certains expliquent que selon Rachi, même aujourd’hui, si elles sont établies comme à l’époque du Second Temple, on dit aussi la bénédiction. Le Rif explique que « maisons d’Israël » désigne les synagogues où l’on prie, et ainsi est la coutume : on ne bénit que pour les synagogues, quand on les voit dans leur beauté et leur bon état. Le Elya Rabba écrit qu’il n’y a pas de différence entre Eretz Israël et l’étranger, même de nos jours. Le Peri Megadim estime qu’il est bon de réciter « Béni soit Celui qui établit la frontière de la veuve » sans le Nom divin ni la royauté.
 
 
 ###### Mishnah Berurah 224:15
@@ -46141,9 +46009,6 @@ Et il est enseigné dans la Guemara : même celui qui se rend à des kengeiot (s
 (טו) הרואה בתי וכו' - לפירש"י הנ"ל היינו בתי כותים שיושבים בשלוה והשקט ועושר ולהרי"ף היינו בתי תפלה שלהם:
 
 
-(טו) « Qui voit les maisons... » – Selon Rachi (voir plus haut), il s’agit des maisons des non-Juifs qui sont en paix, dans le calme et la richesse. Selon le Rif, il s’agit de leurs lieux de culte.
-
-
 ###### Mishnah Berurah 224:16
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:16](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:16)
@@ -46152,18 +46017,12 @@ Et il est enseigné dans la Guemara : même celui qui se rend à des kengeiot (s
 (טז) קברי ישראל - ואם היה שם רק קבר אחד י"א שאין לומר ברכה זו כי נתקנה בלשון רבים:
 
 
-(טז) « Tombes d’Israël » – Et si l’on voit seulement une seule tombe, certains disent qu’on ne récite pas cette bénédiction, car elle a été instituée au pluriel.
-
-
 ###### Mishnah Berurah 224:17
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/224:17](https://torahapp.org/share/book/Mishnah%20Berurah/r/224:17)
 
 
 (יז) אותו דבר - ודוקא כשראה אותו מלך אבל אם ראה מלך אחר צריך לברך [מ"א בשם רדב"ז] וה"ה לענין ההיא דסי"ב ברואה קבר אחר וכל כיו"ב אמנם בא"ר סוף סימן רכ"ה כתב דהמ"א בעצמו בסקי"ט שם משמע דלא ס"ל הכי ועיין בפתחי תשובה מה שכתב בשם ספר עמודי אור בזה:
-
-
-(יז) « La même chose » – Cela ne s’applique que si c’est le même roi qu’on revoit. Mais si c’est un autre roi, on doit réciter la bénédiction [Maguen Avraham au nom du Radbaz]. Il en va de même pour les tombes mentionnées plus haut : si l’on voit une tombe différente, on bénit de nouveau. Cependant, le Elya Rabba à la fin du Siman 225 note que d’après le Maguen Avraham lui-même (§19), il ressort qu’il ne pense pas ainsi. Voir aussi le Pithei Teshouva qui cite le Sefer Amoudei Or à ce sujet.
 
 
 
@@ -47808,18 +47667,12 @@ Even to speak words of wisdom: And all the more so, if his speaking is about buy
 (א) אין שליח צבור וכו' - שאין תפלת ערבית חובה רק מצוה ולא נתחייב בה אדם שיצטרך הש"ץ להוציאו ידי חובתו [רמב"ם] ואפילו האידנא דקבעוה חובה מ"מ לא אלים מנהגא לשויוה חובה כדי לאטרוחי צבורא להחזיר הש"ץ התפלה [ל"ח וא"ר]:
 
 
-(1) "Le Chaliaḥ Tsibbour [officiant] ne répète pas la ‘Amida…" – Parce que la prière d’Arvit n’est pas une obligation stricte, mais une mitsva, et aucun homme n’y est tenu au point que le chaliaḥ tsibbour doive l’en acquitter [Rambam]. Et même de nos jours, où l’on a instauré qu’elle soit considérée comme obligatoire, malgré tout, la force du minhag (coutume) n’est pas suffisante pour en faire une véritable obligation qui justifierait d’imposer à l’assemblée l’effort de faire répéter la ‘Amida par l’officiant [Levouch ha-ḥour et Eliyah Rabba].
-
-
 ###### Mishnah Berurah 237:2
 
 [https://torahapp.org/share/book/Mishnah%20Berurah/r/237:2](https://torahapp.org/share/book/Mishnah%20Berurah/r/237:2)
 
 
 (ב) ואין נופלין וכו' - וכ"כ הב"ח ומ"א. ואפילו התפללו ערבית מבע"י אין נופלין דכבר שויא לילה. ואפילו תפלה שהוא מתפלל לשם תשלומין של תפלת מנחה ג"כ אין ליפול [פמ"ג]. כתב ש"ג ריש ברכות נהגו בקצת מקומות לומר שיר המעלות הנה ברכו וכו' קודם מעריב משום דאמרינן רגיל לקרות קורא דצריך לקרות שמע מתוך ד"ת והא דאמרינן מזמור זה יותר מאחרים משום דכתיב ביה העומדים בבית ה' בלילות א"נ משום דכתיב שאו ידיכם קודש וברכו את ה' [א"ר ע"ש עוד]:
-
-
-(2) "Et on ne tombe pas sur la face…" – Ainsi ont écrit le Baḥ et le Ma’amar Avraham.Et même si l’on a prié Arvit avant la tombée de la nuit (depuis la fin de l’après-midi), on ne fait pas Nefilat Apayim, car cette prière est déjà considérée comme une prière nocturne. Même si l’on prie à ce moment une ‘Amida comme remplacement de celle de Minḥa (compensation d’une prière manquée), on ne fait pas non plus Nefilat Apayim [Pri Mégadim]. Le Shiyouré Knesset ha-Guedola écrit, au début de Berakhot, que dans certains endroits, on avait l’habitude de dire le psaume "Chir hama’alot, hiné barékhou…" avant Arvit, parce qu’il est dit que celui qui est habitué à lire le Qeriat Shema doit le faire en sortant d’un contexte de paroles de Torah. Et pourquoi avoir choisi particulièrement ce psaume parmi d’autres ? Parce qu’il est écrit dans ce psaume : "ceux qui se tiennent dans la Maison de l’Éternel pendant les nuits", ou bien parce qu’il est écrit : "Levez vos mains vers le sanctuaire et bénissez l’Éternel" [Eliyah Rabba, voir là-bas pour d'autres raisons].
 
 
 

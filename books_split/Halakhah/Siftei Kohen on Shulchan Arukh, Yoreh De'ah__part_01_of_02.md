@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (Segments: 6729)
 
-Version (En): Sefaria Community Translation; [fr]; Rabbi David Schwartz, 2019; Dr Wilhelm - Milah [fr] (Segments: 114)
+Version (En): Sefaria Community Translation; Rabbi David Schwartz, 2019 (Segments: 109)
 
 # Siftei Kohen on Shulchan Arukh, Yoreh De'ah — part 1 of 2
 
@@ -39101,9 +39101,6 @@ If the objects are esteemed, they are forbidden. And it seems that if they are n
 **וי"א כו'.**כ' הב"ח ותימה דבפרק כירה גבי מרחץ ובית הכסא אמר אביי דדברים של קודש אף לאמרם בל' חול אסור הלכך נראה גבי לחש נמי מה שאסור בלשון קודש אסור נמי בלשון חול וכך הוא משמעות כל הפוסקים שלא הביאו הך דרש"י בשם רבו עכ"ל ותימה איך עלה על דעתו לדחות דברי רש"י ורבו בדברי' שאינם ענין לכאן כלל דדברי' של קודש היינו ענין קדושה כגון הוראה או איזה דבר תורה אסור לאמרו בל' חול אבל השם בל' הקדש הוא שם אבל בלשון חול אינו שם כלל והגע עצמך דהא מותר למחות שם שנכתב בלשון חול כגון גאט בלשון אשכנז או בו"ג בלשון פולי"ן ורוסי"א וכיוצא בזה ומה שלא הביאו הפוסקי' הך דרש"י כהאי גונא מצינו טובא הלכך אני אומר ודאי לכתחלה יש ליזהר בכל מה דאפשר וכמ"ש גם הרב אבל היכא דלא אפשר לא אפשר:
 
 
-Et ainsi de suite, d’après ce qui est écrit (וְיֵ"א …), ainsi qu’au siman 11 du [הב"ח] et la question posée dans le chapitre concernant la coupe (בפרק כירה) à propos du bain et des toilettes, Abaye a déclaré : « Les choses ayant trait au sacré, même lorsqu’on les exprime en langue profane, sont interdites. » C’est pourquoi il paraît que cela vaut aussi pour un nom (לחש) : ce qui est interdit lorsqu’exprimé en langue sacrée l’est également lorsqu’il est exprimé en langue profane. C’est exactement l’interprétation de tous les poskim qui n’ont pas rapporté l’avis « הך דרש"י בשם רבו עכ"ל ». (On se demande ainsi comment il leur est venu à l’esprit de rejeter l’opinion de Rachi, et ils ont répondu que cela ne concerne pas ici du tout ce qui relève du domaine du sacré – c’est-à-dire la question de la sainteté, comme pour une instruction ou une matière de Torah – qui, lorsqu’on la formule en langue profane, est interdite, alors que le « nom » établi dans un contexte sacré est véritablement un nom, alors qu’en langue profane il n’en a pas le même statut.) De plus, il est permis d’effacer un nom qui a été rédigé en langue profane, comme par exemple « גאט » en langue ashkénaze ou « בו"ג » en langue polonaise ou russe, etc. Ce dont les poskim n’ont pas retenu l’avis « הך דרש"י » s’explique ainsi : nous trouvons en effet que, pour ce qui est de cette subtilité (משהו של גונא), cela est acceptable. C’est pourquoi j’insiste pour dire qu’il faut, dès le départ, prendre toutes les précautions possibles (לכתחלה יש ליזהר בכל מה דאפשר), comme l’exprime également le Rav, mais là où il n’est pas possible de le faire, il ne l’est tout simplement pas. »
-
-
 
 ### Seif 12
 
@@ -54358,9 +54355,6 @@ Et ainsi de suite, d’après ce qui est écrit (וְיֵ"א …), ainsi qu’au
 **ת"ת כו'.**הכי ילפינן מיעקב שכל אותן שנים שלמד תורה בבית שם ועבר לא נענש עליהן אע"פ שביטל מצות כיבוד:
 
 
-“L’étude de la Torah…”, etc. — C’est ainsi que nous apprenons de Yaakov : toutes les années durant lesquelles il étudia la Torah dans la maison de Chem et Éver, il ne fut pas puni pour elles, bien qu’il ait, de ce fait, négligé la mitsva d’honorer [ses parents].
-
-
 
 ### Seif 16
 
@@ -57876,9 +57870,6 @@ Et ainsi de suite, d’après ce qui est écrit (וְיֵ"א …), ainsi qu’au
 **משאר מצות עשה.**לפי שיש בה צד כרת כשיגדיל ולא ימול כדבסימן שאחר זה:
 
 
-"Parmi les autres mitsvot positives" – Parce qu’il risque d'etre karet si, en grandissant, il ne se circoncit pas, comme cela est mentionné dans le chapitre suivant.
-
-
 
 ## Siman 261
 
@@ -57891,9 +57882,6 @@ Et ainsi de suite, d’après ce qui est écrit (וְיֵ"א …), ainsi qu’au
 
 
 **ואין מלין כו'.**ואם עבר ומלו שלא מדעתו היכא שהאב הוי מוהל חייב ליתן לו י' זהובים כמו שנתבאר בח"מ סוף סי' שפ"ב:
-
-
-"Et on ne circoncit pas, etc." – Et si on a transgressé et que l’on a circoncis sans son consentement, dans un cas où le père est lui-même mohel, il est tenu de lui donner dix pièces d'or, comme cela a été expliqué dans le Ḥoshen Mishpat, à la fin du chapitre 382.
 
 
 
@@ -61053,9 +61041,6 @@ Et ainsi de suite, d’après ce qui est écrit (וְיֵ"א …), ainsi qu’au
 
 
 **אסור למחוק כו'.**בתשובה הארכתי בדינים אלו והעלתי דשם של חול אלא שהוא נכתב כשמות הקדושים כגון והייתם כאלהים וכה"ג מותר למחקו וכן שם של קודש שלא נכתב לשם קדושה מותר למחקו לצורך תיקון דוקא אבל לגוז ולגנוז שרי אפי' שלא לצורך תיקון אבל בנכתב לשם קדושתו אפי' לגוז ולגנוז לצורך תיקון אסור ואם הרבה שמות נכתבו שלא לשמן בס"ת אסור למחקן אע"פ שהוא לצורך תיקון משום דמחזי כמנומר ע"ש:
-
-
-Il est interdit d’effacer, etc. — Dans une responsa, j’ai longuement traité de ces lois, et j’y ai conclu que : un nom profane, mais écrit comme un des Noms saints, par exemple dans le verset “vous serez comme des dieux” (והייתם כאלהים) et semblables, il est permis de l’effacer. De même, un Nom sacré qui n’a pas été écrit pour la sainteté du Nom, il est permis de l’effacer, mais uniquement pour une correction. En revanche, pour le découper et l’enterrer, c’est permis même si ce n’est pas pour une correction. Mais si le Nom a été écrit pour sa sainteté, même le découper et l’enterrer pour corriger est interdit. Et si de nombreux Noms ont été écrits sans intention (de sainteté) dans un Sefer Torah, il est interdit de les effacer, même si c’est pour une correction, car cela donne l’apparence d’un Sefer Torah tacheté (irrégulier) — voir là-bas.*
 
 
 

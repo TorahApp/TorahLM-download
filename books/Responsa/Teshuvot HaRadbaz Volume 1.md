@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Teshuvot HaRadbaz, Warsaw 1882 (Segments: 1358, License: Public Domain)
 
-Version (En): Sefaria Community Translation; [fr] (Segments: 6)
+Version (En): Sefaria Community Translation (Segments: 4)
 
 
 ## Teshuva 1
@@ -4906,18 +4906,12 @@ And even if you wish to say, that by way of the addition which we add to [Shabba
 **שאלת** ממני על מה שנהגו שלא לכתוב שלום מלא בכתבים אם יש לזה סמך:
 
 
-Tu m’as demandé pourquoi on a l’usage de ne pas écrire « שלום » (shalom) en entier dans les écrits, et s’il y a une source à cela. ...
-
-
 ###### Teshuvot HaRadbaz Volume 1 220:2
 
 [https://torahapp.org/share/book/Teshuvot%20HaRadbaz%20Volume%201/r/220:2](https://torahapp.org/share/book/Teshuvot%20HaRadbaz%20Volume%201/r/220:2)
 
 
 **תשובה** יפה הם עושים לפי שהוא שמו של הקב"ה שנא' ונק' לו ה' שלום כדאיתא במס' שבת וכיון שהכתבים אין נזהרין בהם לשומרם אלא משליכין אותם ולפיכך כותבין אותו חסר כדי שלא יהיה שם. וא"ת א"כ גם מלת אמת לא יכתבו שכן הקב"ה נקרא אמת. ולפיכך אני אומר שמה שיש ליזהר שלא לכתוב שלום מלא היינו בזמן שאלת שלום דבאותה שעה מתכוין לתת שלום לחבירו מאת בעל השלום כמו שאמר בועז לקוצרים ה' עמכם שזו כוונת הנותן שלום לחבירו אבל אם בא לכתוב בכתב שיש שלום בעולם או בין פלוני לפלוני וכיוצא בזה שזה שהוא ספור דברים ואינו בשעת שאלת שלום אין צריך להזהר וכותב אותו שלום וליכא קפידא בהכי שהרי אינו מכוין לשם ולא חייל עליה קדושה:
-
-
-La réponse est qu’ils agissent bien ainsi parce que c’est le nom de Dieu, comme il est dit « וְנִקְרָא לוֹ ה' שָׁלוֹם » (on l’appellera Hachem שָׁלוֹם) comme il est enseigné dans le traité Shabbat. Et puisque dans les écrits on ne prend pas de précaution pour les garder mais on les jette, on écrit donc le mot incomplet afin qu’il n’y ait pas de nom divin complet. On pourrait objecter alors qu’il faudrait aussi ne pas écrire le mot « אמת » (emet, vérité) en entier, puisqu’on appelle Dieu « vérité ». C’est pourquoi je dis que ce dont il faut se méfier et ne pas écrire « שלום » en entier, c’est dans le contexte où l’on demande la paix, à ce moment où l’on a l’intention de donner la paix à son prochain de la part du Maître de la paix, comme Boaz dit aux moissonneurs « ה' עִמָּכֶם » (Que Dieu soit avec vous), c’est cela l’intention de celui qui donne la paix à son prochain. Mais si c’est pour écrire dans un document que la paix règne dans le monde ou entre untel et untel, et autres choses de ce genre, c’est un récit et non un moment de demande de paix, alors il n’y a pas lieu de s’en méfier et on écrit « שלום » en entier sans souci, car là il n’y a pas d’intention liée au Nom divin et la sainteté ne s’applique pas à cela.
 
 
 

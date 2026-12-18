@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat Moshe, Warsaw, 1875 (Segments: 4038, License: Public Domain)
 
-Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation; Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 120)
+Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation (Segments: 119)
 
 
 ## Introduction
@@ -1218,9 +1218,6 @@ Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sef
 
 
 **ויאמר כו' מה זאת עשית.**כלומר הנה ב' עבירות בידך כי אכלת. והאכלת את אדם. והנה על הא' הייתי כמחריש כי לא שמעת מפי כאשר שמע אדם כ"א מפיו. אך מה זאת עשית להחטיא את אדם. אז אמרה הנה אומרו שאני האכלתיו להפיל עלי עון אשמתו אינו ראוי כי הנחש השיאני ופתני ואוכל ע"י פתוייו. אך הוא מי פתהו אם לא היה בלבו לעשות למה בקלות שמע אלי:
-
-
-E disse: "O que foi isso que fizeste?" Ou seja, eis aqui dois pecados em tuas mãos: pois comeste, e deste a outro para comer. E eis que sobre o primeiro eu teria ficado em silêncio, pois não ouviste diretamente de Minha boca, assim como Adam ouviu diretamente de Mim. Mas o que foi isso que fizeste ao fazer Adão pecar? Então ela [Hava] respondeu, dizendo que não era justo acusá-la de fazê-lo cair no pecado, pois a serpente a enganou, seduziu-a, e ela comeu por meio de suas seduções. Mas quem seduziu a serpente? Se não houvesse em seu coração a intenção de pecar, por que teria ele dado ouvidos tão facilmente às minhas palavras?
 
 
 ###### Alshekh on Torah, Genesis 3:14:1

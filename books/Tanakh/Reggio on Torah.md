@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vienna, 1821 (Segments: 10260, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 11)
+Version (En): Sefaria Community Translation (Segments: 9)
 
 
 ## Genesis
@@ -1236,18 +1236,12 @@ Version (En): Sefaria Community Translation; Publicado em 5784, Saymon Pires da 
 **מה זאת עשית,** איך מלאך לבך לעשות הפך ממה שצויתי, והנה רצה השם ב"ה להתוכח עם האדם ואשתו טרם ענשו אותם, כדי שיראו בעצמם שאין להם דרך להתנצל, ושהם גרמו לעצמם הרעה הזאת המתפשטת גם לזרעם אחריהם ולכל העולם התחתון בכללו, ובחשבם זאת יתנו על לב לשוב בתשובה ולהתחרט על חטאם, כמו שעשו אח"כ, וישתמרו לעתיד מלנפול בחטאים:
 
 
-O que você fez? Como o anjo do seu coração pôde fazer algo diferente do que ordenei? E eis que HaShem, bendito seja, quis argumentar com o homem e sua esposa antes de puni-los, para que eles mesmos vissem que não tinham desculpa e que eles próprios causaram este mal que se estendeu também à sua descendência e a todo o mundo inferior em geral. Ao refletirem sobre isso, deveriam ter tomado a decisão de retornar em arrependimento (Teshuvá) e se arrepender de seus pecados, como fizeram posteriormente, e se guardarem no futuro de cair em transgressões.
-
-
 ###### Reggio on Torah, Genesis 3:13:2
 
 [https://torahapp.org/share/book/Reggio%20on%20Torah/s/Genesis/r/3:13:2](https://torahapp.org/share/book/Reggio%20on%20Torah/s/Genesis/r/3:13:2)
 
 
 **השיאני,** לשון פתוי והסתה, וכן אל ישיא לכם חזקיהו (מ"ב י"ח כ"ט):
-
-
-"Hashavêni" — linguagem de sedução e incitação; similarmente, "que Chizkiyahu não vos seduza" (Melachim Bet 18:29).
 
 
 ###### Reggio on Torah, Genesis 3:14:1

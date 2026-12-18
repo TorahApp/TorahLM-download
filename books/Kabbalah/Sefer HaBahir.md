@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Wikisource Sefer HaBahir (Segments: 200, License: CC-BY-SA)
 
-Version (En): Sefaria Community Translation (Segments: 93)
+Version (En): Sefaria Community Translation; Rabbi Dr. David Mevorach Seidenberg, from "Kabbalah and Ecology" (Segments: 93)
 
 
 ## Siman 1

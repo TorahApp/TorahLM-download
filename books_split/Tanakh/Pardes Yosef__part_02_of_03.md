@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Piotrkow, 1930 (Segments: 2883, License: unknown)
 
-Version (En): Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 1)
-
 # Pardes Yosef — part 2 of 3
 
 ## Exodus

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Klalei Hatchalat HaChochmah, Jerusalem 2018 (Segments: 244, License: CC-BY-SA)
 
-Version (En): The Beginning of Wisdom, trans. by Rabbi Amiram Markel and Michoel Tzvi Wolkenfeld, 2022; El Principio de la Sabiduría 8 [es]; El Principio de la Sabiduría 5 [es]; Sefaria Community Translation; El Principio de la Sabiduría 3 [es] (Segments: 227)
+Version (En): The Beginning of Wisdom, trans. by Rabbi Amiram Markel and Michoel Tzvi Wolkenfeld, 2022; Sefaria Community Translation (Segments: 226)
 
 
 ## Introduction
@@ -2122,9 +2122,6 @@ footnotes:
 
 
 ולכן מבואר בעץ חיים שער השמות פ"ג על כל אחד מהחמשה בחינות הנ"ל, ג' מיני אור, ושני בחינות כלי – פנימי וחיצון, על כל אחד שם בפני עצמו, ועיי"ש.
-
-
-El GR"A (Gaon de Vilna) aplica este principio a la relación entre las tres Sefirot superiores y las siete Sefirot inferiores de Zeir Anpin y Nukvah. Debido a que los discernimientos comienzan a surgir en Binah, su luz puede revestirse dentro de las siete Sefirot inferiores como una luz interna (Ohr Pnimi - אור פנימי). No obstante, debido a las limitaciones de las vasijas receptoras (en lugar de alguna limitación en Binah en sí misma), solo una fracción de su luz se reviste en ellas. Dado que Chochmah no es tan absolutamente bondadosa y misericordiosa como Keter, su luz puede penetrar las vasijas momentáneamente, pero rebota instantáneamente debido a su incapacidad para comprenderla. Por lo tanto, representa la Luz Envolvente que Rebota (Ohr Makif Hachozer - אור מקיף החוזר). Keter es una bondad y misericordia absoluta e incondicional, y por lo tanto representa la luz envolvente directa (Ohr Makif Hayashar - אור מקיף הישר). No puede ser comprendida en absoluto dentro de las siete Sefirot inferiores y, como tal, está más allá de la comprensión y es sumamente oculta.
 
 
 

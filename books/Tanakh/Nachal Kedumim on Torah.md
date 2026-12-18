@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Nachal Kedumim, Warsaw, 1889 (Segments: 677, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 3)
+Version (En): Sefaria Community Translation (Segments: 2)
 
 
 ## Genesis
@@ -196,9 +196,6 @@ Version (En): Sefaria Community Translation; Publicado em 5784, Saymon Pires da 
 
 
 **הנחש השיאני.** פירשו המקובלים ז"ל שהיה הפגם בשני דלתין משדי ואדני ונשאר משם שדי שי ומשם אדני אני וזהו הנחש השיאנ"י שנפגמו הדלתין ונשאר אותיות שיאני מהשמות:
-
-
-A serpente Shianí. Os cabalistas explicaram que havia um defeito nas duas letras Shin e Adnut, e restou de Shadai [as letras] Shin-Yud, e de Adnut [as letras] Alef-Nun-Yud, e esta é a serpente Shianí, cujas letras foram corrompidas e restaram as letras Shianí dos Nomes.
 
 
 ###### Nachal Kedumim on Torah, Genesis 3:15:1

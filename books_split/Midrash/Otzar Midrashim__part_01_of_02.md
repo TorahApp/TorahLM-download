@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Zohar Ruth - Midrash HaNe'elam (Segments: 7559, License: unknown)
 
-Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology; British library; Otzar Midrashim, New York, 1915 (Segments: 463)
+Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology; Otzar Midrashim, New York, 1915; British library (Segments: 463)
 
 # Otzar Midrashim — part 1 of 2
 

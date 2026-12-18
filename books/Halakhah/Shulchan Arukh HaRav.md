@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Kehot Publication Society (Segments: 7147, License: CC-BY-NC)
 
-Version (En): Spanish Translation [es]; Sefaria Community Translation; SECTION 123.1 (Segments: 75)
+Version (En): Sefaria Community Translation; SECTION 123.1 (Segments: 11)
 
 
 ## Introduction by the Author's Sons
@@ -630,9 +630,6 @@ And this is a great principle in the greatness of the righteous who walk before 
 אֲבָל אָסוּר לְהוֹצִיא דִּבְרֵי תּוֹרָה מִפִּיו בְּיָדַיִם מְטֻנָּפוֹת, אֲבָל לְהַרְהֵר בְּדִבְרֵי תּוֹרָה — מֻתָּר. וְאַף־עַל־פִּי־כֵן [אֵין לוֹ לְדַבֵּר וְלֹא אֲפִלּוּ לְהַרְהֵר] בְּדִבְרֵי תּוֹרָה בְּעוֹדוֹ מֻשְׁכָּב עַל מִטָּתוֹ גַּם אִם נָטַל יָדָיו, אֶלָּא יָקוּם וְיַעֲמֹד אוֹ יֵשֵׁב בְּאֵימָה, שֶׁנֶּאֱמַר: "הִכּוֹן לִקְרַאת אֱלֹקֶיךָ יִשְׂרָאֵל":
 
 
-"Y es bueno acostumbrarse a decir inmediatamente al despertar de su sueño: 'Mודה אני לפניך מלך חי וקיים, שהחזרת בי נשמתי בחמלה, רבה אמונתך'(Doy gracias ante Ti, Rey vivo y eterno, que has devuelto mi alma con misericordia; grande es Tu fe), y mediante esto recordará al Señor que está sobre él y se levantará rápidamente. Sin embargo, no se levantará de repente, sino que esperará un poco, hasta que termine esta fórmula mientras aún está acostado o sentado, como se explicará en las leyes de la conducta. Y dado que en esta fórmula no hay ningún nombre de los siete nombres que no se borran, no hay prohibición de decirla antes de lavarse las manos, incluso si ha estado durmiendo en su cama desnudo y probablemente sus manos hayan tocado lugares impuros de su cuerpo, como se explicará en la parte D. Sin embargo, está prohibido sacar palabras de la Torá de su boca con las manos sucias, pero reflexionar sobre las palabras de la Torá está permitido. Y a pesar de eso, no debe hablar ni siquiera reflexionar sobre las palabras de la Torá mientras aún esté acostado en su cama, incluso si se ha lavado las manos, sino que debe levantarse y ponerse de pie o sentarse con temor, como está escrito: 'Prepárate para encontrarte con tu (Título de Hashem)...
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 1:7
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/1:7](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/1:7)
@@ -643,9 +640,6 @@ And this is a great principle in the greatness of the righteous who walk before 
 וּמִכָּל מָקוֹם, אִם אֵרַע מִקְרֶה שֶׁאֵין לוֹ מַיִם לִטֹּל יָדָיו שָׁלֹשׁ פְּעָמִים כָּרָאוּי, לְהַעֲבִיר רוּחַ הַטֻּמְאָה, כְּשֶׁמַּשְׁכִּים בַּלַּיְלָה — חָלִילָה לוֹ לִבָּטֵל מִדִּבְרֵי תּוֹרָה עַד שֶׁיָּאִיר הַיּוֹם וְיִטֹּל יָדָיו שָׁלֹשׁ פְּעָמִים, אֶלָּא יִטֹּל מְעַט אוֹ יְנַקֶּה בְּכָל מִידִי דִּמְנַקֵּי, וִיבָרֵךְ וְיִלְמֹד כְּדִין הַתַּלְמוּד וְהַפּוֹסְקִים:
 
 
-"Y aquel que ha dormido con su ropa, dado que es posible que sus manos no hayan tocado lugares impuros de su cuerpo, estas manos son, en general, aptas para mencionar el Nombre en las bendiciones y para hablar palabras de la Torá según la ley del Talmud y los decisores (como se explicará en la señal D). Y no es necesario tocar su ropa antes de lavarse las manos, aunque un espíritu impuro pueda residir en ellas. Solo que no debe tocar alimentos ni bebidas, como se explicará allí. Sin embargo, en el Zohar se es muy estricto y se prohíbe bendecir, estudiar y tocar su ropa, así como caminar cuatro cubits mientras el espíritu de impureza reside en las manos, antes de lavarse las manos por la mañana. Y quien camina cuatro cubits, está sujeto a la pena de muerte, porque al permitir esta impureza en sus manos, ha profanado la santidad del Señor que está sobre él, como sobre todos los siervos del Señor que se santifican con la santidad del Bendito Lugar y Su santa Torá, en una santidad y pureza superiores a la pureza de la masa del pueblo que no ha alcanzado este nivel. Y en cualquier caso, si ocurre que no tiene agua para lavarse las manos tres veces como es debido, para eliminar el espíritu de impureza al amanecer, ¡que no se abstenga de las palabras de la Torá hasta que amanezca y se lave las manos tres veces!, sino que tome un poco o limpie con cualquier medio de limpieza, y bendiga y estudie según la ley del Talmud y los decisores."Tradución libre al Español(*חיים יואל בן אברהם)
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 1:8
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/1:8](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/1:8)
@@ -653,9 +647,6 @@ And this is a great principle in the greatness of the righteous who walk before 
 
 וּזְמַן חֲצוֹת לַיְלָה הוּא שָׁוֶה בַּקַּיִץ וּבַחֹרֶף, לְעוֹלָם שְׁתֵּים עֶשְׂרֵה שָׁעוֹת אַחַר חֲצִי הַיּוֹם, שֶׁהוּא אֶמְצַע הַלַּיְלָה מַמָּשׁ, וְהִיא "עֵת רָצוֹן" לְמַעְלָה, בְּכָל זְמַן וּבְכָל מָקוֹם. 
 וְאַף שֶׁהַיָּמִים וְהַלֵּילוֹת מִשְׁתַּנִּים לְפִי הָאַקְלִימִים וְרִחוּק הַמְּדִינוֹת זוֹ מִזּוֹ מִמִּזְרָח לְמַעֲרָב — אֵין בְּכָךְ כְּלוּם. וּכְמוֹ זְמַן קְרִיאַת שְׁמַע וּתְפִלָּה וּזְמַן כְּנִיסַת שַׁבָּת וְיוֹם־טוֹב, שֶׁהוּא גַּם כֵּן בְּכָל מְדִינָה וּמְדִינָה לְפִי זְמַן הַיָּמִים וְהַלֵּילוֹת שֶׁלָּהּ. (כִּי "עֵת רָצוֹן" שֶׁלְּמַעְלָה, וְיִחוּדִים עֶלְיוֹנִים שֶׁבִּקְרִיאַת שְׁמַע וּתְפִלָּה, וּקְדֻשַּׁת שַׁבָּת וְיוֹם־טוֹב — הוּא לְמַעְלָה מִגֶּדֶר הַמָּקוֹם וְהַזְּמַן, רַק שֶׁמֵּאִיר לְמַטָּה לְכָל מָקוֹם וּמָקוֹם בִּזְמַנּוֹ הָרָאוּי לוֹ. וְזֶהוּ גַּם כֵּן הַטַּעַם שֶׁשּׁוֹרָה קְדֻשָּׁה עֶלְיוֹנָה בְּחוּץ לָאָרֶץ בְּיוֹם־טוֹב שֵׁנִי שֶׁל גָּלֻיּוֹת. וְלָכֵן גַּם בְּנֵי אֶרֶץ יִשְׂרָאֵל הַבָּאִים לְחוּץ לָאָרֶץ חַיָּבִים בִּקְדֻשַּׁת הַיּוֹם אַף שֶׁדַּעְתָּם לַחֲזֹר, כְּמוֹ שֶׁנִּתְבָּאֵר בְּהִלְכוֹת יוֹם־טוֹב):
-
-
-"Y la medianoche es la misma en el verano y en el invierno, siempre doce horas después del mediodía, que es la medianoche exacta, y es un 'tiempo propicio' celestial, en todo momento y en todo lugar. Y aunque los días y las noches varían según los climas y la distancia entre los países de este a oeste, esto no importa. Al igual que el tiempo de la recitación del Shemá y la oración, y el tiempo de la entrada del Shabat y de las festividades, que también es en cada país según el tiempo de sus días y noches. (Porque el 'tiempo propicio' celestial y las uniones superiores en la recitación del Shemá y la oración, y la santidad del Shabat y las festividades, están más allá de las limitaciones del lugar y el tiempo, solo que iluminan hacia abajo a cada lugar y tiempo en su momento apropiado. Y esta es también la razón por la que una santidad superior reside fuera de la Tierra en el segundo día de festividad de los exiliados. Y por lo tanto, incluso los hijos de la Tierra de Israel que vienen al extranjero están obligados a la santidad del día, aunque sepan que regresarán, como se explica en las leyes de las festividades).".
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 1:9
@@ -669,9 +660,6 @@ And this is a great principle in the greatness of the righteous who walk before 
 וְטוֹב לוֹמַר בְּשַׁבָּת פָּרָשַׁת לֶחֶם הַפָּנִים:
 
 
-"Es bueno recitar diariamente el pasaje de la Akeidah (el sacrificio de Isaac) para recordar el mérito de los patriarcas, y el pasaje del maná para confiar en el Señor que da el pan "de día en día", y los Diez Mandamientos. Y además, es muy bueno recitar el pasaje de las ofrendas, que son: holocausto, ofrenda pacífica, ofrenda por la culpa, ofrenda por el pecado, ofrenda por el pecado cierta y condicional, ofrenda continua ascendente y descendente, ofrenda libatoria y el resto de las ofrendas, como está escrito en los ordenamientos, para cumplir lo que está escrito: 'Y llenaremos nuestros labios con vacas'. Y como dijeron los sabios sobre el versículo: 'Esta es la Torá para el holocausto, para la ofrenda, para la ofrenda por el pecado...' - 'Todo aquel que se ocupa de la Torá del holocausto...'. Y en cualquier caso, quien tenga corazón para estudiar y comprender, no debe recitar incluso el pasaje de las ofrendas todos los días, sino en secciones, y es suficiente para él recitar el capítulo 'Cuál es su lugar', porque el estudio que lleva a la acción y al conocimiento de la Torá es grande (como está escrito en las leyes del estudio de la Torá). Y si sabe que está obligado a alguna ofrenda, como un holocausto por violar un mandamiento positivo, o por un pensamiento impuro contra un mandamiento negativo, o una ofrenda de gratitud por las cuatro cosas por las cuales se debe dar gracias, debe recitar el pasaje de la ofrenda por la que está obligado inmediatamente. Y cuando recite el pasaje de las ofrendas, debe hacerlo durante el día, que es el tiempo de su ofrenda, y no por la noche. Pero no es necesario recitarlo de pie como el sacerdote que oficiaba de pie, ya que él no es un sacerdote que oficia, sino que al recitarlo, la escritura lo eleva como si el sacerdote hubiera ofrecido por él. Y es bueno recitar en Shabat el pasaje del Pan de la Presencia."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 2:1
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/2:1](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/2:1)
@@ -679,9 +667,6 @@ And this is a great principle in the greatness of the righteous who walk before 
 
 **דִּין לְבִישַׁת בְּגָדִים וּבוֹ ו' סְעִיפִים:**
 מִדַּת הַצְּנִיעוּת שִׁבַּח הַכָּתוּב בִּמְקוֹמוֹת רַבּוֹת, וַחֲכָמִים צִוּוּ בָּהּ לְכָל אָדָם: לִהְיוֹת צָנוּעַ בְּכָל אוֹרְחוֹתָיו, וְלֹא לְהִתְנַהֵג בִּפְרִיצוּת, אֲפִלּוּ שֶׁלֹּא בִּפְנֵי הַבְּרִיּוֹת אֶלָּא בֵּינוֹ לְבֵין עַצְמוֹ, כְּמוֹ שֶׁיִּתְבָּאֵר בְּהִלְכוֹת צְנִיעוּת. וַאֲפִלּוּ כְּשֶׁהוּא יְחִידִי בַּלַּיְלָה וּבְחַדְרֵי חֲדָרִים — צָרִיךְ לִנְהֹג בִּצְנִיעוּת וּבֹשֶׁת לִפְנֵי הַקָּדוֹשׁ־בָּרוּךְ־הוּא, אֲשֶׁר "מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ", וְ"כַחֲשֵׁיכָה כָּאוֹרָה" לְפָנָיו יִתְבָּרֵךְ. וְלָכֵן לֹא יְגַלֶּה אֶת בְּשָׂרוֹ, וַאֲפִלּוּ מְעַט, כָּל מַה שֶּׁדַּרְכּוֹ לִהְיוֹת מְכֻסֶּה בִּבְגָדִים לְעוֹלָם. וַאֲפִלּוּ כְּשֶׁיָּשֵׁן עַל מִטָּתוֹ בַּלַּיְלָה — יְכַסֶּה כָּל בְּשָׂרוֹ בְּסָדִין. וַאֲפִלּוּ כְּשֶׁנִּכְנָס לְבֵית הַכִּסֵּא לַעֲשׂוֹת צְרָכָיו שֶׁצָּרִיךְ לְגַלּוֹת בְּשָׂרוֹ — לֹא יְגַלֶּה רַק כַּמָּה שֶׁצָּרִיךְ לְבַד, וְלֹא יוֹתֵר עַל הַצֹּרֶךְ אֲפִלּוּ מְעַט, כְּמוֹ שֶׁיִּתְבָּאֵר:
-
-
-"Disposiciones sobre la vestimenta y contiene seis secciones: La medida de la modestia es alabada en las Escrituras en muchos lugares, y los sabios la ordenaron para todo hombre: ser modesto en todos sus caminos y no comportarse con libertinaje, incluso si no está delante de las criaturas sino entre él y sí mismo, como se explicará en las leyes de la modestia. E incluso cuando está solo por la noche y en habitaciones privadas, debe comportarse con modestia y vergüenza ante el Santo, Bendito sea, cuyo "honor llena toda la tierra", y "las tinieblas son como la luz" ante Él, bendito sea. Por lo tanto, no debe revelar su carne, ni siquiera un poco, todo lo que está destinado a estar cubierto por la ropa siempre. E incluso cuando duerme en su cama por la noche, debe cubrir toda su carne con una sábana. E incluso cuando entra al retrete para hacer sus necesidades, lo que requiere revelar su carne, no debe revelar más de lo estrictamente necesario, ni un poco más de lo necesario, como se explicará:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 2:2
@@ -693,18 +678,12 @@ And this is a great principle in the greatness of the righteous who walk before 
 אֶלָּא אִם כֵּן הוּא בְּבֵית הַמֶּרְחָץ, שֶׁדַּרְכָּן שֶׁל בְּנֵי אָדָם לֵילֵךְ שָׁם עֲרֻמִּים, וְאִי אֶפְשָׁר בְּעִנְיָן אַחֵר, וְאֵין בָּזֶה מִשּׁוּם פְּרִיצוּת. וְכֵן כְּשֶׁרוֹחֵץ בַּנָּהָר, (רַק שֶׁיֵּשׁ לוֹ לִפְשֹׁט וְלִלְבֹּשׁ סָמוּךְ לַנָּהָר כָּל מַה שֶּׁאֶפְשָׁר, בִּכְדֵי שֶׁלֹּא לֵילֵךְ בְּגִלּוּי הַגּוּף שֶׁלֹּא לְצֹרֶךְ). וַאֲפִלּוּ עֶרְוָתוֹ אֵינוֹ צָרִיךְ לְכַסּוֹת בִּירִידָתוֹ לַנָּהָר. וְלֹא עוֹד, אֶלָּא שֶׁהַמְכַסֶּה נִרְאֶה שֶׁהוּא בּוֹשׁ בַּדָּבָר, וּכְאִלּוּ כּוֹפֵר בִּבְרִיתוֹ שֶׁל אַבְרָהָם אָבִינוּ. אַךְ בַּעֲלִיָּתוֹ שֶׁפָּנָיו כְּלַפֵּי הָעָם — יִשְׁחֶה, אוֹ יָשִׂים יָדוֹ כְּנֶגֶד עֶרְוָתוֹ לְכַסּוֹתָהּ, וּבִלְבַד שֶׁלֹּא יִגַּע בָּהּ כְּמוֹ שֶׁיִּתְבָּאֵר. וְכֵן כְּשֶׁרוֹחֵץ בַּמֶּרְחָץ עִם בְּנֵי אָדָם. וְאִם אֶפְשָׁר לוֹ לְכַסּוֹתָהּ מֵעֵינֵיהֶם בַּבֶּגֶד — מַה טּוֹב:
 
 
-Aunque sea por un momento, no por una razón necesaria, debe descubrirse un poco de su carne (y lo mismo con nuestras jóvenes: deben llevar un poco debajo de la sábana para no mostrar sus pies, que siempre deben estar cubiertos en estos países, donde la gente nunca va descalza, ni siquiera en verano). Y también debe tener cuidado al cambiarse de túnica (o sus jóvenes de sábanas) en medio del día o de la noche. A menos que esté en una casa de baños, donde es costumbre que la gente vaya desnuda, y no es posible en ningún otro asunto, y no hay nada de inmodesto en esto. Y lo mismo cuando se bañe en el río, (solo que debe quitarse y ponerse cerca del río lo que sea posible, para no caminar con el cuerpo descubierto innecesariamente). E incluso su desnudez no necesita cubrirse cuando baja al río. Y no solo eso, sino que el que se cubre parece avergonzarse de ello, como si estuviera negando el pacto de nuestro padre Abraham. Pero cuando se acerca y su rostro está hacia la gente, debe nadar o poner su mano sobre su desnudez para cubrirla, pero sólo para no tocarla, como se explicará. Y lo mismo cuando se bañe en la casa de baños con gente. Y si puede cubrirse la desnudez de los ojos con la ropa, es mejor."Análisis de la Traducción por חיים יואל בן אברהם *
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 2:3
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/2:3](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/2:3)
 
 
 טוֹב לִזָּהֵר לְדַקְדֵּק בַּחֲלוּקוֹ וְכַיּוֹצֵא בּוֹ לְלָבְשׁוֹ כְּדַרְכּוֹ, שֶׁלֹּא יַהֲפֹךְ הַפְּנִימִי לַחוּץ וְיֵרָאוּ הַתְּפִירוֹת הַמְגֻנּוֹת וְאִמְרֵי הֶחָלוּק וְיִתְגַּנֶּה בְּעֵינֵי הַבְּרִיּוֹת. וְאִם לֹא נִזְהַר וְהָפַךְ, אִם תַּלְמִיד חָכָם הוּא — צָרִיךְ לְפָשְׁטוֹ וְלַחֲזֹר לְלָבְשׁוֹ כְּדַרְכּוֹ, שֶׁלֹּא יִהְיֶה בִּכְלַל "מְשַׂנְאַי" חַס וְשָׁלוֹם. וְעַל פִּי הַקַּבָּלָה יֵשׁ לִזָּהֵר מִלִּלְבֹּשׁ שְׁנֵי מַלְבּוּשִׁים יַחַד, מִפְּנֵי שֶׁקָּשֶׁה לְשִׁכְחָה:
-
-
-"Es bueno tener cuidado y prestar atención a la forma de vestirse, para no invertir la prenda y mostrar las costuras interiores o las partes desgastadas de la ropa, y así evitar ser objeto de burla de los demás. Si alguien no presta atención y se equivoca al vestirse, y es un erudito, debe quitarse la prenda y volver a ponérsela correctamente, para no ser incluido entre los "odiadores" (que Dios no lo permita). Según la Cábala, se debe tener cuidado de no usar dos prendas al mismo tiempo, ya que esto puede llevar al olvido."*
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 2:4
@@ -718,18 +697,12 @@ Aunque sea por un momento, no por una razón necesaria, debe descubrirse un poco
 וְכֵן כְּשֶׁרוֹחֵץ אוֹ סָךְ — יִרְחֹץ אוֹ יָסוּךְ יַד יָמִין תְּחִלָּה. וּכְשֶׁרוֹחֵץ כָּל גּוּפוֹ בַּמֶּרְחָץ — יִרְחֹץ רֹאשׁוֹ תְּחִלָּה, מִפְּנֵי שֶׁהוּא מֶלֶךְ עַל כָּל הָאֵיבָרִים:
 
 
-"Ley sobre la preferencia de la mano derecha: Es una costumbre universal priorizar la mano derecha sobre la izquierda en todos los asuntos, ya que la mano derecha tiene un significado especial en toda la Torá. Esto es evidente en varios rituales, como los sacrificios, donde la mano y el pie derechos se utilizan para acciones específicas en los ritos de purificación y la ceremonia de halitzá. Dado este significado, es costumbre honrar a la mano derecha .Por lo tanto, al ponerse los zapatos, uno debe ponerse primero el zapato derecho. Al quitárselos, uno debe quitarse primero el zapato izquierdo, ya que esto es una señal de honrar a la derecha. Para los zapatos con cordones, uno debe ponerse primero el zapato derecho sin atarlo, luego ponerse el zapato izquierdo y atarlo, y finalmente atarse el zapato derecho. Esto se debe a que cuando se trata de atarse los tefilín, la mano izquierda tiene prioridad, ya que es importante en la Torá para atarse los tefilín. Sin embargo, para los zapatos sin cordones, uno debe ponerse primero el zapato derecho. De manera similar, al vestirse, uno debe ponerse primero la manga derecha. Lo mismo se aplica a los pantalones y calcetines: primero se debe poner el lado derecho. Si hay algún cierre, primero se debe abrochar el lado izquierdo. Además, al lavarse o secarse, primero se debe lavar o secar la mano derecha. Al bañarse todo el cuerpo, primero se debe lavar la cabeza, ya que se considera que es la reina de todos los miembros.
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 2:5
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/2:5](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/2:5)
 
 
 וְיָקוּם וְיֵלֵךְ בִּכְפִיפַת הָרֹאשׁ מְעַט, וְלֹא בְּקוֹמָה זְקוּפָה וְגָרוֹן נָטוּי, כְּעִנְיָן שֶׁנֶּאֱמַר: "וַתֵּלַכְנָה נְטוּיוֹת גָּרוֹן וּמְשַׂקְּרוֹת עֵינָיִם". וַאֲפִלּוּ פָּחוֹת מֵאַרְבַּע אַמּוֹת — אָסוּר. וְכָל הַמְהַלֵּךְ בְּקוֹמָה זְקוּפָה — כְּאִלּוּ דּוֹחֵק רַגְלֵי הַשְּׁכִינָה, שֶׁנֶּאֱמַר: "מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ". וְשִׁעוּר הַזְּקִיפָה — כָּל שֶׁלֹּא יוּכְלוּ עֵינָיו לִרְאוֹת לְמַטָּה בְּסָמוּךְ לְרַגְלָיו, וְצָרִיךְ מֵחֲמַת זֶה לֵילֵךְ בְּנַחַת שֶׁלֹּא יִכָּשֵׁל בַּהֲלִיכָתוֹ. וּמִכָּל מָקוֹם, לֹא יָכֹף קוֹמָתוֹ אוֹ רֹאשׁוֹ יוֹתֵר מִדַּאי, אֶלָּא בְּמִדָּה בֵּינוֹנִית, בִּכְדֵי שֶׁיִּרְאֶה אֶת הַבָּא כְּנֶגְדּוֹ בְּפָנָיו (בְּלִי שֶׁיַּזְקִיף עֵינָיו לְמַעְלָה יוֹתֵר מִדַּאי):
-
-
-“Se debe caminar con la cabeza ligeramente inclinada, no con una postura erguida y el mentón levantado, como se dice: “Y caminaban con cuellos altivos y ojos seductores”. Incluso si uno camina una distancia menor a cuatro codos, se aplica esta prohibición. Quien camina con una postura erguida se considera como si estuviera alejando los pies de la Presencia Divina, como se dice: “Toda la tierra está llena de Su gloria”. La extensión de esta inclinación es tal que uno no debe poder ver directamente debajo de sus pies, y por lo tanto, debe caminar lentamente para evitar tropezar. Sin embargo, uno no debe inclinar la cabeza o el cuerpo excesivamente, sino más bien de manera moderada, para que pueda ver lo que está frente a él (sin levantar excesivamente la vista hacia arriba).
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 2:6
@@ -756,18 +729,12 @@ However, if he places his hand upon his head to cover it — this is sufficient 
 וְגַם כְּשֶׁיִּכָּנֵס לְבֵית הַכִּסֵּא — יְהֵא צָנוּעַ, וְלֹא יְגַלֶּה בְּשָׂרוֹ אֶלָּא כַּמָּה שֶׁצָּרִיךְ, וּבְעֵת הַצֹּרֶךְ וְלֹא קֹדֶם לָכֵן אֲפִלּוּ רֶגַע. וְלָכֵן לֹא יְגַלֶּה עַצְמוֹ עַד שֶׁיֵּשֵׁב, וְלֹא יְגַלֶּה מִלַּאֲחוֹרָיו כִּי אִם טֶפַח, וּמִלְּפָנָיו טְפָחַיִם, מִשּׁוּם קִלּוּחַ מֵי רַגְלַיִם הַנִּתָּז לְמֵרָחוֹק. וְיֵשׁ גּוֹרְסִים בְּהֵפֶךְ. וּבְאִשָּׁה מִלְּפָנֶיהָ וְלֹא כְלוּם, וּמִלְּאַחֲרֶיהָ טֶפַח, אוֹ טְפָחַיִם לְפִי חִלּוּף הַגִּרְסָאוֹת. וּלְעִנְיַן מַעֲשֶׂה — יֵשׁ לְצַמְצֵם כָּל מַה שֶּׁאֶפְשָׁר:
 
 
-Leyes sobre el uso del baño : Incluso al entrar al baño, se debe ser modesto y no exponer más del cuerpo de lo absolutamente necesario, y sólo en el momento de necesidad, ni siquiera un momento antes. Por lo tanto, no se debe exponer hasta que se esté sentado, y sólo se debe exponer un palmo por detrás y dos palmos por delante, debido a las salpicaduras de agua de los pies que pueden alcanzar una mayor distancia. Hay quienes dicen lo contrario. En el caso de las mujeres, no se debe exponer nada por delante, y un palmo, o dos según las diferentes versiones, por detrás. En la práctica, se debe restringir la exposición tanto como sea posible.
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:2](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:2)
 
 
 וְלֹא יִכָּנְסוּ שְׁנֵי אֲנָשִׁים יַחַד, אֶלָּא יֵשֵׁב יְחִידִי וְיִסְגֹּר הַדֶּלֶת בַּעֲדוֹ, שֶׁלֹּא יִכָּנֵס אַחֵר לְשָׁם. וְאִם מְפַחֵד לֵישֵׁב יְחִידִי — יַנִּיחַ אַחֵר יָדוֹ עַל רֹאשׁוֹ דֶּרֶךְ חַלּוֹן, אַךְ לֹא יְסַפֵּר עִמּוֹ, שֶׁאֵין מְסַפְּרִים בְּבֵית הַכִּסֵּא מִשּׁוּם צְנִיעוּת. וּלְכָךְ, אִם אִי אֶפְשָׁר לִסְגֹּר הַדֶּלֶת וְאִישׁ אַחֵר רוֹצֶה לִכָּנֵס — יִנְחֲרוּ זֶה לְזֶה, וְלֹא יְדַבְּרוּ. רַק הַנָּשִׁים כְּשֶׁהוֹלְכוֹת לְבֵית הַכִּסֵּא הַקָּבוּעַ לָרַבִּים, כְּמוֹ בֵּית הַכִּסֵּא שֶׁבַּשָּׂדֶה בִּימֵיהֶם, אוֹ בַּחֲצַר בֵּית הַכְּנֶסֶת בִּמְדִינוֹת אֵלּוּ — תִּקְּנוּ חֲכָמִים: לִהְיוֹת נִכְנָסוֹת שְׁתַּיִם יַחַד, אוֹ אֲפִלּוּ יוֹתֵר, וְלִהְיוֹת מְסַפְּרוֹת זוֹ עִם זוֹ שָׁם, כְּדֵי שֶׁיִּשָּׁמַע קוֹלָן מִבַּחוּץ, וְלֹא יִכָּנֵס אִישׁ לְשָׁם וְיִתְיַחֵד עִמָּהֶן:
-
-
-Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar la puerta detrás de ella, para que nadie más pueda entrar. Si una persona tiene miedo de sentarse sola, otra puede ponerle la mano en la cabeza a través de una ventana, pero no debe hablarle, como no se debe hablar en el baño por pudor. Por lo tanto, si no es posible cerrar la puerta y otra persona quiere entrar, deben gruñir entre sí, pero no hablar. Sólo las mujeres, cuando van a un baño público, como un baño de campaña en su época, o en el patio de una sinagoga en estos países, los sabios han dispuesto una disposición: que puedan entrar juntas, o incluso más, y puedan hablar allí entre sí, de modo que su voz se oiga desde afuera, y ningún hombre pueda entrar y estar solo con ellas.
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:3
@@ -778,18 +745,12 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 וּכְשֶׁנִּפְנֶה בְּמָקוֹם מְגֻלֶּה כְּמוֹ בַּשָּׂדֶה — צָרִיךְ לְהִתְרַחֵק עַד שֶׁלֹּא יוּכַל חֲבֵרוֹ לִרְאוֹת אֶת פֵּרוּעוֹ, מַה שֶּׁמְּגַלֶּה מִבְּשָׂרוֹ מִלְּפָנָיו אוֹ מִלְּאַחֲרָיו. וְאֵין צָרִיךְ לְהִתְרַחֵק יוֹתֵר עַד שֶׁלֹּא יִרְאֶנּוּ, אֶלָּא אַף־עַל־פִּי שֶׁרוֹאֵהוּ מֵרָחוֹק — אֵין בְּכָךְ כְּלוּם. וַאֲחוֹרֵי הַגָּדֵר — נִפְנֶה מִיָּד. וְכֵן בֶּחָצֵר אֲחוֹרֵי כֹּתֶל הַבַּיִת. וְאַף־עַל־פִּי שֶׁחֲבֵרוֹ שׁוֹמֵעַ קוֹל עִטּוּשׁוֹ שֶׁלְּמַטָּה — אֵין בְּכָךְ כְּלוּם, שֶׁבְּהַשְׁמָעַת קוֹל עִטּוּשׁ שֶׁלְּמַטָּה — אֵין בּוֹ אִסּוּר כְּלָל מִשּׁוּם צְנִיעוּת (אֶלָּא שֶׁהִיא חֶרְפָּה וּבוּשָׁה לְרֹב בְּנֵי אָדָם, וּמִי שֶׁאֵינוֹ מַקְפִּיד — אֵינוֹ מַקְפִּיד. וְכֵן בִּימֵי חַכְמֵי הַתַּלְמוּד — [עַיֵּן סִימָן קג וּבִתְרוּמַת הַדֶּשֶׁן סִימָן טז] — לֹא הָיוּ מַקְפִּידִין עַל זֶה):
 
 
-"Y cuando se vuelvan en un lugar descubierto como en el campo - deben distanciarse hasta que su compañero no pueda ver su desnudez, lo que revela de su carne delante o detrás de él. Y no necesitan distanciarse más hasta que no lo vean, sino que incluso si lo ven de lejos - no hay nada en eso. Y detrás de una cerca - se vuelven inmediatamente. Y así en un patio detrás de la pared de la casa. E incluso si su compañero escucha el sonido de su estornudo hacia abajo - no hay nada en eso, ya que en la emisión del sonido de un estornudo hacia abajo - no hay prohibición en absoluto por causa de la modestia (sino que es una vergüenza y una humillación para la mayoría de la gente, y quien no se preocupa - no se preocupa. Y así en los días de los sabios del Talmud - [ver cap 103 y en Terumot haDeshen cap. 16]
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:4
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:4](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:4)
 
 
 וּבְכָל הִלְכוֹת צְנִיעוּת שֶׁל בֵּית הַכִּסֵּא — צָרִיךְ לִזָּהֵר בַּלַּיְלָה כְּמוֹ בַּיּוֹם, לְבַד מֵרִחוּק מָקוֹם בַּשָּׂדֶה וְכַיּוֹצֵא בָּהּ, שֶׁבַּלַּיְלָה — אֵין צָרִיךְ לְהִתְרַחֵק כְּלָל, וְיוּכַל לִפָּנוֹת אֲפִלּוּ בִּרְחוֹב הָעִיר. וְאִם יֵשׁ שָׁם אֵיזוֹ קֶרֶן זָוִית — יִפָּנֶה שָׁם. וְהוּא כְּשֶׁאֵין שָׁם אָדָם, אֲבָל כְּשֶׁיֵּשׁ שָׁם אָדָם אֲפִלּוּ נָכְרִי — אָסוּר לִפָּנוֹת בְּפָנָיו, כָּל שֶׁהוּא בְּסָמוּךְ לוֹ עַד שֶׁיּוּכַל לִרְאוֹתוֹ, אֲפִלּוּ אֵינוֹ יָכוֹל לִרְאוֹת אֶת פֵּרוּעוֹ, כִּי מֵאַחַר שֶׁרוֹאֵהוּ מִקָּרוֹב — אֵין זוֹ צְנִיעוּת:
-
-
-...Leyes sobre privacidad y pudor en el alivio al aire libre "Y cuando se hace el baño en un lugar abierto, como un campo, uno debe alejarse lo suficiente para que su compañero no pueda ver la parte expuesta de su cuerpo, ya sea por delante o por detrás. Uno no necesita moverse tan lejos que no pueda ser visto en absoluto, pero incluso si se lo ve desde lejos, no hay problema. Detrás de una cerca, uno puede hacer sus necesidades inmediatamente. De manera similar, en un patio detrás de la pared de una casa. E incluso si su compañero escucha el sonido de su cuerpo haciendo sus necesidades abajo, no hay problema, ya que no hay prohibición contra el sonido de su cuerpo haciendo sus necesidades abajo debido al pudor (aunque es vergonzoso y embarazoso para la mayoría de las personas, y a quien no le molesta, no le molesta. Y en los días de los sabios talmúdicos —[vercap. 103 y en Terumat HaDeshen, capitulo 16]— no eran particulares al respecto).
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:5
@@ -800,9 +761,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 וְכָל זֶה לִפָּנוֹת, אֲבָל לְהָטִיל מַיִם — הִתִּירוּ אֲפִלּוּ בִּפְנֵי רַבִּים וּבַיּוֹם, מִשּׁוּם חֲשַׁשׁ סַכָּנָה, שֶׁלֹּא יְהֵא עָקָר. וְלָכֵן אָסוּר לוֹ לִנְהֹג צְנִיעוּת וּלְהַמְתִּין, אִם צָרִיךְ לְכָךְ. וּמִכָּל מָקוֹם יֵשׁ לוֹ לְהִסְתַּלֵּק לִצְדָדִים, וַאֲפִלּוּ אִשָּׁה מִבְּנָהּ הַקָּטָן:
 
 
-"Y en todas las leyes de modestia relacionadas con el retrete, se debe tener cuidado tanto de día como de noche, excepto en cuanto a la distancia en un campo y situaciones similares, ya que de noche no es necesario alejarse en absoluto, y uno puede acudir incluso en una calle de la ciudad. Y si hay algún rincón, uno puede acudir allí. Esto es cuando no hay nadie presente, pero si hay alguien, incluso un no judío, está prohibido acudir frente a él, en cualquier lugar cercano donde pueda verlo, incluso si no puede ver sus partes privadas, ya que al ser visto de cerca, esto no es considerado modestia."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:6
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:6](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:6)
@@ -810,9 +768,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 
 הַנִּפְנֶה בְּמָקוֹם מְגֻלֶּה שֶׁאֵין בּוֹ מְחִצּוֹת — צָרִיךְ לְכַוֵּן פָּנָיו לַדָּרוֹם וַאֲחוֹרָיו לְצָפוֹן, אוֹ לְהֶפֶךְ. אֲבָל לֹא יִפָּנֶה בַּאֲחוֹרָיו לַמַּעֲרָב וְלֹא לַמִּזְרָח, מִפְּנֵי כְּבוֹד הַשְּׁכִינָה, שֶׁהַשְּׁכִינָה בַּמַּעֲרָב וּפְנֵי הַשְּׁכִינָה לַמִּזְרָח, וּלְכָךְ נִקְרָא מִזְרָח "קֶדֶם" וּמַעֲרָב "אָחוֹר", כְּמוֹ שֶׁכָּתוּב: "אָחוֹר וָקֶדֶם צַרְתָּנִי", וְדָרוֹם נִקְרָא "יָמִין" וְ"תֵימָן". וְאִם נִפְנֶה וַאֲחוֹרָיו לְקֶרֶן מַעֲרָבִית דְּרוֹמִית אוֹ צְפוֹנִית, אוֹ לְקֶרֶן מִזְרָחִית דְּרוֹמִית אוֹ צְפוֹנִית, אִם מְשׁוּכָה כְּלַפֵּי צָפוֹן אוֹ דָּרוֹם יוֹתֵר מִכְּלַפֵּי מִזְרָח אוֹ מַעֲרָב — מֻתָּר, וְאִם לָאו — אָסוּר. 
 וּבְמָקוֹם שֶׁאֶפְשָׁר — טוֹב לִזָּהֵר שֶׁיִּהְיוּ פָּנָיו לַדָּרוֹם וַאֲחוֹרָיו לַצָּפוֹן וְלֹא לְהֶפֶךְ, כְּדֵי שֶׁלֹּא לִפָּנוֹת נֶגֶד יְרוּשָׁלַיִם וְהַמִּקְדָּשׁ, בְּרֹב מְדִינוֹת אֵלּוּ שֶׁהֵן מְשׁוּכוֹת וּנְטוּיוֹת לִצְפוֹן יְרוּשָׁלַיִם יוֹתֵר מִלְּמַעֲרָבָהּ, וְכָל שֶׁכֵּן בִּמְדִינוֹת הַמְכֻוָּנוֹת לִצְפוֹן יְרוּשָׁלַיִם מַמָּשׁ:
-
-
-"El que se alivie en un lugar descubierto sin divisiones, debe dirigir su rostro hacia el sur y su espalda hacia el norte, o viceversa. Pero no debe dirigir su espalda hacia el oeste ni hacia el este, debido al honor de la Shejiná, ya que la Shejiná está en el oeste y su rostro está hacia el este. Por eso, al este se le llama "kedem" (frente) y al oeste "achor" (atrás), como está escrito: "Me has cercado por delante y por detrás". Y al sur se le llama "yamin" (derecha) y "teiman" (sur). Si uno se alivia y su espalda está hacia una esquina suroeste o noroeste, o hacia una esquina sureste o noreste, si está más orientado hacia el norte o sur que hacia el este u oeste, está permitido. Pero si no, está prohibido. En un lugar donde sea posible, es mejor asegurarse de que el rostro esté hacia el sur y la espalda hacia el norte y no al revés, para no estar de espaldas a Jerusalén y al Templo, en la mayoría de estos países que están orientados hacia el norte de Jerusalén más que hacia el oeste, y especialmente en los países que están orientados directamente hacia el norte de Jerusalén."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:7
@@ -825,9 +780,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 וְכָל זֶה לִפָּנוֹת, אֲבָל לְהָטִיל מַיִם — מֻתָּר בְּכָל עִנְיָן, אֲפִלּוּ לְמַעֲרָב וּמִזְרָח בְּמָקוֹם מְגֻלֶּה:
 
 
-"Y todo esto en un lugar descubierto, pero en un lugar donde haya divisiones, incluso si solo hay una división en el oeste, uno se sienta al lado de la división cerca de ella y dirige su espalda hacia el oeste, hacia la división. Y si está en el este, se sienta a su lado y su espalda hacia el este. Y por lo tanto, no hay que preocuparse en absoluto por los retretes construidos en las casas o en los patios, e incluso si no hay otra división fuera del retrete, sino solo la pared del retrete en sí, se considera como una división. Y hay quienes dicen que ninguna división sirve para esto. Y es mejor temer a sus palabras al principio, en un lugar donde sea posible, para no construir un retrete inicialmente para dirigirse allí al oeste o al este, sino al norte. Y todo esto para orientarse, pero para verter agua está permitido en cualquier caso, incluso al oeste y al este en un lugar descubierto."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:8
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:8](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:8)
@@ -835,9 +787,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 
 לֹא יֵשֵׁב וְיִפָּנֶה בִּמְהֵרָה וּבְחֹזֶק, לְפִי שֶׁנִּפְתָּח הַנֶּקֶב בְּחָזְקָה וְנִתָּקִין שִׁנֵּי הַכַּרְכַּשְׁתָּא וְיוֹצֵאת. וְכֵן מִטַּעַם זֶה לֹא יֶאֱנֹס לִדְחֹק אֶת עַצְמוֹ יוֹתֵר מִדַּאי. 
 וְכֵן כְּשֶׁמְּקַנֵּחַ — לֹא יְקַנַּח בַּחֲתִיכַת חֶרֶס שֶׁאֵינָהּ חֲלָקָה וְכַיּוֹצֵא בָּזֶה, פֶּן יְנַתֵּק אוֹ יְנַקֵּב הַכַּרְכַּשְׁתָּא. וּמִטַּעַם זֶה הִתִּירוּ לְטַלְטֵל בְּשַׁבָּת צְרוֹרוֹת, שֶׁהֵם אֲבָנִים דַּקִּים וַחֲלָקִים, לְקַנֵּחַ בָּהֶם, אַף־עַל־פִּי שֶׁהֵם מֻקְצִים, גַּם אִם יֵשׁ לְפָנָיו חֲתִיכַת חֶרֶס שֶׁאֵינָהּ מֻקְצֶה. וְהִתִּירוּ לְהַכְנִיס לְבֵית הַכִּסֵּא אֲבָנִים דַּקִּים הַרְבֵּה עַד כִּמְלֹא הַיָּד, לְקַנֵּחַ בָּהֶן בָּזֶה אַחַר זֶה עַד שֶׁיֵּצֵא הָאַחֲרוֹן נָקִי, וְשׁוּב אָסוּר לְקַנֵּחַ בָּהֶם יוֹתֵר בְּשַׁבָּת. וְכֵן בְּחֹל אֵין צָרִיךְ לְקַנֵּחַ יוֹתֵר, כִּי זֶהוּ סִימָן שֶׁאֵין עוֹד מַמָּשׁוּת צוֹאָה בְּפִי הַטַּבַּעַת, בְּמָקוֹם שֶׁיְּכוֹלָה לִהְיוֹת נִרְאֵית כְּשֶׁהוּא יוֹשֵׁב, מֵאַחַר שֶׁהוּא מְקַנֵּחַ עַצְמוֹ גַּם כֵּן בְּעוֹדוֹ יוֹשֵׁב, וְהַקִּנּוּחַ יָצָא נָקִי. אַךְ מִדַּת חֲסִידוּת לִרְחֹץ פִּי הַטַּבַּעַת בְּמַיִם:
-
-
-"No debe sentarse y aliviarse apresuradamente y con fuerza, ya que el orificio se abriría con fuerza y las hemorroides podrían dañarse o salir. Por esta misma razón, no debe esforzarse por empujar más de lo necesario. Asimismo, al limpiarse, no debe usar un pedazo de cerámica que no sea liso ni nada similar, ya que podría dañar o perforar las hemorroides. Por esta razón, permitieron agitar en Shabat (Sábado) paquetes de piedras pequeñas y lisas para limpiar con ellas, incluso si están destinadas a un uso sagrado, aunque tenga a mano un pedazo de cerámica que no esté destinado a un uso sagrado. Y permitieron introducir en el retrete muchas piedras pequeñas, hasta llenar la mano, para limpiar con ellas una tras otra hasta que la última salga limpia, y luego está prohibido limpiar con ellas nuevamente en Shabat. Y lo mismo aplica en un día laborable, no es necesario limpiar más, ya que esto es una señal de que ya no hay heces en el ano, en un lugar donde podrían ser visibles cuando está sentado, ya que se limpia a sí mismo mientras aún está sentado, y la limpieza sale limpia. Sin embargo, es una medida de piedad lavar el ano con agua."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:9
@@ -848,9 +797,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 וּמִי שֶׁאֵינוֹ אִסְטְנִיס וּמְקַנֵּחַ בְּאֶצְבְּעוֹתָיו מַמָּשׁ — לֹא יְקַנַּח בְּיַד יָמִין אֶלָּא בִּשְׂמֹאל, מִפְּנֵי שֶׁבְּאֶצְבְּעוֹת יְמִינוֹ קוֹשֵׁר תְּפִלִּין עַל שְׂמֹאלוֹ. וְטוֹב לִזָּהֵר מִלְּקַנֵּחַ בְּאֶצְבַּע אֶמְצָעִית, מִפְּנֵי שֶׁכּוֹרֵךְ עָלֶיהָ הָרְצוּעָה. וְאִטֵּר שֶׁמֵּנִיחַ תְּפִלִּין עַל יָמִין וְקוֹשְׁרָן עָלֶיהָ בִּשְׂמֹאל שֶׁל כָּל אָדָם — יְקַנַּח בְּיָמִין שֶׁל כָּל אָדָם. וְכָל זֶה לְקַנֵּחַ, אֲבָל לְשַׁפְשֵׁף נִיצוֹצוֹת שֶׁל מֵי רַגְלַיִם — מֻתָּר גַּם בְּיָמִין. וְכֵן לַהֲרֹג כִּנָּה:
 
 
-"Y quien no es zurdo y se limpia con sus dedos, no debe limpiarse con la mano derecha sino con la izquierda, porque con los dedos de su mano derecha ata los tefilín en su mano izquierda. Y es mejor tener cuidado de no limpiarse con el dedo medio, porque se enrolla la correa alrededor de él. Y un zurdo que se pone los tefilín en la mano derecha y los ata con la mano izquierda de todos, puede limpiarse con la mano derecha de todos. Y todo esto para limpiarse, pero para sacudir las gotas de agua de los pies está permitido incluso con la mano derecha. Y lo mismo para matar un piojo."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:10
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:10](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/3:10)
@@ -858,9 +804,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 
 הַמֵּטִיל מַיִם מְעֻמָּד וְאִם לֹא יַגְבִּיהַּ הָאַמָּה יִפְּלוּ נִיצוֹצוֹת מֵי רַגְלַיִם הַרְבֵּה עַל רַגְלָיו — מֻתָּר לוֹ לְסַיֵּעַ בַּבֵּיצִים מִלְּמַטָּה לְהַגְבִּיהוֹ. וְאִם נָפְלוּ עַל רַגְלָיו — צָרִיךְ לְשַׁפְשְׁפָם בְּיָדָיו מִיָּד, וְלֹא יֵלֵךְ כָּךְ בֵּין הַבְּרִיּוֹת. אֲבָל לֹא יֹאחַז בָּאַמָּה לְהַגְבִּיהוֹ, שֶׁכָּל הָאוֹחֵז בָּאַמָּה כְּאִלּוּ מֵבִיא מַבּוּל לָעוֹלָם, פֶּן יִתְחַמֵּם וְיוֹצִיא זֶרַע לְבַטָּלָה. אִם לֹא שֶׁאוֹחֵז מֵעֲטָרָה וּלְמַטָּה לְצַד הָאָרֶץ, שֶׁשָּׁם אֵינוֹ מֵבִיא לִידֵי חִמּוּם, אוֹ שֶׁאוֹחֵז בְּמַטְלִית עָבָה שֶׁאֵינָהּ מְחַמֶּמֶת. 
 וּמִי שֶׁהוּא נָשׂוּי, וְאִשְׁתּוֹ עִמּוֹ בָּעִיר וְהִיא טְהוֹרָה — מִן הַדִּין מֻתָּר לוֹ לֶאֱחֹז גַּם מֵעֲטָרָה וּלְמַעְלָה, כִּי מֵאַחַר שֶׁיֵּשׁ לוֹ "פַּת בְּסַלּוֹ" — אֵינוֹ בָּא לִידֵי הִרְהוּר וְחִמּוּם. אַךְ מִדַּת חֲסִידוּת לְהַחֲמִיר. וְגַם מִן הַדִּין לֹא הִתִּירוּ לְנָשׂוּי לֶאֱחֹז אֶלָּא לְהַשְׁתִּין, כְּדֵי שֶׁלֹּא יִפְּלוּ נִיצוֹצוֹת עַל רַגְלָיו, אֲבָל לֹא לְהִתְחַכֵּךְ, אִם לֹא בַּמַּטְלִית עָבָה שֶׁאֵינָהּ מְחַמֶּמֶת כְּלָל:
-
-
-"El que orina de pie y si al no levantar el recipiente suficientemente alto caen muchas gotas de orina sobre sus piernas, se le permite apoyarlo en el suelo para levantarlo. Si cayeron sobre sus piernas, debe sacudirlas con sus manos inmediatamente y no debe caminar así entre la gente. Pero no debe sostener el recipiente para levantarlo, ya que cualquiera que sostenga el recipiente es como si trajera un diluvio al mundo, ya que podría excitarse y derramar semen en vano. A menos que sostenga desde la parte superior hacia abajo, cerca del suelo, donde no causa excitación, o que sostenga una toalla gruesa que no caliente. Si está casado y su esposa está con él en la ciudad y está pura, entonces, por ley, se le permite sostener incluso desde la parte superior, ya que al tener "pan en su canasta" no lo lleva a la tentación o excitación. Sin embargo, es una medida de piedad ser más estricto. Y tampoco, por ley, se permitió a un hombre casado sostener el recipiente excepto para orinar, para que no caigan gotas sobre sus piernas, pero no para frotarse, a menos que sea con una toalla gruesa que no caliente en absoluto."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 3:11
@@ -874,9 +817,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 וְיֵשׁ אוֹמְרִים שֶׁאֲפִלּוּ אֵינוֹ יָכוֹל לְהַעֲמִיד עַצְמוֹ פָּחוֹת הַרְבֵּה מִכְּשִׁעוּר הִלּוּךְ פַּרְסָה — אֵין בּוֹ מִשּׁוּם "בַּל תְּשַׁקְּצוּ", כָּל זְמַן שֶׁאֵינוֹ נִצְרָךְ וּמִתְאַוֶּה הַרְבֵּה (בְּעִנְיָן שֶׁאִלּוּ לֹא הָיָה מַעֲמִיד עַצְמוֹ בְּכֹחַ וּמַגְבִּיר כֹּחַ הַמַּחֲזִיק עַל כֹּחַ הַדּוֹחֶה — הָיָה כֹּחַ הַדּוֹחֶה גּוֹבֵר מֵאֵלָיו עַל כֹּחַ הַמַּחֲזִיק, וְעוֹשֶׂה צְרָכָיו בְּלִי שׁוּם סִיּוּעַ דֹּחַק שֶׁיִּדְחֹק הָאָדָם עַצְמוֹ כְּלָל אֲפִלּוּ מְעַט מִזְּעֵר. אֲבָל אִם כֹּחַ הַדּוֹחֶה לֹא הָיָה גּוֹבֵר כָּל כָּךְ עַל כֹּחַ הַמַּחֲזִיק בְּלִי סִיּוּעַ דֹּחַק שֶׁיִּדְחֹק הָאָדָם עַצְמוֹ מְעַט, נִמְצָא כְּשֶׁמַּעֲמִיד עַל עַצְמוֹ וּמוֹנֵעַ מִלִּדְחֹק — אֵינוֹ נִקְרָא מַשְׁהֶה נְקָבָיו, כִּי אֵינוֹ אֶלָּא "שֵׁב וְאַל תַּעֲשֶׂה", וְאֵין בּוֹ מִשּׁוּם "בַּל תְּשַׁקְּצוּ"):
 
 
-"El que retiene sus excrementos, ya sean sólidos o líquidos, transgrede las palabras de los sabios debido a 'no contaminen sus almas'. Sin embargo, los sabios no establecieron sus palabras en detrimento de la dignidad de la persona, como por ejemplo, hasta que encuentre un lugar decente, o en medio de una oración, incluso durante las bendiciones de la Shemá, como se explicará en las leyes de la Shemá y la oración.
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 4:1
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/4:1](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/4:1)
@@ -888,9 +828,6 @@ Y no deben entrar dos personas juntas, sino que debe sentarse una sola y cerrar 
 וּמִכָּל מָקוֹם, רָאוּי לָחֹש גַּם לַסְּבָרָא הָרִאשׁוֹנָה לְמַעֲשֶׂה, לְחַזֵּר אַחַר מַיִם גַּם לִתְפִלַּת מִנְחָה וְעַרְבִית עַד מִיל, אֲבָל לֹא לְבָרֵךְ, שֶׁסְּפֵק בְּרָכוֹת לְהָקֵל. אַךְ אֵין צָרִיךְ לִטֹּל מִן הַכְּלִי, אֶלָּא יָכוֹל לְשַׁכְשֵׁךְ בְּתוֹכוֹ. וַאֲפִלּוּ אֵינוֹ שָׁלֵם, וַאֲפִלּוּ בַּמַּיִם שֶׁבַּקַּרְקַע, וַאֲפִלּוּ אֵין בָּהֶם רְבִיעִית, וַאֲפִלּוּ מַיִם הַפְּסוּלִים לִנְטִילַת יָדַיִם לַסְּעוּדָה, כִּי מֵאַחַר שֶׁנְּטִילַת יָדַיִם לִתְפִלָּה אֵינָהּ אֶלָּא מִשּׁוּם נִקָּיוֹן — אֵין צָרִיךְ כְּלִי, וְלֹא כֹּחַ נוֹתֵן, וְלֹא מַיִם כְּשֵׁרִים, וְלֹא שְׁאָר דְּבָרִים הַמְעַכְּבִים בִּנְטִילַת יָדַיִם לַסְּעוּדָה. אַךְ צָרִיךְ לִטֹּל עַד הַפֶּרֶק כְּמוֹ לַסְּעוּדָה, דְּהַיְנוּ עַד חִבּוּר הָאֶצְבָּעוֹת לְכַף הַיָּד, לַסְּבָרָא הָרִאשׁוֹנָה שֶׁבְּסוֹף סִימָן קסא. וּכְדֵי לָצֵאת גַּם לַסְּבָרָא הָאַחֲרוֹנָה שָׁם — יִקַּח עוֹד מְעַט מַיִם בְּכַפּוֹ וִישַׁפְשֵׁף כַּפּוֹת הַיָּדַיִם זוֹ בְּזוֹ לְנַקּוֹת, לְקַיֵּם "אֶרְחַץ בְּנִקָּיוֹן כַּפָּי":
 
 
-Leyes de Lavarse las Manos y tiene dos secciones: Los sabios establecieron lavarse las manos con agua cada mañana y recitar la bendición "Al Netilat Yadayim" (Por el lavado de las manos). La razón, según algunas interpretaciones, es para la recitación de la Shemá y la oración matutina, ya que las manos están ocupadas y, por lo general, se ensucian durante el sueño en las partes sucias del cuerpo, como se explicará. Esta práctica se basa en el versículo: "Lavaré con pureza mis manos y circundaré tu altar, oh Señor, para dar gracias con voz".Aunque cuando no se tiene agua, se pueden limpiar las manos con cualquier cosa que limpie, ya que no dice "lavaré con agua" sino "con pureza", como se explicará en el cap 32, de todos modos, es mandamiento buscar agua hasta un cierto límite. Incluso si uno está en el camino, debe retroceder hasta ese límite, como se explicará allí. Y se recita una bendición por este mandamiento, como se recita por todos los mandamientos de las palabras de la Torá. Pero para el estudio de la Torá y la mención de Dios en otras bendiciones, excepto la recitación de la Shemá y la oración, no es necesario buscar agua, sino que basta con limpiar las manos con cualquier cosa que limpie. Por lo tanto, incluso cuando se lava con agua, no recita la bendición.Sin embargo, para la oración de la tarde o la noche, es necesario buscar agua hasta el límite, al igual que para la oración de la mañana, según esta opinión. Y según esta opinión, también se debe recitar la bendición "Al Netilat Yadayim" para la tarde o la noche si las manos no están limpias y necesitan lavarse. Sin embargo, la costumbre actual no es así en todo Israel, ya que solo se bendice "Al Netilat Yadayim" (Por el lavado de las manos) por la mañana, porque así fue la orden de los sabios, lavarse las manos con agua cada mañana y no por la limpieza de las manos para la oración, sino por la razón explicada en el Zohar (parashá Vayeshev) y también mencionada en el Talmud: para eliminar el espíritu de impureza que se posa en las manos, debido a la separación de la santidad del alma del cuerpo durante el sueño, y para santificarse con la santidad del Bendito, mediante el rociado de agua pura del recipiente, como el sacerdote que santifica sus manos del lavatorio, y por eso establecieron la bendición "Aquél que nos santificó...".Y de todos modos, es apropiado seguir también la primera opinión en la práctica, buscando agua hasta un cierto límite también para la oración de la tarde y la noche, pero sin bendecir, ya que en dudas sobre bendiciones se flexibiliza. Sin embargo, no es necesario tomar del recipiente, sino que se puede agitar dentro. E incluso si no está lleno, e incluso en el agua de la tierra, e incluso si no hay un cuarto de log (medida de volumen), e incluso con agua impura para lavarse las manos antes de comer, ya que dado que el lavado de manos para la oración es solo por limpieza, no se necesita un recipiente, ni una fuerza específica, ni agua pura, ni otras cosas que impidan el lavado de manos antes de comer. Sin embargo, es necesario lavar hasta la muñeca, como antes de comer, es decir, hasta la unión de los dedos con la palma de la mano, según la primera opinión al final del código 161. Y para cumplir también con la segunda opinión allí, se tomará un poco más de agua en la mano y se frotarán las palmas de las manos una contra otra para limpiar, cumpliendo así "Lavaré con pureza mis manos".
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim, Second Edition 4:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/4:2](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim,_Second%20Edition/r/4:2)
@@ -899,9 +836,6 @@ Leyes de Lavarse las Manos y tiene dos secciones: Los sabios establecieron lavar
 וְגַם בַּתַּלְמוּד הִזְהִירוּ עַל רוּחַ הַטֻּמְאָה זוֹ שֶׁשּׁוֹרָה עַל הַיָּדַיִם, וְאָמְרוּ שֶׁאֵינָהּ עוֹבֶרֶת לְגַמְרֵי עַד שֶׁיִּטֹּל שָׁלֹשׁ פְּעָמִים, בְּסֵרוּגִין. וְגַם הִזְהִירוּ מְאֹד, שֶׁלֹּא לִגַּע בַּיָּד קֹדֶם נְטִילָה: לֹא לָעַיִן, וְלֹא לָאֹזֶן, וְלֹא לַחֹטֶם, וְלֹא לַפֶּה, וְלֹא לְפִי הַטַּבַּעַת, וְלֹא לִמְקוֹם הַקָּזַת דָּם, וְלֹא לָאַמָּה, כְּגוֹן מֵעֲטָרָה וּלְמַטָּה אוֹ לְצֹרֶךְ זִוּוּג, וְלֹא לַמַּיִם שֶׁבַּגִּיגִית הַמּוּכָנִים לִנְטִילַת יָדַיִם לְכָל בְּנֵי בֵּיתוֹ, שֶׁלֹּא יְטַמְּאֵם בְּיָדָיו. וְכֵן יִזָּהֵר מְאֹד בִּשְׁעַת נְטִילַת יָדָיו מֵהַכְּלִי, שֶׁלֹּא יִגַּע בַּמַּיִם תּוֹךְ הַכְּלִי וִיטַמְּאֵם, כִּי אֵין הַמַּיִם מְטַהֲרִים הַיָּדַיִם אֶלָּא בִּשְׁפִיכָה. וְכָל שֶׁכֵּן שֶׁצָּרִיךְ לִזָּהֵר מְאֹד, שֶׁלֹּא לִגַּע קֹדֶם נְטִילָה בְּשׁוּם מַאֲכָל אוֹ מַשְׁקֶה, שֶׁלֹּא לְטַמְּאָם. וְצָרִיךְ לְהַזְהִיר הַנָּשִׁים עַל זֶה בְּיוֹתֵר, כִּי רֹב תִּקּוּן הַמַּאֲכָלִים הוּא עַל יָדָן. 
 אֲבָל לִנְגִיעַת הַנָּכְרִים — אֵין לָחֹש, כִּי רוּחַ טֻמְאָה זוֹ אֵינָהּ מִתְאַוָּה לִשְׁרוֹת אֶלָּא בִּכְלִי שֶׁל קֹדֶשׁ, בִּמְקוֹם קְדֻשָּׁה שֶׁנִּסְתַּלְּקָה מִשָּׁם, שֶׁהֵם גּוּפוֹת יִשְׂרָאֵל, כְּשֶׁהֵם יְשֵׁנִים וְנִשְׁמָתָם הַקְּדוֹשָׁה מִסְתַּלֶּקֶת מִגּוּפָם, וַאֲזַי רוּחַ הַטֻּמְאָה שׁוֹרָה עַל גּוּפָם, וּכְשֶׁהַנְּשָׁמָה חוֹזֶרֶת לַגּוּף — מִסְתַּלֶּקֶת רוּחַ הַטֻּמְאָה מִכָּל הַגּוּף, וְנִשְׁאֶרֶת עַל הַיָּדַיִם בִּלְבַד. 
 וּמִטַּעַם זֶה נָהֲגוּ לְהָקֵל בִּנְגִיעַת הַקְּטַנִּים שֶׁלֹּא הִגִּיעוּ לְחִנּוּךְ, לְפִי שֶׁגְּמַר וְעִקַּר כְּנִיסַת נֶפֶשׁ הַקְּדֻשָּׁה בָּאָדָם, הוּא בִּשְׁלֹשׁ עֶשְׂרֵה שָׁנִים וְיוֹם אֶחָד לַזָּכָר, וּשְׁתֵּים עֶשְׂרֵה לַנְּקֵבָה, שֶׁלָּכֵן נִתְחַיְּבוּ אָז בְּמִצְוֹת מִן הַתּוֹרָה, וְנַעֲשׂוּ בְּנֵי עֳנָשִׁים. וּתְחִלַּת כְּנִיסַת נֶפֶשׁ זוֹ הַקְּדוֹשָׁה הִיא בְּחִנּוּךְ לְתוֹרָה וּלְמִצְוֹת, שֶׁחִיְּבוּ חֲכָמִים לְחַנֵּךְ (גַּם בְּמִצְוַת מִילָה. וְלָכֵן, הַנִּזְהָר מִנְּגִיעַת הַקָּטָן מִיּוֹם הַמִּילָה וְאֵילָךְ — קָדוֹשׁ יֵאָמֶר לוֹ):
-
-
-Y también en el Talmud se advirtió sobre este espíritu de impureza que se posa en las manos, y dijeron que no se va completamente hasta lavarse tres veces, alternando. Y también advirtieron enérgicamente de no tocar con la mano antes de lavarse: ni al ojo, ni al oído, ni a la nariz, ni a la boca, ni al ano, ni al lugar de la sangría, ni al recipiente, como desde la parte superior hacia abajo o para fines de coito, ni al agua del recipiente preparada para lavarse las manos de todos los miembros de la casa, para no contaminarla con sus manos. Y también debe tener mucho cuidado al lavarse las manos del recipiente, para no tocar el agua dentro del recipiente y contaminarla, ya que el agua no purifica las manos sino al derramarse. Y mucho más debe tener cuidado de no tocar ningún alimento o bebida antes de lavarse, para no contaminarlos. Y es necesario advertir a las mujeres sobre esto en mayor medida, ya que la mayoría de la preparación de los alimentos está en sus manos.
 
 
 
@@ -916,18 +850,12 @@ Y también en el Talmud se advirtió sobre este espíritu de impureza que se pos
 יִתְגַּבֵּר כָּאֲרִי לַעֲמֹד בַּבֹּקֶר לַעֲבוֹדַת בּוֹרְאוֹ יִתְבָּרֵךְ, שֶׁלְּכָךְ נִבְרָא, וּלְכָךְ מַחֲזִיר לוֹ נִשְׁמָתוֹ. וְאַף אִם יְסִיתֶנּוּ יִצְרוֹ לֵאמֹר: עֲדַיִן לֹא שָׂבַעְתָּ מִשְּׁנָתֶךָ — יִתְגַּבֵּר עָלָיו לָקוּם, שֶׁיְּהֵא הוּא מְעוֹרֵר הַשַּׁחַר. וְיַחֲשֹׁב בְּלִבּוֹ לִפְנֵי מִי הוּא שׁוֹכֵב, וְיֵדַע שֶׁמֶּלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ־בָּרוּךְ־הוּא חוֹפֵף עָלָיו, שֶׁנֶּאֱמַר: "הֲלוֹא אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ אֲנִי מָלֵא נְאֻם ה'", וְאִלּוּ הָיָה שׁוֹכֵב לִפְנֵי מֶלֶךְ בָּשָׂר וָדָם שֶׁעוֹמֵד עָלָיו הָיָה מִתְחַיֵּב בְּנַפְשׁוֹ — קַל וָחֹמֶר לִפְנֵי מֶלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ־בָּרוּךְ־הוּא. וְלָכֵן יָקוּם מִיָּד בִּזְרִיזוּת לַעֲבוֹדַת בּוֹרְאוֹ יִתְבָּרֵךְ וְיִתְעַלֶּה. וְאַל יֹאמַר: הִנְנִי שׁוֹכֵב בְּמִטָּתִי וְאֶלְמֹד — אֶלָּא יַעֲמֹד וְיִלְבּשׁ מַלְבּוּשָׁיו, מִשּׁוּם שֶׁנֶּאֱמַר: "הִכּוֹן לִקְרַאת אֱלֹהֶיךָ יִשְׂרָאֵל":
 
 
-Leyes sobre el despertar matutino y tiene 19 secciones: Debes esforzarte como un león para levantarte por la mañana para servir a tu Creador, bendito sea, para lo cual fuiste creado y para lo cual Él te devuelve tu alma. E incluso si tu impulso te incita a decir: "Todavía no te has saciado de tu sueño", debes esforzarte por levantarte, para que seas tú quien despierte al amanecer. Y debes pensar en tu corazón ante quién estás acostado, y saber que el Rey de Reyes, el Santo, bendito sea, está sobre ti, como está escrito: "¿No lleno yo los cielos y la tierra? declara el Señor". Si estuvieras acostado ante un rey de carne y hueso que estuviera sobre ti, estarías en peligro de muerte, ¡cuánto más ante el Rey de Reyes, el Santo, bendito sea! Por lo tanto, levántate inmediatamente con rapidez para servir a tu Creador, bendito sea, y elevarte. Y no digas: "Estoy acostado en mi cama y estudiaré", sino que levántate y vístete, ya que está escrito: "Prepárate para encontrarte con Eloheka(Títulode Hashem), Israel".
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:2](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:2)
 
 
 וְכֵן יַחְשֹׁב בְּכָל עֲסָקָיו וְעִנְיָנָיו, כִּי אֵין יְשִׁיבַת הָאָדָם וּתְנוּעוֹתָיו וַעֲסָקָיו וְהוּא לְבַדּוֹ בְּבֵיתוֹ כִּישִׁיבָתוֹ וּתְנוּעוֹתָיו וְהוּא לִפְנֵי מֶלֶךְ גָּדוֹל, וְאֵין דִּבּוּרוֹ וְהַרְחָבַת פִּיו כִּרְצוֹנוֹ וְהוּא עִם אַנְשֵׁי בֵּיתוֹ וּקְרוֹבָיו כְּדִבּוּרוֹ בְּמוֹשַׁב הַמֶּלֶךְ. כָּל שֶׁכֵּן כְּשֶׁיָּשִׂים הָאָדָם אֶל לִבּוֹ, שֶׁהַמֶּלֶךְ הַגָּדוֹל, מֶלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ־בָּרוּךְ־הוּא, אֲשֶׁר "מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ", עוֹמֵד עָלָיו וְרוֹאֶה בְּמַעֲשָׂיו, כְּמוֹ שֶׁכָּתוּב: "אִם יִסָּתֵר אִישׁ בַּמִּסְתָּרִים וַאֲנִי לֹא אֶרְאֶנּוּ נְאֻם ה'" — מִיָּד יַגִּיעַ אֵלָיו הַיִּרְאָה וְהַהַכְנָעָה מִפַּחַד הַבּוֹרֵא יִתְבָּרֵךְ, וְיֵבוֹשׁ מִמֶּנּוּ תָּמִיד:
-
-
-Y así debe pensar en todos sus asuntos y ocupaciones, que la permanencia del hombre, sus movimientos y sus ocupaciones, y él solo en su casa, no son como su permanencia, sus movimientos y él solo ante un gran rey, y su habla y la apertura de su boca no son como a su antojo cuando está con los miembros de su casa y sus parientes, como su habla en la corte del rey. Mucho más cuando el hombre pone en su corazón que el Gran Rey, el Rey de Reyes, el Santo, bendito sea, cuyo "honor llena toda la tierra", está sobre él y ve sus acciones, como está escrito: "Si un hombre se esconde en lugares secretos y yo no lo veo, declara el Señor" - inmediatamente le llegará el temor y la humildad por el miedo al Creador, bendito sea, y se avergonzará de Él siempre.
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:3
@@ -938,18 +866,12 @@ Y así debe pensar en todos sus asuntos y ocupaciones, que la permanencia del ho
 וְלֹא יִתְבַּיֵּשׁ מִפְּנֵי בְּנֵי אָדָם הַמַּלְעִיגִים עָלָיו בַּעֲבוֹדַת בּוֹרְאוֹ יִתְבָּרֵךְ. וּמִכָּל מָקוֹם, לֹא יַעֲנֶה דִּבְרֵי עַזּוּת כְּנֶגֶד הַמַּלְעִיגִים, שֶׁלֹּא יִקְנֶה קִנְיָן בְּנַפְשׁוֹ לִהְיוֹת עַז פָּנִים אֲפִלּוּ שֶׁלֹּא בִּמְקוֹם עֲבוֹדָתוֹ יִתְבָּרֵךְ:
 
 
-Y no se avergonzará por los hombres que se burlan de él por servir a su Creador, bendito sea. Y de todos modos, no responderá palabras de arrogancia contra los burladores, para no adquirir una propiedad en su alma de ser descarado, incluso si no es en el lugar de su servicio, bendito sea.
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:4
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:4](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:4)
 
 
 וְאִם אֵינוֹ יָכוֹל לְהַשְׁכִּים קֹדֶם אוֹר הַבֹּקֶר — מִכָּל מָקוֹם לֹא יְאַחֵר זְמַן הַתְּפִלָּה שֶׁהַצִּבּוּר מִתְפַּלְלִין:
-
-
-"Y si no puede despertarse antes del amanecer, de todas maneras no debe retrasar el tiempo de la oración en el que la congregación ora."Traducción IA corregido por חיים יואל בן אברהם *
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:5
@@ -961,18 +883,12 @@ Y no se avergonzará por los hombres que se burlan de él por servir a su Creado
 אֲבָל אָסוּר לְהוֹצִיא דִּבְרֵי תּוֹרָה מִפִּיו אִם לֹא נָטַל יָדָיו עֲדַיִן, מִפְּנֵי שֶׁבַּתֵּבוֹת עַצְמָן יֵשׁ בָּהֶן קְדֻשָּׁה. אֲבָל מֻתָּר לְהַרְהֵר בְּדִבְרֵי תּוֹרָה בְּיָדַיִם מְטֻנָּפוֹת:
 
 
-"Es bueno decir inmediatamente al despertar de su sueño: 'Agradezco ante Ti, Rey Vivo y Existente, que me has devuelto mi alma con misericordia, grande es Tu fidelidad'. Y no se necesita para esto lavarse las manos, aunque las manos estén sucias, porque no hay santidad en las palabras de esta fórmula, ya que no contiene ningún nombre (ver código 55) de los nombres que no se borran. Pero está prohibido sacar palabras de la Torá de su boca si no se ha lavado las manos todavía, porque en las propias palabras hay santidad. Sin embargo, está permitido reflexionar sobre las palabras de la Torá con las manos sucias".
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:6
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:6](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:6)
 
 
 הַנֵּעוֹר מִשְּׁנָתוֹ וְעָמַד תֵּכֶף וּמִיָּד עַל רַגְלָיו — הוּא קָרוֹב לְמִיתָה יוֹתֵר מִן הַחַיִּים, אֶלָּא יִשְׁהֶה מְעַט קֹדֶם שֶׁיַּעֲמֹד:
-
-
-"El que se despierta de su sueño y se pone de pie inmediatamente, está más cerca de la muerte que de la vida, sino que debe esperar un poco antes de ponerse de pie."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:7
@@ -983,18 +899,12 @@ Y no se avergonzará por los hombres que se burlan de él por servir a su Creado
 אַף־עַל־פִּי שֶׁמִּדִּין הַתַּלְמוּד אֵין צָרִיךְ לִטֹּל יָדָיו תֵּכֶף וּמִיָּד כְּשֶׁנֵּעוֹר מִשְּׁנָתוֹ, אֶלָּא רַשַּׁאי לְהַלֵּךְ בֵּינְתַיִם, וְכֵן מֻתָּר מִדִּין הַתַּלְמוּד לִגַּע בְּמַלְבּוּשָׁיו קֹדֶם נְטִילַת יָדַיִם — מִכָּל מָקוֹם חַכְמֵי הַזֹּהַר הִזְהִירוּ מְאֹד שֶׁלֹּא לֵילֵךְ אֲפִלּוּ אַרְבַּע אַמּוֹת קֹדֶם נְטִילַת יָדַיִם שַׁחֲרִית, וְכֵן הִזְהִירוּ שֶׁלֹּא לִגַּע בְּמַלְבּוּשָׁיו קֹדֶם נְטִילַת יָדַיִם. וְכָל יְרֵא שָׁמַיִם יַחֲמִיר לְעַצְמוֹ כְּדִבְרֵי הַזֹּהַר. וְכָל מְדַקְדֵּק בְּמַעֲשָׂיו יִזָּהֵר שֶׁמִּיָּד שֶׁנֵּעוֹר מִשְּׁנָתוֹ יִטֹּל יָדָיו אַף־עַל־פִּי שֶׁנִּשְׁאַר מֻשְׁכָּב, וּבָזֶה יִנָּצֵל מֵהוֹצָאַת שִׁכְבַת זֶרַע לְבַטָּלָה:
 
 
-Traducción: חיים יואל בן אברהם "Aunque según la ley talmúdica no es obligatorio lavarse las manos inmediatamente al despertar del sueño, sino que se permite caminar un poco y tocar la ropa antes de lavarse, los sabios del Zohar advirtieron enérgicamente contra caminar ni siquiera cuatro codos antes de lavarse las manos por la mañana, y también advirtieron contra tocar la ropa antes de lavarse las manos. Todo temeroso de Dios se impondrá una norma más estricta siguiendo las palabras del Zohar. Y todo aquel que sea meticuloso en sus acciones tendrá cuidado de lavarse las manos inmediatamente al despertar, incluso si permanece acostado, y de esta manera evitará la pérdida involuntaria de semen."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:8
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:8](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:8)
 
 
 טוֹב לְהַשְׁכִּים קֹדֶם אוֹר הַבֹּקֶר, לְהִתְחַנֵּן לִפְנֵי בּוֹרְאוֹ. וְטוֹב שֶׁיִּתְחַנֵּן בְּשָׁעוֹת שֶׁמִּשְׁתַּנּוֹת הַמִּשְׁמָרוֹת, שֶׁהֵן: לְסוֹף שְׁלִישׁ הַלַּיְלָה, וּלְסוֹף שְׁנֵי שְׁלִישֵׁי הַלַּיְלָה, וְלִבְסוֹף הַלַּיְלָה, שֶׁבְּאֵלּוּ הַזְּמַנִּים הַקָּדוֹשׁ־בָּרוּךְ־הוּא זוֹכֵר לְחֻרְבַּן בֵּית הַמִּקְדָּשׁ וכו', לָכֵן הַתְּפִלָּה שֶׁיִּתְפַּלֵּל הָאָדָם בְּאוֹתָהּ שָׁעָה עַל הַחֻרְבָּן וְהַגָּלוּת — רְצוּיָה וּקְרוֹבָה לְהִתְקַבֵּל. לָכֵן רָאוּי לְכָל יְרֵא שָׁמַיִם שֶׁיְּהֵא מֵצֵר וְדוֹאֵג בְּאוֹתָהּ שָׁעָה וְלִשְׁפֹּךְ תַּחֲנוּנִים עַל חֻרְבַּן בֵּית הַמִּקְדָּשׁ, כְּמוֹ שֶׁכָּתוּב: "קוּמִי רֹנִּי בַלַּיְלָה לְרֹאשׁ אַשְׁמֻרוֹת". וּמִכָּל מָקוֹם הַתּוֹרָה וְהַתְּפִלָּה צָרִיךְ לִהְיוֹת בְּשִׂמְחָה, כְּמוֹ שֶׁכָּתוּב: "עִבְדוּ אֶת ה' בְּשִׂמְחָה". וְיֵשׁ לַעֲסֹק בַּתּוֹרָה שֶׁבְּעַל פֶּה. וְטוֹב לְחַבֵּר יוֹם וָלַיְלָה בְּתוֹרָה אוֹ בִּתְפִלָּה, הֵן בַּבֹּקֶר הֵן בָּעֶרֶב:
-
-
-Traducción: חיים יואל בן אברהם "Es bueno levantarse antes del amanecer para suplicar a su Creador. Y es bueno que uno suplique en las horas en que cambian las guardias, que son: al final del primer tercio de la noche, al final de los dos tercios de la noche y al final de la noche, ya que en estos momentos el Santo, Bendito Sea, recuerda la destrucción del Templo, etc. Por lo tanto, la plegaria que el hombre ofrece en ese momento por la destrucción y el exilio es deseable y cercana a ser aceptada. Por lo tanto, es apropiado que todo temeroso de Dios se aflija y se preocupe en ese momento y derrame súplicas por la destrucción del Templo, como está escrito: "Levántate, canta en la noche al comienzo de las vigilias". Y a pesar de todo, la Torá y la oración deben ser con alegría, como está escrito: "Sirvan al Señor con alegría". Y uno debe ocuparse de la Torá oral. Y es bueno conectar el día y la noche con la Torá o con la oración, tanto por la mañana como por la noche."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:9
@@ -1005,18 +915,12 @@ Traducción: חיים יואל בן אברהם "Es bueno levantarse antes del am
 טוֹב מְעַט תַּחֲנוּנִים בְּכַוָּנָה — מֵהַרְבּוֹת שֶׁלֹּא בְּכַוָּנָה. וְכֵן בְּתַלְמוּד תּוֹרָה. וּמִי שֶׁיֵּשׁ לוֹ לֵב לְהָבִין לִלְמֹד — טוֹב לוֹ לִלְמֹד מִלְּהַרְבּוֹת בְּתַחֲנוּנִים, כִּי תַּלְמוּד תּוֹרָה גָּדוֹל מֵעִיּוּן תְּפִלָּה:
 
 
-Traducción:חיים יואל בן אברהם "Es mejor una pequeña cantidad de súplicas hechas con intención que muchas hechas sin intención. Lo mismo aplica para el estudio de la Torá. Y aquel que tiene un corazón para entender y aprender, es mejor que se dedique más al estudio que a multiplicar las súplicas, ya que el estudio de la Torá es superior a la profundización en la oración."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:10
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:10](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:10)
 
 
 טוֹב לוֹמַר בְּכָל יוֹם פָּרָשַׁת הָעֲקֵדָה, כְּדֵי לִזְכֹּר זְכוּת הָאָבוֹת לִפְנֵי הַקָּדוֹשׁ־בָּרוּךְ־הוּא, וְגַם כְּדֵי לְהַכְנִיעַ יִצְרוֹ לַעֲבֹדַ[ת] הַשֵּׁם יִתְבָּרֵךְ כְּמוֹ שֶׁמָּסַר יִצְחָק נַפְשׁוֹ; וּפָרָשַׁת הַמָּן, כְּדֵי שֶׁיַּאֲמִין שֶׁכָּל מְזוֹנוֹתָיו בָּאִין לוֹ בְּהַשְׁגָּחָה, שֶׁכֵּן הָיָה בַּמָּן שֶׁהִשְׁגִּיחַ הַקָּדוֹשׁ־בָּרוּךְ־ הוּא לָתֵת לְכָל אֶחָד "עֹמֶר לַגֻּלְגֹּלֶת" לְכָל נַפְשׁוֹת בֵּיתוֹ, כְּמוֹ שֶׁכָּתוּב: "וַיָּמֹדּוּ בָעֹמֶר וְלֹא הֶעְדִּיף הַמַּרְבֶּה וְהַמַּמְעִיט לֹא הֶחְסִיר"; וַעֲשֶׂרֶת הַדִּבְּרוֹת, שֶׁעַל יְדֵי כֵּן יִזְכֹּר מַעֲמַד הַר סִינַי בְּכָל יוֹם וְתִתְחַזֵּק אֱמוּנָתוֹ. וּבִקְּשׁוּ חֲכָמִים לִקְבֹּעַ עֲשֶׂרֶת הַדִּבְּרוֹת בִּקְרִיאַת שְׁמַע, וּבִטְּלוּם מִפְּנֵי הַמִּינִים, שֶׁלֹּא יֹאמְרוּ לְעַמֵּי הָאָרֶץ שֶׁאֵין שְׁאָר תּוֹרָה אֱמֶת, וְתֵדְעוּ שֶׁאֵין קוֹרִין אֶלָּא מַה שֶּׁאָמַר הַקָּדוֹשׁ־בָּרוּךְ־הוּא וְשָׁמְעוּ מִפִּיו בְּסִינַי. לְפִיכָךְ אָסוּר לְאָמְרָם בְּצִבּוּר דֶּרֶךְ קְבִיעוּת בְּכָל יוֹם, אֲפִלּוּ שֶׁלֹּא בְּתוֹךְ בִּרְכוֹת קְרִיאַת שְׁמַע אֶלָּא קֹדֶם "בָּרוּךְ שֶׁאָמַר", רַק כָּל יָחִיד מֻתָּר לִקְרוֹתָם לְעַצְמוֹ. וְלָכֵן אֵין נוֹהֲגִים גַּם כֵּן לְכָתְבָם עַל קוּנְטְרֵס מְיֻחָד לַצִּבּוּר, מִפְּנֵי הַמִּינִים:
-
-
-Es bueno recitar diariamente la porción de la Akeidah (el sacrificio de Isaac) para recordar la virtud de los patriarcas ante el Santo, Bendito Sea, y también para someter el propio deseo a servir a Dios, Bendito Sea, como Isaac ofreció su vida; y la porción del maná, para creer que todo sustento proviene de la Divina Providencia, ya que el maná fue un ejemplo de cómo el Santo, Bendito Sea, proveyó para cada uno "un omer por cabeza" para todas las almas de su casa, como está escrito: "Y midieron por el omer, y el que recogía mucho no tenía de sobra, y el que recogía poco no le faltaba"; y los Diez Mandamientos, para recordar diariamente el Monte Sinaí y fortalecer la fe. Los sabios intentaron establecer la recitación de los Diez Mandamientos dentro de la Amidá, pero lo eliminaron debido a los herejes, para que no pudieran decir a los gentiles que el resto de la Torá no es verdadera, y para que sepan que solo se recita lo que el Santo, Bendito Sea, dijo y escuchamos de Su boca en el Sinaí. Por lo tanto, está prohibido recitarlos en público de manera regular todos los días, incluso si no es dentro de las bendiciones de la Amidá sino antes de "Bendito sea el que dijo", sino que cada individuo puede recitarlos para sí mismo. Por lo tanto, tampoco es costumbre escribirlos en un folleto separado para la congregación, debido a los herejes.
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:11
@@ -1027,18 +931,12 @@ Es bueno recitar diariamente la porción de la Akeidah (el sacrificio de Isaac) 
 אָמְרוּ חֲכָמִים: כָּל הָעוֹסֵק בְּתוֹרַת עוֹלָה — כְּאִלּוּ הִקְרִיב עוֹלָה, וְכָל הָעוֹסֵק בְּתוֹרַת חַטָּאת — כְּאִלּוּ הִקְרִיב חַטָּאת. לְפִיכָךְ, טוֹב לוֹמַר בְּכָל יוֹם פָּרָשַׁת הָעוֹלָה , וּמִנְחָה, וּשְׁלָמִים, וְתוֹדָה, וְחַטָּאת, וְאָשָׁם וַדַּאי, וְאָשָׁם תָּלוּי, וְקָרְבָּן עוֹלֶה וְיוֹרֵד, דְּהַיְנוּ פָּרָשַׁת "וְשָׁמְעָה קוֹל אָלָה וגו'". וּלְפִי שֶׁכָּל קָרְבָּן הַבָּא בִּנְדָבָה טָעוּן נְסָכִים, לְפִיכָךְ אַחַר עוֹלָה וּשְׁלָמִים וְתוֹדָה — יֹאמַר פָּרָשַׁת נְסָכִים, אֲבָל חַטָּאת וְאָשָׁם אֵין טְעוּנִים נְסָכִים:
 
 
-"Traducción:חיים יואלבן אברהם "Dijeron los sabios: ‘Todo aquel que se ocupa de la Torá de la ofrenda (olah) es como si hubiera ofrecido una ofrenda, y todo aquel que se ocupa de la Torá del pecado (chatat) es como si hubiera ofrecido un pecado’. Por lo tanto, es bueno decir cada día la porción de la ofrenda, de la ofrenda vegetal (mincha), de las ofrendas pacíficas (shlamim), de la ofrenda por agradecimiento (todah), del pecado, de la culpa cierta, de la culpa dudosa, y de la ofrenda que sube y baja, es decir, la porción de ‘Y oirá la voz de la maldición...’. Y debido a que toda ofrenda que se trae voluntariamente requiere una libación, por lo tanto, después de la ofrenda, de las ofrendas pacíficas y de la ofrenda por agradecimiento, se dirá la porción de las libaciones, pero el pecado y la culpa no requieren libaciones."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:12
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:12](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:12)
 
 
 אִם יוֹדֵעַ שֶׁנִּתְחַיֵּב חַטָּאת — יֹאמַר תְּחִלָּה פָּרָשַׁת חַטָּאת וְאַחַר־כָּךְ פָּרָשַׁת עוֹלָה, מִפְּנֵי שֶׁהַחַטָּאת מְכַפֶּרֶת לְגַמְרֵי עַל אוֹתוֹ עָוֹן שֶׁהִיא בָּאָה עָלָיו, וְהָעוֹלָה הוּא דּוֹרוֹן, וְיֵשׁ לְהַקְדִּים הַכַּפָּרָה קֹדֶם הַדּוֹרוֹן, שֶׁקֹּדֶם שֶׁיִּתְרַצֶּה אֶל הַמֶּלֶךְ — לֹא יְקַבֵּל הַדּוֹרוֹן:
-
-
-"Si sabe que está obligado a una ofrenda por el pecado, dirá primero la porción de la ofrenda por el pecado y después la porción de la ofrenda (olah), porque la ofrenda por el pecado expía completamente el pecado por el cual se ofrece, y la ofrenda es un regalo, y se debe anteponer la expiación al regalo, ya que antes de reconciliarse con el rey, no aceptará el regalo."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:13
@@ -1049,18 +947,12 @@ Es bueno recitar diariamente la porción de la Akeidah (el sacrificio de Isaac) 
 פָּרָשַׁת הַקָּרְבָּנוֹת — לֹא יֹאמַר אֶלָּא בַּיּוֹם, לְפִי שֶׁאֵין מַקְרִיבִין קָרְבָּן בַּלַּיְלָה. אֲבָל פָּרָשַׁת הַכִּיּוֹר וּפָרָשַׁת תְּרוּמַת הַדֶּשֶׁן כֵּיוָן שֶׁהָיוּ נַעֲשִׂים בַּלַּיְלָה — יָכוֹל לְאָמְרָם קֹדֶם אוֹר הַיּוֹם:
 
 
-"La porción de las ofrendas - no se dirá sino de día, pues no se ofrecían ofrendas de noche. Pero la porción del lavatorio y la porción de la elevación de la ceniza, puesto que se realizaban de noche, puede decirse antes de que amanezca."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:14
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:14](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:14)
 
 
 צָרִיךְ לוֹמַר פָּרָשַׁת הַקָּרְבָּנוֹת מְעֻמָּד, וְכֵן "מִזְמוֹר לְתוֹדָה" — דֻּגְמַת הַקְרָבָתָן שֶׁהָיְתָה מְעֻמָּד:
-
-
-"Es necesario decir la porción de las ofrendas de pie, y también el 'Salmo de Acción de Gracias' - siguiendo el modelo de la ofrenda que se hacía de pie."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:15
@@ -1073,18 +965,12 @@ Es bueno recitar diariamente la porción de la Akeidah (el sacrificio de Isaac) 
 אֲבָל אַחַר פָּרָשַׁת חַטָּאת — לֹא יֹאמַר כֵּן, לְפִי שֶׁאִם אֵין הוּא יוֹדֵעַ בְּבֵרוּר שֶׁעָבַר עֲבֵרָה שֶׁחַיָּבִין עָלֶיהָ חַטָּאת — אֵינוֹ יָכוֹל לְהָבִיא קָרְבָּן, אַף־עַל־פִּי שֶׁבֶּאֱמֶת עָבַר עֲבֵרָה שֶׁחַיָּבִין עָלֶיהָ חַטָּאת, וְאִם הֵבִיא — אֵין מִתְכַּפֵּר לוֹ, אֶלָּא אִם כֵּן הָיְתָה לוֹ תְּחִלָּה יְדִיעָה בְּרוּרָה שֶׁחָטָא, שֶׁנֶּאֱמַר: "אוֹ הוֹדַע אֵלָיו חַטָּאתוֹ". וְיֵשׁ נוֹהֲגִין לוֹמַר גַּם אַחַר פָּרָשַׁת חַטָּאת: "אִם נִתְחַיַּבְתִּי כו'", כִּי שֶׁמָּא נוֹדַע לוֹ שֶׁחָטָא וְחָזַר וְשָׁכַח:
 
 
-"Cuando termine la porción de la ofrenda (olah), dirá: 'Que sea tu voluntad, que esto sea considerado y aceptado ante ti como si hubiera ofrecido una ofrenda'. Y así dirá después de la porción de la ofrenda vegetal (mincha), de las ofrendas pacíficas (shlamim) y de la ofrenda por agradecimiento (todah), porque se ofrecen voluntariamente, incluso si no se está obligado a ellas. Pero no dirá así después de la porción del pecado (chatat), de la culpa cierta y dudosa, y de la ofrenda que sube y baja, porque tal vez no esté obligado a ellas, y esto sería como ofrecer algo común en el santuario, ya que no se ofrecen voluntariamente. Sin embargo, después de la porción de la culpa cierta y dudosa, dirá: 'Si estoy obligado a una culpa cierta o dudosa, que sea tu voluntad que esto sea considerado...', ya que ahora, si no está obligado a ellas, su lectura no es considerada como una ofrenda en absoluto, sino como la lectura de la Torá. Pero después de la porción del pecado, no dirá así, porque si no sabe con certeza que ha cometido una transgresión por la cual se requiere un pecado, no puede traer una ofrenda, aunque en realidad haya cometido una transgresión por la cual se requiere un pecado, y si la trajo, no se le expía, a menos que al principio tuviera un conocimiento claro de que había pecado, como está dicho: "O se le haya revelado su pecado". Y algunos tienen la costumbre de decir también después de la porción del pecado: 'Si estoy obligado...', porque tal vez se dio cuenta de que había pecado y luego lo olvidó."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:16
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:16](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:16)
 
 
 בְּשַׁבָּת וְיוֹם טוֹב — לֹא יֹאמַר "יְהִי רָצוֹן מִלְּפָנֶיךָ שֶׁיְּהֵא זֶה כו'", לְפִי שֶׁאֵין קָרְבְּנוֹת הַיָּחִיד קְרֵבִים בְּשַׁבָּת וְיוֹם טוֹב, אֲבָל הַפָּרָשִׁיּוֹת אֵין הֶפְסֵד לְאָמְרָן כְּקוֹרֵא בַּתּוֹרָה. וּמִכָּל מָקוֹם אִם אֵינוֹ עַם הָאָרֶץ — מוּטָב שֶׁיַּעֲסֹק בְּפָרָשַׁת הַיּוֹם:
-
-
-"En Shabat y Yom Tov (días festivos), no se dirá 'Que sea tu voluntad que esto sea...', ya que no se ofrecen sacrificios individuales en Shabat y Yom Tov, pero no hay ningún perjuicio en recitar las porciones como si estuviera leyendo la Torá. Sin embargo, si no es un am ha'aretz (ignorante de la Torá), es preferible que se ocupe de la porción del día."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 1:17
@@ -1095,9 +981,6 @@ Es bueno recitar diariamente la porción de la Akeidah (el sacrificio de Isaac) 
 בְּעֶרֶב הַפֶּסַח וּבְחֹל הַמּוֹעֵד שֶׁל פֶּסַח וּבְעֶרֶב יוֹם הַכִּפּוּרִים — לֹא יֹאמַר פָּרָשַׁת תּוֹדָה, מִפְּנֵי שֶׁלֹּא הָיְתָה תּוֹדָה קְרֵבָה בַּיָּמִים הָהֵם, כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן תכט וְתרד:
 
 
-"En la víspera de Pésaj, durante los días intermedios de Pésaj y en la víspera de Yom Kipur, no se dirá la porción de la ofrenda de agradecimiento, debido a que la ofrenda de agradecimiento no se ofrecía en esos días, como se explicará en los capítulos [סימן] 329 y 340."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:18
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:18](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:18)
@@ -1106,18 +989,12 @@ Es bueno recitar diariamente la porción de la Akeidah (el sacrificio de Isaac) 
 טוֹב לוֹמַר עִם הַקָּרְבָּנוֹת פָּסוּק: "וְשָׁחַט אֹתוֹ עַל יֶרֶךְ הַמִּזְבֵּחַ צָפֹנָה וגו'", מִפְּנֵי שֶׁיֵּשׁ בַּמִּדְרָשׁ: אָמַר הַקָּדוֹשׁ־בָּרוּךְ־הוּא מֵעִיד אֲנִי עָלַי שָׁמַיִם וָאָרֶץ, בְּשָׁעָה שֶׁקּוֹרִין מִקְרָא זֶה "צָפוֹנָה לִפְנֵי ה'" — אֲנִי זוֹכֵר עֲקֵדַת יִצְחָק בֶּן אַבְרָהָם:
 
 
-"Es bueno decir con las porciones de las ofrendas el versículo: 'Y lo degollará sobre el costado norte del altar, etc.', porque hay un midrash que dice: 'Dijo el Santo, Bendito Sea, que yo mismo atestiguo, por los cielos y la tierra, que en el momento en que se lee este versículo "al norte, delante de Adonai" - Yo recuerdo el sacrificio de Isaac, hijo de Abraham'."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 1:19
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:19](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/1:19)
 
 
 יֵשׁ נוֹהֲגִין לוֹמַר פָּרָשַׁת הַכִּיּוֹר, וְאַחַר־כָּךְ פָּרָשַׁת תְּרוּמַת הַדֶּשֶׁן, וְאַחַר־כָּךְ פָּרָשַׁת הַתָּמִיד, וְאַחַר־כָּךְ פָּרָשַׁת מִזְבֵּחַ מִקְטַר קְטֹרֶת, וְאַחַר־כָּךְ פָּרָשַׁת סַמָּנֵי הַקְּטֹרֶת וַעֲשִׂיָּתָן, כִּי כָּךְ הָיָה סֵדֶר הָעֲבוֹדוֹת בַּמִּקְדָּשׁ:
-
-
-Tradución חיים יואל בן אברהם "Hay una costumbre de recitar la porción del lavatorio, y luego la porción de la elevación de la ceniza, luego la porción del sacrificio continuo, luego la porción del altar del incienso, y luego la porción de las especias del incienso y su preparación, porque este era el orden de los servicios en el Templo."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 2:1
@@ -1129,18 +1006,12 @@ Tradución חיים יואל בן אברהם "Hay una costumbre de recitar la po
 וּמִפְּנֵי שֶׁמְּחֻיָּב הָאָדָם לִהְיוֹת תָּמִיד אֵימַת בּוֹרְאוֹ עָלָיו — יִהְיֶה צָנוּעַ בְּכָל מַעֲשָׂיו, שֶׁהַצְּנִיעוּת וְהַבֹּשֶׁת מְבִיאִין לִידֵי הַכְנָעָה לִפְנֵי הַשֵּׁם יִתְבָּרֵךְ. לְפִיכָךְ, מִי שֶׁיָּשֵׁן עָרֹם בְּלֹא חָלוּק — כְּשֶׁיָּקוּם טוֹב לִזָּהֵר שֶׁלֹּא יֵשֵׁב וְאַחַר־כָּךְ יִלְבַּשׁ חֲלוּקוֹ, שֶׁמִּיָּד כְּשֶׁיֵּשֵׁב הוּא מְגֻלֶּה, אֶלָּא יִקַּח חֲלוּקוֹ וְיַכְנִיס בּוֹ רֹאשׁוֹ וּזְרוֹעוֹתָיו בְּעוֹדֶנּוּ שׁוֹכֵב, וְנִמְצָא כְּשֶׁיָּקוּם הוּא כְּבָר מְכֻסֶּה. וְאַל יֹאמַר: הִנְנִי בְּחַדְרֵי חֲדָרִים מִי רוֹאֵנִי, כִּי הַקָּדוֹשׁ־בָּרוּךְ־הוּא מְלֹא כָל הָעוֹלָם כְּבוֹדוֹ, אֲשֶׁר לְפָנָיו "כַּחֲשֵׁיכָה כָּאוֹרָה":
 
 
-Ley sobre el vestir, con nueve secciones:Debido a que el hombre está obligado a tener siempre el temor de su Creador sobre sí, debe ser modesto en todas sus acciones, ya que la modestia y la vergüenza conducen a la humildad ante [el Creador]. Por lo tanto, quien duerme desnudo sin una bata, al levantarse es bueno que tenga cuidado de no sentarse y luego ponerse la bata, ya que inmediatamente al sentarse queda descubierto, sino que tome su bata e introduzca en ella su cabeza y brazos mientras aún está acostado, y así, al levantarse, ya estará cubierto. Y no diga: "Estoy en mis habitaciones, ¿quién me ve?", porque [el Creador] llena todo el universo con Su gloria, ante quien "las tinieblas son como la luz".Traducción חיים יואל בן אברהם
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 2:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:2](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:2)
 
 
 וְטוֹב לְכָל אָדָם לְדַקְדֵּק בַּחֲלוּקוֹ לְלָבְשׁוֹ כְּדַרְכּוֹ, שֶׁלֹּא יַהֲפֹךְ הַפְּנִימִי לַחוּץ, וְיֵרָאוּ הַתְּפִירוֹת הַמְגֻנּוֹת, וְיִתְגַּנֶּה בְּעֵינֵי הַבְּרִיּוֹת. וְאִם לֹא נִזְהַר וְהָפַךְ הַפְּנִימִי לַחוּץ, אִם הוּא תַּלְמִיד חָכָם — צָרִיךְ לְפָשְׁטוֹ וְלַחֲזֹר לְלָבְשׁוֹ כְּדַרְכּוֹ, שֶׁלֹּא יִהְיֶה בִּכְלַל "כָּל מְשַׂנְאַי אָהֲבוּ מָוֶת", שֶׁיֹּאמְרוּ הַבְּרִיּוֹת: כַּמָּה מְגֻנִּים לוֹמְדֵי תּוֹרָה:
-
-
-Y es bueno para todo hombre ser meticuloso con su bata para vestirla como es debido, a fin de no voltear lo interior hacia afuera, y que se vean las costuras defectuosas, y se haga menospreciable a los ojos de las personas. Y si no tuvo cuidado y volteó lo interior hacia afuera, si es un erudito, debe quitársela y volver a vestirla como es debido, para no estar incluido en "todos mis enemigos aman la muerte", que las personas digan: "Qué descuidados son los estudiosos de la Torá".
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 2:3
@@ -1151,18 +1022,12 @@ Y es bueno para todo hombre ser meticuloso con su bata para vestirla como es deb
 טוֹב לִזָּהֵר מִלִּלְבֹּשׁ שְׁנֵי מַלְבּוּשִׁים יַחַד בְּבַת אַחַת, מִפְּנֵי שֶׁקָּשֶׁה לְשִׁכְחָה. וְטוֹב שֶׁיָּשִׂים שְׁנֵי צִדֵּי הַמַּלְבּוּשׁ בְּיַד יְמִינוֹ וְיִלְבַּשׁ הַיָּמִין וְאַחַר־כָּךְ הַשְּׂמֹאל, וּלְכַוֵּן: כִּי הַכֹּל נִכְלַל בַּיָּמִין וּמִן הַיָּמִין בָּא לַשְּׂמֹאל:
 
 
-Es bueno tener cuidado de no vestir dos prendas a la vez en una misma extremidad, porque es difícil olvidarlo. Y es bueno que tome los dos lados de la prenda con su mano derecha y se vista la derecha y luego la izquierda, y que intencione: "Porque todo está incluido en la derecha y de la derecha viene a la izquierda".
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 2:4
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:4](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:4)
 
 
 לְפִי שֶׁמָּצִינוּ שֶׁהַיָּמִין הִיא חֲשׁוּבָה בְּכָל הַתּוֹרָה כֻּלָּהּ: לְעִנְיַן בֹּהֶן יָד וּבֹהֶן רֶגֶל שֶׁל מִלּוּאִים וְשֶׁל מְצֹרָע, וְכֵן לְעִנְיַן חֲלִיצָה — לָכֵן גַּם בִּנְעִילַת מִנְעָלִים צָרִיךְ לִתֵּן חֲשִׁיבוּת לַיָּמִין, וְלִנְעֹל שֶׁל יָמִין תְּחִלָּה. וּלְפִי שֶׁמָּצִינוּ שֶׁבִּקְשִׁירַת תְּפִלִּין חֲשׁוּבָה יַד שְׂמֹאל, שֶׁעָלֶיהָ קוֹשְׁרִין אֶת הַתְּפִלִּין, לָכֵן גַּם כָּאן בִּקְשִׁירַת מִנְעָלִים — צָרִיךְ לִתֵּן חֲשִׁיבוּת לְהַשְּׂמֹאל, וְלָכֵן לֹא יִקְשֹׁר אֶת הַמִּנְעָל שֶׁל יָמִין עַד שֶׁיִּנְעֹל שֶׁל שְׂמֹאל וְיִקְשְׁרֶנּוּ, וְאַחַר־כָּךְ יִקְשֹׁר שֶׁל יָמִין. וּבְמִנְעָלִים שֶׁלָּנוּ שֶׁאֵין בָּהֶם קְשִׁירָה — יִנְעֹל שֶׁל יָמִין תְּחִלָּה, מִפְּנֵי שֶׁאֵין נוֹתְנִים חֲשִׁיבוּת לְהַשְּׂמֹאל אֶלָּא גַּבֵּי קְשִׁירָה בִּלְבַד, דּוּמְיָא דִּקְשִׁירַת תְּפִלִּין:
-
-
-"Dado que encontramos que la derecha es importante en toda la Torá, como en el caso del dedo gordo de la mano y del pie para los leprosos y en el caso del levirato, por lo tanto, también al calzarse los zapatos se debe dar importancia a la derecha y calzar el derecho primero. Y dado que encontramos que en la colocación de los tefilín es importante la mano izquierda, sobre la cual se atan los tefilín, por lo tanto, también aquí en el atado de los zapatos se debe dar importancia a la izquierda, y por lo tanto no debe atar el zapato derecho hasta que se calce el izquierdo y lo ate, y después ate el derecho. Y en los zapatos nuestros que no tienen atadura, se calzará el derecho primero, porque no se le da importancia a la izquierda sino solo en el caso de atar, como en el caso de atar los tefilín."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 2:5
@@ -1173,18 +1038,12 @@ Es bueno tener cuidado de no vestir dos prendas a la vez en una misma extremidad
 כְּשֶׁחוֹלֵץ מִנְעָלָיו — חוֹלֵץ שֶׁל שְׂמֹאל תְּחִלָּה, מִפְּנֵי שֶׁזֶּהוּ כְּבוֹדָהּ שֶׁל יָמִין:
 
 
-"Al descalzarse, se descalza el izquierdo primero, porque esto es un honor para la derecha."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 2:6
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:6](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:6)
 
 
 כְּשֶׁהוּא רוֹחֵץ אוֹ סָךְ — יִרְחֹץ אוֹ יָסוּךְ שֶׁל יָמִין תְּחִלָּה. וּכְשֶׁהוּא רוֹחֵץ אוֹ סָךְ כָּל גּוּפוֹ — יִרְחֹץ אוֹ יָסוּךְ רֹאשׁוֹ תְּחִלָּה, מִפְּנֵי שֶׁהוּא מֶלֶךְ עַל כָּל הָאֵבָרִים:
-
-
-"Cuando se lava o se seca, se lava o seca la derecha primero. Y cuando se lava o seca todo su cuerpo, se lava o seca la cabeza primero, porque es rey sobre todos los miembros."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 2:7
@@ -1196,9 +1055,6 @@ Es bueno tener cuidado de no vestir dos prendas a la vez en una misma extremidad
 וְלֹא יֵלֵךְ אַרְבַּע אַמּוֹת בְּגִלּוּי הָרֹאשׁ. וּמִדַּת חֲסִידוּת שֶׁלֹּא יֵלֵךְ אֲפִלּוּ פָּחוֹת מֵאַרְבַּע אַמּוֹת, וְשֶׁלֹּא לֵישֵׁב כְּלָל בְּגִלּוּי הָרֹאשׁ. וַאֲפִלּוּ קְטַנִּים — נָכוֹן לְכַסּוֹת רֹאשָׁם, כִּי הֵיכִי דְּתֶהֱוֵי עָלַיְהוּ אֵימָתָא דִּשְׁמַיָּא:
 
 
-"Y se levantará y caminará con la espalda encorvada, porque está prohibido caminar con la espalda recta, ni siquiera menos de cuatro codos, pues está escrito: 'La tierra está llena de Su gloria', lo que significa que la gloria se extiende y desciende, y el que endereza su espalda parece estar empujando hacia arriba. Y no caminará cuatro codos con la cabeza descubierta. Y una medida de piedad es no caminar ni siquiera menos de cuatro codos, y no sentarse en absoluto con la cabeza descubierta. Incluso los niños deben cubrirse la cabeza, para que tengan temor de los cielos."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 2:8
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:8](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:8)
@@ -1207,18 +1063,12 @@ Es bueno tener cuidado de no vestir dos prendas a la vez en una misma extremidad
 וְאַחַר־כָּךְ יִבְדֹּק נְקָבָיו, שֶׁמָּא יִצְטָרֵךְ לִנְקָבָיו בְּאֶמְצַע הַתְּפִלָּה. אָמְרוּ חֲכָמִים: כָּל הָרוֹצֶה לְקַבֵּל עָלָיו עֹל מַלְכוּת שָׁמַיִם שְׁלֵמָה — יִפָּנֶה וְיִטֹּל יָדָיו, וְאַחַר־כָּךְ יִקְרָא קְרִיאַת שְׁמַע וְיִתְפַּלֵּל. וּלְעוֹלָם יַרְגִּיל אָדָם אֶת עַצְמוֹ לִפָּנוֹת בֹּקֶר וָעֶרֶב, בְּשָׁעָה שֶׁאֵין בְּנֵי אָדָם מְצוּיִין בַּשּׁוּק, כְּדֵי שֶׁלֹּא יִצְטָרֵךְ לְהַרְחִיק. וַאֲפִלּוּ בְּמָקוֹם שֶׁאֵינוֹ צָרִיךְ לְהַרְחִיק, כְּגוֹן שֶׁיֵּשׁ לוֹ בֵּית הַכִּסֵּא בְּבֵיתוֹ — אַף־עַל־פִּי־כֵן יַרְגִּיל אֶת עַצְמוֹ לִפָּנוֹת בֹּקֶר וָעֶרֶב, מִפְּנֵי שֶׁהוּא זְרִיזוּת וּנְקִיּוּת, וּמֵבִיא לִידֵי קְדֻשָּׁה:
 
 
-"Y después de eso, revisará sus necesidades, por si necesitara de sus necesidades en medio de la oración. Dijeron los sabios: 'Todo aquel que quiera aceptar sobre sí el yugo del reino de los cielos en su totalidad, se volverá y se lavará las manos, y después de eso recitará el Shemá y orará'. Y siempre debe acostumbrarse a hacerlo mañana y tarde, a una hora en que no haya mucha gente en la calle, para no tener que caminar mucho. E incluso en un lugar donde no necesite caminar mucho, como si tuviera un retrete en su casa, aun así debe acostumbrarse a hacerlo mañana y tarde, porque es diligencia y limpieza, y conduce a la santidad."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 2:9
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:9](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/2:9)
 
 
 אָמְרוּ חֲכָמִים: "וּבְשִׁפְלוּת יָדַיִם יִדְלֹף הַבָּיִת", עַל יְדֵי שֶׁאָדָם מִתְעַצֵּל לְכַסּוֹת גּוּפוֹ כָּרָאוּי — "יִדְלֹף הַבָּיִת", יַעֲלֶה גּוּפוֹ חֲטָטִים, מִכָּאן לָמַדְנוּ שֶׁיֵּשׁ לָאָדָם לְכַסּוֹת כָּל גּוּפוֹ. וְאַל יֵלֵךְ יָחֵף. וְעוֹד אָמְרוּ חֲכָמִים: הַמּוֹנֵעַ מִנְעָלִים מֵרַגְלָיו — הֲרֵי הוּא כִּמְנֻדֶּה לַמָּקוֹם. וּלְעוֹלָם יִמְכֹּר אָדָם כָּל מַה שֶּׁיֵּשׁ לוֹ, וְיִקַּח מִנְעָלִים לְרַגְלָיו:
-
-
-"Dijeron los sabios: 'Y por la holgura de las manos se filtrará la casa', a causa de que una persona se vuelve perezosa para cubrir su cuerpo como es debido — 'se filtrará la casa', su cuerpo contraerá enfermedades. De aquí aprendimos que una persona debe cubrir todo su cuerpo. Y no debe andar descalzo. Y además dijeron los sabios: El que se priva de zapatos para sus pies — es como si fuera exiliado del lugar. Y siempre debe vender una persona todo lo que tiene, y comprarse zapatos para sus pies."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:1
@@ -1230,18 +1080,12 @@ Es bueno tener cuidado de no vestir dos prendas a la vez en una misma extremidad
 בְּכָל פַּעַם שֶׁיִּכָּנֵס לְבֵית הַכִּסֵּא — יֹאמַר לְהַמַּלְאָכִים הַמְלַוִּים אוֹתוֹ: "הִתְכַּבְּדוּ מְכֻבָּדִים כו'". וְעַכְשָׁו לֹא נָהֲגוּ לְאָמְרוֹ, מִפְּנֵי שֶׁאֵין מַחֲזִיקִין אֶת עַצְמֵנוּ לְיִרְאֵי שָׁמַיִם שֶׁהַמַּלְאָכִים מְלַוִּים אוֹתָנוּ:
 
 
-Conductas en el Retrete y en él hay 25 secciones: Cada vez que uno entre al retrete, dirá a los ángeles que lo acompañan: "Hónrense, honrados, etc." Y ahora no se acostumbra a decirlo, porque no nos consideramos temerosos de Dios a quienes los ángeles acompañan.
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 3:2
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:2](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:2)
 
 
 יְהֵא צָנוּעַ בְּבֵית הַכִּסֵּא, וְלֹא יְגַלֶּה אֶת עַצְמוֹ עַד שֶׁיֵּשֵׁב. וְלֹא יֵלְכוּ שְׁנֵי אֲנָשִׁים בְּיַחַד, כִּי אֵינוֹ מִדֶּרֶךְ הַצְּנִיעוּת. וְאִם מִתְפַּחֵד לֵישֵׁב יְחִידִי — יוּכַל אַחֵר לְהַנִּיחַ יָדוֹ עַל רֹאשׁוֹ דֶּרֶךְ חַלּוֹן. וְלֹא יְדַבֵּר שָׁם, וְיִסְגֹּר הַדֶּלֶת בַּעֲדוֹ, מִשּׁוּם צְנִיעוּת:
-
-
-"Sea modesto en el retrete, y no se descubra hasta que se siente. Y que no vayan dos personas juntas, porque no es de camino de la modestia. Y si tiene miedo de sentarse solo, otro podrá poner su mano sobre su cabeza a través de la ventana. Y no hable allí, y cierre la puerta tras él, por modestia."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:3
@@ -1252,18 +1096,12 @@ Conductas en el Retrete y en él hay 25 secciones: Cada vez que uno entre al ret
 אִם רוֹצֶה לְמַשְׁמֵשׁ בְּפִי הַטַּבַּעַת בִּצְרוֹר אוֹ בְּקֵיסָם כְּדֵי לִפְתֹּחַ נְקָבָיו — יְמַשְׁמֵשׁ קֹדֶם שֶׁיֵּשֵׁב, וְלֹא יְמַשְׁמֵשׁ אַחַר שֶׁיֵּשֵׁב, מִפְּנֵי שֶׁקָּשֶׁה לִכְשָׁפִים:
 
 
-"Si quiere examinar el interior de un anillo con un hilo o con un palillo para abrir sus orificios, que lo examine antes de sentarse, y no lo examine después de sentarse, porque es difícil para los hechizos."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 3:4
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:4](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:4)
 
 
 אִם הֻצְרַךְ לִפָּנוֹת וְאֵינוֹ יָכוֹל — יֵלֵךְ אַרְבַּע אַמּוֹת וְיֵשֵׁב, וְיַעֲמֹד וְיֵשֵׁב, וְיַעֲמֹד וְיֵשֵׁב עַד שֶׁיִּפָּנֶה, אוֹ יַסִּיחַ דַּעְתּוֹ מִדְּבָרִים אֲחֵרִים:
-
-
-"Si necesita evacuar y no puede, que camine cuatro codos y se siente, y se levante y se siente, y se levante y se siente hasta que pueda evacuar, o que distraiga su mente con otras cosas."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:5
@@ -1274,18 +1112,12 @@ Conductas en el Retrete y en él hay 25 secciones: Cada vez que uno entre al ret
 לֹא יִפָּנֶה בַּעֲמִידָה:
 
 
-"No debe evacuar de pie."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 3:6
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:6](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:6)
 
 
 לֹא יְגַלֶּה עַצְמוֹ, כִּי אִם: מִלְּאַחֲרָיו — טֶפַח וְלֹא יוֹתֵר, מִשּׁוּם צְנִיעוּת, וּמִלְּפָנָיו — טְפָחַיִם, דְּמִתּוֹךְ שֶׁהוּא דּוֹחֵק אֶת עַצְמוֹ לִגְדוֹלִים הוּא בָּא לִידֵי קְטַנִּים, וְצָרִיךְ טְפָחַיִם מִשּׁוּם קִלּוּחַ מֵי רַגְלַיִם הַנִּתָּזִים לְמֵרָחוֹק. וְאִשָּׁה לֹא תְּגַלֶּה עַצְמָהּ, כִּי אִם: מִלְּאַחֲרֶיהָ — טֶפַח, וּמִלְּפָנֶיהָ — וְלֹא כְלוּם:
-
-
-"No descubrirá su cuerpo, excepto: por detrás, un palmo y no más, por modestia, y por delante, dos palmos, debido a que al esforzarse por expulsar los sólidos, puede salir líquido, y necesita dos palmos para evitar que el agua de los pies salpique lejos. Y una mujer no descubrirá su cuerpo, excepto: por detrás, un palmo, y por delante, nada."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:7
@@ -1296,18 +1128,12 @@ Conductas en el Retrete y en él hay 25 secciones: Cada vez que uno entre al ret
 וּכְשֶׁיֵּשֵׁב — יְכַוֵּן שֶׁיִּהְיוּ פָּנָיו לְדָרוֹם וַאֲחוֹרָיו לְצָפוֹן, אוֹ אִפְּכָא. אֲבָל לֹא יֵשֵׁב בֵּין מִזְרָח לְמַעֲרָב, בֵּין שֶׁפָּנָיו לְמִזְרָח בֵּין שֶׁפָּנָיו לְמַעֲרָב, מִפְּנֵי שֶׁהַשְּׁכִינָה בְּמַעֲרָב, לְפִיכָךְ לֹא יַעֲשֶׂה צְרָכָיו לְמַעֲרָב, וְלֹא לְמִזְרָח, מִפְּנֵי שֶׁהוּא כְּנֶגֶד הַמַּעֲרָב. בַּמֶּה דְּבָרִים אֲמוּרִים? בְּמֵסֵךְ אֶת רַגְלָיו, אֲבָל לְהָטִיל מַיִם — מֻתָּר אֲפִלּוּ פָּנָיו לְמַעֲרָב, אַף־עַל־פִּי שֶׁמְּגַלֶּה אֶת עַצְמוֹ מִלְּפָנָיו:
 
 
-"Y cuando se siente, deberá orientarse de modo que su rostro esté hacia el sur y sus espaldas hacia el norte, o viceversa. Pero no se sentará entre el este y el oeste, ya sea con su rostro hacia el este o hacia el oeste, porque la Shekiná está en el oeste, por lo tanto, no hará sus necesidades hacia el oeste, ni hacia el este, porque es opuesto al oeste. ¿A qué se refiere esto? A cubrir sus pies, pero para orinar, está permitido incluso con su rostro hacia el oeste, a pesar de que se descubra por delante."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 3:8
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:8](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:8)
 
 
 וַאֲפִלּוּ לְהָסֵךְ רַגְלָיו, אִם יֵשׁ מְחִצָּה לְצַד מַעֲרָב — מֻתָּר לִפָּנוֹת סָמוּךְ לַמְּחִצָּה אִם מַחֲזִיר אֲחוֹרָיו לְמַעֲרָב, וְאִם הַמְּחִצָּה לְצַד מִזְרָח — מַחֲזִיר אֲחוֹרָיו לְמִזְרָח:
-
-
-Incluso para mover sus pies, si hay una partición hacia el lado oeste, está permitido girar cerca de la partición si vuelve su espalda hacia el oeste, y si la partición está hacia el lado este, vuelve su espalda hacia el este:
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:9
@@ -1318,18 +1144,12 @@ Incluso para mover sus pies, si hay una partición hacia el lado oeste, está pe
 כְּשֵׁם שֶׁאָסוּר לִפָּנוֹת בֵּין מִזְרָח לְמַעֲרָב — כָּךְ אָסוּר לִישֹׁן בֵּין מִזְרָח לְמַעֲרָב אִם אִשְׁתּוֹ עִמּוֹ בַּמִּטָּה וְדַעְתּוֹ לְשַׁמֵּשׁ, אֶלָּא יְכַוֵּן שֶׁתְּהֵא רֹאשׁ הַמִּטָּה וּמַרְגְּלוֹתֶיהָ זֶה לְצָפוֹן וְזֶה לְדָרוֹם. וְנָכוֹן לְהִזָּהֵר אֲפִלּוּ אֵין אִשְׁתּוֹ עִמּוֹ:
 
 
-"Así como está prohibido girar entre el este y el oeste (durante la oración), de la misma manera está prohibido dormir entre el este y el oeste si su esposa está con él en la cama y tiene la intención de tener relaciones íntimas. En cambio, debe asegurarse de que la cabecera y los pies de la cama estén orientados hacia el norte y hacia el sur respectivamente. Y es recomendable tener cuidado incluso si su esposa no está con él."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 3:10
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:10](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:10)
 
 
 מִי שֶׁאִי אֶפְשָׁר לוֹ בְּקַלּוּת לְהָסֵב מִטָּתוֹ בֵּין צָפוֹן לְדָרוֹם — אֵין עָלָיו אִסּוּר לְשַׁמֵּשׁ מִטָּתוֹ בֵּין מִזְרָח לְמַעֲרָב. וְיֵשׁ לִסְמֹךְ עַל סֵפֶר הַזֹּהַר, שֶׁמַּצְרִיךְ שֶׁיְּהֵא דַּוְקָא רֹאשׁ הַמִּטָּה וּמַרְגְּלוֹתֶיהָ זֶה לְמִזְרָח וְזֶה לְמַעֲרָב:
-
-
-"Aquel a quien le resulta difícil mover su cama entre el norte y el sur, no está obligado a cambiar la orientación de su cama de este a oeste para tener relaciones íntimas. Y hay quienes se basan en el Libro del Zohar, que exige específicamente que la cabecera y los pies de la cama estén orientados hacia el este y hacia el oeste respectivamente."
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:11
@@ -1340,18 +1160,12 @@ Incluso para mover sus pies, si hay una partición hacia el lado oeste, está pe
 הַמֵּטִיל מַיִם מִן הַצּוֹפִים (פֵּרוּשׁ כָּל מָקוֹם סְבִיבוֹת יְרוּשָׁלַיִם שֶׁיְּכוֹלִין לִרְאוֹת אֶת בֵּית הַמִּקְדָּשׁ מִשָּׁם וּמִשָּׁם וְאֵילָךְ אֵין יְכוֹלִים לִרְאוֹת — נִקְרָא אוֹתוֹ מָקוֹם צוֹפִים) וּלְפָנִים — לֹא יָטִיל וּפָנָיו מַמָּשׁ כְּלַפֵּי הַקֹּדֶשׁ, אֶלָּא יַחֲזִיר פָּנָיו לְצַד אַחֵר מְעַט:
 
 
-"El que arroja agua desde los 'tzofim' (lo cual significa cualquier lugar alrededor de Jerusalén desde el cual se pueda ver el Templo y más allá de ese punto ya no se puede ver, se llama 'tzofim') y en el pasado, no arrojaba el agua con su rostro directamente hacia el lugar sagrado, sino que volteaba un poco su rostro hacia otro lado."
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 3:12
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:12](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:12)
 
 
 כְּשֶׁנִּפְנֶה בְּמָקוֹם שֶׁאֵין מְחִצָּה מַפְסֶקֶת בֵּינוֹ לְבֵין אָדָם כְּגוֹן בְּבִקְעָה — צָרִיךְ לְהִתְרַחֵק עַד מָקוֹם שֶׁלֹּא יוּכַל חֲבֵרוֹ לִרְאוֹת אֶת מַה שֶּׁמְּגַלֶּה מִבְּשָׂרוֹ בְּשָׁעָה שֶׁנִּפְנֶה. וְאַף־עַל־פִּי שֶׁחֲבֵרוֹ שׁוֹמֵעַ קוֹל עִטּוּשׁוֹ שֶׁלְּמַטָּה — אֲפִלּוּ הָכֵי אֵין צָרִיךְ לְהִתְרַחֵק יוֹתֵר. וְאִם יֵשׁ מְחִצָּה מַפְסֶקֶת בֵּינוֹ לִבְנֵי אָדָם, בֵּין שֶׁנִּפְנֶה אֲחוֹרֵי כֹּתֶל בַּיִת, בֵּין שֶׁנִּפְנֶה בְּבִקְעָה אֲחוֹרֵי גָּדֵר — יָכוֹל לִפָּנוֹת מִיָּד סָמוּךְ לַמְּחִצָּה אַף־עַל־פִּי שֶׁחֲבֵרוֹ שׁוֹמֵעַ קוֹל עִטּוּשׁוֹ שֶׁלְּמַטָּה — אַף־עַל־פִּי־כֵן אֵין צָרִיךְ לְהִתְרַחֵק כְּלָל:
-
-
-"Cuando uno se vuelve en un lugar donde no hay una división que lo separe de otra persona, como en una hondonada, debe alejarse hasta un punto en el que su compañero no pueda ver lo que revela de su cuerpo al volverse. Y aunque su compañero escuche el sonido de su estornudo, incluso así no necesita alejarse más. Si hay una división que lo separa de otras personas, ya sea que se vuelva detrás de una pared o en una hondonada detrás de una cerca, puede volverse inmediatamente junto a la división, incluso si su compañero escucha el sonido de su estornudo, ya que no necesita alejarse en absoluto." ...
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:13
@@ -1362,18 +1176,12 @@ Incluso para mover sus pies, si hay una partición hacia el lado oeste, está pe
 לֹא יֵשֵׁב וְיִפָּנֶה בִּמְהֵרָה וּבְחֹזֶק, לְפִי שֶׁנִּפְתָּח הַנֶּקֶב בְּחָזְקָה וְנִתָּקִים שִׁנֵּי הַכַּרְכַּשְׁתָּא. וְכֵן מִטַּעַם זֶה, לֹא יֶאֱנֹס לִדְחֹק אֶת עַצְמוֹ יוֹתֵר מִדַּאי:
 
 
-No se sentará ni se girará rápida y fuertemente, ya que la abertura se ha abierto con fuerza y los dientes de la prótesis se han roto. Por esta misma razón, no debe forzar más su empuje.
-
-
 ###### Shulchan Arukh HaRav, Orach Chayim 3:14
 
 [https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:14](https://torahapp.org/share/book/Shulchan%20Arukh%20HaRav/s/Orach%20Chayim/r/3:14)
 
 
 לֹא יְקַנַּח אֶת עַצְמוֹ בְּיַד יָמִין, מִפְּנֵי שֶׁבְּיָמִין קוֹשֵׁר אֶת הַתְּפִלִּין עַל הַשְּׂמֹאל, לָכֵן אֵין רָאוּי לְקַנֵּחַ אֶת עַצְמוֹ בָּהּ. וְאִטֵּר יָד — מְקַנֵּחַ בִּשְׂמֹאלוֹ שֶׁהוּא יָמִין שֶׁל כָּל אָדָם. וַאֲפִלּוּ מִי שֶׁעוֹשֶׂה כָּל מַעֲשָׂיו בְּיָמִין אֶלָּא שֶׁכּוֹתֵב בִּשְׂמֹאל — לֹא יְקַנַּח בִּשְׂמֹאל שֶׁכּוֹתֵב בָּהּ, מִפְּנֵי שֶׁבָּהּ קוֹשֵׁר תְּפִלִּין עַל הַיָּמִין, כְּמוֹ שֶׁיִּתְבָּאֵר בְּסִימָן כז סָעִיף ט:
-
-
-No se secará a sí mismo con la mano derecha, debido a que con la derecha se atan las tefilín sobre la izquierda, por lo tanto no es apropiado secarse con ella. Y un zurdo se secará con su izquierda, que es la derecha de cualquier persona. E incluso quien realiza todas sus acciones con la derecha excepto que escribe con la izquierda – no se secará con la izquierda con la que escribe, debido a que con ella se atan las tefilín sobre la derecha, como se explicará en el cap. 27, párrafo 9.
 
 
 ###### Shulchan Arukh HaRav, Orach Chayim 3:15

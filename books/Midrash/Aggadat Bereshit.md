@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Krakow, 1903 (Segments: 222, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Aggadat Bereshit - Kalle Kannisto - Suomeksi [fi] (Segments: 222)
+Version (En): Sefaria Community Translation (Segments: 222)
 
 
 ## Chapter 1

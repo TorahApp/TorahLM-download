@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Kol Yaakov References (Segments: 29972, License: unknown)
 
-Version (En): Sefaria Community Translation; [fr] (Segments: 33)
+Version (En): Sefaria Community Translation (Segments: 19)
 
 # Kaf HaChayim on Shulchan Arukh, Orach Chayim — part 5 of 5
 
@@ -4116,9 +4116,6 @@ Version (En): Sefaria Community Translation; [fr] (Segments: 33)
 **יא) [סעיף ב'] י"א שלא התירו וכו'**אלא מעט מעט. כ"כ ב"י בשם הגמ"י ורוקח וז"ל הרוקח סי' ר"ט טעימם זו בחיך ולרוקקו מיד שלא תעבור מן החיך ולא רביעית בחיך בפעם אחד כ"א מעט מעט ולרוקקו עכ"ל ומ"כ בס' ישן בשם רי"ץ גיאות שבכל היום כולו מצטרף לרביעית ויותר מכאן אסור. מ"א סק"ד. וכתב הא"א או' ד' די"א אלו פליגי בתרתי למ"ד בפעם א' רביעית אסור רק מעט מעט ש"מ יותר מרביעית אסור אף מעט מעט וכל היום מצטרף משא"כ למ"ד רביעית פעם א' שרי ו"ל כל היום שרי בכל פעם רביעית ואין מצטרפין וכמ"ש מ"א סק"ה יעו"ש. ועיין באו' שאח"ז:
 
 
-11) [§2] Il y en a qui disent qu'on n’a permis [de goûter en jeûne] que peu à peu. Ainsi a écrit le Beit Yossef au nom du Hagahot Maimoniyot et du Rokeaḥ. Voici les termes du Rokeaḥ, section 209 : « Goûter cela sur ton palais et le recracher immédiatement, afin que cela ne passe pas du palais, et ne pas mettre une révi’it (environ 86 ml) sur le palais en une seule fois, mais seulement peu à peu, et recracher. » Fin de citation. Et ainsi est rapporté dans un ancien livre au nom de Ritsba Gaon, que durant toute la journée les quantités se cumulent pour faire une révi’it, et qu’il est interdit d’en dépasser cette mesure. Voir Michna Beroura, commentaire 4. Et l’Elya Rabba, §4, écrit que ces deux opinions divergent sur deux points : selon l’avis que [boire] une révi’it en une seule fois est interdit, et qu’on ne permet que peu à peu, il en ressort que plus d’une révi’it est interdite même peu à peu, et que toute la journée les quantités se cumulent. Tandis que pour celui qui pense qu’une révi’it en une seule fois est permise, il en est de même à chaque fois où il en goûte une révi’it — cela est permis, et les quantités ne se cumulent pas. Comme l’écrit le Michna Beroura au commentaire 5, voir là-bas. Et vois encore dans le paragraphe suivant.
-
-
 
 ### Seif Katan 12
 
@@ -4128,9 +4125,6 @@ Version (En): Sefaria Community Translation; [fr] (Segments: 33)
 
 
 **יב) שם.**וי"א שאפי' בפעם אחת וכו' ומותר לטעום כמה פעמים כל פעם רביעית. הרשב"א בתשו' סי' רס"ז. מ"א סק"ה. וכן הסכים א"ר או' ב' כסברא זו האחרונה שכתב בש"ע. וכ"כ השו"ג או' ד' דכבר ידעת די"א וי"א הלכה כבתרא כנז' בכללים וכן סתם הלבוש כי"א בתרא. מיהו ח"א כלל קל"ב או' י"ט פסק כי"א קמא. והב"ד מ"ב או' ח' ומ"מ כבר כתבנו לעיל סי' י"ג או' ז' דהגם כשמביא הש"ע י"א וי"א דעתו לפסוק כסברא ב' מ"מ כשי"א קמא להחמיר חושש להם לכתחלה יעו"ש:
-
-
-12) Là-bas. Et certains disent que même en une seule fois, etc., et qu’il est permis de goûter plusieurs fois, chaque fois une révi’it. Le Rashba, dans une responsa, section 267, et le Michna Beroura, commentaire 5. Et de même, l’Elya Rabba, §2, a tranché selon cette dernière opinion, comme celle qu’a retenue le Choulḥan Aroukh. Et ainsi a écrit le Sha’ar haGola, §4, que tu sais déjà que lorsque deux opinions sont rapportées (il y en a qui disent… et il y en a qui disent…), la halakha suit la seconde, comme mentionné dans les règles. Et le Levouch aussi a tranché comme la deuxième opinion. Toutefois, le Hayé Adam, règle 132 §19, tranche comme la première opinion. Et le Biour Halakha, §8, néanmoins, nous avons déjà écrit plus haut, §13, §7, que bien que le Choulḥan Aroukh rapporte deux opinions et tranche comme la seconde, lorsqu’il s’agit d’une opinion première plus rigoureuse, il convient d’en tenir compte a priori. Voir là-bas.
 
 
 

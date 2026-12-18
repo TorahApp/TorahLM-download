@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Reshimot Shiurim, Berakhot, New York, 2012 (Segments: 2217, License: CC-BY-NC)
 
-Version (En): Sefaria Community Translation; [fr] (Segments: 84)
+Version (En): Sefaria Community Translation (Segments: 83)
 
 
 ## Daf 2a
@@ -17186,9 +17186,6 @@ footnotes:
 
 
 ויעויין בתוס' (ד"ה כל הברכות) וז"ל ברכת אשר יצר אינה סמוכה לנט"י, דנטילה שייכא בלא אשר יצר, והרבה פעמים אומרה לבדה עכ"ל. ונראה דאם גדר סמוכה היינו דקיום אחד הן כמו הקיום די"ח ברכות בתפלה אין קושיא כלל מברכת אשר יצר ונט"י, דפשיטא דשני קיומים שונים הן. ומשמע איפוא מתוס' דסמוכה היינו דנאמרין בסדר ובתכיפות בזו אחר זו, ומכיון דברכות אשר יצר וענט"י מסודרין בבקר בזו אחר זו בתכיפות משו"ה הקשו התוס' דהו"ל ברכות הסמוכה לחברתה. ותירצו דסמוכה ר"ל דסמוכין להדדי כל הזמן ובכל אופן, ואילו שתי הברכות האלו נאמרין אף לבדן.
-
-
-« Voir les Tosafot (s.v. Kol habrakhot), où il est dit : "La bénédiction d’Acher Yatsar n’est pas considérée comme juxtaposée à celle de Netilat Yadayim, car la Netila est pertinente même sans Acher Yatsar, et on la récite souvent seule." Fin de citation. Il semble que si la définition d’une bénédiction "juxtaposée" (semoukha) signifiait qu’elles forment une seule et même entité dans leur accomplissement — comme c’est le cas des 18 bénédictions de la Amida — alors il n’y aurait absolument aucune difficulté dans le cas des bénédictions de Acher Yatsar et Netilat Yadayim, car il est évident qu’il s’agit de deux accomplissements distincts. Il ressort donc des Tosafot que le terme semoukha signifie qu’elles sont dites dans un ordre et une proximité immédiate, l’une après l’autre. Et puisque les bénédictions de Acher Yatsar et Netilat Yadayim sont organisées dans l’ordre du matin l’une à la suite de l’autre, les Tosafot ont donc posé la question : pourquoi ne considérerait-on pas Acher Yatsar comme une bénédiction juxtaposée à celle de la Netila ? Ils répondent que semoukha signifie : juxtaposées dans tous les cas et en tout temps — ce qui n’est pas le cas ici, puisque ces deux bénédictions peuvent tout à fait être dites séparément.
 
 
 ###### Reshimot Shiurim on Berakhot 46a:24

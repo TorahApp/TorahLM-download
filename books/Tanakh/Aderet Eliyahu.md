@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Aderet Eliyahu, Halberstadt, 1860 (Segments: 3540, License: Public Domain)
 
-Version (En): Sefaria Community Translation; Publicado em 5784, Saymon Pires da Silva [pt]; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 11)
+Version (En): Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 8)
 
 
 ## Introduction
@@ -1124,9 +1124,6 @@ The firmament is a half-sphere filled with the lower waters. "And there was a di
 **ויקרא.**הקריאה היתה כ"א להכניס עמו בדברים. ויאמר לו איכה. פי' התבונן בעצמך איך נפלת ממעלתך. איה מדרגתך:
 
 
-E chamou. A leitura era para incluir seu povo com palavras. E disse-lhe: "Eichah" (como?). Explicação: Contemple a si mesmo como você caiu de sua elevação. Onde está o seu nível?
-
-
 ###### Aderet Eliyahu, Genesis 3:10:1
 
 [https://torahapp.org/share/book/Aderet%20Eliyahu/s/Genesis/r/3:10:1](https://torahapp.org/share/book/Aderet%20Eliyahu/s/Genesis/r/3:10:1)
@@ -1159,18 +1156,12 @@ E chamou. A leitura era para incluir seu povo com palavras. E disse-lhe: "Eichah
 **מה זאת עשית.** ולא הוצרך לפרוט לה כי שמעה דברי אדם:
 
 
-O que você fez? E não foi necessário detalhar para ela, pois ouviu as palavras de Adam:
-
-
 ###### Aderet Eliyahu, Genesis 3:13:2
 
 [https://torahapp.org/share/book/Aderet%20Eliyahu/s/Genesis/r/3:13:2](https://torahapp.org/share/book/Aderet%20Eliyahu/s/Genesis/r/3:13:2)
 
 
 **ותאמר האשה הנחש השיאני ואוכל.**לשון הסתה בא בשמות שונות ולשון השיאני היא הטעאה שבא אל האדם שהמסית מנשא את האדם בחניפותו עד שמאמין לכל דבריו. וזאת תשובתה שהנחש החניף אותי עד שמשך את לבבי ונפשי אליו באמרו כי הוא יועץ אותי לטובתי כי יודע אלהי' כי ביום אכלכם ממנו והייתם כאלהים וגו' ואינו חפץ בטובתכ' אכן גדול הבנתכם ואין חסר לכם כי אם לאכל ממנו. לכן ואכל:
-
-
-E a mulher disse: "A Nachash me enganou e eu comi." A linguagem da incitação aparece em várias formas, e a expressão "me enganou" significa o desvio que veio ao ser humano, pois o sedutor eleva o ser humano com seu elogio até que ele acredite em todas as suas palavras. E esta é sua resposta: a Nachash me bajulou até que atraiu meu coração e minha alma para ele, dizendo que ele estava me aconselhando para o meu bem, pois sabe que Elohim disse: "No dia em que dela comerdes, sereis como Elohim..." etc. E ele não desejava o vosso bem, mas sim exaltava vossa inteligência, afirmando que não vos faltava nada exceto comer dela. Por isso, eu comi.
 
 
 ###### Aderet Eliyahu, Genesis 3:14:1

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Assarah Perakim -- Torat Emet (Segments: 85, License: Public Domain)
 
-Version (En): Traité des Dix Chapitres [fr]; Sefaria Community Translation (Segments: 85)
+Version (En): Sefaria Community Translation (Segments: 37)
 
 
 ## Chapter 1
@@ -109,18 +109,12 @@ Malchut came out first, and Ze'ir Anpin after her. And so with all, and the stre
 יצאו י' כלים בראשונה, ואורותיהם אח"כ, ירדו האורות לכח''ב וקיבלם, לז' תחתונות ולא קיבלום. יחד נשברו ונפלו כליהם למטה, ואורותיהם עלו למקומם, ועליהם הוא אומר ואלה המלכים אשר מלכו בארץ אדום וגו'.
 
 
-Dix KELIM sortirent d’abord et leurs lumières ensuite. Les lumières descendirent vers KETER, HOKHMAH et BINAH qui les intégrèrent, [en revanche] les sept TAHTONOT (Inférieures, de HESSED à MALKHOUT) elles, non. Simultanément, leur KELIM se brisèrent et chutèrent vers le bas et leurs lumières remontèrent à leur place. Et les concernant, il dit : « Ce sont les rois qui régnèrent dans le pays d'Édom, avant qu'un roi régnât sur les enfants d'Israël » (Genèse 36 :31).
-
-
 ###### Asarah Perakim LeRamchal 2:3
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/2:3](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/2:3)
 
 
 ששה ספירות עומדות להחלק בששה פרצופים, ומהם נעשה ד' עולמות: אצילות, בריאה, יצירה, עשיה. ומסופם יוצא הרע. שנאמר יוצר אור ובורא חושך עושה שלום ובורא רע, זיקין נצוצין אין בהם חיבור שנאמר ונרגן מפריד אלוף. וברשעים הוא אומר יתפרדו כל פועלי און. אבל בקדושים מה הוא אומר, והיה ה' למלך על כל הארץ ביום ההוא יהיה ה' אחד ושמו אחד שיתוקן הכל ביחודו באחדות.
-
-
-Six SEFIROT destinées à se répartir en 6 PARTZOUFIM (Visages), et d’eux ont été faits 4 mondes : ATSILOUT (Emanation), BRIAH (Création), YETSIRAH (Formation), ASSYIAH (Action). Et de leurs extrémités est issu le mal ainsi qu’il est dit : « Je forme la lumière et crée les ténèbres, je fais la paix et crée le mal… » (Isaïe 45 :7). Les étincelles qui filent n’ont pas de lien entre elles ainsi qu’il est dit « …le boutefeu sème la division entre amis » (Proverbes 16 :28). Et sur les méchants, il dit « …que se séparent tous les ouvriers du mal » (Psaume 92 :10). Mais pour les saints, que dit-il ? « YKVK sera roi sur toute la terre; en ce jour, YKVK sera un et unique sera son nom ». (Zacharie 14 :9). Car le TIKOUN (Réparation) de tout se fait par son YIHOUD (Union).
 
 
 ###### Asarah Perakim LeRamchal 2:4
@@ -131,18 +125,12 @@ Six SEFIROT destinées à se répartir en 6 PARTZOUFIM (Visages), et d’eux ont
 בתחלה היו כל החלקים בשוה, באו האורות ולא קיבלום, נשברו ונפלו, נגנז האור שנברא ביום הראשון, וירד הטוב שבהם לבריאה, ושל אחריו ליצירה, ושל אחריו לעשיה וכשחזרו ונתקנו נעשה מג' ד'. נמצא עשיה ב' תחתונה מהא'. ומסופה יוצא הרע, הוא שהנביא אומר קטן נתתיך בגוים בזוי אתה מאד.
 
 
-Au début, toutes les parties étaient égales. Vinrent les lumières et elles ne purent être intégrées. Ils [Les KELIM] se brisèrent et chutèrent. La lumière créée le premier jour fut cachée. Et le bien ce qui resta d’eux descendit en BRIAH puis celui du reste en YESTIRAH et enfin en ASSIAH. Quand il revinrent et furent réparés, de 3 il en fut fait 4. Le deuxième [Monde] d’ASSIYAH se trouva sous le premier. Et de son extrémité sort le mal et à son sujet le prophète dit : « Voici, je te rends petit parmi les peuples, tu es méprisable au possible ». (Ovadia 1 :2).
-
-
 ###### Asarah Perakim LeRamchal 2:5
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/2:5](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/2:5)
 
 
 מי הם היורדים. ז"ת, ואחורי חו"ב, אלא שז' תחתונות ירדו לבי"ע, ואחורי חו"ב למקום זו"ן שבאצילות. אחורי חכמה מלפניהם, ואחורי בינה מלאחריהם. ז"ת נשברו, ואחורי חו"ב לא נשברו אלא שירדו, ואחורי נה"י דכתר נפגמו עמהם. נמצאו ז"ת שבכל פרצוף שבורים. ואחורי חו"ב נפולים. ונה"י של כתר נפגמים. באיזה פרצופים דברו באותם של אחר כך.
-
-
-Lesquels descendirent ? – Les 7 TAHTONIM (KELIM inférieurs) ainsi que les arrières de HOKHMAH et BINAH ; Cependant, les 7 TAHTONIM descendirent en BRIYAH, YETSIRAH et ASSYAH tandis que les arrières de HOKHMAH et BINAH à la place de ZOUN (ZA et NOUKVAH) d’ATSILOUT. Les arrières de HOKHMAH devant et ceux de BINAH derrière. LES 7 TAHTONIM se brisèrent. Les arrières de HOKHMAH et BINAH ne se brisèrent pas mais tombèrent ; et les arrières de NEHI (NETSAH, HOD, YESSOD) de KETER furent endommagés avec eux. Les 7 TAHTONIM de chaque PARTZOUF se retrouvèrent brisés et les arrières de HOKHMAH et BINAH abaissés et ceux de NETSAH, HOD, YESSOD de KETER endommagés. De quels PARTZOUFIM s’agit-il ? De ceux qui viendront après.
 
 
 ###### Asarah Perakim LeRamchal 2:6
@@ -153,9 +141,6 @@ Lesquels descendirent ? – Les 7 TAHTONIM (KELIM inférieurs) ainsi que les arr
 כיצד נפלו, ראשון שבכולם דעת, קבל ז' אורות ולא עמד בהם, ונשבר, ונפלו כליו בדעת דבריאה, ואור שלו במלכות דאצילות. קבל חסד אחריו ו' אורות ורושם א', ונשבר ונפל כליו בבינה דבריאה, ואור שלו ביסוד דאצילות. קבלה גבורה עד"ז ונשברה, ונפלו כליה בחכמה דבריאה, ואורה בנצח הוד דאצילות. קבל תפארת עד"ז, נשבר, ונפלו כליו בכתר דבריאה, ואור שלו עמד במקומו כפול, נתפשט כלי הכתר וקיבלו. ואור הדעת עלה ביניהם, ונפל כלי שלו שנית למלכות דבריאה. נתפשט כלי החכמה וקיבל לאור החסד, ונפל כלי שלו פעם ב' ליסוד דבריאה. נתפשט כלי הבינה וקיבל לאור הגבורה, ונפל כלי שלה פעם ב' לנצח הוד דבריאה. קיבל נ"ה ונשבר, ונפל כלי שלו לת"ת דבריאה, ואור שלו עלה לבינה דאצילות. קיבל יסוד ונשבה ונפל כלי שלו לגבורה דבריאה, ואור שלו עלה לכתר דאצילות. קיבל מלכות ונשברה, ונפלה כלי שלה לחסד דבריאה, ואור שלה עלה לכלי הכתר. זה סדר שבירתם של ז"ת, שבהם הוכנו ונעשו ג' עולמות: בריאה, יצירה, עשיה.
 
 
-Comment tombèrent-il ? La première de toute, DAAT. Elle reçut sept lumières mais ne put les supporter et se brisa. Son KELI tomba dans DAAT de BRYIAH et sa lumière dans MALKHOUT d’ATSILOUT. Après elle, HESSED reçut six lumières et l'une d'elles laissa une trace. Elle se brisa. Son KELI tomba dans BINAH de BRYIAH et sa lumière dans YESSOD d’ATSILOUT. Pour GUEVOURAH, elle reçut [des lumières] de la même manière et se brisa. Son KELI tomba dans HOKHMAH de BRYIAH et sa lumière dans NETSAH-HOD d’ATSILOUT. Idem pour TIFERET, elle se brisa. Son KELI tomba dans KETER de BRYIAH mais sa lumière resta à sa place et fut double. Le KELI de KETER s’étendit et les reçut. La lumière de DAAT s’éleva entre elles, mais son KELI tomba une deuxième fois au niveau de MALKHOUT de BRIYAH. Le KELI de HOKHMAH s'étendit et intégra la lumière de HESSED. Son KELI tomba une deuxième fois au niveau de YESSOD de BRIYAH. Le KELI de BINAH s'étendit et intégra la lumière de GUEVOURAH et son KELI tomba une deuxième fois au niveau de NETSAH-HOD de BRIYAH. NETSAH-HOD reçurent [des lumières] et se brisèrent. Leur KELI chuta au niveau de TIFERET de BRIYAH et leur lumière s'éleva jusqu'à BINAH de ATSILOUT. YESSOD reçut des lumières et se brisa. Son KELI tomba au niveau de GUEVOURAH de BRIYAH et sa lumière s'éleva jusqu'à KETER de ATSILOUT. MALKHOUT reçut [des lumières] et se brisa. Son KELI tomba au niveau de HESSED de BRIYAH et sa lumière monta au niveau du KELI de KETER. C’est le déroulement de la brisure des 7 [SEFIROT] TAHTONOT qui permit la préparation et la construction des mondes de BYA (BRIYAH, YETSIRAH et ASSYAH).
-
-
 ###### Asarah Perakim LeRamchal 2:7
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/2:7](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/2:7)
@@ -164,18 +149,12 @@ Comment tombèrent-il ? La première de toute, DAAT. Elle reçut sept lumières 
 ירידת אחורי חו"ב, לפי שבירתם של ז"ת. כיצד, חו"ב פב"פ, נשבר דעת, ונפלו חו"ג שבחו"ב לגוף, חזרו שלא להסתכל זה בזה. נשבר חסד, ירדו אחורי אבא עד היסוד והפך אחוריו לפני אמא. נשברה גבורה, ירד אחוריים של אמא עד היסוד, חזרו שניהם אב"א. נשבר שליש תפארת ירדו אחורי יסודות דאו"א. גמר התפארת להשבר, ירדו אחורי ישסו"ת בגופם חזרו שלא להסתכל זה בזה. נשבר נ"ה ירדו אחורי ישסו"ת עד היסוד. נשבר יסוד ירדו אחורי יסודיהן, נשברה מלכות, ירדו אחורי עטרותיהן, ונשלם פגמם של אחורי נה"י דכתר שבהם נכנסים החו"ג בחו"ב.
 
 
-La chute des arrières de HOKHMAH et BINAH fait suite à la brisure des 7 TAHTONOT. Comment ? HOKHMAH et BINAH était face à face. DAAT s’est brisée et les HASSADIM et les GUEVOUROT de HOKHMAH et BINAH tombèrent au niveau du GOUF, ils se retournèrent pour ne plus se regarder. HESSED se brisa, les arrières de ABBA chutèrent au niveau de YESSOD et les arrières se placèrent devant IMAH. GUEVOURAH se brisa les arrières de IMAH chutèrent au niveau de YESSOD et les deux arrières se firent dos à dos. Le tiers de TIFERET se brisa, les arrières des YESSOD de ABBAH et IMAH chutèrent. TIFERET se brisa entièrement, les HASSADIM et les GUEVOUROT qui était dans ISRAËL SABBA et TVOUNAH chutèrent dans leurs corps et ils se retournèrent pour ne plus se regarder. NETSAH et HOD se brisèrent, les arrières de YESSOT (ISRAËL SABBAH et TVOUNAH) tombèrent au niveau de YESSOD. YESSOD se brisa, les arrières de leurs YESSOD tombèrent. MALKHOUT se brisa, les arrières de leurs couronnes chutèrent. Ainsi s’acheva les dommages de NETSAH, HOD, YESSOD de KETER, et par eux entrent les HASSIDIM et les GUEVOUROT de HOKHMAH et BINAH.
-
-
 ###### Asarah Perakim LeRamchal 2:8
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/2:8](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/2:8)
 
 
 ורפ"ח נצוצין מד' ע"ב דעסמ"ב ירדו עם הכלים הנשברים לקיימם, כל היורד מירידתם של מלכים הוא יורד. וכל העולה מחזירתם הוא חוזר. ובסופם של דברים נאמר, והיה אור הלבנה כאור החמה, ואומר ביום חבוש ה' את שבר עמו ומחץ מכתו ירפא רפואה שאין אחריה מכה. ואומר ומשתי את עון הארץ ביום אחד. ואומר והיה ה' למלך על כל הארץ וגו'.
-
-
-Les 288 étincelles sont des lumières issues des quatre AV : AV de AV, AV de SAG, AV de MAH, AV de BEN qui chutèrent avec les KELIM brisés pour les faire exister. Tout ce qui tombe [est lié aux] chutes des Rois et tout ce qui s'élève [est lié] à leur retour. Et à l’issue de ces événements, il est dit : « La lune, alors, brillera du même éclat que le soleil…etc. » (Isaïe 30 :26). Et il dit « au jour où l'Eternel pansera les blessures de son peuple et guérira les meurtrissures qui l'ont atteint ». (Ibid.). Une guérison [définitive] après laquelle il n’y aura plus de coup. Et il dit : « …et j'effacerai l'iniquité de ce pays en un jour. » (Zacharie 3 :9). Et il dit : « YKVK sera roi sur toute la terre ; en ce jour, YKVK sera un et unique sera son nom ». (Zacharie 14 :9).
 
 
 
@@ -189,18 +168,12 @@ Les 288 étincelles sont des lumières issues des quatre AV : AV de AV, AV de SA
 **תיקון העולמות -** יצא מ"ה מן המצח, בירר לו ועשה מכל שבריהם של כלים, ה' פרצופים, ועתיק שעל גביהם, ומאחוריהם של או"א יעקב ולאה. כתר דמ"ה, וחצי כתר דב"ן ומהשאר הראוי לו לעתיק. חכמה דמ"ה וחצי כתר דב"ן, ומהשאר הראוי לו, א"א. בינה דמ"ה וחו"ב דב"ן ומהשאר הראוי לה, או"א. ו"ק דמ"ה ו"ק דב"ן. ז"א. מלכותו דמ"ה ומלכותו דב"ן נוקבא. תיקונם בזכר ונקבה, ומזו"ן הם נתקנים: בזווג, עבור, לידה, וגדלות.
 
 
-La Réparation des Mondes - MAH sortit du front, opéra un tri et fit de tous les débris des KELIM cinq PARTZOUFIM puis ATIK au-dessus d’eux et des arrières de ABBA et IMAH, YAAKOV et LEAH. KETER de MAH et la moitié du KETER de BEN et le reste qui lui revenait, pour [constituer] ATIK. De HOKHMAH de MAH et de la moitié du KETER de BEN et du reste qui lui revient, [il fit] ARIKH ANPIN. De BINAH de MAH et de HOKHMAH et BINAH de BEN et du reste qui leur revenait [il fit] ABBA et IMAH. De VAK (les 6 extrémités, les 6 SEFIROT de HESSED à YESSOD) de MAH et de VAK de BEN, [il fit] ZA (ZEÏR ANPIN). De MALKHOUT de MAH et de MALKHOUT de BEN, [il fit] NOUKVAH. Et leur réparation (ou arrangement) se fait par le masculin et le féminin. Par [la conjugaison] des DOUN (MAÏM DOUKHIN et MAÏM NOUKVIN, les eaux masculines et féminines), il sont réparés : par le ZIVOUG (l’union), le IBOUR (la gestation), LEIDAH (l’enfantement), et GADLOUT (la croissance).
-
-
 ###### Asarah Perakim LeRamchal 3:2
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/3:2](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/3:2)
 
 
 בזווג כיצד, מעלה נוקבא מ"ן בירוריהם של כלים, ויורדים כנגדם אורותיו של מ"ה, נתקנים בה זה עיבור. יצאו למקומם זו היא לידה. עולה התחתון לעליון והגיע לשעורו זוהי גדלות. יונק מתחלה כשהוא צריך לעליונו, השלים והלביש, עשה את שלו.
-
-
-Comment se fait le ZIVOUG ? NOUKVAH élève les MAIM NOUKVIN [opère] un tri des KELIM et en contrepartie, les lumières de MAH descendent. Elles sont arrangées en elle (dans NOUKVAH) – c’est ce qu’on appelle le IBOUR. Elles sortent pour retrouver leur position, c’est la LEIDAH. [Quand] l’Inférieur s’élève au niveau du Supérieur et atteint sa taille, c’est la GADLOUT. Au début il « tête » puisqu’il dépend du Supérieur. Il se parfait, s’habille et acquiert son indépendance.
 
 
 ###### Asarah Perakim LeRamchal 3:3
@@ -211,18 +184,12 @@ Comment se fait le ZIVOUG ? NOUKVAH élève les MAIM NOUKVIN [opère] un tri des
 עלייתם של מלכים מ' יום. כיצד, י' ימים חסד ונצח לנצח דאצילות. וי' ימים דעת ות"ת ליסודו. וי' גבורה הוד להודו. וי' יסוד ומלכות למלכותו.
 
 
-L’élévation des MELAKHIM dure 40 jours. Comment ? Dix jours pour HESSED et NETSAH jusqu’à NETSAH de ATSILOUT. 10 jours pour DAAT et TIFERET jusqu’à YESSOD. Dix jours pour GUEVOURAH et HOD jusqu’ HOD. Dix jours pour YESSOD et MALKHOUT jusqu’au niveau de MALKHOUT.
-
-
 ###### Asarah Perakim LeRamchal 3:4
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/3:4](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/3:4)
 
 
 נתקן עתיק דו"נ, מ"ה שלו זכר לפניו, וב"ן שלו נוקבא לאחוריו. פני מ"ה מלפניו, ופני ב"ן לאחוריו, נמצא עתיק כולו פנים. נתקן א"א דכר ונוקבא, הזכר מימינה והנוקבא משמאלו תקונו של א"א מזווגו של עתיק. תקונו של עתיק מזווג עליון שלמעלה ממנו.
-
-
-ATIK est réparé par DOUN. Son MAH est son masculin devant lui et son BEN, son féminin derrière lui. La face de MAH devant lui et celle de BEN derrière lui. Ainsi, ATIK n’est fait que de face. ARIKH ANPIN est réparé par le masculin et le féminin, le masculin à sa droite et le féminin à sa gauche. La réparation de ARIKH ANPIN est faite par le ZIVOUG d’ATIK. La réparation d’ATIK s’opère par le ZIVOUG de ce qui est au-dessus de lui.
 
 
 ###### Asarah Perakim LeRamchal 3:5
@@ -233,18 +200,12 @@ ATIK est réparé par DOUN. Son MAH est son masculin devant lui et son BEN, son 
 מזווגו של א"א, נתקנים אבא ואמא, זה זכר וזו נקבה. ומזווגם ז"א ונוקבא. יסודו של עתיק כלה בחזהו של א"א, וחו"ג מתגלים ממנו, יצאו הגבורות ראשונה, מפני דוחקם של חסדים, סובבו את היסוד לכל רוח. יצאו החסדים, חצים לימין ודחו את הגבורות כולם לשמאל, ירדו חצים מן החזה ולמטה. והחסדים יורדים כנגדם למתקם, נמצאו ב' חסדים וחצי מגולים, וב' חסדים וחצי מכוסים, מוצאים הארתם לחוץ. יצאו מן החסדים אבא וישראל סבא לימין של אריך. ומן הגבורות אמא ותבונה לשמאל. אמא ותבונה רגליה של זו בראשה של זו. משא"כ אבא ויש"ס, ששני חצאיהן של גבורות מגולות כאחת, וחצים של חסדים מכוסה ביסוד.
 
 
-Du ZIVOUG d’ARIKH ANPIN sont arrangés ABBA et IMAH, l’un masculin, l’autre féminin et de leur ZIVOUG [sont arrangés] ZA et NOUKVAH. Le YESSOD d’ATIK est inclus dans la poitrine de ARIKH ANPIN et les HASSADIM et les GUEVOUROT se révèlent de lui. Les GUEVOUROT sortirent en premier du fait de la pression des HASSADIM, elles encerclèrent YESSOD de tous les côtés. Les HASSADIM sortirent, leurs moitiés à droite et pressèrent toutes les GUEVOUROT à gauche. La moitié [des GUEVOUROT] descendirent de la poitrine vers le bas et la moitié des HASSADIM descendirent à leur rencontre pour les apaiser. Il y a donc deux HASSADIM et demi révélés et deux et demi cachés qui projettent leurs lumières vers l’extérieur. Des HASSADIM, sortirent ABBA et ISRAËL SABBA à droite d’ARIKH et des GUEVOUROT, IMAH et TVOUNAH à sa gauche. IMAH et TVOUNAH sont les jambes de l’une dans la tête de l’autre. Ce qui n’est pas le cas de ABBA et ISRAËL SABBA. Car les deux moitiés des GUEVOUROT sont dévoilées comme une seule tandis que la moitié des HASSADIM est caché dans YESSOD.
-
-
 ###### Asarah Perakim LeRamchal 3:6
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/3:6](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/3:6)
 
 
 או"א שני מוחותיו של אצילות, מלבישים זרועותיו של א"א. בנינם ממ"ה וב"ן, ותקוניהם מאורותיו של א"א. מג' פרקים של זרועות, ומתפארת. מג' פרקים ראשונים של חג"ת לחב"ד שלהם. מפרקים השניים לחג"ת שלהם. מפרקים השלישיים לנה"י שלהם. פרקו הראשון של ימין מתלבש בראשו של אבא, כנגדו בשמאל באמא. שני לו בחג"ת של זה וזה. שלישי לו בנה"י. והת"ת נכסה תחתיהם מאליו עד החזה.
-
-
-ABBA et IMAH sont les deux MOHIN (cerveaux) d’ATSILOUT qui habillent les bras d’ARIKH ANPIN. Leur construction émane de MAH et BEN et leur arrangement des lumières d’ARIKH ANPIN et aussi des trois parties des bras et de TIFERET. Des trois premières parties de HAGAT (HESSED et GUEVOURAH) pour leurs HABAD (HOKHMAH, BINAH et DAAT). Des secondes parties [seront faites] leurs HAGAT et de leurs troisièmes parties, leurs NEHI. La première partie de la droite s’habille dans la tête d’ABBA et face à lui, celle de gauche [dans celle] d’IMAH, les deuxièmes dans HAGAT de l’un et l’autre et ses troisièmes dans NEHI. Et TIFERET est recouverte en dessous d’eux jusqu’à la poitrine.
 
 
 ###### Asarah Perakim LeRamchal 3:7
@@ -255,18 +216,12 @@ ABBA et IMAH sont les deux MOHIN (cerveaux) d’ATSILOUT qui habillent les bras 
 אבא ואמא, מ"ה ב"ן בשניהם, נתחברו זה בזה, נתן אבא ב"ן שלו לאמא, ונטל מ"ה שלה לעצמו. ב' מ"ה בימין אבא ויש"ס. וב' ב"ן משמאל אמא ותבונה.
 
 
-ABBA et IMAH [ont] MAH et BEN en eux deux. Lorsqu’ils s’unirent l’un à l’autre et ABBA donne son BEN à IMAH et prit le MAH de IMAH pour Lui. Deux MAH à droite : ABBA et ISRAËL SABBA et deux BEN à gauche IMAH et TEVOUNAH.
-
-
 ###### Asarah Perakim LeRamchal 3:8
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/3:8](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/3:8)
 
 
 ישסו"ת כיצד, מלכותם של או"א נעשית פרצוף לעצמו. וחצי ת"ת ונה"י שלהם מלובשים מוחין בתוכם. חזרו או"א להשתלם משם ולמעלה, נמצאו או"'א כלים בחזהו של א"א. ישסו"ת בטבורו. אבא ויש"ס, אמא ותבונה, פעמים שנים, ופעמים אחד, שהם מתחברים זה בזה.
-
-
-ISRAEL SABBA et TVOUNAH comment ? Les MALKHOUT de ABBA et IMAH devinrent des PARTZOUF séparés et la moitié de leurs TIFERET et NEHI s’habillent comme MOHIN à l’intérieur d’eux. ABBA et IMAH furent rendus complets de là vers le haut. Alors, ABBA et IMAH devinrent des KELIM dans la poitrine de ARIKH ANPIN et ISRAEL SABBA dans son nombril. ABBA et ISRAËL SABBA, IMAH et TEVOUNAH sont parfois deux et parfois un quand ils s’unissent l’un à l’autre.
 
 
 ###### Asarah Perakim LeRamchal 3:9
@@ -277,18 +232,12 @@ ISRAEL SABBA et TVOUNAH comment ? Les MALKHOUT de ABBA et IMAH devinrent des PAR
 מוחין של ז"א מאו"א מלובשים בכלים שלהם, זהו הצלם, כיצד: מלכותו של עליון, פנימיות בתחתון, מלכותם של או"א בז"א. ונה"י נכנסים ט' פרקיהם בט' אבריו, זה צ'. ז' ראשונות מקיפים עליו מבחוץ ל' מ' שלו.
 
 
-Les MOHIN de ZA [viennent] de ABBA et IMAH. Ils sont habillés dans leurs KELIM et ils constituent le TSELEM. Comment ? La MALKHOUT du Supérieur est l’intériorité de l’Inférieur. Les MALKHOUT de ABBA et IMAH sont dans ZA. Les NEHI font entrer leurs 9 parties dans ses 9 membres, ce que symbolise la lettre TSADE (du mot TSELEM) et les SEPT RICHONOT (les 7 premières SEFIROT de HOKHMAH à TIFERET incluant DAAT) l’encerclent de l’extérieur, ce que représentent les deux lettres LAMED MEM.
-
-
 ###### Asarah Perakim LeRamchal 3:10
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/3:10](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/3:10)
 
 
 או"א ישסו"ת שניים, ז"א למטה מכולם, מוחיו מישסו"ת מלכות שלהם צלם שלו. אלו ישסו"ת שניים מן החזה שלהם ולמטה ניתן לו למוחיו, ונעשים כנגדם נה"י חדשים, משתלשלים ויורדים מאחוריו עד כנגד החזה. וזו אם שרובצת על בניה. מן החזה ולמעלה ל' מ' שלו. זה גדלות אי.
-
-
-ABBA et IMAH [se distinguent de] ISOT (ISRAËL SABBA et TEVOUNAH) qui sont deux, ZA est le plus bas de tous et ses MOHIN [viennent de] ISRAËL SABBA et TVOUNAH. Leurs MALKHOUT est son TSELEM, ce sont les deuxièmes ISOT. De leur poitrine (de ISOT numéro deux) vers le bas, on lui (à ZA) attribue des MOHIN. On fait en contrepartie des nouveaux NEHI qui tombent par degré derrière lui eux jusqu’au niveau de la poitrine. C'est [comme] une mère couvant ses petits. De la poitrine (de ISOT numéro deux) vers le haut correspond ses lettres LAMED MEM. C’est la première croissance.
 
 
 ###### Asarah Perakim LeRamchal 3:11
@@ -299,18 +248,12 @@ ABBA et IMAH [se distinguent de] ISOT (ISRAËL SABBA et TEVOUNAH) qui sont deux,
 נעשו א' וז"א למטה מהם, מוחיו מאו"א מלכות שלהם צל"ם שלו. אין כאן ישסו"ת אלא א', מן החזה ולמטה צ' שלו, והשאר ל' מ' שלו הרי זה גדלות ב'.
 
 
-Quand tous forment un, alors ZA est en dessous d’eux, ses MOHIN viennent de ABBA et IMAH et leurs MALKHOUT forment son TSELEM. Il n’y a alors qu’un seul ISOT. De la poitrine vers le bas, c'est son TSADE et l’autre partie forme les lettres LAMED MEM. C’est la deuxième croissance.
-
-
 ###### Asarah Perakim LeRamchal 3:12
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/3:12](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/3:12)
 
 
 זווג של או"א תמידי, וישסו"ת לפרקים. זווג חיות העולמות תמידי. ושל מוחין בזמנם.
-
-
-Le ZIVOUG d’ABBA et IMAH est constant et [celui] de ISOT est occasionnel. Le ZIVOUG pour le maintien en vie des mondes est permanent, celui des MOHIN est occasionnel.
 
 
 
@@ -324,18 +267,12 @@ Le ZIVOUG d’ABBA et IMAH est constant et [celui] de ISOT est occasionnel. Le Z
 **זעיר אנפין -** ז"א ששה קצותיו של עולם, ומלכות נוקבא שלו. קפל א"א את רגליו, והעלה חג''ת שלו עליו, עלו כליו של ז"א אחריהן והלבישום, כצורתן בא"א, כך צורתן בז"א, ג' גו ג' ומלכות רביעית אחריהם על היסוד. נטלם א"א ובררם והוציאם בזווגו. נטלם או"א ותקנום לגמרי, בג' ימים, ובמ' יום, בג' חדשים, ובג' עבורים.
 
 
-ZEÏR ANPIN - ZA [se compose des] 6 extrémités du monde et MALKOUT est sa NOUKVAH. ARIKH ANPIN a replié ses jambes et les a dissimulé sur son HAGAT. Les KELIM de ZA s’élevèrent derrière eux et les habillèrent. La forme qu’ils ont dans ARIKH ANPIN est la même que celle dans ZA: trois au-dessus de trois et MALKHOUT ensuite la quatrième après eux sur YESSOD. ARIKH ANPIN les prit et opéra un tri et les a sortis par son ZIVOUG. ABBA et IMAH les prirent et les ont réparés complètement : en 3 jours, puis en 40 jours, ensuite en trois mois et trois IBOURIM (gestation).
-
-
 ###### Asarah Perakim LeRamchal 4:2
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/4:2](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/4:2)
 
 
 ג' ימים כיצד, אלו ג' ימי קליטה, יום א' תיקן אבא את הימין שבהם. יום ב' אמא את השמאל שבהם. יום ג' נתן אבא את שלו באמא. ונתחברו אלה באלה. ג' מילוים הם: מ"ו ל"ז, י"ט. מילויו של מ"ה, י"ט. ושל ס"ג, ל"ז. ושל ע"ב, מ"ו. תקונו של ז"א, ו' מי"ט נכנסים ביום א', ו' בב', ז' בג', למה ווין, שקוין של ז"א נתקנים בהם. ובשלישי א' יותר, מפני חבורם של אורות. ל"ז, בל"ז יום, הרי מ' יום, נוצר הולד באורה של אמא. מ"ו במ"ו יום, כמשלוש חדשים זמן היכרו של עבור.
-
-
-En 3 jours, comment ? Ce sont 3 jours d’intégration. Le premier jour : l’arrangement par ABBA de leur droite (celle de ZOUN). Le deuxième jour : l’arrangement par IMAH de leur gauche. Troisième jour : ABBA donna ce qu’il avait fait à IMAH et ils (ZOUN) se sont liés l’un à l’autre. Les trois MILOUÏM sont : le MILOUÏ de MAH est dix-neuf et de SAG, trente-sept et de AV, quarante-six. Concernant le TIKOUN de ZA : six [étincelles] sur dix-neuf entrent le premier jour, six entrent le deuxième jour et sept le 3ème jour. Pourquoi six ? Car les rayons (SEFIROT) de ZA sont réparés par elles. Et le 3ème jour, il y en a une de plus à cause de l’union des lumières. Trente-sept [étincelles] en trente-sept jours soit un total de 40 jours. L’enfant est formé par la lumière de IMAH. Quarante-six [étincelles] en 46 jours, soit environ 3 mois, le temps nécessaires de constat d’un fœtus.
 
 
 ###### Asarah Perakim LeRamchal 4:3
@@ -346,18 +283,12 @@ En 3 jours, comment ? Ce sont 3 jours d’intégration. Le premier jour : l’ar
 ג' בנינו של ז"א: אורות, נצוצין, כלים. כלים שנשברו. נצוצות שירדו. אורות שנסתלקו. חוזרים ונתקנים זה בזה. בג' עיבורים, של ז' חדשים, ושל ט', ושל י''ב. אמא ותבונה מתחברות כא', וג' מקומות של יסוד יש בהן. יסודה של אמא. ויסודה של תבונה. ומקום החתך, כשהן מתפרדות נחתכות זו מזו. נתקנים כלים ביסודה של תבונה. נצוציו במקום החתך. ואורותיו ביסודה של תבונה. כנגדם למטה ג' מדורות.
 
 
-L’édification de ZA s'opère à trois niveaux : les lumières, les étincelles et les KELIM : les lumières qui sont parties, reviennent et sont réparées l'une dans l'autre grâce aux trois IBOURIM : des sept mois, des neuf [mois] et des 12 [mois]. IMAH et TVOUNAH s’unissent et ne font qu’un et elles renferment 3 emplacements de YESSOD : YESSOD de IMAH, YESSOD de TVOUNAH et le lieu de la cassure quand elles se séparent et se coupent l’une de l’autre. Ses KELIM (de ZA) se réparent par le YESSOD de TVOUNAH, ses étincelles par le lieu de la cassure et ses lumières par YESSOD de TVOUNAH (autre version : de BINAH). Cela correspond ici-bas aux trois compartiments [de l’utérus] (Cf. TB Niddah 31a).
-
-
 ###### Asarah Perakim LeRamchal 4:4
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/4:4](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/4:4)
 
 
 גופו של ז"א עשר ספירות, נתבררו ז' ספירות בז' חדשים. וג' ספירות בכ"ד חדשים של יניקה, ח' חדשים לא'. ז' שהם ט' שדעת מתחלק: לחסדים, וגבורות.
-
-
-Le corps de ZA est constitué de 10 SEFIROT. Les 7 [premières] SEFIROT (de HOKHMAH à NETSAH y compris DAAT) furent sélectionnées en 7 mois et les 3 [autres] SEFIROT (HOD, YESSOD, MALKHOUT) dans les 24 mois de la YENIKA (allaitement), huit mois chacune. Sept qui sont en réalité 9 car DAAT se subdivise en HASSADIM et GUEVOUROT.
 
 
 ###### Asarah Perakim LeRamchal 4:5
@@ -368,18 +299,12 @@ Le corps de ZA est constitué de 10 SEFIROT. Les 7 [premières] SEFIROT (de HOKH
 ג' כלים הם: נה"י כלי א', פנימי לו חג"ת. פנימי לו חב"ד. וג' בשמות בתוכם, נפש בנה"י. רוח בחג"ת. נשמה בחב"ד. אימתי הם נתקנים, בעבור, יניקה, ומוחין.
 
 
-Les 3 KELIM sont : NEHI, premier KELI ; HAGAT à l’intérieur et HABAD à l’intérieur de HAGAT. Et trois NECHAMOT sont en eux : NEFECH dans NEHI, ROUAH dans HAGAT et NECHAMAH dans HABAD. Quand sont-ils réparés ? Lors du IBOUR, de la YENIKAH et [de la réception] des MOHIN.
-
-
 ###### Asarah Perakim LeRamchal 4:6
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/4:6](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/4:6)
 
 
 כיצד נה"י בעיבור, נה"י וחג"ת חצוניות, וחב"ד נפש בתוכם. חג"ת ביניקה, נה"י וחג"ת חצוניות, וחב"ד רוח בתוכם. חב"ד בגדלות, אלו חג"ת שעולים ונעשים חב"ד. ונה"י במקומם, ונה"י חדשים מתחדשים להם למטה. חב"ד יורדים בכולם, זוהי נשמה שבה: נפש, רוח, נשמה, חיה, יחידה. נר"ן פנימיים, ח"י מקיפים להם. חזרו כל הכלים חיצוניות לגבה, ג' של ג': נה"י חג"ת חב"ד בנה"י. נה"'י חג"ת חב"ד בחג"ת. נה"י חג"ת חב"ד בחב"ד. ונר"ן של גדלות בתוך כולם, כנגדם באדם: בשר, גידין, ועצמות, ונר"ן בתוכם.
-
-
-Que se passe-t-il pour NEHI lors du IBOUR ? Ses NEHI et HAGAT représentent son extériorité et HABAD, la NEFECH en eux. Et HAGAT lors de la YENIKA ? NEHI et HAGAT, son extériorité et HABAD, le ROUAH en eux. Et HABAD lors de la GADLOUT ? ces HAGAT s’élèvent et se font HABAD, et les NEHI prennent leur place et d’autres NEHI se renouvèlent en bas. HABAD descendent dans tous, et cela correspond à la NECHAMAH dans laquelle on trouve NRNHY (NEFECH, ROUAH, NECHAMAH, HAYAH, YEHIDAH). NRN à l’intérieur HY sont leurs MAKIFIM. Tous les KELIM reviennent comme extériorité par rapport à eux. Trois composé de trois : NEHI, HAGAT, HABAD dans NEHI. NEHI, HAGAT, HABAD dans HAGAT. NEHI, HAGAT, HABAD dans HABAD. Et NRN de GADLOUT à l’intérieur de eux tous. Idem pour l’homme avec sa chair, ses nerfs et ses os et NRN sont en eux.
 
 
 ###### Asarah Perakim LeRamchal 4:7
@@ -390,18 +315,12 @@ Que se passe-t-il pour NEHI lors du IBOUR ? Ses NEHI et HAGAT représentent son 
 נעשו כל הכלים נה"י. וכל חג"ת חג"ת. וכל חב"ד חב"ד. שמנה"י עצמות חב"ד, מחג"ת קרומות חב"ד, מחב"ד מוחין. שכן בגופו של אדם, עצמות וקרומות ומוחין, ונשמה בתוכם. חזרו כל החצוניות נה"י וחג"ת, וכל הפנימיות חב"ד להם, כנגדם באדם גוף ונשמה. נחלקו הכלי לפנימי וחצון, ונשמה בתוכם. אורות ונצוצות, גופו של ז"א משוכלל בכל אלו.
 
 
-Tous les [KELIM] de NEHI deviennent NEHI, et tous ceux de HAGAT, HAGAT et tous ceux de HABAD, HABAD. HABAD qui provient de NEHI, forment les os, de HAGAT, forment les veines, de HABAD, les MOHIN ; Car en effet, le corps de l’homme se compose d’os, de veines et de cerveaux et la NECHAMAH réside en eux. Avec le retour de toute l'extériorité, il y NEHI et HAGAT et de toute l’intériorité, leur HABAD. Cela correspond pour l’homme à son corps et à sa NECHAMAH. Et les KELIM se séparèrent en intérieurs et extérieurs et la NECHAMAH en eux est lumières et les étincelles. Le corps de ZA se compose de tout cela.
-
-
 ###### Asarah Perakim LeRamchal 4:8
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/4:8](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/4:8)
 
 
 ד' עיבורים הם, ב' בחצוניותו, וב' בפנימיותו. עיבור דו"ק, ועיבור דמוחין. עיבור א' י"ב חדשים, שני לו ט' בחצוניות. כנגדם בפנימיות של ט', ושל ז'.
-
-
-Il y a 4 IBOURIM (pour ZA) : 2 [pour son] extériorité et 2 pour son intériorité : IBOUR de VAK et IBOUR des MOHIN. Le premier IBOUR est des 12 mois et le deuxième de 9 [mois], ceci pour son extériorité. En revanche, pour son intériorité, ils sont de 9 [mois] et de 7 [mois].
 
 
 ###### Asarah Perakim LeRamchal 4:9
@@ -412,18 +331,12 @@ Il y a 4 IBOURIM (pour ZA) : 2 [pour son] extériorité et 2 pour son intériori
 היניקה כ"ד חדשים, בירורם של: הוד, יסוד, מלכות. ממנה לגדלות, י"א שנה ויום א'. כיצד, ז' פרקיהם של נה"י דתבונה בז' שנים, ועטרה שלה ביום א' יוצאים החסדים המגולים מן החזה ולמטה, יורדים ונכללים ביסוד, וחוזרים בקויהם ועולים מלמטה למעלה, עד שעולים בכל ששה קצותיו. ה' גבורות יורדות אחריהן, ונמתקין ביסוד, ב' וחצי בירידה. והשאר בחזירתם של חסדים, עולים וממתיקים אותם, החסדים גידולו של זעיר. והגבורות גידולה של נוקבא. שהנהגתו של זכר לימין. ושל נוקבא לשמאל.
 
 
-La YENIKAH dure 24 mois pour la clarification de HOD, YESSOD et MALKHOUT. Ensuite, pour sa GADELOUT, il faut onze années et un jour. Pourquoi ? Les 7 parties de NEHI de TVOUNAH [entrent dans ZA] en 7 années et sa couronne en un seul jour. Alors, sortent les HASSADIM dévoilés de la poitrine vers le bas. Ils descendent et se rassemblent dans YESSOD, et ils reviennent dans les piliers du bas en haut jusqu’à ce qu’ils s’élèvent dans toutes les 6 extrémités. Cinq GUEVOUROT descendent à leur suite et s’adoucissent dans YESSOD, deux et demi lors de la descente et le reste, lors du retour des HASSADIM qui s’élèvent et les adoucissent. Les HASSADIM participent à la croissance de ZEÏR et les GUEVOUROT à celle de NOUKVAH. Car la direction du masculin se fait par la droite et celle de NOUKVAH pour la gauche.
-
-
 ###### Asarah Perakim LeRamchal 4:10
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/4:10](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/4:10)
 
 
 חזרו החסדים לחסד ולגבורה, הגדילום והם נכפלים, נמצאו כל אחד ו' שלישים, ג' נשארים במקומם, ב' מחסד עולים לחכמה. וב' מגבורה עולים לבינה. והשלישי שבשניהם. לימין ושמאל שבדעת. נכפלו ב' שלישי תפארת ונעשו ד', ב' למקומם. א' לכתר נוקבא. וא' עולה למכוסה ומכפילה נשאר א' במקומו, וא' מעלהו עמו עד הכתר, נמצאו ב' מלכים משתמשים בכתר א', וז"א נשלם בשלו. עלייתם של חסדים בחב"ד ג' שנים. ושנה לכתר השורה על גביהם, יומם של חסדים עולים לכתר, והרי י"ג שנים ויום א', זוהי גדלות.
-
-
-Les HASSIDIM retournèrent vers HESSED et GUEVOURAH se développèrent jusqu’à doubler [de taille]. Chacun fait six tiers, trois restèrent à leur place, deux s’élevèrent de HESSED jusqu’à HOKHMAH et deux autres de GUEVOURAH à BINAH et le tiers qui est commun aux deux, va à la droite et à la gauche de DAAT. Deux des tiers de TIFERET doublèrent et devinrent quatre tiers, deux [restèrent] à leur place, un s’éleva vers KETER de NOUKVAH, un autre vers celui qui est caché et le doubla [de taille]. Un reste à sa place et un autre monte avec lui jusqu’à KETER. Ainsi, deux rois utilisent une seule couronne. Et ZA se parfait avec la sienne. L’élévation des HASSADIM dans HABAD prend trois années plus une année pour KETER qui se positionne au-dessus d’eux. C’est la durée nécessaire aux HASSADIM pour monter vers KETER. Au total, treize années et un jour, c’est la croissance.
 
 
 ###### Asarah Perakim LeRamchal 4:11
@@ -434,18 +347,12 @@ Les HASSIDIM retournèrent vers HESSED et GUEVOURAH se développèrent jusqu’�
 למעלה מצ', ל' מ' מקיפים, זמנם שתי שנים, אלו מאמא. פנימים דאבא ג' שנים, וב' שנים למקיפים, הרי זה מלוי זקן.
 
 
-Au-dessus de TSADE, LAMED et MEM forment une couronne. Le temps nécessaire pour cela est de deux années et ils proviennent d’IMAH. La [présence] des intérieurs d’ABBA prend trois ans et deux années pour ceux qui les entourent. Ceci constitue la complétude de la barbe.
-
-
 ###### Asarah Perakim LeRamchal 4:12
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/4:12](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/4:12)
 
 
 בתבונה קטנות וגדלות, קטנות א' וגדלות א'. כנגדם באמא, קטנות וגדלות ב'. כענינו בא' כן ענינו בב', שמוחין הראשונים מלמטה, והשניים מלמעלה.
-
-
-Dans TVOUNAH, il y a [les processus de] KATNOUT (enfance) et GADLOUT (croissance) : première KATNOUT et première GADLOUT. En parallèle, dans IMAH, il y a les deuxièmes KATNOUT et GADLOUT. La configuration est la même pour les premières et les deuxièmes : les premiers MOHIN viennent du bas tandis que les seconds, du haut.
 
 
 
@@ -459,18 +366,12 @@ Dans TVOUNAH, il y a [les processus de] KATNOUT (enfance) et GADLOUT (croissance
 **נוקבא דז"א -** קביעותה של נוקבא, נקודה א' שביעית לששה. עלה הזעיר אנפין, עלתה אחריו. בעיבור, וביניקה, ובגדלות.
 
 
-NOUKVAH de ZA - L’état [premier] de NOUKVAH est un point. C’est la septième [SEFIRAH] après les six. Quand ZA monte, elle s’élève après lui lors du IBOUR puis de la YENIKAH et de la GADLOUT.
-
-
 ###### Asarah Perakim LeRamchal 5:2
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/5:2](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/5:2)
 
 
 ו"ק, ג' גו ג', והמלכות רביעית אחריהן על היסוד, ירדו נה"י ונגלו חג"ת, נשארת המלכות דבוקה בת"ת מאחוריו, עלו חג"ת ונעשו חב"ד, עלתה המלכות עמהם ונשרשה בדעת.
-
-
-[Lors du IBOUR], VAK (les six extrémités de ZA) sont trois sur trois. Et MALKHOUT est la quatrième après elles sur YESSOD. [Pendant la YENIKA], NEHI descendirent et HAGAT se dévoilèrent. MALKHOUT resta attachée à l’arrière de TIFERET. [Lors de la GADLOUT], HAGAT s’élevèrent et devinrent HABAD, MALKHOUT s’éleva avec elles et s’enracina dans DAAT.
 
 
 ###### Asarah Perakim LeRamchal 5:3
@@ -481,18 +382,12 @@ NOUKVAH de ZA - L’état [premier] de NOUKVAH est un point. C’est la septièm
 יורדת להבנות בנינה מאחורי נה"י שלו. מאחורי ת"ת בכתר. נו"ה בחו"ב. יסוד בדעת שבין כתפיה. אלו פרקים ראשונים. והשאר בשאר גופה. ח' שנים לח' פרקים. שיסודו של זכר ארוך ב' פרקים. נמצא כלה בסוף ת"ת שלה. שמשם יורדות הגבורות ממנו ליסוד שלה, ביום א', חוזרים מלמטה למעלה, מיסוד לת"ת, שנה א'. ממנו לדעת שנה א'. שנה א' לכתר שלה, מדעת לכתר א', אלו י"ב שנה ויום א', שהנוקבא מוקדמת להזכר, נמצא דו"נ מדובקים באחוריהם, ועליהם הוא אומר אחור וקדם צרתני.
 
 
-Une descente [de NOUKVAH] nécessaire à sa construction. La construction [de NOUKVAH] s’opère à partir des arrières des NEHI de ZA. TIFERET [de ZA] dans KETER [de NOUKVAH], NETSAH et HOD [de ZA] dans HOKHMAH et BINAH [de NOUKVAH], YESSOD [de ZA] dans DAAT [de NOUKVAH] qui se trouve « entre ses épaules ». Ceci concerne les premières parties [de NEHI], les autres dans le reste de son corps (à elle). Huit années pour huit parties car la mesure du YESSOD du masculin est de deux parties. Il (YESSOD) se retrouve tout à la fin de sa TIFERET à elle et à partir de là, descendent de lui les GUEVOUROT au niveau de son YESSOD à elle et ceci en un jour. Elles reviennent du bas vers le haut : de YESSSOD à TIFERET en une année, d’elle à DAAT en une année, une année pour [construire] son KETER à elle, de DAAT à KETER en une année. Au total, 12 années et un jour car la NOUKVAH précède le masculin [d’une année]. Ainsi DOUN (lire ZOUN) s’attachent par leurs arrières et sur eux il est dit : « Tu me serres de près derrière et devant… » (Psaume 139 :5).
-
-
 ###### Asarah Perakim LeRamchal 5:4
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/5:4](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/5:4)
 
 
 יוצא אימא מז"א, ומוחיו בתוכה, ונה"י אבא מלובשים בה. נכנסים ובונים את הנוקבא, מתוקנת ע"י, וחסד נמשך לז"א, ודוחה הגבורות שבאחוריו, וניתנים על ידיהם לנוקבא, וננסרה ממנו. נמצאת נוקבא בנינה לשמאל, וז"א לימין. חוזרים זה כנגד זה, ונבנית לפנים. עליהם הוא אומר, ויבן ה' אלקים את הצלע ויביאה אל האדם.
-
-
-Quand IMAH sort de ZA, ses MOHIN (ceux de ZA) sont en elle et les NEHI de ABBA sont [aussi] habillés en elle. Ils entrent et construisent NOUKVAH qui est arrangée par eux. Et HESSED est attiré vers ZA qui repousse les GUEVOUROT qui sont sur ses arrières. Elles sont données à NOUKVAH par eux (les arrières de ZA) et elle se coupe de lui. Il s’avère que NOUKVAH est construite par la gauche et ZA par la droite. Il reviennent face à face elle est construite devant lui. Sur eux, il est dit : « YKVK ELOKIM construisit une femme à partir du côté qu’il prit à ADAM et il l’a présenta à ADAM » (Genèse 2 :22)
 
 
 ###### Asarah Perakim LeRamchal 5:5
@@ -503,18 +398,12 @@ Quand IMAH sort de ZA, ses MOHIN (ceux de ZA) sont en elle et les NEHI de ABBA s
 בנינו של פרצוף, בכ"ב אותיות. כ"ב לנוקבא מז"א. נכללים ביסודה, ומנצפ"ך גבורות מ"ן בתוכם. וכ"ב אחרות ניתנות לה מאמא, שלא על ידו. ומנצפ"ך מ"ן בתוכם. כ"ב אותיות דלת וציר, נמצא שני דלתות ושני צירים, שהם ם' אחת. זהו הכלי. כ"ב אותיות מאימא נכללים כא', חודש לכ"ב אותיות, וה' חדשים לה' של מנצפ"ך ששה חדשים שבין נערות לבגרות.
 
 
-La construction d’un PARTZOUF [se fait] avec les vingt-deux lettres [de l’alphabet]. Vingt-deux [sont données] par ZA à NOUKVAH et sont incluses dans son YESSOD (à elle) ainsi que les cinq lettres finales (MEM, NOUN, TSADE, PE, KHAF) correspondant au GUEVOUROT et contenant des MAÏM NOUKVIN. Et vingt-deux autres lui sont données par IMAH et non par lui, ainsi que les cinq finales avec les MAIM NOUKVIN en eux. Les vingt-deux lettres forment un DALET avec un axe. Au total, deux DALET et deux axes qui forment un MEM, c’est un KELI. Vingt-deux lettres d’IMAH sont comme une. Un mois pour les vingt-deux lettres et cinq mois pour les cinq lettres finales (MEM, NOUN, TSADE, PE, KHAF), au total, six mois qui est l’écart qui sépare la jeune fille de sa puberté.
-
-
 ###### Asarah Perakim LeRamchal 5:6
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/5:6](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/5:6)
 
 
 ופרגוד בין עולם לעולם, שממנו יוצאין ע"ס של תחתון מע"ס של עליון. כל העולמות שוין, אלא שכוחם של העליונים יפה, יצאה בריאה התחילו הנפרדים, נשמותיהם של צדיקים מבריאה, למטה ממנה יצירה, שמשם מלאכים, למטה ממנה עשיה, שמשם גשמיים. כללם של העולמות ד', שבהם שולטים ד' אותיות של השם ב"ה: י' באצילות, שבו כל מדרגותיו נסדרות בתיקונם. וה' יורדת ממנו לבריאה, ומנהיגתה, ו' ליצירה. ה' לעשיה. כנגדם בעולם ד. צ. ח. ם. שכן הוא אומר, כל הנקרא בשמי ולכבודי בראתיו יצרתיו אף עשיתיו.
-
-
-Et il y a entre chaque monde un PARGOD (rideau) d’où sortent dix SEFIROT [du monde] inférieur à partir des dix SEFIROT [du monde] supérieur. Tous les mondes sont égaux, mais la force des [mondes] supérieurs est [plus] puissante. Quand BRIYAH sortit, les NIFRADIM (êtres séparés) apparurent. Les NECHAMOT des TSADIKIM sont issues de BRIYAH. En-dessous, [on trouve le monde de] YETSIRAH d’où sont issus les anges. Encore en-dessous, ASSIYAH d’où proviennent les choses matérielles. L’ensemble des mondes est de quatre sur lesquels gouvernent les quatre lettres du Nom d’HACHEM BAROUKH HOU. YOUD sur ATSILOUT dans lequel tous les degrés sont mis en ordre une fois réparés. Et de là descend le HE vers BRIYAH et le gouverne. VAV sur YETSIRAH et HE sur ASSIYAH. En parallèle [aux quatre mondes], il y a dans ce monde DALET TSADE HET MEM, le DOMEM (minéral), le TSOMEAH (végétal), le HAÏ (animal) et le MEDABER (l’humain) et à ce sujet il est dit : « Tous ceux qui se réclament de Mon Nom, tous ceux que, pour ma gloire, j'ai créés, formés et faits. » (Isaïe 43 :7)
 
 
 
@@ -561,9 +450,6 @@ The Female is inclusive of her branches, and she is adorned with her adornments.
 ביאה א', זהו שאמרו, האשה גולם הוא, ואינה כורתת ברית, אלא למי שעשאה כלי. נותן רוח בתוכה, זה בנימין, ב"ן, שבו מעלה בנים למעלה, אלו נשמותיהם של צדיקים. ואורות מאירים ממנה, להנהגתו של עולם. אלו אורות של ב"ן. כל תולדותיו של ב"ן, תלויים בהם. ומתרי"ג אבריה היא ממשיכתם. מחידושו של א"ס ב"ה שהוא מחדש בהם, אלו מ"ן ביאה שניה, יורדים כנגדם מ"ד, מיסודו של זכר. אלו אורות של מ"ה, וכל תולדותיו של מ"ה תלויים בו, מתרי"ג אבריו הוא ממשיכם. מחידושו של א"ס שהוא מחדש בהם, יורד הכול ביסודה, ויושב שם זמן עיבורו, יוצא ומתחלק לכל העולמות.
 
 
-Concernant le premier rapport, il est dit « une femme est un récipient non fini et ne se lie par serment qu’avec celui qui fait d’elle un KELI » (TB Sanhedrin 22b) Il insuffle en elle un ROUAH, cela correspond à Benyamin, BEN qui grâce à lui elle soulève ses enfants, ce sont les NECHAMOT des TSADIKIM. Et des lumières illuminent d’elle pour diriger le monde. Ce sont les lumières de BEN. Tous les engendrements de BEN dépendent d’elle et de ses 613 membres elle les attirent. Le renouvellement [des lumières] provient de EIN SOF BAROUKH HOU, qui renouvelle [les forces] en eux, ce sont les MAIM NOUKVIN. Le second rapport, les MAIM DOUKHIM descendent à leur rencontre à partir du YESSOD du masculin; ce sont les lumières de MAH et tous les engendrements de MAH dépendent de lui. De ses 613 membres, il les attire. Et le renouvellement [des lumières] provient de EIN SOF BAROUKH HOU, qui renouvelle [les forces] en eux. Tout descend dans son YESSOD à elle et y demeure pendant tout son IBOUR puis sort et se répartit dans tous les mondes.
-
-
 ###### Asarah Perakim LeRamchal 6:5
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/6:5](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/6:5)
@@ -572,18 +458,12 @@ Concernant le premier rapport, il est dit « une femme est un récipient non fin
 מ"ה וב"ן, בנינם של כל הנבראים, שבהם נראים מעשיו של א"ס ב"ה כמשפיע ומקבל. מתחדשים בזווגם של זו"ן. מ"ה מן הזכר, וב"ן מן הנקבה.
 
 
-MAH et BEN sont les fondements de toutes les créatures par lesquels on perçoit les actions d’EIN SOF BAROUKH HOU selon le principe de MACHPIA (émetteur) et MEKABEL (récepteur). Ils se renouvellent lors du ZIVOUG de ZOUN. MAH vient du masculin et BEN du féminin.
-
-
 ###### Asarah Perakim LeRamchal 6:6
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/6:6](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/6:6)
 
 
 ב' חיבורים לזווגם: נשיקין, ויסודות. נשיקין בראש, וזווגם כפול. רוחו של זכר בפיה של נקבה, ורוחה של נקבה בפיו של זכר. נמצא שתי רוחות מחוברים כא'. זווגם של יסודות, אחר שנתחברו, משפיע הזכר לנקבה, והנקבה לעולם.
-
-
-Il y a deux unions dans le ZIVOUG : les baisers et les organes. Les baisers au niveau de la tête et leur ZIVOUG est double. Le ROUAH du masculin dans la bouche du féminin et le ROUAH du féminin dans la bouche du masculin. Ainsi, les deux ROUHOT s’unissent en un. Le ZIVOUG des organes après qu’ils se sont connectés fait que le masculin influe sur le féminin et le féminin sur le monde.
 
 
 
@@ -597,18 +477,12 @@ Il y a deux unions dans le ZIVOUG : les baisers et les organes. Les baisers au n
 **פרצופים -**כללם של הפרצופין ב', עשר ספירות, ה' פרצופין. והשאר מתפשטים מהם: א"א ונוק'. או"א. ישסו"ת ראשונים. ישסו"ת שניים. ישראל ורחל, יעקב ולאה. מתלבשים אלו בתוך אלו.
 
 
-PARTZOUFIM - L’ensemble des PARTZOUFIM s’élève à 12 et le reste procède d’eux : ARIKH ANPIN et NOUKVAH, ABBA et IMAH, les premiers YESOT, les seconds YESOT 2, ISRAËL et RAHEL, YAACOV et LEAH, ceux-ci s’habillant dans ceux-là.
-
-
 ###### Asarah Perakim LeRamchal 7:2
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/7:2](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/7:2)
 
 
 פנימים מכולם א"א ונוק', פרצוף א' הם, שהזכר בימין והנקבה בשמאל. ועל זרועותיה אבא לימין, ואימא לשמאל. ג"פ בזרוע: הא' בחב"ד, הב' בחג"ת, הג' בנה"י, וכתרם בגרונו. יורדים ומגיעים עד טבורו, נמצא גופו עד הטבור, מכוסה תחתיהן, חציו מאבא, וחציו מאימא.
-
-
-Les PARTZOUFIM les plus intérieurs de tous sont ARIKH ANPIN et [sa] NOUKVAH. Ils forment un seul PARZOUF, le masculin à droite et le féminin à gauche. Et sur ses bras, [on trouve] ABBA à droite et IMAH à gauche. Le bras s’articule en trois parties : HABAD pour la première, HAGAT pour la seconde et NEHI pour la troisième. Et leurs KETER sont dans sa gorge et vont jusqu’à son nombril. Il s’avère que son corps est recouvert par eux jusqu’à son nombril, une moitié par ABBA et une moitié par IMAH.
 
 
 ###### Asarah Perakim LeRamchal 7:3
@@ -619,18 +493,12 @@ Les PARTZOUFIM les plus intérieurs de tous sont ARIKH ANPIN et [sa] NOUKVAH. Il
 ישסו"ת מחזיהם של או"א ולמטה, כתרם בחזה, ושאר כל גופם בפרקיהם של נה''י. מחזה שלהם, ישסו"ת שניים, כסדר הזה. נמצאו או"א כלים בחזהו של א"א. וישסו"ת בטבורו. כשבאים בז"א, מתארכים רגליהם בתוכו, ומגיעים עמו עד סוף העולם.
 
 
-YESOT va de la poitrine de ABBA et IMAH vers le bas. Leurs KETER sont dans la poitrine et le reste de l’ensemble de leurs corps [est] dans les parties de NEHI. De leur poitrine, YESOT 2 a un arrangement identique. Ainsi, ABBA et IMAH sont des KELIM d’ARIKH ANPIN. Et YESOT est dans son nombril. Quand ils viennent dans ZA, ils allongent leurs jambes dans lui et atteignent avec lui l’extrémité du monde.
-
-
 ###### Asarah Perakim LeRamchal 7:4
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/7:4](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/7:4)
 
 
 ז"א מחזיהם של ישסו"ת ולמטה, מתלבשים זב"ז, ומתלבשים בתוכה ורחל מחזה שלו ולמטה. פעמים אב"א, ופעמים פב"פ. יסודם של נקבות פרק וחצי. ושל זכרים ב' פרקים. נמצא יסודו של אבא יוצא מיסודה של אמא בתוכו של ז"א, מן החזה עד היסוד, שממנו יוצא יעקב, מחזהו של ז"א ולמטה, לפניו, פני ז"א באחוריו של יעקב. ופעמים שהוא בא לצדו, פניו לפני רחל, אלו אחוריים של אבא, שנעשים פרצוף באור יסודו. אחוריים של אימא, מן החזה של ז"א ולמעלה. נעשים פרצוף באור יסודה זו לאה, מן הדעת עד החזה, מאחוריו של ז"א. פניה באחוריו.
-
-
-ZA [se positionne] de la poitrine de YESOT vers le bas. Ils s’habillent l’un avec l’autre (ISRAËL SABA et TVOUNAH) et s’habillent dedans. ET RAHEL [se positionne] de sa poitrine (de ZA) vers le bas parfois dos à dos et parfois face à face. Le YESSOD des féminins [est long] d’une partie et demi tandis que celui des masculins de deux parties. Ainsi, le YESSOD de ABBA sort de celui de IMAH pour entrer dans ZA de sa poitrine jusqu’à son YESSOD. C’est de lui d’où sort YAACOV de la poitrine de ZA vers le bas devant lui, la face de ZA étant dans le dos de YAACOV ; Et quand parfois il vient sur son côté, son visage est devant RAHEL. Ce sont les arrières d’ABBA qui font un PARTZOUF (YAACOV) avec la lumière de son YESSOD (celui de ABBA). Les arrières d’IMAH de la poitrine de ZA vers le haut, font un PARTZOUF avec la lumière de son YESSOD à elle. Il s’agit de LEAH qui va de DAAT jusqu’à la poitrine, dans le dos de ZA sa face vers le dos de ZA.
 
 
 ###### Asarah Perakim LeRamchal 7:5
@@ -641,18 +509,12 @@ ZA [se positionne] de la poitrine de YESOT vers le bas. Ils s’habillent l’un
 מאחוריו של יעקב, בינו ובין ז"א, לאה דור המדבר נוקבא שלו. מב' צדדיו של ז"א שתי אורות באלכסון, ענני כבוד לימינו, ומן לשמאלו. מב' צדדיה של לאה, שתי אורות: מטה האלקים, ומטה משה. ומב' צדדיו של יעקב, שתי אותת: ערב רב לימינו, ועשו לשמאלו. נמצאו ג' שורות של ג' ג', כשרחל אב"א עומדים כסדר הזה.
 
 
-Dans le dos de YAACOV entre lui et ZA se trouve LEAH, la génération du désert, sa NOUKVAH. Des deux côtés de ZA, il y a deux lumières en diagonale, les nuages de gloire à sa droite et la manne à sa gauche. Des deux côtés de LEAH, la génération du désert, il y a deux lumières : le bâton d’ELOKIM et le bâton de Moïse. Des deux côtés de YAACOV, il y a deux signes (autre version : lumières) : le EREV RAV à sa droite et ESAU à sa gauche. Ainsi, on a trois lignes de trois et trois. Quand RAHEL est dos à dos, ils se tiennent dans cet ordre.
-
-
 ###### Asarah Perakim LeRamchal 7:6
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/7:6](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/7:6)
 
 
 י"ח לאה הם, ממלכיותיהם של או"א. כיצד: מלכות אבא במקומה. ומלכות אמא חוצה לה, הרי ב'. מלכותו של אבא, בוקע מלכותה של אימא, ומאיר חוצה, הרי ג'. מלכותה של אימא, בוקעת ויוצא, בוקעת גופו של ז"א, ומאירה חוצה לו הרי ד'. עיקר שבכולם זו שבחוץ, והשאר טפלות לה.
-
-
-Les 18 [aspects] de LEAH sont issus des royaumes de ABBA et IMAH. Comment ? MALKHOUT d’ABBA est à sa place et celle d’IMAH à l’extérieur d’elle et cela fait deux [aspects]. La MALKHOUT d’ABBA éclot de la MALKHOUT d’IMAH et illumine à l’extérieur d’elle. Cela fait trois. La MALKHOUT d’IMAH éclot et sort d’elle, elle éclot du corps de ZA et illumine en dehors de lui, cela fait quatre. La plus importante de toutes [les LEAH] est celle qui est à l’extérieur, les autres lui sont subordonnées.
 
 
 ###### Asarah Perakim LeRamchal 7:7
@@ -663,18 +525,12 @@ Les 18 [aspects] de LEAH sont issus des royaumes de ABBA et IMAH. Comment ? MALK
 ד' מוחין דגדלות, וד' מוחין דקטנות, הרי ח', התחיל של גדלות ליכנס, ולא גמרו של קטנות לצאת, הרי ח' אחרות. ושתים אחרות נוספות עליהם, א' מגדלות וא' מקטנות, מפני ריבוים של אורות, אלו י"ח נשים שהמלך מותר בהם.
 
 
-Il y a [pour ZA] quatre MOHIN de GADLOUT et quatre MOHIN de KATNOUT, cela fait huit [aspects de LEAH]. [Quand] ceux de GADLOUT commencent à entrer, ceux de KATNOUT n’ont pas encore fini de sortir, cela en fait huit autres. Et il y en a deux autres qui s’ajoutent à eux : un de KATNOUT et un de GADLOUT du fait de la multiplication des lumières. Celles-ci sont les dix-huit épouses qui sont permises au roi.
-
-
 ###### Asarah Perakim LeRamchal 7:8
 
 [https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/7:8](https://torahapp.org/share/book/Asarah%20Perakim%20LeRamchal/r/7:8)
 
 
 למעלה מן הפרצופין עתיק, זו מלכותו של א"ק, שנעשית עתיק באצילות. כנגד זה בבריאה, ממלכותה של אצילות. וכן יצירה. וכן עשיה. עתיק דו"נ, זכר בפניו, ונוקבא באחוריו, ראשונות של נוקבא למעלה, זו רישא דלא אתידע, תחתונות שבה מתלבשים בא"א: חסד בכתר. גבורה בחכמה. ת"ת בבינה. פרקים ראשונים של נה"י, בחג"ת. ושניים, בנה"י. ושלישים שבנו"ה, ומלכות עמהם, במלכות. יוצאים ומאירים בכל שאר העולמות.
-
-
-Au-dessus des PARTZOUFIM [se trouve] ATIK. C’est la MALKHOUT de ADAM KADMON qui devient ATIK dans ATSILOUT. Il en est de même dans BRIAH, il y a la MALKHOUT de ATSILOUT, et idem pour YETSIRAH et idem pour ASSIYAH. ATIK est masculin et féminin. Masculin devant et féminin derrière. Les [trois] premières [SEFIROT] de NOUKVAH sont au-dessus d’ATSILOUT, c’est la REICHA DELA ATIDA (RADLA ou la tête inconnue). Ses [sept] inférieures s’habillent dans ARIKH ANPIN : HESSED dans KETER, GUEVOURAH dans HOKHMAH, TIFERET dans BINAH, les premières parties de NEHI dans HAGAT, et les secondes dans NEHI et les troisièmes dans NETSAH et HOD et MALKHOUT avec elles dans MALKHOUT. Elles sortent et illuminent dans tous les autres mondes.
 
 
 
