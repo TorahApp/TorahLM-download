@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 947, License: Public Domain)
 
-Version (En): Tanslation by Rabbi Ephraim Piekarski (Segments: 535)
+Version (En): Tanslation by Rabbi Ephraim Piekarski; Sefaria Community Translation (Segments: 535)
 
 # Tosafot on Gittin — part 2 of 2
 

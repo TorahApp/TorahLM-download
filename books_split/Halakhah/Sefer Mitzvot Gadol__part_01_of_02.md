@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Munkatch, 1901 (Segments: 1450, License: Public Domain)
 
-Version (En): [fr] (Segments: 11)
+Version (En): Sefaria Community Translation; [fr] (Segments: 11)
 
 # Sefer Mitzvot Gadol — part 1 of 2
 

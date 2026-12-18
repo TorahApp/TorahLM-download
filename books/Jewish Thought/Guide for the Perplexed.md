@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Makbili Edition, Mif'al Mishneh Torah, 2024 (Segments: 1473, License: unknown)
 
-Version (En): Guide for the Perplexed, English Translation, Friedlander (1903) (Segments: 1454)
+Version (En): Guide des égarés, trans. by Salomon Munk, Paris, 1856 [fr] (Segments: 1454)
 
 
 ## Introduction of Ibn Tibon

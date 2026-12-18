@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): The Metsudah Tanach series, Lakewood, N.J (Segments: 503, License: CC-BY)
 
-Version (En): The Metsudah Tanach series, Lakewood, N.J (Segments: 503)
+Version (En): The Metsudah Tanach series, Lakewood, N.J; Sefaria Community Translation (Segments: 503)
 
 
 ## Chapter 1

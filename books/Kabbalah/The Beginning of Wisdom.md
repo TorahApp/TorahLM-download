@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Klalei Hatchalat HaChochmah, Jerusalem 2018 (Segments: 244, License: CC-BY-SA)
 
-Version (En): El Principio de la Sabiduría 8 [es] (Segments: 227)
+Version (En): The Beginning of Wisdom, trans. by Rabbi Amiram Markel and Michoel Tzvi Wolkenfeld, 2022; El Principio de la Sabiduría 8 [es]; El Principio de la Sabiduría 5 [es]; Sefaria Community Translation; El Principio de la Sabiduría 3 [es] (Segments: 227)
 
 
 ## Introduction

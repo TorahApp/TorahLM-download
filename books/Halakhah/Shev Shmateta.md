@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Shev Shmatta (Segments: 1180, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 50)
+Version (En): Shev Shmat'ta, Sponsored by Jacob and Suzanne Doft, trans. Rabbi Francis Nataf, 2018; Sefaria Community Translation (Segments: 50)
 
 
 ## Introduction

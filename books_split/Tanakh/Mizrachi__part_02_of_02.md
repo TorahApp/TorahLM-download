@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Four commentaries on Rashi. Warsaw, 1862 (Segments: 5297, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 14)
+Version (En): Sefaria Community Translation; Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 14)
 
 # Mizrachi — part 2 of 2
 

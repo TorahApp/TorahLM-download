@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Kinnot for Tisha B'Av -- Wikisource (Segments: 1090, License: CC-BY-SA)
 
-Version (En): Sefaria Community Translation (Segments: 264)
+Version (En): Sefaria Community Translation; Trans. Paul Fraylich, 2020 (Segments: 264)
 
 
 ## Kinot for Tisha B'Av Night

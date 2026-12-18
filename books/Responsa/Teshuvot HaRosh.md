@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): She'elot u'Teshuvot haRosh, Vilna, 1881 (Segments: 2033, License: Public Domain)
 
-Version (En): [fr] (Segments: 40)
+Version (En): Sefaria Responsa Anthology; Sefaria Community Translation; [fr] (Segments: 40)
 
 
 ## Klal 1

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sheiltot d'Rav Achai Gaon; Vilna, 1861 (Segments: 479, License: Public Domain)
 
-Version (En): [fr] (Segments: 4)
+Version (En): [fr]; Sefaria Community Translation (Segments: 4)
 
 
 ## Sheilta 1

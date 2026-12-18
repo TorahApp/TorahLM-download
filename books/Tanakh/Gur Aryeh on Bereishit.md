@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Gur Aryeh, Machon Yerushalyim, 1989-1995 (Segments: 1416, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 25)
+Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation; Publicado em 5784, Saymon Pires da Silva [pt]; YU Torah miTzion Beit Midrash (Segments: 25)
 
 
 ## Chapter 1

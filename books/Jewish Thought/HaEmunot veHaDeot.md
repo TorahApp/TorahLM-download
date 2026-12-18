@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Emunot we-Deot; Leipzig, 1864. (Segments: 214, License: Public Domain)
 
-Version (En): Saadia For All: A Creative Commons Translation of the Introduction to Emunot Vdeot by Zachary Kleiman (Segments: 214)
+Version (En): Sefaria Community Translation; google translate (Segments: 214)
 
 
 ## Introduction

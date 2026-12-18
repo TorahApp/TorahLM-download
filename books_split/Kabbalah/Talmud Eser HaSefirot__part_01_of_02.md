@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Jerusalem, 1956-1966 (Segments: 9919, License: Public Domain)
 
-Version (En): The Sefaria Sulam, 2023 (Segments: 454)
+Version (En): The Sefaria Sulam, 2023; Sefaria Community Translation (Segments: 454)
 
 # Talmud Eser HaSefirot — part 1 of 2
 

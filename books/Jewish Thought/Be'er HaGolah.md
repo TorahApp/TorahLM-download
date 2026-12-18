@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Be'er HaGolah, with footnotes and annotations by Rabbi Yehoshua D. Hartman, Machon Yerushalyim, 2002 (Segments: 529, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 6)
+Version (En): Sefaria Community Translation; Beer Hagolah, Maharal, translated using AI (Segments: 6)
 
 
 ## Introduction to Be'er HaGolah

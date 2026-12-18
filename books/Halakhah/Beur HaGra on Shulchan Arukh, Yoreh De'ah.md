@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (Segments: 7500)
 
-Version (En): [fr] (Segments: 2)
+Version (En): [fr]; Sefaria Community Translation (Segments: 2)
 
 
 ## Siman 1

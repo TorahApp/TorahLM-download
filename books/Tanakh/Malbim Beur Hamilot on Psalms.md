@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way - new (Segments: 1337, License: unknown)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 2)
+Version (En): Rabbi Mike Feuer, Jerusalem Anthology; Sefaria Community Translation (Segments: 2)
 
 
 ## Chapter 1

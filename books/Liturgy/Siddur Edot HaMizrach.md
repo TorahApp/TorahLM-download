@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He):  Shaliehsaboo Edition (Segments: 3380, License: CC0)
 
-Version (En): Wikipedia, by Musashiaharon (Segments: 1095)
+Version (En): Sefaria Community Translation; Publicado em 5784, Saymon Pires da Silva [pt]; Wikipedia, by Musashiaharon; Koren Jerusalem Bible (Segments: 1095)
 
 
 ## Preparatory Prayers

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Teshuvot HaRadbaz, Warsaw 1882 (Segments: 1358, License: Public Domain)
 
-Version (En): [fr] (Segments: 6)
+Version (En): Sefaria Community Translation; [fr] (Segments: 6)
 
 
 ## Teshuva 1

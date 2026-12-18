@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Tosefta B'rachot (Segments: 151, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 151)
+Version (En): Tosefta Online; Sefaria Community Translation (Segments: 151)
 
 
 ## Chapter 1

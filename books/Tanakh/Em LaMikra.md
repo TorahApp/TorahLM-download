@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Livorno, 1862-1863 (Segments: 1165, License: Public Domain)
 
-Version (En): Vayiqra in Context. An English summary by Sina Kahen and Ben Rothstein; Da'at Press, 2024 (Segments: 78)
+Version (En): Vayiqra in Context. An English summary by Sina Kahen and Ben Rothstein; Da'at Press, 2024; Sefaria Community Translation (Segments: 78)
 
 
 ## Genesis

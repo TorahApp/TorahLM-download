@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat Emet 357 (Segments: 3721, License: unknown)
 
-Version (En): Mishnah Yomit by Dr. Joshua Kulp (Segments: 1974)
+Version (En): Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981; Sefaria Community Translation; The Standard Prayer Book, tr. by Simeon Singer, [1915]; Mishnah Yomit by Dr. Joshua Kulp; Mourner’s Kaddish in Aramaic Transliteration; Siddur sha'ar zahav (Segments: 1974)
 
 
 ## Weekday

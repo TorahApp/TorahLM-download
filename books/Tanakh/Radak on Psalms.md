@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Derekh Mesilah, Furth 1843 (Segments: 4600, License: Public Domain)
 
-Version (En): R. David Kimhi on the first book of Psalms, Translated by R.G. Finch, London, 1919 (Segments: 640)
+Version (En): R. David Kimhi on the first book of Psalms, Translated by R.G. Finch, London, 1919; Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 640)
 
 
 ## Chapter 1

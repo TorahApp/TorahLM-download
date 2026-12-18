@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Dyhernfurth, 1692 (Segments: 6438, License: unknown)
 
-Version (En): [fr[ (Segments: 257)
+Version (En): Moshe Ifrah; Sefaria Community Translation; [fr[; Hadar Egalitarianism Tshuva (Segments: 257)
 
 
 ## An Introduction by the Author's Son

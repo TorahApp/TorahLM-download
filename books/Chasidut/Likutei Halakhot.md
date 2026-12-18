@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Likutey Halakhot, Breslov Research Institute. Jerusalem-New York, 2019 (Segments: 10588, License: CC-BY-NC)
 
-Version (En): Ami Silver, 2020 (Segments: 568)
+Version (En): Likutey Halakhot, Breslov Research Institute. Translated and elucidated by Moshe Mykoff with Dov Grant Jerusalem-New York, 2019; Sefaria Community Translation; Ami Silver, 2020; Introduction Likoutei Halachot - français  (Segments: 568)
 
 
 ## Author's Introduction

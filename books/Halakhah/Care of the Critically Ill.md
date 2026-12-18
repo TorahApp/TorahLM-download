@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Responsa of Rav Moshe Feinstein, trans. by Moshe David Tendler; Vol. 1: Care of the Critically Ill, Hoboken, NJ: Ktav, 1996. (Segments: 272)
 
-Version (En): Preface - français  (Segments: 272)
+Version (En): Biography of Greatness - français ; Preface - français  (Segments: 272)
 
 
 ## Responsa of Rav Moshe Feinstein

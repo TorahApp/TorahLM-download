@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): The Metsudah Machzor. Metsudah Publications, New York - Heb (paragraph ed.) (Segments: 3029)
 
-Version (En): Majzor para Rosh Hashaná y Iom Kipur, Marcos Edery, Marshall T. Meyer, Seminario Rabínico Latinoamericano. 2020 [es] (Segments: 2248)
+Version (En): Majzor para Rosh Hashaná y Iom Kipur, Marcos Edery, Marshall T. Meyer, Seminario Rabínico Latinoamericano. 2020 [es]; Sefaria Community Translation (Segments: 2248)
 
 
 ## Kaporos

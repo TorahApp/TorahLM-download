@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Malbim, Vilna Romm, 1892. (Segments: 1205, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 76)
+Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation; Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 76)
 
 
 ## Chapter 1

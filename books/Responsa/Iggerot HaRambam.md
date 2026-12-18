@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Kobetz Teshuvot HaRambam, 1859 (Segments: 616, License: Public Domain)
 
-Version (En): Iggeret Teiman (Segments: 15)
+Version (En): Iggeret Teiman; Sefaria Community Translation (Segments: 15)
 
 
 ## Khiddushei HaRambam

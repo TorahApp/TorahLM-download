@@ -16,9 +16,26 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Arukh HaShulchan, Yoreh De'ah -- Wikisource (Segments: 25265, License: CC-BY-SA)
 
-Version (En): Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975 (Segments: 276)
+Version (En): Sefaria Community Translation; Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975; Wikisource; YU Torah miTzion Beit Midrash; [fr] (Segments: 276)
 
 # Arukh HaShulchan — part 5 of 8
+
+###### Arukh HaShulchan, Yoreh De'ah 270:1
+
+[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Yoreh%20De%27ah/r/270:1](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Yoreh%20De%27ah/r/270:1)
+
+
+**דיני כתיבת ספר תורה • ובו י"ז סעיפים**
+מצות עשה על כל אחד מישראל לכתוב לו ספר תורה משלו, אף על פי שהניחו לו אבותיו ספר תורה, שנאמר: "ועתה כתבו לכם את השירה הזאת" (סנהדרין כא ב). כלומר: כתבו לכם תורה שיש בה שירה זו, לפי שאין כותבין את התורה פרשיות פרשיות (רמב"ם הלכות תפילין ומזוזה וספר תורה). ואי אפשר לומר דהמצוה הוא רק על השירה בלבד, אלא דהכי פירושו: כתבו לכם כל התורה כולה עד גמר השירה, וגם "וזאת הברכה" נכללת בכלל השירה. ונראה דקיימא לן דאם לא כן הייתי אומר דאין המצוה בכתיבה רק עד "האזינו", שבשם גמר המצות והתוכחות, אבל מ"האזינו" עד סופה אין שם רק דברי נבואה בעתידות. קא משמע לן דצריך לכתוב עד סופה ממש. ולכן אמר "כתבו לכם" – אפילו השירה הזאת (נראה לי). וספר תורה שחסר אות אחת פסולה. (כל זה בארנו לפי פירוש הרמב"ם. ולעניות דעתי נראה דהשירה היא התורה, ולפעמים כוונתה רק על השירה בלבד, כדמוכחי קראי שמתחיל "כתבו לכם את השירה הזאת וכו' ויכתב משה את השירה הזאת וכו' וילמדה את בני ישראל. ויהי ככלות משה לכתב את דברי התורה הזאת וכו' עד תמם וכו' לקוח את ספר התורה הזה וכו' וידבר משה וכו' את דברי השירה הזאת עד תמם". והרי מקודם כתיב "וילמדה את בני ישראל". אלא ראשונה קאי אשירה, והשנייה על כל התורה. לכך כתיב "עד תמם" כמו מקודם בדברי התורה. דהתורה היא שירת העולם, ויש שירות פרטיות: שירת הים, שירת האזינו. ודייק ותמצא קל.) (ובנדרים לח משמע להדיא כן, עיין שם.)
+
+
+###### Arukh HaShulchan, Yoreh De'ah 270:2
+
+[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Yoreh%20De%27ah/r/270:2](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Yoreh%20De%27ah/r/270:2)
+
+
+איתא במנחות (מנחות ל א): הלוקח ספר תורה מן השוק – כחוטף מצוה מן השוק. כתבו – מעלה עליו הכתוב כאילו קבלו מהר סיני. ואם הגיה אות אחת – מעלה עליו כאילו כתבו. ופירש רש"י (בחוטף) [כחוטף] מצוה – ומצוה עבד; אבל אי כתב – הוה מצוה יתירא טפי. עד כאן לשונו. ובתוספות כתבו: אם הגיה אות אחת בספר תורה שלקח מן השוק – לא נחשב עוד כחוטף מצוה. שהיתה אצל חבירו בעבירה, שהיה משהה ספר שאינו מוגה. ומעלינן על זה כאילו כתבו. עד כאן לשונם. ולמדנו מדברי רבותינו דגם בלוקח ספר תורה יצא ידי מצות כתיבת ספר תורה, אלא שבכתיבה הוה מצוה יתירא טפי. ואם הגיה אות אחת – הוה ככתבו ממש. ולפי זה ביכולת לצאת ידי חובת מצוה זו בקניית ספר תורה מאחרים.
+
 
 ###### Arukh HaShulchan, Yoreh De'ah 270:3
 
@@ -27489,32 +27506,5 @@ But, all “ḥupot” except for those which are only “preparations” to poi
 There is one who says that it is correct that, at the time when he betrothes (sanctifies) her (i.e. during the ceremony itself), in our custom this betrothal comes at the time of the “ḥupah”, the groom and the bride should not stand under the spread curtain on poles that is the “ḥupah”, rather, they should stand in front of it. Only afterwards, when they begin to recite the seven benedictions, do they stand under the “ḥupah” (*Bayit Ḥadash*); the principle being that the “ḥupah” should not precede the betrothal.
 We have not seen anyone cocerned about this (matter); for behold, according to what the major authorities wrote, that the essence of the “ḥupah” is when they (the couple) eat together after (the ceremony) in a private place, certainly there can be no concern about this (*Bayit* *Ḥadash*).
 And even according to our custom, there is no concern for this, for we have already explained that our “ḥupah” is (derived from) their accepting the fact that, for them, this is the “ḥupah” and the completion of the marriage (ceremony), making her his wife completely. This is after they have completed (reciting) the seven benedictions, as it is written: “for then is the completion of the ‘ḥupah’ ”, not before. The result is that, when the betrothal precedes the “ḥupah”, which precedes the benediction, there is no “ḥupah” for betrothal (lit. on this). And (with regards to) the fact that the “preparations” for marriage precede the betrothal; there is no concern at all on this (matter).
-
-
-###### Arukh HaShulchan, Even HaEzer 55:21
-
-[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:21](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:21)
-
-
-כיון דארוס וארוסה אסורים ביחוד, לכן כתב רבינו הרמ"א דארוס שהוא עם ארוסתו בבית אחד מברכין ז' ברכות פן יתייחדו, עכ"ל. ואע"ג דברכות בלא חופה לאו כלום היא, מ"מ לפמ"ש הרמב"ם דבכוונתו לשם נשואין א"צ חופה לכן מברכין ז' ברכות דאז פשיטא אם יבא עליה יתכוין לנשואין ולא שביק התירא ואכל איסורא, ועוד דלהפוסקים דהברכות מעכבות בהכרח לברך להם [ב"ש סק"א], ועוד כיון דשוהין יחד בבית זמן רב הוי כחצר של שניהם ויחוד דידהו הוי נשואין ומותרת לו אחר הברכה [חמ"ח סק"א]. וכ"ז לפי מנהגם שכבר נתקדשה, אבל לפי מנהגינו שהקדושין הם בעת החופה לא מהני הברכות שהרי לא נתקדשה עדיין, ולכן יש להמשודך להתרחק א"ע ממשודכתו עד זמן החתונה.
-
-
-Since one who betrothes and his betrothed are prohibited to have “yiḥud”, therefore, wrote our rabbi, the Remah: “one who betrothes, when he is with his betrothed in one house (i.e. in private), he must recite the seven benedictions, lost they have ‘yiḥud’ ”. And even though the benedictions without “ḥupah” do not constitute anything (officially) anyhow according to what the Rambam wrote. “(if) his intention is for the sake of marriage there is no need for a ‘ḥupah’ ” - therefore, they should recite the seven benedicitons, for then it is obvious that if he has intercourse with her, his intention is for marriage; “One will not let stand what is permitted and eat what is forbidden” (Avodah Zarah 39b).
-In addition, (we cite) the Halakhic authorities, that (the omission of) the benedictions hinders (the validity of the marriage); it is necessary to recite the benedictions for them (*Bet Shmuel*, Note #1).
-In addition, since they have stayed together in the house for a long period of tine, it becomes like a courtyard (i.e. an extension of their house) for the two of then, and their (this) “yiḥud” is a (valid) marriage; she is permissable to hin (for intercourse) after the benediction (*Ḥelkat Meḥokek*, Note #1).
-All this (the above) is according to their custom, that she is already betrothed (from before). But, according to our custom, where the betrothal is at the time of the “ḥupah”, the benedictions (in this case) do not count, for behold, he has not yet betrothed her. Therefore, he must keep himself far away from his fiancee, until the time of the wedding.
-
-
-###### Arukh HaShulchan, Even HaEzer 55:22
-
-[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:22](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:22)
-
-
-כבר כתבנו בשם הרמב"ם דהמארס את האשה ובירך ברכת חתנים ולא נתייחד עמה בביתו עדיין ארוסה היא, שאין ברכת חתנים עושה הנשואים אלא כניסה לחופה, עכ"ל. אמנם אם יבא עליה לשם נשואין שפיר דמי כמ"ש, וכוונת הרמב"ם באם שלא יבא עליה ולא יתייחדו מיד, הברכות לבטלה [ע' חמ"ח סקי"א].
-
-
-We have already written in the name of the Rambam:
-(In the case of) one who betrothes a woman and recites the groom’s benedictions, but does not have “yiḥud” with her in his house - she is still considered only betrothed, for the groom’s benediction does not constitute marriage, only entrance into the “ḥupah” (does).
-However, if he has intercourse with her for the sake of marriage, it is all right (i.e. she is then considered married) as it is written: “the Rambam’s intention is (to show) that if he doess not have intercourse with her, or (if) they do not have ‘yiḥud’ immediately, the benedictions are voided” (see *Ḥelkat Meḥokek*, Note #11).
 
 

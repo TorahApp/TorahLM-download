@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Tosefta Sukkah (Segments: 42, License: Public Domain)
 
-Version (En): SUKKAH, MISHNA AND TOSEFTA WITH INTRODUCTION, TRANSLATION AND SHORT NOTES (Segments: 42)
+Version (En): SUKKAH, MISHNA AND TOSEFTA WITH INTRODUCTION, TRANSLATION AND SHORT NOTES; Sefaria Community Translation (Segments: 42)
 
 
 ## Chapter 1

@@ -16,9 +16,36 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Arukh HaShulchan, Yoreh De'ah -- Wikisource (Segments: 25265, License: CC-BY-SA)
 
-Version (En): Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975 (Segments: 276)
+Version (En): Sefaria Community Translation; Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975; Wikisource; YU Torah miTzion Beit Midrash; [fr] (Segments: 276)
 
 # Arukh HaShulchan — part 6 of 8
+
+###### Arukh HaShulchan, Even HaEzer 55:21
+
+[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:21](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:21)
+
+
+כיון דארוס וארוסה אסורים ביחוד, לכן כתב רבינו הרמ"א דארוס שהוא עם ארוסתו בבית אחד מברכין ז' ברכות פן יתייחדו, עכ"ל. ואע"ג דברכות בלא חופה לאו כלום היא, מ"מ לפמ"ש הרמב"ם דבכוונתו לשם נשואין א"צ חופה לכן מברכין ז' ברכות דאז פשיטא אם יבא עליה יתכוין לנשואין ולא שביק התירא ואכל איסורא, ועוד דלהפוסקים דהברכות מעכבות בהכרח לברך להם [ב"ש סק"א], ועוד כיון דשוהין יחד בבית זמן רב הוי כחצר של שניהם ויחוד דידהו הוי נשואין ומותרת לו אחר הברכה [חמ"ח סק"א]. וכ"ז לפי מנהגם שכבר נתקדשה, אבל לפי מנהגינו שהקדושין הם בעת החופה לא מהני הברכות שהרי לא נתקדשה עדיין, ולכן יש להמשודך להתרחק א"ע ממשודכתו עד זמן החתונה.
+
+
+Since one who betrothes and his betrothed are prohibited to have “yiḥud”, therefore, wrote our rabbi, the Remah: “one who betrothes, when he is with his betrothed in one house (i.e. in private), he must recite the seven benedictions, lost they have ‘yiḥud’ ”. And even though the benedictions without “ḥupah” do not constitute anything (officially) anyhow according to what the Rambam wrote. “(if) his intention is for the sake of marriage there is no need for a ‘ḥupah’ ” - therefore, they should recite the seven benedicitons, for then it is obvious that if he has intercourse with her, his intention is for marriage; “One will not let stand what is permitted and eat what is forbidden” (Avodah Zarah 39b).
+In addition, (we cite) the Halakhic authorities, that (the omission of) the benedictions hinders (the validity of the marriage); it is necessary to recite the benedictions for them (*Bet Shmuel*, Note #1).
+In addition, since they have stayed together in the house for a long period of tine, it becomes like a courtyard (i.e. an extension of their house) for the two of then, and their (this) “yiḥud” is a (valid) marriage; she is permissable to hin (for intercourse) after the benediction (*Ḥelkat Meḥokek*, Note #1).
+All this (the above) is according to their custom, that she is already betrothed (from before). But, according to our custom, where the betrothal is at the time of the “ḥupah”, the benedictions (in this case) do not count, for behold, he has not yet betrothed her. Therefore, he must keep himself far away from his fiancee, until the time of the wedding.
+
+
+###### Arukh HaShulchan, Even HaEzer 55:22
+
+[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:22](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Even%20HaEzer/r/55:22)
+
+
+כבר כתבנו בשם הרמב"ם דהמארס את האשה ובירך ברכת חתנים ולא נתייחד עמה בביתו עדיין ארוסה היא, שאין ברכת חתנים עושה הנשואים אלא כניסה לחופה, עכ"ל. אמנם אם יבא עליה לשם נשואין שפיר דמי כמ"ש, וכוונת הרמב"ם באם שלא יבא עליה ולא יתייחדו מיד, הברכות לבטלה [ע' חמ"ח סקי"א].
+
+
+We have already written in the name of the Rambam:
+(In the case of) one who betrothes a woman and recites the groom’s benedictions, but does not have “yiḥud” with her in his house - she is still considered only betrothed, for the groom’s benediction does not constitute marriage, only entrance into the “ḥupah” (does).
+However, if he has intercourse with her for the sake of marriage, it is all right (i.e. she is then considered married) as it is written: “the Rambam’s intention is (to show) that if he doess not have intercourse with her, or (if) they do not have ‘yiḥud’ immediately, the benedictions are voided” (see *Ḥelkat Meḥokek*, Note #11).
+
 
 ###### Arukh HaShulchan, Even HaEzer 55:23
 
@@ -27401,37 +27428,5 @@ De nombreux grands sages ont crié comme des grues à propos de ceux qui mention
 
 
 אם כופר הלוה ואומר שאין זו חתימתו ומזוייף הוא צריך לקיימו בב"ד וכתב הטור בשם רב שרירא גאון דמקיימין אותה ע"פ עדים שיעידו בב"ד שהוא כתב ידו אבל אם קיימוהו משני שטרות או משתי כתובות לא כיון דקיום שטרות מדרבנן היכא דאיתמר איתמר היכא דלא איתמר לא איתמר והטור השיג עליו וכתב שאין לחלק בין קיום דהכא לשארי קיומים עכ"ל וי"א דדעת הגאון הוא דרק בקיום עדים הקילו חז"ל בכמה מיני קיומים כמ"ש בסי' מ"ו משום דמן התורה עדים החתומים על השטר כמי שנחקרה עדותן בב"ד ורבנן הוא דאצרכו קיום אבל חתימת הלוה עצמו צריך קיום מן התורה לפיכך צריך קיום גמור ע"פ העדאת עדים שהוא כת"י [ב"ח וש"ך] ולפי הטעמים שכתבנו שם אין לחלק בזה ולי נראה דדעת הגאון הוא דכשהבע"ד טוען מזוייף הוא צריך קיום מן התורה וכמ"ש שם די"א כן ע"ש וגדולי האחרונים הסכימו לסברא זו [ב"ש אה"ע סי' מ"ב ואו"ת בסי' מ"ו] ולפ"ז אם אין הלוה טוען מזוייף וגובין מיתומים כגון שהוא תוך זמנו מקיימים אותו כשארי קיומים [שם] וכשהעידו עדים על חתימתו הוחזק כפרן ומשלם ואינו נאמן לומר פרעתי אפילו לא כפר בההלואה רק שטוען שההלואה אמת והשטר שקר ג"כ הוחזק כפרן [נה"מ] ואם לא נתקיימה חתימתו וטוען שלא לוה כלל נשבע היסת ונפטר ואפילו יש בשטר נאמנות צריך קיום דמה מועיל הנאמנות כיון שטוען מזוייף הוא:
-
-
-###### Arukh HaShulchan, Choshen Mishpat 69:3
-
-[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:3](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:3)
-
-
-ואם טוען ואומר אמת חתימתי הוא אבל מעולם לא לויתי ממנו ונזכרתי שחתמתי שמי בסוף הנייר ושכחתי שביכולת לבא קלקול מזה ואפשר שמצא זה הנייר וכתב עליו שט"ח למעלה מחתימתי נאמן בשבועת היסת במיגו דאי בעי אמר פרעתי ולפ"ז אם הוא בתוך הזמן שאינו נאמן לומר פרעתי כמ"ש בסי' ע"ח אינו נאמן גם בטענה זו [נ"ל] וגם אינו נאמן בטענה זו אפילו אחר זמנו רק כשטוען טענת וודאי שלא לוה ממנו ולא חתם א"ע על הלואה זו אבל אם טוען טענת שמא כגון שאומר כמדומה לי שאיני זוכר כלל מהלואה זו ומסתמא לא לויתי ממנו ואולי יש איזה סיבה בחתימה זו חייב לשלם דאין ספיקו מוציא מידי וודאי חתימתו אך יכול להשביע להמלוה כפי ראות עיני ב"ד וכן נאמן לומר אמנה היתה ביני לבינו שהאמנתי לו שלא יתבע ממני ג"כ נאמן כשיש לו מיגו דפרעתי וכמ"ש אבל אינו נאמן לומר שהכין השטר ללות בו ונפל ממנו ומצאו זה דלנפילה כזו שהוא יאבדנו וזה המלוה עצמו ימצאנו לא חיישינן אפילו כשיש לו מיגו דפרעתי דהוה מילתא דלא שכיחא כלל ועוד דמסתמא מיד כשנכתב נמסר להמלוה דאין דרך לכתוב שט"ח על עצמו כשאין ההלואה מוכן ומזומן [ע' ש"ך ונה"מ] וכל טענות אלו אין טוענין ב"ד בעדו אא"כ טוען הוא בעצמו:
-
-
-###### Arukh HaShulchan, Choshen Mishpat 69:4
-
-[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:4](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:4)
-
-
-אין חילוק בכת"י בין שכתב בעצמו אני פלוני הבא על החתום או אני הח"מ מודה שאני חייב לפלוני מנה וחתם שמו למטה ובין שכל השטר כתוב בכתב ידי אחר והוא חתם א"ע למטה וכן אם כל השטר בשיטה אחת שבראש השיטה כתוב אני הח"מ חייב לפלוני מנה וחתם א"ע בסוף השיטה כשר [ש"ך] וכן אם לא חתם א"ע למטה כלל אלא כתב אני פב"פ חייב לפלוני או לכל מוכ"ז מנה אלא שבזה יש חילוק שכשחתם למטה אפילו כל השטר הוא מכת"י אחר הוה שטרא מעליא אבל כשחתם למעלה ולא למטה צריך שיהא כל השטר בכתב ידו ולא סגי במה שחתם שמו בראש הנייר מפני דאין אדם נזהר מלחתום שמו בראש הנייר וחיישינן שמא מצאו זה וכתב שטר תחתיו ובזה אפילו לא טען טענינן בעדו מפני שאין דרך שטר כן ולכן מצרכינן שיהא כל השטר בכתב ידו של הלוה ואם השטר נכתב בשיטה אחת וחת"י בשיטה שנייה או שהשטר וחת"י בשיטה אחת וכשר אפילו כשהשטר אינו מכתב ידו וטוען הלוה שהיה חתום בעד על שט"ח של אחר וזה התובע חתך כל השטר ובריוח שבין השטר לעד כתב שט"ח עליו טענתו טענה ונשבע היסת ונפטר אבל אנן לא טענינן ליה טענה זו:
-
-
-###### Arukh HaShulchan, Choshen Mishpat 69:5
-
-[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:5](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:5)
-
-
-כתב רבינו הב"י דאפילו לא כתב שמו כלל אלא שכתב אני חייב לפלוני כך וכך כיון שהוא כתב ידו חייב לפיכך הפתקות ששותפין מוציאין זה על זה הואיל שהוא כתב ידם אפילו אין בו שם כלל אלא שכתוב קבלתי ביום פלוני מעסק השותפות כך וכך גובין בו מבני חורין ואינו נאמן לומר להד"ם עכ"ל ויש חולקין בזה דוודאי שותפים מנהגן כן הוא אבל בשט"ח כיון שאין מנהג העולם כן איך נוציא ממון בזה והרי יכול לטעון שלטופס בעלמא כתבו ולא לשם שטר [ש"ך] וכן הסכימו האחרונים ויראה לי דאם לא טען בעצמו טענה זו אנן לא טענינן ליה אלא הב"ד אומרים לו והלא כתב ידך הוא אם משיב שלטופס בעלמא כתבו נשבע היסת ופוטרין אותו ואם לא טען אומרים לו שצריך לשלם ויכול להשביע להתובע שמגיע לו כך וכך:
-
-
-###### Arukh HaShulchan, Choshen Mishpat 69:6
-
-[https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:6](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/69:6)
-
-
-שטר בחת"י הלוה ועדים ג"כ חתומים בו אם אין העדים מעידים על גוף ההלואה אלא מעידים שזו היא חתימתו אין לו דין שטר בעדים אבל כשעדים מעידים על גוף המעשה שכותבים אנחנו מעידים שפלוני לוה מפלוני ובפנינו חתם הלוה א"ע יש לזה כל דין שטר ואינו נאמן לומר פרעתי וגובה ממשועבדים ואפילו כשכל השטר הוא לשון של הלוה שכתוב בו מודה אני הח"מ ולא לשון עדים מ"מ כיון שהעדים חתמו א"ע על גוף המעשה יש לזה כל דין מלוה בשטר בעדים:
 
 

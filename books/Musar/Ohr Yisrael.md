@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ohr Yisrael haMenukad, Jerusalem 1997 (Segments: 982, License: unknown)
 
-Version (En): Ohr Yisrael, trans. Rabbi Irving Greenberg with Rabbi Justin Pines, 2020 (Segments: 359)
+Version (En): Ohr Yisrael, trans. Rabbi Irving Greenberg with Rabbi Justin Pines, 2020; Sefaria Community Translation (Segments: 359)
 
 
 ## Introduction

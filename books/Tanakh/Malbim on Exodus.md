@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Mikraei Kodesh, Vilna, 1891 (Segments: 1139, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 53)
+Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation (Segments: 53)
 
 
 ## Chapter 1

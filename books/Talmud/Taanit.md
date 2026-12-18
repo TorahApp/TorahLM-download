@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): William Davidson Edition - Vocalized Aramaic (Segments: 895, License: CC-BY-NC)
 
-Version (En): Sefaria Community Translation (Segments: 892)
+Version (En): William Davidson Edition - English; Sefaria Community Translation (Segments: 892)
 
 
 ## Daf 2a

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Me'or Einayim -- OYW (Segments: 734, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 94)
+Version (En): Sefaria Community Translation; ChatGPT (Segments: 94)
 
 
 ## Title

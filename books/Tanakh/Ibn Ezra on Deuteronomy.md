@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 1201, License: Public Domain)
 
-Version (En): Ibn Ezra on the Pentateuch; trans. by Jay F. Shachter (Segments: 1201)
+Version (En): Ibn Ezra's commentary on the Pentateuch, tran. and annot. by H. Norman Strickman and Arthur M. Silver. Menorah Pub., 1988-2004; Ibn Ezra on the Pentateuch; trans. by Jay F. Shachter (Segments: 1201)
 
 
 ## Chapter 1

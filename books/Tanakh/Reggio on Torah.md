@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vienna, 1821 (Segments: 10260, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 11)
+Version (En): Sefaria Community Translation; Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 11)
 
 
 ## Genesis

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Gerlitz edition, published by Oraita (Segments: 361, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 4)
+Version (En): Sefaria Community Translation; [fr] (Segments: 4)
 
 
 ## Daf 2a

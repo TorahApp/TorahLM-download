@@ -16,9 +16,17 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Tur Orach Chaim, Vilna, 1923 (Segments: 12548, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 11)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 11)
 
 # Bach — part 3 of 5
+
+###### Bach, Yoreh De'ah 137:3:1
+
+[https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/137:3:1](https://torahapp.org/share/book/Bach/s/Yoreh%20De%27ah/r/137:3:1)
+
+
+ומ"ש אבל בדבר שמכניסו לקיום יראה מלשון רש"י וכו' ג"ז מדברי הרא"ש לשם שכתב שאין לשון רש"י מוכיח כן אלא שיראה כן מלשונו ע"ש:
+
 
 ###### Bach, Yoreh De'ah 137:4:1
 

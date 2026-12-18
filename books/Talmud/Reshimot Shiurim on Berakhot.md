@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Reshimot Shiurim, Berakhot, New York, 2012 (Segments: 2217, License: CC-BY-NC)
 
-Version (En): [fr] (Segments: 84)
+Version (En): Sefaria Community Translation; [fr] (Segments: 84)
 
 
 ## Daf 2a

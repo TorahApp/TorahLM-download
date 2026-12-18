@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vocalized Edition (Segments: 722)
 
-Version (En): Sefaria Community Translation (Segments: 699)
+Version (En): Eliyahu Munk, HaChut Hameshulash; Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 699)
 
 
 ## Chapter 1

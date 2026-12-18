@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Piotrkow, 1907-1911 (Segments: 1652, License: Public Domain)
 
-Version (En): Ibn Ezra's commentary on the Pentateuch, tran. and annot. by H. Norman Strickman and Arthur M. Silver. Menorah Pub., 1988-2004 (Segments: 1652)
+Version (En): Ibn Ezra's commentary on the Pentateuch, tran. and annot. by H. Norman Strickman and Arthur M. Silver. Menorah Pub., 1988-2004; Sefaria Community Translation (Segments: 1652)
 
 
 ## Chapter 1

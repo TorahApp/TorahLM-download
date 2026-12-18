@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Wikisource (Segments: 765, License: unknown)
 
-Version (En): [fr] (Segments: 7)
+Version (En): [fr]; Sefaria Community Translation (Segments: 7)
 
 
 ## Introduction

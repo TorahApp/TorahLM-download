@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Mikraot Gedolot (Segments: 2527, License: Public Domain)
 
-Version (En): The Psalms Targum: An English Translation (Edward M. Cook) (Segments: 484)
+Version (En): Sefaria Community Translation (Segments: 484)
 
 
 ## Chapter 1

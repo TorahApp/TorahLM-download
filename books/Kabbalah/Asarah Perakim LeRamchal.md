@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Assarah Perakim -- Torat Emet (Segments: 85, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 85)
+Version (En): Traité des Dix Chapitres [fr]; Sefaria Community Translation (Segments: 85)
 
 
 ## Chapter 1

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): HaKtav VeHaKabbalah, Frankfurt 1880 (Segments: 2915, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 75)
+Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation; Publicado em 5784, Saymon Pires da Silva [pt]; YU Torah miTzion Beit Midrash (Segments: 75)
 
 # HaKtav VeHaKabalah — part 2 of 2
 

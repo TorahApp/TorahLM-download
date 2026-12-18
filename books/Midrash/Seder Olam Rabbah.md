@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Seder Olam, Warsaw 1904 (Segments: 33, License: Public Domain)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 14)
+Version (En): Seder Olam Translation Draft; Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 14)
 
 
 ## Chapter 1

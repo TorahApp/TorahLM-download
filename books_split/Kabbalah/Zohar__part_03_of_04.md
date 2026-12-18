@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vocalized Zohar, Israel 2013 (Segments: 16852, License: unknown)
 
-Version (En): The Zohar; London, Soncino Press, 1933 (Segments: 11301)
+Version (En): The Zohar; London, Soncino Press, 1933; Sefaria Community Translation (Segments: 11301)
 
 # Zohar — part 3 of 4
 

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Derech Chaim, with footnotes and annotations by Rabbi Yehoshua D. Hartman, Machon Yerushalyim, 2005-2010 (Segments: 1696, License: Public Domain)
 
-Version (En): Derekh Chayyim em  português [pt] (Segments: 1010)
+Version (En): Sefaria Edition 2021 by R. Francis Nataf; Sefaria Community Translation; Derekh Chayyim em  português [pt] (Segments: 1010)
 
 
 ## Introduction

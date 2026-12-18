@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Rashi on Shir HaShirim -- Wikisource (Segments: 386, License: CC-BY-SA)
 
-Version (En): Sefaria Community Translation (Segments: 386)
+Version (En): The Metsudah Five Megillot, Lakewood, N.J., 2001; Sefaria Community Translation (Segments: 386)
 
 
 ## Chapter 1

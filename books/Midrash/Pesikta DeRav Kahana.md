@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Pesikta de Rav Kahana according to an Oxford manuscript, Dov Mandelbaum ed., N.Y. 1987 (Segments: 304, License: CC-BY)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 45)
+Version (En): Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology; Google Translate (Segments: 45)
 
 
 ## Paragraph 1

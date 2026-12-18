@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Shemirat HaLashon -- Torat Emet 370 (Segments: 899, License: unknown)
 
-Version (En): Sefaria Community Translation (Segments: 845)
+Version (En): Shmirath Halashon by Rabbi Shraga Silverstein; Sefaria Community Translation (Segments: 845)
 
 
 ## Book I

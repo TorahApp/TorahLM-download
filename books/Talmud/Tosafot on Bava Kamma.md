@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 1276, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 214)
+Version (En): Tosafot, Translated by Jan Buckler.; Sefaria Community Translation (Segments: 214)
 
 
 ## Daf 2a

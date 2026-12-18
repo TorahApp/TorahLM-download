@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (Segments: 3701)
 
-Version (En): Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955 (Segments: 2805)
+Version (En): Rituel du judaïsme, translated by Jean de Pavly with the assistance of M. A. Neviasky. 1898 [fr]; Sefaria Community Translation; Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955; Ritual of Judaism. Derived from French translation by Jean de Pavly & M.A.Neviasky, 1898; Wikisource Shulchan Aruch - English; Section on Charity, trans. Louis Feinberg. N.Y. School of Philanthropy, 1915; Shulchan Aruch by Yosef Karo, translated from Hebrew by Wikisource; [fr]; Dr J.Wilhelm - Milah [fr]; Translation v.1; Shulchan Aruch de Yosef Karo , traduit de l'hébreu par Wikisource (Segments: 2805)
 
 # Shulchan Arukh, Yoreh De'ah — part 1 of 2
 

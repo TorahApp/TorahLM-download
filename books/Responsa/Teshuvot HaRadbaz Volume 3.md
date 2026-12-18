@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Teshuvot HaRadbaz, Warsaw 1882 (Segments: 662, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 4)
+Version (En): Sefaria Community Translation; Sefaria Responsa Anthology (Segments: 4)
 
 
 ## Teshuva 843

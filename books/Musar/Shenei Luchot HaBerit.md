@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Shenei Luchot HaBrit, based on Amsterdam, 1698 ed. Part I (Segments: 10927, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 3712)
+Version (En): Shney Luchot Habrit by Rabbi Eliyahu Munk; Sefaria Community Translation (Segments: 3712)
 
 
 ## Toldot Adam

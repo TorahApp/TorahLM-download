@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Seder Tisha B'Av - Kollel Ohr Haemet (Segments: 657, License: unknown)
 
-Version (En): Sefaria Community Translation (Segments: 115)
+Version (En): Sefaria Community Translation; Seder Tisha B'Av - English instructions (Segments: 115)
 
 
 ## Tisha B'Av Night

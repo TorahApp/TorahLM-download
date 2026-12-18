@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Midrash Rabbah -- TE (Segments: 1036, License: unknown)
 
-Version (En): Sefaria Community Translation (Segments: 1036)
+Version (En): The Sefaria Midrash Rabbah, 2022; Sefaria Community Translation (Segments: 1036)
 
 # Bereshit Rabbah — part 1 of 2
 

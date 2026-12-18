@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Seder HaChachamim. Oxford, 1888 (Segments: 154, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 154)
+Version (En): Sefaria Community Translation; French translation by Léo Landau, Anvers, 1904 [fr] (Segments: 154)
 
 
 ## Question 1

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (Segments: 4171)
 
-Version (En): Hilkhot Yom ha-Kippurim, trans. by Jan M. Brahms. HUC, 1976 (Segments: 3931)
+Version (En): Sefaria Community Translation; Wikisource Shulchan Aruch; Hilkhot Yom ha-Kippurim, trans. by Jan M. Brahms. HUC, 1976;  French Community Translation [fr]; Translated by Jay Dinovitser; Mishna Berura Yomi; Wiki Translation (Segments: 3931)
 
 
 ## Siman 1

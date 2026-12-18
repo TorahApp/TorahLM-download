@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Malbim on Daniel -- Wikisource (Segments: 376, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 376)
+Version (En): Trans. Betzalel Avraham Feinstein, 2026; Sefaria Community Translation (Segments: 376)
 
 
 ## Chapter 1

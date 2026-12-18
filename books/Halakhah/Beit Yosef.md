@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Tur Orach Chaim, Vilna, 1923 (Segments: 18578, License: Public Domain)
 
-Version (En): [fr] (Segments: 89)
+Version (En): Sefaria Community Translation; [fr] (Segments: 89)
 
 
 ## Introduction

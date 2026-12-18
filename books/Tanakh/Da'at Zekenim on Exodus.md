@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): daat zekenim (Segments: 267, License: Public Domain)
 
-Version (En): Daat Zekenim translated by Rb. Eliyahu Munk (Segments: 259)
+Version (En): Daat Zekenim translated by Rb. Eliyahu Munk; Sefaria Community Translation (Segments: 259)
 
 
 ## Chapter 1

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Zohar with Sulam commentary, Jerusalem 1945 (Segments: 20697, License: unknown)
 
-Version (En): The Sefaria Sulam, 2023 (Segments: 1487)
+Version (En): The Sefaria Sulam, 2023; Sefaria Community Translation (Segments: 1487)
 
 
 ## Introduction

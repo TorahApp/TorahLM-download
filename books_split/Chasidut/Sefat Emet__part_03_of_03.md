@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sefat emet, Piotrków, 1905-1908 (Segments: 7081, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 1405)
+Version (En): Translation by Dan Levy, 2024; Sefaria Community Translation; OpenAI, 2024; YU Torah miTzion Beit Midras (Segments: 1405)
 
 # Sefat Emet — part 3 of 3
 

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat Emet 363 (Segments: 47, License: Public Domain)
 
-Version (En): Sefaria Edition. Translated by R. Francis Nataf, 2019 (Segments: 47)
+Version (En): Mishneh Torah, trans. by Eliyahu Touger. Jerusalem, Moznaim Pub. c1986-c2007; Sefaria Edition. Translated by R. Francis Nataf, 2019 (Segments: 47)
 
 
 ## Chapter 1

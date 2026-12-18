@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat Emet 357 (Segments: 6799, License: Public Domain)
 
-Version (En): Koren/Steinsaltz (Segments: 2487)
+Version (En): Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981; Sefaria Community Translation; Yozerot for Shabbat Shekalim, Zachor, Piyyutim for Purim Festival, Parah, Ha-hodesh, Shabbat HaGadol — Translated with Introduction by Rabbi Dr. Joseph Marcus; Artscroll (Segments: 2487)
 
 
 ## Upon Arising

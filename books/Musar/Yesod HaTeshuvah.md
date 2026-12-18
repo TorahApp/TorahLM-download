@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Machzor Rosh Hashanah, Sefaria ed. (Segments: 5, License: unknown)
 
-Version (En): [fr] (Segments: 5)
+Version (En): [fr]; Sefaria Community Translation (Segments: 5)
 
 
 ## Paragraph 1

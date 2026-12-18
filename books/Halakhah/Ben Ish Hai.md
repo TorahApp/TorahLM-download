@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ben Ish Hai -- Wikisource (Segments: 3261, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 207)
+Version (En): Publicado em 5784, Saymon Pires da Silva [pt]; Sefaria Community Translation; Ben Ish Chai  by Yosef Chayim, translated by Wikisource (Segments: 207)
 
 
 ## Introduction

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (Segments: 3195)
 
-Version (En): [fr] (Segments: 8)
+Version (En): Sefaria Community Translation; [fr] (Segments: 8)
 
 
 ## Siman 1

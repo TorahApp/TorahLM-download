@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sefer HaMitzvot, Warsaw 1883 (Segments: 124, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 8)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 8)
 
 
 ## Introduction

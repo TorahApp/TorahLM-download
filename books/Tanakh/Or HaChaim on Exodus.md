@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vocalized Edition (Segments: 1410, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 1396)
+Version (En): Or Hachayim, trans. Eliyahu Munk; Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; YU Torah miTzion Beit Midrash (Segments: 1396)
 
 
 ## Chapter 1

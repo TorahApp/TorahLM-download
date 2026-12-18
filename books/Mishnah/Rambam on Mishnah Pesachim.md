@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna edition (Segments: 169, License: Public Domain)
 
-Version (En): Translation by Rabbi Robert Alpert, 2023 (Segments: 166)
+Version (En): Translation by Rabbi Robert Alpert, 2023; Sefaria Community Translation (Segments: 166)
 
 
 ## Chapter 1

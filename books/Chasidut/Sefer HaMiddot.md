@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sefer HaMidot, Moghilev, 1811 (Segments: 2701, License: Public Domain)
 
-Version (En): The aleph bet book, translated by Moshe Mykoff. New York: Breslov Research Institute, 1986 (Segments: 2698)
+Version (En): The Book of Character, trans. Simcha H. (Segments: 2698)
 
 
 ## Introduction

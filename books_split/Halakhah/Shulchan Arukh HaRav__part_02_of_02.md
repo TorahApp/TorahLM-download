@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Kehot Publication Society (Segments: 7147, License: CC-BY-NC)
 
-Version (En): Sefaria Community Translation (Segments: 75)
+Version (En): Spanish Translation [es]; Sefaria Community Translation; SECTION 123.1 (Segments: 75)
 
 # Shulchan Arukh HaRav — part 2 of 2
 

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Keset Hasofer, Ungvar 1871 (Segments: 256, License: Public Domain)
 
-Version (En): Keset Hasofer, J. Wilhelm, 2024 [fr] (Segments: 54)
+Version (En): Keset HaSofer, trans. Jen Taylor Friedman; Keset Hasofer, J. Wilhelm, 2024 [fr]; Sefaria Community Translation (Segments: 54)
 
 
 ## Siman 1

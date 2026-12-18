@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Biur Halacha (Segments: 3468, License: Public Domain)
 
-Version (En): [fr] (Segments: 28)
+Version (En): [fr]; Sefaria Community Translation (Segments: 28)
 
 
 ## Siman 1
