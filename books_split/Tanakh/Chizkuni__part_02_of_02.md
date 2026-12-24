@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Chizkuni (Segments: 5837, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 5529)
+Version (En): Chizkuni, translated and annotated by Eliyahu Munk; Sefaria Community Translation (Segments: 5528)
 
 # Chizkuni — part 2 of 2
 

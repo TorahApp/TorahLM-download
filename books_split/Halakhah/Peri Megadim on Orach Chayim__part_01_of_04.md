@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Warsaw, 1877 (Segments: 12281, License: Public Domain)
 
-Version (En): [fr] (Segments: 2)
-
 # Peri Megadim on Orach Chayim — part 1 of 4
 
 ## Author's Introduction

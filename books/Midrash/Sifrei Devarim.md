@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sifrei Devarim, Hebrew (Segments: 2357, License: Public Domain)
 
-Version (En): Trans. by Marty Jaffee, 2015 (Segments: 2357)
+Version (En): Trans. by Marty Jaffee, 2015; Sifrei by Rabbi Shraga Silverstein (Segments: 2357)
 
 
 ## Paragraph 1
@@ -29,23 +29,23 @@ Version (En): Trans. by Marty Jaffee, 2015 (Segments: 2357)
 (דברים א א) **אֵלֶּה הַדְּבָרִים אֲשֶׁר דִּבֶּר מֹשֶׁה** – וְכִי לֹא נִתְנַבֵּא מֹשֶׁה אֶלָּא אֵלּוּ בִּלְבַד? וַהֲלֹא הוּא כָּתַב כָּל הַתּוֹרָה כֻּלָּהּ, שֶׁנֶּאֱמַר (דברים לא כב): ״וַיִּכְתֹּב מֹשֶׁה אֶת הַתּוֹרָה הַזֹּאת״! מַה תַּלְמוּד לוֹמַר **אֵלֶּה הַדְּבָרִים אֲשֶׁר דִּבֶּר מֹשֶׁה**? מְלַמֵּד שֶׁהָיוּ דִּבְרֵי תוֹכָחוֹת, שֶׁנֶּאֱמַר (דברים לב טו) ״וַיִּשְׁמַן יְשֻׁרוּן וַיִּבְעָט״.
 
 
-**Pisqa’ 1**¹ 1.2ff);cf. the complemenary parallel at *Pisqa’* 342.
+**Pisqa’ 1**¹
 1. “*These* are the words that Moses spoke” (Dt. 1:1).
 Now, did Moses prophesy only *these*?
 Didn’t he write the entire Torah?
 For it is said:
 “Now Moses wrote *this* Torah” (Dt. 31:9)!
 So what does the Teaching mean by
-“*these* are the words that Moses spoke” (Dt. 1:1)?² some specific words were written? See RH, *ad loc.*
-It teaches that *these* [but not all] are words of rebuke,³ See Rashi *ad* Dt. 1:1. In midrashic texts, the verbal stem, *d-b-r* (“to speak”) is often taken to indicate harsh divine speech. See Sifre Nu. 99: “In many contexts, *d-b-r* implies harshness of expression.” Cf. H:389, n.1.
+“*these* are the words that Moses spoke” (Dt. 1:1)?²
+It teaches that *these* [but not all] are words of rebuke,³
 for it is said [in Moses’ final oration (Dt. 32:1ff.)]:
-“Then Jeshurun grew fat, and he kicked” (Dt. 32:15)⁴ 318.1ff.
+“Then Jeshurun grew fat, and he kicked” (Dt. 32:15)⁴
 
 footnotes:
-¹ H:23-27; JN1:15-23. Sifre opens with a massive history of Israel’s prophetic tradition on the theme of rebuke (Pisqa’
-² If Moses did indeed write the Torah, why does the Torah imply that only
-³ Heb: divrei tokhachot.
-⁴ SD’s extensive contribution to this verse appears at Pisqa’
+¹ H:23-27; JN1:15-23. Sifre opens with a massive history of Israel’s prophetic tradition on the theme of rebuke (Pisqa’ 1.2ff);cf. the complemenary parallel at Pisqa’ 342.
+² If Moses did indeed write the Torah, why does the Torah imply that only some specific words were written? See RH, ad loc.
+³ Heb: divrei tokhachot. See Rashi ad Dt. 1:1. In midrashic texts, the verbal stem, d-b-r (“to speak”) is often taken to indicate harsh divine speech. See Sifre Nu. 99: “In many contexts, d-b-r implies harshness of expression.” Cf. H:389, n.1.
+⁴ SD’s extensive contribution to this verse appears at Pisqa’ 318.1ff.
 
 
 ###### Sifrei Devarim 1:2
@@ -72,11 +72,11 @@ For it is said:
 “Hear this *word*, you cows of Bashan . . .
 who oppress the humble, who defraud the needy,
 who say to their masters—bring on the drinks!” (Amos 4:1).
-This refers to the conduct in their courts!⁶:”This rebuke is aimed specifically at the upper class and the judicial system which perverted justice for the needy.”
+This refers to the conduct in their courts!⁶
 
 footnotes:
 ⁵ E.g., the rulers of Damascus, Gaza, Ashdod, and Tyre (Amos 1:3-9).
-⁶ RH and Pardo ad loc.
+⁶ RH and Pardo ad loc.:”This rebuke is aimed specifically at the upper class and the judicial system which perverted justice for the needy.”
 
 
 ###### Sifrei Devarim 1:3
@@ -90,7 +90,7 @@ footnotes:
 3. And similarly you say:
 “And *these* are the words that HASHEM spoke To Israel and Judah” (Jer. 30:4).
 Now, did Jeremiah prophesy *only* these?
-Didn’t Jeremiah compose two entire scrolls?⁷asserts that the reference is to books presently in the Prophetic canon, viz.,Jeremiah and Kings:”Now even though we also have the scroll of Lamentations that he wrote, it is among the Hagiographa, and cannot be considered comparable.”
+Didn’t Jeremiah compose two entire scrolls?⁷
 As it is said:
 “The *words* of Jeremiah are concluded here” (Jer. 51:64).
 So what does the Teaching mean by
@@ -102,7 +102,7 @@ For it is said:
 with his hands in his lap, *like a woman* in labor?” (Jer. 30:6).
 
 footnotes:
-⁷ The books of Jeremiah and Lamentations (B.BB. 14b). Pardo, ad loc.,
+⁷ The books of Jeremiah and Lamentations (B.BB. 14b). Pardo, ad loc.,asserts that the reference is to books presently in the Prophetic canon, viz.,Jeremiah and Kings:”Now even though we also have the scroll of Lamentations that he wrote, it is among the Hagiographa, and cannot be considered comparable.”
 
 
 ###### Sifrei Devarim 1:4
@@ -140,7 +140,7 @@ with none to take them in hand” (2 Sam. 23:6).
 “The *words* of Koheleth, son of David⁸, King in Jerusalem” (Ecc. 1:1).
 Now did Solomon prophesy *only* these?
 Didn’t he write three scrolls,⁹
-yet half¹⁰ argues that “half” should be understood locatively, placing Proverbs “midway between” Ecclesiastes and Song in the canonical division of the Hagiographa. of his wisdom was transmitted in [oral] parables?¹¹
+yet half¹⁰ of his wisdom was transmitted in [oral] parables?¹¹
 So what does the Teaching mean by
 “The *words* of Koheleth?”
 It teaches that *these* [but not all] are words of rebuke.
@@ -156,7 +156,7 @@ which receive no reward
 footnotes:
 ⁸ I.e., King Solomon.
 ⁹ The books of Ecclesiastes, Proverbs, and Song of Songs (Song Rab.1:1; cf. B. BB. 15a).
-¹⁰ The text is difficult. Pardo, ad loc.,
+¹⁰ The text is difficult. Pardo, ad loc., argues that “half” should be understood locatively, placing Proverbs “midway between” Ecclesiastes and Song in the canonical division of the Hagiographa.
 ¹¹ Perhaps an allusion to 1 Ki. 5:12: “He composed three thousand parables and his poems numbered one thousand and five.”
 
 
@@ -228,14 +228,14 @@ and *all* were able to bear rebuke?
 **and [Rabban Gamliel] would chastise him.**
 **Yet I knew full well that,**
 **with each and every incident,**
-**his love [for me] would only increase.**¹³ per. 4:9. Cf. F:3, l.9.
+**his love [for me] would only increase.**¹³
 This illustrates what is said:
 “Do not rebuke a scorner, lest he hate you;
 rebuke a sage and he’ll love you!” (Prov. 9:8).
 
 footnotes:
 ¹² See Matt.7:1-3, F:3, l.9 and B. `Arakh.16b
-¹³ = Sifra Qodashim.,
+¹³ = Sifra Qodashim., per. 4:9. Cf. F:3, l.9.
 
 
 ###### Sifrei Devarim 1:9
@@ -304,7 +304,7 @@ in general, whatever they did in the wasteland
 **בָּעֲרָבָה**, מְלַמֵּד שֶׁהוֹכִיחָם עַל מַה שֶּׁעָשׂוּ בְּעַרְבוֹת מוֹאָב, וְכֵן הוּא אוֹמֵר (במדבר כה א): ״וַיֵּשֶׁב יִשְׂרָאֵל בַּשִּׁטִּים״ וְגוֹ׳.
 
 
-10. “In the steppes”¹⁵. (Dt. 1:1)—
+10. “In the steppes”¹⁵ (Dt. 1:1)—
 This teaches that
 he rebuked them for their behavior on the steppes of Moab.
 And so He says:
@@ -312,7 +312,7 @@ And so He says:
 where the people whored with the daughters of Moab” (Nu. 25:1).
 
 footnotes:
-¹⁵ Heb: `aravah
+¹⁵ Heb: `aravah.
 
 
 ###### Sifrei Devarim 1:13
@@ -327,7 +327,7 @@ footnotes:
 **This teaches that**
 **Moses rebuked them for their behavior at the Reed Sea.**
 **For they rebelled at the sea,**
-**and stiffened their resolve for three journeys.**¹⁷ 1.
+**and stiffened their resolve for three journeys.**¹⁷
 **R. Judah says :**
 **They rebelled at the sea shore**
 **And they rebelled within the sea.**
@@ -341,7 +341,7 @@ he did so as well between journeys?
 The Teaching states:
 **“Between Paran and between Tofel,”**¹⁹ **(Dt. 1:1)—**
 **[Tofel alludes to Israel’s]**
-**frivolous complaints (*tiflut*)**²⁰. Cf. ARNA:34.
+**frivolous complaints (*tiflut*)**²⁰
 **about the manna.**
 And so He says:
 “For our appetites are ruined by this fluffy bread!”(Nu. 21:5).
@@ -364,10 +364,10 @@ she handed me from the tree, so I ate!” (Gn. 3:12)
 
 footnotes:
 ¹⁶ Eng: “reed.”
-¹⁷ Cf. Mechilta Ishmael: beshallach,
+¹⁷ Cf. Mechilta Ishmael: beshallach, 1.
 ¹⁸ //ARNA:34.
 ¹⁹ I omit the brief bracketed addition supplied by F:5, l.3.
-²⁰ The word-play works on the assonance of Tofel and tiflut.
+²⁰ The word-play works on the assonance of Tofel and tiflut.. Cf. ARNA:34.
 
 
 ###### Sifrei Devarim 1:14
@@ -383,12 +383,12 @@ footnotes:
 Shouldn’t you have learned
 from what I did to Miriam at Hazeroth?²¹
 Now, if I didn’t favor Righteous Miriam in her conflict,
-isn’t it only logical²² (literally, “from the lenient to the strict”). In this translation, for the most part, I substitute a variety of equivalent prases, e.g., “This is a matter of logic,” “Isn’t this logical?” and the like. that
+isn’t it only logical²² that
 I deal with others in the same way?
 
 footnotes:
 ²¹ When she challenged Moses’ choice of a Kushite wife (Nu. 12:1ff.), and God struck her with scale-disease.
-²² Heb: qal wakhomer
+²² Heb: qal wakhomer (literally, “from the lenient to the strict”). In this translation, for the most part, I substitute a variety of equivalent prases, e.g., “This is a matter of logic,” “Isn’t this logical?” and the like.
 
 
 ###### Sifrei Devarim 1:15
@@ -420,16 +420,16 @@ footnotes:
 
 Another word:
 **If Miriam, who spoke so softly**
-**that only the All-Present**²⁴ (“the Place”), a common rabbinic epithet for God. The use of this divine epithet in Judaism is documented in Greco-Jewish literature in the first century CE (e.g., Philo, *On Dreams,* 11): “God himself is called ‘Place’ (Greek: *topos*), from the fact of his surrounding the universe, and being surrounded himself by nothing whatsoever.” Compare the almost identical formulation in the fourth century CE midrash Gen. Rab., 68:11: “Why do we call the Blessed Holy One by the epithet, ‘the Place?’. . . Because He is the place of the world, but the world is not His place.” Cf. Acts 17:28, referring to God as: “He in whom we live and have our being.” ***could hear*,**
+**that only the All-Present**²⁴ ***could hear*,**
 **was so severely punished**
 **—in accordance with what is said:**
 **“*And HASHEM heard*” (Nu. 12:2)—**
 **all the more so of**
-**one who denigrates his companion in public**!²⁵ 275.1. //Sifre Nu. 99; Sifre Nu. 100 =ARNA:9.
+**one who denigrates his companion in public**!²⁵
 
 footnotes:
-²⁴ This is a free rendering of hamaqom
-²⁵ Cf. Pisqa’
+²⁴ This is a free rendering of hamaqom (“the Place”), a common rabbinic epithet for God. The use of this divine epithet in Judaism is documented in Greco-Jewish literature in the first century CE (e.g., Philo, On Dreams, 11): “God himself is called ‘Place’ (Greek: topos), from the fact of his surrounding the universe, and being surrounded himself by nothing whatsoever.” Compare the almost identical formulation in the fourth century CE midrash Gen. Rab., 68:11: “Why do we call the Blessed Holy One by the epithet, ‘the Place?’. . . Because He is the place of the world, but the world is not His place.” Cf. Acts 17:28, referring to God as: “He in whom we live and have our being.”
+²⁵ Cf. Pisqa’ 275.1. //Sifre Nu. 99; Sifre Nu. 100 =ARNA:9.
 
 
 ###### Sifrei Devarim 1:17
@@ -466,7 +466,7 @@ Then bandits came and he received them.
 People began to say:
 It must be So-and-so’s way to receive any one!
 Thus did Moses say to Israel:
-That’s enough gold (*dai-zahav*)— for the Dwelling!²⁸. Often rendered as “Tabernacle” (Ex. 25:9)
+That’s enough gold (*dai-zahav*)— for the Dwelling!²⁸
 That’s enough gold—for the calf!13. R. Banyah says:
 Israel served a foreign cult.
 By rights they should have been worthy of annihilation!
@@ -481,7 +481,7 @@ offers absolution for the gold [collected for] the calf!
 footnotes:
 ²⁶ Eng : “An excess of gold.” The gold encoded in the name, Di-Zahav, recalls to the midrashic imagination the molten gold used to make the calf in the wasteland.
 ²⁷ See F:6, n.1.
-²⁸ Heb: mishkan
+²⁸ Heb: mishkan. Often rendered as “Tabernacle” (Ex. 25:9)
 
 
 ###### Sifrei Devarim 1:18
@@ -512,7 +512,7 @@ that I’ve reviewed all the scriptural toponyms,
 and they commemorate actual events!
 And so He says:
 “And he named the well Bargain (*`eseq)*
-because they bargained (*hit`asqu*) ³⁵ stands behind both Hebrew words. with him there” (Gn. 26:20).”
+because they bargained (*hit`asqu*) ³⁵ with him there” (Gn. 26:20).”
 “And he called the well Seven (s*hiv`a*).
 Therefore the city is called Seven Wells (*be’er shev`a*) until today” (Gn. 26:33).
 
@@ -523,7 +523,7 @@ footnotes:
 ³² Ex. 16:4-5, 16:17-20
 ³³ Ex. 32:1
 ³⁴ =ARNA:34. Cf. M.Av.5:4 and Qahati ad loc.
-³⁵ The root, `-s-q
+³⁵ The root, `-s-q stands behind both Hebrew words.
 
 
 ###### Sifrei Devarim 1:19
@@ -564,7 +564,7 @@ How do we know that in the future
 to the future expansion of Jerusalem.
 **Moreover, *rest* can refer to Jerusalem,**
 **for it is said:**
-**“This is My *resting place* for ever and ever” (Ps. 132:14).**³⁷ 2:3.
+**“This is My *resting place* for ever and ever” (Ps. 132:14).**³⁷
 [R. Judah]³⁸ said to him:
 How do you explain:
 “And the city will be rebuilt on its rubble” (Jer. 30:18)?
@@ -581,7 +581,7 @@ became wider and wider from story to story” (Ezek. 41:7)?
 Jerusalem will be enlarged in all directions,
 like a fig, which is narrow at the bottom and wide on top.
 And in the future the gates of Jerusalem will approach Damascus!15. And so He says:
-“Your Face³⁹. Literally: “nose.” is like the tower of Lebanon
+“Your Face³⁹ is like the tower of Lebanon
 that looks out towards Damascus” (Song 7:5).
 And exiles shall come and encamp within her,
 for it is said:
@@ -596,9 +596,9 @@ And, moreover, He says:
 
 footnotes:
 ³⁶ Here the midrashist resignifies Hadrach (in the region of Syria) to yield a messianic proposition.
-³⁷ =T. Zev.13:20, in the name of R. Shimon.. Cf. Pisqa’
+³⁷ =T. Zev.13:20, in the name of R. Shimon.. Cf. Pisqa’ 2:3.
 ³⁸ The text leaves unclear who is addressing whom. I follow Pardo, ad loc.
-³⁹ Heb: ‘af
+³⁹ Heb: ‘af. Literally: “nose.”
 
 
 ###### Sifrei Devarim 1:20
@@ -615,21 +615,21 @@ R. Judah expounded:
 and called before him: *Avrech*” (Gn. 41:43)—
 this is Joseph,
 for, as to wisdom he was a father *(’av*)
-but tender *(rach*) in years.⁴⁰ 1.13 for another example of resignfication of the elements of a name.
+but tender *(rach*) in years.⁴⁰
 Said to him R. Yose b. Dormasqit:
 Judah, my colleague!
 Why do you twist the Scriptures for us?
 I call on the testimony of Heaven and Earth
 that *Avrech* actually refers to [Joseph’s] knees (*birkayim*)—
-[as we say,] “I will make them kneel”(*‘avricheim*),⁴¹ in light of the various uses of the root, *b-r-ch, “*to bend the knee.”
+[as we say,] “I will make them kneel”(*‘avricheim*),⁴¹
 for everyone entered and departed at Joseph’s bidding.
 And this is the point of what is said:
 “And they placed him over
 the whole of the Land of Egypt.”(Gn. 41:43).⁴²
 
 footnotes:
-⁴⁰ See Pisqa’
-⁴¹ The word-play resignifies the syllables of Avrech
+⁴⁰ See Pisqa’ 1.13 for another example of resignfication of the elements of a name.
+⁴¹ The word-play resignifies the syllables of Avrech in light of the various uses of the root, b-r-ch, “to bend the knee.”
 ⁴² And the whole country submitted to him.
 
 
@@ -683,7 +683,7 @@ footnotes:
 Had Israel been worthy,
 they would have entered the Land
 after only eleven days.
-But since they corrupted themselves,⁴⁴ 306.
+But since they corrupted themselves,⁴⁴
 the All-Present exacted from them
 forty years for forty days,
 as it is said:
@@ -700,14 +700,14 @@ to scout a *resting* place for them” (Nu. 10:33).
 **for it is said:**
 **“For you did not arrive until now**
 **to the *resting* place and to the inheritance**
-**which HASHEM your God has given to you” (Dt. 12:9).**⁴⁵ 1:13, where *menukhah* is rendered as “refuge.”
+**which HASHEM your God has given to you” (Dt. 12:9).**⁴⁵
 R. Banyah says:
 Had Israel been worthy,
 they would have entered the Land after only one day!,
 For it is said:
 “*Today* you are departing, on the New Moon of Aviv.
 Now when HASHEM brings you into the land of the Canaanite . . .” (Ex. 13:4-5)—
-that is, immediately!⁴⁶ 55 *ad* Dt. 11:29.
+that is, immediately!⁴⁶
 Abba Yose b. Hanan, a man of Yanoakh,
 says in the name of Abba Kohen b. Dalya:⁴⁷
 had Israel been worthy,
@@ -720,9 +720,9 @@ that is, immediately!
 has spoken to you, do not be afraid!” (Dt. 1:21)
 
 footnotes:
-⁴⁴ By refusing to enter the Land. The theme of Israel’s corruption is explored at length in Pisqa’
-⁴⁵ //T. Zev.13:20, in the name of R. Shimon. Cf. Pisqa’
-⁴⁶ Cf. Pisqa’
+⁴⁴ By refusing to enter the Land. The theme of Israel’s corruption is explored at length in Pisqa’ 306.
+⁴⁵ //T. Zev.13:20, in the name of R. Shimon. Cf. Pisqa’ 1:13, where menukhah is rendered as “refuge.”
+⁴⁶ Cf. Pisqa’ 55 ad Dt. 11:29.
 ⁴⁷ A little-known tannaitic sage, commonly regarded as a disciple of Abba Yose b. Hanan on the strength of their appearance side-by-side in this passage.
 
 
@@ -890,9 +890,9 @@ I am going the way of all the earth!” (1 Ki. 2:1).
 Now, did Moses prophesy only
 “*These* are the words?” (Dt. 1:1)
 How do we know to include *all*
-of the Utterances⁵¹. That is, the ten Utterances from Sinai (F:11:1.1) of the Torah—
+of the Utterances⁵¹ of the Torah—
 [as well as]
-the logical demonstrations⁵² Cf. *Pisqa’* 1:10 and 313.5
+the logical demonstrations⁵²
 the analogical inferences,⁵³
 the general principles⁵⁴
 and the specifications,⁵⁵
@@ -904,8 +904,8 @@ The Teaching states:
 as well as in the unwritten scribal elaborations].
 
 footnotes:
-⁵¹ Heb: dibrot
-⁵² Heb: haqalot ve-hakhamorot.
+⁵¹ Heb: dibrot. That is, the ten Utterances from Sinai (F:11:1.1)
+⁵² Heb: haqalot ve-hakhamorot. Cf. Pisqa’ 1:10 and 313.5
 ⁵³ Heb: hagezerot shavot.
 ⁵⁴ Heb: hakelalot.
 ⁵⁵ Heb: haperatot.
@@ -928,7 +928,7 @@ footnotes:
 **Pisqa’ 3**⁵⁹
 1. “After he attacked Sihon, king of the Amorites . . .
 Moses *began* to explain this Torah, saying . . .” (Dt. 1:4-5).
-There is an analogy⁶⁰) I translate the text supplied by F:11, n.5, which differs little from the texts of Pardo and TA. Pardo decodes the characters allegorically as follows: the king represents God, the troops are Israel, the officer is Moses, the loaves are the manna. The parable portrays the reluctance of Moses to rebuke Israel, lest they assume that Moses is setting them up for disappointment., should the land prove impregnable. Rashi *ad* Dt. 1:4 paraphrases the allegory but does not cite the text.—
+There is an analogy⁶⁰—
 a king accompanied his troops into the wilderness.
 His troops said:
 give us fine, hot loaves!
@@ -943,7 +943,7 @@ Where will he get ovens in the wilderness?
 
 footnotes:
 ⁵⁹ H:30-31; JN1:28-29
-⁶⁰ Most commentators agree that the text of the analogy is flawed (see the emendations of RH ad loc.
+⁶⁰ Most commentators agree that the text of the analogy is flawed (see the emendations of RH ad loc.) I translate the text supplied by F:11, n.5, which differs little from the texts of Pardo and TA. Pardo decodes the characters allegorically as follows: the king represents God, the troops are Israel, the officer is Moses, the loaves are the manna. The parable portrays the reluctance of Moses to rebuke Israel, lest they assume that Moses is setting them up for disappointment., should the land prove impregnable. Rashi ad Dt. 1:4 paraphrases the allegory but does not cite the text.
 
 
 ###### Sifrei Devarim 3:2
@@ -1001,7 +1001,7 @@ and the province is mighty,
 
 “And Og, king of Bashan” (Dt. 1:4).
 Were Og not mighty,
-yet ensconced in [prolific] Ashtaroth,⁶¹ Dt. 1:4 explains Ashtoroth “as a mountainous, difficult terrain.”
+yet ensconced in [prolific] Ashtaroth,⁶¹
 he would have still been mighty.
 And were the province not mighty,
 yet Og had been [ensconced] in it,
@@ -1013,7 +1013,7 @@ when the king is mighty
 and the province is mighty!
 
 footnotes:
-⁶¹ Rashi ad
+⁶¹ Rashi ad Dt. 1:4 explains Ashtoroth “as a mountainous, difficult terrain.”
 
 
 ###### Sifrei Devarim 3:5
@@ -1025,13 +1025,13 @@ footnotes:
 
 
 3. “Who dwelt at Ashtaroth” (Dt. 1:4)—
-indicating that the city was mighty [prolific].⁶², “hard,” “difficult.” *Ashtaroth* stems from the name of the goddess, *Ishtar,* known for her fecundity.
-“Ashtaroth at Edrei”⁶³ is etymologically linked to the Aramaic, *d-r-`* (“arm”), and thus to political power as well as fecundity (*zer`a*). Cf. *Pisqa’* 37.3. (Dt. 1:4)—
+indicating that the city was mighty [prolific].⁶²
+“Ashtaroth at Edrei”⁶³ (Dt. 1:4)—
 this indicates that it was the center of government.
 
 footnotes:
-⁶² Heb: qasheh
-⁶³ ‘Edra`ei
+⁶² Heb: qasheh, “hard,” “difficult.” Ashtaroth stems from the name of the goddess, Ishtar, known for her fecundity.
+⁶³ ‘Edra`ei is etymologically linked to the Aramaic, d-r-` (“arm”), and thus to political power as well as fecundity (zer`a). Cf. Pisqa’ 37.3.
 
 
 
@@ -1049,7 +1049,7 @@ footnotes:
 1. “On the other side of the Jordan . . .
 Moses *began* to explain this Torah” (Dt. 1:5).
 R. Judah says:
-Actually, the term, *began* (*ho’il*),⁶⁵ constructions of the root: *y-‘-l.* Among its many core meanings, BDB includes:“show willingness,” “be pleased,” “determine,” “undertake to do”. implies a *fresh start*,
+Actually, the term, *began* (*ho’il*),⁶⁵ implies a *fresh start*,
 for it is said:
 “*First* (*ho’el*) spend the night, and *refresh* your spirit” (Jud. 19:6);
 and He says:
@@ -1059,12 +1059,12 @@ the term, *began*, implies an oath,
 for it is said:
 “And Moses *swore* (*yo’el)* to stay with the man” (Ex. 2:21).
 And He says:
-“And Saul *imposed a bond* (*yo’el*) on the people” (1 Sam. 14:24).⁶⁶ 27.2.
+“And Saul *imposed a bond* (*yo’el*) on the people” (1 Sam. 14:24).⁶⁶
 
 footnotes:
 ⁶⁴ H:31, JN1:30
-⁶⁵ The italicized words are all hif `il
-⁶⁶ See Pisqa’
+⁶⁵ The italicized words are all hif `il constructions of the root: y-‘-l. Among its many core meanings, BDB includes:“show willingness,” “be pleased,” “determine,” “undertake to do”.
+⁶⁶ See Pisqa’ 27.2.
 
 
 ###### Sifrei Devarim 4:2
@@ -1112,11 +1112,11 @@ footnotes:
 1. *“*HASHEM *our God spoke* to us on Horeb*, saying*” (Dt. 1:6)—
 Moses said to them:
 **Not on my own do I speak to you!**
-**Rather, words from the mouth of the Holy One do I speak to you**!⁷¹ 9:1, 19:1, 25.3.
+**Rather, words from the mouth of the Holy One do I speak to you**!⁷¹
 
 footnotes:
 ⁷⁰ H:31; JN1:31
-⁷¹ Cf. Pisqa’
+⁷¹ Cf. Pisqa’ 9:1, 19:1, 25.3.
 
 
 ###### Sifrei Devarim 5:2
@@ -1214,7 +1214,7 @@ footnotes:
 **Moses said to them:**
 **when you enter the Land**
 **you must appoint for yourselves a king,**
-**and build for yourselves the Chosen Abode.**⁷⁵, one of the many epithets of the Jerusalem Temple. See below: *beit hamiqdash;* “the Holy Abode”.
+**and build for yourselves the Chosen Abode.**⁷⁵
 How do we know that “Lebanon” must refer to a king?
 For it is said:
 “He came upon the Lebanon
@@ -1225,11 +1225,11 @@ And He says:
 for it is said:
 “You are as Gilead to me, *the summit* of Lebanon” (Jer. 22:6).
 **And He says:**
-**“The Lebanon will fall *to a mighty one*” (Is. 10:34).**⁷⁶ 2, ARNA:4
+**“The Lebanon will fall *to a mighty one*” (Is. 10:34).**⁷⁶
 
 footnotes:
-⁷⁵ //T.San.4:5. “Chosen Abode” renders the Heb: beit habekhirah
-⁷⁶ Cf. Sifre Nu. 134, Mechilta Ishmael, amaleq
+⁷⁵ //T.San.4:5. “Chosen Abode” renders the Heb: beit habekhirah, one of the many epithets of the Jerusalem Temple. See below: beit hamiqdash; “the Holy Abode”.
+⁷⁶ Cf. Sifre Nu. 134, Mechilta Ishmael, amaleq 2, ARNA:4
 
 
 ###### Sifrei Devarim 6:3
@@ -1281,10 +1281,10 @@ footnotes:
 Another word:
 [Why is the river called the *Prat*?]⁸⁰
 For it *branches off* continuously
-until its waters dwindle into *a pail.* ⁸¹ the verb, *mafrid*, and the noun, *magrefah..*
+until its waters dwindle into *a pail.* ⁸¹
 Another word:
 “The *great* river, the river *Prat*” (Dt. 1:7)—
-because it expands and *grows*⁸² and *poreh* (“grows”).
+because it expands and *grows*⁸²
 until they must cross it in ships.4. Look at what all the rivers say to the Prat:
 Why doesn’t your voice travel a distance, like ours?
 It replies:
@@ -1298,8 +1298,8 @@ See how Scripture praises me:
 
 footnotes:
 ⁸⁰ I have supplied the parenthetical question on the basis of context.
-⁸¹ The exegesis is based on the assonance of the name, prat,
-⁸² The exegesis is based on the assonance of prat
+⁸¹ The exegesis is based on the assonance of the name, prat, the verb, mafrid, and the noun, magrefah..
+⁸² The exegesis is based on the assonance of prat and poreh (“grows”).
 
 
 
@@ -1317,7 +1317,7 @@ footnotes:
 1. “*See*! I have placed the Land before you!” (Dt. 1:8).
 Moses said to them:
 **I won’t expect you to accept rumors or tales**
-**Rather, only *what you see* with your own eyes!**⁸⁴ 19.1
+**Rather, only *what you see* with your own eyes!**⁸⁴
 “Come and take possession of the Land!” (Dt. 1:8).
 Moses said to them:
 When you enter the Land
@@ -1326,7 +1326,7 @@ Just survey it and dole it out !
 
 footnotes:
 ⁸³ H:33; JN1:34.
-⁸⁴ This is part of the formula by which eye-witnesses are charged before giving testimony. Cf. M. San.4:5 and Pisqa’
+⁸⁴ This is part of the formula by which eye-witnesses are charged before giving testimony. Cf. M. San.4:5 and Pisqa’ 19.1
 
 
 
@@ -1354,7 +1354,7 @@ footnotes:
 **to Abraham, to Isaac, and to Jacob?**
 **Abraham was worthy on his own merits,**
 **Isaac was worthy on his own merits,**
-**Jacob was worthy on his own merits!**⁸⁷ which reads Habakkuk in reference not to the Patriarchs, but to founding figures of the priestly tribe of Levi.
+**Jacob was worthy on his own merits!**⁸⁷
 There is an analogy—
 a king gave his slave a single field as a gift.
 He gave it to him just as it was.
@@ -1385,7 +1385,7 @@ for it is said:
 footnotes:
 ⁸⁵ H:33; JN1:35-36.
 ⁸⁶ Cf. T. M.S.5:29.
-⁸⁷ Cf. SZ,korakh 2,
+⁸⁷ Cf. SZ,korakh 2, which reads Habakkuk in reference not to the Patriarchs, but to founding figures of the priestly tribe of Levi.
 ⁸⁸ //T. M.S.5:29.
 
 
@@ -1443,11 +1443,11 @@ these are their children.
 1. “*And I spoke* to you at that time, *saying*” (Dt. 1:9).
 Moses said to Israel:
 **Not on my own do I speak to you!**
-**Rather, words from the mouth of the Holy One do I speak to you!!**⁹⁰ 5:1, 19:1, 25:3
+**Rather, words from the mouth of the Holy One do I speak to you!!**⁹⁰
 
 footnotes:
 ⁸⁹ H:34; JN1:37-38.
-⁹⁰ Cf. Pisqa’
+⁹⁰ Cf. Pisqa’ 5:1, 19:1, 25:3
 
 
 ###### Sifrei Devarim 9:2
@@ -1466,7 +1466,7 @@ and split the [Reed] sea for them,
 and brought down the manna for them,
 and provided the quail for them,
 and wrought for them wonders and displays of power—
-*that* man was unable to administer justice to them?⁹¹ 337.3
+*that* man was unable to administer justice to them?⁹¹
 Rather, this is what Moses said to them:
 “HASHEM your God has increased you” (Dt. 1:10)—
 beyond the capacities of your current judges.3. And so does Solomon say:
@@ -1486,10 +1486,10 @@ For a king of flesh and blood⁹²
 sits at his bench and condemns
 to beheading, to strangulation, to burning, or to stoning,
 yet the sentence is arbitrary!⁹³
-And if [the law] requires him to collect a *sel`a* ⁹⁴ A silver coin weighing roughly 17 grams.in fines.
+And if [the law] requires him to collect a *sel`a* ⁹⁴in fines.
 the judge exacts a penalty of two,
 if two, he exacts three,
-if a *dinar,*⁹⁵ (Hebrew: *zuz*). A silver coin weighing rougly 4.25 grams. The gold *dinar (aureus*) contained 8 grams of gold. he exacts a *maneh* worth 100 *dinar.*
+if a *dinar,*⁹⁵ he exacts a *maneh* worth 100 *dinar.*
 I am not like this!
 Rather, if I impose monetary compensation,
 I am called to account as if I’d issued a death sentence!
@@ -1498,11 +1498,11 @@ And so He says:
 for HASHEM will press their cause, and ruin those who ruined their lives” (Prov. 22:22)
 
 footnotes:
-⁹¹ Cf. Pisqa’
+⁹¹ Cf. Pisqa’ 337.3
 ⁹² The context requires a story about a judge, not a king. GRA emends accordingly. The text before RH and TA reads: “a Canaanite judge.”
 ⁹³ There is no correlation of the nature of the crime to the severity of the mode of execution.
-⁹⁴ The Roman tetradrachm.
-⁹⁵ The Roman denarius
+⁹⁴ The Roman tetradrachm. A silver coin weighing roughly 17 grams.
+⁹⁵ The Roman denarius (Hebrew: zuz). A silver coin weighing rougly 4.25 grams. The gold dinar (aureus) contained 8 grams of gold.
 
 
 
@@ -1553,7 +1553,7 @@ footnotes:
 2. R. Shimon b. Yohai says:
 In the coming future,
 the faces of the Righteous
-will simulate seven [sources] of [this-worldly] joy:⁹⁸ 47.3.
+will simulate seven [sources] of [this-worldly] joy:⁹⁸
 the sun, the moon, the sky, the stars,
 the lightening, the lilies, and the lamp of the Holy Abode.
 Like the *sun*—how do we know?
@@ -1577,11 +1577,11 @@ For it is said:
 “Like the *lilies* in duration” (Ps. 45:1)
 Like the *lamp* of the Holy Abode—how do we know?
 For it is said:
-“Like a *lamp* of gold” (Zech. 4:2).⁹⁹ 47.3
+“Like a *lamp* of gold” (Zech. 4:2).⁹⁹
 
 footnotes:
-⁹⁸ See Pisqa’
-⁹⁹ Cf. Pisqa’
+⁹⁸ See Pisqa’ 47.3.
+⁹⁹ Cf. Pisqa’ 47.3
 
 
 
@@ -1677,7 +1677,7 @@ footnotes:
 
 2. “And your *burden*” (Dt. 1:12)—
 this teaches that
-they *sowed cynicism*¹⁰² literally, “disciples of Epicurus.” By extension, “skeptics,” especially in regards to the restoration of the dead to life. See M. San.10:1. Here, the usage is: “sowers of doubt in communal (rabbinic) authority.” [among the people].
+they *sowed cynicism*¹⁰² [among the people].
 If Moses arose early, they would say:
 Why has the son of Amram seen fit to depart?
 Perhaps he’s got no peace at home!
@@ -1685,7 +1685,7 @@ If Moses arose late, they would say:
 Why has the son of Amram seen fit *not* to leave?
 Do you think he’s deliberating on your behalf?
 Rather, he’s planning ways to impose upon you
-the onerous rulings¹⁰³ .The text is uncertain, with some texts replacing these words with *qal qakhomer,* “logical arguments.” See RH, Pardo and TA *ad loc.,* and F:20,n.5. of the House of On.¹⁰⁴ 12, n.4 regards the House of On as symbolizing oppressive Egyptian justice. In which case, the next reference to “On b. Peleth” equates the rebellious Korahites with Egyptian injustice.
+the onerous rulings¹⁰³ of the House of On.¹⁰⁴
 And this is in line with what is said:
 “Along with Dathan and Abiram . . .and On b. Peleth, the sons of Reuben” (Nu. 16:1)—
 Therefore it is said:
@@ -1694,9 +1694,9 @@ this teaches that
 they *sowed cynicism* [among the people].
 
 footnotes:
-¹⁰² ‘Apiqorosim:
-¹⁰³ makhshavot qashot wekhamurot
-¹⁰⁴ H:396, Pisqa’
+¹⁰² ‘Apiqorosim: literally, “disciples of Epicurus.” By extension, “skeptics,” especially in regards to the restoration of the dead to life. See M. San.10:1. Here, the usage is: “sowers of doubt in communal (rabbinic) authority.”
+¹⁰³ makhshavot qashot wekhamurot .The text is uncertain, with some texts replacing these words with qal qakhomer, “logical arguments.” See RH, Pardo and TA ad loc., and F:20,n.5.
+¹⁰⁴ H:396, Pisqa’ 12, n.4 regards the House of On as symbolizing oppressive Egyptian justice. In which case, the next reference to “On b. Peleth” equates the rebellious Korahites with Egyptian injustice.
 
 
 ###### Sifrei Devarim 12:3
@@ -1761,7 +1761,7 @@ footnotes:
 
 
 **Pisqa’ 13**¹⁰⁷
-1. “*Select*¹⁰⁸ormed from the root: *y-h-b,* “to give” also stands behind “judicious” (*hav;* attend to). for yourselves . . .” (Dt. 1:13).
+1. “*Select*¹⁰⁸ for yourselves . . .” (Dt. 1:13).
 The term, *select*, implies *consultation*,
 for it is said:
 “*Select* for yourselves *counsel*—what shall we do?” (2 Sam. 16:2).
@@ -1771,7 +1771,7 @@ for it is said:
 
 footnotes:
 ¹⁰⁷ H:37-38; JN1:44-46
-¹⁰⁸ Heb: havu, f
+¹⁰⁸ Heb: havu, formed from the root: y-h-b, “to give” also stands behind “judicious” (hav; attend to).
 
 
 ###### Sifrei Devarim 13:2
@@ -1785,11 +1785,11 @@ footnotes:
 “*Select* for yourselves *men*” (Dt. 1:13).
 Should we have imagined that *women* might be chosen?
 **What does the Teaching mean by *men*?**
-**Those who can analyze**¹⁰⁹ “mosaic tiling.” Through metaphoric extension, “a multi-talented person”.: See F:21, n.8 **and compose [arguments].** ¹¹⁰
+**Those who can analyze**¹⁰⁹ **and compose [arguments].** ¹¹⁰
 **“Men”—those of experience and talent.**
 
 footnotes:
-¹⁰⁹ Heb: pesippas,
+¹⁰⁹ Heb: pesippas, “mosaic tiling.” Through metaphoric extension, “a multi-talented person”.: See F:21, n.8
 ¹¹⁰ //ARNA,28; cf. Sifre Nu. 92.
 
 
@@ -1802,7 +1802,7 @@ footnotes:
 
 
 “Men of *wisdom*” (Dt. 1:13)
-This is what [the proselyte]¹¹¹ 13, n. 2. Arius asked R. Yose.
+This is what [the proselyte]¹¹¹ Arius asked R. Yose.
 He said:
 **Who is wise?**
 **[R. Yose] replied:**
@@ -1823,7 +1823,7 @@ When they don’t bring him coins,
 he sits and stares.¹¹³
 
 footnotes:
-¹¹¹ Little is known about Arius. See H: 396, Pisqa’
+¹¹¹ Little is known about Arius. See H: 396, Pisqa’ 13, n. 2.
 ¹¹² // M. Avot 4:1.
 ¹¹³ The difference between money changers symbolizes the active seeker of wisdom and the passive appreciator of what others have learned. The wise student, like the wealthy money changer, reviews his accumulated wisdom if he encounters nothing new; the discerning student, by contrast, receives new wisdom gladly, but does not review what he has already learned.
 
@@ -1850,13 +1850,13 @@ Rabban Shimon b.Gamliel says:
 **Not a single council can convene**
 **without people finding fault with it, saying:**
 **how is So-and-so qualified to sit,**
-**and how is So-and-so disqualified!**¹¹⁴ 16
+**and how is So-and-so disqualified!**¹¹⁴
 Therefore it is said:
 “Known to your tribes” (Dt. 1:13)—
 so they should be familiar to you.
 
 footnotes:
-¹¹⁴ Cf. Sifre Nu. 93, SZ, beha`alotechah
+¹¹⁴ Cf. Sifre Nu. 93, SZ, beha`alotechah 16
 
 
 ###### Sifrei Devarim 13:5
@@ -2012,17 +2012,17 @@ He sought them all [in each appointee], but found [no more than] three—
 **וָאֶתֵּן אוֹתָם רָאשִׁים עֲלֵיכֶם**, שֶׁיְּהוּ מְכֻבָּדִים עֲלֵיכֶם: רָאשִׁים בְּמִקָּח, רָאשִׁים בְּמִמְכָּר, רָאשִׁים בְּמַשָּׂא וּמַתָּן, רָאשִׁים בִּכְנִיסָה וִיצִיאָה: נִכְנָס רִאשׁוֹן וְיוֹצֵא אַחֲרוֹן. לְכָךְ נֶאֱמַר **וָאֶתֵּן אוֹתָם רָאשִׁים עֲלֵיכֶם** – שֶׁיִּהְיוּ מְכֻבָּדִים עֲלֵיכֶם.
 
 
-“So I placed them as *heads*¹²⁵ In this context, “ministers” or “administrators.” over you” (Dt. 1:15)—
+“So I placed them as *heads*¹²⁵ over you” (Dt. 1:15)—
 that they should be *honored* by you as heads of purchasing,
 heads of sales, heads of negotiation, heads of import and export,
-the first to enter [a public gathering], and the last to leave.¹²⁶ in light of Sifre, but it is difficult to conflate Sifre’s interest in commercial appointments with the Bavli’s setting of the behavior appropriate to the disciple. Cf. Pardo *ad loc.*
+the first to enter [a public gathering], and the last to leave.¹²⁶
 This is why it is said:
 “I placed them as *heads* over you” (Dt. 1:15)—
 so they should be *honored* by you.
 
 footnotes:
-¹²⁵ Hebrew: r’oshim.
-¹²⁶ B. Ber.43b records a list of “six things that bring shame upon a disciple,” the last being “he shall not be the last to enter the study circle.” F:25, l.1 reads this barait’a
+¹²⁵ Hebrew: r’oshim. In this context, “ministers” or “administrators.”
+¹²⁶ B. Ber.43b records a list of “six things that bring shame upon a disciple,” the last being “he shall not be the last to enter the study circle.” F:25, l.1 reads this barait’a in light of Sifre, but it is difficult to conflate Sifre’s interest in commercial appointments with the Bavli’s setting of the behavior appropriate to the disciple. Cf. Pardo ad loc.
 
 
 ###### Sifrei Devarim 15:4
@@ -2205,12 +2205,12 @@ He will present proof.
 
 
 5. “**Between a *man*” (Dt. 1:16)—**
-**this excludes a minor.**¹²⁹., par.12.
+**this excludes a minor.**¹²⁹
 On this basis they taught:
 **They do not submit orphans to judgment.**¹³⁰
 
 footnotes:
-¹²⁹ Cf. Mechilta Ishmael, neziqin
+¹²⁹ Cf. Mechilta Ishmael, neziqin., par.12.
 ¹³⁰ Cf. T. Ter. 1:11, T. BB.8;15.
 
 
@@ -2244,7 +2244,7 @@ The Teaching states:
 **וּבֵין גֵּרוֹ** – זֶה שֶׁאוֹגֵר עָלָיו דְּבָרִים: אָמַר לוֹ, חָרַשְׁתָּ תֶּלֶם בְּתוֹךְ שָׂדִי – וְהוּא אוֹמֵר, לֹא חָרַשְׁתִּי; הֵמִית שׁוֹרְךָ אֶת שׁוֹרִי – וְהוּא אוֹמֵר, לֹא הֵמִית; הֵמִית שׁוֹרְךָ אֶת עַבְדִּי – וְהוּא אוֹמֵר, לֹא הֵמִית. לְכָךְ נֶאֱמַר **וּבֵין גֵּרוֹ** – זֶה שֶׁאוֹגֵר עָלָיו דְּבָרִים.
 
 
-6. “Or a *foreigner*¹³¹ The midrash ignores the syntactical sense of *ger* (“foreigner,” “migrant”; root: *g-w-r*) in preference for its assonantal association with *‘oger* (“pile up”; root: *y-g-r*). to him” (Dt. 1:16)—
+6. “Or a *foreigner*¹³¹ to him” (Dt. 1:16)—
 this refers to someone who piles up claims.
 One said to him: You have plowed a furrow in my field!
 He replies: I haven’t plowed at all!
@@ -2258,7 +2258,7 @@ this refers to someone who piles up claims
 [and who, nevertheless, deserves a thorough hearing].
 
 footnotes:
-¹³¹ Heb: gero.
+¹³¹ Heb: gero. The midrash ignores the syntactical sense of ger (“foreigner,” “migrant”; root: g-w-r) in preference for its assonantal association with ‘oger (“pile up”; root: y-g-r).
 
 
 ###### Sifrei Devarim 16:9
@@ -2274,14 +2274,14 @@ Another word:
 this refers even to a [hostile] *neighbor*
 [who still deserves a thorough hearing].
 Another word:
-This refers even to a best-man¹³² The “best man” is expected to fund one of the seven post-wedding feasts in honor of the bride and groom. According to Pardo, *loc. cit.*, here we are dealing with a “best man” who brings suit to void his obligation to the bridal family.
+This refers even to a best-man¹³²
 [whose case still deserves a thorough hearing].
 Another word:
 This refers even to a migrant worker
 [who still deserves a thorough hearing].
 
 footnotes:
-¹³² Hebrew: shoshbin.
+¹³² Hebrew: shoshbin. The “best man” is expected to fund one of the seven post-wedding feasts in honor of the bride and groom. According to Pardo, loc. cit., here we are dealing with a “best man” who brings suit to void his obligation to the bridal family.
 
 
 
@@ -2303,7 +2303,7 @@ So-and-so is pleasant, I shall seat him as a judge!
 So-and-so is mighty, I shall seat him as a judge!
 So-and-so is my relative, I shall seat him as a judge!
 So-and-so lent me money, I shall seat him as a judge!
-So-and-so is fluent in languages!¹³⁴, “a Hellenist.” I shall seat him as a judge!
+So-and-so is fluent in languages!¹³⁴ I shall seat him as a judge!
 It turns out [the appointee] will
 acquit the guilty and condemn the innocent,
 not because he is wicked,
@@ -2312,7 +2312,7 @@ He is considered as if he showed *favor*.
 
 footnotes:
 ¹³³ H:39-40; JN1:50-52.
-¹³⁴ Translation follows texts of RH, TA, Pardo, and Ish-shalom. F:28, l.2 reads: heliniston
+¹³⁴ Translation follows texts of RH, TA, Pardo, and Ish-shalom. F:28, l.2 reads: heliniston, “a Hellenist.”
 
 
 ###### Sifrei Devarim 17:2
@@ -2634,7 +2634,7 @@ footnotes:
 2. “And you said: let *us* send men *in advance* to scout the Land for us” (Dt. 1:22).
 Said R. Shimon:
 What contemptible people!
-For this is how they requested scouts!¹⁴⁸ 23.1.
+For this is how they requested scouts!¹⁴⁸
 **Moses replied to them:**
 **When you were in a deserted land of brush you didn’t request any scouts.**
 **Now, when you are entering a good and broad land,**
@@ -2642,7 +2642,7 @@ For this is how they requested scouts!¹⁴⁸ 23.1.
 **you ask for scouts?**¹⁴⁹
 
 footnotes:
-¹⁴⁸ For a similar expression of revulsion, see Pisqa’
+¹⁴⁸ For a similar expression of revulsion, see Pisqa’ 23.1.
 ¹⁴⁹ Cf. Sifre Nu 82.
 
 
@@ -2654,12 +2654,12 @@ footnotes:
 **וְיָשִׁיבוּ אֹתָנוּ דָּבָר**, בְּאֵיזֶה לָשׁוֹן הֵם מְדַבְּרִים.
 
 
-3. “And they returned to us with this *proposal*”¹⁵⁰; literally, “word.” (Dt. 1:22)—
-which language do they *speak* [in the Land]?¹⁵¹ The assonance of *davar* and *midaberim*, in addition to the shared root, *d-b-r,* explains this exegesis.
+3. “And they returned to us with this *proposal*”¹⁵⁰ (Dt. 1:22)—
+which language do they *speak* [in the Land]?¹⁵¹
 
 footnotes:
-¹⁵⁰ Heb: davar
-¹⁵¹ Heb: midabrim.
+¹⁵⁰ Heb: davar; literally, “word.”
+¹⁵¹ Heb: midabrim. The assonance of davar and midaberim, in addition to the shared root, d-b-r, explains this exegesis.
 
 
 ###### Sifrei Devarim 20:4
@@ -2781,7 +2781,7 @@ the way of scouts is to *ascend to the hills*.
 And so does Rahab say to Joshua’s scouts:
 “*Head for the hills*, lest the pursuers snatch you!” (Josh. 2:16).
 This indicates that
-the Spirit of the Holy One¹⁵⁴ Normally understood as the spirit of Prophecy. rested upon her.
+the Spirit of the Holy One¹⁵⁴ rested upon her.
 For had the Spirit of the Holy One not rested upon her,
 how would she have known that
 the scouts were destined to return after three days?
@@ -2789,7 +2789,7 @@ Indeed, this explains that the Spirit of the Holy One rested upon her.
 
 footnotes:
 ¹⁵³ H:44; JN1:59
-¹⁵⁴ Heb: ruakh haqodesh.
+¹⁵⁴ Heb: ruakh haqodesh. Normally understood as the spirit of Prophecy.
 
 
 ###### Sifrei Devarim 22:2
@@ -2840,13 +2840,13 @@ of warp and woof [that covered all its terrain].
 1. “And *they took* in their hands some of the fruit of the Land” (Dt. 1:25).
 Said R. Shimon:
 **What contemptible people!**
-**For *they grabbed* with their hands!**¹⁵⁶ 20.2.
+**For *they grabbed* with their hands!**¹⁵⁶
 Like a person who grabs figs or grapes for an *issar*—
 that’s how they grabbed with their hands!
 
 footnotes:
 ¹⁵⁵ H:44-45; JN1:60
-¹⁵⁶ See Pisqa’
+¹⁵⁶ See Pisqa’ 20.2.
 
 
 ###### Sifrei Devarim 23:2
@@ -2930,7 +2930,7 @@ footnotes:
 this teaches that
 they would sit in their dwellings and weep
 as if they had suffered
-the death of a loved-one.¹⁵⁸ (sympathy) and *met lahem* (their dead).
+the death of a loved-one.¹⁵⁸
 They held their sons, saying:
 Woe to you, you mourners!
 Woe to you, you afflicted ones!
@@ -2945,7 +2945,7 @@ They will capture some of you!
 They will hold some of you up to disgrace!
 
 footnotes:
-¹⁵⁸ Note the nearly perfect assonance between mitlahem
+¹⁵⁸ Note the nearly perfect assonance between mitlahem (sympathy) and met lahem (their dead).
 
 
 ###### Sifrei Devarim 24:3
@@ -3065,10 +3065,10 @@ that is no hyperbole!
 this teaches that they saw there
 giants on top of (*`al gabei*) Giants,
 in line with what is said:
-“Therefore have they enhanced (*`anaqtemo*) their pride” (*ga’awah*;¹⁶⁰ and *`al gabei/ga’awah.* Ps. 73:6).
+“Therefore have they enhanced (*`anaqtemo*) their pride” (*ga’awah*;¹⁶⁰ Ps. 73:6).
 
 footnotes:
-¹⁶⁰ Note the double assonance: benei `anaqim/`anaqteimo
+¹⁶⁰ Note the double assonance: benei `anaqim/`anaqteimo and `al gabei/ga’awah.
 
 
 ###### Sifrei Devarim 25:6
@@ -3082,10 +3082,10 @@ footnotes:
 3. “So I *said* to you” (Dt. 1:29)—
 Moses said to them:
 **Not on my own do *I speak* to you!**
-**Rather, from the mouth of the Holy One do I speak to you**!¹⁶¹’ 5:1, 9.1,19.1
+**Rather, from the mouth of the Holy One do I speak to you**!¹⁶¹
 
 footnotes:
-¹⁶¹ Cf. Pisqa
+¹⁶¹ Cf. Pisqa’ 5:1, 9.1,19.1
 
 
 ###### Sifrei Devarim 25:7
@@ -3135,11 +3135,11 @@ place it in the [record of the] past!
 1. “And I besought (*‘etkhanan*) HASHEM at that time, saying:” (Dt. 3:23)—
 this is what Scripture has said:
 “The oppressed beseech (*takhanunim*), the wealthy answer with arrogance” (Prov. 18:23).
-2²., n. 1.
+2²
 
 footnotes:
 ¹ H:46-49; JN1:69-71
-² F:36, l.2 argues that 26:2-6 is a late addition to Sifre. Cf. H: ad loc
+² F:36, l.2 argues that 26:2-6 is a late addition to Sifre. Cf. H: ad loc., n. 1.
 
 
 ###### Sifrei Devarim 26:2
@@ -3158,7 +3158,7 @@ footnotes:
 **in Scripture after me,**
 **so that people will not say:**
 **Moses apparently forged texts of the Torah,**
-**or, he said something that was not commanded!**³ 19.
+**or, he said something that was not commanded!**³
 **There is an analogy—**
 **a king decreed that**
 **whoever ate unripe figs of the Sabbatical Year**
@@ -3188,7 +3188,7 @@ footnotes:
 **. . .at the waters” (Nu. 27:14).**⁵
 
 footnotes:
-³ Cf. Sifre Nu 137; SZ, pinkhas
+³ Cf. Sifre Nu 137; SZ, pinkhas 19.
 ⁴ Cf. Sifre Nu 137.
 ⁵ Cf. Sifre Nu 137.
 
@@ -3434,7 +3434,7 @@ let HASHEM . . . appoint” (Nu. 27:15-16).
 The Teaching needn’t mention, “*saying*.”
 So what does the Teaching mean by “*saying*?”
 He said to Him:
-tell me, will You appoint for them providers or not?¹⁰ 26.9) to be marginal addition.
+tell me, will You appoint for them providers or not?¹⁰
 Here, too, you can say:
 “At that time, *saying*:” (Dt. 3:23)
 The Teaching needn’t mention, *saying*.
@@ -3444,7 +3444,7 @@ tell me, will I enter the Land or no?
 
 footnotes:
 ⁹ Finkelstein (F:40, l,9) regards the minimized material as a marginal addition to the Sifre.
-¹⁰ F:41.l.6 considers this material in reduced type (at Pisqa’
+¹⁰ F:41.l.6 considers this material in reduced type (at Pisqa’ 26.9) to be marginal addition.
 
 
 ###### Sifrei Devarim 26:10
@@ -3492,12 +3492,12 @@ as it is said:
 “And Moses bound (*ho’il*) himself to stay with the man.” (Ex. 2:21)—
 acually, the term “bond” (*ho’elah*) implies an oath (*shevu`ah)*,
 for it is said:
-“And Saul imposed a bond (*yo`el*) on the people” (1 Sam. 14:24).¹³ 4.1
+“And Saul imposed a bond (*yo`el*) on the people” (1 Sam. 14:24).¹³
 
 footnotes:
 ¹¹ H:49-52; JN1:69-71
 ¹² Cf. Sifre Nu 134.
-¹³ See Pisqa’
+¹³ See Pisqa’ 4.1
 
 
 ###### Sifrei Devarim 27:2
@@ -3540,7 +3540,7 @@ on behalf of an individual be heard!
 **לְהַרְאוֹת אֶת עַבְדֶּךָ** – יֵשׁ שֶׁקָּרְאוּ עַצְמָם עֲבָדִים וְהַקָּדוֹשׁ בָּרוּךְ הוּא קְרָאָם עֲבָדִים, וְיֵשׁ שֶׁקָּרְאוּ עַצְמָם עֲבָדִים וְהַקָּדוֹשׁ בָּרוּךְ הוּא לֹא קְרָאָם עֲבָדִים, וְיֵשׁ שֶׁלֹּא קָרְאוּ עַצְמָם עֲבָדִים וְהַקָּדוֹשׁ בָּרוּךְ הוּא קְרָאָם עֲבָדִים. אַבְרָהָם קָרָא עַצְמוֹ עֶבֶד, שֶׁנֶּאֱמַר (בראשית יח ג): ״אַל נָא תַעֲבֹר מֵעַל עַבְדֶּךָ״, וְהַקָּדוֹשׁ בָּרוּךְ הוּא קְרָאוֹ עֶבֶד, שֶׁנֶּאֱמַר (בראשית כו כד): ״בַּעֲבוּר אַבְרָהָם עַבְדִּי״. יַעֲקֹב קָרָא עַצְמוֹ עֶבֶד, שֶׁנֶּאֱמַר (בראשית לב יא): ״קָטֹנְתִּי מִכֹּל הַחֲסָדִים וּמִכָּל הָאֱמֶת אֲשֶׁר עָשִׂיתָ אֶת עַבְדֶּךָ״, וְהַמָּקוֹם קְרָאוֹ עֶבֶד, שֶׁנֶּאֱמַר (ישעיה מא ח): ״וְאַתָּה יִשְׂרָאֵל עַבְדִּי״. מֹשֶׁה קָרָא עַצְמוֹ עֶבֶד, שֶׁנֶּאֱמַר: **לְהַרְאוֹת אֶת עַבְדְּךָ**, וְהַקָּדוֹשׁ בָּרוּךְ הוּא קְרָאוֹ עֶבֶד, שֶׁנֶּאֱמַר (במדבר יב ז): ״לֹא כֵן עַבְדִּי מֹשֶׁה״. דָּוִד קָרָא עַצְמוֹ עֶבֶד, שֶׁנֶּאֱמַר (תהלים קטז טז): ״אֲנִי עַבְדֶּךָ בֶּן אֲמָתֶךָ״, וְהַקָּדוֹשׁ בָּרוּךְ הוּא קְרָאוֹ עֶבֶד, שֶׁנֶּאֱמַר (מלכים ב יט לד): ״וְגַנּוֹתִי עַל הָעִיר הַזֹּאת לְהוֹשִׁיעָהּ לְמַעֲנִי וּלְמַעַן דָּוִד עַבְדִּי״, (יחזקאל לז כה) ״וְדָוִד עַבְדִּי נָשִׂיא לָהֶם לְעוֹלָם״. יְשַׁעְיָה קָרָא עַצְמוֹ עֶבֶד, שֶׁנֶּאֱמַר (ישעיה מט ה): ״וְעַתָּה כֹּה אָמַר ה׳ יוֹצְרִי מִבֶּטֶן לְעֶבֶד לוֹ״, וְהַקָּדוֹשׁ בָּרוּךְ הוּא קְרָאוֹ עֶבֶד, שֶׁנֶּאֱמַר (ישעיה כ ג): ״כַּאֲשֶׁר הָלַךְ עַבְדִּי יְשַׁעְיָהוּ עָרוֹם וְיָחֵף״. שְׁמוּאֵל קָרָא עַצְמוֹ עֶבֶד, שֶׁנֶּאֱמַר (שמואל א ג י): ״וַיֹּאמֶר שְׁמוּאֵל דַּבֵּר כִּי שֹׁמֵעַ עַבְדֶּךָ״, וְהַקָּדוֹשׁ בָּרוּךְ הוּא לֹא קְרָאוֹ עֶבֶד. שִׁמְשׁוֹן קָרָא עַצְמוֹ עֶבֶד, שֶׁנֶּאֱמַר (שופטים טו יח): ״אַתָּה נָתַתָּ בְיַד עַבְדְּךָ אֶת הַתְּשׁוּעָה הַגְּדוֹלָה״, וְהַקָּדוֹשׁ בָּרוּךְ הוּא לֹא קְרָאוֹ עֶבֶד. שְׁלֹמֹה קָרָא עַצְמוֹ עֶבֶד, שֶׁנֶּאֱמַר (מלכים א ג ט): ״וְנָתַתָּ לְעַבְדְּךָ לֵב שֹׁמֵעַ״, וְהַקָּדוֹשׁ בָּרוּךְ הוּא לֹא קְרָאוֹ עֶבֶד אֶלָּא תְּלָאוֹ בְּדָוִד אָבִיו, שֶׁנֶּאֱמַר (מלכים א יא יג): ״לְמַעַן דָּוִד עַבְדִּי״. אִיּוֹב לֹא קָרָא עַצְמוֹ עֶבֶד וְהַקָּדוֹשׁ בָּרוּךְ הוּא קְרָאוֹ עֶבֶד, שֶׁנֶּאֱמַר (איוב ב ג): ״הֲשַׂמְתָּ לִבְּךָ אֶל עַבְדִּי אִיּוֹב״. יְהוֹשֻׁעַ לֹא קָרָא עַצְמוֹ עֶבֶד וְהַקָּדוֹשׁ בָּרוּךְ הוּא קְרָאוֹ עֶבֶד (יהושע כד כט): ״וַיָּמָת יְהוֹשֻׁעַ בִּן נוּן עֶבֶד ה׳״. כָּלֵב לֹא קָרָא עַצְמוֹ עֶבֶד וְהַקָּדוֹשׁ בָּרוּךְ הוּא קְרָאוֹ עֶבֶד, שֶׁנֶּאֱמַר (במדבר יד כד): ״וְעַבְדִּי כָלֵב״. אֶלְיָקִים לֹא קָרָא עַצְמוֹ עֶבֶד וְהַקָּדוֹשׁ בָּרוּךְ הוּא קְרָאוֹ עֶבֶד, שֶׁנֶּאֱמַר (ישעיה כב כ): ״וְקָרָאתִי לְעַבְדִּי לְאֶלְיָקִים״. זְרֻבָּבֶל לֹא קָרָא עַצְמוֹ עֶבֶד וְהַקָּדוֹשׁ בָּרוּךְ הוּא קְרָאוֹ עֶבֶד, שֶׁנֶּאֱמַר (חגי ב כג): ״בַּיּוֹם הַהוּא נְאֻם ה׳ צְבָאוֹת אֶקָּחֲךָ זְרֻבָּבֶל בֶּן שְׁאַלְתִּיאֵל עַבְדִּי נְאֻם ה׳ וְשַׂמְתִּיךָ כַּחוֹתָם כִּי בְךָ בָחַרְתִּי נְאֻם ה׳״. דָּנִיֵּאל לֹא קָרָא עַצְמוֹ עֶבֶד וְהַקָּדוֹשׁ בָּרוּךְ הוּא קְרָאוֹ עֶבֶד, שֶׁנֶּאֱמַר (דניאל ו כא): ״דָּנִיֵּאל עֲבֵד אֱלָהָא חַיָּא״. חֲנַנְיָה מִישָׁאֵל וַעֲזַרְיָה לֹא קָרְאוּ עַצְמָם עֲבָדִים וְהַקָּדוֹשׁ בָּרוּךְ הוּא קְרָאָם עֲבָדִים, שֶׁנֶּאֱמַר (דניאל ג כו): ״שַׁדְרַךְ מֵישַׁךְ וַעֲבֵד נְגוֹ עַבְדוֹהִי דִּי אֱלָהָא עִלָּאָה פֻּקוּ וֶאֱתוֹ״. נְבִיאִים הָרִאשׁוֹנִים לֹא קָרְאוּ עַצְמָם עֲבָדִים וְהַקָּדוֹשׁ בָּרוּךְ הוּא קְרָאָם עֲבָדִים, שֶׁנֶּאֱמַר (עמוס ג ז): ״כִּי לֹא יַעֲשֶׂה ה׳ אֱלֹהִים דָּבָר כִּי אִם גָּלָה סוֹדוֹ אֶל עֲבָדָיו הַנְּבִיאִים״.
 
 
-**2 “To show Your *servant*”**¹⁴ The word can mean “slave” as well as “servant.” **(Dt. 3:24).**
+**2 “To show Your *servant*”**¹⁴ **(Dt. 3:24).**
 **Some called themselves servants,**
 **and the Blessed Holy One called them servants.**
 **And some called themselves servants,**
@@ -3629,7 +3629,7 @@ on behalf of an individual be heard!
 **“He reveals His mystery to His *servants*, the Prophets” (Am. 3:7)**¹⁵
 
 footnotes:
-¹⁴ Hebrew: `eved.
+¹⁴ Hebrew: `eved. The word can mean “slave” as well as “servant.”
 ¹⁵ Cf. the loose parallel to 27.2 at ANRB:43.
 
 
@@ -3643,10 +3643,10 @@ footnotes:
 
 5 **“Your greatness” (Dt. 3:24)—**
 **[“Your goodness”] is the primary sense applied**
-**to each appearance of “Your greatness” in the Torah.**¹⁶, family resemblance” of two terms in Scripture that permits the meaning of one usage to govern others of the same type. // Sifre Nu., 134.
+**to each appearance of “Your greatness” in the Torah.**¹⁶
 
 footnotes:
-¹⁶ Heb: binyan ‘av. “
+¹⁶ Heb: binyan ‘av. “, family resemblance” of two terms in Scripture that permits the meaning of one usage to govern others of the same type. // Sifre Nu., 134.
 
 
 ###### Sifrei Devarim 27:5
@@ -3684,10 +3684,10 @@ is unlike the nature of the Blessed Holy One.
 **[when he] sits at his podium,**
 **he fears his subordinates will depose him.**
 **[But, said Moses:]**
-**You, Who has no subordinate—why won’t You absolve me?**¹⁷ par.2.
+**You, Who has no subordinate—why won’t You absolve me?**¹⁷
 
 footnotes:
-¹⁷ Cf. Mechilta Ishmael, `amaleq,
+¹⁷ Cf. Mechilta Ishmael, `amaleq, par.2.
 
 
 ###### Sifrei Devarim 27:7
@@ -3795,11 +3795,11 @@ for it is said:
 **Because it whitens (*malbyn*) Israel’s sins,**
 **for it says:**
 **“If your sins are like scarlet,**
-**they shall be whitened (*yalbynu*) like snow.” (Is. 1:18)**.²⁰ 6:2-3*;cf* Sifre Nu 134; Mechilta Ishmael, *`amaleq,* 2.
+**they shall be whitened (*yalbynu*) like snow.” (Is. 1:18)**.²⁰
 
 footnotes:
 ¹⁹ Heb: miqdash.
-²⁰ See Pisqa’
+²⁰ See Pisqa’ 6:2-3;cf Sifre Nu 134; Mechilta Ishmael, `amaleq, 2.
 
 
 
@@ -3818,12 +3818,12 @@ footnotes:
 **Rabbi Eliezer says:**
 **His rage *entirely filled* (*nitmal’ei*) me.**²²
 Rabbi Joshua says:
-Like a woman in discomfort because of her fetus (*`ubarah*)²³ and *ubarah* both of which are formed from the root *`-b-r.* Cf. F:45, l.10., H: *ad loc,* ns.1 and 6.
+Like a woman in discomfort because of her fetus (*`ubarah*)²³
 
 footnotes:
 ²¹ H:53-55; JN1:78-81
 ²² //Sifre Nu 135.
-²³ That is, God was as irritable as a woman with a difficult pregnancy. The point is based upon the assonance of vayit`aber
+²³ That is, God was as irritable as a woman with a difficult pregnancy. The point is based upon the assonance of vayit`aber and ubarah both of which are formed from the root `-b-r. Cf. F:45, l.10., H: ad loc, ns.1 and 6.
 
 
 ###### Sifrei Devarim 29:2
@@ -3835,7 +3835,7 @@ footnotes:
 
 
 **“Because of *you*” (Dt. 3:26).**
-**That is, on your account was this done to me**!²⁴ 2.
+**That is, on your account was this done to me**!²⁴
 **“But He didn’t hear me” (Dt. 3:26).**
 **He didn’t accept my prayer.**²⁵
 2. “And HASHEM said to me: Enough with you!” (*rav lach*; Dt. 3:26).
@@ -3849,7 +3849,7 @@ Now isn’t it your place to listen to
 the words of your Master (*rabach)*?
 
 footnotes:
-²⁴ // Mechilta Ishmael, `maleq
+²⁴ // Mechilta Ishmael, `maleq 2.
 ²⁵ //Sifra Nu 135.
 
 
@@ -3957,7 +3957,7 @@ On this basis, they taught:
 **for it is said:**
 **“And he shall pray towards this Abode” (2 Chron. 6:32).**
 **Those standing [in prayer] in the Holy Abode**
-**direct their hearts towards the most Holy Domain**³⁰. Another epithet for the inner sanctum of the Temple.
+**direct their hearts towards the most Holy Domain**³⁰
 **and offer prayer,**
 **for it is said:**
 **“And they shall pray to this place” (2 Chron. 6:26).**
@@ -3975,7 +3975,7 @@ On this basis, they taught:
 **towards a single place**³¹
 
 footnotes:
-³⁰ Heb: beit qodesh ha-qodashim
+³⁰ Heb: beit qodesh ha-qodashim. Another epithet for the inner sanctum of the Temple.
 ³¹ //T. Ber.3:16.
 
 
@@ -4004,10 +4004,10 @@ footnotes:
 **—a rope’s measure of fifty cubits—**
 **[might be granted]?**
 **He replied to Moses:**
-**“And see with your eyes . . . but you shall not cross” (Dt. 3:27).**³² 2.
+**“And see with your eyes . . . but you shall not cross” (Dt. 3:27).**³²
 
 footnotes:
-³² Cf. Mechilta Ishamael, `amaleq
+³² Cf. Mechilta Ishamael, `amaleq 2.
 
 
 ###### Sifrei Devarim 29:7
@@ -4142,7 +4142,7 @@ footnotes:
 
 **Pisqa’ 31**³⁷
 1. “Listen, *Israel*!
-HASHEM is *our God,* HASHEM is *One*!”³⁸ that is, *uniquely worthy* [*of worship*]. (Dt. 6:4)
+HASHEM is *our God,* HASHEM is *One*!”³⁸ (Dt. 6:4)
 Why is [the name, *Israel*,] mentioned in this verse?
 Because elsewhere it is said:
 “Tell the *descendants of Israel* . . . to gather for Me an offering” (Ex. 25:2).
@@ -4181,7 +4181,7 @@ for that son . . . shall not share with my son in the inheritance” (Gen. 21:10
 
 footnotes:
 ³⁷ H;55-59; JN1:83-85
-³⁸ ‘ekhad;
+³⁸ ‘ekhad; that is, uniquely worthy [of worship].
 ³⁹ =T. Sotah 6:6.
 ⁴⁰ // T. Sotah 6:6.
 
@@ -4200,7 +4200,7 @@ footnotes:
 **that is, would it make any difference to them?**
 **“If all the fish in the sea were gathered for them,**
 **would it be enough?” (Nu. 11:22)—**
-**that is, would it make any difference to them?**⁴¹ 21.
+**that is, would it make any difference to them?**⁴¹
 words of R. Akiva.
 But I say the point is that:
 **even if you gathered for them**
@@ -4211,7 +4211,7 @@ But I say the point is that:
 **And I prefer my words to R. Akiva’s words.**⁴³
 
 footnotes:
-⁴¹ Cf. T. Sotah 6:7; Sifre Nu 95; SZ, beha`alotechah
+⁴¹ Cf. T. Sotah 6:7; Sifre Nu 95; SZ, beha`alotechah 21.
 ⁴² Cf. T. Sotah 6:7.
 ⁴³ // T. Sotah 6:7
 
@@ -4306,13 +4306,13 @@ the destruction of the Holy Abode.
 **They heard about it,**
 **and treated the day they heard the report**
 **as if it were the day of the burning itself.**
-**And I prefer my words to R. Akiva’s words.**⁵⁰, n.4.
+**And I prefer my words to R. Akiva’s words.**⁵⁰
 
 footnotes:
 ⁴⁷ = T. Sotah 6:10.
 ⁴⁸ // T. Sotah 6:9-11.
 ⁴⁹ // T. Sotah 6:11.
-⁵⁰ =T.Sotah 6:10-11. On the status of all the toseftan material in 31.2-6, see H: ad loc.
+⁵⁰ =T.Sotah 6:10-11. On the status of all the toseftan material in 31.2-6, see H: ad loc., n.4.
 
 
 ###### Sifrei Devarim 31:5
@@ -4377,11 +4377,11 @@ Reuben fasted all his days,
 for it is said:
 “And they sat to eat *bread*” (Gn. 37:25).
 Can you imagine brothers sitting to eat *bread*
-while their oldest brother was *not with them*?⁵² n.16.
+while their oldest brother was *not with them*?⁵²
 Rather, [Reuben’s absence] teaches you that
 he fasted all his days until Moses arrived and *accepted* his penitence,
 for it is said:
-“Long live Reuben! May he not die!” (Dt. 33:6).⁵³ 347.1-2 for another deployment of Dt. 33:6.
+“Long live Reuben! May he not die!” (Dt. 33:6).⁵³
 9. And, similarly, you find that
 when Father Jacob passed from the world,
 he called his sons and rebuked them,
@@ -4391,7 +4391,7 @@ for it is said:
 Reuben, you are my first-born! . . .
 Shimon and Levi are brothers! . . .
 You are Judah—
-your brothers will *submit to you*!”⁵⁴ a word-play on the Hebrew form of Judah—*yehudah.* (Gn. 49:1-8).
+your brothers will *submit to you*!”⁵⁴ (Gn. 49:1-8).
 Having rebuked them,
 each and every one individually,
 he then addressed them all, saying:
@@ -4408,7 +4408,7 @@ Rather:
 “And Israel *prostrated himself* at the head of the bed.” (Gn. 47:31).
 Now, did he really prostrate himself (*hishtakhaweh*) at the head of the bed?
 Rather, he gave thanks and praise (*shibakh*)
-that his offspring were not trash!⁵⁵ and *shibakh*, see H: *ad loc.*, n.19.
+that his offspring were not trash!⁵⁵
 And some say:
 “And Israel *prostrated himself* at the head of the bed” (Gn 47:31)—
 because Reuben became a penitent.
@@ -4424,10 +4424,10 @@ morning and evening by uttering
 the Shema-liturgy!
 
 footnotes:
-⁵² On Reuben’s fasting, see H: ad loc.,
-⁵³ Cf. Pisqah
-⁵⁴ Heb: yodukha:
-⁵⁵ For a discussion of the assonance of hishtakhaweh
+⁵² On Reuben’s fasting, see H: ad loc., n.16.
+⁵³ Cf. Pisqah 347.1-2 for another deployment of Dt. 33:6.
+⁵⁴ Heb: yodukha: a word-play on the Hebrew form of Judah—yehudah.
+⁵⁵ For a discussion of the assonance of hishtakhaweh and shibakh, see H: ad loc., n.19.
 ⁵⁶ This phrase is not part of the scriptural text, but is interjected between Dt. 6:4 and 6:5 for the liturgical recitation.
 
 
@@ -4473,7 +4473,7 @@ footnotes:
 **“The face of the *Master, HASHEM*?” (Ex. 34:23).**
 **What does the Teaching add by**
 **“God of Israel?” (Ex. 34:23)**
-**His Name marks Israel beyond others.**⁵⁸ 20. In Mechilta, Sifre 31.14-15 appear in reverse order.
+**His Name marks Israel beyond others.**⁵⁸
 And, similarly:
 “Thus spoke HASHEM of Retinues,
 the God of Israel” (Jer. 32:14).
@@ -4486,7 +4486,7 @@ What does the Teaching add by
 His Name marks Israel beyond others.
 
 footnotes:
-⁵⁸ // Mechilta Ishmael, khasp’a
+⁵⁸ // Mechilta Ishmael, khasp’a 20. In Mechilta, Sifre 31.14-15 appear in reverse order.
 
 
 ###### Sifrei Devarim 31:9
@@ -4679,12 +4679,12 @@ So, why does the Teaching specify: “with all your well-being?”
 **The point is: Love Him for each and every measure (*midah*)**
 **that He measures out (*moded*) to you—**
 **whether the measure (*midah*) of well-being,**
-**whether the measure (*midah*) of retribution!**⁶⁵) and “measure out” (*midah*).
+**whether the measure (*midah*) of retribution!**⁶⁵
 4. **And so David says:**
 **“When I raise the cup of salvation,**
 **in the Name of HASHEM do I call” (Ps. 116:13),**
 **“When trouble and sorrow find me.**
-**in the Name of HASHEM do I call!” (Ps. 116:3-4).**⁶⁶ 10.a
+**in the Name of HASHEM do I call!” (Ps. 116:3-4).**⁶⁶
 **And so Job says:**
 **“HASHEM gives and HASHEM takes—**
 **may the Name of HASHEM be blessed!” (Job 1:21)**
@@ -4710,8 +4710,8 @@ So, why does the Teaching specify: “with all your well-being?”
 **“Will you speak like the loose women speak?”**⁶⁸
 
 footnotes:
-⁶⁵ Cf. T. Ber.7:1. The exegesis is based on the assonance of “well-being” (me’odechah
-⁶⁶ =Mechilta Ishmael, bakhodesh
+⁶⁵ Cf. T. Ber.7:1. The exegesis is based on the assonance of “well-being” (me’odechah) and “measure out” (midah).
+⁶⁶ =Mechilta Ishmael, bakhodesh 10.a
 ⁶⁷ =Ibid.
 ⁶⁸ =Ibid.
 
@@ -4964,12 +4964,12 @@ footnotes:
 **and he humbled himself before the God of his ancestors, and prayed to Him.**
 **And his prayer brought a response.**
 **So He restored him to Jerusalem and his kingdom” (2 Chron. 33:10-13).**⁷⁷
-**Thus—cherished are chastisements!**⁷⁸ 10
+**Thus—cherished are chastisements!**⁷⁸
 
 footnotes:
 ⁷⁶ Cf. M. BM.2:11 regarding the respect offered to teachers as opposed to parents.
 ⁷⁷ For Menasseh’s after-life fate. See M. San.10:2.
-⁷⁸ = Mechilta Ishmael, bakhodesh
+⁷⁸ = Mechilta Ishmael, bakhodesh 10
 
 
 ###### Sifrei Devarim 32:19
@@ -5139,7 +5139,7 @@ footnotes:
 
 
 **Pisqa’ 34**⁸⁴
-1. “And drill them (*shinantem*)⁸⁵, is etymologically related to “incise” and “tooth”. Hence, I render it as “drill” in the sense of inculcating by memorization. Cf. H: *ad loc.,* ns.1, 2. into your sons” (Dt. 6:7).
+1. “And drill them (*shinantem*)⁸⁵ into your sons” (Dt. 6:7).
 Let them be sharpened in your mouth,
 so that if someone asks you about a text,
 you will not mumble through it,
@@ -5162,7 +5162,7 @@ when contending with the enemy in the gate!” (Ps. 127:5).
 
 footnotes:
 ⁸⁴ H:63-65; JN1:91-92.
-⁸⁵ The root, sh-n-n
+⁸⁵ The root, sh-n-n, is etymologically related to “incise” and “tooth”. Hence, I render it as “drill” in the sense of inculcating by memorization. Cf. H: ad loc., ns.1, 2.
 ⁸⁶ Arrows are likened to sharpness in uttering words of Torah.
 ⁸⁷ The simile figures the sharpened arrows of Torah in the mouths of children reciting texts of Torah.
 
@@ -5180,7 +5180,7 @@ footnotes:
 *these words* are to be drilled [in the Shema-liturgy],
 but “Consecrate each Firstling to Me” (Ex. 13:2)
 and “When HASHEM has brought you into the Land” (Ex. 13:11)
-*need not* be [liturgically] drilled? ⁸⁸ 35.1
+*need not* be [liturgically] drilled? ⁸⁸
 Now, we might reason [otherwise]:
 If the verse:
 “Instruct them to make fringes” (Nu. 15:37-38)—
@@ -5202,7 +5202,7 @@ but “Consecrate each Firstling to Me” (Ex. 13:2), and,
 *need not* be included [in the text of] the drill.
 
 footnotes:
-⁸⁸ Compare the parallel logical arguments of Pisqa’
+⁸⁸ Compare the parallel logical arguments of Pisqa’ 35.1
 
 
 ###### Sifrei Devarim 34:3
@@ -5275,7 +5275,7 @@ In fact, disciples are called *sons*!
 
 
 And so do you find with Hezekiah, the king of Judah,
-that he taught the entire Torah to Israel,⁸⁹ 32.7 above.
+that he taught the entire Torah to Israel,⁸⁹
 and he called them *sons*.
 For it is said: “My *sons*! Do not be lazy” (2 Chron. 29:11).
 And just as the disciples are called *sons*,
@@ -5286,7 +5286,7 @@ And He says:
 “Elisha was ill . . . and he fell on his face, saying: *my father*, my father!” (2 Ki. 13:14).
 
 footnotes:
-⁸⁹ Cf. Pisqa’
+⁸⁹ Cf. Pisqa’ 32.7 above.
 
 
 ###### Sifrei Devarim 34:6
@@ -5301,7 +5301,7 @@ footnotes:
 Make them primary rather than secondary,
 so that your deliberations focus upon them alone.
 And may you not confuse them with alien topics—
-like So-and-So!⁹⁰) with Elisha b. Avuyah (also known as *‘Akher—*“the Other”), see F:61, l.16.
+like So-and-So!⁹⁰
 Lest you say:
 I’ve learned the wisdom of Israel,
 I’ll now *go* (*‘eilech*) and learn the wisdom of the nations!⁹¹
@@ -5313,7 +5313,7 @@ And similarly He says:
 and foreigners have no share with you” (Prov. 5:17).
 
 footnotes:
-⁹⁰ On the identification of So-and-So (peloni
+⁹⁰ On the identification of So-and-So (peloni) with Elisha b. Avuyah (also known as ‘Akher—“the Other”), see F:61, l.16.
 ⁹¹ Likely a reference to Greek thought. See T. AZ. 1:20: “They asked R. Joshua: What is the ruling—should a man teach his son to read Greek? He replied; Let him study when it is neither night nor day.”
 
 
@@ -5432,7 +5432,7 @@ footnotes:
 but the words, “HASHEM said to Moses . . .
 instruct them to make fringes” (Nu. 15:37)”
 are *not* to be bound
-[despite being included in the Shema-liturgy]! ⁹⁶ 34.2.
+[despite being included in the Shema-liturgy]! ⁹⁶
 Now, we might reason otherwise:
 If the verses,
 “Consecrate each Firstling to Me” (Ex. 13:2), and
@@ -5451,7 +5451,7 @@ but “And HASHEM said” (Nu. 15:37)
 
 footnotes:
 ⁹⁵ H:65-67; JN1:97-100.
-⁹⁶ Compare the parallel logical arguments of Pisqa’
+⁹⁶ Compare the parallel logical arguments of Pisqa’ 34.2.
 
 
 ###### Sifrei Devarim 35:2
@@ -5546,13 +5546,13 @@ but the Ten Utterances
 **one should make *four* amulet-cases,**
 **one *for each* of the four inscriptions?**
 **The Teaching states:**
-**“A mnemonic**⁹⁷ Often translated “memorial.” **before your eyes” (Ex. 13:9)—**
+**“A mnemonic**⁹⁷ **before your eyes” (Ex. 13:9)—**
 **[since “mnemonic” is a singular noun],**
-**the head-amulet has one case with four inscriptions.**⁹⁸ 17.
+**the head-amulet has one case with four inscriptions.**⁹⁸
 
 footnotes:
-⁹⁷ Heb: zikkaron.
-⁹⁸ =Mechilta Ishmael, paskha’
+⁹⁷ Heb: zikkaron. Often translated “memorial.”
+⁹⁸ =Mechilta Ishmael, paskha’ 17.
 
 
 ###### Sifrei Devarim 35:5
@@ -5574,12 +5574,12 @@ footnotes:
 **insofar as the head-amulet [must be placed]**
 **on the bulge of the head,**¹⁰⁰
 **so too the hand-amulet [must be placed]**
-**on the bulge of the hand.**¹⁰¹ 17.
+**on the bulge of the hand.**¹⁰¹
 
 footnotes:
 ⁹⁹ The reference is to the biceps on the upper arm.
 ¹⁰⁰ Viz., the apex of the forehead.
-¹⁰¹ =Mechilta Ishmael, paskha’
+¹⁰¹ =Mechilta Ishmael, paskha’ 17.
 
 
 ###### Sifrei Devarim 35:6
@@ -5597,15 +5597,15 @@ footnotes:
 **Or, perhaps:**
 **“on your hand” means just that?**
 **The Teaching states:**
-**“As a symbol**¹⁰² Often translated as “sign.” **on your hand” (Dt. 6:8)—**
+**“As a symbol**¹⁰² **on your hand” (Dt. 6:8)—**
 **it shall convey meaning for you,**
 **but not for others!**
 **[Therefore, it should be under**
-**the garment covering the bicep].**¹⁰³ 17.
+**the garment covering the bicep].**¹⁰³
 
 footnotes:
-¹⁰² Hebrew: ‘ot.
-¹⁰³ = Mechilta Ishmael, paskha’
+¹⁰² Hebrew: ‘ot. Often translated as “sign.”
+¹⁰³ = Mechilta Ishmael, paskha’ 17.
 
 
 ###### Sifrei Devarim 35:7
@@ -5680,7 +5680,7 @@ footnotes:
 רַבִּי יוֹסֵי הֶחָרוּם אוֹמֵר: מָצִינוּ שֶׁאַף יָמִין קְרוּיָה יָד, שֶׁנֶּאֱמַר (בראשית מח יז): ״וַיַּרְא יוֹסֵף כִּי יָשִׁית אָבִיו יַד יְמִינוֹ עַל רֹאשׁ אֶפְרַיִם וַיֵּרַע בְּעֵינָיו וַיִּתְמֹךְ יַד אָבִיו לְהָסִיר אוֹתָהּ מֵעַל רֹאשׁ אֶפְרַיִם עַל רֹאשׁ מְנַשֶּׁה״, אִם כֵּן מַה תַּלְמוּד לוֹמַר **עַל יָדֶךָ**? לְהָבִיא אֶת הַגִּדֵּם, שֶׁיְּהֵא נוֹתֵן בַּיָּמִין.
 
 
-**R. Yose the Net-maker**¹⁰⁶.: “Abba Yose the Net-maker” **says:**
+**R. Yose the Net-maker**¹⁰⁶ **says:**
 **We find that even the *right* implies *hand*.**
 **For it is said:**
 **“And Joseph saw that his father extended his *right* hand toward the head of Ephraim. . .**
@@ -5693,7 +5693,7 @@ footnotes:
 **[stump with his left hand].**¹⁰⁷
 
 footnotes:
-¹⁰⁶ Mechilta Ishmael, loc. cit
+¹⁰⁶ Mechilta Ishmael, loc. cit.: “Abba Yose the Net-maker”
 ¹⁰⁷ = Ibid.
 
 
@@ -5770,7 +5770,7 @@ footnotes:
 
 **Pisqa’ 36**¹¹¹
 1. “And inscribe them (*ketavtam*)” (Dt. 6:9)—
-with perfectly-formed letters (*ktav shalem*).¹¹² (“and write them”) into two words, *ktav tam* (“with perfect letters” or *ktav shalem*). Word plays of this type, dependant more on the ear than the eye, are the stock-in-trade of rabbinic midrash. This particular derivation from *uchtavtam* appears throughout the post-tannaitic, amoraic and Geonic sources. See F:65, l.9-66, ls.2-3.
+with perfectly-formed letters (*ktav shalem*).¹¹²
 On this basis they taught:
 If the copyist of a Torah-scroll
 wrote *alephs* as *ayins* or *ayins* as *alephs;*
@@ -5795,7 +5795,7 @@ indeed, any scroll so inscribed should be hidden away.
 
 footnotes:
 ¹¹¹ H:67-69; JN1:101-104
-¹¹² The exegsis is achieved by dividing uchtavtam
+¹¹² The exegsis is achieved by dividing uchtavtam (“and write them”) into two words, ktav tam (“with perfect letters” or ktav shalem). Word plays of this type, dependant more on the ear than the eye, are the stock-in-trade of rabbinic midrash. This particular derivation from uchtavtam appears throughout the post-tannaitic, amoraic and Geonic sources. See F:65, l.9-66, ls.2-3.
 ¹¹³ Thus leaving too large a gap between two paragraphs.
 ¹¹⁴ Thus leaving too small a gap between two paragraphs.
 ¹¹⁵ These are the various names and titles of God found in the ‘scriptures, e.g., ‘elohim, HASHEM, ‘el.
@@ -5925,11 +5925,11 @@ You say, at the right of the entrance!
 Or, perhaps, it means to the right of the exit?
 The Teaching states:
 “On the doorposts of your *house*” (*beitechah*)—
-upon your arrival (*bi’ateichah*),¹²¹ (“your house”) and *bi’atechah* (“your arrival”).
+upon your arrival (*bi’ateichah*),¹²¹
 at the right of the entrance.
 
 footnotes:
-¹²¹ Note the exegetical paronomasia based upon the assonane of beitecha
+¹²¹ Note the exegetical paronomasia based upon the assonane of beitecha (“your house”) and bi’atechah (“your arrival”).
 
 
 ###### Sifrei Devarim 36:6
@@ -5991,12 +5991,12 @@ On this basis they taught:
 **The chambers that opened out to the sanctified space,**
 **were [themselves considered] sanctified,**
 **those that opened to common space,**
-**were [themselves considered] common.**¹²² par. 2:11.
+**were [themselves considered] common.**¹²²
 [and inscriptions were affixed only to
 the doorposts of those common spaces].
 
 footnotes:
-¹²² //M. Maaser Sheni 3:8; cf. Sifra, tzaw,
+¹²² //M. Maaser Sheni 3:8; cf. Sifra, tzaw, par. 2:11.
 
 
 ###### Sifrei Devarim 36:9
@@ -6036,13 +6036,13 @@ Or, perhaps, it speaks in praise of the Land of Egypt!
 The Teaching states:
 “And Hebron was built seven years *before* Zoan of Egypt” (Nu. 13:22).³
 What was Zoan?
-The center of government.⁴ 3.3 with regard to Edrei (Dt. 1:4), which is also labelled a “center of government” (*maqom malchut).*
+The center of government.⁴
 And, similarly He says:
 “Its officials were in Zoan” (Is. 30:4).
 What was Hebron?
 The trash-heap of the Land of Israel,
 for it is stated:
-“Rebellious⁵ “Mamrei” is another name for Kiryat-arba. The midrashic reading exploits the fact that the root, *m-r-y*, from which “Mamrei” is formed, means “rebellious” (cf. Dt. 9:7: *mamrim*) Kiryath-arba, which is Hebron” (Gn. 35:27).
+“Rebellious⁵ Kiryath-arba, which is Hebron” (Gn. 35:27).
 Now, look—
 doesn’t it follow logically:
 If Hebron is the trash-heap of the Land of Israel,
@@ -6055,8 +6055,8 @@ the Land of Israel is most praiseworthy of all lands!
 
 footnotes:
 ³ The verse might suggest that Hebron, being built before Zoan, is deemed superior. This suggestion is now dismissed. As a political capitol, Zoan of Egypt is superior to the “trash-heaps of Hebron!”
-⁴ Cf.Pisqa’
-⁵ Heb: mamrei.
+⁴ Cf.Pisqa’ 3.3 with regard to Edrei (Dt. 1:4), which is also labelled a “center of government” (maqom malchut).
+⁵ Heb: mamrei. “Mamrei” is another name for Kiryat-arba. The midrashic reading exploits the fact that the root, m-r-y, from which “Mamrei” is formed, means “rebellious” (cf. Dt. 9:7: mamrim)
 
 
 
@@ -6072,7 +6072,7 @@ footnotes:
 
 **Pisqa’ 37**¹
 1. “And *as a result* of obeying these laws . . .
-then HASHEM your God *will keep* the covenant . . .” (Dt. 7:12).² in the MT, but is not subject to midrashic exegesis in Sifre Dt. Here it functions to announce the *quid pro quo* character of the deuteronomic covenant.
+then HASHEM your God *will keep* the covenant . . .” (Dt. 7:12).²
 “For the Land you are about to enter and possess is *not like* the land of Egypt” (Dt. 11:10).
 Look! This was stated to calm Israel at the hour they left Egypt.
 For they were saying:
@@ -6083,7 +6083,7 @@ the Land of Israel is *more praiseworthy* than Egypt.
 
 footnotes:
 ¹ H:69-73; JN1:107-111.
-² This verse initiates parashat `Eqev
+² This verse initiates parashat `Eqev in the MT, but is not subject to midrashic exegesis in Sifre Dt. Here it functions to announce the quid pro quo character of the deuteronomic covenant.
 
 
 ###### Sifrei Devarim 37:2
@@ -6099,13 +6099,13 @@ Or, perhaps, it speaks in praise of the Land of Egypt!
 The Teaching states:
 “And Hebron was built seven years *before* Zoan of Egypt” (Nu. 13:22).³
 What was Zoan?
-The center of government.⁴ 3.3 with regard to Edrei (Dt. 1:4), which is also labelled a “center of government” (*maqom malchut).*
+The center of government.⁴
 And, similarly He says:
 “Its officials were in Zoan” (Is. 30:4).
 What was Hebron?
 The trash-heap of the Land of Israel,
 for it is stated:
-“Rebellious⁵ “Mamrei” is another name for Kiryat-arba. The midrashic reading exploits the fact that the root, *m-r-y*, from which “Mamrei” is formed, means “rebellious” (cf. Dt. 9:7: *mamrim*) Kiryath-arba, which is Hebron” (Gn. 35:27).
+“Rebellious⁵ Kiryath-arba, which is Hebron” (Gn. 35:27).
 Now, look—
 doesn’t it follow logically:
 If Hebron is the trash-heap of the Land of Israel,
@@ -6118,8 +6118,8 @@ the Land of Israel is most praiseworthy of all lands!
 
 footnotes:
 ³ The verse might suggest that Hebron, being built before Zoan, is deemed superior. This suggestion is now dismissed. As a political capitol, Zoan of Egypt is superior to the “trash-heaps of Hebron!”
-⁴ Cf.Pisqa’
-⁵ Heb: mamrei.
+⁴ Cf.Pisqa’ 3.3 with regard to Edrei (Dt. 1:4), which is also labelled a “center of government” (maqom malchut).
+⁵ Heb: mamrei. “Mamrei” is another name for Kiryat-arba. The midrashic reading exploits the fact that the root, m-r-y, from which “Mamrei” is formed, means “rebellious” (cf. Dt. 9:7: mamrim)
 
 
 ###### Sifrei Devarim 37:3
@@ -6172,13 +6172,13 @@ Torah—
 because it is more beloved than anything else,
 was *created* before anything else,
 for it is said:
-“HASHEM *created* (*qanani*)⁸, can mean “create” or “acquire” depending upon context. Me at the *beginning* of His way,
+“HASHEM *created* (*qanani*)⁸ Me at the *beginning* of His way,
 the first of His deeds of old” (Prov. 8:22).
 And He says:
 “From eternity was I fashioned, at the *beginning*” (Prov. 8:23).
 The Holy Abode—
 because it is more beloved than any shrine,
-was *created* (*nivr’a*)⁹, is preferred by the creation narrative of Gn. 1:1ff. prior to any other,
+was *created* (*nivr’a*)⁹ prior to any other,
 for it is said:
 “Throne of Glory!
 Exalted from the *beginning,* our Holy Place!” (Jer. 17:12).
@@ -6193,8 +6193,8 @@ for it is said:
 
 footnotes:
 ⁷ The material in small type is lacking in many mss of Sifre. See F:70, n.1.
-⁸ The root-stem, q-n-h
-⁹ The root-stem, b-r-‘
+⁸ The root-stem, q-n-h, can mean “create” or “acquire” depending upon context.
+⁹ The root-stem, b-r-‘, is preferred by the creation narrative of Gn. 1:1ff.
 
 
 ###### Sifrei Devarim 37:5
@@ -6211,7 +6211,7 @@ this refers to the Land of Israel,
 for it is said:
 “Delighting in the world of His Land” (Prov. 8:31).
 **Why is it called “the world?” (*tevel*)**
-**Because it is more savory (*metubelet*) than other lands.**¹⁰, (“to mix”) stands behind both *tevel* (“world”) *metubal* (“spiced”) providing the assonance so crucial to the paronomasia of the exegeses at *Pisqa’* 37.6-7.
+**Because it is more savory (*metubelet*) than other lands.**¹⁰
 As we know, with other lands,
 what this one has, the other lacks;
 and what this one lacks, the other has.
@@ -6220,7 +6220,7 @@ As it is said:
 “You will lack for nothing within it!” (Dt. 8:9).
 
 footnotes:
-¹⁰ Cf. ARNA:37. The root, b-l-l
+¹⁰ Cf. ARNA:37. The root, b-l-l, (“to mix”) stands behind both tevel (“world”) metubal (“spiced”) providing the assonance so crucial to the paronomasia of the exegeses at Pisqa’ 37.6-7.
 
 
 ###### Sifrei Devarim 37:6
@@ -6421,7 +6421,7 @@ I’ve achieved nothing!
 רַבִּי יְהוּדָה אוֹמֵר: וְכִי אֶחָד וּשְׁלֹשִׁים מֶלֶךְ שֶׁהָיוּ לְשֶׁעָבַר, כֻּלָּם הָיוּ בְּאֶרֶץ יִשְׂרָאֵל? אֶלָּא כְּדֶרֶךְ שֶׁעוֹשִׂים בְּרוֹמִי עַכְשָׁו, שֶׁכָּל מֶלֶךְ וְשִׁלְטוֹן שֶׁלֹּא קָנָה בְּרוֹמִי אוֹמֵר לֹא עָשִׂיתִי כְּלוּם, כָּךְ כָּל מֶלֶךְ וְשִׁלְטוֹן שֶׁלֹּא קָנָה פַּלְטִירוֹת וַחֲוִילָאוֹת בְּאֶרֶץ יִשְׂרָאֵל אוֹמֵר לֹא עָשִׂיתִי כְּלוּם.
 
 
-R. Judah says:¹² 353.6 for a parallel version of R. Judah’s teaching.
+R. Judah says:¹²
 Now—had all the thirty one [Canaanite] kings¹³
 ever been to the Land of Israel?
 Rather, it was the way things are done nowadays in Rome.
@@ -6433,7 +6433,7 @@ or villas in the Land of Israel—
 he says: I’ve achieved nothing!
 
 footnotes:
-¹² See Pisqa’
+¹² See Pisqa’ 353.6 for a parallel version of R. Judah’s teaching.
 ¹³ They are listed at Joshua 12:9-24.
 
 
@@ -6445,14 +6445,14 @@ footnotes:
 נַחֲלַת צְבִי, מַה צְּבִי זֶה קַל בְּרַגְלָיו מִכָּל בְּהֵמָה וְחַיָּה – כָּךְ פֵּרוֹת אֶרֶץ יִשְׂרָאֵל קַלִּים לָבוֹא מִכָּל פֵּרוֹת אֲרָצוֹת.
 
 
-8. “A *dear* (*tzevi*)¹⁴ (“deer” or “gazelle”, as well as “precious”) exploits the assonance brilliantly. inheritance” (Jer. 3:19)—
+8. “A *dear* (*tzevi*)¹⁴ inheritance” (Jer. 3:19)—
 just as your typical *deer* (*tzevi*) is more fleet of foot
 than all the other domestic and wild beasts,
 so too the fruit of the Land of Israel
 ripens more quickly than the fruit of other lands.
 
 footnotes:
-¹⁴ The double-entendre based on tzevi
+¹⁴ The double-entendre based on tzevi (“deer” or “gazelle”, as well as “precious”) exploits the assonance brilliantly.
 
 
 ###### Sifrei Devarim 37:15
@@ -6491,7 +6491,7 @@ The Teaching states:
 its fruits as *creamy-rich* as milk, and *sweet* as honey.9. And so He says:
 “My beloved had a vineyard in a *rich corner* (*qeren ben shamein*)” (Is. 5:1)—
 just as your ox has upon its body
-nothing higher than its *horns* (*qarnaw*)¹⁵ in the dual sense of “corner” and “horn” supplies the basis for the word-play here.
+nothing higher than its *horns* (*qarnaw*)¹⁵
 so too the Land of Israel
 is higher than all the lands.
 Or [perhaps the point is just the opposite]?
@@ -6523,7 +6523,7 @@ And He says:
 “Let us *ascend* Zion, to HASHEM, our God” (Jer. 31:6).
 
 footnotes:
-¹⁵ Qeren,
+¹⁵ Qeren, in the dual sense of “corner” and “horn” supplies the basis for the word-play here.
 
 
 
@@ -6709,7 +6709,7 @@ and “like the land of Egypt” regarding its seeds—
 
 Or, perhaps,
 the comparison is only with
-what is indecent (*megunah*) in Egypt?¹⁹ and *megunah* have no etymological connection, their assonance sustains the exegesis.
+what is indecent (*megunah*) in Egypt?¹⁹
 The Teaching states:
 “The land of Egypt within which you *settled*” (*yeshavtem;* Lv. 18:3)—
 that is, Goshen, the place you *settled* (*yeshavtem*),
@@ -6727,7 +6727,7 @@ For there is no blessing upon it,
 as when you were there.
 
 footnotes:
-¹⁹ While gan
+¹⁹ While gan and megunah have no etymological connection, their assonance sustains the exegesis.
 
 
 ###### Sifrei Devarim 38:8
@@ -6801,7 +6801,7 @@ that as long as the Righteous are in the world,
 blessing is in the world;
 but when the Righteous vanish from the world,
 blessing vanishes from the world.7. And so do you find
-regarding the Chest²⁵ often renderd as “Ark.” of God,
+regarding the Chest²⁵ of God,
 that it descended to the house
 of `Oved-’Edom of Gath,
 and he was blessed for its sake.
@@ -6819,7 +6819,7 @@ for whom the world was created!
 
 footnotes:
 ²⁴ //T. Sotah 10:9.
-²⁵ Heb: ‘aron;
+²⁵ Heb: ‘aron; often renderd as “Ark.”
 
 
 ###### Sifrei Devarim 38:10
@@ -7103,7 +7103,7 @@ The Teaching states:
 “Drinking its water from the *rains* of Heaven” (Dt. 11:11)—
 it drinks from the exposed and the unexposed alike!
 And similarly, He says:
-“He also loads *clouds* with water”²⁹ (Oxford, et al., 2004), Pp. 1554. (Job 37:11).
+“He also loads *clouds* with water”²⁹ (Job 37:11).
 And He says:
 “He causes the world to turn according to His plans” (Job 37:12)—
 so that the *clouds* surround the Land,
@@ -7139,7 +7139,7 @@ When the verse specifies *water*,
 it means that the Land also drinks *dew*.
 
 footnotes:
-²⁹ Translation of the verse follows the explanatory note to the JPS translation as found in A. Berlin and M. Brettler, eds., The Jewish Study Bible
+²⁹ Translation of the verse follows the explanatory note to the JPS translation as found in A. Berlin and M. Brettler, eds., The Jewish Study Bible (Oxford, et al., 2004), Pp. 1554.
 
 
 ###### Sifrei Devarim 39:7
@@ -7158,14 +7158,14 @@ The Teaching states:
 “Drinking its water from the *rains* of Heaven” (Dt. 11:11)—
 it drinks from the exposed and the unexposed alike!
 And similarly, He says:
-“He also loads *clouds* with water”²⁹ (Oxford, et al., 2004), Pp. 1554. (Job 37:11).
+“He also loads *clouds* with water”²⁹ (Job 37:11).
 And He says:
 “He causes the world to turn according to His plans” (Job 37:12)—
 so that the *clouds* surround the Land,
 and water it from all sides.
 
 footnotes:
-²⁹ Translation of the verse follows the explanatory note to the JPS translation as found in A. Berlin and M. Brettler, eds., The Jewish Study Bible
+²⁹ Translation of the verse follows the explanatory note to the JPS translation as found in A. Berlin and M. Brettler, eds., The Jewish Study Bible (Oxford, et al., 2004), Pp. 1554.
 
 
 ###### Sifrei Devarim 39:8
@@ -7347,8 +7347,8 @@ So, what does the Teaching mean?
 3. “After which HASHEM your God *inquires of it*” (Dt. 11:12).
 The Land is *subject to inquiry*
 in the matter of separating its
-Dough-offering,³¹ lit., “loaf”. “From the finest of your dough, give to HASHEM a portion, for all your generations.” (Nu. 15:21). Rabbinic tradition stipulates the measure of dough to be 1/24th of the total batch (M. Hal. 2:7). The priests distribute the Dough-offering among themselves. Threshing-floor-offering³² In biblical sources, *terumah,* normally refers to a donation of food or property placed at the disposal of the priests for the sanctuary (e.g., Ex. 25:1ff.).In the rabbinic usage, *terumah* –commonly rendered in English as “Heave-offering”— is the name of one of the gifts of grain, oil, or wine that is set aside from the general harvest for the consumption of priests. Cf. Nu. 18:11-12, M. Ber.1:1, Ter.4:3. Priests may claim it from the time that the produce has completed its processing for food. i.e., from the time of threshing. Hence I render it in English: “Theshing-floor offering.”,
-and the Tithes.³³ A gift of produce constituting a tenth of the harvest of that produce. It comes due at the time the produce is piled on the threshing floor and prepared for sale or domestic use. The Tithe is given to Levites, who may use it after separating a tenth of the tithe for the priests. Cf. Nu. 18:21-24; M. Maas.1:5.
+Dough-offering,³¹ Threshing-floor-offering³²,
+and the Tithes.³³
 Or, perhaps,
 other lands are *subject to inquiry*
 in this matter as well?
@@ -7361,9 +7361,9 @@ but other lands are
 *not subject to inquiry.*
 
 footnotes:
-³¹ Heb: khallah;
-³² Heb: terumah.
-³³ Heb: ma`aserot.
+³¹ Heb: khallah; lit., “loaf”. “From the finest of your dough, give to HASHEM a portion, for all your generations.” (Nu. 15:21). Rabbinic tradition stipulates the measure of dough to be 1/24th of the total batch (M. Hal. 2:7). The priests distribute the Dough-offering among themselves.
+³² Heb: terumah. In biblical sources, terumah, normally refers to a donation of food or property placed at the disposal of the priests for the sanctuary (e.g., Ex. 25:1ff.).In the rabbinic usage, terumah –commonly rendered in English as “Heave-offering”— is the name of one of the gifts of grain, oil, or wine that is set aside from the general harvest for the consumption of priests. Cf. Nu. 18:11-12, M. Ber.1:1, Ter.4:3. Priests may claim it from the time that the produce has completed its processing for food. i.e., from the time of threshing. Hence I render it in English: “Theshing-floor offering.”
+³³ Heb: ma`aserot. A gift of produce constituting a tenth of the harvest of that produce. It comes due at the time the produce is piled on the threshing floor and prepared for sale or domestic use. The Tithe is given to Levites, who may use it after separating a tenth of the tithe for the priests. Cf. Nu. 18:21-24; M. Maas.1:5.
 
 
 ###### Sifrei Devarim 40:6
@@ -7553,7 +7553,7 @@ and no soured wine, and no rancid oil.
 **is it possible for Him to say:**
 **it *doesn’t* fall within My power**
 **to place a curse upon them in the house,**
-**as I can place a curse upon them in the field?**³⁶ 7. See also: Mechilta Ishmael, *wayiss`a,* 3; *mishhpatim* 18. and parallels cited in F:83, n.1
+**as I can place a curse upon them in the field?**³⁶
 The Teaching states to the contrary:
 “When you brought it [your produce] home, *I* blew upon it” (Hag. 1:9)!
 And He says:
@@ -7589,7 +7589,7 @@ pests and rot in the produce,
 soured wine, and rancid oil.
 
 footnotes:
-³⁶ Cf. T. Sotah 4:1; Mechilta Ishmael, paskha’
+³⁶ Cf. T. Sotah 4:1; Mechilta Ishmael, paskha’ 7. See also: Mechilta Ishmael, wayiss`a, 3; mishhpatim 18. and parallels cited in F:83, n.1
 
 
 ###### Sifrei Devarim 40:12
@@ -7707,23 +7707,23 @@ footnotes:
 **Now, from this verse I might infer that**
 **Israel was obliged to study only the commandments**
 **observed *prior* to entering the Land—**
-**such as Firstlings,**³⁹ (see Ex. 13:1). **sacrificial offerings**⁴⁰; Lv. 1:1ff. **and the Cattle-tithe.**⁴¹ Lv. 27:32
+**such as Firstlings,**³⁹ **sacrificial offerings**⁴⁰ **and the Cattle-tithe.**⁴¹
 **How do we know of the obligation to *study***
 **those commandments observed *after* Israel entered the Land—**
-**such as the Barley-sheaf,**⁴². Lv. 23:10. A sheaf of the first of the barley crop is offered daily for the fifty days between the second day of Passover and the the first day of the Feast of Weeks. **the Dough-offering,**⁴³ 40.3 **the Two loaves,**⁴⁴ Lv. 23:17. Two barley loaves offered with the morning sacrifice of the Feast of Weeks.
-**and the bread of the Presence.**⁴⁵; Ex. 25:30. The twelve loaves of unleavened wheat-bread offered every Sabbath.
+**such as the Barley-sheaf,**⁴² **the Dough-offering,**⁴³ **the Two loaves,**⁴⁴
+**and the bread of the Presence.**⁴⁵
 **The Teaching states:**
 **“If you *comply obediently* with My commandments” (Dt. 11:13)—**
 **including *the rest* of the commandments!**
 
 footnotes:
-³⁹ Heb: bechorot
-⁴⁰ Heb: qorbanot
-⁴¹ Heb: ma`aser behemah.
-⁴² Heb:`omer
-⁴³ See Pisqa’
-⁴⁴ Heb: shtei halekhem:
-⁴⁵ Heb: lechem hapanim
+³⁹ Heb: bechorot (see Ex. 13:1).
+⁴⁰ Heb: qorbanot; Lv. 1:1ff.
+⁴¹ Heb: ma`aser behemah. Lv. 27:32
+⁴² Heb:`omer. Lv. 23:10. A sheaf of the first of the barley crop is offered daily for the fifty days between the second day of Passover and the the first day of the Feast of Weeks.
+⁴³ See Pisqa’ 40.3
+⁴⁴ Heb: shtei halekhem: Lv. 23:17. Two barley loaves offered with the morning sacrifice of the Feast of Weeks.
+⁴⁵ Heb: lechem hapanim; Ex. 25:30. The twelve loaves of unleavened wheat-bread offered every Sabbath.
 
 
 ###### Sifrei Devarim 41:3
@@ -7739,20 +7739,20 @@ footnotes:
 **observed *prior* to the conquest and settlement!**
 **How do we know of the obligation to study**
 **those observed *after* the conquest and settlement—**
-**such as Gleanings,**⁴⁶ Lv. 19:9. Gleanings consist of the remains left in the field after the harvest. These are left for the poor and are considered their property (M. Pe’ah 4:10). **the Forgotten-sheaf,**⁴⁷ Produce overlooked by harvesters may not be retrieved. It is left for the poor. (Dt. 24:19; M. Pe’ah 6:1). **the Corner-offering,**⁴⁸ Unharvested produce must be left in the corners of the fields for the poor (Lv. 19:9; M. Pe’ah 1:2).
-**Tithes, the First-batch,**⁴⁹ “Of the finest oil, must, and grain, the first choice of what is given to HASHEM have I given to you” (Nu. 18:12; cf. Dt. 18:4, *Pisqa’* 166).
-**and the seven-year Sabbatical cycles**⁵⁰. “The Year of Release.” Landholders relinquish ownership of what grows in their fields (Lv. 25:1-7, Dt. 15:1-3), minimize field-work (M. Shev.1:5-8) and creditors release their debtors from claims against them (Dt. 15:9-10 M. Shev.10:1-4). .**, and the fifty-year Jubilee cycles?** ⁵¹ In the fiftieth year, after seven sabbatical cycles, all ancestral property sold during the previous jubilee must be returned to its family of origin (Lv. 25:3-11).
+**such as Gleanings,**⁴⁶ **the Forgotten-sheaf,**⁴⁷ **the Corner-offering,**⁴⁸
+**Tithes, the First-batch,**⁴⁹
+**and the seven-year Sabbatical cycles**⁵⁰**, and the fifty-year Jubilee cycles?** ⁵¹
 **The Teaching states:**
 **“If you *comply obediently* with *My* commandments” (Dt. 11:13)—**
 **by adding to these the *other* commandments!**⁵²
 
 footnotes:
-⁴⁶ Heb: leqet.
-⁴⁷ Heb: shikhechah.
-⁴⁸ Heb: pe’ah.
-⁴⁹ Heb: terumah.
-⁵⁰ Heb: shemitah
-⁵¹ Heb: yovel.
+⁴⁶ Heb: leqet. Lv. 19:9. Gleanings consist of the remains left in the field after the harvest. These are left for the poor and are considered their property (M. Pe’ah 4:10).
+⁴⁷ Heb: shikhechah. Produce overlooked by harvesters may not be retrieved. It is left for the poor. (Dt. 24:19; M. Pe’ah 6:1).
+⁴⁸ Heb: pe’ah. Unharvested produce must be left in the corners of the fields for the poor (Lv. 19:9; M. Pe’ah 1:2).
+⁴⁹ Heb: terumah. “Of the finest oil, must, and grain, the first choice of what is given to HASHEM have I given to you” (Nu. 18:12; cf. Dt. 18:4, Pisqa’ 166).
+⁵⁰ Heb: shemitah. “The Year of Release.” Landholders relinquish ownership of what grows in their fields (Lv. 25:1-7, Dt. 15:1-3), minimize field-work (M. Shev.1:5-8) and creditors release their debtors from claims against them (Dt. 15:9-10 M. Shev.10:1-4). .
+⁵¹ Heb: yovel. In the fiftieth year, after seven sabbatical cycles, all ancestral property sold during the previous jubilee must be returned to its family of origin (Lv. 25:3-11).
 ⁵² //T. Men.6:20.
 
 
@@ -7969,7 +7969,7 @@ For it is said:
 **“Masters of assemblies” (Ecc. 12:11)—**
 **and the term “assemblies” (*‘asupot*) implies the Sanhedrin,**
 **for it is said:**
-**“Assemble (*‘esfah*)**⁵⁶ and *‘esfah* enables Moses’gathering of elders to anticipate that of Solomon’s Sanhedrin. **for me seventy men of the *elders* of Israel” (Nu. 11:16).**⁵⁷
+**“Assemble (*‘esfah*)**⁵⁶ **for me seventy men of the *elders* of Israel” (Nu. 11:16).**⁵⁷
 And not only as if he’d heard it
 directly from the mouth of the Sanhedrin,
 but, rather, as if he’d heard it
@@ -7991,7 +7991,7 @@ And, furthermore, He says:
 “Listen, Israel! HASHEM is our God, HASHEM is *One*” (Dt. 6:4)
 
 footnotes:
-⁵⁶ The assonance of ‘asupot
+⁵⁶ The assonance of ‘asupot and ‘esfah enables Moses’gathering of elders to anticipate that of Solomon’s Sanhedrin.
 ⁵⁷ //T. Sotah7:11; ARNA:18
 
 
@@ -8021,7 +8021,7 @@ Where are these reached?
 In sages’ disciple circles (*batei midrashot)* —
 “by the gate of Bath-rabbim”(Song 7:5).⁵⁸
 6. What does He say?
-“Your face⁵⁹ literally nose. As at *Pisqa’* 1.29. is like the tower of Lebanon,
+“Your face⁵⁹ is like the tower of Lebanon,
 that looks out toward Damascus” (Song 7:5)?
 If you have observed this Torah, have hope in Elijah,
 for I told him:
@@ -8035,7 +8035,7 @@ he shall reconcile parents with children” (Mal. 3:23-24).
 
 footnotes:
 ⁵⁸ When the various word-plays are decoded, Song 7:5 yields the following message: “Israel’s eyes are the elders, whose deep pools of prophetic wisdom conceal mysteries, shared only in the sages’ discipleship circles.”
-⁵⁹ Hebrew: ‘af;
+⁵⁹ Hebrew: ‘af; literally nose. As at Pisqa’ 1.29.
 
 
 ###### Sifrei Devarim 41:16
@@ -8148,20 +8148,20 @@ What does the Teaching mean by
 “with all *your* heart (*levavkhem*) and with all *your* soul” (Dt. 11:13)?
 Now, isn’t it already stated:
 “with all *your* heart (*levavekhah*) and with all *your* soul” (Dt. 6:5)?
-Elsewhere (Dt. 6:5), the addressee is an individual,⁶¹, attests.
+Elsewhere (Dt. 6:5), the addressee is an individual,⁶¹
 while here (Dt. 11:13), the addressee is the community.⁶²
 Elsewhere (Dt. 6:5) the theme is Torah-study;
 while here (Dt. 11:13) the theme is deeds [of Torah].
 [The Holy One said, as it were:]
 When you heard the commandment, *do—*
 you did *your* duty;
-therefore, I, too, will do *My* duty!⁶³ 49.3.
+therefore, I, too, will do *My* duty!⁶³
 “And I will bring the rain to your Land in its time.” (Dt. 11:14)
 
 footnotes:
-⁶¹ As the suffix, khah
+⁶¹ As the suffix, khah, attests.
 ⁶² The suffix is khem.
-⁶³ Cf. Pisqa’
+⁶³ Cf. Pisqa’ 49.3.
 
 
 
@@ -8179,7 +8179,7 @@ footnotes:
 1. **“And *I* will bring” (Dt. 11:14)—**
 **by *Myself*,**
 **not by means of an angelic messenger,**
-**and not by means of a human emissary**.⁶⁵ Mechilta Ishmael *bo’* 13, *s.v., lo’ al yedei mal’ach .*
+**and not by means of a human emissary**.⁶⁵
 “The rain to *your* Land *(‘artzekhem*; Dt. 11:14) —
 but not the rain of *all* lands.
 And so He says:
@@ -8188,7 +8188,7 @@ and sends water over the country-side” (Job 5:10).
 
 footnotes:
 ⁶⁴ H:82-86; JN1:126-131.
-⁶⁵ Cf. the Passover Haggadah, s.v.’ani lo’ `al yede shaliakh;
+⁶⁵ Cf. the Passover Haggadah, s.v.’ani lo’ `al yede shaliakh; Mechilta Ishmael bo’ 13, s.v., lo’ al yedei mal’ach .
 
 
 ###### Sifrei Devarim 42:2
@@ -8239,10 +8239,10 @@ footnotes:
 **what grows from the field.**
 **Thus you learn that**
 **a single blessing, containing all other blessings,**
-**was given to Israel.**⁶⁷, per. 1:1.
+**was given to Israel.**⁶⁷
 
 footnotes:
-⁶⁷ // Sifra, bekhuqotai
+⁶⁷ // Sifra, bekhuqotai, per. 1:1.
 
 
 ###### Sifrei Devarim 42:4
@@ -8255,19 +8255,19 @@ footnotes:
 
 3. “The early rains” (*yoreh*; Dt. 11:14)—
 their arrival instructs *(moreh*]) people to gather in their produce,
-to plaster their roofs, and to take care of other needs.⁶⁸ “to cast” or to “instruct..” This root is also at the foundation of the noun, *torah.*
+to plaster their roofs, and to take care of other needs.⁶⁸
 Another word:
 “The early rains” (Dt. 11:14)—
 they fall directly on the Land, but do not fall violently.
 Another word:
 “The early rains” (Dt. 11:14)—
-they fall, soaking (*marveh*)⁶⁹ is *y-r-w,* “to overflow.” the Land,
+they fall, soaking (*marveh*)⁶⁹ the Land,
 and watering it down to the depths.4. And so He says:
 “Watering her furrows, filling her ridges” (Ps. 65:11).
 
 footnotes:
-⁶⁸ The common root is y-r-h,
-⁶⁹ The root of marveh
+⁶⁸ The common root is y-r-h, “to cast” or to “instruct..” This root is also at the foundation of the noun, torah.
+⁶⁹ The root of marveh is y-r-w, “to overflow.”
 
 
 ###### Sifrei Devarim 42:5
@@ -8386,7 +8386,7 @@ when will you study Torah?
 **As it is said:**
 **“And strangers will arise to herd your flocks” (Is. 61:5).**
 **But when they do not perform the will of the All-Present,**
-**they provide their own labor.**⁷² par.1:2 .
+**they provide their own labor.**⁷²
 And, not only this,
 but even the labor of others is performed by them!
 For it is said:
@@ -8395,7 +8395,7 @@ For it is said:
 footnotes:
 ⁷⁰ Namely, that Torah-study supersedes earning a living.
 ⁷¹ And so expects Israel to labor prior to learning.
-⁷² Sifra, bekhuqotai,
+⁷² Sifra, bekhuqotai, par.1:2 .
 
 
 ###### Sifrei Devarim 42:9
@@ -8579,7 +8579,7 @@ and *the young of the flock and the herd*.” (Jer. 31:11-12)
 Be careful lest (*pen*) your heart seduce you” (Dt. 11:15-16).
 He said to them:
 Be cautious, lest (*shema’*) you rebel against the All-Present.
-For a person only rebels against the All-Present out of satisfaction,⁷⁵ 318.1ff.
+For a person only rebels against the All-Present out of satisfaction,⁷⁵
 as it is said:
 “Lest (*pen*) you eat to satisfaction, and build fine homes to dwell in,
 and your cattle and herds increase, and your silver and gold accumulates for you” (Dt. 8:13-14).
@@ -8597,7 +8597,7 @@ What does He say thereafter?
 “They made for themselves a molten calf” (Ex. 32:8).
 
 footnotes:
-⁷⁵ On the same point, cf. Pisqa’
+⁷⁵ On the same point, cf. Pisqa’ 318.1ff.
 
 
 ###### Sifrei Devarim 43:8
@@ -8624,7 +8624,7 @@ footnotes:
 **With the very well-being I have shown you,**
 **you now flatter yourselves before Me—**
 **through it will I exact punishment from you!**
-**“And the rain fell upon the earth for forty days and forty nights” (Gn. 7:12).**⁷⁶ 313.1
+**“And the rain fell upon the earth for forty days and forty nights” (Gn. 7:12).**⁷⁶
 R. Yose b. Dormasqit says:
 They cast their eyes *upward* and *downward*
 in order to satisfy their desires.
@@ -8635,7 +8635,7 @@ for it is said:
 and the portals of Heaven were *opened*” (Gn. 7:11).
 
 footnotes:
-⁷⁶ //T. Sotah 3:6-8. Cf. Pisqa’
+⁷⁶ //T. Sotah 3:6-8. Cf. Pisqa’ 313.1
 
 
 ###### Sifrei Devarim 43:9
@@ -8720,7 +8720,7 @@ footnotes:
 “And Lot lifted his eyes and saw that the entire plain of the Jordan was irrigated”
 (*mashqeh;* Gn. 13:10).
 And then what does He say?
-“They watered (*tishqeinah*) their father with wine” (Gn. 19:33).⁷⁹ means to irrigate, and thus lends itself to the word-play associated with Lot’s daughters.
+“They watered (*tishqeinah*) their father with wine” (Gn. 19:33).⁷⁹
 Now, where did they find wine in a cave?
 In fact, it appeared for this very occasion.
 For in the same vein, He says:
@@ -8739,7 +8739,7 @@ Surely, **if He is so generous towards those who provoke Him,**
 **He will reward those who do His will!**⁸⁰
 
 footnotes:
-⁷⁹ The root, sh-q-h,
+⁷⁹ The root, sh-q-h, means to irrigate, and thus lends itself to the word-play associated with Lot’s daughters.
 ⁸⁰ F:94, n.7 regards this passage as an interpolation based on the midrash, Esther Rabbah 3:9. Both passages conclude with the identical coda:”If He acts this way towards those who provoke Him, it is reasonable to infer that He will reward those who do His will!”
 
 
@@ -8754,7 +8754,7 @@ footnotes:
 8. **Now, one time—**
 **Rabban Gamliel, R. Joshua,**
 **R. Elazar b. Azariah, and R. Akiva**
-**were entering Rome.**⁸¹ 318.4
+**were entering Rome.**⁸¹
 **They heard the noise of the city**
 **from the port of Puteoli, a distance of 120 *mil*.**
 **They began to weep, but R. Akiva laughed.**
@@ -8775,7 +8775,7 @@ footnotes:
 **He will reward those who do His will!**⁸²
 
 footnotes:
-⁸¹ This is the full version of the story subjected to scribal abbreviation at Pisqa’
+⁸¹ This is the full version of the story subjected to scribal abbreviation at Pisqa’ 318.4
 ⁸² // B. Mak.24b and other Amoraic sources.
 
 
@@ -8894,14 +8894,14 @@ footnotes:
 **“And they have thrown their gods into the fire, for they were *no* gods” (Is. 37:19)?**
 **So, why are they called “*other (‘akherim*) *gods*?”**
 **Because they postpone (*me’akherim*)**
-**the coming of well-being into the world!**⁸⁴ 6. The exegeses of *Pisqa’* 43:10-12 all depend upon word-plays with the root, *`-kh-r,* which conveys the sense of “otherness.”
+**the coming of well-being into the world!**⁸⁴
 Another word:
 **“*Other* gods” (Dt. 11:16)—**
-**because they treat their worshipers like *foreigners (‘akherim*).**⁸⁵ 5.
+**because they treat their worshipers like *foreigners (‘akherim*).**⁸⁵
 
 footnotes:
-⁸⁴ //Mechilta Ishmael, bakhodesh
-⁸⁵ //Mechilta Ishmael, wayehi
+⁸⁴ //Mechilta Ishmael, bakhodesh 6. The exegeses of Pisqa’ 43:10-12 all depend upon word-plays with the root, `-kh-r, which conveys the sense of “otherness.”
+⁸⁵ //Mechilta Ishmael, wayehi 5.
 
 
 ###### Sifrei Devarim 43:17
@@ -8920,10 +8920,10 @@ Another word:
 **because they are alien *(‘akheirim*) to their worshippers.**
 And so He states:
 **“Even if one cries out to him, he does not answer;**
-**from his troubles he cannot save him” (Is. 46:7).** ⁸⁶ 6.
+**from his troubles he cannot save him” (Is. 46:7).** ⁸⁶
 
 footnotes:
-⁸⁶ //Mechilta Ishmael, bakhodesh
+⁸⁶ //Mechilta Ishmael, bakhodesh 6.
 
 
 ###### Sifrei Devarim 43:18
@@ -8956,7 +8956,7 @@ footnotes:
 בְּאוֹתָהּ שָׁעָה עָלָה אוֹקְיָינוֹס וְהֵצִיף שְׁלִישׁוֹ שֶׁל עוֹלָם. אָמַר לָהֶם הַקָּדוֹשׁ בָּרוּךְ הוּא: אַתֶּם עֲשִׂיתֶם מַעֲשֶׂה חָדָשׁ וּקְרָאתֶם לְעַצְמְכֶם, אַף אֲנִי אֶעֱשֶׂה מַעֲשֶׂה חָדָשׁ וְאֶקְרָא לְעַצְמִי, שֶׁנֶּאֱמַר (עמוס ה ח) ״הַקּוֹרֵא לְמֵי הַיָּם וַיִּשְׁפְּכֵם״ וְגוֹ׳. רַבִּי יִצְחָק אוֹמֵר: אִלּוּ נִפְרַט שְׁמָהּ שֶׁל עֲבוֹדָה זָרָה לֹא סִפְּקוּ לָהֶם כָּל עֲיָירוֹת שֶׁבָּעוֹלָם. רַבִּי אֱלִיעֶזֶר אוֹמֵר: לָמָּה נִקְרָא שְׁמָם ״אֱלֹהִים אֲחֵרִים״? שֶׁמְּחַדְּשִׁים לָהֶם אֱלוֹהוּת בְּכָל יוֹם, שֶׁאִם הָיָה שֶׁל זָהָב וְצָרִיךְ לוֹ – עוֹשֵׂהוּ שֶׁל כֶּסֶף, שֶׁל כֶּסֶף – עוֹשֵׂהוּ שֶׁל נְחֹשֶׁת, שֶׁל נְחֹשֶׁת – עוֹשֵׂהוּ שֶׁל בַּרְזֶל, בַּרְזֶל – עוֹשֵׂהוּ שֶׁל בְּדִיל, בְּדִיל – עוֹשֵׂהוּ שֶׁל עוֹפֶרֶת, שֶׁל עוֹפֶרֶת וְצָרִיךְ לוֹ – עוֹשֵׂהוּ שֶׁל עֵץ.
 
 
-**At that very moment, Okeanos**⁸⁷ (Am. 5:8), and a close relative of Tiamat (*tehom;* Gn. 1:2). **arose**
+**At that very moment, Okeanos**⁸⁷ **arose**
 **and drenched a third of the world.**
 **The Blessed Holy One said to that [generation]:**
 **By initiating on your own this call**
@@ -8967,10 +8967,10 @@ footnotes:
 **[by My Name]!**
 **[For it is said:**
 **“He calls forth the waters of the *Sea,* and pours them out . . .**
-**HASHEM is *His Name*!” (Am. 5:8).**⁸⁸ 6.
+**HASHEM is *His Name*!” (Am. 5:8).**⁸⁸
 12. **R. Isaac says:**
 **If the names of the [objects venerated by] foreign cults were all listed,**
-**the world would not last long enough to punish them all!**⁸⁹ 5.
+**the world would not last long enough to punish them all!**⁸⁹
 **R. Eliezer says:**
 **Why are they referred to as “other gods?”**
 **Because every day their servants make a new divinity.**
@@ -8985,13 +8985,13 @@ footnotes:
 **If he needed the one of tin,**
 **he’d replace it [with another one] of lead.**
 **If he needed the one of lead,**
-**he’d replace it [with another one] of wood.**⁹⁰ 6. The value of the material diminishes with each iteration of the idol.
+**he’d replace it [with another one] of wood.**⁹⁰
 
 footnotes:
-⁸⁷ Literally, “Ocean.” “Okeanos” is the mythologized form of Amos’ mei hayam
-⁸⁸ =Mechilta Ishmael, bakhodesh
-⁸⁹ =Mechilta Ishmael, bakhodesh
-⁹⁰ //Mechilta Ishmael, bakhodesh
+⁸⁷ Literally, “Ocean.” “Okeanos” is the mythologized form of Amos’ mei hayam (Am. 5:8), and a close relative of Tiamat (tehom; Gn. 1:2).
+⁸⁸ =Mechilta Ishmael, bakhodesh 6.
+⁸⁹ =Mechilta Ishmael, bakhodesh 5.
+⁹⁰ //Mechilta Ishmael, bakhodesh 6. The value of the material diminishes with each iteration of the idol.
 
 
 ###### Sifrei Devarim 43:20
@@ -9005,12 +9005,12 @@ footnotes:
 **R. Hanina b. Antigonos says:**
 **Go and examine the expression the Torah chooses**
 **—*Molekh*—**
-**implying that whatever you permit to *rule over* you (*tamlikheihu*)**⁹¹ underlies the name, Molech and the verb, “to coronate.”
-**for even a single hour [is your god].**⁹² 6.
+**implying that whatever you permit to *rule over* you (*tamlikheihu*)**⁹¹
+**for even a single hour [is your god].**⁹²
 
 footnotes:
-⁹¹ The root, m-l-ch
-⁹² =Mechilta Ishmael, bakhodesh
+⁹¹ The root, m-l-ch underlies the name, Molech and the verb, “to coronate.”
+⁹² =Mechilta Ishmael, bakhodesh 6.
 
 
 ###### Sifrei Devarim 43:21
@@ -9027,10 +9027,10 @@ footnotes:
 **And the one creature who was**
 **the ultimate creative act**
 **[namely, the descendants of Adam,]**
-**called them *gods*.**⁹³ 6.
+**called them *gods*.**⁹³
 
 footnotes:
-⁹³ //Mechilta Ishmael, bakhodesh
+⁹³ //Mechilta Ishmael, bakhodesh 6.
 
 
 ###### Sifrei Devarim 43:22
@@ -9050,7 +9050,7 @@ And so does He say:
 **Others say:**
 **Had Israel not associated the name of the All-Present**
 **with service to a foreign cult,**
-**they would have been destroyed from the world**.⁹⁴ 17. The text is difficult, for one would expect an association of the Name with foreign gods to inflame divine anger, rather than to prevent the destruction of Israel. Cf. Hammer:93: “Had Israel not associated God’s name with the idols, they would have been destroyed.”
+**they would have been destroyed from the world**.⁹⁴
 **Rabban Shimon b. Gamliel says:**
 **Isn’t it the case that**
 **whoever associates the name of the All-Present with service to a foreign cult**
@@ -9062,9 +9062,9 @@ What does the Teaching state?
 this teaches that
 they made for themselves *many* molten calves.
 And, similarly, He states:
-“They also shut the doors of the porch⁹⁵ The gathering place just before the entrance to the Sanctuary., and put out the lamps,
-and have *offered neither* incense nor a Holocaust-offering⁹⁶. “Holocaust” represents the Septuagint’s Greek for “burnt-offering consumed in fire”
-in the Holy Domain⁹⁷ the Sanctuary. to the *God of Israel*” (2Chron. 29:7):
+“They also shut the doors of the porch⁹⁵, and put out the lamps,
+and have *offered neither* incense nor a Holocaust-offering⁹⁶
+in the Holy Domain⁹⁷ to the *God of Israel*” (2Chron. 29:7):
 to an *unmentionable thing* (*davar ‘akher*),⁹⁸ they offered incense—
 but *not* to Heaven!
 *Nor a Holocaust-offering*—
@@ -9079,10 +9079,10 @@ they did not offer Holocaust-offerings,
 but they *did* offer them to an *unmentionable thing*.
 
 footnotes:
-⁹⁴ =Mechilta Ishmael, neziqin
-⁹⁵ Heb: ‘ulam.
-⁹⁶ Heb: `olah
-⁹⁷ Heb: baqodesh;
+⁹⁴ =Mechilta Ishmael, neziqin 17. The text is difficult, for one would expect an association of the Name with foreign gods to inflame divine anger, rather than to prevent the destruction of Israel. Cf. Hammer:93: “Had Israel not associated God’s name with the idols, they would have been destroyed.”
+⁹⁵ Heb: ‘ulam. The gathering place just before the entrance to the Sanctuary.
+⁹⁶ Heb: `olah. “Holocaust” represents the Septuagint’s Greek for “burnt-offering consumed in fire”
+⁹⁷ Heb: baqodesh; the Sanctuary.
 ⁹⁸ Perhaps a euphemism for a pig. But any idolatrous image suits the context.
 
 
@@ -9159,7 +9159,7 @@ footnotes:
 **Just as the fierce anger mentioned elsewhere**
 **refers to the sword,**
 **can the *fierce anger* mentioned here**
-**also refer to the sword?**¹⁰⁰ 18.
+**also refer to the sword?**¹⁰⁰
 **Just as the *fierce anger* mentioned elsewhere (Lv. 26:16)**
 **refers to cattle plague and wild beasts,**
 **can the *fierce anger* mentioned here (Dt. 11:17)**
@@ -9175,7 +9175,7 @@ footnotes:
 **and exile.**¹⁰¹
 
 footnotes:
-¹⁰⁰ = Mechilta Ishmael, neziqin
+¹⁰⁰ = Mechilta Ishmael, neziqin 18.
 ¹⁰¹ Although there are few vebal correspondences between other tannaitic traditions and those of 43.32, there are enough structural similarities to regard them as parallel formulations.
 
 
@@ -9194,10 +9194,10 @@ footnotes:
 **while Israel wallows in retribution.**
 **The nations of the world do not**
 **bury their sons and daughters,**
-**yet Israel buries its sons and daughters.**¹⁰² Nelson p. 350.
+**yet Israel buries its sons and daughters.**¹⁰²
 
 footnotes:
-¹⁰² Cf. Mechilta Shimon, neziqin,
+¹⁰² Cf. Mechilta Shimon, neziqin, Nelson p. 350.
 
 
 ###### Sifrei Devarim 43:27
@@ -9407,11 +9407,11 @@ keep wearing your jewelry,
 so that upon your return it will not be unfamiliar to you.
 Just this did the Blessed Holy One say to Israel:
 My children!
-May you excel (*metzuyanim*) in the commandments, (*mitzvot*)¹⁰⁵ “commandment.
+May you excel (*metzuyanim*) in the commandments, (*mitzvot*)¹⁰⁵
 so that upon your return, they will not be unfamiliar to you.21. This is the point of what Jeremiah said:
 “Erect for yourself milestones *(tziyyunim*; Jer. 31.20)—
 these are the commandments (*mitzvot*) by which
-Israel is singled out (*metzuyanim*).¹⁰⁶) are the milestones (*tziyyunim*) for distinguished living (*metzuyanim*).
+Israel is singled out (*metzuyanim*).¹⁰⁶
 “Memorialize your bitterness” (Jer. 31:21)—
 by recalling the destruction of the Holy Abode.
 And similarly He says:
@@ -9425,8 +9425,8 @@ For it is said:
 “Return you maiden, Israel!! Return, to these, your cities.” (Jer. 31:20).
 
 footnotes:
-¹⁰⁵ See following note re: tz-w-h,
-¹⁰⁶ The commandments (mitzwot
+¹⁰⁵ See following note re: tz-w-h, “commandment.
+¹⁰⁶ The commandments (mitzwot) are the milestones (tziyyunim) for distinguished living (metzuyanim).
 
 
 ###### Sifrei Devarim 43:35
@@ -9477,7 +9477,7 @@ only prayer-amulets and Torah-study
 On what basis do I know
 [that this applies] to other commandments as well?
 Look, you can deduce this from
-the family resemblance¹¹¹ This hermeneutical rule allows the meaning of a word in one verse to govern the meaning of a similar word in a separate context. shared by the two!
+the family resemblance¹¹¹ shared by the two!
 There is no self-evident similarity between
 wearing prayer-amulets and Torah-study,
 or Torah-study and prayer-amulets!
@@ -9491,21 +9491,21 @@ Rather, they are practiced both in the Land and beyond the Land.
 **And those that depend upon being in the Land,**
 **are practiced only in the Land—**
 **except for prohibitions against**
-**consecrated fruit**¹¹²iterally, “foreskin fruit;” that is, produce in its first three years of fruit-bearing, when it may not be eaten. In the fourth year the produce must be purchased outside Jerusalem and the food eaten in Jerusalem. In the fifth year and thereafter the owner may consume it as he wishes. See M. Orl. 1:6.7 ***(*Lv. 19:23) and mixed species**¹¹³ “diverse kinds growing in a single field.” Certain species of plants are deemed incompatible w hen sown together in a single field. The resulting mixture of crops is “sanctified,” i.e., it may not be used for benefit, unless the species are replanted separately.M. Kil. 3:1-3. **(Lv. 19:19)**
-**[which are practiced both in and beyond the Land].**¹¹⁴ 10:11 and B. Qid. 38a. Cf. *Pisqa’* 59.2.
+**consecrated fruit**¹¹² ***(*Lv. 19:23) and mixed species**¹¹³ **(Lv. 19:19)**
+**[which are practiced both in and beyond the Land].**¹¹⁴
 **R. Eliezer says:**
 **also, the new harvest**¹¹⁵ ***(*Lv. 23:11-14)**
 **[prohibited until the Barley-Sheaf offering is made**
-**on the second day of Passover].**¹¹⁶ 59.2
+**on the second day of Passover].**¹¹⁶
 
 footnotes:
 ¹¹⁰ H:97; JN1:116
-¹¹¹ Heb: binyan av.
-¹¹² Heb: `orlah; l
-¹¹³ Heb: kil’aim;
-¹¹⁴ Sifra. ‘emor, par.
+¹¹¹ Heb: binyan av. This hermeneutical rule allows the meaning of a word in one verse to govern the meaning of a similar word in a separate context.
+¹¹² Heb: `orlah; literally, “foreskin fruit;” that is, produce in its first three years of fruit-bearing, when it may not be eaten. In the fourth year the produce must be purchased outside Jerusalem and the food eaten in Jerusalem. In the fifth year and thereafter the owner may consume it as he wishes. See M. Orl. 1:6.7
+¹¹³ Heb: kil’aim; “diverse kinds growing in a single field.” Certain species of plants are deemed incompatible w hen sown together in a single field. The resulting mixture of crops is “sanctified,” i.e., it may not be used for benefit, unless the species are replanted separately.M. Kil. 3:1-3.
+¹¹⁴ Sifra. ‘emor, par. 10:11 and B. Qid. 38a. Cf. Pisqa’ 59.2.
 ¹¹⁵ Heb.: khadash.
-¹¹⁶ =M. Qid.1:9. Cf. Pisqa’
+¹¹⁶ =M. Qid.1:9. Cf. Pisqa’ 59.2
 
 
 
@@ -9584,7 +9584,7 @@ On this basis they taught:
 **But if he does not speak to him**
 **in the language of holiness,**
 **and does not teach him Torah—**
-**he might as well bury him!**¹²⁰ 15:38.
+**he might as well bury him!**¹²⁰
 For it is said:
 “And teach them to your sons, to speak of them” (Dt. 11:19).
 **If you teach them to your sons—**
@@ -9594,13 +9594,13 @@ For it is said:
 **so that you shorten your lives.**
 **For this is how words of Torah are interpreted:**
 **a negation implies an affirmation,**
-**and an affirmation implies a negation.**¹²¹ 8.
+**and an affirmation implies a negation.**¹²¹
 
 footnotes:
 ¹¹⁸ H:98;JN1:151
 ¹¹⁹ Cf. M. Sot. 3:4
-¹²⁰ // T. Hag. 1:2; Cf. S.Z, shelakh,
-¹²¹ // Mech Ishmael, bakhodesh
+¹²⁰ // T. Hag. 1:2; Cf. S.Z, shelakh, 15:38.
+¹²¹ // Mech Ishmael, bakhodesh 8.
 
 
 
@@ -9662,7 +9662,7 @@ And so He says:
 In the coming future,
 the faces of the Righteous
 will greet the face of the Presence
-with seven modes of joy.¹²³ 10.2. That is, the expressions on the faces of the Righteous in the coming eon will equal the glory that shines from creations of God in the present eon.
+with seven modes of joy.¹²³
 And here they are:
 “May those who love Him march forth *like the* sun in its glory” (Jud. 5:31).
 “Lovely as the *moon*” (Song 6:10);
@@ -9670,11 +9670,11 @@ And here they are:
 “Like the *stars* will be those who bring many to righteousness.” (Dan. 12:3)
 “Like *lightning* shall they flash” (Nah. 2:5);
 “Like the *lilies*” in duration (Ps. 45:1);
-“And his glory will compare to the *olive* tree” (Hos. 14:7).¹²⁴10.2.
+“And his glory will compare to the *olive* tree” (Hos. 14:7).¹²⁴
 
 footnotes:
-¹²³ Cf. Pisqa’
-¹²⁴ Cf. Pisqa’
+¹²³ Cf. Pisqa’ 10.2. That is, the expressions on the faces of the Righteous in the coming eon will equal the glory that shines from creations of God in the present eon.
+¹²⁴ Cf. Pisqa’10.2.
 
 
 ###### Sifrei Devarim 47:4
@@ -9740,10 +9740,10 @@ And, similarly He says:
 **I would say: those who engender love in others!**
 **If those who love “march forth like the sun it its glory,”**
 **it is only logical to conclude that**
-**the same applies to those who engender love!**¹²⁵ 18.
+**the same applies to those who engender love!**¹²⁵
 
 footnotes:
-¹²⁵ // Mechilta Ishmael, neziqin
+¹²⁵ // Mechilta Ishmael, neziqin 18.
 
 
 ###### Sifrei Devarim 47:6
@@ -9815,7 +9815,7 @@ for whom the world was created?
 **“For like the days of a *tree* are the days of My people” (Is. 65:22)—**
 **actually, the term *tree* implies *Torah*,**
 **for it is said:**
-**“It is a *tree* of life to those who cling to it” (Prov. 3:18).**¹²⁶ 1 and Mechilta Shimon RSHBY, *wayass`a*, Nelson, p. 161.
+**“It is a *tree* of life to those who cling to it” (Prov. 3:18).**¹²⁶
 Now doesn’t it follow logically?
 Just as the *Torah*,
 which was indeed created solely to honor Israel,
@@ -9824,7 +9824,7 @@ isn’t it logical that this applies as well to the *Righteous*,
 for whom the world was created?
 
 footnotes:
-¹²⁶ Cf. Mechilta Ishmael, wayass`a
+¹²⁶ Cf. Mechilta Ishmael, wayass`a 1 and Mechilta Shimon RSHBY, wayass`a, Nelson, p. 161.
 
 
 ###### Sifrei Devarim 47:9
@@ -9884,7 +9884,7 @@ footnotes:
 all this commandment” (Dt. 11:22).
 Why is this stated?
 Because it is also stated:
-“Now, if you *comply obediently* (*shamo`a tishme`u*)¹³¹ in context, can imply obedience.
+“Now, if you *comply obediently* (*shamo`a tishme`u*)¹³¹
 with My commandments” (Dt. 11:13).
 Shall I infer that
 when a person hears (*shome`a*) words of Torah,
@@ -9912,7 +9912,7 @@ to protect his learning from loss.
 footnotes:
 ¹²⁹ H:100-105;JN1:156-163
 ¹³⁰ Literally; “keeping, you shall keep.”
-¹³¹ Literally, “hearing, you shall hear.” The Hebrew root, sh-m-`,
+¹³¹ Literally, “hearing, you shall hear.” The Hebrew root, sh-m-`, in context, can imply obedience.
 ¹³² Cf. ARNA:28.
 
 
@@ -10017,17 +10017,17 @@ Having seen that he could not retain [his studies]—
 he sits down [to render judgment]
 and declares unclean what is clean,
 declares clean what is unclean,
-and thus razes the sages’ *wall* (*geder*).¹³⁴) for the Torah,
+and thus razes the sages’ *wall* (*geder*).¹³⁴
 What is this guy’s punishment?
 Solomon came and explained
-on the basis of tradition:¹³⁵ The reference is to the exoteric tradition of public teaching that begins with Moses, rather than the later esoteric tradition, also known as “Qabbalah.”
+on the basis of tradition:¹³⁵
 “One who razes the *wall*, may a serpent bite him” (Ecc. 10:8)—
 that is, whoever razes the *sages’* wall,
 in the end retributions will befall him.
 
 footnotes:
-¹³⁴ Cf. M. Avot 1:1: “make a fence (seyag
-¹³⁵ Heb: qabbalah.
+¹³⁴ Cf. M. Avot 1:1: “make a fence (seyag) for the Torah,
+¹³⁵ Heb: qabbalah. The reference is to the exoteric tradition of public teaching that begins with Moses, rather than the later esoteric tradition, also known as “Qabbalah.”
 
 
 ###### Sifrei Devarim 48:4
@@ -10233,13 +10233,13 @@ in the blink of an eye, it will vanish!
 For it is said:
 “Now you see it, now you don’t!” (Prov. 23:5).
 **And it is written in**
-**the Scroll of the Sun Worshippers (*megillat kharisim*):**¹³⁸) to “scroll of secrets (*nistarim*). Fraade (p. 112) translates “Scroll of the Pious,” based upon a plausible emendation of the term *kharisim* to *khasidim.* See also F: 112, n.5 and H: 417, n.11. My translation requires no emendation, as *kheres* is an obscure term for “sun” (Jastrow, 502, s.v., *kh-r-s II).* The first critical edition of Sifre (by M. Ish-Shalom, 1864) reads *khasidim*, as do the later editions of TA and Pardo. The *Yalqut Shim`oni*, a medieval midrashic anthology has the reading, *megillat setarim,* “the scroll of secrets” or “the hidden scroll.” TA regards this as a reference to the Second Temple period book of ben Sira.
+**the Scroll of the Sun Worshippers (*megillat kharisim*):**¹³⁸
 **“You will abandon me for a day,**
-**and I will abandon you for two.”**¹³⁹ See previous note.
+**and I will abandon you for two.”**¹³⁹
 
 footnotes:
-¹³⁸ The reference is obscure. The text of RH emends from “scroll of the pious” (khasidim
-¹³⁹ Y. Ber. 9:5, 14d, attributed to the third-century Palestinian Amora, R. Shimon b. Laqish, is the earliest version of the tradition that attests the reading megillat hasidim.
+¹³⁸ The reference is obscure. The text of RH emends from “scroll of the pious” (khasidim) to “scroll of secrets (nistarim). Fraade (p. 112) translates “Scroll of the Pious,” based upon a plausible emendation of the term kharisim to khasidim. See also F: 112, n.5 and H: 417, n.11. My translation requires no emendation, as kheres is an obscure term for “sun” (Jastrow, 502, s.v., kh-r-s II). The first critical edition of Sifre (by M. Ish-Shalom, 1864) reads khasidim, as do the later editions of TA and Pardo. The Yalqut Shim`oni, a medieval midrashic anthology has the reading, megillat setarim, “the scroll of secrets” or “the hidden scroll.” TA regards this as a reference to the Second Temple period book of ben Sira.
+¹³⁹ Y. Ber. 9:5, 14d, attributed to the third-century Palestinian Amora, R. Shimon b. Laqish, is the earliest version of the tradition that attests the reading megillat hasidim. See previous note.
 
 
 ###### Sifrei Devarim 48:9
@@ -10366,7 +10366,7 @@ footnotes:
 **אֲשֶׁר אָנֹכִי מְצַוֶּה אֶתְכֶם לַעֲשֹׂתָהּ**, לָמָּה נֶאֱמַר? לְפִי שֶׁנֶּאֱמַר: **כִּי אִם שָׁמֹר תִּשְׁמְרוּן**, שׁוֹמֵעַ אֲנִי כֵּיוָן שֶׁשּׁוֹמֵר אָדָם דִּבְרֵי תוֹרָה, יֵשֵׁב לוֹ וְלֹא יַעֲשֶׂה? תַּלְמוּד לוֹמַר: **לַעֲשֹׂתָהּ**, תְּשׁוּבָתָהּ **לַעֲשֹׂתָהּ**. לָמַד אָדָם תּוֹרָה – הֲרֵי בְּיָדוֹ מִצְוָה אַחַת; לָמַד וְשָׁמַר – הֲרֵי בְּיָדוֹ שְׁתֵּי מִצְווֹת; לָמַד וְשָׁמַר וְעָשָׂה – אֵין לְמַעְלָה הֵימֶנּוּ.
 
 
-13. “Which I command you, to *perform*¹⁴⁵ root, *`-s-h.* *it”* (Dt. 11:22).
+13. “Which I command you, to *perform*¹⁴⁵ *it”* (Dt. 11:22).
 Why is this mentioned?
 Because it says:
 “If you carefully *preserve* all this commandment” (Dt. 11:22).
@@ -10386,7 +10386,7 @@ One who studied, retained, and performed [the commandment]—
 no one exceeds him!
 
 footnotes:
-¹⁴⁵ Heb. la`asotah;
+¹⁴⁵ Heb. la`asotah; root, `-s-h.
 
 
 ###### Sifrei Devarim 48:12
@@ -10457,7 +10457,7 @@ footnotes:
 What are the ways of the All-Present?
 “HASHEM, a *compassionate* and *gracious* God” (Ex. 34:6).
 And He says:
-“And all who are *called by*¹⁵⁰) departs from the masoretic vowelization, “call upon” (*yiqr’a*) as well as from the Septuagint at Joel 2:32 (*epikalesetai to onoma kuriou*), which agrees with the MT.
+“And all who are *called by*¹⁵⁰
 the Name of HASHEM will be spared” (Joel 3:5).
 How is it possible for a person to be *called by*
 the Name of the All-Present?
@@ -10468,7 +10468,7 @@ Rather—
 **so you, too, must be *gracious*,**
 **for it is said:**
 **“Gracious and compassionate is HASHEM” (Ps. 145:8)—**
-***freely offering* His gifts.**¹⁵¹ 3.
+***freely offering* His gifts.**¹⁵¹
 The All-Present is called *righteous*,
 for it is said:
 “*Righteous* is HASHEM, loving righteous deeds” (Ps. 11:7)—
@@ -10487,8 +10487,8 @@ And it says:
 
 footnotes:
 ¹⁴⁹ H:105-106; JN1:184-165.
-¹⁵⁰ The rendering “called by” (yiqar’ei
-¹⁵¹ Mechilta Ishmael, shirah
+¹⁵⁰ The rendering “called by” (yiqar’ei) departs from the masoretic vowelization, “call upon” (yiqr’a) as well as from the Septuagint at Joel 2:32 (epikalesetai to onoma kuriou), which agrees with the MT.
+¹⁵¹ Mechilta Ishmael, shirah 3.
 
 
 ###### Sifrei Devarim 49:2
@@ -10527,7 +10527,7 @@ And, in this vein, He says:
 דּוֹרְשֵׁי הַגָּדוֹת אוֹמְרִים: רְצוֹנְךָ לְהַכִּיר אֶת מִי שֶׁאָמַר וְהָיָה הָעוֹלָם? לְמוֹד הַגָּדָה, שֶׁמִּתּוֹךְ כָּךְ אַתָּה מַכִּיר אֶת מִי שֶׁאָמַר וְהָיָה הָעוֹלָם וּמִדַּבֵּק בִּדְרָכָיו. עֲשִׂיתֶם מַה שֶׁעֲלֵיכֶם, אַף אֲנִי אֶעֱשֶׂה מַה שֶׁעָלַי (דברים יא כג): ״וְהוֹרִישׁ ה׳״.
 
 
-3. The expounders of traditional lore¹⁵². Presumably these are specialists in the subject of cosmogonic and cosmological exegesis. A common variant is *dorshei* *reshumot, “*expounders of traces.” say:
+3. The expounders of traditional lore¹⁵² say:
 So you want intimacy with
 the One Who spoke the world into being?
 Then master traditional lore,
@@ -10535,12 +10535,12 @@ for you will thereby become familiar with
 the One Who spoke the world into being,
 and will cling to His ways.
 You did your duty;
-therefore, I, too, will do My *duty*!¹⁵³ 41.9
+therefore, I, too, will do My *duty*!¹⁵³
 “Then HASHEM will *disinherit* all those nations from before you” (Dt. 11:23).
 
 footnotes:
-¹⁵² Heb: dorshei h/aggadot
-¹⁵³ Cf. Pisq’a
+¹⁵² Heb: dorshei h/aggadot. Presumably these are specialists in the subject of cosmogonic and cosmological exegesis. A common variant is dorshei reshumot, “expounders of traces.”
+¹⁵³ Cf. Pisq’a 41.9
 
 
 
@@ -10811,11 +10811,11 @@ footnotes:
 **the confines of Bitzrah; Saqq’a and Kheshbon;**
 **And the wadi of Vered, Sakuta, Nimrin; the fort of Zirz’a;**
 **Reqem of Gai; the Garden of ‘Ashqelon;**
-**and the great highway leading into the wasteland.**¹⁶⁵, which also includes passages of the Talmud Yerushalmi Shevi`it and Dema’i, was unearthed in 1974, in a mosaic inscription on the floor of the Byzantine-era synagogue in Rehov, Israel. To date it is the earliest textual example of rabbinic literature. For details, see H: 419, n.12. My rendering of the locations closely follows JN1:169.
+**and the great highway leading into the wasteland.**¹⁶⁵
 
 footnotes:
 ¹⁶⁴ There are roughly thirty five names in the list.
-¹⁶⁵ //T. Shev.4:11. A close parallel to this barait’a
+¹⁶⁵ //T. Shev.4:11. A close parallel to this barait’a, which also includes passages of the Talmud Yerushalmi Shevi`it and Dema’i, was unearthed in 1974, in a mosaic inscription on the floor of the Byzantine-era synagogue in Rehov, Israel. To date it is the earliest textual example of rabbinic literature. For details, see H: 419, n.12. My rendering of the locations closely follows JN1:169.
 
 
 
@@ -10872,7 +10872,7 @@ And similarly He says:
 **And so does Rahab, the whore,**
 **say to Joshua’s emissaries:**
 **“For we have heard that HASHEM**
-**dried up the waters of the Reed Sea . . . and *our hearts grew faint*” (Josh. 2:10)**¹⁶⁷, 9.
+**dried up the waters of the Reed Sea . . . and *our hearts grew faint*” (Josh. 2:10)**¹⁶⁷
 2. Now, do you insist that
 the men of Jericho were not rough and tough?
 Doesn’t it already state:
@@ -10898,7 +10898,7 @@ This teaches that
 his song was as sweet as all the others combined!
 
 footnotes:
-¹⁶⁷ Mechilta Ishmael, shirah
+¹⁶⁷ Mechilta Ishmael, shirah, 9.
 
 
 ###### Sifrei Devarim 52:3
@@ -10949,7 +10949,7 @@ Because it is stated elsewhere:
 “Three times a year . . .
 shall all your males appear before HASHEM your God” (Dt. 16:16).
 What if Israel should say:
-look—we are going up to worship!¹⁶⁸iterally: “to prostrate ourselves.:
+look—we are going up to worship!¹⁶⁸
 Who will protect our Land for us?
 The All-Present would say to them:
 Go up, and I will protect what is yours!
@@ -10972,11 +10972,11 @@ how will he come to take property and cattle?5. **“As He promised you” (Dt. 
 **Now, where did He promise?**
 **“I will send My terror before you**
 **and I will bring panic**
-**to any nation you encounter” (Ex. 23:27).**¹⁶⁹ 12.
+**to any nation you encounter” (Ex. 23:27).**¹⁶⁹
 
 footnotes:
-¹⁶⁸ Heb.: lehishtakhawot; l
-¹⁶⁹ Mechilta Ishmael, piskh’a
+¹⁶⁸ Heb.: lehishtakhawot; literally: “to prostrate ourselves.:
+¹⁶⁹ Mechilta Ishmael, piskh’a 12.
 
 
 
@@ -11021,7 +11021,7 @@ Just so did Moses say to Israel:
 Do you see the Wicked prospering in *this eon*?
 For two or three days
 they do indeed prosper,
-but, they are destined in the end (*be’akharonah*)² 53.2, in speaking of the future set aside for the Righteous and the Wicked, draws attention to assonances across the scriptural canon that link various notions of the future (*‘akharit, ‘akharon*) into a coherent thesaurus of redemption and punishment.
+but, they are destined in the end (*be’akharonah*)²
 to reconsider because of retribution,
 for it is said:
 “Indeed, there is no hope *(‘akharit*) for the Wicked!” (Prov. 24:20).
@@ -11047,7 +11047,7 @@ growing brighter *until* the *day* has *dawned*” (Prov. 4:18).
 
 footnotes:
 ¹ H:110-111; JN1:175-176.
-² Pisqa’
+² Pisqa’ 53.2, in speaking of the future set aside for the Righteous and the Wicked, draws attention to assonances across the scriptural canon that link various notions of the future (‘akharit, ‘akharon) into a coherent thesaurus of redemption and punishment.
 
 
 ###### Sifrei Devarim 53:2
@@ -11159,10 +11159,10 @@ when he was about to die,
 after he had witnessed all the wonders
 that were worked on his behalf.
 This is why it is said:
-“After he attacked Sihon, King of the Amorites . . .”⁴ 1.1 ff. See *Pisqa’* 3.1 for comments relevant to Dt. 1:4. (Dt. 1:4)
+“After he attacked Sihon, King of the Amorites . . .”⁴ (Dt. 1:4)
 
 footnotes:
-⁴ On the theme of death-bed rebukes, see Pisqa’
+⁴ On the theme of death-bed rebukes, see Pisqa’ 1.1 ff. See Pisqa’ 3.1 for comments relevant to Dt. 1:4.
 
 
 ###### Sifrei Devarim 54:3
@@ -11211,14 +11211,14 @@ and it *shall happen* implies *immediately*.
 “When HASHEM your God brings you” (Dt. 11:29)—
 **accept upon yourselves the commandment**
 **stated in this scriptural context,**
-**as a reward for which you shall enter the Land.**⁷ 75.1, 156.1, 170.1, etc.
+**as a reward for which you shall enter the Land.**⁷
 “Which you *are entering* there *to inherit*” (Dt. 11:29)—
 as a reward for *entering* it,
 you shall *inherit* it.
 
 footnotes:
 ⁶ H:112-113; JN1:179-180.
-⁷ This commonplace of rabbinic thought appears often in Sifre, e.g., Pisqa’ot
+⁷ This commonplace of rabbinic thought appears often in Sifre, e.g., Pisqa’ot 75.1, 156.1, 170.1, etc.
 
 
 ###### Sifrei Devarim 55:2
@@ -11322,7 +11322,7 @@ Yet you gain nothing by
 copying that text (Dt. 11:30) as follows:
 “By the terebinths of Moreh, *that is, Shechem*.”
 But we [disciples of sages], however,
-learn [from our own tradition¹³) as the source of exegetical tradition.] that the verse puts
+learn [from our own tradition¹³] that the verse puts
 Mt. Gerizim and Mt. Ebal in Samaritan territory.
 For it is stated:
 “Are they not across the Jordan . . . *by the terebinths of Moreh*” (Dt. 11:30).
@@ -11333,7 +11333,7 @@ And elsewhere He states:
 **mentioned elsewhere (Gn. 12:6) is called Shechem,**
 **so, too, the *terebinths of Moreh***
 **mentioned here (Dt. 11:30)**
-**must refer to Shechem.**¹⁴ 56:1.
+**must refer to Shechem.**¹⁴
 3. R. Eliezer says:
 This does not refer to
 Mt. Gerizim and Mt. Ebal, in Samaritan territory.
@@ -11355,8 +11355,8 @@ and they cannot even see Gilgal
 footnotes:
 ¹¹ Probably a grove of pistachios.
 ¹² // M. Sotah 7:2.
-¹³ RH’s text names analogical reasoning (gezerah shawah
-¹⁴ // M. Sotah 7:2 and Pisqa’
+¹³ RH’s text names analogical reasoning (gezerah shawah) as the source of exegetical tradition.
+¹⁴ // M. Sotah 7:2 and Pisqa’ 56:1.
 ¹⁵ Gilgal is in the Jordan valley.
 
 
@@ -11448,18 +11448,18 @@ footnotes:
 **“All the statutes” (Dt. 11:32)—**
 **rules derived from scriptural hermeneutics (*midrashot*).**
 **“And the rulings” (Dt. 11:32)—**
-**the civil judgments (*dinim*).**¹⁹ par.9:9; Ibid., *‘emor,* per. 9:3; Mechilta Ishmael, *‘amaleq,* par. 2, among the numerous references supplied in F:124, n. 11.
+**the civil judgments (*dinim*).**¹⁹
 **“Which I am placing before you *today*” (Dt. 11:32)—**
 **may they be as precious to you today**
 **as if you accepted them upon yourself**
 **from Mt. Sinai*, this very day*.**
 **May they be as familiar in your mouths**
-**as if you had heard them *this very day***!²⁰ 33.3 for an other version of this theme.
+**as if you had heard them *this very day***!²⁰
 
 footnotes:
 ¹⁸ H:114; JN1:184.
-¹⁹ Cf. Sifra, ‘akharei mot,
-²⁰ Cf. Pisqa’
+¹⁹ Cf. Sifra, ‘akharei mot, par.9:9; Ibid., ‘emor, per. 9:3; Mechilta Ishmael, ‘amaleq, par. 2, among the numerous references supplied in F:124, n. 11.
+²⁰ Cf. Pisqa’ 33.3 for an other version of this theme.
 
 
 
@@ -11514,10 +11514,10 @@ footnotes:
 
 
 **“By performing” (Dt. 12:1)—**
-**the deeds that theTorah requires (*ma`aseh*).**²² 58.1.
+**the deeds that theTorah requires (*ma`aseh*).**²²
 
 footnotes:
-²² See Pisqa’
+²² See Pisqa’ 58.1.
 
 
 ###### Sifrei Devarim 59:5
@@ -11541,7 +11541,7 @@ are observed *only* in the Land?
 The Teaching states:
 “*All* the days in which you live *on* the soil” (Dt. 12:1)—
 **after speaking inclusively,**
-**the verse limits its own application**,²³ 77.3, 221.2, 249
+**the verse limits its own application**,²³
 [so that some commandments
 are performed on *any* “soil.”]2. Look—we learn as much from
 what is said in the same context!
@@ -11563,11 +11563,11 @@ yet which is practiced both in the Land and beyond the Land—
 **R. Eliezer says:**
 **also, the prohibition of the new grain harvest (Lv. 23:11-14)**
 **[until the Barley-Sheaf offering is made**
-**on the second day of Passover]**²⁴ 44.1 *ad* Dt. 11:18. See the annotations there.
+**on the second day of Passover]**²⁴
 
 footnotes:
-²³ This hermeneutical observation is not uncommon in SD, appearing as well at Pisqa’ot
-²⁴ //M. Qid.1:9. The identical passage is cited at Pisqa’
+²³ This hermeneutical observation is not uncommon in SD, appearing as well at Pisqa’ot 77.3, 221.2, 249
+²⁴ //M. Qid.1:9. The identical passage is cited at Pisqa’ 44.1 ad Dt. 11:18. See the annotations there.
 
 
 
@@ -11643,7 +11643,7 @@ The Teaching states:
 **Their gods may be found *upon* the hills,**
 **but the hills are *not* their gods!**
 **So why is the Ashera-tree forbidden?**
-**Because it bears the human imprint;**²⁶ See JN1:188: “Anything that is subject to the power of a human being.” H:115 “Man’s handiwork.”.
+**Because it bears the human imprint;**²⁶
 **and whatever bears the human imprint**
 **is proscribed.**
 **Said R. Akiva:**
@@ -11656,7 +11656,7 @@ The Teaching states:
 **and beneath every leafy tree” (Dt. 12:2).** ²⁷
 
 footnotes:
-²⁶ Heb: tefisat yad.
+²⁶ Heb: tefisat yad. See JN1:188: “Anything that is subject to the power of a human being.” H:115 “Man’s handiwork.”.
 ²⁷ =M. AZ.3:5.
 
 
@@ -11895,7 +11895,7 @@ David acted solely under the guidance (*`al pi*) of a prophet?
 For it is said:
 “And Gad came to David on that day, and told him:
 Go up and erect for HASHEM an altar
-on the threshing floor of Aronah³⁷ Cf. 2Chron. 3:1 below. the Jebusite” (2Sam. 24:18).
+on the threshing floor of Aronah³⁷ the Jebusite” (2Sam. 24:18).
 And He says:
 “Then Solomon began to build an abode for HASHEM in Jerusalem—
 on Mt. Moriah, which had appeared to David, his father—
@@ -11904,7 +11904,7 @@ and which David had prepared on the threshing floor of Arnon the Jebusite” (2C
 footnotes:
 ³⁵ H:117-118; JN1:191-193.
 ³⁶ Literally, “by the mouth/declaration.”
-³⁷ The MT prefers the vocalization as “’arawnh.”
+³⁷ The MT prefers the vocalization as “’arawnh.” Cf. 2Chron. 3:1 below.
 
 
 ###### Sifrei Devarim 62:2
@@ -11937,10 +11937,10 @@ footnotes:
 **They traveled to Yavetz to study Torah,**
 **for it is stated:**
 **“The scribal guilds who dwelled in Yavetz:**
-**the Tirathites, the Shimeathites, the Sucathites; these are the Kenites”** ³⁸ 352.8. F:128, n.7 lists several other early and late parallels to 62.2 . **(1Chron 2:55).**
+**the Tirathites, the Shimeathites, the Sucathites; these are the Kenites”** ³⁸ **(1Chron 2:55).**
 
 footnotes:
-³⁸ //Sifre Nu.,78 and Pisqa’
+³⁸ //Sifre Nu.,78 and Pisqa’ 352.8. F:128, n.7 lists several other early and late parallels to 62.2 .
 
 
 ###### Sifrei Devarim 62:3
@@ -11959,7 +11959,7 @@ Another word:
 **the funding must come**
 **from *all* your tribes,**
 **but the land for the Chosen Abode**
-**will come from *one***³⁹ **tribe.**⁴⁰ 70.2. See the rendering of ARNA.35 in H:422, n.6
+**will come from *one***³⁹ **tribe.**⁴⁰
 Another word:
 “From *one* of your tribes” (Dt. 12:14)—
 this refers to the Dwelling at Shiloh (e.g., 1Sam3:19-4:1);
@@ -11979,7 +11979,7 @@ this refers to the Chosen Abode in Jerusalem.3. **Indeed, He says:**
 
 footnotes:
 ³⁹ I.e,, Benjamin (Jer. 1:1-3; Jud. 21:15-25).
-⁴⁰ //ARNA:35. Cf. Pisqa’
+⁴⁰ //ARNA:35. Cf. Pisqa’ 70.2. See the rendering of ARNA.35 in H:422, n.6
 ⁴¹ //Sifre Nu., 42.
 
 
@@ -12079,10 +12079,10 @@ only an offering appropriate to that Pilgrimage
 **which you give to HASHEM” (Lv. 23:38)—**
 **this includes offerings of birds (`*ofot*) and grain (*menakhot*),**
 **permitting offerings from all of these categories**
-**to be brought during the Pilgrimage Festival.**⁴⁴. par.12:10.
+**to be brought during the Pilgrimage Festival.**⁴⁴
 
 footnotes:
-⁴⁴ // Sifra, ‘emor
+⁴⁴ // Sifra, ‘emor. par.12:10.
 
 
 ###### Sifrei Devarim 63:3
@@ -12146,7 +12146,7 @@ it already so establishes them (Nu. 29:39)!
 **if one Pilgrimage passes,**
 **and he has *not* brought the offering—**
 **he has transgressed the proscription**
-**“do not delay!”**⁴⁵ payment of the Tithe (Ex. 22:28) or of a vow (Dt. 23:22).
+**“do not delay!”**⁴⁵
 **The Teaching states:**
 **“These shall you prepare for HASHEM at your *Occasions*” (Nu. 29:39).**
 **Indeed, one does not transgress “do not delay!”**
@@ -12154,7 +12154,7 @@ it already so establishes them (Nu. 29:39)!
 **have passed him by**.⁴⁶
 
 footnotes:
-⁴⁵ Viz.,
+⁴⁵ Viz., payment of the Tithe (Ex. 22:28) or of a vow (Dt. 23:22).
 ⁴⁶ // Sifre Nu, 152.
 
 
@@ -12196,10 +12196,10 @@ and the communal Communion-offering.
 **R. Akiva says:**
 **This verse speaks of two distinct Tithes.**
 **one is the Tithe of grain,**
-**and the other is the Tithe of cattle**.⁴⁷, per. 13:6. Cf, *Pisqa’* 63.3.
+**and the other is the Tithe of cattle**.⁴⁷
 
 footnotes:
-⁴⁷ //T. Bech. 7:1, Sifra, bekhuqotai
+⁴⁷ //T. Bech. 7:1, Sifra, bekhuqotai, per. 13:6. Cf, Pisqa’ 63.3.
 
 
 ###### Sifrei Devarim 63:9
@@ -12210,13 +12210,13 @@ footnotes:
 **וּתְרוּמַת יֶדְכֶם** – אֵלּוּ הַבִּכּוּרִים, כְּעִנְיָן שֶׁנֶּאֱמַר (דברים כו ד): ״וְלָקַח הַכֹּהֵן הַטֶּנֶא מִיָּדֶךָ״.
 
 
-“And your Threshing-floor-offering”⁴⁸; literally “the offering of your hand.” (See also, Dt. 12:17) Commonly rendered in English as “heave-offering,” the offering usually is considered to be “offered up” (*tarimu* : Nu. 18:28) to priests as a gift “from the threshing floor” (Nu. 18:27) in return for their service in the Dwelling. Hence the term “Threshing-floor-offering” serves in most instances to describe the nature of this gift (*terumah* or *terumah gedolah,* in rabbinic terminology). In the present passage, Akiba insists that *terumat yedchem* applies as well to the First-fruits offering that is subject to the ceremony described at Dt. 26:1-19. The material her at *Pisqa’* 63.3 is reproduced with slight changes at 68.1 below. (Dt. 12:6)—
+“And your Threshing-floor-offering”⁴⁸ (Dt. 12:6)—
 this is the First-fruits-offering (*bikurim*).
 This accords with what is said:
 “And the priest shall take the basket from your hands” (Dt. 26:4).
 
 footnotes:
-⁴⁸ Heb: terumat yedchem
+⁴⁸ Heb: terumat yedchem; literally “the offering of your hand.” (See also, Dt. 12:17) Commonly rendered in English as “heave-offering,” the offering usually is considered to be “offered up” (tarimu : Nu. 18:28) to priests as a gift “from the threshing floor” (Nu. 18:27) in return for their service in the Dwelling. Hence the term “Threshing-floor-offering” serves in most instances to describe the nature of this gift (terumah or terumah gedolah, in rabbinic terminology). In the present passage, Akiba insists that terumat yedchem applies as well to the First-fruits offering that is subject to the ceremony described at Dt. 26:1-19. The material her at Pisqa’ 63.3 is reproduced with slight changes at 68.1 below.
 
 
 ###### Sifrei Devarim 63:10
@@ -12278,12 +12278,12 @@ footnotes:
 and *rejoicing* is mentioned elsewhere (viz., Dt. 27:7).
 Just as the rejoicing mentioned elsewhere is
 [aroused by eating]
-the Communion-offering (*shelamim*),⁵¹). Since the offering is normally eaten “before HASHEM” by those who offer it, I translate the term on the basis of its sacrificial function.
+the Communion-offering (*shelamim*),⁵¹
 so, too, the *rejoicing* mentioned here is
 [aroused by eating] the Communion-offering.
 
 footnotes:
-⁵¹ Often translated as “Peace Offering” on the basis of etymology (sh-l-m
+⁵¹ Often translated as “Peace Offering” on the basis of etymology (sh-l-m). Since the offering is normally eaten “before HASHEM” by those who offer it, I translate the term on the basis of its sacrificial function.
 
 
 ###### Sifrei Devarim 64:3
@@ -12442,12 +12442,12 @@ footnotes:
 
 
 3. R. Shimon says:
-*Today* we offer Purification-offerings⁵⁶ often translated as “Sin-offering.” I translate according to the function of the offering, which is purgative. and Guilt-offerings,
+*Today* we offer Purification-offerings⁵⁶ and Guilt-offerings,
 but once we enter the Land,⁵⁷
 we will not offer Purification-offerings or Guilt-offerings.
 
 footnotes:
-⁵⁶ Heb: khata’at,
+⁵⁶ Heb: khata’at, often translated as “Sin-offering.” I translate according to the function of the offering, which is purgative.
 ⁵⁷ That is, before the building of the Dwelling. Thus Pardo ad loc.
 
 
@@ -12492,24 +12492,8 @@ footnotes:
 **[for *refuge* clearly refers to Jerusalem,**
 **while, *inheritance* refers to Shiloh]!**⁵⁹
 
-*And “inheritance?” This is Jerusalem,*
-
-*As it is said: (Dt. 12:9) . . :*
-
-*Words of R. Judah*
-
-*R.. Shimon says:*
-
-*“Inheritance”—this is Shiloh;*
-
-*“refuge”—this is Jerusalem,*
-
-*As it is said: (Ps. 132;14).*
-
-Compare *Pisqa’* 1.28 on the epithet, “refuge” applied to Jerusalem. See also H:423, n.2 (66).
-
 footnotes:
-⁵⁹ //T. Zev.13:20. The toseftan parallel offers a smoother reading of the dispute between R. Judah and R. Shimon over the epithets applicable to Shilo and Jerusalem:What is represented by “refuge?” This is Shiloh.
+⁵⁹ //T. Zev.13:20. The toseftan parallel offers a smoother reading of the dispute between R. Judah and R. Shimon over the epithets applicable to Shilo and Jerusalem:  What is represented by “refuge?” This is Shiloh.  And “inheritance?” This is Jerusalem,  As it is said: (Dt. 12:9) . . :  Words of R. Judah  R.. Shimon says:  “Inheritance”—this is Shiloh;  “refuge”—this is Jerusalem,  As it is said: (Ps. 132;14).  Compare Pisqa’ 1.28 on the epithet, “refuge” applied to Jerusalem. See also H:423, n.2 (66).
 
 
 
@@ -12639,10 +12623,10 @@ footnotes:
 **R. Akiva says:**
 **This verse speaks of two distinct Tithes.**
 **One is the Tithe of grain,**
-**and the other is the Tithe of cattle**.⁶⁶ 63.3.
+**and the other is the Tithe of cattle**.⁶⁶
 
 footnotes:
-⁶⁶ //T. Bech. 7:1. Seer Pisqa’
+⁶⁶ //T. Bech. 7:1. Seer Pisqa’ 63.3.
 
 
 ###### Sifrei Devarim 68:3
@@ -12653,11 +12637,11 @@ footnotes:
 **וּתְרוּמַת יֶדְכֶם** – אֵלּוּ הַבִּכּוּרִים.
 
 
-“And your Threshing-floor-offering”⁶⁷ 63.3 regarding the translation of *terumat yedchem.* (Dt. 12:11)—
+“And your Threshing-floor-offering”⁶⁷ (Dt. 12:11)—
 this is the First-fruits-offering (*bikurim*).
 
 footnotes:
-⁶⁷ See note at Pisqa’
+⁶⁷ See note at Pisqa’ 63.3 regarding the translation of terumat yedchem.
 
 
 ###### Sifrei Devarim 68:4
@@ -12773,17 +12757,17 @@ Lesser-Holy offerings].
 
 
 **“And the *Levite* who is *within your gates*” (Dt. 12:12).**
-**Anywhere you find this Levite**⁷⁰ 108.1.
+**Anywhere you find this Levite**⁷⁰
 **the instruction is: Give him his portion,**
 **[the First-tithe (*ma`aser ri’shon*)].**
 **If he can’t survive on his portion,**
 **then sustain him from the Pauper’s-tithe (*ma`aser `oni;* Dt. 14:28-29).**
 **If he can’t survive on the Pauper’s-tithe,**
-**then sustain him from Communion-offerings (*shelamim*).**⁷¹ 74.2.
+**then sustain him from Communion-offerings (*shelamim*).**⁷¹
 
 footnotes:
-⁷⁰ viz., Dt. 12:12, 12:18, 14:27, 14:29. See also Pisqa’
-⁷¹ Cf. Pisqa’
+⁷⁰ viz., Dt. 12:12, 12:18, 14:27, 14:29. See also Pisqa’ 108.1.
+⁷¹ Cf. Pisqa’ 74.2.
 
 
 
@@ -12857,10 +12841,10 @@ offered them up on Mt. Carmel.
 **the funding must come**
 **from all your tribes,**
 **but the land for the Chosen Abode**
-**will come from one tribe.**⁷⁴ 62.2.
+**will come from one tribe.**⁷⁴
 
 footnotes:
-⁷⁴ =ARNA:35. Cf. Pisqa’
+⁷⁴ =ARNA:35. Cf. Pisqa’ 62.2.
 
 
 ###### Sifrei Devarim 70:5
@@ -13048,10 +13032,10 @@ You can frame this deductively:
 **so, too, *in all your gates*, which appears here (Dt. 12:15)**
 **specifies that the consecrated animal**
 **is slaughtered for common meat**
-**only on account of a permanent blemish**!⁷⁸ 124.2.
+**only on account of a permanent blemish**!⁷⁸
 
 footnotes:
-⁷⁸ See also Pisqa’
+⁷⁸ See also Pisqa’ 124.2.
 
 
 ###### Sifrei Devarim 71:7
@@ -13161,7 +13145,7 @@ The Teaching states:
 4. R. Shimon says:
 is it possible to say that
 just as the Torah requires a partition separating
-Most-Holy-offerings⁸¹ E.g., Holocaust-offerings and Purification-offerings. from Lesser-Holy-offerings⁸² E.g., Communion-offerings and Tithes.
+Most-Holy-offerings⁸¹ from Lesser-Holy-offerings⁸²
 when they are both unblemished,
 so, too, the Torah requires a partition separating
 Most-Holy-offerings from Lesser-Holy-offerings
@@ -13176,8 +13160,8 @@ separating Most-Holy offerings and Lesser-Holy offerings
 when each is blemished.
 
 footnotes:
-⁸¹ Heb: qodshei qodashim.
-⁸² Heb: qodashim qalim.
+⁸¹ Heb: qodshei qodashim. E.g., Holocaust-offerings and Purification-offerings.
+⁸² Heb: qodashim qalim. E.g., Communion-offerings and Tithes.
 
 
 ###### Sifrei Devarim 71:13
@@ -13198,10 +13182,10 @@ footnotes:
 **“*However*—the blood shall you *not eat*” (Dt. 12:16)—**
 **[the restrictive clause implies that]**
 **there is one proscription regarding this blood,**
-**but not two proscriptions.**⁸³ per.20:7
+**but not two proscriptions.**⁸³
 
 footnotes:
-⁸³ Sifra, nedavah,
+⁸³ Sifra, nedavah, per.20:7
 
 
 ###### Sifrei Devarim 71:14
@@ -13398,10 +13382,10 @@ footnotes:
 4. R. Shimon says:
 this verse comes only to require a partition
 between some Holy offerings (*qodashim*)
-and other Holy offerings as follows:⁹⁰ 71.4
+and other Holy offerings as follows:⁹⁰
 
 footnotes:
-⁹⁰ Cf. Pisqa’
+⁹⁰ Cf. Pisqa’ 71.4
 
 
 ###### Sifrei Devarim 72:9
@@ -13457,8 +13441,8 @@ For this is a logical inference
 from the case of Second-tithe.
 Just as Second-tithe,
 for which one is not held liable,
-when offering it without proper intention (*pigul*)⁹³ (“offensive”) sacrificial meat that has remained uneaten ‘till the third day.” In rabbinic sacrificial theory the term is re-interpreted to refer to an improper intention, formed in the mind of the sacrificer while slaughtering an animal or conveying its blood to the altar for sprinkling, to eat the meat beyond the time allotted for the meat’s disposition. The penalty for intentionally eating *pigul* is divine excision (M. Zev.2:1-3; M. Ker. 1:1).,
-or for eating it as left-overs (*notar*),⁹⁴ (“left-overs”) results when the intention had *not* been improper and the animal’s blood had been sprinkled upon the altar, but part of it remained after the proper time for eating it hads passed. Meat in the status of *notar* may not be eaten, *but the offering is considered to achieve atonement.*. Thereafter, one who eats the leftovers is liable to the punishment of excision (M. Ker.1:1).
+when offering it without proper intention (*pigul*)⁹³,
+or for eating it as left-overs (*notar*),⁹⁴
 or for eating it while unclean (*tam’ei*),
 yet one who consumes it beyond
 the wall of Jerusalem
@@ -13480,8 +13464,8 @@ transgresses a proscription.
 
 footnotes:
 ⁹² e.g., Lv. 22:29
-⁹³ Lv. 19:5-8 defines as pigul
-⁹⁴ By contrast to pigul, notar
+⁹³ Lv. 19:5-8 defines as pigul (“offensive”) sacrificial meat that has remained uneaten ‘till the third day.” In rabbinic sacrificial theory the term is re-interpreted to refer to an improper intention, formed in the mind of the sacrificer while slaughtering an animal or conveying its blood to the altar for sprinkling, to eat the meat beyond the time allotted for the meat’s disposition. The penalty for intentionally eating pigul is divine excision (M. Zev.2:1-3; M. Ker. 1:1).
+⁹⁴ By contrast to pigul, notar (“left-overs”) results when the intention had not been improper and the animal’s blood had been sprinkled upon the altar, but part of it remained after the proper time for eating it hads passed. Meat in the status of notar may not be eaten, but the offering is considered to achieve atonement.. Thereafter, one who eats the leftovers is liable to the punishment of excision (M. Ker.1:1).
 
 
 ###### Sifrei Devarim 72:11
@@ -13564,11 +13548,11 @@ should transgress a proscription?
 Therefore, [the verse must have some other application]!
 The verse is coming only to teach us that
 one who consumes a Purification-offering or a Guilt-offering
-beyond the curtains⁹⁶ In the wilderness Dwelling these curtains demarcated a space within which Most-Holy offerings could be eaten (Lv. 6:9 and 7:6). In the later Holy Shrine, the area of the Courtyard, within the compound, marked off the permissible space for eating Most-Holy offerings (M. Zev. 14:4-8). transgresses a proscription.
+beyond the curtains⁹⁶ transgresses a proscription.
 
 footnotes:
 ⁹⁵ H:125-127; JN1:211.
-⁹⁶ Hebrew: khutz laqela`im.
+⁹⁶ Hebrew: khutz laqela`im. In the wilderness Dwelling these curtains demarcated a space within which Most-Holy offerings could be eaten (Lv. 6:9 and 7:6). In the later Holy Shrine, the area of the Courtyard, within the compound, marked off the permissible space for eating Most-Holy offerings (M. Zev. 14:4-8).
 
 
 
@@ -13682,10 +13666,10 @@ namely, in Jerusalem.
 **from the Pauper’s tithe.**
 **If he can’t survive on the Pauper’s tithe,**
 **then supplement his portion**
-**from Communion-offerings.**⁹⁸ 69.1.
+**from Communion-offerings.**⁹⁸
 
 footnotes:
-⁹⁸ Cf. Pisqa’
+⁹⁸ Cf. Pisqa’ 69.1.
 
 
 ###### Sifrei Devarim 74:6
@@ -13752,12 +13736,12 @@ but not in the Exile.
 1. “When HASHEM your God will expand your border” (Dt. 12:20)—
 **perform the commandment**
 **stated in this scriptural context,**
-**in reward for which,**¹⁰⁰ 55.1
+**in reward for which,**¹⁰⁰
 **“HASHEM your God will expand your border . . . as He promised you” (Dt. 12:20)—**
 
 footnotes:
 ⁹⁹ H:128-130;JN1:214-217.
-¹⁰⁰ Cf. Pisqa’
+¹⁰⁰ Cf. Pisqa’ 55.1
 
 
 ###### Sifrei Devarim 75:2
@@ -13776,10 +13760,10 @@ footnotes:
 **[to Abraham’s descendants (e.g., Gn. 12:7)].**
 **What territorial expansion did He promise you?**
 **“From the eastern border to the Sea—**
-**Dan, one portion . . .” (Ezek. 48:1-9)**¹⁰¹, 18.
+**Dan, one portion . . .” (Ezek. 48:1-9)**¹⁰¹
 
 footnotes:
-¹⁰¹ Mechilta Ishmael, paskha’
+¹⁰¹ Mechilta Ishmael, paskha’, 18.
 
 
 ###### Sifrei Devarim 75:3
@@ -13894,7 +13878,7 @@ The Teaching states:
 **unblemished animals may be slaughtered for common meat.**
 **On what basis do I include blemished animals?**
 **The Teaching states:**
-**“Then he shall slaughter *it* at the entrance to the Tent of Encounter”**¹⁰³ Usually translated as “Tent of Meeting.” **(Lv. 3:2).**
+**“Then he shall slaughter *it* at the entrance to the Tent of Encounter”**¹⁰³ **(Lv. 3:2).**
 **I might infer only that**
 **even wild animals or fowl may be slaughtered**
 **at the entrance to the Tent of Encounter.**
@@ -13904,11 +13888,11 @@ The Teaching states:
 **[a *suitable* animal may be slaughtered]**
 **at the entrance to the Tent of Encounter,**
 **but no wild animal or fowl**
-**[may be slaughtered] at the entrance to the Tent of Encounter.**¹⁰⁴ per. 17:7-9.
+**[may be slaughtered] at the entrance to the Tent of Encounter.**¹⁰⁴
 
 footnotes:
-¹⁰³ Heb: ‘ohel mo`ed.
-¹⁰⁴ //Sifra, nedavah,
+¹⁰³ Heb: ‘ohel mo`ed. Usually translated as “Tent of Meeting.”
+¹⁰⁴ //Sifra, nedavah, per. 17:7-9.
 
 
 ###### Sifrei Devarim 75:9
@@ -14067,10 +14051,10 @@ and then turns out
 to be instructed [by us]!¹⁰⁶
 Just as a domesticated animal
 [is made fit to eat] by the slaughtering rite,
-so, too, is a wild animal [made fit] by the rite.¹⁰⁷ us about the similarity of the slaughtering rite regarding domestic and wild animals. It is then instructed *by us* such that the slaughter of fowl is ascribed to scribal tradition alone, without scriptural foundation.
+so, too, is a wild animal [made fit] by the rite.¹⁰⁷
 But, as for fowl,
 [the requirement to slaughter them]
-derives only from scribal tradition.¹⁰⁸) are recognized in rabbinic historiography as an early tradition of post-Mosaic oral instruction. See, e.g., M. Toh.4:11.
+derives only from scribal tradition.¹⁰⁸
 Rabbi says:
 “As I have *commanded you*” (*tziwiticha;* Dt. 12:21).
 This [use of the singular *you*] indicates that
@@ -14083,8 +14067,8 @@ to sever the windpipe and the gullet [as follows]:
 
 footnotes:
 ¹⁰⁶ Cf. translations of H:130 and JN1:216, both of which I draw upon. I do not see how the parallel at B. Hul. 28a, or the emendations proposed by RH and Pardo, appreciably illumines the point attributed by Sifre to R. Eleazar haQapar.
-¹⁰⁷ Thus the verse first instructs
-¹⁰⁸ “Words of scribes” (divrei sofrim
+¹⁰⁷ Thus the verse first instructs us about the similarity of the slaughtering rite regarding domestic and wild animals. It is then instructed by us such that the slaughter of fowl is ascribed to scribal tradition alone, without scriptural foundation.
+¹⁰⁸ “Words of scribes” (divrei sofrim) are recognized in rabbinic historiography as an early tradition of post-Mosaic oral instruction. See, e.g., M. Toh.4:11.
 ¹⁰⁹ Cf. M. Hul.2:1
 
 
@@ -14354,12 +14338,12 @@ until the [he] brings [the offerings] to the Chosen Abode.2. **R. Judah says:**
 **[If consecrated offerings from beyond the land**
 **suffer a blemish or become lost],**
 **he is held liable for replacing them**
-**until reaching the Uncovered Well.**¹¹⁷ referring to a reservoir in the Court of the Abode. H:132, followed by JN1:221, renders “Cistern of the Diaspora.” Albeck (commentary on M. Mid.5:4 and M. Eruv.10:14), argues that the name refers to the water wheel, (*galgal*) that lifted water from the well. See also F:142. n.18. who follows Ish-Shalom *ad loc.* in anchoring the term in Josh. 15:19’s reference to “a spring of water” (*gulot mayim*).
+**until reaching the Uncovered Well.**¹¹⁷
 **From the Uncovered Well and onward**
 **he is not held liable for replacing them.**¹¹⁸
 
 footnotes:
-¹¹⁷ Hebrew: be’er/bor hagolah,
+¹¹⁷ Hebrew: be’er/bor hagolah, referring to a reservoir in the Court of the Abode. H:132, followed by JN1:221, renders “Cistern of the Diaspora.” Albeck (commentary on M. Mid.5:4 and M. Eruv.10:14), argues that the name refers to the water wheel, (galgal) that lifted water from the well. See also F:142. n.18. who follows Ish-Shalom ad loc. in anchoring the term in Josh. 15:19’s reference to “a spring of water” (gulot mayim).
 ¹¹⁸ =T. Bik.1:5.
 
 
@@ -14418,15 +14402,15 @@ it offers a restriction
 [Therefore,] **I can include**
 **the Purification-offering and the Guilt-offering.**
 **For, [if disqualified by a blemish**],
-**they have a remedy**¹¹⁹; literally “a livelihood.” In this context the blemished animals are spared a slow death by starvation, since they can be redeemed and slaughtered for food. **where they live.**¹²⁰
+**they have a remedy**¹¹⁹ **where they live.**¹²⁰
 **But I can exclude the Firstling and the Cattle-tithe,**
 **for, [if disqualified by a blemish],**
-**their remedy is available anywhere.**¹²¹ 77) and F:143, ns. 3 and 5.
+**their remedy is available anywhere.**¹²¹
 
 footnotes:
-¹¹⁹ Heb: parnasah
+¹¹⁹ Heb: parnasah; literally “a livelihood.” In this context the blemished animals are spared a slow death by starvation, since they can be redeemed and slaughtered for food.
 ¹²⁰ That is, in the Land, where alone, they can be slaughtered as common food, after being replaced by another animal destined for the altar.
-¹²¹ //M. Tem.3:5. See also T. Men.9:1. Even beyond the Land, the blemished Firstling and Cattle-tithe may be slaughtered for common meat. See comments of H:427, n.4 (Pisqa’
+¹²¹ //M. Tem.3:5. See also T. Men.9:1. Even beyond the Land, the blemished Firstling and Cattle-tithe may be slaughtered for common meat. See comments of H:427, n.4 (Pisqa’ 77) and F:143, ns. 3 and 5.
 
 
 ###### Sifrei Devarim 77:6
@@ -14499,14 +14483,14 @@ footnotes:
 **[Shimon] b. Azzai says**:
 **Is it possible to say that**
 **the Cattle-tithe should be offered**
-**from the inheritance of an fatherless?**¹²³, 18.
+**from the inheritance of an fatherless?**¹²³
 The Teaching states:
 “*But*” (Dt. 12:26)—
 [the exclusionary clause indicating that the estate of fatherlesss
 is not attached to pay the Cattle-tithe].
 
 footnotes:
-¹²³ Cf. Mechilta Ishmael, piskha’
+¹²³ Cf. Mechilta Ishmael, piskha’, 18.
 
 
 
@@ -14553,11 +14537,11 @@ R. Eliezer says:
 **just as blood must be flung**
 **[on the side of the altar],**
 **so, too, the meat must be flung**
-**[on the altar itself].**¹²⁷ par.4:12.
+**[on the altar itself].**¹²⁷
 
 footnotes:
 ¹²⁶ // T. Zev.4:1.
-¹²⁷ Cf. Sifra, nedavah,
+¹²⁷ Cf. Sifra, nedavah, par.4:12.
 
 
 ###### Sifrei Devarim 78:3
@@ -14616,10 +14600,10 @@ The Teaching states:
 **let them be offered;**
 **if they are separated,**
 **even if they are on top of the altar,**
-**they must be taken down.**¹²⁹ per.6:9.
+**they must be taken down.**¹²⁹
 
 footnotes:
-¹²⁹ Cf. Sifra, nedavah,
+¹²⁹ Cf. Sifra, nedavah, per.6:9.
 
 
 ###### Sifrei Devarim 78:6
@@ -14738,13 +14722,13 @@ you’ll eventually hear much.
 **If you’ve preserved only a little,**
 **you’ll eventually preserve much.**
 **If you’ve preserved what you’ve heard,**
-**you’ll eventually preserve what you haven’t heard.**¹³³, 1. Cf. *Pisqa’* 96.3
+**you’ll eventually preserve what you haven’t heard.**¹³³
 Preserve what is at hand [to do],
 and eventually you’ll learn [more to do] for the future.
 
 footnotes:
 ¹³² H:133-134; JN1:226
-¹³³ Mechilta Ishmael, vayass`a
+¹³³ Mechilta Ishmael, vayass`a, 1. Cf. Pisqa’ 96.3
 
 
 ###### Sifrei Devarim 79:2
@@ -14774,10 +14758,10 @@ footnotes:
 
 2. “*Preserve and hear*” (Dt. 12:28)—
 whatever is not heard in the oral-performative tradition,
-has no bearing upon behavior.¹³⁵) comprehends all meaningful action (*ma`aseh*).
+has no bearing upon behavior.¹³⁵
 
 footnotes:
-¹³⁵ For the tradition (mishnah
+¹³⁵ For the tradition (mishnah) comprehends all meaningful action (ma`aseh).
 
 
 ###### Sifrei Devarim 79:4
@@ -14791,10 +14775,10 @@ footnotes:
 “*All* these things which I am commanding you” (Dt. 12:28)—
 **so that the simplest commandment**
 **shall be as dear to you**
-**as the most arduous commandment.**¹³⁶ 82.1 .
+**as the most arduous commandment.**¹³⁶
 
 footnotes:
-¹³⁶ // M. Avot 2:1 and Pisqa’
+¹³⁶ // M. Avot 2:1 and Pisqa’ 82.1 .
 
 
 ###### Sifrei Devarim 79:5
@@ -14836,12 +14820,12 @@ footnotes:
 1. “When HASHEM your God cuts down the nations” (Dt. 12:29)—
 **accept upon yourselves**
 **the commandment stated in this context,**
-**in reward for which**¹⁴⁰ 55.1. 263.2
+**in reward for which**¹⁴⁰
 “HASHEM your God cuts down the nations
 
 footnotes:
 ¹³⁹ H:134-135; JN1:227.
-¹⁴⁰ This common-place appears also at Pisqa’
+¹⁴⁰ This common-place appears also at Pisqa’ 55.1. 263.2
 
 
 ###### Sifrei Devarim 80:2
@@ -15082,11 +15066,11 @@ And the dog ate him!
 1. “*Each* word that I command you, be on guard to perform it” (Dt. 13:1)—
 **so that the simplest commandment**
 **shall be as dear to you**
-**as the most arduous commandment**.¹⁴⁸ 79.2.
+**as the most arduous commandment**.¹⁴⁸
 
 footnotes:
 ¹⁴⁷ H:136; JN1:230.
-¹⁴⁸ //M. Avot 2:1 and Pisqa’
+¹⁴⁸ //M. Avot 2:1 and Pisqa’ 79.2.
 
 
 ###### Sifrei Devarim 82:2
@@ -15429,10 +15413,10 @@ you should stand in *awe* of Him.
 “And His commandments” (Dt. 13:5)—
 these are the prescriptions.
 “Shall you preserve” (Dt. 13:5)—
-by identifying [and avoiding] the proscriptions.¹⁵⁹ 85, n.1.
+by identifying [and avoiding] the proscriptions.¹⁵⁹
 
 footnotes:
-¹⁵⁹ On the textual basis of this translation, see F:150, n.5 and H:428, Pisqa’
+¹⁵⁹ On the textual basis of this translation, see F:150, n.5 and H:428, Pisqa’ 85, n.1.
 
 
 ###### Sifrei Devarim 85:4
@@ -15503,11 +15487,11 @@ footnotes:
 
 
 “Or *that* dreamer of dreams” (Dt. 13:6)—
-excluding one who was *deluded* ¹⁶¹; root: *t-`-h*, “to wander,” “be lost” or “mistaken.”
+excluding one who was *deluded* ¹⁶¹
 [by his dreams].
 
 footnotes:
-¹⁶¹ Heb: mut`ah
+¹⁶¹ Heb: mut`ah; root: t-`-h, “to wander,” “be lost” or “mistaken.”
 
 
 ###### Sifrei Devarim 86:3
@@ -15545,10 +15529,10 @@ footnotes:
 **even were His only claim upon you**
 **that He *brought you forth***
 **from the land of Egypt—**
-**it would be quite enough!** ¹⁶³ 90.2
+**it would be quite enough!** ¹⁶³
 
 footnotes:
-¹⁶³ Cf. Pisqa’
+¹⁶³ Cf. Pisqa’ 90.2
 
 
 ###### Sifrei Devarim 86:5
@@ -15575,7 +15559,7 @@ it would be quite enough!
 
 
 “To *lead* you to *stray* from the path” (Dt. 13:6).
-*Leading astray*¹⁶⁴; root: *n-d-kh,* “impelled,*”* “banished.” “exiled.” is mentioned here,
+*Leading astray*¹⁶⁴ is mentioned here,
 and *leading astray* is mentioned further on (Dt. 13:11).
 Just as the *leading astray* mentioned further on
 [is punished] by stoning,
@@ -15585,7 +15569,7 @@ R. Shimon says:
 This one’s execution must be by strangulation.
 
 footnotes:
-¹⁶⁴ Heb: hadakhah
+¹⁶⁴ Heb: hadakhah; root: n-d-kh, “impelled,” “banished.” “exiled.”
 
 
 ###### Sifrei Devarim 86:7
@@ -15638,10 +15622,10 @@ footnotes:
 
 
 “And you must expunge this evil from among you “(Dt. 13:6)—
-**expunge the evil-doer from Israel**.¹⁶⁶ 151, 155, 187, 272, etc.
+**expunge the evil-doer from Israel**.¹⁶⁶
 
 footnotes:
-¹⁶⁶ This exegetical intensification of “expunging” appears throughout Sifre. Cf. Pisqa’ot
+¹⁶⁶ This exegetical intensification of “expunging” appears throughout Sifre. Cf. Pisqa’ot 151, 155, 187, 272, etc.
 
 
 
@@ -15659,7 +15643,7 @@ footnotes:
 1. “If your brother, your mother’s son
 —or your son or your daughter, or the wife of your bosom, or the kinsman dear to you—
 secretly *tempts* you, saying:” (Dt. 13:7).
-The term *temptation*¹⁶⁸ root: *s-w-t,* “allure,” “instigate.” suggests
+The term *temptation*¹⁶⁸ suggests
 [that the victim was]
 already corrupted.
 This view accords with what is said:
@@ -15668,7 +15652,7 @@ in the eyes of HASHEM, and who was then *tempted* by his wife, Jezebel” (1Ki. 
 
 footnotes:
 ¹⁶⁷ H:138-139; JN1:238-239.
-¹⁶⁸ Heb: hasatah;
+¹⁶⁸ Heb: hasatah; root: s-w-t, “allure,” “instigate.”
 
 
 ###### Sifrei Devarim 87:2
@@ -15680,14 +15664,14 @@ footnotes:
 
 
 Others say:
-the term *temptation* suggest [that the victim was] provoked,¹⁶⁹: root: *g-r-y,* “instigation,’ ‘provocation”.
+the term *temptation* suggest [that the victim was] provoked,¹⁶⁹
 for it is stated:
 “And now, may my Lord King listen to the words of his servant—
 if HASHEM has *tempted* you against me,
 let Him be appeased by an offering” (1Sam. 26:19).
 
 footnotes:
-¹⁶⁹ Heb: geirui
+¹⁶⁹ Heb: geirui: root: g-r-y, “instigation,’ ‘provocation”.
 
 
 ###### Sifrei Devarim 87:3
@@ -15992,10 +15976,10 @@ you have no right to be silent.
 **they may continue to seek incriminating evidence?**
 **The Teaching states:**
 **“You must surely execute him” (Dt. 13:10)—**
-**[even if the evidence turns up long after the verdict].**¹⁷² 20.
+**[even if the evidence turns up long after the verdict].**¹⁷²
 
 footnotes:
-¹⁷² //Mechilta Ishmael kaspa,
+¹⁷² //Mechilta Ishmael kaspa, 20.
 
 
 ###### Sifrei Devarim 89:8
@@ -16077,10 +16061,10 @@ is punished by stoning.
 “To lead you astray from HASHEM your God, Who brought you out of the land of Egypt” (Dt. 13:11)—
 **even were His only claim upon you**
 **that He brought out of the land of Egypt,**
-**it would be quite enough!**¹⁷⁵ 86.2
+**it would be quite enough!**¹⁷⁵
 
 footnotes:
-¹⁷⁵ Pisqa’
+¹⁷⁵ Pisqa’ 86.2
 
 
 
@@ -16298,10 +16282,10 @@ footnotes:
 **“Some rebellious (*bli`al*) men” (Dt. 13:14)—**
 **without any restraint (*bli `ol*).**
 **that is, people who have**
-**thrown off the yoke of the All-Present**.¹⁸⁴ 117.1.
+**thrown off the yoke of the All-Present**.¹⁸⁴
 
 footnotes:
-¹⁸⁴ Cf. Pisqa’
+¹⁸⁴ Cf. Pisqa’ 117.1.
 
 
 ###### Sifrei Devarim 93:3
@@ -16362,10 +16346,10 @@ Inferring from what is stated elsewhere:
 and *diligently* occurs elsewhere (Dt. 17:4),
 permitting an analogical inference.
 It teaches that
-**we probe a witness with seven**¹⁸⁷ quoted at Y. San. 5:1, 22c the total of seven is arrived at by adding the procedures enumerated at Dt. 13:15: seek out, investigate, inquire, diligently, true, well-founded, the matter. **investigations.**¹⁸⁸
+**we probe a witness with seven**¹⁸⁷ **investigations.**¹⁸⁸
 
 footnotes:
-¹⁸⁷ According to a baraita
+¹⁸⁷ According to a baraita quoted at Y. San. 5:1, 22c the total of seven is arrived at by adding the procedures enumerated at Dt. 13:15: seek out, investigate, inquire, diligently, true, well-founded, the matter.
 ¹⁸⁸ //M.San.5:1.These investigations concern the date and circumstances of the crime: The witness must be able to identify the sabbatical cycle within the Jubilee, the year of the seven-year cycle, the month, the day of the month, the day of the week, the time of day, and the place.
 
 
@@ -16427,10 +16411,10 @@ footnotes:
 
 
 **“That this abomination was done among *you*” (Dt. 13:15)—**
-**including the participation of converts and freed [Hebrew] slaves.**¹⁸⁹ 149.1
+**including the participation of converts and freed [Hebrew] slaves.**¹⁸⁹
 
 footnotes:
-¹⁸⁹ Cf. Pisqa’
+¹⁸⁹ Cf. Pisqa’ 149.1
 
 
 
@@ -16814,10 +16798,10 @@ all this because of the merit of your ancestors!
 3. “For you will *hear* the voice of HASHEM your God” (Dt. 13:19).
 On this basis they taught:
 **If a person begins by hearing only a little [Torah],**
-**he’ll eventually hear much**.²⁰⁷ 79.1
+**he’ll eventually hear much**.²⁰⁷
 
 footnotes:
-²⁰⁷ Cf. Pisqa’
+²⁰⁷ Cf. Pisqa’ 79.1
 
 
 ###### Sifrei Devarim 96:7
@@ -16831,10 +16815,10 @@ footnotes:
 “By observing *all* His commandments, which I am commanding you this day” (Dt. 13:18)—
 **so that the simplest commandment**
 **shall be as dear to you**
-**as the most arduous commandment.**²⁰⁸ 79.3, 82.1.
+**as the most arduous commandment.**²⁰⁸
 
 footnotes:
-²⁰⁸ Cf, M. Avot.2:1 and Pisqa’ot
+²⁰⁸ Cf, M. Avot.2:1 and Pisqa’ot 79.3, 82.1.
 
 
 ###### Sifrei Devarim 96:8
@@ -16848,10 +16832,10 @@ footnotes:
 “To do what is virtuous in the eyes of HASHEM your God” (Dt. 13:18)—
 this confirms what **R. Ishmael says:**
 **“what is virtuous” (Dt. 13:18)—**
-**in the sight of Heaven**.²⁰⁹ 79.2.
+**in the sight of Heaven**.²⁰⁹
 
 footnotes:
-²⁰⁹ Cf. Pisqa’
+²⁰⁹ Cf. Pisqa’ 79.2.
 
 
 ###### Sifrei Devarim 96:9
@@ -16887,13 +16871,13 @@ footnotes:
 
 
 4. **“Do not *cut into yourselves*” (*titgodedu;* Dt. 14:1)—**
-**do not form factions *(‘agudot*].**²¹¹ and *(‘-g-d*) inspires this famous midrashic homily.
+**do not form factions *(‘agudot*].**²¹¹
 **Rather, you should all be a unified faction.**
 **And, similarly, He says:**
 **“He has grounded His faction (*‘agudato*) on the earth”** (Am. 9:6). ****²¹²
 
 footnotes:
-²¹¹ The assonance of words formed from different roots (g-w-d
+²¹¹ The assonance of words formed from different roots (g-w-d and (‘-g-d) inspires this famous midrashic homily.
 ²¹² Cf. M. Avot 3:9.
 
 
@@ -16960,10 +16944,10 @@ for it is said [of the prophets of Baal]:
 **And just as the *bald-spot* mentioned for Israel,**
 **imposes liability only [as part of a mourning rite] for the dead,**
 **so, too, the *bald-spot* mentioned for Priests,**
-**should impose liability only [as part of a mourning rite] for the dead.**²¹³ per. 1:1-3.
+**should impose liability only [as part of a mourning rite] for the dead.**²¹³
 
 footnotes:
-²¹³ Sifra, ‘emor,
+²¹³ Sifra, ‘emor, per. 1:1-3.
 
 
 
@@ -17113,10 +17097,10 @@ the verse is identifying a clean one
 **Said R. Isaac:**
 **clean fowl is called *fowl* and it is called *bird*.**
 **But an *unclean* one**
-**is never called anything but fowl.** ²¹⁷ per.5:3.
+**is never called anything but fowl.** ²¹⁷
 
 footnotes:
-²¹⁷ Sifra, shemini,
+²¹⁷ Sifra, shemini, per.5:3.
 
 
 ###### Sifrei Devarim 98:5
@@ -17152,10 +17136,10 @@ why is this [list of unclean animals (Lv. 11:1-47)]
 restated in the Repetition of the Torah (Dt. 14:3-21)?
 [Regarding] the cattle, because of the *split one* (*shasu`ah)*,
 and [regarding] the fowl—because of *the kite*,
-[which is known as *dayah* (Dt. 14:13) and *da’ah* (Lv. 11:14)]²¹⁸98.1-2 appears out of place in relation to the flow of the scriptural text, while 98.3-4 is poorly attested in the textual tradition of Sifre. See Ish-Shalom, *ad loc*., n. 1, F:159, n.4, and his critical apparatus, ls. 4-11.
+[which is known as *dayah* (Dt. 14:13) and *da’ah* (Lv. 11:14)]²¹⁸
 
 footnotes:
-²¹⁸ Pisqa’
+²¹⁸ Pisqa’98.1-2 appears out of place in relation to the flow of the scriptural text, while 98.3-4 is poorly attested in the textual tradition of Sifre. See Ish-Shalom, ad loc., n. 1, F:159, n.4, and his critical apparatus, ls. 4-11.
 
 
 
@@ -17251,18 +17235,18 @@ footnotes:
 **“This is the *wild cattle* which you shall eat among all the *cattle* which are on the earth” (Lv. 11:2).**
 **This teaches that**
 ***wild cattle* may be called *cattle***
-**and [domesticated] *cattle* may be called *wild cattle***.²²³ par. 2:8.
+**and [domesticated] *cattle* may be called *wild cattle***.²²³
 **This teaches [also] that**
 **[the species of] unclean cattle out-number [those of] clean cattle.**
 **For in all cases,**
 **Scripture enumerates the smaller**
-**[category before enumerating the larger],**²²⁴ 103.4
+**[category before enumerating the larger],**²²⁴
 as it is said:
 “This is the cattle you *shall eat*: the ox . . the ram, . . . the *antelope*” (Dt. 14:4-5).
 
 footnotes:
-²²³ Sifra, shemini,
-²²⁴ Cf. Pisqa’
+²²³ Sifra, shemini, par. 2:8.
+²²⁴ Cf. Pisqa’ 103.4
 
 
 ###### Sifrei Devarim 100:3
@@ -17298,18 +17282,18 @@ Just as we find that
 [Scripture] extends the [class of] *unfit* (*tereifah*) [for the altar]
 to include animals *unfit* (*tereifot*) [for common food],
 so, too, might I expand the [class of] *disqualified* (*pasul*) [for the altar]
-to include animals *disqualified* (*pesulim)* [for common food]?²²⁷ 101, n.2, and JN1: 258-259.
+to include animals *disqualified* (*pesulim)* [for common food]?²²⁷
 So—what would be an example?
 **One who plows [simultaneously] with an ox, an ass, or consecrated [beasts]**,
-**rendering each forbidden [for benefit].** ²²⁸par. 2:7, which argues that the ox and ass that plow together may not be eaten as common food, under the rules of diverse species (Lv. 19:19, Dt. 22:9), but may be offered on the altar.
+**rendering each forbidden [for benefit].** ²²⁸
 2. The Teaching states:
 “*This* is the animal which you shall eat: the ox, etc.” (Dt. 14:4-6)—
 [except for those used in ways that render them unfit or disqualified].
 
 footnotes:
 ²²⁶ H:147-148; JN1:258-260.
-²²⁷ The text here is difficult and subject to many interpretations. See, for example, Pardo, ad loc., F:160, ns.12-15, H:147 and 432, pisqa’
-²²⁸ Cf. Sifra, vayiqra’,
+²²⁷ The text here is difficult and subject to many interpretations. See, for example, Pardo, ad loc., F:160, ns.12-15, H:147 and 432, pisqa’ 101, n.2, and JN1: 258-259.
+²²⁸ Cf. Sifra, vayiqra’,par. 2:7, which argues that the ox and ass that plow together may not be eaten as common food, under the rules of diverse species (Lv. 19:19, Dt. 22:9), but may be offered on the altar.
 
 
 ###### Sifrei Devarim 101:2
@@ -17329,13 +17313,13 @@ yet still not expand it to include [these *others*]? **Namely, one that penetrat
 **or [one sold for] the price [of a dog];**
 **or one [bred] from incompatible species,**
 **or one that is torn (*tereifah*) [to death by a predator],**
-**or one delivered via the mother’s side.**²²⁹ par.2:8.
+**or one delivered via the mother’s side.**²²⁹
 The Teaching states:
 “*This* is the animal which you shall eat: the ox, etc.” (Dt. 14:4-6)—
 [you may eat them as common food²³⁰ even if they may not be placed upon the altar.]
 
 footnotes:
-²²⁹ //M. Tem. 6:1; cf. Sifra, shemini,
+²²⁹ //M. Tem. 6:1; cf. Sifra, shemini, par.2:8.
 ²³⁰ The formula does not apply to all the items listed here, for, the portion of M.Tem.6:1 not cited here is clear that animals used for idolatry may not be eaten.
 
 
@@ -17449,7 +17433,7 @@ The Teaching states:
 **[only a fully-born animal may be eaten].**
 **“That one *you may eat*” (Dt. 14:6)—**
 **you may eat the clean one,**
-**but the unclean one is not for eating.**²³¹, Per.3:1
+**but the unclean one is not for eating.**²³¹
 I might infer only that
 a *prescription* is stated [i.e., *you may eat*]. On what basis do I know that
 a *proscription* is also stated?
@@ -17457,7 +17441,7 @@ The Teaching states:
 “The camel, the hare, the rock-badger . . .and also the pig . . .
 
 footnotes:
-²³¹ Cf. Sifra, shemini
+²³¹ Cf. Sifra, shemini, Per.3:1
 
 
 ###### Sifrei Devarim 101:10
@@ -17563,11 +17547,11 @@ footnotes:
 **The Teaching states:**
 **“’And these are the ones**
 **from which you shall not eat” (Dt. 14:12)**
-**[including the one slaughtered for purification].**²³⁴ 103.1-2 seems to be a major reworking of Sifra, *metzor`a*, par. 1:12.
+**[including the one slaughtered for purification].**²³⁴
 2. **“The eagle (*nesher*), the vulture (*peres*), and the black vulture (*`ozniyah*),**
 
 footnotes:
-²³⁴ Pisqa’
+²³⁴ Pisqa’ 103.1-2 seems to be a major reworking of Sifra, metzor`a, par. 1:12.
 
 
 ###### Sifrei Devarim 103:3
@@ -17626,12 +17610,12 @@ footnotes:
 **this refers to the giant raven.**
 **“*And any kind* of raven” (Dt. 14:15)—**
 **including the valley raven and**
-**the raven that flies before the doves.**²³⁵, per.5:4.
+**the raven that flies before the doves.**²³⁵
 “Any *kind*” (Dt. 14:15)—
 including the starling.
 
 footnotes:
-²³⁵ //Sifra, shemini
+²³⁵ //Sifra, shemini, per.5:4.
 
 
 ###### Sifrei Devarim 103:6
@@ -17643,14 +17627,14 @@ footnotes:
 
 
 {“The hawk” (Dt. 14:15)—
-This is the common hawk}²³⁶ per.5:4..
+This is the common hawk}²³⁶.
 Thus, when the verse specifies,
 “*Any* kind” (Dt. 14:15)—
-it intends to include the *ben horayah*.²³⁷ per.5:5, Hammer identifies this as “another species of hawk” (H:443, *pisqa’* 103, n.7).
+it intends to include the *ben horayah*.²³⁷
 
 footnotes:
-²³⁶ F:162, b, 9 adds the bracketed material on the basis of Sifra, shemini
-²³⁷ There are many versions of this name in mss and printed editions. See F:162, l.11. Based on Sifra, shemini,
+²³⁶ F:162, b, 9 adds the bracketed material on the basis of Sifra, shemini per.5:4.
+²³⁷ There are many versions of this name in mss and printed editions. See F:162, l.11. Based on Sifra, shemini, per.5:5, Hammer identifies this as “another species of hawk” (H:443, pisqa’ 103, n.7).
 
 
 ###### Sifrei Devarim 103:7
@@ -17667,10 +17651,10 @@ footnotes:
 **out-number [those of] *unclean* birds,**
 **for, in all cases,**
 **Scripture enumerates the smaller**
-**[category before enumerating the larger].**²³⁸ 100.1
+**[category before enumerating the larger].**²³⁸
 
 footnotes:
-²³⁸ Cf. Pisqa’
+²³⁸ Cf. Pisqa’ 100.1
 
 
 ###### Sifrei Devarim 103:8
@@ -17857,10 +17841,10 @@ you are not permitted to treat them as permissible.
 **at three separate occasions:**
 **Once at Horeb (Dt. 6:1ff.),**
 **and once on the Plain of Moab (Dt. 28:69-30:20),**
-**and once at Mt. Gerizim and Mt. Ebal (Dt. 28:1-24**).²⁴¹ 20.
+**and once at Mt. Gerizim and Mt. Ebal (Dt. 28:1-24**).²⁴¹
 
 footnotes:
-²⁴¹ This material is identified by F:163, n.9 as an interpolation based upon Mechilta Ishmael, kaspa’,
+²⁴¹ This material is identified by F:163, n.9 as an interpolation based upon Mechilta Ishmael, kaspa’, 20.
 
 
 ###### Sifrei Devarim 104:9
@@ -17956,7 +17940,7 @@ I might infer only that
 
 On what basis do I know
 to include [application of the rule to]
-the other tithes [i.e., First-tithe²⁴⁷) is an annual gift to the priests and Levites of 10% of the harvest in satisfaction of the rule of Nu. 18:21-24. and Pauper’s-tithe²⁴⁸]?
+the other tithes [i.e., First-tithe²⁴⁷ and Pauper’s-tithe²⁴⁸]?
 The Teaching states:
 “You shall *diligently* tithe” (Dt. 14:22)—
 [that is, each tithe is removed in its appropriate season].
@@ -17968,7 +17952,7 @@ The Teaching states:
 “You shall diligently tithe . . . *yearly*” (Dt. 14:22).
 
 footnotes:
-²⁴⁷ First-tithe (ma’aser ri’shon
+²⁴⁷ First-tithe (ma’aser ri’shon) is an annual gift to the priests and Levites of 10% of the harvest in satisfaction of the rule of Nu. 18:21-24.
 ²⁴⁸ The Pauper’s-tithe is offered from produce harvested in years one, two, four, and five of the Sabbatical cycle, when Second-tithe is not required (Dt. 14:28-29).
 
 
@@ -17984,13 +17968,13 @@ footnotes:
 in the name of R. Shimon [b. Yohai]:
 on what basis do I know that
 the Cattle-tithe comes under
-[the rule of] *get up and tithe*?²⁴⁹; per. 13:6, and *Pisqa’* 63.3 for R. Akiva’s inclusion of Cattle-tithe into the tithing regimen.
+[the rule of] *get up and tithe*?²⁴⁹
 The Teaching states:
 “You shall *diligently* tithe” (Dt. 14:22)—
 [therefore, remove the tithes promptly].
 
 footnotes:
-²⁴⁹ See Sifra, bekhuqotai
+²⁴⁹ See Sifra, bekhuqotai; per. 13:6, and Pisqa’ 63.3 for R. Akiva’s inclusion of Cattle-tithe into the tithing regimen.
 
 
 ###### Sifrei Devarim 105:5
@@ -18118,10 +18102,10 @@ footnotes:
 **under [the rule] of *tithing*?**
 **The Teaching states:**
 **“And *all the tithe* of the Land . . . *belongs* to HASHEM, and is *consecrated* to HASHEM (Lv. 27:30)—**
-**[thus leafy greens, too, are held liable.]** ²⁵⁵, per.12:9.
+**[thus leafy greens, too, are held liable.]** ²⁵⁵
 
 footnotes:
-²⁵⁵ = Sifra, bekhuqotai
+²⁵⁵ = Sifra, bekhuqotai, per.12:9.
 
 
 ###### Sifrei Devarim 105:11
@@ -18170,12 +18154,12 @@ footnotes:
 **and pods from Gederah**
 **which are not [commonly] eaten?**
 **The Teaching states:**
-**“*Of* the fruit of the wood”**²⁵⁷ can refer to both “tree” and “wood .’ Tannaitic Hebrew commonly uses *‘ilan* for the tree. Compare Sifra’s parallel to Sifre at this point. Sifre reads *eitz* while Sifra has *‘ilan*. **(Lv. 27:30)—**
-**but not *every* fruit of the tree!**²⁵⁸, per.12:9.
+**“*Of* the fruit of the wood”**²⁵⁷ **(Lv. 27:30)—**
+**but not *every* fruit of the tree!**²⁵⁸
 
 footnotes:
-²⁵⁷ In biblical Hebrew, `eitz
-²⁵⁸ = Sifra, bekhuqotai
+²⁵⁷ In biblical Hebrew, `eitz can refer to both “tree” and “wood .’ Tannaitic Hebrew commonly uses ‘ilan for the tree. Compare Sifra’s parallel to Sifre at this point. Sifre reads eitz while Sifra has ‘ilan.
+²⁵⁸ = Sifra, bekhuqotai, per.12:9.
 
 
 ###### Sifrei Devarim 105:14
@@ -18252,10 +18236,10 @@ footnotes:
 **On what basis do we know that**
 **[we hold liable to tithing] produce that is stored up?**
 **The Teaching states:**
-**“All the yield of *your* seed” (Dt. 14:22).**²⁶⁰, per.12:9.
+**“All the yield of *your* seed” (Dt. 14:22).**²⁶⁰
 
 footnotes:
-²⁶⁰ = Sifra, bekhuqotai
+²⁶⁰ = Sifra, bekhuqotai, per.12:9.
 
 
 ###### Sifrei Devarim 105:19
@@ -18267,7 +18251,7 @@ footnotes:
 
 
 6. They taught:
-the produce stores of [the priestly] clan of Hanan²⁶¹ (children of Khanan) while the version at y. Pe’ah 1:6, 16c reads: *beit Khanan* (the house of Khanan). “Clan of Khanan” mediates the two readings nicely. were destroyed
+the produce stores of [the priestly] clan of Hanan²⁶¹ were destroyed
 three years prior to [the destruction of] the Land of Israel,
 because they would remove their fruit
 from liability for tithing.
@@ -18278,7 +18262,7 @@ but [you need] *not* [tithe] what you *sell* .
 *nor* [need you tithe] what you *purchase*.
 
 footnotes:
-²⁶¹ F:165.l.13 reads bnei Khanan
+²⁶¹ F:165.l.13 reads bnei Khanan (children of Khanan) while the version at y. Pe’ah 1:6, 16c reads: beit Khanan (the house of Khanan). “Clan of Khanan” mediates the two readings nicely.
 
 
 
@@ -18650,19 +18634,19 @@ referring to *currency* used in the *first* exchange
 but *not* to *currency* used in a second exchange
 [of unclean coins for clean produce in Jerusalem].
 Three categories of *currency* are under discussion here (Dt. 14:25).
-one category²⁷⁷ *currency*” (Dt. 14:25).
+one category²⁷⁷
 consists of [clean coins offered in exchange for] clean tithe;
-one category²⁷⁸ the *currency*” (Dt. 14:25).
+one category²⁷⁸
 consists of [clean coins offered in exchange for] unclean tithe;
-and one category²⁷⁹ the *currency*” (Dt. 14:26),
+and one category²⁷⁹
 consists of [clean coins] purchased with [other] Second-tithe currency.²⁸⁰
 
 footnotes:
 ²⁷⁵ //T. MS.2:17.
 ²⁷⁶ // M. MS. 3:10.
-²⁷⁷ Subsumed under the verse, “you shall exchange
-²⁷⁸ Subsumed under the verse, “and bind
-²⁷⁹ Subsumed under the verse, “spend
+²⁷⁷ Subsumed under the verse, “you shall exchange currency” (Dt. 14:25).
+²⁷⁸ Subsumed under the verse, “and bind the currency” (Dt. 14:25).
+²⁷⁹ Subsumed under the verse, “spend the currency” (Dt. 14:26),
 ²⁸⁰ The text in reduce type is lacking in RH and in ed. Ish-Shalom. See F:168.n.7. Pardo, ad loc., includes that material in his text of Sifre.
 
 
@@ -18829,7 +18813,7 @@ one may purchase [with Second-tithe coins]
 an animal for his son’s wedding feast?
 Look—you can reason as follows:
 here, the term *rejoice* is mentioned (Dt. 14:26)
-and elsewhere the term *rejoice* is mentioned (Dt. 27:7)²⁸⁷ before HASHEM your God”—
+and elsewhere the term *rejoice* is mentioned (Dt. 27:7)²⁸⁷—
 just as the *rejoicing* mentioned elsewhere
 requires a [consecrated] Communion-offering,
 so, too, the *rejoicing* mentioned here
@@ -18848,7 +18832,7 @@ It thus excludes [the slaughter of] Holocaust-offerings,
 for eating is not included [in their rite (i.e., Dt. 27:6-7)].
 
 footnotes:
-²⁸⁷ Dt. 27:7 reads: “And you shall slaughter Communion-offerings, and eat there, and rejoice
+²⁸⁷ Dt. 27:7 reads: “And you shall slaughter Communion-offerings, and eat there, and rejoice before HASHEM your God”
 ²⁸⁸ The midrashist assumes the existence of the Temple, where families brought Communion offerings at joyous occasions. Since a deconsecrated Second-tithe animal cannot substitute for a Communion-offering, neither can it be served in the wedding feast.
 ²⁸⁹ Dt. 27:6 reads: “Of whole stones shall you build the altar of HASHEM and place upon it Holocaust-offerings to HASHEM your God.”
 
@@ -18866,7 +18850,7 @@ footnotes:
 
 **Pisqa’ 108**²⁹⁰
 1. “Now, *the Levite* within your gates—do not abandon him,
-for he shares no portion or inheritance with you” (Dt. 14:27). **Anywhere you find [reference to] *the Levite* (e.g., Dt. 12:18),**²⁹¹ 69.1, 74.2.
+for he shares no portion or inheritance with you” (Dt. 14:27). **Anywhere you find [reference to] *the Levite* (e.g., Dt. 12:18),**²⁹¹
 **the instruction is:**
 **give him his portion [i.e., the First-tithe].**
 **If he can’t survive on his portion,**
@@ -18878,7 +18862,7 @@ for he shares no portion or inheritance with you” (Dt. 14:27). **Anywhere you 
 
 footnotes:
 ²⁹⁰ H:155-156; JN1:276.
-²⁹¹ See also Dt. 12:12, 14:27, 14:29 and Pisqa’ot
+²⁹¹ See also Dt. 12:12, 14:27, 14:29 and Pisqa’ot 69.1, 74.2.
 
 
 ###### Sifrei Devarim 108:2
@@ -18908,7 +18892,7 @@ this explains the source [of levitical privilege]
 1. “At the *end of three years*, you shall bring out *all* the Tithe
 of your produce of that year, and leave it in your gates” (Dt. 14:28).
 Is it possible that [the *end of three years* refers to]
-the [autumnal pilgrimage] Feast [of Huts]?²⁹³) refers to the autumnal pilgrimage-harvest festival of *Sukkot* (“Huts”; Lv. 23:33-43). The other pilgrimage festivals of the rabbinic calendar are the spring festival of *Pesah* (“Passover,” “The Feast of unleavened bread”; Lv. 23:5-8) and the early summer festival of *Shavuot* (“Pentecost”), also known in rabbinic parlance as*`Atzeret* (“the Closure festival”; Lv. 23:15-16).
+the [autumnal pilgrimage] Feast [of Huts]?²⁹³
 The Teaching states [elsewhere]:
 “When you *completely* remove *all* the Tithe
 of your produce *in the third year*—
@@ -18922,7 +18906,7 @@ is it possible that [the tithe must be removed]
 
 footnotes:
 ²⁹² H:156-157; JN1:277-279.
-²⁹³ In rabbinic parlance, the Feast (khag
+²⁹³ In rabbinic parlance, the Feast (khag) refers to the autumnal pilgrimage-harvest festival of Sukkot (“Huts”; Lv. 23:33-43). The other pilgrimage festivals of the rabbinic calendar are the spring festival of Pesah (“Passover,” “The Feast of unleavened bread”; Lv. 23:5-8) and the early summer festival of Shavuot (“Pentecost”), also known in rabbinic parlance as`Atzeret (“the Closure festival”; Lv. 23:15-16).
 
 
 ###### Sifrei Devarim 109:2
@@ -18966,7 +18950,7 @@ so, too, the term *end* mentioned here (Dt. 14:28)
 [referring to] the Pilgrimage [Feast] at which
 the tithing is completed.
 And this, I would say, is [the spring Feast of] Passover!2. On this basis they taught:
-**On the eve of the final**²⁹⁵ M. MS.5:6 reads, “first,” which Albeck (ad loc.), apparently relying upon F:169, n.11, corrects to conform to Sifre. **Feast Day of Passover—**
+**On the eve of the final**²⁹⁵ **Feast Day of Passover—**
 **in the fourth and seventh year—**
 **the removal [of the Tithe] occurred**.²⁹⁶
 [The Tithe] in the fourth year [was removed] on account of the Pauper’s-tithe of the third year [which had yet to be left for the poor];
@@ -18974,7 +18958,7 @@ And this, I would say, is [the spring Feast of] Passover!2. On this basis they t
 on account of the Second-tithe of the sixth year [which had yet to be consumed in Jerusalem].
 
 footnotes:
-²⁹⁵ Heb: ‘akharon.
+²⁹⁵ Heb: ‘akharon. M. MS.5:6 reads, “first,” which Albeck (ad loc.), apparently relying upon F:169, n.11, corrects to conform to Sifre.
 ²⁹⁶ =M. MS.5:6.
 
 
@@ -19117,10 +19101,10 @@ See what He says:
 “And to the children of Levi—
 indeed, I am giving you all the tithe of Israel as an *inheritance*” (Nu. 18:21).
 **Just as an inheritance is not postponed,**
-**so, too, [the Levite’s] First-tithe is not postponed!**²⁹⁷ 18:21.
+**so, too, [the Levite’s] First-tithe is not postponed!**²⁹⁷
 
 footnotes:
-²⁹⁷ //Sifre Nu. 119. Cf. SZ, qorakh.
+²⁹⁷ //Sifre Nu. 119. Cf. SZ, qorakh. 18:21.
 
 
 ###### Sifrei Devarim 109:12
@@ -19234,10 +19218,10 @@ from the Land to beyond the Land.
 They taught: **A clan from the family of Nevalta**
 **once lived in Jerusalem.**
 **[Sages] offered them 600 talents of gold,**
-**for they didn’t want to expel them from Jerusalem.**³⁰⁰ 303.1-2.
+**for they didn’t want to expel them from Jerusalem.**³⁰⁰
 
 footnotes:
-³⁰⁰ //T.Pe.4:11. See the close parallel at Pisqa’
+³⁰⁰ //T.Pe.4:11. See the close parallel at Pisqa’ 303.1-2.
 
 
 
@@ -19321,7 +19305,7 @@ Is it possible to say that
 
 
 **[on the same] seven-year schedule,**
-**[commencing with the first year of the cycle].**³⁰², Par. 1
+**[commencing with the first year of the cycle].**³⁰²
 Perhaps, we might try this approach:
 **[A slave-owner] is obliged [to release his]**
 **Hebrew slave after seven years of servitude,**
@@ -19336,11 +19320,11 @@ Perhaps, we might try this approach:
 **[in connection with release] from debts**
 **[should be calculated] for each individual debtor**
 **as seven years [from the date of his loan,**
-**including an intervening Release-year]!**³⁰³, par.1.
+**including an intervening Release-year]!**³⁰³
 
 footnotes:
-³⁰² Cf. Mechilta Ishmael, neziqin
-³⁰³ Cf. Mechilta Ishmael, neziqin
+³⁰² Cf. Mechilta Ishmael, neziqin, Par. 1
+³⁰³ Cf. Mechilta Ishmael, neziqin, par.1.
 
 
 ###### Sifrei Devarim 111:5
@@ -19377,10 +19361,10 @@ Or, we might try this approach:
 **to another matter**
 **practiced both in the Land and beyond the Land!**
 **Clearly, the release of land**
-**is *not* a fruitful comparative example, since it is practiced *only* in the Land!**³⁰⁴, per. 2:4.
+**is *not* a fruitful comparative example, since it is practiced *only* in the Land!**³⁰⁴
 
 footnotes:
-³⁰⁴ Cf. Sifra, behar
+³⁰⁴ Cf. Sifra, behar, per. 2:4.
 
 
 ###### Sifrei Devarim 111:7
@@ -19420,10 +19404,10 @@ so, too, the *Seventh year* mentioned with regard to debts,
 **From this you may conclude that**
 **[the Seventh year is calculated] for the entire world**
 **[on the same] seven year schedule**
-**[commencing with the first year of the cycle]!**³⁰⁵ 117.2.
+**[commencing with the first year of the cycle]!**³⁰⁵
 
 footnotes:
-³⁰⁵ Cf. Pisqa’
+³⁰⁵ Cf. Pisqa’ 117.2.
 
 
 ###### Sifrei Devarim 111:9
@@ -19501,12 +19485,12 @@ every creditor shall release the debt owed him by his kinsman or brother” (Dt.
 **Nevertheless [I prefer to repay the debt]!—**
 **[the creditor] accepts it from him,**
 **for it is said:**
-**“This is the procedure (*davar*)**³⁰⁸, for example, an oral declaration satisfies the creditor’s obligation to cancel the debt (see M. Shev.10:1-6 on *prozbul*). **for the release” (Dt. 15:2)—**
+**“This is the procedure (*davar*)**³⁰⁸ **for the release” (Dt. 15:2)—**
 **[the creditor’s declaration of release is sufficient to meet his obligation].** ³⁰⁹
 
 footnotes:
 ³⁰⁷ H:159-160; JN1:284-285.
-³⁰⁸ Literally, “word.” The point is that, unlike a written document like the prozbul
+³⁰⁸ Literally, “word.” The point is that, unlike a written document like the prozbul, for example, an oral declaration satisfies the creditor’s obligation to cancel the debt (see M. Shev.10:1-6 on prozbul).
 ³⁰⁹ =M. Shev. 10:8.
 
 
@@ -19566,10 +19550,10 @@ footnotes:
 **“In *this* year of the Jubilee, shall a man return to his property” (Lv. 25:13)—**
 **[with no mention of the release of debts, therefore]:**
 **the Seventh year releases a loan,**
-**while the Jubilee year liberates slaves.**³¹⁰ per. 3:6.
+**while the Jubilee year liberates slaves.**³¹⁰
 
 footnotes:
-³¹⁰ =Sifra, bahar,
+³¹⁰ =Sifra, bahar, per. 3:6.
 
 
 ###### Sifrei Devarim 112:5
@@ -19721,7 +19705,7 @@ footnotes:
 “From your brother’s hand, *you* must release” (Dt. 15:3)—
 **but not one who deposits his bills of indebtedness with the court.**³¹⁴
 On this basis they taught:
-**Hillel established the *prozbul***³¹⁵ 113= M. Shev.10:3-4.
+**Hillel established the *prozbul***³¹⁵
 **for the sake of an orderly world.**
 **When he saw that**
 **people refrained from lending to each other**
@@ -19740,7 +19724,7 @@ On this basis they taught:
 
 footnotes:
 ³¹⁴ //M. Shev.10:2.
-³¹⁵ =M. Git. 4:3. The remainder of Pisqa’
+³¹⁵ =M. Git. 4:3. The remainder of Pisqa’ 113= M. Shev.10:3-4.
 ³¹⁶ =M. Shev. 10:3-4.
 
 
@@ -19762,11 +19746,11 @@ footnotes:
 **[thus,] when you fulfill the will of the All-Present,**
 **the pauper will be [found] among the *others*,**
 **but when you do not fulfill the will of the All-Present,**
-**the pauper will be [found] among *you*.**³¹⁸ 118.1.
+**the pauper will be [found] among *you*.**³¹⁸
 
 footnotes:
 ³¹⁷ H:160; JN1:287.
-³¹⁸ Cf. Pisqa’
+³¹⁸ Cf. Pisqa’ 118.1.
 
 
 ###### Sifrei Devarim 114:2
@@ -19828,10 +19812,10 @@ footnotes:
 **“To preserve and to enact *all* of this commandment” (Dt. 15:5)—**
 **may the simplest commandment**
 **be as dear to you**
-**as the most arduous commandment**.³²⁰ 79.1 and note thereto.
+**as the most arduous commandment**.³²⁰
 
 footnotes:
-³²⁰ Cf. M. Avot 2:1. See also Pisqa’
+³²⁰ Cf. M. Avot 2:1. See also Pisqa’ 79.1 and note thereto.
 
 
 
@@ -19848,11 +19832,11 @@ footnotes:
 **Pisqa’ 116**³²¹
 1. **“For HASHEM your God will bless you as He *promised* you” (Dt. 15:6).**
 **Now, what did He *promise* you?**
-**“May you be blessed in the city, and blessed in the field” (Dt. 28:3).** ³²² par.12.
+**“May you be blessed in the city, and blessed in the field” (Dt. 28:3).** ³²²
 
 footnotes:
 ³²¹ H:161-162; JN1:289-291.
-³²² Mechilta Ishmael, paskha’,
+³²² Mechilta Ishmael, paskha’, par.12.
 
 
 ###### Sifrei Devarim 116:2
@@ -19955,7 +19939,7 @@ precede the needs of your matrilineal brother.
 
 **“In *your* Land” (Dt. 15:7)—**
 **the needs of the residents of the Land**
-**precede the needs of those beyond the Land.**³²³ par.19, s.v., *yisra`’el vegoy*
+**precede the needs of those beyond the Land.**³²³
 When He states:
 “In one of your gates” (Dt,15:7)—
 does this imply that if a pauper lived in one place,
@@ -19964,7 +19948,7 @@ you are commanded to support him [from local resources],
 **you haven’t any obligation toward him?**³²⁴
 
 footnotes:
-³²³ // Mech.ISH, neziqin,
+³²³ // Mech.ISH, neziqin, par.19, s.v., yisra`’el vegoy
 ³²⁴ =T. Pe’ah 4:8.
 
 
@@ -20019,12 +20003,12 @@ If you don’t give him something *now*,
 your destiny is to take alms from *him*!
 **How do we know that**
 **if you opened your hand to him once,**
-**you must open it to him even a hundred times?**³²⁵ 117.3.
+**you must open it to him even a hundred times?**³²⁵
 The Teaching states:
 “Rather open your hand wide to him,
 
 footnotes:
-³²⁵ Cf. Piska’
+³²⁵ Cf. Piska’ 117.3.
 
 
 ###### Sifrei Devarim 116:13
@@ -20153,11 +20137,11 @@ having removed from himself
 the yoke of Heaven,
 for it is said:
 “Rebellion” (*bli`al:* Dt. 15:9)—
-this means without the yoke (*bli `ol*).³³¹ see *Pisqa’* 93.1.
+this means without the yoke (*bli `ol*).³³¹
 
 footnotes:
 ³³⁰ H:162-153; JN1:292-294.
-³³¹ F:176, n. 1 regards this passage as an interpolation. For a similar midrashic comment on bli`al,
+³³¹ F:176, n. 1 regards this passage as an interpolation. For a similar midrashic comment on bli`al, see Pisqa’ 93.1.
 
 
 ###### Sifrei Devarim 117:2
@@ -20181,7 +20165,7 @@ Another word:
 **פֶּן יִהְיֶה דָבָר עִם לְבָבְךָ בְלִיַּעַל לֵאמֹר**, זֶה שֶׁקָּרוּי עֲבוֹדָה זָרָה. נֶאֱמַר כָּאן **בְלִיַּעַל** וְנֶאֱמַר לְהַלָּן (דברים יג יד) ״יָצְאוּ אֲנָשִׁים בְּנֵי בְלִיַּעַל״, מַה בְּנֵי בְלִיַּעַל הָאָמוּר לְהַלָּן – עֲבוֹדָה זָרָה, אַף בְּנֵי בְלִיַּעַל הָאָמוּר כָּאן – עֲבוֹדָה זָרָה.
 
 
-***Lest* is also a proscription.**³³² 70.1.
+***Lest* is also a proscription.**³³²
 **“Take care lest there be an *element* of *rebellion* in your heart, saying” (Dt. 15:9)—**
 **this is what is called [serving] a foreign cult.**
 **Here, *rebellion* is specified (Dt. 15:9),**
@@ -20193,7 +20177,7 @@ Another word:
 **refers to [servants of] a foreign cult.**³³³
 
 footnotes:
-³³² For the distinction between “take care” and “lest,” see Pisqa’
+³³² For the distinction between “take care” and “lest,” see Pisqa’ 70.1.
 ³³³ =T. Pe’ah 4:20.
 
 
@@ -20213,10 +20197,10 @@ in reference to this verse:
 **From this you may conclude that**
 **[the Seventh year] is calculated for the entire world**
 **on the same seven year schedule**
-**[concluding with the Seventh year of each cycle]!**³³⁴ 111.4.
+**[concluding with the Seventh year of each cycle]!**³³⁴
 
 footnotes:
-³³⁴ Cf. Pisqa’
+³³⁴ Cf. Pisqa’ 111.4.
 
 
 ###### Sifrei Devarim 117:5
@@ -20227,7 +20211,7 @@ footnotes:
 **וְרָעָה עֵינְךָ בְּאָחִיךָ הָאֶבְיוֹן וְלֹא תִתֵּן לוֹ וְקָרָא עָלֶיךָ אֶל ה׳**, יָכוֹל מִצְוָה שֶׁלֹּא לִקְרוֹת? תַּלְמוּד לוֹמַר: **וְקָרָא**, יָכוֹל מִצְוָה לִקְרוֹת? תַּלְמוּד לוֹמַר (דברים כד טו): ״וְלֹא יִקְרָא עָלֶיךָ״. יָכוֹל אִם קָרָא עָלֶיךָ יִהְיֶה בְּךָ חֵטְא, וְאִם לָאו לֹא יְהֵא בְּךָ חֵטְא? תַּלְמוּד לוֹמַר: **וְהָיָה בְךָ חֵטְא**, מִכָּל מָקוֹם. אִם כֵּן לָמָּה נֶאֱמַר **וְקָרָא עָלֶיךָ אֶל ה׳**? מְמַהֵר אֲנִי לִפָּרַע עַל יְדֵי קוֹרֵא יוֹתֵר מִמִּי שֶׁאֵינוֹ קוֹרֵא.
 
 
-“And you grow resentful³³⁵; literally, “you eye grows evil.” towards your needy brother,
+“And you grow resentful³³⁵ towards your needy brother,
 so that you fail to aid him, and he *shall* call out to HASHEM on your account” (Dt. 15:9).
 Is it possible to say that
 the pauper is commanded *not* to call out?
@@ -20250,11 +20234,11 @@ and sin be imputed to you” (Dt. 24:15).
 **“And he shall call out to HASHEM on *your account*” (Dt. 15:9)?**
 **The point is that I will exact punishment**
 **more quickly on behalf of one who calls out**
-**than on behalf of one who doesn’t call out.**³³⁶ par. 18.
+**than on behalf of one who doesn’t call out.**³³⁶
 
 footnotes:
-³³⁵ Heb: ra`ah `einekha
-³³⁶ Cf. Mechilta Ishmael, neziqin,
+³³⁵ Heb: ra`ah `einekha; literally, “you eye grows evil.”
+³³⁶ Cf. Mechilta Ishmael, neziqin, par. 18.
 
 
 ###### Sifrei Devarim 117:6
@@ -20267,12 +20251,12 @@ footnotes:
 
 3. **How do I know that**
 **if you opened your hand to him once,**
-**you must open it to him even a hundred times**?³³⁷ 116.3
+**you must open it to him even a hundred times**?³³⁷
 The Teaching states:
 “You shall gladly give” (Dt. 15:10).
 
 footnotes:
-³³⁷ Cf. Pisqa’
+³³⁷ Cf. Pisqa’ 116.3
 
 
 ###### Sifrei Devarim 117:7
@@ -20347,11 +20331,11 @@ footnotes:
 **the pauper will be found among the *others*,**
 **but when you do not fulfill the will**
 **of the All-Present,**
-**the pauper will be found among *you*.**³⁴¹ 114.1 for the same point.
+**the pauper will be found among *you*.**³⁴¹
 
 footnotes:
 ³⁴⁰ H:163-164;JN1:295-297.
-³⁴¹ Cf. Pisqa’
+³⁴¹ Cf. Pisqa’ 114.1 for the same point.
 
 
 ###### Sifrei Devarim 118:2
@@ -20410,10 +20394,10 @@ The Teaching states:
 **How do I know that**
 **if the court sells him, they can only sell him to you?**
 **The Teaching states:**
-**“If . . . he is *sold*—*to you*”** (Dt. 15:12).³⁴³ per. 7:1.
+**“If . . . he is *sold*—*to you*”** (Dt. 15:12).³⁴³
 
 footnotes:
-³⁴³ // Sifra, behar,
+³⁴³ // Sifra, behar, per. 7:1.
 
 
 ###### Sifrei Devarim 118:5
@@ -20446,11 +20430,11 @@ from [the rule for] a male Hebrew slave.
 **and [the rule for] a female Hebrew slave differs**
 **from [the rule for] a male Hebrew slave,**
 **[Scripture] must discuss a male Hebrew slave,**
-**and then must discuss a female Hebrew slave.**³⁴⁵ 138.2,
+**and then must discuss a female Hebrew slave.**³⁴⁵
 
 footnotes:
 ³⁴⁴ Cf. M. Qid.1:2.
-³⁴⁵ The rhetoric of comparison is identical to that of Pisqa’
+³⁴⁵ The rhetoric of comparison is identical to that of Pisqa’ 138.2,
 
 
 ###### Sifrei Devarim 118:6
@@ -20482,10 +20466,10 @@ footnotes:
 **for, indeed, he may *not* [as an heir]**
 **exercise the right of concubinage [like a son]**
 **or redeem an ancestral field [like a son].**
-**[Therefore, the heir he has no rights to inherited the Hebrew slave].**³⁴⁶, par. 3.
+**[Therefore, the heir he has no rights to inherited the Hebrew slave].**³⁴⁶
 
 footnotes:
-³⁴⁶ Cf. Mechilta Ishmael, neziqin
+³⁴⁶ Cf. Mechilta Ishmael, neziqin, par. 3.
 
 
 ###### Sifrei Devarim 118:7
@@ -20508,10 +20492,10 @@ footnotes:
 **the slave must return to the owner**
 **the price of his idleness?**
 **The Teaching states:**
-**“He shall be set free, without encumbrance”** ³⁴⁷ par. 2. **(Ex. 21:2)**.
+**“He shall be set free, without encumbrance”** ³⁴⁷ **(Ex. 21:2)**.
 
 footnotes:
-³⁴⁷ Cf. Mechilta Ishmael, neziqin,
+³⁴⁷ Cf. Mechilta Ishmael, neziqin, par. 2.
 
 
 
@@ -20563,12 +20547,12 @@ but you needn’t provide for one who purchases
 his own freedom.
 How do I know that
 if you provide for him once,
-you must provide for him a hundred times?³⁴⁹ 116.3.
+you must provide for him a hundred times?³⁴⁹
 The Teaching states:
 “Provide *him well* with provisions” (Dt. 15:14).
 
 footnotes:
-³⁴⁹ Cf. Pisqa’
+³⁴⁹ Cf. Pisqa’ 116.3.
 
 
 ###### Sifrei Devarim 119:3
@@ -20604,7 +20588,7 @@ this includes anything [that may be consumed].
 If so, why is it stated:
 “From your flock, your threshing-floor, and your wine-press” (Dt. 15:14)?
 Just as the flocks, the threshing-floor, and the wine-press
-are singular in requiring a benediction of enjoyment³⁵⁰) are brief acknowledgements of divine ownership of food. The benedictions are uttered by the consumer prior to enjoying produce. See M. Ber. 6:1-8.
+are singular in requiring a benediction of enjoyment³⁵⁰
 [before consuming their yield],
 we exclude money [from the concept of *provisions*],
 since it is not fit for a benediction of enjoyment:
@@ -20613,7 +20597,7 @@ R. Eliezer b. Jacob says:
 We exclude mules, since they do not bear young.
 
 footnotes:
-³⁵⁰ “Benedictions of enjoyment” (birkot hanehenin
+³⁵⁰ “Benedictions of enjoyment” (birkot hanehenin) are brief acknowledgements of divine ownership of food. The benedictions are uttered by the consumer prior to enjoying produce. See M. Ber. 6:1-8.
 
 
 ###### Sifrei Devarim 119:5
@@ -20665,11 +20649,11 @@ And, similarly, He says:
 **“We will make for you bracelets of *gold*” (Song 1:11)—**
 **this refers to the despoiling of Egypt *in* the Sea.**
 **“With studs of *silver*” (Song 1:11)—**
-**this refers to the despoiling [of the Egyptians] in Egypt.**³⁵²13.
+**this refers to the despoiling [of the Egyptians] in Egypt.**³⁵²
 
 footnotes:
 ³⁵¹ H:165-166; JN1:300.
-³⁵² //Mechilta Ishmael, paskha’,
+³⁵² //Mechilta Ishmael, paskha’,13.
 
 
 ###### Sifrei Devarim 120:2
@@ -20706,11 +20690,11 @@ The Teaching states:
 **“Now, if the slave *forcefully declares*” (Ex. 21:5)—**
 **he cannot be permanently enslaved**
 **until he declares and repeats**
-**[his insistence upon remaining enslaved].**³⁵⁴ 2.
+**[his insistence upon remaining enslaved].**³⁵⁴
 
 footnotes:
 ³⁵³ H:166; JN1: 301-302.
-³⁵⁴ Mechilta Ishmael, neziqin,
+³⁵⁴ Mechilta Ishmael, neziqin, 2.
 
 
 ###### Sifrei Devarim 121:2
@@ -20754,7 +20738,7 @@ inferring from what is stated elsewhere:
 “I love my master” (Ex. 21:5)—
 {wouldn’t I already know that
 he loves his master?
-In fact,}³⁵⁵ 121, n.4. on the basis of both verses,
+In fact,}³⁵⁵ on the basis of both verses,
 you can claim:
 if *he* loved his *master*,
 but his *master* doesn’t love *him*;
@@ -20768,11 +20752,11 @@ indeed, he is not to be pierced! As it is said:
 **he is not to be pierced,**
 **for it is said:**
 **“For he loves you and *your household*” (Dt. 15:16)—**
-**[implying that the master has a family of his own].**³⁵⁶ 2.
+**[implying that the master has a family of his own].**³⁵⁶
 
 footnotes:
-³⁵⁵ F:179, ls. 13-14 adds this phrase, although it does not appear in any mss or editions except as a marginal addition in mss Berlin . See his register of variants, p. 179, l. 13 and H:440, piska’
-³⁵⁶ // Mechilta Ishmael, neziqin
+³⁵⁵ F:179, ls. 13-14 adds this phrase, although it does not appear in any mss or editions except as a marginal addition in mss Berlin . See his register of variants, p. 179, l. 13 and H:440, piska’ 121, n.4.
+³⁵⁶ // Mechilta Ishmael, neziqin 2.
 
 
 ###### Sifrei Devarim 121:4
@@ -20814,8 +20798,8 @@ Rabbi says:
 **in being made of *metal*,**
 **I might infer that**
 **[the tool used in the piercing]**
-**can only be made of metal.**³⁵⁸ 2.
-On this basis R. Ishmael would say:³⁵⁹ 122 may have been contributed by scribes who post-date the compilation of Sifre.
+**can only be made of metal.**³⁵⁸
+On this basis R. Ishmael would say:³⁵⁹
 in three issues the legal tradition
 goes beyond what is specified in Scripture.
 [Regarding sacrificial slaughter,] the Torah said:
@@ -20831,20 +20815,20 @@ while the legal tradition teaches:
 Finally, the Torah said:
 “With an awl” (Ex. 21:6),
 while the legal tradition teaches:
-**Pierce the ear with anything [sharp enough]**.³⁶², 2.
+**Pierce the ear with anything [sharp enough]**.³⁶²
 Rabbi says:
 “His owner shall bring him to the door or doorpost” (Ex. 21:6)—
 **he should be standing upright**
-**[so that his ear is level to the doorpost].**³⁶³ 2.
+**[so that his ear is level to the doorpost].**³⁶³
 
 footnotes:
 ³⁵⁷ H:166-168; JN1:303-304.
-³⁵⁸ // Mechilta Ishmael, neziqin,
-³⁵⁹ F: 180-181 notes that the versions of Mechilta Ishmael appearing in Pisqa’
+³⁵⁸ // Mechilta Ishmael, neziqin, 2.
+³⁵⁹ F: 180-181 notes that the versions of Mechilta Ishmael appearing in Pisqa’ 122 may have been contributed by scribes who post-date the compilation of Sifre.
 ³⁶⁰ =M. Hul. 6:6.
 ³⁶¹ Cf. M. Git. 2:4.
-³⁶² //Mechilta Ishmael, neziqin
-³⁶³ // Mechilta Ishmael, neziqin,
+³⁶² //Mechilta Ishmael, neziqin, 2.
+³⁶³ // Mechilta Ishmael, neziqin, 2.
 
 
 ###### Sifrei Devarim 122:2
@@ -20872,13 +20856,13 @@ shall I infer that
 [the piercing is done] privately,
 between the two of them?
 The Teaching states:
-“Then his owner shall bring him before the *Authority*³⁶⁴ refers to God, although where exegetical necessity dictates, midrashic tradition stipulates that a human court is meant. (‘*elohim;* Ex. 21:6)—
+“Then his owner shall bring him before the *Authority*³⁶⁴ (‘*elohim;* Ex. 21:6)—
 **Here, *Authority* refers *to the judges*** (*dayanim;* e.g., Ex. 22:8),
-**who then present him [for sale] to traders.** ³⁶⁵, 2.
+**who then present him [for sale] to traders.** ³⁶⁵
 
 footnotes:
-³⁶⁴ Normally, ‘elohim
-³⁶⁵ = Mechilta Ishmael, neziqin
+³⁶⁴ Normally, ‘elohim refers to God, although where exegetical necessity dictates, midrashic tradition stipulates that a human court is meant.
+³⁶⁵ = Mechilta Ishmael, neziqin, 2.
 
 
 ###### Sifrei Devarim 122:4
@@ -20890,10 +20874,10 @@ footnotes:
 
 
 “With an awl” (Ex. 21:6)—
-**Anything that makes a mark**.³⁶⁶, 2.
+**Anything that makes a mark**.³⁶⁶
 
 footnotes:
-³⁶⁶ // Mechilta Ishmael, neziqin
+³⁶⁶ // Mechilta Ishmael, neziqin, 2.
 
 
 ###### Sifrei Devarim 122:5
@@ -20917,10 +20901,10 @@ they may only pierce the upper part of the ear.
 **R. Meir says:**
 **he may also pierce the cartilage.**
 **In any case, R. Meir says:**
-**a priest is not to be pierced.**³⁶⁷, 2.
+**a priest is not to be pierced.**³⁶⁷
 
 footnotes:
-³⁶⁷ // Mechilta Ishmael, neziqin
+³⁶⁷ // Mechilta Ishmael, neziqin, 2.
 
 
 ###### Sifrei Devarim 122:6
@@ -20937,10 +20921,10 @@ footnotes:
 ***ear* (Lv. 14:14) is mentioned.**
 **Just as *ear* mentioned elsewhere is the right ear,**
 ***ear* mentioned here is also the right ear—**
-**at the upper tip of the ear**.³⁶⁸, 2.
+**at the upper tip of the ear**.³⁶⁸
 
 footnotes:
-³⁶⁸ // Mechilta Ishmael, neziqin
+³⁶⁸ // Mechilta Ishmael, neziqin, 2.
 
 
 ###### Sifrei Devarim 122:7
@@ -20977,7 +20961,7 @@ On this basis you can teach:
 **but he does not serve the daughter.**
 **[Once he is] pierced,**
 **he serves neither the son nor the daughter**
-**[but only the father].**³⁶⁹, 2.
+**[but only the father].**³⁶⁹
 4. How do I know that
 the principle taught here
 [i.e., that the pierced slave serves only the father]
@@ -20991,7 +20975,7 @@ This similarity permits an analogical inference
 [that the slave has no obligations to the owner’s children].
 
 footnotes:
-³⁶⁹ Cf. Mechilta Ishmael, neziqin
+³⁶⁹ Cf. Mechilta Ishmael, neziqin, 2.
 
 
 ###### Sifrei Devarim 122:9
@@ -21027,11 +21011,11 @@ the *slave* may be pierced, but not the *slave-girl*!
 for he has given you *twice* the service of a hired hand for six years” (Dt. 15:18).
 On this basis you teach:
 **A hired hand works by day,**
-**while this one [the slave] works by day and night.**³⁷¹ 1. The parallel in Mechlta makes exactly the opposite point from Sifre: “just as a hired hand works by day but not by night, the Hebrew slave, too, works by day but not by night.” Cf. Hammer:442, *pisqa* 123, n. 1.
+**while this one [the slave] works by day and night.**³⁷¹
 
 footnotes:
 ³⁷⁰ H:168; JN1:303-304.
-³⁷¹ Cf. Mechilta Ishmael, neziqin,
+³⁷¹ Cf. Mechilta Ishmael, neziqin, 1. The parallel in Mechlta makes exactly the opposite point from Sifre: “just as a hired hand works by day but not by night, the Hebrew slave, too, works by day but not by night.” Cf. Hammer:442, pisqa 123, n. 1.
 
 
 ###### Sifrei Devarim 123:2
@@ -21062,10 +21046,10 @@ The Teaching states:
 **whenever a verse mentions financial misfortune**
 **it writes [also] of *blessing*.**
 **And especially regarding loss of income**
-**[as in the owner’s cost in liberating a slave].**³⁷² par. 1:1.
+**[as in the owner’s cost in liberating a slave].**³⁷²
 
 footnotes:
-³⁷² //Sifra, tzav,
+³⁷² //Sifra, tzav, par. 1:1.
 
 
 
@@ -21184,13 +21168,13 @@ The Teaching states:
 ***Do not work . . .* and *do not shear* . . .” (Dt. 15:19)—**
 **[thus, Firstlings and other consecrated-offerings**
 **are not governed by the same rules,**
-**despite sharing consecrated status].**³⁸¹ 71.2
+**despite sharing consecrated status].**³⁸¹
 
 footnotes:
 ³⁷⁸ Cf. 124.1
 ³⁷⁹ Cf, 124.1
 ³⁸⁰ Cf. 124.1
-³⁸¹ Cf. Pisqa’
+³⁸¹ Cf. Pisqa’ 71.2
 
 
 ###### Sifrei Devarim 124:4
@@ -21218,7 +21202,7 @@ footnotes:
 **for the maintenance of the Holy Abode],**
 **but one may not consecrate the Firstling**
 **for the Altar as any other offering,**
-**[for it already carries the status of a Firstling.]**³⁸² }³⁸³ 124, n.3.
+**[for it already carries the status of a Firstling.]**³⁸² }³⁸³
 Is it possible to say that
 [we permit consecration of a Firstling]
 for the maintenance of the Abode,
@@ -21258,7 +21242,7 @@ animals consecrated for the maintenance of the Abode,
 
 footnotes:
 ³⁸² = M. Arach. 8:7.
-³⁸³ F: 182. l.15-183, ls.1-3, n.1 follows GR”A’s reformulation of the bracketed material. Cf. H:442, Pisqa’
+³⁸³ F: 182. l.15-183, ls.1-3, n.1 follows GR”A’s reformulation of the bracketed material. Cf. H:442, Pisqa’ 124, n.3.
 ³⁸⁴ F: 183, l.4, n.3 and H:442, #124, n. 6.
 
 
@@ -21350,7 +21334,7 @@ and a blemished flocking beast
 [as regards the latter’s] being consumed
 only in the outskirts of Jerusalem,
 [while the unblemished animal
-is consumed only within Jerusalem],³⁸⁵ 126.2.
+is consumed only within Jerusalem],³⁸⁵
 they are [nevertheless] equivalent as regards being shorn—
 isn’t it reasonable that
 in a case where there *is* an equivalence between
@@ -21366,7 +21350,7 @@ and do not *shear* the Firstling of your flocks” (Dt. 15:19)—
 while Firstling sheep are disqualified by shearing alone].
 
 footnotes:
-³⁸⁵ For the ritual distinction between Jerusalem and its outskirts, see Pisqa’
+³⁸⁵ For the ritual distinction between Jerusalem and its outskirts, see Pisqa’ 126.2.
 
 
 
@@ -21426,7 +21410,7 @@ footnotes:
 **one may not slaughter [an animal] bearing**
 **these [blemishes] in the Holy Shrine,**
 **but one may slaughter [such an animal]**
-**in the outskirts**³⁹¹; the term is often conflated with *bamedinah* (“in the province”). Most commentators see a distinction between the Jerusalem proper (where only Most-holy offerings may be slaughtered and eaten) and its environs beyond its wall (where only common food or Lesser-Holy offerings may be consumed. See also *Pisqa’* 124.5. For a fuller mapping of spatial holiness, cf. M. Kel. 1:8-9. **of Jerusalem?**³⁹²
+**in the outskirts**³⁹¹ **of Jerusalem?**³⁹²
 **The Teaching states:**
 **“*Lameness* or *blindness*” (Dt. 15:21)—**
 **a lame or a blind animal should be**
@@ -21437,15 +21421,15 @@ footnotes:
 **in being visible and permanent,**
 **I may infer only that**
 **[any disqualifying] blemish**
-**should be visible and permanent.**³⁹³ 147.3.
+**should be visible and permanent.**³⁹³
 
 footnotes:
 ³⁸⁸ H:171-172; JN1:311.
 ³⁸⁹ A list of congenital defects that disqualify Firstlings is available at M. Bech.6:1-7.
 ³⁹⁰ //M. Bech. 6:12.
-³⁹¹ Heb.: bagevulim
+³⁹¹ Heb.: bagevulim; the term is often conflated with bamedinah (“in the province”). Most commentators see a distinction between the Jerusalem proper (where only Most-holy offerings may be slaughtered and eaten) and its environs beyond its wall (where only common food or Lesser-Holy offerings may be consumed. See also Pisqa’ 124.5. For a fuller mapping of spatial holiness, cf. M. Kel. 1:8-9.
 ³⁹² //M. Bech. 6:12.
-³⁹³ The passage is virtually identical to Pisqa’
+³⁹³ The passage is virtually identical to Pisqa’ 147.3.
 
 
 ###### Sifrei Devarim 126:2
@@ -21505,10 +21489,10 @@ proscribed by the Torah.
 **while the blood flows into the ditch,**
 **so as not to make the house filthy.**
 **But in the street he may not do so,**
-**lest he imitate [the custom of] the dissenters.**³⁹⁴. The term is usually taken to refer to Jewish followers of Jesus of Nazareth, but often denotes Jews who reject rabbinic authority and beliefs, such as the reality of the “coming eon,” etc. Cf. M. San.10:1, T. Ber.3:25, and M. Meg. 4:8-9. See also *Pisqa’* 48.6
+**lest he imitate [the custom of] the dissenters.**³⁹⁴
 
 footnotes:
-³⁹⁴ // M. Hul. 2:9; cf, T. Hul. 2:19. The Hebrew term for “dissenters” is minim
+³⁹⁴ // M. Hul. 2:9; cf, T. Hul. 2:19. The Hebrew term for “dissenters” is minim. The term is usually taken to refer to Jewish followers of Jesus of Nazareth, but often denotes Jews who reject rabbinic authority and beliefs, such as the reality of the “coming eon,” etc. Cf. M. San.10:1, T. Ber.3:25, and M. Meg. 4:8-9. See also Pisqa’ 48.6
 
 
 ###### Sifrei Devarim 126:6
@@ -21536,12 +21520,12 @@ The Teaching states:
 What can be poured out like water—
 that is what prepares [seeds to receive uncleanness].
 These other sources [of blood] are excluded [from the rule],
-for they do not prepare [seeds to receive uncleanness].³⁹⁷ 126, p. 100b, n.4)—regards the entire block of text at 126.3 as foreign material supplied by a medieval copyist.
+for they do not prepare [seeds to receive uncleanness].³⁹⁷
 
 footnotes:
 ³⁹⁵ Cf. T. Mach. 3:14.
 ³⁹⁶ Cf. M. Mach. 6:8.
-³⁹⁷ F:184. l.17-185. ls. 1-7—anticipated by Ish-Shalom (Pisqa’
+³⁹⁷ F:184. l.17-185. ls. 1-7—anticipated by Ish-Shalom (Pisqa’ 126, p. 100b, n.4)—regards the entire block of text at 126.3 as foreign material supplied by a medieval copyist.
 
 
 
@@ -21558,11 +21542,11 @@ footnotes:
 **Pisqa’ 127**³⁹⁸
 1. **“Take care to observe the *month* of Aviv” (Dt. 16:1)—**
 **observe [the moon] for a month prior to Aviv,**
-**so that Aviv falls at its proper time [in the spring].** ³⁹⁹ 2.
+**so that Aviv falls at its proper time [in the spring].** ³⁹⁹
 
 footnotes:
 ³⁹⁸ H:172; JN1:313.
-³⁹⁹ The biblical month of Aviv is “the first month” of the year (Ex. 12:2), and corresponds to the rabbinic month of Nisan, which in the rabbinic liturgical calendar constitutes the seventh month. Cf. Mechilta Ishmael, paskha’,
+³⁹⁹ The biblical month of Aviv is “the first month” of the year (Ex. 12:2), and corresponds to the rabbinic month of Nisan, which in the rabbinic liturgical calendar constitutes the seventh month. Cf. Mechilta Ishmael, paskha’, 2.
 
 
 ###### Sifrei Devarim 127:2
@@ -21680,7 +21664,7 @@ Another word:
 **He recited the legal traditions of**
 **Passover in time for Passover,**
 **the legal traditions of**
-**the Closure-festival**⁴⁰⁵ also known commonly as *Shavuot*, “the Feast of Weeks.” **in time for the Closure-festival,**
+**the Closure-festival**⁴⁰⁵ **in time for the Closure-festival,**
 **And the legal traditions of**
 **the Feast [of Huts] in time for the Feast.**⁴⁰⁶
 On this basis they taught:
@@ -21689,7 +21673,7 @@ the topic [of the upcoming festival],
 and to expound upon it.⁴⁰⁷
 
 footnotes:
-⁴⁰⁵ That is, `Atzeret,
+⁴⁰⁵ That is, `Atzeret, also known commonly as Shavuot, “the Feast of Weeks.”
 ⁴⁰⁶ // T. Meg. 4:5.
 ⁴⁰⁷ F: 185, n.12, noting the absence of 126.3 from many parallels in mss, regards the text of 127.2 as a copyist’s addition.
 
@@ -21732,7 +21716,7 @@ footnotes:
 **[a change of intention while]**
 **receiving its blood and sprinkling its blood?**⁴⁰⁹
 **The Teaching states:**
-**“To *celebrate*” (*`asita;***⁴¹⁰ at *Pisqa’* 129.1 ****Dt. 16:1)—**
+**“To *celebrate*” (*`asita;***⁴¹⁰ ****Dt. 16:1)—**
 **[to perform the rite with full mindfulness].**
 Is it possible that I should include [as disqualifications]
 roasting it and rinsing its innards [under a different name]?
@@ -21747,13 +21731,13 @@ if they are performed under a different name].
 **Seeing that slaughter is distinctive,**
 **in that it must be done for the sake of the correct service—**
 **these other acts [like rinsing the meat] are excluded,**
-**for they need *not* be done for the sake of the correct service.**⁴¹², 11. F:186, n.4 offers a list of tannaitic passages that share the form and substance of M. Pes. 5:2. See also *Pisqa’* 129.1, which is virtually identical to 128.1 but for key shifts in the focus on sacrificial rites.
+**for they need *not* be done for the sake of the correct service.**⁴¹²
 
 footnotes:
 ⁴⁰⁹ Cf. M. Pes. 5:2.
-⁴¹⁰ Cf. the translation of `asita
+⁴¹⁰ Cf. the translation of `asita at Pisqa’ 129.1
 ⁴¹¹ There are four sacrificial procedures which must be properly executed for a sacrifice to be valid: slaughtering, collecting the blood, conveying the blood to the altar, and sprinkling the blood on the altar. During any of these, a change of intention regarding the purpose of the sacrifice disqualifies the animal (M. Zev:2:3).
-⁴¹² Cf. Mechilta Ishmael, paskha’
+⁴¹² Cf. Mechilta Ishmael, paskha’, 11. F:186, n.4 offers a list of tannaitic passages that share the form and substance of M. Pes. 5:2. See also Pisqa’ 129.1, which is virtually identical to 128.1 but for key shifts in the focus on sacrificial rites.
 
 
 ###### Sifrei Devarim 128:3
@@ -21784,11 +21768,11 @@ footnotes:
 **an *appropriate* (*kasher*) month,**
 **neither too hot nor too cold!**
 **And so He says:**
-**“God houses the lonesome in a home, and liberates prisoners at the *right moment*” (*kosharot;***⁴¹⁴ as “prosperity.” My translation attempts to capture in English the assonance with *kasher*, which the midrashist surely has intended to exploit. ****Ps. 68:7).**⁴¹⁵, 16.
+**“God houses the lonesome in a home, and liberates prisoners at the *right moment*” (*kosharot;***⁴¹⁴ ****Ps. 68:7).**⁴¹⁵
 
 footnotes:
-⁴¹⁴ BDB renders kosharot
-⁴¹⁵ //Mechilta Ishmael, paskha’
+⁴¹⁴ BDB renders kosharot as “prosperity.” My translation attempts to capture in English the assonance with kasher, which the midrashist surely has intended to exploit.
+⁴¹⁵ //Mechilta Ishmael, paskha’, 16.
 
 
 ###### Sifrei Devarim 128:5
@@ -21845,12 +21829,12 @@ footnotes:
 **[a change of intention while]**
 **receiving its blood and sprinkling its blood?**⁴¹⁷
 **The Teaching states:**
-**“To *celebrate*” (*`asita;***⁴¹⁸ at *Pisqa’* 128.1 ****Dt. 16:1)—**
+**“To *celebrate*” (*`asita;***⁴¹⁸ ****Dt. 16:1)—**
 **[to perform the rite with full mindfulness].**
 
 footnotes:
 ⁴¹⁷ Cf. M. Pes. 5:2.
-⁴¹⁸ Cf. the translation of `asita
+⁴¹⁸ Cf. the translation of `asita at Pisqa’ 128.1
 
 
 ###### Sifrei Devarim 129:3
@@ -21898,10 +21882,10 @@ the burning of its organ-fats [under a different name]?
 
 **“For HASHEM your God” (Dt. 16:1)—**
 **[only the acts intrinsic to slaughter must be done]**
-**for the sake of the Unique Name!**⁴¹⁹ 128.1.
+**for the sake of the Unique Name!**⁴¹⁹
 
 footnotes:
-⁴¹⁹ Cf. Sifre Nu., 143 and Pisqa’
+⁴¹⁹ Cf. Sifre Nu., 143 and Pisqa’ 128.1.
 
 
 ###### Sifrei Devarim 129:6
@@ -21919,7 +21903,7 @@ footnotes:
 **“From the flock *or the herd*” (Dt. 16:2)?**
 **Flocking animals are used for the Paschal lamb,**
 **while herding animals are used for the Festival-offering**
-**[brought on all Festival days, including Passover (Dt. 16:14-17)].**⁴²⁰ 4.
+**[brought on all Festival days, including Passover (Dt. 16:14-17)].**⁴²⁰
 *[Flocks* and *herds* are mentioned]
 in order to compare
 all flocking and herding animals to the Paschal lamb.
@@ -21929,7 +21913,7 @@ all flocking and herding animals to the Paschal lamb.
 **from an unconsecrated animal.**⁴²¹
 
 footnotes:
-⁴²⁰ //Mechilta Ishmael, paskha’,
+⁴²⁰ //Mechilta Ishmael, paskha’, 4.
 ⁴²¹ = M. Men. 7:6; cf. T. Men. 8:28 and other citations in F:187, n. 2.
 
 
@@ -21944,10 +21928,10 @@ footnotes:
 **“In the *place* at which—*there*— HASHEM will settle His name” (Dt. 16:2)—**
 **[the redundancy of *place* and *there*]**
 **implies that one refers to the sanctuary at Shiloh,**
-**and the other refers to the Eternal Abode.**⁴²² 74.2.
+**and the other refers to the Eternal Abode.**⁴²²
 
 footnotes:
-⁴²² Cf. Pisqa’
+⁴²² Cf. Pisqa’ 74.2.
 
 
 
@@ -21967,14 +21951,14 @@ R. Judah says:
 **How do we know that**
 **one who eats *leavened-food* on Passover eve**
 **from the sixth [daylight] hour onward,**
-**transgresses a proscription?**⁴²⁵ 17.
+**transgresses a proscription?**⁴²⁵
 The Teaching states:
 “You shall not eat *leavened-food* with it” (Dt. 16:3).
 
 footnotes:
 ⁴²³ H:174; JN1:317-318
 ⁴²⁴ Heb: khametz.
-⁴²⁵ //T. Pes. 1:8; Mechilta Ishmael, paskha’,
+⁴²⁵ //T. Pes. 1:8; Mechilta Ishmael, paskha’, 17.
 
 
 ###### Sifrei Devarim 130:2
@@ -22121,8 +22105,8 @@ footnotes:
 
 
 **Pisqa’ 131**⁴²⁹
-1. **“Leaven**⁴³⁰ the leavening *agent*, rather than *khametz*, the leavened *product..* **should be out of *your sight*” (Dt. 16:4)—**
-**you *may* see the leaven of [gentile] others among you.**⁴³¹ 10; Mechilta Shimon- Nelson, p. 38.
+1. **“Leaven**⁴³⁰ **should be out of *your sight*” (Dt. 16:4)—**
+**you *may* see the leaven of [gentile] others among you.**⁴³¹
 “Leaven should be out of *your sight*” (Dt. 16:4)—
 you may see the leaven of the Supernal One
 [if it had been already consecrated
@@ -22133,8 +22117,8 @@ where it is deemed to be ownerless, and thus not *yours*.
 
 footnotes:
 ⁴²⁹ H:175; JN1:319-320.
-⁴³⁰ Heb: se’or;
-⁴³¹ Cf. Mechilta Ishmael, paskha’,
+⁴³⁰ Heb: se’or; the leavening agent, rather than khametz, the leavened product..
+⁴³¹ Cf. Mechilta Ishmael, paskha’, 10; Mechilta Shimon- Nelson, p. 38.
 
 
 ###### Sifrei Devarim 131:2
@@ -22217,20 +22201,20 @@ I would say: the Paschal lamb!
 **“If his sacrificial offering is a . . . *Voluntary-offering* . . .**
 **on the day of his sacrifice shall he eat it . ..**
 **but what remains of the sacrificial meat *by the third day***
-**shall be burnt in fire” (Lv. 7:16-17).**⁴³⁶ 131, n. 7.**The phrase, *or a Voluntary-offering*,**
+**shall be burnt in fire” (Lv. 7:16-17).**⁴³⁶**The phrase, *or a Voluntary-offering*,**
 **includes the Festival-offering (*khagigah*) that is brought with the Paschal lamb**
 **in the requirement to be eaten within two days.**
 **Well, then, how do I understand the phrase *till morning* (Dt. 16:4)?**
 **It refers to the**
 **[Festival-offering, which may be eaten]**
 **on the morning of the third day**
-**[unlike the Paschal lamb].**⁴³⁷ per. 12:7-8.
+**[unlike the Paschal lamb].**⁴³⁷
 
 footnotes:
 ⁴³⁴ Neusner explains as follows (JN1.320): “The first night, the intervening day, and the second night form the period during which the meat must be eaten up.”
 ⁴³⁵ Encompassing Passover evening, the following first day of Passover, and the next night t ill morning.
-⁴³⁶ Commentaries are unclear about the import of this proof text. RH and Ish-Shalom omit it. See Sifra’s parallel (next note) and the comments of H:444, Pisqa’
-⁴³⁷ // Sifra, tsav,
+⁴³⁶ Commentaries are unclear about the import of this proof text. RH and Ish-Shalom omit it. See Sifra’s parallel (next note) and the comments of H:444, Pisqa’ 131, n. 7.
+⁴³⁷ // Sifra, tsav, per. 12:7-8.
 
 
 
@@ -22296,12 +22280,12 @@ so as to avoid disqualifying the Paschal lamb
 **is it possible to say that**
 **a single individual tips the balance?**
 **The Teaching states:**
-**“You may *not* slaughter the Paschal lamb *on account of one*”**⁴⁴⁰ of your gates (*be’ekhad sha`areicha*).” The intentional truncation of the verse omits “your gates” from the text, thus opening space for the exegete’s midrashic reading, which now prohibits a single diner from eating the Paschal lamb. **(Dt. 16:5)—**
+**“You may *not* slaughter the Paschal lamb *on account of one*”**⁴⁴⁰ **(Dt. 16:5)—**
 **[a majority of one, for cleanness or uncleanness,**
 **is not decisive].**⁴⁴¹
 
 footnotes:
-⁴⁴⁰ The entire verse of Dt. 16:5 reads: “You will not be able to slaughter the Paschal lamb in one
+⁴⁴⁰ The entire verse of Dt. 16:5 reads: “You will not be able to slaughter the Paschal lamb in one of your gates (be’ekhad sha`areicha).” The intentional truncation of the verse omits “your gates” from the text, thus opening space for the exegete’s midrashic reading, which now prohibits a single diner from eating the Paschal lamb.
 ⁴⁴¹ //T. Pes. 6:2.
 
 
@@ -22374,10 +22358,10 @@ footnotes:
 Another word:
 ***At the season*—[the month of Aviv,] when you slaughter it.**
 ***At the setting of the sun*— [of the 14th of Aviv], when you roast it.**
-***In the evening* [of the 15th of Aviv], when you eat it .**⁴⁴⁴, 5.
+***In the evening* [of the 15th of Aviv], when you eat it .**⁴⁴⁴
 
 footnotes:
-⁴⁴⁴ Cf. Mechilta Ishmael, paskha’
+⁴⁴⁴ Cf. Mechilta Ishmael, paskha’, 5.
 
 
 
@@ -22405,12 +22389,12 @@ This teaches that
 **it is forbidden.**
 **On the Festival day—**
 **either this way or that way,**
-**it is permitted.**⁴⁴⁷ 134, n. 1 for textual comments.
+**it is permitted.**⁴⁴⁷
 
 footnotes:
 ⁴⁴⁵ H:176-177; JN1:324-325.
 ⁴⁴⁶ Bracketed text supplied by F:190, l.11.
-⁴⁴⁷ // T. Pes. 7:2. See H: 445, Pisqa’
+⁴⁴⁷ // T. Pes. 7:2. See H: 445, Pisqa’ 134, n. 1 for textual comments.
 
 
 ###### Sifrei Devarim 134:2
@@ -22422,13 +22406,13 @@ footnotes:
 
 
 2. “And you shall turn around *in the morning*
-and travel to your homes”⁴⁴⁸; literally, “tents.” (Dt. 16:7).
+and travel to your homes”⁴⁴⁸ (Dt. 16:7).
 This teaches that
 [pilgrims with Passover offerings]
 require an over-night stay in Jerusalem.
 
 footnotes:
-⁴⁴⁸ Heb:’ohaleihem
+⁴⁴⁸ Heb:’ohaleihem; literally, “tents.”
 
 
 ###### Sifrei Devarim 134:3
@@ -22500,10 +22484,10 @@ footnotes:
 **Unleavened-bread is eaten all seven days—**
 **but for six days eat it from the new grain,**
 **and on the seventh day**
-**eat unleavened-bread from the old year’s grain.**⁴⁵⁰, 8.
+**eat unleavened-bread from the old year’s grain.**⁴⁵⁰
 
 footnotes:
-⁴⁵⁰ // Mechilta Ishmael, paskha’
+⁴⁵⁰ // Mechilta Ishmael, paskha’, 8.
 
 
 
@@ -22518,14 +22502,14 @@ footnotes:
 
 
 **Pisqa’ 135**⁴⁵¹
-1. “Then, on the seventh day—it is a *Closure-festival* ⁴⁵² refers exclusively to the early summer festival of *Shavuot* (also known as the “First-fruits festival”). The Closure-festivals associated in the Bible with the last day of Passover (Dt. 16:8) and the Festival of Huts (Lv. 23:36) have generally been assimilated, by name, to the preceding Common-festival days, despite still being counted as formal days of rest, on which many forms of labor are proscribed. for HASHEM your God . . .
+1. “Then, on the seventh day—it is a *Closure-festival* ⁴⁵² for HASHEM your God . . .
 your shall do *no productive work*”⁴⁵³ (Dt. 16:8-21).
 Rabbi says:
 is it possible to say that
 a person should be cloistered (`*atzur*)⁴⁵⁴ with the disciple-circle
 for the entire day?
 The Teaching states:
-“Count *for yourselves* . . . seven complete weeks” (Lv. 23:15)⁴⁵⁵) in the context of festival legislation.—
+“Count *for yourselves* . . . seven complete weeks” (Lv. 23:15)⁴⁵⁵—
 [*for yourselves* implies that leisure is permitted on a Festival]!
 Is it possible to say that
 a person should eat and drink
@@ -22538,10 +22522,10 @@ and part of the day to eating and drinking!
 
 footnotes:
 ⁴⁵¹ H:177-178; JN1:326-327.
-⁴⁵² In rabbinic parlance, the term `Atzeret
+⁴⁵² In rabbinic parlance, the term `Atzeret refers exclusively to the early summer festival of Shavuot (also known as the “First-fruits festival”). The Closure-festivals associated in the Bible with the last day of Passover (Dt. 16:8) and the Festival of Huts (Lv. 23:36) have generally been assimilated, by name, to the preceding Common-festival days, despite still being counted as formal days of rest, on which many forms of labor are proscribed.
 ⁴⁵³ RH includes Dt. 16:21 in the quotation. This clarifies the point of the exegesis.
 ⁴⁵⁴ Note the assonance with `Atzeret.
-⁴⁵⁵ Commentators dispute precisely which verse is cited. Candidates include: Lv. 23:36 and Nu. 29:35, each of which uses the words “for yourselves” (lakhem
+⁴⁵⁵ Commentators dispute precisely which verse is cited. Candidates include: Lv. 23:36 and Nu. 29:35, each of which uses the words “for yourselves” (lakhem) in the context of festival legislation.
 
 
 ###### Sifrei Devarim 135:2
@@ -22554,21 +22538,21 @@ footnotes:
 
 2. R. Ishmael says:
 Since we have nowhere learned
-that the Common-festival days⁴⁵⁶ This refers to the intermediate days between the festival days of Sukkot and Passover. In rabbinic custom these are days of semi-rest. See M. M.Q. 3:1-4.
+that the Common-festival days⁴⁵⁶
 are prohibited for productive work,
 **on what basis do we know that**
 **the Common-festival days**
 ***are* prohibited for productive work?**
 **The Teaching states:**
 **“Six days shall you eat unleavened-bread;**
-**then, on the seventh day—it is a Closure-festival”**⁴⁵⁷. 9. (Dt. 16:8)—
+**then, on the seventh day—it is a Closure-festival”**⁴⁵⁷ (Dt. 16:8)—
 **is it possible to say that**
 **just as you are entirely closeted-in on the seventh day,**
 **you should also be entirely closeted-in on the sixth day?**⁴⁵⁸
 
 footnotes:
-⁴⁵⁶ Heb: yemei mo`ed.
-⁴⁵⁷ Cf. Mechilta Ishmael, paskha’,
+⁴⁵⁶ Heb: yemei mo`ed. This refers to the intermediate days between the festival days of Sukkot and Passover. In rabbinic custom these are days of semi-rest. See M. M.Q. 3:1-4.
+⁴⁵⁷ Cf. Mechilta Ishmael, paskha’,. 9.
 ⁴⁵⁸ //Sifre Nu. 151
 
 
@@ -22587,7 +22571,7 @@ The Teaching states:
 **“Six days shall you eat unleavened-bread,**
 **then, on the seventh day—it is a Closure-festival for HASHEM your God” (Dt. 16:8).**
 **Thus, the seventh day is closed-down for all productive work,**
-**but the sixth day is not closed-down for all productive work**.⁴⁵⁹ par. 12:4.
+**but the sixth day is not closed-down for all productive work**.⁴⁵⁹
 So we see that
 Scripture transmits to sages alone
 [the right to legislate]
@@ -22597,7 +22581,7 @@ which type of work is prohibited
 and which type of work is permitted.
 
 footnotes:
-⁴⁵⁹ //Sifra, ‘emor,
+⁴⁵⁹ //Sifra, ‘emor, par. 12:4.
 
 
 
@@ -22619,11 +22603,11 @@ the days are counted off by the Court
 **each individual [also counts off the days for himself]?**
 **The Teaching states:**
 **“Seven weeks shall you count for *yourselves*” (Dt. 16:9)—**
-**[*yourselves* implies that each one keeps his own count].**⁴⁶¹ per 12:1.
+**[*yourselves* implies that each one keeps his own count].**⁴⁶¹
 
 footnotes:
 ⁴⁶⁰ H:178; JN1: 328-329.
-⁴⁶¹ //Sifra, ‘emor,
+⁴⁶¹ //Sifra, ‘emor, per 12:1.
 
 
 ###### Sifrei Devarim 136:2
@@ -22648,10 +22632,10 @@ footnotes:
 
 **it should all be *standing*;**
 **and it should be the *first* of the entire harvest;**
-**and its harvesting should only be with *a sickle*.**⁴⁶² par. 10:3.
+**and its harvesting should only be with *a sickle*.**⁴⁶²
 
 footnotes:
-⁴⁶² Cf. Sifra, ‘emor,
+⁴⁶² Cf. Sifra, ‘emor, par. 10:3.
 
 
 ###### Sifrei Devarim 136:4
@@ -22729,10 +22713,10 @@ footnotes:
 
 **Well, how so?**
 **The harvesting and the counting should be by night,**
-**But the bringing should be by the very next day.**⁴⁶³, per.12:6
+**But the bringing should be by the very next day.**⁴⁶³
 
 footnotes:
-⁴⁶³ =Sifra, ‘emor
+⁴⁶³ =Sifra, ‘emor, per.12:6
 
 
 
@@ -22747,12 +22731,12 @@ footnotes:
 
 
 **Pisqa’ 137**⁴⁶⁴
-1. “*Then* you shall celebrate the Feast of Weeks ⁴⁶⁵ Also known as *`Atzeret* (“Closing-festival”). See *Pisqa’* 135.1. for HASHEM your God” (Dt. 16:10).
+1. “*Then* you shall celebrate the Feast of Weeks ⁴⁶⁵ for HASHEM your God” (Dt. 16:10).
 Inferring from what is stated:
 “The *harvest* festival, the first fruits of your labor” (Ex. 23:16)—
 is it possible to say that
 if you have a *harvest*,
-you should celebrate a Feast Day,⁴⁶⁶ “a day of well-being.”
+you should celebrate a Feast Day,⁴⁶⁶
 but if not, you needn’t celebrate a Feast Day?
 The Teaching states:
 “*Then* you shall celebrate the Feast of Weeks for HASHEM your God” (Dt. 16:10)—
@@ -22761,8 +22745,8 @@ you should celebrate the Feast Day.
 
 footnotes:
 ⁴⁶⁴ H:178-179; JN1: 330.
-⁴⁶⁵ Heb: khag hashavuot.
-⁴⁶⁶ Heb: yom tov;
+⁴⁶⁵ Heb: khag hashavuot. Also known as `Atzeret (“Closing-festival”). See Pisqa’ 135.1.
+⁴⁶⁶ Heb: yom tov; “a day of well-being.”
 
 
 ###### Sifrei Devarim 137:2
@@ -22791,10 +22775,10 @@ this teaches that
 **if he wishes to bring the offering**
 **from the Cattle-tithe, he may do so?**
 **The Teaching states:**
-**“As HASHEM your God has *blessed* you”** (Dt. 16:10). ****⁴⁶⁷ 129.2 and H:447, *Pisqa’* 137, n. 3 for a contrasting interpretation. I follow JN1:330.
+**“As HASHEM your God has *blessed* you”** (Dt. 16:10). ****⁴⁶⁷
 
 footnotes:
-⁴⁶⁷ Cf. M. Men. 7:6, Pisqa’
+⁴⁶⁷ Cf. M. Men. 7:6, Pisqa’ 129.2 and H:447, Pisqa’ 137, n. 3 for a contrasting interpretation. I follow JN1:330.
 
 
 
@@ -22815,11 +22799,11 @@ footnotes:
 **Just as the *rejoicing* mentioned elsewhere**
 **is [aroused by eating] the Communion-offering,**
 **so, too, the *rejoicing* mentioned here**
-**is [aroused by eating] the Communion-offering.**⁴⁶⁹ 64.1.
+**is [aroused by eating] the Communion-offering.**⁴⁶⁹
 
 footnotes:
 ⁴⁶⁸ H:178-179; JN1:331-332.
-⁴⁶⁹ See Pisqa’
+⁴⁶⁹ See Pisqa’ 64.1.
 
 
 ###### Sifrei Devarim 138:2
@@ -22834,10 +22818,10 @@ footnotes:
 **your slave-girl, the Levite who is within your gates,**
 **and the migrant” (Dt. 16:11)—**
 **[in this list of dependants]**
-**the most favored take precedence**.⁴⁷⁰ 69.1 and 141.1.
+**the most favored take precedence**.⁴⁷⁰
 
 footnotes:
-⁴⁷⁰ Cf. Pisqa’ot
+⁴⁷⁰ Cf. Pisqa’ot 69.1 and 141.1.
 
 
 ###### Sifrei Devarim 138:3
@@ -22933,10 +22917,10 @@ footnotes:
 **Now, then—**
 **since this one has a trait lacking from that,**
 **and that one has a trait lacking from this,**
-**Scripture must explain the rules for all of them.**⁴⁷⁴ 118.3.
+**Scripture must explain the rules for all of them.**⁴⁷⁴
 
 footnotes:
-⁴⁷⁴ Compare the rhetoric at Pisqa’
+⁴⁷⁴ Compare the rhetoric at Pisqa’ 118.3.
 
 
 
@@ -23013,10 +22997,10 @@ footnotes:
 **Any time you build a Festival-hut**
 ***for yourself*,**
 **I consider it as if you are building it**
-**for the Supernal One.**⁴⁷⁷ par. 12:3.
+**for the Supernal One.**⁴⁷⁷
 
 footnotes:
-⁴⁷⁷ Cf. Sifra, ‘emor,
+⁴⁷⁷ Cf. Sifra, ‘emor, par. 12:3.
 
 
 ###### Sifrei Devarim 140:3
@@ -23088,11 +23072,11 @@ Yet the Closure-festival [of late spring],
 which *does* fall in a season of field-work,
 lasts only a single day!
 This teaches that
-**Scripture spares Israel financial hardship**⁴⁷⁹ par. 5:12; Sifra, *‘emor*, per. 13:7.
+**Scripture spares Israel financial hardship**⁴⁷⁹
 [due to the Pilgrimage Festivals].
 
 footnotes:
-⁴⁷⁹ //Sifra, metzor`a,
+⁴⁷⁹ //Sifra, metzor`a, par. 5:12; Sifra, ‘emor, per. 13:7.
 
 
 ###### Sifrei Devarim 140:6
@@ -23131,10 +23115,10 @@ and, therefore, may be tithed with *last* year’s [grain and wine]—
 [this would] exclude [mention of]
 any in-gathering of green vegetables,
 since they do thrive on just *any year’s* water.
-Therefore they may be tithed with *next* year’s [greens].⁴⁸⁰ 140, n. 8.
+Therefore they may be tithed with *next* year’s [greens].⁴⁸⁰
 
 footnotes:
-⁴⁸⁰ Commentators struggle over the context supposed by the disputants. See comments of H:448, Pisqa’
+⁴⁸⁰ Commentators struggle over the context supposed by the disputants. See comments of H:448, Pisqa’ 140, n. 8.
 
 
 
@@ -23167,17 +23151,17 @@ footnotes:
 
 **Is it possible to say that**
 **even Bird-offerings or Grain-offerings**
-**[may be included despite having no association with joy]?**⁴⁸²142.3.
+**[may be included despite having no association with joy]?**⁴⁸²
 **The Teaching states:**
 **“In your *Feast*” (Dt. 16:14)—**
 **that is, rejoice with an offering**
 **from which the Festival-offering may be brought.**
 **This excludes Bird-offerings or Grain-offerings,**
-**from which the Festival-offering may not be brought.**⁴⁸³ 63.1 and 142.3.
+**from which the Festival-offering may not be brought.**⁴⁸³
 
 footnotes:
-⁴⁸² See Pisqa’
-⁴⁸³ //M. Hag. 1:4. Cf. Pisqa’
+⁴⁸² See Pisqa’142.3.
+⁴⁸³ //M. Hag. 1:4. Cf. Pisqa’ 63.1 and 142.3.
 
 
 ###### Sifrei Devarim 141:3
@@ -23191,10 +23175,10 @@ footnotes:
 2. **”You, your son, your daughter, your slave, your slave-girl, the Levite, the migrant,**
 **or the fatherless and the widow, who is within your gates” (Dt. 16:14)—**
 **[in this list of dependants,]**
-**the most favored take precedence.**⁴⁸⁴ 69.1.
+**the most favored take precedence.**⁴⁸⁴
 
 footnotes:
-⁴⁸⁴ See Pisqa’
+⁴⁸⁴ See Pisqa’ 69.1.
 
 
 
@@ -23312,10 +23296,10 @@ The Teaching states:
 **may be included among the Festival-offerings?**
 **The Teaching states:**
 **“Only” (Dt. 16:15)—**
-**[such offerings, containing no meat, are not suitable under the rule of rejoicing**].⁴⁸⁷141.1
+**[such offerings, containing no meat, are not suitable under the rule of rejoicing**].⁴⁸⁷
 
 footnotes:
-⁴⁸⁷ See Pisqa’
+⁴⁸⁷ See Pisqa’141.1
 
 
 
@@ -23336,7 +23320,7 @@ footnotes:
 **rejoicing at three seasons of the year].**
 Another word:
 **the term *steps* indicates *pilgrimages* (*regalim*)—**
-**[rejoicing co-incides with the three Pilgrimage-festivals].**⁴⁸⁹ 20.
+**[rejoicing co-incides with the three Pilgrimage-festivals].**⁴⁸⁹
 And in the same vein, He says:
 “It shall trample the Pilgrimage (*regel*)
 with the feet (*raglei*) of the poor,
@@ -23344,7 +23328,7 @@ and the footsteps (*pe`amei*) of the lowly” (Is. 26:6)
 
 footnotes:
 ⁴⁸⁸ H:182; JN1:340-342.
-⁴⁸⁹ Mechilta Ishmael, kaspa’
+⁴⁸⁹ Mechilta Ishmael, kaspa’ 20.
 
 
 ###### Sifrei Devarim 143:2
@@ -23423,10 +23407,10 @@ footnotes:
 **“Before the face of HASHEM your God” (Dt. 16:16)—**
 **if you accomplish all that is specified in this matter,**
 **then I will turn My face from all my affairs**
-**and will engage only with yours.**⁴⁹¹ par. 8:4.
+**and will engage only with yours.**⁴⁹¹
 
 footnotes:
-⁴⁹¹ //Sifra, ‘akharei mot,
+⁴⁹¹ //Sifra, ‘akharei mot, par. 8:4.
 
 
 ###### Sifrei Devarim 143:7
@@ -23712,7 +23696,7 @@ footnotes:
 **it blinds the eyes of fools.**
 **“And twists the words of the Righteous” (Dt. 16:19)—**
 **and, needless to say,**
-**the words of the Wicked.**⁶ 20.
+**the words of the Wicked.**⁶
 4. Another word:
 “For bribery blinds the sages’ *eyes*” (Dt. 16:19)—
 [when viewing, e.g., plague-signs or menstrual-blood]
@@ -23720,7 +23704,7 @@ they’ll declare the unclean to be clean
 and the clean to be unclean.
 
 footnotes:
-⁶ // Mechilta Ishmael, kasp’a,
+⁶ // Mechilta Ishmael, kasp’a, 20.
 
 
 ###### Sifrei Devarim 144:11
@@ -23752,10 +23736,10 @@ regarding social rank,
 so that you do not seat an inferior judge
 to a higher position than his learning warrants,
 nor a superior judge
-to a lower position than his learning warrants.⁷ of 144.5 as late reflections of class-consciousness among the disciples of R. Ishmael and R. Akiva.
+to a lower position than his learning warrants.⁷
 
 footnotes:
-⁷ F:198, n.3 regards the baraitas
+⁷ F:198, n.3 regards the baraitas of 144.5 as late reflections of class-consciousness among the disciples of R. Ishmael and R. Akiva.
 
 
 ###### Sifrei Devarim 144:12
@@ -23772,12 +23756,12 @@ on what basis do I know that
 **if a suspect emerged from trial**
 **with a verdict of innocence,**
 **they may not return him**
-**to be re-tried for guilt?**⁸,.20.
+**to be re-tried for guilt?**⁸
 The Teaching states:
 “Fairness—*fairness* shall you pursue” (Dt. 16:20).
 
 footnotes:
-⁸ Cf. Mechilta Ishmael, kaspa’
+⁸ Cf. Mechilta Ishmael, kaspa’,.20.
 
 
 ###### Sifrei Devarim 144:13
@@ -23843,19 +23827,19 @@ and [to escape] falling by the sword.
 
 
 **Pisqa’ 145**¹⁰
-1. “Do not plant for yourself an Asherah of *any* wood”¹¹ In biblical Hebrew, *`eitz* identifies both a “tree” and its “wood.” (Dt. 16:21).
+1. “Do not plant for yourself an Asherah of *any* wood”¹¹ (Dt. 16:21).
 This teaches that whoever plants an Asherah *anywhere*,
 transgresses a proscription.
 And how do I know that
-one who plants *any* tree¹², is a loan-word from Aramaic and is common in rabbinic Hebrew as the general designation for “tree.” I know of no instances where *‘ilan* designates “wood.” In rabbinic Aramaic “wood” is generally signified by `*a`a (*Jastrow:99). on the Mount of the Abode
+one who plants *any* tree¹² on the Mount of the Abode
 transgresses a proscription?
 The Teaching states:
 “Of any *wood*, near the Altar of HASHEM your God” (Dt. 16:21).
 
 footnotes:
 ¹⁰ H: 184; NJ2: 6.
-¹¹ Heb:`eitz.
-¹² Heb: ‘ilan
+¹¹ Heb:`eitz. In biblical Hebrew, `eitz identifies both a “tree” and its “wood.”
+¹² Heb: ‘ilan, is a loan-word from Aramaic and is common in rabbinic Hebrew as the general designation for “tree.” I know of no instances where ‘ilan designates “wood.” In rabbinic Aramaic “wood” is generally signified by `a`a (Jastrow:99).
 
 
 ###### Sifrei Devarim 145:2
@@ -23996,7 +23980,7 @@ one who slaughters consecrated animals out of sequence—¹⁷
 by presenting a Holocaust-offering
 before a Purification-offering,
 or a Paschal lamb
-before a Perpetual-offering,¹⁸ and *tamid* on the eve of Passover is defned at M. Pes.5:1.
+before a Perpetual-offering,¹⁸
 or Supplementary festival-offerings ¹⁹
 before Perpetual-offerings —
 has transgressed a proscription?
@@ -24016,7 +24000,7 @@ has not transgressed a proscription.
 
 footnotes:
 ¹⁷ The order of offerings assumed by the editors of Sifre appears at M. Zev.10:1-2.
-¹⁸ The proper sequence of the pesakh
+¹⁸ The proper sequence of the pesakh and tamid on the eve of Passover is defned at M. Pes.5:1.
 ¹⁹ Statutory offerings for the Sabbath, New Moon, and the festivals (see Nu. 28:1-29:39).
 
 
@@ -24035,12 +24019,12 @@ footnotes:
 **How do I know to include under the rule**
 **one *born* blemished from its mother’s womb?**²⁰
 **The Teaching states:**
-**“*Any* serious matter”**²¹ (“blemish”), while Sifre reads *davar* (“matter”). **(Dt. 15:21)—**
+**“*Any* serious matter”**²¹ **(Dt. 15:21)—**
 **[including birth defects].**
 
 footnotes:
 ²⁰ A list of congenital defects that disqualify Firstlings is available at M. Bech.6:1-7.
-²¹ The Masoretic text reads mum
+²¹ The Masoretic text reads mum (“blemish”), while Sifre reads davar (“matter”).
 
 
 ###### Sifrei Devarim 147:4
@@ -24062,10 +24046,10 @@ footnotes:
 **“An ox or a sheep” (Dt. 17:1)—**
 **[any of these conditions disqualifies oxen or sheep].**
 **“*Any* serious matter” (Dt. 15:21)—**
-**[that renders the animal disgusting].** ²² 126.1.
+**[that renders the animal disgusting].** ²²
 
 footnotes:
-²² Cf. Pisqa’
+²² Cf. Pisqa’ 126.1.
 
 
 ###### Sifrei Devarim 147:5
@@ -24079,13 +24063,13 @@ footnotes:
 4. **Regarding consecrated animals that were slaughtered**
 **outside their proper time or place—**
 **how do I know that**
-**[the slaughterer] transgresses a proscription?** ²³).”
+**[the slaughterer] transgresses a proscription?** ²³
 The Teaching states:
 “Any serious *matter*” (Dt. 17:1)—
 [its disqualification] depends upon the *matter* at hand.
 
 footnotes:
-²³ See M. Zev.2:3: “This is the general rule: the slaughterer, the recipient of blood, the conveyor of blood, and the sprinkler of blood . . . outside its proper place, it is disqualified,,,, outside its proper time, it is like filth (pigul
+²³ See M. Zev.2:3: “This is the general rule: the slaughterer, the recipient of blood, the conveyor of blood, and the sprinkler of blood . . . outside its proper place, it is disqualified,,,, outside its proper time, it is like filth (pigul).”
 
 
 ###### Sifrei Devarim 147:6
@@ -24102,7 +24086,7 @@ footnotes:
 **how do I know that**
 **[they are disqualified]?**
 **The Teaching states:**
-**“It is abominable to HASHEM your God” (Dt. 17:1).**²⁴ par. 2:7; SZ, *shelakh,* 15:3.
+**“It is abominable to HASHEM your God” (Dt. 17:1).**²⁴
 **Regarding an animal given [in payment for sexual services],**
 **or [one purchased for] the price of a dog,**
 **or [the offspring of] incompatible-species,**
@@ -24117,7 +24101,7 @@ the *animal* is abominable,
 but its offspring is *not* abominable.²⁶
 
 footnotes:
-²⁴ Cf. Sifra, nedava’,
+²⁴ Cf. Sifra, nedava’, par. 2:7; SZ, shelakh, 15:3.
 ²⁵ Cf, M. Tem. 6:1-3.
 ²⁶ Therefore, the offspring of an abomination may be offered in satisfaction of a sacrificial obligation.
 
@@ -24161,18 +24145,18 @@ with [the confirmation of] witnesses.
 Inferring from what is said elsewhere:
 “By the testimony of two witnesses,
 or by the testimony of three witnesses
-shall the matter be established” (Dt. 19:15),²⁸ 188.
-this verse (Dt. 17:2) creates an interpretive family²⁹ literally, “a construction from a father.” That is, “an interpretive context governed by a dominant term.”.—
+shall the matter be established” (Dt. 19:15),²⁸
+this verse (Dt. 17:2) creates an interpretive family²⁹—
 namely, wherever [the passive verb], *is found*, appears
 [in the context of a capital offense],
 we interpret this to require two or three witnesses
-[in order to convene a trial].³⁰ 148, n.1.
+[in order to convene a trial].³⁰
 
 footnotes:
 ²⁷ H:186-187; JN2:10-12
-²⁸ Cf. Dt. 17:6, which requires “two or three witnesses” to refute conspiratorial testimony. By contrast, Dt. 19:15 cites the same rule of testimony in cases of blasphemy. See Sifre, Pisqa’
-²⁹ Heb: binyan ‘av:
-³⁰ On the difficulties of this passage, see H:450, Pisqa’
+²⁸ Cf. Dt. 17:6, which requires “two or three witnesses” to refute conspiratorial testimony. By contrast, Dt. 19:15 cites the same rule of testimony in cases of blasphemy. See Sifre, Pisqa’ 188.
+²⁹ Heb: binyan ‘av: literally, “a construction from a father.” That is, “an interpretive context governed by a dominant term.”.
+³⁰ On the difficulties of this passage, see H:450, Pisqa’ 148, n.1.
 
 
 ###### Sifrei Devarim 148:2
@@ -24193,17 +24177,17 @@ Since it is said:
 **or to the place at which they are to be judged?**
 **The Teaching states:**
 **“*Your* gates” (Dt. 17:2) and “*your* gates” (Dt. 17:5).**
-**It thus permits the following exegetical inference:**³¹ literally: “a similarity of meaning,” or, more expansively, “the meaning of the term in the present context is established from its meaning in a different context.”
+**It thus permits the following exegetical inference:**³¹
 **just as *your* gates, elsewhere (Dt. 17:5)**
 **refers to the place at which they were found,**
 **and *not* to the place at which they are to be judged,**
 **so, too, *your* gates, here (Dt. 17:2)**
 **refers to the place at which they were found,**
-**and *not* to the place at which they are to be judged**.³² 149.4
+**and *not* to the place at which they are to be judged**.³²
 
 footnotes:
-³¹ Heb: gezeirah shawa;
-³² Cf. Pisqa’
+³¹ Heb: gezeirah shawa; literally: “a similarity of meaning,” or, more expansively, “the meaning of the term in the present context is established from its meaning in a different context.”
+³² Cf. Pisqa’ 149.4
 
 
 ###### Sifrei Devarim 148:3
@@ -24254,16 +24238,16 @@ The Teaching states:
 **to *transgress* His Covenant” (Dt. 17:2)—**
 **[such a person]**
 **is known to others by five epithets:**
-**Condemned; Abominable; Hateful; Disgusting; and Perverse.**³³, per.4:1.Cf. *Pisqa’* 226.3
+**Condemned; Abominable; Hateful; Disgusting; and Perverse.**³³
 **And the All-Present knows him by five epithets:**
 **Wicked; Covenant-breaker; Blasphemer; Enrager; and Rebel.**
 **And he causes five catastrophes:**
 **He pollutes the Land; he profanes the Name; he repels the Presence;**
-**he causes Israel to fall by the sword, and he drives them off their Land.**³⁴, per.4:1
+**he causes Israel to fall by the sword, and he drives them off their Land.**³⁴
 
 footnotes:
-³³ // Sifra, qedoshim
-³⁴ // Sifra, qedoshim
+³³ // Sifra, qedoshim, per.4:1.Cf. Pisqa’ 226.3
+³⁴ // Sifra, qedoshim, per.4:1
 
 
 ###### Sifrei Devarim 148:6
@@ -24381,11 +24365,11 @@ footnotes:
 **“Then you shall seek it out, and investigate.**⁴¹
 **and inquire**⁴² ***diligently*” (Dt. 13:15).**
 ***Diligently* appears here (Dt. 17:4),**
-**and *diligently* appears elsewhere (Dt. 13:15).**⁴³ 190.3 *ad* Dt. 19:17.
+**and *diligently* appears elsewhere (Dt. 13:15).**⁴³
 **The resulting exegetical inference**⁴⁴
 **teaches that:**
 **we probe**⁴⁵ **the witness**
-**with seven investigations (*khaqirot*).**⁴⁶) is the larger process of legal inquest, while the seven “investigations” (*khaqirot*) examine the witnesses regarding the time and place of relevant facts of the case, as well as the nature of the crime.
+**with seven investigations (*khaqirot*).**⁴⁶
 **I might infer [from the verses] only that**
 **we mount *investigations*.**
 **On what basis to we make *probes* in the first place?**
@@ -24400,10 +24384,10 @@ footnotes:
 ⁴⁰ Heb: heteiv.
 ⁴¹ Heb: khaqarta.
 ⁴² Heb: sha’alta.
-⁴³ Cf. Pisqa’
+⁴³ Cf. Pisqa’ 190.3 ad Dt. 19:17.
 ⁴⁴ That is, the gezeirah shawah.
 ⁴⁵ Heb: bodqin.
-⁴⁶ =M. San.5:1. As the Mishnah conceives matters, the “probe” (bediqah
+⁴⁶ =M. San.5:1. As the Mishnah conceives matters, the “probe” (bediqah) is the larger process of legal inquest, while the seven “investigations” (khaqirot) examine the witnesses regarding the time and place of relevant facts of the case, as well as the nature of the crime.
 
 
 ###### Sifrei Devarim 149:2
@@ -24477,10 +24461,10 @@ The Teaching states:
 **and *not* to the place at which they are to be tried,**
 **so, too, the term, *your gates*, here (Dt. 17:2)**
 **refers to the place at which they were found,**
-**and *not* to the place at which they are to be tried**.⁴⁸ at 148.2
+**and *not* to the place at which they are to be tried**.⁴⁸
 
 footnotes:
-⁴⁸ See the virtually identical gezeirah shawah
+⁴⁸ See the virtually identical gezeirah shawah at 148.2
 
 
 ###### Sifrei Devarim 149:5
@@ -24495,10 +24479,10 @@ footnotes:
 **but not if he is coerced**
 **[into apostasy by a threat to his life],**
 **nor if he did so unintentionally,**
-**nor if he was misled [out of ignorance**].⁴⁹ 155.1.
+**nor if he was misled [out of ignorance**].⁴⁹
 
 footnotes:
-⁴⁹ Cf. Pisqa’
+⁴⁹ Cf. Pisqa’ 155.1.
 
 
 ###### Sifrei Devarim 149:6
@@ -24649,10 +24633,10 @@ footnotes:
 
 
 **“And you must expunge this evil from your midst” (Dt. 17:7)—**
-**that is, expunge the evil-doers from Israel**.⁵⁷ 86.1, 155.1, 187.3, 220.2, etc
+**that is, expunge the evil-doers from Israel**.⁵⁷
 
 footnotes:
-⁵⁷ Cf. Pisqa’
+⁵⁷ Cf. Pisqa’ 86.1, 155.1, 187.3, 220.2, etc
 
 
 
@@ -24667,15 +24651,15 @@ footnotes:
 
 
 **Pisqa’ 152**⁵⁸
-1. “*If* you are bedazzled”⁵⁹ literally: “extraordinary,” “baffling.” Following is the JPS rendering of the first clause of Dt. 17:8: “If a case is *too baffling* for you to decide, be it a controversy over homicide, civil law or assault—matters of dispute in your courts.” The midrashic reading of the verse, presented in my own rendering of Sifre’s text, takes pains to re-signify the verse to make room for characteristic institutions associated with the oral Torah’s institutions of jurisprudence. Cf. Fraade, p.84-85. (Dt. 17:8).
+1. “*If* you are bedazzled”⁵⁹ (Dt. 17:8).
 This teaches that
 the verse speaks [even] of a judicial appointee
-of dazzling intellect.⁶⁰ Tannaitic memory recognizes the *mufla’ shel bet din* as an appointed office (e.g., M. Hor.1:4, T. San.7:1) that should go to the most brilliant judge in the Sanhedrin.
+of dazzling intellect.⁶⁰
 
 footnotes:
 ⁵⁸ H:189-190; JN2:17-18
-⁵⁹ Heb: yipalei;
-⁶⁰ Heb: mufla’.
+⁵⁹ Heb: yipalei; literally: “extraordinary,” “baffling.” Following is the JPS rendering of the first clause of Dt. 17:8: “If a case is too baffling for you to decide, be it a controversy over homicide, civil law or assault—matters of dispute in your courts.” The midrashic reading of the verse, presented in my own rendering of Sifre’s text, takes pains to re-signify the verse to make room for characteristic institutions associated with the oral Torah’s institutions of jurisprudence. Cf. Fraade, p.84-85.
+⁶⁰ Heb: mufla’. Tannaitic memory recognizes the mufla’ shel bet din as an appointed office (e.g., M. Hor.1:4, T. San.7:1) that should go to the most brilliant judge in the Sanhedrin.
 
 
 ###### Sifrei Devarim 152:2
@@ -24739,10 +24723,10 @@ or a bloody venereal discharge.
 “Between *judgment* and *judgment*” (Dt. 17:8)—
 whether monetary judgments,
 capital judgments,
-or judgments [regarding judicial] lashings.⁶¹ I follow RH and Fraade, p. 84 in rendering this phrase. Cf. H:189, “bodily injury law” and JN2:17. “assault.”
+or judgments [regarding judicial] lashings.⁶¹
 
 footnotes:
-⁶¹ Heb: dinei makot.
+⁶¹ Heb: dinei makot. I follow RH and Fraade, p. 84 in rendering this phrase. Cf. H:189, “bodily injury law” and JN2:17. “assault.”
 
 
 ###### Sifrei Devarim 152:7
@@ -24768,10 +24752,10 @@ whether those affecting human bodies, clothing, or homes.
 “And words” (Dt. 17:8)—
 [declarations of vows]
 concerning the monetary value
-of persons, devoted objects, or consecrated gifts (Lv. 27:1-34).⁶², and *heqdeshot* denote vows to offer the monetary value of specific persons or objects to the upkeep of the Sanctuary.
+of persons, devoted objects, or consecrated gifts (Lv. 27:1-34).⁶²
 
 footnotes:
-⁶² `Arachim, kheremim
+⁶² `Arachim, kheremim, and heqdeshot denote vows to offer the monetary value of specific persons or objects to the upkeep of the Sanctuary.
 
 
 ###### Sifrei Devarim 152:9
@@ -24878,10 +24862,10 @@ footnotes:
 3. “Then shall you *arise* and *ascend*” (Dt. 17:8)—
 **this explains that**
 **the Land of Israel is higher than all other lands,**
-**and the Holy Abode is higher than all the Land of Israel**.⁶⁵ 37.18.
+**and the Holy Abode is higher than all the Land of Israel**.⁶⁵
 
 footnotes:
-⁶⁵ See Pisqa’
+⁶⁵ See Pisqa’ 37.18.
 
 
 
@@ -24898,12 +24882,12 @@ footnotes:
 **Pisqa’ 153**⁶⁶
 1. “And when you *reach”*(Dt. 17:9).
 Including the court at Yavneh⁶⁷
-[as the successor of the Sanhedrin⁶⁸ 154.1.].
+[as the successor of the Sanhedrin⁶⁸].
 
 footnotes:
 ⁶⁶ H:190; JN2:19-20.
 ⁶⁷ Yavneh, a coastal town on the Mediterranean, was a major center of rabbinic learning in the latter decades of the first century and the first third of the second century CE.
-⁶⁸ The Yavnean court was not equal in all respects to the ancient Sanhedrin that presided over the Chamber of Carved Stone. For example, it could not administer capital punishment (M. San.11:4). Cf. Pisqa’
+⁶⁸ The Yavnean court was not equal in all respects to the ancient Sanhedrin that presided over the Chamber of Carved Stone. For example, it could not administer capital punishment (M. San.11:4). Cf. Pisqa’ 154.1.
 
 
 ###### Sifrei Devarim 153:2
@@ -24958,10 +24942,10 @@ the court is an appropriate legal venue.
 **And in this connection,**
 **He states**:
 **“Do not wonder why the old days were better than today,**
-**for such a question does not proceed from wisdom” (Ecc. 7:10).**⁶⁹ 190.3.
+**for such a question does not proceed from wisdom” (Ecc. 7:10).**⁶⁹
 
 footnotes:
-⁶⁹ Cf. T. RH. 2:3 and Pisqa’
+⁶⁹ Cf. T. RH. 2:3 and Pisqa’ 190.3.
 
 
 ###### Sifrei Devarim 153:5
@@ -25125,10 +25109,10 @@ but not one who violates a teaching heard at second-hand.
 **this indicates that proper service**
 **is performed only while standing.**
 **Therefore, if he served while seated,**
-**his service is disqualified.** ⁷² 167.1.
+**his service is disqualified.** ⁷²
 
 footnotes:
-⁷² Sifre Nu. 39; cf. Pisqa’
+⁷² Sifre Nu. 39; cf. Pisqa’ 167.1.
 
 
 ###### Sifrei Devarim 155:6
@@ -25140,12 +25124,12 @@ footnotes:
 
 
 **“Or to the justice” (Dt. 17:12)—**
-as we have taught:⁷³ 153.1.
+as we have taught:⁷³
 **even though a court has no Priests or Levites,**
 **it is qualified.**
 
 footnotes:
-⁷³ At Pisqa’
+⁷³ At Pisqa’ 153.1.
 
 
 ###### Sifrei Devarim 155:7
@@ -25158,10 +25142,10 @@ footnotes:
 
 **“Then that man shall *die*” (Dt. 17:12)—**
 **Where the mode of execution is unspecified in the Torah,**
-**we assume strangulation.**⁷⁴, 5, s.v., *khol mitah ha’amurah stam.* Cf, *Pisqa’* 273.1.
+**we assume strangulation.**⁷⁴
 
 footnotes:
-⁷⁴ //Mech ISH, neziqin
+⁷⁴ //Mech ISH, neziqin, 5, s.v., khol mitah ha’amurah stam. Cf, Pisqa’ 273.1.
 
 
 ###### Sifrei Devarim 155:8
@@ -25175,10 +25159,10 @@ footnotes:
 **“*That* man” (Dt. 17:12)—**
 **but not if he is coerced [into apostasy by a threat to his life],**
 **nor one who acted unintentionally,**
-**nor one who was misled [out of ignorance].**⁷⁵ 149.4.
+**nor one who was misled [out of ignorance].**⁷⁵
 
 footnotes:
-⁷⁵ Cf. Pisqa’
+⁷⁵ Cf. Pisqa’ 149.4.
 
 
 ###### Sifrei Devarim 155:9
@@ -25190,10 +25174,10 @@ footnotes:
 
 
 **“And you must expunge this evil from Israel” (Dt. 17:12)—**
-**that is, expunge the evil-doers from Israel**.⁷⁶ 140.1 (Dt. 22:1) and Dt. 22:2 (141.1).
+**that is, expunge the evil-doers from Israel**.⁷⁶
 
 footnotes:
-⁷⁶ This mandate for expunging evil is appears commonly in Sifre, attached to several verses in Deuteronomy. Cf. Pisqa’ot
+⁷⁶ This mandate for expunging evil is appears commonly in Sifre, attached to several verses in Deuteronomy. Cf. Pisqa’ot 140.1 (Dt. 22:1) and Dt. 22:2 (141.1).
 
 
 
@@ -25237,10 +25221,10 @@ footnotes:
 
 
 **“And you shall inherit it, and settle within it” (Dt. 17:14)—**
-**the reward for inheriting it is settling it**.⁷⁸ 160.1, 162.1, 170.1 and 297.
+**the reward for inheriting it is settling it**.⁷⁸
 
 footnotes:
-⁷⁸ This formula is commonly used in Sifre to draw attention to the significance of various commandments concerned with the Land. Other examples appear, e.g., at Pisqa’ot
+⁷⁸ This formula is commonly used in Sifre to draw attention to the significance of various commandments concerned with the Land. Other examples appear, e.g., at Pisqa’ot 160.1, 162.1, 170.1 and 297.
 
 
 ###### Sifrei Devarim 156:4
@@ -25272,7 +25256,7 @@ footnotes:
 
 **Said R. Judah:**
 **Look, now—isn’t Israel commanded in the Torah**
-**to request for themselves a king?**⁸⁰ 67.1.
+**to request for themselves a king?**⁸⁰
 For it is said:
 “You should indeed appoint over yourself a king” (Dt. 17:14).
 Why, then, were they punished for this
@@ -25280,7 +25264,7 @@ in the days of Samuel?
 Because they took the initiative.
 
 footnotes:
-⁸⁰ Cf, Pisqa’
+⁸⁰ Cf, Pisqa’ 67.1.
 
 
 ###### Sifrei Devarim 156:6
@@ -25367,10 +25351,10 @@ but not an Israelite from beyond the Land.
 
 
 “From among *your brothers*” (Dt. 17:15)—
-but not from [gentile] outsiders.⁸³. But, see *Pisqa’ 4*3.18- 30, for word-plays which exploit the assonance of *‘akheirim* with *‘elohim ‘akheirim*, yielding “gods of the others” as well as “other gods.”
+but not from [gentile] outsiders.⁸³
 
 footnotes:
-⁸³ A literal rendering of the Hebrew: ‘akheirim
+⁸³ A literal rendering of the Hebrew: ‘akheirim. But, see Pisqa’ 43.18- 30, for word-plays which exploit the assonance of ‘akheirim with ‘elohim ‘akheirim, yielding “gods of the others” as well as “other gods.”
 
 
 ###### Sifrei Devarim 157:6
@@ -25496,11 +25480,11 @@ footnotes:
 
 
 If so, why is it immediately said:
-“In order to amass much *horse*”⁸⁸ (singular); referring to many horses. Cf. *Pisqa’* 190.9. (Dt. 17:16)?
+“In order to amass much *horse*”⁸⁸ (Dt. 17:16)?
 *Horse* refers to *idle* horses.
 
 footnotes:
-⁸⁸ Heb: sus
+⁸⁸ Heb: sus (singular); referring to many horses. Cf. Pisqa’ 190.9.
 
 
 ###### Sifrei Devarim 158:3
@@ -25658,11 +25642,11 @@ footnotes:
 1. **“Now, when he occupies the throne of his kingdom” (Dt. 17:18).**
 **That is:**
 ***If* he behaves according to all the stipulations in this matter,**
-***then* he will be privileged to occupy the throne of his kingdom**.⁹⁶ 156.1, 162.1, 170.1, 174.1, 297.1, etc..
+***then* he will be privileged to occupy the throne of his kingdom**.⁹⁶
 
 footnotes:
 ⁹⁵ H: 193- 194; JN2:29-30.
-⁹⁶ Cf. Pisqa’ot
+⁹⁶ Cf. Pisqa’ot 156.1, 162.1, 170.1, 174.1, 297.1, etc..
 
 
 ###### Sifrei Devarim 160:2
@@ -25698,15 +25682,15 @@ The Teaching states:
 “To preserve *all* the words of *this* Torah, and *these* statutes, and to perform them” (Dt. 17:19).
 **If so, why is it stated:**
 **“A *copy* of *this* Torah” (Dt. 17:17)?**
-**[*This* refers to a copy in the original script,]** ¹⁰¹). And when they were deserving in the days of Ezra, it was changed back to Assyrian . . . “
-**for the script was eventually replaced.**¹⁰²; literally, *“changed*. The assonance with *mishneh,* both words sharing an identical root (*sh-n-h),* supports the verbal play.
+**[*This* refers to a copy in the original script,]** ¹⁰¹
+**for the script was eventually replaced.**¹⁰²
 
 footnotes:
 ⁹⁸ Heb:mishneh.
 ⁹⁹ I.e., the Book of Deuteronomy.
 ¹⁰⁰ I. e.,Genesis-Numbers.
-¹⁰¹ =T.San.4:7. The Toseftan text continues: “Why was it called ‘Assyrian?” Because it ascended with them after the Assyrian conquest. Rabbi says: The Torah was given to them at the outset in the Assyrian script. But when they sinned, it was exchanged for Samaritan script (ro`atz
-¹⁰² Heb: lehishtanot
+¹⁰¹ =T.San.4:7. The Toseftan text continues: “Why was it called ‘Assyrian?” Because it ascended with them after the Assyrian conquest. Rabbi says: The Torah was given to them at the outset in the Assyrian script. But when they sinned, it was exchanged for Samaritan script (ro`atz). And when they were deserving in the days of Ezra, it was changed back to Assyrian . . . “
+¹⁰² Heb: lehishtanot; literally, “changed. The assonance with mishneh, both words sharing an identical root (sh-n-h), supports the verbal play.
 
 
 ###### Sifrei Devarim 160:4
@@ -25718,12 +25702,12 @@ footnotes:
 
 
 Others say:
-on the Day of Assembly (Dt. 31:10-13),¹⁰³ 157.4.
+on the Day of Assembly (Dt. 31:10-13),¹⁰³
 they recite only from
 [a copy of] the Restatement of the Torah.
 
 footnotes:
-¹⁰³ See Pisqa’
+¹⁰³ See Pisqa’ 157.4.
 
 
 ###### Sifrei Devarim 160:5
@@ -25734,17 +25718,17 @@ footnotes:
 **עַל סֵפֶר** – וְלֹא עַל הַלּוּחַ, **עַל סֵפֶר** – וְלֹא עַל הַנְּיָר, אֶלָּא עַל הַמְּגִלָּה, שֶׁנֶּאֱמַר: **עַל סֵפֶר**.
 
 
-2. **Inscribed “on a document”**¹⁰⁴ literally, “in a book.” **(Dt. 17:18)—**
+2. **Inscribed “on a document”**¹⁰⁴ **(Dt. 17:18)—**
 **but not on a tablet;**
 **“On a document” (Dt. 17:18)—**
 **but not on papyrus.**
 **Rather, it must be inscribed on a scroll,**
 **for it is said:**
-**“On a document” (Dt. 17:18).**¹⁰⁵ See *Pisqa’* 269 and161.4 Official proclamations were written on scrolls. So, too, the Torah—as befitting its status—should be written on a scroll.
+**“On a document” (Dt. 17:18).**¹⁰⁵
 
 footnotes:
-¹⁰⁴ Heb: `al sefer,
-¹⁰⁵ //Sifre Num, 16, s.v., basefer umakhah.
+¹⁰⁴ Heb: `al sefer, literally, “in a book.”
+¹⁰⁵ //Sifre Num, 16, s.v., basefer umakhah. See Pisqa’ 269 and161.4 Official proclamations were written on scrolls. So, too, the Torah—as befitting its status—should be written on a scroll.
 
 
 ###### Sifrei Devarim 160:6
@@ -25791,10 +25775,10 @@ footnotes:
 
 **“Before the levitical Priests” (Dt. 17:18)—**
 **on this basis, R. Elazar b. Arakh expounded:**
-**[But for their intervention,] the Torah would have been forgotten!**¹⁰⁸ 157.4.
+**[But for their intervention,] the Torah would have been forgotten!**¹⁰⁸
 
 footnotes:
-¹⁰⁸ Cf. T. Edu.1:1 and Pisqa’
+¹⁰⁸ Cf. T. Edu.1:1 and Pisqa’ 157.4.
 
 
 
@@ -25905,10 +25889,10 @@ footnotes:
 
 4. Another word:
 “And these *statutes*” *(khuqim:* Dt. 17:19)—
-these are the Royal Legislation¹¹⁵ malchut. Cf. *Pisqa’* 160.3.
+these are the Royal Legislation¹¹⁵
 
 footnotes:
-¹¹⁵ Heb: khuqei
+¹¹⁵ Heb: khuqei malchut. Cf. Pisqa’ 160.3.
 
 
 
@@ -25939,14 +25923,14 @@ footnotes:
 **וּלְבִלְתִּי סוּר מִן הַמִּצְוָה יָמִין וּשְׂמֹאול** – שֶׁלֹּא יָסוּר מִן הַמִּצְוָה יָמִין וּשְׂמֹאול.
 
 
-“Excepting that (*bilti*)¹¹⁸. he not turn aside from the commandment,
+“Excepting that (*bilti*)¹¹⁸ he not turn aside from the commandment,
 *to the right or the left”* (Dt. 17:20)—
 and he must not (*shelo’*)
-turn aside from the commandment, to the right or the left. ¹¹⁹ with an equivalent in rabbinic Hebrew.
+turn aside from the commandment, to the right or the left. ¹¹⁹
 
 footnotes:
-¹¹⁸ In Biblical Hebrew, a common particle of negation, as described in BDB, s.v. beilet
-¹¹⁹ Sifre offers a paraphrastic rendering of the biblical usage, substituting the archaizing bilti
+¹¹⁸ In Biblical Hebrew, a common particle of negation, as described in BDB, s.v. beilet.
+¹¹⁹ Sifre offers a paraphrastic rendering of the biblical usage, substituting the archaizing bilti with an equivalent in rabbinic Hebrew.
 
 
 ###### Sifrei Devarim 162:3
@@ -25959,10 +25943,10 @@ footnotes:
 
 “So that he might extend days over his kingdom” (Dt. 17:20)—
 if he behaves according to all the stipulations in this matter,
-he will be privileged to lengthen days over his kingdom.¹²⁰ 156.1, 162.1, 170.1, 174.1, 297.1, etc.
+he will be privileged to lengthen days over his kingdom.¹²⁰
 
 footnotes:
-¹²⁰ Cf. Pisqa’ot
+¹²⁰ Cf. Pisqa’ot 156.1, 162.1, 170.1, 174.1, 297.1, etc.
 
 
 ###### Sifrei Devarim 162:4
@@ -26072,16 +26056,16 @@ that is, they have no inheritance of tribal land.
 
 2. “The Fire-offerings of HASHEM . . . shall they eat” (Dt. 18:1)—
 this refers to the offerings
-consecrated for consumption in the Holy Abode.¹²³his rubric includes twelve offerings: the Purification-offering, the Guilt-offering, the Public Communion-offering, and the hide of the Holocaust-offering, and the remaining portion of the *log* of oil from the Plague-victim’s purification rite, and the remainder of the Barley-sheaf offering, and the two leavened barley-loaves, and the twelve unleavened Presentation-loaves, and the left-over meal offering,
+consecrated for consumption in the Holy Abode.¹²³
 How do I know to include, among the levitical emoluments,
-items consecrated as “Boundary-offerings?”¹²⁴) . The tradition debates whether these “boundaries” delimit enjoyment within Jerusalem, beyond the walls of the Temple, or beyond the walls of Jerusalem itself in the Land. These “boundary offerings’ are as follows: The priestly Gift, and the Gift from the Tithe, the Dough-offering, the First-fruits, the First-Shearing, and the gifts of the Firstling, and Firstling of the clean animal, the Firstling of an ass, and items vowed as a ban, and an ancestral field, and a stolen article belonging to the migrant.
+items consecrated as “Boundary-offerings?”¹²⁴
 The Teaching states:
 “And *His* inheritance they shall eat” (Dt. 18:1)—
 [but not the inherited bounty of the other tribes].
 
 footnotes:
-¹²³ According to Sifre Nu. 119, s.v., umah ‘elu, t
-¹²⁴ “Boundary-offerings are offerings of lesser-consecration that may be eaten at the “boundaries of consecrated precincts. Sifre Num 119 identifies twelve such “boundary offerings” (qodshei hagevul
+¹²³ According to Sifre Nu. 119, s.v., umah ‘elu, this rubric includes twelve offerings: the Purification-offering, the Guilt-offering, the Public Communion-offering, and the hide of the Holocaust-offering, and the remaining portion of the log of oil from the Plague-victim’s purification rite, and the remainder of the Barley-sheaf offering, and the two leavened barley-loaves, and the twelve unleavened Presentation-loaves, and the left-over meal offering,
+¹²⁴ “Boundary-offerings are offerings of lesser-consecration that may be eaten at the “boundaries of consecrated precincts. Sifre Num 119 identifies twelve such “boundary offerings” (qodshei hagevul) . The tradition debates whether these “boundaries” delimit enjoyment within Jerusalem, beyond the walls of the Temple, or beyond the walls of Jerusalem itself in the Land. These “boundary offerings’ are as follows: The priestly Gift, and the Gift from the Tithe, the Dough-offering, the First-fruits, the First-Shearing, and the gifts of the Firstling, and Firstling of the clean animal, the Firstling of an ass, and items vowed as a ban, and an ancestral field, and a stolen article belonging to the migrant.
 
 
 
@@ -26128,10 +26112,10 @@ footnotes:
 
 **“HASHEM is his inheritance, as He has promised him” (Dt. 18:2)—**
 **this explains the rationale behind**
-**[Levite landlessness].**¹²⁶, 24.
+**[Levite landlessness].**¹²⁶
 
 footnotes:
-¹²⁶ Cf. SZ, qorakh
+¹²⁶ Cf. SZ, qorakh, 24.
 
 
 
@@ -26149,11 +26133,11 @@ footnotes:
 1. “Now, this shall be *the compensation of the Priests* from *the* people. . .
 the shoulder, the cheeks, and the maw” (Dt. 18:3)—
 this teaches that the Priestly-gifts
-are doled out by judges.¹²⁸, which here means a just distribution of the Priestly-gifts. The root of *mishpat* is *sh-p-t* (to judge). This establishes an exegetical equivalence of the Hebrew for “judge” (*shofet*) and the common Aramaic term preferred by sages, *dayyan*.
+are doled out by judges.¹²⁸
 
 footnotes:
 ¹²⁷ H:196; JN2:36-38.
-¹²⁸ The word-play that governs here is derived from the biblical term, mishpat
+¹²⁸ The word-play that governs here is derived from the biblical term, mishpat, which here means a just distribution of the Priestly-gifts. The root of mishpat is sh-p-t (to judge). This establishes an exegetical equivalence of the Hebrew for “judge” (shofet) and the common Aramaic term preferred by sages, dayyan.
 
 
 ###### Sifrei Devarim 165:2
@@ -26257,7 +26241,7 @@ an animal slaughtered in the Land or beyond the Land.
 Doesn’t reason dictate as much?
 He is under obligation here [for the Priestly-gift],
 and he is also under obligation
-for the Finest¹³¹, which can also mean “first,” as in “First shearing.” Cf. *Pisqa’* 166.4.-fleece (Dt. 18:5).
+for the Finest¹³¹-fleece (Dt. 18:5).
 Now, we have found that
 an obligation to offer the Finest-fleece
 is in force both in the Land and beyond the Land.
@@ -26273,7 +26257,7 @@ so, too, should the obligation to offer the Priestly-gifts
 be in force only in the Land!
 
 footnotes:
-¹³¹ “Finest” here renders Heb: r’eishit
+¹³¹ “Finest” here renders Heb: r’eishit, which can also mean “first,” as in “First shearing.” Cf. Pisqa’ 166.4.
 
 
 ###### Sifrei Devarim 165:7
@@ -26314,10 +26298,10 @@ that applies to both a large and small class
 [of individuals].
 Therefore, the obligation for the Finest-Fleece
 has no bearing on this,
-for it applies only when there are [five or more¹³² 166.4 below.] sheep.
+for it applies only when there are [five or more¹³²] sheep.
 
 footnotes:
-¹³² This is the Hillelite opinion at M. Hul.11:2 and Pisqa’
+¹³² This is the Hillelite opinion at M. Hul.11:2 and Pisqa’ 166.4 below.
 
 
 ###### Sifrei Devarim 165:9
@@ -26395,7 +26379,7 @@ this is the conventional term.
 
 
 6. R. Judah says:
-The Close Readers¹³⁴. Literally: “expounders of hints.” Presumably, a group attracted to allegorical exegesis of some kind. Hammer renders: “those who interpret the law metaphorically.” (H:196); Neusner: “those who interpret matters in a figurative way” (JN2:38). Some mss variants and B. Hul.134b’s parallel text reads: *dorshei khamurot* (“exopunders of difficulties”), interpreted by Rashi, loc. cit., as: expounders of “obscure scriptures.” teach that
+The Close Readers¹³⁴ teach that
 [the All-Present] gave the shoulder [to the Priests]
 to compensate the hand [offered by Phineas].
 And, indeed, He says:
@@ -26411,7 +26395,7 @@ as it is said:
 “And he speared them *both*—the Israelite man and the woman—through her *belly*” (Nu. 25:8)
 
 footnotes:
-¹³⁴ Hebrew: dorshei reshumot
+¹³⁴ Hebrew: dorshei reshumot. Literally: “expounders of hints.” Presumably, a group attracted to allegorical exegesis of some kind. Hammer renders: “those who interpret the law metaphorically.” (H:196); Neusner: “those who interpret matters in a figurative way” (JN2:38). Some mss variants and B. Hul.134b’s parallel text reads: dorshei khamurot (“exopunders of difficulties”), interpreted by Rashi, loc. cit., as: expounders of “obscure scriptures.”
 
 
 
@@ -26580,7 +26564,7 @@ footnotes:
 R. Akiva says:
 [The verse states —]
 “You shall give him . . . the *Finest*-fleece” (Dt. 18:4).
-[*Finest*¹⁴⁴. Also “first.” Cf. *Pisqa’* 165.4. implies a second],
+[*Finest*¹⁴⁴ implies a second],
 yielding fleece shorn from a minimum of two sheep.
 “Of your *flock*” (Dt. 18:4)—
 [since “flock”, as a plural noun, implies two more],
@@ -26590,7 +26574,7 @@ this final gift yields fleece
 [from a total of five sheep!
 
 footnotes:
-¹⁴⁴ Heb: r’eishit
+¹⁴⁴ Heb: r’eishit. Also “first.” Cf. Pisqa’ 165.4.
 
 
 
@@ -26611,11 +26595,11 @@ to *stand* and serve” (Dt. 18:5).
 **proper [levitical] service**
 **is performed while *standing*.**
 **Therefore, if he served while seated,**
-**his service is disqualified.**¹⁴⁶ 155.1.
+**his service is disqualified.**¹⁴⁶
 
 footnotes:
 ¹⁴⁵ H:198; JN2:39-40.
-¹⁴⁶ Cf. Pisqa’
+¹⁴⁶ Cf. Pisqa’ 155.1.
 
 
 ###### Sifrei Devarim 167:2
@@ -26645,13 +26629,13 @@ footnotes:
 
 
 **Pisqa’ 168**¹⁴⁸
-1. “Now, should *the Levite*¹⁴⁹ The Levite at issue here is, in the terminology of Deuteronmy, “a levitical Priest” (*kohanim halewiyim;* Dt. 18:1ff.), not a separate “Levite” clan. Therefore, Sifre’s entire discussion in *Pisqa’* 168 assumes that “the Levite” is a full-fledged Priest with certain “levitical” prerogatives, such as a claim to levitically-directed tithes. come from one of your towns in all Israel” (Dt. 18:6).
+1. “Now, should *the Levite*¹⁴⁹ come from one of your towns in all Israel” (Dt. 18:6).
 Is it possible to say that
 [the verse applies only to] a lineal descendant of Levi?
 The Teaching states:
 “From one of your *gates*” (Dt. 18:6)—
 this refers to those
-who have *not* established *their gates*¹⁵⁰ literally, “gates.” In the present context, “residences.” in another location
+who have *not* established *their gates*¹⁵⁰ in another location
 [outside of Jerusalem],
 to the exclusion of Levites
 who *have* established *their gates* in another location.
@@ -26662,8 +26646,8 @@ who are [blemished and] unfit for service.
 
 footnotes:
 ¹⁴⁸ H:198;JN2:42-43.
-¹⁴⁹ Heb: halewi.
-¹⁵⁰ Heb: sha`arecha;
+¹⁴⁹ Heb: halewi. The Levite at issue here is, in the terminology of Deuteronmy, “a levitical Priest” (kohanim halewiyim; Dt. 18:1ff.), not a separate “Levite” clan. Therefore, Sifre’s entire discussion in Pisqa’ 168 assumes that “the Levite” is a full-fledged Priest with certain “levitical” prerogatives, such as a claim to levitically-directed tithes.
+¹⁵⁰ Heb: sha`arecha; literally, “gates.” In the present context, “residences.”
 
 
 ###### Sifrei Devarim 168:2
@@ -26689,7 +26673,7 @@ in *any* area of your settlements.
 2. “And comes with *whole-hearted yearning*” (Dt. 18:6)—
 on what basis do you claim that
 [a levitical] Priest who wants to raise his hands [for the Priestly Blessing]
-at a Watch¹⁵¹. Priestly families were divided into 52 Watches or “shifts”(*mishmar/ot*) of a week’s duration (see 1Chron,24:7-31, M. Suk.5:7-8). At issue here is the practice of trading among the assigned shifts. other than his assigned one
+at a Watch¹⁵¹ other than his assigned one
 may do so?
 The Teaching states:
 “And comes with *whole-hearted* yearning” (Dt. 18:6)—
@@ -26705,7 +26689,7 @@ The Teaching states:
 the Blessing out of assigned sequence].
 
 footnotes:
-¹⁵¹ Hebrew: mishmar
+¹⁵¹ Hebrew: mishmar. Priestly families were divided into 52 Watches or “shifts”(mishmar/ot) of a week’s duration (see 1Chron,24:7-31, M. Suk.5:7-8). At issue here is the practice of trading among the assigned shifts.
 
 
 ###### Sifrei Devarim 168:4
@@ -26788,7 +26772,7 @@ to [offer] the [optional sacrifices of the] Pilgrimage-festivals
 that are not due on those Festivals
 [e.g., Voluntary-offerings¹⁵⁵ and Vow-offerings]?¹⁵⁶
 The Teaching states:
-“Excluding what has been sold-off of the patrimony of their ancestors”¹⁵⁷ literally: “fathers.” (Dt. 18:8)—
+“Excluding what has been sold-off of the patrimony of their ancestors”¹⁵⁷ (Dt. 18:8)—
 What did their ancestors sell to each other?
 [They would barter the weeks of their Watches, saying:]
 You’ll take your week’s [share in addition to mine,]
@@ -26797,7 +26781,7 @@ and I’ll take my week’s [share in addition to yours]!
 footnotes:
 ¹⁵⁵ Described at Lv. 2:1ff.
 ¹⁵⁶ Described at Lv. 7:16-18.
-¹⁵⁷ Heb: ha’avot;
+¹⁵⁷ Heb: ha’avot; literally: “fathers.”
 
 
 
@@ -26829,10 +26813,10 @@ footnotes:
 
 
 **“Which HASHEM your God is giving you” (Dt. 18:9)—**
-**because you deserve it.**¹⁵⁹ 156.1,162.1, 297.1, etc
+**because you deserve it.**¹⁵⁹
 
 footnotes:
-¹⁵⁹ Cf. Pisqa’ot
+¹⁵⁹ Cf. Pisqa’ot 156.1,162.1, 297.1, etc
 
 
 ###### Sifrei Devarim 170:3
@@ -26867,11 +26851,11 @@ and to understand [them].
 
 **Pisqa’ 171**¹⁶⁰
 1. **“There shall not be found among you” (Dt. 18:10)—**
-**so caution the court to be vigilant about it!**¹⁶¹ per. 13:22.
+**so caution the court to be vigilant about it!**¹⁶¹
 
 footnotes:
 ¹⁶⁰ H:199-200; JN2:45-48.
-¹⁶¹ //Sifra, ‘akharei mot,
+¹⁶¹ //Sifra, ‘akharei mot, per. 13:22.
 
 
 ###### Sifrei Devarim 171:2
@@ -26888,10 +26872,10 @@ footnotes:
 **How do I know that**
 **[the prohibition] includes his sons’ sons or daughters’ sons?**
 **The Teaching states elsewhere:**
-**“None of *his descendants* shall be given to pass through Molekh” (Lv. 18:21)**¹⁶², par. 10:6.
+**“None of *his descendants* shall be given to pass through Molekh” (Lv. 18:21)**¹⁶²
 
 footnotes:
-¹⁶² //Sifra, qedoshim
+¹⁶² //Sifra, qedoshim, par. 10:6.
 
 
 ###### Sifrei Devarim 171:3
@@ -26940,13 +26924,13 @@ footnotes:
 **קוֹסֵם קְסָמִים**, אֶחָד קֶסֶם מְרֻבֶּה וְאֶחָד קֶסֶם מוּעָט, לְחַיֵּב עַל כָּל קֶסֶם וְקֶסֶם.
 
 
-3. “An augur of *auguries*”¹⁶⁴ The procedure of “augury” is explained immediately below. *(*Dt. 18:10)—
+3. “An augur of *auguries*”¹⁶⁴ *(*Dt. 18:10)—
 all the same is one who augers many auguries
 and the augur of a few—
 he is held liable for each and every augury.
 
 footnotes:
-¹⁶⁴ qosem qesamim.
+¹⁶⁴ qosem qesamim. The procedure of “augury” is explained immediately below.
 
 
 ###### Sifrei Devarim 171:5
@@ -26993,14 +26977,14 @@ anyone who passes his son or daughter through fire” (Dt. 18:10)—
 R. Judah says:
 This refers to one who passes his son or daughter
 through [the rite of] a foreign cult,
-and *cuts*¹⁶⁷ in this context, “cutting” means to “seal a pact.” a covenant with it.
+and *cuts*¹⁶⁷ a covenant with it.
 As it is said:
 “Like the calf which they *cut* in two¹⁶⁸
 and then passed between the parts” (Jer. 34:18). ¹⁶⁹
 
 footnotes:
 ¹⁶⁶ That is, a gentile.
-¹⁶⁷ Heb: koret;
+¹⁶⁷ Heb: koret; in this context, “cutting” means to “seal a pact.”
 ¹⁶⁸ Jeremiah’s reference is to the description of “the covenant between the parts” at Gn. 15:9-19.
 ¹⁶⁹ F:218, ls. 10-13 regards 161.4 as a marginal insertion.
 
@@ -27015,13 +26999,13 @@ footnotes:
 
 5. **“An oracle”**¹⁷⁰ ***(*Dt. 18:10)—**
 **R. Ishmael says:**
-**This one passes his hand over his eye**¹⁷¹; root, *`-y-n.* Another possible derivation is the root: *`-n-n,* “cloud” (BDB, p. 778)
-**before responding**.¹⁷² per. 6:2, T. Shab. 7:14.
+**This one passes his hand over his eye**¹⁷¹
+**before responding**.¹⁷²
 
 footnotes:
 ¹⁷⁰ Heb: me`onen.
-¹⁷¹ Heb: `ayin
-¹⁷² Cf. Sifra, qedoshim,
+¹⁷¹ Heb: `ayin; root, `-y-n. Another possible derivation is the root: `-n-n, “cloud” (BDB, p. 778)
+¹⁷² Cf. Sifra, qedoshim, per. 6:2, T. Shab. 7:14.
 
 
 ###### Sifrei Devarim 171:8
@@ -27039,11 +27023,11 @@ footnotes:
 **the wheat harvest will be exceptional,**
 **but [trade in] uprooted beans will be bad.**
 **And sages say:**
-**These deceive the eyes**¹⁷³ A second word-play based upon the root, *`-y-n.*
+**These deceive the eyes**¹⁷³
 **[through apparitions].**¹⁷⁴
 
 footnotes:
-¹⁷³ Heb: `aynayim.
+¹⁷³ Heb: `aynayim. A second word-play based upon the root, `-y-n.
 ¹⁷⁴ // T. Shab. 7:14.
 
 
@@ -27055,8 +27039,8 @@ footnotes:
 **וּמְנַחֵשׁ**, אֵיזֶהוּ מְנַחֵשׁ? כְּגוֹן הָאוֹמֵר: נָפְלָה פִּתִּי מִפִּי, נָפְלָה מַקְלִי מִיָּדִי, עָבַר נָחָשׁ מִימִינִי, וְשׁוּעָל מִשְּׂמֹאלִי, וּפָסַק צְבִי אֶת הַדֶּרֶךְ לְפָנַי,
 
 
-6. **“Or an omen-whisperer”**¹⁷⁵ “to hiss.” See *nakhash* (“snake”) below. **(Dt. 18:10).**
-**What, precisely, is an “omen-whisperer”?**¹⁷⁶ per. 6:2.
+6. **“Or an omen-whisperer”**¹⁷⁵ **(Dt. 18:10).**
+**What, precisely, is an “omen-whisperer”?**¹⁷⁶
 **For example, one of them might say:**
 **my bread has fallen from my mouth**
 **[and it’s not a good omen]!**
@@ -27066,8 +27050,8 @@ footnotes:
 **or a deer is blocking my way!**
 
 footnotes:
-¹⁷⁵ Heb: minakhesh;
-¹⁷⁶ Cf. Sifra, qedoshim,
+¹⁷⁵ Heb: minakhesh; “to hiss.” See nakhash (“snake”) below.
+¹⁷⁶ Cf. Sifra, qedoshim, per. 6:2.
 
 
 ###### Sifrei Devarim 171:10
@@ -27144,13 +27128,13 @@ footnotes:
 (סנהדרין פ״ז מ״ז) **וְשֹׁאֵל אוֹב** – זֶה פִּיתוֹם הַמְדַבֵּר מִשֶּׁחְיוֹ.
 
 
-**“Or a spirit-medium”**¹⁸¹So the text of Scripture and Sifre. The mishnaic parallel at M. San.7:7 employs the rabbinic synonym, *ba`al ‘ov.***(Dt. 18:11)—**
+**“Or a spirit-medium”**¹⁸¹**(Dt. 18:11)—**
 **this is a ventriloquist who makes**
 **[the dead seem]**
 **to speak from his armpit.**
 
 footnotes:
-¹⁸¹ Heb: sho’el ‘ov.
+¹⁸¹ Heb: sho’el ‘ov. So the text of Scripture and Sifre. The mishnaic parallel at M. San.7:7 employs the rabbinic synonym, ba`al ‘ov.
 
 
 ###### Sifrei Devarim 172:3
@@ -27177,10 +27161,10 @@ footnotes:
 
 
 **The practitioners themselves are sentenced to stoning,**
-**and those who consult them are forewarned.**¹⁸³ per.7:10.
+**and those who consult them are forewarned.**¹⁸³
 
 footnotes:
-¹⁸³ //M. San.7:7 and Sifra, qedoshim,
+¹⁸³ //M. San.7:7 and Sifra, qedoshim, per.7:10.
 
 
 ###### Sifrei Devarim 172:5
@@ -27194,7 +27178,7 @@ footnotes:
 2. “Or a petitioner of the dead”¹⁸⁴ (Dt. 18:11).
 All the same is
 [the rule regarding]
-one who conjures through a necromantic apparition¹⁸⁵ H:201 translates: “by divination”; JN2:49: “through his penis.” See Rashi, B. San. 65b, s.v., *zachrut.*
+one who conjures through a necromantic apparition¹⁸⁵
 and one who petitions a skull.
 What is the difference between [the results of]
 conjuring through a necromantic apparition
@@ -27208,7 +27192,7 @@ and accepts petitions on the Sabbath.
 
 footnotes:
 ¹⁸⁴ Heb: doresh ‘el hameitim.
-¹⁸⁵ So Jastrow, p. 398, s.v. zechuru.
+¹⁸⁵ So Jastrow, p. 398, s.v. zechuru. H:201 translates: “by divination”; JN2:49: “through his penis.” See Rashi, B. San. 65b, s.v., zachrut.
 
 
 
@@ -27275,7 +27259,7 @@ footnotes:
 
 
 3. “Be *whole* (*tamim*) with HASHEM your God” (Dt. 18:13).
-If you *are innocent*,¹⁸⁸.The assonance of *tam* (“complete, whole, innocent”) and *tamim* (“perfect”) governs the exegetical thought of this unit.
+If you *are innocent*,¹⁸⁸
 your portion is with HASHEM your God.
 And so David said:
 “And I, in my innocence,¹⁸⁹ shall walk.
@@ -27285,7 +27269,7 @@ Spare me and show me mercy” (Ps. 26:11).
 and helped me stand before You forever” (Ps. 41:13).
 
 footnotes:
-¹⁸⁸ Heb: tam
+¹⁸⁸ Heb: tam.The assonance of tam (“complete, whole, innocent”) and tamim (“perfect”) governs the exegetical thought of this unit.
 ¹⁸⁹ Heb: tummi.
 
 
@@ -27317,11 +27301,11 @@ you will indeed be whole with HASHEM your God.
 **Pisqa’ 174**¹⁹⁰
 1. “For these nations which you are dispossessing” (Dt. 18:14).
 **Perform the commandment specified in this context,**
-**for by virtue of this will you dispossess these nations**.¹⁹¹ 156.1, 162.1, 170.1, 173.3, 174.1, 297, etc., for Sifre’s usage of this very common trope.
+**for by virtue of this will you dispossess these nations**.¹⁹¹
 
 footnotes:
 ¹⁹⁰ H:201-202; JN2:52.
-¹⁹¹ Cf. Pisqa’ot
+¹⁹¹ Cf. Pisqa’ot 156.1, 162.1, 170.1, 173.3, 174.1, 297, etc., for Sifre’s usage of this very common trope.
 
 
 ###### Sifrei Devarim 174:2
@@ -27422,10 +27406,10 @@ footnotes:
 **“I will raise up for them a prophet” (Dt. 18:18)—**
 **indeed, you learn from this that,**
 **as a reward for their awe,**
-**they became worthy of having prophets arise for them.**¹⁹⁵, 9. Cf. Mechilta Shimon-Nelson, *bakhodesh,* p.253.
+**they became worthy of having prophets arise for them.**¹⁹⁵
 
 footnotes:
-¹⁹⁵ //Mechilta Ishmael, bakhodesh
+¹⁹⁵ //Mechilta Ishmael, bakhodesh, 9. Cf. Mechilta Shimon-Nelson, bakhodesh, p.253.
 
 
 ###### Sifrei Devarim 176:3
@@ -27439,10 +27423,10 @@ footnotes:
 **“And I shall place my words in his mouth” (Dt. 18:18)—**
 **My words will I place in his mouth,**
 **but I will not speak to him face to face**
-**[as I do with Moses].**¹⁹⁶ 11:8.
+**[as I do with Moses].**¹⁹⁶
 
 footnotes:
-¹⁹⁶ This material, lacking in most sources for Sifre, has a loose parallel at SZ, beha`alotecha,
+¹⁹⁶ This material, lacking in most sources for Sifre, has a loose parallel at SZ, beha`alotecha, 11:8.
 
 
 ###### Sifrei Devarim 176:4
@@ -27542,11 +27526,11 @@ footnotes:
 1. “But the prophet so defiant as to speak a word in My Name
 which I did not order him to speak . . .*shall die*” (Dt. 18:20).
 **Where the mode of execution is unspecified by the Torah,**
-**we assume strangulation**.²⁰⁴ 155.1 and Mechilta Ishmael, *neziqin*, 5.
+**we assume strangulation**.²⁰⁴
 
 footnotes:
 ²⁰³ H:203; JN2:56-57.
-²⁰⁴ See, for example, Pisqa’
+²⁰⁴ See, for example, Pisqa’ 155.1 and Mechilta Ishmael, neziqin, 5.
 
 
 ###### Sifrei Devarim 178:2
@@ -27663,10 +27647,10 @@ footnotes:
 
 
 **“Designate for *yourself*” (Dt. 19:2)—**
-**but not for [gentile] others.**²⁰⁸ 116.2
+**but not for [gentile] others.**²⁰⁸
 
 footnotes:
-²⁰⁸ Cf. Pisqa’
+²⁰⁸ Cf. Pisqa’ 116.2
 
 
 ###### Sifrei Devarim 180:3
@@ -27735,10 +27719,10 @@ footnotes:
 
 **“Which HASHEM your God is bequeathing to you” (Dt. 19:3)—**
 **this includes the trans-Jordanian territories**
-**[of Gad, Reuben, and Menasseh].**²¹¹ 164.1
+**[of Gad, Reuben, and Menasseh].**²¹¹
 
 footnotes:
-²¹¹ Cf. Sifre Nu, 160 and Pisqa’
+²¹¹ Cf. Sifre Nu, 160 and Pisqa’ 164.1
 
 
 ###### Sifrei Devarim 180:8
@@ -27751,10 +27735,10 @@ footnotes:
 
 “So that any one who unwittingly kills [an innocent party]
 might seek *asylum* there” (Dt. 19:3)—
-so that he needn’t be expelled from city to city.²¹² 183.2
+so that he needn’t be expelled from city to city.²¹²
 
 footnotes:
-²¹² Cf. Pisqa’
+²¹² Cf. Pisqa’ 183.2
 
 
 
@@ -27869,7 +27853,7 @@ footnotes:
 
 5. What does the Teaching add
 by the three-fold repetition of the term:
-**“His kinsman” (Dt. 19:4), “his kinsman” (Dt. 19:5), and “his kinsman” (Dt. 19:5)?**²¹⁹ without intending to or previously hating him, or joined his *kinsman* in the forest to chop wood, . . . and the axe-handle struck his *kinsman*, and he died.” See *Pisqa’* 182 below
+**“His kinsman” (Dt. 19:4), “his kinsman” (Dt. 19:5), and “his kinsman” (Dt. 19:5)?**²¹⁹
 **The [first] k*insman* excludes [gentile] others**
 **[from the rule of blood-vengeance];**²²⁰
 **The [second] *kinsman* excludes the resident alien;**²²¹
@@ -27880,7 +27864,7 @@ by the three-fold repetition of the term:
 **he *wouldn’t* be expelled from his city?**²²²
 
 footnotes:
-²¹⁹ Dt. 19:4-5 reads: “One who beat his kinsman
+²¹⁹ Dt. 19:4-5 reads: “One who beat his kinsman without intending to or previously hating him, or joined his kinsman in the forest to chop wood, . . . and the axe-handle struck his kinsman, and he died.” See Pisqa’ 182 below
 ²²⁰ A gentile who unwittingly kills a gentile or an Israelite is neither protected from blood-vengeance nor entitled to take it. See M. Mak.2:3.
 ²²¹ =M. Mak.2:3, Acccording to this Mishnah: “A resident alien may not be expelled from his city except for causing the unwitting death of another resident alien.”.
 ²²² Cf. M. Mak.2:3.
@@ -27962,10 +27946,10 @@ footnotes:
 **[while disciplining him],**
 **or an agent of the court**
 **[who accidentally kills a prisoner**
-**while administering lashes].**²²⁶, 4. In each case, the death was caused by a well-intentioned, but misapplied, desire to fulfill the commandment to administer corporal punishment.
+**while administering lashes].**²²⁶
 
 footnotes:
-²²⁶ =M. Mak.2:2; //T. Mak.2:5, cf. Mechilta Ishmael, neziqin
+²²⁶ =M. Mak.2:2; //T. Mak.2:5, cf. Mechilta Ishmael, neziqin, 4. In each case, the death was caused by a well-intentioned, but misapplied, desire to fulfill the commandment to administer corporal punishment.
 
 
 
@@ -28041,10 +28025,10 @@ footnotes:
 
 
 “He shall take refuge in *one* of these cities and live” (Dt. 19:5)—
-so that he needn’t be expelled from city to city.²³¹ 180.2
+so that he needn’t be expelled from city to city.²³¹
 
 footnotes:
-²³¹ Cf. Pisqa’
+²³¹ Cf. Pisqa’ 180.2
 
 
 ###### Sifrei Devarim 183:5
@@ -28069,10 +28053,10 @@ the *blood-avenger* is responsible for pursuit.
 
 “For his heart boiled in rage, yet he *hadn’t hated* him” (Dt. 19:7)—
 **So, if he’d hated him,**
-**he wouldn’t be expelled from his city**?²³² 181.5.
+**he wouldn’t be expelled from his city**?²³²
 
 footnotes:
-²³² //M. Mak.2:2. See also Pisqa’
+²³² //M. Mak.2:2. See also Pisqa’ 181.5.
 
 
 ###### Sifrei Devarim 183:7
@@ -28099,10 +28083,10 @@ R. Judah says:
 
 “Therefore, I command you, saying” (Dt. 19:7)—
 **this clause cautions the court**
-**to be vigilant [in applying the rule].**²³³ 171.1.
+**to be vigilant [in applying the rule].**²³³
 
 footnotes:
-²³³ Cf. Pisqa’
+²³³ Cf. Pisqa’ 171.1.
 
 
 
@@ -28120,11 +28104,11 @@ footnotes:
 1. “If HASHEM your God will expand your border” (Dt. 19:8).
 **Perform the commandment stated in this scriptural context,**
 **in reward for which,**
-**“HASHEM your God will expand your border”**²³⁵ 156.1, 162.1, 170.1, 174.1, 297. (Dt. 19:8).
+**“HASHEM your God will expand your border”**²³⁵ (Dt. 19:8).
 
 footnotes:
 ²³⁴ H:206; JN2:66.
-²³⁵ Cf. Pisqa’ot
+²³⁵ Cf. Pisqa’ot 156.1, 162.1, 170.1, 174.1, 297.
 
 
 ###### Sifrei Devarim 184:2
@@ -28173,11 +28157,11 @@ On this basis you teach:
 **And in the future [after the conquest of the Land],**
 **they will designate another *three*.**
 **Three plus three—that equals six,**
-**and *another three* (Dt. 19:9)—equals nine.**²³⁷ 164.1.
+**and *another three* (Dt. 19:9)—equals nine.**²³⁷
 
 footnotes:
 ²³⁶ H:206; JN2:67.
-²³⁷ Cf. M.Mak. 2:4. See also Pisqa’
+²³⁷ Cf. M.Mak. 2:4. See also Pisqa’ 164.1.
 
 
 ###### Sifrei Devarim 185:2
@@ -28221,14 +28205,14 @@ Plus *three* (Dt. 19:9)—equals twelve.
 (דברים יט י) **וְלֹא יִשָּׁפֵךְ דָּם נָקִי... וְהָיָה עָלֶיךָ דָּמִים** – לְהַזְהִיר בֵּית דִּין עַל כָּךְ.
 
 
-**Pisqa’ 186-187**²³⁸ labeled “186-187.” See Finkelstein’s comment at F:226, n.5. Ish-Shalom:108 suggests that the mss tradition has failed to mark a *saliq pisqa’* between 186 and 187 (which would fall, in F: 226, at the middle of l.6). Pardo notes the problem in his commentary, loc. cit., and divides the text into two units, 186 and 187, as do RH and TA. H:206 and JN2:68 follow F without comment, labeling the material here “*Pisqa’* 186-187.”
+**Pisqa’ 186-187**²³⁸
 1. “Innocent blood shall not be spilled . . . imposing upon you blood-guilt” (Dt. 19:10).
-**Caution the court [to be vigilant about it]!**²³⁹ 186.1
+**Caution the court [to be vigilant about it]!**²³⁹
 *{Pisqa 187}*²⁴⁰
 
 footnotes:
-²³⁸ The materials of F:226 are combined into a jointly-numbered Pisqa’,
-²³⁹ Cf. Pisqa’
+²³⁸ The materials of F:226 are combined into a jointly-numbered Pisqa’, labeled “186-187.” See Finkelstein’s comment at F:226, n.5. Ish-Shalom:108 suggests that the mss tradition has failed to mark a saliq pisqa’ between 186 and 187 (which would fall, in F: 226, at the middle of l.6). Pardo notes the problem in his commentary, loc. cit., and divides the text into two units, 186 and 187, as do RH and TA. H:206 and JN2:68 follow F without comment, labeling the material here “Pisqa’ 186-187.”
+²³⁹ Cf. Pisqa’ 186.1
 ²⁴⁰ See above note.
 
 
@@ -28275,14 +28259,14 @@ footnotes:
 
 
 2. **On this basis R. Yose b. R. Judah taught:**
-**[Originally,]**²⁴². **one who kills a person—**
+**[Originally,]**²⁴² **one who kills a person—**
 **whether unwittingly or intentionally—**
 **they all rush to the cities of refuge.**
 **The court *sends for them***
 **and *brings them* from there.**
 
 footnotes:
-²⁴² So M. Mak.2:6. Sifre and Sifre Nu., 160 agree against the Mishnah in deleting bari’shonah
+²⁴² So M. Mak.2:6. Sifre and Sifre Nu., 160 agree against the Mishnah in deleting bari’shonah.
 
 
 ###### Sifrei Devarim 187:2
@@ -28395,10 +28379,10 @@ footnotes:
 **for the blood of his killer?**
 **The Teaching states:**
 **“So that you may expunge the spilling of innocent blood in Israel” (Dt. 19:13)—**
-**that is, expunge the evil-doers from Israel.**²⁴⁸ 86.2.
+**that is, expunge the evil-doers from Israel.**²⁴⁸
 
 footnotes:
-²⁴⁸ Cf. Sifre Num, 160; cf. T. Mak.3:7 and Pisqa’
+²⁴⁸ Cf. Sifre Num, 160; cf. T. Mak.3:7 and Pisqa’ 86.2.
 
 
 
@@ -28528,12 +28512,12 @@ On what basis do I know that
 **[charges of violating] sacrificial procedures**
 **[require testimony of two witnesses]?**²⁵²
 The Teaching states:
-“For any *sin*”²⁵³ The same word applies to “sin” and the offering that expunges it, the Purification-offering. *(* Dt. 19:15)—
+“For any *sin*”²⁵³ *(* Dt. 19:15)—
 [including one requiring a Purification-offering].
 
 footnotes:
 ²⁵² As discussed at M. Ker.3:1.
-²⁵³ Heb: khata’at.
+²⁵³ Heb: khata’at. The same word applies to “sin” and the offering that expunges it, the Purification-offering.
 
 
 ###### Sifrei Devarim 188:6
@@ -28547,11 +28531,11 @@ footnotes:
 On what basis do I know that
 [this applies to submission to] judicial lashings?
 The Teaching states:
-“Or *any transgression*²⁵⁴ formed from the same root, *kh-t-‘* as *khata’at.* one might commit” (Dt. 19:15)—
+“Or *any transgression*²⁵⁴ one might commit” (Dt. 19:15)—
 [including submission to judicial lashings].
 
 footnotes:
-²⁵⁴ Heb: kheit;
+²⁵⁴ Heb: kheit; formed from the same root, kh-t-‘ as khata’at.
 
 
 ###### Sifrei Devarim 188:7
@@ -28652,14 +28636,14 @@ footnotes:
 **עַל פִּי שְׁנַיִם עֵדִים אוֹ עַל פִּי שְׁלֹשָׁה עֵדִים יָקוּם דָּבָר**, לֹא עַל פִּי כְתָבָם וְלֹא עַל פִּי תוּרְגְּמָן.
 
 
-7. **“On the word**²⁶⁰ literally: “by the mouth.” The addition of *davar* (“the matter” or “the word”) yields the principle of oral recording of testimony. **of two witnesses, or on the word of three witnesses,**
+7. **“On the word**²⁶⁰ **of two witnesses, or on the word of three witnesses,**
 **shall the matter (*davar*) be established” (Dt. 19:15)—**
 **that is, [the testimony must be given orally,]**
 **neither on the basis of their transcribed words,**
 **nor on the basis of an interpreter.**²⁶¹
 
 footnotes:
-²⁶⁰ Heb: `al pi;
+²⁶⁰ Heb: `al pi; literally: “by the mouth.” The addition of davar (“the matter” or “the word”)  yields the principle of oral recording of testimony.
 ²⁶¹ Cf. M.Mak.1:9).
 
 
@@ -28715,7 +28699,7 @@ footnotes:
 1. “If a *malicious* witness offers testimony against a man, charging him *arbitrarily*” (Dt. 19:16).
 Actually, *malicious* implies that he has stolen
 [the defendant’s reputation by]
-“charging him *arbitrarily*”²⁶⁵. Cf. the usage of *sarah* (“rebellious”) at Dt. 13:6/*Pisqa’* 86.1. (Dt. 19:16).
+“charging him *arbitrarily*”²⁶⁵ (Dt. 19:16).
 Actually, *arbitrarily* implies commission of a transgression,
 as it is said [of the lying prophet]:
 “For he spoke *arbitrarily*” (Dt. 13:6).
@@ -28724,7 +28708,7 @@ And He says:
 
 footnotes:
 ²⁶⁴ H:209; JN2:73.
-²⁶⁵ Heb: sarah
+²⁶⁵ Heb: sarah. Cf. the usage of sarah (“rebellious”) at Dt. 13:6/Pisqa’ 86.1.
 
 
 ###### Sifrei Devarim 189:2
@@ -28737,9 +28721,9 @@ footnotes:
 
 2. “Charging *him*” (Dt. 19:16)—
 this explains that a malicious witness
-is liable only if he contradicts *himself*.²⁶⁶189, n. 2
+is liable only if he contradicts *himself*.²⁶⁶
 On this basis they taught:
-**Witnesses are deemed to be refuted**²⁶⁷ “refuted” “discredited,” also “malicious”, depending upon context.
+**Witnesses are deemed to be refuted**²⁶⁷
 **[and thus liable to punishment]**
 **when their own testimony**
 **[as reported by a second pair of witnesses]**
@@ -28763,8 +28747,8 @@ On this basis they taught:
 **on the basis of their own statements.}**
 
 footnotes:
-²⁶⁶ Translation follows H:460. Pisqa;
-²⁶⁷ Heb: zomemin,
+²⁶⁶ Translation follows H:460. Pisqa;189, n. 2
+²⁶⁷ Heb: zomemin, “refuted” “discredited,” also “malicious”, depending upon context.
 ²⁶⁸ The received text of the Mishnah prefers the first-person plural throughout.
 ²⁶⁹ =M. Mak.1:4. The bracketed material contains the remainder of M. Mak.1:4, which has been abbreviated in many versions of Sifre, including F:229.
 ²⁷⁰ If the second witnesses testify that the first could not have witnessed what they claim to have seen, not only accuracty of the first witnesses, but also their motives are called into question.
@@ -28783,17 +28767,17 @@ footnotes:
 
 **Pisqa’ 190**²⁷¹
 1. “Then the two *men* who have a dispute *shall stand* before HASHEM” (Dt. 19:17)—
-that is, the judges sit, but the litigants stand.²⁷² 190.1 is lacking in most versions, and, in the view of F:229, n. 10, is interpolated on the basis of marginalia.
+that is, the judges sit, but the litigants stand.²⁷²
 **Another word:**
 **this warns the litigant to present his argument**
-**only after his opposing litigant arrives.**²⁷³, 20.
+**only after his opposing litigant arrives.**²⁷³
 2. “*Shall* stand” (Dt. 19:17).
 The parties are required to stand.
 
 footnotes:
 ²⁷¹ H:210-212; JN2:74-77.
-²⁷² Pisqa’
-²⁷³ // Mechilta Ishmael, kaspa’
+²⁷² Pisqa’ 190.1 is lacking in most versions, and, in the view of F:229, n. 10, is interpolated on the basis of marginalia.
+²⁷³ // Mechilta Ishmael, kaspa’, 20.
 
 
 ###### Sifrei Devarim 190:2
@@ -28828,7 +28812,7 @@ with whomever.
 Is it possible to say that
 a *woman* could also be qualified to testify?
 “Two (*shnei*) witnesses” (Dt. 19:15) is stated here,
-and “Two (*shnayim*)²⁷⁴ Cf. H:460, *Pisqa’* 190, n. 1 witnesses” (Dt. 17:6) is stated elsewhere.
+and “Two (*shnayim*)²⁷⁴ witnesses” (Dt. 17:6) is stated elsewhere.
 Just as the *two* stated here
 specifies male witnesses, rather than women,
 [*shnei* being gendered masculine],
@@ -28836,7 +28820,7 @@ so, the *shnayim* stated elsewhere
 specifies male witnesses, rather than women.
 
 footnotes:
-²⁷⁴ So MT. RH and Ish-Shalom have: shnei.
+²⁷⁴ So MT. RH and Ish-Shalom have: shnei. Cf. H:460, Pisqa’ 190, n. 1
 
 
 ###### Sifrei Devarim 190:4
@@ -28888,10 +28872,10 @@ But in fact, they stand before the All-Present!
 **And in this connection,**
 **He states:**
 **“Do not wonder why the old days were better than today,**
-**for such a question does not proceed from wisdom”** (Ecc. 7:10). ****²⁷⁵ 190.3 appears at *Pisqa’* 153.2.
+**for such a question does not proceed from wisdom”** (Ecc. 7:10). ****²⁷⁵
 
 footnotes:
-²⁷⁵ Cf. T. RH. 2:3. A virtually identical parallel to Pisqa’
+²⁷⁵ Cf. T. RH. 2:3. A virtually identical parallel to Pisqa’ 190.3 appears at Pisqa’ 153.2.
 
 
 ###### Sifrei Devarim 190:7
@@ -28907,7 +28891,7 @@ footnotes:
 **“And it is reported to you, and you have heard it,**
 **then you shall seek it out *diligently*” *(*Dt. 17:4).**
 **The repetition of *diligently* and *diligently***
-**permits an analogical inference.**²⁷⁶ 93.1 *ad* Dt. 13:15, 149.1 *ad* Dt. 17:4 and 190.4 *ad* Dt. 19:18 for important parallels within Sifre itself.
+**permits an analogical inference.**²⁷⁶
 **This teaches that**
 **They would probe each witness**
 **with seven investigations.**²⁷⁷
@@ -28916,7 +28900,7 @@ footnotes:
 **is confined to seven *investigations*.**
 
 footnotes:
-²⁷⁶ Cf. Pisqa’ot
+²⁷⁶ Cf. Pisqa’ot 93.1 ad Dt. 13:15, 149.1 ad Dt. 17:4 and 190.4 ad Dt. 19:18 for important parallels within Sifre itself.
 ²⁷⁷ =M. San.5:1
 
 
@@ -28961,7 +28945,7 @@ as soon as their testimony
 has been investigated by the court?
 The Teaching states:
 “He has charged his brother *falsely*” (Dt. 19:18).
-On this basis²⁷⁹), two rules may be adduced. you may conclude that
+On this basis²⁷⁹ you may conclude that
 [this rule applies]
 as long as the court
 requires their presence for testimony,
@@ -28973,7 +28957,7 @@ On this basis you might teach that
 **even if there are a hundred of them!**²⁸⁰
 
 footnotes:
-²⁷⁹ That is, on the basis of the duplication of language in Dt. 19:18 (`eid sheqer ha`eid, sheqer `anah
+²⁷⁹ That is, on the basis of the duplication of language in Dt. 19:18 (`eid sheqer ha`eid, sheqer `anah), two rules may be adduced.
 ²⁸⁰ // M. Mak. 1:5.
 
 
@@ -29006,10 +28990,10 @@ then punish *him*.
 **meted out to a refuted witness,**
 **but where is the *warning* against it?**
 **The Teaching states:**
-**“Don’t charge your kinsman with a false accusation” (Ex. 20:13).**²⁸¹ 8, s.v., *harei zeh ‘azhara.* The quotation from Ex. 20:13 is unaccountably missing in most versions, and is supplied by F:231, ls.1-2.
+**“Don’t charge your kinsman with a false accusation” (Ex. 20:13).**²⁸¹
 
 footnotes:
-²⁸¹ Mech. ISH, bakhodesh,
+²⁸¹ Mech. ISH, bakhodesh, 8, s.v., harei zeh ‘azhara. The quotation from Ex. 20:13 is unaccountably missing in most versions, and is supplied by F:231, ls.1-2.
 
 
 ###### Sifrei Devarim 190:12
@@ -29082,10 +29066,10 @@ It is stated here:
 **Just as *show no pity* stated elsewhere**
 **implies monetary compensation [for loss of a limb],**
 **so, too, *show no pity* stated here**
-**implies monetary compensation [for being shamed].**²⁸³ 8.
+**implies monetary compensation [for being shamed].**²⁸³
 
 footnotes:
-²⁸³ Cf. Mechilta Ishmael, neziqin,
+²⁸³ Cf. Mechilta Ishmael, neziqin, 8.
 
 
 ###### Sifrei Devarim 190:15
@@ -29104,10 +29088,10 @@ and it is stated elsewhere:
 **Just as hand and foot stated elsewhere**
 **implies monetary compensation,**
 **so, too, hand and foot stated here**
-**implies monetary compensation.**²⁸⁴ 8.
+**implies monetary compensation.**²⁸⁴
 
 footnotes:
-²⁸⁴ Cf. Mechilta Ishmael, neziqin,
+²⁸⁴ Cf. Mechilta Ishmael, neziqin, 8.
 
 
 ###### Sifrei Devarim 190:16
@@ -29142,29 +29126,29 @@ footnotes:
 9. **Said R. Judah:**
 **Under what circumstances**
 **does [the exemption from war] apply?**
-**If the war is obligatory (*mitzvah*)**²⁸⁶ (“optional”). That is, a war waged to expand the borders of the Land beyond those apportioned by God. Cf. *Pisqa’* 198.2
+**If the war is obligatory (*mitzvah*)**²⁸⁶
 **[for the defense of the Land].**
-**But if the war is imposed *(khovah*)**²⁸⁷ (“obligatory”).
+**But if the war is imposed *(khovah*)**²⁸⁷
 **[as a response to the introduction of a foreign cult],**
 **everyone must go—**
 **even a bride-groom from his bedroom**
-**and a bride from her wedding-canopy.**²⁸⁸ 190, ns.15-17. Cf. the parallel at T. Sotah 7:24.
+**and a bride from her wedding-canopy.**²⁸⁸
 “**When you go off to war against your enemies,**
 **should you see *horse and chariot*” (Dt. 20:1)—**
 **when Israel performs**
 **the will of the All-Present,**
 **all the gentile cavalry**
 **is transformed before them**
-**into a *single horse*,**²⁸⁹ 158.1 for a different exegesis of the use of “horse” as a collective noun.
+**into a *single horse*,**²⁸⁹
 **as it is said:**
-**“He threw *horse* and rider into the sea” (Ex. 15:1).**²⁹⁰ 2.
+**“He threw *horse* and rider into the sea” (Ex. 15:1).**²⁹⁰
 
 footnotes:
-²⁸⁶ // M. Sotah 8:7. MSS Kaufman and Parma at M. Sotah 8:7 read: hareshut
-²⁸⁷ MSS of M. Sotah 8:7 read: mitzvah
-²⁸⁸ //M. Sotah 8:7. For text-critical observations, see F:232, n.1, and H:461, Pisqa’
-²⁸⁹ See Pisqa’
-²⁹⁰ //Mechilta Ishmael, shirah,
+²⁸⁶ // M. Sotah 8:7. MSS Kaufman and Parma at M. Sotah 8:7 read: hareshut (“optional”). That is, a war waged to expand the borders of the Land beyond those apportioned by God. Cf. Pisqa’ 198.2
+²⁸⁷ MSS of M. Sotah 8:7 read: mitzvah (“obligatory”).
+²⁸⁸ //M. Sotah 8:7. For text-critical observations, see F:232, n.1, and H:461, Pisqa’ 190, ns.15-17. Cf. the parallel at T. Sotah 7:24.
+²⁸⁹ See Pisqa’ 158.1 for a different exegesis of the use of “horse” as a collective noun.
+²⁹⁰ //Mechilta Ishmael, shirah, 2.
 
 
 ###### Sifrei Devarim 190:18
@@ -29176,10 +29160,10 @@ footnotes:
 
 
 10. **“When you go off to war against *your* enemies” (Dt. 20:1).**
-**The verse specifies an optional war (*reshut*).**²⁹¹ 198-199 for a fuller discussion of optional and obligatory warfare.
+**The verse specifies an optional war (*reshut*).**²⁹¹
 
 footnotes:
-²⁹¹ See Pisqa’ot
+²⁹¹ See Pisqa’ot 198-199 for a fuller discussion of optional and obligatory warfare.
 
 
 ###### Sifrei Devarim 190:19
@@ -29221,10 +29205,10 @@ footnotes:
 **“Have no fear of them, for HASHEM your *God is with you*,**
 ***Who brought you up* from the land of Egypt” (Dt. 20:1)—**
 **the One who brought you up from the land of Egypt,**
-**is the very One Who is with you in times of trouble.**²⁹² 2, s.v. *weki sus ‘akhad hayah*
+**is the very One Who is with you in times of trouble.**²⁹²
 
 footnotes:
-²⁹² //Mech ISH, shirah,
+²⁹² //Mech ISH, shirah, 2, s.v. weki sus ‘akhad hayah
 
 
 
@@ -29443,10 +29427,10 @@ footnotes:
 **that his [childless] brother**
 **was killed in battle**
 **[thus releasing her to marry anyone]—**
-**all these may return from war.**³⁰¹ 196.1 for a more complete annotation of the levir and the woman awaiting his decision.
+**all these may return from war.**³⁰¹
 
 footnotes:
-³⁰¹ Cf. Pisqa’
+³⁰¹ Cf. Pisqa’ 196.1 for a more complete annotation of the levir and the woman awaiting his decision.
 
 
 ###### Sifrei Devarim 193:5
@@ -29527,7 +29511,7 @@ footnotes:
 **I might infer only that**
 **[this exemption] applies to a house (*bayit*)!**
 **On what basis do I know to include**
-**a storage shed for straw (*beit***³⁰⁴ is the construct state of *bayit* (Heb: “house”). The point of the exegesis is to include in the rule items designated for shelter of any kind. ***hateven),***
+**a storage shed for straw (*beit***³⁰⁴ ***hateven),***
 **a cattle-barn (*beit habaqar*),**
 **a wood-shed (*beit ha`eitzim),***
 **or a silo (*beit ha-‘otzarot*)*?***
@@ -29547,7 +29531,7 @@ footnotes:
 **must be excluded from the exemption.**³⁰⁶
 
 footnotes:
-³⁰⁴ Beit
+³⁰⁴ Beit is the construct state of bayit (Heb: “house”). The point of the exegesis is to include in the rule items designated for shelter of any kind.
 ³⁰⁵ //M. Sotah 8:2.
 ³⁰⁶ Cf. M. Sotah 8:3.
 
@@ -29587,10 +29571,10 @@ this prevents a robber [from claiming an exemption].
 
 **“*Lest* he die in battle” (Dt. 20:5)—**
 **failing to heed the instructions of the Warrior Priest,**
-**he will eventually die in battle.**³⁰⁷ 195.2.
+**he will eventually die in battle.**³⁰⁷
 
 footnotes:
-³⁰⁷ Cf. Pisqa’
+³⁰⁷ Cf. Pisqa’ 195.2.
 
 
 ###### Sifrei Devarim 194:6
@@ -29608,12 +29592,12 @@ footnotes:
 **and elsewhere it is stated:**
 **“*Another* man will take her” (Dt. 20:7; cf. Dt. 28:30)—**
 **just as the *other man* discussed elsewhere**
-**implies a stranger,**³⁰⁸ commonly denotes a gentile. Here, it refers to an Israelite who has no kinship ties to a particular Israelite family.
+**implies a stranger,**³⁰⁸
 **so, too, the *other man* discussed here**
 **implies a stranger.**³⁰⁹
 
 footnotes:
-³⁰⁸ Heb: nochri;
+³⁰⁸ Heb: nochri; commonly denotes a gentile. Here, it refers to an Israelite who has no kinship ties to a particular Israelite family.
 ³⁰⁹ //T. Sotah 7:22.
 
 
@@ -29639,11 +29623,11 @@ footnotes:
 **or one who *received it* as a gift?**
 **The Teaching states:**
 **“Who has *planted*” (Dt. 20:6)—**
-**[*planting* includes any form of acquisition of the vineyard].**³¹¹ 194.1.
+**[*planting* includes any form of acquisition of the vineyard].**³¹¹
 
 footnotes:
 ³¹⁰ H:215-216; JN2:84-85.
-³¹¹ //M. Sotah 8:2. Cf. Pisqa’
+³¹¹ //M. Sotah 8:2. Cf. Pisqa’ 194.1.
 
 
 ###### Sifrei Devarim 195:2
@@ -29683,10 +29667,10 @@ footnotes:
 
 
 **R. Eliezer b. Jacob says:**
-**I interpret *vineyard* to mean just that!**³¹³ 194.2.
+**I interpret *vineyard* to mean just that!**³¹³
 
 footnotes:
-³¹³ Cf. T. Sotah 7:18 and Pisqa’
+³¹³ Cf. T. Sotah 7:18 and Pisqa’ 194.2.
 
 
 ###### Sifrei Devarim 195:4
@@ -29730,10 +29714,10 @@ footnotes:
 
 **“Lest he die in battle” (Dt. 20:6)—failing to heed**
 **the instructions of the Warrior Priest,**
-**he will eventually die in battle.**³¹⁵ 194.2
+**he will eventually die in battle.**³¹⁵
 
 footnotes:
-³¹⁵ Cf. Pisqa’
+³¹⁵ Cf. Pisqa’ 194.2
 
 
 ###### Sifrei Devarim 195:7
@@ -29773,21 +29757,21 @@ footnotes:
 **Pisqa’ 196**³¹⁷
 1. **“Who is the man who has betrothed a *woman*” (Dt. 20:7)—**
 **the same ruling applies to**
-**one who betroths *a young lady*,**³¹⁸, literally, “a virgin.”
+**one who betroths *a young lady*,**³¹⁸
 **and one who betroths a *widow*,**
-**or [a woman] awaiting the levir’s**³¹⁹; “brother-in-law.” In particular, a man designated to marry the wife of his deceased, childless brother, or to release her from this marriage by a rite of “loosening the shoe” (*khalitzah;* Dt. 25:5-11 and *Pisqa’ot* 188-291.) While awaiting the *yavam’s* decision to marry or to release her, the woman occupies the status of *shomeret yevam* (“awaiting the levir”). **decision**
+**or [a woman] awaiting the levir’s**³¹⁹ **decision**
 **[to either marry or release her],**
 **or even if the levir heard**
 **that his childless brother**
 **was killed in battle**
 **[thus releasing the wife from her obligation to the levir]—**
-**all these may return [from war].**³²⁰ 193.1.
+**all these may return [from war].**³²⁰
 
 footnotes:
 ³¹⁷ H:216; JN2:86.
-³¹⁸ Heb: betulah
-³¹⁹ Heb: yavam
-³²⁰ //M.Sotah 8:2; cf. T.Sotah 7:19. Cf. the virtually identical formulation at Pisqa’
+³¹⁸ Heb: betulah, literally, “a virgin.”
+³¹⁹ Heb: yavam; “brother-in-law.” In particular, a man designated to marry the wife of his deceased, childless brother, or to release her from this marriage by a rite of “loosening the shoe” (khalitzah; Dt. 25:5-11 and Pisqa’ot 188-291.) While awaiting the yavam’s decision to marry or to release her, the woman occupies the status of shomeret yevam (“awaiting the levir”).
+³²⁰ //M.Sotah 8:2; cf. T.Sotah 7:19. Cf. the virtually identical formulation at Pisqa’ 193.1.
 
 
 ###### Sifrei Devarim 196:2
@@ -29805,19 +29789,19 @@ one marrying a *suitable* woman.
 **one who remarries his [divorced] wife;**
 **or a widow marrying a High Priest;**
 **or a divorcee, or a wife**
-**—released by the levir**³²¹; “the released one.”**—**
+**—released by the levir**³²¹**—**
 **who marries a common Priest.**
-**Or a woman of impaired lineage,**³²², “a woman born of parents whose marriage is forbidden,” e.g., of close relatives. The male correlate is *mamzer. Mamzerim* (plural) may marry other *mamzerim*, as well as *netinim,* but are prohibited from marrying Israelites of unimpaired lineage.
-**or a descendant of outcastes,**³²³ literally, “one predisposed [to servitude].” The term is used as a title for descendents of the people of Gibeon who, according to Josh. 9:17-27, were condemned to serve other Israelites in perpetuity as “drawers of water and hewers of wood.”
+**Or a woman of impaired lineage,**³²²
+**or a descendant of outcastes,**³²³
 **who marries into Israel;**
 **or an Israelite daughter**
 **who marries a man of impaired lineage**
 **or a descendant of outcastes.**
 
 footnotes:
-³²¹ Heb: khalutzah
-³²² Heb: mamzeret
-³²³ Heb: netin;
+³²¹ Heb: khalutzah; “the released one.”
+³²² Heb: mamzeret, “a woman born of parents whose marriage is forbidden,” e.g., of close relatives. The male correlate is mamzer. Mamzerim (plural) may marry other mamzerim, as well as netinim, but are prohibited from marrying Israelites of unimpaired lineage.
+³²³ Heb: netin; literally, “one predisposed [to servitude].” The term is used as a title for descendents of the people of Gibeon who, according to Josh. 9:17-27, were condemned to serve other Israelites in perpetuity as “drawers of water and hewers of wood.”
 
 
 ###### Sifrei Devarim 196:3
@@ -29937,12 +29921,12 @@ footnotes:
 **[in defense of the borders of the Land],**
 **everyone must go—**
 **even a bride-groom from his bedroom**
-**and a bride from her wedding-canopy**³³⁰ 190.9.
+**and a bride from her wedding-canopy**³³⁰
 
 footnotes:
 ³²⁸ H:216-217;JN2:88.
 ³²⁹ =M. Sotah 8:6
-³³⁰ Cf. M.Sotah 8:7; //T.Sotah 7:24. See Pisqa’
+³³⁰ Cf. M.Sotah 8:7; //T.Sotah 7:24. See Pisqa’ 190.9.
 
 
 
@@ -30106,10 +30090,10 @@ it is destined to *wage war* against you.
 
 
 “Then you shall lay siege to it” (Dt. 20:12)—
-including starvation, thirst, and death by disease.³³⁴ 199.1.
+including starvation, thirst, and death by disease.³³⁴
 
 footnotes:
-³³⁴ Cf. Pisqa’
+³³⁴ Cf. Pisqa’ 199.1.
 
 
 ###### Sifrei Devarim 200:6
@@ -30196,10 +30180,10 @@ footnotes:
 **the cities of those [Canaanite] gentiles**
 **do not fall under this Teaching.**
 **“But—in the cities of those peoples, you must not leave a soul alive” (Dt. 20:16)—**
-**they shall die by the sword.**³³⁶ 17, s.v., *mah lehalan besayyif*
+**they shall die by the sword.**³³⁶
 
 footnotes:
-³³⁶ Mech ISH, neziqin,
+³³⁶ Mech ISH, neziqin, 17, s.v., mah lehalan besayyif
 
 
 ###### Sifrei Devarim 201:3
@@ -30280,11 +30264,11 @@ you shall be called sinners against HASHEM your God.
 **Pisqa’ 203**³³⁸
 1. “*If* you lay siege to a city” (Dt. 20:19)—
 This verse concerns an optional war
-[of territorial expansion].³³⁹ 190.8
+[of territorial expansion].³³⁹
 
 footnotes:
 ³³⁸ H:219; JN2:95-96
-³³⁹ Cf. Pisqa’
+³³⁹ Cf. Pisqa’ 190.8
 
 
 ###### Sifrei Devarim 203:2
@@ -30552,12 +30536,12 @@ On this basis they taught:
 **This was when Elazar b. Dinai showed up,**
 **followed by Tekhinah b. Perishah.**
 **Known also as “the Boy Wonder,”**
-**he became notorious as “the Son of the Murderer.”**³⁴⁷ XX 6.
+**he became notorious as “the Son of the Murderer.”**³⁴⁷
 
 footnotes:
 ³⁴⁵ H:220-221; JN2:98-100.
 ³⁴⁶ =M. Sotah 9:9; T. Sotah 14:1.
-³⁴⁷ =M. Sotah 9:9. For details about the traditions of these obscure figures, see Albeck, 3:392-393, and Josephus, Antiquities
+³⁴⁷ =M. Sotah 9:9. For details about the traditions of these obscure figures, see Albeck, 3:392-393, and Josephus, Antiquities XX 6.
 
 
 ###### Sifrei Devarim 205:2
@@ -30797,18 +30781,18 @@ but *not* the elders of Jerusalem.
 **While a heifer qualifies [for the rite of the Red Heifer**³⁵⁹**] in its *second*.**
 **But sages say:**
 **A calf qualifies in its second year,**
-**While a heifer qualifies in its third or fourth**.³⁶⁰.
+**While a heifer qualifies in its third or fourth**.³⁶⁰
 Another word:
 “A calf of the herd” (Dt. 21:3)—
 one that has two distinguishing traits.
 And what might these be?
 It must be two years old,
-And it must be a calf³⁶¹ “heifer.” of the herd.
+And it must be a calf³⁶¹ of the herd.
 
 footnotes:
 ³⁵⁹ See Nu. 19:1ff.
-³⁶⁰ =M. Par.1:1; cf. T, Par.1:1, Sifre Nu, 123, s.v., r ‘eli`ezer ‘omer
-³⁶¹ So F:242. Pardo emends to parah,
+³⁶⁰ =M. Par.1:1; cf. T, Par.1:1, Sifre Nu, 123, s.v., r ‘eli`ezer ‘omer.
+³⁶¹ So F:242. Pardo emends to parah, “heifer.”
 
 
 ###### Sifrei Devarim 206:4
@@ -30964,14 +30948,14 @@ inferring from what is stated—
 I only know that
 unblemished [Priests] may conduct the rite.
 How do I know that
-*disfigured* Priests are qualified as well?³⁶⁷ 208, n.2).
+*disfigured* Priests are qualified as well?³⁶⁷
 The Teaching states:
 “The sons of *Levi*” (Dt. 21:5)—
 [whether unblemished or disfigured].
 
 footnotes:
 ³⁶⁶ H:222-223; JN2:103-104.
-³⁶⁷ See M. Meg.4: 7, which excludes priests with disfigured hands.from lifting them in blessing. Cf. H:464 (pisqa’
+³⁶⁷ See M. Meg.4: 7, which excludes priests with disfigured hands.from lifting them in blessing. Cf. H:464 (pisqa’ 208, n.2).
 
 
 ###### Sifrei Devarim 208:2
@@ -31049,7 +31033,7 @@ This teaches you that only one Priest need examine plague-signs.
 **Pisqa’ 209**³⁶⁸
 1. “Then, all the elders of that city” (Dt. 21:6)—
 even if there are a hundred!
-Since we have taught elsewhere:³⁶⁹):
+Since we have taught elsewhere:³⁶⁹
 **Three elders or five elders—**
 Is it possible to say that
 The same applies here?
@@ -31059,7 +31043,7 @@ Even if there are a hundred!
 
 footnotes:
 ³⁶⁸ H:223; JN2:195-106.
-³⁶⁹ M.Sot.9:5 cited at Pisqa’ 205.3
+³⁶⁹ M.Sot.9:5 cited at Pisqa’ 205.3):
 
 
 ###### Sifrei Devarim 209:2
@@ -31093,11 +31077,11 @@ let all their recitals and responses come from the river-bed.
 
 **Pisqa’ 210**³⁷⁰
 1. **“And they shall respond, *saying*:” (Dt. 21:7)—**
-**in the Holy Tongue.**³⁷¹ Mech.ISH, *bakhodesh*, par.2, s.v.*, koh bileshon haqodesh..*
+**in the Holy Tongue.**³⁷¹
 
 footnotes:
 ³⁷⁰ H:223;JN2:108.
-³⁷¹ //Sifre Nu, 39, s.v., bileshon haqodesh;
+³⁷¹ //Sifre Nu, 39, s.v., bileshon haqodesh; Mech.ISH, bakhodesh, par.2, s.v., koh bileshon haqodesh..
 
 
 ###### Sifrei Devarim 210:2
@@ -31227,10 +31211,10 @@ footnotes:
 
 “And may you expunge the innocent blood
 From your midst” (Dt. 21:9)—
-**that is, expunge the evil-doers from Israel**!³⁷⁶ (“expunge”) appears widely scattered throughout Sifre. See *Pisqa’ot* 151.1, 155.1, 187.3, 220, 240, 241
+**that is, expunge the evil-doers from Israel**!³⁷⁶
 
 footnotes:
-³⁷⁶ A similar formula based upon the root, bo`er
+³⁷⁶ A similar formula based upon the root, bo`er (“expunge”) appears widely scattered throughout Sifre. See Pisqa’ot 151.1, 155.1, 187.3, 220, 240, 241
 
 
 
@@ -31246,11 +31230,11 @@ footnotes:
 
 **Pisqa’ 211**¹
 1. “When you go out to battle” (Dt. 21:10)—
-the verse speaks of an optional war.² 190.4, 198.2
+the verse speaks of an optional war.²
 
 footnotes:
 ¹ H:224; JN2:111-112.
-² For the various terms for divinely sanctioned war, see Pisqa’ot
+² For the various terms for divinely sanctioned war, see Pisqa’ot 190.4, 198.2
 
 
 ###### Sifrei Devarim 211:2
@@ -31593,10 +31577,10 @@ footnotes:
 
 
 “And you shall send her off *on her own*” (Dt. 21:14)—
-But not back to her god’s house.⁸ Other versions read: *liveit ‘aviha* (“to her father’s house).
+But not back to her god’s house.⁸
 
 footnotes:
-⁸ Heb: liveit ‘eloheiha.
+⁸ Heb: liveit ‘eloheiha. Other versions read: liveit ‘aviha (“to her father’s house).
 
 
 ###### Sifrei Devarim 214:3
@@ -31694,7 +31678,7 @@ Does this mean that
 we exclude [the marriages of] these two?
 Then let us also exclude
 —from the category of *wife*—
-the childless widow of a deceased brother,¹². She must marry her brother-in-law unless he releases her to marry another man. See Dt. 25:5-11, *Pisqa’* 291.
+the childless widow of a deceased brother,¹²
 and a betrothed woman
 [as yet unmarried, but who requires a document of divorce]?
 The Teaching states:
@@ -31704,7 +31688,7 @@ in order to fall under the present rule of inheritance].
 
 footnotes:
 ¹¹ H:225-226;JN2:116-118.
-¹² Heb; yevamah
+¹² Heb; yevamah. She must marry her brother-in-law unless he releases her to marry another man. See Dt. 25:5-11, Pisqa’ 291.
 
 
 ###### Sifrei Devarim 215:2
@@ -31761,7 +31745,7 @@ by *any* kind of birth.
 דָּבָר אַחֵר: **כִּי תִהְיֶיןָ לְאִישׁ שְׁתֵּי נָשִׁים**, אֵין לִי אֶלָּא שֶׁהֵן שְׁתַּיִם. מִנַּיִן אֲפִלּוּ הֵן מְרֻבּוֹת? תַּלְמוּד לוֹמַר: **נָשִׁים**.
 
 
-Another word:¹³ 215.1-2 is unevenly represented in textual witnesses. See F:247, n.12.
+Another word:¹³
 “Should a man have two wives” (Dt. 21:15).
 I might infer only that
 this rule applies when there are only two wives.
@@ -31771,7 +31755,7 @@ The Teaching states:
 [*at least* two].
 
 footnotes:
-¹³ The material from Pisqa’
+¹³ The material from Pisqa’ 215.1-2 is unevenly represented in textual witnesses. See F:247, n.12.
 
 
 ###### Sifrei Devarim 215:6
@@ -31859,19 +31843,19 @@ since a husband’s way with her
 is different than it is with other women.
 On what basis do I know that
 [marriages between] a widow and a High Priest,
-or between a divorcee or a Shoe-loosener¹⁴. This is a widow whose levir has refused to marry her. She must perform the “Shoe-loosening rite” (*khalitzah*) before re-marrying. See *Pisqa’* 288-291 and a common Priest
+or between a divorcee or a Shoe-loosener¹⁴ and a common Priest
 are legitimate?
 The Teaching states:
-“Favored”¹⁵ and with the direct article, *ha’ahuvah;* literally, “beloved.” and “the favored” (Dt. 21:15);
-“Rejected”¹⁶ and with the direct article, *hasenu’ah;* literally, “hated.” and “the rejected”—
+“Favored”¹⁵ and “the favored” (Dt. 21:15);
+“Rejected”¹⁶ and “the rejected”—
 this redundancy permits expansion of the rule
 [to include the wives of Priests who
 should not have married into priestly families].
 
 footnotes:
-¹⁴ Heb: khalutzah
-¹⁵ Heb: ‘ahuvah
-¹⁶ Heb: senu’ah
+¹⁴ Heb: khalutzah. This is a widow whose levir has refused to marry her. She must perform the  “Shoe-loosening rite” (khalitzah) before re-marrying. See Pisqa’ 288-291
+¹⁵ Heb: ‘ahuvah and with the direct article, ha’ahuvah; literally, “beloved.”
+¹⁶ Heb: senu’ah and with the direct article, hasenu’ah; literally, “hated.”
 
 
 ###### Sifrei Devarim 215:10
@@ -31941,9 +31925,9 @@ who [under the rules of inheritance] are not considered his.
 
 
 Another word:
-**“And they bear him *children*”**¹⁷ can mean “male children” or children of either sex. **(Dt. 21:15)—**
+**“And they bear him *children*”**¹⁷ **(Dt. 21:15)—**
 **sons are covered by this Teaching,**
-**but daughters**¹⁸. **are *not* covered by this Teaching.**
+**but daughters**¹⁸ **are *not* covered by this Teaching.**
 Yet we find that
 **daughters may claim their inheritance**
 **in place of their dead brothers,**
@@ -31957,8 +31941,8 @@ The Teaching states:
 **but daughters are not covered by this Teaching.**
 
 footnotes:
-¹⁷ Heb: banim,
-¹⁸ Heb: banot
+¹⁷ Heb: banim, can mean “male children” or children of either sex.
+¹⁸ Heb: banot.
 ¹⁹ Cf. M. BB. 8:2.
 
 
@@ -32036,10 +32020,10 @@ footnotes:
 “That which *is to be his*” (Dt. 21:16)—
 ***is to be his*, teaches that the son takes,**
 **as his inheritance from his father’s estate,**
-**both its anticipated income and its current holdings**.²³ 217.4.
+**both its anticipated income and its current holdings**.²³
 
 footnotes:
-²³ Cf. M. Bech.8:9 and Pisqa’
+²³ Cf. M. Bech.8:9 and Pisqa’ 217.4.
 
 
 ###### Sifrei Devarim 216:3
@@ -32121,15 +32105,15 @@ when he says:
 Meet the son of the divorcee
 [whom I later married]!
 Or: Meet the son of my sister-in-law,
-the Shoe-loosener²⁵, see Dt. 25:5-11. Cf. *Pisqa’ot* 288-291.
-[whom I later married]!²⁶ Cf. Rashi, B. Qid. 78b, s.v., *l’a mib`ay’a ‘eihu*
+the Shoe-loosener²⁵
+[whom I later married]!²⁶
 But sages say:
 He cannot be relied upon [to disadvantage his son].
 
 footnotes:
 ²⁴ H:228-229; JN2:120-121.
-²⁵ On levirat marriage and the rite of khalitzah
-²⁶ A son sired by a Priest and a divorcee, or a Shoe-loosener, is disqualified from serving in the sacrificial service. The priest is assumed to be truthful in such a grave genealogical matter. I follow RH ad loc.
+²⁵ On levirat marriage and the rite of khalitzah, see Dt. 25:5-11. Cf. Pisqa’ot 288-291.
+²⁶ A son sired by a Priest and a divorcee, or a Shoe-loosener, is disqualified from serving in the sacrificial service. The priest is assumed to be truthful in such a grave genealogical matter. I follow RH ad loc. Cf. Rashi, B. Qid. 78b, s.v., l’a mib`ay’a ‘eihu
 
 
 ###### Sifrei Devarim 217:2
@@ -32249,10 +32233,10 @@ is a double share of any one of them.
 “From all *his* property” (Dt. 21:17)—
 **this teaches that the First-born**
 **does *not* take from the estate’s anticipated income**
-**as freely as he does from its current holdings.**²⁹ 216.1
+**as freely as he does from its current holdings.**²⁹
 
 footnotes:
-²⁹ Cf. M. Bech. 8:9 and Pisqa’
+²⁹ Cf. M. Bech. 8:9 and Pisqa’ 216.1
 
 
 ###### Sifrei Devarim 217:7
@@ -32338,20 +32322,20 @@ footnotes:
 **סוֹרֵר** – שְׁתֵּי פְעָמִים. **וּמוֹרֶה** – שׁוֹטֶה. דָּבָר אַחֵר: **סוֹרֵר** – מִין, שֶׁמּוֹרֶה לְעַצְמוֹ דֶּרֶךְ אַחֶרֶת.
 
 
-2. “Who is *stubbornly*”³² “wayward.” (Dt. 21:18)—
+2. “Who is *stubbornly*”³² (Dt. 21:18)—
 on [at least] two occasions.
-“Incorrigible”³³ literally, “rebellious.” From the root, *m-r-y.* (Dt. 21:18)—
-beyond control.³⁴ “wild.” See H;466, *Pisqa’* 218, n.3.
+“Incorrigible”³³ (Dt. 21:18)—
+beyond control.³⁴
 Another word:
 “Incorrigible” (Dt. 21:18)—
 a dissenter [from rabbinic authority] who
-has taught³⁵literally, “to teach”. The root is *y-r- h*, from which the word *torah,* “teaching,” also stems. See H:466, *Pisqa’* 218, n.4 for connections between the two words. for himself a different path.
+has taught³⁵ for himself a different path.
 
 footnotes:
-³² Heb: sorer;
-³³ Heb: moreh;
-³⁴ Heb: shoteh;
-³⁵ Heb. moreh;
+³² Heb: sorer; “wayward.”
+³³ Heb: moreh; literally, “rebellious.” From the root, m-r-y.
+³⁴ Heb: shoteh; “wild.” See H;466, Pisqa’ 218, n.3.
+³⁵ Heb. moreh;literally, “to teach”. The root is y-r- h, from which the word torah, “teaching,” also stems. See H:466, Pisqa’ 218, n.4 for connections between the two words.
 
 
 ###### Sifrei Devarim 218:5
@@ -32539,13 +32523,13 @@ he can only be liable for punishment
 while he has a [living] *father and mother*:
 words of R. Meir.
 R. Judah says:
-**If his mother was unsuited [by improper lineage]**⁴⁰ and the father was of unimpaired lineage. See *Pisqa’* 196.1. **to marry his father,**
+**If his mother was unsuited [by improper lineage]**⁴⁰ **to marry his father,**
 **the son cannot be held liable**
 **for punishment as a persistently incorrigible son.** ⁴¹
 
 footnotes:
 ³⁹ H:230-231; JN2:124-125.
-⁴⁰ That is, his mother was disqualified from marrying into the priesthood, and his father was a priest, or if the mother was a mamzeret
+⁴⁰ That is, his mother was disqualified from marrying into the priesthood, and his father was a priest, or if the mother was a mamzeret and the father was of unimpaired lineage. See Pisqa’ 196.1.
 ⁴¹ //M. San.8:4.
 
 
@@ -32641,14 +32625,14 @@ footnotes:
 
 
 **Pisqa’ 220**⁴⁵
-1. **“Then *all* the populace of his city shall pummel**⁴⁶; root: *r-g-m.* Dt. 22:22, in similar context uses the root: *s-q-l*, with identical meaning. **him” (Dt. 21:21)—**
+1. **“Then *all* the populace of his city shall pummel**⁴⁶ **him” (Dt. 21:21)—**
 **Now, can the *entire* populace of his city**
 **actually pummel him?**
 **Rather, [they appoint] a deputation.**
 
 footnotes:
 ⁴⁵ H:231; JN2:126.
-⁴⁶ Heb: regemuhu
+⁴⁶ Heb: regemuhu; root: r-g-m. Dt. 22:22, in similar context uses the root: s-q-l, with identical meaning.
 
 
 ###### Sifrei Devarim 220:2
@@ -32670,10 +32654,10 @@ footnotes:
 **“With *stones*” (Dt. 21:21)!**
 **From this you may conclude that**
 **if he doesn’t die from the first stone,**
-**let him die from the second!**⁴⁷Sifra, *qedoshim,* par. 10:4 . Cf. *Pisqa’* 149.1, 240.1, 242.1 for parallels within Sifre.
+**let him die from the second!**⁴⁷
 
 footnotes:
-⁴⁷ // Sifre Nu., 114; //
+⁴⁷ // Sifre Nu., 114; //Sifra, qedoshim, par. 10:4 . Cf. Pisqa’ 149.1, 240.1, 242.1 for parallels within Sifre.
 
 
 ###### Sifrei Devarim 220:3
@@ -32686,14 +32670,14 @@ footnotes:
 
 2. Said R. Yose:
 Does this guy get a stoning
-for eating a single serving⁴⁸. Roughly three ounces. of meat
-and drinking a half measure⁴⁹Roughly .32 liters, of wine?
+for eating a single serving⁴⁸ of meat
+and drinking a half measure⁴⁹ of wine?
 Not at all!
 The Torah has plumbed the depths
 of this guy’s character,
 and taught:
 **Better he should die innocently now**
-**rather than later as a sinner!** ⁵⁰ 218.2.
+**rather than later as a sinner!** ⁵⁰
 **For the death of the Wicked**
 **is as beneficial to them**
 **as it is to the world**
@@ -32717,9 +32701,9 @@ and taught:
 **as it is for the world!**
 
 footnotes:
-⁴⁸ Heb./Lat.: tartimor
-⁴⁹ Heb: log .
-⁵⁰ =M. San.8:5. Cf. Pisqa’
+⁴⁸ Heb./Lat.: tartimor. Roughly three ounces.
+⁴⁹ Heb: log .Roughly .32 liters,
+⁵⁰ =M. San.8:5. Cf. Pisqa’ 218.2.
 
 
 ###### Sifrei Devarim 220:4
@@ -32731,10 +32715,10 @@ footnotes:
 
 
 **“And you shall expunge the evil from your midst” (Dt. 21:21)—**
-**That is, expunge the evil-doers from Israel!**⁵¹ 151, 155, 187, etc.
+**That is, expunge the evil-doers from Israel!**⁵¹
 
 footnotes:
-⁵¹ // M. San.8:5. The concluding exegesis of Dt. 21:21 is not found in the mishnaic parallel, but appears numerous times in Sifre, e.g., Pisqa’ot
+⁵¹ // M. San.8:5. The concluding exegesis of Dt. 21:21 is not found in the mishnaic parallel, but appears numerous times in Sifre, e.g., Pisqa’ot 151, 155, 187, etc.
 
 
 
@@ -32798,7 +32782,7 @@ after an inclusive clause,
 [“you *shall hang* him”],
 the verse limits the rule
 [calling it “*an affront*”]?
-**Look—we learn this from the case of the *reviler***⁵⁴ literally, “blasphemer.” **(e.g., Nu. 15:30).**
+**Look—we learn this from the case of the *reviler***⁵⁴ **(e.g., Nu. 15:30).**
 **Just as the reviler is distinctive,**
 **in attacking a fundamental principle [e.g., divine justice]**
 **and is hanged,**
@@ -32816,7 +32800,7 @@ The Teaching states:
 [the hanging, unlike a Roman crucifixion, is not a form of torture].
 
 footnotes:
-⁵⁴ Heb: hamegadeif;
+⁵⁴ Heb: hamegadeif; literally, “blasphemer.”
 ⁵⁵ // M. San. 6:4.
 ⁵⁶ That is, crucified.
 
@@ -32959,12 +32943,12 @@ footnotes:
 **one in front of herself,**
 **and one from behind, .**⁵⁹
 **For her entire body is**
-**an enticement to sin.**⁶⁰ 221.5 is lacking in several mss. Cf. F:254-255, n.16.
+**an enticement to sin.**⁶⁰
 
 footnotes:
 ⁵⁸ //M.San. 6:3. Cf. T. San. 9:6.
 ⁵⁹ //M. San.6:4.
-⁶⁰ Pisqa’
+⁶⁰ Pisqa’ 221.5 is lacking in several mss. Cf. F:254-255, n.16.
 
 
 ###### Sifrei Devarim 221:10
@@ -32976,10 +32960,10 @@ footnotes:
 
 
 7. “And don’t pollute the soil which HASHEM your God is giving you for an inheritance” (Dt. 21:23)—
-**in this matter, the court receives a warning.**⁶¹ 171.1 for other appearances of this trope in Sifre.
+**in this matter, the court receives a warning.**⁶¹
 
 footnotes:
-⁶¹ Cf. Pisqa’
+⁶¹ Cf. Pisqa’ 171.1 for other appearances of this trope in Sifre.
 
 
 
@@ -32994,13 +32978,13 @@ footnotes:
 
 
 **Pisqa’ 222**⁶²
-1. “**When you *see***⁶³ root: *r-‘-h.* **your rival’s ass crouching beneath its burden,**
+1. “**When you *see***⁶³ **your rival’s ass crouching beneath its burden,**
 **and you refrain from aiding him—**
 **you must exert yourself to aid him” (Ex. 23:5).**
 **Is it possible to say that**
 **the rule applies even if you are a full *mil*,**⁶⁴ **away?**
 **The Teaching states:**
-**“When you *encounter***⁶⁵ root: *n-g-`,* “to strike against.” **your enemy’s ox or ass” (Ex. 23:4).**
+**“When you *encounter***⁶⁵ **your enemy’s ox or ass” (Ex. 23:4).**
 **The verse specifies *encounter*—**
 **should I infer that**
 **the usual sense of the term is meant?**
@@ -33012,16 +32996,16 @@ footnotes:
 **equivalent to one-seventh of a *mil***
 **and then some*.***⁶⁷
 **[One can “see” the animal from the distance of a *ris;* an “encounter”**
-**requires only a few cubits].**⁶⁸’, 20.
+**requires only a few cubits].**⁶⁸
 
 footnotes:
 ⁶² H:233-234;JN2:130-131.
-⁶³ Heb: tir’eh;
+⁶³ Heb: tir’eh; root: r-‘-h.
 ⁶⁴ Roughly equivalent to 1200 yards.
-⁶⁵ Heb: tifg`a;
+⁶⁵ Heb: tifg`a; root: n-g-`, “to strike against.”
 ⁶⁶ Roughly 150 yards.
 ⁶⁷ //T. BM.2:25.
-⁶⁸ // Mechilta Ishmael, kaspa
+⁶⁸ // Mechilta Ishmael, kaspa’, 20.
 
 
 ###### Sifrei Devarim 222:2
@@ -33092,10 +33076,10 @@ The Teaching states:
 **Actually, it teaches that**
 **the point of the Torah is**
 **to defeat the rebellious urge**
-**[which can even challenge brotherly love]!**⁷⁰ 225.1.
+**[which can even challenge brotherly love]!**⁷⁰
 
 footnotes:
-⁷⁰ So, too, Pisqa’
+⁷⁰ So, too, Pisqa’ 225.1.
 
 
 ###### Sifrei Devarim 222:6
@@ -33130,7 +33114,7 @@ footnotes:
 
 4. “**While you turn a *blind eye* to them” (Dt. 22:1)—**
 **sometimes you do turn a blind eye,**
-**and sometimes you don’t turn a blind eye**.⁷² 20.
+**and sometimes you don’t turn a blind eye**.⁷²
 **For example?**
 **If the passer-by was a Priest**
 **and the cow was in a graveyard**
@@ -33146,11 +33130,11 @@ footnotes:
 **“You turn a blind eye *to them*” (Dt. 22:1)—**
 ***sometimes* you turn a blind eye,**
 **and *sometimes* you don’t turn a blind eye,**
-**[one’s obligation depends upon the facts of the case].**⁷³’, 20 and *Pisqa’* 225.3.
+**[one’s obligation depends upon the facts of the case].**⁷³
 
 footnotes:
-⁷² Cf. Mechilta Ishmael, kaspa’,
-⁷³ Cf. Mechilta Ishmael, kaspa
+⁷² Cf. Mechilta Ishmael, kaspa’, 20.
+⁷³ Cf. Mechilta Ishmael, kaspa’, 20 and Pisqa’ 225.3.
 
 
 ###### Sifrei Devarim 222:8
@@ -33433,10 +33417,10 @@ The Teaching states:
 **Actually, it teaches that**
 **the point of the Torah is**
 **to defeat the rebellious urge**
-**[which can even overcome brotherly love]!**⁸⁵ 222.2 on the same theme and in the same words.
+**[which can even overcome brotherly love]!**⁸⁵
 
 footnotes:
-⁸⁵ Cf. Pisqa’
+⁸⁵ Cf. Pisqa’ 222.2 on the same theme and in the same words.
 
 
 ###### Sifrei Devarim 225:3
@@ -33496,10 +33480,10 @@ footnotes:
 **“You turn a *blind eye* to them” (Dt. 22:1)—**
 **Sometimes you turn a *blind eye*,**
 **And sometimes you don’t turn a *blind eye*,**
-**[for your obligation varies with the situation].**⁸⁷ 222.4.
+**[for your obligation varies with the situation].**⁸⁷
 
 footnotes:
-⁸⁷ Cf. M. BM 2:9. Virtually identical with Pisqa’
+⁸⁷ Cf. M. BM 2:9. Virtually identical with Pisqa’ 222.4.
 
 
 ###### Sifrei Devarim 225:6
@@ -33596,10 +33580,10 @@ The Teaching states:
 
 3. **“For *all who do so* are abominable to HASHEM your God.” (Dt. 22:5)—**
 **he is called by five epithets:**
-**Condemned; Abominated; Hateful; Disgusting; and Perverted.**⁹⁰, per.4:1; cf. *Pisqa’* 148.4.
+**Condemned; Abominated; Hateful; Disgusting; and Perverted.**⁹⁰
 
 footnotes:
-⁹⁰ // Sifra, qedoshim
+⁹⁰ // Sifra, qedoshim, per.4:1; cf. Pisqa’ 148.4.
 
 
 
@@ -33634,7 +33618,7 @@ footnotes:
 
 **The minimum number intended**
 **by the plural, “fledglings” (Dt. 22:6), is two,**
-**and the minimum of “eggs” (Dt. 22:6) is two**.⁹³ 228.2.
+**and the minimum of “eggs” (Dt. 22:6) is two**.⁹³
 **How do I know that**
 **even if there is but one fledgling or one egg,**
 **he is obliged to send off the dam?**
@@ -33643,7 +33627,7 @@ footnotes:
 **a nest with any number of young**.⁹⁴
 
 footnotes:
-⁹³ Cf. Pisqa’
+⁹³ Cf. Pisqa’ 228.2.
 ⁹⁴ //M. Hul. 12:3
 
 
@@ -33796,13 +33780,13 @@ Inferring from what is said:
 “Then the Priest *shall take* for the purificant two living birds that are *clean*” (Lv. 14:4)—
 **is it possible to say that**
 **he may take the dam from the nest**
-**in order to cleanse a victim of Scale-disease?**¹⁰¹ one suffering an inflammation on the skin.
+**in order to cleanse a victim of Scale-disease?**¹⁰¹
 **The Teaching states:**
 **“You *may not* take the dam as well as the young” (Dt. 22:6)—**
 **not even to cleanse a victim of Scale-disease!**¹⁰²
 
 footnotes:
-¹⁰¹ Heb: metzor`a;
+¹⁰¹ Heb: metzor`a; one suffering an inflammation on the skin.
 ¹⁰² //M. Hul. 12:5; Cf. T. Hul. 12:16.
 
 
@@ -33881,7 +33865,7 @@ footnotes:
 **abnormal eggs, which are useless.**
 **The minimum number intended**
 **by the plural, *fledglings*, is two.**
-**and the minimum of *eggs* is two.**¹⁰⁵ 227.2.
+**and the minimum of *eggs* is two.**¹⁰⁵
 **Even if there is but one fledgling or one egg,**
 **he is obliged to send off the dam.**
 3. **Another word:**
@@ -33889,7 +33873,7 @@ footnotes:
 **any place.**
 
 footnotes:
-¹⁰⁵ Cf. Pisqa’
+¹⁰⁵ Cf. Pisqa’ 227.2.
 
 
 ###### Sifrei Devarim 228:4
@@ -33924,7 +33908,7 @@ footnotes:
 **The Teaching states:**
 **“Every *clean* bird shall you eat” (Dt. 14:11).**
 **This permits us to recognize**
-**a family resemblance among scriptural verses,**¹⁰⁶. A hermeneutical principle whereby usage of a word in a primary context clarifies secondary usages.
+**a family resemblance among scriptural verses,**¹⁰⁶
 **Thus, wherever the term, “bird,” is used**
 **[as in Dt. 22:7, where “dam” appears],**
 **the verse is referring to the *clean* bird**
@@ -33934,7 +33918,7 @@ footnotes:
 **he is under no obligation to repeatedly send her away.**
 
 footnotes:
-¹⁰⁶ Heb: binyan ‘ av
+¹⁰⁶ Heb: binyan ‘ av. A hermeneutical principle whereby usage of a word in a primary context clarifies secondary usages.
 
 
 ###### Sifrei Devarim 228:6
@@ -33998,7 +33982,7 @@ footnotes:
 **A person must not take the dam from the young**
 **even to cleanse a victim of Scale-disease.**
 **Now, if, regarding a simple commandment—**
-**costing at most an *issar***¹¹⁰ (Roman *denarius*).**—**
+**costing at most an *issar***¹¹⁰**—**
 **the Torah promises:**
 **“So that you should be well, and extend your days” (Dt. 22:7),**
 **shouldn’t it follow that the same promise applies**
@@ -34006,7 +33990,7 @@ footnotes:
 
 footnotes:
 ¹⁰⁹ = M. Hul.12:4.
-¹¹⁰ Usually evaluated at 1/24 of a dinar
+¹¹⁰ Usually evaluated at 1/24 of a dinar (Roman denarius).
 ¹¹¹ =M. Hul. 12:5.The bracketed material has been restored to the citation of the M. Hul. 12:5. RH’s citation of the Mishnah differs somewhat, making the same point. See F:260, l.12.
 
 
@@ -34030,11 +34014,11 @@ footnotes:
 **or one who receives it as a gift?**
 **The Teaching states:**
 **“A *house*” (Dt. 22:8)—**
-**However [you may have acquired it].**¹¹³ 194.1.
+**However [you may have acquired it].**¹¹³
 
 footnotes:
 ¹¹² H:238-240; JN2:140-141.
-¹¹³ Cf. Pisqa’
+¹¹³ Cf. Pisqa’ 194.1.
 
 
 ###### Sifrei Devarim 229:2
@@ -34052,12 +34036,12 @@ footnotes:
 **a storage shed for straw (*beit hateven),***
 **a cattle-barn (*beit habaqar*), a wood-shed (*bet ha`eitzim),***
 **or a silo (*bet ha‘otzarot*)*?***
-**The Teaching states:**¹¹⁴ 194.1
+**The Teaching states:**¹¹⁴
 “Do not pour blood on your *house*” (Dt. 22:8)—
 [on whatever is sturdy enough to be called a “house”].
 
 footnotes:
-¹¹⁴ Continues Pisqa’
+¹¹⁴ Continues Pisqa’ 194.1
 
 
 ###### Sifrei Devarim 229:3
@@ -34104,13 +34088,13 @@ If so, why does the verse specify the *roof*?
 To exclude from this requirement
 the Altar Ramp [which, at ten cubits in height, had no railing].¹¹⁶
 And why does the verse specify a *house*? —
-This is to include the Sanctuary under this rule.¹¹⁷) is called the Holy Abode (*beit hamiqdash*), i.e., a “house.”
+This is to include the Sanctuary under this rule.¹¹⁷
 *Roof*—
 To exclude the Forecourt [adjacent to the Sanctuary].¹¹⁸
 
 footnotes:
 ¹¹⁶ So M. Mid. 3:5.
-¹¹⁷ So M. Mid.4:6. Thus the Sanctuary (heichal
+¹¹⁷ So M. Mid.4:6. Thus the Sanctuary (heichal) is called the Holy Abode (beit hamiqdash), i.e., a “house.”
 ¹¹⁸ So Mid. 4:7.
 
 
@@ -34217,8 +34201,8 @@ As it is said:
 On this basis they taught:
 A house that is not at least four cubits square
 is exempt from the roof-railing,
-and from the doorpost amulet,¹²¹ See Dt. 6:10.
-and from [participation in] the blending of private domains.¹²²; literally, “the mixture of domains” that enables carrying between Jewish households in a shared courtyard on the Sabbath. Cf. M. Eruv.6:1ff.
+and from the doorpost amulet,¹²¹
+and from [participation in] the blending of private domains.¹²²
 And they do not use it
 [to mark] an expansion of a city’s borders,¹²³
 or to impose [upon produce] liability to the Tithe.¹²⁴
@@ -34232,8 +34216,8 @@ and it does not revert [to ancestral property] at the Jubilee year.¹²⁶
 and warriors may not return to their homes on its account.¹²⁷
 
 footnotes:
-¹²¹ Heb: mezuzah.
-¹²² Heb: ha`eruv
+¹²¹ Heb: mezuzah. See Dt. 6:10.
+¹²² Heb: ha`eruv; literally, “the mixture of domains” that enables carrying between Jewish households in a shared courtyard on the Sabbath. Cf. M. Eruv.6:1ff.
 ¹²³ The process of extending a city’s borders from a house beyond the established border is described in M. Eruv. 5:1-5.
 ¹²⁴ The role of the house or courtyard in establishing obligation to remove the Tithe from produce brought into t hat space is detailed at M. Maas.3:1, 5.
 ¹²⁵ Plague-signs in homes are discussed at Lv. 14:33ff. and M. Neg. 13:1-3.
@@ -34254,7 +34238,7 @@ footnotes:
 
 **Pisqa’ 230**¹²⁸
 1. “**You *may not* sow your *vineyard* with incompatible species**
-**lest you prohibit**¹²⁹ In this context, the root *q-d-sh* has the sense of “taboo” and refers to produce the use of which is forbidden until it is deconsecrated. **the whole” (Dt. 22:9).**
+**lest you prohibit**¹²⁹ **the whole” (Dt. 22:9).**
 **Do I need to know this?**
 **Isn’t it already stated:**
 **“Your *field* you *may not* sow**
@@ -34264,12 +34248,12 @@ footnotes:
 **with incompatible species**
 **transgresses two proscriptions:**
 **[One concerning a *vineyard* (Dt. 22:9)**
-**and one concerning a *field* (Lv. 19:19)].**¹³⁰ per. 4:16
+**and one concerning a *field* (Lv. 19:19)].**¹³⁰
 
 footnotes:
 ¹²⁸ H:240-241; JN2:142-143.
-¹²⁹ Heb: tiqdash.
-¹³⁰ Cf. Sifra, qedoshim,
+¹²⁹ Heb: tiqdash. In this context, the root q-d-sh has the sense of “taboo” and refers to produce the use of which is forbidden until it is deconsecrated.
+¹³⁰ Cf. Sifra, qedoshim, per. 4:16
 
 
 ###### Sifrei Devarim 230:2
@@ -34395,10 +34379,10 @@ footnotes:
 **At what point in its growth is *the yield* prohibited? When it strikes root.**
 **[This holds for grain and greens,]**
 **But as for grapes—**
-**When they are the size of white beans**.¹³⁵ 230.3.
+**When they are the size of white beans**.¹³⁵
 
 footnotes:
-¹³⁵ = M. Kil. 7:7 and Pisqa’
+¹³⁵ = M. Kil. 7:7 and Pisqa’ 230.3.
 
 
 ###### Sifrei Devarim 230:8
@@ -34619,21 +34603,21 @@ footnotes:
 **[the prohibition includes] shorn wool and linen shreds**
 **[that have yet to be woven together]?**
 **The Teaching states:**
-**“Fibers *mingled*” (Dt. 22:11)—**¹⁴⁵ per.4:18.
+**“Fibers *mingled*” (Dt. 22:11)—**¹⁴⁵
 **this specifies any garment which is**
-**combed (*shu`a*), spun (*tavui*), and woven (*nuz*).**¹⁴⁶) of other words or phrases.
+**combed (*shu`a*), spun (*tavui*), and woven (*nuz*).**¹⁴⁶
 **R. Shimon b. Elazar says:**
-**[“Mingled”-wearers] are twisted,**¹⁴⁷ Note the word play with *nuz,* “woven.”.
+**[“Mingled”-wearers] are twisted,**¹⁴⁷
 **forcing their Heavenly Father**
-**to deal with them in a twisted way.**¹⁴⁸ per.4:18.
+**to deal with them in a twisted way.**¹⁴⁸
 
 footnotes:
 ¹⁴³ H:241-242;JN2:232.
 ¹⁴⁴ Heb: sh`atnez.
-¹⁴⁵ =Sifra, qedoshim,
-¹⁴⁶ This is an example of a derivation of the meaning of one word from the initial letters (notarikon
-¹⁴⁷ Heb: naluz.
-¹⁴⁸ //M. Kil.9:8;. Sifra, qedoshim,
+¹⁴⁵ =Sifra, qedoshim, per.4:18.
+¹⁴⁶ This is an example of a derivation of the meaning of one word from the initial letters (notarikon) of other words or phrases.
+¹⁴⁷ Heb: naluz. Note the word play with nuz, “woven.”.
+¹⁴⁸ //M. Kil.9:8;. Sifra, qedoshim, per.4:18.
 
 
 ###### Sifrei Devarim 232:2
@@ -34758,11 +34742,11 @@ footnotes:
 Both of these commandments were given in a single utterance.
 **[So, too,] “*Remember* the Sabbath Day” (Ex. 20:8)**
 **and “*Preserve* the Sabbath Day” (Dt. 5:12)**
-**were both given in a single utterance.**¹⁵³ 7.
+**were both given in a single utterance.**¹⁵³
 
 footnotes:
 ¹⁵² H:242-243;JN2:148.
-¹⁵³ Mechilta Ishmael, bakhodesh,
+¹⁵³ Mechilta Ishmael, bakhodesh, 7.
 
 
 ###### Sifrei Devarim 233:2
@@ -34819,10 +34803,10 @@ footnotes:
 for it is clearly impossible for flesh and blood
 to say two things with a single utterance.
 As it is said:
-“God has spoken *once*, but these *two things* have I heard” (Ps. 62:12).¹⁵⁵ 233.1, and much of 234.1, are lacking in many mss. Finkelstein notes that the material before us here is attested as part of Sifre no earlier than the Tosafists (e.g., B. Men.41b, s.v., *beit shamm’ai),* who cite it with other well-attested passages of Sifre. See F:266, n. 6 and RH’s text.
+“God has spoken *once*, but these *two things* have I heard” (Ps. 62:12).¹⁵⁵
 
 footnotes:
-¹⁵⁵ The entirety of Pisqa’
+¹⁵⁵ The entirety of Pisqa’ 233.1, and much of 234.1, are lacking in many mss. Finkelstein notes that the material before us here is attested as part of Sifre no earlier than the Tosafists (e.g., B. Men.41b, s.v., beit shamm’ai), who cite it with other well-attested passages of Sifre. See F:266, n. 6 and RH’s text.
 
 
 
@@ -34843,7 +34827,7 @@ footnotes:
 **Because it is also stated:**
 **“They shall make for themselves *fringes*”**¹⁵⁸ **(Nu,15:38).**
 **Now, do I understand from this that**
-**a person should prepare one *thread***¹⁵⁹. The distinctions between a *khut, tzitzit,* and *gedilim* are unclear. **on its own?**
+**a person should prepare one *thread***¹⁵⁹ **on its own?**
 **The Teaching states:**
 **“Tassels” (Dt. 22:12)—**
 **[Thus, more than one must be made].**
@@ -34852,7 +34836,7 @@ footnotes:
 ¹⁵⁶ H:243; JN2:149-150
 ¹⁵⁷ Heb: gedilim.
 ¹⁵⁸ Heb: tzitzit.
-¹⁵⁹ Heb: khut
+¹⁵⁹ Heb: khut. The distinctions between a khut, tzitzit, and gedilim are unclear.
 
 
 ###### Sifrei Devarim 234:2
@@ -34867,12 +34851,12 @@ footnotes:
 **No fewer than three threads [per tassel]:**
 **According to the words of the circle of Hillel.**
 **The circle of Shammai, however, say:**
-**At least four threads of azure**¹⁶⁰ a dye extracted from a type of snail (*khilazon*).
+**At least four threads of azure**¹⁶⁰
 **and four threads of white—**
 **also, they should each be four fingers long.**
 
 footnotes:
-¹⁶⁰ Heb: techeilet,
+¹⁶⁰ Heb: techeilet, a dye extracted from a type of snail (khilazon).
 
 
 ###### Sifrei Devarim 234:3
@@ -34933,7 +34917,7 @@ but not on *eight* of them!
 this excludes from the rule:
 **A *toga*, a *tebenna*, a *fivlaterion*, a *nerbixa,***
 **a *birrus,* and a Burdisian cloak,**
-**none of which is square**.¹⁶² 234, see H: 243 and p. 471, *Pisqa’* 234, ns. 3-10.
+**none of which is square**.¹⁶²
 3. R. Eliezer b. Jacob says:
 How do I know that tassels are not placed
 In the middle of a garment, but on the *hem*?
@@ -34941,7 +34925,7 @@ The Teaching states:
 “On the four *corners*” (Dt. 22:12).
 
 footnotes:
-¹⁶² A similar listing of types of shawls appears in the parallel at M. Kil. 9:6. For details,of these and other garments listed in Pisqa’
+¹⁶² A similar listing of types of shawls appears in the parallel at M. Kil. 9:6. For details,of these and other garments listed in Pisqa’ 234, see H: 243 and p. 471, Pisqa’ 234, ns. 3-10.
 
 
 ###### Sifrei Devarim 234:6
@@ -35046,24 +35030,24 @@ This enables us to draw an
 analogy from similar Scriptural terms.
 Just as the *scandalous charges*
 noted elsewhere (Dt. 22:17)
-concern a claim against her hymen,¹⁶⁵ That is, a claim that the hymen is not intact due to sexual relations.
+concern a claim against her hymen,¹⁶⁵
 so, too, the scandalous charges noted here (Dt. 22:14)
 [must concern a claim against her hymen].
 Or, perhaps:
 Just as the *scandalous charges* noted elsewhere (Dt. 22:17),
-concern the *place* [covered by] the hymen,¹⁶⁶. The vaginal canal. Where the hymen is intact, the claimant may resort to the charge that the bride has had anal intercourse.
+concern the *place* [covered by] the hymen,¹⁶⁶
 So, too, the “scandalous charge” noted here (Dt. 22:14),
 must concern the *place* [covered by] the hymen.
 How do I know that
-we include a charge of anal penetration¹⁶⁷ literally, “unconventional intercourse.”
+we include a charge of anal penetration¹⁶⁷
 [that nevertheless leaves the hymen intact]?
 The Teaching states:
 “And he brought her into *disrepute*” (Dt. 22:14).
 
 footnotes:
-¹⁶⁵ Heb.: ta`anat betulim.
-¹⁶⁶ Heb.: maqom betulim
-¹⁶⁷ Heb: bi’ah ‘akheret;
+¹⁶⁵ Heb.: ta`anat betulim. That is, a claim that the hymen is not intact due to sexual relations.
+¹⁶⁶ Heb.: maqom betulim. The vaginal canal. Where the hymen is intact, the claimant may resort to the charge that the bride has had anal intercourse.
+¹⁶⁷ Heb: bi’ah ‘akheret; literally, “unconventional intercourse.”
 
 
 ###### Sifrei Devarim 235:4
@@ -35089,11 +35073,11 @@ only while she stands in his presence.
 
 
 4. “This woman I took, and . . . *I found no* signs of her *maidenhood*!”(Dt. 22:14)—
-test-cloths¹⁶⁸ literally, “witnesses.” In this context the reference is to cloths used to detect the presence of blood associated with vaginal penetration. See M. Nid. 1:7. showed that she had
+test-cloths¹⁶⁸ showed that she had
 already fornicated beneath her father’s roof.
 
 footnotes:
-¹⁶⁸ Heb: `eidim;
+¹⁶⁸ Heb: `eidim; literally, “witnesses.” In this context the reference is to cloths used to detect the presence of blood associated with vaginal penetration. See M. Nid. 1:7.
 
 
 ###### Sifrei Devarim 235:6
@@ -35157,7 +35141,7 @@ footnotes:
 (דברים כב טו) **וְלָקַח אֲבִי הַנַּעֲרָה וְאִמָּהּ** – אֵין לִי אֶלָּא שֶׁיֵּשׁ לָהּ אָב וָאֵם, יֵשׁ לָהּ אָב וְלֹא אֵם, אֵם וְלֹא אָב, לֹא אָב וְלֹא אֵם מִנַּיִן? תַּלְמוּד לוֹמַר: **נַּעֲרָה**, מִכָּל מָקוֹם. אִם כֵּן, לָמָּה נֶאֱמַר **אֲבִי הַנַּעֲרָה וְאִמָּהּ**? הֵם, שֶׁגִּדְּלוּ גִּדּוּלִים רָעִים – יָבוֹאוּ וְיִתְנַוְּלוּ עִם גִּדּוּלֵיהֶם.
 
 
-5. “Then the *father and mother* of the young lady¹⁷⁰; literally, “female youth,” from about the age of 13 years and a day (M. Nid.5:4). shall take” (Dt. 22:15)—
+5. “Then the *father and mother* of the young lady¹⁷⁰ shall take” (Dt. 22:15)—
 I might infer only that the rule applies
 to someone with a *living* father and mother.
 How do I know how the rule applies
@@ -35175,7 +35159,7 @@ who raised such disgraceful offspring,
 shall come and be disgraced along with their offspring!
 
 footnotes:
-¹⁷⁰ Heb: na`arah
+¹⁷⁰ Heb: na`arah; literally, “female youth,” from about the age of 13 years and a day (M. Nid.5:4).
 
 
 ###### Sifrei Devarim 235:9
@@ -35188,10 +35172,10 @@ footnotes:
 
 6. “And *display* the young lady’s maidenhood” (Dt. 22:15)—
 in the conventional meaning
-[of displaying blood stains on the bride’s night-dress]*.*¹⁷¹ 237 goes into this theme more extensively.
+[of displaying blood stains on the bride’s night-dress]*.*¹⁷¹
 
 footnotes:
-¹⁷¹ Pisqa’
+¹⁷¹ Pisqa’ 237 goes into this theme more extensively.
 
 
 ###### Sifrei Devarim 235:10
@@ -35287,10 +35271,10 @@ to marry her or to release her from marriage to him]:
 One consorting with her [after her husband’s death]
 is not liable under the rule
 [against mounting a married woman]
-until she is actually mounted.¹⁷³ 236. 1-2 consists of material that is poorly attested in the early versions of Sifre.
+until she is actually mounted.¹⁷³
 
 footnotes:
-¹⁷³ The bulk of Pisqa’
+¹⁷³ The bulk of Pisqa’ 236. 1-2 consists of material that is poorly attested in the early versions of Sifre.
 
 
 
@@ -35309,7 +35293,7 @@ footnotes:
 that is, let the evidence be as clear
 as [a blood-stain on] a night-dress!
 **This is one of the instances in which**
-**R. Ishmael would interpret the Torah metaphorically.** ¹⁷⁵ often, “parable” or “analogy.” //Mechilta Ishmael, *neziqin,* 6.
+**R. Ishmael would interpret the Torah metaphorically.** ¹⁷⁵
 **A similar instance:**
 **“If the sun rises upon *him*, he is responsible for the blood” (Ex. 22:2)—**
 **now, is the sneak-thief the only one**
@@ -35330,13 +35314,13 @@ as [a blood-stain on] a night-dress!
 **A similar instance:**
 **“Then they *spread out her night-dress*” (Dt. 22:17)—**
 **that is, let the evidence be as clear**
-**as [a blood-stain on] a night-dress!**¹⁷⁷ 6.
+**as [a blood-stain on] a night-dress!**¹⁷⁷
 
 footnotes:
 ¹⁷⁴ H:245-246;JN2:155.
-¹⁷⁵ Heb: mashal;
+¹⁷⁵ Heb: mashal; often, “parable” or “analogy.” //Mechilta Ishmael, neziqin, 6.
 ¹⁷⁶ Cf. T. San. 11:9.
-¹⁷⁷ // Mechilta Ishmael, neziqin,
+¹⁷⁷ // Mechilta Ishmael, neziqin, 6.
 
 
 ###### Sifrei Devarim 237:2
@@ -35384,12 +35368,12 @@ Let matters stand as they are written
 (דברים כב יח) **וְלָקְחוּ זִקְנֵי הָעִיר הַהִוא אֶת הָאִישׁ** – וְלֹא אֶת הַקָּטָן.
 
 
-**Pisqa’ 238**¹⁷⁹ 238, well-attested in other versions, is missing in F:270.
+**Pisqa’ 238**¹⁷⁹
 1. “Then the elders of that city shall take the *man*” (Dt. 22:18)—
 but not a minor.
 
 footnotes:
-¹⁷⁹ H:245;JN2:156-157. The heading of Pisqa’
+¹⁷⁹ H:245;JN2:156-157. The heading of Pisqa’ 238, well-attested in other versions, is missing in F:270.
 
 
 ###### Sifrei Devarim 238:2
@@ -35450,7 +35434,7 @@ damage to the reputation of his household].
 
 
 “Which they must give to the *young lady’s* father” (Dt. 22:19)—
-but not to the father of an *adult* woman¹⁸⁰ literally, “having reached maturity.” The *na`arah* becomes a *bogeret* from thirteen and a half years of age.
+but not to the father of an *adult* woman¹⁸⁰
 [who is no longer part of her father’s household].
 “Which they must give to the *young lady’s* father” (Dt. 22:19)—
 **this excludes [the father of] a female proselyte,**
@@ -35459,13 +35443,13 @@ but not to the father of an *adult* woman¹⁸⁰ literally, “having reached m
 **but whose birth *was* consecrated**
 **[by her mother’s conversion].**¹⁸¹
 **For, [when slandered by her husband], she is not entitled**
-**to [compensation of] one hundred silver *sel`as***¹⁸² (Latin: *tetradrachma*) is the equivalent of two *sheqels.*
+**to [compensation of] one hundred silver *sel`as***¹⁸²
 **[and neither, therefore, is her father].**¹⁸³
 
 footnotes:
-¹⁸⁰ Heb: bogeret;
+¹⁸⁰ Heb: bogeret; literally, “having reached maturity.” The na`arah becomes a bogeret from thirteen and a half years of age.
 ¹⁸¹ That is, the proselyte was conceived prior to the mother’s own conversion, but she was born after the mother’s conversion. Since her lineage is impaired by the circumstances of conception, she must forego compensation.
-¹⁸² A sel`a
+¹⁸² A sel`a (Latin: tetradrachma) is the equivalent of two sheqels.
 ¹⁸³ Cf. M. Ket. 4:3.
 
 
@@ -35505,10 +35489,10 @@ in fact, he [cast doubt upon] every maiden in Israel!
 **to maintain her in the marriage?**
 **The Teaching states:**
 **“She shall be *his* wife” (Dt. 22:19)—**
-**she’ll be a wife truly *worthy of him*!**¹⁸⁴ 245.1
+**she’ll be a wife truly *worthy of him*!**¹⁸⁴
 
 footnotes:
-¹⁸⁴ = M. Ket.3:5; cf. Pisqa’
+¹⁸⁴ = M. Ket.3:5; cf. Pisqa’ 245.1
 
 
 ###### Sifrei Devarim 238:9
@@ -35551,16 +35535,16 @@ he can send her to her brother-in-law
 **Pisqa’ 239**¹⁸⁵
 1. “But if this charge were true” (Dt. 22:20).
 Now, I might infer only that
-the rule applies to conventional sexual practices.¹⁸⁶; literally, “in her way,” i.e., “in the normal fashion.”
+the rule applies to conventional sexual practices.¹⁸⁶
 How do I know that
-the rule also applies to unconventional sexual practices?¹⁸⁷ literally, “not in her way,” i.e., “not in the normal fashion.”
+the rule also applies to unconventional sexual practices?¹⁸⁷
 The Teaching states:
 “If . . .it *were* true” (Dt. 22:20)—
 [that she craved conventional practices,
 she is likely to have pursued others as well].
 Is it possible to say that
 I can include
-penetration of the other place?¹⁸⁸literally, “penetration from another place,” i.e., “anal penetration.”
+penetration of the other place?¹⁸⁸
 The Teaching states:
 “*This* charge” (Dt. 22:20)—
 [the specification*, this*, warrants
@@ -35568,9 +35552,9 @@ inclusion of any sort of penetration].
 
 footnotes:
 ¹⁸⁵ H:146-147;JN2:158
-¹⁸⁶ Heb: kedarkah
-¹⁸⁷ Heb: shelo kedarkah;
-¹⁸⁸ Heb: bi’ah bemaqom ‘akher;
+¹⁸⁶ Heb: kedarkah; literally, “in her way,” i.e., “in the normal fashion.”
+¹⁸⁷ Heb: shelo kedarkah; literally, “not in her way,” i.e., “not in the normal fashion.”
+¹⁸⁸ Heb: bi’ah bemaqom ‘akher;literally, “penetration from another place,” i.e., “anal penetration.”
 
 
 ###### Sifrei Devarim 239:2
@@ -35626,7 +35610,7 @@ footnotes:
 
 
 **Pisqa’ 240**¹⁹⁰
-1. **“Now, *the men of her city* shall *pelt***¹⁹¹ See Dt. 21:21 and *Pisqa’* 220.1. **her with stones” (Dt. 22:21).**
+1. **“Now, *the men of her city* shall *pelt***¹⁹¹ **her with stones” (Dt. 22:21).**
 **Now, can *all* the men of her city**
 **actually *pummel* her?**
 **Rather, they appoint a deputation**
@@ -35634,7 +35618,7 @@ footnotes:
 
 footnotes:
 ¹⁹⁰ H:247;JN2:159.
-¹⁹¹ Heb: seqaluhah.
+¹⁹¹ Heb: seqaluhah. See Dt. 21:21 and Pisqa’ 220.1.
 
 
 ###### Sifrei Devarim 240:2
@@ -35655,10 +35639,10 @@ footnotes:
 **“with *stones*” (Dt. 22:21)!**
 **From this you may conclude that**
 **if she doesn’t die from the first stone,**
-**let her die from the second!**¹⁹² 220.1
+**let her die from the second!**¹⁹²
 
 footnotes:
-¹⁹² // Sifre Nu., 114. Cf. Pisqa’
+¹⁹² // Sifre Nu., 114. Cf. Pisqa’ 220.1
 
 
 ###### Sifrei Devarim 240:3
@@ -35684,18 +35668,18 @@ but all the maidens of Israel as well.
 
 **“By fornicating in the house of *her father*” (Dt. 22:21).**
 ***Her father* is mentioned here (Dt. 22:21),**
-**And *her father* is mentioned elsewhere (Lv. 21:9).**¹⁹³?
+**And *her father* is mentioned elsewhere (Lv. 21:9).**¹⁹³
 **Just as *her father* elsewhere is mentioned**
 **in the context of fornication that**
 **violates the connection to her husband,**
-**so, too, *her father* is mentioned here,**¹⁹⁴ 240, n.3
+**so, too, *her father* is mentioned here,**¹⁹⁴
 **in the context of fornication that**
-**violates the connection to her husband.**¹⁹⁵, per.1:15.
+**violates the connection to her husband.**¹⁹⁵
 
 footnotes:
-¹⁹³ The question is: why mention the father in connection with the daughter’s breach of marriage to her husband
-¹⁹⁴ On the text, see H:472, Pisqa’
-¹⁹⁵ //Sifra, ‘emor
+¹⁹³ The question is: why mention the father in connection with the daughter’s breach of marriage to her husband?
+¹⁹⁴ On the text, see H:472, Pisqa’ 240, n.3
+¹⁹⁵ //Sifra, ‘emor, per.1:15.
 
 
 ###### Sifrei Devarim 240:5
@@ -35707,10 +35691,10 @@ footnotes:
 
 
 “And you shall expunge the evil from your midst” (Dt. 22:21)—
-**expunge the evil-doers from Israel.**¹⁹⁶ 86.2 and is repeated in SD frequently.
+**expunge the evil-doers from Israel.**¹⁹⁶
 
 footnotes:
-¹⁹⁶ This common exegetical trope first appears in Pisqa’
+¹⁹⁶ This common exegetical trope first appears in Pisqa’ 86.2 and is repeated in SD frequently.
 
 
 
@@ -35747,10 +35731,10 @@ footnotes:
 
 “Then, indeed both of them *shall die*” (Dt. 22:22)—
 **where the mode of execution mandated by the Torah is unspecified,**
-**the sentence is assumed to be strangulation**.¹⁹⁸ 155.1.
+**the sentence is assumed to be strangulation**.¹⁹⁸
 
 footnotes:
-¹⁹⁸ Cf. Pisqa’
+¹⁹⁸ Cf. Pisqa’ 155.1.
 
 
 ###### Sifrei Devarim 241:3
@@ -35762,11 +35746,11 @@ footnotes:
 
 
 “*Both* of them” (Dt. 22:22)—
-but not if they are engaged in the Deed of Herod,¹⁹⁹; i.e. necrophilia. RH’s test has: *ma` aseh khidudim.* rendered by Jastrow as “unnatural gratification.” The reference is explained at B.BB.3b according to a tradition that Herod had his Hasmonean wife embalmed in honey and preserved for his own sexual needs.
+but not if they are engaged in the Deed of Herod,¹⁹⁹
 [which requires that the female partner already have died].²⁰⁰
 
 footnotes:
-¹⁹⁹ Heb: ma`aseh herodes
+¹⁹⁹ Heb: ma`aseh herodes; i.e. necrophilia. RH’s test has: ma` aseh khidudim. rendered by Jastrow as “unnatural gratification.” The reference is explained at B.BB.3b according to a tradition that Herod had his Hasmonean wife embalmed in honey and preserved for his own sexual needs.
 ²⁰⁰ See F:271, n.13.
 
 
@@ -35817,10 +35801,10 @@ even though she was mounted by a minor.
 
 
 “And you shall expunge the evil from Israel” (Dt. 22:22)—
-**expunge evil-doers from Israel**.²⁰¹ 155.1, 240.1, 241.1, 242.1.
+**expunge evil-doers from Israel**.²⁰¹
 
 footnotes:
-²⁰¹ Cf. Pisqa’ot
+²⁰¹ Cf. Pisqa’ot 155.1, 240.1, 241.1, 242.1.
 
 
 
@@ -35883,10 +35867,10 @@ any sort of *bedding*.
 2. “Then you shall bring both of them out to the *gate* of that town” (Dt. 22:24)—
 as we have taught:
 **To the gate where they were discovered,**
-**but not to the gate where they are to be judged**.²⁰³ 148.
+**but not to the gate where they are to be judged**.²⁰³
 
 footnotes:
-²⁰³ See Pisqa’
+²⁰³ See Pisqa’ 148.
 
 
 ###### Sifrei Devarim 242:5
@@ -35906,10 +35890,10 @@ footnotes:
 **The Teaching states:**
 **“With *stones*” (Dt. 22:24)!**
 **From this you may conclude that**
-**if they don’t die from the first stone, let them die from the second!**²⁰⁴ 220.1, 240.1, etc.
+**if they don’t die from the first stone, let them die from the second!**²⁰⁴
 
 footnotes:
-²⁰⁴ // Sifre Nu., 114. Cf. Pisqa’ot
+²⁰⁴ // Sifre Nu., 114. Cf. Pisqa’ot 220.1, 240.1, etc.
 
 
 ###### Sifrei Devarim 242:6
@@ -35921,15 +35905,15 @@ footnotes:
 
 
 3. “The young lady, *for the reason* of not calling out” (Dt. 22:24).
-When He says, *for the reason of*²⁰⁵ literally, “on the word/matter of.” Dt. 22:24),
-[it implies that she ignored] “an oral warning.”²⁰⁶; literally, “according to a warning.” For a similar exegesis of Dt. 22:24, see *Pisqa’* 250.1.
+When He says, *for the reason of*²⁰⁵ Dt. 22:24),
+[it implies that she ignored] “an oral warning.”²⁰⁶
 Thus the rule applies to a woman who—
 warned by onlookers [of the Torah’s severity in this matter]—
 brazenly ignores their warnings.
 
 footnotes:
-²⁰⁵ Heb: `al davar;
-²⁰⁶ Heb: `al pi hatraya
+²⁰⁵ Heb: `al davar; literally, “on the word/matter of.”
+²⁰⁶ Heb: `al pi hatraya; literally, “according to a warning.” For a similar exegesis of Dt. 22:24, see Pisqa’ 250.1.
 
 
 ###### Sifrei Devarim 242:7
@@ -36087,10 +36071,10 @@ Consider this:
 **but if there is, in fact, none to save her**
 **[and she failed to cry out]—**
 **whether in town or in the countryside**—
-**she has no liability**.²¹² 13.
+**she has no liability**.²¹²
 
 footnotes:
-²¹² Mechilta Ishmael, neziqin,
+²¹² Mechilta Ishmael, neziqin, 13.
 
 
 ###### Sifrei Devarim 243:4
@@ -36121,7 +36105,7 @@ footnotes:
 
 
 **Pisqa’ 244**²¹⁴
-1. “Should a man find a virginal young lady,²¹⁵ cf.H: 473, *Pisqa’* 244, n.6.” (Dt. 22:28)—
+1. “Should a man find a virginal young lady,²¹⁵” (Dt. 22:28)—
 *Virginal* is mentioned here in a case of rape (Dt. 22:28).
 and *virginal* is mentioned elsewhere in a case of seduction (Ex. 22:15).
 **Just as in the grave crime of rape,**
@@ -36133,7 +36117,7 @@ and *virginal* is mentioned elsewhere in a case of seduction (Ex. 22:15).
 **he should be obliged only**
 **[to compensate the father of]**
 **the *virginal* young lady**
-**[instead of marrying her (Ex. 22:15)] ?**²¹⁶ 17.
+**[instead of marrying her (Ex. 22:15)] ?**²¹⁶
 Now, let’s reverse the logic:
 If, in the lesser crime of seduction,
 the seducer is indeed obliged
@@ -36157,7 +36141,7 @@ The rule applies to her rape.
 **The Teaching states:**
 **“Virginal” (Dt:22:28)—**
 **excluding a woman who has already been mounted**
-**[prior to the rape].**²¹⁷ 17.
+**[prior to the rape].**²¹⁷
 **Now I might infer only that**
 **the rule applies to a woman who has**
 **already been mounted.**
@@ -36179,7 +36163,7 @@ So, too, in the lesser crime of seduction—
 isn’t it only logical that
 the seducer should not be obliged [to compensate]
 A betrothed woman who was expelled
-[from the betrothal prior to the seduction]? ²¹⁹ The rape victim, receives these three, in addition to compensation for pain. Cf. M. Ket.3:7.
+[from the betrothal prior to the seduction]? ²¹⁹
 Now, let’s reverse the logic:
 Just as in the lesser crime of seduction,
 we note that the seducer is obliged [to compensate]
@@ -36236,11 +36220,11 @@ has already been mentioned twice (Dt. 22:28, Dt. 22:29)
 
 footnotes:
 ²¹⁴ H:249-250;JN2:165-167.
-²¹⁵ Heb: na`arah betulah;
-²¹⁶ Cf. Mechilta Ishmael, neziqin,
-²¹⁷ Cf. Mechilta Ishmael, neziqin,
+²¹⁵ Heb: na`arah betulah; cf.H: 473, Pisqa’ 244, n.6.
+²¹⁶ Cf. Mechilta Ishmael, neziqin, 17.
+²¹⁷ Cf. Mechilta Ishmael, neziqin, 17.
 ²¹⁸ Cf. T. Ket. 3:5.
-²¹⁹ According to M. Ket.3:4, a victim of seduction is compensated in three ways: for shame, disfigurement, and payment of a fine of 50 silver sheqels.
+²¹⁹ According to M. Ket.3:4, a victim of seduction is compensated in three ways: for shame, disfigurement, and payment of a fine of 50 silver sheqels. The rape victim, receives these three, in addition to compensation for pain. Cf. M. Ket.3:7.
 
 
 ###### Sifrei Devarim 244:2
@@ -36345,10 +36329,10 @@ but not to the father *of an adult woman*.
 **to maintain her in the marriage?**
 **The Teaching states:**
 **“She shall be *his* wife” (Dt. 22: 29)—**
-**she’ll be a wife truly *worthy of him*!**²²¹ 238.3
+**she’ll be a wife truly *worthy of him*!**²²¹
 
 footnotes:
-²²¹ =M. Ket. 3:5. cf. Pisqa’
+²²¹ =M. Ket. 3:5. cf. Pisqa’ 238.3
 
 
 ###### Sifrei Devarim 245:6
@@ -36480,7 +36464,7 @@ footnotes:
 
 Said R. Ishmael b. R. Yohanan b. Baroqa:
 I heard the following at the Vineyard of Yavneh—
-**he who has but one testicle is considered a “daylight castrate”**²³⁰ “A eunuch from the time of seeing the sun” (Jastrow:476, s.v. *khamah).*
+**he who has but one testicle is considered a “daylight castrate”**²³⁰
 **[whose condition is congenital].** ²³¹
 2. What distinguishes a crushing wound
 from a severed tube?
@@ -36489,7 +36473,7 @@ while a severed tube will not:
 Thus the tradition of the healers.
 
 footnotes:
-²³⁰ Heb: saris khamah.
+²³⁰ Heb: saris khamah. “A eunuch from the time of seeing the sun” (Jastrow:476, s.v. khamah).
 ²³¹ //T. Yev. 10:3
 
 
@@ -36785,17 +36769,17 @@ So, too, the “tenth generation” mentioned here implies *forever*.
 
 **Pisqa’ 250**²⁴³
 1. “*By reason of* their failure to extend hospitality to you, with bread and water” (Dt. 23:5)—
-when He uses the term, *by reason of* ²⁴⁴; literally, “by the word of.”
+when He uses the term, *by reason of* ²⁴⁴
 it can also be rendered as:
-“in reliance upon the *counsel* of.”²⁴⁵ root: *y-`-tz.* Cf. Dt. 22:24 at *Pisqa’* 242.1
+“in reliance upon the *counsel* of.”²⁴⁵
 And, in this sense, He states:
-“Remember, if you will, Balak’s *counsel,*²⁴⁶ establishes assonance with *`eitzah*, formed of the same root. . . .” (Mic. 6:5).
+“Remember, if you will, Balak’s *counsel,*²⁴⁶ . . .” (Mic. 6:5).
 
 footnotes:
 ²⁴³ H:253-254;JN2:176.
-²⁴⁴ Heb: `al davar
-²⁴⁵ Heb: `eitzah;
-²⁴⁶ Heb: ya`atz
+²⁴⁴ Heb: `al davar; literally, “by the word of.”
+²⁴⁵ Heb: `eitzah; root: y-`-tz. Cf. Dt. 22:24 at Pisqa’ 242.1
+²⁴⁶ Heb: ya`atz establishes assonance with `eitzah, formed of the same root.
 
 
 ###### Sifrei Devarim 250:2
@@ -36819,10 +36803,10 @@ footnotes:
 
 
 **“As you were leaving Egypt” (Dt. 23:5)—**
-**in your hour of liberation**.²⁴⁷ 275.1
+**in your hour of liberation**.²⁴⁷
 
 footnotes:
-²⁴⁷ Cf. Pisqa’ot
+²⁴⁷ Cf. Pisqa’ot 275.1
 
 
 ###### Sifrei Devarim 250:4
@@ -36851,12 +36835,12 @@ the one uttering a curse [upon Israel]
 is himself the accursed!
 “And HASHEM your God up-ended the curse, transforming it into a blessing” (Dt. 23:6)—
 this teaches that
-the one uttering a curse winds up bringing a curse upon himself.²⁴⁸ (“to curse”) structures each verb in this series of assonantal exegeses: *meqalel* (“utter a curse”), *mequlal* (“accursed”), *mitqalel* (“to curse oneself”).
+the one uttering a curse winds up bringing a curse upon himself.²⁴⁸
 And why is this so?
 “Because HASHEM your God loves you!” (Dt. 23:6)
 
 footnotes:
-²⁴⁸ The same root, q-l-l
+²⁴⁸ The same root, q-l-l (“to curse”) structures each verb in this series of assonantal exegeses: meqalel (“utter a curse”), mequlal (“accursed”), mitqalel (“to curse oneself”).
 
 
 
@@ -36871,7 +36855,7 @@ footnotes:
 
 
 **Pisqa’ 251**²⁴⁹
-1. “Don’t inquire after *their comfort*²⁵⁰ literally, “their peace.” From the root, *sh-l-m.*or *well-being*”²⁵¹ literally, “their good.” (Dt. 23:7).
+1. “Don’t inquire after *their comfort*²⁵⁰or *well-being*”²⁵¹ (Dt. 23:7).
 Inferring from what is stated:
 “When you approach a city to wage *war* against it, and you sue it for *peace*” (Dt. 20:10)—
 is it possible to say that, here too,
@@ -36882,8 +36866,8 @@ The Teaching states:
 
 footnotes:
 ²⁴⁹ H:254; JN2:177.
-²⁵⁰ Heb: shlomam;
-²⁵¹ Heb: tovatam;
+²⁵⁰ Heb: shlomam; literally, “their peace.” From the root, sh-l-m.
+²⁵¹ Heb: tovatam; literally, “their good.”
 
 
 ###### Sifrei Devarim 251:2
@@ -36897,14 +36881,14 @@ footnotes:
 2. “Or *well-being*” (Dt. 23:7)—
 inferring from what is stated
 [about the escaped gentile slave]:
-“If he is doing well,²⁵². do not oppress him” (Dt. 23:17)—
+“If he is doing well,²⁵² do not oppress him” (Dt. 23:17)—
 is it possible to say that, here too,
 the same rule applies [to the case of waging war]?
 The Teaching states:
 “Or well-being” (Dt. 23:7).
 
 footnotes:
-²⁵² Heb: betov lo
+²⁵² Heb: betov lo.
 
 
 ###### Sifrei Devarim 251:3
@@ -36961,10 +36945,10 @@ yet the All-Present endowed them with a reward.
 **Scripture considers him to have earned merit—**
 **if he *intended* to earn merit,**
 **shouldn’t we expect all the more so that**
-**he be considered to have earned merit?**²⁵⁴ 283.6
+**he be considered to have earned merit?**²⁵⁴
 
 footnotes:
-²⁵⁴ =T. Peah 3:10. Cf. Pisqa’
+²⁵⁴ =T. Peah 3:10. Cf. Pisqa’ 283.6
 
 
 ###### Sifrei Devarim 252:3
@@ -36983,7 +36967,7 @@ into the Community [of Israel]
 for only three generations (Dt. 23:4)]!
 The Ammonites and Moabites,
 however, are forbidden forever,
-because they took Balak’s counsel ²⁵⁵ 250.1 on Micah 6:5.
+because they took Balak’s counsel ²⁵⁵
 and enticed Israel into sin.
 This teaches you that
 one who entices a person into sin
@@ -36994,7 +36978,7 @@ expels him from the present eon
 as well as the coming eon.
 
 footnotes:
-²⁵⁵ Cf. Pisqa’
+²⁵⁵ Cf. Pisqa’ 250.1 on Micah 6:5.
 
 
 
@@ -37034,7 +37018,7 @@ footnotes:
 **It’s a simple matter of logic!**
 **Just as in a context**
 **in which males are excluded forever,**
-**females are granted immediate entry,**²⁵⁸ 249.1-2.
+**females are granted immediate entry,**²⁵⁸
 **doesn’t it follow logically that,**
 **in a context such as ours (i.e., Dt. 23:9),**
 **in which males are excluded for only three generations,**
@@ -37053,7 +37037,7 @@ The verse supports me:
 but not daughters!
 
 footnotes:
-²⁵⁸ Cf. Dt. 23:4 at Pisqa
+²⁵⁸ Cf. Dt. 23:4 at Pisqa 249.1-2.
 ²⁵⁹ =M. Yev. 8:3.
 
 
@@ -37135,12 +37119,12 @@ to battle *against* your enemies,
 **וְנִשְׁמַרְתָּ מִכֹּל דָּבָר רָע**, שׁוֹמֵעַ אֲנִי בְּטָהֳרוֹת וּבְטֻמְאוֹת וּבְמַעַשְׂרוֹת הַכָּתוּב מְדַבֵּר? תַּלְמוּד לוֹמַר: עֶרְוָה. אֵין לִי אֶלָּא עֶרְוָה, מִנַּיִן לְרַבּוֹת עֲבוֹדָה זָרָה וּשְׁפִיכַת דָּמִים וְקִלְלַת הַשֵּׁם? תַּלְמוּד לוֹמַר: **וְנִשְׁמַרְתָּ מִכֹּל דָּבָר רָע**. אִי **וְנִשְׁמַרְתָּ**, יָכוֹל בְּטָהֳרוֹת וּבְטֻמְאוֹת וּבְמַעַשְׂרוֹת הַכָּתוּב מְדַבֵּר? תַּלְמוּד לוֹמַר: עֶרְוָה – מָה עֶרְוָה מְיֻחֶדֶת מַעֲשֶׂה שֶׁגָּלוּ עָלָיו כְּנַעֲנִים וּמְסַלֵּק אֶת הַשְּׁכִינָה, כָּךְ כָּל מַעֲשֶׂה שֶׁגָּלוּ עָלָיו כְּנַעֲנִים וּמְסַלֵּק אֶת הַשְּׁכִינָה.
 
 
-2. “You must carefully guard yourself against any *harmful thing*”²⁶³; literally, “a bad thing.” (Dt. 23:10)—
+2. “You must carefully guard yourself against any *harmful thing*”²⁶³ (Dt. 23:10)—
 shall I understand this verse as requiring
 separation of clean things from unclean things,
 or separation of Tithes from [untithed] produce? The Teaching states:
-“A *lewd thing*”²⁶⁴ literally, “an indecent thing.” (Dt. 23:15; 24:1)—
-[implying some sexual impropriety].²⁶⁵ 269.1-6.
+“A *lewd thing*”²⁶⁴ (Dt. 23:15; 24:1)—
+[implying some sexual impropriety].²⁶⁵
 I might infer only that
 *lewd* suggests [sexual] license.
 How do I know that it might include
@@ -37159,13 +37143,13 @@ or the separation of Tithes from [untithed] produce? The Teaching states:
 **as well as the repulsion of the Presence,**
 **so, too, *lewdness* [describes] any act that**
 **causes the expulsion of the Canaanites,**
-**or the repulsion of the Presence.**²⁶⁶ 258.3
+**or the repulsion of the Presence.**²⁶⁶
 
 footnotes:
-²⁶³ Heb: davar r`a
-²⁶⁴ Heb: `ervat davar;
-²⁶⁵ Cf. Pisqa’
-²⁶⁶ Cf. Pisqa’
+²⁶³ Heb: davar r`a; literally, “a bad thing.”
+²⁶⁴ Heb: `ervat davar; literally, “an indecent thing.”
+²⁶⁵ Cf. Pisqa’ 269.1-6.
+²⁶⁶ Cf. Pisqa’ 258.3
 
 
 ###### Sifrei Devarim 254:4
@@ -37177,7 +37161,7 @@ footnotes:
 
 
 So when He states:
-“A *thing*” ²⁶⁷ is “word.” This meaning, and its various linguistic overtones, accounts for the prominence of *davar* in midrashic word-play. In the present instance, it is unclear whether the citation of *davar* is intended to include the phrase, *`ervat davar* (Dt. 25:15: “lewd thing”) or *davar r`a* (Dt. 25:10: “harmful thing”). The concluding reference to *leshon har`a* (“slanderous speech”) argues that *davar r`a* is the target phrase. *(*Dt. 23:10),
+“A *thing*” ²⁶⁷ *(*Dt. 23:10),
 this includes slanderous speech.
 Another word:
 “Carefully guard yourself” (Dt. 23:10)—
@@ -37185,7 +37169,7 @@ be careful that fantasies of sexual transgression
 don’t lead you into the clutches of ejaculation!²⁶⁸
 
 footnotes:
-²⁶⁷ The primary meaning of davar
+²⁶⁷ The primary meaning of davar is “word.” This meaning, and its various linguistic overtones, accounts for the prominence of davar in midrashic word-play. In the present instance, it is unclear whether the citation of davar is intended to include the phrase, `ervat davar (Dt. 25:15: “lewd thing”) or davar r`a (Dt. 25:10: “harmful thing”). The concluding reference to leshon har`a (“slanderous speech”) argues that davar r`a is the target phrase.
 ²⁶⁸ This brief addition appears in only a few versions. See F:280, n.9.
 
 
@@ -37327,7 +37311,7 @@ footnotes:
 
 
 **Pisqa’ 257**²⁷⁴
-1. “You should prepare a *handy spot*²⁷⁵; literally, “hand.”beyond the camp” (Dt. 23:13)—
+1. “You should prepare a *handy spot*²⁷⁵beyond the camp” (Dt. 23:13)—
 Actually, *handy spot* implies a distinct place,
 as it is stated [in other contexts]:
 “And now he is setting up a *handy spot*” (1Sam. 15:12).
@@ -37336,7 +37320,7 @@ And, moreover, He says:
 
 footnotes:
 ²⁷⁴ H:256-257;JN2:185-186.
-²⁷⁵ Heb: yad
+²⁷⁵ Heb: yad; literally, “hand.”
 
 
 ###### Sifrei Devarim 257:2
@@ -37359,12 +37343,12 @@ footnotes:
 (דברים כג יד) **וְיָתֵד תִּהְיֶה לְךָ עַל אֲזֵנֶךָ**, אֵין אֲזֵנְךָ אֶלָּא מְקוֹם זֵינֶךָ.
 
 
-**“And you should pack a spike with *your gear*”**²⁷⁶; “equipment.” ****Dt. 23:14)—**
-**actually, *gear* implies a distinct *place* for *your weapons*.** ²⁷⁷ . See H:257, who emends *ziyyunekha* (F:281, l. 8).
+**“And you should pack a spike with *your gear*”**²⁷⁶ ****Dt. 23:14)—**
+**actually, *gear* implies a distinct *place* for *your weapons*.** ²⁷⁷
 
 footnotes:
-²⁷⁶ Heb: ‘azenekha
-²⁷⁷ Heb: zaynekha
+²⁷⁶ Heb: ‘azenekha; “equipment.”
+²⁷⁷ Heb: zaynekha . See H:257, who emends ziyyunekha (F:281, l. 8).
 
 
 ###### Sifrei Devarim 257:4
@@ -37455,10 +37439,10 @@ footnotes:
 **If you have done all**
 **that is stated in this matter,**
 **He will in the end spare you**
-**and place your enemies before you.**²⁸² 200.3.
+**and place your enemies before you.**²⁸²
 
 footnotes:
-²⁸² This trope appears as well at Pisqa’
+²⁸² This trope appears as well at Pisqa’ 200.3.
 
 
 ###### Sifrei Devarim 258:3
@@ -37469,8 +37453,8 @@ footnotes:
 **וְהָיָה מַחֲנֶיךָ קָדוֹשׁ**, קַדְּשֵׁהוּ. מִכָּן אָמְרוּ: לֹא יִכָּנֵס אָדָם לְהַר הַבַּיִת בְּמַקְלוֹ וּבְמִנְעָלוֹ וּבַאֲפֻנְדָּתוֹ וּבְאָבָק שֶׁעַל גַּבֵּי רַגְלָיו.
 
 
-“And your camp shall become *consecrated*”²⁸³; literally, “set apart.” From the root, *q-d-sh.* (Dt. 23:15)—
-That is, you must *treat it as consecrated*.²⁸⁴ literally, “set it apart.”
+“And your camp shall become *consecrated*”²⁸³ (Dt. 23:15)—
+That is, you must *treat it as consecrated*.²⁸⁴
 On this basis they taught:
 **A person should not enter**
 **the Mount of the Abode,**
@@ -37478,8 +37462,8 @@ On this basis they taught:
 **or the dust on his feet.**²⁸⁵
 
 footnotes:
-²⁸³ Heb: qadosh
-²⁸⁴ Heb: qadsheihu;
+²⁸³ Heb: qadosh; literally, “set apart.” From the root, q-d-sh.
+²⁸⁴ Heb: qadsheihu; literally, “set it apart.”
 ²⁸⁵ = M. Ber.9:5.
 
 
@@ -37492,10 +37476,10 @@ footnotes:
 
 
 3. **“So that He shall not notice among you a *lewd thing*, and *turn away* from you” (Dt. 23:15)—**
-**this teaches that [sexual] lewdness repels the Presence.**²⁸⁶ 254.3.
+**this teaches that [sexual] lewdness repels the Presence.**²⁸⁶
 
 footnotes:
-²⁸⁶ Cf. Pisqa’
+²⁸⁶ Cf. Pisqa’ 254.3.
 
 
 
@@ -37569,13 +37553,13 @@ in the place where he earns his living.
 “In *one* of your gates” (Dt. 23:17)—
 he may live in [any] of your gates,
 **but not in Jerusalem,**
-**[which falls outside the tribal inheritances].** ²⁸⁸ 218.4), whose trial and execution may occur “anywhere but Jerusalem, to publicize that it belongs to all Israel [and not to any one tribe].”
+**[which falls outside the tribal inheritances].** ²⁸⁸
 2. When He says:
 “In *one* of your gates” (Dt. 23:17)—
 this implies that he shouldn’t wander from city to city.
 
 footnotes:
-²⁸⁸ Cf. T. Neg. 6:2 in re: the incorrigible son (Dt. 21:18ff., Pisqa’
+²⁸⁸ Cf. T. Neg. 6:2 in re: the incorrigible son (Dt. 21:18ff., Pisqa’ 218.4), whose trial and execution may occur “anywhere but Jerusalem, to publicize that it belongs to all Israel [and not to any one tribe].”
 
 
 ###### Sifrei Devarim 259:6
@@ -37599,10 +37583,10 @@ that is, if he moves from a poor area to a fine area.
 
 
 3. **“Do not *oppress* him” (Dt. 23:17)—**
-**with verbal oppression, in particular**.²⁸⁹ 18.
+**with verbal oppression, in particular**.²⁸⁹
 
 footnotes:
-²⁸⁹ Cf. M. BM. 4:10, in re: verbal oppression of the resident alien and the child of converts: “A person shall not say to him: Recall the deeds of your ancestors!” See also T. BM. 3:25 and Mechilta Ishmael, neziqin,
+²⁸⁹ Cf. M. BM. 4:10, in re: verbal oppression of the resident alien and the child of converts: “A person shall not say to him: Recall the deeds of your ancestors!” See also T. BM. 3:25 and Mechilta Ishmael, neziqin, 18.
 
 
 ###### Sifrei Devarim 259:8
@@ -37630,7 +37614,7 @@ this verse concerns a gentile escaping enslavement to a foreign cult.
 
 
 **Pisqa’ 260**²⁹⁰
-1. “No *daughter of Israel* shall become a *prostitute*”²⁹¹; literally, “one set apart: root, *q-d-sh*.” Usually used in relation to cultic prostitution. The male form is *qadeish.* (Dt. 23:18)—
+1. “No *daughter of Israel* shall become a *prostitute*”²⁹¹ (Dt. 23:18)—
 but, you are *not* cautioned about
 them among the *gentile* nations.
 “Neither shall a *son of Israel* become a *prostitute*” (Dt. 23:18)—
@@ -37669,7 +37653,7 @@ thus you are *not* cautioned about the gentile nations!
 
 footnotes:
 ²⁹⁰ H:258;JN2:189-190.
-²⁹¹ Heb: qedeishah
+²⁹¹ Heb: qedeishah; literally, “one set apart: root, q-d-sh.” Usually used in relation to cultic prostitution. The male form is qadeish.
 
 
 ###### Sifrei Devarim 260:2
@@ -37877,7 +37861,7 @@ footnotes:
 
 
 **Pisqa’ 262**³⁰³
-1. **“Do not exact from**³⁰⁴; literally, “take a bite from.” *Neshech,* also derived from the root, *n-sh-ch* (“to bite”), thus means the “unfair bite taken from another.”***your brother unfair terms*” (Dt. 23:20)—**
+1. **“Do not exact from**³⁰⁴***your brother unfair terms*” (Dt. 23:20)—**
 **this [verse addresses] the *borrower***
 **[warning against consenting to a usurious loan].**
 **How do I know that**
@@ -37885,12 +37869,12 @@ footnotes:
 **[who should not profit from a usurious loan]?**
 **The Teaching states:**
 **“You may not impose upon him *unfair terms*,**
-**or demand a high rate [of return]”** ³⁰⁵ literally, “interest.” *//* Mechilta Ishmael, *kaspa’,* 19. **(Lv. 25:36)**
+**or demand a high rate [of return]”** ³⁰⁵ **(Lv. 25:36)**
 
 footnotes:
 ³⁰³ H:259-260;JN2:193-194.
-³⁰⁴ Heb: tashich
-³⁰⁵ Heb: tarbit;
+³⁰⁴ Heb: tashich; literally, “take a bite from.” Neshech, also derived from the root, n-sh-ch (“to bite”), thus means the “unfair bite taken from another.”
+³⁰⁵ Heb: tarbit; literally, “interest.” // Mechilta Ishmael, kaspa’, 19.
 
 
 ###### Sifrei Devarim 262:2
@@ -37902,11 +37886,11 @@ footnotes:
 
 
 2. {“For *your silver* do not impose upon him unfair terms,
-and do not demand a mark-up³⁰⁶; as in *tarbit.* for *your food*” (Lv. 25:37)—}³⁰⁷
+and do not demand a mark-up³⁰⁶ for *your food*” (Lv. 25:37)—}³⁰⁷
 **Inferring from what is said:**
 **“*Your* silver” (Lv. 25:37)—**
 **[you may lend yours,]**
-**but certainly not the silver of [gentile] others.**³⁰⁸ In this context, ‘*akherim* can refer either to “other [Israelites]” or to “gentile outsiders.” In light of Sifra, *bahar,* par. 5:3 (cf. M. BM. 5:18), the latter interpretation, which Neusner proposes as well, seems more likely. Cf. F:284, n. 11.
+**but certainly not the silver of [gentile] others.**³⁰⁸
 **“*Your* food” (Lv. 25:37)—**
 **but not the food of [gentile] others.**
 **Or, perhaps [I should infer as follows]:**
@@ -37921,7 +37905,7 @@ and do not demand a mark-up³⁰⁶; as in *tarbit.* for *your food*” (Lv. 25:
 **this includes money [consecrated as] Second-tithe.**
 **[When He uses the phrase:]**
 **“Unfair terms for *food*” (Dt. 23:20)—**
-**this includes animal feed?** ³⁰⁹ par. 5:3, s.v., *kaspekha.*
+**this includes animal feed?** ³⁰⁹
 I might infer only that the rule applies to
 unfair terms for [a loan of] money
 or unfair terms for [a loan of] food.
@@ -37930,10 +37914,10 @@ The Teaching states:
 “Unfair terms that may be imposed upon *any* loan.” (Dt. 23:20).
 
 footnotes:
-³⁰⁶ Heb: marbit
+³⁰⁶ Heb: marbit; as in tarbit.
 ³⁰⁷ The bracketed verse does not appear in RH, F or most other versions. I add it here for intelligibility.
-³⁰⁸ Heb: ‘akherim.
-³⁰⁹ Sifra, bahar,
+³⁰⁸ Heb: ‘akherim. In this context, ‘akherim can refer either to “other [Israelites]” or to “gentile outsiders.” In light of Sifra, bahar, par. 5:3 (cf. M. BM. 5:18), the latter interpretation, which Neusner proposes as well, seems more likely. Cf. F:284, n. 11.
+³⁰⁹ Sifra, bahar, par. 5:3, s.v., kaspekha.
 
 
 ###### Sifrei Devarim 262:3
@@ -38019,10 +38003,10 @@ footnotes:
 
 
 3. **“So that HASHEM your God may bless you *in all* you *set your hand* to do” (Dt. 23:21)—**
-**the verse calls a blessing upon whatever his hands do.**³¹³ 64.2
+**the verse calls a blessing upon whatever his hands do.**³¹³
 
 footnotes:
-³¹³ Cf. the use of this trope at Pisqa’
+³¹³ Cf. the use of this trope at Pisqa’ 64.2
 
 
 ###### Sifrei Devarim 263:4
@@ -38034,10 +38018,10 @@ footnotes:
 
 
 **“On the Land which you are coming to possess” (Dt. 23:21)—**
-**as reward for coming, you will take possession**.³¹⁴ 55.3.
+**as reward for coming, you will take possession**.³¹⁴
 
 footnotes:
-³¹⁴ This trope also appears earlier in Sifre at Pisqa’
+³¹⁴ This trope also appears earlier in Sifre at Pisqa’ 55.3.
 
 
 
@@ -38052,7 +38036,7 @@ footnotes:
 
 
 **Pisqa’ 264**³¹⁵
-1. **“When you utter a *vow***³¹⁶ as a noun, “a vow;” as a verb, “to avow. The nominal form can also refer to the avowed offering itself, “a Vow-offering.”**to HASHEM your God” (Dt. 23:22)—**
+1. **“When you utter a *vow***³¹⁶**to HASHEM your God” (Dt. 23:22)—**
 ***a Vow-offering* is specified here, and**
 ***a Vow-offering* is specified elsewhere (Lv. 7:16).**
 **Just as elsewhere, the Vow-offering**
@@ -38062,13 +38046,13 @@ footnotes:
 **And just as, of the *Vow-offering* specified here, we learn:**
 **“You must *not delay* to pay it,” (Dt. 23:22),**
 **so, too, of the *Vow-offering* specified elsewhere (Lv. 7:16),**
-**we learn “You must *not delay* to pay it.”**³¹⁸ par.3:3.
+**we learn “You must *not delay* to pay it.”**³¹⁸
 
 footnotes:
 ³¹⁵ H:260-261;JN2:197-198.
-³¹⁶ Heb: neder;
+³¹⁶ Heb: neder; as a noun, “a vow;” as a verb, “to avow. The nominal form can also refer to the avowed offering itself, “a Vow-offering.”
 ³¹⁷ // Sifre Nu. 153.
-³¹⁸ =Sifra, bekhuqotai,
+³¹⁸ =Sifra, bekhuqotai, par.3:3.
 
 
 ###### Sifrei Devarim 264:2
@@ -38081,15 +38065,15 @@ footnotes:
 
 2. **“*To HASHEM* your God” (Dt. 23:22)—**
 **this applies to [vows based upon]**
-**the posited value of persons**³¹⁹ “valuations.” **(Lv. 27:1-8);**
-**dedications made to the priesthood**³²⁰ “dedications.” ***(*Lv:27:28);**
-**and consecrations to the Abode**³²¹ “consecrations.” **(Lv. 27:9).**³²² 265.2.
+**the posited value of persons**³¹⁹ **(Lv. 27:1-8);**
+**dedications made to the priesthood**³²⁰ ***(*Lv:27:28);**
+**and consecrations to the Abode**³²¹ **(Lv. 27:9).**³²²
 
 footnotes:
-³¹⁹ Heb: `arachin;
-³²⁰ Heb: kheramim;
-³²¹ Heb: heqdeshot;
-³²² The same material appears at Pisqa’
+³¹⁹ Heb: `arachin; “valuations.”
+³²⁰ Heb: kheramim; “dedications.”
+³²¹ Heb: heqdeshot; “consecrations.”
+³²² The same material appears at Pisqa’ 265.2.
 
 
 ###### Sifrei Devarim 264:3
@@ -38126,10 +38110,10 @@ footnotes:
 
 
 ***“To HASHEM* your God” (Dt. 23:22)—**
-**These are consecrations for maintaining the Abode.**³²³ 265.2
+**These are consecrations for maintaining the Abode.**³²³
 
 footnotes:
-³²³ See the same at Pisqa’
+³²³ See the same at Pisqa’ 265.2
 
 
 ###### Sifrei Devarim 264:6
@@ -38245,10 +38229,10 @@ this refers to the [value of the] avowed object.
 **this applies to [vows based upon]**
 **the value of persons (Lv. 27:1-8);**
 **dedications made to the priesthood (Lv:27:28);**
-**and consecrations to the Abode (Lv. 27:9).**³²⁶ 264.2
+**and consecrations to the Abode (Lv. 27:9).**³²⁶
 
 footnotes:
-³²⁶ Cf. Pisqa’
+³²⁶ Cf. Pisqa’ 264.2
 
 
 ###### Sifrei Devarim 265:7
@@ -38261,10 +38245,10 @@ footnotes:
 
 **“Voluntarily” (Dt. 23:24)—**
 **this is the Voluntary-offering**
-**[that is paired with the Vow-offering].**³²⁷ 264.1.
+**[that is paired with the Vow-offering].**³²⁷
 
 footnotes:
-³²⁷ Discussed at Pisqa’
+³²⁷ Discussed at Pisqa’ 264.1.
 
 
 ###### Sifrei Devarim 265:8
@@ -38277,10 +38261,10 @@ footnotes:
 
 **“Which you have uttered” (Dt. 23:24)—**
 **this refers to consecrations for**
-**maintaining the Abode.**³²⁸ 264.2
+**maintaining the Abode.**³²⁸
 
 footnotes:
-³²⁸ So Pisqa’
+³²⁸ So Pisqa’ 264.2
 
 
 ###### Sifrei Devarim 265:9
@@ -38440,12 +38424,12 @@ footnotes:
 
 
 “Your *kinsman*” (Dt. 23:26)—
-this excludes [gentile] outsiders³³⁵ so F:287, l.3, Ish-Shalom and Pardo. RH and TA have: *bavliyim* (“Babylonians”). In his commentary, RH emends to *‘akherim.*from the rule.
+this excludes [gentile] outsiders³³⁵from the rule.
 “Your kinsman” (Dt. 23:26)—
 this excludes [from the rule produce consecrated to] the Supernal One.
 
 footnotes:
-³³⁵ Heb:‘akherim;
+³³⁵ Heb:‘akherim; so F:287, l.3, Ish-Shalom and Pardo. RH and TA have: bavliyim (“Babylonians”). In his commentary, RH emends to ‘akherim.
 
 
 ###### Sifrei Devarim 267:3
@@ -38485,9 +38469,9 @@ when you are reaping standing grain for the boss
 
 
 **Pisqa’ 268**³³⁶
-1. “Should a man take³³⁷ The root, *l-q-kh,* can mean “to take up” an object or to “purchase/take in marriage”. In the present context, the meaning is obviously “to acquire for the purpose of marriage.”a woman, and mount her”³³⁸ the root, *b-`-l*, connotes “to rule over,” “to dominate,” “to possess,” as well as “to marry.” As a verb. *bo`eil* includes within its semantic range the physical act by which a man possesses a woman, whether or not marriage is the intention of the male partner. (Dt. 24:1).
+1. “Should a man take³³⁷a woman, and mount her”³³⁸ (Dt. 24:1).
 This teaches that
-**a woman may be acquired**³³⁹; the root, *q-n-h,* has a broad range of meanings: “to acquire,” “to create.” **with money**.³⁴⁰
+**a woman may be acquired**³³⁹ **with money**.³⁴⁰
 Now,we might reason [otherwise]:
 Just as a Hebrew slave-girl,
 who cannot be acquired by mounting,
@@ -38497,7 +38481,7 @@ isn’t it reasonable that
 a [free] woman, who *is* acquired by mounting,
 should *also* be acquired with money?
 Proof [for the opposing view] is provided
-by the rule for the childless widow.³⁴¹ This Hebrew term refers to the childless wife whose husband has died leaving no heir. Under the levirate rule, the surviving wife has the duty to marry her brother-in-law (the levir or *yavam*) and produce a child who can inherit the deceased. She can be released from this obligation at the discretion of the levir, who can divorce her by a public declaration, after which she is free to marry as she chooses. See Dt. 25:5-10 and *Pisqa’ot 288-291*.
+by the rule for the childless widow.³⁴¹
 For she *is* acquired by mounting,
 [at the discretion of her brother-in-law,]
 but *may not* be acquired with money.
@@ -38512,11 +38496,11 @@ a woman is acquired [first] with money
 
 footnotes:
 ³³⁶ H:262-263;JN2:204-205.
-³³⁷ Heb: yiqakh.
-³³⁸ Heb: ba`alah;
-³³⁹ Heb: niqneit
+³³⁷ Heb: yiqakh. The root, l-q-kh, can mean “to take up” an object or to “purchase/take in marriage”. In the present context, the meaning is obviously “to acquire for the purpose of marriage.”
+³³⁸ Heb: ba`alah; the root, b-`-l, connotes “to rule over,” “to dominate,” “to possess,” as well as “to marry.” As a verb. bo`eil includes within its semantic range the physical act by which a man possesses a woman, whether or not marriage is the intention of the male partner.
+³³⁹ Heb: niqneit; the root, q-n-h, has a broad range of meanings: “to acquire,” “to create.”
 ³⁴⁰ Cf. M. Qid. 1:1.
-³⁴¹ Heb: yevamah.
+³⁴¹ Heb: yevamah. This Hebrew term refers to the childless wife whose husband has died leaving no heir. Under the levirate rule, the surviving wife has the duty to marry her brother-in-law (the levir or yavam) and produce a child who can inherit the deceased. She can be released from this obligation at the discretion of the levir, who can divorce her by a public declaration, after which she is free to marry as she chooses. See Dt. 25:5-10 and Pisqa’ot 288-291.
 
 
 ###### Sifrei Devarim 268:2
@@ -38562,7 +38546,7 @@ footnotes:
 
 
 3. Now, how do I know that
-**A woman is also acquired with a document?**³⁴³ Cf. M. Qid.1:1.
+**A woman is also acquired with a document?**³⁴³
 It’s only reasonable!
 Just as money,
 having no power to expel her [from a marriage],
@@ -38579,7 +38563,7 @@ would you apply that same rule to a document,
 which has no power to acquire either
 consecrated items or Second-tithe produce?
 The Teaching states:
-“Then he shall write for her a *writ of separation*,³⁴⁴ The biblical “writ of separation” is the foundation of the rabbinic *get* (“document of divorce”). For details, see *Pisqa’* 270.
+“Then he shall write for her a *writ of separation*,³⁴⁴
 and place it in her hand, and send her from his house,
 so then she *can go out* and *be with* another man” (Dt. 24:1-2)—
 the verse compares her *being with* this one
@@ -38590,8 +38574,8 @@ so, too, her *being with* another one
 also requires a document!
 
 footnotes:
-³⁴³ Heb: shtar.
-³⁴⁴ Heb: sefer keritut
+³⁴³ Heb: shtar. Cf. M. Qid.1:1.
+³⁴⁴ Heb: sefer keritut The biblical “writ of separation” is the foundation of the rabbinic get (“document of divorce”). For details, see Pisqa’ 270.
 
 
 
@@ -38612,14 +38596,14 @@ On this basis:
 **A man should not divorce his wife**
 **unless he finds her lewd,**
 **as it is stated:**
-**“And he found in her a *lewd* thing” (`*ervat davar;*** ³⁴⁶ 254.2-3 ****Dt. 24:1).**
+**“And he found in her a *lewd* thing” (`*ervat davar;*** ³⁴⁶ ****Dt. 24:1).**
 **But the circle of Hillel say: Even if she burned his dinner,**
 **as it is stated:**
 **“And he found in her a lewd *thing*” (Dt. 24:1).**³⁴⁷
 
 footnotes:
 ³⁴⁵ H:263-265;JN2:206-210
-³⁴⁶ For more on this term, cf. Pisqa’
+³⁴⁶ For more on this term, cf. Pisqa’ 254.2-3
 ³⁴⁷ = M. Git. 9:10.
 
 
@@ -38741,7 +38725,7 @@ footnotes:
 **סֵפֶר**, אֵין לִי אֶלָּא סֵפֶר, מִנַּיִן עֲלֵי קָנִים עֲלֵי אֱגוֹז עֲלֵי זַיִת עֲלֵי חָרוּב? תַּלְמוּד לוֹמַר: **וְנָתַן** מִכָּל מָקוֹם. אִם כֵּן לָמָּה נֶאֱמַר **סֵפֶר**? מַה סֵּפֶר מְיֻחָד שֶׁהוּא שֶׁל קַיָּמָא, יָצָא דָבָר שֶׁאֵינוֹ שֶׁל קַיָּמָא. רַבִּי יְהוּדָה בֶּן בְּתֵירָה אוֹמֵר: מַה סֵּפֶר מְיֻחָד שֶׁהוּא תָּלוּשׁ מִן הַקַּרְקַע, יָצָא דָבָר שֶׁמְּחֻבָּר לַקַּרְקַע.
 
 
-“A *document*”³⁵¹ In biblical and rabbinic texts, *sefer* generally refers to a text of some importance preserved on a scroll and archived in a safe place. (Dt. 24:1)—
+“A *document*”³⁵¹ (Dt. 24:1)—
 I might infer only that
 it must be written on a *parchment-scroll*
 [like a scriptural text].
@@ -38763,7 +38747,7 @@ Well, if so, why does
 **is excluded [from the rule].**³⁵²
 
 footnotes:
-³⁵¹ Heb: sefer.
+³⁵¹ Heb: sefer. In biblical and rabbinic texts, sefer generally refers to a text of some importance preserved on a scroll and archived in a safe place.
 ³⁵² // T. Git.2:3; cf. M.Git.2:4.
 
 
@@ -39262,7 +39246,7 @@ the rule applies to a virginal wife.
 On what basis do I extend the rule
 to include a widow or
 a childless sister-in-law
-awaiting the decision of her dead husband’s brother³⁶²; literally, “one awaiting the levir.”
+awaiting the decision of her dead husband’s brother³⁶²
 [to either marry her or release her to remarry freely]?
 The Teaching states:
 “He shall rejoice with *his wife*” (Dt. 24:5)—
@@ -39275,20 +39259,20 @@ This excludes [from the rule of *rejoicing*]:
 a man remarrying his ex-wife;
 a widow married to a High Priest;
 a divorcee or one released from marriage
-to her dead husband’s brother,³⁶³, i.e., the Shoe-loosener; cf. *Pisqa’* 215.1
+to her dead husband’s brother,³⁶³
 [and now newly married] to a common Priest;
-a woman of impaired lineage;³⁶⁴; see *Pisqa’* 249.2-3
-or an out-caste,³⁶⁵ a descendent of Gibeonite converts who, in the days of Joshua, were condemned to form a cadre of wood cutters and water drawers (Josh. 9:27). Usually regarded as being the lowest genealogical rung among those included in Israel (e.g. M. Hor.3:8).
+a woman of impaired lineage;³⁶⁴
+or an out-caste,³⁶⁵
 [either of whom is married] to an Israelite;
 or a daughter of Israel who marries either
 a man of impaired lineage or an out-caste.
 
 footnotes:
 ³⁶¹ H:267;JN2:214-215.
-³⁶² Heb: shomeret yavam
-³⁶³ Heb: khalutzah
-³⁶⁴ Heb: mamzeret
-³⁶⁵ Heb: netin/ah;
+³⁶² Heb: shomeret yavam; literally, “one awaiting the levir.”
+³⁶³ Heb: khalutzah, i.e., the Shoe-loosener; cf. Pisqa’ 215.1
+³⁶⁴ Heb: mamzeret; see Pisqa’ 249.2-3
+³⁶⁵ Heb: netin/ah; a descendent of Gibeonite converts who, in the days of Joshua, were condemned to form a cadre of wood cutters and water drawers (Josh. 9:27). Usually regarded as being the lowest genealogical rung among those included in Israel (e.g. M. Hor.3:8).
 
 
 ###### Sifrei Devarim 271:2
@@ -39478,10 +39462,10 @@ footnotes:
 **Words of R. Yohanan b. Baroqa.**
 **But sages say:**
 **One who steals *his own son* and sells him**
-**is exempt under this rule.**³⁷⁰ 5.
+**is exempt under this rule.**³⁷⁰
 
 footnotes:
-³⁷⁰ Mechilta Ishmael, neziqin,
+³⁷⁰ Mechilta Ishmael, neziqin, 5.
 
 
 ###### Sifrei Devarim 273:5
@@ -39515,10 +39499,10 @@ footnotes:
 
 **“Then *that* thief shall die” (Dt. 24:7)—**
 w**here the mode of execution is unspecified in the Torah,**
-**we assume strangulation**.³⁷², 5. Cf. *Pisqa* 155.1
+**we assume strangulation**.³⁷²
 
 footnotes:
-³⁷² //Mechilta Ishmael, neziqin
+³⁷² //Mechilta Ishmael, neziqin, 5. Cf. Pisqa 155.1
 
 
 ###### Sifrei Devarim 273:7
@@ -39558,10 +39542,10 @@ footnotes:
 
 
 2. **“And you shall expunge the evil from your midst” (Dt. 24:7)—**
-**expunge the evil-doers from Israel**.³⁷⁴ 86.3, 151.1, 155.1, 187.3, 220.2, etc
+**expunge the evil-doers from Israel**.³⁷⁴
 
 footnotes:
-³⁷⁴ Cf. Pisqa’
+³⁷⁴ Cf. Pisqa’ 86.3, 151.1, 155.1, 187.3, 220.2, etc
 
 
 
@@ -39703,12 +39687,12 @@ Now, what is the relevance of this
 **was punished in this way,**
 **all the more so should punishment**
 **come upon one who speaks of**
-**his companion’s shame in public!**³⁷⁹ 1.18.
+**his companion’s shame in public!**³⁷⁹
 
 footnotes:
 ³⁷⁷ H:269;JN2: 220.
 ³⁷⁸ //ARNA:9.
-³⁷⁹ Sifre Nu., 99. Cf. Pisqa’
+³⁷⁹ Sifre Nu., 99. Cf. Pisqa’ 1.18.
 
 
 ###### Sifrei Devarim 275:2
@@ -39732,7 +39716,7 @@ footnotes:
 
 
 **“As you left Egypt” (Dt. 24:9)—**
-**at the hour of your liberation**.³⁸⁰ 250.1. See also 296.2.
+**at the hour of your liberation**.³⁸⁰
 Actually, the verse connects this to Miriam
 in order to teach you that
 whenever the [tribal] banners set forth to march,
@@ -39741,7 +39725,7 @@ And so does He say:
 “And I sent before you Moses, Aaron, and Miriam” (Mi. 6:4)
 
 footnotes:
-³⁸⁰ This exegesis of Dt. 24:9 seems to have be transferred from Pisqa’
+³⁸⁰ This exegesis of Dt. 24:9 seems to have be transferred from Pisqa’ 250.1. See also 296.2.
 
 
 
@@ -39837,11 +39821,11 @@ Well, if so, why is it stated:
 **[For it is as if the Holy One were to say:]**
 **“I will rush to exact retribution**
 **on behalf of the impoverished,**
-**before attending to the cause of the wealthy!”**³⁸⁴ 278.2 and 279.2.
+**before attending to the cause of the wealthy!”**³⁸⁴
 
 footnotes:
 ³⁸³ H:269-270;JN2:222-223.
-³⁸⁴ Cf. Pisqa’ot
+³⁸⁴ Cf. Pisqa’ot 278.2 and 279.2.
 
 
 ###### Sifrei Devarim 277:2
@@ -39852,7 +39836,7 @@ footnotes:
 **לֹא תִשְׁכַּב בַּעֲבֹטוֹ**, וְכִי תַעֲלֶה עַל דַּעְתְּךָ שֶׁיִּשְׁכַּב בַּעֲבוֹטוֹ? אֶלָּא שֶׁלֹּא תִשְׁכַּב וַעֲבוֹטוֹ אֶצְלְךָ.
 
 
-2. “You may not *recline upon*³⁸⁵ literally, “to lie down.” Here the midrashist focuses on a broader reading (*tishkav;* “remain overnight”), which surely seems to be intended by the verse-text as well. his article” (Dt. 24:12).
+2. “You may not *recline upon*³⁸⁵ his article” (Dt. 24:12).
 Can you possibly imagine that
 he would recline upon his [debtor’s] pledge?
 Actually, [the point is that]
@@ -39860,7 +39844,7 @@ you shouldn’t retire [for the night]
 while his pledge is in your possession!
 
 footnotes:
-³⁸⁵ Heb: tishkav;
+³⁸⁵ Heb: tishkav; literally, “to lie down.” Here the midrashist focuses on a broader reading (tishkav; “remain overnight”), which surely seems to be intended by the verse-text as well.
 
 
 ###### Sifrei Devarim 277:3
@@ -39982,10 +39966,10 @@ If so, why is it stated:
 **“I will rush to exact retribution**
 **on behalf of the needy or a pauper,**
 **before attending to**
-**the [oppressors] of anyone else!”**³⁸⁸ 277.1 and 279.2.
+**the [oppressors] of anyone else!”**³⁸⁸
 
 footnotes:
-³⁸⁸ Cf. Pisqaot’
+³⁸⁸ Cf. Pisqaot’ 277.1 and 279.2.
 
 
 ###### Sifrei Devarim 278:3
@@ -40008,7 +39992,7 @@ but not from among the [gentile] outsiders.
 **אוֹ מִגֵּרְךָ**, זֶה גֵּר צֶדֶק, מְלַמֵּד שֶׁעוֹבֵר עָלָיו בִּשְׁנֵי לָאוִים. רַבִּי יוֹסֵי בְּרַבִּי יְהוּדָה אוֹמֵר: מִשּׁוּם בַּל תַּעֲשֹׁק.
 
 
-“Or from among your *migrants*”³⁸⁹ literally, “a sojourner.” Often used in rabbinic texts for “proselyte,” (*ger tzedeq*). See also *ger toshav* (temporary resident”; *Pisqa’* 278.4) (Dt. 24:14)—
+“Or from among your *migrants*”³⁸⁹ (Dt. 24:14)—
 this refers to the righteous proselyte (*ger tzedeq*).
 It teaches that, on his account,
 an employer might actually
@@ -40021,7 +40005,7 @@ R. Yose b. R. Judah says:
 [the proselyte, by means of conversion, is a “kinsman”].
 
 footnotes:
-³⁸⁹ Heb: ger;
+³⁸⁹ Heb: ger; literally, “a sojourner.” Often used in rabbinic texts for “proselyte,” (ger tzedeq). See also ger toshav (temporary resident”; Pisqa’ 278.4)
 
 
 ###### Sifrei Devarim 278:5
@@ -40040,10 +40024,10 @@ a man’s wage.
 **rental of a person’s work animal or tool?**
 **The Teaching states:**
 **“Who are within *your Land*” (Dt. 24:14)—**
-***any sort* [of payment that is earned] in your Land.**³⁹⁰ par.2:9; cf. M.BM.9:12. The critical apparatus at F:296, ls. 9-10 shows a great deal of textual fluidity in this passage.
+***any sort* [of payment that is earned] in your Land.**³⁹⁰
 
 footnotes:
-³⁹⁰ // Sifra, qodashim,
+³⁹⁰ // Sifra, qodashim, par.2:9; cf. M.BM.9:12. The critical apparatus at F:296, ls. 9-10 shows a great deal of textual fluidity in this passage.
 
 
 
@@ -40067,12 +40051,12 @@ This teaches that
 **during the entire following night?**
 **The Teaching states:**
 **“Do not keep a worker’s pay with you over-night *till morning*” (Lv. 19:13)—**
-**[rather, pay him promptly].**³⁹³ par.2:12.
+**[rather, pay him promptly].**³⁹³
 
 footnotes:
 ³⁹¹ H:271;JN2:226-227.
 ³⁹² cf. M.BM.9:11.
-³⁹³ Cf. Sifra, qedoshim,
+³⁹³ Cf. Sifra, qedoshim, par.2:12.
 
 
 ###### Sifrei Devarim 279:2
@@ -40137,10 +40121,10 @@ Well, if so, why is this stated:
 **[It is as if the Holy One were to say:]**
 **“I will rush to exact retribution**
 **on behalf of one who calls out,**
-**before attending to one who fails to call out!**”³⁹⁴ 277.1 and 278.2.
+**before attending to one who fails to call out!**”³⁹⁴
 
 footnotes:
-³⁹⁴ Cf. Pisqa’ot
+³⁹⁴ Cf. Pisqa’ot 277.1 and 278.2.
 
 
 
@@ -40303,13 +40287,13 @@ On this basis they taught:
 **begins only at the time of**
 **binding the sheaves,**
 **[by which time, as a proselyte,**
-**the farmer was obligated by the Torah].**⁴⁰³, per.1:6.
+**the farmer was obligated by the Torah].**⁴⁰³
 
 footnotes:
 ⁴⁰⁰ H:272-273;JN2:230-231.
 ⁴⁰¹ Cf. M.Pe’ah 2:7
 ⁴⁰² = M. Pe’ah 4:6.
-⁴⁰³ //Sifra, qadoshim
+⁴⁰³ //Sifra, qadoshim, per.1:6.
 
 
 ###### Sifrei Devarim 282:2
@@ -40332,11 +40316,11 @@ footnotes:
 **If a gentile harvested the field,**
 **and an Israelite purchased it—**
 **the harvest is exempt**
-**[from all three offerings].**⁴⁰⁵ 282.3 immediately below.
+**[from all three offerings].**⁴⁰⁵
 
 footnotes:
 ⁴⁰⁴ At the time appropriate to leave the offerings it was already consecrated, the property of Heaven and not that of the farmer who sold it.
-⁴⁰⁵ See Pisqa’
+⁴⁰⁵ See Pisqa’ 282.3 immediately below.
 
 
 ###### Sifrei Devarim 282:3
@@ -40367,10 +40351,10 @@ for the Forgotten-sheaf.
 **If a gentile harvested the field,**
 **and an Israelite purchased it—**
 **the harvest is exempt**
-**[from all three offerings].**⁴⁰⁶ 282.2 immediately above.
+**[from all three offerings].**⁴⁰⁶
 
 footnotes:
-⁴⁰⁶ See Pisqa’
+⁴⁰⁶ See Pisqa’ 282.2 immediately above.
 
 
 ###### Sifrei Devarim 282:4
@@ -40427,12 +40411,12 @@ On this basis they taught:
 **but three do not qualify;**
 **two mounds of olives or carobs qualify as forgotten,**
 **but three do not qualify;**
-**two berries left on the ground qualify as abandoned,**⁴⁰⁹ See M. Pe’ah 7:3: “What is *peret?* That which drops off during the picking [and is considered to be abandoned for the poor].”
+**two berries left on the ground qualify as abandoned,**⁴⁰⁹
 **but three do not qualify.**⁴¹⁰
 
 footnotes:
 ⁴⁰⁸ H:273-274;JN2:232-234.
-⁴⁰⁹ Heb: peret.
+⁴⁰⁹ Heb: peret. See M. Pe’ah 7:3: “What is peret? That which drops off during the picking [and is considered to be abandoned for the poor].”
 ⁴¹⁰ //M. Pe’ah 6:5.
 
 
@@ -40522,7 +40506,7 @@ footnotes:
 “Do not turn back to retrieve *it*” (Dt. 24:19)—
 that is, not *all* of it at once.
 And what should be the size of the sheaf?
-Sages [say]—enough to yield two *se’ahs* [of produce].⁴¹⁴ measures the amount of seed needed to yield a given amount of produce. Qahati ad M. Pe’ah. 3:6, lists proportions as follows: 2 *se’ahs* =12 *qabs* (6 *qabs* per *se’ah*). Thus the sheaf in question is one that will yield at the harvest 12 *qabs* of produce or, 2 dry liters at 6 *qabs* per liter.
+Sages [say]—enough to yield two *se’ahs* [of produce].⁴¹⁴
 On this basis they taught:
 **A sheaf of two *seahs* which he forgot in the field—**
 **it does not qualify as a Forgotten-sheaf.**
@@ -40553,7 +40537,7 @@ On this basis they taught:
 **Two sheaves which are like little bundles?}**
 
 footnotes:
-⁴¹⁴ The se’ah
+⁴¹⁴ The se’ah measures the amount of seed needed to yield a given amount of produce. Qahati ad M. Pe’ah. 3:6, lists proportions as follows: 2 se’ahs =12 qabs (6 qabs per se’ah). Thus the sheaf in question is one that will yield at the harvest 12 qabs of produce or, 2 dry liters at 6 qabs per liter.
 ⁴¹⁵ =M.Pe’ah 6:6. The bracketed text to follow completes the portion of the Mishnah omitted by the text of F:300, l. 7.
 
 
@@ -40586,11 +40570,11 @@ the burden of proof is upon him.
 **we consider the produce to be the Corner-offering?**
 **The Teaching states:**
 **“*Let it be* for the migrant, the widow, and the fatherless” (Dt. 24:19)—**
-**[even if its status is in doubt]**⁴¹⁷ per.3:7
+**[even if its status is in doubt]**⁴¹⁷
 
 footnotes:
 ⁴¹⁶ = M.Pe’ah 5:2, M.`Edu. 2:4.
-⁴¹⁷ =Sifra, qodashim,
+⁴¹⁷ =Sifra, qodashim, per.3:7
 
 
 ###### Sifrei Devarim 283:6
@@ -40608,18 +40592,18 @@ footnotes:
 **Scripture treats him as if he deserved a reward?**
 **The Teaching states:**
 **“Let it be for *the migrant*, the *widow*, and the *fatherless* . . .**
-**so that HASHEM your God will bless you” (Dt. 24:19).**⁴¹⁸, par.12:13.
+**so that HASHEM your God will bless you” (Dt. 24:19).**⁴¹⁸
 **Now, isn’t this a matter of simple logic?**
 **If someone had *no* intention to earn merit,**
 **yet his deed was meritorious,**
 **Scripture considers him to have earned merit—**
 **if *he intended* to earn merit,**
 **shouldn’t we expect all the more so that**
-**he be considered to have earned merit?**⁴¹⁹ 252.2
+**he be considered to have earned merit?**⁴¹⁹
 
 footnotes:
-⁴¹⁸ //Sifra, dibbura’ dekhovah
-⁴¹⁹ =T. Pe’ah 3:8. Cf. Pisqa’
+⁴¹⁸ //Sifra, dibbura’ dekhovah, par.12:13.
+⁴¹⁹ =T. Pe’ah 3:8. Cf. Pisqa’ 252.2
 
 
 
@@ -40656,7 +40640,7 @@ On this basis they taught:
 **As long as they haven’t begun to pick the olives.**
 **But if they have begun to pick—**
 **even if the olives were from**
-**Netufah**⁴²²), Netofah was a village near Bethlehem. **at the peak of its productivity —**
+**Netufah**⁴²² **at the peak of its productivity —**
 **this is considered forgotten [and belongs to the poor].**
 **As long as the householder**
 **has some olives beneath the tree,**
@@ -40668,7 +40652,7 @@ On this basis they taught:
 footnotes:
 ⁴²⁰ H:274-275;JN2:235-236.
 ⁴²¹ = M. Pe’ah7:2; //T.Pe’ah 3:10.
-⁴²² According to Jastrow (p. 898, s.v. netofah
+⁴²² According to Jastrow (p. 898, s.v. netofah), Netofah was a village near Bethlehem.
 ⁴²³ The bracketed text is a continuation of M. Pe’ah 7:2 that has been omitted from some versions of Sifre.
 
 
@@ -40697,8 +40681,8 @@ this excludes consecrated olives
 **לֹא תְפַאֵר**, לֹא תִּתְפָּאֵר לֶעָנִי בּוֹ. מִכָּן אָמְרוּ: מִי שֶׁאֵינוֹ מַנִּיחַ אֶת הָעֲנִיִּים לְלַקֵּט, אוֹ שֶׁמַּנִּיחַ אֶחָד וְאֶחָד אֵינוֹ מַנִּיחַ, אוֹ שֶׁמְּסַיֵּעַ אֶת אֶחָד מֵהֶם, הֲרֵי זֶה גּוֹזֵל אֶת הָעֲנִיִּים, וְעַל זֶה נֶאֱמַר (משלי כב כח): ״אַל תַּסֵּג גְּבוּל עוֹלָם״.
 
 
-“Do not strip⁴²⁴ literally, “to go over boughs” (BDB: P. 802, s.v., *p-‘-r,* II) the boughs of fruit” (Dt. 24:20)—
-that is, do not flatter yourself ⁴²⁵; literally, “glorify oneself.” The midrashist is taking advantage of the root, *p-‘-r,* shared by the two otherwise unrelated verbs.
+“Do not strip⁴²⁴ the boughs of fruit” (Dt. 24:20)—
+that is, do not flatter yourself ⁴²⁵
 [for being charitable] at the pauper’s expense.
 On this basis they taught:
 **One who did not grant to the poor the right to glean;**
@@ -40709,8 +40693,8 @@ On this basis they taught:
 **“Do not move a permanent boundary marker” (Prov. 22:28).**⁴²⁶
 
 footnotes:
-⁴²⁴ Heb: tefa’er;
-⁴²⁵ Heb: titpa’er
+⁴²⁴ Heb: tefa’er; literally, “to go over boughs” (BDB: P. 802, s.v., p-‘-r, II)
+⁴²⁵ Heb: titpa’er; literally, “glorify oneself.” The midrashist is taking advantage of the root, p-‘-r, shared by the two otherwise unrelated verbs.
 ⁴²⁶ = M. Pe’ah 5:6.
 
 
@@ -40758,10 +40742,10 @@ footnotes:
 **Just as elsewhere [being a] *migrant* and *fatherless***
 **[entitles one to a sheaf] yielding up to two *se’ahs*,**
 **so, too, here [being a] *migrant* and *fatherless***
-**[entitles one to a basket] yielding up to two *se’ahs* [of olives]*.***⁴²⁷ 285.3.
+**[entitles one to a basket] yielding up to two *se’ahs* [of olives]*.***⁴²⁷
 
 footnotes:
-⁴²⁷ Cf. Pisqa’
+⁴²⁷ Cf. Pisqa’ 285.3.
 
 
 
@@ -40823,7 +40807,7 @@ footnotes:
 **“Do not take *the odd bunches* as you pass by” (Dt. 24:21)—**
 **this teaches that**
 **[the remaining fruit on the bough]**
-**is considered Corner-offering.**⁴³¹ 284.3.
+**is considered Corner-offering.**⁴³¹
 On this basis they taught:
 **What qualifies as Forgotten-produce**
 **among trellis-trained vines?**
@@ -40834,7 +40818,7 @@ On this basis they taught:
 **any which the harvesters have missed.**⁴³²
 
 footnotes:
-⁴³¹ Cf. Pisqa’
+⁴³¹ Cf. Pisqa’ 284.3.
 ⁴³² =M.Pe’ah.7:8; cf. T.Pe’ah. 3:16
 
 
@@ -40854,10 +40838,10 @@ footnotes:
 **Just as elsewhere, [being a] *migrant* and *fatherless***
 **[entitles one to a sheaf] yielding up to two *se’ahs***
 **so, too, here [being a] *migrant* and *fatherless***
-**[entitles one to a basket] yielding up to two *se’ahs* [of grapes].**⁴³³ 284.3
+**[entitles one to a basket] yielding up to two *se’ahs* [of grapes].**⁴³³
 
 footnotes:
-⁴³³ Cf. Pisqa’
+⁴³³ Cf. Pisqa’ 284.3
 
 
 
@@ -41356,7 +41340,7 @@ footnotes:
 1. “If brothers are living as one” (Dt. 25:5).
 This excludes [from the levirate privilege]
 marriage to the widow of a childless brother
-who died before the birth of his surviving brother.⁴⁵⁰; literally, “the wife of his brother who died before he entered his world.” That is, a brother born after the death of the childless brother, is not obliged to engage in the levirate relationship.
+who died before the birth of his surviving brother.⁴⁵⁰
 On this basis they taught:
 **If there were two [married] brothers,**
 **and one of them died,**
@@ -41376,7 +41360,7 @@ On this basis they taught:
 
 footnotes:
 ⁴⁴⁹ H:279-280;JN2:246-249.
-⁴⁵⁰ Heb: ‘eishet ‘ekhav shel’o hayah be`olamo
+⁴⁵⁰ Heb: ‘eishet ‘ekhav shel’o hayah be`olamo; literally, “the wife of his brother who died before he entered his world.” That is, a brother born after the death of the childless brother, is not obliged to engage in the levirate relationship.
 ⁴⁵¹ =M.Yev.2:1; // T.Yev.2:1). The bracketed text is supplied from M. Yev. 2: 1 in order to fill the lacuna in the citation.
 
 
@@ -41472,14 +41456,14 @@ footnotes:
 
 3. “The *wife of the deceased* may not seek beyond her borders for a foreign man” (Dt. 25:5).
 Now, why do I need this verse?
-For we have taught elsewhere:⁴⁵⁵ 289.2
+For we have taught elsewhere:⁴⁵⁵
 **The widow of only one brother**
 **can be subject to levirate privilege,**
 **but not two widows.**
 But is it possible to say that
 this principle applies here as well?
 The Teaching states:
-“The wife of the deceased *may not seek beyond her borders* for a foreign man”⁴⁵⁶; literally, “a stranger.” That is, to a man previously unknown to the woman’s family. (Dt. 25:5).
+“The wife of the deceased *may not seek beyond her borders* for a foreign man”⁴⁵⁶ (Dt. 25:5).
 Well, then, what should she do?
 She must either “loosen the shoe”
 [releasing the levir from his privilege,]
@@ -41513,17 +41497,17 @@ Is it possible to say that
 his declaration concludes the acquisition
 [of the widowed sister-in-law as his new bride]?
 The Teaching states:
-“Her levir shall *consort* ⁴⁵⁹; literally, “shall come upon her.” The root is: *b-w-‘.*with her” (Dt. 25:5)—
-sexual penetration⁴⁶⁰ literally, “entry.” The word-play is obvious. concludes the acquisition,
+“Her levir shall *consort* ⁴⁵⁹with her” (Dt. 25:5)—
+sexual penetration⁴⁶⁰ concludes the acquisition,
 but his declaration of intent does not.
 
 footnotes:
-⁴⁵⁵ Cf. Pisqa’
-⁴⁵⁶ Heb: ‘ish zar
+⁴⁵⁵ Cf. Pisqa’ 289.2
+⁴⁵⁶ Heb: ‘ish zar; literally, “a stranger.” That is, to a man previously unknown to the woman’s family.
 ⁴⁵⁷ Under the terms of Dt. 24:4, which prohibits a man to re-marry the woman he has divorced.
 ⁴⁵⁸ Cf. T. Yev. 7:2.
-⁴⁵⁹ Heb: yavo’
-⁴⁶⁰ Heb: bi’ah;
+⁴⁵⁹ Heb: yavo’; literally, “shall come upon her.” The root is: b-w-‘.
+⁴⁶⁰ Heb: bi’ah; literally, “entry.” The word-play is obvious.
 
 
 ###### Sifrei Devarim 288:5
@@ -41615,12 +41599,12 @@ footnotes:
 
 
 2. “She shall bear” (Dt. 25:6)—
-this excludes a ram-like woman⁴⁶⁵ indicates a barren woman with masculine features. The term is apparently based upon *‘ayal,* “ram.” (Jastrow: p. 49)
+this excludes a ram-like woman⁴⁶⁵
 —[who has proven] incapable of bearing—
 [from the rule of levirate privilege]
 
 footnotes:
-⁴⁶⁵ Heb: ‘aylonit;
+⁴⁶⁵ Heb: ‘aylonit; indicates a barren woman with masculine features. The term is apparently based upon ‘ayal, “ram.” (Jastrow: p. 49)
 
 
 ###### Sifrei Devarim 289:3
@@ -41644,7 +41628,7 @@ but not the name of his *father’s* [dead] brother.
 
 
 “His dead *brother*” (Dt. 25:6)—
-since we have taught elsewhere:⁴⁶⁶ 288.3
+since we have taught elsewhere:⁴⁶⁶
 **The widow of only one brother**
 **can be subject to levirate privilege,**
 **but not two widows—**
@@ -41662,7 +41646,7 @@ The Teaching states:
 is mandated until the widow bears a male heir].
 
 footnotes:
-⁴⁶⁶ Pisqa
+⁴⁶⁶ Pisqa 288.3
 
 
 ###### Sifrei Devarim 289:5
@@ -41676,10 +41660,10 @@ footnotes:
 “So that his name is *not obliterated* in Israel” (Dt. 25:6)—
 **this excludes a eunuch [from exercising the levirate privilege],**
 **for his name has already *been obliterated***
-**[by virtue of his castration].**⁴⁶⁷ 289.1.
+**[by virtue of his castration].**⁴⁶⁷
 
 footnotes:
-⁴⁶⁷ Cf. M. Yev. 8:4 and Pisqa’
+⁴⁶⁷ Cf. M. Yev. 8:4 and Pisqa’ 289.1.
 
 
 ###### Sifrei Devarim 289:6
@@ -41765,7 +41749,7 @@ to sanction her [remarriage].
 **[from the levirate privilege,]**
 **for even if he wanted to build,**
 **he would be unable to,**
-**[by virtue of his castration].**⁴⁶⁸ 289.5.
+**[by virtue of his castration].**⁴⁶⁸
 “Build his brother’s *name*” (Dt. 25:7)—
 R. Judah says:
 Here, *name* (Dt. 25:7) is specified, and elsewhere (Dt. 25:6),
@@ -41780,7 +41764,7 @@ so, too, *name* specified elsewhere (Dt. 25:6)
 implies offspring.
 
 footnotes:
-⁴⁶⁸ Cf. M. Yev.8:4 and Pisqa’
+⁴⁶⁸ Cf. M. Yev.8:4 and Pisqa’ 289.5.
 
 
 ###### Sifrei Devarim 289:10
@@ -41909,11 +41893,11 @@ loosen his shoe from his foot, *and spit before him*” (Dt. 25:9)—
 **the spittle must be *visible* to the elders.**
 **“*Before the eyes*” (Dt. 25:9)—**
 **this teaches that**
-**she must be together with him in the presence of the elders**.⁴⁷⁴ 291.2.
+**she must be together with him in the presence of the elders**.⁴⁷⁴
 
 footnotes:
 ⁴⁷³ H:282-283: JN2:254-256
-⁴⁷⁴ Repeated below at Pisqa’
+⁴⁷⁴ Repeated below at Pisqa’ 291.2.
 
 
 ###### Sifrei Devarim 291:2
@@ -41983,10 +41967,10 @@ footnotes:
 **she spits directly into his face?**
 **The Teaching states:**
 **“*Before the eyes* of the elders” (Dt. 25:9)—**
-**actually, the spittle must be visible to the elders.**⁴⁷⁸ 291.1.
+**actually, the spittle must be visible to the elders.**⁴⁷⁸
 On this basis they taught:
 **If she released the shoe, spat,**
-**but didn’t declaim**⁴⁷⁹; literally, “read out loud” [from a prepared text]. Root: *q-r-‘.* **—**
+**but didn’t declaim**⁴⁷⁹ **—**
 **her act of loosening is valid**
 **[for release from the levirate bond is accomplished**
 **by actions, not words alone].**
@@ -42002,8 +41986,8 @@ On this basis they taught:
 **Her act of loosening is valid.**⁴⁸⁰
 
 footnotes:
-⁴⁷⁸ Cf. Pisqa’
-⁴⁷⁹ Heb: qar’a
+⁴⁷⁸ Cf. Pisqa’ 291.1.
+⁴⁷⁹ Heb: qar’a; literally, “read out loud” [from a prepared text]. Root: q-r-‘.
 ⁴⁸⁰ =M.Yev.12:3.
 
 
@@ -42021,10 +42005,10 @@ and elsewhere, response (Dt. 27:15) is specified.
 Just as response mentioned elsewhere
 refers to response in the sacral tongue (Dt. 27:15),
 so, too, response ****mentioned here
-**refers to response in the sacral tongue.**⁴⁸¹ refers to the proclamation of biblical texts in the course of a ritual act. See also *Pisqa’* 301.1.
+**refers to response in the sacral tongue.**⁴⁸¹
 
 footnotes:
-⁴⁸¹ =Cf. M.Sot.7:2. The Hebrew term, leshon hadodesh,
+⁴⁸¹ =Cf. M.Sot.7:2. The Hebrew term, leshon hadodesh, refers to the proclamation of biblical texts in the course of a ritual act. See also Pisqa’ 301.1.
 
 
 ###### Sifrei Devarim 291:6
@@ -42294,7 +42278,7 @@ refers to monetary compensation
 one *heavy stone* and one *light stone* (Dt. 25:13).
 Is it possible to say that
 he should not keep together
-a *litra*-weight,⁴⁹⁰ is equivalent to a pound.a half *litra*-weight and a quarter *litra*-weight?
+a *litra*-weight,⁴⁹⁰a half *litra*-weight and a quarter *litra*-weight?
 The Teaching states:
 “*Heavy* and *light*” (Dt. 25:13)—
 [but *no more than two* different weights].
@@ -42305,7 +42289,7 @@ or make change with the lighter weight.
 
 footnotes:
 ⁴⁸⁹ H:284-286:JN2:260-262.
-⁴⁹⁰ The litra
+⁴⁹⁰ The litra is equivalent to a pound.
 
 
 ###### Sifrei Devarim 294:2
@@ -42319,13 +42303,13 @@ footnotes:
 R. Akiva says:
 How do I know that
 **a *sel`a* should not weigh less than a *sheqel,***
-**nor a *dinar* less than a *quinarius?***⁴⁹¹ (so Jastrow). See M.Kel.12:7, T.BM.3:17 and T.BM. 5:10 for discussions of the exact amount of wear tolerable in commercial weights.
+**nor a *dinar* less than a *quinarius?***⁴⁹¹
 The Teaching states:
 “You shall not have” (Dt. 25:13)—
 [two unequal weights].
 
 footnotes:
-⁴⁹¹ A half dinar, rendered in Aramaic as tarp`iq
+⁴⁹¹ A half dinar, rendered in Aramaic as tarp`iq (so Jastrow). See M.Kel.12:7, T.BM.3:17 and T.BM. 5:10 for discussions of the exact amount of wear tolerable in commercial weights.
 
 
 ###### Sifrei Devarim 294:3
@@ -42452,7 +42436,7 @@ The Teaching states:
 
 
 4. **“Measures shall you have” (Dt. 25:15)—**
-**appoint a market administrator for this purpose**.⁴⁹³ per. 8:8.
+**appoint a market administrator for this purpose**.⁴⁹³
 On this basis they taught:
 **A wholesaler must wipe off his**
 **measures once every thirty days,**
@@ -42466,7 +42450,7 @@ On this basis they taught:
 **after each and every use.}**⁴⁹⁴
 
 footnotes:
-⁴⁹³ =Sifra, qadoshim,
+⁴⁹³ =Sifra, qadoshim, per. 8:8.
 ⁴⁹⁴ = M. BB.5:10. The bracketed text is omitted from Sifre, appears in Sifra’s parallel, and is restored here on the basis of the Mishnah.
 
 
@@ -42479,20 +42463,20 @@ footnotes:
 
 
 Elazar b. Hanania b. Hezekiah b. Garon says:
-“A *measure*⁴⁹⁵; a dry measure approximating a bushel. for a bull, and a *measure* for the ram, and a *measure* for the lamb” (Ezek. 46:11)—
+“A *measure*⁴⁹⁵ for a bull, and a *measure* for the ram, and a *measure* for the lamb” (Ezek. 46:11)—
 now, are the *measures* of flour
 for bulls, rams, and lambs
 indeed the same for each animal?
 Hasn’t it already been stated:
 “Three tenth measures for the bull, and two tenth-measures for the ram,
-and one tenth-measure⁴⁹⁶ A dry measure of one-tenth of an *‘eifah.* Pl: *‘esronim.* for the lamb” (Nu. 29:3)?
+and one tenth-measure⁴⁹⁶ for the lamb” (Nu. 29:3)?
 Actually, this teaches that
 the large measure and the small measure
 are both called “measure.”
 
 footnotes:
-⁴⁹⁵ Heb: ‘eifah
-⁴⁹⁶ Heb: ‘issaron.
+⁴⁹⁵ Heb: ‘eifah; a dry measure approximating a bushel.
+⁴⁹⁶ Heb: ‘issaron. A dry measure of one-tenth of an ‘eifah. Pl: ‘esronim.
 
 
 
@@ -42553,11 +42537,11 @@ On this basis they taught:
 **even fresh with old [of the same type].**
 **Not even a *se’ah’s-*worth, at a *dinar,***
 **should be blended with**
-**a *se’ah’s-*worth [of finer produce] at a *dinar* and a *tressis*,**⁴⁹⁹ (= three *ases*)..
+**a *se’ah’s-*worth [of finer produce] at a *dinar* and a *tressis*,**⁴⁹⁹
 **[and the blend] is for sale [on discount] at a *dinar* per *se’ah.***⁵⁰⁰
 
 footnotes:
-⁴⁹⁹ A coin of little value. See Jastrow, s.v., tereisis
+⁴⁹⁹ A coin of little value. See Jastrow, s.v., tereisis (= three ases)..
 ⁵⁰⁰ //T.BM.3:26; //M.BM.4:11. The point is that even if a normally deceptive merchandising practice yields a loss to the merchant, the practice is nevertheless proscribed, lest cynicism affect the market.
 
 
@@ -42572,10 +42556,10 @@ footnotes:
 3. **“All who act perversely” (Dt. 25:16)—**
 **[such a person] is called by five names:**
 **Condemned, Abominable, Hateful,**
-**Disgusting and Perverted**.⁵⁰¹, per.4:1. Cf. *Pisqa’ot* 148.4, 226.3.
+**Disgusting and Perverted**.⁵⁰¹
 
 footnotes:
-⁵⁰¹ // Sifra, qedoshim
+⁵⁰¹ // Sifra, qedoshim, per.4:1. Cf. Pisqa’ot 148.4, 226.3.
 
 
 
@@ -42595,11 +42579,11 @@ footnotes:
 **“Do *not forget*” (Dt. 25:19)—**
 **[let its lessons be always] *in the mind*.**
 2. **And similarly He says:**
-**“The peoples *heard* and *trembled*” (Ex. 15:14)**⁵⁰³ par.1;3.
+**“The peoples *heard* and *trembled*” (Ex. 15:14)**⁵⁰³
 
 footnotes:
 ⁵⁰² H:286-287; JN2:265-266.
-⁵⁰³ // Sifra, behuqotai,
+⁵⁰³ // Sifra, behuqotai, par.1;3.
 
 
 ###### Sifrei Devarim 296:2
@@ -42623,10 +42607,10 @@ footnotes:
 
 
 **“During your *leaving* from Egypt” (Dt. 25:17)—**
-**at the moment of your *liberation*.** ⁵⁰⁴ 250.1, 275.1.
+**at the moment of your *liberation*.** ⁵⁰⁴
 
 footnotes:
-⁵⁰⁴ Cf. Pisqa’
+⁵⁰⁴ Cf. Pisqa’ 250.1, 275.1.
 
 
 ###### Sifrei Devarim 296:4
@@ -42656,10 +42640,10 @@ Amalek *happened upon* you
 **people who were drawn away**
 **from the ways of the All-Present,**
 **and *stumbled* from beneath**
-**of the wings of the Cloud of Glory.**⁵⁰⁵, 1.
+**of the wings of the Cloud of Glory.**⁵⁰⁵
 
 footnotes:
-⁵⁰⁵ Cf. Mechilta Ishmael, `amaleq
+⁵⁰⁵ Cf. Mechilta Ishmael, `amaleq, 1.
 
 
 ###### Sifrei Devarim 296:6
@@ -42680,10 +42664,10 @@ footnotes:
 **so, too, was Amalek tired and weak**
 **“and could not hold God in awe,**
 **[thus, in his weakness, he attacked**
-**the weakest of Israel].**⁵⁰⁶, 1.
+**the weakest of Israel].**⁵⁰⁶
 
 footnotes:
-⁵⁰⁶ Cf. Mechilta Ishmael, `amaleq
+⁵⁰⁶ Cf. Mechilta Ishmael, `amaleq, 1.
 
 
 ###### Sifrei Devarim 296:7
@@ -42707,10 +42691,10 @@ when no *troops* join against you.
 
 
 “In the Land which HASHEM your God has given you as a bequest *to possess*” (Dt. 25:19)—
-that is, you will *possess* it by conquest.⁵⁰⁷ 180.1, 297.1.
+that is, you will *possess* it by conquest.⁵⁰⁷
 
 footnotes:
-⁵⁰⁷ Cf. Pisqa’ot
+⁵⁰⁷ Cf. Pisqa’ot 180.1, 297.1.
 
 
 ###### Sifrei Devarim 296:9
@@ -42728,10 +42712,10 @@ footnotes:
 **“I swear by the Throne of Yah!**
 **HASHEM will be at war with Amalek for all generations!” (Ex. 17:16)—**
 **[there will always be a remnant of Amalek for Israel to battle**
-**until the messianic future].**⁵⁰⁸ 2.
+**until the messianic future].**⁵⁰⁸
 
 footnotes:
-⁵⁰⁸ Cf. Mechilta Ishmael, `amaleq,
+⁵⁰⁸ Cf. Mechilta Ishmael, `amaleq, 2.
 
 
 
@@ -42778,10 +42762,10 @@ footnotes:
 
 
 **“And you shall . . . *settle* it” (Dt. 26:1)—**
-**what *you inherit* you shall be able *to settle***.² 297.1 is closely paralleled several times in Sifre (e.g., *Pisqa’ot* 2.2, 296.1 and 57.1).
+**what *you inherit* you shall be able *to settle***.²
 
 footnotes:
-² Pisqa’
+² Pisqa’ 297.1 is closely paralleled several times in Sifre (e.g., Pisqa’ot 2.2, 296.1 and 57.1).
 
 
 ###### Sifrei Devarim 297:4
@@ -42792,9 +42776,9 @@ footnotes:
 (דברים כו ב) **וְלָקַחְתָּ מֵרֵאשִׁית כָּל פְּרִי הָאֲדָמָה**, יָכוֹל כָּל הַפֵּרוֹת יְהוּ חַיָּבִים בַּבִּכּוּרִים? תַּלְמוּד לוֹמַר: **מֵרֵאשִׁית** וְלֹא כָּל רֵאשִׁית. וַעֲדַיִן אֵינִי יוֹדֵעַ אֵיזֶה מִין חַיָּב וְאֵיזֶה מִין פָּטוּר. הֲרֵינִי דָּן: נֶאֱמַר הָבֵא בִּכּוּרֵי צִבּוּר וְהָבֵא בִּכּוּרֵי יָחִיד, מַה בִּכּוּרֵי צִבּוּר הָאֲמוּרִים לְהַלָּן (ויקרא כג יז) מִשִּׁבְעַת הַמִּינִים, אַף בִּכּוּרֵי יָחִיד הָאֲמוּרִים כָּאן מִשִּׁבְעַת הַמִּינִים. מַה לְּהַלָּן חִטִּים וּשְׂעוֹרִים, אַף כָּאן חִטִּים וּשְׂעוֹרִים, מִנַּיִן לְרַבּוֹת שְׁאָר מִינִים? תַּלְמוּד לוֹמַר (שמות כג יט): ״בִּכּוּרֵי אַדְמָתְךָ״ רִבָּה. אַחַר שֶׁרִבָּה הַכָּתוּב מִעֵט, הָא אֵין עָלֶיךָ לָדוּן אֶלָּא כַּדִּין הָרִאשׁוֹן: נֶאֱמַר הָבֵא בִּכּוּרֵי צִבּוּר וְהָבֵא בִּכּוּרֵי יָחִיד, מַה בִּכּוּרֵי צִבּוּר מִשִּׁבְעַת הַמִּינִים הָאֲמוּרִים בְּשֶׁבַח הָאָרֶץ, אַף בִּכּוּרֵי יָחִיד מִשִּׁבְעַת הַמִּינִים הָאֲמוּרִים בְּשֶׁבַח הָאָרֶץ. וְאֵלּוּ הֵם (דברים ח ח): ״חִטָּה וּשְׂעֹרָה וְגֶפֶן וּתְאֵנָה וְרִמּוֹן אֶרֶץ זֵית שֶׁמֶן וּדְבָשׁ״.
 
 
-2. “Then you shall take from the *first and finest*³, as here, can imply both “the first” in order and “the finest” qualitatively.of *all* the fruit of the soil” (Dt. 26:2).
+2. “Then you shall take from the *first and finest*³of *all* the fruit of the soil” (Dt. 26:2).
 Is it possible to say that
-*all fruits* stand under obligation for the First-fruits offering?⁴ literally, “early ripening fruit” The offering of these fruits is discussed in Dt. 26:5-11
+*all fruits* stand under obligation for the First-fruits offering?⁴
 The Teaching states:
 “*From* the first and finest” (Dt. 26:2)—
 but *not all* of the finest
@@ -42813,7 +42797,7 @@ Consider my argument:
 **mentioned here (Dt. 26:2),**
 **must come from the seven species!**⁵
 And just as elsewhere,
-[we are informed to bring] *wheat and barley* (Lv. 23:19-20),⁶).
+[we are informed to bring] *wheat and barley* (Lv. 23:19-20),⁶
 here, too, [we are informed to bring] *wheat and barley* (Dt. 26:2)!
 On what basis, then,
 should I know to include[the] other [five] species?
@@ -42843,10 +42827,10 @@ And here they are:
 a Land [bearing] oil-olives, and honey” (Dt. 8:8)—
 
 footnotes:
-³ Heb: r’eishit
-⁴ Heb: bikurim;
+³ Heb: r’eishit, as here, can imply both “the first” in order and “the finest” qualitatively.
+⁴ Heb: bikurim; literally, “early ripening fruit” The offering of these fruits is discussed in Dt. 26:5-11
 ⁵ Cf. M. Bik.1:10.
-⁶ That is, the two loaves of new grain offered on the Closure-festival (`atzeret
+⁶ That is, the two loaves of new grain offered on the Closure-festival (`atzeret).
 ⁷ Cf. M. Bik.1:10.
 
 
@@ -42919,10 +42903,10 @@ footnotes:
 **And all for the same reason,**
 **as it is stated:**
 **“The finest of the First-fruits of *your* soil” (Ex. 23:19)—**
-**[but none of these individuals owns his soil].**¹⁰ 2.
+**[but none of these individuals owns his soil].**¹⁰
 4. Is it possible to say that
 you may bring First-fruits as long as you are
-[entitled] to declaim¹¹; literally, “to recite aloud.” See *Pisqa’* 291.2. [the Torah’s confession (Dt. 26:2ff.)]?
+[entitled] to declaim¹¹ [the Torah’s confession (Dt. 26:2ff.)]?
 The Teaching states:
 “Which you *shall bring from your* Land” (Dt. 26:2)—
 [the declamation is required only as long as
@@ -42936,21 +42920,21 @@ The Teaching states:
 declamation is restricted to
 times of rejoicing [such as harvest-time].
 You might conceivably say:
-**From the Closure-festival**¹² literally, “stopping.” The festival is often known as “the First-fruits Festival” (*khag habikurim*) and “the Feast of Weeks” (*shavuot*). ****[in early summer]**
-**until the Festival**¹³; literally, “festival.” A common rabbinic abbreviation of the autumn “Festival of Huts” (*khag hasukot*) **[of Huts in the autumn]**
+**From the Closure-festival**¹² ****[in early summer]**
+**until the Festival**¹³ **[of Huts in the autumn]**
 **one brings the First-fruits**
 **and declaims [the Torah’s confession].**
-**From the Festival until [the winter] Feast of Dedication,**¹⁴ A mid-winter celebration of the founding of the Hasmonean dynasty in the second century BCE. In rabbinic communities it was also known as the “Festival of Lights” (*khag ha’urim*) because of the custom of burning oil lamps in the eight evenings of the festival’s duration.
+**From the Festival until [the winter] Feast of Dedication,**¹⁴
 **one brings the First-fruits, but does not declaim.**
 **R. Judah b. Betyra says:**
 **One brings and declaims [all year].**¹⁵
 
 footnotes:
-¹⁰ //M.Bik.1:2; cf. Mechilta Ishmael, kaspa’,
-¹¹ Heb: qor’ei
-¹² Heb: `atzeret;
-¹³ Heb: khag
-¹⁴ Heb: khanukah.
+¹⁰ //M.Bik.1:2; cf. Mechilta Ishmael, kaspa’, 2.
+¹¹ Heb: qor’ei; literally, “to recite aloud.” See Pisqa’ 291.2.
+¹² Heb: `atzeret; literally, “stopping.” The festival is often known as “the First-fruits Festival” (khag habikurim) and “the Feast of Weeks” (shavuot).
+¹³ Heb: khag; literally, “festival.” A common rabbinic abbreviation of the autumn “Festival of Huts” (khag hasukot)
+¹⁴ Heb: khanukah. A mid-winter celebration of the founding of the Hasmonean dynasty in the second century BCE. In rabbinic communities it was also known as the “Festival of Lights” (khag ha’urim) because of the custom of burning oil lamps in the eight evenings of the festival’s duration.
 ¹⁵ // M.Bik.1:6.
 
 
@@ -43040,10 +43024,10 @@ you would go to a Priest who is *not* a contemporary?
 **he is qualified to preside over the declaration.**
 **And in this connection, He states:**
 **“Do not wonder why the old days were better than today,**
-**for such a question does not proceed from wisdom” (Ecc. 7:10**).¹⁹ 153.2, 190.3.
+**for such a question does not proceed from wisdom” (Ecc. 7:10**).¹⁹
 
 footnotes:
-¹⁹ Cf. T. RH. 2:3; Pisqa’ot
+¹⁹ Cf. T. RH. 2:3; Pisqa’ot 153.2, 190.3.
 
 
 
@@ -43111,11 +43095,11 @@ footnotes:
 **this excludes from the rule**
 **[First-fruits of] the territory of Trans-Jordan,**
 **which you captured on your own**
-**[and is not part of the Patriarchal inheritance].**²⁴ 301.3
+**[and is not part of the Patriarchal inheritance].**²⁴
 
 footnotes:
 ²³ Cf. M. Bik. 1:5.
-²⁴ // M. Bik. 1:10. Cf. Pisqa’
+²⁴ // M. Bik. 1:10. Cf. Pisqa’ 301.3
 
 
 
@@ -43194,13 +43178,13 @@ footnotes:
 Here, *response* is mentioned (Dt. 26:5),
 and elsewhere, *response* is mentioned (Dt. 27:14).
 Just as the *response* mentioned elsewhere (Dt. 27:14)
-refers to a *response* in the sacral language,³¹ This term is commonly rendered as “Holy Tongue.” In most rabbinic contexts, as here, it refers to the scriptural texts that are recited aloud in the course of ritual exercises of speech. Cf. *Pisqa’* 291.2.
+refers to a *response* in the sacral language,³¹
 so, too, the *response* mentioned here (Dt. 26:5)
 must refer to a response in the sacral language.
 
 footnotes:
 ³⁰ H:290-291;JN2:276-279.
-³¹ Heb. leshon haqodesh.
+³¹ Heb. leshon haqodesh. This term is commonly rendered as “Holy Tongue.” In most rabbinic contexts, as here, it refers to the scriptural texts that are recited aloud in the course of ritual exercises of speech. Cf. Pisqa’ 291.2.
 
 
 ###### Sifrei Devarim 301:2
@@ -43213,7 +43197,7 @@ footnotes:
 
 On this basis they taught:
 **In the olden days,**
-**whoever knew how to declaim**³²n this case, the sense is to deliver a text aloud in *leshon haqodesh* from a written transcript such as a scriptural scroll. **would declaim,**
+**whoever knew how to declaim**³² **would declaim,**
 **and whoever did not know how to declaim—**
 **they would declaim for him.**
 **When people hesitated to bring the First-fruits**
@@ -43226,7 +43210,7 @@ They based this [innovation in the rite] on the verse:
 Actually, *response* implies [prompting] from the mouths of others.
 
 footnotes:
-³² Heb: liqr’ot. I
+³² Heb: liqr’ot. In this case, the sense is to deliver a text aloud in leshon haqodesh from a written transcript such as a scriptural scroll.
 ³³ // M/Bik.3:7
 
 
@@ -43238,18 +43222,18 @@ footnotes:
 **וְאָמַרְתָּ לִפְנֵי ה׳ אֱלֹהֶיךָ אֲרַמִּי אֹבֵד אָבִי**, מְלַמֵּד שֶׁלֹּא יָרַד אָבִינוּ יַעֲקֹב לַאֲרָם אֶלָּא עַל מְנָת לֵאָבֵד, וּמַעֲלֶה עַל לָבָן הָאֲרַמִּי כְּאִלּוּ אִבְּדוֹ.
 
 
-2. “Saying³⁴ 301.2 closely parallels the text of the Passover Hagaddah. In general the Sifre version is briefer than that of the Haggadah, although it does as well contain some material that is absent from the Haggadah’s version. For details, see the critical apparatus of F:319, ls. 5ff. and M. Kasher, *A Critical Edition of the Passover Haggadah*, pp. 32-43. before HASHEM your God:
+2. “Saying³⁴ before HASHEM your God:
 an *Aramaean* [desired] to *destroy* my father” (Dt. 26:5).³⁵
 This teaches that
 Father Jacob descended [from the Land] to Aram
-only on the condition that he be *destroyed* (*li’abeid*),³⁶ (“to be lost” or “to destroy”) is the textual hook that enables the midrashist to read the figure of Laban into the narrative of the declaration as the “Aramean” who “sought to destroy” Jacob.
+only on the condition that he be *destroyed* (*li’abeid*),³⁶
 and that Laban, the Aramaean, be considered
 as if he *had destroyed* him (*‘ybedo*).
 
 footnotes:
-³⁴ Pisqa’
+³⁴ Pisqa’ 301.2 closely parallels the text of the Passover Hagaddah. In general the Sifre version is briefer than that of the Haggadah, although it does as well contain some material that is absent from the Haggadah’s version. For details, see the critical apparatus of F:319, ls. 5ff. and M. Kasher, A Critical Edition of the Passover Haggadah, pp. 32-43.
 ³⁵ Cf. the translation of JPS: “My father was a fugitive Aramean” and the following note.
-³⁶ The dual connotation of the root, ‘-b-d
+³⁶ The dual connotation of the root, ‘-b-d (“to be lost” or “to destroy”) is the textual hook that enables the midrashist to read the figure of Laban into the narrative of the declaration as the “Aramean” who “sought to destroy” Jacob.
 
 
 ###### Sifrei Devarim 301:4
@@ -43519,10 +43503,10 @@ Variantly: "with a strong hand": two. "with an outstretched arm: two. "and with 
 
 R. Judah would create a mnemonic for them,
 pronouncing their initial letters [as an acrostic]:
-DaTZaK, `ADaSH, B’AKHaB .³⁹ (see Jastrow, s.v.). The solution to the present example is: *Dam* (blood), *TZefardei`a* (frogs), *Kinim* (lice),*`Arov* (wild beasts), *Dever* (cattle fever), *SHekhin* (boils), *Barad* (hail),*‘Arbeh* (locusts), *KHoshek* (darkness), *Bechorot* (death of the Firstlings).
+DaTZaK, `ADaSH, B’AKHaB .³⁹
 
 footnotes:
-³⁹ The acrostic, composed of the initial letters of lists of technical terms and the like, is a common mnemonic technique of scribal elites in the ancient Mesopotramian and Mediterranean world. In Rabbinic scholasticism, the acrostic is known by the Greek term, notariqon
+³⁹ The acrostic, composed of the initial letters of lists of technical terms and the like, is a common mnemonic technique of scribal elites in the ancient Mesopotramian and Mediterranean world. In Rabbinic scholasticism, the acrostic is known by the Greek term, notariqon (see Jastrow, s.v.). The solution to the present example is: Dam (blood), TZefardei`a (frogs), Kinim (lice),`Arov (wild beasts), Dever (cattle fever), SHekhin (boils), Barad (hail),‘Arbeh (locusts), KHoshek (darkness), Bechorot (death of the Firstlings).
 
 
 ###### Sifrei Devarim 301:26
@@ -43568,10 +43552,10 @@ so, too, here, the phrase,
 must refer to [the territory of] the five nations.
 **R. Yose the Galilean says:**
 **they do not bring First-fruits from Trans-Jordan,**
-**for it does *not* drip with milk and honey!**⁴⁰ 299.2.
+**for it does *not* drip with milk and honey!**⁴⁰
 
 footnotes:
-⁴⁰ //M. Bik.1:10. Cf. Pisqa’
+⁴⁰ //M. Bik.1:10. Cf. Pisqa’ 299.2.
 
 
 ###### Sifrei Devarim 301:28
@@ -43650,8 +43634,8 @@ On this basis they taught:
 **[Hebrew] slaves,**
 **court-appointed messengers,**⁴⁴
 **women,**
-**persons with ill-defined genitalia,**⁴⁵; “one whose sex is obscure.”
-**and those with both sets of genitalia,**⁴⁶ “androgyne.” This second group of three, because they are women or inconclusively male, are precluded by biological destiny from uttering the confession that includes acknowledgement of the Land as *theirs*.
+**persons with ill-defined genitalia,**⁴⁵
+**and those with both sets of genitalia,**⁴⁶
 **bring the First-fruits, but do *not* declaim—**
 **for they are unable to say:**
 **“Which you have given *me*, HASHEM” (Dt. 26:10)** ⁴⁷
@@ -43659,8 +43643,8 @@ On this basis they taught:
 
 footnotes:
 ⁴⁴ The first three listed are temporarily landless as a condition of fulfilling certain social roles and therefore cannot truthfully acknowledge the Land as theirs.
-⁴⁵ Heb: tumtum
-⁴⁶ Gr: ‘androgynos;”
+⁴⁵ Heb: tumtum; “one whose sex is obscure.”
+⁴⁶ Gr: ‘androgynos;” “androgyne.” This second group of three, because they are women or inconclusively male, are precluded by biological destiny from uttering the confession that includes acknowledgement of the Land as theirs.
 ⁴⁷ =M.Bik.1:5.
 
 
@@ -43753,11 +43737,11 @@ footnotes:
 
 
 **Pisqa’ 302**⁵⁰
-1. “When you have *ended*⁵¹; root: *ch-l-h, “*to make an end of.” the tithing” (Dt. 26:12).
+1. “When you have *ended*⁵¹ the tithing” (Dt. 26:12).
 Is it possible to say that
 this coincides with the [winter] Feast of Dedication?
 You can reason [to the contrary] as follows—
-a synonym for *end*⁵²; normally used in its nominal form to mean “the last of,” “ending.” is mentioned here (Dt. 26:12),
+a synonym for *end*⁵² is mentioned here (Dt. 26:12),
 and *end* is mentioned [explicitly] elsewhere (Dt. 31:10).
 Just as *end,* stated elsewhere (Dt. 31:10),
 refers to a Pilgrimage-Festival,⁵³
@@ -43765,9 +43749,9 @@ so, too, should the synonym for *end*, stated here (Dt. 26:12)
 also refer to a Pilgrimage-Festival
 [yet the Feast of Dedication is *not* a Pilgrimage!]
 Or, [for a different argument]:
-just as the term for *the end,*⁵⁴ “from/at the end of.” stated elsewhere (Dt. 31:10),
+just as the term for *the end,*⁵⁴ stated elsewhere (Dt. 31:10),
 refers to the Feast of Huts,
-so, too, shouldn’t the term for *the end*⁵⁵, the synonym of *techaleh* used at Dt. 26:12. stated here (Dt. 26:12)
+so, too, shouldn’t the term for *the end*⁵⁵ stated here (Dt. 26:12)
 also refer to the Feast of Huts?
 The Teaching states:
 “When you have *ended* the tithing” (Dt. 26:12)—
@@ -43810,11 +43794,11 @@ this inclusive language
 
 footnotes:
 ⁵⁰ H:291-292;JN2:280-281.
-⁵¹ Heb: techaleh
-⁵² Heb: qeitz
+⁵¹ Heb: techaleh; root: ch-l-h, “to make an end of.”
+⁵² Heb: qeitz; normally used in its nominal form to mean “the last of,” “ending.”
 ⁵³ I.e., The autumnal Feast of Huts.
-⁵⁴ Heb: miqeitz;
-⁵⁵ That is, miqeitz
+⁵⁴ Heb: miqeitz; “from/at the end of.”
+⁵⁵ That is, miqeitz, the synonym of techaleh used at Dt. 26:12.
 ⁵⁶ Albeck’s edition of the Mishnah corrects the text according to Sifre: “last.”
 ⁵⁷ =M.MS.5:6.
 
@@ -43847,7 +43831,7 @@ footnotes:
 
 
 **“And they shall eat to their *satisfaction* within your gates” (Dt. 26:12).**
-**Give them till they are full.**⁵⁹ 110.1
+**Give them till they are full.**⁵⁹
 **On this basis they taught:**
 **At the threshing floor,**
 **they may not give to the poor**
@@ -43859,7 +43843,7 @@ footnotes:
 **from the Land to beyond the Land.**
 
 footnotes:
-⁵⁹ From this point, through 303.2, a nearly verbatim parallel appears at Pisqa’
+⁵⁹ From this point, through 303.2, a nearly verbatim parallel appears at Pisqa’ 110.1
 ⁶⁰ //M. Pe’ah 8:5; cf. T.Pe.4:2.
 
 
@@ -43876,10 +43860,10 @@ footnotes:
 **once lived in Jerusalem.**
 **Sages offered them 600 talents of gold**
 **[to remain there],**
-**for they didn’t want to expel them from Jerusalem.**⁶¹ 110.1 The toseftan parallel explains the clan’s reluctance to leave Jerusalem, pointing out the antiquity of the clan’s residence in Jerusalem, despite its poverty.
+**for they didn’t want to expel them from Jerusalem.**⁶¹
 
 footnotes:
-⁶¹ //T.Pe’ah 4:11. Cf. Pisqa’
+⁶¹ //T.Pe’ah 4:11. Cf. Pisqa’ 110.1 The toseftan parallel explains the clan’s reluctance to leave Jerusalem, pointing out the antiquity of the clan’s residence in Jerusalem, despite its poverty.
 
 
 ###### Sifrei Devarim 303:4
@@ -43915,11 +43899,11 @@ Here’s the Tithing Confession!
 
 
 3. **“I have expunged the *consecrated food* from my house” (Dt. 26:13)—**
-**this refers to Second-tithe and the Fourth-year Orchard**⁶²; literally, “a four-year-old tree-planting.” According to Lv. 19:23-25, both tree-fruit and grapes (*kerem rev`ai*) during their first three years of planting are proscribed as “blocked” or “uncircumcised” ((*`orlah*). In the fourth year they are considered “sanctified,” and may be eaten only under particular circumstances (see M. MS.5:1-4). By the fifth year the fruit is wholly available for use as people deem necessary. In tannaitic legal texts, as in the case before us, Second tithe and *keter/net`a rev`ai* are often discussed together because of the similarity of the rules that apply to each.
+**this refers to Second-tithe and the Fourth-year Orchard**⁶²
 **[both of which are divine property until deconsecrated].**
 
 footnotes:
-⁶² Heb: net`a rev`ai
+⁶² Heb: net`a rev`ai; literally, “a four-year-old tree-planting.” According to Lv. 19:23-25, both tree-fruit and grapes (kerem rev`ai) during their first three years of planting are proscribed as “blocked” or “uncircumcised” ((`orlah). In the fourth year they are considered “sanctified,” and may be eaten only under particular circumstances (see M. MS.5:1-4). By the fifth year the fruit is wholly available for use as people deem necessary. In tannaitic legal texts, as in the case before us, Second tithe and keter/net`a rev`ai are often discussed together because of the similarity of the rules that apply to each.
 
 
 ###### Sifrei Devarim 303:7
@@ -43931,15 +43915,15 @@ footnotes:
 
 
 **“Moreover, I have given *it* to the Levite” (Dt. 26:13)—**
-**this refers to the Levitical-tithe.**⁶³ also known as *ma`aser r’ishon (*First tithe).
+**this refers to the Levitical-tithe.**⁶³
 **“Likewise, have I given *it*” (Dt. 26:13)—**
-**this refers to the Threshing-floor-offering**⁶⁴ literally, “that which is offered up. Often translated as “Heave-offering,” it is distributed to priests after the harvested crop is piled on the threshing-room floor. See *Pisqa’* 72.3.
-**and the Offering from the Tithe.**⁶⁵, taken by Levites from their First-tithe and offered to priests. *ma`aser lewi* is given by commoners to Levites, who then give a tenth to the priests as *terumat ma`aser.*
+**this refers to the Threshing-floor-offering**⁶⁴
+**and the Offering from the Tithe.**⁶⁵
 
 footnotes:
-⁶³ Heb: ma`aser lewi,
-⁶⁴ Heb: terumah;
-⁶⁵ Heb: terumat ma`aser
+⁶³ Heb: ma`aser lewi, also known as ma`aser r’ishon (First tithe).
+⁶⁴ Heb: terumah; literally, “that which is offered up. Often translated as “Heave-offering,” it is distributed to priests after the harvested crop is piled on the threshing-room floor. See Pisqa’ 72.3.
+⁶⁵ Heb: terumat ma`aser, taken by Levites from their First-tithe and offered to priests. ma`aser lewi is given by commoners to Levites, who then give a tenth to the priests as terumat ma`aser.
 
 
 ###### Sifrei Devarim 303:8
@@ -44165,13 +44149,13 @@ the Lord of all redemptive deeds,
 before Whom there is no injustice or favoritism!
 And, in this vein, He says:
 “Do not place your trust in a friend
-and don’t rely upon a *confidante*” ³, I rely upon BDB:48. (Mic. 7:5)—
+and don’t rely upon a *confidante*” ³ (Mic. 7:5)—
 [for only the Holy One is trustworthy]
 
 footnotes:
 ¹ H:293-294;JN2:289-290.
 ² =M. Ber.9:2. According to the Mishnah, this blessing is recited upon hearing bad news.
-³ For the translation of ‘aluf
+³ For the translation of ‘aluf, I rely upon BDB:48.
 
 
 ###### Sifrei Devarim 304:2
@@ -44187,10 +44171,10 @@ footnotes:
 **Since I am departing amidst great portents,**
 **show me the trustworthy man**
 **who will lead Israel,**
-**so that I can *take my leave***⁴; literally, “go out.” From the root, *y-tz-‘.*
+**so that I can *take my leave***⁴
 **from them in peace!**
 **And, in this vein, He says:**
-**“One who shall *go out***⁵ The assonance of two verbs formed from the same root lends to each a shading drawn from the other. As Moses “takes his leave” he also contemplates the needs of “going out” to war. ****before them [in war],**
+**“One who shall *go out***⁵ ****before them [in war],**
 **and who shall come in before them [in war]”**⁶ **(Nu. 27:17).**
 **And He says:**
 **“Then HASHEM said to Moses:**
@@ -44209,8 +44193,8 @@ and the days of Yehoshafat, King of Judah:
 *like flocks with no shepherd*” (Nu. 27:17)
 
 footnotes:
-⁴ Heb: ‘eitzei
-⁵ Heb: yeitz’ei.
+⁴ Heb: ‘eitzei; literally, “go out.” From the root, y-tz-‘.
+⁵ Heb: yeitz’ei. The assonance of two verbs formed from the same root lends to each a shading drawn from the other. As Moses “takes his leave” he also contemplates the needs of “going out” to war.
 ⁶ The insertion of “[in war]” follows the paraphrase of the same verse offered at Sifre Nu. 139.
 ⁷ Cf. ARNA:17.
 
@@ -44226,13 +44210,13 @@ footnotes:
 (במדבר כז יח) **וַיֹּאמֶר ה׳ אֶל מֹשֶׁה קַח לְךָ אֶת יְהוֹשֻׁעַ בִּן נוּן** – **קַח לְךָ** גְּבַרְתָּן כְּמוֹתְךָ. **קַח לְךָ** אֵינוֹ אֶלָּא בִּלְקִיחָה, לְפִי שֶׁאֵין חָבֵר נִקְנֶה אֶלָּא בְּקָשֵׁי קְשָׁיִן. מִכָּאן אָמְרוּ: יִקְנֶה אָדָם חָבֵר לְעַצְמוֹ שֶׁיְּהֵא קוֹרֵא עִמּוֹ וְשׁוֹנֶה עִמּוֹ אוֹכֵל עִמּוֹ וְשׁוֹתֶה עִמּוֹ וְגוֹלֶה לוֹ סְתָרָיו, וְכֵן הוּא אוֹמֵר (קהלת ד ט): ״טוֹבִים הַשְּׁנַיִם מִן הָאֶחָד״, (קהלת ד יב) ״וְהַחוּט הַמְשֻׁלָּשׁ לֹא בִמְהֵרָה יִנָּתֵק״. מֵשִׁיב הַקָּדוֹשׁ בָּרוּךְ הוּא וְאוֹמֵר לוֹ לְמֹשֶׁה: תֵּן לוֹ תוּרְגְּמָן לִיהוֹשֻׁעַ וִיהֵא שׁוֹאֵל וְדוֹרֵשׁ וּמוֹרֶה הוֹרָיוֹת בְּחַיֶּיךָ, שֶׁכְּשֶׁתִּפָּטֵר מִן הָעוֹלָם לֹא יְהוּ יִשְׂרָאֵל אוֹמְרִים לוֹ: בְּחַיֵּי רַבְּךָ לֹא הָיִיתָ מְדַבֵּר וְעַכְשָׁיו אַתָּה מְדַבֵּר? וְיֵשׁ אוֹמְרִים: הֶעֱמִידוֹ מִן הָאָרֶץ וְהוֹשִׁיבוֹ בֵּין בִּרְכָּיו, וְהָיָה מֹשֶׁה וְיִשְׂרָאֵל מַגְבִּיהִים רָאשֵׁיהֶם לִשְׁמֹעַ דְּבָרָיו שֶׁל יְהוֹשֻׁעַ. מַה הָיָה אוֹמֵר? בָּרוּךְ ה׳ אֲשֶׁר נָתַן תּוֹרָה לְיִשְׂרָאֵל עַל יְדֵי מֹשֶׁה רַבֵּינוּ. כָּךְ הָיוּ דְּבָרָיו שֶׁל יְהוֹשֻׁעַ.
 
 
-**Pisqa’ 305**⁸ 305.1, see H:488, *Pisqa’* 305, n. 1 and F:323-324, l.11.
+**Pisqa’ 305**⁸
 1. **“Then HASHEM said to Moses:**
 ***Take* for *yourself* Joshua b. Nun, a *man with spirit*” (Nu. 27:18)—**
-***take* for *yourself a virile type*,**⁹; literally, “manly.” This glosses the verse’s description of Joshua as ‘*ish ‘asher ruakh bo,* “a man with spirit.” **like yourself!**¹⁰
+***take* for *yourself a virile type*,**⁹ **like yourself!**¹⁰
 “*Take* for *yourself*” (Nu. 27:18)—
-this phrase actually implies an act of *seizure*¹¹ “taking;” Built on the same root as *qakh* (“take,” *l-q-kh*).*,*
-for a study partner can be *acquired*¹²; from root *q-n-h,* “acquire.” only with great difficulty.
+this phrase actually implies an act of *seizure*¹¹*,*
+for a study partner can be *acquired*¹² only with great difficulty.
 On this basis they taught:
 **A person should *acquire* for himself a study partner—**
 **to declaim Scripture with him,**
@@ -44244,7 +44228,7 @@ On this basis they taught:
 **“A three-ply rope will not soon be severed” (Ecc. 4:12)**.¹³
 2. **The Blessed Holy One replied to Moses,**
 **saying to him:**
-**Provide Joshua with an interpreter**¹⁴ spokesman, declaimer. See Jastrow, p.1657.
+**Provide Joshua with an interpreter**¹⁴
 **so that he may inquire and expound,**
 **and teach [practical] instructions**
 **while you are alive.**
@@ -44264,13 +44248,13 @@ On this basis they taught:
 **such were the teachings of Joshua.**¹⁶
 
 footnotes:
-⁸ H:294-297;JN2:291-294. On the text of Pisqa’
-⁹ Heb: gaveratan
+⁸ H:294-297;JN2:291-294. On the text of Pisqa’ 305.1, see H:488, Pisqa’ 305, n. 1 and F:323-324, l.11.
+⁹ Heb: gaveratan; literally, “manly.” This glosses the verse’s description of Joshua as ‘ish ‘asher ruakh bo, “a man with spirit.”
 ¹⁰ Cf. ARNA:17
-¹¹ Heb: leqikhah,
-¹² Heb: niqneh
+¹¹ Heb: leqikhah, “taking;” Built on the same root as qakh (“take,” l-q-kh).
+¹² Heb: niqneh; from root q-n-h, “acquire.”
 ¹³ //ARNA:8; Cf. M.Av.1:6)
-¹⁴ Heb: turgeman;
+¹⁴ Heb: turgeman; spokesman, declaimer. See Jastrow, p.1657.
 ¹⁵ // ARNA:17; //Sifre Nu. 140.
 ¹⁶ Cf. Sifre Nu, 140.
 
@@ -44323,11 +44307,11 @@ He said to him:
 and so He says:
 “When Israel was a *child*, then I loved him” (Hos. 11:1).4. Rabbi Nehemiah says:
 [Said Moses:] I haven’t the right, but if I did, I would bring them
-in beside the shepherds’ tents to dwell there (cf. Song 1:8).¹⁸ 305, ns. 10-11.
+in beside the shepherds’ tents to dwell there (cf. Song 1:8).¹⁸
 
 footnotes:
 ¹⁷ Cf. ARNA:17.
-¹⁸ For an interpretation of this difficult comment, see H:489, Pisqa’
+¹⁸ For an interpretation of this difficult comment, see H:489, Pisqa’ 305, ns. 10-11.
 
 
 ###### Sifrei Devarim 305:3
@@ -44405,7 +44389,7 @@ footnotes:
 **Didn’t they all die in a single *year*?**
 **As it is stated:**
 **“The well dug by *princes*, excavated by *nobles*” (Nu. 21:18)—**
-**[this alludes to the leadership of Moses, Aaron, and Miriam].** ²⁰ 305, n.14
+**[this alludes to the leadership of Moses, Aaron, and Miriam].** ²⁰
 **Actually, Miriam’s death caused the well to run dry,**
 **but it returned due to the merit of Moses and Aaron.**
 **When Aaron died [later that year],**
@@ -44438,7 +44422,7 @@ footnotes:
 **turning many from sinfulness” (Mal. 2:6)**
 
 footnotes:
-²⁰ //T. Sotah 11:10. For comments on interpretation of this midrash, see H:489, Pisqa’
+²⁰ //T. Sotah 11:10. For comments on interpretation of this midrash, see H:489, Pisqa’ 305, n.14
 ²¹ cf. T.Sota.11:1-2.
 ²² Cf. ARNB:25.
 
@@ -44529,10 +44513,10 @@ As it is stated:
 **to inherit the coming eon,**
 **for it is stated:**
 **“And HASHEM said to Moses:**
-**Now you lie among your ancestors—but you shall arise!”**²⁴ will whore after the alien gods.” This truncation of the verse is clearly a tendentious proof for Moses’ share in the resurrected life.The truncated citation is attested in the citation of the *baraita* at B. San.90b, ARNA:12, RH, TA, and Ish-Shalom, but many others cite the complete verse (e.g.,the first Venice edition of 1546, Pardo; see Finkelstein, p. 327, critical apparatus, l.11). **(Dt. 31:16)**²⁵
+**Now you lie among your ancestors—but you shall arise!”**²⁴ **(Dt. 31:16)**²⁵
 
 footnotes:
-²⁴ The verse continues: . . . “and this people
+²⁴ The verse continues: . . . “and this people will whore after the alien gods.” This truncation of the verse is clearly a tendentious proof for Moses’ share in the resurrected life.The truncated citation is attested in the citation of the baraita at B. San.90b, ARNA:12, RH, TA, and Ish-Shalom, but many others cite the complete verse (e.g.,the first Venice edition of 1546, Pardo; see Finkelstein, p. 327, critical apparatus, l.11).
 ²⁵ Cf. ARNA:12.
 
 
@@ -44892,7 +44876,7 @@ Neither load-bearing nor long journeys for me today!
 **saying: I will arise and flood the world?**
 **Rather, all is in accord with what has been said:**
 **“When I made the breakers My limit for it**
-**and set up its barriers and inlets”** (Job 38:10). ****¹ 42.5.
+**and set up its barriers and inlets”** (Job 38:10). ****¹
 And, moreover:
 “I said: Up to here you may come, but no farther!
 Here your surging waves will stop!” (Job 38:11)
@@ -44916,7 +44900,7 @@ all the more so do we assume that
 *you* shall *not* change your natures!
 
 footnotes:
-¹ Cf. Sifre Nu. 43 and Pisqa’
+¹ Cf. Sifre Nu. 43 and Pisqa’ 42.5.
 
 
 ###### Sifrei Devarim 306:9
@@ -44994,7 +44978,7 @@ Another word:
 Since Moses was closer to the Heavens, he said:
 “Lend *an ear*, Heavens.”
 Since he was farther from the Earth, he said:
-“Let the Earth *hear*² “hear.” the utterances of my mouth” (Dt. 32:1).
+“Let the Earth *hear*² the utterances of my mouth” (Dt. 32:1).
 When Isaiah came, he added to this:
 “*Listen*, Heavens!” (Is. 1:2)—
 since he was farther from the Heavens, and
@@ -45002,7 +44986,7 @@ since he was farther from the Heavens, and
 since he was closer to the Earth.
 
 footnotes:
-² Heb: tishm`a;
+² Heb: tishm`a; “hear.”
 
 
 ###### Sifrei Devarim 306:12
@@ -45064,13 +45048,13 @@ footnotes:
 because the Torah was given *from the Heavens*,
 As it is said:
 “You have seen that I have spoken to you *from the Heavens*” (Ex. 20:18).
-“Let the Earth *obey* ⁵ 306.6 to 306.7, in the connotation of the verb, *shm`a,* from simple “hearing” to “obedience.” the utterances of my mouth” (Dt. 32:1)—
+“Let the Earth *obey* ⁵ the utterances of my mouth” (Dt. 32:1)—
 For Israel stood upon the Earth, saying:
 “All that HASHEM has spoken
 we shall *obediently* perform ⁶ (Ex. 24:7).
 
 footnotes:
-⁵ Note the shift, from Pisqa’
+⁵ Note the shift, from Pisqa’ 306.6 to 306.7, in the connotation of the verb, shm`a, from simple “hearing” to “obedience.”
 ⁶ Heb: na`aseh wenishm`a.
 
 
@@ -45260,13 +45244,13 @@ And it continues:
 11. Another word:
 “May my teaching *drip* like rain” (Dt. 32:2).
 R. Nehemiah used to teach:
-**Always enter words of Torah [into the memory] under general *rubrics***⁸; “general principles, rules.” Cf. *Pisqa’* 306.15..
+**Always enter words of Torah [into the memory] under general *rubrics***⁸.
 Is it possible to say that
 just as you enter them under general *rubrics*,
 you should disburse them [to your disciples] under general rubrics?
 The Teaching states:
 “May my teaching *drip* like rain” (Dt. 32:2).
-Now, *dripping* is actually a term of commerce.⁹ In most contexts, *kena`ani* refers to the population of Canaan. But in certain settings, it can refer to a trader or merchant (e.g., Zech. 14:21, Prov. 31:26). On the strength of these cases, Rabbinic Hebrew seems to have coined the term *leshon kena`ani* as a reference to “commercial jargon.”
+Now, *dripping* is actually a term of commerce.⁹
 For example,
 You don’t say to your companion: “Exchange for me (*prot li*) this *sel`a*;”
 rather you say: “*Drip* me (*`arof li*) this *sel`a*!”
@@ -45275,8 +45259,8 @@ but disburse and them like little *drips* of dew,
 rather than in large *drops* of rain.
 
 footnotes:
-⁸ Heb: kelalim
-⁹ Heb: leshon kena`ani.
+⁸ Heb: kelalim; “general principles, rules.” Cf. Pisqa’ 306.15.
+⁹ Heb: leshon kena`ani. In most contexts, kena`ani refers to the population of Canaan. But in certain settings, it can refer to a trader or merchant (e.g., Zech. 14:21, Prov. 31:26). On the strength of these cases, Rabbinic Hebrew seems to have coined the term leshon kena`ani as a reference to “commercial jargon.”
 
 
 ###### Sifrei Devarim 306:21
@@ -45325,14 +45309,14 @@ Another word:
 R. Eliezer b. R. Yose the Galilean says:
 ***Drip*, (*ya`arof*) actually refers to *killing*,**
 **as it is said [of the broken-necked calf]:**
-**“There they shall break the neck *(`arfu*) of the calf in the riverbed”**¹⁰ 306.14. For details of the rite, see *Pisqa’* 207-208. **(Dt. 21:4).**
+**“There they shall break the neck *(`arfu*) of the calf in the riverbed”**¹⁰ **(Dt. 21:4).**
 For what transgression does the calf achieve absolution?
 For the spilling of *innocent* blood.
 So, too, words of Torah
 achieve absolution for *all* transgressions.
 
 footnotes:
-¹⁰ Cf. Pisqa’
+¹⁰ Cf. Pisqa’ 306.14. For details of the rite, see Pisqa’ 207-208.
 
 
 ###### Sifrei Devarim 306:24
@@ -45343,7 +45327,7 @@ footnotes:
 **כִּשְׂעִירִים עֲלֵי דֶשֶׁא**, וְעַל מַה שְׂעִירִים מְכַפְּרִים – עַל חֲטָאוֹת, כָּךְ דִּבְרֵי תוֹרָה מְכַפְּרִים עַל חֲטָאוֹת. **וְכִרְבִיבִים עֲלֵי עֵשֶׂב**, מָה רְבִיבִים בָּאִים תְּמִימִים וּמְכַפְּרִים, כָּךְ דִּבְרֵי תוֹרָה מְכַפְּרִים עַל כָּל עֲוֹנוֹת וַעֲבֵרוֹת.
 
 
-“Like the *cloud-bursts* (*se`irim*) ¹¹ conveys a variety of meanings depending upon vowelization. Among these are “goat,’ “hair,” and “cloud-burst.”Cf. 306.14 below and BDB, s.v., 9. 972-973.upon the herbs” (Dt. 32:2).
+“Like the *cloud-bursts* (*se`irim*) ¹¹upon the herbs” (Dt. 32:2).
 For what transgression do
 goats (*se`irim*) achieve absolution (*mikhaprim*)?
 for sins requiring [communal] Purification-offerings (*khata’ot*).¹²
@@ -45352,13 +45336,13 @@ for sins requiring Purification-offerings.
 “Like the rain *droplets* upon the fine grass” (Dt. 32:2)—
 just as rain *droplets* originate in perfect purity,
 yet cover over (*mikhaprim*) the impure,
-similarly, words of Torah achieve absolution (*mikhaprim*)¹³ means to “cover”, thus by extension, to “absolve.” for all
+similarly, words of Torah achieve absolution (*mikhaprim*)¹³ for all
 iniquities and transgressions.
 
 footnotes:
-¹¹ The root, s- `- r,
+¹¹ The root, s- `- r, conveys a variety of meanings depending upon vowelization. Among these are “goat,’ “hair,” and “cloud-burst.”Cf. 306.14 below and BDB, s.v., 9. 972-973.
 ¹² E.g., the goat offered in the supplementary sacrificial service on New Moons and Festivals (Nu. 28:15).
-¹³ The root, k-p-r
+¹³ The root, k-p-r means to “cover”, thus by extension, to “absolve.”
 
 
 ###### Sifrei Devarim 306:25
@@ -45399,11 +45383,11 @@ Just as *you* study it in suffering,
 just so will *you* teach it in suffering!
 The Teaching states:
 “Let my discourse flow (*tizal*) like dew” (Dt. 32:2)—
-that is, let it be priced cheaply (*bezol*),¹⁴ (root, *n-z-l*) and *zol* (root. z*-l-l*), is the thread of continuity.
+that is, let it be priced cheaply (*bezol*),¹⁴
 as when wheat goes for three or four *se’ahs* per *sel`a.*
 
 footnotes:
-¹⁴ The assonance of otherwise unrelated words, tizal
+¹⁴ The assonance of otherwise unrelated words, tizal (root, n-z-l) and zol (root. z-l-l), is the thread of continuity.
 
 
 ###### Sifrei Devarim 306:26
@@ -45420,13 +45404,13 @@ it falls upon him like a *cloud-burst*.
 **Now, *cloud-burst* (*se`irim*), can actually refer to**
 **the term, “demon (*sheid*),”**
 **as it is stated:**
-**“And the goat-demon (*sa`ir*)**¹⁵ (“the hairy one”) is apparently a goat-demon, although it is unclear whether he is half-goat and half-human, like the familiar Greek *satyr.* In any case, the midrashic pun is achieved by juxtaposing the two senses of *se`ir* (“storm´and “demon”) combined with the assonance of *sheid*. **shall call to its mate” (Is. 34:14),**
+**“And the goat-demon (*sa`ir*)**¹⁵ **shall call to its mate” (Is. 34:14),**
 **And further:**
-**“There will the goat-demons (*se`irim*) prance” (Is. 13:21**).¹⁶, per.9:8.
+**“There will the goat-demons (*se`irim*) prance” (Is. 13:21**).¹⁶
 
 footnotes:
-¹⁵ Sa`ir
-¹⁶ //Sifra, qedoshim
+¹⁵ Sa`ir (“the hairy one”) is apparently a goat-demon, although it is unclear whether he is half-goat and half-human, like the familiar Greek satyr. In any case, the midrashic pun is achieved by juxtaposing the two senses of se`ir (“storm´and “demon”) combined with the assonance of sheid.
+¹⁶ //Sifra, qedoshim, per.9:8.
 
 
 ###### Sifrei Devarim 306:27
@@ -45450,15 +45434,15 @@ as it is said:
 “May my teaching drip like rain” (Dt. 32:2).
 ***Drip* (*ya`arof*) actually refers to “killing,”**
 **As it is said:**
-**“There they shall behead *(`arfu*)**¹⁷ stands behind both the verbs, “to drip” and to “break the neck.” **the calf in the riverbed” (Dt. 21:4),**¹⁸06.12.
+**“There they shall behead *(`arfu*)**¹⁷ **the calf in the riverbed” (Dt. 21:4),**¹⁸
 And it is also said
 [of the “smooth-speaking woman”]:
 “For she has dropped many a corpse,
 and enormous is the count of her victims” (Prov. 7:26).
 
 footnotes:
-¹⁷ The root, `-r-f
-¹⁸ Cf. Pisqa’ 3
+¹⁷ The root, `-r-f stands behind both the verbs, “to drip” and to “break the neck.”
+¹⁸ Cf. Pisqa’ 306.12.
 
 
 ###### Sifrei Devarim 306:28
@@ -45474,7 +45458,7 @@ footnotes:
 R. Dosethai b. Judah says:
 If you have gathered together words of Torah [on a single topic]
 —like they gather water into a [single] cistern—
-you’ll eventually reap the benefit of your own repetitions,¹⁹ “repetitions.” Assonant *with mishnatekhah,* “your review of the Mishnah.”
+you’ll eventually reap the benefit of your own repetitions,¹⁹
 as it is said:
 “Drink water from your own cistern” (Prov. 5:15). But if you gather together words of Torah [on many topics]
 —like they gather rain-water, into cisterns, pits, and cave-springs—
@@ -45485,7 +45469,7 @@ And, finally:
 “Your fountains will gush in the street” (Prov. 5:16).²⁰
 
 footnotes:
-¹⁹ Heb: mishnotekhah,
+¹⁹ Heb: mishnotekhah, “repetitions.” Assonant with mishnatekhah, “your review of the Mishnah.”
 ²⁰ Cf. 306.11 on the theme of gathering Torah and gathering water.
 
 
@@ -45533,17 +45517,17 @@ to the grapevine, a unique flavor;
 to the olive tree, a unique flavor,
 to the fig tree, a unique flavor—
 just so, words of Torah are all identical in substance,
-but take the form of Scripture-declamation²³ “that which is declaimed.”
-and the oral-performative tradition,²⁴ “that which is repeated.”
-dialectics,²⁵ “that which is learned.” legal traditions,²⁶ “legal rulings.”
-and lore.²⁷narratives.”
+but take the form of Scripture-declamation²³
+and the oral-performative tradition,²⁴
+dialectics,²⁵ legal traditions,²⁶
+and lore.²⁷
 
 footnotes:
-²³ Heb: miqr’a,
-²⁴ Heb: mishnah,
-²⁵ Heb: Talmud,
-²⁶ Heb: halachot,
-²⁷ Heb: aggadot, “
+²³ Heb: miqr’a, “that which is declaimed.”
+²⁴ Heb: mishnah, “that which is repeated.”
+²⁵ Heb: Talmud, “that which is learned.”
+²⁶ Heb: halachot, “legal rulings.”
+²⁷ Heb: aggadot, “narratives.”
 
 
 ###### Sifrei Devarim 306:32
@@ -45561,14 +45545,14 @@ and some are red, and some are green,
 and some are dark, and some are white,
 So, too, words of Torah
 [nurture diverse students]—
-some of them are wise,²⁸ “wise ones.” some are morally fit,²⁹ “those who are qualified.”
-some are righteous,³⁰ “the righteous ones.” and some are truly pious.³¹ “pious ones.”
+some of them are wise,²⁸ some are morally fit,²⁹
+some are righteous,³⁰ and some are truly pious.³¹
 
 footnotes:
-²⁸ Heb: khachamim,
-²⁹ Heb: kesheirim,
-³⁰ Heb: tzadikim,
-³¹ Heb: khasidim,
+²⁸ Heb: khachamim, “wise ones.”
+²⁹ Heb: kesheirim, “those who are qualified.”
+³⁰ Heb: tzadikim, “the righteous ones.”
+³¹ Heb: khasidim, “pious ones.”
 
 
 ###### Sifrei Devarim 306:33
@@ -45585,12 +45569,12 @@ and in this vein, He says:
 “In the meantime, the Heavens blackened with clouds” (1Ki. 18:45)—
 so, too, with a *disciple of sages*,
 you can’t know what he’s made of until he performs
-Scriptural hermeneutics,³²interpretation, exegesis.”
+Scriptural hermeneutics,³²
 legal traditions, and lore.
 Or until he accepts responsibility for communal well-being.
 
 footnotes:
-³² Heb: midrash, “
+³² Heb: midrash, “interpretation, exegesis.”
 
 
 ###### Sifrei Devarim 306:34
@@ -45616,21 +45600,21 @@ the four winds of the Heavens?
 For it is stated:
 “May my teaching *drip* (*ya`arof*) like rain” (Dt. 32;2)—
 this refers to the west wind,
-coming from the *back (`orfo)*³³ See also above, 306.12, 14. of the world,
+coming from the *back (`orfo)*³³ of the world,
 which brings nothing but blessing.
 “Let my discourse flow like *dew*” (Dt. 32:2)—
 this refers to the north wind,
 which turns the sky *clear* as gold.
 “Like the *cloud*-*bursts* upon the herbs” (Dt. 32:2)—
 this refers to the east wind,
-which darkens the sky as if it were full of *goat-demons*.³⁴ see 306.14. See Basser, pp.92-93.
+which darkens the sky as if it were full of *goat-demons*.³⁴
 “Like the rain *droplets* upon the fine grass” (Dt. 32:2)—
 this refers to the south wind,
 which churns up the sky with thick *clouds*.
 
 footnotes:
-³³ The midrashist continues fascination with the midrashic possibilities of the root, `-r-p.
-³⁴ For more word-play with the root, s-`-r,
+³³ The midrashist continues fascination with the midrashic possibilities of the root, `-r-p. See also above, 306.12, 14.
+³⁴ For more word-play with the root, s-`-r, see 306.14. See Basser, pp.92-93.
 
 
 ###### Sifrei Devarim 306:35
@@ -45652,7 +45636,7 @@ but is harsh in the rainy season.
 The south wind is harsh in sunny weather,
 but is favorable in the rainy season.
 **The east wind is always harsh,**
-**while the west**³⁵ may well be in the midrashist’s mind for its assonance with `*arof*. **wind is always favorable.**³⁶, 4.
+**while the west**³⁵ **wind is always favorable.**³⁶
 The north wind is favorable for wheat,
 by the time the kernels have reached
 a third of their yield;
@@ -45689,14 +45673,14 @@ For it is said:
 **to properly expound it!**
 **As it is said:**
 **“He calls out to the Heavens above, as well as to the Earth,**
-**in judgment of His people” (*ladin `ammo;* Ps. 50:4)**³⁷) Sifre’s midrashist enables the text to be read as a solution to the problem of the nature of the esachatological union of soul and body **—**
+**in judgment of His people” (*ladin `ammo;* Ps. 50:4)**³⁷ **—**
 **“The Heavens above”—**
 **this [appeal to *the Heavens*] implies**
 **an invitation to the soul.**
 **“As well as to the Earth, in judgment of His people”—**
 **this [appeal to *the Earth*]**
 **implies an address to the body,**
-**“to be judged with him”** ³⁸ pp.127-128. **(*lidayen `imo*).**³⁹ 306, n. 50.
+**“to be judged with him”** ³⁸ **(*lidayen `imo*).**³⁹
 **And, on what basis do I know that**
 **Scripture here addresses the revival of the dead?**
 **For it is said:**
@@ -45704,11 +45688,11 @@ For it is said:
 **and blow upon these dead bodies, so that they may *live*!” (Ezek. 37:9)**
 
 footnotes:
-³⁵ Heb: ma`aravit
-³⁶ Mechilta Ishmael, vayehi beshalach
-³⁷ So the masoretic text. By shifting the vowels, however, (lidayen `imo
-³⁸ Cf. Mechilta Rashbi-Nelson, shirat’a,
-³⁹ For discussion of the text of this difficult passage, see H: 493, Pisqa’
+³⁵ Heb: ma`aravit may well be in the midrashist’s mind for its assonance with `arof.
+³⁶ Mechilta Ishmael, vayehi beshalach, 4.
+³⁷ So the masoretic text. By shifting the vowels, however, (lidayen `imo) Sifre’s midrashist enables the text to be read as a solution to the problem of the nature of the esachatological union of soul and body
+³⁸ Cf. Mechilta Rashbi-Nelson, shirat’a, pp.127-128.
+³⁹ For discussion of the text of this difficult passage, see H: 493, Pisqa’ 306, n. 50.
 
 
 ###### Sifrei Devarim 306:36
@@ -45744,7 +45728,7 @@ offered by the angelic attendants!—
 **after twenty one epithets,**
 **all the more so**
 **should we caution against**
-**random mention of the All-Present!** ⁴⁰ 134.
+**random mention of the All-Present!** ⁴⁰
 **R. Shimon b. Yohai says:**
 **How do I know that**
 **a person should not consecrate**
@@ -45757,7 +45741,7 @@ offered by the angelic attendants!—
 **a Grain-offering to HASHEM;**
 **a Communion-offering to HASHEM?**
 **The Teaching states:**
-**“A sacrificial offering to HASHEM”** (Lv. 1:2).⁴¹ par.2:4.
+**“A sacrificial offering to HASHEM”** (Lv. 1:2).⁴¹
 Now, isn’t it a matter of simple logic?
 Just as these offerings are already consecrated to Heaven,
 yet the Blessed Holy One has ordered
@@ -45765,12 +45749,12 @@ that His Name not be invoked over them
 until they are consecrated [before the Altar]—
 all the more so
 should we caution against random mention of
-the Name of the Blessed Holy One, in a disgraceful place.⁴²) is not likely to refer to the place of prayer, such as a synagogue, but rather to the sub-lunar world as a whole.
+the Name of the Blessed Holy One, in a disgraceful place.⁴²
 
 footnotes:
-⁴⁰ Cf. Sifre Num., pinkhas,
-⁴¹ = Sifra, wayiqra’,
-⁴² The “disgraceful place” (meqom bizayon
+⁴⁰ Cf. Sifre Num., pinkhas, 134.
+⁴¹ = Sifra, wayiqra’, par.2:4.
+⁴² The “disgraceful place” (meqom bizayon) is not likely to refer to the place of prayer, such as a synagogue, but rather to the sub-lunar world as a whole.
 
 
 ###### Sifrei Devarim 306:37
@@ -45784,7 +45768,7 @@ footnotes:
 19. “Upon the Name of HASHEM do I call” (Dt. 32:3).
 R. Yose says:
 How do I know of those
-who rise in prayer in the Gathering House⁴³ namely, the synagogue. to proclaim:
+who rise in prayer in the Gathering House⁴³ to proclaim:
 “Bless HASHEM, may He be blessed”—
 that we respond to them with:
 “Blessed is HASHEM, the blessed One, forever and beyond!”
@@ -45796,18 +45780,18 @@ By the Heavens!!
 Isn’t it just the way of the world?
 The infantry [gathered for prayer] fights the war,
 but the officers [leading the prayer]
-get credit for the victory!⁴⁴ 306, n.57.
+get credit for the victory!⁴⁴
 Now, how do I know that
 **we may only convene [the blessing after the meal]**
-**in the presence of at least three diners?**⁴⁵, the post-dining prayer of praise and thanksgiving, must be recited if three or more have broken bread together. See also Mechilta Ishmael, *paskha*’ par. 16.
+**in the presence of at least three diners?**⁴⁵
 As it is said:
-“Upon the name of HASHEM do *I call*, *ascribe*⁴⁶). greatness to our God!” (Dt. 32:3)—
+“Upon the name of HASHEM do *I call*, *ascribe*⁴⁶ greatness to our God!” (Dt. 32:3)—
 [*the caller* is one, *the ascribers* are two additional diners].
 **Now, how do I know that**
 **we respond with “Amen” after [one who utters] a blessing?**
 **For it is said:**
 **“ascribe *greatness* to our God” (Dt. 32:3)—**
-**[with an affirmative “Amen”].**⁴⁷, par. 16.
+**[with an affirmative “Amen”].**⁴⁷
 Now, how do I know that,
 [after declaiming the liturgical “Listen, Israel” (Dt. 6:4),]
 one recites thereafter:
@@ -45817,7 +45801,7 @@ forever and beyond”?⁴⁸
 For it is said:
 “Upon the name of HASHEM do *I call*” (Dt. 32:3)
 Now, how do I know
-of those who declare [during their recitation of the Sanctification]:⁴⁹ A praise-liturgy after Torah study.
+of those who declare [during their recitation of the Sanctification]:⁴⁹
 *May His great Name be blessed,*
 that one responds after them with:
 *Forever and an eternity of eternities*?
@@ -45901,13 +45885,13 @@ And, similarly, He says:
 “Then the *sons of God* arrived *to stand* erect before HASHEM” (Job 1:6)
 
 footnotes:
-⁴³ Heb: beit hakneset;
-⁴⁴ Cf. B. Ber.53b. For alternate translations, see Basser: 94 and H:494, Pisqa’
-⁴⁵ //M. Ber. 7:1. The convening formula of the birkat hamazon
-⁴⁶ The exegesis works because the verb, “ascribe”, is in the plural (hawwu
-⁴⁷ Cf. Mechilta Ishmael, paskha’
+⁴³ Heb: beit hakneset; namely, the synagogue.
+⁴⁴ Cf. B. Ber.53b. For alternate translations, see Basser: 94 and H:494, Pisqa’ 306, n.57.
+⁴⁵ //M. Ber. 7:1. The convening formula of the birkat hamazon, the post-dining prayer of praise and thanksgiving, must be recited if three or more have broken bread together. See also Mechilta Ishmael, paskha’ par. 16.
+⁴⁶ The exegesis works because the verb, “ascribe”, is in the plural (hawwu).
+⁴⁷ Cf. Mechilta Ishmael, paskha’, par. 16.
 ⁴⁸ During the liturgical recitation of he Shema, the phrase is interpolated between Dt. 6:4 and 6:5 of the liturgical recitation. The composition of the Shema’s three paragraphs is discussed at M. Ber. 2:2.
-⁴⁹ Heb; qaddish.
+⁴⁹ Heb; qaddish. A praise-liturgy after Torah study.
 
 
 
@@ -45922,7 +45906,7 @@ footnotes:
 
 
 **Pisqa’ 307**⁵⁰
-1. “The Rock”⁵¹ literally: “rock,” “stone.” The root, *tz-w-r,* informs virtually every key expositional word (*tzayar,* “designer”; *tzar, “designed; yitzer,* “formed.” (Dt. 32:4)— [the Rock] is the designer,
+1. “The Rock”⁵¹ (Dt. 32:4)— [the Rock] is the designer,
 Who designed the world from the beginning
 and formed the Adam within it,
 for it is stated:
@@ -45930,7 +45914,7 @@ for it is stated:
 
 footnotes:
 ⁵⁰ H:310-313;JN2:317-321.
-⁵¹ Heb: tzur,
+⁵¹ Heb: tzur, literally: “rock,” “stone.” The root, tz-w-r, informs virtually every key expositional word (tzayar, “designer”; tzar, “designed; yitzer, “formed.”
 
 
 ###### Sifrei Devarim 307:2
@@ -45944,7 +45928,7 @@ footnotes:
 **“Perfect in all His *deeds*” (Dt. 32:4)—**
 **his creative deeds perfectly suit all the creatures in the world.**
 **None can second-guess his work for the slightest flaw.**
-**None can contemplate [His perfect handiwork] and wonder**:⁵² 307.2 and 307.3.
+**None can contemplate [His perfect handiwork] and wonder**:⁵²
 If only I had three eyes!
 If only I had three hands!
 If only I had three feet!
@@ -45957,7 +45941,7 @@ He dispenses judgment to each and all,
 providing him with what is appropriate.
 
 footnotes:
-⁵² Cf. Pisqa’ot
+⁵² Cf. Pisqa’ot 307.2 and 307.3.
 
 
 ###### Sifrei Devarim 307:3
@@ -45968,11 +45952,11 @@ footnotes:
 **אֵל אֱמוּנָה**, שֶׁהֶאֱמִין בָּעוֹלָם וּבְרָאוֹ.
 
 
-“A faithful⁵³. The common root of *‘emunah* and *he’emin* is *‘-m-n,* to “confirm” or “affirm.” God” (Dt. 32:4)—
+“A faithful⁵³ God” (Dt. 32:4)—
 He *affirmed* the world that He created.
 
 footnotes:
-⁵³ Heb: ‘emunah
+⁵³ Heb: ‘emunah. The common root of ‘emunah and he’emin is ‘-m-n, to “confirm” or “affirm.”
 
 
 ###### Sifrei Devarim 307:4
@@ -46000,11 +45984,11 @@ but they figured otherwise!” (Ecc. 7:29)
 
 
 “*Righteous* and *upright* (*yashar*) is He!” (Dt. 32:4)—
-conducting Himself by *strict standards*⁵⁴; from *yashar*, “upright, straight.”
+conducting Himself by *strict standards*⁵⁴
 with all the creatures in the world.
 
 footnotes:
-⁵⁴ Heb: yesharut
+⁵⁴ Heb: yesharut; from yashar, “upright, straight.”
 
 
 ###### Sifrei Devarim 307:6
@@ -46016,11 +46000,11 @@ footnotes:
 
 
 2. Another word:
-**“The Rock” (Dt. 32:4)— [the Rock is also] the Unassailable One**⁵⁵ literally, “invincible.” See also 307.3 (*taqif*).
+**“The Rock” (Dt. 32:4)— [the Rock is also] the Unassailable One**⁵⁵ (*taqif*).
 **“Perfect in all His *deeds*” (Dt. 32:4)—**
 **his creative deeds perfectly suit all the creatures in the world.**
 **None can second-guess his work for the slightest flaw.**
-**None can contemplate [His handiwork] and wonder:**⁵⁶ 307.3
+**None can contemplate [His handiwork] and wonder:**⁵⁶
 Why did the people of the generation of the Deluge
 deserve to be swept away by water?
 Why did the people of the Tower
@@ -46041,8 +46025,8 @@ providing him with what is appropriate.
 [He is] *trustworthy* in protecting His deposits.
 
 footnotes:
-⁵⁵ Heb: taqif;
-⁵⁶ See Pisqa’
+⁵⁵ Heb: taqif; literally, “invincible.” See also 307.3
+⁵⁶ See Pisqa’ 307.3
 
 
 ###### Sifrei Devarim 307:7
@@ -46108,10 +46092,10 @@ footnotes:
 
 3. Another word:
 **“The Rock,” (Dt. 32:41)—**
-**the Unassailable One**.⁵⁹ 307.2.
+**the Unassailable One**.⁵⁹
 
 footnotes:
-⁵⁹ See Pisqa’
+⁵⁹ See Pisqa’ 307.2.
 
 
 ###### Sifrei Devarim 307:10
@@ -46229,13 +46213,13 @@ Then he recited this Scripture:
 “The Rock, perfect *in all* His deeds” (Dt. 32:4)
 They said to his wife:
 Your husband has been sentenced to be burned,
-and you are to be executed [by the sword]! ⁶⁰ literally, “to be killed”. The noun, *hereg,* indicates execution by the sword (M. San. 9:1-2)
+and you are to be executed [by the sword]! ⁶⁰
 So she recited this Scripture:
 “A *truthful* God, without *duplicity*” (Dt. 32:4).
 They said to his daughter:
 Your father has been sentenced to be burned,
 and your mother is to be executed.
-But you are condemned to concubinage!⁶¹, literally “to do hard labor.” B. AZ. 18a substitutes a more realistic punishment, alluded to in the translation: *leisheiv baqubbah shel zonot.*
+But you are condemned to concubinage!⁶¹
 So she recited this Scripture: “You are *great in counsel*, and *lofty in deeds*;
 whose eyes perceive all the human foibles,
 so as to *repay a man according to his choices*” (Jer. 32:19)
@@ -46260,8 +46244,8 @@ You’ve given me good news!
 For tomorrow my portion will join theirs in the coming eon!
 
 footnotes:
-⁶⁰ Heb: lihareg,
-⁶¹ Heb: la`asot mela’chah
+⁶⁰ Heb: lihareg, literally, “to be killed”. The noun, hereg, indicates execution by the sword (M. San. 9:1-2)
+⁶¹ Heb: la`asot mela’chah, literally “to do hard labor.” B. AZ. 18a substitutes a more realistic punishment, alluded to in the translation: leisheiv baqubbah shel zonot.
 ⁶² Cf. the figure of Proklus b. Filosofos at M. AZ. 3:4. He is one of several figures routinely found in debate with sages over fundamental principles of theology. He is probably intended to represent pagan skepticism.
 
 
@@ -46330,7 +46314,7 @@ And similarly:
 “And *My people* shall sit before you, . . .
 and *listen* to your words” (Ezek. 33:31).
 Is it possible to say that
-they shall listen and *obey*?⁶⁵ Cf. Ex. 24:7*: na`aseh ve-nishm`a.*
+they shall listen and *obey*?⁶⁵
 The Teaching states:
 “But they will not *obey* them” (Ezek. 33:31).
 Now, isn’t it a simple matter of logic?
@@ -46342,7 +46326,7 @@ when they listen and obey!
 footnotes:
 ⁶³ H:313-314;JN2:322-323.
 ⁶⁴ The difficult syntax of the verse permits the dual reading.
-⁶⁵ Heb: shom`im ve-`osim.
+⁶⁵ Heb: shom`im ve-`osim. Cf. Ex. 24:7: na`aseh ve-nishm`a.
 
 
 ###### Sifrei Devarim 308:2
@@ -46353,7 +46337,7 @@ footnotes:
 מִשּׁוּם אַבָּה הַדּוֹרֵס אָמְרוּ: שִׁחֲתוּ יִשְׂרָאֵל בְּכָל לָאוִים שֶׁבַּתּוֹרָה, וְכָל כָּךְ לָמָּה, שֶׁלֹּא לִתֵּן פִּתְחוֹן פֶּה לָרְשָׁעִים לוֹמַר: כָּל זְמַן שֶׁאָנוּ חוֹטְאִים לְפָנָיו אָנוּ מִצְטַעֲרִים לְפָנָיו. לְמָה הַדָּבָר דּוֹמֶה? לְאֶחָד שֶׁיָּצָא לִצָּלֵב וְאָבִיו בּוֹכֶה עָלָיו וְאִמּוֹ מִתְחַבֶּטֶת לְפָנָיו, זֶה אוֹמֵר: אוֹי לִי! וְזֶה אוֹמֵר: אוֹי לִי! אֲבָל אֵין זֶה הֹוָה אֶלָּא עַל אוֹתוֹ שֶׁיָּצָא לִצָּלֵב. וְכֵן הוּא אוֹמֵר (ישעיה ג ט): ״אוֹי לְנַפְשָׁם כִּי גָמְלוּ לָהֶם רָעָה״.
 
 
-3. In the name of Abba Hadores⁶⁶ 352.1 and comments of F:347, n.10. they taught:
+3. In the name of Abba Hadores⁶⁶ they taught:
 Israel has [nearly] destroyed itself by
 violating all the proscriptions of the Torah.
 And why belabor this point?
@@ -46372,7 +46356,7 @@ Thus, He states:
 “Woe to their soul! For they have been repaid by evil” (Is. 3:9)
 
 footnotes:
-⁶⁶ Very little is known about this obscure tanna. See also Pisqa’
+⁶⁶ Very little is known about this obscure tanna. See also Pisqa’ 352.1 and comments of F:347, n.10.
 
 
 ###### Sifrei Devarim 308:3
@@ -46569,10 +46553,10 @@ this is one of three who are called creations of the All-Present:
 **as it is said:**
 **“Is He not your father, *your creator*” (Dt. 32:6)?**
 **The Holy Abode is called a creation of the All-Present,**
-**as it is said: “And this mountain did His right hand create” (Ps. 78:54)**⁶⁹ par. 9. //M. Avot.6:10.
+**as it is said: “And this mountain did His right hand create” (Ps. 78:54)**⁶⁹
 
 footnotes:
-⁶⁹ Mechilta Ishmael, shirah,
+⁶⁹ Mechilta Ishmael, shirah, par. 9. //M. Avot.6:10.
 
 
 ###### Sifrei Devarim 309:7
@@ -46591,8 +46575,8 @@ sages live within it, and scribes live within it,
 as it is, indeed, stated:
 “From out of them shall come *the cornerstone*, from out of them the tent-peg” (Zekh. 10:4).
 **R. Judah says:**
-**[“He *firmly grounded you*”**⁷⁰; from the root, *k-n-n,* “be firm.” **(Dt. 32:6)—]**
-**this implies that He made you full of *interior conduits****.*⁷¹, by associative assonance with *k-n-n.*
+**[“He *firmly grounded you*”**⁷⁰ **(Dt. 32:6)—]**
+**this implies that He made you full of *interior conduits****.*⁷¹
 R. Shimon b. Judah says:
 [“He *firmly* grounded you,”]
 implies that He placed you on a *firm* foundation.
@@ -46600,14 +46584,14 @@ He fed you from the booty of the seven [Canaanite] nations,
 gave you what He had sworn to you,
 and allowed you to inherit what he promised you.
 **R. Dosethai b. Judah says:**
-**He made you full of *interior chambers***.⁷² An alternate version of the above.
+**He made you full of *interior chambers***.⁷²
 Should they become entangled with each other,
 You would be unable to survive.
 
 footnotes:
-⁷⁰ Heb: yekhoneneichah
-⁷¹ Heb: kawin kawin
-⁷² Heb: kenunim kenunim.
+⁷⁰ Heb: yekhoneneichah; from the root, k-n-n, “be firm.”
+⁷¹ Heb: kawin kawin, by associative assonance with k-n-n.
+⁷² Heb: kenunim kenunim. An alternate version of the above.
 
 
 
@@ -46622,7 +46606,7 @@ footnotes:
 
 
 **Pisqa’ 310**⁷³
-1. “Remember the *days of yore*”⁷⁴, here in the sense of “long ago,” hence: days of yore. (Dt. 32:7)—
+1. “Remember the *days of yore*”⁷⁴ (Dt. 32:7)—
 Moses said to them:
 Bear in mind what I did to *the earliest generations*;
 what I did to the generation of the Flood,
@@ -46631,7 +46615,7 @@ and what I did to the people of Sodom!
 
 footnotes:
 ⁷³ H:316; JN2:327-328.
-⁷⁴ Heb: yemot `olam
+⁷⁴ Heb: yemot `olam, here in the sense of “long ago,” hence: days of yore.
 
 
 ###### Sifrei Devarim 310:2
@@ -46642,7 +46626,7 @@ footnotes:
 **בִּינוּ שְׁנוֹת דּוֹר וָדוֹר**, אֵין לְךָ דוֹר שֶׁאֵין בּוֹ כְּאַנְשֵׁי דוֹר הַמַּבּוּל, וְאֵין לְךָ דוֹר שֶׁאֵין בּוֹ כְּאַנְשֵׁי סְדוֹם, אֶלָּא שֶׁנִּדּוֹן כָּל אֶחָד וְאֶחָד לְפִי מַעֲשָׂיו.
 
 
-“Contemplate *the years*⁷⁵ “years.” The parallelism of *yemot* (“days”) and *shenot* (“years”) is apt. In midrashic reading, the root *sh-n-h* calls to mind concepts such as “repetition of learning,” “tradition,” and “experience.” In the present context, the point seems to be: “judged by learned standards, each generation has its slackers.” of each generation” (Dt. 32:7)—
+“Contemplate *the years*⁷⁵ of each generation” (Dt. 32:7)—
 you can find no generation without
 its share of people like the generation of the Flood,
 nor its share of people like those of Sodom.
@@ -46650,7 +46634,7 @@ Nevertheless—
 each and every person is judged by the quality of his deeds.
 
 footnotes:
-⁷⁵ Heb: shenot;
+⁷⁵ Heb: shenot; “years.” The parallelism of yemot (“days”) and shenot (“years”) is apt. In midrashic reading, the root sh-n-h calls to mind concepts such as “repetition of learning,” “tradition,” and “experience.” In the present context, the point seems to be: “judged by learned standards, each generation has its slackers.”
 
 
 ###### Sifrei Devarim 310:3
@@ -46710,10 +46694,10 @@ to bestow upon you in the coming *eon*!
 **which will encompass three generations,**
 **as it is stated:**
 **“They shall stand in awe of You, . . . for one generation and for two generations” (Ps. 72:5)—**
-**[thus, three generations in all].**⁷⁶ par.2.
+**[thus, three generations in all].**⁷⁶
 
 footnotes:
-⁷⁶ Cf. Mechilta Ishmael, `amaleq,
+⁷⁶ Cf. Mechilta Ishmael, `amaleq, par.2.
 
 
 ###### Sifrei Devarim 310:7
@@ -46761,7 +46745,7 @@ according to what is stated;
 
 
 **Pisqa’ 311**⁷⁷
-1. “When the Most High *bequeathed to the nations*”⁷⁸; literally, “nations.” Context will determine whether the term refers only to gentiles or also to the Israelite nation. In Dt. 32 the term is used interchangeably for the Hebrew nation (Dt. 32:28) and for gentile nations (Dt. 32:21). Dt. 32:8)—
+1. “When the Most High *bequeathed to the nations*”⁷⁸ Dt. 32:8)—
 Before Father Abraham came into the world,
 The Blessed Holy One judged the world
 —so to speak—
@@ -46784,15 +46768,15 @@ as it is stated:
 What is the purpose of such chastisements?
 Because of the loveliness of Israel!
 [For it is said:]
-“He defined the borders of the [gentile] *peoples*,⁷⁹ literally, “nations.” Unlike *goyim,* the referent of *`am* in the plural is always to gentile nations.
+“He defined the borders of the [gentile] *peoples*,⁷⁹
 according to the *number* of the descendants of Israel” (Dt. 32:8)—
 [That is, one people for each
 of the seventy offspring of Jacob (cf. Ex. 1:5; Dt. 10:22)].
 
 footnotes:
 ⁷⁷ H:316-318; JN2:329-331.
-⁷⁸ Heb: goyim
-⁷⁹ Heb: `amim;
+⁷⁸ Heb: goyim; literally, “nations.” Context will determine whether the term refers only to gentiles or also to the Israelite nation. In Dt. 32 the term is used interchangeably for the Hebrew nation (Dt. 32:28) and for gentile nations (Dt. 32:21).
+⁷⁹ Heb: `amim; literally, “nations.” Unlike goyim, the referent of `am in the plural is always to gentile nations.
 
 
 ###### Sifrei Devarim 311:2
@@ -46806,7 +46790,7 @@ footnotes:
 Another word:
 “When the Most High *bequeathed* to the nations” (Dt. 32:8)—
 when the Blessed Holy One *bequeathed*
-*the world* to the [gentile] nations,⁸⁰) refers to non-Israelite ethno-linguistic-territorial groups.
+*the world* to the [gentile] nations,⁸⁰
 He defined a territory for each and every nation,
 so as to not mix them together.
 He sent the Gomerites to Gomer,
@@ -46821,7 +46805,7 @@ so that they should not enter the Land of Israel!
 according to the number of the descendants of Israel” (Dt. 32:8).
 
 footnotes:
-⁸⁰ Heb: ‘umah (sing.);’umot (Pl.
+⁸⁰ Heb: ‘umah (sing.);’umot (Pl.) refers to non-Israelite ethno-linguistic-territorial groups.
 
 
 ###### Sifrei Devarim 311:3
@@ -46908,12 +46892,12 @@ On this point, He says:
 “*Border* of the peoples” is not what is written here;
 rather, “*borders* of the peoples” is written.
 The point is that the nations merited
-to take two⁸²) yields the proposition that each nation received two shares for each of the seventy Israelites that descended to Egypt. portions for each one
+to take two⁸² portions for each one
 of the seventy descendants of Israel.
 
 footnotes:
 ⁸¹ I follow H:317 in reading the slight differences in the diction (e.g, “of them” rather than, “to them”) as justifying proselyte inclusion.
-⁸² For midrashic purposes, plural nouns are occasionally read as duals. Thus, here, the plural, “borders” (gevulot
+⁸² For midrashic purposes, plural nouns are occasionally read as duals. Thus, here, the plural, “borders” (gevulot) yields the proposition that each nation received two shares for each of the seventy Israelites that descended to Egypt.
 
 
 
@@ -46996,7 +46980,7 @@ footnotes:
 
 
 3. “For the *portion* of HASHEM is His people,
-Jacob is the *share*⁸⁴) and “share” (*khevel*) share no common root, but are often used interchangeably. The root, *kh-l-q,* denotes “division”, while *kh-b-l* connotes “binding” or “pledge.” See the entries in BDB: 286 and 323.of His bequest” (Dt. 32:9).
+Jacob is the *share*⁸⁴of His bequest” (Dt. 32:9).
 Actually, *share* implies that something is “chosen by lottery.”
 For it is said:
 “The *shares thrown* before me yield pleasant lands” (Ps. 16:6).
@@ -47005,7 +46989,7 @@ And it says:
 And it continues:
 “From the *share* of the Judah-ites
 came the bequest of the Shimon-ites” (Josh. 19:9)4. Another word:
-Just as your typical rope (*khevel)*⁸⁵ See BDB:286. But the midrashist is taking advantage of a fortuitous assonance. is made of three strands,
+Just as your typical rope (*khevel)*⁸⁵ is made of three strands,
 so was Jacob the third in patriarchal succession,
 and he received the reward set aside for all of them.
 When Abraham was born, what is said?
@@ -47020,8 +47004,8 @@ But when Jacob was born, what is said?
 transmitted through the virtues of Jacob].
 
 footnotes:
-⁸⁴ “Portion” (kheileq
-⁸⁵ Apparently “rope” is a metaphorical extension of the concept of “binding” inherent in the root kh-b-l.
+⁸⁴ “Portion” (kheileq) and “share” (khevel) share no common root, but are often used interchangeably. The root, kh-l-q, denotes “division”, while kh-b-l connotes “binding” or “pledge.” See the entries in BDB: 286 and 323.
+⁸⁵ Apparently “rope” is a metaphorical extension of the concept of “binding” inherent in the root kh-b-l. See BDB:286. But the midrashist is taking advantage of a fortuitous assonance.
 
 
 
@@ -47066,14 +47050,14 @@ footnotes:
 **יְסֹבְבֶנְהוּ**, כָּעִנְיָן שֶׁנֶּאֱמַר (שם יב א): ״וַיֹּאמֶר ה׳ אֶל אַבְרָם לֶךְ לְךָ מֵאַרְצְךָ״.
 
 
-2. “He *surrounded* him”⁸⁷ root: *s-b-b (s-w-b*) “to surround, go around.” (Dt. 32:10)—
+2. “He *surrounded* him”⁸⁷ (Dt. 32:10)—
 in line with what is said:
 “Then HASHEM said to Abram—
 take yourself from out of *your home-land . . .to the Land* I will show you” (Gn. 12:1)—
 [from familiar to new surroundings].
 
 footnotes:
-⁸⁷ Heb: yisoveveinhu;
+⁸⁷ Heb: yisoveveinhu; root: s-b-b (s-w-b) “to surround, go around.”
 
 
 ###### Sifrei Devarim 313:3
@@ -47084,7 +47068,7 @@ footnotes:
 **יְבוֹנְנֵהוּ**, עַד שֶׁלֹּא בָּא אַבְרָהָם אָבִינוּ לָעוֹלָם כִּבְיָכוֹל לֹא הָיָה הַקָּדוֹשׁ בָּרוּךְ הוּא מֶלֶךְ אֶלָּא עַל הַשָּׁמַיִם בִּלְבַד, שֶׁנֶּאֱמַר (שם כד ז): ״ה׳ אֱלֹהֵי הַשָּׁמַיִם אֲשֶׁר לְקָחַנִי״, אֲבָל מִשֶּׁבָּא אַבְרָהָם אָבִינוּ לָעוֹלָם הִמְלִיכוֹ עַל הַשָּׁמַיִם וְעַל הָאָרֶץ, כָּעִנְיָן שֶׁנֶּאֱמַר (שם כד ג): ״וְאַשְׁבִּיעֲךָ בַּה׳ אֱלֹהֵי הַשָּׁמַיִם וֵאלֹהֵי הָאָרֶץ״.
 
 
-“He *sharpened* his wisdom”⁸⁸ root: *b-n-n* (*b-w-n*) “to have insight, understand.” (Dt. 32:10)—
+“He *sharpened* his wisdom”⁸⁸ (Dt. 32:10)—
 [by disclosing His will to Abraham].
 Before Father Abraham came into the world,
 the Blessed Holy One—so to speak—
@@ -47098,7 +47082,7 @@ Accordingly, it is said:
 “And I abjure you, in the name of HASHEM, God of the *Heavens* and God of the *Earth*” (Gn. 24:2).
 
 footnotes:
-⁸⁸ Heb: yivoneneihu;
+⁸⁸ Heb: yivoneneihu; root: b-n-n (b-w-n) “to have insight, understand.”
 
 
 ###### Sifrei Devarim 313:4
@@ -47185,10 +47169,10 @@ Accordingly, it is stated:
 **and determine how much hermeneutical tradition it disclosed,**
 **and how much legal tradition it disclosed,**
 **and how many logical deductions it disclosed,**
-**and how many analogical inferences it disclosed.**⁸⁹, par. 9. Cf. *Pisqa’ot* 306.16, 18, 317.3 for similar listing of rabbinic exegetical institutions embedded in the scriptural record.
+**and how many analogical inferences it disclosed.**⁸⁹
 
 footnotes:
-⁸⁹ // Mechilta Ishmael, bakhodesh
+⁸⁹ // Mechilta Ishmael, bakhodesh, par. 9. Cf. Pisqa’ot 306.16, 18, 317.3 for similar listing of rabbinic exegetical institutions embedded in the scriptural record.
 
 
 ###### Sifrei Devarim 313:9
@@ -47302,13 +47286,13 @@ For it is said:
 
 
 “In a chaotic, howling *steppe*” (Dt. 32:10)—
-this refers to [captivity under] the four [gentile] Empires.⁹¹ 317.4
+this refers to [captivity under] the four [gentile] Empires.⁹¹
 Accordingly, it is stated:
 “Who brought you through
 This vast and horrific *wasteland*” (Dt. 8:15).
 
 footnotes:
-⁹¹ Normally identified with Persia, Media, Greece, and Rome. See Pisqa’
+⁹¹ Normally identified with Persia, Media, Greece, and Rome. See Pisqa’ 317.4
 
 
 ###### Sifrei Devarim 313:16
@@ -47325,14 +47309,14 @@ footnotes:
 that is, through the Prophets.
 “He guarded *him*, as the pupil of His eye” (Dt. 32:10)—
 [This *him* is Israel].
-He protected them from the Destroyers,⁹² a kind of destructive demon. Root: *n-z-q,* “damage.”
+He protected them from the Destroyers,⁹²
 so that they wouldn’t harm them.
 Accordingly, it is stated:
 “For he who so much *as touches you*
 *assaults* the pupil of His eye” (Zekh. 2:12).
 
 footnotes:
-⁹² Heb: maziqim;
+⁹² Heb: maziqim; a kind of destructive demon. Root: n-z-q, “damage.”
 
 
 
@@ -47363,11 +47347,11 @@ footnotes:
 **“And will rise upon them from Se’ir” (Dt. 33:2);**
 **“And will appear from Mt. Paran” (Dt. 33:2);**
 **So what is the fourth direction?**
-**“God will come from Teman” (Hab. 3:3).**⁹⁴, pp. 216-217.
+**“God will come from Teman” (Hab. 3:3).**⁹⁴
 
 footnotes:
 ⁹³ H:321;JN2:337.
-⁹⁴ //Mechilta Rashbi-Nelson, bakhodesh
+⁹⁴ //Mechilta Rashbi-Nelson, bakhodesh, pp. 216-217.
 
 
 ###### Sifrei Devarim 314:2
@@ -47537,10 +47521,10 @@ And similarly He says:
 “HASHEM *left him* alone” (*yankheinu;* Dt. 32;12)—
 [this *him* is Israel.]
 In the future, I stand ready
-to settle you in the world in well-being (*nakhat ruakh*)⁹⁶ and *nakhat* share a common root, *n-w-kh, “*to rest.” The midrash is constructed to exploit this assonance..
+to settle you in the world in well-being (*nakhat ruakh*)⁹⁶.
 
 footnotes:
-⁹⁶ Yankheinu
+⁹⁶ Yankheinu and nakhat share a common root, n-w-kh, “to rest.” The midrash is constructed to exploit this assonance.
 
 
 ###### Sifrei Devarim 315:6
@@ -47637,7 +47621,7 @@ footnotes:
 
 
 3. “And *oil* from a flinty rock” (Dt. 32:13)—
-this refers to the olives of Gush Khalav⁹⁹. Situated in the upper Galilee near contemporary Tzfat..
+this refers to the olives of Gush Khalav⁹⁹.
 It once happened that
 R. Yose said to his son in Sepphoris:
 Go and bring us olives from the attic!
@@ -47645,7 +47629,7 @@ He went and discovered the attic
 over-flowing with *oil*.
 
 footnotes:
-⁹⁹ Also known, in Greek, as Gischala
+⁹⁹ Also known, in Greek, as Gischala. Situated in the upper Galilee near contemporary Tzfat.
 
 
 
@@ -47749,12 +47733,12 @@ and refutations.
 **which are the *substance* of Torah.**¹⁰²
 “And the blood of the grape you drank as *wine*” (Dt. 32:14)—
 this refers to the traditions of *lore*,
-which, like *wine*, tug at the human heart.¹⁰³ 306.16, 306.18, 317.4, 344.2, etc.
+which, like *wine*, tug at the human heart.¹⁰³
 
 footnotes:
 ¹⁰¹ //M. Avot6:9.
 ¹⁰² // M. Hag. 1:9; cf. T. Hag. 1:9, M. Avot 3:18).
-¹⁰³ For other examples of midrashic naturalization of rabbinic intellectual skills with Scriptural texts, see Pisqa’ot
+¹⁰³ For other examples of midrashic naturalization of rabbinic intellectual skills with Scriptural texts, see Pisqa’ot 306.16, 306.18, 317.4, 344.2, etc.
 
 
 ###### Sifrei Devarim 317:4
@@ -47769,9 +47753,9 @@ footnotes:
 “He ensconced it above the heights of *the Land*” (Dt. 32:13)—
 this refers to the *world*,
 For it is said:
-“The wild boar of the forest ruins *it*” (Ps. 80:14).¹⁰⁴ is the implied object of Ps. 80:10: “uproot *its* roots” as well as the boar’s depredations at Ps. 80:14). Cf. renderings of Basser, p. 119 and H:498, *Pisqa’* 317, n. 3.
+“The wild boar of the forest ruins *it*” (Ps. 80:14).¹⁰⁴
 “And he will eat the *yield* of My fields” (Dt. 32:13)—
-this refers to the [*taxes* of the] four Empires.¹⁰⁵ 313.5.
+this refers to the [*taxes* of the] four Empires.¹⁰⁵
 “And He suckled him on *honey* from a *boulder*,
 And *oil* from a *flinty* rock” (Dt. 32:13)—
 These are the [Roman] oppressors,
@@ -47783,8 +47767,8 @@ Israel will indeed inherit their wealth,
 And will delight in it as if it were *oil* and *honey*.
 
 footnotes:
-¹⁰⁴ The world
-¹⁰⁵ That is, Persia, Media, Greece, and Rome. See Pisqa’
+¹⁰⁴ The world is the implied object of Ps. 80:10: “uproot its roots” as well as the boar’s depredations at Ps. 80:14). Cf. renderings of Basser, p. 119 and H:498, Pisqa’ 317, n. 3.
+¹⁰⁵ That is, Persia, Media, Greece, and Rome. See Pisqa’ 313.5.
 ¹⁰⁶ There is some degree of confusion about the textual situation. See F:360, critical apparatus, l.1, and Basser, p. 120.
 
 
@@ -47797,14 +47781,14 @@ footnotes:
 
 
 “*Curds* of the *herd*” (Dt. 32:14)—
-this refers to their appointees and officers.¹⁰⁷ “officer” (Greek*: hegemo*n), cf. 327.1. See F:360, ns. 1, 3, 4, 5 for the Greek and Latin calques that underlie these official titles.
+this refers to their appointees and officers.¹⁰⁷
 “With the *richest* part of the *wheat*” (Dt. 32:14)—
-This refers to their clerics.¹⁰⁸.
+This refers to their clerics.¹⁰⁸
 “And *rams*” (Dt. 32:14)—
 this refers to their centurions.¹⁰⁹
 “And rams of *Bashan*” (Dt. 32:14)—
-this refers to their beneficiaries*,*¹¹⁰,.
-who extract the very crumbs between our teeth.¹¹¹ : Note the assonance with *Bashan* and *beneficiarii*
+this refers to their beneficiaries*,*¹¹⁰
+who extract the very crumbs between our teeth.¹¹¹
 “And *billy-goats*” (Dt. 32:14)—
 this refers to their senators.¹¹²
 “With the richest part of the *wheat*” (Dt. 32:14)—
@@ -47815,11 +47799,11 @@ Israel will indeed inherit their wealth,
 And will delight in it as if it were oil and honey.
 
 footnotes:
-¹⁰⁷ “Appointee” or “governor” (Greek: hupatikos);
-¹⁰⁸ Greek: kiliarkos
+¹⁰⁷ “Appointee” or “governor” (Greek: hupatikos); “officer” (Greek: hegemon), cf. 327.1. See F:360, ns. 1, 3, 4, 5 for the Greek and Latin calques that underlie these official titles.
+¹⁰⁸ Greek: kiliarkos.
 ¹⁰⁹ Latin: centurio
-¹¹⁰ Latin: beneficiarii.
-¹¹¹ Heb: bein shinayim
+¹¹⁰ Latin: beneficiarii.,.
+¹¹¹ Heb: bein shinayim : Note the assonance with Bashan and beneficiarii
 ¹¹² Greek: sunkletos.
 ¹¹³ Latin: matron.
 
@@ -47833,7 +47817,7 @@ footnotes:
 
 
 Another word:
-“With the richest part¹¹⁴; literally, “kidneys,” also “rich meat.”of the wheat” (Dt. 32:14)—
+“With the richest part¹¹⁴of the wheat” (Dt. 32:14)—
 In the future, each and every wheat berry
 will be as fat as two large bull kidneys,
 weighing in at four Sepphoran *litra.*
@@ -47854,7 +47838,7 @@ and I could climb up and down on it
 like climbing up and down a ladder!
 
 footnotes:
-¹¹⁴ Heb: kelayot
+¹¹⁴ Heb: kelayot; literally, “kidneys,” also “rich meat.”
 ¹¹⁵ Shikhin is near Sepphoris, in the upper Galilee.
 
 
@@ -47898,12 +47882,12 @@ only because of over-eating and over-drinking,
 as well as easy living.
 Now, what is said of them?
 “Their homes are at peace, free of fear” (Job. 21:9)
-{*The lacuna in this tradition here is filled in Sifre Devarim’s version of Pisqa 43.4}*¹¹⁷ 318.1 (F:361, l.6) is filled at *Pisqa’* 43.4, part of a massive parallel within Sifre, *Pisqa’ot* 43 and 318.Two further scribal abridgements follow here at 318.2 + 3 (F:361, ls.9, 11).
+{*The lacuna in this tradition here is filled in Sifre Devarim’s version of Pisqa 43.4}*¹¹⁷
 2. And so do you find that
 the people of the Tower rebelled against the Blessed Holy One
 only because of *easy living*,
 as it is said:
-“Now, all the earth had *worked smoothly*”¹¹⁸; literally, “one language.” In oral midrashic performance, the letter *sin* of *safah* can be vocalized as *shin.* The result is the word, *shafah,* which connotes “level,” “smooth” (BDB: 1045, s.v., *sh-f-h*, citing Is. 40:4). (Gn. 11:1).
+“Now, all the earth had *worked smoothly*”¹¹⁸ (Gn. 11:1).
 And so do you find that
 The men of Sodom rebelled only because of *over-eating*,
 as it is said:
@@ -47914,7 +47898,7 @@ And, similarly, He says:
 Arrogance, abundant bread, comfortable ease!” (Ezek. 16:49)¹¹⁹.3. Now, one time,
 Rabban Shimon b. Gamliel, R. Joshua,
 R. Elazar b. Azariah,, and R. Akiva
-Were entering Rome, etc.¹²⁰ 43.8.
+Were entering Rome, etc.¹²⁰
 {*Pisqa’ 43.8 records parallels to the traditions omitted here*}
 4. And so do you find that
 the people of the wasteland rebelled only because of
@@ -47940,10 +47924,10 @@ and your heart grows *haughty*, as you forget HASHEM your God” (Dt. 8:14).
 
 footnotes:
 ¹¹⁶ H:325-328; JN2:345-348.
-¹¹⁷ The bracketed text, in a copyist’s Aramaic, alerts the reader that the lacuna in Pisqa’
-¹¹⁸ Heb: safah ‘akhat
+¹¹⁷ The bracketed text, in a copyist’s Aramaic, alerts the reader that the lacuna in Pisqa’ 318.1 (F:361, l.6) is filled at Pisqa’ 43.4, part of a massive parallel within Sifre, Pisqa’ot 43 and 318.Two further scribal abridgements follow here at 318.2 + 3 (F:361, ls.9, 11).
+¹¹⁸ Heb: safah ‘akhat; literally, “one language.” In oral midrashic performance, the letter sin of safah can be vocalized as shin. The result is the word, shafah, which connotes “level,” “smooth” (BDB: 1045, s.v., sh-f-h, citing Is. 40:4).
 ¹¹⁹ All textual witnesses cite Ezek. 16:48, which is not germane to this context.
-¹²⁰ //B. Mak.24b and Pisqa’
+¹²⁰ //B. Mak.24b and Pisqa’ 43.8.
 
 
 ###### Sifrei Devarim 318:2
@@ -48129,15 +48113,15 @@ And it is stated accordingly:
 
 
 8. “They taunted Him with *strange* images” (Dt. 32:16)—
-for they went and made *horrid*¹²¹; literally, “strange, foreign,” yields *zarut* (“horrid, a source of disgust and horror). things.
+for they went and made *horrid*¹²¹ things.
 And, so He says
 [Concerning Asa, king of Judah]:
 “And even his mother, Maakah, he removed from her throne,
-for making *a phallic image*¹²²; literally, “a horror.” BDB: 814 supplies: “its use is not quite certain.” See Basser, p. 126 for Asherah” (1Ki. 15:13).
+for making *a phallic image*¹²² for Asherah” (1Ki. 15:13).
 
 footnotes:
-¹²¹ Heb: zar
-¹²² Heb: mifletzet
+¹²¹ Heb: zar; literally, “strange, foreign,” yields zarut (“horrid, a source of disgust and horror).
+¹²² Heb: mifletzet; literally, “a horror.” BDB: 814 supplies: “its use is not quite certain.” See Basser, p. 126
 
 
 ###### Sifrei Devarim 318:12
@@ -48171,15 +48155,15 @@ If they had only served
 the sun, the moon, the stars, and the constellations—
 objects which are needed by the world,
 and from which the world gains benefit—
-there would be no double-reason for jealousy!¹²³, but they were previously scarcely known by Israel!
+there would be no double-reason for jealousy!¹²³
 But, of course, they serve objects which do them no good,
 and, in fact, harm them!9. **“Demons” (Dt. 32:17)—**
 **What is the way of a demon?**
-**They enter a person and gain control over him**.¹²⁴ per. 9:8.
+**They enter a person and gain control over him**.¹²⁴
 
 footnotes:
-¹²³ Not only are the demons no gods
-¹²⁴ Cf. Sifra, ‘akharei mot,
+¹²³ Not only are the demons no gods, but they were previously scarcely known by Israel!
+¹²⁴ Cf. Sifra, ‘akharei mot, per. 9:8.
 
 
 ###### Sifrei Devarim 318:14
@@ -48210,12 +48194,12 @@ supplied the rest of the world with master-copies [of images]!
 **לֹא שְׂעָרוּם אֲבוֹתֵיכֶם**, שֶׁלֹּא עָמְדָה שַׂעֲרַת אֲבוֹתֵיכֶם בִּפְנֵיהֶם. דָּבָר אַחֵר, **לֹא שְׂעָרוּם אֲבוֹתֵיכֶם**, שֶׁלֹּא שְׂעָרוּם אֲבוֹתֵיכֶם לֵידַע אִם יֵשׁ בָּהֶם צֹרֶךְ אִם לָאו.
 
 
-“Whom your ancestors did not *dread*”¹²⁵: literally: “to be acquainted with,” and by extension: “to regard with fear.” Assonant also with words of related roots (*s-`-r*), such as “hair” and “goats.” (Dt. 32:18)—
+“Whom your ancestors did not *dread*”¹²⁵ (Dt. 32:18)—
 because the hair of their ancestors
 didn’t stand up in dread before them!
 
 footnotes:
-¹²⁵ Heb: sa`ar
+¹²⁵ Heb: sa`ar: literally: “to be acquainted with,” and by extension: “to regard with fear.” Assonant also with words of related roots (s-`-r), such as “hair” and “goats.”
 
 
 ###### Sifrei Devarim 318:16
@@ -48235,14 +48219,14 @@ Another word:
 do not vocalize this text in the conventional way:
 “Whom your ancestors did *not dread*.”
 Rather, vocalize it:
-“To whom your ancestors *paid no mind*” ¹²⁶ root: *sh-`-h, “*to gaze, consider, be anxious.” Assonant with the root, *s-`-r.* See above note.—
+“To whom your ancestors *paid no mind*” ¹²⁶—
 for, even though they slaughtered and burned incense to them,
 they had *no reverence* for them,
 in accord with what has been said:
 “But to Cain, and his gift, He *paid no mind*” (Gn. 4:5).
 
 footnotes:
-¹²⁶ Heb: sha`ah;
+¹²⁶ Heb: sha`ah; root: sh-`-h, “to gaze, consider, be anxious.” Assonant with the root, s-`-r. See above note.
 
 
 
@@ -48257,7 +48241,7 @@ footnotes:
 
 
 **Pisqa’ 319**¹²⁷
-1. “You neglected¹²⁸ From *shayah,* “to forget, abandon.” (BDB: p. 1009). Cf. the root, *n-sh-h. “*to forget” (BDB:674). the Rock, Who *spawned* you” (Dt. 32:18)—
+1. “You neglected¹²⁸ the Rock, Who *spawned* you” (Dt. 32:18)—
 Said to them the Blessed Holy One:
 You treated Me like a *male* longing *to give birth*!
 Now, were a *woman* in the midst of *birthing*,
@@ -48284,7 +48268,7 @@ And, accordingly, it states:
 
 footnotes:
 ¹²⁷ H:328-329;JN2:349-350.
-¹²⁸ Heb: teshi.
+¹²⁸ Heb: teshi. From shayah, “to forget, abandon.” (BDB: p. 1009). Cf. the root, n-sh-h. “to forget” (BDB:674).
 
 
 ###### Sifrei Devarim 319:2
@@ -48296,13 +48280,13 @@ footnotes:
 
 
 “You *neglected the Rock*, Who spawned you” (Dt. 32:18)—
-You *forgot* Me, [in your reliance] upon the merits of your Patriarchs.¹²⁹ 319, n. 2).
+You *forgot* Me, [in your reliance] upon the merits of your Patriarchs.¹²⁹
 As it is said:
 “Look to *the Rock* from which you were hewn. . .
 Look back to *Abraham*, your father” (Is. 51:1-2).
 
 footnotes:
-¹²⁹ According to some translators, the syntax permits something like the following meaning: “would you have me forget the merits of your ancestors?” (so Basser, p. 128). See also, H:328: “You forgot me through the merits of the fathers” (and note, H:499, Pisqa’
+¹²⁹ According to some translators, the syntax permits something like the following meaning: “would you have me forget the merits of your ancestors?” (so Basser, p. 128). See also, H:328: “You forgot me through the merits of the fathers” (and note, H:499, Pisqa’ 319, n. 2).
 
 
 ###### Sifrei Devarim 319:3
@@ -48316,7 +48300,7 @@ footnotes:
 2. Another word:
 “You *neglected* the Rock, Who spawned you” (Dt. 32:18)—
 whenever I desire to show you favor,
-you *disparage*¹³⁰ from the same semantic field as *teshi/shayah/nasheh.* The assonance is deliberately cultivated. the Supernal Power:
+you *disparage*¹³⁰ the Supernal Power:
 When you stood at the Sea of Reeds, saying:
 “This is my God, Whom I adore” (Gn. 15:2),
 and I desired to show you favor—
@@ -48332,7 +48316,7 @@ whenever I desire to show you favor,
 you disparage the Supernal Power!
 
 footnotes:
-¹³⁰ Heb: matish;
+¹³⁰ Heb: matish; from the same semantic field as teshi/shayah/nasheh. The assonance is deliberately cultivated.
 
 
 ###### Sifrei Devarim 319:4
@@ -48343,7 +48327,7 @@ footnotes:
 **וַתִּשְׁכַּח אֵל מְחֹלְלֶךָ**, רַבִּי מֵאִיר אוֹמֵר: אֵל שֶׁהֵחִיל בְּךָ, אֵל שֶׁנִּצְטַעֵר בְּךָ, כָּעִנְיָן שֶׁנֶּאֱמַר (תהלים מח ז): ״חִיל כַּיּוֹלֵדָה״. רַבִּי יְהוּדָה אוֹמֵר: שֶׁעָשָׂךְ מְחִילִים מְחִילִים.
 
 
-3. “And you forgot the God Who *bore* you”¹³¹ from the root, *kh-w-l* or *kh`-y-l.* Its transformations yield numerous senses, one of which (“to anguish, writhe, give birth, take ill”) appears prominently in the present word-play at 319.3. (Dt. 32:18)—
+3. “And you forgot the God Who *bore* you”¹³¹ (Dt. 32:18)—
 R. Meir says:
 The God Who *bore* you*—*
 this is the God Who *suffered* over you.
@@ -48353,7 +48337,7 @@ R. Judah says:
 Who made you full of *aches and pains.*
 
 footnotes:
-¹³¹ Heb: mekholelekha;
+¹³¹ Heb: mekholelekha; from the root, kh-w-l or kh`-y-l. Its transformations yield numerous senses, one of which (“to anguish, writhe, give birth, take ill”) appears prominently in the present word-play at 319.3.
 
 
 ###### Sifrei Devarim 319:5
@@ -48387,10 +48371,10 @@ And, similarly, He says:
 
 Another word:
 “And you forgot the God Who *bore* you” (Dt. 32:18)—
-The God Who *forgives* (*mokhel*)¹³², formed from the root, *m-kh-l,* is related to words with the root, *kh-w-l,* by assonance alone. all your transgressions.
+The God Who *forgives* (*mokhel*)¹³² all your transgressions.
 
 footnotes:
-¹³² Mokhel
+¹³² Mokhel, formed from the root, m-kh-l, is related to words with the root, kh-w-l, by assonance alone.
 
 
 
@@ -48445,10 +48429,10 @@ Said the Blessed Holy One:
 Look! I am *removing My Presence* from among them!
 “I will see their ultimate destiny” (Dt. 32:20)—
 I will know what’s in store for them.
-“For they are a generation of extremes”¹³⁴ from *h-p-ch, “*contrary, opposite.” Words formed from to this root provide the midrashist a rich opportunity to expand Scripture’s thesaurus of words for “contrary!” (Dt. 32:20).
+“For they are a generation of extremes”¹³⁴ (Dt. 32:20).
 
 footnotes:
-¹³⁴ Heb: tahapuchot;
+¹³⁴ Heb: tahapuchot; from h-p-ch, “contrary, opposite.” Words formed from to this root provide the midrashist a rich opportunity to expand Scripture’s thesaurus of words for “contrary!”
 
 
 ###### Sifrei Devarim 320:4
@@ -48533,7 +48517,7 @@ until Jeremiah came and responded “Amen.”
 As it is said:
 “And I responded, saying: Amen, HASHEM” (Jer. 11:5)
 “They have aroused My jealousy with a *non-god,*
-stirred my anger with their *vanities*”¹³⁵ literally “steam, vapor;” via metaphor, “vane thing, vanity.” See Ecc. 1:1. (Dt. 32:21)—
+stirred my anger with their *vanities*”¹³⁵ (Dt. 32:21)—
 your typical image-worshipper, worships what he can see.
 But [My people] worships *vanities*!
 And not only is it hot air, but it is like steam that rises from a pot,
@@ -48541,7 +48525,7 @@ in accord with what is said:
 “They stirred my anger with their *hot air*” (Dt. 32:21).
 
 footnotes:
-¹³⁵ Heb: hevel;
+¹³⁵ Heb: hevel; literally “steam, vapor;” via metaphor, “vane thing, vanity.” See Ecc. 1:1.
 
 
 ###### Sifrei Devarim 320:8
@@ -48586,12 +48570,12 @@ a person wandering naked in the streets.
 
 
 4. “I will enrage them with a *vile nation*” (Dt. 32:21)—
-this refers to *dissenters*.¹³⁶; “opponents” of rabbinic authority.
+this refers to *dissenters*.¹³⁶
 And, similarly, He says:
 “A *vile* person says to himself: there is *no* God” (Ps. 14:1).
 
 footnotes:
-¹³⁶ Heb: minim
+¹³⁶ Heb: minim; “opponents” of rabbinic authority.
 
 
 ###### Sifrei Devarim 320:11
@@ -48638,7 +48622,7 @@ Another word:
 “To consume the *Land* and its *yield*” (Dt. 32:22)—
 this refers to the *world* and its *fullness*.
 “And set aflame the foundations of the *hills*” (Dt. 32:22)—
-this refers to the four Kingdoms,¹³⁷ 313.5, 317.4.
+this refers to the four Kingdoms,¹³⁷
 as it states:
 “See! There came four chariots
 from between the two *mountains*, . . .
@@ -48646,7 +48630,7 @@ and the messenger said to me:
 These are the four winds of the Heavens” (Zekh. 6:1-5).
 
 footnotes:
-¹³⁷ Normally identified with Persia, Media, Greece, and Rome. See Pisqa’
+¹³⁷ Normally identified with Persia, Media, Greece, and Rome. See Pisqa’ 313.5, 317.4.
 
 
 
@@ -48682,19 +48666,19 @@ footnotes:
 
 Another word:
 “I will *bring an end* (*‘asuf*) to the evils upon them” is not written here.
-Rather, “I *will pile* (*‘aspeh*)¹³⁹), but the assonance is nearly perfect. evils upon them” is what is written.
+Rather, “I *will pile* (*‘aspeh*)¹³⁹ evils upon them” is what is written.
 This is to stress that the retributions will cease
 before the people ceases.
 And so does He say:
 “I will *spend all* (*‘achaleh*) my arrows against them” (Dt. 32:23).
-“My arrows will *consume* them (*y’ochlu*)”¹⁴⁰ and *‘-ch-l.-* is not written here.
+“My arrows will *consume* them (*y’ochlu*)”¹⁴⁰ is not written here.
 Rather, “I will spend my arrows” is what is written.
 This is to stress that my arrows will run out
 before the people runs out.
 
 footnotes:
-¹³⁹ The roots are distinct (s-w-p, ‘-s-p
-¹⁴⁰ The relevant roots are ch-l-h
+¹³⁹ The roots are distinct (s-w-p, ‘-s-p), but the assonance is nearly perfect.
+¹⁴⁰ The relevant roots are ch-l-h and ‘-ch-l.-
 
 
 ###### Sifrei Devarim 321:3
@@ -48738,10 +48722,10 @@ Shall be strewn along the *streets* of Jerusalem” (Jer. 14:16).
 “*Foaming* pestilence” (*meriri;* Dt. 32:24)—
 just in passing,
 you learn that whoever is possessed by a demon
-usually *foams* (*merir*)¹⁴¹: “All we have is word-play.” Indeed! at the mouth.
+usually *foams* (*merir*)¹⁴¹ at the mouth.
 
 footnotes:
-¹⁴¹ As JN2: 355 comments on the deployment of meriri/merir
+¹⁴¹ As JN2: 355 comments on the deployment of meriri/merir: “All we have is word-play.” Indeed!
 
 
 ###### Sifrei Devarim 321:6
@@ -48928,7 +48912,7 @@ For it is stated:
 in the scroll of the *Wars* of HASHEM” (Nu. 21:14).
 And it is said
 [that those exiled under King Yehoyakin included]:
-“A thousand *artisans*¹⁴²) shares a verbal-root with “deaf-mute” (*kheresh*), making possible this surprising pun, in which the artisan and locksmith represent two types of rabbinic teachers. and *locksmiths*” (2Ki. 24:16)—
+“A thousand *artisans*¹⁴² and *locksmiths*” (2Ki. 24:16)—
 One *artisan* might speak [about his craft]
 while everyone else is silent.
 But the *locksmith*?
@@ -48940,7 +48924,7 @@ to embody what is stated:
 And what he locks, none may open” (Is. 22:22)
 
 footnotes:
-¹⁴² “Artisan” (kharash
+¹⁴² “Artisan” (kharash) shares a verbal-root with “deaf-mute” (kheresh), making possible this surprising pun, in which the artisan and locksmith represent two types of rabbinic teachers.
 
 
 
@@ -48955,14 +48939,14 @@ footnotes:
 
 
 **Pisqa’ 322**¹⁴³
-1. “I thought I’d *put an end* to them”¹⁴⁴ from the root, *p-‘-h*, “corner,” as in a field-corner (*pe’ah*). Dt. 32:26)—
+1. “I thought I’d *put an end* to them”¹⁴⁴ Dt. 32:26)—
 **I wondered, in my rage:**
-**Where are they?**¹⁴⁵) and puzzlement (‘*ayeh hem*) are the vehicle for another experiment in verbal assonance.
+**Where are they?**¹⁴⁵
 
 footnotes:
 ¹⁴³ H:332-334; JN2:358-360.
-¹⁴⁴ Heb: ‘af’eihem;
-¹⁴⁵ God’s rage (api
+¹⁴⁴ Heb: ‘af’eihem; from the root, p-‘-h, “corner,” as in a field-corner (pe’ah).
+¹⁴⁵ God’s rage (api) and puzzlement (‘ayeh hem) are the vehicle for another experiment in verbal assonance.
 
 
 ###### Sifrei Devarim 322:2
@@ -48973,13 +48957,13 @@ footnotes:
 **אַשְׁבִּיתָה מֵאֱנוֹשׁ זִכְרָם**, אָמַרְתִּי לֹא יִהְיוּ בָּעוֹלָם, אֲבָל מָה אֶעֱשֶׂה לָהֶם
 
 
-**“I will *obliterate* them from *human***¹⁴⁶ In nominal form: “human”; but as a proper noun it recalls Enosh, the grandson of Adam (Gn. 5:6). The appearance of *‘adam* in Ps. 124:2 probably explains the midrashist’s choice of concluding verse. **memory” (Dt. 32:26)—**
+**“I will *obliterate* them from *human***¹⁴⁶ **memory” (Dt. 32:26)—**
 **I thought:**
 **better that they *not* be *in the world*!**
 **But what can I do to them?**
 
 footnotes:
-¹⁴⁶ Heb: ‘enosh.
+¹⁴⁶ Heb: ‘enosh. In nominal form: “human”; but as a proper noun it recalls Enosh, the grandson of Adam (Gn. 5:6). The appearance of ‘adam in Ps. 124:2 probably explains the midrashist’s choice of concluding verse.
 
 
 ###### Sifrei Devarim 322:3
@@ -49013,10 +48997,10 @@ Another word:
 “I thought I’d put an end to them” (Dt. 32:26)—
 *had it not been for* what is stated:
 “And He would have destroyed them,
-*had it not been for* Moses, His Chosen, who stood in the breach!” (Ps. 106:23)¹⁴⁷ 322.1 sports two mnemonic schemes. The first, in bold face, represents the core of a *baraita* in its diverse versions; the second, italicized, picks up Dt. 32:27’s counter-factual formula “had it not been for’ (*lulei*), as a thread of continuity linking together biblical verses and rabbinic traditions into a single medley.
+*had it not been for* Moses, His Chosen, who stood in the breach!” (Ps. 106:23)¹⁴⁷
 
 footnotes:
-¹⁴⁷ Pisqa’
+¹⁴⁷ Pisqa’ 322.1 sports two mnemonic schemes. The first, in bold face, represents the core of a baraita in its diverse versions; the second, italicized, picks up Dt. 32:27’s counter-factual formula “had it not been for’ (lulei), as a thread of continuity linking together biblical verses and rabbinic traditions into a single medley.
 
 
 ###### Sifrei Devarim 322:5
@@ -49040,20 +49024,20 @@ The *vengeance* of the nations gathering in their bellies!
 **אָגוּר** אֵין אָגוּר אֶלָּא כָּנוּס, שֶׁנֶּאֱמַר (משלי ל א): ״דִּבְרֵי אָגוּר בִּן יָקֶה״, וְאוֹמֵר (תהלים נה טז): ״יַשִּׁי מָוֶת עָלֵימוֹ יֵרְדוּ שְׁאוֹל חַיִּים כִּי רָעוֹת בִּמְגוּרָם בְּקִרְבָּם״.
 
 
-“I *dread*”¹⁴⁸ root, *g-w-r, “*to fear, to sojourn, to dwell.” (Dt. 32:27)—
-actually, *dread* implies *piling-up*,¹⁴⁹; root, *k-n-s*, “to enter, to gather together.
+“I *dread*”¹⁴⁸ (Dt. 32:27)—
+actually, *dread* implies *piling-up*,¹⁴⁹
 as it is said:
 “This is the collection of wise sayings by
 the *Compiler* (*‘agur*), son of Yaqeh” (Prov. 30:1).
 And He says:
-“Let Him incite death¹⁵⁰ reading as two words (instead of *yeshimot*), and with vowelization of MT. See Rashi and Kimkhi *ad* Ps. 55:16. against them;
+“Let Him incite death¹⁵⁰ against them;
 let them descend alive to Sheol,
 for evils *they gather* are within them!” (Ps. 55:16)
 
 footnotes:
-¹⁴⁸ Heb: ‘agur;
-¹⁴⁹ Heb:kenos
-¹⁵⁰ Heb: yashi mawet;
+¹⁴⁸ Heb: ‘agur; root, g-w-r, “to fear, to sojourn, to dwell.”
+¹⁴⁹ Heb:kenos; root, k-n-s, “to enter, to gather together.
+¹⁵⁰ Heb: yashi mawet; reading as two words (instead of yeshimot), and with vowelization of MT. See Rashi and Kimkhi ad Ps. 55:16.
 
 
 ###### Sifrei Devarim 322:7
@@ -49064,7 +49048,7 @@ footnotes:
 **פֶּן יְנַכְּרוּ צָרֵימוֹ**, בִּשְׁעַת צָרָתָם שֶׁל יִשְׂרָאֵל אֻמּוֹת הָעוֹלָם מְנַכְּרִים אוֹתָם וְעוֹשִׂים עַצְמָם כְּאִלּוּ אֵין מַכִּירִים אוֹתָם מֵעוֹלָם. וְכֵן מָצִינוּ שֶׁבִּקְשׁוּ לִבְרֹחַ כְּלַפֵּי צָפוֹן, לֹא הָיוּ מְאַסְּפִים אֲלֵיהֶם אֶלָּא הָיוּ מַסְגִּירִים אוֹתָם, כְּעִנְיָן שֶׁנֶּאֱמַר (עמוס א ט): ״כֹּה אָמַר ה׳ עַל שְׁלֹשָׁה פִּשְׁעֵי צֹר וְעַל אַרְבָּעָה לֹא אֲשִׁיבֶנּוּ עַל הַסְגִּירָם גָּלוּת שְׁלֵמָה לֶאֱדוֹם״. בִּקְשׁוּ לִבְרֹחַ לְדָרוֹם וְהָיוּ מַסְגִּירִים אוֹתָם, שֶׁנֶּאֱמַר (עמוס א ו): ״כֹּה אָמַר ה׳ עַל שְׁלֹשָׁה פִּשְׁעֵי עַזָּה עַל הַגְלוֹתָם גָּלוּת שְׁלֵמָה לְהַסְגִּיר לֶאֱדוֹם״. בִּקְשׁוּ לִבְרֹחַ לְמִזְרָח וְהָיוּ מַסְגִּירִים אוֹתָם, שֶׁנֶּאֱמַר (עמוס א ג): ״כֹּה אָמַר ה׳ עַל שְׁלֹשָׁה פִּשְׁעֵי דַמֶּשֶׂק״. בִּקְשׁוּ לִבְרֹחַ לְמַעֲרָב וְהָיוּ מַסְגִּירִים אוֹתָם, שֶׁנֶּאֱמַר (ישעיה כא יג): ״מַשָּׂא בַּעֲרָב בַּיַּעַר בַּעֲרָב תָּלִינוּ אֹרְחוֹת דְּדָנִים״.
 
 
-“Lest their enemies *under-estimate* ¹⁵¹ Root: *n-k-r*, “to make strange, alienate”. H:333 renders *yinakru* as “mis-deem.” Basser, p.137: “alienate;”JN2:359, “misjudge.” Neusner has selected the best idiomatic rendering. them” (Dt. 32:27)—
+“Lest their enemies *under-estimate* ¹⁵¹ them” (Dt. 32:27)—
 In the hour of Israel’s distress,
 the nations of the world *estrange themselves* from them,
 acting as if they had never known them.
@@ -49093,7 +49077,7 @@ You will over-night in the western steppe,
 you caravans of the Dedanites!”¹⁵² (Is. 21:13)
 
 footnotes:
-¹⁵¹ Heb: yinakru.
+¹⁵¹ Heb: yinakru. Root: n-k-r, “to make strange, alienate”. H:333 renders yinakru as “mis-deem.” Basser, p.137: “alienate;”JN2:359, “misjudge.” Neusner has selected the best idiomatic rendering.
 ¹⁵² JPS Study Bible identifies the Dedanites as “a nomadic Arab tribe of Northern Arabia” (p. 824, n. 13).
 
 
@@ -49261,7 +49245,7 @@ Is it not because
 I will not imprison you myself;
 further, I will use others as my surrogates—
 for it once happened in Judah
-that flies turned them in!¹⁵⁵ writes: “Perhaps it is found in some midrash.”
+that flies turned them in!¹⁵⁵
 R. Hanina, a man of Tiv`in, offers
 an analogy—
 a certain fellow said to his companion:
@@ -49284,7 +49268,7 @@ the Priest monitors the plague-sign for a week
 [before assessing a diagnosis of “clean” or ‘unclean”].
 
 footnotes:
-¹⁵⁵ I cannot find a textual reference to such an incident. TA ad loc.
+¹⁵⁵ I cannot find a textual reference to such an incident. TA ad loc. writes: “Perhaps it is found in some midrash.”
 ¹⁵⁶ F:372, n.7 supplies the bracketed text based upon context.
 
 
@@ -49371,13 +49355,13 @@ footnotes:
 
 
 **“Whose grapes are grapes of *poison*” (Dt. 32:32)—**
-**You are the descendants of the Primordial Adam,**¹⁵⁸ The epithet, “primordial,” suggests that this is not the “historical” Adam of Genesis, but a trans-historical, ever-present being. H:301, *Pisqa’* 323, n.10 notes the assonance of *rosh* (“poison”), *r’osh* (“head”) and *r’ishon* (“primeval, “first.”
+**You are the descendants of the Primordial Adam,**¹⁵⁸
 **whom I penalized with death—**
 **him and all his generations after him,**
 **until the end of all generations.**
 
 footnotes:
-¹⁵⁸ Heb: ‘adam har’ishon.
+¹⁵⁸ Heb: ‘adam har’ishon. The epithet, “primordial,” suggests that this is not the “historical” Adam of Genesis, but a trans-historical, ever-present being. H:301, Pisqa’ 323, n.10 notes the assonance of rosh (“poison”), r’osh (“head”) and r’ishon (“primeval, “first.”
 
 
 ###### Sifrei Devarim 323:9
@@ -49395,10 +49379,10 @@ footnotes:
 **Now, actually, *cluster* implies *great*,**
 **As it is stated:**
 **“There is no *great leader* to eat**
-**the early fruit of my heart’s desire”** (Mic. 7:1).¹⁵⁹) is a metaphor for leadership. It also forms a rhyme with “great” (*gadol*).
+**the early fruit of my heart’s desire”** (Mic. 7:1).¹⁵⁹
 
 footnotes:
-¹⁵⁹ As at M.Sotah 9:9, the “grape cluster” (‘eshkol
+¹⁵⁹ As at M.Sotah 9:9, the “grape cluster” (‘eshkol) is a metaphor for leadership. It also forms a rhyme with “great” (gadol).
 
 
 ###### Sifrei Devarim 323:10
@@ -49443,11 +49427,11 @@ Another word:
 4. R. Nehemiah applies the verse to the nations of the world.
 **You are, indeed, of the *vine of Sodom*!**
 **and certainly of the *planting of Gemorah*!**
-**You are disciples of the Primeval Serpent,**¹⁶⁰; cf. *‘adam har’ishon.* “the Primordial Adam”
+**You are disciples of the Primeval Serpent,**¹⁶⁰
 **who deceived Adam and Eve.**
 
 footnotes:
-¹⁶⁰ Heb: nakhash haqadmoni
+¹⁶⁰ Heb: nakhash haqadmoni; cf. ‘adam har’ishon. “the Primordial Adam”
 
 
 ###### Sifrei Devarim 323:13
@@ -49481,7 +49465,7 @@ footnotes:
 
 
 **Pisqa’ 324**¹⁶¹
-1. “Is *it*¹⁶² not, indeed, *stored up*¹⁶³ root, *k-m-s.* The stored up wine is in apposition to its rich “mixture” (*mal’ei mesech*), as is the verbal root of *mesech, m-s-k* (“to mix”) in apposition to *k-m-s.* with me?” (Dt. 32:34)—
+1. “Is *it*¹⁶² not, indeed, *stored up*¹⁶³ with me?” (Dt. 32:34)—
 R. Eliezer b. R. Yose the Galilean, says:
 The *cup*, [formerly] *filled* with wine, is now *lacking*—
 is it possible to say that it *lost its flavor*?
@@ -49536,7 +49520,7 @@ so, too, as retribution ceases to be exacted from Israel,
 footnotes:
 ¹⁶¹ H:336-337; JN2:365-367.
 ¹⁶² The subject is the bitter wine of Dt. 32:32-34.
-¹⁶³ Heb: kamus;
+¹⁶³ Heb: kamus; root, k-m-s. The stored up wine is in apposition to its rich “mixture” (mal’ei mesech), as is the verbal root of mesech, m-s-k (“to mix”) in apposition to k-m-s.
 
 
 ###### Sifrei Devarim 324:2
@@ -49631,7 +49615,7 @@ footnotes:
 
 
 Another word:
-“Vengeance is Mine! And I will pay (*‘ashalem*)!”¹⁶⁶ (“to pay, make whole, restore”), is threaded in various constructions throughout this discourse, providing an overarching theme of restitution of good and evil. Cf. *Pisqa’* 336.3
+“Vengeance is Mine! And I will pay (*‘ashalem*)!”¹⁶⁶
 is *not* written here.
 Rather—what is written?
 “Vengeance is Mine! And restitution (*shilem*)!” (Dt. 32:35)—
@@ -49644,7 +49628,7 @@ And, similarly, He states:
 double for their iniquity and their sin” (Jer. 16:18).
 
 footnotes:
-¹⁶⁶ The root, sh-l-m
+¹⁶⁶ The root, sh-l-m (“to pay, make whole, restore”), is threaded in various constructions throughout this discourse, providing an overarching theme of restitution of good and evil. Cf. Pisqa’ 336.3
 
 
 ###### Sifrei Devarim 325:3
@@ -49745,10 +49729,10 @@ footnotes:
 
 2. “When He sees that their *hand has failed*” (Dt. 32:36)—
 when He sees their *annihilation*,
-and the *captivity* to which they *are all* carried.¹⁷⁰); “annihilation” (*keliah*), and “all of them” (*kulam*).
+and the *captivity* to which they *are all* carried.¹⁷⁰
 
 footnotes:
-¹⁷⁰ Complex verbal resonances govern the construction of this exegesis: “their hand has failed” (ki ‘azlat yad
+¹⁷⁰ Complex verbal resonances govern the construction of this exegesis: “their hand has failed” (ki ‘azlat yad); “annihilation” (keliah), and “all of them” (kulam).
 
 
 ###### Sifrei Devarim 326:3
@@ -49868,10 +49852,10 @@ footnotes:
 R. Judah says:
 In the future, Israel is destined to
 ask the nations of the world:
-What happened to your *Consuls and Generals*?¹⁷² 317.4.
+What happened to your *Consuls and Generals*?¹⁷²
 
 footnotes:
-¹⁷² Cf. Pisqa’
+¹⁷² Cf. Pisqa’ 317.4.
 
 
 
@@ -49908,7 +49892,7 @@ footnotes:
 “Let them arise and help *you* help *yourselves* (*ya`azeru ‘etkhem*)”
 is not written:
 Rather, what is written?
-“Let *Him* . . . help you (*ya`azerchem*)¹⁷⁴ permitting the possibility of reading the verb in the singular, as in my transliteration from the Hebrew.—
+“Let *Him* . . . help you (*ya`azerchem*)¹⁷⁴—
 [since you have abandoned the Holy One,
 you can expect no help from Him].
 **R. Nehemiah says:**
@@ -49923,7 +49907,7 @@ you can expect no help from Him].
 **let Him file an objection!**¹⁷⁵
 
 footnotes:
-¹⁷⁴ MT’s consonantal text omits the waw,
+¹⁷⁴ MT’s consonantal text omits the waw, permitting the possibility of reading the verb in the singular, as in my transliteration from the Hebrew.
 ¹⁷⁵ Cf. ARNB.7.
 
 
@@ -49944,11 +49928,11 @@ and offer Libation-offerings along with it,
 according to what is stated:
 “One sheep shall you prepare for the morning
 and the second prepare for the evening . . . and its Libation-offering” (Nu. 28:4-7)—
-[and eat the fat covering their innards]!¹⁷⁷ to be eaten, but must be immolated on the altar. So perhaps Moses’s deception lies in misinforming about the disposition of the proscribed fats. Hammer surmises: “probably, Titus implied . . . Moses and Aaron ate the sacrifices they commanded and thus deceived the people.’ (H:503, *Pisqa’* 328, n.6).
+[and eat the fat covering their innards]!¹⁷⁷
 
 footnotes:
 ¹⁷⁶ The speaker’s identity is unclear. I follow H:339 and JN2:373 identifying Titus.
-¹⁷⁷ The point is obscure, and my speculative solution is one of many. Instructions for the Holocaust-offering at Lv. 1:8-9 are clear that the fats surrounding the innards are not
+¹⁷⁷ The point is obscure, and my speculative solution is one of many. Instructions for the Holocaust-offering at Lv. 1:8-9 are clear that the fats surrounding the innards are not to be eaten, but must be immolated on the altar. So perhaps Moses’s deception lies in misinforming about the disposition of the proscribed fats. Hammer surmises: “probably, Titus implied . . . Moses and Aaron ate the sacrifices they commanded and thus deceived the people.’ (H:503, Pisqa’ 328, n.6).
 
 
 ###### Sifrei Devarim 328:4
@@ -49984,7 +49968,7 @@ He takes immediate retribution.
 **there are *two* authorities in Heaven,**
 **you may respond to them as follows—**
 **but hasn’t it already been written:**
-**“And there is *no God beside Me*—*I* kill and give life” (Dt. 32:39)?**¹⁷⁹ 4.
+**“And there is *no God beside Me*—*I* kill and give life” (Dt. 32:39)?**¹⁷⁹
 Or, [for the sake of argument,]
 can we stipulate that
 He has no power *to kill* or *give life*,
@@ -49998,7 +49982,7 @@ and beside me there is *no God*!” (Is. 44:6)
 
 footnotes:
 ¹⁷⁸ H:340; JN2:379.
-¹⁷⁹ Cf. Mechilta Ishmael, shirah,
+¹⁷⁹ Cf. Mechilta Ishmael, shirah, 4.
 
 
 ###### Sifrei Devarim 329:2
@@ -50110,7 +50094,7 @@ footnotes:
 The nature of flesh and blood is so unlike
 the nature of the Blessed Holy One!
 As for the nature of flesh and blood:
-A governor¹⁸² 317.4. who begins to administer a province —
+A governor¹⁸² who begins to administer a province —
 if he can retaliate against
 his predecessor immediately,
 [to establish his authority,]
@@ -50125,7 +50109,7 @@ And if He doesn’t exact retribution [from the dead] in *this* eon,
 He exacts it in the *coming* eon!
 
 footnotes:
-¹⁸² Cf. Pisqa’
+¹⁸² Cf. Pisqa’ 317.4.
 
 
 
@@ -50140,15 +50124,15 @@ footnotes:
 
 
 **Pisqa’ 331**¹⁸³
-1. **“When I sharpen it, My sword *gleams*”**¹⁸⁴ as a verb (“gleam”) and as a noun (“lightening) is foundational to this pun. **(Dt. 32:41)—**
+1. **“When I sharpen it, My sword *gleams*”**¹⁸⁴ **(Dt. 32:41)—**
 **when retribution proceeds from Me, it is swift as *lightning*!**
 **Despite this:**
-**“Yet my hand grasps justice” (Dt. 32:41).**¹⁸⁵ 4.
+**“Yet my hand grasps justice” (Dt. 32:41).**¹⁸⁵
 
 footnotes:
 ¹⁸³ H:341;JN2:378
-¹⁸⁴ baraq
-¹⁸⁵ Cf. Mechilta Ishmael, shirah,
+¹⁸⁴ baraq as a verb (“gleam”) and as a noun (“lightening) is foundational to this pun.
+¹⁸⁵ Cf. Mechilta Ishmael, shirah, 4.
 
 
 ###### Sifrei Devarim 331:2
@@ -50178,12 +50162,12 @@ footnotes:
 
 2. Another word:
 **“I will return vengeance to My *tormentors*” (Dt. 32:41)—**
-**this refers to the Samaritans,**¹⁸⁷ A second-temple religious-ethnic community, based in Samaria, with a long history of conflict with Judean-rabbinic Jews, who regarded them as practicing a debased form of quasi-Judaism (e.g., B. Qiddushin 75b). The first-century CE incorporation of Samaritan territories into the Roman province of Judea, exacerbated tensions between Judeans and Samaritans, which are reflected in rabbinic traditions such as the present one, as well as the gospel tradition (e.g., Luke 10:25-37).
+**this refers to the Samaritans,**¹⁸⁷
 **As it is said:**
 **“And the tormentors of Judah and Benjamin heard” (Ezra. 4:1).**
 
 footnotes:
-¹⁸⁷ Heb: kutim.
+¹⁸⁷ Heb: kutim. A second-temple religious-ethnic community, based in Samaria, with a long history of conflict with Judean-rabbinic Jews, who regarded them as practicing a debased form of quasi-Judaism (e.g., B. Qiddushin 75b). The first-century CE incorporation of Samaritan territories into the Roman province of Judea, exacerbated tensions between Judeans and Samaritans, which are reflected in rabbinic traditions such as the present one, as well as the gospel tradition (e.g., Luke 10:25-37).
 
 
 ###### Sifrei Devarim 331:4
@@ -50218,7 +50202,7 @@ footnotes:
 
 
 **Pisqa’ 332**¹⁸⁹
-1. “I’ll *intoxicate* (*‘ashkir*)¹⁹⁰ “to intoxicate”) underlies the key verbs. my arrows with *blood*” (Dt. 32:42)—
+1. “I’ll *intoxicate* (*‘ashkir*)¹⁹⁰ my arrows with *blood*” (Dt. 32:42)—
 Now, is it really possible
 for arrows to become *drunk* (*yishtakru*) from *blood*?
 Rather, the point is:
@@ -50228,7 +50212,7 @@ with what my arrows accomplish
 
 footnotes:
 ¹⁸⁹ H:341-342; JN2:379-380.
-¹⁹⁰ The root, sh-k-r (
+¹⁹⁰ The root, sh-k-r ( “to intoxicate”) underlies the key verbs.
 
 
 ###### Sifrei Devarim 332:2
@@ -50239,7 +50223,7 @@ footnotes:
 **וְחַרְבִּי תֹּאכַל בָּשָׂר**, וְכִי אִפְשָׁר לְחֶרֶב שֶׁתֹּאכַל בָּשָׂר? אֶלָּא הֲרֵינִי מַאֲכִיל אֲחֵרִים מִמַּה שֶׁחַרְבִּי עוֹשָׂה. וְכֵן הוּא אוֹמֵר (יחזקאל לט יז): ״וְאַתָּה בֶן אָדָם אֱמֹר לְצִפּוֹר כָּל כָּנָף״, וְאוֹמֵר: ״וַאֲכַלְתֶּם חֵלֶב לְשָׂבְעָה וּשְׁתִיתֶם דָּם״, וְאוֹמֵר: ״בְּשַׂר גִּבּוֹרִים תֹּאכֵלוּ״, וְאוֹמֵר: ״וּשְׂבַעְתֶּם עַל שֻׁלְחָנִי סוּס וָרָכֶב״, וְאוֹמֵר (ישעיה לד ו): ״חֶרֶב לַה׳ מָלְאָה דָם הֻדַּשְׁנָה מֵחֵלֶב״, מִפְּנֵי מָה? ״כִּי זֶבַח לַה׳ בְּבָצְרָה וְטֶבַח גָּדוֹל בְּאֶרֶץ אֱדוֹם״.
 
 
-“While my sword *consumes* (*t’ochal*)¹⁹¹ (“to eat”). flesh” (Dt. 32:42)—
+“While my sword *consumes* (*t’ochal*)¹⁹¹ flesh” (Dt. 32:42)—
 Now, is it really possible
 for a *sword* to eat (*t’ochal*) *flesh*?
 Rather, the point is:
@@ -50253,17 +50237,17 @@ from what my sword accomplishes!2. **And so, continuing [this theme,] He states:
 **“The *flesh* of the valiant *shall you eat* . . .” (Ezek. 39:18),**
 **And, furthermore:**
 **“*Fill up* at my table, you horses, charioteers,**
-**champions, and every sort of warrior . . .” (Ezek. 39:20).**¹⁹²12.
+**champions, and every sort of warrior . . .” (Ezek. 39:20).**¹⁹²
 And, similarly:
 “The sword of HASHEM is full of *blood*, slick from *fat*” (Is. 34:6)—
 Now, why is this?
 “For a sacrificial *feast* (*zevakh*) to HASHEM is offered in Botzra,
-And a great *slaughter* (*tevakh*)¹⁹³ and *tevakh*. in the land of Edom” (Is. 34:6)
+And a great *slaughter* (*tevakh*)¹⁹³ in the land of Edom” (Is. 34:6)
 
 footnotes:
-¹⁹¹ The root in question is ‘-k-l
-¹⁹² Cf. Mechilta Ishmael, paskha’,
-¹⁹³ The midrashist takes advantage of the biblical assonance of zevakh
+¹⁹¹ The root in question is ‘-k-l (“to eat”).
+¹⁹² Cf. Mechilta Ishmael, paskha’,12.
+¹⁹³ The midrashist takes advantage of the biblical assonance of zevakh and tevakh.
 
 
 ###### Sifrei Devarim 332:3
@@ -50348,11 +50332,11 @@ Because he was the first to subjugate Israel.
 ***the nations* of the world will be *agitated*.**
 **And this would not be the first time!**
 **As the verse implies:**
-**“The nations heard and were *agitated,* as terror gripped the dwellers of Paleshet” (Ex. 15:14).**¹⁹⁵ 9.
+**“The nations heard and were *agitated,* as terror gripped the dwellers of Paleshet” (Ex. 15:14).**¹⁹⁵
 
 footnotes:
 ¹⁹⁴ H:342-343; JN2:381-383.
-¹⁹⁵ Cf. Mechilta Ishmael, shirah,
+¹⁹⁵ Cf. Mechilta Ishmael, shirah, 9.
 
 
 ###### Sifrei Devarim 333:2
@@ -50511,12 +50495,12 @@ And it’s impossible to say that
 “Moses went” because it is already stated:
 “Then Moses came.”
 On this basis, you can teach:
-Moses’ successor¹⁹⁷. Cf. *Pisqa’* 27.6. Basser, p. 156, renders the Hebrew calque as *diatikos*, without translation, citing the author of an anonymous medieval commentary, who explains the term as “an appointed time to depart from the world (p. 181).” But see F:384, n.3. *came*,
+Moses’ successor¹⁹⁷ *came*,
 and his authority was given over to another.
 
 footnotes:
 ¹⁹⁶ H:343-344; JN2:384-385.
-¹⁹⁷ Greek: diodoxos
+¹⁹⁷ Greek: diodoxos. Cf. Pisqa’ 27.6. Basser, p. 156, renders the Hebrew calque as diatikos, without translation, citing the author of an anonymous medieval commentary, who explains the term as “an appointed time to depart from the world (p. 181).” But see F:384, n.3.
 
 
 ###### Sifrei Devarim 334:2
@@ -50625,7 +50609,7 @@ entered to study before him.
 He said to them:
 Draw near!
 You’ve earned my gratitude for *fulfilling the Torah* after *me*,
-just as you will be grateful to *your* disciples²⁰¹ 34:4 for the equivalence of “sons” and “disciples.” for fulfilling the Torah after *you*!
+just as you will be grateful to *your* disciples²⁰¹ for fulfilling the Torah after *you*!
 Were Moses not a great [teacher],
 and had others not received the Torah from him,
 it would have had no impact.
@@ -50635,7 +50619,7 @@ This is why it is stated:
 
 footnotes:
 ²⁰⁰ The modern city, Latakia, is like its Roman-era namesake, a major port on the Syrian coast. Rabbis are often depicted as departing by ship for Laodokia to raise funds for Jews in the Land.
-²⁰¹ Heb: literally, “sons.” Cf. Pisqa’
+²⁰¹ Heb: literally, “sons.” Cf. Pisqa’ 34:4 for the equivalence of “sons” and “disciples.”
 
 
 
@@ -50650,8 +50634,8 @@ footnotes:
 
 
 **Pisqa’ 336**²⁰²
-1. “Indeed, this is no *empty matter* ²⁰³ i.e., “a vain or meaningless thing, a pursuit yielding no knowledge.” for you” (Dt. 32:47)—
-you find no *shallowness*²⁰⁴ as a character trait, “ignorant” (Jastrow, p. 1477). in the Torah which,
+1. “Indeed, this is no *empty matter* ²⁰³ for you” (Dt. 32:47)—
+you find no *shallowness*²⁰⁴ in the Torah which,
 if you delve deeply into it,
 **will not yield its rewards in this eon,**
 **while the principal accumulates**
@@ -50666,7 +50650,7 @@ If I’m unworthy of being his wife,
 then I will be his concubine.2. Now, what’s this [concern for Timna] all about?
 To inform you that Father Abraham
 was so beloved that there were those
-who *rejected* ²⁰⁶literally, “do not want.” In apposition to: *ratzim, “*run toward.”kingship and lordship,
+who *rejected* ²⁰⁶kingship and lordship,
 *running* instead to cling to him.
 Now, isn’t this a matter of logic?
 Just as Esau, who had to his credit
@@ -50678,16 +50662,16 @@ all the more so were they likely
 to *run* to cling to Righteous Jacob,
 who had fulfilled the entire Torah!
 As it is said:
-“And Jacob was a *perfected man*,²⁰⁷ 312.1 dwelling in *shelters*”²⁰⁸). “Shelters” better conveys the common midrashic theme that Jacob’s *tent* was his place of Torah-study. (Gn. 25:27).
+“And Jacob was a *perfected man*,²⁰⁷ dwelling in *shelters*”²⁰⁸ (Gn. 25:27).
 
 footnotes:
 ²⁰² H:346; JN2:388-389.
-²⁰³ Heb: davar reiq;
-²⁰⁴ Heb: reiqam;
+²⁰³ Heb: davar reiq; i.e., “a vain or meaningless thing, a pursuit yielding no knowledge.”
+²⁰⁴ Heb: reiqam; as a character trait, “ignorant” (Jastrow, p. 1477).
 ²⁰⁵ Cf. M.Peah1:1; T.Peah1:1-2. See also the version cited at 336.3.
-²⁰⁶ Heb: lo’ rotzim;
-²⁰⁷ “Perfected” by study of Torah and observance of commandments. Cf. Pisqa’
-²⁰⁸ Literally, “in tents” (‘ohalim
+²⁰⁶ Heb: lo’ rotzim;literally, “do not want.” In apposition to: ratzim, “run toward.”
+²⁰⁷ “Perfected” by study of Torah and observance of commandments. Cf. Pisqa’ 312.1
+²⁰⁸ Literally, “in tents” (‘ohalim). “Shelters” better conveys the common midrashic theme that Jacob’s tent was his place of Torah-study.
 
 
 ###### Sifrei Devarim 336:2
@@ -50714,7 +50698,7 @@ It is written:
 but the offspring you may take for yourself,
 so that it may go well with you,
 and so that you *extend your days*” (Dt. 22:7).
-Regarding the **“bringing of *peace* (*shalom*)**²¹⁰ 325.1 for another word-play involving the root, *sh-l-m.* **[between a person and his companion,]”**
+Regarding the **“bringing of *peace* (*shalom*)**²¹⁰ **[between a person and his companion,]”**
 it is written:
 “And My covenant of *peace* shall not waver . . .
 May all your children be disciples of HASHEM,
@@ -50722,7 +50706,7 @@ and may the *wholeness* (*shalom*) of your children *be ample* (Is. 54:10-13).
 
 footnotes:
 ²⁰⁹ Cf. M. Peah 1:1, T. Peah 1:1, as well as the citation at 336.1.The remaining citations in bold-face in 336.3 are fragments of two lists forming the opening pericope of M. Peah 1:1. In Sifre, they have been woven into a companion to the Mishnah, supplying biblical citations as well as an addition (“sending off the nester”) to the mishnaic list of actions rewarded by long life.
-²¹⁰ See Pisqa’
+²¹⁰ See Pisqa’ 325.1 for another word-play involving the root, sh-l-m.
 
 
 
@@ -50740,7 +50724,7 @@ footnotes:
 1. “And HASHEM spoke to Moses *in the very midst of the day*” (Dt. 32:48)—
 *In the very midst of the day*
 is stated in three contexts
-The first concerns Noah.²¹², Noah, and Shem, Ham, and Japhet—Noah’s sons—and Noah’s wife, and the three wives of his sons with them, entered the ark” (Gn. 7:12-13).
+The first concerns Noah.²¹²
 There it teaches that
 Noah’s generation would swear:
 By Such-and-Such!
@@ -50782,7 +50766,7 @@ we won’t permit him to continue!
 **brought down the manna for us,**
 **caused the quail to come for us,**
 **and worked prodigious wonders for us—**
-**how can we let him leave us**?²¹³ 9:2, 339.1
+**how can we let him leave us**?²¹³
 Said the Blessed Holy One:
 Listen up!
 *At mid-day* I plan to bring him to the grotto.
@@ -50793,8 +50777,8 @@ And that’s why it is said:
 
 footnotes:
 ²¹¹ H:346;JN2:390- 391.
-²¹² The verse reads: “Now the rains came upon the earth for forty days and forty nights. In the very midst of the day
-²¹³ Cf. Pisqa’ot
+²¹² The verse reads: “Now the rains came upon the earth for forty days and forty nights. In the very midst of the day, Noah, and Shem, Ham, and Japhet—Noah’s sons—and Noah’s wife, and the three wives of his sons with them, entered the ark” (Gn. 7:12-13).
+²¹³ Cf. Pisqa’ot 9:2, 339.1
 
 
 
@@ -50824,7 +50808,7 @@ footnotes:
 **הַר הָעֲבָרִים הַזֶּה**, שֶׁנִּקְרָא אַרְבָּעָה שֵׁמוֹת: הַר הָעֲבָרִים, הַר נְבוֹ, הֹר הָהָר, רֹאשׁ הַפִּסְגָּה. וְלָמָּה קוֹרִים אוֹתוֹ הַר נְבוֹ? שֶׁנִּקְבְּרוּ בוֹ שְׁלֹשָׁה נְבִיאִים הַלָּלוּ שֶׁמֵּתוּ שֶׁלֹּא מִידֵי עֲבֵרָה, וְאֵלּוּ הֵם: מֹשֶׁה, אַהֲרֹן, וּמִרְיָם.
 
 
-2. “These heights of *Abarim*”²¹⁵) will be read as “four” *(`arba’*) in order to ground in midrashic assonance the claim that Abarim has four names. (Dt. 32:49)—
+2. “These heights of *Abarim*”²¹⁵ (Dt. 32:49)—
 The place had *four* names:
 The heights of Abarim, Mount Nebo,
 Mount Hor, and pinnacle of Pisgah.
@@ -50835,7 +50819,7 @@ And they are:
 Moses, Aaron, and Miriam.
 
 footnotes:
-²¹⁵ Abarim (ha`avarim
+²¹⁵ Abarim (ha`avarim) will be read as “four” (`arba’) in order to ground in midrashic assonance the claim that Abarim has four names.
 
 
 ###### Sifrei Devarim 338:3
@@ -50900,7 +50884,7 @@ and said:
 **split the sea for us,**
 **brought down the manna for us,**
 **caused the quail to come for us,**
-**and worked for us prodigious wonders**!²¹⁹ 337.3
+**and worked for us prodigious wonders**!²¹⁹
 Would it be better had they
 reported second-hand:
 Such-and-such was Moses;
@@ -50925,7 +50909,7 @@ As it is said:
 
 footnotes:
 ²¹⁸ H:347-348; JN2:394-395.
-²¹⁹ Cf. Pisqa’
+²¹⁹ Cf. Pisqa’ 337.3
 
 
 ###### Sifrei Devarim 339:2
@@ -51026,11 +51010,11 @@ Moses did not pass from the world
 before being bundled up in the wings of the Blessed Holy One?
 For it is stated:
 “Therefore, you will not bring *this* community into *the Land*” (Nu. 20:12)—
-[but, you shall enter “the Land” of eternal life before the people].²²⁴ 340, n.2.
+[but, you shall enter “the Land” of eternal life before the people].²²⁴
 
 footnotes:
 ²²³ Nu. 27:14; cf. Ex. 17:1-7.
-²²⁴ The implication of the verse in the present context is unclear. My own surmise, based on the common midrashic equation of “the Land” with “the coming eon” of resurrection to eternal life (e.g., M. San. 10:1), is added within brackets. Cf. H:505, Pisqa’
+²²⁴ The implication of the verse in the present context is unclear. My own surmise, based on the common midrashic equation of “the Land” with “the coming eon” of resurrection to eternal life (e.g., M. San. 10:1), is added within brackets. Cf. H:505, Pisqa’ 340, n.2.
 
 
 
@@ -51068,11 +51052,11 @@ for indeed it already says,
 **“You shall *not enter* it” (Dt. 32:52),**
 **and “You shall *not cross* through it” (Dt. 34:4)—**
 **neither as a king nor as a commoner,**
-**neither alive nor dead!**²²⁶ 2; //Sifre Nu., 135.
+**neither alive nor dead!**²²⁶
 
 footnotes:
 ²²⁵ H:348; JN2:397.
-²²⁶ Cf. Mechilta Ishmael, `amaleq,
+²²⁶ Cf. Mechilta Ishmael, `amaleq, 2; //Sifre Nu., 135.
 
 
 
@@ -51088,7 +51072,7 @@ footnotes:
 
 **Pisqa’ 342**¹
 1. “And *this* is the *blessing* that Moses . . . *bestowed* . . . before his death” (Dt. 33:1).
-Insofar as Moses at first spoke to Israel with harsh words,² cf. 342.6 below, and the synonymous *divrei tochakhah.*
+Insofar as Moses at first spoke to Israel with harsh words,²
 [as it is said:],
 ““Sucked dry by famine, ravaging plague” (Dt. 32:24);
 “Outside, the sword orphans its victims” (Dt. 32:25);
@@ -51100,7 +51084,7 @@ he then went and spoke comforting words to them,
 
 footnotes:
 ¹ H:349-351; JN2:401-404
-² Heb: devarim qashim;
+² Heb: devarim qashim; cf. 342.6 below, and the synonymous divrei tochakhah.
 
 
 ###### Sifrei Devarim 342:2
@@ -51113,7 +51097,7 @@ footnotes:
 
 And all the Prophets learned from Moses.
 For they would begin speaking to Israel with harsh words,
-and then go and speak comforting words to them.³ 342.1-10 offers a grand midrashic history of Israel’s prophets who, on the model of Moses, began their prophetic careers as rebukers and became consolers. The unit is parallel to *Pisqa* 1.2 ff. in bulk and complements it thematically, by focusing on Moses’ example of offering “harsh words” as an initial response to Israel’s sin, followed by words of comfort (*divrei nikhumim*)
+and then go and speak comforting words to them.³
 2. Now, you can’t find, among all the Prophets,
 another whose words were as harsh as Hosea’s!
 At first, he said to them:
@@ -51175,7 +51159,7 @@ But, he then went and spoke comforting words to them,
 “Then shall maidens dance gaily, young men and old alike” (Jer. 31:12-13).
 
 footnotes:
-³ Pisqa’
+³ Pisqa’ 342.1-10 offers a grand midrashic history of Israel’s prophets who, on the model of Moses, began their prophetic careers as rebukers and became consolers. The unit is parallel to Pisqa 1.2 ff. in bulk and complements it thematically, by focusing on Moses’ example of offering “harsh words” as an initial response to Israel’s sin, followed by words of comfort (divrei nikhumim)
 ⁴ “The cows of Bashan” is a satirical reference to the noble women of Samaria who, according to Amos, embody the easy sexuality attributed to Samarians in general and the Bashan in particular. Another epithet, “the bulls of Bashan,” (Ps. 22:12), reveals Bashan as a place of power and cruelty, also part of the idolatrous and licentious image of Bashan in the biblical literature.
 
 
@@ -51189,7 +51173,7 @@ footnotes:
 
 Is it possible to say that,
 after offering words of comfort to them,
-they might yet again go and speak *words of rebuke* ⁵, in context synonymous with *devarim qashim* (“harsh words”), the term preferred at 342.1-2. Cf. *Pisqa’* 1:1-2 ff.to them?
+they might yet again go and speak *words of rebuke* ⁵to them?
 The Teaching states:
 “Thus shall Babylon go under, never to rise again,
 because of the disaster that I will bring upon her . . .
@@ -51200,7 +51184,7 @@ after offering words of comfort to them,
 words of rebuke to them!
 
 footnotes:
-⁵ Heb: divrei tochakhah
+⁵ Heb: divrei tochakhah, in context synonymous with devarim qashim (“harsh words”), the term preferred at 342.1-2. Cf. Pisqa’ 1:1-2 ff.
 
 
 ###### Sifrei Devarim 342:4
@@ -51404,17 +51388,17 @@ enacted by the early Prophets, for Israel’s daily use in prayer,
 only address Israel’s needs after the first [benediction] opens
 with praises of the All-Present!
 “The great God, Valiant One and Awesome—
-You are Holy, and Your Name is Awe-inspiring!”⁸ in the opening section of the eighteen benedictions labeled “the Patriarchs.”
+You are Holy, and Your Name is Awe-inspiring!”⁸
 And afterward:
 “Who releases the imprisoned . . .”
 and afterward:
-“Who heals the sick.”⁹ section, “the Powers”, these benedictions appear in reverse order. Cf. F:395, ns.1, 5.
+“Who heals the sick.”⁹
 And, finally, [returning to praise]:
 “We give thanks to you!”¹⁰
 
 footnotes:
-⁸ The text approximates that found in the traditional text of the siddur
-⁹ In most extant texts of the siddur
+⁸ The text approximates that found in the traditional text of the siddur in the opening section of the eighteen benedictions labeled “the Patriarchs.”
+⁹ In most extant texts of the siddur section, “the Powers”, these benedictions appear in reverse order. Cf. F:395, ns.1, 5.
 ¹⁰ The citation is from the penultimate benediction, “the Thanksgiving.”
 
 
@@ -51454,19 +51438,19 @@ He didn’t speak to them in only one language.
 Rather, [He spoke] in four languages,
 As it is said:
 “HASHEM has come from *Sinai*” (Dt. 33:2)—
-that is, the *Hebrew* language.¹¹ The Torah, given at Sinai, must have been given in Hebrew.
+that is, the *Hebrew* language.¹¹
 “He arose to them from *Se`ir*” (Dt. 33:2)—
-that is, the *Roman* language.¹² Se`ir is Edom, ancestral nation of the Romans. So the language of revelation to Rome must have been Latin.
+that is, the *Roman* language.¹²
 “He appeared from the hills of *Paran*” (Dt. 33:2)—
-that is, the *Arabian* language.¹³ Biblical Paran was in the northwest of the Sinai peninsula. In the midst of a “wasteland,” it may have drawn associations with residents of Arabia, thus, by deduction, the language of Paran is Arabic.
+that is, the *Arabian* language.¹³
 “He came (*‘atah*) from *Ribeboth-kodesh*” (Dt. 33:2)—
-that is, the *Aramaic* language.¹⁴ The word, *‘atah* has an Aramaic root (*‘-t-‘),* which helps explain the claim that the language of Ribeboth-Kodesh was Aramaic.
+that is, the *Aramaic* language.¹⁴
 
 footnotes:
-¹¹ Heb: `ivri.
-¹² Heb: romi.
-¹³ Heb: `aravi.
-¹⁴ Heb: ‘arami.
+¹¹ Heb: `ivri. The Torah, given at Sinai, must have been given in Hebrew.
+¹² Heb: romi. Se`ir is Edom, ancestral nation of the Romans. So the language of revelation to Rome must have been Latin.
+¹³ Heb: `aravi. Biblical Paran was in the northwest of the Sinai peninsula. In the midst of a “wasteland,” it may have drawn associations with residents of Arabia, thus, by deduction, the language of Paran is Arabic.
+¹⁴ Heb: ‘arami. The word, ‘atah has an Aramaic root (‘-t-‘), which helps explain the claim that the language of Ribeboth-Kodesh was Aramaic.
 
 
 ###### Sifrei Devarim 343:6
@@ -51495,7 +51479,7 @@ footnotes:
 **And:**
 **“By your *sword* shall you live” (Gn. 27:40).**
 **He approached**
-**the descendants of Ammon and Moab**¹⁵ 249 on the unassimilable character of the Ammonites and Moabites.**, asking of them:**
+**the descendants of Ammon and Moab**¹⁵**, asking of them:**
 **Will you accept the Torah?**
 **They asked: What’s written in it?**
 **“Do not *defile marriage*” (Ex. 20:13).**
@@ -51530,12 +51514,12 @@ footnotes:
 **by the descendants of Noah—**
 **they were unable to observe before rejecting them.**
 **When the Blessed Holy One saw this situation,**
-**He gave them to Israel.**¹⁷ 5.
+**He gave them to Israel.**¹⁷
 3. An analogy—
 A certain fellow sent
 his ass and his dog
 to the threshing floor.
-He loaded the ass with a *letech,*¹⁸ 343, n.10, the relevant proportions are as follows: 1 *kor* =2 *letech*=30 *se’ah*.
+He loaded the ass with a *letech,*¹⁸
 but the dog he loaded with three *se’ahs.*
 The ass was able to manage,
 but the dog began to struggle.
@@ -51556,10 +51540,10 @@ Therefore it is said:
 [and offered the seven Noahide commandments to the nations].
 
 footnotes:
-¹⁵ See Pisqa’
+¹⁵ See Pisqa’ 249 on the unassimilable character of the Ammonites and Moabites.
 ¹⁶ Gn. 19:37-38 identifies these children as the ancestors of the Ammonites and Moabites
-¹⁷ Cf. Mechilta Ishmael, bakhodesh,
-¹⁸ About 5 ½ bushels (cf. Hos. 3:2). According to H:506, Pisqa’
+¹⁷ Cf. Mechilta Ishmael, bakhodesh, 5.
+¹⁸ About 5 ½ bushels (cf. Hos. 3:2). According to H:506, Pisqa’ 343, n.10, the relevant proportions are as follows: 1 kor =2 letech=30 se’ah.
 
 
 ###### Sifrei Devarim 343:7
@@ -51627,12 +51611,12 @@ In the same way,
 **I’ll give the Torah to you!**
 **Therefore it is stated:**
 **“HASHEM has come from *Sinai*,**
-**He arose to them *from Se`ir*”**²¹ **(Dt. 33:2).**²² 312.1 and 31.1-2.
+**He arose to them *from Se`ir*”**²¹ **(Dt. 33:2).**²²
 
 footnotes:
 ²⁰ Literally, “tents.;” figuratively, “shelters for Torah-study.”
 ²¹ Seir is identified with Moab and Edom in, e.g., Gn. 32:4. Thus the midrashic sense is that God gave the Torah to Israel after His departure from the Moabite descendants of Esau.
-²² Compare similar materials at Pisqa’ot
+²² Compare similar materials at Pisqa’ot 312.1 and 31.1-2.
 
 
 ###### Sifrei Devarim 343:9
@@ -51665,10 +51649,10 @@ And He says:
 **actually, *power* is equivalent to *Torah*, for it is said:**
 **“With Him is *power and wisdom*” (Job 12:16).**
 **They replied to him:**
-**If so, “HASHEM will bless His people with peace” (Ps. 29:11).**²³, 1.
+**If so, “HASHEM will bless His people with peace” (Ps. 29:11).**²³
 
 footnotes:
-²³ // Mechilta Ishmael, `amaleq
+²³ // Mechilta Ishmael, `amaleq, 1.
 
 
 ###### Sifrei Devarim 343:10
@@ -51716,12 +51700,12 @@ he displays his hidden treasures and
 everything else he possesses.
 But the One Who Spoke the World into Being, is not like this!
 Rather:
-“He came *from* the *multitudes* of Qodesh”²⁴ His plenitude of wealth.” (Dt. 33.2)—
+“He came *from* the *multitudes* of Qodesh”²⁴ (Dt. 33.2)—
 *“From* the multitudes—”
 but He doesn’t display His *entire* fortune!
 
 footnotes:
-²⁴ The midrashic inflection of the verse would be: “He disclosed only some of
+²⁴ The midrashic inflection of the verse would be: “He disclosed only some of His plenitude of wealth.”
 
 
 ###### Sifrei Devarim 343:12
@@ -51741,19 +51725,19 @@ But the One Who Spoke the World into Being,
 is not like this!
 Rather:
 **“He *came* from (*’at’a*) the multitudes of Qodesh” (Dt. 33.2)—**
-**that is, *He is singular* (*’ot hu’*)**²⁵ and *‘at’a.* **among the multitudes of Qodesh,**
+**that is, *He is singular* (*’ot hu’*)**²⁵ **among the multitudes of Qodesh,**
 **so that when He disclosed Himself at the [Reed] Sea,**
 **they immediately recognized Him,**
 **as it is said:**
 **“This is my God and I will declare His beauty,**
-**The God of my father, and I will exalt Him!” (Ex. 15:2).**²⁶ 1.
+**The God of my father, and I will exalt Him!” (Ex. 15:2).**²⁶
 6. **This is what the nations of the world would ask Israel, saying:**
 **“How is your Lover better than any other” (Song 5:9),**
 **that you are willing to be put to death for Him?**
 **as it is said:**
-**“Therefore they love You till the moment of death” (*`al hamawet*** ²⁷ “Therefore do the young women love you.”. My a-syntactic, midrashic reading attempts to render the text in line with the midrashist’s word-play, in which `*alamot* (“young women”) is re-vowelized as *`al hamawet.* See H:506, *Pisqa’* 343, ns.20-21.***;* Song 1:3)**
+**“Therefore they love You till the moment of death” (*`al hamawet*** ²⁷***;* Song 1:3)**
 **And, further:**
-**“Indeed, for Your sake are *we killed* all day long” (Ps. 44:23)H.**²⁸ 3.
+**“Indeed, for Your sake are *we killed* all day long” (Ps. 44:23)H.**²⁸
 [The nations continue:]
 You are all handsome, You are all courageous!
 Come let us mix together one [nation] and another.
@@ -51780,10 +51764,10 @@ You have no part of Him!
 He guides His flocks through the lilies” (Song 6:2-4)
 
 footnotes:
-²⁵ The foundation of the word-play is the assonance of ‘ot
-²⁶ Mechilta Ishmael, shirah,
-²⁷ The MT reads: `al ken `alamot ‘ahavucha,
-²⁸ Mechilta Ishmael, shirah,
+²⁵ The foundation of the word-play is the assonance of ‘ot and ‘at’a.
+²⁶ Mechilta Ishmael, shirah, 1.
+²⁷ The MT reads: `al ken `alamot ‘ahavucha, “Therefore do the young women love you.”. My a-syntactic, midrashic reading attempts to render the text in line with the midrashist’s word-play, in which `alamot (“young women”) is re-vowelized as `al hamawet. See H:506, Pisqa’ 343, ns.20-21.
+²⁸ Mechilta Ishmael, shirah, 3.
 
 
 ###### Sifrei Devarim 343:13
@@ -51808,10 +51792,10 @@ footnotes:
 **And His voice extended from**
 **one end of the world to the other.**
 **As it is said:**
-**“The voice of HASHEM carves out *flames of fire*” (Ps. 29:7).**²⁹ 9.
+**“The voice of HASHEM carves out *flames of fire*” (Ps. 29:7).**²⁹
 
 footnotes:
-²⁹ Cf. Mechilta Ishmael, bakhodesh,
+²⁹ Cf. Mechilta Ishmael, bakhodesh, 9.
 
 
 ###### Sifrei Devarim 343:14
@@ -51839,7 +51823,7 @@ so, too, words of Torah [bring] *life* to the world.
 **[for punishment in Gehenna],**
 **so, too, words of Torah can be used**
 **in this eon [for good] and in the coming eon**
-**[to punish the Wicked].**³¹.4.
+**[to punish the Wicked].**³¹
 Just as with fire,
 the careless can leave a scar on his body,
 so, too, with words of Torah,
@@ -51852,7 +51836,7 @@ and, in the street, by their cloaks.
 
 footnotes:
 ³⁰ Cf. T.Hag. 2:6, ARNA.28.
-³¹ Cf. Mechilta Ishmael., bakhodesh,
+³¹ Cf. Mechilta Ishmael., bakhodesh,.4.
 
 
 ###### Sifrei Devarim 343:15
@@ -51884,11 +51868,11 @@ no one would be able to bear it
 1. **“He indeed loves the *peoples*” (Dt. 33:3)—**
 **this teaches that the All-Present**
 **loved Israel in a way different**
-**from any other nation or kingdom.**³³ 97.1.
+**from any other nation or kingdom.**³³
 
 footnotes:
 ³² H:356-357; JN2:413-415.
-³³ Cf. Pisqa’
+³³ Cf. Pisqa’ 97.1.
 
 
 ###### Sifrei Devarim 344:2
@@ -51938,36 +51922,36 @@ despite being raped, despite beatings, and despite humiliation.2. **“*Bearing*
 **“He indeed *loves* the peoples” (Dt. 33:3)—**
 **this teaches that**
 **the Blessed Holy One did not share His love**
-**with the nations of the world as He shared His love with Israel.** ³⁴ 344.3.
+**with the nations of the world as He shared His love with Israel.** ³⁴
 You can be sure of this,
 for, indeed, they have taught:
 **An object stolen from a foreigner (*nochri*)—**
 **[Israel] is permitted [to benefit from it].**
 **But an object stolen from Israel—**
-**[Israel] is forbidden [to benefit from it]**.³⁵ 16.2-3, where R. Ishmael’s version of this opinion is rejected in the name of Rabban Shimon b. Gamliel, in favor of a single standard of justice for all thefts.
+**[Israel] is forbidden [to benefit from it]**.³⁵
 Now, one time,
 the Imperium sent two investigators, instructing them:
 Disguise yourselves as Jews,
 and determine what their Torah is about.
-They went to the Ushan academy of Rabban Gamliel.³⁶ 344, n. 3.
+They went to the Ushan academy of Rabban Gamliel.³⁶
 They declaimed Scriptures (*miqra’*),
 recited the oral-performative tradition (*mishnah*),
-and mastered hermeneutics (*midrash*), law (*halakhah*) and lore (*haggadot*).³⁷ 306.16 + 18, and 317.4.
+and mastered hermeneutics (*midrash*), law (*halakhah*) and lore (*haggadot*).³⁷
 When they were about to depart, they said to [the sages]:
 This Torah of yours is lovely and praiseworthy,
 except for a single thing that you teach:
 **An object stolen from a gentile (*goy*) —**
 **[Israel] is permitted [to benefit from it].**
 **But an object stolen from Israel—**
-**[Israel] is forbidden [to benefit from it].**³⁸ 16.2-3 and H:397, *Pisqa’* 16, ns. 6-7.
+**[Israel] is forbidden [to benefit from it].**³⁸
 But we will not inform the Imperium about this!
 
 footnotes:
-³⁴ Repeated in a similar exegesis at Pisqa’
-³⁵ I take the case to concern a gentile’s theft of an object from another gentile. For more on this theme, see Pisqa’
-³⁶ Some commentaries emend as follows: “the Yavnean academy of Rabban Shimon b. Gamliel.” Others prefer: “the Ushan academy of Rabban Shimon b. Gamliel.” The confusion here, as elsewhere, results from the confusion in mss between the Yavnean figures, Rabban Shimon b, Gamliel I and Rabban Gamliel II, and the Ushan figure, Rabban Shimon b. Gamliel II. Cf. M. Avot 16-18 and H:507, Pisqa’
-³⁷ This is a standard list of the topics of the rabbinic curriculum. With certain substitutions or additions, it is common in tannaitic compilations, in which scriptural terms are resignified in terms of the rabbinic intellectual lexicon. For Sifre alone, cf. Pisqa’ot
-³⁸ Cf. Pisqa’
+³⁴ Repeated in a similar exegesis at Pisqa’ 344.3.
+³⁵ I take the case to concern a gentile’s theft of an object from another gentile. For more on this theme, see Pisqa’ 16.2-3, where R. Ishmael’s version of this opinion is rejected in the name of Rabban Shimon b. Gamliel, in favor of a single standard of justice for all thefts.
+³⁶ Some commentaries emend as follows: “the Yavnean academy of Rabban Shimon b. Gamliel.” Others prefer: “the Ushan academy of Rabban Shimon b. Gamliel.” The confusion here, as elsewhere, results from the confusion in mss between the Yavnean figures, Rabban Shimon b, Gamliel I and Rabban Gamliel II, and the Ushan figure, Rabban Shimon b. Gamliel II. Cf. M. Avot 16-18 and H:507, Pisqa’ 344, n. 3.
+³⁷ This is a standard list of the topics of the rabbinic curriculum. With certain substitutions or additions, it is common in tannaitic compilations, in which scriptural terms are resignified in terms of the rabbinic intellectual lexicon. For Sifre alone, cf. Pisqa’ot 306.16 + 18, and 317.4.
+³⁸ Cf. Pisqa’ 16.2-3 and H:397, Pisqa’ 16, ns. 6-7.
 
 
 ###### Sifrei Devarim 344:5
@@ -52015,7 +51999,7 @@ Another word:
 **“He indeed *loves the people*s” (Dt. 33:3)—**
 **this teaches that**
 **the Blessed Holy One loved Israel**
-**in a way different from any other nation or kingdom.** ³⁹ 344.2 above.
+**in a way different from any other nation or kingdom.** ³⁹
 4. **“All its *consecrated ones* are in Your hands” (Dt. 33:3)—**
 **these are the souls of the Righteous, which are deposited in a treasury,**
 **as it is said:**
@@ -52024,15 +52008,15 @@ Another word:
 **with HASHEM your God” (1Sam. 25:29).**⁴⁰
 **“And they followed in Your *footsteps*” (Dt. 33:3)—**
 **even though [at each Utterance]**
-**they recoiled twelve *mil* backwards, and twelve *mil* forwards.**⁴¹ 313.3.
+**they recoiled twelve *mil* backwards, and twelve *mil* forwards.**⁴¹
 “Bearing Your *words*” (Dt. 33:3)—
 They accepted them upon themselves, saying:
 “All that HASHEM has spoken, we will obediently perform” (Ex. 24:7).
 
 footnotes:
-³⁹ //Pisqa’
+³⁹ //Pisqa’ 344.2 above.
 ⁴⁰ //Sifre Nu., 139; cf. SZ:12.
-⁴¹ Cf. Pisqa’
+⁴¹ Cf. Pisqa’ 313.3.
 
 
 
@@ -52160,7 +52144,7 @@ as it is said:
 “Then HASHEM spoke to Moses:
 Take all *the leaders of the people* and impale them in broad daylight” (Nu. 25:4).
 Another word:
-When the Patriarch⁴⁵ In biblical Hebrew, the title, *nasi’,* can refer to a tribal chief (e.g., Lv. 4:20-26; Num. 7:2 ff.) or to an office equivalent to king (*melekh),*as in Ezek. 45:7-12). In rabbinic literature, the term generally refers to the Roman appointed “Patriarch,” as in R. Judah the *Nasi’*. convenes the elders in judgment
+When the Patriarch⁴⁵ convenes the elders in judgment
 in the convocation here below,
 His great Name is praised on high,
 As it is said:
@@ -52175,7 +52159,7 @@ As it is said:
 footnotes:
 ⁴³ H:358-359; JN2:418-419.
 ⁴⁴ In the context of the verse, the pronoun seems to refer to God, as in JPS. The rabbinic reading supports this rendering.
-⁴⁵ Heb: nasi’.
+⁴⁵ Heb: nasi’. In biblical Hebrew, the title, nasi’, can refer to a tribal chief (e.g., Lv. 4:20-26; Num. 7:2 ff.) or to an office equivalent to king (melekh),as in Ezek. 45:7-12). In rabbinic literature, the term generally refers to the Roman appointed “Patriarch,” as in R. Judah the Nasi’.
 
 
 ###### Sifrei Devarim 346:2
@@ -52205,13 +52189,13 @@ So, too, Israel:
 **“He builds his upper room in the Heavens” (Amos 9:6);**
 **yet, when they do not perform the will of the All-Present**
 **—so to speak—**
-**“His band is bound to (*yesadah*)**⁴⁷ bears the sense of “foundation.” In the midrashic exploration of Amos 9:6, here and above, the root does double-duty, bearing a negative connotation of “earth-bound” as well as a positive connotation of “well-grounded.” **the Earth” (Am. 9:6).**⁴⁸ 346.2 above.
+**“His band is bound to (*yesadah*)**⁴⁷ **the Earth” (Am. 9:6).**⁴⁸
 3. And, similarly, He says:
 “This is my God and I will *declare* His *beauty* (*‘aneweihu*)” (Ex. 15:2)—
-**that is, when I [sincerely] acknowledge Him, so to speak, He is lovely (*na’eh*).**⁴⁹ (*n-‘-h;* “beauty”) and ‘*aneweihu* (*n-w-h:* “to dwell”) share assonance, but not a common root meaning. The midrashic reading here, which the translation attempts to convey, seems to incorporate *‘aneweihu* into the semantic field of *n-‘-h.*
+**that is, when I [sincerely] acknowledge Him, so to speak, He is lovely (*na’eh*).**⁴⁹
 **But when I do not acknowledge Him**
 **—so to speak—**
-**He is lovely in name only**.⁵⁰, 3.
+**He is lovely in name only**.⁵⁰
 And, similarly:
 “Upon the Name of HASHEM do *I call*” (Dt. 32:3)
 When *I call* upon His Name, He is great;
@@ -52236,10 +52220,10 @@ And here, too, you can say:
 
 footnotes:
 ⁴⁶ // M. Avot 3:6.
-⁴⁷ The root, y-s-d
-⁴⁸ Cf. Avot 3:6 and Pisqa’
-⁴⁹ Na’eh
-⁵⁰ //Mechilta Ishmael, shirah
+⁴⁷ The root, y-s-d bears the sense of “foundation.” In the midrashic exploration of Amos 9:6, here and above, the root does double-duty, bearing a negative connotation of “earth-bound” as well as a positive connotation of “well-grounded.”
+⁴⁸ Cf. Avot 3:6 and Pisqa’ 346.2 above.
+⁴⁹ Na’eh (n-‘-h; “beauty”) and ‘aneweihu (n-w-h: “to dwell”) share assonance, but not a common root meaning. The midrashic reading here, which the translation attempts to convey, seems to incorporate ‘aneweihu into the semantic field of n-‘-h.
+⁵⁰ //Mechilta Ishmael, shirah, 3.
 ⁵¹ The bracketed phrase is scribally-abbreviated in some versions.
 
 
@@ -52325,14 +52309,14 @@ it is said:
 “Of the mountain, opposite him as he walked” (2Sam. 16:13).
 “Solomon built the Citadel” (1Ki. 11:27)
 —and despite this—
-“He repaired the breeched wall of the city of David, his father” (1Ki. 11:27).⁵³ “The symbolism may be decoded as follows: *tzel`a (“ridge”*) also means “rib”, and thus points towards David’s sin with Bathsheba. Despite this sin, “the mountain stood opposite him”, that is, the future deed of building the Abode on Zion cancels out David’s sin with Bathsheba. Through the merit of Solomon, who actually built the Abode, David’s sin in regard to Shimei b. Gera was eventually absolved.” Cf. H:360 and JN2:421 for alternate translations, and the texts found in RH, Pardo and TA loc. cit.
+“He repaired the breeched wall of the city of David, his father” (1Ki. 11:27).⁵³
 But sages say:
 They never exchange *merit for guilt* or *guilt for merit*.
 Rather, they reward a commandment fulfilled,
 and they punish a transgression committed.
 Now, what does the Teaching say?
 “Long live Reuben! May he not die!” (Dt. 33:6).
-Thus Reuben must have become a penitent.⁵⁴ 348.1
+Thus Reuben must have become a penitent.⁵⁴
 4. Rabban Shimon b. Gamliel says:
 Reuben was spared the consequences of *that* sin,
 and was not held responsible for the deed.
@@ -52346,8 +52330,8 @@ Now, what does the Teaching say:
 Reuben intended to rectify an insult to [Leah,] his mother.⁵⁵
 
 footnotes:
-⁵³ The text is very convoluted, the biblical citations broken up by scribal interjections (“despite this”). I have translated the text in F:405 as best I can and supply F’s summary of the commentary of A. Lichtenstein’s Zer`a Avraham:
-⁵⁴ As described at Pisqa’
+⁵³ The text is very convoluted, the biblical citations broken up by scribal interjections (“despite this”). I have translated the text in F:405 as best I can and supply F’s summary of the commentary of A. Lichtenstein’s Zer`a Avraham: “The symbolism may be decoded as follows: tzel`a (“ridge”) also means “rib”, and thus points towards David’s sin with Bathsheba. Despite this sin, “the mountain stood opposite him”, that is, the future deed of building the Abode on Zion cancels out David’s sin with Bathsheba. Through the merit of Solomon, who actually built the Abode, David’s sin in regard to Shimei b. Gera was eventually absolved.” Cf. H:360 and JN2:421 for alternate translations, and the texts found in RH, Pardo and TA loc. cit.
+⁵⁴ As described at Pisqa’ 348.1
 ⁵⁵ B. Shab.55b relates that Reuven intended only to remove his father’s bed from Bilhahs’ tent and to replace it with Leah’s.
 
 
@@ -52448,7 +52432,7 @@ saying before Him:
 **וְאֶל עַמּוֹ תְּבִיאֶנּוּ**, שֶׁיִּקָּבֵר עִם אָבוֹת בָּאָרֶץ. רַבִּי יְהוּדָה אוֹמֵר: וְכִי עַצְמוֹת יוֹסֵף בִּלְבַד הֶעֱלוּ יִשְׂרָאֵל מִמִּצְרַיִם? וַהֲלֹא כָּל שֵׁבֶט וָשֵׁבֶט הֶעֱלָה עַצְמוֹת שִׁבְטוֹ מִמִּצְרַיִם, שֶׁנֶּאֱמַר (שמות יג יט): ״וְהַעֲלִתֶם אֶת עַצְמֹתַי מִזֶּה אִתְּכֶם״, שֶׁאֵין תַּלְמוּד לוֹמַר ״אִתְּכֶם״, מַה תַּלְמוּד לוֹמַר ״אִתְּכֶם״? שֶׁכָּל שֵׁבֶט וָשֵׁבֶט הֶעֱלָה עַצְמוֹת שִׁבְטוֹ מִמִּצְרַיִם. וּמַה תַּלְמוּד לוֹמַר **וְאֶל עַמּוֹ תְּבִיאֶנּוּ**? שֶׁנִּקְבַּר עִם אָבוֹת בִּקְבוּרָתָם. רַבִּי מֵאִיר אוֹמֵר: הֲרֵי הוּא אוֹמֵר (בראשית נ ה): ״בְּקִבְרִי אֲשֶׁר כָּרִיתִי לִי בְּאֶרֶץ כְּנַעַן״ אֲנִי נִקְבָּר בָּהּ, וְאֵין אַחֵר נִקְבָּר בָּהּ. וּמַה תַּלְמוּד לוֹמַר ״וְאֶל עַמּוֹ תְּבִיאֶנּוּ״? שֶׁנִּקְבַּר עִם אָבוֹת בָּאָרֶץ.
 
 
-“**And restore him to his people!”**⁵⁸ 348.2-3, 5-6 for diverse applications of identical midrashic formulations. (Dt. 33:7)—
+“**And restore him to his people!”**⁵⁸ (Dt. 33:7)—
 that is, let him be buried with the Patriarchs in the Land.
 R. Judah says:
 Now, were the *bones of Joseph*
@@ -52477,7 +52461,7 @@ by the phrase, *restore him to his people*? (Dt. 33:7)—
 the point is, let him be buried with the Patriarchs in *the Land*.
 
 footnotes:
-⁵⁸ Cf. Pisqa’
+⁵⁸ Cf. Pisqa’ 348.2-3, 5-6 for diverse applications of identical midrashic formulations.
 ⁵⁹ Thus, as the tribe of Joseph brought with them the bones of Joseph, so too other tribes might bring up the bones of the brother from whom they were descended.
 
 
@@ -52508,14 +52492,14 @@ footnotes:
 
 3. “And this is for Judah” (Dt. 33:6-7)—
 this teaches that
-Moses prayed on behalf of the tribe of Shimon,⁶¹ 348, n.6.
+Moses prayed on behalf of the tribe of Shimon,⁶¹
 saying before Him:
 **“Master of the world!**
 **Whenever the tribe of Shimon is mired in misery, and prays before You,**
 **lift him from his misery,**
 
 footnotes:
-⁶¹ The biblical text does not record a blessing for Shimon. For discussion, see H:508, Pisqa’
+⁶¹ The biblical text does not record a blessing for Shimon. For discussion, see H:508, Pisqa’ 348, n.6.
 
 
 ###### Sifrei Devarim 348:6
@@ -52526,15 +52510,15 @@ footnotes:
 **וְאֶל עַמּוֹ תְּבִיאֶנּוּ**, שֶׁקֵּרְבוֹ עִמּוֹ לִבְרָכָה, שֶׁנֶּאֱמַר (שופטים א ג): ״וַיֹּאמֶר יְהוּדָה לְשִׁמְעוֹן אָחִיו עֲלֵה אִתִּי בְגוֹרָלִי״.
 
 
-**“and restore him to *his people*!”**⁶² Assonance with *`imo* (“with him”) secures the word-play. (Dt. 33:7)—
+**“and restore him to *his people*!”**⁶² (Dt. 33:7)—
 this implies, that they approached *with him* (*`imo*) for the blessing,
 as it is said:
 “And Judah said to Shimon, his brother:
-Come up with me and share my *allotment*”⁶³ “lots.” *Goral* refers as well to “fate” or “destiny.” That seems to be the connotation here. (Jud. 1:3)
+Come up with me and share my *allotment*”⁶³ (Jud. 1:3)
 
 footnotes:
-⁶² Heb: `amo.
-⁶³ Heb: goral;
+⁶² Heb: `amo. Assonance with `imo (“with him”) secures the word-play.
+⁶³ Heb: goral; “lots.” Goral refers as well to “fate” or “destiny.” That seems to be the connotation here.
 
 
 ###### Sifrei Devarim 348:7
@@ -52638,7 +52622,7 @@ As for the other fellow,
 not only did he neglect to repay,
 but he even borrowed more from the king!
 So with *Shimon* and *Levi*—
-both of them borrowed from Shechem,⁶⁵ and, thereby, “borrowed innocent lives” in their various attacks.
+both of them borrowed from Shechem,⁶⁵
 along the lines of what is said:
 “The two sons of Jacob, *Shimon and Levi*,
 the brothers of Dinah, each took his sword,
@@ -52673,7 +52657,7 @@ That is why it is stated
 
 footnotes:
 ⁶⁴ H:362-363; JN2:425-426.
-⁶⁵ It is not clear from the text exactly what was borrowed. Most commentators argue that Levi and Shimon “borrowed against their reward in the coming eon” by virtue of their murderous behavior. My interpretation, somewhat closer to the contextual sense of the text, is that Levi and Shimon killed innocents
+⁶⁵ It is not clear from the text exactly what was borrowed. Most commentators argue that Levi and Shimon “borrowed against their reward in the coming eon” by virtue of their murderous behavior. My interpretation, somewhat closer to the contextual sense of the text, is that Levi and Shimon killed innocents and, thereby, “borrowed innocent lives” in their various attacks.
 ⁶⁶ He killed, but in defense of God.
 
 
@@ -52685,12 +52669,12 @@ footnotes:
 **תֻּמֶּיךָ וְאוּרֶיךָ לְאִישׁ חֲסִידֶךָ**, מִי שֶׁעָתִיד לִלְבֹּשׁ אוּרִים וְתֻמִּים.
 
 
-3. “May Your *divination stones*⁶⁷ (usually rendred “Urim” and “Thumim”.) See, e.g., Ex. 28:30. The function of these objects is clearly some sort of divination of the future (as at Nu. 27:21). Their nature is also uncertain. Judging from the likely roots (*‘ –w-r* and *t-w-m*), I hazard a speculative translation: “perfected illuminators.”remain with your pious *man*” (Dt. 33:8)—
+3. “May Your *divination stones*⁶⁷remain with your pious *man*” (Dt. 33:8)—
 this refers to the [*Priest,* descended from Aaron,]
 who will in the future inquire of the stones of divination.
 
 footnotes:
-⁶⁷ Heb: tumeikha we’ureikha; viz., ‘urim wetumim
+⁶⁷ Heb: tumeikha we’ureikha; viz., ‘urim wetumim (usually rendred “Urim” and “Thumim”.) See, e.g., Ex. 28:30. The function of these objects is clearly some sort of divination of the future (as at Nu. 27:21). Their nature is also uncertain. Judging from the likely roots (‘ –w-r and t-w-m), I hazard a speculative translation: “perfected illuminators.”
 
 
 ###### Sifrei Devarim 349:3
@@ -52810,10 +52794,10 @@ in the incident of the scouts (Nu. 13:1ff.).
 
 
 **Pisqa’ 351**⁶⁹
-1. “They *will teach*⁷⁰ (“instruct”). The root, *y-r-h*, stands behind the word for “instruction”—*torah.* In the construction, *hora’ah*, it defines official instruction having the force of law, as in the present exegesis of Dt. 33:10. Your judgments to Jacob” (Dt. 33:10)—
+1. “They *will teach*⁷⁰ Your judgments to Jacob” (Dt. 33:10)—
 **this teaches that**
 **binding *instructions* (*horayot*) are issued**
-**only *on* [levitical] *authority* (*mi-pihem)*,**⁷¹ literally, “their mouths.” Prepositions provide nuance, thus, *mi-pihem* (“from the mouth of,” “on the authority of”) and *`al pihem* (“on the mouth of,” “at their order”).
+**only *on* [levitical] *authority* (*mi-pihem)*,**⁷¹
 **as it is stated:**
 **“And *at their order* (*`al pihem*)**
 **shall every *dispute* be adjudicated,**
@@ -52827,13 +52811,13 @@ in the incident of the scouts (Nu. 13:1ff.).
 **such as plague-signs**
 **affecting humans (Lv. 13:1ff.),**
 **affecting garments (Lv. 13:47ff.).**
-**and affecting houses (Lv. 14:22ff.)**⁷² 152.1
+**and affecting houses (Lv. 14:22ff.)**⁷²
 
 footnotes:
 ⁶⁹ H:363-364; JN2:428
-⁷⁰ Hebrew: yoru
-⁷¹ Heb: pihem;
-⁷² Cf. Pisqa’
+⁷⁰ Hebrew: yoru (“instruct”). The root, y-r-h, stands behind the word for “instruction”—torah. In the construction, hora’ah, it defines official instruction having the force of law, as in the present exegesis of Dt. 33:10.
+⁷¹ Heb: pihem; literally, “their mouths.” Prepositions provide nuance, thus, mi-pihem (“from the mouth of,” “on the authority of”) and `al pihem (“on the mouth of,” “at their order”).
+⁷² Cf. Pisqa’ 152.1
 
 
 ###### Sifrei Devarim 351:2
@@ -52844,19 +52828,19 @@ footnotes:
 **וְתוֹרָתְךָ לְיִשְׂרָאֵל**. מְלַמֵּד שֶׁשְּׁתֵּי תוֹרוֹת נִתְּנוּ לְיִשְׂרָאֵל, אַחַת בַּפֶּה וְאַחַת בִּכְתָב. שָׁאַל אַגְנִיטוֹס הֶגְמוֹן אֶת רַבָּן גַּמְלִיאֵל, אָמַר לוֹ: כַּמָּה תוֹרוֹת נִתְּנוּ לְיִשְׂרָאֵל? אָמַר לוֹ: שְׁתַּיִם, אַחַת בַַּפֶּה וְאַחַת בִּכְתָב.
 
 
-2. “And your *Instructions* (*torotekha*)⁷³ is the plural form of *torah.* Here, as we have seen in a number of cases, a plural noun is read as a dual. This permits the idea of two Torahs to flow easily from the biblical text itself. to Israel” (Dt. 33:10)—
+2. “And your *Instructions* (*torotekha*)⁷³ to Israel” (Dt. 33:10)—
 this teaches that
 *two Torahs* were given to Israel,
 one transmitted orally (*bifeh*) and one inscribed in a text (*bikhtav*).
-Agnitus,⁷⁴ 351, ns.6-7 suggests several possibilities. the Roman general, inquired of Rabban Gamliel:
+Agnitus,⁷⁴ the Roman general, inquired of Rabban Gamliel:
 Just how many Torahs were given to Israel?
 He replied:
 Two—
 one transmitted orally and one inscribed in a text.
 
 footnotes:
-⁷³ Torot
-⁷⁴ Mss and editions copy the name variously. H:509, Pisqa’
+⁷³ Torot is the plural form of torah. Here, as we have seen in a number of cases, a plural noun is read as a dual. This permits the idea of two Torahs to flow easily from the biblical text itself.
+⁷⁴ Mss and editions copy the name variously. H:509, Pisqa’ 351, ns.6-7 suggests several possibilities.
 
 
 ###### Sifrei Devarim 351:3
@@ -52911,7 +52895,7 @@ of the Holocaust-offering (Lv. 16:24-27).
 This refers to *property*.
 On this basis they taught:
 The majority of Priests are wealthy.
-In the name of Abba Hadarus,⁷⁶ 308.3, “Abba Hadores”) is an obscure figure. For speculations about his name and activities, see F:347, l.3. they taught:
+In the name of Abba Hadarus,⁷⁶ they taught:
 Indeed, He says:
 “I was once a lad,
 but now I’ve grown old,
@@ -52921,7 +52905,7 @@ this is the offspring of Aaron.
 
 footnotes:
 ⁷⁵ H:364-368; JN2:429-434.
-⁷⁶ Abba Hadarus (cf. Pisqa’
+⁷⁶ Abba Hadarus (cf. Pisqa’ 308.3, “Abba Hadores”) is an obscure figure. For speculations about his name and activities, see F:347, l.3.
 
 
 ###### Sifrei Devarim 352:2
@@ -53057,7 +53041,7 @@ until the *days* of Messiah.
 [the shelter is] already *built*,
 with its ornaments,
 for the *coming future*.⁷⁸
-And so do you find of Abraham,⁷⁹, with its ornaments, for the coming future.
+And so do you find of Abraham,⁷⁹
 That he saw it *built*, he saw it a *ruin*,
 And, then again, he saw it *rebuilt*,
 as it is said:
@@ -53100,7 +53084,7 @@ for the *coming future*.
 
 footnotes:
 ⁷⁸ Unit 3 begins with a mirror-image doublet based upon the three-fold division of the clauses of Dt. 33:12, each of which is linked to thematically similar midrashic references.
-⁷⁹ The opening doublet of 352.3 yields to a triplet organized by the names of the three Patriarchs. The image of the Temple built, destroyed, and then restored is the model for the patriarchal visions of the eternal Temple that is “already built
+⁷⁹ The opening doublet of 352.3 yields to a triplet organized by the names of the three Patriarchs. The image of the Temple built, destroyed, and then restored is the model for the patriarchal visions of the eternal Temple that is “already built, with its ornaments, for the coming future.
 ⁸⁰ A reference to the incense once offered in the Temple. But that scent has been replaced by a ploughed-over field.
 
 
@@ -53180,7 +53164,7 @@ as it is stated:
 “[Jerusalem] rests between
 [the] *shoulders* [of Benjamin and Judah]” (Dt. 23:12)—
 How do I explain the verse:
-“The *scepter*⁸² can mean either “scepter” or “tribe.” By linking the term to the governmental body, the Sanhedrin, the midrashic reading, in the present case at least, prefers to read “scepter” as a metaphor for “authority.” shall never depart from Judah” (Gn. 49:10)?
+“The *scepter*⁸² shall never depart from Judah” (Gn. 49:10)?
 This [represents] the Carved-Stone Chamber
 [where the Sanhedrin met.]
 It was located in the tribal allotment of *Judah*,
@@ -53205,7 +53189,7 @@ who will be *a ruler* of Israel” (Mic. 5:1).⁸⁵
 to *Ephrat, which is Bethlehem*” (Gn. 35:19)
 
 footnotes:
-⁸² Heb: shevet;
+⁸² Heb: shevet; can mean either “scepter” or “tribe.” By linking the term to the governmental body, the Sanhedrin, the midrashic reading, in the present case at least, prefers to read “scepter” as a metaphor for “authority.”
 ⁸³ Presumably, the shrine at Shiloh, when it stood. See Ps. 78:60.
 ⁸⁴ The bracketed material is supplied by F:411, ls.8-9, but contradicts the common view that part of the Temple was built in the territory of Benjamin.
 ⁸⁵ The point of citing Mic. 5:1is to defend the claim that the Temple was entirely in the territory of Judah.
@@ -53595,10 +53579,10 @@ he was *first* (*ro’sh*) to arrive in Egypt,
 and he will be the *first* (*ro’sh*) to return [to Jerusalem]
 in the coming future.4. “On the forehead of the *exalted* (*nazir*) among his brothers” (Dt. 33:16)—
 to the one whose brothers cast him away,
-treating him like one unshorn (*nazir*).⁹⁵: “prince,” “consecrated,” “long-haired.”
+treating him like one unshorn (*nazir*).⁹⁵
 
 footnotes:
-⁹⁵ The exegesis depends upon the variable connotations of nazir
+⁹⁵ The exegesis depends upon the variable connotations of nazir: “prince,” “consecrated,” “long-haired.”
 
 
 ###### Sifrei Devarim 353:9
@@ -53674,10 +53658,10 @@ ruled *kingdoms* and *dominions*.
 **I have achieved nothing!**
 **So, too, any king and ruler who has not**
 **purchased a palace or a villa in the Land thinks:**
-**I have achieved nothing!** ⁹⁷ 37.8.
+**I have achieved nothing!** ⁹⁷
 
 footnotes:
-⁹⁷ Cf. Pisqa’
+⁹⁷ Cf. Pisqa’ 37.8.
 
 
 ###### Sifrei Devarim 353:13
@@ -53733,11 +53717,11 @@ footnotes:
 **“And from a few of his brothers,**
 **he took five men and presented them to Pharaoh” (Gn. 47:2)—**
 **but their *names* were not mentioned there.**
-**[Now we learn that Zebulon] was one of them.**¹⁰⁰ 355.1, 5-7.
+**[Now we learn that Zebulon] was one of them.**¹⁰⁰
 
 footnotes:
 ⁹⁹ H:370-372;JN2: 436-438.
-¹⁰⁰ See Pisqa’
+¹⁰⁰ See Pisqa’ 355.1, 5-7.
 
 
 ###### Sifrei Devarim 354:2
@@ -53763,7 +53747,7 @@ and then buy from gentiles and sell to his brothers.
 **וְיִשָּׂשכָר בְּאֹהָלֶיךָ**, מְלַמֵּד שֶׁשִּׁבְטוֹ שֶׁל יִשָּׂשכָר מִשְׁתַּבֵּחַ בַּתּוֹרָה, שֶׁנֶּאֱמַר (דהי״א יב לג): ״וּמִבְּנֵי יִשָּׂשכָר יוֹדְעֵי בִינָה לַעִתִּים״. וְכֵן מָצִינוּ שֶׁאָבִיו מְשַׁבְּחוֹ, שֶׁנֶּאֱמַר (בראשית מט טו): ״וַיַּרְא מְנֻחָה כִּי טוֹב״.
 
 
-2. “And Issachar—rejoice in your *shelters*”¹⁰¹ literally, “tents.” Often interpreted in rabbinic midrash as “shelter for study of Torah.” (Dt. 33:18)—
+2. “And Issachar—rejoice in your *shelters*”¹⁰¹ (Dt. 33:18)—
 this teaches that
 The tribe of Issachar was distinguished in *Torah*,
 as it is said:
@@ -53775,7 +53759,7 @@ as it is said:
 “For he will *see* that repose [in the Land] is good” (Gn. 49:15).
 
 footnotes:
-¹⁰¹ Heb: ‘oholeikhah;
+¹⁰¹ Heb: ‘oholeikhah; literally, “tents.” Often interpreted in rabbinic midrash as “shelter for study of Torah.”
 
 
 ###### Sifrei Devarim 354:4
@@ -53868,7 +53852,7 @@ The Teaching states:
 One time I was walking from Cheziv to Tyre.
 I came across a certain elder, and asked:
 How do you earn a living?
-He said: from the Khilazon-snail.¹⁰², an azure-blue substance used in textile production. According to Nu. 15:38, the fringes required on garments must include a fringe died *techelet.* Cf. Sifre Nu. 115 .
+He said: from the Khilazon-snail.¹⁰²
 I asked him further:
 Are they plentiful?
 He replied: By Heaven!
@@ -53883,7 +53867,7 @@ is hiding its Khilazon-snails for
 the Righteous in the coming future!
 
 footnotes:
-¹⁰² The source of the dye, techelet
+¹⁰² The source of the dye, techelet, an azure-blue substance used in textile production. According to Nu. 15:38, the fringes required on garments must include a fringe died techelet. Cf. Sifre Nu. 115 .
 
 
 ###### Sifrei Devarim 354:8
@@ -54029,7 +54013,7 @@ who rests upon his bier!
 **things created during the first**
 **Sabbath-Eve’s twilight hour.**
 **And here are others:**
-**The rainbow [of Noah],**¹⁰⁴ **the manna,**¹⁰⁵ **the spring [of Miriam],**¹⁰⁶ 305.3
+**The rainbow [of Noah],**¹⁰⁴ **the manna,**¹⁰⁵ **the spring [of Miriam],**¹⁰⁶
 **the letters [of the Hebrew alphabet],**
 **the text [of the Ten Utterances],**¹⁰⁷ **the stone tablets,**¹⁰⁸
 **the mouth of [Bilam’s] she-ass,**¹⁰⁹
@@ -54059,12 +54043,12 @@ who rests upon his bier!
 **Really, couldn’t they have been**
 **cast in a form and cut out?**
 **In which case,**
-**they may not have been a unique creation**!¹¹⁵, 5; cf. ARNB, 37; T. Eruv. 8:23.
+**they may not have been a unique creation**!¹¹⁵
 
 footnotes:
 ¹⁰⁴ Gn. 9:12-17.
 ¹⁰⁵ Ex. 16:13-26
-¹⁰⁶ See Pisqa’
+¹⁰⁶ See Pisqa’ 305.3
 ¹⁰⁷ Ex. 20:1-2.
 ¹⁰⁸ Ex. 24:12.
 ¹⁰⁹ Nu. 22:8.
@@ -54073,7 +54057,7 @@ footnotes:
 ¹¹² Nu. 17:23.
 ¹¹³ E.g., Lv. 16:4
 ¹¹⁴ // ARNB, 37.
-¹¹⁵ //M. Avot 5:6, Mechilta Ishmael, wayass`a
+¹¹⁵ //M. Avot 5:6, Mechilta Ishmael, wayass`a, 5; cf. ARNB, 37; T. Eruv. 8:23.
 
 
 ###### Sifrei Devarim 355:7
@@ -54084,12 +54068,12 @@ footnotes:
 **וַיֶּתֶא רָאשֵׁי עָם**, שֶׁעָשָׂה אֶת הַתּוֹרָה תָּוִים תָּוִים.
 
 
-3. “Where the *heads* of the people *assembled*”¹¹⁶ Assonant with *taw.* See following note (“mark” or “sign”). (Dt. 33:21)—
-to establish the [written] Torah’s diacritical marks.¹¹⁷ of the Hebrew alphabet. The meaning here is difficult, as attested by the variants recorded in Finkelstein’s apparatus, F:418, l.11. H:511, *Pisqa’* 355, n.9 surveys and translates the key variants. JN2:443 renders: “[the use of the letter, *taw,* in the word for ‘come’ indicates that] he made the Torah into *taws.*” But Neusner does not indicate the meaning of “making the Torah into *taws*.”
+3. “Where the *heads* of the people *assembled*”¹¹⁶ (Dt. 33:21)—
+to establish the [written] Torah’s diacritical marks.¹¹⁷
 
 footnotes:
-¹¹⁶ Heb: yeitei.
-¹¹⁷ On occasion the term indicates the letter, taw,
+¹¹⁶ Heb: yeitei. Assonant with taw. See following note (“mark” or “sign”).
+¹¹⁷ On occasion the term indicates the letter, taw, of the Hebrew alphabet. The meaning here is difficult, as attested by the variants recorded in Finkelstein’s apparatus, F:418, l.11. H:511, Pisqa’ 355, n.9 surveys and translates the key variants. JN2:443 renders: “[the use of the letter, taw, in the word for ‘come’ indicates that] he made the Torah into taws.” But Neusner does not indicate the meaning of “making the Torah into taws.”
 
 
 ###### Sifrei Devarim 355:8
@@ -54126,7 +54110,7 @@ and with *the mighty* shall he divide the spoils” (Is. 53:12).
 
 4. “He performed the *righteousness* of HASHEM” (Dt. 33:21).
 Now, indeed—
-what *righteousness*¹¹⁸ In the present context, the term refers to support of the poor.did Moses work in Israel?
+what *righteousness*¹¹⁸did Moses work in Israel?
 For the forty years of wasteland wandering,
 Miriam’s spring bubbled up for them;
 and manna descended for them;
@@ -54138,7 +54122,7 @@ by saying:
 “*Should there be paupers* among you” (Dt. 15:7).
 
 footnotes:
-¹¹⁸ Hebrew: tzedaqah.
+¹¹⁸ Hebrew: tzedaqah. In the present context, the term refers to support of the poor.
 
 
 ###### Sifrei Devarim 355:10
@@ -54329,7 +54313,7 @@ while they would reciprocate with produce.
 Another word:
 “This *most-favored* (*ratzui*) among his brothers” (Dt. 33:24)—
 when Rueben committed that dirty deed
-[by despoiling his father’s bed (Gn. 35:22)],¹¹⁹ 31.
+[by despoiling his father’s bed (Gn. 35:22)],¹¹⁹
 Asher went and reported it to his brothers.
 But they rebuked him, saying:
 This is the way you speak
@@ -54340,7 +54324,7 @@ Thus is it said:
 “This *most-favored* among his brothers” (Dt. 33:24)
 
 footnotes:
-¹¹⁹ See Pisqa’
+¹¹⁹ See Pisqa’ 31.
 
 
 ###### Sifrei Devarim 355:22
@@ -54486,15 +54470,15 @@ the gateway to the Land of Israel.
 **וּכְיָמֶיךָ דׇּבְאֶךָ**, מְלַמֵּד שֶׁכָּל אֲרָצוֹת דּוֹבְאוֹת כֶּסֶף לְאֶרֶץ יִשְׂרָאֵל, כָּעִנְיָן שֶׁנֶּאֱמַר (בראשית מז יד): ״וַיְלַקֵּט יוֹסֵף אֶת כָּל הַכֶּסֶף״ וְגוֹ׳.
 
 
-“And may you have *wealth* ¹²¹. BDB conciders the verbal root, *d-b-‘* as obscure in meaning. I supply a sense contextually. JPS renders: “security.” all your days” (Dt. 33:25)—
+“And may you have *wealth* ¹²¹ all your days” (Dt. 33:25)—
 This teaches that all the lands
-*provide* (*dov’ot)*¹²² 42, which H:88 renders as: “all the other lands shall send their overflow . . .” silver to the Land of Israel,
+*provide* (*dov’ot)*¹²² silver to the Land of Israel,
 for on this theme it is said:
 “And Joseph collected all the silver” (Gn. 47:14)
 
 footnotes:
-¹²¹ Heb: dav’echa
-¹²² H:375 renders: “all the lands stream their money to the Land of Israel. Cf. the parallel text at Pisqa’
+¹²¹ Heb: dav’echa. BDB conciders the verbal root, d-b-‘ as obscure in meaning. I supply a sense contextually. JPS renders: “security.”
+¹²² H:375 renders: “all the lands stream their money to the Land of Israel. Cf. the parallel text at Pisqa’ 42, which H:88 renders as: “all the other lands shall send their overflow . . .”
 
 
 ###### Sifrei Devarim 355:27
@@ -54529,10 +54513,10 @@ footnotes:
 **Israel says:**
 **“For You are the *glory* of their power” (Ps. 89:18),**
 **and the Spirit of the Holy One responds:**
-**“Israel, in whom I shall be *glorified*” (Is. 49:3).**¹²³3. Cf Mechilta Rashbi-Nelson, *shirata,* p.129.
+**“Israel, in whom I shall be *glorified*” (Is. 49:3).**¹²³
 
 footnotes:
-¹²³ //Mechilta Ishmael, shirah,
+¹²³ //Mechilta Ishmael, shirah,3. Cf Mechilta Rashbi-Nelson, shirata, p.129.
 
 
 ###### Sifrei Devarim 355:28
@@ -54568,10 +54552,10 @@ Master Moses!
 Tell us, how does the *quality of Glory* operate Above?
 He replied:
 From the example of the lower Heavens,
-you can infer the operation of Glory Above!¹²⁴ 307 for a similar interchange about the operation of judgment Above.
+you can infer the operation of Glory Above!¹²⁴
 
 footnotes:
-¹²⁴ Cf. Pisqa’
+¹²⁴ Cf. Pisqa’ 307 for a similar interchange about the operation of judgment Above.
 
 
 ###### Sifrei Devarim 355:30
@@ -54639,7 +54623,7 @@ This is why it is said:
 **eleven instances of “she” (*hy’*)**
 **[that should have read “he” (*hu ’*)].**
 **Sages suppressed the one text**
-**and preserved the other two.**¹²⁶ (Y. Ta`anit 4:2), points out. My translation follows his guidance.
+**and preserved the other two.**¹²⁶
 In one there was written:
 “And he sent the youngsters (*za`atutei*) of the Israelites” (Ex. 24:5) and
 “But he did not send to the youngsters (*za`atutei*) of the Israelites” (Ex. 24:11).
@@ -54651,7 +54635,7 @@ and preserved the other two.
 
 footnotes:
 ¹²⁵ H:376-378; JN2:450-452
-¹²⁶ Cf. ARNA, 34 and ARNB, 38. The text is uncertain, as the commentary, Pnei Moshe
+¹²⁶ Cf. ARNA, 34 and ARNB, 38. The text is uncertain, as the commentary, Pnei Moshe (Y. Ta`anit 4:2), points out. My translation follows his guidance.
 
 
 ###### Sifrei Devarim 356:2
@@ -54866,10 +54850,10 @@ for you will all be decked out in finery, adorning yourself like a bride!” (Is
 **Thus, did Esau say to Jacob:**
 **“I have plenty, my brother! Let yours be yours!” (Gn. 33:9).**
 **And so did Hiram say to Solomon:**
-**“What are these cities which you have given me, my brother?” (1Ki. 9:13)**¹²⁷ 322,2.
+**“What are these cities which you have given me, my brother?” (1Ki. 9:13)**¹²⁷
 
 footnotes:
-¹²⁷ Cf. Pisqa’
+¹²⁷ Cf. Pisqa’ 322,2.
 
 
 ###### Sifrei Devarim 356:14
@@ -54900,11 +54884,11 @@ Draw near, and put your feet on the necks of these kings!” (Josh. 10:24)
 
 **Pisqa’ 357**¹²⁸
 1. **“And Moses *ascended*” (Dt. 34:1)—**
-**this is an *ascent* for Moses, not a descent!**¹²⁹ 338.1.
+**this is an *ascent* for Moses, not a descent!**¹²⁹
 
 footnotes:
 ¹²⁸ H:378-383; JN2:453-462
-¹²⁹ Cf. Pisqa’
+¹²⁹ Cf. Pisqa’ 338.1.
 
 
 ###### Sifrei Devarim 357:2
@@ -54942,10 +54926,10 @@ footnotes:
 **this teaches that**
 **He showed him the lineage of Prophets destined**
 **to arise from Rakhab the Whore**
-**[who lived in Jericho].**¹³⁰ 135; cf. *Pisqa’* 338.2 above.
+**[who lived in Jericho].**¹³⁰
 
 footnotes:
-¹³⁰ //Sifre Nu., pinkhas,
+¹³⁰ //Sifre Nu., pinkhas, 135; cf. Pisqa’ 338.2 above.
 
 
 ###### Sifrei Devarim 357:4
@@ -54978,10 +54962,10 @@ footnotes:
 **Actually, Gilead can refer to the Abode of Holiness,**
 **as it is said:**
 **“Gilead, to me you are the best of Lebanon” (Jer. 22:6)—**
-**[and “Lebanon” can itself represent the Abode].** ¹³¹ 6. Cf. Sifre Nu., *pinkhas,* 134 and Mechilta Ishmael, *`amaleq,* 2.
+**[and “Lebanon” can itself represent the Abode].** ¹³¹
 
 footnotes:
-¹³¹ So Pisqa’
+¹³¹ So Pisqa’ 6. Cf. Sifre Nu., pinkhas, 134 and Mechilta Ishmael, `amaleq, 2.
 
 
 ###### Sifrei Devarim 357:6
@@ -55044,7 +55028,7 @@ footnotes:
 **Another word:**
 **This teaches that**
 **He showed Moses Barak b. Avinoam waging war against Sisera—**
-**and his *warriors***¹³²implying the presence of women among the fighters. **with him.**
+**and his *warriors***¹³² **with him.**
 **Here it is stated:**
 **“And *all* of Naftali” (Dt. 34:2),**
 **and elsewhere it is stated:**
@@ -55052,7 +55036,7 @@ footnotes:
 **[thus Deborah was among the warriors against Sisera].**
 
 footnotes:
-¹³² “Warriors” takes the feminine ending—ot—
+¹³² “Warriors” takes the feminine ending—ot—implying the presence of women among the fighters.
 
 
 ###### Sifrei Devarim 357:10
@@ -55158,7 +55142,7 @@ footnotes:
 **Another word:**
 **“And all the land of Judah” (Dt. 34:2)—**
 **this teaches that**
-**He showed him David ruling over his kingdom.**¹³³ 2.
+**He showed him David ruling over his kingdom.**¹³³
 **Here it is stated:**
 **“And all the *land of Judah*” (Dt. 34:2),**
 **while elsewhere it is stated:**
@@ -55169,7 +55153,7 @@ footnotes:
 **as the northern kingdom of Israel is destined to be ruled from Jerusalem in Judah].**
 
 footnotes:
-¹³³ // Mechilta Ishmael, `amaleq,
+¹³³ // Mechilta Ishmael, `amaleq, 2.
 
 
 ###### Sifrei Devarim 357:17
@@ -55184,10 +55168,10 @@ footnotes:
 **this teaches that**
 **He showed to him the entire region of the West,**
 **peacefully established on its foundation.**
-**Then He showed him the invaders who occupied it.** ¹³⁴ .2
+**Then He showed him the invaders who occupied it.** ¹³⁴
 
 footnotes:
-¹³⁴ // Mechilta Ishmael, `amaleq,
+¹³⁴ // Mechilta Ishmael, `amaleq, .2
 
 
 ###### Sifrei Devarim 357:18
@@ -55206,10 +55190,10 @@ footnotes:
 **“On *that final day* (*yom ha’akharon*)”—**
 **this teaches that**
 **He showed him the entire world**
-**from the day it was created until the dead are restored to life.**¹³⁵ 139.
+**from the day it was created until the dead are restored to life.**¹³⁵
 
 footnotes:
-¹³⁵ Cf. Sifre Nu., pinkhas,
+¹³⁵ Cf. Sifre Nu., pinkhas, 139.
 
 
 ###### Sifrei Devarim 357:19
@@ -55243,10 +55227,10 @@ footnotes:
 **“And the Negev” (Dt. 34:3),**
 **but elsewhere it is stated:**
 **“And they ascended from the Negev until they arrived *in Hebron*” (Nu. 13:22)—**
-**[where Machpelah is located].**¹³⁶ 2.
+**[where Machpelah is located].**¹³⁶
 
 footnotes:
-¹³⁶ // Mechilta Ishmael, `amaleq,
+¹³⁶ // Mechilta Ishmael, `amaleq, 2.
 
 
 ###### Sifrei Devarim 357:21
@@ -55281,10 +55265,10 @@ footnotes:
 **“The Valley of Jericho” (Dt. 34:3)—**
 **This teaches that**
 **He showed him Gog and all his forces that were destined to fall**
-**in the Valley of Jericho.**¹³⁸ 2.
+**in the Valley of Jericho.**¹³⁸
 
 footnotes:
-¹³⁸ = Mechilta Ishmael, `amaleq,
+¹³⁸ = Mechilta Ishmael, `amaleq, 2.
 
 
 ###### Sifrei Devarim 357:23
@@ -55329,10 +55313,10 @@ footnotes:
 **And broad at the bottom.**
 **And so He says:**
 **“And He has even lured you through a narrow (*tzar*) opening**
-**into a wide space, beneath which there are no boundaries” (Job 36:16).**¹⁴⁰ 135-136 (*ad* Nu. 34:1-4) and Mechilta Ishmael, *`amaleq,* 2, (*ad* Ex. 17:24-26) each construct accounts of Moses’ visionary experiences under divine guidance. There are only a few actual correspondences of language, although Sifre Nu and Mechilta each cover much the same ground as SD does here. The translation, accordingly, is all in bold face, indicating that distinguishing the various relations of detailed passages to each other is beyond the scope of this work.
+**into a wide space, beneath which there are no boundaries” (Job 36:16).**¹⁴⁰
 
 footnotes:
-¹⁴⁰ Sifre Nu., pinkhas,
+¹⁴⁰ Sifre Nu., pinkhas, 135-136 (ad Nu. 34:1-4) and Mechilta Ishmael, `amaleq, 2, (ad Ex. 17:24-26) each construct accounts of Moses’ visionary experiences under divine guidance. There are only a few actual correspondences of language, although Sifre Nu and Mechilta each cover much the same ground as SD does here. The translation, accordingly, is all in bold face, indicating that distinguishing the various relations of detailed passages to each other is beyond the scope of this work.
 
 
 ###### Sifrei Devarim 357:25
@@ -55386,10 +55370,10 @@ with your own eyes.
 **“You shall not *enter* it” (Dt. 32:52),**
 **And “You shall not *cross-over* to it” (Dt. 34:4)—**
 **neither as a king nor as a commoner,**
-**neither alive nor dead!**¹⁴¹ 341.1
+**neither alive nor dead!**¹⁴¹
 
 footnotes:
-¹⁴¹ Cf. Pisqa;
+¹⁴¹ Cf. Pisqa; 341.1
 
 
 ###### Sifrei Devarim 357:28
@@ -55422,7 +55406,7 @@ and was heard for twelve square *mil*.
 And it declared, saying:
 Moses has died!
 [and the verse announcing Moses’ death records the echo’s voice].
-This is suggested by the verse itself:¹⁴³ According to Jastrow (p. 1002) Semalyon is the name of a tanna. Finkelstein (F:428. n.2) prefers, via the Greek (*semaleon*), the rendering, “a hint.” That is, the *waw* (“and”) that introduces the Torah’s statement of Moses’ death is rendered as “woe.” See H:512, *Pisqa’* 357, ns. 11-12.
+This is suggested by the verse itself:¹⁴³
 “Woe! Moses died there” (Dt. 34:5)
 Now, on what basis can you claim that
 forgiveness radiated from the grave of Moses
@@ -55441,7 +55425,7 @@ While elsewhere, of Moses, it is also stated:
 
 footnotes:
 ¹⁴² According to rabbinic tradition, this is a “heavenly voice” that discloses God to Israel after the era of prophecy.
-¹⁴³ Heb: semalyon.
+¹⁴³ Heb: semalyon. According to Jastrow (p. 1002) Semalyon is the name of a tanna. Finkelstein (F:428. n.2) prefers, via the Greek (semaleon), the rendering, “a hint.” That is, the waw (“and”) that introduces the Torah’s statement of Moses’ death is rendered as “woe.” See H:512, Pisqa’ 357, ns. 11-12.
 
 
 ###### Sifrei Devarim 357:29
@@ -55653,14 +55637,14 @@ weeping for him began
 thirty days prior to his death
 [and concluded three days afterward].
 Now, on what basis do I know that
-**the duration of the ascetic vow is thirty days?**¹⁴⁷ 22.
+**the duration of the ascetic vow is thirty days?**¹⁴⁷
 Here it is stated: “The days” (Dt. 34:8),
 and elsewhere it is stated: “Days” (Nu. 6:4).
 Just as the *days* mentioned here are *thirty*,
 So, too, the *days* mentioned elsewhere are “thirty.”
 
 footnotes:
-¹⁴⁷ //M.Naz.1:3. Cf. Sifre Nu., naso,
+¹⁴⁷ //M.Naz.1:3. Cf. Sifre Nu., naso, 22.
 
 
 ###### Sifrei Devarim 357:38
@@ -55755,10 +55739,10 @@ to spend for the king’s table.
 **When will He show him [His Face]?**
 **At the point of death.**
 **Thus you learn that the dead see**
-**[although dimly].**¹⁴⁸ 357.5. For a parallel to this tradition, Cf. ARNA, 25 on the death of Rabban Yohanan b . Zakkai.
+**[although dimly].**¹⁴⁸
 
 footnotes:
-¹⁴⁸ That the dead see but dimly, see Pisqa’
+¹⁴⁸ That the dead see but dimly, see Pisqa’ 357.5. For a parallel to this tradition, Cf. ARNA, 25 on the death of Rabban Yohanan b . Zakkai.
 
 
 ###### Sifrei Devarim 357:42

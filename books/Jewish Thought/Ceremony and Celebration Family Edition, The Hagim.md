@@ -48,10 +48,10 @@ Version (En): Ceremony & Celebration Family Edition, Maggid Books, 2023 (Segment
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Introduction/r/4](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Introduction/r/4)
 
 
-*The Israelites built living monuments – monuments to life – and became a people dedicated to bringing new generations into being and handing on to them the heritage of the past. **Their great institutions were the family and education via the conversation between the generations**.*¹, 33–34.
+*The Israelites built living monuments – monuments to life – and became a people dedicated to bringing new generations into being and handing on to them the heritage of the past. **Their great institutions were the family and education via the conversation between the generations**.*¹
 
 footnotes:
-¹ A Letter in the Scroll
+¹ A Letter in the Scroll, 33–34.
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Introduction 5
@@ -315,10 +315,10 @@ The last word goes to my teacher and Rav, Rabbi Lord Jonathan Sacks *zt”l*. No
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Introduction/r/36](https://torahapp.org/share/book/Ceremony%20and%20Celebration%20Family%20Edition%2C%20The%20Hagim/s/Introduction/r/36)
 
 
-*Leaders see the destination, begin the journey, and leave behind them those who will continue it. That is enough to endow a life with immortality.*⁴ Beginning the Journey,” in*Lessons in Leadership,* 23.
+*Leaders see the destination, begin the journey, and leave behind them those who will continue it. That is enough to endow a life with immortality.*⁴
 
 footnotes:
-⁴ “Ḥayei Sara:
+⁴ “Ḥayei Sara: Beginning the Journey,” in Lessons in Leadership, 23.
 
 
 ###### Ceremony and Celebration Family Edition, The Hagim, Introduction 37

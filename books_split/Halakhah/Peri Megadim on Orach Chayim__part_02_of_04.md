@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Warsaw, 1877 (Segments: 12281, License: Public Domain)
 
-Version (En): [fr] (Segments: 2)
-
 # Peri Megadim on Orach Chayim — part 2 of 4
 
 ## Mishbezot Zahav
@@ -10170,9 +10168,6 @@ Version (En): [fr] (Segments: 2)
 
 
 **נשים** עט״ז הרר״י הכהן צירף אשה לזימון ומשנה ברכות מ״ה א׳ קשה וא״ל דבזימון עשרה צירף ומשנה בזימון ג׳ דמשמע בטור שהרר״י הכהן אף לג׳ צירף ותירץ הט״ז דמשנה אין מזמן שתברך היא ברכת הזימון דומיא דע״כ מזמנין שפירש״י נ״מ להוציא אחרים (אפשר דקשיא ליה דלצירוף אף ירק כזית די וכאן משמע פת לכן פירש כן) ה״ה אשה כה״ג אבל לצירוף ג׳ י״ל מצטרפות דאי ספק הוא אמאי לא מיבעיא לן בדף כ׳ זה ש״מ דמצטרף והר״מ סובר לצירוף ודאי לא כו׳ ועא״ר ובחדושינו הארכנו די״ל אשה עם אנשים לא מצטרפות דאין חברתן נאה או פריצותא והר״י הכהן מיירי באשה עם בעלה ובנה דל״ש הנך טעמי ועי׳ לבוש ס״ו דאין מזמנין על אשה עם בעלה יע״ש. חצי עבד וחצי ב״ח אפשר מזמנין עליו ולעצמו עסי׳ תקפ״ט ותרפ״ט עא״ר ה׳ ואי״ה שם יבואר:
-
-
-"Femmes" – Le Taz rapporte que Rabbi Yehouda HaKohen a inclus une femme dans un zimoun. Et cela pose une difficulté avec la Michna de Berakhot 45a. Et certains ont voulu répondre que cela concernait un zimoun à dix, où il les aurait inclus, tandis que la Michna parle d’un zimoun à trois. Mais d’après le Tour, il semble que Rabbi Yehouda HaKohen l’a incluse même pour un zimoun à trois, et le Taz a résolu cela en disant que la Michna qui dit "on ne fait pas zimoun avec une femme" veut dire qu’elle ne doit pas réciter elle-même la bénédiction du zimoun, semblable à l’expression "jusqu’à combien fait-on le zimoun", où Rachi explique que cela concerne celui qui récite la bénédiction du zimoun. (Il est possible qu’il (le Taz) ait eu une difficulté : car pour être inclus dans un zimoun, même un légume d’un volume de kazayit suffit, tandis qu’ici il semble qu’il faille du pain ; c’est peut-être pour cela qu’il a donné cette explication.) Il en ressort que de même, une femme, dans un cas similaire, ne récite pas le zimoun elle-même, mais pour être incluse dans un groupe de trois, on peut dire qu’elle peut l’être. Car si c’était un doute, pourquoi la Guemara n’aurait-elle pas soulevé cette question à la page 20 ? Cela montre qu’elle est bien incluse. Mais selon le Rambam, même pour être incluse, cela est clairement interdit, etc. Et dans nos propres commentaires, nous avons longuement expliqué qu’on peut dire que si une femme est avec des hommes, elle n’est pas incluse, car leur compagnie n’est pas convenable, ou à cause de l’interdit de promiscuité. Mais Rabbi Yehouda HaKohen parlait d’une femme avec son mari et son fils, et ces raisons ne s’appliquent pas. Vois aussi le Levouch (§196) qui dit que l’on ne fait pas zimoun avec une femme et son mari – voir là-bas. Concernant un esclave à moitié libre et à moitié serviteur, il est possible que l’on fasse zimoun avec lui, voir les sections 289 et 629 — et avec l’aide de Dieu, cela sera clarifié là-bas.
 
 
 ###### Peri Megadim on Orach Chayim, Mishbezot Zahav 200:1:1
@@ -36294,5 +36289,45 @@ Version (En): [fr] (Segments: 2)
 
 
 אחר שקשר עמ״א וכן נוהגין העולם ואין זה הפסק ועא״ר:
+
+
+###### Peri Megadim on Orach Chayim, Eshel Avraham 25:19:1
+
+[https://torahapp.org/share/book/Peri%20Megadim%20on%20Orach%20Chayim/s/Eshel%20Avraham/r/25:19:1](https://torahapp.org/share/book/Peri%20Megadim%20on%20Orach%20Chayim/s/Eshel%20Avraham/r/25:19:1)
+
+
+לא יתקן עמ״א המחבר כתב משו״ת ר״י גיקטלי״א דמכיס אסור להוציא אפי׳ ע״י אחר דליכא מעבירין והר״ב כתב דע״י עצמו אפי׳ שניהם לפניו אסור ע״י עצמו אפי׳ הש״י בימין וש״ר בשמאל כשמניחין ש״ר להניח ש״י הוה מעביר ע״מ ועמ״ש רמ״א אות א׳:
+
+
+###### Peri Megadim on Orach Chayim, Eshel Avraham 25:20:1
+
+[https://torahapp.org/share/book/Peri%20Megadim%20on%20Orach%20Chayim/s/Eshel%20Avraham/r/25:20:1](https://torahapp.org/share/book/Peri%20Megadim%20on%20Orach%20Chayim/s/Eshel%20Avraham/r/25:20:1)
+
+
+לא נהגו כן עמ״א עשה פשרה ברכה מעומד ההנחה בישיבה ועא״ו־ אות ח״י בשם רש״ל בתשובת צ״ח מי לנו גדול מר״ש מקינון אחר שלמד קבלה היה מתפלל כתינוק בן יומו דמי שלא ידע להשיג סודה על נכון בקל יבוא לקצץ בנטיעות ע״כ יהיה הברכה והנחה בעמידה:
+
+
+###### Peri Megadim on Orach Chayim, Eshel Avraham 25:21:1
+
+[https://torahapp.org/share/book/Peri%20Megadim%20on%20Orach%20Chayim/s/Eshel%20Avraham/r/25:21:1](https://torahapp.org/share/book/Peri%20Megadim%20on%20Orach%20Chayim/s/Eshel%20Avraham/r/25:21:1)
+
+
+נשמטו עמ״א ואותן שהולכין לפעמים עד חצות בתפילין ומסיחין מהם עפ״י הרוב אם נשמטו ראוי לברך אלא דלמעט בברכות עדיף:
+
+
+###### Peri Megadim on Orach Chayim, Eshel Avraham 25:22:1
+
+[https://torahapp.org/share/book/Peri%20Megadim%20on%20Orach%20Chayim/s/Eshel%20Avraham/r/25:22:1](https://torahapp.org/share/book/Peri%20Megadim%20on%20Orach%20Chayim/s/Eshel%20Avraham/r/25:22:1)
+
+
+וי״א עמ״א. דבה״כ שאין רחוק אין מברכין וכן נוהגין דלא כמ״ש בט״ז לברך יע״ש. המחבר לא כתב דאימת דממשמש בהו מברך אפי׳ הם במקומן דדיעה יחידית הוא התוס׳ בסוכה עב״י ועמ״א אות ט״ו כיון לתוספות די״א דממשמש יברך. ואפשר נמי דה״פ לעיל דימשמש ויזיזם ממקומן דלהמחבר צריך לברך כשהזיזם אדעת להחזירם מיד והוי ספק ספיקא שמא כהמחבר בכאן. ושמא הפי׳ שח מברך שתים ב׳ על של ראש. לכן טוב שיזיזם ויברך עש״י להניח כו׳ וגם לרז״ה א״ש טפי: ומ״מ י״ל להמחבר לעיל להניח פוטר ש״ר וי״ל דמ״מ ברכת להניח עדיף טפי דימשמש בש״י:
+
+
+###### Peri Megadim on Orach Chayim, Eshel Avraham 25:23:1
+
+[https://torahapp.org/share/book/Peri%20Megadim%20on%20Orach%20Chayim/s/Eshel%20Avraham/r/25:23:1](https://torahapp.org/share/book/Peri%20Megadim%20on%20Orach%20Chayim/s/Eshel%20Avraham/r/25:23:1)
+
+
+ובתחלת עמ״א. בב״י כתב דלאחר ההידוק מברך דהוי כהזיזם אדעת להחזיר׳ מיד דחוזר ומברך ועד״מ וא״כ היה להר״ב להגיה כאן אפי׳ לאחר ההידוק אין מברך לפי מ״ש י״א שלא לברך באדעתא להחזיר מיד ואף די״ל דעשיית הקשר הוי הפסק גדול והואיל ונעשה ההידוק וחיילא הברכה מש״ה צריך לברך וכמ״ש באות כ״ד מ״מ מדלא הגיה הר״ב באם לאחר ההידוק והניח ש״ר הותר ההידוק דא״צ לברך כמו בחלצן אדעתא להחזיר מיד ש״מ דכאן גרע מהזיזם אדעתא להחזיר כיון דהותר שלא בכוונה וכמ״ש באות כ״ה. ומ״ש למ״ש השל״ה באות כ״א דנשמטו שלא מדעת אפ״ה א״צ לברך ה״ה לאחר ההידוק נפסק הקישור י״ל קצת ועוד דשאני עשיית הקשר דהוי הפסק גדול ואהא דאם הותר ש״י לאחר הנחת ש״ר הול״ל כן באות כ״ה דלדידן בשם של״ה א״צ לברך כאן. ומיהו לדינא גם הט״ז כתב באות י״ג דנפסק הקשר לאחר ההידוק אין מברך. ובהותר ההידוק לאחר ש״ר נמי לשל״ה אין לברך:
 
 

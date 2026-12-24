@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Tzidkat HaTzadick, Lublin, 1913 (Segments: 271, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 23)
+Version (En): Sefaria Community Translation; Tzidkas Hatzadik trans. Dov Frank; YU Torah miTzion Beit Midrash (Segments: 23)
 
 
 ## Chapter 1

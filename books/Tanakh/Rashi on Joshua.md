@@ -32,10 +32,10 @@ Version (En): The Book of Joshua, Metsudah Publications, 1997 (Segments: 362)
 **וַיְהִי אַחֲרֵי מוֹת משֶׁה** מְחוּבָּר עַל סֵדֶר הַתּוֹרָה הַמְסַיֶּימֶת בִּפְטִירַת משֶׁה, וְזֶה מְחוּבָּר לָהּ.
 
 
-**And after the death of Moshe.** This is connected to the chapter of the Torah¹ in *Tanach* such as Ruth, Esther, Yonah that begin with the word וַיְהִי, and it was, that are not connected to any previous event. But here the beginning is definitely connected with the conclusion of *Sefer Devorim* where the death of Moshe is related. which concluded with the passing of Moshe;² and this (Seifer Yehoshua) is connected to it.³
+**And after the death of Moshe.** This is connected to the chapter of the Torah¹ which concluded with the passing of Moshe;² and this (Seifer Yehoshua) is connected to it.³
 
 footnotes:
-¹ The spirit of prophecy did not rest upon Yehoshua until the thirty day mourning period for Moshe was over. It was then that God began to speak to him and command him to begin the conquest of Eretz Yisroel. Yehoshua was in a state of sadness and the spirit of propecy does not rest upon a person who is sad. There are other Seforim
+¹ The spirit of prophecy did not rest upon Yehoshua until the thirty day mourning period for Moshe was over. It was then that God began to speak to him and command him to begin the conquest of Eretz Yisroel. Yehoshua was in a state of sadness and the spirit of propecy does not rest upon a person who is sad. There are other Seforim in Tanach such as Ruth, Esther, Yonah that begin with the word וַיְהִי, and it was, that are not connected to any previous event. But here the beginning is definitely connected with the conclusion of Sefer Devorim where the death of Moshe is related.
 ² Devorim 34:5,6,7,8.
 ³ Devorim 34:9.
 
@@ -51,11 +51,11 @@ footnotes:
 **משֶׁה עַבְדִּי מֵת** וְאִילּוּ הָיָה קַיָּים, בּוֹ הָיִיתִי חָפֵץ. וְרַבּוֹתֵינוּ דְּרָשׁוּהוּ (תמורה טז א) עַל שְׁלשֶׁת אֲלָפִים הֲלָכוֹת שֶׁנִּשְׁתַּכְּחוּ בִּימֵי אֶבְלוֹ שֶׁל משֶׁה. בָּא יְהוֹשֻׁעַ וְשָׁאַל, אָמַר לוֹ הַקָּבָּ"ה: משֶׁה עַבְדִּי מֵת וְהַתּוֹרָה עַל שְׁמוֹ נִקְרֵאת, לוֹמַר לְךָ אִי אֶפְשָׁר, צֵא וְטוֹרְדָן בְּמִלְחָמָה.
 
 
-**Moshe, My servant is dead.** But if he were alive,⁴ this is connected to what follows: Since he is dead, you must arouse yourself and cross this Jordan. I would have wanted him [as the leader].⁵ Hashem said that if Moshe was still alive, you would be unable to cross the Jordon because of the decree preventing him from crossing the Jordon. See Bamidbar 20:12; Ibid 27:12,13. Our Sages explain [that this passage is a reference] [to the three thousand laws that were forgotten] during the period of mourning for Moshe. Yehoshua then came and asked.⁶ the Holy One blessed is He, said to him: “Moshe, My servant is dead, and the Torah is called on his name, which is like telling you that it is impossible.⁷ Go and burden them with battles.”⁸
+**Moshe, My servant is dead.** But if he were alive,⁴ I would have wanted him [as the leader].⁵ Our Sages explain [that this passage is a reference] [to the three thousand laws that were forgotten] during the period of mourning for Moshe. Yehoshua then came and asked.⁶ the Holy One blessed is He, said to him: “Moshe, My servant is dead, and the Torah is called on his name, which is like telling you that it is impossible.⁷ Go and burden them with battles.”⁸
 
 footnotes:
-⁴ According to Rashi,
-⁵ According to Metsudas Dovid,
+⁴ According to Rashi, this is connected to what follows: Since he is dead, you must arouse yourself and cross this Jordan.
+⁵ According to Metsudas Dovid, Hashem said that if Moshe was still alive, you would be unable to cross the Jordon because of the decree preventing him from crossing the Jordon. See Bamidbar 20:12; Ibid 27:12,13.
 ⁶ When the Bnei Yisroel realized that they had forgotten so many laws of the Torah, they came to Yehoshua and asked him to teach them the laws, but he too had forgotten many of them. He wanted Hashem to reveal those forgotten laws to him.
 ⁷ Since the Torah is referred to as תּוֹרַת משֶׁה, the Torah of Moshe, and Moshe is dead, these laws cannot be reenacted.
 ⁸ God told Yehoshua to get the people occupied with conquering the land. He told him to begin preparations to cross the Jordan and this would cause them to forget about the laws that were lost to them. This refers to the battles of conquest that were required to capture the land.
@@ -166,10 +166,10 @@ This includes all the land of the Chitim.
 **תַּשְׂכִּיל** תַּצְלִיחַ.
 
 
-תַּשְּׁכִּיל—You will be successful.¹³).
+תַּשְּׁכִּיל—You will be successful.¹³
 
 footnotes:
-¹³ People consider that a successful person is a smart person. That is why the word תַּשְׂכִּיל—is associated with the word תַּצְלִיחַ. (Metsudas Tzion
+¹³ People consider that a successful person is a smart person. That is why the word תַּשְׂכִּיל—is associated with the word תַּצְלִיחַ. (Metsudas Tzion).
 
 
 
@@ -183,10 +183,10 @@ footnotes:
 **סֵפֶר הַתּוֹרָה הַזֶּה** סֵפֶר מִשְׁנֵה תּוֹרָה הָיָה לְפָנָיו.
 
 
-**This Sefer Torah.¹⁴ implies a specific Book of the Torah. Which one? Thus *Rashi* comments that it refers to Sefer Devorim that was before Him.** The *Sefer Devorim* was before Him.
+**This Sefer Torah.¹⁴** The *Sefer Devorim* was before Him.
 
 footnotes:
-¹⁴ This Sefer Torah
+¹⁴ This Sefer Torah implies a specific Book of the Torah. Which one? Thus Rashi comments that it refers to Sefer Devorim that was before Him.
 
 
 ###### Rashi on Joshua 1:8:2
@@ -197,10 +197,10 @@ footnotes:
 **וְהָגִיתָ בּוֹ** וְהִתְבּוֹנַנְתָּ בּוֹ, כָּל הִגָּיוֹן שֶׁבַּתּוֹרָה בַּלֵּב, כְּמָה דְּאַתְּ אָמַר (תהלים יט טו): וְהֶגְיוֹן לִבִּי לְפָנֶיךָ, (ישעיהו לג יח): לִבְּךָ יֶהְגֶּה אֵימָה.
 
 
-**And you shall meditate in it.** Every expression of הִגָיוֹן in the Torah refers to the [meditation] of the heart,¹⁵ says that הִגָיוֹן sometimes refers to speech as it is written: And my tongue will speak (תֶּהְגֶה) of Your righteousness (Tehillim 35:28). as it is said, ‘And the thoughts of my heart before you;’¹⁶ ‘Your heart will give forth fearful thoughts.’¹⁷
+**And you shall meditate in it.** Every expression of הִגָיוֹן in the Torah refers to the [meditation] of the heart,¹⁵ as it is said, ‘And the thoughts of my heart before you;’¹⁶ ‘Your heart will give forth fearful thoughts.’¹⁷
 
 footnotes:
-¹⁵ Metsudas Tzion
+¹⁵ Metsudas Tzion says that הִגָיוֹן sometimes refers to speech as it is written: And my tongue will speak (תֶּהְגֶה) of Your righteousness (Tehillim 35:28).
 ¹⁶ Tehillim 19:15.
 ¹⁷ Yeshayahu 33:18.
 
@@ -250,10 +250,10 @@ footnotes:
 **הָכִינוּ לָכֶם צֵדָה** כָּל דָּבָר הַצָּרִיךְ לַדֶּרֶךְ וּכְלֵי זֵינָם לַמִּלְחָמָה אָמַר לָהֶם לְתַקֵּן, שֶׁאִם אַתָּה אוֹמֵר בְּמַאֲכָל וּבְמִשְׁתֶּה, הֲרֵי הָיוּ מִסְתַּפְּקִים בַּמָּן שֶׁבִּכְלֵיהֶם עַד ט"ז בְּנִיסָן, וְכֵן הוּא אוֹמֵר (לקמן ה יב): וַיִּשְׁבֹּת הַמָּן מִמָּחֳרָת (מִפִּי רַבִּי).
 
 
-**Prepare your travel needs.** [Prepare] everything necessary for (traveling) and weapons for the [upcoming] battle, he said to them. You cannot say the צֵדָה refers to food and drink²⁰ maintains that while they still ate of the *manna,* they bought other varieties of food from the non-Jewish merchants, and it was these foods that they were commanded to prepare. for they had sufficient *manna* in their vessels to last them untill the sixteenth of Nissan, and so it is said:²¹ ‘The manna ceased on the morrow.’
+**Prepare your travel needs.** [Prepare] everything necessary for (traveling) and weapons for the [upcoming] battle, he said to them. You cannot say the צֵדָה refers to food and drink²⁰ for they had sufficient *manna* in their vessels to last them untill the sixteenth of Nissan, and so it is said:²¹ ‘The manna ceased on the morrow.’
 
 footnotes:
-²⁰ Metsudas Dovid
+²⁰ Metsudas Dovid maintains that while they still ate of the manna, they bought other varieties of food from the non-Jewish merchants, and it was these foods that they were commanded to prepare.
 ²¹ Chapter 5:12.
 
 
@@ -448,10 +448,10 @@ footnotes:
 **וְהַשַּׁעַר סָגָרוּ** הַשּׁוֹעֲרִים.
 
 
-**And the shut the gate.** The gatekeepers shut the gate.¹⁵ this refers to the gate of the city. The pursuers suspected that the spies were still in the city and by shutting the gates, they would be locked in and they would be able to find them.
+**And the shut the gate.** The gatekeepers shut the gate.¹⁵
 
 footnotes:
-¹⁵ According to Metsudas Dovid
+¹⁵ According to Metsudas Dovid this refers to the gate of the city. The pursuers suspected that the spies were still in the city and by shutting the gates, they would be locked in and they would be able to find them.
 
 
 
@@ -507,11 +507,11 @@ footnotes:
 **עַד שׁוֹב הָרֹדְפִים** רָאֲתָה בְּרוּחַ הַקֹּדֶשׁ שֶׁיָּשׁוּבוּ לְסוֹף שְׁלשֶׁת יָמִים.
 
 
-**Until the pursuers return.**¹⁶ She must have had Divine inspiration to know they would return after three days.¹⁷ maintains that she reasoned that it was a day’s journey from Yericho to the Jordan. They would spend a day searching for the spies and then return to Yericho making a total of three days.
+**Until the pursuers return.**¹⁶ She must have had Divine inspiration to know they would return after three days.¹⁷
 
 footnotes:
 ¹⁶ How could she possibly have known that the pursuers would be coming back after three days?
-¹⁷ Radak
+¹⁷ Radak maintains that she reasoned that it was a day’s journey from Yericho to the Jordan. They would spend a day searching for the spies and then return to Yericho making a total of three days.
 
 
 
@@ -595,10 +595,10 @@ footnotes:
 **וַהֲלַכְתֶּם אַחֲרָיו.** נִשְׁתַּנָּה הַמַּסָּע הַזֶּה מִשְּׁאָר מַסָּעוֹת, שֶׁכָּל זְמָן שֶׁמֹּשֶׁה הָיָה קַיָּים הָיָה עַמּוּד הֶעָנָן נוֹסֵעַ תְּחִלָּה, וּמַרְאֶה לָהֶם הַדֶּרֶךְ וְהָאָרוֹן נוֹסֵעַ אַחַר ב' דְּגָלִים, עַכְשָׁיו הָאָרוֹן נוֹסֵעַ תְּחִלָּה.
 
 
-**And follow it.** This journey was different than other journeys. During Moshe’s lifetime, the Pillar of Clouds would head the procession, and show them the way, and the Ark¹ or Covenant but it is also referred to in Scripture as the אַרוֹן הָעֵדוּת, the Ark of Testimony (see Chapter 4:16) because of the Two Tablets inscribed with the Ten Commandments that were placed in the Ark. would [first begin to] move after two divisions [lit. flags]² had left, but now the Ark would travel first.
+**And follow it.** This journey was different than other journeys. During Moshe’s lifetime, the Pillar of Clouds would head the procession, and show them the way, and the Ark¹ would [first begin to] move after two divisions [lit. flags]² had left, but now the Ark would travel first.
 
 footnotes:
-¹ The ark is here referred to as the Ark of the Bris
+¹ The ark is here referred to as the Ark of the Bris or Covenant but it is also referred to in Scripture as the אַרוֹן הָעֵדוּת, the Ark of Testimony (see Chapter 4:16) because of the Two Tablets inscribed with the Ten Commandments that were placed in the Ark.
 ² The twelve tribes of the Bnei Yisroel were divided into four divisions or units, three tribes to a unit. When they travelled in the wilderness, two divisions of six tribes would depart the camp, to be followed by the Ark: and the other two divisions would then follow the Ark. Thus the Ark was always amidst the Bnei Yisroel.
 
 
@@ -610,10 +610,10 @@ footnotes:
 **וְהַכֹּהֲנִים הַלְוִיִּם** לְפִי שֶׁיָּצְאוּ כּוּלָּם מִלֵּוִי (אֲבִי) אֲבִי עַמְרָם נִקְרְאוּ לְוִיּם, כְּמוֹ שֶׁפֵּרְשׁוּ רַבּוֹתֵינוּ בִּבְרֵאשִׁית רַבָּה: בְּמ"ח מְקוֹמוֹת נִקְרְאוּ הַכֹּהֲנִים לְוִיּם. וְזֶה טַעְמוֹ שֶׁל דָּבָר (מפּי רבּי).
 
 
-**The *Kohanim,* the Levites.** Since they all descended from Levi who was the father of Amram, they [the *Kohanim*] are called Levites,³ were Levites, the Levites were not *Kohanim,* because the *Kehunah* was confined to the descendants of Aharon. as our Sages explain in *Breishis Rabbah,* ‘That there are forty eight places where the *Kohanim* are referred to as Levites.’
+**The *Kohanim,* the Levites.** Since they all descended from Levi who was the father of Amram, they [the *Kohanim*] are called Levites,³ as our Sages explain in *Breishis Rabbah,* ‘That there are forty eight places where the *Kohanim* are referred to as Levites.’
 
 footnotes:
-³ While it is true that all Kohanim
+³ While it is true that all Kohanim were Levites, the Levites were not Kohanim, because the Kehunah was confined to the descendants of Aharon.
 
 
 
@@ -653,10 +653,10 @@ footnotes:
 **כְּאַלְפַּיִם אַמָּה** כְּדֵי שֶׁתִּהְיוּ יְכוֹלִין לֵילֵךְ וּלְהִתְפַּלֵּל לְפָנָיו בְּשַׁבָּת, כָּךְ מְפוֹרָשׁ בְּמִדְרַשׁ תַּנְחוּמָא, לְפִי שֶׁיָּדַע שֶׁעֲתִידִין לִהְיוֹת צָרִים לִפְנֵי יְרִיחוֹ בַּשַּׁבָּת.
 
 
-**Two thousand Amos.** To permit them to go and to pray before the Ark on Shabbos.⁶ was the limit permitted for a Jew to walk outside his domain on Shabbos. This is the explanation of Midrash Tanchumah, for Yehoshua knew that eventually they would beseige Yericho on Shabbos.
+**Two thousand Amos.** To permit them to go and to pray before the Ark on Shabbos.⁶ This is the explanation of Midrash Tanchumah, for Yehoshua knew that eventually they would beseige Yericho on Shabbos.
 
 footnotes:
-⁶ Two thousand Amos
+⁶ Two thousand Amos was the limit permitted for a Jew to walk outside his domain on Shabbos.
 
 
 ###### Rashi on Joshua 3:4:4
@@ -919,10 +919,10 @@ footnotes:
 **כָּל יְמֵי קָצִיר** שֶׁיְּמֵי נִיסָן יְמֵי קָצִיר הֵם.
 
 
-**During the entire harvest time.** The days of Nissan coincide with the harvest.¹⁵ says this increase of the flood level of the Jordan naturally increased the magnitude of the miracle of its waters being cut off.
+**During the entire harvest time.** The days of Nissan coincide with the harvest.¹⁵
 
 footnotes:
-¹⁵ The crossing of the Jordan took place during the month of Nissan. Metsudas Dovid
+¹⁵ The crossing of the Jordan took place during the month of Nissan. Metsudas Dovid says this increase of the flood level of the Jordan naturally increased the magnitude of the miracle of its waters being cut off.
 
 
 
@@ -1157,11 +1157,11 @@ footnotes:
 **וְיַעֲלוּ מִן הַיַּרְדֵּן** 'וְיַעַבְרוּ' אֵין כְּתִיב כָּאן, אֶלָּא 'וְיַעֲלוּ', לָמַדְנוּ שֶׁעַל הַשָּׂפָה שֶׁהָיוּ עוֹמְדִין אֶצְלָהּ עָלוּ, וְאִי אֶפְשָׁר לוֹמַר שֶׁהָיוּ עוֹמְדִין אֵצֶל שְׂפַת הַיַּרְדֵּן שֶׁבַּמַּעֲרָב, שֶׁהֲרֵי נֶאֱמַר לְמַעְלָה (ג טו) נִטְבְּלוּ רַגְלֵי הַכֹּהֲנִים בִּקְצֵה הַמַּיִם, וְשָׁם נֶאֱמַר וַיַּעַמְדוּ הַכֹּהֲנִים וְכָל יִשְׂרָאֵל עוֹבְרִים.
 
 
-**Have them come up out of the Jordan.** It is not written, ‘have them cross’ but rather ‘have them come up.’ From this we learn that from the bank upon which they were standing did they come up. And it is impossible to claim that they were standing beside the western bank of the Jordan, for it is said previously, ‘that the feet of the *Kohanim* were immersed in the edge of the water.’⁵ And there it is said, ‘And the *Kohanim* remained standing— and all the Bnei Yisroel crossed over.’⁶ remained standing at the point of entrance, they were on the Eastern bank of the Jordan.
+**Have them come up out of the Jordan.** It is not written, ‘have them cross’ but rather ‘have them come up.’ From this we learn that from the bank upon which they were standing did they come up. And it is impossible to claim that they were standing beside the western bank of the Jordan, for it is said previously, ‘that the feet of the *Kohanim* were immersed in the edge of the water.’⁵ And there it is said, ‘And the *Kohanim* remained standing— and all the Bnei Yisroel crossed over.’⁶
 
 footnotes:
 ⁵ Chapter 3:15.
-⁶ Ibid 16. Obviously since the Bnei Yisroel crossed the Jordan from East to West, and the Kohanim
+⁶ Ibid 16. Obviously since the Bnei Yisroel crossed the Jordan from East to West, and the Kohanim remained standing at the point of entrance, they were on the Eastern bank of the Jordan.
 
 
 
@@ -1589,10 +1589,10 @@ footnotes:
 **וְהָיְתָה הָעִיר חֵרֶם** הֶקְדֵּשׁ, כִּי הַיּוֹם שַׁבַּת קֹדֶשׁ, וְרָאוּי לִהְיוֹת קֹדֶשׁ שָׁלָל הַנִּשְׁלָל בּוֹ.
 
 
-**And the city shall be consecrated.** It shall be sacred, for that day was the holy Shabbos,³ maintains that Yehoshua issued this edict by Divine ordination, but also mentions that the Sages were of the opinon that Yehoshua issued this edict on his own. and it was therefore fitting that all the booty that was taken be holy.
+**And the city shall be consecrated.** It shall be sacred, for that day was the holy Shabbos,³ and it was therefore fitting that all the booty that was taken be holy.
 
 footnotes:
-³ See Rashi to verse 15. Radak
+³ See Rashi to verse 15. Radak maintains that Yehoshua issued this edict by Divine ordination, but also mentions that the Sages were of the opinon that Yehoshua issued this edict on his own.
 
 
 
@@ -1825,10 +1825,10 @@ footnotes:
 **וַיַּקְרֵב אֶת יִשְׂרָאֵל** לִפְנֵי הַחֹשֶׁן, מָקוֹם שֶׁהַשְּׁבָטִים כְּתוּבִים, וּמָסַר לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא סִימָן, שֶׁהַשֵּׁבֶט שֶׁחָטָא אַבְנוֹ כָּהָה, וְכָהֲתָה אַבְנוֹ שֶׁל יְהוּדָה.
 
 
-**And brought the Bnei Yisroel near.** He brought them in front of the *Choshen*¹⁶ was one of the sacred garments worn by the *Kohein Gadol.* The Divine decisions were given through the letters inscribed on the *Choshen.* on which the names of the tribes were inscribed. The Holy One, blessed is He, gave him a sign— the stone of the sinning tribe will fade, and the stone inscribed with Yehudah’s name, faded.
+**And brought the Bnei Yisroel near.** He brought them in front of the *Choshen*¹⁶ on which the names of the tribes were inscribed. The Holy One, blessed is He, gave him a sign— the stone of the sinning tribe will fade, and the stone inscribed with Yehudah’s name, faded.
 
 footnotes:
-¹⁶ The Choshen
+¹⁶ The Choshen was one of the sacred garments worn by the Kohein Gadol. The Divine decisions were given through the letters inscribed on the Choshen.
 
 
 
@@ -1908,10 +1908,10 @@ footnotes:
 **וָאֵרֶא בַשָּׁלָל** הִתְבּוֹנַנְתִּי בְּמַה שֶּׁכָּתוּב בַּתּוֹרָה (דברים כ יד): וְאָכַלְתָּ [אֶת־שְׁלַל] וְגוֹ'.
 
 
-**I saw amidst the spoils**—I gave thought to what is written in the Torah,²⁴ understands וָאֵרֶה as referring to intellectual comprehension. ‘and you shall consume, [the booty] etc.’²⁵
+**I saw amidst the spoils**—I gave thought to what is written in the Torah,²⁴ ‘and you shall consume, [the booty] etc.’²⁵
 
 footnotes:
-²⁴ Rashi
+²⁴ Rashi understands וָאֵרֶה as referring to intellectual comprehension.
 ²⁵ Devorim 20:14. Ochan took this verse as a command to consume the booty captured from the enemy.
 
 
@@ -2293,11 +2293,11 @@ footnotes:
 **וַיִּכְתָּב־שָׁם עַל הָאֲבָנִים** הֵן הֵנָּה הָאֲבָנִים הָאֲמוּרִים לְמַעְלָה, לְאַחַר מַעֲשֶׂה זֶה קִפְּלוּ (קלפו) הַסִּיד מֵעֲלֵיהֶם וֶהֱבִיאוּם הַגִּלְגָּל.
 
 
-**And there he wrote on the stones.**⁹ There are the same stones mentioned above.(4:20) After the altar was built, they scraped off the whitewash¹⁰it was written. According to Rabbi Yehudah it written directly on the stones, and later whitewashed as the verse states, “you are to write on them—and coat them with whitewash.” (Devorim 27:3,4.) Rabbi Shimon said that if they were whitewashed on top of the writing no one would be able to read it, which would defeat the purpose of the commandment. According to him the whitewash was put on first, to make the stones easier to write on and easier to read. (See Maseches Sotah 35). and brought them to Gilgal.¹¹
+**And there he wrote on the stones.**⁹ There are the same stones mentioned above.(4:20) After the altar was built, they scraped off the whitewash¹⁰ and brought them to Gilgal.¹¹
 
 footnotes:
 ⁹ There are different opinions as to what Yehoshua wrote on the stones. Some say that he wrote only Seifer Devorim which is itself the repetition of the Torah, as Moshe taught the Bnei Yisroel in the last year of the forty years in the wilderness—Seifer Devorim is referred to as מִשְׁנֵה תּוֹרָה, which means the repetition or copy of the Torah, which are the exact words used in this verse. Others say that he only wrote the Ten Commandments as they are recorded in Seifer Devorim (5:6-18). Most commentators maintain that Yehoshua wrote the entire Torah from beginning to end, and that it was a literal copy of the Torah.
-¹⁰ There are different opinions concerning how
+¹⁰ There are different opinions concerning how it was written. According to Rabbi Yehudah it written directly on the stones, and later whitewashed as the verse states, “you are to write on them—and coat them with whitewash.” (Devorim 27:3,4.) Rabbi Shimon said that if they were whitewashed on top of the writing no one would be able to read it, which would defeat the purpose of the commandment. According to him the whitewash was put on first, to make the stones easier to write on and easier to read. (See Maseches Sotah 35).
 ¹¹ See Devorim 27:2 and Rashi’s comments there.
 
 
@@ -2312,10 +2312,10 @@ footnotes:
 **לְבָרֵךְ אֶת הָעָם יִשְׂרָאֵל בָּרִאשׁוֹנָה** לְהַקְדִּים בְּרָכוֹת לִקְלָלוֹת: בָּרוּךְ הָאִישׁ אֲשֶׁר לֹא יַעֲשֶׂה פֶסֶל וּמַסֵּכָה.
 
 
-**To bless the people of Yisroel first.** To pronounce the blessings before the curses,¹² began to recite the blessings and the curses. Although the Torah mentions only the curses, each curse was actually preceded by a corresponding blessing. (See Rashi to Devorim 27:12). “Blessed is the man who will not make a statue or a molten image.”
+**To bless the people of Yisroel first.** To pronounce the blessings before the curses,¹² “Blessed is the man who will not make a statue or a molten image.”
 
 footnotes:
-¹² When all the tribes were assembled (as described in Devorim 27:12,13,) the Levi’im
+¹² When all the tribes were assembled (as described in Devorim 27:12,13,) the Levi’im began to recite the blessings and the curses. Although the Torah mentions only the curses, each curse was actually preceded by a corresponding blessing. (See Rashi to Devorim 27:12).
 
 
 
@@ -2374,10 +2374,10 @@ footnotes:
 **וּמְצֹרָרִים** לְשׁוֹן מְבוּקָּעִים, לְשׁוֹן אֲרַמִּי: צִירְיָא דְּחִיטֵּי דְּמָצְרִי זִיקֵי.
 
 
-**And tied together.** מְצרָרִים is another expression of מְבוּקָעִים (split), which is an Aramaic expression, “The cleft of the wheat.”⁶ of the other, so that the water does not cover it on all sides and it will cause fermentation. “Which makes the wine-skin burst.”⁷
+**And tied together.** מְצרָרִים is another expression of מְבוּקָעִים (split), which is an Aramaic expression, “The cleft of the wheat.”⁶ “Which makes the wine-skin burst.”⁷
 
 footnotes:
-⁶ See Pesachim 40A. Rabbi Yoseph said: A man must not scald two grains of wheat together, lest one becomes wedged in the cleft
+⁶ See Pesachim 40A. Rabbi Yoseph said: A man must not scald two grains of wheat together, lest one becomes wedged in the cleft of the other, so that the water does not cover it on all sides and it will cause fermentation.
 ⁷ See Avodah Zara 30A. There is a type of wine which is considered “strong wine,” and it is known to make the wine-skin burst. According to most commentaries however, the word מְצרָרִים is translated tied up.
 
 
@@ -2409,10 +2409,10 @@ footnotes:
 **אוּלַי בְּקִרְבִּי אַתָּה יוֹשֵׁב** שֶׁמָּא מִיּוֹשְׁבֵי הָאָרֶץ אַתֶּם.
 
 
-**Maybe you really live in our midst.** Perhaps you are of those who dwell in the land.⁹ said, but it is read וַיאמַר אִישׁ “the *man* of Yisroel said.” They all spoke together as a single person who had doubts about the truth of their presentation.
+**Maybe you really live in our midst.** Perhaps you are of those who dwell in the land.⁹
 
 footnotes:
-⁹ The Torah explicitly states that the inhabitants of the land of Canaan were to be totally destroyed. It was forbidden to make any sort of treaty with them, as it is said “Do not make a treaty with them or with their gods.” (Shemos 23:32). The men of Givon therefore attempted to portray themselves as people who were not of Canaan and therefore not included in the destruction that was to befall all those who were inhabitants of the land. The verse states וַיאמְרוּ אִישׁ, and they
+⁹ The Torah explicitly states that the inhabitants of the land of Canaan were to be totally destroyed. It was forbidden to make any sort of treaty with them, as it is said “Do not make a treaty with them or with their gods.” (Shemos 23:32). The men of Givon therefore attempted to portray themselves as people who were not of Canaan and therefore not included in the destruction that was to befall all those who were inhabitants of the land. The verse states וַיאמְרוּ אִישׁ, and they said, but it is read וַיאמַר אִישׁ  “the man of Yisroel said.” They all spoke together as a single person who had doubts about the truth of their presentation.
 
 
 
@@ -2715,10 +2715,10 @@ footnotes:
 **יָמִים רַבִּים עָשָׂה יְהוֹשֻׁעַ** בִּגְנוּתוֹ סִפֵּר הַכָּתוּב, שֶׁהָיָה מִתְכַּוֵּון לִדְחוֹת אֶת כִּבּוּשׁ הָאָרֶץ כְּדֵי לְהַאֲרִיךְ יָמָיו, לְפִי שֶׁנֶּאֱמַר (לעיל א י): וְאַתָּה תַּנְחִלֶנָּה אוֹתָם, בְּמִדְרַשׁ תַּנְחוּמָא.
 
 
-**For many days did Yehoshua.** This verse was said to criticize Yehoshua, who intended to delay the conquest of the land, in order to lengthen his days, for it is said, “And you will apportion it to them.”⁶ Because he was reluctant to complete the conquest, God punished him, and as soon as the apportioning of the land was completed he died. He was then one hundred and ten years old. Were it not for this, he would have lived ten more years, till one hundred and twenty as did his master, Moshe. From *Midrash Tanchumah.*
+**For many days did Yehoshua.** This verse was said to criticize Yehoshua, who intended to delay the conquest of the land, in order to lengthen his days, for it is said, “And you will apportion it to them.”⁶ From *Midrash Tanchumah.*
 
 footnotes:
-⁶ It took seven years for Yehoshua to conquer the whole land. Our Sages say that he could have conquered the land more quickly. It did not have to take seven years. Yehoshua was reluctant to complete the conquest of the land and divide it between the tribes. He was afraid that once he completed it, he would die. He knew his mission in life was to bring Bnei Yisroel into Eretz Yisroel and settle them there. Once his mission was completed, his life would have no further purpose. See Devorim 31:7
+⁶ It took seven years for Yehoshua to conquer the whole land. Our Sages say that he could have conquered the land more quickly. It did not have to take seven years. Yehoshua was reluctant to complete the conquest of the land and divide it between the tribes. He was afraid that once he completed it, he would die. He knew his mission in life was to bring Bnei Yisroel into Eretz Yisroel and settle them there. Once his mission was completed, his life would have no further purpose. See Devorim 31:7 Because he was reluctant to complete the conquest, God punished him, and as soon as the apportioning of the land was completed he died. He was then one hundred and ten years old. Were it not for this, he would have lived ten more years, till one hundred and twenty as did his master, Moshe.
 
 
 
@@ -3093,10 +3093,10 @@ footnotes:
 **כִּי הָיוּ בְּנֵי יוֹסֵף שְׁנֵי מַטּוֹת** תַּחַת שֵׁבֶט לֵוִי.
 
 
-**The descendants of Yoseif were two tribes.** In place of the tribe of Levi.¹ were not to be given a portion of the land. The land was to be divided only among the other eleven tribes. The children of Menashe and Ephraim were counted as two tribes so that the land would be divided by twelve tribes. This came about through the will of Yaakov, who told Yoseif that his two sons, Ephraim and Menashe, would be considered as his own two son, Reuven and Shimon. (See Bereishis 48:7) This is mentioned here to explain how Yehoshua was to divide the land among nine and half tribes, when without Levi, there would be only eight and a half. We are told therefore that Menashe and Ephraim were counted as two tribes, thus this would compensate for the omission of Levi.
+**The descendants of Yoseif were two tribes.** In place of the tribe of Levi.¹
 
 footnotes:
-¹ Moshe and Yehoshua were commanded that the Levi’im
+¹ Moshe and Yehoshua were commanded that the Levi’im were not to be given a portion of the land. The land was to be divided only among the other eleven tribes. The children of Menashe and Ephraim were counted as two tribes so that the land would be divided by twelve tribes. This came about through the will of Yaakov, who told Yoseif that his two sons, Ephraim and Menashe, would be considered as his own two son, Reuven and Shimon. (See Bereishis 48:7) This is mentioned here to explain how Yehoshua was to divide the land among nine and half tribes, when without Levi, there would be only eight and a half. We are told therefore that Menashe and Ephraim were counted as two tribes, thus this would compensate for the omission of Levi.
 
 
 
@@ -3397,10 +3397,10 @@ footnotes:
 **וְעָלָה הַגְּבוּל אֶבֶן בֹּהַן** כָּל מַה שֶּׁהוֹלֵךְ עַד יְרוּשָׁלַיִם הוּא עוֹלֶה.
 
 
-**The boundary went up to Even bohan.** As the border line goes toward Yerushalayim, it becomes elevated⁹ the city was called *Even,* and the ruler of the city was a man by the name of Bohan, son of Reuvein. According to *Metzudos Tzion,* the city itself was called *Even Bohan,* and its ruler was a man called ben Reuvein.
+**The boundary went up to Even bohan.** As the border line goes toward Yerushalayim, it becomes elevated⁹
 
 footnotes:
-⁹ See Rashi to Verse 3. There is a difference of opinion regarding the name of the the place. According to Radak,
+⁹ See Rashi to Verse 3. There is a difference of opinion regarding the name of the the place. According to Radak, the city was called Even, and the ruler of the city was a man by the name of Bohan, son of Reuvein. According to Metzudos Tzion, the city itself was called Even Bohan, and its ruler was a man called ben Reuvein.
 
 
 
@@ -3464,11 +3464,11 @@ footnotes:
 **וְעָלָה וְגו' גֵּי בֶן הִנֹּם** עוֹדֶנּוּ עוֹלֶה מְעַט עַד עֵין עֵיטָם וּמִשָּׁם וָהָלְאָה הוּא יוֹרֵד, וְזֶהוּ שֶׁאָמְרוּ רַבּוֹתֵינוּ ז"ל בִּשְׁחִיטַת קָדָשִׁים (זבחים נד ב): סָבוּר לְמִבְנָיְיהוּ בְּעֵין עֵיטָם שֶׁהוּא גָּבוֹהַּ מִירוּשָׁלַיִם מְעַט.
 
 
-**The boundary went up to the valley of Ben-hinom.** It continued going up somewhat until it reached Ein-itim and from there on it descends. This is what our Rabbis, of blessed memory, said in the chapter of שְׁחִיטַת קָדְשִׁים:¹¹ They considered building [the Beis Ha Mikdosh] in Ein-itim which is a bit higher than Yerushalayim.¹² higher than *Yerushalayim*, but they said, “There is nothing more pleasing about the ox than his shoulders.
+**The boundary went up to the valley of Ben-hinom.** It continued going up somewhat until it reached Ein-itim and from there on it descends. This is what our Rabbis, of blessed memory, said in the chapter of שְׁחִיטַת קָדְשִׁים:¹¹ They considered building [the Beis Ha Mikdosh] in Ein-itim which is a bit higher than Yerushalayim.¹²
 
 footnotes:
 ¹¹ See Maseches Zevachem 54b.
-¹² Since the verse states, “וּבֵין כְּתֵפָיו שָׁכֵן, and He resides between his shoulders,” (Devorim 33:12), they remarked, “Let us descend a little, because the shoulders are below the head.” The verse states that the Almighty will reside between the shoulders of the boundary of Binyomin, i.e., that the Beis Ha Mikdosh which is the resting place of the Shechina, will be built in the area of the Tribe of Binyomin. King David thought it should be built at Ein-itim which is twenty-three  amohs
+¹² Since the verse states, “וּבֵין כְּתֵפָיו שָׁכֵן, and He resides between his shoulders,” (Devorim 33:12), they remarked, “Let us descend a little, because the shoulders are below the head.” The verse states that the Almighty will reside between the shoulders of the boundary of Binyomin, i.e., that the Beis Ha Mikdosh which is the resting place of the Shechina, will be built in the area of the Tribe of Binyomin. King David thought it should be built at Ein-itim which is twenty-three  amohs higher than Yerushalayim, but they said, “There is nothing more pleasing about the ox than his shoulders.
 
 
 ###### Rashi on Joshua 15:8:2
@@ -3616,10 +3616,10 @@ footnotes:
 **קִרְיַת סֵפֶר** רַבּוֹתֵינוּ אָמְרוּ (תמורה טז א): אֵלּוּ הֲלָכוֹת שֶׁנִּשְׁתַּכְּחוּ בִּימֵי אֶבְלוֹ שֶׁל משֶׁה שֶׁהֶחֱזִיר עָתְנִיאֵל בֵּן קְנַז מִפִּלְפּוּלוֹ.
 
 
-**Kiryas Seifer.** Our Rabbis said, “These are the laws that were forgotten during the days of mourning for Moshe, which Osniel, son of Kenaz, rediscovered through his brilliant dialectic scholarship.¹⁶ of Torah, and challenged them to rediscover the forgotten laws. He announced that the one who would overcome, וּלְכָדָה (conquer) these problems would be worthy to become his son-in-law.
+**Kiryas Seifer.** Our Rabbis said, “These are the laws that were forgotten during the days of mourning for Moshe, which Osniel, son of Kenaz, rediscovered through his brilliant dialectic scholarship.¹⁶
 
 footnotes:
-¹⁶ The Hebrew name for Devir was Kiryas Seifer, which means the city of the Book. The Talmud, Maseches, Temurah 16A, relates the following: Rav Yehudah said in the name of Rav, “When Moshe was about to leave this world, he said to Yehoshua, ‘Do you have any questions regarding the laws of the Torah? Ask me about them and I will teach them to you now.’ Yehoshua replied, ‘Rebbe! Did I leave your presence even for an hour? Did I ever travel to another place? Did you yourself not write about me in the Torah, “But his servant Yehoshua, son of Nun, a young man never departed from the Tabernacle.’” (Shemos 33:11) Thus Yehoshua implied that since he served Moshe faithfully for forty years and had studied Torah diligently, there was nothing that he did not know. This was considered a sin for Yehoshua and as a result, he immediately forgot three hundred laws, and seven hundred additional laws became unclear to him. During the month of mourning for Moshe, the Bnei Yisroel forgot many more laws. A total of three thousand laws were forgotten during this period. Rav Avahu said, “Nevertheless they were brought back by Osniel, son of Kenaz through his dialectic scholarship, as it is said, “And Osniel, son of Kenaz, conquered it (Kiryas Seifer).” After Caleiv conquered Chevron he approached the scholars in the Beis Midrash who were called יוֹשְׁבֵי דְבִיר, those who sit in Devir, because they sat all day studying דִבְרֵי תוֹרָה, the words
+¹⁶ The Hebrew name for Devir was Kiryas Seifer, which means the city of the Book. The Talmud, Maseches, Temurah 16A, relates the following: Rav Yehudah said in the name of Rav, “When Moshe was about to leave this world, he said to Yehoshua, ‘Do you have any questions regarding the laws of the Torah? Ask me about them and I will teach them to you now.’ Yehoshua replied, ‘Rebbe! Did I leave your presence even for an hour? Did I ever travel to another place? Did you yourself not write about me in the Torah, “But his servant Yehoshua, son of Nun, a young man never departed from the Tabernacle.’” (Shemos 33:11) Thus Yehoshua implied that since he served Moshe faithfully for forty years and had studied Torah diligently, there was nothing that he did not know. This was considered a sin for Yehoshua and as a result, he immediately forgot three hundred laws, and seven hundred additional laws became unclear to him. During the month of mourning for Moshe, the Bnei Yisroel forgot many more laws. A total of three thousand laws were forgotten during this period. Rav Avahu said, “Nevertheless they were brought back by Osniel, son of Kenaz through his dialectic scholarship, as it is said, “And Osniel, son of Kenaz, conquered it (Kiryas Seifer).” After Caleiv conquered Chevron he approached the scholars in the Beis Midrash who were called יוֹשְׁבֵי דְבִיר, those who sit in Devir, because they sat all day studying דִבְרֵי תוֹרָה, the words of Torah, and challenged them to rediscover the forgotten laws. He announced that the one who would overcome, וּלְכָדָה (conquer) these problems would be worthy to become his son-in-law.
 
 
 
@@ -3681,10 +3681,10 @@ footnotes:
 **אֶרֶץ הַנֶּגֶב** חֲרֵבָה, כְּמוֹ (בראשית ח יג): חָרְבוּ פְּנֵי הָאֲדָמָה, וּמְתַרְגֵּם: נְגִיבוּ, שייקא בְּלַעַ"ז (יְבֵשָׁה), בַּיִת מְנֻגָּב מִכָּל טוּב, אָדָם שֶׁאֵין בּוֹ אֶלָּא תּוֹרָה.
 
 
-**Dry land.** חַרֵבָה —dry,²⁰ land. Rashi therefore explains why it can be translated also as a dry land. which is similar to “The surface of the ground had dried,”²¹ and there Onkelos translates חָרְבוּ as נְגִיבוּ. ²² In French it is rendered sec. [Achsoh said to Caleiv, “You gave me dry land”] I.e., a house that is “dry” of all good, a man who desires only Torah.²³
+**Dry land.** חַרֵבָה —dry,²⁰ which is similar to “The surface of the ground had dried,”²¹ and there Onkelos translates חָרְבוּ as נְגִיבוּ. ²² In French it is rendered sec. [Achsoh said to Caleiv, “You gave me dry land”] I.e., a house that is “dry” of all good, a man who desires only Torah.²³
 
 footnotes:
-²⁰ The verse states  אֶרֶץ הַנֶגֶב, which would usually be translated as a southern
+²⁰ The verse states  אֶרֶץ הַנֶגֶב, which would usually be translated as a southern land. Rashi therefore explains why it can be translated also as a dry land.
 ²¹ See Bereishis 8:13.
 ²² Thus the word נֶגֶב  also implies חֲרֵבָה which means dry. The southern portion of Eretz Yisroel is referred to as the נֶגֶב, because it is the driest part of the land.
 ²³ Achsoh actually complimented her husband, Osniel, who was totally dedicated to God and Torah, and had no desire to enjoy the pleasures of this world. See Maseches Temurah, 16A.
@@ -3895,10 +3895,10 @@ footnotes:
 **וְעָבַר אוֹתוֹ** וְעָבַר הַגְּבוּל אֶת תַּאֲנַת שִׁילֹה, וְעָבַר הַחוּט מִמִּזְרָח שֶׁל יָנוֹחַ כָּל זֶה בְּלִיטַת הָרוֹחַב, עַד 'וְיָצָא הַיַּרְדֵּן', וְשָׁם עִיר וּשְׁמָהּ תַּפּוּחַ, וּמִשָּׁם יִסּוֹב הַחוּט לְמִדַּת אוֹרֶךְ הַגְּבוּל יָמָּה לְנַחַל קָנָה.
 
 
-**And passed by it.** The boundary passed by Taanis-shiloh,³ were permitted to be sacrificed and eaten in Shiloh, such as: *Shelamin,* (peace-offerings) *Todah,* (thanksgiving-offerings) the *korban Pesach,* (the paschal lamb) and the first-born offerings. Various tithes (maasir) could also be brought to the Mishkan at Shiloh. After the Mishkan at Shiloh was destroyed, the people mourned as they would at the destruction of the Beis Hamikdosh in Yerushalayim. Whenever they passed by its ruins they wood weep and mourn. It was therefore known as Taanis-Shiloh, which implies the mourning of Shiloh. and the boundary line passed east of Yonoach. This was all included in the bulge of the width, which terminated at the Jordan, and there was a city named Tapuach. From there the boundary line turned to the measure of the length of the westward boundary to the brook of Konnoh
+**And passed by it.** The boundary passed by Taanis-shiloh,³ and the boundary line passed east of Yonoach. This was all included in the bulge of the width, which terminated at the Jordan, and there was a city named Tapuach. From there the boundary line turned to the measure of the length of the westward boundary to the brook of Konnoh
 
 footnotes:
-³ This refers to Shiloh, where the Mishkan was to be built. This new Mishkan was built with walls of stone and was more permanent than the Mishkan that Moshe built with wooden walls. This Mishkan remained standing in Shiloh for 369 years. In many ways it was similar to the Beis HaMikdash that was built in Yerushalayim. Many of the korbonas
+³ This refers to Shiloh, where the Mishkan was to be built. This new Mishkan was built with walls of stone and was more permanent than the Mishkan that Moshe built with wooden walls. This Mishkan remained standing in Shiloh for 369 years. In many ways it was similar to the Beis HaMikdash that was built in Yerushalayim. Many of the korbonas were permitted to be sacrificed and eaten in Shiloh, such as: Shelamin, (peace-offerings) Todah, (thanksgiving-offerings) the korban Pesach, (the paschal lamb) and the first-born offerings. Various tithes (maasir) could also be brought to the Mishkan at Shiloh. After the Mishkan at Shiloh was destroyed, the people mourned as they would at the destruction of the Beis Hamikdosh in Yerushalayim. Whenever they passed by its ruins they wood weep and mourn. It was therefore known as Taanis-Shiloh, which implies the mourning of Shiloh.
 
 
 
@@ -4266,11 +4266,11 @@ footnotes:
 **וַיַשְׁכִּינוּ שָׁם אֶת־אֹהֶל מוֹעֵד** שֶׁעָשׂוּ בַּמִּדְבָּר, וְלֹא הָיָה שָׁם תִּקְרָה, אֶלָּא בַּיִת שֶׁל אֲבָנִים מִלְּמַטָּן וִירִיעוֹת מִלְמַעְלָן, כָּךְ שָׁנִינוּ בִּשְׁחִיטַת קָדָשִׁים (זבחים כד ב).
 
 
-**And there they made a dwelling place for the Tent of Meeting.** [This refers to the Tent of Meeting] that they had constructed in the wilderness.¹ It did not have a roof, but it was a stone structure on the bottom and was covered with curtains above.² remained at Gilgal. They had been too occupied with conquering and dividing the land to establish a permanent dwelling place for the Tent of Meeting. Once they began settling in the land, they established a House of God. The walls of the House were made of stone, and instead of a roof it was covered with curtains of cloth and skins, as it had been when it was constructed in the wilderness. This we learned in Maseches Zevachim.
+**And there they made a dwelling place for the Tent of Meeting.** [This refers to the Tent of Meeting] that they had constructed in the wilderness.¹ It did not have a roof, but it was a stone structure on the bottom and was covered with curtains above.² This we learned in Maseches Zevachim.
 
 footnotes:
 ¹ Since Scripture does not identify the Tent of Meeting, Rashi explains that it is the same one they had constructed in the wilderness.
-² Zevachim 24b. During the fourteen years since they entered Eretz Yisroel, the Mishkan
+² Zevachim 24b. During the fourteen years since they entered Eretz Yisroel, the Mishkan remained at Gilgal. They had been too occupied with conquering and dividing the land to establish a permanent dwelling place for the Tent of Meeting. Once they began settling in the land, they established a House of God. The walls of the House were made of stone, and instead of a roof it was covered with curtains of cloth and skins, as it had been when it was constructed in the wilderness.
 
 
 ###### Rashi on Joshua 18:1:2
@@ -4281,10 +4281,10 @@ footnotes:
 **וְהָאָרֶץ נִכְבְּשָׁה לִפְנֵיהֶם** מִשֶּׁנִּקְבַּע הַמִּשְׁכָּן, הָיְתָה הָאָרֶץ נוֹחָה לִיכָּבֵשׁ לִפְנֵיהֶם.
 
 
-**And the land had been conquered before them.** Once the *Mishkon* was established, it became easier for them to conquer the land.³ they would be blessed with continued victory in the remaining battles of conquest.
+**And the land had been conquered before them.** Once the *Mishkon* was established, it became easier for them to conquer the land.³
 
 footnotes:
-³ The land had actually not been conquered at that point in time, but even though the conquest had not been completed, they had faith that in the merit of the Mishkan,
+³ The land had actually not been conquered at that point in time, but even though the conquest had not been completed, they had faith that in the merit of the Mishkan, they would be blessed with continued victory in the remaining battles of conquest.
 
 
 
@@ -4475,13 +4475,13 @@ footnotes:
 **וְהָיוּ תֹצְאֹתָיו** מִקְצוֹעַ מַעֲרָבִית דְּרוֹמִית שֶׁלּוֹ אֶל קִרְיַת יְעָרִים שֶׁל יְהוּדָה, נִמְצָא רוֹחַב גְּבוּל בִּנְיָמִין נוֹטֵל כָּל רוֹחַב הָאָרֶץ שֶׁבֵּין יְהוּדָה לְאֶפְרַיִם, גְּבוּל דְּרוֹמִי שֶׁלּוֹ עִם גְּבוּל צְפוֹנִי שֶׁל יְהוּדָה, וְשָׁם הָיְתָה יְרוּשָׁלַיִם כְּמוֹ שֶׁאָמוּר לְמַטָּה בָּעִנְיָן, לְפִיכָךְ הָיָה לִשְׁנֵי הַשְּׁבָטִים חֵלֶק בָּהּ, וּגְבוּל צְפוֹנִי שֶׁל בִּנְיָמִין וּדְרוֹמִי שֶׁל אֶפְרַיִם נוֹגְעִין זֶה בָּזֶה, וְשָׁם הָיְתָה שִׁילֹה בְּחֵלֶק אֶפְרַיִם, כְּמָה שֶׁנֶּאֱמַר (תהלים עח ס סז): וַיִּטֹּשׁ מִשְׁכַּן שִׁילֹה וְגוֹמֵר וַיִּמְאַס בְּאֹהֶל יוֹסֵף וּבְשֵׁבֶט אֶפְרַיִם לֹא בָחָר, וְאַף לְבִנְיָמִין הָיָה בּוֹ חֵלֶק, וְכֵן שָׁנִינוּ בִּשְׁחִיטַת קָדָשִׁים (זבחים כד ב): בְּג' מְקוֹמוֹת שָׁרְתָה לָהֶם שְׁכִינָה לְיִשְׂרָאֵל, בְּשִׁילֹה וְנוֹב וּבֵית הָעוֹלָמִים, וּבְכֻלָּן לֹא שָׁרְתָה אֶלָּא בְּחֶלְקוֹ שֶׁל בִּנְיָמִין.
 
 
-**It extended—** From its south-western corner to Kiryas-yearim which belonged to Yehudah. Thus the width of Binyomin’s boundary occupies the entire width of the land between Yehudah and Ephraim. His [Binyomin’s] southern boundary meets with the northern boundary of Yehudah, which was the location of *Yerushalayim*, as is said later in this chapter.⁹ Thus both tribes had a share in it.¹⁰. (See v. 28) The city and the *Beis ha Mikdosh* were situated right on the border of the two tribes. There are various opinions regarding the exact location of the Altar itself. Some say that it was in Binyomin’s portion, while others maintain that it was in the portion of Yehudah. The Northern boundary of Binyomin and the sourthern boundary of Ephraim meet, and Shiloh was located there in the portion of Ephraim, as it is said, ‘And He abandoned the Mishkan of Shiloh, etc., and He abhorred the tent of Yoseif, and the tribe of Ephraim He did not choose.’¹¹ Binyomin too had a share in it [Shiloh], and so we learned in Maseches Zevachim, ‘In three places the Divine Presence rested in Eretz Yisroel: in Shiloh, in Nov and in the Beis ha Mikdosh; and of all of them, it rested only in the portion of Binyomin:¹² where the Beis ha Mikdosh was built. The reason for the pre-eminence of Binyomin in this respect, was the blessing Moshe gave to him, as it is said: “Adonoy’s friend, let him live secure with Him. He hovers protectively over him throughout the day, and He resides between his shoulders.” (Devorim 33:12) The *Shechina,* Divine Presence, resided in Shiloh for many years, and for a short time it *hovered* over Nov and Givon, and finally a permanent, eternal dwelling place for the *Shechina* was established in *Yerushalayim*. Thus in his blessing, Moshe alluded to the places within the territory of Binyomin in which the Divine Presence would reside. (See Rashi there).
+**It extended—** From its south-western corner to Kiryas-yearim which belonged to Yehudah. Thus the width of Binyomin’s boundary occupies the entire width of the land between Yehudah and Ephraim. His [Binyomin’s] southern boundary meets with the northern boundary of Yehudah, which was the location of *Yerushalayim*, as is said later in this chapter.⁹ Thus both tribes had a share in it.¹⁰ The Northern boundary of Binyomin and the sourthern boundary of Ephraim meet, and Shiloh was located there in the portion of Ephraim, as it is said, ‘And He abandoned the Mishkan of Shiloh, etc., and He abhorred the tent of Yoseif, and the tribe of Ephraim He did not choose.’¹¹ Binyomin too had a share in it [Shiloh], and so we learned in Maseches Zevachim, ‘In three places the Divine Presence rested in Eretz Yisroel: in Shiloh, in Nov and in the Beis ha Mikdosh; and of all of them, it rested only in the portion of Binyomin:¹²
 
 footnotes:
 ⁹ V. 28.
-¹⁰ The major portion of Yehudah’s territory was to the south, but there was one strip of land that extended north and bordered the portion of Binyomin. It extended to the city of the Yevusim which later became Yerushalayim
+¹⁰ The major portion of Yehudah’s territory was to the south, but there was one strip of land that extended north and bordered the portion of Binyomin. It extended to the city of the Yevusim which later became Yerushalayim. (See v. 28) The city and the Beis ha Mikdosh were situated right on the border of the two tribes. There are various opinions regarding the exact location of the Altar itself. Some say that it was in Binyomin’s portion, while others maintain that it was in the portion of Yehudah.
 ¹¹ Tehillim 78:60,67.
-¹² From the time the land was divided, the Divine Presence (שְׁכִינָה) rested within the portion of Binyomin. Initially the Divine Presence rested in the Mishkon at Shiloh. After its destruction, the Mishkon was established at Nov, which was also within Binyomin’s portion. It was moved from there to Givon and afterwards to Yerushalayim
+¹² From the time the land was divided, the Divine Presence (שְׁכִינָה) rested within the portion of Binyomin. Initially the Divine Presence rested in the Mishkon at Shiloh. After its destruction, the Mishkon was established at Nov, which was also within Binyomin’s portion. It was moved from there to Givon and afterwards to Yerushalayim where the Beis ha Mikdosh was built. The reason for the pre-eminence of Binyomin in this respect, was the blessing Moshe gave to him, as it is said: “Adonoy’s friend, let him live secure with Him. He hovers protectively over him throughout the day, and He resides between his shoulders.” (Devorim 33:12) The  Shechina, Divine Presence, resided in Shiloh for many years, and for a short time it hovered over Nov and Givon, and finally a permanent, eternal dwelling place for the Shechina was established in Yerushalayim. Thus in his blessing, Moshe alluded to the places within the territory of Binyomin in which the Divine Presence would reside. (See Rashi there).
 
 
 ###### Rashi on Joshua 18:14:3
@@ -4955,10 +4955,10 @@ footnotes:
 **לַעֲלוֹת עֲלֵיהֶם לַצָּבָא** לְפִי שֶׁנֶּאֶסְרוּ הַבָּמוֹת מִשֶּׁנִּקְבַּע הַמִּשְׁכָּן בְּשִׁילֹה.
 
 
-**To go up against them to war.** [They were prepared to do this] because בָּמוֹת were prohibited² or the *Beis ha Mikdosh.* These בָּמוֹת were permitted during the period before the establishment of the Mishkan, but were prohibited so long as the Mishkan was intact. They were considered a threat to the unity of the Klal Yisroel and to the centrality of the Mishkan. once the *Mishkan* was established at Shiloh.
+**To go up against them to war.** [They were prepared to do this] because בָּמוֹת were prohibited² once the *Mishkan* was established at Shiloh.
 
 footnotes:
-² The term בָּמוֹת is used to describe any type of altar used for sacrifices except the altar of the Mishkan
+² The term בָּמוֹת is used to describe any type of altar used for sacrifices except the altar of the Mishkan or the Beis ha Mikdosh. These בָּמוֹת  were permitted during the period before the establishment of the Mishkan, but were prohibited so long as the Mishkan was intact. They were considered a threat to the unity of the Klal Yisroel and to the centrality of the Mishkan.
 
 
 
@@ -5215,11 +5215,11 @@ footnotes:
 **אֱלֹהִים קְדוֹשִׁים** בְּרוֹב מְקוֹמוֹת נִקְרָא כָּל לְשׁוֹן רַבָּנוּת לְשׁוֹן רַבִּים, כְּמוֹ (בראשית מב ל): אֲדֹנֵי הָאָרֶץ, (שם לט כ): אֲדֹנֵי יוֹסֵף, (שמות כב יד) : אִם בְּעָלָיו עִמּוֹ, (שמואל ב כ כג): אֲשֶׁר הָלְכוּ אֱלֹהִים לִפְדּוֹת, לְפִי שֶׁהַשֵּׁם הַזֶּה שֵׁם שְׂרָרָה הוּא.
 
 
-**A holy God.**⁶ In most places, every expression of rulership is found in the plural form, such as: “the ruler of the Land,”⁷ the *master* of the land, אַדנֵי הָאָרֶץ spoke to us.” Here too, it should have been written אַדוֹן הָאֶָרֶץ in the singular. “the ruler of Yoseif,”⁸ “if his master is with him,”⁹ that God went to redeem¹⁰. The reason for this is because this name is the name of power.
+**A holy God.**⁶ In most places, every expression of rulership is found in the plural form, such as: “the ruler of the Land,”⁷ “the ruler of Yoseif,”⁸ “if his master is with him,”⁹ that God went to redeem¹⁰. The reason for this is because this name is the name of power.
 
 footnotes:
 ⁶ Why is this Name of God always in the plural form אל־הים instead of א־ל.
-⁷ Bereishis 42:30. “The man
+⁷ Bereishis 42:30. “The man the master of the land,  אַדנֵי הָאָרֶץ spoke to us.” Here too, it should have been written  אַדוֹן הָאֶָרֶץ in the singular.
 ⁸ Bereishes 39:20.
 ⁹ Shemos 22:14. Here too it should have said אִם בַּעַל עִמוֹ in the singular referring to the owner.
 ¹⁰ II Shmuel 7:23.
@@ -5267,13 +5267,13 @@ footnotes:
 **וַיִּכְתֹּב יְהוֹשֻׁעַ וְגוֹמֵר** תַּרְגּוּם יוֹנָתָן: וְכָתַב יְהוֹשֻׁעַ יַת פִּתְגָּמַיָּא הָאִלֵּין וְאַצְנְעִינוּן בְּסֵפֶר אוֹרָיְיתָא דַה', וּבְמַסֶּכֶת מַכּוֹת (יא א) נֶחְלְקוּ אֲמוֹרָאִים: חַד אָמַר אֵלּוּ שְׁמוֹנָה פְּסוּקִים (דברים לד ה-יב) מִן 'וַיָּמֹת משֶׁה' עַד 'לְעֵינֵי כָּל יִשְׂרָאֵל', שֶׁהֲרֵי סֵפֶר תּוֹרָה חָסֵר וְהִשְׁלִימוֹ, וְחַד אָמַר פָּרָשָׁה זוֹ שֶׁל עָרֵי מִקְלָט כָּתַב בְּסִפְרוֹ כְּמוֹ שֶׁהָיוּ כְּתוּבִים בְּסֵפֶר הַתּוֹרָה.
 
 
-**And Yehoshua wrote, etc.**¹² According to Targum Yonasan— And Yehoshua wrote these words, and concealed them in the Sefer Torah of God.¹³ In Maseches Makos,¹⁴ two *Amoraim* argue [about what Yehoshua wrote]. One says that it refers to the eight verses from ‘And Moshe died’ until ‘in view of all of Yisroel,’ for the Sefer Torah was incomplete and he [Yehoshua] completed it.¹⁵ says therefore that the final eight verses were written by Yehoshua. The other one says that this refers to the chapter of the cities of refuge¹⁶ which he wrote in his book [Sefer Yehoshua] as they were written in the Sefer Torah.
+**And Yehoshua wrote, etc.**¹² According to Targum Yonasan— And Yehoshua wrote these words, and concealed them in the Sefer Torah of God.¹³ In Maseches Makos,¹⁴ two *Amoraim* argue [about what Yehoshua wrote]. One says that it refers to the eight verses from ‘And Moshe died’ until ‘in view of all of Yisroel,’ for the Sefer Torah was incomplete and he [Yehoshua] completed it.¹⁵ The other one says that this refers to the chapter of the cities of refuge¹⁶ which he wrote in his book [Sefer Yehoshua] as they were written in the Sefer Torah.
 
 footnotes:
 ¹² What were the words that Yehoshua wrote and where did he write them? It might be inferred that he wrote the words of his admonishment to the people and inserted them in the Sefer Torah of Moshe, but we know this is not true.
 ¹³ According to Targum Yonasan, He merely placed them where the Sefer Torah was kept, which was in the Ark.
 ¹⁴ 11a.
-¹⁵ See Devorim 34:5-12. These verses describe the passing of Moshe. Could Moshe have written them himself? How could he have written them while he was alive when they were not yet true? Moshe could not have written that he had died when it had not yet happened. This Amora
+¹⁵ See Devorim 34:5-12. These verses describe the passing of Moshe. Could Moshe have written them himself? How could he have written them while he was alive when they were not yet true? Moshe could not have written that he had died when it had not yet happened. This Amora says therefore that the final eight verses were written by Yehoshua.
 ¹⁶ See above, Chapter 20.
 
 

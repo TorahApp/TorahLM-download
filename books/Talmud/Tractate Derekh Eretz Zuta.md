@@ -29,14 +29,14 @@ Version (En): The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncin
 דרכן של תלמידי חכמים עניו ושפל רוח זריז ממולא עלוב ואהוב לכל אדם. שפל לאנשי ביתו ירא חטא ודורש את האדם לפי מעשיו. ואומר כל מה שיש בעוה״ז אין לי חפץ בהם [לפי שאין העוה״ז שלי] יושב ומשנה ומטנף כסותו לפני רגלי תלמידי חכמים. ואין איש רואה בו דבר רע. שואל כענין ומשיב כהלכה.
 
 
-The characteristics of a scholar are that he is meek, humble,¹ alert, filled [with a desire for learning],², ‘bright’, as in Ḳid. 29b (Sonc. ed., p. 141). Cf. KR III, 2, p. 443, n. 13. modest, beloved by all, humble to the members of his household and sin-fearing. He judges a man [fairly] according to his deeds,³ and says ‘I have no desire for all the things of this world because this world is not for me’. He sits and studies,⁴ soiling his cloak at the feet of the scholars.⁵ H reads *mith‘aṭṭef*, ‘wrapped in his cloak’, perhaps in the same sense as in Aboth I, 4 (Sonc. ed., p. 3), ‘Suffer thyself to be covered by the dust of their feet’, i.e. sit in the dust on the ground at their feet while they teach. GRA reads *maṭṭil*, ‘and throws his cloak in front of the feet of scholars’, perhaps for them to sit on. For a different explanation, cf. KR III, p. 444, n. 17. In him no one sees any evil. He questions according to the subject-matter⁶ and answers to the point.⁷
+The characteristics of a scholar are that he is meek, humble,¹ alert, filled [with a desire for learning],² modest, beloved by all, humble to the members of his household and sin-fearing. He judges a man [fairly] according to his deeds,³ and says ‘I have no desire for all the things of this world because this world is not for me’. He sits and studies,⁴ soiling his cloak at the feet of the scholars.⁵ In him no one sees any evil. He questions according to the subject-matter⁶ and answers to the point.⁷
 
 footnotes:
 ¹ Cf. Aboth IV, 4 (Sonc. ed., p. 45).
-² H reads memullaḥ
+² H reads memullaḥ, ‘bright’, as in Ḳid. 29b (Sonc. ed., p. 141). Cf. KR III, 2, p. 443, n. 13.
 ³ He does not, e.g., interpret a man’s good actions as determined by ulterior motives and does not show favour where it is not deserved.
 ⁴ H omits ‘and studies’.
-⁵ For meṭannef
+⁵ For meṭannef H reads mith‘aṭṭef, ‘wrapped in his cloak’, perhaps in the same sense as in Aboth I, 4 (Sonc. ed., p. 3), ‘Suffer thyself to be covered by the dust of their feet’, i.e. sit in the dust on the ground at their feet while they teach. GRA reads maṭṭil, ‘and throws his cloak in front of the feet of scholars’, perhaps for them to sit on. For a different explanation, cf. KR III, p. 444, n. 17.
 ⁶ Cf. Shab. 3b (Sonc. ed., pp. 5f.), ‘R. Ḥiyya said to Rab: “When Rabbi is occupied with one tractate, do not ask him a question relating to another” ’.
 ⁷ lit. ‘in accordance with the accepted decision’.
 
@@ -99,11 +99,11 @@ footnotes:
 אל תבוש מן השנים שמא תאכל יותר מדאי.
 
 
-Do not cause yourself to feel ashamed by your teeth¹⁸ lest you eat more than is good for you.¹⁹ instead of *shemma’*.
+Do not cause yourself to feel ashamed by your teeth¹⁸ lest you eat more than is good for you.¹⁹
 
 footnotes:
 ¹⁸ GRA reads: ‘Do not be attracted to appetizing dishes’.
-¹⁹ lit. ‘more than is sufficient’. NY quotes a reading: ‘That you do not give them too much to eat’. Another and better variant is: ‘That you eat not’, etc., i.e. shello’
+¹⁹ lit. ‘more than is sufficient’. NY quotes a reading: ‘That you do not give them too much to eat’. Another and better variant is: ‘That you eat not’, etc., i.e. shello’ instead of shemma’.
 
 
 ###### Tractate Derekh Eretz Zuta 1:6
@@ -114,10 +114,10 @@ footnotes:
 [ס״א ואל תמשוך מן המצות ואל תמשוך למינות] אל תדרוש מן הצדוקים שמא תמשך לגיהנם.
 
 
-Do not turn away from meritorious deeds and do not be attracted to heresy.²⁰, a term for the teachings of the early Jewish-Christians. Do not inquire of Sadducees²¹ lest you be drawn into Gehinnom.²²
+Do not turn away from meritorious deeds and do not be attracted to heresy.²⁰ Do not inquire of Sadducees²¹ lest you be drawn into Gehinnom.²²
 
 footnotes:
-²⁰ Heb. minuth
+²⁰ Heb. minuth, a term for the teachings of the early Jewish-Christians.
 ²¹ A party holding views antagonistic to those of the Pharisees. They regarded only those observances obligatory which are in the written Torah and did not acknowledge what was derived by Rabbinical interpretation.
 ²² By abandoning the Torah.
 
@@ -257,16 +257,16 @@ footnotes:
 ז׳ אבות כרותי ברית. אלו הן אברהם. ויצחק. ויעקב. משה. ואהרן. ופינחס. ודוד. באברהם כתיב (בראשית ט״ו:י״ח) ביום ההוא כרת ה׳ את אברם ברית לאמר. ביצחק כתיב (שם יז) ואת בריתי אקים את יצחק. ביעקב כתיב (ויקרא כ״ו:מ״ב) וזכרתי את בריתי יעקב. במשה כתיב (שמות ל״ד:כ״ז) כי ע״פ הדברים האלה כרתי אתך ברית ואת (בני) ישראל. באהרן כתיב (במדבר י״ח:י״ט) ברית מלח עולם הוא לפני ה׳. בפינחס כתיב (שם כה) והיתה לו ולזרעו אחריו ברית כהונת עולם. בדוד כתיב (תהלים פט) כרתי ברית לבחירי נשבעתי לדוד עבדי:
 
 
-There were seven patriarchs with whom a divine covenant was made, viz.: Abraham, Isaac, Jacob, Moses, Aaron, Phinehas and David. In connection with Abraham it is written, *In that day the Lord made a covenant with Abraham saying*.³⁵ In connection with Isaac it is written, *But My covenant will I establish with Isaac*.³⁶ XVII, 21. In connection with Jacob it is written, *Then will I remember My covenant with Jacob*.³⁷ In connection with Moses it is written, *For after the tenor of these words I have made a covenant with thee and with Israel*.³⁸ In connection with Aaron it is written, *It is an everlasting covenant of salt before the Lord*.³⁹ In connection with Phinehas it is written, *And it shall be unto him, and to his seed after him, the covenant of an everlasting priesthood*.⁴⁰ XXV, 13. In connection with David it is written, *I have made a covenant with My chosen, I have sworn unto David My servant*.⁴¹ means schools), Moses of meekness, Aaron of peace-making, Phinehas of zeal on behalf of God, and David of singing His praise.
+There were seven patriarchs with whom a divine covenant was made, viz.: Abraham, Isaac, Jacob, Moses, Aaron, Phinehas and David. In connection with Abraham it is written, *In that day the Lord made a covenant with Abraham saying*.³⁵ In connection with Isaac it is written, *But My covenant will I establish with Isaac*.³⁶ In connection with Jacob it is written, *Then will I remember My covenant with Jacob*.³⁷ In connection with Moses it is written, *For after the tenor of these words I have made a covenant with thee and with Israel*.³⁸ In connection with Aaron it is written, *It is an everlasting covenant of salt before the Lord*.³⁹ In connection with Phinehas it is written, *And it shall be unto him, and to his seed after him, the covenant of an everlasting priesthood*.⁴⁰ In connection with David it is written, *I have made a covenant with My chosen, I have sworn unto David My servant*.⁴¹
 
 footnotes:
 ³⁵ Gen. 15, 18.
-³⁶ ibid.
+³⁶ ibid. XVII, 21.
 ³⁷ Lev. 26, 42.
 ³⁸ Ex. 34, 27.
 ³⁹ Num. 18, 19.
-⁴⁰ ibid.
-⁴¹ Ps. 89, 4. Perhaps this passage is quoted here to teach men to emulate their special characteristics. Abraham stands as the example of hospitality, Isaac of self-sacrifice, Jacob of scholarship (cf. Gen. 25, 27, where according to Rabbinic interpretation tents
+⁴⁰ ibid. XXV, 13.
+⁴¹ Ps. 89, 4. Perhaps this passage is quoted here to teach men to emulate their special characteristics. Abraham stands as the example of hospitality, Isaac of self-sacrifice, Jacob of scholarship (cf. Gen. 25, 27, where according to Rabbinic interpretation tents means schools), Moses of meekness, Aaron of peace-making, Phinehas of zeal on behalf of God, and David of singing His praise.
 
 
 ###### Tractate Derekh Eretz Zuta 1:17
@@ -292,11 +292,11 @@ footnotes:
 ט׳ נכנסו בחייהם בג״ע. ואלו הן חנוך בן ירד ואליהו ומשיח ואליעזר עבד אברהם וחירם מלך צור ועבד מלך הכושי ויעבץ בנו של רבי יהודה הנשיא ובתיה בת פרעה וסרח בת אשר ויש אומרים אף ר׳ יהושע בן לוי:
 
 
-There were nine⁴⁴ who entered the Garden of Eden alive, viz.: Enoch the son of Yered, Elijah, the Messiah, Eliezer the servant of Abraham, Hiram, king of Tyre,⁴⁵ has crept in by mistake and the text should read ‘Hiram of Tyre’, who was of the tribe of Naphtali (1 Kings 7, 13f.). Ebed-melech the Cushite, Jabeẓ the son of R. Judah the Prince, Bithiah the daughter of Pharaoh, and Seraḥ the daughter of Asher. Some say: Also R. Joshua b. Levi.
+There were nine⁴⁴ who entered the Garden of Eden alive, viz.: Enoch the son of Yered, Elijah, the Messiah, Eliezer the servant of Abraham, Hiram, king of Tyre,⁴⁵ Ebed-melech the Cushite, Jabeẓ the son of R. Judah the Prince, Bithiah the daughter of Pharaoh, and Seraḥ the daughter of Asher. Some say: Also R. Joshua b. Levi.
 
 footnotes:
 ⁴⁴ For the list, cf. KR III, p. 461, and notes
-⁴⁵ It is more likely that the word king
+⁴⁵ It is more likely that the word king has crept in by mistake and the text should read ‘Hiram of Tyre’, who was of the tribe of Naphtali (1 Kings 7, 13f.).
 
 
 
@@ -350,10 +350,10 @@ footnotes:
 עשה דברים לשום פעולתן לדבר בהם לשמים: אל תשימם כעטרה להתעטר בהן. ולא כקורדום לאכול בהן ולא כמר לחפור בהן. קבל עליך דברי תורה בצער. ואל תהי מבקש עלבונך: חשבון יפה ופרק טוב יש הבטחה ויש אמתי:
 
 
-Do [good] deeds for the sake of their Maker⁵, interprets, ‘for the performance of them’, i.e. doing good for its own sake and not from an interested motive. and speak of them⁶ for their own sake.⁷ Make not of them a crown wherewith to adorn yourself, an axe with which to chop or a spade with which to dig.⁸ Undertake to study the Torah [even] in straitened circumstances and disregard any insult. A well-ordered [moral] stock-taking and a virtuous adolescence [yield] security and truth.⁹
+Do [good] deeds for the sake of their Maker⁵ and speak of them⁶ for their own sake.⁷ Make not of them a crown wherewith to adorn yourself, an axe with which to chop or a spade with which to dig.⁸ Undertake to study the Torah [even] in straitened circumstances and disregard any insult. A well-ordered [moral] stock-taking and a virtuous adolescence [yield] security and truth.⁹
 
 footnotes:
-⁵ i.e. God, Who decreed them (so RN to Ned. 62a); but Baḥya ibn Paḳuda, in the Introduction to his Duties of the Heart
+⁵ i.e. God, Who decreed them (so RN to Ned. 62a); but Baḥya ibn Paḳuda, in the Introduction to his Duties of the Heart, interprets, ‘for the performance of them’, i.e. doing good for its own sake and not from an interested motive.
 ⁶ viz. words of Torah.
 ⁷ i.e. do not study in order to be called a Sage or Rabbi; cf. Ned. 62a (Sonc. ed., p. 197). So according to the emended text of GRA.
 ⁸ Cf. Aboth IV, 7 (Sonc. ed., IV, 5, p. 46).
@@ -368,11 +368,11 @@ footnotes:
 הוי אוהב את התורה ומכבד את התורה. אוהב את הצדקות ואת התוכחות ואת המישרים. ואל תרדוף אחר כבוד. ואל תגיס דעתך בהוראה. דע שמן היום למחר בין שהוא שלך בין שאינו שלך . את שלך אינו שלך ואת שאינו שלך למה הוא לך (והיה שלך) עליו הכתוב אומר (חבקוק ב׳:ו׳) הוי המרבה לא לו עד מתי ומכביד עליו עבטיט. למוד להיות גומר בטוב.
 
 
-Love and honour the Torah; love righteous ways, reproofs¹⁰ (Prov. 9, 8). and uprightness. Do not run after honour; do not be presumptuous in giving decisions.
+Love and honour the Torah; love righteous ways, reproofs¹⁰ and uprightness. Do not run after honour; do not be presumptuous in giving decisions.
 Realize that from now until tomorrow everything you have, whether it belongs to you or not, is not yours;¹¹ because what is yours is [in reality] not yours, so how can what is not yours be yours! Of him who regards what is not his as his own, Scripture declares, *Woe to him that increaseth that which is not his! How long? and that ladeth himself with many pledges!*¹² Accustom yourself to end on an auspicious note.¹³
 
 footnotes:
-¹⁰ Levelled at you. Cf. Reprove a wise man, and he will love thee
+¹⁰ Levelled at you. Cf. Reprove a wise man, and he will love thee (Prov. 9, 8).
 ¹¹ ‘Is not yours’ is added by GRA.
 ¹² Hab. 2, 6.
 ¹³ i.e. if you must criticize or predict misfortune, your last words should inspire confidence and comfort. Or, ‘accustom yourself to finish anything good which you began to do’, otherwise it will be credited to him who completes it. Other possible interpretations are: ‘Accustom yourself to complete a deal with goodness’, i.e. there should be no cause for resentment by the other party; ‘Accustom yourself to end everything well’.
@@ -386,12 +386,12 @@ footnotes:
 הוי עלוב ואהוב לכל ושפל רוח [בפני כל אדם הוי כנוד שאינו בקוע וכפתח שאינו נפתח להכניס את הרוח וכאסקופא התחתון שהכל דשין בה ס״א] ולשון רכה הוי קל לראש ונוח לתשחורת. סוחר טוב. ורווח כתף.
 
 
-Be modest and amiable towards all, and be humble and gentle of speech. Be quick [to render service] to a superior and easy of approach to a suppliant [for your service].¹⁴ [Be like] a good merchant¹⁵ and broad-shouldered.¹⁶, ‘liberal with money’. Another interpretation is: ‘Be like a good merchant (i.e. well stocked with goods so that a customer need not be kept waiting while the required article is brought from outside), and like a carrier who can carry a big load easily’. The meaning may then be: Be well stocked and carry a heavy load of learning, so that you are ready to supply knowledge to an inquirer.
+Be modest and amiable towards all, and be humble and gentle of speech. Be quick [to render service] to a superior and easy of approach to a suppliant [for your service].¹⁴ [Be like] a good merchant¹⁵ and broad-shouldered.¹⁶
 
 footnotes:
 ¹⁴ Cf. DER II, p. 540, n. 41.
 ¹⁵ Who can distinguish between the genuine and the spurious; so know how to react towards different types of persons.
-¹⁶ i.e. able to deal with all types. H reads reḥab kesef
+¹⁶ i.e. able to deal with all types. H reads reḥab kesef, ‘liberal with money’. Another interpretation is: ‘Be like a good merchant (i.e. well stocked with goods so that a customer need not be kept waiting while the required article is brought from outside), and like a carrier who can carry a big load easily’. The meaning may then be: Be well stocked and carry a heavy load of learning, so that you are ready to supply knowledge to an inquirer.
 
 
 ###### Tractate Derekh Eretz Zuta 2:7
@@ -418,7 +418,7 @@ footnotes:
 
 
 Let the honour of your fellow be as dear to you as your own.¹⁹ Show respect to all persons; say not, ‘I will flatter this man that he may give me to eat, or that he may give me to drink, or another man that he may clothe me, or yet another that he may give me shelter’.²⁰
-It is better that you be ashamed of yourself²¹ than be put to shame by others.²² Let not your teeth bring shame upon you,²³ nor your mouth bring you to abuse.²⁴ Let not your tongue [cause others to] curse you or your lips discredit you, and do not bow down to your words.²⁵, ‘do not spread your words’, i.e. do not be verbose.
+It is better that you be ashamed of yourself²¹ than be put to shame by others.²² Let not your teeth bring shame upon you,²³ nor your mouth bring you to abuse.²⁴ Let not your tongue [cause others to] curse you or your lips discredit you, and do not bow down to your words.²⁵
 
 footnotes:
 ¹⁹ Cf. Aboth II, 15 (Sonc. ed., II, 10, p. 20).
@@ -427,7 +427,7 @@ footnotes:
 ²² Cf. Sanh. 42a (Sonc. ed., p. 274).
 ²³ i.e. by spending more than you can afford on food so that you become reduced in circumstances.
 ²⁴ By drinking more than is good for you.
-²⁵ Do not speak in haste without premeditation so that you will not have to humble yourself by asking pardon or having to retract. Other possible interpretations are: Do not regard your words as dogmatic; or, do not be self-opinionated; or, do not be a slave to your words, i.e. refrain from making a promise. H reads tishtaḥ
+²⁵ Do not speak in haste without premeditation so that you will not have to humble yourself by asking pardon or having to retract. Other possible interpretations are: Do not regard your words as dogmatic; or, do not be self-opinionated; or, do not be a slave to your words, i.e. refrain from making a promise. H reads tishtaḥ, ‘do not spread your words’, i.e. do not be verbose.
 
 
 ###### Tractate Derekh Eretz Zuta 2:9
@@ -438,10 +438,10 @@ footnotes:
 אם חפץ אתה להדבק באהבת חבירך. הוי נושא ונותן בטובתו. ואם אתה רוצה להתרחק מחטא צא וחשוב ועיין בסופו. חשוק נפשך במצוה שנן ורנן בפתחיה.
 
 
-If you desire to secure your fellow’s love, concern yourself with his welfare. If you want to keep away from sin, go, reflect and consider its consequences well. Take delight in the performance of a *miẓwah*, study hard and exult in [carrying it out] in all its details.²⁶, but there is no MS. confirmation for it. A suggested reading is, *shekan urebaẓ biftaḥeha*, ‘Dwell and couch at the doors of [the Academy]’; i.e. by constant study make yourself familiar with the *miẓwoth*.
+If you desire to secure your fellow’s love, concern yourself with his welfare. If you want to keep away from sin, go, reflect and consider its consequences well. Take delight in the performance of a *miẓwah*, study hard and exult in [carrying it out] in all its details.²⁶
 
 footnotes:
-²⁶ So GRA who conjectures bifraṭeha
+²⁶ So GRA who conjectures bifraṭeha, but there is no MS. confirmation for it. A suggested reading is, shekan urebaẓ biftaḥeha, ‘Dwell and couch at the doors of [the Academy]’; i.e. by constant study make yourself familiar with the miẓwoth.
 
 
 ###### Tractate Derekh Eretz Zuta 2:10
@@ -528,10 +528,10 @@ footnotes:
 והוי זהיר בקדשים בין בנתינתן בין באכילתן.
 
 
-Be careful with consecrated objects both when giving them⁸ or Levite; do not withhold them. and when eating them.⁹
+Be careful with consecrated objects both when giving them⁸ and when eating them.⁹
 
 footnotes:
-⁸ To the kohen
+⁸ To the kohen or Levite; do not withhold them.
 ⁹ They must be eaten in a state of ritual cleanliness.
 
 
@@ -571,7 +571,7 @@ footnotes:
 אם ערבת ערבת על מנת לשלם ואם לוית לוית ע״מ לפרוע. ואם הלוית הלוית ע״מ לתבוע. הוי מחשב להשבה ולהפסיק את החשבון. קנה שם טוב קנה לעצמו. קנה לו דברי תורה קנה לו חיי העוה״ב.
 
 
-If you make yourself a surety [for another] it should be with the object of paying [that surety];¹² or if you become a guarantor it should be with the object of paying [the guarantee].¹³ If you borrow [money] it should be with the object of repaying [the loan];¹⁴ and if you lend money bear in mind that you may have to claim it¹⁵ and that you might [even] have to make a settlement.¹⁶, ‘lose the sum’.
+If you make yourself a surety [for another] it should be with the object of paying [that surety];¹² or if you become a guarantor it should be with the object of paying [the guarantee].¹³ If you borrow [money] it should be with the object of repaying [the loan];¹⁴ and if you lend money bear in mind that you may have to claim it¹⁵ and that you might [even] have to make a settlement.¹⁶
 If one has acquired for himself a good name,¹⁷ he has acquired it for himself.¹⁸ If one has acquired for himself words of Torah, he has acquired for himself the life of the World to Come.
 
 footnotes:
@@ -579,7 +579,7 @@ footnotes:
 ¹³ Therefore do not offer to become a guarantor lightheartedly.
 ¹⁴ So borrow only if you are in a position to repay.
 ¹⁵ And have difficulty in collecting it.
-¹⁶ And lose part of the sum loaned. Another reading is lehafsid
+¹⁶ And lose part of the sum loaned. Another reading is lehafsid, ‘lose the sum’.
 ¹⁷ Cf. Prov. 22, 1; Eccl. 7, 1; Aboth II, 8 (Sonc. ed., II, 7, p. 17).
 ¹⁸ In the sense that, unlike any other possession, it cannot be transmitted to another.
 
@@ -676,11 +676,11 @@ footnotes:
 עשה תורתך בחנם ולא תטול עליה שכר שהמקום נתנה בחנם. ואין נוטלין שכר על דברי תורה. ואם אתה נוטל שכר על דברי תורה נמצאת מחריב את כל העולם כולו: אל תאמר אין לי ממון. שכל הממון שלו הוא שנאמר (חגי ב׳:ח׳) לי הכסף ולי הזהב (אמר) [נאום] ה׳ צבאות. אם עשית צדקה תזכה לממון. ואם זכית לממון עשה ממנו צדקה בעוד שהוא בידך קנה ממנו העולם הזה ותנחול העוה״ב שאם אין אתה עושה ממנו צדקה יעוף פתאום שנאמר (משלי כ״ג:ה׳) התעיף עיניך בו ואיננו:
 
 
-Do your [teaching of] Torah gratuitously and accept no remuneration for it; because the Omnipresent gave it gratuitously⁴, this does not apply to Scripture, for the teaching of which a fee is allowed. and one may not take a fee for the [teaching of] words of Torah. If you should accept remuneration for the [teaching of] words of Torah, you will consequently destroy [the moral constitution of] the entire world. Say not, ‘I have no money’, since all money is His,⁵ as it is stated, *Mine is the silver, and Mine the gold, saith the Lord of hosts*.⁶
+Do your [teaching of] Torah gratuitously and accept no remuneration for it; because the Omnipresent gave it gratuitously⁴ and one may not take a fee for the [teaching of] words of Torah. If you should accept remuneration for the [teaching of] words of Torah, you will consequently destroy [the moral constitution of] the entire world. Say not, ‘I have no money’, since all money is His,⁵ as it is stated, *Mine is the silver, and Mine the gold, saith the Lord of hosts*.⁶
 If you practise charity you will merit wealth; and if you merited wealth practise charity with it. While you still possess it [live in such a manner that you] gain through it this world and also inherit the World to Come; for if you do not practise charity with it, it will suddenly disappear, as it is stated, *Wilt thou set thine eyes upon it? It is gone*.⁷
 
 footnotes:
-⁴ Cf. Ned. 36b-37a (Sonc. ed., p. 113). As Moses taught the Elders gratuitously so must they pass their teaching on to others without pay. According to the Talmud, loc. cit.
+⁴ Cf. Ned. 36b-37a (Sonc. ed., p. 113). As Moses taught the Elders gratuitously so must they pass their teaching on to others without pay. According to the Talmud, loc. cit., this does not apply to Scripture, for the teaching of which a fee is allowed.
 ⁵ He will provide you with sustenance without having to take payment for teaching.
 ⁶ Hag. 2, 8.
 ⁷ Prov. 23, 5.
@@ -732,13 +732,13 @@ footnotes:
 Eye not [enviously] another’s wealth because it undermines the gates of heaven.¹⁷
 Suffer not your ears to listen to idle chatter, because they are burnt first of [all] the organs.¹⁸ Eye not [enviously] another’s wealth, because it may cast you into thick darkness and gloom.
 Let not your mouth repeat calumny, because it is the first to be summoned for judgment. Let there not be found with you calumny, any evil thing or anything stolen, because all your limbs will testify against you. Let not your feet hurry you to commit a sin lest the Angel of Death come to meet you.¹⁹
-Be not afraid of an earthly court because the witnesses against you are lovers of money,²⁰, p. 587, in agreement with a variant cited in H, omits the negative and renders: ‘Fear the earthly tribunal, even though witnesses against you can be bribed; fear yet more the heavenly tribunal’.] but fear the heavenly Court because there are witnesses above who testify against you, and moreover [your sins] proclaim war on you incessantly.
+Be not afraid of an earthly court because the witnesses against you are lovers of money,²⁰ but fear the heavenly Court because there are witnesses above who testify against you, and moreover [your sins] proclaim war on you incessantly.
 
 footnotes:
 ¹⁷ To the envious the luminaries of heaven shine but dimly.
 ¹⁸ lit. ‘of the limbs’. From hearing unworthy or idle talk he may proceed to speak unworthy or idle words and then do unworthy or idle acts. The ear is, accordingly, the first organ to ‘catch fire’; cf. Keth. 5b (Sonc. ed., p. 18).
 ¹⁹ Lest you die before you make atonement.
-²⁰ i.e. subject to bribery. [H. Loewe, Rabbinic Anthology
+²⁰ i.e. subject to bribery. [H. Loewe, Rabbinic Anthology, p. 587, in agreement with a variant cited in H, omits the negative and renders: ‘Fear the earthly tribunal, even though witnesses against you can be bribed; fear yet more the heavenly tribunal’.]
 
 
 ###### Tractate Derekh Eretz Zuta 4:7
@@ -760,11 +760,11 @@ If you fulfilled My words joyfully, My heavenly household will go out to greet y
 עיניך שלא נתת בממון שאינו שלך. הם יאירו באישון חושך שנאמר (ישעיהו נ״ח:י׳) וזרח בחשך אורך ואפלתך כצהרים (הט) אזניך שלא שמעת בהם דברים בטלים הם יקשיבו לך שלום בעולם ויאזינו לחיי העוה״ב שנאמר (שם ל) ואזניך תשמענה דבר מאחריך לאמר זה הדרך לכו בו כי תאמינו וכי תשמאילו. פיך שלא סיפר לשון הרע עליו יהרגו כל בעלי הרוגים: פיך שעסק בתורה עליו יתברכו כל בעלי ברכה. ידיך ששמרת מגזל. מה יעשו לך כל בני עולה: ידיך שלא קפצת מן הצדקה. מה יעשו לך כל בעלי כסף וזהב: רגליך שלא קדמוך לדבר עבירה. מה יעשה לך מלאך המות.
 
 
-Because your eyes have not looked [enviously] on another’s wealth, they will shine amidst thick darkness and gloom, as it is stated, *Then shall thy light rise in darkness, and thy gloom be as the noon-day*.²¹ Because your ears have not listened to idle chatter they will hear [words of] peace for you in [this] world and cause you to hear them in the World to Come, as it is stated, *And thine ears shall hear a word behind thee, saying: ‘This is the way, walk ye in it; when ye turn to the right hand, and when ye turn to the left*.’²² XXX, 21. Because your mouth did not recount calumny, all your adversaries will be slain by it.²³ Because your mouth occupied itself with [the teaching of] the Torah, all who are worthy of a blessing will bless themselves through it.²⁴ Because you withheld your hands from plunder, what can evil persons do to you? Because you did not close your hands from almsgiving, what can violent persons²⁵ do to you? Because your feet did not hurry you to commit a sin, what can the Angel of Death do to you?
+Because your eyes have not looked [enviously] on another’s wealth, they will shine amidst thick darkness and gloom, as it is stated, *Then shall thy light rise in darkness, and thy gloom be as the noon-day*.²¹ Because your ears have not listened to idle chatter they will hear [words of] peace for you in [this] world and cause you to hear them in the World to Come, as it is stated, *And thine ears shall hear a word behind thee, saying: ‘This is the way, walk ye in it; when ye turn to the right hand, and when ye turn to the left*.’²² Because your mouth did not recount calumny, all your adversaries will be slain by it.²³ Because your mouth occupied itself with [the teaching of] the Torah, all who are worthy of a blessing will bless themselves through it.²⁴ Because you withheld your hands from plunder, what can evil persons do to you? Because you did not close your hands from almsgiving, what can violent persons²⁵ do to you? Because your feet did not hurry you to commit a sin, what can the Angel of Death do to you?
 
 footnotes:
 ²¹ Isa. 58, 10.
-²² ibid.
+²² ibid. XXX, 21.
 ²³ So GRA.
 ²⁴ They will wish for no greater blessing than will come to you for what you have earned by your mouth.
 ²⁵ lit. ‘owners of an arm’, the emendation of GRA. V has ‘owners of silver and gold’.
@@ -824,13 +824,13 @@ footnotes:
 בארבעה דברים תלמידי חכמים ניכרים. בכיסן בכוסן בכעסן ובעטיפתן. וי״א אף בדיבור:
 
 
-By four things are scholars³ recognizable: by their cup,⁴ their purse,⁵ their temper⁶ (purse), *kos* (cup) and *ka‘as* (temper). The last indicates self-control. and by their attire.⁷ Some say: Also by their speech.⁸
+By four things are scholars³ recognizable: by their cup,⁴ their purse,⁵ their temper⁶ and by their attire.⁷ Some say: Also by their speech.⁸
 
 footnotes:
 ³ In ‘Erub. 65b (Sonc. ed., p. 455) the wording is: ‘By three things may a person’s’, etc., not only a scholar.
 ⁴ By the amount of liquor they consume.
 ⁵ By what they spend their money on.
-⁶ In the Heb. there is an effective alliteration: kis
+⁶ In the Heb. there is an effective alliteration: kis (purse), kos (cup) and ka‘as (temper). The last indicates self-control.
 ⁷ A scholar was expected to maintain cleanliness in his attire. Cf. Shab. 114a (Sonc. ed., p. 557).
 ⁸ ‘Erub. adds ‘also by their laughter’ and omits ‘by their attire’.
 
@@ -871,12 +871,12 @@ A man should not be awake when among those who are asleep or asleep when among t
 ארבעה דברים גנאי לתלמידים לא יהא אדם מחשיך בדרך ולא יצא כשהוא מבוסם ולא יכנס לבית הכנסת באחרונה ולא ירבה בישיבת של עמי הארץ:
 
 
-Four things are unbecoming to scholars. One should not start out on a journey by night,¹ go out scented,² be the last to enter the Synagogue,³, reads *‘Beth Hammidrash’*. or frequent the society of ignorant persons.
+Four things are unbecoming to scholars. One should not start out on a journey by night,¹ go out scented,² be the last to enter the Synagogue,³ or frequent the society of ignorant persons.
 
 footnotes:
 ¹ Either because of danger or not to arouse suspicion of immoral intention.
 ² According to Ber. 43b (Sonc. ed., p. 266) this applies to scenting one’s clothes and in a place where people are suspected of sodomy.
-³ Ber. loc. cit.
+³ Ber. loc. cit., reads ‘Beth Hammidrash’.
 
 
 ###### Tractate Derekh Eretz Zuta 6:2
@@ -950,10 +950,10 @@ footnotes:
 שבעה דברים בגולם ושבעה בחכם. חכם אינו מדבר בפני מי שגדול ממנו בחכמה ובמנין ואינו נכנס לתוך דברי חבירו ואינו נבהל להשיב שואל כענין ומשיב כהלכ׳ ואומר על ראשון ראשון ועל אחרון אחרון ועל מה שלא שמע אומר לא שמעתי ומודה על האמת וחילופיהן בגולם:
 
 
-There are seven characteristics in an uncultured man¹ Cf. Aboth V, 10 (Sonc. ed., V, 7, pp. 64f.). and seven in a wise man. A wise man does not speak before one who is greater than he in wisdom and in number,² does not enter into the midst of the words of his fellow,³ is not hasty to answer; he asks in accordance with the subject-matter and answers in accordance with the accepted decision, speaks on the first [point] first and on the last [point] last, concerning what he has not heard he says, ‘I have not heard it’,⁴ and acknowledges the truth.⁵ The reverse of these are in an uncultured man.
+There are seven characteristics in an uncultured man¹ and seven in a wise man. A wise man does not speak before one who is greater than he in wisdom and in number,² does not enter into the midst of the words of his fellow,³ is not hasty to answer; he asks in accordance with the subject-matter and answers in accordance with the accepted decision, speaks on the first [point] first and on the last [point] last, concerning what he has not heard he says, ‘I have not heard it’,⁴ and acknowledges the truth.⁵ The reverse of these are in an uncultured man.
 
 footnotes:
-¹ Heb. golem.
+¹ Heb. golem. Cf. Aboth V, 10 (Sonc. ed., V, 7, pp. 64f.).
 ² Of years.
 ³ i.e. does not interrupt.
 ⁴ Cf. above, p. 571, n. 4.
@@ -1025,11 +1025,11 @@ footnotes:
 
 
 Be pliable like the reed upon which the wind can blow from every direction it chooses;¹ for the Torah can only endure with him who is humble in spirit.
-Why is the Torah likened to water?². It is to teach you that as water does not flow [from a lower] to a higher level but [from a higher level] to a lower, so the Torah endures only with him who is humble in spirit.³
+Why is the Torah likened to water?² It is to teach you that as water does not flow [from a lower] to a higher level but [from a higher level] to a lower, so the Torah endures only with him who is humble in spirit.³
 
 footnotes:
 ¹ Cf. DER IV, p. 545.
-² Cf. Isa. 55, 1, Ho, everyone that thirsteth, come ye for water
+² Cf. Isa. 55, 1, Ho, everyone that thirsteth, come ye for water.
 ³ It flows away from him who is haughty; cf. Ta‘an. 7a (Sonc. ed., p. 27).
 
 
@@ -1087,11 +1087,11 @@ footnotes:
 שכל המתנבל על ד״ת מוסיפין לו חכמה על חכמתו שנאמר (שם ט) תן לחכם ויחכם עוד.
 
 
-He who seeks [knowledge of] the Torah, added wisdom will be given to him,¹¹ as it is stated, *Give to a wise man, and he will be yet wiser*.¹² IX, 9.
+He who seeks [knowledge of] the Torah, added wisdom will be given to him,¹¹ as it is stated, *Give to a wise man, and he will be yet wiser*.¹²
 
 footnotes:
 ¹¹ Following the emended text of GRA.
-¹² ibid.
+¹² ibid. IX, 9.
 
 
 ###### Tractate Derekh Eretz Zuta 8:6
@@ -1283,10 +1283,10 @@ Love the poor that your children may not come to that condition.
 הוי אוהב את הענוה כדי שתמלא את ידיך:
 
 
-Love meekness that you may complete [the number of] your years.⁶ for *yadeka*.
+Love meekness that you may complete [the number of] your years.⁶
 
 footnotes:
-⁶ So GRA. V reads ‘fill your hands’; H ‘your days’, reading yameka
+⁶ So GRA. V reads ‘fill your hands’; H ‘your days’, reading yameka for yadeka.
 
 
 ###### Tractate Derekh Eretz Zuta 9:7
@@ -1326,10 +1326,10 @@ footnotes:
 יהי ביתך פתוח לרוחה כדי שלא יחסרו מזונותיך:
 
 
-Let your house be open wide¹⁰ I, 5 (Sonc. ed., p. 4). that you may have no lack of food.
+Let your house be open wide¹⁰ that you may have no lack of food.
 
 footnotes:
-¹⁰ ibid.
+¹⁰ ibid. I, 5 (Sonc. ed., p. 4).
 
 
 ###### Tractate Derekh Eretz Zuta 9:10
@@ -1569,10 +1569,10 @@ Abba Isi b. Joḥanan said in the name of Samuel the Small: This world is likene
 רבי שמעון בן יוחי אומר שבוע שבן דוד בא שנה ראשונה מתקיימת והמטרתי על עיר אחת וגו׳ (עמוס ד׳:ז׳). שניה חצי רעב משתלחין. שלישית רעב גדול ומתים בו אנשים ונשים וטף וחסידים ואנשי מעשה מתמעטים ותורה משתכחת מלומדיה. רביעית שובע ואינו שובע. חמישית שובע גדול אוכלים ושותים ושמחים . בששית קולות. בשביעית מלחמות. במוצאי שביעית בן דוד בא: רבן גמליאל אומר דור שבן דוד בא בית הועד יהיה לזנות. הגליל יחרב. ואנשי הגליל יסובבו מעיר לעיר ולא יחוננו. וחכמת סופרים תסרח. ויראי חטא ימאסו פני הדור כפני הכלב והאמת נעדרת וסר מרע משתולל: רבי נהוראי אומר דור שבן דוד בא. נערים ילבינו זקנים זקנים יעמדו לפני נערים. בת קמה באמה. כלה בחמותה. ואין הבן מתבייש מאמו: ר׳ נחמיה אומר דור שבן דוד בא עזות תרבה והיוקר יעוות. והגפן (לא) תתן פריה. והיין יהיה ביוקר. והמלכות תהפך למינות. ואין תוכחת
 
 
-R. Simeon b. Joḥai said: As for the seven-year cycle in which the son of David will come, in the first year will be fulfilled *And I caused it to rain upon one city, and caused it not to rain upon another city;*¹ in the second, the arrows of hunger will be sent forth;² in the third there will be a severe famine in the course of which men, women and children will die, pious men and miracle workers become scarce, and the Torah will be forgotten by its students;³ in the fourth, there will be partial plenty;⁴ in the fifth, great plenty when men will eat, drink and rejoice and the Torah will be restored to its disciples;⁵ in the sixth [there will be heard heavenly] sounds;⁶ cf. Isa. 27, 13. in the seventh, wars [will be waged]; and at the expiration of the septennate the son of David will come.⁷
-Rabban Gamaliel said: In the generation when the son of David comes, the house of assembly⁸ will be a brothel, Galilee will be in ruins, and the inhabitants of Gablan⁹, ‘Galilee’, as in Sanh., *loc. cit.* (Sonc. ed., p. 655, n. 4). will wander about [begging] from city to city without experiencing pity; the wisdom of scribes will be in disfavour and God-fearing men despised, the leaders of the people¹⁰ will be dog-faced;¹¹ truth will be lacking, and he that departs from evil will be regarded as demented.
+R. Simeon b. Joḥai said: As for the seven-year cycle in which the son of David will come, in the first year will be fulfilled *And I caused it to rain upon one city, and caused it not to rain upon another city;*¹ in the second, the arrows of hunger will be sent forth;² in the third there will be a severe famine in the course of which men, women and children will die, pious men and miracle workers become scarce, and the Torah will be forgotten by its students;³ in the fourth, there will be partial plenty;⁴ in the fifth, great plenty when men will eat, drink and rejoice and the Torah will be restored to its disciples;⁵ in the sixth [there will be heard heavenly] sounds;⁶ in the seventh, wars [will be waged]; and at the expiration of the septennate the son of David will come.⁷
+Rabban Gamaliel said: In the generation when the son of David comes, the house of assembly⁸ will be a brothel, Galilee will be in ruins, and the inhabitants of Gablan⁹ will wander about [begging] from city to city without experiencing pity; the wisdom of scribes will be in disfavour and God-fearing men despised, the leaders of the people¹⁰ will be dog-faced;¹¹ truth will be lacking, and he that departs from evil will be regarded as demented.
 R. Nehorai said: In the generation when the son of David comes, young men will insult the old, the aged will stand up before youth,¹² a daughter will rise up against her mother and a daughter-in-law against her mother-in-law,¹³ and a son will not be abashed in his father’s¹⁴ presence.
-R. Nehemiah said: In the generation when the son of David comes, impudence will increase, esteem will be perverted,¹⁵ the vine will yield its fruit yet wine will be dear,¹⁶ and the government will be converted to heresy¹⁷ By ‘the kingdom’ the Roman Empire is meant, and the statement is a remarkable forecast by R. Nehemiah (100 C.E.) of the conversion of Rome to Christianity under Constantine the Great in 313 C.E. Cf. however, Herford, *Christianity in Talmud and Midrash*, pp. 207ff., Sanh., *loc. cit.* (Sonc. ed., p. 656, n. 4). with none to reprove.
+R. Nehemiah said: In the generation when the son of David comes, impudence will increase, esteem will be perverted,¹⁵ the vine will yield its fruit yet wine will be dear,¹⁶ and the government will be converted to heresy¹⁷ with none to reprove.
 
 footnotes:
 ¹ Amos 4, 7. There will be famine in one place and plenty in another.
@@ -1580,10 +1580,10 @@ footnotes:
 ³ Through lack of food.
 ⁴ lit. ‘plenty and no plenty’.
 ⁵ ‘And the Torah’, etc., is added by GRA.
-⁶ Either heavenly voices announcing the advent of the Messiah or the blasts of the great shofar;
+⁶ Either heavenly voices announcing the advent of the Messiah or the blasts of the great shofar; cf. Isa. 27, 13.
 ⁷ Cf. Sanh. 97a (Sonc. ed., pp. 654f.) for this and the following passages; also Midrash to Song of Songs 2, 13 (Sonc. ed., p. 126).
 ⁸ Where scholars gather.
-⁹ The Jews living along the borders of the Land of Israel. Gablan is to be read for Galil
+⁹ The Jews living along the borders of the Land of Israel. Gablan is to be read for Galil, ‘Galilee’, as in Sanh., loc. cit. (Sonc. ed., p. 655, n. 4).
 ¹⁰ lit. ‘the face of the generation’.
 ¹¹ Shameless.
 ¹² To do them honour.
@@ -1591,7 +1591,7 @@ footnotes:
 ¹⁴ So GRA and H. V has ‘mother’s’.
 ¹⁵ No one will esteem another. Or, even the nobility and most honoured will degenerate.
 ¹⁶ Drunkenness will increase so that in spite of the abundant yield there will be a scarcity.
-¹⁷ Heb. minuth.
+¹⁷ Heb. minuth. By ‘the kingdom’ the Roman Empire is meant, and the statement is a remarkable forecast by R. Nehemiah (100 C.E.) of the conversion of Rome to Christianity under Constantine the Great in 313 C.E. Cf. however, Herford, Christianity in Talmud and Midrash, pp. 207ff., Sanh., loc. cit. (Sonc. ed., p. 656, n. 4).
 
 
 ###### Tractate Derekh Eretz Zuta 10:2
@@ -1649,14 +1649,14 @@ footnotes:
 ארבע פרוטות אין בהם סימן ברכה . ואלו הם שכר כותבין. שכר מתורגמינן. ושכר הבא ממדינת הים. והנושא אשה לשום כתובה שאין מורישין לבניהם ולבני בניהם.
 
 
-Four *peruṭoth*²⁶ are without a sign of blessing.²⁷ They are: the wages of scribes,²⁸ and *mezuzoth;* if they become wealthy they would no longer write them. the wages of interpreters,²⁹ money that came from overseas,³⁰. and he who marries for the sake of a dowry.³¹ These will not be able to bequeath anything to their children or grandchildren.
+Four *peruṭoth*²⁶ are without a sign of blessing.²⁷ They are: the wages of scribes,²⁸ the wages of interpreters,²⁹ money that came from overseas,³⁰ and he who marries for the sake of a dowry.³¹ These will not be able to bequeath anything to their children or grandchildren.
 
 footnotes:
 ²⁶ i.e. the monies earned from the four occupations enumerated.
 ²⁷ It is therefore not advisable to engage in them.
-²⁸ Cf. Pes. 50b (Sonc. ed., p. 246) where the reference is to writers of Torah-scrolls, tefillin
+²⁸ Cf. Pes. 50b (Sonc. ed., p. 246) where the reference is to writers of Torah-scrolls, tefillin and mezuzoth; if they become wealthy they would no longer write them.
 ²⁹ Officials who delivered the Sabbath lectures of the Rabbi to the congregation. The Rabbi whispered his statement to the interpreter, who elaborated it to the people. It includes the translators of the weekly lections of the Torah on the Sabbath in the Synagogue. The reason given in Pes. is that it appears like wages for Sabbath work.
-³⁰ Danger attended the transport of freights by sea and one might suffer loss
+³⁰ Danger attended the transport of freights by sea and one might suffer loss.
 ³¹ Pes. has instead ‘the profit of orphans’, i.e. derived by trading with trust money.
 
 
@@ -1668,12 +1668,12 @@ footnotes:
 יש נושא אשה לשום זנות. ויש נושא אשה לשום ממון ויש נושא אשה לשום גדולה. יש נושא אשה לשם שמים: הנושא אשה לשום זנות עליו הכתוב אומר (הושע ה׳:ז׳) בה׳ בגדו בי בנים זרים ילדו עתה יאכלם חדש את חלקיהם. חדש נכנס וחדש יוצא וממונן כלה. והנושא אשה לשום גדולה. לסוף שמורידין אותו מגדולתו. והנושא אשה לשם שמים סוף שיוצאין ממנו בנים שמושיעין את ישראל.
 
 
-There are some who marry for sexual indulgence, and there are some who marry for money. There are some who marry for social advancement³² and there are some who marry with sincere intention.³³ Of him who marries for sexual indulgence Scripture declares, *They have dealt treacherously against the Lord, for they have begotten strange children*.³⁴ meaning ‘strange from the ways of decency’. Of him who marries for money Scripture declares, *Now shall the new moon devour them with their portions*,³⁵ [implying] a month comes and a month goes and their money is gone. He who marries for social advancement will ultimately be deposed from his high position; but he who marries with sincere intention will ultimately have children who will be saviours of Israel.
+There are some who marry for sexual indulgence, and there are some who marry for money. There are some who marry for social advancement³² and there are some who marry with sincere intention.³³ Of him who marries for sexual indulgence Scripture declares, *They have dealt treacherously against the Lord, for they have begotten strange children*.³⁴ Of him who marries for money Scripture declares, *Now shall the new moon devour them with their portions*,³⁵ [implying] a month comes and a month goes and their money is gone. He who marries for social advancement will ultimately be deposed from his high position; but he who marries with sincere intention will ultimately have children who will be saviours of Israel.
 
 footnotes:
 ³² lit. ‘greatness’.
 ³³ lit. ‘for the sake of heaven’, to fulfil the command to procreate.
-³⁴ Hos. 5, 7. In Ḳid. 70a (Sonc.ed., p.354) the verse is applied to one who marries for money and it states that ‘he will have unworthy children’, the word strange
+³⁴ Hos. 5, 7. In Ḳid. 70a (Sonc.ed., p.354) the verse is applied to one who marries for money and it states that ‘he will have unworthy children’, the word strange meaning ‘strange from the ways of decency’.
 ³⁵ ibid.
 
 
@@ -1700,10 +1700,10 @@ footnotes:
 קרא ולא שנה הרי [זה] בור. שנה ולא קרא עם הארץ. קרא ושנה ולא פירש חכם. קרא ושנה ופירש נבון. לא קרא ולא שנה נוח לו שלא נברא.
 
 
-He who learnt Scripture but not Mishnah is a boor; he who learnt Mishnah and not Scripture is an *‘am ha-’areẓ;*³⁸. he who learnt Scripture and Mishnah but has not expounded them is a scholar; he who learnt Scripture and Mishnah and expounded them is an intelligent man; and as for him who learnt neither Scripture nor Mishnah, better for him if he had not been born.
+He who learnt Scripture but not Mishnah is a boor; he who learnt Mishnah and not Scripture is an *‘am ha-’areẓ;*³⁸ he who learnt Scripture and Mishnah but has not expounded them is a scholar; he who learnt Scripture and Mishnah and expounded them is an intelligent man; and as for him who learnt neither Scripture nor Mishnah, better for him if he had not been born.
 
 footnotes:
-³⁸ The reading in Ber. 47b (Sonc. ed., p. 287) and Soṭah 22a (Sonc. ed., p. 110) is: ‘Even if he learnt Scripture and Mishnah but did not attend upon Rabbinical scholars, he is an ‘am ha-’areẓ’
+³⁸ The reading in Ber. 47b (Sonc. ed., p. 287) and Soṭah 22a (Sonc. ed., p. 110) is: ‘Even if he learnt Scripture and Mishnah but did not attend upon Rabbinical scholars, he is an ‘am ha-’areẓ’.
 
 
 ###### Tractate Derekh Eretz Zuta 10:9
@@ -1732,17 +1732,17 @@ footnotes:
 אמר ריב״ל גדול הוא השלום שהשלום לארץ כשאור לעיסה אלמלא שנתן הקב״ה שלום בארץ היתה החרב והחיה משכלת את האדם. מה טעם דכתיב (ויקרא כ״ו:ו׳) ונתתי שלום בארץ. ואין ארץ אלא ישראל שנאמר (מלאכי ג׳:י״ב) ואשרו אתכם כל הגוים כי תהיו אתם ארץ חפץ ואומר (זכריה א) (והנה כל הארץ יושבת ושוקטת). דור הולך ודור בא והארץ לעולם עומדת (קהלת א׳:ד׳) . מלכות באה ומלכות הולכת וישראל לעולם קיימים. אבל שלמה אע״פ שדור הולך ודור בא מלכות הולכת ומלכות באה. גזירה הולכת גזירה באה ומתחדשת על שונאי ישראל. הארץ לעולם עומדת. ישראל לעולם עומדין לא עזבן ולא מיעזבן לא כלין ולא מיכלין שנאמר (מלאכי ג׳:ו׳) כי אני ה׳ לא שניתי ואתם בני יעקב לא כליתם. כשם שאני לא שניתי ולא אני עתיד להשנות כך אתם בית יעקב לא כליתם ולא עתידין אתם ליכלות אלא (דברים ד׳:ד׳) ואתם הדבקים בה׳ אלהיכם חיים כולכם היום:
 
 
-R. Joshua b. Levi said: Great is peace, for peace is to the world as leaven is to dough. Had not the Holy One, blessed be He, given peace to the earth, the sword and the beast would have robbed the world¹ of its children. Whence² [do we know this]? From what is written, *And I will give peace in the land … and I will cause evil beasts to cease out of the land, neither shall the sword go through your land;*³ and *land* is the same. and *land* means nothing else than Israel, as it is stated, *And all nations shall call you happy; for ye shall be a delightsome land*.⁴ with Israel is here evident. V and H add: ‘And it states, *And, behold, all the earth sitteth still, and is at rest*’. [And so Solomon declared,] *One generation passeth away, and another generation cometh; and the earth abideth for ever*:⁵ Solomon said:⁶ Although a generation passes away and another generation comes, one kingdom goes and another kingdom comes, one decree passes away and a new decree is imposed upon Israel,⁷ *the earth abideth for ever*, i.e. Israel will abide for ever,⁸ refers to Israel. [Cf. Midrash *ad loc.*, Sonc. ed., p. 15.] they are not forsaken nor will they be forsaken, they are not destroyed nor will they be destroyed, as it is stated, *For I the Lord change not; and ye, O sons of Jacob are not consumed*⁹—as I have not changed nor will I change, so you, the House of Jacob, are not destroyed and will not be destroyed, but [as it is stated], *But ye that did cleave unto the Lord your God are alive every one of you this day*.¹⁰
+R. Joshua b. Levi said: Great is peace, for peace is to the world as leaven is to dough. Had not the Holy One, blessed be He, given peace to the earth, the sword and the beast would have robbed the world¹ of its children. Whence² [do we know this]? From what is written, *And I will give peace in the land … and I will cause evil beasts to cease out of the land, neither shall the sword go through your land;*³ and *land* means nothing else than Israel, as it is stated, *And all nations shall call you happy; for ye shall be a delightsome land*.⁴ [And so Solomon declared,] *One generation passeth away, and another generation cometh; and the earth abideth for ever*:⁵ Solomon said:⁶ Although a generation passes away and another generation comes, one kingdom goes and another kingdom comes, one decree passes away and a new decree is imposed upon Israel,⁷ *the earth abideth for ever*, i.e. Israel will abide for ever,⁸ they are not forsaken nor will they be forsaken, they are not destroyed nor will they be destroyed, as it is stated, *For I the Lord change not; and ye, O sons of Jacob are not consumed*⁹—as I have not changed nor will I change, so you, the House of Jacob, are not destroyed and will not be destroyed, but [as it is stated], *But ye that did cleave unto the Lord your God are alive every one of you this day*.¹⁰
 
 footnotes:
 ¹ So H; V reads ‘man’.
 ² So GRA; V reads ‘why is it written?’
-³ Lev. 26, 6. The Heb. for earth
-⁴ Mal. 3, 12. The identification of land
+³ Lev. 26, 6. The Heb. for earth and land is the same.
+⁴ Mal. 3, 12. The identification of land with Israel is here evident. V and H add: ‘And it states, And, behold, all the earth sitteth still, and is at rest’.
 ⁵ Eccl. 1, 4.
 ⁶ So GRA. V reads: ‘A kingdom comes and a kingdom goes, but Israel endures for ever. But Solomon, although’.
 ⁷ lit. ‘upon the enemies of Israel’, a euphemism.
-⁸ Earth
+⁸ Earth refers to Israel. [Cf. Midrash ad loc., Sonc. ed., p. 15.]
 ⁹ Mal. 3, 6.
 ¹⁰ Deut. 4, 4.
 
@@ -1787,13 +1787,13 @@ footnotes:
 אמר חזקיה גדול הוא השלום. שכל מצוה שבתורה כתוב בהן (שמות כג) כי תראה (שם) כי תפגע (דברים כב) כי יקרא (שם) כי תבנה כשבאה המצוה לידך אתה זקוק לעשות אבל השלום מה כתיב בו (תהילים ל״ד:ט״ו) בקש שלום ורדפהו. בקשהו ממקומך ורדפהו במקום אחר.
 
 
-Hezekiah said: Great is peace, for in connection with all other precepts in the Torah it is written, *If thou see*,¹⁷ etc., *If thou meet*,¹⁸ 4. *If there chance*,¹⁹ *If thou buildest*,²⁰ 8, E.V. *when thou buildest*. [implying,] if a precept comes to your hand, you are bound to perform it;²¹ but what is written in connection with peace? *Seek peace, and pursue it*,²² [meaning,] seek it in your place and follow it to another place.²³
+Hezekiah said: Great is peace, for in connection with all other precepts in the Torah it is written, *If thou see*,¹⁷ etc., *If thou meet*,¹⁸ *If there chance*,¹⁹ *If thou buildest*,²⁰ [implying,] if a precept comes to your hand, you are bound to perform it;²¹ but what is written in connection with peace? *Seek peace, and pursue it*,²² [meaning,] seek it in your place and follow it to another place.²³
 
 footnotes:
 ¹⁷ Ex. 23, 5.
-¹⁸ ibid.
+¹⁸ ibid. 4.
 ¹⁹ Deut. 22, 6.
-²⁰ ibid.
+²⁰ ibid. 8, E.V. when thou buildest.
 ²¹ But if not, you are not bound to perform it.
 ²² Ps. 34, 15.
 ²³ If your presence can help to bring about peace there.
@@ -1827,12 +1827,12 @@ footnotes:
 אמר בר קפרא גדול השלום שכן מצינו שדברה תורה לשון בדאי כדי להטיל שלום בין אברהם לשרה. שנאמר (בראשית י״ח:י״ב) ותצחק שרה בקרבה לאמר וגו' ואדני זקן ולבסוף כתיב ואני זקנתי.
 
 
-Bar Ḳappara said: Great is peace, for we find that the Torah modified a statement in order to maintain peace between Abraham and Sarah. It is stated, *And Sarah laughed within herself, saying … my lord being old*;²⁹ but in the sequel³⁰ it is written, *I who am old*.³¹ 13. God concealed from Abraham that Sarah called him ‘an old man’.
+Bar Ḳappara said: Great is peace, for we find that the Torah modified a statement in order to maintain peace between Abraham and Sarah. It is stated, *And Sarah laughed within herself, saying … my lord being old*;²⁹ but in the sequel³⁰ it is written, *I who am old*.³¹
 
 footnotes:
 ²⁹ Gen. 18, 12.
 ³⁰ When God repeated this to Abraham.
-³¹ ibid.
+³¹ ibid. 13. God concealed from Abraham that Sarah called him ‘an old man’.
 
 
 ###### Tractate Derekh Eretz Zuta, Section on Peace 7
@@ -1843,13 +1843,13 @@ footnotes:
 אמר בר קפרא גדול השלום שכן מצינו שדברו הנביאים לשון בדאי כדי להטיל שלום בין מנוח לאשתו. דמעיקרא כתיב (שופטים י״ג:ג׳) הנה נא את עקרה ולבסוף כתיב ( הנך הרה) ולא אידכר שום עקרה.
 
 
-Bar Ḳappara said: Great is peace, for we find that in the prophets, too, Scripture modified a statement for the purpose of maintaining peace between Manoaḥ and his wife. At first³² it is written, *Behold, now, thou art barren … but thou shalt conceive and bear a son;*³³ but in the sequel³⁴ it is written, *Behold thou shalt conceive and bear a son*,³⁵ 7. and there is no mention of the words *behold thou art barren*.
+Bar Ḳappara said: Great is peace, for we find that in the prophets, too, Scripture modified a statement for the purpose of maintaining peace between Manoaḥ and his wife. At first³² it is written, *Behold, now, thou art barren … but thou shalt conceive and bear a son;*³³ but in the sequel³⁴ it is written, *Behold thou shalt conceive and bear a son*,³⁵ and there is no mention of the words *behold thou art barren*.
 
 footnotes:
 ³² When the angel spoke to Manoaḥ’s wife.
 ³³ Judg. 13, 3.
 ³⁴ When she reported her encounter with the angel to her husband.
-³⁵ ibid.
+³⁵ ibid. 7.
 
 
 ###### Tractate Derekh Eretz Zuta, Section on Peace 8
@@ -1891,10 +1891,10 @@ footnotes:
 א״ר יהושע גדול הוא השלום שברית כהנים כרותה בשלום. שנא׳ (במדבר כ״ה:י״ב) הנני נותן [לו] את בריתי שלום:
 
 
-R. Joshua said: Great is peace, for the covenant with the priests was made with [the word] ‘peace’, as it is stated, *Behold, I give unto him My covenant of peace*.⁴¹ XXV, 12.
+R. Joshua said: Great is peace, for the covenant with the priests was made with [the word] ‘peace’, as it is stated, *Behold, I give unto him My covenant of peace*.⁴¹
 
 footnotes:
-⁴¹ ibid.
+⁴¹ ibid. XXV, 12.
 
 
 ###### Tractate Derekh Eretz Zuta, Section on Peace 11
@@ -1965,10 +1965,10 @@ footnotes:
 א״ר יהושע גדול הוא השלום שעתיד הקב״ה לסמוך צדיקים בשלום שנאמר (ישעיהו כ״ו:ג׳) יצר סמוך תצר שלום:
 
 
-R. Joshua said: Great is peace, since the Holy One, blessed be He, will in the hereafter support the righteous with peace, as it is stated, *The mind stayed on Thee Thou keepest in perfect peace*.⁵⁰.
+R. Joshua said: Great is peace, since the Holy One, blessed be He, will in the hereafter support the righteous with peace, as it is stated, *The mind stayed on Thee Thou keepest in perfect peace*.⁵⁰
 
 footnotes:
-⁵⁰ Isa. 26, 3. The preceding verse speaks of the righteous nation
+⁵⁰ Isa. 26, 3. The preceding verse speaks of the righteous nation.
 
 
 ###### Tractate Derekh Eretz Zuta, Section on Peace 16
@@ -1994,11 +1994,11 @@ footnotes:
 רשב״ג אומר גדול הוא השלום שמצינו שדברו השבטים דברי בדאות כדי להטיל שלום בין יוסף לאחיו. שנאמר (בראשית נ׳:ט״ז) ויצוו אל יוסף לאמר אביך צוה וגו׳. אין אנו מוצאין שצוה להם כלום.
 
 
-Rabban Simeon b. Gamaliel said: Great is peace, for we find that the tribes⁵³ reported an untrue statement in order to maintain peace between Joseph and his brethren; as it is stated, *And they sent a message unto Joseph, saying: Thy father did command before he died, saying: So shall ye say unto Joseph: Forgive, I pray thee now, the transgression of thy brethren and their sin*,⁵⁴ L, 16. but we do not find that [Jacob] had given them any such command.⁵⁵
+Rabban Simeon b. Gamaliel said: Great is peace, for we find that the tribes⁵³ reported an untrue statement in order to maintain peace between Joseph and his brethren; as it is stated, *And they sent a message unto Joseph, saying: Thy father did command before he died, saying: So shall ye say unto Joseph: Forgive, I pray thee now, the transgression of thy brethren and their sin*,⁵⁴ but we do not find that [Jacob] had given them any such command.⁵⁵
 
 footnotes:
 ⁵³ i.e. the sons of Jacob.
-⁵⁴ ibid.
+⁵⁴ ibid. L, 16.
 ⁵⁵ Cf. Yeb. 65b (Sonc. ed., p. 437).
 
 
@@ -2010,12 +2010,12 @@ footnotes:
 רשב״ג אומר גדול הוא השלום שהרי אהרן הכהן לא נשתבח אלא בשביל השלום שהיה אוהב שלום ורודף שלום ומקדים שלום ומשיב שלום שנאמר (מלאכי ב׳:ו׳) בשלום ובמישור הלך אתי (מה כתיב בתריה ורבים השיב מעון.אלא) מלמד כשהיה רואה שני בני אדם שונאין זה את זה הולך אצל אחד מהן ואמר לו למה שונא אתה את פלוני כבר בא אלי לביתי ונשתטח לפני ואמר לי חטאתי לפלוני לך ופייס עליו ומניח לזה והולך אצל השני ואומר לו כראשון והיה משים שלום ואהבה וריעות בין אדם לחבירו ורבים השיב מעון: א״ר יהושע הנביא נקרא מלאך והחכם נקרא מלאך. הנביא נקרא מלאך שנאמר (חגי א׳:י״ג) ויאמר חגי מלאך יי׳. והחכם נקרא מלאך שנאמר (מלאכי ב׳:ז׳) מלאך יי׳ צבאות הוא: יכול יהא כהן עם הארץ ת״ל (שם) ותורה יבקשו מפיהו :
 
 
-Rabban Simeon b. Gamaliel said: Great is peace, for Aaron the [High] Priest was praised only for peace; for he loved peace, pursued peace, greeted with the salutation of peace and responded with it, as it is stated, *He walked with Me in peace and uprightness*.⁵⁶ It teaches that when he noticed two persons at enmity one with the other, he used to go first to one of them and say to him, ‘Why do you hate So-and-so? He has already come to my house, prostrated himself before me and said to me, “I sinned against So-and-so”. Go and pacify him’. When he left this one, he went to the other and spoke to him similarly, and so made peace, love and friendship between a man and his fellow. What is written subsequently? *For he is the messenger of the Lord of hosts*.⁵⁷ 7. The text of GRA has been followed. [Cf. above, p. 599.]
+Rabban Simeon b. Gamaliel said: Great is peace, for Aaron the [High] Priest was praised only for peace; for he loved peace, pursued peace, greeted with the salutation of peace and responded with it, as it is stated, *He walked with Me in peace and uprightness*.⁵⁶ It teaches that when he noticed two persons at enmity one with the other, he used to go first to one of them and say to him, ‘Why do you hate So-and-so? He has already come to my house, prostrated himself before me and said to me, “I sinned against So-and-so”. Go and pacify him’. When he left this one, he went to the other and spoke to him similarly, and so made peace, love and friendship between a man and his fellow. What is written subsequently? *For he is the messenger of the Lord of hosts*.⁵⁷
 R. Joshua said: The prophet is called ‘messenger [of the Lord]’ and the priest⁵⁸ is called ‘messenger [of the Lord]’. The prophet is called ‘messenger [of the Lord]’, as it is stated, *Then spoke Haggai the Lord’s messenger;*⁵⁹ and the priest is called ‘messenger [of the Lord]’, as it is stated, *For he is the messenger of the Lord of hosts*.⁶⁰ Lest you think that this applies even to a priest who is an *‘am ha-’areẓ*, the text declares, *And they should seek the law at his mouth*.⁶¹
 
 footnotes:
 ⁵⁶ Mal. 2, 6.
-⁵⁷ ibid.
+⁵⁷ ibid. 7. The text of GRA has been followed. [Cf. above, p. 599.]
 ⁵⁸ So GRA. V and H read ‘a Sage’.
 ⁵⁹ Hag. 1, 13.
 ⁶⁰ Mal. 2, 7.
@@ -2030,13 +2030,13 @@ footnotes:
 ר׳ יהושע דסכנין בשם רבי לוי אמר גדול השלום שכל הברכות והתפלות חותמין בשלום. ק״ש חותמין בשלום ופרוס סכת שלומיך. ברכת כהנים חותמין בשלום וישם לך שלום (במדבר ו׳:כ״ו) (כל הברכות חותמים בשלום עושה השלום):
 
 
-R. Joshua of Siknin said in the name of R. Levi: Great is peace, for all benedictions and prayers conclude with ‘peace’. In the case of the benedictions of the *Shema‘*⁶² and one benediction follows it; in the evening service two precede and two follow it (P.B., pp. 37ff., 96). one concludes with ‘peace’: ‘[Blessed art Thou, O Lord,] Who spreadest the tabernacle of peace’;⁶³ in the evening services on Sabbaths and Festivals (P.B., p. 114). in the case of prayers⁶⁴ (P.B., pp. 44-54). one concludes with ‘peace’: ‘[Blessed art Thou, O Lord,] Who makest peace’.⁶⁵ concludes with “peace” in *and give them peace* (Num. 6, 26)’.
+R. Joshua of Siknin said in the name of R. Levi: Great is peace, for all benedictions and prayers conclude with ‘peace’. In the case of the benedictions of the *Shema‘*⁶² one concludes with ‘peace’: ‘[Blessed art Thou, O Lord,] Who spreadest the tabernacle of peace’;⁶³ in the case of prayers⁶⁴ one concludes with ‘peace’: ‘[Blessed art Thou, O Lord,] Who makest peace’.⁶⁵
 
 footnotes:
-⁶² In the morning service two benedictions precede the Shema‘
-⁶³ The conclusion of the second benediction after the Shema‘
-⁶⁴ i.e. the ‘Amidah
-⁶⁵ P.B., p. 54, where this formula is now used only during the penitential season, though originally said on all occasions. V and H include, but GRA deletes, ‘The benediction of the kohanim
+⁶² In the morning service two benedictions precede the Shema‘ and one benediction follows it; in the evening service two precede and two follow it (P.B., pp. 37ff., 96).
+⁶³ The conclusion of the second benediction after the Shema‘ in the evening services on Sabbaths and Festivals (P.B., p. 114).
+⁶⁴ i.e. the ‘Amidah (P.B., pp. 44-54).
+⁶⁵ P.B., p. 54, where this formula is now used only during the penitential season, though originally said on all occasions. V and H include, but GRA deletes, ‘The benediction of the kohanim concludes with “peace” in and give them peace (Num. 6, 26)’.
 
 
 ###### Tractate Derekh Eretz Zuta, Section on Peace 20
@@ -2047,13 +2047,13 @@ footnotes:
 אמר רבי יהושע בן לוי אמר להם הקב״ה לישראל אתם גרמתם להחריב את ביתי ולהגלות את בניי. היו שואלים בשלומה ואני מוחל לכם מה טעם שאלו שלום ירושלים (תהילים קכ״ב:ו׳) (ואומר (ירמיהו כ״ט:ז׳) ודרשו את שלום העיר). ואומר (תהילים קכ״ב:ז׳) יהי שלום בחילך. (ואומר למען אחי ורעי וגו׳ ומי בחילך) ואומר (שם קכב) למען אחי ורעי וגו׳ ומי שהוא אוהב שלום ורודף שלום ומקדים שלום ומשיב שלום הקב״ה מורישו לחיי העולם הזה והעולם הבא (שם לז) וענוים יירשו ארץ והתענגו על רוב שלום:
 
 
-R. Joshua b. Levi said: The Holy One, blessed be He, said to Israel, ‘You have brought about the destruction of My Temple and the dispersion of My children; pray, therefore, for the peace [of Zion] and I will give you peace’;⁶⁶ as it is stated, *Pray for the peace of Jerusalem*,⁶⁷ and it also declares, *Peace be within thy walls*,⁶⁸ 7. and it is also stated, *For my brethren and companions’ sakes, I will now say: Peace be within thee*.⁶⁹ 8.
-As for him who loves peace, pursues peace, and gives the greeting of peace and responds with peace, the Holy One, blessed be He, will cause him to inherit life in this world and life in the World to Come, as it is stated, *But the humble shall inherit the land, and delight themselves in the abundance of peace*.⁷⁰ XXXVII, 11. [60*a*]
+R. Joshua b. Levi said: The Holy One, blessed be He, said to Israel, ‘You have brought about the destruction of My Temple and the dispersion of My children; pray, therefore, for the peace [of Zion] and I will give you peace’;⁶⁶ as it is stated, *Pray for the peace of Jerusalem*,⁶⁷ and it also declares, *Peace be within thy walls*,⁶⁸ and it is also stated, *For my brethren and companions’ sakes, I will now say: Peace be within thee*.⁶⁹
+As for him who loves peace, pursues peace, and gives the greeting of peace and responds with peace, the Holy One, blessed be He, will cause him to inherit life in this world and life in the World to Come, as it is stated, *But the humble shall inherit the land, and delight themselves in the abundance of peace*.⁷⁰ [60*a*]
 
 footnotes:
 ⁶⁶ So GRA. V and H read, ‘I will forgive you’.
 ⁶⁷ Ps. 122, 6.
-⁶⁸ ibid.
-⁶⁹ ibid.
-⁷⁰ ibid.
+⁶⁸ ibid. 7.
+⁶⁹ ibid. 8.
+⁷⁰ ibid. XXXVII, 11.
 

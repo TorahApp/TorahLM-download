@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): The Metsudah Tanach series, Lakewood, N.J (Segments: 503, License: CC-BY)
 
-Version (En): The Metsudah Tanach series, Lakewood, N.J (Segments: 503)
+Version (En): The Metsudah Tanach series, Lakewood, N.J; Sefaria Community Translation (Segments: 503)
 
 
 ## Chapter 1
@@ -552,10 +552,10 @@ footnotes:
 **קְחוּ לִי מְנַגֵּן.** מִפְּנֵי הַכַּעַס נִסְתַּלְּקָה שְׁכִינָה מִמֶּנּוּ.
 
 
-**Bring me a musician.** Because of his anger, the Divine Presence departed from him.¹¹. See Maseches Pesachim 117a.
+**Bring me a musician.** Because of his anger, the Divine Presence departed from him.¹¹
 
 footnotes:
-¹¹ See Maseches Pesachim 66b. Alternatively, Elisha was unable to prophesy because he was mourning Eliyahu’s departure. The Divine Presence does not reside with people who are sad. It rests on prophets only when they experience joy in their fulfillment of a mitzvah
+¹¹ See Maseches Pesachim 66b. Alternatively, Elisha was unable to prophesy because he was mourning Eliyahu’s departure. The Divine Presence does not reside with people who are sad. It rests on prophets only when they experience joy in their fulfillment of a mitzvah. See Maseches Pesachim 117a.
 
 
 
@@ -1582,10 +1582,10 @@ footnotes:
 **וַאֲסַפְתּוֹ מִצָּרַעְתּוֹ.** 'אֲסֵפָה' בִּמְצֹרָע הִיא לְשׁוֹן רְפוּאָתוֹ, כִּי בְּהִתְרַפּאוֹתוֹ הוּא נֶאֱסָף אֶל תּוֹךְ בְּנֵי אָדָם, וּבְחָלְיוֹ הַכֹּל בְּדֵלִין הֵימֶנּוּ.
 
 
-**Arrange to cure him of this *tzora’as*.** ‘אֲסֵפָה’ [=gathering], pertaining to a metzora, is an expression of his cure, because when he is cured, he is [once again] gathered in among people, but during his illness, everyone stays away from him.⁴ to dwell within the camp of Yisroel. See Vayikra 13:46. However, even among the other nations a *metzora* is excluded from the general community until he is cured.
+**Arrange to cure him of this *tzora’as*.** ‘אֲסֵפָה’ [=gathering], pertaining to a metzora, is an expression of his cure, because when he is cured, he is [once again] gathered in among people, but during his illness, everyone stays away from him.⁴
 
 footnotes:
-⁴ The Torah forbids a metzora
+⁴ The Torah forbids a metzora to dwell within the camp of Yisroel. See Vayikra 13:46. However, even among the other nations a metzora is excluded from the general community until he is cured.
 
 
 
@@ -1811,10 +1811,10 @@ footnotes:
 **מְאוּמָה.** חָסֵר אָלֶ"ף, לְפִי שֶׁהָיְתָה לְקִיחָה זוֹ לְמוּם.
 
 
-**Something.** The ‘א’ is missing,¹⁴. because this taking was [responsible for his being stricken with] a flaw [=[מום.
+**Something.** The ‘א’ is missing,¹⁴ because this taking was [responsible for his being stricken with] a flaw [=[מום.
 
 footnotes:
-¹⁴ The word “מְאוּמָה” is written “מוּמָה,” without the ‘א.’ מוּם means a flaw. As a result of this taking, he was stricken with Na’amon’s flaw, that of tzora’as
+¹⁴ The word “מְאוּמָה” is written “מוּמָה,” without the ‘א.’ מוּם means a flaw. As a result of this taking, he was stricken with Na’amon’s flaw, that of tzora’as.
 
 
 
@@ -2386,11 +2386,11 @@ footnotes:
 **וְאַרְבָּעָה אֲנָשִׁים.** גֵּיחֲזִי וּבָנָיו.
 
 
-**There were four men.** Geichazi and his sons.¹ ². Elisha had healed all other Bnei Yisroel suffering from *tzora’as*.—Malbim
+**There were four men.** Geichazi and his sons.¹ ²
 
 footnotes:
 ¹ See Maseches Sanhedrin 107b.
-² These four were the only people suffering from tzora’as
+² These four were the only people suffering from tzora’as. Elisha had healed all other Bnei Yisroel suffering from tzora’as.—Malbim
 
 
 ###### Rashi on II Kings 7:3:2
@@ -2401,10 +2401,10 @@ footnotes:
 **פֶּתַח הַשָּׁעַר.** כְּמוֹ שֶׁנֶּאֱמַר: בָּדָד יֵשֵׁב מִחוּץ לַמַּחֲנֵה מוֹשָׁבוֹ.
 
 
-**At the entrance of the gate.** As it is stated, “He shall live alone; outside the camp shall be his habitation.”³.
+**At the entrance of the gate.** As it is stated, “He shall live alone; outside the camp shall be his habitation.”³
 
 footnotes:
-³ Vayikra 13:46. This is proscribed by the Torah for people who suffer from tzora’as
+³ Vayikra 13:46. This is proscribed by the Torah for people who suffer from tzora’as.
 
 
 
@@ -2709,11 +2709,11 @@ footnotes:
 **וּבִשְׁנַת חָמֵשׁ וְגוֹ'.** יְהוֹשָׁפָט הִמְלִיךְ אֶת יוֹרָם בְּחַיָּיו שְׁתֵּי שָׁנִים כְּשֶׁחָזְרוּ מִן הַמִּלְחָמָה שֶׁנִּלְחֲמוּ בְּמֶלֶךְ מוֹאָב, כָּךְ שְׁנוּיָה בְּסֵדֶר עוֹלָם. בִּשְׁנַת חָמֵשׁ לִיהוֹרָם וִיהוֹשָׁפָט בִּשְׁנַת חֲמִשִּׁים, שֶׁנִּגְזְרָה גְּזֵרָה עַל יְהוֹשָׁפָט לֵהָרֵג בְּרָמוֹת גִּלְעָד, אֶלָּא שֶׁתָּלָה לוֹ בִּשְׁבִיל שֶׁזָּעַק, שֶׁבַע שָׁנִים.
 
 
-**In the fifth year, etc.** Yehoshophot crowned Yorom [who reigned] two years during his lifetime, when they returned from the war they had waged with the king of Mo’av;¹⁴ so it was taught in Seder Olam. In the fifth year of Yehorom[’s reign], which is the fiftieth¹⁵ [חָמֵשׁ] year” as it appears in Rashi’s caption. Rashi explains the verse that Yehorom son of Yehoshophot, began his reign in the fifth year since it was decreed on Yehoshophot to be killed in Ramos-Gilod. The decree was reprieved for seven years, so Yorom thus ruled for two years during Yehoshophot’s lifetime. Alternatively, “the *fiftieth* year” [as our text reads] may refer to the year in which Yehoshophot finished his dual kingship with his son Yehorom. It was in the year 30*50*. year of Yehoshophot, it was decreed for Yehoshophot to be killed in Ramos-Gilad, but [the decree] was reprieved for seven years because he cried out.¹⁶
+**In the fifth year, etc.** Yehoshophot crowned Yorom [who reigned] two years during his lifetime, when they returned from the war they had waged with the king of Mo’av;¹⁴ so it was taught in Seder Olam. In the fifth year of Yehorom[’s reign], which is the fiftieth¹⁵ year of Yehoshophot, it was decreed for Yehoshophot to be killed in Ramos-Gilad, but [the decree] was reprieved for seven years because he cried out.¹⁶
 
 footnotes:
 ¹⁴ See Radak’s commentary pertaining to Rashi’s calculation.
-¹⁵ Perhaps the text should read “the fifth
+¹⁵ Perhaps the text should read “the fifth [חָמֵשׁ] year” as it appears in Rashi’s caption. Rashi explains the verse that Yehorom son of Yehoshophot, began his reign in the fifth year since it was decreed on Yehoshophot to be killed in Ramos-Gilod. The decree was reprieved for seven years, so Yorom thus ruled for two years during Yehoshophot’s lifetime. Alternatively, “the fiftieth year” [as our text reads] may refer to the year in which Yehoshophot finished his dual kingship with his son Yehorom. It was in the year 3050.
 ¹⁶ See above 1:17 and Rashi there.
 
 
@@ -3554,10 +3554,10 @@ footnotes:
 **בַּחֲדַר הַמִּטּוֹת.** בַּעֲלִיַּת בֵּית קָדְשֵׁי הַקֳּדָשִׁים, כְּמָה שֶׁהוּא אוֹמֵר: וַיְהִי אִתָּהּ בֵּית ה' מִתְחַבֵּא וְגוֹ', עָלָיו אָמַר דָּוִד: כִּי יִצְפְּנֵנִי בְּסֻכֹּה יַסְתִּירֵנִי בְּסֵתֶר אָהֳלוֹ. וְקוֹרֵא אוֹתָהּ חֲדַר הַמִּטּוֹת, עַל שֵׁם: בֵּין שָׁדַי יָלִין. וְזֶהוּ שֶׁיִּסֵּד רַבִּי אֱלִיעֶזֶר: נִפֵּץ חֲדַר הַמִּטּוֹת, חָרְבַּן בֵּיתְךָ יְכַפֵּר עֲלֵיהֶם.
 
 
-**Into the bed-chamber‘room.** In the attic of the Holy of Holies,¹, and she therefore had access to the chambers in the Beis Hamikdosh. as it states, “And he remained with her in the Beis [Hamikdosh] of Adonoy, hiding, etc.”² Concerning him Dovid said, “For He will hide me in His Tabernacle … He will conceal me in the shelter of His Tent.”³ He calls it the “bed-chamber” in accordance with, “Between my breasts He lodges.”⁴⁵ This is what Rabbi Eliezer⁶ instituted, [May He remember for atonement] “the destruction of the bed-chamber,” [i.e.,] “May the destruction of Your Beis [Hamikdosh] atone for them.”
+**Into the bed-chamber‘room.** In the attic of the Holy of Holies,¹ as it states, “And he remained with her in the Beis [Hamikdosh] of Adonoy, hiding, etc.”² Concerning him Dovid said, “For He will hide me in His Tabernacle … He will conceal me in the shelter of His Tent.”³ He calls it the “bed-chamber” in accordance with, “Between my breasts He lodges.”⁴⁵ This is what Rabbi Eliezer⁶ instituted, [May He remember for atonement] “the destruction of the bed-chamber,” [i.e.,] “May the destruction of Your Beis [Hamikdosh] atone for them.”
 
 footnotes:
-¹ In II Divrei Hayomim 22:11 it indicates that Yehosheva was the wife of Yehoyada the chief kohein
+¹ In II Divrei Hayomim 22:11 it indicates that Yehosheva was the wife of Yehoyada the chief kohein, and she therefore had access to the chambers in the Beis Hamikdosh.
 ² Below v. 3.
 ³ Tehillim 27:5.
 ⁴ Shir Hashirim 1:13.
@@ -3604,10 +3604,10 @@ footnotes:
 **הַשְּׁלִשִׁית מִכֶּם בָּאֵי הַשַּׁבָּת.** הַמִּשְׁמָרוֹת הָיוּ מִתְחַדְּשׁוֹת וּבָאוֹת בְּשַׁבָּת, מִשְׁמְרוֹת כְּהֻנָּה וּלְוִיָּה, אַחַת נִכְנֶסֶת וְאַחַת יוֹצֵאת, וְצִוָּה אֶת הַמִּשְׁמָר הַנִּכְנָס לְהִתְחַלֵּק לִשְׁלשָׁה חֲלָקִים, הַשְּׁלִישִׁית בְּבֵית הַמֶּלֶךְ, לִשְׁמֹר שֶׁלֹּא יַעֲמֹד אִישׁ עַל הַמֶּלֶךְ לְהָרְגוֹ.
 
 
-**One third of you of those who come on Shabbos.** The watches would be renewed on Shabbos,⁸ and *Leviyim* that served in rotation in the Beis Hamikdosh. They changed places on Shabbos. the watches of the *kohanim* and *Leviyim*. one would enter and one would leave. He ordered the watch that was entering, to divide into three parts, one third in the king’s palace, to guard that no one rise up against the king to assassinate him.⁹
+**One third of you of those who come on Shabbos.** The watches would be renewed on Shabbos,⁸ the watches of the *kohanim* and *Leviyim*. one would enter and one would leave. He ordered the watch that was entering, to divide into three parts, one third in the king’s palace, to guard that no one rise up against the king to assassinate him.⁹
 
 footnotes:
-⁸ See Mishnayos Maseches Taanis 2:6,7. There were twenty-four families of kohanim
+⁸ See Mishnayos Maseches Taanis 2:6,7. There were twenty-four families of kohanim and Leviyim that served in rotation in the Beis Hamikdosh. They changed places on Shabbos.
 ⁹ I.e., Yoash.
 
 
@@ -3847,10 +3847,10 @@ footnotes:
 **וַיָּבוֹאוּ דֶּרֶךְ שַׁעַר הָרָצִים.** אֶל בֵּית הַמֶּלֶךְ.
 
 
-**They came by way of the Gate of the Runners.** To the king’s palace.²⁵ the king’s palace.” However, Rashi in v. 5 above explained that the Gate of the Runners was one of the gates of the Temple’s court. Therefore Rashi renders the verse as, “by way of the Gate of the Runners *to* the king’s palace.” Alternatively, the Gate of the Runners was one of the gates of the king’s palace.—Targum
+**They came by way of the Gate of the Runners.** To the king’s palace.²⁵
 
 footnotes:
-²⁵ Literally the verse reads “by way of the Gate of the Runners of
+²⁵ Literally the verse reads “by way of the Gate of the Runners of the king’s palace.” However, Rashi in v. 5 above explained that the Gate of the Runners was one of the gates of the Temple’s court. Therefore Rashi renders the verse as, “by way of the Gate of the Runners to the king’s palace.” Alternatively, the Gate of the Runners was one of the gates of the king’s palace.—Targum
 
 
 
@@ -3867,11 +3867,11 @@ footnotes:
 **כָּל יָמָיו. אֲשֶׁר הוֹרָהוּ יְהוֹיָדָע.** אֲבָל מִשֶּׁמֵּת יְהוֹיָדָע, אָז בָּאוּ שָׂרֵי יְהוּדָה לְהִשְׁתַּחֲוֹת לַמֶּלֶךְ, וַעֲשָׂאוּהוּ אֱלוֹהַּ, אָמְרוּ לוֹ: הַנִּכְנָס לְבֵית קֹדֶשׁ הַקֳּדָשִׁים שָׁעָה אַחַת מְסֻכָּן לָמוּת, וְאַתָּה נֶחְבֵּאתָ בּוֹ שֵׁשׁ שָׁנִים, כְּדַאי אַתָּה לִהְיוֹת אֱלוֹהַּ, אָז שָׁמַע הַמֶּלֶךְ אֲלֵיהֶם.
 
 
-**All his days, as Yehoyoda the *kohein* instructed him.** But after Yehoyoda died, the officers of Yehudah came to prostrate themselves before the king, and they deified him. They said to him, “One who enters the Holy of Holies for only a moment is in danger of dying, yet were hidden there for six years, so you are fit to be a deity.” Then the king listened to them.¹² instructed him,” i.e., as long as Yehoyada was alive.—Radak Or, “all his days” refers to Yehoyada’s days. After Yehoyada died, Yoash began to worship *asheirohs* and other idols. When Zecharyoh prophesied against him, Yoash had him killed, and the following year Arom attacked Yerusholayim.
+**All his days, as Yehoyoda the *kohein* instructed him.** But after Yehoyoda died, the officers of Yehudah came to prostrate themselves before the king, and they deified him. They said to him, “One who enters the Holy of Holies for only a moment is in danger of dying, yet were hidden there for six years, so you are fit to be a deity.” Then the king listened to them.¹²
 
 footnotes:
 ¹ Shemos Rabboh 8:2.
-² Accordingly, the meaning of the verse is “all his days as Yehoyada the kohein
+² Accordingly, the meaning of the verse is “all his days as Yehoyada the kohein instructed him,” i.e., as long as Yehoyada was alive.—Radak Or, “all his days” refers to Yehoyada’s days. After Yehoyada died, Yoash began to worship asheirohs and other idols. When Zecharyoh prophesied against him, Yoash had him killed, and the following year Arom attacked Yerusholayim.
 
 
 
@@ -4673,11 +4673,11 @@ footnotes:
 **וַיְנַגַּע ה' אֶת הַמֶּלֶךְ.** מְפֹרָשׁ בְּדִבְרֵי הַיָּמִים שֶׁנִּכְנַס לָהֵיכָל לְהַקְטִיר עַל הַמִּזְבֵּחַ הַקְּטֹרֶת.
 
 
-**Adonoy brought a plague upon the king.** It is explained in Divrei Hayomim² that he entered the Temple to burn incense on the Incense Altar.³ for attempting to assume the role of the *kohein gadol* and burn incense on the altar. See II Divrei Hayomim 26-16:21 and Rashi in Bamidbar 17:5.
+**Adonoy brought a plague upon the king.** It is explained in Divrei Hayomim² that he entered the Temple to burn incense on the Incense Altar.³
 
 footnotes:
 ² II Divrei Hayomim 26:16-21.
-³ He was punished with tzora'as
+³ He was punished with tzora'as for attempting to assume the role of the kohein gadol and burn incense on the altar. See II Divrei Hayomim 26-16:21 and Rashi in Bamidbar 17:5.
 
 
 ###### Rashi on II Kings 15:5:2
@@ -4688,11 +4688,11 @@ footnotes:
 **בְּבֵית הַחָפְשִׁית.** עָשָׂה לוֹ בַּיִת בְּבֵית הַקְּבָרוֹת, כְּמָה דְּאַתְּ אֲמַר בַּמֵּתִים חָפְשִׁי.
 
 
-**In a retirement house.** He made himself a house in the cemetery,⁴ is forced to live in isolation. He was therefore unable to attend to his royal duties and was thus “freed” from his responsibilities. ⁵ is accounted as dead. And like the dead who is free from the many toils of life, as it states in Tehilim 88:6, “I am [considered] among the dead who are free,” so is a *metzora*. as it is stated, ”I am [considered] among the dead who are free.”⁶ In [Talmud] Yerushalmi.
+**In a retirement house.** He made himself a house in the cemetery,⁴ ⁵ as it is stated, ”I am [considered] among the dead who are free.”⁶ In [Talmud] Yerushalmi.
 
 footnotes:
-⁴ The word חפשי means freedom. The Gemara in Maseches Horiyos 10a explains that Uzziyohu became “free” of the duties of being king. Targum indicates that he lived outside the walls of Yerusholayim. The reason is because a metzora
-⁵ The house was in the cemetery because our Rabbis taught in Maseches Nedarim 12b that a metzora
+⁴ The word חפשי means freedom. The Gemara in Maseches Horiyos 10a explains that Uzziyohu became “free” of the duties of being king. Targum indicates that he lived outside the walls of Yerusholayim. The reason is because a metzora is forced to live in isolation. He was therefore unable to attend to his royal duties and was thus “freed” from his responsibilities.
+⁵ The house was in the cemetery because our Rabbis taught in Maseches Nedarim 12b that a metzora is accounted as dead. And like the dead who is free from the many toils of life, as it states in Tehilim 88:6, “I am [considered] among the dead who are free,” so is a metzora.
 ⁶ Tehilim 88:6.
 
 
@@ -4968,10 +4968,10 @@ footnotes:
 **מוּסַךְ הַשַּׁבָּת.** גַּג אֹהֶל עָשׂוּי לְצֵל, לָשֶׁבֶת תַּחְתָּיו בָּעֲזָרָה בְּיוֹם הַשַּׁבָּת.
 
 
-**The canopy for Shabbos.** The roof of a tent made for shade,¹³ that had served during the week, would stay until after Shabbos. That too he removed.—Radak to sit under it in the [Temple] courtyard on Shabbos.
+**The canopy for Shabbos.** The roof of a tent made for shade,¹³ to sit under it in the [Temple] courtyard on Shabbos.
 
 footnotes:
-¹³ Alternatively, a building in which the mishmar, i.e., the family of kohanim
+¹³ Alternatively, a building in which the mishmar, i.e., the family of kohanim that had served during the week, would stay until after Shabbos. That too he removed.—Radak
 
 
 ###### Rashi on II Kings 16:18:2
@@ -6352,10 +6352,10 @@ footnotes:
 **וַיְהִי בַּלַּיְלָה הַהוּא.** כְּשֶׁשָּׁב סַנְחֵרִיב מֵעַל כּוּשׁ, וּבָא עַד נֹב שֶׁהָיְתָה סְמוּכָה לִירוּשָׁלַיִם.
 
 
-**And it was that night.** When Sancheiriv returned from [battling] with Cush, and he came as far as Nov, which was near Yerusholayim.²⁹ of Nov, and it was therefore decreed that his descendants would be liable for punishment for many years. This was the last day of the decree, as stated in Yeshayohu 10:32, “Yet today he will stand in Nov.”
+**And it was that night.** When Sancheiriv returned from [battling] with Cush, and he came as far as Nov, which was near Yerusholayim.²⁹
 
 footnotes:
-²⁹ Although his astrologers told him that he would be successful in conquering Yerusholayim if he were to attack it on that very day, Sancheiriv in his arrogance decided to camp overnight in Nov and wait for the following day. This ultimately led to his downfall. See Maseches Sanhedrin 95a. Dovid who was Chizkiyohu's ancestor, incurred guilt by causing the deaths of the kohanim
+²⁹ Although his astrologers told him that he would be successful in conquering Yerusholayim if he were to attack it on that very day, Sancheiriv in his arrogance decided to camp overnight in Nov and wait for the following day. This ultimately led to his downfall. See Maseches Sanhedrin 95a. Dovid who was Chizkiyohu's ancestor, incurred guilt by causing the deaths of the kohanim of Nov, and it was therefore decreed that his descendants would be liable for punishment for many years. This was the last day of the decree, as stated in Yeshayohu 10:32, “Yet today he will stand in Nov.”
 
 
 ###### Rashi on II Kings 19:35:2
@@ -6926,11 +6926,11 @@ footnotes:
 **וְאֶת כֹּהֲנֵי הַמִּשְׁנֶה.** סְגָנֵי כְּהֻנָּה, שֶׁהֵם שְׁנִיִּים לַכֹּהֲנִים גְּדוֹלִים.
 
 
-**The *kohanim* of the second rank.** The assistants of the priesthood,²who was anointed for war was also included in this group.—Metzudas Dovid who are second in rank³ in the event that he was incapacitated to perform the service in the Beis Hamikdosh.—Radak to the *Kohanim Gedolim*.
+**The *kohanim* of the second rank.** The assistants of the priesthood,² who are second in rank³ to the *Kohanim Gedolim*.
 
 footnotes:
-² The kohein
-³ They would substitute for the kohein gadol
+² The kohein who was anointed for war was also included in this group.—Metzudas Dovid
+³ They would substitute for the kohein gadol in the event that he was incapacitated to perform the service in the Beis Hamikdosh.—Radak
 
 
 ###### Rashi on II Kings 23:4:2
@@ -6997,10 +6997,10 @@ footnotes:
 **אֶת בָּתֵּי הַקְּדֵשִׁים.** בָּתֵּי הַזִּמָּה.
 
 
-**The houses devoted to pagan worship.** The houses of lewdness.⁶ and lived in seclusion.—Metzudas Dovid
+**The houses devoted to pagan worship.** The houses of lewdness.⁶
 
 footnotes:
-⁶ Alternatively, houses designated for those individuals who dedicated their lives to worship the asheiroh
+⁶ Alternatively, houses designated for those individuals who dedicated their lives to worship the asheiroh and lived in seclusion.—Metzudas Dovid
 
 
 ###### Rashi on II Kings 23:7:2
@@ -7011,10 +7011,10 @@ footnotes:
 **אֹרְגוֹת שָׁם בָּתִּים.** יְרִיעוֹת.
 
 
-**Would weave coverings** Curtains.⁷.—Metzudas Dovid
+**Would weave coverings** Curtains.⁷
 
 footnotes:
-⁷ The curtains that they wove were used as enclosures for the asheiroh
+⁷ The curtains that they wove were used as enclosures for the asheiroh.—Metzudas Dovid
 
 
 
@@ -7240,10 +7240,10 @@ footnotes:
 **הַתְּרָפִים.** צוּרוֹת שֶׁמְּדַבְּרִים עַל יְדֵי כְשָׁפִים, וְהָעוֹשֶׂה אוֹתָן צָרִיךְ לְכַוֵּן שָׁעָה אַחַת בְּשָׁנָה, וְשָׁנָה אַחַת רְאוּיָה לְכָךְ.
 
 
-**The *teraphim*.** Images²⁰ as being made in the likeness of a human figure. that speak through sorcery, and the one who make them must determine a certain time in the year, and a certain year that is appropriate for this.
+**The *teraphim*.** Images²⁰ that speak through sorcery, and the one who make them must determine a certain time in the year, and a certain year that is appropriate for this.
 
 footnotes:
-²⁰ In I Shmuel 19:16, Rashi described teraphim
+²⁰ In I Shmuel 19:16, Rashi described teraphim as being made in the likeness of a human figure.
 
 
 
@@ -7410,11 +7410,11 @@ footnotes:
 **שִׁבְעַת אֲלָפִים.** וּלְמַעְלָה הוּא אוֹמֵר עֲשֶׂרֶת אֲלָפִים, בָּא הַכָּתוּב הַשְּׁלִישִׁי וְהִכְרִיעַ בְּסֵפֶר יִרְמְיָהוּ: זֶה הָעָם אֲשֶׁר הִגְלָה נְבוּכַדְנֶצַּר בִּשְׁנַת שֶׁבַע יְהוּדִים שְׁלשֶׁת אֲלָפִים, אֱמֹר מֵעַתָּה שְׁלשֶׁת אֲלָפִים הָיוּ מִשֵּׁבֶט יְהוּדָה, וְשִׁבְעַת אֲלָפִים מִבִּנְיָמִין וּשְׁאָר שְׁבָטִים, וְאַף בְּסֵדֶר עוֹלָם לָמַדְנוּ כֵּן.
 
 
-**Seven thousand.** But above he states, “ten thousand.”¹² The third verse comes to reconcile [the difference], in the Book of Yirmiyohu, ”This is the people whom Nevuchadnetzar exiled in the seventh year, three thousand Jews.”¹³ Jews.” We deduce from here that three thousand were of the tribe of Yehudah and seven thousand were of Binyomin and the other tribes. Also in Seder Olam we learned this.
+**Seven thousand.** But above he states, “ten thousand.”¹² The third verse comes to reconcile [the difference], in the Book of Yirmiyohu, ”This is the people whom Nevuchadnetzar exiled in the seventh year, three thousand Jews.”¹³ We deduce from here that three thousand were of the tribe of Yehudah and seven thousand were of Binyomin and the other tribes. Also in Seder Olam we learned this.
 
 footnotes:
 ¹² Above, v. 14.
-¹³ Yirmiyahu 52:28. The verse there states, “three thousand and twenty-three
+¹³ Yirmiyahu 52:28. The verse there states, “three thousand and twenty-three Jews.”
 
 
 
@@ -7580,11 +7580,11 @@ footnotes:
 **וְקוֹמַת הַכֹּתֶרֶת שָׁלשׁ אַמּוֹת.** וּבִתְחִלַּת הַסֵּפֶר הוּא אוֹמֵר: חָמֵשׁ אַמּוֹת. וְשָׁם יִשַּׁבְתִּי אֶת הַמִּקְרָאוֹת.
 
 
-**The height of the crown was three *amohs*.** And in the beginning of the Book [of Melochim] it states, ”five *amohs* [high].”⁹ I reconciled the verses there.¹⁰ high but its two lower *amohs* are not counted because the column was inserted into the crown two *amohs* deep and it served as a base for the crown.
+**The height of the crown was three *amohs*.** And in the beginning of the Book [of Melochim] it states, ”five *amohs* [high].”⁹ I reconciled the verses there.¹⁰
 
 footnotes:
 ⁹ Melochim 7:16.
-¹⁰ Rashi reconciled the difference as follows: The crown was actually five amohs
+¹⁰ Rashi reconciled the difference as follows: The crown was actually five amohs high but its two lower amohs are not counted because the column was inserted into the crown two amohs deep and it served as a base for the crown.
 
 
 ###### Rashi on II Kings 25:17:2

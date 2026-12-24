@@ -11557,7 +11557,10 @@ Since most of the year’s rains have fallen - As most of the rainy days, which 
 בית שערים וציפורי וטבריא כולן בימי רבי הוו כדאמרי' (סנהדרין דף לב:) אחרי רבי לבית שערים ושוב כשחלה הוליכוהו לציפורי כדאמרינן בכתובות (דף קג:) ובטבריא היה בימי אנטונינוס:
 
 
-Beit She'arim and Tzippori and Tiberias all in the days of Rabbi 1 — as is said (Sanhedrin 32b:10) "After Rabbi to Beit She'arim." And later, when he was sick, they brought him to Tzippori, as is said in Ketubot 103b, and he was in Tiberias in the days of Antoninus.
+Beit She'arim and Tzippori and Tiberias all in the days of Rabbi ¹ — as is said (Sanhedrin 32b:10) "After Rabbi to Beit She'arim." And later, when he was sick, they brought him to Tzippori, as is said in Ketubot 103b, and he was in Tiberias in the days of Antoninus.
+
+footnotes:
+¹ Yehuda ha-Nasi
 
 
 ###### Rashi on Rosh Hashanah 31b:1:3

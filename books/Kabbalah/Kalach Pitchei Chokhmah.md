@@ -2690,7 +2690,10 @@ The proposition consists of two parts. **Part 1: There is a Sefirah and there is
 **יש ספירה ויש פרצוף,** יכולין להבין בענין הספירות ב' בחינות, ספירה ופרצוף. והספירות עצמם לפעמים נראים כך ולפעמים כך. אבל עתה נאמר שההנהגה כולה יכולה להיבחן בספירות וגם בפרצופים. והוא ענין ב' הדרכים של הרמ"ק זללה"ה והרב הקדוש זללה"ה:
 
 
-<sup class="footnote-marker">**NOTE****Part 1: There is a Sefirah and there is a Partzuf.** Two categories may be understood in relation to the Sefirot: Sefirah and Partzuf. And the Sefirot themselves sometimes appear like this and sometimes like that. But for now we will say that the entire government of the worlds (הנהגה, *Hanhagah*) can be examined in terms of Sefirot and also in terms of Partzufim. These are the two pathways of Rabbi Moshe Cordovero of blessed memory (1522-70) and the Holy Rav, the ARI of blessed memory (1534-70).
+¹**Part 1: There is a Sefirah and there is a Partzuf.** Two categories may be understood in relation to the Sefirot: Sefirah and Partzuf. And the Sefirot themselves sometimes appear like this and sometimes like that. But for now we will say that the entire government of the worlds (הנהגה, *Hanhagah*) can be examined in terms of Sefirot and also in terms of Partzufim. These are the two pathways of Rabbi Moshe Cordovero of blessed memory (1522-70) and the Holy Rav, the ARI of blessed memory (1534-70).
+
+footnotes:
+¹ The Hebrew word Sefirah (ספירה) has the connotations of radiating light, and also of counting: each Sefirah is one in a count of several. The Hebrew word Partzuf (פרצוף) denotes the “face” or overall visage presented by a person to those who see him or her.
 
 
 ###### Kalach Pitchei Chokhmah 17:6
@@ -3035,7 +3038,10 @@ Opening and closure are signified respectively by **the line and the dot…** th
 **שלמות האותיות תלוי בטעמים נקודות תגים שמתחברים עמהם, כל אחד משלימים בהם פעולה כראוי להם. אך עיקר הפעולה באותיות:**
 
 
-<sup class="footnote-marker">**NOTE**) are written, in some cases with “crowns” (*tagin*) over them. The associated vowel signs (*nekudot*) and musical notes (*taamim*, the cantillation marks) although unwritten are also integral parts of the oral Torah tradition (the Masoret).**The completeness and perfection of the letters depend on the musical notes, vowel points and crowns that are joined with them. All of them contribute, each in its own proper way, to the full and complete execution of the intended effect or action. However, the main action comes about through the letters.**
+¹**The completeness and perfection of the letters depend on the musical notes, vowel points and crowns that are joined with them. All of them contribute, each in its own proper way, to the full and complete execution of the intended effect or action. However, the main action comes about through the letters.**
+
+footnotes:
+¹ In the Torah scroll, only the Hebrew letters (otiot) are written, in some cases with “crowns” (tagin) over them. The associated vowel signs (nekudot) and musical notes (taamim, the cantillation marks) although unwritten are also integral parts of the oral Torah tradition (the Masoret).
 
 
 ###### Kalach Pitchei Chokhmah 21:3
@@ -3115,7 +3121,10 @@ However, the main action comes about through the letters. Similarly in this worl
 **כל מיני פעולות הנמצאות בספירות - כולם מתנהגות תחת סדר עשר ספירות, והוא סדר הד' אותיות השם ב"ה. ובסדר הזה מתנהגים טעמים נקודות תגים אותיות, בסוד ד' אותיות, וד' שמות שבכל אחד:**
 
 
-<sup class="footnote-marker">**NOTE**), the resulting holy name is known as an “expansion” (מילוי, *milui*, literally a “filling”) of the root name. The “filling” of the letter Yud is constant (יוד, YUD), but the letter Heh may be “filled” either with a Yud (הי, HeY) or an Aleph (הא, HeA) or a Heh (הה. HeH), while the letter Vav may be spelled in full either with a Yud (ויו, VIV) or an Aleph (ואו, VAV), or with neither (וו, VV). Different spellings of the four root letters of the name produce different “expansions” each having its own characteristic numerical sum (גימטריא, *Gematria*). The four main expansions of HaVaYaH take their names from their gematrias:**All the various kinds of functions found in the Sefirot are without exception governed under the order of the ten Sefirot, which is the order of the four letters of the Name, blessed be He. And this is the order that governs the musical notes, vowel signs, crowns and letters through the four letters and the four names contained in each one of them.**
+¹**All the various kinds of functions found in the Sefirot are without exception governed under the order of the ten Sefirot, which is the order of the four letters of the Name, blessed be He. And this is the order that governs the musical notes, vowel signs, crowns and letters through the four letters and the four names contained in each one of them.**
+
+footnotes:
+¹ When each of the four constituent letters of the holy name of Havayah is spelled out in full (מלא, maleh), the resulting holy name is known as an “expansion” (מילוי, milui, literally a “filling”) of the root name. The “filling” of the letter Yud is constant (יוד, YUD), but the letter Heh may be “filled” either with a Yud (הי, HeY) or an Aleph (הא, HeA) or a Heh (הה. HeH), while the letter Vav may be spelled in full either with a Yud (ויו, VIV) or an Aleph (ואו, VAV), or with neither (וו, VV). Different spellings of the four root letters of the name produce different “expansions” each having its own characteristic numerical sum (גימטריא, Gematria). The four main expansions of HaVaYaH take their names from their gematrias:
 
 
 ###### Kalach Pitchei Chokhmah 22:3
@@ -3289,7 +3298,10 @@ The proposition has two parts: **Part 1: It is through the names...** This intro
 **בענין המשכת הפעולה לחוץ ממנו - רצה הא"ס ב"ה ועזב את בלתי -תכליתו, ולקח לו דרך פעולה מוגבלת, וזה נקרא צמצום א"ס ב"ה:**
 
 
-<sup class="footnote-marker">**NOTE****In bringing about the creation as a work outside of Himself, the Eyn Sof, blessed be He, willfully set aside His limitlessness and adopted a path of limited action. This is called the Tzimztum (contraction) of Eyn Sof, blessed be He.**
+¹**In bringing about the creation as a work outside of Himself, the Eyn Sof, blessed be He, willfully set aside His limitlessness and adopted a path of limited action. This is called the Tzimztum (contraction) of Eyn Sof, blessed be He.**
+
+footnotes:
+¹ The Hebrew noun Tzimtzum (צמצום) denotes the act of contraction, pressing, squeezing or forcing into close confinement.
 
 
 ###### Kalach Pitchei Chokhmah 24:4
@@ -6884,7 +6896,10 @@ You will also see that the powers of the soul (*neshamah*) consist of the Nefesh
 **עולם הנקודים הוא מה שהאצילות עם כל ענפיו היו הולכים ונעשים, כאומן העושה כלי מחתיכת עץ, שבתחלה הוא גולם, ואחר כך בהשתלם צורתו - אז נראה היופי שלו בצורה שלמה.**
 
 
-<sup class="footnote-marker">**NOTE**) alludes to the World of Akudim, the lights of the Mouth of Adam Kadmon, which were contained in a single vessel, as discussed in the preceding Openings. “Speckled” (נקודים, *nekudim*) alludes to the World of Nekudim, so-called because it is the “world” in which the vowel points (*nekudim*) emerged as “broken”, separate and unconnected vessels, prior to the Tikkun (“repair” or “rectification”). *Nekudim* is the plural form of the Hebrew word *nikud* (cf. *nekudah*), which means a “dot” or “point” (as in *Tosefta Shabbat* 12:8). The word *nekudim* is also found with the connotation of “crumbled pieces” (in Joshua 9:12 and *Terumah* 5:1).**The World of Nekudim was when Atzilut with all its branches were successively being made, like the way in which a craftsman makes a vessel out of a piece of wood: at first it is a shapeless mass, but afterwards, when its form is completed, its beauty is then visible in its complete form.**
+¹**The World of Nekudim was when Atzilut with all its branches were successively being made, like the way in which a craftsman makes a vessel out of a piece of wood: at first it is a shapeless mass, but afterwards, when its form is completed, its beauty is then visible in its complete form.**
+
+footnotes:
+¹ The name Nekudim derives from the verse in Genesis 31:10: “I saw in a dream, and behold, the rams which leaped upon the flock were streaked, speckled and grizzled”. “Streaked” (עקודים, akudim) alludes to the World of Akudim, the lights of the Mouth of Adam Kadmon, which were contained in a single vessel, as discussed in the preceding Openings. “Speckled” (נקודים, nekudim) alludes to the World of Nekudim, so-called because it is the “world” in which the vowel points (nekudim) emerged as “broken”, separate and unconnected vessels, prior to the Tikkun (“repair” or “rectification”). Nekudim is the plural form of the Hebrew word nikud (cf. nekudah), which means a “dot” or “point” (as in Tosefta Shabbat 12:8). The word nekudim is also found with the connotation of “crumbled pieces” (in Joshua 9:12 and Terumah 5:1).
 
 
 ###### Kalach Pitchei Chokhmah 36:4
@@ -12737,7 +12752,11 @@ This proposition has three parts. **Part 1: The folding of the legs of Arich Anp
 **קיפול רגלי א"א היה הכח הראשון שניתן לכלים הנשברים להתעלות,** שאנחנו רואים שהוצרכה עליה זאת של הרגלים, להעלות הכלים למעלה בפעם ראשונה, ולא הוצרך עוד בעניני הכלים שום דבר מא"א. אך הענין הוא, שלהביאם לידי עליה - הוצרך כן. ומשם והלאה, בכח הקיפול הזה יעלו כל העליות הראויות להם. וזה: **משם והלאה יכלו להיות כל העליות שבהם,** שזאת היתה הפעולה, שחידש ענין זה של עליה בכלים:
 
 
-<sup class="footnote-marker">**NOTE 1**<sup class="footnote-marker">**NOTE 2**, *Shaar Zeir Anpin* ch. 2). Here, however, the folding of the legs of Arich Anpin is explained as a general preparation for the repair of the vessels, out of which all the Partzufim were subsequently built, including that of Arich Anpin. The intent may be that there was already a similar folding of the legs in the overall Arich Anpin or Adam Kadmon in relation to the broken vessels, which were seven Nekudot or “points” in the relative category of Zeir Anpin. Thus in the present Opening, Arich Anpin may refer to Arich Anpin of the ten Nekudim – i.e. to their Keter, which was not broken. This is the source of the upper three Sefirot of the first Atzilut, which were not broken, and which rectify Atzilut-Beriyah-Yetzirah-Asiyah – including Arich Anpin, which is the Keter – of the second Atzilut.**Part 1: The folding of the legs of Arich Anpin was what first gave the broken vessels the power to ascend...** We see that this raising of the legs was necessary in order to lift up the vessels for the first time, and nothing further was required from Arich Anpin with respect to the vessels. It was to give the vessels the ability to ascend that this folding of the legs was necessary, and from then on, through the power gained thereby, they can rise to all the heights befitting them. **...making possible all their subsequent ascents.** It was this action of folding the legs that initiated the ability of the vessels to ascend.
+¹²**Part 1: The folding of the legs of Arich Anpin was what first gave the broken vessels the power to ascend...** We see that this raising of the legs was necessary in order to lift up the vessels for the first time, and nothing further was required from Arich Anpin with respect to the vessels. It was to give the vessels the ability to ascend that this folding of the legs was necessary, and from then on, through the power gained thereby, they can rise to all the heights befitting them. **...making possible all their subsequent ascents.** It was this action of folding the legs that initiated the ability of the vessels to ascend.
+
+footnotes:
+¹ The concept of the folding of the legs takes its meaning from the way the legs of the embryo in the womb are folded up to its chest. Kabbalistically, the legs of a Partzuf are Netzach-Hod-Yesod, while the arms and chest are Chessed-Gevurah-Tiferet. The proximity of the folded legs to the arms and chest signifies how the lower levels are elevated in order to receive power from the higher levels.
+² There is an apparent difficulty in this Opening since the folding of the legs of the Partzuf of Arich Anpin took place after the emergence of the Partzufim of Atik, Arich Anpin, Abba and Imma, as a preparation for the repair of the Partzuf of Zeir Anpin (see Etz Chayim, Shaar Zeir Anpin ch. 2). Here, however, the folding of the legs of Arich Anpin is explained as a general preparation for the repair of the vessels, out of which all the Partzufim were subsequently built, including that of Arich Anpin. The intent may be that there was already a similar folding of the legs in the overall Arich Anpin or Adam Kadmon in relation to the broken vessels, which were seven Nekudot or “points” in the relative category of Zeir Anpin. Thus in the present Opening, Arich Anpin may refer to Arich Anpin of the ten Nekudim – i.e. to their Keter, which was not broken. This is the source of the upper three Sefirot of the first Atzilut, which were not broken, and which rectify Atzilut-Beriyah-Yetzirah-Asiyah – including Arich Anpin, which is the Keter – of the second Atzilut.
 
 
 ###### Kalach Pitchei Chokhmah 67:5
@@ -15263,7 +15282,10 @@ The reason is that **Looking at it leaves one with various kinds of uncertaintie
 **יש הפרש בין ענין טלא דבדולחא דמתחזיין כל גוונין בגוה לענין רדל"א,** עדיין קשה למה נקראת מסופקת, יהיה כמו טלא דבדולחא שיש בה כל גוונין, שכך נאמר בזאת. התשובה כדלקמן:
 
 
-<sup class="footnote-marker">**NOTE** stone – a gleaming crystal – is mentioned in Genesis 2:12, while in Numbers 11:7 the color of the manna is compared to that of the *bedolach*. The *Idra Rabba* (128b) describes the appearance of the dew descending from the Head of Arich Anpin as being “white like the color of the *bedolach* stone, in which all colors are seen”.**There is a difference between the nature of the Dew of Bedolach “in which all colors are seen” and the Unknown Head.** Why this Head is said to be a matter of doubt and uncertainty may still seem problematic. Why is it not like the Dew of Bedolach, which contains all the colors – for the same is said about this Head. The answer is as follows.
+¹**There is a difference between the nature of the Dew of Bedolach “in which all colors are seen” and the Unknown Head.** Why this Head is said to be a matter of doubt and uncertainty may still seem problematic. Why is it not like the Dew of Bedolach, which contains all the colors – for the same is said about this Head. The answer is as follows.
+
+footnotes:
+¹ The bedolach stone – a gleaming crystal – is mentioned in Genesis 2:12, while in Numbers 11:7 the color of the manna is compared to that of the bedolach. The Idra Rabba (128b) describes the appearance of the dew descending from the Head of Arich Anpin as being “white like the color of the bedolach stone, in which all colors are seen”.
 
 
 ###### Kalach Pitchei Chokhmah 89:4
@@ -17008,7 +17030,10 @@ This proposition consists of two parts. **Part 1: By the Head of Arich Anpin…*
 **ובפנים עושים בפרט, יען הם עשויים להאיר בפרט:** **וצריך שכל הארותיהם יהיו מתוקנים בתיקוני העתיק,** הכוונה היא לתקן הכל, ועל כן צריך שלא להניח החלקים לחוץ, אלא במקום שיש פרט - יהיו כל הפרטים מתוקנים:
 
 
-**…while in the Face they operate in detail, because the Face is made to shine in detail and all its radiations must be rectified through the repairs deriving from Atik.** The intention is to rectify everything. Accordingly the individual parts cannot be left out. Wherever there are detailed aspects, they must all be repaired. (Atik repairs the Head of Arich Anpin overall through the repair of the Skull and all the details individually through the repairs of the Face.)<sup class="footnote-marker">**NOTE** ch. 6: “The seven lower Sefirot of the Unknown Head from Chessed to Malchut are clothed in the two lower heads of Arich Anpin and shine therein”. See ibid. ch. 7: “Although we have said that Atik’s seven lower Sefirot are clothed in the seven Sefirot of the Skull of Arich Anpin, nevertheless… in essence there are only two in the head of Arich Anpin: Chessed and Gevurah. Chessed is in the Skull and Gevurah in the Brain, for the Skull and Brain are the two lower heads and they are the roots of the entire Head, while the other Sefirot – revealed through the Seven Repairs of the Head – are merely a radiation. See Ramchal, *Klalut HaIlan* 7:8 and 8:3.
+**…while in the Face they operate in detail, because the Face is made to shine in detail and all its radiations must be rectified through the repairs deriving from Atik.** The intention is to rectify everything. Accordingly the individual parts cannot be left out. Wherever there are detailed aspects, they must all be repaired. (Atik repairs the Head of Arich Anpin overall through the repair of the Skull and all the details individually through the repairs of the Face.)¹
+
+footnotes:
+¹ See Etz Chayim Shaar Arich Anpin ch. 6: “The seven lower Sefirot of the Unknown Head from Chessed to Malchut are clothed in the two lower heads of Arich Anpin and shine therein”. See ibid. ch. 7: “Although we have said that Atik’s seven lower Sefirot are clothed in the seven Sefirot of the Skull of Arich Anpin, nevertheless… in essence there are only two in the head of Arich Anpin: Chessed and Gevurah. Chessed is in the Skull and Gevurah in the Brain, for the Skull and Brain are the two lower heads and they are the roots of the entire Head, while the other Sefirot – revealed through the Seven Repairs of the Head – are merely a radiation. See Ramchal, Klalut HaIlan 7:8 and 8:3.
 
 
 
@@ -20649,7 +20674,10 @@ For all that is deficient seeks fulfillment – a hungry person wants to eat. Bu
 **העולמות נבראו בדרך שיוכלו לעלות ממדרגתם,** כל מעשה בני אדם הוא להעלות הבריאה בעילוי וחשיבות יותר ממה שהיא. כי הרי הועמדה במדרגה התחתונה כדי שישלטו בה הקלקולים, שיוכלו בני אדם לתקנם, ויהיה להם זכות בזה. אך זהו זכותם וכל מעשיהם - להעלות אותה עד המדרגה העליונה, להוציא אותה מן הקלקולים, ולהעמידה בדרך שלא יהיה עוד קלקול.
 
 
-<sup class="footnote-marker">**NOTE** depend on men’s deeds – is resumed in Opening 134.**The worlds were created in such a way as to be able to rise above their intrinsic level.**Men’s whole task is to elevate and enhance the status of the creation. For the creation was placed on the lowest level in order to allow destruction to rule over it – so that men would be able to repair the damage, thereby acquiring merit. Men’s merit and all their endeavors are bound up with elevating the creation to the highest level, rescuing it from destruction and ordering it in such a way as to prevent further damage.
+¹**The worlds were created in such a way as to be able to rise above their intrinsic level.**Men’s whole task is to elevate and enhance the status of the creation. For the creation was placed on the lowest level in order to allow destruction to rule over it – so that men would be able to repair the damage, thereby acquiring merit. Men’s merit and all their endeavors are bound up with elevating the creation to the highest level, rescuing it from destruction and ordering it in such a way as to prevent further damage.
+
+footnotes:
+¹ The explanation of the building of Nukva in the previous Opening is followed in this and the next Opening by a discussion of Zeir Anpin’s maturity and various ascents – which do not depend on men’s deeds. Discussion of the Nukva – whose various states do depend on men’s deeds – is resumed in Opening 134.
 
 
 ###### Kalach Pitchei Chokhmah 131:6
@@ -21028,7 +21056,10 @@ In making inferences from the lower world to the upper world, what must always b
 **שבזה תלוי מציאות תוספת הזמנים,** **כמו חול ושבת, ושאר ימי הקדושה,** שהרי כל המצבים יש להם תולדותם למטה - זמן שליטתם בדמן, ופעולתם, ומה שהם פועלים בכללות ההנהגה. וכלל כל הדבר הוא - לשיהיה הסיבוב נשלם ומספיק לכל מה שיזדמן בעולם, עד שהכל ישוב לשלמות הגמור בסוף הכל לעתיד לבוא:
 
 
-**…for this is the source of the addition that comes at different times on weekdays, Shabbat and the other holidays.** All the different states of the Partzufim generate consequences below. The effects of a given state are felt at the time when it holds sway – the holiness of Shabbat and festivals are felt on those particular days – and they also contribute to the overall government of the world. Thus, besides their rule on those particular days, the holiness of Shabbat and the festivals contribute to perfecting the overall governmental order.<sup class="footnote-marker">*****). “It is like chopping away at a tree, striking blow after blow until one chops it down completely.” (Ibid. *Seder Leil Pesach*). Everything is designed to ensure that the cycle will be complete and suffice for all that is destined to happen in the world until everything returns to complete perfection at the final end in the future.
+**…for this is the source of the addition that comes at different times on weekdays, Shabbat and the other holidays.** All the different states of the Partzufim generate consequences below. The effects of a given state are felt at the time when it holds sway – the holiness of Shabbat and festivals are felt on those particular days – and they also contribute to the overall government of the world. Thus, besides their rule on those particular days, the holiness of Shabbat and the festivals contribute to perfecting the overall governmental order.¹ Everything is designed to ensure that the cycle will be complete and suffice for all that is destined to happen in the world until everything returns to complete perfection at the final end in the future.
+
+footnotes:
+¹ For example, “We sound the Shofar on Rosh Hashanah to strengthen the repair that took place with the Giving of the Torah and initiate what will be in the future.” (Maamar HaChochmah, Malchuyot Zichronot VeShofarot). “It is like chopping away at a tree, striking blow after blow until one chops it down completely.” (Ibid. Seder Leil Pesach).
 
 
 

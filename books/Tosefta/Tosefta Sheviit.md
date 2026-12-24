@@ -29,7 +29,11 @@ Version (En): Sefaria Community Translation (Segments: 120)
 שלשה אילנות בתוך בית סאה הרי אלו מצטרפין וחורשין כל בית סאה בשבילן ובלבד שתהא מטעתן ממטע עשרה לבית סאה דברי ר' מאיר ורבי יהודה ור' יוסי ור' שמעון אומרים אין חורשין להם אלא צרכן כמה ריוח יהא ביניהן רבן שמעון בן גמליאל אומר כדי שיהא בקר עובר בכליו רבן גמליאל ובית דינו התקינו שיהו מותרין בעבודת הארץ עד ראש השנה.
 
 
-Three [fruit] trees within a Beit Seah (a field of 2500 cubits) -- behold, they combine with one another, and one may plow the entire Beit Seah for their sake*, as long as they are planted with a density of ten [trees] per Beit Seah*, the words of Rabbi Meir and Rabbi Yehuda. Rabbi Yosei and Rabbi Shimon say, one may not plow for them except for their need. How much space should be between them? Rabban Shimon ben Gamaliel says, enough for the cattle-driver to pass [between them] with his implements. Rabban Gamaliel and his Court decreed that one who works the land be permitted [to continue working] until Rosh Hashanah (see Sheviit 1:6).
+Three [fruit] trees within a Beit Seah (a field of 2500 cubits) -- behold, they combine with one another, and one may plow the entire Beit Seah for their sake¹, as long as they are planted with a density of ten [trees] per Beit Seah², the words of Rabbi Meir and Rabbi Yehuda. Rabbi Yosei and Rabbi Shimon say, one may not plow for them except for their need. How much space should be between them? Rabban Shimon ben Gamaliel says, enough for the cattle-driver to pass [between them] with his implements. Rabban Gamaliel and his Court decreed that one who works the land be permitted [to continue working] until Rosh Hashanah (see Sheviit 1:6).
+
+footnotes:
+¹ i.e., one may plow up until Shavuot of the sixth year, rather than only until Pesach (see Sheviit 1:1-1:2 and Bartenura)
+² i.e., the distance between them is the distance that would occur if there had been ten trees planted over the same area (see Minchat Yitzchak here)
 
 
 ###### Tosefta Sheviit 1:2
@@ -40,7 +44,11 @@ Three [fruit] trees within a Beit Seah (a field of 2500 cubits) -- behold, they 
 אילן העומד בבית קביים ושנים העומדים בבית ארבע קבים אין חורשין להם אלא צרכן ג' אילנות של שלשה בני אדם והשדה של אחר אע"פ שבעל השדה חורש מפני צורך שדהו ה"ז מותר זקנה [ונראית כנטיעה ונטיעה ונראית] כזקנה מה בין זקנה לנטיעה זקנה עד עצרת נטיעה עד ראש השנה זקנה מעין שלשה ונטיעה [עשרה] ושדה קנים נדון כנטיעה.
 
 
-A tree that stands [by itself] on a field of two kavs (one-eighth of a Beit Seah), or two [trees] that stand on a field of four kavs (one quarter of a Beit Seah) -- they (i.e., the landowners) may only plow for their need. Three trees belonging to three people [planted on] a field belonging to one* -- even though the owner of the field plows for the sake of his own field, behold, it is permitted [to plow the entire field, as it benefits all three trees (see Sheviit 1:5)]. [Apropos of Sheviit 1:6, which states that ten saplings scattered over a Beit Seah permit plowing the entire field for their sake], an older tree that looks like a sapling, behold, it is treated as a sapling, and a sapling that looks like an older tree, behold, it is treated like an old tree (following Lieberman). What is the difference between an older tree and a sapling? [As to] an older tree, [the field may be plowed] until Shavuot, [but as to] a sapling, [it may be plowed] until Rosh Hashanah. An older tree is in the category of "three"*, and a sapling is in the category of "ten." And reeds are subject [to the laws of Shevi'it] like saplings.
+A tree that stands [by itself] on a field of two kavs (one-eighth of a Beit Seah), or two [trees] that stand on a field of four kavs (one quarter of a Beit Seah) -- they (i.e., the landowners) may only plow for their need. Three trees belonging to three people [planted on] a field belonging to one¹ -- even though the owner of the field plows for the sake of his own field, behold, it is permitted [to plow the entire field, as it benefits all three trees (see Sheviit 1:5)]. [Apropos of Sheviit 1:6, which states that ten saplings scattered over a Beit Seah permit plowing the entire field for their sake], an older tree that looks like a sapling, behold, it is treated as a sapling, and a sapling that looks like an older tree, behold, it is treated like an old tree (following Lieberman). What is the difference between an older tree and a sapling? [As to] an older tree, [the field may be plowed] until Shavuot, [but as to] a sapling, [it may be plowed] until Rosh Hashanah. An older tree is in the category of "three"², and a sapling is in the category of "ten." And reeds are subject [to the laws of Shevi'it] like saplings.
+
+footnotes:
+¹ אחד not אחר ("another") (see MSS Vienna and Erfurt)
+² i.e., the whole Beit Seah may be plowed if there are three older trees
 
 
 ###### Tosefta Sheviit 1:3
@@ -62,7 +70,10 @@ Three cucumbers, three gourds, and four saplings -- behold, they combine, and on
 איזו היא נטיעה ר' יהושע אומר בת חמש בת שש בת שבע אמר רבי מפני מה אמרו בת חמש בת שש ובת שבע אלא [מדיני] גפנים בני חמש תאנים בני שש וזיתים בני שבע.
 
 
-What is a "sapling"? Rabbi Yehoshua says, "a five year-old, a six year-old, a seven year-old." Said Rebbi, for what reason did they say, "a five year-old, a six year-old, a seven year-old"? Rather, I say*, grapevines, five years old; figs trees, six years old; and olive trees, seven years old.
+What is a "sapling"? Rabbi Yehoshua says, "a five year-old, a six year-old, a seven year-old." Said Rebbi, for what reason did they say, "a five year-old, a six year-old, a seven year-old"? Rather, I say¹, grapevines, five years old; figs trees, six years old; and olive trees, seven years old.
+
+footnotes:
+¹ אומר אני not מדיני ("countries"), see Lieberman
 
 
 ###### Tosefta Sheviit 1:5
@@ -95,7 +106,11 @@ They may irrigate saplings until Rosh Hashanah. Rabbi Yosei ben Kiper says in th
 ומכוונין את הנטיעות עד ראש השנה רבי יהודה אומר אם היו מבורכות לפני שביעית נוטלן אף בשביעית אלו הן עוגיות אלו בדידין שבעיקרי אילנות מוותרין [ומשמשין] בקנים מקום שנהגו לוותר ולשמש לפני החג מוותרין ומשמשין לפני החג לאחר החג מותרין ומשמשין לאחר החג.
 
 
-And they may train saplings to grow straight (e.g., using an espalier), until Rosh Hashanah. Rabbi Yehuda says, if they were "blessed"*, they may be removed even on Shevi'it itself. What are *ugiyot* (cf. Moed Katan 1:1)? They are [circular ditches] around the base of the trees. They may string vines and spread them out on a beam*. In a place where they were accustomed to "string and spread out" before the Festival (i.e., Sukkot), they may string and spread out before Sukkot. [Where they were accustomed to "string and spread out"] after the Festival, they may string and spread out after the Festival.
+And they may train saplings to grow straight (e.g., using an espalier), until Rosh Hashanah. Rabbi Yehuda says, if they were "blessed"¹, they may be removed even on Shevi'it itself. What are *ugiyot* (cf. Moed Katan 1:1)? They are [circular ditches] around the base of the trees. They may string vines and spread them out on a beam². In a place where they were accustomed to "string and spread out" before the Festival (i.e., Sukkot), they may string and spread out before Sukkot. [Where they were accustomed to "string and spread out"] after the Festival, they may string and spread out after the Festival.
+
+footnotes:
+¹ מבורכות; alternatively, מכורכות ("tied up") (MS Erfurt)
+² מַתְנִיתָא מְװַתְּרִין בִּגְפָנִים וּמְשַׁמְּטִין בְּקָנִים (see  Y. Shev. II.2.4, Guggenheimer tr.)
 
 
 ###### Tosefta Sheviit 1:8
@@ -106,7 +121,10 @@ And they may train saplings to grow straight (e.g., using an espalier), until Ro
 פגי ערב שביעית שנכנסו לשביעית ר' יהודה אומר מקום שנהגו לסוך אין סכין מפני שהיא עבודה מקום שלא נהגו לסוך סכין ושל שביעית שיצאו למוצאי שביעית [מותר] הכל שוין שאין סכין אותן ואין מקנחין אותן וכן היה ר' יהודה אומר הלוקח פגים מחבירו בשאר שני שני שבוע אף במקום שנהגו לסוך סכין לא יקנח שרף בעיקר מפני שמתרין אבל מקנחו בעלין.
 
 
-Unripe figs of the sixth year that continued ripening into Shevi'it (Sheviit 2:5): Rabbi Yehuda says, in a place where they were accustomed to applying oil [to the unripe figs on the tree to hasten their ripening], they may not apply oil to them because that is "labor," [but] in a place where they were not accustomed to applying oil, they may apply oil. And [unripe figs] of the seventh year that continued ripening into the eighth year, everyone is equal (i.e., the same rules apply regardless of custom), and they may not apply oil to [the figs], nor may they smear them (מקנחין). And so too would Rabbi Yehuda say, one who purchases unripe figs from his fellow in the other years of the sabbatical cycle, even in a place where they were accustomed to apply oil, they may apply oil. One may not smear resin on the roots [of a bulbous plant] because it makes it softer (i.e., advances its ripening), but one may smear it on their leaves.*
+Unripe figs of the sixth year that continued ripening into Shevi'it (Sheviit 2:5): Rabbi Yehuda says, in a place where they were accustomed to applying oil [to the unripe figs on the tree to hasten their ripening], they may not apply oil to them because that is "labor," [but] in a place where they were not accustomed to applying oil, they may apply oil. And [unripe figs] of the seventh year that continued ripening into the eighth year, everyone is equal (i.e., the same rules apply regardless of custom), and they may not apply oil to [the figs], nor may they smear them (מקנחין). And so too would Rabbi Yehuda say, one who purchases unripe figs from his fellow in the other years of the sabbatical cycle, even in a place where they were accustomed to apply oil, they may apply oil. One may not smear resin on the roots [of a bulbous plant] because it makes it softer (i.e., advances its ripening), but one may smear it on their leaves.¹
+
+footnotes:
+¹ tr. from "smear resin" follows Jastrow (תָּרַף)
 
 
 ###### Tosefta Sheviit 1:9
@@ -128,7 +146,11 @@ A fig tree that was peeled (i.e. its bark was removed) -- they may not plaster i
 סוקרין את האילן בסיקרא וטוענין אותו באבנים ואין חושש לא משום שביעית ולא משום דרכי האמורי מסלקין מקוצין מקוטפין מסתתין ומצדדין ומגמזין עד ר"ה ונוטל את הרואה רשב"א אומר אין [סכין] את הפגים בשביעית.
 
 
-They may color a tree [whose fruits fail to mature] red with vermillion and load it with stones, and they need not be concerned, neither in regards to Shevi'it nor in regards to "the ways of the Amorites"(see Shab. 67a:11-68b:11). They may remove stones*, remove thorns, cut off [branches], cut stones, and add supports (e.g., a trellis), and caprify*, until Rosh Hashanah, and remove a *roeh* (a type of insect). Rabban Shimon ben Elazar says, they may not apply oil to unripe figs on Shevi'it.
+They may color a tree [whose fruits fail to mature] red with vermillion and load it with stones, and they need not be concerned, neither in regards to Shevi'it nor in regards to "the ways of the Amorites"(see Shab. 67a:11-68b:11). They may remove stones¹, remove thorns, cut off [branches], cut stones, and add supports (e.g., a trellis), and caprify², until Rosh Hashanah, and remove a *roeh* (a type of insect). Rabban Shimon ben Elazar says, they may not apply oil to unripe figs on Shevi'it.
+
+footnotes:
+¹ מְסַקְּלִין not מסלקין ("raise up"), see Sheviit 2:3
+² ומגמזין ("suspend branches of the wild fig on the cultivated") (see Jastrow (גמז))
 
 
 ###### Tosefta Sheviit 1:11
@@ -186,7 +208,10 @@ Onions that grew from before Shevi'it until Shevi'it -- they may irrigate their 
 הנוטע והמבריך והמרכיב שלשים יום לפני ר"ה עלתה לו שנה ומותר לקיימן בשביעית פחות מכן לא עלתה לו שנה ואסור לקיימן בשביעית פירות נטיעה זו אסורין עד חמשה עשר בשבט אם ערלה ערלה אם רבעי רבעי.
 
 
-One who plants [vegetables] or sinks [vine-shoots] or grafts up until thirty days before Rosh Hashanah*, it is allowed to survive the year, and is permitted to remain [in the ground] during Shevi'it. Less then that (i.e., if one performs these less than thirty days), it is not allowed to survive the year, and it is forbidden to let it remain [in the ground] on Shevi'it. Newly planted fruit trees -- they are forbidden until Tu B'Shevat (the fifteenth of Shevat), and if they are *orlah*, they are considered *orlah*, and they are fourth-year trees (whose fruits are permitted), they are considered to be fourth-year trees [as of Tu B'Shevat].
+One who plants [vegetables] or sinks [vine-shoots] or grafts up until thirty days before Rosh Hashanah¹, it is allowed to survive the year, and is permitted to remain [in the ground] during Shevi'it. Less then that (i.e., if one performs these less than thirty days), it is not allowed to survive the year, and it is forbidden to let it remain [in the ground] on Shevi'it. Newly planted fruit trees -- they are forbidden until Tu B'Shevat (the fifteenth of Shevat), and if they are *orlah*, they are considered *orlah*, and they are fourth-year trees (whose fruits are permitted), they are considered to be fourth-year trees [as of Tu B'Shevat].
+
+footnotes:
+¹ see Sheviit 2:6 (Kulp tr.)
 
 
 ###### Tosefta Sheviit 2:4
@@ -230,7 +255,10 @@ Anethum that one planted for the sake of its seed, he tithes the seed and is exe
 כל ירקות שזרען לזרע בטלה דעתו ירקן חייב וזרען פטור [התאנה] והקטניות שזרען לזרע בטלה דעתו זרען חייב וירקן פטור הפול והשעורין והתלתן שזרען לירק בטלה דעתו זרען חייב וירקן פטור השחליים והגרגיר שזרען לזרע מתעשרין ירק וזרע.
 
 
-Any vegetable that one planted for the sake of its seed, and he nullified it in his mind, its vegetables are liable and its seeds are exempt. Grains* and legumes that he planted for the sake of their seed, and he nullified it in his mind, their seeds are liable [for tithes] and their produce is exempt. Beans and barley and fenugreek that were planted for the sake of their produce, and he nullified in his mind, their seeds are liable and their produce is exempt. Cress and arugula that one planted for the sake of its seed, both their seeds and their produce are tithed. (See Eruvin 28a:13.)
+Any vegetable that one planted for the sake of its seed, and he nullified it in his mind, its vegetables are liable and its seeds are exempt. Grains¹ and legumes that he planted for the sake of their seed, and he nullified it in his mind, their seeds are liable [for tithes] and their produce is exempt. Beans and barley and fenugreek that were planted for the sake of their produce, and he nullified in his mind, their seeds are liable and their produce is exempt. Cress and arugula that one planted for the sake of its seed, both their seeds and their produce are tithed. (See Eruvin 28a:13.)
+
+footnotes:
+¹ התבואה not התאנה ("figs") (see Lieberman)
 
 
 ###### Tosefta Sheviit 2:8
@@ -241,7 +269,10 @@ Any vegetable that one planted for the sake of its seed, and he nullified it in 
 רבן שמעון בן גמליאל אומר בצלים הקיצונין שרבצן לפני ראש השנה מתעשרין לשעבר ומותרין בשביעית ואם לאו אסורין בשביעית ומתעשרין לשנה הבאה היתה שניה ונכנסה שלישית אין מודכין ואין מונעין מהן מים כדי שיהא מעשר [עני] היתה שלישית ונכנסה רביעית מודכין ומונעין מהן כדי שיהא מעשר [שני] ומותר לדכן ברגל וכן כל אדם נוהגין.
 
 
-Rabban Shimon ben Gamaliel says, summer onions that ripened* before Rosh Hashanah, they are tithed for the previous year and permitted [for consumption] on Shevi'it, and if not, they are forbidden on Shevi'it and are tithed in the next year. [If they were irrigated] in the second year and came in on the third year, one may not crush them nor may one withhold [water] from them, in order that they be [fit for] the poor tithe. [If they were irrigated] in the third year and came in on the fourth year, one may crush them and withhold [water] from them because they are of second tithe, and it is permitted to crush them for the pilgrimage, and this is the custom of every person.
+Rabban Shimon ben Gamaliel says, summer onions that ripened¹ before Rosh Hashanah, they are tithed for the previous year and permitted [for consumption] on Shevi'it, and if not, they are forbidden on Shevi'it and are tithed in the next year. [If they were irrigated] in the second year and came in on the third year, one may not crush them nor may one withhold [water] from them, in order that they be [fit for] the poor tithe. [If they were irrigated] in the third year and came in on the fourth year, one may crush them and withhold [water] from them because they are of second tithe, and it is permitted to crush them for the pilgrimage, and this is the custom of every person.
+
+footnotes:
+¹ שרכנן not שרבצן ("that were irrigated") (see Lieberman)
 
 
 ###### Tosefta Sheviit 2:9
@@ -252,7 +283,10 @@ Rabban Shimon ben Gamaliel says, summer onions that ripened* before Rosh Hashana
 כל ירקות שהשקן לפני ראש השנה מותר לקיימן בשביעית אם היו רכין אסור לקיימן בשביעית מפני מראית העין אין מחייבין אותו לשרש את הלוף אלא מניחן כמות שהיא אם צומח למוצאי שביעית מותר אין מחייבין אותו לשרש את הקונדס אבל גוזזה בעלים אם צמחה למוצאי שביעית מותרת.
 
 
-Every vegetable that was watered before Rosh Hashanah is permitted to remain [in the field] during Shevi'it. [But] if they were very small*, it is forbidden for them to remain during Shevi'it, for the sake of appearances (as others may think that they were planted during Shevi'it). They do not require him to uproot the luf; rather, he may leave them as they are. If it sprouts after Shevi'it, it is permitted. They do not require him to uproot an artichoke, but he may cut off the leaves. If it sprouts after Shevi'it, it is permitted.
+Every vegetable that was watered before Rosh Hashanah is permitted to remain [in the field] during Shevi'it. [But] if they were very small¹, it is forbidden for them to remain during Shevi'it, for the sake of appearances (as others may think that they were planted during Shevi'it). They do not require him to uproot the luf; rather, he may leave them as they are. If it sprouts after Shevi'it, it is permitted. They do not require him to uproot an artichoke, but he may cut off the leaves. If it sprouts after Shevi'it, it is permitted.
+
+footnotes:
+¹ דקין not רכין ("soft") (see Lieberman)
 
 
 ###### Tosefta Sheviit 2:10
@@ -263,7 +297,10 @@ Every vegetable that was watered before Rosh Hashanah is permitted to remain [in
 התבואה והקטניות שהביאו שליש לפני ראש השנה מתעשרין לשעבר ומותרין בשביעית ואם לאו אסורין בשביעית ומתעשרין לשנה הבאה רבי שמעון שזורי אומר [מתחלה] פול המצרי שזרעו [עמיר] וכן פולין הגמלונין [וכל] כיוצא בהן מתעשרין לשעבר ומותרין בשביעית ואם לאו אסורין בשביעית ומתעשרין לשנה הבאה אמר בן עזאי לפני ר' עקיבה משום ר' יהושע אף משהשרישו חזר ר' עקיבה להיות שונה כדברי בן עזאי.
 
 
-The grains and the beans that grew a third [of their expected size] before Rosh Hashanah -- they are tithed for the previous year and they are permitted on Shevi'it, and if not, they are forbidden on Shevi'it and they are tithed for the next year (i.e., the eighth year). Rabbi Shimon Shezuri says, Egyptian beans that one planted for the sake of their spikes*, and so too "camel" beans (i.e., large beans) and everything similar to them -- they are tithed for the previous year and permitted on Shevi'it, and if not, they are forbidden on Shevi'it and they are tithed for the next year. Said Ben Azzai before Rabbi Akiva in the name of Rabbi Yehoshua, even that which has taken root [by Rosh Hashanah is tithed for the previous year], and Rabbi Akiva retracted and started teaching according to the words of Ben Azzai.
+The grains and the beans that grew a third [of their expected size] before Rosh Hashanah -- they are tithed for the previous year and they are permitted on Shevi'it, and if not, they are forbidden on Shevi'it and they are tithed for the next year (i.e., the eighth year). Rabbi Shimon Shezuri says, Egyptian beans that one planted for the sake of their spikes¹, and so too "camel" beans (i.e., large beans) and everything similar to them -- they are tithed for the previous year and permitted on Shevi'it, and if not, they are forbidden on Shevi'it and they are tithed for the next year. Said Ben Azzai before Rabbi Akiva in the name of Rabbi Yehoshua, even that which has taken root [by Rosh Hashanah is tithed for the previous year], and Rabbi Akiva retracted and started teaching according to the words of Ben Azzai.
+
+footnotes:
+¹ i.e., to use as fodder (see Jastrow, "עָמִיר")
 
 
 ###### Tosefta Sheviit 2:11
@@ -285,7 +322,10 @@ They may not gather grasses [growing] on top of manure , but they may gather str
 אין מוסיפין לא על המשפלות ולא על האשפות דברי רבי מאיר ר' יהודה אומר מוסיפין על המשפלות ואין מוסיפין על האשפות רבי שמעון אומר אף על האשפות ובלבד שלא יפחות משלש אשפתות [לבית סאה].
 
 
-They may not add to the [number of] wicker baskets [placed on dunghills*] nor to the dunghills themselves, the words of Rabbi Meir. Rabbi Yehuda says, they may add to to the wicker baskets but they may not add to the dunghills. Rabbi Shimon says, [they may] even [add] to the dunghills as long as there are not fewer than three dunghills per Beit Seah (see Sheviit 3:2).
+They may not add to the [number of] wicker baskets [placed on dunghills¹] nor to the dunghills themselves, the words of Rabbi Meir. Rabbi Yehuda says, they may add to to the wicker baskets but they may not add to the dunghills. Rabbi Shimon says, [they may] even [add] to the dunghills as long as there are not fewer than three dunghills per Beit Seah (see Sheviit 3:2).
+
+footnotes:
+¹ i.e., which contain foliage that the dung will cause to sprout (see Jastrow "מִשְׁפֶּלֶת")
 
 
 ###### Tosefta Sheviit 2:13
@@ -365,7 +405,10 @@ A large boulder that emerges from the ground, and the top of it rises up from [t
 מסקלין דרך רשות הרבים דברי רבי יהושע רבי עקיבה אומר כשם שאין לו רשות לקלקל כך אין לו רשות לסקל ואם סקל יוציא לים או לנהר או למקום הטרשין מסקלין מפני דרך היחיד ומפני דרך הרבים ומפני דרך הספק ועושין ספיחים שבראש גגות ומקיימין אותו ואין חוששין לא משום שביעית ולא משום עבודת הארץ.
 
 
-One may clear stones away from a public thoroughfare, the words of Rabbi Yehoshua (see Sheviit 2:3). Rabbi Akiva says, just as one does not have the right to cause ruin, so too one does not have the right to remove stones (which is an improvement), and if he did remove them, he should take them out to the sea or to a river or to a stony place. They may clear stones from the face of a private walkway and from the face of a public thoroughfare, and from [the route of] a funeral procession* and one may make aftergrowths on top of one's roof, and let them remain [during the seventh year], and he need not be concerned about violating the laws of Shevi'it or of working the land.
+One may clear stones away from a public thoroughfare, the words of Rabbi Yehoshua (see Sheviit 2:3). Rabbi Akiva says, just as one does not have the right to cause ruin, so too one does not have the right to remove stones (which is an improvement), and if he did remove them, he should take them out to the sea or to a river or to a stony place. They may clear stones from the face of a private walkway and from the face of a public thoroughfare, and from [the route of] a funeral procession¹ and one may make aftergrowths on top of one's roof, and let them remain [during the seventh year], and he need not be concerned about violating the laws of Shevi'it or of working the land.
+
+footnotes:
+¹ הספד not הספק (see Lieberman)
 
 
 ###### Tosefta Sheviit 3:4
@@ -376,7 +419,10 @@ One may clear stones away from a public thoroughfare, the words of Rabbi Yehoshu
 זיתי ערב שביעית שנכנסו לשביעית מסלקין מקומן ממלאין נקעין שתחתיהן עפר ועושין עוגיות לגפנים מזו לזו ולא עוד אלא אף זיתי שביעית שיוצאים למוצאי שביעית מותר לעשות כן.
 
 
-Olives from before Shevi'it that grew into Shevi'it -- one may remove stones from their place, one may fill in a depression [in the earth] that is under them with dirt, and one may dig ruts for grapevines* from one [tree] to another, and not only that, but even as to olives of Shevi'it that finish ripening after Shevi'it, one is permitted to do this.
+Olives from before Shevi'it that grew into Shevi'it -- one may remove stones from their place, one may fill in a depression [in the earth] that is under them with dirt, and one may dig ruts for grapevines¹ from one [tree] to another, and not only that, but even as to olives of Shevi'it that finish ripening after Shevi'it, one is permitted to do this.
+
+footnotes:
+¹ Note: Per Lieberman, לגפנים, "for grapevines," should be stricken.
 
 
 ###### Tosefta Sheviit 3:5
@@ -398,7 +444,10 @@ Originally they would say that a person may gather olives from inside his own [f
 שדה שניטייבה אין זורעין אותה במוצאי שביעית איזו היא שדה שניטייבה [כל זמן] שבני אדם חורשין חמש והוא חורש שש שש והוא חורש שבע שמאי הזקן אומר אילו היתה שעה פנויה גוזרני עליה שלא תזרע ב"ד של אחריו גזרו עליה שלא תזרע.
 
 
-A field that has been improved upon [during Shevi'it] may not be sown after Shevi'it (Sheviit 4:2). What is a "field that has been improved upon"? Whenever people [typically] plow five [times] but he plows six [times], [or they plow] six times and he plows seven [times]. Shammai the Elder says, If the time was suitable (i.e., if the Jews were not being oppressed by the government), I would decree upon it that it not be sown.* [And indeed,] the Beit Din that succeeded him decreed upon it that it not be sown.
+A field that has been improved upon [during Shevi'it] may not be sown after Shevi'it (Sheviit 4:2). What is a "field that has been improved upon"? Whenever people [typically] plow five [times] but he plows six [times], [or they plow] six times and he plows seven [times]. Shammai the Elder says, If the time was suitable (i.e., if the Jews were not being oppressed by the government), I would decree upon it that it not be sown.¹ [And indeed,] the Beit Din that succeeded him decreed upon it that it not be sown.
+
+footnotes:
+¹ i.e., that a field that had been improved upon in the seventh year not be permitted to be sown in the eighth year
 
 
 ###### Tosefta Sheviit 3:7
@@ -409,7 +458,10 @@ A field that has been improved upon [during Shevi'it] may not be sown after Shev
 אין חוכרין נירין מישראל החשוד על השביעית אבל לוקחין הימנו שדה זרועה שלא גזרו אלא עד מקום שהן יכולין לזרוע המקבל שדה מן הנכרי פוסק עמו על מנת שהנכרי זורעה הנכרי והכותי שחרשו אין עושין אותן בית הפרס שלא גזרו אלא עד מקום שהן יכולין לגזור אין מגדלין בהמה דקה אבל מגדלין בהמה גסה שלא גדרו אלא גדר שיוכל לעמוד.
 
 
-They may not lease newly broken land from a Jew suspected about [not observing] Shevi'it, but they may buy from him a sown field, for they only decreed about a place that they could sow [in the future]. One who receives a field from a Gentile may distribute it with him on the condition that the Gentile plant it. A Gentile or a Samaritan that plowed [a field] -- they may not convert it into a burial place for a corpse; [however,] the Sages did not issue decrees except in places that they were able to create a fence*. One may not raise small livestock (i.e., sheep and goats), but one may raise large livestock (i.e., cattle), [but the Sages did not issue a decree] for they did not create a fence except for one that could stand.
+They may not lease newly broken land from a Jew suspected about [not observing] Shevi'it, but they may buy from him a sown field, for they only decreed about a place that they could sow [in the future]. One who receives a field from a Gentile may distribute it with him on the condition that the Gentile plant it. A Gentile or a Samaritan that plowed [a field] -- they may not convert it into a burial place for a corpse; [however,] the Sages did not issue decrees except in places that they were able to create a fence¹. One may not raise small livestock (i.e., sheep and goats), but one may raise large livestock (i.e., cattle), [but the Sages did not issue a decree] for they did not create a fence except for one that could stand.
+
+footnotes:
+¹ i.e., they lacked the power to enforce such a decree against Gentiles or Samaritans
 
 
 ###### Tosefta Sheviit 3:8
@@ -420,7 +472,11 @@ They may not lease newly broken land from a Jew suspected about [not observing] 
 הקוצץ קורה של שקמה הרי זה לא יחליק ולא ידריג אלא מציין כדי שתהא קיצתה שוה ר' יהודה אומר מקום שנהגו לדרג יחליק לחליק ידריג [הרי זה] מגביה טפח וקוצץ [טפח] וכן היה רבי יהודה אומר הלוקח בתולה של שקמה מחבירו בשאר שני שבוע הרי זה מגביה עשרה טפחים וקוצץ נמצאת אומר שלש בתולות הן בתולת אדם בתולת אדמה בתולת אילן בתולת אדם כל שלא נבעלה מימיה בתולת אדמה כל שלא נעבדה מימיה רבן שמעון בן גמליאל אומר כל שאין בה חרס בתולת אילן כל שלא נקצצה מימיה.
 
 
-One who cuts down the branches of a sycamore tree [during Shevi'it], behold, this one may not cut one portion evenly and one like a step [to avoid the appearance that he intends to sell them]; rather, he cuts them so that they are all equal [in height]. Rabbi Yehuda says, in a place where they were accustomed to cut logs into steps, he cuts it evenly, and [where they were accustomed to cut them] evenly, he cuts them as steps. Behold, he raises it up a handbreadth and cuts it*. And so too would Rabbi Yehuda say, one who purchases a virgin sycamore (i.e., one whose branches have never been cut) from his fellow in the other years of the agricultural cycle, behold this one may raise it up ten handbreadths and cut it (contra Sheviit 4:5). § It turns out that one can say that there are three "virgins": A human virgin, virgin soil, and a virgin tree. A human virgin is anyone who has never had intercourse*. Virgin soil is any that has never been worked, and Rabban Shimon ben Gamaliel says, any that has never been plowed. A virgin tree, one that has never been cut.
+One who cuts down the branches of a sycamore tree [during Shevi'it], behold, this one may not cut one portion evenly and one like a step [to avoid the appearance that he intends to sell them]; rather, he cuts them so that they are all equal [in height]. Rabbi Yehuda says, in a place where they were accustomed to cut logs into steps, he cuts it evenly, and [where they were accustomed to cut them] evenly, he cuts them as steps. Behold, he raises it up a handbreadth and cuts it¹. And so too would Rabbi Yehuda say, one who purchases a virgin sycamore (i.e., one whose branches have never been cut) from his fellow in the other years of the agricultural cycle, behold this one may raise it up ten handbreadths and cut it (contra Sheviit 4:5). § It turns out that one can say that there are three "virgins": A human virgin, virgin soil, and a virgin tree. A human virgin is anyone who has never had intercourse². Virgin soil is any that has never been worked, and Rabban Shimon ben Gamaliel says, any that has never been plowed. A virgin tree, one that has never been cut.
+
+footnotes:
+¹ not "cuts it a handbreadth," see GR"A
+² lit., "has not had intercourse in all her days"
 
 
 ###### Tosefta Sheviit 3:9
@@ -442,7 +498,10 @@ One may not pull out a fence that is between two fields [during Shevi'it], and [
 מחפריות שנוטל מהן אילן הרי זה לא יכסם בעפר אבל מכסם באבנים או בקש הקוצץ בקנים הרי זה מגביה טפח וקוצץ רשב"ג אומר מקום שנהגו לקוץ יחתוך לחתוך יקוץ ה"ז מגביה טפח וקוצץ.
 
 
-[With respect to the] hollowed-out pits from which he removed trees [during Shevi'it], behold, this one does not cover them (i.e., the pits) with dirt, but covers them with stones or with straw. One who removes thorns from reeds, behold, this one must raise it a handbreadth and cut it. Rabban Shimon ben Gamaliel says, in a place where they were accustomed to cut off thorns, he tears them off [during Shevi'it], [and where they were accustomed to] cut them off, he tears them off*.
+[With respect to the] hollowed-out pits from which he removed trees [during Shevi'it], behold, this one does not cover them (i.e., the pits) with dirt, but covers them with stones or with straw. One who removes thorns from reeds, behold, this one must raise it a handbreadth and cut it. Rabban Shimon ben Gamaliel says, in a place where they were accustomed to cut off thorns, he tears them off [during Shevi'it], [and where they were accustomed to] cut them off, he tears them off¹.
+
+footnotes:
+¹ "לְקוֹץ יִתּוֹק, לְתוֹק יִקּוֹץ" (see Y. Shev. IV.5.2)
 
 
 ###### Tosefta Sheviit 3:11
@@ -464,7 +523,11 @@ They may not harvest reeds from a reed thicket [during Shevi'it], because that i
 בשביעית אין מלמדין את הפרה אלא בחילת בלבד רבן שמעון בן גמליאל אומר אף בתוך שדה חבירו מותר ובלבד שלא יסמוך לה מענה אבא שאול אומר מגדר בחרשין וגוממין מעם הארץ ובלבד שלא יקוץ בקורדום.
 
 
-During Shevi'it, one may only train a cow [to plow] in sand. Rabban Shimon ben Gamaliel says, even inside his fellow's field it is permitted, as long as [the neighbor] does not rely on the furrow*. Abba Shaul says, one may make a fence with plows [during Shevi'it], and [with respect to cutting down a tree to make logs] one should chop it down at ground-level, but he may not chop it with an axe*.
+During Shevi'it, one may only train a cow [to plow] in sand. Rabban Shimon ben Gamaliel says, even inside his fellow's field it is permitted, as long as [the neighbor] does not rely on the furrow¹. Abba Shaul says, one may make a fence with plows [during Shevi'it], and [with respect to cutting down a tree to make logs] one should chop it down at ground-level, but he may not chop it with an axe².
+
+footnotes:
+¹ יסמוך לה מענה; alternatively, "does not lean on the handle of the plow," see Jastrow (מענה)
+² וְגוֹמֵם עִם הָאָרֶץ וּבִלְבַד שֶׁלֹּא יִקּוֹץ בְּקוֹרְדוֹם (see Y. Shev. IV.5.2)
 
 
 ###### Tosefta Sheviit 3:13
@@ -475,7 +538,10 @@ During Shevi'it, one may only train a cow [to plow] in sand. Rabban Shimon ben G
 פגין של ערב שביעית אין חולקין אותן בשביעית [ובסייפות מותר] מפני שהיא מלאכתן בקור ובכפניות מותר מאימתי אדם רשאי לקוץ את האילן בשאר שני שבוע משיבא לעונת המעשרות.
 
 
-Unripe figs from before Shevi'it -- one may not distribute them on Shevi'it*, but with the [softer] late-ripening figs, it is permitted, because [as to the unripe figs], that is considered work. With respect to palm hearts and date berries, they are permitted [to make boiled preserves]. From what time is a person permitted to cut down a tree on the remaining years of the agricultural cycle? When it is old enough to be subject to tithes.
+Unripe figs from before Shevi'it -- one may not distribute them on Shevi'it¹, but with the [softer] late-ripening figs, it is permitted, because [as to the unripe figs], that is considered work. With respect to palm hearts and date berries, they are permitted [to make boiled preserves]. From what time is a person permitted to cut down a tree on the remaining years of the agricultural cycle? When it is old enough to be subject to tithes.
+
+footnotes:
+¹ אין חולקין; alternatively, אין שולקין ("one may not make boiled preserves from them"), see Lieberman
 
 
 ###### Tosefta Sheviit 3:14
@@ -511,7 +577,11 @@ Rabbi Yehuda says, the Shevi'it of the Persian figs is in the second year [of th
 הלוף שעברה עליו שביעית רבי אליעזר אומר אם שהה שלש שנים נותן לעניים רביע אם שהה שתי שנים נותן לעניים שליש שנה אחת נותן לעניים מחצה מאימתי מותר אדם ליקח הלוף במוצאי שביעית מכל מקום ר' יהודה אומר מיד א"ר יהודה מעשה והיינו בעין כושי והיינו אוכלין לוף במוצאי החג של שביעית על פי רבי טרפון אמר לו רבי יוסי משם ראיה עמכם הייתי ומוצאי פסח היה.
 
 
-The luf* as to which Shevi'it passed [while it continued to ripen], Rabbi Eliezer says, if three years have passed, one gives the poor a quarter of them. If two years have passed, one gives the poor a third of them. If one year has passed, one gives the poor half of them. From what time is a person permitted to purchase luf after Shevi'it from any location? Rabbi Yehuda says, immediately. Said Rabbi Yehuda, it so happened that we were in Ein Kushi (a Samaritan city), and we were eating luf after the Festival of Shevi'it* at the direction of Rabbi Tarfon. Rabbi Yosei said to him, this is no proof -- I was with you and that happened after Passover.
+The luf¹ as to which Shevi'it passed [while it continued to ripen], Rabbi Eliezer says, if three years have passed, one gives the poor a quarter of them. If two years have passed, one gives the poor a third of them. If one year has passed, one gives the poor half of them. From what time is a person permitted to purchase luf after Shevi'it from any location? Rabbi Yehuda says, immediately. Said Rabbi Yehuda, it so happened that we were in Ein Kushi (a Samaritan city), and we were eating luf after the Festival of Shevi'it² at the direction of Rabbi Tarfon. Rabbi Yosei said to him, this is no proof -- I was with you and that happened after Passover.
+
+footnotes:
+¹ The identity of "luf" is a subject of debate. Per Guggenheimer (Y. Peah VI.7.1), "In classical Arabic, לוּף means serpentary, snake weed, Arum Dracunculus L., a plant with a large bulb. This is the identification given by Arukh, based on a Gaonic source. Maimonides (Commentary on the Mishnah) declares it 'doubtless to be a kind of onion.' Rashi (Shabbat 126b) declares it to be a kind of legume. The determination by Arukh must be accepted." Per Jastrow, luf is "a plant similar to colocasia, with edible leaves and root, and bearing beans."
+² במוצאי החג של שביעית; alternatively, במוצאי החג של מוצאי שביעית, "after the Festival (i.e., Sukkot) following Shevi'it," see Y. Shev. V.2.12
 
 
 ###### Tosefta Sheviit 4:3
@@ -577,7 +647,10 @@ Onions that grew from before Shevi'it until Shevi'it, or that grew from Shevi'it
 אוכלין עלי ירק מן האפיל על הבכיר מן הרחוק על הקרוב הותר מקום אחד הותרו כל המקומות הלוף והשום והבצלים הותרו יבשים הותרו לחין לא הותרו יבשים עד שתגיע הגורן אין מינו מתיר [את] מינו ואין מתירין את מינן אלא ע"פ חכם וכולן למוצאי שביעית חייבות במעשרות.
 
 
-One may eat leaves from late-ripening vegetables on behalf of the early-ripeners, from those [imported from] afar on behalf of those close-by, [for] once one place is permitted, every place is permitted. The luf and the garlic and the onions, [once] the dry ones are permitted, the moist ones are permitted, [but] they do not permitted the dry ones until they arrive at the threshing floor. One type [of vegetable] only permits others of its type*, and any type of vegetable is only permitted on the authority of a scholar, and everything [permitted] after Shevi'it is liable for tithes.
+One may eat leaves from late-ripening vegetables on behalf of the early-ripeners, from those [imported from] afar on behalf of those close-by, [for] once one place is permitted, every place is permitted. The luf and the garlic and the onions, [once] the dry ones are permitted, the moist ones are permitted, [but] they do not permitted the dry ones until they arrive at the threshing floor. One type [of vegetable] only permits others of its type¹, and any type of vegetable is only permitted on the authority of a scholar, and everything [permitted] after Shevi'it is liable for tithes.
+
+footnotes:
+¹ אלא מינו, see Lieberman
 
 
 ###### Tosefta Sheviit 4:9
@@ -588,7 +661,11 @@ One may eat leaves from late-ripening vegetables on behalf of the early-ripeners
 ירק שנטעו בערב ראש השנה של שביעית הרי זה לא יטול ממנו בשביעית עד [שיתיר את החדש] ר' שמעון בן אלעזר אומר נוטל הימנו שלו ומכניס לתוך ביתו אע"פ שאין כיוצא בהן נמכר בשוק.
 
 
-A vegetable that was planted on the eve of Rosh Hashanah of Shevi'it -- behold, one may not take from it (e.g., remove its leaves) after Shevi'it* until the new ones are permitted*. Rabbi Shimon ben Elazar says, one may take from it [after Shevi'it] as long as he does not bring it inside his house, even if similar produce is not yet being sold in the marketplace.
+A vegetable that was planted on the eve of Rosh Hashanah of Shevi'it -- behold, one may not take from it (e.g., remove its leaves) after Shevi'it¹ until the new ones are permitted². Rabbi Shimon ben Elazar says, one may take from it [after Shevi'it] as long as he does not bring it inside his house, even if similar produce is not yet being sold in the marketplace.
+
+footnotes:
+¹ במוצאי שביעית not בשביעית, see GR"A
+² שיתיר; alternatively, שירבה, "predominate," see GRA
 
 
 ###### Tosefta Sheviit 4:10
@@ -599,7 +676,10 @@ A vegetable that was planted on the eve of Rosh Hashanah of Shevi'it -- behold, 
 בראשונה היו אומרים אין כובשין ואין מייבשין יבשת וכבשת מחוצה לארץ לארץ אין מביאין ירקות מחו"ל לארץ רבותינו התירו שיהו מביאין ירקות מחוצה לארץ לארץ וכשם שמביאין ירקות מחו"ל לארץ כך מביאין תבואה וקטניות מחו"ל לארץ רבי ובית דינו התירו ליקח ירק במוצאי שביעית מיד.
 
 
-In the early days, they would say, "One may not pickle and one may not dry [produce in order to preserve it], and one may not import dried or pickled produce from outside the Land of Israel into the Land of Israel." [Thereafter,] our Masters permitted people to pickle and dry [produce], and that dried and pickled produce be imported from outside the Land of Israel into the Land of Israel. [In the early days,] vegetables could not be imported from outside the Land of Israel into the Land of Israel, [but thereafter,] our Masters permitted vegetables to be imported from outside the Land of Israel into the Land of Israel. And just as they imported vegetables from outside the Land of Israel, so too they imported grains and beans (*kitniyot*) from outside the Land of Israel into Israel. Rebbi and his Beit Din [even] permitted one to purchase vegetables immediately after the conclusion of the sabbatical year.*
+In the early days, they would say, "One may not pickle and one may not dry [produce in order to preserve it], and one may not import dried or pickled produce from outside the Land of Israel into the Land of Israel." [Thereafter,] our Masters permitted people to pickle and dry [produce], and that dried and pickled produce be imported from outside the Land of Israel into the Land of Israel. [In the early days,] vegetables could not be imported from outside the Land of Israel into the Land of Israel, [but thereafter,] our Masters permitted vegetables to be imported from outside the Land of Israel into the Land of Israel. And just as they imported vegetables from outside the Land of Israel, so too they imported grains and beans (*kitniyot*) from outside the Land of Israel into Israel. Rebbi and his Beit Din [even] permitted one to purchase vegetables immediately after the conclusion of the sabbatical year.¹
+
+footnotes:
+¹ Note: This translation follows Lieberman, as the printed text is corrupt.
 
 
 ###### Tosefta Sheviit 4:11
@@ -643,7 +723,10 @@ Any tree on which fruits formed before the fifteenth of Shevat, behold, they bel
 ר"ש אומר מהוצאת עלין עד הפגים חמשים יום מן הפגים ועד שיהיו נובלות חמשים יום ומשהן נובלות עד התאנים חמשים יום רבי אומר כולן ארבעים ארבעים יום וכולן קודם הזמן הזה הרי הן לשעבר לאחר הזמן הזה הרי הן לעתיד לבא.
 
 
-Rabbi Shimon says, from the time leaves start growing until unripe figs form is fifty days. From the time unripe figs form until the "waste figs"*, fifty days. From the time of the waste figs until the [edible] figs, fifty days. Rebbi says, forty days for each, and all of those which grow before that time (i.e., the fifteenth of Shevat), behold, they are [treated as belonging] to the previous year. After that time, behold, they [belong to] the coming year.
+Rabbi Shimon says, from the time leaves start growing until unripe figs form is fifty days. From the time unripe figs form until the "waste figs"¹, fifty days. From the time of the waste figs until the [edible] figs, fifty days. Rebbi says, forty days for each, and all of those which grow before that time (i.e., the fifteenth of Shevat), behold, they are [treated as belonging] to the previous year. After that time, behold, they [belong to] the coming year.
+
+footnotes:
+¹ נובלות, i.e., figs which cannot ripen and fall off the tree (see Y. Shev. V.1.6, Guggenheimer tr.)
 
 
 ###### Tosefta Sheviit 4:15
@@ -701,7 +784,11 @@ One may not bring terumah from outside the Land of Israel into the Land of Israe
 עלה תמכה והרחבינה עלי ורד ועלי מלת יש להן שביעית ולדמיהן שביעית ויש להן ביעור ולדמיהן ביעור עיקר המלפפים עיקר ורד ועיקר מלת אין להן שביעית ולא לדמיהן שביעית אין להם ביעור ולא לדמיהן ביעור ר' מאיר אומר דמיהן מתבערין בראש השנה אמרו לו להם אין ביעור ק"ו לדמיהן אמר להם מחמיר אני בדמים יותר מן העיקר שמן של שביעית מדליקין בו מכרו ולקח בו שמן אחר אין מדליקין בו.
 
 
-Leaves of chervil and palm-ivy, rose leaves and leaves of the gall-nut tree* -- they are subject to Shevi'it and their money (i.e., earnings from their sale) are subject to Shevi'it, and they are subject to removal and their money is subject to removal. The roots of melons, the roots of roses, and the roots of the gall-nut tree, they are not subject to Shevi'it and their money is not subject to Shevi'it, and they are not subject to removal and their money is not subject to removal. Rabbi Meir says, their money must be removed by Rosh Hashanah. They said to him, "Given that they are not subject to removal, by *a fortiori* reasoning their money [should not be subject either]." He said to them, "I am more stringent about money than I am about the root." Oil of Shevi'it -- they may light with it (Sheviit 8:2). [But if] he sold it and he bought with [its money] other oil, he may not light with it* (see Lieberman).
+Leaves of chervil and palm-ivy, rose leaves and leaves of the gall-nut tree¹ -- they are subject to Shevi'it and their money (i.e., earnings from their sale) are subject to Shevi'it, and they are subject to removal and their money is subject to removal. The roots of melons, the roots of roses, and the roots of the gall-nut tree, they are not subject to Shevi'it and their money is not subject to Shevi'it, and they are not subject to removal and their money is not subject to removal. Rabbi Meir says, their money must be removed by Rosh Hashanah. They said to him, "Given that they are not subject to removal, by *a fortiori* reasoning their money [should not be subject either]." He said to them, "I am more stringent about money than I am about the root." Oil of Shevi'it -- they may light with it (Sheviit 8:2). [But if] he sold it and he bought with [its money] other oil, he may not light with it².
+
+footnotes:
+¹ מִילַּת, likely used to steep wine or oil (see Jastrow)
+² i.e., money derived from selling Shevi'it produce cannot be used to buy lighting material under the laws of meilah (see Lieberman)
 
 
 ###### Tosefta Sheviit 5:4
@@ -734,7 +821,11 @@ The dyers and the perfumers may buy their bran from any place (i.e., in order to
 לא יהא מביא כלבים [צופדין] וחולדות הסנאין וחתולין וקיפוד למכרן לנכרי [ולשכב] עליהן אבל מורייס וגבינת בית אונייקי והפת והשמן שהן מותר למוכרן לנכרי [ולשכב] עליהן.
 
 
-One may not bring wild dogs or squirrels or cats or owls* to sell them to a Gentile and profit* from their sale, but [as to] fish brine, and the cheese of Beit Oniki, and bread, and oil -- they are permitted to sell to a Gentile and profit from their sale.
+One may not bring wild dogs or squirrels or cats or owls¹ to sell them to a Gentile and profit² from their sale, but [as to] fish brine, and the cheese of Beit Oniki, and bread, and oil -- they are permitted to sell to a Gentile and profit from their sale.
+
+footnotes:
+¹ קיפוד, an alternate spelling of קיפוף, which either refers a species of owl, or to a long-tailed ape (see Jastrow)
+² ולישכר, not ולשכב ("lie down")
 
 
 ###### Tosefta Sheviit 5:7
@@ -756,7 +847,10 @@ One may not gather [Shevi'it] vegetables of the field and sell [them] in the mar
 לקח הבכור למשתה בנו או לרגל ולא צריך לו מותר למוכרו רבי אומר אומר אני שלא ימכור אלא בדמיו לולבי האלה והבטנה והאטדים והאדל ר"מ אומר [ללולבין עם העלים] אין ביעור וחכ"א לעלים עם הלולבין] יש ביעור ר' שמעון אומר ללולבין אין ביעור אבל לעלים יש ביעור מפני שנשרו מאביהן וכולן שנכנסו מערב שביעית לשביעית או שיצאו משביעית למוצאי שביעית נידונין כאילן חוץ מן האדל שנידון כירק העיד יהודה בן ישעיה הבשם לפני ר' עקיבה משום ר' טרפון שיש לקטף שביעית עלי זיתים ועלי קנים ועלי חרובין אין להן ביעור לפי שאין כלין.
 
 
-[If] he bought a first-born animal for the wedding feast of his son, or for one of the pilgrimage festivals, and he no longer needs it, he may sell it. Rebbi says, I say that he may only sell it for "its money" (i.e., the amount that he bought it for, see Lieberman). Lulavs (i.e., young shoots) of the terebinth, the pistachio tree, and the boxthorn, and the garden-cress (cf. Sheviit 7:5, lacking "garden-cress"), Rabbi Meir says, lulavs with their leaves attached are not subject to removal, and the Sages say, [as to] leaves with (i.e., attached to) lulavs, they are subject to removal. Rabbi Shimon says, lulavs are not subject to removal, but leaves are subject to removal, since they fall off the stem (lit., "their fathers"). And whatever grew from before Shevi'it into Shevi'it, or that grew from Shevi'it until after Shevi'it, one is judged as though it was a tree, except for the garden-cress, as to which one is judged as though it was a vegetable. Yehuda ben Yeshayah the perfumer testified before Rabbi Akiva in the name of Rabbi Tarfon, that balsam is not subject to Shevi'it (see Sheviit 7:6). Leaves of olive trees and leaves of reeds and leaves of carob trees -- they are not subject to removal because they do not "end"*.
+[If] he bought a first-born animal for the wedding feast of his son, or for one of the pilgrimage festivals, and he no longer needs it, he may sell it. Rebbi says, I say that he may only sell it for "its money" (i.e., the amount that he bought it for, see Lieberman). Lulavs (i.e., young shoots) of the terebinth, the pistachio tree, and the boxthorn, and the garden-cress (cf. Sheviit 7:5, lacking "garden-cress"), Rabbi Meir says, lulavs with their leaves attached are not subject to removal, and the Sages say, [as to] leaves with (i.e., attached to) lulavs, they are subject to removal. Rabbi Shimon says, lulavs are not subject to removal, but leaves are subject to removal, since they fall off the stem (lit., "their fathers"). And whatever grew from before Shevi'it into Shevi'it, or that grew from Shevi'it until after Shevi'it, one is judged as though it was a tree, except for the garden-cress, as to which one is judged as though it was a vegetable. Yehuda ben Yeshayah the perfumer testified before Rabbi Akiva in the name of Rabbi Tarfon, that balsam is not subject to Shevi'it (see Sheviit 7:6). Leaves of olive trees and leaves of reeds and leaves of carob trees -- they are not subject to removal because they do not "end"¹.
+
+footnotes:
+¹ in other words, there are always some remaining in the field, and one need not remove a species of produce from one's house as long as some of that same species remains growing in the field (see Lieberman)
 
 
 ###### Tosefta Sheviit 5:9
@@ -778,7 +872,10 @@ A new rose (i.e., from the seventh year) that was preserved in old oil (i.e., fr
 רבי אליעזר אומר חבילי איזוב והפיאה והקורנית שהכניסן לעצים אין מסיקין בהן למאכל בהמה מסיקין בהן ר' שמעון אומר אף קלחין של בית השלחין שיבשו אסורין בהנאה.
 
 
-Rabbi Eliezer says, bundles of hyssop, and savory*, and thyme that were brought in to use as kindling-wood, they may not (alt., "they may," see Lieberman) ignite them. For animal feed, they may (alt., "they may not," ibid.) ignite them. Rabbi Shimon says, even stalks from an irrigated field that dried out are forbidden to derive benefit from.
+Rabbi Eliezer says, bundles of hyssop, and savory¹, and thyme that were brought in to use as kindling-wood, they may not (alt., "they may," see Lieberman) ignite them. For animal feed, they may (alt., "they may not," ibid.) ignite them. Rabbi Shimon says, even stalks from an irrigated field that dried out are forbidden to derive benefit from.
+
+footnotes:
+¹ סִּיאָה, not פיאה ("the corner of the field"), see Sheviit 8:1
 
 
 ###### Tosefta Sheviit 5:11
@@ -789,7 +886,11 @@ Rabbi Eliezer says, bundles of hyssop, and savory*, and thyme that were brought 
 חציר וירקות שדה שלקטן להטין בהן אין רשאי להטין בהן למאכל בהמה רשאי להטין בהן עידית שלקטה למאכל בהמה הרי זה צריך לבער נתנה תחת הכר הרי היא כמבוערת תבן של שביעית אין נותנין אותו לתוך הכר ולא לתוך הטיט אם נתנוהו אחרים הרי הוא כמבוער.
 
 
-Green grass and vegetables of the field that one gathered to moisterize them* for animal feed, he is permitted to moisturize them. Asphodel * that was gathered for animal feed, behold, this is must be removed. [If] it was placed under the mattress [in order to drive away snakes (see Lieberman)], it is [treated] like it had already been removed. Stubble of Shevi'it -- one may not stuff it inside a mattress, nor inside mud. [But] if others placed it [inside a mattress or in mud], behold, it is like it had already been removed.
+Green grass and vegetables of the field that one gathered to moisterize them¹ for animal feed, he is permitted to moisturize them. Asphodel ² that was gathered for animal feed, behold, this is must be removed. [If] it was placed under the mattress [in order to drive away snakes (see Lieberman)], it is [treated] like it had already been removed. Stubble of Shevi'it -- one may not stuff it inside a mattress, nor inside mud. [But] if others placed it [inside a mattress or in mud], behold, it is like it had already been removed.
+
+footnotes:
+¹ לחטן not להטין, see Y. Shev. VII.1.7
+² עִירִית, a type of plant (see Lieberman)
 
 
 ###### Tosefta Sheviit 5:12
@@ -1045,7 +1146,10 @@ Produce of Shevi'it -- one may not give them [to another person] either in order
 זיתים של שביעית אין עושין אותן בקתבי רבן שמעון בן גמליאל מתיר רבן גמליאל ובית דינו התקינו שיהיו עושין אותן [בקתבי] ר' יהודה אומר טוחנן ברחים שלא נטחן בה בשאר שני שבוע ר' שמעון אומר כותש ומקפה בעריבה.
 
 
-Olives of Shevi'it -- they may not process them with a roller. Rabban Shimon ben Gamaliel permits it. Rabban Gamaliel and his Beit Din decreed that they may process [olives] with a roller. Rabbi Yehuda says, one may grind [grain] with a hand-mill, as one does not grind in this fashion during the other years of the agricultural cycle (and thus it is a permissible alteration). Rabbi Shimon says, one may crush a *mikpeh** in a kneading trough.
+Olives of Shevi'it -- they may not process them with a roller. Rabban Shimon ben Gamaliel permits it. Rabban Gamaliel and his Beit Din decreed that they may process [olives] with a roller. Rabbi Yehuda says, one may grind [grain] with a hand-mill, as one does not grind in this fashion during the other years of the agricultural cycle (and thus it is a permissible alteration). Rabbi Shimon says, one may crush a *mikpeh*¹ in a kneading trough.
+
+footnotes:
+¹ מקפה ("a stiff mass of grist, oil and onions") (Jastrow)
 
 
 ###### Tosefta Sheviit 6:20
@@ -1169,7 +1273,10 @@ And in Syria they (the Sages) did not speak of "three lands"; rather, they (the 
 איזה הוא עומק שבגליל כגון גנוסר וחברותיה רשב"א אומר איזה הוא הר שבעבר הירדן כגון חרים [וכגבור גדור] וחברותיה שפלה שלה חשבון וכל עריה שבמישור דיבון ובמות בעל ובית בעל מעון עומק שלה כגון בית נמרה רמתה וחברותיה רשב"ג אומר סימן להרים מילין סימן לעמקים דקלים סימן לנחלים קנים סימן לשפלים שקמים אע"פ שאין ראיה לדבר זכר לדבר (מלכים א י׳:כ״ז) ואת הארזים נתן כשקמים אשר בשפלה לרוב.
 
 
-What is the "valley" that is in the Galilee? That such as Ginosar and that which is adjacent to it. Rabbi Shimon ben Elazar says, what is the mountain that is on the "other side of the Jordan" (Sheviit 9:2)? That such as Harim and such as Gibor Gadur and that which is adjacent to it. Its "plains"? "Heshbon and all its towns in the Tableland: Dibon, Bamoth-baal, Beth-baal-meon" (Josh. 13:17, JPS tr.). Its "valleys"? That such as Beit Namra (Josh. 13:27), Ramata, and that which is adjacent to it. Rabbi Shimon ben Gamaliel says, a sign for "mountains" is ash trees; a sign for "valleys" is date palms; a sign for "rivers" is reeds; a sign for plains is sycamores. And even though there is no proof of the matter [in Scripture], there is at least a hint of the matter (1 Kings 10:27): "[Solomon] made cedars as plentiful as sycamores in Shephlah"*
+What is the "valley" that is in the Galilee? That such as Ginosar and that which is adjacent to it. Rabbi Shimon ben Elazar says, what is the mountain that is on the "other side of the Jordan" (Sheviit 9:2)? That such as Harim and such as Gibor Gadur and that which is adjacent to it. Its "plains"? "Heshbon and all its towns in the Tableland: Dibon, Bamoth-baal, Beth-baal-meon" (Josh. 13:17, JPS tr.). Its "valleys"? That such as Beit Namra (Josh. 13:27), Ramata, and that which is adjacent to it. Rabbi Shimon ben Gamaliel says, a sign for "mountains" is ash trees; a sign for "valleys" is date palms; a sign for "rivers" is reeds; a sign for plains is sycamores. And even though there is no proof of the matter [in Scripture], there is at least a hint of the matter (1 Kings 10:27): "[Solomon] made cedars as plentiful as sycamores in Shephlah"¹
+
+footnotes:
+¹ i.e., although "Shephlah" is the proper name of a location in 1 Kings 10:27, the literal meaning of that word (שפלה) is "plain").
 
 
 ###### Tosefta Sheviit 7:10
@@ -1224,7 +1331,11 @@ Roots of cabbage-heads that dried out are forbidden to benefit from. Rabbi Shimo
 מאימתי פורשין משבילין שבשדות משתרד רביעה שניה א"ר יוסי בד"א בזמן שהשנים כתקנן עכשיו [שנתקנסו] שנים אפי' לא ירד אלא גשם אחד בלבד צריך להלך רבן שב"ג אומר גשמים שירדו ז' ימים זה אחר זה ולא פסקו יש בהן כדי רביעה שניה.
 
 
-From what time should they distance themselves from [traversing through] paths within fields*? From the time of the second rainy season. Said Rabbi Yosei, in what case does this apply? At a time that the years proceed in their proper way [vis-a-vis rainfall]. But now that the years have been "punished," there is but a single rainfall, one needs to walk [along the paths, presumably to irrigate by hand]. Rabban Shimon ben Gamaliel says, rains that fell for seven days, one after another without stopping, they have a sufficient quantity to constitute a second rainy season.*
+From what time should they distance themselves from [traversing through] paths within fields¹? From the time of the second rainy season. Said Rabbi Yosei, in what case does this apply? At a time that the years proceed in their proper way [vis-a-vis rainfall]. But now that the years have been "punished," there is but a single rainfall, one needs to walk [along the paths, presumably to irrigate by hand]. Rabban Shimon ben Gamaliel says, rains that fell for seven days, one after another without stopping, they have a sufficient quantity to constitute a second rainy season.²
+
+footnotes:
+¹ i.e., in order to not disturb the soil and ruin the seeds (see Minchat Yitzchak)
+² Note: Per Chisdei David, this is not a halacha specific to the Sabbatical year, but rather applies throughout the agricultural cycle. (See also Sheviit 9:7, "Until when may the poor enter the orchards?")
 
 
 

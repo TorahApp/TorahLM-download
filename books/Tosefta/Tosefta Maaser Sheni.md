@@ -29,7 +29,10 @@ Version (En): Sefaria Community Translation (Segments: 56)
 מעשר שני אין מוכרין אותו ואין ממשכנין אותו ואין מהרהינין אותו ואין מחליפין אותו ולא שוקלין כנגדו דינרי זהב אפי' לחלל עליהן מעשר שני אחר ולא יתנם לשולחני להתגאות בהן ולהלוותן [להתעטר] בהן אם בשביל שלא יעלו חלודה הרי זה מותר.
 
 
-Second tithe [produce]: One may not sell it, use it as collateral, pawn it, exchange it, or weigh gold dinars against it, even in order to deconsecrate other second tithe produce on their behalf. Nor may one given them to a moneychanger or use them to create a good impression (i.e., of one's business), to repay a debt, or to make oneself appear wealthy* through them. If it is so that they will not become moldy, behold, that is permitted.
+Second tithe [produce]: One may not sell it, use it as collateral, pawn it, exchange it, or weigh gold dinars against it, even in order to deconsecrate other second tithe produce on their behalf. Nor may one given them to a moneychanger or use them to create a good impression (i.e., of one's business), to repay a debt, or to make oneself appear wealthy¹ through them. If it is so that they will not become moldy, behold, that is permitted.
+
+footnotes:
+¹ להתעשר not להתעטר ("to crown oneself") (GR"A); alt., להתגדל ("to make oneself appear great") (Rambam); see discussion in Lieberman here
 
 
 ###### Tosefta Maaser Sheni 1:2
@@ -73,7 +76,14 @@ They may not redeem second tithe [produce] with uncoined metal (Maaser Sheni 1:2
 אין מחללין אותו לא על מטבע [מדור] ולא על מטבע שאינו יוצא ולא על המעות שאין ברשותו כיצד היו לו מעות כזביות וממעות ירושלמיות אין מחללין אותו עליהן אם חלל לא קנו [עליהן] מעשר אבל מטבע [היוצא משם] מלכים הראשונים מחללין אותו עליהן אין מחללין [אותו] לא על מעות שכן בבבל ולא על מעות שבבבל אבל אם היה כן והיו לו מעות [בבבל] מחללין אותו עליהן כיצד אין מחללין על המעות שאין ברשותו היו לו מעות [בקיסטרא] ובית המלך או שנפל [טומוניתן] כיסו לבור אע"פ שידוע שהוא שם אין מחללין אותו עליהם ואם חלל לא קנה מעשר.
 
 
-They may not redeem it either with coins of the rebellion,* or with uncirculated coins, or with money that is not in one's possession. How so? If he had *Kozibian* money (i.e., coins minted following the Bar Kochba (Koziba) revolt)* or Jerusalem money, they may not redeem it with them (i.e., those coins). If it was [nonetheless] redeemed, they may not purchase tithe with them, but [as to] coins circulated by the early kings, they may redeem it for them. They may not redeem it either with money from here* that is in Babylonia, nor with [Babylonian] money that is in Babylonia, but if he was here and he had money from Babylonia, they may redeem it with them. How so, "They may not redeem [second tithe] with money that is not in his possession"? If he had money in a camp* or in the King's hill country*, or that fell from his purse into a pit -- even if he knows that it's there, they may not redeem it with them, and if it was [nonetheless] redeemed, he may not purchase tithe [with that money].
+They may not redeem it either with coins of the rebellion,¹ or with uncirculated coins, or with money that is not in one's possession. How so? If he had *Kozibian* money (i.e., coins minted following the Bar Kochba (Koziba) revolt)² or Jerusalem money, they may not redeem it with them (i.e., those coins). If it was [nonetheless] redeemed, they may not purchase tithe with them, but [as to] coins circulated by the early kings, they may redeem it for them. They may not redeem it either with money from here³ that is in Babylonia, nor with [Babylonian] money that is in Babylonia, but if he was here and he had money from Babylonia, they may redeem it with them. How so, "They may not redeem [second tithe] with money that is not in his possession"? If he had money in a camp⁴ or in the King's hill country⁵, or that fell from his purse into a pit -- even if he knows that it's there, they may not redeem it with them, and if it was [nonetheless] redeemed, he may not purchase tithe [with that money].
+
+footnotes:
+¹ מרוד not מדור, see GR"A, MSS
+² This appears to be the only direct mention of Bar Kochba in the Tosefta, and there are no direct mentions in the Mishna.
+³ של כאן=שכן (see Lieberman)
+⁴ קצטרא not  קיסטרא (=tin), see Lieberman; alt., קיסטרא (=a large, unwieldy vessel), see GR"A; alt., קסטרא (=Castra, a locale), see Minchat Yitzchak. Despite the uncertainty re: the exact wording, the unifying idea is that the money is not presently available or accessible.
+⁵ בהר המלך not בית המלך ("palace") (Lieberman; MS Erfurt)
 
 
 ###### Tosefta Maaser Sheni 1:6
@@ -106,7 +116,10 @@ One may purchase wild animals and fowl [in Jerusalem] for "meat for one's cravin
 הלוקח חבית בירושלים פתוחה צריך לאכול כנגד הקנקן סתומה אין צריך לאכול כנגד הקנקן בד"א בשל יין אבל בשל ציר חומץ ושל מורייס ושל שמן ושל דבש בין פתוחה בין סתומה אין צריך לאכול כנגד הקנקן.
 
 
-One who purchases an open jug in Jerusalem needs to consume the equivalent value of the storage vessel*; sealed, there is no need to consume the equivalent [value] of the storage vessel. When do these words apply? With regards to wine; however, with regards to [jugs of] vinegar brine, or fish brine, or oil, or honey, whether open or sealed, there is no need to consume the equivalent value of the storage vessel.
+One who purchases an open jug in Jerusalem needs to consume the equivalent value of the storage vessel¹; sealed, there is no need to consume the equivalent [value] of the storage vessel. When do these words apply? With regards to wine; however, with regards to [jugs of] vinegar brine, or fish brine, or oil, or honey, whether open or sealed, there is no need to consume the equivalent value of the storage vessel.
+
+footnotes:
+¹ מרוד (see Bartenura to Maaser Sheni 1:3)
 
 
 ###### Tosefta Maaser Sheni 1:9
@@ -161,7 +174,10 @@ Young shoots of hawthorn and carob, before they sweeten, may not be purchased wi
 [בנות] חריע נקחות בכסף מע"ש ואין מטמאות טומאת אוכלין [חלות חריע] א"ר יוסי בא רבי יוחנן בן נורי אצל חלפתא אמר לו חלות חריע מה הן שילקחו בכסף מעשר אמר לו לא ילקחו אמר לו אף אני אומר כן אלא שעקיבה אומר [ילקחו].
 
 
-Young safflower* may be purchased with second tithe money, and they do not defile with food-impurity. Loaves of safflower: Said Rabbi Yosei, Rabbi Yochanan ben Nuri came to the place of Rabbi Chalafta. He said to him, "Loaves of safflower, what is their status -- may they be purchased with second tithe money?" He said to him, "They may not be purchased." He said to him, "Even I say so. However, Akiva says that they may be purchased."
+Young safflower¹ may be purchased with second tithe money, and they do not defile with food-impurity. Loaves of safflower: Said Rabbi Yosei, Rabbi Yochanan ben Nuri came to the place of Rabbi Chalafta. He said to him, "Loaves of safflower, what is their status -- may they be purchased with second tithe money?" He said to him, "They may not be purchased." He said to him, "Even I say so. However, Akiva says that they may be purchased."
+
+footnotes:
+¹ alt., חלות חריע ("loaves of safflower," as below) (GR"A; see Mishnah Oktzin 3:5); alt., הריע (Lieberman)
 
 
 ###### Tosefta Maaser Sheni 1:14
@@ -183,7 +199,11 @@ A heart of palm may be purchased with [second] tithe money, and does not defile 
 הלוקח בהמה לזבחי שלמים בשוגג יחזרו דמיה למקומן במזיד תעלה ותאכל במקום בזמן הזה תמות א"ר יהודה בד"א בזמן שמתכוין ולקחה מתחלה לשום שלמים אבל במתכוין להוציא מעות של מעשר שני לחולין בין בשוגג בין במזיד יחזרו דמים למקומן אם היתה בהמה בעלת מום בין בשוגג בין במזיד יחזרו דמים למקומן אם היו פירות טמאין בין בשוגג בין במזיד יחזרו דמים למקומן.
 
 
-One who purchases an animal [with second tithe money outside of Jerusalem*] to sacrifice as a peace offering: [If the purchase was] inadvertent*, the purchase price is restored to its [former] place (i.e., to the purchaser); [if] intentional, he ascends and it is consumed in its [chosen] place (i.e., the Holy Temple). In these days, [the animal is left] to die. Said Rabbi Yehuda, when do these words apply? Whenever one intended to purchase [the animal] *ab initio* for the sake of being a peace offering, but if he intended to spend second tithe money for [an animal designated for] non-sacrificial use, whether inadvertent or intentional, the purchase price is restored to its [former] place. If they were impure fruits, whether inadvertent or intentional, the purchase price is restored to its [former] place.
+One who purchases an animal [with second tithe money outside of Jerusalem¹] to sacrifice as a peace offering: [If the purchase was] inadvertent², the purchase price is restored to its [former] place (i.e., to the purchaser); [if] intentional, he ascends and it is consumed in its [chosen] place (i.e., the Holy Temple). In these days, [the animal is left] to die. Said Rabbi Yehuda, when do these words apply? Whenever one intended to purchase [the animal] *ab initio* for the sake of being a peace offering, but if he intended to spend second tithe money for [an animal designated for] non-sacrificial use, whether inadvertent or intentional, the purchase price is restored to its [former] place. If they were impure fruits, whether inadvertent or intentional, the purchase price is restored to its [former] place.
+
+footnotes:
+¹ see Minchat Bikkurim; Maaser Sheni 1:6
+² e.g., the purchaser didn't know he was using second tithe money to buy the animal
 
 
 ###### Tosefta Maaser Sheni 1:16
@@ -194,7 +214,10 @@ One who purchases an animal [with second tithe money outside of Jerusalem*] to s
 לוג יין שנפל לתוכו לוג דבש והרי בו ב' לוגין השבח לפי חשבון תבשיל של מעשר שני שתבלו בתבלין של חולין השבח לפי חשבון ושל חולין שתבלו בתבלין של מעשר שני אל יוציא מעשר שני שלו לפדיון קפלוט של מעשר שני ושל חולין [שניתבלו] זה עם זה השבח לפי חשבון.
 
 
-A *log* of [second tithe] wine that fell inside a *log* of [unconsecrated] honey, and behold, there are are [now] two *logs*, the increase in value [is divided] according to the proportion (see Maaser Sheni 2:5). A cooked dish of second tithe that was spiced with unconsecrated spices, the increase in value [is divided] according to the proportion. And [a cooked dish] of unconsecrated [produce] that was spiced with second tithe spices, the second tithe [portion] cannot escape redemption. Second tithe leeks and unconsecrated [leeks] that were spiced together*, the increase in value [is divided] according to the proportion.
+A *log* of [second tithe] wine that fell inside a *log* of [unconsecrated] honey, and behold, there are are [now] two *logs*, the increase in value [is divided] according to the proportion (see Maaser Sheni 2:5). A cooked dish of second tithe that was spiced with unconsecrated spices, the increase in value [is divided] according to the proportion. And [a cooked dish] of unconsecrated [produce] that was spiced with second tithe spices, the second tithe [portion] cannot escape redemption. Second tithe leeks and unconsecrated [leeks] that were spiced together¹, the increase in value [is divided] according to the proportion.
+
+footnotes:
+¹ שניתבלו; alt., שנתבשלו ("that were cooked [together]") (GR"A)
 
 
 ###### Tosefta Maaser Sheni 1:17
@@ -216,7 +239,10 @@ A *log* of [second tithe] wine that fell inside a *log* of [unconsecrated] honey
 שמן של מע"ש וראשי בשמים של חולין שנתערבו השבח לפי חשבון זה הכלל אמר ר' יוסי כל המותיר במדת שבחו ניכר השבח לפי חשבון לא הותיר במדת שבחו ניכר השבח לשני.
 
 
-Second tithe oil and unconsecrated choice perfumes* that got mixed, the increase in value [is measured] according to the proportion. This is the general rule: Said Rabbi Yosei, whatever increases in measure [as a result of being mixed with unconsecrated produce], [if] the improvement [in value] can be recognized, the improvement [is calculated] according to the proportion, [and] whatever does not increase in measure, [if] the improvement [in value] can be recognized, the [entire] improvement [goes] to second tithe (see Maaser Sheni 2.1).
+Second tithe oil and unconsecrated choice perfumes¹ that got mixed, the increase in value [is measured] according to the proportion. This is the general rule: Said Rabbi Yosei, whatever increases in measure [as a result of being mixed with unconsecrated produce], [if] the improvement [in value] can be recognized, the improvement [is calculated] according to the proportion, [and] whatever does not increase in measure, [if] the improvement [in value] can be recognized, the [entire] improvement [goes] to second tithe (see Maaser Sheni 2.1).
+
+footnotes:
+¹ ראשי בשמים (see Songs 4:14)
 
 
 
@@ -252,7 +278,10 @@ Fenugreek of [second] tithe may [only] be eaten when it is tender. [Fenugreek] o
 כרשינין של מעשר שני יאכלו צמחונין של תרומה ב"ש אומרים שורין בטהרה ושפין ומאכילין בטומאה [וב"ה אומרים שורין ושפין בטהרה ומאכילין בטומאה] דברי ר' יהודה ר' מאיר אומר ב"ש אומרים שורין ושפין בטהרה ומאכילין בטומאה ובית הלל אומרים כל מעשיהן בטומאה א"ר יוסי זו משנת ר"ע לפיכך הוא אומר יתננו לכל כהן וחכמים לא הודו לו.
 
 
-Vetches of second tithe may [only] be eaten when they are tender. [Vetches] of terumah: Beit Shammai say, they must be soaked in purity, but they can be rubbed and given for food in impurity, and Beit Hillel say, they must be soaked and rubbed in purity, but they can be given for food in impurity, the words of Rabbi Yehuda.* Rabbi Meir says, Beit Shammai say, they must be soaked and rubbed in purity, and Beit Hillel say, anything done with them must be done in purity. Said Rabbi Yosei, that is the mishnah (teaching) of Rabbi Akiva. Therefore, he says, they may be given to any priest, but the Sages did not agree with him (see Hallah 4:9).
+Vetches of second tithe may [only] be eaten when they are tender. [Vetches] of terumah: Beit Shammai say, they must be soaked in purity, but they can be rubbed and given for food in impurity, and Beit Hillel say, they must be soaked and rubbed in purity, but they can be given for food in impurity, the words of Rabbi Yehuda.¹ Rabbi Meir says, Beit Shammai say, they must be soaked and rubbed in purity, and Beit Hillel say, anything done with them must be done in purity. Said Rabbi Yosei, that is the mishnah (teaching) of Rabbi Akiva. Therefore, he says, they may be given to any priest, but the Sages did not agree with him (see Hallah 4:9).
+
+footnotes:
+¹ Compare Maaser Sheni 2:4 and Eduyot 1:8 (switching the positions).
 
 
 ###### Tosefta Maaser Sheni 2:4
@@ -341,7 +370,10 @@ Rabbi Meir says, they may not exchange silver and produce on behalf of silver un
 היו לו שתי מגורות אחת של תרומה ואחת של מעשר שני ומצא ביניהן פירות קרוב לתרומה יפלו לתרומה למע"ש יפלו למעשר שני מחצה על מחצה מטילין אותו לשני חומרין ר' יוסי ב"ר יהודה אומר תיבה שנשתמשו בה חולין ומעשר שני ומצא בתוכה מעות אם רוב הניחו חולין חולין אם רוב הניחו מע"ש מע"ש אמר להם רבי שמעון הרי שלמים שיש בהן חזה ושוק שהן אסורין לזרים ר"ש בן יהודה אומר משום ר' יוסי כך אמרו ב"ה לבית שמאי אי אתם מודים בפירות שלא נגמרה מלאכתן [שאם יפדה מעשר שני שלו יאכל] בכל מקום אף פירות שנגמרה מלאכתן [שיכול להפקירן להוציאן מידי תרומה ומעשר תאמרו בפירות שנגמרה מלאכתן] כיוצא בהן אמרו להן [ב"ה לב"ש לא אם אמרת בפירות שלא נגמרה מלאכתן שאין יכול לעשות להפקירן להוציאן מידי תרומה ומעשרות] אמרו להן בית הלל אף פירות שנגמרה מלאכתן יכול [לעשותן תרומה ומעשרות על מקום אחר ד"א אין חייבין תרומה ומעשרות אלא עד שירימו].
 
 
-[If] he had two storerooms, one for terumah and one for second tithe, and he found produce between them: [If it was] closer to the terumah, it falls to terumah; to second tithe, it falls to second tithe; half-and-half, both stringencies are imposed upon him. Rabbi Yosei b'Rabbi Yehuda says, [if there was] a chest that had been used for unconsecrated and second-tithe [coins], and he found coins [of unknown status] inside it: If the majority [of people] placed unconsecrated [coins] inside of it, [they are all considered] unconsecrated. If the majority placed second tithe [coins] inside of it, [they are all considered] second tithe. Rabbi Shimon said to them, behold, [this situation is similar to] peace offerings that [still] have the breast and thigh (see Lev. 7:30-34), which are forbidden to non-priests, [as to which the law is lenient (see Maaser Sheni 3:2)]. Rabbi Shimon ben Yehuda says in the name of Rabbi Yosei, thus said Beit Hillel to Beit Shammai, "If you concede regarding produce whose processing has not been completed, that if one redeems second tithe, he may not eat it in any place, [then you must concede the same] even as to produce whose processing *has* been completed."* Beit Shammai said to them, "No. If you hold that regarding produce whose processing has not been completed, that one may redeem them to remove them from being subject to terumah and tithe, [then you must hold the same as to produce whose processing has been completed]." Beit Hillel said to them, "Even produce whose processing has been completed can be made into terumah and tithes on behalf of [produce in] another location." Another version: One is only liable for terumah and tithes before he has set aside [a portion as] terumah.
+[If] he had two storerooms, one for terumah and one for second tithe, and he found produce between them: [If it was] closer to the terumah, it falls to terumah; to second tithe, it falls to second tithe; half-and-half, both stringencies are imposed upon him. Rabbi Yosei b'Rabbi Yehuda says, [if there was] a chest that had been used for unconsecrated and second-tithe [coins], and he found coins [of unknown status] inside it: If the majority [of people] placed unconsecrated [coins] inside of it, [they are all considered] unconsecrated. If the majority placed second tithe [coins] inside of it, [they are all considered] second tithe. Rabbi Shimon said to them, behold, [this situation is similar to] peace offerings that [still] have the breast and thigh (see Lev. 7:30-34), which are forbidden to non-priests, [as to which the law is lenient (see Maaser Sheni 3:2)]. Rabbi Shimon ben Yehuda says in the name of Rabbi Yosei, thus said Beit Hillel to Beit Shammai, "If you concede regarding produce whose processing has not been completed, that if one redeems second tithe, he may not eat it in any place, [then you must concede the same] even as to produce whose processing *has* been completed."¹ Beit Shammai said to them, "No. If you hold that regarding produce whose processing has not been completed, that one may redeem them to remove them from being subject to terumah and tithe, [then you must hold the same as to produce whose processing has been completed]." Beit Hillel said to them, "Even produce whose processing has been completed can be made into terumah and tithes on behalf of [produce in] another location." Another version: One is only liable for terumah and tithes before he has set aside [a portion as] terumah.
+
+footnotes:
+¹ The following translation follows Lieberman.
 
 
 ###### Tosefta Maaser Sheni 2:12
@@ -374,7 +406,11 @@ Houses whose entrances are within [the walls of Jerusalem] and their inner space
 לשכה בנויה בקדש ופתחה לחול תוכה חול וגגה קודש אוכלין בה קדשי קדשים ואין שוחטין בה קדשים קלים ואין חייבין עליה משום טומאה בנויה בחול ופתחה לקודש אע"פ שאין מקיימין כן תוכה קודש וגגה חול אוכלין בה קדשי קדשים ושוחטין בה קדשים קלים וחייבין עליה משום טומאה בנויה בקודש ופתוחה לחול ולקודש כולה קודש בנויה בחול ופתוחה לקודש ולחול כולה חול בנויה בקודש ובחול ופתוחה לקודש ולחול כגון בית המוקד תוכן וגגותיהן מכנגד הקודש ולקודש קודש ומכנגד החול ולחול חול [אם לאכילת קדשים הכל הולך אחר פתחה אם לענין טומאה מכנגד חומה ולפנים הכל הולך אחר פתחה].
 
 
-A chamber that was built in a holy area and opened into a profane area, [or] within a profane area and its roof [is within] a holy area, they may not eat* most holy foods in it, and they may not slaughter sacrifices of lesser sanctity in it, and they are not liable for impurity on account of it. [If it was] built in a profane area and opened into a holy area: Even though they may not keep it that way, its interior space is holy and its roof is profane. They may eat most holy sacrifices in it, and they may slaughter sacrifices of lesser holiness in it, and they are liable for impurity on account of it. [If] it was built in a holy area and opened into [both] a profane area and a holy area, all of it is holy. [If] it was built in a profane area and opened into [both] a holy and a profane area, all of it is profane. [If] it was built in [both] a holy and a profane area, and opened into [both] a holy and a profane area, such as the Chamber of the Hearth, their interior space and their roofs that face the holy, and [that extend] into the holy, are holy, and that which faces the profane and [extends] into the profane is profane. If [the question involves] the consumption of sacrifices, everything follows after the [location of] the entrance. If [the question involves] a matter of impurity [in an area] that faces the wall and within*, everything follows after the entrance.
+A chamber that was built in a holy area and opened into a profane area, [or] within a profane area and its roof [is within] a holy area, they may not eat¹ most holy foods in it, and they may not slaughter sacrifices of lesser sanctity in it, and they are not liable for impurity on account of it. [If it was] built in a profane area and opened into a holy area: Even though they may not keep it that way, its interior space is holy and its roof is profane. They may eat most holy sacrifices in it, and they may slaughter sacrifices of lesser holiness in it, and they are liable for impurity on account of it. [If] it was built in a holy area and opened into [both] a profane area and a holy area, all of it is holy. [If] it was built in a profane area and opened into [both] a holy and a profane area, all of it is profane. [If] it was built in [both] a holy and a profane area, and opened into [both] a holy and a profane area, such as the Chamber of the Hearth, their interior space and their roofs that face the holy, and [that extend] into the holy, are holy, and that which faces the profane and [extends] into the profane is profane. If [the question involves] the consumption of sacrifices, everything follows after the [location of] the entrance. If [the question involves] a matter of impurity [in an area] that faces the wall and within², everything follows after the entrance.
+
+footnotes:
+¹ אין אוכלין (MS Erfurt; GR"A)
+² note that MS Erfurt omits the phrase "that faces the wall and within"
 
 
 ###### Tosefta Maaser Sheni 2:15
@@ -855,7 +891,11 @@ One who set aside an *issar* and ate [food worth] half its value on account of i
 האומר לבניו אפילו אתם מתים אל תגעו בזוית זו הלכו ומצאו שם מעות הרי אלו חולין ראו את אביהן שהטמין מעות בשידה בתיבה במגדל ואמר של פלוני הן של מעשר שני הן אם כמערים לא אמר כלום אם כמתכוין לעדות דבריו קיימין אמר להם אחד אני ראיתי את אביכם שהטמין בשידה בתיבה ובמגדל [לא אמר כלום] במקום פלוני בשידה פלונית [דבריו קיימין] זה הכלל כל המצוי להם [לא אמר כלום] כל שאין מצוי להם דבריו קיימין.
 
 
-One who says to his children, even if you are dying, do not touch this corner-shelf (זוית), [and] they went and found coins there -- behold, these are [considered] unconsecrated. [If] they saw their father hiding coins in a chest, in an ark, or in a cupboard, and he said, "These belong to so-and-so," [or] "These are second tithe," if [he said it] like those who deceive (e.g., the coins actually were his or were unconsecrated), he has said nothing. [But] if [he said it] like one who intends to testify, his words stand. [If] someone said to them, "I saw your father hiding [coins] in a chest, in an ark, or in a cupboard," [his words are treated like] he has said nothing. "In such-and-such a place," [or] "In such-and-such a field*," his words stand. This is the general rule: Whatever is accessible [only] to them (i.e., the descendants), he has said nothing, [and] whatever is not accessible [only] to them, his words stand.*
+One who says to his children, even if you are dying, do not touch this corner-shelf (זוית), [and] they went and found coins there -- behold, these are [considered] unconsecrated. [If] they saw their father hiding coins in a chest, in an ark, or in a cupboard, and he said, "These belong to so-and-so," [or] "These are second tithe," if [he said it] like those who deceive (e.g., the coins actually were his or were unconsecrated), he has said nothing. [But] if [he said it] like one who intends to testify, his words stand. [If] someone said to them, "I saw your father hiding [coins] in a chest, in an ark, or in a cupboard," [his words are treated like] he has said nothing. "In such-and-such a place," [or] "In such-and-such a field¹," his words stand. This is the general rule: Whatever is accessible [only] to them (i.e., the descendants), he has said nothing, [and] whatever is not accessible [only] to them, his words stand.²
+
+footnotes:
+¹ שדה not שידה ("chest")
+² In other words, in the first case, the witness's testimony is not accepted because he lacked the ability take the coins for himself, as they were hidden in the father's house, but in the second case, he is believed, since he presumably could have taken the coins from the field or another outside location (see Sanh. 30a:6-8).
 
 
 ###### Tosefta Maaser Sheni 5:8

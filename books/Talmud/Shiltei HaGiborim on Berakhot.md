@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 390, License: Public Domain)
 
-Version (En): [fr] (Segments: 1)
-
 
 ## Daf 1a
 
@@ -2867,9 +2865,6 @@ Version (En): [fr] (Segments: 1)
 רש"י ומיימוני כתבו דדרך ארץ הוא לאחד שיפסיק לשנים ואינו חיוב ור"ח והראב"ד ורבינו יונה כתבו דחיוב הוא לאחד שיפסיק לשנים פי' ר"ח שהמפסיק כשחוזר לאכול מברך המוציא וכן כתב רב האי וכן הראב"ד שצריך גם נטילת ידים ורבינו יונה והרא"ש והטור כתבו דא"צ נט"י ולא המוציא: 
 **לשון ריא"ז**
  שלשה שאכלו כאחד ורצו השנים לברך והשלישי עדיין אוכל הרי זה מפסיק סעודתו ועונה עמהם כדי שיברכו ברכת זימון ואחר שענה עמהם ומזמן עמהם חוזר לסעודתו ואחר שגומר סעודתו מברך ברכת המזון לעצמו ומתחיל מברכת הזן כמבואר בקונטרס הראיות הוצרך אחד מן הג' להקדים ולברך אין השנים מפסיקין סעודתן להצטרף עמו לזימון ואם רצו להפסיק מפסיקין ועונין לו ואח"כ חוזרים לסעודתם:
-
-
-Rachi et Maïmonide ont écrit que c’est une marque de politesse (derekh erets) qu’un interrompe [son repas] pour deux, mais ce n’est pas une obligation. Mais Rabbénou Hananel, le Raavad et Rabbénou Yona ont écrit que c’est une obligation pour un d’interrompre pour deux. Rabbénou Hananel explique que celui qui interrompt, lorsqu’il revient manger, doit refaire la bénédiction du hamotsi ; ainsi a aussi écrit Rav Haï Gaon. Et le Raavad ajoute qu’il doit également refaire le netilat yadaïm (le lavage des mains). Mais Rabbénou Yona, le Roch et le Tour ont écrit qu’il n’a pas besoin de refaire le netilat yadaïm ni le hamotsi.
 
 
 ###### Shiltei HaGiborim on Berakhot 33a:5

@@ -73,10 +73,10 @@ A perception of God cannot be communicated. It is so lofty, higher than high (Ec
 וּכְמוֹ שֶׁכָּתוּב בַּזֹּהַר (א קג:): "נוֹדָע בַּשְּׁעָרִים בַּעְלָהּ" – 'כָּל חַד לְפוּם מַה דִּמְשַׁעֵר בְּלִבֵּהּ' [כל אחד כפי מה שמשער בליבו] (כַּמְבֹאָר בְּמָקוֹם אַחֵר)
 
 
-It is written, “Her husband is known by the gates” (Proverbs 31:23). The holy *Zohar* states that the husband is the vision of God which each man perceives through the gates he makes in his own heart (*Zohar* I, 103b). The heart is hidden and the gates do not open to another.¹” #177, #217, #299; *Likutey Halakhot*, *Keriat Shma*#5; *Alim LeTerufah* #16, #160, #393, #423. Also see *Tzaddik* #566, that this is the main perfection of faith.
+It is written, “Her husband is known by the gates” (Proverbs 31:23). The holy *Zohar* states that the husband is the vision of God which each man perceives through the gates he makes in his own heart (*Zohar* I, 103b). The heart is hidden and the gates do not open to another.¹
 
 footnotes:
-¹ See “His Wisdom
+¹ See “His Wisdom” #177, #217, #299; Likutey Halakhot, Keriat Shma #5; Alim LeTerufah #16, #160, #393, #423. Also see Tzaddik #566, that this is the main perfection of faith.
 
 
 
@@ -126,10 +126,10 @@ Before each Shabbat or festival, I also place my observance in God’s hands, as
 הִפְלִיג מְאֹד בִּגְדֻלַּת הַבּוֹרֵא יִתְבָּרַךְ שְׁמוֹ, וְאִי אֶפְשָׁר לְבָאֵר זֹאת בִּכְתָב.
 
 
-It cannot be put into writing how much the Rebbe emphasized God’s greatness. He stressed that it is beyond all measure. God does so many wonderful things that absolutely no one can really appreciate them.² #67; *Alim LeTerufah* #15, #188, #227, #243, #276, #373, #413, #443, #444.
+It cannot be put into writing how much the Rebbe emphasized God’s greatness. He stressed that it is beyond all measure. God does so many wonderful things that absolutely no one can really appreciate them.²
 
 footnotes:
-² Tzaddik
+² Tzaddik #67; Alim LeTerufah #15, #188, #227, #243, #276, #373, #413, #443, #444.
 
 
 ###### Sichot HaRan 3:2
@@ -140,10 +140,10 @@ footnotes:
 וְאָמַר: כִּי לִגְדֻלַּת הַבּוֹרֵא יִתְבָּרַךְ אֵין שִׁעוּר, כִּי נַעֲשִׂים דְּבָרִים נוֹרָאִים בָּעוֹלָם, נִפְלָאִים וְנוֹרָאִים מְאֹד וְאֵין יוֹדְעִים כְּלָל. הַיְנוּ שֶׁעֲדַיִן אֵין יוֹדְעִים שׁוּם יְדִיעָה כְּלָל כְּלָל לֹא.
 
 
-We may speak of God, but we know absolutely nothing. It is said that the goal of all knowledge [of God] is to realize that one knows nothing.³ 1:10; beginning of *Keser Shem Tov*; *Likutey Moharan* I, 24:8; *Tzaddik* #282, #283; *Parparaot LeChokhmah* on *Gittin* 47a. But even this cannot be attained.
+We may speak of God, but we know absolutely nothing. It is said that the goal of all knowledge [of God] is to realize that one knows nothing.³ But even this cannot be attained.
 
 footnotes:
-³ Chovot HaLevavot
+³ Chovot HaLevavot 1:10; beginning of Keser Shem Tov; Likutey Moharan I, 24:8; Tzaddik #282, #283; Parparaot LeChokhmah on Gittin 47a.
 
 
 ###### Sichot HaRan 3:3
@@ -165,10 +165,10 @@ This goal pertains to every level of insight. One may reach the level of realizi
 נִמְצָא שֶׁלְּעוֹלָם אֵין יוֹדְעִין כְּלָל כְּלָל לֹא, וְאַף־עַל־פִּי־כֵן אֵין זֶה הַתַּכְלִית, כִּי עֲדַיִן לֹא הִתְחִיל כְּלָל לֵידַע בַּיְדִיעוֹת שֶׁלְּמַעְלָה מִזֹּאת הַיְדִיעָה שֶׁהִגִּיעַ בָּהּ אֶל הַתַּכְלִית שֶׁלֹּא נֵדַע וְכוּ'.
 
 
-Therefore, a person knows nothing, and still cannot perceive his ignorance. For there is always a degree of “not-knowing” on a level that lies beyond his perception.⁴ #47; *Tzaddik* #82). This occurred on Tuesday, 3 Iyar 5570 (May 7, 1810).
+Therefore, a person knows nothing, and still cannot perceive his ignorance. For there is always a degree of “not-knowing” on a level that lies beyond his perception.⁴
 
 footnotes:
-⁴ This was said when Rebbe Nachman was moving from Breslov to Uman, shortly before he passed away. Reb Noson and a messenger from Teplik were then riding in the coach and they met R' M. of Teplik near Ladyzin (Yemey Moharnat
+⁴ This was said when Rebbe Nachman was moving from Breslov to Uman, shortly before he passed away. Reb Noson and a messenger from Teplik were then riding in the coach and they met R' M. of Teplik near Ladyzin (Yemey Moharnat #47; Tzaddik #82). This occurred on Tuesday, 3 Iyar 5570 (May 7, 1810).
 
 
 ###### Sichot HaRan 3:5
@@ -226,10 +226,10 @@ In these times, it is very difficult for a religious person to have wealth. To o
 כִּי דַּע, שֶׁמִּיּוֹם שֶׁחָרַב בֵּית־הַמִּקְדָּשׁ נָפַל הָעֲשִׁירוּת בְּעִמְקֵי הַקְּלִפּוֹת בִּבְחִינַת: "וַתֵּרֶד פְּלָאִים" (אֵיכָה א), פְּלָאִים – אוֹתִיּוֹת אֲלָפִים.
 
 
-When the Temple was destroyed, wealth fell into the realm of the kelipot or evil husks.⁵ or husk is the evil surrounding the good kernel (cf. *Sefer HaYashar*1). It is written, “She fell with wonders” (Lamentations 1:9). In Hebrew, “wonders” is *PeLA'IM*. Transpose the letters and you have *ALaPhIM*, the “thousands” (of wealth). The verse then reads, “The thousands fell.”
+When the Temple was destroyed, wealth fell into the realm of the kelipot or evil husks.⁵ It is written, “She fell with wonders” (Lamentations 1:9). In Hebrew, “wonders” is *PeLA'IM*. Transpose the letters and you have *ALaPhIM*, the “thousands” (of wealth). The verse then reads, “The thousands fell.”
 
 footnotes:
-⁵ According to Kabbalah, the kelipah
+⁵ According to Kabbalah, the kelipah or husk is the evil surrounding the good kernel (cf. Sefer HaYashar 1).
 
 
 ###### Sichot HaRan 4:3
@@ -273,10 +273,10 @@ My grandfather, Rabbi Nachman Horodenker, of blessed memory (see note 69, p. XX)
 וְאָמַר רַבִּי נַחְמָן [סבא של רבנו] זצ"ל: שֶׁהוּא רַק כָּל־שֶׁכֵּן, הַיְנוּ שֶׁבְּוַדַּאי הוּא קַל־וָחֹמֶר וְכָל־שֶׁכֵּן שֶׁרָאוּי שֶׁיִּהְיֶה לָהֶם עֹשֶׁר וְכָבוֹד, אֲבָל לֹא בְּפֵרוּשׁ. כִּי אַף עַל פִּי כֵן אֵין לָהֶם מְזֻמָּנִים כַּמָּה אֲלָפִים אֲדוּמִים, וְכַּנַּ"ל.
 
 
-My grandfather explained that by logic and inference from the verse, those who have long life should also have wealth and honour. It is fitting that the righteous should have wealth, but actually they do not have it.⁶, *Geneivah* 2:9; *Parparaot LeChokhmah* 12:2.
+My grandfather explained that by logic and inference from the verse, those who have long life should also have wealth and honour. It is fitting that the righteous should have wealth, but actually they do not have it.⁶
 
 footnotes:
-⁶ Cf. Likutey Halakhot
+⁶ Cf. Likutey Halakhot, Geneivah 2:9; Parparaot LeChokhmah 12:2.
 
 
 
@@ -290,11 +290,11 @@ footnotes:
 הָיָה מְגַנֶּה מְאֹד אֶת סִפְרֵי הַמְחַקְּרִים וְהַפִילוֹסוֹפִים, וְאָמַר שֶׁאֵין שָׁם כְּלָל שֵׂכֶל גָּמוּר. כְּמוֹ שֶׁיֵּשׁ בְּאֵיזֶה מַאֲמַר מַהַרְשָׁ"א אוֹ מַהֲרַ"ם שִׁיף וְכַיּוֹצֵא מִסְּפָרֵינוּ הַקְּדוֹשִׁים שֶׁיֵּשׁ בָּהֶם עַמְקוּת וְשֵׂכֶל נִפְלָא וְנָעִים מְאֹד, אֲבָל בְּאֵלּוּ הַסְּפָרִים לֹא נִמְצָא זֶה הַשֵּׂכֶל כְּלָל). כִּי הֵם מְדַבְּרִים רַק בְּדֶרֶךְ הֶקֵּשִׁים מִנֵּהּ וּבֵהּ עַד שֶׁבָּאִים לְאֵיזֶה מוֹפֵת, אֲבָל הַשֵּׂכֶל שֶׁיֵּשׁ בְּתוֹרָתֵנוּ הַקְּדוֹשָׁה לְהַבְדִּיל אֵין שָׁם כְּלָל כְּלָל.
 
 
-The Rebbe emphatically denounced all books dealing with philosophy. He said that such works contain absolutely no wisdom compared to such sacred works as the *Maharsha*⁷Edeles (1555-1631), referring to his Talmudic commentary. and the *Maharam Schiff*,⁸ Schiff (1605-1641). which are penetrating and profound. All that philosophy can do is to build propositions based upon logical arguments in a vain attempt to arrive at some conclusion. But wisdom such as that of the Torah is not found there at all (cf. *Oneg Shabbat*, p. 200).
+The Rebbe emphatically denounced all books dealing with philosophy. He said that such works contain absolutely no wisdom compared to such sacred works as the *Maharsha*⁷ and the *Maharam Schiff*,⁸ which are penetrating and profound. All that philosophy can do is to build propositions based upon logical arguments in a vain attempt to arrive at some conclusion. But wisdom such as that of the Torah is not found there at all (cf. *Oneg Shabbat*, p. 200).
 
 footnotes:
-⁷ Acronym for Moreinu HaRav Shmuel Eliezer
-⁸ Acronym for Moreinu HaRav Meir
+⁷ Acronym for Moreinu HaRav Shmuel Eliezer Edeles (1555-1631), referring to his Talmudic commentary.
+⁸ Acronym for Moreinu HaRav Meir Schiff (1605-1641).
 
 
 ###### Sichot HaRan 5:2
@@ -327,10 +327,10 @@ The only way to begin to serve God is through the fear of retribution. Without t
 כִּי הַיִּרְאָה עִלָּאָה בְּגִין דְּהוּא רַב וְשַׁלִּיט וְכוּ' הַיְנוּ יִרְאַת הָרוֹמְמוּת לָאו כָּל אָדָם זוֹכֶה לְזֹאת הַיִּרְאָה, אֲבָל עִקַּר הָעֲבוֹדָה הוּא רַק עַל־יְדֵי יִרְאַת הָעֹנֶשׁ אֵצֶל רֹב בְּנֵי אָדָם.
 
 
-One can also serve God out of a sense of awe, because He is so great and powerful (*Zohar* I, 11b). This is a higher level of fear, but it is also very difficult to attain. For most people, the path to devotion is founded upon the simple fear of punishment.⁹, I, 87; *Likutey Halakhot*, *Netilat Yadayim*6:99; ibid., *Hoda'ah*6:12; ibid., *Bekhor Behemah*4:14.
+One can also serve God out of a sense of awe, because He is so great and powerful (*Zohar* I, 11b). This is a higher level of fear, but it is also very difficult to attain. For most people, the path to devotion is founded upon the simple fear of punishment.⁹
 
 footnotes:
-⁹ Cf. Likutey Moharan
+⁹ Cf. Likutey Moharan, I, 87; Likutey Halakhot, Netilat Yadayim 6:99; ibid., Hoda'ah 6:12; ibid., Bekhor Behemah 4:14.
 
 
 ###### Sichot HaRan 5:5
@@ -352,10 +352,10 @@ When a person becomes involved in philosophy, his mind becomes filled with doubt
 וְעַל־כֵּן אֵין אָנוּ מוֹצְאִים כְּלָל שֶׁיִּהְיֶה אֵיזֶה אָדָם נַעֲשֶׂה אִישׁ כָּשֵׁר וִירֵא ה' עַל־יְדֵי סִפְרֵי הַמְחַקְּרִים, אַף־עַל־פִּי שֶׁנִּמְצָא בְּדִבְרֵיהֶם אֵיזֶה דְּבָרִים מִמִּדּוֹת טוֹבוֹת וְכַיּוֹצֵא, אַף־עַל־פִּי־כֵן הַכֹּל הֶבֶל כִּי הֶפְסֵדָם מְרֻבֶּה מִשְּׂכָרָם, כִּי הֵם מְבַלְבְּלִים דַּעַת הָאָדָם מְאֹד. (וְעַיֵּן בְּמָקוֹם אַחֵר מִזֶּה מִגֹּדֶל הָאִסּוּר לִלְמֹד אֵלּוּ הַסְּפָרִים רַחֲמָנָא לִצְלָן).
 
 
-This is why we never find a person who has become upstanding and God-fearing through the study of philosophy. Although such works do contain some discussion of good traits and the like, they add up to nothing. One loses much more than one gains, as the end result is great confusion.. The severe prohibition against studying such works has been noted elsewhere.¹⁰” #40, #102, #216; *Likutey Moharan* I, 19.
+This is why we never find a person who has become upstanding and God-fearing through the study of philosophy. Although such works do contain some discussion of good traits and the like, they add up to nothing. One loses much more than one gains, as the end result is great confusion.. The severe prohibition against studying such works has been noted elsewhere.¹⁰
 
 footnotes:
-¹⁰ See “His Wisdom
+¹⁰ See “His Wisdom” #40, #102, #216; Likutey Moharan I, 19.
 
 
 ###### Sichot HaRan 5:7
@@ -366,10 +366,10 @@ footnotes:
 וְאָמַר: אַשְׁרֵנוּ שֶׁמֹּשֶׁה רַבֵּנוּ ע"ה, בָּחַר לָנוּ חֵלֶק טוֹב מְאֹד וְנָתַן לָנוּ אֶת הַתּוֹרָה וּפָתַח בָּהּ "בְּרֵאשִׁית בָּרָא אֱלֹקִים אֶת הַשָּׁמַיִם וְכוּ'" בְּלִי שׁוּם חֲקִירוֹת וּמוֹפְתִים שֶׁלָּהֶם, רַק צִוָּה עָלֵינוּ לְהַאֲמִין בְּהַשֵּׁם יִתְבָּרַךְ בֶּאֱמוּנָה לְבַד. וְעַל־כֵּן אָסוּר לָנוּ לִכָּנֵס בַּחֲקִירוֹת כְּלָל ח"ו.
 
 
-The Rebbe often told us how fortunate we were because Moses our teacher showed us the right way. Moses began the Torah without any philosophical proof, with the simple words, “In the beginning, God created the heaven and the earth.”¹¹ #407; “*His Wisdom*” #219. He directed us to believe in God through faith alone and not to enter into speculation.
+The Rebbe often told us how fortunate we were because Moses our teacher showed us the right way. Moses began the Torah without any philosophical proof, with the simple words, “In the beginning, God created the heaven and the earth.”¹¹ He directed us to believe in God through faith alone and not to enter into speculation.
 
 footnotes:
-¹¹ This was one of Rebbe Nachman's common expressions; see Tzaddik
+¹¹ This was one of Rebbe Nachman's common expressions; see Tzaddik #407; “His Wisdom” #219.
 
 
 ###### Sichot HaRan 5:8
@@ -427,10 +427,10 @@ Earlier scholars may have sought this idea previously, but it eluded them. Only 
 הַיֵּצֶר הָרָע דּוֹמֶה כְּמוֹ מִי שֶׁהוֹלֵךְ וְרָץ בֵּין בְּנֵי־אָדָם, וְיָדוֹ סְגוּרָה וְאֵין אָדָם יוֹדֵעַ מַה בְּתוֹכָהּ. וְהוּא מְרַמֶּה בְּנֵי אָדָם וְשׁוֹאֵל לְכָל אֶחָד "מָה אֲנִי אוֹחֵז?"
 
 
-The Evil Inclination¹², the evil in man. is like a prankster running through a crowd showing his tightly-closed hand. No one knows what he is holding. He goes up to each one and asks, “What do you suppose I have in my hand?”
+The Evil Inclination¹² is like a prankster running through a crowd showing his tightly-closed hand. No one knows what he is holding. He goes up to each one and asks, “What do you suppose I have in my hand?”
 
 footnotes:
-¹² In Hebrew, Yetzer HaRa
+¹² In Hebrew, Yetzer HaRa, the evil in man.
 
 
 ###### Sichot HaRan 6:2
@@ -543,10 +543,10 @@ We ran out of provisions and were without food for several days. Finally, we rea
 וּמַחֲשָׁבוֹת שֶׁלָּנוּ אֵינָם דָּבָר רֵיק כְּלָל (כָּךְ אָמַר רַבִּי נַחְמָן זְקֵנִי הַנַּ"ל בְּסִפּוּרוֹ מַעֲשֶׂה זוֹ). "וְלֹא יָדַעְתִּי מַה לַּעֲשׂוֹת, כִּי כְּבָר בֵּרַכְתִּי בִּרְכַּת הַמּוֹצִיא. אַךְ אַף־עַל־פִּי־כֵן הָיָה בְּדַעְתִּי לִמְנֹעַ מִלֶּאֱכֹל כְּלָל מֵחֲמַת הַמַּחֲשָׁבָה הַזֹּאת". אַחַר־כָּךְ בָּא עַל מַחֲשַׁבְתּוֹ: "וְאֶת הָעוֹרְבִים צִוִּיתִי לְכַלְכֶּלְךָ" (מְלָכִים א י"ז) וְאָז אָכַל.
 
 
-Our thoughts are not without meaning, and I did not know what to do. I had already said the blessing, but I realized the significance of this thought and was determined not to eat anything of this Arab. Just then another thought entered my mind: “I have commanded the Arabs to feed you”¹³) can also be translated as Arabs (*ARaVIM*). Cf. *Radak* ad loc. (I Kings 17:4). Then I ate.
+Our thoughts are not without meaning, and I did not know what to do. I had already said the blessing, but I realized the significance of this thought and was determined not to eat anything of this Arab. Just then another thought entered my mind: “I have commanded the Arabs to feed you”¹³ (I Kings 17:4). Then I ate.
 
 footnotes:
-¹³ This is usually translated, “I have commanded the ravens to feed you.” However, the Hebrew word for raven s (ORViM
+¹³ This is usually translated, “I have commanded the ravens to feed you.” However, the Hebrew word for raven s (ORViM) can also be translated as Arabs (ARaVIM). Cf. Radak ad loc.
 
 
 ###### Sichot HaRan 7:8
@@ -557,10 +557,10 @@ footnotes:
 (וְאָמַר רַבֵּנוּ ז"ל, בְּעֵת סִפּוּרוֹ זֹאת: וְזֶה נִרְאָה וְהוּטַב בְּעֵינַי מְאֹד מַה שֶּׁהֶעֱמִידוֹ עַל הַמַּחֲשָׁבָה, שֶׁמִּסְּתָמָא כְּשֶׁבָּא עַל מַחֲשַׁבְתּוֹ כָּךְ, בְּוַדַּאי הוּא כָּךְ בֶּאֱמֶת).
 
 
-[When the Rebbe told this story,¹⁴ #185). On that Shavuot, Rebbe Nachman had delivered a lesson based on the above verse, which appears in *Likutey Moharan* II, 4 (*Yemey Moharnat* #35; *Parparaot LeChokhmah* ad loc.). he commented how proper it was for his grandfather to act according to this thought. Every such thought that entered his mind, must have contained some element of truth.]
+[When the Rebbe told this story,¹⁴ he commented how proper it was for his grandfather to act according to this thought. Every such thought that entered his mind, must have contained some element of truth.]
 
 footnotes:
-¹⁴ This story was told after Shavuot 5569/1809 (Tzaddik
+¹⁴ This story was told after Shavuot 5569/1809 (Tzaddik #185). On that Shavuot, Rebbe Nachman had delivered a lesson based on the above verse, which appears in Likutey Moharan II, 4 (Yemey Moharnat #35; Parparaot LeChokhmah ad loc.).
 
 
 ###### Sichot HaRan 7:9
@@ -596,10 +596,10 @@ Similarly, you may imagine that you are no longer one of God’s children. But i
 כְּשֶׁלּוֹמְדִין מִלֵּי דְּפוּרְעָנוּתָא (כְּגוֹן כְּשֶׁלּוֹמְדִין הִלְכוֹת אֲבֵלוּת וְכַיּוֹצֵא) אֵין לְעַיֵּן שָׁם הַרְבֵּה. כִּי אֵין צְרִיכִין לְהַעֲמִיק הַמַּחֲשָׁבָה בִּמְקוֹמוֹת כָּאֵלּוּ. כִּי הַמַּחֲשָׁבָה יֵשׁ לָהּ תֹּקֶף גָּדוֹל (כַּמְבֹאָר בִּמְקוֹמוֹת אֲחֵרִים) וְעַל־כֵּן צְרִיכִין לַעֲבֹר בִּמְהִירוּת מְקוֹמוֹת כָּאֵלּוּ.
 
 
-When studying subjects dealing with tragedy, such as the laws of mourning, do not delve too deeply. One should not probe too deeply into these matters, for thoughts have great power.¹⁵I, 193; ibid., II, 53. See “*His Wisdom*” #46, #62. These subjects should therefore be covered as rapidly as possible.
+When studying subjects dealing with tragedy, such as the laws of mourning, do not delve too deeply. One should not probe too deeply into these matters, for thoughts have great power.¹⁵ These subjects should therefore be covered as rapidly as possible.
 
 footnotes:
-¹⁵ Likutey Moharan
+¹⁵ Likutey Moharan I, 193; ibid., II, 53. See “His Wisdom” #46, #62.
 
 
 
@@ -674,10 +674,10 @@ Happy are we, for God has been good to us and given us the holiness of Judaism.
 וְאָמַר: שֶׁיֵּשׁ לוֹ שִׂמְחָה גְּדוֹלָה עַל שֶׁזָּכָה לִהְיוֹת בְּאֶרֶץ יִשְׂרָאֵל.
 
 
-The Rebbe said, “I have great joy simply because I was worthy of being in the Land of Israel.”¹⁶, 11 Av 5570 (August 10, 1810) ("*His Wisdom*” #153; *Tzaddik*#112; *Yemey Moharnat* #51). The lesson given that night appears in *Likutey Moharan* II, 78.
+The Rebbe said, “I have great joy simply because I was worthy of being in the Land of Israel.”¹⁶
 
 footnotes:
-¹⁶ This and the statement below were said two months before the Rebbe's death, on Friday night, Shabbat Nachamu
+¹⁶ This and the statement below were said two months before the Rebbe's death, on Friday night, Shabbat Nachamu, 11 Av 5570 (August 10, 1810) ("His Wisdom” #153; Tzaddik#112; Yemey Moharnat #51). The lesson given that night appears in Likutey Moharan II, 78.
 
 
 ###### Sichot HaRan 11:3
@@ -746,10 +746,10 @@ When people want to become truly religious and serve God, they seem to be overwh
 וְאִיתָא בַּתִּקּוּנִים (זוהר) שֶׁזֶּה בְּחִינַת תְּפִלָּה, שֶׁהִיא בְּחִינַת קָרְבָּנוֹת.
 
 
-The *Tikkuney Zohar* states that this verse speaks of both prayer and sacrifice.¹⁷#21, 59a. Cf. *Likutey Moharan* II, 46; *Tzaddik* #590; *Alim LeTerufah* #15.
+The *Tikkuney Zohar* states that this verse speaks of both prayer and sacrifice.¹⁷
 
 footnotes:
-¹⁷ Tikkuney Zohar
+¹⁷ Tikkuney Zohar #21, 59a. Cf. Likutey Moharan II, 46; Tzaddik #590; Alim LeTerufah #15.
 
 
 ###### Sichot HaRan 12:3
@@ -846,10 +846,10 @@ The main thing is desire and longing. Of course, this alone is not enough, for i
 אַף־עַל־פִּי־כֵן גַּם זֶה טוֹב, כְּשֶׁאוֹחֲזִין בָּזֶה שֶׁאֵין רוֹצִין לָצֵאת עִם הָאֹנֶס, רַק שֶׁכִּסּוּפוֹ חָזָק וּרְצוֹנוֹ תַּקִּיף מְאֹד לִזְכּוֹת לַעֲשׂוֹת עֲבוֹדַת ה' בְּפֹעַל. וְזֶה הָרָצוֹן בְּעַצְמוֹ טוֹב מְאֹד. וְאִם אַף־עַל־פִּי־כֵן הוּא אָנוּס וְאֵינוֹ זוֹכֶה אֶל הָעֲבוֹדָה, הָרָצוֹן הנ"ל בְּעַצְמוֹ הוּא טוֹב מְאֹד.
 
 
-When you are not willing to be satisfied with the fact that you may be exempted, the desire to complete the task is in itself very beneficial. Then, even if you find the task impossible, you have a worthy accomplishment in the desire alone.¹⁹” #260; *Alim LeTerufah* #73, #202.
+When you are not willing to be satisfied with the fact that you may be exempted, the desire to complete the task is in itself very beneficial. Then, even if you find the task impossible, you have a worthy accomplishment in the desire alone.¹⁹
 
 footnotes:
-¹⁹ See “His Wisdom
+¹⁹ See “His Wisdom” #260; Alim LeTerufah #73, #202.
 
 
 
@@ -863,10 +863,10 @@ footnotes:
 אָמַר: שֶׁהוּא חָכְמָה וּמְלָאכָה גְּדוֹלָה לִהְיוֹת כְּמוֹ בְּהֵמָה. וְזֶה בְּחִינַת (שְׁמוֹת לו): "כָּל אֲשֶׁר נָתַן ה' חָכְמָה בָּהֵמָה". הַיְנוּ שֶׁהוּא חָכְמָה לַעֲשׂוֹת עַצְמוֹ כִּבְהֵמָה.
 
 
-The Rebbe said that it takes both wisdom and great effort to be like an animal (cf. *Shabbat* 117b). The wisdom one needs to be like a beast is alluded to in the verse, “Every wise-hearted man whom God bestowed wisdom is a beast”²⁰ (*BaHeiMah*).” *BaHeiMaH* can also be read, *BeHeiMaH* ("is a beast"). (Exodus 36:1).
+The Rebbe said that it takes both wisdom and great effort to be like an animal (cf. *Shabbat* 117b). The wisdom one needs to be like a beast is alluded to in the verse, “Every wise-hearted man whom God bestowed wisdom is a beast”²⁰ (Exodus 36:1).
 
 footnotes:
-²⁰ Usually translated, “Every wise-hearted man whom God bestowed wisdom in them
+²⁰ Usually translated, “Every wise-hearted man whom God bestowed wisdom in them (BaHeiMah).” BaHeiMaH can also be read, BeHeiMaH ("is a beast").
 
 
 ###### Sichot HaRan 15:2
@@ -935,10 +935,10 @@ Sometimes when you do this, some sound may escape your lips. The voice, travelin
 וּבְלֹא דִּבּוּר (הַיְנוּ כְּשֶׁאֵין מוֹצִיאִים שׁוּם דִּבּוּר בִּשְׁעַת הַצְּעָקָה הנ"ל) קַל יוֹתֵר לִצְעֹק כַּנַּ"ל, כִּי כְּשֶׁצָּרִיךְ לְהוֹצִיא הַדִּבּוּר קָשֶׁה יוֹתֵר לִתְפֹּס אֶת הַקּוֹל אֶל הַמַּחֲשָׁבָה וְלִבְלִי לַהֲנִיחוֹ לָצֵאת דֶּרֶךְ הַקָּנֶה הַמּוֹצִיא קוֹל, אֲבָל בְּלֹא דִּבּוּר קַל יוֹתֵר.
 
 
-It is much easier to shout in this way without using words. When you wish to express words, it is much more difficult to hold the voice in the mind and not to let any sound escape. But without words, it is much easier.²¹ #241). This does not apply to formal prayer, where one should worship in a fervent voice (*Avenehah Barzel*, p. 16, #14).
+It is much easier to shout in this way without using words. When you wish to express words, it is much more difficult to hold the voice in the mind and not to let any sound escape. But without words, it is much easier.²¹
 
 footnotes:
-²¹ This was one of Rebbe Nachman's own practices (Tzaddik
+²¹ This was one of Rebbe Nachman's own practices (Tzaddik #241). This does not apply to formal prayer, where one should worship in a fervent voice (Avenehah Barzel, p. 16, #14).
 
 
 
@@ -952,10 +952,10 @@ footnotes:
 הוֹכִיחַ אֶת אֶחָד עַל הַתְמָדַת הַלִּמּוּד, וְאָמַר לוֹ: מַדּוּעַ לֹא תִּלְמַד? מַה תַּפְסִיד בָּזֶה הֲלֹא תְּקַבֵּל עוֹלָם הַבָּא עַל הַלִּמּוּד?!
 
 
-The Rebbe once lectured someone to spend more time in his sacred studies. He said, “Why don’t you study? What can you lose? Don’t you realize that it will earn you an eternal reward?”²² II, 68 (*Parparaot LeChokhmah*II, 7:7). The Rebbe was speaking to R' Lipa, one of his early followers, who had been away for a long time (*Kokhavey Or*, p. 55).
+The Rebbe once lectured someone to spend more time in his sacred studies. He said, “Why don’t you study? What can you lose? Don’t you realize that it will earn you an eternal reward?”²²
 
 footnotes:
-²² This was said during the winter of 5570/1809 before Chanukah, together with the lesson in Likutey Moharan
+²² This was said during the winter of 5570/1809 before Chanukah, together with the lesson in Likutey Moharan II, 68 (Parparaot LeChokhmah II, 7:7). The Rebbe was speaking to R' Lipa, one of his early followers, who had been away for a long time (Kokhavey Or, p. 55).
 
 
 ###### Sichot HaRan 17:2
@@ -1052,10 +1052,10 @@ He said this should apply even to those who are very far from holiness – even 
 וְאִם יַעֲשׂוּ לָהֶם חֹק קָבוּעַ וְחִיּוּב חָזָק לִלְמֹד בְּכָל יוֹם וָיוֹם כָּךְ וְכָךְ יִהְיֶה אֵיךְ שֶׁיִּהְיֶה בְּוַדַּאי יִזְכּוּ לָצֵאת מִמְּצוּדָתָם הָרָעָה, עַל יְדֵי הַתּוֹרָה, כִּי כֹּחַ הַתּוֹרָה גָּדוֹל מְאֹד (לה).
 
 
-If even the worst sinners would take upon themselves a firm obligation to study a set amount every day, they would be able to escape from the evil snare; the Torah’s strength is extremely great.²⁴ #3, 18b (*Tzaddik* #573). See *Zohar* I, 195b; *Likutey Halakhot*, *Betziat HaPat*22.
+If even the worst sinners would take upon themselves a firm obligation to study a set amount every day, they would be able to escape from the evil snare; the Torah’s strength is extremely great.²⁴
 
 footnotes:
-²⁴ R' Naftali asked the Rebbe if this applies to actual sinners and was answered in the affirmative, with a reference to Tikkuney Zohar
+²⁴ R' Naftali asked the Rebbe if this applies to actual sinners and was answered in the affirmative, with a reference to Tikkuney Zohar #3, 18b (Tzaddik #573). See Zohar I, 195b; Likutey Halakhot, Betziat HaPat 22.
 
 
 ###### Sichot HaRan 19:4
@@ -1066,10 +1066,10 @@ footnotes:
 וְכָל עִקַּר מְגַמָּתוֹ וְחֶפְצוֹ הָיָה תָּמִיד רַק לְעֻבְדּוֹת וַעֲשִׂיּוֹת שֶׁל קְדֻשָּׁה, בְּלִי שׁוּם חָכְמוֹת כְּלָל, רַק שֶׁנַּעֲסֹק תָּמִיד בַּעֲשִׂיּוֹת שֶׁל קְדֻשָּׁה בִּפְשִׁיטוּת. דְּהַיְנוּ לְהַרְבּוֹת בְּלִמּוּד הַתּוֹרָה וְלַעֲשׂוֹת מִצְווֹת הַרְבֵּה בְּכָל יוֹם וּלְהַרְבּוֹת בִּתְפִלָּה וְתַחֲנוּנִים תָּמִיד וְהַכֹּל בִּפְשִׁיטוּת בְּלִי שׁוּם חָכְמוֹת.
 
 
-The Rebbe’s entire focus and desire was directed toward the goal of doing good and serving God without sophistication. Every good and holy thing can be done with absolute simplicity. One can study much Torah, do much good and spend much time in prayer, all without any sophistication at all.²⁵” #51, #101; “*His Praises*” #13; *Likutey Moharan* II, 5:15, 19, 44; *Tzaddik* #520.
+The Rebbe’s entire focus and desire was directed toward the goal of doing good and serving God without sophistication. Every good and holy thing can be done with absolute simplicity. One can study much Torah, do much good and spend much time in prayer, all without any sophistication at all.²⁵
 
 footnotes:
-²⁵ See “His Wisdom
+²⁵ See “His Wisdom” #51, #101; “His Praises” #13; Likutey Moharan II, 5:15, 19, 44; Tzaddik #520.
 
 
 ###### Sichot HaRan 19:5
@@ -1080,10 +1080,10 @@ footnotes:
 וְהִזְהִיר מְאֹד לִהְיוֹת בְּשִׂמְחָה תָּמִיד. וְהִרְבָּה מְאֹד לְדַבֵּר עִמָּנוּ מִזֶּה, מֵעִנְיַן (שִׂמְחָה כַּמְבֹאָר בַּסְּפָרִים הַקְּדוֹשִׁים), אַךְ יוֹתֵר מִזֶּה – הִרְבָּה לְדַבֵּר עִמָּנוּ בְּעַל פֶּה וְהִזְהִיר מְאֹד בְּכַמָּה אַזְהָרוֹת כַּמָּה וְכַמָּה פְּעָמִים לִהְיוֹת אַךְ שָׂמֵחַ תָּמִיד.
 
 
-The Rebbe continually exhorted us to always be happy. Much of this discussion is recorded in his holy works.²⁶” #299; *Likutey Moharan* I, 222; ibid., II, 19, 44. However, there were countless other times that he discussed this.
+The Rebbe continually exhorted us to always be happy. Much of this discussion is recorded in his holy works.²⁶ However, there were countless other times that he discussed this.
 
 footnotes:
-²⁶ See “His Wisdom
+²⁶ See “His Wisdom” #299; Likutey Moharan I, 222; ibid., II, 19, 44.
 
 
 
@@ -1119,10 +1119,10 @@ The Rebbe said that true happiness is one of the most difficult things to attain
 עָנָה וְאָמַר: כְּפִי הַנִּרְאֶה, שֶׁאִי אֶפְשָׁר לָבוֹא לְשִׂמְחָה, כִּי־אִם עַל־יְדֵי עִנְיְנֵי שְׁטוּת, לַעֲשׂוֹת עַצְמוֹ כְּשׁוֹטֶה וְלַעֲשׂוֹת עִנְיְנֵי צְחוֹק וּשְׁטוּת וְכוּ' (כַּמְבֹאָר בְּמָקוֹם אַחֵר) וְרַק עַל־יְדֵי־זֶה בָּאִין לְשִׂמְחָה.
 
 
-Another time, he said that it seems impossible to achieve happiness without some measure of foolishness. One must resort to all sorts of joking and foolish things if this is the only way to attain happiness.²⁷ II, 24; *Tzaddik* #243. Cf. *Zohar* III, 47b; *Pesachim* 117a.
+Another time, he said that it seems impossible to achieve happiness without some measure of foolishness. One must resort to all sorts of joking and foolish things if this is the only way to attain happiness.²⁷
 
 footnotes:
-²⁷ Likutey Moharan
+²⁷ Likutey Moharan II, 24; Tzaddik #243. Cf. Zohar III, 47b; Pesachim 117a.
 
 
 ###### Sichot HaRan 20:4
@@ -1147,10 +1147,10 @@ When a person attains true joy, then God Himself watches him and protects him fr
 בְּרֹאשׁ הַשָּׁנָה צְרִיכִין לִהְיוֹת חָכָם שֶׁיַּחֲשֹׁב רַק מַחֲשָׁבוֹת טוֹבוֹת, שֶׁיֵּיטִיב הַשֵּׁם יִתְבָּרַךְ עִמָּנוּ וְכוּ'.
 
 
-On Rosh HaShanah, one should be wise and think only good thoughts. We should keep in mind only that God will be good to us.²⁸” #8; *Likutey Halakhot*, *Rosh HaShanah* 4:2.
+On Rosh HaShanah, one should be wise and think only good thoughts. We should keep in mind only that God will be good to us.²⁸
 
 footnotes:
-²⁸ See “His Wisdom
+²⁸ See “His Wisdom” #8; Likutey Halakhot, Rosh HaShanah 4:2.
 
 
 ###### Sichot HaRan 21:2
@@ -1183,10 +1183,10 @@ On the first day of Rosh HaShanah, one should speak as little as possible. The R
 וְעַל־כֵּן הוּא אֵינוֹ אוֹמֵר בַּיּוֹם הָרִאשׁוֹן אֲפִלּוּ הַפַּיִט [פיוטים] רַק מַה שֶּׁיָּסַד רַבִּי אֶלְעָזָר הַקָּלִיר, אֲבָל שְׁאָר הַפַּיִט אֵינוֹ אֹמֵר, מֵחֲמַת שֶׁאָדָם גָּדוֹל צָרִיךְ לְדַקְדֵּק אָז בְּיוֹתֵר לִבְלִי לְדַבֵּר שׁוּם דִּבּוּר שֶׁאֵינוֹ מֻכְרָח.
 
 
-The Rebbe himself would not even say most of the *piyutim* on Rosh HaShanah. He only said that which was written by Rabbi Eliezer HaKalir.²⁹, and wrote with Divine inspiration (*Tosafot*, *Chagigah*13a, “*VeRagley*,” from *Pesikta deRabbi Kahana* #28, 179a; cf. *Rosh*, *Berakhot*5:21; *Ma'adaney Yom Tov* ad loc., #5). *Piyutim* are poems and prayers added to the service of the holidays. He would omit the rest, because as a leader, he was extremely careful not to say a single unnecessary word.
+The Rebbe himself would not even say most of the *piyutim* on Rosh HaShanah. He only said that which was written by Rabbi Eliezer HaKalir.²⁹ He would omit the rest, because as a leader, he was extremely careful not to say a single unnecessary word.
 
 footnotes:
-²⁹ According to tradition, Rabbi Eliezer HaKalir was the son of Rabbi Shimon bar Yochai, author of the Zohar
+²⁹ According to tradition, Rabbi Eliezer HaKalir was the son of Rabbi Shimon bar Yochai, author of the Zohar, and wrote with Divine inspiration (Tosafot, Chagigah 13a, “VeRagley,” from Pesikta deRabbi Kahana #28, 179a; cf. Rosh, Berakhot 5:21; Ma'adaney Yom Tov ad loc., #5). Piyutim are poems and prayers added to the service of the holidays.
 
 
 
@@ -1247,10 +1247,10 @@ People see the pity others have for those who are hungry, thirsty or in serious 
 אֲבָל מִי שֶׁיֵּשׁ לוֹ עֵינַיִם וְרוֹאֶה גֹּדֶל הָרַחֲמָנוּת שֶׁיֵּשׁ עַל הַנְּשָׁמוֹת שֶׁבָּעוֹלָם הַבָּא, כִּי שָׁם בָּעוֹלָם הַבָּא נִמְצָאִים בְּנֵי אָדָם שֶׁהוֹלְכִים עֲרֻמִּים מַמָּשׁ וְאִי אֶפְשָׁר לְרַחֵם עֲלֵיהֶם כְּלָל. כִּי בָּעוֹלָם הַזֶּה כְּשֶׁהָאָדָם עֵרֹם בְּלֹא מַלְבּוּשׁ אֲזַי אֶפְשָׁר לְקַבֵּץ נְדָבוֹת עֲבוּרוֹ וְלַעֲשׂוֹת לוֹ קַאפְטִין [סוג מלבוש]. אֲבָל בָּעוֹלָם הַבָּא, מִי שֶׁהוֹלֵךְ עֵרֹם אִי אֶפְשָׁר לְרַחֵם עָלָיו כְּלָל. כִּי שָׁם אֵין מוֹעִיל שׁוּם רַחֲמָנוּת, כִּי אֵיזֶה מַלְבּוּשׁ הוּא צָרִיךְ? הֲלֹא הוּא רַק מַלְבּוּשׁ שֶׁל תּוֹרָה וּמִצְווֹת, וְלָזֶה אֵין מוֹעִיל שָׁם רַחֲמָנוּת.
 
 
-But one who sees clearly can also perceive the great pity we must have on souls in the World to Come. In the future life, there are souls which are literally naked. Still, it is impossible to show them any pity. If a person lacks clothing in this world, others can take up a collection and buy it for him. But such pity is impossible in the World to Come. The clothes one needs in that place are Torah and good deeds,³⁰ II, 210a; *Ramban* on Genesis 49:33; *Pardes Rimonim* 31:5. and these cannot be given as charity.
+But one who sees clearly can also perceive the great pity we must have on souls in the World to Come. In the future life, there are souls which are literally naked. Still, it is impossible to show them any pity. If a person lacks clothing in this world, others can take up a collection and buy it for him. But such pity is impossible in the World to Come. The clothes one needs in that place are Torah and good deeds,³⁰ and these cannot be given as charity.
 
 footnotes:
-³⁰ See Zohar
+³⁰ See Zohar II, 210a; Ramban on Genesis 49:33; Pardes Rimonim 31:5.
 
 
 ###### Sichot HaRan 23:4
@@ -1319,10 +1319,10 @@ The level of those who help support a true tzaddik is very great and precious.
 לְמָשָׁל, בֵּן שֶׁנִּתְרַחֵק מֵאָבִיו וְהַבֵּן יֵשׁ לוֹ גַּעְגּוּעִים גְּדוֹלִים מְאֹד לְאָבִיו וְכֵן הָאָב יֵשׁ לוֹ גַּעְגּוּעִים גְּדוֹלִים לִבְנוֹ. לְיָמִים נִתְיַשֵּׁב בְּדַעְתּוֹ הָאָב לֵילֵךְ וְלִסַּע לִבְנוֹ. וְכֵן הַבֵּן נִתְיַשֵּׁב גַּם־כֵּן לֵילֵךְ וְלִסַּע לְאָבִיו. וְהָלְכוּ וְנָסְעוּ זֶה לָזֶה, וְכָל מַה שֶּׁנִּתְקָרְבוּ יוֹתֵר נִתְגַּדֵּל בְּיוֹתֵר הַגַּעְגּוּעִים שֶׁלָּהֶם.
 
 
-This can be understood by means of a parable:³¹ #185; *Parparaot LeChokhmah* II, 5:5). Once there was a son who became separated from his father. The son greatly yearns for his father, and the father for his son. Eventually, the father decides to visit his son. At the same time, the son makes up his mind to visit his father. They begin to travel toward each other, and as they come closer, their yearning grows all the more.
+This can be understood by means of a parable:³¹ Once there was a son who became separated from his father. The son greatly yearns for his father, and the father for his son. Eventually, the father decides to visit his son. At the same time, the son makes up his mind to visit his father. They begin to travel toward each other, and as they come closer, their yearning grows all the more.
 
 footnotes:
-³¹ This was said during the summer of 5569/1809, shortly before Rosh HaShanah (Tzaddik
+³¹ This was said during the summer of 5569/1809, shortly before Rosh HaShanah (Tzaddik #185; Parparaot LeChokhmah II, 5:5).
 
 
 ###### Sichot HaRan 24:3
@@ -1377,11 +1377,11 @@ Their yearning becomes so great that they both realize they cannot endure it. Th
 בְּתוֹךְ כָּךְ בָּא אִישׁ יִשְׂרְאֵלִי אֶחָד עִם עֲגָלָה, וְהַבִיא לְהַצַּדִּיק פַּרְנָסָה וְעַל־יְדֵי־זֶה קֵרְבוֹ וֶהֱבִיאוֹ אֵלָיו יִתְבָּרַךְ. כִּי "צַדִּיק אוֹכֵל לְשׂוֹבַע נַפְשׁוֹ" (מִשְׁלֵי י"ג) וְזֶה בְּחִינַת "וְהִשְׂבִּיעַ בְּצַחְצָחוֹת נַפְשֶׁךָ" (יְשַׁעְיָה נ"ח). וְנִמְצָא שֶׁהַצַּדִּיק הַגָּדוֹל הָאֲמִתִּי זוֹכֶה עַל־יְדֵי פַּרְנָסָתוֹ וַאֲכִילָתוֹ לִבְחִינַת אוֹרוֹת הַצַּחְצָחוֹת, וְעַל־יְדֵי אֵלּוּ הַצַּחְצָחוֹת נִתְבַּטֵּל מָסָךְ הַמַּבְדִּיל, וְעַל־יְדֵי־זֶה נִתְקָרֵב הַצַּדִּיק לְהַשֵּׁם יִתְבָּרַךְ.
 
 
-Just at that moment, a Jew comes along driving a coach. He brings the tzaddik his livelihood, and thereby brings him close to God. For “a tzaddik eats to satisfy his soul” (Proverbs 13:25).³² II, 5:3, which also discusses this concept, was given on Rosh HaShanah 5570/1809, shortly after the Rebbe told this parable. See also *Likutey Halakhot*, *Yom Tov*2:2; ibid., *Hechsher Keilim* 2:2. This is the concept of, “He will satisfy your soul with splendor” (Isaiah 58:11). Through the livelihood that the Jew brings him, the tzaddik eats and attains the lights of splendor.³³, the lights above the first emanation of *Atzilut*. See *Pardes Rimonim* 11; *Likutey Moharan* I, 24:8. This splendor causes the barrier to vanish, allowing the tzaddik to approach God.
+Just at that moment, a Jew comes along driving a coach. He brings the tzaddik his livelihood, and thereby brings him close to God. For “a tzaddik eats to satisfy his soul” (Proverbs 13:25).³² This is the concept of, “He will satisfy your soul with splendor” (Isaiah 58:11). Through the livelihood that the Jew brings him, the tzaddik eats and attains the lights of splendor.³³ This splendor causes the barrier to vanish, allowing the tzaddik to approach God.
 
 footnotes:
-³² The lesson in Likutey Moharan
-³³ In Hebrew, tzachtzachim
+³² The lesson in Likutey Moharan II, 5:3, which also discusses this concept, was given on Rosh HaShanah 5570/1809, shortly after the Rebbe told this parable. See also Likutey Halakhot, Yom Tov 2:2; ibid., Hechsher Keilim 2:2.
+³³ In Hebrew, tzachtzachim, the lights above the first emanation of Atzilut. See Pardes Rimonim 11; Likutey Moharan I, 24:8.
 
 
 ###### Sichot HaRan 24:8
@@ -1498,10 +1498,10 @@ This is very important to consider when serving God. Most people are distressed 
 עַל־כֵּן הַשִּׁכְחָה הִיא עֵצָה טוֹבָה גְדוֹלָה מְאֹד לָזֶה, שֶׁתֵּכֶף וּמִיָּד שֶׁחוֹלֵף וְעוֹבֵר הַדָּבָר, יַעֲבִיר וִיסַלֵּק אוֹתוֹ מִדַּעְתּוֹ לְגַמְרֵי, וְיַסִּיחַ דַּעְתּוֹ מִזֶּה לְגַמְרֵי. וְלֹא יַתְחִיל לַחֲשֹׁב עוֹד בְּמַחֲשַׁבְתּוֹ בְּעִנְיָן זֶה כְּלָל. וְהָבֵן הַדָּבָר הֵיטֵב, כִּי הוּא דָּבָר גָּדוֹל מְאֹד.
 
 
-The best advice for this is simply to forget. As soon as an event is over with, forget it completely and never think about it again. Understand this well, for it is a very important concept.³⁴” #72; *Likutey Halakhot*, *Sefer Torah* 4:5, 6.
+The best advice for this is simply to forget. As soon as an event is over with, forget it completely and never think about it again. Understand this well, for it is a very important concept.³⁴
 
 footnotes:
-³⁴ See “His Wisdom
+³⁴ See “His Wisdom” #72; Likutey Halakhot, Sefer Torah 4:5, 6.
 
 
 ###### Sichot HaRan 26:6
@@ -1545,10 +1545,10 @@ But the wise ones reply, “What difference does it make? Don’t we get paid fo
 כָּךְ אַף־עַל־פִּי שֶׁשּׁוֹכֵחַ לִמּוּדוֹ, שְׂכָרוֹ לֹא יְקֻפַּח מִכָּל יוֹם וְיוֹם.
 
 
-The same is true of your sacred studies. You might forget them, but your reward is not reduced.³⁵ 27:3; *Vayikra Rabbah* 19:2.
+The same is true of your sacred studies. You might forget them, but your reward is not reduced.³⁵
 
 footnotes:
-³⁵ Avot deRabbi Noson
+³⁵ Avot deRabbi Noson 27:3; Vayikra Rabbah 19:2.
 
 
 ###### Sichot HaRan 26:10
@@ -1722,10 +1722,10 @@ The Rebbe constantly stressed for us the importance of studying the codes of rel
 וְרָאוּי לִלְמֹד כָּל הָאַרְבָּעָה "שֻׁלְחָן־עָרוּךְ" כֻּלָּם מֵרֹאשָׁם עַד סוֹפָם כַּסֵּדֶר. אִם יָכוֹל לִלְמֹד כָּל הָאַרְבָּעָה שֻׁלְחָן־עָרוּךְ עִם כָּל הַפֵּרוּשִׁים הַגְּדוֹלִים מַה טוֹב. וְאִם לָאו עַל־כָּל־פָּנִים יִלְמַד כָּל הָאַרְבָּעָה "שֻׁלְחָן־עָרוּךְ" הַקְּטַנִּים.
 
 
-It is best to study all four sections of the *Shulchan Arukh*³⁶ ("Path of Life"), on prayer and the holy days; *Yoreh Dei'ah* ("Teacher of Knowledge"), on *kashrut*and other ritual laws; *Even HaEzer* ("The Helping Stone"), on marriage and divorce; and *Choshen Mishpat* ("Breastplate of Judgment"), on judicial law. in order, from beginning to end (see *Alim LeTerufah* #6). If you can also study its major commentaries, all the better. If not, you should at least cover the codes with the shorter commentaries.
+It is best to study all four sections of the *Shulchan Arukh*³⁶ in order, from beginning to end (see *Alim LeTerufah* #6). If you can also study its major commentaries, all the better. If not, you should at least cover the codes with the shorter commentaries.
 
 footnotes:
-³⁶ "The Prepared Table,” the universally-accepted code of Jewish law written by Rabbi Joseph Caro (1488-1575), with additions for the Ashkenazic community by Rabbi Moses Isserles (1520-1572). It consists of four parts: Orach Chaim
+³⁶ "The Prepared Table,” the universally-accepted code of Jewish law written by Rabbi Joseph Caro (1488-1575), with additions for the Ashkenazic community by Rabbi Moses Isserles (1520-1572). It consists of four parts: Orach Chaim ("Path of Life"), on prayer and the holy days; Yoreh Dei'ah ("Teacher of Knowledge"), on kashrut and other ritual laws; Even HaEzer ("The Helping Stone"), on marriage and divorce; and Choshen Mishpat ("Breastplate of Judgment"), on judicial law.
 
 
 ###### Sichot HaRan 29:3
@@ -1758,10 +1758,10 @@ The Rebbe said that everyone must study the codes each day, without fail.
 וְאַף אִם הוּא אָנוּס וְאֵין לוֹ פְּנַאי, יִלְמַד עַל־כָּל־פָּנִים אֵיזֶה סְעִיף "שֻׁלְחָן־עָרוּךְ" בְּאֵיזֶה מָקוֹם שֶׁהוּא, אֲפִלּוּ שֶׁלֹּא בִּמְקוֹמוֹ שֶׁהוּא עוֹמֵד עַתָּה בְּשֻׁלְחָן־עָרוּךְ.
 
 
-If you are under duress and have no time, you may study any law in the *Shulchan Arukh*, even if it does not follow your regular course of study.³⁷, p. 73, #11).
+If you are under duress and have no time, you may study any law in the *Shulchan Arukh*, even if it does not follow your regular course of study.³⁷
 
 footnotes:
-³⁷ This must be a paragraph dealing with a legal decision (Kokhavey Or
+³⁷ This must be a paragraph dealing with a legal decision (Kokhavey Or, p. 73, #11).
 
 
 ###### Sichot HaRan 29:6
@@ -1786,10 +1786,10 @@ You should go through at least one law every day of your life. Under normal circ
 עַל הַמְבַלִּים זְמַן בִּשְׁבִיל נְקִיּוּת וּמַאֲרִיכִין בְּבֵית הַכִּסֵּא, הִקְפִּיד מְאֹד מְאֹד. וְהִתְלוֹצֵץ מֵאוֹתָן הָאֲנָשִׁים מְאֹד וְהֶאֱרִיךְ הַרְבֵּה בְּעִנְיָן זֶה.
 
 
-There are many who would spend much time in the lavatory, attempting to totally cleanse out their bodies before praying in the morning.³⁸ 15a). In the beginning of *Pri Etz Chaim*, a Kabbalistic reason is given for this, and therefore many were stringent about moving their bowels before worshipping, even if it would mean delaying their prayers long past the proper time. The Rebbe spoke out strongly and ridiculed this practice.
+There are many who would spend much time in the lavatory, attempting to totally cleanse out their bodies before praying in the morning.³⁸ The Rebbe spoke out strongly and ridiculed this practice.
 
 footnotes:
-³⁸ In the Talmud, the order of the day is given as, “Defecate, wash the hands... and pray” (Berakhot
+³⁸ In the Talmud, the order of the day is given as, “Defecate, wash the hands... and pray” (Berakhot 15a). In the beginning of Pri Etz Chaim, a Kabbalistic reason is given for this, and therefore many were stringent about moving their bowels before worshipping, even if it would mean delaying their prayers long past the proper time.
 
 
 ###### Sichot HaRan 30:2
@@ -1811,11 +1811,11 @@ He said that the main thing to remember is that the Torah was not given to the m
 וַאֲפִלּוּ כְּשֶׁהוּא נִצְרָךְ לִנְקָבָיו מַמָּשׁ יֵשׁ גַּם־כֵּן דִּינִים בָּזֶה בְּדִיעֲבַד וּבִשְׁעַת הַדְּחַק כַּמּוּבָא בְּ"שֻׁלְחָן־עָרוּךְ" (אֹרַח חַיִּים סִימָן צ"ב ע"ש בְּמָגֵן אַבְרָהָם שֶׁהָרִי"ף (בְּרָכוֹת י"ד.) מַתִּיר לְכַתְּחִלָּה בְּיָכוֹל לַעֲמֹד עַצְמוֹ עַד פַּרְסָה וְכוּ'.
 
 
-Still, many laws are brought in Chapter 92 of the *Shulchan Arukh* (*Orach Chaim*), especially dealing with emergencies or when one has no other choice. The *Magen Avraham*³⁹ by Rabbi Avraham Abele Gombiner of Kalish, published beginning in 1665. follows the opinion of the *Rif*⁴⁰ (1013-1103), the first major codifier of the Talmud. (*Berakhot* 14a) that one may pray even if he feels a need, as long as he can contain himself long enough to walk a league [approximately seventy-two minutes] (*Orach Chaim* 91:1).
+Still, many laws are brought in Chapter 92 of the *Shulchan Arukh* (*Orach Chaim*), especially dealing with emergencies or when one has no other choice. The *Magen Avraham*³⁹ follows the opinion of the *Rif*⁴⁰ (*Berakhot* 14a) that one may pray even if he feels a need, as long as he can contain himself long enough to walk a league [approximately seventy-two minutes] (*Orach Chaim* 91:1).
 
 footnotes:
-³⁹ "Shield of Avraham,” a commentary on Orach Chaim
-⁴⁰ Acronym for Rabbi Isaac al-Fasi
+³⁹ "Shield of Avraham,” a commentary on Orach Chaim by Rabbi Avraham Abele Gombiner of Kalish, published beginning in 1665.
+⁴⁰ Acronym for Rabbi Isaac al-Fasi (1013-1103), the first major codifier of the Talmud.
 
 
 ###### Sichot HaRan 30:4
@@ -1895,10 +1895,10 @@ It is actually impossible to ever purify the body completely of all waste matter
 וְאָמַר: שֶׁדָּבָר גָּדוֹל הוּא אֶצְלוֹ שֶׁדִּבֵּר מֵעִנְיָן זֶה, כִּי יוֹצֵא מִזֶּה דָּבָר גָּדוֹל מְאֹד, דְּהַיְנוּ שֶׁלֹּא לְבַלּוֹת זְמַן בִּשְׁבִיל זֶה וְשֶׁלֹּא לְהַאֲרִיךְ שָׁם. וַאֲפִלּוּ אִם לִפְעָמִים הוּא מֻכְרָח לְהַאֲרִיךְ, טוֹב לָצֵאת וְלַחֲזֹר מִלֵּישֵׁב הַרְבֵּה שָׁם.
 
 
-The Rebbe said that it was very important for him to speak out about this, stressing that people not waste time in such foolishness. Even if one must spend time in the lavatory, it is better to leave and return rather than to remain for a long time at once.⁴² #472).
+The Rebbe said that it was very important for him to speak out about this, stressing that people not waste time in such foolishness. Even if one must spend time in the lavatory, it is better to leave and return rather than to remain for a long time at once.⁴²
 
 footnotes:
-⁴² Rebbe Nachman also speaks about this in the context of smoking, and warns against this habit too (Tzaddik
+⁴² Rebbe Nachman also speaks about this in the context of smoking, and warns against this habit too (Tzaddik #472).
 
 
 
@@ -1937,10 +1937,10 @@ Prayer is so lofty and precious, and there is no guarantee that one will merit t
 צָרִיךְ לְחַזֵּק אֶת עַצְמוֹ בֶּאֱמוּנָה וְלִבְלִי לִכְנֹס בַּחֲקִירוֹת כְּלָל, וְלִבְלִי לְעַיֵּן כְּלָל בִּסְפָרִים שֶׁל מְחַקְּרִים, רַק לְהַאֲמִין בְּהַשֵּׁם יִתְבָּרַךְ בֶּאֱמוּנָה לְבַד בְּלִי שׁוּם חֲקִירוֹת כְּלָל.
 
 
-Strengthen yourself in faith, completely avoiding all speculation. Do not look into philosophy, but believe in God with innocent faith.⁴³ 5570/1809, soon after “*His Wisdom*” #17 (*Parparaot LeChokhmah* 7:7; *Tzaddik* #185. See “*His Wisdom*” #103, #126, #219.
+Strengthen yourself in faith, completely avoiding all speculation. Do not look into philosophy, but believe in God with innocent faith.⁴³
 
 footnotes:
-⁴³ This was spoken on Shabbat Chanukah
+⁴³ This was spoken on Shabbat Chanukah 5570/1809, soon after “His Wisdom” #17 (Parparaot LeChokhmah 7:7; Tzaddik #185. See “His Wisdom” #103, #126, #219.
 
 
 ###### Sichot HaRan 32:2
@@ -1984,10 +1984,10 @@ We have received the Torah through Moses our teacher, and it has been transmitte
 וּכְשֶׁאָדָם הוֹלֵךְ בִּתְמִימוּת בֶּאֱמוּנָה לְבַד בְּלִי שׁוּם חֲקִירוֹת יָכוֹל לִזְכּוֹת שֶׁיַּעֲזֹר לוֹ הַשֵּׁם יִתְבָּרַךְ שֶׁיָּבוֹא לִבְחִינַת "רָצוֹן", שֶׁהוּא לְמַעְלָה מֵחָכְמָה.
 
 
-When a person goes with simple faith and without speculation, he can be worthy that God will help him in reaching the level of Desire, which is even higher than Wisdom.⁴⁴ #10; *Pardes Rimonim* 23:20). This is above the *sefirah* of Chokhmah (Wisdom).
+When a person goes with simple faith and without speculation, he can be worthy that God will help him in reaching the level of Desire, which is even higher than Wisdom.⁴⁴
 
 footnotes:
-⁴⁴ The Kabbalists speak of Desire as an aspect of Keter, the Crown of creation (see Sha'arey Orah
+⁴⁴ The Kabbalists speak of Desire as an aspect of Keter, the Crown of creation (see Sha'arey Orah #10; Pardes Rimonim 23:20). This is above the sefirah of Chokhmah (Wisdom).
 
 
 ###### Sichot HaRan 32:6
@@ -1998,10 +1998,10 @@ footnotes:
 כִּי בֶּאֱמֶת חָכְמָה דִּקְדֻשָּׁה הוּא לְמַעְלָה מֵאֱמוּנָה, אֲבָל אַף־עַל־פִּי־כֵן אָנוּ צְרִיכִים לִבְלִי לֵילֵךְ בְּחָכְמוֹת וַחֲקִירוֹת רַק בֶּאֱמוּנָה לְבַד, כִּי אֱמוּנָה הוּא דָּבָר חָזָק מְאֹד, וַאֲזַי כְּשֶׁהוֹלֵךְ בֶּאֱמוּנָה לְבַד בְּלִי חֲקִירוֹת וְחָכְמוֹת אֲזַי זוֹכֶה לָבוֹא לִבְחִינַת רָצוֹן שֶׁהוּא לְמַעְלָה אֲפִלּוּ מֵחָכְמָה, דְּהַיְנוּ שֶׁיִּזְכֶּה שֶׁיִּהְיֶה לוֹ רָצוֹן מֻפְלָג חָזָק מְאֹד אֵלָיו יִתְבָּרַךְ בְּהִשְׁתּוֹקְקוּת נִמְרָץ מְאֹד עַד שֶׁלֹּא יֵדַע מַה לַּעֲשׂוֹת כְּלָל מִגֹּדֶל הַהִשְׁתּוֹקְקוּת. וְיִצְעַק וְכוּ'.
 
 
-Whilst the attribute of Wisdom is actually higher than Faith,⁴⁵ below Chokhmah (*Tikkuney Zohar*, introduction, 5a, on Isaiah 33:6). nevertheless, we must avoid the wisdom of speculation and rely on faith alone, because faith has great power. When one follows its path, one can achieve Desire, a level even higher than Wisdom. When one is worthy of Desire, he feels a great longing and yearning toward God. This feeling becomes so intense that he does not know what to do. And he cries out ….
+Whilst the attribute of Wisdom is actually higher than Faith,⁴⁵ nevertheless, we must avoid the wisdom of speculation and rely on faith alone, because faith has great power. When one follows its path, one can achieve Desire, a level even higher than Wisdom. When one is worthy of Desire, he feels a great longing and yearning toward God. This feeling becomes so intense that he does not know what to do. And he cries out ….
 
 footnotes:
-⁴⁵ The highest aspect of faith is related to Binah (Understanding), the sefirah
+⁴⁵ The highest aspect of faith is related to Binah (Understanding), the sefirah below Chokhmah (Tikkuney Zohar, introduction, 5a, on Isaiah 33:6).
 
 
 ###### Sichot HaRan 32:7
@@ -2216,10 +2216,10 @@ Another time, when the Rebbe was discussing faith, he remarked, “The world con
 אֱמוּנָה חָשׁוּב כִּצְדָקָה. כְּמוֹ שֶׁכָּתוּב (בְּרֵאשִׁית ט"ו): "וְהֶאֱמִין בַּה' וַיַּחְשְׁבֶהָ לוֹ צְדָקָה" וְעַל־יְדֵי־זֶה זוֹכֶה לְבָנִים, אֱמוּנָה בְּגִימַטְרִיָּה בָּנִים.
 
 
-Faith is like charity. The Torah says of Abraham: “And he had faith in God, and He counted it as charity” (Genesis 15:6). Through faith, one is worthy of children. The Hebrew word for faith is *EMUNaH*. Turn the letters into numbers, and the *gematria* is *BaNIM* (children).⁴⁶is spelled *Aleph* (1), *Mem* (40), *Vav* (6), *Nun* (50), *Hei* (5), which has the numerical value of 102. *BaNIM* is spelled *Bet* (2), *Nun* (50), *Yod* (10), *Mem* (40), which also has the numerical value of 102. This was said before the Rebbe’s pilgrimage to the Holy Land. R' Dov of Tcherin, one of Rebbe Nachman’s earliest followers, asked the Rebbe to pray that he should have children. The Rebbe told R' Dov to donate a sum to charity. When R' Dov replied that he had no money, the Rebbe told him to have faith in its stead (*Tzaddik* #477). R' Dov’s daughter later became the second wife of Rebbe Nachman’s grandson, R' Avraham Dov (*Kokhavey Or*, p. 24, note 5).
+Faith is like charity. The Torah says of Abraham: “And he had faith in God, and He counted it as charity” (Genesis 15:6). Through faith, one is worthy of children. The Hebrew word for faith is *EMUNaH*. Turn the letters into numbers, and the *gematria* is *BaNIM* (children).⁴⁶
 
 footnotes:
-⁴⁶ EMUNaH
+⁴⁶ EMUNaH is spelled Aleph (1), Mem (40), Vav (6), Nun (50), Hei (5), which has the numerical value of 102. BaNIM is spelled Bet (2), Nun (50), Yod (10), Mem (40), which also has the numerical value of 102. This was said before the Rebbe’s pilgrimage to the Holy Land. R' Dov of Tcherin, one of Rebbe Nachman’s earliest followers, asked the Rebbe to pray that he should have children. The Rebbe told R' Dov to donate a sum to charity. When R' Dov replied that he had no money, the Rebbe told him to have faith in its stead (Tzaddik #477). R' Dov’s daughter later became the second wife of Rebbe Nachman’s grandson, R' Avraham Dov (Kokhavey Or, p. 24, note 5).
 
 
 
@@ -2233,10 +2233,10 @@ footnotes:
 וְאָמַר: שֶׁהוֹלֵךְ אֶפִּיקוֹרְסוּת גָּדוֹל עַל הָעוֹלָם.
 
 
-The Rebbe said, “Great atheism is coming to the world.”⁴⁷” #220. For a reason, see *Kokhavey Or*, p. 97, note 19.
+The Rebbe said, “Great atheism is coming to the world.”⁴⁷
 
 footnotes:
-⁴⁷ See “His Wisdom
+⁴⁷ See “His Wisdom” #220. For a reason, see Kokhavey Or, p. 97, note 19.
 
 
 ###### Sichot HaRan 35:2
@@ -2305,10 +2305,10 @@ The Rebbe said, “Still, I am revealing this for the sake of the faithful few w
 וְאָמַר: עוֹד יִהְיֶה זְמַן שֶׁמִּי שֶׁיִּהְיֶה אִישׁ כָּשֵׁר פָּשׁוּט, יִהְיֶה חִדּוּשׁ גָּדוֹל כְּמוֹ הַבַּעַל־שֵׁם־טוֹב ז"ל.
 
 
-The Rebbe also said, “There will come a time when a simple, religious person will be as rare and unique as the Baal Shem Tov.”⁴⁸ #454. This refers to one who even washes his hands before a meal (*Sichot VeSipurim*, p. 76, #6).
+The Rebbe also said, “There will come a time when a simple, religious person will be as rare and unique as the Baal Shem Tov.”⁴⁸
 
 footnotes:
-⁴⁸ Cf. Tzaddik
+⁴⁸ Cf. Tzaddik #454. This refers to one who even washes his hands before a meal (Sichot VeSipurim, p. 76, #6).
 
 
 
@@ -2416,10 +2416,10 @@ This is the meaning of the verse, “You shall know this day and take it to your
 אַחַר־כָּךְ שָׁמַעְתִּי בִּשְׁמוֹ שֶׁאָמַר שֶׁזֶּהוּ בְּחִינַת "וַיַּסֵּב חִזְקִיָּהוּ פָּנָיו אֶל הַקִּיר" (יְשַׁעְיָה לח), שֶׁהֵסֵב וְהִמְשִׁיךְ הַפָּנִים שֶׁהוּא הַמֹּחַ וְהַדַּעַת אֶל קִירוֹת הַלֵּב, הַיְנוּ כַּנַּ"ל.
 
 
-We later heard that the Rebbe once said that this is the meaning of the verse, “Hezekiah turned his face to the wall” (Isaiah 38:2). The face that he turned was his mind, bringing it inside the walls of his heart.⁴⁹, *Berakhot* 35a; *Sanhedrin* 51b; *Tzaddik #*199.
+We later heard that the Rebbe once said that this is the meaning of the verse, “Hezekiah turned his face to the wall” (Isaiah 38:2). The face that he turned was his mind, bringing it inside the walls of his heart.⁴⁹
 
 footnotes:
-⁴⁹ Yerushalmi
+⁴⁹ Yerushalmi, Berakhot 35a; Sanhedrin 51b; Tzaddik #199.
 
 
 ###### Sichot HaRan 39:5
@@ -2444,10 +2444,10 @@ One’s true face is his mind, and the mind illuminates the face from within (*L
 בְּעִנְיַן סִפְרֵי הַמְחַקְּרִים, מְבֹאָר כְּבָר אֶצְלֵנוּ כַּמָּה פְּעָמִים, שֶׁאָסוּר לַעֲסֹק בָּהֶם וְצָרִיךְ לְהַרְחִיק מְאֹד לִבְלִי לִלְמֹד אוֹתָם וְלִבְלִי לְהַבִּיט בָּהֶם כְּלָל. אֲפִלּוּ בְּסִפְרֵי חֲקִירוֹת שֶׁל גְּדוֹלֵי יִשְׂרָאֵל. כִּי הוּא אִסּוּר גָּדוֹל מְאֹד לִלְמֹד אוֹתָם. (וּכְבָר מְבֹאָר בְּכַמָּה סְפָרִים גֹּדֶל הָאִסּוּר לִלְמֹד בָּהֶם) כִּי לֹא בְּאֵלֶּה חֵלֶק יַעֲקֹב, כִּי אֵין לָנוּ שַׁיָּכוּת בָּהֶם.
 
 
-We have often discussed the prohibition against having anything at all to do with philosophical works. This includes even philosophical works of the great rabbis. Even these are not permitted, as brought in many places in our sacred literature.⁵⁰” #5. This was said during Chanukah 5570/1809 (*Tzaddik* #185; *Parparaot LeChokhmah* II, 7:7). Such things are not the portion of Jacob (Jeremiah 10:16, 51:19), and we have nothing at all to do with them.
+We have often discussed the prohibition against having anything at all to do with philosophical works. This includes even philosophical works of the great rabbis. Even these are not permitted, as brought in many places in our sacred literature.⁵⁰ Such things are not the portion of Jacob (Jeremiah 10:16, 51:19), and we have nothing at all to do with them.
 
 footnotes:
-⁵⁰ See “His Wisdom
+⁵⁰ See “His Wisdom” #5. This was said during Chanukah 5570/1809 (Tzaddik #185; Parparaot LeChokhmah II, 7:7).
 
 
 ###### Sichot HaRan 40:2
@@ -2513,10 +2513,10 @@ The truth is that these people cannot endure such holy things because of their i
 וְנִמְצָא בְּסִפְרֵיהֶם קֻשְׁיוֹת עַל סֵדֶר הַבְּרִיאָה – מַה זָּכָה הַכּוֹכָב לִהְיוֹת כּוֹכָב, אוֹ הַמַּזָּל לִהְיוֹת מַזָּל. וּמֶה חָטְאוּ הַדְּבָרִים הַשְּׁפָלִים שֶׁיִּהְיוּ שְׁפָלִים, כְּגוֹן בְּהֵמוֹת וְחַיּוֹת וְכַיּוֹצֵא וּמַדּוּעַ לֹא הָיָה בְּהֶפֶךְ, וְכֵן – מִפְּנֵי מָה הָרֹאשׁ רֹאשׁ וְהָרֶגֶל רֶגֶל וּמַדּוּעַ לֹא יִהְיֶה בְּהֵפֶךְ וְכַיּוֹצֵא בָּזֶה.
 
 
-A favorite subject of the philosophers is the order of creation. They may ask why a star is worthy of being a star, or a constellation a constellation, while other things are consigned to a lower realm. Or why animals are not given man’s faculties. Why not the other way around? Or they may ask why the head is what it is and not a foot.⁵¹ 6:4.
+A favorite subject of the philosophers is the order of creation. They may ask why a star is worthy of being a star, or a constellation a constellation, while other things are consigned to a lower realm. Or why animals are not given man’s faculties. Why not the other way around? Or they may ask why the head is what it is and not a foot.⁵¹
 
 footnotes:
-⁵¹ The vanity of such questions is also discussed in Emunot VeDei'ot
+⁵¹ The vanity of such questions is also discussed in Emunot VeDei'ot 6:4.
 
 
 ###### Sichot HaRan 40:8
@@ -2527,10 +2527,10 @@ footnotes:
 כַּמְבֹאָר אֵלּוּ הַקֻּשְׁיוֹת בַּאֲרִיכוּת בְּסִפְרֵיהֶם. וּבֶאֱמֶת הַכֹּל הֶבֶל וּרְעוּת רוּחַ. וְאֵין צְרִיכִין לַחֲקֹר אַחֲרָיו יִתְבָּרַךְ, כִּי צַדִּיק וְיָשָׁר הוּא. וּבֶאֱמֶת דַּע, כִּי כָּל הָעוֹלָם כֻּלּוֹ הוּא בְּחִינַת גַּלְגַּל הַחוֹזֵר (שֶׁקּוֹרִין דְּרֵיידִיל, סביבון). וְהַכֹּל חוֹזֵר חָלִילָה וְנִתְהַפֵּךְ – מֵאָדָם מַלְאָךְ וּמִמַּלְאָךְ אָדָם וּמֵרֹאשׁ רֶגֶל וּמֵרֶגֶל רֹאשׁ, וְכֵן שְׁאָר כָּל הַדְּבָרִים שֶׁבָּעוֹלָם כֻּלָּם חוֹזְרִים חָלִילָה וּמִתְגַּלְגְּלִים וּמִתְהַפְּכִים מִזֶּה לָזֶה וּמִזֶּה לָזֶה מֵעֶלְיוֹן לְתַחְתּוֹן וּמִתַּחְתּוֹן לְעֶלְיוֹן.
 
 
-Questions like these are discussed at length in such books. But it is all vanity and striving after wind. For God is just and righteous (Deuteronomy 32:4), and one cannot question His reasons. Know! In fact the world is a rotating wheel. It is like a dreidel, where everything goes in cycles. Man becomes angel, and angel becomes man. Head becomes foot, and foot becomes head. Everything goes in cycles, revolving and alternating. All things interchange, one from another and one to another, elevating the low and lowering the high.⁵² 31:14. See *Shabbat* 151b; *Sukkah* 5:6; *Ketuvot* 10:6.
+Questions like these are discussed at length in such books. But it is all vanity and striving after wind. For God is just and righteous (Deuteronomy 32:4), and one cannot question His reasons. Know! In fact the world is a rotating wheel. It is like a dreidel, where everything goes in cycles. Man becomes angel, and angel becomes man. Head becomes foot, and foot becomes head. Everything goes in cycles, revolving and alternating. All things interchange, one from another and one to another, elevating the low and lowering the high.⁵²
 
 footnotes:
-⁵² Shemot Rabbah
+⁵² Shemot Rabbah 31:14. See Shabbat 151b; Sukkah 5:6; Ketuvot 10:6.
 
 
 ###### Sichot HaRan 40:9
@@ -2574,12 +2574,12 @@ Finally, there is this lower world, which is material. All three come from diffe
 וְעַל־כֵּן כָּל הָעוֹלָם כֻּלּוֹ הוּא בְּחִינַת גַּלְגַּל הַחוֹזֵר וְהַכֹּל חוֹזֵר וְנִתְהַפֵּךְ. שֶׁעַתָּה זֶה הַדָּבָר הוּא בַּבְּחִינָה עֶלְיוֹנָה בִּבְחִינַת רֹאשׁ וְדָבָר אַחֵר בִּבְחִינָה שְׁפֵלָה בִּבְחִינַת רֶגֶל, וְאַחַר־כָּךְ נִתְהַפֵּךְ וְחוֹזֵר וְנַעֲשֶׂה מִבְּחִינַת רֶגֶל בְּחִינַת רֹאשׁ וּמֵרֹאשׁ רֶגֶל, וְכֵן נִתְהַפֵּךְ מֵאָדָם מַלְאָךְ וּמִמַּלְאָךְ אָדָם כְּמוֹ שֶׁמָּצִינוּ שֶׁאָמְרוּ רַבּוֹתֵינוּ ז"ל: שֶׁהִשְׁלִיכוּ מַלְאָכִים מִן הַשָּׁמַיִם אֶל עוֹלָם הַשָּׁפָל וְנִכְנְסוּ בְּחֹמֶר גָּמוּר עַד שֶׁהָיוּ בַּעֲלֵי תַּאֲווֹת וְכוּ'. וְכֵן כַּמָּה פְּעָמִים שֶׁבָּאוּ מַלְאָכִים בָּעוֹלָם הַזֶּה וְנִתְלַבְּשׁוּ בְּחֹמֶר כַּמְבֹאָר בְּכַמָּה מְקוֹמוֹת. וְכֵן לְהֵפֶךְ, שֶׁמָּצִינוּ שֶׁנַּעֲשָׂה מֵאָדָם מַלְאָךְ.
 
 
-All creation is like a rotating wheel, revolving and oscillating. At one time, something can be on top, a head, with another on the bottom, a foot. Then the situation is reversed. Head becomes foot, and foot becomes head. A human changes to an angel, and an angel becomes a human. Our Sages teach us that angels were cast down from Heaven and entered into physical bodies, subject to all worldly lusts.⁵³ on Genesis 6:4; *Yalkut* 1:44. Other angels were sent on missions to our world and clothed themselves in physical bodies.⁵⁴ on Genesis 18:2. We also find cases where human beings literally became angels.⁵⁵ on Genesis 5:24, Numbers 25:12. Cf. *Zohar Chadash*20b, 21a.
+All creation is like a rotating wheel, revolving and oscillating. At one time, something can be on top, a head, with another on the bottom, a foot. Then the situation is reversed. Head becomes foot, and foot becomes head. A human changes to an angel, and an angel becomes a human. Our Sages teach us that angels were cast down from Heaven and entered into physical bodies, subject to all worldly lusts.⁵³ Other angels were sent on missions to our world and clothed themselves in physical bodies.⁵⁴ We also find cases where human beings literally became angels.⁵⁵
 
 footnotes:
-⁵³ Targum Yonatan
-⁵⁴ Targum Yonatan
-⁵⁵ Targum Yonatan
+⁵³ Targum Yonatan on Genesis 6:4; Yalkut 1:44.
+⁵⁴ Targum Yonatan on Genesis 18:2.
+⁵⁵ Targum Yonatan on Genesis 5:24, Numbers 25:12. Cf. Zohar Chadash 20b, 21a.
 
 
 ###### Sichot HaRan 40:13
@@ -2626,10 +2626,10 @@ footnotes:
 וְעִקַּר בִּנְיַן בֵּית־הַמִּקְדָּשׁ הִיא בְּחִינָה הַנַּ"ל בְּחִינַת גַּלְגַּל הַחוֹזֵר. כִּי בְּבֵית־הַמִּקְדָּשׁ הָיָה בְּחִינַת עֶלְיוֹנִים לְמַטָּה וְתַחְתּוֹנִים לְמַעְלָה, כִּי הַשֵּׁם יִתְבָּרַךְ הִשְׁרָה שְׁכִינָתוֹ בַּמִּשְׁכָּן וּבְבֵית־הַמִּקְדָּשׁ שֶׁזֶּה בְּחִינַת עֶלְיוֹנִים לְמַטָּה, וְכֵן לְהֵפֶךְ כָּל צִיּוּרָא דְּמִשְׁכְּנָא הַכֹּל הָיָה רָשׁוּם לְמַעְלָה. וְזֶה בְּחִינַת תַּחְתּוֹנִים לְמַעְלָה שֶׁזֶּה בְּחִינַת דְּרֵיידִיל בְּחִינַת גַּלְגַּל הַחוֹזֵר שֶׁהַכֹּל חוֹזֵר וְנִתְהַפֵּךְ כַּנַּ"ל.
 
 
-Chanukah is an aspect of the Holy Temple. The primary concept of the Temple is the revolving wheel. The Temple represented “the superior below and the inferior above” (*Pesachim* 50a; *Bava Batra* 10b). God lowered His presence into the Temple – this is “the superior below.” The form of the Temple was engraved on high – corresponding to “the inferior above.”⁵⁷, *Pekudey* 1; *Zohar* I, 80b. The Temple is therefore like a dreidel, a rotating wheel, where everything revolves and is transformed.
+Chanukah is an aspect of the Holy Temple. The primary concept of the Temple is the revolving wheel. The Temple represented “the superior below and the inferior above” (*Pesachim* 50a; *Bava Batra* 10b). God lowered His presence into the Temple – this is “the superior below.” The form of the Temple was engraved on high – corresponding to “the inferior above.”⁵⁷ The Temple is therefore like a dreidel, a rotating wheel, where everything revolves and is transformed.
 
 footnotes:
-⁵⁷ Tanchuma
+⁵⁷ Tanchuma, Pekudey 1; Zohar I, 80b.
 
 
 ###### Sichot HaRan 40:17
@@ -2687,10 +2687,10 @@ However, God, by placing His presence in the Temple and accepting the animal as 
 וְהִנֵּה כֹּחַ הִיּוּלִי הַמּוּבָא בְּסִפְרֵיהֶם, הוּא בְּחִינַת הַמְמֻצָּע בֵּין הַכֹּחַ וְהַפֹּעַל.
 
 
-Between potential and actuality there is the power of Hyle.⁵⁹ on Genesis 1:2; *Etz Chaim*, *Sha'ar Drushei ABYA* 1.
+Between potential and actuality there is the power of Hyle.⁵⁹
 
 footnotes:
-⁵⁹ Ramban
+⁵⁹ Ramban on Genesis 1:2; Etz Chaim, Sha'ar Drushei ABYA 1.
 
 
 ###### Sichot HaRan 40:22
@@ -2767,10 +2767,10 @@ This is the meaning of the letters of the dreidel, *Gimel*, *Shin*, *Nun* and*He
 וְעַיֵּן בַּמַּאֲמָר (לִקּוּטֵי מוֹהֲרַ"ן תִּנְיָנָא ז) הַנֶּאֱמָר בַּחֲנֻכָּה זֶה הַמַּתְחִיל "וַיְהִי מִקֵּץ" "כִּי מְרַחֲמָם יְנַהֲגֵם" וְכוּ'. שָׁם מְבֹאָר גַּם־כֵּן מֵעִנְיַן עֶלְיוֹנִים לְמַטָּה וְתַחְתּוֹנִים לְמַעְלָה, וּמֵעִנְיַן חֲנֻכָּה שֶׁהוּא חֲנֻכַּת בֵּית־הַמִּקְדָּשׁ עַיֵּן שָׁם. וְזֶה בְּחִינַת מַקִּיפִים הַנֶּאֱמַר בַּמַּאֲמָר הַנַּ"ל, הַיְנוּ בְּחִינַת גַּלְגַּל הַחוֹזֵר דְּהַיְנוּ דְּרֵיידִיל הַנַּ"ל הִיא בְּחִינַת מַקִּיפִים שֶׁמַּקִּיף וְסוֹבֵב. וְעַיֵּן שָׁם וְהָבֵן (חָכְמָה הוּא בְּחִינַת הִיּוּלִי).
 
 
-This is discussed further in the lesson the Rebbe gave on the same Chanukah, on the verses, “And it came to pass at the end” (Genesis 41:1), and, “He will lead them with compassion” (Isaiah 49:10).⁶⁰ II, 7. This lesson was also delivered on *Shabbat Chanukah* 5570/1809. This lesson speaks of the superior below and the inferior above, as well as the fact that Chanukah is the dedication of the Temple. The “surrounding powers” discussed in this lesson are an aspect of the dreidel, the revolving wheel, since these surrounding powers encompass and rotate. Wisdom here is an aspect of the Hyle. Study the lesson carefully and you will understand.
+This is discussed further in the lesson the Rebbe gave on the same Chanukah, on the verses, “And it came to pass at the end” (Genesis 41:1), and, “He will lead them with compassion” (Isaiah 49:10).⁶⁰ This lesson speaks of the superior below and the inferior above, as well as the fact that Chanukah is the dedication of the Temple. The “surrounding powers” discussed in this lesson are an aspect of the dreidel, the revolving wheel, since these surrounding powers encompass and rotate. Wisdom here is an aspect of the Hyle. Study the lesson carefully and you will understand.
 
 footnotes:
-⁶⁰ Likutey Moharan
+⁶⁰ Likutey Moharan II, 7. This lesson was also delivered on Shabbat Chanukah 5570/1809.
 
 
 ###### Sichot HaRan 40:29
@@ -2817,10 +2817,10 @@ Broken-heartedness involves the heart, while depression involves the spleen.
 וְעַצְבוּת שֶׁהוּא מֵהַטְּחוֹל, הִיא סִטְרָא אַחֲרָא וְהַקָּדוֹשׁ־בָּרוּךְ־הוּא שׂוֹנֵא אוֹתָהּ. אֲבָל לֵב נִשְׁבָּר הִיא חָבִיב לִפְנֵי הַשֵּׁם יִתְבָּרַךְ, כִּי לֵב נִשְׁבָּר יָקָר מְאֹד מְאֹד בְּעֵינָיו יִתְבָּרַךְ.
 
 
-Depression comes from the Other Side and is hated by God. But a broken heart is very dear and precious to God.⁶¹ #235, #236.
+Depression comes from the Other Side and is hated by God. But a broken heart is very dear and precious to God.⁶¹
 
 footnotes:
-⁶¹ Cf. Psalms 51:19; Tzaddik
+⁶¹ Cf. Psalms 51:19; Tzaddik #235, #236.
 
 
 ###### Sichot HaRan 41:4
@@ -2842,10 +2842,10 @@ It would be very good to be broken-hearted all day long. But for the average per
 עַל־כֵּן צְרִיכִין לְיַחֵד אֵיזֶה שָׁעָה בַּיּוֹם שֶׁיִּהְיֶה לוֹ לֵב נִשְׁבָּר, דְּהַיְנוּ לְהִתְבּוֹדֵד וּלְשַׁבֵּר לִבּוֹ לְפָנָיו יִתְבָּרַךְ (כַּמְבֹאָר בְּמָקוֹם אַחֵר), אֲבָל שְׁאָר כָּל הַיּוֹם כֻּלּוֹ יִהְיֶה רַק בְּשִׂמְחָה.
 
 
-You should therefore set aside some time each day and isolate yourself to express your broken-heartedness to God for a given time. But the rest of the day should be joyful.⁶² II, #24. See “*His Wisdom*” #43, #47, #231.
+You should therefore set aside some time each day and isolate yourself to express your broken-heartedness to God for a given time. But the rest of the day should be joyful.⁶²
 
 footnotes:
-⁶² Likutey Moharan
+⁶² Likutey Moharan II, #24. See “His Wisdom” #43, #47, #231.
 
 
 ###### Sichot HaRan 41:6
@@ -2906,10 +2906,10 @@ Depression can cause one to forget one’s name (cf. *Likutey Halakhot*, *Shalia
 וְאָמַר בְּדֶרֶךְ צַחוּת: שֶׁהַמֵּת כְּשֶׁשּׁוֹאֲלִין אוֹתוֹ שֶׁיֹּאמַר שְׁמוֹ, הוּא שׁוֹכֵחַ אֶת שְׁמוֹ, (כַּמּוּבָא). וְזֶה מֵחֲמַת שֶׁהַמֵּת הוּא בְּעַצְבוּת וּמָרָה שְׁחוֹרָה מְאֹד, עַל־כֵּן אֵינוֹ יוֹדֵעַ מִשְּׁמוֹ.
 
 
-The Rebbe once spoke in a light vein about the dead, who are asked their name by an angel and cannot remember it.⁶³ 2, cited in *Reishit Chokhmah* 1, 12:44; *Sefer HaGilgulim*, *Sod Chibut HaKever* (Vilna 5646), p. 73a. He said that the name is forgotten because of the dead person’s great sadness and depression.
+The Rebbe once spoke in a light vein about the dead, who are asked their name by an angel and cannot remember it.⁶³ He said that the name is forgotten because of the dead person’s great sadness and depression.
 
 footnotes:
-⁶³ Midrash Chibut HaKever
+⁶³ Midrash Chibut HaKever 2, cited in Reishit Chokhmah 1, 12:44; Sefer HaGilgulim, Sod Chibut HaKever (Vilna 5646), p. 73a.
 
 
 ###### Sichot HaRan 43:3
@@ -2942,10 +2942,10 @@ For deeds done against God’s will, set aside a time every day to isolate yours
 גַּם עַל־יְדֵי הַשִּׂמְחָה, יְכוֹלִין לְהַחֲיוֹת אָדָם אַחֵר.
 
 
-With happiness, you can give a person life.⁶⁴ #181). The discussion below ("*His Wisdom*” #141) was also said around this time, and this was also when the first manuscript of *Likutey Moharan* was bound.
+With happiness, you can give a person life.⁶⁴
 
 footnotes:
-⁶⁴ A similar discussion was spoken after Shavuot 5565/1805 (Tzaddik
+⁶⁴ A similar discussion was spoken after Shavuot 5565/1805 (Tzaddik #181). The discussion below ("His Wisdom” #141) was also said around this time, and this was also when the first manuscript of Likutey Moharan was bound.
 
 
 ###### Sichot HaRan 43:6
@@ -2981,11 +2981,11 @@ The Talmud teaches that two merrymakers were worthy of unusual merit merely beca
 בְּעִנְיַן הַשֵּׁם שֶׁל אָדָם: הַשֵּׁם הוּא דָּבָר גָּדוֹל מְאֹד. וְדִבֵּר הַרְבֵּה מִזֶּה. גַּם דִּבֵּר עִמָּנוּ מֵעִנְיַן הַפְּסוּקִים שֶׁנּוֹהֲגִין לוֹמַר קֹדֶם "יִהְיוּ לְרָצוֹן", הַמַּתְחִילִין וּמְסַיְּמִין בָּאוֹתִיּוֹת שֶׁל שְׁמוֹ.
 
 
-The Rebbe often spoke about the importance of names. He also discussed the biblical verses beginning and ending with the same letter as one’s name, which are customarily said before the line, “*Yehiyu leratzon*,”⁶⁵ at the end of the *Amidah*.⁶⁶, quoting *Shnei Luchot HaBrit*; also see *Rashi* on Micah 7:9).
+The Rebbe often spoke about the importance of names. He also discussed the biblical verses beginning and ending with the same letter as one’s name, which are customarily said before the line, “*Yehiyu leratzon*,”⁶⁵ at the end of the *Amidah*.⁶⁶
 
 footnotes:
 ⁶⁵ "May the words of my mouth and the meditation of my heart be acceptable …” (Psalms 19:15).
-⁶⁶ This connects with the previous discussion, since this verse is customarily said to prevent one from forgetting his name after death (see Siddur Rav Yaakov Emden
+⁶⁶ This connects with the previous discussion, since this verse is customarily said to prevent one from forgetting his name after death (see Siddur Rav Yaakov Emden, quoting Shnei Luchot HaBrit; also see Rashi on Micah 7:9).
 
 
 ###### Sichot HaRan 44:2
@@ -2996,10 +2996,10 @@ footnotes:
 וְאָמַר: שֶׁיּוֹדֵעַ לְבָאֵר כָּל הַשֵּׁמוֹת שֶׁל אוֹתָן שֶׁעָמְדוּ סְבִיבוֹ הֵיכָן הֵם רוֹמְזִים. וּבְיוֹתֵר מֵרַבִּי שִׁמְעוֹן (תלמידו ושמשו) דִּבֵּר הַרְבֵּה. שִׁמְעוֹן הִיא צֵרוּף: עָוֹ"ן מָ"שׁ, וְלֹא רָצָה לְבָאֵר בֵּאוּר הַדָּבָר, וְאָמַר שֶׁצֵּרוּף הַנַּ"ל זֶהוּ מַמָּשׁ כָּל עִנְיָנוֹ וּבְחִינָתוֹ שֶׁל רַבִּי שִׁמְעוֹן. (זֶה רַבִּי שִׁמְעוֹן, הָיָה אֶחָד מִתַּלְמִידָיו הַחֲשׁוּבִים).
 
 
-He once said that he could explain the mystical meaning of the names of all those standing around him And he spoke most about R' Shimon.⁶⁷ #2; *Avenehah Barzel* 37a, #51; “*His Wisdom*” #173). He said, “Take the letters *Shin*, *Mem*, *Ayin*, *Vav*, *Nun* (*ShiMON*), and rearrange them. You then have *AVoN MaSh* – away with sin” (Zechariah 3:9). The Rebbe would not discuss this further. R' Shimon was one of his favorite disciples, and the Rebbe said that this rearrangement literally described his essence.
+He once said that he could explain the mystical meaning of the names of all those standing around him And he spoke most about R' Shimon.⁶⁷ He said, “Take the letters *Shin*, *Mem*, *Ayin*, *Vav*, *Nun* (*ShiMON*), and rearrange them. You then have *AVoN MaSh* – away with sin” (Zechariah 3:9). The Rebbe would not discuss this further. R' Shimon was one of his favorite disciples, and the Rebbe said that this rearrangement literally described his essence.
 
 footnotes:
-⁶⁷ R' Shimon ben Ber, Rebbe Nachman's first follower. At the time of the Rebbe's marriage, shortly after his thirteenth birthday, R' Shimon became his disciple (see Tzaddik
+⁶⁷ R' Shimon ben Ber, Rebbe Nachman's first follower. At the time of the Rebbe's marriage, shortly after his thirteenth birthday, R' Shimon became his disciple (see Tzaddik #2; Avenehah Barzel 37a, #51; “His Wisdom” #173).
 
 
 ###### Sichot HaRan 44:3
@@ -3010,10 +3010,10 @@ footnotes:
 וְאָמַר, שֶׁאַל תִּטְעֶה 'אִם אֹמַר לְךָ הֵיכָן אַתָּה מְרֻמָּז, שֶׁגַּם אָדָם אַחֵר שֶׁשְּׁמוֹ כְּשִׁמְךָ אֲחִיזָתוֹ גַּם כֵּן שָׁם', אַל תֹּאמַר כֵּן.
 
 
-He also said, “Do not be led astray by questions of how a name can contain the secret of a person’s existence when so many people share the same name. Do not even refer to such things.”⁶⁸, p. 103, note 3). Cf. *Likutey Halakhot*, *Devarim HaNohagim BeSeudah*4:6.
+He also said, “Do not be led astray by questions of how a name can contain the secret of a person’s existence when so many people share the same name. Do not even refer to such things.”⁶⁸
 
 footnotes:
-⁶⁸ This was said to R' Shimon himself (Kokhavey Or
+⁶⁸ This was said to R' Shimon himself (Kokhavey Or, p. 103, note 3). Cf. Likutey Halakhot, Devarim HaNohagim BeSeudah 4:6.
 
 
 ###### Sichot HaRan 44:4
@@ -3256,10 +3256,10 @@ You may imagine that you are so far from God that you have no future reward. You
 וּכְעֵין מַה שֶּׁמְּסַפְּרִים בְּשֵׁם הַבַּעַל־שֵׁם־טוֹב זצ"ל, שֶׁפַּעַם אַחַת נָפַל בְּדַעְתּוֹ מְאֹד מְאֹד עַד שֶׁנִּדְמֶה לוֹ שֶׁבְּוַדַּאי לֹא יִהְיֶה לוֹ עוֹלָם הַבָּא ח"ו, וְלֹא הָיָה לוֹ בַּמֶּה לְהַחֲיוֹת אֶת עַצְמוֹ כְּלָל, וְאָמַר: "אֲנִי אוֹהֵב אֶת הַשֵּׁם יִתְבָּרַךְ בְּלֹא עוֹלָם הַבָּא".
 
 
-It is told that the Baal Shem Tov once became very dejected. He could find no inspiration and was sure he no longer merited the World to Come. He had absolutely nothing with which to revive himself. But then he said, “I love God – even without the reward of the World to Come.”⁶⁹, *Noam Megadim*).
+It is told that the Baal Shem Tov once became very dejected. He could find no inspiration and was sure he no longer merited the World to Come. He had absolutely nothing with which to revive himself. But then he said, “I love God – even without the reward of the World to Come.”⁶⁹
 
 footnotes:
-⁶⁹ This happened during his attempted pilgrimage to the Holy Land. A childless couple approached the Baal Shem Tov for a blessing for children and he promised them a son. His brashness in making this promise allowed Satan to prosecute him, and the latter succeeded in taking away the Baal Shem Tov’s portion in the World to Come. When the Baal Shem Tov found out, he exclaimed, “I love God – even without reward!” Recognizing his dilemma – the Baal Shem Tov serving God without reward would give him that much more power – Satan agreed to reinstate his portion in the World to Come (Haggadah
+⁶⁹ This happened during his attempted pilgrimage to the Holy Land. A childless couple approached the Baal Shem Tov for a blessing for children and he promised them a son. His brashness in making this promise allowed Satan to prosecute him, and the latter succeeded in taking away the Baal Shem Tov’s portion in the World to Come. When the Baal Shem Tov found out, he exclaimed, “I love God – even without reward!” Recognizing his dilemma – the Baal Shem Tov serving God without reward would give him that much more power – Satan agreed to reinstate his portion in the World to Come (Haggadah, Noam Megadim).
 
 
 ###### Sichot HaRan 48:8
@@ -3298,10 +3298,10 @@ The Talmud states, “If Hananiah, Mishael and Azariah would have been tortured,
 מֵעִנְיַן דּוֹקְטוֹרִים וּרְפוּאוֹת, הִרְבָּה לְדַבֵּר עִמָּנוּ מְאֹד, וְהָיָה מְגַנֶּה מְאֹד מְאֹד עִנְיָן רְפוּאוֹת וְדוֹקְטוֹרִים, וּמַזְהִיר מְאֹד מְאֹד לְכָל מִי שֶׁרוֹצֶה לָחוּס עַל חַיָּיו וְעַל חַיֵּי זַרְעוֹ וּבְנֵי בֵיתוֹ, שֶׁיִּתְרַחֵק עַצְמוֹ מְאֹד בְּתַכְלִית הָרִחוּק מִלַּעֲסֹק ח"ו בִּרְפוּאוֹת וְדוֹקְטוֹרִים. וַאֲפִלּוּ מִי שֶׁיֵּשׁ לוֹ חוֹלֶה בְּתוֹךְ בֵּיתוֹ, וַאֲפִלּוּ אִם הַחוֹלַאַת חָזָק ח"ו, רַחֲמָנָא לִצְלָן, אַף־עַל־פִּי־כֵן יַשְׁלִיךְ עַל ה' יְהָבוֹ וְיִשָּׁעֵן בֶּאֱלֹקָיו לְבַד, וְאַל יַעֲסֹק בִּרְפוּאוֹת וְדוֹקְטוֹרִים כְּלָל. אֲפִלּוּ בְּמָקוֹם שֶׁיֵּשׁ דּוֹקְטוֹרִים מֻפְלָגִים אַף־עַל־פִּי־כֵן אַל יִסְמֹךְ עֲלֵיהֶם וְאַל יִמְסֹר חַיָּיו בְּיָדָם, כִּי הֵם קְרוֹבִים לְמִיתָה יוֹתֵר מֵחַיִּים רַחֲמָנָא לִצְלָן.
 
 
-The Rebbe often spoke to us about physicians and medicine, denouncing them in the strongest terms.⁷⁰ #176). He advised us to avoid them, if we had pity on our own life and the lives of our families, even in the case of serious illness. We should cast our burden upon God (Psalms 55:23), and rely on Him alone (Isaiah 50:10). We should not place our life in the hands of even the most outstanding of the physicians, for they are closer to death than to life (*Shabbat* 129b).
+The Rebbe often spoke to us about physicians and medicine, denouncing them in the strongest terms.⁷⁰ He advised us to avoid them, if we had pity on our own life and the lives of our families, even in the case of serious illness. We should cast our burden upon God (Psalms 55:23), and rely on Him alone (Isaiah 50:10). We should not place our life in the hands of even the most outstanding of the physicians, for they are closer to death than to life (*Shabbat* 129b).
 
 footnotes:
-⁷⁰ Rebbe Nachman's polemic was directed primarily against the primitive medicine of Eastern Europe in his time. Yet even in our day, physicians cannot do everything, and ultimately a person must depend on God. The title of doctor does not make one a superman, and physicians still make mistakes. Controversial and experimental treatments are still used. Modern-day followers of Breslov avoid doctors except in serious cases, and then are careful to obtain only the best possible medical care (see Alim LeTerufah
+⁷⁰ Rebbe Nachman's polemic was directed primarily against the primitive medicine of Eastern Europe in his time. Yet even in our day, physicians cannot do everything, and ultimately a person must depend on God. The title of doctor does not make one a superman, and physicians still make mistakes. Controversial and experimental treatments are still used. Modern-day followers of Breslov avoid doctors except in serious cases, and then are careful to obtain only the best possible medical care (see Alim LeTerufah #176).
 
 
 ###### Sichot HaRan 50:2
@@ -3345,10 +3345,10 @@ The Rebbe spoke at great length, but it is impossible to record everything he sa
 וְסִפֵּר שֶׁכְּשֶׁהָיָה בִּקְהִלַּת־קֹדֶשׁ לֶמְבֶּרְג, שֶׁהוּא מְקוֹם קִבּוּץ דּוֹקְטוֹרִים גְּדוֹלִים, הֵעִיד לְפָנָיו דּוֹקְטוֹר גָּדוֹל בְּעַצְמוֹ: שֶׁטּוֹב לְהִתְרַחֵק מֵרְפוּאוֹת וְדוֹקְטוֹרִים בְּתַכְלִית הָרִחוּק. וְאָמַר שֶׁכְּבָר חָקְרוּ כָּל־כָּךְ בְּחָכְמַת הַדּוֹקְטוֹרְיָא עַד שֶׁעַכְשָׁו אֵינָם יוֹדְעִים כְּלָל וּכְלָל לֹא, כִּי מֵרִבּוּי חֲקִירָתָם כְּבָר רָאוּ שֶׁאִי אֶפְשָׁר לַחֲקֹר וּלְבָרֵר אֲמִתַּת הַדְּבָרִים עַל מְכוֹנָם.
 
 
-He told us that while he was in Lemberg,⁷¹ #64-81; *Yemey Moharnat* #26). To put matters in perspective, this was fifty-seven years before Pasteur's discovery of infectious disease and fifty-nine years before Lister's application of this discovery to the field of medicine. It was eleven years before the invention of the stethoscope. home to many great physicians, one of the physicians there told him to keep as far as possible from medicines and people in his profession. This physician said that research into medicine had shown that it is impossible fully undersatand its subject matter.
+He told us that while he was in Lemberg,⁷¹ home to many great physicians, one of the physicians there told him to keep as far as possible from medicines and people in his profession. This physician said that research into medicine had shown that it is impossible fully undersatand its subject matter.
 
 footnotes:
-⁷¹ The Rebbe was in Lemberg (Lvov) for his tuberculosis treatments between Cheshvan and Tamuz 5568 (November 1807 to June 1808) (Tzaddik
+⁷¹ The Rebbe was in Lemberg (Lvov) for his tuberculosis treatments between Cheshvan and Tamuz 5568 (November 1807 to June 1808) (Tzaddik #64-81; Yemey Moharnat #26). To put matters in perspective, this was fifty-seven years before Pasteur's discovery of infectious disease and fifty-nine years before Lister's application of this discovery to the field of medicine. It was eleven years before the invention of the stethoscope.
 
 
 ###### Sichot HaRan 50:6
@@ -3458,10 +3458,10 @@ The Rebbe once said in jest that the Angel of Death oversees the entire world an
 וּכְבָר מְבֹאָר קְצָת מֵעִנְיַן הַרְחָקַת רְפוּאוֹת בְּאֵיזֶה מְקוֹמוֹת בַּסְּפָרִים הַנִּדְפָּסִים כְּבָר, רַק שָׁם מְרֻמָּז הַדָּבָר קְצָת בְּרֶמֶז בְּעָלְמָא. אֲבָל הִרְבָּה לְדַבֵּר עִמָּנוּ מְאֹד בְּעִנְיָן זֶה לְהִתְרַחֵק מֵהֶם מְאֹד, יִהְיֶה אֵיךְ שֶׁיִּהְיֶה ח"ו, יִשָּׂא עֵינָיו לַשָּׁמַיִם וְיִשָּׁעֵן בַּה' לְבַד.
 
 
-Some of what the Rebbe said is alluded to in his published works.⁷² I, 27:7, 57:1, 268, 277; ibid., II, 1:9, 3, 5:1; *Tzaddik* #119; *Yemey Moharnat* #52; *Likutey Halakhot*, *Shabbat* 6:8; ibid., *Rosh Chodesh* 7:3; ibid., *Peru u-Revu* 3:34; *Alim LeTerufah* #3, #4, #54, #62, #176, #215, #302. But beyond this, the Rebbe often told us to avoid doctors. He said that no matter what happens, we should lift our eyes to Heaven and depend on God alone.
+Some of what the Rebbe said is alluded to in his published works.⁷² But beyond this, the Rebbe often told us to avoid doctors. He said that no matter what happens, we should lift our eyes to Heaven and depend on God alone.
 
 footnotes:
-⁷² Likutey Moharan
+⁷² Likutey Moharan I, 27:7, 57:1, 268, 277; ibid., II, 1:9, 3, 5:1; Tzaddik #119; Yemey Moharnat #52; Likutey Halakhot, Shabbat 6:8; ibid., Rosh Chodesh 7:3; ibid., Peru u-Revu 3:34; Alim LeTerufah #3, #4, #54, #62, #176, #215, #302.
 
 
 ###### Sichot HaRan 50:16
@@ -3472,12 +3472,12 @@ footnotes:
 וּמַה שֶּׁרַבֵּנוּ ז"ל, בְּעַצְמוֹ נָסַע לִקְהִלַּת־קֹדֶשׁ לֶמְבֶּרְג וְעָסַק שָׁם בִּרְפוּאוֹת, יֵשׁ בָּזֶה סוֹדוֹת וּדְבָרִים נִסְתָּרִים מְאֹד, כִּי לֹא הָיָה כַּוָּנָתוֹ כְּלָל בַּמֶּה שֶּׁנָּסַע לְשָׁם בִּשְׁבִיל הָרְפוּאוֹת, רַק בִּשְׁבִיל עִנְיָנִים אֲחֵרִים הַיְדוּעִים לוֹ. וּכְמוֹ שֶׁכָּל הַנְּסִיעוֹת שֶׁלּוֹ הָיוּ פְּלָאוֹת נִשְׂגָּבוֹת וְנֶעֱלָמוֹת מְאֹד, כְּמוֹ הַנְּסִיעָה לְקַאמִינִיץ וּלְנָאוְורִיטְשׁ וּלְשַׁארִיגְרַאד וְכַיּוֹצֵא בָּהֶם הַמֻּזְכָּרִים קְצָת בִּדְבָרֵינוּ, כִּי הָיָה לוֹ בָּזֶה סוֹדוֹת נוֹרָאוֹת מְאֹד הַנֶּעֱלָמוֹת מֵעֵין כָּל חַי.
 
 
-The Rebbe himself traveled to Lemberg and accepted medical treatment, but this involved deep mysteries. It was not for remedies that he made this trip, but for mystical reasons known only to him. His intentions were as hidden and mysterious as they were on his journeys to Kaminetz,⁷³ #26-28. Novoritch⁷⁴ #15; see *Tzaddik*, Section III; *Yemey Moharnat* #17-24). and Sharograd.⁷⁵ #18; *Yemey Moharnat* #6). It was after this trip that the Rebbe revealed the secret of the Ten Psalms (see “*His Wisdom*” #141). All the Rebbe’s travels involved awesome mysteries, hidden from all human eyes.
+The Rebbe himself traveled to Lemberg and accepted medical treatment, but this involved deep mysteries. It was not for remedies that he made this trip, but for mystical reasons known only to him. His intentions were as hidden and mysterious as they were on his journeys to Kaminetz,⁷³ Novoritch⁷⁴ and Sharograd.⁷⁵ All the Rebbe’s travels involved awesome mysteries, hidden from all human eyes.
 
 footnotes:
-⁷³ Pilgrimage #1, Tzaddik
-⁷⁴ Around Purim 5567 (March 1807). Tzaddik
-⁷⁵ Between Pesach and Shavuot 5565 (April 1805) (Tzaddik
+⁷³ Pilgrimage #1, Tzaddik #26-28.
+⁷⁴ Around Purim 5567 (March 1807). Tzaddik #15; see Tzaddik, Section III; Yemey Moharnat #17-24).
+⁷⁵ Between Pesach and Shavuot 5565 (April 1805) (Tzaddik #18; Yemey Moharnat #6). It was after this trip that the Rebbe revealed the secret of the Ten Psalms (see “His Wisdom” #141).
 
 
 ###### Sichot HaRan 50:17
@@ -3488,10 +3488,10 @@ footnotes:
 וּכְמוֹ שֶׁפַּעַם אֶחָד כְּשֶׁבָּא מֵהַדֶּרֶךְ, מֵהַדְּרָכִים הַנִּזְכָּרִים לְעֵיל, סִפֵּר אֵיזֶה מַעֲשֶׂה נוֹרָאָה הַמְבֹאָר בְּ"סִפּוּרֵי מַעֲשִׂיּוֹת", וְאָמַר: שֶׁזֹּאת הַמַּעֲשֶׂה מְבָאֶרֶת עִנְיַן הַנְּסִיעָה שֶׁלּוֹ. וּבֶאֱמֶת הַדָּבָר סָתוּם וְחָתוּם מְאֹד, כִּי מִי יוּכַל לַעֲמֹד בְּסוֹד הַמַּעֲשִׂיּוֹת שֶׁסִּפֵּר, אוֹ בְּסוֹד הַנְּסִיעוֹת וְהַהַנְהָגוֹת הַנִּפְלָאוֹת וְהַנֶּעֱלָמוֹת שֶׁלּוֹ?, וּכְמוֹ כֵן הָיְתָה בַּנְּסִיעָה שֶׁלּוֹ לִקְהִלַּת־קֹדֶשׁ לֶמְבֶּרְג.
 
 
-Upon returning from one journey, he told one of the wondrous stories brought in his *Sipurey Ma'asiot*.⁷⁶ #7. This was told after the Rebbe's return from Novoritch (*Tzaddik* #57, *#*59; *Yemey Moharnat* #24). He said that it explained the reason for his trip, but the meaning of the story itself is very cryptic. Who can fathom the depth of his tales or unravel the mystery of his travels? Everything the Rebbe did involved impalpable secrets. The same is true of his journey to Lemberg.
+Upon returning from one journey, he told one of the wondrous stories brought in his *Sipurey Ma'asiot*.⁷⁶ He said that it explained the reason for his trip, but the meaning of the story itself is very cryptic. Who can fathom the depth of his tales or unravel the mystery of his travels? Everything the Rebbe did involved impalpable secrets. The same is true of his journey to Lemberg.
 
 footnotes:
-⁷⁶ "The Spider and the Fly,” Rabbi Nachman’s Stories
+⁷⁶ "The Spider and the Fly,” Rabbi Nachman’s Stories #7. This was told after the Rebbe's return from Novoritch (Tzaddik #57, #59; Yemey Moharnat #24).
 
 
 ###### Sichot HaRan 50:18
@@ -3502,10 +3502,10 @@ footnotes:
 וּמֵאַחַר שֶׁבָּא לְשָׁם הָיָה מֻכְרָח מִן הַשָּׁמַיִם לַעֲסֹק בִּרְפוּאוֹת מִטְּעָמִים וְסוֹדוֹת הַיְדוּעִים לוֹ.
 
 
-Once he was there, he was compelled from on High to accept medicines, for reasons known only to him.⁷⁷ #78; *Avenehah Barzel*, p. 27, #21.
+Once he was there, he was compelled from on High to accept medicines, for reasons known only to him.⁷⁷
 
 footnotes:
-⁷⁷ Cf. Tzaddik
+⁷⁷ Cf. Tzaddik #78; Avenehah Barzel, p. 27, #21.
 
 
 ###### Sichot HaRan 50:19
@@ -3530,10 +3530,10 @@ But when the Rebbe returned from Lemberg, he spoke all the more strongly against
 הָעוֹלָם הַזֶּה אֵינוֹ כְּלוּם רַק לִמְשֹׁךְ אֶל הַתַּכְלִית הַנִּצְחִי.
 
 
-This world has no purpose except as a place in which one can draw oneself toward the eternal goal.⁷⁸ #185; *Parparaot LeChokhmah* II, 4:6. The lesson brought in *Likutey Moharan* II, 4 was said the following night.
+This world has no purpose except as a place in which one can draw oneself toward the eternal goal.⁷⁸
 
 footnotes:
-⁷⁸ The first part of this conversation was said on a Saturday night, the eve of Shavuot, 5569 (May 21, 1809). Tzaddik
+⁷⁸ The first part of this conversation was said on a Saturday night, the eve of Shavuot, 5569 (May 21, 1809). Tzaddik #185; Parparaot LeChokhmah II, 4:6. The lesson brought in Likutey Moharan II, 4 was said the following night.
 
 
 ###### Sichot HaRan 51:2
@@ -3665,10 +3665,10 @@ Sophistication is nothing. Only simplicity and genuineness have value. It is for
 גַּם אֵין טוֹב לִהְיוֹת זָקֵן. הֵן חָסִיד זָקֵן, וְהֵן צַדִּיק זָקֵן, זָקֵן אֵין טוֹב.
 
 
-It is not good to be ‘old’,⁷⁹ #210, #255, #276, #350. Cf. *Likutey Moharan* I, 242. whether an ‘old’ chasid or an ‘old’ tzaddik.
+It is not good to be ‘old’,⁷⁹ whether an ‘old’ chasid or an ‘old’ tzaddik.
 
 footnotes:
-⁷⁹ Alim LeTerufah
+⁷⁹ Alim LeTerufah #210, #255, #276, #350. Cf. Likutey Moharan I, 242.
 
 
 ###### Sichot HaRan 51:14
@@ -3844,10 +3844,10 @@ One grain of intelligence can overcome the world and all its temptations.
 וּבְכָל מָקוֹם שֶׁהוּא, יְכוֹלִין לִהְיוֹת סְמוּכִין לַשֵּׁם יִתְבָּרַךְ. וְעַיֵּן בְּמָקוֹם אַחֵר מִזֶּה, שֶׁגַּם בִּשְׁאוֹל תַּחְתִּיּוֹת ח"ו יְכוֹלִין לְהִתְקָרֵב אֵלָיו יִתְבָּרַךְ וּלְעָבְדוֹ יִתְבָּרַךְ בֶּאֱמֶת.
 
 
-Wherever you are, you can be near to God. You can approach God and truly serve Him, even in the deepest pit of hell.⁸⁰, I, 6:4; *ibid*. 282. See “*His Wisdom*” #302.
+Wherever you are, you can be near to God. You can approach God and truly serve Him, even in the deepest pit of hell.⁸⁰
 
 footnotes:
-⁸⁰ Ibid.
+⁸⁰ Ibid., I, 6:4; ibid. 282. See “His Wisdom” #302.
 
 
 ###### Sichot HaRan 51:30
@@ -3858,10 +3858,10 @@ footnotes:
 עָנָה וְאָמַר: אוֹ שֶׁצְּרִיכִין לָזֶה רַחֲמָנוּת מֵהַשֵּׁם יִתְבָּרַךְ, אוֹ יְגִיעוֹת וַעֲבוֹדוֹת, אוֹ שֶׁצְּרִיכִין שְׁנֵיהֶם, שֶׁיִּהְיֶה לוֹ יְגִיעוֹת גְּדוֹלוֹת בַּעֲבוֹדַת ה' וְגַם רַחֲמָנוּת מֵאִתּוֹ יִתְבָּרַךְ, קֹדֶם שֶׁזּוֹכִין שֶׁיַּעַמְדוּ וְיִשְׁקְטוּ שִׁמְרֵי הַמֹּחַ לְמַטָּה עַד שֶׁלֹּא יִרְצֶה שׁוּם דָּבָר בָּעוֹלָם, וְיִהְיֶה הַכֹּל שָׁוֶה אֶצְלוֹ.
 
 
-The Rebbe commented that one needs tremendous effort or God’s help,⁸¹ #185. but sometimes both, before the impurities in the mind are cleansed. When you do this, you will not want anything in this world. Everything will be the same to you.
+The Rebbe commented that one needs tremendous effort or God’s help,⁸¹ but sometimes both, before the impurities in the mind are cleansed. When you do this, you will not want anything in this world. Everything will be the same to you.
 
 footnotes:
-⁸¹ This was said during the summer of 5569 (1809), Tzaddik
+⁸¹ This was said during the summer of 5569 (1809), Tzaddik #185.
 
 
 ###### Sichot HaRan 51:31
@@ -4010,10 +4010,10 @@ The life of a person without faith is no real life. When evil befalls him and he
 אֲבָל עַל־יְדֵי אֱמוּנָה מַה טּוֹב וְיָפֶה הַחִיּוּת שֶׁלּוֹ כַּנַּ"ל.
 
 
-But if you have faith, your life is good and pleasant.⁸²” #308; *Likutey Halakhot*, *Nezikin* 4:20.
+But if you have faith, your life is good and pleasant.⁸²
 
 footnotes:
-⁸² See “His Wisdom
+⁸² See “His Wisdom” #308; Likutey Halakhot, Nezikin 4:20.
 
 
 
@@ -4038,10 +4038,10 @@ God does not do the same thing twice.
 כִּי אֲפִלּוּ גִּלְגּוּלִים אֵין זֹאת הַנְּשָׁמָה נִתְגַּלְגֶּלֶת פַּעַם שְׁנִיָּה כְּמוֹת שֶׁהִיא, רַק זֹאת הַנֶּפֶשׁ עִם זֶה הָרוּחַ וְכַיּוֹצֵא בָּזֶה, כַּיָּדוּעַ. נִמְצָא שֶׁעַכְשָׁו כְּשֶׁזֶּה הַנֶּפֶשׁ מִתְקַבֵּץ עִם רוּחַ אַחֵר וְכַיּוֹצֵא בָּזֶה, שׁוּב אֵין זֶה מַה שֶּׁהָיָה קֹדֶם, כִּי אֵין הַשֵּׁם יִתְבָּרַךְ עוֹשֶׂה שְׁנֵי פְּעָמִים דָּבָר אֶחָד:
 
 
-Even when a soul is reincarnated, it is not completely the same. The soul has a level of *nefesh* and a level of *ruach*, and the two are never brought back in the same combination.⁸³ 2, *Sefer HaGilgulim* 9; *Likutey Halakhot*, *Gittin*3:15; ibid., *Perikah u-Tinah* 4:23; *Kochavey Or*, p. 101, note 1. This implies that things must constantly improve (*Sichot VeSipurim*, p. 121, #33, #36). See “*His Wisdom*” #308. A *nefesh* may be reincarnated, but always with a different *ruach*. The complete soul is not the same, for God does not do the same thing twice.
+Even when a soul is reincarnated, it is not completely the same. The soul has a level of *nefesh* and a level of *ruach*, and the two are never brought back in the same combination.⁸³ A *nefesh* may be reincarnated, but always with a different *ruach*. The complete soul is not the same, for God does not do the same thing twice.
 
 footnotes:
-⁸³ Sha'ar HaGilgulim
+⁸³ Sha'ar HaGilgulim 2, Sefer HaGilgulim 9; Likutey Halakhot, Gittin 3:15; ibid., Perikah u-Tinah 4:23; Kochavey Or, p. 101, note 1. This implies that things must constantly improve (Sichot VeSipurim, p. 121, #33, #36). See “His Wisdom” #308.
 
 
 
@@ -4066,10 +4066,10 @@ The Rebbe once spoke of the good one earns in the World to Come through serving 
 אַךְ אִי אֶפְשָׁר לְהוֹדִיעַ יוֹתֵר לִבְנֵי אָדָם כִּי־אִם כְּשֶׁמְּכַנִּין אוֹתוֹ בְּשֵׁם 'טוֹב, אֲבָל בֶּאֱמֶת' וְכוּ' "עַיִן לֹא רָאֲתָה" וְכוּ'.
 
 
-The most we can say of the World to Come is that it is good, but really it is so much greater and “No eye has seen it, other than God.”⁸⁴ *HaAretz*, p. 103.
+The most we can say of the World to Come is that it is good, but really it is so much greater and “No eye has seen it, other than God.”⁸⁴
 
 footnotes:
-⁸⁴ Isaiah 64:3. See Zimrat
+⁸⁴ Isaiah 64:3. See Zimrat HaAretz, p. 103.
 
 
 
@@ -4177,10 +4177,10 @@ When you want to come up with new ideas in the Torah, you must concentrate on on
 יֵשׁ דָּבָר שֶׁפּוֹרֵחַ בַּמַּחֲשָׁבָה, כְּמוֹ זְרִיקָה. וְאַחַר־כָּךְ פּוֹרֵחַ מֵהַמַּחֲשָׁבָה, וְצָרִיךְ שֶׁיִּהְיֶה לָזֶה בְּרִיָּה וְאִישׁ חַיִל כַּנַּ"ל, לִרְדֹּף וְלָרוּץ אַחֲרֶיהָ לְהַשִּׂיגָהּ.
 
 
-Sometimes a thought flashes through your mind and then it escapes. You must be a man of valor, pursuing it until it is recaptured.⁸⁵. The lesson delivered on that Shabbat is cited in *Likutey Moharan* I, 192. Assuming that the lessons follow some chronological order, the year can be given as 5565/1805. The exact date of *Shabbat Shirah* was 12 Shevat 5565 (January 12, 1805).
+Sometimes a thought flashes through your mind and then it escapes. You must be a man of valor, pursuing it until it is recaptured.⁸⁵
 
 footnotes:
-⁸⁵ This was said on the coach on the way to Tcherin for Shabbat Shirah
+⁸⁵ This was said on the coach on the way to Tcherin for Shabbat Shirah. The lesson delivered on that Shabbat is cited in Likutey Moharan I, 192. Assuming that the lessons follow some chronological order, the year can be given as 5565/1805. The exact date of Shabbat Shirah was 12 Shevat 5565 (January 12, 1805).
 
 
 
@@ -4211,10 +4211,10 @@ footnotes:
 שִׂיחָתוֹ הַקָּדוֹשׁה שֶׁל רַבֵּנוּ ז"ל, בְּעֵת שֶׁאֵרַע מַעֲשֶׂה בִּקְהִלַּת־קֹדֶשׁ בְּרֶסְלֶב שֶׁנִּזּוֹקָה יַלְדָּה אַחַת בְּבַיִת שֶׁחָפְרוּ בּוֹ וְעָשׂוּ בּוֹ בִּנְיָנִים חֲדָשִׁים. גַּם כַּמָּה נְפָשׁוֹת הָיוּ בְּסַכָּנָה גְּדוֹלָה. אָז שָׁמַעְתִּי מִפִּיו הַקָּדוֹשׁ עִנְיָן זֶה:
 
 
-A young girl was once injured in an excavation where they were building new houses in Breslov.⁸⁷ #185). Several other people were also endangered. The Rebbe then had a long discussion with us regarding building. Following are his words:
+A young girl was once injured in an excavation where they were building new houses in Breslov.⁸⁷ Several other people were also endangered. The Rebbe then had a long discussion with us regarding building. Following are his words:
 
 footnotes:
-⁸⁷ This occurred during the winter of 5570/1810 (Tzaddik
+⁸⁷ This occurred during the winter of 5570/1810 (Tzaddik #185).
 
 
 ###### Sichot HaRan 60:2
@@ -4258,10 +4258,10 @@ The Talmud teaches, “Whoever engages in building becomes poor” (*Yebamot* 63
 מִתְמַסְכֵּן' הוּא לְשׁוֹן עֲנִיּוּת וְגַם הוּא לְשׁוֹן סַכָּנָה.
 
 
-The Hebrew word *mitmaSKeN* (becomes poor) comes from the word *miSKeN* (poor man). It also shares the same root as *SaKaNah* (danger). A person involved in building is subject to both poverty and danger.⁸⁸ I, 206; *Likutey Halakhot*, *Mezuzah* 3:4; *Tzaddik* #182-183.
+The Hebrew word *mitmaSKeN* (becomes poor) comes from the word *miSKeN* (poor man). It also shares the same root as *SaKaNah* (danger). A person involved in building is subject to both poverty and danger.⁸⁸
 
 footnotes:
-⁸⁸ Cf. Likutey Moharan
+⁸⁸ Cf. Likutey Moharan I, 206; Likutey Halakhot, Mezuzah 3:4; Tzaddik #182-183.
 
 
 ###### Sichot HaRan 60:6
@@ -4283,10 +4283,10 @@ It is written, “They built storage cities (*arei miskenot*) for Pharaoh” (Ex
 וְהָעִקָּר הוּא הַנָּחַת הַיְסוֹד (שֶׁקּוֹרִין זַאקְלַאשְׁטְשִׁינָא) וְצָרִיךְ לֵידַע בְּאֵיזֶה זְמַן לְהַנִּיחַ הַיְסוֹד, וּמֵאֵיזֶה עֵץ לְהַנִּיחַ, כִּי יֵשׁ עֵצִים שֶׁאֵינָם רְאוּיִים לִהְיוֹת יְסוֹד, אַךְ אִי אֶפְשָׁר לֵידַע כָּל זֹאת.
 
 
-The most important thing is laying the foundation. It must be at the correct time [and place] and made of the correct type of wood.⁸⁹ #20, #51. Not all types of wood can provide a true foundation. But it is not possible to know all this.
+The most important thing is laying the foundation. It must be at the correct time [and place] and made of the correct type of wood.⁸⁹ Not all types of wood can provide a true foundation. But it is not possible to know all this.
 
 footnotes:
-⁸⁹ In Rebbe Nachman's day, buildings had wooden foundations. See Alim LeTerufah
+⁸⁹ In Rebbe Nachman's day, buildings had wooden foundations. See Alim LeTerufah #20, #51.
 
 
 ###### Sichot HaRan 60:8
@@ -4418,11 +4418,11 @@ If some things were revealed, each succeeding generation would add on to them an
 וּכְמוֹ שֶׁמּוּבָא בְּעִנְיַן עָרְלָה (בְּוַיִּקְרָא י"ט). כִּי אִיתָא בַּזֹּהַר: שֶׁבְּאוֹתָן הַשָּׁלֹשׁ שָׁנִים שׁוֹרָה קְלִפָּה עַל הָאִילָן, וּבַדּוֹרוֹת הָרִאשׁוֹנִים טָעוּ בָּזֶה עַד שֶׁהָיָה לָהֶם עֲבוֹדָה זָרָה בָּזֶה בִּתְחִלַּת נְטִיעַת הָאִילָן דַּוְקָא בָּעֵת שֶׁשּׁוֹרָה הַקְּלִפָּה הַנַּ"ל.
 
 
-It is written, “When you enter your land and plant any tree … three years shall its fruit be forbidden to you” (Leviticus 19:23). The *Zohar* teaches that the evil forces of *kelipah*⁹⁰ or husk is the evil surrounding the good kernel (cf. *Sefer HaYashar* 1). dwell in trees during these first three years.⁹¹ II, 244b. Cf. *Etz Chaim*, *Sha'ar HaNesirah* 3; *Likutey Moharan* I, 82. Earlier generations misunderstood this and thought that they were obliged to worship a tree during the three years that it was under the influence of the *kelipah*.
+It is written, “When you enter your land and plant any tree … three years shall its fruit be forbidden to you” (Leviticus 19:23). The *Zohar* teaches that the evil forces of *kelipah*⁹⁰ dwell in trees during these first three years.⁹¹ Earlier generations misunderstood this and thought that they were obliged to worship a tree during the three years that it was under the influence of the *kelipah*.
 
 footnotes:
-⁹⁰ According to Kabbalah, the kelipah
-⁹¹ Zohar
+⁹⁰ According to Kabbalah, the kelipah or husk is the evil surrounding the good kernel (cf. Sefer HaYashar 1).
+⁹¹ Zohar II, 244b. Cf. Etz Chaim, Sha'ar HaNesirah 3; Likutey Moharan I, 82.
 
 
 ###### Sichot HaRan 60:20
@@ -4458,11 +4458,11 @@ For this reason, many such things may not be revealed.
 עִנְיַן "הָדְרֵי בִּי" [חוזר בי] הַנֶּאֱמַר בַּגְּמָרָא, זֶה הָיָה בְּחִינַת תְּשׁוּבָה, שֶׁשָּׁב בִּתְשׁוּבָה עַל שֶׁפָּגַם בַּתּוֹרָה, לוֹמַר שֶׁלֹּא כָּעִנְיָן וְכָרָאוּי. וְתֵכֶף וּמִיָּד שֶׁהִקְשָׁה אוֹתוֹ חֲבֵרוֹ הֵבִין מִיָּד שֶׁפָּגַם וְשָׁב בִּתְשׁוּבָה מִיָּד.
 
 
-We frequently find the expression, “*Hadri Bi*” ("I reversed myself"), in the Talmud when a Rabbi reverses his opinion.⁹² 52a, 64a; *Pesachim* 39a; *Bava Kama* 19a, 97a; *Bava Metzia* 65a. [However, the expression implies that he reversed himself rather than his opinion.]
+We frequently find the expression, “*Hadri Bi*” ("I reversed myself"), in the Talmud when a Rabbi reverses his opinion.⁹² [However, the expression implies that he reversed himself rather than his opinion.]
 When the Talmud says, “*Hadri Bi*,” it is speaking of repentance. The Sage had interpreted the Torah incorrectly and was now repenting for it. As soon as he was questioned about this, he became aware of his error. He knew that it caused a blemish in the Torah for which he must repent.
 
 footnotes:
-⁹² Eruvin
+⁹² Eruvin 52a, 64a; Pesachim 39a; Bava Kama 19a, 97a; Bava Metzia 65a.
 
 
 ###### Sichot HaRan 61:2
@@ -4509,10 +4509,10 @@ Thus the Talmud says, “*Hadri Bi*” (literally, “I reversed in me”). For 
 דַּע, שֶׁיֵּשׁ בִּבְנֵי אָדָם סְגֻלּוֹת גְּדוֹלוֹת, כִּי יְכוֹלִין לִפְעֹל עַל־יְדֵי מַחֲשַׁבְתָּם מַה שֶּׁהֵם חוֹשְׁבִים. וַאֲפִלּוּ הַיַּקְרוּת ח"ו, הוּא בָּא מִמַּחְשְׁבוֹת בְּנֵי אָדָם.
 
 
-Human thought has tremendous potential. Thought can bring about many things, even inflation.⁹³” #186.
+Human thought has tremendous potential. Thought can bring about many things, even inflation.⁹³
 
 footnotes:
-⁹³ This may refer to the inflation mentioned below in “His Wisdom
+⁹³ This may refer to the inflation mentioned below in “His Wisdom” #186.
 
 
 ###### Sichot HaRan 62:2
@@ -4545,10 +4545,10 @@ To accomplish this, the concentrated thought must spell out every step of the de
 אֲבָל כְּשֶׁחוֹשֵׁב בְּדֶרֶךְ כְּלָל, הוּא בְּחִינַת גָּלְמֵי כֵּלִים (כֵּלִים י"ב־ו חֻלִּין כה.), וְיָכוֹל לִטְעוֹת כְּמוֹ שֶׁטָּעָה נְבָט שֶׁרָאָה אֵשׁ יוֹצֵא כוּ' (סַנְהֶדְרִין קא:)
 
 
-However a diffused, generalized thought is like an incomplete vessel (*Keilim* 12:6; *Chulin* 25a). Such an incomplete mental vessel can lead one to error. This is what happened to Nebat, who saw fire emerging from his member and thought that he would be king.⁹⁴ 101b. This error led him to rebel against King David; Nebat being identified with Sheba, son of Bichri, in II Samuel 20. It was actually his son, Jeroboam, who became king.
+However a diffused, generalized thought is like an incomplete vessel (*Keilim* 12:6; *Chulin* 25a). Such an incomplete mental vessel can lead one to error. This is what happened to Nebat, who saw fire emerging from his member and thought that he would be king.⁹⁴
 
 footnotes:
-⁹⁴ Sanhedrin
+⁹⁴ Sanhedrin 101b. This error led him to rebel against King David; Nebat being identified with Sheba, son of Bichri, in II Samuel 20. It was actually his son, Jeroboam, who became king.
 
 
 ###### Sichot HaRan 62:5
@@ -4570,10 +4570,10 @@ You can also make use of this in your studies. You can focus on something so str
 וּבִלְבַד שֶׁתִּהְיֶה הַמַּחֲשָׁבָה תַּקִּיפָה וַאֲחוּזָה מְאֹד בָּזֶה כַּנַּ"ל, דְּהַיְנוּ לְמָשָׁל שֶׁיַּחֲשֹׁב בְּמַחֲשַׁבְתּוֹ שֶׁיִּזְכֶּה לִלְמֹד וְלִגְמֹר כָּל הָאַרְבָּעָה פּוֹסְקִים כֻּלָּם עִם כָּל הַפֵּרוּשִׁים הַגְּדוֹלִים. וְיַחֲשֹׁב וִיצַיֵּר בְּדַעְתּוֹ בְּאֵיזֶה אֹפֶן יִלְמַד אוֹתָם וּבְכַמָּה זְמַן, כְּגוֹן לְמָשָׁל שֶׁיִּזְכֶּה לִלְמֹד חֲמִשָּׁה דַּפִּין בְּיוֹם אֶחָד עַד שֶׁיִּזְכֶּה לִגְמֹר כֻּלָּם בְּשָׁנָה אַחַת. וְיַכְנִיס מַחֲשַׁבְתּוֹ בָּזֶה הֵיטֵב הֵיטֵב בְּתֹקֶף גָּדוֹל מְאֹד עַד שֶׁתִּהְיֶה הַמַּחֲשָׁבָה תַּקִּיפָה וַאֲחוּזָה בָּזֶה מְאֹד.
 
 
-For example, you can concentrate on completing the four sections of the *Shulchan Arukh*. You can calculate that if you study five pages each day, you will finish all four sections in a single year.⁹⁵ #435). Picture in your mind exactly how you will go about this course of study. Concentrate so strongly that you are completely focused on this thought. If your desire is strong and your concentration intense enough, you can suceed.
+For example, you can concentrate on completing the four sections of the *Shulchan Arukh*. You can calculate that if you study five pages each day, you will finish all four sections in a single year.⁹⁵ Picture in your mind exactly how you will go about this course of study. Concentrate so strongly that you are completely focused on this thought. If your desire is strong and your concentration intense enough, you can suceed.
 
 footnotes:
-⁹⁵ Reb Noson actually did this (see Tzaddik
+⁹⁵ Reb Noson actually did this (see Tzaddik #435).
 
 
 ###### Sichot HaRan 62:7
@@ -4584,12 +4584,12 @@ footnotes:
 (וְכַיּוֹצֵא בָּזֶה בִּשְׁאָר לִמּוּדֵי הַתּוֹרָה הַקְּדוֹשָׁה כְּגוֹן שַׁ"ס עִם הָרִי"ף וְהָרֹא"שׁ וְטוּרִים וְכוּ' וְתַנַ"ךְ וְכַיּוֹצֵא) וְיִכְסֹף וְיִשְׁתּוֹקֵק וְיַחֲשֹׁב בָּזֶה הַרְבֵּה בְּתֹקֶף גָּדוֹל אֲזַי יִזְכֶּה שֶׁיִהְיֶה כֵּן.
 
 
-The same tactics can also be applied to other studies such as the Bible, the Talmud with its major commentaries, the *Rif*⁹⁶ (1013-1103), the first major codifier of the Talmud.. and the *Rosh*,⁹⁷ or Asher (1250-1327), another major Talmudic codifier. as well as the *Arba'ah Turim*.⁹⁸, written by Rabbi Jacob ben Asher (1270-1343), son of the *Rosh*.
+The same tactics can also be applied to other studies such as the Bible, the Talmud with its major commentaries, the *Rif*⁹⁶ and the *Rosh*,⁹⁷ as well as the *Arba'ah Turim*.⁹⁸
 
 footnotes:
-⁹⁶ Acronym for Rabbi Isaac al-Fasi
-⁹⁷ Acronym for Rabbi OSHer
-⁹⁸ "Four Rows,” a halakhic code predating the Shulchan Arukh
+⁹⁶ Acronym for Rabbi Isaac al-Fasi (1013-1103), the first major codifier of the Talmud..
+⁹⁷ Acronym for Rabbi OSHer or Asher (1250-1327), another major Talmudic codifier.
+⁹⁸ "Four Rows,” a halakhic code predating the Shulchan Arukh, written by Rabbi Jacob ben Asher (1270-1343), son of the Rosh.
 
 
 ###### Sichot HaRan 62:8
@@ -4796,10 +4796,10 @@ Joy can protect your children from death (cf. *She’arit Yisrael* #114).
 כִּי הַקְּלִפָּה הָעוֹשֶׂקֶת אוֹתָם ח"ו, נִקְרֵאת "לִילִית" וְהַשִּׂמְחָה הוּא הַהֶפֶךְ מִמֶּנָּה.
 
 
-The evil force that destroys children is called *Lilith* (*Zohar* I, 14b). Joy is the antithesis of Lilith (ibid., III, 227b).⁹⁹comes from the root *LaILah* (night) and is associated with dark moods and depression.
+The evil force that destroys children is called *Lilith* (*Zohar* I, 14b). Joy is the antithesis of Lilith (ibid., III, 227b).⁹⁹
 
 footnotes:
-⁹⁹ LILith
+⁹⁹ LILith comes from the root LaILah (night) and is associated with dark moods and depression.
 
 
 
@@ -4813,10 +4813,10 @@ footnotes:
 הִזְהִיר מְאֹד כַּמָּה פְּעָמִים לְהִתְפַּלֵּל בְּכֹחַ גָּדוֹל, לְהַכְנִיס כָּל כֹּחוֹ בְּדִבּוּרֵי הַתְּפִלָּה (וְכַמְבֹאָר מִזֶּה בִּסְפָרָיו הַקְּדוֹשִׁים בְּכַמָּה מְקוֹמוֹת).
 
 
-The Rebbe constantly spoke to us about praying with devotion, telling us to put all our energy into the words of our prayers.¹⁰⁰” #74, #75, #121, #293; *Likutey Moharan* I, 48; ibid., II, 84.
+The Rebbe constantly spoke to us about praying with devotion, telling us to put all our energy into the words of our prayers.¹⁰⁰
 
 footnotes:
-¹⁰⁰ See “His Wisdom
+¹⁰⁰ See “His Wisdom” #74, #75, #121, #293; Likutey Moharan I, 48; ibid., II, 84.
 
 
 ###### Sichot HaRan 66:2
@@ -4943,10 +4943,10 @@ Have pity on yourself and beg God to help you find Him.
 וְיִשְׁתַּדֵּל לְהַמְצִיא לוֹ טְעָנוֹת וּבַקָּשׁוֹת עַל זֶה. וְעִנְיַן שִׂיחָה זוֹ יִהְיֶה בִּלְשׁוֹן שֶׁמְּדַבְּרִים בּוֹ [אַשְׁכְּנַז, שפת אם] (וּכְבָר מְבֹאָר זֹאת בַּסְּפָרִים הַנִּדְפָּסִים).
 
 
-Use whatever language you speak best and argue with God, petitioning Him in every way. All these thoughts are brought in the Rebbe’s published works,¹⁰¹” #10; “*His Wisdom*” #7, #117, #229, #234; *Tzaddik* #436-443; *Likutey Moharan* I, 108, 156, 259; ibid., II, 25, 93, 95-101. The entire book, *Hishtafkhut HaNefesh* (published in English as *Outpouring of the Soul* by Breslov Research Institute), deals with this topic. but beyond this, he would frequently discuss this most important concept.
+Use whatever language you speak best and argue with God, petitioning Him in every way. All these thoughts are brought in the Rebbe’s published works,¹⁰¹ but beyond this, he would frequently discuss this most important concept.
 
 footnotes:
-¹⁰¹ See “His Praises
+¹⁰¹ See “His Praises” #10; “His Wisdom” #7, #117, #229, #234; Tzaddik #436-443; Likutey Moharan I, 108, 156, 259; ibid., II, 25, 93, 95-101. The entire book, Hishtafkhut HaNefesh (published in English as Outpouring of the Soul by Breslov Research Institute), deals with this topic.
 
 
 ###### Sichot HaRan 68:4
@@ -4990,10 +4990,10 @@ The Rebbe said that this is how King David conceived the Book of Psalms (*Likute
 וְאָמַר, שֶׁעִקַּר הִתְבּוֹדְדוּת שֶׁל דָּוִד הַמֶּלֶךְ הָיָה עַל מִטָּתוֹ, בְּעֵת שֶׁשָּׁכַב עַל מִטָּתוֹ וְכִסָּה עַצְמוֹ בְּסָדִין, אָז הָיָה מְדַבֵּר וּמֵשִׂיחַ כָּל לִבּוֹ לִפְנֵי הַשֵּׁם יִתְבָּרַךְ. כְּמוֹ שֶׁכָּתוּב (תְּהִלִּים ו־ז): "אַשְׂחֶה בְּכָל לַיְלָה מִטָּתִי בְּדִמְעָתִי" וְכוּ'.
 
 
-He also said that the main time King David secluded himself with God was at night, under his covers in bed. Hidden from the sight of all others, he would pour his heart out before God. This is the meaning of the verse, “I speak every night on my bed in tears” (Psalms 6:7).¹⁰², p. 31, #36). See also “*His Wisdom*” #275; *She'arit Yisrael* #13.
+He also said that the main time King David secluded himself with God was at night, under his covers in bed. Hidden from the sight of all others, he would pour his heart out before God. This is the meaning of the verse, “I speak every night on my bed in tears” (Psalms 6:7).¹⁰²
 
 footnotes:
-¹⁰² The Rebbe himself frequently followed this practice (Avenehah Barzel
+¹⁰² The Rebbe himself frequently followed this practice (Avenehah Barzel, p. 31, #36). See also “His Wisdom” #275; She'arit Yisrael #13.
 
 
 ###### Sichot HaRan 68:8
@@ -5134,10 +5134,10 @@ The Rebbe said that this is not true, for repentance helps for all sins (ibid., 
 וְאָמַר: שֶׁבְּזֶה הַמַּאֲמָר זֹהַר אֵין שׁוּם אָדָם מֵבִין הַפְּשָׁט רַק הוּא לְבַד. וְהַכְּלָל שֶׁבֶּאֱמֶת מוֹעִיל תְּשׁוּבָה בְּוַדַּאי עַל חֵטְא זֶה, אֲפִלּוּ אִם הִרְבָּה לִפְשֹׁעַ ח"ו בָּזֶה.
 
 
-He also said that he was the only one who truly understood that saying in the *Zohar*. For repentance truly helps, no matter how much one has sinned.¹⁰³” #3; *Likutey Moharan* I, 282. Cf. *Yerushalmi*, *Pe'ah* 5a; *Sanhedrin* 49a; *Zohar* II, 106a; *Yad Chazakah*, *Teshuvah* 3:14; *Teshuvot Radbaz*5:6.
+He also said that he was the only one who truly understood that saying in the *Zohar*. For repentance truly helps, no matter how much one has sinned.¹⁰³
 
 footnotes:
-¹⁰³ See “His Wisdom
+¹⁰³ See “His Wisdom” #3; Likutey Moharan I, 282. Cf. Yerushalmi, Pe'ah 5a; Sanhedrin 49a; Zohar II, 106a; Yad Chazakah, Teshuvah 3:14; Teshuvot Radbaz 5:6.
 
 
 ###### Sichot HaRan 71:4
@@ -5159,10 +5159,10 @@ True repentance involves never repeating the sin, as discussed in the Rebbe’s 
 וְהוּא מֻכְרָח לַעֲבֹר בְּאֵלּוּ הַמְּקוֹמוֹת וְהָעִנְיָנִים שֶׁהָיָה בִּתְחִלָּה וּלְהִתְנַסּוֹת שָׁם. וּכְשֶׁמְּרַחֵם עַל עַצְמוֹ עַכְשָׁו וְאֵינוֹ עוֹשֶׂה עוֹד מַה שֶּׁעָשָׂה מִקֹּדֶם וּמְשַׁבֵּר תַּאֲוָתוֹ, זֶהוּ עִקַּר הַתְּשׁוּבָה.
 
 
-You must go through the same situation in which you sinned, but now have pity on yourself and not repeat the sin. Then you will have broken the evil urge and have repented.¹⁰⁴ 86b. Cf. *Likutey Moharan*I, 79, 206; “*His Praises*” #16.
+You must go through the same situation in which you sinned, but now have pity on yourself and not repeat the sin. Then you will have broken the evil urge and have repented.¹⁰⁴
 
 footnotes:
-¹⁰⁴ Yoma
+¹⁰⁴ Yoma 86b. Cf. Likutey Moharan I, 79, 206; “His Praises” #16.
 
 
 
@@ -5289,10 +5289,10 @@ There are tzaddikim who reveal what they see immediately.
 וְאֵלּוּ הַצַּדִּיקִים נִשְׁמָתָם הִוא מִבְּחִינַת אוֹתִיּוֹת מַנְצַפַּ"ךְ.
 
 
-These tzaddikim are in the category of *MNTzPKh*.¹⁰⁵, *Nun*, *Tzadi*, *Pei* and *Khaf*, which all change their form when they appear at the end of a word.
+These tzaddikim are in the category of *MNTzPKh*.¹⁰⁵
 
 footnotes:
-¹⁰⁵ The Hebrew letters Mem
+¹⁰⁵ The Hebrew letters Mem, Nun, Tzadi, Pei and Khaf, which all change their form when they appear at the end of a word.
 
 
 ###### Sichot HaRan 73:3
@@ -5477,10 +5477,10 @@ The Rebbe also said that it may be impossible to go through the entire service w
 וְרָאִיתִי בִּכְתָבָיו תּוֹרָה עַל זֶה, אַךְ לֹא זָכִיתִי לְהַעְתִּיקָהּ.
 
 
-I (Reb Noson) once saw a lesson regarding this in the Rebbe’s writings. It was never copied,¹⁰⁷ ("The Burned Book"), which he ordered R' Shimon to burn shortly before Pesach 5568/1808 while he was convalescing in Lemberg (*Tzaddik* #66; *Yemey Moharnat* #26). There was also a chest of unpublished manuscripts which he ordered R' Shimon and R' Naftali to burn immediately after his passing (*Yemey Moharnat* #59). and I can only report what I remember.
+I (Reb Noson) once saw a lesson regarding this in the Rebbe’s writings. It was never copied,¹⁰⁷ and I can only report what I remember.
 
 footnotes:
-¹⁰⁷ A number of the Rebbe's writings were destroyed at his express command. There was the Sefer HaNisraf
+¹⁰⁷ A number of the Rebbe's writings were destroyed at his express command. There was the Sefer HaNisraf ("The Burned Book"), which he ordered R' Shimon to burn shortly before Pesach 5568/1808 while he was convalescing in Lemberg (Tzaddik #66; Yemey Moharnat #26). There was also a chest of unpublished manuscripts which he ordered R' Shimon and R' Naftali to burn immediately after his passing (Yemey Moharnat #59).
 
 
 ###### Sichot HaRan 75:8
@@ -5656,11 +5656,11 @@ The Rebbe’s teachings regarding prayer are very extensive and can only be outl
 גַּם יְעַיֵּן הֵיטֵב בַּמַּאֲמָר "תְּהוֹמוֹת יְכַסְיֻמוּ" מַה שֶּׁכָּתַב שָׁם עַל פָּסוּק צֹהַר תַּעֲשֶׂה לַתֵּבָה וְכוּ' בְּסִימָן ט' וּבְסִימָן קי"ב. וְהַטֵּה אָזְנְךָ וּשְׁמַע וּפְקַח עֵינֶיךָ וּרְאֵה שָׁם הֵיטֵב בֶּאֱמֶת מַה דְּאִיתָא שָׁם מֵעִנְיַן הָאֱמֶת, שֶׁעִקָּר הוּא הָאֱמֶת.
 
 
-Look further in the Rebbe’s lessons on the verses, “The deeps, they covered them” (Exodus 15:5) and, “Make a light for the ark” (Genesis 6:16), appearing in *Likutey Moharan* I, 9 and I, 112, respectively.¹⁰⁸, by Breslov Research Institute. Open your eyes and contemplate these lessons well.¹⁰⁹, 13 Shevat (January 8, 1803) (*Tzaddik* #129). In these lessons, the Rebbe says that the main thing is truth.
+Look further in the Rebbe’s lessons on the verses, “The deeps, they covered them” (Exodus 15:5) and, “Make a light for the ark” (Genesis 6:16), appearing in *Likutey Moharan* I, 9 and I, 112, respectively.¹⁰⁸ Open your eyes and contemplate these lessons well.¹⁰⁹ In these lessons, the Rebbe says that the main thing is truth.
 
 footnotes:
-¹⁰⁸ These lessons have been compiled in an English-language publication with full commentary under the title, Tsohar
-¹⁰⁹ Both these lessons were given during the winter of 5563/1802-1803. Lesson 112 was delivered at the beginning of the winter, while Lesson 9 was revealed on Shabbat Shirah
+¹⁰⁸ These lessons have been compiled in an English-language publication with full commentary under the title, Tsohar, by Breslov Research Institute.
+¹⁰⁹ Both these lessons were given during the winter of 5563/1802-1803. Lesson 112 was delivered at the beginning of the winter, while Lesson 9 was revealed on Shabbat Shirah, 13 Shevat (January 8, 1803) (Tzaddik #129).
 
 
 ###### Sichot HaRan 75:24
@@ -5784,11 +5784,11 @@ With all this, the Rebbe was never pressed for time. He was always calm and rela
 וְתָמִיד הָיָה לִמּוּדוֹ בִּמְהִירוּת גָּדוֹל מְאֹד. וְהָיָה לוֹמֵד כַּמָּה דַּפִּין פּוֹסֵק בְּשָׁעָה אַחַת עִם כָּל הַפֵּרוּשִׁים כֻּלָּם שֶׁסָּבִיב הָאַרְבָּעָה "שֻׁלְחָן עָרוּךְ" הַנִּדְפָּסִים בְּכֶרֶךְ גָּדוֹל, (שֶׁהֵם הַ"טּוּרֵי־זָהָב" וְהַ"מָּגֵן אַבְרָהָם" וְהַ"בְּאֵר הַגּוֹלָה" וּ"פְרִי חָדָשׁ" וַ"עֲטֶרֶת זְקֵנִים" וְכַיּוֹצֵא בָּהֶם בִּשְׁאָר הַחֲלָקִים).
 
 
-The Rebbe always studied quickly. In a single hour, he could go through several pages of the *Shulchan Arukh*, including all its major commentaries. On a page of *Orach Chaim*,¹¹⁰ dealing with the laws of prayer and the holy days. he would include the *Taz*,¹¹¹ ("Rows of Gold"), by Rabbi David HaLevi Segal of Lvov, published in 1646. the *Magen Avraham*,¹¹² the *Be'er HaGolah*,¹¹³ the *Pri Chadash*¹¹⁴ and the *Ateret Zekeinim*.¹¹⁵ He would study their counterparts in the other sections of the *Shulchan Arukh*.
+The Rebbe always studied quickly. In a single hour, he could go through several pages of the *Shulchan Arukh*, including all its major commentaries. On a page of *Orach Chaim*,¹¹⁰ he would include the *Taz*,¹¹¹ the *Magen Avraham*,¹¹² the *Be'er HaGolah*,¹¹³ the *Pri Chadash*¹¹⁴ and the *Ateret Zekeinim*.¹¹⁵ He would study their counterparts in the other sections of the *Shulchan Arukh*.
 
 footnotes:
-¹¹⁰ "The Path of Life,” the first section of the Shulchan Arukh
-¹¹¹ Abbreviation of Turey Zahav
+¹¹⁰ "The Path of Life,” the first section of the Shulchan Arukh dealing with the laws of prayer and the holy days.
+¹¹¹ Abbreviation of Turey Zahav ("Rows of Gold"), by Rabbi David HaLevi Segal of Lvov, published in 1646.
 ¹¹² See above, note 148.
 ¹¹³ "Guide of the Exile,” by Rabbi Moshe Rivkish of Vilna, published in 1658.
 ¹¹⁴ "New Fruit,” by Rabbi Hezekiah diSilva of Jerusalem, published in 1691.
@@ -6004,10 +6004,10 @@ The Rebbe also told us not to be anxious if we could not complete everything he 
 וְגַם כְּבָר סִפֵּר מִזֶּה שֶׁיְּכוֹלִין לִהְיוֹת אִישׁ כָּשֵׁר אֲפִילוּ אִם אֵינוֹ יָכוֹל לִלְמֹד כְּלָל, וַאֲפִלּוּ צַדִּיק יְכוֹלִין לִהְיוֹת אַף־עַל־פִּי שֶׁאֵינוֹ לַמְדָן כְּלָל. רַק בַּעַל הַשָּׂגָה אֵין יְכוֹלִין לִהְיוֹת כִּי־אִם כְּשֶׁהוּא לַמְדָן בִּגְמָרָא פֵּרוּשׁ רַשִׁ"י וְתוֹסָפוֹת. אֲבָל אִישׁ כָּשֵׁר וְצַדִּיק גָּמוּר יְכוֹלִין לִזְכּוֹת אֲפִלּוּ מִי שֶׁהוּא אִישׁ פָּשׁוּט לְגַמְרֵי, 'וְלֹא עָלֶיךָ הַמְּלָאכָה לִגְמֹר וְאִי אַתָּה בֶּן חוֹרִין לְהִבָּטֵל מִמֶּנָּה' (אָבוֹת ב).
 
 
-He also said that one can be a tzaddik even without being a very profound scholar.¹¹⁷ I, 59b; *Netzutzey Orot* ad loc., 5, 6; “*His Wisdom*” #211. Deep perception can be attained only with Talmudic scholarship, but even the simplest Jew can be righteous. “It is not incumbent upon you to complete the work, but neither are you free to desist from it” (*Avot* 2:16).
+He also said that one can be a tzaddik even without being a very profound scholar.¹¹⁷ Deep perception can be attained only with Talmudic scholarship, but even the simplest Jew can be righteous. “It is not incumbent upon you to complete the work, but neither are you free to desist from it” (*Avot* 2:16).
 
 footnotes:
-¹¹⁷ Zohar
+¹¹⁷ Zohar I, 59b; Netzutzey Orot ad loc., 5, 6; “His Wisdom” #211.
 
 
 
@@ -6208,10 +6208,10 @@ It is also the war between the twelve tribes, such as between Ephraim and Judah 
 וּכְשֶׁיָּבוֹא מָשִׁיחַ בִּמְהֵרָה בְּיָמֵינוּ אָז יִתְבַּטֵּל כָּל מִינֵי מַחֲלֹקֶת וְיִהְיֶה שָׁלוֹם גָּדוֹל בָּעוֹלָם כְּמוֹ שֶׁכָּתוּב (יְשַׁעְיָה יא): "לֹא יָרֵעוּ וְלֹא יַשְׁחִיתוּ" וְכוּ'.
 
 
-When the Mashiach comes, all wars will be abolished.¹¹⁸ #546). The world will have eternal peace, as it is written, “They will neither hurt nor destroy” (Isaiah 11:9).
+When the Mashiach comes, all wars will be abolished.¹¹⁸ The world will have eternal peace, as it is written, “They will neither hurt nor destroy” (Isaiah 11:9).
 
 footnotes:
-¹¹⁸ The Rebbe once added that war will be abolished someday, just as many foolish idolatrous practices were. He also ridiculed the “wise men” who use their wisdom to invent weapons of destruction (Tzaddik
+¹¹⁸ The Rebbe once added that war will be abolished someday, just as many foolish idolatrous practices were. He also ridiculed the “wise men” who use their wisdom to invent weapons of destruction (Tzaddik #546).
 
 
 
@@ -6463,10 +6463,10 @@ The Evil Inclination is given power only in a particular realm. Its ability does
 אֲבָל הָאָדָם הוּא כְּלָלִיּוּת, שֶׁכָּלוּל מִכָּל הָעוֹלָמוֹת. וְעַל־כֵּן מְנִיעוֹת שֶׁל בְּנֵי אָדָם הֵם יוֹתֵר מִמְּנִיעוֹת הַיֵּצֶר הָרָע.
 
 
-But man includes all realms. Therefore, a person can do more to deter another from God than can the Evil Inclination itself.¹¹⁹, *Ribit* 5:1; ibid., *Milah* 5:21; ibid., *Gezelah* 5:17.
+But man includes all realms. Therefore, a person can do more to deter another from God than can the Evil Inclination itself.¹¹⁹
 
 footnotes:
-¹¹⁹ Cf. Likutey Halakhot
+¹¹⁹ Cf. Likutey Halakhot, Ribit 5:1; ibid., Milah 5:21; ibid., Gezelah 5:17.
 
 
 
@@ -6596,10 +6596,10 @@ About anxiety and fears. Most things and persons that people fear cannot harm th
 וְהַדָּבָר נִרְאֶה, שֶׁרַק בַּסּוֹף, כְּשֶׁהָאָדָם נִסְתַּלֵּק וְשׁוֹכֵב עַל הָאָרֶץ וְרַגְלָיו אֶל הַדֶּלֶת (ככה מניסים מת, כשרגליו אל הדלת) אָז יִהְיֶה לוֹ יִשּׁוּב הַדַּעַת בֶּאֱמֶת וְיִסְתַּכֵּל עַל עַצְמוֹ וְיִרְאֶה הָאֱמֶת, שֶׁכָּל הַיִּרְאוֹת וְהַפְּחָדִים שֶׁהָיָה מִתְיָרֵא מֵאֵיזֶה בְּנֵי אָדָם שֶׁעָמְדוּ כְּנֶגְדּוֹ, הָיָה הַכֹּל שְׁטוּת וָהֶבֶל. וּבְחִנָּם הָיָה לוֹ יִרְאוֹת וּפְחָדִים מֵהֶם, כִּי מַה יַּעֲשֶׂה לוֹ אָדָם?.
 
 
-The only time a person can think clearly is when he is dead. When he is lying on the ground with his feet to the door,¹²⁰). he will have the calmness and clarity to see himself, and will finally see the truth. For then he will realize that all his anxiety and fear of those who stood in his way were mere foolishness. All his anxieties were for nothing. For what can a mere mortal do to him!
+The only time a person can think clearly is when he is dead. When he is lying on the ground with his feet to the door,¹²⁰ he will have the calmness and clarity to see himself, and will finally see the truth. For then he will realize that all his anxiety and fear of those who stood in his way were mere foolishness. All his anxieties were for nothing. For what can a mere mortal do to him!
 
 footnotes:
-¹²⁰ Immediately after death, it is customary to place the corpse on the ground with his feet toward the door (Derekh Chaim
+¹²⁰ Immediately after death, it is customary to place the corpse on the ground with his feet toward the door (Derekh Chaim).
 
 
 ###### Sichot HaRan 83:3
@@ -6756,10 +6756,10 @@ In this world, you have the burden of livelihood and many other worries. Therefo
 אֲבָל שָׁם בַּקֶּבֶר, שֶׁאָז אֵין לְהָאָדָם שׁוּם טִרְדָּא וְשׁוּם מַחֲשָׁבָה אַחֶרֶת, אָז הוּא שׁוֹמֵעַ אֲפִלּוּ הָרְחִישָׁה וְהַהִלּוּךְ שֶׁל הַתּוֹלָעִים, אֵיךְ הֵם רוֹחֲשִׁים וּבָאִים אֵלָיו, וּמַרְגִּישׁ הַצַּעַר שֶׁל כָּל נְשִׁיכָה וּנְשִׁיכָה. וְאֵין שׁוּם דָּבָר שֶׁיַּטְרִידֵהוּ וְיִמְנָעֵהוּ מִגֹּדֶל צַעֲרוֹ הַקָּשֶׁה רַחֲמָנָא לִצְלָן.
 
 
-But in the grave, you have no distractions. You can even hear the sound of the maggots crawling toward you and feel the pain of their every bite into your flesh.¹²¹ 18b; *Shabbat* 13b; *Alim LeTerufah* #167. This is *Chibut HaKever*, the punishment of the grave (see note 172). There is nothing that can take your mind away from this suffering, may God spare us.
+But in the grave, you have no distractions. You can even hear the sound of the maggots crawling toward you and feel the pain of their every bite into your flesh.¹²¹ There is nothing that can take your mind away from this suffering, may God spare us.
 
 footnotes:
-¹²¹ Cf. Berakhot
+¹²¹ Cf. Berakhot 18b; Shabbat 13b; Alim LeTerufah #167. This is Chibut HaKever, the punishment of the grave (see note 172).
 
 
 
@@ -6784,10 +6784,10 @@ A man once asked the Rebbe whether he should undertake a particular journey.
 הֵשִׁיב לוֹ: כְּשֶׁרוֹאֶה אָדָם נְסִיעָה לְפָנָיו, אֵין לוֹ לְהִתְעַקֵּשׁ לִמְנֹעַ מִזֶּה, לֵישֵׁב בְּבֵיתוֹ דַּוְקָא. כִּי בְּכָל מָקוֹם שֶׁאָדָם נוֹסֵעַ לְשָׁם הוּא מְתַקֵּן שָׁם אֵיזֶה דָּבָר.
 
 
-The Rebbe answered that if you have a need to travel, you should not remain at home and stubbornly refuse to go. Wherever you travel, there are things you must correct.¹²² II, 62; *Tzaddik* #559; *Likutey Halakhot*, *Techumin* 2.
+The Rebbe answered that if you have a need to travel, you should not remain at home and stubbornly refuse to go. Wherever you travel, there are things you must correct.¹²²
 
 footnotes:
-¹²² Likutey Moharan
+¹²² Likutey Moharan II, 62; Tzaddik #559; Likutey Halakhot, Techumin 2.
 
 
 ###### Sichot HaRan 85:3
@@ -6878,11 +6878,11 @@ The secret meaning of this is alluded to in the *Pri Etz Chaim*, *Shaar Keriat S
 מַה שֶּׁאוֹמְרִים עַל הַחֲתֻנָּה מִלְּתָא דִּבְדִיחוּתָא וְאוֹמְרִים מִקֹּדֶם: 'עָלָא', רֶמֶז שֶׁאִשָּׁה עוֹלָה עִמּוֹ וְאֵינָהּ יוֹרֶדֶת עִמּוֹ. וְזֶה "עָלָא" בְּמִלְּתָא דִּבְדִיחוּתָא, הַיְנוּ עוֹלָה עִמּוֹ לְכָל שִׂמְחָה וְטוֹב וְתַעֲנוּג, אֲבָל אֵינָהּ יוֹרֶדֶת עִמּוֹ.
 
 
-Wedding customs:¹²³ I, 49, which discusses these same customs (*Parparaot LeChokhmah* ad loc.; *Tzaddik* #263. It is customary for people to stand up and say humorous things at a wedding. It is also customary to begin by saying, “*Ehla* – Rise!” The Talmud says, “A woman may rise with her husband, but does not descend with him” (*Ketubot* 48a, 61a). People say, “Rise!” along with the humor, for the bride will rise up with her husband with every joy and pleasure, but will not descend with him.¹²⁴ I, 49:7.
+Wedding customs:¹²³ It is customary for people to stand up and say humorous things at a wedding. It is also customary to begin by saying, “*Ehla* – Rise!” The Talmud says, “A woman may rise with her husband, but does not descend with him” (*Ketubot* 48a, 61a). People say, “Rise!” along with the humor, for the bride will rise up with her husband with every joy and pleasure, but will not descend with him.¹²⁴
 
 footnotes:
-¹²³ These reasons were revealed to R' Yudel and R' Shmuel Isaac on Shemini Atzeret 5563 (October 17, 1802), just a few weeks after the Rebbe arrived in Breslov. This was also just a few months before the wedding of the Rebbe's daughter, Sarah. On the Shabbat after the wedding, 3 Nisan (March 25, 1803), the Rebbe delivered the lesson in Likutey Moharan
-¹²⁴ A somewhat different reason is given in Likutey Moharan
+¹²³ These reasons were revealed to R' Yudel and R' Shmuel Isaac on Shemini Atzeret 5563 (October 17, 1802), just a few weeks after the Rebbe arrived in Breslov. This was also just a few months before the wedding of the Rebbe's daughter, Sarah. On the Shabbat after the wedding, 3 Nisan (March 25, 1803), the Rebbe delivered the lesson in Likutey Moharan I, 49, which discusses these same customs (Parparaot LeChokhmah ad loc.; Tzaddik #263.
+¹²⁴ A somewhat different reason is given in Likutey Moharan I, 49:7.
 
 
 ###### Sichot HaRan 86:2
@@ -6893,11 +6893,11 @@ footnotes:
 מַה שֶּׁמְּכַסִּין אֶת הַכַּלָּה בְּדֶעק טוּךְ (צָעִיף), כִּי הַכַּלָּה רוֹמֶזֶת לְרָחֵל "עוּלֵימְתָּא שַׁפִּירְתָּא דְּלֵית לָהּ עֵינִין" (זֹהַר שְׁמוֹת צ"ה) גַּם רֶמֶז עַל בְּחִינַת (מִשְׁלֵי כה): "כְּבוֹד אֱלֹקִים הַסְתֵּר דָּבָר"
 
 
-It is customary to cover the bride’s face with a veil. Rachel is “the beautiful girl who has no eyes.”¹²⁵ II, 29a; *Netzutzey Orot* ad loc.; *Pri Etz Chaim, Keriat Shma*, end of Chapter 24. Rachel is the true bride of *Z'er Anpin*, the transcendental bridegroom. She has such pure faith that she is blind to anything that may question it (see *Likutey Moharan* I, 62:5; “*His Wisdom*” #32). This is the bride. It is written, “God’s glory is to hide a thing” (Proverbs 25:2). This also speaks of the bride.¹²⁶, which in the Kabbalah is personified by the transcendental bride, Rachel.
+It is customary to cover the bride’s face with a veil. Rachel is “the beautiful girl who has no eyes.”¹²⁵ This is the bride. It is written, “God’s glory is to hide a thing” (Proverbs 25:2). This also speaks of the bride.¹²⁶
 
 footnotes:
-¹²⁵ Zohar
-¹²⁶ "Glory” always refers to Malkhut
+¹²⁵ Zohar II, 29a; Netzutzey Orot ad loc.; Pri Etz Chaim, Keriat Shma, end of Chapter 24. Rachel is the true bride of Z'er Anpin, the transcendental bridegroom. She has such pure faith that she is blind to anything that may question it (see Likutey Moharan I, 62:5; “His Wisdom” #32).
+¹²⁶ "Glory” always refers to Malkhut, which in the Kabbalah is personified by the transcendental bride, Rachel.
 
 
 ###### Sichot HaRan 86:3
@@ -6908,11 +6908,11 @@ footnotes:
 מַה שֶּׁמַּשְׁלִיכִין אוֹפִין (חִטִּין וְכַדּוֹמֶה) לִרְמֹז… (חָסֵר) וְזֶה שֶׁמַּשְׁלִיכִין עַל הֶחָתָן אוֹפִין לִרְמֹז (יְחֶזְקֵאל א): "אֶל אֲשֶׁר יִהְיֶה שָׁמָּה הָרוּחַ לָלֶכֶת שָׁמָּה יֵלְכוּ הָאוֹפַנִּים". וְהֶחָתָן הוּא בְּחִינַת רוּחַ.
 
 
-It is customary to throw baked goods at the groom. It is written, “Wherever the spirit went … the *Ofanim* were lifted up”¹²⁷ (Ezekiel 1:20). An *OFaN* is an angel. Baked goods are *OFiN*. The similar spelling indicates a similarity in essence. The bridegroom represents the spirit.¹²⁸ (spirit) is the counterpart of *Z'er Anpin* (the groom). The *Ofanim*are angels of *Asiyah*, the lowest supernal world, which also corresponds to the feminine element. Throwing baked goods thus unites male and female. Wherever the bridegroom goes, baked goods/spirits are lifted up (see *Likutey Halakhot*, *Kiddushin* 2:8).
+It is customary to throw baked goods at the groom. It is written, “Wherever the spirit went … the *Ofanim* were lifted up”¹²⁷ (Ezekiel 1:20). An *OFaN* is an angel. Baked goods are *OFiN*. The similar spelling indicates a similarity in essence. The bridegroom represents the spirit.¹²⁸ Wherever the bridegroom goes, baked goods/spirits are lifted up (see *Likutey Halakhot*, *Kiddushin* 2:8).
 
 footnotes:
 ¹²⁷ The wording in the Hebrew text is somewhat different than the actual Scripture.
-¹²⁸ Of the parts of the soul, ruach
+¹²⁸ Of the parts of the soul, ruach (spirit) is the counterpart of Z'er Anpin (the groom). The Ofanim are angels of Asiyah, the lowest supernal world, which also corresponds to the feminine element. Throwing baked goods thus unites male and female.
 
 
 ###### Sichot HaRan 86:4
@@ -6934,10 +6934,10 @@ It is customary to give money to the dancers at a wedding. This is called “Sha
 עַל שֵׁם (תְּהִלִּים סח): "מַלְכֵי צְבָאוֹת יִדֹּדוּן יִדֹּדוּן" הַיְנוּ הֵם מְרַקְּדִין. "וּנְוַת בַּ'יִת תְּ'חַלֵּק שָׁ'לָל", הֵם נוֹתְנִין מָעוֹת "שַׁבָּת" בִּשְׁבִיל הַמְרַקְּדִין.
 
 
-It is written, “Hosts of angels¹²⁹ (Kings). Here, however, the Talmudic reading of *Shabbat*68b is used – namely, *Malakhey* (Angels). A number of other places indicate that the verse actually speaks of angels (cf. *Mechilta* to Exodus 20:16; *Shemot Rabbah* 33:4; *Devarim Rabbah* 7:10, 11:3). This is resolved by a statement that the verse actually refers to the archangels, the “kings” of angels (*Bamidbar Rabbah* 11:5; *Shir HaShirim Rabbah* 11:12; *Kohelet Rabbah* 9:12; *Panei'ach Raza*, *Yitro*, p. 114b). whirl and spin, and she who stays home divides the spoil” (Psalms 68:13). The dancers “whirl and spin.” When they are given money, they “divide the spoil.”
+It is written, “Hosts of angels¹²⁹ whirl and spin, and she who stays home divides the spoil” (Psalms 68:13). The dancers “whirl and spin.” When they are given money, they “divide the spoil.”
 
 footnotes:
-¹²⁹ The biblical reading here is Malkhey
+¹²⁹ The biblical reading here is Malkhey (Kings). Here, however, the Talmudic reading of Shabbat 68b is used – namely, Malakhey (Angels). A number of other places indicate that the verse actually speaks of angels (cf. Mechilta to Exodus 20:16; Shemot Rabbah 33:4; Devarim Rabbah 7:10, 11:3). This is resolved by a statement that the verse actually refers to the archangels, the “kings” of angels (Bamidbar Rabbah 11:5; Shir HaShirim Rabbah 11:12; Kohelet Rabbah 9:12; Panei'ach Raza, Yitro, p. 114b).
 
 
 ###### Sichot HaRan 86:6
@@ -6948,10 +6948,10 @@ footnotes:
 הַחֲתֻנָּה, הִוא בְּחִינַת סִינַי, כְּמוֹ שֶׁכָּתוּב: "בְּיוֹם חֲתֻנָּתוֹ, זֶה מַעֲמַד הַר סִינַי" (תַּעֲנִית כו:), וְסִינַי גִּימַטְרִיָּא סֻלָּם.
 
 
-The Revelation at Sinai was a wedding. It is written, “His mother crowned him on his wedding day” (Song of Songs 3:11). This is the Revelation at Sinai (*Ta'anit* 26b). Mount Sinai is also a ladder. Take the letters of the word *SINaI* and turn them into numbers. The *gematria* then gives you *SuLaM* (ladder).¹³⁰ is spelled *Samekh* (60), *Yod* (10), *Nun* (50), *Yod* (10), which has the numerical value of 130. *SuLaM*is spelled *Samekh* (60), *Lamed* (30), *Mem* (40), which also has the numerical value of 130.
+The Revelation at Sinai was a wedding. It is written, “His mother crowned him on his wedding day” (Song of Songs 3:11). This is the Revelation at Sinai (*Ta'anit* 26b). Mount Sinai is also a ladder. Take the letters of the word *SINaI* and turn them into numbers. The *gematria* then gives you *SuLaM* (ladder).¹³⁰
 
 footnotes:
-¹³⁰ SINaI
+¹³⁰ SINaI is spelled Samekh (60), Yod (10), Nun (50), Yod (10), which has the numerical value of 130. SuLaM is spelled Samekh (60), Lamed (30), Mem (40), which also has the numerical value of 130.
 
 
 ###### Sichot HaRan 86:7
@@ -6996,12 +6996,12 @@ It is written, “You have ascended on high, you have captured the prize (that i
 מַה שֶּׁהֶחָתָן דּוֹרֵשׁ הַדְּרָשָׁה, הִיא מוֹעֶלֶת לַזִּוּוּגִים כְּמוֹ שֶׁכָּתוּב (בְּרֵאשִׁית כח) "וַיִּשְׁכַּב בַּמָּקוֹם הַהוּא" "יֵשׁ כ"ב" אוֹתִיּוֹת, הַדְּרָשָׁה שֶׁהִיא בְּכ"ב אוֹתִיּוֹת הֵם לַזִּוּוּג.
 
 
-Before Jacob saw the dream of the ladder, it is written, “He lay down (*VaYiShKaV*) in that place” (Genesis 28:11). The letters of *VaYiShKaV* can be rearranged to spell *VaYesh Kaf-Bet* ("and there are twenty-two"). These are the twenty-two letters of the Hebrew alphabet.¹³¹ #18, 34a; ibid., #70, 132b; *Etz Chaim*, *Sha'ar HaYerei'ach* 3; *Likutey Moharan* II, 79.
-The bridegroom's lecture unites the twenty-two letters into words of Torah, just as the couple is united.¹³² 1:31, 32. Cf. *Etz Chaim* loc. cit.; *Likutey Moharan* II, 89; *Ketubot* 10b.
+Before Jacob saw the dream of the ladder, it is written, “He lay down (*VaYiShKaV*) in that place” (Genesis 28:11). The letters of *VaYiShKaV* can be rearranged to spell *VaYesh Kaf-Bet* ("and there are twenty-two"). These are the twenty-two letters of the Hebrew alphabet.¹³¹
+The bridegroom's lecture unites the twenty-two letters into words of Torah, just as the couple is united.¹³²
 
 footnotes:
-¹³¹ Tikkuney Zohar
-¹³² Song of Songs 1:4 is interpreted to apply both to a happy marriage and to the twenty-two letters of the Hebrew alphabet in Shir HaShirim Rabbah
+¹³¹ Tikkuney Zohar #18, 34a; ibid., #70, 132b; Etz Chaim, Sha'ar HaYerei'ach 3; Likutey Moharan II, 79.
+¹³² Song of Songs 1:4 is interpreted to apply both to a happy marriage and to the twenty-two letters of the Hebrew alphabet in Shir HaShirim Rabbah 1:31, 32. Cf. Etz Chaim loc. cit.; Likutey Moharan II, 89; Ketubot 10b.
 
 
 ###### Sichot HaRan 86:11
@@ -7023,11 +7023,11 @@ It is customary for the dancers to do *Pristakes*, raising and lowering their bo
 כִּי גָּלוּת מִצְרַיִם הָיָה בִּשְׁבִיל לְבָרֵר נִיצוֹצֵי קֶרִי שֶׁל אָדָם הָרִאשׁוֹן, וְהַחֲתֻנָּה הִיא תִּקּוּן וְיִחוּד הַבְּרִית, שֶׁהִיא בְּחִינַת "אָנֹכִי אַעַלְךָ גַּם עָלֹה".
 
 
-“I will go down with you to Egypt”: The exile in Egypt was to gather together the holy sparks from Adam’s wasted seed.¹³³ II, 5:10; cf. *Shemonah She'arim*, *Sha'ar HaMitzvot* on Deuteronomy 16:3; *Sha'ar HaKavanot*, *Pesach* 1. “I will bring you up”: A wedding is a rectification of the covenant¹³⁴, *Bikurim* 11b; *Rashi* on Genesis 36:3; *Magen Avraham* 573:1; *Bet Shmuel* 61:6). The Giving of the Torah – the “wedding” of God and Israel – took place right after the Exodus. and a unification — i.e., “I will bring you up.”
+“I will go down with you to Egypt”: The exile in Egypt was to gather together the holy sparks from Adam’s wasted seed.¹³³ “I will bring you up”: A wedding is a rectification of the covenant¹³⁴ and a unification — i.e., “I will bring you up.”
 
 footnotes:
-¹³³ Likutey Moharan
-¹³⁴ This refers to the atonement of sexual sins, since a bridegroom is forgiven all his sins (Yerushalmi
+¹³³ Likutey Moharan II, 5:10; cf. Shemonah She'arim, Sha'ar HaMitzvot on Deuteronomy 16:3; Sha'ar HaKavanot, Pesach 1.
+¹³⁴ This refers to the atonement of sexual sins, since a bridegroom is forgiven all his sins (Yerushalmi, Bikurim 11b; Rashi on Genesis 36:3; Magen Avraham 573:1; Bet Shmuel 61:6). The Giving of the Torah – the “wedding” of God and Israel – took place right after the Exodus.
 
 
 ###### Sichot HaRan 86:13
@@ -7049,12 +7049,12 @@ It is customary to interrupt the bridegroom’s lecture. This symbolizes the Bre
 הַשּׁוֹשְׁבִין מַלְבִּישׁ הַקִּיטְל לְהֶחָתָן, זֶה רֶמֶז (בְּרֵאשִׁית מו): "וְיוֹסֵף יָשִׁית יָדוֹ עַל עֵינֶיךָ" כִּי יוֹסֵף הוּא שׁוֹשְׁבִין, וְקִיטְל הוּא בֶּגֶד מֵתִים.
 
 
-It is customary for the best man to dress the bridegroom in the *kittel*, a plain, white, linen robe. It is written, “And Joseph will place his hand on your eyes” (ibid.). (The son closes his father’s eyes upon death.¹³⁵ 352. Cf. *Shabbat* 151b.) Joseph is the best man.¹³⁶ 123a). The *kittel* is the garment of the dead.¹³⁷ 610:4 in *Hagah*. The bridegroom wears the *kittel*to remind him that he too is mortal and therefore must repent.
+It is customary for the best man to dress the bridegroom in the *kittel*, a plain, white, linen robe. It is written, “And Joseph will place his hand on your eyes” (ibid.). (The son closes his father’s eyes upon death.¹³⁵) Joseph is the best man.¹³⁶ The *kittel* is the garment of the dead.¹³⁷
 
 footnotes:
-¹³⁵ Tur Yoreh Dei'ah
-¹³⁶ The best man makes the preparations for the bridegroom, just as Joseph paved the way for Jacob, who symbolizes the transcendental bridegroom (i.e., “Rachel’s husband”) (cf. Bava Batra
-¹³⁷ Orach Chaim
+¹³⁵ Tur Yoreh Dei'ah 352. Cf. Shabbat 151b.
+¹³⁶ The best man makes the preparations for the bridegroom, just as Joseph paved the way for Jacob, who symbolizes the transcendental bridegroom (i.e., “Rachel’s husband”) (cf. Bava Batra 123a).
+¹³⁷ Orach Chaim 610:4 in Hagah. The bridegroom wears the kittel to remind him that he too is mortal and therefore must repent.
 
 
 ###### Sichot HaRan 86:15
@@ -7079,10 +7079,10 @@ It is customary for the dancers to do somersaults. The Revelation at Sinai was a
 לְפִי בְּחִינַת הַיָּמִים נוֹרָאִים, רָאוּי שֶׁיִּהְיֶה לָנוּ אֶתְרוֹג נָאֶה.
 
 
-Rosh HaShanah and Yom Kippur make it appropriate for one to possess a beautiful *etrog*.¹³⁸ #39; *Tzaddik* #185; *Parparaot LeChokhmah* II, 67). See “*His Wisdom*” #125.
+Rosh HaShanah and Yom Kippur make it appropriate for one to possess a beautiful *etrog*.¹³⁸
 
 footnotes:
-¹³⁸ This was said between Yom Kippur and Sukkot 5570/1809 (Yemey Moharnat
+¹³⁸ This was said between Yom Kippur and Sukkot 5570/1809 (Yemey Moharnat #39; Tzaddik #185; Parparaot LeChokhmah II, 67). See “His Wisdom” #125.
 
 
 ###### Sichot HaRan 87:2
@@ -7173,10 +7173,10 @@ It is written, “He took one of his ribs … and made it into a woman” (Genes
 וּבִקְדֻשָּׁה, זֶה בְּחִינַת שֶׁנִּמְשָׁכִין שָׁרְשֵׁי הַדַּעַת אֶל הָאֶתְרוֹג וְעַיֵּן בְּכַוָּנוֹת (שַׁעַר הַכַּוָּנוֹת סֻכָּה ה) סוֹד אֶתְרוֹג וְלוּלָב עַיֵּן שָׁם.
 
 
-This is also true in the spheres of holiness. The roots of holy knowledge must be drawn into the *etrog*. This is explained in the writings of the Ari.¹⁴⁰, *Inyan Sukkah* #5. When one shakes the Four Species, he raises and lowers them. He raises them toward the root of knowledge (*da'at*), and in lowering them, draws this *da'at* back into the *etrog*.
+This is also true in the spheres of holiness. The roots of holy knowledge must be drawn into the *etrog*. This is explained in the writings of the Ari.¹⁴⁰
 
 footnotes:
-¹⁴⁰ Sha'ar HaKavanot
+¹⁴⁰ Sha'ar HaKavanot, Inyan Sukkah #5. When one shakes the Four Species, he raises and lowers them. He raises them toward the root of knowledge (da'at), and in lowering them, draws this da'at back into the etrog.
 
 
 ###### Sichot HaRan 87:10
@@ -7256,10 +7256,10 @@ This is also the concept of the sukkah. It is written, “For Israel is a child 
 הֲפִיכַת הַשֻּׁלְחָן בְּשַׁבָּת הַגָּדוֹל, מְרַמֵּז כִּי עֲדַיִן לֹא יָצָא הַדִּבּוּר מֵהַגָּלוּת עַד פֶּסַח, שֶׁאָז יָצָא הַדִּבּוּר מֵהַגָּלוּת בְּחִינַת "פֶּה סָח" כַּיָּדוּעַ, שֶׁזֶּה עִקַּר בְּחִינַת יְצִיאַת מִצְרַיִם, שֶׁיָּצָא הַדִּבּוּר מֵהַגָּלוּת.
 
 
-Regarding the custom to turn over the tables on *Shabbat HaGadol*, the Shabbat right before Pesach. Speech remains in exile until Pesach. *PeSaCh* is *Peh SaCh*(a mouth speaking).¹⁴¹, *Inyan Pesach* #6; *Likutey Moharan* I, 49:6. On Pesach, speech emerges from exile. This is the main idea of the Exodus.
+Regarding the custom to turn over the tables on *Shabbat HaGadol*, the Shabbat right before Pesach. Speech remains in exile until Pesach. *PeSaCh* is *Peh SaCh*(a mouth speaking).¹⁴¹ On Pesach, speech emerges from exile. This is the main idea of the Exodus.
 
 footnotes:
-¹⁴¹ Sha'ar HaKavanot
+¹⁴¹ Sha'ar HaKavanot, Inyan Pesach #6; Likutey Moharan I, 49:6.
 
 
 ###### Sichot HaRan 88:2
@@ -7292,10 +7292,10 @@ The table connotes speech as it is written, “He *spoke* to me, this is the tab
 וּכְשֶׁאֵין הַדִּבּוּר בַּגָּלוּת אָז הַשֻּׁלְחָן שֶׁהוּא בְּחִינַת דִּבּוּר בִּבְחִינַת פָּנִים בִּבְחִינַת: "וַיְדַבֵּר אֵלַי זֶה הַשֻּׁלְחָן אֲשֶׁר לִפְנֵי ה'" דַּיְקָא בְּחִינַת פָּנִים.
 
 
-When speech is not in exile, then the table is turned toward us in an aspect of Face. “He spoke to me, this is the table that is facing (*lifnei*) God.” *Lifnei* literally means “towards the face of.”¹⁴² I, 67:2; *Zimrat Ha'aretz*, p. 105. When “He spoke to me,” then the table is in an aspect of Face or facing.
+When speech is not in exile, then the table is turned toward us in an aspect of Face. “He spoke to me, this is the table that is facing (*lifnei*) God.” *Lifnei* literally means “towards the face of.”¹⁴² When “He spoke to me,” then the table is in an aspect of Face or facing.
 
 footnotes:
-¹⁴² Cf. Likutey Moharan
+¹⁴² Cf. Likutey Moharan I, 67:2; Zimrat Ha'aretz, p. 105.
 
 
 ###### Sichot HaRan 88:5
@@ -7320,10 +7320,10 @@ Speech remains in exile until Pesach, until the Exodus. The tables are therefore
 דַּע שֶׁיֵּשׁ חֲבִילוֹת חֲבִילוֹת שֶׁל עֲבֵרוֹת, רַחֲמָנָא לִצְלָן, כִּי 'עֲבֵרָה גּוֹרֶרֶת עֲבֵרָה' (אָבוֹת ד), הַיְנוּ כְּשֶׁאָדָם עוֹבֵר עֲבֵרָה ח"ו, אֲזַי עֲבֵרָה רִאשׁוֹנָה גּוֹרֶרֶת אוֹתוֹ לַעֲשׂוֹת עֲבֵרוֹת אֲחֵרוֹת הַשַּׁיָּכִים לָהּ דַּיְקָא. וְכֵן כְּשֶׁעוֹשֶׂה עֲבֵרָה אַחֶרֶת ח"ו, אֲזַי גּוֹרֶרֶת גַּם־כֵּן עֲבֵרוֹת הַשַּׁיָּכִים לָהּ, כִּי כָּל עֲבֵרָה וַעֲבֵרָה גּוֹרֶרֶת עֲבֵרוֹת הַשַּׁיָּכִים לָהּ, וְנִגְרָרִין אַחֲרֶיהָ. אֲבָל לֹא עֲבֵרוֹת שֶׁאֵין שַׁיָּכִים לָהּ. וְזֶה בְּחִינַת חֲבִילוֹת חֲבִילוֹת עֲבֵרוֹת ח"ו.
 
 
-There are bundles and bundles of sins.¹⁴³ 21:4; *Tzaddik* #197; *Zimrat Ha'aretz*, ibid. “One sin leads to another sin” (*Avot* 4:2). When a person does one sin, it then causes him to commit related offenses. The later sins are then responsible for still more related wrongs.
+There are bundles and bundles of sins.¹⁴³ “One sin leads to another sin” (*Avot* 4:2). When a person does one sin, it then causes him to commit related offenses. The later sins are then responsible for still more related wrongs.
 
 footnotes:
-¹⁴³ Cf. Vayikra Rabbah
+¹⁴³ Cf. Vayikra Rabbah 21:4; Tzaddik #197; Zimrat Ha'aretz, ibid.
 
 
 ###### Sichot HaRan 89:2
@@ -7356,10 +7356,10 @@ Each of these bundles (*ChaVeLot*) of sins results in the creation of a troop of
 וְהַמְחַבְּלִים צוֹעֲקִים: הַב לָנָא חַיֵּי הַב לָנָא מְזוֹנֵי [תן לנו חיים, תן לנו מזון]. כִּי הוּא הַבַּעַל עֲבֵרָה, הַיְנוּ שֶׁהוּא הַבַּעַל שֶׁל הָעֲבֵרָה וְצָרִיךְ לִתֵּן לָהֶם חַיֵּי וּמְזוֹנֵי.
 
 
-These Destroyers and Accusers cry out, “Give us life! Give us food!” He [the sinner] is the *ba'al aveirah* (literally, the “husband or owner of sin”). They cry out to the one who committed the sin, who brought them into existence. He is literally their owner and is responsible for them. He is the one who must provide them with food and sustenance.¹⁴⁴ 1:2).
+These Destroyers and Accusers cry out, “Give us life! Give us food!” He [the sinner] is the *ba'al aveirah* (literally, the “husband or owner of sin”). They cry out to the one who committed the sin, who brought them into existence. He is literally their owner and is responsible for them. He is the one who must provide them with food and sustenance.¹⁴⁴
 
 footnotes:
-¹⁴⁴ These Destroyers and Accusers are sustained by performing their mission – namely, by accusing and punishing the sinner who created them (see Rabbi Moshe Cordevero, Tomer Devorah
+¹⁴⁴ These Destroyers and Accusers are sustained by performing their mission – namely, by accusing and punishing the sinner who created them (see Rabbi Moshe Cordevero, Tomer Devorah 1:2).
 
 
 ###### Sichot HaRan 89:5
@@ -7392,12 +7392,12 @@ He may argue that these sins were forced onto him. Yet they all resulted from hi
 וְהַתִּקּוּן הוּא: שֶׁיִּלְמַד לַעֲשׂוֹת וּלְקַיֵּם הַשְּׁלֹשׁ עֶשְׂרֵה מִדּוֹת שֶׁל רַחֲמִים וַחֲסָדִים. דְּהַיְנוּ שֶׁיִּהְיֶה לוֹ רַחֲמָנוּת וְיַרְבֶּה לַעֲשׂוֹת חֶסֶד, וִיקַיֵּם כָּל הַשְּׁלֹשׁ עֶשְׂרֵה מִדּוֹת שֶׁל רַחֲמִים. כִּי עַל־יְדֵי שֶׁמְּקַיֵּם הַשְּׁלֹשׁ עֶשְׂרֵה מִדּוֹת שֶׁל רַחֲמִים עַל־יְדֵי־זֶה הוּא מְעוֹרֵר לְמַעְלָה הַשְּׁלֹשׁ עֶשְׂרֵה מִדּוֹת הָעֶלְיוֹנִים שֶׁל רַחֲמִים וְעַל־יְדֵי־זֶה נִכְנָעִין וְעוֹבְרִין הַמְחַבְּלִים שֶׁנַּעֲשׂוּ עַל־יְדֵי הָעֲבֵרוֹת בִּבְחִינַת: "אֵל מֶלֶךְ יוֹשֵׁב עַל כִּסֵּא רַחֲמִים וְכוּ' מוֹחֵל עֲווֹנוֹת עַמּוֹ מַעֲבִיר רִאשׁוֹן רִאשׁוֹן".
 
 
-The remedy for this is to learn and to observe the Thirteen Attributes of Divine Mercy.¹⁴⁵ 17b; *Zohar* III, 128a, 185b; *Zohar Chadash* 24c. You must fulfill these Thirteen Attributes by displaying mercy and doing good deeds.¹⁴⁶ 1:2. When you do this, the revelation of the Thirteen Attributes within you stimulates the Thirteen Attributes of Mercy on high, which humble and eliminate the Destroyer bred by your sins. We pray, “God, King, sitting on a throne of mercy … forgiving the sins of His people, removing the first one first.”¹⁴⁷and on Yom Kippur. Cf. *Rosh HaShanah* 17a. This prayer introduces the Thirteen Attributes.
+The remedy for this is to learn and to observe the Thirteen Attributes of Divine Mercy.¹⁴⁵ You must fulfill these Thirteen Attributes by displaying mercy and doing good deeds.¹⁴⁶ When you do this, the revelation of the Thirteen Attributes within you stimulates the Thirteen Attributes of Mercy on high, which humble and eliminate the Destroyer bred by your sins. We pray, “God, King, sitting on a throne of mercy … forgiving the sins of His people, removing the first one first.”¹⁴⁷ This prayer introduces the Thirteen Attributes.
 
 footnotes:
-¹⁴⁵ Stated in Exodus 34:6-7 and in Micah 7:18-20. Cf. Rosh HaShanah
-¹⁴⁶ For details on how to accomplish this, see Tomer Devorah
-¹⁴⁷ Prayer said in Selichot
+¹⁴⁵ Stated in Exodus 34:6-7 and in Micah 7:18-20. Cf. Rosh HaShanah 17b; Zohar III, 128a, 185b; Zohar Chadash 24c.
+¹⁴⁶ For details on how to accomplish this, see Tomer Devorah 1:2.
+¹⁴⁷ Prayer said in Selichot and on Yom Kippur. Cf. Rosh HaShanah 17a.
 
 
 ###### Sichot HaRan 89:8
@@ -7463,10 +7463,10 @@ We must now understand how God sustains these angels of destruction.
 דַּע, כִּי יֵשׁ בַּסִּטְרָא אָחֳרָא בְּחִינַת רִאשׁוֹן לָרִאשׁוֹנִים, דְּהַיְנוּ בְּחִינַת אֱדוֹם שֶׁנִּקְרָא רִאשׁוֹן כְּמוֹ שֶׁכָּתוּב (בְּרֵאשִׁית כב): "וַיֵּצֵא הָרִאשׁוֹן אַדְמוֹנִי", וְהוּא בְּחִינַת רִאשׁוֹן לָרִאשׁוֹנִים, דְּהַיְנוּ שֶׁהוּא רִאשׁוֹן לְהָעֲבֵרוֹת הָרִאשׁוֹנִים הַנַּ"ל, כִּי כֻּלָּם נִמְשָׁכִים וּבָאִים עַל־יָדוֹ.
 
 
-There is the first among the first on the Other Side (*Likutey Moharan* I, 242). It is written, “Edom, the first one, went out”¹⁴⁸, from which Esau derives this second name (cf. Genesis 25:30; *Mavoh She'arim* 2:2:8; *Shemot Rabbah* 15:2). (Genesis 25:25). Therefore, Edom is the first of the first. This is the first one of the initial sins, resulting in all the others.
+There is the first among the first on the Other Side (*Likutey Moharan* I, 242). It is written, “Edom, the first one, went out”¹⁴⁸ (Genesis 25:25). Therefore, Edom is the first of the first. This is the first one of the initial sins, resulting in all the others.
 
 footnotes:
-¹⁴⁸ This verse is usually translated, “The first one came out red.” In Hebrew, red is Edom
+¹⁴⁸ This verse is usually translated, “The first one came out red.” In Hebrew, red is Edom, from which Esau derives this second name (cf. Genesis 25:30; Mavoh She'arim 2:2:8; Shemot Rabbah 15:2).
 
 
 ###### Sichot HaRan 89:14
@@ -7477,10 +7477,10 @@ footnotes:
 כִּי בֶּאֱמֶת לְפִי גֹּדֶל קְדֻשַּׁת יִשְׂרָאֵל, אֵין רָאוּי לָהֶם כְּלָל לַעֲשׂוֹת עֲבֵרוֹת ח"ו, רַק מֵחֲמַת תֹּקֶף הַגָּלוּת שֶׁסּוֹבְלִים מֵהָאֻמּוֹת עַל־יְדֵי מִסִּים וְאַרְנוֹנִיּוֹת, מֵחֲמַת זֶה בָּאִים לַעֲבֵרוֹת ח"ו. נִמְצָא שֶׁכָּל הָעֲבֵרוֹת נִמְשָׁכִים עַל־יְדֵי אֱדוֹם, עַל־יְדֵי שֶׁאָנוּ מְסוּרִים בַּגָּלוּת אֶצְלוֹ וְהוּא בְּחִינַת רִאשׁוֹן לָרִאשׁוֹנִים כַּנַּ"ל.
 
 
-The Jewish people are so holy that they should not sin at all. Our sins are a product of the Diaspora, where we are under the power of other nations and we must pay them taxes and levies. All sins therefore result from Edom, who is the cause of our exile.¹⁴⁹ star. Also see *Likutey Moharan* I, 20:6. This Edom is the first among the first.
+The Jewish people are so holy that they should not sin at all. Our sins are a product of the Diaspora, where we are under the power of other nations and we must pay them taxes and levies. All sins therefore result from Edom, who is the cause of our exile.¹⁴⁹ This Edom is the first among the first.
 
 footnotes:
-¹⁴⁹ Our present state of exile is usually called “the exile of Edom.” It was brought about by Rome, which is often called Edom. The symbol of Rome is Mars, the red
+¹⁴⁹ Our present state of exile is usually called “the exile of Edom.” It was brought about by Rome, which is often called Edom. The symbol of Rome is Mars, the red star. Also see Likutey Moharan I, 20:6.
 
 
 ###### Sichot HaRan 89:15
@@ -7524,10 +7524,10 @@ This is accomplished through pity, which arouses the Thirteen Attributes of Merc
 אֲבָל הָעֲנִיִּים שֶׁאֵין לָהֶם מִדַּת רַחֲמָנוּת, מִפְּנֵי שֶׁהֵם בְּחִינַת "תֻּקְפָּא דְּדִינָא", [בְּחִינַת שִׁמְעוֹן שֶׁנֶּאֱמַר בּוֹ (בְּרֵאשִׁית מט): "אֲחַלְּקֵם בְּיַעֲקֹב וַאֲפִיצֵם בְּיִשְׂרָאֵל", שֶׁהֵם מְחַזְּרִין עַל הַפְּתָחִים (בְּרֵאשִׁית רַבָּא צח). וְשִׁמְעוֹן הוּא בְּחִינַת גְּבוּרוֹת וְדִינִים כַּמּוּבָא (זֹהַר בְּרֵאשִׁית רלו: שְׁמוֹת ו.)]
 
 
-The poor are in the category of strict justice, rather than mercy from Above.¹⁵⁰ I, 13b). Regarding Simeon, it is written, “I will divide them in Jacob and scatter them in Israel” (Genesis 49:7). The Simeonites will go from door to door accepting charity (*Bereshit Rabbah* 98:10). Therefore, Simeon is in the category of strict justice from Above (*Zohar* I, 236a).
+The poor are in the category of strict justice, rather than mercy from Above.¹⁵⁰ Regarding Simeon, it is written, “I will divide them in Jacob and scatter them in Israel” (Genesis 49:7). The Simeonites will go from door to door accepting charity (*Bereshit Rabbah* 98:10). Therefore, Simeon is in the category of strict justice from Above (*Zohar* I, 236a).
 
 footnotes:
-¹⁵⁰ The poor are the female element, associated with justice (Zohar
+¹⁵⁰ The poor are the female element, associated with justice (Zohar I, 13b).
 
 
 ###### Sichot HaRan 89:19
@@ -7687,10 +7687,10 @@ Sleep is only one-sixtieth of death. The vision is therefore only one-sixtieth o
 סְגֻלָּה לְהַתְמָדָה, שֶׁיִּזְכֶּה לִהְיוֹת מַתְמִיד בְּלִמּוּדוֹ, הוּא לְהִזָּהֵר לִבְלִי לְדַבֵּר עַל שׁוּם אִישׁ יִשְׂרְאֵלִי.
 
 
-If you want to study with continuous diligence, be careful never to speak against a fellow Jew.¹⁵¹ #160).
+If you want to study with continuous diligence, be careful never to speak against a fellow Jew.¹⁵¹
 
 footnotes:
-¹⁵¹ This was said on the day before Rosh HaShanah 5571 (September 28, 1810), shortly before the Rebbe's demise. It was given in response to a request for advice on how to achieve diligence in study (Tzaddik
+¹⁵¹ This was said on the day before Rosh HaShanah 5571 (September 28, 1810), shortly before the Rebbe's demise. It was given in response to a request for advice on how to achieve diligence in study (Tzaddik #160).
 
 
 ###### Sichot HaRan 91:2
@@ -7712,10 +7712,10 @@ When the bride is beautiful, love is perfect (cf. Song of Songs 4:7). But when t
 כְּמוֹ כֵן הַתּוֹרָה נִקְרֵאת כַּלָּה, כְּמוֹ שֶׁכָּתוּב (דְּבָרִים לג): "תּוֹרָה צִוָּה לָנוּ מֹשֶׁה מוֹרָשָׁה" וְדָרְשׁוּ רַבּוֹתֵינוּ ז"ל (בְּרָכוֹת נז. פְּסָחִים מט:): "אַל תִּקְרֵי מוֹרָשָׁה אֶלָּא מְאוֹרָסָה", וְכָל אֶחָד מִיִּשְׂרָאֵל יֵשׁ לוֹ אוֹת בַּתּוֹרָה, כִּי שִׁשִּׁים רִבּוֹא אוֹתִיּוֹת הַתּוֹרָה כְּנֶגֶד שִׁשִּׁים רִבּוֹא נִשְׁמוֹת יִשְׂרָאֵל.
 
 
-The Torah is a bride. It is written, “Moses charged us with the Torah, a heritage for the congregation of Jacob” (Deuteronomy 33:4). The Talmud says: Do not read *MoRaShah* (heritage) but *Me’uRaSah* (the betrothed): “Moses charged us with the Torah, the betrothed of the congregation of Jacob” (*Berakhot* 57a; *Pesachim* 49b). Every Jew is a letter in the Torah. The 600,000 letters of the Torah parallel the 600,000 Jewish souls.¹⁵², *Shir HaShirim* 74d. Cf. *Likutey Moharan* I, 2:6, 24:3, 273. The Torah is the root of all Jewish souls.
+The Torah is a bride. It is written, “Moses charged us with the Torah, a heritage for the congregation of Jacob” (Deuteronomy 33:4). The Talmud says: Do not read *MoRaShah* (heritage) but *Me’uRaSah* (the betrothed): “Moses charged us with the Torah, the betrothed of the congregation of Jacob” (*Berakhot* 57a; *Pesachim* 49b). Every Jew is a letter in the Torah. The 600,000 letters of the Torah parallel the 600,000 Jewish souls.¹⁵² The Torah is the root of all Jewish souls.
 
 footnotes:
-¹⁵² Zohar Chadash
+¹⁵² Zohar Chadash, Shir HaShirim 74d. Cf. Likutey Moharan I, 2:6, 24:3, 273.
 
 
 ###### Sichot HaRan 91:4
@@ -7839,10 +7839,10 @@ Your years of stability are those of fullness, when all your powers are perfect 
 כִּי הַלְּבָנָה בִּשְׁעַת הַמּוֹלָד הִיא קְטַנָּה וְאַחַר־כָּךְ עוֹלָה וְנִגְדֶּלֶת עַד שֶׁבָּאָה נֶגֶד הַשֶּׁמֶשׁ. וַאֲזַי הוּא בְּחִינַת עֲמִידָה. וְאַחַר־כָּךְ יוֹרֶדֶת וְנִקְטֶנֶת.
 
 
-The new moon is very small. Then it waxes until it is opposite the sun,¹⁵³, *Rosh HaShanah* 2:6, 8. when it reaches its greatest size and remains stable. It then begins to wane and decrease in size.
+The new moon is very small. Then it waxes until it is opposite the sun,¹⁵³ when it reaches its greatest size and remains stable. It then begins to wane and decrease in size.
 
 footnotes:
-¹⁵³ Cf. Tosfot Yom Tov
+¹⁵³ Cf. Tosfot Yom Tov, Rosh HaShanah 2:6, 8.
 
 
 ###### Sichot HaRan 92:8
@@ -7878,10 +7878,10 @@ The more people repeat a statement, the more benign it becomes.
 וְזֶה בְּחִינַת שֶׁל "הַהַיְנוּ דְּאָמְרֵי אִינְשֵׁי" שֶׁהֵם דִּבּוּרִים שֶׁל גּוֹיִים וְאַחַר־כָּךְ כְּשֶׁבָּאוּ בְּתוֹךְ יִשְׂרָאֵל שֶׁנִּדְבְּרוּ בֵּינֵיהֶם עַל־יְדֵי־זֶה נִמְתְּקוּ וְנַעֲשׂוּ מֵהֶם דְּבָרִים עֶלְיוֹנִים.
 
 
-Often the Talmud says, “It is what people say.”¹⁵⁵ 2b, 5b, 48a, 62b; *Shabbat* 54a, 62b, 145b; *Yoma* 18a, 20b, 75b; *Ta'anit* 6b, 33a; *Megilah* 4a, 12a, 14b; *Chagigah* 2b, 15b; *Moed Katan* 9b; *Yebamot* 63b; *Gittin* 63b; *Bava Kama* 91a, 92b; *Bava Metzia* 59a, 85a; *Bava Batra* 5a, 16b; *Sanhedrin* 7a, 44a, 82a, 95b, 103a, etc. There are non-Jewish sayings that enter Jewish conversation. They are then elevated to become lofty concepts.
+Often the Talmud says, “It is what people say.”¹⁵⁵ There are non-Jewish sayings that enter Jewish conversation. They are then elevated to become lofty concepts.
 
 footnotes:
-¹⁵⁵ Berakhot
+¹⁵⁵ Berakhot 2b, 5b, 48a, 62b; Shabbat 54a, 62b, 145b; Yoma 18a, 20b, 75b; Ta'anit 6b, 33a; Megilah 4a, 12a, 14b; Chagigah 2b, 15b; Moed Katan 9b; Yebamot 63b; Gittin 63b; Bava Kama 91a, 92b; Bava Metzia 59a, 85a; Bava Batra 5a, 16b; Sanhedrin 7a, 44a, 82a, 95b, 103a, etc.
 
 
 ###### Sichot HaRan 92:11
@@ -7906,10 +7906,10 @@ These sayings are like seawater. Seawater is too salty to drink. But when it tra
 דַּע שֶׁיֵּשׁ אוֹר שֶׁהוּא מֵאִיר בְּאֶלֶף עוֹלָמוֹת.
 
 
-Know! There is a light that shines in a thousand worlds.¹⁵⁶ #185). It was said on the *vach nacht*(watch night), the night before his son's *brit milah* (*Avenehah Barzel*, p. 32, #41). The child was born on a Shabbat, and this lesson was delivered when R' Leib Dayan brought fish to the Rebbe for the circumcision feast (*Yemey Moharnat* #14). For a detailed explanation of this lesson, see *Likutey Halakhot*, *Edut*4; ibid., *Pesach*9; ibid., *Kiddushin* 3:16; *Zimrat Ha'aretz*, p. 105b.
+Know! There is a light that shines in a thousand worlds.¹⁵⁶
 
 footnotes:
-¹⁵⁶ This was said before Chanukah 5567/1806, during the week of the circumcision of the Rebbe's son, Yaakov (Tzaddik
+¹⁵⁶ This was said before Chanukah 5567/1806, during the week of the circumcision of the Rebbe's son, Yaakov (Tzaddik #185). It was said on the vach nacht (watch night), the night before his son's brit milah (Avenehah Barzel, p. 32, #41). The child was born on a Shabbat, and this lesson was delivered when R' Leib Dayan brought fish to the Rebbe for the circumcision feast (Yemey Moharnat #14). For a detailed explanation of this lesson, see Likutey Halakhot, Edut 4; ibid., Pesach 9; ibid., Kiddushin 3:16; Zimrat Ha'aretz, p. 105b.
 
 
 ###### Sichot HaRan 93:2
@@ -8063,10 +8063,10 @@ One who does not understand this concept does not know why he is happy now.
 וְאֵינוֹ יוֹדֵעַ הַיִּחוּד שֶׁל "בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד".
 
 
-He does not understand how we speak of God’s unity in the second line of the *Shma*, “Blessed is the name of the glory of His kingdom forever and ever.”¹⁵⁷ itself is taken from the Torah (Deuteronomy 6:4-9). This second line, however, is not in the Torah, but is mentioned in *Targum Yonatan* on Deuteronomy 6:4. The first line of the *Shma*, “Hear O Israel,” is called the upper unification, while this second line is called the lower unification (*Zohar* I, 18b). See *Likutey Halakhot*, *Edut*4:15.
+He does not understand how we speak of God’s unity in the second line of the *Shma*, “Blessed is the name of the glory of His kingdom forever and ever.”¹⁵⁷
 
 footnotes:
-¹⁵⁷ The Shma
+¹⁵⁷ The Shma itself is taken from the Torah (Deuteronomy 6:4-9). This second line, however, is not in the Torah, but is mentioned in Targum Yonatan on Deuteronomy 6:4. The first line of the Shma, “Hear O Israel,” is called the upper unification, while this second line is called the lower unification (Zohar I, 18b). See Likutey Halakhot, Edut 4:15.
 
 
 ###### Sichot HaRan 93:16
@@ -8077,11 +8077,11 @@ footnotes:
 וְאֵינוֹ יוֹדֵעַ מַה זּוֹ "צִיקֵי קְדֵרָה" שֶׁאָמְרוּ רַבּוֹתֵינוּ ז"ל (פְּסָחִים נו.): "מָשָׁל לְבַת מֶלֶךְ שֶׁהֵרִיחָה צִיקֵי קְדֵרָה, תֹּאמַר – יֵשׁ לָהּ גְּנַאי, לֹא תֹּאמַר – יֵשׁ לָהּ צַעַר.
 
 
-It is customary to say this line quietly. The Talmud explains the reason with a parable. A princess smells a pudding called *Tzikey Kederah*, a savory pudding made by the lower classes. If she asks for it, she is disgraced; if she does not, she is discomforted. Her servants therefore bring it to her quietly.¹⁵⁸ 56a; *Likutey Halakhot* loc. cit. 4:16. *Tzikey Kederah* is a pudding made of minced meat cooked with wine and spices. Cf. *HaMetargem* ad loc.; *Yoma* 75a; *Bava Metzia* 77b; *Chulin* 77b; *Ketubot* 65a.
+It is customary to say this line quietly. The Talmud explains the reason with a parable. A princess smells a pudding called *Tzikey Kederah*, a savory pudding made by the lower classes. If she asks for it, she is disgraced; if she does not, she is discomforted. Her servants therefore bring it to her quietly.¹⁵⁸
 He who does not understand the reason for a vindictive sage does not understand the significance of the *Tzikey Kederah*.
 
 footnotes:
-¹⁵⁸ Pesachim
+¹⁵⁸ Pesachim 56a; Likutey Halakhot loc. cit. 4:16. Tzikey Kederah is a pudding made of minced meat cooked with wine and spices. Cf. HaMetargem ad loc.; Yoma 75a; Bava Metzia 77b; Chulin 77b; Ketubot 65a.
 
 
 ###### Sichot HaRan 93:17
@@ -8092,11 +8092,11 @@ footnotes:
 וְאֵינוֹ יוֹדֵעַ מַה זּוֹ ח"שׂ מֵחַשְׁמַ"ל, וְאֵינוֹ יוֹדֵעַ מַה זּוֹ נֹגַהּ כְּמוֹ שֶׁכָּתוּב (יְחֶזְקֵאל א): "וְנֹגַהּ לוֹ סָבִיב". וְאֵינוֹ יוֹדֵעַ מַהוּ מַעֲשֵׂה מֶרְכָּבָה. וְאֵינוֹ יוֹדֵעַ מַהוּ בְּרִית. וְאֵינוֹ יוֹדֵעַ מִפְּנֵי מָה חוֹלְקִין עָלָיו.
 
 
-He also does not understand the meaning of the first two letters, *Chet Shin*, of *ChaShmal*, the electrum seen in Ezekiel’s vision.¹⁵⁹ (quietness). See *Chagigah*13b, where the word *Chashmal* is broken into two words, *Chash Mal* (quietness speaking). In the Kabbalah, the *Chashmal* is the force protecting the holy from the unholy, and the *Chash* is the part closest to the *Kelipat Nogah* (*Etz Chaim*, *Sha'ar Kelipat Nogah* 2; *Mavoh She'arim* 3:2:14; *Likutey Moharan* I, 19:3, 41, 82, 127). He also does not know the meaning of *Nogah*, the brightness in Ezekiel’s vision, mentioned in the verse, “A brightness round about it”¹⁶⁰ (the bright husk), the intermediary between the realm of holiness and the realm of evil. Through this *kelipah*, the husks of absolute evil are nourished, and it is man's task to turn it all into good (*Etz Chaim*, loc. cit. 4, *Sha'ar HaKelipot* 3; *Likutey Moharan* 19:5). (Ezekiel 1:4). He also does not know the workings of the *Merkavah*, the Divine Chariot (cf. *Chagigah* 2:1). He does not understand the concept of the covenant, nor why people dispute him.
+He also does not understand the meaning of the first two letters, *Chet Shin*, of *ChaShmal*, the electrum seen in Ezekiel’s vision.¹⁵⁹ He also does not know the meaning of *Nogah*, the brightness in Ezekiel’s vision, mentioned in the verse, “A brightness round about it”¹⁶⁰ (Ezekiel 1:4). He also does not know the workings of the *Merkavah*, the Divine Chariot (cf. *Chagigah* 2:1). He does not understand the concept of the covenant, nor why people dispute him.
 
 footnotes:
-¹⁵⁹ These two letters spell ChaSh
-¹⁶⁰ This refers to the Kelipat Nogah
+¹⁵⁹ These two letters spell ChaSh (quietness). See Chagigah 13b, where the word Chashmal is broken into two words, Chash Mal (quietness speaking). In the Kabbalah, the Chashmal is the force protecting the holy from the unholy, and the Chash is the part closest to the Kelipat Nogah (Etz Chaim, Sha'ar Kelipat Nogah 2; Mavoh She'arim 3:2:14; Likutey Moharan I, 19:3, 41, 82, 127).
+¹⁶⁰ This refers to the Kelipat Nogah (the bright husk), the intermediary between the realm of holiness and the realm of evil. Through this kelipah, the husks of absolute evil are nourished, and it is man's task to turn it all into good (Etz Chaim, loc. cit. 4, Sha'ar HaKelipot 3; Likutey Moharan 19:5).
 
 
 ###### Sichot HaRan 93:18
@@ -8118,11 +8118,11 @@ The Mashiach understands this concept perfectly.
 אֲבָל הַצַּדִּיקִים, אֵינָם יוֹדְעִים אֶלָּא כְּשֶׁעוֹשִׂין מֵאֲלָפִים מֵאוֹת. וְאֵלּוּ הַצַּדִּיקִים שֶׁהֵם נוֹקְמִין וְנוֹטְרִים שֶׁיְּכוֹלִים לַעֲשׂוֹת מֵאֲלָפִים מֵאוֹת, הֵם חֲגוֹרָה לַמָּשִׁיחַ, כִּי אָמְרוּ רַבּוֹתֵינוּ ז"ל: "אִם רָאִיתָ תַּלְמִיד־חָכָם שֶׁהוּא נוֹקֵם וְנוֹטֵר כְּנָחָשׁ – חָגְרֵהוּ עַל מָתְנֶיךָ", הַיְנוּ בְּחִינַת חֲגוֹרָה לַמָּשִׁיחַ, שֶׁנֶּאֱמַר בּוֹ (יְשַׁעְיָה י"א): "וְהָיָה צֶדֶק אֵזוֹר מָתְנָיו" כְּתַרְגּוּמוֹ: 'וִיהוֹן צַדִּיקַיָּא סְחוֹר סְחוֹר לֵהּ', הַיְנוּ בְּחִינַת 'מָתִין מָתִין' דְּהַיְנוּ מֵאוֹת.
 
 
-Tzaddikim, however, cannot comprehend it unless they themselves can divide the thousands into hundreds. These are the tzaddikim who are vengeful and vindictive, and these tzaddikim are the Mashiach’s belt. The Talmud teaches, “If you see a sage who is vengeful and vindictive like a snake, bind him around your waist.” This is the Mashiach’s belt. Regarding the Mashiach, it is written, “The belt around his loins shall be righteousness” (Isaiah 11:5). *Targum Yonatan* renders this: “And tzaddikim shall be all around him.” This is the concept of “*Matun matun* – waiting, waiting”¹⁶¹20a: “Waiting, waiting is worth 400 *zuzim*.” Cf. *Rashi* ad loc. – the aspect of hundreds.¹⁶² (waiting) is related to the word *MaTNav* (his loins). With the inclusion of an *Alef*, as above, *MaTUN* (מתון) also becomes *MAOT* (מאות, hundreds). This waiting represents the “patience” necessary to turn the thousands into hundreds. Those who can do so, are the *matun*, i.e., “belt” of Mashiach, as the Rebbe now explains.
+Tzaddikim, however, cannot comprehend it unless they themselves can divide the thousands into hundreds. These are the tzaddikim who are vengeful and vindictive, and these tzaddikim are the Mashiach’s belt. The Talmud teaches, “If you see a sage who is vengeful and vindictive like a snake, bind him around your waist.” This is the Mashiach’s belt. Regarding the Mashiach, it is written, “The belt around his loins shall be righteousness” (Isaiah 11:5). *Targum Yonatan* renders this: “And tzaddikim shall be all around him.” This is the concept of “*Matun matun* – waiting, waiting”¹⁶¹ – the aspect of hundreds.¹⁶²
 
 footnotes:
-¹⁶¹ Berakhot
-¹⁶² MaTuN
+¹⁶¹ Berakhot 20a: “Waiting, waiting is worth 400 zuzim.” Cf. Rashi ad loc.
+¹⁶² MaTuN (waiting) is related to the word MaTNav (his loins). With the inclusion of an Alef, as above, MaTUN (מתון) also becomes MAOT (מאות, hundreds). This waiting represents the “patience” necessary to turn the thousands into hundreds. Those who can do so, are the matun, i.e., “belt” of Mashiach, as the Rebbe now explains.
 
 
 ###### Sichot HaRan 93:20
@@ -8227,10 +8227,10 @@ A name is a garment. It is written, “I am God; that is My name and My glory”
 כִּי הַקָּדוֹשׁ־בָּרוּךְ־הוּא נִקְרָא הֲוָיָ"ה, כִּי בְּשֵׁם הֲוָיָ"ה נִתְהַוָּה כָּל הָעוֹלָמוֹת, אֲבָל לְמַעְלָה מִכָּל הָעוֹלָמוֹת – אֵין לוֹ שֵׁם, כִּי לְמַעְלָה מִכָּל הָעוֹלָמוֹת אִי אֶפְשָׁר לְהַשִּׂיג אוֹתוֹ וְזֶהוּ (תְּהִלִּים קלח־ב): "כִּי הִגְדַּלְתָּ עַל כָּל שִׁמְךָ אִמְרָתֶךָ". 'אִמְרָתֶךָ' זוֹ הַפְּעֻלָּה, כִּי 'בְּמַאֲמָר נִבְרָא הָעוֹלָם' (אָבוֹת ה־א) דְּהַיְנוּ הַפְּעֻלָּה.
 
 
-God is called by the Tetragrammaton, *YHVH*. This Name comes from a root meaning existence.¹⁶³(to be), and its present tense, *hoveh* (see *Orach Chaim* 5:1; *Rashbam* on Exodus 3:14; *Chayey Nefesh* 56). It is this Name that gives existence to all creation. However, above all worlds, God has no name. This is a realm where He cannot be grasped at all. It is written, “For greater than Your Name is Your word” (Psalms 138:2). God’s action is the saying with which He created the world (cf. *Avot* 5:1). “Your word” is therefore God’s action.
+God is called by the Tetragrammaton, *YHVH*. This Name comes from a root meaning existence.¹⁶³ It is this Name that gives existence to all creation. However, above all worlds, God has no name. This is a realm where He cannot be grasped at all. It is written, “For greater than Your Name is Your word” (Psalms 138:2). God’s action is the saying with which He created the world (cf. *Avot* 5:1). “Your word” is therefore God’s action.
 
 footnotes:
-¹⁶³ The Tetragrammaton comes from the root hayah
+¹⁶³ The Tetragrammaton comes from the root hayah (to be), and its present tense, hoveh (see Orach Chaim 5:1; Rashbam on Exodus 3:14; Chayey Nefesh 56).
 
 
 ###### Sichot HaRan 95:6
@@ -8296,10 +8296,10 @@ There are people who complete the mission associated with their name in the midd
 וְזֶהוּ שֶׁקּוֹרִין לְחוֹלֶה שֵׁם אַחֵר, כִּי הַשֵּׁם שֶׁיֵּשׁ לוֹ מִקֹּדֶם כְּבָר עָשָׂה הַפְּעֻלָּה שֶׁלּוֹ כְּפִי אוֹתוֹ הַשֵּׁם שֶׁהָיָה לוֹ, וְהָיָה רָאוּי לוֹ לָמוּת, לְפִיכָךְ קוֹרְאִין לוֹ שֵׁם אַחֵר שֶׁיִּהְיֶה לוֹ פְּעֻלָּה אַחֶרֶת וְיוּכַל לִחְיוֹת עוֹד כַּמָּה שָׁנִים עַל־יְדֵי שֶׁקּוֹרְאִין לוֹ שֵׁם אַחֵר כְּדֵי לַעֲשׂוֹת הַפְּעֻלָּה כְּפִי אוֹתוֹ הַשֵּׁם.
 
 
-It is customary to give a new name to a dangerously ill person.¹⁶⁴ 335:10 in *Hagah*;*Even HaEzer* 129:18. The sick person has already fulfilled his destiny according to his original name and is therefore ready to die. We then give him a new name, thereby also giving him a new mission. The sick person can now continue to live and to complete the mission associated with his new name.
+It is customary to give a new name to a dangerously ill person.¹⁶⁴ The sick person has already fulfilled his destiny according to his original name and is therefore ready to die. We then give him a new name, thereby also giving him a new mission. The sick person can now continue to live and to complete the mission associated with his new name.
 
 footnotes:
-¹⁶⁴ Yoreh Dei'ah
+¹⁶⁴ Yoreh Dei'ah 335:10 in Hagah; Even HaEzer 129:18.
 
 
 ###### Sichot HaRan 95:12
@@ -8310,10 +8310,10 @@ footnotes:
 וְעַל־כֵּן מֹשֶׁה רַבֵּנוּ, ע"ה, הָיָה לוֹ כַּמָּה שֵׁמוֹת, כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ ז"ל (סַנְהֶדְרִין יט:), כִּי בְּכָל פַּעַם עָשָׂה הַפְּעֻלָּה שֶׁלּוֹ כְּבָר לְפִי הַשֵּׁם וְהָיָה צָרִיךְ בְּכָל פַּעַם שֵׁם אַחֵר לַעֲשׂוֹת פְּעֻלּוֹת אֲחֵרוֹת כַּנַּ"ל.
 
 
-Our Sages say that Moses had many names.¹⁶⁵ 19b, the verse in I Chronicles 4:18 is interpreted to refer to the names of Moses, giving us Jered, Avigdor, Heber, Avi Sokho, Yekutiel and Avi Zanoah as his names (cf. *Targum*; *Radak* ad loc.). In *Sotah* 12a, the name Toviah is also given. In *Vayikra Rabbah* 1:3, all these names are mentioned, as well as Shemayah ben Netanel, from I Chronicles 24:6 (cf. *Targum* ad loc.). See also *Yalkut Shemoni* on Exodus 2:10 (#166); *Seder HaDorot*, Year 2368. Moses had many missions in life. He therefore required a different name for each one of his great tasks.
+Our Sages say that Moses had many names.¹⁶⁵ Moses had many missions in life. He therefore required a different name for each one of his great tasks.
 
 footnotes:
-¹⁶⁵ In Sanhedrin
+¹⁶⁵ In Sanhedrin 19b, the verse in I Chronicles 4:18 is interpreted to refer to the names of Moses, giving us Jered, Avigdor, Heber, Avi Sokho, Yekutiel and Avi Zanoah as his names (cf. Targum; Radak ad loc.). In Sotah 12a, the name Toviah is also given. In Vayikra Rabbah 1:3, all these names are mentioned, as well as Shemayah ben Netanel, from I Chronicles 24:6 (cf. Targum ad loc.). See also Yalkut Shemoni on Exodus 2:10 (#166); Seder HaDorot, Year 2368.
 
 
 
@@ -8415,10 +8415,10 @@ Still, you should remember enough (of the World to Come) that you do not lose it
 וַחֲכָמֵינוּ ז"ל, אָמְרוּ: 'שֶׁעָתִיד הַקָּדוֹשׁ־בָּרוּךְ־הוּא לְהַנְחִיל לְכָל צַדִּיק וְצַדִּיק שַׁ"י עוֹלָמוֹת' וְכוּ'.
 
 
-The Talmud teaches, “In the future, God will grant 310 worlds to each tzaddik”¹⁶⁶, *Mezuzah* 4; *Zimrat Ha'aretz* 106b. (*Uktzin* 3:12).
+The Talmud teaches, “In the future, God will grant 310 worlds to each tzaddik”¹⁶⁶ (*Uktzin* 3:12).
 
 footnotes:
-¹⁶⁶ This is explained in detail in Likutey Halakhot
+¹⁶⁶ This is explained in detail in Likutey Halakhot, Mezuzah 4; Zimrat Ha'aretz 106b.
 
 
 ###### Sichot HaRan 96:10
@@ -8462,11 +8462,11 @@ Each tzaddik builds his 310 worlds through strife.
 כִּי כָּל דִּבְרֵי הַמַּחֲלֹקֶת שֶׁכָּל אֶחָד מְדַבֵּר הֵם בְּחִינַת אֲבָנִים. כִּי הָאוֹתִיּוֹת נִקְרָאִים אֲבָנִים כַּמּוּבָא בְּסֵפֶר יְצִירָה (ד־יב) "שְׁתֵּי אֲבָנִים בּוֹנוֹת" וְכוּ', וְהֵם בְּחִינַת 'חַלּוּקֵי אֲבָנִים', כִּי הָאֲבָנִים הַבָּאִים עַל־יְדֵי דִּבְרֵיהֶם שֶׁל הַמַּחֲלֹקֶת, הֵם מְחֻלָּקִים וְאֵין לָהֶם חִבּוּר.
 
 
-Every spoken word of strife is like a stone, because the letters of the words are called stones. Thus, the *Sefer HaYetzirah*¹⁶⁷, *Sefarim*, *Samekh*54). states, “Two stones build two houses.”¹⁶⁸4:12. Cf. *Likutey Moharan* I, 18:6; ibid., II, 8:6, 79. Words of strife (*MaChLoKet*) are built of slippery (*MeChuLaKim*) stones (cf. I Samuel 17:40; *Zohar* III, 272a). Stones created through strife are therefore slippery and cannot be joined.
+Every spoken word of strife is like a stone, because the letters of the words are called stones. Thus, the *Sefer HaYetzirah*¹⁶⁷ states, “Two stones build two houses.”¹⁶⁸ Words of strife (*MaChLoKet*) are built of slippery (*MeChuLaKim*) stones (cf. I Samuel 17:40; *Zohar* III, 272a). Stones created through strife are therefore slippery and cannot be joined.
 
 footnotes:
-¹⁶⁷ "The Book of Creation,” the earliest Kabbalistic work, traditionally attributed to the Patriarch Abraham (see Shem HaGedolim
-¹⁶⁸ Sefer HaYetzirah
+¹⁶⁷ "The Book of Creation,” the earliest Kabbalistic work, traditionally attributed to the Patriarch Abraham (see Shem HaGedolim, Sefarim, Samekh 54).
+¹⁶⁸ Sefer HaYetzirah 4:12. Cf. Likutey Moharan I, 18:6; ibid., II, 8:6, 79.
 
 
 ###### Sichot HaRan 96:14
@@ -8499,10 +8499,10 @@ This is the peaceful home (cf. *Shabbat* 23b; *Likutey Moharan* I, 14:10). The t
 וְזֶה בְּחִינַת "לְהַנְחִיל אוֹהֲבַי יֵשׁ" (מִשְׁלֵי ח) (אוֹהֲבַי דַּיְקָא בְּחִינַת אַהֲבָה וְשָׁלוֹם, כִּי עַל־יְדֵי הַשָּׁלוֹם וְאַהֲבָה שֶׁעוֹשֶׂה בֵּין הַחַלּוּקֵי אֲבָנִים נַעֲשׂוּ הַשַּׁ"י עוֹלָמוֹת כַּנַּ"ל).
 
 
-It is written, “That I may give those who love Me substance (*yesh*)” (Proverbs 8:21). *YeSh* has the numerical value of 310. These are the 310 worlds.¹⁶⁹, *loc. cit*. Thus, “That I may give those who love Me 310.” [This is spelled out as a reward for love. Love and peace cement the slippery stones so that they might build the 310 worlds.]
+It is written, “That I may give those who love Me substance (*yesh*)” (Proverbs 8:21). *YeSh* has the numerical value of 310. These are the 310 worlds.¹⁶⁹ Thus, “That I may give those who love Me 310.” [This is spelled out as a reward for love. Love and peace cement the slippery stones so that they might build the 310 worlds.]
 
 footnotes:
-¹⁶⁹ This is actually the derivation in Uktzin
+¹⁶⁹ This is actually the derivation in Uktzin, loc. cit.
 
 
 ###### Sichot HaRan 96:17
@@ -8527,10 +8527,10 @@ footnotes:
 כִּי הַצַּדִּיק מַטֶּה כְּלַפֵּי חֶסֶד, וְדָן אֶת כָּל הַחוֹלְקִים עָלָיו לְכַף זְכוּת שֶׁכַּוָּנָתָם לְשֵׁם שָׁמַיִם, כִּי לֹא הָיָה הָעוֹלָם יָכוֹל לִסְבֹּל אוֹר שֶׁל הַצַּדִּיק שֶׁאוֹרוֹ גָּדוֹל מְאֹד לְהָעוֹלָם לְסָבְלוֹ.
 
 
-A tzaddik inclines to the side of kindness (cf. *Rosh HaShanah* 17a). He even presumes the merit of those who oppose him¹⁷¹ 1:6; *Shavuot* 30a; *Likutey Moharan* I, 282. – that their intention is for the sake of Heaven. The world cannot endure the light of a tzaddik. Those who oppose the tzaddik obscure his light enough so that the world can bear it.
+A tzaddik inclines to the side of kindness (cf. *Rosh HaShanah* 17a). He even presumes the merit of those who oppose him¹⁷¹ – that their intention is for the sake of Heaven. The world cannot endure the light of a tzaddik. Those who oppose the tzaddik obscure his light enough so that the world can bear it.
 
 footnotes:
-¹⁷¹ Cf. Avot
+¹⁷¹ Cf. Avot 1:6; Shavuot 30a; Likutey Moharan I, 282.
 
 
 ###### Sichot HaRan 96:19
@@ -8596,10 +8596,10 @@ It is written, “Pinchas … turned My wrath away from the children of Israel, 
 וְגַם עוֹשֶׂה לוֹ טוֹבָה, כִּי כְּשֶׁהַצַּדִּיק צָרִיךְ לֵילֵךְ מִדַּרְגָּא לְדַרְגָּה אֲזַי מְנַסִּים אוֹתוֹ, אִם יֵשׁ לוֹ כֹּחַ לַעֲמֹד בְּהֵיכַל הַמֶּלֶךְ (דָּנִיֵּאל א־ד), וְהֵיכַל הַמֶּלֶךְ הוּא בְּחִינַת פֶּה שֶׁל הַצַּדִּיק שֶׁנִּקְרָא הֵיכַל שֶׁהוּא בְּגִימַטְרִיָּא אֲדֹנָי, שֶׁהוּא בְּחִינַת פֶּה, כְּמוֹ שֶׁכָּתוּב מַלְכוּת פֶּה.
 
 
-Yet another benefit comes from such conflict. Before a tzaddik can rise from one level to the next, he is first tested (cf. *Shemot Rabbah* 2:3). Those who can advance are called, “Those who have the power to stand in the King’s palace” (Daniel 1:4; see “*His Wisdom*” #105). The King’s palace is the mouth of a tzaddik. Palace is *HeYKhaL*. Turn the letters into numbers and the *gematria* gives you God’s Name, *ADoNoY*.¹⁷² #18, 32a, 33b; *Likutey Moharan* I, 55:7. *HeYKhaL* is spelled *Hei* (5), *Yod* (10), *Khaf* (20), *Lamed* (30), which has the numerical value of 65. *ADoNoY*is spelled *Alef* (1), *Dalet* (4), *Nun* (50), *Yod* (10), which also has the numerical value of 65. The Name *Adonoy* is associated with *Malkhut*, the Divine attribute of Royalty (or Kingship) (cf. *Sha’arey Orah* 1; *Pardes Rimonim* 20:13). *Malkhut* is the mouth of the transcendental form, as we are taught, “Royalty is the mouth” (*Tikkuney Zohar*, Introduction, 17a). The King’s palace is therefore the mouth of a tzaddik.
+Yet another benefit comes from such conflict. Before a tzaddik can rise from one level to the next, he is first tested (cf. *Shemot Rabbah* 2:3). Those who can advance are called, “Those who have the power to stand in the King’s palace” (Daniel 1:4; see “*His Wisdom*” #105). The King’s palace is the mouth of a tzaddik. Palace is *HeYKhaL*. Turn the letters into numbers and the *gematria* gives you God’s Name, *ADoNoY*.¹⁷² The Name *Adonoy* is associated with *Malkhut*, the Divine attribute of Royalty (or Kingship) (cf. *Sha’arey Orah* 1; *Pardes Rimonim* 20:13). *Malkhut* is the mouth of the transcendental form, as we are taught, “Royalty is the mouth” (*Tikkuney Zohar*, Introduction, 17a). The King’s palace is therefore the mouth of a tzaddik.
 
 footnotes:
-¹⁷² Tikkuney Zohar
+¹⁷² Tikkuney Zohar #18, 32a, 33b; Likutey Moharan I, 55:7. HeYKhaL is spelled Hei (5), Yod (10), Khaf (20), Lamed (30), which has the numerical value of 65. ADoNoY is spelled Alef (1), Dalet (4), Nun (50), Yod (10), which also has the numerical value of 65.
 
 
 ###### Sichot HaRan 96:25
@@ -8624,10 +8624,10 @@ When one tzaddik opposes another, it is a test to see if the latter can stand in
 עַל־יְדֵי בְּשׂוֹרוֹת טוֹבוֹת, יְכוֹלִין לוֹמַר תְּהִלִּים.
 
 
-Good tidings can allow you to say Psalms.¹⁷³ #115. The reference there is to *Likutey Etzot*, *Tefilah* 98.
+Good tidings can allow you to say Psalms.¹⁷³
 
 footnotes:
-¹⁷³ See Alim LeTerufah
+¹⁷³ See Alim LeTerufah #115. The reference there is to Likutey Etzot, Tefilah 98.
 
 
 
@@ -8741,10 +8741,10 @@ Winter is pregnancy and summer is birth (*Tzaddik* #198).
 וְאָז דִּבֵּר עִמָּנוּ שִׂיחָה נִפְלָאָה וְנִשְׁכַּח הָרֹב וּמַה שֶּׁאֲנִי זוֹכֵר עֲדַיִן הוּא מַה שֶּׁדִּבֵּר אָז מֵעִנְיַן הַקַּיִץ שֶׁהָיָה אָז מְמַשְׁמֵשׁ וּבָא. כִּי שִׂיחָה זוֹ הָיְתָה אָז בִּימֵי נִיסָן קֹדֶם פֶּסַח בְּעֵת שֶׁהָיָה הַבְּרִית מִילָה שֶׁל בְּנוֹ שְׁלֹמֹה אֶפְרַיִם ז"ל בְּיוֹם שְׁלִישִׁי לַמִּילָה.
 
 
-The Rebbe then spoke wondrous words, but they were mostly forgotten. He spoke of the summer which was then approaching. This took place in Nisan, shortly before Pesach, on the third day after the *brit milah* of the Rebbe’s son, Shlomo Ephraim, of blessed memory.¹⁷⁴ Nisan 5565 (March 1805) (*Yemey Moharnat* #5; *Tzaddik* #153).
+The Rebbe then spoke wondrous words, but they were mostly forgotten. He spoke of the summer which was then approaching. This took place in Nisan, shortly before Pesach, on the third day after the *brit milah* of the Rebbe’s son, Shlomo Ephraim, of blessed memory.¹⁷⁴
 
 footnotes:
-¹⁷⁴ The child was born shortly before Rosh Chodesh
+¹⁷⁴ The child was born shortly before Rosh Chodesh Nisan 5565 (March 1805) (Yemey Moharnat #5; Tzaddik #153).
 
 
 ###### Sichot HaRan 98:11
@@ -8791,10 +8791,10 @@ The Rebbe spoke at length about this. He also discussed several other matters.
 כְּשֶׁאֶחָד מְדַבֵּר עִם חֲבֵרוֹ בְּיִרְאַת שָׁמַיִם, נַעֲשֶׂה "אוֹר יָשָׁר" וְ"אוֹר חוֹזֵר".
 
 
-When you speak to a friend about fear of God this creates both Direct Light and Reflected Light.¹⁷⁵ I, 184. The information he receives from you is Direct Light. What you gain from him is Reflected Light.
+When you speak to a friend about fear of God this creates both Direct Light and Reflected Light.¹⁷⁵ The information he receives from you is Direct Light. What you gain from him is Reflected Light.
 
 footnotes:
-¹⁷⁵ This entire conversation, word for word, is found in Likutey Moharan
+¹⁷⁵ This entire conversation, word for word, is found in Likutey Moharan I, 184.
 
 
 ###### Sichot HaRan 99:2
@@ -8816,10 +8816,10 @@ Sometimes the Reflected Light precedes the Direct Light. Your friend may have a 
 כִּי כְּשֶׁמְּדַבְּרִין עִם חֲבֵרוֹ בְּיִרְאַת־שָׁמַיִם, אַף שֶׁאֵין חֲבֵרוֹ מְקַבֵּל מִמֶּנּוּ, אַף־עַל־פִּי־כֵן הוּא מְקַבֵּל הִתְעוֹרְרוּת מֵחֲבֵרוֹ, כִּי עַל־יְדֵי הַהַכָּאָה שֶׁיָּצְאוּ הַדִּבּוּרִים מִפִּיו לַחֲבֵרוֹ, עַל־יְדֵי־זֶה חוֹזֵר הָאוֹר אֵלָיו (וְזֶהוּ בְּחִינַת אוֹר חוֹזֵר מַמָּשׁ הַמּוּבָא בַּכְּתָבִים עַיֵּן שָׁם).
 
 
-Sometimes when you speak to a friend about fear of Godl, he may not receive from your words. Still, you can receive from him as you can be motivated by your own words. The light of your words literally bounces off your friend and are reflected back to you. [This is literally the concept of the Reflected Light, as brought in the writings.¹⁷⁶, *Sha'ar HaAkudim* 5, 6. See also *Likutey Moharan* I, 76.]
+Sometimes when you speak to a friend about fear of Godl, he may not receive from your words. Still, you can receive from him as you can be motivated by your own words. The light of your words literally bounces off your friend and are reflected back to you. [This is literally the concept of the Reflected Light, as brought in the writings.¹⁷⁶]
 
 footnotes:
-¹⁷⁶ Etz Chaim
+¹⁷⁶ Etz Chaim, Sha'ar HaAkudim 5, 6. See also Likutey Moharan I, 76.
 
 
 ###### Sichot HaRan 99:4
@@ -9073,10 +9073,10 @@ If you are a person of faith, you will find it easier to repent (*Mey Nachal*II,
 כִּי הַתְּשׁוּבָה צְרִיכָה לִהְיוֹת תְּשׁוּבַת הַמִּשְׁקָל, דְּהַיְנוּ שֶׁכְּפִי הַתַּעֲנוּג שֶׁהָיָה לוֹ מֵהָעֲבֵרָה כֵּן יִהְיֶה לוֹ מַמָּשׁ צַעַר וְיִסּוּרִין.
 
 
-True repentance must be *Teshuvat HaMishkal* (balanced penitence), namely contrition and remorse equal to the enjoyment derived from the sin.¹⁷⁸, *Hilkhot Teshuvah* 6, 8; *Kol Bo* 67; *Sefer Chassidim* 167.
+True repentance must be *Teshuvat HaMishkal* (balanced penitence), namely contrition and remorse equal to the enjoyment derived from the sin.¹⁷⁸
 
 footnotes:
-¹⁷⁸ See Roke'ach
+¹⁷⁸ See Roke'ach, Hilkhot Teshuvah 6, 8; Kol Bo 67; Sefer Chassidim 167.
 
 
 ###### Sichot HaRan 102:14
@@ -9120,12 +9120,12 @@ However, heretics, without faith, will find repentance very difficult. He can si
 וְעַיֵּן בְּסֵפֶר "שְׁנֵי־לוּחוֹת־הַבְּרִית" בְּמַסֶּכֶת שָׁבוּעוֹת, שָׁם מְבֹאָר בְּיוֹתֵר גֹּדֶל עֹצֶם הָאִסּוּר לְהִסְתַּכֵּל בְּסִפְרֵי הַמְחַקְּרִים, וְהֵבִיא שָׁם: שֶׁמִּי שֶׁמִּסְתַּכֵּל בְּאֵלּוּ הַסְּפָרִים, אֵין לוֹ חֵלֶק לָעוֹלָם הַבָּא. וְהֵבִיא שָׁם בְּשֵׁם כַּמָּה גְּדוֹלֵי הַקַּדְמוֹנִים שֶׁהִפְלִיגוּ בְּעֹצֶם אִסּוּר זֶה שֶׁחָמוּר מִכָּל עֲבֵרוֹת שֶׁבַּתּוֹרָה (וְכֵן מְבֹאָר בְּכַמָּה סְפָרִים קְדוֹשִׁים).
 
 
-Look carefully in the *Shelah*,¹⁷⁹ ("Two Tablets of the Covenant"), by Rabbi Isaiah Horowitz of Prague (1556-1632). Page references are to the 5720/1960 Jerusalem edition. in the section entitled *Masekhta Shavuot*.¹⁸⁰. There you will find the stern prohibition against becoming involved in philosophy. He writes that one who studies philosophy can lose his portion in the World to Come (cf. *Sanhedrin* 90a). He also quotes the opinion of many earlier sages who all agree that this is among the worst possible sins. This is also discussed in many other sacred works.¹⁸¹ 25; *Teshuvot Rashba* 419; *Sefer HaYashar* 6:13; Rav Hai Gaon on *Chagigah* 14b (in *Eyn Yaakov*); *Sheviley Emunah*, p. 100; *Shiltey Giborim*, *Avodah Zarah*, *Rif*5b, #1; *Bartenura* on *Sanhedrin* 10:1; *HaGra*, *Yoreh Dei'ah* 179:13. The two books, *Machnia Zedim* and *Kinat HaShem Tzevahot*, are on this subject.
+Look carefully in the *Shelah*,¹⁷⁹ in the section entitled *Masekhta Shavuot*.¹⁸⁰ There you will find the stern prohibition against becoming involved in philosophy. He writes that one who studies philosophy can lose his portion in the World to Come (cf. *Sanhedrin* 90a). He also quotes the opinion of many earlier sages who all agree that this is among the worst possible sins. This is also discussed in many other sacred works.¹⁸¹
 
 footnotes:
-¹⁷⁹ Abbreviation for Shnei Luchot Habrit
-¹⁸⁰ ” Section on Shavuot,” 2:92b ff
-¹⁸¹ Teshuvot HaRosh
+¹⁷⁹ Abbreviation for Shnei Luchot Habrit ("Two Tablets of the Covenant"), by Rabbi Isaiah Horowitz of Prague (1556-1632). Page references are to the 5720/1960 Jerusalem edition.
+¹⁸⁰ ” Section on Shavuot,” 2:92b ff.
+¹⁸¹ Teshuvot HaRosh 25; Teshuvot Rashba 419; Sefer HaYashar 6:13; Rav Hai Gaon on Chagigah 14b (in Eyn Yaakov); Sheviley Emunah, p. 100; Shiltey Giborim, Avodah Zarah, Rif 5b, #1; Bartenura on Sanhedrin 10:1; HaGra, Yoreh Dei'ah 179:13. The two books, Machnia Zedim and Kinat HaShem Tzevahot, are on this subject.
 
 
 
@@ -9302,10 +9302,10 @@ A man can be well-versed in the Torah and still have no faith in God.
 וְאֵלּוּ הַחֲכָמִים שֶׁאֵין לָהֶם אֱמוּנָה נִקְרָאִים 'בַּעֲלֵי רָאֲתָן'.
 
 
-Such faithless scholars are like those infected with a brain disease called *Ra'asan*.¹⁸² 77b. This is counted among the 24 skin rashes, and is said to preclude marital relations. It may possibly be identified with syphilis.
+Such faithless scholars are like those infected with a brain disease called *Ra'asan*.¹⁸²
 
 footnotes:
-¹⁸² Ketubot
+¹⁸² Ketubot 77b. This is counted among the 24 skin rashes, and is said to preclude marital relations. It may possibly be identified with syphilis.
 
 
 ###### Sichot HaRan 106:5
@@ -9504,10 +9504,10 @@ Reading such expressions can greatly influence you to serve God.
 רַבִּי שִׁמְעוֹן בֶּן יוֹחַאי קִדֵּשׁ כָּל־כָּךְ אֶת לְשׁוֹן הַתַּרְגּוּם, עַד שֶׁאֲפִלּוּ שְׁאָר דְּבָרִים הַנִּכְתָּבִים בִּלְשׁוֹן תַּרְגּוּם יֵשׁ לָהֶם כֹּחַ לְעוֹרֵר לְהַשֵּׁם יִתְבָּרַךְ.
 
 
-When he used it in the *Zohar*, Rabbi Shimon bar Yochai made the Aramaic language of the *Targum* so holy that even other things written in this language have the power to arouse a person toward God.¹⁸⁴ 19; *Kokhavey Or*, p. 86, note 6.
+When he used it in the *Zohar*, Rabbi Shimon bar Yochai made the Aramaic language of the *Targum* so holy that even other things written in this language have the power to arouse a person toward God.¹⁸⁴
 
 footnotes:
-¹⁸⁴ See Be-Ibey HaNachal
+¹⁸⁴ See Be-Ibey HaNachal 19; Kokhavey Or, p. 86, note 6.
 
 
 
@@ -9557,10 +9557,10 @@ It is written, “A man’s own folly perverts his way, and he casts his grudge 
 פֵּרוּשׁ: מִי שֶׁאֵינוֹ מְקֻשָּׁר וּמְקֹרָב לְצַדִּיק אֲמִתִּי, אֲזַי כָּל עֲבוֹדָתוֹ הוּא רַק כְּמוֹ מִי שֶׁמְּעַקֵּם עַצְמוֹ וּמִתְדַּמֶּה לַחֲבֵרוֹ כְּקוֹף בִּפְנֵי אָדָם.
 
 
-This speaks of one who does not bind himself to a true tzaddik. Such a person may appear to serve God, but all his devotion is like the contortions one uses when trying to mimic another. He is like an ape trying to mimic a man.¹⁸⁵ II, 148b; *Likutey Moharan* I, 64:6; ibid., II, 15.
+This speaks of one who does not bind himself to a true tzaddik. Such a person may appear to serve God, but all his devotion is like the contortions one uses when trying to mimic another. He is like an ape trying to mimic a man.¹⁸⁵
 
 footnotes:
-¹⁸⁵ Cf. Zohar
+¹⁸⁵ Cf. Zohar II, 148b; Likutey Moharan I, 64:6; ibid., II, 15.
 
 
 ###### Sichot HaRan 111:3
@@ -9662,10 +9662,10 @@ The remedy for this is to repent in general for all your sins. Even though you d
 וְעֵת לָשׁוּב עַל זֶה הוּא כְּשֶׁהוּא בְּמֹחִין דְּגַדְלוּת, אֲזַי טוֹב לְהִתְחָרֵט וּלְבַקֵּשׁ מֵאֵת הַבּוֹרֵא יִתְבָּרַךְ עַל זֶה וְלָשׁוּב בִּתְשׁוּבָה.
 
 
-The time for such repentance is when you are in a state of expanded consciousness.¹⁸⁶, a Kabbalistic term referring to the mature state of the transcendental mentalities. This is the time to regret such sins, praying to God in complete repentance.
+The time for such repentance is when you are in a state of expanded consciousness.¹⁸⁶ This is the time to regret such sins, praying to God in complete repentance.
 
 footnotes:
-¹⁸⁶ Mochin DeGadlut
+¹⁸⁶ Mochin DeGadlut, a Kabbalistic term referring to the mature state of the transcendental mentalities.
 
 
 ###### Sichot HaRan 112:6
@@ -9676,10 +9676,10 @@ footnotes:
 כִּי מֹחִין דְּקַטְנוּת הוּא בְּחִינַת "בַּעַל חוֹב".
 
 
-Being in a state of constricted consciousness is like being in debt.¹⁸⁷, a Kabbalistic term referring to the immature state of the transcendental mentalities. See “*His Wisdom*” #13; *Likutey Halakhot*,*Halva'ah*4.
+Being in a state of constricted consciousness is like being in debt.¹⁸⁷
 
 footnotes:
-¹⁸⁷ Mochin DeKatnut
+¹⁸⁷ Mochin DeKatnut, a Kabbalistic term referring to the immature state of the transcendental mentalities. See “His Wisdom” #13; Likutey Halakhot, Halva'ah 4.
 
 
 ###### Sichot HaRan 112:7
@@ -9701,10 +9701,10 @@ The Talmud teaches, “Ten measures of sleep came down to the world. Nine were t
 שֵׁנָה הוּא בְּחִינַת מֹחִין דְּקַטְנוּת, עֲבָדִים בְּחִינַת (מִשְׁלֵי כב): "עֶבֶד לוֹוֶה לְאִישׁ מַלְוֶה".
 
 
-Sleep is a state of constricted consciousness.¹⁸⁸ I, 117; ibid., II, 5:9. It is written, “A borrower is a slave to the man who lends” (Proverbs 22:7). A debtor is therefore a slave. The nine measures of sleep taken by slaves are the measures of constricted consciousness of the debtor.
+Sleep is a state of constricted consciousness.¹⁸⁸ It is written, “A borrower is a slave to the man who lends” (Proverbs 22:7). A debtor is therefore a slave. The nine measures of sleep taken by slaves are the measures of constricted consciousness of the debtor.
 
 footnotes:
-¹⁸⁸ Cf. Likutey Moharan
+¹⁸⁸ Cf. Likutey Moharan I, 117; ibid., II, 5:9.
 
 
 ###### Sichot HaRan 112:9
@@ -9936,10 +9936,10 @@ The Talmud states, “Only the Jews are called ‘Adam’” and not the idolato
 כִּי אָדָ"ם הוּא רָאשֵׁי־תֵּבוֹת דֶּ'רֶךְ מִ'צְווֹתֶיךָ אָ'רוּץ, כִּי יִשְׂרָאֵל עַם קָדוֹשׁ אֲפִלּוּ הַמִּצְווֹת שֶׁהֵם מִצַּד הַשֵּׂכֶל וְדֶרֶךְ אֶרֶץ, גַּם אוֹתָם הַמִּצְווֹת אֵינָם מְקַיְּמִים מִצַּד הַיֹּשֶׁר כִּי־אִם מֵחֲמַת מִצְווֹת הַתּוֹרָה הַקְּדוֹשָׁה כַּנַּ"ל. וְעַל־כֵּן הֵם קְרוּיִם אָדָ"ם בְּחִינַת דֶּ'רֶךְ מִ'צְווֹתֶיךָ אָ'רוּץ וְכוּ' כַּנַּ"ל.
 
 
-“*Derech Mitzvotecha Arutz* – The way of Your commandments I will run”: The first letters of the Hebrew words form spell out *ADaM*(man). Israel is a holy people and they are called *Adam*. They do not keep mitzvot because they may be logical or ethical, but because they are decreed by God. ¹⁸⁹, which incidentally was also called *Likutey Moharan*, was published together with the *Sipurey Ma'asiot* in 5576/1816 in Ostrog. It only went as far as this *sichah*. The rest was added on in the next edition. See *Alim LeTerufah* #17, where Reb Noson writes that a certain Reb Ber of Lipovitz had a number of the Rebbe's writings.
+“*Derech Mitzvotecha Arutz* – The way of Your commandments I will run”: The first letters of the Hebrew words form spell out *ADaM*(man). Israel is a holy people and they are called *Adam*. They do not keep mitzvot because they may be logical or ethical, but because they are decreed by God. ¹⁸⁹
 
 footnotes:
-¹⁸⁹ The original edition of the Sichot
+¹⁸⁹ The original edition of the Sichot, which incidentally was also called Likutey Moharan, was published together with the Sipurey Ma'asiot in 5576/1816 in Ostrog. It only went as far as this sichah. The rest was added on in the next edition. See Alim LeTerufah #17, where Reb Noson writes that a certain Reb Ber of Lipovitz had a number of the Rebbe's writings.
 
 
 
@@ -9953,11 +9953,11 @@ footnotes:
 בִּכְפַר אוֹסְיַאטִין סָמוּךְ לָעִיר מֶעדְוֶוידִוְוקֶע, שָׁם הָיָה דָּר חָמִיו ז"ל. וְשָׁם הָיָה עִקַּר גִּדּוּלוֹ. וְשָׁם הוֹלֵךְ נָהָר גָּדוֹל וְעָלָיו גְּדֵלִים קָנֶה וָסוּף הַרְבֵּה לִמְאֹד מְאֹד.
 
 
-**These add to the earlier ones. Blossoms of wisdom gleaned from the conversations of Rebbe Nachman, previously existing only in manuscript form.** The Rebbe spent most of his youth in the village of Ossatin¹⁹⁰” #20. near Medvedevka, where his father-in-law lived.¹⁹¹ *#2*). This was near a large river¹⁹² with many reeds and rushes growing on its banks.
+**These add to the earlier ones. Blossoms of wisdom gleaned from the conversations of Rebbe Nachman, previously existing only in manuscript form.** The Rebbe spent most of his youth in the village of Ossatin¹⁹⁰ near Medvedevka, where his father-in-law lived.¹⁹¹ This was near a large river¹⁹² with many reeds and rushes growing on its banks.
 
 footnotes:
-¹⁹⁰ Confused by many later writers with the city of Gusyatin (or Husyatin) in the western Ukraine. Ossatin was a small village near Medvedevka and Smela, as we see here and in “His Praises
-¹⁹¹ Rebbe Nachman lived with his father-in-law, R' Ephraim, from the time he was married shortly after his thirteenth birthday, until he was around eighteen (Tzaddik
+¹⁹⁰ Confused by many later writers with the city of Gusyatin (or Husyatin) in the western Ukraine. Ossatin was a small village near Medvedevka and Smela, as we see here and in “His Praises” #20.
+¹⁹¹ Rebbe Nachman lived with his father-in-law, R' Ephraim, from the time he was married shortly after his thirteenth birthday, until he was around eighteen (Tzaddik #2).
 ¹⁹² The Tiasman (or Tyasman) River, a tributary of the Dnieper.
 
 
@@ -10060,10 +10060,10 @@ How good it is when you settle your mind to realize that there are no questions.
 וְכֵן אָנֹכִי שָׁמַעְתִּי פַּעַם אֶחָד שֶׁאָמַר: עַל הַשֵּׁם יִתְבָּרַךְ קָשֶׁה קֻשְׁיוֹת וְכוּ' וְכַוָּנָתוֹ הָיָה כְּמִתְלוֹצֵץ מִזֶּה שֶׁקָּשֶׁה לִקְצָת בְּנֵי הָעוֹלָם קֻשְּׁיוֹת הַרְבֵּה וּגְדוֹלוֹת עַל הַשֵּׁם יִתְבָּרַךְ, ח"ו.
 
 
-I myself also once heard the Rebbe say, “About God, they ask questions?!” The Rebbe’s intent was to ridicule those who think they are raising serious questions about God.¹⁹³ II, 52; *Likutey Halakhot*, *Ribit*5:44.
+I myself also once heard the Rebbe say, “About God, they ask questions?!” The Rebbe’s intent was to ridicule those who think they are raising serious questions about God.¹⁹³
 
 footnotes:
-¹⁹³ Cf. Likutey Moharan
+¹⁹³ Cf. Likutey Moharan II, 52; Likutey Halakhot, Ribit 5:44.
 
 
 ###### Sichot HaRan 118:4
@@ -10204,10 +10204,10 @@ Even more necessary, you should encourage others not to be dismayed, no matter w
 כִּי אֵין רָעָה גְּדוֹלָה מִנְּפִילָה. וּכְמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ ז"ל לְעִנְיַן מִלְחָמָה הַגַּשְׁמִיּוּת עַל פָּסוּק (דְּבָרִים כ־ג): "אַל תִּירְאוּ וְאַל תַּעַרְצוּ" וְכוּ' אַל תִּירְאוּ מִשִּׁפְעַת הַקַּלְגָּסִים וְאַל תַּעַרְצוּ מִקּוֹל הַקְּרָנוֹת וְכוּ'.
 
 
-There is nothing worse than discouragement. It is written, “Do not be afraid or terrified” (Deuteronomy 20:3). The Talmud interprets this in relation to warfare, “'Do not be afraid' of the hordes of troops, 'or terrified' of the sound of the war horns.¹⁹⁵ 42a, according to *Rashi*. Cf. Deuteronomy 31:6.
+There is nothing worse than discouragement. It is written, “Do not be afraid or terrified” (Deuteronomy 20:3). The Talmud interprets this in relation to warfare, “'Do not be afraid' of the hordes of troops, 'or terrified' of the sound of the war horns.¹⁹⁵
 
 footnotes:
-¹⁹⁵ Sotah
+¹⁹⁵ Sotah 42a, according to Rashi. Cf. Deuteronomy 31:6.
 
 
 ###### Sichot HaRan 120:5
@@ -10251,10 +10251,10 @@ How can you run from God? It is written, “Where can I flee from You? If I moun
 כִּי צְרִיכִין לִהְיוֹת עַקְשָׁן גָּדוֹל בַּעֲבוֹדַת ה' (כַּמְבֹאָר בִּדְבָרֵינוּ עַיֵּן שָׁם).
 
 
-You must be very stubborn in your devotion.¹⁹⁶ II, 48, 51; *Likutey Halakhot*, *Tefilah* 5:43; ibid., *Birkat HaMazon* 4:12; ibid., *Basar VeChalav* 5:29; ibid., *Shiluach HaKen* 4:2; *Nachaley Emunah* 34.
+You must be very stubborn in your devotion.¹⁹⁶
 
 footnotes:
-¹⁹⁶ Cf. Likutey Moharan
+¹⁹⁶ Cf. Likutey Moharan II, 48, 51; Likutey Halakhot, Tefilah 5:43; ibid., Birkat HaMazon 4:12; ibid., Basar VeChalav 5:29; ibid., Shiluach HaKen 4:2; Nachaley Emunah 34.
 
 
 ###### Sichot HaRan 120:9
@@ -10472,10 +10472,10 @@ It is written, “You have captured My heart with one of your eyes” (Song of S
 וְאִיתָא בַּמִּדְרָשׁ: "מַהוּ בְּאַחַת מֵעֵינַיִךְ? אֶלָּא שֶׁבָּעַיִן הַשֵּׁנִית כְּבָר הָיוּ מִסְתַּכְּלִין עַל הָעֵגֶל".
 
 
-The Midrash asks why the verse says, “with *one* of your eyes.” It answers that the other eye was already looking at the Golden Calf.¹⁹⁷1:55*.* Cf.*Shabbat*88b;*Gittin*36b.
+The Midrash asks why the verse says, “with *one* of your eyes.” It answers that the other eye was already looking at the Golden Calf.¹⁹⁷
 
 footnotes:
-¹⁹⁷ 310 Shir HaShirim Rabbah
+¹⁹⁷ 310 Shir HaShirim Rabbah 1:55. Cf. Shabbat 88b; Gittin 36b.
 
 
 ###### Sichot HaRan 123:4
@@ -10660,10 +10660,10 @@ The Rebbe spoke about this at length, emphasizing the importance of the *etrog*.
 לֵיל מוֹצָאֵי שַׁבָּת שֶׁל שַׁבָּת תְּשׁוּבָה, שְׁנַת תק"ע לפ"ק, דִּבְּרוּ מִמָּשִׁיחַ.
 
 
-On Saturday night, right after *Shabbat Shuvah*¹⁹⁸ fell on 6 Tishrei (September 16, 1809). See *Tzaddik* #527. 5570/1809, the Rebbe spoke about the Mashiach.
+On Saturday night, right after *Shabbat Shuvah*¹⁹⁸ 5570/1809, the Rebbe spoke about the Mashiach.
 
 footnotes:
-¹⁹⁸ "The Shabbat of Repentance,” the Shabbat immediately preceding Yom Kippur. During that year, Shabbat Shuvah
+¹⁹⁸ "The Shabbat of Repentance,” the Shabbat immediately preceding Yom Kippur. During that year, Shabbat Shuvah fell on 6 Tishrei (September 16, 1809). See Tzaddik #527.
 
 
 ###### Sichot HaRan 126:2
@@ -10735,12 +10735,12 @@ The Rebbe was once speaking about Elul, the month before Rosh HaShanah. He spoke
 סִפֵּר בְּשִׁבְחוֹ: שֶׁיָּדַע כָּל דִּבְרֵי הָ"עֵץ חַיִּים" וּ"פְרִי עֵץ הַחַיִּים" וְכָל כִּתְבֵי הָאֲרִ"י ז"ל מִסֵּפֶר הַזֹּהַר וְהָעִקָּר מֵהַתִּקּוּנִים. וְהַמּוּבָן מִדְּבָרָיו הָיָה שֶׁזֶּה הָיָה בִּימֵי נְעוּרָיו.
 
 
-The Rebbe once mentioned that he knew the entire *Etz Chaim*¹⁹⁹ and *Pri Etz Chaim*,²⁰⁰ as well as all the works of the holy Ari²⁰¹ ("Eight Gates"). These are eight major volumes which apply the Ari's teachings to various aspects of Judaism. They are: *Sha'ar HaHakdamot* ("The Gate of Introductions"), *Sha'ar Ma'amarey Rashbi* ("The Gate of Rabbi Shimon bar Yochai's Sayings"), *Sha'ar Ma'amarey Chazal* ("The Gate of Our Sages' Sayings"), *Sha'ar HaPesukim* ("The Gate of Scriptural Verses"), *Sha'ar HaMitzvot* ("The Gate of the Commandments"), *Sha'ar HaKavanot* ("The Gate of Intentions"), *Sha'ar Ruach HaKodesh* ("The Gate of Divine Inspiration"), and *Sha'ar HaGilgulim* ("The Gate of Reincarnations"). A number of other works are also included in the Ari's writings. and the *Zohar* and *Tikkuney Zohar*. From the way he said it, it was obvious that he had achieved this in his youth.
+The Rebbe once mentioned that he knew the entire *Etz Chaim*¹⁹⁹ and *Pri Etz Chaim*,²⁰⁰ as well as all the works of the holy Ari²⁰¹ and the *Zohar* and *Tikkuney Zohar*. From the way he said it, it was obvious that he had achieved this in his youth.
 
 footnotes:
 ¹⁹⁹ "Tree of Life,” a work containing all the major Kabbalistic teachings of Rabbi Isaac Luria, the holy Ari. A recent edition of this work contains over 1,200 pages.
 ²⁰⁰ "Fruit of the Tree of Life,” another of the Ari's writings, discussing the relation of Kabbalah to ritual observances.
-²⁰¹ Primarily, the Shemoneh She'arim
+²⁰¹ Primarily, the Shemoneh She'arim ("Eight Gates"). These are eight major volumes which apply the Ari's teachings to various aspects of Judaism. They are: Sha'ar HaHakdamot ("The Gate of Introductions"), Sha'ar Ma'amarey Rashbi ("The Gate of Rabbi Shimon bar Yochai's Sayings"), Sha'ar Ma'amarey Chazal ("The Gate of Our Sages' Sayings"), Sha'ar HaPesukim ("The Gate of Scriptural Verses"), Sha'ar HaMitzvot ("The Gate of the Commandments"), Sha'ar HaKavanot ("The Gate of Intentions"), Sha'ar Ruach HaKodesh ("The Gate of Divine Inspiration"), and Sha'ar HaGilgulim ("The Gate of Reincarnations"). A number of other works are also included in the Ari's writings.
 
 
 ###### Sichot HaRan 128:2
@@ -10787,10 +10787,10 @@ Therefore, you should make every effort to be joyful always.
 וְאָמַר: אֲפִלּוּ כְּשֶׁנּוֹפְלִין לִפְעָמִים לְתוֹךְ רֶפֶשׁ וָטִיט, שֶׁקָּשֶׁה לוֹ מְאֹד לָצֵאת מִשָּׁם, צוֹעֲקִין וְצוֹעֲקִין וְצוֹעֲקִין! (וְאָמַר בִּלְשׁוֹן אַשְׁכְּנַז בְּזוֹ הַלָּשׁוֹן: אִין אֲפִלּוּ אַז מֶעפַלְט אִין אַה בְּלָאטִי אַרַיין שְׁרַייט מֶען אִין מֶע שְׁרַייט אִין מֶע שְׁרַייט) וְהִגְבִּיהַּ יָדָיו קְצָת וְלֹא אָמַר יוֹתֵר.
 
 
-The Rebbe said, “*Un afilu as me-falt in a blutte arein, shreit men, un meh shreit un meh shreit* – Even when one falls into mud and mire and it is difficult to get out, one screams and screams and screams.”²⁰² #337. The Rebbe then raised his hands slightly and said no more.
+The Rebbe said, “*Un afilu as me-falt in a blutte arein, shreit men, un meh shreit un meh shreit* – Even when one falls into mud and mire and it is difficult to get out, one screams and screams and screams.”²⁰² The Rebbe then raised his hands slightly and said no more.
 
 footnotes:
-²⁰² This quotation is most probably the fragment in Alim LeTerufah
+²⁰² This quotation is most probably the fragment in Alim LeTerufah #337.
 
 
 ###### Sichot HaRan 129:4
@@ -10815,10 +10815,10 @@ The Rebbe then spoke about the disturbing thoughts that often trouble a person i
 שָׁמַעְתִּי בִּשְׁמוֹ, לְעִנְיַן הַמְפֻרְסָמִים בַּעֲלֵי מוֹפֵת. סִפֵּר מַעֲשֶׂה: שֶׁמֶּלֶךְ אֶחָד הָיוּ לוֹ שְׁנֵי בָּנִים. אֶחָד הָיָה חָכָם וְאֶחָד שׁוֹטֶה. וְעָשָׂה אֶת הַשּׁוֹטֶה מְמֻנֶּה עַל הָאוֹצָרוֹת וּלְהֶחָכָם לֹא הָיָה שׁוּם הִתְמַנּוּת, רַק יָשַׁב אֵצֶל הַמֶּלֶךְ תָּמִיד.
 
 
-I heard that the Rebbe once spoke about famous miracle workers. He used the following parable:²⁰³ #226. A king once had two sons, one wise and the other foolish. He put the fool in charge of all his treasuries. The wise son, on the other hand, was not given any position, and just sat beside the king continually.
+I heard that the Rebbe once spoke about famous miracle workers. He used the following parable:²⁰³ A king once had two sons, one wise and the other foolish. He put the fool in charge of all his treasuries. The wise son, on the other hand, was not given any position, and just sat beside the king continually.
 
 footnotes:
-²⁰³ This parable is cited word for word in Tzaddik
+²⁰³ This parable is cited word for word in Tzaddik #226.
 
 
 ###### Sichot HaRan 130:2
@@ -10888,10 +10888,10 @@ The king answered, “What is so special about disbursing money from an existing
 
 
 **CONVERSATIONS RELATING TO THE REBBE’S LESSONS AND STORIES**
-Reb Noson writes: This occurred shortly before Purim when I was with the Rebbe, writing the lesson on the verse, “And these are the ordinances” (Exodus 21:1).²⁰⁴ I, 10. This lesson was said in the winter of 5563/1803, shortly before Purim, in the town of Tirhovitza, where the Rebbe made an annual visit to Rabbi Yekutiel, the *maggid* of that community (*Tzaddik* #13, #185; *Parparaot LeChokhmah*, end of #49). According to the verse upon which the lesson is based, it was most probably delivered on Shabbat, 29 Shevat (February 21, 1803). This was soon after Rebbe Nachman moved to Breslov and shortly before the wedding of his daughter, Sarah. In *Tzaddik* #128, Reb Noson states that it was on this Purim that he began transcribing the Rebbe's lessons. The process is described in *Yemey Moharnat* #2 (see also ibid., #9). Rebbe Nachman would dictate the lesson line by line in Yiddish and his disciple would render it into Hebrew. At the end, Reb Noson would reread the entire lesson to his master and make the necessary corrections. The lesson begins by stating that when there are decrees against the Jews, they can be mitigated by dancing and clapping.
+Reb Noson writes: This occurred shortly before Purim when I was with the Rebbe, writing the lesson on the verse, “And these are the ordinances” (Exodus 21:1).²⁰⁴ The lesson begins by stating that when there are decrees against the Jews, they can be mitigated by dancing and clapping.
 
 footnotes:
-²⁰⁴ Likutey Moharan
+²⁰⁴ Likutey Moharan I, 10. This lesson was said in the winter of 5563/1803, shortly before Purim, in the town of Tirhovitza, where the Rebbe made an annual visit to Rabbi Yekutiel, the maggid of that community (Tzaddik #13, #185; Parparaot LeChokhmah, end of #49). According to the verse upon which the lesson is based, it was most probably delivered on Shabbat, 29 Shevat (February 21, 1803). This was soon after Rebbe Nachman moved to Breslov and shortly before the wedding of his daughter, Sarah. In Tzaddik #128, Reb Noson states that it was on this Purim that he began transcribing the Rebbe's lessons. The process is described in Yemey Moharnat #2 (see also ibid., #9). Rebbe Nachman would dictate the lesson line by line in Yiddish and his disciple would render it into Hebrew. At the end, Reb Noson would reread the entire lesson to his master and make the necessary corrections.
 
 
 ###### Sichot HaRan 131:2
@@ -10902,10 +10902,10 @@ footnotes:
 אָמַר לִי: כָּךְ אָמַרְתִּי, שֶׁעַכְשָׁו נִשְׁמָע גְּזֵרוֹת ח"ו עַל יִשְׂרָאֵל, וְהִנֵּה הוֹלְכִים וּמְמַשְׁמְשִׁים לָבוֹא יְמֵי הַפּוּרִים הָאֵלֶּה (כִּי הַתּוֹרָה הַזֹּאת נֶאֶמְרָה סָמוּךְ לְפוּרִים) וְיִהְיוּ יִשְׂרָאֵל מְרַקְּדִים וְיִמְחֲאוּ כַּף, וְעַל־יְדֵי־זֶה יַמְתִּיקוּ הַדִּינִים.
 
 
-The Rebbe remarked, “This is what I said. News is coming about decrees against the Jews.²⁰⁵(Points). They included outlines of the future compulsory conscription laws that would decimate many Jewish communities, as well as regulations regarding compulsory secular education (*Tzaddik* #127). The Rebbe considered the latter section the worst possible decree, saying that it would destroy future generations of Jews (*Tzaddik* #417). But Purim is near and Jews will dance and clap, and this will alleviate the decree.”
+The Rebbe remarked, “This is what I said. News is coming about decrees against the Jews.²⁰⁵ But Purim is near and Jews will dance and clap, and this will alleviate the decree.”
 
 footnotes:
-²⁰⁵ This was the ukase issued by Alexander I on October 9, 1802 (October 19 on the Gregorian calendar; Simchat Torah on the Jewish calendar) to draft a set of regulations called, “Enactments Concerning Jews.” In Yiddish, these Enactments were called Punkten
+²⁰⁵ This was the ukase issued by Alexander I on October 9, 1802 (October 19 on the Gregorian calendar; Simchat Torah on the Jewish calendar) to draft a set of regulations called, “Enactments Concerning Jews.” In Yiddish, these Enactments were called Punkten (Points). They included outlines of the future compulsory conscription laws that would decimate many Jewish communities, as well as regulations regarding compulsory secular education (Tzaddik #127). The Rebbe considered the latter section the worst possible decree, saying that it would destroy future generations of Jews (Tzaddik #417).
 
 
 ###### Sichot HaRan 131:3
@@ -10938,10 +10938,10 @@ His intent was to emphasize to us that we should sincerely follow all his lesson
 כְּמוֹ לְמָשָׁל הַתּוֹרָה הַקָּדוֹשׁ הַזֹּאת, שֶׁנֶּאֱמַר שָׁם: שֶׁעַל־יְדֵי הַמְחָאַת כַּף וְרִקּוּדִין נִמְתָּקִין הַדִּינִים, הָיְתָה כַּוָּנָתוֹ כִּפְשׁוּטוֹ, שֶׁיְּחַזְּקוּ עַצְמָן לִשְׂמֹחַ בִּימֵי שִׂמְחָה, כְּגוֹן פּוּרִים וַחֲנֻכָּה וְיָמִים טוֹבִים אוֹ חֲתֻנָּה וְכַיּוֹצֵא בָּזֶה כָּל מִינֵי שִׂמְחָה שֶׁל מִצְווֹת, שֶׁיְּחַזְּקוּ עַצְמָן בְּשִׂמְחָה גְּדוֹלָה, עַד שֶׁיִּזְכּוּ לְהִתְעוֹרֵר לְרִקּוּדִין וְהַמְחָאַת כַּף, וְעַל־יְדֵי־זֶה יַמְתִּיקוּ הַדִּינִים.
 
 
-He used this lesson as an example. It teaches that dancing and clapping can mitigate the harshest decrees. He bid us to take the lesson at face value and make an effort to be happy on our joyous holidays such as Purim and Chanukah, as well as on mitzvah celebrations such as weddings.²⁰⁶ #13; cf. ibid., #263; *Yemey Moharnat* #3). At such times, he said, we should make ourselves feel true joy of obeying God’s commandments. We can make ourselves so elated that we actually dance and clap our hands in joy. This is what abates the decrees.
+He used this lesson as an example. It teaches that dancing and clapping can mitigate the harshest decrees. He bid us to take the lesson at face value and make an effort to be happy on our joyous holidays such as Purim and Chanukah, as well as on mitzvah celebrations such as weddings.²⁰⁶ At such times, he said, we should make ourselves feel true joy of obeying God’s commandments. We can make ourselves so elated that we actually dance and clap our hands in joy. This is what abates the decrees.
 
 footnotes:
-²⁰⁶ The Rebbe actually set the example by making a point to dance more than usual that year, especially at the wedding of his daughter, Sarah (Tzaddik
+²⁰⁶ The Rebbe actually set the example by making a point to dance more than usual that year, especially at the wedding of his daughter, Sarah (Tzaddik #13; cf. ibid., #263; Yemey Moharnat #3).
 
 
 ###### Sichot HaRan 131:6
@@ -11011,11 +11011,11 @@ Any one of the Rebbe’s lessons can teach the greatest tzaddik how to serve God
 בְּלִקּוּטֵי מוֹהֲרַ"ן (חֵלֶק רִאשׁוֹן סִימָן י"ד) הַמַּתְחֶלֶת "תִּקְעוּ" וְכוּ' – לְהַמְשִׁיךְ שָׁלוֹם. זֹאת הַתּוֹרָה אָמַר בְּשַׁבָּת חֲנֻכָּה. וְאָז בְּאוֹתוֹ הָעֵת נִפְטַר הָרַב הֶחָסִיד הַמְפֻרְסָם מוֹרֵנוּ הָרַב רַבִּי גְּדַלְיָהוּ זצ"ל, אַב־בֵּית־דִּין דִּקְהִלַּת לִינִיץ. וְרָמַז בְּאוֹתָהּ הַתּוֹרָה הֶסְפֵּד לְהָרַב הַנַּ"ל. כִּי הִזְכִּיר אָז בְּתוֹךְ הַתּוֹרָה מַה שֶּׁאָמְרוּ רַבּוֹתֵינוּ ז"ל: 'אֵין מַסְפִּידִין בַּחֲנֻכָּה'.
 
 
-The lesson on the verse, “Sound the shofar” (Psalms 81:4), speaking about bringing peace to the world, is brought in *Likutey Moharan* I, 14. This lesson was said on *Shabbat Chanukah*, shortly after the passing of the great Rabbi Gedaliah of Linitz.²⁰⁷, 2 Tevet 5564 (December 17, 1803) (*Parparaot LeChokhmah* ad loc.; *Tzaddik* #185). Rabbi Gedaliah was a student of Rabbi Yehudah Leib, the Maggid of Polonnoye, who in turn was a major disciple of the Baal Shem Tov. He was among those who sided with the Rebbe in his dispute with Rabbi Leib, the Shpola Zeide (*Tzaddik* #19). Rebbe Nachman credits Rabbi Gedaliah with the creation of *Shevachey HaBaal Shem Tov* ("Praise of the Baal Shem Tov") (*Avenehah Barzel*, p. 29, #30). The author of *Shevachey HaBaal Shem Tov*, Rabbi Dov Ber ben Shmuel, the *shochet* of Linitz, in his introduction, also credits most of the stories to “Rabbi Gedaliah, as told to him by Rabbi Shmerl of Varhavka.” A number of sources, such as Rabbi David HaLachmi's *Chakhamey Yisrael* (Tel Aviv, 1957) and *Hilulah Rabbah* (published with *Mazkeret Shem HaGedolim*), erroneously give the date of Rabbi Gedaliah's death as 5545 or 5548. However, we find that the Rebbe and Reb Noson visited him as late as 5563 (*Yemey Moharnat* #2; *Avenehah Barzel*, p. 15, #12). In this lesson, the Rebbe is actually eulogizing Rabbi Gedaliah. This is the reason why it includes the fact that we do not eulogize on Chanukah.²⁰⁸ I, 14:13. Cf. *Shabbat* 21b; *Orach Chaim* 670:1.
+The lesson on the verse, “Sound the shofar” (Psalms 81:4), speaking about bringing peace to the world, is brought in *Likutey Moharan* I, 14. This lesson was said on *Shabbat Chanukah*, shortly after the passing of the great Rabbi Gedaliah of Linitz.²⁰⁷ In this lesson, the Rebbe is actually eulogizing Rabbi Gedaliah. This is the reason why it includes the fact that we do not eulogize on Chanukah.²⁰⁸
 
 footnotes:
-²⁰⁷ This lesson was said on Shabbat Chanukah
-²⁰⁸ Likutey Moharan
+²⁰⁷ This lesson was said on Shabbat Chanukah, 2 Tevet 5564 (December 17, 1803) (Parparaot LeChokhmah ad loc.; Tzaddik #185). Rabbi Gedaliah was a student of Rabbi Yehudah Leib, the Maggid of Polonnoye, who in turn was a major disciple of the Baal Shem Tov. He was among those who sided with the Rebbe in his dispute with Rabbi Leib, the Shpola Zeide (Tzaddik #19). Rebbe Nachman credits Rabbi Gedaliah with the creation of Shevachey HaBaal Shem Tov ("Praise of the Baal Shem Tov") (Avenehah Barzel, p. 29, #30). The author of Shevachey HaBaal Shem Tov, Rabbi Dov Ber ben Shmuel, the shochet of Linitz, in his introduction, also credits most of the stories to “Rabbi Gedaliah, as told to him by Rabbi Shmerl of Varhavka.” A number of sources, such as Rabbi David HaLachmi's Chakhamey Yisrael (Tel Aviv, 1957) and Hilulah Rabbah (published with Mazkeret Shem HaGedolim), erroneously give the date of Rabbi Gedaliah's death as 5545 or 5548. However, we find that the Rebbe and Reb Noson visited him as late as 5563 (Yemey Moharnat #2; Avenehah Barzel, p. 15, #12).
+²⁰⁸ Likutey Moharan I, 14:13. Cf. Shabbat 21b; Orach Chaim 670:1.
 
 
 ###### Sichot HaRan 132:2
@@ -11048,10 +11048,10 @@ In paragraph four of this lesson, the Rebbe explains the Talmudic saying, “Why
 וְצָרִיךְ כָּל אָדָם לְבָרֵךְ וּלְקַדֵּשׁ אֶת בְּחִינַת הַתְּחִלָּה, דְּהַיְנוּ מַה שֶּׁהוּא תְּחִלָּה וְקֹדֶם לְהַהוֹלָדָה דְּהַיְנוּ הָאֲכִילָה וְכָל עֲסָקָיו וְכוּ', עַד שֶׁיַּמְשִׁיךְ הַהוֹלָדָה בִּקְדֻשָּׁה וּבְטָהֳרָה כָּרָאוּי (רסח).
 
 
-They must sanctify and bless this “beginning” – namely, the things that precede conception, such as eating. Only when this is accomplished can a child be conceived in purity and holiness.²⁰⁹” #32, #40; *Likutey Moharan* I, 2:6. Cf. *Etz Chaim*, *Sha'ar HaOrat HaMochin* 7.
+They must sanctify and bless this “beginning” – namely, the things that precede conception, such as eating. Only when this is accomplished can a child be conceived in purity and holiness.²⁰⁹
 
 footnotes:
-²⁰⁹ See “His Wisdom
+²⁰⁹ See “His Wisdom” #32, #40; Likutey Moharan I, 2:6. Cf. Etz Chaim, Sha'ar HaOrat HaMochin 7.
 
 
 ###### Sichot HaRan 132:5
@@ -11076,10 +11076,10 @@ But there are sages “who do not *begin* with a blessing for the Torah.” The 
 מַה שֶּׁכָּתוּב בְּהַתּוֹרָה הַמְּדַבֶּרֶת מִגֹּדֶל אִסּוּר גְּזֵלָה וְחֶמְדָּה אֲפִלּוּ בְּמַחֲשָׁבָה (בְּסִימָן ס"ט חֵלֶק רִאשׁוֹן) פֵּרוּשׁ עַל הַגּוֹזֵל אֶת חֲבֵרוֹ, שֶׁפֵּרֵשׁ: 'יוֹלִיכֶנּוּ אַחֲרָיו אֲפִלּוּ לְמָדַי' (בָּבָא קַמָּא קג.). דְּהַיְנוּ לִמּוּדֵי ה', הַיְנוּ הַבָּנִים וְכוּ' עַיֵּן שָׁם.
 
 
-In *Likutey Moharan* I, 69, the Rebbe speaks of the great sin of stealing or coveting, even in thought.²¹⁰ #69; *Tzaddik* #155; *Kokhavey Or*, p. 44, #7, #8; *Yemey HaTlaot*, p. 4b *ff*. See details in *Through Fire and Water*, Parts 4, 6-7, which was published by the Breslov Research Institute). In this lesson, the Rebbe explains the Talmudic teaching, “One who steals even a penny from another must pursue him even to Media (*leMadai*) to return it” (*Bava Kama* 103a). He asks why, of all nations, Media is mentioned. He answers that the word *LeMaDai*("to Media") can also be spelled *LiMuDei* ("taught of"). Therefore, it refers to those “taught of God” (Isaiah 54:13) – namely, children. Theft can pursue even one’s children.
+In *Likutey Moharan* I, 69, the Rebbe speaks of the great sin of stealing or coveting, even in thought.²¹⁰ In this lesson, the Rebbe explains the Talmudic teaching, “One who steals even a penny from another must pursue him even to Media (*leMadai*) to return it” (*Bava Kama* 103a). He asks why, of all nations, Media is mentioned. He answers that the word *LeMaDai*("to Media") can also be spelled *LiMuDei* ("taught of"). Therefore, it refers to those “taught of God” (Isaiah 54:13) – namely, children. Theft can pursue even one’s children.
 
 footnotes:
-²¹⁰ This lesson was said on a Rosh HaShanah. R' Moshe Chenkes was there at the time, and when he later asked the Rebbe to pray for him to have children, the latter alluded to this lesson. R' Moshe later realized that the Rebbe was hinting at the jealousy of his partner, R' Abraham Payes. Just before the Rebbe passed away, he suggested to Reb Noson that R' Moshe would have children if he remarried. R' Moshe took this advice, divorced his wife, married a sister of the Rabbi of Tomoshpil, and had a son and daughter. This daughter eventually married the Rebbe's grandson, R' Avraham Dov. R' Moshe's partner, R' Abraham, lost his wife and later remarried R' Moshe's first wife (Parparaot LeChokhmah
+²¹⁰ This lesson was said on a Rosh HaShanah. R' Moshe Chenkes was there at the time, and when he later asked the Rebbe to pray for him to have children, the latter alluded to this lesson. R' Moshe later realized that the Rebbe was hinting at the jealousy of his partner, R' Abraham Payes. Just before the Rebbe passed away, he suggested to Reb Noson that R' Moshe would have children if he remarried. R' Moshe took this advice, divorced his wife, married a sister of the Rabbi of Tomoshpil, and had a son and daughter. This daughter eventually married the Rebbe's grandson, R' Avraham Dov. R' Moshe's partner, R' Abraham, lost his wife and later remarried R' Moshe's first wife (Parparaot LeChokhmah #69; Tzaddik #155; Kokhavey Or, p. 44, #7, #8; Yemey HaTlaot, p. 4b ff. See details in Through Fire and Water, Parts 4, 6-7, which was published by the Breslov Research Institute).
 
 
 ###### Sichot HaRan 133:2
@@ -11330,10 +11330,10 @@ When a man is worthy of annihilating the shadow completely and making it into ab
 וְזֶהוּ "מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ". וְעַל־יְדֵי־זֶה נִתְגַּלֶּה כְּבוֹדוֹ בְּכָל הָאָרֶץ, כִּי אֵין דָּבָר שֶׁיַּסְתִּיר אוֹר כְּבוֹדוֹ יִתְבָּרַךְ וְיַעֲשֶׂה צֵל כַּנַּ"ל.
 
 
-“The whole earth is filled (*meloa*) with His glory.” *MeLoA* can also be read *MiLoA* ("from nothing"). Hence, “From nothing is all the earth His glory.” When there is nothing — nothing casting a shadow and obstructing His light — then His glory is revealed in all the earth.²¹² ("Annotations") printed in *Yemey HaTlaot*, p. 59.
+“The whole earth is filled (*meloa*) with His glory.” *MeLoA* can also be read *MiLoA* ("from nothing"). Hence, “From nothing is all the earth His glory.” When there is nothing — nothing casting a shadow and obstructing His light — then His glory is revealed in all the earth.²¹²
 
 footnotes:
-²¹² See Hashmatot
+²¹² See Hashmatot ("Annotations") printed in Yemey HaTlaot, p. 59.
 
 
 
@@ -11463,10 +11463,10 @@ The Rebbe said, “I myself was greatly motivated to serve God through stories o
 וְסִפֵּר שֶׁבְּבֵית אָבִיו וְאִמּוֹ הַצַּדִּיקִים ז"ל, הָיוּ שְׁכִיחִים שָׁם כָּל הַצַּדִּיקִים. כִּי כָּל הַצַּדִּיקִים הָיוּ מְצוּיִים בִּקְהִלַּת מֶעזְ'בּוּז' מֵחֲמַת שֶׁהוּא מְקוֹם הַבַּעַל־שֵׁם־טוֹב ז"ל. וְרֻבָּם כְּכֻלָּם הִתְאַכְסְנוּ בְּבֵית אָבִיו ז"ל, וְשָׁמַע הַרְבֵּה מַעֲשִׂיּוֹת מִצַּדִּיקִים, וְעַל־יְדֵי־זֶה הָיָה עִקַּר הִתְעוֹרְרוּתוֹ לְהַשֵּׁם יִתְבָּרַךְ, עַד שֶׁזָּכָה לְמַה שֶּׁזָּכָה:
 
 
-“All the great tzaddikim used to visit the home of my holy parents. We lived in Medzeboz, which was also the home of the Baal Shem Tov. Many would come to visit the Baal Shem Tov’s grave and they would mostly stay at my father’s house. “It was from them that I heard many stories of tzaddikim, and this moved me toward God.” It was primarily through this that the Rebbe was stirred to attain the great things that he did.²¹⁴, *Me'irat Eynayim* #46.
+“All the great tzaddikim used to visit the home of my holy parents. We lived in Medzeboz, which was also the home of the Baal Shem Tov. Many would come to visit the Baal Shem Tov’s grave and they would mostly stay at my father’s house. “It was from them that I heard many stories of tzaddikim, and this moved me toward God.” It was primarily through this that the Rebbe was stirred to attain the great things that he did.²¹⁴
 
 footnotes:
-²¹⁴ This is quoted in Rabbi Shimon Menachem Mendel of Gavartznav's Sefer Baal Shem Tov
+²¹⁴ This is quoted in Rabbi Shimon Menachem Mendel of Gavartznav's Sefer Baal Shem Tov, Me'irat Eynayim #46.
 
 
 
@@ -11491,10 +11491,10 @@ One of the Rebbe’s followers related this to me: I once told the Rebbe that th
 הֵשִׁיב לוֹ: כְּשֶׁיֵּשׁ לְהָאָדָם לֵב שֶׁל יִשְׂרְאֵלִי, אֵין שַׁיָּךְ אֶצְלוֹ מָקוֹם וְכוּ'. כִּי הַלֵּב הוּא אֱלֹקוּת וְכוּ' וְכוּ'. (כַּנִּדְפַּס בְּלִקּוּטֵי תִּנְיָנָא סִימָן נ"ו)
 
 
-The Rebbe answered, “When a person has a Jewish heart, he has nothing to do with space. The heart is Godliness, and God is the place of the world.”²¹⁵ 68:10; *Shemot Rabbah* 45:6; *Rashi* on Exodus 33:21. The Rebbe’s words are cited in *Likutey Moharan* II, 56.
+The Rebbe answered, “When a person has a Jewish heart, he has nothing to do with space. The heart is Godliness, and God is the place of the world.”²¹⁵
 
 footnotes:
-²¹⁵ Bereshit Rabbah
+²¹⁵ Bereshit Rabbah 68:10; Shemot Rabbah 45:6; Rashi on Exodus 33:21. The Rebbe’s words are cited in Likutey Moharan II, 56.
 
 
 
@@ -11508,10 +11508,10 @@ footnotes:
 כְּשֶׁאָמַר לִי, עִנְיָן הַנִּדְפָּס בְּלִקּוּטֵי תִּנְיָנָא (סִימָן פ"ו) עַל פָּסוּק (שְׁמוֹת ו): "מִקֹּצֶר רוּחַ וּמֵעֲבוֹדָה קָשָׁה", שֶׁעַל־יְדֵי קַטְנוּת אֱמוּנָה צְרִיכִין לַעֲבוֹדוֹת קָשׁוֹת וְכוּ' עַיֵּן שָׁם, עָמַדְתִּי לְפָנָיו כְּמִשְׁתּוֹמֵם וּמַחְשְׁבוֹתַי הָיוּ תְּמֵהִים בְּעִנְיָן זֶה. כִּי נִדְמֶה לִי שֶׁיֵּשׁ לִי אֱמוּנָה קְצָת.
 
 
-The Rebbe’s lesson on the verse, “And they did not listen to Moses because of their constricted spirit and cruel bondage” (Exodus 6:9) appears in *Likutey Moharan* II, 86. This lesson states that through lack of faith one must work harder in one’s devotions.²¹⁶ 61:8). Reb Noson had arrived in Breslov on Saturday night for *Selichot* and spoke to the Rebbe after the service. A week later on Rosh HaShanah, the lesson, “Rabbi Shimon rejoiced,” mentioned below, was revealed (*Yemey Moharnat* #25; *Tzaddik* #185). When the Rebbe addressed this lesson to me, I was quite shocked. I always thought of myself as having faith and could not understand his implication.
+The Rebbe’s lesson on the verse, “And they did not listen to Moses because of their constricted spirit and cruel bondage” (Exodus 6:9) appears in *Likutey Moharan* II, 86. This lesson states that through lack of faith one must work harder in one’s devotions.²¹⁶ When the Rebbe addressed this lesson to me, I was quite shocked. I always thought of myself as having faith and could not understand his implication.
 
 footnotes:
-²¹⁶ This lesson was given shortly before Rosh HaShanah 5558/1797 (Parparaot LeChokhmah
+²¹⁶ This lesson was given shortly before Rosh HaShanah 5558/1797 (Parparaot LeChokhmah 61:8). Reb Noson had arrived in Breslov on Saturday night for Selichot and spoke to the Rebbe after the service. A week later on Rosh HaShanah, the lesson, “Rabbi Shimon rejoiced,” mentioned below, was revealed (Yemey Moharnat #25; Tzaddik #185).
 
 
 ###### Sichot HaRan 140:2
@@ -11588,10 +11588,10 @@ The main lesson here is that you must have faith in yourself. Believe that even 
 וּכְבָר מְבֹאָר עִנְיָן זֶה כַּמָּה פְּעָמִים: שֶׁאֵין זֶה עֲנָוָה לִהְיוֹת בְּמֹחִין דְּקַטְנוּת ח"ו, וּצְרִיכִין לְבַקֵּשׁ הַרְבֵּה מֵהַשֵּׁם יִתְבָּרַךְ לִזְכּוֹת לְדַרְכֵי עֲנָוָה בֶּאֱמֶת וְכוּ'. (עַיֵּן בְּלִקּוּטֵי תִּנְיָנָא סִימָן כ"ב וּבְסִימָן ע"ב, וְעוֹד בְּכַמָּה מְקוֹמוֹת).
 
 
-Experiencing humility does not mean putting yourself into a state of constricted consciousness, but rather that you should constantly ask God to help you achieve true humility.²¹⁷ II, 22 and 72.
+Experiencing humility does not mean putting yourself into a state of constricted consciousness, but rather that you should constantly ask God to help you achieve true humility.²¹⁷
 
 footnotes:
-²¹⁷ This is discussed at length in Likutey Moharan
+²¹⁷ This is discussed at length in Likutey Moharan II, 22 and 72.
 
 
 ###### Sichot HaRan 140:9
@@ -11627,10 +11627,10 @@ In *Likutey Moharan* I, 205, the Rebbe states that the remedy for the spiritual 
 דַּע אָחִי, כִּי בִּתְחִלָּה אָמַר הוּא ז"ל, הַתּוֹרָה הַמַּתְחֶלֶת "תִּקּוּן לְמִקְרֵה לַיְלָה" (כַּנִּדְפַּס בַּסֵּפֶר הָרִאשׁוֹן בְּסִימָן ר"ה). וּבִתְחִלָּה בְּעֵת שֶׁהִתְחִיל לְגַלּוֹתָהּ, לֹא הָיִיתִי לְפָנָיו אָז. אַךְ הַשֵּׁם יִתְבָּרַךְ זִכַּנִי וּבָאתִי אֶצְלוֹ סָמוּךְ מְאֹד לְאוֹתָהּ הָעֵת שֶׁהִתְחִיל לְגַלּוֹתָהּ. וְסִפֵּר לִי אֶחָד בִּשְׁמוֹ הַתּוֹרָה הַנַּ"ל כְּפִי מַה שֶׁשְּׁמָעָהּ מִפִּיו הַקָּדוֹשׁ. וּבְתוֹךְ כָּךְ, בְּאוֹתָהּ הַשָּׁעָה שֶׁשָּׁמַעְתִּי מִפִּי אַחֵר בִּשְׁמוֹ הַתּוֹרָה הַנַּ"ל, בְּתוֹךְ כָּךְ סִבֵּב הַשֵּׁם יִתְבָּרַךְ שֶׁדִּבַּרְתִּי עִמּוֹ מִזֶּה וְחָזַר וַאֲמָרָהּ לְפָנַי בְּקִצּוּר כַּנִּדְפַּס כְּבָר בְּסִימָן ר"ה הַנַּ"ל.
 
 
-Reb Noson writes: I was not with the Rebbe when he first revealed the concept brought in Lesson #205. But God was with me and I arrived shortly afterward, and heard the entire lesson from someone exactly as the Rebbe had taught it. I then had the opportunity to discuss it with the Rebbe himself, and he reviewed it for me as it is brought in the above lesson in *Likutey Moharan*.²¹⁸ was sent to the binder (*Yemey Moharnat* #9; *Tzaddik* #185; *Parparaot LeChokhmah* #205).
+Reb Noson writes: I was not with the Rebbe when he first revealed the concept brought in Lesson #205. But God was with me and I arrived shortly afterward, and heard the entire lesson from someone exactly as the Rebbe had taught it. I then had the opportunity to discuss it with the Rebbe himself, and he reviewed it for me as it is brought in the above lesson in *Likutey Moharan*.²¹⁸
 
 footnotes:
-²¹⁸ This took place on Friday, 17 Sivan 5565 (June 14, 1805). Reb Noson had returned to Breslov eight days after Shavuot and was told about this by R' Yoske, the husband of Rebbe Nachman's daughter, Adil. This was the same day that the first manuscript of Likutey Moharan
+²¹⁸ This took place on Friday, 17 Sivan 5565 (June 14, 1805). Reb Noson had returned to Breslov eight days after Shavuot and was told about this by R' Yoske, the husband of Rebbe Nachman's daughter, Adil. This was the same day that the first manuscript of Likutey Moharan was sent to the binder (Yemey Moharnat #9; Tzaddik #185; Parparaot LeChokhmah #205).
 
 
 ###### Sichot HaRan 141:3
@@ -11718,10 +11718,10 @@ The Rebbe expressed his desire to specify the Ten Psalms that must be said on th
 אַחַר־כָּךְ נָסַעְנוּ מֵאִתּוֹ, וְאַחַר־כָּךְ הָיִיתִי אֶצְלוֹ בְּאֵיזֶה שַׁבָּת, וְהִזְמִין הַשֵּׁם יִתְבָּרַךְ שֶׁרָאִיתִי בְּעֵינַי כְּתִיבַת יָדוֹ הַקָּדוֹשׁ שֶׁכְּבָר רָשַׁם לְעַצְמוֹ הָעֲשָׂרָה קַפִּיטְל תְּהִלִּים שֶׁצְּרִיכִין לוֹמַר. אַךְ לֹא הָיָה מִדֶּרֶךְ אֶרֶץ שֶׁאֶקַּח כְּתַב־יָדוֹ בְּעַצְמִי בְּלִי רְשׁוּתוֹ. וְרָצִיתִי לְתָפְסָם בְּמֹחִי בְּעַל־פֶּה, וְלֹא יָכֹלְתִּי מֵחֲמַת אֵימַת רַבִּי, פֶּן יַקְפִּיד כִּי בָּאתִי לְחַדְרוֹ וּמָצָאתִי כְּתַב־יָדוֹ הַנַּ"ל וְהִסְתַּכַּלְתִּי בּוֹ בְּלֹא רְשׁוּתוֹ (כִּי הַמַּעֲשֶׂה הַזֹּאת הָיְתָה בְּשַׁבַּת פָּרָשַׁת שְׁקָלִים שְׁנַת תק"ע לִפְרָט־קָטָן שֶׁהוּא ז"ל, יָצָא מֵחַדְרוֹ וְנִכְנַס לַבַּיִת הַגָּדוֹל שֶׁלּוֹ בְּעֵת קְרִיאַת הַתּוֹרָה וְאָז נִכְנַסְתִּי בְּחַדְרוֹ וְרָאִיתִי כְּתַב־יָדוֹ הַנַּ"ל).
 
 
-We then left. When I returned for a Shabbat, I happened to see a manuscript in which the Rebbe himself had written down the Ten Psalms. I did not think it proper to take the manuscript without permission. I attempted to memorize it, but was prevented by the fear that the Rebbe would mind my entering the room and seeing the manuscript without his permission. This took place on *Shabbat Shekalim* 5570/1810. When the Rebbe left his room to hear the reading of the Torah, I entered and saw the manuscript.²¹⁹ II, 92 challenges this date on the basis that it would be almost five years since the initial revelation, while above it states, “Four long years passed.” He suggests that 5570 might be a printing error and that the actual year was 5569. In the latter year, *Shabbat Shekalim* fell on 25 Shevat (February 12, 1809). An alternative suggestion is that the “winter night” occurred a year before this *Shabbat Shekalim*. See following note.
+We then left. When I returned for a Shabbat, I happened to see a manuscript in which the Rebbe himself had written down the Ten Psalms. I did not think it proper to take the manuscript without permission. I attempted to memorize it, but was prevented by the fear that the Rebbe would mind my entering the room and seeing the manuscript without his permission. This took place on *Shabbat Shekalim* 5570/1810. When the Rebbe left his room to hear the reading of the Torah, I entered and saw the manuscript.²¹⁹
 
 footnotes:
-²¹⁹ This would be on 27 Adar I 5570 (March 3, 1810). Parparaot LeChokhmah
+²¹⁹ This would be on 27 Adar I 5570 (March 3, 1810). Parparaot LeChokhmah II, 92 challenges this date on the basis that it would be almost five years since the initial revelation, while above it states, “Four long years passed.” He suggests that 5570 might be a printing error and that the actual year was 5569. In the latter year, Shabbat Shekalim fell on 25 Shevat (February 12, 1809). An alternative suggestion is that the “winter night” occurred a year before this Shabbat Shekalim. See following note.
 
 
 ###### Sichot HaRan 141:11
@@ -11743,12 +11743,12 @@ On Sunday, I went in to take leave of the Rebbe before returning home. I asked h
 אַחַר כָּךְ סָמוּךְ לְאוֹתָהּ הָעֵת, בְּעֵת שֶׁהָיִיתִי אֲנִי בְּבֵיתִי בְּנֶעמְרוֹב, אָז גִּלָּה הָעֲשָׂרָה קַפִּיטְל תְּהִלִּים לִפְנֵי הָרַב דְּפֹה בְּרֶסְלַב וְלִפְנֵי חֲבֵרִי רַבִּי נַפְתָּלִי מִנֶּעמְרוֹב.
 
 
-A short time later,²²⁰, end of II, 5, this took place close to Pesach 5569/1809. He writes that there is a question whether it was before or after the holiday. However, in a letter, Rabbi Nachman of Tulchin, a disciple of Reb Noson, writes that it was revealed between the lesson appearing in *Likutey Moharan* II, 74 and the tale of “The Seven Beggars” (unnumbered letter dated Monday, 18 Adar 5633, appearing at the end of *Alim LeTerufah*). This sets the year as 5570/1810. The lesson deals with *Parashat Parah* (the Torah reading discussing the Red Heifer; Numbers 19:1-22) and most probably was revealed on that Shabbat, 18 Adar II (March 23, 1810). “The Seven Beggars” was begun on 25 Adar II (March 30), also a Friday night (see note 348). Therefore, the Ten Psalms were revealed during the intermediate week. while I was home in Nemirov, the Rebbe revealed the Ten Psalms to the Rav of Breslov²²¹ #7). Rabbi Aharon's great-grandson, Rabbi Yisrael Abba Rosenfeld, was one of the founders of Breslover Chassidut in America and first president of the Breslov Yeshivah in Jerusalem. The latter's son, Rabbi Zvi Aryeh Rosenfeld, was one of the leaders on the world Breslov scene. and my good friend, R' Naftali of Nemirov.²²², p. 9, #6).
+A short time later,²²⁰ while I was home in Nemirov, the Rebbe revealed the Ten Psalms to the Rav of Breslov²²¹ and my good friend, R' Naftali of Nemirov.²²²
 
 footnotes:
-²²⁰ According to Parparaot LeChokhmah
-²²¹ Although Rebbe Nachman was spiritual leader of Breslov, the one consulted for ritual matters was Rabbi Aharon, son of Rabbi Moshe of Karsin. It was the Rebbe who brought him to Breslov to be Rabbi of the city (Tovot Zikhronot
-²²² R' Naftali was a childhood friend of Reb Noson, and was with him when he first met the Rebbe (Avenehah Barzel
+²²⁰ According to Parparaot LeChokhmah, end of II, 5, this took place close to Pesach 5569/1809. He writes that there is a question whether it was before or after the holiday. However, in a letter, Rabbi Nachman of Tulchin, a disciple of Reb Noson, writes that it was revealed between the lesson appearing in Likutey Moharan II, 74 and the tale of “The Seven Beggars” (unnumbered letter dated Monday, 18 Adar 5633, appearing at the end of Alim LeTerufah). This sets the year as 5570/1810. The lesson deals with Parashat Parah (the Torah reading discussing the Red Heifer; Numbers 19:1-22) and most probably was revealed on that Shabbat, 18 Adar II (March 23, 1810). “The Seven Beggars” was begun on 25 Adar II (March 30), also a Friday night (see note 348). Therefore, the Ten Psalms were revealed during the intermediate week.
+²²¹ Although Rebbe Nachman was spiritual leader of Breslov, the one consulted for ritual matters was Rabbi Aharon, son of Rabbi Moshe of Karsin. It was the Rebbe who brought him to Breslov to be Rabbi of the city (Tovot Zikhronot #7). Rabbi Aharon's great-grandson, Rabbi Yisrael Abba Rosenfeld, was one of the founders of Breslover Chassidut in America and first president of the Breslov Yeshivah in Jerusalem. The latter's son, Rabbi Zvi Aryeh Rosenfeld, was one of the leaders on the world Breslov scene.
+²²² R' Naftali was a childhood friend of Reb Noson, and was with him when he first met the Rebbe (Avenehah Barzel, p. 9, #6).
 
 
 ###### Sichot HaRan 141:13
@@ -11792,10 +11792,10 @@ The Rebbe asked them to bear witness and said, “Three quarters of people have 
 רַק מִי שֶׁיִּקְרֶה לוֹ ח"ו מֵחֲמַת הִרְהוּרִים, מִזֶּה נִבְרָאִים מַמָּשׁ קְלִפּוֹת ח"ו, (כַּמְבֹאָר בַּסְּפָרִים), אֲבָל מִי שֶׁיֹּאמַר בְּאוֹתוֹ הַיּוֹם אֵלּוּ הָעֲשָׂרָה קַפִּיטְל תְּהִלִּים בְּוַדַּאי יְתַקֵּן בָּזֶה מְאֹד מְאֹד.
 
 
-“But others experience emissions because of their fantasies and thoughts. This really does create kelipot (evil forces).²²³ II, 92; *Reshit Chokhmah*, *Sha'ar HaKedushah* 17. Cf. *Ketubot*46a; *Avodah Zarah* 20b. Yet even in this case, for the man who says the Ten Psalms on the same day, it is a very great remedy.
+“But others experience emissions because of their fantasies and thoughts. This really does create kelipot (evil forces).²²³ Yet even in this case, for the man who says the Ten Psalms on the same day, it is a very great remedy.
 
 footnotes:
-²²³ See Parparaot LeChokhmah
+²²³ See Parparaot LeChokhmah II, 92; Reshit Chokhmah, Sha'ar HaKedushah 17. Cf. Ketubot 46a; Avodah Zarah 20b.
 
 
 ###### Sichot HaRan 141:17
@@ -11883,10 +11883,10 @@ Rectifying this matter by reciting the Ten Psalms is something completely new, a
 גַּם יִחֵד אוֹתָם לְעֵדוּת. וְאָמַר: שֶׁגַּם כִּי יִמְלְאוּ יָמָיו, אֲזַי אַחַר הִסְתַּלְּקוּתוֹ מִי שֶׁיָּבוֹא עַל קִבְרוֹ וְיֹאמַר שָׁם אֵלּוּ הָעֲשָׂרָה קַפִּיטְל תְּהִלִּים הַנַּ"ל וְיִתֵּן פְּרוּטָה לִצְדָקָה, אֲפִלּוּ אִם גָּדְלוּ וְעָצְמוּ עֲווֹנוֹתָיו וַחֲטָאָיו מְאֹד מְאֹד ח"ו, אֲזַי אֶתְאַמֵּץ וְאֶשְׁתַּדֵּל לָאֹרֶךְ וְלָרֹחַב לְהוֹשִׁיעוֹ וּלְתַקְּנוֹ וְכוּ'.
 
 
-He told them, “Bear witness to my words: When my days are over and I leave this world, I will intercede for anyone who comes to my grave, says these Ten Psalms and gives a penny to charity. No matter how great his sins, I will do everything in my power, spanning the length and breadth of the creation to save him and rectify him. …²²⁴ #122, the following words are added: “By his *peyot*, I will pull him out of Gehinnom!"
+He told them, “Bear witness to my words: When my days are over and I leave this world, I will intercede for anyone who comes to my grave, says these Ten Psalms and gives a penny to charity. No matter how great his sins, I will do everything in my power, spanning the length and breadth of the creation to save him and rectify him. …²²⁴
 
 footnotes:
-²²⁴ In Tzaddik
+²²⁴ In Tzaddik #122, the following words are added: “By his peyot, I will pull him out of Gehinnom!"
 
 
 ###### Sichot HaRan 141:25
@@ -12068,11 +12068,11 @@ The manuscript reads as follows: When you have doubts about your faith in God, s
 כִּי יָדוּעַ שֶׁיֵּצֶר הָרָע נִמְשָׁךְ מִגְּבוּרוֹת הַנְּפוּלִין, וְיֵשׁ גְּבוּרוֹת דִּקְדֻשָּׁה שֶׁבָּהֶם מַמְתִּיקִים הַגְּבוּרוֹת דִּקְלִפָּה, וְהַדִּבּוּר הוּא בְּחִינַת גְּבוּרוֹת דִּקְדֻשָּׁה, כְּמוֹ שֶׁכָּתוּב (תְּהִלִּים קמה): "וּגְבוּרָתְךָ יְדַבֵּרוּ". נִמְצָא כְּשֶׁיֹּאמַר אֲנִי מַאֲמִין כַּנַּ"ל הוּא גְּבוּרוֹת דִּקְדֻשָּׁה, וּבָזֶה הוּא מַמְתִּיק אֶת הַסְּפֵקוֹת שֶׁהוּא בְּחִינַת גְבוּרָה דִּקְלִפָּה.
 
 
-The Evil Urge comes from the fallen Strength.²²⁶, the Power of Strength, as opposed to *Chasadim*, the power of Kindness. There is Strength of Holiness that can counteract the Strength of the Husks.²²⁷, the evil husks, as opposed to the good kernel (cf. *Sefer HaYashar* 1). It is written, “Of Your strength they shall speak” (Psalms 145:11). Speech derives from holy Strength. Therefore, when you say, “I believe,” as above, you awaken the Strength of Holiness. This will offset your doubts, which come from the Strength of the Husks.
+The Evil Urge comes from the fallen Strength.²²⁶ There is Strength of Holiness that can counteract the Strength of the Husks.²²⁷ It is written, “Of Your strength they shall speak” (Psalms 145:11). Speech derives from holy Strength. Therefore, when you say, “I believe,” as above, you awaken the Strength of Holiness. This will offset your doubts, which come from the Strength of the Husks.
 
 footnotes:
-²²⁶ Gevurot
-²²⁷ Kelipot
+²²⁶ Gevurot, the Power of Strength, as opposed to Chasadim, the power of Kindness.
+²²⁷ Kelipot, the evil husks, as opposed to the good kernel (cf. Sefer HaYashar 1).
 
 
 ###### Sichot HaRan 142:4
@@ -12254,10 +12254,10 @@ When one eats like an animal in either way, one falls from the level of holy kno
 כְּשֶׁבָּא מִלֶּמְבֶּרְגְ וְהָיָה עֲדַיִן הַחוֹלַאַת שֶׁלּוֹ, דְּהַיְנוּ הַהוּסְט (שִׁעוּל, שַׁחֶפֶת), מִתְגַּבֵּר עָלָיו. וְאָז הָיָה נוֹסֵעַ כִּמְעַט בְּכָל יוֹם לְטַיֵּל סָמוּךְ לָעִיר לִרְפוּאָה וּשְׁאָר כַּוָּנוֹת נוֹרָאוֹת שֶׁהָיָה לוֹ בָּזֶה.
 
 
-After the Rebbe returned from Lemberg, he was still very sick with tuberculosis. He would often ride to the outskirts of the city and take walks in the fields. This was for his health and for other awesome reasons that only he knew.²²⁸ #29; *Tzaddik* #177. Rebbe Nachman returned from Lemberg on Sunday, 8 Tamuz 5568 (July 2, 1808). Reb Noson, who had spent two years in Mohilev, returned to Nemirov right after Tisha B'Av, a little over a month later. It was during August and September of that year that these lessons were revealed. The first edition of *Likutey Moharan* was then being printed (*Tzaddik* #81; *Yemey Moharnat* #29).
+After the Rebbe returned from Lemberg, he was still very sick with tuberculosis. He would often ride to the outskirts of the city and take walks in the fields. This was for his health and for other awesome reasons that only he knew.²²⁸
 
 footnotes:
-²²⁸ See Yemey Moharnat
+²²⁸ See Yemey Moharnat #29; Tzaddik #177. Rebbe Nachman returned from Lemberg on Sunday, 8 Tamuz 5568 (July 2, 1808). Reb Noson, who had spent two years in Mohilev, returned to Nemirov right after Tisha B'Av, a little over a month later. It was during August and September of that year that these lessons were revealed. The first edition of Likutey Moharan was then being printed (Tzaddik #81; Yemey Moharnat #29).
 
 
 ###### Sichot HaRan 144:2
@@ -12290,11 +12290,11 @@ It was time for the afternoon *Minchah* prayer, and we were about to begin the s
 גַּם הַתּוֹרָה שֶׁל "אַיֵּה מְקוֹם כְּבוֹדוֹ" עַל פָּסוּק "וְאַיֵּה הַשֶּׂה לְעוֹלָה" (בְּרֵאשִׁית כ"ב) בְּסִימָן י"ב. וְהַתּוֹרָה עַל מַאֲמָר "מַאי טַעְמָא גַּמְלָא זוּטַר גְּנוּבְתֵהּ וְתוֹרָא אֲרוּכָא גְּנוּבְתֵהּ" (שַׁבָּת עו:) הַמַּתְחִיל: "אֵלּוּ הַמִּתְפָּאֲרִין בִּגְדוֹלוֹת" (בְּסִימָן ט"ו), וְהַתּוֹרָה הַמַּתְחִיל: "הִקְשׁוּ: מִפְּנֵי מָה כְּשֶׁאֶחָד מְבַקֵּשׁ פַּרְנָסָה" וְכוּ' (בְּסִימָן ט"ז). – כָּל זֶה שָׁמַעְנוּ עַל הַדֶּרֶךְ, בִּשְׁעַת הַטִּיּוּל, וְעוֹד שְׁאָרֵי תּוֹרוֹת.
 
 
-Several other lessons were revealed during these excursions. There was Lesson #12 “Where is the place of His glory?” on the verse, “Where is the lamb for the offering?” (Genesis 22:7).²²⁹ II, 12. The exact circumstances relating to this lesson are discussed in *Yemey Moharnat* 29 and *Tzaddik* #177. There was also Lesson #15, beginning, “Those who boast about fame,” on the Talmudic quotation, “Why do camels have small tails and oxen, long tails?” (*Shabbat* 76b; *Likutey Moharan* II, 15). Also told then was Lesson #16, beginning, “They asked why when a man asks God for livelihood” (*Likutey Moharan* II, 16). Several other lessons were also revealed during these walks.²³⁰ II, 10-17, were said during this period (*Tzaddik* #185).
+Several other lessons were revealed during these excursions. There was Lesson #12 “Where is the place of His glory?” on the verse, “Where is the lamb for the offering?” (Genesis 22:7).²²⁹ There was also Lesson #15, beginning, “Those who boast about fame,” on the Talmudic quotation, “Why do camels have small tails and oxen, long tails?” (*Shabbat* 76b; *Likutey Moharan* II, 15). Also told then was Lesson #16, beginning, “They asked why when a man asks God for livelihood” (*Likutey Moharan* II, 16). Several other lessons were also revealed during these walks.²³⁰
 
 footnotes:
-²²⁹ Likutey Moharan
-²³⁰ The lessons in Likutey Moharan
+²²⁹ Likutey Moharan II, 12. The exact circumstances relating to this lesson are discussed in Yemey Moharnat 29 and Tzaddik #177.
+²³⁰ The lessons in Likutey Moharan II, 10-17, were said during this period (Tzaddik #185).
 
 
 ###### Sichot HaRan 144:5
@@ -12305,10 +12305,10 @@ footnotes:
 וְכָל הַמַּאֲמָרִים הַנַּ"ל וּמַה שֶׁנֶּאֱמַר עַל "בְּדִיחָא דַּעְתֵּהּ" (שָׁם) וְכָל מַה שֶּׁשָּׁמַעְנוּ אָז עַל הַדֶּרֶךְ, הַכֹּל מְקֻשָּׁר וּמְרֻמָּז בְּמַאַמְרֵי רַבּוֹתֵינוּ ז"ל בָּאַגָּדָה הַפְּלִיאָה שֶׁשָּׁאַל רַבִּי יְהוּדָה לְרַבִּי זֵירָא בְּעֵת שֶׁהָיָה בְּדִיחָא דַּעְתֵּהּ אַרְבָּעִים וְתִשְׁעָה תַּרְנְגוֹלָא מַדְלֵי עֵינָא וְכוּ'. וְשָׁם מְרֻמָּז כָּל זֶה.
 
 
-All these lessons are related to the Talmudic account of the questions which Rabbi Yehudah asked Rabbi Zeira when the latter was in a humorous mood (*Shabbat* loc. cit.). All that we heard during these excursions is bound together in the remarkable Talmudic saying, “Rabbi Yehudah asked Rabbi Zeira when he was in a humorous mood, 'Why does a rooster cover his upper eyelid with his lower one?'”²³¹ 76b. See end of *Likutey Moharan* II, 12. These questions are introduced by a statement: “I will ask him about all that happens in the hollow of the earth.” The Rebbe interprets this as referring to the *Chalal HaPanuy* ("The Vacated Space") existing before creation (cf. ibid., 64). Also see *Parparaot LeChokhmah* II, 12; *Likutey Halakhot*, *Nefilat Apayim* 6; ibid., *Techumin* 6; ibid., *Gevi'at Chov MeYetomim* 3)..
+All these lessons are related to the Talmudic account of the questions which Rabbi Yehudah asked Rabbi Zeira when the latter was in a humorous mood (*Shabbat* loc. cit.). All that we heard during these excursions is bound together in the remarkable Talmudic saying, “Rabbi Yehudah asked Rabbi Zeira when he was in a humorous mood, 'Why does a rooster cover his upper eyelid with his lower one?'”²³¹.
 
 footnotes:
-²³¹ Shabbat
+²³¹ Shabbat 76b. See end of Likutey Moharan II, 12. These questions are introduced by a statement: “I will ask him about all that happens in the hollow of the earth.” The Rebbe interprets this as referring to the Chalal HaPanuy ("The Vacated Space") existing before creation (cf. ibid., 64). Also see Parparaot LeChokhmah II, 12; Likutey Halakhot, Nefilat Apayim 6; ibid., Techumin 6; ibid., Gevi'at Chov MeYetomim 3).
 
 
 
@@ -12355,10 +12355,10 @@ Another time, the Rebbe was speaking to someone who expressed his great desire r
 וּפַעַם אֶחָד הֶרְאָה לִי בְּסֵפֶר אֶחָד שֶׁהָיָה אֶצְלוֹ, שֶׁנִּתְחַבֵּר בְּסָמוּךְ הַנִּקְרָא: "יַד הַקְּטַנָּה", וּבַסּוֹף מְבָאֵר שָׁם כַּמָּה עִנְיָנִים בִּלְשׁוֹן תְּפִלָּה, שֶׁמְּדַבֵּר לְהַשֵּׁם יִתְבָּרַךְ וּמַתְחִיל כָּל עִנְיָן אֱלֹקַי וְכוּ'. וְקָרָא אוֹתִי וְצִוָּה לְעַיֵּן בּוֹ בִּפְנִים, וְרָמַז לִי אָז כִּמְדַבֵּר: 'רְאֵה שֶׁזֶּה הַמְחַבֵּר מְדַבֵּר כַּמָּה עִנְיָנִים מִדְּרוּשָׁיו לְהַשֵּׁם יִתְבָּרַךְ בִּלְשׁוֹן תְּפִלָּה'. וְרָמַז לִי שֶׁתְּשׁוּקָתוֹ מְאֹד לַעֲשׂוֹת כֵּן מִתּוֹרוֹתָיו הַקְּדוֹשׁוֹת, לַעֲשׂוֹת מִכָּל הַתּוֹרוֹת תְּפִלּוֹת.
 
 
-On another occasion, the Rebbe showed me a recently published book called *Yad Ketanah*.²³² ("Song of Faith"), and discusses many basic principles in the form of prayers. At the end of this book, several concepts are explained in the form of prayers, each one beginning with the words, “O my God.” The Rebbe showed me the book and told me to read it. He was showing me, “See how this author makes many scholarly concepts into prayers.” He hinted that he would like the same done with his lessons.
+On another occasion, the Rebbe showed me a recently published book called *Yad Ketanah*.²³² At the end of this book, several concepts are explained in the form of prayers, each one beginning with the words, “O my God.” The Rebbe showed me the book and told me to read it. He was showing me, “See how this author makes many scholarly concepts into prayers.” He hinted that he would like the same done with his lessons.
 
 footnotes:
-²³² "Small Hand,” by Rabbi Ber ben Yaakov of Sieniava, published anonymously in Lemberg, 1800. The twelfth chapter of this book (p. 90 f.) is called Shir Emunah
+²³² "Small Hand,” by Rabbi Ber ben Yaakov of Sieniava, published anonymously in Lemberg, 1800. The twelfth chapter of this book (p. 90 f.) is called Shir Emunah ("Song of Faith"), and discusses many basic principles in the form of prayers.
 
 
 ###### Sichot HaRan 145:5
@@ -12391,10 +12391,10 @@ Therefore, he made use of wondrous allusions that a person could understand if h
 גַּם אָמַר: שֶׁכְּשֶׁעוֹשִׂן מֵהַתּוֹרוֹת תְּפִלּוֹת, נַעֲשִׂים מִזֶּה שַׁעֲשׁוּעִים גְּדוֹלִים לְמַעְלָה, שֶׁלֹּא עָלוּ לְפָנָיו יִתְבָּרַךְ שַׁעֲשׁוּעִים גְּדוֹלִים כָּאֵלֶּה מִימוֹת עוֹלָם. (כַּנִּדְפַּס כְּבָר בְּהַקְדָמַת הַתְּפִלּוֹת.
 
 
-The Rebbe said, “When you take a lesson and make it into a prayer, it causes great delight on high. Such delights have never ascended before God since the day of creation.” This is also quoted in the introduction to the prayers.²³³ ("Collected Prayers"), written by Reb Noson in accordance with the present lesson and first published by him in 5584/1824.
+The Rebbe said, “When you take a lesson and make it into a prayer, it causes great delight on high. Such delights have never ascended before God since the day of creation.” This is also quoted in the introduction to the prayers.²³³
 
 footnotes:
-²³³ Likutey Tefilot
+²³³ Likutey Tefilot ("Collected Prayers"), written by Reb Noson in accordance with the present lesson and first published by him in 5584/1824.
 
 
 ###### Sichot HaRan 145:8
@@ -12405,10 +12405,10 @@ footnotes:
 וְיוֹתֵר מִזֶּה חִזְּקָנוּ בָּזֶה עַל־יְדֵי הַשִּׂיחָה הַקְּדוֹשָׁה שֶׁסָּח עִמִּי אַחַר אֲמִירַת הַתּוֹרָה "בְּרֵאשִׁית לְעֵינֵי כָּל יִשְׂרָאֵל" לִקּוּטֵי מוֹהֲרַ"ן – תִּנְיָנָא סז. כַּמְבֹאָר לְקַמָּן).
 
 
-The Rebbe gave me further encouragement in a discussion following his lesson, “In the beginning … to the eyes of all Israel.”²³⁴ II, 67. These words are the first and last words of the Torah. See “*His Wisdom*” #196.
+The Rebbe gave me further encouragement in a discussion following his lesson, “In the beginning … to the eyes of all Israel.”²³⁴
 
 footnotes:
-²³⁴ Likutey Moharan
+²³⁴ Likutey Moharan II, 67. These words are the first and last words of the Torah. See “His Wisdom” #196.
 
 
 
@@ -12470,12 +12470,12 @@ Even if you are not worthy of this, the cry itself is still very beneficial.
 
 
 **THE TALES**
-The fifth story in *Sipurey Ma'asiot*²³⁵ by Breslov Research Institute. is “The Prince of Gems.” I heard from another that before the Rebbe told this story, he said, “I know a tale that contains the entire Forty-Two-Letter Name of God.”²³⁶, the prayer of Rabbi Nechunia ben HaKanah. It is spelled: *Aleph* *Bet Gimel*, *Yod* *Tav* *Tzadi*; *Kuf* *Resh* *Ayin*, *Sin* *Tet* *Nun*; *Nun* *Gimel* *Dalet*, *Yod* *Kaf* *Shin*; *Bet* *Tet* *Resh*, *Tzadi* *Tav* *Gimel*; *Chet* *Kuf* *Bet*, *Tet* *Nun* *Ayin*; *Yod* *Gimel* *Lamed*, *Pei* *Zayin* *Kuf*; *Shin* *Kuf* Vav, Tzadi *Yod* *Tav* (the non-italicized letters are discussed in the next paragraph). See *Tikkuney Zohar* #4, 19a; *Etz Chaim*, *Sha'ar Shevirat HaKelim* 2. Also see *Zohar* II, 132b, 175b, 234b; ibid., III, 256b; *Rashi*, *Avodah Zarah* 17b, “*Lama*"; *Sanhedrin*60a, “*Shem*"; ibid., 101b, “*U-VeLashon*"; *Tosefot*, *Sukkah* 5a, “*Yod*"; *Chagigah* 11b, “*Ein*"; *Avodah Zarah* 18a, “*Hogeh*.” Rav Hai Gaon said that this was the Name used in the Yom Kippur service (*Rosh*, *Yoma*8:19; cf. *Radal*, *Kiddushin*71a). He then told the above story. However, it is not certain that this is the story that includes the Name.²³⁷ 92b and *Rimzey HaMa'asiot* ad loc. The latter source writes, “Some say that this story also touches upon the reason why the 'known one' fell into the water several times and almost drowned” (see *Nevey Tzaddikim*, p. 44).
+The fifth story in *Sipurey Ma'asiot*²³⁵ is “The Prince of Gems.” I heard from another that before the Rebbe told this story, he said, “I know a tale that contains the entire Forty-Two-Letter Name of God.”²³⁶ He then told the above story. However, it is not certain that this is the story that includes the Name.²³⁷
 
 footnotes:
-²³⁵ "A Telling of Tales,” containing all of Rebbe Nachman's major stories. First published by Reb Noson in Ostrog in 1816. Translated into English as Rabbi Nachman's Stories
-²³⁶ This Name is contained in the initial letters of Ana BeKoach
-²³⁷ See Zimrat Ha'aretz
+²³⁵ "A Telling of Tales,” containing all of Rebbe Nachman's major stories. First published by Reb Noson in Ostrog in 1816. Translated into English as Rabbi Nachman's Stories by Breslov Research Institute.
+²³⁶ This Name is contained in the initial letters of Ana BeKoach, the prayer of Rabbi Nechunia ben HaKanah. It is spelled: Aleph Bet Gimel, Yod Tav Tzadi; Kuf Resh Ayin, Sin Tet Nun; Nun Gimel Dalet, Yod Kaf Shin; Bet Tet Resh, Tzadi Tav Gimel; Chet Kuf Bet, Tet Nun Ayin; Yod Gimel Lamed, Pei Zayin Kuf; Shin Kuf Vav, Tzadi Yod Tav (the non-italicized letters are discussed in the next paragraph). See Tikkuney Zohar #4, 19a; Etz Chaim, Sha'ar Shevirat HaKelim 2. Also see Zohar II, 132b, 175b, 234b; ibid., III, 256b; Rashi, Avodah Zarah 17b, “Lama"; Sanhedrin 60a, “Shem"; ibid., 101b, “U-VeLashon"; Tosefot, Sukkah 5a, “Yod"; Chagigah 11b, “Ein"; Avodah Zarah 18a, “Hogeh.” Rav Hai Gaon said that this was the Name used in the Yom Kippur service (Rosh, Yoma 8:19; cf. Radal, Kiddushin 71a).
+²³⁷ See Zimrat Ha'aretz 92b and Rimzey HaMa'asiot ad loc. The latter source writes, “Some say that this story also touches upon the reason why the 'known one' fell into the water several times and almost drowned” (see Nevey Tzaddikim, p. 44).
 
 
 ###### Sichot HaRan 147:2
@@ -12511,10 +12511,10 @@ It was obvious that the Rebbe already knew the secret of this Name. However, he 
 וּכְשֶׁסִּפֵּר הַמַּעֲשֶׂה שֶׁל הַבַּעַל תְּפִלָּה (הַנִּדְפֶּסֶת בְּסִפּוּרֵי הַמַּעֲשִׂיּוֹת מַעֲשֶׂה יב), שָׁאַל אוֹתָנוּ אַחַר־כָּךְ: מִי סִפֵּר הַמַּעֲשֶׂה שֶׁהָיָה כָּתוּב בְּהַקְראוֹינִיקוּס (כְּרוֹנִיקוּת) שֶׁלָּהֶם מֵעִנְיַן הַכִּתּוֹת שֶׁנַּעֲשׂוּ בְּעֵת שֶׁהָיָה רוּחַ סְעָרָה בָּעוֹלָם וְכוּ'?
 
 
-The twelfth story in *Sipurey Ma'asiot* is “The Master of Prayer.”²³⁸ #185). It came to be told after the Rebbe noticed that the coat of R' Yosef, the *chazan* of Breslov, was torn (ibid., #188). See “*His Wisdom*” #198; *Yemey Moharnat* #41. (In this story, a great whirlwind destroys a kingdom and leaves ten small groups in search of leaders.) After telling this story, the Rebbe asked us who told the story that was written in the chronicles of the kingdom about the groups formed as a result of this storm.
+The twelfth story in *Sipurey Ma'asiot* is “The Master of Prayer.”²³⁸ (In this story, a great whirlwind destroys a kingdom and leaves ten small groups in search of leaders.) After telling this story, the Rebbe asked us who told the story that was written in the chronicles of the kingdom about the groups formed as a result of this storm.
 
 footnotes:
-²³⁸ This story was told on a Saturday night, 1 Shevat 5570 (January 6, 1810) (Tzaddik
+²³⁸ This story was told on a Saturday night, 1 Shevat 5570 (January 6, 1810) (Tzaddik #185). It came to be told after the Rebbe noticed that the coat of R' Yosef, the chazan of Breslov, was torn (ibid., #188). See “His Wisdom” #198; Yemey Moharnat #41.
 
 
 ###### Sichot HaRan 148:2
@@ -12562,10 +12562,10 @@ The thirteenth story in *Sipurey Ma'asiot* is “The Seven Beggars.” It was to
 בִּתְחִלָּה בְּלֵיל שַׁבָּת קֹדֶשׁ הִתְחִיל עַל־יְדֵי הַטַּאבִּיקִי (טַבָּק לַהֲרָחָה) שֶׁלָּקַח מֵאִישׁ מֵאֲנָשָׁיו, וְנִזְכַּר בְּהָאִגֶּרֶת שֶׁשָּׁלַחְתִּי אֲנִי לַחֲבֵרִי שֶׁהִגִּיעַ לְיָדוֹ ז"ל, וְכָתַבְתִּי לוֹ: שֶׁיִּהְיֶה בְּשִׂמְחָה. אָז דִּבֵּר מִזֶּה.
 
 
-The Rebbe began telling this story on a Friday night.²³⁹ #185; *Yemey Moharnat* #42). It all began because of a snuff box that was given to him by one of his followers. I had written to one of my friends about this and told him to remain happy.
+The Rebbe began telling this story on a Friday night.²³⁹ It all began because of a snuff box that was given to him by one of his followers. I had written to one of my friends about this and told him to remain happy.
 
 footnotes:
-²³⁹ This was on 25 Adar II 5570 (March 30, 1810) (Tzaddik
+²³⁹ This was on 25 Adar II 5570 (March 30, 1810) (Tzaddik #185; Yemey Moharnat #42).
 
 
 ###### Sichot HaRan 149:3
@@ -12576,10 +12576,10 @@ footnotes:
 וְעָנָה וְאָמַר: "אֲנִי אֲסַפֵּר לָכֶם אֵיךְ [פַּעַם אַחַת] הָיוּ שְׂמֵחִים", וְהִתְחִיל לְסַפֵּר הַמַּעֲשֶׂה.
 
 
-The Rebbe saw this letter and remarked, “I will tell you how people once used to rejoice!” Then he began the story.²⁴⁰ #189, the following is added: “What do you know about how to rejoice when you're in such a depressed state. I will tell you how people once used to rejoice.”
+The Rebbe saw this letter and remarked, “I will tell you how people once used to rejoice!” Then he began the story.²⁴⁰
 
 footnotes:
-²⁴⁰ In Tzaddik
+²⁴⁰ In Tzaddik #189, the following is added: “What do you know about how to rejoice when you're in such a depressed state. I will tell you how people once used to rejoice.”
 
 
 ###### Sichot HaRan 149:4
@@ -12601,10 +12601,10 @@ He told the beginning of the story, continuing until the end of the first day of
 וְכָל זֶה הָיָה בְּלֵיל שַׁבָּת קֹדֶשׁ. וַאֲנִי הָיִיתִי אָז בְּבֵיתִי בְּנֶעמְרוֹב. וְאַחַר־כָּךְ בְּיוֹם שְׁלִישִׁי, בָּא חֲבֵרִי לְבֵיתוֹ, וְסִפֵּר לִי מַעֲשֶׂה זֹאת וְעָמַדְתִּי מַרְעִיד וּמִשְׁתּוֹמֵם. כִּי אִם אָמְנָם כְּבָר שָׁמַעְתִּי מִמֶּנּוּ מַעֲשִׂיּוֹת נוֹרָאוֹת הַרְבֵּה, אֲבָל מַעֲשֶׂה כָּזֹאת עֲדַיִן לֹא שָׁמַעְתִּי מִפִּיו הַקָּדוֹשׁ מֵעוֹלָם.
 
 
-All this occurred on a Friday night while I was home in Nemirov. On the following Tuesday, my friend²⁴¹ loc. cit.). This entire episode is also told there. came to my house and repeated the story. I was so astonished, I stood there trembling (Daniel 10:11). I had heard many stories from the Rebbe, but I had never heard anything like this.
+All this occurred on a Friday night while I was home in Nemirov. On the following Tuesday, my friend²⁴¹ came to my house and repeated the story. I was so astonished, I stood there trembling (Daniel 10:11). I had heard many stories from the Rebbe, but I had never heard anything like this.
 
 footnotes:
-²⁴¹ This was R' Naftali (Yemey Moharnat
+²⁴¹ This was R' Naftali (Yemey Moharnat loc. cit.). This entire episode is also told there.
 
 
 ###### Sichot HaRan 149:6
@@ -12670,10 +12670,10 @@ The Rebbe explained what the Blind Beggar meant when he said, “*Ich gedenk gah
 וְאַחַר־כָּךְ הָיִיתִי נִכְסָף מְאֹד שֶׁיַּתְחִיל לְסַפֵּר מִיּוֹם הַשֵּׁנִי וְלֹא עָלְתָה בְּיָדִי, כִּי בְּתוֹךְ כָּךְ בָּא הַמְשָׁרֵת שֶׁלּוֹ וְאָמַר: רַבִּי, הִגִּיעַ זְמַן סְעֻדָּה. וְעָרַךְ הַשֻּׁלְחָן לְפָנָיו לֶאֱכֹל, וְהֻכְרַחְתִּי לָצֵאת מִלְּפָנָיו.
 
 
-I was very anxious for the Rebbe to continue and tell the story of the second day. However, just then the Rebbe’s attendant²⁴² (#26) it mentions that the Rebbe had an attendant named Michel, but this was two years earlier. came in and announced that it was time for the Rebbe’s meal. He set the table and I had to leave.
+I was very anxious for the Rebbe to continue and tell the story of the second day. However, just then the Rebbe’s attendant²⁴² came in and announced that it was time for the Rebbe’s meal. He set the table and I had to leave.
 
 footnotes:
-²⁴² In Yemey Moharnat
+²⁴² In Yemey Moharnat (#26) it mentions that the Rebbe had an attendant named Michel, but this was two years earlier.
 
 
 ###### Sichot HaRan 149:12
@@ -12684,10 +12684,10 @@ footnotes:
 אַחַר־כָּךְ אַחַר שֶׁיָּשַׁן מְעַט אַחַר אֲכִילָתוֹ. אַחַר־כָּךְ חָזַרְתִּי וְנִכְנַסְתִּי אֶצְלוֹ וְעָמַדְתִּי לְפָנָיו וְסִפַּרְתִּי לְפָנָיו כַּמָּה דְּבָרִים מֵעִנְיְנֵי הָעוֹלָם, וְהַרַב מִבַּארְדִּיטְשׁוֹב שֶׁהָיִיתִי אָז סָמוּךְ בְּשָׁם, וְדִבַּרְתִּי עִמּוֹ מֵעִנְיָן שֶׁכֻּלָּם מְלֵאִים דְּאָגוֹת וְחֶסְרוֹנוֹת הַרְבֵּה, שֶׁכָּל הָעֲשִׁירִים הַגְּדוֹלִים חָסֵר לָהֶם הַרְבֵּה מְאֹד לְכָל אֶחָד וְאֶחָד וְכוּ'.
 
 
-After the Rebbe had eaten and taken a short nap, I was able to see him again. I stood before him and told him some current news, especially about Berditchev where I had recently been.²⁴³, p. 9, #1). See “*His Wisdom*” #198. I told him how the people there are always worried and in need – especially the rich, who are lacking so much.
+After the Rebbe had eaten and taken a short nap, I was able to see him again. I stood before him and told him some current news, especially about Berditchev where I had recently been.²⁴³ I told him how the people there are always worried and in need – especially the rich, who are lacking so much.
 
 footnotes:
-²⁴³ Since the previous summer, Reb Noson had been attending to the Rebbe's business affairs in Berdichov (ibid., 27b). Reb Noson's father also had a large business in Berdichov (Kokhavey Or
+²⁴³ Since the previous summer, Reb Noson had been attending to the Rebbe's business affairs in Berdichov (ibid., 27b). Reb Noson's father also had a large business in Berdichov (Kokhavey Or, p. 9, #1). See “His Wisdom” #198.
 
 
 ###### Sichot HaRan 149:13
@@ -12775,10 +12775,10 @@ On the following Tuesday, he completed the tale of the sixth day.
 וְאַחַר שֶׁסִּפֵּר הַמַּעֲשֶׂה שֶׁל יוֹם שִׁשִּׁי עָמַדְנוּ לְפָנָיו, וְסִפֵּר לְפָנָיו אִישׁ אֶחָד מֵאֲנָשָׁיו אֵיזֶה מַעֲשֶׂה. עָנָה וְאָמַר: הֲלֹא זֶה הוּא מֵעִנְיַן הַמַּעֲשֶׂה שֶׁל יוֹם הַשְּׁבִיעִי! וְאָמַר שֶׁנִּרְאֶה שֶׁהָעוֹלָם מְסַפְּרִים מִמַּעֲשֶׂה שֶׁלּוֹ, וְהָיָה רוֹצֶה מְאֹד לְסַפְּרָהּ, אַךְ לֹא זָכִינוּ שֶׁיְּסַפְּרָהּ אָז וְשׁוּב לֹא סִפְּרָהּ עוֹד.
 
 
-We were standing around the Rebbe after he completed the account of the sixth day. One of us then told him a short anecdote and he remarked, “Is this not the story of the seventh day? It seems that people are already telling my story. I would very much like to complete it.” However, we were not worthy that he tell it at that time, and the Rebbe never completed the story.²⁴⁴, p. 436). On the way from Breslov to Uman, he said, “We will not be worthy of hearing the end until the Mashiach comes” (*Yemey Moharnat* #43). See *Kokhavey Or*, p. 96.
+We were standing around the Rebbe after he completed the account of the sixth day. One of us then told him a short anecdote and he remarked, “Is this not the story of the seventh day? It seems that people are already telling my story. I would very much like to complete it.” However, we were not worthy that he tell it at that time, and the Rebbe never completed the story.²⁴⁴
 
 footnotes:
-²⁴⁴ The Rebbe himself said that he would tell no more (Rabbi Nachman’s Stories
+²⁴⁴ The Rebbe himself said that he would tell no more (Rabbi Nachman’s Stories, p. 436). On the way from Breslov to Uman, he said, “We will not be worthy of hearing the end until the Mashiach comes” (Yemey Moharnat #43). See Kokhavey Or, p. 96.
 
 
 
@@ -12792,10 +12792,10 @@ footnotes:
 פַּעַם אַחַת אָמַר: אֵצֶל מִי שֶׁאֲנִי לוֹקֵחַ וּמְקַבֵּל מָמוֹן וְכַיּוֹצֵא, אֲנִי נוֹתֵן לוֹ. כִּי בָּזֶה שֶׁאֲנִי מְקַבֵּל אֲנִי נוֹתֵן (וְהוּא עִנְיָן הַמְבֹאָר בְּהַמַּעֲשֶׂה שֶׁל יוֹם הַשִּׁשִּׁי מֵהַשִּׁבְעָה בֶּעטְלֶירְס שֶׁהִתְפָּאֵר אֶחָד אֶת עַצְמוֹ בְּנִפְלְאוֹת הַכֹּחַ שֶׁיֵּשׁ לוֹ בְּיָדוֹ, עַיֵּן שָׁם).
 
 
-The Rebbe once said, “When I take money or something else from someone, I am really giving something to him. For my taking is actually giving.” [This is related to the story of the sixth day in the tale of “The Seven Beggars,” in which the Beggar boasts of the wondrous power of his hands.²⁴⁵, p. 410*ff*. Cf. *Kiddushin* 7a.]
+The Rebbe once said, “When I take money or something else from someone, I am really giving something to him. For my taking is actually giving.” [This is related to the story of the sixth day in the tale of “The Seven Beggars,” in which the Beggar boasts of the wondrous power of his hands.²⁴⁵]
 
 footnotes:
-²⁴⁵ Rabbi Nachman's Stories
+²⁴⁵ Rabbi Nachman's Stories, p. 410ff. Cf. Kiddushin 7a.
 
 
 
@@ -12809,11 +12809,11 @@ footnotes:
 הַמַּעֲשֶׂה שֶׁל יוֹם שְׁלִישִׁי וּרְבִיעִי סִפֵּר בְּלֵיל שַׁבָּת קֹדֶשׁ כַּנַּ"ל. וְאָז בְּאוֹתוֹ הָעֵת הָיָה נֶכְדּוֹ הַיֶּלֶד מֻטָּל עַל עֶרֶשׂ דְּוָי וְהָיָה לוֹ צַעַר גָּדוֹל מִזֶּה, כִּי חָלְיוֹ הָיָה כָּבֵד עָלָיו מְאֹד. בִּפְרָט שֶׁבִּתּוֹ הַצַּדֶּקֶת מָרַת אָדִיל תִּחְיֶה (אֵם הַיֶּלֶד הַנַּ"ל) הָיָה לָהּ צַעַר גִּדּוּל בָּנִים מְאֹד רַחֲמָנָא לִצְלָן. הַשֵּׁם יִשְׁמְרֶהָ מֵעַתָּה.
 
 
-As mentioned earlier, the story of the third and fourth days was told on a Friday night. The Rebbe was suffering great anguish because his young grandson was seriously ill.²⁴⁶ loc. cit.). The grandson was the child of his daughter, Adil, and she had already suffered greatly from the loss of other children.²⁴⁷, p. 22, #7). Eventually, she had two children, Avraham Dov and Rivkah Miriam (ibid., p. 33, #43; *Alim LeTerufah*, unnumbered letter at end, dated Monday, *Ekev*, 5587).
+As mentioned earlier, the story of the third and fourth days was told on a Friday night. The Rebbe was suffering great anguish because his young grandson was seriously ill.²⁴⁶ The grandson was the child of his daughter, Adil, and she had already suffered greatly from the loss of other children.²⁴⁷
 
 footnotes:
-²⁴⁶ This was 3 Nisan 5570 (April 6, 1810). The child died exactly one week later (Yemey Moharnat
-²⁴⁷ She had lost several daughters previously (ibid., 31a; Avenehah Barzel
+²⁴⁶ This was 3 Nisan 5570 (April 6, 1810). The child died exactly one week later (Yemey Moharnat loc. cit.).
+²⁴⁷ She had lost several daughters previously (ibid., 31a; Avenehah Barzel, p. 22, #7). Eventually, she had two children, Avraham Dov and Rivkah Miriam (ibid., p. 33, #43; Alim LeTerufah, unnumbered letter at end, dated Monday, Ekev, 5587).
 
 
 ###### Sichot HaRan 151:2
@@ -12835,10 +12835,10 @@ The Rebbe was greatly troubled when he came to the table that Friday night. He f
 אַחַר־כָּךְ, אַחַר בִּרְכַּת־הַמָּזוֹן נִשְׁאַר יוֹשֵׁב עַל שֻׁלְחָנוֹ הַקָּדוֹשׁ. וּפָתַח פִּיו הַקָּדוֹשׁ וְהַטָּהוֹר וְהַנּוֹרָא, וְאָמַר אָז שִׂיחָה נִפְלָאָה וְנוֹרָאָה שֶׁהָיָה בָּהּ תּוֹרָה קְדוֹשָׁה, כְּדַרְכּוֹ תָּמִיד בְּרֹב שִׂיחוֹתָיו הַקְּדוֹשׁוֹת. וְכָל הַשִּׂיחָה הָיְתָה שַׁיֶּכֶת לְצַעֲרוֹ הַגָּדוֹל שֶׁהָיָה לוֹ. וְכִמְדֻמֶּה שֶׁדִּבֵּר אָז מֵעִנְיַן הַלֵּב שֶׁרוֹדְפִין אוֹתוֹ וְכוּ'.
 
 
-He remained seated after the Grace after Meals and began to speak. The entire talk dealt with his great anguish and contained very deep ideas. To the best of our recollection, it dealt with “the heart that is pursued.”²⁴⁸, p. 383*ff*).
+He remained seated after the Grace after Meals and began to speak. The entire talk dealt with his great anguish and contained very deep ideas. To the best of our recollection, it dealt with “the heart that is pursued.”²⁴⁸
 
 footnotes:
-²⁴⁸ This is in the story of the third day (Rabbi Nachman’s Stories
+²⁴⁸ This is in the story of the third day (Rabbi Nachman’s Stories, p. 383ff).
 
 
 ###### Sichot HaRan 151:4
@@ -12872,10 +12872,10 @@ The Rebbe immediately told the story of the fourth day. As soon as he finished, 
 
 
 I immediately reviewed these stories with the others who were there so that not one word would be forgotten. I was so involved in reviewing these remarkable tales that I completely forgot the Rebbe’s earlier discourse: “Woe for what is lost and cannot be replaced” (*Sanhedrin* 111a). But thank God, we retained the stories and were worthy of preserving them. For as inspired as I ever may be, I cannot put their awesome significance into words.
-(That Sunday, we were standing around the Rebbe listening to him speak. He said a sharp word about a certain group, leading to a conversation about broad shoulders. This, in turn, led the Rebbe to ask where we were in the story. He then told the story of the fifth day.²⁴⁹188. )
+(That Sunday, we were standing around the Rebbe listening to him speak. He said a sharp word about a certain group, leading to a conversation about broad shoulders. This, in turn, led the Rebbe to ask where we were in the story. He then told the story of the fifth day.²⁴⁹)
 
 footnotes:
-²⁴⁹ This is emended from Tzaddik #
+²⁴⁹ This is emended from Tzaddik #188.
 
 
 ###### Sichot HaRan 151:7
@@ -12911,10 +12911,10 @@ footnotes:
 הַכְּלָל, שֶׁבְּכָל מַעֲשֶׂה שֶׁסִּפֵּר נִתְגַּלְגֵּל הַסִּפּוּר עַל־יְדֵי אֵיזֶה שִׂיחָה שֶׁהָיָה מֵשִׂיחַ וּמְדַבֵּר עִמָּנוּ מִסִּפּוּרֵי הָעוֹלָם, וּבְתוֹךְ כָּךְ הִתְחִיל לְסַפֵּר מַעֲשֶׂה עַל־יְדֵי שֶׁנִּמְצָא בְּהַסִּפּוּר אֵיזֶה דִּבּוּרִים שֶׁהָיָה לָהֶם אֵיזֶה שַׁיָּכוּת לְהַמַּעֲשֶׂה שֶׁהָיָה בְּלִבּוֹ. וְזֶה הָיָה בְּחִינַת אִתְעָרוּתָא דִּלְתַתָּא לְהַמְשִׁיךְ הַשָּׂגַת אֱלֹקוּת שֶׁהִלְבִּישׁ בְּתוֹךְ אוֹתָהּ הַמַּעֲשֶׂה. וְכֵן הָיָה אֵצֶל כָּל מַעֲשֶׂה וּמַעֲשֶׂה.
 
 
-Each tale came to be told because of a conversation regarding current happenings in the world. A news item would contain some idea related to a story that the Rebbe had in mind, and would lead him to tell the tale. The news would be the “awakening from below,”²⁵¹ I, 35a, 82b, 88a, 210a; ibid., III, 8b. Cf. *Yoma* 39a. Also see *Yemey Moharnat* #59. drawing an aspect of Godliness down to be clothed in a particular tale.
+Each tale came to be told because of a conversation regarding current happenings in the world. A news item would contain some idea related to a story that the Rebbe had in mind, and would lead him to tell the tale. The news would be the “awakening from below,”²⁵¹ drawing an aspect of Godliness down to be clothed in a particular tale.
 
 footnotes:
-²⁵¹ Zohar
+²⁵¹ Zohar I, 35a, 82b, 88a, 210a; ibid., III, 8b. Cf. Yoma 39a. Also see Yemey Moharnat #59.
 
 
 ###### Sichot HaRan 151:10
@@ -12925,10 +12925,10 @@ footnotes:
 וְכֵן אֵצֶל כַּמָּה תּוֹרוֹת שֶׁגִּלָּה שֶׁלֹּא בָּעֵת הַקָּבוּעַ לְקִבּוּץ (הזמנים הקבועים לאמירת תורה בברסלב היו ראש השנה, שבת חנוכה ושבועות. בשבת שירה, שנת נחמו ועוד שבת אחת במשך השנה נסע רבינו לעיירות אחרות ואמר שם תורה).
 
 
-This was true of every single story. It was also true of many lessons that the Rebbe revealed when it was not a regular time for followers to come together to be with him.²⁵² and Shavuot in Breslov; *Shabbat Shirah*, another Shabbat, and *Shabbat Nachamu* in other cities (*Tzaddik* #23; *Kokhavey Or* 37a).
+This was true of every single story. It was also true of many lessons that the Rebbe revealed when it was not a regular time for followers to come together to be with him.²⁵²
 
 footnotes:
-²⁵² The regular times were: Rosh HaShanah, Shabbat Chanukah
+²⁵² The regular times were: Rosh HaShanah, Shabbat Chanukah and Shavuot in Breslov; Shabbat Shirah, another Shabbat, and Shabbat Nachamu in other cities (Tzaddik #23; Kokhavey Or 37a).
 
 
 ###### Sichot HaRan 151:11
@@ -13009,10 +13009,10 @@ I heard that the Rebbe once said, “One who is contentious in a previous life i
 וְרֶמֶז לַדָּבָר מַה דְּאִיתָא בַּזֹּהַר הַקָּדוֹשׁ (א יז. ח"ג קעו.) עַל קֹרַח, שֶׁהוּא בַּעַל מַחֲלֹקֶת דְּבָעֵי לְאַחְלְפָא יְמִינָא (כֹּהֵן) בִּשְׂמָאלָא (לֵוִי). וּבִשְׁבִיל זֶה עָנְשׁוֹ כְּשֶׁנִּתְגַּלְגֵּל נַעֲשָׂה אִטֵּר יָד שֶׁנֶּחֱלַף אֶצְלוֹ שְׂמֹאל בְּיָמִין.
 
 
-The *Zohar* states that Korach instigated a dispute because he wanted to transpose right and left.²⁵³ I, 17a; ibid., III, 176a. Kabbalistically, the Kohanim (priests) represent the right side (Chesed) of the columns of the *sefirot*, while the Levites represent the left side (Gevurah). In desiring the priesthood, Korach wanted to transpose the two (see Numbers 16; *Tikkuney Zohar* #30, 74a; *Likutey Moharan* I, 46). Therefore, he was reincarnated to be left-handed. His right and left hands were transposed.
+The *Zohar* states that Korach instigated a dispute because he wanted to transpose right and left.²⁵³ Therefore, he was reincarnated to be left-handed. His right and left hands were transposed.
 
 footnotes:
-²⁵³ Zohar
+²⁵³ Zohar I, 17a; ibid., III, 176a. Kabbalistically, the Kohanim (priests) represent the right side (Chesed) of the columns of the sefirot, while the Levites represent the left side (Gevurah). In desiring the priesthood, Korach wanted to transpose the two (see Numbers 16; Tikkuney Zohar #30, 74a; Likutey Moharan I, 46).
 
 
 ###### Sichot HaRan 152:3
@@ -13023,11 +13023,11 @@ footnotes:
 וּבְסֵפֶר הָאָלֶף־בֵּית (ספר המידות אוֹת א' אֱמֶת) כָּתַב בְּעִנְיָן אַחֵר: מִי שֶׁהָיָה שַׁקְרָן בַּגִּלְגּוּל הֶעָבַר וְכוּ' (כְּשֶׁנִּתְגַּלְגֵּל נַעֲשָׂה אִטֵּר יָד).
 
 
-In *Sefer HaMidot*,²⁵⁴ by Breslov Research Institute. under the category of *Emet* (Truth), the Rebbe writes: “One who is a liar in a previous lifetime is reincarnated to be left-handed.”²⁵⁵, *Truth* A48. Cf. *Likutey Moharan* I, 66; *Likutey Halakhot*, *Matnat Shechiv MeRa* 2:4; *Avenehah Barzel*, p. 46, #72; Psalms 144:8.
+In *Sefer HaMidot*,²⁵⁴ under the category of *Emet* (Truth), the Rebbe writes: “One who is a liar in a previous lifetime is reincarnated to be left-handed.”²⁵⁵
 
 footnotes:
-²⁵⁴ "The Book of Attributes,” first published in Mohilov in 1811. Translated into English as The Aleph-Bet Book
-²⁵⁵ The Aleph-Bet Book
+²⁵⁴ "The Book of Attributes,” first published in Mohilov in 1811. Translated into English as The Aleph-Bet Book by Breslov Research Institute.
+²⁵⁵ The Aleph-Bet Book, Truth A48. Cf. Likutey Moharan I, 66; Likutey Halakhot, Matnat Shechiv MeRa 2:4; Avenehah Barzel, p. 46, #72; Psalms 144:8.
 
 
 ###### Sichot HaRan 152:4
@@ -13038,10 +13038,10 @@ footnotes:
 עוֹד שָׁמַעְתִּי מֵרַבִּי שְׁמוּאֵל מִטֶּעפְּלִיק בְּעֵת שֶׁנָּסַע עִמּוֹ לְנָאוְורִיטְשׁ (הוא שימש את רבינו בנסיעתו זו) וְכוּ', שֶׁאָמַר לוֹ פַּעַם אַחַת: "אֵיךְ יָשַׁנְתִּי אֲנִי וְאֵיךְ יָשַׁנְתָּ אַתָּה?, אֲנִי יָשַׁנְתִּי בְּעִנְיַן אִטֵּר יָד".
 
 
-R' Shmuel of Teplik once told me that when he was traveling with the Rebbe to Novoritch,²⁵⁶ #48, #50). the Rebbe asked him, “How did you sleep and how did I sleep? I slept on the subject of left-handedness.”
+R' Shmuel of Teplik once told me that when he was traveling with the Rebbe to Novoritch,²⁵⁶ the Rebbe asked him, “How did you sleep and how did I sleep? I slept on the subject of left-handedness.”
 
 footnotes:
-²⁵⁶ See note 183. R' Shmuel of Teplik was the Rebbe's attendant throughout this journey (Tzaddik
+²⁵⁶ See note 183. R' Shmuel of Teplik was the Rebbe's attendant throughout this journey (Tzaddik #48, #50).
 
 
 ###### Sichot HaRan 152:5
@@ -13052,10 +13052,10 @@ footnotes:
 כְּלוֹמַר שֶׁבִּשְׁעַת שֵׁנָה שֶׁלּוֹ הָיָה עוֹסֵק בְּעִנְיַן אִטֵּר יָד. וְהִזְכִּיר אָז מֵעִנְיַן שֵׁבֶט בִּנְיָמִין שֶׁנֶּאֱמַר בָּהֶם שֶׁהָיָה בָּהֶם שְׁבַע מֵאוֹת אִישׁ אִטֵּר יָד יְמִינוֹ.
 
 
-When the Rebbe had slept that night, he was involved in the mysteries of left-handedness. The Rebbe then hinted that this mystery involves the fact that it is said of the tribe of Benjamin that it contained seven hundred left-handed men (Judges 20:16).²⁵⁷ II, 77 that Benjamin is *tefilin*, and *tefilin* are worn on the left hand.
+When the Rebbe had slept that night, he was involved in the mysteries of left-handedness. The Rebbe then hinted that this mystery involves the fact that it is said of the tribe of Benjamin that it contained seven hundred left-handed men (Judges 20:16).²⁵⁷
 
 footnotes:
-²⁵⁷ See Likutey Moharan
+²⁵⁷ See Likutey Moharan II, 77 that Benjamin is tefilin, and tefilin are worn on the left hand.
 
 
 
@@ -13080,12 +13080,12 @@ In *Likutey Moharan* II, 78, the Rebbe speaks of the simple conduct of true tzad
 יֵשׁ בָּזֶה הַרְבֵּה לְסַפֵּר אֵיךְ וּבְאֵיזֶה עִנְיָן נֶאֶמְרָה זֹאת הַתּוֹרָה, אַךְ אִי אֶפְשָׁר לְצַיֵּר בִּכְתָב כָּל מַה שֶּׁעָבַר בְּעִנְיָן זֶה. אַךְ אַף־עַל־פִּי־כֵן אֶרְשֹׁם מַה שֶּׁאֶפְשָׁר: דַּע כִּי זֹאת הַתּוֹרָה נֶאֶמְרָה בְּשַׁבָּת נַחֲמוּ בְּאוּמַאן סָמוּךְ לְהִסְתַּלְּקוּתוֹ. וּמַעֲשֶׂה שֶׁהָיָה כָּךְ הָיָה: בְּאוֹתָהּ הָעֵת בְּסָמוּךְ, נִכְנַס לְדִירָה אַחֶרֶת (שֶׁנִּסְתַּלֵּק שָׁם). וְאוֹתָהּ הַדִּירָה הָיְתָה טוֹבָה לְפָנָיו מְאֹד לְיַשֵּׁב בָּהּ, כִּי הָיָה לוֹ שָׁם רַחֲבַת יָדַיִם וַאֲוִיר יָפֶה, כִּי הָיָה שָׁם גַּן לִפְנֵי הַחַלּוֹנוֹת. אַךְ הַדִּירָה הָיְתָה שֶׁל וְכוּ' (הבעל הבית של הבית שעמד בו, היה רשע מפורסם וישב אז בפטרסבורג, אך בני ביתו הכניסו אותו לשם).
 
 
-Much can be said about the background of this lesson. All the details cannot be put into writing, but I will record as much as possible.²⁵⁸ #51, f.; *Tzaddik* #112. It was *Shabbat Nachamu*, the Shabbat after Tisha B’Av, in Uman, during the last months of the Rebbe’s life. He had just moved into new quarters where he would eventually pass away.²⁵⁹ loc. cit.; *Tzaddik* #114). That year, *Shabbat Nachamu* fell on 11 Av (August 10, 1810). His new apartment was spacious and airy, looking out on a bright lawn, and the Rebbe enjoyed it very much. However, the house belonged to …²⁶⁰ #51 we find: “The owner of this house was a well-known sinner. He was in St. Petersburg and his family had taken in the Rebbe."
+Much can be said about the background of this lesson. All the details cannot be put into writing, but I will record as much as possible.²⁵⁸ It was *Shabbat Nachamu*, the Shabbat after Tisha B’Av, in Uman, during the last months of the Rebbe’s life. He had just moved into new quarters where he would eventually pass away.²⁵⁹ His new apartment was spacious and airy, looking out on a bright lawn, and the Rebbe enjoyed it very much. However, the house belonged to …²⁶⁰
 
 footnotes:
-²⁵⁸ For a parallel account, see Yemey Moharnat
-²⁵⁹ This was the house of the stranger from Lukatch who had offered the Rebbe free quarters. The Rebbe had arrived in Uman on 5 Iyar 5570 (May 9, 1810), where he firstly stayed in the house of the deceased R' Nachman Nathan and the that of R' Yosef Shmuel. He moved back to R' Nachman Nathan's house for Rosh HaShanah, and then returned before Shabbat Nachamu to the Lukatch stranger's house, where he passed away during Sukkot (Yemey Moharnat
-²⁶⁰ In Yemey Moharnat
+²⁵⁸ For a parallel account, see Yemey Moharnat #51, f.; Tzaddik #112.
+²⁵⁹ This was the house of the stranger from Lukatch who had offered the Rebbe free quarters. The Rebbe had arrived in Uman on 5 Iyar 5570 (May 9, 1810), where he firstly stayed in the house of the deceased R' Nachman Nathan and the that of R' Yosef Shmuel. He moved back to R' Nachman Nathan's house for Rosh HaShanah, and then returned before Shabbat Nachamu to the Lukatch stranger's house, where he passed away during Sukkot (Yemey Moharnat loc. cit.; Tzaddik #114). That year, Shabbat Nachamu fell on 11 Av (August 10, 1810).
+²⁶⁰ In Yemey Moharnat #51 we find: “The owner of this house was a well-known sinner. He was in St. Petersburg and his family had taken in the Rebbe."
 
 
 ###### Sichot HaRan 153:3
@@ -13209,10 +13209,10 @@ After breaking bread, the Rebbe spoke with us at length with true grace and joy.
 וְאָז צָעַק מֵעֹמֶק הַלֵּב: גִּיוַואלְד זַייט אַייךְ נִיט מְיָאֵשׁ! (אֲהָה! אַל תְּיָאֲשׁוּ אֶת עַצְמְכֶם!) וְאָמַר בְּזֶה הַלָּשׁוֹן: קֵיין יֵאוּשׁ אִיז גָּאר נִיט פַאר הַאנְדִין!.
 
 
-Suddenly the Rebbe cried out from the depths of his heart, “*Gevalt! Ziet eich nit meyeish!* – Never give up! *Kein yi'ush iz gar nit farhanden!* – There is absolutely no basis for despair!”²⁶² II, 78. In *Tzaddik* #175 this statement begins: “It is forbidden to give up hope!” There, Reb Noson also tells how the Rebbe emphasized the word *Gevalt*.
+Suddenly the Rebbe cried out from the depths of his heart, “*Gevalt! Ziet eich nit meyeish!* – Never give up! *Kein yi'ush iz gar nit farhanden!* – There is absolutely no basis for despair!”²⁶²
 
 footnotes:
-²⁶² Cf. Likutey Moharan
+²⁶² Cf. Likutey Moharan II, 78. In Tzaddik #175 this statement begins: “It is forbidden to give up hope!” There, Reb Noson also tells how the Rebbe emphasized the word Gevalt.
 
 
 ###### Sichot HaRan 153:14
@@ -13408,10 +13408,10 @@ The lesson beginning, “One must be very careful always to be joyful on Shabbat
 כָּל זֶה אָמַר בְּלֵיל שַׁבָּת קֹדֶשׁ. וּבִתְחִלָּה שָׁאַל אוֹתִי: "הַאַתָּה שָׂמֵחַ בְּשַׁבָּת?" הֵשַׁבְתִּי: "אֲנִי לִפְעָמִים נִתְעוֹרֵר עָלַי אֵיזֶה יִרְאָה בְּשַׁבָּת" (שֶׁקּוֹרִין פְרוּם). וְאָמַרְתִּי לוֹ בְּזוֹ הַלָּשׁוֹן: "אִיךְ בִּין אַמָאל פְרוּם".
 
 
-This lesson was revealed on a Friday night.²⁶⁴ #185; see note 337. It may have been said on *Shabbat Nachamu* (August 6, 1808), a regular time of gathering. The Rebbe began by asking me, “Are you joyous on Shabbat?” I answered, “*Ich bin amal frum* – I sometimes have trepidation.”
+This lesson was revealed on a Friday night.²⁶⁴ The Rebbe began by asking me, “Are you joyous on Shabbat?” I answered, “*Ich bin amal frum* – I sometimes have trepidation.”
 
 footnotes:
-²⁶⁴ This was said during the summer of 5568/1808, some time between Tisha B'Av and Rosh HaShanah (Tzaddik
+²⁶⁴ This was said during the summer of 5568/1808, some time between Tisha B'Av and Rosh HaShanah (Tzaddik #185; see note 337. It may have been said on Shabbat Nachamu (August 6, 1808), a regular time of gathering.
 
 
 ###### Sichot HaRan 155:3
@@ -13579,10 +13579,10 @@ The Rebbe explained, “When you visit your parents’ graves, it is best to ask
 וְאָמַר אָז: אֲבָל אֵצֶל הַצַּדִּיק אֵין צְרִיכִים לַחֲשֹׁשׁ עַל זֶה שֶׁמָּא אֵינוֹ שָׁם. כִּי מִיתַת הַצַּדִּיק הוּא רַק כְּמוֹ מִי שֶׁיּוֹצֵא מֵחֶדֶר לְחֶדֶר אַחֵר.
 
 
-“But when you visit a tzaddik, you need not worry that he is not there. For the death of a tzaddik is like going from one room to another.”²⁶⁵, p. 161).
+“But when you visit a tzaddik, you need not worry that he is not there. For the death of a tzaddik is like going from one room to another.”²⁶⁵
 
 footnotes:
-²⁶⁵ The Baal Shem Tov made exactly the same statement (Shevachey HaBaal Shem Tov
+²⁶⁵ The Baal Shem Tov made exactly the same statement (Shevachey HaBaal Shem Tov, p. 161).
 
 
 ###### Sichot HaRan 156:6
@@ -13629,10 +13629,10 @@ It was the Rebbe’s holy way to speak with such wondrous wisdom that often we d
 שָׁמַעְתִּי בִּשְׁמוֹ שֶׁאָמַר: שֶׁכְּבָר אָמַר כַּמָּה תּוֹרוֹת עַל חוֹלַאַת שֶׁלּוֹ. כִּי אַחַר שֶׁבָּא מִלֶּמְבֶּרְגְ הִזְכִּיר כִּמְעַט בְּכָל תּוֹרָה מֵעִנְיַן הָרֵאָה, שֶׁזֶּה הָיָה הַחוֹלַאַת שֶׁלּוֹ, כִּי הָיָה לוֹ חֳלִי הַהוּסְט (שִׁעוּל, שַׁחֶפֶת) רַחֲמָנָא לִצְלָן, שֶׁהוּא חֳלִי הָרֵאָה.
 
 
-I heard that the Rebbe once said that he had revealed many lessons related to his illness.²⁶⁶ II, the following mention the lungs: 2:6, said on *Shabbat Chanukah* 5569 (December 17, 1808); 5:16, said on Rosh HaShanah 5570 (September 11, 1809); 7:12, said on *Shabbat Chanukah* 5570 (December 9, 1809); 8:12, said on Rosh HaShanah 5571 (September 29, 1810). Rebbe Nachman had returned from Lemberg in the summer of 5568/1808. In fact, after his return from Lemberg (Lvov), he spoke about the lungs in almost every lesson he gave, since he was suffering from tuberculosis – a lung disease – may God spare us.
+I heard that the Rebbe once said that he had revealed many lessons related to his illness.²⁶⁶ In fact, after his return from Lemberg (Lvov), he spoke about the lungs in almost every lesson he gave, since he was suffering from tuberculosis – a lung disease – may God spare us.
 
 footnotes:
-²⁶⁶ Of the lessons in Likutey Moharan
+²⁶⁶ Of the lessons in Likutey Moharan II, the following mention the lungs: 2:6, said on Shabbat Chanukah 5569 (December 17, 1808); 5:16, said on Rosh HaShanah 5570 (September 11, 1809); 7:12, said on Shabbat Chanukah 5570 (December 9, 1809); 8:12, said on Rosh HaShanah 5571 (September 29, 1810). Rebbe Nachman had returned from Lemberg in the summer of 5568/1808.
 
 
 ###### Sichot HaRan 157:2
@@ -13691,10 +13691,10 @@ He said, “I had not yet attained my present level, where I could speak to a gr
 וְאָז הָיָה קָשֶׁה לִי לִהְיוֹת בְּיַחַד עִם הָעוֹלָם, מֵחֲמַת שֶׁהָיָה רוֹצֶה לַעֲסֹק בַּעֲבוֹדַת ה'.
 
 
-At this point in his youth, it was very difficult for the Rebbe to spend time with others because he always wished to be involved in his devotions.²⁶⁷, p. 98).
+At this point in his youth, it was very difficult for the Rebbe to spend time with others because he always wished to be involved in his devotions.²⁶⁷
 
 footnotes:
-²⁶⁷ This was also true of the Baal Shem Tov (Shevachey HaBaal Shem Tov
+²⁶⁷ This was also true of the Baal Shem Tov (Shevachey HaBaal Shem Tov, p. 98).
 
 
 ###### Sichot HaRan 158:5
@@ -13719,10 +13719,10 @@ Many times when his unique qualities were mentioned, the Rebbe would say, “*Ic
 פַּעַם אַחַת, אַחַר שָׁבוּעוֹת בִּקְהִלַּת זַאסְלַאב, אָמַר לְפָנַי בְּדֶרֶךְ קֻבְלְנָא: "אֵיךְ זוֹכִין לִהְיוֹת יְהוּדִי?".
 
 
-We were once in Zaslov after Shavuot²⁶⁸ #23). Therefore, this conversation must have taken place on that Sunday, 8 Sivan 5567 (June 14, 1807). and the Rebbe complained to me, “How is one worthy of being a Jew?” (see “*His Pilgrimage to the Holy Land*” #33).
+We were once in Zaslov after Shavuot²⁶⁸ and the Rebbe complained to me, “How is one worthy of being a Jew?” (see “*His Pilgrimage to the Holy Land*” #33).
 
 footnotes:
-²⁶⁸ The Rebbe was in Zaslov on Shavuot 5567/1807 after traveling to Novoritch. It was there that his wife passed away on the eve of Shavuot. The day after Shavuot was a Sunday, and on that day, Reb Noson spoke to the Rebbe at length and then left for home (Yemey Moharnat
+²⁶⁸ The Rebbe was in Zaslov on Shavuot 5567/1807 after traveling to Novoritch. It was there that his wife passed away on the eve of Shavuot. The day after Shavuot was a Sunday, and on that day, Reb Noson spoke to the Rebbe at length and then left for home (Yemey Moharnat #23). Therefore, this conversation must have taken place on that Sunday, 8 Sivan 5567 (June 14, 1807).
 
 
 ###### Sichot HaRan 159:2
@@ -13852,10 +13852,10 @@ Another time, after such a fast, the Rebbe went to the *mikvah* on Friday aftern
 בִּקְהִלַּת זְלַאטִיפָּאלִי, הִתְעַנָּה פַּעַם אַחַת מִשַּׁבָּת לְשַׁבָּת, וּבְיוֹם שִׁשִּׁי הֻכְרַח לִנְסֹעַ לְהַמֶּרְחָץ, כִּי לֹא הָיָה יָכוֹל לֵילֵךְ, וְאָמַר: שֶׁזֶּה הָיָה מֵחֲמַת שֶׁנּוֹדַע הַדָּבָר לָרַבִּים שֶׁהוּא מִתְעַנֶּה, מֵחֲמַת זֶה נֶחֱלַשׁ כָּל כָּךְ.
 
 
-The Rebbe once fasted from Shabbat to Shabbat while living in Zlatipolia.²⁶⁹ #11). By Friday afternoon, he was so weak that he had to be carried to the *mikvah*. He said that the reason he became so faint was because knowledge of his fasts had become public.
+The Rebbe once fasted from Shabbat to Shabbat while living in Zlatipolia.²⁶⁹ By Friday afternoon, he was so weak that he had to be carried to the *mikvah*. He said that the reason he became so faint was because knowledge of his fasts had become public.
 
 footnotes:
-²⁶⁹ Rebbe Nachman moved to Zlatipolia sixteen months after returning from Israel, during Elul 5560 (September 1800). He remained there for two years and then moved to Breslov (Tzaddik
+²⁶⁹ Rebbe Nachman moved to Zlatipolia sixteen months after returning from Israel, during Elul 5560 (September 1800). He remained there for two years and then moved to Breslov (Tzaddik #11).
 
 
 ###### Sichot HaRan 162:2
@@ -13877,10 +13877,10 @@ The Rebbe lived in town and had his private room where he could practice his dev
 וּפַעַם אַחַת הָלַכְתִּי עִמּוֹ בִּקְהִלַּת מֶעדְוֶועדִוְוקֶע שֶׁהָיָה דָּר שָׁם בִּתְחִלָּה (כַּמְבֹאָר לְעֵיל), וְהָלַכְתִּי עִמּוֹ אָנֶה וָאָנָה אֵצֶל הַשָּׂדוֹת וְהֶהָרִים. וְנָטָה יָדוֹ עַל פְּנֵי הַשָּׂדוֹת וְהֶהָרִים. וְאָמַר לִי: "עַל כָּל אֵלּוּ הַשָּׂדוֹת וְהֶהָרִים שֶׁאַתָּה רוֹאֶה סְבִיב הָעִיר וְעַל כָּל הַמְּקוֹמוֹת הַסְּמוּכִים לְהָעִיר סָבִיב, בְּכֻלָּם הָלַכְתִּי וְסִבַּבְתִּי כַּמָּה וְכַמָּה פְּעָמִים". הַיְנוּ שֶׁהָיָה הוֹלֵךְ וּמִתְבּוֹדֵד שָׁם בְּכָל הַמְּקוֹמוֹת הַנַּ"ל.
 
 
-I once walked with the Rebbe through Medvedevka, where he lived earlier.²⁷⁰ #3). We strolled all through the fields and hills. The Rebbe gestured toward the hills and meadows and said, “See all these fields and hills around the city. See all the other places near the town. I was in all these places. I went to each of them many times and secluded myself in prayer.”
+I once walked with the Rebbe through Medvedevka, where he lived earlier.²⁷⁰ We strolled all through the fields and hills. The Rebbe gestured toward the hills and meadows and said, “See all these fields and hills around the city. See all the other places near the town. I was in all these places. I went to each of them many times and secluded myself in prayer.”
 
 footnotes:
-²⁷⁰ The Rebbe lived in Medvedevka from his eighteenth year (1790) until he moved to Zlatipolia (see Tzaddik #11). Reb Noson was with the Rebbe in Medvedevka for the wedding of the Rebbe's daughter, Sarah, shortly after the move to Breslov (Yemey Moharnat
+²⁷⁰ The Rebbe lived in Medvedevka from his eighteenth year (1790) until he moved to Zlatipolia (see Tzaddik #11). Reb Noson was with the Rebbe in Medvedevka for the wedding of the Rebbe's daughter, Sarah, shortly after the move to Breslov (Yemey Moharnat #3).
 
 
 ###### Sichot HaRan 162:4
@@ -13996,10 +13996,10 @@ The Rebbe asked me for a light and smoked his pipe for a while. He sat there for
 וְאָמַר לוֹ: שֶׁיִּהְיֶה זְמַן שֶׁיִּהְיֶה קָשֶׁה מְאֹד לְהִתְקָרֵב אֵלָיו. "אַךְ אֲנִי עַכְשָׁו בְּיֶדְכֶם. וְאַתֶּם וְרַבִּי יַעֲקֹב יוֹסֵף (מזלטיפולי מחותן רבנו) אִם תִּרְצוּ אֲנִי יָכוֹל לַעֲשׂוֹת מִכֶּם צַדִּיקִים כָּמוֹנִי בְּעַצְמִי".
 
 
-The Rebbe said, “A time will come when it will be very difficult to approach me. But now I am in your hands. If you and R' Y.Y.²⁷² #84) and they had one child, named after Rebbe Nachman, who was known as Reb Nachman Chayeles. Reb Zalman passed away young and Chayah remarried to Reb Aharon Zaslavsaki, the grandson of Rabbi Shneur Zalman of Liadi (founder of the Chabad-Lubavitch movement). desired it, I could make you into tzaddikim just like myself.”
+The Rebbe said, “A time will come when it will be very difficult to approach me. But now I am in your hands. If you and R' Y.Y.²⁷² desired it, I could make you into tzaddikim just like myself.”
 
 footnotes:
-²⁷² R' Yaakov Yosef of Zlatipolia. His son, Reb Zalman, later married the Rebbe's daughter, Chayah (Yemey Moharnat
+²⁷² R' Yaakov Yosef of Zlatipolia. His son, Reb Zalman, later married the Rebbe's daughter, Chayah (Yemey Moharnat #84) and they had one child, named after Rebbe Nachman, who was known as Reb Nachman Chayeles. Reb Zalman passed away young and Chayah remarried to Reb Aharon Zaslavsaki, the grandson of Rabbi Shneur Zalman of Liadi (founder of the Chabad-Lubavitch movement).
 
 
 
@@ -14232,14 +14232,14 @@ This was especially true on the holy Shabbat, when his eyes would shine and his 
 וּמִי שֶׁלֹּא רָאָה עֹצֶם קְדֻשָּׁתוֹ וְרִשְׁפֵּי שַׁלְהֶבֶת דְּבֵקוּתוֹ בְּשַׁבָּת קֹדֶשׁ, וְסֵדֶר הַקִּדּוּשׁ שֶׁלּוֹ בְּלֵיל שַׁבָּת עִם סֵדֶר הַשֻּׁלְחָן, וְהַנִּגּוּן שֶׁהָיָה מְזַמֵּר "אַתְקִינוּ סְעוּדָתָא" "אֲזַמֵּר בִּשְׁבָחִין" וְאֵיךְ שֶׁהָיָה מְזַמֵּר שְׁאָר הַזְּמִירוֹת "כָּל מְקַדֵּשׁ", "מְנוּחָה וְשִׂמְחָה", וְ"אֵשֶׁת חַיִל", וּ"מֵעֵין עוֹלָם הַבָּא", וּמִי שֶׁלֹּא רָאָה זֹאת, לֹא רָאָה טוֹב מֵעוֹלָם.
 
 
-The Rebbe’s great holiness and fiery bond with God on Shabbat were really something to see. There was the way he said *Kiddush* on Friday night and his customs at the table. There was the awesome melody with which he sang *Atkinu Seudata* and *Azamer BeShevachin*.²⁷⁵ There was the way he sang the other Shabbat table songs, such as *Kol MeKadesh*,²⁷⁶ *Menuchah VeSimchah*,²⁷⁷ *Eshet Chayil*²⁷⁸. See “*His Wisdom*” #153. and *MeEyn Olam HaBa'ah*.²⁷⁹, a Shabbat table song probably composed by Rabbi Menachem ben Makhir, an eleventh-century native of Ratisbon, Germany. If you have not seen this, you have never seen anything good (cf. *Sukkah* 51a).
+The Rebbe’s great holiness and fiery bond with God on Shabbat were really something to see. There was the way he said *Kiddush* on Friday night and his customs at the table. There was the awesome melody with which he sang *Atkinu Seudata* and *Azamer BeShevachin*.²⁷⁵ There was the way he sang the other Shabbat table songs, such as *Kol MeKadesh*,²⁷⁶ *Menuchah VeSimchah*,²⁷⁷ *Eshet Chayil*²⁷⁸ and *MeEyn Olam HaBa'ah*.²⁷⁹ If you have not seen this, you have never seen anything good (cf. *Sukkah* 51a).
 
 footnotes:
 ²⁷⁵ "I Will Prepare the Meal” and “I Will Sing with Praises,” both composed by Rabbi Isaac Luria, the holy Ari.
 ²⁷⁶ "All Who Sanctify (the Shabbat),” most probably composed by Rabbi Moses ben Klonymus of Mayence (tenth century).
 ²⁷⁷ "Repose and Gladness,” possibly by the same author.
-²⁷⁸ "A Woman of Valor,” from Proverbs 31:10-31. The order of these songs is interesting, because this is usually sung before Atkinu Seudata
-²⁷⁹ "Like the World to Come,” the last verse of Mah Yedidut
+²⁷⁸ "A Woman of Valor,” from Proverbs 31:10-31. The order of these songs is interesting, because this is usually sung before Atkinu Seudata. See “His Wisdom” #153.
+²⁷⁹ "Like the World to Come,” the last verse of Mah Yedidut, a Shabbat table song probably composed by Rabbi Menachem ben Makhir, an eleventh-century native of Ratisbon, Germany.
 
 
 ###### Sichot HaRan 169:4
@@ -14322,10 +14322,10 @@ The Rebbe answered simply, “They probably did not exert themselves that much. 
 שָׁמַעְתִּי מֵרַבִּי יוּדְל זצ"ל, שֶׁאָמַר שֶׁשָּׁמַע מֵרַבֵּנוּ ז"ל שֶׁהִתְפָּאֵר: שֶׁהוּא חִדּוּשׁ גָּדוֹל בְּעִנְיַן שְׁבִירַת תַּאֲווֹת, שֶׁאִישׁ רַךְ בְּשָׁנִים כְּמוֹתוֹ יִשְׁבֹּר לְגַמְרֵי כָּל כָּךְ כָּל הַתַּאֲווֹת – זֶה הַדָּבָר לֹא נִמְצָא כְּלָל.
 
 
-I heard this from R' Yudel²⁸⁰, p. 26, #23). See “*His Wisdom*” #292. of sainted memory: The Rebbe once vaunted the fact that he was unique in completely overcoming all his desires. No one as young as he had ever overcome his desires so completely.
+I heard this from R' Yudel²⁸⁰ of sainted memory: The Rebbe once vaunted the fact that he was unique in completely overcoming all his desires. No one as young as he had ever overcome his desires so completely.
 
 footnotes:
-²⁸⁰ R' Yudel was one of Rebbe Nachman's earliest followers, joining him in Medvedevka. He was a prominent Kabbalist and son-in-law of the renowned Rabbi Leib of Trastnitz (Kokhavey Or
+²⁸⁰ R' Yudel was one of Rebbe Nachman's earliest followers, joining him in Medvedevka. He was a prominent Kabbalist and son-in-law of the renowned Rabbi Leib of Trastnitz (Kokhavey Or, p. 26, #23). See “His Wisdom” #292.
 
 
 ###### Sichot HaRan 171:2
@@ -14431,10 +14431,10 @@ He said, “Be very careful with this *talit*. I shed a tear for as many threads
 
 
 **HIS ATTAINMENTS**
-I heard the following conversation which the Rebbe had with R' Shimon²⁸¹, p. 23, #17). when R’Shimon returned from over the border. R' Shimon had been away and had not seen the Rebbe for more than three years. I do not know the exact details, but something happened in Medvedevka that caused the Rebbe to become upset with him.
+I heard the following conversation which the Rebbe had with R' Shimon²⁸¹ when R’Shimon returned from over the border. R' Shimon had been away and had not seen the Rebbe for more than three years. I do not know the exact details, but something happened in Medvedevka that caused the Rebbe to become upset with him.
 
 footnotes:
-²⁸¹ R' Shimon ben Ber, Rebbe Nachman's first follower (see Kokhavey Or
+²⁸¹ R' Shimon ben Ber, Rebbe Nachman's first follower (see Kokhavey Or, p. 23, #17).
 
 
 ###### Sichot HaRan 173:2
@@ -14456,10 +14456,10 @@ The Rebbe said, “I am banishing you to the other side of the Don River.”
 וְסִבֵּב הַשֵּׁם יִתְבָּרַךְ סִבּוֹת שֶׁבְּסָמוּךְ מְאֹד נִתְגַּלְגֵּל הַדָּבָר שֶׁנָּסַע רַבִּי שִׁמְעוֹן לְשָׁם לִסְבִיבוֹת נְהַר דַּאן הַנַּ"ל שֶׁהוּא רָחוֹק בְּעֵרֶךְ מֵאָה פַּרְסָאוֹת וְיוֹתֵר מִמֶּעדְוֶועדִוְוקֶע. כִּי שָׁם עִקַּר מְדִינַת רוּסְיָא כַּיָּדוּעַ, וִיהוּדִים אֵינָם נִמְצָאִים שָׁם כִּי אִם אֶחָד מֵאֶלֶף. וּבִפְרָט לִפְנֵי כַּמָּה שָׁנִים.
 
 
-God caused the Rebbe’s words to be fulfilled. A short time later, R' Shimon traveled to the vicinity of the Don River, some one hundred leagues²⁸², p. 14, we find that a league or *parsah* is used to designate a Russian *mal*, equivalent to ten *verst*or 6.629 miles. At its closest point near Liski, the Don River is 325 miles from Medvedevka. from Medvedevka. This is deep in Russia where Jews are a tiny minority, less than one in a thousand. They were an even smaller minority many years ago when this event took place.²⁸³
+God caused the Rebbe’s words to be fulfilled. A short time later, R' Shimon traveled to the vicinity of the Don River, some one hundred leagues²⁸² from Medvedevka. This is deep in Russia where Jews are a tiny minority, less than one in a thousand. They were an even smaller minority many years ago when this event took place.²⁸³
 
 footnotes:
-²⁸² In Tovot Zikhronot
+²⁸² In Tovot Zikhronot, p. 14, we find that a league or parsah is used to designate a Russian mal, equivalent to ten verst or 6.629 miles. At its closest point near Liski, the Don River is 325 miles from Medvedevka.
 ²⁸³ Up until the eighteenth century, this area had been closed to Jews completely. A number later settled there, but were driven out under the provisions of the “Jewish Constitution” of 1804. This roughly corresponds to the time of R' Shimon's return.
 
 
@@ -14620,10 +14620,10 @@ I also heard that the Rebbe once said, “When you are worthy of complete knowle
 קֹדֶם אֶרֶץ יִשְׂרָאֵל, אָמַר: אֵינִי יוֹדֵעַ אֵיךְ הַצַּדִּיקִים עוֹשִׂים פִּדְיוֹן.
 
 
-Before his pilgrimage to the Holy Land, the Rebbe said: “I do not understand how tzaddikim make a *pidyon* and intercede on behalf of another.²⁸⁴(redemption). The reason for this is discussed in *Likutey Moharah* I, 180. See also *Tzaddik* #181, #539.
+Before his pilgrimage to the Holy Land, the Rebbe said: “I do not understand how tzaddikim make a *pidyon* and intercede on behalf of another.²⁸⁴
 
 footnotes:
-²⁸⁴ It was customary to ask a tzaddik to pray for one in need and to give the tzaddik a small amount of money as a pidyon
+²⁸⁴ It was customary to ask a tzaddik to pray for one in need and to give the tzaddik a small amount of money as a pidyon (redemption). The reason for this is discussed in Likutey Moharah I, 180. See also Tzaddik #181, #539.
 
 
 ###### Sichot HaRan 175:2
@@ -14634,10 +14634,10 @@ footnotes:
 כִּי צְרִיכִין לֵידַע כָּל הָעֶשְׂרִים וְאַרְבָּעָה [כ"ד] בָּתֵּי דִּינִין.
 
 
-There are twenty-four Heavenly courts.²⁸⁵ III, 136b, 293a; *Etz Chaim*, *Sha'ar Lidat HaMochin* 2; *Likutey Moharan* I, 215; *Likutey Halakhot*, *Birkat HaShachar* 5:25*ff*.
+There are twenty-four Heavenly courts.²⁸⁵
 
 footnotes:
-²⁸⁵ Zohar
+²⁸⁵ Zohar III, 136b, 293a; Etz Chaim, Sha'ar Lidat HaMochin 2; Likutey Moharan I, 215; Likutey Halakhot, Birkat HaShachar 5:25ff.
 
 
 ###### Sichot HaRan 175:3
@@ -14692,10 +14692,10 @@ This takes great wisdom and effort, and no one else in this generation can do it
 גַּם אָמַר אֵינִי יוֹדֵעַ אֵיךְ יְכוֹלִים לַעֲשׂוֹת פִּדְיוֹן, כִּי אִי אֶפְשָׁר לַעֲשׂוֹת פִּדְיוֹן כִּי אִם כְּשֶׁיּוֹדְעִין אֵיךְ הָיָה נוֹהֵג הַכֹּהֵן גָּדוֹל עִם הַשָּׂעִיר הַמִּשְׁתַּלֵּחַ.
 
 
-The Rebbe also said, “I do not understand how they claim to make a redemption. This is impossible unless one knows exactly how the *Kohen Gadol* dealt with the Banished Goat.”²⁸⁶, *Sweetening Judgment* A94; cf. Proverbs 18:18.
+The Rebbe also said, “I do not understand how they claim to make a redemption. This is impossible unless one knows exactly how the *Kohen Gadol* dealt with the Banished Goat.”²⁸⁶
 
 footnotes:
-²⁸⁶ Leviticus 16:21-22. See The Aleph-Bet Book
+²⁸⁶ Leviticus 16:21-22. See The Aleph-Bet Book, Sweetening Judgment A94; cf. Proverbs 18:18.
 
 
 
@@ -14709,10 +14709,10 @@ footnotes:
 קֹדֶם אֶרֶץ יִשְׂרָאֵל, אָמַר: אֵינִי יָכוֹל לִישֹׁן, מֵחֲמַת שֶׁקֹּדֶם הַשֵּׁנָה בָּאִים וְעוֹמְדִים לְפָנַי כָּל הַשִּׁשִּׁים רִבּוֹא אוֹתִיּוֹת שֶׁל הַתּוֹרָה.
 
 
-Before his pilgrimage to the Holy Land, the Rebbe said, “I cannot sleep. Before I fall asleep, all 600,000 letters of the Torah²⁸⁷” #90, #91, #185. come and stand before me.”
+Before his pilgrimage to the Holy Land, the Rebbe said, “I cannot sleep. Before I fall asleep, all 600,000 letters of the Torah²⁸⁷ come and stand before me.”
 
 footnotes:
-²⁸⁷ These parallel the 600,000 souls of Israel. See “His Wisdom
+²⁸⁷ These parallel the 600,000 souls of Israel. See “His Wisdom” #90, #91, #185.
 
 
 
@@ -14834,10 +14834,10 @@ He said, “*Ich valt shoin gegeben das hemdel ois ge-tan. Varein ich kan oif ei
 פַּעַם אַחַת אָמַר לִי רַבֵּנוּ ז"ל: שֶׁהַיּוֹם נִרְאָה לוֹ מַלְאָךְ חָדָשׁ וְיוֹדֵעַ שְׁמוֹ, וְיֵשׁ תַּחְתָּיו מְמֻנִּים וְיֵשׁ לָהֶם שׁוֹפָרוֹת בְּיָדָם.
 
 
-I once heard the following from the Rebbe.²⁸⁸ II, 88. See *Likutey Halakhot, Birkat HaPerot* 5; *Alim LeTerufah* #64. I saw a new angel today. I know his name and his deputies. These angels are all holding shofars.
+I once heard the following from the Rebbe.²⁸⁸ I saw a new angel today. I know his name and his deputies. These angels are all holding shofars.
 
 footnotes:
-²⁸⁸ This is also cited in Likutey Moharan
+²⁸⁸ This is also cited in Likutey Moharan II, 88. See Likutey Halakhot, Birkat HaPerot 5; Alim LeTerufah #64.
 
 
 ###### Sichot HaRan 180:2
@@ -14983,10 +14983,10 @@ But I cannot reveal this wisdom to mankind. As soon as I begin to speak it, I de
 וְעוֹד סִפֵּר בְּעִנְיַן עֹצֶם חָכְמָתוֹ, אַךְ לֹא זָכִיתִי לִשְׁמֹעַ זֹאת מִפִּיו הַקָּדוֹשׁ בְּעַצְמוֹ כִּי אִם מִפִּי אֲחֵרִים (וְעַיֵּן לְעֵיל בְּסוֹף סִפּוּרֵי מַעֲשִׂיּוֹת, מְבֹאָר שָׁם מַה שֶּׁשָּׁמַעְתִּי בְּעַצְמִי שֶׁאָמַר שֶׁיֵּשׁ חָכְמוֹת בְּזֶה הָעוֹלָם שֶׁיְּכוֹלִין לִחְיוֹת בָּהֶם בְּלִי שׁוּם אֲכִילָה וּשְׁתִיָּה (עַיֵּן שָׁם).
 
 
-The Rebbe spoke about this great wisdom many times, but I heard about it only from others, never from the Rebbe himself. At the end of *Sipurey Ma'asiot*,²⁸⁹ pp.442-443. Cf. *Tzaddik* #238; “*His Wisdom*” #306. I write that I myself heard the Rebbe say, “There are levels of wisdom that can nourish a man without any other food or drink.”
+The Rebbe spoke about this great wisdom many times, but I heard about it only from others, never from the Rebbe himself. At the end of *Sipurey Ma'asiot*,²⁸⁹ I write that I myself heard the Rebbe say, “There are levels of wisdom that can nourish a man without any other food or drink.”
 
 footnotes:
-²⁸⁹ Rabbi Nachman’s Stories
+²⁸⁹ Rabbi Nachman’s Stories pp.442-443. Cf. Tzaddik #238; “His Wisdom” #306.
 
 
 
@@ -15188,10 +15188,10 @@ The Rebbe told his followers not to fast at all unless he prescribed it (see *Tz
 וְלִפְעָמִים צִוָּה לְאֶחָד לְהִתְעַנּוֹת מִשַּׁבָּת לְשַׁבָּת. וְצִוָּה לְכַמָּה אֲנָשִׁים שֶׁיִּהְיוּ נְעוֹרִים לַיְלָה אַחַת בְּשָׁבוּעַ וְשֶׁלֹּא יֹאכְלוּ מֵעֵת לְעֵת אֶחָד בְּשָׁבוּעַ דָּבָר מִן הַחַי. לְכַמָּה אֲנָשִׁים צִוָּה לְהִתְעַנּוֹת עֶרֶב רֹאשׁ חֹדֶשׁ.
 
 
-He might tell one person to fast at certain intervals. To another, he might prescribe undertaking a fast from Shabbat to Shabbat. To others, he would say that once a week they should stay awake one night and abstain from eating animal products for twenty-four hours.²⁹¹, p. 12, #9; *Kokhavey Or*, p. 12, #4). There were many whom the Rebbe told to fast on the day before *Rosh Chodesh*.
+He might tell one person to fast at certain intervals. To another, he might prescribe undertaking a fast from Shabbat to Shabbat. To others, he would say that once a week they should stay awake one night and abstain from eating animal products for twenty-four hours.²⁹¹ There were many whom the Rebbe told to fast on the day before *Rosh Chodesh*.
 
 footnotes:
-²⁹¹ These practices were actually prescribed for Reb Noson when he first met the Rebbe (Avenehah Barzel
+²⁹¹ These practices were actually prescribed for Reb Noson when he first met the Rebbe (Avenehah Barzel, p. 12, #9; Kokhavey Or, p. 12, #4).
 
 
 ###### Sichot HaRan 185:7
@@ -15227,10 +15227,10 @@ There was one course of study, however, that was prescribed for all – the dail
 גַּם זֹאת הָיְתָה הַנְהָגָה כְּלָלִית שֶׁהִזְהִיר אֶת כָּל אֶחָד וְאֶחָד: דְּהַיְנוּ לְהִתְבּוֹדֵד בְּכָל יוֹם וִיפָרֵשׁ שִׂיחָתוֹ לִפְנֵי הַשֵּׁם יִתְבָּרַךְ וּלְבַקֵּשׁ מִלְּפָנָיו רַחֲמִים וְתַחֲנוּנִים לִזְכּוֹת לְהִתְקָרֵב לַעֲבוֹדָתוֹ יִתְבָּרַךְ. וְשִׂיחָה זוֹ תִּהְיֶה בִּלְשׁוֹן אַשְׁכְּנַז שֶׁמְּדַבְּרִים בּוֹ וְכוּ'. (וְכַמְבֹאָר מִזֶּה בִּסְפָרָיו הַקְּדוֹשִׁים, וּכְבָר נִדְפַּס).
 
 
-Another practice that he universally prescribed was for us to seclude ourselves in prayer each day – *hitbodedut*. He told us to express our thoughts before God and ask that He have mercy and allow us to achieve true devotion. This secluded prayer was to be in the language we normally spoke. This is already discussed at length in the Rebbe’s printed works.²⁹³” #68; *Likutey Moharan* II, 25; *Kokhavey Or*, p. 108, note 15.
+Another practice that he universally prescribed was for us to seclude ourselves in prayer each day – *hitbodedut*. He told us to express our thoughts before God and ask that He have mercy and allow us to achieve true devotion. This secluded prayer was to be in the language we normally spoke. This is already discussed at length in the Rebbe’s printed works.²⁹³
 
 footnotes:
-²⁹³ See “His Wisdom
+²⁹³ See “His Wisdom” #68; Likutey Moharan II, 25; Kokhavey Or, p. 108, note 15.
 
 
 ###### Sichot HaRan 185:10
@@ -15241,10 +15241,10 @@ footnotes:
 וְכַיּוֹצֵא בָּזֶה שְׁאָר עִנְיְנֵי הַנְהָגוֹת שֶׁצִּוָּה עַל כָּל אֶחָד וְאֶחָד בִּפְרָט, כִּי לְכָל אֶחָד וְאֶחָד צִוָּה הַנְהָגוֹת אֲחֵרוֹת. וְגַם בְּאָדָם אֶחָד הָיָה שִׁנּוּי בְּעִנְיַן הַהַנְהָגוֹת, שֶׁבִּתְחִלָּה צִוָּה עַל אֶחָד לִנְהֹג הַנְהָגוֹת אֵלּוּ, כְּגוֹן לוֹמַר ח"י פְּרָקִים מִשְׁנָיוֹת וְכַיּוֹצֵא, וְאַחַר־כָּךְ בְּמֶשֶׁךְ אֵיזֶה זְמַן פְּטָרוֹ מֵהַנְהָגָה זוֹ וְצִוָּה עָלָיו הַנְהָגוֹת אֲחֵרוֹת. וְאַחַר כָּךְ עוֹד בְּמֶשֶׁךְ אֵיזֶה זְמַן צִוָּה עָלָיו הַנְהָגוֹת אֲחֵרוֹת.
 
 
-The Rebbe would specify various practices for each person. He would also change these practices even for a single individual. For example, the Rebbe might first tell a person to study eighteen chapters of Mishnah each day. After a while, the Rebbe would exempt him from this and prescribe some new practice.²⁹⁴, the Rebbe told him to change his course of study to the *Shulchan Arukh*, and then in the summer, it was changed again to the Kabbalah (*Yemey Moharnat* #4). Later on, he would assign other practices.
+The Rebbe would specify various practices for each person. He would also change these practices even for a single individual. For example, the Rebbe might first tell a person to study eighteen chapters of Mishnah each day. After a while, the Rebbe would exempt him from this and prescribe some new practice.²⁹⁴ Later on, he would assign other practices.
 
 footnotes:
-²⁹⁴ This also occurred to Reb Noson. On Shabbat Chanukah
+²⁹⁴ This also occurred to Reb Noson. On Shabbat Chanukah, the Rebbe told him to change his course of study to the Shulchan Arukh, and then in the summer, it was changed again to the Kabbalah (Yemey Moharnat #4).
 
 
 ###### Sichot HaRan 185:11
@@ -15536,10 +15536,10 @@ The man sat there amazed, and everyone else was also very surprised. What was th
 אֲבָל תֵּכֶף שֶׁצִּוָּה רַבֵּנוּ ז"ל, גָּזַר אֹמֶר וַיָּקָם.
 
 
-But as soon as the Rebbe gave the order, “he decreed, spoke and it became fulfilled.”²⁹⁵ 59a; *Ta'anit* 23a; *Ketubot* 103b; *Sotah* 12a; *Bava Metzia* 106a.
+But as soon as the Rebbe gave the order, “he decreed, spoke and it became fulfilled.”²⁹⁵
 
 footnotes:
-²⁹⁵ Cf. Job 22:28. See Shabbat
+²⁹⁵ Cf. Job 22:28. See Shabbat 59a; Ta'anit 23a; Ketubot 103b; Sotah 12a; Bava Metzia 106a.
 
 
 ###### Sichot HaRan 187:7
@@ -15561,10 +15561,10 @@ His follower removed the man’s sling and the latter instantly lowered his arm.
 אַךְ בְּעֵת שֶׁהָיָה עִנְיָן הַנַּ"ל שֶׁל הָאִישׁ הַנַּ"ל, אַחַר־כָּךְ בָּאתִי אֵלָיו וְסִפֵּר עִמִּי קְצָת מִזֶּה וְהָיָה לְרַבֵּנוּ ז"ל, אָז אֵיזֶה מִחוּשׁ וְחוֹלַאַת. וְאָמַר אָז שֶׁבְּכָל עֵת שֶׁהוּא עוֹשֶׂה אֵיזֶה דְּבַר מוֹפֵת יֵשׁ לוֹ יִסּוּרִים אַחַר־כָּךְ תָּמִיד. וְאָמַר שֶׁבְּכָל פַּעַם שֶׁהוּא עוֹשֶׂה אֵיזֶה דָּבָר, הוּא מְבַקֵּשׁ אַחַר כָּךְ מֵהַשֵּׁם יִתְבָּרַךְ שֶׁיִּשְׁתַּכַּח הַדָּבָר.
 
 
-I saw the Rebbe soon after he healed the man and spoke to him about it. It was obvious that he was not feeling well. The Rebbe said, “Whenever I am involved with miracles, I always suffer from it. Whenever I do anything like this, I pray to God that it be forgotten.”²⁹⁶, p. 36).
+I saw the Rebbe soon after he healed the man and spoke to him about it. It was obvious that he was not feeling well. The Rebbe said, “Whenever I am involved with miracles, I always suffer from it. Whenever I do anything like this, I pray to God that it be forgotten.”²⁹⁶
 
 footnotes:
-²⁹⁶ This may be the reason why so few of his miracles have ever been recorded (Kokhavey Or
+²⁹⁶ This may be the reason why so few of his miracles have ever been recorded (Kokhavey Or, p. 36).
 
 
 
@@ -15636,10 +15636,10 @@ Once one of his followers asked the Rebbe not to forget him. The Rebbe replied, 
 פַּעַם אַחַת הָיָה נֶכְדּוֹ ז"ל, מֻטָּל עַל עֶרֶשׂ מֵחֳלִי הַפָּאקִין (אַבַּעְבּוּעוֹת שְׁחוֹרוֹת) רַחֲמָנָא לִצְלָן (שעב). וְהָיָה קוֹבֵל לְפָנַי מְאֹד, שֶׁיֵּשׁ לוֹ צַעַר גָּדוֹל מִזֶּה מְאֹד.
 
 
-The Rebbe’s granddaughter was once stricken with smallpox.²⁹⁷ #9. This took place after Shavuot 5565/1805, at the same time as the Rebbe revealed the Ten Psalms and gave his manuscript of *Likutey Moharan* to be bound (see note 327). This is most probably the revelation that he speaks of here as being responsible for the child's illness. It was also shortly after the birth of his son, Shlomo Ephraim, and his journey to Sharograd. The lesson revealed that Shavuot (*Likutey Moharan* I, 56) brings many of these concepts together. It speaks of long life and making hidden mysteries into lessons (3). It also speaks of doctors and of sicknesses involving body fluids, such as smallpox (9). I was with the Rebbe, and he spoke to me of the great anguish that this caused him.
+The Rebbe’s granddaughter was once stricken with smallpox.²⁹⁷ I was with the Rebbe, and he spoke to me of the great anguish that this caused him.
 
 footnotes:
-²⁹⁷ See Yemey Moharnat
+²⁹⁷ See Yemey Moharnat #9. This took place after Shavuot 5565/1805, at the same time as the Rebbe revealed the Ten Psalms and gave his manuscript of Likutey Moharan to be bound (see note 327). This is most probably the revelation that he speaks of here as being responsible for the child's illness. It was also shortly after the birth of his son, Shlomo Ephraim, and his journey to Sharograd. The lesson revealed that Shavuot (Likutey Moharan I, 56) brings many of these concepts together. It speaks of long life and making hidden mysteries into lessons (3). It also speaks of doctors and of sicknesses involving body fluids, such as smallpox (9).
 
 
 ###### Sichot HaRan 189:2
@@ -15650,10 +15650,10 @@ footnotes:
 וְסִפֵּר לִי אָז וְאָמַר: שֶׁיֵּשׁ דַּרְכֵי ה' שֶׁאִי אֶפְשָׁר לַהֲבִינָם. כִּי אִיתָא שֶׁאֵצֶל הָאֲרִ"י ז"ל נִסְתַּלֵּק בֵּן אֶחָד, וְאָמַר: שֶׁנִּסְתַּלֵּק בִּשְׁבִיל הַסוֹד שֶׁגִּלָּה לְתַלְמִידוֹ רַבִּי חַיִּים וִיטַאל ז"ל.
 
 
-He then spoke of how God’s ways cannot be understood. One of the holy Ari’s sons once died. The Ari said that he had died because of a secret teaching that the Ari had revealed to Rabbi Chaim Vital.²⁹⁸ (III, 249b). The Ari demurred, saying that the Zohar's author himself said that one should not ask about this (ibid., III, 52b). The next week, the Ari's son, Moshe, passed away. A while later, Rabbi Chaim asked the Ari to explain the meaning of another secret passing in the *Zohar* (*Tosefta*, 3:55b). Again the Ari demurred, but gave in at Rabbi Chaim's urging. Soon after this, the Ari said that he too would pass away for revealing this secret (*Shevachey HaAri* [Warsaw, 1875], p. 11b f.).
+He then spoke of how God’s ways cannot be understood. One of the holy Ari’s sons once died. The Ari said that he had died because of a secret teaching that the Ari had revealed to Rabbi Chaim Vital.²⁹⁸
 
 footnotes:
-²⁹⁸ Rabbi Chaim Vital (1543-1620) was the foremost disciple of the Ari and was responsible for recording most of his master's teachings. Rabbi Chaim had asked the Ari to explain the secret of the Gazelle mentioned in the Zohar
+²⁹⁸ Rabbi Chaim Vital (1543-1620) was the foremost disciple of the Ari and was responsible for recording most of his master's teachings. Rabbi Chaim had asked the Ari to explain the secret of the Gazelle mentioned in the Zohar (III, 249b). The Ari demurred, saying that the Zohar's author himself said that one should not ask about this (ibid., III, 52b). The next week, the Ari's son, Moshe, passed away. A while later, Rabbi Chaim asked the Ari to explain the meaning of another secret passing in the Zohar (Tosefta, 3:55b). Again the Ari demurred, but gave in at Rabbi Chaim's urging. Soon after this, the Ari said that he too would pass away for revealing this secret (Shevachey HaAri [Warsaw, 1875], p. 11b f.).
 
 
 ###### Sichot HaRan 189:3
@@ -15664,11 +15664,11 @@ footnotes:
 וַהֲלֹא בֶּאֱמֶת הָאֲרִ"י הָיָה מֻכְרָח לְגַלּוֹת לוֹ, כִּי רַבִּי חַיִּים וִיטַאל הִפְצִיר בּוֹ מְאֹד, וּכְשֶׁהִפְצִיר בּוֹ הָיָה מֻכְרָח לְגַלּוֹת לוֹ, כִּי אָמַר שֶׁלֹּא בָּא לָעוֹלָם כִּי אִם לְתַקֵּן נִשְׁמָתוֹ שֶׁל רַבִּי חַיִּים וִיטַאל ז"ל. נִמְצָא שֶׁהָיָה מֻכְרָח מִן הַשָּׁמַיִם לְגַלּוֹת לוֹ הַסּוֹד, וְאַף עַל פִּי כֵן נֶעֱנַשׁ עַל יְדֵי זֶה כַּנַּ"ל. וְזֶהוּ דַּרְכֵי ה' שֶׁאִי אֶפְשָׁר לְהָבִין בַּשֵּׂכֶל בְּשׁוּם אֹפֶן.
 
 
-The Ari actually had no other choice. Rabbi Chaim had pressed him greatly and the Ari was therefore compelled to reveal the secret. He himself had said that the only reason he was born into this world was to rectify Rabbi Chaim Vital’s soul.²⁹⁹, 3a. He was therefore compelled from on high to reveal this mystery at Rabbi Chaim’s request. Although he was compelled, the Ari was still punished for doing so. These are the ways of God that cannot possibly be grasped by human intellect.³⁰⁰ I, 56, mentioned above. It was part of a longer discussion involving many things that cannot be understood (*Tzaddik* #150).
+The Ari actually had no other choice. Rabbi Chaim had pressed him greatly and the Ari was therefore compelled to reveal the secret. He himself had said that the only reason he was born into this world was to rectify Rabbi Chaim Vital’s soul.²⁹⁹ He was therefore compelled from on high to reveal this mystery at Rabbi Chaim’s request. Although he was compelled, the Ari was still punished for doing so. These are the ways of God that cannot possibly be grasped by human intellect.³⁰⁰
 
 footnotes:
-²⁹⁹ Ibid.
-³⁰⁰ This is also alluded to at the end of the lesson in Likutey Moharan
+²⁹⁹ Ibid., 3a.
+³⁰⁰ This is also alluded to at the end of the lesson in Likutey Moharan I, 56, mentioned above. It was part of a longer discussion involving many things that cannot be understood (Tzaddik #150).
 
 
 ###### Sichot HaRan 189:4
@@ -15756,10 +15756,10 @@ The Rebbe then told me the story of a disciple who had recently left him. He sai
 שׁוּב שָׁמַעְתִּי מֵאִישׁ אֶחָד מֵאֲנָשָׁיו שֶׁשָּׁמַע גַּם כֵּן מֵרַבֵּנוּ ז"ל, עִנְיָן זֶה בְּעֵת שֶׁנִּסְתַּלֵּק אֶצְלוֹ בְּנוֹ הַקָּטָן שְׁלֹמֹה אֶפְרַיִם ז"ל. שֶׁאָמַר שֶׁיֵּשׁ לוֹ יִסּוּרִים בִּשְׁבִילֵנוּ. הֲלֹא הָאֲרִ"י ז"ל, לֹא גִּלָּה כִּי אִם סוֹד אֶחָד הָיָה לוֹ עֹנֶשׁ, מִכָּל שֶׁכֵּן שֶׁאֲנִי גִּלִּיתִי לָכֶם כָּל כָּךְ סוֹדוֹת רַבּוֹת כָּאֵלֶּה.
 
 
-One of the Rebbe’s followers later told me that the same thing happened after his baby son, Shlomo Ephraim, passed away.³⁰¹ I, 65 which speaks of the “Master of the Field.” This Master of the Field is the gardener of souls, often at the expense of his own life and the lives of his loved ones. The Rebbe also revealed the lesson in *Likutey Moharan* I, 262, which states that new teaching must result in tears. On 5 Av, the *yahrtzeit*of the Ari, this was again discussed (*Yemey Moharnat* #11; *Tzaddik* #48, #154, #157; *Parparaot LeChokhmah* #65; *Avenehah Barzel*, p. 30, #32). The Rebbe told his followers, “I am suffering because of you. The holy Ari was punished for revealing one secret mystery. How much more is this true of me, when I have revealed so many secrets like these.”
+One of the Rebbe’s followers later told me that the same thing happened after his baby son, Shlomo Ephraim, passed away.³⁰¹ The Rebbe told his followers, “I am suffering because of you. The holy Ari was punished for revealing one secret mystery. How much more is this true of me, when I have revealed so many secrets like these.”
 
 footnotes:
-³⁰¹ The child died after Shavuot 5566/1806 at the age of fifteen months. Shavuot was on Friday and Shabbat, and on the next Thursday, after the child died, Reb Noson and R' Naftali were with the Rebbe. On Friday, the Rebbe revealed the lesson in Likutey Moharan
+³⁰¹ The child died after Shavuot 5566/1806 at the age of fifteen months. Shavuot was on Friday and Shabbat, and on the next Thursday, after the child died, Reb Noson and R' Naftali were with the Rebbe. On Friday, the Rebbe revealed the lesson in Likutey Moharan I, 65 which speaks of the “Master of the Field.” This Master of the Field is the gardener of souls, often at the expense of his own life and the lives of his loved ones. The Rebbe also revealed the lesson in Likutey Moharan I, 262, which states that new teaching must result in tears. On 5 Av, the yahrtzeit of the Ari, this was again discussed (Yemey Moharnat #11; Tzaddik #48, #154, #157; Parparaot LeChokhmah #65; Avenehah Barzel, p. 30, #32).
 
 
 
@@ -16030,10 +16030,10 @@ Suffering brings us closer to God. When we lose our health, who is taking it if 
 שְׁנַת תק"ע פָּרָשַׁת נֹחַ (ד' מַרחֶשְׁוָן) נִכְנַסְנוּ אֵלָיו בַּלַּיְלָה כְּדַרְכֵּנוּ תָּמִיד.
 
 
-We entered the Rebbe’s room as usual on the Shabbat of Noah, 5570/1809.³⁰² (Genesis 6:9-11:32) is read. This occurred on 4 Cheshvan 5570 (October 14, 1809).
+We entered the Rebbe’s room as usual on the Shabbat of Noah, 5570/1809.³⁰²
 
 footnotes:
-³⁰² The Shabbat on which the Torah portion of Noach
+³⁰² The Shabbat on which the Torah portion of Noach (Genesis 6:9-11:32) is read. This occurred on 4 Cheshvan 5570 (October 14, 1809).
 
 
 ###### Sichot HaRan 195:2
@@ -16066,10 +16066,10 @@ I stood there dumbfounded. What could be greater than bringing people close to G
 עָנָה וְאָמַר: יֵשׁ נְשָׁמוֹת עַרְטִלָּאִין, שֶׁאֵין יְכוֹלִין לִכָּנֵס בַּגּוּף כְּלָל, וְגֹדֶל הָרַחֲמָנוּת שֶׁעֲלֵיהֶם גָּדוֹל וְעָצוּם מְאֹד מְאֹד יוֹתֵר מֵעַל הַחַיִּים.
 
 
-The Rebbe then said: There are naked souls³⁰³ #6, 23b; *Zohar Chadash* 37a. See *Tzaddik* #48; *Alim LeTerufah* #350. that cannot enter a body at all. These souls are more pitiful than anyone alive.
+The Rebbe then said: There are naked souls³⁰³ that cannot enter a body at all. These souls are more pitiful than anyone alive.
 
 footnotes:
-³⁰³ Tikkuney Zohar
+³⁰³ Tikkuney Zohar #6, 23b; Zohar Chadash 37a. See Tzaddik #48; Alim LeTerufah #350.
 
 
 ###### Sichot HaRan 195:5
@@ -16116,10 +16116,10 @@ One’s incarnation can also cause him to desire to travel constantly. He makes 
 שִׂיחָתוֹ הַקְּדוֹשָׁה שֶׁל רַבֵּנוּ ז"ל, אוֹר לְיוֹם שְׁנֵי פָּרָשַׁת נֹחַ תק"ע:
 
 
-The Rebbe’s conversation on Sunday night, the week of Noah, 5570/1809:³⁰⁴ #171; *Yemey Moharnat* #39).
+The Rebbe’s conversation on Sunday night, the week of Noah, 5570/1809:³⁰⁴
 
 footnotes:
-³⁰⁴ Weeks are designated by the Torah reading of their concluding Shabbat. This was Sunday, 28 Tishrei (October 8, 1809) (see Tzaddik
+³⁰⁴ Weeks are designated by the Torah reading of their concluding Shabbat. This was Sunday, 28 Tishrei (October 8, 1809) (see Tzaddik #171; Yemey Moharnat #39).
 
 
 ###### Sichot HaRan 196:2
@@ -16182,10 +16182,10 @@ News of Rabbi Levi Yitzchak’s passing did not reach us until the following Mon
 וְאַחַר כָּךְ בַּשָּׁבוּעַ שֶׁאַחַר שַׁבַּת בְּרֵאשִׁית, נוֹדַע לָנוּ מִצָּרָתָן שֶׁל יִשְׂרָאֵל שֶׁנִּסְתַּלֵּק הַצַּדִּיק הַגָּדוֹל הַנַּ"ל. אָז הָיִינוּ מְבִינִים לְמַפְרֵעַ שֶׁרַבֵּנוּ ז"ל גִּלָּה בְּהַתּוֹרָה הַנַּ"ל, כִּי זֹאת הַתּוֹרָה מְדַבֶּרֶת מֵהַעֲלָמַת הַפְּאֵר וְכוּ' וְהַצַּדִּיק הַנַּ"ל הָיָה נִקְרָא בְּפִי רַבֵּנוּ ז"ל, "פְּאֵר שֶׁל יִשְׂרָאֵל", בְּחִינַת תְּפִלִּין (כַּמְבֹאָר בְּמָקוֹם אַחֵר).
 
 
-When we later heard of the passing of this great tzaddik, we then understood the Rebbe’s meaning. The lesson speaks of the eclipse of the “glory of Israel,” a title that the Rebbe had often given to Rabbi Levi Yitzchak. He also spoke of him as the attribute of *tefilin*.³⁰⁹ examined. He explained that both are the “glory of Israel” (*Yemey Moharnat* #38-39).
+When we later heard of the passing of this great tzaddik, we then understood the Rebbe’s meaning. The lesson speaks of the eclipse of the “glory of Israel,” a title that the Rebbe had often given to Rabbi Levi Yitzchak. He also spoke of him as the attribute of *tefilin*.³⁰⁹
 
 footnotes:
-³⁰⁹ During the previous summer, Rabbi Levi Yitzchak had traveled through Wallachia and Rebbe Nachman had had his tefilin
+³⁰⁹ During the previous summer, Rabbi Levi Yitzchak had traveled through Wallachia and Rebbe Nachman had had his tefilin examined. He explained that both are the “glory of Israel” (Yemey Moharnat #38-39).
 
 
 ###### Sichot HaRan 196:7
@@ -16392,10 +16392,10 @@ Shortly afterwards, the Rebbe told the story of “The Master of Prayer” (see 
 אָמַר: אֵין מִי שֶׁיּוּכַל לְהָבִין בְּהַסֵּפֶר (הַיְנוּ בְּסֵפֶר לִקּוּטֵי מוֹהֲרַ"ן) כִּי אִם מִי שֶׁיָּכוֹל לוֹמַר כָּל תּוֹרָה וְתוֹרָה פָּנִים וְאָחוֹר.
 
 
-The Rebbe said, “No one can understand the book [*Likutey Moharan*] unless he knows each lesson forwards and backwards.³¹⁰, introduction; *Kokhavey Or*, *Sichot VeSipurim*, p. 88, #13.
+The Rebbe said, “No one can understand the book [*Likutey Moharan*] unless he knows each lesson forwards and backwards.³¹⁰
 
 footnotes:
-³¹⁰ Likutey Halakhot
+³¹⁰ Likutey Halakhot, introduction; Kokhavey Or, Sichot VeSipurim, p. 88, #13.
 
 
 
@@ -16523,10 +16523,10 @@ The Rebbe said, “If you are well-versed in my published lessons and conversati
 פֵּרוּשׁ כִּי בְּוַדַּאי בֶּאֱמֶת בְּכָל הַדִּבּוּרִים וְשִׂיחוֹת שֶׁל הָעוֹלָם, בְּוַדַּאי יֵשׁ בָּהֶם תּוֹרָה בְּהֶעְלֵם. אֲבָל אֵין מִי שֶׁיִּזְכֶּה לְגַלּוֹת זֹאת, לֵידַע הַנִּסְתָּרוֹת שֶׁנֶּעֱלָם בְּשִׂיחוֹת בְּנֵי אָדָם, כִּי אִם אֲנָשִׁים גְּדוֹלִים בְּמַעֲלָה מְאֹד מְאֹד. אֲבָל עַל יְדֵי הִתְגַּלּוּת תּוֹרָתוֹ הַקְּדוֹשָׁה וְהַנּוֹרָאָה שֶׁל רַבֵּנוּ ז"ל, מִי שֶׁבָּקִי בִּסְפָרָיו הֵיטֵב הֵיטֵב, וְיֵשׁ לוֹ שֵׂכֶל קְצָת, יוּכַל לִמְצֹא בְּכָל שִׂיחוֹת הָעוֹלָם רְמָזִים בְּהַתּוֹרָה הַקְּדוֹשָׁה. אֲפִלּוּ אִם לֹא יִהְיֶה גָּדוֹל בְּמַעֲלָה בְּיוֹתֵר.
 
 
-[Every worldly discussion and talk contains the Torah’s wisdom in a hidden form. But only those on the highest spiritual level can perceive these concealed concepts. One, who is well-versed in the Rebbe’s holy and amazing teachings, will be able through his basic intellect to find the holyTorah in all wordly conversations, even if he is not on such an elevated spiritual plane.]³¹², *Netilat Yadayim* 6:56. See also *Likutey Moharan* I, 54:2.
+[Every worldly discussion and talk contains the Torah’s wisdom in a hidden form. But only those on the highest spiritual level can perceive these concealed concepts. One, who is well-versed in the Rebbe’s holy and amazing teachings, will be able through his basic intellect to find the holyTorah in all wordly conversations, even if he is not on such an elevated spiritual plane.]³¹²
 
 footnotes:
-³¹² Likutey Halakhot
+³¹² Likutey Halakhot, Netilat Yadayim 6:56. See also Likutey Moharan I, 54:2.
 
 
 
@@ -16551,10 +16551,10 @@ Several people once came to see the Rebbe. He took a piece of paper that had his
 וְאָמַר: שֶׁיֵּשׁ כַּמָּה וְכַמָּה תּוֹרוֹת שֶׁעֲדַיִן לֹא בָּאוּ אֲפִלּוּ לְתוֹךְ תְּמוּנַת אוֹתִיּוֹת. וְעַל כֵּן הוּא חִדּוּשׁ נִפְלָא – כְּשֶׁזּוֹכִין לְהוֹרִיד אֵלּוּ הַתּוֹרוֹת לְהַכְנִיסָם עַל כָּל פָּנִים לְתוֹךְ תְּמוּנוֹת אוֹתִיּוֹת.
 
 
-Then he said, “There are many Torah lessons that have never been put into writing. Just to write them and draw them into letters is itself something very special.”³¹³ II, 28, 32. The Rebbe himself burned many of his writings; see note 216.
+Then he said, “There are many Torah lessons that have never been put into writing. Just to write them and draw them into letters is itself something very special.”³¹³
 
 footnotes:
-³¹³ Likutey Moharan
+³¹³ Likutey Moharan II, 28, 32. The Rebbe himself burned many of his writings; see note 216.
 
 
 ###### Sichot HaRan 205:3
@@ -16723,10 +16723,10 @@ He told us that before he began the first word of the *Kiddush* (see “*His Wis
 וְלֹא הָיָה מִתְפַּלֵּל לִפְנֵי הָעַמּוּד בְּשׁוּם פַּעַם וְלֹא עָשָׂה שׁוּם דָּבָר כַּיּוֹצֵא בָּזֶה כְּגוֹן קְרִיאַת הַמְּגִלָּה וּקְרִיאַת הַתּוֹרָה, וַאֲפִלּוּ לִקְרוֹת לִפְנֵי הַתּוֹקֵעַ וּשְׁאָר דְּבָרִים כָּאֵלֶּה, רַק קִדּוּשׁ וּזְמִירוֹת עַל שֻׁלְחָנוֹ בְּשַׁבַּת קֹדֶשׁ וַאֲמִירַת הַתּוֹרָה. וְגַם זֶה הָיָה כָּבֵד עָלָיו מְאֹד כַּנַּ"ל.
 
 
-The Rebbe would never do such things as lead the congregation in prayer or read the Megillah or the Torah. He would not even call out the shofar notes to be sounded on Rosh HaShanah.³¹⁴, *Mishbetzot Zahav*, *Orach Chaim* 585:7). The only public things he would do were reciting *Kiddush*, singing *zemirot* at the Shabbat table and revealing his lessons – and even these were very difficult for him.
+The Rebbe would never do such things as lead the congregation in prayer or read the Megillah or the Torah. He would not even call out the shofar notes to be sounded on Rosh HaShanah.³¹⁴ The only public things he would do were reciting *Kiddush*, singing *zemirot* at the Shabbat table and revealing his lessons – and even these were very difficult for him.
 
 footnotes:
-³¹⁴ This is customarily done by the rabbi (Pri Megadim
+³¹⁴ This is customarily done by the rabbi (Pri Megadim, Mishbetzot Zahav, Orach Chaim 585:7).
 
 
 ###### Sichot HaRan 210:4
@@ -16737,10 +16737,10 @@ footnotes:
 וַאֲפִלּוּ כְּשֶׁהָיָה צָרִיךְ לוֹמַר קַדִּישׁ עַל אִמּוֹ בְּיוֹם הַיָּארְצַייט הָיָה קָשֶׁה וְכָבֵד עָלָיו מְאֹד.
 
 
-Even reciting the *Kaddish* on his mother’s *yahrtzeit*³¹⁵ of the Rebbe's mother, Feiga, was on 19 Adar (*Tzaddik* #140). Although the year of her passing is nowhere recorded, it must have been between 5561/1801 and 5564/1804. His mother was at the wedding of his daughter, Adil, in Elul 5560 (ibid., #11), and his daughter, Feiga, named after her, died around *Shabbat Nachamu* 5564 (ibid., #138; *Yemey Moharnat* #4). There is also a tradition that the Rebbe's mother had already passed away when his uncle, Rabbi Baruch of Tulchin, began to oppose him in the summer of 5563 (*Avenehah Barzel*, p. 17, #15; cf. *Yemey Moharnat* #3). The year 5563 itself is excluded, since the Rebbe rejoiced greatly at the wedding of his daughter, Sarah, on 1 Nisan, less than two weeks after 19 Adar (*Tzaddik* #13). We also find that the Rebbe kept his mother's *yahrtzeit* in both Adars, indicating that she did not die in a leap year (Tzaddik #140; *Shach*, *Yoreh Dei'ah* 402:12). The year 5562 was a leap year and is therefore eliminated. This leaves 5561 as the only possible year for her passing. Therefore, we can fix the date of his mother's passing as 19 Adar 5561 (March 4, 1801). It is interesting to note that there is no mention of his saying *Kaddish* for his father. According to Breslov oral tradition, Rabbi Simchah outlived his son. was a very hard experience for him.
+Even reciting the *Kaddish* on his mother’s *yahrtzeit*³¹⁵ was a very hard experience for him.
 
 footnotes:
-³¹⁵ The yahrtzeit
+³¹⁵ The yahrtzeit of the Rebbe's mother, Feiga, was on 19 Adar (Tzaddik #140). Although the year of her passing is nowhere recorded, it must have been between 5561/1801 and 5564/1804. His mother was at the wedding of his daughter, Adil, in Elul 5560 (ibid., #11), and his daughter, Feiga, named after her, died around Shabbat Nachamu 5564 (ibid., #138; Yemey Moharnat #4). There is also a tradition that the Rebbe's mother had already passed away when his uncle, Rabbi Baruch of Tulchin, began to oppose him in the summer of 5563 (Avenehah Barzel, p. 17, #15; cf. Yemey Moharnat #3). The year 5563 itself is excluded, since the Rebbe rejoiced greatly at the wedding of his daughter, Sarah, on 1 Nisan, less than two weeks after 19 Adar (Tzaddik #13). We also find that the Rebbe kept his mother's yahrtzeit in both Adars, indicating that she did not die in a leap year (Tzaddik #140; Shach, Yoreh Dei'ah 402:12). The year 5562 was a leap year and is therefore eliminated. This leaves 5561 as the only possible year for her passing. Therefore, we can fix the date of his mother's passing as 19 Adar 5561 (March 4, 1801). It is interesting to note that there is no mention of his saying Kaddish for his father. According to Breslov oral tradition, Rabbi Simchah outlived his son.
 
 
 
@@ -16776,10 +16776,10 @@ He made a joke of the absurdity of this rumor, saying, “My grandfather must su
 כְּלוֹמַר הֲלֹא בְּתוֹרָתוֹ הָיָה כָּלוּל כָּל מַה שֶּׁהָיָה צָרִיךְ כָּל אֶחָד וְאֶחָד מֵהַשּׁוֹמְעִים, כַּאֲשֶׁר רָאִינוּ בְּעֵינֵינוּ בִּפְשִׁיטוּת כַּמָּה וְכַמָּה מַעֲשִׂיּוֹת נוֹרָאוֹת בְּעִנְיָן זֶה, אֵיךְ מַה שֶּׁהָיָה צָרִיךְ כָּל אֶחָד וְאֶחָד בְּגַשְׁמִיּוּת וְרוּחָנִיּוּת וְכָל מַה שֶּׁעָבַר בָּעוֹלָם אָז הַכֹּל נִכְלָל בְּתוֹרָתוֹ. וְגַם הַתּוֹרָה דִּבְּרָה מֵעִנְיָנָא דְּיוֹמָא. מִלְּבַד שְׁאָר עִנְיָנִים וְחִדּוּשִׁים נִפְלָאִים שֶׁרָאִינוּ בִּשְׁעַת אֲמִירַת תּוֹרָתוֹ הַנּוֹרָאָה. שֶׁכָּל מִי שֶׁהָיָה לוֹ מֹחַ בְּקָדְקֳדוֹ רָאָה שֶׁהֵם דִּבְרֵי אֱלֹקִים חַיִּים שֶׁנִּתְגַּלּוּ לוֹ עַתָּה מִן הַשָּׁמַיִם מִמָּקוֹר עֶלְיוֹן קָדוֹשׁ וְנוֹרָא וְנִשְׂגָּב מְאֹד מְאֹד. כִּי הָיָה חִדּוּשִׁים חֲדָשִׁים שֶׁלֹּא נִשְׁמְעוּ בָּעוֹלָם.
 
 
-We ourselves could see that the Rebbe’s lessons contained what each of the listeners needed to hear. It was perfectly obvious and happened many times. His lessons had everything that we needed for both body and soul. Each lesson wove all this in with our present needs and with everything else that was happening in the world. This is aside from the wondrously unique way in which each lesson came about. Anyone with even a little intelligence could see that it was the living word of God,³¹⁶ 6b; *Eruvin* 13b. revealed to the Rebbe from on high. It obviously came from the highest possible source and stood on an awesome holy plateau. For these lessons contained absolutely new concepts never before revealed to the world.
+We ourselves could see that the Rebbe’s lessons contained what each of the listeners needed to hear. It was perfectly obvious and happened many times. His lessons had everything that we needed for both body and soul. Each lesson wove all this in with our present needs and with everything else that was happening in the world. This is aside from the wondrously unique way in which each lesson came about. Anyone with even a little intelligence could see that it was the living word of God,³¹⁶ revealed to the Rebbe from on high. It obviously came from the highest possible source and stood on an awesome holy plateau. For these lessons contained absolutely new concepts never before revealed to the world.
 
 footnotes:
-³¹⁶ Jeremiah 23:36. Cf. Gittin
+³¹⁶ Jeremiah 23:36. Cf. Gittin 6b; Eruvin 13b.
 
 
 ###### Sichot HaRan 211:4
@@ -16849,10 +16849,10 @@ He was referring to his opposition. For his opinion was certainly the one accept
 וְעַיֵּן בְּגִטִּין פֶּרֶק הַשּׁוֹלֵחַ שֶׁאָמְרוּ שָׁם שָׁלֹשׁ פְּעָמִים: הֲלָכָה כְּרַב נַחְמָן וַהֲלָכָא כְּרַב נַחְמָן. וַהֲלָכָא כְּנַחְמָנִי (גִּטִּין לד.).
 
 
-The Talmud also states, “The decision is like Rabbi Nachman, the decision is like Rabbi Nachman, the decision is like Nachmani.”³¹⁷ 34a. It is repeated three times, like an opinion handed down by a court of law.
+The Talmud also states, “The decision is like Rabbi Nachman, the decision is like Rabbi Nachman, the decision is like Nachmani.”³¹⁷
 
 footnotes:
-³¹⁷ Gittin
+³¹⁷ Gittin 34a. It is repeated three times, like an opinion handed down by a court of law.
 
 
 
@@ -16877,10 +16877,10 @@ The Rebbe was once speaking about strife and said: Why do people worry when othe
 וּכְעֵין שֶׁאָמְרוּ רַבּוֹתֵינוּ ז"ל, שֶׁרָצוּ לִמְנוֹת גַּם אֶת שְׁלֹמֹה הַמֶּלֶךְ ע"ה וְכוּ' עַד שֶׁבָּא דָּוִד וְנִשְׁתַּטַּח לִפְנֵיהֶם וְכוּ' (סַנְהֶדְרִין קד:). כִּי הָיָה לָהֶם כֹּחַ לִדְחוֹתוֹ ח"ו, עַל יְדֵי דִּבּוּרֵיהֶם.
 
 
-The Talmud teaches that the Great Assembly wanted to count King Solomon among those who have no portion in the World to Come. Only King David’s intercession saved him.³¹⁸ 104b; *Rashi* ad loc., “*Ve-od*." We see that they had the power to cast out King Solomon with their words.
+The Talmud teaches that the Great Assembly wanted to count King Solomon among those who have no portion in the World to Come. Only King David’s intercession saved him.³¹⁸ We see that they had the power to cast out King Solomon with their words.
 
 footnotes:
-³¹⁸ Sanhedrin
+³¹⁸ Sanhedrin 104b; Rashi ad loc., “Ve-od."
 
 
 ###### Sichot HaRan 213:3
@@ -16928,10 +16928,10 @@ I heard that the Rebbe once said, “When you ask a tzaddik whether or not you s
 כֵּן שָׁמַעְתִּי בִּשְׁמוֹ. עוֹד שָׁמַעְתִּי בְּעִנְיָן אַחֵר: כָּל מַה שֶּׁהַצַּדִּיק מְצַוֶּה לַעֲשׂוֹת צָרִיךְ לְקַיֵּם, רַק כְּשֶׁמְּצַוֶּה שֶׁלֹּא לִסַּע עַל רֹאשׁ הַשָּׁנָה אֶצְלוֹ, זֶה אֵין צָרִיךְ לְקַיֵּם.
 
 
-I heard this in the Rebbe’s name. I also heard a similar concept. You must obey whatever a tzaddik tells you. But if he tells you not to come to him on Rosh HaShanah, you should not obey him.³¹⁹ 86b; *Zohar* III, 244a; *Magen Avraham* 170:10.
+I heard this in the Rebbe’s name. I also heard a similar concept. You must obey whatever a tzaddik tells you. But if he tells you not to come to him on Rosh HaShanah, you should not obey him.³¹⁹
 
 footnotes:
-³¹⁹ Cf. Pesachim
+³¹⁹ Cf. Pesachim 86b; Zohar III, 244a; Magen Avraham 170:10.
 
 
 ###### Sichot HaRan 214:3
@@ -16942,10 +16942,10 @@ footnotes:
 עֶרֶב רֹאשׁ הַשָּׁנָה רָאוּי לִתֵּן עַל פִּדְיוֹן.
 
 
-The day before Rosh HaShanah is very suitable for presenting a *pidyon*.³²⁰” #175. The Rebbe taught that even things which cannot otherwise be corrected can be remedied on Rosh HaShanah (*Alim LeTerufah* #409).
+The day before Rosh HaShanah is very suitable for presenting a *pidyon*.³²⁰
 
 footnotes:
-³²⁰ See “His Wisdom
+³²⁰ See “His Wisdom” #175. The Rebbe taught that even things which cannot otherwise be corrected can be remedied on Rosh HaShanah (Alim LeTerufah #409).
 
 
 
@@ -17192,10 +17192,10 @@ There are no biblical verses that teach us to know God through human speculation
 וַאֲנַחְנוּ מְחֻיָּבִים לְקַבֵּל הַיְרֻשָּׁה הַטּוֹבָה הַזֹּאת בְּשִׂמְחָה גְּדוֹלָה כְּמוֹ שֶׁכָּתוּב "אַשְׁרֵינוּ מַה טּוֹב חֶלְקֵנוּ וּמַה נָעִים גּוֹרָלֵנוּ וּמַה יָּפָה יְרֻשָּׁתֵנוּ" (מִתְּפִלַּת שַׁחֲרִית) וְכוּ' רַק הַפְּסוּקִים מַזְהִירִים אוֹתָנוּ לִקַּח הַיְדִיעָה הַקְּדוֹשָׁה הַזֹּאת בְּמֹחֵנוּ וּלְהַמְשִׁיכָהּ וּלְקָשְׁרָהּ בְּלִבֵּנוּ הֵיטֵב תָּמִיד בְּכָל עֵת לְמַעַן תִּהְיֶה יִרְאָתוֹ עַל פָּנֵינוּ לְבִלְתִּי נֶחֱטָא וְכוּ'.
 
 
-It is our duty to accept this heritage with joy. Therefore, we say in our prayers, “Happy are we! How good is our portion! How pleasant is our lot! How beautiful is our *heritage*!”³²³ ("Man should always be God-fearing"), found in *Tanna DeVei Eliyahu Rabbah* 21. The main lesson of these verses is that we take this holy knowledge into our minds, bring it into our hearts and bind it there constantly, in order that His fear will be on our faces so that we sin not (Exodus 20:17).
+It is our duty to accept this heritage with joy. Therefore, we say in our prayers, “Happy are we! How good is our portion! How pleasant is our lot! How beautiful is our *heritage*!”³²³ The main lesson of these verses is that we take this holy knowledge into our minds, bring it into our hearts and bind it there constantly, in order that His fear will be on our faces so that we sin not (Exodus 20:17).
 
 footnotes:
-³²³ Morning prayers, LeOlam Yehei Adam
+³²³ Morning prayers, LeOlam Yehei Adam ("Man should always be God-fearing"), found in Tanna DeVei Eliyahu Rabbah 21.
 
 
 
@@ -17336,11 +17336,11 @@ Similar words were heard from the Rebbe’s holy lips many times. With a deep gr
 וְהִנֵּה סָמוּךְ מְאֹד אַחַר הִסְתַּלְּקוּתוֹ ז"ל, רָאִינוּ בְּעֵינֵינוּ זֹאת, שֶׁתֵּכֶף הִתְחִיל לְהִתְפַּשֵּׁט אֶפִּיקוֹרְסִית גָּדוֹל בָּעוֹלָם, מַה שֶּׁלֹּא הָיָה כָּזֹאת מִימֵי קֶדֶם. כִּי אַף עַל פִּי שֶׁכְּבָר הִתְחִיל לִצְמֹחַ נֶגַע הַמִּסְפַּחַת הַזֹּאת בִּמְדִינוֹת רְחוֹקוֹת, הָאֶפִּיקוֹרְסִים הַמְפֻרְסָמִים דְּשָׁם כַּמְפֻרְסָם, וְחִבְּרוּ חִבּוּרִים רָעִים בִּפְרָט סִפְרֵי "הַמְאַסֵּף" וְכוּ', אֲבָל עֲדַיִן לֹא נִתְפַּשְּׁטָה הַנֶּגַע בִּמְדִינָתֵנוּ, עַד אֲשֶׁר בְּיָמֵינוּ אַחַר הִסְתַּלְּקוּתוֹ ז"ל, וְהִסְתַּלְּקוּת עוֹד גְּדוֹלֵי הַצַּדִּיקִים הַקְּדוֹשִׁים ז"ל, פָּשְׂתָה נֶגַע הַמִּסְפַּחַת הָרָעָה הַזֹּאת גַּם בִּמְדִינָתֵנוּ. וּכְבָר צָוְחוּ כִּכְרוּכְיָא הַצַּדִּיקִים וְהַכְּשֵׁרִים שֶׁבְּדוֹרוֹתֵינוּ אֵלֶּה וְאֵין שׁוֹמֵעַ לָהֶם, כִּי יָדָם תָּקְפָה בַּעֲווֹנוֹתֵינוּ הָרַבִּים.
 
 
-The Rebbe’s words came true. Immediately after his death, atheism spread in the world as never before since the beginning of time. The leprous plague began to flourish in faraway lands where notorious atheists put together such works as *HaMe'asef*.³²⁴ (see Waxman, *A History of Jewish Literature*, 3:120; also see *Machnia Zeidim* #4). This plague did not spread to our lands until after the passing of the Rebbe and other great tzaddikim. When it reached our area, the tzaddikim and holy Jews cried out like a whooping crane³²⁵ 44a. Cf. *Targum* on Jeremiah 8:7. – but none listen to them, as the nonbelievers already have the upper hand.
+The Rebbe’s words came true. Immediately after his death, atheism spread in the world as never before since the beginning of time. The leprous plague began to flourish in faraway lands where notorious atheists put together such works as *HaMe'asef*.³²⁴ This plague did not spread to our lands until after the passing of the Rebbe and other great tzaddikim. When it reached our area, the tzaddikim and holy Jews cried out like a whooping crane³²⁵ – but none listen to them, as the nonbelievers already have the upper hand.
 
 footnotes:
-³²⁴ "The Gatherer,” the first modern Hebrew periodical, initiated by Isaac Eichel, Mendel Bresslau and the brothers Simon and Zanvil Friedlander. It was published regularly from 1784 to 1786, and then sporadically until 1811. Its publishers, the “Society of Friends of the Hebrew Language,” were primarily assimilationists, and only revived the Hebrew language to introduce Jews to secular culture. Its first contributors were from Mendelssohn's German school, but it was later dominated by Eastern European maskilim
-³²⁵ Kiddushin
+³²⁴ "The Gatherer,” the first modern Hebrew periodical, initiated by Isaac Eichel, Mendel Bresslau and the brothers Simon and Zanvil Friedlander. It was published regularly from 1784 to 1786, and then sporadically until 1811. Its publishers, the “Society of Friends of the Hebrew Language,” were primarily assimilationists, and only revived the Hebrew language to introduce Jews to secular culture. Its first contributors were from Mendelssohn's German school, but it was later dominated by Eastern European maskilim (see Waxman, A History of Jewish Literature, 3:120; also see Machnia Zeidim #4).
+³²⁵ Kiddushin 44a. Cf. Targum on Jeremiah 8:7.
 
 
 ###### Sichot HaRan 220:6
@@ -17351,10 +17351,10 @@ footnotes:
 אוֹי לָנוּ מַה שֶּׁהִגִּיעַ לָנוּ בְּדוֹרוֹתֵינוּ אֵלֶּה. וְעַל יְדֵי זֶה נִצְמְחָה הַגְּזֵרָה הָרָעָה בְּיָמֵינוּ שֶׁנִּמְשְׁכָה עַל יָדָם, אוֹי מֶה הָיָה לָנוּ.
 
 
-Woe is to us! See what has happened in our generation! See the evil decrees that have resulted from their deeds!³²⁶, Isaac Ber Levinsohn, who was largely responsible for the harsh conscription laws of 1827 (Posner, *The Tzemach Tzedek and the Haskalah Movement* [Kehot, N.Y. 1969], p. 14). He was also responsible for the censorship laws (*Nevey Tzaddikim*, p. 102). See also *Tzaddik* #127, #132; *Kokhavey Or*, p. 43, #6. Levinsohn lived in Nemirov and Tulchin in 1822 and 1823. Woe, what has become of us?
+Woe is to us! See what has happened in our generation! See the evil decrees that have resulted from their deeds!³²⁶ Woe, what has become of us?
 
 footnotes:
-³²⁶ This might refer to the maskil
+³²⁶ This might refer to the maskil, Isaac Ber Levinsohn, who was largely responsible for the harsh conscription laws of 1827 (Posner, The Tzemach Tzedek and the Haskalah Movement [Kehot, N.Y. 1969], p. 14). He was also responsible for the censorship laws (Nevey Tzaddikim, p. 102). See also Tzaddik #127, #132; Kokhavey Or, p. 43, #6. Levinsohn lived in Nemirov and Tulchin in 1822 and 1823.
 
 
 ###### Sichot HaRan 220:7
@@ -17445,10 +17445,10 @@ There are many kinds of weather each day. One day may bring cold and heat, rain 
 (וְגַם בְּסִפְרֵי הַתְּכוּנָה בְּעַצְמָם מְבֹאָר שֶׁעִנְיָן זֶה שֶׁל הַלּוּחוֹת הַנַּ"ל אֵינוֹ בָּרוּר כְּלָל. כְּמוֹ שֶׁכָּתוּב בְּסוֹף סֵפֶר "נֶחְמָד וְנָעִים" עַיֵּן שָׁם).
 
 
-Scientific works also state that these almanacs are totally confused. See in particular what is brought at the end of the work, *Nechmad VeNa'im*.³²⁷ ("The Pillar of Devotion").
+Scientific works also state that these almanacs are totally confused. See in particular what is brought at the end of the work, *Nechmad VeNa'im*.³²⁷
 
 footnotes:
-³²⁷ "Pleasant and Beautiful,” by Rabbi Baruch Kasover (d. 1782). He was a major disciple of Rabbi Menachem Mendel of Vitebsk, and is best known by his major work, Amud HaAvodah
+³²⁷ "Pleasant and Beautiful,” by Rabbi Baruch Kasover (d. 1782). He was a major disciple of Rabbi Menachem Mendel of Vitebsk, and is best known by his major work, Amud HaAvodah ("The Pillar of Devotion").
 
 
 
@@ -17495,10 +17495,10 @@ This man was then greatly strengthened and unperturbed whenever he had these con
 וְכֵן מְבֹאָר בְּדִבְרֵי רַבֵּנוּ ז"ל כַּמָּה פְּעָמִים: שֶׁעִקַּר הַבְּרִיאָה הָיָה בִּזְכוּת הָאֱמוּנָה, כְּמוֹ שֶׁכָּתוּב (תְּהִלִּים לג): "וְכָל מַעֲשֵׂהוּ בֶּאֱמוּנָה".
 
 
-The Rebbe said many times that the creation was mainly for the sake of faith.³²⁸ #519; *Alim LeTerufah* #37; below, note 478. Therefore, it is written, “All His works are through faith” (Psalms 33:4).
+The Rebbe said many times that the creation was mainly for the sake of faith.³²⁸ Therefore, it is written, “All His works are through faith” (Psalms 33:4).
 
 footnotes:
-³²⁸ See Tzaddik
+³²⁸ See Tzaddik #519; Alim LeTerufah #37; below, note 478.
 
 
 
@@ -17523,10 +17523,10 @@ A number of people were once praising *Rashi’s* commentaries in the Rebbe’s 
 עָנָה וְאָמַר רַבֵּנוּ ז"ל: זֶה אֵינְךָ יוֹדֵעַ, שֶׁרַשִׁ"י ז"ל, הוּא כְּמוֹ אָחִיהָ שֶׁל הַתּוֹרָה הַקְּדוֹשָׁה. כִּי כָּל תִּינוֹקוֹת שֶׁל בֵּית רַבָּן וְכָל יִשְׂרָאֵל כֻּלָּם לוֹמְדִים אֶת הַתּוֹרָה שֶׁבִּכְתָב וְשֶׁבְּעַל פֶּה עִם פֵּרוּשׁ רַשִׁ"י. וּמִזֶּה מוּבָן עֹצֶם גְּדֻלַּת רַשִׁ"י ז"ל.
 
 
-The Rebbe then remarked, “You may not realize it, but *Rashi* is like the Torah’s brother.³²⁹ 145b; *Sanhedrin* 7b. Every Jew, from childhood on, studies both the Written and Oral Torah with *Rashi’s* commentary. Think of this and you will understand *Rashi’s* unique greatness.”
+The Rebbe then remarked, “You may not realize it, but *Rashi* is like the Torah’s brother.³²⁹ Every Jew, from childhood on, studies both the Written and Oral Torah with *Rashi’s* commentary. Think of this and you will understand *Rashi’s* unique greatness.”
 
 footnotes:
-³²⁹ Cf. Proverbs 7:4; Shabbat
+³²⁹ Cf. Proverbs 7:4; Shabbat 145b; Sanhedrin 7b.
 
 
 
@@ -17540,10 +17540,10 @@ footnotes:
 בְּעִנְיַן מַה שֶּׁאָמְרוּ רַבּוֹתֵינוּ ז"ל (חֲגִיגָה יא:) שֶׁאָסוּר לְהִסְתַּכֵּל מַה לְּמַעְלָה מַה לְּמַטָּה מַה לְּפָנִים מַה לְּאָחוֹר, אָמַר רַבֵּנוּ ז"ל: שֶׁכָּל אָדָם וְאָדָם יֵשׁ לוֹ בְּחִינַת מַה לְּמַעְלָה מַה לְּמַטָּה וְכוּ' לְפִי מַדְרֵגָתוֹ שֶׁאָסוּר לוֹ לְהִסְתַּכֵּל בָּהֶם. כִּי אֵצֶל קְצָת, מִסְתַּיֵּם שִׂכְלוֹ אֵצֶל הַגַּלְגַּלִּים וּרְקִיעִים וְאָסוּר לוֹ לְהִסְתַּכֵּל לְהַלָּן יוֹתֵר.
 
 
-Our Sages teach that it is forbidden to gaze at what is above and below, what is before and what is after (*Chagigah* 11b; cf. *Tzaddik* #560). The Rebbe said, “There is a different ‘above and below’ for each individual where he may not gaze. It all depends on his level.”³³⁰ I, 54:3; *Be’Ibey HaNachal* ad loc.; *Tzaddik* #48; *Likutey Halakhot*, *Eruv Techumin* 2:2. There are those whose intellect can go no further than the bounds of the physical world. They are therefore forbidden to delve any further.
+Our Sages teach that it is forbidden to gaze at what is above and below, what is before and what is after (*Chagigah* 11b; cf. *Tzaddik* #560). The Rebbe said, “There is a different ‘above and below’ for each individual where he may not gaze. It all depends on his level.”³³⁰ There are those whose intellect can go no further than the bounds of the physical world. They are therefore forbidden to delve any further.
 
 footnotes:
-³³⁰ Likutey Moharan
+³³⁰ Likutey Moharan I, 54:3; Be’Ibey HaNachal ad loc.; Tzaddik #48; Likutey Halakhot, Eruv Techumin 2:2.
 
 
 ###### Sichot HaRan 224:2
@@ -17634,10 +17634,10 @@ Scientists and philosophers can only speculate within the bounds of the physical
 וְחָכְמַת הַקַּבָּלָה מַתְחֶלֶת בְּמָקוֹם שֶׁמִּסְתַּיֶּמֶת חָכְמָתָם דְּהַיְנוּ מֵהַגַּלְגַּלִּים וּלְמַעְלָה. כִּי כָּל "עוֹלַם הָעֲשִׂיָּה" עִם הַגַּלְגַּלִּים בִּכְלָל, כּוֹלֶלֶת חָכְמַת הַקַּבָּלָה בְּתֵבָה אַחַת שֶׁהוּא: עוֹלַם הָעֲשִׂיָּה. וְכָל חָכְמַת הַקַּבָּלָה הוּא מַעֲשֶׂיהָ וּלְמַעְלָה, שֶׁהוּא יְצִירָה וּבְרִיאָה וַאֲצִילוּת לְמַעְלָה לְמַעְלָה וְכוּ' וְגַם בָּעֲשִׂיָּה בְּעַצְמָהּ, בִּפְנִימִיּוּת הָעֲשִׂיָּה, דְּהַיְנוּ רוּחָנִיּוּת הָעֲשִׂיָּה, אֵין לְהַפִּילוֹסוֹפִים שׁוּם יְדִיעָה כְּלָל.
 
 
-The wisdom of Kabbalah begins where their wisdom ends, beyond the physical world. The Kabbalah includes the entire physical world as part of the World of Action. Its teachings then go beyond the World of Action to the Worlds of Formation, Creation and Emanation.³³¹ (Emanation), *Beri'ah* (Creation), *Yetzirah* (Formation) and *Asiyah* (Action or Completion), alluded to in Isaiah 43:7. See *Pardes Rimonim* 16; *Etz Chaim*, *Sha'ar Kelalot ABYA*. The World of Action also has a spiritual level beyond the realm of science and philosophy.
+The wisdom of Kabbalah begins where their wisdom ends, beyond the physical world. The Kabbalah includes the entire physical world as part of the World of Action. Its teachings then go beyond the World of Action to the Worlds of Formation, Creation and Emanation.³³¹ The World of Action also has a spiritual level beyond the realm of science and philosophy.
 
 footnotes:
-³³¹ The Kabbalah speaks of four transcendental worlds: Atzilut
+³³¹ The Kabbalah speaks of four transcendental worlds: Atzilut (Emanation), Beri'ah (Creation), Yetzirah (Formation) and Asiyah (Action or Completion), alluded to in Isaiah 43:7. See Pardes Rimonim 16; Etz Chaim, Sha'ar Kelalot ABYA.
 
 
 ###### Sichot HaRan 225:7
@@ -17681,11 +17681,11 @@ One who knows the truth of Kabbalah understands that it is unfathomable. For the
 וְכֵן פַּעַם אַחַת רָאָה סֵפֶר אֶחָד שֶׁמְּלֻקָּט מִכִּתְבֵי הָאֲרִ"י ז"ל, שֶׁאֵינָם מְצוּיִים, שֶׁמְּדַבֵּר מֵהִשְׁתַּלְשְׁלוּת וְהַמַּדְרֵגוֹת שֶׁקֹּדֶם הָאֲצִילוּת שֶׁהוּא עוֹלָם הַמַּלְבּוּשׁ וְכוּ' כְּמוֹ שֶׁכָּתוּב בְּסֵפֶר "וַיַּקְהֵל מֹשֶׁה" וְכוּ'.
 
 
-The Rebbe once saw a book containing some writings of the Ari which were not widespread. This work speaks of the levels of emanation before the World of Emanation contained in the World of the Garment.³³². Worlds above *Atzilut* are discussed in *Pardes Rimonim* 11; *Etz Chaim*, *Drush Egolim VeYosher* 4; *Shaar HaHakdamot* 1. See note 142. This is also discussed in the work, *VaYakhel Moshe*.³³³). First published in Dessau in 1699.
+The Rebbe once saw a book containing some writings of the Ari which were not widespread. This work speaks of the levels of emanation before the World of Emanation contained in the World of the Garment.³³² This is also discussed in the work, *VaYakhel Moshe*.³³³
 
 footnotes:
-³³² In Hebrew, Olam HaMalbush
-³³³ "And Moses Assembled,” a Kabbalistic work by Rabbi Moshe ben Menachem, a disciple of Rabbi David Oppenheim of Prague (1664-1737) (Shem HaGedolim
+³³² In Hebrew, Olam HaMalbush. Worlds above Atzilut are discussed in Pardes Rimonim 11; Etz Chaim, Drush Egolim VeYosher 4; Shaar HaHakdamot 1. See note 142.
+³³³ "And Moses Assembled,” a Kabbalistic work by Rabbi Moshe ben Menachem, a disciple of Rabbi David Oppenheim of Prague (1664-1737) (Shem HaGedolim). First published in Dessau in 1699.
 
 
 ###### Sichot HaRan 225:11
@@ -17808,10 +17808,10 @@ The Rebbe once spoke to a youth and encouraged him to seclude himself and conver
 וְאָמַר לוֹ: שֶׁבִּתְחִלָּה זֶה הָיָה עִקַּר הַתְּפִלָּה, מַה שֶּׁהָיָה כָּל אֶחָד מְדַבֵּר מַה שֶּׁבְּלִבּוֹ לִפְנֵי הַשֵּׁם יִתְבָּרַךְ בְּלָשׁוֹן שֶׁהָיוּ מְדַבְּרִים בּוֹ, כַּמְבֹאָר בָּרַמְבַּ"ם בִּתְחִלַּת הִלְכוֹת תְּפִלָּה (תְּפִלָּה־א ב' ד' עַיֵּן שָׁם שֶׁמְּבָאֵר שָׁם זֹאת הֵיטֵב, שֶׁבִּתְחִלָּה הָיָה זֶה עִקַּר הַתְּפִלָּה וְכוּ'. אַךְ אַחַר כָּךְ רָאוּ אַנְשֵׁי כְּנֶסֶת הַגְּדוֹלָה וְכוּ' וְתִקְּנוּ סֵדֶר הַתְּפִלָּה עַיֵּן שָׁם).
 
 
-The Rebbe told him that this is how prayer began. The main form of prayer was an expression of the heart before God in each man’s native tongue. *Rambam* speaks of this in the beginning of his code on prayer (*Yad HaChazakah*, *Tefilah* 1:2-4). He states that this was the main form of prayer in the beginning, before it was formalized by the Men of the Great Assembly.³³⁴, the men of the great Sanhedrin or supreme legislative court of Ezra the Scribe, which existed between 392 and 310 B.C.E. It consisted of 120 elders, among them several prophets. See *Avot* 1:1; *Megilah* 17b; Introduction to *Yad Chazakah*. It was only then that a formal order of prayer was introduced.
+The Rebbe told him that this is how prayer began. The main form of prayer was an expression of the heart before God in each man’s native tongue. *Rambam* speaks of this in the beginning of his code on prayer (*Yad HaChazakah*, *Tefilah* 1:2-4). He states that this was the main form of prayer in the beginning, before it was formalized by the Men of the Great Assembly.³³⁴ It was only then that a formal order of prayer was introduced.
 
 footnotes:
-³³⁴ Anshei Knesset HaGedolah
+³³⁴ Anshei Knesset HaGedolah, the men of the great Sanhedrin or supreme legislative court of Ezra the Scribe, which existed between 392 and 310 B.C.E. It consisted of 120 elders, among them several prophets. See Avot 1:1; Megilah 17b; Introduction to Yad Chazakah.
 
 
 ###### Sichot HaRan 229:3
@@ -17844,10 +17844,10 @@ Although we follow the order of prayer ordained by the Men of the Great Assembly
 (וְעַיֵּן בְּמָקוֹם אַחֵר בְּכַמָּה מְקוֹמוֹת בִּדְבָרֵינוּ כַּמָּה הָאָדָם צָרִיךְ לְהַרְגִּיל עַצְמוֹ וּלְחַזֵּק עַצְמוֹ בְּהַנְהָגָה זוֹ שֶׁעַל יְדֵי זֶה דַּיְקָא בָּאוּ כָּל הַצַּדִּיקִים לְמַדְרֵגָתָם עַיֵּן שָׁם הֵיטֵב).
 
 
-In many places, we discuss the importance of making this a regular practice. This is the way all the tzaddikim attained their high level. Look well into our words.³³⁵ (*Hishtapkhut HaNefesh*), published by Breslov Research Institute.
+In many places, we discuss the importance of making this a regular practice. This is the way all the tzaddikim attained their high level. Look well into our words.³³⁵
 
 footnotes:
-³³⁵ See Outpouring of the Soul
+³³⁵ See Outpouring of the Soul (Hishtapkhut HaNefesh), published by Breslov Research Institute.
 
 
 
@@ -17861,10 +17861,10 @@ footnotes:
 שָׁמַעְתִּי מֵרַבִּי נַפְתָּלִי נֵרוֹ יָאִיר שֶׁשָּׁמַע מֵרַבֵּנוּ ז"ל: שֶׁטּוֹב כְּשֶׁהַלֵּב שֶׁל אִישׁ הַיִּשְׂרְאֵלִי נִמְשָׁךְ כָּל כָּךְ לְהַשֵּׁם יִתְבָּרַךְ, עַד שֶׁבְּכָל עֵת וָעֵת שֶׁיִּדְפְּקוּ עַל הַלֵּב, יַתְחִיל תֵּכֶף לְהִתְלַהֵב וּלְהִשְׁתּוֹקֵק לְהַשֵּׁם יִתְבָּרַךְ בִּכְלוֹת הַנֶּפֶשׁ כָּרָאוּי.
 
 
-R' Naftali³³⁶, p. 9, #6). told me that he heard the Rebbe say, “A Jewish heart should be drawn to God so strongly that every heartbeat is a flame yearning for God.”
+R' Naftali³³⁶ told me that he heard the Rebbe say, “A Jewish heart should be drawn to God so strongly that every heartbeat is a flame yearning for God.”
 
 footnotes:
-³³⁶ R' Naftali was a childhood friend of Reb Noson, and was with him when he first met the Rebbe (Avenehah Barzel
+³³⁶ R' Naftali was a childhood friend of Reb Noson, and was with him when he first met the Rebbe (Avenehah Barzel, p. 9, #6).
 
 
 ###### Sichot HaRan 230:2
@@ -17980,10 +17980,10 @@ He said, “The main thing is speech. Use it and you will win every battle. You 
 וּמְבֹאָר הַנִּמְשָׁל מִמֵּילָא, לְעִנְיַן מַה שֶּׁקָּשָׁה עַל הָאָדָם לְדַבֵּר לִפְנֵי הַשֵּׁם יִתְבָּרַךְ אוֹ לִפְנֵי הַצַּדִּיקִים הָאֲמִתִּיִּים מַה שֶּׁבְּלִבּוֹ. וְכָל זֶה מֵחֲמַת בּוּשָׁה וּכְבֵדוּת שֶׁלּוֹ, שֶׁאֵין לוֹ עַזּוּת דִּקְדֻשָּׁה, בְּוַדַּאי הוּא שְׁטוּת גָּדוֹל.
 
 
-This parallel teaches a most important lesson. You may find it difficult to speak with God. You might also find it difficult to speak to a true tzaddik. This difficulty is great foolishness. It is mere laziness and bashfulness and a lack of virtuous boldness.³³⁷ 25b; *Avot* 5:20; *Likutey Moharan* I, 22:4, 147, 271; *Likutey Halakhot*, *Matanah*5:11; ibid., *Ma'akeh* 4:2.
+This parallel teaches a most important lesson. You may find it difficult to speak with God. You might also find it difficult to speak to a true tzaddik. This difficulty is great foolishness. It is mere laziness and bashfulness and a lack of virtuous boldness.³³⁷
 
 footnotes:
-³³⁷ Cf. Beitzah
+³³⁷ Cf. Beitzah 25b; Avot 5:20; Likutey Moharan I, 22:4, 147, 271; Likutey Halakhot, Matanah 5:11; ibid., Ma'akeh 4:2.
 
 
 ###### Sichot HaRan 232:7
@@ -18121,10 +18121,10 @@ He said, “Even if many days and years pass and it seems that you have accompli
 וְהֵבִיא מָשָׁל כְּמוֹ מַיִם הַיּוֹרְדִים עַל הָאֶבֶן, אַף עַל פִּי שֶׁנִּדְמֶה לָנוּ שֶׁאֵין לְהַמַּיִם כֹּחַ כְּנֶגֶד הָאֶבֶן הַקָּשֶׁה וְאֵין נִכָּר רֹשֶׁם הַמַּיִם בָּאֶבֶן, אַף עַל פִּי כֵן כְּשֶׁהַמַּיִם יוֹרְדִים עַל הָאֶבֶן כַּמָּה וְכַמָּה זְמַנִּים רְצוּפִים הֵם עוֹשִׂים נֶקֶב בְּהָאֶבֶן כַּנִּרְאֶה בְּחוּשׁ.
 
 
-“It is written, ‘Water wears away stone’ (Job 14:19). It may seem that water dripping on a stone cannot make any impression. Still, after many years, it can actually make a hole in the stone. We actually see this.³³⁸ 6:2, regarding Rabbi Akiva.
+“It is written, ‘Water wears away stone’ (Job 14:19). It may seem that water dripping on a stone cannot make any impression. Still, after many years, it can actually make a hole in the stone. We actually see this.³³⁸
 
 footnotes:
-³³⁸ Cf. Avot DeRabbi Nathan
+³³⁸ Cf. Avot DeRabbi Nathan 6:2, regarding Rabbi Akiva.
 
 
 ###### Sichot HaRan 234:4
@@ -18172,10 +18172,10 @@ In *Likutey Moharan* II, 44, the Rebbe cautions us not to be overly stringent in
 וְאָמַר אָז: שֶׁאִיתָא: שֶׁרָאוּי לְכָל אָדָם שֶׁיִּבְחַר לְעַצְמוֹ מִצְוָה אַחַת, שֶׁבְּאוֹתָהּ הַמִּצְוָה יְדַקְדֵּק הַרְבֵּה וִיקַיֵּם אוֹתָהּ הַמִּצְוָה עִם כָּל הַחֻמְרוֹת וְהַדִּקְדּוּקִים, (וּכְעֵין שֶׁמָּצִינוּ בַּגְּמָרָא (שַׁבָּת קיח:): 'אָבִיךָ בְּמַאי זָהִיר טְפֵי' וְכוּ').
 
 
-The Rebbe also said, “It is written that every person should choose one observance and keep it strictly with all its fine points.³³⁹ 5:4; *Sefer Chasidim* 529; *Rambam* on *Makkot* 3:16. The Talmud alludes to this where Rabbi Joseph asks Rabbah’s son, ‘With what observance was your father most careful?’ (*Shabbat* 118b).
+The Rebbe also said, “It is written that every person should choose one observance and keep it strictly with all its fine points.³³⁹ The Talmud alludes to this where Rabbi Joseph asks Rabbah’s son, ‘With what observance was your father most careful?’ (*Shabbat* 118b).
 
 footnotes:
-³³⁹ Cf. Emunot VeDei'ot
+³³⁹ Cf. Emunot VeDei'ot 5:4; Sefer Chasidim 529; Rambam on Makkot 3:16.
 
 
 ###### Sichot HaRan 235:3
@@ -18310,10 +18310,10 @@ One of the Rebbe’s followers was once very sick. He suffered excruciating pain
 וְאָמַר רַבֵּנוּ ז"ל אֵלָיו: שֶׁכָּל הַיִּסּוּרִים הַקָּשִׁים וְהַמָּרִים שֶׁסָּבַל כַּמָּה שָׁנִים, כֻּלָּם הֵם טוֹבִים יוֹתֵר מִכְּוִיָּה אַחַת בְּגֵיהִנֹּם. כְּוִיָּה אַחַת בְּגֵיהִנֹּם גָּרוּעַ מִזֶּה. (עֶס אִיז אַלְץ בֶּעסֶיר אֵיידֶיר אֵיין בְּרִיא אִין גֵּיהִנֹּם, אֵיין בְּרִיא אִין גֵּיהִנֹּם אִיז אֶרְגֶיר דֶער פוּן).
 
 
-The Rebbe spoke to this man and said, “You have suffered the most severe and bitter pains all these years. *Es iz altz besser eider ein brei in Gehennom. Ein brie in Gehennom is ergir derfun* – But it is still better than one burn in Gehinnom. One such singe is worse than all this.”³⁴⁰, Introduction to Job; *Alim LeTerufah* #167.
+The Rebbe spoke to this man and said, “You have suffered the most severe and bitter pains all these years. *Es iz altz besser eider ein brei in Gehennom. Ein brie in Gehennom is ergir derfun* – But it is still better than one burn in Gehinnom. One such singe is worse than all this.”³⁴⁰
 
 footnotes:
-³⁴⁰ Cf. Ramban
+³⁴⁰ Cf. Ramban, Introduction to Job; Alim LeTerufah #167.
 
 
 
@@ -18410,10 +18410,10 @@ The Rebbe himself said, “When the day begins, I surrender my every movement to
 אָמַר: שֶׁלֹּא כְּמִדַּת הַקָּדוֹשׁ בָּרוּךְ הוּא מִדַּת בָּשָׂר וָדָם. כִּי הָאָדָם, כְּשֶׁעוֹשֶׂה לְעַצְמוֹ מַלְבּוּשׁ, אֲזַי בִּתְחִלָּה כְּשֶׁהוּא חָדָשׁ חָשׁוּב אֶצְלוֹ בְּיוֹתֵר. וְאַחַר כָּךְ כָּל מַה שֶּׁמַּזְקִין אֶצְלוֹ הַמַּלְבּוּשׁ נִתְקַלְקֵל בְּכָל פַּעַם יוֹתֵר וְנִתְמַעֵט חֲשִׁיבוּתוֹ בְּכָל פַּעַם כְּשֶׁמַּזְקִין.
 
 
-The Rebbe said, “God’s ways are not like those of man.³⁴¹ 119a; *Bava Batra* 88b; *Sukkah*46b. When a man makes a garment, he values it most when it is brand-new. As it becomes worn and damaged, its value is reduced.
+The Rebbe said, “God’s ways are not like those of man.³⁴¹ When a man makes a garment, he values it most when it is brand-new. As it becomes worn and damaged, its value is reduced.
 
 footnotes:
-³⁴¹ Cf. Pesachim
+³⁴¹ Cf. Pesachim 119a; Bava Batra 88b; Sukkah 46b.
 
 
 ###### Sichot HaRan 239:2
@@ -18449,10 +18449,10 @@ footnotes:
 שָׁמַעְתִּי מֵר"א מִטֶּעפְּלִיק, שֶׁאָמַר לוֹ לְעִנְיַן מַה שֶּׁרְצוֹן רַבֵּנוּ ז"ל לֹא הָיָה שֶׁיִּהְיֶה מְלַמֵּד כַּנַּ"ל. וְהוּא הוֹכִיחַ לוֹ שֶׁטּוֹב יוֹתֵר לִהְיוֹת מְלַמֵּד וְסִפֵּר לוֹ בְּשֵׁם הַבַּעַל שֵׁם טוֹב ז"ל, שֶׁמְּסַפְּרִים בִּשְׁמוֹ שֶׁטּוֹב לִהְיוֹת מְלַמֵּד.
 
 
-R' A. of Teplik told me that the Rebbe once told him not to be a teacher of young children. R' A. argued that it is said that the Baal Shem Tov taught that it is good to be a teacher.³⁴², p. 43).
+R' A. of Teplik told me that the Rebbe once told him not to be a teacher of young children. R' A. argued that it is said that the Baal Shem Tov taught that it is good to be a teacher.³⁴²
 
 footnotes:
-³⁴² The Baal Shem Tov himself worked as a teacher of young children in his youth (Shevachey HaBaal Shem Tov
+³⁴² The Baal Shem Tov himself worked as a teacher of young children in his youth (Shevachey HaBaal Shem Tov, p. 43).
 
 
 ###### Sichot HaRan 240:2
@@ -18463,10 +18463,10 @@ footnotes:
 עָנָה וְאָמַר רַבֵּנוּ ז"ל: אֵינִי יוֹדֵעַ אִם הַבַּעַל שֵׁם טוֹב ז"ל אָמַר כָּךְ. וַאֲפִלּוּ אִם אָמַר כָּךְ, כָּל צַדִּיק הַדּוֹר יֵשׁ לוֹ כֹּחַ לַעֲשׂוֹת גְּדָרִים וּלְהַנְהִיג אֶת הָעוֹלָם כְּפִי אוֹתָן הַדּוֹרוֹת. וַאֲנִי אוֹמֵר עַתָּה שֶׁטּוֹב לַעֲבוֹדַת הַבּוֹרֵא יִתְבָּרַךְ שֶׁלֹּא לִהְיוֹת מְלַמֵּד.
 
 
-The Rebbe replied, “I do not know if the Baal Shem Tov ever really said that. Even if he did say it, it no longer applies. The tzaddik of each generation has the power to erect boundaries and direct the community. I say that the best way to serve God today is by not becoming a teacher.”³⁴³ #465, #591; *Alim LeTerufah* #163. Cf. *Sanhedrin* 104b; *Likutey Moharan* I, 37:6.
+The Rebbe replied, “I do not know if the Baal Shem Tov ever really said that. Even if he did say it, it no longer applies. The tzaddik of each generation has the power to erect boundaries and direct the community. I say that the best way to serve God today is by not becoming a teacher.”³⁴³
 
 footnotes:
-³⁴³ See Tzaddik
+³⁴³ See Tzaddik #465, #591; Alim LeTerufah #163. Cf. Sanhedrin 104b; Likutey Moharan I, 37:6.
 
 
 ###### Sichot HaRan 240:3
@@ -18538,10 +18538,10 @@ The Rebbe was particularly opposed to those who accepted posts as teachers in ci
 אָמַר: עִנְיַן עַיִן הָרָע הוּא: כִּי יֵשׁ כֹּחַ מַמָּשׁ בְּהָרְאִיָּה.
 
 
-The Rebbe spoke of the concept of the evil eye:³⁴⁴ 2b; *Eruvin* 64b; *Rashi* ad loc., “*Ba'al*"; *Pesachim* 26b, 50b; *Bava Metzia* 30a; *Zohar* III, 211b. Also see *Avot* 2:11, 5:19. There is power in a glance. It can reach another and harm him.
+The Rebbe spoke of the concept of the evil eye:³⁴⁴ There is power in a glance. It can reach another and harm him.
 
 footnotes:
-³⁴⁴ See Bava Batra
+³⁴⁴ See Bava Batra 2b; Eruvin 64b; Rashi ad loc., “Ba'al"; Pesachim 26b, 50b; Bava Metzia 30a; Zohar III, 211b. Also see Avot 2:11, 5:19.
 
 
 ###### Sichot HaRan 242:2
@@ -18585,10 +18585,10 @@ The specific remedy for an evil eye is to smoke the fin of a fish.
 וְסִימָן סְנַפִּיר בְּגִימַטְרִיָּא רַע עַיִן. וּבְיוֹתֵר מְסֻגָּל סְנַפִּיר שֶׁל מִן דָּגִים שֶׁקּוֹרִין אוֹתוֹ שְׁלְעַיֶין. לָשׁוֹן נוֹפֵל עַל לָשׁוֹן, שֶׁל עַיִן.
 
 
-The Hebrew word for fin is *SNaPIR*. Turn the letters into numbers and the *gematria* gives you *RA AYiN* – the evil eye.³⁴⁵ is spelled *Samekh* (60), *Nun* (50), *Pei* (80), *Yod* (10), *Resh* (200), which has the numerical value of 400. *RA AYiN* is spelled *Resh* (200), *Ayin* (70), *Ayin* (70), *Yod* (10), *Nun* (50), which also has the numerical value of 400. Especially good for this is a fish called the *Shelein*. *Shelein* sounds like *Shel Ayin* ("of the eye"), and the similarity of pronunciation indicates a deeper relationship.
+The Hebrew word for fin is *SNaPIR*. Turn the letters into numbers and the *gematria* gives you *RA AYiN* – the evil eye.³⁴⁵ Especially good for this is a fish called the *Shelein*. *Shelein* sounds like *Shel Ayin* ("of the eye"), and the similarity of pronunciation indicates a deeper relationship.
 
 footnotes:
-³⁴⁵ SNaPIR
+³⁴⁵ SNaPIR is spelled Samekh (60), Nun (50), Pei (80), Yod (10), Resh (200), which has the numerical value of 400. RA AYiN is spelled Resh (200), Ayin (70), Ayin (70), Yod (10), Nun (50), which also has the numerical value of 400.
 
 
 ###### Sichot HaRan 242:6
@@ -18787,10 +18787,10 @@ If you have a desire for the truth and a heart to understand, you can literally 
 וְעַל כֵּן הַתּוֹרָה הַקְּדוֹשָׁה הִיא עֵדוּת נֶאֱמָנָה עָלָיו יִתְבָּרַךְ, כְּמוֹ שֶׁכָּתוּב (תְּהִלִּים יט): "עֵדוּת ה' נֶאֱמָנָה", (וְעַיֵּן מִזֶּה בְּסֵפֶר "לִקּוּטֵי הֲלָכוֹת" בְּהִלְכוֹת עֵדוּת הֲלָכָה ה' וּבְהִלְכוֹת פֶּסַח הֲלָכָה ט').
 
 
-It is written, “God’s witness is faithful” (Psalms 19:8). The holy Torah is a faithful witness of God. This is discussed at length in my work, *Likutey Halakhot*.³⁴⁷, *Edut*5:10; ibid., *Pesach* 9:7 f. This last lesson is dated 1839.
+It is written, “God’s witness is faithful” (Psalms 19:8). The holy Torah is a faithful witness of God. This is discussed at length in my work, *Likutey Halakhot*.³⁴⁷
 
 footnotes:
-³⁴⁷ Likutey Halakhot
+³⁴⁷ Likutey Halakhot, Edut 5:10; ibid., Pesach 9:7 f. This last lesson is dated 1839.
 
 
 
@@ -19105,10 +19105,10 @@ I heard the Rebbe say, “Why worry about livelihood? The only thing to worry ab
 בִּימֵי אֱלוּל וַעֲשֶׂרֶת יְמֵי תְּשׁוּבָה וְיָמִים נוֹרָאִים עַד הוֹשַׁעְנָא רַבָּא, צִוָּה לְכַמָּה אֲנָשִׁים לוֹמַר אָז כָּל סִפְרֵי תַּנַ"ךְ מִתְּחִלָּתָם וְעַד סוֹפָם.
 
 
-The Rebbe told a number of people to read through the entire Bible during the days of Elul, the Ten Days of Repentance and the Days of Awe until *Hoshana Rabbah*.³⁴⁸ is the last of the intermediate days of Sukkot, the final day of judgment (*Yerushalmi*, *Rosh HaShanah* 4:8; *Zohar* II, 142a; ibid., III, 32a; *Rokeach* 221a; *Ramban* on Numbers 14:9; *Sefer Chasidim* 453.
+The Rebbe told a number of people to read through the entire Bible during the days of Elul, the Ten Days of Repentance and the Days of Awe until *Hoshana Rabbah*.³⁴⁸
 
 footnotes:
-³⁴⁸ Hoshana Rabbah
+³⁴⁸ Hoshana Rabbah is the last of the intermediate days of Sukkot, the final day of judgment (Yerushalmi, Rosh HaShanah 4:8; Zohar II, 142a; ibid., III, 32a; Rokeach 221a; Ramban on Numbers 14:9; Sefer Chasidim 453.
 
 
 ###### Sichot HaRan 251:2
@@ -19299,10 +19299,10 @@ Fortunate is the person who is worthy of God’s complete counsel. He will then 
 שִׁבַּח אֶת אַקְדָּמוּת (פיוט לשבועות) מְאֹד מְאֹד.
 
 
-The Rebbe highly praised the *piyut* of *Akdamut*, which is chanted before the Torah reading on Shavuot.³⁴⁹ ("In Introduction to the Words"), written by Rabbi Meir ben Yitzchak of Worms, Germany, in the eleventh century.
+The Rebbe highly praised the *piyut* of *Akdamut*, which is chanted before the Torah reading on Shavuot.³⁴⁹
 
 footnotes:
-³⁴⁹ Akdamut Milin
+³⁴⁹ Akdamut Milin ("In Introduction to the Words"), written by Rabbi Meir ben Yitzchak of Worms, Germany, in the eleventh century.
 
 
 ###### Sichot HaRan 256:2
@@ -19346,10 +19346,10 @@ He then said, “*Akdamut* is a song of *cheshek* – of love and devotion.” [
 כָּל זֶה סִפֵּר בְּשָׁבוּעוֹת אַחַר תְּפִלַּת שַׁחֲרִית בַּבֹּקֶר הַשְׁכֵּם כַּנָּהוּג בְּשָׁבוּעוֹת, וְהָיָה יוֹשֵׁב אֵצֶל הַסְּעֻדָּה שֶׁל מַאַכְלֵי חָלָב. וּכְבָר הִתְפַּלְּלוּ בְּבֵית הַכְּנֶסֶת פַּעַם שֵׁנִי, וְזִמֵּר הַחַזָּן אַקְדָּמוּת, וְאָז דִּבֵּר עִמָּנוּ מִמַּעֲלַת הַשִּׁיר הַקָּדוֹשׁ הַזֶּה וְהִפְלִיג בְּמַעֲלָתוֹ מְאֹד.
 
 
-The Rebbe spoke of this on Shavuot during the dairy meal.³⁵⁰ 494:3 in *Hagah*). He had prayed early with his group, as was his custom, and had begun his meal while the second service was in progress. When he heard the *chazan* chant the *Akdamut*, the Rebbe spoke of the high level of this holy song.
+The Rebbe spoke of this on Shavuot during the dairy meal.³⁵⁰ He had prayed early with his group, as was his custom, and had begun his meal while the second service was in progress. When he heard the *chazan* chant the *Akdamut*, the Rebbe spoke of the high level of this holy song.
 
 footnotes:
-³⁵⁰ It is customary to eat a dairy meal on Shavuot morning, before the noon dinner (Orach Chaim
+³⁵⁰ It is customary to eat a dairy meal on Shavuot morning, before the noon dinner (Orach Chaim 494:3 in Hagah).
 
 
 
@@ -19529,10 +19529,10 @@ Even though you cannot actually complete an observance, the yearning and longing
 (מַה שֶּׁמָּצָאתִי מִכְּתַב יַד אִישׁ וְלֹא נִכְתַּב כְּסֵדֶר וּכְתִקּוּנוֹ, וּמַה שֶּׁהוֹצֵאתִי מִשָּׁם הֶעְתַּקְתִּי. וְזֶהוּ): וַיֵּשֶׁב יַעֲקֹב בְּאֶרֶץ מְגוּרֵי אָבִיו בְּאֶרֶץ כְּנָעַן. אֵלֶּה תּוֹלְדוֹת יַעֲקֹב יוֹסֵף (בְּרֵאשִׁית לז).
 
 
-The following was found in one of our manuscripts. It was written by one of our group and is neither in order nor well-edited. This is what could be gathered from it:³⁵¹ was read during the week of Chanukah. This is a rather rare occurrence, and happened only five times during the Rebbe's career – in 5554/1793, 5561/1800, 5564/1803, 5567/1806 and 5568/1808. In the latter three years, Chanukah contained two Shabbats, the first being *VaYeshev* and the second, *Miketz*. In 5564 and 5567, respectively, Lessons #14 and #30 in *Likutey Moharan* I were delivered – in both cases on the second Shabbat, namely that of *Miketz* (see end of Lesson #30 where *Miketz* is mentioned). Lesson #14 was also delivered on the Shabbat of *Miketz*, as discussed earlier in note 316. (Additional evidence that the second Shabbat was always kept can be derived from *Alim LeTerufah* #32, where we find that Reb Noson also kept the second Shabbat in 5591/1830, another year which had two Shabbats fall during Chanukah.) The year 5568 found the Rebbe in Lemberg during Chanukah, and there is no record of his having given any lesson at all. In the years 5554 and 5561, however, *VaYeshev* was the *only* Shabbat to fall during Chanukah. Therefore, this lesson was most probably said in one of these years, either in Medvedevka or Zlatipolia. This might explain why this lesson was discovered only after the Rebbe's passing, and why Reb Noson never edited it under his supervision. It is written, “Jacob dwelt in the land of his father’s sojournings, in the Land of Canaan. These are Jacob’s offspring: Joseph …” (Genesis 37:1-2).
+The following was found in one of our manuscripts. It was written by one of our group and is neither in order nor well-edited. This is what could be gathered from it:³⁵¹ It is written, “Jacob dwelt in the land of his father’s sojournings, in the Land of Canaan. These are Jacob’s offspring: Joseph …” (Genesis 37:1-2).
 
 footnotes:
-³⁵¹ From the context, it appears that this lesson was delivered on a Shabbat when VaYeshev
+³⁵¹ From the context, it appears that this lesson was delivered on a Shabbat when VaYeshev was read during the week of Chanukah. This is a rather rare occurrence, and happened only five times during the Rebbe's career – in 5554/1793, 5561/1800, 5564/1803, 5567/1806 and 5568/1808. In the latter three years, Chanukah contained two Shabbats, the first being VaYeshev and the second, Miketz. In 5564 and 5567, respectively, Lessons #14 and #30 in Likutey Moharan I were delivered – in both cases on the second Shabbat, namely that of Miketz (see end of Lesson #30 where Miketz is mentioned). Lesson #14 was also delivered on the Shabbat of Miketz, as discussed earlier in note 316. (Additional evidence that the second Shabbat was always kept can be derived from Alim LeTerufah #32, where we find that Reb Noson also kept the second Shabbat in 5591/1830, another year which had two Shabbats fall during Chanukah.) The year 5568 found the Rebbe in Lemberg during Chanukah, and there is no record of his having given any lesson at all. In the years 5554 and 5561, however, VaYeshev was the only Shabbat to fall during Chanukah. Therefore, this lesson was most probably said in one of these years, either in Medvedevka or Zlatipolia. This might explain why this lesson was discovered only after the Rebbe's passing, and why Reb Noson never edited it under his supervision.
 
 
 ###### Sichot HaRan 261:2
@@ -19587,10 +19587,10 @@ Faith is the foundation and root of all Torah and devotion.
 וְצָרִיךְ שֶׁיִּהְיֶה הָאֱמוּנָה בְּרוּרָה וְזַכָּה בְּלִי שׁוּם עִרְבּוּב. שֶׁלֹּא תִּהְיֶה בִּבְחִינַת עֶרֶב. וֶאֱמוּנָה הִוא צִנּוֹר כָּל הַהַשְׁפָּעוֹת וְכָל הַבְּרָכוֹת כְּמוֹ שֶׁכָּתוּב (מִשְׁלֵי כח): "אִישׁ אֱמוּנוֹת רַב בְּרָכוֹת".
 
 
-Faith must be clear and pure, without admixture (*EiRuV*). It must not be in the category of evening (*EReV*).³⁵²” #106, that faith is called light. It is written, “A man of faith abounds in blessings” (Proverbs 28:20). Faith is the channel for every benefit and blessing.
+Faith must be clear and pure, without admixture (*EiRuV*). It must not be in the category of evening (*EReV*).³⁵² It is written, “A man of faith abounds in blessings” (Proverbs 28:20). Faith is the channel for every benefit and blessing.
 
 footnotes:
-³⁵² Faith is an aspect of morning (cf. Lamentations 3:23). See “His Wisdom
+³⁵² Faith is an aspect of morning (cf. Lamentations 3:23). See “His Wisdom” #106, that faith is called light.
 
 
 ###### Sichot HaRan 261:7
@@ -19667,11 +19667,11 @@ Shabbat is an eye. Through it, you can see your own lowliness and God’s loftin
 כִּי שִׁין שֶׁל שַׁבָּת הִוא: תְּלַת גְּוָנִין דְּעֵינָא. וּבֵית הִוא: בְּחִינַת בַּת עַיִן. וְעַל יְדֵי זֶה זוֹכִין לִרְאוֹת שִׁפְלוּתוֹ. עַיֵּן בְּמָקוֹם אַחֵר שָׁם מְבֹאָר יוֹתֵר מִזֶּה (לִקּוּטֵּי מוֹהֲרַ"ן חֵלֶק רִאשׁוֹן ע"ט).
 
 
-*ShaBbaT* is *Shin BaT*. The Hebrew letter *Shin* has three heads – the three colors of the eye.³⁵³ #70, 128a; *Likutey Moharan* II, 67. Also see *Tikkuney Zohar* #4, 18b; ibid., 37, 78a; *Likutey Moharan* I, 13:4, 38:7, 59:6. *BaT* means daughter – the *BaT ayin* (pupil of the eye).³⁵⁴, *Rashi*, *Rashbam*on Deuteronomy 32:10; *Rashi*, *Metzudot* on Psalms 17:8. Through the eye of Shabbat, you can see your own lowliness (*Likutey Moharan* I, 79).
+*ShaBbaT* is *Shin BaT*. The Hebrew letter *Shin* has three heads – the three colors of the eye.³⁵³ *BaT* means daughter – the *BaT ayin* (pupil of the eye).³⁵⁴ Through the eye of Shabbat, you can see your own lowliness (*Likutey Moharan* I, 79).
 
 footnotes:
-³⁵³ Tikkuney Zohar
-³⁵⁴ Cf. Zechariah 2:12; Targum
+³⁵³ Tikkuney Zohar #70, 128a; Likutey Moharan II, 67. Also see Tikkuney Zohar #4, 18b; ibid., 37, 78a; Likutey Moharan I, 13:4, 38:7, 59:6.
+³⁵⁴ Cf. Zechariah 2:12; Targum, Rashi, Rashbam on Deuteronomy 32:10; Rashi, Metzudot on Psalms 17:8.
 
 
 ###### Sichot HaRan 261:14
@@ -19715,10 +19715,10 @@ Keeping Shabbat annihilates the idolatry of skepticism and makes one worthy of t
 וְעַל יְדֵי פְּגַם אֱמוּנָה דְּהַיְנוּ כְּפִירוֹת – עֲבוֹדָה זָרָה, עַל יְדֵי זֶה דִּינָא שַׁרְיָא ח"ו. כִּי 'כָּל זְמַן שֶׁיֵּשׁ עֲבוֹדָה זָרָה בָּעוֹלָם חֲרוֹן אַף בָּעוֹלָם'.
 
 
-Idolatrous skepticism is a blemish of faith, causing harsh decrees to descend upon the world. For when idolatry exists in the world, there is anger in the world.³⁵⁵ 96; *Rashi* on Deuteronomy 13:18; *Likutey Moharan* I, 18:2. Cf. *Sanhedrin* 111b.
+Idolatrous skepticism is a blemish of faith, causing harsh decrees to descend upon the world. For when idolatry exists in the world, there is anger in the world.³⁵⁵
 
 footnotes:
-³⁵⁵ Sifri
+³⁵⁵ Sifri 96; Rashi on Deuteronomy 13:18; Likutey Moharan I, 18:2. Cf. Sanhedrin 111b.
 
 
 ###### Sichot HaRan 261:18
@@ -19905,10 +19905,10 @@ This is the Chanukah lamp.
 כִּי שֶׁמֶן הוּא בְּחִינַת חָכְמָה, בְּחִינַת עֵינַיִם כְּמוֹ שֶׁכָּתוּב (בְּרֵאשִׁית ג): "וַתִּפָּקַחְנָה עֵינֵי שְׁנֵיהֶם", וּפֵרֵשׁ רַשִׁ"י: עַל שֵׁם הַחָכְמָה נֶאֱמַר.
 
 
-Oil is wisdom.³⁵⁶ 57a; *Bava Batra* 25a; *Likutey Moharan* I, 177. It is written, “The eyes of both of them were opened, and they knew” (Genesis 3:7). *Rashi* explains that the opening of the eyes is wisdom. Wisdom is in the eyes.
+Oil is wisdom.³⁵⁶ It is written, “The eyes of both of them were opened, and they knew” (Genesis 3:7). *Rashi* explains that the opening of the eyes is wisdom. Wisdom is in the eyes.
 
 footnotes:
-³⁵⁶ Berakhot
+³⁵⁶ Berakhot 57a; Bava Batra 25a; Likutey Moharan I, 177.
 
 
 ###### Sichot HaRan 261:35
@@ -20052,11 +20052,11 @@ The Talmud teaches, “Honor your wife, that you may have wealth” (*Bava Metzi
 הִזְהִיר מְאֹד לִבְלִי לֶאֱכֹל בְּצָלִים חַיִּים כְּלָל. אֲפִלּוּ עִם שֶׁמֶן אוֹ שׁוּמָן וַאֲפִלּוּ עַל יְדֵי תַּעֲרוֹבוֹת כְּגוֹן עַל יְדֵי בֵּיצִים וְכַיּוֹצֵא, וַאֲפִלּוּ בְּשַׁבָּת.
 
 
-The Rebbe warned us very strongly not to eat raw onions.³⁵⁷ 29a; *Tosafot* ad loc. 29b, “*Mipnei*"; *Ta'anit* 30a, “*Erev*"; *Yad Chazakah*, *Dei'ot*4:9. It made no difference whether they were mixed with oil, fat or eggs, even for Shabbat.³⁵⁸, quoted in *Ta'amey HaMinhagim* #367, p. 169.
+The Rebbe warned us very strongly not to eat raw onions.³⁵⁷ It made no difference whether they were mixed with oil, fat or eggs, even for Shabbat.³⁵⁸
 
 footnotes:
-³⁵⁷ Cf. Eruvin
-³⁵⁸ Many people had a custom of eating chopped eggs and onions on Shabbat. This custom is mentioned in Geulat Yisrael
+³⁵⁷ Cf. Eruvin 29a; Tosafot ad loc. 29b, “Mipnei"; Ta'anit 30a, “Erev"; Yad Chazakah, Dei'ot 4:9.
+³⁵⁸ Many people had a custom of eating chopped eggs and onions on Shabbat. This custom is mentioned in Geulat Yisrael, quoted in Ta'amey HaMinhagim #367, p. 169.
 
 
 ###### Sichot HaRan 265:2
@@ -20294,10 +20294,10 @@ footnotes:
 כְּשֶׁאוֹמְרִים "וְכֻלְּהוֹן מִתְעַטְּרִין בְּנִשְׁמָתִין חַדְתִּין" רָאוּי לְהִתְעוֹרֵר מְאֹד בְּשִׂמְחָה גְּדוֹלָה וְהִתְלַהֲבוּת גָּדוֹל.
 
 
-“When you say *KeGavna*³⁶⁰ II, 135a). This is also in the Chassidic rite. before the Shabbat evening *Ma'ariv*, you should be aroused with great joy and emotion when you recite the words, ‘And all of them are crowned in new souls.’”
+“When you say *KeGavna*³⁶⁰ before the Shabbat evening *Ma'ariv*, you should be aroused with great joy and emotion when you recite the words, ‘And all of them are crowned in new souls.’”
 
 footnotes:
-³⁶⁰ "In the Manner” (Zohar
+³⁶⁰ "In the Manner” (Zohar II, 135a). This is also in the Chassidic rite.
 
 
 
@@ -20449,10 +20449,10 @@ The Rebbe said, “It is good to make a habit of inspiring yourself with a melod
 וּכְבָר מְבֹאָר בְּדִבְרֵי רַבֵּנוּ ז"ל, כַּמָּה תּוֹרוֹת גְּבוֹהוֹת מֵעִנְיַן נִגּוּן.
 
 
-The Rebbe’s works contain towering lessons speaking of song.³⁶¹ I, 3, 8:9, 38:4, 42, 49:7, 282; ibid., II, 8:1, 31, 92.
+The Rebbe’s works contain towering lessons speaking of song.³⁶¹
 
 footnotes:
-³⁶¹ Likutey Moharan
+³⁶¹ Likutey Moharan I, 3, 8:9, 38:4, 42, 49:7, 282; ibid., II, 8:1, 31, 92.
 
 
 ###### Sichot HaRan 273:5
@@ -20651,10 +20651,10 @@ The Rebbe then raised himself and lifted his hands over his head. He repeated th
 אָמַר: שֶׁמֵּעוֹלָם לֹא שָׁתָה אֲפִלּוּ מַיִם קֹדֶם הַתְּפִלָּה, וְהִקְפִּיד מְאֹד עַל אֵלּוּ הַשּׁוֹתִין קַאוֶוע [קפה] וְכַיּוֹצֵא בָּזֶה קֹדֶם הַתְּפִלָּה.
 
 
-The Rebbe said that he never as much as drank water before his morning prayers. He was greatly opposed to those who drank coffee and other beverages before praying.³⁶² II, 215b; ibid., III, 141b; *Orach Chaim* 89:3-4; *Be'er Hetiv* 89:11.
+The Rebbe said that he never as much as drank water before his morning prayers. He was greatly opposed to those who drank coffee and other beverages before praying.³⁶²
 
 footnotes:
-³⁶² Cf. Zohar
+³⁶² Cf. Zohar II, 215b; ibid., III, 141b; Orach Chaim 89:3-4; Be'er Hetiv 89:11.
 
 
 
@@ -20701,10 +20701,10 @@ The lessons revealed during his lifetime comprised the *chaburah kadma'ah,* the 
 אַחַר כָּךְ מָצָאתִי עִנְיַן זֶה בְּאֵיזֶה סֵפֶר.
 
 
-Later, we found a similar concept in another work.³⁶³ on *Tikkuney Zohar* #7, “*BeAgada*” (7b) (Jerusalem, 5723).
+Later, we found a similar concept in another work.³⁶³
 
 footnotes:
-³⁶³ Kisey Melekh
+³⁶³ Kisey Melekh on Tikkuney Zohar #7, “BeAgada” (7b) (Jerusalem, 5723).
 
 
 
@@ -20776,10 +20776,10 @@ You have nullified yourself completely before God (see *Zimrat HaAretz* #64).
 שָׁמַעְתִּי בִּשְׁמוֹ שֶׁאָמַר לְעִנְיַן מַה שֶּׁהַצַּדִּיקִים הֵם נָעִים וְנָדִים בַּדֶּרֶךְ, אָמַר: שֶׁיֵּשׁ נְשָׁמוֹת נִדָּחוֹת שֶׁאֵינָם יְכוֹלִים לְהִתְעַלּוֹת כִּי אִם עַל יְדֵי מַה שֶּׁהַצַּדִּיק נָע וָנָד.
 
 
-The Rebbe spoke about tzaddikim who always wander and move about. He said, “There are outcast souls that cannot be elevated except through the wandering of a tzaddik.³⁶⁴” #195; *Tzaddik* #48. Cf. ibid., #87, #94; *Yemey Moharnat* #49.
+The Rebbe spoke about tzaddikim who always wander and move about. He said, “There are outcast souls that cannot be elevated except through the wandering of a tzaddik.³⁶⁴
 
 footnotes:
-³⁶⁴ See “His Wisdom
+³⁶⁴ See “His Wisdom” #195; Tzaddik #48. Cf. ibid., #87, #94; Yemey Moharnat #49.
 
 
 ###### Sichot HaRan 280:2
@@ -20804,10 +20804,10 @@ footnotes:
 הָיָה מַזְהִיר מְאֹד שֶׁיִּשְׁמֹר הָאָדָם אֶת מָמוֹנוֹ בִּשְׁמִירָה גְּדוֹלָה וּמְעֻלָּה מְאֹד, וְהָיָה מַקְפִּיד מְאֹד עַל זֶה.
 
 
-The Rebbe strongly cautioned us to safeguard our money. He was very particular that we should take good care of our possessions.³⁶⁵, *Aveidah*3:10; ibid., *Pikadon* 3:2; ibid., *Umnin* 2:2; “*His Wisdom*” #193. He was very opposed to being careless and strongly ridiculed the *schlimazelnick* (hapless individual).
+The Rebbe strongly cautioned us to safeguard our money. He was very particular that we should take good care of our possessions.³⁶⁵ He was very opposed to being careless and strongly ridiculed the *schlimazelnick* (hapless individual).
 
 footnotes:
-³⁶⁵ Likutey Halakhot
+³⁶⁵ Likutey Halakhot, Aveidah 3:10; ibid., Pikadon 3:2; ibid., Umnin 2:2; “His Wisdom” #193.
 
 
 ###### Sichot HaRan 281:2
@@ -21144,10 +21144,10 @@ Place these words well on your heart. Bring them into the depths of your being. 
 אָמַר: מַה יֵּשׁ לְהָאָדָם לַעֲשׂוֹת בְּזֶה הָעוֹלָם?, אֵין צָרִיךְ כִּי אִם לְהִתְפַּלֵּל וְלִלְמֹד וּלְהִתְפַּלֵּל. מֶע בַּאדַארְף מֶער נִיט נָאר דַּאִווינֶין אִין לֶערְנֶין אִין דַּאִווינֶין.
 
 
-The Rebbe said, “What does a person have to do in this world? *Me bedarf mer nit nar davenin uhn lehrnen uhn davenin* – All that is needed is to pray and study and pray.”³⁶⁶ #1. This was said in connection with the lesson in *Likutey Moharan* I, 1.
+The Rebbe said, “What does a person have to do in this world? *Me bedarf mer nit nar davenin uhn lehrnen uhn davenin* – All that is needed is to pray and study and pray.”³⁶⁶
 
 footnotes:
-³⁶⁶ See Tovot Zikhronot
+³⁶⁶ See Tovot Zikhronot #1. This was said in connection with the lesson in Likutey Moharan I, 1.
 
 
 ###### Sichot HaRan 287:2
@@ -21305,10 +21305,10 @@ In every generation, new diseases come into existence. This is a result of the i
 סִפְּרוּ לִי שִׂיחָתוֹ הַקְּדוֹשָׁה שֶׁחָסִיד אֶחָד בָּא לְפָנָיו שֶׁהָיָה חָשׁוּב קְצָת, וּכְבָר הָיָה בָּא בַּיָּמִים קְצָת, וְהָיָה לוֹ יְדִיעָה בְּכִתְבֵי הָאֲרִ"י ז"ל, וְרָצָה לְהִתְקָרֵב לְרַבֵּנוּ ז"ל. וְהִתְחִיל לְדַבֵּר עִם רַבֵּנוּ ז"ל, כְּדֶרֶךְ הַחֲסִידִים הַחֲשׁוּבִים. וְאָמַר לְרַבֵּנוּ ז"ל: יוֹרֵנוּ רַבֵּנוּ דֶּרֶךְ לַעֲבוֹדַת הַבּוֹרֵא יִתְבָּרַךְ!.
 
 
-A somewhat notable chassid³⁶⁷, p. 36, #23). He headed a large group of chassidim in Dashev, and when Rabbi Dov of Tcherin told him about the Rebbe, he came with his entire following (*Nevey Tzaddikim*, p. 24). Rebbe Nachman received a blessing from him before his pilgrimage to Israel (*Tzaddik* #32). See note 389. came to see the Rebbe. He was an older man and was knowledgeable in the writings of the holy Ari. Wanting to attach himself to the Rebbe, he began to speak in the manner of important chassidim, saying, “ Would the Rebbe teach us the path to serve God.”
+A somewhat notable chassid³⁶⁷ came to see the Rebbe. He was an older man and was knowledgeable in the writings of the holy Ari. Wanting to attach himself to the Rebbe, he began to speak in the manner of important chassidim, saying, “ Would the Rebbe teach us the path to serve God.”
 
 footnotes:
-³⁶⁷ This individual was R' Yudel, who then became a lifelong follower of the Rebbe (Kokhavey Or
+³⁶⁷ This individual was R' Yudel, who then became a lifelong follower of the Rebbe (Kokhavey Or, p. 36, #23). He headed a large group of chassidim in Dashev, and when Rabbi Dov of Tcherin told him about the Rebbe, he came with his entire following (Nevey Tzaddikim, p. 24). Rebbe Nachman received a blessing from him before his pilgrimage to Israel (Tzaddik #32). See note 389.
 
 
 ###### Sichot HaRan 292:2
@@ -21355,10 +21355,10 @@ The Rebbe once spoke to one of his followers about praying with devotion.
 וְאָמַר לוֹ: שֶׁכְּמוֹ שֶׁהַקּוֹל מְעוֹרֵר הַכַּוָּנָה, כֵּן לְהֵפֶךְ, הַכַּוָּנָה מְעוֹרֵר הַקּוֹל.
 
 
-He said, “Voice arouses feeling.³⁶⁸, quoted in *Kitzur Shulchan Arukh* 6:1. The opposite is also true, for feeling can also arouse the voice.
+He said, “Voice arouses feeling.³⁶⁸ The opposite is also true, for feeling can also arouse the voice.
 
 footnotes:
-³⁶⁸ Shelah
+³⁶⁸ Shelah, quoted in Kitzur Shulchan Arukh 6:1.
 
 
 ###### Sichot HaRan 293:3
@@ -21588,10 +21588,10 @@ The Rebbe very much wanted us to be joyous all year round, particularly on Simch
 פַּעַם אַחַת אָמַר לִי: כָּל מַה שֶּׁאַתָּה רוֹאֶה בָּעוֹלָם, כָּל מַה שֶּׁנִּמְצָא בָּעוֹלָם, הַכֹּל בִּשְׁבִיל הַבְּחִירָה וְהַנִּסָּיוֹן.
 
 
-The Rebbe once told me, “Everything you see in the world — everything that exists — is all for the sake of free will, in order to test people.”³⁶⁹ 1:2:4; *Pischey Chokhmah VeDa'at*#3.
+The Rebbe once told me, “Everything you see in the world — everything that exists — is all for the sake of free will, in order to test people.”³⁶⁹
 
 footnotes:
-³⁶⁹ See note 437. Also see Rabbi Moshe Chaim Luzzato, Derekh HaShem
+³⁶⁹ See note 437. Also see Rabbi Moshe Chaim Luzzato, Derekh HaShem 1:2:4; Pischey Chokhmah VeDa'at #3.
 
 
 
@@ -21605,10 +21605,10 @@ footnotes:
 שָׁמַעְתִּי בִּשְׁמוֹ שֶׁאָמַר: שֶׁעִקָּר עֲבוֹדַת אִישׁ הַיִּשְׂרְאֵלִי הוּא בַּחֹרֶף, לָקוּם בַּחֲצוֹת לַיְלָה. וּבַקַּיִץ בְּעֵת שֶׁהַלַּיְלָה קָצָר מְאֹד (שֶׁאָז אֵין עוֹמְדִין בַּחֲצוֹת (בְּחוּץ לָאָרֶץ, כַּמְבֹאָר בְּמָקוֹם אַחֵר) אָז יִזָּהֵר לַעֲמֹד בַּבֹּקֶר הַשְׁכֵּם כַּעֲלוֹת הַשַּׁחַר.
 
 
-I heard in the Rebbe’s name: A Jew’s main devotion in the winter is to wake up at midnight [and say *Tikkun Chatzot*, the midnight service (cf. *Magen Avraham* 1:4)]. In the summer, when the nights are very short [and so awakening at midnight is not practiced in the Diaspora³⁷⁰ I, 149; *Likutey Halakhot*, *Rosh HaShanah* 3:7; *She'arit Yisrael* 125.], one should still be careful to wake up early, at the crack of dawn.
+I heard in the Rebbe’s name: A Jew’s main devotion in the winter is to wake up at midnight [and say *Tikkun Chatzot*, the midnight service (cf. *Magen Avraham* 1:4)]. In the summer, when the nights are very short [and so awakening at midnight is not practiced in the Diaspora³⁷⁰], one should still be careful to wake up early, at the crack of dawn.
 
 footnotes:
-³⁷⁰ See Likutey Moharan
+³⁷⁰ See Likutey Moharan I, 149; Likutey Halakhot, Rosh HaShanah 3:7; She'arit Yisrael 125.
 
 
 
@@ -21669,10 +21669,10 @@ He said, “One who occupies himself with lewd thoughts is a fool. Even the most
 (וּכְבָר מְבֹאָר שֶׁהַמַּחֲשָׁבָה בְּיַד הָאָדָם לְהַטּוֹתָה כִּרְצוֹנוֹ וְכוּ'. עַיֵּן בַּסְּפָרִים הַנִּדְפָּסִים בְּכַמָּה מְקוֹמוֹת מִזֶּה וְיֶעֱרַב לְךָ לָעַד אִם תִּרְצֶה לְקַבְּלָם בֶּאֱמֶת).
 
 
-We have spoken of the fact that every person can control his thoughts and direct them as he wishes. This is discussed in numerous places in our printed works.³⁷¹ II, 50; *Tzaddik*#170; *Likutey Halakhot*, *Bet HaKnesset* 5:24; ibid., *Minchah* 7:10; ibid., *Shiluach HaKen* 4:2; *Alim LeTerufah* #6, #15, #117, #260, #295. Accept this advice and you will be worthy of eternal pleasure.
+We have spoken of the fact that every person can control his thoughts and direct them as he wishes. This is discussed in numerous places in our printed works.³⁷¹ Accept this advice and you will be worthy of eternal pleasure.
 
 footnotes:
-³⁷¹ Likutey Moharan
+³⁷¹ Likutey Moharan II, 50; Tzaddik #170; Likutey Halakhot, Bet HaKnesset 5:24; ibid., Minchah 7:10; ibid., Shiluach HaKen 4:2; Alim LeTerufah #6, #15, #117, #260, #295.
 
 
 
@@ -21719,10 +21719,10 @@ The Rebbe said, “People are so bound up with their bodily desires, and tied to
 וְכַמְבֹאָר מִזֶּה בְּסֵפֶר הא"ב: אַל תִּכְנֹס עִם פִּתּוּיֶיךָ בְּטוֹעֵן וְנִטְעָן וְכוּ'.
 
 
-This is explained in *Sefer HaMidot*: “Do not enter into litigation with your tempter. Thinking about something for any length of time, even of its avoidance, strengthens desire and turns one’s will towards it.”³⁷², Adultery and Immoral Behavior, A:10.
+This is explained in *Sefer HaMidot*: “Do not enter into litigation with your tempter. Thinking about something for any length of time, even of its avoidance, strengthens desire and turns one’s will towards it.”³⁷²
 
 footnotes:
-³⁷² The Aleph-Bet Book
+³⁷² The Aleph-Bet Book, Adultery and Immoral Behavior, A:10.
 
 
 
@@ -21772,10 +21772,10 @@ This explains the Rebbe’s statement and is wonderful advice to he who understa
 שַׁיָּךְ לְהָא"ב הֶחָדָשׁ אוֹת ד' דַּעַת סִימָן א' הַמַּתְחִיל: דַּע כִּי לְכָל הָעוֹלָמוֹת וּלְכָל נִבְרָא יֵשׁ קוֹמָה מְיֻחֶדֶת וְכוּ', לְמָשָׁל מִין הָאַרְיֵה וְכוּ'. וְהַהֶבְדֵּלִים כֻּלָּם הֵם רְמוּזִים בִּתְמוּנַת הָאוֹתִיּוֹת וּבְצֵרוּפֵיהֶם. וְהַזּוֹכֶה לְהָבִין אֶת הַתּוֹרָה וְכוּ'.
 
 
-In the second part of *Sefer HaMidot,* in the category of *Da'at* (Knowledge), it is written: “Every universe and everything created has its own particular form, … for example, the lion … and the differences between created beings are alluded to in the forms of the letters and their combinations. One who is worthy of understanding the Torah ….”³⁷³, True Knowledge B:1. See *Likutey Halakhot*, *Milah*5:24; ibid., *Behemah Tehorah* 4:23; *Alim LeTerufah* #205; *Sichot VeSipurim*, p. 84, #12.
+In the second part of *Sefer HaMidot,* in the category of *Da'at* (Knowledge), it is written: “Every universe and everything created has its own particular form, … for example, the lion … and the differences between created beings are alluded to in the forms of the letters and their combinations. One who is worthy of understanding the Torah ….”³⁷³
 
 footnotes:
-³⁷³ Ibid.
+³⁷³ Ibid., True Knowledge B:1. See Likutey Halakhot, Milah 5:24; ibid., Behemah Tehorah 4:23; Alim LeTerufah #205; Sichot VeSipurim, p. 84, #12.
 
 
 ###### Sichot HaRan 306:2
@@ -21786,10 +21786,10 @@ footnotes:
 נִרְאֵה לִי שֶׁזֶּהוּ עִנְיַן הַשִּׂיחָה שֶׁשָּׁמַעְתִּי מִפִּיו הַקָּדוֹשׁ קֹדֶם שַׁבָּת חֲנֻכָּה תקס"ה מֵעִנְיַן הַבְּרִיּוֹת שֶׁל הָעוֹלָם, שֶׁכָּל הַתְּמוּנוֹת וְהַצּוּרוֹת שֶׁל כָּל בְּנֵי אָדָם כֻּלָּם נִכְלָלִים בְּתֵבַת אָדָם הַנֶּאֱמַר בַּתּוֹרָה "נַעֲשֶׂה אָדָם" (בְּרֵאשִׁית א־כו). כִּי בְּזוֹ הַתֵּבָה אָדָם שֶׁאָמַר הַשֵּׁם יִתְבָּרַךְ "נַעֲשֶׂה אָדָם" בְּתֵבָה זוֹ בְּעַצְמָהּ נִכְלָלִים כָּל מִינֵי הַתְּמוּנוֹת שֶׁל כָּל בְּנֵי אָדָם שֶׁבָּעוֹלָם.
 
 
-This appears to be related to a conversation we heard from Rebbe’s holy lips before *Shabbat Chanukah* 5565/1804, regarding the creatures in the world.³⁷⁴ I, 54:3. This lesson was revealed on that same *Shabbat Chanukah*. The Rebbe said, “Every human likeness is included in the word *adam* (man) as mentioned in the Torah. God said, ‘Let us make man (*adam*) in our image’ (Genesis 1:26). As soon as He said the word *adam*, He included every human likeness in that word.
+This appears to be related to a conversation we heard from Rebbe’s holy lips before *Shabbat Chanukah* 5565/1804, regarding the creatures in the world.³⁷⁴ The Rebbe said, “Every human likeness is included in the word *adam* (man) as mentioned in the Torah. God said, ‘Let us make man (*adam*) in our image’ (Genesis 1:26). As soon as He said the word *adam*, He included every human likeness in that word.
 
 footnotes:
-³⁷⁴ See Likutey Moharan
+³⁷⁴ See Likutey Moharan I, 54:3. This lesson was revealed on that same Shabbat Chanukah.
 
 
 ###### Sichot HaRan 306:3
@@ -21869,10 +21869,10 @@ The Rebbe spoke to us about this at length. He said that people might say that t
 עָנָה וְאָמַר: הֲלֹא אַדְּרַבָּא, הַשֵּׁם יִתְבָּרַךְ מַנְהִיג עַתָּה הָעוֹלָם יָפֶה יוֹתֵר מִקֹּדֶם! וְאָמַר בְּזֶה הַלָּשׁוֹן: אַדְּרַבָּא דֶּער אֵייבֶּערְשְׁטֶער פִירְט הַיינְט שֶׁענֶיר דִיא וֶועלְט.
 
 
-He said, “*Aderaba. Der Eibershter firt heint sheiner die velt* – The opposite is true. God now directs the world better than ever.”³⁷⁵, p. 212, #33; above, note 192.
+He said, “*Aderaba. Der Eibershter firt heint sheiner die velt* – The opposite is true. God now directs the world better than ever.”³⁷⁵
 
 footnotes:
-³⁷⁵ See Sichot VeSipurim
+³⁷⁵ See Sichot VeSipurim, p. 212, #33; above, note 192.
 
 
 
@@ -21952,7 +21952,7 @@ Whether you are rich or poor, your life will be filled with toil and frustration
 וְכַמּוּבָא בַּשְּׁלָ"ה (ח"ב קלח.) בִּלְשׁוֹן חָרוּז: "אֵין רֶגַע בְּלֹא פֶּגַע אֵין שָׁעָה וְכוּ' אֵין יוֹם וְכוּ'" עַל כֵּן בְּוַדַּאי אַשְׁרֵי מִי שֶׁבּוֹרֵחַ מִזֶּה הֶעָמָל שֶׁל פִּגְעֵי הָעוֹלָם הַזֶּה אֶל עֲמַל הַתּוֹרָה, וְאָז בְּוַדַּאי אַשְׁרֵי וְטוֹב לוֹ בָּעוֹלָם הַזֶּה וּבָעוֹלָם הַבָּא.
 
 
-In the holy *Shelah*,³⁷⁶ 2:138a. See above, note 288. we find a verse:
+In the holy *Shelah*,³⁷⁶ we find a verse:
 *Ein rega*
 *belo pega*
 *Ein sha’ah*
@@ -21968,7 +21968,7 @@ There is no day
 Happy is the man who flees from the struggles of this troublesome world for the toil of Torah. He will be “happy and prosperous” – happy in this world and prosperous in the World to Come (*Avot* 6:4; *Berakhot* 8a).
 
 footnotes:
-³⁷⁶ Shelah
+³⁷⁶ Shelah 2:138a. See above, note 288.
 
 
 ###### Sichot HaRan 308:8
@@ -22177,10 +22177,10 @@ The only way to escape this suffering is in the Torah. Accept the way of the Tor
 (וְעַיֵּן מִזֶּה בְּשִׂיחוֹתָיו שֶׁל רַבֵּנוּ ז"ל, הַנִּדְפָּסִים אֵצֶל הַסִּפּוּרֵי מַעֲשִׂיּוֹת לְעֵיל, וְעַיֵּן בְּהַמַּעֲשֶׂה שֶׁל הֶחָכָם וְהַתָּם וְכוּ').
 
 
-You will find many of these [ideas] in the Rebbe’s teachings, especially those printed together with the *Sipurey Ma'asiot*.³⁷⁷ up to #116 were originally printed with the *Sipurey Ma'asiot*. See note 298. They are also brought out most forcefully in the tale of “The Sophisticate and the Simpleton” (*Rabbi Nachman’s Stories* #9).
+You will find many of these [ideas] in the Rebbe’s teachings, especially those printed together with the *Sipurey Ma'asiot*.³⁷⁷ They are also brought out most forcefully in the tale of “The Sophisticate and the Simpleton” (*Rabbi Nachman’s Stories* #9).
 
 footnotes:
-³⁷⁷ All the Sichot
+³⁷⁷ All the Sichot up to #116 were originally printed with the Sipurey Ma'asiot. See note 298.
 
 
 ###### Sichot HaRan 308:27
@@ -22279,10 +22279,10 @@ You will then know that the words of the Mishnah are correct, even in their plai
 וְזָכָה לְהַשִּׂיג הָאֱמֶת שֶׁהָעוֹלָם הַזֶּה לֹא נִבְרָא בִּשְׁבִיל נַחַת לְהִתְעַנֵּג בּוֹ. אַדְּרַבָּא מִי שֶׁרוֹצֶה לְהִתְעַנֵּג בְּזֶה הָעוֹלָם הוּא מָלֵא יִסּוּרִים וְכַעַס וּמַכְאוֹבוֹת וכנ"ל. רַק הוּא בּוֹרֵחַ מֵעֲמַל הָעוֹלָם הַזֶּה לַעֲמַל הַתּוֹרָה אֲשֶׁר הוּא חַיֵּינוּ וְאֹרֶךְ יָמֵינוּ. אָז לֹא דַּי שֶׁיִּזְכֶּה לָעוֹלָם הַבָּא שֶׁהוּא עוֹלָם הַנִּצְחִי שֶׁכָּל הָעוֹלָם הַזֶּה אֵינוֹ עוֹלֶה כְּנֶגְדּוֹ אֲפִלּוּ כְּהֶרֶף עַיִן, אַף גַּם בָּעוֹלָם הַזֶּה אַשְׁרֵי לוֹ אַשְׁרֵי חֶלְקוֹ.
 
 
-You will then be worthy of perceiving the truth and you will know that the world was not created for ease and enjoyment. You will realize that the man who seeks the delights of this world will find only pain and vexation. The Torah is our life and the length of our days.³⁷⁸, from Deuteronomy 30:20. If you flee the struggles of the world to toil in the Torah, you will be worthy of the World to Come, whose eternity reduces all of this world to the blink of an eye in comparison. But besides this, you will also have a good life in this world.
+You will then be worthy of perceiving the truth and you will know that the world was not created for ease and enjoyment. You will realize that the man who seeks the delights of this world will find only pain and vexation. The Torah is our life and the length of our days.³⁷⁸ If you flee the struggles of the world to toil in the Torah, you will be worthy of the World to Come, whose eternity reduces all of this world to the blink of an eye in comparison. But besides this, you will also have a good life in this world.
 
 footnotes:
-³⁷⁸ Prayer before Evening Shma
+³⁷⁸ Prayer before Evening Shma, from Deuteronomy 30:20.
 
 
 ###### Sichot HaRan 308:36

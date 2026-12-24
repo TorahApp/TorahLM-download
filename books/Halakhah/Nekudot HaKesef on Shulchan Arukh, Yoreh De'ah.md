@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (Segments: 636)
 
-Version (En): [fr] (Segments: 1)
-
 
 ## Siman 1
 
@@ -4783,9 +4781,6 @@ Version (En): [fr] (Segments: 1)
 
 
 **(שם ט"ז ס"ק י"ז) ולא כמ"ש רמ"א סעיף ח' כו'.**שלא כדת כתב עליו כן דהא רמ"א גופיה סתם בסי' רמ"א סעיף ד' ה' דאסור לצערו אלא ודאי מ"ש בסעי' ח' היינו לענין ממון וק"ל:
-
-
-(Là-bas, sur le Taz, sous-section 17) : Contrairement à ce qu’écrit le Rema au paragraphe 8, etc. — il [le Taz] a écrit à son sujet [au sujet du Rema] qu’il ne s’est pas exprimé correctement. Mais en vérité, le Rema lui-même a statué sans équivoque au chapitre 241, paragraphes 4 et 5, qu’il est interdit de faire souffrir son père. Il est donc certain que ce que le Rema a écrit au paragraphe 8 concerne uniquement les questions d’ordre financier. Et c’est clair
 
 
 ###### Nekudot HaKesef on Shulchan Arukh, Yoreh De'ah 240:3

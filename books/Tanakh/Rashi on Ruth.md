@@ -1022,10 +1022,10 @@ footnotes:
 **שֵׁשׁ שְׂעֹרִים.** אִי אֶפְשַׁר לוֹמַר שֵׁשׁ סְאִין, שֶׁאֵין דַּרְכָּהּ שֶׁל אִשָּׁה לָשֵׂאת כְּמַשּׂאוֹי זֶה, אֶלָּא שֵׁשׁ שְׂעוֹרִים מַמָּשׁ. וְרָמַז לָהּ שֶׁעָתִיד לָצֵאת מִמֶּנָּה בֵּן שֶׁמִּתְבָּרֵךְ בְּשֵׁשׁ בְּרָכוֹת: "רוּחַ חָכְמָה וּבִינָה, עֵצָה וּגְבוּרָה, רוּחַ דַּעַת וְיִרְאַת ה'":
 
 
-**Six measures of barley.** It is impossible to say [that it means] six *se’ah*, because it is not customary for a woman to carry such a [large] load; rather, [it means] literally, six barleycorns; and he hinted to her that there was destined to emerge from her a son who would be blessed with six blessings: “the spirit of wisdom and understanding, counsel and might, the spirit of knowledge and fear of Adonoy.”²⁰ which is one sixth of a *se’ah*, also referred to as a שש and mentioned in Yechezkel 45:13. The Mishnah in Maseches Pe’ah (8:7) states that a poor person who is traveling from place to place must be given not less than a half *kav* of wheat from which to make bread. Bo’az therefore gave Naomi a whole *kav*, one half for Rus and the other half for herself. (Malbim) The six barleycorns may allude to the six righteous men, each blessed with six virtues are destined to descend from this marriage: Dovid, Daniel, Chananya, Mishaeil, Azaryah and Moshiach. (Targum)
+**Six measures of barley.** It is impossible to say [that it means] six *se’ah*, because it is not customary for a woman to carry such a [large] load; rather, [it means] literally, six barleycorns; and he hinted to her that there was destined to emerge from her a son who would be blessed with six blessings: “the spirit of wisdom and understanding, counsel and might, the spirit of knowledge and fear of Adonoy.”²⁰
 
 footnotes:
-²⁰ Yeshaya 11:2. Alternatively, this is the equivalent of a kav
+²⁰ Yeshaya 11:2. Alternatively, this is the equivalent of a kav which is one sixth of a se’ah, also referred to as a שש and mentioned in Yechezkel 45:13. The Mishnah in Maseches Pe’ah (8:7) states that a poor person who is traveling from place to place must be given not less than a half kav of wheat from which to make bread. Bo’az therefore gave Naomi a whole kav, one half for Rus and the other half for herself. (Malbim) The six barleycorns may allude to the six righteous men, each blessed with six virtues are destined to descend from this marriage: Dovid, Daniel, Chananya, Mishaeil, Azaryah and Moshiach. (Targum)
 
 
 

@@ -84,7 +84,10 @@ How could someone set aside as terumah something that does not belong to him? He
 הגנב והגזלן והאנס תרומתן תרומה ומעשרותיהן מעשר והקדשן הקדש אם היו בעלים מרדפין אחריהן אין תרומתן תרומה ואין מעשרותיהן מעשר ואין הקדשן הקדש בעלי [בתים] סיקריקון תרומתן תרומה ומעשרותיהן מעשר והקדשן הקדש.
 
 
-The thief, and the robber, and one who forces [people to sell things against their will]: their terumah is [valid] terumah, and their tithes are [valid] tithes, and their consecrated produce is [valid] consecrated produce. [But] if the landowners were chasing after them [to reclaim the stolen produce], their terumah is not [valid] terumah, and their tithes are not [valid] tithes, and their consecrated produce is not [valid] consecrated produce. Landowners [whose land was purchased from] *sicarii**: their terumah is [valid] terumah, and their tithes are [valid] tithes, and their consecrated produce is [valid] consecrated produce.
+The thief, and the robber, and one who forces [people to sell things against their will]: their terumah is [valid] terumah, and their tithes are [valid] tithes, and their consecrated produce is [valid] consecrated produce. [But] if the landowners were chasing after them [to reclaim the stolen produce], their terumah is not [valid] terumah, and their tithes are not [valid] tithes, and their consecrated produce is not [valid] consecrated produce. Landowners [whose land was purchased from] *sicarii*¹: their terumah is [valid] terumah, and their tithes are [valid] tithes, and their consecrated produce is [valid] consecrated produce.
+
+footnotes:
+¹ assassins who ransom property by threatening the life of the previous owner, see Y. Git. V.7.2)
 
 
 ###### Tosefta Terumot 1:7
@@ -172,7 +175,10 @@ Legal guardians (*apotrofin*) separate terumah and tithes [from their own produc
 רשב"א אומר יתומים שסמכו אצל בעל הבית או שסמכם אביהם או שסמכום בית דין מעשר ומאכילן מפני תיקון העולם וכן היה רשב"א אומר יתום בן לוי שגדל אצל בעל הבית מעשר ומאכילו מפני תיקון העולם היה למוד אצל לוי או כהן או עני הרי זה [מאכילו] משלו אם היה בן אשתו כהן או לוי או עני הרי זה [מאכילו] מחלקן.
 
 
-Rabbi Shimon ben Elazar says, [with respect to] orphans that were supported at the place of a landowner, or that were supported by their fathers*, or that were supported by the Beit Din, [those that support them] tithe [the produce that the orphans eat] and feed them for the sake of *tikkun olam* (the betterment of the world). And in the same way, Rabbi Shimon ben Elazar says, an orphan who is a Levite that was raised at the place of a landowner, [separates] tithes (מעשר not מעשה) and feeds him for the sake of *tikkun olam*. If [the orphan] was learning [a craft] at the place of a Levite or a priest or a poor person, behold, he should feed him out of that which is his (i.e., the landowner's). If he was the son of his wife who is a priest or Levite or poor person, behold, he feeds him from his (i.e., the orphan's) own portion.
+Rabbi Shimon ben Elazar says, [with respect to] orphans that were supported at the place of a landowner, or that were supported by their fathers¹, or that were supported by the Beit Din, [those that support them] tithe [the produce that the orphans eat] and feed them for the sake of *tikkun olam* (the betterment of the world). And in the same way, Rabbi Shimon ben Elazar says, an orphan who is a Levite that was raised at the place of a landowner, [separates] tithes (מעשר not מעשה) and feeds him for the sake of *tikkun olam*. If [the orphan] was learning [a craft] at the place of a Levite or a priest or a poor person, behold, he should feed him out of that which is his (i.e., the landowner's). If he was the son of his wife who is a priest or Levite or poor person, behold, he feeds him from his (i.e., the orphan's) own portion.
+
+footnotes:
+¹ i.e., even though their fathers were not made their legal guardian (אפוטרופוס), see Minchat Yitzchak here
 
 
 ###### Tosefta Terumot 1:15
@@ -205,7 +211,10 @@ The landowner may not separate terumah from tithes and [thereafter] obtain permi
 מכירי כהונה ולויה אינן רשאין לעשותן כן בדברים האובדין מותר מפני שהוא כמשיב אבדה.
 
 
-Associates of the priesthood and of the Levites* are not authorized to do this; however, [with respect to] lost items, it is permitted because he is like one who returns a lost object [to its owner].
+Associates of the priesthood and of the Levites¹ are not authorized to do this; however, [with respect to] lost items, it is permitted because he is like one who returns a lost object [to its owner].
+
+footnotes:
+¹ i.e., those with an arrangement with a specific priest or Levite to give him their priestly or Levitical gifts (see Tosafot to Bava Batra 123b:8)
 
 
 ###### Tosefta Terumot 1:18
@@ -227,7 +236,11 @@ Rabbi Elazar says, whoever comes along the road and has in his hand figs or grap
 נכרי שתרם של [חברים] ושל ישראל אפילו ברשות אין תרומתו תרומה מעשה בפינא בישראל אחד שאמר לנכרי תרום לי גרני ותרמה וחזרה תרומה לגורן ובא מעשה לפני רבן גמליאל ואמר הואיל והנכרי תרם אינה תרומה ר' יצחק אומר נכרי שתרם את של ישראל והבעלים מקיימין על ידיו תרומתו תרומה.
 
 
-A Gentile that separates the terumah of his friends*, or of a Jew, even with permission, his terumah is not [valid] terumah (Ter. 1:1). It so happened in Pinah*, that a certain Jew said to a Gentile, "Separate the terumah of my threshing floor." And he separated the terumah, and [subseqently] the terumah fell back onto the threshing floor [becoming mixed with the rest of the produce]. And this matter came before Rabban Gamaliel (alt., "Shimon ben Gamaliel") and he said, "Since the Gentile separated the terumah, it is not [valid] terumah," [and thus the resulting mixture is not forbidden]. Rabbi Yitzhak says, a Gentile that separates the terumah of a Jew, and the owners [of the produce] remain near him [throughout the process], his terumah is [valid] terumah.
+A Gentile that separates the terumah of his friends¹, or of a Jew, even with permission, his terumah is not [valid] terumah (Ter. 1:1). It so happened in Pinah², that a certain Jew said to a Gentile, "Separate the terumah of my threshing floor." And he separated the terumah, and [subseqently] the terumah fell back onto the threshing floor [becoming mixed with the rest of the produce]. And this matter came before Rabban Gamaliel (alt., "Shimon ben Gamaliel") and he said, "Since the Gentile separated the terumah, it is not [valid] terumah," [and thus the resulting mixture is not forbidden]. Rabbi Yitzhak says, a Gentile that separates the terumah of a Jew, and the owners [of the produce] remain near him [throughout the process], his terumah is [valid] terumah.
+
+footnotes:
+¹ חבריו not חברים per GR"A
+² alt., "in Pigah" (בפיגא)
 
 
 
@@ -285,7 +298,10 @@ One may not take terumah from one type on behalf of a different type, but they s
 כיצד אין תורמין מן החדש על הישן אין תורמין מפירות שנה זו על פירות שנה שעברה ולא מפירות שנה שעברה על פירות שנה זו אבל שדה שנעשה שתי בריכות בשנה וכן שדה בית השלחין תורמין ומעשרין מזה על זה לקט ירק בערב ראש השנה עד שלא בא השמש וחזר ולקט משבא השמש אין תורמין ומעשרין מזה על זה מפני שזה חדש וזה ישן.
 
 
-How so, "They do not take terumah from the new on behalf of the old" (Ter. 1:5)? They do not take terumah from this year's produce on behalf of last year's produce (see Ter. 6:6), but in a field that grows two crops (i.e., early and late fruits) in [the same] year, and so too an irrigated field, they [may] take terumah and tithes from one on behalf of the other. [With respect to] vegetables picked on the evening preceding Rosh Hashanah [but which remain in the field], until the sun rises, he may return [and take terumah and tithes from] those picked [vegetables], but once the sun rises, they do not take terumah and tithes from one on behalf of the other because [once the sun rises on Rosh Hashanah, vegetables collected thereafter] are "new " and [vegetables collected previously] are "old" (i.e., from the previous year).*
+How so, "They do not take terumah from the new on behalf of the old" (Ter. 1:5)? They do not take terumah from this year's produce on behalf of last year's produce (see Ter. 6:6), but in a field that grows two crops (i.e., early and late fruits) in [the same] year, and so too an irrigated field, they [may] take terumah and tithes from one on behalf of the other. [With respect to] vegetables picked on the evening preceding Rosh Hashanah [but which remain in the field], until the sun rises, he may return [and take terumah and tithes from] those picked [vegetables], but once the sun rises, they do not take terumah and tithes from one on behalf of the other because [once the sun rises on Rosh Hashanah, vegetables collected thereafter] are "new " and [vegetables collected previously] are "old" (i.e., from the previous year).¹
+
+footnotes:
+¹ Rosh Hashanah is the new year for tithing vegetables (see Rosh Hashanah 1:1).
 
 
 ###### Tosefta Terumot 2:6
@@ -329,7 +345,10 @@ Similarly, one that was coming down the road and had in his hand a basket of unt
 כיצד אין תורמין מפירות הארץ על פירות חוץ לארץ אין תורמין מפירות ארץ ישראל על פירות סוריא ולא מפירות סוריא על פירות [א"י] ישראל שקנה שדה בסוריא הרי הוא כקונה [בפרוזדור שבירושלים תורם ומעשר עליה.
 
 
-How so, "They do not take terumah from produce from the Land [of Israel] on behalf of produce from outside the Land [of Israel]" (Ter. 1:5)? They do not take terumah from produce from the Land of Israel on behalf of produce from Syria (see Dem. 6:11), and not from produce from Syria on behalf of produce from the Land of Israel. A Jew that bought a field in Syria, behold, he is like someone who buys [a field] in the outskirts* of Jerusalem, and [therefore he must] take terumah and tithes on it.
+How so, "They do not take terumah from produce from the Land [of Israel] on behalf of produce from outside the Land [of Israel]" (Ter. 1:5)? They do not take terumah from produce from the Land of Israel on behalf of produce from Syria (see Dem. 6:11), and not from produce from Syria on behalf of produce from the Land of Israel. A Jew that bought a field in Syria, behold, he is like someone who buys [a field] in the outskirts¹ of Jerusalem, and [therefore he must] take terumah and tithes on it.
+
+footnotes:
+¹ see Hallah 4:11, "בְּפַרְוָר" = outskirts, not "בפרוזדור" = vestibule; and see Lieberman here
 
 
 ###### Tosefta Terumot 2:10
@@ -373,7 +392,11 @@ What is considered "the Land [of Israel]" and what is considered "outside the La
 אבל ערלה וכלאי הכרם שוין לנכרים בארץ ישראל בסוריא ובחוצה לארץ אלא שר' יהודה אומר אין לנכרי כרם רבעי בסוריא וחכ"א יש לו אמר ר' יהודה מעשה בשביון ראש בית הכנסת של כזיב שלקח נכרי רבעי בסוריא ונתן לו דמיו ובא ושאל את רבן גמליאל שהיה עובר ממקום למקום ואמר לו המתן עד שנהיה בהלכה אמר לו משם ראיה אף הוא שלח לו ביד שליח חרש מה שעשית עשית אבל לא [תשנה] לעשות כן.
 
 
-But orlah and diverse crops (kilayim) of the vineyard are [treated] the same for Gentiles in the Land of Israel, in Syria, and outside the Land. But Rabbi Yehudah says, the [laws of] the fourth-year vineyard do not [apply to] a Gentile in Syria. And the Sages say, they do apply (Ter. 3:9). Said Rabbi Yehudah, it so happened with S'gabion* the head of the synagogue of Achziv, that he had purchased from a Gentile a fourth[-year vineyard] in Syria and had paid [the Gentile] money for it. And he came and asked Rabban Gamaliel, who had been passing from place to place [about whether such a vineyard is liable]. And [Rabbi Gamaliel] said to him, "Wait until [this situation] becomes [the subject of] halachah" (i.e., Rabban Gamaliel did not know the answer). They [the Sages] said to him [Rabbi Yehudah], "This is no proof [that such a vineyard is not liable]. Not only that, but [Rabban Gamaliel later] sent him [S'gabion] in the hand of a deaf-mute messenger*, [stating,] 'What you did, you did, but do not teach [others] to do so.'"
+But orlah and diverse crops (kilayim) of the vineyard are [treated] the same for Gentiles in the Land of Israel, in Syria, and outside the Land. But Rabbi Yehudah says, the [laws of] the fourth-year vineyard do not [apply to] a Gentile in Syria. And the Sages say, they do apply (Ter. 3:9). Said Rabbi Yehudah, it so happened with S'gabion¹ the head of the synagogue of Achziv, that he had purchased from a Gentile a fourth[-year vineyard] in Syria and had paid [the Gentile] money for it. And he came and asked Rabban Gamaliel, who had been passing from place to place [about whether such a vineyard is liable]. And [Rabbi Gamaliel] said to him, "Wait until [this situation] becomes [the subject of] halachah" (i.e., Rabban Gamaliel did not know the answer). They [the Sages] said to him [Rabbi Yehudah], "This is no proof [that such a vineyard is not liable]. Not only that, but [Rabban Gamaliel later] sent him [S'gabion] in the hand of a deaf-mute messenger², [stating,] 'What you did, you did, but do not teach [others] to do so.'"
+
+footnotes:
+¹ שְׂגַבְיוֹן(MS Erfurt)
+² alt., "a secret message," see Lieberman)
 
 
 ###### Tosefta Terumot 2:14
@@ -464,7 +487,11 @@ One who takes terumah from the threshing floor needs to have in mind (lit., "dir
 ר' יוסי אומר כל בית הגרנות תפוסה אחת כיצד גת א' לשתי בורות [שתי גיתות לבור אחת] שתי גיתות לשתי בורות בזמן שכולם תפוסה אחת תורמין ומעשרין מן זה על זה [נטמא אחד מהן תורם מן הטהור שבו על הטמא שבו אין כולם תפוסה אחת אין תורמין ומעשרין מזה על זה] נטמא אחד מהם לא יתרום מן הטהור שבו על הטמא שבו וכן היה רבי יהודה אומר כל בית הבד קורה אחת כיצד קורה אחת לשתי בורות שתי קורות לבור א' שתי קורות לשתי בורות בזמן שכולם תפוסה אחת תורמין ומעשרין מזה על זה נטמא אחת מהם תורם מן הטהור שבו על הטמא שבו אין כולם תפוסה אחת אין תורמין ומעשרין מזה על זה נטמא אחד מהם לא יתרום מן הטהור שבו על הטמא שבו.
 
 
-Rabbi Yosei says, every threshing house is combined into one (see Y. Ter. II.1.11). *How so?** One vat for two tanks; two vats for one tank; two vats for two tanks. At a time when everything is combined into one, they take terumah and tithes from one on the other. [If] one of them becomes impure, one takes terumah from the pure that is in it (i.e., in the threshing house) on behalf of the impure that is in it. [If] they are not combined together, one may not take terumah and tithes from one on behalf of the other. [Thus, if] one of them becomes impure, one may not take terumah from the pure that is in it on behalf of the impure that is in it. And similarly, Rabbi Yehudah says, the whole olive press is combined into a single beam. *How so?* One beam for two tanks, two beams for one tank, two beams for two tanks*. At a time that the whole [olive press] combines as one, they take terumah and tithes from one on behalf of the other. [If] one of them becomes impure they [may] take terumah from the pure on behalf of the impure and tis in it. [If] they are not all combined into one, they may not take terumah and tithes from one on behalf of the other. [Thus, if] one of them becomes impure, one may not take terumah from the pure that is in it on behalf of the impure that is in it.
+Rabbi Yosei says, every threshing house is combined into one (see Y. Ter. II.1.11). *How so?¹* One vat for two tanks; two vats for one tank; two vats for two tanks. At a time when everything is combined into one, they take terumah and tithes from one on the other. [If] one of them becomes impure, one takes terumah from the pure that is in it (i.e., in the threshing house) on behalf of the impure that is in it. [If] they are not combined together, one may not take terumah and tithes from one on behalf of the other. [Thus, if] one of them becomes impure, one may not take terumah from the pure that is in it on behalf of the impure that is in it. And similarly, Rabbi Yehudah says, the whole olive press is combined into a single beam. *How so?* One beam for two tanks, two beams for one tank, two beams for two tanks². At a time that the whole [olive press] combines as one, they take terumah and tithes from one on behalf of the other. [If] one of them becomes impure they [may] take terumah from the pure on behalf of the impure and tis in it. [If] they are not all combined into one, they may not take terumah and tithes from one on behalf of the other. [Thus, if] one of them becomes impure, one may not take terumah from the pure that is in it on behalf of the impure that is in it.
+
+footnotes:
+¹ i.e., how should the threshing house be set up to accomplish this outcome?
+² see Y. Ter. II.1.13
 
 
 ###### Tosefta Terumot 3:8
@@ -486,7 +513,10 @@ Rabbi Yosei says, every threshing house is combined into one (see Y. Ter. II.1.1
 חמשה צבורין בגורן תורם מאחד על הכל אמר ר' יהודה אימתי בזמן שעיקר הגורן קיים אין עיקר הגורן קיים תורם מכל א' ואחד הכניס פירותיו לתוך ביתו אע"פ שהן מפוזרין תורם מאחד על הכל שתי מגורות בעליה אחת תורם [מכל אחד ואחד] שקי תבואה ועגולי דבילה ודוגיות של גרוגרות כולם בהקפה אחת תורמין ומעשרין מזה על זה.
 
 
-[If there are] five collections [of produce] on the threshing floor, terumah [may be] taken from one on behalf of all, said Rabbi Yehudah. When is this? At the time that the major part (עיקר) of the [produce of the] threshing floor still remains. If the major part of the threshing floor does not remain, terumah is taken from each collection separately. One who brings produce inside his house, even though they are scattered, he [may] take terumah from one on behalf of everything. [If there were] two piles that were heaped together (see Ter. 4:12), he takes terumah from each and every one. Sacks of produce, or rounds of fig cake, or jars* of dried figs, they [may] take terumah from everything in one basket, and take tithes from one on behalf of the other.
+[If there are] five collections [of produce] on the threshing floor, terumah [may be] taken from one on behalf of all, said Rabbi Yehudah. When is this? At the time that the major part (עיקר) of the [produce of the] threshing floor still remains. If the major part of the threshing floor does not remain, terumah is taken from each collection separately. One who brings produce inside his house, even though they are scattered, he [may] take terumah from one on behalf of everything. [If there were] two piles that were heaped together (see Ter. 4:12), he takes terumah from each and every one. Sacks of produce, or rounds of fig cake, or jars¹ of dried figs, they [may] take terumah from everything in one basket, and take tithes from one on behalf of the other.
+
+footnotes:
+¹ חביות not דוגיות (MS Erfurt)
 
 
 ###### Tosefta Terumot 3:10
@@ -585,7 +615,11 @@ One who brings ears of grain inside his house in order to rub off the chaff (=מ
 ר' אליעזר אומר תורמין מן הטהור על הטמא אר"א מעשה שנפלה דליקה [בגורני כפר סגנא] ותרמו מן הטהור על הטמא אמרו לו משם ראיה אלא שתרמו מהן עליהן ר' אלעזר אמר משום ר"א תורמין מן הטהור על הטמא אף בלח כיצד מי שכבש זיתים בטומאה ומבקש לתרמן בטהרה מביא משפך שאין בפיו כביצה ומניחו על פי חבית ומביא זיתים ונותן לתוכו ותורם ונמצא תורם מן הטהור על הטמא ומן המוקף אמרו לו אין קרוי לח אלא יין ושמן בלבד ר' יוסי אומר התורם מן הטמא על הטהור בין בשוגג בין במזיד תרומתו תרומה אמר ר' יוסי מה נשתנה זה מן התורם מן הרע על היפה.
 
 
-Rabbi Eliezer says, they [may] take terumah from the pure on behalf of the impure (Ter. 2:1). Said Rabbi Eliezer, it so happened the threshing floors caught fire in Kfar Signah, and they took terumah from the pure on behalf of the impure. They said to him, what proof is that? Rather, that they took terumah "from them on behalf of them" (i.e., from pure produce on behalf of other pure produce). Rabbi Ilai * said in the name of Rabbi Eliezer, they [may] take terumah from the pure on behalf of the impure, even [when it comes to produce that is in] liquids. *How is this done?* Whoever pickles olives in [a state of] impurity and seeks to take terumah from them in purity, he brings a funnel whose mouth is not wider than an egg, and places it on the mouth of an *amphora*, and brings the olives and puts them inside [the funnel] and takes terumah, and [in this way] he is able to take terumah from the pure on behalf of the impure or the "earmarked"*. They said to him, nothing is considered "fluid" but wine and oil. Rabbi Yosei says, he who takes terumah from the impure on behalf of the pure, whether inadvertent or intentional, his terumah is [valid] terumah. Said Rabbi Yosei, why should there be any difference between this case (i.e., taking terumah from the impure on behalf of the pure) and the case of taking terumah from the bad [quality] on behalf of the good (which is valid terumah (Ter. 2:6 ))?
+Rabbi Eliezer says, they [may] take terumah from the pure on behalf of the impure (Ter. 2:1). Said Rabbi Eliezer, it so happened the threshing floors caught fire in Kfar Signah, and they took terumah from the pure on behalf of the impure. They said to him, what proof is that? Rather, that they took terumah "from them on behalf of them" (i.e., from pure produce on behalf of other pure produce). Rabbi Ilai ¹ said in the name of Rabbi Eliezer, they [may] take terumah from the pure on behalf of the impure, even [when it comes to produce that is in] liquids. *How is this done?* Whoever pickles olives in [a state of] impurity and seeks to take terumah from them in purity, he brings a funnel whose mouth is not wider than an egg, and places it on the mouth of an *amphora*, and brings the olives and puts them inside [the funnel] and takes terumah, and [in this way] he is able to take terumah from the pure on behalf of the impure or the "earmarked"². They said to him, nothing is considered "fluid" but wine and oil. Rabbi Yosei says, he who takes terumah from the impure on behalf of the pure, whether inadvertent or intentional, his terumah is [valid] terumah. Said Rabbi Yosei, why should there be any difference between this case (i.e., taking terumah from the impure on behalf of the pure) and the case of taking terumah from the bad [quality] on behalf of the good (which is valid terumah (Ter. 2:6 ))?
+
+footnotes:
+¹ אלעאיי not אליעזר (see  Lieberman)
+² המוקף (see Tos. Kifshutah)
 
 
 ###### Tosefta Terumot 3:19
@@ -596,7 +630,11 @@ Rabbi Eliezer says, they [may] take terumah from the pure on behalf of the impur
 מפרישין [תרומה ומעשרות] מן הטמא על הטמא ומן הטהור על הטהור [ומן הטמא על הטהור אבל לא מן הטהור על הטמא] ר' נחמיה אומר אין מפרישין מן הטמא על הטמא אלא בדמאי בלבד אמרו לו הרי אומר (במדבר יח) ונתתם ממנו את תרומת ה' לאהרן הכהן.
 
 
-They [may] separate terumah and tithes from the impure on behalf of the impure, and from the the pure on behalf of the pure, and from the impure on behalf of the pure, but not from the pure on behalf of the impure*. Rabbi Nehemiah says, they do not separate [terumah] from the impure on behalf of the impure, but only as to *demai*. They said to him, behold, it says (Num. 18:28), "... and [they] are to give from them the contribution of God to Aharon the priest"*.
+They [may] separate terumah and tithes from the impure on behalf of the impure, and from the the pure on behalf of the pure, and from the impure on behalf of the pure, but not from the pure on behalf of the impure¹. Rabbi Nehemiah says, they do not separate [terumah] from the impure on behalf of the impure, but only as to *demai*. They said to him, behold, it says (Num. 18:28), "... and [they] are to give from them the contribution of God to Aharon the priest"².
+
+footnotes:
+¹ contrary to Rabbi Eliezer's position above (and see B.K. 115b:14)
+² i.e., the Torah does not distinguish between pure and impure in relation to terumah
 
 
 
@@ -654,7 +692,10 @@ They [may] take terumah of unboiled wine on behalf of boiled wine, but not boile
 ירק שדרכו להשתמר יום א' תורמין עליו יום א' שני ימים תורמין עליו שני ימים ג' [ימים] תורמין עליו ג' ימים הקשואין והדלועין והטרכסמין ותרדין שדרכן להשתמר יום אחד תורמין עליהן יום אחד החזרין והכרישין והלפת והכרוב שדרכן להשתמר שני ימים תורמין עליהן שני ימים הקפלוטות והמלפפות שדרכן להשתמר שלשה ימים תורמין עליהן ג' ימים זה הכלל כל שנשמר תורמין עליו ר' נחמיה אומר לא יתרום מן התותים שליקט בשחרית על תותים שליקט בין הערבים וכן היה רבי יוסי אומר אין לך מר בקישות אלא הפנימי שבה הרי זה מוסיף על חיצון שבה ותורם.
 
 
-Vegetables that they are accustomed to watching over for one day [after they are harvested, before they begin to spoil], they they take terumah on their behalf for one day; two days, they take terumah on their behalf for two days; three days, they take terumah on their behalf for three days. The cucumber, the pumpkin, the "kitchen vegetables"*, and beets are what they are accustomed to watching over for one day [and] they take terumah on their behalf for one day. The lettuce, and the leek, and the turnip, and the carob are what they are accustomed to watching over for two days, [and] they take terumah on their behalf for two days. The scallions and the sweet melons are what they are accustomed to watching over for three days, [and] they take terumah on their behalf for three days. This is the general rule: Everything is watched over, they [may] take terumah on its behalf. Rabbi Nechemiah says, they do not take terumah from mulberries that are harvested in the morning on behalf of mulberries that are harvested in the evening. And so too Rabbi Yosei would say, there is no bitterness in cucumbers except for its innermost part -- behold, this one supplements the outer layer [of the cucumber with additional non-bitter produce, presumably equivalent to the bitter area inside the cucumber] and thereby takes terumah.
+Vegetables that they are accustomed to watching over for one day [after they are harvested, before they begin to spoil], they they take terumah on their behalf for one day; two days, they take terumah on their behalf for two days; three days, they take terumah on their behalf for three days. The cucumber, the pumpkin, the "kitchen vegetables"¹, and beets are what they are accustomed to watching over for one day [and] they take terumah on their behalf for one day. The lettuce, and the leek, and the turnip, and the carob are what they are accustomed to watching over for two days, [and] they take terumah on their behalf for two days. The scallions and the sweet melons are what they are accustomed to watching over for three days, [and] they take terumah on their behalf for three days. This is the general rule: Everything is watched over, they [may] take terumah on its behalf. Rabbi Nechemiah says, they do not take terumah from mulberries that are harvested in the morning on behalf of mulberries that are harvested in the evening. And so too Rabbi Yosei would say, there is no bitterness in cucumbers except for its innermost part -- behold, this one supplements the outer layer [of the cucumber with additional non-bitter produce, presumably equivalent to the bitter area inside the cucumber] and thereby takes terumah.
+
+footnotes:
+¹ טרכסמין, especially endives (see Jastrow)
 
 
 ###### Tosefta Terumot 4:6
@@ -778,7 +819,10 @@ A Samaritan that separated terumah and gave it to a [Samaritan] priest (see Lieb
 היה לוקט דלעת להיות מפריש עליה והולך והיה רושם ואומר עד כאן תרומה דברי רבי ר' [שמעון] אומר תורם ומחשב כמו שלמוד.
 
 
-[One who] was picking a gourd in order to separate [terumah] from it now and in the future, he would mark [that which he intended to take terumah] and say, "Until this point is terumah," the words of Rebbi. Rabbi Shimon* says, he takes terumah and calculates [in his head] according to his custom.
+[One who] was picking a gourd in order to separate [terumah] from it now and in the future, he would mark [that which he intended to take terumah] and say, "Until this point is terumah," the words of Rebbi. Rabbi Shimon¹ says, he takes terumah and calculates [in his head] according to his custom.
+
+footnotes:
+¹ alt., "Rabban Shimon ben Gamaliel" (see MSS and GR"A)
 
 
 ###### Tosefta Terumot 5:2
@@ -789,7 +833,10 @@ A Samaritan that separated terumah and gave it to a [Samaritan] priest (see Lieb
 היה צריך להפריש מעשר ובחמש עשרה חביות של יין מעלה את הראשונה ואומר זו תרומה את השניה ואומר הרי זו תרומה דברי רבן שמעון בן גמליאל רבי אומר מעלה כולן לגב הבור ואומר הרי זו תרומה.
 
 
-[One who] needed to separate [terumah from a wine tank], such as ten or fifteen barrels of wine (per MSS), he raises the first and says, "[Behold,] this is terumah," and [then raises] the second and says, "Behold, this is terumah," the words of Rabbi Shimon ben Gamaliel. Rebbi says, he raises all of them [together] on top of the [wine] tank and says, "Behold, this is terumah."*
+[One who] needed to separate [terumah from a wine tank], such as ten or fifteen barrels of wine (per MSS), he raises the first and says, "[Behold,] this is terumah," and [then raises] the second and says, "Behold, this is terumah," the words of Rabbi Shimon ben Gamaliel. Rebbi says, he raises all of them [together] on top of the [wine] tank and says, "Behold, this is terumah."¹
+
+footnotes:
+¹ Note: MS Erfurt switches "Rabbi Shimon ben Gamaliel" and "Rebbi."
 
 
 ###### Tosefta Terumot 5:3
@@ -855,7 +902,10 @@ Rabbi Yishmael and Rabbi Shimon Shezuri say, every terumah that one is not parti
 אמר ר' יוסי מנין לתרומה שהיא אחד מחמשים שנאמר (במדבר ל״א:ל׳) וממחצית בני ישראל תקח אחד אחוז מן החמשים וגו' אף ממה שאחזתי לך ממקום אחר הרי הוא כזו מה זו אחד מחמשים אף זו אחד מחמשים מנין שאם תרם ועלה בידו אחד מששים שתרומתו תרומה שנאמר (יחזקאל מ״ה:י״ג) זאת התרומה אשר תרימו ששית האפה מחומר החטים וששיתם האיפה מחומר השעורים ר' ישמעאל [בר' יוסי אומר] מערי הלוים.
 
 
-Said Rabbi Yosei, how do we know that terumah is one in fifty? As it is said (Num. 31:30), "And from the half-share of the Children of Israel you are to take one, withheld from the fifty," [and therefore] even that which I (i.e., God) apportioned to you in another place, behold, just as there it is one in fifty, so too here it is one in fifty. How do we know that if we take terumah and [only] one in sixty come into our hands, that our terumah is [valid] terumah? As it is said (Ezek. 45:13), "This is the contribution you shall make: One-sixth of an ephah from every chomer of wheat and one-sixth of an ephah from every chomer of barley"*
+Said Rabbi Yosei, how do we know that terumah is one in fifty? As it is said (Num. 31:30), "And from the half-share of the Children of Israel you are to take one, withheld from the fifty," [and therefore] even that which I (i.e., God) apportioned to you in another place, behold, just as there it is one in fifty, so too here it is one in fifty. How do we know that if we take terumah and [only] one in sixty come into our hands, that our terumah is [valid] terumah? As it is said (Ezek. 45:13), "This is the contribution you shall make: One-sixth of an ephah from every chomer of wheat and one-sixth of an ephah from every chomer of barley"an ephah is one-tenth of a chomer, and thus a sixth of an ephah is one sixtieth of a chomer. Rabbi Yishmael [son of Rabbi Yosei] says, it is [derived] from the cities of the Levites.¹
+
+footnotes:
+¹ Note: Per Minchat Bikkurim, Rabbi Yishmael alludes to the proportion of 1 in 30, the approximate ratio of Levites (23,000, see Num. 26:62) to the remaining tribes (601,730, see Num. 26:51) before entering the Land of Israel.
 
 
 ###### Tosefta Terumot 5:9
@@ -899,7 +949,10 @@ Rabbi Yehuda says, sweet pomegranates are forbidden in any quantity. *How so?* O
 נתפצעו אגוזים נתפרדו רמונין נתפתחו חביות נתחתכו דלועין נתפרסו ככרות יעלו באחד ומאתים נפלו ואח"כ נתחתכו בין בשוגג בין במזיד הרי אלו לא יעלו דברי ר' מאיר [ור' יהודה ור' שמעון אומרים] בין בשוגג בין במזיד יעלו ר' יוסי אומר בשוגג יעלו במזיד לאן יעלו וכן היה רבי יוסי אומר תרומה סתומה שנתערבה בפתוחות [ונתפתחו ופתוחה בפתוחות] הרי אלו יעלו שלא אמרו אלא סתומה שבסתומות [כשתמצא לומר] כלל שר' אליעזר אומר בידוע לא תעלה בשאין ידוע תעלה ר' יהושע אומר בין בידוע בין בשאין ידוע [תעלה דברי ר' מאיר ר' יהודה אומר רבי אליעזר אומר בין בידוע בין בשאינו ידוע תעלה ר' יהושע אומר בין בידוע בין בשאין ידוע] לא תעלה ר' עקיבה אומר בידוע לא תעלה שאין ידוע תעלה.
 
 
-If the nuts cracked, or if the pomegranates burst open, or the casks became unstopped, or the pumpkins were cut, or the loaves were broken up, they become neutralized in two-hundred-and-one (Orl. 3:8, Kulp tr.). [If] they fell and afterwards were cut, whether inadvertently or intentionally, behold, they are not lifted up (i.e., neutralized), the words of Rabbi Meir. And Rabbi Yehuda and Rabbi Shimon say, whether inadvertently or intentionally, they are lifted up. Rabbi Yosei says, if inadvertently, they are lifted up, but intentionally they are not lifted up, and moreover Rabbi Yosei says, terumah that is sealed, that gets mixed up with terumah that is unsealed, and it becomes unsealed, or [terumah that starts off] unsealed and gets mixed up with [other] terumah that is unsealed, behold, these get raised up, for they only forbade* sealed [containers mixed with other] sealed [containers]. It turns out that one can state a general rule, as Rabbi Eliezer says, that the one who knows does not lift up, and the one that does not know does lift up. Rabbi Yehoshua says, whether one knows or one does not know, it is lifted up, the words of Rabbi Meir. Rabbi Yehuda says: Rabbi Eliezer says, whether one knows or one does not know, it is lifted up, [and] Rabbi Yehoshua says, whether one knows or one does not know, it is not lifted up, [and] Rabbi Akiva says, one who knows does not lift up and one who does not know lifts up.
+If the nuts cracked, or if the pomegranates burst open, or the casks became unstopped, or the pumpkins were cut, or the loaves were broken up, they become neutralized in two-hundred-and-one (Orl. 3:8, Kulp tr.). [If] they fell and afterwards were cut, whether inadvertently or intentionally, behold, they are not lifted up (i.e., neutralized), the words of Rabbi Meir. And Rabbi Yehuda and Rabbi Shimon say, whether inadvertently or intentionally, they are lifted up. Rabbi Yosei says, if inadvertently, they are lifted up, but intentionally they are not lifted up, and moreover Rabbi Yosei says, terumah that is sealed, that gets mixed up with terumah that is unsealed, and it becomes unsealed, or [terumah that starts off] unsealed and gets mixed up with [other] terumah that is unsealed, behold, these get raised up, for they only forbade¹ sealed [containers mixed with other] sealed [containers]. It turns out that one can state a general rule, as Rabbi Eliezer says, that the one who knows does not lift up, and the one that does not know does lift up. Rabbi Yehoshua says, whether one knows or one does not know, it is lifted up, the words of Rabbi Meir. Rabbi Yehuda says: Rabbi Eliezer says, whether one knows or one does not know, it is lifted up, [and] Rabbi Yehoshua says, whether one knows or one does not know, it is not lifted up, [and] Rabbi Akiva says, one who knows does not lift up and one who does not know lifts up.
+
+footnotes:
+¹ אסרו not אמרו (see Lieberman)
 
 
 ###### Tosefta Terumot 5:13
@@ -921,7 +974,10 @@ A liter of dried figs that was pressed into a jar and he did not know which jar 
 סאה תרומה שנפלה על פי המגורה רואין אותה כאילו היא חטין ע"פ שעורין [לקלפה] רשב"ג אומר במשתמר תעלה באחד ומאה.
 
 
-A *seah* of terumah that fell on top of a grain sack, we look at it as though it was wheat [that fell] on top of barley, to skim it off*. Rabbi Shimon ben Gamaliel says, as for the remaining terumah [that cannot be skimmed off], it is lifted up at one hundred and one [to one].
+A *seah* of terumah that fell on top of a grain sack, we look at it as though it was wheat [that fell] on top of barley, to skim it off¹. Rabbi Shimon ben Gamaliel says, as for the remaining terumah [that cannot be skimmed off], it is lifted up at one hundred and one [to one].
+
+footnotes:
+¹ יַקְפִּיאֶנָּה not לקלפה ("peel it off"), per Ter. 4:11 and MS Vienna
 
 
 ###### Tosefta Terumot 5:15
@@ -1023,7 +1079,10 @@ A seah of terumah that fell into a hundred of seventh-year produce, behold, thes
 סאה תרומה טמאה שנפלה למאה סאה תרומה טהורה בית שמאי אוסרין ובית הלל מתירין אמרו ב"ה לב"ש טהורה אסורה לזרים וטמאה אסורה לכהנים מה טהורה עולה אף טמאה תעלה אמרו להם בית שמאי לא אם אמרת בטהורה שהיא עולה מתוך החולין להאכיל לזרים תאמרו בטמאה שאין עולה מתוך החולין ליאכל לכהנים [אמרו להם בית הלל הרי טמאה שנפלה לתוך החולין תוכיח שאין עולה מתוך החולין להאכיל לזרים והרי היא עולה] אמרו להם בית שמאי אם אמרתם בחולין שהתירו היתר מרובה תאמרו בתרומה שהתירה היתר מועט אמרו להם ב"ה וכי במה החמירה תורה באוכלי תרומה לזרים או באוכלי תרומה לכהנים באוכלי תרומה לזרים טהור שאכל את הטהור וטהור שאכל את הטמא וטמא שאכל את הטהור וטמא שאכל את הטמא כולם במיתה ובאוכלי תרומה לכהנים טהור שאכל את הטהור כמצותיו טהור שאכל את הטמא בעשה וטמא שאכל את הטהור וטמא שאכל את הטמא בלא תעשה והלא דברים קל וחומר ומה אם במקום שהחמירה תורה באוכלי תרומה לזרים הרי הוא עולה מתוך החולין להיאכל לזרים מקום שהקילה תורה באוכלי תרומה לכהנים אינו דין שתעלה מתוך החולין להאכיל לכהנים [אחר] שהודו ר' אליעזר אומר תרום ותרקב וחכ"א אבדה במעוטה.
 
 
-A seah of impure terumah that fell inside one hundred seahs of pure terumah: Beit Shammai prohibit it (i.e., the entire mixture) and Beit Hillel permit it*. Said Beit Hillel to Beit Shammai, "[Since] pure [terumah] is forbidden to non-priests, and impure [terumah] is forbidden to priests, just as pure [terumah] is lifted up [from a mixture of chullin and the remainder may be eaten by a non-priest], so too is impure [terumah] lifted up [in this case, and the remainder eaten by a priest]." Beit Shammai said to them, "No! If you said that with [respect to] pure [terumah] it is lifted up from within [a mixture of] chullin that is fed to non-priests, you must say that with [respect to] impure [terumah], it is *not* lifted up from within [a mixture of] chullin to be fed to priests." Beit Hillel said to them, "Behold, [with respect to] impure [terumah] that fell inside chullin, [since] you would rule that there is no lifting up from within [a mixture of] chullin to feed to non-priests, [you must concede that] behold, it may [nonetheless] be lifted up." Beit Shammai said to them, "If you state [a principle] with [respect to] chullin, as to which they (i.e., the Sages) were extremely lenient, would you state [the same principle] with [respect to] terumah, as to which they were much less lenient?" Beit Hillel said to them, "With what was the Torah [more] stringent, with feeding terumah to non-priests, or with feeding terumah to priests? With feeding terumah to non-priests. [Thus], a pure [non-priest] that ate pure [terumah], and a pure [non-priest] that ate impure [terumah], and a pure or impure [non-priest] that ate impure [terumah] -- all [are liable for] the death penalty. But [with respect to] feeding terumah to priests, a pure [priest] that ate pure [terumah], he is acting as he was commanded. A pure [priest] that ate impure [terumah], he [has violated] a positive commandment. And an impure [priest] that ate pure [terumah] or an impure [priest] that ate impure [terumah], he [as violated] a negative commandment. And are not these things subject to a *kol v'chomer* (a logical deduction)? So that if in a situation where the Torah was stringent -- in feeding terumah to non-priests, behold, it is lifted up from inside chullin to be eaten by non-priests, ought we not rule that [terumah] is lifted up inside chullin (alt., per MS Erfurt, "inside terumah,") to feed to priests?" After they agreed [and adopted Beit Hillel's position], Rabbi Eliezer says, [the lifted-out portion] is separated as terumah and then burned. And the Sages say, it is nullified due to its insignificance [in comparison with the rest of the mixture, Ter. 5:4].
+A seah of impure terumah that fell inside one hundred seahs of pure terumah: Beit Shammai prohibit it (i.e., the entire mixture) and Beit Hillel permit it¹. Said Beit Hillel to Beit Shammai, "[Since] pure [terumah] is forbidden to non-priests, and impure [terumah] is forbidden to priests, just as pure [terumah] is lifted up [from a mixture of chullin and the remainder may be eaten by a non-priest], so too is impure [terumah] lifted up [in this case, and the remainder eaten by a priest]." Beit Shammai said to them, "No! If you said that with [respect to] pure [terumah] it is lifted up from within [a mixture of] chullin that is fed to non-priests, you must say that with [respect to] impure [terumah], it is *not* lifted up from within [a mixture of] chullin to be fed to priests." Beit Hillel said to them, "Behold, [with respect to] impure [terumah] that fell inside chullin, [since] you would rule that there is no lifting up from within [a mixture of] chullin to feed to non-priests, [you must concede that] behold, it may [nonetheless] be lifted up." Beit Shammai said to them, "If you state [a principle] with [respect to] chullin, as to which they (i.e., the Sages) were extremely lenient, would you state [the same principle] with [respect to] terumah, as to which they were much less lenient?" Beit Hillel said to them, "With what was the Torah [more] stringent, with feeding terumah to non-priests, or with feeding terumah to priests? With feeding terumah to non-priests. [Thus], a pure [non-priest] that ate pure [terumah], and a pure [non-priest] that ate impure [terumah], and a pure or impure [non-priest] that ate impure [terumah] -- all [are liable for] the death penalty. But [with respect to] feeding terumah to priests, a pure [priest] that ate pure [terumah], he is acting as he was commanded. A pure [priest] that ate impure [terumah], he [has violated] a positive commandment. And an impure [priest] that ate pure [terumah] or an impure [priest] that ate impure [terumah], he [as violated] a negative commandment. And are not these things subject to a *kol v'chomer* (a logical deduction)? So that if in a situation where the Torah was stringent -- in feeding terumah to non-priests, behold, it is lifted up from inside chullin to be eaten by non-priests, ought we not rule that [terumah] is lifted up inside chullin (alt., per MS Erfurt, "inside terumah,") to feed to priests?" After they agreed [and adopted Beit Hillel's position], Rabbi Eliezer says, [the lifted-out portion] is separated as terumah and then burned. And the Sages say, it is nullified due to its insignificance [in comparison with the rest of the mixture, Ter. 5:4].
+
+footnotes:
+¹ alt., per Ramban and Rashba, "Beit Hillel say that it is lifted up at [a proportion of] one hundred and one [to one]"
 
 
 ###### Tosefta Terumot 6:6
@@ -1034,7 +1093,10 @@ A seah of impure terumah that fell inside one hundred seahs of pure terumah: Bei
 סאה תרומה שנפלה למאה ולא הספיק להגביה עד שנפלה אחרת הרי זו אסורה [ור' שמעון מתיר] אמר רבי [אלעזר בר'] שמעון בד"א בזמן שלא ידע בה ואח"כ נפלה אבל אם ידע בה ואחר כך נפלה אחרת הרי זו מותרת שכבר היה לה להעלות.
 
 
-A seah of terumah that fell into one hundred [seahs] of chullin, and he did not have enough [time] to remove it before another one fell in, behold, [the mixture] is forbidden, and Rabbi Shimon permits it. Said Rabbi Elazar son of Rabbi Shimon, in what case does this apply? When he was not aware of it, and afterwards [the second one] fell in, but if he was aware of it and afterwards the other fell in, behold, it is permitted, since it had already been neutralized*.
+A seah of terumah that fell into one hundred [seahs] of chullin, and he did not have enough [time] to remove it before another one fell in, behold, [the mixture] is forbidden, and Rabbi Shimon permits it. Said Rabbi Elazar son of Rabbi Shimon, in what case does this apply? When he was not aware of it, and afterwards [the second one] fell in, but if he was aware of it and afterwards the other fell in, behold, it is permitted, since it had already been neutralized¹.
+
+footnotes:
+¹ lit., "lifted up," i.e., he is now entitled to "lift up" a seah of the mixture and re-designate it as terumah in place of the one that fell in
 
 
 ###### Tosefta Terumot 6:7
@@ -1045,7 +1107,10 @@ A seah of terumah that fell into one hundred [seahs] of chullin, and he did not 
 [הקמחין והסלתות מעלין זה את זה דברי ר' נחמיה וחכ"א אין מעלין זה את זה לוג מים שנפל לתוך תשעים ותשעה יין ואח"כ נפל לוג שמן מעלין זה את זה דברי ר' נחמיה וחכמים אומרים אין מעלין זה את זה].
 
 
-Coarse and fine flours [can be aggregated] to neutralize one another, the words of Rabbi Nehemiah. And the Sages say, they do not neutralize one another. A *log* of water that fell inside ninety-nine of chullin wine, and afterwards a *log* of [terumah] oil fell inside -- this [the water] neutralizes that [the wine], the words of Rabbi Nehemiah. And the Sages say, they do not neutralize one another.* of water does not combine with the ninety-nine of wine to form a one hundred-*log* mixture of chullin that would neutralize the log of terumah oil. It would still be 99 against 1.
+Coarse and fine flours [can be aggregated] to neutralize one another, the words of Rabbi Nehemiah. And the Sages say, they do not neutralize one another. A *log* of water that fell inside ninety-nine of chullin wine, and afterwards a *log* of [terumah] oil fell inside -- this [the water] neutralizes that [the wine], the words of Rabbi Nehemiah. And the Sages say, they do not neutralize one another.¹ of terumah oil. It would still be 99 against 1.
+
+footnotes:
+¹ Since wine and water are different types, the one log of water does not combine with the ninety-nine of wine to form a one hundred-log mixture of chullin that would neutralize the log
 
 
 ###### Tosefta Terumot 6:8
@@ -1056,7 +1121,10 @@ Coarse and fine flours [can be aggregated] to neutralize one another, the words 
 סאה ערלה שנפלה למאתים ידע בה ואח"כ נפלה אחרת הרי זו מותרת [לפחות מכן הרי זו אסורה] עד שירבה אסור על המותר.
 
 
-A seah of orlah that fell into two hundred of chullin and he was aware of it, and afterwards another [seah of orlah] fell inside, behold, [the mixture] is permitted (less than that it is forbidden), [and thus it may continue] until the forbidden exceeds the permitted.*
+A seah of orlah that fell into two hundred of chullin and he was aware of it, and afterwards another [seah of orlah] fell inside, behold, [the mixture] is permitted (less than that it is forbidden), [and thus it may continue] until the forbidden exceeds the permitted.¹
+
+footnotes:
+¹ Note: The manuscripts lack לפחות מכן הרי זו אסורה ("less than that it is forbidden"), and the GR"A would delete it.
 
 
 ###### Tosefta Terumot 6:9
@@ -1067,7 +1135,10 @@ A seah of orlah that fell into two hundred of chullin and he was aware of it, an
 סאה תרומה שנפלה למאה ואח"כ נפלו לתוכה חולין כל שהן הרי זו מותרת סאה תרומה שנפלה למאה אין מוציאין זוגין שבה [פחות מכן מוציאין זונין שבה] לוג יין צלול שנפלו לתוך מאה לוגין עכורין אין מוציאין שמרים שבהן [פחות מכן מוציאין שמרים שבהן] לוג יין עכור שנפל [לתוך מאה] לוגין צלולין [אין] מוציאין שמרים שבו.
 
 
-A seah of terumah that fell into one hundred [of chullin] and afterwards [the entire mixture] fell into [a second batch of] chullin of any amount, behold, it is permitted. A seah of terumah [wheat] that fell into one hundred [of chullin wheat], we do not subtract the *zunim* (an inedible type of wheat that grows among regular wheat) that is in it (i.e., it may count toward the one hundred). A *log* of clear wine that fell into one hundred *logs* of cloudy (i.e., unfiltered) wine, we do not subtract the sediment that is in it (i.e., in the cloudy wine). A *log* of cloudy wine that fell into into one hundred *logs* of clear [wine], we do not subtract the sediment that is in it*.
+A seah of terumah that fell into one hundred [of chullin] and afterwards [the entire mixture] fell into [a second batch of] chullin of any amount, behold, it is permitted. A seah of terumah [wheat] that fell into one hundred [of chullin wheat], we do not subtract the *zunim* (an inedible type of wheat that grows among regular wheat) that is in it (i.e., it may count toward the one hundred). A *log* of clear wine that fell into one hundred *logs* of cloudy (i.e., unfiltered) wine, we do not subtract the sediment that is in it (i.e., in the cloudy wine). A *log* of cloudy wine that fell into into one hundred *logs* of clear [wine], we do not subtract the sediment that is in it¹.
+
+footnotes:
+¹ but see Yerushalmi, holding that it is subtracted in this case
 
 
 ###### Tosefta Terumot 6:10
@@ -1078,7 +1149,10 @@ A seah of terumah that fell into one hundred [of chullin] and afterwards [the en
 שאור שבלל לו בשאור אחר והחמיץ בו את העיסה אם אין באיסור נותן טעם מותר חטין בשעורים יבור טחנן בנותן טעם [גריסין בעדשים יבור בשלן בנותן טעם] ר' יוסי אומר גריס של פול וגריס של טפיח הרי אלו מין אחד וכן היה רבי יוסי אומר שתי קופות אחת של חולין ואחת של תרומה ונפלה סאה של תרומה לתוך אחת מהן ואין ידוע לאיזה מהן נפלה שתיהן מותרות.
 
 
-[A batch of terumah] leaven that got mixed up with another [batch of] leaven, and it caused the dough to rise, if the forbidden [portion] does not impart taste, it is permitted. Wheat with barley -- [if they are] sifted [and] ground [together such that they cannot be differentiated], [if the barley does not] impart taste, it is permitted. Beans with lentils, [if they are] sifted [and] cooked [together], [if the beans do not not] impart taste [it is permitted]. Rabbi Yosei says, a cooked dish of beans and a cooked dish of *tofach**, behold, they are [considered] one kind. And moreover Rabbi Yosei says, two baskets, one of chullin and one of terumah, and a seah of terumah fell into one of them and he does not know into which of them it fell, both of them are permitted.
+[A batch of terumah] leaven that got mixed up with another [batch of] leaven, and it caused the dough to rise, if the forbidden [portion] does not impart taste, it is permitted. Wheat with barley -- [if they are] sifted [and] ground [together such that they cannot be differentiated], [if the barley does not] impart taste, it is permitted. Beans with lentils, [if they are] sifted [and] cooked [together], [if the beans do not not] impart taste [it is permitted]. Rabbi Yosei says, a cooked dish of beans and a cooked dish of *tofach*¹, behold, they are [considered] one kind. And moreover Rabbi Yosei says, two baskets, one of chullin and one of terumah, and a seah of terumah fell into one of them and he does not know into which of them it fell, both of them are permitted.
+
+footnotes:
+¹ a barley-like seed
 
 
 ###### Tosefta Terumot 6:11
@@ -1089,7 +1163,10 @@ A seah of terumah that fell into one hundred [of chullin] and afterwards [the en
 שתי קופות [בשתי מגורות שתי מגורות בשתי עליות שתי מגורות בעליה אחת הרי אלו יעלו [ר' יהודה אומר לא יעלו] ר' שמעון אומר אפילו הן בשתי עיירות מעלות זו את זו בזו מאה ובזו אין מאה הריני אומר לתוך מאה נפלה אחת מדומעת ואחת שאינה מדומעת הריני אומר לתוך מדומעת נפלה.
 
 
-Two boxes in two attics, two storage bins in one attic*, behold, these are lifted up. Rabbi Yehuda says, they are not lifted up. Rabbi Shimon says, even if they are in two cities, one lifts up the terumah of the other (Ter. 4;12). [If there were] one hundred [in one city] and there were not one hundred [in the other city], [he may declare,] "Behold, I say, that inside the one hundred fell one [with the potential to create] a forbidden mixture and one without [the potential to create] a forbidden mixture, behold, I say that inside the forbidden mixture it fell (thus creating a ratio of 101 to 1)."
+Two boxes in two attics, two storage bins in one attic¹, behold, these are lifted up. Rabbi Yehuda says, they are not lifted up. Rabbi Shimon says, even if they are in two cities, one lifts up the terumah of the other (Ter. 4;12). [If there were] one hundred [in one city] and there were not one hundred [in the other city], [he may declare,] "Behold, I say, that inside the one hundred fell one [with the potential to create] a forbidden mixture and one without [the potential to create] a forbidden mixture, behold, I say that inside the forbidden mixture it fell (thus creating a ratio of 101 to 1)."
+
+footnotes:
+¹ tr. follows MS Erfurt; the printed text has "two attics"
 
 
 ###### Tosefta Terumot 6:12
@@ -1133,7 +1210,10 @@ He had before him two boxes [of terumah], one of wheat and one of barley, and on
 היו לפניו שתי קופות אחת של תרומה ואחת של חולין ולפניהן שתי סאין אחת של תרומה ואחת של חולין ונפלו משתיהן לתוך שתיהן ואין ידוע אם מזו לתוך זו ואם מזו לתוך זו הריני אומר תרומה לתוך תרומה נפלה חולין לתוך חולין נפלו אם היה טבל מעשר ראשון ומעשר שני הרי זה אסור שלא התירו ספק מדומע אלא [שיש] לו מתירין.
 
 
-He had before him two containers, one of terumah and one of chullin, and in front of them (i.e., the containers) were two seahs [of produce], one of terumah and one of chullin. And [produce] fell from these two inside those two, and it is unknown if this [produce fell] inside that [container], or if that [produce fell] inside this [container], he can operate under the assumption that the terumah [produce] fell inside the terumah [container], and the chullin inside the chullin. If it was untithed produce, first tithe, or second tithe, behold, it is forbidden [to make such an assumption], as we do not permit [a designation of status where there is] a doubt as to whether it is a forbidden mixture, except where there are permissible factors (i.e., at least one scenario in which everything is permissible).* containers permitted, no declaration is allowed. (See Minchat Yitzchak here.)
+He had before him two containers, one of terumah and one of chullin, and in front of them (i.e., the containers) were two seahs [of produce], one of terumah and one of chullin. And [produce] fell from these two inside those two, and it is unknown if this [produce fell] inside that [container], or if that [produce fell] inside this [container], he can operate under the assumption that the terumah [produce] fell inside the terumah [container], and the chullin inside the chullin. If it was untithed produce, first tithe, or second tithe, behold, it is forbidden [to make such an assumption], as we do not permit [a designation of status where there is] a doubt as to whether it is a forbidden mixture, except where there are permissible factors (i.e., at least one scenario in which everything is permissible).¹
+
+footnotes:
+¹ Note: In the first case, since it is possible that the terumah produce landed in the terumah container, and the chullin in the chullin, the Sages permitted the designation, since both containers would be permitted. However, in the second case, if there was one container of chullin and another of untithed produce (or first/second tithe), and the seahs of terumah and chullin got mixed up, at least one of the containers would necessarily contain an impermissible mixture -- either terumah mixed with chullin or terumah mixed with untithed produce (or with first/second tithe) -- and since no retroactive designation could render both containers permitted, no declaration is allowed. (See Minchat Yitzchak here.)
 
 
 ###### Tosefta Terumot 6:16
@@ -1144,7 +1224,10 @@ He had before him two containers, one of terumah and one of chullin, and in fron
 הפריש תרומה ומעשר ראשון ומעשר שני ואין ידוע איזהו הרי זה מודד את התרומה את הראשונה ואת השניה.
 
 
-One who separates terumah and first tithe and second tithe, and does not know which is which, behold, he may measure the terumah, the first tithe, and the second tithe*.
+One who separates terumah and first tithe and second tithe, and does not know which is which, behold, he may measure the terumah, the first tithe, and the second tithe¹.
+
+footnotes:
+¹ i.e., as a last resort to determine which pile is which, despite the general prohibition against measuring terumah
 
 
 
@@ -1235,7 +1318,11 @@ If they gave an Israelite terumah from the house of his mother's father [who is 
 הגונב תרומת הקדש ולא אכלה משלם את הקרן ואין משלם את החומש וכפל אין בה שנאמר (שמות כ״ב:ח׳) ישלם [שנים] לרעהו ולא להקדש אכלה משלם [שני קרנים וחומש] קרן וחומש מן החולין והן נעשין [קדש כתרומה] קרן [נותן] לגזבר וחומש לבעלים בקרן מועלין בחומש זה אין מועלין חומש שני תרומה [נותן] לגזבר [וחומש לבעלים] רבי מאיר מחייב בקופה שניה בחלה רבי יוסי פוטר וחכמים אומרים מדומע פטור מן החלה ספק מדומע נאכל משום דמע וחייב בחלה.
 
 
-One who steals terumah of dedicated [produce] (i.e., terumah dedicated to the Temple by a priest) but does not eat it pays the principal but does not pay the fifth, or double the principal (but see Ter. 6:4), for it says (Ex. 22:8), "he pays double to his *neighbor*," and not "[he pays double] to the *Temple treasury*." [But if] he ate the terumah, he pays double the principal and a fifth*. A principal and a fifth is from chullin, and they are made holy like terumah. The principal is given to the treasurer, and the fifth is given to the property owner [from whom he stole]. As to the principal, [it is subject to the prohibition against] misuse of consecrated property. As to the fifth, it is not [subject to the prohibition against] misuse of consecrated property. A second fifth of terumah is given to the Temple treasurer*. § [Regarding a situation where terumah fell into either a basket of terumah or a basket of chullin, and it is not known which (Ter. 7:5),] Rabbi Meir renders the second basket liable in challah, [but] Rabbi Yosei exempts it. And the Sages say, *medumma* (a mixture of terumah and chullin) is exempt from challah, [and] doubtful *medumma* is eaten [by the priests] on account of *dema* (i.e., the potential terumah within the mixture), and is liable in challah.
+One who steals terumah of dedicated [produce] (i.e., terumah dedicated to the Temple by a priest) but does not eat it pays the principal but does not pay the fifth, or double the principal (but see Ter. 6:4), for it says (Ex. 22:8), "he pays double to his *neighbor*," and not "[he pays double] to the *Temple treasury*." [But if] he ate the terumah, he pays double the principal and a fifth¹. A principal and a fifth is from chullin, and they are made holy like terumah. The principal is given to the treasurer, and the fifth is given to the property owner [from whom he stole]. As to the principal, [it is subject to the prohibition against] misuse of consecrated property. As to the fifth, it is not [subject to the prohibition against] misuse of consecrated property. A second fifth of terumah is given to the Temple treasurer². § [Regarding a situation where terumah fell into either a basket of terumah or a basket of chullin, and it is not known which (Ter. 7:5),] Rabbi Meir renders the second basket liable in challah, [but] Rabbi Yosei exempts it. And the Sages say, *medumma* (a mixture of terumah and chullin) is exempt from challah, [and] doubtful *medumma* is eaten [by the priests] on account of *dema* (i.e., the potential terumah within the mixture), and is liable in challah.
+
+footnotes:
+¹ alt., "a principle and two fifths" (GR"A); "two fifths" (MS Vienna)
+² see GR"A, omitting וחומש לבעלים, "and a fifth to the owners."
 
 
 ###### Tosefta Terumot 7:9
@@ -1257,7 +1344,10 @@ Rabbi Eliezer says, they make repayment from one kind on behalf of another kind,
 האוכל את הטבל משלם מן הלקט ומן השכחה ומן הפאה מן התבואה שלא הביאה שליש דברי ר' אליעזר ר"ע אומר אין משלמין דבר שלא בא לעונת המעשרות א"ר נתן היה ר' אלעזר אומר ימתין עד [שתבא] שבת ויצא לחצר ויגמור.
 
 
-One who eats untithed produced makes repayment from the gleanings, from the forgotten sheaves, from the peah (the corners of the field set aside for the poor), and from produce that has not grown at least a third, the words of Rabbi Eliezer. [But] Rabbi Akiva says, they do not make repayment with something that is not subject to tithes. [On the subject of eating untithed produce,] said Rabbi Natan, "Rabbi Eliezer would say, [with respect to one who began casually eating a cluster of untithed grapes in the field*, he is permitted to wait until the arrival of the Sabbath and exit the courtyard and finish [eating them in the field]."
+One who eats untithed produced makes repayment from the gleanings, from the forgotten sheaves, from the peah (the corners of the field set aside for the poor), and from produce that has not grown at least a third, the words of Rabbi Eliezer. [But] Rabbi Akiva says, they do not make repayment with something that is not subject to tithes. [On the subject of eating untithed produce,] said Rabbi Natan, "Rabbi Eliezer would say, [with respect to one who began casually eating a cluster of untithed grapes in the field¹, he is permitted to wait until the arrival of the Sabbath and exit the courtyard and finish [eating them in the field]."
+
+footnotes:
+¹ see Ter. 8:3, Beitzah 35a:10-11)
 
 
 ###### Tosefta Terumot 7:11
@@ -1279,7 +1369,10 @@ Rabbi Yehoshua says, [if] blood is on a loaf of bread, one may scrape the place 
 האוכל את הנמלה ואת הכנה שבתבואה חייב את הזיז שבעדשים ואת יתושין שבכליסין ואת התולעים שבתמרים ושבגרוגרות פטור פירשו וחזרו חייב את התולעים שבעיקרי אלנות ואת הקפה שבירק חייב יבחושין שביין ושבחומץ הרי אלו [אסורין] ר' יהודה אומר [מסננין] את היין ואת החומץ המברך על החמה הרי זה דרך אחרת.
 
 
-One who eats an ant or a louse that is in produce is liable. [One who eats] a mite that is in lentils, or a gnat that is in *k'lisin* (a carob-like fruit), or a worm that is in dates or figs, is exempt. [The Sages then] reconsidered and changed their mind [and rendered him] liable. [One who eats] a worm in tree roots, or a [different species of] worm in vegetables is liable. [If he consumed] a red gnat within wine or vinegar, behold, this is permitted*. [On the subject of wine and vinegar,] Rabbi Yehudah says, those who filter wine or vinegar, and those who make a blessing over the sun (*birkat hachama*, a blessing made every 28 years), behold, these are foreign (i.e., heretical) practices.
+One who eats an ant or a louse that is in produce is liable. [One who eats] a mite that is in lentils, or a gnat that is in *k'lisin* (a carob-like fruit), or a worm that is in dates or figs, is exempt. [The Sages then] reconsidered and changed their mind [and rendered him] liable. [One who eats] a worm in tree roots, or a [different species of] worm in vegetables is liable. [If he consumed] a red gnat within wine or vinegar, behold, this is permitted¹. [On the subject of wine and vinegar,] Rabbi Yehudah says, those who filter wine or vinegar, and those who make a blessing over the sun (*birkat hachama*, a blessing made every 28 years), behold, these are foreign (i.e., heretical) practices.
+
+footnotes:
+¹ מותרין not אסורין ("forbidden") (see Lieberman and GR"A)
 
 
 ###### Tosefta Terumot 7:13
@@ -1367,7 +1460,11 @@ It so happened that a dead snake was found in a wine cistern and they came and a
 לגין שהניחו בשידה [בתיבה הרי זה] אסור בדקן והניחן הרי זה מותר לגין [בתיקן] הרי זה אסור בדק והניח ה"ז מותר נתנו בבור אפילו עמוק מאה אמה הרי זה אסור נתנו במגדל אפילו גבוה מאה אמה הרי זה אסור בטרקלין אפילו מצויר מסוייד הרי זה אסור מכסין ולא פוקקין ואם היה פקק [ה"ז מותר] כמה יהא בנקב כדי שתכנס בו אצבע קטנה של קטן נקורי [תבשיל] וקלח של כרוב וכל דבר שיש בו לחה אסור ר"ש בן מנסיא אומר יזרוק את הניקור ואוכל את השאר פטריות אסורות מפני סכנת נפשות נקר בתאנה ונעשית גרוגרת בתמרה ונעשית יבשה שתיהן מותרות ראה צפור שנקרה בתאנה ועכבר מנקר באבטיח שניהן אסורין שאני אומר שמא נקורין היו אבטיח שניקר ואכלו ממנו עשרה בני אדם השאר הרי זה אסור וכן חבית שנתגלתה ושתו הימנה עשרה בני אדם השאר הרי זה אסור.
 
 
-A[n unsealed] flask that is placed in a litter or a chest [and then forgotten], behold, it is forbidden (see Y. Ter. VIII.3.21). [If] he checked them (i.e., the litter or the chest) and then placed it there, behold, it is permitted. [With respect to] a flask in its case, behold, it is forbidden. [If] he checked and then placed it there, behold, it is permitted. If he put it in a pit, even if it is one hundred *amot* deep, behold, it is forbidden. [If] he put it on top of a tower, even if it is one hundred *amot* high, behold, it is forbidden. [If he places it in] his drawing room (טרקלין), even if it is lime-plastered and decorated (i.e., like a palace, where one would not expect to find a snake), behold, it is forbidden. [If] they were covered but not corked, or if the cork is split*, behold, it is permitted. *How big must the hole be*?* Big enough to stick a child's little finger inside. [With respect to] puncture marks in cooked foods or cabbage stalks, and anything that is moist, it is forbidden (see Ter. 8:6). Rabbi Shimon ben Manasya says, he can throw out [the portion containing] the puncture marks and eat the rest. Mushrooms are forbidden due to the danger to life. A puncture mark in a fig that was made into a dried fig, [or] on a date that was made into a dried [date], both of them are permitted. [If] he saw a bird that made a hole [with its beak] in a fig, [or] a mouse that bit a hole in a watermelon, they are both forbidden, for I say, lest there were puncture marks [beforehand]. [If] a watermelon had puncture marks and ten people ate from it -- the remainder, behold, [remains] forbidden. And likewise with a barrel [of wine] that was exposed and ten people drank from it -- the remainder, behold, [remains] forbidden.
+A[n unsealed] flask that is placed in a litter or a chest [and then forgotten], behold, it is forbidden (see Y. Ter. VIII.3.21). [If] he checked them (i.e., the litter or the chest) and then placed it there, behold, it is permitted. [With respect to] a flask in its case, behold, it is forbidden. [If] he checked and then placed it there, behold, it is permitted. If he put it in a pit, even if it is one hundred *amot* deep, behold, it is forbidden. [If] he put it on top of a tower, even if it is one hundred *amot* high, behold, it is forbidden. [If he places it in] his drawing room (טרקלין), even if it is lime-plastered and decorated (i.e., like a palace, where one would not expect to find a snake), behold, it is forbidden. [If] they were covered but not corked, or if the cork is split¹, behold, it is permitted. *How big must the hole be²?* Big enough to stick a child's little finger inside. [With respect to] puncture marks in cooked foods or cabbage stalks, and anything that is moist, it is forbidden (see Ter. 8:6). Rabbi Shimon ben Manasya says, he can throw out [the portion containing] the puncture marks and eat the rest. Mushrooms are forbidden due to the danger to life. A puncture mark in a fig that was made into a dried fig, [or] on a date that was made into a dried [date], both of them are permitted. [If] he saw a bird that made a hole [with its beak] in a fig, [or] a mouse that bit a hole in a watermelon, they are both forbidden, for I say, lest there were puncture marks [beforehand]. [If] a watermelon had puncture marks and ten people ate from it -- the remainder, behold, [remains] forbidden. And likewise with a barrel [of wine] that was exposed and ten people drank from it -- the remainder, behold, [remains] forbidden.
+
+footnotes:
+¹ חוצץ (see MS Erfurt)
+² i.e., to render the flask susceptible to poison
 
 
 ###### Tosefta Terumot 7:21
@@ -1378,7 +1475,10 @@ A[n unsealed] flask that is placed in a litter or a chest [and then forgotten], 
 אין [מערבין] תרומות טהורות תלויות זו בזו אבל [מערבין] תרומה שנטמאת בולד הטומאה עם תרומה שנטמאת באב הטומאה אף על פי שמוסיפין טומאה על טומאתה [אם אמר תלויה טהורה] היא הרי זו טהורה אם אמר הריני מניחה עד שאשאל עליה ה"ז [טמאה] נולד [לככר] ספק טומאה [ובתוך ידו ספק טומאה שעל גבי השלחן] נוטלה ומניחה במקום המוצנע.
 
 
-They may not mix together pure terumah [and] doubtful [terumah]* with each other, but they may mix together terumah that became impure through a secondary source of impurity with terumah that became impure through a primary source of impurity, even though impurity is added onto impurity. If he said, "This doubtful [terumah] is pure," behold, it is pure! If he said, "It is incumbent on me to wait until I find out about [its status]," behold it is impure! [If] a doubt arose concerning impurity in a loaf of bread next to him, [or] a doubt concerning the impurity [of a loaf of bread] on his table, he takes it and secretes it in a hidden place.
+They may not mix together pure terumah [and] doubtful [terumah]¹ with each other, but they may mix together terumah that became impure through a secondary source of impurity with terumah that became impure through a primary source of impurity, even though impurity is added onto impurity. If he said, "This doubtful [terumah] is pure," behold, it is pure! If he said, "It is incumbent on me to wait until I find out about [its status]," behold it is impure! [If] a doubt arose concerning impurity in a loaf of bread next to him, [or] a doubt concerning the impurity [of a loaf of bread] on his table, he takes it and secretes it in a hidden place.
+
+footnotes:
+¹ i.e., terumah as to which there is a doubt as to its purity (see Lieberman)
 
 
 ###### Tosefta Terumot 7:22
@@ -1389,7 +1489,10 @@ They may not mix together pure terumah [and] doubtful [terumah]* with each other
 חבית שנשברה בגת [התחתונה והעליונה] טמאה הכל מודים שתרד [ותדמע ואל ידמענה] ביד.
 
 
-A jar that broke in the lower winepress, and the upper winepress [contains] impure [wine], all agree that it should flow down and create *medumma* [on its own accord], and not to make it *medumma* with his own hands.*
+A jar that broke in the lower winepress, and the upper winepress [contains] impure [wine], all agree that it should flow down and create *medumma* [on its own accord], and not to make it *medumma* with his own hands.¹
+
+footnotes:
+¹ Note: The GR"A, following Ter. 8:9, switches "upper" and "lower," and replaces "medumma" with "impure."
 
 
 ###### Tosefta Terumot 7:23
@@ -1458,7 +1561,10 @@ One hundred rows of [terumah plants] and one of chullin [plants] -- they are all
 המנכש עם הנכרי בחסית אע"פ שפירותיו טבל [לא יאכל מפירותיהן עראי] ר"ש בן אלעזר אומר במוצאי שביעית עם ישראל מותר.
 
 
-One who pulls weeds among [terumah] leeks with a Gentile (alt., "with a Samaritan"), even though its produce is untithed, he may not eat casually* eat casually") among the produce [of leeks]. Rabbi Shimon ben Elazar says, right after shevi'it, he is permitted [to eat casually if he is weeding alongside] a Jew.
+One who pulls weeds among [terumah] leeks with a Gentile (alt., "with a Samaritan"), even though its produce is untithed, he may not eat casually¹ among the produce [of leeks]. Rabbi Shimon ben Elazar says, right after shevi'it, he is permitted [to eat casually if he is weeding alongside] a Jew.
+
+footnotes:
+¹ cf. Ter. 9:7 ("he may eat casually")
 
 
 ###### Tosefta Terumot 8:6
@@ -1469,7 +1575,10 @@ One who pulls weeds among [terumah] leeks with a Gentile (alt., "with a Samarita
 [המפריש חבילי תלתן של מעשר הרי זה פודה את העץ ואת הזרע] רבי נתן בר יוסף אומר שתילי בצלים עד ג' שנים אסורין מכאן ואילך מותרין.
 
 
-One who separates [terumah from] bundles of fenugreek of tithes*, behold, he [must] redeem the stalk as well as the seed (see Ter. 10:6). Rabbi Natan son of Rabbi Yosef says, saplings of [terumah] onions are forbidden until three years have past, and afterwards are permitted.
+One who separates [terumah from] bundles of fenugreek of tithes¹, behold, he [must] redeem the stalk as well as the seed (see Ter. 10:6). Rabbi Natan son of Rabbi Yosef says, saplings of [terumah] onions are forbidden until three years have past, and afterwards are permitted.
+
+footnotes:
+¹ alt. "on behalf of second tithe" (MS Erfurt)
 
 
 ###### Tosefta Terumot 8:7
@@ -1502,7 +1611,10 @@ A [terumah] apple that was chopped up and placed inside [chullin] dough, and it 
 [שאור של תרומה שנפל לתוך העיסה והגביהו ואח"כ נתחמץ מותר שאור של שביעית שנפל לתוך העיסה ידע בו ואח"כ נתחמץ מותר] שאור של תרומה ושל שביעית שנפל לתוך העיסה לא בזה כדי לחמץ ולא בזה כדי לחמץ ונצטרפו וחימצו אסור לזרים ר' אליעזר בר' שמעון מתיר לזרים היה בזה כדי לחמץ ובזה כדי לחמץ ונצטרפו וחימצו אסור לכהנים ר' אליעזר בר' שמעון מתיר לכהנים.
 
 
-Terumah sourdough that fell inside a batch of dough and was lifted up, and afterwards [made the dough] sour, it is permitted. Sourdough from seventh-year produce that fell inside a batch of dough, and he was aware of it, and afterwards it became sour, it is permitted*. Terumah and seventh-year sourdough that [both] fell inside a batch of dough, and neither fell inside in order for it to cause leavening, and they got mixed up [in the dough], and it became leavened, it is forbidden to non-Kohanim. Rabbi Elazar son of Rabbi Shimon permits it to non-Kohanim. [If] this one fell inside in order to cause leavening, or that one fell inside in order to cause leavening, and they got mixed up, and it became leavened, it is forbidden even to Kohanim. Rabbi Elazar son of Rabbi Shimon permits it to Kohanim.
+Terumah sourdough that fell inside a batch of dough and was lifted up, and afterwards [made the dough] sour, it is permitted. Sourdough from seventh-year produce that fell inside a batch of dough, and he was aware of it, and afterwards it became sour, it is permitted¹. Terumah and seventh-year sourdough that [both] fell inside a batch of dough, and neither fell inside in order for it to cause leavening, and they got mixed up [in the dough], and it became leavened, it is forbidden to non-Kohanim. Rabbi Elazar son of Rabbi Shimon permits it to non-Kohanim. [If] this one fell inside in order to cause leavening, or that one fell inside in order to cause leavening, and they got mixed up, and it became leavened, it is forbidden even to Kohanim. Rabbi Elazar son of Rabbi Shimon permits it to Kohanim.
+
+footnotes:
+¹ alt., "forbidden" (see Raibag of Vilna)
 
 
 ###### Tosefta Terumot 8:10
@@ -1571,7 +1683,12 @@ A forbidden cut [of meat] that got mixed up with [permitted] cuts, even if they 
 דג טמא שכבשו עם דג טהור [וכן] גרב שמחזיק סאתים שבו משקל עשרה [זוז ביהודה] שהן עשר סלעים בגליל דג טמא צירו אסור רבי יהודה אומר רביעית בסאתים ר' יוסי אומר א' מששה עשר בו א"ר שמעון בן מנסיא אין לך גרב שמחזיק סאתים [שאין בו] משקל עשרה [זוז] ביהודה שהן י' סלעים בגליל דג טמא שאין בו רביעית א"ר יוסי בר יהודה בד"א בזמן ששולה ומניח לפניו ומצא בו כשיעור הזה אבל אם היה נוטל וזורק ראשון אע"פ שמצא בו יתר מכשיעור הזה מותר.
 
 
-Unclean fish which was pickled with clean fish: Any* jug that contains two *seahs*, that contains the weight of ten *zuz* in Judean [measure] -- which is ten*) *selas* in Galilean [measure] -- of unclean fish, the brine is forbidden. Rabbi Yehuda says: [it needs be] a *revi'it* (i.e., a quarter of a *log*) in two *seahs* [to be forbidden]. Rabbi Yosei says: [less than] one-sixteenth of [the mixture]. Said Rabbi Shimon son of Menasya, there is no such thing as a "jug that contains two *seahs*" that does not contain the weight of ten *zuz* in Judean [measure] which are ten (alt., "five") *selahs* in Galilean [measure]. [Concerning] unclean fish that does not weigh [at least] a *revi'it*, said Rabbi Yosei son of Rabbi Yehuda, in what case does this rule apply? In a situation where he takes it out and sets it down before him and discovered that it measured this much, but if he was taking it and tossing it one by one*, even if he discovered that it measured more than this much, it is permitted.
+Unclean fish which was pickled with clean fish: Any¹ jug that contains two *seahs*, that contains the weight of ten *zuz* in Judean [measure] -- which is ten² *selas* in Galilean [measure] -- of unclean fish, the brine is forbidden. Rabbi Yehuda says: [it needs be] a *revi'it* (i.e., a quarter of a *log*) in two *seahs* [to be forbidden]. Rabbi Yosei says: [less than] one-sixteenth of [the mixture]. Said Rabbi Shimon son of Menasya, there is no such thing as a "jug that contains two *seahs*" that does not contain the weight of ten *zuz* in Judean [measure] which are ten (alt., "five") *selahs* in Galilean [measure]. [Concerning] unclean fish that does not weigh [at least] a *revi'it*, said Rabbi Yosei son of Rabbi Yehuda, in what case does this rule apply? In a situation where he takes it out and sets it down before him and discovered that it measured this much, but if he was taking it and tossing it one by one³, even if he discovered that it measured more than this much, it is permitted.
+
+footnotes:
+¹ כָּל not וכן (see GR"A, Ter. 10:8)
+² alt., חָמֵשׁ ("five") (see ibid.)
+³ ראשון ראשון (see Chisdai David)
 
 
 ###### Tosefta Terumot 9:2
@@ -1593,7 +1710,10 @@ Unclean fish that was pickled with clean fish: He washes [the clean fish] thorou
 אלו הן מיני חסיות הלוף והשום והבצלים והקפלוטות ר' יהודה אומר אין לך מיני חסיות אלא קפלוט בלבד.
 
 
-These are the types of *chasiot**: the *lof*, the garlic, and the onions, and the porrets. Rabbi Yehuda says, there are no "types" of *chasiot* except for porrets.
+These are the types of *chasiot*¹: the *lof*, the garlic, and the onions, and the porrets. Rabbi Yehuda says, there are no "types" of *chasiot* except for porrets.
+
+footnotes:
+¹ plants belonging to the leek family
 
 
 ###### Tosefta Terumot 9:4
@@ -1604,7 +1724,12 @@ These are the types of *chasiot**: the *lof*, the garlic, and the onions, and th
 ר' יוסי אומר כובשין בצלין של תרומה בחומץ של חולין ואין כובשין בצלין של תרומה בחומץ של תרומה ואין צריך לומר בצלים של חולין בחומץ של תרומה ר' עקיבה אומר כל המתבשלין זה עם זה מותרין עם הבשר בשר בבשר אסור [וכולן שנתבשלו זה עם זה הרי אלו] אסורין רבי אליעזר אומר כבד אוסרת ונאסרת רבי ישמעאל בר' יוחנן בן ברוקה אומר שלוקה אוסרת ואינה נאסרת [מתובלת] אוסרת ונאסרת.
 
 
-Rabbi Yosei says, we may pickle terumah onions in chullin vinegar, but we may not pickle terumah onions in terumah vinegar*, and it goes without saying that chullin onions in terumah vinegar [is forbidden]. Rabbi Akiva says, all [foods] cooked together are permitted with meat* with meat". [Terumah] meat [cooked] with [chullin] meat is forbidden, and all [foods] that are [both] cooked and mixed together (following MS Erfurt), behold, they are forbidden. Rabbi Eliezer says, liver renders [other foods] forbidden, and is rendered forbidden [by other foods]* rendered forbidden" (MS Erfurt; see also Ter. 10:11). Rabbi Yishmael son of Rabbi Yochanan ben Berokah says, stewed [liver] renders [other foods] forbidden and is not rendered forbidden [by other foods]. Boiled [liver] renders [other foods] forbidden and is rendered forbidden [by other foods].
+Rabbi Yosei says, we may pickle terumah onions in chullin vinegar, but we may not pickle terumah onions in terumah vinegar¹, and it goes without saying that chullin onions in terumah vinegar [is forbidden]. Rabbi Akiva says, all [foods] cooked together are permitted with meat². [Terumah] meat [cooked] with [chullin] meat is forbidden, and all [foods] that are [both] cooked and mixed together (following MS Erfurt), behold, they are forbidden. Rabbi Eliezer says, liver renders [other foods] forbidden, and is rendered forbidden [by other foods]³. Rabbi Yishmael son of Rabbi Yochanan ben Berokah says, stewed [liver] renders [other foods] forbidden and is not rendered forbidden [by other foods]. Boiled [liver] renders [other foods] forbidden and is rendered forbidden [by other foods].
+
+footnotes:
+¹ "but...vinegar" omitted by MS Erfurt
+² but see Ter. 10:11, "except with meat"
+³ alt., "is not rendered forbidden" (MS Erfurt; see also Ter. 10:11)
 
 
 ###### Tosefta Terumot 9:5
@@ -1615,7 +1740,11 @@ Rabbi Yosei says, we may pickle terumah onions in chullin vinegar, but we may no
 ביצים טהורות ששלקן עם ביצים טמאות אם יש בהן בנותן טעם אסורות ואם לאו מותרות ביצים ששלקן ומצא באחת מהן אפרוח אם יש בהן בנותן טעם אסורות ואם לאו מותרות גיעולי ביצים מותרין באכילה ביצים מוזרות נפש יפה תאכל מצא באחת מהן דם זורק את הדם ואוכל את השאר.
 
 
-[With regard to ritually] clean eggs that one boiled with unclean eggs: If [the unclean eggs] are of sufficient quantity to impart taste [to the clean eggs], the [clean eggs] are forbidden, and if not, they are permitted. [With regard to] eggs that one boiled and found in one of them a baby chick: If [the egg with the chick] is able to impart taste [to the clean eggs], they are forbidden, and if not, they are permitted. Abortive eggs* are permitted for eating. Spoiled eggs*: A hearty soul may eat them. [If] he found blood in one of them, he throws away the blood and eats the rest.
+[With regard to ritually] clean eggs that one boiled with unclean eggs: If [the unclean eggs] are of sufficient quantity to impart taste [to the clean eggs], the [clean eggs] are forbidden, and if not, they are permitted. [With regard to] eggs that one boiled and found in one of them a baby chick: If [the egg with the chick] is able to impart taste [to the clean eggs], they are forbidden, and if not, they are permitted. Abortive eggs¹ are permitted for eating. Spoiled eggs²: A hearty soul may eat them. [If] he found blood in one of them, he throws away the blood and eats the rest.
+
+footnotes:
+¹ גיעולי ביצים (see Jastrow); alt., "scalded eggs [cooked with unclean eggs]" (see Rashi, Hul. 64b:2)
+² ביצים מוזרות (lit. "strange eggs") (see Hul. 12:3)
 
 
 ###### Tosefta Terumot 9:6
@@ -1648,7 +1777,11 @@ A person may place a [terumah] pressed-fig cake or dried [terumah] figs inside f
 אין עושין את היין אלונתית ואת השמן ערב [ואם עשה את היין אלונתית ואת השמן ערב] סך את השמן ואין סך יין [וחומץ] השמן דרכו לסיכה יין [וחומץ] אין דרכן לסיכה.
 
 
-We may not [use terumah spices to] produce *aluntit* wine*, or spiced oil, and if one did produce *aluntit* wine or spiced oil, one may [post-facto] anoint himself with the oil but may not anoint himself with the *aluntit* wine or vinegar, as oil is ordinarily used for anointing but wine or vinegar* are not normally used for anointing.
+We may not [use terumah spices to] produce *aluntit* wine¹, or spiced oil, and if one did produce *aluntit* wine or spiced oil, one may [post-facto] anoint himself with the oil but may not anoint himself with the *aluntit* wine or vinegar, as oil is ordinarily used for anointing but wine or vinegar² are not normally used for anointing.
+
+footnotes:
+¹ =œnanthe, a health elixir made of aged wine, clear water, and balsam, either drunk or applied to the skin (see Jastrow; Avodah Zarah 30a:2)
+² Note: The GR"A strikes וחומץ ("or vinegar").
 
 
 ###### Tosefta Terumot 9:9
@@ -1670,7 +1803,11 @@ We may not [use terumah spices to] produce *aluntit* wine*, or spiced oil, and i
 זיתים של תרומה טהורים יעשו שמן טמאים לא יעשו שמן ענבים בין טמאות בין טהורות לא יעשו דברי ר' מאיר ר' יעקב אומר מודה ר"א לר' יהושע בזיתים טהורין שיעשו שמן על מה נחלקו על זיתים טמאים שר' אליעזר אומר לא יעשו ור' יהושע אומר יעשו וענבים טהורות יעשו וטמאות לא יעשו א"ר יהודה מודה ר' יהושע לר' אליעזר בזיתים [טהורים] ובענבים טהורות שיעשו על מה נחלקו על הטמאים שר"א אומר לא יעשו ורבי יהושע אומר יעשו אמר רבי לא נחלקו ר"א ורבי יהושע על זיתים טהורין שיעשו ועל [ענבים טמאים שלא יעשו על מה נחלקו על זיתים טמאים ועל] ענבים טהורות שר"א אומר לא יעשו.
 
 
-Pure terumah olives may be made into oil, [but] impure [olives] are not made into oil. [With respect to terumah] grapes, whether impure or pure, they should not be made [into wine], the words of Rabbi Meir. Rabbi Ya'akov says, Rabbi Eliezer agrees with Rabbi Yehoshua that pure olives may be made into oil. *What did they disagree on?* About impure olives -- that Rabbi Eliezer says they may not be made [into oil], and Rabbi Yehoshua says, they may be made [into oil].* And [with respect to] pure grapes, that they may be made into [into wine], and impure [grapes] may not be made [into wine]. Said Rabbi Yehuda, Rabbi Yehoshua agrees with Rabbi Eliezer with [respect to] pure olives and with [respect to] pure grapes. *What did they disagree on?* About impure [olives and grapes]. For Rabbi Eliezer says, they may not be made [into oil and wine, respectively], and Rabbi Yehoshua says, they may be made [into oil and wine]. Said Rebbi, Rabbi Eliezer and Rabbi Yehoshua did not disagree about pure olives that are made [into oil] or about impure grapes that are not made [into wine]. *What did they disagree on?* About impure olives and about pure grapes, that Rabbi Eliezer says, they may not be made [into oil and wine], and Rabbi Yehoshua says they may be made [into oil and wine].*
+Pure terumah olives may be made into oil, [but] impure [olives] are not made into oil. [With respect to terumah] grapes, whether impure or pure, they should not be made [into wine], the words of Rabbi Meir. Rabbi Ya'akov says, Rabbi Eliezer agrees with Rabbi Yehoshua that pure olives may be made into oil. *What did they disagree on?* About impure olives -- that Rabbi Eliezer says they may not be made [into oil], and Rabbi Yehoshua says, they may be made [into oil].¹ And [with respect to] pure grapes, that they may be made into [into wine], and impure [grapes] may not be made [into wine]. Said Rabbi Yehuda, Rabbi Yehoshua agrees with Rabbi Eliezer with [respect to] pure olives and with [respect to] pure grapes. *What did they disagree on?* About impure [olives and grapes]. For Rabbi Eliezer says, they may not be made [into oil and wine, respectively], and Rabbi Yehoshua says, they may be made [into oil and wine]. Said Rebbi, Rabbi Eliezer and Rabbi Yehoshua did not disagree about pure olives that are made [into oil] or about impure grapes that are not made [into wine]. *What did they disagree on?* About impure olives and about pure grapes, that Rabbi Eliezer says, they may not be made [into oil and wine], and Rabbi Yehoshua says they may be made [into oil and wine].²
+
+footnotes:
+¹ Note: MS Erfurt switches the positions of Rabbi Eliezer and Rabbi Yehoshua.
+² Note: The addition of the clause "and ... made" follows the Yerushalmi and MSS.
 
 
 ###### Tosefta Terumot 9:11
@@ -1681,7 +1818,12 @@ Pure terumah olives may be made into oil, [but] impure [olives] are not made int
 תרומה ניתנה לאכילה ולשתיה ולסיכה לאכול דבר שדרכו לאכול ולשתות דבר שדרכו לשתות ולסוך דבר שדרכו לסוך כיצד לאכול דבר שדרכו לאכול אין מחייבין אותו לאכול קנובות של ירק ולא פת שעיפשה ולא תבשיל שעברה צורתו ר' חנינא סגן הכהנים אומר תרומה שנפסלה מלאכול אדם והכלב יכול לאכלה מטמא טומאת אוכלין ושורפין [אותה במקומה] כיצד לשתות דבר שדרכו לשתות אין מחייבין אותו להיות גומע אניגרון [וסניגרון] ולשתות יין בשמריו החושש בשיניו לא יגמע בהן את החומץ ויהא פולט אבל מגמע ובולע ומטבל כדרכו ואינו חושש החושש בגרונו לא יערענו בשמן אבל נותן שמן הרבה לתוך אניגרון ובולע כיצד לסוך דבר שדרכו לסוך סך אדם שמן ע"ג מכתו ובלבד שלא יטול במוך ובמטלית ויתן על גבי מכתו החושש בראשו וכל מי שעלו לו חטטין סך את השמן ואינו סך יין וחומץ שהשמן דרכו לסיכה יין וחומץ אין דרכן לסיכה.
 
 
-Terumah may be used for eating or for drinking or for anointing (alt., "rubbing"). One may [only] eat what is normally used for eating. One may [only] drink what is normally used for drinking. And one may [only] anoint with what is normally used for anointing. *How does one "eat what is normally used for eating"?* We do not require him to eat *k'novot**, nor moldy bread, nor a cooked dish that has spoiled (lit., "lost its shape"). Rabbi Chananiah, the Deputy High Priest, says, that which has become disqualified from being eaten by a person, but is still fit for a dog to eat, may [still] impart the impurity of food-impurity, and we must burn it in its place. *How does one "drink what is normally used for drinking"?* We do not require him to swallow *anigron** or *achsigaron**, or to drink wine with its dregs. One who is concerned about the pain in his teeth may not sip [terumah] vinegar through them (cf. Shab. 14:4) and spit it out, but he may sip and swallow it. And he may dip [his food into vinegar] in his customary way and need not be concerned. One who is concerned about a throat ache should not gargle with oil, but he may place a lot of oil inside *anigron* and swallow it (i.e., the resulting mixture). *How does one "anoint with what is normally used for anointing"?* One may rub oil on top of his wound. One who is concerned about a headache and anyone who developed a scab, may rub oil [on it]. But one may not rub wine or vinegar [on it], since oil is normally used for rubbing, [and] wine and vinegar are not normally used for rubbing.
+Terumah may be used for eating or for drinking or for anointing (alt., "rubbing"). One may [only] eat what is normally used for eating. One may [only] drink what is normally used for drinking. And one may [only] anoint with what is normally used for anointing. *How does one "eat what is normally used for eating"?* We do not require him to eat *k'novot*¹, nor moldy bread, nor a cooked dish that has spoiled (lit., "lost its shape"). Rabbi Chananiah, the Deputy High Priest, says, that which has become disqualified from being eaten by a person, but is still fit for a dog to eat, may [still] impart the impurity of food-impurity, and we must burn it in its place. *How does one "drink what is normally used for drinking"?* We do not require him to swallow *anigron*² or *achsigaron*³, or to drink wine with its dregs. One who is concerned about the pain in his teeth may not sip [terumah] vinegar through them (cf. Shab. 14:4) and spit it out, but he may sip and swallow it. And he may dip [his food into vinegar] in his customary way and need not be concerned. One who is concerned about a throat ache should not gargle with oil, but he may place a lot of oil inside *anigron* and swallow it (i.e., the resulting mixture). *How does one "anoint with what is normally used for anointing"?* One may rub oil on top of his wound. One who is concerned about a headache and anyone who developed a scab, may rub oil [on it]. But one may not rub wine or vinegar [on it], since oil is normally used for rubbing, [and] wine and vinegar are not normally used for rubbing.
+
+footnotes:
+¹ קנובות ("the cut-off portions of vegetables trimmed in the garden") (see Jastrow)
+² אֶנִּיגָרוֹן ("a sauce of oil and garum to which wine is sometimes added") (see Jastrow)
+³ סניגרון, also אָכְסִיגָרוֹן ("a sauce of vinegar and garum") (see Jastrow; and see GR"A here)
 
 
 ###### Tosefta Terumot 9:12

@@ -62,7 +62,10 @@ In the district of Ariach they would graft apples onto medlars. A student found 
 רבי נחמיה אומר דלעת ארמית ומצרית ויונית כלאים עם הרמוסה ה' דברים נאמרו בדלעת יונית אסורה לסכך על גבי זרעים עוקצה טפח אוסרת כל שהיא ומביאה את הטומאה וחוצצת בפני הטומאה והנודר מן הדלועין אין אסור אלא בדלעת יונית בלבד.
 
 
-Rabbi Nehemiah says that Aramaic, Egyptian and Greek gourds are hybrids with the *ramusa*. Five things were stated about a Greek gourd: It is forbidden [to permit it] to cover grains; its stalk is one handbreadth; the smallest amount of it makes [other foods mixed with it] forbidden (i.e., in the event that the gourd itself is forbidden for any reason); it brings in impurity and blocks impurity*; and [as to] one who makes a vow not to benefit from gourds, only the Greek gourd is forbidden.
+Rabbi Nehemiah says that Aramaic, Egyptian and Greek gourds are hybrids with the *ramusa*. Five things were stated about a Greek gourd: It is forbidden [to permit it] to cover grains; its stalk is one handbreadth; the smallest amount of it makes [other foods mixed with it] forbidden (i.e., in the event that the gourd itself is forbidden for any reason); it brings in impurity and blocks impurity¹; and [as to] one who makes a vow not to benefit from gourds, only the Greek gourd is forbidden.
+
+footnotes:
+¹ per Guggenheimer, "If the leaves of Greek gourd are growing on a trellis, they act as roof. A human corpse in a house brings impurity on everything in the house. On the other hand, the roof of the house and anything above it are free from impurity. If the corpse is not in a house, anybody who would step over it would create a temporary tent and hence would become impure."
 
 
 ###### Tosefta Kilayim 1:5
@@ -106,7 +109,10 @@ They may not plant a pomegranate shoot, nor pomegranate stems, on the side of a 
 אין מרכיבין כשות על גבי [תאנא] מפני שהוא ירק באילן רבי יהודה מתיר ירק באילן אילן בירק רבן שב"ג מתיר משום ר' יהודה בן אגרא איש כפר עכו.
 
 
-They may not graft cuscuta on top of a fig tree, because that is a vegetable with a a tree. [But] Rabbi Yehuda permits a vegetable with a tree. [In regards to] a tree with a vegetable*, Rabban Shimon ben Gamaliel permits it in the name of Rabbi Yehuda ben Agra of K'far Akko.
+They may not graft cuscuta on top of a fig tree, because that is a vegetable with a a tree. [But] Rabbi Yehuda permits a vegetable with a tree. [In regards to] a tree with a vegetable¹, Rabban Shimon ben Gamaliel permits it in the name of Rabbi Yehuda ben Agra of K'far Akko.
+
+footnotes:
+¹ i.e., a shoot from a fruit tree grafted onto a vegetable plant
 
 
 ###### Tosefta Kilayim 1:9
@@ -117,7 +123,10 @@ They may not graft cuscuta on top of a fig tree, because that is a vegetable wit
 הנותן מינה של תורמוס בצד מינה של דלעת כדי שתבקע [הארץ] מפניה חייב הזורע דבר המצמיח על גבי בצים ועל גבי חילת חייב על גבי סלע ועל גבי אמת המים פטור [ודבר שאין מצמיח בין ע"ג בצים בין ע"ג חילת בין ע"ג סלע ובין ע"ג אמת המים פטור].
 
 
-One who places a small piece* of lupine (*tormus*) on the side of a small piece of a gourd, in order for it to sharpen the [fecundity of the] earth in favor of [the gourd], is liable. One plants anything that promotes growth on top of marshes or *chilat* (a type of reed) is liable. On top of a stone or on top of spring of water is exempt. And [in regards to] something that does not promote growth, whether on top of marshes, or on top of *chilat*, or on top of stone, or on top of a spring of water, is exempt.
+One who places a small piece¹ of lupine (*tormus*) on the side of a small piece of a gourd, in order for it to sharpen the [fecundity of the] earth in favor of [the gourd], is liable. One plants anything that promotes growth on top of marshes or *chilat* (a type of reed) is liable. On top of a stone or on top of spring of water is exempt. And [in regards to] something that does not promote growth, whether on top of marshes, or on top of *chilat*, or on top of stone, or on top of a spring of water, is exempt.
+
+footnotes:
+¹ מעה not מינה ("a kind") (MS Vienna, MS Erfurt, Lieberman)
 
 
 ###### Tosefta Kilayim 1:10
@@ -139,7 +148,11 @@ One who sows, and one who weeds, and one who covers up [diverse kinds with dirt]
 כל סאה שיש בה רובע זרע ממין אחר ימעט בד"א בדברים הנופלים שלשה וארבע קבין [סאה במאה] זרעוני הגינה מצטרפין אחד מעשרים וארבעה בנופל למינו בין שנפל לתוך אחרים בין שנפלו אחרים לתוכה.
 
 
-Any seah that contains a quarter[-kav] of seeds of a different species, one should reduce [the proportion of seeds] (Kil. 2:1). When do these words apply? When three or four kavs of matter fall into a one-seah field. In truth they said, garden seeds [which are not eaten*] combine together [with other seeds] when they fall in [a quantity greater than] one twenty-fourth of [what is necessary to sow] a one-seah field*, regardless of whether it fell in amongst other [species], and whether other [species] fell in amongst it.
+Any seah that contains a quarter[-kav] of seeds of a different species, one should reduce [the proportion of seeds] (Kil. 2:1). When do these words apply? When three or four kavs of matter fall into a one-seah field. In truth they said, garden seeds [which are not eaten¹] combine together [with other seeds] when they fall in [a quantity greater than] one twenty-fourth of [what is necessary to sow] a one-seah field², regardless of whether it fell in amongst other [species], and whether other [species] fell in amongst it.
+
+footnotes:
+¹ שאינן נאכלין (Kil. 2:2, Y. Kil. II.1.5)
+² לבית סאה (ibid.)
 
 
 ###### Tosefta Kilayim 1:12
@@ -557,7 +570,10 @@ A horse may not be tied to a mule, or a mule to a donkey, or a donkey to a wild 
 כלב מין חיה ר"מ אומר מין בהמה מה הפרש בין ר"מ וחכמים אלא שהכותב חייתו לבנו ר"מ אומר כתב לו כלב וחכ"א לא כתב לו כלב הכותב בהמתו לבנו ר"מ אומר לא כתב לו כלב וחכמים אומרים כתב לו כלב כלב כופרי מין חיה.
 
 
-A dog is a species of domesticated animal, [and] Rabbi Meir says, it is a species of wild animal.* animal, and Rabbi Meir says, it is a species of *domesticated* animal." However, these positions are opposed to the positions in the following two sentences, and the manuscripts and commentators differ as to which position should be ascribed to Rabbi Meir and the Sages. This emendation follows the more conservative approach, which is also consistent with the final halacha re: the village dog (see Minchat Bikkurim). What [practical] difference is there between [the opinions of] Rabbi Meir and the Sages? Rather, one who writes over [a document gifting] his "wild animals" to his son, Rabbi Meir says he did write over his dog (i.e., include his dog in the gift), and the Sages say, he did not write over his dog. One who writes over his "domesticated animals" to his son, Rabbi Meir says he did not write over his dog, and the Sages say, he did write over his dog. [But the Sages agree that] a village (כופרי) dog is a wild animal.
+A dog is a species of domesticated animal, [and] Rabbi Meir says, it is a species of wild animal.¹ What [practical] difference is there between [the opinions of] Rabbi Meir and the Sages? Rather, one who writes over [a document gifting] his "wild animals" to his son, Rabbi Meir says he did write over his dog (i.e., include his dog in the gift), and the Sages say, he did not write over his dog. One who writes over his "domesticated animals" to his son, Rabbi Meir says he did not write over his dog, and the Sages say, he did write over his dog. [But the Sages agree that] a village (כופרי) dog is a wild animal.
+
+footnotes:
+¹ The printed text reads, "A dog is a species of wild animal, and Rabbi Meir says, it is a species of domesticated animal." However, these positions are opposed to the positions in the following two sentences, and the manuscripts and commentators differ as to which position should be ascribed to Rabbi Meir and the Sages. This emendation follows the more conservative approach, which is also consistent with the final halacha re: the village dog (see Minchat Bikkurim).
 
 
 ###### Tosefta Kilayim 5:6

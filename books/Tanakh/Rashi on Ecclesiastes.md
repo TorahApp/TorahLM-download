@@ -71,10 +71,10 @@ footnotes:
 **מֶלֶךְ בִּירוּשָׁלָםִ.** עִיר הַחָכְמָה:
 
 
-**King in Yerusholayim.** The city of wisdom.¹⁴ Koheles is replete with wisdom, therefore it states that its author reigned in “the city of wisdom,” thus he was exposed to much wisdom and his conclusions are worthy of great regard.
+**King in Yerusholayim.** The city of wisdom.¹⁴
 
 footnotes:
-¹⁴ Shlomo is known by three titles. In Shir Hashirim 3:11 he is called King Shlomo, in Mishlei 1:1 he is called “King of Yisroel,” and here he is called “King in Yerusholayim.” The Gemara in Maseches Sanhedrin 20b, comments that his kingdom was diminished by the virtue of sin. He was first recognized universally as King Shlomo, after his sin he was King of Yisroel only, and then King of Yerusholayim alone. Alternatively, Sefer
+¹⁴ Shlomo is known by three titles. In Shir Hashirim 3:11 he is called King Shlomo, in Mishlei 1:1 he is called “King of Yisroel,” and here he is called “King in Yerusholayim.” The Gemara in Maseches Sanhedrin 20b, comments that his kingdom was diminished by the virtue of sin. He was first recognized universally as King Shlomo, after his sin he was King of Yisroel only, and then King of Yerusholayim alone. Alternatively, Sefer Koheles is replete with wisdom, therefore it states that its author reigned in “the city of wisdom,” thus he was exposed to much wisdom and his conclusions are worthy of great regard.
 
 
 
@@ -102,10 +102,10 @@ footnotes:
 **הֲבֵל.** "הֲבֵל" נָקוּד חֲטָף פַּתָּח לְפִי שֶׁהוּא דָּבוּק, כְּלוֹמַר, הֶבֶל שֶׁבַּהֲבָלִים. שִׁבְעַת הֲבָלִים כְּנֶגֶד מַעֲשֵׂה שִׁבְעַת יְמֵי בְרֵאשִׁית:
 
 
-**Vanity of.** הֲבֵל¹⁶] of ‘הבל’ is 37, corresponding to the 37 years of Shlomo’s reign, considering his exile of three years. (Gra) is punctuated with a *chataph patach*, because it is in the construct state; i.e., the vanity of the vanities. Seven vanities [are mentioned],¹⁷ corresponding to the seven days of creation.
+**Vanity of.** הֲבֵל¹⁶ is punctuated with a *chataph patach*, because it is in the construct state; i.e., the vanity of the vanities. Seven vanities [are mentioned],¹⁷ corresponding to the seven days of creation.
 
 footnotes:
-¹⁶ The numerical value [gematria
+¹⁶ The numerical value [gematria] of ‘הבל’ is 37, corresponding to the 37 years of Shlomo’s reign, considering his exile of three years. (Gra)
 ¹⁷ הבל is one, הבלים [plural] are two,  הבל is one, הבלים are two, and הבל is one, making a total of seven.
 
 
@@ -134,10 +134,10 @@ footnotes:
 **תַּחַת הַשָּׁמֶשׁ.** תְּמוּרַת הַתּוֹרָה שֶׁהִיא קְרוּיָה אוֹר, שֶׁנֶּאֱמַר "וְתוֹרָה אוֹר", כָּל־עָמָל שֶׁהוּא מַחֲלִיף בּוֹ אֶת־עֵסֶק הַתּוֹרָה, מַה־שָׂכָר בּוֹ?:
 
 
-**Beneath the sun.** Instead [=תַּחַת¹⁹.” The Gemara in Maseches Shabbos 30b renders תחת as “after,” and interprets the verse, that for his labor “after the sun” he realizes no profit, but for his labor “before the sun,” i.e., in Torah, which existed before God created the world, there is profit. (Sifsei Chachomim) of the Torah, which is called light,²⁰ as it is stated, “and the Torah is light.”²¹ All the labor which he does instead of engaging in Torah study, what reward does it yield?
+**Beneath the sun.** Instead [=תַּחַת¹⁹ of the Torah, which is called light,²⁰ as it is stated, “and the Torah is light.”²¹ All the labor which he does instead of engaging in Torah study, what reward does it yield?
 
 footnotes:
-¹⁹ Ordinarily, תחת means “under,” but in this verse that definition would be difficult. Therefore, Rashi interprets תחת as “instead,” as we find in Bereishis 30:15, “in exchange [תחת] for your son’s duda’im
+¹⁹ Ordinarily, תחת means “under,” but in this verse that definition would be difficult. Therefore, Rashi interprets תחת as “instead,” as we find in Bereishis 30:15, “in exchange [תחת] for your son’s duda’im.” The Gemara in Maseches Shabbos 30b renders תחת as “after,” and interprets the verse, that for his labor “after the sun” he realizes no profit, but for his labor “before the sun,” i.e., in Torah, which existed before God created the world, there is profit. (Sifsei Chachomim)
 ²⁰ Mishlei 6:23.
 ²¹ “For all his labor” should not be misconstrued to include even engaging in Torah study, because otherwise Scripture should have stated בכל עמל [=all labor], however it states בכל עמלו [=his labor], referring to his own personal physical labor. Thus, one should labor in the study of Torah.
 
@@ -186,10 +186,10 @@ footnotes:
 **וְזָרַח הַשֶּׁמֶשׁ וְגוֹ'.** דּוֹר הֹלֵךְ וְדוֹר בָּא, כַּאֲשֶׁר הַשֶּׁמֶשׁ תִּזְרַח שַׁחֲרִית וְתִשְׁקַע עַרְבִית וְתֵלֵךְ כָּל־הַלַּיְלָה, שׁוֹאֶפֶת לָשׁוּב אֶל־מְקוֹם אֲשֶׁר זָרְחָה אֶתְמוֹל מִשָּׁם, שֶׁתִּזְרַח שָׁם גַּם הַיּוֹם:
 
 
-**The sun rises, etc.** A generation passes on and a generation comes, as the sun rises in the morning and sets in the evening,²⁶ in ‘וזרח’ demonstrates the connection with the previous verse of generations passing by. and it goes throughout the night, yearning to return to the place from where it rose yesterday, that it will rise from there also today.
+**The sun rises, etc.** A generation passes on and a generation comes, as the sun rises in the morning and sets in the evening,²⁶ and it goes throughout the night, yearning to return to the place from where it rose yesterday, that it will rise from there also today.
 
 footnotes:
-²⁶ The connective vav
+²⁶ The connective vav in ‘וזרח’ demonstrates the connection with the previous verse of generations passing by.
 
 
 
@@ -449,11 +449,11 @@ footnotes:
 **מְעֻוָּת.** בְּחַיָּיו לֹא יוּכַל לִתְקֹן מִשֶּׁמֵּת. מִי שֶׁטָּרַח בְּעֶרֶב שַׁבָּת יֹאכַל בְּשַׁבָּת. וְרַבּוֹתֵינוּ פֵרְשׁוּ עַל הַבָּא עַל הָעֶרְוָה וְהוֹלִיד מַמְזֵר, אוֹ עַל תַּלְמִיד חָכָם הַפּוֹרֵשׁ מִן הַתּוֹרָה, שֶׁהָיָה יָשָׁר מִתְּחִלָּתֹוֹ וְנִתְעַוֵּת:
 
 
-**That which is crooked.** During his lifetime, will not be able to be straightened after he dies. Whoever toiled on the eve of Shabbos will eat on Shabbos.⁴⁶ And our Sages explained this as referring to one who had illicit relations with a woman and begot a *mamzer*, or to a Torah scholar who abandoned the Torah, [i.e.,] he was originally straight, and became crooked.⁴⁷ or *Tefillah* in their respective required time periods; in Maseches Berachos 26a.
+**That which is crooked.** During his lifetime, will not be able to be straightened after he dies. Whoever toiled on the eve of Shabbos will eat on Shabbos.⁴⁶ And our Sages explained this as referring to one who had illicit relations with a woman and begot a *mamzer*, or to a Torah scholar who abandoned the Torah, [i.e.,] he was originally straight, and became crooked.⁴⁷
 
 footnotes:
 ⁴⁶ See Maseches Avodah Zarah 3a.
-⁴⁷ See Mishnayos Chagigah 1:7. Another application of this verse is in reference to a person who failed to recite Shema
+⁴⁷ See Mishnayos Chagigah 1:7. Another application of this verse is in reference to a person who failed to recite Shema or Tefillah in their respective required time periods; in Maseches Berachos 26a.
 
 
 ###### Rashi on Ecclesiastes 1:15:2
@@ -581,10 +581,10 @@ footnotes:
 **וּרְאֵה בְטוֹב.** כְּמוֹ "וּרְאוֹת בְּטוֹב":
 
 
-**And enjoy the good life.** וּרְאֵה is the same as וּרְאוֹת [=to enjoy].³)
+**And enjoy the good life.** וּרְאֵה is the same as וּרְאוֹת [=to enjoy].³
 
 footnotes:
-³ I.e., וראה is not a command. (Sifsei Chachomim
+³ I.e., וראה is not a command. (Sifsei Chachomim)
 
 
 ###### Rashi on Ecclesiastes 2:1:4
@@ -823,10 +823,10 @@ footnotes:
 **יַעַר צוֹמֵחַ עֵצִים.** עַמֵּי הָאָרֶץ לִמְלֶאכֶת שָׂדוֹת וּכְרָמִים:
 
 
-**The forest growing with trees.** The ignorant people, for working in fields and vineyards.¹⁶)
+**The forest growing with trees.** The ignorant people, for working in fields and vineyards.¹⁶
 
 footnotes:
-¹⁶ This Rashi on verse 6 appears to be out of place. Some texts treat the caption as part of Rashi narrative, i.e., that “the Midrash Aggadah interprets the entire section ... and synagogues, and the forest growing with trees [refers to] the ignorant people, etc.” (Sifsei Chachomim
+¹⁶ This Rashi on verse 6 appears to be out of place. Some texts treat the caption as part of Rashi narrative, i.e., that “the Midrash Aggadah interprets the entire section ... and synagogues, and the forest growing with trees [refers to] the ignorant people, etc.” (Sifsei Chachomim)
 
 
 
@@ -1806,11 +1806,11 @@ footnotes:
 **שָׁמָּה הָרָשַׁע.** טַעֲמוֹ לְמַעֲלָה, לוֹמַר שֶׁהוּא שֵׁם דָּבָר כְּמוֹ הָרֶשַׁע (וְהָיָה רָאוּי לִנָּקֵד בְּסֶגּוֹ"ל הָרֵי"שׁ, אֶלָּא לְפִי שֶׁהוּא סוֹף פָּסוּק, נֶהְפַּךְ לִנָּקֵד קָמַ"ץ גָּדוֹל, וְאַף־עַל־פִּי שֶׁבְּכָל־מָקוֹם לֹא מָצִינוּ לוֹ עוֹד שֶׁמִּתְהַפֵּךְ בְּאֶתְנַחְתָּא וְסוֹף פָּסוּק):
 
 
-**There was wickedness.** The accent mark is above [i.e., before the last syllable], indicating that it is a noun like [the preceding] ‘הָרֶשַׁע [wickedness].’³⁷ (It should have been vowelized with a *segol* under the *resh*, but since it is at the end of the verse, it is changed to be vowelized with a *kamatz gadol*, although we do not find another instance [of this word]³⁸, and the pei of the second פצע is vowelized with a kamatz because of the *esnachta*. (*Sifsei Chachomim*) where it changes in the case of an *esnachta* or a *sof pasuk*).
+**There was wickedness.** The accent mark is above [i.e., before the last syllable], indicating that it is a noun like [the preceding] ‘הָרֶשַׁע [wickedness].’³⁷ (It should have been vowelized with a *segol* under the *resh*, but since it is at the end of the verse, it is changed to be vowelized with a *kamatz gadol*, although we do not find another instance [of this word]³⁸ where it changes in the case of an *esnachta* or a *sof pasuk*).
 
 footnotes:
 ³⁷ Alternatively, הרשע is “the wicked person.” (Targum)
-³⁸ But we do find instances of other words that change, as in Shemos 21:24, it states “פצע תחת פצע [=a wound for a wound],” the pei of the first “פצע” is vowelized with a segol
+³⁸ But we do find instances of other words that change, as in Shemos 21:24, it states “פצע תחת פצע [=a wound for a wound],” the pei of the first “פצע” is vowelized with a segol, and the pei of the second פצע is vowelized with a kamatz because of the esnachta. (Sifsei Chachomim)
 
 
 
@@ -2076,13 +2076,13 @@ footnotes:
 **שֶׁכְּבָר מֵתוּ.** עַד שֶׁלֹּא שָׁלַט בָּהֶם יֵצֶר הָרַע הַזֶּה לִדְחוֹתָם מִן הַקָּדוֹשׁ בָּרוּךְ הוּא, כְּגוֹן אָבוֹת הָרִאשׁוֹנִים, שֶׁלֹּא נַעֲנָה משֶׁה אֶלָּא עַל יְדֵיהֶן, וּכְגוֹן דָּוִד אָבִי, שֶׁלֹּא נַעֲנֵיתִי אֲנִי בְכ"ד רְנָנוֹת עַד שֶׁאָמַרְתִּי, "זָכְרָה לְחַסְדֵי דָּוִד עַבְדֶּךָ":
 
 
-**Who already died.** Before the evil inclination overpowered them to push them back from the Holy One, Blessed Is He,⁴ like the early Patriarchs,⁵) for Moshe was answered only through them [i.e., their merit].⁶) And like my father Dovid, for I was not answered with twenty-four praises⁷) until I said, “Remember the kind deeds of Your servant Dovid.”⁸
+**Who already died.** Before the evil inclination overpowered them to push them back from the Holy One, Blessed Is He,⁴ like the early Patriarchs,⁵ for Moshe was answered only through them [i.e., their merit].⁶ And like my father Dovid, for I was not answered with twenty-four praises⁷ until I said, “Remember the kind deeds of Your servant Dovid.”⁸
 
 footnotes:
 ⁴ Alternatively, I am able to determine the praise of those who died [ושבח אני את המתים], by observing the conduct and type of life style of their children who are alive [מן החיים]. (Yalkot Eliezer)
-⁵ Rashi answers the apparent contradiction between this verse which praises the dead and below [9:4]. Koheles states “for a live dog is better than a dead lion.” (Sifsei Chachomim
-⁶ See Maseches Shabbos 30a. Moshe said many prayers and God did not answer, but when he mentioned the merit of the Patriarchs in his prayers, he was immediately answered. (Sifsei Chachomim
-⁷ See Maseches Shabbos 30a. The Gemara there relates that the gates in the Bais Hamikdosh clung to each other when Shlomo attempted to place the Holy Ark into the Kodesh Hakadoshim. He said twenty-four expressions of entreaty and was not answered until he mentioned the kind deeds of Dovid. (Sifsei Chachomim
+⁵ Rashi answers the apparent contradiction between this verse which praises the dead and below [9:4]. Koheles states “for a live dog is better than a dead lion.” (Sifsei Chachomim)
+⁶ See Maseches Shabbos 30a. Moshe said many prayers and God did not answer, but when he mentioned the merit of the Patriarchs in his prayers, he was immediately answered. (Sifsei Chachomim)
+⁷ See Maseches Shabbos 30a. The Gemara there relates that the gates in the Bais Hamikdosh clung to each other when Shlomo attempted to place the Holy Ark into the Kodesh Hakadoshim. He said twenty-four expressions of entreaty and was not answered until he mentioned the kind deeds of Dovid. (Sifsei Chachomim)
 ⁸ II Divrei Hayomim 6:42.
 
 
@@ -2345,10 +2345,10 @@ footnotes:
 **וְאִי לוֹ.** וְאוֹי לוֹ:
 
 
-**But woe to him.** But woe to him וְאוֹי לוֹ=וְאִי לוֹ.¹⁵)
+**But woe to him.** But woe to him וְאוֹי לוֹ=וְאִי לוֹ.¹⁵
 
 footnotes:
-¹⁵ Rashi renders this interpretation because ואילו is spelled ‘full’, i.e. with a yud. (Sifsei Chachomim
+¹⁵ Rashi renders this interpretation because ואילו is spelled ‘full’, i.e. with a yud. (Sifsei Chachomim)
 
 
 
@@ -3917,10 +3917,10 @@ footnotes:
 **לֵב חֲכָמִים בְּבֵית אֵבֶל.** מַחֲשַׁבְתָּם עַל יוֹם הַמִּיתָה:
 
 
-**The heart of the wise [will reflect on] the house of mourning.** Their thoughts¹³) are [focused] on the day of death.¹⁴ ¹⁵
+**The heart of the wise [will reflect on] the house of mourning.** Their thoughts¹³ are [focused] on the day of death.¹⁴ ¹⁵
 
 footnotes:
-¹³ The literal translation is somewhat difficult because the heart of the wise is located in the same place as everyone else, therefore Rashi explains that it refers to their thoughts. (Sifsei Chachomim
+¹³ The literal translation is somewhat difficult because the heart of the wise is located in the same place as everyone else, therefore Rashi explains that it refers to their thoughts. (Sifsei Chachomim)
 ¹⁴ These are their thoughts even when they are not visiting a house of mourning. As a result they subordinate their desires and avoid sin. (Metsudas Dovid)
 ¹⁵ Alternatively, the heart of the wise mourns over the destruction of the Beis Hamikdosh and grieve over Yisroel’s exile. (Targum)
 
@@ -4050,11 +4050,11 @@ footnotes:
 דָּבָר אַחֵר: **טוֹב אַחֲרִית דָּבָר מֵרֵאשִׁיתוֹ.** בִּזְמַן שֶׁהוּא מֵרֵאשִׁיתוֹ טוֹב, שֶׁנִּתְכַּוְּנוּ לְטוֹבָה כְּשֶׁהִתְתִילוּ בּוֹ. רַבִּי מֵאִיר הֲוָה קָאִים וְדָרִישׁ כּוּלֵיהּ מִלְתָא בֶּאֱלִישָׁע בֶּן אֲבוּיָה בְּמִדְרַשׁ קֹהֶלֶת:
 
 
-Another explanation: **Better is the end of a matter than its beginning.** When it is good from its beginning, [i.e.,] that they had good intentions when they started it.²⁶ Rabbi Meir stood and expounded the entire matter as referring to Elisha the son of Avuyah,²⁷) in Midrash Koheles.
+Another explanation: **Better is the end of a matter than its beginning.** When it is good from its beginning, [i.e.,] that they had good intentions when they started it.²⁶ Rabbi Meir stood and expounded the entire matter as referring to Elisha the son of Avuyah,²⁷ in Midrash Koheles.
 
 footnotes:
 ²⁶ Alternatively, immediately at the beginning of a matter, a person should reflect on its repercussions, and by doing so he will constantly improve himself, as the Gemara in Maseches Tamid 32a states, “Who is wise? He who discerns what is about to come to pass.” (Ksav Sofer)
-²⁷ Rashi should not be translated literally, that Rabbi Meir expounded this matter etc., rather Rabbi Meir was in the midst of expounding when Elisha clarified to Rabbi Meir what Rabbi Akiva expounded pertaining to this verse. (Sifsei Chachomim
+²⁷ Rashi should not be translated literally, that Rabbi Meir expounded this matter etc., rather Rabbi Meir was in the midst of expounding when Elisha clarified to Rabbi Meir what Rabbi Akiva expounded pertaining to this verse. (Sifsei Chachomim)
 
 
 ###### Rashi on Ecclesiastes 7:8:3
@@ -4383,11 +4383,11 @@ footnotes:
 **הַחָכְמָה תָּעֹז לֶחָכָם.** לְפִי שֶׁאָמַר, "אַל תִּרְשַׁע הַרְבֵּה", אִם רָשַׁעְתָּ מְעַט, אַל תּוֹסִיף עָלָיו, אֶלָּא פַּשְׁפֵּשׁ בְּמַעֲשֶׂיךָ וּתְהֵא תוֹהֵא עַל הַחֵטְא, אָמַר, "הַחָכְמָה תָּעֹז לֶחָכָם", שֶׁהִיא יוֹעַצְתּוֹ לָשׁוּב בִּתְשׁוּבָה:
 
 
-**Wisdom gives [more] strength to the wise.** Since it stated, “be not excessively wicked,”⁴⁵ if you have been somewhat wicked, do not add to it, rather examine your deeds and regret the sin. He states, “wisdom gives [more] strength to the wise,” because it leads him to repentance.⁴⁶)
+**Wisdom gives [more] strength to the wise.** Since it stated, “be not excessively wicked,”⁴⁵ if you have been somewhat wicked, do not add to it, rather examine your deeds and regret the sin. He states, “wisdom gives [more] strength to the wise,” because it leads him to repentance.⁴⁶
 
 footnotes:
 ⁴⁵ Above, verse 17.
-⁴⁶ Rashi explains the juxtaposition of verse 17 with this verse is to teach that in the event a person sinned slightly, his wisdom will encourage him to repent his way. (Sifsei Chachomim
+⁴⁶ Rashi explains the juxtaposition of verse 17 with this verse is to teach that in the event a person sinned slightly, his wisdom will encourage him to repent his way. (Sifsei Chachomim)
 
 
 ###### Rashi on Ecclesiastes 7:19:2
@@ -4413,10 +4413,10 @@ footnotes:
 **אֲשֶׁר הָיוּ בָּעִיר.** בִּיְרוּשָׁלַיִם: רְחַבְעָם, אֲבִיָּה, אֲחַזְיָה, יוֹאָשׁ אַחֲרֵי מוֹת יְהוֹיָדָע, אֲמַצְיָה, אָחָז, מְנַשֶּׁה, אָמוֹן, יְהוֹיָקִים, צִדְקִיָּהוּ:
 
 
-**Of the city.** In Yerusholayim. [The ten were,] Rechovam, Aviyah, Achazyah, Yo’ash, after the death of Yehoyada,⁴⁹) Amatzyah, Achaz, Menashe, Amon, Yehoyakim, and Tzidkiyahu.
+**Of the city.** In Yerusholayim. [The ten were,] Rechovam, Aviyah, Achazyah, Yo’ash, after the death of Yehoyada,⁴⁹ Amatzyah, Achaz, Menashe, Amon, Yehoyakim, and Tzidkiyahu.
 
 footnotes:
-⁴⁹ For as long as Yehoyada was alive, Yo’ash was completely righteous. (Sifsei Chachomim
+⁴⁹ For as long as Yehoyada was alive, Yo’ash was completely righteous. (Sifsei Chachomim)
 
 
 
@@ -4461,10 +4461,10 @@ footnotes:
 **אֲשֶׁר לֹא תִשְׁמַע אֶת עַבְדְּךָ מְקַלְּלֶךָ.** אֵין טוֹב אֲשֶׁר תַּטֶּה אָזְנְךָ לִשְׁמוֹעַ אֶת עַבְדְּךָ מְקַלְּלֶךָ.
 
 
-**Lest you hear your own servant curse you.** It is not good that you incline your ear to hear your servant cursing you.⁵²)
+**Lest you hear your own servant curse you.** It is not good that you incline your ear to hear your servant cursing you.⁵²
 
 footnotes:
-⁵² As Dovid did with Shimi the son of Geira. See II Shmuel 16:5-13. (Sifsei Chachomim
+⁵² As Dovid did with Shimi the son of Geira. See II Shmuel 16:5-13. (Sifsei Chachomim)
 
 
 ###### Rashi on Ecclesiastes 7:21:3
@@ -6515,11 +6515,11 @@ footnotes:
 **וְיִתְרוֹן הַכְשֵׁיר חָכְמָה.** וּמַעֲלַת כִּשְׁרוֹן יֵשׁ עוֹד לַחָכְמָה יוֹתֵר מִן הַבַּרְזֶל. אִם תַּלְמִיד חָכָם מַשְׁחִיר פָּנָיו בְּרָעָב, וְאַתָּה רוֹאֵהוּ מִסְכֵּן בֵּין הָעֲשִׁירִים, הַרְבֵּה חֲיָלִים מִתְגַּבְּרִים עַל יָדוֹ. וְאַל תִּתְמַהּ עַל וָי"ו "וַחֲיָלִים", כִּי הַרְבֵּה וָוִי"ן נוֹפְלִים כֵּן בְּלָשׁוֹן עִבְרִית, כְּמוֹ "אִם רָאִיתָ גַנָּב וַתִּרֶץ עִמּוֹ": "עָזִּי וְזִמְרָת יָהּ וַיְהִי לִי לִישׁוּעָה", וְהַרְבֵּה מְפֹרָשִׁים כָּזֶה:
 
 
-**There is more profit in a skill of wisdom.** Wisdom has an additional advantage over iron, for if a Torah scholar’s face is blackened by hunger, and you see him as a poor man among the rich, [realize that] many armies are strengthened by him. Do not wonder about the *vav* of ‘וַחֲיָלִים,’ for many *vavin* appear like that in the Hebrew language, as in, “If you saw a thief, you agreed וַתִּרֶץ with him,”¹⁸ [and as in,] “The strength and the retribution of God was וַיְהִי to me a salvation,”¹⁹. and many [others] are similarly explained.
+**There is more profit in a skill of wisdom.** Wisdom has an additional advantage over iron, for if a Torah scholar’s face is blackened by hunger, and you see him as a poor man among the rich, [realize that] many armies are strengthened by him. Do not wonder about the *vav* of ‘וַחֲיָלִים,’ for many *vavin* appear like that in the Hebrew language, as in, “If you saw a thief, you agreed וַתִּרֶץ with him,”¹⁸ [and as in,] “The strength and the retribution of God was וַיְהִי to me a salvation,”¹⁹ and many [others] are similarly explained.
 
 footnotes:
 ¹⁸ Tehillim 50:18.
-¹⁹ Shemos 15:2. Rashi there gives numerous examples of Scripture’s similar usage of the vav
+¹⁹ Shemos 15:2. Rashi there gives numerous examples of Scripture’s similar usage of the vav.
 
 
 
@@ -7030,10 +7030,10 @@ footnotes:
 **שֹׁמֵר רוּחַ.** מַמְתִּין וּמְצַפֶּה עַד בֹּא הָרוּחַ:
 
 
-**He who watches [waits] for the wind.** He who waits and looks forward for the wind to come.¹⁰)
+**He who watches [waits] for the wind.** He who waits and looks forward for the wind to come.¹⁰
 
 footnotes:
-¹⁰ שמר הרוח cannot means “watching” a wind, Rashi therefore explains that שומר הרוח means “waiting” for the wind. שומר is used in the same context in Bereishis 37:11, which states, “his father waited [שומר]” to see when Yoseif’s dream would be fulfilled. (Sifsei Chachomim
+¹⁰ שמר הרוח cannot means “watching” a wind, Rashi therefore explains that שומר הרוח means “waiting” for the wind. שומר is used in the same context in Bereishis 37:11, which states, “his father waited [שומר]” to see when Yoseif’s dream would be fulfilled. (Sifsei Chachomim)
 
 
 ###### Rashi on Ecclesiastes 11:4:2
@@ -7795,10 +7795,10 @@ footnotes:
 **וְהִתְעַוְּתוּ אַנְשֵׁי הֶחָיִל.** אֵלּוּ הַכֹּהֲנִים שֶׁהֵם גִּבּוֹרִים בְּכֹחַ, אָמַר רַבִּי אַבָּא בַּר כַּהֲנָא: כ"ב אֶלֶף לְוִיִּם הֵנִיף אַהֲרֹן בְּיוֹם אֶחָד. אָמַר רַבִּי חֲנִינָא: הַמֻּרְאָה הַזֶּה דָּבָר קַל הִיא, וְהַכֹּהֵן זוֹרְקָהּ יוֹתֵר מִשְּׁלשִׁים אַמָּה:
 
 
-**And the strong men will be bent.** These refer to the *Kohanim*, who are mighty in strength. Rabbi Abba the son of Kahana said, that Aharon lifted twenty-two thousand *Levyim* in one day. Rabbi Chanina said, that the bird’s crop is a light thing, yet the priest would throw it more than thirty cubits.³¹)
+**And the strong men will be bent.** These refer to the *Kohanim*, who are mighty in strength. Rabbi Abba the son of Kahana said, that Aharon lifted twenty-two thousand *Levyim* in one day. Rabbi Chanina said, that the bird’s crop is a light thing, yet the priest would throw it more than thirty cubits.³¹
 
 footnotes:
-³¹ A great deal of power is needed to throw a light thing more than thirty cubits. (Sifsei Chachomim
+³¹ A great deal of power is needed to throw a light thing more than thirty cubits. (Sifsei Chachomim)
 
 
 ###### Rashi on Ecclesiastes 12:6:13
@@ -8128,11 +8128,11 @@ footnotes:
 **וְאִזֵּן.** עָשָׂה אָזְנַיִם לַתּוֹרָה, כְּקֻפָּה זוּ שֶׁאֵין לָהּ אָזְנַיִם לֶאֱחוֹז בָּהּ, וּבָא וְעָשָׂה לָהּ אָזְנַיִם, שֶׁתִּקֵּן עֵירוּבִין לִסְיָג שְׁמִירַת שַׁבָּת, וּנְטִילַת יָדַיִם סְיָג לְטָהָרָה, וְגָזַר עַל הַשְּׁנִיּוֹת סְיָג לָעֲרָיוֹת:
 
 
-**He weighed.** He made handles⁵⁰ for the Torah, like a basket which has no handles with which to grasp it, and he came along and made handles for it,⁵¹) for he instituted “eruvin” as a safeguard for the observance of the Shabbos, and the ritual washing of the hands as a safeguard for purity, and he instituted secondary forbidden marriages as a safeguard for the prohibitions against incest.
+**He weighed.** He made handles⁵⁰ for the Torah, like a basket which has no handles with which to grasp it, and he came along and made handles for it,⁵¹ for he instituted “eruvin” as a safeguard for the observance of the Shabbos, and the ritual washing of the hands as a safeguard for purity, and he instituted secondary forbidden marriages as a safeguard for the prohibitions against incest.
 
 footnotes:
 ⁵⁰ I.e., ears [אזן]. See Maseches Eruvin 21b. Alternatively, “ואזן” means, “he let them hear.” (Metsudas Dovid)
-⁵¹ By applying “handles” to various mitzvos, he made it easier to grasp them, in the same manner as it is easier to grasp a utensil with handles than one that is without handles. (Sifsei Chachomim
+⁵¹ By applying “handles” to various mitzvos, he made it easier to grasp them, in the same manner as it is easier to grasp a utensil with handles than one that is without handles. (Sifsei Chachomim)
 
 
 
@@ -8232,10 +8232,10 @@ footnotes:
 **נִתְּנוּ מֵרֹעֶה אֶחָד.** כָּל דִּבְרֵיהֶם דִּבְרֵי אֱלֹהִים חַיִּים. הוּא אַמָרָן, וְרוֹעֶה אֶחָד נְתָנָן, משֶׁה מִפִּי הַגְּבוּרָה.
 
 
-**All were given from one Shepherd.** All their words are the words of the living God, He said them; and one shepherd⁵⁴. (*Sifsei Chachomim*) gave them, Moshe from the Almighty.
+**All were given from one Shepherd.** All their words are the words of the living God, He said them; and one shepherd⁵⁴ gave them, Moshe from the Almighty.
 
 footnotes:
-⁵⁴ The acronym of משה רבנו עליו השלום is מרעה [=from one shepherd], and that is why מרעה is spelled without a vav
+⁵⁴ The acronym of משה רבנו עליו השלום is מרעה [=from one shepherd], and that is why מרעה is spelled without a vav. (Sifsei Chachomim)
 
 
 ###### Rashi on Ecclesiastes 12:11:6
@@ -8296,10 +8296,10 @@ footnotes:
 **וְלַהַג הַרְבֵּה יְגִעַת בָּשָׂר.** וְאִם בָּא לָתֵת לֵב לְגִרְסָא חֲבִילוֹת יוֹתֵר מִמַּה שֶׁאֵין הַלֵּב מַשִּׂיג, יְגִיעָה הִיא לַבְּרִיּוֹת, שֶׁאֵין לְהַשִּׂיגוֹ, וְלֹא יֹאמַר: "הוֹאִיל וְלֹא אוּכַל לִגְמֹר הַמְּלָאכָה, לָמָּה אַתְחִיל"? אַךְ —
 
 
-**And much study wears away the flesh.** And if he attempts to meditate⁵⁶) in large amounts [of Torah study], more than the heart can grasp, that is weariness to mankind that is not attainable, but let one not say, “Since I cannot complete the work, why should I begin?” But —
+**And much study wears away the flesh.** And if he attempts to meditate⁵⁶ in large amounts [of Torah study], more than the heart can grasp, that is weariness to mankind that is not attainable, but let one not say, “Since I cannot complete the work, why should I begin?” But —
 
 footnotes:
-⁵⁶ Rashi understands that ולהג is like ולהגות, i.e., to meditate, from the root הגה, and the lamed is not part of the root. (Sifsei Chachomim
+⁵⁶ Rashi understands that ולהג is like ולהגות, i.e., to meditate, from the root הגה, and the lamed is not part of the root. (Sifsei Chachomim)
 
 
 
@@ -8341,11 +8341,11 @@ footnotes:
 **כִּי אֶת כָּל מַעֲשֶׂה.** אֲשֶׁר אָדָם עוֹשֶׂה, יָבִיא הָאֱלֹהִים בְּמִשְׁפָּט. וּלְכַךְ נָקוּד "מַעֲשֶׂה" פַּתָּ"ח וְהַטַּעַם לְמַעְלָה, לְפִי שֶׁאֵינוֹ דָבוּק לַשֵּׁם:
 
 
-**For every deed.** That a person performs, God will bring to judgment.⁵⁸ Therefore, מַעֲשֶׂה is vowelized with a *patach*, and the cantillation sign is above,⁵⁹) since it is not connected to “God.”⁶⁰
+**For every deed.** That a person performs, God will bring to judgment.⁵⁸ Therefore, מַעֲשֶׂה is vowelized with a *patach*, and the cantillation sign is above,⁵⁹ since it is not connected to “God.”⁶⁰
 
 footnotes:
 ⁵⁸ Just as God does not allow any good deed, small as it may be, to go without reward, so too, He does not permit any bad deed, however small, to go without judgment. (Mesilas Yeshorim)
-⁵⁹ I.e., the cantillation sign indicates a slight pause, separating it from the word that follows. (Sifsei Chachomim
+⁵⁹ I.e., the cantillation sign indicates a slight pause, separating it from the word that follows. (Sifsei Chachomim)
 ⁶⁰ For every deed, God will bring to the great Judgment Day, and He will publicize it to all mankind whether good or bad. (Targum)
 
 
@@ -8371,10 +8371,10 @@ footnotes:
 **אִם טוֹב וְאִם רָע.** אֲפִילּוּ נִכְשַׁל בְּמִצְוָה, כְּגוֹן נוֹתֵן צְדָקָה לְעָנִי בְּפַרְהֶסְיָא: **סוֹף דָּבָר הַכֹּל נִשְׁמָע אֶת הָאֱלֹהִים יְרָא וְגוֹ':**
 
 
-**Whether good or bad.** Even if he stumbled in a commandment,⁶² e.g., giving charity to the poor in public.⁶³) ⁶⁴ **In conclusion after all has been heard, fear God, etc.**
+**Whether good or bad.** Even if he stumbled in a commandment,⁶² e.g., giving charity to the poor in public.⁶³ ⁶⁴ **In conclusion after all has been heard, fear God, etc.**
 
 footnotes:
 ⁶² Mesilas Yeshorim in Chapter 3 cites the Gemara in Maseches Eruvin 13b, that man should “examine” [יפשפש] his deeds; others say that he should “feel” [ימשמש] his deeds. He explains that the former [יפשפש] refers to examining actions which are not in accordance with God’s commandments and they should be eliminated. The latter [ימשמש] refers to investigating the good actions to determine any aspects of them which are not good and they should be removed.
-⁶³ The Gemara in Maseches Chagigah 5a criticizes one who gives charity to a poor person in public, because it is an act which may shame him. And that is the meaning why even a good deed, “God will bring into judgment.” (Sifsei Chachomim
+⁶³ The Gemara in Maseches Chagigah 5a criticizes one who gives charity to a poor person in public, because it is an act which may shame him. And that is the meaning why even a good deed, “God will bring into judgment.” (Sifsei Chachomim)
 ⁶⁴ The numerical value [gematria] of the last four words of Koheles, אם טוב ואם רע [=whether good or bad], is equal to 375, the same gematria as its author שלמה [=375]. Also, Koheles begins with a daled and ends with an ayin, alluding to I Divrei Hayomim 28:9 where Dovid instructs his son Shlomo, “Know [דע] the God of your father and serve him.”
 

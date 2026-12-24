@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Netivot Olam, Netiv Hatorah, with footnotes and annotations by Rabbi Yehoshua D. Hartman, Machon Yerushalyim, 2012 (Segments: 1248, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 42)
+Version (En): Sefaria Community Translation; YU Torah miTzion Beit Midrash; Maharal (Segments: 42)
 
 
 ## Introduction to Netivot Olam

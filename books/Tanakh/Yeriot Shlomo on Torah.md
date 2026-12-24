@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Yeriot Shelomo, Prague 1609 (Segments: 608, License: Public Domain)
 
-Version (En): Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 1)
-
 
 ## Introduction
 
@@ -420,9 +418,6 @@ Version (En): Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 1)
 
 
 **בד"ה כמו אל כו' מלשון הטעאה כו'**נ"ב ולי נראה דחד לשון הוא אלא דלשון הסתה הוא בכאן מלשון הטעאה ודוק מהרש"ל:
-
-
-No D"Al como El etc., da expressão "hata'ah" (enganar) etc., NB (nota bene). E a mim parece que é uma só palavra, mas aqui é usada no sentido de "hesetah" (instigação), derivada de "hata'ah". Analise cuidadosamente, Marashal.
 
 
 ###### Yeriot Shlomo on Torah, Genesis 3:14:1

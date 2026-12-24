@@ -281,10 +281,10 @@ Version (He): Bilshon Atid, trans. by Tsur Ehrlich, Maggid Book, 2021 (Segments:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/Prologue/r/33](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/Prologue/r/33)
 
 
-את המתבקש שמענו דווקא מפי כותב לא־יהודי, ההיסטוריון הקתולי פול ג'ונסון, בספרו הכביר **היסטוריה של היהודים**. היהודים, כתב, הם "דוגמה ותמצית של המצב האנושי". דומה כי הם מייצגים "את כל הדילמות הבלתי נמנעות של האדם בצורה מוגברת ומבוררת". ומסקנתו: "נראה כי תפקידם של היהודים הוא למקד ולהמחיז את החוויות האנושיות המשותפות, ולהפוך את גורלם הפרטיקולרי למוסר אוניברסלי".¹, London: Weidenfeld and Nicolson, 1987, p. 586. ייחודיותנו היא האוניברסליות שלנו.
+את המתבקש שמענו דווקא מפי כותב לא־יהודי, ההיסטוריון הקתולי פול ג'ונסון, בספרו הכביר **היסטוריה של היהודים**. היהודים, כתב, הם "דוגמה ותמצית של המצב האנושי". דומה כי הם מייצגים "את כל הדילמות הבלתי נמנעות של האדם בצורה מוגברת ומבוררת". ומסקנתו: "נראה כי תפקידם של היהודים הוא למקד ולהמחיז את החוויות האנושיות המשותפות, ולהפוך את גורלם הפרטיקולרי למוסר אוניברסלי".¹ ייחודיותנו היא האוניברסליות שלנו.
 
 footnotes:
-¹ Paul Johnson, A History of the Jews
+¹ Paul Johnson, A History of the Jews, London: Weidenfeld and Nicolson, 1987, p. 586.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, Prologue 34
@@ -351,10 +351,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/1%3B%20Story%20of%20the%20People,%20People%20of%20the%20Story/r/3](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/1%3B%20Story%20of%20the%20People,%20People%20of%20the%20Story/r/3)
 
 
-בשנת 1876 פרסמה הסופרת האנגלייה הגדולה של זמנה, מארי אן אוואנס, המוכרת יותר בשם העט שלה ג'ורג' אליוט, את הספר שעתיד היה להיות הרומן האחרון שלה.¹, New York: Encounter Books, 2009. שמו היה **דניאל דֶרוֹנדה**, ואילו הייתה קיימת בעת ההיא המילה "ציוני", הוא היה מכונה רומן ציוני. הגיבורה הראשית בספר היא אישה צעירה, גְוֶונְדוֹלֶן הַרְלֶת, אך בחירתה של אליוט לקרוא לספר דניאל דרונדה מלמדת כי לדידה זהו בעיקר סיפורו של הגיבור הקרוי בשם זה.
+בשנת 1876 פרסמה הסופרת האנגלייה הגדולה של זמנה, מארי אן אוואנס, המוכרת יותר בשם העט שלה ג'ורג' אליוט, את הספר שעתיד היה להיות הרומן האחרון שלה.¹ שמו היה **דניאל דֶרוֹנדה**, ואילו הייתה קיימת בעת ההיא המילה "ציוני", הוא היה מכונה רומן ציוני. הגיבורה הראשית בספר היא אישה צעירה, גְוֶונְדוֹלֶן הַרְלֶת, אך בחירתה של אליוט לקרוא לספר דניאל דרונדה מלמדת כי לדידה זהו בעיקר סיפורו של הגיבור הקרוי בשם זה.
 
 footnotes:
-¹ התיאור להלן על פי ספרה של גרטרוד הימלפרב, Gertrude Himmelfarb, The Jewish Odyssey of George Eliot
+¹ התיאור להלן על פי ספרה של גרטרוד הימלפרב, Gertrude Himmelfarb, The Jewish Odyssey of George Eliot, New York: Encounter Books, 2009.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 1; Story of the People, People of the Story 4
@@ -406,10 +406,10 @@ footnotes:
 
 
 **"ראיתי את הארץ המובטחת"**
-תשעים ושתיים שנה לאחר מכן, ב־3 באפריל 1968, מנהיג אפרו־אמריקני נשא דרשה בכנסיית מייסון טמפל בעיר ממפיס שבמדינת טנסי.³, San Francisco: Harper SanFrancisco Faith, 1992, pp. 193–203. אף כי היה צעיר לימים, בן שלושים ותשע, כבר יצא שמעו בכל העולם. ב־1964 הוא זכה בפרס נובל לשלום. שמו היה מרטין לותר קינג.
+תשעים ושתיים שנה לאחר מכן, ב־3 באפריל 1968, מנהיג אפרו־אמריקני נשא דרשה בכנסיית מייסון טמפל בעיר ממפיס שבמדינת טנסי.³ אף כי היה צעיר לימים, בן שלושים ותשע, כבר יצא שמעו בכל העולם. ב־1964 הוא זכה בפרס נובל לשלום. שמו היה מרטין לותר קינג.
 
 footnotes:
-³ Martin Luther King Jr, I Have a Dream
+³ Martin Luther King Jr, I Have a Dream, San Francisco: Harper SanFrancisco Faith, 1992, pp. 193–203.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 1; Story of the People, People of the Story 10
@@ -466,10 +466,10 @@ footnotes:
 
 
 **עולם שהתהפך**
-אלה הם זמנים המנסים את נפשות האנשים, כתב במאה השמונה־עשרה הוגה הדעות האמריקני תומס פֵּיין.⁴, Cambridge: Cambridge University Press, 1989, p. 41. זמננו שלנו מנסה בלי ספק את הנפש היהודית. לפני עשור, כשקרב תום האלף הנוצרי, רבים האמינו כי עם ישראל נכנס לעידן חדש ושלֵו בתולדותיו. גם אני חשבתי כך. דומה היה כי מדינת ישראל קרֵבה אל השלום. האנטישמיות נמצאה בשפל של כל הזמנים. יהודים הגיעו למעמד חסר תקדים ברוב החברות שהם חיו בהן. העולם הקשיב לקול היהודי בכבוד.
+אלה הם זמנים המנסים את נפשות האנשים, כתב במאה השמונה־עשרה הוגה הדעות האמריקני תומס פֵּיין.⁴ זמננו שלנו מנסה בלי ספק את הנפש היהודית. לפני עשור, כשקרב תום האלף הנוצרי, רבים האמינו כי עם ישראל נכנס לעידן חדש ושלֵו בתולדותיו. גם אני חשבתי כך. דומה היה כי מדינת ישראל קרֵבה אל השלום. האנטישמיות נמצאה בשפל של כל הזמנים. יהודים הגיעו למעמד חסר תקדים ברוב החברות שהם חיו בהן. העולם הקשיב לקול היהודי בכבוד.
 
 footnotes:
-⁴ Thomas Paine, Political Writings
+⁴ Thomas Paine, Political Writings, Cambridge: Cambridge University Press, 1989, p. 41.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 1; Story of the People, People of the Story 17
@@ -526,10 +526,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/1%3B%20Story%20of%20the%20People,%20People%20of%20the%20Story/r/23](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/1%3B%20Story%20of%20the%20People,%20People%20of%20the%20Story/r/23)
 
 
-וזה הסיפור: היהודים נרדפו בכל התקופות. הם נרדפו באירופה הנוצרית מהמאה האחת־עשרה עד המאה העשרים. הם נרדפים כיום במזרח התיכון, המוסלמי בעיקרו. להיות יהודי הוא להיות שנוא — ולקרוא תיגר על השנאה הזאת. כניסוחו של הוגה הדעות היהודי בן המאה העשרים אמיל פקנהיים, היהודים מצוּוים להישאר יהודים כדי למנוע מהיטלר ניצחון שלאחר המוות.⁵, New York: Schocken, 1978, pp. 19–24. היהודים הם, כמאמר בלעם, "עָם לְבָדָד יִשְׁכֹּן" (במדבר כג, ט).
+וזה הסיפור: היהודים נרדפו בכל התקופות. הם נרדפו באירופה הנוצרית מהמאה האחת־עשרה עד המאה העשרים. הם נרדפים כיום במזרח התיכון, המוסלמי בעיקרו. להיות יהודי הוא להיות שנוא — ולקרוא תיגר על השנאה הזאת. כניסוחו של הוגה הדעות היהודי בן המאה העשרים אמיל פקנהיים, היהודים מצוּוים להישאר יהודים כדי למנוע מהיטלר ניצחון שלאחר המוות.⁵ היהודים הם, כמאמר בלעם, "עָם לְבָדָד יִשְׁכֹּן" (במדבר כג, ט).
 
 footnotes:
-⁵ Emil Fackenheim, The Jewish Return into History
+⁵ Emil Fackenheim, The Jewish Return into History, New York: Schocken, 1978, pp. 19–24.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 1; Story of the People, People of the Story 24
@@ -638,12 +638,12 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/1%3B%20Story%20of%20the%20People,%20People%20of%20the%20Story/r/36](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/1%3B%20Story%20of%20the%20People,%20People%20of%20the%20Story/r/36)
 
 
-מנהיגי אל־קאעידה, חמאס וחזבאללה חוזרים ללא לאות על המנטרה שהם עתידים לנצח בעימות שיעצב את פני המאה העשרים ואחת כי "אתם אוהבים את החיים, אבל אנחנו איננו יראים מן המוות". סיסמה זאת מסמנת במדויק את קווי החזית במערכה הרוחנית של זמננו. משה רבנו אמר באחרית ימיו, "הַעִידֹתִי בָכֶם הַיּוֹם אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ: הַחַיִּים וְהַמָּוֶת נָתַתִּי לְפָנֶיךָ, הַבְּרָכָה וְהַקְּלָלָה; וּבָחַרְתָּ בַּחַיִּים, לְמַעַן תִּחְיֶה אַתָּה וְזַרְעֶךָ" (דברים ל, יט). הבחירה בחיים — בארוֹס על פני התנטוֹס, בשלום על פני המלחמה, בבִּטחה על פני הפחד — איננה דבר שאנו יכולים לראותו כמובן מאליו. דרווין, או כמה מחסידיו, ציירו את החיים כמאבק הישרדות. פרויד אבחן את אינסטינקט המוות כאחד משני הדחפים המשמשים באישיות האדם. מרקס ראה את ההיסטוריה כמאבק מעמדות בלתי נמנע. קרל שמיט הגדיר את הפוליטי כחיפוש אחר אויב.⁷, Chicago: University of Chicago Press, 2007. פסיכולוגים אבולוציוניים כגון דייוויד באס מספרים לנו שרצח הוא אסטרטגיה סתגלנית להעברת גנים לדור הבא בעולם של תחרות על הפריון.⁸, New York: Penguin, 2006. פסיכיאטרים קוגניטיביים כגון אהרן בק גורסים שהשנאה מתחוללת כשאנו משליכים על הזולת צדדים שליליים בדימוי העצמי שלנו.⁹, New York: HarperCollins, 1999.
+מנהיגי אל־קאעידה, חמאס וחזבאללה חוזרים ללא לאות על המנטרה שהם עתידים לנצח בעימות שיעצב את פני המאה העשרים ואחת כי "אתם אוהבים את החיים, אבל אנחנו איננו יראים מן המוות". סיסמה זאת מסמנת במדויק את קווי החזית במערכה הרוחנית של זמננו. משה רבנו אמר באחרית ימיו, "הַעִידֹתִי בָכֶם הַיּוֹם אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ: הַחַיִּים וְהַמָּוֶת נָתַתִּי לְפָנֶיךָ, הַבְּרָכָה וְהַקְּלָלָה; וּבָחַרְתָּ בַּחַיִּים, לְמַעַן תִּחְיֶה אַתָּה וְזַרְעֶךָ" (דברים ל, יט). הבחירה בחיים — בארוֹס על פני התנטוֹס, בשלום על פני המלחמה, בבִּטחה על פני הפחד — איננה דבר שאנו יכולים לראותו כמובן מאליו. דרווין, או כמה מחסידיו, ציירו את החיים כמאבק הישרדות. פרויד אבחן את אינסטינקט המוות כאחד משני הדחפים המשמשים באישיות האדם. מרקס ראה את ההיסטוריה כמאבק מעמדות בלתי נמנע. קרל שמיט הגדיר את הפוליטי כחיפוש אחר אויב.⁷ פסיכולוגים אבולוציוניים כגון דייוויד באס מספרים לנו שרצח הוא אסטרטגיה סתגלנית להעברת גנים לדור הבא בעולם של תחרות על הפריון.⁸ פסיכיאטרים קוגניטיביים כגון אהרן בק גורסים שהשנאה מתחוללת כשאנו משליכים על הזולת צדדים שליליים בדימוי העצמי שלנו.⁹
 
 footnotes:
-⁷ Carl Schmitt, The Concept of the Political
-⁸ David Buss, The Murderer Next Door
-⁹ Aaron T. Beck, Prisoners of Hate
+⁷ Carl Schmitt, The Concept of the Political, Chicago: University of Chicago Press, 2007.
+⁸ David Buss, The Murderer Next Door, New York: Penguin, 2006.
+⁹ Aaron T. Beck, Prisoners of Hate, New York: HarperCollins, 1999.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 1; Story of the People, People of the Story 37
@@ -651,10 +651,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/1%3B%20Story%20of%20the%20People,%20People%20of%20the%20Story/r/37](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/1%3B%20Story%20of%20the%20People,%20People%20of%20the%20Story/r/37)
 
 
-יהיה אשר יהיה ההסבר לדחפי השנאה, האלימות והמוות, העובדה היא, כפי שניסח ההיסטוריון בן המאה התשע־עשרה סר הנרי סאמֶר מֵיין, כי "המלחמה גילה כגיל האדם, ואילו השלום הוא המצאה מודרנית".¹⁰, London: Profile, 2000. תובנה זו נותנת לנו רמז ראשון לכיוונו של המסע שאצא אליו בספר זה — הספר המבקש להבין את הסיפור היהודי ולהראות מדוע הוא חשוב גם לשאינם יהודים ואיך הוא נוגע באיומים הניצבים עתה בפני שרידותו של עם ישראל.
+יהיה אשר יהיה ההסבר לדחפי השנאה, האלימות והמוות, העובדה היא, כפי שניסח ההיסטוריון בן המאה התשע־עשרה סר הנרי סאמֶר מֵיין, כי "המלחמה גילה כגיל האדם, ואילו השלום הוא המצאה מודרנית".¹⁰ תובנה זו נותנת לנו רמז ראשון לכיוונו של המסע שאצא אליו בספר זה — הספר המבקש להבין את הסיפור היהודי ולהראות מדוע הוא חשוב גם לשאינם יהודים ואיך הוא נוגע באיומים הניצבים עתה בפני שרידותו של עם ישראל.
 
 footnotes:
-¹⁰ ראו Michael Howard, The Invention of Peace
+¹⁰ ראו Michael Howard, The Invention of Peace, London: Profile, 2000.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 1; Story of the People, People of the Story 38
@@ -733,10 +733,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/2%3B%20Is%20There%20Still%20a%20Jewish%20People%3F/r/1](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/2%3B%20Is%20There%20Still%20a%20Jewish%20People%3F/r/1)
 
 
-בשנת 1992 הופיעה מילה חדשה במילון האנגלי: peoplehood. בעברית: עמיוּת. מתַקן השגיאות האוטומטי במעבד התמלילים שאני כותב בו ספר זה עדיין לא התעדכן בדבר: הוא מסמן לי שגיאה בכל פעם שאני מקליד את המילה. על פי מאמר בעיתון היהודי **פורוורד**, ייתכן שהולדתה של המילה קשורה ביהודים.¹, 11.6.2004. השימושים הראשונים במילה נעשו בידי כותבים יהודים, או כאלה שכתבו על יהדות. עד 1992 היו עמים, אומות, לאומים, גזעים, קבוצות אתניות, שבטים, חמולות וקהילות, אבל לא עמיוּת. מדוע הופיעה המילה הזאת בשנות התשעים, באמריקה, ובהקשר יהודי?
+בשנת 1992 הופיעה מילה חדשה במילון האנגלי: peoplehood. בעברית: עמיוּת. מתַקן השגיאות האוטומטי במעבד התמלילים שאני כותב בו ספר זה עדיין לא התעדכן בדבר: הוא מסמן לי שגיאה בכל פעם שאני מקליד את המילה. על פי מאמר בעיתון היהודי **פורוורד**, ייתכן שהולדתה של המילה קשורה ביהודים.¹ השימושים הראשונים במילה נעשו בידי כותבים יהודים, או כאלה שכתבו על יהדות. עד 1992 היו עמים, אומות, לאומים, גזעים, קבוצות אתניות, שבטים, חמולות וקהילות, אבל לא עמיוּת. מדוע הופיעה המילה הזאת בשנות התשעים, באמריקה, ובהקשר יהודי?
 
 footnotes:
-¹ Philologos, “Peoplehood from the Jews?”, Jewish Daily Forward
+¹ Philologos, “Peoplehood from the Jews?”, Jewish Daily Forward, 11.6.2004.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 2; Is There Still a Jewish People? 2
@@ -752,10 +752,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/2%3B%20Is%20There%20Still%20a%20Jewish%20People%3F/r/3](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/2%3B%20Is%20There%20Still%20a%20Jewish%20People%3F/r/3)
 
 
-סמוך לאותו הזמן, בשנת 1990, הופיע ספר שטען כי העם היהודי עומד בסוף דרכו. הספר, בשפה האנגלית, נקרא **עתיד היהודים**, וכתב אותו דוד ויטל, איש אוניברסיטת תל אביב, היסטוריון של הציונות. ויטל טען שאין כיום שום דבר המלכד את כל היהודים. ההגדרות לחיים יהודיים רבות מדי. הם לובשים צורות חמקמקות מדי. אין שום מכנה משותף מהותי בין היהודים בישראל ליהודי התפוצות. האינטרסים שלהם שונים. כך גם תודעת היהודיוּת או הישראליוּת שלהם. "מה שהיה פעם עם אחד, אף כי מפוזר ורחוק ממונוליתיות", כתב ויטל, "הוא היום מעין ארכיפלג של איים נבדלים: קהילות מכל הסוגים, הצורות והגדלים, חלקן הגדול רעועות".², Cambridge, MA: Harvard University Press, 1990, p. 147. מסקנתו הייתה קודרת: "לא יהיה זה מוגזם לומר כי שרידתו של העם היהודי כעם נבדל, שענפיו השונים מלוכדים בקשרי תרבות, אחריות ונאמנות, מוטלת עתה בספק חמור".
+סמוך לאותו הזמן, בשנת 1990, הופיע ספר שטען כי העם היהודי עומד בסוף דרכו. הספר, בשפה האנגלית, נקרא **עתיד היהודים**, וכתב אותו דוד ויטל, איש אוניברסיטת תל אביב, היסטוריון של הציונות. ויטל טען שאין כיום שום דבר המלכד את כל היהודים. ההגדרות לחיים יהודיים רבות מדי. הם לובשים צורות חמקמקות מדי. אין שום מכנה משותף מהותי בין היהודים בישראל ליהודי התפוצות. האינטרסים שלהם שונים. כך גם תודעת היהודיוּת או הישראליוּת שלהם. "מה שהיה פעם עם אחד, אף כי מפוזר ורחוק ממונוליתיות", כתב ויטל, "הוא היום מעין ארכיפלג של איים נבדלים: קהילות מכל הסוגים, הצורות והגדלים, חלקן הגדול רעועות".² מסקנתו הייתה קודרת: "לא יהיה זה מוגזם לומר כי שרידתו של העם היהודי כעם נבדל, שענפיו השונים מלוכדים בקשרי תרבות, אחריות ונאמנות, מוטלת עתה בספק חמור".
 
 footnotes:
-² David Vital, The Future of the Jews
+² David Vital, The Future of the Jews, Cambridge, MA: Harvard University Press, 1990, p. 147.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 2; Is There Still a Jewish People? 4
@@ -803,10 +803,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/2%3B%20Is%20There%20Still%20a%20Jewish%20People%3F/r/9](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/2%3B%20Is%20There%20Still%20a%20Jewish%20People%3F/r/9)
 
 
-במפנה המאות קשה היה למצוא אינטלקטואל יהודי המכבד את עצמו שלא פיתח איזה זן של חזון אוטופי — חכמני, למדני, מעוצב בקפידה ובלתי־מעשי לתפארת (לבד מן הציונות). תפיסת הזהות היהודית, שהייתה קודם לכן לכידה למדי, התנפצה להמוני רסיסים שעד היום לא שבו ונדבקו יחדיו. מרטין בובר הגיע למסקנה שהיהודים כבר אינם קיימים כעם. הם מפורדים מדי. אין להם מערכת אמונות משותפת. הנאורות ערערה את ההבנה העצמית היהודית הקלאסית — של אומה אחת העומדת לפני האלוהים.³, New York: Seabury Press, 1983, p. 239.
+במפנה המאות קשה היה למצוא אינטלקטואל יהודי המכבד את עצמו שלא פיתח איזה זן של חזון אוטופי — חכמני, למדני, מעוצב בקפידה ובלתי־מעשי לתפארת (לבד מן הציונות). תפיסת הזהות היהודית, שהייתה קודם לכן לכידה למדי, התנפצה להמוני רסיסים שעד היום לא שבו ונדבקו יחדיו. מרטין בובר הגיע למסקנה שהיהודים כבר אינם קיימים כעם. הם מפורדים מדי. אין להם מערכת אמונות משותפת. הנאורות ערערה את ההבנה העצמית היהודית הקלאסית — של אומה אחת העומדת לפני האלוהים.³
 
 footnotes:
-³ ראו Michael Wyschogrod, The Body of Faith: Judaism as Corporeal Election
+³ ראו Michael Wyschogrod, The Body of Faith: Judaism as Corporeal Election, New York: Seabury Press, 1983, p. 239.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 2; Is There Still a Jewish People? 10
@@ -838,10 +838,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/2%3B%20Is%20There%20Still%20a%20Jewish%20People%3F/r/13](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/2%3B%20Is%20There%20Still%20a%20Jewish%20People%3F/r/13)
 
 
-בשנת 1993 פרסמתי בספר את הרהוריי באשר לאחדות־שבתוך־רבגוניות בעם ישראל, ונתתי לו את הכותרת עטורת סימן השאלה **עם אחד?**⁴, London: Littman Library of Jewish Civilization, 1993. חברים באמריקה קראו אותו ואמרו לי כי כבר מאוחר מדי. בארצות הברית האורתודוקסים והרפורמים מקוטבים מכדי שהתקרבות מחודשת אפילו תעלה על הדעת. היהודים היו לשני עמים, באורח שאין לו תקנה. באותה תקופה בערך הגיע דוד ויטל, כאמור, לאותה מסקנה פסימית — בהתייחס לפערים הגדלים בין ישראל לתפוצות.
+בשנת 1993 פרסמתי בספר את הרהוריי באשר לאחדות־שבתוך־רבגוניות בעם ישראל, ונתתי לו את הכותרת עטורת סימן השאלה **עם אחד?**⁴ חברים באמריקה קראו אותו ואמרו לי כי כבר מאוחר מדי. בארצות הברית האורתודוקסים והרפורמים מקוטבים מכדי שהתקרבות מחודשת אפילו תעלה על הדעת. היהודים היו לשני עמים, באורח שאין לו תקנה. באותה תקופה בערך הגיע דוד ויטל, כאמור, לאותה מסקנה פסימית — בהתייחס לפערים הגדלים בין ישראל לתפוצות.
 
 footnotes:
-⁴ Jonathan Sacks, One People?: Tradition, Modernity, and Jewish Unity
+⁴ Jonathan Sacks, One People?: Tradition, Modernity, and Jewish Unity, London: Littman Library of Jewish Civilization, 1993.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 2; Is There Still a Jewish People? 14
@@ -1199,10 +1199,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/2%3B%20Is%20There%20Still%20a%20Jewish%20People%3F/r/54](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/2%3B%20Is%20There%20Still%20a%20Jewish%20People%3F/r/54)
 
 
-**בלי ברית ייעוד אין ברית גורל. בלי דת, לאום גלובלי אינו יכול להתקיים**.¹⁴. סיפור חורבנותיו של עם ישראל והתגברותו עליהם חולל שני רגעים היסטוריים מכריעים. מן האחד נולד מוסד; ממשנהו — רעיון. יחדיו, שניהם הצילו את העמיות היהודית, ועל ידי כך את העם היהודי. שניהם היו הישגים רוחניים, שהרי היהודים הם עם הרוח ובלעדיה אין הם עם כלל.
+**בלי ברית ייעוד אין ברית גורל. בלי דת, לאום גלובלי אינו יכול להתקיים**.¹⁴ סיפור חורבנותיו של עם ישראל והתגברותו עליהם חולל שני רגעים היסטוריים מכריעים. מן האחד נולד מוסד; ממשנהו — רעיון. יחדיו, שניהם הצילו את העמיות היהודית, ועל ידי כך את העם היהודי. שניהם היו הישגים רוחניים, שהרי היהודים הם עם הרוח ובלעדיה אין הם עם כלל.
 
 footnotes:
-¹⁴ ראו גם Wyschogrod, The Body of Faith
+¹⁴ ראו גם Wyschogrod, The Body of Faith.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 2; Is There Still a Jewish People? 55
@@ -1227,10 +1227,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/2%3B%20Is%20There%20Still%20a%20Jewish%20People%3F/r/57](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/2%3B%20Is%20There%20Still%20a%20Jewish%20People%3F/r/57)
 
 
-בית הכנסת הוא מוסד ייחודי. מקורותיו לוטים בערפילי הקורות, והזמן והמקום של הולדתו שנויים במחלוקת בין החוקרים, אך ברור לנו כי זהו המקום הראשון בהיסטוריה שהתקדש לא מפני שנבנה באתר קדוש, ולא מפני שהוקרבו בו קורבנות, אלא רק מפני שאנשים התאספו בו ללימוד ולתפילה. לפיכך, הוא אחד החידושים המהפכניים ביותר של היהדות. אפשר לבנות בית כנסת בכל מקום שיהודים מתפללים ולומדים בו. בית הכנסת היה מזכרת למקדש, רסיס של ירושלים, בית יהודי בגלות. הוא היה, בלשון זמננו, ירושלים וירטואלית, עיר בחלל הקיברנטי. ליהודים לא הייתה עוד קרקע פיזית, אבל הייתה להם קרקע תודעתית.¹⁵, London: Peter Halban, 1995.
+בית הכנסת הוא מוסד ייחודי. מקורותיו לוטים בערפילי הקורות, והזמן והמקום של הולדתו שנויים במחלוקת בין החוקרים, אך ברור לנו כי זהו המקום הראשון בהיסטוריה שהתקדש לא מפני שנבנה באתר קדוש, ולא מפני שהוקרבו בו קורבנות, אלא רק מפני שאנשים התאספו בו ללימוד ולתפילה. לפיכך, הוא אחד החידושים המהפכניים ביותר של היהדות. אפשר לבנות בית כנסת בכל מקום שיהודים מתפללים ולומדים בו. בית הכנסת היה מזכרת למקדש, רסיס של ירושלים, בית יהודי בגלות. הוא היה, בלשון זמננו, ירושלים וירטואלית, עיר בחלל הקיברנטי. ליהודים לא הייתה עוד קרקע פיזית, אבל הייתה להם קרקע תודעתית.¹⁵
 
 footnotes:
-¹⁵ ראו ספרי Jonathan Sacks, Community of Faith
+¹⁵ ראו ספרי Jonathan Sacks, Community of Faith, London: Peter Halban, 1995.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 2; Is There Still a Jewish People? 58
@@ -1599,10 +1599,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/9](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/9)
 
 
-ובכל זאת, מחקר שפורסם בארצות הברית בשנת 1991, "הסקר הלאומי של האוכלוסייה היהודית ל־1990", מלמד כי לגבי חלקים גדולים בעולם היהודי, המשך חייו של עם זה מוטל בספק. נמצא בו, בין היתר, כי מתוך כלל היהודים שהתחתנו בארצות הברית לאורך המחצית השנייה של שנות השמונים, 57 אחוזים התחתנו עם שאינם יהודים; רק אצל קומץ מתוכם, חמישה אחוזים, בן הזוג הלא־יהודי התגייר. הדוח עורר גלי הלם בקהילה, אך עתה, כעבור כמעט עשרים שנה, המגמה נמשכת. אומנם סטטיסטיקאים ערערו לימים על מתודת המחקר הזה, והראו שניתוח מדויק יותר של הנתונים יוביל ל־43 אחוזים, לא ל־57 אחוזים. אך שיעור הנישאים לשאינם יהודים המשיך לעלות, ובמחקר שנערך בשנת 2000 על פי המתודה החדשה הוא עמד על 47 אחוזים. אחד מכל שני יהודים ויהודיות צעירים מחליט שלא להתחתן עם יהודייה או יהודי, לא לבנות בית יהודי, לא להוליד ילדים יהודים ולא להמשיך את הסיפור היהודי. הציבור האורתודוקסי ממשיך לגדול, אבל מחוצה לו החיים היהודיים באמריקה גוועים לאיטם.¹, Northvale, NJ: Aronson, 1991; *Will We Have Jewish Grandchildren?: Jewish Continuity and How to Achieve It*, London: Vallentine Mitchell, 1994.
+ובכל זאת, מחקר שפורסם בארצות הברית בשנת 1991, "הסקר הלאומי של האוכלוסייה היהודית ל־1990", מלמד כי לגבי חלקים גדולים בעולם היהודי, המשך חייו של עם זה מוטל בספק. נמצא בו, בין היתר, כי מתוך כלל היהודים שהתחתנו בארצות הברית לאורך המחצית השנייה של שנות השמונים, 57 אחוזים התחתנו עם שאינם יהודים; רק אצל קומץ מתוכם, חמישה אחוזים, בן הזוג הלא־יהודי התגייר. הדוח עורר גלי הלם בקהילה, אך עתה, כעבור כמעט עשרים שנה, המגמה נמשכת. אומנם סטטיסטיקאים ערערו לימים על מתודת המחקר הזה, והראו שניתוח מדויק יותר של הנתונים יוביל ל־43 אחוזים, לא ל־57 אחוזים. אך שיעור הנישאים לשאינם יהודים המשיך לעלות, ובמחקר שנערך בשנת 2000 על פי המתודה החדשה הוא עמד על 47 אחוזים. אחד מכל שני יהודים ויהודיות צעירים מחליט שלא להתחתן עם יהודייה או יהודי, לא לבנות בית יהודי, לא להוליד ילדים יהודים ולא להמשיך את הסיפור היהודי. הציבור האורתודוקסי ממשיך לגדול, אבל מחוצה לו החיים היהודיים באמריקה גוועים לאיטם.¹
 
 footnotes:
-¹ להרחבה ראו בספריי Jonathan Sacks, Arguments for the Sake of Heaven: Emerging Trends in Traditional Judaism
+¹ להרחבה ראו בספריי Jonathan Sacks, Arguments for the Sake of Heaven: Emerging Trends in Traditional Judaism, Northvale, NJ: Aronson, 1991; Will We Have Jewish Grandchildren?: Jewish Continuity and How to Achieve It, London: Vallentine Mitchell, 1994.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 3; Jewish Continuity and How to Achieve It 10
@@ -1626,11 +1626,11 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/12](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/12)
 
 
-מציאות זו הולידה פרץ של ספרים עם כותרות כגון **התפוצות הנעלמות**, **היהודי האמריקני המתפוגג** וספרִי **האם יהיו לנו נכדים יהודים?**², Cambridge, MA: Harvard University Press, 1996; Alan Dershowitz, *The Vanishing American Jew: In Search of Jewish Identity for the Next Century*, Boston: Little, Brown, 1997; Jonathan Sacks, *Will We Have Jewish Grandchildren?*. עיתון בריטי מוביל, ה**דיילי טלגרף**, פרסם ב־2006 מאמר שכותרתו "האם זה הדור האחרון של יהודי בריטניה?"³, 25.11.2006. זמין במרשתת. גם במבט לא־יהודי אלו כותרות מרעישות. הצלחתם של היהודים לשרוד ולשמור על זהותם במלואה הייתה לאגדה ועוררה את השתאותם של כותבים לא־יהודים, ובהם בלז פסקל, ז'אן־ז'אק רוסו, לב טולסטוי ומרק טוויין. למרות אלפי שנות רדיפות, היהודים נותרו יהודים.
+מציאות זו הולידה פרץ של ספרים עם כותרות כגון **התפוצות הנעלמות**, **היהודי האמריקני המתפוגג** וספרִי **האם יהיו לנו נכדים יהודים?**² עיתון בריטי מוביל, ה**דיילי טלגרף**, פרסם ב־2006 מאמר שכותרתו "האם זה הדור האחרון של יהודי בריטניה?"³ גם במבט לא־יהודי אלו כותרות מרעישות. הצלחתם של היהודים לשרוד ולשמור על זהותם במלואה הייתה לאגדה ועוררה את השתאותם של כותבים לא־יהודים, ובהם בלז פסקל, ז'אן־ז'אק רוסו, לב טולסטוי ומרק טוויין. למרות אלפי שנות רדיפות, היהודים נותרו יהודים.
 
 footnotes:
-² Bernard Wasserstein, Vanishing Diaspora: The Jews in Europe since 1945
-³ Jonathan Wynne–Jones, “Is this the last generation of British Jews?”, The Telegraph
+² Bernard Wasserstein, Vanishing Diaspora: The Jews in Europe since 1945, Cambridge, MA: Harvard University Press, 1996; Alan Dershowitz, The Vanishing American Jew: In Search of Jewish Identity for the Next Century, Boston: Little, Brown, 1997; Jonathan Sacks, Will We Have Jewish Grandchildren?.
+³ Jonathan Wynne–Jones, “Is this the last generation of British Jews?”, The Telegraph, 25.11.2006. זמין במרשתת.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 3; Jewish Continuity and How to Achieve It 13
@@ -1679,10 +1679,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/18](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/18)
 
 
-מעמדה המרכזי בעולם היהודי נעלם כמעט לגמרי, והיצירתיות התרבותית שלה השתתקה... החינוך היהודי מוגבל, ומעטים הם בני הדור הצעיר הלומדים בבתי ספר יהודיים... חיי התרבות היהודית מוגבלים אף יותר... חינוך המבוגרים מזערי... במבט כולל, לחלונות הגבוהים של יהדות אנגליה נוח במצב הקיים והם אינם שואפים לשנותו. לכל היותר הם מקוננים על שקיעתה של יהדות בריטניה, אך, כמו מקביליהם הבריטים, עושים מעט מאוד לשנות מצב זה.⁴, Detroit: Wayne State University Press, 1989, pp. 329–333.
+מעמדה המרכזי בעולם היהודי נעלם כמעט לגמרי, והיצירתיות התרבותית שלה השתתקה... החינוך היהודי מוגבל, ומעטים הם בני הדור הצעיר הלומדים בבתי ספר יהודיים... חיי התרבות היהודית מוגבלים אף יותר... חינוך המבוגרים מזערי... במבט כולל, לחלונות הגבוהים של יהדות אנגליה נוח במצב הקיים והם אינם שואפים לשנותו. לכל היותר הם מקוננים על שקיעתה של יהדות בריטניה, אך, כמו מקביליהם הבריטים, עושים מעט מאוד לשנות מצב זה.⁴
 
 footnotes:
-⁴ Daniel Elazar, People and Polity: The Organizational Dynamics of World Jewry
+⁴ Daniel Elazar, People and Polity: The Organizational Dynamics of World Jewry, Detroit: Wayne State University Press, 1989, pp. 329–333.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 3; Jewish Continuity and How to Achieve It 19
@@ -1790,10 +1790,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/31](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/31)
 
 
-נמקד נא את מבטנו באחד מרגעי ההולדת של התהליך: בחייו של האיש שנודע כראשון המשכילים היהודים, משה מנדלסון (1729–1786).⁶ – *Essays in Honor of Michael A. Meyer*, Detroit: Wayne State University Press, 2008. לקורא העברי זמינה שורה ארוכה של ספרים מאת פיינר על תנועת ההשכלה העברית — ובהם ביוגרפיה רעיונית של מנדלסון בסדרה המיועדת לקהל הקוראים הרחב "גדולי הרוח והיצירה בעם היהודי": שמואל פיינר, **משה מנדלסון**, ירושלים: מרכז זלמן שזר, 2005. מנדלסון נולד בדסאו לסופר סת"ם עני, ורכש את רוב השכלתו בלימוד עצמי. כך למד אנגלית, צרפתית ולטינית, שאפשרו לו להשתלט על הקאנון הפילוסופי של המערב. בשנת 1763 חיבור פילוסופי שלו זכה בפרס הראשון בתחרות מטעם האקדמיה למדעים של ברלין, לאחר שגבר בין היתר על חיבור מאת עמנואל קאנט, שרבים רואים בו את גדול הפילוסופים מאז אריסטו. כתביו הקנו לו שם והוא תואר כ"סוקרטס הגרמני". הוא התיידד עם גוטהולד אפרים לסינג, והלה עיצב בצלמו את גיבור מחזהו **נתן החכם**. מאז תור הזהב של יהדות ספרד, במאות העשירית עד השתים־עשרה, לא היה יהודי שזכה בהערצה ציבורית כזאת.
+נמקד נא את מבטנו באחד מרגעי ההולדת של התהליך: בחייו של האיש שנודע כראשון המשכילים היהודים, משה מנדלסון (1729–1786).⁶ מנדלסון נולד בדסאו לסופר סת"ם עני, ורכש את רוב השכלתו בלימוד עצמי. כך למד אנגלית, צרפתית ולטינית, שאפשרו לו להשתלט על הקאנון הפילוסופי של המערב. בשנת 1763 חיבור פילוסופי שלו זכה בפרס הראשון בתחרות מטעם האקדמיה למדעים של ברלין, לאחר שגבר בין היתר על חיבור מאת עמנואל קאנט, שרבים רואים בו את גדול הפילוסופים מאז אריסטו. כתביו הקנו לו שם והוא תואר כ"סוקרטס הגרמני". הוא התיידד עם גוטהולד אפרים לסינג, והלה עיצב בצלמו את גיבור מחזהו **נתן החכם**. מאז תור הזהב של יהדות ספרד, במאות העשירית עד השתים־עשרה, לא היה יהודי שזכה בהערצה ציבורית כזאת.
 
 footnotes:
-⁶ הדברים הבאים מבוססים על מאמרו של שמואל פיינר Shmuel Feiner, “Moses Mendelssohn’s Dreams and Nightmares”, in Michael Brenner and Lauren B. Strauss (eds.), Mediating Modernity: Challenges and Trends in the Jewish Encounter with the Modern World
+⁶ הדברים הבאים מבוססים על מאמרו של שמואל פיינר Shmuel Feiner, “Moses Mendelssohn’s Dreams and Nightmares”, in Michael Brenner and Lauren B. Strauss (eds.), Mediating Modernity: Challenges and Trends in the Jewish Encounter with the Modern World – Essays in Honor of Michael A. Meyer, Detroit: Wayne State University Press, 2008. לקורא העברי זמינה שורה ארוכה של ספרים מאת פיינר על תנועת ההשכלה העברית — ובהם ביוגרפיה רעיונית של מנדלסון בסדרה המיועדת לקהל הקוראים הרחב "גדולי הרוח והיצירה בעם היהודי": שמואל פיינר, משה מנדלסון, ירושלים: מרכז זלמן שזר, 2005.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 3; Jewish Continuity and How to Achieve It 32
@@ -1871,11 +1871,11 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/40](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/40)
 
 
-שניים מן התיאורים המשפיעים ביותר של החיים היהודיים שלאחר השואה מדגימים זאת באורח מושלם — ומבעית. הראשון נכתב בידי לא־יהודי, הפילוסוף ז'אן־פול סארטר, בחיבורו **מחשבות על השאלה היהודית** שהופיע שנה לאחר סוף המלחמה, ב־1946. הוא טען שם כי לא היהודים יצרו את האנטישמיות אלא האנטישמיות יצרה את היהודים. הדבר היחיד המשותף ליהודים, כתב, היה היותם שנואים. לכן עליהם להישאר יהודים — כדי לקרוא תיגר על האנטישמים.⁹ השני הוא פרי עטו של תיאולוג השואה הדגול אמיל פקנהיים, שהתפרסם בעקבות נוסחת הקיום היהודי שטבע בשנות השישים. הוא קרא לזה "המצווה התרי"ד": הישאר יהודי, כדי שלא לתת להיטלר ניצחון אחרי מותו.¹⁰, New York: Schocken, 1978, pp. 19–24.
+שניים מן התיאורים המשפיעים ביותר של החיים היהודיים שלאחר השואה מדגימים זאת באורח מושלם — ומבעית. הראשון נכתב בידי לא־יהודי, הפילוסוף ז'אן־פול סארטר, בחיבורו **מחשבות על השאלה היהודית** שהופיע שנה לאחר סוף המלחמה, ב־1946. הוא טען שם כי לא היהודים יצרו את האנטישמיות אלא האנטישמיות יצרה את היהודים. הדבר היחיד המשותף ליהודים, כתב, היה היותם שנואים. לכן עליהם להישאר יהודים — כדי לקרוא תיגר על האנטישמים.⁹ השני הוא פרי עטו של תיאולוג השואה הדגול אמיל פקנהיים, שהתפרסם בעקבות נוסחת הקיום היהודי שטבע בשנות השישים. הוא קרא לזה "המצווה התרי"ד": הישאר יהודי, כדי שלא לתת להיטלר ניצחון אחרי מותו.¹⁰
 
 footnotes:
 ⁹ ז'אן־פול סארטר, מחשבות על השאלה היהודית, מצרפתית: מולי מלצר, תל אביב וראשון לציון: ספרי עליית הגג ומשכל, 2020.
-¹⁰ Emil L. Fackenheim, The Jewish Return into History: Reflections in the Age of Auschwitz and a New Jerusalem
+¹⁰ Emil L. Fackenheim, The Jewish Return into History: Reflections in the Age of Auschwitz and a New Jerusalem, New York: Schocken, 1978, pp. 19–24.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 3; Jewish Continuity and How to Achieve It 41
@@ -1956,10 +1956,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/50](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/50)
 
 
-סיפור זה, התנ"ך שלאחר התנ"ך, האֶפּוס של הגוף, לא של המילים, היה כרוך בחישול תחרותי רב־דורי, שבשיאו הטיח לאירופה ולאמריקה המודרניות פרץ אדיר של גאונים. קשה למצוא בתרבות ובמדע של המערב תחומים שהיהודים לא הצליחו בהם הרבה מעל ומעבר לשיעורם באוכלוסייה. אולי רק ציור, מחול עממי ומוזיקת ראפ. הלקח ללא־יהודים, שאינם מאמינים כי יש עם שאלוהים בחר, הוא שדורות על דורות החיים על שכלם ועל עמלם, מחוץ לוודאויות הנוחות של הזרם המרכזי, יניבו איינשטיינים וּוִיטגנשטיינים, טרוצקים וזיווים. ראו מה גדול כוחה של תרבות... היהודים באמת היו שונים; הם העשירו את העולם והעמידו בפניו אתגרים.¹¹, 14.5.2000.
+סיפור זה, התנ"ך שלאחר התנ"ך, האֶפּוס של הגוף, לא של המילים, היה כרוך בחישול תחרותי רב־דורי, שבשיאו הטיח לאירופה ולאמריקה המודרניות פרץ אדיר של גאונים. קשה למצוא בתרבות ובמדע של המערב תחומים שהיהודים לא הצליחו בהם הרבה מעל ומעבר לשיעורם באוכלוסייה. אולי רק ציור, מחול עממי ומוזיקת ראפ. הלקח ללא־יהודים, שאינם מאמינים כי יש עם שאלוהים בחר, הוא שדורות על דורות החיים על שכלם ועל עמלם, מחוץ לוודאויות הנוחות של הזרם המרכזי, יניבו איינשטיינים וּוִיטגנשטיינים, טרוצקים וזיווים. ראו מה גדול כוחה של תרבות... היהודים באמת היו שונים; הם העשירו את העולם והעמידו בפניו אתגרים.¹¹
 
 footnotes:
-¹¹ Andrew Marr, The Observer
+¹¹ Andrew Marr, The Observer, 14.5.2000.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 3; Jewish Continuity and How to Achieve It 51
@@ -1975,11 +1975,11 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/52](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/52)
 
 
-ארתור קסטלר המנוח האמין שרוב היהודים היום אינם בעלי אתניות יהודית אלא הם צאצאי הכוזרים, העם התורכי הנווד־למחצה מהקווקז שהתגייר בין המאות השביעית והעשירית.¹², London: Hutchinson, 1976. מכיוון אחר טוען צבי מִסינַי, איש מחשבים ישראלי בגמלאות, שהערבים הפלסטינים הם ברובם ממוצא יהודי. הם צאצאי יהודים שנשארו בארץ כאשר רוב היהודים יצאו לגלות בימי רומא לבבל ולמקומות אחרים. היהודים שעזבו המשיכו לקיים את היהדות. אך אלה שנשארו התנצרו עם השנים, ובבוא העת אוסלמו.¹³, 13.1.2009. זהו פיתוח של תיאוריה שפעם צידד בה דוד בן־גוריון בכבודו ובעצמו. וכך ייתכן שהפלסטינים הלוחמים בישראל הם ממוצא יהודי, והיהודים הישראלים לא. האתניות אפוא אומרת לנו יותר מדי ופחות מדי על השאלה מהו להיות יהודי.
+ארתור קסטלר המנוח האמין שרוב היהודים היום אינם בעלי אתניות יהודית אלא הם צאצאי הכוזרים, העם התורכי הנווד־למחצה מהקווקז שהתגייר בין המאות השביעית והעשירית.¹² מכיוון אחר טוען צבי מִסינַי, איש מחשבים ישראלי בגמלאות, שהערבים הפלסטינים הם ברובם ממוצא יהודי. הם צאצאי יהודים שנשארו בארץ כאשר רוב היהודים יצאו לגלות בימי רומא לבבל ולמקומות אחרים. היהודים שעזבו המשיכו לקיים את היהדות. אך אלה שנשארו התנצרו עם השנים, ובבוא העת אוסלמו.¹³ זהו פיתוח של תיאוריה שפעם צידד בה דוד בן־גוריון בכבודו ובעצמו. וכך ייתכן שהפלסטינים הלוחמים בישראל הם ממוצא יהודי, והיהודים הישראלים לא. האתניות אפוא אומרת לנו יותר מדי ופחות מדי על השאלה מהו להיות יהודי.
 
 footnotes:
-¹² Arthur Koestler, The Thirteenth Tribe: The Khazar Empire and Its Heritage
-¹³ James Hider, “A tragic misunderstanding”, The Times
+¹² Arthur Koestler, The Thirteenth Tribe: The Khazar Empire and Its Heritage, London: Hutchinson, 1976.
+¹³ James Hider, “A tragic misunderstanding”, The Times, 13.1.2009.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 3; Jewish Continuity and How to Achieve It 53
@@ -2012,10 +2012,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/56](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/56)
 
 
-התרבות המודרנית מסויגת מחובות של נאמנות, מתפילות קבע. אבל כל תהליך משמעותי של הנחלה מגיע לידי כך. שיר אחד ביידיש, אפילו מילה אחת — "אלוהים", "ישראל" — שחוזרים עליהם מדי יום מתוך הרגשת חובה, עשויים לתרום להבטחת הישרדותו של עם. לעומת זאת, כל ספרי המופת בעולם עלולים להיות כאבן שאין לה הופכין כל עוד אין אדם רואה עצמו מחויב לחרות אותם על לוח ליבם של צאצאיו ושל צאצאי צאצאיו.¹⁴, June 1990.
+התרבות המודרנית מסויגת מחובות של נאמנות, מתפילות קבע. אבל כל תהליך משמעותי של הנחלה מגיע לידי כך. שיר אחד ביידיש, אפילו מילה אחת — "אלוהים", "ישראל" — שחוזרים עליהם מדי יום מתוך הרגשת חובה, עשויים לתרום להבטחת הישרדותו של עם. לעומת זאת, כל ספרי המופת בעולם עלולים להיות כאבן שאין לה הופכין כל עוד אין אדם רואה עצמו מחויב לחרות אותם על לוח ליבם של צאצאיו ושל צאצאי צאצאיו.¹⁴
 
 footnotes:
-¹⁴ Ruth Wisse, “The Hebrew Imperative”, Commentary
+¹⁴ Ruth Wisse, “The Hebrew Imperative”, Commentary, June 1990.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 3; Jewish Continuity and How to Achieve It 57
@@ -2096,10 +2096,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/66](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/66)
 
 
-אם הדבר נכון, הוא מסביר מדוע זה מאתיים שנה המאמצים ההגיוניים לכאורה שננקטים למען המשכיות היהדות מניבים תוצאה הפוכה.¹⁵, January 1996, pp. 47–51. ככל שמשימה תובענית יותר, כך גדלה המחויבות כלפיה. אמיתותו של כלל זה ניכרת היום לא רק ביהדות אלא בכל דתות העולם. הצורות המחמירות יותר — האורתודוקסיה ביהדות, ומקבילותיה בדתות אחרות — הן גם החזקות ביותר. כי כלל גדול הוא בבני אדם: הם מעריכים יותר את מה שהקריבו למענו.
+אם הדבר נכון, הוא מסביר מדוע זה מאתיים שנה המאמצים ההגיוניים לכאורה שננקטים למען המשכיות היהדות מניבים תוצאה הפוכה.¹⁵ ככל שמשימה תובענית יותר, כך גדלה המחויבות כלפיה. אמיתותו של כלל זה ניכרת היום לא רק ביהדות אלא בכל דתות העולם. הצורות המחמירות יותר — האורתודוקסיה ביהדות, ומקבילותיה בדתות אחרות — הן גם החזקות ביותר. כי כלל גדול הוא בבני אדם: הם מעריכים יותר את מה שהקריבו למענו.
 
 footnotes:
-¹⁵ ראו גם Jack Wertheimer, Charles Liebman and Steven M. Cohen, “How to Save American Jews”, Commentary
+¹⁵ ראו גם Jack Wertheimer, Charles Liebman and Steven M. Cohen, “How to Save American Jews”, Commentary, January 1996, pp. 47–51.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 3; Jewish Continuity and How to Achieve It 67
@@ -2107,10 +2107,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/67](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/3%3B%20Jewish%20Continuity%20and%20How%20to%20Achieve%20It/r/67)
 
 
-היהדות שרדה לאורך אלפיים שנות גולה לא מפני שהייתה קלה אלא מפני שהייתה קשה, לפעמים קשה באורח השובר את הלב. מקובל לחשוב שהיהודים הקריבו למען אמונתם כי הם הוקירו אותה. אך ייתכן שגם ההפך נכון: היהודים הוקירו את אמונתם כי הקריבו למענה. שני בני נוער אמריקנים נוצרים פרסמו בשנת 2008 ספר שהיה לרב־מכר. כותרתו היא מן המפתיעות שראיתי בשנים האחרונות. הספר נקרא **עֲשׂוּ דברים קשים**, וכותרת המשנה שלו **מרד נעורים נגד ציפיות נמוכות**.¹⁶, Colorado Springs: Multnomah Books, 2008. היהדות, על תרי"ג מצוותיה ועל ספרותה העצומה ששנות לימוד רבות נחוצות כדי להכירה, היא דת של עשיית דברים קשים. ומשום כך, לאורך כל הדורות, היהודים הוקירו אותה ופעלו להנחילה לילדיהם. הם ידעו שיש אפשרויות קלות יותר, ופסחו עליהן. כשאנשים הקלילו את היהדות הם גילו שילדיהם אינם חפצים בה.
+היהדות שרדה לאורך אלפיים שנות גולה לא מפני שהייתה קלה אלא מפני שהייתה קשה, לפעמים קשה באורח השובר את הלב. מקובל לחשוב שהיהודים הקריבו למען אמונתם כי הם הוקירו אותה. אך ייתכן שגם ההפך נכון: היהודים הוקירו את אמונתם כי הקריבו למענה. שני בני נוער אמריקנים נוצרים פרסמו בשנת 2008 ספר שהיה לרב־מכר. כותרתו היא מן המפתיעות שראיתי בשנים האחרונות. הספר נקרא **עֲשׂוּ דברים קשים**, וכותרת המשנה שלו **מרד נעורים נגד ציפיות נמוכות**.¹⁶ היהדות, על תרי"ג מצוותיה ועל ספרותה העצומה ששנות לימוד רבות נחוצות כדי להכירה, היא דת של עשיית דברים קשים. ומשום כך, לאורך כל הדורות, היהודים הוקירו אותה ופעלו להנחילה לילדיהם. הם ידעו שיש אפשרויות קלות יותר, ופסחו עליהן. כשאנשים הקלילו את היהדות הם גילו שילדיהם אינם חפצים בה.
 
 footnotes:
-¹⁶ Alex and Brett Harris, Do Hard Things: A Teenage Rebellion against Low Expectations
+¹⁶ Alex and Brett Harris, Do Hard Things: A Teenage Rebellion against Low Expectations, Colorado Springs: Multnomah Books, 2008.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 3; Jewish Continuity and How to Achieve It 68
@@ -2275,10 +2275,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/4%3B%20The%20Other%3B%20Judaism,%20Christianity%20and%20Islam/r/6](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/4%3B%20The%20Other%3B%20Judaism,%20Christianity%20and%20Islam/r/6)
 
 
-יש תיאוריות רבות באשר לשורשי הדעה הקדומה והשנאה. יש אומרים שמוצאן באינסטינקט השבטי הדוחף אותנו לפחד מפני זה־שאינו־כמונו. אחרים, כגון איימי צ'ואה, טוענים כי השנאה היא הטינה שקבוצה גדולה חשה כלפי כל מיעוט המצוי בקרבה וזוכה להצלחה יתרה.¹, New York: Anchor Books, 2004. רנה ז'יראר טען כי מקורה במתחים הפנימיים בקבוצה, שאפשר היה ליישבם רק באמצעות זיהוי שעיר לעזאזל והריגתו.²
+יש תיאוריות רבות באשר לשורשי הדעה הקדומה והשנאה. יש אומרים שמוצאן באינסטינקט השבטי הדוחף אותנו לפחד מפני זה־שאינו־כמונו. אחרים, כגון איימי צ'ואה, טוענים כי השנאה היא הטינה שקבוצה גדולה חשה כלפי כל מיעוט המצוי בקרבה וזוכה להצלחה יתרה.¹ רנה ז'יראר טען כי מקורה במתחים הפנימיים בקבוצה, שאפשר היה ליישבם רק באמצעות זיהוי שעיר לעזאזל והריגתו.²
 
 footnotes:
-¹ Amy Chua, World on Fire
+¹ Amy Chua, World on Fire, New York: Anchor Books, 2004.
 ² רנא ז'יראר, האלימות והקדושה, מצרפתית: יותם ראובני, תל אביב: נמרוד, תשס"ט.
 
 
@@ -2311,10 +2311,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/4%3B%20The%20Other%3B%20Judaism,%20Christianity%20and%20Islam/r/10](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/4%3B%20The%20Other%3B%20Judaism,%20Christianity%20and%20Islam/r/10)
 
 
-סוג זה של תיאוריות דתיות מכונה תיאולוגיות החלפה, שכן הן טוענות כי הישן הוחלף בחדש, נדחה מפניו או הוצב תחתיו.³, New York: Seabury Press, 1974. ראו גם John G. Gager, *The Origins of Anti־Semitism: Attitudes toward Judaism in Pagan and Christian Antiquity*, New York: Oxford University Press, 1983; Susannah Heschel, *The Aryan Jesus: Christian Theologians and the Bible in Nazi Germany*, Princeton: Princeton University Press, 2008. הן שללו את הלגיטימציה מהיהדות: היהדות הייתה תקֵפה פעם, אך לא עוד. התוצאה הייתה שלילת הלגיטימציה מהיהודים, וביטויה היה מצבם הקשה של היהודים בתרבויות הנוצריות והאסלאמיות. מעצם היותם יהודים, אנושיותם הוגדרה כפגומה. הם דחו את האמונה השלטת, ולכן אלוהים דחה אותם, והם נושאים את הדחייה כאות קין.
+סוג זה של תיאוריות דתיות מכונה תיאולוגיות החלפה, שכן הן טוענות כי הישן הוחלף בחדש, נדחה מפניו או הוצב תחתיו.³ הן שללו את הלגיטימציה מהיהדות: היהדות הייתה תקֵפה פעם, אך לא עוד. התוצאה הייתה שלילת הלגיטימציה מהיהודים, וביטויה היה מצבם הקשה של היהודים בתרבויות הנוצריות והאסלאמיות. מעצם היותם יהודים, אנושיותם הוגדרה כפגומה. הם דחו את האמונה השלטת, ולכן אלוהים דחה אותם, והם נושאים את הדחייה כאות קין.
 
 footnotes:
-³ מחקר מרכזי בנושא זה הוא Rosemary Radford Ruether, Faith and Fratricide: The Theological Roots of Anti–Semitism
+³ מחקר מרכזי בנושא זה הוא Rosemary Radford Ruether, Faith and Fratricide: The Theological Roots of Anti–Semitism, New York: Seabury Press, 1974. ראו גם John G. Gager, The Origins of Anti־Semitism: Attitudes toward Judaism in Pagan and Christian Antiquity, New York: Oxford University Press, 1983; Susannah Heschel, The Aryan Jesus: Christian Theologians and the Bible in Nazi Germany, Princeton: Princeton University Press, 2008.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 4; The Other; Judaism, Christianity and Islam 11
@@ -2455,10 +2455,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/4%3B%20The%20Other%3B%20Judaism,%20Christianity%20and%20Islam/r/27](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/4%3B%20The%20Other%3B%20Judaism,%20Christianity%20and%20Islam/r/27)
 
 
-**היהדות היא ביקורת על האימפריות ועל שלטון החזקים**.⁵, Maryknoll, NY: Orbis, 1979. בפרק הראשון בספר בראשית נאמר לנו שכל אדם עשוי בצלם אלוהים וכדמותו. אין זה היגד מטפיזי מופשט. זו הצהרה פוליטית היושבת על חבית חומר נפץ. המלכים והפרעונים בעולם העתיק נחשבו לאלים, לבני אלים, או למתווכים הבלעדיים בין האדם לאל. הם שררו על חברות היררכיות שהיה בהן הבדל מוחלט ואונטולוגי בין שליטים לנשלטים.
+**היהדות היא ביקורת על האימפריות ועל שלטון החזקים**.⁵ בפרק הראשון בספר בראשית נאמר לנו שכל אדם עשוי בצלם אלוהים וכדמותו. אין זה היגד מטפיזי מופשט. זו הצהרה פוליטית היושבת על חבית חומר נפץ. המלכים והפרעונים בעולם העתיק נחשבו לאלים, לבני אלים, או למתווכים הבלעדיים בין האדם לאל. הם שררו על חברות היררכיות שהיה בהן הבדל מוחלט ואונטולוגי בין שליטים לנשלטים.
 
 footnotes:
-⁵ ראו למשל Norman Gottwald, The Tribes of Yahweh: A Sociology of the Religion of Liberated Israel, 1250–1050 BCE
+⁵ ראו למשל Norman Gottwald, The Tribes of Yahweh: A Sociology of the Religion of Liberated Israel, 1250–1050 BCE, Maryknoll, NY: Orbis, 1979.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 4; The Other; Judaism, Christianity and Islam 28
@@ -2540,10 +2540,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/4%3B%20The%20Other%3B%20Judaism,%20Christianity%20and%20Islam/r/36](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/4%3B%20The%20Other%3B%20Judaism,%20Christianity%20and%20Islam/r/36)
 
 
-מתקבל שילוב מקראי מיוחד במינו בין האוניברסלי לפרטיקולרי. "המצב האנושי" הוא אוניברסלי, אבל ביטוייו פרטיקולריים. לכל אומה, לכל לשון, לכל תרבות יש אופי ייחודי. על אומה אחת, זאת של אברהם וצאצאיו, מוטל לגלם בקורותיה ובמשפטיה את ריבונות האל. ככל שרעיון זה התבהר לי, התנסח לי בהדרגה ההיגד הזה: אלוהים לקח אדם אחד, ואז עם, וזימן אותם להיות שונים **כדי ללמד את כל האנושות על כבודו של השוני**.⁹, Cambridge: Cambridge University Press, 1993.
+מתקבל שילוב מקראי מיוחד במינו בין האוניברסלי לפרטיקולרי. "המצב האנושי" הוא אוניברסלי, אבל ביטוייו פרטיקולריים. לכל אומה, לכל לשון, לכל תרבות יש אופי ייחודי. על אומה אחת, זאת של אברהם וצאצאיו, מוטל לגלם בקורותיה ובמשפטיה את ריבונות האל. ככל שרעיון זה התבהר לי, התנסח לי בהדרגה ההיגד הזה: אלוהים לקח אדם אחד, ואז עם, וזימן אותם להיות שונים **כדי ללמד את כל האנושות על כבודו של השוני**.⁹
 
 footnotes:
-⁹ ראו ספרי: יונתן זקס, לכבוד השוני: כיצד נוכל למנוע את התנגשות התרבויות?, מאנגלית: צור ארליך, ירושלים: טובי, 2008. ראו גם Colin E. Gunton, The One, the Three, and the Many: God, Creation, and the Culture of Modernity
+⁹ ראו ספרי: יונתן זקס, לכבוד השוני: כיצד נוכל למנוע את התנגשות התרבויות?, מאנגלית: צור ארליך, ירושלים: טובי, 2008. ראו גם Colin E. Gunton, The One, the Three, and the Many: God, Creation, and the Culture of Modernity, Cambridge: Cambridge University Press, 1993.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 4; The Other; Judaism, Christianity and Islam 37
@@ -2862,11 +2862,11 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/9](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/9)
 
 
-וכך, ב־2002, כאשר התחלתי להתריע באוזני הקהילה שלנו והציבור הרחב בבריטניה על תופעת שובה של האנטישמיות, הדבר נגד את נטיותיי ואת ניסיוני. אלא שהיא הייתה אמיתית, מסוכנת והרת תוצאות. העדויות היו בוטות מכדי שאפשר יהיה להדחיקן. הופעת זן אלים חדש של אנטישמיות, אחרי שישים שנות חינוך על השואה, שיח בין־דתי וחקיקה אנטי־גזענית, היא מאורע היסטורי מרכזי. היסטוריונים מרחיקי ראות כגון ברנרד לואיס ורוברט ויסטריך התריעו על ההתפתחות הזאת עוד בשנות השמונים.¹, Basingstoke: Macmillan in association with the Institute of Jewish Affairs, 1990; Robert S. Wistrich, *Antisemitism: The Longest Hatred*, New York: Pantheon Books, 1991; Robert S. Wistrich, *Between Redemption and Perdition: Modern Anti–Semitism and Jewish Identity*, London: Routledge, 1990. פרופ' רות וייס טענה כבר בתחילת שנות התשעים כי האנטישמיות היא האידיאולוגיה המצליחה ביותר במאה העשרים. הפשיזם הגרמני, אמרה, בא והלך. הקומוניזם הסובייטי בא והלך. האנטישמיות באה ונשארה.², New York: Free Press, 1992.
+וכך, ב־2002, כאשר התחלתי להתריע באוזני הקהילה שלנו והציבור הרחב בבריטניה על תופעת שובה של האנטישמיות, הדבר נגד את נטיותיי ואת ניסיוני. אלא שהיא הייתה אמיתית, מסוכנת והרת תוצאות. העדויות היו בוטות מכדי שאפשר יהיה להדחיקן. הופעת זן אלים חדש של אנטישמיות, אחרי שישים שנות חינוך על השואה, שיח בין־דתי וחקיקה אנטי־גזענית, היא מאורע היסטורי מרכזי. היסטוריונים מרחיקי ראות כגון ברנרד לואיס ורוברט ויסטריך התריעו על ההתפתחות הזאת עוד בשנות השמונים.¹ פרופ' רות וייס טענה כבר בתחילת שנות התשעים כי האנטישמיות היא האידיאולוגיה המצליחה ביותר במאה העשרים. הפשיזם הגרמני, אמרה, בא והלך. הקומוניזם הסובייטי בא והלך. האנטישמיות באה ונשארה.²
 
 footnotes:
-¹ ברנרד לואיס, שמיים ואנטישמיים: מחקר על סכסוך ועל דעות־קדומות, מאנגלית: שפרה נט"ר, תל אביב: דביר, תשמ"ט; Robert S. Wistrich (ed.), Anti־Zionism and Antisemitism in the Contemporary World
-² Ruth R. Wisse, If I Am Not for Myself: The Liberal Betrayal of the Jews
+¹ ברנרד לואיס, שמיים ואנטישמיים: מחקר על סכסוך ועל דעות־קדומות, מאנגלית: שפרה נט"ר, תל אביב: דביר, תשמ"ט; Robert S. Wistrich (ed.), Anti־Zionism and Antisemitism in the Contemporary World, Basingstoke: Macmillan in association with the Institute of Jewish Affairs, 1990; Robert S. Wistrich, Antisemitism: The Longest Hatred, New York: Pantheon Books, 1991; Robert S. Wistrich, Between Redemption and Perdition: Modern Anti–Semitism and Jewish Identity, London: Routledge, 1990.
+² Ruth R. Wisse, If I Am Not for Myself: The Liberal Betrayal of the Jews, New York: Free Press, 1992.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 5; Antisemitism; The Fourth Mutation 10
@@ -2940,10 +2940,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/18](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/18)
 
 
-במהלך מאות השנים הבאות, תחילה אצל דמויות שוליות כמו התיאולוג מַרקיון שנודה מהכנסייה ועד מהרה גם אצל אבות כנסייה כגון כריסוסטומוס והרונימוס, התגבשה סוגה חדשה של יצירות, הידועה כספרות ה"אדוורסוס יודיאוס" ("נגד היהודים"). חיבורים אלה הוקדשו להצגת עיוורונם ומרדנותם של היהודים. ההיסטוריון הצרפתי ז'ול איזק כינה אותם "פרקי תיעוב". היהודים היו עיוורים, הם היו עבדים, הם היו קין, רוצחים שנידונו לנדוד לנצח.³, New York: Seabury Press, 1974; William Nicholls, *Christian Antisemitism: A History of Hate*, Northvale, NJ: Aronson, 1993; Jules Isaac, *The Teaching of Contempt: Christian Roots of Anti־Semitism*, trans. Helen Weaver, New York: Holt, Rinehart and Winston, 1964.
+במהלך מאות השנים הבאות, תחילה אצל דמויות שוליות כמו התיאולוג מַרקיון שנודה מהכנסייה ועד מהרה גם אצל אבות כנסייה כגון כריסוסטומוס והרונימוס, התגבשה סוגה חדשה של יצירות, הידועה כספרות ה"אדוורסוס יודיאוס" ("נגד היהודים"). חיבורים אלה הוקדשו להצגת עיוורונם ומרדנותם של היהודים. ההיסטוריון הצרפתי ז'ול איזק כינה אותם "פרקי תיעוב". היהודים היו עיוורים, הם היו עבדים, הם היו קין, רוצחים שנידונו לנדוד לנצח.³
 
 footnotes:
-³ ראו למשל Rosemary Radford Ruether, Faith and Fratricide: The Theological Roots of Anti–Semitism
+³ ראו למשל Rosemary Radford Ruether, Faith and Fratricide: The Theological Roots of Anti–Semitism, New York: Seabury Press, 1974; William Nicholls, Christian Antisemitism: A History of Hate, Northvale, NJ: Aronson, 1993; Jules Isaac, The Teaching of Contempt: Christian Roots of Anti־Semitism, trans. Helen Weaver, New York: Holt, Rinehart and Winston, 1964.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 5; Antisemitism; The Fourth Mutation 19
@@ -2951,10 +2951,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/19](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/19)
 
 
-נוסחה סדרה מזלזלת של צמדי ניגודים: אלוהי הנקמה של הברית הישנה מול אלוהי הרחמים של הברית החדשה (למרות העובדה שעל פי האמונה הנוצרית מדובר באותו אל); דת החוקים מול דת האהבה; עם ישראל הישן והדחוי מול בניה של ברית אלוהית חדשה. נוצרים רבים, אבל לא כל הנוצרים, עשו את הצעד הגורלי: הם הגדירו את אמונתם כניגודו של עם חי—וכך, בהכרח, ראו עם זה כהתגלמותו של כל מה שהם פסלו ודחו. כמה מצמדי הניגודים הללו נותרו על מכונם עד היום.⁴, New York: HarperOne, 2007. זו כבר לא הייתה קסנופוביה מוכללת. זו הייתה יודופוביה. הינה לנו המוטציה הראשונה.
+נוסחה סדרה מזלזלת של צמדי ניגודים: אלוהי הנקמה של הברית הישנה מול אלוהי הרחמים של הברית החדשה (למרות העובדה שעל פי האמונה הנוצרית מדובר באותו אל); דת החוקים מול דת האהבה; עם ישראל הישן והדחוי מול בניה של ברית אלוהית חדשה. נוצרים רבים, אבל לא כל הנוצרים, עשו את הצעד הגורלי: הם הגדירו את אמונתם כניגודו של עם חי—וכך, בהכרח, ראו עם זה כהתגלמותו של כל מה שהם פסלו ודחו. כמה מצמדי הניגודים הללו נותרו על מכונם עד היום.⁴ זו כבר לא הייתה קסנופוביה מוכללת. זו הייתה יודופוביה. הינה לנו המוטציה הראשונה.
 
 footnotes:
-⁴ על כך ראו Amy Levine, The Misunderstood Jew: The Church and the Scandal of the Jewish Jesus
+⁴ על כך ראו Amy Levine, The Misunderstood Jew: The Church and the Scandal of the Jewish Jesus, New York: HarperOne, 2007.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 5; Antisemitism; The Fourth Mutation 20
@@ -2963,11 +2963,11 @@ footnotes:
 
 
 **המוטציה השנייה**
-את המוטציה השנייה אפשר לתארך לסביבות שנת 1096. נוסעי מסע הצלב הראשון, בדרכם לארץ הקודש, טבחו קהילות יהודיות בצפון צרפת ובגרמניה—בוורמס (ורמיזא), בשפייר (שפירא) ובמיינץ (מגנצא). היהודים לא היו עתה רק העם שדחה את הנצרות. הם החלו להיתפס ככוח שטני שהאחריות לכל מדווי התקופה מוטלת עליו. הם הואשמו בחילול לחם הקודש, בהרעלת בארות, במעשי רצח פולחניים ובהפצת מגפות. הם לא היו עוד עם; הם היו כוח המשימה של הרוע, ילדי השטן, צאצאי מלאך המוות, סוכניו של האנטי־כריסט.⁵, New Haven: Yale University Press, 1943. זו הייתה תחילתו של עידן שהיסטוריון בן זמננו, רוברט איאן מוּר, מכנה "עידן החברה הרודפת".⁶, Malden, MA: Blackwell, 2007. בשנים שלאחר מגפת הדבר השחור (1347–1350) לבדן הושמדו כמאתיים קהילות יהודיות. היהודים גורשו מחבל בריטני בצרפת ב־1239–1240, מנסיכויות אנז'ו ומיין ב־1289, מאנגליה ב־1290, מצרפת עצמה בסדרת גירושים בין השנים 1182 ו־1394, ומחלקים של גרמניה במהלך המאה החמש־עשרה.
+את המוטציה השנייה אפשר לתארך לסביבות שנת 1096. נוסעי מסע הצלב הראשון, בדרכם לארץ הקודש, טבחו קהילות יהודיות בצפון צרפת ובגרמניה—בוורמס (ורמיזא), בשפייר (שפירא) ובמיינץ (מגנצא). היהודים לא היו עתה רק העם שדחה את הנצרות. הם החלו להיתפס ככוח שטני שהאחריות לכל מדווי התקופה מוטלת עליו. הם הואשמו בחילול לחם הקודש, בהרעלת בארות, במעשי רצח פולחניים ובהפצת מגפות. הם לא היו עוד עם; הם היו כוח המשימה של הרוע, ילדי השטן, צאצאי מלאך המוות, סוכניו של האנטי־כריסט.⁵ זו הייתה תחילתו של עידן שהיסטוריון בן זמננו, רוברט איאן מוּר, מכנה "עידן החברה הרודפת".⁶ בשנים שלאחר מגפת הדבר השחור (1347–1350) לבדן הושמדו כמאתיים קהילות יהודיות. היהודים גורשו מחבל בריטני בצרפת ב־1239–1240, מנסיכויות אנז'ו ומיין ב־1289, מאנגליה ב־1290, מצרפת עצמה בסדרת גירושים בין השנים 1182 ו־1394, ומחלקים של גרמניה במהלך המאה החמש־עשרה.
 
 footnotes:
-⁵ ראו Joshua Trachtenberg, The Devil and the Jews: The Medieval Conception of the Jew and Its Relation to Modern Antisemitism
-⁶ Robert Ian Moore, The Formation of a Persecuting Society: Authority and Deviance in Western Europe, 950–1250
+⁵ ראו Joshua Trachtenberg, The Devil and the Jews: The Medieval Conception of the Jew and Its Relation to Modern Antisemitism, New Haven: Yale University Press, 1943.
+⁶ Robert Ian Moore, The Formation of a Persecuting Society: Authority and Deviance in Western Europe, 950–1250, Malden, MA: Blackwell, 2007.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 5; Antisemitism; The Fourth Mutation 21
@@ -3016,10 +3016,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/26](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/26)
 
 
-די בהתבוננות חטופה כדי להבין מדוע שנאה זו חמורה מקודמותיה. אדם יכול להחליף את אמונתו, אבל אינו יכול להחליף את גזעו. נוצרים שונאי ישראל יכלו לפעול בקרב יהודים להמרת דתם—אבל אפיק הפעולה האפשרי היחיד לאנטישמים גזענים היה לקדם את חיסול היהודים. הלוגיקה של רצח העם הייתה מובלעת במוטציה השלישית מראשיתה. קו ישר, כתב היסטוריון השואה ראול הילברג, עובר מ"אין לכם זכות לחיות בינינו כיהודים", דרך "אין לכם זכות לחיות בינינו", ועד "אין לכם זכות לחיות".⁷, Chicago: Quadrangle, 1961.
+די בהתבוננות חטופה כדי להבין מדוע שנאה זו חמורה מקודמותיה. אדם יכול להחליף את אמונתו, אבל אינו יכול להחליף את גזעו. נוצרים שונאי ישראל יכלו לפעול בקרב יהודים להמרת דתם—אבל אפיק הפעולה האפשרי היחיד לאנטישמים גזענים היה לקדם את חיסול היהודים. הלוגיקה של רצח העם הייתה מובלעת במוטציה השלישית מראשיתה. קו ישר, כתב היסטוריון השואה ראול הילברג, עובר מ"אין לכם זכות לחיות בינינו כיהודים", דרך "אין לכם זכות לחיות בינינו", ועד "אין לכם זכות לחיות".⁷
 
 footnotes:
-⁷ Raoul Hilberg, The Destruction of the European Jews
+⁷ Raoul Hilberg, The Destruction of the European Jews, Chicago: Quadrangle, 1961.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 5; Antisemitism; The Fourth Mutation 27
@@ -3027,10 +3027,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/27](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/27)
 
 
-חשוב להבהיר שהאנטישמיות החדשה לא הייתה רק פרי יצירתם של עיתונאים שוחרי ריגוש, תנועות המונים ונואמים דמגוגים. היא פכפכה ממוחותיהם של גדולי הפילוסופים האירופים. עמנואל קאנט דיבר על היהודים כ"ערפדיה של החברה" וקרא לערוך ליהדות "המתת חסד". תלמידו הגדול פיכטה התנגד למתן זכויות אזרח ליהודים ואמר שהתרופה היחידה היא "לקפד את ראשיהם". הֶגֶל נטל את היהדות כמודל לתיאוריה שלו בדבר מוסר העבדים. שופנהאואר אמר שהיהודים "אינם טובים מבני בקר". ניטשה האשים את היהדות ב"זיוף" ערכים. הלוגיקן הגדול גוטלוב פרֶגֶה כתב ב־1924 כי בעיניו זה "ביש מזל שבגרמניה יש יהודים רבים כל כך". מרטין היידגר, גדול הפילוסופים הגרמנים במאה העשרים, הצטרף למפלגה הנאצית עוד בשלב מוקדם, ולאחר המלחמה לא התנצל מעולם על הערצתו להיטלר או על בגידתו בעמיתיו היהודים.⁸, Princeton, NJ: Princeton University Press, 1992; Michael Mack, *German Idealism and the Jew: The Inner Anti־Semitism of Philosophy and German Jewish Responses*, Chicago: University of Chicago Press, 2003. על היידגר ראו Jonathan Glover, *Humanity: A Moral History of the Twentieth Century*, London: Cape, 1999, pp. 367–376.
+חשוב להבהיר שהאנטישמיות החדשה לא הייתה רק פרי יצירתם של עיתונאים שוחרי ריגוש, תנועות המונים ונואמים דמגוגים. היא פכפכה ממוחותיהם של גדולי הפילוסופים האירופים. עמנואל קאנט דיבר על היהודים כ"ערפדיה של החברה" וקרא לערוך ליהדות "המתת חסד". תלמידו הגדול פיכטה התנגד למתן זכויות אזרח ליהודים ואמר שהתרופה היחידה היא "לקפד את ראשיהם". הֶגֶל נטל את היהדות כמודל לתיאוריה שלו בדבר מוסר העבדים. שופנהאואר אמר שהיהודים "אינם טובים מבני בקר". ניטשה האשים את היהדות ב"זיוף" ערכים. הלוגיקן הגדול גוטלוב פרֶגֶה כתב ב־1924 כי בעיניו זה "ביש מזל שבגרמניה יש יהודים רבים כל כך". מרטין היידגר, גדול הפילוסופים הגרמנים במאה העשרים, הצטרף למפלגה הנאצית עוד בשלב מוקדם, ולאחר המלחמה לא התנצל מעולם על הערצתו להיטלר או על בגידתו בעמיתיו היהודים.⁸
 
 footnotes:
-⁸ על האנטישמיות הפילוסופית ראו נתן רוטנשטרייך, היהדות וזכויות היהודים: פרק בפולמוס האמנציפציה, תל אביב: הקיבוץ המאוחד, תשי"ט; Paul Lawrence Rose, German Question/Jewish Question: Revolutionary Antisemitism from Kant to Wagner
+⁸ על האנטישמיות הפילוסופית ראו נתן רוטנשטרייך, היהדות וזכויות היהודים: פרק בפולמוס האמנציפציה, תל אביב: הקיבוץ המאוחד, תשי"ט; Paul Lawrence Rose, German Question/Jewish Question: Revolutionary Antisemitism from Kant to Wagner, Princeton, NJ: Princeton University Press, 1992; Michael Mack, German Idealism and the Jew: The Inner Anti־Semitism of Philosophy and German Jewish Responses, Chicago: University of Chicago Press, 2003. על היידגר ראו Jonathan Glover, Humanity: A Moral History of the Twentieth Century, London: Cape, 1999, pp. 367–376.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 5; Antisemitism; The Fourth Mutation 28
@@ -3087,11 +3087,11 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/34](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/34)
 
 
-המרכז האירופי למעקב אחר גזענות ושנאת זרים (כיום סוכנות האיחוד האירופי לזכויות יסוד) ניסח רשימה של קריטריונים להבחנה בין אנטישמיות לבין ביקורת על ישראל. אלו הם, על פי הרשימה, סממניה של אנטישמיות המסתווה לביקורת: שלילת זכותו של העם היהודי להגדרה עצמית—למשל, העלאת הטענה שקיומה של מדינת ישראל הוא גזענות; הפעלת סטנדרט כפול כלפי ישראל, בדמות הצבת דרישות התנהגות שאינן נדרשות ואינן מצופות משום מדינה דמוקרטית אחרת; שימוש בסמלים ובדימויים הקשורים באנטישמיות הקלאסית (למשל עלילות דם או טענות בדבר רצח ישו) כדי לאפיין את ישראל או את אזרחיה; השוואת מדיניות עכשווית של ישראל למדיניות הנאצית; והאשמה קולקטיבית של היהודים במעשים של מדינת ישראל.⁹ טיעונים כגון אלה מופיעים דבר יום ביומו בכלי התקשורת ואתרי האינטרנט הערביים, וברבים מאלו המערביים.¹⁰, London: Vallentine Mitchell, 2009; Manfred Gerstenfeld, *Academics Against Israel and the Jews*, Jerusalem: Jerusalem Center for Public Affairs, 2007; Manfred Gerstenfeld, *Behind the Humanitarian Mask*, Jerusalem: Jerusalem Center for Public Affairs, 2008. וראו גם ספרו המעודכן יותר של גרסטנפלד: Manfred Gerstenfeld, *The War of a Million Cuts: The Struggle against the Delegitimization of Israel and the Jews, and the Growth of New Anti–Semitism*, Jerusalem: Jerusalem Center for Public Affairs, 2015.
+המרכז האירופי למעקב אחר גזענות ושנאת זרים (כיום סוכנות האיחוד האירופי לזכויות יסוד) ניסח רשימה של קריטריונים להבחנה בין אנטישמיות לבין ביקורת על ישראל. אלו הם, על פי הרשימה, סממניה של אנטישמיות המסתווה לביקורת: שלילת זכותו של העם היהודי להגדרה עצמית—למשל, העלאת הטענה שקיומה של מדינת ישראל הוא גזענות; הפעלת סטנדרט כפול כלפי ישראל, בדמות הצבת דרישות התנהגות שאינן נדרשות ואינן מצופות משום מדינה דמוקרטית אחרת; שימוש בסמלים ובדימויים הקשורים באנטישמיות הקלאסית (למשל עלילות דם או טענות בדבר רצח ישו) כדי לאפיין את ישראל או את אזרחיה; השוואת מדיניות עכשווית של ישראל למדיניות הנאצית; והאשמה קולקטיבית של היהודים במעשים של מדינת ישראל.⁹ טיעונים כגון אלה מופיעים דבר יום ביומו בכלי התקשורת ואתרי האינטרנט הערביים, וברבים מאלו המערביים.¹⁰
 
 footnotes:
 ⁹ ראו "הגדרת עבודה של אנטישמיות", אתר האינטרנט של יד ושם.
-¹⁰ ראו מעקב שוטף באתר ממר"י — המכון לחקר תקשורת המזרח התיכון (בלשונית "אנטישמיות"). מן התקופה הסמוכה לכתיבת ספר זה ראו למשל Joel Kotek, Cartoons and Extremism: Israel and the Jews in Arab and Western Media
+¹⁰ ראו מעקב שוטף באתר ממר"י — המכון לחקר תקשורת המזרח התיכון (בלשונית "אנטישמיות"). מן התקופה הסמוכה לכתיבת ספר זה ראו למשל Joel Kotek, Cartoons and Extremism: Israel and the Jews in Arab and Western Media, London: Vallentine Mitchell, 2009; Manfred Gerstenfeld, Academics Against Israel and the Jews, Jerusalem: Jerusalem Center for Public Affairs, 2007; Manfred Gerstenfeld, Behind the Humanitarian Mask, Jerusalem: Jerusalem Center for Public Affairs, 2008. וראו גם ספרו המעודכן יותר של גרסטנפלד: Manfred Gerstenfeld, The War of a Million Cuts: The Struggle against the Delegitimization of Israel and the Jews, and the Growth of New Anti–Semitism, Jerusalem: Jerusalem Center for Public Affairs, 2015.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 5; Antisemitism; The Fourth Mutation 35
@@ -3181,12 +3181,12 @@ footnotes:
 
 
 **טכנולוגיית המידע ותמסורת השנאה**
-ההבדל השני בין האנטישמיות החדשה לזו הישנה הוא הפצתה בטכנולוגיות הגלובליות החדשות, ובייחוד בטלוויזיה־בלוויין ובאינטרנט. בכל דברי ימיה של האנושות, תמורות בטכנולוגיית המידע היו זָרזיהן החשובים ביותר של תמורות תרבותיות. כלשונו של וולטר ג' אוֹנְג, הן "בונות מחדש את התודעה".¹¹, London: Routledge, 2002. בנדיקט אנדרסון, בספרו **קהיליות מדומיינות**, טען שמדינת הלאום התאפשרה בזכות צורה אחת מסוימת של תקשורת, העיתון.¹² בספרי **הבית שאנו בונים ביחד** טענתי שהאינטרנט עשוי להביא למותה של מדינת הלאום ולהופעתם של מבנים מדיניים חדשים שעדיין אין בידינו לשער את צורתם.¹³, London: Continuum, 2007.
+ההבדל השני בין האנטישמיות החדשה לזו הישנה הוא הפצתה בטכנולוגיות הגלובליות החדשות, ובייחוד בטלוויזיה־בלוויין ובאינטרנט. בכל דברי ימיה של האנושות, תמורות בטכנולוגיית המידע היו זָרזיהן החשובים ביותר של תמורות תרבותיות. כלשונו של וולטר ג' אוֹנְג, הן "בונות מחדש את התודעה".¹¹ בנדיקט אנדרסון, בספרו **קהיליות מדומיינות**, טען שמדינת הלאום התאפשרה בזכות צורה אחת מסוימת של תקשורת, העיתון.¹² בספרי **הבית שאנו בונים ביחד** טענתי שהאינטרנט עשוי להביא למותה של מדינת הלאום ולהופעתם של מבנים מדיניים חדשים שעדיין אין בידינו לשער את צורתם.¹³
 
 footnotes:
-¹¹ Walter J. Ong, Orality and Literacy: The Technologizing of the Word
+¹¹ Walter J. Ong, Orality and Literacy: The Technologizing of the Word, London: Routledge, 2002.
 ¹² בנדיקט אנדרסון, קהיליות מדומיינות: הגיגים על מקורות הלאומיות ועל התפשטותה, מאנגלית: דן דאור, תל אביב: האוניברסיטה הפתוחה, תשנ"ט.
-¹³ Jonathan Sacks, The Home We Build Together: Recreating Society
+¹³ Jonathan Sacks, The Home We Build Together: Recreating Society, London: Continuum, 2007.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 5; Antisemitism; The Fourth Mutation 46
@@ -3254,10 +3254,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/53](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/53)
 
 
-אולם היה שוני יסודי בין הנצרות לאסלאם. האסלאם, בעיני מאמיניו, ספג את היהדות אל תוכו; הוא לא הציג עצמו כמי שמחליף את היהדות. עמדותיהם של המוסלמים כלפי היהודים היו מבוססות על תיעוב יותר מאשר על שנאה, וכדברי חוקר תולדות האסלאם ברנרד לואיס, תיעוב מסוכן פחות משנאה.¹⁵ 75:1 (Winter 2006), pp. 25–36. היהודים נתפסו כמוגי לב וכרחוקים מן הלוחמנות, ולא כמסוכנים ומפחידים. באסלאם הקלאסי לא הייתה מקבילה לאנטישמיות הנוצרית של ימי הביניים, שראתה ביהודים התגלמות קוסמית של הרוע.
+אולם היה שוני יסודי בין הנצרות לאסלאם. האסלאם, בעיני מאמיניו, ספג את היהדות אל תוכו; הוא לא הציג עצמו כמי שמחליף את היהדות. עמדותיהם של המוסלמים כלפי היהודים היו מבוססות על תיעוב יותר מאשר על שנאה, וכדברי חוקר תולדות האסלאם ברנרד לואיס, תיעוב מסוכן פחות משנאה.¹⁵ היהודים נתפסו כמוגי לב וכרחוקים מן הלוחמנות, ולא כמסוכנים ומפחידים. באסלאם הקלאסי לא הייתה מקבילה לאנטישמיות הנוצרית של ימי הביניים, שראתה ביהודים התגלמות קוסמית של הרוע.
 
 footnotes:
-¹⁵ Bernard Lewis, “The New Anti-Semitism”, The American Scholar
+¹⁵ Bernard Lewis, “The New Anti-Semitism”, The American Scholar 75:1 (Winter 2006), pp. 25–36.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 5; Antisemitism; The Fourth Mutation 54
@@ -3265,10 +3265,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/54](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/54)
 
 
-למיתוסים המדריכים את האנטישמיות האסלאמיסטית העכשווית אין שום מקור בכתבי הקודש של האסלאם ובתורותיו הוותיקות. אדרבה: ניכר בהם היטב שאינם אסלאמיים. שניים מהם שולטים כיום בשיח האנטישמי המוסלמי: עלילת הדם והפרוטוקולים של זקני ציון. עלילת הדם היא אחת התופעות המשונות ביותר בתולדות אירופה.¹⁶, New Haven: Yale University Press, 1988; Hermann Strack, *The Jew and Human Sacrifice; Human Blood and Jewish Ritual, an Historical and Sociological Inquiry*, trans. Henry Blanchamp, New York: Blom, 1971; Joshua Trachtenberg, *The Devil and the Jews: The Medieval Conception of the Jew and its Relation to Modern Antisemitism*, Philadelphia: Jewish Publication Society, 1993; Alan Dundes (ed.), *The Blood Libel Legend: A Casebook in Anti־Semitic Folklore*, Madison: University of Wisconsin Press, 1991; Ronald Florence, *Blood Libel: The Damascus Affair of 1840*, Madison: University of Wisconsin Press, 2004. מוצאה בנוריץ' שבאנגליה, בשנת 1144, ובגופת ילד ושמו ויליאם שהתגלתה ועליה סימני דקירה. נפוצה שמועה שהיהודים אחראים לפשע. באותו זמן איש לא האמין לכך ברצינות, אך לאחר חמש שנים השמועה קיבלה מעמד של "מקרה ידוע", כאשר הנזיר תומס ממונמאות' פרסם דין וחשבון על האירוע. זו הייתה התגלמותו הפנטסטית של אבסורד: אין דבר המעורר אצל יהודים יותר שאט נפש מדם ומהקרבת ילדים. עלילת הדם גונתה באופן רשמי בידי כמה וכמה אפיפיורים, ובהם אינוקנטיוס הרביעי, גרגוריוס העשירי, מרטין החמישי, פאולוס השלישי וניקולאס החמישי, כמו גם בידי הקיסר פרידריך השני—אולם הדבר לא עצר את התפשטות ההאשמה על פני אירופה. יש יותר מ־150 מקרים מתועדים של עלילות דם. רבים מהם הובילו לטבח באוכלוסייה היהודית המקומית.
+למיתוסים המדריכים את האנטישמיות האסלאמיסטית העכשווית אין שום מקור בכתבי הקודש של האסלאם ובתורותיו הוותיקות. אדרבה: ניכר בהם היטב שאינם אסלאמיים. שניים מהם שולטים כיום בשיח האנטישמי המוסלמי: עלילת הדם והפרוטוקולים של זקני ציון. עלילת הדם היא אחת התופעות המשונות ביותר בתולדות אירופה.¹⁶ מוצאה בנוריץ' שבאנגליה, בשנת 1144, ובגופת ילד ושמו ויליאם שהתגלתה ועליה סימני דקירה. נפוצה שמועה שהיהודים אחראים לפשע. באותו זמן איש לא האמין לכך ברצינות, אך לאחר חמש שנים השמועה קיבלה מעמד של "מקרה ידוע", כאשר הנזיר תומס ממונמאות' פרסם דין וחשבון על האירוע. זו הייתה התגלמותו הפנטסטית של אבסורד: אין דבר המעורר אצל יהודים יותר שאט נפש מדם ומהקרבת ילדים. עלילת הדם גונתה באופן רשמי בידי כמה וכמה אפיפיורים, ובהם אינוקנטיוס הרביעי, גרגוריוס העשירי, מרטין החמישי, פאולוס השלישי וניקולאס החמישי, כמו גם בידי הקיסר פרידריך השני—אולם הדבר לא עצר את התפשטות ההאשמה על פני אירופה. יש יותר מ־150 מקרים מתועדים של עלילות דם. רבים מהם הובילו לטבח באוכלוסייה היהודית המקומית.
 
 footnotes:
-¹⁶ למבחר מחקרים על עלילות הדם ראו בצלאל לנדוי, "עלילת הדם בתולדות ישראל", מחניים פ (ניסן תשכ"ג), אתר דעת; יונתן פרנקל, דם ופוליטיקה: עלילת דמשק, היהודים והעולם, ירושלים: מרכז זלמן שז"ר, 2003; א.מ. הברמן, ספר גזרות אשכנז וצרפת, ירושלים: תרשיש, תש"ו; R. Po–chia Hsia, The Myth of Ritual Murder: Jews and Magic in Reformation Germany
+¹⁶ למבחר מחקרים על עלילות הדם ראו בצלאל לנדוי, "עלילת הדם בתולדות ישראל", מחניים פ (ניסן תשכ"ג), אתר דעת; יונתן פרנקל, דם ופוליטיקה: עלילת דמשק, היהודים והעולם, ירושלים: מרכז זלמן שז"ר, 2003; א.מ. הברמן, ספר גזרות אשכנז וצרפת, ירושלים: תרשיש, תש"ו; R. Po–chia Hsia, The Myth of Ritual Murder: Jews and Magic in Reformation Germany, New Haven: Yale University Press, 1988; Hermann Strack, The Jew and Human Sacrifice; Human Blood and Jewish Ritual, an Historical and Sociological Inquiry, trans. Henry Blanchamp, New York: Blom, 1971; Joshua Trachtenberg, The Devil and the Jews: The Medieval Conception of the Jew and its Relation to Modern Antisemitism, Philadelphia: Jewish Publication Society, 1993; Alan Dundes (ed.), The Blood Libel Legend: A Casebook in Anti־Semitic Folklore, Madison: University of Wisconsin Press, 1991; Ronald Florence, Blood Libel: The Damascus Affair of 1840, Madison: University of Wisconsin Press, 2004.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 5; Antisemitism; The Fourth Mutation 55
@@ -3284,12 +3284,12 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/56](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/56)
 
 
-מעשה זיופם של הפרוטוקולים של זקני ציון נחשף והוכח ב**טיימס** עוד ב־1921. הספר הוא פרי יצירתם של אנטישמים רוסים בלשכת המשטרה החשאית של הצאר הרוסי בפריז, בשלהי המאה התשע־עשרה.¹⁷ המחברים גיבבו בה מבחר בדיות ותיאוריות קשר ישנות, שאף לא אחת מהן עסקה במקורה ביהודים. למרות חשיפתו של הספר כזיוף הוא הוסיף להימכר בכמויות גדולות: תחילה ברוסיה, לאחר מכן בגרמניה הנאצית, ומשם התפשט במזרח התיכון. במהלך חודש הרמדאן של שנת 2002 שידרה הטלוויזיה המצרית את 41 פרקיה של סדרת הדרמה "פרש בלי סוס", שאינה אלא המחזָה של הפרוטוקולים.¹⁸, “Arab Press Debates Antisemitic Egyptian Series ‘Knight Without a Horse’ – Part III”, 10.12.2002. סדרה דומה, "א־שתאת" ("הגולה"), שודרה בטלוויזיה הסורית.¹⁹ – No. 610, 18.11.2003. בנובמבר 2003 הציגה הספרייה החדשה של אלכסנדריה תערוכה ששמה "ספרי קודש של הדתות המונותיאיסטיות", והציבה בה, ליד ספר תורה, עותק של הפרוטוקולים. המוצג הוסר לאחר שארגון אונסק"ו השמיע מחאה. מנהל המחלקה לכתבי היד בספרייה, ד"ר יוסף זידאן, הסביר שהחליט להציב את הפרוטוקולים בתערוכה כי "אף שאין זה ספר קודש מונותיאיסטי, הוא הפך לספר קדוש ליהודים, ספר החוקים העיקרי שלהם, דרך החיים שלהם". לפנטזיות הללו אין כל בסיס היסטורי באסלאם.
+מעשה זיופם של הפרוטוקולים של זקני ציון נחשף והוכח ב**טיימס** עוד ב־1921. הספר הוא פרי יצירתם של אנטישמים רוסים בלשכת המשטרה החשאית של הצאר הרוסי בפריז, בשלהי המאה התשע־עשרה.¹⁷ המחברים גיבבו בה מבחר בדיות ותיאוריות קשר ישנות, שאף לא אחת מהן עסקה במקורה ביהודים. למרות חשיפתו של הספר כזיוף הוא הוסיף להימכר בכמויות גדולות: תחילה ברוסיה, לאחר מכן בגרמניה הנאצית, ומשם התפשט במזרח התיכון. במהלך חודש הרמדאן של שנת 2002 שידרה הטלוויזיה המצרית את 41 פרקיה של סדרת הדרמה "פרש בלי סוס", שאינה אלא המחזָה של הפרוטוקולים.¹⁸ סדרה דומה, "א־שתאת" ("הגולה"), שודרה בטלוויזיה הסורית.¹⁹ בנובמבר 2003 הציגה הספרייה החדשה של אלכסנדריה תערוכה ששמה "ספרי קודש של הדתות המונותיאיסטיות", והציבה בה, ליד ספר תורה, עותק של הפרוטוקולים. המוצג הוסר לאחר שארגון אונסק"ו השמיע מחאה. מנהל המחלקה לכתבי היד בספרייה, ד"ר יוסף זידאן, הסביר שהחליט להציב את הפרוטוקולים בתערוכה כי "אף שאין זה ספר קודש מונותיאיסטי, הוא הפך לספר קדוש ליהודים, ספר החוקים העיקרי שלהם, דרך החיים שלהם". לפנטזיות הללו אין כל בסיס היסטורי באסלאם.
 
 footnotes:
 ¹⁷ המחקר הקלאסי על הפרוטוקולים הוא ספרו של נורמן כהן, הכשר לרצח־עם: תולדות "הפרוטוקולים של זקני ציון", מאנגלית: מירי אליאב פלדון, תל אביב: עם עובד, 1972. ראו גם ספרה של הדסה בן עתו, השקר מסרב למות: מאה שנות הפרוטוקולים של זקני ציון, תל אביב: דביר, 1998 (מהדורה מעודכנת: 2006).
-¹⁸ עם מקורות ההשראה של הפרוטוקולים אפשר למנות יצירה מאת איש הדת הצרפתי האב בּארוּאֵל המייחסת את המהפכה הצרפתית למסדר הטמפלרים; תיאוריית קשר נוספת שחיבר הגרמני א"א אקרט על הבונים החופשיים; ועוד יצירה, דו־שיח בדיוני בין מונטסקיה למקיאוולי, שכתב מוריס ז'ולי ב־1864. לסקירת תגובות לסדרה "פרש בלי סוס" ראו MEMRI Inquiry and Analysis Series – No. 114
-¹⁹ MEMRI Inquiry and Analysis Series
+¹⁸ עם מקורות ההשראה של הפרוטוקולים אפשר למנות יצירה מאת איש הדת הצרפתי האב בּארוּאֵל המייחסת את המהפכה הצרפתית למסדר הטמפלרים; תיאוריית קשר נוספת שחיבר הגרמני א"א אקרט על הבונים החופשיים; ועוד יצירה, דו־שיח בדיוני בין מונטסקיה למקיאוולי, שכתב מוריס ז'ולי ב־1864. לסקירת תגובות לסדרה "פרש בלי סוס" ראו MEMRI Inquiry and Analysis Series – No. 114, “Arab Press Debates Antisemitic Egyptian Series ‘Knight Without a Horse’ – Part III”, 10.12.2002.
+¹⁹ MEMRI Inquiry and Analysis Series – No. 610, 18.11.2003.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 5; Antisemitism; The Fourth Mutation 57
@@ -3297,10 +3297,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/57](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/5%3B%20Antisemitism%3B%20The%20Fourth%20Mutation/r/57)
 
 
-האסלאם קרוב ליהדות יותר מכל דת אחרת באמונת הייחוד החמורה שלו, בנטייתו אל הכתבים ואל החינוך, ובדגש שהוא נותן בצדק חברתי ובכיבוד החוק. במהלך ימי הביניים שימר האסלאם את חוכמתה של יוון העתיקה. הוא הוריש לאירופה את הידע המתמטי שלה לצד טכניקות חדשות, ותרם לעולם את חוכמתם של ענקי פילוסופיה כגון אל־פראבי, אבן־סינא ואבן־רושד, שהמשיכו את מפעלם של הפילוסופים היוונים, ואת ההיסטוריון פורץ הדרך אבן־ח'לדון. הרמב"ם, גדול החכמים היהודים בימי הביניים, הושפע עמוקות מההגות האסלאמית, וכמוהו גם בנו אברהם שהושפע מהמיסטיקה הסוּפית. מהמאה השמינית לספירה ואילך, בגדאד ובצרה היו מרכזי מסחר עולמיים שעודדו את קיומם של סחר ואמון בין ארצות רחוקות. האסכולה החנפית של המשפט האסלאמי הייתה חלוצה בפיתוח חוזים עסקיים. במשך מאות שנים קיים בית אומאיה באנדלוסיה משטר שהיה מהסובלניים ביותר שידעו ימי הביניים; מריה רוזה מֵנוֹקַל תיארה אותו באורח יפהפה בספרה **התכשיט של העולם**.²⁰, Boston: Little, Brown, 2002. לפיכך, הצלחתה של האנטישמיות המערבית לחדור לשכבות מסוימות בקרב מאמיניה של דת זו היא טרגדיה מעציבה במיוחד.
+האסלאם קרוב ליהדות יותר מכל דת אחרת באמונת הייחוד החמורה שלו, בנטייתו אל הכתבים ואל החינוך, ובדגש שהוא נותן בצדק חברתי ובכיבוד החוק. במהלך ימי הביניים שימר האסלאם את חוכמתה של יוון העתיקה. הוא הוריש לאירופה את הידע המתמטי שלה לצד טכניקות חדשות, ותרם לעולם את חוכמתם של ענקי פילוסופיה כגון אל־פראבי, אבן־סינא ואבן־רושד, שהמשיכו את מפעלם של הפילוסופים היוונים, ואת ההיסטוריון פורץ הדרך אבן־ח'לדון. הרמב"ם, גדול החכמים היהודים בימי הביניים, הושפע עמוקות מההגות האסלאמית, וכמוהו גם בנו אברהם שהושפע מהמיסטיקה הסוּפית. מהמאה השמינית לספירה ואילך, בגדאד ובצרה היו מרכזי מסחר עולמיים שעודדו את קיומם של סחר ואמון בין ארצות רחוקות. האסכולה החנפית של המשפט האסלאמי הייתה חלוצה בפיתוח חוזים עסקיים. במשך מאות שנים קיים בית אומאיה באנדלוסיה משטר שהיה מהסובלניים ביותר שידעו ימי הביניים; מריה רוזה מֵנוֹקַל תיארה אותו באורח יפהפה בספרה **התכשיט של העולם**.²⁰ לפיכך, הצלחתה של האנטישמיות המערבית לחדור לשכבות מסוימות בקרב מאמיניה של דת זו היא טרגדיה מעציבה במיוחד.
 
 footnotes:
-²⁰ María Rosa Menocal, The Ornament of the World: How Muslims, Jews, and Christians Created a Culture of Tolerance in Medieval Spain
+²⁰ María Rosa Menocal, The Ornament of the World: How Muslims, Jews, and Christians Created a Culture of Tolerance in Medieval Spain, Boston: Little, Brown, 2002.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 5; Antisemitism; The Fourth Mutation 58
@@ -3510,10 +3510,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/6](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/6)
 
 
-ועוד: הופעתו הראשונה של צירוף המילים "לא טוב" בתורה היא בפסוק "לֹא טוֹב הֱיוֹת הָאָדָם לְבַדּוֹ" (בראשית ב, יח). הופעתו השנייה בדברי יתרו למשה, כשראה שהוא שופט את העם לבדו, "לֹא טוֹב הַדָּבָר אֲשֶׁר אַתָּה עֹשֶׂה" (שמות יח, יז). בדידות, יחידות, לבדיות—אלו אינן ברכות ביהדות. המאמר הראשון שפרסמתי בחיי היה ביקורת על מסתו של הרב סולוביצ'יק **איש האמונה הבודד**. כתבתי שביהדות אמונה אינה מבודדת. האמונה היא גאולה מן הבדידות, לא האדרתה.⁴, London: Vallentine Mitchell, 1990, pp. 219–244.
+ועוד: הופעתו הראשונה של צירוף המילים "לא טוב" בתורה היא בפסוק "לֹא טוֹב הֱיוֹת הָאָדָם לְבַדּוֹ" (בראשית ב, יח). הופעתו השנייה בדברי יתרו למשה, כשראה שהוא שופט את העם לבדו, "לֹא טוֹב הַדָּבָר אֲשֶׁר אַתָּה עֹשֶׂה" (שמות יח, יז). בדידות, יחידות, לבדיות—אלו אינן ברכות ביהדות. המאמר הראשון שפרסמתי בחיי היה ביקורת על מסתו של הרב סולוביצ'יק **איש האמונה הבודד**. כתבתי שביהדות אמונה אינה מבודדת. האמונה היא גאולה מן הבדידות, לא האדרתה.⁴
 
 footnotes:
-⁴ Jonathan Sacks, “Alienation and Faith”, reprinted in Sacks, Tradition in an Untraditional Age: Essays on Modern Jewish Thought
+⁴ Jonathan Sacks, “Alienation and Faith”, reprinted in Sacks, Tradition in an Untraditional Age: Essays on Modern Jewish Thought, London: Vallentine Mitchell, 1990, pp. 219–244.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 6; A People That Dwells Alone? 7
@@ -3574,10 +3574,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/13](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/13)
 
 
-הולדת מדינת הלאום שינתה מצב זה מיסודו ומשורשו.⁷, New York: Columbia University Press, 1990; Paul R. Mendes–Flohr and Jehuda Reinharz (eds.), *The Jew in the Modern World: A Documentary History*, New York: Oxford University Press, 1980; Jonathan Sacks, *Arguments for the Sake of Heaven: Emerging Trends in Traditional Judaism*, Northvale, NJ: Aronson, 1991. לראשונה הצטרכו היהודים לשאול את עצמם—מי אנחנו? האם אנחנו בראש ובראשונה יהודים, הנמצאים במקרה בצרפת, בגרמניה, באנגליה—או שמא אנו אזרחים צרפתים, גרמנים או אנגלים שבאמונתם הדתית הם יהודים? החילוניות של אירופה במאה התשע־עשרה לא הייתה ניטרלית. היא התבססה על התפיסה הפרוטסטנטית במהותה שמקומה של הדת ברשות היחיד—בבית ובבית התפילה. היהדות, שמצוותיה שוררות בכל מעגלות החיים, לא יכלה להיתרגם לשפה הזאת. עד כה הגדירו היהודים את עצמם בעיקר על פי מערכת היחסים שלהם עם אלוהים. עתה, לראשונה, הם נדרשו להגדיר את עצמם על פי יחסיהם עם אנשים אחרים—עם שכניהם ועם עמיתיהם לאזרחות. האם הם כמותם, או אחרים מהם?
+הולדת מדינת הלאום שינתה מצב זה מיסודו ומשורשו.⁷ לראשונה הצטרכו היהודים לשאול את עצמם—מי אנחנו? האם אנחנו בראש ובראשונה יהודים, הנמצאים במקרה בצרפת, בגרמניה, באנגליה—או שמא אנו אזרחים צרפתים, גרמנים או אנגלים שבאמונתם הדתית הם יהודים? החילוניות של אירופה במאה התשע־עשרה לא הייתה ניטרלית. היא התבססה על התפיסה הפרוטסטנטית במהותה שמקומה של הדת ברשות היחיד—בבית ובבית התפילה. היהדות, שמצוותיה שוררות בכל מעגלות החיים, לא יכלה להיתרגם לשפה הזאת. עד כה הגדירו היהודים את עצמם בעיקר על פי מערכת היחסים שלהם עם אלוהים. עתה, לראשונה, הם נדרשו להגדיר את עצמם על פי יחסיהם עם אנשים אחרים—עם שכניהם ועם עמיתיהם לאזרחות. האם הם כמותם, או אחרים מהם?
 
 footnotes:
-⁷ ראו Arthur Hertzberg, The French Enlightenment and the Jews: The Origins of Modern Anti־Semitism
+⁷ ראו Arthur Hertzberg, The French Enlightenment and the Jews: The Origins of Modern Anti־Semitism, New York: Columbia University Press, 1990; Paul R. Mendes–Flohr and Jehuda Reinharz (eds.), The Jew in the Modern World: A Documentary History, New York: Oxford University Press, 1980; Jonathan Sacks, Arguments for the Sake of Heaven: Emerging Trends in Traditional Judaism, Northvale, NJ: Aronson, 1991.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 6; A People That Dwells Alone? 14
@@ -3658,10 +3658,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/23](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/23)
 
 
-התלהבות כזאת מן העידן החדש שבפתח הייתה נחלתם של יהודים רבים. הם נשאו עימם את נטל הזיכרונות הקודר של מאות שנות רדיפה, ובכללן גזרות ת"ח–ת"ט שרושמן עוד היה עז, את מחנק הגטאות, את אימת הגירושים והפוגרומים. בפרנקפורט עוד היו היהודים מחויבים לגור בגטו.⁸, Westport, Conn.: Greenwood Press, 1985, pp. 46–47. לאורך ימי הביניים צצו פעם אחר פעם משיחי שקר. השיא היה הנהייה ברחבי העולם אחר שבתי צבי ב־1665–1666. האכזבה הנוראה מהתאסלמותו במאסר עוררה גלי הלם, ואלה לא שככו גם בדורות הבאים.
+התלהבות כזאת מן העידן החדש שבפתח הייתה נחלתם של יהודים רבים. הם נשאו עימם את נטל הזיכרונות הקודר של מאות שנות רדיפה, ובכללן גזרות ת"ח–ת"ט שרושמן עוד היה עז, את מחנק הגטאות, את אימת הגירושים והפוגרומים. בפרנקפורט עוד היו היהודים מחויבים לגור בגטו.⁸ לאורך ימי הביניים צצו פעם אחר פעם משיחי שקר. השיא היה הנהייה ברחבי העולם אחר שבתי צבי ב־1665–1666. האכזבה הנוראה מהתאסלמותו במאסר עוררה גלי הלם, ואלה לא שככו גם בדורות הבאים.
 
 footnotes:
-⁸ מצוטט אצל Robert Liberles, Religious Conflict in Social Context: The Resurgence of Orthodox Judaism in Frankfurt am Main, 1838–1877
+⁸ מצוטט אצל Robert Liberles, Religious Conflict in Social Context: The Resurgence of Orthodox Judaism in Frankfurt am Main, 1838–1877, Westport, Conn.: Greenwood Press, 1985, pp. 46–47.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 6; A People That Dwells Alone? 24
@@ -3669,10 +3669,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/24](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/24)
 
 
-משהו התערער בתהפוכות הללו. כיסופי הגאולה של היהודים הדריכו את מנוחתם. ארכה להם השעה בגלות, ודומה היה כי אין קץ לימי הרעה. רבים מהם לא יכלו עוד לשים את יהבם בגאולה הדתית. על כן, כשנפתח צוהר חדש, כשהסתמן סיכוי לחברה חילונית שהם יהיו אזרחים שווים בה, נפרץ סכר בן מאות שנים של ציפיות כבושות ותקוות שתוקות. יהודים נמנו עם הנלהבים שבחסידי הנאורות והתוחלת שהיא הציעה לשחרור היהודים. כדברי ההיסטוריון יעקב טלמון, היהודים "ראו את המהפכה הצרפתית כמאורע בר־השוואה ליציאת מצרים ולמעמד הר סיני".⁹, London: Weidenfeld & Nicolson, 1970, p. 9. המהפכנים היהודים המוקדמים, כתב, חלמו על "דת חדשה, דת האנושות".¹⁰
+משהו התערער בתהפוכות הללו. כיסופי הגאולה של היהודים הדריכו את מנוחתם. ארכה להם השעה בגלות, ודומה היה כי אין קץ לימי הרעה. רבים מהם לא יכלו עוד לשים את יהבם בגאולה הדתית. על כן, כשנפתח צוהר חדש, כשהסתמן סיכוי לחברה חילונית שהם יהיו אזרחים שווים בה, נפרץ סכר בן מאות שנים של ציפיות כבושות ותקוות שתוקות. יהודים נמנו עם הנלהבים שבחסידי הנאורות והתוחלת שהיא הציעה לשחרור היהודים. כדברי ההיסטוריון יעקב טלמון, היהודים "ראו את המהפכה הצרפתית כמאורע בר־השוואה ליציאת מצרים ולמעמד הר סיני".⁹ המהפכנים היהודים המוקדמים, כתב, חלמו על "דת חדשה, דת האנושות".¹⁰
 
 footnotes:
-⁹ J. L. Talmon, Israel among the Nations
+⁹ J. L. Talmon, Israel among the Nations, London: Weidenfeld & Nicolson, 1970, p. 9.
 ¹⁰ שם, עמ' 18.
 
 
@@ -3738,10 +3738,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/32](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/32)
 
 
-כת יהודית חדשה נוסדה כאן... התומכים—שמספרם כבר נכבד—אינם דבקים בשום חוק טקסי יהודי־תלמודי; אינם שומרים על מילת העורלה—לא כחובה דתית ולא כחובה אזרחית; ומאמינים שהמשיח כבר בא, בדמות המולדת הגרמנית.¹¹, Westport, Conn.: Greenwood Press, 1985, pp. 46–47.
+כת יהודית חדשה נוסדה כאן... התומכים—שמספרם כבר נכבד—אינם דבקים בשום חוק טקסי יהודי־תלמודי; אינם שומרים על מילת העורלה—לא כחובה דתית ולא כחובה אזרחית; ומאמינים שהמשיח כבר בא, בדמות המולדת הגרמנית.¹¹
 
 footnotes:
-¹¹ מצוטט אצל Robert Liberles, Religious Conflict in Social Context: The Resurgence of Orthodox Judaism in Frankfurt am Main, 1838–1877
+¹¹ מצוטט אצל Robert Liberles, Religious Conflict in Social Context: The Resurgence of Orthodox Judaism in Frankfurt am Main, 1838–1877, Westport, Conn.: Greenwood Press, 1985, pp. 46–47.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 6; A People That Dwells Alone? 33
@@ -3757,10 +3757,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/34](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/34)
 
 
-אנו רואים בעידן המודרני, עידן של תרבות אוניברסלית של הלב ושל השכל, את פעמי התממשותה של התקווה המשיחית היהודית הגדולה לכינון ממלכה של אמת, צדק ושלום בין כל בני האדם. איננו רואים עצמנו לאום, כי אם קהילה דתית, ועל כן איננו מצפים לא לשיבה לפלשתינה, לא לעבודת קורבנות בניהול בני אהרן, ולא לחידושו של שום חוק מן החוקים הנוגעים למדינה היהודית.¹², vol. 14, p. 26.
+אנו רואים בעידן המודרני, עידן של תרבות אוניברסלית של הלב ושל השכל, את פעמי התממשותה של התקווה המשיחית היהודית הגדולה לכינון ממלכה של אמת, צדק ושלום בין כל בני האדם. איננו רואים עצמנו לאום, כי אם קהילה דתית, ועל כן איננו מצפים לא לשיבה לפלשתינה, לא לעבודת קורבנות בניהול בני אהרן, ולא לחידושו של שום חוק מן החוקים הנוגעים למדינה היהודית.¹²
 
 footnotes:
-¹² Encyclopedia Judaica
+¹² Encyclopedia Judaica, vol. 14, p. 26.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 6; A People That Dwells Alone? 35
@@ -3780,10 +3780,10 @@ footnotes:
 
 
 **הקומוניזם**
-הצורה השנייה של האוניברסליזם היהודי הייתה הקומוניזם. נביאו, קרל מרקס, היה נצר לשושלת רבנים, אך אביו הטבילו לנצרות כשהיה בן שש. שום שמץ של אהדה לא נותר אצלו לדתו הראשונה. מסתו משנת 1843 **לשאלת היהודים** שאבה מלוא דליים מהתיאוריות האנטישמיות של ברונו באואר. היהודים היו בעיניו התגלמות הסדר הקפיטליסטי שהוא רצה להכרית.¹⁴, Baltimore: Johns Hopkins University Press, 1986, pp. 188–208. יהודים רבים מאוד נהו אחר התפיסה המהפכנית, וגם פה הם נמשכו אל האוניברסליזם המשיחי שלה—אשר גרם להם להתנגד לא רק ליהדות, אלא גם לציונות ואף לסוציאליזם היהודי (הבונדיזם), שהיה בעיניהם פרטיקולריסטי וכיתתי.
+הצורה השנייה של האוניברסליזם היהודי הייתה הקומוניזם. נביאו, קרל מרקס, היה נצר לשושלת רבנים, אך אביו הטבילו לנצרות כשהיה בן שש. שום שמץ של אהדה לא נותר אצלו לדתו הראשונה. מסתו משנת 1843 **לשאלת היהודים** שאבה מלוא דליים מהתיאוריות האנטישמיות של ברונו באואר. היהודים היו בעיניו התגלמות הסדר הקפיטליסטי שהוא רצה להכרית.¹⁴ יהודים רבים מאוד נהו אחר התפיסה המהפכנית, וגם פה הם נמשכו אל האוניברסליזם המשיחי שלה—אשר גרם להם להתנגד לא רק ליהדות, אלא גם לציונות ואף לסוציאליזם היהודי (הבונדיזם), שהיה בעיניהם פרטיקולריסטי וכיתתי.
 
 footnotes:
-¹⁴ Sander Gilman, Jewish Self־Hatred
+¹⁴ Sander Gilman, Jewish Self־Hatred, Baltimore: Johns Hopkins University Press, 1986, pp. 188–208.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 6; A People That Dwells Alone? 37
@@ -3791,10 +3791,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/37](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/37)
 
 
-"איזו חשיבות יכולה להיות לאינטרסים של קומץ יהודים", כתב המהפכן היהודי פאוול אקסלרוד, לעומת שחרור המעמדות העובדים בכללותם? אך יקיצה אכזרית מחלומו גרמו לו הפוגרומים של שנת 1881, שחשפו כמה רווחת האנטישמיות בקרב המעמדות העובדים ברוסיה, וכמה עמוק היא מושרשת בקרבם. אקסלרוד פרסם אז עלון שנתן ביטוי לחוויה הטראומטית. הסוציאליסטים היהודים, כתב, שכנעו את עצמם כי "לאמיתו של דבר אין עם יהודי, שהיהודים הם רק קבוצה של נתינים רוסים שעתידים להיעשות קבוצה של אזרחים רוסים". אירועי 1881 חשפו כי למעשה רוב הרוסים רואים ביהודים אומה נפרדת, שכולה "ז'ידים מזיקים שרוסיה מוכרחה להיפטר מהם בכל מחיר". והוא הוסיף, "המהפכנים החברתיים היהודים הבינו עתה כי טעו כשזנחו את ההמון היהודי בשם הקוסמופוליטיות". העלון לא נדפס מעולם.¹⁵, pp. 36–38.
+"איזו חשיבות יכולה להיות לאינטרסים של קומץ יהודים", כתב המהפכן היהודי פאוול אקסלרוד, לעומת שחרור המעמדות העובדים בכללותם? אך יקיצה אכזרית מחלומו גרמו לו הפוגרומים של שנת 1881, שחשפו כמה רווחת האנטישמיות בקרב המעמדות העובדים ברוסיה, וכמה עמוק היא מושרשת בקרבם. אקסלרוד פרסם אז עלון שנתן ביטוי לחוויה הטראומטית. הסוציאליסטים היהודים, כתב, שכנעו את עצמם כי "לאמיתו של דבר אין עם יהודי, שהיהודים הם רק קבוצה של נתינים רוסים שעתידים להיעשות קבוצה של אזרחים רוסים". אירועי 1881 חשפו כי למעשה רוב הרוסים רואים ביהודים אומה נפרדת, שכולה "ז'ידים מזיקים שרוסיה מוכרחה להיפטר מהם בכל מחיר". והוא הוסיף, "המהפכנים החברתיים היהודים הבינו עתה כי טעו כשזנחו את ההמון היהודי בשם הקוסמופוליטיות". העלון לא נדפס מעולם.¹⁵
 
 footnotes:
-¹⁵ Talmon, Israel among the Nations
+¹⁵ Talmon, Israel among the Nations, pp. 36–38.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 6; A People That Dwells Alone? 38
@@ -3906,10 +3906,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/49](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/6%3B%20A%20People%20That%20Dwells%20Alone%3F/r/49)
 
 
-הלאומיות האירופית לא קיימה את שהבטיחה. הנאורות לא האירה. האמנציפציה לא הייתה נאמנה לציפייה. השואה השתוללה על אדמת אירופה מתוך ידיעה סמויה, ולפעמים אפילו השתתפות פעילה, של גדולי התרבות האירופית—פילוסופים, מדענים, רופאים, שופטים ואקדמאים. מחצית המשתתפים בוועידת ואנזה, שבה תוכנן "הפתרון הסופי", היו בעלי תואר דוקטור.²², London: Penguin, 2003. גם הקומוניזם בתורו פנה נגד היהודים. אפילו תקומת מדינת ישראל לא הצליחה לבלום את השנאה. המיתוסים הישנים, מעלילת הדם עד הפרוטוקולים של זקני ציון, שבו וצצו, והפעם כוונו נגד מדינת היהודים. היהודים, אם בכֹה ואם בכֹה, מצאו עצמם לכודים בגורל שהם חשבו שכבר נמלטו ממנו. הם ניסו הכול—והכול נכשל. להיסטוריה היהודית היה אופי של טרגדיה יוונית, והדבר קרה דווקא לעם שתרבותו מיוסדת על שלילה עקרונית של התפיסה הטרגית.
+הלאומיות האירופית לא קיימה את שהבטיחה. הנאורות לא האירה. האמנציפציה לא הייתה נאמנה לציפייה. השואה השתוללה על אדמת אירופה מתוך ידיעה סמויה, ולפעמים אפילו השתתפות פעילה, של גדולי התרבות האירופית—פילוסופים, מדענים, רופאים, שופטים ואקדמאים. מחצית המשתתפים בוועידת ואנזה, שבה תוכנן "הפתרון הסופי", היו בעלי תואר דוקטור.²² גם הקומוניזם בתורו פנה נגד היהודים. אפילו תקומת מדינת ישראל לא הצליחה לבלום את השנאה. המיתוסים הישנים, מעלילת הדם עד הפרוטוקולים של זקני ציון, שבו וצצו, והפעם כוונו נגד מדינת היהודים. היהודים, אם בכֹה ואם בכֹה, מצאו עצמם לכודים בגורל שהם חשבו שכבר נמלטו ממנו. הם ניסו הכול—והכול נכשל. להיסטוריה היהודית היה אופי של טרגדיה יוונית, והדבר קרה דווקא לעם שתרבותו מיוסדת על שלילה עקרונית של התפיסה הטרגית.
 
 footnotes:
-²² Mark Roseman, The Villa, the Lake, the Meeting: Wannsee and the Final Solution
+²² Mark Roseman, The Villa, the Lake, the Meeting: Wannsee and the Final Solution, London: Penguin, 2003.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 6; A People That Dwells Alone? 50
@@ -4224,10 +4224,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/7%3B%20Israel,%20Gateway%20of%20Hope/r/30](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/7%3B%20Israel,%20Gateway%20of%20Hope/r/30)
 
 
-הדבר מסביר משפט שרווחת הבנה שגויה שלו. מפעם לפעם אנו שומעים שהציונים הראשונים טענו שארץ ישראל היא "ארץ ללא עם לעם ללא ארץ", ובכך התעלמו מהאוכלוסייה הלא יהודית שהייתה בארץ בזמנם. הציטוט אינו מדויק; ההיגד המקורי נאמר בפי אדם נוצרי, הלורד שפטסברי, בשנת 1843. הוא אמר, "ישנה **ארץ בלי אומה**; ואלוהים, בחוכמתו וברחמיו, מכוון אותנו עתה אל **אומה ללא ארץ**, האומה שאהב ושעודו אוהב, בני אברהם, יצחק ויעקב".⁶, London, 1886, II, p. 478 (ההדגשות במקור). וראו גם Diana Muir, “A Land without a People for a People without a Land”, *Middle East Quarterly* 15, 2 (Spring 2008). הציטוטים מתוך Gertrude Himmelfarb,*The Jewish Odyssey of George Eliot*, New York: Encounter Books, 2009. כלומר, הטענה לא הייתה שארץ ישראל אינה מאוכלסת, אלא שהיהודים הם האומה היחידה שיש לה זכות לאומית, להבדיל מאישית, בארץ. בכל יתר התקופות הארץ הייתה, לכל היותר, מחוז מנהלי בתוך אימפריה שהתנהלה ממקום אחר.
+הדבר מסביר משפט שרווחת הבנה שגויה שלו. מפעם לפעם אנו שומעים שהציונים הראשונים טענו שארץ ישראל היא "ארץ ללא עם לעם ללא ארץ", ובכך התעלמו מהאוכלוסייה הלא יהודית שהייתה בארץ בזמנם. הציטוט אינו מדויק; ההיגד המקורי נאמר בפי אדם נוצרי, הלורד שפטסברי, בשנת 1843. הוא אמר, "ישנה **ארץ בלי אומה**; ואלוהים, בחוכמתו וברחמיו, מכוון אותנו עתה אל **אומה ללא ארץ**, האומה שאהב ושעודו אוהב, בני אברהם, יצחק ויעקב".⁶ כלומר, הטענה לא הייתה שארץ ישראל אינה מאוכלסת, אלא שהיהודים הם האומה היחידה שיש לה זכות לאומית, להבדיל מאישית, בארץ. בכל יתר התקופות הארץ הייתה, לכל היותר, מחוז מנהלי בתוך אימפריה שהתנהלה ממקום אחר.
 
 footnotes:
-⁶ Edwin Hodder, The Life and Work of the Seventh Earl of Shaftesbury
+⁶ Edwin Hodder, The Life and Work of the Seventh Earl of Shaftesbury, London, 1886, II, p. 478 (ההדגשות במקור). וראו גם Diana Muir, “A Land without a People for a People without a Land”, Middle East Quarterly 15, 2 (Spring 2008). הציטוטים מתוך Gertrude Himmelfarb, The Jewish Odyssey of George Eliot, New York: Encounter Books, 2009.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 7; Israel, Gateway of Hope 31
@@ -4365,10 +4365,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/7%3B%20Israel,%20Gateway%20of%20Hope/r/47](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/7%3B%20Israel,%20Gateway%20of%20Hope/r/47)
 
 
-הוא ראה את ירושלים נחרבת שבע־עשרה פעמים, אך שום דבר בעולם כולו לא הניאו משאת עיניו ציונה. כל הרואה את היהודים מפוזרים בארבע כנפות הארץ, בהתאם לדבר האל, מתפלא ומשתאה. אך תדהמה תאחזהו כלנוכח נס כאשר יראה כי עודם יושבים בירושלים — אף כי יצטער לראות כיצד אדוניה של ארץ יהודה, על פי הצדק והמשפט, חיים כעבדים וכנוכרים בארצם. למרות כל הרדיפות, עודם מחכים למלכם שיגאל אותם... אם יש בקרב אומות העולם דבר מה החתום בחותם הנס, הריהו, לדעתנו, הנס הזה.⁷, New York: Schocken Books, 1971, p. 621.
+הוא ראה את ירושלים נחרבת שבע־עשרה פעמים, אך שום דבר בעולם כולו לא הניאו משאת עיניו ציונה. כל הרואה את היהודים מפוזרים בארבע כנפות הארץ, בהתאם לדבר האל, מתפלא ומשתאה. אך תדהמה תאחזהו כלנוכח נס כאשר יראה כי עודם יושבים בירושלים — אף כי יצטער לראות כיצד אדוניה של ארץ יהודה, על פי הצדק והמשפט, חיים כעבדים וכנוכרים בארצם. למרות כל הרדיפות, עודם מחכים למלכם שיגאל אותם... אם יש בקרב אומות העולם דבר מה החתום בחותם הנס, הריהו, לדעתנו, הנס הזה.⁷
 
 footnotes:
-⁷ Raphael Mahler, A History of Modern Jewry 1780–1815
+⁷ Raphael Mahler, A History of Modern Jewry 1780–1815, New York: Schocken Books, 1971, p. 621.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 7; Israel, Gateway of Hope 48
@@ -4465,10 +4465,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/7%3B%20Israel,%20Gateway%20of%20Hope/r/59](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/7%3B%20Israel,%20Gateway%20of%20Hope/r/59)
 
 
-ב־1969 התמנתה גולדה מאיר לראשות הממשלה. ההכרזה הראשונה שלה הייתה קריאה לשכנותיה של ישראל להתיישב אל שולחן המשא ומתן. בתוך שלושה ימים הגיעה תשובתו של עבד אל־נאצר: "אין קריאה קדושה מן המלחמה". ביוני אותה שנה הציעה מאיר להגיע בעצמה למצרים לשיחות שלום. עיתון ירדני העיר שנראה כי היא באמת מאמינה "שיום בהיר אחד יהיה המזרח התיכון אזור בלי רובים. גולדה מאיר מתנהגת כמו סבתא המספרת לנכדיה אגדות של לפני השינה".⁸, vol. 14, p. 26.
+ב־1969 התמנתה גולדה מאיר לראשות הממשלה. ההכרזה הראשונה שלה הייתה קריאה לשכנותיה של ישראל להתיישב אל שולחן המשא ומתן. בתוך שלושה ימים הגיעה תשובתו של עבד אל־נאצר: "אין קריאה קדושה מן המלחמה". ביוני אותה שנה הציעה מאיר להגיע בעצמה למצרים לשיחות שלום. עיתון ירדני העיר שנראה כי היא באמת מאמינה "שיום בהיר אחד יהיה המזרח התיכון אזור בלי רובים. גולדה מאיר מתנהגת כמו סבתא המספרת לנכדיה אגדות של לפני השינה".⁸
 
 footnotes:
-⁸ Encyclopedia Judaica
+⁸ Encyclopedia Judaica, vol. 14, p. 26.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 7; Israel, Gateway of Hope 60
@@ -4476,10 +4476,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/7%3B%20Israel,%20Gateway%20of%20Hope/r/60](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/7%3B%20Israel,%20Gateway%20of%20Hope/r/60)
 
 
-בשנים 1993–2001, שנות תהליך אוסלו, הגישה ישראל את מרחיקות־הלכת בהצעותיה. בטאבה, בשלהי שנת 2000, בעוד האינתיפאדה השנייה משתוללת, הגיעה נדיבותה של ישראל לידי הצעת מדינה פלסטינית שבירתה ירושלים בכל רצועת עזה וב־95 עד 97 אחוזים מיהודה ושומרון, ועל האחוזים הבודדים שיישארו בידי ישראל יפוצו הפלסטינים בשטחים אחרים בתחומיה. התשובה הייתה שוב "לא". הנסיך בנדר בן סולטאן, שגריר סעודיה בארצות הברית שהשתתף בשיחות, אמר בדצמבר 2000, "אם ערפאת לא יקבל את מה שמציעים לו עכשיו, זאת לא תהיה טרגדיה: זה יהיה פשע".⁹, London: Doubleday, 1998, pp. 402–412.
+בשנים 1993–2001, שנות תהליך אוסלו, הגישה ישראל את מרחיקות־הלכת בהצעותיה. בטאבה, בשלהי שנת 2000, בעוד האינתיפאדה השנייה משתוללת, הגיעה נדיבותה של ישראל לידי הצעת מדינה פלסטינית שבירתה ירושלים בכל רצועת עזה וב־95 עד 97 אחוזים מיהודה ושומרון, ועל האחוזים הבודדים שיישארו בידי ישראל יפוצו הפלסטינים בשטחים אחרים בתחומיה. התשובה הייתה שוב "לא". הנסיך בנדר בן סולטאן, שגריר סעודיה בארצות הברית שהשתתף בשיחות, אמר בדצמבר 2000, "אם ערפאת לא יקבל את מה שמציעים לו עכשיו, זאת לא תהיה טרגדיה: זה יהיה פשע".⁹
 
 footnotes:
-⁹ Martin Gilbert, Israel: A History
+⁹ Martin Gilbert, Israel: A History, London: Doubleday, 1998, pp. 402–412.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 7; Israel, Gateway of Hope 61
@@ -4487,10 +4487,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/7%3B%20Israel,%20Gateway%20of%20Hope/r/61](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/7%3B%20Israel,%20Gateway%20of%20Hope/r/61)
 
 
-סיפורו של המשא ומתן פורט בכמה ספרים. זכיתי להיפגש באופן אישי עם הנשיא ביל קלינטון, שהוביל את תהליך אוסלו, ועם דניס רוס, שליחו המיוחד של קלינטון למזרח התיכון, שנשאר בתפקיד דומה גם בימי ג'ורג' ו' בוש. שניהם, קלינטון ורוס, האשימו את ערפאת בכישלון השיחות. קלינטון אמר לי דבר מדהים: "אהוד ברק הציע לפלסטינים יותר ממה שחשבתי שיציע, ויותר ממה שחשבתי שכדאי שיציע"; להערכתי כוונתו להצעת ברק לתת לפלסטינים ריבונות בהר הבית. בספרו **השלום החסר** כתב רוס כי בעוד רבין ופרס "הכריעו הכרעה היסטורית", ערפאת "עשה צעד טקטי". גרוע מכך, במהלך תהליך השלום "הוא המשיך לקדם את האיבה כלפי ישראל". השתמטותו מגינוי האלימות הייתה, לדברי רוס, "שערורייתית".¹⁰, New York: Farrar, Straus and Giroux, 2005, p. 748.
+סיפורו של המשא ומתן פורט בכמה ספרים. זכיתי להיפגש באופן אישי עם הנשיא ביל קלינטון, שהוביל את תהליך אוסלו, ועם דניס רוס, שליחו המיוחד של קלינטון למזרח התיכון, שנשאר בתפקיד דומה גם בימי ג'ורג' ו' בוש. שניהם, קלינטון ורוס, האשימו את ערפאת בכישלון השיחות. קלינטון אמר לי דבר מדהים: "אהוד ברק הציע לפלסטינים יותר ממה שחשבתי שיציע, ויותר ממה שחשבתי שכדאי שיציע"; להערכתי כוונתו להצעת ברק לתת לפלסטינים ריבונות בהר הבית. בספרו **השלום החסר** כתב רוס כי בעוד רבין ופרס "הכריעו הכרעה היסטורית", ערפאת "עשה צעד טקטי". גרוע מכך, במהלך תהליך השלום "הוא המשיך לקדם את האיבה כלפי ישראל". השתמטותו מגינוי האלימות הייתה, לדברי רוס, "שערורייתית".¹⁰
 
 footnotes:
-¹⁰ Dennis Ross, The Missing Peace: The Inside Story of the Fight for Middle East Peace
+¹⁰ Dennis Ross, The Missing Peace: The Inside Story of the Fight for Middle East Peace, New York: Farrar, Straus and Giroux, 2005, p. 748.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 7; Israel, Gateway of Hope 62
@@ -4546,10 +4546,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/7%3B%20Israel,%20Gateway%20of%20Hope/r/68](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/7%3B%20Israel,%20Gateway%20of%20Hope/r/68)
 
 
-טענה הנידונה תדיר גורסת כי ישראל יצרה ב־1948 את בעיית הפליטים הפלסטינים. בישראל זהו ויכוח לוהט; חלק מההיסטוריונים סבורים שישראל עודדה פלסטינים לעזוב את הארץ. העובדות ההיסטוריות מורכבות. היו שברחו. היו שעזבו מרצון. רבים עזבו בלחצן של מדינות ערב עצמן, שהפצירו בהם לצאת בעת שהן מחריבות את המדינה היהודית הצעירה עד שיוכלו לחזור כמנצחים. ג'מאל חוסייני, סגן נשיא הוועד הערבי העליון, התלונן אז באוזני הנציג הסורי באו"ם על כי צבאות ערב "לא אפשרו לתושבי הארץ להגן על עצמם, אלא רק האיצו את בריחתם מפלשתינה". ראש "המשרד הבריטי למזרח התיכון" בקהיר, ג'ון טרוטבק, ביקר ברצועת עזה כשוך המלחמה, ביוני 1949, ודיווח כי הפליטים "אינם מביעים כל מרירות כלפי היהודים". כעסם הופנה רק כלפי מצרים ושאר מדינות ערב: "הם אומרים, 'אנחנו יודעים מי האויבים שלנו', ומתכוונים לאחיהם הערבים אשר, לטענתם, שכנעו אותם שלא לצורך לעזוב את בתיהם". היו שאמרו לו כי הם "יקדמו בברכה את הישראלים אם יבואו ויכבשו את הרצועה".¹¹, New Haven: Yale University Press, 2007, p. 141.
+טענה הנידונה תדיר גורסת כי ישראל יצרה ב־1948 את בעיית הפליטים הפלסטינים. בישראל זהו ויכוח לוהט; חלק מההיסטוריונים סבורים שישראל עודדה פלסטינים לעזוב את הארץ. העובדות ההיסטוריות מורכבות. היו שברחו. היו שעזבו מרצון. רבים עזבו בלחצן של מדינות ערב עצמן, שהפצירו בהם לצאת בעת שהן מחריבות את המדינה היהודית הצעירה עד שיוכלו לחזור כמנצחים. ג'מאל חוסייני, סגן נשיא הוועד הערבי העליון, התלונן אז באוזני הנציג הסורי באו"ם על כי צבאות ערב "לא אפשרו לתושבי הארץ להגן על עצמם, אלא רק האיצו את בריחתם מפלשתינה". ראש "המשרד הבריטי למזרח התיכון" בקהיר, ג'ון טרוטבק, ביקר ברצועת עזה כשוך המלחמה, ביוני 1949, ודיווח כי הפליטים "אינם מביעים כל מרירות כלפי היהודים". כעסם הופנה רק כלפי מצרים ושאר מדינות ערב: "הם אומרים, 'אנחנו יודעים מי האויבים שלנו', ומתכוונים לאחיהם הערבים אשר, לטענתם, שכנעו אותם שלא לצורך לעזוב את בתיהם". היו שאמרו לו כי הם "יקדמו בברכה את הישראלים אם יבואו ויכבשו את הרצועה".¹¹
 
 footnotes:
-¹¹ Efraim Karsh, Islamic Imperialism: A History
+¹¹ Efraim Karsh, Islamic Imperialism: A History, New Haven: Yale University Press, 2007, p. 141.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 7; Israel, Gateway of Hope 69
@@ -4687,10 +4687,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/2](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/2)
 
 
-נאום ההשבעה של אובמה נגע בבעיות הרבות העומדות בפני אמריקה ובפני העולם. דבריו היו ענייניים ומפוכחים. ארבע פעמים הוא השתמש במילה משבר. זה היה בלי ספק נאום בנוסח המאה העשרים ואחת. אבל בו בזמן הוא גם נענה לכל כללי הפרוטוקול—השפה, הדימויים והרעיונות העיקריים—של כמעט כל נאום השבעה נשיאותי אחר מאז נאומו של הנשיא הראשון ג'ורג' וושינגטון ב־1789. ברק אובמה עשה את הדבר המבדיל בין התרבות הפוליטית של ארצות הברית לבין אלו של כל יתר מדינות העולם בזמננו. הוא **חידש את הברית**, צורת פוליטיקה שיסודה בתנ"ך.¹, Chicago: University of Chicago Press, 1992; Daniel Elazar, *Covenant and Civil Society*, New Brunswick, NJ: Transaction, 1998; Daniel Elazar, *Covenant and Commonwealth*, New Brunswick NJ: Transaction, 1996; Daniel Elazar, *Covenant and Constitutionalism*, New Brunswick, NJ: Transaction, 1998; Daniel Elazar, *Covenant and Polity in Biblical Israel*, New Brunswick, NJ: Transaction, 1995; Perry Miller, *The New England Mind: The Seventeenth Century*, Cambridge, MA: Harvard University Press, 1954.
+נאום ההשבעה של אובמה נגע בבעיות הרבות העומדות בפני אמריקה ובפני העולם. דבריו היו ענייניים ומפוכחים. ארבע פעמים הוא השתמש במילה משבר. זה היה בלי ספק נאום בנוסח המאה העשרים ואחת. אבל בו בזמן הוא גם נענה לכל כללי הפרוטוקול—השפה, הדימויים והרעיונות העיקריים—של כמעט כל נאום השבעה נשיאותי אחר מאז נאומו של הנשיא הראשון ג'ורג' וושינגטון ב־1789. ברק אובמה עשה את הדבר המבדיל בין התרבות הפוליטית של ארצות הברית לבין אלו של כל יתר מדינות העולם בזמננו. הוא **חידש את הברית**, צורת פוליטיקה שיסודה בתנ"ך.¹
 
 footnotes:
-¹ על רעיון הברית המקראי ועל יישומו במערב בראשית העת החדשה ראו בין היתר Robert Bellah, The Broken Covenant: American Civil Religion in Time of Trial
+¹ על רעיון הברית המקראי ועל יישומו במערב בראשית העת החדשה ראו בין היתר Robert Bellah, The Broken Covenant: American Civil Religion in Time of Trial, Chicago: University of Chicago Press, 1992; Daniel Elazar, Covenant and Civil Society, New Brunswick, NJ: Transaction, 1998; Daniel Elazar, Covenant and Commonwealth, New Brunswick NJ: Transaction, 1996; Daniel Elazar, Covenant and Constitutionalism, New Brunswick, NJ: Transaction, 1998; Daniel Elazar, Covenant and Polity in Biblical Israel, New Brunswick, NJ: Transaction, 1995; Perry Miller, The New England Mind: The Seventeenth Century, Cambridge, MA: Harvard University Press, 1954.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 8; A New Zionism 3
@@ -4698,10 +4698,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/3](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/3)
 
 
-הברית הייתה חלק מהגדרתה העצמית של ארצות הברית עוד לפני שקמה. היא נכחה עוד באמנת המייפלאוור ב־1620, שחותמיה הסכימו "לבוא יחדיו בברית של ישות מדינית אזרחית". היא הייתה נושא נאומו המפורסם של ג'ון וינתרופ באוזני 700 חבריו הפוריטנים על סיפון ה"אַרָבֵּלָה" ב־1630, בחוף מסצ'וסטס. "אלה הם פני הדברים בין אלוהים ובינינו", אמר. "אנו באים בברית עימו במפעלנו זה". על האנשים להתחייב "לשמור את עצת מיכה: לעשות משפט, לאהוב חסד, ולהצניע לכת עם אלוהינו". ואז, "נדע כי אלוהי ישראל בקרבנו". והוא חתם בביטוי שג'ון קנדי הֶחֱיָה כעבור מאות שנים: "עלינו להיות כעיר על הגבעה".², London: Penguin, 1998, pp. 65–66.
+הברית הייתה חלק מהגדרתה העצמית של ארצות הברית עוד לפני שקמה. היא נכחה עוד באמנת המייפלאוור ב־1620, שחותמיה הסכימו "לבוא יחדיו בברית של ישות מדינית אזרחית". היא הייתה נושא נאומו המפורסם של ג'ון וינתרופ באוזני 700 חבריו הפוריטנים על סיפון ה"אַרָבֵּלָה" ב־1630, בחוף מסצ'וסטס. "אלה הם פני הדברים בין אלוהים ובינינו", אמר. "אנו באים בברית עימו במפעלנו זה". על האנשים להתחייב "לשמור את עצת מיכה: לעשות משפט, לאהוב חסד, ולהצניע לכת עם אלוהינו". ואז, "נדע כי אלוהי ישראל בקרבנו". והוא חתם בביטוי שג'ון קנדי הֶחֱיָה כעבור מאות שנים: "עלינו להיות כעיר על הגבעה".²
 
 footnotes:
-² Brian MacArthur, The Penguin Book of Historic Speeches
+² Brian MacArthur, The Penguin Book of Historic Speeches, London: Penguin, 1998, pp. 65–66.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 8; A New Zionism 4
@@ -5069,10 +5069,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/45](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/45)
 
 
-לא היה זה מקרי אפוא שהמהלך המשפיע ביותר ליצירת תרבות לאומית, מהלכו של ראש הממשלה הראשון דוד בן־גוריון, נקרא "ממלכתיות" והעמיד את ה"ממלכה", המדינה, בלב הזהות. בן־גוריון הבין שישראל מוכרחה להתקדם ממה שהיו בעיניו הרגלי הגלות: פלגנות, אנרכיה, היעדר אחריות לאומית ואחדות לאומית. חשובים מכול היו בעיניו מוסדות המדינה—הכנסת, הגופים הממשלתיים למיניהם, ויותר מכול צה"ל. הממלכתיות הייתה לדידו לוז התמורה שצריכה להתחולל בקרב היהודים אם רצונם בריבונות ובשלטון שלא היו בידם אלפיים שנה.¹³, Berkeley: University of California Press, 1983, pp. 81–122.
+לא היה זה מקרי אפוא שהמהלך המשפיע ביותר ליצירת תרבות לאומית, מהלכו של ראש הממשלה הראשון דוד בן־גוריון, נקרא "ממלכתיות" והעמיד את ה"ממלכה", המדינה, בלב הזהות. בן־גוריון הבין שישראל מוכרחה להתקדם ממה שהיו בעיניו הרגלי הגלות: פלגנות, אנרכיה, היעדר אחריות לאומית ואחדות לאומית. חשובים מכול היו בעיניו מוסדות המדינה—הכנסת, הגופים הממשלתיים למיניהם, ויותר מכול צה"ל. הממלכתיות הייתה לדידו לוז התמורה שצריכה להתחולל בקרב היהודים אם רצונם בריבונות ובשלטון שלא היו בידם אלפיים שנה.¹³
 
 footnotes:
-¹³ על פי Charles S. Liebman and Eliezer Don–Yehiya, Civil Religion in Israel: Traditional Judaism and Political Culture in the Jewish State
+¹³ על פי Charles S. Liebman and Eliezer Don–Yehiya, Civil Religion in Israel: Traditional Judaism and Political Culture in the Jewish State, Berkeley: University of California Press, 1983, pp. 81–122.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 8; A New Zionism 46
@@ -5080,10 +5080,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/46](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/46)
 
 
-תמצית הממלכתיות הייתה עליונות המדינה על החברה האזרחית, עליונות משפט המדינה על המסורת והמנהג, ועליונות מוסדות הממשלה על גופים וולונטריים. כפי שכתבה הסוציולוגית וחוקרת החינוך אורית איכילוב: עם הקמת המדינה, פונקציות ושירותים רבים שעד אז היו נתונים בידי ארגונים וולונטריים הוכפפו לרשויות ולמשרדי ממשלה. העברת הסמכות לוותה בשינוי בערכים החברתיים. הקמתה של מדינה ריבונית אחרי תקופה כה ארוכה של חיים בתפוצות הציבה דגש חזק מתמיד על המדינה כסמל להישרדות הלאומית.¹⁴ 19 (June 1977), p. 25.
+תמצית הממלכתיות הייתה עליונות המדינה על החברה האזרחית, עליונות משפט המדינה על המסורת והמנהג, ועליונות מוסדות הממשלה על גופים וולונטריים. כפי שכתבה הסוציולוגית וחוקרת החינוך אורית איכילוב: עם הקמת המדינה, פונקציות ושירותים רבים שעד אז היו נתונים בידי ארגונים וולונטריים הוכפפו לרשויות ולמשרדי ממשלה. העברת הסמכות לוותה בשינוי בערכים החברתיים. הקמתה של מדינה ריבונית אחרי תקופה כה ארוכה של חיים בתפוצות הציבה דגש חזק מתמיד על המדינה כסמל להישרדות הלאומית.¹⁴
 
 footnotes:
-¹⁴ Orit Ichilov, “Youth Movements in Israel as Agents for Transitions to Adulthood”, Jewish Journal of Sociology
+¹⁴ Orit Ichilov, “Youth Movements in Israel as Agents for Transitions to Adulthood”, Jewish Journal of Sociology 19 (June 1977), p. 25.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 8; A New Zionism 47
@@ -5091,10 +5091,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/47](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/47)
 
 
-לשם כך נדרשו חילון ומרכוז רחבי היקף. יותר מכול ניכר הדבר בצבא, שעל שכמו הוטלה לא רק משימת הגנתה של המדינה המוקפת והמותקפת אלא גם משימות שילוב מיעוטים, חינוך, תרבות, התיישבות וקליטת עלייה. לא פעם אף הועמד צה"ל במקום שהיה שמור לאלוהים. על כרזה שנשאו חיילים במצעד בחיפה נאמר "ישראל, בטח בצה"ל, עזרם ומגינם הוא". באחד מבסיסי צה"ל התנוססה כרזה "בראשית ברא צה"ל את החייל ואת העם".¹⁵, p. 93.
+לשם כך נדרשו חילון ומרכוז רחבי היקף. יותר מכול ניכר הדבר בצבא, שעל שכמו הוטלה לא רק משימת הגנתה של המדינה המוקפת והמותקפת אלא גם משימות שילוב מיעוטים, חינוך, תרבות, התיישבות וקליטת עלייה. לא פעם אף הועמד צה"ל במקום שהיה שמור לאלוהים. על כרזה שנשאו חיילים במצעד בחיפה נאמר "ישראל, בטח בצה"ל, עזרם ומגינם הוא". באחד מבסיסי צה"ל התנוססה כרזה "בראשית ברא צה"ל את החייל ואת העם".¹⁵
 
 footnotes:
-¹⁵ Liebman and Don–Yehiya, Civil Religion in Israel
+¹⁵ Liebman and Don–Yehiya, Civil Religion in Israel, p. 93.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 8; A New Zionism 48
@@ -5154,10 +5154,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/54](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/54)
 
 
-שוב לפנינו אירוניה עילאית, שהרי ארצות הברית, שהמערכת הפוליטית שלה מיוסדת על הפרדת דת ומדינה, היא אשר פיתחה סיפור לאומי על יסוד התפיסה המקראית של הברית. הינה למשל דבריו של איש מדע המדינה ג'ון שאר על משמעותה של ארצות הברית בעיני אברהם לינקולן: אנחנו אומה שנצרפה בברית, בהתקדשות למערכת עקרונות, ובחילופי הבטחות לדבוק במחויבויות מסוימות בינינו לבין עצמנו ובינינו לעולם. עקרונות ומחויבויות אלו הם לב הזהות האמריקנית, נשמתו של גופנו המדיני. הם מייחדים את האומה האמריקנית ומקנים לה ערך ייחודי—בקרב האומות וכלפיהן. צידו השני של מטבע זה הוא אזהרה הדומה לאזהרות שהשמיעו נביאי ישראל: אם נפר את הבטחותינו ההדדיות, ונשכח את עקרונות הברית, יאבד לנו הכול, שכן הבטחות ועקרונות אלו הם עצם מהותנו.¹⁷, New Brunswick, NJ: Transaction, 1981, p. 291.
+שוב לפנינו אירוניה עילאית, שהרי ארצות הברית, שהמערכת הפוליטית שלה מיוסדת על הפרדת דת ומדינה, היא אשר פיתחה סיפור לאומי על יסוד התפיסה המקראית של הברית. הינה למשל דבריו של איש מדע המדינה ג'ון שאר על משמעותה של ארצות הברית בעיני אברהם לינקולן: אנחנו אומה שנצרפה בברית, בהתקדשות למערכת עקרונות, ובחילופי הבטחות לדבוק במחויבויות מסוימות בינינו לבין עצמנו ובינינו לעולם. עקרונות ומחויבויות אלו הם לב הזהות האמריקנית, נשמתו של גופנו המדיני. הם מייחדים את האומה האמריקנית ומקנים לה ערך ייחודי—בקרב האומות וכלפיהן. צידו השני של מטבע זה הוא אזהרה הדומה לאזהרות שהשמיעו נביאי ישראל: אם נפר את הבטחותינו ההדדיות, ונשכח את עקרונות הברית, יאבד לנו הכול, שכן הבטחות ועקרונות אלו הם עצם מהותנו.¹⁷
 
 footnotes:
-¹⁷ John Schaar, Legitimacy and the Modern State
+¹⁷ John Schaar, Legitimacy and the Modern State, New Brunswick, NJ: Transaction, 1981, p. 291.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 8; A New Zionism 55
@@ -5173,10 +5173,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/56](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/8%3B%20A%20New%20Zionism/r/56)
 
 
-דבר היעדרו של סיפור ישראלי לאומי נתחוור לי במהלך אירוע חשוב בירושלים. הברונית דורותי (דבורה) דה־רוטשילד הייתה יהודייה בריטית דגולה. כשהייתה בת שמונה־עשרה, בעת הצהרת בלפור, שימשה אסיסטנטית של פרופ' חיים ויצמן. כשקמה מדינת ישראל, היא ובעלה ג'יימס תרמו את הכסף לבניין הכנסת. כשנפטרה, זכיתי לנהל את הלווייתה. בצוואתה הורישה את הסכום הדרוש לבניית משכנו של בית המשפט העליון בירושלים, בהשגחתו של אחיינה הלורד (ג'ייקוב) רוטשילד. בניין זה תואר ב**ניו יורק טיימס** כנאה ביותר בישראל.¹⁸, 13.8.1995. הוא נחנך בשנת 1992. השתתפתי בטקס חנוכתו.
+דבר היעדרו של סיפור ישראלי לאומי נתחוור לי במהלך אירוע חשוב בירושלים. הברונית דורותי (דבורה) דה־רוטשילד הייתה יהודייה בריטית דגולה. כשהייתה בת שמונה־עשרה, בעת הצהרת בלפור, שימשה אסיסטנטית של פרופ' חיים ויצמן. כשקמה מדינת ישראל, היא ובעלה ג'יימס תרמו את הכסף לבניין הכנסת. כשנפטרה, זכיתי לנהל את הלווייתה. בצוואתה הורישה את הסכום הדרוש לבניית משכנו של בית המשפט העליון בירושלים, בהשגחתו של אחיינה הלורד (ג'ייקוב) רוטשילד. בניין זה תואר ב**ניו יורק טיימס** כנאה ביותר בישראל.¹⁸ הוא נחנך בשנת 1992. השתתפתי בטקס חנוכתו.
 
 footnotes:
-¹⁸ Paul Goldberger, New York Times
+¹⁸ Paul Goldberger, New York Times, 13.8.1995.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 8; A New Zionism 57
@@ -5441,10 +5441,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/11](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/11)
 
 
-פרנץ רוזנצווייג העיר פעם שהדיאלוגים הסוקרטיים — פאר הדיאלוגים הפילוסופיים — משעממים, כי הקורא יודע מראש מה יהיה סופם.², trans. Paul W. Franks and Michael L. Morgan, Indianapolis, IN: Hackett, 2000, p. 126. סוקרטס יַראה שבן שיחו אינו מבין באמת את מה שהוא חושב שהוא חושב. האדם השני בדיאלוג הוא רק רקע ניגודי להבלטת גאונו של סוקרטס — האדם היחיד, על פי האורקל מדלפי, היודע שאינו יודע. דיאלוג כתוב מראש; שיחה לא. אינך יודע היכן היא תיגמר. לפעמים אינך יודע אפילו היכן היא תתחיל. אך זאת תדע: שבמובן מסוים היא תשנה אותך, כי אתה פותח את דלתך לתודעה אחרת, למבט חלופי. שיחה היא מעניינת, והיא יהודית בעומק מהותה, כי היא מפגש עם אחרוּת. אציע כאן, כפתח שיחה, עשרה עקרונות יהודיים של המפגש עם האחרות.
+פרנץ רוזנצווייג העיר פעם שהדיאלוגים הסוקרטיים — פאר הדיאלוגים הפילוסופיים — משעממים, כי הקורא יודע מראש מה יהיה סופם.² סוקרטס יַראה שבן שיחו אינו מבין באמת את מה שהוא חושב שהוא חושב. האדם השני בדיאלוג הוא רק רקע ניגודי להבלטת גאונו של סוקרטס — האדם היחיד, על פי האורקל מדלפי, היודע שאינו יודע. דיאלוג כתוב מראש; שיחה לא. אינך יודע היכן היא תיגמר. לפעמים אינך יודע אפילו היכן היא תתחיל. אך זאת תדע: שבמובן מסוים היא תשנה אותך, כי אתה פותח את דלתך לתודעה אחרת, למבט חלופי. שיחה היא מעניינת, והיא יהודית בעומק מהותה, כי היא מפגש עם אחרוּת. אציע כאן, כפתח שיחה, עשרה עקרונות יהודיים של המפגש עם האחרות.
 
 footnotes:
-² Franz Rosenzweig, Philosophical and Theological Writings
+² Franz Rosenzweig, Philosophical and Theological Writings, trans. Paul W. Franks and Michael L. Morgan, Indianapolis, IN: Hackett, 2000, p. 126.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 9; The Jewish Conversation 12
@@ -5514,10 +5514,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/19](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/19)
 
 
-סוציולוגים מג'ורג' הרברט מיד עד פיטר ברגר, ופילוסופים מוויטגנשטיין עד צ'רלס טיילור,⁴, ed. Charles W. Morris, Chicago: University of Chicago Press, 1934; Peter L. Berger and Thomas Luckmann, *The Social Construction of Reality: A Treatise in the Sociology of Knowledge*, New York: Irvington Publishers, 1980; Charles Taylor, *Sources of the Self: The Making of the Modern Identity*, Cambridge, MA: Harvard University Press, 1989. הצביעו על כך שהזהות נולדת בשיחה. זאת, משום שאנו קיימים כפיסות של מארג יחסים. בלי שפה אין יחסים, ובלי יחסים אין עצמיות. הקיסר פרידריך השני היה אחד מכמה סקרנים שניסו לאורך ההיסטוריה לגדל ילדים בבידוד או בדממה מוחלטת, כדי לגלות איזו שפה ידברו: עברית, יוונית, לטינית או שמא ערבית. כמובן, הם לא דיברו שום שפה.
+סוציולוגים מג'ורג' הרברט מיד עד פיטר ברגר, ופילוסופים מוויטגנשטיין עד צ'רלס טיילור,⁴ הצביעו על כך שהזהות נולדת בשיחה. זאת, משום שאנו קיימים כפיסות של מארג יחסים. בלי שפה אין יחסים, ובלי יחסים אין עצמיות. הקיסר פרידריך השני היה אחד מכמה סקרנים שניסו לאורך ההיסטוריה לגדל ילדים בבידוד או בדממה מוחלטת, כדי לגלות איזו שפה ידברו: עברית, יוונית, לטינית או שמא ערבית. כמובן, הם לא דיברו שום שפה.
 
 footnotes:
-⁴ לודוויג ויטגנשטיין, חקירות פילוסופיות, מגרמנית: עדנה אולמן־מרגלית, ירושלים: מאגנס, תשנ"ה; George H. Mead, Mind, Self and Society from the Standpoint of a Social Behaviorist
+⁴ לודוויג ויטגנשטיין, חקירות פילוסופיות, מגרמנית: עדנה אולמן־מרגלית, ירושלים: מאגנס, תשנ"ה; George H. Mead, Mind, Self and Society from the Standpoint of a Social Behaviorist, ed. Charles W. Morris, Chicago: University of Chicago Press, 1934; Peter L. Berger and Thomas Luckmann, The Social Construction of Reality: A Treatise in the Sociology of Knowledge, New York: Irvington Publishers, 1980; Charles Taylor, Sources of the Self: The Making of the Modern Identity, Cambridge, MA: Harvard University Press, 1989.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 9; The Jewish Conversation 20
@@ -5600,10 +5600,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/28](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/28)
 
 
-עובד האלילים תופס את האלוהי שבטבע באמצעות חוש הראייה, ומורגל לחשוב שהאלוהי הוא דבר שיש להביט בו. לעומת זאת, לדידו של היהודי, התופס את האל כמצוי מחוץ לטבע וקודם לו, האלוהי מתגלה דרך הרצון ובאמצעות חוש השמיעה — והוא מורגל לחשוב עליו כדבר שיש לשמוע ולהישמע לו. עובד האלילים מסתכל באלוהיו; היהודי שומע אותו, דהיינו קולט את רצונו.⁸, New York: Behrman House, 1974, p. 223.
+עובד האלילים תופס את האלוהי שבטבע באמצעות חוש הראייה, ומורגל לחשוב שהאלוהי הוא דבר שיש להביט בו. לעומת זאת, לדידו של היהודי, התופס את האל כמצוי מחוץ לטבע וקודם לו, האלוהי מתגלה דרך הרצון ובאמצעות חוש השמיעה — והוא מורגל לחשוב עליו כדבר שיש לשמוע ולהישמע לו. עובד האלילים מסתכל באלוהיו; היהודי שומע אותו, דהיינו קולט את רצונו.⁸
 
 footnotes:
-⁸ Heinrich Graetz, “Judaism Can Be Understood Only Through Its History”, in Michael Meyer (ed.), Ideas of Jewish History
+⁸ Heinrich Graetz, “Judaism Can Be Understood Only Through Its History”, in Michael Meyer (ed.), Ideas of Jewish History, New York: Behrman House, 1974, p. 223.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 9; The Jewish Conversation 29
@@ -5779,10 +5779,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/49](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/49)
 
 
-הצדק הוא תהליך כשם שהוא תוצר; שקילה ולא רק תוצאה. לשני הצדדים, התובע והנאשם, הקטגוריה והסנגוריה, יש קול. הצדק כרוך לבלי התר בעיקרון audi alteram partem, "שמעו את הצד האחר".¹¹, Princeton, NJ: Princeton University Press, 2000. המילה "שימוע" נטבעה לא במקרה. המשפט הוא שיחה בין תפיסות מתנגשות. זהו רכיב מהותי בכבוד האדם: לנאשם יש קול. מוכרחים לשמוע את האדם המואשם בעשיית עוול. אפילו סדום, מקום הרֶשע המובהק, צריכה לקבל סנגור — והיא זוכה לסנגור נעלה בדמותו של אברהם אבינו.
+הצדק הוא תהליך כשם שהוא תוצר; שקילה ולא רק תוצאה. לשני הצדדים, התובע והנאשם, הקטגוריה והסנגוריה, יש קול. הצדק כרוך לבלי התר בעיקרון audi alteram partem, "שמעו את הצד האחר".¹¹ המילה "שימוע" נטבעה לא במקרה. המשפט הוא שיחה בין תפיסות מתנגשות. זהו רכיב מהותי בכבוד האדם: לנאשם יש קול. מוכרחים לשמוע את האדם המואשם בעשיית עוול. אפילו סדום, מקום הרֶשע המובהק, צריכה לקבל סנגור — והיא זוכה לסנגור נעלה בדמותו של אברהם אבינו.
 
 footnotes:
-¹¹ ראו Stuart Hampshire, Justice is Conflict
+¹¹ ראו Stuart Hampshire, Justice is Conflict, Princeton, NJ: Princeton University Press, 2000.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 9; The Jewish Conversation 50
@@ -5922,10 +5922,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/65](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/9%3B%20The%20Jewish%20Conversation/r/65)
 
 
-היסטוריון הכלכלה אלברט אוטו הירשמן, איש הרווארד, כתב ספר שכותרתו **עזיבה, קול ונאמנות**. הוא טען שכאשר מתעוררות בארגון כלשהו בעיות, שתי אפשרויות עומדות בפני המודעים להן. הם יכולים לעזוב ולמצוא להם מקום אחר: "עזיבה". והם יכולים להעלות את הבעיות באוזני האחראים: להרים "קול". אם התלונות מתקבלות, הם יישארו: "נאמנות". אך אם לא, יבחרו גם הם באופציית העזיבה.¹⁵, Cambridge, MA: Harvard University Press, 1970.
+היסטוריון הכלכלה אלברט אוטו הירשמן, איש הרווארד, כתב ספר שכותרתו **עזיבה, קול ונאמנות**. הוא טען שכאשר מתעוררות בארגון כלשהו בעיות, שתי אפשרויות עומדות בפני המודעים להן. הם יכולים לעזוב ולמצוא להם מקום אחר: "עזיבה". והם יכולים להעלות את הבעיות באוזני האחראים: להרים "קול". אם התלונות מתקבלות, הם יישארו: "נאמנות". אך אם לא, יבחרו גם הם באופציית העזיבה.¹⁵
 
 footnotes:
-¹⁵ Albert O. Hirschman, Exit, Voice and Loyalty: Responses to Decline in Firms, Organizations, and States
+¹⁵ Albert O. Hirschman, Exit, Voice and Loyalty: Responses to Decline in Firms, Organizations, and States, Cambridge, MA: Harvard University Press, 1970.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 9; The Jewish Conversation 66
@@ -6057,10 +6057,10 @@ footnotes:
 
 
 **להחיות את השיחה**
-אי־יכולתם של היהודים להכיל את המתחים ביניהם היא טרגדיה חוזרת ונשנית, המוסיפה להכותנו גם כיום. גילוייה העכשוויים מתועדים בשלל ספרים חדשים, ובהם **יהודי נגד יהודי** מאת סמואל פרידמן, **יהודים אמיתיים** של נח עפרון, ו**מָה אֶעֱשֶׂה לָעָם הַזֶּה?** מאת מילטון וַיוֹרסט.²² New York: Simon and Schuster, 2007; Noah Efron, *Real Jews: Secular Versus Ultra–Orthodox: The Struggle for Jewish Identity in Israel*, New York: Basic Books, 2003; Milton Viorst, *What Shall I Do with This People?: Jews and the Fractious Politics of Judaism*,**New York: Free Press, 2002. עד היום, זו חולשתם הגדולה ביותר של היהודים. פעם אחר פעם מגלים היהודים כי אין הם מסוגלים לדבר בקול אחד. תכופות מוביל הדבר לידי כך שהיהודים הם האויבים הקשים ביותר של עצמם. בעולם שבו לא חסרים אויבים ליהודים, דבקות זו בפלגנות היא בגדר הפקרות.
+אי־יכולתם של היהודים להכיל את המתחים ביניהם היא טרגדיה חוזרת ונשנית, המוסיפה להכותנו גם כיום. גילוייה העכשוויים מתועדים בשלל ספרים חדשים, ובהם **יהודי נגד יהודי** מאת סמואל פרידמן, **יהודים אמיתיים** של נח עפרון, ו**מָה אֶעֱשֶׂה לָעָם הַזֶּה?** מאת מילטון וַיוֹרסט.²² עד היום, זו חולשתם הגדולה ביותר של היהודים. פעם אחר פעם מגלים היהודים כי אין הם מסוגלים לדבר בקול אחד. תכופות מוביל הדבר לידי כך שהיהודים הם האויבים הקשים ביותר של עצמם. בעולם שבו לא חסרים אויבים ליהודים, דבקות זו בפלגנות היא בגדר הפקרות.
 
 footnotes:
-²² Samuel Freedman, Jew versus Jew: The Struggle for the Soul of American Jewry,
+²² Samuel Freedman, Jew versus Jew: The Struggle for the Soul of American Jewry, New York: Simon and Schuster, 2007; Noah Efron, Real Jews: Secular Versus Ultra–Orthodox: The Struggle for Jewish Identity in Israel, New York: Basic Books, 2003; Milton Viorst, What Shall I Do with This People?: Jews and the Fractious Politics of Judaism, New York: Free Press, 2002.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 9; The Jewish Conversation 80
@@ -6111,10 +6111,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/1](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/1)
 
 
-הפילוסוף וולטר, שראה עצמו מגינה הגדול של החירות, פרסם בשנת 1756 כתב שטנה ארסי על היהודים. היהודים, לדבריו, לא תרמו דבר לתרבות העולמית. הם לא יצרו לא אומנות, לא מדע, לא פילוסופיה ולא הגות דתית מקורית. "בקיצור", סיכם, "לפנינו רק עם נבער וברברי שזה דורות מתאחדות אצלו תאוות בצע נקלית במיוחד ודעה קדומה נתעבת שבנתעבות".¹, New York: Oxford University Press, 1980, pp. 252–253.
+הפילוסוף וולטר, שראה עצמו מגינה הגדול של החירות, פרסם בשנת 1756 כתב שטנה ארסי על היהודים. היהודים, לדבריו, לא תרמו דבר לתרבות העולמית. הם לא יצרו לא אומנות, לא מדע, לא פילוסופיה ולא הגות דתית מקורית. "בקיצור", סיכם, "לפנינו רק עם נבער וברברי שזה דורות מתאחדות אצלו תאוות בצע נקלית במיוחד ודעה קדומה נתעבת שבנתעבות".¹
 
 footnotes:
-¹ ראו Paul R. Mendes–Flohr and Jehuda Reinharz (eds.), The Jew in the Modern World: A Documentary History
+¹ ראו Paul R. Mendes–Flohr and Jehuda Reinharz (eds.), The Jew in the Modern World: A Documentary History, New York: Oxford University Press, 1980, pp. 252–253.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 10; Torah and Wisdom; Judaism and the World 2
@@ -6130,10 +6130,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/3](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/3)
 
 
-היהודים הם חמישית האחוז מאוכלוסיית העולם, כלומר אחד מ־500 בני אדם בערך הוא יהודי, אך נכון לכתיבת שורות אלו העמידה אומה זו 39 אחוזים מזוכי פרס נובל בכלכלה, 26 אחוזים מהזוכים בפיזיקה, 28 אחוזים מהנובליסטים ברפואה, 12 אחוזים מחתני נובל לספרות, תשעה חתני פרס נובל לשלום, 47 אחוזים מאלופי העולם בשחמט, 42 אחוזים ממחברי חמישים הספרים המצוטטים ביותר במאה העשרים, ו־30 אחוזים ממאה הוגי הדעות המובילים במאה העשרים. זהו הישג שאין לו אח, כדי כך שעורכו לשעבר של ה**טיימס** הלונדוני, ויליאם ריס־מוג, כתב כי "אחת ממתנותיה של התרבות היהודית לנצרות היא שתרבות זו לימדה את הנוצרים לחשוב כיהודים", והוסיף: "אדם מודרני שלא למד לחשוב כאילו הוא יהודי, קשה לומר שלמד לחשוב בכלל".², London: Hamilton, 1974, p. 11.
+היהודים הם חמישית האחוז מאוכלוסיית העולם, כלומר אחד מ־500 בני אדם בערך הוא יהודי, אך נכון לכתיבת שורות אלו העמידה אומה זו 39 אחוזים מזוכי פרס נובל בכלכלה, 26 אחוזים מהזוכים בפיזיקה, 28 אחוזים מהנובליסטים ברפואה, 12 אחוזים מחתני נובל לספרות, תשעה חתני פרס נובל לשלום, 47 אחוזים מאלופי העולם בשחמט, 42 אחוזים ממחברי חמישים הספרים המצוטטים ביותר במאה העשרים, ו־30 אחוזים ממאה הוגי הדעות המובילים במאה העשרים. זהו הישג שאין לו אח, כדי כך שעורכו לשעבר של ה**טיימס** הלונדוני, ויליאם ריס־מוג, כתב כי "אחת ממתנותיה של התרבות היהודית לנצרות היא שתרבות זו לימדה את הנוצרים לחשוב כיהודים", והוסיף: "אדם מודרני שלא למד לחשוב כאילו הוא יהודי, קשה לומר שלמד לחשוב בכלל".²
 
 footnotes:
-² William Rees–Mogg, The Reigning Error: The Crisis of World Inflation
+² William Rees–Mogg, The Reigning Error: The Crisis of World Inflation, London: Hamilton, 1974, p. 11.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 10; Torah and Wisdom; Judaism and the World 4
@@ -6149,10 +6149,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/5](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/5)
 
 
-האינטלקטואלים היהודים בעידן האנטישמיות היו למעשה אנוסים חילונים. הם הסתירו את זהותם. בכמה מקרים — ויטגנשטיין ומרקס הם שוב דוגמאות טובות — הם אפילו שילמו על זהותם המוכחשת ריבית, באַמצם דעות שקשה להבחין בינן לבין אנטישמיות. במאמר בכתב עת אקדמי משנת 1919 כתב הכלכלן האמריקני תורסטן וֶבְּלֶן על איש הרוח היהודי כי הוא (או היא) השיג עצמאות אינטלקטואלית "רק במחיר אובדן מקומו הבטוח במערכת המוסכמות שהוא נולד לתוכה, בלי למצוא לו חלופה במערכת המוסכמות הגויית שאליה הוטל". הוא נעשה "עוכר השלווה האינטלקטואלית, אך זאת רק על ידי כך שנעשה משוטט אינטלקטואלי בשדות ההפקר, התר בלי הרף אחר מקום להניח בו את ראשו, אי שם מעבר לאופק".³ 34, 1 (March 1919), pp. 33–42. בדרך כלל היו אלה אנשים שנפשם מסוכסכת וקרועה, ובעבודה האינטלקטואלית הם קיוו ליישר את ההדורים שבתוכם.
+האינטלקטואלים היהודים בעידן האנטישמיות היו למעשה אנוסים חילונים. הם הסתירו את זהותם. בכמה מקרים — ויטגנשטיין ומרקס הם שוב דוגמאות טובות — הם אפילו שילמו על זהותם המוכחשת ריבית, באַמצם דעות שקשה להבחין בינן לבין אנטישמיות. במאמר בכתב עת אקדמי משנת 1919 כתב הכלכלן האמריקני תורסטן וֶבְּלֶן על איש הרוח היהודי כי הוא (או היא) השיג עצמאות אינטלקטואלית "רק במחיר אובדן מקומו הבטוח במערכת המוסכמות שהוא נולד לתוכה, בלי למצוא לו חלופה במערכת המוסכמות הגויית שאליה הוטל". הוא נעשה "עוכר השלווה האינטלקטואלית, אך זאת רק על ידי כך שנעשה משוטט אינטלקטואלי בשדות ההפקר, התר בלי הרף אחר מקום להניח בו את ראשו, אי שם מעבר לאופק".³ בדרך כלל היו אלה אנשים שנפשם מסוכסכת וקרועה, ובעבודה האינטלקטואלית הם קיוו ליישר את ההדורים שבתוכם.
 
 footnotes:
-³ Thorstein Veblen, “The Intellectual Pre–Eminence of Jews in Modern Europe”, Political Science Quarterly
+³ Thorstein Veblen, “The Intellectual Pre–Eminence of Jews in Modern Europe”, Political Science Quarterly 34, 1 (March 1919), pp. 33–42.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 10; Torah and Wisdom; Judaism and the World 6
@@ -6171,10 +6171,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/7](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/7)
 
 
-יש שני סוגים של אתיאיסטים.⁵y, Notre Dame, IN: University of Notre Dame Press, 1971. ישנם אלה שפשוט אינם מאמינים באלוהים. אבל יש גם אחרים אשר בלהט שכמוהו כלהט דתי מנסים ליצור עולם שאין בו דת כלל. בקרב הקבוצה השנייה יש לאורך הדורות מספר חסר פרופורציה של יהודים או יהודים לשעבר, שהבולטים בהם הם מרקס, פרויד ושפינוזה עצמו. הדת, ובראש ובראשונה דת אבותיהם, הסבה להם צער. לכן, עולם נסבל הוא עולם שאין בו דת. אין אלוהים — והם נביאיו.
+יש שני סוגים של אתיאיסטים.⁵ ישנם אלה שפשוט אינם מאמינים באלוהים. אבל יש גם אחרים אשר בלהט שכמוהו כלהט דתי מנסים ליצור עולם שאין בו דת כלל. בקרב הקבוצה השנייה יש לאורך הדורות מספר חסר פרופורציה של יהודים או יהודים לשעבר, שהבולטים בהם הם מרקס, פרויד ושפינוזה עצמו. הדת, ובראש ובראשונה דת אבותיהם, הסבה להם צער. לכן, עולם נסבל הוא עולם שאין בו דת. אין אלוהים — והם נביאיו.
 
 footnotes:
-⁵ ראו Alasdair MacIntyre, Against the Self־Images of the Age: Essays on Ideology and Philosoph
+⁵ ראו Alasdair MacIntyre, Against the Self־Images of the Age: Essays on Ideology and Philosophy, Notre Dame, IN: University of Notre Dame Press, 1971.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 10; Torah and Wisdom; Judaism and the World 8
@@ -6198,10 +6198,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/10](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/10)
 
 
-ציון דרך סמלי בהתכנסות זאת היה החלטתה של ישיבת וולוז'ין, בעשור האחרון של המאה התשע־עשרה, לסגור את שעריה ובלבד שלא להיענות לדרישה הממשלתית ללמד בה גם לימודי חול (אומנם, יש המערערים על תיאור זה של המאורעות).⁶ 2 (1990), pp. 200–276. היו שלושה חריגים גדולים, רבנים רבי־השפעה אשר במקומות שונים ובזמנים שונים הכריעו בזכות מעורבות ממשית בתרבות העולמית של זמנם: הרב שמשון רפאל הירש בגרמניה במאה התשע־עשרה, הרב אברהם יצחק הכהן קוק בארץ ישראל שלפני המדינה, והרב יוסף דב סולוביצ'יק בארצות הברית במאה העשרים. לכל אחד מהם היו תלמידים רבים שהלכו בדרכו, אך האיזונים העדינים שהם יצרו נטו להתערער ולהתפצל אחרי מותם.
+ציון דרך סמלי בהתכנסות זאת היה החלטתה של ישיבת וולוז'ין, בעשור האחרון של המאה התשע־עשרה, לסגור את שעריה ובלבד שלא להיענות לדרישה הממשלתית ללמד בה גם לימודי חול (אומנם, יש המערערים על תיאור זה של המאורעות).⁶ היו שלושה חריגים גדולים, רבנים רבי־השפעה אשר במקומות שונים ובזמנים שונים הכריעו בזכות מעורבות ממשית בתרבות העולמית של זמנם: הרב שמשון רפאל הירש בגרמניה במאה התשע־עשרה, הרב אברהם יצחק הכהן קוק בארץ ישראל שלפני המדינה, והרב יוסף דב סולוביצ'יק בארצות הברית במאה העשרים. לכל אחד מהם היו תלמידים רבים שהלכו בדרכו, אך האיזונים העדינים שהם יצרו נטו להתערער ולהתפצל אחרי מותם.
 
 footnotes:
-⁶ J. J. Schachter, “Haskalah, Secular Studies and the Close of the Yeshiva in Volozhin in 1892”, The Torah u–Madda Journal
+⁶ J. J. Schachter, “Haskalah, Secular Studies and the Close of the Yeshiva in Volozhin in 1892”, The Torah u–Madda Journal 2 (1990), pp. 200–276.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 10; Torah and Wisdom; Judaism and the World 11
@@ -6225,10 +6225,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/13](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/13)
 
 
-בשנות השלושים פרסם ההיסטוריון היהודי בצלאל (ססיל) רוֹת ספר ושמו **התרומה היהודית לציוויליזציה**.⁷, London: Macmillan, 1938. כפי שרות עצמו העיד, הספר עסק יותר בתרומתם של היהודים מאשר בתרומתה של היהדות. מכמה בחינות, לא היה מנוס מכך. אין מדע יהודי, מתמטיקה יהודית או כימיה יהודית. אבל במדעי הרוח ובאומנות, בפילוסופיה ובספרות, ואפילו במדעי החברה, אפשר לדבר על נקודת מבט יהודית, ויש בה בשורה לא רק ליהודים אלא לעולם כולו.
+בשנות השלושים פרסם ההיסטוריון היהודי בצלאל (ססיל) רוֹת ספר ושמו **התרומה היהודית לציוויליזציה**.⁷ כפי שרות עצמו העיד, הספר עסק יותר בתרומתם של היהודים מאשר בתרומתה של היהדות. מכמה בחינות, לא היה מנוס מכך. אין מדע יהודי, מתמטיקה יהודית או כימיה יהודית. אבל במדעי הרוח ובאומנות, בפילוסופיה ובספרות, ואפילו במדעי החברה, אפשר לדבר על נקודת מבט יהודית, ויש בה בשורה לא רק ליהודים אלא לעולם כולו.
 
 footnotes:
-⁷ Cecil Roth, The Jewish Contribution to Civilization
+⁷ Cecil Roth, The Jewish Contribution to Civilization, London: Macmillan, 1938.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 10; Torah and Wisdom; Judaism and the World 14
@@ -6456,11 +6456,11 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/40](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/10%3B%20Torah%20and%20Wisdom%3B%20Judaism%20and%20the%20World/r/40)
 
 
-כולנו יכולים לפגוש את אלוהים, יהודים ושאינם יהודים כאחד. "אלוהים" הוא חלק מהשפה המשותפת שהייתה נחלת משפחת אברהם ויתר משפחות זמנה. אך יש לאל ממד נוסף, אחר לגמרי. גיבורי המקרא אינם פוגשים את האל רק כָּ"אוֹן שֶׁדֶּרֶךְ פְּתִיל יָרוֹק מַצְמִיחַ אֶת הַפֶּרַח", כמאמר המשורר דילן תומס,¹¹ או כַּ"כוח שאֵינוֹ אָנוּ, היוצר את היושר", במילותיו של מתיו ארנולד.¹² London: Smith, Elder, 1891, p. xxvii. הם פוגשים אותו כנוכחות אישית, כמי ששומע את שוועתנו, זוכר את מעשינו, קורא אלינו ומאזין כשאנו קוראים אליו. זהו ה', אל ההתגלות והפרטיקולריות, אלוהי הכוהנים המזמין את עם ישראל להיות לגוי קדוש, אלוהי הנביאים המטיל על עם זה את מלאכת עשיית הצדק והמשפט, החסד והרחמים.
+כולנו יכולים לפגוש את אלוהים, יהודים ושאינם יהודים כאחד. "אלוהים" הוא חלק מהשפה המשותפת שהייתה נחלת משפחת אברהם ויתר משפחות זמנה. אך יש לאל ממד נוסף, אחר לגמרי. גיבורי המקרא אינם פוגשים את האל רק כָּ"אוֹן שֶׁדֶּרֶךְ פְּתִיל יָרוֹק מַצְמִיחַ אֶת הַפֶּרַח", כמאמר המשורר דילן תומס,¹¹ או כַּ"כוח שאֵינוֹ אָנוּ, היוצר את היושר", במילותיו של מתיו ארנולד.¹² הם פוגשים אותו כנוכחות אישית, כמי ששומע את שוועתנו, זוכר את מעשינו, קורא אלינו ומאזין כשאנו קוראים אליו. זהו ה', אל ההתגלות והפרטיקולריות, אלוהי הכוהנים המזמין את עם ישראל להיות לגוי קדוש, אלוהי הנביאים המטיל על עם זה את מלאכת עשיית הצדק והמשפט, החסד והרחמים.
 
 footnotes:
 ¹¹ בשיר שזו כותרתו וגם תחילתו. במקור: “The force that through the green fuse drives the flower”.
-¹² Matthew Arnold, God and the Bible,
+¹² Matthew Arnold, God and the Bible, London: Smith, Elder, 1891, p. xxvii.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 10; Torah and Wisdom; Judaism and the World 41
@@ -6901,10 +6901,10 @@ footnotes:
 
 
 מרתק לראות כיצד תרגמו ביטוי זה מתרגמי המקרא הנוצרים. בתרגום המלך ג'יימס שיעורו של הביטוי הוא "אני מה שאני". תרגומים מן התקופה האחרונה חוזרים על אותו רעיון. הינה כמה דוגמאות:
-I am who I am; I am what I am; I am – that is who I am. כל אלו תרגומים שגויים — והשגיאה ימיה כקדם. ביוונית תורגם "אהיה אשר אהיה" במילים ego eimi ho on, ובלטינית ego sum qui sum; מילולית, בקירוב, "הינני מי שהינו". אוגוסטינוס כותב ב**וידויים** שלו: "כיוון שהוא הינו, כלומר, אלוהים הווה את עצמו, במובן המוחלט והמלא". מאות שנים אחריו הסביר תומס מאקווינס כי פירוש הדבר הוא שאלוהים הינו "הוויה אמיתית, שהינה נצחית, בלתי משתנה, פשוטה, מספיקה לעצמה, והסיבה והעיקרון של כל נברא". וכך ממשיך הדבר בפילוסופיה הגרמנית. אלוהים היה ל"אוניברסלי הממשי" של הגל, ל"אני הטרנסצנדנטלי" של שלינג, ל"אלוהים־הוא־היות" של גילסון ול"אונטו־תיאולוגיה" של היידגר.¹, Bloomington: Indiana University Press, 2001, pp. 20–38.
+I am who I am; I am what I am; I am – that is who I am. כל אלו תרגומים שגויים — והשגיאה ימיה כקדם. ביוונית תורגם "אהיה אשר אהיה" במילים ego eimi ho on, ובלטינית ego sum qui sum; מילולית, בקירוב, "הינני מי שהינו". אוגוסטינוס כותב ב**וידויים** שלו: "כיוון שהוא הינו, כלומר, אלוהים הווה את עצמו, במובן המוחלט והמלא". מאות שנים אחריו הסביר תומס מאקווינס כי פירוש הדבר הוא שאלוהים הינו "הוויה אמיתית, שהינה נצחית, בלתי משתנה, פשוטה, מספיקה לעצמה, והסיבה והעיקרון של כל נברא". וכך ממשיך הדבר בפילוסופיה הגרמנית. אלוהים היה ל"אוניברסלי הממשי" של הגל, ל"אני הטרנסצנדנטלי" של שלינג, ל"אלוהים־הוא־היות" של גילסון ול"אונטו־תיאולוגיה" של היידגר.¹
 
 footnotes:
-¹ ראו Richard Kearney, The God Who May Be: A Hermeneutics of Religion
+¹ ראו Richard Kearney, The God Who May Be: A Hermeneutics of Religion, Bloomington: Indiana University Press, 2001, pp. 20–38.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 11; Future Tense; The Voice of Hope in the Conversation of Humankind 6
@@ -6969,10 +6969,10 @@ footnotes:
 
 
 **הולדת ההיסטוריה**
-החוליה השנייה היא תחושת הזמן היהודית. שורה מרשימה ורבגונית של מלומדים — היסטוריונים כגון ג'ון הרברט פּלאם ויוסף חיים ירושלמי, הפילוסוף ארנסט קסירר, חוקר הספרות אהרן (הרולד) הראל־פיש וההיסטוריון הפופולרי תומס קאהיל — כולם הצביעו על כך שבתנ"ך נולד מושג זמן חדש.², London: Macmillan, 1969; Ernst Cassirer, *The Philosophy of Symbolic Forms*, trans. Ralph Manheim, New Haven: Yale University Press, 1953–1996.
+החוליה השנייה היא תחושת הזמן היהודית. שורה מרשימה ורבגונית של מלומדים — היסטוריונים כגון ג'ון הרברט פּלאם ויוסף חיים ירושלמי, הפילוסוף ארנסט קסירר, חוקר הספרות אהרן (הרולד) הראל־פיש וההיסטוריון הפופולרי תומס קאהיל — כולם הצביעו על כך שבתנ"ך נולד מושג זמן חדש.²
 
 footnotes:
-² יוסף חיים ירושלמי, זכור: היסטוריה יהודית וזיכרון יהודי, מאנגלית: שמואל שביב, תל אביב: עם עובד, תשמ"ח; אהרן הראל פיש, עתיד זכוּר: על ספרות מיתוס והיסטוריה, מאנגלית: סמדר מילוא, ירושלים: מוסד ביאליק, תשנ"ו; תומס קהיל, מתת היהודים: כיצד שינה שבט נודדים מדברי את דפוסי החשיבה והרגש של האדם המערבי, מאנגלית: אריה אוריאל, אור יהודה: כנרת, 1999; J. H. Plumb, The Death of the Past
+² יוסף חיים ירושלמי, זכור: היסטוריה יהודית וזיכרון יהודי, מאנגלית: שמואל שביב, תל אביב: עם עובד, תשמ"ח; אהרן הראל פיש, עתיד זכוּר: על ספרות מיתוס והיסטוריה, מאנגלית: סמדר מילוא, ירושלים: מוסד ביאליק, תשנ"ו; תומס קהיל, מתת היהודים: כיצד שינה שבט נודדים מדברי את דפוסי החשיבה והרגש של האדם המערבי, מאנגלית: אריה אוריאל, אור יהודה: כנרת, 1999; J. H. Plumb, The Death of the Past, London: Macmillan, 1969; Ernst Cassirer, The Philosophy of Symbolic Forms, trans. Ralph Manheim, New Haven: Yale University Press, 1953–1996.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 11; Future Tense; The Voice of Hope in the Conversation of Humankind 14
@@ -6980,10 +6980,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/11%3B%20Future%20Tense%3B%20The%20Voice%20of%20Hope%20in%20the%20Conversation%20of%20Humankind/r/14](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/11%3B%20Future%20Tense%3B%20The%20Voice%20of%20Hope%20in%20the%20Conversation%20of%20Humankind/r/14)
 
 
-היסטוריון הרעיונות אֶריק פוֹגֶלין כינה את ישראל הקדומה "מין חדש של חברה", כי בניגוד לכל הציוויליזציות הקדומות היא "נעה על גבי הזירה ההיסטורית".³, *Volume 1, Israel and Revelation*, Baton Rouge: Louisiana State University Press, 1956, p. 113. האנתרופולוג מירצ'ה אליאדה כתב כי "העברים היו הראשונים שגילו את המשמעות של ההיסטוריה כהתגלות של האלוהים".⁴ זה היה מאורע משנה־עולם.
+היסטוריון הרעיונות אֶריק פוֹגֶלין כינה את ישראל הקדומה "מין חדש של חברה", כי בניגוד לכל הציוויליזציות הקדומות היא "נעה על גבי הזירה ההיסטורית".³ האנתרופולוג מירצ'ה אליאדה כתב כי "העברים היו הראשונים שגילו את המשמעות של ההיסטוריה כהתגלות של האלוהים".⁴ זה היה מאורע משנה־עולם.
 
 footnotes:
-³ Eric Voegelin, Order and History
+³ Eric Voegelin, Order and History, Volume 1, Israel and Revelation, Baton Rouge: Louisiana State University Press, 1956, p. 113.
 ⁴ מירצ'ה אליאדה, המיתוס של השיבה הנצחית: ארכיטיפים וחזרה, מצרפתית: יותם ראובני, ירושלים: כרמל, תש"ס, עמ' 93.
 
 
@@ -7035,10 +7035,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/11%3B%20Future%20Tense%3B%20The%20Voice%20of%20Hope%20in%20the%20Conversation%20of%20Humankind/r/20](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/11%3B%20Future%20Tense%3B%20The%20Voice%20of%20Hope%20in%20the%20Conversation%20of%20Humankind/r/20)
 
 
-הרעיון שבתוך ההיסטוריה האנושית מתקיים תהליך המעצב את עתידו של האדם, ומוביל אותו אל מצבים השונים תכלית שוני מעברו, נולד כנראה בקרב היהודים... ייחודיות הרעיון הזה טמונה ברעיון ההתפתחות. העבר לא היה עוד סטטי, מאגר גרידא של מידע, דוגמאות ואירועים, אלא סיפור דינמי הממשיך להתרחש.⁶, pp. 56–57*.*
+הרעיון שבתוך ההיסטוריה האנושית מתקיים תהליך המעצב את עתידו של האדם, ומוביל אותו אל מצבים השונים תכלית שוני מעברו, נולד כנראה בקרב היהודים... ייחודיות הרעיון הזה טמונה ברעיון ההתפתחות. העבר לא היה עוד סטטי, מאגר גרידא של מידע, דוגמאות ואירועים, אלא סיפור דינמי הממשיך להתרחש.⁶
 
 footnotes:
-⁶ Plumb, The Death of the Past
+⁶ Plumb, The Death of the Past, pp. 56–57.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 11; Future Tense; The Voice of Hope in the Conversation of Humankind 21
@@ -7063,11 +7063,11 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/11%3B%20Future%20Tense%3B%20The%20Voice%20of%20Hope%20in%20the%20Conversation%20of%20Humankind/r/23](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/11%3B%20Future%20Tense%3B%20The%20Voice%20of%20Hope%20in%20the%20Conversation%20of%20Humankind/r/23)
 
 
-אך יש במקרא היבט אחד שלא זכה לתשומת הלב הראויה לו. יש סוגים רבים של סיפורים. כריסטופר בוּקר זיהה שבע עלילות יסוד: התגברות על המפלצת, מעוני לעושר, מסע החיפוש, מסע ושיבה, קומדיה, טרגדיה ולידה מחדש.⁷, London: Continuum, 2004. ישנן סוגות רבות: אפיקה, ליריקה, רומנסה, סאטירה וכן הלאה. אבל כל טיפוסי העלילה וכל סוגות הסיפור נדרשים לדבר חיוני אחד, העושה אותם לסיפורים; חוקר הספרות פרנק קֶרמוֹד קרא לו "תחושת סיום".⁸, Oxford: Oxford University Press, 2000. סיפור זקוק לסיגוּר. האוהבים שהופרדו שבים להתאחד, או האוהבים המאוחדים נפרדו. הגיבור מנצח, או הגיבור מת. המכשפה המרשעת מוצאת את מותה, או סר חינה של הדמות האצילית. סוגות שונות מבקשות סוגים שונים של סוף, אבל בלי סיום אין סיגור, אין פתרון, אין מסגרת, אין סיפור.
+אך יש במקרא היבט אחד שלא זכה לתשומת הלב הראויה לו. יש סוגים רבים של סיפורים. כריסטופר בוּקר זיהה שבע עלילות יסוד: התגברות על המפלצת, מעוני לעושר, מסע החיפוש, מסע ושיבה, קומדיה, טרגדיה ולידה מחדש.⁷ ישנן סוגות רבות: אפיקה, ליריקה, רומנסה, סאטירה וכן הלאה. אבל כל טיפוסי העלילה וכל סוגות הסיפור נדרשים לדבר חיוני אחד, העושה אותם לסיפורים; חוקר הספרות פרנק קֶרמוֹד קרא לו "תחושת סיום".⁸ סיפור זקוק לסיגוּר. האוהבים שהופרדו שבים להתאחד, או האוהבים המאוחדים נפרדו. הגיבור מנצח, או הגיבור מת. המכשפה המרשעת מוצאת את מותה, או סר חינה של הדמות האצילית. סוגות שונות מבקשות סוגים שונים של סוף, אבל בלי סיום אין סיגור, אין פתרון, אין מסגרת, אין סיפור.
 
 footnotes:
-⁷ Christopher Booker, The Seven Basic Plots: Why We Tell Stories
-⁸ Frank Kermode, The Sense of an Ending: Studies in the Theory of Fiction
+⁷ Christopher Booker, The Seven Basic Plots: Why We Tell Stories, London: Continuum, 2004.
+⁸ Frank Kermode, The Sense of an Ending: Studies in the Theory of Fiction, Oxford: Oxford University Press, 2000.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 11; Future Tense; The Voice of Hope in the Conversation of Humankind 24
@@ -7075,10 +7075,10 @@ footnotes:
 [https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/11%3B%20Future%20Tense%3B%20The%20Voice%20of%20Hope%20in%20the%20Conversation%20of%20Humankind/r/24](https://torahapp.org/share/book/Future%20Tense%3B%20A%20Vision%20for%20Jews%20and%20Judaism%20in%20the%20Global%20Culture/s/11%3B%20Future%20Tense%3B%20The%20Voice%20of%20Hope%20in%20the%20Conversation%20of%20Humankind/r/24)
 
 
-חשבו עכשיו על הסיפור המקראי. דייוויד קליינס, בספרו **הנושא של חמשת חומשי תורה**, אומר שנושא התורה כסיפור הוא הבטחת הארץ.⁹, Sheffield: University of Sheffield, 1978. הסיפור מתחיל בקריאת ה' לאברהם לעזוב את ביתו וללכת "אֶל הָאָרֶץ אֲשֶׁר אַרְאֶךָּ". שבע פעמים מבטיח ה' לאברהם את הארץ. הוא שב ומבטיח אותה גם ליצחק, ואז ליעקב. המשכו של הסיפור נראה ברור. הסוף, שההתחלה מבשרת עליו, יהיה ירושת הארץ. היא תהיה לביתם של צאצאי אברהם. זהו סיפור על מסע שיש לו יעד, על הבטחה אלוהית ומימושה. אברהם עוזב בית אחד כדי למצוא בית אחר. הסיפור מתחיל ביציאה וייגמר בהגעה.
+חשבו עכשיו על הסיפור המקראי. דייוויד קליינס, בספרו **הנושא של חמשת חומשי תורה**, אומר שנושא התורה כסיפור הוא הבטחת הארץ.⁹ הסיפור מתחיל בקריאת ה' לאברהם לעזוב את ביתו וללכת "אֶל הָאָרֶץ אֲשֶׁר אַרְאֶךָּ". שבע פעמים מבטיח ה' לאברהם את הארץ. הוא שב ומבטיח אותה גם ליצחק, ואז ליעקב. המשכו של הסיפור נראה ברור. הסוף, שההתחלה מבשרת עליו, יהיה ירושת הארץ. היא תהיה לביתם של צאצאי אברהם. זהו סיפור על מסע שיש לו יעד, על הבטחה אלוהית ומימושה. אברהם עוזב בית אחד כדי למצוא בית אחר. הסיפור מתחיל ביציאה וייגמר בהגעה.
 
 footnotes:
-⁹ David J. A. Clines, The Theme of the Pentateuch
+⁹ David J. A. Clines, The Theme of the Pentateuch, Sheffield: University of Sheffield, 1978.
 
 
 ###### Future Tense; A Vision for Jews and Judaism in the Global Culture, 11; Future Tense; The Voice of Hope in the Conversation of Humankind 25

@@ -49,14 +49,14 @@ footnotes:
 הגוסס הרי הוא כחי לכל דבר לעולם (זקוק) [זוקק] ליבום ופוטר מן היבום ומאכיל בתרומה ופוסל בתרומה ונוחל ומנחיל פרש ממנו אבר כאבר מן החי בשר כבשר מן החי וזורקין על ידו דם חטאתו ודם אשמו עד שימות:
 
 
-A dying man¹, the term applied when the rattle in the throat indicates that a person is at the point of death. is regarded as a living entity in respect of all matters in the world: he holds [his brother’s wife] tied to the leviratical marriage,² he frees [his mother] from the obligation of a leviratical marriage³ and enables her to eat *terumah*,⁴, she may continue to eat *terumah* so long as he remains at the point of death. and he [may also] disqualify her from eating *terumah;*⁵ married to a lay-Israelite, she may not eat of the *terumah* belonging to her father which, on the death of her husband, she is permitted to eat when she returns to his home (cf. Lev. 22, 12f). The reason is that, since her son is regarded as living, it would be contrary to the stipulation in Lev. *and have no child*. he inherits and transmits;⁶ if one of his limbs is severed, it is regarded as a limb cut off from the living;⁷ if [part of his] flesh [is severed], it is regarded as flesh cut off from the living;⁸ and the blood of his sin-offering and guilt-offering is sprinkled for him until the time he dies.⁹
+A dying man¹ is regarded as a living entity in respect of all matters in the world: he holds [his brother’s wife] tied to the leviratical marriage,² he frees [his mother] from the obligation of a leviratical marriage³ and enables her to eat *terumah*,⁴ and he [may also] disqualify her from eating *terumah;*⁵ he inherits and transmits;⁶ if one of his limbs is severed, it is regarded as a limb cut off from the living;⁷ if [part of his] flesh [is severed], it is regarded as flesh cut off from the living;⁸ and the blood of his sin-offering and guilt-offering is sprinkled for him until the time he dies.⁹
 
 footnotes:
-¹ Heb. gosēs
+¹ Heb. gosēs, the term applied when the rattle in the throat indicates that a person is at the point of death.
 ² Cf. Deut. 25, 5ff. Should the brother die while he himself is dying, the former’s widow is precluded from marrying until she is released by the latter from his obligation to wed her (cf. Ohol. I, 6, Sonc. ed., pp. 151f).
 ³ If his father died and left no other children, his mother is free to remarry because the dying man is regarded as living. Even a child who survives one day frees his mother from the levirate. Cf. Nid. 43b (Sonc. ed., p. 303).
-⁴ If his mother is the daughter of a lay-Israelite married to a kohen
-⁵ If she is the daughter of a kohen
+⁴ If his mother is the daughter of a lay-Israelite married to a kohen, she may continue to eat terumah so long as he remains at the point of death.
+⁵ If she is the daughter of a kohen married to a lay-Israelite, she may not eat of the terumah belonging to her father which, on the death of her husband, she is permitted to eat when she returns to his home (cf. Lev. 22, 12f). The reason is that, since her son is regarded as living, it would be contrary to the stipulation in Lev. and have no child.
 ⁶ i.e. an estate. On inheritance and transmission, cf. B.B. 108a (Sonc. ed., p. 448).
 ⁷ There is a legal difference if it is a limb severed from a living or dead body. If it was from a dead body, a piece of flesh from it, even the size of an olive, communicates defilement; but if from a living body it does not. Therefore, if one of the dying man’s limbs is severed, flesh from it does not defile because he is considered a living being.
 ⁸ Flesh not necessarily from a severed limb.
@@ -71,12 +71,12 @@ footnotes:
 אין קושרין את לחייו ואין פוקקין את נקביו ואין נותנין כלי של מתכות ודבר שהוא מיקר על טיבורו עד שעה שימות שנאמר (קהלת י״ב:ו׳) עד אשר לא ירתק חבל הכסף:
 
 
-We do not tie up his cheek-bones,¹⁰ or stop up his apertures,¹¹ or place a metal vessel or anything which chills on his navel;¹² reads ‘on his stomach’, that it should not swell. as it is stated, *Before the silver cord is snapped asunder and the golden bowl is shattered, and the pitcher is broken at the fountain.*¹³
+We do not tie up his cheek-bones,¹⁰ or stop up his apertures,¹¹ or place a metal vessel or anything which chills on his navel;¹² as it is stated, *Before the silver cord is snapped asunder and the golden bowl is shattered, and the pitcher is broken at the fountain.*¹³
 
 footnotes:
 ¹⁰ To prevent the jaw from dropping; cf. Shab. 151a (Sonc. ed., p. 771).
 ¹¹ To prevent air from entering.
-¹² Shab. loc. cit.
+¹² Shab. loc. cit. reads ‘on his stomach’, that it should not swell.
 ¹³ Eccl. 12, 6. None of these acts may be done because they hasten death.
 
 
@@ -103,11 +103,11 @@ footnotes:
 אין (מעמידין) [מעמצין] את עיני הגוסס הנוגע בו ומזיזו הרי זה שופך דמים שהיה רבי מאיר אומר משל לנר שהוא מטפטף כיון שנגע בו אדם מכבהו כך כל המעמץ את עיני הגוסס מעלין עליו כאילו הוא נוטל נשמתו:
 
 
-We may not close the eyes¹⁶ (Sonc. ed., p. 772). Closing the eyes of a corpse is a very ancient practice. According to Ibn Ezra the custom is alluded to in Gen. 46, 4, *and Joseph shall put his hand upon thine eyes* (cf. his commentary *ad loc*.). The custom was current among the ancient Greeks and Romans and is practised by the Egyptians [cf. Seyffert, *Dictionary of Classical Antiquities*, p. 101b, and Lane, *Manners and Customs of the Modern Egyptians*, ch. XXVIII]. A man, at the moment of death, was believed to behold the Divine Presence (cf. Job 19, 27) and therefore it was unfitting that after that vision his eyes should look at anything mundane. Cf. A. Bender in *Jewish Quarterly Review*, VII (1895), pp. 102f. of a dying man. Whoever touches and moves him is a murderer. For R. Meir used to say: He can be compared to a lamp which is dripping;¹⁷ reads ‘a lamp that is going out’. should a man touch it he extinguishes it. Similarly whoever closes the eyes of a dying man is considered as if he had taken his life.
+We may not close the eyes¹⁶ of a dying man. Whoever touches and moves him is a murderer. For R. Meir used to say: He can be compared to a lamp which is dripping;¹⁷ should a man touch it he extinguishes it. Similarly whoever closes the eyes of a dying man is considered as if he had taken his life.
 
 footnotes:
-¹⁶ Shab. loc. cit.
-¹⁷ Shab. loc cit.
+¹⁶ Shab. loc. cit. (Sonc. ed., p. 772). Closing the eyes of a corpse is a very ancient practice. According to Ibn Ezra the custom is alluded to in Gen. 46, 4, and Joseph shall put his hand upon thine eyes (cf. his commentary ad loc.). The custom was current among the ancient Greeks and Romans and is practised by the Egyptians [cf. Seyffert, Dictionary of Classical Antiquities, p. 101b, and Lane, Manners and Customs of the Modern Egyptians, ch. XXVIII]. A man, at the moment of death, was believed to behold the Divine Presence (cf. Job 19, 27) and therefore it was unfitting that after that vision his eyes should look at anything mundane. Cf. A. Bender in Jewish Quarterly Review, VII (1895), pp. 102f.
+¹⁷ Shab. loc cit. reads ‘a lamp that is going out’.
 
 
 ###### Tractate Semachot 1:5
@@ -118,10 +118,10 @@ footnotes:
 אין קורעין ואין חולצין ולא מספידין ואין מכניסין ארון עמו בבית עד שעה שימות:
 
 
-We do not rend the garments or bare the shoulder,¹⁸ in the usual sense of ‘removing the shoes’. or deliver a memorial address, or bring the coffin into the house until he dies.¹⁹
+We do not rend the garments or bare the shoulder,¹⁸ or deliver a memorial address, or bring the coffin into the house until he dies.¹⁹
 
 footnotes:
-¹⁸ Cf. Rashi to M.Ḳ. 22b (Sonc. ed., p. 140). R. Meir of Rothenberg explains the word ḥoleẓin
+¹⁸ Cf. Rashi to M.Ḳ. 22b (Sonc. ed., p. 140). R. Meir of Rothenberg explains the word ḥoleẓin in the usual sense of ‘removing the shoes’.
 ¹⁹ These things should be avoided so as not to frighten the dying person.
 
 
@@ -133,10 +133,10 @@ footnotes:
 אין משמעין עליו ואין משננין עליו את מעשיו רבי יהודה אומר אם חכם הוא משננין [עליו] את מעשיו:
 
 
-We do not summon the people²⁰ (cf. Sanh. 47a, Sonc. ed., p. 311), ‘We do not summon the people of the townships’. or recount his good deeds. R. Judah said: If he is a scholar we recount his good deeds.²¹
+We do not summon the people²⁰ or recount his good deeds. R. Judah said: If he is a scholar we recount his good deeds.²¹
 
 footnotes:
-²⁰ Cf. 1 Sam. 15, 4, XXIII, 8 for this usage of the Heb. verb. Brüll adds the word ‘ayaroth
+²⁰ Cf. 1 Sam. 15, 4, XXIII, 8 for this usage of the Heb. verb. Brüll adds the word ‘ayaroth (cf. Sanh. 47a, Sonc. ed., p. 311), ‘We do not summon the people of the townships’.
 ²¹ Because he is accustomed to have his praises sung and it would not distress him in the circumstances.
 
 
@@ -149,13 +149,13 @@ footnotes:
 
 
 ²² In the town people do not greet each other.²³ This applies only in a village,²⁴ but in a large city it is permissible.
-We do not carry out the mourning rites for one who came out [at birth] by pieces or with feet foremost, or for one born prematurely²⁵, a child who dies within thirty days of birth. at eight months²⁶ alive or at nine months dead.
+We do not carry out the mourning rites for one who came out [at birth] by pieces or with feet foremost, or for one born prematurely²⁵ at eight months²⁶ alive or at nine months dead.
 
 footnotes:
 ²² This Rule is not connected with the preceding, but speaks of a case where there is a dead person in the town.
 ²³ Because all must share in the mourning, and greeting is not permitted to a mourner.
 ²⁴ Where all learn quickly of the death.
-²⁵ Heb. nefel
+²⁵ Heb. nefel, a child who dies within thirty days of birth.
 ²⁶ And cannot therefore survive.
 
 
@@ -223,10 +223,10 @@ He also permitted Ṭabi to put on the *tefillin*. They said to him, ‘Master, 
 אין קורין לעבדים ולשפחות אבא פלוני ואימא פלונית של בית רבן גמליאל היו קורין לאבא טבי ולאימא טביתא:
 
 
-We do not call male and female slaves ‘Father So-and-so, Mother So-and-so’. Those of the house of Rabban Gamaliel, however, were called ‘Father Ṭabi’ and ‘Mother Ṭabitha’.³⁵ [The female slave Ṭabitha is mentioned in j.Nid. I, 4, 49b.]
+We do not call male and female slaves ‘Father So-and-so, Mother So-and-so’. Those of the house of Rabban Gamaliel, however, were called ‘Father Ṭabi’ and ‘Mother Ṭabitha’.³⁵
 
 footnotes:
-³⁵ Quoted from Ber. loc. cit.
+³⁵ Quoted from Ber. loc. cit. [The female slave Ṭabitha is mentioned in j.Nid. I, 4, 49b.]
 
 
 ###### Tractate Semachot 1:13
@@ -255,15 +255,15 @@ footnotes:
 המאבד עצמו לדעת אין מתעסקין עמו בכל דבר רבי ישמעאל אומר קורין עליו הוי נטלה הוי נטלה א"ל ר"ע הנח לו בסתמו אל תכבדהו ואל תקללהו אין קורעין עליו ואין חולצין עליו ולא מספידין עליו אבל עומדין עליו בשורה ואומרין עליו ברכת אבלים מפני שהוא כבוד חיים כללו של דבר כל שהוא כבוד של חיים מתעסקין בו כל שאין כבוד של חיים אין הרבים מתעסקין עמו לכל דבר:
 
 
-We do not occupy ourselves in any respect with the funeral rites of one who committed suicide wilfully. R. Ishmael said: We exclaim over him, ‘Alas for a lost¹, ‘[a life] carried away’. H reads *nishlah* with a similar meaning (cf. *God takth away* [*yeshel*] *his soul*, Job 27, 8). GRA emends to *nithlah*, ‘hanged’. [life!] Alas for a [lost] life!’ R. ‘Aḳiba said to him, ‘Leave him unmourned; speak neither well nor ill of him’.²
-We do not rend garments for him,³ Y.D., §345, near relatives do not rend their garments. bare the shoulder, or deliver a memorial address over him. We do, however, stand in a row⁴ for him and recite the benediction of mourners⁵, p. 119. for him, from respect of the living [relatives]. The general rule is: With anything that makes for respect of the living we occupy ourselves, but with anything that does not make for the respect of the living, the public do not in any way occupy themselves.
+We do not occupy ourselves in any respect with the funeral rites of one who committed suicide wilfully. R. Ishmael said: We exclaim over him, ‘Alas for a lost¹ [life!] Alas for a [lost] life!’ R. ‘Aḳiba said to him, ‘Leave him unmourned; speak neither well nor ill of him’.²
+We do not rend garments for him,³ bare the shoulder, or deliver a memorial address over him. We do, however, stand in a row⁴ for him and recite the benediction of mourners⁵ for him, from respect of the living [relatives]. The general rule is: With anything that makes for respect of the living we occupy ourselves, but with anything that does not make for the respect of the living, the public do not in any way occupy themselves.
 
 footnotes:
-¹ Heb. niṭṭelah
+¹ Heb. niṭṭelah, ‘[a life] carried away’. H reads nishlah with a similar meaning (cf. God takth away [yeshel] his soul, Job 27, 8). GRA emends to nithlah, ‘hanged’.
 ² lit. ‘do not bless him and do not curse him’.
-³ According to the Ṭur
+³ According to the Ṭur Y.D., §345, near relatives do not rend their garments.
 ⁴ At the cemetery after the funeral those present divide themselves into two rows and the mourners pass between them to receive condolences.
-⁵ The condolence ended with the words, ‘Blessed be He Who comforteth the mourners’ (Keth. 8b, Sonc. ed., p. 40). Hence the term ‘benediction of mourners’; cf. J. Rabbinowitz, Mishnah Megillah
+⁵ The condolence ended with the words, ‘Blessed be He Who comforteth the mourners’ (Keth. 8b, Sonc. ed., p. 40). Hence the term ‘benediction of mourners’; cf. J. Rabbinowitz, Mishnah Megillah, p. 119.
 
 
 ###### Tractate Semachot 2:2
@@ -331,11 +331,11 @@ footnotes:
 
 
 Hence the Sages ruled: A man should not point at the ear of a child, but either punish him immediately or keep silent and say nothing to him.
-R. Simeon b. Eleazar said:¹² With human nature,¹³, which means human instinct; cf. Lazarus, *Ethics of Judaism*, II, pp. 106f. a child and a woman, the left hand should repulse them but the right hand bring them back.¹⁴
+R. Simeon b. Eleazar said:¹² With human nature,¹³ a child and a woman, the left hand should repulse them but the right hand bring them back.¹⁴
 
 footnotes:
 ¹² Sanh. 107b (Sonc. ed., p. 736), Soṭah 47a (Sonc. ed., p. 246).
-¹³ Heb. Yeẓer
+¹³ Heb. Yeẓer, which means human instinct; cf. Lazarus, Ethics of Judaism, II, pp. 106f.
 ¹⁴ One should not be too severe with them, not suppressing their desires but disciplining them.
 
 
@@ -376,13 +376,13 @@ footnotes:
 אין מברין עליהם שנא׳ (ויקרא יט) לא תאכלו על הדם ב"ד שהרג לא היה טועם כל אותו היום ומניחין אותן לדבר עם אחיהם ועם קרוביהם ובשביל שלא להשהות ומשקין אותן יין ולבונה כדי שלא יצטערו ומלמדין אותן להתוודות שכל המתודה יש לו חלק לעולם הבא שכן מצינו בעכן שאמר לו יהושע (יהושע ז) בני שים נא כבוד לה׳ (אלהיך) [אלהי ישראל] ותן לו תודה והגד נא לי מה עשית אל תכחד ממני ויען עכן את יהושע ויאמר אמנה אנכי חטאתי לה' אלהי ישראל וכזאת וכזאת עשיתי ומה ת"ל וכזאת וכזאת מלמד שמעל בחרם שני פעמים אנכי חטאתי אנכי ולא ביתי אנכי ולא בני מלמד שהתודה באמונה ומניין שכיפר לו וידויו שנאמר ויאמר יהושע מה עכרתנו יעכרך ה׳ ביום הזה ביום הזה אתה עכור ואי אתה עכור לעולם הבא ואומר (דה"א ב) ובני זרח זמרי ואיתן [והימן] וכלכל ודרע כלם חמשה וכי אין אנו יודעים שכולם ה׳ אלא מלמד שאף עכן עמהם לעולם הבא (כיוצא בו הגונב את המכס ואת החרם הרי זה שופך דמים ולא שופך דמים בלבד אלא כאילו עובד עבודת כוכבים ומגלה עריות ומחלל שבתות):
 
 
-The ‘meal of comfort’¹⁸]’; cf. 2 Sam. 3, 35, *to cause David to eat bread* (*lehabroth*). It was prepared by friends and consisted of lentils and eggs (cf. Sanh. 63a, Sonc. ed., p. 430, n. 6) the round shape of which being a reminder of the revolving wheel of fortune. is not eaten in their case, as it is stated, *Ye shall not eat* [anything] *with the blood*.¹⁹
+The ‘meal of comfort’¹⁸ is not eaten in their case, as it is stated, *Ye shall not eat* [anything] *with the blood*.¹⁹
 [The judges of] a Court who ordered the execution of a man used not to eat anything on that day.²⁰
-[The condemned] are allowed to converse with their brothers and relatives; and not to delay matters²¹ they are given to drink wine containing frankincense²² so that they should not feel grieved. They are urged²³ to confess, because he who confesses has a portion in the World to Come. We find it so with Achan to whom Joshua said, *My son, give, I pray thee, glory to the Lord, the God of Israel, and make confession unto Him; and tell me now what thou hast done; hide nothing from me. And Achan answered Joshua, and said: Of a truth I have sinned against the Lord, the God of Israel, and thus and thus have I done*.²⁴ What is the meaning of *and thus and thus?* It teaches that he violated the ban twice.²⁵ [44*b*] *I have sinned*, i.e. I and not my household, I and not my children. This teaches that he truthfully²⁶) is explained as *be’emunah* (‘truthfully’). confessed. And whence do we know that his confession made atonement for him? As it is stated, *And Joshua said: Why hast thou troubled us? The Lord shall trouble thee this day*²⁷. 25.—*this day* art thou to be troubled but thou shalt not be troubled in the World to Come; and it states, *And the sons of Zerah: Zimri, and Ethan, and Heman, and Calcol and Dara: five of them in all.*²⁸ Do we not know that there were *five of them in all?*²⁹ It teaches that Achan will be with them in the world to come.³⁰
-Similarly one who steals the tax³¹ or anything devoted [to the Sanctuary] is as if he shed blood; and not only is he as if he shed blood, but he is also as if he worships idols, was guilty of immorality and desecrates the Sabbath.³², p. 198n.]
+[The condemned] are allowed to converse with their brothers and relatives; and not to delay matters²¹ they are given to drink wine containing frankincense²² so that they should not feel grieved. They are urged²³ to confess, because he who confesses has a portion in the World to Come. We find it so with Achan to whom Joshua said, *My son, give, I pray thee, glory to the Lord, the God of Israel, and make confession unto Him; and tell me now what thou hast done; hide nothing from me. And Achan answered Joshua, and said: Of a truth I have sinned against the Lord, the God of Israel, and thus and thus have I done*.²⁴ What is the meaning of *and thus and thus?* It teaches that he violated the ban twice.²⁵ [44*b*] *I have sinned*, i.e. I and not my household, I and not my children. This teaches that he truthfully²⁶ confessed. And whence do we know that his confession made atonement for him? As it is stated, *And Joshua said: Why hast thou troubled us? The Lord shall trouble thee this day*²⁷—*this day* art thou to be troubled but thou shalt not be troubled in the World to Come; and it states, *And the sons of Zerah: Zimri, and Ethan, and Heman, and Calcol and Dara: five of them in all.*²⁸ Do we not know that there were *five of them in all?*²⁹ It teaches that Achan will be with them in the world to come.³⁰
+Similarly one who steals the tax³¹ or anything devoted [to the Sanctuary] is as if he shed blood; and not only is he as if he shed blood, but he is also as if he worships idols, was guilty of immorality and desecrates the Sabbath.³²
 
 footnotes:
-¹⁸ The first meal partaken by the mourners on their return from the funeral is termed ‘the meal of comfort [habra’ah
+¹⁸ The first meal partaken by the mourners on their return from the funeral is termed ‘the meal of comfort [habra’ah]’; cf. 2 Sam. 3, 35, to cause David to eat bread (lehabroth). It was prepared by friends and consisted of lentils and eggs (cf. Sanh. 63a, Sonc. ed., p. 430, n. 6) the round shape of which being a reminder of the revolving wheel of fortune.
 ¹⁹ Lev. 19, 26. This is homiletically interpreted to mean: where blood is shed (i.e. an execution has taken place) no ceremonial meal of mourners should be eaten. Cf. Sanh. loc. cit.
 ²⁰ Sanh. loc. cit.
 ²¹ i.e. to avoid giving the appearance that the execution of justice is unduly protracted.
@@ -390,13 +390,13 @@ footnotes:
 ²³ lit. ‘they teach them’.
 ²⁴ Josh. 7, 19f.
 ²⁵ By taking from the devoted things on two occasions. Sanh. 43b (Sonc. ed., p. 284) explains that he took of the ban three times, twice in the days of Moses and once at Jericho.
-²⁶ Of a truth (’omnam
-²⁷ ibid
+²⁶ Of a truth (’omnam) is explained as be’emunah (‘truthfully’).
+²⁷ ibid. 25.
 ²⁸ 1 Chron. 2, 6.
 ²⁹ Since five names are specified.
 ³⁰ Cf. Sanh. 44b (Sonc. ed., p. 291). Zimri, according to a tradition, is identical with Achan. As Achan is mentioned together with the other four, who are considered to be worthy men, it is an indication that his confession was accepted and with them he shared in the World to Come.
 ³¹ i.e. eludes the customs; cf. B.Ḳ. 113a (Sonc. ed., p. 663), Tosiftha B.Ḳ. X, 8.
-³² [On this passage, cf. Büchler, Studies in Sin and Atonement
+³² [On this passage, cf. Büchler, Studies in Sin and Atonement, p. 198n.]
 
 
 ###### Tractate Semachot 2:10
@@ -407,10 +407,10 @@ footnotes:
 כל הפורש מדרכי צבור אין מתעסקין עמו בכל דבר אחיהם וקרוביהן לובשין לבנים ומתעטפין לבנים ואוכלין ושותין ושמחים שנאבד שונאו של מקום שנא׳ (תהילים קל״ט:כ״א-כ״ב) הלא משנאיך ה׳ אשנא ובתקוממיך אתקוטט (מפני מה ש) תכלית שנאה שנאתים לאויבים היו לי:
 
 
-We do not occupy ourselves with those who separated themselves from the community³³, I, 5, cf. *Ṭur* Y.D., §345) the reference is to those who discarded all the religious precepts and ceremonies of Judaism. in any respect. Their brothers and relatives clothe themselves in white, wrap themselves in white and eat and drink and rejoice because an enemy of the All-present perished; as it is stated, *Do not I hate them, O Lord, that hate Thee? And do not I strive with those that rise up against Thee? I hate them with utmost hatred; I count them mine enemies*.³⁴
+We do not occupy ourselves with those who separated themselves from the community³³ in any respect. Their brothers and relatives clothe themselves in white, wrap themselves in white and eat and drink and rejoice because an enemy of the All-present perished; as it is stated, *Do not I hate them, O Lord, that hate Thee? And do not I strive with those that rise up against Thee? I hate them with utmost hatred; I count them mine enemies*.³⁴
 
 footnotes:
-³³ According to Maimonides (Hil. ’Ebel
+³³ According to Maimonides (Hil. ’Ebel, I, 5, cf. Ṭur Y.D., §345) the reference is to those who discarded all the religious precepts and ceremonies of Judaism.
 ³⁴ Ps. 139, 21f.
 
 
@@ -467,13 +467,13 @@ footnotes:
 (ב"ש אומרים) המגרש את אשתו לא ישרה עמה לא במבוי ולא בחצר אם היה מבוי של שניהם הופך פתחו לצד אחד ואם היתה חצר של שניהם מפנה זה מפני זה ומפנה אשה מפני איש בד"א בזמן שנשאו והכהנת אע"ג שלא נשאו בד"א מן הנשואין אבל מן האירוסין לא וכן החולץ ליבמתו לא יפנה מפני שאין לבו גס בה:
 
 
-[Beth Shammai said:]⁴² If a man divorced his wife, he should not live in the same alley or courtyard as she.⁴³ If the alley belonged to both of them, he transfers the door [of his house] to another side; and if the courtyard belonged to both of them, one vacates it on account of the other, and the woman vacates it on account of the man. This rule only applies if she has remarried⁴⁴ and in the case of the [divorced] wife of a *kohen* even if she has not remarried.⁴⁵ may not marry a divorced woman, not even his divorced wife (Lev. 21, 7). It further applies only if she is divorced after marriage and not after betrothal.⁴⁶ Likewise one who has freed his sister-in-law from the levirate marriage⁴⁷ does not vacate on account of her, because he does not feel attracted to her.
+[Beth Shammai said:]⁴² If a man divorced his wife, he should not live in the same alley or courtyard as she.⁴³ If the alley belonged to both of them, he transfers the door [of his house] to another side; and if the courtyard belonged to both of them, one vacates it on account of the other, and the woman vacates it on account of the man. This rule only applies if she has remarried⁴⁴ and in the case of the [divorced] wife of a *kohen* even if she has not remarried.⁴⁵ It further applies only if she is divorced after marriage and not after betrothal.⁴⁶ Likewise one who has freed his sister-in-law from the levirate marriage⁴⁷ does not vacate on account of her, because he does not feel attracted to her.
 
 footnotes:
 ⁴² GRA omits. For what follows, cf. Keth. 27b, 28a (Sonc. ed., p. 152).
 ⁴³ Lest he be tempted to cohabit with her.
 ⁴⁴ So GRA; V ‘they have married’. After remarriage with another she can never return to her first husband (cf. Deut. 24, 3f).
-⁴⁵ A kohen
+⁴⁵ A kohen may not marry a divorced woman, not even his divorced wife (Lev. 21, 7).
 ⁴⁶ Cf. Kallah 1, n. 1.
 ⁴⁷ Cf. Deut. 25, 5ff.
 
@@ -489,10 +489,10 @@ footnotes:
 בן יומו שמת הרי הוא לאביו ולאמו כחתן שלם לא סוף דבר בן יומו חי אלא אפי׳ יוצא ראשו ורובו בחיים אלא שדברו חכמים בהווה:
 
 
-A child who lived only one day counts to his father and mother as a fully-grown man.¹, lit. ‘a complete bridegroom’, is based on *ḥathan damim, a bridegroom of blood* (Ex. 4, 25). For the idea that circumcision makes one ‘complete’, cf. Ned. 31b (Sonc. ed., p. 93). [The words] ‘who lived only one day’ are not to be taken as an [irreducible] limit;² even if only his head and the greater part of his body came out viable [he is so counted, but in their formulation of the law] the Sages speak of what actually happens.
+A child who lived only one day counts to his father and mother as a fully-grown man.¹ [The words] ‘who lived only one day’ are not to be taken as an [irreducible] limit;² even if only his head and the greater part of his body came out viable [he is so counted, but in their formulation of the law] the Sages speak of what actually happens.
 
 footnotes:
-¹ With respect to mourning; cf. Nid. 44a (Sonc. ed., p. 303). The phrase ḥathan shalem
+¹ With respect to mourning; cf. Nid. 44a (Sonc. ed., p. 303). The phrase ḥathan shalem, lit. ‘a complete bridegroom’, is based on ḥathan damim, a bridegroom of blood (Ex. 4, 25). For the idea that circumcision makes one ‘complete’, cf. Ned. 31b (Sonc. ed., p. 93).
 ² lit. ‘the end of the matter’.
 
 
@@ -524,11 +524,11 @@ footnotes:
 בן שלש שנים יוצא במטה רבי עקיבא אומר הוא בן שלש שנים ואיבריו כבן שתים (אינו יוצא במטה) הוא בן שתים ואיבריו בבן שלש יוצא במטה שמעון בן אחי עזריה אומר כל היוצא במטה מקלסין לפניו רבי מאיר אומר משום רבי אלעזר בן עזריה כל שהרבים מכירין אותו מתעסקין עמו וכל שאין הרבים מכירין אותו אין הרבים מתעסקין עמו :
 
 
-If three years old he is taken out on a bier. R. ‘Aḳiba said: If he is three years old but his limbs are [developed] like those of an infant two years old,⁹ or if he is two years old but his limbs are like those of an infant three years old, he is carried on a bier. Simeon the brother of Azariah said: For anyone who is taken out on a bier the people show their distress.¹⁰ which in Rabbinic Heb. means ‘stamp with the foot’ as a sign of mourning (cf. Ezek. 6, 11).] The Talmud, which gives the name of the Rabbi as Simeon b. Eleazar, uses a different verb; cf. M.Ḳ. 24b (Sonc. ed., p. 151, n. 9). R. Meir said in the name of R. Eleazar b. Azariah: If he is known to the public at large they participate in connection with him [at the funeral], but if not, they do not participate in connection with him.
+If three years old he is taken out on a bier. R. ‘Aḳiba said: If he is three years old but his limbs are [developed] like those of an infant two years old,⁹ or if he is two years old but his limbs are like those of an infant three years old, he is carried on a bier. Simeon the brother of Azariah said: For anyone who is taken out on a bier the people show their distress.¹⁰ R. Meir said in the name of R. Eleazar b. Azariah: If he is known to the public at large they participate in connection with him [at the funeral], but if not, they do not participate in connection with him.
 
 footnotes:
 ⁹ V wrongly in brackets ‘he is not carried on a bier’.
-¹⁰ [Heb. meḳallesin
+¹⁰ [Heb. meḳallesin which in Rabbinic Heb. means ‘stamp with the foot’ as a sign of mourning (cf. Ezek. 6, 11).] The Talmud, which gives the name of the Rabbi as Simeon b. Eleazar, uses a different verb; cf. M.Ḳ. 24b (Sonc. ed., p. 151, n. 9).
 
 
 ###### Tractate Semachot 3:4
@@ -605,15 +605,15 @@ footnotes:
 מת פחות מחמשים מת בהכרת לחמשים ושתים שנה זו היא מיתת של שמואל הרמתי מת לששים שנה זו היא מיתה האמורה בתורה שנאמר (איוב ה׳:כ״ו) תבא בכלח אלי קבר מת לשבעים שנה זו היא מיתה של שיבה שנא׳ (תהילים צ׳:י׳) ימי שנותינו בהם שבעים שנה מת לשמונים שנה זו היא מיתה של גבורה שנא׳ (שם) ואם בגבורות שמונים שנה וכן ברזילי הגלעדי אמר לדוד (שמואל ב י״ט:ל״ו) בן שמנים שנה אנכי היום האדע בין טב לרע (יתר מכאן חיים של צער):
 
 
-**²⁴ If one dies under fifty, that is death by *kareth;*²⁵, p. 54. at fifty-two, that is the death of Samuel of Ramah; at sixty, that is the death referred to in the Torah, as it is stated, *Thou shalt come to thy grave in ripe age;*²⁶ is בכלח in Heb., the numerical value of the letters being sixty. Cf. M.Ḳ. *loc. cit.* at seventy, that is the death of the hoary head, as it is stated, *The days of our years are threescore years and ten;*²⁷ at eighty, that is the death of a vigorous old man,²⁸ as it is stated, *Or even by strength fourscore years*.²⁹. More than this is a life of trouble, for so³⁰ *Barzilai the Gileadite said to David, I am this day fourscore years old; can I discern between good and bad?*³¹
+**²⁴ If one dies under fifty, that is death by *kareth;*²⁵ at fifty-two, that is the death of Samuel of Ramah; at sixty, that is the death referred to in the Torah, as it is stated, *Thou shalt come to thy grave in ripe age;*²⁶ at seventy, that is the death of the hoary head, as it is stated, *The days of our years are threescore years and ten;*²⁷ at eighty, that is the death of a vigorous old man,²⁸ as it is stated, *Or even by strength fourscore years*.²⁹ More than this is a life of trouble, for so³⁰ *Barzilai the Gileadite said to David, I am this day fourscore years old; can I discern between good and bad?*³¹
 
 footnotes:
 ²⁴ Cf. M.Ḳ. 28a (Sonc. ed., p. 182). In j.Bik. II, 1, 64C there are variants in the enumeration.
-²⁵ Cf. J. Rabbinowitz, Mishnah Megillah
-²⁶ Job 5, 26; in ripe age
+²⁵ Cf. J. Rabbinowitz, Mishnah Megillah, p. 54.
+²⁶ Job 5, 26; in ripe age is בכלח in Heb., the numerical value of the letters being sixty. Cf. M.Ḳ. loc. cit.
 ²⁷ Ps. 90, 10.
 ²⁸ lit. ‘of strength’.
-²⁹ ibid
+²⁹ ibid.
 ³⁰ This is GRA’s reading; V and H have ‘and likewise Barzilai’ and insert ‘more than this is a life of trouble’ after the quotation.
 ³¹ 2 Sam. 19, 36.
 
@@ -626,11 +626,11 @@ footnotes:
 המת ליום א׳ מיתה של זעף. המת לשנים מיתה של בהלה. המת לשלשה מיתה של מגפה. לארבעה לחמשה מיתה חטופה. המת לששה מיתה האמורה בתורה. המת לשבע מיתה של חיבה. יתר מכאן של יסורין:
 
 
-If one dies after [an illness of] one day, that is a death by [divine] wrath;³² after two days, it is a precipitous death; after three days, it is a death by pestilence; after four days, it is a hurried death; after six days, it is the death decreed in the Torah;³³ has ‘five’ instead of ‘six’, quotes Deut. 31, 14, *Behold thy days approach that thou must die* and explains: *behold* accounts for one (cf. Sonc. ed., *loc. cit.*, n. 6), *thy days* accounts for two more, *approach* gives a further two, which makes five. after seven days, it is a death of [divine] love; after a longer period, it is a death of suffering.
+If one dies after [an illness of] one day, that is a death by [divine] wrath;³² after two days, it is a precipitous death; after three days, it is a death by pestilence; after four days, it is a hurried death; after six days, it is the death decreed in the Torah;³³ after seven days, it is a death of [divine] love; after a longer period, it is a death of suffering.
 
 footnotes:
 ³² In M.Ḳ. 28a (Sonc. ed., p. 181) the reading is ‘a death by being hustled away’.
-³³ A normal death. M.Ḳ. loc. cit.
+³³ A normal death. M.Ḳ. loc. cit. has ‘five’ instead of ‘six’, quotes Deut. 31, 14, Behold thy days approach that thou must die and explains: behold accounts for one (cf. Sonc. ed., loc. cit., n. 6), thy days accounts for two more, approach gives a further two, which makes five.
 
 
 ###### Tractate Semachot 3:10
@@ -642,14 +642,14 @@ footnotes:
 
 
 R. Ḥanina b. Antigonos said: An old man who eats forbidden fat³⁴ or one who desecrates the Sabbath dies by *kareth*. And what is there to show us that they died by *kareth?* But he who dies after [an illness of] three days dies by *kareth;* after four by a hurried death; after six, it is the death decreed in the Torah; after seven it is a death of [divine] love; after a longer period it is a death by suffering.
-R. Judah said:³⁵ The pious men of former times used to suffer with stomach trouble for about twenty days before death in order to be cleansed of everything, so that they should come pure³⁶ into the World to Come;³⁷ as it is said, *The refining pot is for silver, and the furnace for gold, and a man is tried by his praise*.³⁸. XVII, 3 as the proof-text.] [45*a*].
+R. Judah said:³⁵ The pious men of former times used to suffer with stomach trouble for about twenty days before death in order to be cleansed of everything, so that they should come pure³⁶ into the World to Come;³⁷ as it is said, *The refining pot is for silver, and the furnace for gold, and a man is tried by his praise*.³⁸ [45*a*].
 
 footnotes:
 ³⁴ Cf. Lev. 3, 17.
 ³⁵ Cf. Midrash Rabbah, Genesis, LXVI, 2 (Sonc. ed., p. 549) and Shab. 118b (Sonc. ed., p. 583).
 ³⁶ So GRA; V and H ‘innocent’.
 ³⁷ [For the thought, cf. ARN I, 1, p. 1, n. 5.]
-³⁸ Prov. 27, 21. [H quotes ibid
+³⁸ Prov. 27, 21. [H quotes ibid. XVII, 3 as the proof-text.]
 
 
 
@@ -663,13 +663,13 @@ footnotes:
 על כל האמור בתורה כהן מטמא על אביו ועל אמו על בנו ועל בתו על אחיו ועל אשתו ועל אחותו רבי עקיבא אומר שניים להם מתאבל ואונן ולא מטמא:
 
 
-¹ For all [the nearest of kin] for whom a *kohen* defiles himself as commanded in the Torah² [a mourner must observe mourning], viz. for his father, mother, son, daughter, brother, sister and wife.³ R. ‘Aḳiba said: For relatives in the second degree⁴). In Sonc. ed., p. 130, n. 7 the enumeration is grandfather, grandmother, grandchildren and the brothers and sisters of parents. he observes the periods of mourning and grieves,⁵ [but should he be a *kohen*] he does not defile himself.
+¹ For all [the nearest of kin] for whom a *kohen* defiles himself as commanded in the Torah² [a mourner must observe mourning], viz. for his father, mother, son, daughter, brother, sister and wife.³ R. ‘Aḳiba said: For relatives in the second degree⁴ he observes the periods of mourning and grieves,⁵ [but should he be a *kohen*] he does not defile himself.
 
 footnotes:
 ¹ Cf. M.Ḳ. 20b (Sonc. ed., p. 130).
 ² Lev. 21, 2f.
 ³ So GRA and H. V reads ‘wife and sister’.
-⁴ i.e. his grandfather, grandchildren and nephews (Rashi to M.Ḳ. loc. cit.
+⁴ i.e. his grandfather, grandchildren and nephews (Rashi to M.Ḳ. loc. cit.). In Sonc. ed., p. 130, n. 7 the enumeration is grandfather, grandmother, grandchildren and the brothers and sisters of parents.
 ⁵ While waiting for the funeral to take place; cf. Rule 19 below.
 
 
@@ -697,11 +697,11 @@ footnotes:
 אשתו ארוסה לא מתאבל ולא מטמא גרושה אע"פ שיש לו הימנה בנים לא מתאבל ולא אונן ולא מטמא:
 
 
-For his betrothed wife one does not mourn, grieve,⁹ or [if a *kohen*] defile himself.¹⁰ (Lev. 21, 2). The betrothed woman does not come in this category and the divorced wife has lost that status (cf. Sanh. 28b, Sonc. ed., p. 171). See also Yeb. 22a (Sonc. ed., p. 132), 29b (Sonc. ed., p. 183). For his divorced wife, although he had children by her, he does not mourn, grieve, or [if a *kohen*] defile himself.
+For his betrothed wife one does not mourn, grieve,⁹ or [if a *kohen*] defile himself.¹⁰ For his divorced wife, although he had children by her, he does not mourn, grieve, or [if a *kohen*] defile himself.
 
 footnotes:
 ⁹ ‘Or grieve’ is added by GRA and H.
-¹⁰ The duty of mourning, etc., for a wife devolves upon the husband only when she can be termed his kin
+¹⁰ The duty of mourning, etc., for a wife devolves upon the husband only when she can be termed his kin (Lev. 21, 2). The betrothed woman does not come in this category and the divorced wife has lost that status (cf. Sanh. 28b, Sonc. ed., p. 171). See also Yeb. 22a (Sonc. ed., p. 132), 29b (Sonc. ed., p. 183).
 
 
 ###### Tractate Semachot 4:4
@@ -713,11 +713,11 @@ footnotes:
 
 
 Which is [the period of] ‘grieving’? From the day of the death until the day of the burial, according to R. Meir; but the Sages said: ‘Grieving’ is only for one day.¹¹
-If a High Priest is married to a widow or an ordinary *kohen* to a divorced woman or one freed¹². 2 (priests in general) and *ibid*. XXI, 11 (the High Priest). Cf. Yeb. 90b (Sonc. ed., p. 616), ‘but he may not defile himself for his unlawful wife’. from levirate marriage, he mourns and grieves for her but does not defile himself.
+If a High Priest is married to a widow or an ordinary *kohen* to a divorced woman or one freed¹² from levirate marriage, he mourns and grieves for her but does not defile himself.
 
 footnotes:
 ¹¹ Cf. Zeb. 100b (Sonc. ed., pp. 483f).
-¹² Although such marriages are forbidden (Lev. 21, 7, 14, the levirate woman being treated in Rabbinic law as a divorced woman), yet if contracted they are valid; but being irregular, they come under the prohibition of ibid
+¹² Although such marriages are forbidden (Lev. 21, 7, 14, the levirate woman being treated in Rabbinic law as a divorced woman), yet if contracted they are valid; but being irregular, they come under the prohibition of ibid. 2 (priests in general) and ibid. XXI, 11 (the High Priest). Cf. Yeb. 90b (Sonc. ed., p. 616), ‘but he may not defile himself for his unlawful wife’.
 
 
 ###### Tractate Semachot 4:5
@@ -728,10 +728,10 @@ footnotes:
 אחותו ארוסה ר"מ אומר מטמא רבי יהודה ור"ש אומרים לא יטמא:
 
 
-For his betrothed sister, R. Meir said that [a *kohen*] defiles himself. R. Judah and R. Simeon said that he does not.¹³, betrothal being a form of marriage; cf. Yeb. 60a (Sonc. ed., pp. 400f).
+For his betrothed sister, R. Meir said that [a *kohen*] defiles himself. R. Judah and R. Simeon said that he does not.¹³
 
 footnotes:
-¹³ Lev. 21, 3, and for his sister a virgin
+¹³ Lev. 21, 3, and for his sister a virgin, betrothal being a form of marriage; cf. Yeb. 60a (Sonc. ed., pp. 400f).
 
 
 ###### Tractate Semachot 4:6
@@ -768,10 +768,10 @@ The general principle laid down by R. Simeon is: He defiles himself for any one 
 על כל אלה שאמרו כהן מטמא אינו רשות אלא חובה רבי שמעון אומר רשות רבי יהושע אומר חובה:
 
 
-Of all those regarding whom they said that a *kohen* defiles himself, the defilement is not voluntary but obligatory. R. Simeon said: It is voluntary. R. Joshua said: It is obligatory.¹⁶ [*E.V. may he defile*] *himself* (Lev. 21, 3) is to be understood as an obligation; cf. Zeb. 100a (Sonc. ed., p. 480).
+Of all those regarding whom they said that a *kohen* defiles himself, the defilement is not voluntary but obligatory. R. Simeon said: It is voluntary. R. Joshua said: It is obligatory.¹⁶
 
 footnotes:
-¹⁶ The phrase for her he defiles
+¹⁶ The phrase for her he defiles [E.V. may he defile] himself (Lev. 21, 3) is to be understood as an obligation; cf. Zeb. 100a (Sonc. ed., p. 480).
 
 
 ###### Tractate Semachot 4:9
@@ -839,11 +839,11 @@ footnotes:
 כהן הדיוט שהוא מטמא לקרוביו אל יטמא לאחרים אפילו בו ביום בד"א בזמן שיש בו כדי נושאי המטה וקבריה אבל אין שם כדי נושאי המטה וקבריה ה"ז יטמא נטמא ובאו כדי נושאי המטה וקבריה פורש למקום טהרה:
 
 
-An ordinary *kohen* who defiled himself for his near kin may not defile himself for strangers even on the same day.²⁴ This rule applies only when there are sufficient to carry the bier and bury him, but if there are not sufficient to carry the bier and bury him, then he must defile himself.²⁵ (v. Glos.). Should he have defiled himself and sufficient people come to carry the bier and bury, he must withdraw to a place of cleanness.
+An ordinary *kohen* who defiled himself for his near kin may not defile himself for strangers even on the same day.²⁴ This rule applies only when there are sufficient to carry the bier and bury him, but if there are not sufficient to carry the bier and bury him, then he must defile himself.²⁵ Should he have defiled himself and sufficient people come to carry the bier and bury, he must withdraw to a place of cleanness.
 
 footnotes:
 ²⁴ Cf. Nazir 42b (Sonc. ed., pp. 154f).
-²⁵ Then it is a case of meth miẓwah
+²⁵ Then it is a case of meth miẓwah (v. Glos.).
 
 
 ###### Tractate Semachot 4:14
@@ -982,13 +982,13 @@ footnotes:
 (אע"פ) שנכנסו למדור הנכרים לארץ עממים ולבית הפרס או שיצא חוץ לארץ מלקין אותו מכת מרדות:
 
 
-If [a *kohen*] entered³⁹ the residence of non-Jews⁴⁰ or the territory of Gentiles⁴¹ or a *beth happeras*⁴² denotes ‘half’ the length of a furrow. A *beth happera* is defined by Jastrow as ‘an area of a square *peras*, especially a field, of a square *peras*, declared unclean on account of crushed bones carried over it from a ploughed grave’. or goes outside the land [of Israel],⁴³ he receives punishment for disobedience.⁴⁴
+If [a *kohen*] entered³⁹ the residence of non-Jews⁴⁰ or the territory of Gentiles⁴¹ or a *beth happeras*⁴² or goes outside the land [of Israel],⁴³ he receives punishment for disobedience.⁴⁴
 
 footnotes:
 ³⁹ So GRA and H. V reads ‘although they entered’.
 ⁴⁰ Who do not conform to the laws of uncleanness and he is therefore liable to contract defilement.
 ⁴¹ i.e. a district in Palestine which is inhabited only by non-Jews.
-⁴² The noun peras
+⁴² The noun peras denotes ‘half’ the length of a furrow. A beth happera is defined by Jastrow as ‘an area of a square peras, especially a field, of a square peras, declared unclean on account of crushed bones carried over it from a ploughed grave’.
 ⁴³ Where the laws of uncleanness are not observed by the inhabitants.
 ⁴⁴ Unlike the forty stripes which is the punishment for certain offences, this penalty is left to the discretion of the Court and is consequently a Rabbinical form of punishment.
 
@@ -1029,10 +1029,10 @@ footnotes:
 ללמד תורה ולישא אשה רבי יהודה אומר אם אין לו מאין ללמד יטמא [ואם לאו אל יטמא ר"י אומר אע"פ (שאין) [שיש] לו מאין ללמוד יטמא] שלא מכל אדם זכאי ללמוד בתורה מעשה ביוסי הבבלי שנטמא ויצא חוץ לארץ אצל רבי יוסי בציידין:
 
 
-⁴⁷. [He may go outside the land of Israel] to study Torah or to take a wife. R. Judah said: If he has nowhere else to study he may so defile himself, otherwise he may not. R. Jose said: Even though he has elsewhere to study he may defile himself, because no one is so meritorious as to be able to learn Torah from any man. It is related of Jose the Babylonian that he defiled himself by going outside the land [of Israel to study Torah] with R. Jose in Zidon.⁴⁸
+⁴⁷ [He may go outside the land of Israel] to study Torah or to take a wife. R. Judah said: If he has nowhere else to study he may so defile himself, otherwise he may not. R. Jose said: Even though he has elsewhere to study he may defile himself, because no one is so meritorious as to be able to learn Torah from any man. It is related of Jose the Babylonian that he defiled himself by going outside the land [of Israel to study Torah] with R. Jose in Zidon.⁴⁸
 
 footnotes:
-⁴⁷ ibid
+⁴⁷ ibid.
 ⁴⁸ In Phœnicia.
 
 
@@ -1044,11 +1044,11 @@ footnotes:
 מטמא כהן על עצם כשעורה מאביו ורבי יהודה אומר בתחלה אין אדם מטמא על עצם כשעורה מאביו (אבל חוזר הוא על עצם כשעורה מאביו אמרו לו) לא יטמא כהן על אבר מן החי אפילו מאביו:
 
 
-⁴⁹ A *kohen* must defile himself for [the burial of] a bone from his father’s [corpse] of the size of a barleycorn,⁵⁰., p. 159, n. 2). but he may not defile himself for a limb severed from a living person be it even that of his father. R. Judah said: At first [a *kohan*] may not defile himself for a limb severed from a corpse, be it even that of his father.
+⁴⁹ A *kohen* must defile himself for [the burial of] a bone from his father’s [corpse] of the size of a barleycorn,⁵⁰ but he may not defile himself for a limb severed from a living person be it even that of his father. R. Judah said: At first [a *kohan*] may not defile himself for a limb severed from a corpse, be it even that of his father.
 
 footnotes:
 ⁴⁹ The text of this Rule is in disorder and the translation follows the text of GRA.
-⁵⁰ Cf. Nazir 43b Sonc. ed
+⁵⁰ Cf. Nazir 43b Sonc. ed., p. 159, n. 2).
 
 
 ###### Tractate Semachot 4:28
@@ -1059,14 +1059,14 @@ footnotes:
 מעשה ביוסף פסקס שעלתה נימא ברגליו ונכנס הרופא לחתכה אמרו לו כשתניח לו כחוט השערה חתכה והניח בה כחוט השערה והודיעו קרא לנחוני בנו אמר לו בני ע"כ אתה חייב ליטפל מכאן ואילך צא לך שאמרו חכמים אין אדם מטמא על אבר מן החי (ואפילו) מאביו כשבא הדבר אצל חכמים אמרו על זה נאמר (תהלים קיט) נפשי בכפי תמיד ותורתך לא שכחתי (קהלת ז) יש צדיק אובד בצדקו (ויש רשע מאריך ברעתו):
 
 
-It is related of Joseph [the son of] Pisḳas⁵¹ who had a swelling on his foot that a doctor came to remove it. He said to him, ‘When you have left as much as a single hair, tell me’. He cut the abscess, and when he had left only as much as a single hair,⁵² he informed him. He called his son Neḥunia and said to him, ‘My son, until now it was your duty to attend to me, but now go your way; for the Sages said, “One must not defile himself for a limb that was severed from a living person, even if it be his father’s” ’.⁵³. When the Sages heard of it they said, ‘Of such a man as he it has been stated, *My soul is continually in my hand; yet have I not forgotten Thy law;*⁵⁴ [and it further states,] *There is a righteous man that perisheth in his righteousness*⁵⁵. *and there is a wicked man that prolongeth his life in his evil-doing.’*⁵⁶
+It is related of Joseph [the son of] Pisḳas⁵¹ who had a swelling on his foot that a doctor came to remove it. He said to him, ‘When you have left as much as a single hair, tell me’. He cut the abscess, and when he had left only as much as a single hair,⁵² he informed him. He called his son Neḥunia and said to him, ‘My son, until now it was your duty to attend to me, but now go your way; for the Sages said, “One must not defile himself for a limb that was severed from a living person, even if it be his father’s” ’.⁵³ When the Sages heard of it they said, ‘Of such a man as he it has been stated, *My soul is continually in my hand; yet have I not forgotten Thy law;*⁵⁴ [and it further states,] *There is a righteous man that perisheth in his righteousness*⁵⁵ *and there is a wicked man that prolongeth his life in his evil-doing.’*⁵⁶
 
 footnotes:
 ⁵¹ Cf. j.Nazir VII, 1, 55d. The text here is corrupt and the reading of GRA which agrees with the Talmud is followed.
 ⁵² i.e. the swelling was hanging from the foot as by a hair.
-⁵³ Joseph was a kohen
+⁵³ Joseph was a kohen.
 ⁵⁴ Ps. 119, 109.
-⁵⁵ Although Joseph was in danger of dying under the operation, he remembered to warn his son of the law of defilement which devolved upon a kohen
+⁵⁵ Although Joseph was in danger of dying under the operation, he remembered to warn his son of the law of defilement which devolved upon a kohen.
 ⁵⁶ Eccl. 7, 15.
 
 
@@ -1103,12 +1103,12 @@ footnotes:
 על הכל מטמא כהן גדול נזיר ונשיא רבי אליעזר אומר יטמא כהן ואל יטמא נזיר שזה מביא קרבן טומאה על טומאתו וזה אין מביא קרבן על טומאתו וחכ"א יטמא נזיר ויביא מאה קרבנות ואל יטמא כהן הדיוט שזה קדושתו מרחם וזה אין קדושתו מרחם (מפני ש) זה קדושתו לשעה וזה קדושתו קדושת עולם:
 
 
-If a High Priest⁵⁸ and a Nazirite [found a *meth miẓwah*], R. Eliezer said that the High Priest should defile himself and not the Nazirite, because the latter must offer a sacrifice on his defilement⁵⁹ whereas the former does not. But the Sages said: The Nazirite should defile himself even if he has to bring a hundred sacrifices, and let not the High Priest⁶⁰’. defile himself, because the one is consecrated from the womb and the other is not,⁶¹ and the consecration of the one is temporary⁶² and that of the other permanent.
+If a High Priest⁵⁸ and a Nazirite [found a *meth miẓwah*], R. Eliezer said that the High Priest should defile himself and not the Nazirite, because the latter must offer a sacrifice on his defilement⁵⁹ whereas the former does not. But the Sages said: The Nazirite should defile himself even if he has to bring a hundred sacrifices, and let not the High Priest⁶⁰ defile himself, because the one is consecrated from the womb and the other is not,⁶¹ and the consecration of the one is temporary⁶² and that of the other permanent.
 
 footnotes:
 ⁵⁸ So GRA in agreement with Nazir VII, 1 (Sonc. ed., p. 177).
 ⁵⁹ Num. 6, 9ff.
-⁶⁰ So H; V reads ‘an ordinary kohen
+⁶⁰ So H; V reads ‘an ordinary kohen’.
 ⁶¹ A man becomes a Nazirite by choice.
 ⁶² For the term of his vow.
 
@@ -1121,15 +1121,15 @@ footnotes:
 הכל מודים בכ"ג ומרובה בבגדים יטמא מרובה בבגדים מרובה בבגדים והממונה יטמא הממונה [ממונה ומי שעבר יטמא מי שעבר] מי שעבר ומשוח מלחמה יטמא משוח מלחמה משוח מלחמה וכהן הדיוט מטמא כהן הדיוט כהן הדיוט ולוי מטמא לוי לוי וישראל מטמא ישראל ואם היו שניהן שוין מטמא הזריז שבהם ואם היו שניהם זריזין מטמא איזה מהן שירצה:
 
 
-⁶³ All are agreed that [in the case of the High] Priest anointed with the oil of anointing⁶⁴ and [the High Priest robed] in many vestments,⁶⁵, p. 64. the latter must defile himself.⁶⁶ devolves upon him. As between a [High Priest robed] in many vestments and a deputy [High Priest] who had been anointed,⁶⁷ who acted as deputy of the High Priest when disqualified by uncleanness to officiate. When the High Priest returned to duty, the deputy did not revert to the rank of ordinary priest but retained the status of a High Priest with all the privileges of that office with two exceptions (cf. Meg. I, 9, Sonc. ed., p. 51). He was known as *kohen she‘abar*. See J. Rabbinowitz, *Mishnah Megillah*, p. 65. the latter must defile himself. As between a deputy [High Priest] and a *memunneh*,⁶⁸, the deputy High Priest; cf. Sanh. 19a (Sonc. ed., p. 97, n. 1). the latter must defile himself. As between a *memunneh* and a *kohen* anointed for war,⁶⁹ the latter must defile himself. As between a *kohen* anointed for war and an ordinary *kohen*, the latter must defile himself.⁷⁰ As between an ordinary *kohen* and a Levite, the Levite must defile himself.⁷¹ As between a Levite and a lay-Israelite, the latter must defile himself.⁷² If, however, the two [who find a *meth miẓwah*] are of equal status, the quicker of the two must defile himself; and if the two of them are [equally] quick, then whichever of them wishes to do so should defile himself.
+⁶³ All are agreed that [in the case of the High] Priest anointed with the oil of anointing⁶⁴ and [the High Priest robed] in many vestments,⁶⁵ the latter must defile himself.⁶⁶ As between a [High Priest robed] in many vestments and a deputy [High Priest] who had been anointed,⁶⁷ the latter must defile himself. As between a deputy [High Priest] and a *memunneh*,⁶⁸ the latter must defile himself. As between a *memunneh* and a *kohen* anointed for war,⁶⁹ the latter must defile himself. As between a *kohen* anointed for war and an ordinary *kohen*, the latter must defile himself.⁷⁰ As between an ordinary *kohen* and a Levite, the Levite must defile himself.⁷¹ As between a Levite and a lay-Israelite, the latter must defile himself.⁷² If, however, the two [who find a *meth miẓwah*] are of equal status, the quicker of the two must defile himself; and if the two of them are [equally] quick, then whichever of them wishes to do so should defile himself.
 
 footnotes:
 ⁶³ For the varying degrees of sanctity indicated in this Rule, cf. Nazir 47a (Sonc. ed., p. 177). The translation follows the emended text of GRA.
 ⁶⁴ All High Priests, beginning with Aaron, were consecrated with oil. During the reign of Josiah this ceremony ceased because the king had concealed the flask of special oil used for the ceremony (Hor. 12a, Sonc. ed., p. 85).
-⁶⁵ During the Second Temple the High Priest was not anointed, and was only distinguished from the ordinary priests by wearing a larger number of vestments when officiating, eight as against their four. Hence he was designated ‘in many vestments’; cf. J. Rabbinowitz, Mishnah Megillah
-⁶⁶ He being of lower sanctity, the duty of attending to a meth miẓwah
-⁶⁷ A kohen
-⁶⁸ Superintendent of the Temple Service, identified with the Segan
+⁶⁵ During the Second Temple the High Priest was not anointed, and was only distinguished from the ordinary priests by wearing a larger number of vestments when officiating, eight as against their four. Hence he was designated ‘in many vestments’; cf. J. Rabbinowitz, Mishnah Megillah, p. 64.
+⁶⁶ He being of lower sanctity, the duty of attending to a meth miẓwah devolves upon him.
+⁶⁷ A kohen who acted as deputy of the High Priest when disqualified by uncleanness to officiate. When the High Priest returned to duty, the deputy did not revert to the rank of ordinary priest but retained the status of a High Priest with all the privileges of that office with two exceptions (cf. Meg. I, 9, Sonc. ed., p. 51). He was known as kohen she‘abar. See J. Rabbinowitz, Mishnah Megillah, p. 65.
+⁶⁸ Superintendent of the Temple Service, identified with the Segan, the deputy High Priest; cf. Sanh. 19a (Sonc. ed., p. 97, n. 1).
 ⁶⁹ A priest appointed to accompany the army into battle (Deut. 20, 2; cf. Soṭah VIII, 1, Sonc. ed., p. 207).
 ⁷⁰ Because the law against defilement exempts him in other contingencies (Lev. 21, 2f).
 ⁷¹ Because the Levite is under no restriction in this matter.
@@ -1144,11 +1144,11 @@ footnotes:
 מצאוהו בין שדה ניר לשדה בור קוברו לשדה בור בין שדה ניר לשדה זרע קוברו לשדה ניר בין שדה זרע לשדה אילן קוברו לשדה זרע בין שדה אילן לשדה פרס קוברו בשדה אילן ואם היו שתיהן שוות קוברו בקרובה שבהן ואם לא היו שתיהן שוות קוברו באיזה מהן שירצה:
 
 
-If they found [the body] between a ploughed field and a fallow field, they bury him in the fallow field;⁷³ between a ploughed field and a field sown with seeds, they bury him in the ploughed field; between a field sown with seeds and an orchard, they bury him in the field sown with seeds; between an orchard and a vineyard,⁷⁴ is the reading of GRA and H in agreement with j.Nazir VII, 1, 56b. they bury him in the orchard. If both are alike, they bury him in the nearer of the two; and if they are equidistant,⁷⁵ they bury him in whichever of them they desire.
+If they found [the body] between a ploughed field and a fallow field, they bury him in the fallow field;⁷³ between a ploughed field and a field sown with seeds, they bury him in the ploughed field; between a field sown with seeds and an orchard, they bury him in the field sown with seeds; between an orchard and a vineyard,⁷⁴ they bury him in the orchard. If both are alike, they bury him in the nearer of the two; and if they are equidistant,⁷⁵ they bury him in whichever of them they desire.
 
 footnotes:
 ⁷³ To interfere as little as possible with agriculture (B.Ḳ. 81b, Sonc. ed., pp. 463f).
-⁷⁴ Kerem
+⁷⁴ Kerem is the reading of GRA and H in agreement with j.Nazir VII, 1, 56b.
 ⁷⁵ So H; V incorrectly ‘and if they are not alike’.
 
 
@@ -1160,13 +1160,13 @@ footnotes:
 אמר ר׳ עקיבא זו היתה תחלת זכותי לפני חכמים השכמתי ומצאתי הרוג א׳ והייתי מטפל בו בג׳ תחומי שבת עד שהבאתיו למקום קבורה וקברתיו וכשבאתי והרצתי דברי לפני חכמים אמרו לי על כל פסיעה ופסיעה שהיית פוסע מעלין עליך כאילו שפכת דמים דנתי קל וחומר בעצמי ומה אם עכשיו שנתכוונתי לזכות חטאתי לרבות מעונותי אלו נתכוונתי על אחת כמה וכמה וכשהיה אדם מדבר זה לפני רבי עקיבא היה אומר זה היתה תחלת זכותי:
 
 
-R. ‘Aḳiba said: This was the beginning of my ministration⁷⁶. before the Sages. I once went out early and found the body of a man who had been killed. I took charge of him for a distance of three Sabbath-limits⁷⁷ until I brought him to a place of burial and buried him. When I came and discussed the matter before the Sages, they said to me, ‘For each step you took it will be accounted to you as if you had committed murder’.⁷⁸ I then argued from the less to the greater as a result of my experience:⁷⁹, and the last word of the chapter is again changed to *tashmishi*. The text of V is in disorder. if when I intended to perform a meritorious act I rendered myself culpable, how much more so if I had not intended to perform a meritorious act!’ Whenever a person repeated this incident before R. ‘Aḳiba, he exclaimed, ‘This was the beginning of my ministration [before the Sages]’.
+R. ‘Aḳiba said: This was the beginning of my ministration⁷⁶ before the Sages. I once went out early and found the body of a man who had been killed. I took charge of him for a distance of three Sabbath-limits⁷⁷ until I brought him to a place of burial and buried him. When I came and discussed the matter before the Sages, they said to me, ‘For each step you took it will be accounted to you as if you had committed murder’.⁷⁸ I then argued from the less to the greater as a result of my experience:⁷⁹ if when I intended to perform a meritorious act I rendered myself culpable, how much more so if I had not intended to perform a meritorious act!’ Whenever a person repeated this incident before R. ‘Aḳiba, he exclaimed, ‘This was the beginning of my ministration [before the Sages]’.
 
 footnotes:
-⁷⁶ H in conformity with j.Nazir VII, 1, 56a reads tashmishi
+⁷⁶ H in conformity with j.Nazir VII, 1, 56a reads tashmishi.
 ⁷⁷ A Sabbath-limit is two thousand cubits.
 ⁷⁸ He should have buried the corpse on the spot; B.Ḳ. 81a (Sonc. ed., p. 459).
-⁷⁹ The next sentence is translated from the text of j.Nazir loc. cit.
+⁷⁹ The next sentence is translated from the text of j.Nazir loc. cit., and the last word of the chapter is again changed to tashmishi. The text of V is in disorder.
 
 
 
@@ -1180,11 +1180,11 @@ footnotes:
 אבל כל שבעה ימים אסור לעשות מלאכה הוא ובניו ובנותיו ועבדיו ושפחותיו ובהמתו כשם שהם והוא אסור לעשות כך אחרים אסורים לעשות לו:
 
 
-A mourner is forbidden to do work¹ throughout the seven days². 21b (Sonc. ed., p. 135) where the reading is ‘the first three days’. See, however, Tosafoth *ad loc., s.v. mikk’an*, where it is explained that this refers only to a very poor man. [of mourning], he, his sons and daughters,³ his male and female slaves and his cattle; and as he⁴ is forbidden to do work, so too others are forbidden to do work for him.
+A mourner is forbidden to do work¹ throughout the seven days² [of mourning], he, his sons and daughters,³ his male and female slaves and his cattle; and as he⁴ is forbidden to do work, so too others are forbidden to do work for him.
 
 footnotes:
 ¹ Cf. M.Ḳ. 15b (Sonc. ed., p. 92) where by an interpretation of Amos 8, 10 and by the process of analogy this rule is arrived at.
-² Cf. ibid
+² Cf. ibid. 21b (Sonc. ed., p. 135) where the reading is ‘the first three days’. See, however, Tosafoth ad loc., s.v. mikk’an, where it is explained that this refers only to a very poor man.
 ³ If they reside with him and are dependent upon him (Nachmanides).
 ⁴ The reading of GRA and H.
 
@@ -1197,10 +1197,10 @@ footnotes:
 עושין לו מלאכה שהיא אובדת (לו) כונסין לו גרנו ובועטין לו גתו גודפין לו את חביותיו זיתיו הפוכין רבי יהודה אומר טוען קורה הראשונה לאחר אבל גומר אמר לו רבי יוסי והלא אובדין הן אלא יגמור:
 
 
-They may do work for him in connection with perishable things; they may gather his harvest for him, operate his wine-press for him and bung⁵ with H. his casks. If his olives had been turned,⁶ R. Judah says that he may put on the first⁷ beam and after his mourning he completes the work. R. Jose said to him, ‘But they are perishable things! He may complete [the whole operation in his mourning]’.
+They may do work for him in connection with perishable things; they may gather his harvest for him, operate his wine-press for him and bung⁵ his casks. If his olives had been turned,⁶ R. Judah says that he may put on the first⁷ beam and after his mourning he completes the work. R. Jose said to him, ‘But they are perishable things! He may complete [the whole operation in his mourning]’.
 
 footnotes:
-⁵ Reading gafin
+⁵ Reading gafin with H.
 ⁶ For maturing before pressing or milling.
 ⁷ i.e. press them once.
 
@@ -1213,10 +1213,10 @@ footnotes:
 פשתנו לעלות מן המשרה צמרו לעלות מן היורה אם יש שם אחרים מסלקין עמו אם לאו מסלקין בצנעא:
 
 
-With regard to his flax [which is ready] for lifting from the retting and his wool [ready] for lifting from the dye-bath, if there are others [to do the work] they should lift it,⁸ for V’s *‘immo*. but if not he may lift it in private.⁹
+With regard to his flax [which is ready] for lifting from the retting and his wool [ready] for lifting from the dye-bath, if there are others [to do the work] they should lift it,⁸ but if not he may lift it in private.⁹
 
 footnotes:
-⁸ GRA reads ’otho
+⁸ GRA reads ’otho for V’s ‘immo.
 ⁹ M.Ḳ. 11b (Sonc. ed., p. 63). ‘In private’ means behind closed doors.
 
 
@@ -1336,12 +1336,12 @@ footnotes:
 מנודה שמת הרי זה טעון סקילה לא שהעמידו עליו גל אבנים גדול כעכן אלא שליח בית דין נוטל את האבן ונותנה על ארונו לקיים בו מצות סקילה:
 
 
-An excommunicated person who died has to be ‘stoned’²⁷—not that they place a high heap of stones upon him, as in the case of Achan²⁸—but the messenger of the *Beth Din* takes a stone and places it on the coffin in order to fulfil the duty of ‘stoning’ in his case.²⁹, and ‘Eduy. V, 6 (Sonc. ed., p. 35) in the case of Eliezer b. Ḥanok.
+An excommunicated person who died has to be ‘stoned’²⁷—not that they place a high heap of stones upon him, as in the case of Achan²⁸—but the messenger of the *Beth Din* takes a stone and places it on the coffin in order to fulfil the duty of ‘stoning’ in his case.²⁹
 
 footnotes:
 ²⁷ Cf. M.Ḳ. 15a (Sonc. ed., p. 88).
 ²⁸ Cf. Josh. 7, 26.
-²⁹ Cf. M.Ḳ. loc. cit.
+²⁹ Cf. M.Ḳ. loc. cit., and ‘Eduy. V, 6 (Sonc. ed., p. 35) in the case of Eliezer b. Ḥanok.
 
 
 ###### Tractate Semachot 5:12
@@ -1409,10 +1409,10 @@ footnotes:
 אין נדוי פחות משלשים יום ואין נזיפה פחות משבעה ימים:
 
 
-³⁵. No ban holds for less than thirty days, and no ‘reproof’³⁶ for less than seven days.
+³⁵ No ban holds for less than thirty days, and no ‘reproof’³⁶ for less than seven days.
 
 footnotes:
-³⁵ ibid
+³⁵ ibid.
 ³⁶ As in the case of Miriam (Num. 12, 14f). ‘Reproof’ is a sharp reprimand; e.g. ‘How impudent is that fellow!’, cf. M.Ḳ. 16b (Sonc. ed., p. 102).
 
 
@@ -1424,11 +1424,11 @@ footnotes:
 ר"ג אומר כל שפשטו בו ב"ד אע"פ שחזרו וקרבו אותו אין יוצא בשלום מן העולם:
 
 
-Rabban Gamaliel said: Any one against whom the Sages pronounce excommunication,³⁷ even if they later received him back, does not leave the world in peace.³⁸. 17b (Sonc. ed., p. 110), ‘Whenever the Sages set their eyes against one [the result was] either death or poverty’.
+Rabban Gamaliel said: Any one against whom the Sages pronounce excommunication,³⁷ even if they later received him back, does not leave the world in peace.³⁸
 
 footnotes:
 ³⁷ lit. ‘stretch forth’; GRA and H insert ‘hand’ after the verb.
-³⁸ Cf. ibid
+³⁸ Cf. ibid. 17b (Sonc. ed., p. 110), ‘Whenever the Sages set their eyes against one [the result was] either death or poverty’.
 
 
 
@@ -1476,11 +1476,11 @@ footnotes:
 ביום הראשון אינו (נושא) [נותן] תפילין בשני נותן תפילין (בשלישי) באו אחרים לנחמו חולצן דברי ר"א רבי יהושע אומר ביום הראשון וביום השני אין נותן תפלין בשלישי נותן תפלין באו אחרים לנחמו ה"ז חולצן.
 
 
-On the first day he does not put on the *tefillin;*⁸. 21a (Sonc. ed., p. 134). GRA transposes the names of the two Rabbis in agreement with the Talmud. on the second day he puts them on and if people come to comfort him he takes them off, according to the view of R. Eliezer. R. Joshua said: On the first and second day he does not put on the *tefillin;*⁸. 21a (Sonc. ed., p. 134). GRA transposes the names of the two Rabbis in agreement with the Talmud. on the third day he puts them on and if people come to comfort him he takes them off.⁹
+On the first day he does not put on the *tefillin;*⁸ on the second day he puts them on and if people come to comfort him he takes them off, according to the view of R. Eliezer. R. Joshua said: On the first and second day he does not put on the *tefillin;*⁸ on the third day he puts them on and if people come to comfort him he takes them off.⁹
 
 footnotes:
-⁸ ibid
-⁸ ibid
+⁸ ibid. 21a (Sonc. ed., p. 134). GRA transposes the names of the two Rabbis in agreement with the Talmud.
+⁸ ibid. 21a (Sonc. ed., p. 134). GRA transposes the names of the two Rabbis in agreement with the Talmud.
 ⁹ GRA reads: ‘he does not take them off’; H adds at the end ‘all the seven days’.
 
 
@@ -1507,11 +1507,11 @@ footnotes:
 בא אצל קרוביו ממקום אחר בשני ובשלישי משלים עמהם ברביעי ובחמישי מונה לעצמו ורבי שמעון בן אלעזר אומר מצאן שיושבין אפילו ביום השלישי מונה לעצמו לא מצאן יושבין אפילו בשני מונה לעצמו
 
 
-If he came from another district to his relatives, on the second and third day he completes [the days of his mourning] with them, but from the fourth day he counts [the remaining period of mourning] on his own.¹². (Sonc. ed., p. 138). So GRA; V reads ‘on the fourth and fifth’. R. Simeon b. Eleazar said: If he found them still sitting [as mourners] even if it is the seventh day¹³. V wrongly ‘third day’. he completes [the period] with them; and if he did not find them sitting [as mourners] even if it be the second day he counts on his own.
+If he came from another district to his relatives, on the second and third day he completes [the days of his mourning] with them, but from the fourth day he counts [the remaining period of mourning] on his own.¹² R. Simeon b. Eleazar said: If he found them still sitting [as mourners] even if it is the seventh day¹³ he completes [the period] with them; and if he did not find them sitting [as mourners] even if it be the second day he counts on his own.
 
 footnotes:
-¹² ibid
-¹³ So GRA according to M.Ḳ. loc. cit
+¹² ibid. (Sonc. ed., p. 138). So GRA; V reads ‘on the fourth and fifth’.
+¹³ So GRA according to M.Ḳ. loc. cit. V wrongly ‘third day’.
 
 
 ###### Tractate Semachot 6:6
@@ -1583,12 +1583,12 @@ footnotes:
 
 
 One should not go out with a caravan less than three days before the Sabbath.
-One may not go out to war,²² if it is of a voluntary nature,²³ less than three days before the Sabbath. One may not set out on a ship less than three days before the Sabbath.²⁴.
+One may not go out to war,²² if it is of a voluntary nature,²³ less than three days before the Sabbath. One may not set out on a ship less than three days before the Sabbath.²⁴
 
 footnotes:
 ²² Cf. Tosiftha ‘Erub. IV, 7, Shab. 19a (Sonc. ed., p. 79). The translation follows H’s reading, יוצאין, V has מוציאין which means ‘we do not lead [troops] out’.
 ²³ i.e. a war of conquest, the opposite of ‘a war of obligation’, viz. a war commanded to Israel by God.
-²⁴ Cf. Shab. loc. cit
+²⁴ Cf. Shab. loc. cit.
 
 
 ###### Tractate Semachot 6:11
@@ -1616,13 +1616,13 @@ footnotes:
 שמתחלה לא בנאו שלמה אלא על תנאי שכל מי שיש לו צרה יבא ויתפלל עליה (מלכים א ח׳:ל״ז) רעב כי יהיה בארץ דבר כי יהיה (בארץ) שדפון ירקון ארבה חסיל כי יהיה כי יצר (לאויביו) [לו אויבו] בארץ שעריו כל נגע (ומחלה כלתה) [כל מחלה] כל תפלה כל תחנה אשר תהיה לכל האדם אין לי אלא ליחיד לצבור מנין תלמוד לומר וגם אל הנכרי אשר (יבא) וגו׳ אשר תהיה לכל האדם יכול אפילו מבקש בנים אפילו מבקש נכסים ולא טוב לו ת"ל אשר תדע את לבבו (וגו׳ מה שטוב לו תן לו) כי אתה ידעת לבדך את לבב [כל] בני האדם ומנין שלא יחזיקו במרדן שנא' (שם) אשר ידעון איש נגע לבבו ופרש כפיו אל הבית הזה :
 
 
-From the beginning Solomon built the Temple only on condition that anyone in trouble would come there and pray; as it is stated, *If there be in the land famine, if there be pestilence, if there be blasting or mildew, locust or caterpillar; if their enemy besiege them in the land of their cities; whatsoever plague, whatsoever sickness there be; what prayer and supplication soever be made by any man*.²⁸ I have here only the case of an individual; whence do we know that it also holds good of a community? The text continues, *Of all Thy people Israel*. Whence do we know that it holds good of the non-Jew? The text states, *Moreover concerning the stranger that is not of Thy people Israel*.²⁹. 42. From the words *be made by any man* you might think that it holds good of one who wants children or possessions which will not be for his welfare; hence Scripture states, *For Thou, even Thou only, knowest the hearts of all the children of men*³⁰. 39.—what is good for him do Thou give to him. And whence do we know that this holds good only if they do not continue in their rebellion? As it is stated, *Who shall know every man the plague of his own heart, and spread forth his hands toward this house*.³¹. 38.
+From the beginning Solomon built the Temple only on condition that anyone in trouble would come there and pray; as it is stated, *If there be in the land famine, if there be pestilence, if there be blasting or mildew, locust or caterpillar; if their enemy besiege them in the land of their cities; whatsoever plague, whatsoever sickness there be; what prayer and supplication soever be made by any man*.²⁸ I have here only the case of an individual; whence do we know that it also holds good of a community? The text continues, *Of all Thy people Israel*. Whence do we know that it holds good of the non-Jew? The text states, *Moreover concerning the stranger that is not of Thy people Israel*.²⁹ From the words *be made by any man* you might think that it holds good of one who wants children or possessions which will not be for his welfare; hence Scripture states, *For Thou, even Thou only, knowest the hearts of all the children of men*³⁰—what is good for him do Thou give to him. And whence do we know that this holds good only if they do not continue in their rebellion? As it is stated, *Who shall know every man the plague of his own heart, and spread forth his hands toward this house*.³¹
 
 footnotes:
 ²⁸ 1 Kings 8, 37f.
-²⁹ ibid
-³⁰ ibid
-³¹ ibid
+²⁹ ibid. 42.
+³⁰ ibid. 39.
+³¹ ibid. 38.
 
 
 
@@ -1636,14 +1636,14 @@ footnotes:
 שבת עולה אבילות מן המנין ואינה מפסקת רגלים מפסיקין ואין עולין ר"א אומר [משחרב בהמ"ק] עצרת כשבת רשבג"א ר"ה ויוה"כ כרגלים וחכמים אומרים לא כדברי זה ולא כדברי זה אלא עצרת כרגלים ר"ה ויום הכיפורים כשבת
 
 
-The Sabbath enters into the number of the days of mourning¹ but does not interrupt;² Festivals interrupt³ but do not enter into the number.⁴ R. Eliezer said: Since the destruction of the Temple, ‘*Aẓereth*⁵ (cf. Num. 29, 35) is the complement of Tabernacles. is reckoned as the Sabbath [during the period of mourning]. Rabban Gamaliel⁶ said: New Year and the Day of Atonement are [in this respect] like the Festivals; but the Sages say: The rule is according to the view of neither, but ‘*Aẓereth* is like the Festivals and the New Year and Day of Atonement are like the Sabbath.
+The Sabbath enters into the number of the days of mourning¹ but does not interrupt;² Festivals interrupt³ but do not enter into the number.⁴ R. Eliezer said: Since the destruction of the Temple, ‘*Aẓereth*⁵ is reckoned as the Sabbath [during the period of mourning]. Rabban Gamaliel⁶ said: New Year and the Day of Atonement are [in this respect] like the Festivals; but the Sages say: The rule is according to the view of neither, but ‘*Aẓereth* is like the Festivals and the New Year and Day of Atonement are like the Sabbath.
 
 footnotes:
 ¹ Cf. M.Ḳ. 19a (Sonc. ed., p. 121).
 ² Although all mourning is suspended on the Sabbath it is yet reckoned as one of the seven days, and the remaining days of mourning continue after the Sabbath.
 ³ Cancel the rest of the days of mourning.
 ⁴ If the burial took place during the Festival.
-⁵ lit. ‘solemn assembly’, the name given in Rabbinic literature to Pentecost. The Rabbis regarded this Festival as the complement of Passover in the same way that Shemini ‘Aẓereth
+⁵ lit. ‘solemn assembly’, the name given in Rabbinic literature to Pentecost. The Rabbis regarded this Festival as the complement of Passover in the same way that Shemini ‘Aẓereth (cf. Num. 29, 35) is the complement of Tabernacles.
 ⁶ So GRA; V has ‘Rabban Simeon b. Gamaliel’.
 
 
@@ -1670,10 +1670,10 @@ footnotes:
 אבא שאול אומר הקובר את מתו שלשה ימים קודם הרגל בטל ממנו גזירת שבעה שמנה ימים קודם הרגל בטל ממנו גזירת ל׳ (והלכה כדבריו)
 
 
-Abba Saul said: If one buried his dead three days before a Festival, the restrictions⁹, ‘restrictive measures’, i.e. the prohibitions of a mourner as enumerated in the preceding chapters. appertaining to the seven days’ mourning cease to apply to him; if eight days before a Festival, the restrictions of the thirty days cease to apply¹⁰ (and the ruling is in accordance with this statement).¹¹
+Abba Saul said: If one buried his dead three days before a Festival, the restrictions⁹ appertaining to the seven days’ mourning cease to apply to him; if eight days before a Festival, the restrictions of the thirty days cease to apply¹⁰ (and the ruling is in accordance with this statement).¹¹
 
 footnotes:
-⁹ Heb. gezeroth
+⁹ Heb. gezeroth, ‘restrictive measures’, i.e. the prohibitions of a mourner as enumerated in the preceding chapters.
 ¹⁰ Cf. M.Ḳ. 19b (Sonc. ed., p. 122). By then he has sufficiently done his duty to the dead.
 ¹¹ GRA deletes this clause which is printed by V in brackets.
 
@@ -1740,11 +1740,11 @@ footnotes:
 שלשים יום לאבל שלשים יום לגיהוץ [ל׳ יום לתספורת (ל׳ יום לגיבוי ל׳ יום ליפת תואר) ל' יום לאירוסין] ל׳ יום לנשואין ל׳ יום לבתולות ל׳ יום לאלמנה ל׳ יום ליבמה המדיר את אשתו שלשים יום סתם נזירות ל׳ יום.
 
 
-Thirty are the days of mourning.¹⁸ For thirty days he may not put on pressed clothes¹⁹, I, p. 581, n. 375. or cut his hair. Thirty days are allowed for the collection of debts; thirty days must elapse before a captive woman of ‘goodly form’²⁰ may be taken to wife; thirty days in the case of betrothal; thirty days in the case of marriage; thirty days within which a charge of lack of virginity can be made; thirty days are granted to a widow about to remarry to make her preparations; thirty days for a sister-in-law [after her levirate marriage to declare, ‘He has not cohabited with me’]. If a man forbade his wife by vow to have any benefit from him [the prohibition lasts] thirty days. The vow of a Nazirite of unspecified duration [remains in force] for thirty days.
+Thirty are the days of mourning.¹⁸ For thirty days he may not put on pressed clothes¹⁹ or cut his hair. Thirty days are allowed for the collection of debts; thirty days must elapse before a captive woman of ‘goodly form’²⁰ may be taken to wife; thirty days in the case of betrothal; thirty days in the case of marriage; thirty days within which a charge of lack of virginity can be made; thirty days are granted to a widow about to remarry to make her preparations; thirty days for a sister-in-law [after her levirate marriage to declare, ‘He has not cohabited with me’]. If a man forbade his wife by vow to have any benefit from him [the prohibition lasts] thirty days. The vow of a Nazirite of unspecified duration [remains in force] for thirty days.
 
 footnotes:
 ¹⁸ All the points mentioned in this Rule are discussed in the continuation.
-¹⁹ i.e. clothes ironed or pressed smooth of creases; cf. Krauss, Talmudische Archäologie
+¹⁹ i.e. clothes ironed or pressed smooth of creases; cf. Krauss, Talmudische Archäologie, I, p. 581, n. 375.
 ²⁰ Cf. Deut. 21, 11.
 
 
@@ -1756,10 +1756,10 @@ footnotes:
 כיצד לאיבול שנאמר (דברים ל״ד:ח׳) ויבכו בני ישראל את משה בערבות מואב ל' יום.
 
 
-Whence [thirty days] for mourning? As it is stated, *And the children of Israel wept for Moses in the plains of Moab thirty days*.²¹. XXXIV, 8.
+Whence [thirty days] for mourning? As it is stated, *And the children of Israel wept for Moses in the plains of Moab thirty days*.²¹
 
 footnotes:
-²¹ ibid
+²¹ ibid. XXXIV, 8.
 
 
 ###### Tractate Semachot 7:10
@@ -1805,23 +1805,23 @@ footnotes:
 כיצד ליפת תואר (דברים כ״א:י״א) וחשקת בה ולקחת לך לאשה מגלחת ראשה ומעברת צפרניה דברי רבי מאיר ר"ע אומר מגדלת את ראשה ומגדלת את צפרניה ר"א אומר נאמר מעשה בראש ונאמר מעשה בצפרנים מה מעשה האמור בראש נטילת שער אף מעשה האמור בצפרנים נטילת צפרנים ר"ע אומר נאמר מעשה בראש ונאמר מעשה בצפרנים מה מעשה האמור בראש ניוול אף מעשה האמור בצפרנים ניוול. ראיה לר"א (שמואל ב י״ט:כ״ה) ומפיבושת בן שאול ירד לקראת המלך לא עשה רגליו ולא עשה שפמו ראיה לר"ע (דניאל ד׳:ל׳) שעריה כנשרין [רבה] וטפרוהי כצפרין. (דברים כ״א:י״ג) והסירה את שמלת שביה היו עליה בגדים לבנים והן נאים לה שחורים והן נאין לה שירים ונזמים וטבעות מעבירין אותן הימנה כדי שתהא יושבת ורואה בניוולה [וישבה בביתך כדי שתהא יושבת בתוך ביתו נכנס ורואה בניוולה] ובכתה את אביה ואת אמה ודאי דברי ר"א ר"ע אומר אין אביה ואמה אלא עבודת כוכבים שנא׳ (ירמיהו ב׳:כ״ז) אומרים לעץ אבי אתה ולאבן את ילידתנו ירח זה ירח ושאר כל הנשים ג׳ חדשים דברי רבי ר"ע אומר ובכתה את אביה ואת אמה ירח הרי ג׳ ימים הרי זה ב׳ חדשים ואח"כ תבא אליה ובעלתה לרבות את השלישי בד"א בזמן שאינה רוצה להתגייר אבל אם רוצה להתגייר מטבילה ומשחררה ומותר בה מיד רשב"א אומר בתחלה מטבילה לשם שפחה ומשחררה ומותר בה מיד וכל כך למה (כדי שלא יתערב זרע הקודש בעמי הארצות) מוטב שיאכלו בני ישראל בשר מיתות ולא שחוטה בשר נבילה לבדה
 
 
-How is it with a woman of ‘goodly form’? [It is stated,] *And thou hast a desire unto her, and wouldest take her to thee to wife; then thou shalt bring her home to thy house; and she shall shave her head, and pare her nails*.³⁰ [This means that] she shall shave her head and cut her nails, so the view of R. Eliezer;³¹. The Heb. verb, the meaning of which is disputed, is lit. ‘do’. R. ‘Aḳiba [takes the meaning to be,] she lets the hair of her head grow long and lets her nails grow. R. Eliezer said: An act is mentioned in respect of the head³². and an act is mentioned in respect of her nails;³³. as the former signifies removal of the hair so the latter signifies removal of the nails. R. ‘Aḳiba said: An act is mentioned in respect of the head and an act is mentioned in respect of the nails; as disfigurement is the purpose of the former so is disfigurement the purpose of the latter. There is a support for R. Eliezer [in the verse], *And Mephibosheth the son of Saul came down to meet the king; and he had neither dressed his feet, nor trimmed his beard*.³⁴ is lit. ‘done’. There is a support for R. ‘Aḳiba [in the verse], *Till his hair was grown like eagles’ feathers, and his nails like birds’ claws*.³⁵
-*And she shall put the raiment of her captivity from off her*.³⁶ If she wore white garments and they were comely for her, black garments and they were comely for her,³⁷ bracelets, nose-rings or rings, they are taken away from her so that she should sit and appear in her disfigurement. *And she shall remain in thy house:*³⁸. so that while she remains in his house he enters and sees her in her disfigurement. *And bewail her father and her mother:*³⁹. this means her actual father and mother, in the view of R. Eliezer; but R. ‘Aḳiba explains that *her father and her mother* refers to the idols [which she worshipped], as it is stated, *Who say to a stock: ‘Thou art my father’, and to a stone: ‘Thou hast brought us forth’*.⁴⁰
-*A month of days*⁴¹., E.V. *a full month*. The translation follows the emended text of GRA.—i.e. thirty days. R. Simeon b. Eleazar said: [It means] three months, as it is stated, *And bewail her father and her mother a month*, i.e. one month, *of days* signifies [with the former] two months, *and after that* [is added in the text] to include the third month, [the purpose being] that the holy seed shall not be mingled with that of other peoples. When does this apply? Only if she does not wish to become a proselyte; but if she is willing to become a proselyte, he has her immersed [in the ritual bath] and emancipates her, and is permitted to marry her forthwith. R. Simeon b. Eleazar said: Even if she is not willing⁴² at first, he has her immersed as a handmaid, emancipates her and may marry her forthwith. Why all this [procedure]? In order that the holy seed should not be mingled with that of other peoples.⁴³ It is better for Israelites to eat the flesh of animals about to die, yet ritually slaughtered, than the flesh of dying animals which definitely perished.⁴⁴
+How is it with a woman of ‘goodly form’? [It is stated,] *And thou hast a desire unto her, and wouldest take her to thee to wife; then thou shalt bring her home to thy house; and she shall shave her head, and pare her nails*.³⁰ [This means that] she shall shave her head and cut her nails, so the view of R. Eliezer;³¹ R. ‘Aḳiba [takes the meaning to be,] she lets the hair of her head grow long and lets her nails grow. R. Eliezer said: An act is mentioned in respect of the head³² and an act is mentioned in respect of her nails;³³ as the former signifies removal of the hair so the latter signifies removal of the nails. R. ‘Aḳiba said: An act is mentioned in respect of the head and an act is mentioned in respect of the nails; as disfigurement is the purpose of the former so is disfigurement the purpose of the latter. There is a support for R. Eliezer [in the verse], *And Mephibosheth the son of Saul came down to meet the king; and he had neither dressed his feet, nor trimmed his beard*.³⁴ There is a support for R. ‘Aḳiba [in the verse], *Till his hair was grown like eagles’ feathers, and his nails like birds’ claws*.³⁵
+*And she shall put the raiment of her captivity from off her*.³⁶ If she wore white garments and they were comely for her, black garments and they were comely for her,³⁷ bracelets, nose-rings or rings, they are taken away from her so that she should sit and appear in her disfigurement. *And she shall remain in thy house:*³⁸ so that while she remains in his house he enters and sees her in her disfigurement. *And bewail her father and her mother:*³⁹ this means her actual father and mother, in the view of R. Eliezer; but R. ‘Aḳiba explains that *her father and her mother* refers to the idols [which she worshipped], as it is stated, *Who say to a stock: ‘Thou art my father’, and to a stone: ‘Thou hast brought us forth’*.⁴⁰
+*A month of days*⁴¹—i.e. thirty days. R. Simeon b. Eleazar said: [It means] three months, as it is stated, *And bewail her father and her mother a month*, i.e. one month, *of days* signifies [with the former] two months, *and after that* [is added in the text] to include the third month, [the purpose being] that the holy seed shall not be mingled with that of other peoples. When does this apply? Only if she does not wish to become a proselyte; but if she is willing to become a proselyte, he has her immersed [in the ritual bath] and emancipates her, and is permitted to marry her forthwith. R. Simeon b. Eleazar said: Even if she is not willing⁴² at first, he has her immersed as a handmaid, emancipates her and may marry her forthwith. Why all this [procedure]? In order that the holy seed should not be mingled with that of other peoples.⁴³ It is better for Israelites to eat the flesh of animals about to die, yet ritually slaughtered, than the flesh of dying animals which definitely perished.⁴⁴
 
 footnotes:
 ³⁰ Deut. 21, 11f; cf. Yeb. 48a (Sonc. ed., p. 316).
-³¹ The text is so corrected by GRA and H in accordance with Yeb. loc. cit
-³² She shall shave her head
-³³ And ‘do’ her nails
-³⁴ 2 Sam. 19, 25, where the word for trimmed
+³¹ The text is so corrected by GRA and H in accordance with Yeb. loc. cit. The Heb. verb, the meaning of which is disputed, is lit. ‘do’.
+³² She shall shave her head.
+³³ And ‘do’ her nails.
+³⁴ 2 Sam. 19, 25, where the word for trimmed is lit. ‘done’.
 ³⁵ Dan. 4, 30. The ‘support’ is here not the usage of the verb but the idea that letting the nails grow is a disfigurement.
 ³⁶ Deut. 21, 13, i.e. waits before he may marry her.
 ³⁷ H reads: ‘If she wore beautiful garments she is clothed in black garments; if she had on … taken away from her to make her look ugly’.
-³⁸ Deut. ibid
-³⁹ ibid
+³⁸ Deut. ibid.
+³⁹ ibid.
 ⁴⁰ Jer. 2, 27.
-⁴¹ Deut, ibid
+⁴¹ Deut, ibid., E.V. a full month. The translation follows the emended text of GRA.
 ⁴² Added by GRA.
 ⁴³ The question and answer are deleted by GRA.
 ⁴⁴ And were not ritually slaughtered. The intention is that the procedure is based on the principle of the lesser evil. It is better for the man to be married to the woman rather than just cohabit with her (cf. Ḳid. 21b, 22a, Sonc. ed., p. 104). The last word of the sentence should be read as בודאי (definitely) instead of לבדה (alone).
@@ -1849,13 +1849,13 @@ footnotes:
 כיצד לנשואין אסור לעשות סעודת נשואין בתוך ל׳ יום אבל אם טבח טבחו ומת אביו או חמיו ה"ז כונס ובועל בעילת מצוה ופורש לאחר שבעה בד"א בזמן שמת אביו או חמיו אבל אם מתה אשתו אסור לו לישא אשה אחרת עד שישלמו לו ג׳ רגלים רבי יהודה אומר שני רגלים וכונס בשלישי בד"א בזמן שיש לו בנים אבל אין לו בנים או שהיו לו בנים קטנים מותר לו לישא אשה אחרת בתוך ל׳ יום. מעשה שמתה אשתו של ר׳ טרפון ואמר לאחות אשתו בתוך האבל התכנסי ותגדלי את בני אחותיך אעפ"כ לא בא עליה אלא לאחר ל׳ יום.
 
 
-How is it with marriage? It is forbidden to hold a marriage feast within the thirty days [of mourning], but if his meat is prepared⁴⁶ and his father or mother-in-law⁴⁷ died, he brings the bride into the bridal chamber, performs the act of consummation and then separates himself from her [until] after the seven days.⁴⁸ When does this apply? Only if his father or mother-in-law died; but if his wife died, he is forbidden to remarry until three Festivals have gone by. R. Judah said: Until two Festivals have gone by, and he brings [her into the marital chamber] on the third. When does this apply? Only if he has children, but if he has no children or his children are young, it is permitted for him to remarry within thirty days.⁴⁹. It happened that R. Ṭarfon’s wife died, and he said to her sister within the days of mourning, ‘Be my wife and bring up your sister’s children’. Nevertheless he did not cohabit with her until after the thirty days.
+How is it with marriage? It is forbidden to hold a marriage feast within the thirty days [of mourning], but if his meat is prepared⁴⁶ and his father or mother-in-law⁴⁷ died, he brings the bride into the bridal chamber, performs the act of consummation and then separates himself from her [until] after the seven days.⁴⁸ When does this apply? Only if his father or mother-in-law died; but if his wife died, he is forbidden to remarry until three Festivals have gone by. R. Judah said: Until two Festivals have gone by, and he brings [her into the marital chamber] on the third. When does this apply? Only if he has children, but if he has no children or his children are young, it is permitted for him to remarry within thirty days.⁴⁹ It happened that R. Ṭarfon’s wife died, and he said to her sister within the days of mourning, ‘Be my wife and bring up your sister’s children’. Nevertheless he did not cohabit with her until after the thirty days.
 
 footnotes:
 ⁴⁶ Cf. Keth. 4a (Sonc. ed., p. 11).
 ⁴⁷ So GRA instead of V ‘father-in-law’, and again later in this paragraph.
 ⁴⁸ Only in an extreme contingency like this is a mourner permitted to hold the marriage-feast.
-⁴⁹ Cf. M.Ḳ. loc. cit
+⁴⁹ Cf. M.Ḳ. loc. cit.
 
 
 ###### Tractate Semachot 7:15
@@ -1895,12 +1895,12 @@ footnotes:
 כיצד ליבמה היבמה שאמרה בתוך שלשים יום לא נבעלתי כופין אותו שיחלוץ לה לאחר ל׳ יום [אין כופין אותו לחלוץ]
 
 
-How is it with a sister-in-law?⁵³. If a sister-in-law declared within thirty days [after the levirate marriage], ‘I have had no cohabitation’,⁵⁴ [the levir] is compelled to give her *ḥaliẓah*, but [if her declaration was made] after thirty days, he is not compelled⁵⁵., ‘he is requested to give her *ḥaliẓah*’. to give her *ḥaliẓah*.
+How is it with a sister-in-law?⁵³ If a sister-in-law declared within thirty days [after the levirate marriage], ‘I have had no cohabitation’,⁵⁴ [the levir] is compelled to give her *ḥaliẓah*, but [if her declaration was made] after thirty days, he is not compelled⁵⁵ to give her *ḥaliẓah*.
 
 footnotes:
-⁵³ Cf. Yeb. loc. cit
+⁵³ Cf. Yeb. loc. cit.
 ⁵⁴ And he denies her allegation.
-⁵⁵ GRA reads with Yeb. loc. cit
+⁵⁵ GRA reads with Yeb. loc. cit., ‘he is requested to give her ḥaliẓah’.
 
 
 ###### Tractate Semachot 7:18
@@ -1927,11 +1927,11 @@ footnotes:
 סתם נזירות ל׳ יום בין שאמר הריני נזיר ל׳ יום בין שאמר הריני נזיר בתחלת ל׳ יום סתם נזירות ל' יום והרי שהשלים נזירות בחו"ל ואח"כ בא לארץ ב"ש אומרים נזיר ל׳ יום וב"ה אומרים נזיר בתחלה
 
 
-[How is it with a Nazirite whose vow is of unspecified duration?]⁵⁹ The vow of a Nazirite which is of unspecified duration [remains in force] thirty days.⁶⁰ [*holy*] in Num. 6, 5. Whether he declared, ‘Behold I am a Nazirite’ without qualification, or he declared, ‘Behold I am a Nazirite for one day’, his status as a Nazirite lasts thirty days.⁶¹ If he completed his period as a Nazirite outside the land of Israel⁶² and later returned there, [47*a*] Beth Shammai said that he remains a Nazirite for thirty days, and Beth Hillel said that he [reverts to the] beginning of his status as a Nazirite.⁶³
+[How is it with a Nazirite whose vow is of unspecified duration?]⁵⁹ The vow of a Nazirite which is of unspecified duration [remains in force] thirty days.⁶⁰ Whether he declared, ‘Behold I am a Nazirite’ without qualification, or he declared, ‘Behold I am a Nazirite for one day’, his status as a Nazirite lasts thirty days.⁶¹ If he completed his period as a Nazirite outside the land of Israel⁶² and later returned there, [47*a*] Beth Shammai said that he remains a Nazirite for thirty days, and Beth Hillel said that he [reverts to the] beginning of his status as a Nazirite.⁶³
 
 footnotes:
 ⁵⁹ Cf. Num. 6, Nazir 5a (Sonc. ed., p. 16).
-⁶⁰ The period of thirty days is based on the numerical value of the word yihyeh, he shall be
+⁶⁰ The period of thirty days is based on the numerical value of the word yihyeh, he shall be [holy] in Num. 6, 5.
 ⁶¹ So GRA.
 ⁶² Where the laws incumbent on a Nazirite cannot be carried out effectively.
 ⁶³ i.e. he has to start afresh; cf. ‘Eduy. IV, 11 (Sonc. ed., p. 28).
@@ -2015,13 +2015,13 @@ footnotes:
 הנוטע והמבריך והמרכיב ל׳ יום לפני ר"ה עלתה לו שנה ומותר לקיימן בשביעית פחות מכאן לא עלתה לו השנה ואין מותר לקיימן בשביעית רבי יהודה אומר כל הרכבה שאינה קולטת לג׳ ימים שוב אינה קולטת ר"ש ור׳ יוסי אומרים כל הרכבה שאינה קולטת לשתי שבתות אינה הרכבה פירותי' של נטיעה זו אסורין עד חמשה עשר בשבט:
 
 
-⁸² If one plants, bends over⁸³ or grafts a tree within thirty days of the New Year, a year has passed for him [by the New Year]⁸⁴ cf. Lev. 19, 23ff. and he may preserve the growth during the seventh year; otherwise a year has not passed for him and he may not preserve the growth in the seventh year. R. Judah said: Any grafting which does not take root within three days will never do so. R. Simeon and R. Jose said: Any grafting which does not take root within two weeks is no grafting. The fruit of such a planting is forbidden until the fifteenth of *Shebaṭ*.⁸⁵ are reckoned to have been completed by the previous New Year.
+⁸² If one plants, bends over⁸³ or grafts a tree within thirty days of the New Year, a year has passed for him [by the New Year]⁸⁴ and he may preserve the growth during the seventh year; otherwise a year has not passed for him and he may not preserve the growth in the seventh year. R. Judah said: Any grafting which does not take root within three days will never do so. R. Simeon and R. Jose said: Any grafting which does not take root within two weeks is no grafting. The fruit of such a planting is forbidden until the fifteenth of *Shebaṭ*.⁸⁵
 
 footnotes:
 ⁸² Cf. Shebi. II, 6 (Sonc. ed., p. 151).
 ⁸³ viz. a branch from a tree and plants it in the ground without separating it from the parent tree.
-⁸⁴ i.e. the thirty days count as a full year of the three years in connection with ‘orlah;
-⁸⁵ ‘The New Year for trees’, although the three years of ‘orlah
+⁸⁴ i.e. the thirty days count as a full year of the three years in connection with ‘orlah; cf. Lev. 19, 23ff.
+⁸⁵ ‘The New Year for trees’, although the three years of ‘orlah are reckoned to have been completed by the previous New Year.
 
 
 
@@ -2035,12 +2035,12 @@ footnotes:
 יוצאין לבית הקברות ופוקדין על המתים עד ג׳ ימים ואין חוששין משום דרכי האמורי מעשה שפקדו אחד וחיה עשרים וחמשה שנים ואח"כ מת. אחר והוליד ה׳ בנים ואח"כ מת.
 
 
-We go out to the cemetery and examine¹ Y.D., §394. the dead within three days and do not fear [being suspected of] superstitious practices.² It once happened that [a man who was buried] was examined [and found to be living], and he lived for twenty-five years and then died. Another³ which omits ‘another’, this refers to the same man. [so examined lived and] begat five children before he died.
+We go out to the cemetery and examine¹ the dead within three days and do not fear [being suspected of] superstitious practices.² It once happened that [a man who was buried] was examined [and found to be living], and he lived for twenty-five years and then died. Another³ [so examined lived and] begat five children before he died.
 
 footnotes:
-¹ To see if by chance there is life in them. This was the practice in ancient times when the dead were buried in caves and it was only necessary to lift the lid of the coffin to make an inspection. Cf. Ṭur
+¹ To see if by chance there is life in them. This was the practice in ancient times when the dead were buried in caves and it was only necessary to lift the lid of the coffin to make an inspection. Cf. Ṭur Y.D., §394.
 ² lit. ‘the ways of the Amorites’. For examples of such practices, cf. Shab. 67a, b (Sonc. ed., pp. 320ff).
-³ According to the reading of the Ṭur
+³ According to the reading of the Ṭur which omits ‘another’, this refers to the same man.
 
 
 ###### Tractate Semachot 8:2
@@ -2114,10 +2114,10 @@ footnotes:
 שורפין שריפה למלכים ואין שורפין שריפה לנשיאים וכשמת ר"ג הזקן שרף אונקלוס הגר יותר משמנים מנה אמרו לו מה ראית אמר להם כתיב (ירמיהו ל״ד:ה׳) בשלום תמות ובמשרפות אבותיך וגו׳ ואין ר"ג יפה יותר ממאה מלכים שאין בהם צורך.
 
 
-We may burn articles at the funeral of kings but not at the funeral of princes.¹⁵ GRA reads: ‘As we burn articles at the funeral of kings, so do we likewise at the funeral of princes’. When Rabban Gamaliel the Elder died, the proselyte Onḳelos burnt after him more than eighty Tyrian *minas*. They asked him, ‘What was your purpose in doing this?’ He replied, ‘It is written, *Thou*¹⁶ *shalt die in peace; and with the burnings of thy fathers, the former kings that were before thee, so shall they make a burning for thee*.¹⁷ And is not Rabban Gamaliel worth more than a hundred useless kings?’
+We may burn articles at the funeral of kings but not at the funeral of princes.¹⁵ When Rabban Gamaliel the Elder died, the proselyte Onḳelos burnt after him more than eighty Tyrian *minas*. They asked him, ‘What was your purpose in doing this?’ He replied, ‘It is written, *Thou*¹⁶ *shalt die in peace; and with the burnings of thy fathers, the former kings that were before thee, so shall they make a burning for thee*.¹⁷ And is not Rabban Gamaliel worth more than a hundred useless kings?’
 
 footnotes:
-¹⁵ Cf. ‘A.Z. loc. cit.
+¹⁵ Cf. ‘A.Z. loc. cit. GRA reads: ‘As we burn articles at the funeral of kings, so do we likewise at the funeral of princes’.
 ¹⁶ Addressed to Zedekiah, king of Judah.
 ¹⁷ Jer. 34, 5.
 
@@ -2130,13 +2130,13 @@ footnotes:
 סותרים שערות של כלות ומגלים פניהן של חתנים ונותנין בריתו וקולמסו בצידו ואין חוששין משום דרכי האמורי (וכשנכנס ר"ג הזקן מצא שמנה אמר מי הוא זה שנכנס שלא ברשות עמד לו שמואל הקטן ברגליו וא"ר הלכה נכנסתי לשאול אמר לו אלדד ומידד שכל ישראל יודעין שאילו אמרתי שלא יכנסו אלא שנים שהיית אחד מהן אמר לו) ותולין מפתחו ופנקסו של מת בארונו של מת מפני עגמת נפש וכשמת שמואל הקטן תלו מפתחו ופנקסו בארונו מפני שלא היה לו בן והיה ר"ג הזקן ור"א (בן עזריה) מספידין עליו ואומרים על זה נאה לבכות על זה נאה להתאבל מלכים מתים ומניחים כתריהם לבניהם עשירים מתים ומניחים עושר לבניהם שמואל הקטן נטל כל החמודות שבעולם והלך לו וכך אמר בשעת מיתתו שמעון וישמעאל לחרבא ושאר כל עמא לביזא עקן סגיאין יהוון אחריהם ובלשון ארמית אמרן
 
 
-We cover the hair of [dead] brides, uncover the face of [dead] bridegrooms,¹⁸ and place ink and pen at their side,¹⁹ for his bride. and we do not fear [being suspected of] superstitious practices.
+We cover the hair of [dead] brides, uncover the face of [dead] bridegrooms,¹⁸ and place ink and pen at their side,¹⁹ and we do not fear [being suspected of] superstitious practices.
 ²⁰(When Rabban Gamaliel the Elder entered [the meeting place of the Rabbis to intercalate the year], he found eight [present]. He asked, ‘Who is it that entered without permission?’ Samuel the Small arose and said, ‘Rabbi, I entered only to inquire about the law [of intercalation]’.²¹ He answered, ‘O Eldad and Medad,²² all Israel know that if I had ordered that only two should enter, you would have been one [of them] to enter’.)²³
 We suspend the key and writing-tablet of a dead man from his coffin from grief of soul. When Samuel the Small died, they suspended his key and writing-tablet from his coffin because he had no son, and when Rabban Gamaliel the Elder and R. Eleazar delivered their funeral orations over him, they exclaimed, ‘For this one it is fitting to weep, for this one it is fitting to mourn. When kings die they leave their crowns to their sons; when wealthy men die they leave their riches to their children; but Samuel the Small has taken away with him all the desirable things in the world and has departed’. And thus he²⁴ spoke at the time of his death, ‘Simeon [b. Gamaliel] and Ishmael [the son of Elisha the High Priest]²⁵ are destined for the sword and the rest of the people for spoliation; great distress will befall [Israel] after them’. He uttered these words in Aramaic.
 
 footnotes:
 ¹⁸ As a sign of grief.
-¹⁹ As if to say that had the bridegroom lived he would have written a kethubah
+¹⁹ As if to say that had the bridegroom lived he would have written a kethubah for his bride.
 ²⁰ GRA deletes this paragraph which is printed by V in brackets. It has no relevance to the context and is derived from Sanh. 11a (Sonc. ed., p. 44). The text is in great disorder.
 ²¹ And not to take part in the proceedings without invitation.
 ²² Cf. Num. 11, 26. They were worthy that the Spirit of God should alight upon them.
@@ -2154,7 +2154,7 @@ footnotes:
 
 
 ²⁶ When R. Simeon b. Gamaliel and R. Ishmael came [to be tried], it was decreed against them that they should be put to death. Whereupon R. Ishmael broke into tears; and R. Simeon said to him, ‘*Abrek*,²⁷ why do you weep? Two steps more²⁸ and you will be in the bosom of the righteous, and yet you weep!’ He replied, ‘Do I then weep because we are about to be executed? It is because we are about to be executed [in the same way] as murderers and desecrators of the Sabbath’. He said to him, ‘Perhaps you were having a meal or you were sleeping when a woman came to ask [a ruling] concerning her ritual impurity or her cleanness, and your servant told her that you were asleep. And the Torah states, *Ye shall not aflict*²⁹ *any widow or fatherless child. If thou afflict them in any wise*—*for if they cry at all unto Me, I will surely hear their cry*.³⁰ And what is written after this? *My wrath shall wax hot, and I will kill you with the sword*’. Some say that it was [47*b*] R. Simeon b. Gamaliel who was weeping and R. Ishmael who answered him in these words.
-When R. Simeon and R. Ishmael were executed and the report reached R. ‘Aḳiba and R. Judah b. Baba, they arose, girded their loins with sackcloth, rent their garments and exclaimed, ‘Our brother-Israelites, if good were destined to come to the world, at first none would receive it but R. Simeon and R. Ishmael; but now that it is revealed before Him Who spake and the universe came into being that eventually great punishments will come upon the world, they have consequently been taken out of the world; [as it is stated,] *The righteous perisheth, and no man layeth it to heart*,³¹ and it continues, *He entereth into peace, they rest in their beds*’.³². 2.
+When R. Simeon and R. Ishmael were executed and the report reached R. ‘Aḳiba and R. Judah b. Baba, they arose, girded their loins with sackcloth, rent their garments and exclaimed, ‘Our brother-Israelites, if good were destined to come to the world, at first none would receive it but R. Simeon and R. Ishmael; but now that it is revealed before Him Who spake and the universe came into being that eventually great punishments will come upon the world, they have consequently been taken out of the world; [as it is stated,] *The righteous perisheth, and no man layeth it to heart*,³¹ and it continues, *He entereth into peace, they rest in their beds*’.³²
 
 footnotes:
 ²⁶ [Cf. ARN XXXVIII, 3, above pp. 191ff.]
@@ -2163,7 +2163,7 @@ footnotes:
 ²⁹ Keeping an anxious woman waiting is a form of affliction.
 ³⁰ Ex. 22, 21f.
 ³¹ Isa. 57, 1.
-³² ibid
+³² ibid. 2.
 
 
 ###### Tractate Semachot 8:9
@@ -2174,16 +2174,16 @@ footnotes:
 וכשנהרג ר"ע בקיסרי באתה שמועה אצל רבי יהודה בן בבא ואצל רבי חנניה בן תרדיון עמדו וחגרו שקים את מתניהם וקרעו את בגדיהם ואמרו אחינו שמעונו לא נהרג ר"ע (לא נהרג שנחשד) על הגזל ולא על שלא עמל בתורה בכל כחו לא נהרג ר"ע אלא למופת שנאמר (יחזקאל כד) והיה יחזקאל לכם למופת ככל אשר וגו׳ וידעתם כי אני ה׳ מכאן ועד ימים מועטים לא ימצא מקום בא"י שלא יהיו שם מושלכין בו שנאמר (ירמיה ט) דבר [כה] נאם ה׳ (והיתה) [ונפלה] נבלת האדם כדומן וגו׳ אמרו לא עברו ימים עד שבא בולמוס ועירבב את העולם מכאן ועד י"ב חדש [פסקו בולאות שביהודה שנאמר (ישעיה לב) חרדו שאננות רגזה בוטחות שאננות אלו בולאות שביהודה בוטחות אלו קורקסיאות] לא היה בו לשון בטוחות אלא טרכסיו אמר לא באו י"ב חדש עד שנתקיים להם מה שאמר
 
 
-When R. ‘Aḳiba was executed in Caesarea and the news reached R. Judah b. Baba and R. Ḥanina b. Teradion, they arose, girded themselves in sackcloth, rent their garments and exclaimed, ‘Our brethren, hearken unto us! R. ‘Aḳiba was not executed for robbery or because he did not labour in the Torah with all his strength. He has only been put to death as a sign,³³ as it is stated, *Thus shall Ezekiel be unto you a sign; according to all that he hath done shall ye do; when this cometh, then shall ye know that I am the Lord God*.³⁴ Within a short while there will be no place found in the land of Israel where no [slain] will be cast forth, as it is stated, *Speak: Thus saith the Lord*—*And the carcasses of men fall as dung upon the open field, and as the handful after the harvestman, which none gathereth’*.³⁵ It is reported that it was not long before war came and disturbed the world, and within twelve months the municipalities³⁶, the Greek for ‘senate, city-council’. Büchler, *The Economic Conditions of Judaea*, p. 28, n. 2, defines the term as ‘open places as opposed to fortified towns’. in Judea ceased; as it is stated, *Tremble, ye women that are at ease; be troubled, ye confident ones:*³⁷ *Ye women that are at ease* refers to the municipalities in Judea, *ye confident ones* refers to the fortified towns.³⁸ *Confident ones* is nothing else than a term for walled cities.³⁹ which Jastrow takes to be a corruption of *kerakim*, ‘walled cities’. [The sentence is apparently a marginal note, and it is difficult to see how a common word should have been misread as an unusual one. Krauss, *Lehnwörter*, pp. 274f more probably ‘enclosures’.] It is reported that twelve months had not passed before what had been said was fulfilled.
+When R. ‘Aḳiba was executed in Caesarea and the news reached R. Judah b. Baba and R. Ḥanina b. Teradion, they arose, girded themselves in sackcloth, rent their garments and exclaimed, ‘Our brethren, hearken unto us! R. ‘Aḳiba was not executed for robbery or because he did not labour in the Torah with all his strength. He has only been put to death as a sign,³³ as it is stated, *Thus shall Ezekiel be unto you a sign; according to all that he hath done shall ye do; when this cometh, then shall ye know that I am the Lord God*.³⁴ Within a short while there will be no place found in the land of Israel where no [slain] will be cast forth, as it is stated, *Speak: Thus saith the Lord*—*And the carcasses of men fall as dung upon the open field, and as the handful after the harvestman, which none gathereth’*.³⁵ It is reported that it was not long before war came and disturbed the world, and within twelve months the municipalities³⁶ in Judea ceased; as it is stated, *Tremble, ye women that are at ease; be troubled, ye confident ones:*³⁷ *Ye women that are at ease* refers to the municipalities in Judea, *ye confident ones* refers to the fortified towns.³⁸ *Confident ones* is nothing else than a term for walled cities.³⁹ It is reported that twelve months had not passed before what had been said was fulfilled.
 
 footnotes:
 ³³ Of great misfortunes to come.
 ³⁴ Ezek. 24, 24; verses 15-27 describe the symbols of Ezekiel’s bereavement.
 ³⁵ Jer. 9, 21.
-³⁶ Heb. bula’oth
+³⁶ Heb. bula’oth, the Greek for ‘senate, city-council’. Büchler, The Economic Conditions of Judaea, p. 28, n. 2, defines the term as ‘open places as opposed to fortified towns’.
 ³⁷ Isa. 32, 11.
 ³⁸ Cf. Büchler, loc. cit.
-³⁹ Heb. ṭeraksin
+³⁹ Heb. ṭeraksin which Jastrow takes to be a corruption of kerakim, ‘walled cities’. [The sentence is apparently a marginal note, and it is difficult to see how a common word should have been misread as an unusual one. Krauss, Lehnwörter, pp. 274f more probably ‘enclosures’.]
 
 
 ###### Tractate Semachot 8:10
@@ -2230,17 +2230,17 @@ footnotes:
 רבי עקיבא אומר ד׳ בנים למלך אחד לוקה ושותק ואחד לוקה ומבעט ואחד לוקה ומתחנן ואחד לוקה ואומר לאביו הלקני. אברהם לוקה ושותק שנא׳ (בראשית כב) קח נא את בנך את יחידך אשר אהבת את יצחק והעלהו לעולה היה לו לומר אתמול אמרת לי (שם כא) כי ביצחק יקרא לך זרע שנאמר (שם כב) וישכם אברהם בבקר וגו׳ איוב לוקה ומבעט שנאמר (איוב י) אומר אל אלוה אל (תריבני) [תרשיעני] הודיעני על מה תריבני. חזקיה לוקה ומתחנן שנאמר (מלבים ב כ) ויתפלל (חזקיה) אל ה׳ וגו׳ וי"א חזקיה לוקה ומבעט אח"כ היה לו לומר והטוב בעיניך עשיתי. דוד אמר לאביו הלקני שנאמר (תהלים נא) הרב כבסני מעוני ומחטאתי טהרני:
 
 
-⁴⁹, pp. 165ff and his comment upon the use of the verb *ba‘aṭ*, lit. ‘kick’ in the sense of ‘protest’.] R. ‘Aḳiba said: A king had four sons. One was silent when punished, another protested when punished, another begged for mercy when punished, and another when punished said to his father, ‘Go on punishing me’. Abraham remained silent when punished, as it is stated, *Take now thy son, thine only son, whom thou lovest, even Isaac … and offer him there for a burnt-offering*.⁵⁰ He could have argued, ‘Yesterday You said to me, *For in Isaac shall seed be called to thee!*’⁵¹. XXI, 12. Then it is stated, *And Abraham rose early in the morning*.⁵². XXII, 3. He submitted to God’s decree in silence. Job protested when punished, as it is stated, *I will say unto God: Do not condemn me; make me know wherefore Thou contendest with me*.⁵³ Hezekiah besought God for mercy when punished, as it is stated, *Then he turned his face to the wall, and prayed unto the Lord, saying*,⁵⁴ etc. Some say that Hezekiah protested when he was punished since he later added, *And have done that which is good in Thy sight*.⁵⁵. 3. The verse, in which he claimed innocence, is understood as a protest against his fate. David [when punished] said to his Father, ‘Continue to punish me’, as it is stated, *Wash me thoroughly from mine iniquity, and cleanse me from my sin*.⁵⁶.
+⁴⁹ R. ‘Aḳiba said: A king had four sons. One was silent when punished, another protested when punished, another begged for mercy when punished, and another when punished said to his father, ‘Go on punishing me’. Abraham remained silent when punished, as it is stated, *Take now thy son, thine only son, whom thou lovest, even Isaac … and offer him there for a burnt-offering*.⁵⁰ He could have argued, ‘Yesterday You said to me, *For in Isaac shall seed be called to thee!*’⁵¹ Then it is stated, *And Abraham rose early in the morning*.⁵² Job protested when punished, as it is stated, *I will say unto God: Do not condemn me; make me know wherefore Thou contendest with me*.⁵³ Hezekiah besought God for mercy when punished, as it is stated, *Then he turned his face to the wall, and prayed unto the Lord, saying*,⁵⁴ etc. Some say that Hezekiah protested when he was punished since he later added, *And have done that which is good in Thy sight*.⁵⁵ David [when punished] said to his Father, ‘Continue to punish me’, as it is stated, *Wash me thoroughly from mine iniquity, and cleanse me from my sin*.⁵⁶
 
 footnotes:
-⁴⁹ H transposes the two paragraphs. [On this passage, cf. Büchler, Sin and Atonement
+⁴⁹ H transposes the two paragraphs. [On this passage, cf. Büchler, Sin and Atonement, pp. 165ff and his comment upon the use of the verb ba‘aṭ, lit. ‘kick’ in the sense of ‘protest’.]
 ⁵⁰ Gen. 22, 2.
-⁵¹ ibid
-⁵² ibid
+⁵¹ ibid. XXI, 12.
+⁵² ibid. XXII, 3. He submitted to God’s decree in silence.
 ⁵³ Job 10, 2.
 ⁵⁴ 2 Kings 20, 2.
-⁵⁵ ibid
-⁵⁶ Ps. 51, 4. David interpreted his suffering as purification of his sin and asked God to do it thoroughly
+⁵⁵ ibid. 3. The verse, in which he claimed innocence, is understood as a protest against his fate.
+⁵⁶ Ps. 51, 4. David interpreted his suffering as purification of his sin and asked God to do it thoroughly.
 
 
 ###### Tractate Semachot 8:13
@@ -2251,11 +2251,11 @@ footnotes:
 אין מבטלין תלמוד תורה עד שתצא נשמתו של מת וכשהיה ר"ש בנו של ר"ע חולה לא ביטל בית מדרשו אלא פקדו ביד שלוחו בא הראשון ואמר לו נטען אמר להם שאלו עד שבא השני ואומר לו הכביד החזירן לתלמוד תורה בא השלישי ואמר לו גוסס אמר להם שאלו בא הרביעי ואמר לו השלים עמד וחלץ תפילין וקרע את בגדיו ואמר להם אחינו ישראל שמעו עד כאן היינו חייבים בת"ת מכאן ואילך אנו חייבים בכבודו של מת נתקבצו קהל גדול לקבור את בנו של ר"ע אמר להם הוציאו לי ספסל לבית הקברות ישב ודרש ואמר אחינו ישראל שמעו לא שאני חכם ויש כאן חכמים ממני לא שאני עשיר ויש עשירים ממני אנשי דרום מכירין את ר"ע אנשי גליל מאין מכירין האנשים מכירין את ר"ע הנשים והטף מאין אלא יודע אני ששכרכם מרובה שלא נצטערתם ובאתם אלא לכבוד תורה ולשם מצוה מנחם אני שאילו היה לי שבעה בנים קברתים ולא שאדם רוצה לקבור את בניו אלא יודע אני שהוא בן העולם הבא שזיכה את הרבים שכל המזכה את הרבים אין חטא בא לידו וכל המחטיא את הרבים אין מספיקין בידו לעשות תשובה משה זכה וזיכה את הרבים זכות הרבים תלוי בו שנאמר (דברים לג) צדקת ה׳ עשה ומשפטיו עם ישראל ירבעם חטא והחטיא את הרבים חטא הרבים תלוי בו שנאמר (מלכים א טו) על חטאת ירבעם (בן נבט) אשר חטא (והחטיא) [ואשר החטיא] את ישראל
 
 
-We do not interrupt the study of the Torah until the soul departs from the dying man.⁵⁷, pp. 298f.] When R. Simeon, the son of R. ‘Aḳiba, fell ill, the latter did not interrupt his expositions in the Academy but made inquiries after him through a messenger. The first messenger came and reported, ‘He is very ill’. He said to [his disciples], ‘Continue to ask questions’. Then a second came and reported, ‘He has grown worse’. R. ‘Aḳiba resumed the study of the Torah. A third came and reported, ‘He is dying’, and he said [to his disciples, ‘Continue] to ask questions’. A fourth came and reported, ‘He is dead’.⁵⁸ Whereupon he arose, removed the *tefillin*,⁵⁹ rent his garments and said to them, ‘Our brother-Israelites, hearken! Until now we had the duty to study the Torah; but from now onward we have the duty to occupy ourselves with honouring the dead’.
+We do not interrupt the study of the Torah until the soul departs from the dying man.⁵⁷ When R. Simeon, the son of R. ‘Aḳiba, fell ill, the latter did not interrupt his expositions in the Academy but made inquiries after him through a messenger. The first messenger came and reported, ‘He is very ill’. He said to [his disciples], ‘Continue to ask questions’. Then a second came and reported, ‘He has grown worse’. R. ‘Aḳiba resumed the study of the Torah. A third came and reported, ‘He is dying’, and he said [to his disciples, ‘Continue] to ask questions’. A fourth came and reported, ‘He is dead’.⁵⁸ Whereupon he arose, removed the *tefillin*,⁵⁹ rent his garments and said to them, ‘Our brother-Israelites, hearken! Until now we had the duty to study the Torah; but from now onward we have the duty to occupy ourselves with honouring the dead’.
 A large assembly gathered to bury R. ‘Aḳiba’s son, and he said to them, ‘Bring a bench⁶⁰ for me to the cemetery’. He stood⁶¹ upon it and expounded, ‘Our brother-Israelites, hearken! Not because I am a scholar [have you come here], there being greater scholars here than I; not because I am a rich man [have you come here], there being richer men here than I; the men of the Darom⁶² know R. ‘Aḳiba, but how should the men of Galilee know him?⁶³ Men know him, but how should women and young children? I know, however, that your reward is great because you have only taken the great trouble to come here for the honour of the Torah and for the sake of the commandment [to attend the dead to the grave]. I should be comforted though I had seven sons whom I [now] buried. Not that a man desires to bury his children, but I know that my son is destined for the World to Come because he caused the many to be righteous, and⁶⁴ whoever causes the many to be righteous, sin occurs not through him, and whoever causes the many to sin, they do not afford him the faculty to repent. Moses was righteous and caused the many to be righteous, [therefore] the righteousness of the many was [considered] dependent on him, as it is stated, *He executed the righteousness of the Lord, and His ordinances with Israel*.⁶⁵ Jeroboam, the son of Nebat, sinned and caused others to sin, [therefore] the sin of the many was [considered] dependent on him, as it is stated, *For the sins of Jeroboam which he sinned, and wherewith he made Israel to sin’*.⁶⁶
 
 footnotes:
-⁵⁷ What follows is also related in M.Ḳ. 21b (Sonc. ed., pp. 135f). [For the variations in the two versions, cf. Bacher, Ag. d. Tannaiten
+⁵⁷ What follows is also related in M.Ḳ. 21b (Sonc. ed., pp. 135f). [For the variations in the two versions, cf. Bacher, Ag. d. Tannaiten, pp. 298f.]
 ⁵⁸ lit. ‘he has completed [his life]’.
 ⁵⁹ Pious men wore them throughout the day.
 ⁶⁰ To improvise a rostrum.
@@ -2275,19 +2275,19 @@ footnotes:
 ולא עוד אלא שישב עליו מגלגלין זכות ע"י זכאין ראויין היו ישראל להגאל ממצרים שאילו לא עמדו משה ואהרן שנאמר (בראשית טו) ואחרי כן יצאו ברכוש גדול. ראויין הן ישראל לקבל את התורה שאילו לא עמדו משה ואהרן ודור המדבר שנאמר (משלי ב) יצפון לישרים תושיה. ראויה היתה [פרשת שופטים להאמר אילולי עמד יתרו.ראויה היתה] פרשת פסח קטן להאמר שאילו לא עמדו טמאים (שנאמר (במדבר ט) למה נגרע לבלתי הקריב וגו'). ראויה היתה פרשת נחלה להאמר שאילו לא עמדו בנות צלפחד. ראוי היה בית המקדש ליבנות שאילו לא עמדו דוד ושלמה שנאמר (שמות טו) מקדש ה׳ כוננו ידיך. ראוין הם ישראל ליגאל בימי המן שאילו לא עמדו מרדכי ואסתר שנאמר (ויקרא כו) ואף גם זאת בהיותם בארץ אויביהם לא מאסתים ולא געלתים וגו׳. ראוין היו ישראל להשתעבד שאילו לא עמד פרעה במצרים שנאמר (בראשית טו) ועבדום וענו אותם ארבע מאות שנה. ראוין הן ישראל לעבוד עבודת כוכבים שאילו לא עמד ירבעם בן נבט שנאמר (דברים לא) וקם העם הזה וזנה. ראויה היתה פרשת מקלל ומקושש להאמר שאילו לא עמד בן ישראלית ומקושש.ראוין הן ישראל ליפול בחרב שאילו לא עמדו פלוני ופלונית שנאמר (עמוס ט) בחרב ימותו כל חטאי עמי ואומר (ירמיה יד) בחרב וברעב ובדבר יתמו.ראויה היתה ירושלים ליחרב שאילו לא עמד נבוכדנצר וחבריו שנאמר (מיכה ג) לכן בגללכם ציון שדה תחרש (ציון תחוללכם מירושלם) [וירושלם עיין תהיה] והר הבית לבמות יער ולא עוד אלא שמגלגלין זכות ע"י זכאין וחובה ע"י חייבים
 
 
-Further [R. ‘Aḳiba] sat on the bench [and taught]: Good things are brought about through the agency of good men.⁶⁷ Even if Moses and Aaron had not arisen, Israel would still have been worthy to be redeemed from Egypt,⁶⁸ as it is stated, *And afterward shall they come out with great substance*.⁶⁹ Had not Moses and Aaron and the Generation of the Wilderness arisen, Israel would still have been worthy to receive the Torah, as it is stated, *He layeth up sound wisdom for the upright*.⁷⁰ being a synonym for the Torah and *the upright* for Israel. The section of ‘the judges’⁷¹ would have been worthy to be promulgated even if Jethro had not arisen. The section of ‘the smaller Passover’⁷² would have been worthy to be promulgated even if the ‘unclean’ had not arisen, as it is stated, *We are unclean by the dead body of a man; wherefore are we to be kept back, so as not to bring the offering of the Lord in its appointed season among the children of Israel?*⁷³. The section of ‘inheritance’⁷⁴ would have been worthy to be promulgated even if the daughters of Zelophehad⁷⁵. 1-5. had not arisen. The Temple would have been worthy to be built even if David and Solomon had not arisen, as it is stated, *The sanctuary, O Lord, which Thy hands have established*.⁷⁶ Israel would have been worthy to be redeemed in the days of Haman even it Mordecai and Esther had not arisen, as it is stated, *And yet for all that, when they are in the land of their enemies, I will not reject them, neither will I abhor them, to destroy them utterly*,⁷⁷ etc.
+Further [R. ‘Aḳiba] sat on the bench [and taught]: Good things are brought about through the agency of good men.⁶⁷ Even if Moses and Aaron had not arisen, Israel would still have been worthy to be redeemed from Egypt,⁶⁸ as it is stated, *And afterward shall they come out with great substance*.⁶⁹ Had not Moses and Aaron and the Generation of the Wilderness arisen, Israel would still have been worthy to receive the Torah, as it is stated, *He layeth up sound wisdom for the upright*.⁷⁰ The section of ‘the judges’⁷¹ would have been worthy to be promulgated even if Jethro had not arisen. The section of ‘the smaller Passover’⁷² would have been worthy to be promulgated even if the ‘unclean’ had not arisen, as it is stated, *We are unclean by the dead body of a man; wherefore are we to be kept back, so as not to bring the offering of the Lord in its appointed season among the children of Israel?*⁷³ The section of ‘inheritance’⁷⁴ would have been worthy to be promulgated even if the daughters of Zelophehad⁷⁵ had not arisen. The Temple would have been worthy to be built even if David and Solomon had not arisen, as it is stated, *The sanctuary, O Lord, which Thy hands have established*.⁷⁶ Israel would have been worthy to be redeemed in the days of Haman even it Mordecai and Esther had not arisen, as it is stated, *And yet for all that, when they are in the land of their enemies, I will not reject them, neither will I abhor them, to destroy them utterly*,⁷⁷ etc.
 Israel were destined to be enslaved even if Pharaoh had not arisen in Egypt, as it is stated, *And* [they] *shall serve them; and they shall afflict them four hundred years*.⁷⁸ Israel were destined to serve idols even if Jeroboam, the son of Nebat, had not arisen, as it is stated, *And this people will rise up, and go astray after the foreign gods of the land*.⁷⁹ The section of ‘the blasphemer’⁸⁰ and of ‘the gatherer of sticks’⁸¹ would have been worthy to be promulgated even if the son of the Israelitish woman and the gatherer of sticks had not arisen. Israel would have been destined to be destroyed by the sword even if so and so⁸² had not arisen, as it is stated, *All the sinners of My people shall die by the sword;*⁸³ and it declares, *By sword and famine shall they be consumed*.⁸⁴ Israel would have deserved to be destroyed even if Nebuchadnezzar and his companions had not arisen, as it is stated, *Therefore shall Zion for your sake be ploughed as a field, and Jerusalem shall become heaps, and the mountain of the house as the high places of a forest*.⁸⁵
 
 footnotes:
 ⁶⁷ Cf. Shab. 32a (Sonc. ed., p. 146).
 ⁶⁸ Because of the promise God made to Abraham.
 ⁶⁹ Gen. 15, 14.
-⁷⁰ Prov. 2, 7, sound wisdom
+⁷⁰ Prov. 2, 7, sound wisdom being a synonym for the Torah and the upright for Israel.
 ⁷¹ Ex. 18, 21-23.
 ⁷² Num. 9, 1-14, also known as the ‘second Passover’.
-⁷³ ibid. 7
+⁷³ ibid. 7.
 ⁷⁴ ibid.XXVII, 6-11.
-⁷⁵ ibid
+⁷⁵ ibid. 1-5.
 ⁷⁶ Ex. 15, 17.
 ⁷⁷ Lev. 26, 44.
 ⁷⁸ Gen. 15, 13.
@@ -2308,10 +2308,10 @@ footnotes:
 וכשהרג טרגיאנוס פפוס ואת לוליאניס אחיו בלודקי׳ אמר להם אם אתם מעמו של חנניה מישאל ועזריה יבא אלהיכם ויציל אתכם מידי [כדרך שהציל חמו"ע] אמרו לו חנניה מישאל ועזריה כשרים היו נבוכדנצר מלך הגון היה וראוי לעשות נס על ידן אבל אתה מלך רשע ואין ראוי ליעשות נס על ידך ואנו מחוייבין מיתה לשמים ואם אי אתה הורגנו הרבה הורגים יש למקום הרבה מזיקין יש למקום הרבה דובים יש למקום הרבה נמרים יש למקום הרבה נחשים הרבה שרפים הרבה עקרבים יש למקום שיבואו ויפגעו בנו אבל כשנמות תדע שאנו מבני בניהם של חנניה מישאל ועזריה אמרו לא מתו עד שראו מחטטין בעיניו
 
 
-And further [he expounded]: Reward is brought about through persons of merit and punishment through persons of guilt. ⁸⁶. Cf. IX, 10. Ta‘an. 18b (Sonc. ed., p. 89).When Trajan was about to execute Pappus and his brother Lulianus in Laodicea, he said to them, ‘If you are of the people of Hananiah, Mishael and Azariah, let your God come and deliver you from my hands, in the same way as He delivered Hananiah, Mishael and Azariah [from Nebuchadnezzar]’. They replied, ‘Hananiah, Mishael and Azariah were worthy men and Nebuchadnezzar was a worthy king, and it was fitting that a miracle should be wrought through their agency; but you are a wicked king and are not worthy that a miracle should be wrought through your agency. As for us, we deserve death at the hand of God, and if you do not slay us, the Omnipresent has many other agents of death; He has many demons, many bears, many leopards, many snakes, many venomous serpents, many scorpions which will come and attack us; but when we die you will learn that we are the descendants of Hananiah, Mishael and Azariah’. It is reported that before they died they witnessed his eyes gouged out.⁸⁷
+And further [he expounded]: Reward is brought about through persons of merit and punishment through persons of guilt. ⁸⁶When Trajan was about to execute Pappus and his brother Lulianus in Laodicea, he said to them, ‘If you are of the people of Hananiah, Mishael and Azariah, let your God come and deliver you from my hands, in the same way as He delivered Hananiah, Mishael and Azariah [from Nebuchadnezzar]’. They replied, ‘Hananiah, Mishael and Azariah were worthy men and Nebuchadnezzar was a worthy king, and it was fitting that a miracle should be wrought through their agency; but you are a wicked king and are not worthy that a miracle should be wrought through your agency. As for us, we deserve death at the hand of God, and if you do not slay us, the Omnipresent has many other agents of death; He has many demons, many bears, many leopards, many snakes, many venomous serpents, many scorpions which will come and attack us; but when we die you will learn that we are the descendants of Hananiah, Mishael and Azariah’. It is reported that before they died they witnessed his eyes gouged out.⁸⁷
 
 footnotes:
-⁸⁶ E.V. those prophets be consumed
+⁸⁶ E.V. those prophets be consumed. Cf. IX, 10. Ta‘an. 18b (Sonc. ed., p. 89).
 ⁸⁷ The parallel passage in Ta‘an. reads, ‘two officials arrived from Rome and split his skull with clubs’.
 
 
@@ -2323,11 +2323,11 @@ footnotes:
 דורשי חמורות אומרים (דברים יב) ונתצתם את מזבחותם מה חטאו עצים ואבנים אלא לפי שבא לאדם תקלה על ידיהם אמר הכתוב ונתצתם והרי דברים קל וחומר ומה אם עצים ואבנים שאין בהן לא זכות ולא חובה ולא טובה ולא רעה על שבאה תקלה על ידיהם לאדם אמרה תורה ונתצתם אדם שהוא גורם להחטיא את חבירו ומטהו מדרך חיים לדרך מות על אחת כמה וכמה (ויקרא כ) והרגת את האשה ואת הבהמה אם אדם חטא בהמה מה חטאה [אלא לפי שבא לאדם רעה ע"י] שלא תהא הבהמה עוברת בשוק ואומרים זו בהמה שנסקל פלוני על ידיה והרי דברים קל וחומר ומה אם בהמה שאין בה לא זכות ולא חובה לא טובה ולא רעה ועל שבאה לאדם תקלה על ידה אמרה התורה תסקל האדם שהוא גורם להחטיא את חבירו ומטהו מדרך חיים לדרך מות על אחת כמה וכמה וכן הוא אומר [באבני מזבח (דברים כז) לא תניף עליהם ברזל ובמקום אחר הוא אומר (שמות כ) כי חרבך הנפת עליה ותחלליה מה נשתנה ברזל להיות פסול למזבח מכל מיני מתכות לפי שחרב סימן קללה ומזבח סימן כפרה ומעבירין סימן קללה בשביל דבר כפרה] והרי דברים קל וחומר ומה מזבח אבנים שאינן לא רואות ולא מדברות ולא אוכלות ולא שותות ועל שמטילות שלום בין ישראל לאביהם שבשמים אמרה תורה לא תניף עליהם ברזל בני תורה שהם כפרה לעולם על אחת כמה וכמה וכן הוא אומר (דברים כז) אבנים שלימות תבנה את מזבח ה׳ אלהיך אבנים שמטילות שלום בעולם והרי דברים קל וחומר ומה אבנים שאינם לא רואות ולא שומעות ולא מדברות ולא אוכלות ולא שותות ועל שמטילות שלום בין ישראל לאביהם שבשמים יהיו שלימות לפני בני תורה שהם כפרה לעולם עאכו"כ יהיו שלימים לפני הקב"ה:
 
 
-The allegorical interpreters⁸⁸ (new series), I, pp. 503ff. of Scripture said: *And ye shall break down their altars:*⁸⁹ wherein have the trees and the stones sinned?⁹⁰ Because they were a stumbling-block to man Scripture decreed, *And ye shall break down*. This is an argument from minor to major: if with trees and stones, which are capable neither of merit nor guilt, neither of good nor evil, because they were a stumbling-block to man the Torah declared, *And ye shall break down*, how much more [will a man be punished] who causes his neighbour to sin and turns him away from the way of life to the path of death! Similarly, *And if a woman approach unto any beast, and lie down thereto, thou shalt kill the woman, and the beast*.⁹¹ If a human being sinned, how has the animal offended?⁹² Because evil came to a human being through it, and so that the animal shall not pass through the street and people say, ‘This is the animal on account of which So-and-so was stoned’. This is an argument from minor to major: if with an animal, which is capable neither of merit nor guilt, neither of good nor evil, because it was a stumbling-block to a human being the Torah declared, *It shall be stoned*, how much more [will a man be punished] who causes his neighbour to sin and turns him from the way of life to the path of death!
+The allegorical interpreters⁸⁸ of Scripture said: *And ye shall break down their altars:*⁸⁹ wherein have the trees and the stones sinned?⁹⁰ Because they were a stumbling-block to man Scripture decreed, *And ye shall break down*. This is an argument from minor to major: if with trees and stones, which are capable neither of merit nor guilt, neither of good nor evil, because they were a stumbling-block to man the Torah declared, *And ye shall break down*, how much more [will a man be punished] who causes his neighbour to sin and turns him away from the way of life to the path of death! Similarly, *And if a woman approach unto any beast, and lie down thereto, thou shalt kill the woman, and the beast*.⁹¹ If a human being sinned, how has the animal offended?⁹² Because evil came to a human being through it, and so that the animal shall not pass through the street and people say, ‘This is the animal on account of which So-and-so was stoned’. This is an argument from minor to major: if with an animal, which is capable neither of merit nor guilt, neither of good nor evil, because it was a stumbling-block to a human being the Torah declared, *It shall be stoned*, how much more [will a man be punished] who causes his neighbour to sin and turns him from the way of life to the path of death!
 Similarly Scripture declares of the stones of the altar, *Thou shalt lift up no iron tool upon them*,⁹³ and elsewhere it states, *For if thou lift up thy tool upon it, thou hast profaned it*.⁹⁴ Wherein is iron different from all other metals to be unfit for [the building of] the altar? Because the sword is a symbol of curse and the altar an agent of atonement; so we remove the symbol of curse on account of the agent of atonement. This is an argument from minor to major: if with the stones of the altar which do not see and speak, eat or drink, because they make peace between Israel and their Father in heaven the Torah declared, *Thou shalt lift no iron tool upon them*, the children of the Torah,⁹⁵ who are an atonement for the world, how much more [should they not lift an iron tool against each other!] Similarly Scripture declares, *Thou shalt build the altar of the Lord thy God of unhewn stones*⁹⁶—stones that bring peace to the world. This is an argument from minor to major: if with stones which do not see or hear, speak or eat or drink, because they make peace between Israel and their Father in heaven they must be ‘whole’ [48*a*] before [the Holy One, blessed be He], how much more the children of the Torah, who are an atonement for the world, must be ‘whole’ before the Holy One, blessed be He!
 
 footnotes:
-⁸⁸ lit. ‘expounders of jewels’, i.e. precious ethical principles. These interpreters stressed the idea behind the law and not its fulfilment. This type of interpretation was a product of Alexandria and was strongly opposed by the Talmudical Rabbis. Cf. Lauterbach, Jewish Quarterly Review
+⁸⁸ lit. ‘expounders of jewels’, i.e. precious ethical principles. These interpreters stressed the idea behind the law and not its fulfilment. This type of interpretation was a product of Alexandria and was strongly opposed by the Talmudical Rabbis. Cf. Lauterbach, Jewish Quarterly Review (new series), I, pp. 503ff.
 ⁸⁹ Deut. 12, 3.
 ⁹⁰ Cf. Sanh. 55a (Sonc. ed., p. 374).
 ⁹¹ Lev. 20, 16.
@@ -2382,11 +2382,11 @@ footnotes:
 על כל המתים כולן אינן חולצין אלא על אביו ועל אמו ואם אין ראויין לחלוץ אף על אביו ועל אמו לא יחלוץ מעשה כשמת אביו של ר"ע חלצו לפניו והוא לא חלץ.
 
 
-⁸ One does not bare [the shoulder] for the dead in general but only for his father and mother; and if they are not worthy,⁹ Y.D., §340. he does not rend even for his father and mother. It is related that when R. ‘Aḳiba’s father died, those present bared [the shoulder], but he did not.
+⁸ One does not bare [the shoulder] for the dead in general but only for his father and mother; and if they are not worthy,⁹ he does not rend even for his father and mother. It is related that when R. ‘Aḳiba’s father died, those present bared [the shoulder], but he did not.
 
 footnotes:
 ⁸ M.Ḳ. 22b (Sonc. ed., p. 140).
-⁹ e.g. if the son is a distinguished scholar, as it would be undignified for him to be seen with bared shoulders; cf. Ṭur
+⁹ e.g. if the son is a distinguished scholar, as it would be undignified for him to be seen with bared shoulders; cf. Ṭur Y.D., §340.
 
 
 ###### Tractate Semachot 9:4
@@ -2412,10 +2412,10 @@ footnotes:
 על כל המתים כולן אינו מגלה לבבו על אביו ועל אמו מגלה.
 
 
-For the dead in general one does not bare his chest, but for his father and mother he bares it.¹² (Sonc. ed., p. 142). ‘Chest’ is lit. ‘heart’.
+For the dead in general one does not bare his chest, but for his father and mother he bares it.¹²
 
 footnotes:
-¹² M.Ḳ. loc. cit.
+¹² M.Ḳ. loc. cit. (Sonc. ed., p. 142). ‘Chest’ is lit. ‘heart’.
 
 
 ###### Tractate Semachot 9:6
@@ -2426,10 +2426,10 @@ footnotes:
 על כל המתים כולן. אינו מבדיל קמי שפה על אביו ועל אמו מבדיל קמי שפה א"ר יהודה כל קרע שאינו מבדיל קמי שפה הרי זה קרע של תיפלה (רבי יהודה אומר כל קרע שהוא בתחילה קורע שלשה אצבעות ותוספתו כל שהוא. אין קורעין אלא עד הטיבור הקטנים אחרים קורעים להם הקורע לשם כבוד הרי זה מאחה מיד. אפיקרסין אין מעכבין את הקריעה רבי בנימין משום ר"ע אומר קורעין אפיקרסין).
 
 
-For the dead in general one does not divide¹³. the [upper] selvage-border [of his garment],¹⁴ but for his father and mother he does divide it. R. Judah said: Any rending [of a garment] which does not divide the selvage-border is mere make-believe. R. Judah said:¹⁵ Any initial rending must be [to the extent of] three fingers, while the extension may be as small as he cares.¹⁶ One only rends as far down as the region of the navel.¹⁷ In the case of children, others rend for them.¹⁸ One who rends [not as a relative but] from respect [for the dead] may stitch [the edges] forthwith. The rending of one’s undershirt is not indispensable.¹⁹ R. Benjamin said in the name of R. ‘Aḳiba: One must rend the undershirt.
+For the dead in general one does not divide¹³ the [upper] selvage-border [of his garment],¹⁴ but for his father and mother he does divide it. R. Judah said: Any rending [of a garment] which does not divide the selvage-border is mere make-believe. R. Judah said:¹⁵ Any initial rending must be [to the extent of] three fingers, while the extension may be as small as he cares.¹⁶ One only rends as far down as the region of the navel.¹⁷ In the case of children, others rend for them.¹⁸ One who rends [not as a relative but] from respect [for the dead] may stitch [the edges] forthwith. The rending of one’s undershirt is not indispensable.¹⁹ R. Benjamin said in the name of R. ‘Aḳiba: One must rend the undershirt.
 
 footnotes:
-¹³ ibid
+¹³ ibid.
 ¹⁴ i.e. about the neck and shoulders.
 ¹⁵ M.Ḳ. 26b (Sonc. ed., p. 169).
 ¹⁶ lit. ‘whatever it be’, i.e. when the tear is extended for another death.
@@ -2446,10 +2446,10 @@ footnotes:
 על כל המתים כולם הוא קורע את העליון על אביו ועל אמו אע"פ שיש עליו מאה קורעין. האשה אינה קורעת אלא את העליון רבי יהודה אומר האשה קורעת את הפנימי והופכתו לאחוריה וחוזרת וקורעת את השאר
 
 
-²⁰. For the dead in general one rends only the uppermost [garment], but for his father and mother he must rend [all] even though he be wearing a hundred. A woman only rends her uppermost [garment]. R. Judah said: A woman rends her undergarment, turns it front to back, and then rends the remaining [garments].²¹
+²⁰ For the dead in general one rends only the uppermost [garment], but for his father and mother he must rend [all] even though he be wearing a hundred. A woman only rends her uppermost [garment]. R. Judah said: A woman rends her undergarment, turns it front to back, and then rends the remaining [garments].²¹
 
 footnotes:
-²⁰ ibid
+²⁰ ibid.
 ²¹ So as not to expose her chest.
 
 
@@ -2461,11 +2461,11 @@ footnotes:
 [על כל המתים שולל לאחר ז׳ ומאחה אחר ל' ועל אב ואם אינו מאחה לעולם. האשה שוללת לאחר ז׳ ומאחה אחר ל׳ ר"י אומר האשה שוללת מיד ומאחה אחר ג']
 
 
-For the dead generally one tacks²² the rent together after seven days, and [completely] restitches [the edges] after thirty; but for one’s father and mother one never restitches [the edges]. A woman tacks the rent together after seven [days] and restitches [the edges] after thirty. R. Judah said: A woman tacks the rent together immediately²³). and restitches [the edges] after seven [days].²⁴
+For the dead generally one tacks²² the rent together after seven days, and [completely] restitches [the edges] after thirty; but for one’s father and mother one never restitches [the edges]. A woman tacks the rent together after seven [days] and restitches [the edges] after thirty. R. Judah said: A woman tacks the rent together immediately²³ and restitches [the edges] after seven [days].²⁴
 
 footnotes:
 ²² With large basting stitches.
-²³ From a sense of self-respect (M.Ḳ. loc. cit.
+²³ From a sense of self-respect (M.Ḳ. loc. cit.).
 ²⁴ So GRA and H; V reads ‘three’.
 
 
@@ -2566,12 +2566,12 @@ footnotes:
 
 
 If one’s father and mother died [at the same time], he makes only one rent for the two of them.³⁵ R. Judah b. Tema said: He rends for each separately. If one’s ten children died at the same time, he makes one rent for all of them.
-³⁶.If after he had made a rent [for another] news reached him that his son died, he continues to rend until it [reaches down] to the navel; when it has reached the navel he turns [the garment] front to back.
+³⁶If after he had made a rent [for another] news reached him that his son died, he continues to rend until it [reaches down] to the navel; when it has reached the navel he turns [the garment] front to back.
 If his son died and he rent [and news of another death reached him], he leaves a space of three fingers and again rends.
 
 footnotes:
 ³⁵ Cf. M.Ḳ. 26b (Sonc. ed., p. 170).
-³⁶ ibid
+³⁶ ibid.
 
 
 ###### Tractate Semachot 9:16
@@ -2582,14 +2582,14 @@ footnotes:
 אין קורעין אלא בין שתי הקורע למטה מן הצדדין לא יצא רבי יהודה אומר יצא אמר רבי יהודה מעשה בימי חרסום שהיו קורעין למטה מן הצדדין אמרו לו אין שעת הסכנה ראיה. פוחח אינו קורע רבי יהודה אומר קורע את הברסיס ואת הבדרסים ואת הפלמוט ואת השלל ואת החרוד לא יצא הקורע את המאחוי יצא איזהו מאחוי כל שיאחהו כל צרכו.
 
 
-³⁷ The rent must be made only between the two borders;³⁸ one who makes the rent along the border or at the side has not done his duty.³⁹ R. Judah said: He has done his duty. R. Judah said: It happened in the days of Ḥarsum⁴⁰ which means ‘prohibition to travel’, e.g. in a time of war. that people used to make the rent at the lower end [of the garment] and at the side. His colleagues retorted, ‘No proof may be adduced [from a practice adopted] in a time of danger’.
+³⁷ The rent must be made only between the two borders;³⁸ one who makes the rent along the border or at the side has not done his duty.³⁹ R. Judah said: He has done his duty. R. Judah said: It happened in the days of Ḥarsum⁴⁰ that people used to make the rent at the lower end [of the garment] and at the side. His colleagues retorted, ‘No proof may be adduced [from a practice adopted] in a time of danger’.
 A man dressed in torn garments does not rend.⁴¹ R. Judah said: One who rends a cloak of *Birrus*,⁴² a Brundisian cloak,⁴³ a *Poenula*,⁴⁴ a stitched garment or a veil,⁴⁵ has not done his duty.⁴⁶ One who rends a basted garment⁴⁷ has done his duty. What constitutes a basted garment? [When its tear] has been completely basted.
 
 footnotes:
 ³⁷ The text is corrupt, and the translation follows the version of Nachmanides (cf. N.Y.).
 ³⁸ On either side of the front opening of the shirt or tunic.
 ³⁹ Because the rent is hidden.
-⁴⁰ The name of a High Priest who lived in a time of persecution. GRA reads ḥerum
+⁴⁰ The name of a High Priest who lived in a time of persecution. GRA reads ḥerum which means ‘prohibition to travel’, e.g. in a time of war.
 ⁴¹ Since his garments are already torn, the new rent will not be distinguishable.
 ⁴² ‘A cloth named after a Celtic people, Burri’ (Krauss); ‘a cloak of thick woollen material’ (Jastrow).
 ⁴³ A cloak thicker than the previous material (Jastrow); a cloth named after a Celtic people, the Burridens (Krauss).
@@ -2623,13 +2623,13 @@ footnotes:
 הלוקח חלוק קרוע לחבירו [אינו רשאי לאחות אלא אם כן הוא יודע שהוא מן הקרעים המתאחין המוכר חלוק לחבירו] צריך להודיעו שהוא מן הקרעין [המתאחין או] שאין מתאחין (וכן) כל הקרעין שאין מתאחין אסור למכרן לנכרים לתופרן ולהפכן מלמטה דברי ר"ש ורבי אליעזר מתיר ר"ג אומר השואל חלוק מחבירו לילך ולבקר בו את אביו הלך ומצאו שמת הרי זה קורע ומאחהו ומחזיר לו את חלוקו. לקחו הימנו סתם אינו יוצא לקרוע
 
 
-One who buys a tunic which has been rent [by a mourner] from⁵⁰ his companion may not baste it unless he knows that the rent is of the kind which may be basted. One who sells a tunic which has been rent [by a mourner] to his companion must inform him whether the rent is of the kind which may be basted or not.⁵¹ All rent [garments] which may not be basted must not be sold to non-Jews⁵² or stitched together or be reversed from top to bottom, according to the view of R. Simeon; but R. Eliezer permits it to be done. ⁵³ (Sonc. ed., p. 172).One who borrows a tunic from his companion to go and visit his father and when he arrives finds that his father died, he rends it, bastes it and returns it to his companion. If, however, he borrowed it without specifying for what purpose he needed it, he is not permitted⁵⁴ to rend it.
+One who buys a tunic which has been rent [by a mourner] from⁵⁰ his companion may not baste it unless he knows that the rent is of the kind which may be basted. One who sells a tunic which has been rent [by a mourner] to his companion must inform him whether the rent is of the kind which may be basted or not.⁵¹ All rent [garments] which may not be basted must not be sold to non-Jews⁵² or stitched together or be reversed from top to bottom, according to the view of R. Simeon; but R. Eliezer permits it to be done. ⁵³One who borrows a tunic from his companion to go and visit his father and when he arrives finds that his father died, he rends it, bastes it and returns it to his companion. If, however, he borrowed it without specifying for what purpose he needed it, he is not permitted⁵⁴ to rend it.
 
 footnotes:
 ⁵⁰ So GRA and H; V has ‘for’.
 ⁵¹ Cf. M.Ḳ. 26b (Sonc. ed., p. 169).
 ⁵² Lest they resell it to a Jew.
-⁵³ Cf. M.Ḳ. loc. cit.
+⁵³ Cf. M.Ḳ. loc. cit. (Sonc. ed., p. 172).
 ⁵⁴ This is the reading of GRA and H.
 
 
@@ -2661,14 +2661,14 @@ footnotes:
 כל המציל כלים מן המת הרי זה גוזל את המת יש מציל ויש שאינו מציל אם עד שלא הגיע לארון מציל ואם משהגיע לארון אינו מציל אבל מלמדין לאדם שלא יהא חובלן והלא אמרו כל המרבה כלים על המת הרי זה עובר משום בל תשחית דברי ר"מ ר"א בר צדוק אומר מנוולו רבן גמליאל אומר מרבה עליו רימה רבי נתן אומר היא כסותו שיורדת עמו לשאול היא באה עמו לעתיד לבוא שנאמר (איוב ל״ח:י״ד) תתהפך כחומר חותם ויתיצבו כמו לבוש:
 
 
-Whosoever rescues garments from the dead⁶⁰ robs the dead. There are times when a man may rescue them and times when he may not. [48*b*] If the garments have not touched the bier he may rescue them, but if they have touched the bier he may not. We, however, instruct people not to seize them.⁶¹ And whoever piles up garments on the dead commits a transgression because of the law which forbids wilful destruction,⁶² according to the view of R. Meir. R. Eliezer b. Ẓadoḳ said: It disgraces him. Rabban Gamaliel said: He causes maggots to breed upon [the dead]. R. Nathan said: The garment which goes down with him to the grave will come back with him in the time to come,⁶³ as it is stated, *It is changed as clay under the seal; and they stand as a garment*.⁶⁴, is homiletically read as לָבו·שׁ, ‘as he is dressed’.
+Whosoever rescues garments from the dead⁶⁰ robs the dead. There are times when a man may rescue them and times when he may not. [48*b*] If the garments have not touched the bier he may rescue them, but if they have touched the bier he may not. We, however, instruct people not to seize them.⁶¹ And whoever piles up garments on the dead commits a transgression because of the law which forbids wilful destruction,⁶² according to the view of R. Meir. R. Eliezer b. Ẓadoḳ said: It disgraces him. Rabban Gamaliel said: He causes maggots to breed upon [the dead]. R. Nathan said: The garment which goes down with him to the grave will come back with him in the time to come,⁶³ as it is stated, *It is changed as clay under the seal; and they stand as a garment*.⁶⁴
 
 footnotes:
 ⁶⁰ Cf. Sanh. 48a, b (Sonc. ed., pp. 321f). If parents piled on the bier garments belonging to their child as an expression of grief and as a sign that they renounced everything that belonged to him. Saving the garments constituted an act of returning lost property; but when the articles touched the bier they were regarded as designated for the dead.
 ⁶¹ V inserts ‘but did not [the Sages] say’ which GRA deletes.
 ⁶² The Rabbis derived a law against the wanton destruction of articles from Deut. 20, 19; cf. Shab. 129a (Sonc. ed., p. 644, n. 1).
 ⁶³ In the Resurrection; cf. j.Keth. XII, 3, 35a, Sanh. 90b (Sonc. ed., p. 607).
-⁶⁴ Job 38, 14; לְבו·שׁ, a garment
+⁶⁴ Job 38, 14; לְבו·שׁ, a garment, is homiletically read as לָבו·שׁ, ‘as he is dressed’.
 
 
 
@@ -2710,10 +2710,10 @@ footnotes:
 אבל אוכל אצל חבירו ואם אין לו חבר אוכל בבית אחר ואם אין לו בית אחר עושה לו מחיצה ואוכל ואם אין יכול לעשות לו מחיצה הופך פניו מן המת ואוכל ואינו מיסב ואוכל ואינו אוכל כל צרכו ואינו אוכל בשר ואינו שותה יין ואין מזמנים עליו ואין אומרים לו ברך בד"א בחול אבל בשבת אוכל כל צרכו ואוכל בשר ושותה יין ומזמנים עליו ר"ג אומר אבל בשבת כאילו שאינו אבל.
 
 
-³. 17b-18a (Sonc. ed., p. 102), M.Ḳ. 23b (Sonc. ed., p. 146). A mourner eats [his meal] in the house of his neighbour, and if he has no neighbour he eats it in another room; and if he has no other room [than that in which the dead is lying], he puts up a partition and eats; and if he is not able to put up a partition, he turns his face away from the dead and eats. But he must not eat in a reclining posture,⁴ eat as much food as he needs, eat meat or drink wine. He is not included in the *Zimmun*, others do not say Grace on his behalf, and we do not request him, ‘Say Grace’.⁵ When does this apply? On week-days, but on the Sabbath⁶ he eats as much as he needs, he may eat meat and drink wine, and is included in the *Zimmun*. Rabban Gamaliel said: A mourner [is regarded] on the Sabbath as if he were not a mourner.
+³ A mourner eats [his meal] in the house of his neighbour, and if he has no neighbour he eats it in another room; and if he has no other room [than that in which the dead is lying], he puts up a partition and eats; and if he is not able to put up a partition, he turns his face away from the dead and eats. But he must not eat in a reclining posture,⁴ eat as much food as he needs, eat meat or drink wine. He is not included in the *Zimmun*, others do not say Grace on his behalf, and we do not request him, ‘Say Grace’.⁵ When does this apply? On week-days, but on the Sabbath⁶ he eats as much as he needs, he may eat meat and drink wine, and is included in the *Zimmun*. Rabban Gamaliel said: A mourner [is regarded] on the Sabbath as if he were not a mourner.
 
 footnotes:
-³ ibid
+³ ibid. 17b-18a (Sonc. ed., p. 102), M.Ḳ. 23b (Sonc. ed., p. 146).
 ⁴ At meals people usually reclined on the left elbow on a couch as a mark of ease.
 ⁵ This means to lead the company in Grace after meals; but the Gemara, Ber. 17b (Sonc. ed., p. 107), reads ‘and he does not say a blessing [over food]’, which Rashi interprets as referring to Grace before meals.
 ⁶ When there is no outward mourning.
@@ -2741,13 +2741,13 @@ footnotes:
 הוציאו סבלי המטה את שלפני המטה את שלאחר המטה את שלפני המטה צורך בהן פטורין מן ק"ש ומותרין בנעילת הסנדל אלו ואלו פטורין מן התפלה (ומן התפילין)
 
 
-⁸ Once the bearers of the bier have carried [the body] out—such as are before the bier⁹ and such as are behind it¹⁰—those who are before the bier, whose services are still needed, are exempt from reading the *Shema‘* and are forbidden¹¹ and, permitted to wear shoes’. to wear shoes. All alike are exempt from the *Tefillah* and from putting on the *tefillin*.
+⁸ Once the bearers of the bier have carried [the body] out—such as are before the bier⁹ and such as are behind it¹⁰—those who are before the bier, whose services are still needed, are exempt from reading the *Shema‘* and are forbidden¹¹ to wear shoes. All alike are exempt from the *Tefillah* and from putting on the *tefillin*.
 
 footnotes:
 ⁸ Cf. Ber. 17b (Sonc. ed., p. 106).
 ⁹ Awaiting their turn to relieve the bearers.
 ¹⁰ These have already carried the coffin and so have done their duty.
-¹¹ V has ‘permitted’; but GRA emends: ‘are forbidden to wear shoes; but as for those who are behind the bier whose services are no longer required, they are obliged to read the Shema‘
+¹¹ V has ‘permitted’; but GRA emends: ‘are forbidden to wear shoes; but as for those who are behind the bier whose services are no longer required, they are obliged to read the Shema‘ and, permitted to wear shoes’.
 
 
 ###### Tractate Semachot 10:6
@@ -2774,11 +2774,11 @@ footnotes:
 ואחר כך עומדים בשורה. שורה הפנימית הרואה פני אבלים פטורה והחיצונה חייבת ר"י אומר אפי׳ אין שם אלא שורה אחת העומדים לשם אבל פטורים לשם כבוד ירדו לפסגן הרואים פני [האבל] פטורים ושאינם רואים פני האבל חייבין
 
 
-¹⁵ The inner row [of the comforters] who can see the mourners is exempt [from reading the *Shema‘*], but the outer row is under the obligation. R. Judah said: Even if there be [only] one row, those who stand for the sake of [comforting] the mourner are exempt, but those who stand for the sake of [their own] honour¹⁶ reads ‘for their own purposes’, i.e. to see the crowd. [are under the obligation].¹⁷ If they came to the memorial address,¹⁸ those who can see the mourners are exempt and those who cannot see them are under the obligation.
+¹⁵ The inner row [of the comforters] who can see the mourners is exempt [from reading the *Shema‘*], but the outer row is under the obligation. R. Judah said: Even if there be [only] one row, those who stand for the sake of [comforting] the mourner are exempt, but those who stand for the sake of [their own] honour¹⁶ [are under the obligation].¹⁷ If they came to the memorial address,¹⁸ those who can see the mourners are exempt and those who cannot see them are under the obligation.
 
 footnotes:
 ¹⁵ Cf. Ber. 19b (Sonc. ed., p. 117).
-¹⁶ Ber. loc. cit.
+¹⁶ Ber. loc. cit. reads ‘for their own purposes’, i.e. to see the crowd.
 ¹⁷ The words in brackets are added by H.
 ¹⁸ So H; GRA reads ‘to comfort’. The word in V is corrupt.
 
@@ -2918,11 +2918,11 @@ footnotes:
 דברים שבין איש לאשה מניחין את האיש ברחוב ואין מניחין את האשה עולין בחבר עיר על האיש ואין עולין בחבר עיר על האשה (ר' יהודה אומר אם יש לה בנים קטנים) מברין על האיש ואין מברין על האשה ר׳ יהודה אומר אם יש לה בנים קטנים מברין עמהן
 
 
-The differences between man and woman⁷ are: [the bier of] a man is set down in the broadway⁸, p. 297, it was the open space in front of the Synagogue, but this definition is disputed; cf. J. Rabbinowitz, *Mishnah Megillah*, p. 88. but not that of a woman;⁹ for a man they go up with the *ḥeber ‘ir*¹⁰ but not for a woman; for a male [mourner] the mourners’ meal¹¹ is provided but not for a female [mourner].¹² R. Judah said: If she has young children, a meal is provided [for her] together with them.
+The differences between man and woman⁷ are: [the bier of] a man is set down in the broadway⁸ but not that of a woman;⁹ for a man they go up with the *ḥeber ‘ir*¹⁰ but not for a woman; for a male [mourner] the mourners’ meal¹¹ is provided but not for a female [mourner].¹² R. Judah said: If she has young children, a meal is provided [for her] together with them.
 
 footnotes:
 ⁷ In respect of funeral rites.
-⁸ lit. ‘an open space’ in the city where the bier was set down for the delivery of the memorial address. There, too, the ‘benediction of the mourners’ was recited on the return from the cemetery (cf. Keth. 8b, Sonc. ed., p. 37). According to Krauss, Synagogale Altertümer
+⁸ lit. ‘an open space’ in the city where the bier was set down for the delivery of the memorial address. There, too, the ‘benediction of the mourners’ was recited on the return from the cemetery (cf. Keth. 8b, Sonc. ed., p. 37). According to Krauss, Synagogale Altertümer, p. 297, it was the open space in front of the Synagogue, but this definition is disputed; cf. J. Rabbinowitz, Mishnah Megillah, p. 88.
 ⁹ ‘For the sake of propriety’, M.Ḳ. 27a (Sonc. ed., p. 177).
 ¹⁰ This term may signify a Rabbi who took a leading part in town affairs, or ‘a group’ denoting either a town council similar to the Roman Collegia or an official communal religious or charitable organization (Meg. 27b, Sonc. ed., p. 164, n. 1). The assembly was usually headed by the Rabbi, and it was considered undignified for him to do so for a woman.
 ¹¹ Cf. above II, 9, p. 332, n. 18.
@@ -2982,11 +2982,11 @@ footnotes:
 המת והכלה שהיו מקלסין ובאין זה כנגד זה מעבירין את המת מלפני הכלה מפני שכבוד החי קודם את המתים. המלך והכלה מעבירין את הכלה מפני כבוד המלך אגריפס המלך עבר לפני הכלה ושבחוהו חכמים אמרו לו מה ראית אמר להם אני כתר נוטל בכל יום וזאת תטול כתריה שעה אחת.
 
 
-When a dead person and a bride are being honoured and [the two processions] approach one another, we cause the funeral procession to make way for the bridal procession,¹⁹ because the honour of the living takes precedence over the honour of the dead. In the case of a royal procession and a bridal procession, the latter makes way²⁰. out of respect for the king. King Agrippa made way for a bride and the Sages praised him. They asked him, ‘What was your reason for doing this?’ He replied, ‘I wear a crown every day but she wears a crown for one hour only’.
+When a dead person and a bride are being honoured and [the two processions] approach one another, we cause the funeral procession to make way for the bridal procession,¹⁹ because the honour of the living takes precedence over the honour of the dead. In the case of a royal procession and a bridal procession, the latter makes way²⁰ out of respect for the king. King Agrippa made way for a bride and the Sages praised him. They asked him, ‘What was your reason for doing this?’ He replied, ‘I wear a crown every day but she wears a crown for one hour only’.
 
 footnotes:
 ¹⁹ Cf. Keth. 17a (Sonc. ed., p. 94).
-²⁰ ibid
+²⁰ ibid.
 
 
 ###### Tractate Semachot 11:7
@@ -2997,10 +2997,10 @@ footnotes:
 אין מבטלין תלמוד תורה מפני המת והכלה אבא שאול אומר המעשה קודם לתלמוד תורה כך היה רבי יהודה עושה בשעה שהיה רואה את המת ואת הכלה שנקלסין ובאין (זה כנגד זה) היה נותן עיניו בתלמידים ואמר המעשה קודם ללימוד.
 
 
-We do not²¹, p. 86, n. 2.] interrupt the study of the Torah for the sake of a funeral or bridal procession. Abba Saul said: [Good] deeds²² take precedence of the study of the Torah. R. Judah acted as follows: Whenever he saw a dead person or a bride being honoured, he used to look at his disciples and exclaim, ‘Deeds before study’.
+We do not²¹ interrupt the study of the Torah for the sake of a funeral or bridal procession. Abba Saul said: [Good] deeds²² take precedence of the study of the Torah. R. Judah acted as follows: Whenever he saw a dead person or a bride being honoured, he used to look at his disciples and exclaim, ‘Deeds before study’.
 
 footnotes:
-²¹ [A less strict ruling is given in ARN IV, 1ff, above pp. 35ff. The probability is that the negative אין is to be deleted. Cf. Büchler, Types of Jewish-Palestinian Piety
+²¹ [A less strict ruling is given in ARN IV, 1ff, above pp. 35ff. The probability is that the negative אין is to be deleted. Cf. Büchler, Types of Jewish-Palestinian Piety, p. 86, n. 2.]
 ²² i.e. honouring the dead or the bride.
 
 
@@ -3028,7 +3028,7 @@ footnotes:
 
 
 ²⁵ Sweeping the floors, washing dishes and making beds do not constitute work for a mourner.²⁶
-²⁷ A *dargesh*²⁸ is tilted up²⁹ and not overturned. R. Simeon b. Eleazar said: He loosens its step³⁰ [it is enough if] he unfastens the inner bolster-frame and lets it down’. and leaves it as it is.
+²⁷ A *dargesh*²⁸ is tilted up²⁹ and not overturned. R. Simeon b. Eleazar said: He loosens its step³⁰ and leaves it as it is.
 
 footnotes:
 ²⁵ Cf. M.Ḳ. 27a (Sonc. ed., p. 177).
@@ -3036,7 +3036,7 @@ footnotes:
 ²⁷ The text is in disorder and is corrected according to j.M.Ḳ. III, 5, 83a.
 ²⁸ An elaborate couch, described in M.Ḳ. 27a (Sonc. ed., pp. 174f).
 ²⁹ To make it uncomfortable for sleeping or sitting on it.
-³⁰ Jastrow defines the word as the ‘step placed before a bed’. The reading in M.Ḳ. is “[In the case of] a dargesh
+³⁰ Jastrow defines the word as the ‘step placed before a bed’. The reading in M.Ḳ. is “[In the case of] a dargesh [it is enough if] he unfastens the inner bolster-frame and lets it down’.
 
 
 ###### Tractate Semachot 11:10
@@ -3116,11 +3116,11 @@ So long as his dead is lying before him, a mourner may not sleep on a bed [in an
 הישן על גבי ספסל או על גבי מטלתא דכרמא האודיינא חייב במטה כפויה אינו כופה את המטה ואינו יושב על גבי ספסל אין שומעין לו אלא אומרים מצות כפייה היא.
 
 
-³² One who sleeps on a bench or on a bench for water-jugs³³, ‘the Roman *urnarium*, a long oblong bench or kitchen table used for keeping near to hand urns, water vessels and other earthenware utensils and out of the way of being broken’ (M.Ḳ., Sonc. ed., p. 175, n. 8). The words *meṭalletha dekarma*, ‘a watchman’s hut in the vineyard’ is an incorrect marginal gloss on *’uryani* which crept into the text. is subject to the duty of overturning.³⁴ If he declares, ‘I will not overturn the bed but sleep³⁵ on the bench’, we do not listen to him but say, ‘It is subject to [the law of] overturning’.
+³² One who sleeps on a bench or on a bench for water-jugs³³ is subject to the duty of overturning.³⁴ If he declares, ‘I will not overturn the bed but sleep³⁵ on the bench’, we do not listen to him but say, ‘It is subject to [the law of] overturning’.
 
 footnotes:
 ³² Cf. M.Ḳ. 27a (Sonc. ed., p. 175).
-³³ Emend to ’uryani
+³³ Emend to ’uryani, ‘the Roman urnarium, a long oblong bench or kitchen table used for keeping near to hand urns, water vessels and other earthenware utensils and out of the way of being broken’ (M.Ḳ., Sonc. ed., p. 175, n. 8). The words meṭalletha dekarma, ‘a watchman’s hut in the vineyard’ is an incorrect marginal gloss on ’uryani which crept into the text.
 ³⁴ Since it is a bed so far as he is concerned.
 ³⁵ The translation follows the text of H (cf. the comment in N.Y.).
 
@@ -3168,13 +3168,13 @@ footnotes:
 יום שמועה כיום קבורה לקריעה ולאבל למצות ז׳ ולמצות ל׳ אבל לאכילת קדשים אינו אלא כמלקט עצמות אלו ואלו לא אוכלין קדשים
 
 
-¹ The day of hearing² [the news of the death] is regarded as the day of burial³ for rending [garments], mourning and the observance of the seven [days] and thirty [days]; but as for eating sacred flesh⁴. he is only regarded as one who gathers bones.⁵ Both of them may not eat sacred flesh.⁶
+¹ The day of hearing² [the news of the death] is regarded as the day of burial³ for rending [garments], mourning and the observance of the seven [days] and thirty [days]; but as for eating sacred flesh⁴ he is only regarded as one who gathers bones.⁵ Both of them may not eat sacred flesh.⁶
 
 footnotes:
 ¹ Cf. Zeb. 100b (Sonc. ed., p. 482).
 ² If within thirty days of the death.
 ³ i.e. his full mourning begins then.
-⁴ i.e. of sacrifices if he is a kohen
+⁴ i.e. of sacrifices if he is a kohen.
 ⁵ A corpse was first buried temporarily in a cave and later transferred to a permanent burial-place in the family tomb. This is termed ‘gathering the bones’; cf. M.Ḳ. I, 5 (Sonc. ed., pp. 40f). By Rabbinical law a man gathering the bones of his father or mother is regarded as a mourner during that day.
 ⁶ On that day only.
 
@@ -3233,10 +3233,10 @@ footnotes:
 כך היו חבורות עושין בירושלם אלו לבית האבל ואלו לבית המשתה אלו לשבוע הבן ואלו ללקט עצמות. לבית האבל ולבית המשתה בית המשתה קודם לשבוע [הבן] וללקט עצמות לשבוע הבן קודם אבל חסידים הראשונים היו מקדימין לבית האבל מלבית המשתה שנאמר (קהלת ז׳:ב׳) טוב ללכת אל בית אבל מלכת אל בית משתה באשר הוא סוף כל האדם והחי יתן אל לבו שכל מי שמהלך אחר המטה צריך לומר אחרי זה אני מת.
 
 
-The following was the practice of the Brotherhoods¹⁶, of attending to the dead and mourners. Cf. Krauss, *Talmudische Archäologie*, II, p. 63 and p. 480, n. 459. in Jerusalem: Some went to the house of mourning, others to the house of feasting,¹⁷ some went to a circumcision¹⁸ and others to gather bones. [In the choice between going] to the house of mourning and the house of feasting, the house of feasting takes precedence; to a circumcision and to gather bones, the circumcision takes precedence. The pious men of olden days, however, gave precedence to the house of mourning over the house of feasting, for it is stated, *It is better to go to the house of mourning, than to go to the house of feasting; for that is the end of all men, and the living will lay it to his heart*.¹⁹ Whoever follows the bier should say, ‘I, too, will follow this one [to the grave]’.
+The following was the practice of the Brotherhoods¹⁶ in Jerusalem: Some went to the house of mourning, others to the house of feasting,¹⁷ some went to a circumcision¹⁸ and others to gather bones. [In the choice between going] to the house of mourning and the house of feasting, the house of feasting takes precedence; to a circumcision and to gather bones, the circumcision takes precedence. The pious men of olden days, however, gave precedence to the house of mourning over the house of feasting, for it is stated, *It is better to go to the house of mourning, than to go to the house of feasting; for that is the end of all men, and the living will lay it to his heart*.¹⁹ Whoever follows the bier should say, ‘I, too, will follow this one [to the grave]’.
 
 footnotes:
-¹⁶ Associations organized for the purpose, inter alia
+¹⁶ Associations organized for the purpose, inter alia, of attending to the dead and mourners. Cf. Krauss, Talmudische Archäologie, II, p. 63 and p. 480, n. 459.
 ¹⁷ A marriage feast.
 ¹⁸ lit. ‘the week of the son’, a disguised term for the circumcision ceremony which was adopted during the Hadrianic persecution when the rite was prohibited; cf. B.B., Sonc. ed., p. 246, n. 8.
 ¹⁹ Eccl. 7, 2.
@@ -3353,14 +3353,14 @@ footnotes:
 אין מוציאין את המטה אלא אם היה ראשו ורובו קיים רבי יהודה אומר השדרה והגלגולת הן רובו מעשה בבנו של רבי חנינא בן תרדיון שיצא לתרבות רעה ותפסוהו ליסטין והרגוהו נמצא תפוח לאחר ג׳ ימים נתנוהו בכבודו והניחוהו על גבי המטה והכניסוהו לתוך העיר והיו מקלסין לפניו בכבודו של אביו ושל אמו [אביו] קרא עליו הפסוק (משלי ה) ונהמת באחריתך בכלות בשרך ושארך ואמרת איך שנאתי מוסר ותוכחת נאץ לבי ולא שמעתי בקול מורי ולמלמדי לא הטיתי אזני כמעט הייתי בכל רע בתוך קהל ועדה גמר וחזר לראש המקרא ואמו קראת עליו הפסוק הזה (שם יז) כעס לאביו בן כסיל [וממר] ליולדתו אחותו קראת עליו מקרא זה (שם כ) ערב לאיש לחם שקר ואחר ימלא פיהו חצץ:
 
 
-We do not take out [the dead on] a bier unless his head and the greater part of his body are there. R. Judah said: The spinal column and the skull constitute the greater part. It is related of the son of R. Ḥanina b. Teradion that he took to evil ways and robbers seized and killed him. After three days his swollen body was found; they placed him in a coffin,³⁴ set him on a bier, took him into the city and paid him a eulogy³⁵ out of respect for his father and mother. His father quoted over him the verse, *And thou moan, when thine end cometh, when thy flesh and thy body are consumed, and say, ‘How have I hated instruction, and my heart despised reproof; neither have I hearkened to the voice of my teachers, nor inclined mine ear to them that instructed me! I was well nigh in all evil in the midst of the congregation and assembly*.’³⁶ When he had finished he went back to the beginning of the verse. His mother quoted over him the verse, *A foolish son is the vexation to his father, and bitterness to her that bore him*.³⁷. XVII, 25. His sister quoted over him the verse, *Bread of falsehood is sweet to a man; but afterwards his mouth shall be filled with gravel*.³⁸. XX, 17.
+We do not take out [the dead on] a bier unless his head and the greater part of his body are there. R. Judah said: The spinal column and the skull constitute the greater part. It is related of the son of R. Ḥanina b. Teradion that he took to evil ways and robbers seized and killed him. After three days his swollen body was found; they placed him in a coffin,³⁴ set him on a bier, took him into the city and paid him a eulogy³⁵ out of respect for his father and mother. His father quoted over him the verse, *And thou moan, when thine end cometh, when thy flesh and thy body are consumed, and say, ‘How have I hated instruction, and my heart despised reproof; neither have I hearkened to the voice of my teachers, nor inclined mine ear to them that instructed me! I was well nigh in all evil in the midst of the congregation and assembly*.’³⁶ When he had finished he went back to the beginning of the verse. His mother quoted over him the verse, *A foolish son is the vexation to his father, and bitterness to her that bore him*.³⁷ His sister quoted over him the verse, *Bread of falsehood is sweet to a man; but afterwards his mouth shall be filled with gravel*.³⁸
 
 footnotes:
 ³⁴ According to an emended reading.
 ³⁵ For the parallel to this story, cf. Midrash Lamentations 3, 6 (Sonc. ed., p. 195).
 ³⁶ Prov. 5, 11-14.
-³⁷ ibid
-³⁸ ibid
+³⁷ ibid. XVII, 25.
+³⁸ ibid. XX, 17.
 
 
 
@@ -3374,13 +3374,13 @@ footnotes:
 המלקט עצמות והמשמר עצמות פטור מקריאת שמע ומן התפלה ומן התפילין ומכל מצות האמורות בתורה ואם רצה להחמיר על עצמו לא יחמיר מפני כבוד עצמות רבי יוחנן בן נורי אומר ירחיק ארבע אמות ויקרא רבי שמעון בן עזריה אומר אם היו אחרים עמו יסלקום למקום וקורא רבי יצחק אומר של קרובים פטור ושל אחרים חייב ר׳ שמעון אומר חייב בשבת ובחול פטור רבי נתן אומר אם יש תפלתו עליו הרי זה פטור שזיקת שמירתו עליו ולא זיקת התפילה.
 
 
-One who gathers or guards bones is exempt from reading the *Shema‘*, the *Tefillah*, from *tefillin* and all the commandments prescribed by the Torah. Should he desire to impose a strict view upon himself, he may not do so because of the honour of the bones.¹ R. Joḥanan b. Nuri said: He should withdraw a distance of four cubits and read [the prayers]. R. Simeon b. ‘Azzai said: If he was travelling on a ship with the bones, he should remove them to another part [of the vessel] and read.² R. Isaac said: If they are the bones of a near relative he is exempt, but if of strangers he is under obligation. R. Simeon said: On the Sabbath he is under obligation,³ but on week-days he is exempt. R. Nathan said:⁴, etc., because his concern about their safety may not allow him to concentrate on his religious devotions; but where he carries them in a bundle the question of their safety does not arise and he should be able to concentrate. If the bundle [containing the bones] is with him, he is not exempt⁵ because the obligation of guarding [the bones] rests upon him but not the obligation of guarding the bundle.
+One who gathers or guards bones is exempt from reading the *Shema‘*, the *Tefillah*, from *tefillin* and all the commandments prescribed by the Torah. Should he desire to impose a strict view upon himself, he may not do so because of the honour of the bones.¹ R. Joḥanan b. Nuri said: He should withdraw a distance of four cubits and read [the prayers]. R. Simeon b. ‘Azzai said: If he was travelling on a ship with the bones, he should remove them to another part [of the vessel] and read.² R. Isaac said: If they are the bones of a near relative he is exempt, but if of strangers he is under obligation. R. Simeon said: On the Sabbath he is under obligation,³ but on week-days he is exempt. R. Nathan said:⁴ If the bundle [containing the bones] is with him, he is not exempt⁵ because the obligation of guarding [the bones] rests upon him but not the obligation of guarding the bundle.
 
 footnotes:
 ¹ His obedience of laws, from which he is exempt, would result in delay in the burial of the bones.
 ² The text is in disorder and the translation follows the version of GRA.
 ³ Because if he does not read the prayers he would appear to be mourning on the Sabbath which is not permitted.
-⁴ The text is corrupt and emended by GRA. R. Nathan agrees with the ruling that one who guards bones is exempt from the Shema‘
+⁴ The text is corrupt and emended by GRA. R. Nathan agrees with the ruling that one who guards bones is exempt from the Shema‘, etc., because his concern about their safety may not allow him to concentrate on his religious devotions; but where he carries them in a bundle the question of their safety does not arise and he should be able to concentrate.
 ⁵ In his note on the text GRA reads ‘is exempt’, but in his annotation to Y.D. ch. 403 he rules that, in the circumstances here described, the man is obliged to read the prayers, etc.
 
 
@@ -3408,10 +3408,10 @@ footnotes:
 היה עובר בין הקברות לא יהיו תפילין עליו ולא כתבי הקדש בידו מפני שהוא דרך בזיון
 
 
-If one passes through graves he should not wear the *tefillin* or carry sacred books in his hand, because it is disrespectful [to the dead].⁹ (Prov. 17, 5), because the dead are ‘poor’ in that they cannot acquire merit by the study and performance of the Torah.
+If one passes through graves he should not wear the *tefillin* or carry sacred books in his hand, because it is disrespectful [to the dead].⁹
 
 footnotes:
-⁹ In Ber. 18a (Sonc. ed., p. 108) he is said to transgress the teaching, Whoso mocketh the poor blasphemeth his Maker
+⁹ In Ber. 18a (Sonc. ed., p. 108) he is said to transgress the teaching, Whoso mocketh the poor blasphemeth his Maker (Prov. 17, 5), because the dead are ‘poor’ in that they cannot acquire merit by the study and performance of the Torah.
 
 
 ###### Tractate Semachot 13:4
@@ -3623,10 +3623,10 @@ footnotes:
 נמצאת אתה אומר שלשה קברות הן קבר הנמצא (בתחלה) מותר לפנותו ואם פינהו מקומו אסור בהנייה קבר הידוע אסור לפנותו ואם פינהו אסור בהנייה קבר המוחזק את הרבים אסור לפנותו ואם פינהו ממקומו טומאתו
 
 
-¹⁹ or with the Jerusalem Talmud, Nazir IX, 3, 57d. He suggests that the compiler of *Semaḥoth* must have had before him various passages dealing with the uncleanness of the grave and the prohibition of using graves and he mixed them up. The introductory phrase ‘consequently you may say’ points to the fact that there must have been a discussion on the subject and the statement in the text sums up the conclusion arrived at. Consequently you say that there are three kinds of graves: a grave which has been found may be cleared,²⁰ and if cleared its site is [ritually] clean and it is permitted to make use of it. A known grave may not be cleared,²¹ and if cleared its site is [ritually] unclean and it is forbidden to make use of it. A grave which injures the public²² may not be cleared, and if cleared its site is [ritually] clean but it is forbidden to make use of it.
+¹⁹ Consequently you say that there are three kinds of graves: a grave which has been found may be cleared,²⁰ and if cleared its site is [ritually] clean and it is permitted to make use of it. A known grave may not be cleared,²¹ and if cleared its site is [ritually] unclean and it is forbidden to make use of it. A grave which injures the public²² may not be cleared, and if cleared its site is [ritually] clean but it is forbidden to make use of it.
 
 footnotes:
-¹⁹ The text is in disorder. The translation follows the emendation of GRA on the basis of Sanh. 47b (Sonc. ed., p. 316). Higger (Introduction, pp. 49f) points out that the text is not in agreement with the parallel passage in Tosiftha Ohol. XVI, 9 or with the Babylonian Talmud loc. cit.
+¹⁹ The text is in disorder. The translation follows the emendation of GRA on the basis of Sanh. 47b (Sonc. ed., p. 316). Higger (Introduction, pp. 49f) points out that the text is not in agreement with the parallel passage in Tosiftha Ohol. XVI, 9 or with the Babylonian Talmud loc. cit. or with the Jerusalem Talmud, Nazir IX, 3, 57d. He suggests that the compiler of Semaḥoth must have had before him various passages dealing with the uncleanness of the grave and the prohibition of using graves and he mixed them up. The introductory phrase ‘consequently you may say’ points to the fact that there must have been a discussion on the subject and the statement in the text sums up the conclusion arrived at.
 ²⁰ i.e. the bones are transferred to another place. A person had been buried there without the knowledge and consent of the owner.
 ²¹ As a precautionary measure against persons contracting defilement.
 ²² Reading המזיק, i.e. a grave which lies in a public thoroughfare and so communicates uncleanness to people who are overshadowed by something which also overshadows it.
@@ -3670,14 +3670,14 @@ footnotes:
 המוכר דרך קברו לחבירו לא עשה כלום המוכר מקום מספד לחבירו לא עשה כלום הלוקח מעמד לחבירו כך שמין לו זקני אב בית דין ארבעה קבין דרך היחיד ארבע אמות דרך הרבים שש עשרה אמה דרך המלך אין לה שיעור דרך הקבר אין לה שיעור והמספד אין לה שיעור.
 
 
-If one sells to another the path [leading] to his grave, this is no sale.²⁷ If one sells to another his place of mourning,²⁸ it is no sale. If one sells²⁹ to another his halting place,³⁰ the elders of the *’Ab Beth Din* estimate it as an area of four *ḳab*.³¹ of seed. A private path [has a width] of four cubits, a public road [a width] of sixteen cubits, the king’s highway has no limits. The path of a funeral cortège has no limits.³² and the path of [a place of] mourning has no limits.
+If one sells to another the path [leading] to his grave, this is no sale.²⁷ If one sells to another his place of mourning,²⁸ it is no sale. If one sells²⁹ to another his halting place,³⁰ the elders of the *’Ab Beth Din* estimate it as an area of four *ḳab*.³¹ A private path [has a width] of four cubits, a public road [a width] of sixteen cubits, the king’s highway has no limits. The path of a funeral cortège has no limits.³² and the path of [a place of] mourning has no limits.
 
 footnotes:
 ²⁷ Because the sale is a slight on his family; cf. B.B. 100b (Sonc. ed., p. 420).
 ²⁸ When, on the return from the cemetery, the cortège halts and the mourners receive condolence; cf. B.B. Sonc. ed., p. 416, n. 8.
 ²⁹ V reads ‘buys’ which is corrected by GRA.
 ³⁰ Where, on returning from the funeral, ceremonial halts were made to offer consolation to the mourners.
-³¹ An area sufficient for sowing four ḳab
+³¹ An area sufficient for sowing four ḳab of seed.
 ³² The followers may even tread upon cornfields if there is no room for them on the public highway.
 
 

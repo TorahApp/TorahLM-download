@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): daat (Segments: 797, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 779)
+Version (En): Eliyahu Munk, HaChut Hameshulash; Sefaria Community Translation (Segments: 779)
 
 
 ## Chapter 1

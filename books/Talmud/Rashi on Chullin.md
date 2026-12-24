@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 7510, License: Public Domain)
 
-Version (En): AI version (Segments: 133)
+Version (En): Sefaria Community Translation; AI version (Segments: 133)
 
 
 ## Daf 2a

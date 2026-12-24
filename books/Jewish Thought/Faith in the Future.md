@@ -571,10 +571,10 @@ The following chapters are about family, community and the health, or otherwise,
 [https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20I%3B%20The%20Moral%20Covenant,_Chapter%202%3B%20Holes%20in%20the%20Moral%20Fabric/r/1](https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20I%3B%20The%20Moral%20Covenant,_Chapter%202%3B%20Holes%20in%20the%20Moral%20Fabric/r/1)
 
 
-***Holes in the Moral Fabric***¹, 3 December 1993.
+***Holes in the Moral Fabric***¹
 
 footnotes:
-¹ The Times
+¹ The Times, 3 December 1993.
 
 
 ###### Faith in the Future, Part I; The Moral Covenant, Chapter 2; Holes in the Moral Fabric 2
@@ -1849,10 +1849,10 @@ My argument, then, is this. At a certain point in the history of civilisations, 
 [https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20I%3B%20The%20Moral%20Covenant,_Chapter%208%3B%20Faith%20in%20the%20Community/r/1](https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20I%3B%20The%20Moral%20Covenant,_Chapter%208%3B%20Faith%20in%20the%20Community/r/1)
 
 
-***Faith in the Community***¹, 2 October 1993.
+***Faith in the Community***¹
 
 footnotes:
-¹ The Daily Telegraph
+¹ The Daily Telegraph, 2 October 1993.
 
 
 ###### Faith in the Future, Part I; The Moral Covenant, Chapter 8; Faith in the Community 2
@@ -2015,10 +2015,10 @@ There are problems that neither the State nor the individual can solve. Our poli
 [https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20I%3B%20The%20Moral%20Covenant,_Chapter%209%3B%20Putting%20Duties%20to%20Rights/r/1](https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20I%3B%20The%20Moral%20Covenant,_Chapter%209%3B%20Putting%20Duties%20to%20Rights/r/1)
 
 
-***Putting Duties to Rights***¹, 31 May 1994.
+***Putting Duties to Rights***¹
 
 footnotes:
-¹ The Times
+¹ The Times, 31 May 1994.
 
 
 ###### Faith in the Future, Part I; The Moral Covenant, Chapter 9; Putting Duties to Rights 2
@@ -3571,10 +3571,10 @@ But we did not survive two thousand years of powerlessness to become brutalised 
 [https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20II%3B%20Living%20Together,_Chapter%2016%3B%20The%20Vatican%20and%20Israel/r/1](https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20II%3B%20Living%20Together,_Chapter%2016%3B%20The%20Vatican%20and%20Israel/r/1)
 
 
-***The Vatican and Israel***¹, 31 December 1993.
+***The Vatican and Israel***¹
 
 footnotes:
-¹ The Daily Telegraph
+¹ The Daily Telegraph, 31 December 1993.
 
 
 ###### Faith in the Future, Part II; Living Together, Chapter 16; The Vatican and Israel 2
@@ -4045,10 +4045,10 @@ Just as there is political, so there is religious totalitarianism, and it comes 
 [https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20II%3B%20Living%20Together,_Chapter%2018%3B%20Pluralism/r/1](https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20II%3B%20Living%20Together,_Chapter%2018%3B%20Pluralism/r/1)
 
 
-***Pluralism***¹, Autumn, 1991.
+***Pluralism***¹
 
 footnotes:
-¹ The Jewish Quarterly
+¹ The Jewish Quarterly, Autumn, 1991.
 
 
 ###### Faith in the Future, Part II; Living Together, Chapter 18; Pluralism 2
@@ -7465,10 +7465,10 @@ What the Hebrew Bible and its rabbinic interpreters understood so well is that t
 [https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20IV%3B%20Jewish%20Ethics%20and%20Spirituality,_Chapter%2029%3B%20Jewish%20Environmental%20Ethics/r/1](https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20IV%3B%20Jewish%20Ethics%20and%20Spirituality,_Chapter%2029%3B%20Jewish%20Environmental%20Ethics/r/1)
 
 
-***Jewish Environmental Ethics***¹ 9 February 1990.
+***Jewish Environmental Ethics***¹
 
 footnotes:
-¹ The Jewish Chronicle,
+¹ The Jewish Chronicle, 9 February 1990.
 
 
 ###### Faith in the Future, Part IV; Jewish Ethics and Spirituality, Chapter 29; Jewish Environmental Ethics 2
@@ -8199,10 +8199,10 @@ In whatever body and whatever disabled mind, there is a soul cast in the image o
 [https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20IV%3B%20Jewish%20Ethics%20and%20Spirituality,_Chapter%2031%3B%20Leadership%20and%20Crisis/r/1](https://torahapp.org/share/book/Faith%20in%20the%20Future/s/Part%20IV%3B%20Jewish%20Ethics%20and%20Spirituality,_Chapter%2031%3B%20Leadership%20and%20Crisis/r/1)
 
 
-***Leadership and Crisis***¹ (London: Bellew, 1991), was written as a tribute to Dr. Robert Runcie on his retirement as Archbishop of Canterbury.
+***Leadership and Crisis***¹
 
 footnotes:
-¹ This chapter, first published in Tradition and Unity
+¹ This chapter, first published in Tradition and Unity (London: Bellew, 1991), was written as a tribute to Dr. Robert Runcie on his retirement as Archbishop of Canterbury.
 
 
 ###### Faith in the Future, Part IV; Jewish Ethics and Spirituality, Chapter 31; Leadership and Crisis 2

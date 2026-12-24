@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vocalized Zohar, Israel 2013 (Segments: 16852, License: unknown)
 
-Version (En): The Zohar; London, Soncino Press, 1933 (Segments: 11301)
+Version (En): The Zohar; London, Soncino Press, 1933; Sefaria Community Translation; Rabbi Dr. David Mevorach Seidenberg, from "Kabbalah and Ecology" (Segments: 11301)
 
 # Zohar — part 4 of 4
 
@@ -167,10 +167,10 @@ R. Isaac also said: ‘The priest who stands here below is emblematic of the Pri
 **רעיא מהימנא** פִּקוּדָא דָּא, לְסַדְּרָא כַּהֲנָא בְּכָל יוֹמָא בּוּצִּינִין בְּבֵי מַקְדְּשָׁא, וְהָא אוֹקִימְנָא בְּרָזָא דִּמְנוֹרָה. וְאִיהוּ רָזָא כְּגַוְונָא דִּלְעֵילָּא, בְּגִין דִּנְהִירוּ עִלָּאָה בִּמְשַׁח רְבוּ, נָחִית עַל רֵישָׁא דְּכַהֲנָא בְּקַדְמִיתָא לְבָתַר אִיהוּ אַדְלִיק וְאַנְהִיר כָּל בּוּצִּינִין. דִּכְתִּיב כַּשֶּׁמֶן הַטוֹב עַל הָרֹאשׁ וְגוֹ', וּכְתִיב כִּי שֶׁמֶן מִשְׁחַת אֱלֹהָיו עָלָיו וְגוֹ'. וְעַל דָּא אִתְיְיהִיב רְשׁוּ לְכַהֲנָא בִּלְחוֹדוֹי, לְסַדְּרָא בּוּצִּינִין, וּלַאֲדְלָקָא לְהוֹן בְּכָל יוֹמָא תְּרֵין זִמְנִין, לָקֳבֵל נְהִירוּ דְּיִחוּדָא תְּרֵין זִמְנִין, קָרְבְּנָא בְּכָל יוֹמָא, תְּרֵין זִמְנִין, וְכֹלָּא אִצְּטְרִיךְ.
 
 
-THEY SHALL NOT MAKE BALDNESS UPON THEIR HEAD. R. Jose said: ‘The reason is that on the head of the supernal Priest is the holy oil of anointing, the removal of which would cause baldness; and therefore the priest below must perform an action symbolical of this.’¹.
+THEY SHALL NOT MAKE BALDNESS UPON THEIR HEAD. R. Jose said: ‘The reason is that on the head of the supernal Priest is the holy oil of anointing, the removal of which would cause baldness; and therefore the priest below must perform an action symbolical of this.’¹
 
 footnotes:
-¹ Here follows in the original a passage expanding this idea in the highly allusive and untranslatable style of the Midrash Hane’elam
+¹ Here follows in the original a passage expanding this idea in the highly allusive and untranslatable style of the Midrash Hane’elam.
 
 
 ###### Zohar, Emor 4:2
@@ -244,10 +244,10 @@ Because “for his sister a virgin that is near unto him, which hath had no husb
 (ויקרא כ״א:ה׳) לֹא יִקְרְחֻה קָרְחָה בְּרֹאשָׁם. רִבִּי יוֹסֵי אָמַר, לֹא יִקְרְחֻה בְּהֵ"א מַאי טַעֲמָא. אֶלָּא, הַהוּא שֶׁמֶן עִלָּאָה, דְּאִיהוּ מְשַׁח רְבוּת קוּדְשָׁא, דְּאַשְׁלִים לְכָל שִׁבְעָה יוֹמִין כְּמָה דְּאִתְּמַר, דִּכְתִּיב, (ויקרא ח׳:ל״ג) כִּי שִׁבְעַת יָמִים יְמַלֵּא אֶת יֶדְכֶם, הַהוּא שֶׁמֶן עִלָּאָה אִתְעָדֵי מִנֵּיהּ וְאִתְקְרַח, אִי אִיהוּ אַפְגִּים רֵישֵׁיהּ. בְּגִין דְּרֵישָׁא דְּכַהֲנָא עִלָּאָה, הַהוּא שֶׁמֶן עִלָּאָה הֲוִי, וְעַל דָּא לָא לִיבְעֵי לֵיהּ לְכַהֲנָא דִּלְתַתָּא, לְאַחֲזָאָה בֵּיהּ בְּגַרְמֵיהּ פְּגִימוּ כְּלַל, וְהָא אִתְּמַר. וּבְגִין כַּךְ כְּתִיב בְּהֵ"א.
 
 
-THEY SHALL NOT MAKE BALDNESS UPON THEIR HEAD. R. Jose said: ‘The reason is that on the head of the supernal Priest is the holy oil of anointing, the removal of which would cause baldness; and therefore the priest below must perform an action symbolical of this.”¹.
+THEY SHALL NOT MAKE BALDNESS UPON THEIR HEAD. R. Jose said: ‘The reason is that on the head of the supernal Priest is the holy oil of anointing, the removal of which would cause baldness; and therefore the priest below must perform an action symbolical of this.”¹
 
 footnotes:
-¹ Here follows in the original a passage expanding this idea in the highly allusive and untranslatable style of the Midrash Hane’elam
+¹ Here follows in the original a passage expanding this idea in the highly allusive and untranslatable style of the Midrash Hane’elam.
 
 
 ###### Zohar, Emor 6:2
@@ -2795,10 +2795,10 @@ For in addition to all the lovingkindness that God did with Israel, He linked wi
 תָּא חֲזֵי, כָּל אִינּוּן שְׁנִין דְּקָאִים אַהֲרֹן, הֲווֹ יִשְׂרָאֵל בְּצִלָּא דִּמְהֵימְנוּתָא, תְּחוֹת אִלֵּין עֲנָנִין. בָּתַר דְּמִית אַהֲרֹן, אִסְתַּלָּק עֲנָנָא חַד, דְּהוּא יְמִינָא דְּכֹלָּא. וְכַד הַאי אִסְתַּלָּק, אִסְתְּלָקוּ כָּל שְׁאָר עִמֵּיהּ (נ"א עננין) וְאִתְחֲזִיאוּ כֻּלְּהוּ בִּגְרִיעוּתָא. וְהָא אוּקְמוּהָ, דִּכְתִּיב, (במדבר כ׳:כ״ט) וַיִּרְאוּ כָּל הָעֵדָה כִּי גָוַע אַהֲרֹן. אַל תִּקְרֵי וַיִּרְאוּ, אֶלָּא וַיִּירְאוּ. מִיַּד וַיִּשְׁמַע הַכְּנַעֲנִי מֶלֶךְ עֲרָד יוֹשֵׁב הַנֶּגֶב כִּי בָא יִשְׂרָאֵל דֶּרֶךְ הָאֲתָרִים. שְׁמַע דְּאִסְתָּלָקוּ אִינּוּן עֲנָנִים, וּמִית תַּיָירָא רַבְרְבָא דְּכָל אִינּוּן עֲנָנִים אִתְקְשָּׁרוּ בֵּיהּ.
 
 
-As long as Aaron was alive, Israel were in the shadow of faith under those clouds. When Aaron died, a cloud on the right departed and the rest departed with it, and the weakness of Israel was exposed, and straightway the king of Arad heard that the clouds had departed¹. and the great explorer to whom they were all linked was dead.’
+As long as Aaron was alive, Israel were in the shadow of faith under those clouds. When Aaron died, a cloud on the right departed and the rest departed with it, and the weakness of Israel was exposed, and straightway the king of Arad heard that the clouds had departed¹ and the great explorer to whom they were all linked was dead.’
 
 footnotes:
-¹ Cf. T. B. Taanith, ibid
+¹ Cf. T. B. Taanith, ibid.
 
 
 ###### Zohar, Emor 42:7
@@ -4179,10 +4179,10 @@ Said R. Jose: ‘Did I not tell you that God desired to perform a miracle for hi
 פָּתַח רִבִּי יוֹסֵי וְאָמַר, (תהילים ל״ז:ג׳) בְּטַח בַּיְיָ' וַעֲשֵׂה טוֹב שְׁכָן אֶרֶץ וּרְעֵה אֱמוּנָה, זַכָּאָה חוּלָקֵיהּ דְּבַר נָשׁ דְּעָבִיד טוֹב מִדִּידֵיהּ, דְּהָא אִתְּעַר טוֹב בִּכְנֶסֶת יִשְׂרָאֵל. וּבְמָּה. בִּצְדָקָה. דְּכַד אִתְּעַר צְדָקָה, הוּא טוֹב כְּדֵין אִתְּעַר לְגַבֵּי כְּנֶסֶת יִשְׂרָאֵל. וְעַל דָּא כְּתִיב (משלי י׳:ב׳) וּצְדָקָה תַּצִּיל מִמָּוְת. מַאי טַעְמָא. בְּגִין דִּצְדָקָה אִילָנָא דְּחַיֵּי הוּא, וְאִתְּעַר עַל הַהוּא אִילָנָא דְּמוֹתָא, וְנָטִיל אִינּוּן דַּאֲחִידָן בֵּיהּ, וְשֵׁזִיב לוֹן מִן מוֹתָא. מַאן גָּרִים לְהַהוּא אִילָנָא דְּחַיֵּי דְּאִתְּעַר לְהַאי, הֲוִי אֵימָא הַהִיא צְדָקָה דְּאִיהוּ עֲבִיד, כִּבְיָכוֹל הוּא עֲבִיד לֵיהּ לְעֵילָּא, כְּמָה דְאַתְּ אָמֵר (תהלים קי) עוֹשֵׂה צְדָקָה בְכָל עֵת. וְהָא אִתְּמַר.
 
 
-R. Jose then quoted the verse: “Trust in the Lord and do good, dwell in the land and follow after faithfulness” (Ps. 37, 3). ‘Happy’, he said, ‘is the man who does good with what he hath, because he arouseth good for the Community of Israel, to wit, with righteousness.¹, i.e. charity. Hence it is written, “Righteousness delivereth from death” (Prov. 10, 2). Why so? Because righteousness is the tree of life, and it rouses itself against the tree of death and takes those who are attached to it and delivers them from death. And what rouses it to do so? You must say, the charity which that man does; as it were, he performs it above also.’
+R. Jose then quoted the verse: “Trust in the Lord and do good, dwell in the land and follow after faithfulness” (Ps. 37, 3). ‘Happy’, he said, ‘is the man who does good with what he hath, because he arouseth good for the Community of Israel, to wit, with righteousness.¹ Hence it is written, “Righteousness delivereth from death” (Prov. 10, 2). Why so? Because righteousness is the tree of life, and it rouses itself against the tree of death and takes those who are attached to it and delivers them from death. And what rouses it to do so? You must say, the charity which that man does; as it were, he performs it above also.’
 
 footnotes:
-¹ Zedakah
+¹ Zedakah, i.e. charity.
 
 
 ###### Zohar, Behar 10:1
@@ -7055,10 +7055,10 @@ footnotes:
 וְאִי תֵּימָא, הָא כְּתִיב (תהילים ק״ד:ד׳) עוֹשֶׂה מַלְאָכָיו רוּחוֹת וְגוֹ'. הֵיךְ יָכִיל לְאִתְחֲזָאָה בְּאַרְעָא. אֶלָּא מִלָּה דָּא, הָא אוּקְמוּהָ, דְּכֵיוָן דְּנָחִית מַלְאָכָא לְאַרְעָא, אִתְלְבַּשׁ בְּגוּפָא, וְאִתְחַזֵּי לְמַאן דְּאִתְחֲזֵי, בְּהַהוּא לְבוּשָׁא דְּאִתְלְבַּשׁ בֵּיהּ. וְאִי לָאו, לָא יָכִיל לְמִסְבַּל לֵיהּ עָלְמָא וּלְאִתְחֲזָאָה. כָּל שֶׁכֵּן וְכָל שֶׁכֵּן הַאי דְּכָל בְּנֵי עָלְמָא צְרִיכִין לֵיהּ.
 
 
-(This may indeed be so, inasmuch as many a man meets an angel in the road, whilst other passers-by do not see him.) You may ask, since it is written, “Who maketh spirits (winds)¹ winds or spirits. his angels” (Ps. CIV), how can an angel be visible? It has, however, been explained that when an angel descends to earth he assumes the guise of man, and in this guise he makes himself visible to this man or the other. Otherwise mankind could not endure any sight of him. All the more does this apply to this one, to whom all the world must come.
+(This may indeed be so, inasmuch as many a man meets an angel in the road, whilst other passers-by do not see him.) You may ask, since it is written, “Who maketh spirits (winds)¹ his angels” (Ps. CIV), how can an angel be visible? It has, however, been explained that when an angel descends to earth he assumes the guise of man, and in this guise he makes himself visible to this man or the other. Otherwise mankind could not endure any sight of him. All the more does this apply to this one, to whom all the world must come.
 
 footnotes:
-¹ Ruhoth-
+¹ Ruhoth- winds or spirits.
 
 
 ###### Zohar, Nasso 9:10
@@ -7242,10 +7242,10 @@ footnotes:
 תָּאנֵי רִבִּי שִׁמְעוֹן, אִלְמָלֵי יַדְעֵי בְּנֵי נָשָׁא, מַאי קָאַמְרֵי בְּהַאי שַׂעֲרָא, וּבְרָזָא דִּילֵיהּ, (ס"א בהני שערי ובהני מילין) כְּמָה דְּאִיהוּ בְּרָזָא דְּרָזִין, אִשְׁתְּמוֹדְעָן לְמָארֵיהוֹן, בְּחָכְמְתָא עִלָּאָה. עַד כָּאן רָזֵי דְּאוֹרַיְיתָא, מִכָּאן וּלְהָלְאָה כִּתְרֵי (נ"א סתרי) תּוֹרָה, (ישעיהו כ״ג:י״ח) סַחְרָהּ וְאֶתְנַנָּהּ קֹדֶשׁ לַיְיָ.
 
 
-A teaching of R. Simeon says: ‘Did men but understand the inner significance of the Scriptural passages regarding the hair, they would acquire a knowledge of their Master by means of the Superior Wisdom. ‘¹; v. Appendix.
+A teaching of R. Simeon says: ‘Did men but understand the inner significance of the Scriptural passages regarding the hair, they would acquire a knowledge of their Master by means of the Superior Wisdom. ‘¹
 
 footnotes:
-¹ Here follows in the text the Idra Rabba
+¹ Here follows in the text the Idra Rabba; v. Appendix.
 
 
 ###### Zohar, Nasso 13:1
@@ -7303,10 +7303,10 @@ The angel of the Lord of hosts on high is Michael the great prince who issues fr
 עוֹלָם וְעוֹלָם מַהוּ. אָמַר רִבִּי יִצְחָק כְּמָה דְּאִתְתָּקַן בְּאִדָּרָא קַדִּישָׁא, עוֹלָם חַד, וְעוֹלָם תְּרֵי. אָמַר רִבִּי חִיָּיא אִי הָכִי מִן הָעוֹלָם וְעַד הָעוֹלָם מִבָּעֵי לֵיהּ. אָמַר לֵיהּ, תְּרֵי עָלְמֵי נִינְהוּ. וְאִתְהַדְּרוּ לְחַד. אָמַר רִבִּי אֶלְעָזָר לְרִבִּי יִצְחָק עַד מָתַי תִּסְתּוֹם דְּבָרִיךְ. מִן הָעוֹלָם וְעַד הָעוֹלָם, כְּלָלָא דְּרָזָא עִלָּאָה, אָדָם דִּלְעֵילָּא, וְאָדָם דִּלְתַּתָּא, וְהַיְינוּ עוֹלָם וְעוֹלָם. וּכְתִיב יְמֵי עוֹלָם, וּכְתִיב שְׁנוֹת עוֹלָם, וְהָא אוּקְמוּהָ בְּאִדָּרָא קַדִּישָׁא עִלָּאָה.
 
 
-What means “from world to world”? Said R. Isaac: ‘As it has been established in the exposition of the Holy Assembly;¹. it alludes to the two worlds.’ R. Hiya objected: ‘If so, it should have been written “from *the* world to *the* world”.’ Said R. Eleazar: ‘It is an allusion to the celestial Adam and the earthly Adam.
+What means “from world to world”? Said R. Isaac: ‘As it has been established in the exposition of the Holy Assembly;¹ it alludes to the two worlds.’ R. Hiya objected: ‘If so, it should have been written “from *the* world to *the* world”.’ Said R. Eleazar: ‘It is an allusion to the celestial Adam and the earthly Adam.
 
 footnotes:
-¹ The idra Rabba
+¹ The idra Rabba.
 
 
 ###### Zohar, Nasso 13:6
@@ -7548,10 +7548,10 @@ R. Judah said: ‘If a priest is ignorant of this inward significance of the ble
 אָמַר רַבִּי שִׁמְעוֹן, תָּאנָא בִּצְנִיעוּתָא דְּסִפְרָא, שְׁמָא קַדִישָׁא אִתְגַּלְיָיא וְאִתְכַּסְיָיא. דְּאִתְגַּלְיָיא, כְּתִיב בְּיוֹ"ד הֵ"א וָא"ו הֵ"א. דְּאִתְכַּסְיָיא כְּתִיב בְּאַתְוָון אַחֲרָן, וּמְהַהוּא דְּאִתְכַּסְיָיא הַהוּא טְמִירָא (ס"א אחרנין וההוא דאתכסייא הוא טמירו) דְּכֹלָּא. אָמַר רִבִּי יְהוּדָה, וַאֲפִילּוּ הַהוּא דְּאִתְגַּלְיָיא, אִתְכַּסְיָא בְּאַתְוָון אַחֲרָן, בְּגִין הַהוּא טְמִירָא דִּטְמִירִין בְּגוֹ.
 
 
-R. Simeon cited the following from the Book of Mystery. ‘The Divine Name has both a revealed and an undisclosed form. In its revealed form it is written TETRAGRAMMATON, but in its undisclosed form it is written in other letters, this undisclosed form representing the most Recondite of all.’ R. Judah said: ‘Even the revealed form of the Name is hidden under other letters,¹). in order to screen more effectively the most Recondite of all.
+R. Simeon cited the following from the Book of Mystery. ‘The Divine Name has both a revealed and an undisclosed form. In its revealed form it is written TETRAGRAMMATON, but in its undisclosed form it is written in other letters, this undisclosed form representing the most Recondite of all.’ R. Judah said: ‘Even the revealed form of the Name is hidden under other letters,¹ in order to screen more effectively the most Recondite of all.
 
 footnotes:
-¹ i e. adny (ADoNaY
+¹ i e. adny (ADoNaY).
 
 
 ###### Zohar, Nasso 16:2
@@ -7562,10 +7562,10 @@ footnotes:
 דְּהָא הָכָא בָּעֵי כַּהֲנָא לְצָרְפָא שְׁמָא קַדִּישָׁא, וּלְמֵיחַת רַחֲמֵי, (כלהו) דְּכֻלְּהוּ כְּלִילָן בְּדִיבּוּר דְכ"ב אַתְוָון (ס"א דכלהו מכילן) (ס"א בתרי כתרי) כִּתְרֵי דְּרַחֲמֵי. וּבְהָנֵי אַתְוָון דְּהַאי שְׁמָא, סְתִימָאן כ"ב מְכִילָן דְּרַחֲמֵי, וי"ג דַעֲתִּיקָא סָתִים וְגָנִיז מִכֹּלָּא, וְט' דְּאִתְגַּלְּיָין מִזְּעֵיר אַנְפִּין (בזעיר אנפין) וּמִתְחַבְּרָן כֻּלְּהוּ בְּצֵרוּפָא דִּשְׁמָא חַד, דְּהֲוָה מְכַוִּון כַּהֲנָא כַּד פְּרֵיס יְדוֹי בְּכ"ב אַתְוָון גְּלִיפָן.
 
 
-For it behoves the priest to concentrate on the various permutations of the Divine Name, and to call down the mercies of all the Attributes through the two Crowns of mercy.¹. In these letters of this Name are concealed twenty-two attributes of Mercy, viz. thirteen of the Ancient One, Most Recondite of all, and nine of the *Mikroprosopus* (Lesser Figure); but they all combine in one composite Name, on which the priest concentrated his mind when he spread forth his hands, a name containing twenty-two engraven letters.
+For it behoves the priest to concentrate on the various permutations of the Divine Name, and to call down the mercies of all the Attributes through the two Crowns of mercy.¹ In these letters of this Name are concealed twenty-two attributes of Mercy, viz. thirteen of the Ancient One, Most Recondite of all, and nine of the *Mikroprosopus* (Lesser Figure); but they all combine in one composite Name, on which the priest concentrated his mind when he spread forth his hands, a name containing twenty-two engraven letters.
 
 footnotes:
-¹ Viz. Mah, Adonay
+¹ Viz. Mah, Adonay.
 
 
 ###### Zohar, Nasso 16:3
@@ -7798,10 +7798,10 @@ We are told that a priest not beloved by the people ought not to take part in bl
 תָּאנָא, אָמַר רִבִּי יִצְחָק, בֹּא וּרְאֵה מַה כְּתִיב בְּהַהוּא רָשָׁע דְּבִלְעָם, בְּשַׁעֲתָא דְּאִתְּמְסַר לֵיהּ לְבָרְכָא לְיִשְׂרָאֵל, הֲוָה מַשְׁגַּח בְּעֵינָא בִּישָׁא, בְּגִין דְּלָא יִתְקְיָּים בִּרְכָתָא, וַהֲוָה תָּלֵי מִלּוֹי בְּהַהוּא עֵינָא בִּישָׁא, דִּכְתִּיב, (במדבר כ״ד:ג׳) נְאֻם בִּלְעָם בְּנוֹ בְּעוֹר. מַאי בְּנוֹ בְּעוֹר. מֵהַהוּא דְּהֲוָה סָאנֵי לְהוּ יַתִּיר מִכָּל בְּנֵי עָלְמָא. וּנְאֻם הַגֶּבֶר שְׁתוּם הָעָיִן, דְּסָתִים עֵינָא טָבָא מִנַּיְיהוּ, בְּגִין דְּלָא יִתְבָּרְכוּן, וְלָא יִתְקַיֵּים בִּרְכָתָא.
 
 
-R. Isaac said: ‘Note that the wicked Balaam, when he was entrusted with the task of blessing Israel, fixed on them an evil eye so as to prevent the blessing from being fulfilled. So Scripture says: “The saying of Balaam the son of Beor” (Num. 24, 3), that is, the son of the most hateful enemy of Israel; “and the saying of the man whose eye is closed” ‘¹ (opened) is read *sethum* (closed). (*Ibid.):* that means that he closed his benevolent eye so that the blessing should be of no effect.’
+R. Isaac said: ‘Note that the wicked Balaam, when he was entrusted with the task of blessing Israel, fixed on them an evil eye so as to prevent the blessing from being fulfilled. So Scripture says: “The saying of Balaam the son of Beor” (Num. 24, 3), that is, the son of the most hateful enemy of Israel; “and the saying of the man whose eye is closed” ‘¹ (*Ibid.):* that means that he closed his benevolent eye so that the blessing should be of no effect.’
 
 footnotes:
-¹ By a change from right to left of the diacritical point, the word shethum
+¹ By a change from right to left of the diacritical point, the word shethum (opened) is read sethum (closed).
 
 
 ###### Zohar, Nasso 19:5
@@ -7834,10 +7834,10 @@ Said R. Jose: ‘Observe the verse: “Nevertheless the Lord thy God would not h
 וְעַל דָּא כְּתִיב, טוֹב עַיִן הוּא יְבוֹרָךְ כִּי נָתַן מִלַּחְמוֹ לַדָּל. מַהוּ מִלַּחְמוֹ. כְּמָה דְּאוֹקִימְנָא, דִּכְתִּיב, (ויקרא כ״א:כ״ב) לֶחֶם אֱלֹהָיו מְקָּדְשֵׁי הַקֳּדָשִׁים וְגוֹ'. מַשְׁמַע דְּקָדְשֵׁי הַקֳדָשִׁים לֶחֶם אֱלֹהָיו נָפַק מִנֵּיהּ. וּבְגִין כָּךְ כִּי נָתַן מִלַּחְמוֹ לַדָּל. תַּנְיָא, כַּמָה חֲבִיבִין יִשְׂרָאֵל קַמֵּי קוּדְשָׁא בְּרִיךְ הוּא, דְּעִלָאֵי לָא מִתְבָּרְכֵי אֶלָּא בְּגִינֵיהוֹן דְּיִשְׂרָאֵל.
 
 
-A priest who loves not the people, or whom they love not, may not pronounce the blessing. So Scripture says: “He that hath a bountiful eye shall be blessed” (Prov. 22, 9), where the word *YeBoRaKH* (shall be blessed) can also be read *YeBaReKH* (shall bless).’ R. Isaac said: ‘Note that the wicked Balaam, when he was entrusted with the task of blessing Israel, fixed on them an evil eye so as to prevent the blessing from being fulfilled. So Scripture says: “The saying of Balaam the son of Beor” (Num. 24, 3), that is, the son of the most hateful enemy of Israel; “and the saying of the man whose eye is closed”’¹ (opened) is read *sethum* (closed).
+A priest who loves not the people, or whom they love not, may not pronounce the blessing. So Scripture says: “He that hath a bountiful eye shall be blessed” (Prov. 22, 9), where the word *YeBoRaKH* (shall be blessed) can also be read *YeBaReKH* (shall bless).’ R. Isaac said: ‘Note that the wicked Balaam, when he was entrusted with the task of blessing Israel, fixed on them an evil eye so as to prevent the blessing from being fulfilled. So Scripture says: “The saying of Balaam the son of Beor” (Num. 24, 3), that is, the son of the most hateful enemy of Israel; “and the saying of the man whose eye is closed”’¹
 
 footnotes:
-¹ By a change from right to left of the diacritical point, the word shethum
+¹ By a change from right to left of the diacritical point, the word shethum (opened) is read sethum (closed).
 
 
 ###### Zohar, Nasso 19:8
@@ -7912,11 +7912,11 @@ Now, in the command “On this wise (*KoH*) shall ye bless”, it is signified t
 (במדבר ז׳:א׳) וַיְהִי בְּיוֹם כַּלֹּת מֹשֶׁה וְגוֹ'. תָּנָא רִבִּי יוֹסֵי, בְּיוֹם שֶנִכְנָסָה כַּלָּה לַחוּפָּה. בְּמַאי אוֹקִימְנָא בְּיוֹם כַּלֹּת מֹשֶׁה. אֶלָּא מְלַמֵּד, דְּעַל יְדוֹי דְּמֹשֶׁה נִכְנָסָה. אָמַר רִבִּי יְהוּדָה, וְכִי עַד הַשְׁתָּא אִתְעַכָּבַת דְּלָא עַיְילַת לְדוּכְתָּהּ, וְהָכְּתִיב (שמות מ׳:ל״ה) וְלָא יָכוֹל מֹשֶׁה לָבֹא אֶל אֹהֶל מוֹעֵד וְגוֹ'. אָמַר רִבִּי יִצְחָק אֵין מוּקְדָם וּמְאוּחָר בַּתּוֹרָה.
 
 
-AND IT CAME TO PASS ON THE DAY THAT MOSES HAD MADE AN END (*Khalloth*), ETC. R. Jose taught: This was the day when the bride¹ (= ending) suggests *Khallah* (= bride = Shekinah). entered under the canopy, and it was by the hands of Moses that she entered there.’ R. Judah remarked: ‘And did She then delay until that time to enter into Her place? Is it not written: “And Moses was not able to enter the tent of meeting”, etc. (Ex. 40, 35)?’ Said R. Isaac: ‘The Torah is not written in chronological order.¹.
+AND IT CAME TO PASS ON THE DAY THAT MOSES HAD MADE AN END (*Khalloth*), ETC. R. Jose taught: This was the day when the bride¹ entered under the canopy, and it was by the hands of Moses that she entered there.’ R. Judah remarked: ‘And did She then delay until that time to enter into Her place? Is it not written: “And Moses was not able to enter the tent of meeting”, etc. (Ex. 40, 35)?’ Said R. Isaac: ‘The Torah is not written in chronological order.¹
 
 footnotes:
-¹ Khalloth
-¹ v. T. B. Pesahim, 6b, et passim
+¹ Khalloth (= ending) suggests Khallah (= bride = Shekinah).
+¹ v. T. B. Pesahim, 6b, et passim.
 
 
 ###### Zohar, Nasso 22:2
@@ -11542,11 +11542,11 @@ AND THE LORD SPOKE TO MOSES IN THE WILDERNESS OF SINAI, ETC. Said R. Abba: ‘Wh
 וְאַף עַל גַּב דְּהָא אַזְהַר לְהוּ בְּמִצְרַיִם, הַשְׁתָּא פָּקִיד לוֹן זִמְנָא אַחֲרָא, בְּהַהוּא אֲתָר דְּכָל פִּקוּדִין דְּאוֹרַיְיתָא בֵּיהּ אִתְיְהִיבוּ. וְעַל דָּא בַּשָּׁנָה הַשֵּׁנִית. מַאי בַּשָּׁנָה הַשֵּׁנִית בַּחֹדֶשׁ הָרִאשׁוֹן. אֶלָּא רָזָא עִלָּאָה הִיא, חַד שָׁנָה. וְחַד חֹדֶשׁ. מַה בֵּין הַאי לְהַאי. חֹדֶשׁ: דָּא סִיהֲרָא. שָׁנָה: דָּא שִׁמְשָׁא, דְּנָהִיר לְסִיהֲרָא. וּכְדֵין הֲוָה בְּזִמְנָא דְּכָל פִּקוּדִין דְּאוֹרַיְיתָא אִתְמְסָרוּ בֵּיהּ.
 
 
-“In the first month of the second year” contains a sublime mystery. The month signifies the Moon,¹. and the year points to the Sun¹. that sheds his rays on the Moon. Thus it happened at the time when all the precepts of the Torah were delivered to Israel.’
+“In the first month of the second year” contains a sublime mystery. The month signifies the Moon,¹ and the year points to the Sun¹ that sheds his rays on the Moon. Thus it happened at the time when all the precepts of the Torah were delivered to Israel.’
 
 footnotes:
-¹ Malkuth
-¹ Tifereth
+¹ Malkuth.
+¹ Tifereth.
 
 
 ###### Zohar, Beha'alotcha 12:3
@@ -11689,10 +11689,10 @@ As for the secondary paschal lamb, the man is only permitted to offer it after h
 דְּאִי תֵּימָא דִּבְדַּרְגָּא עִלָּאָה יַתִיר קָאִים בְּיַרְחָא תִּנְיָינָא. לָאו הָכִי, דְּהָא יִשְׂרָאֵל זַרְעָא קַדִּישָׁא דְּעָבְדוּ פִּסְחָא בְּזִמְנֵיהּ, נַטְלוּ לֵיהּ לְסִיהֲרָא וּלְשִׁמְשָׁא כְּחָד. וּמַאן דְּנָטִיל יְסוֹדָא בְּקַדְמִיתָא, נָטִיל בִּנְיָינָא. מַאי יְסוֹדָא. לָא תֵּימָא יְסוֹדָא עִלָּאָה דְּצַדִּיקָא דְּעָלְמָא, אֶלָּא יְסוֹדָא דְּאֶבֶן טָבָא, כְּמָה דְאַתְּ אָמֵר (תהילים קי״ח:כ״ב) אֶבֶן מָאֲסוּ הַבּוֹנִים הָיְתָה לְרֹאשׁ פִּנָה. וְהַאי הוּא אֶבֶן דְּשָׁארִי עָלֵיהּ מַאן דְּשָׁארֵי.
 
 
-Israel, however, who offered the passover in its proper time, stand in a higher degree in that they receive the beneficences of the Moon and the Sun¹ and *Tifereth*. together.’¹
+Israel, however, who offered the passover in its proper time, stand in a higher degree in that they receive the beneficences of the Moon and the Sun¹ together.’¹
 
 footnotes:
-¹ Malkuth
+¹ Malkuth and Tifereth.
 ¹ The last 8 lines of the Hebrew text are not found in our translation.
 
 
@@ -11921,10 +11921,10 @@ footnotes:
 (תהילים קי״ב:ט׳) צִדְקָתוֹ עוֹמֶדֶת לָעַד. מַאי עוֹמֶדֶת לָעַד. עוֹמֶדֶת עָלֵיהּ דְּבַר נָשׁ, לְזַמְּנָא לֵיהּ קִיוּמָא וְחַיִּים, כְּמָה דְּאִיהוּ יָהִיב לֵיהּ חַיִּים, וְאַתְעַר לְגַבֵּי חַיִּין, הָכִי נָמֵי יַהֲבִין לֵיהּ. וְאִינּוּן תְּרֵי אִילָנִין (יהבין ליה) קַיְימִין עָלֵיהּ לְשֵׁיזָבָא לֵיהּ, וּלְאוֹסְפָא לֵיהּ חַיִּין.
 
 
-The verse continues, “and his charity¹ righteousness; in later Hebrew=his charity. standeth for ever”, that is, it stands by him to provide him with life and strength; as he has awakened life, so will the two Trees stand by him to shield him and grant him an increase of life.’
+The verse continues, “and his charity¹ standeth for ever”, that is, it stands by him to provide him with life and strength; as he has awakened life, so will the two Trees stand by him to shield him and grant him an increase of life.’
 
 footnotes:
-¹ zidkatho=his
+¹ zidkatho=his righteousness; in later Hebrew=his charity.
 
 
 ###### Zohar, Beha'alotcha 17:4
@@ -12257,10 +12257,10 @@ Blessed are Israel in whose glory the Holy One, blessed be He, delights, and to 
 (במדבר י׳:ל״ה) וַיְהִי בִּנְסוֹעַ הָאָרוֹן וַיֹּאמֶר מֹשֶׁה וְגוֹ'. רִבִּי אֶלְעָזָר אָמַר, הָכָא אִית לְאִסְתַּכְּלָא, נ' דְּאִיהִי (ס"א מנוזרא) מְחַזְרָא לַאֲחוֹרָא הָכָא בִּתְרֵי דּוּכְתֵּי, אֲמַאי. וְאִי תֵּימָא נ' כְּפוּפָה, הָא יְדִיעָה נ' כְּפוּפָה נוּקְבָּא. נ' פְּשׁוּטָה, כְּלָלָא דִּדְכַר וְנוּקְבָּא. וְהָא אוֹקִימְנָא בַּאֲתָר דָּא, וַיְהִי בִּנְסוֹעַ הָאָרוֹן. אֲמַאי אִתְהַדָּר לְבָתַר כְּגַוְונָא דָּא.
 
 
-AND IT CAME TO PASS WHEN THE ARK SET FORWARD…. R. Eleazar said: ‘What is the meaning of the inverted letter *Nun* introduced here twice?¹, turned upside down and sideways, one preceding and the other following the two verses beginning with our text.
+AND IT CAME TO PASS WHEN THE ARK SET FORWARD…. R. Eleazar said: ‘What is the meaning of the inverted letter *Nun* introduced here twice?¹
 
 footnotes:
-¹ In the Massoretic text there are inserted here two isolated Nuns
+¹ In the Massoretic text there are inserted here two isolated Nuns, turned upside down and sideways, one preceding and the other following the two verses beginning with our text.
 
 
 ###### Zohar, Beha'alotcha 22:2
@@ -12318,11 +12318,11 @@ Said R. Simeon: ‘O Eleazar, assuredly it is as you said, saving that when the 
 אֶלָּא ודַּאי לָא אַהְדָּר אַנְפּוֹי מִנַּיְיהוּ, וּמָה עֲבִיד בְּשַׁעֲתָא דְּשָׁארִי אֲרוֹנָא לְמִשְׁרֵי. אָמַר מֹשֶׁה שׁוּבָה יְיָ, כְּדֵין שָׁארֵי אֲרוֹנָא, וּשְׁכִינְתָּא קָאִים בְּסִטְרָא אַחֲרָא, וְאַנְפִּין לָקֳבְלַיְיהוּ דְּיִשְׂרָאֵל, וְלָקֳבְלֵיהּ דַּאֲרוֹנָא. (ובגין כך) וּכְדֵין כֹּלָּא כָּלִיל (לגווה) לְכַוְּונָא, לַאֲרוֹנָא, וּלְיִשְׂרָאֵל. אֶלָּא דְּיִשְׂרָאֵל גָּרְמוּ לְבָתַר, דִּכְתִּיב וַיְהִי הָעָם כְּמִתְאוֹנְנִים.
 
 
-The truth is that when Moses said “Return, O Lord”, and the ark rested, the Shekinah turned back and stood on the other side of the ark,¹ but her countenance turned both towards Israel and towards the ark. Israel, however, caused afterwards the turning away of the Shekinah from them. So we read: *And the people were as murmurers (K’mithonnim).¹ of ordinary shape, their faces, as it were, being away from Israel.*
+The truth is that when Moses said “Return, O Lord”, and the ark rested, the Shekinah turned back and stood on the other side of the ark,¹ but her countenance turned both towards Israel and towards the ark. Israel, however, caused afterwards the turning away of the Shekinah from them. So we read: And the people were as murmurers (K’mithonnim).¹
 
 footnotes:
 ¹ i.e. instead of between the ark and Israel, as during the journey.
-¹ A play upon the Hebrew word, which contains two Nuns
+¹ A play upon the Hebrew word, which contains two Nuns of ordinary shape, their faces, as it were, being away from Israel.
 
 
 ###### Zohar, Beha'alotcha 22:7
@@ -13028,10 +13028,10 @@ Hence men are not permitted to utter secret things and divulge them, save only t
 אֲבָל תָּא חֲזֵי, כְּתִיב (בראשית א׳:כ״ז) וַיִּבְרָא אֱלֹהִים אֶת הָאָדָם בְּצַלְמוֹ בְּצֶלֶם אֱלֹהִים בָּרָא אוֹתוֹ (בכלא הוא כעין דוגמא דעילא תא חזי) רָזָא דְּמִלָּה, תְּלַת עָלְמִין אִית לֵיהּ לְּקוּדְשָׁא בְּרִיךְ הוּא, דְּאִיהוּ גָּנִיז בְּגַוָויְיהוּ. עָלְמָא קַדְמָאָה, הַהוּא עִלָּאָה טְמִירָא דְּכֹלָּא, דְּלָא אִסְתָּכַּל בֵּיהּ, וְלָא אִתְיְדַע בֵּיהּ, בַּר אִיהוּ, דְּאִיהוּ גָּנִיז בְּגַוִּויהּ.
 
 
-Now, as for your question. The Holy One, blessed be He, has three words in which He is enshrouded. The first¹. is a supernal recondite one which is known only to Him who is concealed therein.
+Now, as for your question. The Holy One, blessed be He, has three words in which He is enshrouded. The first¹ is a supernal recondite one which is known only to Him who is concealed therein.
 
 footnotes:
-¹ Aziluth
+¹ Aziluth.
 
 
 ###### Zohar, Sh'lach 8:3
@@ -13042,10 +13042,10 @@ footnotes:
 עָלְמָא תִּנְיָינָא, דְּאִיהוּ קָשִׁיר בְּהַהוּא דִּלְעֵילָּא, וְדָא הוּא דְקוּדְשָׁא בְּרִיךְ הוּא אִשְׁתְּמוֹדַע מִנֵּיהּ, כְּמָה דִּכְתִּיב (תהילים קי״ח:י״ט) פִּתְחוּ לִי שַׁעֲרֵי צֶדֶק, זֶה הַשַּׁעַר לַיְיָ. וְדָא הוּא עָלְמָא תִּנְיָינָא.
 
 
-The second¹. one is linked with the first and is the one from which the Holy One, blessed be He, is known.
+The second¹ one is linked with the first and is the one from which the Holy One, blessed be He, is known.
 
 footnotes:
-¹ Beriah
+¹ Beriah.
 
 
 ###### Zohar, Sh'lach 8:4
@@ -13056,10 +13056,10 @@ footnotes:
 עָלְמָא תְּלִיתָאָה, הַהוּא עָלְמָא תַּתָּאָה מִנַּיְיהוּ, דְּאִשְׁתְּכַח בֵּיהּ פִּרוּדָא, וְדָא הוּא עָלְמָא, דְּמַלְאֲכֵי עִלָּאֵי שַׁרְיָין בְּגַוִּויהּ, וְקוּדְשָׁא בְּרִיךְ הוּא אִשְׁתְּכַח בֵּיהּ, וְלָא אִשְׁתְּכַח. אִשְׁתְּכַח בֵּיהּ הַשְׁתָּא, כַּד בָּעָאן לְאִסְתַּכְּלָא וּלְמִנְדַּע לֵיהּ, אִסְתַּלָּק מִנַּיְיהוּ, וְלָא אִתְחֲזֵי, עַד דְּכֻלְּהוּ שָׁאֲלֵי אַיֵּה מְקוֹם כְּבוֹדוֹ. (יחזקאל ג׳:י״ב) בָּרוּךְ כְּבוֹד יְיָ מִמְּקוֹמוֹ. וְהַאי הוּא עָלְמָא דְּלָא אִשְׁתְּכַח בֵּיהּ תְּדִירָא.
 
 
-The third¹. is a lower one in which is found separation, and in this abide the celestial angels, and the Holy One, blessed be He, is both in it and not in it, so that all ask, “Where is the place of his glory?”
+The third¹ is a lower one in which is found separation, and in this abide the celestial angels, and the Holy One, blessed be He, is both in it and not in it, so that all ask, “Where is the place of his glory?”
 
 footnotes:
-¹ Yezirah
+¹ Yezirah.
 
 
 ###### Zohar, Sh'lach 8:5
@@ -13567,10 +13567,10 @@ The guardian then told them to leave the garden, and they went out with him. He 
 וְהַהוּא יְנוֹקָא בְּרֵיהּ, קַיְּימָא בְּכָל יוֹמָא קָמֵּיהּ דִּבְצַלְאֵל, בְּשַׁעֲתָא דְּנָחִית מִמְּתִיבְתָא עִלָּאָה, וְאָמַר קָמֵּיהּ תְּלַת מִלִּין, עַד לָא יִפְתַּח בְּצַלְאֵל בְּרָזִין סְתִימִין דְּחָכְמְתָא, דְּכָל מִלּוֹי רָזִין סְתִימִין אִינּוּן, (ישעיהו ס״ד:ג׳) דְּעַיִן לֹא רָאָתָה אֱלֹהִים זוּלָתְךָ. הַאי (מאן) דְּאָמַר, מַאן דְּפָסַק יִתְפְּסַק. מַאן דְּפָסַק מִלִּין דְּאוֹרַיְיתָא, עַל מִלִּין בְּטֵלִין, יִתְפַּסְקוּן חָיּוֹהִי מֵהַאי עָלְמָא, וְדִינֵיה קַיְּימָא בְּהַהוּא עָלְמָא. מַאן דְּקָצַר יִתְקַצָר, מַאן דְּקָצַר אָמֵן, וְלָא מַאֲרִיךְ בֵּיהּ גּוֹ נַיְיחָא, יִתְקְצַר מֵחַיִּין דְּהַאי עָלְמָא. מַאן דְּקָצַר יִתְאֲרָךְ, מַאן דְּאָמַר אֶחָד, אִצְטְרִיךְ לְחַטְּפָא אָלֶף, וּלְקַצְּרָא קְרִיאָה דִּילֵהּ, וְלָא יְעַכֵּב בְּהַאי אָת כְּלָל. וּמַאן דְּעָבִיד דָּא, יִתְאָרְכוּן חַיָיו.
 
 
-The boy stands every day before Bezalel when he comes down from the heavenly Academy and says three things. “He who interrupts shall be interrupted”: that is, if one interrupts his study of the Torah to speak of idle matters, his life shall be interrupted in this world and his judgement awaits him in the other world. “He who shortens shall be shortened”: if one shortens his “Amen”, and does not draw it out, his life shall be shortened. “He who shortens shall be lengthened”: the first syllable of *ehad* (one)¹. should be uttered very rapidly and not dwelt on at all; and if one does so, his life will be prolonged.’
+The boy stands every day before Bezalel when he comes down from the heavenly Academy and says three things. “He who interrupts shall be interrupted”: that is, if one interrupts his study of the Torah to speak of idle matters, his life shall be interrupted in this world and his judgement awaits him in the other world. “He who shortens shall be shortened”: if one shortens his “Amen”, and does not draw it out, his life shall be shortened. “He who shortens shall be lengthened”: the first syllable of *ehad* (one)¹ should be uttered very rapidly and not dwelt on at all; and if one does so, his life will be prolonged.’
 
 footnotes:
-¹ In the Shema
+¹ In the Shema.
 
 
 ###### Zohar, Sh'lach 12:4
@@ -16059,10 +16059,10 @@ Hence AARON TOOK AS MOSES SPAKE, AND RAN INTO THE MIDST OF THE ASSEMBLY, AND HE 
 רִבִּי אֶלְעָזָר הֲוָה קָאִים קַמֵּיהּ דְּרִבִּי שִׁמְעוֹן אֲבוּהָ, אָמַר לֵיהּ, כְּתִיב (קהלת ט׳:ט׳) רְאֵה חַיִּים עִם אִשָּׁה אֲשֶׁר אָהַבְתָּ כָּל יְמֵי חַיֵּי הֶבְלֶךָ. אָמַר לֵיהּ, תָּא חֲזֵי, רְאֵה חַיִּים עִם אִשָּׁה אֲשֶׁר אָהַבְתָּ (ס"א והוה אמר רבי שמעון כתיב (קהלת ט׳:ט׳) ראה חיים עם אשה אשר אהבת) דָּא הוּא רָזָא, דְּבָעֵי בַּר נָשׁ לְאַכְלְלָא חַיִּים בַּאֲתָר דָּא, דָּא בְּלָא דָּא לָא אָזְלָא. וּבָעֵי בַּר נָשׁ לְאַכְלְלָא מִדַּת יוֹם בַּלַּיְלָה, וּמִדַּת לַיְלָה בַּיוֹם. וְדָא הוּא רְאֵה חַיִּים עִם אִשָּׁה אֲשֶׁר אָהַבְתָּ מַאי טַעַמָא בְּגִין כִּי הִיא חֶלְקֶךָ בַּחַיִים, דְּחָיִים לָא שַׁרְאָן אֶלָּא עַל דָּא. וּבַעֲמָלְךָ אֲשֶׁר אַתָּה עָמֵל תַּחַת הַשָּׁמֶשׁ, כְּמָה דְּאָמַר (משלי ג׳:ו׳) בְּכָל דְּרָכֶיךָ דָעֵהוּ וְהוּא יְיַשֵּׁר אֹרְחוֹתֶיךָ.
 
 
-As R. Eleazar was once standing before his father, R. Simeon, he quoted to him the verse: “See life with the wife whom thou lovest all the days of the life of thy vanity” (Eccl. 9, 9). ‘This’, he said, ‘is a hint to a man that he should unite Life with this place,¹ with *Malkuth*. the measure of day with the measure of night.
+As R. Eleazar was once standing before his father, R. Simeon, he quoted to him the verse: “See life with the wife whom thou lovest all the days of the life of thy vanity” (Eccl. 9, 9). ‘This’, he said, ‘is a hint to a man that he should unite Life with this place,¹ the measure of day with the measure of night.
 
 footnotes:
-¹ i.e. tifereth
+¹ i.e. tifereth with Malkuth.
 
 
 ###### Zohar, Korach 7:2
@@ -16781,10 +16781,10 @@ There never was a generation like that in which Moses was present along with Aar
 כְּתִיב (קהלת א׳:ה׳) וְזָרַח הַשֶּׁמֶשׁ וּבָא הַשָּׁמֶשׁ וְגוֹ'. הַאי קְרָא אוֹקִימְנָא. אֲבָל וְזָרַח הַשֶּׁמֶשׁ, כַּד נַפְקוּ יִשְׂרָאֵל מִמִּצְרָיִם, דְּנָהִיר שִׁמְשָׁא וְלָא סִיהֲרָא. וְאֶל מְקוֹמוֹ שׁוֹאֵף וְגוֹ', הָא כְּתִיב וּבָא הַשֶּׁמֶשׁ, בְּמַדְבְּרָא, עִם שְׁאַר מֵתֵי מַדְבְּרָא. כֵּיוָן דְּעָאל שִׁמְשָׁא, לְאָן אֲתָר אִתְכְּנִישׁ. אֶל מְקוֹמוֹ, בְּגִין לְאַנְהָרָא לְסִיהֲרָא. הֲדָא הוּא דִכְתִיב שׁוֹאֵף זוֹרֵחַ הוּא שָׁם. דְּאַף עַל גַּב דְּאִתְכְּנִישׁ, זוֹרֵחַ הוּא שָׁם וַדַּאי. דְּהָא לָא אַנְהִיר סִיהֲרָא, אֶלָּא מִנְּהוֹרָא דְּשִׁמְשָׁא. וְדָא הוּא רָזָא דִּכְתִּיב, (דברים ל״א:ט״ז) הִנְּךָ שׁוֹכֵב עִם אֲבוֹתֶיךָ וְקָם. אַף עַל גַּב דְּתִּתְכָּנֵשׁ, הִנְּךָ קַיָּים לְאַנְהָרָא לְסִיהֲרָא. דָּא הוּא יְהוֹשֻׁעַ.
 
 
-It is written: “And the sun ariseth and the sun goeth down” (Eccl. 1, 5). This signifies, as we have explained, that when the Israelites came forth from Egypt the Sun¹. shone for them and not the Moon, but it went down in the wilderness. To where, then, was it gathered in? “Unto its place”, in order to give light to the Moon.
+It is written: “And the sun ariseth and the sun goeth down” (Eccl. 1, 5). This signifies, as we have explained, that when the Israelites came forth from Egypt the Sun¹ shone for them and not the Moon, but it went down in the wilderness. To where, then, was it gathered in? “Unto its place”, in order to give light to the Moon.
 
 footnotes:
-¹ tifereth
+¹ tifereth.
 
 
 ###### Zohar, Chukat 6:8
@@ -17306,10 +17306,10 @@ AND BALAK THE SON OF ZIPPOR SAW, ETC. What did he see? He saw both through the w
 בֶּן צִפּוֹר, כְּמָה דְּאָמְרוּ. אֲבָל בֶּן צִפּוֹר מַמָּשׁ, דְּהָא חֲרָשׁוֹי הֲווֹ בְּכַמָּה זִינִין דְּהַהוּא צִפּוֹר, נָטִיל צִפּוֹר, מְכַּשְׁכֵּשׁ בְּעִשְׂבָּא, מִפְרַח בַּאֲוִירָא. עָבִיד עוֹבָדִין וְלָחִישׁ לְחִישֵׁי, וְהַהוּא צִפּוֹר הֲוָה אָתֵי, וְהַהוּא עִשְׂבָּא בְּפוּמֵיהּ, (ס"א מפרח באוירא) מְצַפְצְפָא קַמֵּיהּ. וְאָעִיל לֵיהּ בִּכְלוּב חַד. מְקַטֵר קְטַרְתִּין קַמֵּיהּ, וְאִיהוּ אוֹדַע לֵיהּ כַּמָה מִלִּין. עָבִיד חֲרָשׁוֹי, וּמְצַפְצְפָא עוֹפָא, וּפָרַח וְטָס לְגַבֵּי גְּלוּי עֵינַיִם, וְאוֹדַע לֵיהּ. וְאִיהוּ אָתֵי. וְכָל מִלּוֹי בְּהַהוּא צִפּוֹר הֲווֹ.
 
 
-He was the “son of a bird”,¹ means, in Hebrew, “bird”. for he used birds for all his magic arts. He used to mark a bird plucking a herb or flying through the air, and on his performing certain rites and incantations that bird would come to him with grass in its mouth and he would put it in a cage. He would tie knots before it and it would tell him certain things. He would perform his magic arts and the bird would chirp and fly away to the “open of eye” and tell him, and then return.
+He was the “son of a bird”,¹ for he used birds for all his magic arts. He used to mark a bird plucking a herb or flying through the air, and on his performing certain rites and incantations that bird would come to him with grass in its mouth and he would put it in a cage. He would tie knots before it and it would tell him certain things. He would perform his magic arts and the bird would chirp and fly away to the “open of eye” and tell him, and then return.
 
 footnotes:
-¹ Zippor
+¹ Zippor means, in Hebrew, “bird”.
 
 
 ###### Zohar, Balak 1:3
@@ -17810,10 +17810,10 @@ They came and kissed him again. R. Judah wept and said: ‘R. Simeon, happy is t
 אָמַר יַנּוּקָא, אֲנָא לָא מִסְתַּפֵינָא מֵעֵינָא בִּישָׁא, דְּבַר נוּנָא רַבָּא וְיַקִּירָא אֲנָא, וְנוּנָא לָא דָּחִיל מֵעֵינָא בִּישָׁא, דִּכְתִּיב, (בראשית מ״ח:ט״ז) וְיִדְגּוּ לָרוֹב בְּקֶּרֶב הָאָרֶץ, מַאי לָרוֹב, לְאַסְגָּאָה עַל עֵינָא. וְתָנֵינָן, מַה דָּגִים דְּיַמָּא, מַיָּא חָפֵּי עֲלֵיהוֹן, וְלֵית עֵינָא בִּישָׁא וְכוּ'. לָרוֹב וַדַּאי, בְּקֶרֶב הָאָרֶץ, בְּגוֹ בְּנֵי אֱנָשָׁא עַל אַרְעָא. אָמְרוּ, בְּרָא, מַלְאָכָא דַּיְיָ, לֵית בָּנָא עֵינָא בִּישָׁא, וְלָא מִסִּטְרָא דְּעֵינָא בִּישָׁא אֲתֵינָן. וְקוּדְשָׁא בְּרִיךְ הוּא חָפֵּי עֲלָךְ בְּגַדְפּוֹי.
 
 
-The boy said: ‘I am not afraid of any evil eye, since I am the son of a great and precious fish,¹, the Aramaic for “fish”. and fishes are not susceptible to the evil eye.’ They said: ‘My son, messenger of the Lord, there is no evil eye in us, nor are we from the side of the evil eye. May the Holy One protect thee with his wings!’
+The boy said: ‘I am not afraid of any evil eye, since I am the son of a great and precious fish,¹ and fishes are not susceptible to the evil eye.’ They said: ‘My son, messenger of the Lord, there is no evil eye in us, nor are we from the side of the evil eye. May the Holy One protect thee with his wings!’
 
 footnotes:
-¹ A play on the name Hamnuna and the word nuna
+¹ A play on the name Hamnuna and the word nuna, the Aramaic for “fish”.
 
 
 ###### Zohar, Balak 6:20
@@ -19047,10 +19047,10 @@ Rab Hamnuma the Elder said that “wonderful things” is a grade of the wonders
 עֵצוֹת מֵרָחוֹק קָרָא לְהַאי בְּקַדְמִיתָא פֶּלֶא, וְהָכָא אָמַר פֶּלֶא עֵצוֹת מֵרָחוֹק. אֶלָּא הָתָם אִצְטְרִיךְ לְמִמְנֵי שִׁית סִטְרִין לְדַרְגִּין עִלָּאִין, (ישעיה ו) פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִי עַד שַׂר שָׁלוֹם. וְהָכָא, לָא אָתָא לְמִמְנֵי חוּשְׁבָּנָא. אֲבָל עֵצוֹת מֵרָחוֹק מַאי נִינְהוּ. תְּרֵי בַּדֵי עֲרָבוֹת. דְּכָל עֵיטָא דִּנְבִיאֵי מִתַּמָּן אַתְיָא. אִינּוּן אִקְרוּן עֵצוֹת מֵרָחוֹק. אֱמוּנָה אוֹמֶן, תְּרֵין דְּאִינּוּן חַד, נָהָר וְגַן. דָּא נָפִיק מֵעֵדֶן, וְדָא אִשְׁתְּקֵי מִינֵּיהּ. הָא הָכָא, כָּל רָזָא סְתִימָא דִּמְהֵימְנוּתָא.
 
 
-The “counsels of old” are the two willow twigs¹ and Hod. whence comes all the counsel of the prophets. “Faithfulness and truth” are two things which are one, the river and the garden; the one issues from Eden and the other is watered from it. Thus we have here the whole mystery of faith.’
+The “counsels of old” are the two willow twigs¹ whence comes all the counsel of the prophets. “Faithfulness and truth” are two things which are one, the river and the garden; the one issues from Eden and the other is watered from it. Thus we have here the whole mystery of faith.’
 
 footnotes:
-¹ Nezah
+¹ Nezah and Hod.
 
 
 ###### Zohar, Balak 11:1
@@ -22780,10 +22780,10 @@ R. Abba said: ‘Why is it written, “For in joy ye shall go out” (Isa. 55, 1
 וְאָמַר רַבִּי שִׁמְעוֹן, אִתְחַזְיָין יִשְׂרָאֵל לְאִשְׁתֵּצָאָה בְּהַהוּא שַׁעֲתָא, בַּר דְּאַקְדִים פִּנְחָס לְהַאי עוֹבָדָא, וְשָׁכִיךְ רוּגְזָא. הֲדָא הוּא דִכְתִיב, פִּנְחָס בֶּן אֶלְעָזָר בֶּן אַהֲרֹן הַכֹּהֵן הֵשִׁיב וְגוֹ'. דָּבָר אַחֵר, פִּנְחָס בֶּן אֶלְעָזָר וְגוֹ'. אָמַר רַבִּי שִׁמְעוֹן, בֶּן בֶּן תְּרֵי זִמְנֵי, לְאַשְׁלְמָא אוֹבָדָא (נ"א עובדא) קָא אָתֵי.
 
 
-¹ to the end of the Zohar, a large portion of the text in the original is taken up by the *Ray’a Mehemna*; hence the frequency of the omissions in the translation. On the section *Mattoth* there is only a short piece of Zohar of too allusive a nature to be made intelligible in a translation. There is no Zohar at all on the sections *Mas’e, Debarim, Ekeb, Re’eh, Shofetim, Ki Teze, Ki Tabo, Nizabim*, and *Vezoth Haberakah*.PHINEAS THE SON OF ELEAZAR THE SON OF AARON THE PRIEST. R. Simeon said: ‘Israel deserved to be destroyed at that time, and were only saved by that deed of Phineas.’ ...
+¹PHINEAS THE SON OF ELEAZAR THE SON OF AARON THE PRIEST. R. Simeon said: ‘Israel deserved to be destroyed at that time, and were only saved by that deed of Phineas.’ ...
 
 footnotes:
-¹ From the beginning of the section Pinhas
+¹ From the beginning of the section Pinhas to the end of the Zohar, a large portion of the text in the original is taken up by the Ray’a Mehemna; hence the frequency of the omissions in the translation. On the section Mattoth there is only a short piece of Zohar of too allusive a nature to be made intelligible in a translation. There is no Zohar at all on the sections Mas’e, Debarim, Ekeb, Re’eh, Shofetim, Ki Teze, Ki Tabo, Nizabim, and Vezoth Haberakah.
 
 
 ###### Zohar, Pinchas 2:5
@@ -22838,10 +22838,10 @@ He is like a man who builds a fair building, but when he examines the foundation
 תָּא חֲזֵי, מַאן דִּמְקַנֵּא לִשְׁמָא קַדִישָׁא דְקוּדְשָׁא בְּרִיךְ הוּא, דְּאֲפִילּוּ לָא יִזְכֵי לַגְּדּוּלָה, וְלָא אִתְחֲזֵי לָהּ, (ס"א דירית לה) רָוַוח לָהּ וְנָטִיל לָהּ. וְדָא יָרִית לָהּ וְעָיִיל לָהּ. פִּנְחָס לָא אִתְחֲזֵי לֵיהּ בְּהַהוּא זִמְנָא, וּבְגִין דְּקִנֵּא לִשְׁמָא דְּמָארֵיהּ, רָוַוח לְכֹלָּא, וְסָלִיק לְכֹלָּא, וְאִתְתָּקַּן בֵּיהּ כֹּלָּא וְזָכָה לְאִשְׁתַּמְּשָׁא בִּכְהוּנָה עִלָּאָה. מֵהַהִיא שַׁעֲתָא, פִּנְחָס בֶּן אֶלְעָזָר בֶּן אַהֲרֹן הַכֹּהֵן, דְּאַשְׁלִים לִתְרֵין דַּרְגִּין, בְּגִין דְּקַנֵּא לִשְׁמָא דְּמָארֵיהּ, דְּאִתְתְּקַן מַה דְּאִתְעַקָּם.
 
 
-Note that if one is zealous for the name of the Holy One, blessed be He, even though he is not qualified for greatness, he nevertheless obtains it. Phineas at that time was not qualified for greatness, but because he was zealous for the name of his Master he rose to the greatest heights, and all was made right in him¹., and he was invested with the high priesthood. Hence the word “son” is mentioned in connection with him twice.¹
+Note that if one is zealous for the name of the Holy One, blessed be He, even though he is not qualified for greatness, he nevertheless obtains it. Phineas at that time was not qualified for greatness, but because he was zealous for the name of his Master he rose to the greatest heights, and all was made right in him¹, and he was invested with the high priesthood. Hence the word “son” is mentioned in connection with him twice.¹
 
 footnotes:
-¹ i.e. the souls of Nadab and Abihu entered into him, s. infra
+¹ i.e. the souls of Nadab and Abihu entered into him, s. infra.
 ¹ The last 52 lines of the Hebrew text are not found in our translation.
 
 
@@ -26675,11 +26675,11 @@ He also opened and said: *O Lord, my heart has not been haughty, and my eyes hav
 פִּנְחָס דָּא יִצְחָק, וְקָם פִּנְחָס וְדָאִין דִּינָא, וּמִתְלַבָּשׁ בִּגְבוּרָה תַּקִּיפָא דְּאִיהוּ שְׂמָאלָא. וּבְגִין כָּךְ זָכָה לִימִינָא. הָכָא אִתְכְּלִיל שְׂמָאלָא בִּימִינָא. הֵשִׁיב אֶת חֲמָתִי, מַאי הֵשִׁיב אֶת חֲמָתִי. אֶלָּא אִלֵּין אִינּוּן ג' מְמוּנִים דְּגֵיהִנָּם: מַשְׁחִית, אַף, וְחֵימָה. (ד"א חד על שפיכות דמים, חד על גילוי עריות, וחד על עבודה זרה.) בְּגִין דְּחָמָא הַהוּא חֵמָה, דְּהֲוָה פָּשִׁיט וְאִתְמְשַׁךְ מִסִּטְרָא דְּיִצְחָק, מָה עֲבַד, אִתְלְבַשׁ אִיהוּ בְּיִצְחָק, וְאָחִיד בְּהַהוּא חֵימָה, כְּמַאן דְּאָחִיד בְּחַבְרֵיהּ, וְאָתִיב לֵיהּ לַאֲחוֹרָא.
 
 
-²Now Phineas stood before the stern judgement of Isaac to shield the world and to close the breach, and therefore Phineas here corresponds to Isaac,¹ in the name *Pinhas*, which makes it numerically equivalent to *Yizhak* (viz. 198). and here the Left was united with the Right. HE TURNED BACK MY ANGER, ETC. We have here mentioned the three chiefs of Gehinnom, “Destruction”, “Anger”, and “Wrath”. When he saw the wrath stretching forth from the side of Isaac, he invested himself with [the might of] Isaac and seized thaat wrath like a man who takes hold of another and turns him back.
+²Now Phineas stood before the stern judgement of Isaac to shield the world and to close the breach, and therefore Phineas here corresponds to Isaac,¹ and here the Left was united with the Right. HE TURNED BACK MY ANGER, ETC. We have here mentioned the three chiefs of Gehinnom, “Destruction”, “Anger”, and “Wrath”. When he saw the wrath stretching forth from the side of Isaac, he invested himself with [the might of] Isaac and seized thaat wrath like a man who takes hold of another and turns him back.
 
 footnotes:
 ² The first 36 lines of the Hebrew text do not appear in our translation.
-¹ The reference is to the fact that there is here in the text an extra yod
+¹ The reference is to the fact that there is here in the text an extra yod in the name Pinhas, which makes it numerically equivalent to Yizhak (viz. 198).
 
 
 ###### Zohar, Pinchas 75:4
@@ -27445,10 +27445,10 @@ All this is hinted in the verses, “I have gathered my myrrh with my spice, I h
 מִכָּאן וּלְהָלְאָה, יָהִיב רְשׁוּ לְד' דִּיוּקְנִין דְּחָקִיקִין בְּכוּרְסְיָיא, וּלְכָל אִינּוּן דְּמִתְפָּשְּׁטָן מִנַּיְיהוּ, לְאִתְהֲנֵי וּלְמֵיכַל. הֲדָא הוּא דִכְתִיב, אִכְלוּ רֵעִים שְׁתוּ וְשִׁכְרוּ דּוֹדִים. אִכְלוּ רֵעִים, אִלֵּין אִינּוּן אַרְבַּע דִּיוּקְנִין דְּאַמָרָן. שְׁתוּ וְשִׁכְרוּ דּוֹדִים, כָּל אִינּוּן דְּמִתְפַּשְּׁטֵי מִנַּיְיהוּ, וְכֻלְּהוּ אַכְלֵי וּמִתְפַּשְּׁטֵי, וְאִתְהֲנוּן כַּדְּקָא יָאוּת, וְאַנְהִירוּ אַנְפִּין, וְעָלְמִין כֻּלְּהוּ בְּחֶדְוָה, וְכָל חַד וְחַד, בֵּין דַּרְגִּין עִלָּאִין, וּבֵין דַּרְגִּין תַּתָּאִין, בִּיסוֹדָא דִּלְהוֹן מִתְקָרְבִין וּמִתְהֲנִין. דָּא אִיהוּ רָזָא וְסִתְרָא דְּקָרְבְּנָא כַּדְּקָא חֲזֵי.
 
 
-eat, O friends, drink, yea, drink abundantly, O beloved”’ This is the real secret and mystery of the sacrifices.’¹ to the end of the Zohar, a large portion of the text in the original is taken up by the *Ray’a Mehemna*; hence the frequency of the omissions in the translation. On the section *Mattoth* there is only a short piece of Zohar of too allusive a nature to be made intelligible in a translation. There is no Zohar at all on the sections *Mas’e, Debarim, Ekeb, Re’eh, Shofetim, Ki Teze, Ki Tabo, Nizabim*, and *Vezoth Haberakah*.
+eat, O friends, drink, yea, drink abundantly, O beloved”’ This is the real secret and mystery of the sacrifices.’¹
 
 footnotes:
-¹ From the beginning of the section Pinhas
+¹ From the beginning of the section Pinhas to the end of the Zohar, a large portion of the text in the original is taken up by the Ray’a Mehemna; hence the frequency of the omissions in the translation. On the section Mattoth there is only a short piece of Zohar of too allusive a nature to be made intelligible in a translation. There is no Zohar at all on the sections Mas’e, Debarim, Ekeb, Re’eh, Shofetim, Ki Teze, Ki Tabo, Nizabim, and Vezoth Haberakah.
 
 
 ###### Zohar, Pinchas 84:32
@@ -30434,10 +30434,10 @@ Note that when a man arises at midnight to study the Torah a herald proclaims co
 בָּתַר דִּמְסַיֵּים צְלוֹתָא בִּרְעוּ (וקאים בעיטא) קַמֵּי מָארֵיהּ, הָא אוּקְמוּהָ, דְּבָעֵי לְמִימְסַר נַפְשֵׁיהּ בִּרְעוּתָא דְּלִבָּא, לְהַהוּא אֲתָר דְּאִצְטְרִיךְ. וְכַמָּה עֵיטִין אִית לֵיהּ לְבַר נָשׁ בְּכֹלָּא. וּבְשַׁעֲתָא דִּצְלוֹתָא קַיְּימָא (ס"א סיימא), כָּל אִינּוּן מִלִּין דְּאַפִּיק בַּר נָשׁ מִפּוּמֵיהּ בְּהַהִיא צְלוֹתָא, כֻּלְּהוּ סַלְּקִין לְעֵילָּא, וּבָקְעִין אֲוִירִין וּרְקִיעִין, עַד דְּמָטוּ לְהַהוּא אֲתָר דְּמָטוּ וּמִתְעַטְּרוּ בְּרֵישָׁא דְּמַלְכָּא, וְעָבִיד מִנַּיְיהוּ עֲטָרָה. וְהָא אוֹקְמוּהָ חַבְרַיָּיא, צְלוֹתָא דְּבָעֵי בַּר נָשׁ לְקוּדְשָׁא בְּרִיךְ הוּא, לְכַוְּונָא דִּיהֵא צְלוֹתָא תַּחֲנוּנִים. מְנָלָן. מִמֹּשֶׁה, דִּכְתִּיב וָאֶתְחַנַּן אֶל יְיָ'. דָּא אִיהוּ צְלוֹתָא מֵעַלְיָא.
 
 
-When he has finished his prayer with devotion before his Master, as already said, he should deliver his soul with complete renunciation to the rightful place. Thus there is good counsel for men for all occasions. When prayer is being offered, all the words that a man has emitted from his mouth during his prayer mount aloft and cleave their way through ethers and firmaments until they reach their destination, where they are formed into a crown on the head of the King. The Companions have agreed that the prayer directed by man to the Almighty should be of the nature of supplication.¹, 2 Ib, Aboth II. We know this from Moses, of whom it is said, “And I besought the Lord” (Deut. 3, 23); this is the best kind of prayer.
+When he has finished his prayer with devotion before his Master, as already said, he should deliver his soul with complete renunciation to the rightful place. Thus there is good counsel for men for all occasions. When prayer is being offered, all the words that a man has emitted from his mouth during his prayer mount aloft and cleave their way through ethers and firmaments until they reach their destination, where they are formed into a crown on the head of the King. The Companions have agreed that the prayer directed by man to the Almighty should be of the nature of supplication.¹ We know this from Moses, of whom it is said, “And I besought the Lord” (Deut. 3, 23); this is the best kind of prayer.
 
 footnotes:
-¹ Ibid
+¹ Ibid, 2 Ib, Aboth II.
 
 
 ###### Zohar, Vaetchanan 3:1
@@ -31537,11 +31537,11 @@ R. Abba said: ‘Many holy hosts are present when a man fixes a *mezuzah* on his
 זַכָּאָה חוּלָקֵיהוֹן דְּיִשְׂרָאֵל, כְּדֵין אִשְׁתְּמוֹדְעָן יִשְׂרָאֵל דְּאִינּוּן בְּנֵי מַלְכָּא קַדִּישָׁא, דְּהָא כֻּלְּהוּ אִתְרְשִׁימוּ מִנֵּיהּ. אִתְרְשִׁימוּ בְּגוּפַיְיהוּ, בִּרְשִׁימָא קַדִּישָׁא. אִתְרְשִׁימוּ בִּלְבוּשַׁיְיהוּ, בְּעִטּוּפַיְיהוּ דְּמִצְוָה. אִתְרְשִׁימוּ בְּרֵישַׁיְיהוּ, בְּבָתֵּי דִּתְפִילֵי, בִּשְׁמָא דְּמָארֵיהוֹן. אִתְרְשִׁימוּ בִּידַיְיהוּ, בִּרְצוּעֵי דִּקְדוּשָּׁא. אִתְרְשִׁימוּ בִּמְסָאנַיְיהוּ, בִּמְסָאנָא דְּמִצְוָה. אִתְרְשִׁימוּ לְבַר, בִּזְרִיעָה בְּחַצְדָּא. אִתְרְשִׁימוּ בְּבָתֵּיהוֹן, בִּמְּזוּזָה דְּפִתְחָא. בְּכֹלָּא רְשִׁימִין דְּאִינּוּן בְּנֵי מַלְכָּא עִלָּאָה, זַכָּאָה חוּלָקֵיהוֹן.
 
 
-Happy is the portion of Israel, for then Israel know that they are the sons of the Holy King, for all bear His stamp. They are stamped on their bodies with the holy impress; their garments bear the stamp of a religious precept;¹ their heads are stamped with the compartments of the phylacteries with the name of their Master; their hands are stamped with the straps of holiness; their feet with the ceremonial shoes;¹. without they bear the stamp of the [precepts connected with] sowing and reaping, and in their houses that of the *mezuzah* at their doorway. Thus in all ways they are stamped as the sons of the Most High King.’
+Happy is the portion of Israel, for then Israel know that they are the sons of the Holy King, for all bear His stamp. They are stamped on their bodies with the holy impress; their garments bear the stamp of a religious precept;¹ their heads are stamped with the compartments of the phylacteries with the name of their Master; their hands are stamped with the straps of holiness; their feet with the ceremonial shoes;¹ without they bear the stamp of the [precepts connected with] sowing and reaping, and in their houses that of the *mezuzah* at their doorway. Thus in all ways they are stamped as the sons of the Most High King.’
 
 footnotes:
 ¹ The fringes.
-¹ The shoe used in the ceremony of halizah
+¹ The shoe used in the ceremony of halizah.
 
 
 ###### Zohar, Vaetchanan 18:1
@@ -32158,10 +32158,10 @@ Our colleagues who dwell in the South have explained the inner meaning of the fo
 וּמִלִּין לָא מִתְיַשְּׁבָן לְגַבָּן. מַאי טַעְמָא. בְּגִין דְּכִתְרָא עִלָּאָה הוּא כָּלִיל כֹּלָּא, דְּלָאו הוּא בְּחוּשְׁבָּנָא. וְעוֹד, וְהָיָה כִּי יְבִיאֲךָ בִּיצִיאַת מִצְרַיִם תַּלְיָיא, הַהוּא אֲתָר דְּאִשְׁתְּכַח בֵּיהּ חֵירוּ לְעַבְדִין, וְעַל דָּא לָא מִתְתַּקְּנָן בְּאָרְחַיְיהוּ. וַאֲנָן מֵחָכְמָה שַׁרְיָין, וְהָכִי הוּא וְקוּדְשָׁא בְּרִיךְ הוּא נָטִיל לוֹן, אַרְבַּע לְעֵילָּא, אַרְבַּע לְתַתָּא, אַרְבַּע בַּאֲתָר דְּמוֹחָא. אַרְבַּע בַּאֲתָר דְּלִבָּא שַׁרְיָיא. בְּגִין דְּדָא בְּדָא אִתְקְשַּׁר.
 
 
-We, however, do not accept this view, because the Supreme Crown comprises all and is not reckoned (among the grades). Further, the section “and it shall come to pass when the Lord bringeth thee” is connected with the going forth from Egypt, and so with that place in which is freedom for slaves.¹. Hence our colleagues are not right. We commence from Wisdom, and we hold that the Holy One, blessed be He, wears them, four above, four below, four in the place of the brain, and four in the place where the heart is, because one is linked with the other.
+We, however, do not accept this view, because the Supreme Crown comprises all and is not reckoned (among the grades). Further, the section “and it shall come to pass when the Lord bringeth thee” is connected with the going forth from Egypt, and so with that place in which is freedom for slaves.¹ Hence our colleagues are not right. We commence from Wisdom, and we hold that the Holy One, blessed be He, wears them, four above, four below, four in the place of the brain, and four in the place where the heart is, because one is linked with the other.
 
 footnotes:
-¹ Binah
+¹ Binah.
 
 
 ###### Zohar, Vaetchanan 29:3
@@ -35241,10 +35241,10 @@ Observe that Moses made a long exordium saying, “Give ear, ye heavens, and hea
 תָּאנָא בְּהַהִיא שַׁעֲתָא דְּאָמַר מֹשֶׁה הַאֲזִינוּ הַשָּׁמַיִם וַאֲדַבֵּרָה, אִתְרְגִּישׁוּ עָלְמִין. נָפַק קָלָא וְאָמַר, מֹשֶׁה מֹשֶׁה, אֲמַאי אַתְּ מַרְעִישׁ עָלְמָא כֹּלָּא. אַתְּ בְּרֵיהּ דְּבַר נָשׁ, וּבְגִינָךְ אִתְרְגִּישׁ עָלְמָא. פָּתַח וְאָמַר, כִּי שֵׁם יְיָ' אֶקְרָא. בְּהַהִיא שַׁעֲתָא אִשְׁתָּתָקוּ, וַאֲצִיתוּ מִלּוֹי.
 
 
-We have learnt that when Moses said “Give ear, ye heavens, and I will speak”, all worlds were shaken. A voice came forth and said: Moses, why dost thou shake the world, being but a mortal? He replied: Because I will call on the name of the Lord. Forthwith they were silent and listened to his words.’¹, v. Appendix.
+We have learnt that when Moses said “Give ear, ye heavens, and I will speak”, all worlds were shaken. A voice came forth and said: Moses, why dost thou shake the world, being but a mortal? He replied: Because I will call on the name of the Lord. Forthwith they were silent and listened to his words.’¹
 
 footnotes:
-¹ Here in the original follows the Idra Zuta
+¹ Here in the original follows the Idra Zuta, v. Appendix.
 
 
 ###### Zohar, Ha'Azinu 6:1
@@ -35728,10 +35728,10 @@ A woman had a quarrel with her son, and went to complain against him to the cour
 (דברים ל״ב:י׳) יִמְצָאֵהוּ בְּאֶרֶץ מִדְבָּר וּבְתֹהוּ, וַדַּאי לְבָתַר עָבֵד לְכָל אִינּוּן קְלִיפִין, דִּיהוֹן כֻּלְּהוּ מִשְׁתַּעְבְּדִין לֵיהּ. עַד הָכָא הֲוָה כְּתִיב בְּהַהוּא סִפְרָא, דְּקָרְטָנָא אַסְיָא לְבָתַר הֲוָה רָשִׁים בְּהַאי קְרָא, כָּל נְטוּרָא דְּאִצְטְרִיךְ אַסְיָא חַכִּים לְמֶעְבַּד לִמְרַע דְּשָׁכִיב בְּבֵי מַרְעֵיהּ, בֵּי אֲסִירֵי דְּמַלְכָּא, לְמִפְלַח לְמָארֵי עָלְמָא.
 
 
-‘HE FOUND HIM IN A DESERT LAND AND IN THE WASTE HOWLING WILDERNESS . Assuredly he afterwards made all those “shells”¹. subservient to him. ‘Up to this point this section was transcribed in the Book of Kartana the physician. Then in a note to this verse were set down all the precautions that a wise physician should take for a person laid up in his sickness, among the prisoners of the King, for the service of his Master, the Lord of the Universe.
+‘HE FOUND HIM IN A DESERT LAND AND IN THE WASTE HOWLING WILDERNESS . Assuredly he afterwards made all those “shells”¹ subservient to him. ‘Up to this point this section was transcribed in the Book of Kartana the physician. Then in a note to this verse were set down all the precautions that a wise physician should take for a person laid up in his sickness, among the prisoners of the King, for the service of his Master, the Lord of the Universe.
 
 footnotes:
-¹ The klifoth
+¹ The klifoth.
 
 
 ###### Zohar, Ha'Azinu 17:2

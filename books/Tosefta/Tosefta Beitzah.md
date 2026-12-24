@@ -73,7 +73,10 @@ Beit Shammai say, [the prohibited measure for] sourdough is the equivalent of an
 איזהו שאור המחמץ את אחרים [חמץ שנתחמץ מידי אחרים] מאימתי קרוי שאור משיפסל [מלאכול לכלב] אפר שהסיקו ביו"ט אין מכסין בו [ביו"ט] לפי שאינו מן המוכן היה לו עפר בתוך ביתו להטיח בו גגו סיד לסוד בו ביתו [אין] מכסין בו. ר' יוסי אומר כוי [אין] שוחטין אותו ביו"ט מפני שהוא ספק ואם שחטו אין מכסין את דמו
 
 
-What is "sourdough" (*se'or*)? That which leavens other [foods]. "Leaven" (*chametz*) is that which becomes leavened through the agency of others. From what time is it called "sourdough"? From when it is no longer fit to feed to a dog. Ashes that were kindled on Yom Tov: One may not cover up [the blood of a wild animal with it] on Yom Tov, for they were not set aside for [that specific] use. [If] he had ash inside his house to plaster the roof with it, [or] lime to whitewash his house with it, he may not cover up [blood] with it. Rabbi Yosei says, [as to] a *k'vi**, they may not slaughter it on Yom Tov because it is in doubt, and if they slaughtered it, they may not cover up its blood.
+What is "sourdough" (*se'or*)? That which leavens other [foods]. "Leaven" (*chametz*) is that which becomes leavened through the agency of others. From what time is it called "sourdough"? From when it is no longer fit to feed to a dog. Ashes that were kindled on Yom Tov: One may not cover up [the blood of a wild animal with it] on Yom Tov, for they were not set aside for [that specific] use. [If] he had ash inside his house to plaster the roof with it, [or] lime to whitewash his house with it, he may not cover up [blood] with it. Rabbi Yosei says, [as to] a *k'vi*¹, they may not slaughter it on Yom Tov because it is in doubt, and if they slaughtered it, they may not cover up its blood.
+
+footnotes:
+¹ a hybrid species as to which the Sages were uncertain whether it was a domesticated or wild animal
 
 
 ###### Tosefta Beitzah 1:6
@@ -95,7 +98,10 @@ Said Rabbi Yosei, just as a circumcision in which [the eighth day] is known with
 אמרו לו [שופרות שבגבולין יוכיחו שאין ודאן דוחה את השבת וספיקן] דוחה [את] יו"ט [הן יוכיחו לכסוי הדם שאע"פ שאין ודאו דוחה את השבת שיהא ספיקו דוחה את יו"ט] השיב ר"א [בנו של ר"א] הקפר [מה למילה שאין ספיקה דוחה את יו"ט שאין ודאה דוחה את לילי יום טוב תאמר בכסוי הדם שודאו דוחה את לילי יו"ט הואיל וודאו דוחה את לילי יום טוב דין הוא שיהא ספיקו דוחה את] יו"ט אמר רבי אבא זה אחד מן הדברים [שהיה] רבי חייא [אומר] אין לי תשובה והשיב ר"א.
 
 
-They said to him, shofars that are [blown] in the outlying areas will prove it, for when it is a certain [obligation] it does not override Shabbat, but when there is a doubt it [nonetheless] overrides Yom Tov. This proves that with regards to covering the blood, that even though its certain obligation does not override Shabbat, when there is a doubt, it does override Yom Tov. Rabbi Elazar, the son of Rabbi Elazar HaKappar (i.e., Bar Kappara) responded: Given that with circumcision where its doubtful status does not override Yom Tov, and its certain status does not override the evening before Yom Tov, would you not say that with regards to covering the blood, in which its certain status overrides the evening before Yom Tov, logic dictates that its doubtful status overrides Yom Tov? Said Rabbi Abba*, this is one of the things that Rabbi Chiyya said, "I have no response," and Rabbi Elazar gave a response.
+They said to him, shofars that are [blown] in the outlying areas will prove it, for when it is a certain [obligation] it does not override Shabbat, but when there is a doubt it [nonetheless] overrides Yom Tov. This proves that with regards to covering the blood, that even though its certain obligation does not override Shabbat, when there is a doubt, it does override Yom Tov. Rabbi Elazar, the son of Rabbi Elazar HaKappar (i.e., Bar Kappara) responded: Given that with circumcision where its doubtful status does not override Yom Tov, and its certain status does not override the evening before Yom Tov, would you not say that with regards to covering the blood, in which its certain status overrides the evening before Yom Tov, logic dictates that its doubtful status overrides Yom Tov? Said Rabbi Abba¹, this is one of the things that Rabbi Chiyya said, "I have no response," and Rabbi Elazar gave a response.
+
+footnotes:
+¹ per the Jewish Encyclopedia (https://www.jewishencyclopedia.com/articles/127-abba-arika) this is a rare tannaitic reference to the amora Rav
 
 
 ###### Tosefta Beitzah 1:8
@@ -128,7 +134,10 @@ Rabbi Shimon says, Beit Shammai say, a person may not carry a young pigeon unles
 [זימן בתוך הקן ומצא לפניה אסורין על פתחה מותרין] אמר רשב"א מודים ב"ש וב"ה [שאם זימן בתוך הקן ומצא] לפני הקן [שהן] אסורין בד"א ביוני שובך ויוני עלייה וציפרים שקננו בטפיחים ובבירה אבל אווזין ותרנגולין ויוני [הרדסיאות אין] צריכין זימון מפני שהן ברשות אדם [וחיה שקננה בפרדס צריכה זימון מפני שאינה ברשות אדם].
 
 
-[If before Yom Tov] he set aside [birds for slaughter] inside the nest, and [on Yom Tov] found [them] in front of the nest, they are forbidden. At the entrance, they are permitted. Said Rabbi Shimon ben Elazar, Beit Shammai and Beit Hillel agree that if [before Yom Tov] he set them aside inside the nest, and [on Yom Tov] found [them] in front of nest, that they are forbidden. In what case does this apply? In regards to doves of a dovecote and doves of an attic, and birds that build their nests in *t'fichim** or in a well, but ducks and chickens and Herodian doves need not be set aside [before Yom Tov] because they are [all considered to be] under the domain of human beings. But a beast that built its lair in an orchard does need to be set aside because it is not under the domain of human beings.
+[If before Yom Tov] he set aside [birds for slaughter] inside the nest, and [on Yom Tov] found [them] in front of the nest, they are forbidden. At the entrance, they are permitted. Said Rabbi Shimon ben Elazar, Beit Shammai and Beit Hillel agree that if [before Yom Tov] he set them aside inside the nest, and [on Yom Tov] found [them] in front of nest, that they are forbidden. In what case does this apply? In regards to doves of a dovecote and doves of an attic, and birds that build their nests in *t'fichim*¹ or in a well, but ducks and chickens and Herodian doves need not be set aside [before Yom Tov] because they are [all considered to be] under the domain of human beings. But a beast that built its lair in an orchard does need to be set aside because it is not under the domain of human beings.
+
+footnotes:
+¹ טפיחים ("a pitcher-shaped vessel put up in walls and cornices as bird’s nest") (Jastrow)
 
 
 ###### Tosefta Beitzah 1:11
@@ -230,7 +239,10 @@ Rabbi Yosei says, they may transport a black shoe but not a white one, because t
 יום טוב שחל להיות [ערב] שבת אין מערבין לא [בחצירות ולא בתחומין דברי רבי וחכ"א מערבין בחצירות אבל לא בתחומין] מערבין בפת לשבת ובתבשיל ליו"ט תבשיל שאמרו אפילו צלי אפילו שלוק אפילו קולייס [שנתן עליו] חמין מערב יום טוב.
 
 
-A Yom Tov that falls on Erev Shabbat* they may not make either a courtyard eruv (i.e., to permit carrying within a courtyard on Shabbat) or a boundary eruv (i.e, extending the Shabbat boundaries of a city), the words of Rebbi. And the Sages say, they may a courtyard eruv but not a boundary eruv with bread for Shabbat, and with a cooked dish for Yom Tov. The "cooked dish" of which they spoke is even roasted, even boiled, even a *kolias* (a type of fish), on which they poured hot [water] from Erev Yom Tov.
+A Yom Tov that falls on Erev Shabbat¹ they may not make either a courtyard eruv (i.e., to permit carrying within a courtyard on Shabbat) or a boundary eruv (i.e, extending the Shabbat boundaries of a city), the words of Rebbi. And the Sages say, they may a courtyard eruv but not a boundary eruv with bread for Shabbat, and with a cooked dish for Yom Tov. The "cooked dish" of which they spoke is even roasted, even boiled, even a *kolias* (a type of fish), on which they poured hot [water] from Erev Yom Tov.
+
+footnotes:
+¹ The phrase "Erev Shabbat" as used in the Tosefta generally refers to the day before Shabbat, i.e., from Thursday night to Friday afternoon, rather than Friday evening. Similarly, the phrase "Erev Yom Tov" generally refers to the day leading up to a Festival, rather than the Festival itself.
 
 
 ###### Tosefta Beitzah 2:2
@@ -610,7 +622,11 @@ A pit [on the border] of two tribes: One may draw [water] from it [with a bucket
 מי שהיו פירותיו בעיר אחרת ועירבו בני [אנשי] אותה העיר לבא אצלו לא יביאו לו מפירותיו אא"כ היו רגליו מעורבות לשם ואם יש שם אפוטרופוס מביאין על פי אפוטרופוס. מי שזימן אצלו אורחים לא יוליכו בידיהן מנות אלא אם כן זיכה להם אחר במתנותיהן מעיו"ט מה הן מוציאין מבית [המשמר] חתיכה וגלוסקמא ומצה מתובלת רבן שמעון בן גמליאל אומר מקום שנהגו לחלק אגוזין וקליות יוליכו בנו ובתו הקטנים מוליכן עמו לבית האבל ולבית המשתה ולבית השמחה במקום שנהגו לא יתן אדם ממנתו לבנו ולבתו של בעל הבית [משום איבה].
 
 
-Whoever had his produce in another city and they residents of that city made an eruv for him to bring [his produce] to his place (Beitzah 5:6), they may not bring any of his produce to him unless their legs [were permitted to travel] on account of the eruv to there. And if in that place there is a guardian [of an orphan] they may bring it on the word of the guardian. Whoever feeds guests in his place: They should not take [the food] with them unless he assigned their portions to them from Erev Yom Tov (Beitzah 5:7). What may they take out from a house of feasting*? A cut of meat, a loaf of white bread, and a seasoned egg*. Rabban Shimon ben Gamaliel says, in a place that they were accustomed to divide up walnuts or roasted grains, he may take them [with him]. His son and his daughter and the small children: He may take them to a house of mourning or a house of feasting or a house of celebration. In a place where it is not the custom for [guests] to give some of their food to the son or daughter of the host, [they should not do so] on account of enmity.
+Whoever had his produce in another city and they residents of that city made an eruv for him to bring [his produce] to his place (Beitzah 5:6), they may not bring any of his produce to him unless their legs [were permitted to travel] on account of the eruv to there. And if in that place there is a guardian [of an orphan] they may bring it on the word of the guardian. Whoever feeds guests in his place: They should not take [the food] with them unless he assigned their portions to them from Erev Yom Tov (Beitzah 5:7). What may they take out from a house of feasting¹? A cut of meat, a loaf of white bread, and a seasoned egg². Rabban Shimon ben Gamaliel says, in a place that they were accustomed to divide up walnuts or roasted grains, he may take them [with him]. His son and his daughter and the small children: He may take them to a house of mourning or a house of feasting or a house of celebration. In a place where it is not the custom for [guests] to give some of their food to the son or daughter of the host, [they should not do so] on account of enmity.
+
+footnotes:
+¹ מבית המשתה not מבית המשמר ("house of the watch") (Lieberman)
+² ביצה מתובלת not מצה מתובלת ("seasoned matzah") (Lieberman)
 
 
 ###### Tosefta Beitzah 4:10

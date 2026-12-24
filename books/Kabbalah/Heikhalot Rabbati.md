@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Wertheimer edition (Segments: 192, License: unknown)
 
-Version (En): Sefaria Community Translation (Segments: 159)
+Version (En): THE GREATER TREATISE CONCERNING THE PALACES OF HEAVEN, translated from the Hebrew and Aramaic by Morton Smith, corrected by Gershom Scholem, transcribed and edited with notes by Don Karr; Sefaria Community Translation; Google translate  (Segments: 159)
 
 
 ## Chapter 1

@@ -175,10 +175,10 @@ In such a situation, Jewish thought is not a luxury but a necessity. But what is
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/Introduction/r/8](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/Introduction/r/8)
 
 
-What was less clear was its relevance to the majority of Jews. For there were relatively few who had so made themselves at home in the high non-Jewish culture of their day that its tensions with Judaism became, for them, a matter of existential crisis. Maimonides prefaces his *Guide for the Perplexed* with the remark that it is intended for the person “who has been trained to believe in the truth of our holy Law, who conscientiously fulfils his religious and moral duties, and at the same time has been successful in his philosophical studies.”¹, introduction. He is writing, in his day, for a cultural elite. The majority, he notes elsewhere in the *Guide*, “believe traditionally in true principles of faith, and learn the practical worship of God, but are not trained in philosophical treatment of the principles of the Law.”² These were not the “perplexed” for whom he wrote. Not having encountered philosophy in general, they experienced no tensions between it and their Jewish faith. As long as Jews remained exclusively within the Jewish intellectual world – which by and large in the middle ages they did – they felt no need of Jewish philosophy. It remained as a result an impressive but marginal achievement.
+What was less clear was its relevance to the majority of Jews. For there were relatively few who had so made themselves at home in the high non-Jewish culture of their day that its tensions with Judaism became, for them, a matter of existential crisis. Maimonides prefaces his *Guide for the Perplexed* with the remark that it is intended for the person “who has been trained to believe in the truth of our holy Law, who conscientiously fulfils his religious and moral duties, and at the same time has been successful in his philosophical studies.”¹ He is writing, in his day, for a cultural elite. The majority, he notes elsewhere in the *Guide*, “believe traditionally in true principles of faith, and learn the practical worship of God, but are not trained in philosophical treatment of the principles of the Law.”² These were not the “perplexed” for whom he wrote. Not having encountered philosophy in general, they experienced no tensions between it and their Jewish faith. As long as Jews remained exclusively within the Jewish intellectual world – which by and large in the middle ages they did – they felt no need of Jewish philosophy. It remained as a result an impressive but marginal achievement.
 
 footnotes:
-¹ Guide for the Perplexed
+¹ Guide for the Perplexed, introduction.
 ² Ibid., 3, 51.
 
 
@@ -203,11 +203,11 @@ No longer can a Jewish thinker philosophise on the basis of an agreed understand
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/Introduction/r/11](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/Introduction/r/11)
 
 
-And if the reality designated by the word “Judaism” has become fragmented, so has too the idea of secular culture. R. Soloveitchik, in his early but only recently published work *The Halakhic Mind* was one of the first to address this new reality.³, London: Seth Press, 1986. In the twentieth century we have lost, he notes, the unified world of Newtonian, Galilean and Cartesian thought. The various disciplines that make up modern mathematics and science cannot themselves be organised into a single interconnecting view of the universe. The enterprise of philosophy has itself become problematic. Robert Bellah, in his recent study of contemporary American culture, notes that in the late twentieth century “the world comes to us in pieces, in fragments, lacking any overall pattern.”⁴, London: Hutchinson, 1988, 277. Soloveitchik called this “cognitive pluralism” and it means that there is no longer a coherent and identifiable secular culture in relation to which Judaism might define its stance.
+And if the reality designated by the word “Judaism” has become fragmented, so has too the idea of secular culture. R. Soloveitchik, in his early but only recently published work *The Halakhic Mind* was one of the first to address this new reality.³ In the twentieth century we have lost, he notes, the unified world of Newtonian, Galilean and Cartesian thought. The various disciplines that make up modern mathematics and science cannot themselves be organised into a single interconnecting view of the universe. The enterprise of philosophy has itself become problematic. Robert Bellah, in his recent study of contemporary American culture, notes that in the late twentieth century “the world comes to us in pieces, in fragments, lacking any overall pattern.”⁴ Soloveitchik called this “cognitive pluralism” and it means that there is no longer a coherent and identifiable secular culture in relation to which Judaism might define its stance.
 
 footnotes:
-³ R. Joseph B. Soloveitchik, The Halakhic Mind
-⁴ Robert Bellah and others, Habits of the Heart
+³ R. Joseph B. Soloveitchik, The Halakhic Mind, London: Seth Press, 1986.
+⁴ Robert Bellah and others, Habits of the Heart, London: Hutchinson, 1988, 277.
 
 
 ###### Tradition in an Untraditional Age, Introduction 12
@@ -215,13 +215,13 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/Introduction/r/12](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/Introduction/r/12)
 
 
-This is not to say that Jewish philosophy is impossible in the present intellectual climate. In 1980, to be sure, Menachem Kellner came to just this conclusion: there could be no contemporary Jewish philosophy, he argued, because “Judaism no longer speaks with one voice.”⁵, edited by Norbert Samuelson, Lanham, MD. University Press of America, 1987, 17–28. He was wrong, for soon afterward there appeared two of the most ambitious attempts this century to present a systematic account of the Jewish ideas of God and man, Michael Wyschogrod’s *The Body of Faith* (1983)⁶, Minneapolis: Seabury Press, 1983. and David Hartman’s *A Living Covenant* (1985).⁷, New York: Free Press, 1985. “Religious experience is born in crisis,” writes R. Soloveitchik,⁸, 3. and it is just when Jewish philosophy seems to be impossible that it appears.
+This is not to say that Jewish philosophy is impossible in the present intellectual climate. In 1980, to be sure, Menachem Kellner came to just this conclusion: there could be no contemporary Jewish philosophy, he argued, because “Judaism no longer speaks with one voice.”⁵ He was wrong, for soon afterward there appeared two of the most ambitious attempts this century to present a systematic account of the Jewish ideas of God and man, Michael Wyschogrod’s *The Body of Faith* (1983)⁶ and David Hartman’s *A Living Covenant* (1985).⁷ “Religious experience is born in crisis,” writes R. Soloveitchik,⁸ and it is just when Jewish philosophy seems to be impossible that it appears.
 
 footnotes:
-⁵ Menachem Kellner, “Is Contemporary Jewish Philosophy ­Possible? – No.” in Studies in Jewish Philosophy
-⁶ Michael Wyschogrod, The Body of Faith
-⁷ David Hartman, A Living Covenant
-⁸ The Halakhic Mind
+⁵ Menachem Kellner, “Is Contemporary Jewish Philosophy ­ Possible? – No.” in Studies in Jewish Philosophy, edited by Norbert Samuelson, Lanham, MD. University Press of America, 1987, 17–28.
+⁶ Michael Wyschogrod, The Body of Faith, Minneapolis: Seabury Press, 1983.
+⁷ David Hartman, A Living Covenant, New York: Free Press, 1985.
+⁸ The Halakhic Mind, 3.
 
 
 ###### Tradition in an Untraditional Age, Introduction 13
@@ -294,10 +294,10 @@ Secular Zionism, which reached mature expression in the closing decades of the c
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/Introduction/r/21](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/Introduction/r/21)
 
 
-The same idea led, in other words, to a conception of Judaism as a religion without nationalism, and as a nationalism without a religion. But what the two had in common was their sense of nearing the end of *galut*. Jews were in sight, at last, of home. For Reform it was a home in a newly open diaspora. For secular Zionism it was a home in Israel. But each testified in its own way to the passion with which Jews sought an end to their long social, political and metaphysical homelessness and to what Gershom Scholem has called “a life lived in deferment.”⁹, New York: Schocken, 1971, 35. Necessarily, the defenders of tradition saw both as new variations on an old theme: a premature, destructive and heretical messianism. But they could not leave the matter there, without giving their own interpretation to the revolutionary change in the conditions of *galut*. Orthodoxy, as the defence of tradition in an untraditional age, grew to self-consciousness in the wake of these two confrontations, with Reform in Germany and Hungary, and with secular Zionism in Eastern Europe.
+The same idea led, in other words, to a conception of Judaism as a religion without nationalism, and as a nationalism without a religion. But what the two had in common was their sense of nearing the end of *galut*. Jews were in sight, at last, of home. For Reform it was a home in a newly open diaspora. For secular Zionism it was a home in Israel. But each testified in its own way to the passion with which Jews sought an end to their long social, political and metaphysical homelessness and to what Gershom Scholem has called “a life lived in deferment.”⁹ Necessarily, the defenders of tradition saw both as new variations on an old theme: a premature, destructive and heretical messianism. But they could not leave the matter there, without giving their own interpretation to the revolutionary change in the conditions of *galut*. Orthodoxy, as the defence of tradition in an untraditional age, grew to self-consciousness in the wake of these two confrontations, with Reform in Germany and Hungary, and with secular Zionism in Eastern Europe.
 
 footnotes:
-⁹ Gershom Scholem, The Messianic Idea in Judaism
+⁹ Gershom Scholem, The Messianic Idea in Judaism, New York: Schocken, 1971, 35.
 
 
 ###### Tradition in an Untraditional Age, Introduction 22
@@ -322,11 +322,11 @@ The most striking feature of Jewish life in the last two decades has been the re
 
 
 **RELIGIOUS FEAR**
-And yet fear afflicts the greatest. We recall the words in which the Torah describes Jacob, anticipating his meeting with Esau. “Jacob was very afraid and distressed.”¹⁰ Rabbinic interpretation caught the fateful dilemma that lay behind these words. “*He was very afraid*, that he might be killed. *He was distressed*, that he might have to kill.”¹¹ and Rashi ad loc. Jacob experienced physical fear that he might be overcome by Esau. But he experienced ethical fear also: that in overcoming Esau he might be forced to act like Esau. There are some victories that, in a spiritual sense, are a defeat.
+And yet fear afflicts the greatest. We recall the words in which the Torah describes Jacob, anticipating his meeting with Esau. “Jacob was very afraid and distressed.”¹⁰ Rabbinic interpretation caught the fateful dilemma that lay behind these words. “*He was very afraid*, that he might be killed. *He was distressed*, that he might have to kill.”¹¹ Jacob experienced physical fear that he might be overcome by Esau. But he experienced ethical fear also: that in overcoming Esau he might be forced to act like Esau. There are some victories that, in a spiritual sense, are a defeat.
 
 footnotes:
 ¹⁰ Genesis 32:8.
-¹¹ Tanchuma, Genesis Rabbah
+¹¹ Tanchuma, Genesis Rabbah and Rashi ad loc.
 
 
 ###### Tradition in an Untraditional Age, Introduction 25
@@ -342,10 +342,10 @@ For Esau read secular culture, and we have the dilemma that haunts the work of R
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/Introduction/r/26](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/Introduction/r/26)
 
 
-The medieval commentator, Rashbam, suggested that Jacob tried to run away. “The Lonely Man of Faith” ends with the same conclusion. “When the hour of estrangement strikes, the ordeal of the man of faith begins and he starts his withdrawal from society…to his solitary hiding and his abode of loneliness.” He retreats from the encounter. To be sure, he returns to society in a prophetic role, but only to find “triumph in defeat, hope in failure.” Such is the contemporary man of faith’s “exacting and sacrificial role.”¹² 7:2 (Summer 1965), 5–67.
+The medieval commentator, Rashbam, suggested that Jacob tried to run away. “The Lonely Man of Faith” ends with the same conclusion. “When the hour of estrangement strikes, the ordeal of the man of faith begins and he starts his withdrawal from society…to his solitary hiding and his abode of loneliness.” He retreats from the encounter. To be sure, he returns to society in a prophetic role, but only to find “triumph in defeat, hope in failure.” Such is the contemporary man of faith’s “exacting and sacrificial role.”¹²
 
 footnotes:
-¹² R. Joseph B. Soloveitchik, “The Lonely Man of Faith,” Tradition
+¹² R. Joseph B. Soloveitchik, “The Lonely Man of Faith,” Tradition 7:2 (Summer 1965), 5–67.
 
 
 ###### Tradition in an Untraditional Age, Introduction 27
@@ -353,10 +353,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/Introduction/r/27](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/Introduction/r/27)
 
 
-I found almost sixteen years ago, as I still find today, those words to be among the most profound written about the Jewish condition in modernity, and at the same time the most despairing. Jewish thought must confront them constantly and constantly fight against them. For the biblical narrative simply does not say what R. Soloveitchik has it say. Elsewhere, in an essay entitled “Catharsis,”¹³ 17:2 (Spring 1978), 38–54. he gives his own interpretation of Jacob’s inner struggle, his great wrestling match with an unnamed adversary in the loneliness of night. The reading is utterly characteristic. Jacob, at the point of victory, lets his opponent go. “The Torah,” concludes R. Soloveitchik, “wants man…to act heroically, and at the final moment, when it appears to him that victory is within reach, to stop short, turn around, and retreat.” But this is Kierkegaard, not Torah. The biblical Jacob does not retreat. He tells his opponent, “I will not let you leave until you bless me.”¹⁴ This sentence, crucial to the Jewish destiny, in reply to which the name Israel is first pronounced, is wholly absent from R. Soloveitchik’s account.
+I found almost sixteen years ago, as I still find today, those words to be among the most profound written about the Jewish condition in modernity, and at the same time the most despairing. Jewish thought must confront them constantly and constantly fight against them. For the biblical narrative simply does not say what R. Soloveitchik has it say. Elsewhere, in an essay entitled “Catharsis,”¹³ he gives his own interpretation of Jacob’s inner struggle, his great wrestling match with an unnamed adversary in the loneliness of night. The reading is utterly characteristic. Jacob, at the point of victory, lets his opponent go. “The Torah,” concludes R. Soloveitchik, “wants man…to act heroically, and at the final moment, when it appears to him that victory is within reach, to stop short, turn around, and retreat.” But this is Kierkegaard, not Torah. The biblical Jacob does not retreat. He tells his opponent, “I will not let you leave until you bless me.”¹⁴ This sentence, crucial to the Jewish destiny, in reply to which the name Israel is first pronounced, is wholly absent from R. Soloveitchik’s account.
 
 footnotes:
-¹³ R. Joseph B. Soloveitchik, “Catharsis,” Tradition
+¹³ R. Joseph B. Soloveitchik, “Catharsis,” Tradition 17:2 (Spring 1978), 38–54.
 ¹⁴ Genesis 32:27.
 
 
@@ -365,10 +365,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/Introduction/r/28](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/Introduction/r/28)
 
 
-In R. Soloveitchik’s work, halakhic Judaism comes as close as it will ever get to the spiritual world of Kierkegaard: a religion of subjectivity, loneliness, paradox and conflict. In *The Halakhic Mind*, Judaism loses its ability to communicate with science and philosophy. In *Halakhic Man*,¹⁵, translated by Lawrence Kaplan, Philadelphia: Jewish Publication Society of America, 1983. halakhah becomes a theoretical world akin to modern mathematics, not a code of law that creates communities. The tragic hero of “The Lonely Man of Faith” was already present in these works written twenty years before. Halakhic Man lives in the company of Hillel and R. Akiva, not in the real world of the contemporary Jewish community. He sees halakhah not as the discipline of resolving conflicts but as the celebration of conflicts to which, if there is a resolution at all, it lies in the mystical depths of the soul, not in the world of action, human relationship and society. This is not halakhah as the premodern Jew understood it.
+In R. Soloveitchik’s work, halakhic Judaism comes as close as it will ever get to the spiritual world of Kierkegaard: a religion of subjectivity, loneliness, paradox and conflict. In *The Halakhic Mind*, Judaism loses its ability to communicate with science and philosophy. In *Halakhic Man*,¹⁵ halakhah becomes a theoretical world akin to modern mathematics, not a code of law that creates communities. The tragic hero of “The Lonely Man of Faith” was already present in these works written twenty years before. Halakhic Man lives in the company of Hillel and R. Akiva, not in the real world of the contemporary Jewish community. He sees halakhah not as the discipline of resolving conflicts but as the celebration of conflicts to which, if there is a resolution at all, it lies in the mystical depths of the soul, not in the world of action, human relationship and society. This is not halakhah as the premodern Jew understood it.
 
 footnotes:
-¹⁵ R. Joseph B. Soloveitchik, Halakhic Man
+¹⁵ R. Joseph B. Soloveitchik, Halakhic Man, translated by Lawrence Kaplan, Philadelphia: Jewish Publication Society of America, 1983.
 
 
 ###### Tradition in an Untraditional Age, Introduction 29
@@ -393,11 +393,11 @@ Against this we must argue that premature despair is as much to be resisted as i
 
 
 **THE BRIDGE BETWEEN WORLDS**
-The other essays in this book are self-explanatory. One, “Wealth and Poverty,” attracted attention in the national press when it was first published. The *Times* and *Daily Telegraph* published articles praising it; the *Guardian* implicitly criticised it as a Jewish statement of the politics of the “new right.” A careful reading will make it clear, however, that my concern was not to advocate a political position. It was instead to examine the nature of the interpretive and halakhic processes when biblical verses are applied to economic problems. It was a response to a certain kind of Christian politics – exemplified in David Sheppard’s *Bias to the Poor*¹⁶, London: Hodder and Stoughton, 1983. – which assumed that a specific political programme could be extracted from the biblical text: in this case socialism. Christian interpretation of this kind – and this is true equally of Liberation Theology¹⁷ London: SCM, 1988; Dan Cohn-Sherbock, *On Earth as it is in Heaven*, New York: Orbis, 1987. Both of these studies, though, are severely handicapped, Ellis’ by his indifference to the rabbinic tradition generally, Cohn-Sherbock’s by his avoidance of the halakhic tradition specifically. – tends to treat the whole rabbinic tradition as non-existent. One contribution Jews can make to political debate in a pluralist society is to point out that ­rabbinic Judaism exists and that problems not identical with, but not totally dissimilar to, those faced today were constructively debated by the sages.
+The other essays in this book are self-explanatory. One, “Wealth and Poverty,” attracted attention in the national press when it was first published. The *Times* and *Daily Telegraph* published articles praising it; the *Guardian* implicitly criticised it as a Jewish statement of the politics of the “new right.” A careful reading will make it clear, however, that my concern was not to advocate a political position. It was instead to examine the nature of the interpretive and halakhic processes when biblical verses are applied to economic problems. It was a response to a certain kind of Christian politics – exemplified in David Sheppard’s *Bias to the Poor*¹⁶ – which assumed that a specific political programme could be extracted from the biblical text: in this case socialism. Christian interpretation of this kind – and this is true equally of Liberation Theology¹⁷ – tends to treat the whole rabbinic tradition as non-existent. One contribution Jews can make to political debate in a pluralist society is to point out that ­rabbinic Judaism exists and that problems not identical with, but not totally dissimilar to, those faced today were constructively debated by the sages.
 
 footnotes:
-¹⁶ David Sheppard, Bias to the Poor
-¹⁷ For Jewish reflections on Liberation Theology, see Marc Ellis, Toward a Jewish Theology of Liberation,
+¹⁶ David Sheppard, Bias to the Poor, London: Hodder and Stoughton, 1983.
+¹⁷ For Jewish reflections on Liberation Theology, see Marc Ellis, Toward a Jewish Theology of Liberation, London: SCM, 1988; Dan Cohn-Sherbock, On Earth as it is in Heaven, New York: Orbis, 1987. Both of these studies, though, are severely handicapped, Ellis’ by his indifference to the rabbinic tradition generally, Cohn-Sherbock’s by his avoidance of the halakhic tradition specifically.
 
 
 ###### Tradition in an Untraditional Age, Introduction 32
@@ -452,10 +452,10 @@ Modernity thus forced upon Jews the question of identity, in particular in terms
 
 
 **SECULARISATION**
-First was the process which threatened to marginalise all religious systems: secularisation. By this is generally meant the transfer of territory, property and more generally, society’s institutions and culture from ecclesiastic to lay power. Modernity is marked by the fact that religion ceases to dominate the way society organises itself, or the way individuals explain their decisions. Rational methods of scientific inquiry, the bureaucratic organisation of states and large organisations, the transformation of ethics from a code of duty to a system of producing beneficial results: all these effectively displace traditional systems of religious meaning. “Probably for the first time in history, the religious legitimations of the world have lost their plausibility not only for a few intellectuals and other marginal individuals but for broad masses of entire societies.”¹, New York: Doubleday, 1967, 125.
+First was the process which threatened to marginalise all religious systems: secularisation. By this is generally meant the transfer of territory, property and more generally, society’s institutions and culture from ecclesiastic to lay power. Modernity is marked by the fact that religion ceases to dominate the way society organises itself, or the way individuals explain their decisions. Rational methods of scientific inquiry, the bureaucratic organisation of states and large organisations, the transformation of ethics from a code of duty to a system of producing beneficial results: all these effectively displace traditional systems of religious meaning. “Probably for the first time in history, the religious legitimations of the world have lost their plausibility not only for a few intellectuals and other marginal individuals but for broad masses of entire societies.”¹
 
 footnotes:
-¹ Peter Berger, The Sacred Canopy: Elements of a Sociological Theory of Religion
+¹ Peter Berger, The Sacred Canopy: Elements of a Sociological Theory of Religion, New York: Doubleday, 1967, 125.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 5
@@ -482,10 +482,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/7](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/7)
 
 
-At first, this privatisation of religion – its metamorphosis from the political and coercive to the personal and freely chosen – was welcomed by Jews as providing the very basis for their equal entry into civil emancipation. This was the burden of Moses Mendelssohn’s tract *Jerusalem* (1783), in which he argued against the right of the state, or indeed of religious institutions, to coerce the individual conscience. Judaism, for Mendelssohn, is rational, nondogmatic, and since the destruction of the second Temple, essentially voluntary. As citizens, Jews share with others a set of beliefs and morals that are rational and universal. Their religious distinctiveness belongs to the private domain. His prescription for the modern Jew is: “Adapt yourselves to the morals and the constitution of the land to which you have been removed; but hold fast to the religion of your fathers too.”³, translated by Allan Arkush, University Press of New England, 1983, 133. See also Alexander Altmann, *Moses Mendelssohn: A Biographical Study*, University of Alabama Press, 1973.
+At first, this privatisation of religion – its metamorphosis from the political and coercive to the personal and freely chosen – was welcomed by Jews as providing the very basis for their equal entry into civil emancipation. This was the burden of Moses Mendelssohn’s tract *Jerusalem* (1783), in which he argued against the right of the state, or indeed of religious institutions, to coerce the individual conscience. Judaism, for Mendelssohn, is rational, nondogmatic, and since the destruction of the second Temple, essentially voluntary. As citizens, Jews share with others a set of beliefs and morals that are rational and universal. Their religious distinctiveness belongs to the private domain. His prescription for the modern Jew is: “Adapt yourselves to the morals and the constitution of the land to which you have been removed; but hold fast to the religion of your fathers too.”³
 
 footnotes:
-³ Moses Mendelssohn, Jerusalem
+³ Moses Mendelssohn, Jerusalem, translated by Allan Arkush, University Press of New England, 1983, 133. See also Alexander Altmann, Moses Mendelssohn: A Biographical Study, University of Alabama Press, 1973.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 8
@@ -502,10 +502,10 @@ Mendelssohn’s Judaism, though formally a mere restatement of tradition in heav
 
 
 **EMANCIPATION**
-The process of Emancipation, extending through Europe during the nineteenth century, brought about the changes Mendelssohn foresaw. Judaism’s public domain was effectively dismantled. The autonomous powers of the *kehillah* were gradually abdicated. Traditional schools (*yeshivot*) were replaced, either by Jewish schools which were modelled on their non-Jewish counterparts, or by the public schools themselves to which Jewish parents sent their children to be socialised. Jews felt bound to master the language and adopt the clothes and manners of the wider society. There was internal and external pressure to abandon the marks of Jewish distinctiveness.⁴, New York: Schocken Books, 1978; *Jewish Emancipation and Self-Emancipation*, Jewish Publication Society, 1986.
+The process of Emancipation, extending through Europe during the nineteenth century, brought about the changes Mendelssohn foresaw. Judaism’s public domain was effectively dismantled. The autonomous powers of the *kehillah* were gradually abdicated. Traditional schools (*yeshivot*) were replaced, either by Jewish schools which were modelled on their non-Jewish counterparts, or by the public schools themselves to which Jewish parents sent their children to be socialised. Jews felt bound to master the language and adopt the clothes and manners of the wider society. There was internal and external pressure to abandon the marks of Jewish distinctiveness.⁴
 
 footnotes:
-⁴ See Jacob Katz, Out of the Ghetto: The Social Background of Jewish Emancipation 1770–1870
+⁴ See Jacob Katz, Out of the Ghetto: The Social Background of Jewish Emancipation 1770–1870, New York: Schocken Books, 1978; Jewish Emancipation and Self-Emancipation, Jewish Publication Society, 1986.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 10
@@ -513,10 +513,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/10](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/10)
 
 
-This was not a neutral process, for Judaism in its classic expressions was marked precisely by what Emancipation rules out *ab initio*: community, self-government by Jewish law, and a precise set of deliberately distinctive practices It does not lend itself to privatisation. The promise of civil equality was at the same time a threat to Jewish continuity. It was, as Samuel Heilman has described it, “a new version of the age-old Christian efforts to convert Jews. Now instead of demanding conversion to Christianity, the Christians were demanding a Jewish conversion to secular citizenship.”⁵ 2:1 (February 1982), 23–24.
+This was not a neutral process, for Judaism in its classic expressions was marked precisely by what Emancipation rules out *ab initio*: community, self-government by Jewish law, and a precise set of deliberately distinctive practices It does not lend itself to privatisation. The promise of civil equality was at the same time a threat to Jewish continuity. It was, as Samuel Heilman has described it, “a new version of the age-old Christian efforts to convert Jews. Now instead of demanding conversion to Christianity, the Christians were demanding a Jewish conversion to secular citizenship.”⁵
 
 footnotes:
-⁵ Samuel Heilman, “The Many Faces of Orthodoxy,” Modern Judaism
+⁵ Samuel Heilman, “The Many Faces of Orthodoxy,” Modern Judaism 2:1 (February 1982), 23–24.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 11
@@ -524,11 +524,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/11](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/11)
 
 
-Some did indeed convert to Christianity. They were significant not so much by their numbers as by their visibility, for they included a number of highly prominent Jews, including some of Mendelssohn’s own children, and David Drach, son-in-law of the Chief Rabbi of France. Reforming tendencies appeared in the religious life especially of German Jews, directed at reducing those elements of Jewish faith and practice that were seen as impeding the move towards Jewish integration: *kashrut*, for example, or the hope for a return to a Jewish homeland. These were given intellectual weight by the scholars of the “Science of Judaism,” who both spiritualised the Jewish vocation and distanced the Jewish past as history rather than living tradition.⁶, 304–313. This has been challenged by Eliezer Schweid, *Judaism and Mysticism according to Gershom Scholem*, Atlanta: Scholars Press, 1985, 145–163. Reform theologians such as Samuel Hirsch, Solomon Formstecher and Salomon Steinheim, contributed to an evolutionary view of Judaism as the progressive self-realisation of the spirit.⁷, 3–19. Against these powerful social and intellectual pressures, Jewish tradition seemed to offer little but the mores and superstitions of a benighted medieval past.
+Some did indeed convert to Christianity. They were significant not so much by their numbers as by their visibility, for they included a number of highly prominent Jews, including some of Mendelssohn’s own children, and David Drach, son-in-law of the Chief Rabbi of France. Reforming tendencies appeared in the religious life especially of German Jews, directed at reducing those elements of Jewish faith and practice that were seen as impeding the move towards Jewish integration: *kashrut*, for example, or the hope for a return to a Jewish homeland. These were given intellectual weight by the scholars of the “Science of Judaism,” who both spiritualised the Jewish vocation and distanced the Jewish past as history rather than living tradition.⁶ Reform theologians such as Samuel Hirsch, Solomon Formstecher and Salomon Steinheim, contributed to an evolutionary view of Judaism as the progressive self-realisation of the spirit.⁷ Against these powerful social and intellectual pressures, Jewish tradition seemed to offer little but the mores and superstitions of a benighted medieval past.
 
 footnotes:
-⁶ I echo here the famous critical judgement of Gershom Scholem, The Messianic Idea in Judaism
-⁷ Katz, Jewish Emancipation and Self-Emancipation
+⁶ I echo here the famous critical judgement of Gershom Scholem, The Messianic Idea in Judaism, 304–313. This has been challenged by Eliezer Schweid, Judaism and Mysticism according to Gershom Scholem, Atlanta: Scholars Press, 1985, 145–163.
+⁷ Katz, Jewish Emancipation and Self-Emancipation, 3–19.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 12
@@ -536,10 +536,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/12](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/12)
 
 
-German Orthodoxy, however, had produced a series of distinguished rabbis who possessed both talmudic depth and a secular education, and who were able to speak with the accents of modernity. They included Isaac Bernays, Jacob Ettlinger, Seligmann Baer Bamberger, Azriel Hildesheimer and David Zvi Hoffman.⁸, London: The Mitre Press, 1950. The figure who left the most lasting impression, as the one who directly and systematically confronted the situation of Orthodoxy in an emancipated Europe, was Samson Raphael Hirsch (1808–1888).
+German Orthodoxy, however, had produced a series of distinguished rabbis who possessed both talmudic depth and a secular education, and who were able to speak with the accents of modernity. They included Isaac Bernays, Jacob Ettlinger, Seligmann Baer Bamberger, Azriel Hildesheimer and David Zvi Hoffman.⁸ The figure who left the most lasting impression, as the one who directly and systematically confronted the situation of Orthodoxy in an emancipated Europe, was Samson Raphael Hirsch (1808–1888).
 
 footnotes:
-⁸ See Heilman, op. cit.; Hermann Schwab, The History of Orthodox Jewry in Germany
+⁸ See Heilman, op. cit.; Hermann Schwab, The History of Orthodox Jewry in Germany, London: The Mitre Press, 1950.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 13
@@ -548,13 +548,13 @@ footnotes:
 
 
 **HIRSCH’S VIEW OF EMANCIPATION**
-Hirsch⁹, Philadelphia: Jewish Publication Society, 1976; Robert Liberles, *Religious Conflict in Social Context: The Resurgence of Orthodox Judaism in Frankfurt am Main, 1838–1877*, Westport: Greenwood Press, 1985; see also Dayan Dr. I Grunfeld, *Three Generations: The Influence of Samson Raphael Hirsch on Jewish Life and Thought*, London: Jewish Post Publications, 1958, and his Introduction to Samson Raphael Hirsch, *Judaism Eternal*, vol. 1, London: Soncino, 1959. was born in Hamburg into a family which he was later to describe as “enlightened-religious.”¹⁰ Some measure of the “enlightenment” of his parents may be gauged by the fact that they sent him to be educated at the local non-Jewish grammar school, “in those days an extraordinary thing for pious Jewish parents to do.”¹¹, vol. 1, xxiii. The Hamburg of Hirsch’s youth contained a striking role model for a new kind of Orthodox leadership, Isaac Bernays (1792–1849), a student of the talmudist Abraham Bing and a graduate of Wurzburg University. No less a figure than Sigmund Freud described the impression Bernays made on his contemporaries: “This man educated us all.… Religion was no longer treated as rigid dogma, it became an object of reflection for the satisfaction of cultivated artistic taste and of intensified logical efforts, and the teacher of Hamburg [Bernays] recommended it finally not because it happened to exist and had been declared holy, but because he was pleased by the deeper meaning which he found in it or which he projected into it.”¹², New York: 1960, 17–22; quoted in Heilman, 37.
+Hirsch⁹ was born in Hamburg into a family which he was later to describe as “enlightened-religious.”¹⁰ Some measure of the “enlightenment” of his parents may be gauged by the fact that they sent him to be educated at the local non-Jewish grammar school, “in those days an extraordinary thing for pious Jewish parents to do.”¹¹ The Hamburg of Hirsch’s youth contained a striking role model for a new kind of Orthodox leadership, Isaac Bernays (1792–1849), a student of the talmudist Abraham Bing and a graduate of Wurzburg University. No less a figure than Sigmund Freud described the impression Bernays made on his contemporaries: “This man educated us all.… Religion was no longer treated as rigid dogma, it became an object of reflection for the satisfaction of cultivated artistic taste and of intensified logical efforts, and the teacher of Hamburg [Bernays] recommended it finally not because it happened to exist and had been declared holy, but because he was pleased by the deeper meaning which he found in it or which he projected into it.”¹²
 
 footnotes:
-⁹ On Hirsch see Noah H. Rosenbloom, Tradition in an Age of Reform: The Religious Philosophy of Samson Raphael Hirsch
+⁹ On Hirsch see Noah H. Rosenbloom, Tradition in an Age of Reform: The Religious Philosophy of Samson Raphael Hirsch, Philadelphia: Jewish Publication Society, 1976; Robert Liberles, Religious Conflict in Social Context: The Resurgence of Orthodox Judaism in Frankfurt am Main, 1838–1877, Westport: Greenwood Press, 1985; see also Dayan Dr. I Grunfeld, Three Generations: The Influence of Samson Raphael Hirsch on Jewish Life and Thought, London: Jewish Post Publications, 1958, and his Introduction to Samson Raphael Hirsch, Judaism Eternal, vol. 1, London: Soncino, 1959.
 ¹⁰ Rosenbloom, 44.
-¹¹ Grunfeld, Judaism Eternal
-¹² E. Freud (ed.), Collected Letters of Sigmund Freud
+¹¹ Grunfeld, Judaism Eternal, vol. 1, xxiii.
+¹² E. Freud (ed.), Collected Letters of Sigmund Freud, New York: 1960, 17–22; quoted in Heilman, 37.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 14
@@ -573,10 +573,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/15](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/15)
 
 
-Its impact was immediate and dramatic. Orthodoxy had acquired a new voice. No longer was it on the defensive, resisting the new cultural conditions. Instead Hirsch had launched a counter-offensive. Here was an opportunity for the renewal of Judaism. “I bless emancipation,” he wrote, quickly adding the proviso, “I bless it, if Israel does not regard emancipation as the goal of its vocation, but only as a new condition of its mission.… We must become Jews, Jews in the true sense of the word, imbued with the spirit of the law, accepting it as the fountain of spiritual and ethical life. Then Judaism will gladly welcome emancipation as affording a greater opportunity for the fulfilment of its task, the realisation of a noble and ideal life.”¹⁴, prepared by Jacob Breuer, translated by Bernard Drachman, New York: Feldheim, 1960, 109–111.
+Its impact was immediate and dramatic. Orthodoxy had acquired a new voice. No longer was it on the defensive, resisting the new cultural conditions. Instead Hirsch had launched a counter-offensive. Here was an opportunity for the renewal of Judaism. “I bless emancipation,” he wrote, quickly adding the proviso, “I bless it, if Israel does not regard emancipation as the goal of its vocation, but only as a new condition of its mission.… We must become Jews, Jews in the true sense of the word, imbued with the spirit of the law, accepting it as the fountain of spiritual and ethical life. Then Judaism will gladly welcome emancipation as affording a greater opportunity for the fulfilment of its task, the realisation of a noble and ideal life.”¹⁴
 
 footnotes:
-¹⁴ Samson Raphael Hirsch, The Nineteen Letters on Judaism
+¹⁴ Samson Raphael Hirsch, The Nineteen Letters on Judaism, prepared by Jacob Breuer, translated by Bernard Drachman, New York: Feldheim, 1960, 109–111.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 16
@@ -595,10 +595,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/17](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/17)
 
 
-What, then, was the programme revealed in the *Nineteen Letters*? Part of the book’s power lies in the directness with which Hirsch addressed the doubts of a young, half-assimilated generation, resentful of their Jewish heritage. It begins with the letter of a young man to his friend, a rabbi to whom he confesses his reservations. Judaism, he says, has brought nothing but misery to its adherents. The Torah is an impediment to the enjoyment of life. It isolates the Jew and thus creates suspicion and animosity on the part of others. It encourages submissiveness and discourages the arts and free thought. It neglects noble moral ideals in favour of insignificant details.¹⁶, 23–26.
+What, then, was the programme revealed in the *Nineteen Letters*? Part of the book’s power lies in the directness with which Hirsch addressed the doubts of a young, half-assimilated generation, resentful of their Jewish heritage. It begins with the letter of a young man to his friend, a rabbi to whom he confesses his reservations. Judaism, he says, has brought nothing but misery to its adherents. The Torah is an impediment to the enjoyment of life. It isolates the Jew and thus creates suspicion and animosity on the part of others. It encourages submissiveness and discourages the arts and free thought. It neglects noble moral ideals in favour of insignificant details.¹⁶
 
 footnotes:
-¹⁶ Nineteen Letters
+¹⁶ Nineteen Letters, 23–26.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 18
@@ -618,12 +618,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/19](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/19)
 
 
-Hirsch sees in emancipation a significant opportunity to reconstruct Jewish education, and to renew the Jewish mission as a “people in the midst of the peoples” leading an exemplary life of obedience to the Divine will. He ethicises the commandments – taking strong objection to Maimonides’ historical approach to the reasons for the commands¹⁹ – seeing them as timeless embodiments of the values of justice, love and moral-spiritual education. Particularly striking is his interpretation of the *chukkim*, statutes, which some had seen as non-rational, and which Maimonides had tended to interpret as part of the Torah’s struggle against idolatry.²⁰, III, 26, 29–32. Saadia had seen *chukkim* as non-rational, commanded to confer reward for obedience (Saadia Gaon, *The Book of Beliefs and Opinions*, III); but see Marvin Fox, “On the Rational Commandments in Saadia’s Philosophy: A reexamination,” Marvin Fox (ed.) *Modern Jewish Ethics*, Columbus, Ohio State University Press, 1975, 174–187. Hirsch, by contrast, sees them as symbolising “Justice toward the earth, plants and animals” and towards one’s own property and body.²¹, 75, 78–79.
+Hirsch sees in emancipation a significant opportunity to reconstruct Jewish education, and to renew the Jewish mission as a “people in the midst of the peoples” leading an exemplary life of obedience to the Divine will. He ethicises the commandments – taking strong objection to Maimonides’ historical approach to the reasons for the commands¹⁹ – seeing them as timeless embodiments of the values of justice, love and moral-spiritual education. Particularly striking is his interpretation of the *chukkim*, statutes, which some had seen as non-rational, and which Maimonides had tended to interpret as part of the Torah’s struggle against idolatry.²⁰ Hirsch, by contrast, sees them as symbolising “Justice toward the earth, plants and animals” and towards one’s own property and body.²¹
 
 footnotes:
 ¹⁹ Ibid., 117–126.
-²⁰ Maimonides, Guide for the Perplexed
-²¹ Nineteen Letters
+²⁰ Maimonides, Guide for the Perplexed, III, 26, 29–32. Saadia had seen chukkim as non-rational, commanded to confer reward for obedience (Saadia Gaon, The Book of Beliefs and Opinions, III); but see Marvin Fox, “On the Rational Commandments in Saadia’s Philosophy: A reexamination,” Marvin Fox (ed.) Modern Jewish Ethics, Columbus, Ohio State University Press, 1975, 174–187.
+²¹ Nineteen Letters, 75, 78–79.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 20
@@ -631,11 +631,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/20](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/20)
 
 
-Emancipation therefore leads to conflict only if Jews internalise values antithetical to their mission, by wishing to assimilate, by interpreting Judaism through external categories (as he accused Mendelssohn of doing), or by adopting an autonomous ethic which sees man as the only judge of right and wrong. This last point is Hirsch’s implicit criticism of Kantian ethics.²² 19 (Winter 1984/5), 107–117. The pursuit of human ends is inevitably self-defeating and tends to unhappiness and corruption. Instead man must voluntarily submit to the will of God, but in so doing he will achieve a way of life which fulfils humanist ideals and will be universally recognised as such: Picture every son of Israel a respected and influential priest of righteousness and love, disseminating among the nations not specific Judaism – for proselytism is forbidden – but pure humanity.”²³, 108. This is the idyllic vision which allows Hirsch to find positive meaning in the Jewish entry into European society. By being an authentic Jew he will *ipso facto* be both a good citizen and an inspiring religious example.
+Emancipation therefore leads to conflict only if Jews internalise values antithetical to their mission, by wishing to assimilate, by interpreting Judaism through external categories (as he accused Mendelssohn of doing), or by adopting an autonomous ethic which sees man as the only judge of right and wrong. This last point is Hirsch’s implicit criticism of Kantian ethics.²² The pursuit of human ends is inevitably self-defeating and tends to unhappiness and corruption. Instead man must voluntarily submit to the will of God, but in so doing he will achieve a way of life which fulfils humanist ideals and will be universally recognised as such: Picture every son of Israel a respected and influential priest of righteousness and love, disseminating among the nations not specific Judaism – for proselytism is forbidden – but pure humanity.”²³ This is the idyllic vision which allows Hirsch to find positive meaning in the Jewish entry into European society. By being an authentic Jew he will *ipso facto* be both a good citizen and an inspiring religious example.
 
 footnotes:
-²² See Eliezer Schweid, “Two Neo-Orthodox Responses to Secularization,” Immanuel
-²³ Nineteen Letters
+²² See Eliezer Schweid, “Two Neo-Orthodox Responses to Secularization,” Immanuel 19 (Winter 1984/5), 107–117.
+²³ Nineteen Letters, 108.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 21
@@ -644,10 +644,10 @@ footnotes:
 
 
 **CULTURAL CO-EXISTENCE**
-Hirsch was profoundly convinced of the compatibility between Judaism and secular culture. Science, properly understood, would reveal the Divine law operating in nature.²⁴, vol. I, 183; vol. II, 253–259. History, correctly studied, would deepen the sense of Jewish mission and Divine purpose.²⁵ This had been his own experience, and it was to provide the programme for his great educational experiment, the Jewish school which he opened in Frankfurt in 1853.
+Hirsch was profoundly convinced of the compatibility between Judaism and secular culture. Science, properly understood, would reveal the Divine law operating in nature.²⁴ History, correctly studied, would deepen the sense of Jewish mission and Divine purpose.²⁵ This had been his own experience, and it was to provide the programme for his great educational experiment, the Jewish school which he opened in Frankfurt in 1853.
 
 footnotes:
-²⁴ Judaism Eternal
+²⁴ Judaism Eternal, vol. I, 183; vol. II, 253–259.
 ²⁵ Ibid., vol. I, 208; vol. II, 259–273.
 
 
@@ -656,12 +656,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/22](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/22)
 
 
-He invoked the rabbinic maxim, *Torah im Derekh Eretz*, in the sense attributed to it by Naftali Hartwig Wessely (1725–1805),²⁶ namely, the joint study and harmonisation of Jewish and secular disciplines. A secular education was needed, he argued, for three reasons: first, so that Jews would be capable of handling the challenges raised by their contacts with a wider society; second, as a necessary preparation for a career; third – and this he argued most passionately – it was in itself a religious duty, regardless of the exigencies of the moment.²⁷ as a mere *hora’at sha’ah* (temporary concession to the needs of the moment) as some of his latter-day interpreters have maintained. Hirsch specifically counters the view of those who “might sanction such a sacrifice [of time to secular study] as a necessary concession to the spirit of the age”; *Judaism Eternal,* vol. I, 203. The debate is surveyed in Grunfeld, *Three Generations,* 111–133; Sir Immanuel Jakobovits, “Torah im Derekh Eretz Today,” *L’Eylah* 20 (New Year 5746), 36–41. Judaism encouraged a love of knowledge from whatever source. It contained a special blessing for the wise of the nations of the world.²⁸ vol. I, 203–220. That secular studies had not been part of the traditional curriculum was an aberration, not an ideal: “If in recent centuries German Jews remained more or less aloof from European civilisation the fault lay not in their religion but in the tyranny which confined them by force within the walls of their ghettoes and denied them intercourse with the outside world.”²⁹
+He invoked the rabbinic maxim, *Torah im Derekh Eretz*, in the sense attributed to it by Naftali Hartwig Wessely (1725–1805),²⁶ namely, the joint study and harmonisation of Jewish and secular disciplines. A secular education was needed, he argued, for three reasons: first, so that Jews would be capable of handling the challenges raised by their contacts with a wider society; second, as a necessary preparation for a career; third – and this he argued most passionately – it was in itself a religious duty, regardless of the exigencies of the moment.²⁷ Judaism encouraged a love of knowledge from whatever source. It contained a special blessing for the wise of the nations of the world.²⁸ That secular studies had not been part of the traditional curriculum was an aberration, not an ideal: “If in recent centuries German Jews remained more or less aloof from European civilisation the fault lay not in their religion but in the tyranny which confined them by force within the walls of their ghettoes and denied them intercourse with the outside world.”²⁹
 
 footnotes:
 ²⁶ Rosenbloom, 46, 72.
-²⁷ It is clear that Hirsch himself did not intend his doctrine of Torah im Derekh Eretz
-²⁸ Judaism Eternal,
+²⁷ It is clear that Hirsch himself did not intend his doctrine of Torah im Derekh Eretz as a mere hora’at sha’ah (temporary concession to the needs of the moment) as some of his latter-day interpreters have maintained. Hirsch specifically counters the view of those who “might sanction such a sacrifice [of time to secular study] as a necessary concession to the spirit of the age”; Judaism Eternal, vol. I, 203. The debate is surveyed in Grunfeld, Three Generations, 111–133; Sir Immanuel Jakobovits, “Torah im Derekh Eretz Today,” L’Eylah 20 (New Year 5746), 36–41.
+²⁸ Judaism Eternal, vol. I, 203–220.
 ²⁹ Ibid., vol. II, 235.
 
 
@@ -682,14 +682,14 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/24](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/24)
 
 
-From this unshakeable base, Hirsch was able to mount effective critiques of the Science of Judaism,³² the reformers of his day,³³ and an autonomous secular ethic.³⁴ to Genesis 2:9, 18:19. In retrospect, these judgements have grown considerably in stature, and have been echoed a century later by those who in no way sympathise with Hirsch’s Orthodoxy.³⁵, London: Vallentine Mitchell, 1967, 50–51. His critique of Reform was tacitly acknowledged by the Reform movement itself, in the marked shift of positions from the Pittsburgh Platform of 1885 (“today we accept as binding only its [Judaism’s] moral laws”), to the Columbus Platform of 1937 to the statement of Principles of the Central Conference of American Rabbis of 1976 (CCAR Yearbook, vol. LXXXVI), with its admission that “The past century has taught us that the claims made upon us may begin with our ethical obligations but they extend to many other aspects of Jewish living.…” A post-Holocaust critique of Kantian ethics is to be found in Emil Fackenheim, *To Mend the World*, New York: Schocken, 1982, 266–273: “It is true that Kant’s belief in humanity could at no time be verified. However, not until the advent of the Holocaust was this belief *refuted*.” Precisely because his identity was so firmly rooted, he was able to maintain a clear-eyed critical perspective. But for the same reason, his stance towards ­modernity was in no way an open one. The Jew, he contended, “has to taste everything by the unimpeachable touchstone of his divine law; whatever does not stand this test for him does not exist.”³⁶, vol. II, 223. In fact, “From the very beginning, God placed Judaism and with it its adherents in opposition to the age.”³⁷ It was merely fortuitous – or rather, for Hirsch, the evolutionary effect of Jewish influence on civilisation – that the nineteenth century was one in which Jews could find themselves welcoming rather than doing battle with the surrounding culture.
+From this unshakeable base, Hirsch was able to mount effective critiques of the Science of Judaism,³² the reformers of his day,³³ and an autonomous secular ethic.³⁴ In retrospect, these judgements have grown considerably in stature, and have been echoed a century later by those who in no way sympathise with Hirsch’s Orthodoxy.³⁵ Precisely because his identity was so firmly rooted, he was able to maintain a clear-eyed critical perspective. But for the same reason, his stance towards ­modernity was in no way an open one. The Jew, he contended, “has to taste everything by the unimpeachable touchstone of his divine law; whatever does not stand this test for him does not exist.”³⁶ In fact, “From the very beginning, God placed Judaism and with it its adherents in opposition to the age.”³⁷ It was merely fortuitous – or rather, for Hirsch, the evolutionary effect of Jewish influence on civilisation – that the nineteenth century was one in which Jews could find themselves welcoming rather than doing battle with the surrounding culture.
 
 footnotes:
 ³² Ibid., vol. II, 285.
 ³³ Ibid., vol. II, 213–244.
-³⁴ See Hirsch’s Commentary
-³⁵ Hirsch’s criticism of the Science of Judaism was echoed by Ahad Ha-am, Chayyim Nachman Bialik and Gershom Scholem; see also Arthur A. Cohen, The Natural and Supernatural Jew
-³⁶ Judaism Eternal
+³⁴ See Hirsch’s Commentary to Genesis 2:9, 18:19.
+³⁵ Hirsch’s criticism of the Science of Judaism was echoed by Ahad Ha-am, Chayyim Nachman Bialik and Gershom Scholem; see also Arthur A. Cohen, The Natural and Supernatural Jew, London: Vallentine Mitchell, 1967, 50–51. His critique of Reform was tacitly acknowledged by the Reform movement itself, in the marked shift of positions from the Pittsburgh Platform of 1885 (“today we accept as binding only its [Judaism’s] moral laws”), to the Columbus Platform of 1937 to the statement of Principles of the Central Conference of American Rabbis of 1976 (CCAR Yearbook, vol. LXXXVI), with its admission that “The past century has taught us that the claims made upon us may begin with our ethical obligations but they extend to many other aspects of Jewish living.…” A post-Holocaust critique of Kantian ethics is to be found in Emil Fackenheim, To Mend the World, New York: Schocken, 1982, 266–273: “It is true that Kant’s belief in humanity could at no time be verified. However, not until the advent of the Holocaust was this belief refuted.”
+³⁶ Judaism Eternal, vol. II, 223.
 ³⁷ Ibid., vol. II, 217.
 
 
@@ -698,11 +698,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/25](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/25)
 
 
-Hirsch’s *Torah im Derekh Eretz* was therefore not a synthesis nor a true dialogue,³⁸, New York: Ktav, 1971, 69–81; Arthur A. Cohen, *The Natural and Supernatural Jew*, 50–54. but a guarded and relatively precarious form of co-existence, at any time capable of turning into a fierce opposition. Despite its appearance at the time as a revolutionary welcoming of modernity, in retrospect it seems far more like an energetic restatement of a highly guarded stance. The Jew must develop his own positive identity through an intense education in the Jewish sources. Self-understanding must proceed out of Judaism alone. The fault of Maimonides and Mendelssohn was that in their different ways they came to Judaism from the outside, through alien concepts and categories. The Jew who is thoroughly grounded in his own sources will possess norms and values which are invulnerable to criticism, for in the last analysis they are accepted not because they accord with the spirit of the time or the dictates of autonomous conscience but because they are the revealed will of God to which one must submit oneself uncritically.³⁹, Jewish Publication Society of America, 1981, 133–159). Hirsch’s own conviction was that “Jewish Science” should not be a response to external criticism, but rather an autonomous development, an attempt to “construct a science of Jewish ideas of nature and history, and, in the light of these truths which have been handed down by Judaism, to judge from the Jewish standpoint the events of the present, and the struggles and expectations of the peoples, along with the principles and views which guide them” (*Judaism Eternal*, vol. II, 285).
+Hirsch’s *Torah im Derekh Eretz* was therefore not a synthesis nor a true dialogue,³⁸ but a guarded and relatively precarious form of co-existence, at any time capable of turning into a fierce opposition. Despite its appearance at the time as a revolutionary welcoming of modernity, in retrospect it seems far more like an energetic restatement of a highly guarded stance. The Jew must develop his own positive identity through an intense education in the Jewish sources. Self-understanding must proceed out of Judaism alone. The fault of Maimonides and Mendelssohn was that in their different ways they came to Judaism from the outside, through alien concepts and categories. The Jew who is thoroughly grounded in his own sources will possess norms and values which are invulnerable to criticism, for in the last analysis they are accepted not because they accord with the spirit of the time or the dictates of autonomous conscience but because they are the revealed will of God to which one must submit oneself uncritically.³⁹
 
 footnotes:
-³⁸ See Norman Lamm, Faith and Doubt
-³⁹ Mordecai Kaplan was particularly critical of Hirsch’s failure to engage in the kind of scholarly debate with critical attacks on Orthodoxy undertaken by David Zvi Hoffman and Isaac Halevy in relation to biblical criticism and the history of the Oral Law, respectively (Mordecai Kaplan, Judaism as a Civilization
+³⁸ See Norman Lamm, Faith and Doubt, New York: Ktav, 1971, 69–81; Arthur A. Cohen, The Natural and Supernatural Jew, 50–54.
+³⁹ Mordecai Kaplan was particularly critical of Hirsch’s failure to engage in the kind of scholarly debate with critical attacks on Orthodoxy undertaken by David Zvi Hoffman and Isaac Halevy in relation to biblical criticism and the history of the Oral Law, respectively (Mordecai Kaplan, Judaism as a Civilization, Jewish Publication Society of America, 1981, 133–159). Hirsch’s own conviction was that “Jewish Science” should not be a response to external criticism, but rather an autonomous development, an attempt to “construct a science of Jewish ideas of nature and history, and, in the light of these truths which have been handed down by Judaism, to judge from the Jewish standpoint the events of the present, and the struggles and expectations of the peoples, along with the principles and views which guide them” (Judaism Eternal, vol. II, 285).
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 26
@@ -710,10 +710,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/26](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/26)
 
 
-From this position of absolutely secure commitment, the modern Jew need neither be overly defensive towards secular culture, nor apologetic about Jewish tradition. The Jew would be able to accept all that is “good and true”⁴⁰, vol. I, 194, 207. in the civilisation around him, while being critical of its failings. He would be able to take an active role in the enterprises of society, not as an alternative mode of being, but rather as an extension of the Jewish mission to be exemplary citizens and living models of Divine peoplehood.
+From this position of absolutely secure commitment, the modern Jew need neither be overly defensive towards secular culture, nor apologetic about Jewish tradition. The Jew would be able to accept all that is “good and true”⁴⁰ in the civilisation around him, while being critical of its failings. He would be able to take an active role in the enterprises of society, not as an alternative mode of being, but rather as an extension of the Jewish mission to be exemplary citizens and living models of Divine peoplehood.
 
 footnotes:
-⁴⁰ Judaism Eternal
+⁴⁰ Judaism Eternal, vol. I, 194, 207.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 27
@@ -722,10 +722,10 @@ footnotes:
 
 
 **THE RELIGIOUS DOMAIN**
-Hirsch was explicit about how the Orthodox Jew could accept only part of modernity. He was less explicit about how modernity – as it presented itself in Germany – could accept only part of traditional Judaism. Hirsch’s *Mensch-Jissroel* (“Man-Israel,” his term for the ­combination of the worldly and religious roles),⁴¹. See Rosenbloom, 351–368. at once faithful Jew and exemplary secular citizen, was not identical with the integrated Jew of premodernity. This is evident in the way Hirsch downplays certain motifs which were to re-emerge as central to other Orthodox philosophies.
+Hirsch was explicit about how the Orthodox Jew could accept only part of modernity. He was less explicit about how modernity – as it presented itself in Germany – could accept only part of traditional Judaism. Hirsch’s *Mensch-Jissroel* (“Man-Israel,” his term for the ­combination of the worldly and religious roles),⁴¹ at once faithful Jew and exemplary secular citizen, was not identical with the integrated Jew of premodernity. This is evident in the way Hirsch downplays certain motifs which were to re-emerge as central to other Orthodox philosophies.
 
 footnotes:
-⁴¹ The concept is developed throughout the Nineteen Letters
+⁴¹ The concept is developed throughout the Nineteen Letters. See Rosenbloom, 351–368.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 28
@@ -733,10 +733,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/28](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/28)
 
 
-Jewish nationalism takes a low profile in his teachings. The Jewish people is constituted by its religious laws rather than by any national aspirations. “This spiritual unity [conferred by Torah]…is the only communal bond we possess, or ever expect to possess, until that great day shall arrive when the Almighty shall see fit in His inscrutable wisdom to unite again His scattered servants in one land.… For this future…we hope and pray, but actively to accelerate its coming is prohibited to us.”⁴², 107–108. Exile is given a positive interpretation. It makes Israel realise that the nation-state is only a means, not an end. Indeed Israel had “accomplished its task better in exile than in the full possession of prosperity.”⁴³ Not only did exile remove the temptation to identify religion with power and material welfare; it also scattered Israel among the nations, the better “to show themselves everywhere on earth as the glorious priests of God and pure humanity.”⁴⁴ Thus “Dispersion opened a new, great and widespread field for the fulfilment of its mission.”⁴⁵
+Jewish nationalism takes a low profile in his teachings. The Jewish people is constituted by its religious laws rather than by any national aspirations. “This spiritual unity [conferred by Torah]…is the only communal bond we possess, or ever expect to possess, until that great day shall arrive when the Almighty shall see fit in His inscrutable wisdom to unite again His scattered servants in one land.… For this future…we hope and pray, but actively to accelerate its coming is prohibited to us.”⁴² Exile is given a positive interpretation. It makes Israel realise that the nation-state is only a means, not an end. Indeed Israel had “accomplished its task better in exile than in the full possession of prosperity.”⁴³ Not only did exile remove the temptation to identify religion with power and material welfare; it also scattered Israel among the nations, the better “to show themselves everywhere on earth as the glorious priests of God and pure humanity.”⁴⁴ Thus “Dispersion opened a new, great and widespread field for the fulfilment of its mission.”⁴⁵
 
 footnotes:
-⁴² Nineteen Letters
+⁴² Nineteen Letters, 107–108.
 ⁴³ Ibid., 64.
 ⁴⁴ Ibid., 65.
 ⁴⁵ Ibid., 63.
@@ -747,12 +747,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/29](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/29)
 
 
-Nor did Hirsch lament the loss of judicial autonomy involved in the collapse of the old structures of the *kehillah*. The public domain is no longer parochially Jewish but universal: “We are ourselves fortunate enough to live in a time which we can regard as the dawn of a new era of justice in human affairs, in which the members of the Jewish people also will be invited to take an active part in all humane, social and political activities among the nations.”⁴⁶, vol. I, 210. This provided the grounds for Mordecai Kaplan’s⁴⁷. Rosenzweig spoke of “Hirsch’s orthodoxy” as “a rigid and narrow structure, unbeautiful despite its magnificence,” and complained that it had created a division of life into Jewish and extra-Jewish spheres. See J. R. Marcus and A. J. Peck (eds.), *The American Rabbinate: A Century of Continuity and Change 1993–1983*, Hoboken: Ktav, 1985, 32, 39, 80–81. most trenchant critique of Hirsch’s neo-Orthodoxy, that it “accepts with equanimity the elimination of the whole civil code of Jewish law, and is content to confine the scope of Jewish law to ritual observance.”⁴⁸ 157.
+Nor did Hirsch lament the loss of judicial autonomy involved in the collapse of the old structures of the *kehillah*. The public domain is no longer parochially Jewish but universal: “We are ourselves fortunate enough to live in a time which we can regard as the dawn of a new era of justice in human affairs, in which the members of the Jewish people also will be invited to take an active part in all humane, social and political activities among the nations.”⁴⁶ This provided the grounds for Mordecai Kaplan’s⁴⁷ most trenchant critique of Hirsch’s neo-Orthodoxy, that it “accepts with equanimity the elimination of the whole civil code of Jewish law, and is content to confine the scope of Jewish law to ritual observance.”⁴⁸
 
 footnotes:
-⁴⁶ Judaism Eternal
-⁴⁷ Kaplan, though he became the most radical theologian of the Conservative movement, advocating his own philosophy of “Reconstructionism,” was originally an Orthodox rabbi, serving as assistant to the highly traditional Rabbi Moses Zebulum Margolies (Ramaz) in the Kehillat Yeshurun synagogue. The problem he raised, that of “compartmentalisation” between Jewish and secular spheres, had been anticipated in 1923 by Franz Rosenzweig in his essay, The Builders
-⁴⁸ Judaism as a Civilization,
+⁴⁶ Judaism Eternal, vol. I, 210.
+⁴⁷ Kaplan, though he became the most radical theologian of the Conservative movement, advocating his own philosophy of “Reconstructionism,” was originally an Orthodox rabbi, serving as assistant to the highly traditional Rabbi Moses Zebulum Margolies (Ramaz) in the Kehillat Yeshurun synagogue. The problem he raised, that of “compartmentalisation” between Jewish and secular spheres, had been anticipated in 1923 by Franz Rosenzweig in his essay, The Builders. Rosenzweig spoke of “Hirsch’s orthodoxy” as “a rigid and narrow structure, unbeautiful despite its magnificence,” and complained that it had created a division of life into Jewish and extra-Jewish spheres. See J. R. Marcus and A. J. Peck (eds.), The American Rabbinate: A Century of Continuity and Change 1993–1983, Hoboken: Ktav, 1985, 32, 39, 80–81.
+⁴⁸ Judaism as a Civilization, 157.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 30
@@ -760,11 +760,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/30](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/30)
 
 
-This judgement was more recently echoed by the historian Ismar Schorsch: “Like the spokesmen for reform, Hirsch dropped all demands for judicial autonomy and continuance of Jewish civil law. He insisted upon the wholly religious character of Judaism, reduced the significance of the periods of Jewish national independence, and divested the messianic concept of political overtones.”⁴⁹, Columbia University Press, 1972, 10. Endorsing Schorsch’s remarks, the sociologist Charles Liebman notes that Hirsch tacitly accepted ­modern society’s allocation of the place of religion at the margins of public life: “Areas which remained under the dictates of halakhah were those which nineteenth century German society viewed as falling within the prerogatives of religion.”⁵⁰, University of Chicago Press, 1983, 157.
+This judgement was more recently echoed by the historian Ismar Schorsch: “Like the spokesmen for reform, Hirsch dropped all demands for judicial autonomy and continuance of Jewish civil law. He insisted upon the wholly religious character of Judaism, reduced the significance of the periods of Jewish national independence, and divested the messianic concept of political overtones.”⁴⁹ Endorsing Schorsch’s remarks, the sociologist Charles Liebman notes that Hirsch tacitly accepted ­modern society’s allocation of the place of religion at the margins of public life: “Areas which remained under the dictates of halakhah were those which nineteenth century German society viewed as falling within the prerogatives of religion.”⁵⁰
 
 footnotes:
-⁴⁹ Ismar Schorsch, Jewish Reactions to German Anti-Semitism, 1870–1914
-⁵⁰ Charles Liebman, “Religion and the Chaos of Modernity,” in Jacob Neusner (ed.), Take Judaism, for Example
+⁴⁹ Ismar Schorsch, Jewish Reactions to German Anti-Semitism, 1870–1914, Columbia University Press, 1972, 10.
+⁵⁰ Charles Liebman, “Religion and the Chaos of Modernity,” in Jacob Neusner (ed.), Take Judaism, for Example, University of Chicago Press, 1983, 157.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 31
@@ -772,10 +772,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/31](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/31)
 
 
-In short, the model Hirsch projected for the co-existence of Orthodoxy and modernity involved the recognition, tacit or explicit, of limits in both directions. On the one hand, there was to be no genuine encounter on equal terms. The faithful Jew had to accept as Divinely given certain truths and standards such that, if secular culture postulated alternatives, secularity had to be criticised and rejected. Judaism was to be expounded in the language of humanism – this was the great project of Hirsch’s Bible commentary and his analysis of the commands in the *Nineteen Letters* and *Horeb*⁵¹, translated by Dayan Dr. I. Grunfeld, London: Soncino, 1972. – but it was not to be judged by humanist premisses. The communication was strictly one- directional.
+In short, the model Hirsch projected for the co-existence of Orthodoxy and modernity involved the recognition, tacit or explicit, of limits in both directions. On the one hand, there was to be no genuine encounter on equal terms. The faithful Jew had to accept as Divinely given certain truths and standards such that, if secular culture postulated alternatives, secularity had to be criticised and rejected. Judaism was to be expounded in the language of humanism – this was the great project of Hirsch’s Bible commentary and his analysis of the commands in the *Nineteen Letters* and *Horeb*⁵¹ – but it was not to be judged by humanist premisses. The communication was strictly one- directional.
 
 footnotes:
-⁵¹ Samson Raphael Hirsch, Horeb: A Philosophy of Jewish Laws and Observances
+⁵¹ Samson Raphael Hirsch, Horeb: A Philosophy of Jewish Laws and Observances, translated by Dayan Dr. I. Grunfeld, London: Soncino, 1972.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 32
@@ -783,11 +783,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/32](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%201%3B%20Samson%20Raphael%20Hirsch%3B%20Conditional%20Coexistence/r/32)
 
 
-On the other hand, Judaism itself was to be confined to “religious” rather than “national” motifs. There is no incipient political Zionism in Hirsch’s writings – a fact that was to become more prominent in subsequent generations of Hirsch’s followers⁵² – nor is there a recognition that emancipation had enforced a contraction of Judaism’s traditional domain. It was Hirsch’s particular genius to see that such a “religionised” Judaism need concede nothing to the substantive demands of Reform. Orthodoxy might need to change its clothes, its outer forms, but not its halakhic standards nor its code of beliefs. Orthodoxy could survive the “ordeal of civility”⁵³, New York: Basic Books, 1974. See also George L. Mosse, “Jewish Emancipation: Between *Bildung* and Respectability,” in Jehuda Reinharz and Walter Schatzberg (eds.), *The Jewish Response to German Culture*, University Press of New England, 1985, 1–16. without compromising its inner essence. This, in retrospect, was no small achievement.
+On the other hand, Judaism itself was to be confined to “religious” rather than “national” motifs. There is no incipient political Zionism in Hirsch’s writings – a fact that was to become more prominent in subsequent generations of Hirsch’s followers⁵² – nor is there a recognition that emancipation had enforced a contraction of Judaism’s traditional domain. It was Hirsch’s particular genius to see that such a “religionised” Judaism need concede nothing to the substantive demands of Reform. Orthodoxy might need to change its clothes, its outer forms, but not its halakhic standards nor its code of beliefs. Orthodoxy could survive the “ordeal of civility”⁵³ without compromising its inner essence. This, in retrospect, was no small achievement.
 
 footnotes:
 ⁵² Hirsch’s son-in-law and successor, Solomon Breuer (1850–1926), was a prominent member of the non-Zionist Agudat Yisrael. Solomon’s son Isaac Breuer (1883–1946) became a leading theoretician of the movement, strongly opposed to Zionism as an attempt to impose collective secularisation on the Jewish people.
-⁵³ The phrase is that of John Murray Cuddihy, The Ordeal of Civility: Freud, Marx, Levi-Strauss and the Jewish Struggle with Modernity
+⁵³ The phrase is that of John Murray Cuddihy, The Ordeal of Civility: Freud, Marx, Levi-Strauss and the Jewish Struggle with Modernity, New York: Basic Books, 1974. See also George L. Mosse, “Jewish Emancipation: Between Bildung and Respectability,” in Jehuda Reinharz and Walter Schatzberg (eds.), The Jewish Response to German Culture, University Press of New England, 1985, 1–16.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 1; Samson Raphael Hirsch; Conditional Coexistence 33
@@ -814,10 +814,10 @@ But the very tensions and limitations of this meeting with modernity suggested t
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/2](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/2)
 
 
-The contraction of Judaism to a “religious” domain ran counter to one fundamental thrust of Jewish law. Maimonides articulated what was clearly an assumption embedded in the halakhic system when he spoke of Jewish law in terms of the creation of a socio-political order. The function of the Law is the ordering of a community. Torah differs in this respect from secular legal systems only in its concern to inculcate in its adherents correct religious opinions. It shares with secular legislation the shaping of a polity and the abolition of injustice and oppression.¹, II: 40; see Gerald Blidstein, *Political Concepts in Maimonidean Halakhah* [Hebrew], Bar Ilan University Press, 1983, 40, 93–96. Jewish civil law is thus an essential part of Torah. Torah belongs to the public domain.
+The contraction of Judaism to a “religious” domain ran counter to one fundamental thrust of Jewish law. Maimonides articulated what was clearly an assumption embedded in the halakhic system when he spoke of Jewish law in terms of the creation of a socio-political order. The function of the Law is the ordering of a community. Torah differs in this respect from secular legal systems only in its concern to inculcate in its adherents correct religious opinions. It shares with secular legislation the shaping of a polity and the abolition of injustice and oppression.¹ Jewish civil law is thus an essential part of Torah. Torah belongs to the public domain.
 
 footnotes:
-¹ Maimonides, Guide for the Perplexed
+¹ Maimonides, Guide for the Perplexed, II: 40; see Gerald Blidstein, Political Concepts in Maimonidean Halakhah [Hebrew], Bar Ilan University Press, 1983, 40, 93–96.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 3
@@ -825,10 +825,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/3](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/3)
 
 
-The longing for a return to Jewish sovereignty in the land of Israel had been a constant theme of medieval Jewish sentiment, reiterated daily in its liturgy, written into its self-definition as a people in *galut* (exile, both physical and spiritual). It had flared into passion in the writings of the poet-philosopher Judah Halevi and the halakhist-exegete Nachmanides.², New York: Schocken, 1947, and the essays by Shalom Rosenberg, Moshe Idel, Marc Saperstein and Michael Singer in Lawrence A. Hoffman (ed.), *The Land of Israel: Jewish Perspectives*, University of Notre Dame Press, 1986. Emancipation posed two quite distinct, if interrelated, challenges to this longing.
+The longing for a return to Jewish sovereignty in the land of Israel had been a constant theme of medieval Jewish sentiment, reiterated daily in its liturgy, written into its self-definition as a people in *galut* (exile, both physical and spiritual). It had flared into passion in the writings of the poet-philosopher Judah Halevi and the halakhist-exegete Nachmanides.² Emancipation posed two quite distinct, if interrelated, challenges to this longing.
 
 footnotes:
-² For extensive treatments of the place of Zion in medieval Jewish thought, see Yitzhak Baer, Galut
+² For extensive treatments of the place of Zion in medieval Jewish thought, see Yitzhak Baer, Galut, New York: Schocken, 1947, and the essays by Shalom Rosenberg, Moshe Idel, Marc Saperstein and Michael Singer in Lawrence A. Hoffman (ed.), The Land of Israel: Jewish Perspectives, University of Notre Dame Press, 1986.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 4
@@ -836,10 +836,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/4](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/4)
 
 
-The first was the need to establish the Jew as a loyal citizen of his country, a patriot who had no secret desire to leave and build a nation somewhere else. This led to the early Reformers’ decision to exclude from their prayers all traditional expressions of the hope for a return to Zion. The American Reform declaration, in 1885, was typical in this respect: “We consider ourselves no longer a nation, but a religious community, and therefore expect neither a return to Palestine…nor the restoration of any of the laws concerning the Jewish state.”³, Jerusalem: Keter, 1972, 14:26.
+The first was the need to establish the Jew as a loyal citizen of his country, a patriot who had no secret desire to leave and build a nation somewhere else. This led to the early Reformers’ decision to exclude from their prayers all traditional expressions of the hope for a return to Zion. The American Reform declaration, in 1885, was typical in this respect: “We consider ourselves no longer a nation, but a religious community, and therefore expect neither a return to Palestine…nor the restoration of any of the laws concerning the Jewish state.”³
 
 footnotes:
-³ Pittsburgh Platform, 1885. See Encyclopaedia Judaica
+³ Pittsburgh Platform, 1885. See Encyclopaedia Judaica, Jerusalem: Keter, 1972, 14:26.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 5
@@ -847,11 +847,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/5](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/5)
 
 
-The second was, as we have noted, the impoverishment of Jewish life itself, with the abandonment of *kehillah* self-government that had marked diaspora existence since talmudic times.⁴, New York, 1924. For a global history of Jewish patterns of self-government, see Daniel J. Elazar and Stuart A. Cohen, *The Jewish Polity: Jewish Political Organization from Biblical Times to the Present*, Indiana University Press, 1985. Specifically Jewish experience was now confined to a small and well-defended compartment of identity, culture and social interaction. Hirsch believed that on such a slender base a viable Jewish educational and congregational nexus could be constructed. But as Charles Liebman notes, the contraction ran counter to one of the basic premisses of premodern spirituality. “Traditional Judaism constituted a total way of life. Whereas it recognized distinctions between sacred and secular, holy and profane, it aspired to encompass under the rubric of its norms all activity in which a Jew was engaged Nothing is foreign, irrelevant, or immaterial to Judaism.”⁵, University of Chicago Press 1983, 156.
+The second was, as we have noted, the impoverishment of Jewish life itself, with the abandonment of *kehillah* self-government that had marked diaspora existence since talmudic times.⁴ Specifically Jewish experience was now confined to a small and well-defended compartment of identity, culture and social interaction. Hirsch believed that on such a slender base a viable Jewish educational and congregational nexus could be constructed. But as Charles Liebman notes, the contraction ran counter to one of the basic premisses of premodern spirituality. “Traditional Judaism constituted a total way of life. Whereas it recognized distinctions between sacred and secular, holy and profane, it aspired to encompass under the rubric of its norms all activity in which a Jew was engaged Nothing is foreign, irrelevant, or immaterial to Judaism.”⁵
 
 footnotes:
-⁴ See L. Finkelstein, Jewish Self-Government in the Middle Ages
-⁵ Charles Liebman, “Religion and the Chaos of Modernity,” in Jacob Neusner (ed.), Take Judaism, for Example
+⁴ See L. Finkelstein, Jewish Self-Government in the Middle Ages, New York, 1924. For a global history of Jewish patterns of self-government, see Daniel J. Elazar and Stuart A. Cohen, The Jewish Polity: Jewish Political Organization from Biblical Times to the Present, Indiana University Press, 1985.
+⁵ Charles Liebman, “Religion and the Chaos of Modernity,” in Jacob Neusner (ed.), Take Judaism, for Example, University of Chicago Press 1983, 156.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 6
@@ -859,10 +859,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/6](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/6)
 
 
-That Hirsch’s ideal *Mensch-Jissroel* could translate modern culture into Jewish terms of reference could not conceal the fact that the culture itself had a dynamic wholly independent of Judaism. Nor could the neo-Orthodox deny what was palpably the case: that the majority of Jews preferred a less demanding synthesis of identities. Hirsch himself recognised the predominance of non-Orthodox voices in the communal structures of his day, and fought fiercely and successfully to lead his Frankfurt congregation to secession from the global Jewish organisation.⁶, Westport: Greenwood Press, 1985. Neo-Orthodoxy was a minority of a minority, never consciously a programme for a collective Jewish renewal.
+That Hirsch’s ideal *Mensch-Jissroel* could translate modern culture into Jewish terms of reference could not conceal the fact that the culture itself had a dynamic wholly independent of Judaism. Nor could the neo-Orthodox deny what was palpably the case: that the majority of Jews preferred a less demanding synthesis of identities. Hirsch himself recognised the predominance of non-Orthodox voices in the communal structures of his day, and fought fiercely and successfully to lead his Frankfurt congregation to secession from the global Jewish organisation.⁶ Neo-Orthodoxy was a minority of a minority, never consciously a programme for a collective Jewish renewal.
 
 footnotes:
-⁶ See Robert Liberles, Religious Conflict in Social Context: The Resurgence of Orthodox Judaism in Frankfurt am Main, 1838–1877
+⁶ See Robert Liberles, Religious Conflict in Social Context: The Resurgence of Orthodox Judaism in Frankfurt am Main, 1838–1877, Westport: Greenwood Press, 1985.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 7
@@ -879,11 +879,11 @@ The mid-nineteenth century thus provided the context for an alternative resoluti
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/8](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/8)
 
 
-The first stirrings came from two rabbis retrospectively identified as forerunners of Zionism,⁷, Jewish Publication Society, 1986, 104–115. Yehudah Alkalai (1798–1878) and Zvi Hirsch Kalischer (1795–1874). Alkalai, who spent his boyhood in Jerusalem, was a mystic who was energised into proposing Jewish resettlement of the land by the spectre of renascent antisemitism in, and the international Jewish response to, the Damascus Affair of 1840.⁸, New York: Atheneum, 1981, 103–107. Citing traditional texts, he argued that messianic redemption – though it would be secured by Divine intervention – had to be prepared for by human endeavour and natural means: by a slow process of migration, the revival of Hebrew, and the establishment of a collective Jewish polity, an “assembly of elders.” This would restore unity to a people whose current divisions were “an obstacle to the Redemption.”⁹
+The first stirrings came from two rabbis retrospectively identified as forerunners of Zionism,⁷ Yehudah Alkalai (1798–1878) and Zvi Hirsch Kalischer (1795–1874). Alkalai, who spent his boyhood in Jerusalem, was a mystic who was energised into proposing Jewish resettlement of the land by the spectre of renascent antisemitism in, and the international Jewish response to, the Damascus Affair of 1840.⁸ Citing traditional texts, he argued that messianic redemption – though it would be secured by Divine intervention – had to be prepared for by human endeavour and natural means: by a slow process of migration, the revival of Hebrew, and the establishment of a collective Jewish polity, an “assembly of elders.” This would restore unity to a people whose current divisions were “an obstacle to the Redemption.”⁹
 
 footnotes:
-⁷ See Jacob Katz, Jewish Emancipation and Self-Emancipation
-⁸ Katz, 93–94; Arthur Hertzberg, The Zionist Idea
+⁷ See Jacob Katz, Jewish Emancipation and Self-Emancipation, Jewish Publication Society, 1986, 104–115.
+⁸ Katz, 93–94; Arthur Hertzberg, The Zionist Idea, New York: Atheneum, 1981, 103–107.
 ⁹ Hertzberg, 105–107.
 
 
@@ -903,12 +903,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/10](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/10)
 
 
-There is no doubt that these Orthodox figures, together with their socialist contemporary, Moses Hess (1812–1875), were influenced by the rise of European nationalism.¹¹ To some extent too they were prompted by the first signs of an incipient, ineradicable antisemitism,¹², 94–95, see also 141–152). Certainly it did not play the part it was later to do – under the impact of the Russian pogroms of 1881 and the Dreyfus affair of 1895 – in the thought of Leo Pinsker and Theodor Herzl. suggesting that the liberalisation of the modern world was not as benign as had been thought. But all three were moved by the prospect of a revival of the integrated world of tradition through such instrumentalities as the Hebrew language, agricultural labour, and the revival of national consciousness, none more so than Hess. The one-time colleague of Karl Marx and passionate admirer of Spinoza delivered, in *Rome and Jerusalem* (1862), the most incisive critique of Western Jewish assimilationism and of the spiritualising tendencies of Reform, which, he declared, had “sucked the last marrow out of Judaism and…allowed nothing to remain of this sublime phenomenon of history but the shadow of a skeleton.”¹³, translated by Maurice J. Bloom, New York: Philosophical Library, 1958, 49–50.
+There is no doubt that these Orthodox figures, together with their socialist contemporary, Moses Hess (1812–1875), were influenced by the rise of European nationalism.¹¹ To some extent too they were prompted by the first signs of an incipient, ineradicable antisemitism,¹² suggesting that the liberalisation of the modern world was not as benign as had been thought. But all three were moved by the prospect of a revival of the integrated world of tradition through such instrumentalities as the Hebrew language, agricultural labour, and the revival of national consciousness, none more so than Hess. The one-time colleague of Karl Marx and passionate admirer of Spinoza delivered, in *Rome and Jerusalem* (1862), the most incisive critique of Western Jewish assimilationism and of the spiritualising tendencies of Reform, which, he declared, had “sucked the last marrow out of Judaism and…allowed nothing to remain of this sublime phenomenon of history but the shadow of a skeleton.”¹³
 
 footnotes:
 ¹¹ All three cite the contemporary parallels. See Katz, 95–96.
-¹² This is particularly marked in Hess’s work. Katz denies that ­antisemitism played a major role in the thinking of these precursors (Jewish Emancipation and Self-Emancipation
-¹³ Moses Hess, Rome and Jerusalem
+¹² This is particularly marked in Hess’s work. Katz denies that ­antisemitism played a major role in the thinking of these precursors (Jewish Emancipation and Self-Emancipation, 94–95, see also 141–152). Certainly it did not play the part it was later to do – under the impact of the Russian pogroms of 1881 and the Dreyfus affair of 1895 – in the thought of Leo Pinsker and Theodor Herzl.
+¹³ Moses Hess, Rome and Jerusalem, translated by Maurice J. Bloom, New York: Philosophical Library, 1958, 49–50.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 11
@@ -938,12 +938,12 @@ The themes articulated by Hess receive their fullest expression from within the 
 
 
 **RAV KOOK: THE INTELLECTUAL BACKGROUND**
-Rav Kook¹⁷, New York: Bloch, 1946, and Isidore Epstein, *Abraham Yizhak Hacohen Kook: His Life and Works*, London: Bachad, 1951. On his thought, see Zvi Yaron, *Mishnato shel ha-Rav Kook,* Jerusalem: World Zionist Organisation, 1974; Samuel H. Bergman, *Faith and Reason,* translated by Alfred Jospe, Washington: B’nai Brith, 1961, 121–141; Natan Rotenstreich, *Jewish Philosophy in Modern Times*, Holt, Reinhart and Winston, 1968, 219–238. Some of the writings of Rav Kook are available in English translation. See *Abraham Isaac Kook: The Lights of Penitence*, *The Moral Principles*, *Lights of Holiness*, *Essays*, *Letters and Poems*, translated by Ben Zion Bokser, London: SPCK, 1979; Alter B. Z. Metzger, *Rabbi Kook’s Philosophy of Repentance* [a translation of *Orot ha-Teshuvah*], New York: Yeshivah University Press, 1968. Parts of *Chazon haGeulah* are translated in Leonard B. Gewirtz, *Jewish Spirituality, Hope and Redemption*, Ktav, 1986. was born on the margins of modernity, in the small town of Grieve in Latvia. This was still part of the as yet unshaken hinterland of Eastern European Jewish life celebrated by A. J. Heschel in his prose-poem *The Earth is the Lord’s*.¹⁸, Meridian Books, 1963. See also Mark Zborowski and Elizabeth Herzog, *Life is With People: The Culture of the Shtetl*, New York: Schocken, 1962. Early recognised as a talmudic prodigy and an unusually rarified religious personality, he received a conventional rabbinic education, which eventually took him to the great yeshivah in Volozhyn, then presided over by Naftali Zvi Yehudah Berlin (*Netziv*, 1817–1893). Berlin was something of a paradox.¹⁹ 2:2 (May 1982), 173. On the one hand he maintained a fierce resistance to secularisation, so much so that he eventually closed the yeshivah in 1892 rather than comply with the request of the Russian government that it introduce instruction in the Russian language. On the other, the yeshivah over which he presided was a cosmopolitan intellectual centre, attracting such figures as the poet Chaim Nachman Bialik (1873–1934) and the writer Micha Berdyczewski (1865–1921).
+Rav Kook¹⁷ was born on the margins of modernity, in the small town of Grieve in Latvia. This was still part of the as yet unshaken hinterland of Eastern European Jewish life celebrated by A. J. Heschel in his prose-poem *The Earth is the Lord’s*.¹⁸ Early recognised as a talmudic prodigy and an unusually rarified religious personality, he received a conventional rabbinic education, which eventually took him to the great yeshivah in Volozhyn, then presided over by Naftali Zvi Yehudah Berlin (*Netziv*, 1817–1893). Berlin was something of a paradox.¹⁹ On the one hand he maintained a fierce resistance to secularisation, so much so that he eventually closed the yeshivah in 1892 rather than comply with the request of the Russian government that it introduce instruction in the Russian language. On the other, the yeshivah over which he presided was a cosmopolitan intellectual centre, attracting such figures as the poet Chaim Nachman Bialik (1873–1934) and the writer Micha Berdyczewski (1865–1921).
 
 footnotes:
-¹⁷ On the life of Rav Kook, see Jacob B. Agus, Banner of Jerusalem
-¹⁸ Abraham Joshua Heschel, The Earth is the Lord’s
-¹⁹ Samuel Heilman calls Berlin a “passive tolerator”: Samuel C. Heilman, “The Many Faces of Orthodoxy, Part II,” Modern Judaism
+¹⁷ On the life of Rav Kook, see Jacob B. Agus, Banner of Jerusalem, New York: Bloch, 1946, and Isidore Epstein, Abraham Yizhak Hacohen Kook: His Life and Works, London: Bachad, 1951. On his thought, see Zvi Yaron, Mishnato shel ha-Rav Kook, Jerusalem: World Zionist Organisation, 1974; Samuel H. Bergman, Faith and Reason, translated by Alfred Jospe, Washington: B’nai Brith, 1961, 121–141; Natan Rotenstreich, Jewish Philosophy in Modern Times, Holt, Reinhart and Winston, 1968, 219–238. Some of the writings of Rav Kook are available in English translation. See Abraham Isaac Kook: The Lights of Penitence, The Moral Principles, Lights of Holiness, Essays, Letters and Poems, translated by Ben Zion Bokser, London: SPCK, 1979; Alter B. Z. Metzger, Rabbi Kook’s Philosophy of Repentance [a translation of Orot ha-Teshuvah], New York: Yeshivah University Press, 1968. Parts of Chazon haGeulah are translated in Leonard B. Gewirtz, Jewish Spirituality, Hope and Redemption, Ktav, 1986.
+¹⁸ Abraham Joshua Heschel, The Earth is the Lord’s, Meridian Books, 1963. See also Mark Zborowski and Elizabeth Herzog, Life is With People: The Culture of the Shtetl, New York: Schocken, 1962.
+¹⁹ Samuel Heilman calls Berlin a “passive tolerator”: Samuel C. Heilman, “The Many Faces of Orthodoxy, Part II,” Modern Judaism 2:2 (May 1982), 173.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 14
@@ -951,10 +951,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/14](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/14)
 
 
-The dynamic of modernity took a different form in Eastern European Jewry than it had done in Germany. Ethnic, cultural, political and nationalist themes were prominent. Assimilation and religious reform did not present the direct threat that would have forced Orthodoxy into sharp philosophical self-definition. Berlin himself strongly opposed secessionist policies such as had been adopted by Hirsch in Germany and the followers of Moses Sofer in Hungary. Dividing the Jewish people into contending factions, he said, was “as painful as a dagger in the body of the nation.”²⁰ 1:42. He was sympathetic to the pre-Herzlian Chibbat Zion movement, and was one of its earliest members. The experience of Volozhyn and Rabbi Berlin was formative for Kook, and it provided him with a series of integrative themes that he was to make his own: unity, peoplehood, culture and Zion.
+The dynamic of modernity took a different form in Eastern European Jewry than it had done in Germany. Ethnic, cultural, political and nationalist themes were prominent. Assimilation and religious reform did not present the direct threat that would have forced Orthodoxy into sharp philosophical self-definition. Berlin himself strongly opposed secessionist policies such as had been adopted by Hirsch in Germany and the followers of Moses Sofer in Hungary. Dividing the Jewish people into contending factions, he said, was “as painful as a dagger in the body of the nation.”²⁰ He was sympathetic to the pre-Herzlian Chibbat Zion movement, and was one of its earliest members. The experience of Volozhyn and Rabbi Berlin was formative for Kook, and it provided him with a series of integrative themes that he was to make his own: unity, peoplehood, culture and Zion.
 
 footnotes:
-²⁰ Responsa Meshiv Davar,
+²⁰ Responsa Meshiv Davar, 1:42.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 15
@@ -970,10 +970,10 @@ After serving as a rabbi in the Lithuanian towns of Zoimel and Boisk, he left Eu
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/16](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/16)
 
 
-Kook’s thought is a kind of antithesis of that of Hirsch. The two men differed in education, background and temperament. Unlike Hirsch, who had received a dual education and knew Western culture from within, Rav Kook’s intellectual upbringing was wholly bounded by tradition. He took an avid interest in the secular philosophies of his day, but his encounter with them took place at one remove, via their Hebrew-language interpreters and the literature of the Jewish enlightenment.²¹ 30 (Spring 1986), 107–117; *Ha-Yahadut veha-Tarbut Chilonit,* Kibbutz Hameuchad, 1981, 114–115.
+Kook’s thought is a kind of antithesis of that of Hirsch. The two men differed in education, background and temperament. Unlike Hirsch, who had received a dual education and knew Western culture from within, Rav Kook’s intellectual upbringing was wholly bounded by tradition. He took an avid interest in the secular philosophies of his day, but his encounter with them took place at one remove, via their Hebrew-language interpreters and the literature of the Jewish enlightenment.²¹
 
 footnotes:
-²¹ See Eliezer Schweid, “Two Neo-Orthodox Responses to Secularization, Part II,” Immanuel
+²¹ See Eliezer Schweid, “Two Neo-Orthodox Responses to Secularization, Part II,” Immanuel 30 (Spring 1986), 107–117; Ha-Yahadut veha-Tarbut Chilonit, Kibbutz Hameuchad, 1981, 114–115.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 17
@@ -981,13 +981,13 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/17](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/17)
 
 
-Temperamentally, Kook was a mystic, subject to sudden moods of illumination which he strove vainly to capture in language.²² He drew on the classic schemes of Jewish mysticism, and was particularly influenced by Lurianic Kabbalah and the thought of R. Judah Loew of Prague (*Maharal*, c. 1525–1609). But the constructions he wove, out of densely textured quotations from the entire range of traditional Jewish literature of which he had a prodigious command, are wholly original. His biographer calls him “virtually the first literary mystic of Orthodox Judaism since post-biblical days.”²³, Preface. His thoughts are unsystematic, held together by a unity of mood and theme rather than by analytic exploration, and were originally committed to notebooks in the form of extended aphorisms or meditations. Much of his writing was only edited and published after his death. He was also a halakhist of the first rank, best known for his legitimation of a device to exempt Jewish agriculture from restrictions of the sabbatical year,²⁴ His underlying motives are highly instructive. “In the matter of *shemittah* we must know that we are duty-bound to endeavour with all our power to so bring it about that eventually the sabbath of the land will be gradually established in all its sanctity on the holy land.… But how to achieve this holy objective, and with what means, requires careful study.… I believe that we need to approach our goal little by little.” *Iggrot ha-Rayah*, Jerusalem: Mossad Harav Kook, 1962, vol. I, 330. and the author of several volumes of rabbinical responsa.²⁵, Jerusalem: Mossad ha-Rav Kook, 1966; *Da’at Kohen*, Jerusalem: Mossad ha-Rav Kook, 1969.
+Temperamentally, Kook was a mystic, subject to sudden moods of illumination which he strove vainly to capture in language.²² He drew on the classic schemes of Jewish mysticism, and was particularly influenced by Lurianic Kabbalah and the thought of R. Judah Loew of Prague (*Maharal*, c. 1525–1609). But the constructions he wove, out of densely textured quotations from the entire range of traditional Jewish literature of which he had a prodigious command, are wholly original. His biographer calls him “virtually the first literary mystic of Orthodox Judaism since post-biblical days.”²³ His thoughts are unsystematic, held together by a unity of mood and theme rather than by analytic exploration, and were originally committed to notebooks in the form of extended aphorisms or meditations. Much of his writing was only edited and published after his death. He was also a halakhist of the first rank, best known for his legitimation of a device to exempt Jewish agriculture from restrictions of the sabbatical year,²⁴ and the author of several volumes of rabbinical responsa.²⁵
 
 footnotes:
 ²² Kook frequently refers to this in his writings. For example: “Who impedes me,/Why can’t I disclose in writing all my thoughts,/The most hidden musings of my soul?/Who prevents me,/Who has imprisoned my thought in its shell,/And does not allow it to emerge into the world?,” Bokser, 385.
-²³ Agus, Banner of Jerusalem
-²⁴ The argument is contained in his work Shabbat ha-Aretz.
-²⁵ Mishpat Kohen
+²³ Agus, Banner of Jerusalem, Preface.
+²⁴ The argument is contained in his work Shabbat ha-Aretz. His underlying motives are highly instructive. “In the matter of shemittah we must know that we are duty-bound to endeavour with all our power to so bring it about that eventually the sabbath of the land will be gradually established in all its sanctity on the holy land.… But how to achieve this holy objective, and with what means, requires careful study.… I believe that we need to approach our goal little by little.” Iggrot ha-Rayah, Jerusalem: Mossad Harav Kook, 1962, vol. I, 330.
+²⁵ Mishpat Kohen, Jerusalem: Mossad ha-Rav Kook, 1966; Da’at Kohen, Jerusalem: Mossad ha-Rav Kook, 1969.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 18
@@ -996,12 +996,12 @@ footnotes:
 
 
 **EXILE AND DISHARMONY**
-Kook was conscious of living in revolutionary times. “Our generation,” he wrote, “is extraordinary, a generation full of amazement, for which it would be hard to find a precedent in our entire history. It is comprised of opposites; light and darkness are intermingled.”²⁶, Jerusalem: Mossad ha-Rav Kook, 1967, 108. Referring to the rabbinic statement about the messianic age, that “The Son of David will come only in a generation that is altogether righteous or altogether wicked,”²⁷ 98a. Kook avers that the present generation is “both altogether wicked and altogether righteous.”²⁸, 108.
+Kook was conscious of living in revolutionary times. “Our generation,” he wrote, “is extraordinary, a generation full of amazement, for which it would be hard to find a precedent in our entire history. It is comprised of opposites; light and darkness are intermingled.”²⁶ Referring to the rabbinic statement about the messianic age, that “The Son of David will come only in a generation that is altogether righteous or altogether wicked,”²⁷ Kook avers that the present generation is “both altogether wicked and altogether righteous.”²⁸
 
 footnotes:
-²⁶ Eder ha-Yakar
-²⁷ Sanhedrin
-²⁸ Eder ha-Yakar
+²⁶ Eder ha-Yakar, Jerusalem: Mossad ha-Rav Kook, 1967, 108.
+²⁷ Sanhedrin 98a.
+²⁸ Eder ha-Yakar, 108.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 19
@@ -1017,11 +1017,11 @@ The paradox resolves itself in his thought in terms of the dual character of eve
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/20](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/20)
 
 
-These concepts permeate the whole of life. The individual Jew strives – though he may not know it – for harmony with himself, his people, his Torah and his land. The longing for one is a longing for the other. Wishing to be at one with oneself is wishing to be at one with Torah which is itself a wish to be united with the Jewish people and its holy land. Zionism is therefore central to Rav Kook’s thought in the most radical way. Nachmanides had maintained that the fulfilment of the commandments was metaphysically incomplete outside the land.²⁹ to Leviticus 18:25. Judah Loew of Prague saw exile as an unnatural dislocation.³⁰, ch. 1. But for Kook, *galut* is a systematic estrangement of the elements of Jewish life from one another, allowing for neither individual nor collective spiritual growth.
+These concepts permeate the whole of life. The individual Jew strives – though he may not know it – for harmony with himself, his people, his Torah and his land. The longing for one is a longing for the other. Wishing to be at one with oneself is wishing to be at one with Torah which is itself a wish to be united with the Jewish people and its holy land. Zionism is therefore central to Rav Kook’s thought in the most radical way. Nachmanides had maintained that the fulfilment of the commandments was metaphysically incomplete outside the land.²⁹ Judah Loew of Prague saw exile as an unnatural dislocation.³⁰ But for Kook, *galut* is a systematic estrangement of the elements of Jewish life from one another, allowing for neither individual nor collective spiritual growth.
 
 footnotes:
-²⁹ Nachmanides, Commentary
-³⁰ Netzach Yisrael
+²⁹ Nachmanides, Commentary to Leviticus 18:25.
+³⁰ Netzach Yisrael, ch. 1.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 21
@@ -1029,11 +1029,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/21](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/21)
 
 
-The disharmony can be traced back to the Babylonian exile, when for the first time a rift appeared between the religious and national spirit. Prophecy waned, and was replaced by the study of texts. Jewish nationalism, launched on an independent orbit, grew harsh and aggressive, a failing for which the second exile was a cure. In the course of the long dispersion there were periodic spiritual revivals, but “the nation itself is in a state of decadence in the diaspora.”³¹ Kook attributes a number of positive values to the period of exile, but it is clear that these are nearing their end. “Apart from the nourishment it receives from the life-giving dew of the holiness of Eretz Israel, Jewry in the Diaspora has no real foundation and lives only by the power of a vision and by the memory of our glory, i.e., by the past and the future. But there is a limit to the power of such a vision to carry the burden of life and to give direction to the career of a people – and this limit seems already to have been reached.”³², Jerusalem: Mossad ha-Rav Kook, 1975, 62. Translation from Hertzberg, *The Zionist Idea*, 429.
+The disharmony can be traced back to the Babylonian exile, when for the first time a rift appeared between the religious and national spirit. Prophecy waned, and was replaced by the study of texts. Jewish nationalism, launched on an independent orbit, grew harsh and aggressive, a failing for which the second exile was a cure. In the course of the long dispersion there were periodic spiritual revivals, but “the nation itself is in a state of decadence in the diaspora.”³¹ Kook attributes a number of positive values to the period of exile, but it is clear that these are nearing their end. “Apart from the nourishment it receives from the life-giving dew of the holiness of Eretz Israel, Jewry in the Diaspora has no real foundation and lives only by the power of a vision and by the memory of our glory, i.e., by the past and the future. But there is a limit to the power of such a vision to carry the burden of life and to give direction to the career of a people – and this limit seems already to have been reached.”³²
 
 footnotes:
 ³¹ “The Road to Renewal” in Bokser, 301.
-³² Orot
+³² Orot, Jerusalem: Mossad ha-Rav Kook, 1975, 62. Translation from Hertzberg, The Zionist Idea, 429.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 22
@@ -1041,13 +1041,13 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/22](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/22)
 
 
-Hence the extraordinary evaluation Kook gave of the various Jewish rebels against tradition, “souls of chaos” as he called them.³³,” in *Orot*, 121. Three elements comprise his judgement. First, Judaism itself had become narrowed and confined by its alienation from the “higher piety” of direct religious experience. Against this even atheism had a kind of integrity: it “arises as a pained outcry to liberate man from this narrow and alien pit…it is needed to purge away the aberrations that attached themselves to religious faith because of a deficiency in perception and in the divine service.”³⁴, 126. Translation from Bokser, 264. Second, the intellectual and moral upheavals were part of the revolutionary moment that preceded the messianic age, “The souls inspired by a destructive zeal reveal themselves especially at the end of days, before the great cataclysm that precedes the emergence of a new and more wondrous level of existence, when the old boundaries expand, just prior to the birth of a norm above the existing norms.”³⁵, 122. Translation from Bokser, 257. Above all, when rebellion took the form of secular Zionism, Kook recognised in it a genuine religious value, a desire to be joined to people and land which was part of the process of penitence:³⁶, Jerusalem, 1966, 17:2; Bokser, 126–127.
+Hence the extraordinary evaluation Kook gave of the various Jewish rebels against tradition, “souls of chaos” as he called them.³³ Three elements comprise his judgement. First, Judaism itself had become narrowed and confined by its alienation from the “higher piety” of direct religious experience. Against this even atheism had a kind of integrity: it “arises as a pained outcry to liberate man from this narrow and alien pit…it is needed to purge away the aberrations that attached themselves to religious faith because of a deficiency in perception and in the divine service.”³⁴ Second, the intellectual and moral upheavals were part of the revolutionary moment that preceded the messianic age, “The souls inspired by a destructive zeal reveal themselves especially at the end of days, before the great cataclysm that precedes the emergence of a new and more wondrous level of existence, when the old boundaries expand, just prior to the birth of a norm above the existing norms.”³⁵ Above all, when rebellion took the form of secular Zionism, Kook recognised in it a genuine religious value, a desire to be joined to people and land which was part of the process of penitence:³⁶
 
 footnotes:
-³³ “Ha-Neshaniot shel olam ha-tohu
-³⁴ Orot
-³⁵ Orot
-³⁶ “The renewal of the desire in the people as a whole to return to its land, to its essence, to its spirit and way of life – in truth, there is a light of penitence in all this.” Orot ha-Teshuvah
+³³ “Ha-Neshaniot shel olam ha-tohu,” in Orot, 121.
+³⁴ Orot, 126. Translation from Bokser, 264.
+³⁵ Orot, 122. Translation from Bokser, 257.
+³⁶ “The renewal of the desire in the people as a whole to return to its land, to its essence, to its spirit and way of life – in truth, there is a light of penitence in all this.” Orot ha-Teshuvah, Jerusalem, 1966, 17:2; Bokser, 126–127.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 23
@@ -1055,10 +1055,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/23](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/23)
 
 
-The lower soul [*nefesh*] of the sinners in Israel in the generation preceding the coming of the Messiah, of those who attach themselves in love to the things affecting the totality of Israel, the building of the land and the national revival, is more advanced than the *nefesh* of those faithful observers of Jewish law who do not evince as powerful an urge for the welfare of the nation and the building of the land. But the higher soul [*ruach*] is more advanced in the case of the pious observers of the Torah and the commandments.³⁷, Jerusalem, 1941, 72.
+The lower soul [*nefesh*] of the sinners in Israel in the generation preceding the coming of the Messiah, of those who attach themselves in love to the things affecting the totality of Israel, the building of the land and the national revival, is more advanced than the *nefesh* of those faithful observers of Jewish law who do not evince as powerful an urge for the welfare of the nation and the building of the land. But the higher soul [*ruach*] is more advanced in the case of the pious observers of the Torah and the commandments.³⁷
 
 footnotes:
-³⁷ Chazon ha-Geulah
+³⁷ Chazon ha-Geulah, Jerusalem, 1941, 72.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 24
@@ -1075,11 +1075,11 @@ This remarkable statement is intelligible only in the light of Kook’s belief t
 
 
 **UNITY AND CONFLICT**
-At the heart of Kook’s philosophy is a mystical affirmation breathtaking in its simplicity: “The Jewish outlook is the vision of the holiness of all existence.”³⁸, 164. Between the unifying vision of faith and the fragmentation of empirical reality is a tension between the individual and the universal. Each individual – object, person, nation, religion – is unique. At the same time each is part of an interlocking pattern whose “consummate harmony”³⁹, Jerusalem: Mossad ha-Rav Kook, 1963, vol. 1, 388. Kook constantly sought to expose.
+At the heart of Kook’s philosophy is a mystical affirmation breathtaking in its simplicity: “The Jewish outlook is the vision of the holiness of all existence.”³⁸ Between the unifying vision of faith and the fragmentation of empirical reality is a tension between the individual and the universal. Each individual – object, person, nation, religion – is unique. At the same time each is part of an interlocking pattern whose “consummate harmony”³⁹ Kook constantly sought to expose.
 
 footnotes:
-³⁸ Orot
-³⁹ Olat Rayah
+³⁸ Orot, 164.
+³⁹ Olat Rayah, Jerusalem: Mossad ha-Rav Kook, 1963, vol. 1, 388.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 26
@@ -1087,10 +1087,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/26](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/26)
 
 
-The tragedy of human existence is that individuals do not understand themselves in terms of their place in the totality. Instead they understand the totality as a projection of themselves. Thus they take the fragment for the whole, and come into conflict with others who take another fragment as the whole. “All the defects of the world, the material and the spiritual, they all derive from the fact that every individual sees only the one aspect of existence that pleases him, and all other aspects that are uncomprehended by him seem to deserve purging from the world. And the thought leaves its imprint in individuals and groups, on generations and epochs, that whatever is outside one’s own is destructive and disturbing. The result of this is a multiplication of conflict.”⁴⁰, vol. 1, Jerusalem: Mossad ha-Rav Kook, 1948, 120–121.
+The tragedy of human existence is that individuals do not understand themselves in terms of their place in the totality. Instead they understand the totality as a projection of themselves. Thus they take the fragment for the whole, and come into conflict with others who take another fragment as the whole. “All the defects of the world, the material and the spiritual, they all derive from the fact that every individual sees only the one aspect of existence that pleases him, and all other aspects that are uncomprehended by him seem to deserve purging from the world. And the thought leaves its imprint in individuals and groups, on generations and epochs, that whatever is outside one’s own is destructive and disturbing. The result of this is a multiplication of conflict.”⁴⁰
 
 footnotes:
-⁴⁰ Orot ha-Kodesh
+⁴⁰ Orot ha-Kodesh, vol. 1, Jerusalem: Mossad ha-Rav Kook, 1948, 120–121.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 27
@@ -1098,13 +1098,13 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/27](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/27)
 
 
-The soul of the Torah is the mystical dimension in which conflicts are reconciled and the place of each element in the total scheme is revealed. No discipline, philosophy included, can penetrate to the heart of religion, since each embraces only a part of the whole. The individual who reaches beyond conceptual schemes to the sense of unity of creation is necessarily transformed as a moral being: “In the light of the mighty idea of the unity of existence there is eliminated the problem of self-love, which some have made into the source of all sin, and others as the source of all morality. There is only the love for all things, which is in truth an enlightened, nobler form of self-love.”⁴¹, vol. 2, Jerusalem: Mossad ha-Rav Kook, 1948, 586. Ultimately this love is completely universal, expressed in the reconciliation between Judaism and its “brothers,” Christianity and Islam,⁴², vol. 1, Jerusalem: Mossad ha-Rav Kook, 1962, 142. and even in the messianic establishment of “justice for animals.”⁴³, translated by Aryeh Newman, Jerusalem: World Zionist Organization, 1980, 135–140. Kook speaks of the exalted individual who “rises toward wider horizons until he links himself with all existence, with all God’s creatures, with all worlds, and he sings his song with all of them.”⁴⁴, vol. 2, 458; translation in Bokser, 228.
+The soul of the Torah is the mystical dimension in which conflicts are reconciled and the place of each element in the total scheme is revealed. No discipline, philosophy included, can penetrate to the heart of religion, since each embraces only a part of the whole. The individual who reaches beyond conceptual schemes to the sense of unity of creation is necessarily transformed as a moral being: “In the light of the mighty idea of the unity of existence there is eliminated the problem of self-love, which some have made into the source of all sin, and others as the source of all morality. There is only the love for all things, which is in truth an enlightened, nobler form of self-love.”⁴¹ Ultimately this love is completely universal, expressed in the reconciliation between Judaism and its “brothers,” Christianity and Islam,⁴² and even in the messianic establishment of “justice for animals.”⁴³ Kook speaks of the exalted individual who “rises toward wider horizons until he links himself with all existence, with all God’s creatures, with all worlds, and he sings his song with all of them.”⁴⁴
 
 footnotes:
-⁴¹ Orot ha-Kodesh
-⁴² Iggrot ha-Rayah
-⁴³ See “Fragments of Light,” translated in Bokser, 303-323; Nechama Leibowitz, Studies in Devarim
-⁴⁴ Orot ha-Kodesh
+⁴¹ Orot ha-Kodesh, vol. 2, Jerusalem: Mossad ha-Rav Kook, 1948, 586.
+⁴² Iggrot ha-Rayah, vol. 1, Jerusalem: Mossad ha-Rav Kook, 1962, 142.
+⁴³ See “Fragments of Light,” translated in Bokser, 303-323; Nechama Leibowitz, Studies in Devarim, translated by Aryeh Newman, Jerusalem: World Zionist Organization, 1980, 135–140.
+⁴⁴ Orot ha-Kodesh, vol. 2, 458; translation in Bokser, 228.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 28
@@ -1112,11 +1112,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/28](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/28)
 
 
-Kook’s is not a static mysticism. For this harmonic vision is both a Divine reality and a human *un*reality. Evil and conflict exist. Nonetheless, they are not natural states. All reality strives toward perfection. There is a perceptible moral evolution to increasingly universal visions: “Evolution sheds light on all the ways of God. All existence evolves and ascends.… It ascends toward the heights of the absolute good.”⁴⁵, vol. 2, 555; translation in Bokser, 221. In specifically religious terms, this forms the heart of Kook’s account of *teshuvah* (penitence). Sin creates psychological dislocation and distress. The individual is conscious of acting out of harmony with the creation. Thus there is an analogy between sin and illness, between penitence and the desire for a cure. “Penitence is the healthiest feeling of a person. A healthy soul in a healthy body must necessarily bring about the great happiness afforded by penitence, and the soul experiences therein the greatest natural delight.”⁴⁶, ch. 5; translation in Bokser, 53.
+Kook’s is not a static mysticism. For this harmonic vision is both a Divine reality and a human *un*reality. Evil and conflict exist. Nonetheless, they are not natural states. All reality strives toward perfection. There is a perceptible moral evolution to increasingly universal visions: “Evolution sheds light on all the ways of God. All existence evolves and ascends.… It ascends toward the heights of the absolute good.”⁴⁵ In specifically religious terms, this forms the heart of Kook’s account of *teshuvah* (penitence). Sin creates psychological dislocation and distress. The individual is conscious of acting out of harmony with the creation. Thus there is an analogy between sin and illness, between penitence and the desire for a cure. “Penitence is the healthiest feeling of a person. A healthy soul in a healthy body must necessarily bring about the great happiness afforded by penitence, and the soul experiences therein the greatest natural delight.”⁴⁶
 
 footnotes:
-⁴⁵ Orot ha-Kodesh
-⁴⁶ Orot ha-Teshuvah
+⁴⁵ Orot ha-Kodesh, vol. 2, 555; translation in Bokser, 221.
+⁴⁶ Orot ha-Teshuvah, ch. 5; translation in Bokser, 53.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 29
@@ -1125,10 +1125,10 @@ footnotes:
 
 
 **TO SANCTIFY THE SECULAR**
-Kook was not a naive evolutionist. The conflict between tradition and modernity, between the religious and the secularists of his day, was ­profound, and might continue if some synthesis could not be found between them. Kook believed that such a synthesis was not only available, but would occur. Nonetheless, he was acutely critical of the Orthodoxy of his day for failing to embrace it. “Orthodoxy in its present battle of negativism contents itself with illusions that are destroyed by life and reality, destroying those who entertain them together with them. We cannot find comfort in the fact that the element of our people that has yielded to heresy is even more vulnerable to destruction.”⁴⁷, vol. 2, 124.
+Kook was not a naive evolutionist. The conflict between tradition and modernity, between the religious and the secularists of his day, was ­profound, and might continue if some synthesis could not be found between them. Kook believed that such a synthesis was not only available, but would occur. Nonetheless, he was acutely critical of the Orthodoxy of his day for failing to embrace it. “Orthodoxy in its present battle of negativism contents itself with illusions that are destroyed by life and reality, destroying those who entertain them together with them. We cannot find comfort in the fact that the element of our people that has yielded to heresy is even more vulnerable to destruction.”⁴⁷
 
 footnotes:
-⁴⁷ Iggrot ha-Rayah
+⁴⁷ Iggrot ha-Rayah, vol. 2, 124.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 30
@@ -1136,11 +1136,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/30](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/30)
 
 
-He described the traditionalist group of the old Yishuv as being “absorbed in its quest for inner holiness, which thrusts aside whatever bears anything new in form, which excludes from its schools and yeshivot every foreign language, even the language of the government and country, and every secular study, even that which is most urgent for practical life.”⁴⁸ He believed that rabbinical leadership had to be equipped with wider and deeper knowledge than it presently had as a result of its concentration of halakhah. “The reaching out for worldly knowledge to the extent possible is a necessity. If every student of the Torah cannot be expected to master all branches of knowledge, he can be expected to attain familiarity with the general state of culture in the world and its impact on life, so that he may discern the spirit of his generation and thus be enabled to nurture it and improve it.”⁴⁹, 128–129.
+He described the traditionalist group of the old Yishuv as being “absorbed in its quest for inner holiness, which thrusts aside whatever bears anything new in form, which excludes from its schools and yeshivot every foreign language, even the language of the government and country, and every secular study, even that which is most urgent for practical life.”⁴⁸ He believed that rabbinical leadership had to be equipped with wider and deeper knowledge than it presently had as a result of its concentration of halakhah. “The reaching out for worldly knowledge to the extent possible is a necessity. If every student of the Torah cannot be expected to master all branches of knowledge, he can be expected to attain familiarity with the general state of culture in the world and its impact on life, so that he may discern the spirit of his generation and thus be enabled to nurture it and improve it.”⁴⁹
 
 footnotes:
 ⁴⁸ Ibid., 79.
-⁴⁹ Eder ha-Yakar
+⁴⁹ Eder ha-Yakar, 128–129.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 31
@@ -1148,10 +1148,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/31](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/31)
 
 
-But precisely here we encounter a critical ambivalence in his thought. On the one hand he envisaged a new kind of yeshivah. *Merkaz ha-Rav*, the yeshivah he established in Jerusalem, would, he hoped, be a model for this innovative curriculum. He was convinced that “the Torah cannot be confined to research of practical halakhah alone.… Aggadah, exoteric and esoteric Midrash, works of research and study of Kabbalah, Mussar, philosophy, grammar, liturgy and poetry…these too are fundamentals of Torah.”⁵⁰, vol. 1, 187. The yeshivah would undertake the study of history, criticism, Jewish philosophy and poetry, establishing a new and genuine *Chokhmat Yisrael* (Science of Judaism). It would share the agenda but counteract the influence of the “Science of Judaism” propounded by the German-Jewish enlightenment, so that Jewish scholarship was no longer the exclusive preserve of “those who sought the destruction of Torah and faith.”⁵¹
+But precisely here we encounter a critical ambivalence in his thought. On the one hand he envisaged a new kind of yeshivah. *Merkaz ha-Rav*, the yeshivah he established in Jerusalem, would, he hoped, be a model for this innovative curriculum. He was convinced that “the Torah cannot be confined to research of practical halakhah alone.… Aggadah, exoteric and esoteric Midrash, works of research and study of Kabbalah, Mussar, philosophy, grammar, liturgy and poetry…these too are fundamentals of Torah.”⁵⁰ The yeshivah would undertake the study of history, criticism, Jewish philosophy and poetry, establishing a new and genuine *Chokhmat Yisrael* (Science of Judaism). It would share the agenda but counteract the influence of the “Science of Judaism” propounded by the German-Jewish enlightenment, so that Jewish scholarship was no longer the exclusive preserve of “those who sought the destruction of Torah and faith.”⁵¹
 
 footnotes:
-⁵⁰ Iggrot ha-Rayah
+⁵⁰ Iggrot ha-Rayah, vol. 1, 187.
 ⁵¹ Ibid., 148.
 
 
@@ -1160,10 +1160,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/32](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/32)
 
 
-But this model, expansive though it is, does not embrace secular studies at all. Nonetheless Kook believed in a synthesis between secular and holy far more profound and thoroughgoing than that envisaged by Hirsch. “Each body of thought has its own logic and is tied to others by a systematic relatedness.… It follows that there is no such thing as a vain or useless thought; there is nothing without its proper place; for all emanate from the same source in the divine wisdom.… As man grows in the scale of perfection, he draws from all ideas, his own and those of others, their kernel of eternity, logic and good which derives from the source of wisdom.”⁵², vol. 1, 17.
+But this model, expansive though it is, does not embrace secular studies at all. Nonetheless Kook believed in a synthesis between secular and holy far more profound and thoroughgoing than that envisaged by Hirsch. “Each body of thought has its own logic and is tied to others by a systematic relatedness.… It follows that there is no such thing as a vain or useless thought; there is nothing without its proper place; for all emanate from the same source in the divine wisdom.… As man grows in the scale of perfection, he draws from all ideas, his own and those of others, their kernel of eternity, logic and good which derives from the source of wisdom.”⁵²
 
 footnotes:
-⁵² Orot ha-Kodesh
+⁵² Orot ha-Kodesh, vol. 1, 17.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 33
@@ -1171,12 +1171,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/33](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/33)
 
 
-This suggested a radical transformation of the relationship between sacred and secular. Their relationship was one of form to substance. The sacred would be established on the secular foundations.⁵³ The secular has no independent existence, no ultimate reality. Secular disciplines describe that which is empirically available. The task of the holy is to animate each discipline by relating it to its source, and thence to the whole, thus endowing it with life and moral force.⁵⁴ Which institutional framework was to be the context of this sanctification of the secular, if not the yeshivah? Kook appears to have believed that it would occur naturally in such institutions of the renascent Jewish nation as the Hebrew University, at whose opening ceremony he delivered an address along these lines.⁵⁵, 266–273. For Kook’s approach to education see Yaron, 199–202; Eliezer Schweid, *Ha-Yahadut veha-Tarbut Chilonit*, 135–142, “*Mad’ei ha-Yahadut be-Michlol Mad’ei ha-Ruach veha-Chevrah*,” *Newsletter of the World Union of Jewish Studies*, 26 (Winter 1986), 9–20; Norman Lamm, *Faith and Doubt*, 69–81; Jonathan Sacks, “Perspectives,” *L’Eylah* 22 (Rosh Hashanah 5747) 14–20.
+This suggested a radical transformation of the relationship between sacred and secular. Their relationship was one of form to substance. The sacred would be established on the secular foundations.⁵³ The secular has no independent existence, no ultimate reality. Secular disciplines describe that which is empirically available. The task of the holy is to animate each discipline by relating it to its source, and thence to the whole, thus endowing it with life and moral force.⁵⁴ Which institutional framework was to be the context of this sanctification of the secular, if not the yeshivah? Kook appears to have believed that it would occur naturally in such institutions of the renascent Jewish nation as the Hebrew University, at whose opening ceremony he delivered an address along these lines.⁵⁵
 
 footnotes:
 ⁵³ Ibid., 145.
 ⁵⁴ Ibid., 147, 1–3.
-⁵⁵ Chazon ha-Geulah
+⁵⁵ Chazon ha-Geulah, 266–273. For Kook’s approach to education see Yaron, 199–202; Eliezer Schweid, Ha-Yahadut veha-Tarbut Chilonit, 135–142, “Mad’ei ha-Yahadut be-Michlol Mad’ei ha-Ruach veha-Chevrah,” Newsletter of the World Union of Jewish Studies, 26 (Winter 1986), 9–20; Norman Lamm, Faith and Doubt, 69–81; Jonathan Sacks, “Perspectives,” L’Eylah 22 (Rosh Hashanah 5747) 14–20.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 34
@@ -1185,12 +1185,12 @@ footnotes:
 
 
 **APPROPRIATION**
-In fact, none of these developments happened. *Mercaz ha-Rav* did not establish the envisaged broad curriculum.⁵⁶, 124. The schools founded by Rav Kook’s followers resisted the introduction of secular studies. Under parental pressure they eventually included them but forbade humanist study and the integration of the secular and religious programmes.⁵⁷ The Hebrew University, and advanced academic study in Israel generally, have shown no signs of the anticipated synthesis.⁵⁸.”
+In fact, none of these developments happened. *Mercaz ha-Rav* did not establish the envisaged broad curriculum.⁵⁶ The schools founded by Rav Kook’s followers resisted the introduction of secular studies. Under parental pressure they eventually included them but forbade humanist study and the integration of the secular and religious programmes.⁵⁷ The Hebrew University, and advanced academic study in Israel generally, have shown no signs of the anticipated synthesis.⁵⁸
 
 footnotes:
-⁵⁶ Agus, Banner of Jerusalem
+⁵⁶ Agus, Banner of Jerusalem, 124.
 ⁵⁷ Charles Liebman, “Religion and the Chaos of Modernity,” 161.
-⁵⁸ Eliezer Schweid, “Mad’ei ha-Yahadut be-Michlol Mad’ei ha-Ruach veha-Chevrah
+⁵⁸ Eliezer Schweid, “Mad’ei ha-Yahadut be-Michlol Mad’ei ha-Ruach veha-Chevrah.”
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 35
@@ -1198,10 +1198,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/35](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/35)
 
 
-To understand why is to come to the heart of the problem of Rav Kook’s relationship to modernity. It seems that Kook conceived of the religious domain as a kind of meta-discipline, unifying the elements of a diverse and warring culture by disclosing to each its proper limits and place within an overarching pattern. Thus located, they would co-exist in harmonic symbiosis. Kook was not though he seems to have been taken to be,⁵⁹, 136. tolerant towards secularity in the modern, pluralist sense of allowing it independent legitimacy and accepting it on its own self-definition. He did not seek a synthesis in which each side, the holy and the secular, would modify the other in equal measure. Nor did he seek the modest co-existence envisaged by Hirsch in which the holy accommodated carefully screened elements of secular culture, and engaged with it in joint civil projects. He sought instead the complete *absorption* of the secular into the holy, its appropriation by the higher wisdom. Kook spells this out, together with the meaning tolerance held for him, in an important passage:
+To understand why is to come to the heart of the problem of Rav Kook’s relationship to modernity. It seems that Kook conceived of the religious domain as a kind of meta-discipline, unifying the elements of a diverse and warring culture by disclosing to each its proper limits and place within an overarching pattern. Thus located, they would co-exist in harmonic symbiosis. Kook was not though he seems to have been taken to be,⁵⁹ tolerant towards secularity in the modern, pluralist sense of allowing it independent legitimacy and accepting it on its own self-definition. He did not seek a synthesis in which each side, the holy and the secular, would modify the other in equal measure. Nor did he seek the modest co-existence envisaged by Hirsch in which the holy accommodated carefully screened elements of secular culture, and engaged with it in joint civil projects. He sought instead the complete *absorption* of the secular into the holy, its appropriation by the higher wisdom. Kook spells this out, together with the meaning tolerance held for him, in an important passage:
 
 footnotes:
-⁵⁹ Eliezer Schweid, Ha-Yahadut veha-Tarbut Chilonit
+⁵⁹ Eliezer Schweid, Ha-Yahadut veha-Tarbut Chilonit, 136.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 36
@@ -1209,10 +1209,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/36](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/36)
 
 
-Every universal theory carries with it certainty to the extent of its universality, and together with its certainty, which rules out the possibility of doubt, there goes a refusal to share with others in any collaborative pluralism.… Idolatry was tolerant, while the belief in the unity of God is intolerant; being universal and not particular, certain and not beset by doubt, it is singular and not particularistic. The principle of universality is not tolerant according to the superficial conception of tolerance, but in its very intolerance is contained the essential basis of tolerance.… The basic thrust of its kind of tolerance is to find a place for every form of illumination, of life and of spiritual expression.⁶⁰, 130–131. Translation in Bokser, 272–273.
+Every universal theory carries with it certainty to the extent of its universality, and together with its certainty, which rules out the possibility of doubt, there goes a refusal to share with others in any collaborative pluralism.… Idolatry was tolerant, while the belief in the unity of God is intolerant; being universal and not particular, certain and not beset by doubt, it is singular and not particularistic. The principle of universality is not tolerant according to the superficial conception of tolerance, but in its very intolerance is contained the essential basis of tolerance.… The basic thrust of its kind of tolerance is to find a place for every form of illumination, of life and of spiritual expression.⁶⁰
 
 footnotes:
-⁶⁰ Orot
+⁶⁰ Orot, 130–131. Translation in Bokser, 272–273.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 2; Abraham Isaac Kook; The Dynamic of Sanctification 37
@@ -1228,10 +1228,10 @@ The universality of Kook’s vision is one in which each individual and school o
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/38](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%202%3B%20Abraham%20Isaac%20Kook%3B%20The%20Dynamic%20of%20Sanctification/r/38)
 
 
-Kook therefore left the dynamics of history to fill the gap at the heart of his system. Torah *would* fill the whole of Jewish culture with light, as fringes on the comers of a garment reveal the sanctity of the garment in its totality.⁶¹, Jerusalem, 1983, 6–7. The redemptive process would see a higher synthesis emerge, even if we could not as yet precisely specify the steps to be taken to bring it about. As such, his thought is utopian, a vision without a programme. This makes it no less inspiring, no less one of the great contributions of all time to the development of Jewish spirituality. But it was left to another thinker, Joseph B. Soloveitchik, to confront the irreducible tensions between tradition and modernity.
+Kook therefore left the dynamics of history to fill the gap at the heart of his system. Torah *would* fill the whole of Jewish culture with light, as fringes on the comers of a garment reveal the sanctity of the garment in its totality.⁶¹ The redemptive process would see a higher synthesis emerge, even if we could not as yet precisely specify the steps to be taken to bring it about. As such, his thought is utopian, a vision without a programme. This makes it no less inspiring, no less one of the great contributions of all time to the development of Jewish spirituality. But it was left to another thinker, Joseph B. Soloveitchik, to confront the irreducible tensions between tradition and modernity.
 
 footnotes:
-⁶¹ Arplei Tohar
+⁶¹ Arplei Tohar, Jerusalem, 1983, 6–7.
 
 
 
@@ -1258,11 +1258,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/3](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/3)
 
 
-With these words, taken from the introduction to “The Lonely Man of Faith,”¹ 7:2 (Summer 1965), 8. Soloveitchik’s other key works include “Confrontation,” *Tradition* 6:2 (Summer 1964), 5–28; “The Community,” “Majesty and Humility,” “Catharsis,” “Redemption, Prayer, Talmud Torah,” “A Tribute to the Rebbitzen of Talne,” *Tradition* 17:2 (Spring 1978), 7–83; *Be-Sod ha-Yachad veha-Yachid* (ed. P. Peli), Jerusalem: Orot, 1976; *Ish ha-Halakhah – Galui ve-Nistar*, Jerusalem: World Zionist Organisation, 1979; *Divrei Hagut ve-Haarakhah*, Jerusalem: World Zionist Organisation, 1981; *Halakhic Man* (translated by Lawrence Kaplan), Jewish Publication Society, 1983; *The Halakhic Mind*, Seth Press, 1986. Summaries or reconstructions of Soloveitchik’s public lectures include: Joseph Epstein (ed.), *Shiurei ha-Rav*, New York: Hamevaser, 1974; David Telsner (ed.), *Chamesh Derashot*, Jerusalem: Orot, 1974, translated as *Five Addresses*, Jerusalem: Tal Orot Institute, 1983; P. Peli (ed.), *Al ha-Teshuvah*, Jerusalem: World Zionist Organisation, 1974, translated as *On Repentance*, Jerusalem: Orot, 1980; Abraham R. Besdin (ed.), *Reflections of the Rav,* Jerusalem: World Zionist Organisation, 1979. 
-For studies of Soloveitchik’s thought see: Eugene Borowitz, *Choices in Modern Jewish Thought*, New York: Behrman House, 1983, 218–242; Elliot Dorff, “Halakhic Man: A Review Essay,” *Modern Judaism* 6:1 (February 1986), 91–98; David Hartman, *Joy and Responsibility*, Jerusalem: Ben-Zvi Posner, 1978, 198–231; *The Breakdown of Tradition and the Quest for Renewal*, Montreal: The Gate Press, 1980; *A Living Covenant*, New York: Free Press, 1985; Lawrence Kaplan, “The Religious Philosophy of Rabbi Joseph Soloveitchik,” *Tradition* 14:2 (Fall 1973), 43–64; “*Degamim shel ha-Adam ha-Dati ha-Idiali be-Hagut ha-Rav Yosef Dov ­Soloveitchik*,” *Mechkerei Yerushalayim be-Machshevet Yisrael*, 4:3–4 (1985), 327–339; Aharon Lichtenstein, “R. Joseph Soloveitchik” in Simon Noveck (ed.), *Great Jewish Thinkers of the Twentieth Century*, B’nai B’rith, 1963, 281–297; Pinchas Peli, “Repentant Man – A High level in Rabbi Soloveitchik’s Typology of Man,” *Tradition* 18:2 (Summer 1980), 135–159; Aviezer Ravitzky, “Rabbi J. B. Soloveitchik on Human Knowledge: Between Maimonidean and neo-Kantian Philosophy,” *Modern Judaism* 6:2 (May 1986), 157–188; Jonathan Sacks, “Alienation and Faith,” *Tradition* 13:4–14:1 (Spring-Summer 1973), 137–162; “Rabbi Joseph B. Soloveitchik: Halakhic Man*,*” *L’Eylah* 19 (Spring 5745), 36–42; David Singer and Moshe Sokol, “Joseph Soloveitchik: Lonely Man of Faith,” *Modern Judaism* 2:3 (October 1982), 227–272; Morris Sosevsky, “The Lonely Man of Faith Confronts the Ish Ha-Halakhah.” *Tradition* 16:2 (Fall 1976), 73–89; and the essays by Zvi Kaplan, Walter Wurzburger, Zvi Zohar, A. Strikowski, M. Rosenak and A. Shauli-Bick in *Sefer ha-Yovel…haRav Yosef Dov ha-Levi Soloveitchik*, Jerusalem: Mossad ha-Rav Kook/Yeshiva University, 1984, vol. 1. we find ourselves for the first time in Orthodox thought in the full pathos of the modern situation. While Hirsch energetically believed that the Orthodox Jew could participate in the secular enterprise, and Kook that tradition would eventually absorb it, Soloveitchik sensed that modern consciousness, with its rationality, pragmatism and scientific method had systematically marginalised religious sensibility. “Modernity” was not something external to the believer – non-Jewish society and culture for Hirsch, Jewish rebels against tradition for Kook – with which he might negotiate a relationship. It was something within, part of the air he breathed, the language he spoke. It had invaded his personality, and therefore it was within the personality of the believer that the battle had to be fought, or if not fought, then brought to consciousness.
+With these words, taken from the introduction to “The Lonely Man of Faith,”¹ we find ourselves for the first time in Orthodox thought in the full pathos of the modern situation. While Hirsch energetically believed that the Orthodox Jew could participate in the secular enterprise, and Kook that tradition would eventually absorb it, Soloveitchik sensed that modern consciousness, with its rationality, pragmatism and scientific method had systematically marginalised religious sensibility. “Modernity” was not something external to the believer – non-Jewish society and culture for Hirsch, Jewish rebels against tradition for Kook – with which he might negotiate a relationship. It was something within, part of the air he breathed, the language he spoke. It had invaded his personality, and therefore it was within the personality of the believer that the battle had to be fought, or if not fought, then brought to consciousness.
 
 footnotes:
-¹ Joseph B. Soloveitchik, “The Lonely Man of Faith,” Tradition
+¹ Joseph B. Soloveitchik, “The Lonely Man of Faith,” Tradition 7:2 (Summer 1965), 8. Soloveitchik’s other key works include “Confrontation,” Tradition 6:2 (Summer 1964), 5–28; “The Community,” “Majesty and Humility,” “Catharsis,” “Redemption, Prayer, Talmud Torah,” “A Tribute to the Rebbitzen of Talne,” Tradition 17:2 (Spring 1978), 7–83; Be-Sod ha-Yachad veha-Yachid (ed. P. Peli), Jerusalem: Orot, 1976; Ish ha-Halakhah – Galui ve-Nistar, Jerusalem: World Zionist Organisation, 1979; Divrei Hagut ve-Haarakhah, Jerusalem: World Zionist Organisation, 1981; Halakhic Man (translated by Lawrence Kaplan), Jewish Publication Society, 1983; The Halakhic Mind, Seth Press, 1986. Summaries or reconstructions of Soloveitchik’s public lectures include: Joseph Epstein (ed.), Shiurei ha-Rav, New York: Hamevaser, 1974; David Telsner (ed.), Chamesh Derashot, Jerusalem: Orot, 1974, translated as Five Addresses, Jerusalem: Tal Orot Institute, 1983; P. Peli (ed.), Al ha-Teshuvah, Jerusalem: World Zionist Organisation, 1974, translated as On Repentance, Jerusalem: Orot, 1980; Abraham R. Besdin (ed.), Reflections of the Rav, Jerusalem: World Zionist Organisation, 1979. For studies of Soloveitchik’s thought see: Eugene Borowitz, Choices in Modern Jewish Thought, New York: Behrman House, 1983, 218–242; Elliot Dorff, “Halakhic Man: A Review Essay,” Modern Judaism 6:1 (February 1986), 91–98; David Hartman, Joy and Responsibility, Jerusalem: Ben-Zvi Posner, 1978, 198–231; The Breakdown of Tradition and the Quest for Renewal, Montreal: The Gate Press, 1980; A Living Covenant, New York: Free Press, 1985; Lawrence Kaplan, “The Religious Philosophy of Rabbi Joseph Soloveitchik,” Tradition 14:2 (Fall 1973), 43–64; “Degamim shel ha-Adam ha-Dati ha-Idiali be-Hagut ha-Rav Yosef Dov ­Soloveitchik,” Mechkerei Yerushalayim be-Machshevet Yisrael, 4:3–4 (1985), 327–339; Aharon Lichtenstein, “R. Joseph Soloveitchik” in Simon Noveck (ed.), Great Jewish Thinkers of the Twentieth Century, B’nai B’rith, 1963, 281–297; Pinchas Peli, “Repentant Man – A High level in Rabbi Soloveitchik’s Typology of Man,” Tradition 18:2 (Summer 1980), 135–159; Aviezer Ravitzky, “Rabbi J. B. Soloveitchik on Human Knowledge: Between Maimonidean and neo-Kantian Philosophy,” Modern Judaism 6:2 (May 1986), 157–188; Jonathan Sacks, “Alienation and Faith,” Tradition 13:4–14:1 (Spring-Summer 1973), 137–162; “Rabbi Joseph B. Soloveitchik: Halakhic Man,” L’Eylah 19 (Spring 5745), 36–42; David Singer and Moshe Sokol, “Joseph Soloveitchik: Lonely Man of Faith,” Modern Judaism 2:3 (October 1982), 227–272; Morris Sosevsky, “The Lonely Man of Faith Confronts the Ish Ha-Halakhah.” Tradition 16:2 (Fall 1976), 73–89; and the essays by Zvi Kaplan, Walter Wurzburger, Zvi Zohar, A. Strikowski, M. Rosenak and A. Shauli-Bick in Sefer ha-Yovel…haRav Yosef Dov ha-Levi Soloveitchik, Jerusalem: Mossad ha-Rav Kook/Yeshiva University, 1984, vol. 1.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 3; Joseph B Soloveitchik; Conflict and Creation 4
@@ -1282,12 +1281,12 @@ footnotes:
 
 
 **BRISK AND BERLIN**
-Not by accident. To a unique degree. Soloveitchik (1903– ) is master of two worlds, those of contemporary philosophy, theology and science on the one hand, and talmudic dialectic on the other. As halakhist, he is heir to one of the greatest of Eastern European dynasties. His great-grandfather, R. Joseph Baer Soloveitchik (1820–1892), was for a while joint head of the great yeshivah of Volozhyn with Naftali Zvi Yehudah Berlin. His grandfather, R. Chaim Soloveitchik (“The Brisker,” 1853–1918),³, Jerusalem: Bet Hillel, 39–86. was a legendary figure whose analytic method revolutionised talmudic study in the East.⁴, 212–235, Soloveitchik argues that R. Chaim revolutionised the study of Talmud in the same way as did Galileo and Newton the pattern of scientific thought. His father, R. Mosheh Soloveitchik, was head of the Talmud faculty at Yeshiva University, a position in which his son succeeded him in 1941. This provenance, together with the formidable degree to which he inherited and acquired the family traits – vast erudition coupled with incisive analytical acumen – would have guaranteed him a prominence as the natural leader of American Orthodoxy, a position which he has occupied since his early days at Yeshiva University.⁵, vol. 1, 18–29.
+Not by accident. To a unique degree. Soloveitchik (1903– ) is master of two worlds, those of contemporary philosophy, theology and science on the one hand, and talmudic dialectic on the other. As halakhist, he is heir to one of the greatest of Eastern European dynasties. His great-grandfather, R. Joseph Baer Soloveitchik (1820–1892), was for a while joint head of the great yeshivah of Volozhyn with Naftali Zvi Yehudah Berlin. His grandfather, R. Chaim Soloveitchik (“The Brisker,” 1853–1918),³ was a legendary figure whose analytic method revolutionised talmudic study in the East.⁴ His father, R. Mosheh Soloveitchik, was head of the Talmud faculty at Yeshiva University, a position in which his son succeeded him in 1941. This provenance, together with the formidable degree to which he inherited and acquired the family traits – vast erudition coupled with incisive analytical acumen – would have guaranteed him a prominence as the natural leader of American Orthodoxy, a position which he has occupied since his early days at Yeshiva University.⁵
 
 footnotes:
-³ On Chaim Soloveitchik, see S. Y. Zevin, Ishim v-Shittot
-⁴ In “How is Your Beloved Better than Another?” [Hebrew], Be-Sod ha-Yachad veha-Yachid
-⁵ As honorary president of the Religious Zionists of America since 1946, and chairman of the Halakhah Commission of the Rabbinical Council of America since 1952. See Louis Bernstein, “The Rav and the Rabbinical Council of America” [Hebrew], Sefer ha-Yovel…haRav Yosef Dov ha-Levi Soloveitchik
+³ On Chaim Soloveitchik, see S. Y. Zevin, Ishim v-Shittot, Jerusalem: Bet Hillel, 39–86.
+⁴ In “How is Your Beloved Better than Another?” [Hebrew], Be-Sod ha-Yachad veha-Yachid, 212–235, Soloveitchik argues that R. Chaim revolutionised the study of Talmud in the same way as did Galileo and Newton the pattern of scientific thought.
+⁵ As honorary president of the Religious Zionists of America since 1946, and chairman of the Halakhah Commission of the Rabbinical Council of America since 1952. See Louis Bernstein, “The Rav and the Rabbinical Council of America” [Hebrew], Sefer ha-Yovel…haRav Yosef Dov ha-Levi Soloveitchik, vol. 1, 18–29.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 3; Joseph B Soloveitchik; Conflict and Creation 6
@@ -1295,12 +1294,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/6](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/6)
 
 
-That role, however, was both deepened and made more resonant by his prodigious acquaintance with secular culture, ancient and modern. Within the first few pages of his first published work, *Halakhic Man*,⁶ in *Talpiot* 1:3–4, New York, 1944. we encounter Heraclitus, Hegel, Kierkegaard, Karl Barth, Rudolf Otto, Tertullian, Eduard Spranger, Ferdinand Lasalle, Chaim Nachman Bialik, Bergson, Nietzsche, Spengler and Heidegger. In *The Halakhic Mind*,⁷, published in 1986, was originally written in 1944: author’s note at beginning of book. written at about the same time, we meet a seemingly endless intellectual pantheon: Mach, Avenarius, James, Pierce, Schiller, Vaihinger, Bradley, Bosanquet, Royce, Husserl, Santayana *et al*. The exposure to secular philosophy came relatively late, when after a traditional education Soloveitchik entered the University of Berlin at the age of twenty-two. In 1931 he completed his doctorate on Hermann Cohen’s epistemology and metaphysics, and married Tonya Lewit, who had herself completed a doctorate at the University of Jena. It was to her that he dedicated “The Lonely Man of Faith,” and her illness and death (in 1967) evoked a profound emotional crisis whose effect on his work is occasionally hinted at⁸. Much of Soloveitchik’s work is related to death – his several published *hespedim*, the lectures *On Repentance* delivered on the *yahrzeit* of his father, and so on. Elsewhere he writes this into the phenomenology of the halakhic personality: “Halakhic man is afraid of death; the dread of dissolution seizes hold of him” (*Halakhic Man*, 36). He conquers it through the distancing effect of halakhic study itself: “When halakhic man fears death, his sole weapon wherewith to fight this terrible dread is the eternal law of the Halakhah. The act of objectification triumphs over the subjective tenor of death” (ibid., 73). The process of theologising, as he practises it, is explicitly given a cathartic function by Soloveitchik: “All I want is to follow the advice given by Elihu the son of Berachal of old who said, ‘I will speak that I may find relief’; for there is a redemptive quality for an agitated mind in the spoken word and a tormented soul finds peace in confessing,” “The Lonely Man of Faith,” 6. and often sensed.
+That role, however, was both deepened and made more resonant by his prodigious acquaintance with secular culture, ancient and modern. Within the first few pages of his first published work, *Halakhic Man*,⁶ we encounter Heraclitus, Hegel, Kierkegaard, Karl Barth, Rudolf Otto, Tertullian, Eduard Spranger, Ferdinand Lasalle, Chaim Nachman Bialik, Bergson, Nietzsche, Spengler and Heidegger. In *The Halakhic Mind*,⁷ written at about the same time, we meet a seemingly endless intellectual pantheon: Mach, Avenarius, James, Pierce, Schiller, Vaihinger, Bradley, Bosanquet, Royce, Husserl, Santayana *et al*. The exposure to secular philosophy came relatively late, when after a traditional education Soloveitchik entered the University of Berlin at the age of twenty-two. In 1931 he completed his doctorate on Hermann Cohen’s epistemology and metaphysics, and married Tonya Lewit, who had herself completed a doctorate at the University of Jena. It was to her that he dedicated “The Lonely Man of Faith,” and her illness and death (in 1967) evoked a profound emotional crisis whose effect on his work is occasionally hinted at⁸ and often sensed.
 
 footnotes:
-⁶ Originally published as Ish ha-Halakhah, Galui ve-Nistar
-⁷ The Halakhic Mind
-⁸ It is referred to directly in “Majesty and Humility,” 33. The frightening example in “The Community,” 11 seems to be drawn from personal experience, despite the reference to Tolstoy’s The Death of Ivan Ilich
+⁶ Originally published as Ish ha-Halakhah, Galui ve-Nistar in Talpiot 1:3–4, New York, 1944.
+⁷ The Halakhic Mind, published in 1986, was originally written in 1944: author’s note at beginning of book.
+⁸ It is referred to directly in “Majesty and Humility,” 33. The frightening example in “The Community,” 11 seems to be drawn from personal experience, despite the reference to Tolstoy’s The Death of Ivan Ilich. Much of Soloveitchik’s work is related to death – his several published hespedim, the lectures On Repentance delivered on the yahrzeit of his father, and so on. Elsewhere he writes this into the phenomenology of the halakhic personality: “Halakhic man is afraid of death; the dread of dissolution seizes hold of him” (Halakhic Man, 36). He conquers it through the distancing effect of halakhic study itself: “When halakhic man fears death, his sole weapon wherewith to fight this terrible dread is the eternal law of the Halakhah. The act of objectification triumphs over the subjective tenor of death” (ibid., 73). The process of theologising, as he practises it, is explicitly given a cathartic function by Soloveitchik: “All I want is to follow the advice given by Elihu the son of Berachal of old who said, ‘I will speak that I may find relief’; for there is a redemptive quality for an agitated mind in the spoken word and a tormented soul finds peace in confessing,” “The Lonely Man of Faith,” 6.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 3; Joseph B Soloveitchik; Conflict and Creation 7
@@ -1308,12 +1307,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/7](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/7)
 
 
-Family relationships figure, to an uncanny degree, in his writings. *Halakhic Man* is prefaced by the quotation, “At that moment the image of his father came to him and appeared before him in the window.”⁹ 36b. The reference could not be more pointed. It is to the talmudic aggadah which describes the moment of Joseph’s temptation, left alone in the house with the wife of Potiphar. Joseph, so the passage implies, might not have resisted had not the image of his father appeared before him, saying: “Joseph, your brothers will have their names inscribed on the stones of the ephod and yours among them. Is it your wish to have your name expunged from among theirs and be called an associate of harlots?” The image of the son of the patriarchs, left alone with the strange woman of secularity,¹⁰ ed. J. Blau, 1961, vol. 3, 57. caught between the desire for knowledge and the memory of his father’s stern commanding voice,¹¹, which is the Biblical term for discipline.” “A Tribute to the Rebbitzen of Talne,” 76. is a powerful characterisation both of the conflict between tradition and modernity and of Soloveitchik’s own existential situation.
+Family relationships figure, to an uncanny degree, in his writings. *Halakhic Man* is prefaced by the quotation, “At that moment the image of his father came to him and appeared before him in the window.”⁹ The reference could not be more pointed. It is to the talmudic aggadah which describes the moment of Joseph’s temptation, left alone in the house with the wife of Potiphar. Joseph, so the passage implies, might not have resisted had not the image of his father appeared before him, saying: “Joseph, your brothers will have their names inscribed on the stones of the ephod and yours among them. Is it your wish to have your name expunged from among theirs and be called an associate of harlots?” The image of the son of the patriarchs, left alone with the strange woman of secularity,¹⁰ caught between the desire for knowledge and the memory of his father’s stern commanding voice,¹¹ is a powerful characterisation both of the conflict between tradition and modernity and of Soloveitchik’s own existential situation.
 
 footnotes:
-⁹ Sotah
-¹⁰ The metaphor of strange woman = secular philosophy is used by Maimonides in his letter to R. Jonathan ha-Cohen of Lunel: “She [the Torah] is my loving hind, the bride of my youth, whose love has ravished me since I was a young man. Many strange and foreign women have nevertheless become rival wives to her: Moabites, Edomites, Sidonites, Hittites. The Lord, may he be blessed, knows that I took these other women in the first instance only in order to serve as perfumers, cooks and bakers (I Samuel 8:13) for her [the Torah], and to show the peoples and the princes her beauty, for she is exceeding fair to behold.” Teshuvot ha-Rambam,
-¹¹ “Father’s tradition is an intellectual-moral one. That is why it is identified with mussar
+⁹ Sotah 36b.
+¹⁰ The metaphor of strange woman = secular philosophy is used by Maimonides in his letter to R. Jonathan ha-Cohen of Lunel: “She [the Torah] is my loving hind, the bride of my youth, whose love has ravished me since I was a young man. Many strange and foreign women have nevertheless become rival wives to her: Moabites, Edomites, Sidonites, Hittites. The Lord, may he be blessed, knows that I took these other women in the first instance only in order to serve as perfumers, cooks and bakers (I Samuel 8:13) for her [the Torah], and to show the peoples and the princes her beauty, for she is exceeding fair to behold.” Teshuvot ha-Rambam, ed. J. Blau, 1961, vol. 3, 57.
+¹¹ “Father’s tradition is an intellectual-moral one. That is why it is identified with mussar, which is the Biblical term for discipline.” “A Tribute to the Rebbitzen of Talne,” 76.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 3; Joseph B Soloveitchik; Conflict and Creation 8
@@ -1321,10 +1320,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/8](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/8)
 
 
-From the biographical information we possess it appears that his entry into the worlds of literature, philosophy and the university were at the prompting of his mother,¹² 2:2 (May 1982), 193. from whom he seems to have inherited a taste for literature and a romantic temperament which “looks for the image of God not in the mathematical formula or the natural relational law, but in every beam of light, in every bud and blossom, in the morning breeze and the stillness of a starlit evening.”¹³ This dichotomy between what he learned from his father (“how to comprehend, how to analyze, how to conceptualise, how to classify”) and from his mother (“that there is a flavour, a scent and warmth to *mitzvot*¹⁴) assumes massive significance in his writings once transposed to epic, archetypal forms. Over against halakhic man, one might almost say, there is aggadic woman.
+From the biographical information we possess it appears that his entry into the worlds of literature, philosophy and the university were at the prompting of his mother,¹² from whom he seems to have inherited a taste for literature and a romantic temperament which “looks for the image of God not in the mathematical formula or the natural relational law, but in every beam of light, in every bud and blossom, in the morning breeze and the stillness of a starlit evening.”¹³ This dichotomy between what he learned from his father (“how to comprehend, how to analyze, how to conceptualise, how to classify”) and from his mother (“that there is a flavour, a scent and warmth to *mitzvot*¹⁴) assumes massive significance in his writings once transposed to epic, archetypal forms. Over against halakhic man, one might almost say, there is aggadic woman.
 
 footnotes:
-¹² Lichtenstein, 283; Samuel Heilman, “The Many Faces of Orthodoxy, Part II,” Modern Judaism
+¹² Lichtenstein, 283; Samuel Heilman, “The Many Faces of Orthodoxy, Part II,” Modern Judaism 2:2 (May 1982), 193.
 ¹³ “The Lonely Man of Faith,” 17.
 ¹⁴ “A Tribute to the Rebbitzen of Talne,” 76–77.
 
@@ -1334,10 +1333,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/9](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/9)
 
 
-Again, there is a haunting description in one of his essays of a personality type, whom he calls *Ish Rosh Chodesh* (“the man of the new moon”) and who is typified by the biblical Joseph and by Soloveitchik’s own father, who hides a warm and expansive emotionalism under an exterior which is hard, cold and intellectual.” The more holy and intimate the emotion, the more it must be hidden within.”¹⁵, 312. The unspoken words which even the closest relationship cannot disclose, the paradoxical limits of communication in which “the word brings out not only what is common in two existences but the singularity and uniqueness of each existence as well,”¹⁶ these too figure heavily in his work. His most frequently used image, awesome in its starkness, is that of Adam and Eve, alone with God in the cosmos, seeking solace as husband and wife and discovering an uncommunicable residue of private experience, an ontological loneliness.
+Again, there is a haunting description in one of his essays of a personality type, whom he calls *Ish Rosh Chodesh* (“the man of the new moon”) and who is typified by the biblical Joseph and by Soloveitchik’s own father, who hides a warm and expansive emotionalism under an exterior which is hard, cold and intellectual.” The more holy and intimate the emotion, the more it must be hidden within.”¹⁵ The unspoken words which even the closest relationship cannot disclose, the paradoxical limits of communication in which “the word brings out not only what is common in two existences but the singularity and uniqueness of each existence as well,”¹⁶ these too figure heavily in his work. His most frequently used image, awesome in its starkness, is that of Adam and Eve, alone with God in the cosmos, seeking solace as husband and wife and discovering an uncommunicable residue of private experience, an ontological loneliness.
 
 footnotes:
-¹⁵ BeSod ha-Yachad veha-Yachid
+¹⁵ BeSod ha-Yachad veha-Yachid, 312.
 ¹⁶ “Confrontation,” 14.
 
 
@@ -1347,11 +1346,11 @@ footnotes:
 
 
 **FROM AUTOBIOGRAPHY TO THEOLOGY**
-These autobiographical traces in his work are not accidental but constitutive.¹⁷ 2:3 (October 1982), 227–272. Soloveitchik writes not of the world or of God but of the human experience of both. Nor does he write normatively and impersonally, prescribing, as it were, from outside. Instead he writes from within, drawing on his own personal experience and on his observation of the great figures of halakhic scholarship he knew from his father’s house. The means by which he translates this from autobiography to theology is *typology*, by constructing ideal types or pure forms of existence which are never entirely represented by real people but which nonetheless provide an organising, interpretive scheme through which we may analyse our inner world.¹⁸, note 1, 139. These types are themselves presented *phenomenologically*, as modes of experiencing. Indeed at the beginning of “The Lonely Man of Faith” Soloveitchik eschews theology in the conventional sense. What he has to say “has been derived not from philosophical dialectics, abstract speculations, or detached impersonal reflections, but from actual situations and experiences with which I have been confronted.”¹⁹
+These autobiographical traces in his work are not accidental but constitutive.¹⁷ Soloveitchik writes not of the world or of God but of the human experience of both. Nor does he write normatively and impersonally, prescribing, as it were, from outside. Instead he writes from within, drawing on his own personal experience and on his observation of the great figures of halakhic scholarship he knew from his father’s house. The means by which he translates this from autobiography to theology is *typology*, by constructing ideal types or pure forms of existence which are never entirely represented by real people but which nonetheless provide an organising, interpretive scheme through which we may analyse our inner world.¹⁸ These types are themselves presented *phenomenologically*, as modes of experiencing. Indeed at the beginning of “The Lonely Man of Faith” Soloveitchik eschews theology in the conventional sense. What he has to say “has been derived not from philosophical dialectics, abstract speculations, or detached impersonal reflections, but from actual situations and experiences with which I have been confronted.”¹⁹
 
 footnotes:
-¹⁷ These are explored in David Singer and Moshe Sokol, “Joseph Soloveitchik: Lonely Man of Faith,” Modern Judaism
-¹⁸ See Halakhic Man
+¹⁷ These are explored in David Singer and Moshe Sokol, “Joseph Soloveitchik: Lonely Man of Faith,” Modern Judaism 2:3 (October 1982), 227–272.
+¹⁸ See Halakhic Man, note 1, 139.
 ¹⁹ “The Lonely Man of Faith,” 5.
 
 
@@ -1360,11 +1359,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/11](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/11)
 
 
-The individual does not encounter these types as simple, static alternatives. Sometimes they are ordered hierarchically, so that the human-spiritual progression is from one to another.²⁰, in *Ish ha-Halakhah – Galui ve-Nistar*, Jerusalem: World Zionist Organisation, 1979, 115–236, are organised hierarchically and chart a spiritual progression. In his most famous essays, however, they are counterposed dialectically, such that the man of faith or halakhah oscillates ceaselessly between them. His first published words were: “Halakhic man reflects two opposing selves,”²¹, 3. and much of his work is shot through with the language of conflict and struggle, antithesis and anguish. At one point Soloveitchik makes clear the difference between this kind of dialectic and its more usual philosophical sense: “Judaic dialectic, unlike the Hegelian, is irreconcilable and hence interminable. Judaism accepted a dialectic, consisting only of thesis and antithesis. The third Hegelian stage, that of reconciliation, is missing. The conflict is final, almost absolute.”²² In short, there is no synthesis. The inner world of Soloveitchik could not be more distant from that of Hirsch’s ideal co-existence or Kook’s integrative harmony.
+The individual does not encounter these types as simple, static alternatives. Sometimes they are ordered hierarchically, so that the human-spiritual progression is from one to another.²⁰ In his most famous essays, however, they are counterposed dialectically, such that the man of faith or halakhah oscillates ceaselessly between them. His first published words were: “Halakhic man reflects two opposing selves,”²¹ and much of his work is shot through with the language of conflict and struggle, antithesis and anguish. At one point Soloveitchik makes clear the difference between this kind of dialectic and its more usual philosophical sense: “Judaic dialectic, unlike the Hegelian, is irreconcilable and hence interminable. Judaism accepted a dialectic, consisting only of thesis and antithesis. The third Hegelian stage, that of reconciliation, is missing. The conflict is final, almost absolute.”²² In short, there is no synthesis. The inner world of Soloveitchik could not be more distant from that of Hirsch’s ideal co-existence or Kook’s integrative harmony.
 
 footnotes:
-²⁰ “Confrontation” and the major essay Uvikashtem mi-sham
-²¹ Halakhic Man
+²⁰ “Confrontation” and the major essay Uvikashtem mi-sham, in Ish ha-Halakhah – Galui ve-Nistar, Jerusalem: World Zionist Organisation, 1979, 115–236, are organised hierarchically and chart a spiritual progression.
+²¹ Halakhic Man, 3.
 ²² “Majesty and Humility,” 25.
 
 
@@ -1384,10 +1383,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/13](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/13)
 
 
-But his most creative contribution lay not in the description of the method, but in its application, which Soloveitchik extended not only to the halakhic literature, but also to rabbinic midrash and to the biblical text. This allowed him to discover his “types” – usually in binary opposition – in the classic texts, whether drawn from biblical narrative or seemingly arcane halakhic discussions. Thus, as we shall shortly see, two apparently conflicting biblical accounts of the creation of man are transformed by this method into two conceptualities, two men, two “ideal types” and two phenomenologies, the “majestic” and the “covenantal.” With this brilliant extension of the Brisk method Soloveitchik solved the problem of relating his singular and highly contemporary existentialism to the canonical texts of Jewish tradition, and in the process created a new and powerful form of midrash, or exegetical method. Perhaps it is the case that every new form of Jewish philosophy is or involves a new method of textual interpretation.²⁴, New York: Schocken Books, 1972, 282–303; “Religious Authority and Mysticism,” *On the Kabbalah and its Symbolism*, New York: Schocken Books, 1972, 5–31; Simon Rawidowicz, “On Interpretation,” *Studies in Jewish Thought*, Jewish Publication Society of America, 1974, 45–80. Certainly this is what gives Soloveitchik’s thought its particular power: its ability to move from highly individualised experiences to ideal types, and then to discover those types in biblical narrative, rabbinic homily and halakhic detail.
+But his most creative contribution lay not in the description of the method, but in its application, which Soloveitchik extended not only to the halakhic literature, but also to rabbinic midrash and to the biblical text. This allowed him to discover his “types” – usually in binary opposition – in the classic texts, whether drawn from biblical narrative or seemingly arcane halakhic discussions. Thus, as we shall shortly see, two apparently conflicting biblical accounts of the creation of man are transformed by this method into two conceptualities, two men, two “ideal types” and two phenomenologies, the “majestic” and the “covenantal.” With this brilliant extension of the Brisk method Soloveitchik solved the problem of relating his singular and highly contemporary existentialism to the canonical texts of Jewish tradition, and in the process created a new and powerful form of midrash, or exegetical method. Perhaps it is the case that every new form of Jewish philosophy is or involves a new method of textual interpretation.²⁴ Certainly this is what gives Soloveitchik’s thought its particular power: its ability to move from highly individualised experiences to ideal types, and then to discover those types in biblical narrative, rabbinic homily and halakhic detail.
 
 footnotes:
-²⁴ See Gershom Scholem, “Revelation and Tradition as Religious Categories in Judaism,” The Messianic Idea in Judaism
+²⁴ See Gershom Scholem, “Revelation and Tradition as Religious Categories in Judaism,” The Messianic Idea in Judaism, New York: Schocken Books, 1972, 282–303; “Religious Authority and Mysticism,” On the Kabbalah and its Symbolism, New York: Schocken Books, 1972, 5–31; Simon Rawidowicz, “On Interpretation,” Studies in Jewish Thought, Jewish Publication Society of America, 1974, 45–80.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 3; Joseph B Soloveitchik; Conflict and Creation 14
@@ -1395,10 +1394,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/14](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/14)
 
 
-Does this method create or discover? Does it read its concepts into or out of the text? This is one of the central questions to be asked, and Soloveitchik asks it. But – and once again Soloveitchik’s biography is crucial – what might have been otherwise marginalised as a subjective or eccentric reading of the sources in this case held an unavoidable fascination. For here was the scion of one of the most distinguished family traditions of Lithuanian piety and scholarship, encountering and mastering the Western intellectual tradition, and wrestling with it in explicit, even confessional,²⁵, Harvard University Press, 1978. public discourse. The *drama* was palpable. Without so choosing, he became the emblematic figure of a generation. In a sense, he had been cast as an archetype, and his choice of themes and method turned destiny into philosophy.
+Does this method create or discover? Does it read its concepts into or out of the text? This is one of the central questions to be asked, and Soloveitchik asks it. But – and once again Soloveitchik’s biography is crucial – what might have been otherwise marginalised as a subjective or eccentric reading of the sources in this case held an unavoidable fascination. For here was the scion of one of the most distinguished family traditions of Lithuanian piety and scholarship, encountering and mastering the Western intellectual tradition, and wrestling with it in explicit, even confessional,²⁵ public discourse. The *drama* was palpable. Without so choosing, he became the emblematic figure of a generation. In a sense, he had been cast as an archetype, and his choice of themes and method turned destiny into philosophy.
 
 footnotes:
-²⁵ “A tormented soul finds peace in confessing,” “The Lonely Man of Faith,” 6. This semi-autobiographical, semi-confessional stance breaks forth from time to time in Soloveitchik’s work and gives it its peculiarly dramatic force. Form here mirrors content, for the lonely struggles of the life of faith, seen as essentially isolated and non-communal, are what have replaced the communal faith experience in the modern world. Soloveitchik in no way negates the centrality of the community, and he often stresses the function of halakhah in objectifying inner experience and rescuing it from subjectivity, romanticism and chaos. But the individual has to struggle towards them. It would be difficult to conceive of Soloveitchik’s style of writing, or his vantage point, prior to the twentieth century. On the general issue of modern selfhood, see Lionel Trilling, Sincerity and Authenticity
+²⁵ “A tormented soul finds peace in confessing,” “The Lonely Man of Faith,” 6. This semi-autobiographical, semi-confessional stance breaks forth from time to time in Soloveitchik’s work and gives it its peculiarly dramatic force. Form here mirrors content, for the lonely struggles of the life of faith, seen as essentially isolated and non-communal, are what have replaced the communal faith experience in the modern world. Soloveitchik in no way negates the centrality of the community, and he often stresses the function of halakhah in objectifying inner experience and rescuing it from subjectivity, romanticism and chaos. But the individual has to struggle towards them. It would be difficult to conceive of Soloveitchik’s style of writing, or his vantage point, prior to the twentieth century. On the general issue of modern selfhood, see Lionel Trilling, Sincerity and Authenticity, Harvard University Press, 1978.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 3; Joseph B Soloveitchik; Conflict and Creation 15
@@ -1456,10 +1455,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/20](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/20)
 
 
-The difference between the two types can be seen in the kind of communities and relationships they create. Majestic man forms a “natural” community to undertake joint enterprises and promote shared interests. Individuals need to work together to control their environment. But the relationships within such communities are collaborative and functional, side-by-side rather than face-to-face. The second Adam seeks community for another reason, to break out of his loneliness and find “existential companionship.” He seeks what Soloveitchik calls the “covenantal faith community.” He finds it in speech, the gesture of communication. Thus God is met not in the majesty of the cosmos, in which He is simultaneously ever-present and unapproachably remote, but in the word of the covenant. The word has two forms: prophecy, in which God speaks to man, and prayer, in which man speaks to God. Both prayer and prophecy link human beings to one another as well as to God, for both are objectified in the form of a communal-ethical imperative. The prophet receives a message for the community. The man or prayer speaks on behalf of the community and its normative needs. While majestic man forms a community of interests, covenantal man forms a community of commitments. Thus majestic man encounters God as *E-lohim*, the source of the cosmos, and woman simply as a co-creature. Covenantal man meets God as the Tetragrammaton, the God of face-to-face relationship,²⁹ 4:1–16. See Jonathan Sacks, “Buber’s Jewishness and Buber’s Judaism,” *European Judaism* 12:2 (Winter 1978), 14–19. and finds woman only after sensing his own loneliness and after the overpowering sleep of despair.
+The difference between the two types can be seen in the kind of communities and relationships they create. Majestic man forms a “natural” community to undertake joint enterprises and promote shared interests. Individuals need to work together to control their environment. But the relationships within such communities are collaborative and functional, side-by-side rather than face-to-face. The second Adam seeks community for another reason, to break out of his loneliness and find “existential companionship.” He seeks what Soloveitchik calls the “covenantal faith community.” He finds it in speech, the gesture of communication. Thus God is met not in the majesty of the cosmos, in which He is simultaneously ever-present and unapproachably remote, but in the word of the covenant. The word has two forms: prophecy, in which God speaks to man, and prayer, in which man speaks to God. Both prayer and prophecy link human beings to one another as well as to God, for both are objectified in the form of a communal-ethical imperative. The prophet receives a message for the community. The man or prayer speaks on behalf of the community and its normative needs. While majestic man forms a community of interests, covenantal man forms a community of commitments. Thus majestic man encounters God as *E-lohim*, the source of the cosmos, and woman simply as a co-creature. Covenantal man meets God as the Tetragrammaton, the God of face-to-face relationship,²⁹ and finds woman only after sensing his own loneliness and after the overpowering sleep of despair.
 
 footnotes:
-²⁹ Ibid., 33. Soloveitchik here follows Judah Halevi’s understanding of the distinction between the two names: Kuzari
+²⁹ Ibid., 33. Soloveitchik here follows Judah Halevi’s understanding of the distinction between the two names: Kuzari 4:1–16. See Jonathan Sacks, “Buber’s Jewishness and Buber’s Judaism,” European Judaism 12:2 (Winter 1978), 14–19.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 3; Joseph B Soloveitchik; Conflict and Creation 21
@@ -1481,10 +1480,10 @@ footnotes:
 
 
 **“RELIGION” AND “SCIENCE”**
-At this point in the argument it is worthwhile drawing out the implications thus far. First, Soloveitchik has affirmed the “secular” enterprise in a more thoroughgoing way even than Hirsch or Kook. The characteristic achievements of post-medieval civilisation – scientific method, technological mastery, aesthetic creativity – are unreservedly welcomed as part of the life of faith itself. They are the fulfilment of the mandate to Adam the first, to have dominion over his environment. And they enhance human dignity as the image of God: “Only the man who builds hospitals, discovers therapeutic techniques and saves lives is blessed with dignity. Man of the 17th and 18th centuries who needed several days to travel from Boston to New York was less dignified than modern man who attempts to conquer space,³³ that Judaism was a religion of time aiming at time’s sanctification whereas technical civilization represents man’s conquest of space. *Halakhic Man,* too, with its comparison between the halakhist and the modern theoretical mathematician, is set in counterpoint to Heschel’s romantic-nostalgic portrayal of Eastern European Jewry in *The Earth is the Lord’s* (*The Earth is the Lord’s/The Sabbath*, Meridian Books 1963). A detailed contrast between the two men, both leading theologians of the twentieth century, both heirs of famous dynasties (Heschel was a descendant of several outstanding Chassidic leaders: the Maggid of Mezeritch, Levi Yitzchak of Berditchev and Abraham Joshua Heschel – after whom he was named – the Apter Rav), both deeply immersed in the Western philosophical tradition, might yield some fascinating results. The schools that they represent – for Soloveitchik, Lithuanian talmudism, for Heschel, Chassidism – were directly opposed in the nineteenth century, and some of the classic dichotomies persist in their work. Both in Germany, where he worked with Martin Buber in the Frankfurt *Lehrhaus*, and in America, where he taught at the Hebrew Union College and the Jewish Theological Seminary, Heschel belonged outside the institutional framework of Orthodoxy, and his involvement with the civil rights movement and interfaith dialogue were outside American Orthodoxy’s central concerns. But the contrast between the two men lies along a different axis than a simple Orthodox/non-Orthodox rift. boards a plane at the New York Airport at midnight and takes several hours later a leisurely walk along the streets of London.”³⁴
+At this point in the argument it is worthwhile drawing out the implications thus far. First, Soloveitchik has affirmed the “secular” enterprise in a more thoroughgoing way even than Hirsch or Kook. The characteristic achievements of post-medieval civilisation – scientific method, technological mastery, aesthetic creativity – are unreservedly welcomed as part of the life of faith itself. They are the fulfilment of the mandate to Adam the first, to have dominion over his environment. And they enhance human dignity as the image of God: “Only the man who builds hospitals, discovers therapeutic techniques and saves lives is blessed with dignity. Man of the 17th and 18th centuries who needed several days to travel from Boston to New York was less dignified than modern man who attempts to conquer space,³³ boards a plane at the New York Airport at midnight and takes several hours later a leisurely walk along the streets of London.”³⁴
 
 footnotes:
-³³ There appears to be an implicit criticism here of the stance adopted by A. J. Heschel (1907–1972), who had argued in The Sabbath
+³³ There appears to be an implicit criticism here of the stance adopted by A. J. Heschel (1907–1972), who had argued in The Sabbath that Judaism was a religion of time aiming at time’s sanctification whereas technical civilization represents man’s conquest of space. Halakhic Man, too, with its comparison between the halakhist and the modern theoretical mathematician, is set in counterpoint to Heschel’s romantic-nostalgic portrayal of Eastern European Jewry in The Earth is the Lord’s (The Earth is the Lord’s/The Sabbath, Meridian Books 1963). A detailed contrast between the two men, both leading theologians of the twentieth century, both heirs of famous dynasties (Heschel was a descendant of several outstanding Chassidic leaders: the Maggid of Mezeritch, Levi Yitzchak of Berditchev and Abraham Joshua Heschel – after whom he was named – the Apter Rav), both deeply immersed in the Western philosophical tradition, might yield some fascinating results. The schools that they represent – for Soloveitchik, Lithuanian talmudism, for Heschel, Chassidism – were directly opposed in the nineteenth century, and some of the classic dichotomies persist in their work. Both in Germany, where he worked with Martin Buber in the Frankfurt Lehrhaus, and in America, where he taught at the Hebrew Union College and the Jewish Theological Seminary, Heschel belonged outside the institutional framework of Orthodoxy, and his involvement with the civil rights movement and interfaith dialogue were outside American Orthodoxy’s central concerns. But the contrast between the two men lies along a different axis than a simple Orthodox/non-Orthodox rift.
 ³⁴ “The Lonely Man of Faith,” 14.
 
 
@@ -1493,10 +1492,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/23](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/23)
 
 
-In this analysis there is no room for a religious-nostalgic longing for the naivete, innocence and wholeness of a pre-technological age. Nor is there even the hint of a possibility of a conflict between religion and science, either at the cognitive level, where they occupy separate domains, or at the functional level, where each possesses its own integrity. More significantly, Soloveitchik rules out even the possibility of a psychological-spiritual critique of the aspirations of enlightenment man. The charge that had been levelled against religion – often specifically against Judaism – since Spinoza was that it had been an instrument of oppression, inducing an attitude of servile submissiveness in its followers.³⁵, SCM Press, 1985, 106–121; David Hartman, *A Living Covenant*, 1–108. This was the *leitmotif* running through the Marxist critique of religion as sanctifying the social hierarchy, Hegel’s and Nietzsche’s view of Judaism as “slave morality,” and Freud’s perception of faith as a neurotic craving for authority.
+In this analysis there is no room for a religious-nostalgic longing for the naivete, innocence and wholeness of a pre-technological age. Nor is there even the hint of a possibility of a conflict between religion and science, either at the cognitive level, where they occupy separate domains, or at the functional level, where each possesses its own integrity. More significantly, Soloveitchik rules out even the possibility of a psychological-spiritual critique of the aspirations of enlightenment man. The charge that had been levelled against religion – often specifically against Judaism – since Spinoza was that it had been an instrument of oppression, inducing an attitude of servile submissiveness in its followers.³⁵ This was the *leitmotif* running through the Marxist critique of religion as sanctifying the social hierarchy, Hegel’s and Nietzsche’s view of Judaism as “slave morality,” and Freud’s perception of faith as a neurotic craving for authority.
 
 footnotes:
-³⁵ See Don Cupitt, Crisis of Moral Authority
+³⁵ See Don Cupitt, Crisis of Moral Authority, SCM Press, 1985, 106–121; David Hartman, A Living Covenant, 1–108.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 3; Joseph B Soloveitchik; Conflict and Creation 24
@@ -1504,12 +1503,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/24](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/24)
 
 
-Against this, Soloveitchik fully ratifies the human pursuit of “majesty” so long as it is kept in balance by the dialectical realisation that man, too, is dependent and but a handful of dust.³⁶ This is an important line of thought, for it appropriates and gives a positive interpretation to the insight of Hegel, Max Weber and more recently Peter Berger,³⁷, Polity Press, 1984. Peter Berger’s analysis is contained in *The Sacred Canopy*, New York: Doubleday, 1967, especially pages 105–125. that Judaism was from the outset a victory of rationality and “secularisation” over paganism – a “disenchantment” of the world – relative to which Christianity was, in Berger’s words, a “retrogressive step.”³⁸, 121.
+Against this, Soloveitchik fully ratifies the human pursuit of “majesty” so long as it is kept in balance by the dialectical realisation that man, too, is dependent and but a handful of dust.³⁶ This is an important line of thought, for it appropriates and gives a positive interpretation to the insight of Hegel, Max Weber and more recently Peter Berger,³⁷ that Judaism was from the outset a victory of rationality and “secularisation” over paganism – a “disenchantment” of the world – relative to which Christianity was, in Berger’s words, a “retrogressive step.”³⁸
 
 footnotes:
 ³⁶ “The Lonely Man of Faith,” 48–53.
-³⁷ For a modern examination of Weber’s thought in relation to Judaism see Irving M. Zeitlin, Ancient Judaism
-³⁸ The Sacred Canopy
+³⁷ For a modern examination of Weber’s thought in relation to Judaism see Irving M. Zeitlin, Ancient Judaism, Polity Press, 1984. Peter Berger’s analysis is contained in The Sacred Canopy, New York: Doubleday, 1967, especially pages 105–125.
+³⁸ The Sacred Canopy, 121.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 3; Joseph B Soloveitchik; Conflict and Creation 25
@@ -1517,12 +1516,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/25](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/25)
 
 
-However, and this is Soloveitchik’s second point, there *is* a conflict, one made all the more poignant by the fact that it is not external – the man of faith on one side, the man of science on the other – but wholly contained within the life of faith. In some respects, as he argued powerfully elsewhere,³⁹. the authentic figure of Jewish spirituality is more like the man of science than like the conventional *homo religiosus*. Nevertheless, the conflict is endless,⁴⁰, 4). This question is discussed by Lawrence Kaplan, “*Degamim shel ha-Adam ha-Dati ha-Idiali be-Hagut ha-Rav Yosef Dov Soloveitchik*,” and Aviezer Ravitsky, “Rabbi J. B. Soloveitchik on Human Knowledge.” inescapable and internal. Faith moves man like a pendulum between action and passivity, assertion and submission, cognition and rapture, victory and defeat. The man of majesty cannot live wholly within a world he controls and dominates without becoming demonic and overreaching himself, like the builders of the Tower of Babel.⁴¹, Jewish Theological Seminary, 1986, 1–58. The man of redemption cannot live wholly within the community of prayer and find peace in escape from the world: “I hardly believe that any responsible man of faith, who is verily interested in the destiny of his community and wants to see it thriving and vibrant, would recommend now the philosophy of *contemptus saeculi*.”⁴² The war of cultures – “religion” and “science” – has been turned from a static antagonism to a dynamic oscillation within the soul of the believer.
+However, and this is Soloveitchik’s second point, there *is* a conflict, one made all the more poignant by the fact that it is not external – the man of faith on one side, the man of science on the other – but wholly contained within the life of faith. In some respects, as he argued powerfully elsewhere,³⁹ the authentic figure of Jewish spirituality is more like the man of science than like the conventional *homo religiosus*. Nevertheless, the conflict is endless,⁴⁰ inescapable and internal. Faith moves man like a pendulum between action and passivity, assertion and submission, cognition and rapture, victory and defeat. The man of majesty cannot live wholly within a world he controls and dominates without becoming demonic and overreaching himself, like the builders of the Tower of Babel.⁴¹ The man of redemption cannot live wholly within the community of prayer and find peace in escape from the world: “I hardly believe that any responsible man of faith, who is verily interested in the destiny of his community and wants to see it thriving and vibrant, would recommend now the philosophy of *contemptus saeculi*.”⁴² The war of cultures – “religion” and “science” – has been turned from a static antagonism to a dynamic oscillation within the soul of the believer.
 
 footnotes:
-³⁹ In Halakhic Man
-⁴⁰ Soloveitchik does not always speak as if there were no end to the conflict. Thus, “out of the contradictions and antimonies there emerges a radiant, holy personality whose soul has been purified in the furnace of struggle and opposition.… This spiritual fusion that characterises halakhic man is distinguished by its consummate splendor, for did not the split touch the very depths, the innermost core, of his being?” (Halakhic Man
-⁴¹ “The Lonely Man of Faith,” 57, 63. See also Robert Gordis, Judaic Ethics for a Lawless World
+³⁹ In Halakhic Man.
+⁴⁰ Soloveitchik does not always speak as if there were no end to the conflict. Thus, “out of the contradictions and antimonies there emerges a radiant, holy personality whose soul has been purified in the furnace of struggle and opposition.… This spiritual fusion that characterises halakhic man is distinguished by its consummate splendor, for did not the split touch the very depths, the innermost core, of his being?” (Halakhic Man, 4). This question is discussed by Lawrence Kaplan, “Degamim shel ha-Adam ha-Dati ha-Idiali be-Hagut ha-Rav Yosef Dov Soloveitchik,” and Aviezer Ravitsky, “Rabbi J. B. Soloveitchik on Human Knowledge.”
+⁴¹ “The Lonely Man of Faith,” 57, 63. See also Robert Gordis, Judaic Ethics for a Lawless World, Jewish Theological Seminary, 1986, 1–58.
 ⁴² “The Lonely Man of Faith,” 54, footnote.
 
 
@@ -1566,10 +1565,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/29](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/29)
 
 
-Who is the contemporary man of religion? Certainly not the *homo religiosus* of whom he had spoken in *Halakhic Man*, who seeks “cognition for the sake of grasping the eternal riddle, revealing for the sake of concealing, comprehending for the sake of laying bare the incomprehensible in all its glorious mystery and terror.”⁴⁷, 12. Instead he is a man of the world, a pragmatist engaged in the pursuit of success, who is nevertheless a member of an organised religion and a supporter of its causes. He creates religious communities, but these are not covenantal faith communities, but instead communities of interest and practical action.
+Who is the contemporary man of religion? Certainly not the *homo religiosus* of whom he had spoken in *Halakhic Man*, who seeks “cognition for the sake of grasping the eternal riddle, revealing for the sake of concealing, comprehending for the sake of laying bare the incomprehensible in all its glorious mystery and terror.”⁴⁷ Instead he is a man of the world, a pragmatist engaged in the pursuit of success, who is nevertheless a member of an organised religion and a supporter of its causes. He creates religious communities, but these are not covenantal faith communities, but instead communities of interest and practical action.
 
 footnotes:
-⁴⁷ Halakhic Man
+⁴⁷ Halakhic Man, 12.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 3; Joseph B Soloveitchik; Conflict and Creation 30
@@ -1619,13 +1618,13 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/34](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/34)
 
 
-This note has sounded through Soloveitchik’s writings from the beginning. He finds the same phenomenon in modern religion’s claim to represent tranquillity and peace of mind as against the chaos of the secular world;⁵², 139–143. in the desire for men and women to pray together, which he sees as turning prayer from loneliness to a desire for security and comfort;⁵³, 81. in the demand that halakhah be “meaningful” or that it be submitted to historical or intellectual categories;⁵⁴, 85–99. and in the belief that there can be genuinely theological interfaith dialogue, implying that one faith can be translated into the language of another.⁵⁵, 169–177.
+This note has sounded through Soloveitchik’s writings from the beginning. He finds the same phenomenon in modern religion’s claim to represent tranquillity and peace of mind as against the chaos of the secular world;⁵² in the desire for men and women to pray together, which he sees as turning prayer from loneliness to a desire for security and comfort;⁵³ in the demand that halakhah be “meaningful” or that it be submitted to historical or intellectual categories;⁵⁴ and in the belief that there can be genuinely theological interfaith dialogue, implying that one faith can be translated into the language of another.⁵⁵
 
 footnotes:
-⁵² Halakhic Man
-⁵³ R. Besdin, Reflections of the Rav
-⁵⁴ Ibid., 139–149; “Majesty and Humility,” “Catharsis”; The Halakhic Mind
-⁵⁵ “Confrontation”; Reflections of the Rav
+⁵² Halakhic Man, 139–143.
+⁵³ R. Besdin, Reflections of the Rav, 81.
+⁵⁴ Ibid., 139–149; “Majesty and Humility,” “Catharsis”; The Halakhic Mind, 85–99.
+⁵⁵ “Confrontation”; Reflections of the Rav, 169–177.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 3; Joseph B Soloveitchik; Conflict and Creation 35
@@ -1654,12 +1653,12 @@ As we noted earlier, Soloveitchik embodied to a remarkable degree – in his bio
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/37](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/37)
 
 
-Its final prescription precisely echoes a point made several times by Maimonides, namely that there are times when the man of faith must withdraw from the world. “If (virtuous men) saw that due to the corruption of the people of the city they would be corrupted through contact with them and through seeing their deeds, and that social intercourse with them would bring about the corruption of their own moral habits, then they withdrew to desolate places where there are no evil men.”⁵⁸ ch. 4. The translation is taken from Raymond L. Weiss and Charles Butterworth (eds.), *Ethical Writings of Maimonides*, New York: Dover, 1975, 69–70. The rule is codified in *Hilkhot De’ot* 6:1, and given practical expression at the end of *The Epistle on Martyrdom* (translated in A. Halkin and D. Hartman, *Crisis and Leadership: Epistles of Maimonides*, Jewish Publication Society of America, 1985, 31–34). Maimonides’ analysis of the religious personality is directly relevant. He portrayed two alternative ideals, the *chakham* and the *chassid*, the sage and the saint.⁵⁹ ch. 1; *Shemoneh Perakim* chs. 3–4; see also *Guide for the Perplexed*, III: 53. The sage, whose personality is marked by moderation, is the normative figure of Jewish tradition. The concept of the sage as ideal is directly related to the social character of Judaism, and to the ideal of halakhah as the legislation which creates a society. The saint, by contrast, is not the Jew as social being, but a figure in search of personal piety, engaged in a struggle with his personality.⁶⁰ ch. 4.
+Its final prescription precisely echoes a point made several times by Maimonides, namely that there are times when the man of faith must withdraw from the world. “If (virtuous men) saw that due to the corruption of the people of the city they would be corrupted through contact with them and through seeing their deeds, and that social intercourse with them would bring about the corruption of their own moral habits, then they withdrew to desolate places where there are no evil men.”⁵⁸ Maimonides’ analysis of the religious personality is directly relevant. He portrayed two alternative ideals, the *chakham* and the *chassid*, the sage and the saint.⁵⁹ The sage, whose personality is marked by moderation, is the normative figure of Jewish tradition. The concept of the sage as ideal is directly related to the social character of Judaism, and to the ideal of halakhah as the legislation which creates a society. The saint, by contrast, is not the Jew as social being, but a figure in search of personal piety, engaged in a struggle with his personality.⁶⁰
 
 footnotes:
-⁵⁸ Maimonides, Shemoneh Perakim,
-⁵⁹ Hilkhot De’ot
-⁶⁰ This emerges clearly from Shemoneh Perakim
+⁵⁸ Maimonides, Shemoneh Perakim, ch. 4. The translation is taken from Raymond L. Weiss and Charles Butterworth (eds.), Ethical Writings of Maimonides, New York: Dover, 1975, 69–70. The rule is codified in Hilkhot De’ot 6:1, and given practical expression at the end of The Epistle on Martyrdom (translated in A. Halkin and D. Hartman, Crisis and Leadership: Epistles of Maimonides, Jewish Publication Society of America, 1985, 31–34).
+⁵⁹ Hilkhot De’ot ch. 1; Shemoneh Perakim chs. 3–4; see also Guide for the Perplexed, III: 53.
+⁶⁰ This emerges clearly from Shemoneh Perakim ch. 4.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 3; Joseph B Soloveitchik; Conflict and Creation 38
@@ -1667,10 +1666,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/38](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/38)
 
 
-Two circumstances, both abnormal, turn the saintly ideal from an option to a norm: the process of repentance,⁶¹ 2:1–2; *Hilkhot Teshuvah* 2:4. The social character of the halakhah is set out in *Guide* II, 39–40; the law’s disregard for the individual *per se*, in *Guide* III, 34. The argument of this and the preceding paragraph needs further elaboration, since it takes issue with the analysis of Aharon Lichtenstein, “Does Jewish Tradition Recognize an Ethic Independent of Halakha?” in Menachem Kellner (ed.), *Contemporary Jewish Ethics*, New York: Sanhedrin, 1978, 102–123. Lichtenstein’s analysis, though remarkably suggestive, rests to my mind on a quite unwarranted assertion of discrepancy between *Hilkhot De’ot* and *Shemoneh Perakim*. and the breakdown of society. When the sage finds his religious life systematically undermined by all available social encounters, he has no alternative but to retreat into temporary seclusion and into the behavioural patterns of sainthood. This is precisely the pattern of Soloveitchik’s man of faith who might, like Maimonides’ sage, have found the balancing of opposites a “wholesome and integrating experience,” but instead, like Maimonides’ saint, he must turn to “his solitary hiding and to the abode of loneliness.”⁶² The two analyses concur that this is an aberration imposed by outside circumstance, not a timeless ideal. Modernity has forced faith into exile.
+Two circumstances, both abnormal, turn the saintly ideal from an option to a norm: the process of repentance,⁶¹ and the breakdown of society. When the sage finds his religious life systematically undermined by all available social encounters, he has no alternative but to retreat into temporary seclusion and into the behavioural patterns of sainthood. This is precisely the pattern of Soloveitchik’s man of faith who might, like Maimonides’ sage, have found the balancing of opposites a “wholesome and integrating experience,” but instead, like Maimonides’ saint, he must turn to “his solitary hiding and to the abode of loneliness.”⁶² The two analyses concur that this is an aberration imposed by outside circumstance, not a timeless ideal. Modernity has forced faith into exile.
 
 footnotes:
-⁶¹ Hilkhot De’ot
+⁶¹ Hilkhot De’ot 2:1–2; Hilkhot Teshuvah 2:4. The social character of the halakhah is set out in Guide II, 39–40; the law’s disregard for the individual per se, in Guide III, 34. The argument of this and the preceding paragraph needs further elaboration, since it takes issue with the analysis of Aharon Lichtenstein, “Does Jewish Tradition Recognize an Ethic Independent of Halakha?” in Menachem Kellner (ed.), Contemporary Jewish Ethics, New York: Sanhedrin, 1978, 102–123. Lichtenstein’s analysis, though remarkably suggestive, rests to my mind on a quite unwarranted assertion of discrepancy between Hilkhot De’ot and Shemoneh Perakim.
 ⁶² “The Lonely Man of Faith,” 65.
 
 
@@ -1679,12 +1678,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/39](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/39)
 
 
-It is clear that Soloveitchik had pessimism thrust upon him. His earliest work bears an altogether different tone. *The Halakhic Mind,* written in 1944, begins with the sentence: “It would be difficult to distinguish any epoch in the history of philosophy more amenable to the mediating *homo religiosus* than that of today.”⁶³, 3. His argument, from which he has not retracted, is that modern developments in science and philosophy opened up a space for an altogether more fruitful presentation of religion, specifically halakhic Judaism, than prevailed in the premodern era where the only possibilities were scholasticism, agnosticism and mysticism. With considerable prescience, Soloveitchik sensed a new era of epistemological pluralism⁶⁴, Oxford: Blackwell, 1980. in which the halakhic universe could be set forth as a complete self-sufficient world, objective, quantified, neither dethroned by science nor driven to romantic subjectivism. “Out of the sources of Halakhah, a new world view awaits formulation.”⁶⁵, 102.
+It is clear that Soloveitchik had pessimism thrust upon him. His earliest work bears an altogether different tone. *The Halakhic Mind,* written in 1944, begins with the sentence: “It would be difficult to distinguish any epoch in the history of philosophy more amenable to the mediating *homo religiosus* than that of today.”⁶³ His argument, from which he has not retracted, is that modern developments in science and philosophy opened up a space for an altogether more fruitful presentation of religion, specifically halakhic Judaism, than prevailed in the premodern era where the only possibilities were scholasticism, agnosticism and mysticism. With considerable prescience, Soloveitchik sensed a new era of epistemological pluralism⁶⁴ in which the halakhic universe could be set forth as a complete self-sufficient world, objective, quantified, neither dethroned by science nor driven to romantic subjectivism. “Out of the sources of Halakhah, a new world view awaits formulation.”⁶⁵
 
 footnotes:
-⁶³ The Halakhic Mind
-⁶⁴ Ibid., 19–81. For a modern secular exposition of a similar position, see Richard Rorty, Philosophy and the Mirror of Nature
-⁶⁵ The Halakhic Mind
+⁶³ The Halakhic Mind, 3.
+⁶⁴ Ibid., 19–81. For a modern secular exposition of a similar position, see Richard Rorty, Philosophy and the Mirror of Nature, Oxford: Blackwell, 1980.
+⁶⁵ The Halakhic Mind, 102.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 3; Joseph B Soloveitchik; Conflict and Creation 40
@@ -1692,14 +1691,14 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/40](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/40)
 
 
-It was not secular *knowledge*, encountered in the University of Berlin, that caused Soloveitchik such searing distress, but secular *man*, encountered in suburban-Jewish America. “The Lonely Man of Faith” is in essence a critique – before the term was coined – of “civil religion.”⁶⁶ (Winter 1967), 1–21. Recent sociological studies of both American and Israeli Judaism⁶⁷, University of California Press, 1983; Jonathan S. Woocher, *Sacred Survival: The Civil Religion of American Jews*, Indiana University Press, 1986. have identified a powerful return to Jewish values and symbols, but subtly transposed into a language devoid of transcendence. “For the civil religion, Judaism is very much a matter of concern; God is not.”⁶⁸ Particularly in America, the new mood is associated with philanthropy and activism, and exactly mirrors the portrait of the religion of majestic man which Soloveitchik had so sharply diagnosed. His suspicion that the secular would enter and possess the sanctuary has been vindicated by subsequent events.⁶⁹ It is made doubly poignant by the fact that his own thought has been appropriated by younger thinkers and used to legitimate highly secular readings of Judaism.⁷⁰ National Jewish Resource Center, 1981; *Towards a Principled Pluralism,* New York: CLAL, 1986; David Hartman, *A Living Covenant,* op. cit. Both Greenberg and Hartman take up the “modernist” statements within Soloveitchik’s work, while ignoring or taking issue with, his anti-modernist dialectic.
+It was not secular *knowledge*, encountered in the University of Berlin, that caused Soloveitchik such searing distress, but secular *man*, encountered in suburban-Jewish America. “The Lonely Man of Faith” is in essence a critique – before the term was coined – of “civil religion.”⁶⁶ Recent sociological studies of both American and Israeli Judaism⁶⁷ have identified a powerful return to Jewish values and symbols, but subtly transposed into a language devoid of transcendence. “For the civil religion, Judaism is very much a matter of concern; God is not.”⁶⁸ Particularly in America, the new mood is associated with philanthropy and activism, and exactly mirrors the portrait of the religion of majestic man which Soloveitchik had so sharply diagnosed. His suspicion that the secular would enter and possess the sanctuary has been vindicated by subsequent events.⁶⁹ It is made doubly poignant by the fact that his own thought has been appropriated by younger thinkers and used to legitimate highly secular readings of Judaism.⁷⁰
 
 footnotes:
-⁶⁶ “The Lonely Man of Faith” was published in 1965. The term “civil religion” is usually attributed to Robert Bellah, “Civil Religion in America,” Daedalus
-⁶⁷ Charles Liebman and Eliezer Don-Yehiya, Civil Religion in Israel: Traditional Judaism and Political Culture in the Jewish State
+⁶⁶ “The Lonely Man of Faith” was published in 1965. The term “civil religion” is usually attributed to Robert Bellah, “Civil Religion in America,” Daedalus (Winter 1967), 1–21.
+⁶⁷ Charles Liebman and Eliezer Don-Yehiya, Civil Religion in Israel: Traditional Judaism and Political Culture in the Jewish State, University of California Press, 1983; Jonathan S. Woocher, Sacred Survival: The Civil Religion of American Jews, Indiana University Press, 1986.
 ⁶⁸ Woocher, 91.
 ⁶⁹ Liebman, Don-Yehiyah and Woocher all attribute the rise of the new civil religion to the processes set in motion by the 1967 Six Day War.
-⁷⁰ See Irving Greenberg, The Third Great Cycle in Jewish History,
+⁷⁰ See Irving Greenberg, The Third Great Cycle in Jewish History, National Jewish Resource Center, 1981; Towards a Principled Pluralism, New York: CLAL, 1986; David Hartman, A Living Covenant, op. cit. Both Greenberg and Hartman take up the “modernist” statements within Soloveitchik’s work, while ignoring or taking issue with, his anti-modernist dialectic.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 3; Joseph B Soloveitchik; Conflict and Creation 41
@@ -1707,10 +1706,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/41](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%203%3B%20Joseph%20B%20Soloveitchik%3B%20Conflict%20and%20Creation/r/41)
 
 
-Soloveitchik’s drama, then, is a heroic-tragic one. The man of faith can certainly engage with modern society and its modes of thought, provided that he has the courage for a double encounter with a dual identity.⁷¹, 169–177). As majestic man he is part of the secular-human enterprise. As covenantal man he is heir to a faith tradition that cannot be translated into contemporary language, and to a set of emotional responses – defeat, helplessness, the heroism of failure – that are no longer common currency. He may be in, but not of, the modern world. Most Jews, he admits, are not prepared for this inner dialectic, and hence the tradition is no longer the religion of most Jews. A synthesis is possible between the two identities, but not within society as presently constituted. Orthodoxy and modernity are both friends and strangers to one another. In this uncomfortable paradox, the man of faith must live.
+Soloveitchik’s drama, then, is a heroic-tragic one. The man of faith can certainly engage with modern society and its modes of thought, provided that he has the courage for a double encounter with a dual identity.⁷¹ As majestic man he is part of the secular-human enterprise. As covenantal man he is heir to a faith tradition that cannot be translated into contemporary language, and to a set of emotional responses – defeat, helplessness, the heroism of failure – that are no longer common currency. He may be in, but not of, the modern world. Most Jews, he admits, are not prepared for this inner dialectic, and hence the tradition is no longer the religion of most Jews. A synthesis is possible between the two identities, but not within society as presently constituted. Orthodoxy and modernity are both friends and strangers to one another. In this uncomfortable paradox, the man of faith must live.
 
 footnotes:
-⁷¹ This is the argument of “Confrontation” and “A Stranger and a Resident: (Reflections of the Rav
+⁷¹ This is the argument of “Confrontation” and “A Stranger and a Resident: (Reflections of the Rav, 169–177).
 
 
 
@@ -1761,10 +1760,10 @@ The passage of yet another half century brought an awareness of the still deepen
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/6](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/6)
 
 
-All three, though, began with an optimistic view of modernity. In none of their works do we find a nostalgia for the ghetto. None sought to deny or resist the transformations taking place in the conditions of Jewish life. Each, in their different ways, saw emancipation as making possible and necessary a reconstruction of Jewish life and thought. Their work has one detail in common, and at first sight it is a strange one. All three were critical of the philosophy of Moses Maimonides, in particular of that section of the *Guide for the Perplexed* in which he had explained the reasons for the commandments.¹, translated by Bernard Drachman, New York: Feldheim, 1960, 118–121; *Abraham Isaac Kook*, translated by Ben Zion Bokser, London: SPCK, 1979, 303–305; R. Joseph B. Soloveitchik, *The Halakhic Mind*, New York: Free Press, 1986, 91–102. Each argued that Maimonides had translated Judaism into alien categories, approaching it from the perspective of Greek thought.
+All three, though, began with an optimistic view of modernity. In none of their works do we find a nostalgia for the ghetto. None sought to deny or resist the transformations taking place in the conditions of Jewish life. Each, in their different ways, saw emancipation as making possible and necessary a reconstruction of Jewish life and thought. Their work has one detail in common, and at first sight it is a strange one. All three were critical of the philosophy of Moses Maimonides, in particular of that section of the *Guide for the Perplexed* in which he had explained the reasons for the commandments.¹ Each argued that Maimonides had translated Judaism into alien categories, approaching it from the perspective of Greek thought.
 
 footnotes:
-¹ Samson Raphael Hirsch, The Nineteen Letters on Judaism
+¹ Samson Raphael Hirsch, The Nineteen Letters on Judaism, translated by Bernard Drachman, New York: Feldheim, 1960, 118–121; Abraham Isaac Kook, translated by Ben Zion Bokser, London: SPCK, 1979, 303–305; R. Joseph B. Soloveitchik, The Halakhic Mind, New York: Free Press, 1986, 91–102.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 7
@@ -1781,10 +1780,10 @@ Against this, each insisted that Judaism was to be understood from within. It is
 
 
 **MODERNITY AND TRADITION**
-There is, though, another way of viewing modernity, one which from a religious perspective is deeply pessimistic. Most sociologists of the nineteenth century saw secularisation as an inexorable process. Society was becoming industrialised, urbanised and rationalised. Traditional communities were being uprooted. Even the concept of tradition was on the way to being eclipsed.², London: Faber and Faber, 1981.
+There is, though, another way of viewing modernity, one which from a religious perspective is deeply pessimistic. Most sociologists of the nineteenth century saw secularisation as an inexorable process. Society was becoming industrialised, urbanised and rationalised. Traditional communities were being uprooted. Even the concept of tradition was on the way to being eclipsed.²
 
 footnotes:
-² See Edward Shils, Tradition
+² See Edward Shils, Tradition, London: Faber and Faber, 1981.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 9
@@ -1792,10 +1791,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/9](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/9)
 
 
-Prior to the nineteenth century, the word “modern” bore a generally unfavourable sense. The sources of wisdom lay in the past. The new was generally inferior to the old. It was in the nineteenth century, under the impact of social and intellectual change, that “modern” began to become a term of praise.³, London: Flamingo, 1981, 208–9. Across several disciplines – history, philosophy, anthropology and biology – time began to be reconceived as a current of progress and evolution from the primitive to the increasingly civilised. The past was now not a model for emulation but a burden to be escaped. It no longer possessed authority over the present. In such a culture, the very idea of tradition is under threat.
+Prior to the nineteenth century, the word “modern” bore a generally unfavourable sense. The sources of wisdom lay in the past. The new was generally inferior to the old. It was in the nineteenth century, under the impact of social and intellectual change, that “modern” began to become a term of praise.³ Across several disciplines – history, philosophy, anthropology and biology – time began to be reconceived as a current of progress and evolution from the primitive to the increasingly civilised. The past was now not a model for emulation but a burden to be escaped. It no longer possessed authority over the present. In such a culture, the very idea of tradition is under threat.
 
 footnotes:
-³ Raymond Williams, Keywords: A Vocabulary of Culture and Society
+³ Raymond Williams, Keywords: A Vocabulary of Culture and Society, London: Flamingo, 1981, 208–9.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 10
@@ -1803,12 +1802,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/10](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/10)
 
 
-Jews were “latecomers” to modernity.⁴, Boston: Beacon Press, 1987. Emancipation invited them to join societies in which these processes were already well advanced. Hirsch was well aware of some of the shortcomings of the world Jews were about to enter. Much of the *Nineteen Letters* is devoted to a critique of the situation in which man is the measure of all things and each individual is the creator of his own ethical values.⁵ 19 (Winter 1984–5), 107–117. Nonetheless Hirsch believed that it was possible to absorb the best in Western culture and discard those elements that were incompatible with Judaism. This response, as Marion J. Levy has pointed out, is characteristic of the encounter between traditional and non-traditional cultures: “The members of a relatively non-modernised society see before them many and various results of the process in which they are, or are about to become, involved. These appeal to them in varying degrees, and almost inevitably the popular leaders, the influential persons, or the society’s members in general are obsessed with the belief that they can take what they please and leave the rest.⁶, Princeton: Princeton University Press, 1969, 752, quoted in Cuddihy, op. cit., 180.
+Jews were “latecomers” to modernity.⁴ Emancipation invited them to join societies in which these processes were already well advanced. Hirsch was well aware of some of the shortcomings of the world Jews were about to enter. Much of the *Nineteen Letters* is devoted to a critique of the situation in which man is the measure of all things and each individual is the creator of his own ethical values.⁵ Nonetheless Hirsch believed that it was possible to absorb the best in Western culture and discard those elements that were incompatible with Judaism. This response, as Marion J. Levy has pointed out, is characteristic of the encounter between traditional and non-traditional cultures: “The members of a relatively non-modernised society see before them many and various results of the process in which they are, or are about to become, involved. These appeal to them in varying degrees, and almost inevitably the popular leaders, the influential persons, or the society’s members in general are obsessed with the belief that they can take what they please and leave the rest.⁶
 
 footnotes:
-⁴ See John Murray Cuddihy, The Ordeal of Civility: Freud, Marx, Levi-Strauss and the Jewish Struggle with Modernity
-⁵ See Eliezer Schweid, “Two Neo-Orthodox Approaches to ­Modernity – Part I: Samson Raphael Hirsch,” Immanuel
-⁶ Marion J. Levy, Modernization and the Structure of Societies
+⁴ See John Murray Cuddihy, The Ordeal of Civility: Freud, Marx, Levi-Strauss and the Jewish Struggle with Modernity, Boston: Beacon Press, 1987.
+⁵ See Eliezer Schweid, “Two Neo-Orthodox Approaches to ­Modernity – Part I: Samson Raphael Hirsch,” Immanuel 19 (Winter 1984–5), 107–117.
+⁶ Marion J. Levy, Modernization and the Structure of Societies, Princeton: Princeton University Press, 1969, 752, quoted in Cuddihy, op. cit., 180.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 11
@@ -1833,10 +1832,10 @@ There was. It was to reject the entire process of emancipation and Enlightenment
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/13](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/13)
 
 
-The first leader clearly to articulate this position was R. Moses Sofer (the Chatam Sofer, 1762–1839).⁷, Jerusalem: Magnes Press, 1967, 115–148. Born in Frankfurt, he had seen some of the early effects of *haskalah*, Jewish enlightenment, at first hand. It was on his move to Hungary as chief rabbi of Pressburg in 1806 that he began his defence of tradition in earnest. He sharply opposed the new educational trends that were then beginning to emerge amongst Jews. Parents were sending children either to new state schools or to Jewish schools where secular studies were being taught alongside Torah on the model advocated by Naftali Herz Wessely (1725–1805), one of the earliest protagonists of *Torah im Derekh Eretz*.
+The first leader clearly to articulate this position was R. Moses Sofer (the Chatam Sofer, 1762–1839).⁷ Born in Frankfurt, he had seen some of the early effects of *haskalah*, Jewish enlightenment, at first hand. It was on his move to Hungary as chief rabbi of Pressburg in 1806 that he began his defence of tradition in earnest. He sharply opposed the new educational trends that were then beginning to emerge amongst Jews. Parents were sending children either to new state schools or to Jewish schools where secular studies were being taught alongside Torah on the model advocated by Naftali Herz Wessely (1725–1805), one of the earliest protagonists of *Torah im Derekh Eretz*.
 
 footnotes:
-⁷ See Jacob Katz, “Contribution towards a biography of R. Moses Sofer,” in Studies in Mysticism and Religion presented to Gershom G. Scholem
+⁷ See Jacob Katz, “Contribution towards a biography of R. Moses Sofer,” in Studies in Mysticism and Religion presented to Gershom G. Scholem, Jerusalem: Magnes Press, 1967, 115–148.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 14
@@ -1852,15 +1851,15 @@ R. Sofer’s objection was not so much to secular study in itself, for which he 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/15](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/15)
 
 
-Although R. Sofer did not formulate his position in these terms, we can best understand it in terms of a novel understanding of the phrase *Torah im Derekh Eretz*. *Derekh eretz*, “the way of the world,” carried a wide spectrum of senses in the rabbinic literature. It meant, variously, a worldly occupation, mores, etiquette, and civilisation.⁸ vol. 7, Jerusalem, 1956, 672–706. It represented an area of practical wisdom outside of Torah but complementary to it. “Culture” in its various nuances is probably its nearest equivalent. Often, rules of *derekh eretz* were derived from what was perceived to be admirable behaviour in the non-Jewish world. Table manners, for example, could be learned from the Persians;⁹ 46b. honouring of parents from the Romans;¹⁰ 31a. astronomy from the Greeks.¹¹ 94b. *Derekh eretz*, the virtues and conventions that bound society, preceded Torah.¹² 9:3. Some of its rules one could infer simply by observing nature. We could have learnt, said the rabbis, modesty from the cat, honesty from the ant, chastity from the dove and good manners from the cock.¹³ 100b.
+Although R. Sofer did not formulate his position in these terms, we can best understand it in terms of a novel understanding of the phrase *Torah im Derekh Eretz*. *Derekh eretz*, “the way of the world,” carried a wide spectrum of senses in the rabbinic literature. It meant, variously, a worldly occupation, mores, etiquette, and civilisation.⁸ It represented an area of practical wisdom outside of Torah but complementary to it. “Culture” in its various nuances is probably its nearest equivalent. Often, rules of *derekh eretz* were derived from what was perceived to be admirable behaviour in the non-Jewish world. Table manners, for example, could be learned from the Persians;⁹ honouring of parents from the Romans;¹⁰ astronomy from the Greeks.¹¹ *Derekh eretz*, the virtues and conventions that bound society, preceded Torah.¹² Some of its rules one could infer simply by observing nature. We could have learnt, said the rabbis, modesty from the cat, honesty from the ant, chastity from the dove and good manners from the cock.¹³
 
 footnotes:
-⁸ See Encylopaedia Talmudit,
-⁹ Berakhot
-¹⁰ Kiddushin
-¹¹ Pesachim
-¹² Leviticus Rabbah
-¹³ Eruvin
+⁸ See Encylopaedia Talmudit, vol. 7, Jerusalem, 1956, 672–706.
+⁹ Berakhot 46b.
+¹⁰ Kiddushin 31a.
+¹¹ Pesachim 94b.
+¹² Leviticus Rabbah 9:3.
+¹³ Eruvin 100b.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 16
@@ -1876,10 +1875,10 @@ Culture, whether understood as ethics or economics, or arts and sciences, was wi
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/17](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/17)
 
 
-But prior to emancipation, this interaction was limited. To be sure, Jews mixed with gentile society, primarily in the course of business, but their religious, judicial, welfare and educational institutions were autonomous. As long, too, as gentile culture was predominantly religious, there was a natural as well as halakhic barrier to Jewish participation. It might contain quasi-idolatrous motifs. Even if it did not, Jews were forbidden to “walk in the ways” of gentiles. Any mode of non-Jewish behaviour that held religious significance was prohibited to Jews.¹⁴ 11: 1-3.
+But prior to emancipation, this interaction was limited. To be sure, Jews mixed with gentile society, primarily in the course of business, but their religious, judicial, welfare and educational institutions were autonomous. As long, too, as gentile culture was predominantly religious, there was a natural as well as halakhic barrier to Jewish participation. It might contain quasi-idolatrous motifs. Even if it did not, Jews were forbidden to “walk in the ways” of gentiles. Any mode of non-Jewish behaviour that held religious significance was prohibited to Jews.¹⁴
 
 footnotes:
-¹⁴ M.T. Avodah Zarah
+¹⁴ M.T. Avodah Zarah 11: 1-3.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 18
@@ -1887,10 +1886,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/18](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/18)
 
 
-Emancipation took place against the backdrop of a secularisation of both state and culture. Increasingly Jews found themselves able on the one hand and required on the other to become involved in the non-Jewish intellectual and moral environment. The scope and substance of *derekh eretz* was transformed. Jews were expected to speak an unaccented standard German, acquire new forms of manners and civility, make themselves masters of a European cultural heritage, and mix socially as well as pragmatically with non-Jewish society.¹⁵ and Respectability,” in *The Jewish Response to German Culture*, edited by Jehuda Reinharz and Walter Schatzberg, University Press of New England, 1985, 1–16. To this development, Samson Raphael Hirsch and the Chatam Sofer gave ­diametrically opposed reactions. Each was justifiable on the basis of Jewish tradition, for the tradition had not faced quite this possibility before.
+Emancipation took place against the backdrop of a secularisation of both state and culture. Increasingly Jews found themselves able on the one hand and required on the other to become involved in the non-Jewish intellectual and moral environment. The scope and substance of *derekh eretz* was transformed. Jews were expected to speak an unaccented standard German, acquire new forms of manners and civility, make themselves masters of a European cultural heritage, and mix socially as well as pragmatically with non-Jewish society.¹⁵ To this development, Samson Raphael Hirsch and the Chatam Sofer gave ­diametrically opposed reactions. Each was justifiable on the basis of Jewish tradition, for the tradition had not faced quite this possibility before.
 
 footnotes:
-¹⁵ See Cuddihy, op. cit.; George L. Mosse, “Jewish Emancipation: Between Bildung
+¹⁵ See Cuddihy, op. cit.; George L. Mosse, “Jewish Emancipation: Between Bildung and Respectability,” in The Jewish Response to German Culture, edited by Jehuda Reinharz and Walter Schatzberg, University Press of New England, 1985, 1–16.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 19
@@ -1923,10 +1922,10 @@ It lay in *derekh eretz* itself, understood as premodern Jewish culture. Traditi
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/22](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/22)
 
 
-It was this that lay behind the Chatam Sofer’s most famous principle, an adaptation of a talmudic rule which had originally referred to the consumption of agricultural produce, and which was now applied to all symptoms of modernity: *chadash assur min ha-Torah*, “the new is biblically forbidden.”¹⁶ 3:9. For the new, even in its most innocent guises, was a harbinger of Jewish disintegration. *Derekh eretz* could no longer be regarded, as it had been hitherto, as halakhically neutral. In the specific circumstances of the nineteenth century, all change was a carrier of secularisation.
+It was this that lay behind the Chatam Sofer’s most famous principle, an adaptation of a talmudic rule which had originally referred to the consumption of agricultural produce, and which was now applied to all symptoms of modernity: *chadash assur min ha-Torah*, “the new is biblically forbidden.”¹⁶ For the new, even in its most innocent guises, was a harbinger of Jewish disintegration. *Derekh eretz* could no longer be regarded, as it had been hitherto, as halakhically neutral. In the specific circumstances of the nineteenth century, all change was a carrier of secularisation.
 
 footnotes:
-¹⁶ M. Orlah
+¹⁶ M. Orlah 3:9.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 23
@@ -1934,10 +1933,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/23](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/23)
 
 
-This ultra-conservative position was in fact a radical extension of halakhah. It was especially carried through to the synagogue. Developments for which some halakhic justification might have been given were now seen – not without cause – as accommodations to non-Jewish *mores*. They were symptoms of Reform. Introducing choirs into the service, moving the *bimah* (the raised platform on which the reader stood) from the centre to the east end of the synagogue, conducting weddings in the synagogue instead of in a courtyard or communal hall, and rabbis who wore canonicals and preached in German instead of Yiddish, were all proscribed by Hungarian halakhists who followed in the tradition of the Chatam Sofer.¹⁷ 47; Responsa *Maharam Schick, Orach Chayyim* 71.
+This ultra-conservative position was in fact a radical extension of halakhah. It was especially carried through to the synagogue. Developments for which some halakhic justification might have been given were now seen – not without cause – as accommodations to non-Jewish *mores*. They were symptoms of Reform. Introducing choirs into the service, moving the *bimah* (the raised platform on which the reader stood) from the centre to the east end of the synagogue, conducting weddings in the synagogue instead of in a courtyard or communal hall, and rabbis who wore canonicals and preached in German instead of Yiddish, were all proscribed by Hungarian halakhists who followed in the tradition of the Chatam Sofer.¹⁷
 
 footnotes:
-¹⁷ See, for example, Responsa Ktav Sofer, Even ha-Ezer
+¹⁷ See, for example, Responsa Ktav Sofer, Even ha-Ezer 47; Responsa Maharam Schick, Orach Chayyim 71.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 24
@@ -1945,10 +1944,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/24](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/24)
 
 
-The underlying logic of this approach to Jewish law was that “anything which in itself is permitted, but which has become a symbol of religious disintegration, is *ipso facto* turned into something which is forbidden.”¹⁸ 17 (1985), 133. If halakhah was to exercise its role as the vehicle of Jewish continuity it must erect new fences to replace those that had broken down. It must preserve the past for the sake of the future, even in respect of details of the past which had not previously been endowed with religious significance.
+The underlying logic of this approach to Jewish law was that “anything which in itself is permitted, but which has become a symbol of religious disintegration, is *ipso facto* turned into something which is forbidden.”¹⁸ If halakhah was to exercise its role as the vehicle of Jewish continuity it must erect new fences to replace those that had broken down. It must preserve the past for the sake of the future, even in respect of details of the past which had not previously been endowed with religious significance.
 
 footnotes:
-¹⁸ I owe this way of putting it to R. Zvi Schachter, “Tze’i Lakh be-Ikvei ha-Tzon,” Bet Yitzchak
+¹⁸ I owe this way of putting it to R. Zvi Schachter, “Tze’i Lakh be-Ikvei ha-Tzon,” Bet Yitzchak 17 (1985), 133.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 25
@@ -1965,10 +1964,10 @@ Behind this strategy lay a view of modernisation that has received, as we have s
 
 
 **THE SOCIAL CONTEXT OF RESISTANCE**
-If this had been the whole of the Chatam Sofer’s response, it might have been a prescient critique of “modern” Orthodoxy, but no more. The walls of separation between Jewish and gentile culture were crumbling. Mere protest was powerless to arrest the rapid changes in Jewish existence. Religious beliefs, as Peter Berger reminds us, require a “plausibility structure.” To carry weight they must be mirrored or “objectified” in the patterns of social life.¹⁹, New York: Doubleday, 1967; Peter Berger and Thomas Luckmann, *The Social Construction of Reality*, London: Penguin Books, 1971. Resisting modernity was one thing; providing a social setting in which traditional patterns of behaviour and belief could be preserved was another.
+If this had been the whole of the Chatam Sofer’s response, it might have been a prescient critique of “modern” Orthodoxy, but no more. The walls of separation between Jewish and gentile culture were crumbling. Mere protest was powerless to arrest the rapid changes in Jewish existence. Religious beliefs, as Peter Berger reminds us, require a “plausibility structure.” To carry weight they must be mirrored or “objectified” in the patterns of social life.¹⁹ Resisting modernity was one thing; providing a social setting in which traditional patterns of behaviour and belief could be preserved was another.
 
 footnotes:
-¹⁹ See Peter Berger, The Sacred Canopy: Elements of a Sociological Theory of Religion
+¹⁹ See Peter Berger, The Sacred Canopy: Elements of a Sociological Theory of Religion, New York: Doubleday, 1967; Peter Berger and Thomas Luckmann, The Social Construction of Reality, London: Penguin Books, 1971.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 27
@@ -1992,10 +1991,10 @@ Throughout the second half of the eighteenth century, opposition to Chassidism, 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/29](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/29)
 
 
-Other seminal yeshivot, too, were founded at around this time, the most influential being the one created in 1802 by R. Chayyim of Volozhyn. Though the yeshivah had been, since mishnaic times, a vehicle of Jewish education, the new yeshivah differed from its predecessors in a number of respects. It was independent of the local community, supported by funds raised by emissaries who travelled throughout Eastern Europe and occasionally even America for the purpose. Its students were for the most part not local either. They travelled great distances to be able to study at a particular institution or under a famous teacher. As a result the students were separated from their families for most of the year. The yeshivah became a total environment and its head a figure of quasi-parental authority.²⁰, edited by Harvey Goldberg, State University of New York Press, 1987, 235–255.
+Other seminal yeshivot, too, were founded at around this time, the most influential being the one created in 1802 by R. Chayyim of Volozhyn. Though the yeshivah had been, since mishnaic times, a vehicle of Jewish education, the new yeshivah differed from its predecessors in a number of respects. It was independent of the local community, supported by funds raised by emissaries who travelled throughout Eastern Europe and occasionally even America for the purpose. Its students were for the most part not local either. They travelled great distances to be able to study at a particular institution or under a famous teacher. As a result the students were separated from their families for most of the year. The yeshivah became a total environment and its head a figure of quasi-parental authority.²⁰
 
 footnotes:
-²⁰ See Menachem Friedman, “Life Tradition and Book Tradition in the Development of Ultraorthodox Judaism,” in Judaism viewed from Within and from Without
+²⁰ See Menachem Friedman, “Life Tradition and Book Tradition in the Development of Ultraorthodox Judaism,” in Judaism viewed from Within and from Without, edited by Harvey Goldberg, State University of New York Press, 1987, 235–255.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 30
@@ -2012,10 +2011,10 @@ The great yeshivot of the nineteenth century, Volozhyn, Mir, Slobodka, Telz and 
 
 
 **DECLINE**
-The traditionalist strategy had its successes, particularly in Eastern Europe where the impact of Enlightenment and social change was delayed until the early twentieth century. But it was rooted, as we have seen, in a pessimistic reading of modernity. It tacitly accepted that a sizeable number of Jews, perhaps the majority, would choose the path of acculturation and assimilation. These, it did not address.²¹, ch. l, where the author compares contemporary alienation from tradition to a cholera epidemic. The task is to save those who can still be saved. Those who have already succumbed must be left to perish. The Chafetz Chayyim (1838–1933) was a figure of outstanding saintliness, and this diagnosis is eloquent testimony to the sense of helplessness which many traditionalists felt in the face of secularisation. Instead it aimed at salvaging a *she’erit ha-peletah*, a saving remnant who would keep the fire of faith alive until there was a more favourable turn in the cultural climate.
+The traditionalist strategy had its successes, particularly in Eastern Europe where the impact of Enlightenment and social change was delayed until the early twentieth century. But it was rooted, as we have seen, in a pessimistic reading of modernity. It tacitly accepted that a sizeable number of Jews, perhaps the majority, would choose the path of acculturation and assimilation. These, it did not address.²¹ Instead it aimed at salvaging a *she’erit ha-peletah*, a saving remnant who would keep the fire of faith alive until there was a more favourable turn in the cultural climate.
 
 footnotes:
-²¹ See, for example, R. Israel Meir ha-Cohen (Chafetz Chayyim), Chizzuk ha-Dat
+²¹ See, for example, R. Israel Meir ha-Cohen (Chafetz Chayyim), Chizzuk ha-Dat, ch. l, where the author compares contemporary alienation from tradition to a cholera epidemic. The task is to save those who can still be saved. Those who have already succumbed must be left to perish. The Chafetz Chayyim (1838–1933) was a figure of outstanding saintliness, and this diagnosis is eloquent testimony to the sense of helplessness which many traditionalists felt in the face of secularisation.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 32
@@ -2023,10 +2022,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/32](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/32)
 
 
-In R. Moses Sofer’s Hungary the Reform, or Neolog, movement proceeded apace.²², edited by Jacob Katz, New Brunswick: Transaction Books, 1987, 107–158. Thirty years after his death, the Hungarian government convened a General Jewish Congress to determine the basis of Jewish communal organisation. Already the reformers were in a majority, fielding 126 delegates as against the 94 of the Orthodox. The Orthodox insistence that community regulations be in accord with Jewish law was rejected. The Orthodox representatives then left the Congress and petitioned Parliament for the right to be exempt from the regulations, and to form a separate community structure of their own. In 1870 this was granted.
+In R. Moses Sofer’s Hungary the Reform, or Neolog, movement proceeded apace.²² Thirty years after his death, the Hungarian government convened a General Jewish Congress to determine the basis of Jewish communal organisation. Already the reformers were in a majority, fielding 126 delegates as against the 94 of the Orthodox. The Orthodox insistence that community regulations be in accord with Jewish law was rejected. The Orthodox representatives then left the Congress and petitioned Parliament for the right to be exempt from the regulations, and to form a separate community structure of their own. In 1870 this was granted.
 
 footnotes:
-²² See Michael Silber, “The Historical Experience of German Jewry and its Impact on Haskalah and Reform in Hungary,” in Toward Modernity: The European Jewish Model
+²² See Michael Silber, “The Historical Experience of German Jewry and its Impact on Haskalah and Reform in Hungary,” in Toward Modernity: The European Jewish Model, edited by Jacob Katz, New Brunswick: Transaction Books, 1987, 107–158.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 33
@@ -2034,10 +2033,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/33](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/33)
 
 
-The Hungarian Orthodox secession set a pattern that was increasingly to become the norm governing Orthodox relations with the Jewish community as a whole. In 1876 the Prussian parliament passed a similar law, and Samson Raphael Hirsch waged a fierce and controversial struggle to persuade his own congregation in Frankfurt to secede from the local Jewish community board.²³, London: Mitre Press, 1950; Robert Liberles, *Religious Conflict in Social Context: The Resurgence of Orthodox Judaism in Frankfurt am Main, 1838–1877*, Westport: Greenwood Press, 1985. In 1912, alarmed at the growing secularist ambitions of the Zionist movement, Orthodox leaders from across Europe joined forces to create Agudat Yisrael, the organisation that marked their formal separation from the official institutions of Zionism.²⁴ At each point in this sequence there were major sections of Orthodoxy who refused to disengage from the wider community. In Hungary they were known as the status quo communities; in Germany as *Gemeinde* Orthodoxy; in the Zionist movement they were represented primarily by Mizrachi, the religious Zionist movement founded by R. Isaac Reines. But the weight of rabbinic authority lay behind secession, as Orthodoxy throughout Central and Eastern Europe began to see itself as a minority, unable significantly to influence wider communal trends and best engaged in securing its own strongholds.
+The Hungarian Orthodox secession set a pattern that was increasingly to become the norm governing Orthodox relations with the Jewish community as a whole. In 1876 the Prussian parliament passed a similar law, and Samson Raphael Hirsch waged a fierce and controversial struggle to persuade his own congregation in Frankfurt to secede from the local Jewish community board.²³ In 1912, alarmed at the growing secularist ambitions of the Zionist movement, Orthodox leaders from across Europe joined forces to create Agudat Yisrael, the organisation that marked their formal separation from the official institutions of Zionism.²⁴ At each point in this sequence there were major sections of Orthodoxy who refused to disengage from the wider community. In Hungary they were known as the status quo communities; in Germany as *Gemeinde* Orthodoxy; in the Zionist movement they were represented primarily by Mizrachi, the religious Zionist movement founded by R. Isaac Reines. But the weight of rabbinic authority lay behind secession, as Orthodoxy throughout Central and Eastern Europe began to see itself as a minority, unable significantly to influence wider communal trends and best engaged in securing its own strongholds.
 
 footnotes:
-²³ See Hermann Schwab, The History of Orthodox Jewry in Germany
+²³ See Hermann Schwab, The History of Orthodox Jewry in Germany, London: Mitre Press, 1950; Robert Liberles, Religious Conflict in Social Context: The Resurgence of Orthodox Judaism in Frankfurt am Main, 1838–1877, Westport: Greenwood Press, 1985.
 ²⁴ Schwab, op. cit., 115–126.
 
 
@@ -2046,10 +2045,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/34](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/34)
 
 
-Throughout the early twentieth century, secularisation took its toll among the communities of the East. It had a less assimilatory, more collectivist cast than in the West, but it was no less destructive of tradition. Socialism, Communism and Zionism, all revolutionary future-oriented rather than traditionalist ideologies, exercised a powerful attraction. The writings of the rabbinic leaders of this period are heavy with laments over the empty houses of study, the rebellious young, the satanic influences of the new modes of schooling, and the loss of the old order. A sense of powerlessness pervades their reflections.²⁵, Hoboken: Ktav, 1986. A new generation, formed in the crucible of the First World War, was declaring its independence of religious authority. Had there been time, traditionalism might have staged a recovery. A distinctively East European neo-Orthodoxy might have emerged. But the Holocaust intervened, reducing the last remaining fortresses of tradition to ashes.
+Throughout the early twentieth century, secularisation took its toll among the communities of the East. It had a less assimilatory, more collectivist cast than in the West, but it was no less destructive of tradition. Socialism, Communism and Zionism, all revolutionary future-oriented rather than traditionalist ideologies, exercised a powerful attraction. The writings of the rabbinic leaders of this period are heavy with laments over the empty houses of study, the rebellious young, the satanic influences of the new modes of schooling, and the loss of the old order. A sense of powerlessness pervades their reflections.²⁵ A new generation, formed in the crucible of the First World War, was declaring its independence of religious authority. Had there been time, traditionalism might have staged a recovery. A distinctively East European neo-Orthodoxy might have emerged. But the Holocaust intervened, reducing the last remaining fortresses of tradition to ashes.
 
 footnotes:
-²⁵ A number of these reflections are collected in Bernard Maza, With Fury Poured Out
+²⁵ A number of these reflections are collected in Bernard Maza, With Fury Poured Out, Hoboken: Ktav, 1986.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 35
@@ -2083,10 +2082,10 @@ One of the crucial factors in this transformation was undoubtedly the fact that 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/38](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/38)
 
 
-R. Aaron Kotler, a Lithuanian *rosh yeshivah*, arrived in America in 1941 and set about creating a yeshivah on the European model. He sought a location that would isolate the students from distracting interactions with American life and allow complete concentration on talmudic study. He chose a site in Lakewood, New Jersey, and its success turned it into a model for others to emulate. Under the influence of R. Aaron, R. Shraga Mendlowitz and R. Jacob Kamenetsky, a massive programme was undertaken to create Orthodox Jewish day schools. Immediately after the second World War there were only 30 such institutions in the United States. As of the early 1980s the number had risen to 522.²⁶, edited by Reuven Bulka, New York: Ktav, 1983, 7–120.
+R. Aaron Kotler, a Lithuanian *rosh yeshivah*, arrived in America in 1941 and set about creating a yeshivah on the European model. He sought a location that would isolate the students from distracting interactions with American life and allow complete concentration on talmudic study. He chose a site in Lakewood, New Jersey, and its success turned it into a model for others to emulate. Under the influence of R. Aaron, R. Shraga Mendlowitz and R. Jacob Kamenetsky, a massive programme was undertaken to create Orthodox Jewish day schools. Immediately after the second World War there were only 30 such institutions in the United States. As of the early 1980s the number had risen to 522.²⁶
 
 footnotes:
-²⁶ See Reuven Bulka, “Orthodoxy Today: An Overview of the Achievements and the Problems”; Charles Liebman, “Orthodoxy in American Jewish Life,” and “Orthodox Judaism Today,” in Dimensions of Orthodox Judaism
+²⁶ See Reuven Bulka, “Orthodoxy Today: An Overview of the Achievements and the Problems”; Charles Liebman, “Orthodoxy in American Jewish Life,” and “Orthodox Judaism Today,” in Dimensions of Orthodox Judaism, edited by Reuven Bulka, New York: Ktav, 1983, 7–120.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 39
@@ -2094,10 +2093,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/39](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/39)
 
 
-R. Menachem Mendel Schneersohn, leader of Lubavitch Chassidism, turned his own movement into an active organisation of outreach to the unaffiliated, establishing centres throughout the Jewish world and utilising the entire spectrum of modern techniques of communication and influence. R. Joel Teitelbaum, head of the Satmar Chassidim, arrived in New York as a survivor of the Bergen-Belsen concentration camp. An extreme opponent of Zionism, he established his community in the New York suburb of Williamsburg and by a combination of personal authority, cultural seclusion and the large families and high birth rates of his followers, Satmar rapidly established itself as a community of considerable size.²⁷ 23:3 (Spring 1988), 53–59.
+R. Menachem Mendel Schneersohn, leader of Lubavitch Chassidism, turned his own movement into an active organisation of outreach to the unaffiliated, establishing centres throughout the Jewish world and utilising the entire spectrum of modern techniques of communication and influence. R. Joel Teitelbaum, head of the Satmar Chassidim, arrived in New York as a survivor of the Bergen-Belsen concentration camp. An extreme opponent of Zionism, he established his community in the New York suburb of Williamsburg and by a combination of personal authority, cultural seclusion and the large families and high birth rates of his followers, Satmar rapidly established itself as a community of considerable size.²⁷
 
 footnotes:
-²⁷ Valuable information on the contemporary Satmar community is contained in George Gershon Kranzler, “The Voice of Williamsburg,” Tradition
+²⁷ Valuable information on the contemporary Satmar community is contained in George Gershon Kranzler, “The Voice of Williamsburg,” Tradition 23:3 (Spring 1988), 53–59.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 40
@@ -2122,10 +2121,10 @@ Unlike the syntheses of Hirsch, Kook and Soloveitchik, traditionalism was not a 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/42](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/42)
 
 
-Early nineteenth-century Germany, to which Hirsch’s writings were a response, confronted Jews with a relatively coherent secular culture, a palpable public morality and a code of civility that governed social interactions. The secular *derekh eretz* of which Hirsch, and before him Wessely, spoke had identifiable content. To claim to be participants in the wider intellectual milieu Jews had to internalise and formulate their responses to such thinkers as Lessing, Kant and Hegel. This dominates a whole chapter of modern Jewish thought, from Moses Mendelssohn in the eighteenth century to Franz Rosenzweig in the early twentieth. The Orthodox rabbi of Frankfurt who so captured Rosenzweig’s imagination, Nehemiah Nobel (1871–1922), was so intense a devotee of Goethe that Rosenzweig wrote of him that it was only in his sermons, as opposed to his lectures that “the Jew in him came to the fore” and only then “did he believe himself able to manage without loans from the Christian and pagan cultural spheres, and even there one was never sure one wouldn’t be handed a quotation from ‘the master’ [Goethe].”²⁸, New York: Schocken, 1961, 107.
+Early nineteenth-century Germany, to which Hirsch’s writings were a response, confronted Jews with a relatively coherent secular culture, a palpable public morality and a code of civility that governed social interactions. The secular *derekh eretz* of which Hirsch, and before him Wessely, spoke had identifiable content. To claim to be participants in the wider intellectual milieu Jews had to internalise and formulate their responses to such thinkers as Lessing, Kant and Hegel. This dominates a whole chapter of modern Jewish thought, from Moses Mendelssohn in the eighteenth century to Franz Rosenzweig in the early twentieth. The Orthodox rabbi of Frankfurt who so captured Rosenzweig’s imagination, Nehemiah Nobel (1871–1922), was so intense a devotee of Goethe that Rosenzweig wrote of him that it was only in his sermons, as opposed to his lectures that “the Jew in him came to the fore” and only then “did he believe himself able to manage without loans from the Christian and pagan cultural spheres, and even there one was never sure one wouldn’t be handed a quotation from ‘the master’ [Goethe].”²⁸
 
 footnotes:
-²⁸ Nahum Glatzer, Franz Rosenzweig: His Life and Thought
+²⁸ Nahum Glatzer, Franz Rosenzweig: His Life and Thought, New York: Schocken, 1961, 107.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 43
@@ -2133,11 +2132,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/43](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/43)
 
 
-By contrast, the increasing impact of secularisation has, by the late twentieth century, meant that culture itself has become fragmented as coherent systems of meaning have increasingly moved from the public to the private domain. In the most influential recent survey of contemporary American attitudes, the authors invoke a phrase of John Donne to characterise the present state of culture: “tis all in pieces, all coherence gone.”²⁹, London: Hutchinson, 1988, 276–277. In a pluralised culture of separate specialisations, an integrated vision, whether in science, philosophy or the arts, is a present impossibility. Already in 1944, in *The Halakhic Mind*, R. Soloveitchik had noted that a confrontation between Judaism and science was no longer possible since science itself was no longer a unified framework of thought but instead a loose collection of diverse disciplines, each independent of the others. In his recent jeremiad on the state of American universities, *The Closing of the American Mind*, Allan Bloom concludes that “the university now offers no distinctive visage to the young person…there is no vision, nor is there a set of competing visions, of what an educated human being is.… There is no organisation of the sciences, no tree of knowledge.”³⁰, London: Penguin Books, 1987, 337.
+By contrast, the increasing impact of secularisation has, by the late twentieth century, meant that culture itself has become fragmented as coherent systems of meaning have increasingly moved from the public to the private domain. In the most influential recent survey of contemporary American attitudes, the authors invoke a phrase of John Donne to characterise the present state of culture: “tis all in pieces, all coherence gone.”²⁹ In a pluralised culture of separate specialisations, an integrated vision, whether in science, philosophy or the arts, is a present impossibility. Already in 1944, in *The Halakhic Mind*, R. Soloveitchik had noted that a confrontation between Judaism and science was no longer possible since science itself was no longer a unified framework of thought but instead a loose collection of diverse disciplines, each independent of the others. In his recent jeremiad on the state of American universities, *The Closing of the American Mind*, Allan Bloom concludes that “the university now offers no distinctive visage to the young person…there is no vision, nor is there a set of competing visions, of what an educated human being is.… There is no organisation of the sciences, no tree of knowledge.”³⁰
 
 footnotes:
-²⁹ Robert Bellah, Richard Madsen, William M. Sullivan, Ann Swidler and Steven M. Tipton, Habits of the Heart: Middle America Observed
-³⁰ Allan Bloom, The Closing of the American Mind
+²⁹ Robert Bellah, Richard Madsen, William M. Sullivan, Ann Swidler and Steven M. Tipton, Habits of the Heart: Middle America Observed, London: Hutchinson, 1988, 276–277.
+³⁰ Allan Bloom, The Closing of the American Mind, London: Penguin Books, 1987, 337.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 44
@@ -2153,10 +2152,10 @@ The Hirschian vision emerged specifically as a way of negotiating between two su
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/45](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/45)
 
 
-Rav Kook’s programme, too, fails for the same reason. For it was precisely the task he envisaged for Jewish spirituality that it would sanctify all secular specialisations by teaching each its place within a single harmonising vision of the unity of creation. Judaism would be a kind of meta- discipline revealing the interconnectedness of all knowledge. It would thus correct what Rav Kook saw as the besetting sin of all secularisms, their tendency to see themselves in isolation as a self-sufficient way of interpreting reality. It is just this meta-discipline which the contemporary organisation of knowledge and culture renders impossible. The point was well made by the French anthropologist Louis Dumont: “In the modern world each of our particular viewpoints or specialised pursuits does not know very well – or does not know at all – what it is about and the reason for its existence or distinctness.… Our rationality manifests itself within each of our neatly distinct compartments but not in their distribution, definition and arrangement.”³¹, Chicago: University of Chicago Press, 1977, 20; quoted in *Habits of the Heart*, op. cit., 278.
+Rav Kook’s programme, too, fails for the same reason. For it was precisely the task he envisaged for Jewish spirituality that it would sanctify all secular specialisations by teaching each its place within a single harmonising vision of the unity of creation. Judaism would be a kind of meta- discipline revealing the interconnectedness of all knowledge. It would thus correct what Rav Kook saw as the besetting sin of all secularisms, their tendency to see themselves in isolation as a self-sufficient way of interpreting reality. It is just this meta-discipline which the contemporary organisation of knowledge and culture renders impossible. The point was well made by the French anthropologist Louis Dumont: “In the modern world each of our particular viewpoints or specialised pursuits does not know very well – or does not know at all – what it is about and the reason for its existence or distinctness.… Our rationality manifests itself within each of our neatly distinct compartments but not in their distribution, definition and arrangement.”³¹
 
 footnotes:
-³¹ Louis Dumont, From Mandeville to Marx: The Genesis and Triumph of Economic Ideology
+³¹ Louis Dumont, From Mandeville to Marx: The Genesis and Triumph of Economic Ideology, Chicago: University of Chicago Press, 1977, 20; quoted in Habits of the Heart, op. cit., 278.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 46
@@ -2181,10 +2180,10 @@ This development in the intellectual world has consequences for the social world
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/48](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/48)
 
 
-The liberal ideal of public neutrality and private morality, with its resultant ethical pluralism, represents a crisis, too, for personal identity. “The pluralistic structures of modern society have made the life of more and more individuals migratory, ever-changing, mobile. In everyday life the modern individual continuously alternates between highly discrepant and often contradictory social contexts. In terms of his biography, the individual migrates through a succession of widely divergent social worlds.”³², London: Pelican Books, 1974, 165. See also Peter Berger, *Facing up to Modernity,* London: Penguin Books, 1979, 101–112. This can come to be experienced as alienation and what sociologists call anomie, the sense of directionlessness that Emile Durkheim identified as the symptom of a society in which a common moral code was in the process of disintegration. This has had implications for the development of Jewish consciousness since the 1960s.
+The liberal ideal of public neutrality and private morality, with its resultant ethical pluralism, represents a crisis, too, for personal identity. “The pluralistic structures of modern society have made the life of more and more individuals migratory, ever-changing, mobile. In everyday life the modern individual continuously alternates between highly discrepant and often contradictory social contexts. In terms of his biography, the individual migrates through a succession of widely divergent social worlds.”³² This can come to be experienced as alienation and what sociologists call anomie, the sense of directionlessness that Emile Durkheim identified as the symptom of a society in which a common moral code was in the process of disintegration. This has had implications for the development of Jewish consciousness since the 1960s.
 
 footnotes:
-³² Peter Berger, Brigitte Berger and Hansfried Kellner, The Homeless Mind
+³² Peter Berger, Brigitte Berger and Hansfried Kellner, The Homeless Mind, London: Pelican Books, 1974, 165. See also Peter Berger, Facing up to Modernity, London: Penguin Books, 1979, 101–112.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 49
@@ -2192,10 +2191,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/49](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/49)
 
 
-First it gave rise to a search for roots and a resurgent ethnic consciousness. This was something of a global phenomenon in the 1960s, and Jewishly it meant the end of assimilation as a conscious strategy. Many of the three million Jewish immigrants to the United States between the 1880s and 1920s had arrived with a positive desire to be absorbed in the American melting pot. As late as the mid-1950s Will Herberg, in his classic study of American religious identities, ­*Protestant-Catholic-Jew*, argued that ethnicity was still declining as a factor in identity. By 1963, however, Nathan Glazer and Daniel Moynihan concluded that “the point about the melting pot is that it did not happen.”³³, Cambridge: Harvard University Press, 1963, quoted in Charles Silberman, *A Certain People*, New York: Summit Books, 1985, 167. The new ethnic affirmation meant that for the first time in modernity the traditionalists’ distinctiveness of dress, manners and language was no longer strange and counter-cultural. It was the Jewish way of doing one’s own thing. Particularism – anathema to the ­Enlightenment – had re-entered secular culture. A major re-evaluation of the roots of identity was under way.
+First it gave rise to a search for roots and a resurgent ethnic consciousness. This was something of a global phenomenon in the 1960s, and Jewishly it meant the end of assimilation as a conscious strategy. Many of the three million Jewish immigrants to the United States between the 1880s and 1920s had arrived with a positive desire to be absorbed in the American melting pot. As late as the mid-1950s Will Herberg, in his classic study of American religious identities, ­*Protestant-Catholic-Jew*, argued that ethnicity was still declining as a factor in identity. By 1963, however, Nathan Glazer and Daniel Moynihan concluded that “the point about the melting pot is that it did not happen.”³³ The new ethnic affirmation meant that for the first time in modernity the traditionalists’ distinctiveness of dress, manners and language was no longer strange and counter-cultural. It was the Jewish way of doing one’s own thing. Particularism – anathema to the ­Enlightenment – had re-entered secular culture. A major re-evaluation of the roots of identity was under way.
 
 footnotes:
-³³ Nathan Glazer and Daniel Moynihan, Beyond the Melting Pot
+³³ Nathan Glazer and Daniel Moynihan, Beyond the Melting Pot, Cambridge: Harvard University Press, 1963, quoted in Charles Silberman, A Certain People, New York: Summit Books, 1985, 167.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 50
@@ -2203,10 +2202,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/50](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/50)
 
 
-Second, the search for identity led many Jewish students back into a direct experience of tradition, observing Hansen’s law that the third generation strives to remember what the second generation laboured to forget. The late 1960s and 1970s saw a significant movement of *teshuvah*, religious return, as alienated American and then Israeli youth turned to traditionalist yeshivot for a sense of meaning and purpose. The early returnees had often been through various stages of the search for the supernatural – drugs, meditation, and some of the many new sects and cults that developed at this period – before finally seeking a traditional Jewish spirituality. There was though, throughout the *teshuvah* movement, a general sense of rejection of the values of middle-class suburban America. Janet Aviad, in her study of returnees,³⁴, Chicago: University of Chicago Press, 1983. came across repeated references to the “emptiness of life,” “lack of values,” “illusions,” “looseness of society” and the “decadence” of secular life. Students found their parents’ Jewish lifestyles empty, dishonest, hypocritical, superficial, materialistic and assimilatory. They came to the yeshivot in search of community, absolute values, Jewish authenticity and a framework in which personal identity had clear content and direction. Again traditionalism, with its long-standing rejection of the relativities of modern culture, was the beneficiary.
+Second, the search for identity led many Jewish students back into a direct experience of tradition, observing Hansen’s law that the third generation strives to remember what the second generation laboured to forget. The late 1960s and 1970s saw a significant movement of *teshuvah*, religious return, as alienated American and then Israeli youth turned to traditionalist yeshivot for a sense of meaning and purpose. The early returnees had often been through various stages of the search for the supernatural – drugs, meditation, and some of the many new sects and cults that developed at this period – before finally seeking a traditional Jewish spirituality. There was though, throughout the *teshuvah* movement, a general sense of rejection of the values of middle-class suburban America. Janet Aviad, in her study of returnees,³⁴ came across repeated references to the “emptiness of life,” “lack of values,” “illusions,” “looseness of society” and the “decadence” of secular life. Students found their parents’ Jewish lifestyles empty, dishonest, hypocritical, superficial, materialistic and assimilatory. They came to the yeshivot in search of community, absolute values, Jewish authenticity and a framework in which personal identity had clear content and direction. Again traditionalism, with its long-standing rejection of the relativities of modern culture, was the beneficiary.
 
 footnotes:
-³⁴ Janet Aviad, Return to Judaism: Religious Renewal in Israel
+³⁴ Janet Aviad, Return to Judaism: Religious Renewal in Israel, Chicago: University of Chicago Press, 1983.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 51
@@ -2215,10 +2214,10 @@ footnotes:
 
 
 **THE DEMOGRAPHIC IMPERATIVE**
-These factors served to enhance the prestige of traditionalism in the wider Jewish community: to “normalise” it, as it were. But there were other factors that had a more direct impact on its inner life. Menachem Friedman has charted the impact of postwar economic and social change on the *charedi* or traditionalist community.³⁵, edited by Peter Medding, Bloomington: Indiana University Press, 1986, 74–96. The growth of the modern welfare state has allowed individuals to spend more extended periods in education. This has meant, for traditionalists, that students are able to spend longer in yeshivot, often remaining after marriage in the school for mature students, the *kollel*.
+These factors served to enhance the prestige of traditionalism in the wider Jewish community: to “normalise” it, as it were. But there were other factors that had a more direct impact on its inner life. Menachem Friedman has charted the impact of postwar economic and social change on the *charedi* or traditionalist community.³⁵ The growth of the modern welfare state has allowed individuals to spend more extended periods in education. This has meant, for traditionalists, that students are able to spend longer in yeshivot, often remaining after marriage in the school for mature students, the *kollel*.
 
 footnotes:
-³⁵ Menachem Friedman, “Charedim Confront the Modern City,” in Studies in Contemporary Jewry II
+³⁵ Menachem Friedman, “Charedim Confront the Modern City,” in Studies in Contemporary Jewry II, edited by Peter Medding, Bloomington: Indiana University Press, 1986, 74–96.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 52
@@ -2257,10 +2256,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/55](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/55)
 
 
-Undoubtedly, though, the key factor in the traditionalist revival has been its high birth rates. For Jews, accommodation to the modern world often went hand in hand with diminished fertility and smaller families. Indeed in America Jews had had lower birthrates than either Protestants or Catholics since the beginning of the century. In the 1970s, however, even this low rate declined sharply to an average of 1.2 children per family.³⁸, edited by Jonathan Sacks, London: Jews’ College Publications, 1986, 179–208. This was well below replacement level, and led to a series of pessimistic demographic projections, one of which estimated a reduction in size of the American Jewish community from six million to tens or hundreds of thousands in the year 2075.
+Undoubtedly, though, the key factor in the traditionalist revival has been its high birth rates. For Jews, accommodation to the modern world often went hand in hand with diminished fertility and smaller families. Indeed in America Jews had had lower birthrates than either Protestants or Catholics since the beginning of the century. In the 1970s, however, even this low rate declined sharply to an average of 1.2 children per family.³⁸ This was well below replacement level, and led to a series of pessimistic demographic projections, one of which estimated a reduction in size of the American Jewish community from six million to tens or hundreds of thousands in the year 2075.
 
 footnotes:
-³⁸ Samuel Heilman, “The Jewish Family Today: An Overview,” in Tradition and Transition
+³⁸ Samuel Heilman, “The Jewish Family Today: An Overview,” in Tradition and Transition, edited by Jonathan Sacks, London: Jews’ College Publications, 1986, 179–208.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 56
@@ -2268,12 +2267,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/56](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/56)
 
 
-The rate has since risen, but recent research by Samuel Heilman and Steven M. Cohen has shown that family size is directly related to religious affiliation.³⁹, 164–187. It found that as against the average non-Orthodox family of 2.0 children, the corresponding size for the “non-observant” Orthodox was 2.1, for the “centrist” Orthodox 2.9, and for the “traditional” (= fully practising) the figure was 4.2. Even this understates the situation, for among some Chassidic groups, notably Lubavitch and Satmar, the average is far higher still. More than one estimate has placed the average Satmar family at between eight and nine children. Current figures, for example, show an enrolment of 28,000 students at Satmar educational institutions in New York.⁴⁰ Given the total current enrolment in Jewish day schools throughout North America of 130,000,⁴¹ 36:2 (Spring 1987), 220–225. the demographic impact of traditionalism is enormous.
+The rate has since risen, but recent research by Samuel Heilman and Steven M. Cohen has shown that family size is directly related to religious affiliation.³⁹ It found that as against the average non-Orthodox family of 2.0 children, the corresponding size for the “non-observant” Orthodox was 2.1, for the “centrist” Orthodox 2.9, and for the “traditional” (= fully practising) the figure was 4.2. Even this understates the situation, for among some Chassidic groups, notably Lubavitch and Satmar, the average is far higher still. More than one estimate has placed the average Satmar family at between eight and nine children. Current figures, for example, show an enrolment of 28,000 students at Satmar educational institutions in New York.⁴⁰ Given the total current enrolment in Jewish day schools throughout North America of 130,000,⁴¹ the demographic impact of traditionalism is enormous.
 
 footnotes:
-³⁹ Samuel Heilman and Steven M. Cohen, “Ritual Variation among Modern Orthodox Jews in the United States,” in Studies in Contemporary Jewish II
+³⁹ Samuel Heilman and Steven M. Cohen, “Ritual Variation among Modern Orthodox Jews in the United States,” in Studies in Contemporary Jewish II, 164–187.
 ⁴⁰ Kranzler, op. cit., 55.
-⁴¹ Alvin Schiff, “The Jewish Day School – The Next Half-Century,” Judaism
+⁴¹ Alvin Schiff, “The Jewish Day School – The Next Half-Century,” Judaism 36:2 (Spring 1987), 220–225.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 57
@@ -2289,10 +2288,10 @@ The reasons underlying this trend are simple. Traditionalists place a high value
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/58](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%204%3B%20Tradition%20as%20Resistance/r/58)
 
 
-The high birthrates of traditionalists and their success in resisting assimilatory trends contrast strongly with the small families and high attritions of contemporary non-Orthodox Jewish groups. Although Orthodoxy, for example, is estimated at only some ten per cent of the American Jewish population, eighty-five per cent of all children enrolled at Jewish day schools are Orthodox, and the day school has proved to be a uniquely powerful vehicle of Jewish continuity. Professor Daniel Elazar recently drew attention to the significance of numbers when practice as well as affiliation is taken into account. Noting that though Conservative Judaism is the largest institutional grouping in American Jewry, only a small percentage of its members “live up to the standards of observance set by the Conservative movement,” he calculated that “at the late 1984 wedding of two scions of the Satmar dynasty, the number of Jews packed into a single Long Island stadium for the nuptials equalled the whole body of authentic Conservative Jews.”⁴², 24 September 1986. The argument is summarised in Jonathan Sacks, “Ideas in Circulation,” *L’Eylah* 24 (September 1987), 21–25. It is clear that a major demographic reversal is in progress, one that will transform the religious life of Jewry and become yet more pronounced in the coming decades.
+The high birthrates of traditionalists and their success in resisting assimilatory trends contrast strongly with the small families and high attritions of contemporary non-Orthodox Jewish groups. Although Orthodoxy, for example, is estimated at only some ten per cent of the American Jewish population, eighty-five per cent of all children enrolled at Jewish day schools are Orthodox, and the day school has proved to be a uniquely powerful vehicle of Jewish continuity. Professor Daniel Elazar recently drew attention to the significance of numbers when practice as well as affiliation is taken into account. Noting that though Conservative Judaism is the largest institutional grouping in American Jewry, only a small percentage of its members “live up to the standards of observance set by the Conservative movement,” he calculated that “at the late 1984 wedding of two scions of the Satmar dynasty, the number of Jews packed into a single Long Island stadium for the nuptials equalled the whole body of authentic Conservative Jews.”⁴² It is clear that a major demographic reversal is in progress, one that will transform the religious life of Jewry and become yet more pronounced in the coming decades.
 
 footnotes:
-⁴² Daniel Elazar, “Who is a Jew and How? The Demographics of Jewish Religious Identification,” Jerusalem Newsletter
+⁴² Daniel Elazar, “Who is a Jew and How? The Demographics of Jewish Religious Identification,” Jerusalem Newsletter, 24 September 1986. The argument is summarised in Jonathan Sacks, “Ideas in Circulation,” L’Eylah 24 (September 1987), 21–25.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 4; Tradition as Resistance 59
@@ -2347,10 +2346,10 @@ But this poses a critical question. What of Modern Orthodoxy? Has it exhausted i
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/2](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/2)
 
 
-In 1982 *Tradition*, the journal of the Rabbinical Council of America, published a symposium entitled “The State of Orthodoxy.”¹ 20:1 (Spring 1982). For a summary and response, see Jonathan Sacks, “Modern Orthodoxy in Crisis,” *L’Eylah* 2:7 (Spring 1984), 20–26. It came at a time of reassessment. Since the 1920s the demise of Orthodoxy in America had seemed inevitable. The current of acculturation was too strong. Tradition could not adapt itself to suburban accommodations. It was questionable whether any form of Judaism would survive. But it seemed certain that if it could, it would not be a Judaism based on the non-negotiable premises of tradition: belief in revelation and the binding force of Jewish law.
+In 1982 *Tradition*, the journal of the Rabbinical Council of America, published a symposium entitled “The State of Orthodoxy.”¹ It came at a time of reassessment. Since the 1920s the demise of Orthodoxy in America had seemed inevitable. The current of acculturation was too strong. Tradition could not adapt itself to suburban accommodations. It was questionable whether any form of Judaism would survive. But it seemed certain that if it could, it would not be a Judaism based on the non-negotiable premises of tradition: belief in revelation and the binding force of Jewish law.
 
 footnotes:
-¹ Tradition
+¹ Tradition 20:1 (Spring 1982). For a summary and response, see Jonathan Sacks, “Modern Orthodoxy in Crisis,” L’Eylah 2:7 (Spring 1984), 20–26.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 3
@@ -2358,10 +2357,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/3](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/3)
 
 
-As we saw in the last chapter, that prediction – like many others in Jewish history – proved false. Charles Liebman’s judgement in 1965 that “the only remaining vestige of Jewish passion in America resides in the Orthodox community”², edited by Reuven Bulka, New York: Ktav, 1983, 96. had turned out, seventeen years later, to be triumphantly justified. Jewish day schools and yeshivot were flourishing and multiplying. Jewish learning had become a passion. Many communities that had evinced only a sporadic interest in study hitherto now had active groups following the *Daf Yomi* daily Talmud programme. In New York it could be followed by telephone, through the hour-long Dial-a-Daf service whose several hundred lines were fully booked throughout the day and night. Orthodoxy in America had developed a prolific literature of books and periodicals, well-organised youth movements, *mikvaot* and an extensive kashrut network.
+As we saw in the last chapter, that prediction – like many others in Jewish history – proved false. Charles Liebman’s judgement in 1965 that “the only remaining vestige of Jewish passion in America resides in the Orthodox community”² had turned out, seventeen years later, to be triumphantly justified. Jewish day schools and yeshivot were flourishing and multiplying. Jewish learning had become a passion. Many communities that had evinced only a sporadic interest in study hitherto now had active groups following the *Daf Yomi* daily Talmud programme. In New York it could be followed by telephone, through the hour-long Dial-a-Daf service whose several hundred lines were fully booked throughout the day and night. Orthodoxy in America had developed a prolific literature of books and periodicals, well-organised youth movements, *mikvaot* and an extensive kashrut network.
 
 footnotes:
-² Charles Liebman, “Orthodoxy in American Jewish Life,” in Dimensions of Orthodox Judaism
+² Charles Liebman, “Orthodoxy in American Jewish Life,” in Dimensions of Orthodox Judaism, edited by Reuven Bulka, New York: Ktav, 1983, 96.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 4
@@ -2393,10 +2392,10 @@ A generation later, he looked back with unmistakable bitterness at the betrayal 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/7](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/7)
 
 
-What went wrong? Why did the dream of a modern Orthodox utopia turn to ashes? For a time I was convinced that modern Orthodoxy had failed the acid test: it had been tried and had been found wanting. Now I know better: modern Orthodoxy did not fail, it never happened. With few exceptions…the spokesmen for the movement had been engaged in an elaborate charade. While they talked bravely about modern Orthodoxy ­representing the true ideal of Torah…they really regarded it as a survival strategy – this was America; in America one had to compromise; and that compromise was secular studies. In their heart of hearts, most modern Orthodox leaders felt guilty about what they were saying and doing. Their model of authentic Jewishness remained that of the East European yeshivah world – a total absorption in Judaism’s sacred texts. Hence, when Orthodox traditionalism reared its head, the spokesmen for modern Orthodoxy immediately retreated.³, ibid., 69–70.
+What went wrong? Why did the dream of a modern Orthodox utopia turn to ashes? For a time I was convinced that modern Orthodoxy had failed the acid test: it had been tried and had been found wanting. Now I know better: modern Orthodoxy did not fail, it never happened. With few exceptions…the spokesmen for the movement had been engaged in an elaborate charade. While they talked bravely about modern Orthodoxy ­representing the true ideal of Torah…they really regarded it as a survival strategy – this was America; in America one had to compromise; and that compromise was secular studies. In their heart of hearts, most modern Orthodox leaders felt guilty about what they were saying and doing. Their model of authentic Jewishness remained that of the East European yeshivah world – a total absorption in Judaism’s sacred texts. Hence, when Orthodox traditionalism reared its head, the spokesmen for modern Orthodoxy immediately retreated.³
 
 footnotes:
-³ Tradition
+³ Tradition, ibid., 69–70.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 8
@@ -2421,11 +2420,11 @@ These comments came from leading representatives of modern Orthodoxy itself. Nor
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/10](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/10)
 
 
-This was evident in the *Tradition* symposium itself. The editor invited traditionalists to take part in the discussion. All refused. Elsewhere, they made their objections to modern Orthodoxy clear. One reported, in the name of his yeshivah teacher, that “We no longer have to fear Conservatism – that is no longer the danger. Everyone knows that it is *avodah zarah* [idolatry]. What we have to fear is modern Orthodoxy.”⁴, op. cit, 253. Another spoke of the need to wage an ideological war against what he saw as “a trend of pseudo-Orthodoxy.”⁵ (October 1966), 3–9. The implication was clear. Modern Orthodoxy in attempting to create a synthesis between rabbinic Judaism and contemporary thought was headed toward, if not already at the point of, heresy.
+This was evident in the *Tradition* symposium itself. The editor invited traditionalists to take part in the discussion. All refused. Elsewhere, they made their objections to modern Orthodoxy clear. One reported, in the name of his yeshivah teacher, that “We no longer have to fear Conservatism – that is no longer the danger. Everyone knows that it is *avodah zarah* [idolatry]. What we have to fear is modern Orthodoxy.”⁴ Another spoke of the need to wage an ideological war against what he saw as “a trend of pseudo-Orthodoxy.”⁵ The implication was clear. Modern Orthodoxy in attempting to create a synthesis between rabbinic Judaism and contemporary thought was headed toward, if not already at the point of, heresy.
 
 footnotes:
-⁴ Chaim Dov Keller, “Modern Orthodoxy: An Analysis and a Response,” in Dimensions of Orthodox Judaism
-⁵ Shelomoh Danziger, “Modern Orthodoxy or Orthodox Modernism?” The Jewish Observer
+⁴ Chaim Dov Keller, “Modern Orthodoxy: An Analysis and a Response,” in Dimensions of Orthodox Judaism, op. cit, 253.
+⁵ Shelomoh Danziger, “Modern Orthodoxy or Orthodox Modernism?” The Jewish Observer (October 1966), 3–9.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 11
@@ -2433,10 +2432,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/11](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/11)
 
 
-Nor is the problem confined to the higher reaches of faith and intellect. It translates itself into social terms, as a vacillation between discrepant roles and reference groups. In their lifestyles, it has seemed to some, modern Orthodox Jews are trying to combine the incompatible: an easy modernity and a faithful Orthodoxy. This makes for an awkward division of identities. An acute observer, the sociologist Samuel Heilman, concluded his study of American synagogue life with the remark that “As modern Orthodox Jews, the members stand between two sources of stigmatisation: the contemporary world, which considers their Orthodoxy a stigma, and the traditional Orthodox community which looks upon their modernity with disapproval.” Since they internalise the standards of both, their identity is fraught with ambivalence. They are “forever trying to engage in ‘passing’ behaviour.” To the traditionalists “they must appear strictly Orthodox” while “to their contemporary colleagues” they must “seem to be completely engaged with the present and with downplaying their Orthodoxy and the anachronism it connotes.” Heilman concludes that “rapid, and often sudden, shifting” between roles is an “integral part” of modern Orthodox behaviour. “Whether these dual foci of identity can continue to coexist without destroying each other remains to be seen.”⁶, Chicago: University of Chicago Press, 1976, 266–267.
+Nor is the problem confined to the higher reaches of faith and intellect. It translates itself into social terms, as a vacillation between discrepant roles and reference groups. In their lifestyles, it has seemed to some, modern Orthodox Jews are trying to combine the incompatible: an easy modernity and a faithful Orthodoxy. This makes for an awkward division of identities. An acute observer, the sociologist Samuel Heilman, concluded his study of American synagogue life with the remark that “As modern Orthodox Jews, the members stand between two sources of stigmatisation: the contemporary world, which considers their Orthodoxy a stigma, and the traditional Orthodox community which looks upon their modernity with disapproval.” Since they internalise the standards of both, their identity is fraught with ambivalence. They are “forever trying to engage in ‘passing’ behaviour.” To the traditionalists “they must appear strictly Orthodox” while “to their contemporary colleagues” they must “seem to be completely engaged with the present and with downplaying their Orthodoxy and the anachronism it connotes.” Heilman concludes that “rapid, and often sudden, shifting” between roles is an “integral part” of modern Orthodox behaviour. “Whether these dual foci of identity can continue to coexist without destroying each other remains to be seen.”⁶
 
 footnotes:
-⁶ Samuel C. Heilman, Synagogue Life: A Study in Symbolic Interaction
+⁶ Samuel C. Heilman, Synagogue Life: A Study in Symbolic Interaction, Chicago: University of Chicago Press, 1976, 266–267.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 12
@@ -2444,11 +2443,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/12](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/12)
 
 
-Another sociologist, Charles Liebman, has pointed to the problem modern Orthodoxy has in legitimating its positions. “Modern Orthodoxy was not a left-wing movement because it was not a movement; it was to some of its adherents a state of sin, and to the remainder a condition of schizophrenia. It represented an uncritical affirmation of the American experience without evaluating either the quality of the American experience or its relationship to the Jewish tradition.”⁷ 15:1 (Winter 1966), 104. It had no difficulty in legitimating its stances on the basis of contemporary secular values – democracy, self-fulfilment, the dignity of the individual, liberalism and sexual equality. What it could not do was to derive the same conclusions from the source it took as primary, namely, Jewish law. As a result, modern Orthodoxy could not but seem to be more modern than Orthodox, and it was bound to lack the endorsement of major halakhists. “One is hard pressed to think of rabbis with any standing in the Orthodox world who seek to legitimate those behaviour patterns that distinguish the modern Orthodox of the left wing from the right.”⁸, op. cit., 111.
+Another sociologist, Charles Liebman, has pointed to the problem modern Orthodoxy has in legitimating its positions. “Modern Orthodoxy was not a left-wing movement because it was not a movement; it was to some of its adherents a state of sin, and to the remainder a condition of schizophrenia. It represented an uncritical affirmation of the American experience without evaluating either the quality of the American experience or its relationship to the Jewish tradition.”⁷ It had no difficulty in legitimating its stances on the basis of contemporary secular values – democracy, self-fulfilment, the dignity of the individual, liberalism and sexual equality. What it could not do was to derive the same conclusions from the source it took as primary, namely, Jewish law. As a result, modern Orthodoxy could not but seem to be more modern than Orthodox, and it was bound to lack the endorsement of major halakhists. “One is hard pressed to think of rabbis with any standing in the Orthodox world who seek to legitimate those behaviour patterns that distinguish the modern Orthodox of the left wing from the right.”⁸
 
 footnotes:
-⁷ Charles Liebman, “Left and Right in American Orthodoxy,” Judaism
-⁸ Charles Liebman, “Orthodox Judaism Today,” in Dimensions of Orthodox Judaism
+⁷ Charles Liebman, “Left and Right in American Orthodoxy,” Judaism 15:1 (Winter 1966), 104.
+⁸ Charles Liebman, “Orthodox Judaism Today,” in Dimensions of Orthodox Judaism, op. cit., 111.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 13
@@ -2464,10 +2463,10 @@ These are formidable criticisms. To a considerable degree they represent the par
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/14](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/14)
 
 
-In nineteenth-century Germany, where Reform and ­Conservative – or as it was then called, “positive historical” – Judaism originated, the distinction between these movements and Orthodoxy was relatively clear. Orthodoxy necessarily saw Reform as a heretical deviation from Jewish law and faith. Reform, in turn, saw itself as a revolutionary response to radical social change. Contemporary American culture, in contrast, blurs the either/or of tradition or revolution. It sees religious alternatives in terms of pluralism. They are related, that is to say, not in terms of truth and falsity or orthodoxy and heterodoxy but as competing products in the free marketplace of affiliation. The concept of an orthodoxy of any kind is almost impossible to translate into this conceptual scheme.⁹ is ‘choice.’ In a very real sense, every religious community in the pluralistic situation becomes a ‘heresy,’ with all the social and psychological tenuousness that the term suggests.” Peter Berger, *A Rumour of Angels*, London: Allen Lane, 1970, 62. In the Jewish context, the various strands in Jewish religious life come to seem simply denominational alternatives, each equally legitimate as an interpretation of tradition. Between them, the choice of affiliation seems personal and subjective, a matter of choice, not truth.
+In nineteenth-century Germany, where Reform and ­Conservative – or as it was then called, “positive historical” – Judaism originated, the distinction between these movements and Orthodoxy was relatively clear. Orthodoxy necessarily saw Reform as a heretical deviation from Jewish law and faith. Reform, in turn, saw itself as a revolutionary response to radical social change. Contemporary American culture, in contrast, blurs the either/or of tradition or revolution. It sees religious alternatives in terms of pluralism. They are related, that is to say, not in terms of truth and falsity or orthodoxy and heterodoxy but as competing products in the free marketplace of affiliation. The concept of an orthodoxy of any kind is almost impossible to translate into this conceptual scheme.⁹ In the Jewish context, the various strands in Jewish religious life come to seem simply denominational alternatives, each equally legitimate as an interpretation of tradition. Between them, the choice of affiliation seems personal and subjective, a matter of choice, not truth.
 
 footnotes:
-⁹ Peter Berger points out that “It is instructive to recall that the literal meaning of the word haeresis
+⁹ Peter Berger points out that “It is instructive to recall that the literal meaning of the word haeresis is ‘choice.’ In a very real sense, every religious community in the pluralistic situation becomes a ‘heresy,’ with all the social and psychological tenuousness that the term suggests.” Peter Berger, A Rumour of Angels, London: Allen Lane, 1970, 62.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 15
@@ -2475,11 +2474,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/15](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/15)
 
 
-American Jews, as a result, are highly mobile in their institutional allegiances. Recent surveys have repeatedly shown that while first generation Americans tend to be Orthodox, their children switch overwhelmingly to Conservative synagogues as part of their integration into American life.¹⁰, Bloomington: Indiana University Press, 1986, 151–169. Orthodoxy represents the attachment of a bare five percent of the American Jewish population, rising to eleven percent in Miami and thirteen percent in New York.¹¹, Bloomington: Indiana University Press, 1988, 121. In such a minority situation the project of modern Orthodoxy – attempting to mediate between tradition and secular culture – is fraught with implausibility. Those who seek an accommodation with American values can find it carried through with greater vigour in the non-Orthodox movements. Those who seek instead to pass on the tradition undiluted to their children will inevitably prefer a non-accommodating Orthodoxy which maintains, ideologically and institutionally, a conscious isolation from the general environment. There seems to be a choice. A consistent modernity leads away from Orthodoxy. A consistent Orthodoxy leads away from modernity. Modern Orthodoxy is the excluded middle. Such is the present American situation.
+American Jews, as a result, are highly mobile in their institutional allegiances. Recent surveys have repeatedly shown that while first generation Americans tend to be Orthodox, their children switch overwhelmingly to Conservative synagogues as part of their integration into American life.¹⁰ Orthodoxy represents the attachment of a bare five percent of the American Jewish population, rising to eleven percent in Miami and thirteen percent in New York.¹¹ In such a minority situation the project of modern Orthodoxy – attempting to mediate between tradition and secular culture – is fraught with implausibility. Those who seek an accommodation with American values can find it carried through with greater vigour in the non-Orthodox movements. Those who seek instead to pass on the tradition undiluted to their children will inevitably prefer a non-accommodating Orthodoxy which maintains, ideologically and institutionally, a conscious isolation from the general environment. There seems to be a choice. A consistent modernity leads away from Orthodoxy. A consistent Orthodoxy leads away from modernity. Modern Orthodoxy is the excluded middle. Such is the present American situation.
 
 footnotes:
-¹⁰ See, for example, Calvin Goldscheider, Jewish Continuity and Change
-¹¹ Steven M. Cohen, American Assimilation or Jewish Revival?
+¹⁰ See, for example, Calvin Goldscheider, Jewish Continuity and Change, Bloomington: Indiana University Press, 1986, 151–169.
+¹¹ Steven M. Cohen, American Assimilation or Jewish Revival?, Bloomington: Indiana University Press, 1988, 121.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 16
@@ -2488,11 +2487,11 @@ footnotes:
 
 
 **MODERN ORTHODOXY IN ISRAEL**
-But not the American situation alone. Israel too, though it lacks American Jewry’s denominations and *de facto* religious pluralism, has witnessed a similar phenomenon. “The most dramatic development in religious life in Israel during the last decade has been the apparent retreat of modern Orthodoxy and the strengthening of neo-religious tendencies.”¹² Bloomington: Indiana University Press, 1984, 122. There have been conspicuous moves on the part of the younger Orthodox generation toward an increasing rigour of halakhic interpretation and practice. Previous standards with respect to kashrut, agricultural laws, mixing or separation of the sexes and modesty in dress have been called into question and replaced by more demanding norms. The impact of yeshivot, nationalist youth movements, and the heightened authority of religious leaders has led to a breakdown of family customs in favour of a more monolithic conception of halakhic behaviour.¹³, edited by Harvey Goldberg, Albany: State University of New York Press, 1987, 235–256.
+But not the American situation alone. Israel too, though it lacks American Jewry’s denominations and *de facto* religious pluralism, has witnessed a similar phenomenon. “The most dramatic development in religious life in Israel during the last decade has been the apparent retreat of modern Orthodoxy and the strengthening of neo-religious tendencies.”¹² There have been conspicuous moves on the part of the younger Orthodox generation toward an increasing rigour of halakhic interpretation and practice. Previous standards with respect to kashrut, agricultural laws, mixing or separation of the sexes and modesty in dress have been called into question and replaced by more demanding norms. The impact of yeshivot, nationalist youth movements, and the heightened authority of religious leaders has led to a breakdown of family customs in favour of a more monolithic conception of halakhic behaviour.¹³
 
 footnotes:
-¹² Charles Liebman and Elizer Don-Yehiya, Religion and Politics in Israel,
-¹³ See Menachem Friedman, “Life Tradition and Book Tradition in the Development of Ultraorthodox Judaism,” in Judaism Viewed from Within and from Without
+¹² Charles Liebman and Elizer Don-Yehiya, Religion and Politics in Israel, Bloomington: Indiana University Press, 1984, 122.
+¹³ See Menachem Friedman, “Life Tradition and Book Tradition in the Development of Ultraorthodox Judaism,” in Judaism Viewed from Within and from Without, edited by Harvey Goldberg, Albany: State University of New York Press, 1987, 235–256.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 17
@@ -2519,11 +2518,11 @@ The attitudes associated with religious moderation have been in decline. In Isra
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/19](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/19)
 
 
-In the pre- and early state period there had been many distinguished rabbinic authorities – among them Rabbis Kook, Isaac Herzog, Zvi Pesach Frank, Isser Yehudah Unterman, Moshe Avigdor Amiel and Shlomo Yosef Zevin – who took a highly positive view of the religious significance of the land and state of Israel. Recently, however, there has been a marked decline in the influence of religious Zionism as an ideology.¹⁵ 1:1 (Fall 1984), 18–26; Bernard Rosenzweig, Walter Wurzburger and David Levinson, “The Changing Attitudes of Orthodox Jews to Religious Zionism: A Symposium,” *Morasha* 2:2 (Spring-Summer 1986), 15–29; Reuven Bulka, “Israel and the State of the Religious Mind,” ibid., 30–34. This is not always or even predominantly expressed in terms of direct opposition. The majority of yeshivot simply ignore such celebrations as *Yom ha-Atzma’ut*, Israel’s Independence Day, and an ever-growing number of students prefer to continue their talmudic studies rather than serve in the army. But in some yeshivot, notably those for *baalei teshuvah*, religious returnees, the anti-Zionist polemic is overt. Janet Aviad, for example, documents one speech by a yeshivah head on the theme of “Why we should mourn on Independence Day.” “As a faithful religious Jew,” he told his students, “I am more anti-Zionist than I am anti-Christian.” While non-Jews sought to harm Jews, he argued, Zionism sought to destroy Judaism itself.¹⁶, Chicago: University of Chicago Press, 1983, 63–68.
+In the pre- and early state period there had been many distinguished rabbinic authorities – among them Rabbis Kook, Isaac Herzog, Zvi Pesach Frank, Isser Yehudah Unterman, Moshe Avigdor Amiel and Shlomo Yosef Zevin – who took a highly positive view of the religious significance of the land and state of Israel. Recently, however, there has been a marked decline in the influence of religious Zionism as an ideology.¹⁵ This is not always or even predominantly expressed in terms of direct opposition. The majority of yeshivot simply ignore such celebrations as *Yom ha-Atzma’ut*, Israel’s Independence Day, and an ever-growing number of students prefer to continue their talmudic studies rather than serve in the army. But in some yeshivot, notably those for *baalei teshuvah*, religious returnees, the anti-Zionist polemic is overt. Janet Aviad, for example, documents one speech by a yeshivah head on the theme of “Why we should mourn on Independence Day.” “As a faithful religious Jew,” he told his students, “I am more anti-Zionist than I am anti-Christian.” While non-Jews sought to harm Jews, he argued, Zionism sought to destroy Judaism itself.¹⁶
 
 footnotes:
-¹⁵ See, for example, Aharon Lichtenstein, “The Relationship to Israel of Jewish Religious Groups: Orthodoxy,” in Morasha
-¹⁶ Janet Aviad, Return to Judaism
+¹⁵ See, for example, Aharon Lichtenstein, “The Relationship to Israel of Jewish Religious Groups: Orthodoxy,” in Morasha 1:1 (Fall 1984), 18–26; Bernard Rosenzweig, Walter Wurzburger and David Levinson, “The Changing Attitudes of Orthodox Jews to Religious Zionism: A Symposium,” Morasha 2:2 (Spring-Summer 1986), 15–29; Reuven Bulka, “Israel and the State of the Religious Mind,” ibid., 30–34.
+¹⁶ Janet Aviad, Return to Judaism, Chicago: University of Chicago Press, 1983, 63–68.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 20
@@ -2540,11 +2539,11 @@ Negative or neutral attitudes toward Zionism had been a feature of traditionalis
 
 
 **THE FAILURE OF SUCCESS**
-There have been sporadic attempts to restate the case for religious moderation. In the summer of 1986, following clashes between religious and secular Israelis, a group of Orthodox yeshivah heads and academics published a call for “a candid dialogue between the religious and secular communities,” an end to “indiscriminate public battles over any and all religious issues,” and an emphasis instead on “basic principles of justice and responsibility, honesty and decency, concern for the unfortunates in our midst.”¹⁷. A review of their platform is contained in my editorial in *L’Eylah* 22 (Autumn 1986) and in Ben Mollov, “Hagut: An Analysis,” *Morasha* 2:3 (Winter/ Spring 1987), 28–30. At around the same time the religious youth movement, Bnei Akiva, declared itself committed to “the struggle for human dignity” and opposed “enmity and hatred between Jews and gentiles.”¹⁸ 2:3 (Winter/Spring 1987), 20–27. Several political parties, among them *Oz ve-Shalom*, *Netivot Shalom*, and more recently *Meimad,* have asserted the inner connection between religious values and moderation, diplomacy and tolerance. None of these initiatives, though, has generated a significant base of support or a continuing momentum.
+There have been sporadic attempts to restate the case for religious moderation. In the summer of 1986, following clashes between religious and secular Israelis, a group of Orthodox yeshivah heads and academics published a call for “a candid dialogue between the religious and secular communities,” an end to “indiscriminate public battles over any and all religious issues,” and an emphasis instead on “basic principles of justice and responsibility, honesty and decency, concern for the unfortunates in our midst.”¹⁷ At around the same time the religious youth movement, Bnei Akiva, declared itself committed to “the struggle for human dignity” and opposed “enmity and hatred between Jews and gentiles.”¹⁸ Several political parties, among them *Oz ve-Shalom*, *Netivot Shalom*, and more recently *Meimad,* have asserted the inner connection between religious values and moderation, diplomacy and tolerance. None of these initiatives, though, has generated a significant base of support or a continuing momentum.
 
 footnotes:
-¹⁷ The group published its views under the banner of Hagut
-¹⁸ See Yochanan ben-Yaacov, “Bnei Akiva Youth and Educational Direction,” Morasha
+¹⁷ The group published its views under the banner of Hagut. A review of their platform is contained in my editorial in L’Eylah 22 (Autumn 1986) and in Ben Mollov, “Hagut: An Analysis,” Morasha 2:3 (Winter/ Spring 1987), 28–30.
+¹⁸ See Yochanan ben-Yaacov, “Bnei Akiva Youth and Educational Direction,” Morasha 2:3 (Winter/Spring 1987), 20–27.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 22
@@ -2560,11 +2559,11 @@ There are, in short, deep problems facing the constellation of values implicit i
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/23](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/23)
 
 
-One point should not be underestimated. Modern Orthodoxy has been the victim of its own success. All legitimating ideologies tend to suffer the fate of Wittgenstein’s ladder, that of being cast away once the climb has been made. The great paradox of contemporary Orthodoxy is that *Torah im Derekh Eretz* and religious Zionism are systematically in evidence as empirical reality and in eclipse as religious ideology. There are Orthodox Jewish university professors, scientists, doctors, judges, economists and sociologists. Each of these presupposes advanced secular education, and thus the *de facto* reality of *Torah im Derekh Eretz*. Orthodox Jews too have emerged, especially since the 1973 Yom Kippur War, as the most unconditional supporters of the state of Israel. In terms of American *aliyah*, Orthodox Jews are five times more likely than those of other affiliations to make the decision to leave and live in Israel.¹⁹ 2:3 (Winter-Spring 1987), 1–7. The reverse also seems to be true, though we lack precise quantification of the numbers involved: secular Israelis are more likely to leave Israel and live elsewhere than their religious counterparts.²⁰, Ithaca: Cornell University Press, 1988.
+One point should not be underestimated. Modern Orthodoxy has been the victim of its own success. All legitimating ideologies tend to suffer the fate of Wittgenstein’s ladder, that of being cast away once the climb has been made. The great paradox of contemporary Orthodoxy is that *Torah im Derekh Eretz* and religious Zionism are systematically in evidence as empirical reality and in eclipse as religious ideology. There are Orthodox Jewish university professors, scientists, doctors, judges, economists and sociologists. Each of these presupposes advanced secular education, and thus the *de facto* reality of *Torah im Derekh Eretz*. Orthodox Jews too have emerged, especially since the 1973 Yom Kippur War, as the most unconditional supporters of the state of Israel. In terms of American *aliyah*, Orthodox Jews are five times more likely than those of other affiliations to make the decision to leave and live in Israel.¹⁹ The reverse also seems to be true, though we lack precise quantification of the numbers involved: secular Israelis are more likely to leave Israel and live elsewhere than their religious counterparts.²⁰
 
 footnotes:
-¹⁹ Chaim Waxman, “American Aliyah: Dream and Reality,” Morasha
-²⁰ See Moshe Shokeid, Children of Circumstances: Israeli Emigrants in New York
+¹⁹ Chaim Waxman, “American Aliyah: Dream and Reality,” Morasha 2:3 (Winter-Spring 1987), 1–7.
+²⁰ See Moshe Shokeid, Children of Circumstances: Israeli Emigrants in New York, Ithaca: Cornell University Press, 1988.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 24
@@ -2597,10 +2596,10 @@ Neither Samson Raphael Hirsch nor Rav Kook described their programmes as modern 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/27](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/27)
 
 
-In retrospect we now see that this was by no means the only, or even the primary, interpretation of time and its processes that could be inferred from tradition. An inner history of Judaism could almost be written in terms of its deep dialectic on the subject of time. On the one hand, the very concept of tradition, Jewish or otherwise, presupposes that the past is a source of wisdom. In Judaism, the past, as revelation, is the sole source of religious knowledge and authoritative command. The primary justification of prophecy or rabbinic insight is not that it is new but that it is old. “Moses received the Torah from Sinai and transmitted to it Joshua; Joshua to the elders; the elders to the prophets; and the prophets transmitted it to the men of the Great Assembly.”²¹ 1:1.
+In retrospect we now see that this was by no means the only, or even the primary, interpretation of time and its processes that could be inferred from tradition. An inner history of Judaism could almost be written in terms of its deep dialectic on the subject of time. On the one hand, the very concept of tradition, Jewish or otherwise, presupposes that the past is a source of wisdom. In Judaism, the past, as revelation, is the sole source of religious knowledge and authoritative command. The primary justification of prophecy or rabbinic insight is not that it is new but that it is old. “Moses received the Torah from Sinai and transmitted to it Joshua; Joshua to the elders; the elders to the prophets; and the prophets transmitted it to the men of the Great Assembly.”²¹
 
 footnotes:
-²¹ M. Avot
+²¹ M. Avot 1:1.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 28
@@ -2608,10 +2607,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/28](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/28)
 
 
-Reception and transmission link the generations, not innovation and evolution. The new, if true, is merely a disclosure of the old. “Bible, Mishnah, Talmud and Haggadah, even what a senior disciple is due to teach in the presence of his master, was already stated to Moses at Sinai.”²² 2:6; see *Megillah* 19b; *Berakkot* 5a; *Exodus Rabbah* 28:6. Each new generation marked a further move away from the pristine force of revelation. Time was a process of decline. “If our predecessors were human beings,” said the rabbis, “then we are as donkeys.” From the perspective of revelation and knowledge the present is inferior to the past.
+Reception and transmission link the generations, not innovation and evolution. The new, if true, is merely a disclosure of the old. “Bible, Mishnah, Talmud and Haggadah, even what a senior disciple is due to teach in the presence of his master, was already stated to Moses at Sinai.”²² Each new generation marked a further move away from the pristine force of revelation. Time was a process of decline. “If our predecessors were human beings,” said the rabbis, “then we are as donkeys.” From the perspective of revelation and knowledge the present is inferior to the past.
 
 footnotes:
-²² J.T. Peah
+²² J.T. Peah 2:6; see Megillah 19b; Berakkot 5a; Exodus Rabbah 28:6.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 29
@@ -2627,10 +2626,10 @@ Against this, and in constant tension with it, is a distinct future orientation.
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/30](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/30)
 
 
-Biblical and rabbinic thought both veer away from abstract or mystical resolutions to theological dilemmas. What ought to be is not what *is*, once the veil of illusion has been removed from the world of the senses. What ought to be is what *will be*, once the future comes to pass. Gershom Scholem has written that “the Messianic idea has compelled a *life lived in deferment*, in which nothing can be done definitively, nothing can be irrevocably accomplished.”²³, New York: Schocken, 1971, 35. One can agree with this analysis while dissenting from its evaluation. The messianic idea dictates a life lived toward the future, just as the concept of revelation dictates a life lived toward the past. Judaism is defined between the twin poles of memory and anticipation.
+Biblical and rabbinic thought both veer away from abstract or mystical resolutions to theological dilemmas. What ought to be is not what *is*, once the veil of illusion has been removed from the world of the senses. What ought to be is what *will be*, once the future comes to pass. Gershom Scholem has written that “the Messianic idea has compelled a *life lived in deferment*, in which nothing can be done definitively, nothing can be irrevocably accomplished.”²³ One can agree with this analysis while dissenting from its evaluation. The messianic idea dictates a life lived toward the future, just as the concept of revelation dictates a life lived toward the past. Judaism is defined between the twin poles of memory and anticipation.
 
 footnotes:
-²³ Gershom Scholem, The Messianic Idea in Judaism
+²³ Gershom Scholem, The Messianic Idea in Judaism, New York: Schocken, 1971, 35.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 31
@@ -2638,12 +2637,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/31](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/31)
 
 
-For most of the period between the first and nineteenth centuries, between the rise of rabbinic Judaism and the dawn of emancipation, Jewish thought had been strikingly ahistorical. Yosef Hayim Yerushalmi has drawn attention to the fact that, given the importance of history to biblical thought and memory to Jewish religious practice, it is “all the more remarkable that after the close of the biblical canon the Jews virtually stopped writing history.… It is as though, abruptly, the impulse to historiography had ceased.”²⁴, Seattle: University of Washington Press, 1982, 16. The rabbis neither wrote history nor did they devote religious attention to the seminal events of their own time. They tended to subsume new Jewish tragedies previous archetypes as if the new were a recurring manifestation of the old: “the acts of the fathers are a portent for their children.”²⁵ 40:6. See also Yitzchak Heinemann, *Darkhei ha-Aggadah*, Jerusalem: Magnes Press, 1970, 32–35. On the use of this exegetical device in the biblical commentary of Nachmanides, see Ezra Zion Melammed, *Meforshei ha-Mikra*, Jerusalem: Magnes Press, 1975, 950–952. The rabbinic conception of the present is dominated by an undifferentiated *ha-zeman hazeh*, “this time,” stretching between the destruction of the second temple and the messianic age.²⁶, New York: Behrman House, 1961, 26.
+For most of the period between the first and nineteenth centuries, between the rise of rabbinic Judaism and the dawn of emancipation, Jewish thought had been strikingly ahistorical. Yosef Hayim Yerushalmi has drawn attention to the fact that, given the importance of history to biblical thought and memory to Jewish religious practice, it is “all the more remarkable that after the close of the biblical canon the Jews virtually stopped writing history.… It is as though, abruptly, the impulse to historiography had ceased.”²⁴ The rabbis neither wrote history nor did they devote religious attention to the seminal events of their own time. They tended to subsume new Jewish tragedies previous archetypes as if the new were a recurring manifestation of the old: “the acts of the fathers are a portent for their children.”²⁵ The rabbinic conception of the present is dominated by an undifferentiated *ha-zeman hazeh*, “this time,” stretching between the destruction of the second temple and the messianic age.²⁶
 
 footnotes:
-²⁴ Yosef Hayim Yerushalmi, Zakhor: Jewish History and Jewish Memory
-²⁵ See, for example, Genesis Rabbah
-²⁶ See Jacob Katz, Exclusiveness and Tolerance
+²⁴ Yosef Hayim Yerushalmi, Zakhor: Jewish History and Jewish Memory, Seattle: University of Washington Press, 1982, 16.
+²⁵ See, for example, Genesis Rabbah 40:6. See also Yitzchak Heinemann, Darkhei ha-Aggadah, Jerusalem: Magnes Press, 1970, 32–35. On the use of this exegetical device in the biblical commentary of Nachmanides, see Ezra Zion Melammed, Meforshei ha-Mikra, Jerusalem: Magnes Press, 1975, 950–952.
+²⁶ See Jacob Katz, Exclusiveness and Tolerance, New York: Behrman House, 1961, 26.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 32
@@ -2659,10 +2658,10 @@ It is as if, for eighteen centuries of Jewish consciousness, the historical cloc
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/33](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/33)
 
 
-One response – a reaction of qualified pessimism – was readily available within the tradition. The new circumstances were a threat to Jewish continuity, and were therefore to be seen as yet another one of the trials of exile. The classic expression of this view had been given by Maimonides in his *Epistle to Yemen*: “These trials are designed to test and purify us, so that only the saints and the pious men of the pure and undefiled lineage of Jacob will adhere to our religion and remain within the fold.”²⁷, Philadelphia: Jewish Publication Society of America, 1985, 91–207. On this view, emancipation was a catastrophe that was nonetheless to be seen as providential. Many would defect from Judaism, convert, intermarry or otherwise assimilate, but the few – the “true Israel” – would survive. This formed the heart of the traditionalist response to modernity.
+One response – a reaction of qualified pessimism – was readily available within the tradition. The new circumstances were a threat to Jewish continuity, and were therefore to be seen as yet another one of the trials of exile. The classic expression of this view had been given by Maimonides in his *Epistle to Yemen*: “These trials are designed to test and purify us, so that only the saints and the pious men of the pure and undefiled lineage of Jacob will adhere to our religion and remain within the fold.”²⁷ On this view, emancipation was a catastrophe that was nonetheless to be seen as providential. Many would defect from Judaism, convert, intermarry or otherwise assimilate, but the few – the “true Israel” – would survive. This formed the heart of the traditionalist response to modernity.
 
 footnotes:
-²⁷ An English translation is available in Abraham Halkin and David Hartman, Crisis and Leadership: Epistles of Maimonides
+²⁷ An English translation is available in Abraham Halkin and David Hartman, Crisis and Leadership: Epistles of Maimonides, Philadelphia: Jewish Publication Society of America, 1985, 91–207.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 34
@@ -2670,10 +2669,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/34](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/34)
 
 
-It was Samson Raphael Hirsch’s achievement to see that an alternative and more positive interpretation could be given. Judaism is, on this view, ahistorical but is nonetheless enmeshed in the history of other nations. “Israel,” in this sense, “is a historical phenomenon.”²⁸, translated by Bernard Drachman, New York: Feldheim, 1960, 30. Its function is to serve as a constant counterpoint to the rise and fall of other civilisations by the force of its religious and ethical example. It “became necessary that one people be introduced into the ranks of the nations which, through its history and life, should declare that God is the only creative cause of existence.”²⁹ The task of the Jewish people is to show the world “the sanctity of humanity by the example of its own life.”³⁰ On this reading, emancipation offered a significant and constructive challenge to Jews, to live their own tradition in closer proximity to the peoples and cultures among whom they had been dispersed. Thereby they would more fully fulfil the religious mission of exile. If “the dispersed of Israel were to show themselves everywhere on earth as the glorious priests of God and pure humanity…what a mighty force we would constitute for steering mankind to the final goal of human education.”³¹
+It was Samson Raphael Hirsch’s achievement to see that an alternative and more positive interpretation could be given. Judaism is, on this view, ahistorical but is nonetheless enmeshed in the history of other nations. “Israel,” in this sense, “is a historical phenomenon.”²⁸ Its function is to serve as a constant counterpoint to the rise and fall of other civilisations by the force of its religious and ethical example. It “became necessary that one people be introduced into the ranks of the nations which, through its history and life, should declare that God is the only creative cause of existence.”²⁹ The task of the Jewish people is to show the world “the sanctity of humanity by the example of its own life.”³⁰ On this reading, emancipation offered a significant and constructive challenge to Jews, to live their own tradition in closer proximity to the peoples and cultures among whom they had been dispersed. Thereby they would more fully fulfil the religious mission of exile. If “the dispersed of Israel were to show themselves everywhere on earth as the glorious priests of God and pure humanity…what a mighty force we would constitute for steering mankind to the final goal of human education.”³¹
 
 footnotes:
-²⁸ Samson Raphael Hirsch, The Nineteen Letters on Judaism
+²⁸ Samson Raphael Hirsch, The Nineteen Letters on Judaism, translated by Bernard Drachman, New York: Feldheim, 1960, 30.
 ²⁹ Ibid., 54.
 ³⁰ Ibid., 60.
 ³¹ Ibid., 65.
@@ -2701,10 +2700,10 @@ Behind these two quite different projections lies an optimism about the immediat
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/37](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/37)
 
 
-Neither of their specific visions is readily available to Jews in the late twentieth century. The Holocaust bars any return to a celebration of diaspora existence as such. Indeed, A. B. Yehoshua has called the Holocaust “the final decisive proof of the failure of diaspora existence.”³², New York: Doubleday, 1981, 12. “If anyone,” he argues, “had illusions about our ability to find our place in the world as a people scattered among the nations, the Holocaust provided the final proof of where this form of existence is likely to lead us.”
+Neither of their specific visions is readily available to Jews in the late twentieth century. The Holocaust bars any return to a celebration of diaspora existence as such. Indeed, A. B. Yehoshua has called the Holocaust “the final decisive proof of the failure of diaspora existence.”³² “If anyone,” he argues, “had illusions about our ability to find our place in the world as a people scattered among the nations, the Holocaust provided the final proof of where this form of existence is likely to lead us.”
 
 footnotes:
-³² B. Yehoshua, Between Right and Right
+³² B. Yehoshua, Between Right and Right, New York: Doubleday, 1981, 12.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 38
@@ -2720,11 +2719,11 @@ Not only is this a matter of safety and survival. The Holocaust mocks the idea o
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/39](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/39)
 
 
-For Steiner, the Holocaust is the culmination of the Enlightenment. In *The Gay Science*, Nietzsche had pronounced the blasphemy that man had murdered God. In the Shoah, man attempted to murder the people of God.³³, London: Faber and Faber, 1971, 29–48. For Steiner, Jews must continue to be the moral critics of humanity, but in return they must expect not admiration but victimisation.³⁴ 66 (Winter/Spring 1985), 4–25. This is not to say that Hirsch’s theology is refuted; but we will not easily recover the innocent optimism with which he wrote. Jewish thought has, for the time being and the most part, turned inward from universalism to particularism, from “mission” to survival.
+For Steiner, the Holocaust is the culmination of the Enlightenment. In *The Gay Science*, Nietzsche had pronounced the blasphemy that man had murdered God. In the Shoah, man attempted to murder the people of God.³³ For Steiner, Jews must continue to be the moral critics of humanity, but in return they must expect not admiration but victimisation.³⁴ This is not to say that Hirsch’s theology is refuted; but we will not easily recover the innocent optimism with which he wrote. Jewish thought has, for the time being and the most part, turned inward from universalism to particularism, from “mission” to survival.
 
 footnotes:
-³³ George Steiner, In Bluebeard’s Castle: Some Notes Towards the Redefinition of Culture
-³⁴ Steiner has expressed this view in a number of essays. The fullest statement is contained in his “Our Homeland, the Text,” Salmagundi
+³³ George Steiner, In Bluebeard’s Castle: Some Notes Towards the Redefinition of Culture, London: Faber and Faber, 1971, 29–48.
+³⁴ Steiner has expressed this view in a number of essays. The fullest statement is contained in his “Our Homeland, the Text,” Salmagundi 66 (Winter/Spring 1985), 4–25.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 40
@@ -2740,10 +2739,10 @@ Nor have Rav Kook’s hopes for the sanctification of Jewish life in Israel proc
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/41](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/41)
 
 
-To be sure, Rav Kook’s mysticism has not been the only casualty. Far more deeply affected has been the secular Zionist premiss that Israel would lead to a “normalisation” of Jewish existence. In any event, optimism has been succeeded by a more sombre interpretation of history, one which sees Jewish-gentile relationships as inherently hostile and in which Israel is destined to be “a people that dwells alone.”³⁵, Berkeley: University of California Press, 1983, 123–166.
+To be sure, Rav Kook’s mysticism has not been the only casualty. Far more deeply affected has been the secular Zionist premiss that Israel would lead to a “normalisation” of Jewish existence. In any event, optimism has been succeeded by a more sombre interpretation of history, one which sees Jewish-gentile relationships as inherently hostile and in which Israel is destined to be “a people that dwells alone.”³⁵
 
 footnotes:
-³⁵ See Charles Liebman and Eliezer Don-Yehiya, Civil Religion in Israel
+³⁵ See Charles Liebman and Eliezer Don-Yehiya, Civil Religion in Israel, Berkeley: University of California Press, 1983, 123–166.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 42
@@ -2759,11 +2758,11 @@ There has been, in other words, a perceptible shift in Jewish attitudes in both 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/43](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/43)
 
 
-So deep has the mood gone that contemporary Jewish thinkers are now reluctant to use the word “modern” to describe themselves. One non-Orthodox scholar, for example, writes that “The period of Jewish history that began in late eighteenth-century Germany has ended. We whose identities were formed after 1933, 1945, 1948 and 1967 are no longer modern Jews. After 1933 we no longer believe in the possibility – or attractiveness – of assimilation. In the face of 1945 and the realisation of what had happened in the death camps, we surely no longer worship at the temple of human progress.”³⁶, London: Routledge and Kegan Paul, 1987, xv. “Modern” Orthodoxy is no longer described as such. Instead its protagonists have recently preferred the time-neutral phrase “centrist” Orthodoxy.³⁷ 22:3 (Fall 1986), 1–12.
+So deep has the mood gone that contemporary Jewish thinkers are now reluctant to use the word “modern” to describe themselves. One non-Orthodox scholar, for example, writes that “The period of Jewish history that began in late eighteenth-century Germany has ended. We whose identities were formed after 1933, 1945, 1948 and 1967 are no longer modern Jews. After 1933 we no longer believe in the possibility – or attractiveness – of assimilation. In the face of 1945 and the realisation of what had happened in the death camps, we surely no longer worship at the temple of human progress.”³⁶ “Modern” Orthodoxy is no longer described as such. Instead its protagonists have recently preferred the time-neutral phrase “centrist” Orthodoxy.³⁷
 
 footnotes:
-³⁶ Arthur Green, Jewish Spirituality from the Sixteenth Century Revival to the Present
-³⁷ Norman Lamm, “Some Comments on Centrist Orthodoxy,” Tradition
+³⁶ Arthur Green, Jewish Spirituality from the Sixteenth Century Revival to the Present, London: Routledge and Kegan Paul, 1987, xv.
+³⁷ Norman Lamm, “Some Comments on Centrist Orthodoxy,” Tradition 22:3 (Fall 1986), 1–12.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 44
@@ -2828,10 +2827,10 @@ The relatedness of these phenomena is too striking to be dismissed. The revival 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/51](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/51)
 
 
-Modernity – that complex of processes that includes industrialisation, urbanisation, Enlightenment thought and the disjunction between individual and state – has produced its own discontents. The citizen of the modern city is surrounded by a bewildering variety of faiths, commitments and lifestyles. The culture he inhabits casts the individual loose from the constraints of birth, ethnicity, class and family tradition. There are few, if any, features of his life which he experiences as *given*. What he is, he is because he has consciously so chosen, out of the midst of many alternatives. At work, in social life, and at home, he may have to play a variety of only loosely connected roles. Technological, economic and even ethical structures seem to be in a state of flux and change. “A world in which everything is in constant motion is a world in which ­certainties of any kind are hard to come by.”³⁸, London: Penguin, 1974, 165. The felt incoherence of personal meaning is one of the prices exacted by modernity.
+Modernity – that complex of processes that includes industrialisation, urbanisation, Enlightenment thought and the disjunction between individual and state – has produced its own discontents. The citizen of the modern city is surrounded by a bewildering variety of faiths, commitments and lifestyles. The culture he inhabits casts the individual loose from the constraints of birth, ethnicity, class and family tradition. There are few, if any, features of his life which he experiences as *given*. What he is, he is because he has consciously so chosen, out of the midst of many alternatives. At work, in social life, and at home, he may have to play a variety of only loosely connected roles. Technological, economic and even ethical structures seem to be in a state of flux and change. “A world in which everything is in constant motion is a world in which ­certainties of any kind are hard to come by.”³⁸ The felt incoherence of personal meaning is one of the prices exacted by modernity.
 
 footnotes:
-³⁸ Peter Berger, Brigitte Berger and Hansfried Kellner, The Homeless Mind
+³⁸ Peter Berger, Brigitte Berger and Hansfried Kellner, The Homeless Mind, London: Penguin, 1974, 165.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 52
@@ -2839,10 +2838,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/52](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/52)
 
 
-The authors of a recent study of American society put the dilemma simply. “If it is to provide any richness of meaning, the idea of a life course must be set in a larger generational, historical and probably religious context.” The division of most American lives between work, conceived of as self-responsibility, and leisure, conceived of as self-fulfilment, tends to focus on a self without a context, a self-made self. While this has its satisfactions, “a life composed mainly of work that lacks much intrinsic meaning and leisure devoted to golf and bridge does have limitations. It is hard to find in it the kind of story or narrative, as of pilgrimage or quest, that many cultures have used to link private and public; present, past and future; and the life of the individual to the life of society and the meaning of the cosmos.”³⁹, London: Hutchinson, 1988, 82–83.
+The authors of a recent study of American society put the dilemma simply. “If it is to provide any richness of meaning, the idea of a life course must be set in a larger generational, historical and probably religious context.” The division of most American lives between work, conceived of as self-responsibility, and leisure, conceived of as self-fulfilment, tends to focus on a self without a context, a self-made self. While this has its satisfactions, “a life composed mainly of work that lacks much intrinsic meaning and leisure devoted to golf and bridge does have limitations. It is hard to find in it the kind of story or narrative, as of pilgrimage or quest, that many cultures have used to link private and public; present, past and future; and the life of the individual to the life of society and the meaning of the cosmos.”³⁹
 
 footnotes:
-³⁹ R. Bellah, R. Madsen, W. Sullivan, A. Swidler and S. Tipton, Habits of the Heart
+³⁹ R. Bellah, R. Madsen, W. Sullivan, A. Swidler and S. Tipton, Habits of the Heart, London: Hutchinson, 1988, 82–83.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 53
@@ -2902,12 +2901,12 @@ The sharpness of this either/or is often underestimated by religious modernists,
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/59](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%205%3B%20Dilemmas%20of%20Modern%20Orthodoxy/r/59)
 
 
-The search for integrity, security, meaning, “absolutes,” authority and community is part of the classic religious quest, and any religious system that does not provide clear signposts is in danger of abdicating its most basic responsibilities. Many theological liberalisms reached a *reductio ad absurdum* in the 1960s in their attempt to give religious endorsement to an opposite cluster of values. Modern Orthodoxy was not immune to the temptation. There were calls for Judaism to adjust to the “changing American ethic,”⁴¹, 284–309. and to emphasise “human adequacy” as against the “psychologically repressed and inhibited” personality type of tradition.⁴², New York: Free Press, 1985. There was an emphasis on Judaism’s compatibility with, rather than its critique of, the values of an individualistic age. The danger in this strategy, as a Christian scholar has pointed out, is that “To gain a hearing in our culture, theology has often assumed a voice not its own and found itself merely repeating the culture’s platitudes in transparently figurative speech.”⁴³, edited by Mary Douglas and Steven Tipton, Boston: Beacon Press, 1983, 249.
+The search for integrity, security, meaning, “absolutes,” authority and community is part of the classic religious quest, and any religious system that does not provide clear signposts is in danger of abdicating its most basic responsibilities. Many theological liberalisms reached a *reductio ad absurdum* in the 1960s in their attempt to give religious endorsement to an opposite cluster of values. Modern Orthodoxy was not immune to the temptation. There were calls for Judaism to adjust to the “changing American ethic,”⁴¹ and to emphasise “human adequacy” as against the “psychologically repressed and inhibited” personality type of tradition.⁴² There was an emphasis on Judaism’s compatibility with, rather than its critique of, the values of an individualistic age. The danger in this strategy, as a Christian scholar has pointed out, is that “To gain a hearing in our culture, theology has often assumed a voice not its own and found itself merely repeating the culture’s platitudes in transparently figurative speech.”⁴³
 
 footnotes:
-⁴¹ Irving Greenberg, “Jewish Values and the Changing American Ethic,” in Dimensions of Orthodox Judaism
-⁴² David Hartman, A Living Covenant
-⁴³ Jeffrey Stout, “The Voice of Theology in Contemporary Culture,” in Religion and America: Spirituality in a Secular Age
+⁴¹ Irving Greenberg, “Jewish Values and the Changing American Ethic,” in Dimensions of Orthodox Judaism, 284–309.
+⁴² David Hartman, A Living Covenant, New York: Free Press, 1985.
+⁴³ Jeffrey Stout, “The Voice of Theology in Contemporary Culture,” in Religion and America: Spirituality in a Secular Age, edited by Mary Douglas and Steven Tipton, Boston: Beacon Press, 1983, 249.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 5; Dilemmas of Modern Orthodoxy 60
@@ -3007,10 +3006,10 @@ But the change is deep. In part it has been born of the specific Jewish experien
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/2](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/2)
 
 
-The last chapter suggested a pessimistic conclusion: that Orthodoxy and modernity are fundamentally incompatible. Orthodoxy is predicated on revelation and tradition: on the power of the past to command. By contrast, writes Edward Shils, “The time through which we have just lived has been one in which what was inherited from the past was thought of as an irksome burden to be escaped from as soon as possible.”¹, London: Faber and Faber, 1981, 2.
+The last chapter suggested a pessimistic conclusion: that Orthodoxy and modernity are fundamentally incompatible. Orthodoxy is predicated on revelation and tradition: on the power of the past to command. By contrast, writes Edward Shils, “The time through which we have just lived has been one in which what was inherited from the past was thought of as an irksome burden to be escaped from as soon as possible.”¹
 
 footnotes:
-¹ Edward Shils, Tradition
+¹ Edward Shils, Tradition, London: Faber and Faber, 1981, 2.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 3
@@ -3018,10 +3017,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/3](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/3)
 
 
-The whole thrust of post-Enlightenment thought has been hostile to religious belief in general, classic Jewish values in particular.², Philadelphia: Jewish Publication Society, 1987. Few of the concepts in which the Jewish tradition is constituted can be translated into the terminology of contemporary culture. Halakhah – the idea of right conduct as expressed in *law* – cannot be transposed into the language of autonomy – the idea of right conduct as expressed in personal *choice*. The idea that there are significant roles into which we are born – differentiating between Jew and non-Jew, for example, or between men and women – runs contrary to the modern idea that the only significant roles are those which we choose. The very concept of covenant, and with it the idea of the singular destiny of a chosen people, runs counter to the Kantian idea that ethics is essentially universal, a matter of rules that, if they apply *at* all, apply *to* all.
+The whole thrust of post-Enlightenment thought has been hostile to religious belief in general, classic Jewish values in particular.² Few of the concepts in which the Jewish tradition is constituted can be translated into the terminology of contemporary culture. Halakhah – the idea of right conduct as expressed in *law* – cannot be transposed into the language of autonomy – the idea of right conduct as expressed in personal *choice*. The idea that there are significant roles into which we are born – differentiating between Jew and non-Jew, for example, or between men and women – runs contrary to the modern idea that the only significant roles are those which we choose. The very concept of covenant, and with it the idea of the singular destiny of a chosen people, runs counter to the Kantian idea that ethics is essentially universal, a matter of rules that, if they apply *at* all, apply *to* all.
 
 footnotes:
-² See, for example, Leo Strauss, Philosophy and Law
+² See, for example, Leo Strauss, Philosophy and Law, Philadelphia: Jewish Publication Society, 1987.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 4
@@ -3163,10 +3162,10 @@ The state of Israel exists. The general secular environment is more self-questio
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/20](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/20)
 
 
-But on what basis is it to proceed? Along the lines of Hirsch or R. Kook or R. Soloveitchik? Or along some new intellectual-spiritual axis altogether? We would argue that these are the wrong answers and the wrong way of understanding the question. The burden of our case in this chapter is that Jewish thought generally, Orthodox thought specifically, has been limited and distorted by being allocated into adjectives and ideologies. A certain kind of thought has been labelled “modern” Orthodoxy. Recently the preferred term has been “centrist” Orthodoxy.⁵ 22:3 (Fall 1986), 1–12. Evidently these terms answer to a perception, or they would not have been coined. But they mislead. Adjectives of ideology have no place in the ongoing life of Torah.
+But on what basis is it to proceed? Along the lines of Hirsch or R. Kook or R. Soloveitchik? Or along some new intellectual-spiritual axis altogether? We would argue that these are the wrong answers and the wrong way of understanding the question. The burden of our case in this chapter is that Jewish thought generally, Orthodox thought specifically, has been limited and distorted by being allocated into adjectives and ideologies. A certain kind of thought has been labelled “modern” Orthodoxy. Recently the preferred term has been “centrist” Orthodoxy.⁵ Evidently these terms answer to a perception, or they would not have been coined. But they mislead. Adjectives of ideology have no place in the ongoing life of Torah.
 
 footnotes:
-⁵ Norman Lamm, “Some Comments on Centrist Orthodoxy,” Tradition
+⁵ Norman Lamm, “Some Comments on Centrist Orthodoxy,” Tradition 22:3 (Fall 1986), 1–12.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 21
@@ -3182,10 +3181,10 @@ The labels “centrist” and “modern,” along with their counterparts, “ri
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/22](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/22)
 
 
-Traditionally Judaism knew of sharp differences of style, custom and intellectual orientation. There were Ashkenazim and Sephardim, Chassidim and Mitnagdim, mystics and rationalists. There were fierce arguments within Volozhyn yeshivah in the nineteenth century, for example, over whether *pilpul* or *peshat*, intellectual ingenuity or fathoming the plain sense, was the proper method with which to approach the talmudic text. There were equally fierce arguments within the Lithuanian yeshivot as to whether *mussar*, the discipline of ethics, was a proper part of the curriculum. A living tradition contains such divergences and arguments.⁶, London: Duckworth, 1981, 206–207.
+Traditionally Judaism knew of sharp differences of style, custom and intellectual orientation. There were Ashkenazim and Sephardim, Chassidim and Mitnagdim, mystics and rationalists. There were fierce arguments within Volozhyn yeshivah in the nineteenth century, for example, over whether *pilpul* or *peshat*, intellectual ingenuity or fathoming the plain sense, was the proper method with which to approach the talmudic text. There were equally fierce arguments within the Lithuanian yeshivot as to whether *mussar*, the discipline of ethics, was a proper part of the curriculum. A living tradition contains such divergences and arguments.⁶
 
 footnotes:
-⁶ See the fascinating remarks by Alasdair MacIntyre on the relationship between tradition and argument in his After Virtue: A Study in Moral Theory
+⁶ See the fascinating remarks by Alasdair MacIntyre on the relationship between tradition and argument in his After Virtue: A Study in Moral Theory, London: Duckworth, 1981, 206–207.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 23
@@ -3218,10 +3217,10 @@ Evaluatively they are not. For quite clearly, as we have seen, there were thinke
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/26](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/26)
 
 
-There is a third sense of the word. For more recently there have been thinkers who have deliberately sought to integrate “modern consciousness” within the tradition in a more radical way than any of the figures we have thus far studied.⁷, edited by Jacob Neusner, Chicago: University of Chicago Press, 1983, 147–164; David Singer, “The New Orthodox Theology,” *Modern Judaism* (forthcoming). They have argued that at least some values embedded in contemporary secular society – liberalism, personal autonomy, democracy, role equality between the sexes and pluralism – can be accommodated within halakhic Judaism. They have sought a larger role for the individual as against the community, for halakhic change as against stasis, and for the dignity of the self as against structures of authority.
+There is a third sense of the word. For more recently there have been thinkers who have deliberately sought to integrate “modern consciousness” within the tradition in a more radical way than any of the figures we have thus far studied.⁷ They have argued that at least some values embedded in contemporary secular society – liberalism, personal autonomy, democracy, role equality between the sexes and pluralism – can be accommodated within halakhic Judaism. They have sought a larger role for the individual as against the community, for halakhic change as against stasis, and for the dignity of the self as against structures of authority.
 
 footnotes:
-⁷ See Charles Liebman, “Religion and the Chaos of Modernity,” in Take Judaism, for Example
+⁷ See Charles Liebman, “Religion and the Chaos of Modernity,” in Take Judaism, for Example, edited by Jacob Neusner, Chicago: University of Chicago Press, 1983, 147–164; David Singer, “The New Orthodox Theology,” Modern Judaism (forthcoming).
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 27
@@ -3229,13 +3228,13 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/27](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/27)
 
 
-Emanuel Rackman (b. 1910), for example, has called for a “teleological” approach to halakhah which would allow for development within Jewish law according to a broad sense of its underlying purposes rather than a narrow sense of precedent.⁸, Tel Aviv: Greenfield (undated). Eliezer Berkovits (b. 1908), similarly, has argued the case for recovering the flexibility of Jewish law understood as “the Word intended for this hour, for this generation.”⁹ Faith, New York: Sanhedrin Press, 1976; *Not in Heaven*, New York: Ktav, 1983. More radically, David Hartman (b. 1931) has sketched a complete philosophy of Judaism “in terms of a covenantal anthropology that encourages human initiative and freedom and that is predicated on belief in human adequacy.”¹⁰, New York: Free Press, 1985. More radically still, Irving Greenberg (b. 1933) has outlined a post-Holocaust Judaism in which the very terms of the covenant have been rendered “voluntary.” Greenberg speaks of a “third era” in Jewish history, marked by religious pluralism and “holy secularity.”¹¹ (1980), *The Third Great Cycle in Jewish History* (1981) and *Voluntary Covenant* (1982). These thinkers are modern in a thoroughgoing sense. For they believe that Judaism is itself transformed in its encounter with modernity. To be sure, they seek to stay within the rabbinic tradition. But they believe that the tradition itself contains resources for change, and that it has in fact changed with each confrontation with a new social and intellectual order. But it is precisely here that the question arises: can Orthodoxy be modern in this sense and still be Orthodoxy?
+Emanuel Rackman (b. 1910), for example, has called for a “teleological” approach to halakhah which would allow for development within Jewish law according to a broad sense of its underlying purposes rather than a narrow sense of precedent.⁸ Eliezer Berkovits (b. 1908), similarly, has argued the case for recovering the flexibility of Jewish law understood as “the Word intended for this hour, for this generation.”⁹ More radically, David Hartman (b. 1931) has sketched a complete philosophy of Judaism “in terms of a covenantal anthropology that encourages human initiative and freedom and that is predicated on belief in human adequacy.”¹⁰ More radically still, Irving Greenberg (b. 1933) has outlined a post-Holocaust Judaism in which the very terms of the covenant have been rendered “voluntary.” Greenberg speaks of a “third era” in Jewish history, marked by religious pluralism and “holy secularity.”¹¹ These thinkers are modern in a thoroughgoing sense. For they believe that Judaism is itself transformed in its encounter with modernity. To be sure, they seek to stay within the rabbinic tradition. But they believe that the tradition itself contains resources for change, and that it has in fact changed with each confrontation with a new social and intellectual order. But it is precisely here that the question arises: can Orthodoxy be modern in this sense and still be Orthodoxy?
 
 footnotes:
-⁸ Emanuel Rackman, One Man’s Judaism
-⁹ See Eliezer Berkovits, Crisis and
-¹⁰ David Hartman, A Living Covenant
-¹¹ Irving Greenberg’s analysis is contained in three papers published by the National Jewish Resource Center: On the Third Era in Jewish History
+⁸ Emanuel Rackman, One Man’s Judaism, Tel Aviv: Greenfield (undated).
+⁹ See Eliezer Berkovits, Crisis and Faith, New York: Sanhedrin Press, 1976; Not in Heaven, New York: Ktav, 1983.
+¹⁰ David Hartman, A Living Covenant, New York: Free Press, 1985.
+¹¹ Irving Greenberg’s analysis is contained in three papers published by the National Jewish Resource Center: On the Third Era in Jewish History (1980), The Third Great Cycle in Jewish History (1981) and Voluntary Covenant (1982).
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 28
@@ -3243,10 +3242,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/28](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/28)
 
 
-For each of these philosophies stresses one side of the rabbinic tradition at the expense of another. There are tensions in Judaism between legal precedent and underlying purpose, halakhah and personal autonomy, religious authority and individual freedom. Indeed some positions – like Greenberg’s denominational pluralism – almost certainly lie outside tradition altogether. Admittedly, Rackman, Berkovits and Hartman are aware of contrary tendencies in Judaism. Hartman explicitly describes his approach to rabbinic texts as “selective.” His concern, he writes, is “to locate specific tendencies or possibilities within the rabbinic tradition that could be supportive of a covenantal religious anthropology capable of participating adequately in the challenges of modernity.”¹², 13. But is a selective reading of tradition still tradition? Is it not precisely an attempt to tailor tradition to a set of *a priori* ideological assumptions, rather than to let it speak with its own authoritative voice?
+For each of these philosophies stresses one side of the rabbinic tradition at the expense of another. There are tensions in Judaism between legal precedent and underlying purpose, halakhah and personal autonomy, religious authority and individual freedom. Indeed some positions – like Greenberg’s denominational pluralism – almost certainly lie outside tradition altogether. Admittedly, Rackman, Berkovits and Hartman are aware of contrary tendencies in Judaism. Hartman explicitly describes his approach to rabbinic texts as “selective.” His concern, he writes, is “to locate specific tendencies or possibilities within the rabbinic tradition that could be supportive of a covenantal religious anthropology capable of participating adequately in the challenges of modernity.”¹² But is a selective reading of tradition still tradition? Is it not precisely an attempt to tailor tradition to a set of *a priori* ideological assumptions, rather than to let it speak with its own authoritative voice?
 
 footnotes:
-¹² A Living Covenant
+¹² A Living Covenant, 13.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 29
@@ -3255,10 +3254,10 @@ footnotes:
 
 
 **IS ORTHODOXY CENTRIST?**
-So “modern” as an adjective describing Orthodoxy is redundant in the first sense, misleading in the second and contestable in the third. The same doubts apply to the adjective “centrist.” What is any kind of Orthodoxy to be centrist between? Between Orthodoxy and heterodoxy or halakhic and non-halakhic Judaisms there is no middle ground within tradition. Centrism, like the words right- and left-wing, is a term transferred to Judaism from the vocabulary of politics. Roger Scruton neatly defines the view espoused by centrists as “the supposed political position somewhere between the left and right, where political views are either sufficiently indeterminate, or sufficiently imbued with the spirit of compromise, to be thought acceptable to as large a body of citizens as would be capable of accepting anything.”¹³, London: Pan, 1983, 57. The use of such an adjective in a Jewish context is a significant symptom of the politicisation of religious life: a phenomenon which affects all sectors of contemporary Judaism and which deserves serious consideration in its own right. But even if its legitimacy is granted the same problems apply to religious as to political centrism: confrontational politics tend to favour clear alternatives over the vague attempt to “capture the middle ground.”
+So “modern” as an adjective describing Orthodoxy is redundant in the first sense, misleading in the second and contestable in the third. The same doubts apply to the adjective “centrist.” What is any kind of Orthodoxy to be centrist between? Between Orthodoxy and heterodoxy or halakhic and non-halakhic Judaisms there is no middle ground within tradition. Centrism, like the words right- and left-wing, is a term transferred to Judaism from the vocabulary of politics. Roger Scruton neatly defines the view espoused by centrists as “the supposed political position somewhere between the left and right, where political views are either sufficiently indeterminate, or sufficiently imbued with the spirit of compromise, to be thought acceptable to as large a body of citizens as would be capable of accepting anything.”¹³ The use of such an adjective in a Jewish context is a significant symptom of the politicisation of religious life: a phenomenon which affects all sectors of contemporary Judaism and which deserves serious consideration in its own right. But even if its legitimacy is granted the same problems apply to religious as to political centrism: confrontational politics tend to favour clear alternatives over the vague attempt to “capture the middle ground.”
 
 footnotes:
-¹³ Roger Scruton, A Dictionary of Political Thought
+¹³ Roger Scruton, A Dictionary of Political Thought, London: Pan, 1983, 57.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 30
@@ -3266,10 +3265,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/30](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/30)
 
 
-There is, to be sure, something more substantive to the idea of “centrism” within Orthodoxy. Maimonides spoke of the “middle way” between extremes as the ideal conduct of the *chakham* or sage.¹⁴, ch. 4; M.T. *Deot* 1. He was speaking of ethical character rather than communal policy, but there are suggestions in his work that the same applies here too: a balance must be struck whenever there is a conflict between two or more Jewish values. Many of the issues that have created controversy in Orthodoxy in the last two centuries have been of this kind. How was one to choose between social integration and segregation, or Torah and secular study, or concern for the position of women as against concern for the stability of traditional roles and institutions? If both sides of the equation are values within Judaism, as we would argue that they are, then a concern for the tradition as a whole dictates a careful balance between them.
+There is, to be sure, something more substantive to the idea of “centrism” within Orthodoxy. Maimonides spoke of the “middle way” between extremes as the ideal conduct of the *chakham* or sage.¹⁴ He was speaking of ethical character rather than communal policy, but there are suggestions in his work that the same applies here too: a balance must be struck whenever there is a conflict between two or more Jewish values. Many of the issues that have created controversy in Orthodoxy in the last two centuries have been of this kind. How was one to choose between social integration and segregation, or Torah and secular study, or concern for the position of women as against concern for the stability of traditional roles and institutions? If both sides of the equation are values within Judaism, as we would argue that they are, then a concern for the tradition as a whole dictates a careful balance between them.
 
 footnotes:
-¹⁴ Maimonides, Eight Chapters
+¹⁴ Maimonides, Eight Chapters, ch. 4; M.T. Deot 1.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 31
@@ -3285,10 +3284,10 @@ But that balance cannot be specified in advance. Consider one example: the stran
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/32](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/32)
 
 
-The principle of *Torah im Derekh Eretz* could not long survive. If Orthodox integrity demanded a principled withdrawal from the general Jewish community, the same argument applied with no less force to involvement in secular culture. In 1890, two years after succeeding Hirsch as the rabbi of Frankfurt, Breuer founded a yeshivah on the East European model. A major revision of Hirsch’s programme was under way. Hirsch’s daughter, Mrs. Solomon Breuer, wrote to R. Moses Sofer’s grandson, Shimon, that Hirsch had never intended *Torah im Derekh Eretz* as a universal norm.¹⁵ 2:1 (February 1982), 23–52. It was specifically limited to his own community and to the circumstances prevailing at the time. Thus began a process of reinterpretation which has continued ever since. Openness to secular culture was, on this view, a *hora’at sha’ah*, a temporary concession not a universal rule. It had been intended to combat the inroads of the Reform movement, or to comply with pressure from the state that all children receive a general education, or as a means to a professional or business career.
+The principle of *Torah im Derekh Eretz* could not long survive. If Orthodox integrity demanded a principled withdrawal from the general Jewish community, the same argument applied with no less force to involvement in secular culture. In 1890, two years after succeeding Hirsch as the rabbi of Frankfurt, Breuer founded a yeshivah on the East European model. A major revision of Hirsch’s programme was under way. Hirsch’s daughter, Mrs. Solomon Breuer, wrote to R. Moses Sofer’s grandson, Shimon, that Hirsch had never intended *Torah im Derekh Eretz* as a universal norm.¹⁵ It was specifically limited to his own community and to the circumstances prevailing at the time. Thus began a process of reinterpretation which has continued ever since. Openness to secular culture was, on this view, a *hora’at sha’ah*, a temporary concession not a universal rule. It had been intended to combat the inroads of the Reform movement, or to comply with pressure from the state that all children receive a general education, or as a means to a professional or business career.
 
 footnotes:
-¹⁵ See Samuel Heilman, “The Many Faces of Orthodoxy,” Modern Judaism
+¹⁵ See Samuel Heilman, “The Many Faces of Orthodoxy,” Modern Judaism 2:1 (February 1982), 23–52.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 33
@@ -3296,10 +3295,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/33](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/33)
 
 
-Exponents of Hirsch, among them Joseph, Isaac and Mordechai Breuer, R. Yechiel Weinberg, Dayan Grunfeld and Lord Jakobovits,¹⁶, London: Jewish Post, 1958; Immanuel Jakobovits, “Torah im Derekh Eretz Today” *L’Eylah* 20 (Autumn 1985), 36–41. have pointed out that Hirsch unquestionably believed otherwise. As Hirsch himself wrote, “We maintain that a familiarity with all those elements which lie at the root of present-day civilisation, and a study of all the subjects required for such an acquaintance, is of the highest necessity for the Jewish youth of our day as it was in fact at all times, and should be looked on as a religious duty.”¹⁷ For Hirsch, *Torah im Derekh Eretz* was permanent, not temporary; an obligation, not a concession. Nonetheless, the revisionists were essentially correct. The Hirschian synthesis was a *hora’at sha’ah*. It was a product of its time.
+Exponents of Hirsch, among them Joseph, Isaac and Mordechai Breuer, R. Yechiel Weinberg, Dayan Grunfeld and Lord Jakobovits,¹⁶ have pointed out that Hirsch unquestionably believed otherwise. As Hirsch himself wrote, “We maintain that a familiarity with all those elements which lie at the root of present-day civilisation, and a study of all the subjects required for such an acquaintance, is of the highest necessity for the Jewish youth of our day as it was in fact at all times, and should be looked on as a religious duty.”¹⁷ For Hirsch, *Torah im Derekh Eretz* was permanent, not temporary; an obligation, not a concession. Nonetheless, the revisionists were essentially correct. The Hirschian synthesis was a *hora’at sha’ah*. It was a product of its time.
 
 footnotes:
-¹⁶ See, for example, I. Grunfeld, Three Generations
+¹⁶ See, for example, I. Grunfeld, Three Generations, London: Jewish Post, 1958; Immanuel Jakobovits, “Torah im Derekh Eretz Today” L’Eylah 20 (Autumn 1985), 36–41.
 ¹⁷ Quoted in Grunfeld, 116.
 
 
@@ -3332,10 +3331,10 @@ This is not to say that halakhic rulings are subjective or historically conditio
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/37](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/37)
 
 
-An important conclusion follows. There is no meaningful ideological sense that can be attached to phrases like right-wing, left-wing or centrist, modern or traditional Orthodoxy. For there is no unitary, permanent ideological or institutional expression of the relationship between Judaism and its contemporary environment. There are instead as many modes as there are communities and generations. Orthodoxy developed in one way in nineteenth century Frankfurt, in another in Pressburg, and in yet other ways in England, France, Italy and Eastern Europe. Policies that were effective in one context were destructive in another. R. Azriel Hildesheimer (1820–1899), a commanding figure of both rabbinic and secular scholarship, was bitterly criticised as rabbi of Halberstadt in Hungary for his plans to create a modern rabbinic seminary. The same project was outstandingly successful in his subsequent home of Berlin. R. Yechiel Weinberg reports a telling episode. R. Israel Salanter, leader of the Mussar movement, visited Germany where he found R. Hildesheimer conducting a class in *Tenakh* and *Shulchan Arukh* for girls. He remarked: If a rabbi in Lithuania were to do likewise in his community he would certainly be removed from his position. And certainly, such is the law. But nonetheless I hope I can share R. Hildesheimer’s place in *Gan Eden*.¹⁸, 2:8.
+An important conclusion follows. There is no meaningful ideological sense that can be attached to phrases like right-wing, left-wing or centrist, modern or traditional Orthodoxy. For there is no unitary, permanent ideological or institutional expression of the relationship between Judaism and its contemporary environment. There are instead as many modes as there are communities and generations. Orthodoxy developed in one way in nineteenth century Frankfurt, in another in Pressburg, and in yet other ways in England, France, Italy and Eastern Europe. Policies that were effective in one context were destructive in another. R. Azriel Hildesheimer (1820–1899), a commanding figure of both rabbinic and secular scholarship, was bitterly criticised as rabbi of Halberstadt in Hungary for his plans to create a modern rabbinic seminary. The same project was outstandingly successful in his subsequent home of Berlin. R. Yechiel Weinberg reports a telling episode. R. Israel Salanter, leader of the Mussar movement, visited Germany where he found R. Hildesheimer conducting a class in *Tenakh* and *Shulchan Arukh* for girls. He remarked: If a rabbi in Lithuania were to do likewise in his community he would certainly be removed from his position. And certainly, such is the law. But nonetheless I hope I can share R. Hildesheimer’s place in *Gan Eden*.¹⁸
 
 footnotes:
-¹⁸ Responsa Seridei Esh
+¹⁸ Responsa Seridei Esh, 2:8.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 38
@@ -3352,11 +3351,11 @@ The point is crucial, for it allows us to recover perspectives that have been ob
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/39](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/39)
 
 
-First, apparent conflicts may not be real. Let us imagine hypothetically a single halakhic authority in two different situations, first as rabbi of a “nominally Orthodox” congregation, subsequently as the head of a yeshivah. Some of the rulings he would give – precisely on controversial topics such as the permissibility of secular study, or mixed youth groups, or the place of women in the community – would vary systematically between the two contexts. To be sure, his rulings on other issues – the permissibility of certain kinds of medical operation for example – would not. Nor does it follow that his halakhic principles will have changed. It may simply be that as a congregational rabbi he was constrained by such principles as “Just as it is a mitzvah to say that which will be heeded, so it is a mitzvah not to say that which will not be heeded,”¹⁹ 65b. or “Better that they sin unwittingly than knowingly.”²⁰ 30a, *Shabbat* 148b. But there are areas in which a halakhic ruling is specific to a given time, place and circumstance.
+First, apparent conflicts may not be real. Let us imagine hypothetically a single halakhic authority in two different situations, first as rabbi of a “nominally Orthodox” congregation, subsequently as the head of a yeshivah. Some of the rulings he would give – precisely on controversial topics such as the permissibility of secular study, or mixed youth groups, or the place of women in the community – would vary systematically between the two contexts. To be sure, his rulings on other issues – the permissibility of certain kinds of medical operation for example – would not. Nor does it follow that his halakhic principles will have changed. It may simply be that as a congregational rabbi he was constrained by such principles as “Just as it is a mitzvah to say that which will be heeded, so it is a mitzvah not to say that which will not be heeded,”¹⁹ or “Better that they sin unwittingly than knowingly.”²⁰ But there are areas in which a halakhic ruling is specific to a given time, place and circumstance.
 
 footnotes:
-¹⁹ Yevamot
-²⁰ Beitzah
+¹⁹ Yevamot 65b.
+²⁰ Beitzah 30a, Shabbat 148b.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 40
@@ -3364,10 +3363,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/40](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/40)
 
 
-Many of the apparent conflicts between “left-wing,” “right-wing” and “centrist” Orthodoxy have been of just this kind. For they have different constituencies. The natural constituency of “centrism” is the synagogue. That of “right-wing” Orthodoxy is the yeshivah or Chassidic community. The context of “left-wing” Orthodoxy is usually academic or intellectual: the university or college campus. The challenges of these three kinds of environment are quite different from one another, and what is an appropriate response to one may be inappropriate to the other. Genuine conflict arises when rulings are divorced from their context and asserted as universal norms. The talmudic literature guarded against this by preserving conflicting judgements within the same tradition, as if to say that there are circumstances in which one judgement is germane and others in which another is more apposite. There are times when the Talmud is explicit; this ruling applies to us, that to them;²¹ 44a and generally. this to Israel, that to Babylon; this to the “early generations,” that to the “later generations”; this to the “pious,” that to the average person.
+Many of the apparent conflicts between “left-wing,” “right-wing” and “centrist” Orthodoxy have been of just this kind. For they have different constituencies. The natural constituency of “centrism” is the synagogue. That of “right-wing” Orthodoxy is the yeshivah or Chassidic community. The context of “left-wing” Orthodoxy is usually academic or intellectual: the university or college campus. The challenges of these three kinds of environment are quite different from one another, and what is an appropriate response to one may be inappropriate to the other. Genuine conflict arises when rulings are divorced from their context and asserted as universal norms. The talmudic literature guarded against this by preserving conflicting judgements within the same tradition, as if to say that there are circumstances in which one judgement is germane and others in which another is more apposite. There are times when the Talmud is explicit; this ruling applies to us, that to them;²¹ this to Israel, that to Babylon; this to the “early generations,” that to the “later generations”; this to the “pious,” that to the average person.
 
 footnotes:
-²¹ Berakhot
+²¹ Berakhot 44a and generally.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 41
@@ -3391,10 +3390,10 @@ Much conflict and confusion has followed failure to observe this fact. The vast 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/43](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/43)
 
 
-There are other consequences. For example, it is sometimes lamented that “modern Orthodox” or “religious Zionist” yeshivot and yeshivah high schools have moved away from their original ideologies toward a more traditionalist disdain for secular education and “narrow, particularistic, authoritarian” values.²² (Fall/Winter 1979), 25–34. But this is inevitable. The natural environment of traditionalism – its *Sitz-im-Leben* – is the enclosed, segregated community. The one leads to the other. “Modern” Orthodoxy will always have difficulties in creating its own yeshivot, for its place and role lie elsewhere, namely, in congregational life. The real crisis of “modern” Orthodoxy has been the sharp split between yeshivot and congregations. Few figures today combine – as was once the norm – the roles of yeshivah head and communal rabbi. This leads to a concentration of *poskim,* halakhic authorities, in yeshivot. Relatively few have had experience of congregations. What follows is an inevitable distance between halakhic rulings and the realities and traditions of congregational life. This leads to the “crisis of legitimacy” experienced by many congregational rabbis.
+There are other consequences. For example, it is sometimes lamented that “modern Orthodox” or “religious Zionist” yeshivot and yeshivah high schools have moved away from their original ideologies toward a more traditionalist disdain for secular education and “narrow, particularistic, authoritarian” values.²² But this is inevitable. The natural environment of traditionalism – its *Sitz-im-Leben* – is the enclosed, segregated community. The one leads to the other. “Modern” Orthodoxy will always have difficulties in creating its own yeshivot, for its place and role lie elsewhere, namely, in congregational life. The real crisis of “modern” Orthodoxy has been the sharp split between yeshivot and congregations. Few figures today combine – as was once the norm – the roles of yeshivah head and communal rabbi. This leads to a concentration of *poskim,* halakhic authorities, in yeshivot. Relatively few have had experience of congregations. What follows is an inevitable distance between halakhic rulings and the realities and traditions of congregational life. This leads to the “crisis of legitimacy” experienced by many congregational rabbis.
 
 footnotes:
-²² Lawrence Kaplan, “Education and Ideology in Religious Zionism Today,” Forum
+²² Lawrence Kaplan, “Education and Ideology in Religious Zionism Today,” Forum (Fall/Winter 1979), 25–34.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 44
@@ -3411,10 +3410,10 @@ There is another consequence. The closer Orthodoxy comes to the social processes
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/45](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/45)
 
 
-This brings us back to the idea of *Torah im Derekh Eretz*. It is sometimes supposed that the phrase means that there is a definitive synthesis, whether of the kind envisaged by Hirsch or along the lines set out by R. Kook, between Judaism and secular culture. There is, we suggest, no such thing, for there is no stable entity that can be designated as secular culture. Culture is a process, not a state. It is fluid and constantly in motion. It follows that *Torah im Derekh Eretz* is itself a process rather than an achievement. Dayan Grunfeld, himself a follower and translator of Hirsch, defined *Torah im Derekh Eretz* as “the relationship between Torah and the civilisation of a given epoch”²³, 8. or “the proclamation of the sovereignty of the Torah within any given civilisation.”²⁴ This is a far more general idea than that espoused by Hirsch, and leaves open the possibility that there may, at any given moment, be no synthesis available. We believe that this is a more accurate way of describing the relationship between Torah and the ethos of the age.
+This brings us back to the idea of *Torah im Derekh Eretz*. It is sometimes supposed that the phrase means that there is a definitive synthesis, whether of the kind envisaged by Hirsch or along the lines set out by R. Kook, between Judaism and secular culture. There is, we suggest, no such thing, for there is no stable entity that can be designated as secular culture. Culture is a process, not a state. It is fluid and constantly in motion. It follows that *Torah im Derekh Eretz* is itself a process rather than an achievement. Dayan Grunfeld, himself a follower and translator of Hirsch, defined *Torah im Derekh Eretz* as “the relationship between Torah and the civilisation of a given epoch”²³ or “the proclamation of the sovereignty of the Torah within any given civilisation.”²⁴ This is a far more general idea than that espoused by Hirsch, and leaves open the possibility that there may, at any given moment, be no synthesis available. We believe that this is a more accurate way of describing the relationship between Torah and the ethos of the age.
 
 footnotes:
-²³ Three Generations
+²³ Three Generations, 8.
 ²⁴ Ibid., 12.
 
 
@@ -3447,11 +3446,11 @@ Tradition renews itself through its encounter with the new. It atrophies wheneve
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/49](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/49)
 
 
-There are no static traditions, least of all the tradition of modernity. Those who sought to create a liberal tradition out of the work of Hirsch, R. Kook and R. Soloveitchik quickly discovered that all three could be cited on the opposite side of the argument. The Hirsch who wrote the *Nineteen Letters* was also the Hirsch who advocated Orthodox secession and segregation from the general community. As Samuel Heilman has noted, Hirsch became “a hero of a traditional Orthodoxy no less than he had earlier become the ideal of those drawn to modernity.”²⁵ The R. Kook who wrote of the inner harmony pulsating through creation became, after the Six Day War, the inspiration of the ultra-nationalist Gush Emunim, and in the 1980s of the *machteret,* the religiously motivated “underground” group that perpetrated acts of terrorism against Arab targets.²⁶ 1:2 (Winter 1985) and 2:1 (Fall/Winter 1985). The R. Soloveitchik who valued human creativity at the beginning of “The Lonely Man of Faith” was also the R. Soloveitchik who delivered a crushing assault on secularism at its end.
+There are no static traditions, least of all the tradition of modernity. Those who sought to create a liberal tradition out of the work of Hirsch, R. Kook and R. Soloveitchik quickly discovered that all three could be cited on the opposite side of the argument. The Hirsch who wrote the *Nineteen Letters* was also the Hirsch who advocated Orthodox secession and segregation from the general community. As Samuel Heilman has noted, Hirsch became “a hero of a traditional Orthodoxy no less than he had earlier become the ideal of those drawn to modernity.”²⁵ The R. Kook who wrote of the inner harmony pulsating through creation became, after the Six Day War, the inspiration of the ultra-nationalist Gush Emunim, and in the 1980s of the *machteret,* the religiously motivated “underground” group that perpetrated acts of terrorism against Arab targets.²⁶ The R. Soloveitchik who valued human creativity at the beginning of “The Lonely Man of Faith” was also the R. Soloveitchik who delivered a crushing assault on secularism at its end.
 
 footnotes:
 ²⁵ “The Many Faces of Orthodoxy,” 50.
-²⁶ On the issues involved, see the collection of articles in Morasha
+²⁶ On the issues involved, see the collection of articles in Morasha 1:2 (Winter 1985) and 2:1 (Fall/Winter 1985).
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 50
@@ -3492,10 +3491,10 @@ What, then, are the issues that shape the agenda of future Orthodox thought? The
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/54](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/54)
 
 
-Let us restate them. The first is *Torah im Derekh Eretz*, the meeting between Torah and contemporary culture. But here we must divest ourselves of *a priori* expectations as to what that meeting will yield. Hirsch and before him Saadia Gaon believed it would yield a kind of static synthesis, convergence on a single truth from different starting points. R. Kook – as to some extent did Maimonides – anticipated that it would produce a more enveloping synthesis, a unity of the disciplines. R. Soloveitchik – not unlike Judah Halevi – foresaw conflict. There is, for them, no ultimate meeting point between the universalism of secular thought and the particularism of revelation and covenant. The comparisons between these modern thinkers and their medieval predecessors are tentative and analogies could be drawn in different ways. What they have in common, though, is what Quentin Skinner calls a predilection for the “Grand Theory,”²⁷, edited by Quentin Skinner, Cambridge: Cambridge University Press, 1985. a framework of prior expectation, in this case as to the outcome of the encounter between Torah and secular civilisation.
+Let us restate them. The first is *Torah im Derekh Eretz*, the meeting between Torah and contemporary culture. But here we must divest ourselves of *a priori* expectations as to what that meeting will yield. Hirsch and before him Saadia Gaon believed it would yield a kind of static synthesis, convergence on a single truth from different starting points. R. Kook – as to some extent did Maimonides – anticipated that it would produce a more enveloping synthesis, a unity of the disciplines. R. Soloveitchik – not unlike Judah Halevi – foresaw conflict. There is, for them, no ultimate meeting point between the universalism of secular thought and the particularism of revelation and covenant. The comparisons between these modern thinkers and their medieval predecessors are tentative and analogies could be drawn in different ways. What they have in common, though, is what Quentin Skinner calls a predilection for the “Grand Theory,”²⁷ a framework of prior expectation, in this case as to the outcome of the encounter between Torah and secular civilisation.
 
 footnotes:
-²⁷ The Return of Grand Theory in the Human Sciences
+²⁷ The Return of Grand Theory in the Human Sciences, edited by Quentin Skinner, Cambridge: Cambridge University Press, 1985.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 55
@@ -3511,12 +3510,12 @@ We have argued for a more modest, case by case approach. The strength of *Torah 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/56](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/56)
 
 
-Consider a small, or perhaps not so small, example. Sol Roth, in his recent book *Halakhah and Politics: The Jewish Idea of a State*,²⁸, New York: Ktav, 1988. argues that within limits Judaism is compatible with democracy, individualism and human rights. At the same time Gershon Weiler’s *Jewish Theocracy* appeared in English.²⁹, Leiden: Brill, 1988. Weiler, an Israeli secularist, argues that rabbinic Judaism is radically incompatible with politics and a liberal, democratic state. Weiler is opposed to Judaism, but the same point has been made in the name of Judaism by Neturei Karta, opponents of the state of Israel on religious grounds, and by religious nationalists like Meir Kahane who has argued that “there is a potential confrontation between the Zionist Jewish state…and modern ideas of democracy and citizenship.”³⁰, London: I. B. Tauris, 1988, 188.
+Consider a small, or perhaps not so small, example. Sol Roth, in his recent book *Halakhah and Politics: The Jewish Idea of a State*,²⁸ argues that within limits Judaism is compatible with democracy, individualism and human rights. At the same time Gershon Weiler’s *Jewish Theocracy* appeared in English.²⁹ Weiler, an Israeli secularist, argues that rabbinic Judaism is radically incompatible with politics and a liberal, democratic state. Weiler is opposed to Judaism, but the same point has been made in the name of Judaism by Neturei Karta, opponents of the state of Israel on religious grounds, and by religious nationalists like Meir Kahane who has argued that “there is a potential confrontation between the Zionist Jewish state…and modern ideas of democracy and citizenship.”³⁰
 
 footnotes:
-²⁸ Sol Roth, Halakhah and Politics: The Jewish Idea of a State
-²⁹ Gershon Weiler, Jewish Theocracy
-³⁰ Quoted in Yehoshafat Harkabi, Israel’s Fateful Decisions
+²⁸ Sol Roth, Halakhah and Politics: The Jewish Idea of a State, New York: Ktav, 1988.
+²⁹ Gershon Weiler, Jewish Theocracy, Leiden: Brill, 1988.
+³⁰ Quoted in Yehoshafat Harkabi, Israel’s Fateful Decisions, London: I. B. Tauris, 1988, 188.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 57
@@ -3541,10 +3540,10 @@ One of the most serious contemporary threats to Judaism as a living tradition is
 
 
 ***TIKKUN OLAM*****AND RELIGIOUS ZIONISM*****
-*Arising immediately out of this is what Maimonides listed as one of the aims of the halakhic system, *tikkun olam*, “the perfection of the world,” or as we might more modestly translate it, “the establishment of society.”³¹ 1:2. In both biblical and rabbinic thought, Judaism is actively concerned with society as well as self. This is implicit in the very concepts of mitzvah and halakhah – of religious truth as expressed not only or even primarily in terms of personal experience, but also in terms of *law*. Law governs communities. It creates societies. And it is this fact that has become intensely problematic in the modern world.
+*Arising immediately out of this is what Maimonides listed as one of the aims of the halakhic system, *tikkun olam*, “the perfection of the world,” or as we might more modestly translate it, “the establishment of society.”³¹ In both biblical and rabbinic thought, Judaism is actively concerned with society as well as self. This is implicit in the very concepts of mitzvah and halakhah – of religious truth as expressed not only or even primarily in terms of personal experience, but also in terms of *law*. Law governs communities. It creates societies. And it is this fact that has become intensely problematic in the modern world.
 
 footnotes:
-³¹ M.T. Mamrim
+³¹ M.T. Mamrim 1:2.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 60
@@ -3552,11 +3551,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/60](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/60)
 
 
-For secularisation, as we now know, does not result in the eclipse of religion. Instead it transfers it from the public to the private domain. There, it is experienced not as societal norm but as personal commitment: not as *law* but as *choice*.³², New York: Doubleday, 1967. This affects all modes of religious behaviour, from the most liberal to the most conservative. For liberal Judaisms, such as Reform, it results in the substitution of choice for law altogether, so that personal autonomy is seen as the central value of Judaism.³³ 4:1 (February 1984), 39–56. Some Reform thinkers still use the word “halakhah,” but the word has been robbed of its traditional sense. The impact on traditionalist Orthodoxy is quite different but no less profound. Orthodoxy comes to be identified with voluntary communities, above all the yeshivah, instead of with the Jewish people as a whole. Instead of being seen as the law of a people, halakhah is experienced as the code of those who volunteer to be bound by it, a choosing elite.
+For secularisation, as we now know, does not result in the eclipse of religion. Instead it transfers it from the public to the private domain. There, it is experienced not as societal norm but as personal commitment: not as *law* but as *choice*.³² This affects all modes of religious behaviour, from the most liberal to the most conservative. For liberal Judaisms, such as Reform, it results in the substitution of choice for law altogether, so that personal autonomy is seen as the central value of Judaism.³³ Some Reform thinkers still use the word “halakhah,” but the word has been robbed of its traditional sense. The impact on traditionalist Orthodoxy is quite different but no less profound. Orthodoxy comes to be identified with voluntary communities, above all the yeshivah, instead of with the Jewish people as a whole. Instead of being seen as the law of a people, halakhah is experienced as the code of those who volunteer to be bound by it, a choosing elite.
 
 footnotes:
-³² Peter Berger, The Sacred Canopy
-³³ See Eugene Borowitz, “The Autonomous Jewish Self,” Modern ­Judaism
+³² Peter Berger, The Sacred Canopy, New York: Doubleday, 1967.
+³³ See Eugene Borowitz, “The Autonomous Jewish Self,” Modern ­Judaism 4:1 (February 1984), 39–56.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 61
@@ -3588,11 +3587,11 @@ But there was a third strand of religious Zionist thought which remains tantalis
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/64](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/64)
 
 
-Israel is the one place Jews can today seek to construct a Jewish and Judaic public culture. It “expands the possible range of halakhic involvement” as David Hartman puts it, to include “the moral quality of the army, social and economic disparities and deprivations, the exercise of power moderated by moral sensitivities, attitudes toward minorities and the stranger, tolerance and freedom of conscience,”³⁴ 7:3 (October 1987), 229–252. It is the sole remaining Judaic context in which society can become the vehicle for – in Aharon Lichtenstein’s striking phrase – “collective beatitude.”³⁵, edited by Arthur A. Cohen, New York: Harper and Row, 1970, 423.
+Israel is the one place Jews can today seek to construct a Jewish and Judaic public culture. It “expands the possible range of halakhic involvement” as David Hartman puts it, to include “the moral quality of the army, social and economic disparities and deprivations, the exercise of power moderated by moral sensitivities, attitudes toward minorities and the stranger, tolerance and freedom of conscience,”³⁴ It is the sole remaining Judaic context in which society can become the vehicle for – in Aharon Lichtenstein’s striking phrase – “collective beatitude.”³⁵
 
 footnotes:
-³⁴ David Hartman, “The Challenge of Modern Israel to Traditional Judaism.” Modern Judaism
-³⁵ Aharon Lichtenstein, “Religion and State: The Case for Interaction” in Arguments and Doctrines
+³⁴ David Hartman, “The Challenge of Modern Israel to Traditional Judaism.” Modern Judaism 7:3 (October 1987), 229–252.
+³⁵ Aharon Lichtenstein, “Religion and State: The Case for Interaction” in Arguments and Doctrines, edited by Arthur A. Cohen, New York: Harper and Row, 1970, 423.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 65
@@ -3633,10 +3632,10 @@ These identifications are no longer adequate. Politically Jews, whether in Israe
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/69](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/69)
 
 
-Warnock’s remark arose in the context of the Committee of Inquiry she chaired, at the invitation of the British Government, into human fertilisation and embryology (1982–1984). It raised important issues of medical ethics, but it raised them against the backdrop of a morally diverse society. Her opening observations are significant: “In our pluralistic society it is not to be expected that any one set of principles can be enunciated to be completely accepted by everyone. This is not to say…that there is no shared morality whatever. The law…sets out a broad framework for what is morally acceptable within society.… Within the broad limits of legislation there is room for different, and perhaps much more stringent, moral rules.”³⁶, Oxford: Blackwell, 1985, 2–3.
+Warnock’s remark arose in the context of the Committee of Inquiry she chaired, at the invitation of the British Government, into human fertilisation and embryology (1982–1984). It raised important issues of medical ethics, but it raised them against the backdrop of a morally diverse society. Her opening observations are significant: “In our pluralistic society it is not to be expected that any one set of principles can be enunciated to be completely accepted by everyone. This is not to say…that there is no shared morality whatever. The law…sets out a broad framework for what is morally acceptable within society.… Within the broad limits of legislation there is room for different, and perhaps much more stringent, moral rules.”³⁶
 
 footnotes:
-³⁶ Mary Warnock, A Question of Life
+³⁶ Mary Warnock, A Question of Life, Oxford: Blackwell, 1985, 2–3.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 70
@@ -3644,10 +3643,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/70](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/70)
 
 
-This distinction between a public legal code and a more demanding moral community comes close to the classic Jewish distinction between the *sheva mitzvot bnei noach*, the Noachide commands binding on humanity as such,³⁷, New York: The Edward Mellen Press, 1983. and the more rigorous demands – 613 commandments – binding specifically on Jews as the people of the covenant. A Jewish ethic that responded to a pluralist society would therefore have to make a rigorous distinction between “Jewish” and “Noachide” halakhah. It is just this that the rabbinic tradition is unusually, perhaps uniquely, well poised to do. But here too the quality of Jewish responses has been low, sometimes failing even to make this elementary distinction between the rules that bind Jews, and those that, according to Jewish sources, bind society as such. There is room here for a renewal of a neglected, because not previously urgent, branch of Jewish thought.
+This distinction between a public legal code and a more demanding moral community comes close to the classic Jewish distinction between the *sheva mitzvot bnei noach*, the Noachide commands binding on humanity as such,³⁷ and the more rigorous demands – 613 commandments – binding specifically on Jews as the people of the covenant. A Jewish ethic that responded to a pluralist society would therefore have to make a rigorous distinction between “Jewish” and “Noachide” halakhah. It is just this that the rabbinic tradition is unusually, perhaps uniquely, well poised to do. But here too the quality of Jewish responses has been low, sometimes failing even to make this elementary distinction between the rules that bind Jews, and those that, according to Jewish sources, bind society as such. There is room here for a renewal of a neglected, because not previously urgent, branch of Jewish thought.
 
 footnotes:
-³⁷ One of the few recent studies of the issue is David Novak, The Image of the Non-Jew in Judaism: An Historical and Constructive Study of the Noahide Laws
+³⁷ One of the few recent studies of the issue is David Novak, The Image of the Non-Jew in Judaism: An Historical and Constructive Study of the Noahide Laws, New York: The Edward Mellen Press, 1983.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 71
@@ -3663,11 +3662,11 @@ The issue is of more than academic concern. Jews in the diaspora are occupied in
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/72](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/72)
 
 
-Which takes us back to one of the key words of “modern” Orthodoxy: *synthesis*. The word has standardly been applied to education and culture – to the idea that some fusion is possible of Judaism and secular disciplines. We have argued that synthesis in this sense may simply not be available. It depends on the state of secular culture. What is more religiously interesting is the idea of synthesis as applied to an individual life. Here it is a value long recognised in the rabbinic tradition under the rubric of “let all your deeds be for the sake of Heaven”³⁸ 2:15; see also *Avot de-Rabbi Nathan* (2), 30; *Beitzah* 16a. or, as Maimonides put it, “directing the powers of the soul toward a single goal.”³⁹, Maimonides’ introduction to his commentary to Mishnah, *Avot*. That tradition recognises such a value makes it dear that compartmentalisation cannot be a religious ideal.
+Which takes us back to one of the key words of “modern” Orthodoxy: *synthesis*. The word has standardly been applied to education and culture – to the idea that some fusion is possible of Judaism and secular disciplines. We have argued that synthesis in this sense may simply not be available. It depends on the state of secular culture. What is more religiously interesting is the idea of synthesis as applied to an individual life. Here it is a value long recognised in the rabbinic tradition under the rubric of “let all your deeds be for the sake of Heaven”³⁸ or, as Maimonides put it, “directing the powers of the soul toward a single goal.”³⁹ That tradition recognises such a value makes it dear that compartmentalisation cannot be a religious ideal.
 
 footnotes:
-³⁸ M. Avot
-³⁹ The title of the fifth of the Eight Chapters
+³⁸ M. Avot 2:15; see also Avot de-Rabbi Nathan (2), 30; Beitzah 16a.
+³⁹ The title of the fifth of the Eight Chapters, Maimonides’ introduction to his commentary to Mishnah, Avot.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 73
@@ -3675,10 +3674,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/73](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/73)
 
 
-The question then is: What is it to live one’s life in accordance with Jewish law and values as a doctor, lawyer, academic, businessman, industrialist, or any of the countless other occupations in which Jews are engaged, when the people with whom one deals are not Jews or if they are, are not bound by halakhah? Orthodox thought has been almost totally silent on this question. It has disattended it, as if to say that only within Jewish contexts can behaviour be coherently Jewish. But this is to withdraw from the challenge of both religious Zionism and of post-emancipation diaspora life: of living in a non-religious society on the one hand and a non-Jewish one on the other. Can it be that the vast literature of Torah has *no* answer to this question, which today encompasses most dilemmas of most Jews most of the time? Against this we must reaffirm the faith of Ben Bag-Bag: “Study the Torah again and again, for everything is contained in it.”⁴⁰ 5:25.
+The question then is: What is it to live one’s life in accordance with Jewish law and values as a doctor, lawyer, academic, businessman, industrialist, or any of the countless other occupations in which Jews are engaged, when the people with whom one deals are not Jews or if they are, are not bound by halakhah? Orthodox thought has been almost totally silent on this question. It has disattended it, as if to say that only within Jewish contexts can behaviour be coherently Jewish. But this is to withdraw from the challenge of both religious Zionism and of post-emancipation diaspora life: of living in a non-religious society on the one hand and a non-Jewish one on the other. Can it be that the vast literature of Torah has *no* answer to this question, which today encompasses most dilemmas of most Jews most of the time? Against this we must reaffirm the faith of Ben Bag-Bag: “Study the Torah again and again, for everything is contained in it.”⁴⁰
 
 footnotes:
-⁴⁰ Avot
+⁴⁰ Avot 5:25.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 74
@@ -3686,10 +3685,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/74](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/74)
 
 
-It was Franz Rosenzweig who was most perceptive about this impoverishment of Orthodoxy. He argued instead that “Exactly those things generally rendered permissible by Orthodoxy must be given a Jewish form” and insisted that “the two worlds, the one of the Jewishly forbidden and the one of the ‘permissible’ extra-Jewish, flow into one another.”⁴¹, edited by N. N. Glatzer, New York: Schocken, 1955, 83, 84. Rosenzweig’s ideal of the Jew was of a person who had “prepared himself quite simply to have everything that happens to him, inwardly and outwardly, happen to him in a *Jewish way*.”⁴² What that means, remains obscure. Once again, the Grand Theory exists; its detailed working out does not.
+It was Franz Rosenzweig who was most perceptive about this impoverishment of Orthodoxy. He argued instead that “Exactly those things generally rendered permissible by Orthodoxy must be given a Jewish form” and insisted that “the two worlds, the one of the Jewishly forbidden and the one of the ‘permissible’ extra-Jewish, flow into one another.”⁴¹ Rosenzweig’s ideal of the Jew was of a person who had “prepared himself quite simply to have everything that happens to him, inwardly and outwardly, happen to him in a *Jewish way*.”⁴² What that means, remains obscure. Once again, the Grand Theory exists; its detailed working out does not.
 
 footnotes:
-⁴¹ Franz Rosenzweig, “The Builders: Concerning Jewish Law” in On Jewish Learning
+⁴¹ Franz Rosenzweig, “The Builders: Concerning Jewish Law” in On Jewish Learning, edited by N. N. Glatzer, New York: Schocken, 1955, 83, 84.
 ⁴² Franz Rosenzweig, “Towards a Renaissance of Jewish Learning,” in Glatzer, op. cit., 66.
 
 
@@ -3698,10 +3697,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/75](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/75)
 
 
-Here then is the proper sphere of the search for synthesis. It will be created not in the house of study but in a series of existential models: the employer, perhaps, who creates new ways of acting humanely to employees, or the architect who enhances the urban environment, or the industrialist who reinvigorates an area of inner-city depression. There is no way of specifying in advance the way a life can be a model of *kiddush ha-Shem* or *tikkun olam*, of sanctifying God’s name or perfecting society. There are potentially as many ways as there are human lives. Something of this lies behind the stunning remark of the sages: “The Holy One, blessed be He, made every person in the stamp of the first human being, yet not one of them resembles his fellow. Therefore every person is obliged to say: The world was created for my sake.”⁴³ 4:5.
+Here then is the proper sphere of the search for synthesis. It will be created not in the house of study but in a series of existential models: the employer, perhaps, who creates new ways of acting humanely to employees, or the architect who enhances the urban environment, or the industrialist who reinvigorates an area of inner-city depression. There is no way of specifying in advance the way a life can be a model of *kiddush ha-Shem* or *tikkun olam*, of sanctifying God’s name or perfecting society. There are potentially as many ways as there are human lives. Something of this lies behind the stunning remark of the sages: “The Holy One, blessed be He, made every person in the stamp of the first human being, yet not one of them resembles his fellow. Therefore every person is obliged to say: The world was created for my sake.”⁴³
 
 footnotes:
-⁴³ M. Sanhedrin
+⁴³ M. Sanhedrin 4:5.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 76
@@ -3718,11 +3717,11 @@ Each life presents a unique set of possibilities for sanctification. Yet there i
 
 
 **RECOVERING FAITH**
-The last and perhaps the most urgent task of Orthodoxy in modernity is to think a way forward to recovering the substantive reality of *knesset Yisrael*, the Jewish people as a single entity standing before God. On this, I have written extensively elsewhere,⁴⁴ and *One People? Tradition, Modernity and Jewish Unity*. as has Michael Wyschogrod in his impressive theological study, *The Body of Faith*.⁴⁵ Minneapolis: Seabury Press, 1983. Suffice it to say that there is a deep inner contradiction between an Orthodoxy which acts as if it were one denomination among others in the Jewish world, and which at the same time believes as a matter of deepest principle that there are no denominations within Judaism: that Judaism is either Orthodox or it is not Judaism. If Orthodoxy is to act responsibly toward the whole Jewish world and not simply toward its own immediate constituency, there are deep dilemmas to be faced about its relationship with secular and non-Orthodox Jews. It cannot consistently embrace pluralism, the view that a secular or non-halakhic reading of tradition is legitimate. But it cannot withdraw altogether into segregation without abdicating the responsibilities of religious leadership.
+The last and perhaps the most urgent task of Orthodoxy in modernity is to think a way forward to recovering the substantive reality of *knesset Yisrael*, the Jewish people as a single entity standing before God. On this, I have written extensively elsewhere,⁴⁴ as has Michael Wyschogrod in his impressive theological study, *The Body of Faith*.⁴⁵ Suffice it to say that there is a deep inner contradiction between an Orthodoxy which acts as if it were one denomination among others in the Jewish world, and which at the same time believes as a matter of deepest principle that there are no denominations within Judaism: that Judaism is either Orthodox or it is not Judaism. If Orthodoxy is to act responsibly toward the whole Jewish world and not simply toward its own immediate constituency, there are deep dilemmas to be faced about its relationship with secular and non-Orthodox Jews. It cannot consistently embrace pluralism, the view that a secular or non-halakhic reading of tradition is legitimate. But it cannot withdraw altogether into segregation without abdicating the responsibilities of religious leadership.
 
 footnotes:
-⁴⁴ In my forthcoming books, Traditional Alternatives
-⁴⁵ Michael Wyschogrod, The Body of Faith,
+⁴⁴ In my forthcoming books, Traditional Alternatives and One People? Tradition, Modernity and Jewish Unity.
+⁴⁵ Michael Wyschogrod, The Body of Faith, Minneapolis: Seabury Press, 1983.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 78
@@ -3730,11 +3729,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/78](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/78)
 
 
-There are problems here that have not been seriously confronted by religious thought, so insoluble do they seem. Once again though let us reiterate that the task of Torah is not necessarily to find solutions. In part it is to frame problems and point the way, if necessary an inch at a time, to making them less intractable. The second half of the final book of Maimonides’ *Guide for the Perplexed* is dedicated to the proposition that religious ideals cannot be legislated suddenly and immediately in the human situation. There is slow progress from less to more perfect states.⁴⁶ 3, 32. Religious leadership for Maimonides – and in this respect it comes closest to *imitatio Dei* – is a matter of the governance of a total society.⁴⁷ 1, 54; 2, 40; 3, 54. The challenge of Jewish leadership in the past two centuries has been to exercise that governance over a Jewish people many of whom have become alienated from Jewish law and faith, and in the absence of any coercive powers. That religious leadership has for the most part retreated into enclaves where its authority remains strong has perhaps been inevitable, but it is a measure of the challenge that still lies ahead.
+There are problems here that have not been seriously confronted by religious thought, so insoluble do they seem. Once again though let us reiterate that the task of Torah is not necessarily to find solutions. In part it is to frame problems and point the way, if necessary an inch at a time, to making them less intractable. The second half of the final book of Maimonides’ *Guide for the Perplexed* is dedicated to the proposition that religious ideals cannot be legislated suddenly and immediately in the human situation. There is slow progress from less to more perfect states.⁴⁶ Religious leadership for Maimonides – and in this respect it comes closest to *imitatio Dei* – is a matter of the governance of a total society.⁴⁷ The challenge of Jewish leadership in the past two centuries has been to exercise that governance over a Jewish people many of whom have become alienated from Jewish law and faith, and in the absence of any coercive powers. That religious leadership has for the most part retreated into enclaves where its authority remains strong has perhaps been inevitable, but it is a measure of the challenge that still lies ahead.
 
 footnotes:
-⁴⁶ See especially Guide for the Perplexed
-⁴⁷ See Guide
+⁴⁶ See especially Guide for the Perplexed 3, 32.
+⁴⁷ See Guide 1, 54; 2, 40; 3, 54.
 
 
 ###### Tradition in an Untraditional Age, RESPONSES TO MODERNITY, Chapter 6; An Agenda of Future Jewish Thought 79
@@ -3750,10 +3749,10 @@ The perspective that emerges from this survey is paradoxical in the extreme. The
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/80](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/RESPONSES%20TO%20MODERNITY,_Chapter%206%3B%20An%20Agenda%20of%20Future%20Jewish%20Thought/r/80)
 
 
-This is understandable, but it remains a failure of trust. The sages explained the phrase “God of faith” to mean “God who had faith in the world He was about to create.”⁴⁸ to Deuteronomy 32:4. Something of that faith is needed in the domain of Jewish thought. There are times when faith in God comes easier than faith in the world He created. Yet both are integral to Jewish belief. Neither the biblical nor rabbinic tradition allows a prolonged retreat from the tense, unpredictable, ongoing dialogue with ­contemporary culture, with society in its Israeli or diaspora dimensions, and with the Jewish people as a whole. Renewing that holy argument is the future task of Jewish thought. For at stake is the fate of Torah whose living commentary is the Jewish people in dialogue with its covenantal calling.
+This is understandable, but it remains a failure of trust. The sages explained the phrase “God of faith” to mean “God who had faith in the world He was about to create.”⁴⁸ Something of that faith is needed in the domain of Jewish thought. There are times when faith in God comes easier than faith in the world He created. Yet both are integral to Jewish belief. Neither the biblical nor rabbinic tradition allows a prolonged retreat from the tense, unpredictable, ongoing dialogue with ­contemporary culture, with society in its Israeli or diaspora dimensions, and with the Jewish people as a whole. Renewing that holy argument is the future task of Jewish thought. For at stake is the fate of Torah whose living commentary is the Jewish people in dialogue with its covenantal calling.
 
 footnotes:
-⁴⁸ Sifrei
+⁴⁸ Sifrei to Deuteronomy 32:4.
 
 
 
@@ -3809,12 +3808,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/5](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/5)
 
 
-Third: just as we resist looking too long at the sun for fear of being blinded, we resist from looking too long at the blinding darkness of Auschwitz for fear of being driven to despair. Consider. After the destruction of the first Temple, the author of Lamentations was driven to say: *Haya hashem ke-oyev*, “God has become like an enemy.” *Bila Yisrael*: “He has swallowed up Israel.”⁴ After the destruction of the second Temple, the Talmud states that *din hu she-nigzor al atzmenu shelo le’ekhol basar velo lishtot yayin*: “by rights we should decree that no Jew should ever again eat meat or drink wine,”⁵ 60b. There should never again be Jewish rejoicing. Indeed we never forget those tragedies; we ruled that even in the midst of celebration there should be a *zekher le-churban*, a pause to weep for the destruction.⁶ 49a, *Baba Batra* 60b; *Mishneh Torah* (Maimonides) *Taaniyot* 5:12–15; *Shulchan Arukh*, *Orach Chayyim* ch. 560. What then would it be like fully to integrate into our lives a *zekher le-shoah*, a weeping for the Holocaust? Would it not overwhelm us?
+Third: just as we resist looking too long at the sun for fear of being blinded, we resist from looking too long at the blinding darkness of Auschwitz for fear of being driven to despair. Consider. After the destruction of the first Temple, the author of Lamentations was driven to say: *Haya hashem ke-oyev*, “God has become like an enemy.” *Bila Yisrael*: “He has swallowed up Israel.”⁴ After the destruction of the second Temple, the Talmud states that *din hu she-nigzor al atzmenu shelo le’ekhol basar velo lishtot yayin*: “by rights we should decree that no Jew should ever again eat meat or drink wine,”⁵ There should never again be Jewish rejoicing. Indeed we never forget those tragedies; we ruled that even in the midst of celebration there should be a *zekher le-churban*, a pause to weep for the destruction.⁶ What then would it be like fully to integrate into our lives a *zekher le-shoah*, a weeping for the Holocaust? Would it not overwhelm us?
 
 footnotes:
 ⁴ Lamentations 2:5.
-⁵ Baba Batra
-⁶ Sotah
+⁵ Baba Batra 60b.
+⁶ Sotah 49a, Baba Batra 60b; Mishneh Torah (Maimonides) Taaniyot 5:12–15; Shulchan Arukh, Orach Chayyim ch. 560.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 6
@@ -3822,10 +3821,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/6](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/6)
 
 
-The Talmud itself envisages just such a possibility. It gives the following parable of what Jewish history would eventually be like. It is like a man who was travelling on a road and met a wolf and escaped. And he would then tell people of his deliverance from the wolf. But then he met a lion and escaped. And he would then speak of his deliverance from the lion. But then he met a snake and escaped. And so he forgot the wolf and the lion and would speak only of the snake. So with Israel. *Tzarot achronot meshakhot et ha-rishonot*: “the later sufferings eclipse all the earlier ones.”⁷ 13a.
+The Talmud itself envisages just such a possibility. It gives the following parable of what Jewish history would eventually be like. It is like a man who was travelling on a road and met a wolf and escaped. And he would then tell people of his deliverance from the wolf. But then he met a lion and escaped. And he would then speak of his deliverance from the lion. But then he met a snake and escaped. And so he forgot the wolf and the lion and would speak only of the snake. So with Israel. *Tzarot achronot meshakhot et ha-rishonot*: “the later sufferings eclipse all the earlier ones.”⁷
 
 footnotes:
-⁷ Berakhot
+⁷ Berakhot 13a.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 7
@@ -3833,10 +3832,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/7](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/7)
 
 
-The revelation of evil contained within the Holocaust is blinding indeed. Elie Wiesel has insisted that we call it a revelation, a demonic counterpart of Sinai.⁸, New York: Schocken Books, 1978, 53. Which of us can look at it for long? If turning to look on the destruction of the wicked turned Lot’s wife into stone, how much more so looking upon the destruction of the innocent and righteous?
+The revelation of evil contained within the Holocaust is blinding indeed. Elie Wiesel has insisted that we call it a revelation, a demonic counterpart of Sinai.⁸ Which of us can look at it for long? If turning to look on the destruction of the wicked turned Lot’s wife into stone, how much more so looking upon the destruction of the innocent and righteous?
 
 footnotes:
-⁸ I owe the reference to Wiesel to Emil Fackenheim, The Jewish Return into History
+⁸ I owe the reference to Wiesel to Emil Fackenheim, The Jewish Return into History, New York: Schocken Books, 1978, 53.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 8
@@ -3863,13 +3862,13 @@ To respect it is to admit that we are not yet in sight of the time when the Holo
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/10](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/10)
 
 
-But theology must wrestle with these feelings, and for a simple reason. The Bible is full of commands to remember: “Remember that you were a slave in the land of Egypt.”¹⁰ “Remember what Amalek did to you.”¹¹ “Beware lest you forget.”¹² Yosef Hayim Yerushalmi, in his recent study of Jewish history and Jewish memory, has written that “Only in Israel and nowhere else is the injunction to remember felt as a religious imperative to an entire people.”¹³, Seattle and Washington: University of Washington Press, 1982, 9. “Memory,” he says, is “crucial to its faith and ultimately to its very existence.”¹⁴ The word *zakhor* in its various forms occurs in the Bible no less than 169 times. And the command to remember is directed to Israel specifically of episodes which we had every reason to wish to forget.
+But theology must wrestle with these feelings, and for a simple reason. The Bible is full of commands to remember: “Remember that you were a slave in the land of Egypt.”¹⁰ “Remember what Amalek did to you.”¹¹ “Beware lest you forget.”¹² Yosef Hayim Yerushalmi, in his recent study of Jewish history and Jewish memory, has written that “Only in Israel and nowhere else is the injunction to remember felt as a religious imperative to an entire people.”¹³ “Memory,” he says, is “crucial to its faith and ultimately to its very existence.”¹⁴ The word *zakhor* in its various forms occurs in the Bible no less than 169 times. And the command to remember is directed to Israel specifically of episodes which we had every reason to wish to forget.
 
 footnotes:
 ¹⁰ Deuteronomy 5:15; 15:15; 16:12; 24:18; 24:22.
 ¹¹ Deuteronomy 25:17.
 ¹² Deuteronomy 6:12; 8:11.
-¹³ Yosef Hayim Yerushalmi, Zakhor: Jewish History and Jewish Memory
+¹³ Yosef Hayim Yerushalmi, Zakhor: Jewish History and Jewish Memory, Seattle and Washington: University of Washington Press, 1982, 9.
 ¹⁴ Ibid.
 
 
@@ -3878,11 +3877,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/11](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/11)
 
 
-Nor are they acts of memory alone in any simple sense. They are also acts of reliving and acts of redemption. We remember the exodus by reliving the exodus, as if we ourselves had been among those to leave.¹⁵ 10:5. We redeem our slavery in Egypt by never allowing ourselves to be the victims or perpetrators of another enslavement.¹⁶, Cambridge MA. and London: Harvard University Press, 1986, 9–17. All these are commands which apply with equal force to the Holocaust as well. Not least because this is what was asked of us by the victims themselves.
+Nor are they acts of memory alone in any simple sense. They are also acts of reliving and acts of redemption. We remember the exodus by reliving the exodus, as if we ourselves had been among those to leave.¹⁵ We redeem our slavery in Egypt by never allowing ourselves to be the victims or perpetrators of another enslavement.¹⁶ All these are commands which apply with equal force to the Holocaust as well. Not least because this is what was asked of us by the victims themselves.
 
 footnotes:
-¹⁵ M. Pesachim
-¹⁶ On the role of the exodus in providing reasons for the commandments in the Bible itself, see David Weiss Halivni, Midrash, Mishnah and Gemara
+¹⁵ M. Pesachim 10:5.
+¹⁶ On the role of the exodus in providing reasons for the commandments in the Bible itself, see David Weiss Halivni, Midrash, Mishnah and Gemara, Cambridge MA. and London: Harvard University Press, 1986, 9–17.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 12
@@ -3922,10 +3921,10 @@ One thinker at least was in no doubt as to the meaning of the Holocaust. It is i
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/16](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/16)
 
 
-One of the great moments of Jewish theological self-definition came in the years leading up to the destruction of Jerusalem and the kingdom of Judah by the Babylonians in 587 B.C.E. Throughout the precarious history related in the books of Kings, disaster had often threatened but had always somehow been averted. For the first time, now, no miracle happens. No escape takes place. The kingdom and the Temple are destroyed and the people taken into exile. It could have been interpreted as the defeat of a people and its God. But the prophet Jeremiah took the opposite alternative: it was the defeat of a people *by* its God.¹⁷, London: Secker and Warburg, 1982. It was, in short, a Divine punishment. The Babylonians, though they were the enemies of God, were unwittingly the instruments of God, agents of His retribution. As Jeremiah himself put it: “And when your people say, ‘Why has the Lord our God done all these things to us?’ you shall say to them, ‘As you have forsaken me and served strange gods in your land, so you shall serve strangers in a land that is not yours.’”¹⁸
+One of the great moments of Jewish theological self-definition came in the years leading up to the destruction of Jerusalem and the kingdom of Judah by the Babylonians in 587 B.C.E. Throughout the precarious history related in the books of Kings, disaster had often threatened but had always somehow been averted. For the first time, now, no miracle happens. No escape takes place. The kingdom and the Temple are destroyed and the people taken into exile. It could have been interpreted as the defeat of a people and its God. But the prophet Jeremiah took the opposite alternative: it was the defeat of a people *by* its God.¹⁷ It was, in short, a Divine punishment. The Babylonians, though they were the enemies of God, were unwittingly the instruments of God, agents of His retribution. As Jeremiah himself put it: “And when your people say, ‘Why has the Lord our God done all these things to us?’ you shall say to them, ‘As you have forsaken me and served strange gods in your land, so you shall serve strangers in a land that is not yours.’”¹⁸
 
 footnotes:
-¹⁷ For a provocative treatment of this aspect of Jewish spirituality, see Dan Jacobson, The Story of the Stories
+¹⁷ For a provocative treatment of this aspect of Jewish spirituality, see Dan Jacobson, The Story of the Stories, London: Secker and Warburg, 1982.
 ¹⁸ Jeremiah 5:19.
 
 
@@ -3934,10 +3933,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/17](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/17)
 
 
-This is the biblical response to catastrophe: to see it in terms of Divine action and Providence, Divine justice and punishment. It should not surprise us therefore to discover that someone saw the Holocaust in just these terms. It was a punishment. The Jewish people had sinned. God was present at Auschwitz, and the Third Reich was the instrument of his anger. This was the thesis propounded and argued with prophetic fervour by the late Rabbi Joel Teitelbaum, the Satmarer Rebbe.¹⁹, New York: Jerusalem Publishing Co., 1959; *Al ha-Ge’ulah ve’al ha-Temurah*, New York: Jerusalem Publishing Co., 1967. What was the sin that merited the destruction of one third of the Jewish people? The sin was: Zionism.
+This is the biblical response to catastrophe: to see it in terms of Divine action and Providence, Divine justice and punishment. It should not surprise us therefore to discover that someone saw the Holocaust in just these terms. It was a punishment. The Jewish people had sinned. God was present at Auschwitz, and the Third Reich was the instrument of his anger. This was the thesis propounded and argued with prophetic fervour by the late Rabbi Joel Teitelbaum, the Satmarer Rebbe.¹⁹ What was the sin that merited the destruction of one third of the Jewish people? The sin was: Zionism.
 
 footnotes:
-¹⁹ The thesis is propounded in two books: Joel Teitelbaum, Vayo’el Mosheh
+¹⁹ The thesis is propounded in two books: Joel Teitelbaum, Vayo’el Mosheh, New York: Jerusalem Publishing Co., 1959; Al ha-Ge’ulah ve’al ha-Temurah, New York: Jerusalem Publishing Co., 1967.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 18
@@ -3945,10 +3944,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/18](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/18)
 
 
-Only one sin could have been punished measure for measure by the near destruction of diaspora Jewry, and that was the premature attempt by Jewry itself to put an end to diaspora, to exile. The Jewish people had, according to the Talmud, taken an oath not to rebel against the nations of the world in their dispersion. They had promised not to hasten the end by an attempt to regain possession of the land of Israel. So long as they lived submissively and passively in exile, the nations too were bound by an oath not to oppress Israel excessively.²⁰ 111a, according to which there were three oaths: “One, that Israel shall not go up (to the land of Israel all together as if ­surrounded) by a wall; the second, that whereby the Holy One, blessed be He, adjured Israel that they shall not rebel against the nations of the world; and the third is that whereby the Holy One, blessed be He, adjured the idolaters that they shall not oppress Israel too much.”
+Only one sin could have been punished measure for measure by the near destruction of diaspora Jewry, and that was the premature attempt by Jewry itself to put an end to diaspora, to exile. The Jewish people had, according to the Talmud, taken an oath not to rebel against the nations of the world in their dispersion. They had promised not to hasten the end by an attempt to regain possession of the land of Israel. So long as they lived submissively and passively in exile, the nations too were bound by an oath not to oppress Israel excessively.²⁰
 
 footnotes:
-²⁰ Ketubot
+²⁰ Ketubot 111a, according to which there were three oaths: “One, that Israel shall not go up (to the land of Israel all together as if ­surrounded) by a wall; the second, that whereby the Holy One, blessed be He, adjured Israel that they shall not rebel against the nations of the world; and the third is that whereby the Holy One, blessed be He, adjured the idolaters that they shall not oppress Israel too much.”
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 19
@@ -3964,10 +3963,10 @@ The Zionist movement, according to the Satmarer, was a rebellion of unprecedente
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/20](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/20)
 
 
-I should add at this point that the Satmarer Rebbe, though he was an extremist, was also a scholar and intellect of great distinction. Nor was he speaking from a position of comfort: he was himself rescued from Bergen Belsen. And this very disturbing line of argument becomes more disturbing still if I add another voice. Rabbi Teitelbaum’s views represent the ideology of Neturei Karta, the ultra-Orthodox opponents of the State of Israel. But in 1977, a member of Agudat Yisrael, *not* an opponent of the state, offered an explanation of the Holocaust. He was the late Rabbi Yitzchak Hutner, one of the most revered yeshivah leaders in America. His argument went as follows.²¹ 18:3 (Fall 1980), 235–248.
+I should add at this point that the Satmarer Rebbe, though he was an extremist, was also a scholar and intellect of great distinction. Nor was he speaking from a position of comfort: he was himself rescued from Bergen Belsen. And this very disturbing line of argument becomes more disturbing still if I add another voice. Rabbi Teitelbaum’s views represent the ideology of Neturei Karta, the ultra-Orthodox opponents of the State of Israel. But in 1977, a member of Agudat Yisrael, *not* an opponent of the state, offered an explanation of the Holocaust. He was the late Rabbi Yitzchak Hutner, one of the most revered yeshivah leaders in America. His argument went as follows.²¹
 
 footnotes:
-²¹ I am indebted, for this presentation, to Lawrence Kaplan, “Rabbi Isaac Hutner’s ‘Daat Torah Perspective’ on the Holocaust: A Critical Perspective.” Tradition
+²¹ I am indebted, for this presentation, to Lawrence Kaplan, “Rabbi Isaac Hutner’s ‘Daat Torah Perspective’ on the Holocaust: A Critical Perspective.” Tradition 18:3 (Fall 1980), 235–248.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 21
@@ -3983,10 +3982,10 @@ We are wrong to think of the Holocaust as solely the product of Christian Europe
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/22](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/22)
 
 
-No comment on these views is necessary, because there is another conclusion about the Holocaust to be drawn from exactly the same premise, namely that when tragedy strikes the Jewish people it is always a Divine punishment for sin. In 1962 an Orthodox rabbi in Israel, Menachem Immanuel Hartom, asked just this question.²² 18 (Winter 5720/1961), 28–31. What sin could have been so grave? What sin could have evoked, measure for measure, the annihilation of European Jewry?
+No comment on these views is necessary, because there is another conclusion about the Holocaust to be drawn from exactly the same premise, namely that when tragedy strikes the Jewish people it is always a Divine punishment for sin. In 1962 an Orthodox rabbi in Israel, Menachem Immanuel Hartom, asked just this question.²² What sin could have been so grave? What sin could have evoked, measure for measure, the annihilation of European Jewry?
 
 footnotes:
-²² Menachem Immanuel Hartom, “Hirhurim al ha-Shoah,” Deot
+²² Menachem Immanuel Hartom, “Hirhurim al ha-Shoah,” Deot 18 (Winter 5720/1961), 28–31.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 23
@@ -4010,11 +4009,11 @@ And for this they were punished. The retribution was precise. Having wished to m
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/25](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/25)
 
 
-This view is shared by most secular Zionists. A.B. Yehoshua, for example, calls the Holocaust the final decisive proof of the failure of diaspora existence.²³, translated by Arnold Schwartz, New York: Doubleday, 1981, 12. But Rabbi Hartom is not a secular Zionist. He is a religious Jew seeking an explanation of the Holocaust in terms of Divine Providence. And his case is stronger than he himself makes it, because – though he does not mention it²⁴, Hoboken: Ktav, 1986. Maza’s thesis is that the Holocaust was the work of Providence. Torah-true communities were on the wane, suffering from the impact of emancipation, secularisation and Zionism. The Holocaust has driven Jews back to their millennial vocation, the study of Torah. “Decades have passed since the Holocaust, and effects of the Holocaust have come into view. We have seen the resurgence of Torah in the east and in the west since the Holocaust. We know that by sacrificing their lives they made it come to be. It may therefore be that it was the will of Hashem that they gave their lives so that the Torah and the Jewish people who live by it shall live (226).” This is a teleological restatement of the Holocaust-as-punishment thesis, and is open to the objections raised against such views by Maimonides, *Guide for the Perplexed*, III, 24. – there is a precise biblical prooftext in the twentieth chapter of the book of Ezekiel.
+This view is shared by most secular Zionists. A.B. Yehoshua, for example, calls the Holocaust the final decisive proof of the failure of diaspora existence.²³ But Rabbi Hartom is not a secular Zionist. He is a religious Jew seeking an explanation of the Holocaust in terms of Divine Providence. And his case is stronger than he himself makes it, because – though he does not mention it²⁴ – there is a precise biblical prooftext in the twentieth chapter of the book of Ezekiel.
 
 footnotes:
-²³ A.B. Yehoshua, Between Right and Right
-²⁴ Since this lecture was delivered a new book has appeared which takes Ezekiel’s text as its title: Bernard Maza, With Fury Poured Out: A Torah Perspective on the Holocaust
+²³ A.B. Yehoshua, Between Right and Right, translated by Arnold Schwartz, New York: Doubleday, 1981, 12.
+²⁴ Since this lecture was delivered a new book has appeared which takes Ezekiel’s text as its title: Bernard Maza, With Fury Poured Out: A Torah Perspective on the Holocaust, Hoboken: Ktav, 1986. Maza’s thesis is that the Holocaust was the work of Providence. Torah-true communities were on the wane, suffering from the impact of emancipation, secularisation and Zionism. The Holocaust has driven Jews back to their millennial vocation, the study of Torah. “Decades have passed since the Holocaust, and effects of the Holocaust have come into view. We have seen the resurgence of Torah in the east and in the west since the Holocaust. We know that by sacrificing their lives they made it come to be. It may therefore be that it was the will of Hashem that they gave their lives so that the Torah and the Jewish people who live by it shall live (226).” This is a teleological restatement of the Holocaust-as-punishment thesis, and is open to the objections raised against such views by Maimonides, Guide for the Perplexed, III, 24.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 26
@@ -4049,10 +4048,10 @@ But I have to do more than show that this line of thought leads to contradiction
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/29](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/29)
 
 
-In 1948, a mere three years after the Shoah, a German Evangelical Conference met at Darmstadt. It proclaimed that Jewish suffering in the Holocaust was the work of God. It issued a call to Jews to cease their rejection and ongoing crucifixion of Jesus.²⁶, New York: Ktav, 1977, 13, note 10. Genocide was the punishment for deicide.
+In 1948, a mere three years after the Shoah, a German Evangelical Conference met at Darmstadt. It proclaimed that Jewish suffering in the Holocaust was the work of God. It issued a call to Jews to cease their rejection and ongoing crucifixion of Jesus.²⁶ Genocide was the punishment for deicide.
 
 footnotes:
-²⁶ I owe this reference to Irving Greenberg, “Cloud of Smoke, Pillar of Fire: Judaism, Christianity and Modernity after the Holocaust,” in Eva Fleischner (ed.), Auschwitz: Beginning of a New Era?
+²⁶ I owe this reference to Irving Greenberg, “Cloud of Smoke, Pillar of Fire: Judaism, Christianity and Modernity after the Holocaust,” in Eva Fleischner (ed.), Auschwitz: Beginning of a New Era?, New York: Ktav, 1977, 13, note 10.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 30
@@ -4060,10 +4059,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/30](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/30)
 
 
-Again I make no comment, except to say this. The idea that Jews were killed for their obstinacy in not becoming Christians was not restricted to Christians who were active collaborators with or passive accomplices of the Nazis. It is to be found even among Christians who were opponents of Hitler. Perhaps the greatest Christian theologian of this century, Karl Barth, himself an opponent of the Nazi regime, wrote during the Holocaust that the Jews were serving as witnesses of the sheer stark judgement of God. “This,” he wrote, “is how Israel punishes itself for its sectarian self-assertion.”²⁷, New York: Ktav, 1975, 43. See also Richard L. Rubenstein, “The Dean and the Chosen People” in his *After Auschwitz: Radical Theology and Contemporary Judaism*, ­Bobbs- Merrill, 1966, 47–58. One Christian theologian to have reflected deeply on the implications of the Holocaust for Christianity is A. Roy Eckardt. See his *Elder and Younger Brothers*, New York: Scribner’s, 1967; *Long Night’s Journey Into Day* (with Alice L. Eckardt), Detroit: Wayne State University Press, 1982; *Jews and Christians: The Contemporary Meeting*, Bloomington: Indiana University Press, 1986.
+Again I make no comment, except to say this. The idea that Jews were killed for their obstinacy in not becoming Christians was not restricted to Christians who were active collaborators with or passive accomplices of the Nazis. It is to be found even among Christians who were opponents of Hitler. Perhaps the greatest Christian theologian of this century, Karl Barth, himself an opponent of the Nazi regime, wrote during the Holocaust that the Jews were serving as witnesses of the sheer stark judgement of God. “This,” he wrote, “is how Israel punishes itself for its sectarian self-assertion.”²⁷
 
 footnotes:
-²⁷ Karl Barth, “The Judgement and the Mercy of God” in F.E. Talmage (ed.), Disputation and Dialogue
+²⁷ Karl Barth, “The Judgement and the Mercy of God” in F.E. Talmage (ed.), Disputation and Dialogue, New York: Ktav, 1975, 43. See also Richard L. Rubenstein, “The Dean and the Chosen People” in his After Auschwitz: Radical Theology and Contemporary Judaism, ­Bobbs- Merrill, 1966, 47–58. One Christian theologian to have reflected deeply on the implications of the Holocaust for Christianity is A. Roy Eckardt. See his Elder and Younger Brothers, New York: Scribner’s, 1967; Long Night’s Journey Into Day (with Alice L. Eckardt), Detroit: Wayne State University Press, 1982; Jews and Christians: The Contemporary Meeting, Bloomington: Indiana University Press, 1986.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 31
@@ -4071,11 +4070,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/31](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/31)
 
 
-One might well conclude that the attempt to find Divine meaning in the Shoah leads only to madness. This was precisely the conclusion drawn by the most radical of Jewish theologians, Richard Rubinstein, in his book *After Auschwitz*.²⁸ Bobbs-Merrill, 1966, especially pages 61–81. His argument is this. Believing in the Jewish God of history entails that we see the Holocaust as an act of God and an act of punishment for sin. But no sin could be sufficient to justify the inhuman evil of the Holocaust. No *tzidduk ha-din*, no “vindication of the ways of providence,” is sufficient to explain the death of the righteous and the innocent, the million and half children slaughtered. Therefore there is no God of history. Traditional Jewish belief has been shattered. Quoting the rabbinic phrase for heresy, he concludes: *leit din v’leit dayan*:²⁹ 28:1. The statement is attributed to Cain in *Targum Jonathan* to Genesis 4:8. “There is no justice and there is no judge.”
+One might well conclude that the attempt to find Divine meaning in the Shoah leads only to madness. This was precisely the conclusion drawn by the most radical of Jewish theologians, Richard Rubinstein, in his book *After Auschwitz*.²⁸ His argument is this. Believing in the Jewish God of history entails that we see the Holocaust as an act of God and an act of punishment for sin. But no sin could be sufficient to justify the inhuman evil of the Holocaust. No *tzidduk ha-din*, no “vindication of the ways of providence,” is sufficient to explain the death of the righteous and the innocent, the million and half children slaughtered. Therefore there is no God of history. Traditional Jewish belief has been shattered. Quoting the rabbinic phrase for heresy, he concludes: *leit din v’leit dayan*:²⁹ “There is no justice and there is no judge.”
 
 footnotes:
-²⁸ Richard L. Rubinstein, After Auschwitz: Radical Theology and Contemporary Judaism,
-²⁹ Leviticus Rabbah,
+²⁸ Richard L. Rubinstein, After Auschwitz: Radical Theology and Contemporary Judaism, Bobbs-Merrill, 1966, especially pages 61–81.
+²⁹ Leviticus Rabbah, 28:1. The statement is attributed to Cain in Targum Jonathan to Genesis 4:8.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 32
@@ -4083,10 +4082,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/32](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/32)
 
 
-I have to add that Rubinstein is both a theologian and a rabbi, although a rabbi of a kind unfamiliar in British Jewry. He is a Reconstructionist and believes that the only kind of Judaism possible after the Holocaust is a secular, even pagan one, which recognises God in nature but not in history. History is meaningless, and in his words, “Omnipotent nothingness is Lord of all creation.”³⁰. August 1966, 132–135. See also his *The Religious Imagination: A Study in Psychoanalysis and Jewish Theology*, Bobbs-Merrill, 1968, especially 171–183. Alasdair MacIntyre has distinguished two kinds of atheism. One is “speculative atheism which is concerned to deny that over and above the universe there is something else, an invisible intelligent being who exists apart from the world and rules over it.” The other, in the tradition of Feuerbach and Marx, goes further and claims that “Religion is misunderstood if it is construed simply as a set of intellectual errors; it is rather the case that in a profoundly misleading form deep insights, hopes, and fears are being expressed.… Religion needs to be translated into nonreligious terms and not simply rejected” (Alasdair MacIntyre, *Against the Self-Images of the Age*, London: Duckworth, 1971, 12–13). Rubinstein is an atheist in the second sense.
+I have to add that Rubinstein is both a theologian and a rabbi, although a rabbi of a kind unfamiliar in British Jewry. He is a Reconstructionist and believes that the only kind of Judaism possible after the Holocaust is a secular, even pagan one, which recognises God in nature but not in history. History is meaningless, and in his words, “Omnipotent nothingness is Lord of all creation.”³⁰
 
 footnotes:
-³⁰ The final words of his contribution to the symposium, “The State of Jewish Belief,” Commentary
+³⁰ The final words of his contribution to the symposium, “The State of Jewish Belief,” Commentary. August 1966, 132–135. See also his The Religious Imagination: A Study in Psychoanalysis and Jewish Theology, Bobbs-Merrill, 1968, especially 171–183. Alasdair MacIntyre has distinguished two kinds of atheism. One is “speculative atheism which is concerned to deny that over and above the universe there is something else, an invisible intelligent being who exists apart from the world and rules over it.” The other, in the tradition of Feuerbach and Marx, goes further and claims that “Religion is misunderstood if it is construed simply as a set of intellectual errors; it is rather the case that in a profoundly misleading form deep insights, hopes, and fears are being expressed.… Religion needs to be translated into nonreligious terms and not simply rejected” (Alasdair MacIntyre, Against the Self-Images of the Age, London: Duckworth, 1971, 12–13). Rubinstein is an atheist in the second sense.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 33
@@ -4121,13 +4120,13 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/36](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/36)
 
 
-We have, though, to go further than this. It is a striking fact that though the prophets evince an intense interest in the revelation of Divine purpose in the specificities of Jewish history, the rabbis do not.³², 16–18). Jacob Neusner has similarly argued that “The Mishnah’s framers’ deepest yearning is not for historical change but for ahistorical stasis” (*Judaism: The Evidence of the Mishnah*, Chicago: University of Chicago Press, 1981, 27) and “The Talmud contains virtually no reference to the most important events of the age in which it took shape and reached closure” (*Our Sages, God and Israel*, New York: Rossel Books, 1984, xix). One significant moment is captured in the displacement of the historical account of the events surrounding the festival of Chanukkah and the exclusion from the canon of the books of Maccabees in favour of the supernatural narrative of the oil that burned for eight days, *Shabbat* 21b. That the process is incomplete, however, can be seen in the fact that the military victory is retained in the liturgy in the *Al ha-Nissim* prayer, *Singer’s Prayer Book*, 53–54. In contrast to the apocalyptic literature that flourished from 200 B.C.E. to 100 C.E. the Mishnah is remarkable for its “utter silence” on the “tremendous issues of suffering and atonement, catastrophe and apocalypse.”³³, Chicago and London: University of Chicago Press, 1981, 37. History is no longer the primary locus of the Divine act. To some of the sages the Divine Presence had retreated to heaven. “When (the Temple) was burned, the Holy One, blessed be He, said: I no longer have a seat upon earth. I shall remove my *Shekhinah* from there and ascend to My first habitation.”³⁴, Proem 24. See also *Rosh Hashanah* 31a. To others, the Divine Presence was itself in exile: “Wherever Israel went into exile, the *Shekhinah*, as it were, was exiled with them.”³⁵ xii. See E.E. Urbach, *The Sages*, Jerusalem: Magnes Press, 1975, 37–65. But the lucid presence of God in history which is of the essence of the prophetic literature is at an end, to be recovered only in the Messianic future.
+We have, though, to go further than this. It is a striking fact that though the prophets evince an intense interest in the revelation of Divine purpose in the specificities of Jewish history, the rabbis do not.³² In contrast to the apocalyptic literature that flourished from 200 B.C.E. to 100 C.E. the Mishnah is remarkable for its “utter silence” on the “tremendous issues of suffering and atonement, catastrophe and apocalypse.”³³ History is no longer the primary locus of the Divine act. To some of the sages the Divine Presence had retreated to heaven. “When (the Temple) was burned, the Holy One, blessed be He, said: I no longer have a seat upon earth. I shall remove my *Shekhinah* from there and ascend to My first habitation.”³⁴ To others, the Divine Presence was itself in exile: “Wherever Israel went into exile, the *Shekhinah*, as it were, was exiled with them.”³⁵ But the lucid presence of God in history which is of the essence of the prophetic literature is at an end, to be recovered only in the Messianic future.
 
 footnotes:
-³² Yerushalmi notes that it is “remarkable that after the close of the biblical canon the Jews virtually stopped writing history.… It is as though, abruptly, the impulse to historiography had ceased.… More sobering and important is the fact that the history of the talmudic period itself cannot be elicited from its own vast literature” (Zakhor
-³³ Neusner, Judaism: The Evidence of the Mishnah
-³⁴ Lamentations Rabbah
-³⁵ Mekhilta de-Rabbi Ishmael, Massekhta de-Pisha,
+³² Yerushalmi notes that it is “remarkable that after the close of the biblical canon the Jews virtually stopped writing history.… It is as though, abruptly, the impulse to historiography had ceased.… More sobering and important is the fact that the history of the talmudic period itself cannot be elicited from its own vast literature” (Zakhor, 16–18). Jacob Neusner has similarly argued that “The Mishnah’s framers’ deepest yearning is not for historical change but for ahistorical stasis” (Judaism: The Evidence of the Mishnah, Chicago: University of Chicago Press, 1981, 27) and “The Talmud contains virtually no reference to the most important events of the age in which it took shape and reached closure” (Our Sages, God and Israel, New York: Rossel Books, 1984, xix). One significant moment is captured in the displacement of the historical account of the events surrounding the festival of Chanukkah and the exclusion from the canon of the books of Maccabees in favour of the supernatural narrative of the oil that burned for eight days, Shabbat 21b. That the process is incomplete, however, can be seen in the fact that the military victory is retained in the liturgy in the Al ha-Nissim prayer, Singer’s Prayer Book, 53–54.
+³³ Neusner, Judaism: The Evidence of the Mishnah, Chicago and London: University of Chicago Press, 1981, 37.
+³⁴ Lamentations Rabbah, Proem 24. See also Rosh Hashanah 31a.
+³⁵ Mekhilta de-Rabbi Ishmael, Massekhta de-Pisha, xii. See E.E. Urbach, The Sages, Jerusalem: Magnes Press, 1975, 37–65.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 37
@@ -4135,15 +4134,15 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/37](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/37)
 
 
-A new emphasis enters the rabbinic response to national tragedy There are indeed places where the rabbis speak of the Roman destruction of the Temple in the classic terminology of sin and punishment.³⁶ 9b, *Shabbat* 119b, *Baba Metzia* 30b. But in a daring stroke they see God as weeping over the fate of his people. He suffers with them. He mourns as they do.³⁷ 3a, and many examples in *Lamentations Rabbah*. The concept of *kiddush ha-Shem* (sanctification of the Divine name) is developed to embrace the death, as well as the life, of the righteous. Alongside martyrdom, never allowing it peace as a sufficient explanation, is the countervailing force of the reiterated question: “Is this the Torah and is this its reward?”³⁸ 61b, *Menachot* 29b. Job-like arguments with the ways of Providence are revived and ­audaciously placed in the mouths of the patriarchs, Moses, even the angels.³⁹, Proem 24. The aggadic literature contains reflections saved only from blasphemy by their searing pathos: “Were it not explicitly stated in Scripture it would be impossible to say so, but…the Holy One, blessed be He. lamented, saying Woe to the King who succeeded in his youth but failed in His old age.”⁴⁰ To be sure, these motifs are present in the Bible,⁴¹, Philadelphia: Jewish Publication Society, 1962. The argument with God over the ways of Providence is to be found in several key passages. See, e.g., Genesis 18: 17–32, Exodus 5:22, 32:12, 32:32, Jeremiah 12:1, Habakkuk 1:1–4. but now they begin to dominate.
+A new emphasis enters the rabbinic response to national tragedy There are indeed places where the rabbis speak of the Roman destruction of the Temple in the classic terminology of sin and punishment.³⁶ But in a daring stroke they see God as weeping over the fate of his people. He suffers with them. He mourns as they do.³⁷ The concept of *kiddush ha-Shem* (sanctification of the Divine name) is developed to embrace the death, as well as the life, of the righteous. Alongside martyrdom, never allowing it peace as a sufficient explanation, is the countervailing force of the reiterated question: “Is this the Torah and is this its reward?”³⁸ Job-like arguments with the ways of Providence are revived and ­audaciously placed in the mouths of the patriarchs, Moses, even the angels.³⁹ The aggadic literature contains reflections saved only from blasphemy by their searing pathos: “Were it not explicitly stated in Scripture it would be impossible to say so, but…the Holy One, blessed be He. lamented, saying Woe to the King who succeeded in his youth but failed in His old age.”⁴⁰ To be sure, these motifs are present in the Bible,⁴¹ but now they begin to dominate.
 
 footnotes:
-³⁶ Yoma
-³⁷ See, e.g., Berakhot
-³⁸ Berakhot
-³⁹ See, for a striking example, Lamentations Rabbah
+³⁶ Yoma 9b, Shabbat 119b, Baba Metzia 30b.
+³⁷ See, e.g., Berakhot 3a, and many examples in Lamentations Rabbah.
+³⁸ Berakhot 61b, Menachot 29b.
+³⁹ See, for a striking example, Lamentations Rabbah, Proem 24.
 ⁴⁰ Ibid.
-⁴¹ That Divine pathos is at the heart of prophetic consciousness is the argument of A.J. Heschel, The Prophets
+⁴¹ That Divine pathos is at the heart of prophetic consciousness is the argument of A.J. Heschel, The Prophets, Philadelphia: Jewish Publication Society, 1962. The argument with God over the ways of Providence is to be found in several key passages. See, e.g., Genesis 18: 17–32, Exodus 5:22, 32:12, 32:32, Jeremiah 12:1, Habakkuk 1:1–4.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 38
@@ -4151,13 +4150,13 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/38](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/38)
 
 
-Why the sudden change? The answer was given in different ways by Judah Halevi,⁴², 11, 14, 29–44, V, 22–23. Maimonides⁴³ 1:1–3, *Guide for the Perplexed*, II, 36. and Nachmanides,⁴⁴, New York: Schocken Books, 1947. but they converge on a common, if understated, conclusion. Divine Providence governs the affairs of Israel when the Jewish people exist as a sovereign people in the land of Israel. Then there is reward and punishment and prophecy. But exile, diaspora, *Galut* precisely means being removed from the mercy of God and placed at the mercy of the nations. It means the withdrawal of Providence, what the Bible calls *hester panim,* the “hiding of the face” of God; what Maimonides calls, being left to chance.⁴⁵ 1:3, *Guide for the Perplexed*, III, 36.
+Why the sudden change? The answer was given in different ways by Judah Halevi,⁴² Maimonides⁴³ and Nachmanides,⁴⁴ but they converge on a common, if understated, conclusion. Divine Providence governs the affairs of Israel when the Jewish people exist as a sovereign people in the land of Israel. Then there is reward and punishment and prophecy. But exile, diaspora, *Galut* precisely means being removed from the mercy of God and placed at the mercy of the nations. It means the withdrawal of Providence, what the Bible calls *hester panim,* the “hiding of the face” of God; what Maimonides calls, being left to chance.⁴⁵
 
 footnotes:
-⁴² See, e.g., Kuzari
-⁴³ See, e.g., M.T. Ta’aniyot
-⁴⁴ See, e.g., Commentary to Leviticus 18:25. And see, on the general subject, Y. Baer, Galut
-⁴⁵ See, e.g., Deuteronomy 31:18, Isaiah 8:17, 64:6, Ezekiel 39:23-24. Maimonides, M.T. Ta’aniyot
+⁴² See, e.g., Kuzari, 11, 14, 29–44, V, 22–23.
+⁴³ See, e.g., M.T. Ta’aniyot 1:1–3, Guide for the Perplexed, II, 36.
+⁴⁴ See, e.g., Commentary to Leviticus 18:25. And see, on the general subject, Y. Baer, Galut, New York: Schocken Books, 1947.
+⁴⁵ See, e.g., Deuteronomy 31:18, Isaiah 8:17, 64:6, Ezekiel 39:23-24. Maimonides, M.T. Ta’aniyot 1:3, Guide for the Perplexed, III, 36.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 39
@@ -4165,11 +4164,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/39](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/39)
 
 
-Levi ben Gershom (Gersonides, 1288–1344) instructs us to distinguish between tragedies, like the destruction of Sodom, which are the *work* of Providence, and tragedies, like the defeat of the Israelites at Jericho, which are the result of the *withdrawal* of Providence.⁴⁶ to Joshua 7:1. See also Commentary of Abarbanel ad loc.: “There is a distinction between punishment which comes about by (a Divine) action and punishment which comes about through removal of providence. When God punishes by direct action, He does not punish the person who has not sinned on account of him who has.… Not so the punishment which comes about by chance as a result of God’s withdrawing His providence. For this befalls the community in its entirety in that, because there are sinners amongst them, God hides His face from them all.… All of them become exposed to the workings of chance and accident, so that occasionally the person who has not sinned is also smitten when he is exposed to danger, and the sinner, who may not have been there, escapes unharmed.” The difference may be slight, but it is all the difference in the world. If God destroys, then He destroys the guilty. If God withdraws, and then man destroys, the innocent suffer as well.⁴⁷ 60a) that “Once permission has been granted to the Destroyer, he does not distinguish between the righteous and the wicked.”
+Levi ben Gershom (Gersonides, 1288–1344) instructs us to distinguish between tragedies, like the destruction of Sodom, which are the *work* of Providence, and tragedies, like the defeat of the Israelites at Jericho, which are the result of the *withdrawal* of Providence.⁴⁶ The difference may be slight, but it is all the difference in the world. If God destroys, then He destroys the guilty. If God withdraws, and then man destroys, the innocent suffer as well.⁴⁷
 
 footnotes:
-⁴⁶ See Perush Ralbag
-⁴⁷ This is also the sense of the talmudic statement (Baba Kamma
+⁴⁶ See Perush Ralbag to Joshua 7:1. See also Commentary of Abarbanel ad loc.: “There is a distinction between punishment which comes about by (a Divine) action and punishment which comes about through removal of providence. When God punishes by direct action, He does not punish the person who has not sinned on account of him who has.… Not so the punishment which comes about by chance as a result of God’s withdrawing His providence. For this befalls the community in its entirety in that, because there are sinners amongst them, God hides His face from them all.… All of them become exposed to the workings of chance and accident, so that occasionally the person who has not sinned is also smitten when he is exposed to danger, and the sinner, who may not have been there, escapes unharmed.”
+⁴⁷ This is also the sense of the talmudic statement (Baba Kamma 60a) that “Once permission has been granted to the Destroyer, he does not distinguish between the righteous and the wicked.”
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 40
@@ -4177,15 +4176,15 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/40](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/40)
 
 
-In rabbinic times and throughout the middle ages there were great catastrophes of which Jews were the victims. There were the Hadrianic persecutions, the murder of Jews in the Crusades, the blood libels, the Inquisition, the pogroms. All of them were faithfully recorded in Jewish memory, written down and recited in *kinot*, elegies which we say to this day. In each case the rabbis and poets tried to find religious meaning in tragedy. But rarely if ever did they find that meaning in terms of sin and punishment.⁴⁸, 31–52; David G. Roskies, *Against the Apocalypse*, Harvard University Press, 1984, 15–52. Yerushalmi writes: “The catastrophe (at Mainz) simply could not be explained by the stock notion of punishment for sin, for the Ashkenazic communities of the Rhineland were holy communities, as their own response to the crisis had demonstrated” (*Zakhor*, 38). Hence the invocation of the binding of Isaac as the dominant explanatory image for Jewish suffering in the Middle Ages. Already the opinion had been voiced in the early rabbinic literature that reward and punishment were reserved for the world to come and that “There is no reward for the precepts in this world.”⁴⁹ 39b, *Chullin* 142a. And see Urbach, 436–444. The poets of catastrophe during the Crusades related their sufferings to the binding of Isaac,⁵⁰, New York: Behrman House 1979, for a detailed study of the development of the interpretation of the binding of Isaac as an image for Jewish suffering during the Crusades. to the tragedy of Job,⁵¹ “I said: Look away from me,” composed by Kalonymous b. Judah of Mayence, dedicated to the victims of the second Crusade (Abraham Rosenfeld, *The Authorised Kinot for the Ninth of Av*, London, 1965, 140). This invokes Job’s famous affirmation, “Though he slay me, yet I will trust in Him” (Job 13:15). to the suffering servant of Isaiah:⁵² II, 34-41: “Israel amidst the nations is like the heart amidst the organs of the body.” all the cases in the Bible where suffering is *not* related to sin.⁵³ to the sinlessness of the victims. “My thoughts are dismayed, shuddering and distraughtness take hold of me; (because) of one single (good deed) did Scripture find for King Abijah hope and expectation.… (Yet) those who were perfect in all their deeds submitted themselves to slaughter out of fear of the (enemy’s) army: to them even burial was not granted” (*Kinah* by Kalonymous b. Judah, Rosenfeld, 141). Rosenfeld himself continues the tradition in the *kinah* he composed for the victims of the Holocaust: “Distinguished scholars sit on the ground in stunned silence. ‘What, Oh what, was their guilt?’ they ask, And why was the decree issued without mercy?” (Rosenfeld, 173).
+In rabbinic times and throughout the middle ages there were great catastrophes of which Jews were the victims. There were the Hadrianic persecutions, the murder of Jews in the Crusades, the blood libels, the Inquisition, the pogroms. All of them were faithfully recorded in Jewish memory, written down and recited in *kinot*, elegies which we say to this day. In each case the rabbis and poets tried to find religious meaning in tragedy. But rarely if ever did they find that meaning in terms of sin and punishment.⁴⁸ Already the opinion had been voiced in the early rabbinic literature that reward and punishment were reserved for the world to come and that “There is no reward for the precepts in this world.”⁴⁹ The poets of catastrophe during the Crusades related their sufferings to the binding of Isaac,⁵⁰ to the tragedy of Job,⁵¹ to the suffering servant of Isaiah:⁵² all the cases in the Bible where suffering is *not* related to sin.⁵³
 
 footnotes:
-⁴⁸ See Yerushalmi, Zakhor
-⁴⁹ Kiddushin
-⁵⁰ See Shalom Spiegel, The Last Trial
-⁵¹ See, e.g., the kinah
-⁵² This is invoked by Judah ha-Levi, Kuzari,
-⁵³ There is frequent reference in the kinot
+⁴⁸ See Yerushalmi, Zakhor, 31–52; David G. Roskies, Against the Apocalypse, Harvard University Press, 1984, 15–52. Yerushalmi writes: “The catastrophe (at Mainz) simply could not be explained by the stock notion of punishment for sin, for the Ashkenazic communities of the Rhineland were holy communities, as their own response to the crisis had demonstrated” (Zakhor, 38). Hence the invocation of the binding of Isaac as the dominant explanatory image for Jewish suffering in the Middle Ages.
+⁴⁹ Kiddushin 39b, Chullin 142a. And see Urbach, 436–444.
+⁵⁰ See Shalom Spiegel, The Last Trial, New York: Behrman House 1979, for a detailed study of the development of the interpretation of the binding of Isaac as an image for Jewish suffering during the Crusades.
+⁵¹ See, e.g., the kinah “I said: Look away from me,” composed by Kalonymous b. Judah of Mayence, dedicated to the victims of the second Crusade (Abraham Rosenfeld, The Authorised Kinot for the Ninth of Av, London, 1965, 140). This invokes Job’s famous affirmation, “Though he slay me, yet I will trust in Him” (Job 13:15).
+⁵² This is invoked by Judah ha-Levi, Kuzari, II, 34-41: “Israel amidst the nations is like the heart amidst the organs of the body.”
+⁵³ There is frequent reference in the kinot to the sinlessness of the victims. “My thoughts are dismayed, shuddering and distraughtness take hold of me; (because) of one single (good deed) did Scripture find for King Abijah hope and expectation.… (Yet) those who were perfect in all their deeds submitted themselves to slaughter out of fear of the (enemy’s) army: to them even burial was not granted” (Kinah by Kalonymous b. Judah, Rosenfeld, 141). Rosenfeld himself continues the tradition in the kinah he composed for the victims of the Holocaust: “Distinguished scholars sit on the ground in stunned silence. ‘What, Oh what, was their guilt?’ they ask, And why was the decree issued without mercy?” (Rosenfeld, 173).
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 41
@@ -4193,10 +4192,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/41](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/41)
 
 
-Several centuries later, in the wake of the Spanish expulsion, Solomon Ibn Verga asks: “Tell me the reason for the fall of the Jews since ancient times…for behold, I have found their fall to be neither in a natural way, nor due to divine punishment. For we have seen and heard of many nations that have transgressed and sinned more than they and were not punished.”⁵⁴ cited in Yerushalmi, 55. *Galut* means exile from history in the prophetic sense of the intimate reciprocity of deed and fate. It means risk, exposure, and a faithful waiting.
+Several centuries later, in the wake of the Spanish expulsion, Solomon Ibn Verga asks: “Tell me the reason for the fall of the Jews since ancient times…for behold, I have found their fall to be neither in a natural way, nor due to divine punishment. For we have seen and heard of many nations that have transgressed and sinned more than they and were not punished.”⁵⁴ *Galut* means exile from history in the prophetic sense of the intimate reciprocity of deed and fate. It means risk, exposure, and a faithful waiting.
 
 footnotes:
-⁵⁴ Solomon Ibn Verga, Shevet Yehudah,
+⁵⁴ Solomon Ibn Verga, Shevet Yehudah, cited in Yerushalmi, 55.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 42
@@ -4204,11 +4203,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/42](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/42)
 
 
-Understood in this way, the Holocaust does not tell us about God but about man. It tells us not about Divine justice but about human injustice. And this is not radical theology but the whole weight of Jewish tradition in relation to *Galut*.⁵⁵, Jerusalem: Jerusalem Department for Torah Education and Culture, W.Z.O., 1979, 37: “The Holocaust…was *Hester Panim*. We cannot explain the Holocaust but we can, at least, classify it theologically.… The unbounded horrors represented the *tohu va-vohu* anarchy of the pre-*yetzirah* state. This is how the world appears when God’s moderating surveillance is suspended.” See also, Norman Lamm, *The Face of God: Thoughts on the Holocaust*, Address published by Yeshivah University, New York 1986. Rabbi Teitelbaum and Rabbi Hartom are wrong in what they assert. Richard Rubinstein is wrong in what he rejects. Significantly wrong. For they have mistaken the nature of the Jewish tradition and blasphemed against the memory of the dead. God forbid that we should add to their death the sin of saying that it was justified.⁵⁶, translated in A. Halkin and D. Hartman, *Crisis and Leadership: Epistles of Maimonides*, Philadelphia: Jewish Publication Society, 1985, 15–34. See also *Pesachim* 87a-b. And God forbid that we should follow Rubinstein and add to the death of six million Jews the death of the Jewish God.
+Understood in this way, the Holocaust does not tell us about God but about man. It tells us not about Divine justice but about human injustice. And this is not radical theology but the whole weight of Jewish tradition in relation to *Galut*.⁵⁵ Rabbi Teitelbaum and Rabbi Hartom are wrong in what they assert. Richard Rubinstein is wrong in what he rejects. Significantly wrong. For they have mistaken the nature of the Jewish tradition and blasphemed against the memory of the dead. God forbid that we should add to their death the sin of saying that it was justified.⁵⁶ And God forbid that we should follow Rubinstein and add to the death of six million Jews the death of the Jewish God.
 
 footnotes:
-⁵⁵ That we should see the Holocaust in terms of the “hiding of the face” of God has been argued by Rav Soloveitchik, and recently by Norman Lamm. See Abraham Besdin, Reflections of the Rav
-⁵⁶ Irving Greenberg argues that this would be to “inflict on them the only indignity left,” “Cloud of Smoke, Pillar of Fire,” 25. The classic statement against “criticising the Jewish congregation” is to be found in Maimonides’ Epistle on Martyrdom
+⁵⁵ That we should see the Holocaust in terms of the “hiding of the face” of God has been argued by Rav Soloveitchik, and recently by Norman Lamm. See Abraham Besdin, Reflections of the Rav, Jerusalem: Jerusalem Department for Torah Education and Culture, W.Z.O., 1979, 37: “The Holocaust…was Hester Panim. We cannot explain the Holocaust but we can, at least, classify it theologically.… The unbounded horrors represented the tohu va-vohu anarchy of the pre-yetzirah state. This is how the world appears when God’s moderating surveillance is suspended.” See also, Norman Lamm, The Face of God: Thoughts on the Holocaust, Address published by Yeshivah University, New York 1986.
+⁵⁶ Irving Greenberg argues that this would be to “inflict on them the only indignity left,” “Cloud of Smoke, Pillar of Fire,” 25. The classic statement against “criticising the Jewish congregation” is to be found in Maimonides’ Epistle on Martyrdom, translated in A. Halkin and D. Hartman, Crisis and Leadership: Epistles of Maimonides, Philadelphia: Jewish Publication Society, 1985, 15–34. See also Pesachim 87a-b.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 43
@@ -4224,11 +4223,11 @@ III
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/44](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/44)
 
 
-So where do we turn? Two thinkers, Emil Fackenheim⁵⁷, New York: Schocken, 1978; and see his later *To Mend the World*, New York: Schocken, 1982. and Irving Greenberg,⁵⁸, New York: Ktav, 1977, 7–55. Other elaborations are to be found in *Voluntary* Covenant and *The Third Great Cycle of Jewish History* (New York: National Jewish Resource Center), and *On the Holocaust* (New York: The National Jewish Center for Learning and Leadership). suggest a wholly different approach. For them, the meaning of the Holocaust is to be found not in understanding why it happened, but in grasping the implications of the fact *that* it happened. The Holocaust has, they argue, radically changed the meaning of the Jewish existence. It was a unique event in Jewish history and in human history. Any approach to the very nature of faith must now be different.
+So where do we turn? Two thinkers, Emil Fackenheim⁵⁷ and Irving Greenberg,⁵⁸ suggest a wholly different approach. For them, the meaning of the Holocaust is to be found not in understanding why it happened, but in grasping the implications of the fact *that* it happened. The Holocaust has, they argue, radically changed the meaning of the Jewish existence. It was a unique event in Jewish history and in human history. Any approach to the very nature of faith must now be different.
 
 footnotes:
-⁵⁷ Emil Fackenheim, The Jewish Return into History: Reflections in the Age of Auschwitz and a New Jerusalem
-⁵⁸ Greenberg’s major statement is to be found in “Cloud of Smoke, Pillar of Fire: Judaism, Christianity and Modernity after the Holocaust,” in Eva Fleischner (ed.), Auschwitz: Beginning of a New Era?
+⁵⁷ Emil Fackenheim, The Jewish Return into History: Reflections in the Age of Auschwitz and a New Jerusalem, New York: Schocken, 1978; and see his later To Mend the World, New York: Schocken, 1982.
+⁵⁸ Greenberg’s major statement is to be found in “Cloud of Smoke, Pillar of Fire: Judaism, Christianity and Modernity after the Holocaust,” in Eva Fleischner (ed.), Auschwitz: Beginning of a New Era?, New York: Ktav, 1977, 7–55. Other elaborations are to be found in Voluntary Covenant and The Third Great Cycle of Jewish History (New York: National Jewish Resource Center), and On the Holocaust (New York: The National Jewish Center for Learning and Leadership).
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 45
@@ -4236,10 +4235,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/45](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/45)
 
 
-Let us consider Fackenheim’s argument in three stages.⁵⁹, New York: Schocken 1978, 43–57. The first is that the Holocaust has no precedent in the history of human evil. Other great evils have been committed in the course of war or for self-interest. But the Nazi programme of genocide actually hindered the war effort. Troop trains were diverted from the Russian front in order to transport Jews to Auschwitz. There have been other persecutions, of Jews and non-Jews, killed because of their faith. But the Jews of the concentration camps were killed not because of their faith but because of the faith of their great-grandparents, whether the victims themselves held the same faith or another faith or no faith. There have been other murders, but never before an attempt to implicate the victims themselves in the murders. Fackenheim reminds us that the Nazis issued work permits in the camps to separate useless from useful Jews: the former to be killed immediately, the latter to be killed eventually but led to think that they would be spared. But customarily when they issued permits to an able-bodied man they issued not one but two: one for himself, the other to be given at his own discretion to his able-bodied mother, father, wife or one child. The Nazis forced their victims into making the choice. Fackenheim says: I search the whole history of human depravity for comparisons. In vain. The Holocaust was unique. It was not just evil. It was evil for evil’s sake.
+Let us consider Fackenheim’s argument in three stages.⁵⁹ The first is that the Holocaust has no precedent in the history of human evil. Other great evils have been committed in the course of war or for self-interest. But the Nazi programme of genocide actually hindered the war effort. Troop trains were diverted from the Russian front in order to transport Jews to Auschwitz. There have been other persecutions, of Jews and non-Jews, killed because of their faith. But the Jews of the concentration camps were killed not because of their faith but because of the faith of their great-grandparents, whether the victims themselves held the same faith or another faith or no faith. There have been other murders, but never before an attempt to implicate the victims themselves in the murders. Fackenheim reminds us that the Nazis issued work permits in the camps to separate useless from useful Jews: the former to be killed immediately, the latter to be killed eventually but led to think that they would be spared. But customarily when they issued permits to an able-bodied man they issued not one but two: one for himself, the other to be given at his own discretion to his able-bodied mother, father, wife or one child. The Nazis forced their victims into making the choice. Fackenheim says: I search the whole history of human depravity for comparisons. In vain. The Holocaust was unique. It was not just evil. It was evil for evil’s sake.
 
 footnotes:
-⁵⁹ The argument here is primarily based on “The People Israel Lives,” in The Jewish Return into History
+⁵⁹ The argument here is primarily based on “The People Israel Lives,” in The Jewish Return into History, New York: Schocken 1978, 43–57.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 46
@@ -4263,10 +4262,10 @@ The dilemma leads him to his famous formulation. The Holocaust has added a 614th
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/48](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/48)
 
 
-This, he argues, has changed the nature of the Jewish world. Before the Holocaust there were religious Jews and secular Jews. Now, even the most secular of Jews is a religious Jew, because in merely choosing to be Jewish at all he is obeying the 614th commandment.⁶⁰, 17). Putting it another way: precisely because Hitler made it a crime simply to exist as a Jew, simply existing as a Jew becomes an act of religious defiance against the force of evil.
+This, he argues, has changed the nature of the Jewish world. Before the Holocaust there were religious Jews and secular Jews. Now, even the most secular of Jews is a religious Jew, because in merely choosing to be Jewish at all he is obeying the 614th commandment.⁶⁰ Putting it another way: precisely because Hitler made it a crime simply to exist as a Jew, simply existing as a Jew becomes an act of religious defiance against the force of evil.
 
 footnotes:
-⁶⁰ A point made consistently by Greenberg too. He speaks of three eras in Jewish history: the biblical, in which God was the dominant partner of the covenant, the Rabbinic, in which man assumed a more equal role, and the post-Holocaust condition in which man is the dominant partner. This is the significance of the secular state of Israel as the response to the Holocaust: “The revelation of Israel is a call to secularity; the religious enterprise must focus on the mundane” (The Third Great Cycle
+⁶⁰ A point made consistently by Greenberg too. He speaks of three eras in Jewish history: the biblical, in which God was the dominant partner of the covenant, the Rabbinic, in which man assumed a more equal role, and the post-Holocaust condition in which man is the dominant partner. This is the significance of the secular state of Israel as the response to the Holocaust: “The revelation of Israel is a call to secularity; the religious enterprise must focus on the mundane” (The Third Great Cycle, 17).
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 49
@@ -4282,10 +4281,10 @@ This is an important line of thought, because Fackenheim is trying to rescue som
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/50](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/50)
 
 
-But in the end, as several critics have pointed out, his argument is crucially flawed.⁶¹ 20:3 (Summer 1971), 286–294, and his critique of Greenberg in “Auschwitz: Beginning of a new Era? Reflections on the Holocaust,” *Tradition* 16:5 (Fall 1977), 63–78; Eugene Borowitz, *Choices in Modern Jewish Thought*, New York: Behrman House, 1983, 201–206; Steven T. Katz, *Post-Holocaust Dialogues*, New York University Press, 1985, 205–247. There is no 614th commandment. The Holocaust did not make Jewish survival a *mitzvah* unless it was already a *mitzvah*. In the Holocaust, for example, gypsies too were singled out, but that did not make it a command to be a gypsy. We can imagine a hypothetical Hitler who decreed a Final Solution against homosexuals, but that would not of itself sanctify homosexuality.⁶² Jewish survival has religious significance *after* the Holocaust only because it had significance *before* the Holocaust.
+But in the end, as several critics have pointed out, his argument is crucially flawed.⁶¹ There is no 614th commandment. The Holocaust did not make Jewish survival a *mitzvah* unless it was already a *mitzvah*. In the Holocaust, for example, gypsies too were singled out, but that did not make it a command to be a gypsy. We can imagine a hypothetical Hitler who decreed a Final Solution against homosexuals, but that would not of itself sanctify homosexuality.⁶² Jewish survival has religious significance *after* the Holocaust only because it had significance *before* the Holocaust.
 
 footnotes:
-⁶¹ See Michael Wyschogrod’s criticism of Fackenheim’s earlier work in “Faith and the Holocaust,” Judaism
+⁶¹ See Michael Wyschogrod’s criticism of Fackenheim’s earlier work in “Faith and the Holocaust,” Judaism 20:3 (Summer 1971), 286–294, and his critique of Greenberg in “Auschwitz: Beginning of a new Era? Reflections on the Holocaust,” Tradition 16:5 (Fall 1977), 63–78; Eugene Borowitz, Choices in Modern Jewish Thought, New York: Behrman House, 1983, 201–206; Steven T. Katz, Post-Holocaust Dialogues, New York University Press, 1985, 205–247.
 ⁶² See Wyschogrod, “Faith and the Holocaust,” 288–289.
 
 
@@ -4310,10 +4309,10 @@ IV
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/53](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/53)
 
 
-Which brings us to the final thinker I want to consider, and the one who, to my mind, most accurately embodies an authentic Jewish response; namely, Eliezer Berkovits.⁶³, New York: Ktav, 1973. See also his *With God in Hell*, New York: Sanhedrin Press, 1979. Berkovits disputes the central argument of Fackenheim, that the Holocaust is unique. It may indeed be unique from some perspectives, but not in a way that is relevant to faith.
+Which brings us to the final thinker I want to consider, and the one who, to my mind, most accurately embodies an authentic Jewish response; namely, Eliezer Berkovits.⁶³ Berkovits disputes the central argument of Fackenheim, that the Holocaust is unique. It may indeed be unique from some perspectives, but not in a way that is relevant to faith.
 
 footnotes:
-⁶³ Eliezer Berkovits, Faith after the Holocaust
+⁶³ Eliezer Berkovits, Faith after the Holocaust, New York: Ktav, 1973. See also his With God in Hell, New York: Sanhedrin Press, 1979.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 54
@@ -4332,10 +4331,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/55](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/55)
 
 
-Berkovits quotes the extraordinary interpretation of the verse “Who is a Mighty One like You, O Lord?” (Psalms 89:9), given by the Tannaitic teacher Abba Hanan. “Who is like you, mighty in self-restraint? You heard the blasphemy and the insults of that wicked man (Titus), but You kept silent!” In the school of R. Ishmael the verse “Who is like You, O Lord, along the mighty (*elint*)” (Exodus, 15:11) was amended to read, “Who is like You, O Lord, among the silent ones (*illenum*)” – since He sees the suffering of His children and remains mute.⁶⁵ 42b; *Gittin* 56b. *Faith after the Holocaust*, 94. The central religious paradox is that God leaves the arena of history to human freedom, and therein lies His greatness.
+Berkovits quotes the extraordinary interpretation of the verse “Who is a Mighty One like You, O Lord?” (Psalms 89:9), given by the Tannaitic teacher Abba Hanan. “Who is like you, mighty in self-restraint? You heard the blasphemy and the insults of that wicked man (Titus), but You kept silent!” In the school of R. Ishmael the verse “Who is like You, O Lord, along the mighty (*elint*)” (Exodus, 15:11) was amended to read, “Who is like You, O Lord, among the silent ones (*illenum*)” – since He sees the suffering of His children and remains mute.⁶⁵ The central religious paradox is that God leaves the arena of history to human freedom, and therein lies His greatness.
 
 footnotes:
-⁶⁵ Mekhilta
+⁶⁵ Mekhilta 42b; Gittin 56b. Faith after the Holocaust, 94.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 56
@@ -4343,10 +4342,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/56](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/56)
 
 
-So when human beings perpetrate evil it is human beings who are to blame, not God. But then the crucial question arises. Where do we witness God in history? Berkovits answers: God reveals His presence in the survival of Israel. Not in His deeds, but in His children.⁶⁶, 109-127. There is no other witness that God is present in history but the history of the Jewish people.
+So when human beings perpetrate evil it is human beings who are to blame, not God. But then the crucial question arises. Where do we witness God in history? Berkovits answers: God reveals His presence in the survival of Israel. Not in His deeds, but in His children.⁶⁶ There is no other witness that God is present in history but the history of the Jewish people.
 
 footnotes:
-⁶⁶ Faith after the Holocaust
+⁶⁶ Faith after the Holocaust, 109-127.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 57
@@ -4370,10 +4369,10 @@ The only meaning to be extracted from the Holocaust is that man is capable of li
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/59](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/59)
 
 
-That is perhaps as near as we will come to a theology of the Holocaust. It helps to explain why Orthodox Judaism has been reluctant to create a new fast for *Yom ha-Shoah*,⁶⁷ Spring 5745 (1985), 32–33. and why thinking about the Holocaust has played a less prominent part in Orthodox circles than elsewhere. Not because Orthodoxy has felt it less acutely than others: on the contrary, no other group lost so much as the worlds of the yeshivah and the Chassidim. Rather it was because the traditional Jewish response has been *not* to sanctify suffering but instead to rebuild what was broken. Indeed it was the ultra-Orthodox groups in particular who have tacitly insisted that the one command to come from Auschwitz was: Let there be more Jewish children. Who is to say that this was not the deepest response of all?
+That is perhaps as near as we will come to a theology of the Holocaust. It helps to explain why Orthodox Judaism has been reluctant to create a new fast for *Yom ha-Shoah*,⁶⁷ and why thinking about the Holocaust has played a less prominent part in Orthodox circles than elsewhere. Not because Orthodoxy has felt it less acutely than others: on the contrary, no other group lost so much as the worlds of the yeshivah and the Chassidim. Rather it was because the traditional Jewish response has been *not* to sanctify suffering but instead to rebuild what was broken. Indeed it was the ultra-Orthodox groups in particular who have tacitly insisted that the one command to come from Auschwitz was: Let there be more Jewish children. Who is to say that this was not the deepest response of all?
 
 footnotes:
-⁶⁷ See, for example, Sir Immanuel Jakobovits, “More from the Chief Rabbi’s Correspondence Files.” L’Eylah,
+⁶⁷ See, for example, Sir Immanuel Jakobovits, “More from the Chief Rabbi’s Correspondence Files.” L’Eylah, Spring 5745 (1985), 32–33.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 60
@@ -4397,10 +4396,10 @@ V
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/62](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/62)
 
 
-We have not reached the end of thinking about the Holocaust, and in a sense we have hardly begun. The proof is that the most compelling writing about the Holocaust today is done not by rabbis, philosophers or theologians, but by novelists like Elie Wiesel. A novel is a vehicle for unresolved tension and ambiguity, and is evidence that a problem still disturbs and bewilders us.⁶⁸ 81–103.
+We have not reached the end of thinking about the Holocaust, and in a sense we have hardly begun. The proof is that the most compelling writing about the Holocaust today is done not by rabbis, philosophers or theologians, but by novelists like Elie Wiesel. A novel is a vehicle for unresolved tension and ambiguity, and is evidence that a problem still disturbs and bewilders us.⁶⁸
 
 footnotes:
-⁶⁸ See Yerushalmi’s perceptive comments on the contemporary divorce of Jewish history from Jewish memory in Zakhor,
+⁶⁸ See Yerushalmi’s perceptive comments on the contemporary divorce of Jewish history from Jewish memory in Zakhor, 81–103.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 63
@@ -4408,10 +4407,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/63](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/63)
 
 
-Manifestly, we have not yet learned how to integrate the Holocaust into Jewish consciousness as we once integrated the exodus or the destruction of the Temples. The reason is clear. The Holocaust does not point anywhere but everywhere.⁶⁹, New York: Schocken, 1–21. And see D.J. Silver, “Choose Life,” *Judaism* 35:4 (Fall 1986) 458–466: “The Holocaust cannot and does not provide the kind of vitalizing and informing myth around which American Jews could marshal their energies and construct a vital culture. Martyrs command respect, but a community’s sense of sacred purpose must be woven of something more substantial than tears.” We have considered just a few examples. For some it confirms their faith, for others its confirms their lack of faith. For some it has proved that it is impossible to escape from Jewish identity, for others it has made it all the more urgent to do so. For some it has made it imperative to live in Israel, for others it has made it imperative that Jews be scattered everywhere, that a remnant shall always remain. The reason is not to be sought in the Holocaust itself but in something that preceded and still survives it. Namely, that since the Emancipation, there is no such thing as a common Jewish consciousness for any Jewish experience to be integrated into. Each of us relates to the Holocaust in our own way; but there is no longer a collective way, as there was when *Tisha b’Av* was instituted. We are no less fragmented after Auschwitz than we were before it.
+Manifestly, we have not yet learned how to integrate the Holocaust into Jewish consciousness as we once integrated the exodus or the destruction of the Temples. The reason is clear. The Holocaust does not point anywhere but everywhere.⁶⁹ We have considered just a few examples. For some it confirms their faith, for others its confirms their lack of faith. For some it has proved that it is impossible to escape from Jewish identity, for others it has made it all the more urgent to do so. For some it has made it imperative to live in Israel, for others it has made it imperative that Jews be scattered everywhere, that a remnant shall always remain. The reason is not to be sought in the Holocaust itself but in something that preceded and still survives it. Namely, that since the Emancipation, there is no such thing as a common Jewish consciousness for any Jewish experience to be integrated into. Each of us relates to the Holocaust in our own way; but there is no longer a collective way, as there was when *Tisha b’Av* was instituted. We are no less fragmented after Auschwitz than we were before it.
 
 footnotes:
-⁶⁹ See A.B. Yehoshua, Between Right and Right
+⁶⁹ See A.B. Yehoshua, Between Right and Right, New York: Schocken, 1–21. And see D.J. Silver, “Choose Life,” Judaism 35:4 (Fall 1986) 458–466: “The Holocaust cannot and does not provide the kind of vitalizing and informing myth around which American Jews could marshal their energies and construct a vital culture. Martyrs command respect, but a community’s sense of sacred purpose must be woven of something more substantial than tears.”
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 64
@@ -4419,10 +4418,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/64](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/64)
 
 
-This, it seems to me, is the central issue to be addressed. Rav Soloveitchik has spoken of the two covenants which bind Jews to one another and to God. There is the *brit goral* and the *brit ye’ud*, the covenant of a shared history and the covenant of a shared destiny.⁷⁰ in J. D. Soloveitchik, *Divrei Hagut ve-Ha’arakhah*, Jerusalem: Department for Torah Education and Culture, W.Z.O., 1981, 7–55. The Holocaust has immeasurably deepened the *brit goral*, the covenant of shared history. The sentence of death was over each of us in some way that we can understand, whether we are secular or religious, Zionist or diasporist. What has not been deepened is the *brit ye’ud*, the covenant of shared destiny, of a common future.
+This, it seems to me, is the central issue to be addressed. Rav Soloveitchik has spoken of the two covenants which bind Jews to one another and to God. There is the *brit goral* and the *brit ye’ud*, the covenant of a shared history and the covenant of a shared destiny.⁷⁰ The Holocaust has immeasurably deepened the *brit goral*, the covenant of shared history. The sentence of death was over each of us in some way that we can understand, whether we are secular or religious, Zionist or diasporist. What has not been deepened is the *brit ye’ud*, the covenant of shared destiny, of a common future.
 
 footnotes:
-⁷⁰ The distinction is made in the essay Kol Dodi Dofek,
+⁷⁰ The distinction is made in the essay Kol Dodi Dofek, in J. D. Soloveitchik, Divrei Hagut ve-Ha’arakhah, Jerusalem: Department for Torah Education and Culture, W.Z.O., 1981, 7–55.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 7; The Holocaust in Jewish Theology 65
@@ -4430,10 +4429,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/65](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%207%3B%20The%20Holocaust%20in%20Jewish%20Theology/r/65)
 
 
-In a remarkable passage the Talmud says that though the Torah was accepted at Sinai, it was only fully accepted on Purim.⁷¹ 88a. It was on Purim that the Jewish people had stood under the decree directed “to destroy, massacre and exterminate all the Jews, young and old, children and women, on a single day,”⁷² the first warrant for genocide. It was only after Purim, says the Talmud, that *kiyemu ve-kiblu ha-yehudim*, that the covenant made at Sinai was fully entered into. The covenant of shared history was turned into a covenant of shared destiny.
+In a remarkable passage the Talmud says that though the Torah was accepted at Sinai, it was only fully accepted on Purim.⁷¹ It was on Purim that the Jewish people had stood under the decree directed “to destroy, massacre and exterminate all the Jews, young and old, children and women, on a single day,”⁷² the first warrant for genocide. It was only after Purim, says the Talmud, that *kiyemu ve-kiblu ha-yehudim*, that the covenant made at Sinai was fully entered into. The covenant of shared history was turned into a covenant of shared destiny.
 
 footnotes:
-⁷¹ Shabbat
+⁷¹ Shabbat 88a.
 ⁷² Esther 3:13.
 
 
@@ -4469,11 +4468,11 @@ Three images from Jewish tradition help us define the importance of, and the exp
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/3](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/3)
 
 
-The first is a sobering one, drawn from Jewish law. The Bible contains a series of provisions relating to manslaughter. Someone who kills another inadvertently – “he was not an enemy of his and did not seek his harm”¹ – is given shelter in the Cities of Refuge. The rabbis sought a definition. How were we to tell whether the person was or was not an “enemy” of his victim? What is the relevant criterion? They answered: If, out of animosity, they had not spoken to one another for three days.² 27b; M.T. *Hilkhot Rotzeach* 6:10. The mere fact of not speaking together is the clearest symptom of a breakdown of relationship. Conversely, the mere act of speaking together restores relationship.
+The first is a sobering one, drawn from Jewish law. The Bible contains a series of provisions relating to manslaughter. Someone who kills another inadvertently – “he was not an enemy of his and did not seek his harm”¹ – is given shelter in the Cities of Refuge. The rabbis sought a definition. How were we to tell whether the person was or was not an “enemy” of his victim? What is the relevant criterion? They answered: If, out of animosity, they had not spoken to one another for three days.² The mere fact of not speaking together is the clearest symptom of a breakdown of relationship. Conversely, the mere act of speaking together restores relationship.
 
 footnotes:
 ¹ Numbers 35:23.
-² Sanhedrin
+² Sanhedrin 27b; M.T. Hilkhot Rotzeach 6:10.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 4
@@ -4522,12 +4521,12 @@ But when we talk together, of what shall we speak?
 
 
 **THE ETHICAL DIALOGUE**
-Two influential Jewish thinkers, Joseph B. Soloveitchik and Eliezer Berkovits,⁷ No. 21, 41–47. have argued that the most fruitful ground of meeting is not at the level of theology but of ethics. Soloveitchik has spoken of the incommunicability of faith: “The word of faith reflects the intimate, the private, the paradoxically inexpressible cravings of the individual for and his linking up with his Maker. It reflects the numinous character and the strangeness of the act of faith of a particular community which is totally incomprehensible to the man of a different faith community.” Accordingly, “the confrontation should occur not at a theological level, but at a mundane human level. There, all of us speak the universal language of modern man.”⁸ 6:2 (Spring/Summer 1964), 23–24. Berkovits likewise argues that “It is not interreligious understanding that mankind needs but interhuman understanding – an understanding based on our common humanity and wholly independent of any need for common religious beliefs and theological principles.”⁹, New York: Ktav, 1973, 47.
+Two influential Jewish thinkers, Joseph B. Soloveitchik and Eliezer Berkovits,⁷ have argued that the most fruitful ground of meeting is not at the level of theology but of ethics. Soloveitchik has spoken of the incommunicability of faith: “The word of faith reflects the intimate, the private, the paradoxically inexpressible cravings of the individual for and his linking up with his Maker. It reflects the numinous character and the strangeness of the act of faith of a particular community which is totally incomprehensible to the man of a different faith community.” Accordingly, “the confrontation should occur not at a theological level, but at a mundane human level. There, all of us speak the universal language of modern man.”⁸ Berkovits likewise argues that “It is not interreligious understanding that mankind needs but interhuman understanding – an understanding based on our common humanity and wholly independent of any need for common religious beliefs and theological principles.”⁹
 
 footnotes:
-⁷ Their approaches to interfaith dialogue are analysed in my “Perspectives,” L’Eylah,
-⁸ Joseph B. Soloveitchik, “Confrontation,” Tradition
-⁹ Eliezer Berkovits, Faith after the Holocaust
+⁷ Their approaches to interfaith dialogue are analysed in my “Perspectives,” L’Eylah, No. 21, 41–47.
+⁸ Joseph B. Soloveitchik, “Confrontation,” Tradition 6:2 (Spring/Summer 1964), 23–24.
+⁹ Eliezer Berkovits, Faith after the Holocaust, New York: Ktav, 1973, 47.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 9
@@ -4543,10 +4542,10 @@ Starting from the Jewish-Christian situation, how shall we begin this dialogue w
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/10](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/10)
 
 
-First: can it be taken for granted that even the Jewish and Christian traditions share a common approach to moral questions? A great deal of the literature in both Judaism and Christianity, almost since the beginning of Christianity, has been devoted to showing now Jewish ethics is superior to Christian ethics, or how Christian ethics is superior to Jewish ethics. Each tradition has often felt it necessary to define itself in opposition to the other – in terms of the contrast between love and justice, or Divine grace and human responsibility, or faith and works.¹⁰, London, 1946, 127–137; Abba Hillel Silver, *Where Judaism Differed*, Macmillan, 1972; and the essay “Romantic Religion” in Leo Baeck, *Judaism and Christianity*, New York: Atheneum, 1970.
+First: can it be taken for granted that even the Jewish and Christian traditions share a common approach to moral questions? A great deal of the literature in both Judaism and Christianity, almost since the beginning of Christianity, has been devoted to showing now Jewish ethics is superior to Christian ethics, or how Christian ethics is superior to Jewish ethics. Each tradition has often felt it necessary to define itself in opposition to the other – in terms of the contrast between love and justice, or Divine grace and human responsibility, or faith and works.¹⁰
 
 footnotes:
-¹⁰ For three relatively recent examples on the Jewish side, see Leon Simon (ed.) Philosophica Judaica: Ahad Ha’am
+¹⁰ For three relatively recent examples on the Jewish side, see Leon Simon (ed.) Philosophica Judaica: Ahad Ha’am, London, 1946, 127–137; Abba Hillel Silver, Where Judaism Differed, Macmillan, 1972; and the essay “Romantic Religion” in Leo Baeck, Judaism and Christianity, New York: Atheneum, 1970.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 11
@@ -4554,11 +4553,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/11](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/11)
 
 
-In part, this is the way any tradition which makes absolute claims about the right and the good reacts to others which offer different answers.¹¹, MacMillan, 1985, 67–87. But in this case it has much to do with the specific and often highly fraught relationship between Judaism and Christianity, to the argument between what A. Roy Eckardt calls “Elder and Younger Brothers.”¹², New York: Scribners 1967.
+In part, this is the way any tradition which makes absolute claims about the right and the good reacts to others which offer different answers.¹¹ But in this case it has much to do with the specific and often highly fraught relationship between Judaism and Christianity, to the argument between what A. Roy Eckardt calls “Elder and Younger Brothers.”¹²
 
 footnotes:
-¹¹ See “On Grading Religions” in John Hick, Problems of Religious Pluralism
-¹² Roy Eckardt, Elder and Younger Brothers
+¹¹ See “On Grading Religions” in John Hick, Problems of Religious Pluralism, MacMillan, 1985, 67–87.
+¹² Roy Eckardt, Elder and Younger Brothers, New York: Scribners 1967.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 12
@@ -4566,10 +4565,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/12](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/12)
 
 
-In the nineteenth century, as part of the dynamic of emancipation, there arose the concept of a shared ethical heritage, the so-called Judaeo-Christian tradition. How valid a concept this is, I would not presume to ask. But we might note that it is only one way of viewing the relationship between the two faiths, one that goes against the grain of each faith’s self-identity as expressed in most of their history.¹³, San Francisco, 1873; I.M. Blank, “Is There a Common Judaeo-Christian Ethical Tradition” in D.J. Silver (ed.), *Judaism and Ethics*, New York, 1970, 95–108; Joseph Klausner, “Jewish and Christian Ethics,” *Judaism* 2 (1953), 16–30; Kaufman Kohler, “Synagogue and Church in their Mutual Relations, Particularly in Reference to the Ethical Teachings,” in *Judaism at the World Parliament of Religions*, Cincinnati, 1894; H.F. Rall and Samuel S. Cohon, *Christianity and Judaism Compare Notes*, New York, 1927.
+In the nineteenth century, as part of the dynamic of emancipation, there arose the concept of a shared ethical heritage, the so-called Judaeo-Christian tradition. How valid a concept this is, I would not presume to ask. But we might note that it is only one way of viewing the relationship between the two faiths, one that goes against the grain of each faith’s self-identity as expressed in most of their history.¹³
 
 footnotes:
-¹³ The question raised here is one of long standing. See Elie Benamozegh, Jewish and Christian Ethics
+¹³ The question raised here is one of long standing. See Elie Benamozegh, Jewish and Christian Ethics, San Francisco, 1873; I.M. Blank, “Is There a Common Judaeo-Christian Ethical Tradition” in D.J. Silver (ed.), Judaism and Ethics, New York, 1970, 95–108; Joseph Klausner, “Jewish and Christian Ethics,” Judaism 2 (1953), 16–30; Kaufman Kohler, “Synagogue and Church in their Mutual Relations, Particularly in Reference to the Ethical Teachings,” in Judaism at the World Parliament of Religions, Cincinnati, 1894; H.F. Rall and Samuel S. Cohon, Christianity and Judaism Compare Notes, New York, 1927.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 13
@@ -4577,12 +4576,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/13](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/13)
 
 
-Do the two faiths, for example, currently share a common approach to human sexuality, or to the relative roles of individual and governmental responsibility in solving social problems?¹⁴, London: The Social Affairs Unit, 1985. One of the regular discoveries of dialogue is that each faith is itself more internally diverse than it seems to an outsider. Often it is easier to find agreement between religious liberals, or conservatives, across faiths, than it is for the two wings to agree within a single faith community.¹⁵, Indiana University Press, 1986, 96. A single embracing presentation of “Jewish ethics” or “Christian ethics” is sufficiently elusive¹⁶, Oxford: Blackwell (forthcoming). to make us cautious in assuming that a “Judaeo-Christian” ethic can be fleshed out in any detail.
+Do the two faiths, for example, currently share a common approach to human sexuality, or to the relative roles of individual and governmental responsibility in solving social problems?¹⁴ One of the regular discoveries of dialogue is that each faith is itself more internally diverse than it seems to an outsider. Often it is easier to find agreement between religious liberals, or conservatives, across faiths, than it is for the two wings to agree within a single faith community.¹⁵ A single embracing presentation of “Jewish ethics” or “Christian ethics” is sufficiently elusive¹⁶ to make us cautious in assuming that a “Judaeo-Christian” ethic can be fleshed out in any detail.
 
 footnotes:
-¹⁴ In my original presentation I noted that the Anglo-Jewish community had been moving politically to the right in recent years, while the Church, at least in some of its more publicised statements, had been seen to be moving in the opposite direction. Needless to say, advocates of both individual and public responsibility can find ample precedent in the biblical literature. See my Wealth and Poverty: A Jewish Analysis
-¹⁵ See A. Roy Eckardt, Jews and Christians: The Contemporary Meeting
-¹⁶ See my “Jewish Ethics in the Twentieth Century,” in the Blackwell Companion to Jewish Culture
+¹⁴ In my original presentation I noted that the Anglo-Jewish community had been moving politically to the right in recent years, while the Church, at least in some of its more publicised statements, had been seen to be moving in the opposite direction. Needless to say, advocates of both individual and public responsibility can find ample precedent in the biblical literature. See my Wealth and Poverty: A Jewish Analysis, London: The Social Affairs Unit, 1985.
+¹⁵ See A. Roy Eckardt, Jews and Christians: The Contemporary Meeting, Indiana University Press, 1986, 96.
+¹⁶ See my “Jewish Ethics in the Twentieth Century,” in the Blackwell Companion to Jewish Culture, Oxford: Blackwell (forthcoming).
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 14
@@ -4590,10 +4589,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/14](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/14)
 
 
-This should not be taken as in any way lessening the importance of dialogue. The value of talking together is not predicated on the expectation that we will discover ourselves to have more in common than we thought. Nor does it rest on the hope that the encounter will set in motion a gradual convergence of initially opposed traditions. Dialogue has value even if we find ourselves radically and immovably different. The problem facing liberal democracies is not so much to evolve a moral consensus¹⁷, Oxford: Blackwell, 1985, 1–3). Warnock’s view is that “in our pluralistic society it is not to be expected that any one set of principles can be enunciated to be completely accepted by everyone.” Given this, the question to be faced is: “In what sort of society can we live with our conscience clear?” as to find a way of allowing different, incompatible ethnic and religious traditions to live together without threatening one another. “Let all peoples walk, each in the name of its god,”¹⁸ said the prophet Micah. That remains, for a central Jewish tradition, the ultimate aim of mutual acceptance.
+This should not be taken as in any way lessening the importance of dialogue. The value of talking together is not predicated on the expectation that we will discover ourselves to have more in common than we thought. Nor does it rest on the hope that the encounter will set in motion a gradual convergence of initially opposed traditions. Dialogue has value even if we find ourselves radically and immovably different. The problem facing liberal democracies is not so much to evolve a moral consensus¹⁷ as to find a way of allowing different, incompatible ethnic and religious traditions to live together without threatening one another. “Let all peoples walk, each in the name of its god,”¹⁸ said the prophet Micah. That remains, for a central Jewish tradition, the ultimate aim of mutual acceptance.
 
 footnotes:
-¹⁷ See the very instructive comments in the Foreword to the Warnock Report (A Question of Life: The Warnock Report on Human Fertilisation and Embryology
+¹⁷ See the very instructive comments in the Foreword to the Warnock Report (A Question of Life: The Warnock Report on Human Fertilisation and Embryology, Oxford: Blackwell, 1985, 1–3). Warnock’s view is that “in our pluralistic society it is not to be expected that any one set of principles can be enunciated to be completely accepted by everyone.” Given this, the question to be faced is: “In what sort of society can we live with our conscience clear?”
 ¹⁸ Micah 4:5.
 
 
@@ -4603,10 +4602,10 @@ footnotes:
 
 
 **A COMMON MORAL LANGUAGE?**
-The second problem lies in this question: To what extent do any of us share moral problems any more? One effect of modernisation on consciousness – as Alasdair MacIntyre¹⁹, Oxford University Press, 1967; *After Virtue,* Duckworth, 1981. and others have pointed out – is that it has wrecked our moral vocabulary and left us in the most profound confusion as to what is and what is not a moral issue. To take the two most conspicuous recent examples. One: do the problems of the inner cities have a moral dimension, or are they merely questions to be confronted at the level of practical policy? Two: does the AIDS epidemic call for any other moral response than compassion for the victims? Does it call for a reinstatement of traditional sexual morality? Does it even represent a rejection – by God or at least by the human body – of homosexuality and promiscuity? Or is the only possible answer, given the society in which we live, to issue an eleventh commandment: Thou shalt play it safe?
+The second problem lies in this question: To what extent do any of us share moral problems any more? One effect of modernisation on consciousness – as Alasdair MacIntyre¹⁹ and others have pointed out – is that it has wrecked our moral vocabulary and left us in the most profound confusion as to what is and what is not a moral issue. To take the two most conspicuous recent examples. One: do the problems of the inner cities have a moral dimension, or are they merely questions to be confronted at the level of practical policy? Two: does the AIDS epidemic call for any other moral response than compassion for the victims? Does it call for a reinstatement of traditional sexual morality? Does it even represent a rejection – by God or at least by the human body – of homosexuality and promiscuity? Or is the only possible answer, given the society in which we live, to issue an eleventh commandment: Thou shalt play it safe?
 
 footnotes:
-¹⁹ Alasdair MacIntyre, Secularizationand Moral Change
+¹⁹ Alasdair MacIntyre, Secularizationand Moral Change, Oxford University Press, 1967; After Virtue, Duckworth, 1981.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 16
@@ -4614,10 +4613,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/16](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/16)
 
 
-Nowadays religious leaders, both Christian and Jewish, tend to be reluctant to issue clear moral pronouncements. And we can hardly deny the significance of the fact that the most ringing moral denunciation of homosexuality came from lay sources, James Anderton on the Christian side, Chaim Bermant on the Jewish.²⁰, 26 December 1986. It ended with an affirmation of Goethe’s remark, “All guilt is punished on earth.” And here we must confront a very sensitive point.
+Nowadays religious leaders, both Christian and Jewish, tend to be reluctant to issue clear moral pronouncements. And we can hardly deny the significance of the fact that the most ringing moral denunciation of homosexuality came from lay sources, James Anderton on the Christian side, Chaim Bermant on the Jewish.²⁰ And here we must confront a very sensitive point.
 
 footnotes:
-²⁰ Bermant’s article, “Depravity, not deprivation is the cause of our ills” appeared in the Jewish Chronicle
+²⁰ Bermant’s article, “Depravity, not deprivation is the cause of our ills” appeared in the Jewish Chronicle, 26 December 1986. It ended with an affirmation of Goethe’s remark, “All guilt is punished on earth.”
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 17
@@ -4625,12 +4624,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/17](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/17)
 
 
-In no century as much as the twentieth has clear moral leadership been so necessary and so impossible. On the Jewish side, at both the popular and intellectual level, we are still scarred by the thinness, almost the invisibility, of Christian protest during the Holocaust years;²¹; Irving Greenberg, “Cloud of Smoke, Pillar of Fire: Judaism, Christianity and Modernity after the Holocaust” in Eva Fleischner (ed.), *Auschwitz: Beginning of a new Era?* New York: Ktav, 1977, 7–56; Emil Fackenheim, *The Jewish Return into History*, New York: Schocken, 1978, *To Mend the World*, New York: Schocken, 1982. and again when Israel’s existence was on the line in the weeks preceding the Six Day War and in the early days of the Yom Kippur War.²², New York: Ktav, 1975, 220–253. On the Christian side, we recognise that there must be similar consternation at the apparently uncritical support on the part of the Jewish community of the actions of the State of Israel.²³, National Conference of Christians and Jews, 1985, 33–39. We must recognise that there are grievances on both sides. But what those grievances have in common is the sense that, at critical moments, religious leadership is too partisan to be moral leadership.
+In no century as much as the twentieth has clear moral leadership been so necessary and so impossible. On the Jewish side, at both the popular and intellectual level, we are still scarred by the thinness, almost the invisibility, of Christian protest during the Holocaust years;²¹ and again when Israel’s existence was on the line in the weeks preceding the Six Day War and in the early days of the Yom Kippur War.²² On the Christian side, we recognise that there must be similar consternation at the apparently uncritical support on the part of the Jewish community of the actions of the State of Israel.²³ We must recognise that there are grievances on both sides. But what those grievances have in common is the sense that, at critical moments, religious leadership is too partisan to be moral leadership.
 
 footnotes:
-²¹ This sense dominates much contemporary Jewish theological writing. See for example: Eliezer Berkovits, Faith After the Holocaust
-²² See, for example, the essays by William G. Oxtoby, A. Roy Eckardt and Frank Ephraim Talmage in F.E. Talmage (ed.), Disputation and Dialogue
-²³ This is stressed, for example, in Janet Sternfeld, Homework for Jews: Preparing for Jewish-Christian Dialogue
+²¹ This sense dominates much contemporary Jewish theological writing. See for example: Eliezer Berkovits, Faith After the Holocaust; Irving Greenberg, “Cloud of Smoke, Pillar of Fire: Judaism, Christianity and Modernity after the Holocaust” in Eva Fleischner (ed.), Auschwitz: Beginning of a new Era? New York: Ktav, 1977, 7–56; Emil Fackenheim, The Jewish Return into History, New York: Schocken, 1978, To Mend the World, New York: Schocken, 1982.
+²² See, for example, the essays by William G. Oxtoby, A. Roy Eckardt and Frank Ephraim Talmage in F.E. Talmage (ed.), Disputation and Dialogue, New York: Ktav, 1975, 220–253.
+²³ This is stressed, for example, in Janet Sternfeld, Homework for Jews: Preparing for Jewish-Christian Dialogue, National Conference of Christians and Jews, 1985, 33–39.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 18
@@ -4638,10 +4637,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/18](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/18)
 
 
-In the absence of a shared moral language, religious leadership is faced with the alternative of speaking either to its own faithful – in which case it fails to do justice to powerful opposed ethical claims – or to a minimalist moral consensus – in which case its pronouncements appear vapid and without content.²⁴, 66–76; Stanley Hauerwas, *Against the Nations*, Winston, 1985, 1–50. Hence the question: Is religious moral leadership possible in a society which is morally diverse and, for the most part, only marginally religious?
+In the absence of a shared moral language, religious leadership is faced with the alternative of speaking either to its own faithful – in which case it fails to do justice to powerful opposed ethical claims – or to a minimalist moral consensus – in which case its pronouncements appear vapid and without content.²⁴ Hence the question: Is religious moral leadership possible in a society which is morally diverse and, for the most part, only marginally religious?
 
 footnotes:
-²⁴ See MacIntyre, Secularization and Moral Change
+²⁴ See MacIntyre, Secularization and Moral Change, 66–76; Stanley Hauerwas, Against the Nations, Winston, 1985, 1–50.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 19
@@ -4659,11 +4658,11 @@ Which brings us to the third point: With whom, as ministers of religion, *do* we
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/20](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/20)
 
 
-On the one hand it has become increasingly clear in recent decades that the sociological prediction has proved false, that secularisation would slowly extinguish religious life from modern societies.²⁵, Pelican Books, 1969; Peter Berger, *The Sacred Canopy*, Doubleday, 1967. In fact almost all forms of religion have proved remarkably tenacious, and some in particular – those which oppose modernity and which are generally called, in Christianity, Judaism and Islam, “fundamentalist” – have experienced the most remarkable revival.²⁶, Indiana University Press, 1984.
+On the one hand it has become increasingly clear in recent decades that the sociological prediction has proved false, that secularisation would slowly extinguish religious life from modern societies.²⁵ In fact almost all forms of religion have proved remarkably tenacious, and some in particular – those which oppose modernity and which are generally called, in Christianity, Judaism and Islam, “fundamentalist” – have experienced the most remarkable revival.²⁶
 
 footnotes:
-²⁵ Two classic studies are Bryan Wilson, Religion in Secular Society
-²⁶ See, for example, Charles Liebman and Eliezer Don-Yehiyah, Religion and Politics in Israel
+²⁵ Two classic studies are Bryan Wilson, Religion in Secular Society, Pelican Books, 1969; Peter Berger, The Sacred Canopy, Doubleday, 1967.
+²⁶ See, for example, Charles Liebman and Eliezer Don-Yehiyah, Religion and Politics in Israel, Indiana University Press, 1984.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 21
@@ -4671,10 +4670,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/21](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/21)
 
 
-The modern democratic state provides much for its citizens, but not all. There remain certain needs – for an identity, for community, for an overarching system of meanings – which the state does not answer and which religion does.²⁷, Penguin Books, 1973, 163–191. That is on the one hand. But on the other, it is by no means certain that the need for ethical guidance is one of them. As rabbis, we may have to acknowledge, for example, that though Judaism has the most detailed code of sexual morality, that code seems to have little influence on what the majority of young Jews actually do. Individualism, hedonism, the pursuit of pleasure and material success are more powerful drives than anything the synagogue can deliver from the pulpit. For obvious reasons. They are there, available and seductive, in the cultural air we breathe. And that cultural atmosphere is not of the synagogue’s or the church’s making.
+The modern democratic state provides much for its citizens, but not all. There remain certain needs – for an identity, for community, for an overarching system of meanings – which the state does not answer and which religion does.²⁷ That is on the one hand. But on the other, it is by no means certain that the need for ethical guidance is one of them. As rabbis, we may have to acknowledge, for example, that though Judaism has the most detailed code of sexual morality, that code seems to have little influence on what the majority of young Jews actually do. Individualism, hedonism, the pursuit of pleasure and material success are more powerful drives than anything the synagogue can deliver from the pulpit. For obvious reasons. They are there, available and seductive, in the cultural air we breathe. And that cultural atmosphere is not of the synagogue’s or the church’s making.
 
 footnotes:
-²⁷ See Peter L. Berger, Brigitte Berger and Hansfried Kellner, The Homeless Mind
+²⁷ See Peter L. Berger, Brigitte Berger and Hansfried Kellner, The Homeless Mind, Penguin Books, 1973, 163–191.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 22
@@ -4682,12 +4681,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/22](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/22)
 
 
-The problem can be stated more precisely, taking recent Jewish experience as an example. The two most notable movements in patterns of religious behaviour in recent decades have been in opposite directions. One is the search for individual religious experience, evidenced in the *ba’al teshuvah* (religious return) phenomenon. Individuals have sought out the enveloping, premodern culture of the *yeshivot* (talmudic seminaries) in a renunciation of secular society. The cluster of sectarian, neo-traditional Jewish groups has developed immense spiritual power as Judaism’s option of “de-modernizing consciousness.”²⁸, ch. 9. The other is the growth of a strong secular-ethnic Jewish identity which has appropriated the symbols and language of tradition in building a “civil religion.”²⁹, Winter 1967, 1–21. For studies of Jewish civil religion, see Charles Liebman and Eliezer Don-Yehiyah, *Civil Religion in Israel: Traditional Judaism and Political Culture in the Jewish State,* University of California Press, 1983, and Jonathan Woocher, *Sacred Survival: The Civil Religion of American Jews*, Indiana University Press, 1986. This is the faith of “Jews who seek to be Jewish through identification with the Jewish people as a corporate entity, its history, culture and tradition, but without necessarily accepting the authoritative character of *halacha* (Jewish law) or the centrality of *halacha* in defining their Jewishness.”³⁰ August/ September 1978, 22.
+The problem can be stated more precisely, taking recent Jewish experience as an example. The two most notable movements in patterns of religious behaviour in recent decades have been in opposite directions. One is the search for individual religious experience, evidenced in the *ba’al teshuvah* (religious return) phenomenon. Individuals have sought out the enveloping, premodern culture of the *yeshivot* (talmudic seminaries) in a renunciation of secular society. The cluster of sectarian, neo-traditional Jewish groups has developed immense spiritual power as Judaism’s option of “de-modernizing consciousness.”²⁸ The other is the growth of a strong secular-ethnic Jewish identity which has appropriated the symbols and language of tradition in building a “civil religion.”²⁹ This is the faith of “Jews who seek to be Jewish through identification with the Jewish people as a corporate entity, its history, culture and tradition, but without necessarily accepting the authoritative character of *halacha* (Jewish law) or the centrality of *halacha* in defining their Jewishness.”³⁰
 
 footnotes:
-²⁸ The phrase is taken from The Homeless Mind
-²⁹ The term “civil religion” is generally attributed to Robert Bellah, “Civil Religion in America,” Daedalus
-³⁰ Daniel J. Elazar “The New Sadducees,” Midstream,
+²⁸ The phrase is taken from The Homeless Mind, ch. 9.
+²⁹ The term “civil religion” is generally attributed to Robert Bellah, “Civil Religion in America,” Daedalus, Winter 1967, 1–21. For studies of Jewish civil religion, see Charles Liebman and Eliezer Don-Yehiyah, Civil Religion in Israel: Traditional Judaism and Political Culture in the Jewish State, University of California Press, 1983, and Jonathan Woocher, Sacred Survival: The Civil Religion of American Jews, Indiana University Press, 1986.
+³⁰ Daniel J. Elazar “The New Sadducees,” Midstream, August/ September 1978, 22.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 23
@@ -4695,10 +4694,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/23](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/23)
 
 
-Neither of these opposed modes of Jewish identity takes the specific Judaic ethical endeavour as central. Sectarianism is a form of retreat from a world witnessed as corrupt. Civil religion represents a legitimation of secular norms and strives, within them, to maintain group cohesion. Neither undertakes the classic task of religion, to socialise its members into coherent, distinctive and comprehensive forms of life.³¹, Philadelphia: Westminster, 1984, 126. Hence the third question for religious ethical leadership: Even when we are sure of what moral guidance we wish to give, how do we communicate and to whom? What is our constituency? At what point do we begin if we wish to build a more moral society?
+Neither of these opposed modes of Jewish identity takes the specific Judaic ethical endeavour as central. Sectarianism is a form of retreat from a world witnessed as corrupt. Civil religion represents a legitimation of secular norms and strives, within them, to maintain group cohesion. Neither undertakes the classic task of religion, to socialise its members into coherent, distinctive and comprehensive forms of life.³¹ Hence the third question for religious ethical leadership: Even when we are sure of what moral guidance we wish to give, how do we communicate and to whom? What is our constituency? At what point do we begin if we wish to build a more moral society?
 
 footnotes:
-³¹ I borrow this formulation from George Lindbeck, The Nature of Doctrine: Religion and Theology in a Postliberal Age
+³¹ I borrow this formulation from George Lindbeck, The Nature of Doctrine: Religion and Theology in a Postliberal Age, Philadelphia: Westminster, 1984, 126.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 24
@@ -4723,11 +4722,11 @@ But there is a third alternative, posed by asking which particular *domain* reli
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/26](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/26)
 
 
-To put it briefly, Judaism has had relatively little to say about the two poles of human existence, the individual and the state. The individual as individual, as the lonely man of faith,³² 7:2 (Summer 1965), 5–67. Much of Soloveitchik’s work is devoted to the phenomenology of aspects of the life of faith. Precisely because the individual subject of consciousness is not the locus of traditional spirituality, this gives his work a peculiarly modern tone, and creates a constant sense of tension. has almost no independent existence in Jewish thought. We recall the classic definition given by Maimonides of *ha-poresh midarkhei ha-tzibbur*, one who separates himself from the community. Maimonides writes: “Even if he does not commit a transgression but merely holds aloof from the congregation of Israel, does not perform the commandments in common with his people, shows himself indifferent when they are in distress…but goes his own way as if he were one of the other nations and not of the Jewish people, such a person has no share in the world to come.”³³ 3:11.
+To put it briefly, Judaism has had relatively little to say about the two poles of human existence, the individual and the state. The individual as individual, as the lonely man of faith,³² has almost no independent existence in Jewish thought. We recall the classic definition given by Maimonides of *ha-poresh midarkhei ha-tzibbur*, one who separates himself from the community. Maimonides writes: “Even if he does not commit a transgression but merely holds aloof from the congregation of Israel, does not perform the commandments in common with his people, shows himself indifferent when they are in distress…but goes his own way as if he were one of the other nations and not of the Jewish people, such a person has no share in the world to come.”³³
 
 footnotes:
-³² The phrase is taken from the title of the famous article by Joseph B. Soloveitchik, “The Lonely Man of Faith,” Tradition
-³³ M.T. Hilkhot Teshuvah
+³² The phrase is taken from the title of the famous article by Joseph B. Soloveitchik, “The Lonely Man of Faith,” Tradition 7:2 (Summer 1965), 5–67. Much of Soloveitchik’s work is devoted to the phenomenology of aspects of the life of faith. Precisely because the individual subject of consciousness is not the locus of traditional spirituality, this gives his work a peculiarly modern tone, and creates a constant sense of tension.
+³³ M.T. Hilkhot Teshuvah 3:11.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 27
@@ -4735,15 +4734,15 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/27](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/27)
 
 
-At the other extreme, the state too has little independent significance. Abarbanel famously remarked that the command to appoint a king,³⁴ to establish a governmental system, is the Torah’s concession to the evil inclination.³⁵ Nor was Abarbanel being merely idiosyncratic. Not only is it the only biblical command specifically couched in terms of a response to the people’s request to be like everyone else: “Let me set a king over me like all the nations around me.”³⁶ Not only did the prophet Samuel try to talk the people out of it.³⁷ Not only did the prophets rail against the corruptions of governmental power. Not only did monarchy prove, with few exceptions, to be a moral and religious disaster. But the entire thrust of Jewish tradition is towards seeing the governmental domain as a practical necessity, rather than as an institution with a distinctive religious contribution to make.³⁸ (Hebrew), Bar Ilan University Press, 1983. For a historical study of how the “kingship” model has functioned in Jewish political organisation, see Daniel J. Elazar and Stuart A. Cohen, *The Jewish Polity: Jewish Political Organization from Biblical Times to the Present*, Indiana University Press, 1985. Rabbi Hanina, deputy High-Priest at the time of the destruction of the second Temple, summed up perfectly the extent and limits of the Jewish respect for political structures: “Pray for the welfare of the government for were it not for the fear of it, men would eat one another alive.”³⁹ 3:2.
+At the other extreme, the state too has little independent significance. Abarbanel famously remarked that the command to appoint a king,³⁴ to establish a governmental system, is the Torah’s concession to the evil inclination.³⁵ Nor was Abarbanel being merely idiosyncratic. Not only is it the only biblical command specifically couched in terms of a response to the people’s request to be like everyone else: “Let me set a king over me like all the nations around me.”³⁶ Not only did the prophet Samuel try to talk the people out of it.³⁷ Not only did the prophets rail against the corruptions of governmental power. Not only did monarchy prove, with few exceptions, to be a moral and religious disaster. But the entire thrust of Jewish tradition is towards seeing the governmental domain as a practical necessity, rather than as an institution with a distinctive religious contribution to make.³⁸ Rabbi Hanina, deputy High-Priest at the time of the destruction of the second Temple, summed up perfectly the extent and limits of the Jewish respect for political structures: “Pray for the welfare of the government for were it not for the fear of it, men would eat one another alive.”³⁹
 
 footnotes:
 ³⁴ Deuteronomy 17:14–20.
 ³⁵ Abarbanel, Commentary to Deuteronomy 17:15; see also Ibn Ezra ad loc.
 ³⁶ Deuteronomy 17:14.
 ³⁷ I Samuel 8:4–18.
-³⁸ For an insightful study of Judaic political theory, see Gerald J. Blidstein, Political Concepts in Maimonidean Halakhah
-³⁹ M. Avot
+³⁸ For an insightful study of Judaic political theory, see Gerald J. Blidstein, Political Concepts in Maimonidean Halakhah (Hebrew), Bar Ilan University Press, 1983. For a historical study of how the “kingship” model has functioned in Jewish political organisation, see Daniel J. Elazar and Stuart A. Cohen, The Jewish Polity: Jewish Political Organization from Biblical Times to the Present, Indiana University Press, 1985.
+³⁹ M. Avot 3:2.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 28
@@ -4776,12 +4775,12 @@ First, it is just this middle ground which contemporary secular society fails to
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/31](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/31)
 
 
-Secondly, there are signs that at least some Christian thought is moving in this direction. I take as an example the impressive work of the American Christian ethicist, Stanley Hauerwas. Central to his thinking, especially in his recent book *The Peaceable Kingdom*,⁴⁰, SCM Press, 1984. are the perceptions that ethics belongs firmly within traditions and communities, and that we make our ethical choices as individuals within a specific historical tradition, and within the context of a community in which that tradition is given living substance. Perhaps even more significantly, some leading secular moral philosophers, like Alasdair MacIntyre⁴¹. and Stuart Hampshire,⁴², Oxford, Blackwell, 1983. are moving in the same direction. This is nothing short of an intellectual revolution, because it represents a break with the two ethical systems that have most dominated secular thought for over a hundred years, utilitarianism on the one hand and Kantianism on the other, both of which are attempts to eliminate the concept of ethical traditions.
+Secondly, there are signs that at least some Christian thought is moving in this direction. I take as an example the impressive work of the American Christian ethicist, Stanley Hauerwas. Central to his thinking, especially in his recent book *The Peaceable Kingdom*,⁴⁰ are the perceptions that ethics belongs firmly within traditions and communities, and that we make our ethical choices as individuals within a specific historical tradition, and within the context of a community in which that tradition is given living substance. Perhaps even more significantly, some leading secular moral philosophers, like Alasdair MacIntyre⁴¹ and Stuart Hampshire,⁴² are moving in the same direction. This is nothing short of an intellectual revolution, because it represents a break with the two ethical systems that have most dominated secular thought for over a hundred years, utilitarianism on the one hand and Kantianism on the other, both of which are attempts to eliminate the concept of ethical traditions.
 
 footnotes:
-⁴⁰ Stanley Hauerwas, The Peaceable Kingdom: A Primer in Christian Ethics
-⁴¹ Alasdair MacIntyre, After Virtue
-⁴² Stuart Hampshire, Morality and Conflict
+⁴⁰ Stanley Hauerwas, The Peaceable Kingdom: A Primer in Christian Ethics, SCM Press, 1984.
+⁴¹ Alasdair MacIntyre, After Virtue.
+⁴² Stuart Hampshire, Morality and Conflict, Oxford, Blackwell, 1983.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 32
@@ -4789,10 +4788,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/32](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/32)
 
 
-Thirdly, I must add as a personal conviction that I see no alternative route for the future of ethics. Morality does not flourish when planted at the level either of the state or the individual. When predicated of the state it is too ruthless of dissenting minorities to be tolerated. This is the enduring contribution of liberalism, from Mill to H.L.A. Hart. When predicated of the individual it is too rootless to provide the basis of virtue or character. This is the case presented with overwhelming force by MacIntyre and others.⁴³, 78–89; and Michael Oakeshott, “The Tower of Babel,” *Cambridge Journal*, Volume 2, 65–83.
+Thirdly, I must add as a personal conviction that I see no alternative route for the future of ethics. Morality does not flourish when planted at the level either of the state or the individual. When predicated of the state it is too ruthless of dissenting minorities to be tolerated. This is the enduring contribution of liberalism, from Mill to H.L.A. Hart. When predicated of the individual it is too rootless to provide the basis of virtue or character. This is the case presented with overwhelming force by MacIntyre and others.⁴³
 
 footnotes:
-⁴³ See also “On the Obsolescence of the Concept of Honour” in Berger, Berger and Kellner, The Homeless Mind
+⁴³ See also “On the Obsolescence of the Concept of Honour” in Berger, Berger and Kellner, The Homeless Mind, 78–89; and Michael Oakeshott, “The Tower of Babel,” Cambridge Journal, Volume 2, 65–83.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 33
@@ -4809,11 +4808,11 @@ How might this make a substantive difference to the way we think about ethical i
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/34](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/34)
 
 
-Consider first the breakdown of traditional sexual ethics, brought forcibly to our attention by AIDS. Ever since the 60s, when homosexuality was legalised, we have generally accepted the liberal premiss that legislating sexual morality is not the business of the state.⁴⁴, Oxford University Press, 1968. But if the only alternative to the state is the individual, then we move inexorably to the conclusion that sexuality is a form of self-expression, and from there to the further conclusion that there is no such thing as sexual deviance.⁴⁵, Weidenfeld and Nicolson, 1986) to ground a traditional sexual morality in considerations of interpersonal intentionality – homosexuality thus fails because it lacks complementarity, strangeness and a sense of risk – seems to me to be a significant failure: significant because it demonstrates how tenuous moral argument is in this area when severed from talk about the family.
+Consider first the breakdown of traditional sexual ethics, brought forcibly to our attention by AIDS. Ever since the 60s, when homosexuality was legalised, we have generally accepted the liberal premiss that legislating sexual morality is not the business of the state.⁴⁴ But if the only alternative to the state is the individual, then we move inexorably to the conclusion that sexuality is a form of self-expression, and from there to the further conclusion that there is no such thing as sexual deviance.⁴⁵
 
 footnotes:
-⁴⁴ H.L.A. Hart, Law, Liberty and Morality
-⁴⁵ Roger Scruton’s attempt (Sexual Desire
+⁴⁴ H.L.A. Hart, Law, Liberty and Morality, Oxford University Press, 1968.
+⁴⁵ Roger Scruton’s attempt (Sexual Desire, Weidenfeld and Nicolson, 1986) to ground a traditional sexual morality in considerations of interpersonal intentionality – homosexuality thus fails because it lacks complementarity, strangeness and a sense of risk – seems to me to be a significant failure: significant because it demonstrates how tenuous moral argument is in this area when severed from talk about the family.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 35
@@ -4821,10 +4820,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/35](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/35)
 
 
-The only effective counterargument, to my mind, is one that locates sexuality firmly within the framework of values of the family. The ideals of heterosexuality and above all fidelity, summed up in the concept of marriage, are not merely part of biblical ethics. They are written into the entire fabric of the biblical vision, into its view both of creation – Adam and Eve – and of the covenant between God and man, aptly described by Hosea and Jewish tradition as a marriage.⁴⁶ (phylacteries). As Jews wind the straps round their finger, they recite the verses: “I will betroth you to me for ever…I will betroth you in faithfulness, and you will acknowledge the Lord” (Hosea 2:19–20), symbolically re-enacting the marriage between God and His people.
+The only effective counterargument, to my mind, is one that locates sexuality firmly within the framework of values of the family. The ideals of heterosexuality and above all fidelity, summed up in the concept of marriage, are not merely part of biblical ethics. They are written into the entire fabric of the biblical vision, into its view both of creation – Adam and Eve – and of the covenant between God and man, aptly described by Hosea and Jewish tradition as a marriage.⁴⁶
 
 footnotes:
-⁴⁶ The imagery is central to the act of wearing tefillin
+⁴⁶ The imagery is central to the act of wearing tefillin (phylacteries). As Jews wind the straps round their finger, they recite the verses: “I will betroth you to me for ever…I will betroth you in faithfulness, and you will acknowledge the Lord” (Hosea 2:19–20), symbolically re-enacting the marriage between God and His people.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 36
@@ -4851,10 +4850,10 @@ Once the family is seen as the place where the ethical enterprise begins – som
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/38](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/38)
 
 
-Another example: the inner cities. Here I must testify, along with other Jewish readers, to a perplexity about *Faith in the City*.⁴⁸, London: Church House Publishing, 1985. In an otherwise outstanding report, one omission was striking. Early on in the document⁴⁹ there is a statistical table which summarises the responses of the clergy to the relative seriousness of various social problems. The list includes law and order, race relations, welfare provisions and unemployment. But top of the list nationally were problems relating to the family. It was almost top of the list for clergymen working in the inner cities. What was perplexing was that throughout *Faith in the City* the family appears as a problem and not as a solution.⁵⁰ None of its sixty-one recommendations directly relates to ways in which the institution of the family might be strengthened by either the church or other religious and social groups.
+Another example: the inner cities. Here I must testify, along with other Jewish readers, to a perplexity about *Faith in the City*.⁴⁸ In an otherwise outstanding report, one omission was striking. Early on in the document⁴⁹ there is a statistical table which summarises the responses of the clergy to the relative seriousness of various social problems. The list includes law and order, race relations, welfare provisions and unemployment. But top of the list nationally were problems relating to the family. It was almost top of the list for clergymen working in the inner cities. What was perplexing was that throughout *Faith in the City* the family appears as a problem and not as a solution.⁵⁰ None of its sixty-one recommendations directly relates to ways in which the institution of the family might be strengthened by either the church or other religious and social groups.
 
 footnotes:
-⁴⁸ Faith in the City: The Report of the Archbishop of Canterbury’s Commission on Urban Priority Areas
+⁴⁸ Faith in the City: The Report of the Archbishop of Canterbury’s Commission on Urban Priority Areas, London: Church House Publishing, 1985.
 ⁴⁹ Ibid., 37–38.
 ⁵⁰ See, for example, 334–335: “Moreover there are strong social pressures working against the traditional patterns of family life.… Any appeal to parental authority, and any attempts to strengthen it, must take account of the social realities of family life today.…” What from one perspective might seem like realism, from another might appear to be defeatism. Religions have traditionally been powerful agencies in sustaining forms of family life. The passage might be read, perhaps unkindly, as a retreat from this role. I would argue strongly for a move in the opposite direction.
 
@@ -4872,12 +4871,12 @@ Against this, the Jewish community has to testify from its own long experience o
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/40](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/40)
 
 
-There has been a determined onslaught against the family this century,⁵¹, London: The Social Affairs Unit, 1986. and we have to admit that the Jewish world was responsible for two of its most powerful formulations, the Freudian attack on the family as an instrument of repression, and the Kibbutz-socialist attack on the family as an instrument of capitalism.⁵², Paladin, 1973. That said, the family remains the most durable institutional context of human flourishing yet devised. The impression conveyed by *Faith in the City* is that family failures are a social datum, not to be addressed as an object of religious policy. But this is a tacit moral judgement, not an empirical conclusion. If human flourishing is part of the object of morality⁵³, Methuen, 1971. and if the family does indeed contribute to flourishing, then strengthening the family is a legitimate part of the moral project.
+There has been a determined onslaught against the family this century,⁵¹ and we have to admit that the Jewish world was responsible for two of its most powerful formulations, the Freudian attack on the family as an instrument of repression, and the Kibbutz-socialist attack on the family as an instrument of capitalism.⁵² That said, the family remains the most durable institutional context of human flourishing yet devised. The impression conveyed by *Faith in the City* is that family failures are a social datum, not to be addressed as an object of religious policy. But this is a tacit moral judgement, not an empirical conclusion. If human flourishing is part of the object of morality⁵³ and if the family does indeed contribute to flourishing, then strengthening the family is a legitimate part of the moral project.
 
 footnotes:
-⁵¹ For a recent survey, see Digby Anderson and Graham Dawson (eds.), Family Portraits
-⁵² For a sensitive portrait of kibbutz methods of raising children, see Bruno Bettelheim, The Children of the Dream
-⁵³ See, for example, G.J. Warnock, The Object of Morality
+⁵¹ For a recent survey, see Digby Anderson and Graham Dawson (eds.), Family Portraits, London: The Social Affairs Unit, 1986.
+⁵² For a sensitive portrait of kibbutz methods of raising children, see Bruno Bettelheim, The Children of the Dream, Paladin, 1973.
+⁵³ See, for example, G.J. Warnock, The Object of Morality, Methuen, 1971.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 41
@@ -4886,10 +4885,10 @@ footnotes:
 
 
 **ETHICAL PARTICULARISM**
-As soon as we locate morality within ways of life which are neither embodied in the state nor confined to individual choices, we encounter the phenomenon of pluralism. There are, at this level, moralities in the plural, not a single common morality for humanity as a whole. Stuart Hampshire compares moralities with languages: “There exists a multiplicity of coherent ways of life, held together by conventions and imitated habits, for much the same reasons that there is a multiplicity of natural languages, held together by conventions and imitated habits of speech.”⁵⁴ 148. There is no single overarching morality, as there is no single all-embracing language.
+As soon as we locate morality within ways of life which are neither embodied in the state nor confined to individual choices, we encounter the phenomenon of pluralism. There are, at this level, moralities in the plural, not a single common morality for humanity as a whole. Stuart Hampshire compares moralities with languages: “There exists a multiplicity of coherent ways of life, held together by conventions and imitated habits, for much the same reasons that there is a multiplicity of natural languages, held together by conventions and imitated habits of speech.”⁵⁴ There is no single overarching morality, as there is no single all-embracing language.
 
 footnotes:
-⁵⁴ Morality and Conflict,
+⁵⁴ Morality and Conflict, 148.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 42
@@ -4905,10 +4904,10 @@ Arising out of this conception is another, the moral *community*, namely those b
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/43](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/43)
 
 
-The drift of secular ethics since the Enlightenment has been towards *universalism,* that is, towards stipulating that ethical responses are just those we are willing to extend to everyone.⁵⁵, Oxford, 1964, *Freedom and Reason,* Oxford, 1965, *Moral Thinking,* Oxford, 1981. If we are not willing to extend them to everyone, they are not ethical, but either a kind of self-interest or a kind of tribalism. Crucial to my argument is that there are features of morality which are unaccounted for by this conception. There is a case to be made for *ethical particularism*.
+The drift of secular ethics since the Enlightenment has been towards *universalism,* that is, towards stipulating that ethical responses are just those we are willing to extend to everyone.⁵⁵ If we are not willing to extend them to everyone, they are not ethical, but either a kind of self-interest or a kind of tribalism. Crucial to my argument is that there are features of morality which are unaccounted for by this conception. There is a case to be made for *ethical particularism*.
 
 footnotes:
-⁵⁵ See, for an influential example, R.M. Hare, The Language of Morals
+⁵⁵ See, for an influential example, R.M. Hare, The Language of Morals, Oxford, 1964, Freedom and Reason, Oxford, 1965, Moral Thinking, Oxford, 1981.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 44
@@ -4916,10 +4915,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/44](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/44)
 
 
-One of the most powerful moral critiques in the work of Charles Dickens, one of the supreme moralists of all time, is of Mrs. Pardiggle and Mrs. Jellyby in Bleak House, ladies of what he calls “rapacious benevolence,” who are so taken up with good works on behalf of the Tockahoopo Indians and the Borrioboola Africans that they completely neglect and ultimately destroy their families. “Never,” says the husband of one of them to his daughter, “Never have a *Mission*, my dear child.”⁵⁶ House, ch. 30.
+One of the most powerful moral critiques in the work of Charles Dickens, one of the supreme moralists of all time, is of Mrs. Pardiggle and Mrs. Jellyby in Bleak House, ladies of what he calls “rapacious benevolence,” who are so taken up with good works on behalf of the Tockahoopo Indians and the Borrioboola Africans that they completely neglect and ultimately destroy their families. “Never,” says the husband of one of them to his daughter, “Never have a *Mission*, my dear child.”⁵⁶
 
 footnotes:
-⁵⁶ Mr. Jellyby, Bleak
+⁵⁶ Mr. Jellyby, Bleak House, ch. 30.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 45
@@ -4927,10 +4926,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/45](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/45)
 
 
-We have no difficulty in understanding what Dickens means. There is something that offends against Kantian ethics but which nonetheless answers to our deepest moral intuitions, that says: what does it profit a person if he saves the whole world and neglects those closest to him? The rabbis said it unashamedly. The poor of your family take precedence over the poor of another family. The poor of your town take precedence over the poor of the next town.⁵⁷ 71a.
+We have no difficulty in understanding what Dickens means. There is something that offends against Kantian ethics but which nonetheless answers to our deepest moral intuitions, that says: what does it profit a person if he saves the whole world and neglects those closest to him? The rabbis said it unashamedly. The poor of your family take precedence over the poor of another family. The poor of your town take precedence over the poor of the next town.⁵⁷
 
 footnotes:
-⁵⁷ Baba Metzia
+⁵⁷ Baba Metzia 71a.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 46
@@ -4954,10 +4953,10 @@ Once again, the family proves to be a moral crux. Michael Wyschogrod asks us to 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/48](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/48)
 
 
-In the devastating 1976 earthquake in Communist China, there was a report of an incident in which a father insisted on rescuing a local Communist officer rather than his child, whose moans he heard but ignored to save the official, whose social value the father judged above that of his son. By the time he returned to the wreckage in which his son was buried, he found him dead. The Chinese Communist press pointed to this incident as an example of proper Chinese behaviour.⁵⁸, Seabury Press, 1983, 215–216. Wyschogrod has penetrating things to say about ethical universalism and particularism.
+In the devastating 1976 earthquake in Communist China, there was a report of an incident in which a father insisted on rescuing a local Communist officer rather than his child, whose moans he heard but ignored to save the official, whose social value the father judged above that of his son. By the time he returned to the wreckage in which his son was buried, he found him dead. The Chinese Communist press pointed to this incident as an example of proper Chinese behaviour.⁵⁸
 
 footnotes:
-⁵⁸ Michael Wyschogrod, The Body of Faith: Judaism as Corporeal Election
+⁵⁸ Michael Wyschogrod, The Body of Faith: Judaism as Corporeal Election, Seabury Press, 1983, 215–216. Wyschogrod has penetrating things to say about ethical universalism and particularism.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 49
@@ -4973,11 +4972,11 @@ The example forces us to clarify our intuitive moral responses. It presents us w
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/50](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/50)
 
 
-We must be very careful at this point. It has been one of the most painful accusations of antisemites that Jews use different ethical standards when dealing with themselves than when dealing with others. Books have been written to refute the charge;⁵⁹, Benjamin Harz Verlag, 1927. it should not be necessary to repeat the arguments here. *Some* moral obligations are surely universal, but they do not exhaust the entire scope of morality. To quote Hampshire again: “human nature, conceived in terms of common human needs and capacities, always underdetermines a way of life.”⁶⁰, 155. It makes sense to speak of *some* moral obligations which are generated within a specific moral community and which are bounded by that community. This has been historically a deeply controversial proposition. My argument is that it is a corollary of ethical pluralism.
+We must be very careful at this point. It has been one of the most painful accusations of antisemites that Jews use different ethical standards when dealing with themselves than when dealing with others. Books have been written to refute the charge;⁵⁹ it should not be necessary to repeat the arguments here. *Some* moral obligations are surely universal, but they do not exhaust the entire scope of morality. To quote Hampshire again: “human nature, conceived in terms of common human needs and capacities, always underdetermines a way of life.”⁶⁰ It makes sense to speak of *some* moral obligations which are generated within a specific moral community and which are bounded by that community. This has been historically a deeply controversial proposition. My argument is that it is a corollary of ethical pluralism.
 
 footnotes:
-⁵⁹ A poignant example is Joseph S. Bloch, Israel and the Nations
-⁶⁰ Morality and Conflict
+⁵⁹ A poignant example is Joseph S. Bloch, Israel and the Nations, Benjamin Harz Verlag, 1927.
+⁶⁰ Morality and Conflict, 155.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 51
@@ -5023,13 +5022,13 @@ There is a second rider, different in kind and all the more crucial. Any moralit
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/55](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/55)
 
 
-Rabbinic tradition records a dialogue⁶⁴, 4:12. between two teachers of the Mishnaic age. Each was asked to provide a statement of the “great principle” which underlay the Torah. Rabbi Akiva answered by citing the verse, “You shall love your neighbour as yourself.”⁶⁵ Ben Azzai replied that there is a more fundamental principle: “When God created man, He made him in the likeness of God.”⁶⁶ In the terms we have been using, Akiva takes as his moral ultimate the complete extension of empathy involved in loving one’s neighbour as oneself. Ben Azzai rightly notes that though this may be the end of morality, it is nonetheless not its most basic proposition. Morality has boundaries, and they are set by the recognition that there are certain things one may not do to any human being, whether one loves him or hates him. In the Bible this is grounded in the ontological sanctity of humanity as the image of God. To which ancient rabbinic wisdom added the following comment: “When human beings create things in a single image, they are all alike. God makes humanity in a single image, yet each of them is unique.”⁶⁷ 4:5.
+Rabbinic tradition records a dialogue⁶⁴ between two teachers of the Mishnaic age. Each was asked to provide a statement of the “great principle” which underlay the Torah. Rabbi Akiva answered by citing the verse, “You shall love your neighbour as yourself.”⁶⁵ Ben Azzai replied that there is a more fundamental principle: “When God created man, He made him in the likeness of God.”⁶⁶ In the terms we have been using, Akiva takes as his moral ultimate the complete extension of empathy involved in loving one’s neighbour as oneself. Ben Azzai rightly notes that though this may be the end of morality, it is nonetheless not its most basic proposition. Morality has boundaries, and they are set by the recognition that there are certain things one may not do to any human being, whether one loves him or hates him. In the Bible this is grounded in the ontological sanctity of humanity as the image of God. To which ancient rabbinic wisdom added the following comment: “When human beings create things in a single image, they are all alike. God makes humanity in a single image, yet each of them is unique.”⁶⁷
 
 footnotes:
-⁶⁴ Sifra, Kedoshim
+⁶⁴ Sifra, Kedoshim, 4:12.
 ⁶⁵ Leviticus 19:18.
 ⁶⁶ Genesis 5:1.
-⁶⁷ M. Sanhedrin
+⁶⁷ M. Sanhedrin 4:5.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 56
@@ -5037,10 +5036,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/56](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/56)
 
 
-On this point, the ethical dialogue between faiths imposes a limit on theological dialogue, and one that needs to be clearly articulated. Three theological positions are usually distinguished.⁶⁸, 91. The exclusivist maintains that only his faith is in possession of the truth. The inclusivist maintains that his faith alone is true, but that others unwittingly or partially share it. The pluralist maintains that each faith is its own reflection of the same underlying truth.
+On this point, the ethical dialogue between faiths imposes a limit on theological dialogue, and one that needs to be clearly articulated. Three theological positions are usually distinguished.⁶⁸ The exclusivist maintains that only his faith is in possession of the truth. The inclusivist maintains that his faith alone is true, but that others unwittingly or partially share it. The pluralist maintains that each faith is its own reflection of the same underlying truth.
 
 footnotes:
-⁶⁸ John Hick, Problems of Religious Pluralism
+⁶⁸ John Hick, Problems of Religious Pluralism, 91.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 57
@@ -5081,10 +5080,10 @@ Jewish thinkers have advocated a form of dialogue in the realm, not of theology,
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/61](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/61)
 
 
-There is an alternative conclusion to be drawn, sometimes called “post-liberal pluralism,”⁶⁹, 40) characterises post-liberal theology in terms of the assertion that “Adherents of different religions do not diversely thematize the same experience; rather they have different experiences.” The seemingly similar virtues and emotions within different traditions “are not diverse modifications of a single fundamental human awareness, emotional attitude, or sentiment, but are radically (i.e., from the root) distinct ways of experiencing and being oriented toward self, neighbor and cosmos.” This was the position advocated by Soloveitchik in *Confrontation.* I have merely added the observation that this extends not only to theologies, but to moralities as well, beyond the minimalist threshold. that there is an open-ended multiplicity of moral ways of life, each set in its own tradition and embodied in its own form of community. It is in the context of such communities, of which the family is the most basic, that the moral enterprise gets under way and is at its most lucid. A central moral task of religions, though not only of religions, lies in building such communities. The sense of anomie which pervades modernity has much to do with the poverty of secular culture at this intermediate point between the individual and the state. This is the primary moral domain.
+There is an alternative conclusion to be drawn, sometimes called “post-liberal pluralism,”⁶⁹ that there is an open-ended multiplicity of moral ways of life, each set in its own tradition and embodied in its own form of community. It is in the context of such communities, of which the family is the most basic, that the moral enterprise gets under way and is at its most lucid. A central moral task of religions, though not only of religions, lies in building such communities. The sense of anomie which pervades modernity has much to do with the poverty of secular culture at this intermediate point between the individual and the state. This is the primary moral domain.
 
 footnotes:
-⁶⁹ George Lindbeck (The Nature of Doctrine
+⁶⁹ George Lindbeck (The Nature of Doctrine, 40) characterises post-liberal theology in terms of the assertion that “Adherents of different religions do not diversely thematize the same experience; rather they have different experiences.” The seemingly similar virtues and emotions within different traditions “are not diverse modifications of a single fundamental human awareness, emotional attitude, or sentiment, but are radically (i.e., from the root) distinct ways of experiencing and being oriented toward self, neighbor and cosmos.” This was the position advocated by Soloveitchik in Confrontation. I have merely added the observation that this extends not only to theologies, but to moralities as well, beyond the minimalist threshold.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 62
@@ -5100,10 +5099,10 @@ The religious ethical endeavour would thus lie in creating persuasive examples o
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/63](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%208%3B%20Jewish%20Christian%20Dialogue%3B%20The%20Ethical%20Dimension/r/63)
 
 
-Dialogue is necessary. Each faith community can learn volumes from others by seeing how they, in quite different ways, build caring communities. As Jews, for example, we have learned much from the Christian tradition of pastoral ministry, and we have incorporated it into our religious life. Long ago, to give another example, the rabbis learned from ancient Roman examples what “honouring thy father and mother” might mean in practice.⁷⁰ 31a.
+Dialogue is necessary. Each faith community can learn volumes from others by seeing how they, in quite different ways, build caring communities. As Jews, for example, we have learned much from the Christian tradition of pastoral ministry, and we have incorporated it into our religious life. Long ago, to give another example, the rabbis learned from ancient Roman examples what “honouring thy father and mother” might mean in practice.⁷⁰
 
 footnotes:
-⁷⁰ Kiddushin
+⁷⁰ Kiddushin 31a.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 8; Jewish Christian Dialogue; The Ethical Dimension 64
@@ -5206,13 +5205,13 @@ The second point: The talmudic literature is not so much a book or collection of
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/10](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/10)
 
 
-First, then, the values themselves. On *poverty* there is unusual agreement. It is an unmitigated evil. On this the rabbis would have agreed with Aristotle: no one would call the virtuous man who suffered happy unless he were merely arguing for argument’s sake.¹ “Poverty,” said the rabbis, “is a kind of death.”² 7b. “Poverty in a man’s house is worse than fifty plagues.”³ 116a. “Nothing is harder to bear than poverty; for he who is crushed by poverty is like one to whom all the troubles of the world cling and upon whom all the curses in Deuteronomy have descended. If all other troubles were placed on one side and poverty on the other, poverty would outweigh them all.”⁴ 31:14. These, and other rabbinic sayings, are the simple perceptions of those who knew deprivation from the inside; who had lived it and knew it had no saving graces.
+First, then, the values themselves. On *poverty* there is unusual agreement. It is an unmitigated evil. On this the rabbis would have agreed with Aristotle: no one would call the virtuous man who suffered happy unless he were merely arguing for argument’s sake.¹ “Poverty,” said the rabbis, “is a kind of death.”² “Poverty in a man’s house is worse than fifty plagues.”³ “Nothing is harder to bear than poverty; for he who is crushed by poverty is like one to whom all the troubles of the world cling and upon whom all the curses in Deuteronomy have descended. If all other troubles were placed on one side and poverty on the other, poverty would outweigh them all.”⁴ These, and other rabbinic sayings, are the simple perceptions of those who knew deprivation from the inside; who had lived it and knew it had no saving graces.
 
 footnotes:
 ¹ Nicomachean Ethics, 1:5.
-² Nedarim
-³ Baba Batra
-⁴ Exodus Rabbah
+² Nedarim 7b.
+³ Baba Batra 116a.
+⁴ Exodus Rabbah 31:14.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 11
@@ -5220,12 +5219,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/11](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/11)
 
 
-This was their experience, but it was experience bounded by certain shared assumptions. First: that man as an embodied soul cannot reach stable religious heights without attending to the needs of the body: If there is no meal, they said, there can be no Torah.⁵ 3:21. Second: that the gifts of God are to be found in this world as well as the next, and that the ability to enjoy is itself a religious experience. One of the early talmudic teachers put it sharply: In the world to come a man will have to face judgement for every legitimate pleasure which he denied himself.⁶ 4:12. Third, and perhaps the strongest of their concerns: poverty meant a particular kind of humiliation. Work at anything, they said, rather than be dependent on others.⁷ 9:2.
+This was their experience, but it was experience bounded by certain shared assumptions. First: that man as an embodied soul cannot reach stable religious heights without attending to the needs of the body: If there is no meal, they said, there can be no Torah.⁵ Second: that the gifts of God are to be found in this world as well as the next, and that the ability to enjoy is itself a religious experience. One of the early talmudic teachers put it sharply: In the world to come a man will have to face judgement for every legitimate pleasure which he denied himself.⁶ Third, and perhaps the strongest of their concerns: poverty meant a particular kind of humiliation. Work at anything, they said, rather than be dependent on others.⁷
 
 footnotes:
-⁵ M. Avot
-⁶ Jerusalem Talmud, Kiddushin
-⁷ J.T. Berakhot
+⁵ M. Avot 3:21.
+⁶ Jerusalem Talmud, Kiddushin 4:12.
+⁷ J.T. Berakhot 9:2.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 12
@@ -5249,12 +5248,12 @@ There is a marked absence in the literature of any tendency to see poverty as a 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/14](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/14)
 
 
-These attitudes found specific expression in Jewish law. Despite the extreme emphasis in Judaism on charity, the transcending virtue, nevertheless no one may relieve the poverty of others at the cost of impoverishing himself. Jewish law, for instance, considers the case of someone who in excess of self-denial donates all his property to religious causes. Such an act is declared to be “not piety but folly.”⁸ 8:13. Maimonides continues: “For he thereby destroys his own property and becomes dependent on others: compassion is not to be shown toward him.” The rabbis made a rare and special enactment at Usha, that one may not give away more than a fifth of one’s possessions.⁹ 50a. See also *Arakhin* 28a; J.T. *Peah* 1:1. They also forbade the collectors of communal charitable funds to solicit a contribution from someone who is known to be overgenerous.¹⁰ 24a; M.T. *Hilkhot Mattenot Ani’im* 7:11.
+These attitudes found specific expression in Jewish law. Despite the extreme emphasis in Judaism on charity, the transcending virtue, nevertheless no one may relieve the poverty of others at the cost of impoverishing himself. Jewish law, for instance, considers the case of someone who in excess of self-denial donates all his property to religious causes. Such an act is declared to be “not piety but folly.”⁸ The rabbis made a rare and special enactment at Usha, that one may not give away more than a fifth of one’s possessions.⁹ They also forbade the collectors of communal charitable funds to solicit a contribution from someone who is known to be overgenerous.¹⁰
 
 footnotes:
-⁸ M.T. Hilkhot Asakhim va-Haramin
-⁹ Ketubot
-¹⁰ Ta’anit
+⁸ M.T. Hilkhot Asakhim va-Haramin 8:13. Maimonides continues: “For he thereby destroys his own property and becomes dependent on others: compassion is not to be shown toward him.”
+⁹ Ketubot 50a. See also Arakhin 28a; J.T. Peah 1:1.
+¹⁰ Ta’anit 24a; M.T. Hilkhot Mattenot Ani’im 7:11.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 15
@@ -5270,10 +5269,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/16](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/16)
 
 
-In the other direction, one law is worthy of particular attention. The sources discuss the various gradations of charity: from those who give grudgingly, to those who give less than is proper, to those who wait until they are asked, and so on upwards, to the point where the giver does not know to whom he is giving and the recipient does not know from whom he takes – the state of minimum humiliation. There is, though, a higher level; and here I quote from Maimonides’ definitive codification: “The highest degree, exceeded by none, is that of the person who assists the poor by providing him with a gift or a loan by accepting him into a business partnership or by helping him find employment – in a word, by putting him where he can dispense with other people’s aid.”¹¹ 10:7–14.
+In the other direction, one law is worthy of particular attention. The sources discuss the various gradations of charity: from those who give grudgingly, to those who give less than is proper, to those who wait until they are asked, and so on upwards, to the point where the giver does not know to whom he is giving and the recipient does not know from whom he takes – the state of minimum humiliation. There is, though, a higher level; and here I quote from Maimonides’ definitive codification: “The highest degree, exceeded by none, is that of the person who assists the poor by providing him with a gift or a loan by accepting him into a business partnership or by helping him find employment – in a word, by putting him where he can dispense with other people’s aid.”¹¹
 
 footnotes:
-¹¹ M.T. Hilkhot Mattenot Ani’im
+¹¹ M.T. Hilkhot Mattenot Ani’im 10:7–14.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 17
@@ -5289,10 +5288,10 @@ The ruling is remarkable. Charity is adjudged a virtue, presumably, because it i
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/18](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/18)
 
 
-Already in setting out these propositions, one aspect of the rabbinic method should be apparent. Specific moral concepts may not be used as prescriptions for action without taking into consideration context and consequence. Charity is right; but it does not follow that the more charity the better. In each case a policy is to be judged by its long-term effects in removing poverty and the conditions associated with it. The fact that the sages had to make a formal enactment prohibiting excessive self-sacrifice shows religious authority in a highly unconventional role. The act discloses that overgenerosity was an actuality – the sages never legislated against a remote possibility.¹² 63b; *Baba Metzia* 46b. Yet the rabbis ruled against a seeming virtue. For obvious enough reasons. Impoverishing oneself transgresses a prior duty, that one should oneself endeavour not to need it. And it destroys one’s wealth-creating possibilities, and so is in the long-run detrimental to the poor. Simple pursuit of a value may defeat the ends which make it a value.
+Already in setting out these propositions, one aspect of the rabbinic method should be apparent. Specific moral concepts may not be used as prescriptions for action without taking into consideration context and consequence. Charity is right; but it does not follow that the more charity the better. In each case a policy is to be judged by its long-term effects in removing poverty and the conditions associated with it. The fact that the sages had to make a formal enactment prohibiting excessive self-sacrifice shows religious authority in a highly unconventional role. The act discloses that overgenerosity was an actuality – the sages never legislated against a remote possibility.¹² Yet the rabbis ruled against a seeming virtue. For obvious enough reasons. Impoverishing oneself transgresses a prior duty, that one should oneself endeavour not to need it. And it destroys one’s wealth-creating possibilities, and so is in the long-run detrimental to the poor. Simple pursuit of a value may defeat the ends which make it a value.
 
 footnotes:
-¹² Eruvin
+¹² Eruvin 63b; Baba Metzia 46b.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 19
@@ -5332,10 +5331,10 @@ Be careful that you do not have a base thought and say to yourself “The sevent
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/23](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/23)
 
 
-Here then was a periodic redistributive measure, designed to relieve the poor of accumulated burdens of debt. The danger was that the wealthy would simply not give loans prior to the seventh year; hence the invocation of Divine concern – always an accompaniment of a law which is difficult to enforce. What happened to this law in a more complex economy? The Mishnah records one of the most daring of all rabbinic innovations: “When he saw that the people refrained from giving loans to one another and thus transgressed the biblical warning…Hillel enacted the *prosbol*.¹³ 10:3. The *prosbol* was a technical device whereby a loan was transacted through the court, ceased to be an agreement between individuals, and so bypassed the terms of the year of release. Hillel – perhaps the founding father of rabbinic Judaism – had found a solution within the law.
+Here then was a periodic redistributive measure, designed to relieve the poor of accumulated burdens of debt. The danger was that the wealthy would simply not give loans prior to the seventh year; hence the invocation of Divine concern – always an accompaniment of a law which is difficult to enforce. What happened to this law in a more complex economy? The Mishnah records one of the most daring of all rabbinic innovations: “When he saw that the people refrained from giving loans to one another and thus transgressed the biblical warning…Hillel enacted the *prosbol*.¹³ The *prosbol* was a technical device whereby a loan was transacted through the court, ceased to be an agreement between individuals, and so bypassed the terms of the year of release. Hillel – perhaps the founding father of rabbinic Judaism – had found a solution within the law.
 
 footnotes:
-¹³ M. Shevi’it
+¹³ M. Shevi’it 10:3.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 24
@@ -5343,10 +5342,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/24](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/24)
 
 
-How he had the authority to do so is a technical question which need not concern us. But why he should wish to do so is another matter. In effect, he had abrogated an established right of the less well off. And Hillel was himself a man whose poverty was legendary.¹⁴ 35b.
+How he had the authority to do so is a technical question which need not concern us. But why he should wish to do so is another matter. In effect, he had abrogated an established right of the less well off. And Hillel was himself a man whose poverty was legendary.¹⁴
 
 footnotes:
-¹⁴ See Yoma
+¹⁴ See Yoma 35b.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 25
@@ -5370,12 +5369,12 @@ With the transition from an agricultural to a more commercial economy, loans had
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/27](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/27)
 
 
-A similar process can be seen in the case of work. First the value. To earn a livelihood, especially by manual labour, was something to which the sages attached religious significance. It made man, in their phrase “partner with the Holy One, blessed be He, in the work of creation.¹⁵ 10a. Compare *Avot de Rabbi Nathan* XI: “The Holy One, blessed be He, did not cause his Presence to alight upon Israel until they had done work, as it is said, Let them make Me a sanctuary that I may dwell among them” (Exodus 25:8). The whole passage is an amplification of Shemayah’s pointed saying: “Love work, hate lordship, and seek no intimacy with the ruling power” (M. *Avot* 1:10), and contains many aphorisms on the religious value of work. And it made him independent, equally essential to the religious personality. “Six days shall you labour,” was no less of an *imitatio Dei* than “On the seventh day shall you rest.” Great is work for it honours the workman.¹⁶ 49b. All study of Torah which is not accompanied by work is in the end futile and the cause of sin.¹⁷ 2:2. These were characteristic maxims.
+A similar process can be seen in the case of work. First the value. To earn a livelihood, especially by manual labour, was something to which the sages attached religious significance. It made man, in their phrase “partner with the Holy One, blessed be He, in the work of creation.¹⁵ And it made him independent, equally essential to the religious personality. “Six days shall you labour,” was no less of an *imitatio Dei* than “On the seventh day shall you rest.” Great is work for it honours the workman.¹⁶ All study of Torah which is not accompanied by work is in the end futile and the cause of sin.¹⁷ These were characteristic maxims.
 
 footnotes:
-¹⁵ The phrase occurs in Shabbat
-¹⁶ Nedarim
-¹⁷ M. Avot
+¹⁵ The phrase occurs in Shabbat 10a. Compare Avot de Rabbi Nathan XI: “The Holy One, blessed be He, did not cause his Presence to alight upon Israel until they had done work, as it is said, Let them make Me a sanctuary that I may dwell among them” (Exodus 25:8). The whole passage is an amplification of Shemayah’s pointed saying: “Love work, hate lordship, and seek no intimacy with the ruling power” (M. Avot 1:10), and contains many aphorisms on the religious value of work.
+¹⁶ Nedarim 49b.
+¹⁷ M. Avot 2:2.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 28
@@ -5383,11 +5382,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/28](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/28)
 
 
-One of the religious obligations of father to son was to teach him a trade, “and whoever does not teach his son a trade teaches him to become a robber.”¹⁸ 29b. The rabbinic comment on the biblical phrase, “therefore choose life,” was “that is to say, a handicraft.”¹⁹ 15c.
+One of the religious obligations of father to son was to teach him a trade, “and whoever does not teach his son a trade teaches him to become a robber.”¹⁸ The rabbinic comment on the biblical phrase, “therefore choose life,” was “that is to say, a handicraft.”¹⁹
 
 footnotes:
-¹⁸ Kiddushin
-¹⁹ J.T. Peah
+¹⁸ Kiddushin 29b.
+¹⁹ J.T. Peah 15c.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 29
@@ -5403,10 +5402,10 @@ Work, though, can never be a supreme value in the Jewish tradition, since there 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/30](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/30)
 
 
-Since Torah study was a primary religious act, and could not be encompassed in a lifetime, it gave rise to a certain measure of value conflict. Most shared the view of the second-century teacher, Rabbi Ishmael, that one should simply strike a balance between work and study; but his contemporary, Rabbi Shimon bar Yochai, took the view that “If a man ploughs at ploughing time and reaps at reaping time…what is to become of his Torah?” Evidently he felt that any time spent on work represented an unacceptable dereliction of duty. This was the kind of argument that was resolved simply enough by historical experience. Two centuries later, Abaye comments: Many tried the way of R. Ishmael and succeeded. Some tried the way of R. Shimon and did not succeed.²⁰ 35b.
+Since Torah study was a primary religious act, and could not be encompassed in a lifetime, it gave rise to a certain measure of value conflict. Most shared the view of the second-century teacher, Rabbi Ishmael, that one should simply strike a balance between work and study; but his contemporary, Rabbi Shimon bar Yochai, took the view that “If a man ploughs at ploughing time and reaps at reaping time…what is to become of his Torah?” Evidently he felt that any time spent on work represented an unacceptable dereliction of duty. This was the kind of argument that was resolved simply enough by historical experience. Two centuries later, Abaye comments: Many tried the way of R. Ishmael and succeeded. Some tried the way of R. Shimon and did not succeed.²⁰
 
 footnotes:
-²⁰ Berakhot
+²⁰ Berakhot 35b.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 31
@@ -5430,10 +5429,10 @@ There is a large body of Jewish law about relations between employer and employe
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/33](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/33)
 
 
-One of the provisions of that law, to be found in Leviticus, is “Thou shalt not rule over him with rigour” (Leviticus 25:43). The law, both in context and terminology, is a specific reminder of the experience of the Israelites as slaves in Egypt, where “all their bondage wherein they made them serve was with rigour” (Exodus 1:14). The interpretation of the early sages is an interesting one, in that they understood rigour to mean, “that which breaks the spirit,” and so read the law as relating to what we might now call job satisfaction. Two things were prohibited under this rubric: asking a slave to do something which the master did not need, but which he demanded merely as an assertion of his authority; and asking a slave to do something which has no specific end-point – the example they gave was “Hoe under this vine until I return.”²¹ 1:6.
+One of the provisions of that law, to be found in Leviticus, is “Thou shalt not rule over him with rigour” (Leviticus 25:43). The law, both in context and terminology, is a specific reminder of the experience of the Israelites as slaves in Egypt, where “all their bondage wherein they made them serve was with rigour” (Exodus 1:14). The interpretation of the early sages is an interesting one, in that they understood rigour to mean, “that which breaks the spirit,” and so read the law as relating to what we might now call job satisfaction. Two things were prohibited under this rubric: asking a slave to do something which the master did not need, but which he demanded merely as an assertion of his authority; and asking a slave to do something which has no specific end-point – the example they gave was “Hoe under this vine until I return.”²¹
 
 footnotes:
-²¹ Sifra to Levictus 25:43; M.T. Hilkhot Avadim
+²¹ Sifra to Levictus 25:43; M.T. Hilkhot Avadim 1:6.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 34
@@ -5441,10 +5440,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/34](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/34)
 
 
-We would naturally expect that such sensitive concern for the psychology of the worker would be transferred in at least equal measure to an employee. In fact, though, a clear distinction was made: One might not make rigorous demands of a slave; but one may of a hired employee.²² 1:7. The reason is obvious enough. In the case of the slave, the law was designed to place severe limits on the rights of the master over the person of the slave. In the case of a free labourer, his relationship to an employer is grounded in freely contracted mutual agreement. And since at any stage the labourer could retract his services, no protection was necessary. On the contrary, it would serve as a constraint on his right to offer his services as he chose.
+We would naturally expect that such sensitive concern for the psychology of the worker would be transferred in at least equal measure to an employee. In fact, though, a clear distinction was made: One might not make rigorous demands of a slave; but one may of a hired employee.²² The reason is obvious enough. In the case of the slave, the law was designed to place severe limits on the rights of the master over the person of the slave. In the case of a free labourer, his relationship to an employer is grounded in freely contracted mutual agreement. And since at any stage the labourer could retract his services, no protection was necessary. On the contrary, it would serve as a constraint on his right to offer his services as he chose.
 
 footnotes:
-²² Sifra, ibid.; M.T. Hilkhot Avadim
+²² Sifra, ibid.; M.T. Hilkhot Avadim 1:7.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 35
@@ -5460,10 +5459,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/36](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/36)
 
 
-The right of the labourer to retract is another case in point. The ruling that “an employee may retract even in the middle of the day,²³ 116b. a third-century provision, was based on a careful thinking-through of the verse, “For to Me the children of Israel are servants: they are My servants whom I brought out of the land of Egypt.”²⁴ To be a servant of God precluded being the servant of anyone else, so that dependence and slavery were fundamentally at odds with the lesson of the Exodus. This meant that no one can acquire ownership in a human being; no one could bind himself contractually to an employer in such a way as to preclude the possibility of his opting out at any stage, should he so choose.
+The right of the labourer to retract is another case in point. The ruling that “an employee may retract even in the middle of the day,²³ a third-century provision, was based on a careful thinking-through of the verse, “For to Me the children of Israel are servants: they are My servants whom I brought out of the land of Egypt.”²⁴ To be a servant of God precluded being the servant of anyone else, so that dependence and slavery were fundamentally at odds with the lesson of the Exodus. This meant that no one can acquire ownership in a human being; no one could bind himself contractually to an employer in such a way as to preclude the possibility of his opting out at any stage, should he so choose.
 
 footnotes:
-²³ Baba Kamma
+²³ Baba Kamma 116b.
 ²⁴ Leviticus 25:55.
 
 
@@ -5472,11 +5471,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/37](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/37)
 
 
-This looks like a very early anticipation of the right to strike. But again, it is not so. The right of an employee to retract meant that he could terminate his contract. A strike has precisely opposite aims, to preserve a contract but to change its terms.²⁵ (Hebrew), Tel Aviv 1969, vol. 2, 974–984. In fact, the right of labour to organise itself into unions was recognised from the earliest times in Jewish law.²⁶ 11:23; *Baba Batra* 8b. And in recent centuries the question of the right to strike arose and was subjected to deliberation. But no one who considered the question felt that there was any guidance to be gained from the biblical verse, or from the law of retraction. The similarity disappeared as soon as the two cases were analysed.²⁷
+This looks like a very early anticipation of the right to strike. But again, it is not so. The right of an employee to retract meant that he could terminate his contract. A strike has precisely opposite aims, to preserve a contract but to change its terms.²⁵ In fact, the right of labour to organise itself into unions was recognised from the earliest times in Jewish law.²⁶ And in recent centuries the question of the right to strike arose and was subjected to deliberation. But no one who considered the question felt that there was any guidance to be gained from the biblical verse, or from the law of retraction. The similarity disappeared as soon as the two cases were analysed.²⁷
 
 footnotes:
-²⁵ See S. Warhaftig, Jewish Labour Law
-²⁶ Tosefta, Baba Metzia
+²⁵ See S. Warhaftig, Jewish Labour Law (Hebrew), Tel Aviv 1969, vol. 2, 974–984.
+²⁶ Tosefta, Baba Metzia 11:23; Baba Batra 8b.
 ²⁷ See Warhaftig, loc. cit. for a review of sources.
 
 
@@ -5501,10 +5500,10 @@ Let me now consider the question of definition as it was approached by the rabbi
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/40](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/40)
 
 
-Who is wealthy? He who has pleasure in his wealth: this is the view of R. Meir. R. Tarfon said: He who possesses a hundred vineyards, a hundred fields, and a hundred servants working in them. R. Akiva said: He who has a wife who is comely in good deeds. R. Jose said: He who has a toilet near his table.²⁸ 25b.
+Who is wealthy? He who has pleasure in his wealth: this is the view of R. Meir. R. Tarfon said: He who possesses a hundred vineyards, a hundred fields, and a hundred servants working in them. R. Akiva said: He who has a wife who is comely in good deeds. R. Jose said: He who has a toilet near his table.²⁸
 
 footnotes:
-²⁸ Shabbat
+²⁸ Shabbat 25b.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 41
@@ -5536,10 +5535,10 @@ The proof text here was the verse: “Thou shalt open thy hand wide to him, and 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/44](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/44)
 
 
-“*Sufficient for his need*” means, you are commanded to maintain him, but you are not commanded to make him rich. “*That which he lacks*” means even a horse to ride on and a slave to run before him. It is told of Hillel the elder that he bought for a certain poor man of good family a horse to ride on and a slave to run before him. On one occasion he could not find a slave to run before him, so he himself ran before him for three miles.²⁹ 67b.
+“*Sufficient for his need*” means, you are commanded to maintain him, but you are not commanded to make him rich. “*That which he lacks*” means even a horse to ride on and a slave to run before him. It is told of Hillel the elder that he bought for a certain poor man of good family a horse to ride on and a slave to run before him. On one occasion he could not find a slave to run before him, so he himself ran before him for three miles.²⁹
 
 footnotes:
-²⁹ Ketubot
+²⁹ Ketubot 67b.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 45
@@ -5547,10 +5546,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/45](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/45)
 
 
-There are therefore two elements in the rabbinic definition of poverty: first, an absolute subsistence level, covered by the phrase “sufficient for his need.” This included food, housing, basic furniture, and if necessary, funds to pay for a wedding.³⁰ 7:3. The second, dictated by the phrase, “that which *he* lacks,” introduces the notion of relative poverty, but in a restricted sense – relative not to others, but to his own previous condition, that to which he had become accustomed. This accords with the rabbis’ insistence that poverty – in the sense in which the Bible was concerned with it – had psychological as well as physical reference.
+There are therefore two elements in the rabbinic definition of poverty: first, an absolute subsistence level, covered by the phrase “sufficient for his need.” This included food, housing, basic furniture, and if necessary, funds to pay for a wedding.³⁰ The second, dictated by the phrase, “that which *he* lacks,” introduces the notion of relative poverty, but in a restricted sense – relative not to others, but to his own previous condition, that to which he had become accustomed. This accords with the rabbis’ insistence that poverty – in the sense in which the Bible was concerned with it – had psychological as well as physical reference.
 
 footnotes:
-³⁰ M.T. Hilkhot Mattenot Ani’im
+³⁰ M.T. Hilkhot Mattenot Ani’im 7:3.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 46
@@ -5558,12 +5557,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/46](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/46)
 
 
-Clearly one needed further clarification of what constituted being accustomed. The story of Hillel referred to a “poor man of good family,” implying that he had been accustomed to a certain lifestyle from birth. Was the law restricted to such cases? Most thought not.³¹, vol. 2 (1981), 459, 465. But in practical terms a more fundamental question needed to be answered. What was the purpose of the provision? Was it that the loss of what one was used to constituted genuine *need*; or was it rather that it amounted to a *public humiliation* to be seen to be descending the social ladder? It made a difference. Maimonides, for instance, rules that someone who has lost his income but still possesses wealth, need not sell the family Gauguin, and may apply for support, so long as he does so from private benefactors; but he may not apply to the community funds in such a case.³² 9:14. The logic seems to be that humiliation is the decisive factor. Public support cannot prevent this, by its very publicity, and is therefore restricted to providing subsistence needs. Not everyone agreed. In one area, however, there was a means test: the agricultural gifts to the poor specified in the Bible were restricted to those who owned less than 200 *zuz*.³³ 8:8; M.T. *Hilkhot Mattenot Ani’im* 9:13. Here, it seems, scarce resources forced the rabbis into preferring a distribution amongst those in greatest need.
+Clearly one needed further clarification of what constituted being accustomed. The story of Hillel referred to a “poor man of good family,” implying that he had been accustomed to a certain lifestyle from birth. Was the law restricted to such cases? Most thought not.³¹ But in practical terms a more fundamental question needed to be answered. What was the purpose of the provision? Was it that the loss of what one was used to constituted genuine *need*; or was it rather that it amounted to a *public humiliation* to be seen to be descending the social ladder? It made a difference. Maimonides, for instance, rules that someone who has lost his income but still possesses wealth, need not sell the family Gauguin, and may apply for support, so long as he does so from private benefactors; but he may not apply to the community funds in such a case.³² The logic seems to be that humiliation is the decisive factor. Public support cannot prevent this, by its very publicity, and is therefore restricted to providing subsistence needs. Not everyone agreed. In one area, however, there was a means test: the agricultural gifts to the poor specified in the Bible were restricted to those who owned less than 200 *zuz*.³³ Here, it seems, scarce resources forced the rabbis into preferring a distribution amongst those in greatest need.
 
 footnotes:
-³¹ For a survey, see N. Bar Ilan, “The needy person’s right to charity” (Hebrew), in Techumin
-³² M.T. Hilkhot Mattenot Ani’im
-³³ M. Peah
+³¹ For a survey, see N. Bar Ilan, “The needy person’s right to charity” (Hebrew), in Techumin, vol. 2 (1981), 459, 465.
+³² M.T. Hilkhot Mattenot Ani’im 9:14.
+³³ M. Peah 8:8; M.T. Hilkhot Mattenot Ani’im 9:13.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 47
@@ -5580,11 +5579,11 @@ footnotes:
 
 
 The conception of charity in Judaism is distinctive. Although I have used the word, the Hebrew term used by both the Bible and the rabbis – 
-*tzedakah* – belongs to the notion of justice rather than benevolence; and reflects the idea that since all property ultimately belongs to God, it is a sense of equity rather than of generosity that commands giving to others. The giving of charity could therefore be coerced by communal sanction and was formally organised on a community basis. From the earliest rabbinic times there were such institutions as the *tamhui,* which distributed food daily to whoever applied; the *kuppah*, or community chest, which distributed money weekly to the poor of the city, together with specific funds for clothing, raising dowries for poor brides, and providing burial expenses for the poor.³⁴, ch. 9. For a review of social practice, see Isidore Epstein, *Social Legislation in the Talmud*, London (undated), and Leo Jung, *Human Relations in Jewish Law*, New York, 1967, ch 2. Clearly, though, the distribution of charity in certain cases – such as applying the rule of making good a person’s previous living standards – called for fine human judgement. Decisions were made by a panel of three scholars, and the responsibility that rested with them was formidable. R. Jose said, and we can sense what he felt, “May my share of responsibility be among the collectors of the charity fund, and not among its distributors.”³⁵ 118b.
+*tzedakah* – belongs to the notion of justice rather than benevolence; and reflects the idea that since all property ultimately belongs to God, it is a sense of equity rather than of generosity that commands giving to others. The giving of charity could therefore be coerced by communal sanction and was formally organised on a community basis. From the earliest rabbinic times there were such institutions as the *tamhui,* which distributed food daily to whoever applied; the *kuppah*, or community chest, which distributed money weekly to the poor of the city, together with specific funds for clothing, raising dowries for poor brides, and providing burial expenses for the poor.³⁴ Clearly, though, the distribution of charity in certain cases – such as applying the rule of making good a person’s previous living standards – called for fine human judgement. Decisions were made by a panel of three scholars, and the responsibility that rested with them was formidable. R. Jose said, and we can sense what he felt, “May my share of responsibility be among the collectors of the charity fund, and not among its distributors.”³⁵
 
 footnotes:
-³⁴ The structure is set out in Maimonides, Hilkhot Mattenot Ani’im
-³⁵ Shabbat
+³⁴ The structure is set out in Maimonides, Hilkhot Mattenot Ani’im, ch. 9. For a review of social practice, see Isidore Epstein, Social Legislation in the Talmud, London (undated), and Leo Jung, Human Relations in Jewish Law, New York, 1967, ch 2.
+³⁵ Shabbat 118b.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 49
@@ -5616,11 +5615,11 @@ But if we were to ask what a religious tradition can contribute to the problem o
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/52](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/52)
 
 
-Fundamental to the rabbis’ conception of Judaism, for instance, was the idea that its practice should never impoverish or be beyond the reach of the poor. It should be a classless religion. This was not a theoretical issue. Judaism did make economic demands, and it is important that these should not be divisive. Hence, for instance, the institutions that burials should be as simple as possible;³⁶ 27b; M.T. *Hilkhot Avel* 4:1. and that on the special festive days when the girls of Jerusalem danced before the boys and wives were chosen, they would wear borrowed clothes “so as not to put to shame those who did not have.”³⁷ 4:8.
+Fundamental to the rabbis’ conception of Judaism, for instance, was the idea that its practice should never impoverish or be beyond the reach of the poor. It should be a classless religion. This was not a theoretical issue. Judaism did make economic demands, and it is important that these should not be divisive. Hence, for instance, the institutions that burials should be as simple as possible;³⁶ and that on the special festive days when the girls of Jerusalem danced before the boys and wives were chosen, they would wear borrowed clothes “so as not to put to shame those who did not have.”³⁷
 
 footnotes:
-³⁶ Moed Katan
-³⁷ M. Ta’anit
+³⁶ Moed Katan 27b; M.T. Hilkhot Avel 4:1.
+³⁷ M. Ta’anit 4:8.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 53
@@ -5636,10 +5635,10 @@ Let me give an example here of the kind of situation that arose from time to tim
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/54](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/54)
 
 
-Rav’s contemporary and friend, Samuel, responded immediately. He gathered the merchants together and informed them that unless they held their prices steady, he would pronounce in accordance with the more lenient tradition which held that old pots need not be broken, simply stored away. It worked.³⁸ 30a. For a similar strategy in Temple times, see M. *Keritot* 1:7. For more recent examples, see Leo Jung, op. cit., pp. 106, 113.
+Rav’s contemporary and friend, Samuel, responded immediately. He gathered the merchants together and informed them that unless they held their prices steady, he would pronounce in accordance with the more lenient tradition which held that old pots need not be broken, simply stored away. It worked.³⁸
 
 footnotes:
-³⁸ Pesachim
+³⁸ Pesachim 30a. For a similar strategy in Temple times, see M. Keritot 1:7. For more recent examples, see Leo Jung, op. cit., pp. 106, 113.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 55
@@ -5663,10 +5662,10 @@ The most potent of all religious institutions were those which occupied the real
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/57](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/57)
 
 
-This, it seems to me, is an important part of the place of religion within the system. Poverty restricts choice, as indeed does wealth: “the more property, the more anxiety,”³⁹ 2:8. as Hillel used to say. But how *significant* the choices are that a given economic standing puts beyond one’s reach is, by and large, culturally determined; and a religion succeeds or fails to the extent that it shapes that culture. Naturally Judaism could not rest content without its elaborate programme to alleviate poverty. But it was also well aware that, in most times and places, simple redistribution would not solve every problem.
+This, it seems to me, is an important part of the place of religion within the system. Poverty restricts choice, as indeed does wealth: “the more property, the more anxiety,”³⁹ as Hillel used to say. But how *significant* the choices are that a given economic standing puts beyond one’s reach is, by and large, culturally determined; and a religion succeeds or fails to the extent that it shapes that culture. Naturally Judaism could not rest content without its elaborate programme to alleviate poverty. But it was also well aware that, in most times and places, simple redistribution would not solve every problem.
 
 footnotes:
-³⁹ M. Avot
+³⁹ M. Avot 2:8.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 58
@@ -5682,10 +5681,10 @@ The Talmud, for example, recreates the following imaginary dialogue between King
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/59](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/59)
 
 
-At dawn, the wise men of Israel came to him and said: Our lord, the king, your people Israel need sustenance. He said: Let them support one another. They replied: A handful cannot satisfy a lion, and you cannot fill a pit by the earth which you dig from it.⁴⁰ 3b; see comments of Tosafot ad loc.
+At dawn, the wise men of Israel came to him and said: Our lord, the king, your people Israel need sustenance. He said: Let them support one another. They replied: A handful cannot satisfy a lion, and you cannot fill a pit by the earth which you dig from it.⁴⁰
 
 footnotes:
-⁴⁰ Berakhot
+⁴⁰ Berakhot 3b; see comments of Tosafot ad loc.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 60
@@ -5701,11 +5700,11 @@ David proposed redistribution; his sages told him that the cake was not big enou
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/61](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/61)
 
 
-It followed that a major religious task was to maximise the range of significant choices available to a person regardless of income. Nor would Judaism ever have contemplated the obvious strategy of deriding this world for the pleasures of the next. The answer had to be substantive. On the Sabbath the poor man was wealthy, and not in any metaphorical sense. And since the sages had, as it were, dignified wealth by institutionalising charity, they also laid it down as a rule that even the person who subsists through charity must give charity, and be given enough to give it.⁴¹ 7b; M.T. *Hilkhot Mattenot Ani’im* 7:5. Above all, they created a culture of study and education, which dominated their lives and to which access was universal and lifelong. They were aware of its democratising implications. They said: Israel had three crowns. The crown of kingship belongs to David and his sons. The crown of priesthood belongs to Aaron and his sons. The crown of Torah, which transcends them all, lies before you. Let whoever wishes, come and take possession of it.⁴² 3:1, based on M. *Avot* 4:12; Sifrei, *Korach* 119, *Yoma* 72b.
+It followed that a major religious task was to maximise the range of significant choices available to a person regardless of income. Nor would Judaism ever have contemplated the obvious strategy of deriding this world for the pleasures of the next. The answer had to be substantive. On the Sabbath the poor man was wealthy, and not in any metaphorical sense. And since the sages had, as it were, dignified wealth by institutionalising charity, they also laid it down as a rule that even the person who subsists through charity must give charity, and be given enough to give it.⁴¹ Above all, they created a culture of study and education, which dominated their lives and to which access was universal and lifelong. They were aware of its democratising implications. They said: Israel had three crowns. The crown of kingship belongs to David and his sons. The crown of priesthood belongs to Aaron and his sons. The crown of Torah, which transcends them all, lies before you. Let whoever wishes, come and take possession of it.⁴²
 
 footnotes:
-⁴¹ Gittin
-⁴² M.T. Hilkhot Talmud Torah
+⁴¹ Gittin 7b; M.T. Hilkhot Mattenot Ani’im 7:5.
+⁴² M.T. Hilkhot Talmud Torah 3:1, based on M. Avot 4:12; Sifrei, Korach 119, Yoma 72b.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 62
@@ -5721,10 +5720,10 @@ This, then, was the second great alternative world. Again, let me illustrate wha
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/63](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/63)
 
 
-The description is graphic. Evidently stuck for a way of opening the conversation, he looked around R. Joshua’s house, noticed that the walls were black, and said: “Judging the walls, I can see that you must be a blacksmith.” R. Joshua replied: “Alas for the generation of which you are the leader, seeing that you know nothing of the troubles of the scholars and how they have to make a living.”⁴³ 28a; compare J.T. *Berakhot* 4:1.
+The description is graphic. Evidently stuck for a way of opening the conversation, he looked around R. Joshua’s house, noticed that the walls were black, and said: “Judging the walls, I can see that you must be a blacksmith.” R. Joshua replied: “Alas for the generation of which you are the leader, seeing that you know nothing of the troubles of the scholars and how they have to make a living.”⁴³
 
 footnotes:
-⁴³ Berakhot
+⁴³ Berakhot 28a; compare J.T. Berakhot 4:1.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 64
@@ -5764,10 +5763,10 @@ Which brings me to my last point: the place of expertise; and the related questi
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/68](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/68)
 
 
-The ubiquity of Jewish law, its tendency to see each human activity as a potential sanctification, meant that sages required extensive expertise in the realities to which Torah was applied.⁴⁴ 2:1. To this day, leading rabbinic authorities will be asked questions from medical ethics to a mistake in a Torah scroll; from business practice to the determination of the time of nightfall. Nor, given the situational character of much of Jewish law, can these questions be divorced from the specific human context in which they are asked.
+The ubiquity of Jewish law, its tendency to see each human activity as a potential sanctification, meant that sages required extensive expertise in the realities to which Torah was applied.⁴⁴ To this day, leading rabbinic authorities will be asked questions from medical ethics to a mistake in a Torah scroll; from business practice to the determination of the time of nightfall. Nor, given the situational character of much of Jewish law, can these questions be divorced from the specific human context in which they are asked.
 
 footnotes:
-⁴⁴ A judge was required to have expertise not only in Jewish law, but in the other disciplines which might be involved in cases on which he had to pass judgement – medicine, astronomy and so on: M.T. Hilkhot Sanhedrin
+⁴⁴ A judge was required to have expertise not only in Jewish law, but in the other disciplines which might be involved in cases on which he had to pass judgement – medicine, astronomy and so on: M.T. Hilkhot Sanhedrin 2:1.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 69
@@ -5775,10 +5774,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/69](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/69)
 
 
-This meant, in practice, that the sage had to be a man of the people; and there was always fierce opposition to the professionalisation of the rabbinate. The sage had to earn his living like anyone else; as sage he was unpaid. Many of the early rabbis were manual workers;⁴⁵ 35b in the text available to Maimonides), R. Huna a water-drawer (*Ketubot* 105a), R. Joshua a charcoal-burner (*Berakhot* 28a), R. Jose b. Halafta a leather-worker (*Shabbat* 49b), and so on. For Maimonides, earning an independent living by means of a trade was essential to being a Torah authority. See his passionate onslaught against a professional rabbinate supported by communal funds: Commentary to the Mishnah, *Avot* 4:7; *Hilkhot Talmud* Torah 3:10, 11. In a letter to his disciple, Joseph ibn Aknin, Maimonides advises him that “it is far better for you to earn a single drachma as a weaver, tailor or carpenter” than to accept payment for being a rabbi or religious teacher. the medieval authorities were traders, shopkeepers, and often doctors. If they were often poor men, there was also a tradition that the wealthy would try to marry their daughters to scholars. So if the rabbi himself did not know the problems of large business or high finance, his wife or father-in-law did.
+This meant, in practice, that the sage had to be a man of the people; and there was always fierce opposition to the professionalisation of the rabbinate. The sage had to earn his living like anyone else; as sage he was unpaid. Many of the early rabbis were manual workers;⁴⁵ the medieval authorities were traders, shopkeepers, and often doctors. If they were often poor men, there was also a tradition that the wealthy would try to marry their daughters to scholars. So if the rabbi himself did not know the problems of large business or high finance, his wife or father-in-law did.
 
 footnotes:
-⁴⁵ Thus, Hillel was a wood-chopper (Yoma
+⁴⁵ Thus, Hillel was a wood-chopper (Yoma 35b in the text available to Maimonides), R. Huna a water-drawer (Ketubot 105a), R. Joshua a charcoal-burner (Berakhot 28a), R. Jose b. Halafta a leather-worker (Shabbat 49b), and so on. For Maimonides, earning an independent living by means of a trade was essential to being a Torah authority. See his passionate onslaught against a professional rabbinate supported by communal funds: Commentary to the Mishnah, Avot 4:7; Hilkhot Talmud Torah 3:10, 11. In a letter to his disciple, Joseph ibn Aknin, Maimonides advises him that “it is far better for you to earn a single drachma as a weaver, tailor or carpenter” than to accept payment for being a rabbi or religious teacher.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 70
@@ -5794,11 +5793,11 @@ To a large measure this was the source of rabbinic authority. Rabbinic Judaism c
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/71](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%209%3B%20Wealth%20and%20Poverty%3B%20A%20Jewish%20Analysis/r/71)
 
 
-One incidental consequence is that there has never been, and could not be conceived, an identification of Judaism with any particular political stance. Another is that it was recognised from the earliest stage that there were vital religious questions which could only be answered on the basis of secular expertise. For example, the most sacred institutions like the Sabbath, the Passover and the Day of Atonement, must be set aside for the saving of life. But the diagnosis of a dangerous condition could only be given by a doctor.⁴⁶ 8:5, 6; *Yoma* 83a. A review of the detailed provisions of the law is given in Sir I. Jakobovits, *Jewish Medical Ethics*, Bloch, New York, 1975, ch. 4. This was the archetypal situation in which religious and secular experts had to work hand in hand to prescribe a course of conduct. The same is true about the most crucial political question, namely war. Jewish law allows the present State of Israel to wage war only on essential defensive grounds. But a rabbi has no special expertise in military intelligence and strategy. He is bound, on religious grounds, to yield to the judgement of experts, regardless of their religious standing, and more poignantly – always aware that they may just be completely wrong. It is an axiom of Judaism that “a judge must rule on the basis of the available evidence.”⁴⁷ 131a; *Sanhedrin* 6b. There is neither religious nor secular infallibility; but decisions must nonetheless be made.
+One incidental consequence is that there has never been, and could not be conceived, an identification of Judaism with any particular political stance. Another is that it was recognised from the earliest stage that there were vital religious questions which could only be answered on the basis of secular expertise. For example, the most sacred institutions like the Sabbath, the Passover and the Day of Atonement, must be set aside for the saving of life. But the diagnosis of a dangerous condition could only be given by a doctor.⁴⁶ This was the archetypal situation in which religious and secular experts had to work hand in hand to prescribe a course of conduct. The same is true about the most crucial political question, namely war. Jewish law allows the present State of Israel to wage war only on essential defensive grounds. But a rabbi has no special expertise in military intelligence and strategy. He is bound, on religious grounds, to yield to the judgement of experts, regardless of their religious standing, and more poignantly – always aware that they may just be completely wrong. It is an axiom of Judaism that “a judge must rule on the basis of the available evidence.”⁴⁷ There is neither religious nor secular infallibility; but decisions must nonetheless be made.
 
 footnotes:
-⁴⁶ See M. Yoma
-⁴⁷ Baba Batra
+⁴⁶ See M. Yoma 8:5, 6; Yoma 83a. A review of the detailed provisions of the law is given in Sir I. Jakobovits, Jewish Medical Ethics, Bloch, New York, 1975, ch. 4.
+⁴⁷ Baba Batra 131a; Sanhedrin 6b.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 9; Wealth and Poverty; A Jewish Analysis 72
@@ -5875,10 +5874,10 @@ With stunning insight, the sages found truth in a single word.
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/3](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/3)
 
 
-In a famous verse, Moses asks: “Now O Israel, what does God your Lord ask of you?” The sages added a cryptic comment: “The word ‘now’ means nothing other than *teshuvah*.”¹ 21:6. On the “now”ness of *teshuvah*, see Maimonides, Commentary to M. *Avot* 1:13; M.T. *Teshuvah*, 2:1, 3:4,
+In a famous verse, Moses asks: “Now O Israel, what does God your Lord ask of you?” The sages added a cryptic comment: “The word ‘now’ means nothing other than *teshuvah*.”¹
 
 footnotes:
-¹ Deut. 10:12; Genesis Rabbah
+¹ Deut. 10:12; Genesis Rabbah 21:6. On the “now”ness of teshuvah, see Maimonides, Commentary to M. Avot 1:13; M.T. Teshuvah, 2:1, 3:4,
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 4
@@ -5918,12 +5917,12 @@ Of all *mitzvot*, indeed of all ideas in Judaism, *teshuvah* brings us most unre
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/8](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/8)
 
 
-A history of *teshuvah* would contain some momentous “now”s. The moment when Akiva² 62b, *Nedarim* 50a. decided to give up his life as a herdsman in favour of study, perhaps, or when Shimon ben Lakish³ 4:9, *Terumot* 8:5; *Baba Metzia* 84a, *Gittin* 47a. turned his back on a career as a gladiator. We know little of the inner and outer realities of these moments, but we do know that both Akiva and Resh Lakish were among the most lyrical spokesmen of the power of *teshuvah*,⁴ 8:9 for Akiva’s response to *teshuvah* after the destruction of the Temple (beautifully commented upon in Soloveitchik, *Al Ha Teshuvah*, 19–20); *Chagigah* 15a. And see *Yoma* 86b: “Resh Lakish said: Great is *teshuvah* for through it deliberate sins are accounted as merits.” However in J.T. *Peah* 1:1 and *Numbers Rabbah* 10:1, this view is attributed to his mentor, R. Johanan. and it is hard to believe that they were not speaking from deep personal experience.
+A history of *teshuvah* would contain some momentous “now”s. The moment when Akiva² decided to give up his life as a herdsman in favour of study, perhaps, or when Shimon ben Lakish³ turned his back on a career as a gladiator. We know little of the inner and outer realities of these moments, but we do know that both Akiva and Resh Lakish were among the most lyrical spokesmen of the power of *teshuvah*,⁴ and it is hard to believe that they were not speaking from deep personal experience.
 
 footnotes:
-² On Akiva’s metamorphosis: Ketubot
-³ On Resh Lakish’s early life: J.T. Gittin
-⁴ See M. Yoma
+² On Akiva’s metamorphosis: Ketubot 62b, Nedarim 50a.
+³ On Resh Lakish’s early life: J.T. Gittin 4:9, Terumot 8:5; Baba Metzia 84a, Gittin 47a.
+⁴ See M. Yoma 8:9 for Akiva’s response to teshuvah after the destruction of the Temple (beautifully commented upon in Soloveitchik, Al Ha Teshuvah, 19–20); Chagigah 15a. And see Yoma 86b: “Resh Lakish said: Great is teshuvah for through it deliberate sins are accounted as merits.” However in J.T. Peah 1:1 and Numbers Rabbah 10:1, this view is attributed to his mentor, R. Johanan.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 9
@@ -5948,10 +5947,10 @@ I sometimes wonder whether this was not the very point underlying another quite 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/11](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/11)
 
 
-The Talmud records the following question and answer: “Is, then, the fear of God a small thing? Indeed yes: for Moses it was a small thing.”⁵ 33b, *Megillah* 25a.
+The Talmud records the following question and answer: “Is, then, the fear of God a small thing? Indeed yes: for Moses it was a small thing.”⁵
 
 footnotes:
-⁵ Berakhot
+⁵ Berakhot 33b, Megillah 25a.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 12
@@ -5975,10 +5974,10 @@ And what a disconcerting reply. Perhaps for Moses, greatest of all men, it was a
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/14](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/14)
 
 
-However, in the same talmudic passage and from the same verse the sages derived one of their most fundamental propositions. “R. Hanina said: Everything is in the hands of heaven except the fear of heaven, as it is said, ‘What does God your Lord ask of you but to fear God your Lord?’”⁶ 33b, *Niddah* 16b.
+However, in the same talmudic passage and from the same verse the sages derived one of their most fundamental propositions. “R. Hanina said: Everything is in the hands of heaven except the fear of heaven, as it is said, ‘What does God your Lord ask of you but to fear God your Lord?’”⁶
 
 footnotes:
-⁶ Berakhot
+⁶ Berakhot 33b, Niddah 16b.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 15
@@ -5986,10 +5985,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/15](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/15)
 
 
-Meaning: there is one respect in which each of us has precisely the same strength as Moses. Namely, *the strength to choose*. There is no hand of heaven – no physiological, genetic, psychological or Providential compulsion – that forces us to act one way rather than another. The fear of heaven is not in the hands of heaven; therefore the fear of heaven is as live an option to us as it was to Moses. Here is indeed a thing which, if it is small for Moses is small for us.⁷ ad loc. Different resolutions are given by Maharsha and *Anaf Yosef*, ad loc; R. Barukh Epstein, *Torah Temimah* to Deuteronomy, 10:12.
+Meaning: there is one respect in which each of us has precisely the same strength as Moses. Namely, *the strength to choose*. There is no hand of heaven – no physiological, genetic, psychological or Providential compulsion – that forces us to act one way rather than another. The fear of heaven is not in the hands of heaven; therefore the fear of heaven is as live an option to us as it was to Moses. Here is indeed a thing which, if it is small for Moses is small for us.⁷
 
 footnotes:
-⁷ See the interesting comment of R. Josiah Pinto (1565–1648) to Ein Yaakov, Berakhot
+⁷ See the interesting comment of R. Josiah Pinto (1565–1648) to Ein Yaakov, Berakhot ad loc. Different resolutions are given by Maharsha and Anaf Yosef, ad loc; R. Barukh Epstein, Torah Temimah to Deuteronomy, 10:12.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 16
@@ -5997,10 +5996,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/16](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/16)
 
 
-Or as Maimonides writes in *Hilkhot Teshuvah*: “Do not believe what the fools among the nations and the senseless of Israel say: that the Holy One, blessed be He, decrees whether a person will be righteous or wicked at the moment of his creation. It is not so. *Every person may become righteous like Moses our teacher*, or wicked like Jeroboam.”⁸ 5:2.
+Or as Maimonides writes in *Hilkhot Teshuvah*: “Do not believe what the fools among the nations and the senseless of Israel say: that the Holy One, blessed be He, decrees whether a person will be righteous or wicked at the moment of his creation. It is not so. *Every person may become righteous like Moses our teacher*, or wicked like Jeroboam.”⁸
 
 footnotes:
-⁸ M.T. Teshuvah
+⁸ M.T. Teshuvah 5:2.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 17
@@ -6041,13 +6040,11 @@ One half of *teshuvah*, as defined by Maimonides, is always easy; the other half
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/21](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/21)
 
 
-There is therefore something striking in the way Maimonides constructs his definition of *teshuvah*: “What is *teshuvah*? It is this: that the sinner abandons his sin, removes it from his thoughts and resolves in his heart never to repeat it.… Also he should regret the past, as it is said: “After I returned, I regretted.”⁹ 2:2; the proof-text is from Jeremiah 31:18, part of the *haftarah* for the second day of Rosh Hashana. The order is precise: first the resolution, and only then the remorse.¹⁰ in M.T. *Teshuvah* 1:1; “How does one confess? By saying: I beseech you, O God, I have sinned, I have acted perversely, I have transgressed before you and have done such and such. I am contrite and ashamed of my deeds and 1 will never do this again.” (On the difficulties raised against this formulation by R. Menahem Krakovski, *Avodat HaMelekh* ad loc, see the enlightening comments of R. Nahum Rabinovitch, *Yad Peshuta*, *Teshuvah* 1:1, 2:8.) 
-Note that Maimonides changes the order in the two rulings: in his text of the confession, remorse precedes resolution; in his definition of *teshuvah*, resolution precedes remorse. In characteristic style, R. Soloveitchik maintains that Maimonides is talking about two different kinds of *teshuvah*: in the first chapter he speaks of *emotional* repentance, which begins with remorse, a sense of mourning or sickness or spiritual malaise. In the second chapter he speaks of *intellectual* repentance, less spontaneous than the former, which begins with the knowledge that one has acted wrongly and only later proceeds to take on the emotional coloration of remorse (*Al HaTeshuvah*, 101–145). 
-Alternatively and more simply one might note that Maimonides is always careful to distinguish repentance itself from confession, which is its verbal expression. Though he insists that they share the same elements, they do not necessarily do so in the same order: the sequence of a mental process is not necessarily the same as its articulation (cf, *Moreh Nevukhim* III, 21). For without a determination to change, regretting the past is mere self-pity; not yet a part of *teshuvah*.
+There is therefore something striking in the way Maimonides constructs his definition of *teshuvah*: “What is *teshuvah*? It is this: that the sinner abandons his sin, removes it from his thoughts and resolves in his heart never to repeat it.… Also he should regret the past, as it is said: “After I returned, I regretted.”⁹ The order is precise: first the resolution, and only then the remorse.¹⁰ For without a determination to change, regretting the past is mere self-pity; not yet a part of *teshuvah*.
 
 footnotes:
-⁹ M.T. Teshuvah
-¹⁰ Maimonides also includes the resolution to change in his formulation of the viddui
+⁹ M.T. Teshuvah 2:2; the proof-text is from Jeremiah 31:18, part of the haftarah for the second day of Rosh Hashana.
+¹⁰ Maimonides also includes the resolution to change in his formulation of the viddui in M.T. Teshuvah 1:1; “How does one confess? By saying: I beseech you, O God, I have sinned, I have acted perversely, I have transgressed before you and have done such and such. I am contrite and ashamed of my deeds and 1 will never do this again.” (On the difficulties raised against this formulation by R. Menahem Krakovski, Avodat HaMelekh ad loc, see the enlightening comments of R. Nahum Rabinovitch, Yad Peshuta, Teshuvah 1:1, 2:8.) Note that Maimonides changes the order in the two rulings: in his text of the confession, remorse precedes resolution; in his definition of teshuvah, resolution precedes remorse. In characteristic style, R. Soloveitchik maintains that Maimonides is talking about two different kinds of teshuvah: in the first chapter he speaks of emotional repentance, which begins with remorse, a sense of mourning or sickness or spiritual malaise. In the second chapter he speaks of intellectual repentance, less spontaneous than the former, which begins with the knowledge that one has acted wrongly and only later proceeds to take on the emotional coloration of remorse (Al HaTeshuvah, 101–145). Alternatively and more simply one might note that Maimonides is always careful to distinguish repentance itself from confession, which is its verbal expression. Though he insists that they share the same elements, they do not necessarily do so in the same order: the sequence of a mental process is not necessarily the same as its articulation (cf, Moreh Nevukhim III, 21).
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 22
@@ -6056,10 +6053,10 @@ footnotes:
 
 
 **Believing That We Cannot Change**
-Commentators have often been puzzled by the structure of Maimonides’ Laws of *Teshuvah*. In the opening four chapters he outlines the nature and procedures of repentance. In chapter seven he takes up his theme where he left it at the end of chapter four. In between, striking the eye as an apparent digression, are two chapters on freewill. Maimonides calls freewill “a cardinal principle, the pillar of Torah and the commandments.”¹¹, 5:3; see *Shemoneh Perakim,* ch. 8; *Moreh Nevukhim* III, 36. Yet many have asked: why expound it here, at this seemingly random point?
+Commentators have often been puzzled by the structure of Maimonides’ Laws of *Teshuvah*. In the opening four chapters he outlines the nature and procedures of repentance. In chapter seven he takes up his theme where he left it at the end of chapter four. In between, striking the eye as an apparent digression, are two chapters on freewill. Maimonides calls freewill “a cardinal principle, the pillar of Torah and the commandments.”¹¹ Yet many have asked: why expound it here, at this seemingly random point?
 
 footnotes:
-¹¹ M.T. Teshuvah
+¹¹ M.T. Teshuvah, 5:3; see Shemoneh Perakim, ch. 8; Moreh Nevukhim III, 36.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 23
@@ -6067,12 +6064,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/23](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/23)
 
 
-Brilliant speculations have been offered.¹² In the first four chapters he expounds the “repentance of expiation” which concerns putting right particular wrongs, and which is triggered not by freedom but by a series of natural responses to sin. In the seventh chapter he treats of “repentance of redemption” which involves the radical restructuring of the personality, and so presupposes human freedom in its deepest sense (*Al HaTeshuvah*, 191–235).
-This distinction is also brilliantly treated by R. Abraham Isaac Kook in *Orot HaTeshuvah*. R. Kook, however, does not read it into Maimonides’ text.
-R. Nahum Rabinovitch (*Yad Peshuta*, Teshuvah, introduction) suggests that Maimonides was confronting what seems to be a *contradiction* between *teshuvah* and freewill. Freewill implies that a mental act of choice is a cause but never an effect of other causes. This presupposes that time is irreversible; for were time to be reversed, what is now a cause would become an effect. However, *teshuvah* does change the past – it “turns past sins into merits” and hence reverses the flow of time. Maimonides was therefore forced to confront and resolve the tension between the two ideas. There might, though, be a more modest and straightforward solution.
+Brilliant speculations have been offered.¹² There might, though, be a more modest and straightforward solution.
 
 footnotes:
-¹² R. Soloveitchik suggests, again, that Maimonides is speaking about two different kinds of teshuvah.
+¹² R. Soloveitchik suggests, again, that Maimonides is speaking about two different kinds of teshuvah. In the first four chapters he expounds the “repentance of expiation” which concerns putting right particular wrongs, and which is triggered not by freedom but by a series of natural responses to sin. In the seventh chapter he treats of “repentance of redemption” which involves the radical restructuring of the personality, and so presupposes human freedom in its deepest sense (Al HaTeshuvah, 191–235). This distinction is also brilliantly treated by R. Abraham Isaac Kook in Orot HaTeshuvah. R. Kook, however, does not read it into Maimonides’ text. R. Nahum Rabinovitch (Yad Peshuta, Teshuvah, introduction) suggests that Maimonides was confronting what seems to be a contradiction between teshuvah and freewill. Freewill implies that a mental act of choice is a cause but never an effect of other causes. This presupposes that time is irreversible; for were time to be reversed, what is now a cause would become an effect. However, teshuvah does change the past – it “turns past sins into merits” and hence reverses the flow of time. Maimonides was therefore forced to confront and resolve the tension between the two ideas.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 24
@@ -6080,10 +6075,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/24](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/24)
 
 
-In the fourth chapter Maimonides outlines “twenty-four things which impede *teshuvah*.”¹³ 982). See Maimonides, *Responsa* (Blau) 216. In some cases it is a matter of the gravity of the sin, in others because the sin is such as to drive a person from the environment of *teshuvah*. Some are sins between man and man where it is difficult to make amends; others are offences which can seem too slight to merit repentance; and yet others are wrongs which are habit-forming.
+In the fourth chapter Maimonides outlines “twenty-four things which impede *teshuvah*.”¹³ In some cases it is a matter of the gravity of the sin, in others because the sin is such as to drive a person from the environment of *teshuvah*. Some are sins between man and man where it is difficult to make amends; others are offences which can seem too slight to merit repentance; and yet others are wrongs which are habit-forming.
 
 footnotes:
-¹³ The list is taken from Alfassi (Rif, Yoma
+¹³ The list is taken from Alfassi (Rif, Yoma 982). See Maimonides, Responsa (Blau) 216.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 25
@@ -6107,10 +6102,10 @@ Maimonides intended his two chapters on freewill to stand as a direct continuati
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/27](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/27)
 
 
-This is, he says not merely a belief held by “fools of the nations” but also by most of the senseless folk of Israel.”¹⁴ 5:2. In the *Mishne Torah,* Maimonides has no hesitation in using strong language to deride those who hold false philosophical positions: see *Avodah Zarah* 11:16, *Teshuvah* 8:6. There is, however, no fallacy to which he devotes so much space to its refutation as the denial of freewill. The belief takes different forms at different times. In Maimonides’ day it came from theology and astrology. Divine Providence or the influence of the stars determined the kind of person we were. In our times it comes from the social and behavioural sciences: we are the products of environmental conditioning or genetic programming.
+This is, he says not merely a belief held by “fools of the nations” but also by most of the senseless folk of Israel.”¹⁴ The belief takes different forms at different times. In Maimonides’ day it came from theology and astrology. Divine Providence or the influence of the stars determined the kind of person we were. In our times it comes from the social and behavioural sciences: we are the products of environmental conditioning or genetic programming.
 
 footnotes:
-¹⁴ M.T. Teshuvah
+¹⁴ M.T. Teshuvah 5:2. In the Mishne Torah, Maimonides has no hesitation in using strong language to deride those who hold false philosophical positions: see Avodah Zarah 11:16, Teshuvah 8:6. There is, however, no fallacy to which he devotes so much space to its refutation as the denial of freewill.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 28
@@ -6143,11 +6138,11 @@ All significant change in human behaviour takes place at the microcosmic, not th
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/31](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/31)
 
 
-The laws clustered under the heading of *darkhei shalom* (the ways of peace), for example, are not global, visionary, and political, but have to do with the tiniest fragments of human behaviour: whether a Cohen may forgo his right to be called up first to the Sefer Torah,¹⁵ 59b. The sages instituted that on a Shabbat or festival, when the synagogue is crowded, a Cohen may not forego his right to be called first. For if he were to do so, there would be arguments, each person claiming that he should be called first; or that the Cohen had showed undue favouritism in allowing X to take his place instead of Y (Rashi ad loc; Ramban to M. *Gittin* 5:8). for instance, or whether while visiting the sick we should attend non-Jews as well as Jews.¹⁶ 61a. Peace, at once the highest and most elusive of all Torah values, is to be pursued at the most seemingly trivial level, because this is the only level at which it *can* be pursued. Only in the here-and-now of single human interactions do changes take place that are more than short-lived or illusory. *Teshuvah* in particular, and the halakhic system in general, are a discipline of shifting the focus of our attention from the large to the small, the macrocosm to the microcosm. It is here that we change; it is here that freewill belongs.
+The laws clustered under the heading of *darkhei shalom* (the ways of peace), for example, are not global, visionary, and political, but have to do with the tiniest fragments of human behaviour: whether a Cohen may forgo his right to be called up first to the Sefer Torah,¹⁵ for instance, or whether while visiting the sick we should attend non-Jews as well as Jews.¹⁶ Peace, at once the highest and most elusive of all Torah values, is to be pursued at the most seemingly trivial level, because this is the only level at which it *can* be pursued. Only in the here-and-now of single human interactions do changes take place that are more than short-lived or illusory. *Teshuvah* in particular, and the halakhic system in general, are a discipline of shifting the focus of our attention from the large to the small, the macrocosm to the microcosm. It is here that we change; it is here that freewill belongs.
 
 footnotes:
-¹⁵ Gittin
-¹⁶ Gittin
+¹⁵ Gittin 59b. The sages instituted that on a Shabbat or festival, when the synagogue is crowded, a Cohen may not forego his right to be called first. For if he were to do so, there would be arguments, each person claiming that he should be called first; or that the Cohen had showed undue favouritism in allowing X to take his place instead of Y (Rashi ad loc; Ramban to M. Gittin 5:8).
+¹⁶ Gittin 61a.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 32
@@ -6155,10 +6150,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/32](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/32)
 
 
-Maimonides asks a pointed question.¹⁷ 6:5. *Shemoneh Perakim,* ch. 8. Long before the exile in Egypt, God told Abraham that his descendants would be strangers in a land not their own; there they would be enslaved and oppressed. How then, asks Maimonides, was it justice for the Egyptians to be punished for mistreating the Israelites, when they were in fact only fulfilling the Divine decree, acting out a plan that had already been determined, foreseen?
+Maimonides asks a pointed question.¹⁷ Long before the exile in Egypt, God told Abraham that his descendants would be strangers in a land not their own; there they would be enslaved and oppressed. How then, asks Maimonides, was it justice for the Egyptians to be punished for mistreating the Israelites, when they were in fact only fulfilling the Divine decree, acting out a plan that had already been determined, foreseen?
 
 footnotes:
-¹⁷ M.T. Teshuvah
+¹⁷ M.T. Teshuvah 6:5. Shemoneh Perakim, ch. 8.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 33
@@ -6166,10 +6161,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/33](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/33)
 
 
-His answer is fundamental. There can be, he says, successful predictions of how large social groupings will behave. Determinism is indeed true at this macrocosmic level. Freedom is not an attribute of nations or masses, but of single individuals. “Each individual Egyptian who oppressed and maltreated the Israelites could have refrained had he so chosen. *For God did not make a decree concerning any specific individual*, but only informed Abraham that his descendants would be subjected to servitude in a land not theirs.”¹⁸ 6:5. It was predictable that the Egyptians *as a nation* would act as they eventually did. But it was not predictable of any *individual* Egyptian that he would conform to the pattern.
+His answer is fundamental. There can be, he says, successful predictions of how large social groupings will behave. Determinism is indeed true at this macrocosmic level. Freedom is not an attribute of nations or masses, but of single individuals. “Each individual Egyptian who oppressed and maltreated the Israelites could have refrained had he so chosen. *For God did not make a decree concerning any specific individual*, but only informed Abraham that his descendants would be subjected to servitude in a land not theirs.”¹⁸ It was predictable that the Egyptians *as a nation* would act as they eventually did. But it was not predictable of any *individual* Egyptian that he would conform to the pattern.
 
 footnotes:
-¹⁸ M.T. Teshuvah
+¹⁸ M.T. Teshuvah 6:5.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 34
@@ -6186,10 +6181,10 @@ For those who wish to build a barrier against the challenge of freedom, excuses 
 
 
 **The Elisha ben Abuya Complex**
-Maimonides had to confront freewill because, despite the fact that at some level we all acknowledge its existence, there is a constant temptation to deny it. That temptation begins the moment we confront our own failures. The good we do, we are willing to take credit for; but the bad we do is *not our fault*.¹⁹ 102b). In another age Manasseh would have made a first-rate sociologist. This denial of freewill – the protection we seek in the making of excuses – is the great and systematic barrier against *teshuvah.*
+Maimonides had to confront freewill because, despite the fact that at some level we all acknowledge its existence, there is a constant temptation to deny it. That temptation begins the moment we confront our own failures. The good we do, we are willing to take credit for; but the bad we do is *not our fault*.¹⁹ This denial of freewill – the protection we seek in the making of excuses – is the great and systematic barrier against *teshuvah.*
 
 footnotes:
-¹⁹ Compare the dream in which R. Ashi interrogates King Manasseh. R. Ashi: “If you were so wise, why did you serve idols?” Manasseh: “If you had been there, you would have caught up the skirt of your cloak and run after me.” (Sanhedrin
+¹⁹ Compare the dream in which R. Ashi interrogates King Manasseh. R. Ashi: “If you were so wise, why did you serve idols?” Manasseh: “If you had been there, you would have caught up the skirt of your cloak and run after me.” (Sanhedrin 102b). In another age Manasseh would have made a first-rate sociologist.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 36
@@ -6205,10 +6200,10 @@ If Freud had given a name to this mental process he might have called it the *El
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/37](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/37)
 
 
-Elisha ben Abuya was, by all accounts, one of the outstanding minds of the Mishnaic age, a colleague of R. Akiva and the teacher, no less, of R. Meir. He became, though, a rebel against tradition: an apostate. There are conflicting traditions as to the cause of his apostasy.²⁰ 39b, *Chagigah* 14b, 15b, Y.T. *Chagigah* 2:1, *Ecclesiastes Rabbah* 7:8. But on one point the various narratives are clear, and indeed highly moving: R. Meir, his disciple, continued to be attached to this man his colleagues had shunned. Elisha was beyond the pale; so much so that frequently he is not referred to by name, but called instead Acher, “the other one,” the one who has forfeited his name. But Meir remained loyal to the man who had once been his master; sought out his company and still believed that he would, must, one day repent.
+Elisha ben Abuya was, by all accounts, one of the outstanding minds of the Mishnaic age, a colleague of R. Akiva and the teacher, no less, of R. Meir. He became, though, a rebel against tradition: an apostate. There are conflicting traditions as to the cause of his apostasy.²⁰ But on one point the various narratives are clear, and indeed highly moving: R. Meir, his disciple, continued to be attached to this man his colleagues had shunned. Elisha was beyond the pale; so much so that frequently he is not referred to by name, but called instead Acher, “the other one,” the one who has forfeited his name. But Meir remained loyal to the man who had once been his master; sought out his company and still believed that he would, must, one day repent.
 
 footnotes:
-²⁰ See Kiddushin
+²⁰ See Kiddushin 39b, Chagigah 14b, 15b, Y.T. Chagigah 2:1, Ecclesiastes Rabbah 7:8.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 38
@@ -6216,10 +6211,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/38](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/38)
 
 
-Against this background is set one of the most poignant scenes in the whole of the rabbinic literature.²¹ 15a. Compare Y.T. *Chagigah* 2:1, *Ecclesiastes Rabbah* 7:8. It is Shabbat, and Elisha ben Abuya is publicly flouting the day by riding on a horse. Nevertheless, as the focus widens we see R. Meir walking assiduously behind him. Not, we are stunned to discover, to reprimand him but… “to learn Torah at his mouth.”
+Against this background is set one of the most poignant scenes in the whole of the rabbinic literature.²¹ It is Shabbat, and Elisha ben Abuya is publicly flouting the day by riding on a horse. Nevertheless, as the focus widens we see R. Meir walking assiduously behind him. Not, we are stunned to discover, to reprimand him but… “to learn Torah at his mouth.”
 
 footnotes:
-²¹ Chagigah
+²¹ Chagigah 15a. Compare Y.T. Chagigah 2:1, Ecclesiastes Rabbah 7:8.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 39
@@ -6251,10 +6246,10 @@ Heretic teacher and faithful disciple pass along the road, and the narrative sud
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/42](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/42)
 
 
-The invisible *techum*, the boundary beyond which one may not walk, has become an immediate symbol of the line between worlds, faith and heresy, Judaism and alienation.²², and Milton Steinberg, *As a Driven Leaf*. Elisha ben Abuya, momentarily more sensitive than his disciple to the fateful character of their journey, tells Meir that he must turn back. Meir, instantly seizing on the fact that his teacher has just disclosed that tradition and conscience have not yet deserted him, invites Elisha to turn back with him: to repent.
+The invisible *techum*, the boundary beyond which one may not walk, has become an immediate symbol of the line between worlds, faith and heresy, Judaism and alienation.²² Elisha ben Abuya, momentarily more sensitive than his disciple to the fateful character of their journey, tells Meir that he must turn back. Meir, instantly seizing on the fact that his teacher has just disclosed that tradition and conscience have not yet deserted him, invites Elisha to turn back with him: to repent.
 
 footnotes:
-²² The figure of Elisha ben Abuya became a literary archetype for the tensions experienced by Haskalah Jews breaking away from Judaism. See Isaac Deutscher, The Non-Jewish Jew
+²² The figure of Elisha ben Abuya became a literary archetype for the tensions experienced by Haskalah Jews breaking away from Judaism. See Isaac Deutscher, The Non-Jewish Jew, and Milton Steinberg, As a Driven Leaf.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 43
@@ -6270,10 +6265,10 @@ Elisha hears the double entendre, and replies with a staggering confession of hi
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/44](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/44)
 
 
-*Acher*: Have I not already told you? I heard a voice from behind the veil²³ 18b; *Yoma* 77a; *Baba Metzia* 59a. say: “‘Return ye backsliding children’ – all except Acher.”
+*Acher*: Have I not already told you? I heard a voice from behind the veil²³ say: “‘Return ye backsliding children’ – all except Acher.”
 
 footnotes:
-²³ An expression for something overheard in heaven. See Berakhot
+²³ An expression for something overheard in heaven. See Berakhot 18b; Yoma 77a; Baba Metzia 59a.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 45
@@ -6289,10 +6284,10 @@ Heaven has decreed. The gates of *teshuvah* are open to everyone – except Elis
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/46](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/46)
 
 
-Are we meant to believe that Elisha is telling the truth, that in fact he *has* received the heavenly No? In a sense, the question is massively irrelevant. For even if he were telling a sort of truth, this is the kind of prophetic message one is duty-bound not to believe. Elsewhere the Talmud portrays an encounter between King Hezekiah and the prophet Isaiah. Isaiah tells the king that he is going to die and have no share in the world to come. Hezekiah asks the prophet to help him repent. Isaiah replies: “The doom has already been decreed.” Hezekiah tells him: “Son of Amoz, finish your prophecy and go. For I have this tradition from the house of my ancestor (David): Even if the sword is already sharpened and resting on your neck, do not stop praying.”²⁴ 10a. There are some counsels of despair that are not to be heeded, even if they come from a prophet at the behest of heaven.
+Are we meant to believe that Elisha is telling the truth, that in fact he *has* received the heavenly No? In a sense, the question is massively irrelevant. For even if he were telling a sort of truth, this is the kind of prophetic message one is duty-bound not to believe. Elsewhere the Talmud portrays an encounter between King Hezekiah and the prophet Isaiah. Isaiah tells the king that he is going to die and have no share in the world to come. Hezekiah asks the prophet to help him repent. Isaiah replies: “The doom has already been decreed.” Hezekiah tells him: “Son of Amoz, finish your prophecy and go. For I have this tradition from the house of my ancestor (David): Even if the sword is already sharpened and resting on your neck, do not stop praying.”²⁴ There are some counsels of despair that are not to be heeded, even if they come from a prophet at the behest of heaven.
 
 footnotes:
-²⁴ Berakhot
+²⁴ Berakhot 10a.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 47
@@ -6301,12 +6296,10 @@ footnotes:
 
 
 **Elisha ben Abuya and Inauthenticity**
-True or false, Elisha ben Abuya is saying what he wants to believe: that is that he is helpless, that he cannot turn because the gates have been locked against him. This is a classic paradox of wish fulfilment, a self-justifying prophecy.²⁵ 28a. Rabban Gamliel had ruled that no student “whose inside was not as his outside” should enter the Bet HaMidrash. When he was deposed as Nasi, the doors at the Bet HaMidrash were opened, and many hundreds of benches added, “Rabban Gamliel was distressed. He thought, ‘Perhaps, God forbid, I have withheld Torah from Israel.’ He was granted a dream, in which he saw white casks full of ashes (i.e. the new disciples were not, in fact, worthy of admission). But it was not so. He was only shown the dream to set his mind at rest.” 
-Some of the sages recognized wish-fulfilment as a major component in dreams. “R. Jonathan said: A person is shown in a dream only what is suggested by his own thoughts” (*Berakhot* 55b). 
-In particular, this interpretation was given to the second Divine communication to Balaam, where he is told he may travel to Balak, having been told at first that he may not. “The Holy One, blessed be He, said to him: Villain, I do not desire the destruction of the wicked. But since you are bent on going to your own destruction, rise up and go.” (*Numbers Rabbah* 20:11). The sages based on this incident the axiom: “Man is led down the path he wishes to pursue” (*Makkot* 10b). If we believe that we cannot change, then we never will. We will be proved correct. *But it was not true*.
+True or false, Elisha ben Abuya is saying what he wants to believe: that is that he is helpless, that he cannot turn because the gates have been locked against him. This is a classic paradox of wish fulfilment, a self-justifying prophecy.²⁵ If we believe that we cannot change, then we never will. We will be proved correct. *But it was not true*.
 
 footnotes:
-²⁵ Another touching example of heavenly vision as wish-fulfilment is given in Berakhot
+²⁵ Another touching example of heavenly vision as wish-fulfilment is given in Berakhot 28a. Rabban Gamliel had ruled that no student “whose inside was not as his outside” should enter the Bet HaMidrash. When he was deposed as Nasi, the doors at the Bet HaMidrash were opened, and many hundreds of benches added, “Rabban Gamliel was distressed. He thought, ‘Perhaps, God forbid, I have withheld Torah from Israel.’ He was granted a dream, in which he saw white casks full of ashes (i.e. the new disciples were not, in fact, worthy of admission). But it was not so. He was only shown the dream to set his mind at rest.” Some of the sages recognized wish-fulfilment as a major component in dreams. “R. Jonathan said: A person is shown in a dream only what is suggested by his own thoughts” (Berakhot 55b). In particular, this interpretation was given to the second Divine communication to Balaam, where he is told he may travel to Balak, having been told at first that he may not. “The Holy One, blessed be He, said to him: Villain, I do not desire the destruction of the wicked. But since you are bent on going to your own destruction, rise up and go.” (Numbers Rabbah 20:11). The sages based on this incident the axiom: “Man is led down the path he wishes to pursue” (Makkot 10b).
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 48
@@ -6314,10 +6307,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/48](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/48)
 
 
-What gives the story its mythic power is that there is something of Elisha ben Abuya in all of us. We acknowledge that, in some abstract sense, people can change. The last decade and a half has given us ample examples, in what has already come to be known as the *Teshuvah* Generation. Yeshivot in Israel – Or Sameach, Esh HaTorah, Har Zion – are full of individuals who have made more radical changes in lifestyle than any in recent Jewish history. Behind the beards are people who, not long before, were drop-outs, shut-outs or left-outs.²⁶, University of Chicago Press, 1983. But that, for us, always turns out to be someone else: I am not like that. I cannot change. This is the Elisha ben Abuya complex: the voice which says that the gates are open, but not for us.
+What gives the story its mythic power is that there is something of Elisha ben Abuya in all of us. We acknowledge that, in some abstract sense, people can change. The last decade and a half has given us ample examples, in what has already come to be known as the *Teshuvah* Generation. Yeshivot in Israel – Or Sameach, Esh HaTorah, Har Zion – are full of individuals who have made more radical changes in lifestyle than any in recent Jewish history. Behind the beards are people who, not long before, were drop-outs, shut-outs or left-outs.²⁶ But that, for us, always turns out to be someone else: I am not like that. I cannot change. This is the Elisha ben Abuya complex: the voice which says that the gates are open, but not for us.
 
 footnotes:
-²⁶ For a detached account of the phenomenon, see Janet Aviad, Return to Judaism: Religious Renewal in Israel
+²⁶ For a detached account of the phenomenon, see Janet Aviad, Return to Judaism: Religious Renewal in Israel, University of Chicago Press, 1983.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 49
@@ -6333,12 +6326,11 @@ I remember my first private audience with R. Menahem Mendel Schneersohn, the Reb
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/50](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/50)
 
 
-It was a moment of penetrating truth: I was never again able to make that excuse to myself and believe it. The excuse is overwhelmingly tempting. We all make it on Kol Nidrei night. It is written into the liturgy, in the prayer *Kein anachnu beyadakha*: “Like clay in the hand of the potter, like stone in the hand of the mason, so are we in Your hand.”²⁷ 39. The prayer is built on the phrase in Jeremiah 18:6. See also Isaiah 29:16, 45:9, 64:7; Job 10:1–9. The theme of the prayer is simple. The wrong we do is forgivable, because the *yetzer* (the inclination which prompts us to wrong) has been planted in us by God Himself and we should therefore be excused for the havoc it plays with our lives. “Remember the covenant; do not look upon the *yetzer*,” we pray. But this is a speech from counsel for the defence. It is the kind of thing we may say to God; not the kind of thing we can say to ourselves.²⁸ 25a). The verse in Jeremiah does not therefore refer to actuality, but to possibility. Compare Maimonides, *Guide* 111, 32: “I do not say this because I believe that it is difficult for God to change the nature of every individual person. On the contrary, it is possible, and it is in His power, according to the principles taught in Scripture. But it has never been His will to do it, and it never will be.” 
-The use of the idea, in seeking forgiveness, that we are “clay in the potter’s hand” belongs to the general logic of *melammed zechut,* or of finding a *pitchon peh*. See *Berakhot* 32a, *Sukkah,* 52b, where Jeremiah’s verse is counted among the three texts without which Israel would have been left defenceless.
+It was a moment of penetrating truth: I was never again able to make that excuse to myself and believe it. The excuse is overwhelmingly tempting. We all make it on Kol Nidrei night. It is written into the liturgy, in the prayer *Kein anachnu beyadakha*: “Like clay in the hand of the potter, like stone in the hand of the mason, so are we in Your hand.”²⁷ The theme of the prayer is simple. The wrong we do is forgivable, because the *yetzer* (the inclination which prompts us to wrong) has been planted in us by God Himself and we should therefore be excused for the havoc it plays with our lives. “Remember the covenant; do not look upon the *yetzer*,” we pray. But this is a speech from counsel for the defence. It is the kind of thing we may say to God; not the kind of thing we can say to ourselves.²⁸
 
 footnotes:
-²⁷ Routledge Machzor,
-²⁸ Note how Rashi treats the idea: “The fear of heaven is entrusted to man that he should be the one to prepare his heart for it, even though it lies within God’s power to direct our hearts to Him, as is written, ‘Behold, as the clay is in the potter’s hand, so are you in My hand, O house of Israel’” (Rashi to Megillah
+²⁷ Routledge Machzor, 39. The prayer is built on the phrase in Jeremiah 18:6. See also Isaiah 29:16, 45:9, 64:7; Job 10:1–9.
+²⁸ Note how Rashi treats the idea: “The fear of heaven is entrusted to man that he should be the one to prepare his heart for it, even though it lies within God’s power to direct our hearts to Him, as is written, ‘Behold, as the clay is in the potter’s hand, so are you in My hand, O house of Israel’” (Rashi to Megillah 25a). The verse in Jeremiah does not therefore refer to actuality, but to possibility. Compare Maimonides, Guide 111, 32: “I do not say this because I believe that it is difficult for God to change the nature of every individual person. On the contrary, it is possible, and it is in His power, according to the principles taught in Scripture. But it has never been His will to do it, and it never will be.” The use of the idea, in seeking forgiveness, that we are “clay in the potter’s hand” belongs to the general logic of melammed zechut, or of finding a pitchon peh. See Berakhot 32a, Sukkah, 52b, where Jeremiah’s verse is counted among the three texts without which Israel would have been left defenceless.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 51
@@ -6346,10 +6338,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/51](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/51)
 
 
-The power to turn back is never taken away from us. In our own defence we may say prayers that suggest otherwise. Like Elisha ben Abuya we may even enlist a voice from heaven to support our claim that for us the way is closed. But it never is. These are barriers of the mind; barriers that Maimonides was relentless in tearing down. “Since we have freewill, and whatever wrong we do, we do of our own accord, it is fitting that we turn in *teshuvah*…since we have the power *now* to do so.”²⁹ 5:2.
+The power to turn back is never taken away from us. In our own defence we may say prayers that suggest otherwise. Like Elisha ben Abuya we may even enlist a voice from heaven to support our claim that for us the way is closed. But it never is. These are barriers of the mind; barriers that Maimonides was relentless in tearing down. “Since we have freewill, and whatever wrong we do, we do of our own accord, it is fitting that we turn in *teshuvah*…since we have the power *now* to do so.”²⁹
 
 footnotes:
-²⁹ M.T. Teshuvah
+²⁹ M.T. Teshuvah 5:2.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 52
@@ -6453,10 +6445,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/62](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/62)
 
 
-What conceivable logic, what *justice*, could attach to this law? The child envisaged by the Torah is “a glutton and a drunkard.” Clearly he has few saving graces. But is this sufficient to warrant the ultimate rejection of the death sentence? R. Jose ha-Gelili thought it was. “Did the Torah decree that the rebellious son be brought before the Bet Din and stoned merely because he ate a *tartemar* of meat and drank a *log* of Italian wine? Rather, *the Torah foresaw his ultimate destiny*. For in the end, after dissipating his father’s wealth, he would still seek to satisfy his accustomed wants, but being unable to do so, he would go forth to the crossroads and rob. Therefore the Torah said: Let him die while yet innocent and let him not die guilty.”³⁴ 72a. See M. *Sanhedrin* 8:5.
+What conceivable logic, what *justice*, could attach to this law? The child envisaged by the Torah is “a glutton and a drunkard.” Clearly he has few saving graces. But is this sufficient to warrant the ultimate rejection of the death sentence? R. Jose ha-Gelili thought it was. “Did the Torah decree that the rebellious son be brought before the Bet Din and stoned merely because he ate a *tartemar* of meat and drank a *log* of Italian wine? Rather, *the Torah foresaw his ultimate destiny*. For in the end, after dissipating his father’s wealth, he would still seek to satisfy his accustomed wants, but being unable to do so, he would go forth to the crossroads and rob. Therefore the Torah said: Let him die while yet innocent and let him not die guilty.”³⁴
 
 footnotes:
-³⁴ Sanhedrin
+³⁴ Sanhedrin 72a. See M. Sanhedrin 8:5.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 63
@@ -6472,10 +6464,10 @@ The wayward and rebellious son is punished not as an *actual* but as a *potentia
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/64](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/64)
 
 
-This is logic of a kind: the logic of pre-emption and deterrence. However, not all of the sages shared this view. R. Shimon bar Yochai firmly declared: There never was and never will be a “wayward and rebellious son.”³⁵ 71a. However, R. Jonathan dissents: There was such a case, “I saw him and sat on his grave.” See also Y.T. *Sanhedrin* 8:1, where any attempt to rationalise the command is rejected.
+This is logic of a kind: the logic of pre-emption and deterrence. However, not all of the sages shared this view. R. Shimon bar Yochai firmly declared: There never was and never will be a “wayward and rebellious son.”³⁵
 
 footnotes:
-³⁵ Sanhedrin
+³⁵ Sanhedrin 71a. However, R. Jonathan dissents: There was such a case, “I saw him and sat on his grave.” See also Y.T. Sanhedrin 8:1, where any attempt to rationalise the command is rejected.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 65
@@ -6507,10 +6499,10 @@ He said to them, “What is he *now*, righteous or wicked?” They said, “Righ
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/68](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/68)
 
 
-He said to them, “I judge man *only as he is at the moment*.”³⁶ 53:14; see *Rosh Hashanah* 16b; Y.T. *Rosh Hashana* 1:3.
+He said to them, “I judge man *only as he is at the moment*.”³⁶
 
 footnotes:
-³⁶ Genesis Rabbah
+³⁶ Genesis Rabbah 53:14; see Rosh Hashanah 16b; Y.T. Rosh Hashana 1:3.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 69
@@ -6534,10 +6526,10 @@ In this exchange, the angels argue the case of R. Jose ha-Gelili: Let the Torah 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/71](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2010%3B%20The%20Word%20%22Now%22%3B%20Reflections%20on%20the%20Psychology%20of%20Teshuvah/r/71)
 
 
-For at the heart of *teshuvah* is the faith in human freewill which makes *no destiny inevitable*. The judge, and even the parent, may see in the delinquent child a potential criminal, and reject him accordingly. But this rejection – along with *all* rejection – discounts human freedom and the perpetual possibility of turning. Neither aggadah nor halakhah allow this rejection to stand: “If a completely wicked man says, ‘Behold you are betrothed to me on condition that I am righteous,’ she is betrothed: he may have contemplated *teshuvah*.”³⁷ 49b: M.T. *Ishut* 8:5.
+For at the heart of *teshuvah* is the faith in human freewill which makes *no destiny inevitable*. The judge, and even the parent, may see in the delinquent child a potential criminal, and reject him accordingly. But this rejection – along with *all* rejection – discounts human freedom and the perpetual possibility of turning. Neither aggadah nor halakhah allow this rejection to stand: “If a completely wicked man says, ‘Behold you are betrothed to me on condition that I am righteous,’ she is betrothed: he may have contemplated *teshuvah*.”³⁷
 
 footnotes:
-³⁷ Kiddushin
+³⁷ Kiddushin 49b: M.T. Ishut 8:5.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 72
@@ -6562,11 +6554,11 @@ If Elisha ben Abuya was haunted by his past, Ishmael was haunted by his future, 
 
 
 **Moments of Freedom**
-“Seek the Lord while He may be found; call on Him while He is near” – Rabbah b. Abbuha said, these are the ten days between Rosh Hashana and Yom Kippur.³⁸ 18a. Did Rabbah mean that there were some days when God was near and others when He was distant? Surely “*Teshuvah* and prayer are *always* good?”³⁹ 2:6.
+“Seek the Lord while He may be found; call on Him while He is near” – Rabbah b. Abbuha said, these are the ten days between Rosh Hashana and Yom Kippur.³⁸ Did Rabbah mean that there were some days when God was near and others when He was distant? Surely “*Teshuvah* and prayer are *always* good?”³⁹
 
 footnotes:
-³⁸ Isaiah 55:6; Rosh Hashana
-³⁹ M.T. Teshuvah
+³⁸ Isaiah 55:6; Rosh Hashana 18a.
+³⁹ M.T. Teshuvah 2:6.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 10; The Word "Now"; Reflections on the Psychology of Teshuvah 75
@@ -6634,10 +6626,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/5](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/5)
 
 
-Our isolation, in contrast, belongs to our times, a time when, it would seem, even the hiddenness is hidden. A story about the Baal Shem Tov explains the nature of double concealment. It is said that one day on a journey he met a child who was crying, and when he asked him why, the child said: I was playing with my friends, and I was to hide. But I have hidden myself so well that they cannot find me. This, it is said in the name of the Baal Shem Tov, is God’s situation. To hide one’s face is to seek to be found; but when one is so hidden that even the fact that one exists in hiding, is hidden,⁵) My face.” The repetition of the verb is taken to refer to a double concealment, that is, when the hiddenness itself is hidden. See *Toledot Yaakov Yosef*, *parshat Bereshit*. then the separation is of a tragic order.
+Our isolation, in contrast, belongs to our times, a time when, it would seem, even the hiddenness is hidden. A story about the Baal Shem Tov explains the nature of double concealment. It is said that one day on a journey he met a child who was crying, and when he asked him why, the child said: I was playing with my friends, and I was to hide. But I have hidden myself so well that they cannot find me. This, it is said in the name of the Baal Shem Tov, is God’s situation. To hide one’s face is to seek to be found; but when one is so hidden that even the fact that one exists in hiding, is hidden,⁵ then the separation is of a tragic order.
 
 footnotes:
-⁵ The Baal Shem Tov’s remark is based on the verse (Deuteronomy 31:18) “And I will surely hide (haster astir
+⁵ The Baal Shem Tov’s remark is based on the verse (Deuteronomy 31:18) “And I will surely hide (haster astir) My face.” The repetition of the verb is taken to refer to a double concealment, that is, when the hiddenness itself is hidden. See Toledot Yaakov Yosef, parshat Bereshit.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 11; Alienation and Faith 6
@@ -6645,10 +6637,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/6](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/6)
 
 
-Together with a separation of man from God and the world goes an estrangement of man from himself. If, as Buber says, “All real living is meeting,”⁶ (translated by R. Gregor Smith), 2nd ed., 11. then the absence of real meeting means the absence of life, in its wholeness and integrity. Identity is given in relation; a man whose meetings are distant encounters does not even possess himself.
+Together with a separation of man from God and the world goes an estrangement of man from himself. If, as Buber says, “All real living is meeting,”⁶ then the absence of real meeting means the absence of life, in its wholeness and integrity. Identity is given in relation; a man whose meetings are distant encounters does not even possess himself.
 
 footnotes:
-⁶ Martin Buber, I and Thou
+⁶ Martin Buber, I and Thou (translated by R. Gregor Smith), 2nd ed., 11.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 11; Alienation and Faith 7
@@ -6688,10 +6680,10 @@ II
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/11](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/11)
 
 
-Rabbi J. B. Soloveitchik, in his justly famous article, “The Lonely Man of Faith,”⁷, 1965. belongs in effect if not in intention to the stance of empathetic relevance. For the Jew, as he conceives him, is (in the paradox of sacrifice) doomed to and at the same time blessed by an existence which is divided, alienated and lonely. This is not to say that for him, Jewish experience is a paradigm of the modern consciousness in its mood of existential despair. In at least three ways the experience he depicts differs from the secular condition:
+Rabbi J. B. Soloveitchik, in his justly famous article, “The Lonely Man of Faith,”⁷ belongs in effect if not in intention to the stance of empathetic relevance. For the Jew, as he conceives him, is (in the paradox of sacrifice) doomed to and at the same time blessed by an existence which is divided, alienated and lonely. This is not to say that for him, Jewish experience is a paradigm of the modern consciousness in its mood of existential despair. In at least three ways the experience he depicts differs from the secular condition:
 
 footnotes:
-⁷ In Tradition
+⁷ In Tradition, 1965.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 11; Alienation and Faith 12
@@ -6771,10 +6763,10 @@ This typology, reminiscent in many ways of Hegel’s Master/Slave dichotomy, def
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/21](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/21)
 
 
-What makes one suppose that there *is* such a transcendence, accessible as the *natural* consequence of a righteous life, is the constant reiteration of just this claim, particularly in the Psalms. If we take as an example Psalm 1, it is immediately striking that R. Soloveitchik’s picture of the restless, wandering, unquiet soul is exactly that of the *unrighteous* man of the Psalm, who is “like the chaff which is blown by the wind” – one is tempted to continue in T. S. Eliot’s extension of the metaphor: “driven this way and that, and finding no place of lodgement and germination.”⁸, VII. The righteous, in contrast, flourish in two dimensions. They are *rooted*, “like a tree planted by streams of water”; and they are possessed of *progress*, for “the Lord regards the way of the righteous” while the movement of the wicked is stultified (graphically conveyed by the order of verbs in v.l. from “walking” to “standing” to “sitting”). Rootedness and progress stand as opposites to alienation on the one hand and nihilism and anomie on the other. These dimensions can be correlated with R. Soloveitchik’s typology, for the tree is the image of covenantal man, flourishing in passive receptivity to the source of its life, the “streams of water” being a familiar image for Torah; while progress, “the way,” is the symbol of independent and mobile activity.
+What makes one suppose that there *is* such a transcendence, accessible as the *natural* consequence of a righteous life, is the constant reiteration of just this claim, particularly in the Psalms. If we take as an example Psalm 1, it is immediately striking that R. Soloveitchik’s picture of the restless, wandering, unquiet soul is exactly that of the *unrighteous* man of the Psalm, who is “like the chaff which is blown by the wind” – one is tempted to continue in T. S. Eliot’s extension of the metaphor: “driven this way and that, and finding no place of lodgement and germination.”⁸ The righteous, in contrast, flourish in two dimensions. They are *rooted*, “like a tree planted by streams of water”; and they are possessed of *progress*, for “the Lord regards the way of the righteous” while the movement of the wicked is stultified (graphically conveyed by the order of verbs in v.l. from “walking” to “standing” to “sitting”). Rootedness and progress stand as opposites to alienation on the one hand and nihilism and anomie on the other. These dimensions can be correlated with R. Soloveitchik’s typology, for the tree is the image of covenantal man, flourishing in passive receptivity to the source of its life, the “streams of water” being a familiar image for Torah; while progress, “the way,” is the symbol of independent and mobile activity.
 
 footnotes:
-⁸ T.S. Eliot, Choruses from The Rock
+⁸ T.S. Eliot, Choruses from The Rock, VII.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 11; Alienation and Faith 22
@@ -6830,10 +6822,10 @@ In Psalm 8 the paradox of the two aspects is stated explicitly: “What is man t
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/28](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/28)
 
 
-In the light of this, when we turn to the accounts of Adam’s creation in Genesis I and II, the natural reading (and that taken by Rashi, for example) is to regard the second as a qualification or explication of the first, rather than to see them as essentially opposed. Cassutto⁹, 91. explains it in this way: “As for the repetition of the story of man’s creation, it should be noted that such repetitions are not at all incongruous to the Semitic way of thinking. When the Torah described man’s creation (twice) the one in brief general outline as an account of the making of one of the *creatures* of the material world and the second at length and in detail, as the story of the creation of the *central being* of the moral world, it had no reason to refrain from duplicating the theme, since such a repetition was consonant with the stylistic principle of presenting first a general statement and thereafter the detailed elaboration.…” This is itself an echo of Rashi’s explanation: “Should you say that the Torah has already stated (in Genesis 1:27) ‘And He created the man…’ etc., then (I say that) I have seen the *baraita* of Rabbi Eliezer…dealing with the thirty-two interpretative rules by which the Torah can be interpreted, and the following is one of them: when a general statement (of an action) is followed by a detailed account (of it) the latter is a particularization of the former.… He who hears (the second account) might think that it is a different account entirely, whereas it is nothing but the details of the former general statement.”¹⁰
+In the light of this, when we turn to the accounts of Adam’s creation in Genesis I and II, the natural reading (and that taken by Rashi, for example) is to regard the second as a qualification or explication of the first, rather than to see them as essentially opposed. Cassutto⁹ explains it in this way: “As for the repetition of the story of man’s creation, it should be noted that such repetitions are not at all incongruous to the Semitic way of thinking. When the Torah described man’s creation (twice) the one in brief general outline as an account of the making of one of the *creatures* of the material world and the second at length and in detail, as the story of the creation of the *central being* of the moral world, it had no reason to refrain from duplicating the theme, since such a repetition was consonant with the stylistic principle of presenting first a general statement and thereafter the detailed elaboration.…” This is itself an echo of Rashi’s explanation: “Should you say that the Torah has already stated (in Genesis 1:27) ‘And He created the man…’ etc., then (I say that) I have seen the *baraita* of Rabbi Eliezer…dealing with the thirty-two interpretative rules by which the Torah can be interpreted, and the following is one of them: when a general statement (of an action) is followed by a detailed account (of it) the latter is a particularization of the former.… He who hears (the second account) might think that it is a different account entirely, whereas it is nothing but the details of the former general statement.”¹⁰
 
 footnotes:
-⁹ U. Cassutto, From Adam to Noah
+⁹ U. Cassutto, From Adam to Noah, 91.
 ¹⁰ Rashi to Genesis 2:8.
 
 
@@ -6850,11 +6842,11 @@ This account still leaves unanswered the question, how are we to resolve the app
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/30](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/30)
 
 
-The contrast between the Tetragrammaton and E-lohim as names of God is usually seen in the context of metaphysical categories – ­transcendence as against immanence, mercy as against justice – but even at the level of grammar we can see, as Cassutto¹¹, ch. 2. points out, an immediate difference. The Tetragrammaton is a proper name, denoting an individual –
+The contrast between the Tetragrammaton and E-lohim as names of God is usually seen in the context of metaphysical categories – ­transcendence as against immanence, mercy as against justice – but even at the level of grammar we can see, as Cassutto¹¹ points out, an immediate difference. The Tetragrammaton is a proper name, denoting an individual –
  the God of Israel; while E-lohim, as its plural form suggests, is the name of a class, the totality of all gods. As a consequence it is used to refer even to heathen deities (“You shall have no other E-lohim besides me”),¹² and can be extended to mean “judges” or “angels.” The appearance of synonymy between the two is explicable in terms of the fact that in Jewish belief the class of gods has only one member, so that E-lohim often appears to be a proper name. Cassutto’s conclusion is that wherever E-lohim is used, the context is one where what is spoken of is in some sense *universal* (for example, the Wisdom literature), whereas the use of the Tetragrammaton indicates that a *particular* relation between God and Israel is being presupposed (as in the halakhic passages).
 
 footnotes:
-¹¹ U. Cassutto, The Documentary Hypothesis
+¹¹ U. Cassutto, The Documentary Hypothesis, ch. 2.
 ¹² Exodus 20 v. 3: Deuteronomy 5, v. 7.
 
 
@@ -6871,10 +6863,10 @@ Having made this distinction, we can use it to understand the different perspect
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/32](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/32)
 
 
-The first version tells us that man was created “in the image of God,” and Rashi interprets this to mean, “in understanding and intellectual power.” This is *homo sapiens*, man *qua* rational being. And this is his distinguishing feature as a *biological* phenomenon, that which divides man “sharply and importantly from all other known species.”¹³, 5. The whole book is an attempt to characterize the difference in kind between man and the animals without recourse to metaphysical theorizing; simply in terms of the possession of a language with certain logical properties. But in the second passage we are told that man was formed “of the dust of the earth” and that there was “breathed into his nostrils the breath of life; and man became a living soul,” on which Rashi comments, “He made him of both lower (material) and higher (spiritual) elements, a body from the lower and a soul from the higher.” Man as an embodied soul is specifically a religious conception, one which cannot be explicated in naturalistic terms. And so this perspective could not be admitted into the earlier account, speaking, as it does, to all “the nations of the world.” “In the image of God” – this is a *state*; “He breathed into his nostrils” – this is a relation. The state is independent of the religious life; the relation is its very essence.
+The first version tells us that man was created “in the image of God,” and Rashi interprets this to mean, “in understanding and intellectual power.” This is *homo sapiens*, man *qua* rational being. And this is his distinguishing feature as a *biological* phenomenon, that which divides man “sharply and importantly from all other known species.”¹³ But in the second passage we are told that man was formed “of the dust of the earth” and that there was “breathed into his nostrils the breath of life; and man became a living soul,” on which Rashi comments, “He made him of both lower (material) and higher (spiritual) elements, a body from the lower and a soul from the higher.” Man as an embodied soul is specifically a religious conception, one which cannot be explicated in naturalistic terms. And so this perspective could not be admitted into the earlier account, speaking, as it does, to all “the nations of the world.” “In the image of God” – this is a *state*; “He breathed into his nostrils” – this is a relation. The state is independent of the religious life; the relation is its very essence.
 
 footnotes:
-¹³ Jonathan Bennett, Rationality
+¹³ Jonathan Bennett, Rationality, 5. The whole book is an attempt to characterize the difference in kind between man and the animals without recourse to metaphysical theorizing; simply in terms of the possession of a language with certain logical properties.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 11; Alienation and Faith 33
@@ -6993,10 +6985,10 @@ These may be related but they occupy different dimensions. Identity, concern and
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/46](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/46)
 
 
-1. is certainly a pseudo-conflict: the secular and the holy are not objectively distinct realms. There is nothing (in the domain of the ­halakhically permitted) that cannot be redeemed or made holy by a sanctifying use. This is a familiar theme. Less familiar is the *ex post facto* sanctification of the forbidden when in an act of “repentance from great love” the intentional sins of the penitent are added to his merit.¹⁷ 86b. See on this for example the present Lubavitcher Rebbe, *Shlita*, *Likutei Sichot* (5730) on *parshat Vayikra*, for a remarkable account of the unifying power of the *Baal Teshuvah*. Even if we discount this, for it cannot be directly intended (which would amount to the Sabbatian heresy of redemption through sin), the realm of the forbidden is not the proper territory of the Jew and so does not constitute a distinct area of his involvement.
+1. is certainly a pseudo-conflict: the secular and the holy are not objectively distinct realms. There is nothing (in the domain of the ­halakhically permitted) that cannot be redeemed or made holy by a sanctifying use. This is a familiar theme. Less familiar is the *ex post facto* sanctification of the forbidden when in an act of “repentance from great love” the intentional sins of the penitent are added to his merit.¹⁷ Even if we discount this, for it cannot be directly intended (which would amount to the Sabbatian heresy of redemption through sin), the realm of the forbidden is not the proper territory of the Jew and so does not constitute a distinct area of his involvement.
 
 footnotes:
-¹⁷ Yoma
+¹⁷ Yoma 86b. See on this for example the present Lubavitcher Rebbe, Shlita, Likutei Sichot (5730) on parshat Vayikra, for a remarkable account of the unifying power of the Baal Teshuvah.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 11; Alienation and Faith 47
@@ -7012,11 +7004,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/48](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/48)
 
 
-3. is a spurious opposition. What is to be a man *as such*? A man’s identity is given in relation and in the context of some community. Each community has its own culture and vocabulary which gives it its distinctive way of allowing its members to see themselves as men. The idea of universal moral truths, not in the sense of those believed by an individual to *apply to* all men, but in the sense of truths *believed by* all men, is a fiction. There are no cross-cultural moral constants, and the search for them has been criticized in much contemporary work in anthropology and philosophy¹⁸. (Chomsky and Levi-Strauss notwithstanding). The man of faith *qua* Jew *is* a moral man as such, and no more could intelligibly be demanded of him without this being a tacit insistence on his cultural assimilation. Indeed the *cultural* tensions of the American- or Anglo-Jew are contingencies not merely of their spatio-temporal location but of the particular socio-political attitude prevailing within the non-Jewish society as to the proper cultural stance of its minorities. As a tension, it may be real, but it is not part of the essential God-given directive to the Jew. This is not to argue for separatism, for there are ways of entering into a secular society’s common concerns without compromising one’s religious integrity, and these have been outlined by R. Soloveitchik in his statement on Interfaith Relationships.¹⁹, Feb. 1966. Reprinted in *A Treasury of Tradition*, 78.
+3. is a spurious opposition. What is to be a man *as such*? A man’s identity is given in relation and in the context of some community. Each community has its own culture and vocabulary which gives it its distinctive way of allowing its members to see themselves as men. The idea of universal moral truths, not in the sense of those believed by an individual to *apply to* all men, but in the sense of truths *believed by* all men, is a fiction. There are no cross-cultural moral constants, and the search for them has been criticized in much contemporary work in anthropology and philosophy¹⁸ (Chomsky and Levi-Strauss notwithstanding). The man of faith *qua* Jew *is* a moral man as such, and no more could intelligibly be demanded of him without this being a tacit insistence on his cultural assimilation. Indeed the *cultural* tensions of the American- or Anglo-Jew are contingencies not merely of their spatio-temporal location but of the particular socio-political attitude prevailing within the non-Jewish society as to the proper cultural stance of its minorities. As a tension, it may be real, but it is not part of the essential God-given directive to the Jew. This is not to argue for separatism, for there are ways of entering into a secular society’s common concerns without compromising one’s religious integrity, and these have been outlined by R. Soloveitchik in his statement on Interfaith Relationships.¹⁹
 
 footnotes:
-¹⁸ See, as a notable example, Peter Winch, The Idea of a Social Science
-¹⁹ Rabbinical Council Record
+¹⁸ See, as a notable example, Peter Winch, The Idea of a Social Science.
+¹⁹ Rabbinical Council Record, Feb. 1966. Reprinted in A Treasury of Tradition, 78.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 11; Alienation and Faith 49
@@ -7040,10 +7032,10 @@ We must remember here that what is at stake is not a clash of *empirical claims*
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/51](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/51)
 
 
-This, I think, rests on a confusion. Karl Popper²⁰. has distinguished between what he calls the *essentialist* and the *instrumentalist* views of scientific truth. For the essentialist, scientific laws state simple truths about the world, so that in his view Einstein and Newton are strictly incompatible. Whereas the instrumentalist sees them not as truths at all, in the ordinary sense of the word, but rather as *tools for prediction*; so that Einstein’s invention of an instrument which has more extensive predictive application does not *falsify* but instead *restricts the relative usefulness* of Newton’s laws. Popper gives a number of reasons for preferring to work under the instrumentalist conception. And if we as Jews adopt it, it becomes clear that the use of scientific hypothesis does not represent the adoption of any alternative world view, any more than does the use of any other instrument, say, the picking up of a hammer to fix a *mezuzah*. Majestic man is simply covenantal man at work, in perfecting the tools by which he is to gain control over the natural world for the sake of enlarging the range of his halakhic activities, supporting a growing population, removing poverty and disease, and preserving the environment. Only under an essentialist construction of the scientist’s search for the truth could we maintain the semblance of an incompatibility between the task of creation and the work of redemption.
+This, I think, rests on a confusion. Karl Popper²⁰ has distinguished between what he calls the *essentialist* and the *instrumentalist* views of scientific truth. For the essentialist, scientific laws state simple truths about the world, so that in his view Einstein and Newton are strictly incompatible. Whereas the instrumentalist sees them not as truths at all, in the ordinary sense of the word, but rather as *tools for prediction*; so that Einstein’s invention of an instrument which has more extensive predictive application does not *falsify* but instead *restricts the relative usefulness* of Newton’s laws. Popper gives a number of reasons for preferring to work under the instrumentalist conception. And if we as Jews adopt it, it becomes clear that the use of scientific hypothesis does not represent the adoption of any alternative world view, any more than does the use of any other instrument, say, the picking up of a hammer to fix a *mezuzah*. Majestic man is simply covenantal man at work, in perfecting the tools by which he is to gain control over the natural world for the sake of enlarging the range of his halakhic activities, supporting a growing population, removing poverty and disease, and preserving the environment. Only under an essentialist construction of the scientist’s search for the truth could we maintain the semblance of an incompatibility between the task of creation and the work of redemption.
 
 footnotes:
-²⁰ In Conjectures and Refutations
+²⁰ In Conjectures and Refutations.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 11; Alienation and Faith 52
@@ -7147,11 +7139,11 @@ This is the typology which relates the “life of the body” to loneliness and 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/64](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/64)
 
 
-In this way we can understand that strange verse: “And the Lord God said, it is not good for man to be alone. I will make him a helpmeet opposite him (*ezer ke-negdo*).”²¹ Rabbi Soloveitchik²² 1964 (Vol. 6, no. 2). sees in this the permanent paradoxical condition of human relationship; friendship (*ezer*) and otherness (*ke-negdo*) are inseparable. But Rashi has another reading. “If he is worthy, she shall be a help (*ezer*) to him; if he is unworthy, she shall be opposed to him (*ke-negdo*) to fight him.” The man who lives his life in the Torah finds union; he who separates himself from it, separates himself from other men, even those closest to him. Loneliness is the condition of sin.
+In this way we can understand that strange verse: “And the Lord God said, it is not good for man to be alone. I will make him a helpmeet opposite him (*ezer ke-negdo*).”²¹ Rabbi Soloveitchik²² sees in this the permanent paradoxical condition of human relationship; friendship (*ezer*) and otherness (*ke-negdo*) are inseparable. But Rashi has another reading. “If he is worthy, she shall be a help (*ezer*) to him; if he is unworthy, she shall be opposed to him (*ke-negdo*) to fight him.” The man who lives his life in the Torah finds union; he who separates himself from it, separates himself from other men, even those closest to him. Loneliness is the condition of sin.
 
 footnotes:
 ²¹ Genesis 2:18.
-²² See “Confrontation,” Tradition
+²² See “Confrontation,” Tradition 1964 (Vol. 6, no. 2).
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 11; Alienation and Faith 65
@@ -7187,10 +7179,10 @@ Alienation, then, has its place in the inner life of the Jew: as the corollary o
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/68](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/68)
 
 
-(3) Might we nonetheless be mistaken in thinking that *Ahavat Yisrael* and its corresponding community of faith, constituted the central relational mode of the Jew? If we are, then how are we to account for Hillel’s dictum, “This is the whole Torah, the rest is commentary.” The answer lies deeper than in the idea that the love of the faith community is triadic, that Jew is bound to Jew in the identity of their relation to God, so that only in the context of a whole life of Torah and *mitzvot* does *Ahavat Yisrael* appear. It belongs instead to the explication of the opaque remark of the Zohar: “Israel, the Torah and God are all one.”²⁵ I 24a; II 60a; III 93a. This is not an ethical but an ontological statement, meaning that our very concept of separate existences lies at the level of religious estrangement; and that through a life not merely lived but *seen* through Torah, God’s immanent presence, His will (as embodied in the Torah) and the collectivity of Jewish souls are a real (in the Platonic sense) unity. The very idea of *relation* implies that there are two or more distinct things related. What the Zohar is suggesting is that the way of experience in Judaism demands a profound revision in our ontological categories; a move similar in kind though opposite in intention to Spinoza’s radicalism about “substance.” To put it more mildly, as we have shown, *Ahavat Yisrael* contains its own specific notion of personal identity; this can be acquired only in the life of Torah; so that the life of Torah and the precondition of the faith community are identical. Hillel’s dictum is therefore precisely correct; and his existence in the community of faith is the *whole* life of the Jew.
+(3) Might we nonetheless be mistaken in thinking that *Ahavat Yisrael* and its corresponding community of faith, constituted the central relational mode of the Jew? If we are, then how are we to account for Hillel’s dictum, “This is the whole Torah, the rest is commentary.” The answer lies deeper than in the idea that the love of the faith community is triadic, that Jew is bound to Jew in the identity of their relation to God, so that only in the context of a whole life of Torah and *mitzvot* does *Ahavat Yisrael* appear. It belongs instead to the explication of the opaque remark of the Zohar: “Israel, the Torah and God are all one.”²⁵ This is not an ethical but an ontological statement, meaning that our very concept of separate existences lies at the level of religious estrangement; and that through a life not merely lived but *seen* through Torah, God’s immanent presence, His will (as embodied in the Torah) and the collectivity of Jewish souls are a real (in the Platonic sense) unity. The very idea of *relation* implies that there are two or more distinct things related. What the Zohar is suggesting is that the way of experience in Judaism demands a profound revision in our ontological categories; a move similar in kind though opposite in intention to Spinoza’s radicalism about “substance.” To put it more mildly, as we have shown, *Ahavat Yisrael* contains its own specific notion of personal identity; this can be acquired only in the life of Torah; so that the life of Torah and the precondition of the faith community are identical. Hillel’s dictum is therefore precisely correct; and his existence in the community of faith is the *whole* life of the Jew.
 
 footnotes:
-²⁵ Zohar Chadash
+²⁵ Zohar Chadash I 24a; II 60a; III 93a.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 11; Alienation and Faith 69
@@ -7262,10 +7254,10 @@ Ibn Ezra comments, “To cleave to Him: at the end, for it is a great mystery,�
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/77](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/77)
 
 
-But for whom is it possible? Here again the ways divide. One path is taken by Maimonides.²⁶ III, ch. 51. By philosophy and meditation a man may reach the rank of prophecy, and this is the highest natural perfection. But it is still the realm of the divided self. “When you have succeeded in properly performing these acts of Divine service, and you have your thought during their performance entirely abstracted from worldly affairs, then take care that your thoughts be not disturbed by thinking of your wants or of superfluous things. In short, think of worldly matters when you eat, drink, bathe, talk with your wife, and little children, or when you converse with other people.” *Devekut*, cleaving, is an act of seclusion and prayer is its sanctuary. Emerging into the mundane, one relinquishes that union. Only at the highest level of prophecy, where Moses and the Patriarchs stand, does this partition dissolve. “When we therefore find them (these few exalted men) also engaged in ruling others, in increasing their property, and endeavouring to obtain possession of wealth and honour, we see in this fact a proof that when they were occupied in these things, only their bodily limbs were at work, whilst their heart and mind never moved away from the name of God.” This is a level not to be attained through training. It is a specific act of grace. It cannot be the aim of any spiritual journey: it must always be unexpected.
+But for whom is it possible? Here again the ways divide. One path is taken by Maimonides.²⁶ By philosophy and meditation a man may reach the rank of prophecy, and this is the highest natural perfection. But it is still the realm of the divided self. “When you have succeeded in properly performing these acts of Divine service, and you have your thought during their performance entirely abstracted from worldly affairs, then take care that your thoughts be not disturbed by thinking of your wants or of superfluous things. In short, think of worldly matters when you eat, drink, bathe, talk with your wife, and little children, or when you converse with other people.” *Devekut*, cleaving, is an act of seclusion and prayer is its sanctuary. Emerging into the mundane, one relinquishes that union. Only at the highest level of prophecy, where Moses and the Patriarchs stand, does this partition dissolve. “When we therefore find them (these few exalted men) also engaged in ruling others, in increasing their property, and endeavouring to obtain possession of wealth and honour, we see in this fact a proof that when they were occupied in these things, only their bodily limbs were at work, whilst their heart and mind never moved away from the name of God.” This is a level not to be attained through training. It is a specific act of grace. It cannot be the aim of any spiritual journey: it must always be unexpected.
 
 footnotes:
-²⁶ Guide for the Perplexed
+²⁶ Guide for the Perplexed III, ch. 51.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 11; Alienation and Faith 78
@@ -7281,10 +7273,10 @@ Strangely enough, we find Maimonides’ ideas mirrored in the Kabbalistic tradit
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/79](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/TOPICS,_Chapter%2011%3B%20Alienation%20and%20Faith/r/79)
 
 
-It is only in Chassidism²⁷, or Communion with God” in Gershom Scholem, *The Messianic Idea in Judaism*. that we find, as it were, a democratization of Maimonides. Cleaving to God in all His ways is removed from Ibn Ezra’s category of “mystery” where it had lain even in the Kabbalah. Once the implication of the unity of God is perceived – that nothing exists except in Him – then one can preserve the state of communion and the not-self even when immersed in the world, for by carrying out the Divine imperative one not only realizes but also enters into the reality of God’s will. To be sure, there is a distinction to be preserved between normality and grace (Maimonides’ lower and higher prophecy), but this is to be conceived, as we have already explained, in terms of the *Devekut* which needs arousal and that which is immediate and ever-present. The normal man of faith still preserves the distinction between *le-ovdah* (practical action) and *le-shamrah* (rededicative withdrawal and arousal) but this is not the opposition of Majesty and Redemptiveness; but the realized and preparatory stages of Redemptiveness itself.
+It is only in Chassidism²⁷ that we find, as it were, a democratization of Maimonides. Cleaving to God in all His ways is removed from Ibn Ezra’s category of “mystery” where it had lain even in the Kabbalah. Once the implication of the unity of God is perceived – that nothing exists except in Him – then one can preserve the state of communion and the not-self even when immersed in the world, for by carrying out the Divine imperative one not only realizes but also enters into the reality of God’s will. To be sure, there is a distinction to be preserved between normality and grace (Maimonides’ lower and higher prophecy), but this is to be conceived, as we have already explained, in terms of the *Devekut* which needs arousal and that which is immediate and ever-present. The normal man of faith still preserves the distinction between *le-ovdah* (practical action) and *le-shamrah* (rededicative withdrawal and arousal) but this is not the opposition of Majesty and Redemptiveness; but the realized and preparatory stages of Redemptiveness itself.
 
 footnotes:
-²⁷ See, for a study of this transformation, “Devekut
+²⁷ See, for a study of this transformation, “Devekut, or Communion with God” in Gershom Scholem, The Messianic Idea in Judaism.
 
 
 ###### Tradition in an Untraditional Age, TOPICS, Chapter 11; Alienation and Faith 80
@@ -7354,10 +7346,10 @@ In a brief article, we must give the simple and simplifying answer. In this case
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/4](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/4)
 
 
-Gershom Scholem called Buber, a “religious anarchist.” And it was to this that he attributed the distance between Buber’s vision of Chassidism and the reality of Chassidic life: “His doctrine is religious anarchism, which does not acknowledge any teaching about *what* should be done but puts the whole emphasis on intensity, on *how* whatever one does is done. Therefore, references to the Torah and the Commandments, which to the Chassidim meant everything, become extremely nebulous in Buber’s presentation.”¹, New York: Bantam Books, 1970, 412.
+Gershom Scholem called Buber, a “religious anarchist.” And it was to this that he attributed the distance between Buber’s vision of Chassidism and the reality of Chassidic life: “His doctrine is religious anarchism, which does not acknowledge any teaching about *what* should be done but puts the whole emphasis on intensity, on *how* whatever one does is done. Therefore, references to the Torah and the Commandments, which to the Chassidim meant everything, become extremely nebulous in Buber’s presentation.”¹
 
 footnotes:
-¹ Gershom Scholem, “Martin Buber’s Hasidism: A Critique,” in Judah Goldin (ed.), The Jewish Expression
+¹ Gershom Scholem, “Martin Buber’s Hasidism: A Critique,” in Judah Goldin (ed.), The Jewish Expression, New York: Bantam Books, 1970, 412.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 12; Buber's Jewishness and Buber's Judaism 5
@@ -7365,12 +7357,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/5](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/5)
 
 
-It is a simplistic and yet perhaps enlightening comparison, to contrast the first and last great thinkers of post-emancipation German Jewry: Mendelssohn and Buber. For Mendelssohn, the content of revelation was *law*. Law constituted the particularity of Judaism. This proposition served for him as the decisive liberation of the Jewish mind from dogma, from the idea of revealed *truth*. It was less the apotheosis of the halakhah than the freeing of the speculative process from constraints of “orthodoxy” that motivated his formulation. But still: it stands. At the distance of a universe from Buber, for whom revelation hovers above and beyond the laws in which it was expressed, and the historical moment at which it took place. “Revelation is nothing else than the relation between giving and receiving.”², New York: Schocken Books, 1965, 27. “The law is not thrust upon man; it rests deep within him, to waken when the call comes.”³, 142. Revelation has no content. It is a dimension. “My own belief in revelation…does not mean that I believe that finished statements about God were handed down from heaven to earth. Rather, it means that human substance is melted by the spiritual fire which visits it, and there now breaks forth from it a word, a statement, which is human in its meaning and form, human conception and human speech, and yet witness to Him who stimulated it and His will.”⁴, New York: Harper and Row, 1957, 135.
+It is a simplistic and yet perhaps enlightening comparison, to contrast the first and last great thinkers of post-emancipation German Jewry: Mendelssohn and Buber. For Mendelssohn, the content of revelation was *law*. Law constituted the particularity of Judaism. This proposition served for him as the decisive liberation of the Jewish mind from dogma, from the idea of revealed *truth*. It was less the apotheosis of the halakhah than the freeing of the speculative process from constraints of “orthodoxy” that motivated his formulation. But still: it stands. At the distance of a universe from Buber, for whom revelation hovers above and beyond the laws in which it was expressed, and the historical moment at which it took place. “Revelation is nothing else than the relation between giving and receiving.”² “The law is not thrust upon man; it rests deep within him, to waken when the call comes.”³ Revelation has no content. It is a dimension. “My own belief in revelation…does not mean that I believe that finished statements about God were handed down from heaven to earth. Rather, it means that human substance is melted by the spiritual fire which visits it, and there now breaks forth from it a word, a statement, which is human in its meaning and form, human conception and human speech, and yet witness to Him who stimulated it and His will.”⁴
 
 footnotes:
-² “The Faith of Judaism” in Martin Buber, Israel and the World: Essays in a Time of Crisis
-³ “Teaching and Deed,” in Israel and the World
-⁴ “Reply to C.G. Jung” in Martin Buber, Eclipse of God
+² “The Faith of Judaism” in Martin Buber, Israel and the World: Essays in a Time of Crisis, New York: Schocken Books, 1965, 27.
+³ “Teaching and Deed,” in Israel and the World, 142.
+⁴ “Reply to C.G. Jung” in Martin Buber, Eclipse of God, New York: Harper and Row, 1957, 135.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 12; Buber's Jewishness and Buber's Judaism 6
@@ -7386,10 +7378,10 @@ In a famous dialogue, Rosenzweig challenged him to reassess his view of the law,
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/7](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/7)
 
 
-Is it really Jewish law with which you try to come to terms? and, not succeeding, on which you turn your back? …Is that really Jewish law, the law of millennia, studied and lived, analysed and rhapsodised, the law of the everyday and of the day of death, petty and yet sublime, sober and yet woven with legend…? Is the Law you speak of not rather the Law of the Western orthodoxy of the past century?⁵, New York: Schocken Books, 1970, 237–238.
+Is it really Jewish law with which you try to come to terms? and, not succeeding, on which you turn your back? …Is that really Jewish law, the law of millennia, studied and lived, analysed and rhapsodised, the law of the everyday and of the day of death, petty and yet sublime, sober and yet woven with legend…? Is the Law you speak of not rather the Law of the Western orthodoxy of the past century?⁵
 
 footnotes:
-⁵ Nahum N. Glatzer, Franz Rosenzweig: His Life and Thought
+⁵ Nahum N. Glatzer, Franz Rosenzweig: His Life and Thought, New York: Schocken Books, 1970, 237–238.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 12; Buber's Jewishness and Buber's Judaism 8
@@ -7405,10 +7397,10 @@ How – one is tempted to ask – could Buber seriously claim to be an interpret
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/9](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/9)
 
 
-In attempting an answer, this article takes three approaches: firstly, to set his thought against the background of his distant precursors; secondly, to explore the area of halakhic Judaism which is closest to Buber; and thirdly to see whether at this point of proximity there remains still an unbridgeable gap between them. It deliberately avoids the more familiar portraiture of Buber’s relationship with Chassidism, and chooses instead the seemingly incongruous backdrop of medieval Jewish philosophy, and what he himself once called, “that vexatious Talmud.”⁶, op. cit., 23.
+In attempting an answer, this article takes three approaches: firstly, to set his thought against the background of his distant precursors; secondly, to explore the area of halakhic Judaism which is closest to Buber; and thirdly to see whether at this point of proximity there remains still an unbridgeable gap between them. It deliberately avoids the more familiar portraiture of Buber’s relationship with Chassidism, and chooses instead the seemingly incongruous backdrop of medieval Jewish philosophy, and what he himself once called, “that vexatious Talmud.”⁶
 
 footnotes:
-⁶ Israel and the World
+⁶ Israel and the World, op. cit., 23.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 12; Buber's Jewishness and Buber's Judaism 10
@@ -7417,10 +7409,10 @@ footnotes:
 
 
 **Judah Halevi: Thou and I**
-Perhaps the most obvious progenitor of Buber’s thinking is not Chassidic thought, whose theoretical foundations he consistently derided as “gnosis,” but rather Judah Halevi. Time and again in the *Kuzari* we encounter formulations which, allowing for the cultural chasm between the twelfth and the twentieth centuries, bear an uncanny resemblance to Buber. For I-It and I-Thou, we must read the god of Aristotle and the God of Abraham.⁷, 4:16. The one is reached by speculation and cognition, the other by love and faith. Even the two names of God stand, for Halevi, for this dichotomy, one to denote God as the collectivity of forces, the cause of causes, knowable but unknowing, incapable of relationship with man; the other, specifically the proper name of God, belonging to the vocabulary of dialogue and disclosure.⁸ The God of Judaism, known by name, is He who speaks to man, and He to whom man speaks.
+Perhaps the most obvious progenitor of Buber’s thinking is not Chassidic thought, whose theoretical foundations he consistently derided as “gnosis,” but rather Judah Halevi. Time and again in the *Kuzari* we encounter formulations which, allowing for the cultural chasm between the twelfth and the twentieth centuries, bear an uncanny resemblance to Buber. For I-It and I-Thou, we must read the god of Aristotle and the God of Abraham.⁷ The one is reached by speculation and cognition, the other by love and faith. Even the two names of God stand, for Halevi, for this dichotomy, one to denote God as the collectivity of forces, the cause of causes, knowable but unknowing, incapable of relationship with man; the other, specifically the proper name of God, belonging to the vocabulary of dialogue and disclosure.⁸ The God of Judaism, known by name, is He who speaks to man, and He to whom man speaks.
 
 footnotes:
-⁷ Judah Halevi, Kuzari
+⁷ Judah Halevi, Kuzari, 4:16.
 ⁸ Ibid., 4:1–3, 16.
 
 
@@ -7468,12 +7460,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/15](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/15)
 
 
-There is nothing gnostic or magical in his conception. It is simply that in the I-Thou of man’s religious life, Halevi takes the Thou more seriously than the I. Contrary to Buber’s idea that the law “is not thrust upon man; it rests deep within him, to waken when the call comes,” he writes about Moses that “his words were not creations of his own mind…prophecy did not (as philosophers assume) burst forth in a pure soul, become united with the Active Intellect…and then be inspired.”¹² In the religious dialogue, there is an asymmetry. It is true that “Divine Providence only gives man as much as he is prepared to receive.”¹³ But man prepares; God speaks. In Halevi – in Judaism – God speaks and man answers. In Buber: “they speak the Thou and then they hear.”¹⁴, Edinburgh: T. and T. Clark, 1966, 83.
+There is nothing gnostic or magical in his conception. It is simply that in the I-Thou of man’s religious life, Halevi takes the Thou more seriously than the I. Contrary to Buber’s idea that the law “is not thrust upon man; it rests deep within him, to waken when the call comes,” he writes about Moses that “his words were not creations of his own mind…prophecy did not (as philosophers assume) burst forth in a pure soul, become united with the Active Intellect…and then be inspired.”¹² In the religious dialogue, there is an asymmetry. It is true that “Divine Providence only gives man as much as he is prepared to receive.”¹³ But man prepares; God speaks. In Halevi – in Judaism – God speaks and man answers. In Buber: “they speak the Thou and then they hear.”¹⁴
 
 footnotes:
 ¹² Ibid., 1:87.
 ¹³ Ibid., 2:24.
-¹⁴ Martin Buber, I and Thou
+¹⁴ Martin Buber, I and Thou, Edinburgh: T. and T. Clark, 1966, 83.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 12; Buber's Jewishness and Buber's Judaism 16
@@ -7506,10 +7498,10 @@ How did Buber come to take this step? It may be, as Rosenzweig suggested, that h
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/19](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/19)
 
 
-The Holy strives to include within itself the whole of life. The Law differentiates between the holy and the profane, but the Law desires to lead the way toward the messianic removal of the differentiation to the all-sanctification.¹⁵, 34.
+The Holy strives to include within itself the whole of life. The Law differentiates between the holy and the profane, but the Law desires to lead the way toward the messianic removal of the differentiation to the all-sanctification.¹⁵
 
 footnotes:
-¹⁵ “The Two Foci of the Jewish Soul,” in Israel and the World
+¹⁵ “The Two Foci of the Jewish Soul,” in Israel and the World, 34.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 12; Buber's Jewishness and Buber's Judaism 20
@@ -7552,11 +7544,11 @@ This is a doctrine recorded in the Mishnah, elaborated in the Talmud and Midrash
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/24](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/24)
 
 
-“You shall love the Lord with all your heart” – this means, with your two impulses, the evil as well as the good.¹⁷ 9:5. What short text is there on which all the essential principles of the Torah depend? “Know him in all thy ways.…”¹⁸ 63a. See also M. *Avot* 2:12, *Avot de-Rabbi Nathan* 17:13, *Leviticus Rabbah* 43:3, *Beitzah* 16a, *Kiddushin* 81b–82a, *Pesachim* 8b, *Nazir* 23 a–b.
+“You shall love the Lord with all your heart” – this means, with your two impulses, the evil as well as the good.¹⁷ What short text is there on which all the essential principles of the Torah depend? “Know him in all thy ways.…”¹⁸
 
 footnotes:
-¹⁷ M. Berakhot
-¹⁸ Berakhot
+¹⁷ M. Berakhot 9:5.
+¹⁸ Berakhot 63a. See also M. Avot 2:12, Avot de-Rabbi Nathan 17:13, Leviticus Rabbah 43:3, Beitzah 16a, Kiddushin 81b–82a, Pesachim 8b, Nazir 23 a–b.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 12; Buber's Jewishness and Buber's Judaism 25
@@ -7607,10 +7599,10 @@ Heschel pursued the logic of his Chassidic starting point further:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/30](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/30)
 
 
-Judaism calls upon us to listen *not only* to the voice of the conscience but also to the norms of the heteronomous law. The good is not an abstract idea but a commandment, and the ultimate meaning of its fulfilment is in its being *an answer* to God.²⁰, New York: The Free Press, 1965, 158.
+Judaism calls upon us to listen *not only* to the voice of the conscience but also to the norms of the heteronomous law. The good is not an abstract idea but a commandment, and the ultimate meaning of its fulfilment is in its being *an answer* to God.²⁰
 
 footnotes:
-²⁰ “Religion and Law” in Fritz A. Rothschild (ed.), Between God and Man: An Interpretation of Judaism
+²⁰ “Religion and Law” in Fritz A. Rothschild (ed.), Between God and Man: An Interpretation of Judaism, New York: The Free Press, 1965, 158.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 12; Buber's Jewishness and Buber's Judaism 31
@@ -7626,10 +7618,10 @@ This is the territory of the I-Thou meeting for the Jew, Buber found it too narr
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/32](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/32)
 
 
-The first is his ability to speak at all of the “messianic removal of the differentiation,” the “all-sanctification.” Certainly there is in the Jewish mystical tradition an idea that the world is divided into the holy and the not-yet-holy; that each religious act liberates a spark of holiness hitherto buried in the shells of the material, God-concealing world; and that in the utopian fulfilment, all will be holy. Certainly this created a tension between the “Torah of the Exile” and the “Torah of Redemption” discernible in parts of the Zohar.²¹, New York: Schocken Books, 1972, especially pages 21–24. For what was to be the function of the Law in a fully redeemed world? “In a world in which the power of evil has been broken, all those differentiations also disappear which had been derived from it.”²² But what is significant is that precisely this idea, dangerously anarchic in its messianic conception, is used to provide a new urgency and cosmic depth to *halakhic action* in this pre-messianic world. Lurianic mysticism, on which Chassidism is built, is a mysticism of the halakhic act.²³ Not any act can unlock holiness from its prison. Halakhah is the key, which the right act turns. If there are parts of the mystical literature which express an ambivalence to the Torah of the messianic age, there are none – except in the heresies surrounding and succeeding Shabbetai Zevi – which translate that ambivalence to the here-and-now. On the contrary, they elevate the halakhic act to a prominence which more rationalist expositions of Judaism had tended, perhaps, to subdue. Buber’s ambiguity at this point is fatal.
+The first is his ability to speak at all of the “messianic removal of the differentiation,” the “all-sanctification.” Certainly there is in the Jewish mystical tradition an idea that the world is divided into the holy and the not-yet-holy; that each religious act liberates a spark of holiness hitherto buried in the shells of the material, God-concealing world; and that in the utopian fulfilment, all will be holy. Certainly this created a tension between the “Torah of the Exile” and the “Torah of Redemption” discernible in parts of the Zohar.²¹ For what was to be the function of the Law in a fully redeemed world? “In a world in which the power of evil has been broken, all those differentiations also disappear which had been derived from it.”²² But what is significant is that precisely this idea, dangerously anarchic in its messianic conception, is used to provide a new urgency and cosmic depth to *halakhic action* in this pre-messianic world. Lurianic mysticism, on which Chassidism is built, is a mysticism of the halakhic act.²³ Not any act can unlock holiness from its prison. Halakhah is the key, which the right act turns. If there are parts of the mystical literature which express an ambivalence to the Torah of the messianic age, there are none – except in the heresies surrounding and succeeding Shabbetai Zevi – which translate that ambivalence to the here-and-now. On the contrary, they elevate the halakhic act to a prominence which more rationalist expositions of Judaism had tended, perhaps, to subdue. Buber’s ambiguity at this point is fatal.
 
 footnotes:
-²¹ See, e.g., Gershom Scholem, The Messianic Idea in Judaism
+²¹ See, e.g., Gershom Scholem, The Messianic Idea in Judaism, New York: Schocken Books, 1972, especially pages 21–24.
 ²² Ibid., 23.
 ²³ Ibid., 37–48.
 
@@ -7655,10 +7647,10 @@ Might there be, then, in Judaism an area of religious significance *beyond the s
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/35](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/35)
 
 
-The answer must be a definite if delicate No. This area of Jewish values calls for careful analysis, and here is not the place for it.²⁴, Columbus: Ohio State, 1975, 62–88. However, reference to a few of the more notable sources should be sufficient for our purposes.
+The answer must be a definite if delicate No. This area of Jewish values calls for careful analysis, and here is not the place for it.²⁴ However, reference to a few of the more notable sources should be sufficient for our purposes.
 
 footnotes:
-²⁴ For an excellent introduction to the subject, see Aharon Lichtenstein, “Does Jewish Tradition Recognise an Ethic Independent of Halakhah?” in Marvin Fox (ed.), Modern Jewish Ethics
+²⁴ For an excellent introduction to the subject, see Aharon Lichtenstein, “Does Jewish Tradition Recognise an Ethic Independent of Halakhah?” in Marvin Fox (ed.), Modern Jewish Ethics, Columbus: Ohio State, 1975, 62–88.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 12; Buber's Jewishness and Buber's Judaism 36
@@ -7674,10 +7666,10 @@ Nachmanides, in a famous passage, says this of the biblical command “And thou 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/37](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/37)
 
 
-Our rabbis said, “This refers to compromise and *lifnim mishurat ha-din* (within or beyond the letter of the law).” The intent of this is that, initially, He had said that you should observe the laws and statutes which He had commanded you. Now He says that, with respect to what He has not commanded, you should likewise take heed to do the good and the right in His eyes.… For it is impossible to mention in the Torah all of a person’s actions towards his neighbours and acquaintances, all of his commercial activity, and all social and political institutions.²⁵ to Deuteronomy 6:18.
+Our rabbis said, “This refers to compromise and *lifnim mishurat ha-din* (within or beyond the letter of the law).” The intent of this is that, initially, He had said that you should observe the laws and statutes which He had commanded you. Now He says that, with respect to what He has not commanded, you should likewise take heed to do the good and the right in His eyes.… For it is impossible to mention in the Torah all of a person’s actions towards his neighbours and acquaintances, all of his commercial activity, and all social and political institutions.²⁵
 
 footnotes:
-²⁵ Nachmanides, Commentary
+²⁵ Nachmanides, Commentary to Deuteronomy 6:18.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 12; Buber's Jewishness and Buber's Judaism 38
@@ -7693,10 +7685,10 @@ The Bible in commanding the “right and the good” according to Nachmanides, l
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/39](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/39)
 
 
-Our perfect Torah sets forth general principles for the cultivation of human virtue and for ethical behaviour in the world, in the statement, “Ye shall be holy,” meaning, as the rabbis said, “Sanctify yourself with respect to that which is permitted to you”… Similarly the Torah says: “You shall do that which is right and good,” meaning that one should deal well and uprightly with men. It was not appropriate in all this to command details, for the commandments of the Torah are obligatory for every period and all time and in *every* circumstance, whereas man’s characteristics and his behaviour vary, depending on the time and the individual.²⁶ to Maimonides, M.T. *Shekhenim* 14:5.
+Our perfect Torah sets forth general principles for the cultivation of human virtue and for ethical behaviour in the world, in the statement, “Ye shall be holy,” meaning, as the rabbis said, “Sanctify yourself with respect to that which is permitted to you”… Similarly the Torah says: “You shall do that which is right and good,” meaning that one should deal well and uprightly with men. It was not appropriate in all this to command details, for the commandments of the Torah are obligatory for every period and all time and in *every* circumstance, whereas man’s characteristics and his behaviour vary, depending on the time and the individual.²⁶
 
 footnotes:
-²⁶ Maggid Mishneh
+²⁶ Maggid Mishneh to Maimonides, M.T. Shekhenim 14:5.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 12; Buber's Jewishness and Buber's Judaism 40
@@ -7712,11 +7704,11 @@ The point made here is that the law, specifically biblical law, constitutes the 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/41](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/41)
 
 
-It is a fallacy to argue that because the halakhah does not uniquely determine a course of action in a particular situation, that it is inapplicable to that situation. It is a long way from such partial truths as “It is not as though any definite act of man could draw grace down from heaven” or “It is not as though man has to do this or that ‘to hasten’ the redemption”²⁷, 37. to such unacceptable conclusions as “Man receives, and he receives not a specific ‘content’ but a Presence.”²⁸ 110.
+It is a fallacy to argue that because the halakhah does not uniquely determine a course of action in a particular situation, that it is inapplicable to that situation. It is a long way from such partial truths as “It is not as though any definite act of man could draw grace down from heaven” or “It is not as though man has to do this or that ‘to hasten’ the redemption”²⁷ to such unacceptable conclusions as “Man receives, and he receives not a specific ‘content’ but a Presence.”²⁸
 
 footnotes:
-²⁷ Israel and the World
-²⁸ I and Thou,
+²⁷ Israel and the World, 37.
+²⁸ I and Thou, 110.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 12; Buber's Jewishness and Buber's Judaism 42
@@ -7765,10 +7757,10 @@ Perhaps ultimately he, who elevated the dialogue to such heights, forgot that th
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/47](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2012%3B%20Buber%27s%20Jewishness%20and%20Buber%27s%20Judaism/r/47)
 
 
-A midrash, famous for other reasons, embodies this perception precisely. A Roman challenged Rabban Yochanan ben Zakkai with the claim that the ritual of the Red Heifer was meaningless magic. Yochanan answered him, translating it into an act – an act of exorcism – that was perfectly comprehensible to the Roman in his own terms. The first phase of dialogue was successfully achieved. But when the Roman had left, Rabban Yochanan’s students turned to him with that deeper question which dialogue creates: “Master, what will you answer us?”²⁹ (ed. Mandelkem), *Parah,* 44.
+A midrash, famous for other reasons, embodies this perception precisely. A Roman challenged Rabban Yochanan ben Zakkai with the claim that the ritual of the Red Heifer was meaningless magic. Yochanan answered him, translating it into an act – an act of exorcism – that was perfectly comprehensible to the Roman in his own terms. The first phase of dialogue was successfully achieved. But when the Roman had left, Rabban Yochanan’s students turned to him with that deeper question which dialogue creates: “Master, what will you answer us?”²⁹
 
 footnotes:
-²⁹ Pesikta de-Rav Kahana
+²⁹ Pesikta de-Rav Kahana (ed. Mandelkem), Parah, 44.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 12; Buber's Jewishness and Buber's Judaism 48
@@ -7803,11 +7795,11 @@ It is nearly two years since William Hallo’s translation of the *Star of Redem
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2013%3B%20The%20Path%20of%20Return%3B%20A%20Preface%20to%20the%20Reading%20of%20Rosenzweig/r/3](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2013%3B%20The%20Path%20of%20Return%3B%20A%20Preface%20to%20the%20Reading%20of%20Rosenzweig/r/3)
 
 
-Rosenzweig’s was, as we know, the path of return, a “guide of reversioners” in Steven Schwartzchild’s phrase. But it was not *teshuvah* in the traditional sense. For orthodoxy had, on the one hand, seen *teshuvah* as, at least in part, repentance – a relinquishing of one’s past.¹ ch.2. Whereas Rosenzweig, although he knew his past must be transcended, also knew that it must not be severed or denied: “in being Jews, we must not give up anything, not renounce anything, but lead everything back to Judaism.… This is a new sort of learning. A learning for which – in these days – he is the most apt who brings with him the maximum of what is alien.”², New York: Schocken Books, 1970, 231. And on the other hand, orthodoxy had seen in “return” a stage *in* life rather than a programme *for* life – a first moment only. As a great talmudist once expressed it, “*Teshuvah* is needed when the mechanism of Judaism is out of order. It is not part of the mechanism itself.”³ But Rosenzweig explicitly saw it as process rather than moment, and rejected the traditional view, both in the name of the personal and in the name of Judaism itself: “What advantage has he who has gone the way, over him who right at the outset ventured the leap, which must come in the end in any case? A very small advantage…which we believe justifies the utmost trouble: for only this laborious and aimless detour through knowable Judaism gives us the certainty that the ultimate leap, from that which we know to that which we need to know at any price, the leap to the teachings, leads to *Jewish* teachings.”⁴
+Rosenzweig’s was, as we know, the path of return, a “guide of reversioners” in Steven Schwartzchild’s phrase. But it was not *teshuvah* in the traditional sense. For orthodoxy had, on the one hand, seen *teshuvah* as, at least in part, repentance – a relinquishing of one’s past.¹ Whereas Rosenzweig, although he knew his past must be transcended, also knew that it must not be severed or denied: “in being Jews, we must not give up anything, not renounce anything, but lead everything back to Judaism.… This is a new sort of learning. A learning for which – in these days – he is the most apt who brings with him the maximum of what is alien.”² And on the other hand, orthodoxy had seen in “return” a stage *in* life rather than a programme *for* life – a first moment only. As a great talmudist once expressed it, “*Teshuvah* is needed when the mechanism of Judaism is out of order. It is not part of the mechanism itself.”³ But Rosenzweig explicitly saw it as process rather than moment, and rejected the traditional view, both in the name of the personal and in the name of Judaism itself: “What advantage has he who has gone the way, over him who right at the outset ventured the leap, which must come in the end in any case? A very small advantage…which we believe justifies the utmost trouble: for only this laborious and aimless detour through knowable Judaism gives us the certainty that the ultimate leap, from that which we know to that which we need to know at any price, the leap to the teachings, leads to *Jewish* teachings.”⁴
 
 footnotes:
-¹ M.T. Teshuvah
-² “On Jewish Learning,” in Nahum Glatzer, Franz Rosenzweig: His Life and Thought
+¹ M.T. Teshuvah ch.2.
+² “On Jewish Learning,” in Nahum Glatzer, Franz Rosenzweig: His Life and Thought, New York: Schocken Books, 1970, 231.
 ³ This was expressed to me by the late Dayan Yechezkel Abramsky.
 ⁴ Glatzer, 241.
 
@@ -7872,12 +7864,12 @@ This explains why Rosenzweig the translator is also the philosopher of exile. On
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2013%3B%20The%20Path%20of%20Return%3B%20A%20Preface%20to%20the%20Reading%20of%20Rosenzweig/r/10](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2013%3B%20The%20Path%20of%20Return%3B%20A%20Preface%20to%20the%20Reading%20of%20Rosenzweig/r/10)
 
 
-To say this, however, is not enough. For it might sound as if Rosenzweig had triumphantly solved the paradox of exile. This is not so, and his position is a precarious one, at least from a traditional perspective. To understand this we might begin with his metaphor of “conversation.” One thing is particularly striking about the accession to the threshold of prophecy (for Maimonides,⁸ ch. 7, *Guide for the Perplexed* II: 35–48, III: 51. the legitimate aim of every Jewish life), and that is that it is accompanied by a sudden realisation of the inadequacy of human speech to the Divine Word – Moses’ “I am not a man of words,” Isaiah’s “I am a man of impure lips,” Jeremiah’s “I cannot speak, for I am a child.” Their message is ultimately not theirs, they become transparent, their self becomes a medium and not an independent reality. And for this reason, any philosophy which sees a real distinction between the subjective and the objective can only be a *preface* to Judaism and cannot speak with an authentically Jewish voice. Rosenzweig saw this and made his subjectivism a starting point only: “to achieve being objective, the thinker must proceed boldly from his own subjective situation.”⁹, 597; Glatzer, 179. But if so then the whole of the *Star of Redemption* is a starting point, leading “into life” but transcended in life, in the same way as Wittgenstein described his *Tractatus Logico-Philosophicus*, “he (the reader) must, so to speak, throw away the ladder after he has climbed up it. He must transcend these propositions, and then he will see the world aright.”¹⁰ 6.54.
+To say this, however, is not enough. For it might sound as if Rosenzweig had triumphantly solved the paradox of exile. This is not so, and his position is a precarious one, at least from a traditional perspective. To understand this we might begin with his metaphor of “conversation.” One thing is particularly striking about the accession to the threshold of prophecy (for Maimonides,⁸ the legitimate aim of every Jewish life), and that is that it is accompanied by a sudden realisation of the inadequacy of human speech to the Divine Word – Moses’ “I am not a man of words,” Isaiah’s “I am a man of impure lips,” Jeremiah’s “I cannot speak, for I am a child.” Their message is ultimately not theirs, they become transparent, their self becomes a medium and not an independent reality. And for this reason, any philosophy which sees a real distinction between the subjective and the objective can only be a *preface* to Judaism and cannot speak with an authentically Jewish voice. Rosenzweig saw this and made his subjectivism a starting point only: “to achieve being objective, the thinker must proceed boldly from his own subjective situation.”⁹ But if so then the whole of the *Star of Redemption* is a starting point, leading “into life” but transcended in life, in the same way as Wittgenstein described his *Tractatus Logico-Philosophicus*, “he (the reader) must, so to speak, throw away the ladder after he has climbed up it. He must transcend these propositions, and then he will see the world aright.”¹⁰
 
 footnotes:
-⁸ See Maimonides, M.T. Yesodei ha-Torah
-⁹ Briefe
-¹⁰ Ludwig Wittgenstein, Tractatus Logico-Philosophicus
+⁸ See Maimonides, M.T. Yesodei ha-Torah ch. 7, Guide for the Perplexed II: 35–48, III: 51.
+⁹ Briefe, 597; Glatzer, 179.
+¹⁰ Ludwig Wittgenstein, Tractatus Logico-Philosophicus 6.54.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 13; The Path of Return; A Preface to the Reading of Rosenzweig 11
@@ -7885,10 +7877,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2013%3B%20The%20Path%20of%20Return%3B%20A%20Preface%20to%20the%20Reading%20of%20Rosenzweig/r/11](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2013%3B%20The%20Path%20of%20Return%3B%20A%20Preface%20to%20the%20Reading%20of%20Rosenzweig/r/11)
 
 
-As an illustration of the distance between starting point and destination, we might, with the added poignancy that Rosenzweig’s personal fate lends it, take his analysis of death. This must be the starting point for subjectivism, for only in the fear of death does the individual realise his ontological loneliness: “All knowledge of the whole has its source in death, in the fear of death.” “Only the singular can die, and everything mortal is solitary.”¹¹, translated by William Hallo, London: Routledge and Kegan Paul, 1971, 3–4. But death in Judaism has no ultimate reality, for Judaism knows no ultimate loneliness. Death is, as Rosenzweig notes, the gate through which the “I” cannot pass.¹² But because the Jewish soul is more than the “I,” because in its alignment with the Divine will it encompasses the Whole, death is not its boundary. Much of the meaning of this is open to Rosenzweig, who sees for example the connection between marriage and death as twin symbols of union of the mortal and the Divine. But in his comments on the Day of Atonement¹³ – the day he held back from Christianity and began his lonely path back to Judaism – he still sees the “solitary individual” confronted by the fact of death. Whereas, traditionally, it is the day par excellence when the community stands together in absolute collectivity (“*Our* father, *our* king,” “For the sins *we* have committed”); and the shroud (*kittel*) that the worshipper wears is not a symbol of death but of the angelic orders, of eternity, of self-effacement.
+As an illustration of the distance between starting point and destination, we might, with the added poignancy that Rosenzweig’s personal fate lends it, take his analysis of death. This must be the starting point for subjectivism, for only in the fear of death does the individual realise his ontological loneliness: “All knowledge of the whole has its source in death, in the fear of death.” “Only the singular can die, and everything mortal is solitary.”¹¹ But death in Judaism has no ultimate reality, for Judaism knows no ultimate loneliness. Death is, as Rosenzweig notes, the gate through which the “I” cannot pass.¹² But because the Jewish soul is more than the “I,” because in its alignment with the Divine will it encompasses the Whole, death is not its boundary. Much of the meaning of this is open to Rosenzweig, who sees for example the connection between marriage and death as twin symbols of union of the mortal and the Divine. But in his comments on the Day of Atonement¹³ – the day he held back from Christianity and began his lonely path back to Judaism – he still sees the “solitary individual” confronted by the fact of death. Whereas, traditionally, it is the day par excellence when the community stands together in absolute collectivity (“*Our* father, *our* king,” “For the sins *we* have committed”); and the shroud (*kittel*) that the worshipper wears is not a symbol of death but of the angelic orders, of eternity, of self-effacement.
 
 footnotes:
-¹¹ Franz Rosenzweig, The Star of Redemption
+¹¹ Franz Rosenzweig, The Star of Redemption, translated by William Hallo, London: Routledge and Kegan Paul, 1971, 3–4.
 ¹² Ibid., 273.
 ¹³ Ibid., 326–327.
 
@@ -7898,11 +7890,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2013%3B%20The%20Path%20of%20Return%3B%20A%20Preface%20to%20the%20Reading%20of%20Rosenzweig/r/12](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2013%3B%20The%20Path%20of%20Return%3B%20A%20Preface%20to%20the%20Reading%20of%20Rosenzweig/r/12)
 
 
-This is why Rosenzweig will stand as the Translator and not as the *Ba’al Teshuvah.* For as he himself wrote, “to translate is to serve two masters,”¹⁴ and while one’s perceptions of Judaism are still mediated by the forms of a previous non-Jewish vision, they are not yet visions from *within*. This does not mean that they must be “renounced,” but they must be transformed by taking their place in a different context. And ultimately the “speech” will be stilled to the silence that knows that it has arrived at its place of destination, and needs and can have no other voice than the infinite resonances of the Divine word. Had he reached that far, we would not remember him as Franz Rosenzweig (that bearer of “the first name and surname – the *personal* in the strictest sense of the word”¹⁵, 7. as he said of Kierkegaard), but as some set of initials – as Rashi, Rambam, Ravad – in the striking effacement of identity by which tradition hides its individual talents in permutations of the holy letters: another column of commentary clustering round the text of Jewish history.
+This is why Rosenzweig will stand as the Translator and not as the *Ba’al Teshuvah.* For as he himself wrote, “to translate is to serve two masters,”¹⁴ and while one’s perceptions of Judaism are still mediated by the forms of a previous non-Jewish vision, they are not yet visions from *within*. This does not mean that they must be “renounced,” but they must be transformed by taking their place in a different context. And ultimately the “speech” will be stilled to the silence that knows that it has arrived at its place of destination, and needs and can have no other voice than the infinite resonances of the Divine word. Had he reached that far, we would not remember him as Franz Rosenzweig (that bearer of “the first name and surname – the *personal* in the strictest sense of the word”¹⁵ as he said of Kierkegaard), but as some set of initials – as Rashi, Rambam, Ravad – in the striking effacement of identity by which tradition hides its individual talents in permutations of the holy letters: another column of commentary clustering round the text of Jewish history.
 
 footnotes:
 ¹⁴ Glatzer, 254.
-¹⁵ The Star of Redemption
+¹⁵ The Star of Redemption, 7.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 13; The Path of Return; A Preface to the Reading of Rosenzweig 13
@@ -7945,10 +7937,10 @@ We might have concluded that just as there was an age of prophecy, so there was 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/4](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/4)
 
 
-If so, we would have been wrong. Postwar American Orthodoxy, by some happy combination of circumstance, discovered that the *bat kol* of Jewish philosophy could be heard once more. “Modern Orthodoxy” was the label under which were grouped such diverse thinkers as Norman Lamm, Emanuel Rackman and Eliezer Berkovits, Walter Wurzburger and Michael Wyschogrod, and a younger generation which contained the subtle and elegant Aharon Lichtenstein as well as radicals like Irving Greenberg and David Hartman.¹, Ktav, New York, 1983.
+If so, we would have been wrong. Postwar American Orthodoxy, by some happy combination of circumstance, discovered that the *bat kol* of Jewish philosophy could be heard once more. “Modern Orthodoxy” was the label under which were grouped such diverse thinkers as Norman Lamm, Emanuel Rackman and Eliezer Berkovits, Walter Wurzburger and Michael Wyschogrod, and a younger generation which contained the subtle and elegant Aharon Lichtenstein as well as radicals like Irving Greenberg and David Hartman.¹
 
 footnotes:
-¹ A recent anthology of Modern Orthodoxy is Reuven Bulka’s Dimensions of Orthodox Judaism
+¹ A recent anthology of Modern Orthodoxy is Reuven Bulka’s Dimensions of Orthodox Judaism, Ktav, New York, 1983.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 5
@@ -7964,11 +7956,11 @@ Here was a group which despite its label had no common programme or stance. It w
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/6](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/6)
 
 
-The last few years have seen a flurry of activity in making Soloveitchik’s work more accessible. Volumes of his hitherto unpublished or uncollected writings have appeared. Lectures have been transcribed and translated.² (ed. Joseph Epstein), Hamevaser, New York, 1974; *Hamesh Derashot*, Jerusalem, 1974; *Al ha-Teshuvah* (edited P. Peli), Jerusalem, 1975, translated as *On Repentance – in the thought and oral discourses of Rabbi Joseph B. Soloveitchik*, Pinchas Peli, Orot, Jerusalem 1980; *Ve-Sod ha-Yahid ve ha-Yahad* (ed. P. Peli), Orot, Jerusalem, 1976; *Ish ha-Halakhah*, *Galui ve Nistar*, Jerusalem, 1979; *Divrei Hagut ve Ha’arakhah*, Jerusalem, 1981; see also *Reflections of the Rav* (adapted by Abraham Besdin), Jerusalem, 1979. Recently a massive two-volume *festschrift* appeared, occasioned by his eightieth birthday and an impressive tribute to the range and depth of his influence.³ (edited by S. Israeli, N. Lamm and Y. Raphael), Mossad HaRav Kook/Yeshiva University, Jerusalem, 1984.
+The last few years have seen a flurry of activity in making Soloveitchik’s work more accessible. Volumes of his hitherto unpublished or uncollected writings have appeared. Lectures have been transcribed and translated.² Recently a massive two-volume *festschrift* appeared, occasioned by his eightieth birthday and an impressive tribute to the range and depth of his influence.³
 
 footnotes:
-² The major collections are Shiurei Ha Rav
-³ Sefer Yovel
+² The major collections are Shiurei Ha Rav (ed. Joseph Epstein), Hamevaser, New York, 1974; Hamesh Derashot, Jerusalem, 1974; Al ha-Teshuvah (edited P. Peli), Jerusalem, 1975, translated as On Repentance – in the thought and oral discourses of Rabbi Joseph B. Soloveitchik, Pinchas Peli, Orot, Jerusalem 1980; Ve-Sod ha-Yahid ve ha-Yahad (ed. P. Peli), Orot, Jerusalem, 1976; Ish ha-Halakhah, Galui ve Nistar, Jerusalem, 1979; Divrei Hagut ve Ha’arakhah, Jerusalem, 1981; see also Reflections of the Rav (adapted by Abraham Besdin), Jerusalem, 1979.
+³ Sefer Yovel (edited by S. Israeli, N. Lamm and Y. Raphael), Mossad HaRav Kook/Yeshiva University, Jerusalem, 1984.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 7
@@ -7976,10 +7968,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/7](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/7)
 
 
-English readers will be particularly grateful that this literary harvest now includes a translation of the classic essay *Ish-ha-Halakhah*,⁴, translated by Lawrence Kaplan, Jewish Publication Society of America, Philadelphia, 1983. which had for many years been the single written expression of Soloveitchik’s philosophy. Published as an article in 1944 in the journal *Talpiot,* it had lain like a buried treasure: difficult to track down, hard to read, and imposing formidable intellectual demands on the reader. It subsequently appeared, in 1976 and 1979, in two Hebrew volumes of the Rav’s essays, and has now been issued on its own as *Halakhic Man* in a translation by Lawrence Kaplan, himself a student of the master.
+English readers will be particularly grateful that this literary harvest now includes a translation of the classic essay *Ish-ha-Halakhah*,⁴ which had for many years been the single written expression of Soloveitchik’s philosophy. Published as an article in 1944 in the journal *Talpiot,* it had lain like a buried treasure: difficult to track down, hard to read, and imposing formidable intellectual demands on the reader. It subsequently appeared, in 1976 and 1979, in two Hebrew volumes of the Rav’s essays, and has now been issued on its own as *Halakhic Man* in a translation by Lawrence Kaplan, himself a student of the master.
 
 footnotes:
-⁴ Halakhic Man
+⁴ Halakhic Man, translated by Lawrence Kaplan, Jewish Publication Society of America, Philadelphia, 1983.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 8
@@ -8069,10 +8061,10 @@ it was, on the face of it, no more than a system of concrete laws for particular
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/18](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/18)
 
 
-That still seems in retrospect the best summary of his work.⁵, Bnai Brith, New York, 1963, 281–297; Lawrence Kaplan, “The Religious Philosophy of Rabbi Joseph Soloveitchik,” *Tradition,* 14:2 (Fall 1973) 43–64; Jonathan Sacks, “Alienation and Faith,” *Tradition,* 13:4–14:1 (Spring-Summer 1973), 137–162; Morris Sosevsky, “The Lonely Man of Faith Confronts the Ish Ha-Halakhah,” *Tradition,* 16:2 (Fall 1976), 73–89; Pinchas Peli, “Repentant Man – A High Level in Rabbi Soloveitchik’s Typology of Man,” *Tradition,* 18:2 (Summer 1980), 135–159; David Hartman, “Soloveitchik’s Response to Modernity” in his *Joy and Responsibility*, Jerusalem 1978, 198–231; Eugene Borowitz, *Choices in Modern Jewish Thought,* Behrman House, New York, 1983, 218–242.
+That still seems in retrospect the best summary of his work.⁵
 
 footnotes:
-⁵ Discussion in the thought of Rabbi J.B. Soloveitchik can be found in the following: A. Lichtenstein, “R. Joseph Soloveitchik,” Great Jewish Thinkers
+⁵ Discussion in the thought of Rabbi J.B. Soloveitchik can be found in the following: A. Lichtenstein, “R. Joseph Soloveitchik,” Great Jewish Thinkers, Bnai Brith, New York, 1963, 281–297; Lawrence Kaplan, “The Religious Philosophy of Rabbi Joseph Soloveitchik,” Tradition, 14:2 (Fall 1973) 43–64; Jonathan Sacks, “Alienation and Faith,” Tradition, 13:4–14:1 (Spring-Summer 1973), 137–162; Morris Sosevsky, “The Lonely Man of Faith Confronts the Ish Ha-Halakhah,” Tradition, 16:2 (Fall 1976), 73–89; Pinchas Peli, “Repentant Man – A High Level in Rabbi Soloveitchik’s Typology of Man,” Tradition, 18:2 (Summer 1980), 135–159; David Hartman, “Soloveitchik’s Response to Modernity” in his Joy and Responsibility, Jerusalem 1978, 198–231; Eugene Borowitz, Choices in Modern Jewish Thought, Behrman House, New York, 1983, 218–242.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 19
@@ -8089,11 +8081,11 @@ But the idea that halakhah is the basis of Jewish philosophising has a double se
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/20](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/20)
 
 
-In Rabbi Soloveitchik’s later work – the lectures on *Teshuvah*, for example – the latter comes into play. A piece of halakhah, a paragraph in Maimonides’ Code perhaps, becomes the starting point for ever widening philosophical meditation. Not always is it a legal text that sets the discourse in motion: in the two major articles he wrote in the 1960s, *Confrontation*⁶ 6:2 (Spring-Summer 1964), 5–29. and *The Lonely Man of Faith*,⁷, 7:2 (Summer 1965), 5–67. the text in question is a biblical one, in both cases the creation of man in the book of Bereishit.
+In Rabbi Soloveitchik’s later work – the lectures on *Teshuvah*, for example – the latter comes into play. A piece of halakhah, a paragraph in Maimonides’ Code perhaps, becomes the starting point for ever widening philosophical meditation. Not always is it a legal text that sets the discourse in motion: in the two major articles he wrote in the 1960s, *Confrontation*⁶ and *The Lonely Man of Faith*,⁷ the text in question is a biblical one, in both cases the creation of man in the book of Bereishit.
 
 footnotes:
-⁶ Tradition,
-⁷ Tradition
+⁶ Tradition, 6:2 (Spring-Summer 1964), 5–29.
+⁷ Tradition, 7:2 (Summer 1965), 5–67.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 21
@@ -8134,11 +8126,11 @@ Who then is the man of halakhah? R. Soloveitchik begins by telling us who he is 
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/25](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/25)
 
 
-Halakhic man is neither, or rather he is something of both; he “reflects two opposing selves.”⁸, 3. References are to the English edition. He is not like the empirical scientist trying to understand the laws that operate within things we can observe. Instead he is like the mathematician who constructs models or abstract systems which may or may not correspond to the world. “The essence of the Halakhah, which was received from God, consists in creating an ideal world and cognizing the relationship between that ideal world and our concrete environment.”⁹, New York, Bantam Books, 1977, 229–240; and in the same author’s “The Imagery Concept in Jewish Thought,” *Shefa Quarterly* 1 (1979), 56–62.
+Halakhic man is neither, or rather he is something of both; he “reflects two opposing selves.”⁸ He is not like the empirical scientist trying to understand the laws that operate within things we can observe. Instead he is like the mathematician who constructs models or abstract systems which may or may not correspond to the world. “The essence of the Halakhah, which was received from God, consists in creating an ideal world and cognizing the relationship between that ideal world and our concrete environment.”⁹
 
 footnotes:
-⁸ Halakhic Man
-⁹ Ibid., 19. Some suggestive remarks on this model building characteristic of halakhic thought are contained in Adin Steinsaltz, The Essential Talmud
+⁸ Halakhic Man, 3. References are to the English edition.
+⁹ Ibid., 19. Some suggestive remarks on this model building characteristic of halakhic thought are contained in Adin Steinsaltz, The Essential Talmud, New York, Bantam Books, 1977, 229–240; and in the same author’s “The Imagery Concept in Jewish Thought,” Shefa Quarterly 1 (1979), 56–62.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 26
@@ -8146,10 +8138,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/26](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/26)
 
 
-This view of halakhist as mathematician yields a strange but characteristic vision. When the halakhist witnesses a dazzling sunrise, he is no poet seized by its beauty or uniqueness. He relates it to his ideal system; here is an event which triggers off certain obligations with regard to prayer, *tefillin* and so on. He encounters a mountain and asks: is this a private domain within the laws of Shabbat? He sees a spring of water and it becomes for him a *mikveh*-equivalent, satisfying the requirements of a place for immersion and purification.¹⁰ 20–21.
+This view of halakhist as mathematician yields a strange but characteristic vision. When the halakhist witnesses a dazzling sunrise, he is no poet seized by its beauty or uniqueness. He relates it to his ideal system; here is an event which triggers off certain obligations with regard to prayer, *tefillin* and so on. He encounters a mountain and asks: is this a private domain within the laws of Shabbat? He sees a spring of water and it becomes for him a *mikveh*-equivalent, satisfying the requirements of a place for immersion and purification.¹⁰
 
 footnotes:
-¹⁰ Halakhic Man,
+¹⁰ Halakhic Man, 20–21.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 27
@@ -8277,12 +8269,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/38](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/38)
 
 
-This endows the halakhist with extraordinary dignity under the eye of heaven. As interpreter of the tradition, he shapes the rules to which even the Almighty conforms. R. Soloveitchik cites with approval the remarkable dictum of R. Chayyim of Volozhin. In Ethics of the Fathers, R. Judah ha-Nasi had said, “Know that which is higher than you (*mimkha*).”²³ 2:1. R. Chayyim read this as: “Know that what is higher *proceeds from you*.”²⁴, 1:4, note. Man, says R. Soloveitchik, “constructs the worlds which are above him.”²⁵, 82. He is, with God, co-creator of the ideal world which is Halakhah.
+This endows the halakhist with extraordinary dignity under the eye of heaven. As interpreter of the tradition, he shapes the rules to which even the Almighty conforms. R. Soloveitchik cites with approval the remarkable dictum of R. Chayyim of Volozhin. In Ethics of the Fathers, R. Judah ha-Nasi had said, “Know that which is higher than you (*mimkha*).”²³ R. Chayyim read this as: “Know that what is higher *proceeds from you*.”²⁴ Man, says R. Soloveitchik, “constructs the worlds which are above him.”²⁵ He is, with God, co-creator of the ideal world which is Halakhah.
 
 footnotes:
-²³ M. Avot
-²⁴ R. Chayyim of Volozhin, Nefesh Ha-Ha-Hayyim
-²⁵ Halakhic Man
+²³ M. Avot 2:1.
+²⁴ R. Chayyim of Volozhin, Nefesh Ha-Ha-Hayyim, 1:4, note.
+²⁵ Halakhic Man, 82.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 39
@@ -8290,12 +8282,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/39](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/39)
 
 
-Halakhic man is neither modest nor humble. His most essential character is strength of mind.²⁶ He is not unemotional, but his feelings are dictated by his thoughts. This is the meaning of that strange passage in *Avot* which says, “He who walks by the way and studies and breaks off his study and says, ‘How beautiful is this tree,’ is reckoned by Scripture to have committed a mortal sin.”²⁷ 3:8. This does not mean that we should be indifferent to the beauties of nature, but it means that “cognition should precede rapture.”²⁸, 85. Accordingly the man of Halakhah loves truth above all things. He cannot be a poet: nor can he be a politician. Truth does not yield to public pressure or expediency. His words may offend, but halakhic man is unmoved.
+Halakhic man is neither modest nor humble. His most essential character is strength of mind.²⁶ He is not unemotional, but his feelings are dictated by his thoughts. This is the meaning of that strange passage in *Avot* which says, “He who walks by the way and studies and breaks off his study and says, ‘How beautiful is this tree,’ is reckoned by Scripture to have committed a mortal sin.”²⁷ This does not mean that we should be indifferent to the beauties of nature, but it means that “cognition should precede rapture.”²⁸ Accordingly the man of Halakhah loves truth above all things. He cannot be a poet: nor can he be a politician. Truth does not yield to public pressure or expediency. His words may offend, but halakhic man is unmoved.
 
 footnotes:
 ²⁶ Ibid., 79.
-²⁷ M. Avot
-²⁸ Halakhic Man
+²⁷ M. Avot 3:8.
+²⁸ Halakhic Man, 85.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 40
@@ -8325,11 +8317,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/42](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/42)
 
 
-The second stage belongs to the idea, as set out by Maimonides, of Divine Providence and human choice.³¹, III, 17. We belong, all of us, to the species “man.” If we were passive, responding only to our drives and biological instincts, we would be no more than members of a species. We would live and die having experienced pleasure and pain, but having contributed nothing that was uniquely our own. But Judaism confronts us at every moment with a choice: to be active, creative, and thus to be an individual. To the degree that we exercise this choice, we experience Divine Providence as a personal encounter. We create; therefore we meet the Creator.³², 123–128.
+The second stage belongs to the idea, as set out by Maimonides, of Divine Providence and human choice.³¹ We belong, all of us, to the species “man.” If we were passive, responding only to our drives and biological instincts, we would be no more than members of a species. We would live and die having experienced pleasure and pain, but having contributed nothing that was uniquely our own. But Judaism confronts us at every moment with a choice: to be active, creative, and thus to be an individual. To the degree that we exercise this choice, we experience Divine Providence as a personal encounter. We create; therefore we meet the Creator.³²
 
 footnotes:
-³¹ Guide for the Perplexed
-³² Halakhic Man
+³¹ Guide for the Perplexed, III, 17.
+³² Halakhic Man, 123–128.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 43
@@ -8337,11 +8329,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/43](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/43)
 
 
-The third and highest stage is that of the prophet. Again R. Soloveitchik follows Maimonides,³³ ch. 7; *Guide*, II, 32. this time in regarding prophecy as a permanent religious possibility and not just a passing moment in the history of Israel. The prophet has so remade his personality, through *teshuvah* and the constant exercise of choice, that he has made the complete transition from man, the member of a biological species to man, the partner and voice of God.³⁴, 128-131.
+The third and highest stage is that of the prophet. Again R. Soloveitchik follows Maimonides,³³ this time in regarding prophecy as a permanent religious possibility and not just a passing moment in the history of Israel. The prophet has so remade his personality, through *teshuvah* and the constant exercise of choice, that he has made the complete transition from man, the member of a biological species to man, the partner and voice of God.³⁴
 
 footnotes:
-³³ M.T. Hilkhot Yesodei Ha-Torah
-³⁴ Halakhic Man
+³³ M.T. Hilkhot Yesodei Ha-Torah ch. 7; Guide, II, 32.
+³⁴ Halakhic Man, 128-131.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 44
@@ -8358,10 +8350,10 @@ Such, then, is Halakhic man. An intellectual aristocrat who carries a world with
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/45](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/45)
 
 
-R. Soloveitchik has little to say about God and much about man. But his vision of God is recognisably that of the talmudic sages, who saw Him as the Ideal Teacher. He provides his students, the children of Israel, with Torah as the constitution of an ideal world. He listens to their arguments, their discoveries, with acquiescence and delight. He longs to speak with them as intellectual equals. Above all: He *leaves them work to do*, whether it be in perfecting the universe or adding a new interpretation to a text. Divine grandeur belongs supremely to Divine self-restraint – “Wherever you find God’s greatness there you find His humility.”³⁵ 31a. It is the self-restraint of the teacher who wishes his disciples to grow.
+R. Soloveitchik has little to say about God and much about man. But his vision of God is recognisably that of the talmudic sages, who saw Him as the Ideal Teacher. He provides his students, the children of Israel, with Torah as the constitution of an ideal world. He listens to their arguments, their discoveries, with acquiescence and delight. He longs to speak with them as intellectual equals. Above all: He *leaves them work to do*, whether it be in perfecting the universe or adding a new interpretation to a text. Divine grandeur belongs supremely to Divine self-restraint – “Wherever you find God’s greatness there you find His humility.”³⁵ It is the self-restraint of the teacher who wishes his disciples to grow.
 
 footnotes:
-³⁵ Megillah
+³⁵ Megillah 31a.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 46
@@ -8377,10 +8369,10 @@ R. Soloveitchik’s *Halakhic Man* is an astonishing tour-de-force. Readers will
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/47](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/47)
 
 
-As well as being a complex and subtle work it is also a simple one: for it is in essence a homage to his grandfather, R. Chayyim of Brisk, and to the kind of personality he represented. And despite the range of philosophical influence that lies behind it, the key figures in this universe are not Aristotle and Kant, nor yet Maimonides, but two eighteenth-century theoreticians of the halakhah, R. Chayyim of Volozhin (1749–1821) and R. Shneour Zalman of Liadi (1745–1813). Though they stood on opposite sides of the great *Mitnaged* – *Chassid* divide, they shared a powerful sense of the mystical quality of talmudic study through which the mind of man encompassed and was encompassed by the Divine will.³⁶, and R. Shneur Zalman of Liady, *Likkutei Amarim* (Tanya), especially part 1, ch. 5. For an introduction to the work of R. Chayyim, see Norman Lamm, *Scholarship and Piety*, in *Faith and Doubt*, Ktav 1971, 212–246.
+As well as being a complex and subtle work it is also a simple one: for it is in essence a homage to his grandfather, R. Chayyim of Brisk, and to the kind of personality he represented. And despite the range of philosophical influence that lies behind it, the key figures in this universe are not Aristotle and Kant, nor yet Maimonides, but two eighteenth-century theoreticians of the halakhah, R. Chayyim of Volozhin (1749–1821) and R. Shneour Zalman of Liadi (1745–1813). Though they stood on opposite sides of the great *Mitnaged* – *Chassid* divide, they shared a powerful sense of the mystical quality of talmudic study through which the mind of man encompassed and was encompassed by the Divine will.³⁶
 
 footnotes:
-³⁶ See R. Chayyim of Volozhin, Nefesh ha-Hayyim
+³⁶ See R. Chayyim of Volozhin, Nefesh ha-Hayyim, and R. Shneur Zalman of Liady, Likkutei Amarim (Tanya), especially part 1, ch. 5. For an introduction to the work of R. Chayyim, see Norman Lamm, Scholarship and Piety, in Faith and Doubt, Ktav 1971, 212–246.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 48
@@ -8388,10 +8380,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/48](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/48)
 
 
-Nor was this sentiment new in the eighteenth century. A midrash reports that “Ben Azzai was sitting expounding Torah and fire blazed around him.… He explained: I thread words of Torah onto the Prophets and words of the Prophets onto the Hagiographa, and the words of Torah are as joyful as when they were given at Sinai when they were given in fire.”³⁷ 16:4. “Oh how I love Thy law,” says the Psalmist, “It is my meditation all the day.”³⁸ Torah as the object of study, devotion, rhapsody is as old as Torah itself. What then is modern about *Halakhic Man*? What made a generation feel that R. Soloveitchik had broken the philosophical silence and spoken to his age?
+Nor was this sentiment new in the eighteenth century. A midrash reports that “Ben Azzai was sitting expounding Torah and fire blazed around him.… He explained: I thread words of Torah onto the Prophets and words of the Prophets onto the Hagiographa, and the words of Torah are as joyful as when they were given at Sinai when they were given in fire.”³⁷ “Oh how I love Thy law,” says the Psalmist, “It is my meditation all the day.”³⁸ Torah as the object of study, devotion, rhapsody is as old as Torah itself. What then is modern about *Halakhic Man*? What made a generation feel that R. Soloveitchik had broken the philosophical silence and spoken to his age?
 
 footnotes:
-³⁷ Leviticus Rabbah
+³⁷ Leviticus Rabbah 16:4.
 ³⁸ Psalms 119:97.
 
 
@@ -8409,10 +8401,10 @@ For there is no mistaking the fact. Despite its classical lineage, *Halakhic Man
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/50](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/50)
 
 
-First its religious hero, the archetypal man of halakhah, is a personality riven by conflict. This is, in fact, his singular glory, a cause for celebration: “Out of the contradictions and antimonies there emerges a radiant, holy personality whose soul has been purified in the furnace of struggle and opposition and redeemed in the fires of the torments of spiritual disharmony.”³⁹, 4.
+First its religious hero, the archetypal man of halakhah, is a personality riven by conflict. This is, in fact, his singular glory, a cause for celebration: “Out of the contradictions and antimonies there emerges a radiant, holy personality whose soul has been purified in the furnace of struggle and opposition and redeemed in the fires of the torments of spiritual disharmony.”³⁹
 
 footnotes:
-³⁹ Halakhic Man
+³⁹ Halakhic Man, 4.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 51
@@ -8420,10 +8412,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/51](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/51)
 
 
-This theme, a relatively minor one in *Halakhic Man*, was to become a *leitmotif* of the Rav. The conflicts are many: between the cognitive and religious sensibilities, between man as member of a species and man of God, between Majestic Man who creates and takes responsibility for the world, and Covenantal Man who is receptive, reflective and searches for communion.⁴⁰, op. cit. The man of faith is not at peace – not with himself, not with the world. In community he finds loneliness; in intimacy, distance; in speech, silence.
+This theme, a relatively minor one in *Halakhic Man*, was to become a *leitmotif* of the Rav. The conflicts are many: between the cognitive and religious sensibilities, between man as member of a species and man of God, between Majestic Man who creates and takes responsibility for the world, and Covenantal Man who is receptive, reflective and searches for communion.⁴⁰ The man of faith is not at peace – not with himself, not with the world. In community he finds loneliness; in intimacy, distance; in speech, silence.
 
 footnotes:
-⁴⁰ See The Lonely Man of Faith
+⁴⁰ See The Lonely Man of Faith, op. cit.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 52
@@ -8431,14 +8423,14 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/52](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/52)
 
 
-In part we recognise this thinking-in-oppositions as a heritage of the Brisk method of talmudic analysis, translated here into a ­psychological, existential plane. But it also takes its place in a wider dislocation of the religious personality since the eighteenth century. Not for nothing did Arthur Green call his study of the Chassidic Rebbe Nachman of Bratslav, *Tormented Master*, or Elie Weisel entitle one of his volumes, *Four Hasidic Masters and their Struggle against Melancholy*. A.J. Heschel’s last book was a study of the Rebbe of Kotzk and his face-to-face encounter with despair.⁴¹, Schocken, New York, 1981; Elie Wiesel, *Four Hassidic Masters and their Struggle against Melancholy*, Notre Dame Press, 1978; A. J. Heschel, *A Passion for Truth*, Secker and Warburg, London, 1974. These are the modern heroes of Judaism, men who stood at the edge of the abyss, conscious that beneath the thin surface of our interpreted world is the *tohu va vohu* of disorder and destruction.⁴² “Chaos and void lie in wait in the dark alleyways of reality and seek to undermine the absolute being, to profane the lustrous image of creation.”⁴³, 103. Perhaps R. Soloveitchik’s greatest contribution is to have brought this dark emotional world into the halakhic arena, making him the first non-Chassidic Rebbe. A sense of loneliness permeates his work, whether or not he is talking explicitly about it. There is little in *Halakhic Man*, where there could have been so much, about the delights of intellectual companionship, *chevrutah*. This is in strange contrast to talmudic Judaism itself, which has nothing positive to say about isolation. “There is either companionship or death,” said the rabbis;⁴⁴ 23a; see *Baba Batra* 16b. “A sword is upon those who sit alone and study Torah.”⁴⁵ 63b; *Ta’anit* 7a; *Makkot* 10a.
+In part we recognise this thinking-in-oppositions as a heritage of the Brisk method of talmudic analysis, translated here into a ­psychological, existential plane. But it also takes its place in a wider dislocation of the religious personality since the eighteenth century. Not for nothing did Arthur Green call his study of the Chassidic Rebbe Nachman of Bratslav, *Tormented Master*, or Elie Weisel entitle one of his volumes, *Four Hasidic Masters and their Struggle against Melancholy*. A.J. Heschel’s last book was a study of the Rebbe of Kotzk and his face-to-face encounter with despair.⁴¹ These are the modern heroes of Judaism, men who stood at the edge of the abyss, conscious that beneath the thin surface of our interpreted world is the *tohu va vohu* of disorder and destruction.⁴² “Chaos and void lie in wait in the dark alleyways of reality and seek to undermine the absolute being, to profane the lustrous image of creation.”⁴³ Perhaps R. Soloveitchik’s greatest contribution is to have brought this dark emotional world into the halakhic arena, making him the first non-Chassidic Rebbe. A sense of loneliness permeates his work, whether or not he is talking explicitly about it. There is little in *Halakhic Man*, where there could have been so much, about the delights of intellectual companionship, *chevrutah*. This is in strange contrast to talmudic Judaism itself, which has nothing positive to say about isolation. “There is either companionship or death,” said the rabbis;⁴⁴ “A sword is upon those who sit alone and study Torah.”⁴⁵
 
 footnotes:
-⁴¹ Arthur Green, Tormented Master, A Life of Rabbi Nachman of Bratslav
+⁴¹ Arthur Green, Tormented Master, A Life of Rabbi Nachman of Bratslav, Schocken, New York, 1981; Elie Wiesel, Four Hassidic Masters and their Struggle against Melancholy, Notre Dame Press, 1978; A. J. Heschel, A Passion for Truth, Secker and Warburg, London, 1974.
 ⁴² See Heschel, op. cit., 228–229.
-⁴³ Halakhic Man
-⁴⁴ Ta’anit
-⁴⁵ Berakhot
+⁴³ Halakhic Man, 103.
+⁴⁴ Ta’anit 23a; see Baba Batra 16b.
+⁴⁵ Berakhot 63b; Ta’anit 7a; Makkot 10a.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 53
@@ -8446,11 +8438,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/53](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/53)
 
 
-Modern halakhic man has friends: but they are people of the mind. He “embraces the entire company of the sages of the *masorah.*… He walks alongside Maimonides, listens to R. Akiva, senses the presence of Abaye and Rava.”⁴⁶, 120. But his peers are of the past; the present offers him little. The people around him are impatient, secular. “When the hour of estrangement strikes, the ordeal of the man of faith begins and he starts his withdrawal from society.… He returns, like Moses of old, to his solitary hiding and to the abode of loneliness.”⁴⁷ 65.
+Modern halakhic man has friends: but they are people of the mind. He “embraces the entire company of the sages of the *masorah.*… He walks alongside Maimonides, listens to R. Akiva, senses the presence of Abaye and Rava.”⁴⁶ But his peers are of the past; the present offers him little. The people around him are impatient, secular. “When the hour of estrangement strikes, the ordeal of the man of faith begins and he starts his withdrawal from society.… He returns, like Moses of old, to his solitary hiding and to the abode of loneliness.”⁴⁷
 
 footnotes:
-⁴⁶ Halakhic Man
-⁴⁷ The Lonely Man of Faith,
+⁴⁶ Halakhic Man, 120.
+⁴⁷ The Lonely Man of Faith, 65.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 54
@@ -8458,10 +8450,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/54](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/54)
 
 
-Nothing in the classic literature of rabbinic Judaism dwells in this land of anguish, conflict, isolation, divided self.⁴⁸ Book 10; Judah ha-Levi, *Kuzari*, II, 50; M.T.*Hilkhot Deot* ch. 1. Being caught in the grip of powerful and conflicting emotions is a barrier to prophecy: Maimonides, *Shemoneh Perakim,* ch. 7. When R. Soloveitchik seeks a precedent he finds it in the prophets, or the voice of the lover in the Song of Songs, or in the image of Adam and Eve alone in the universe. His modernity consists in this, that his hero – so often reminiscent of Kierkegaard – lives in a world in which faith is uncommon: an act of choice made against the stream of his culture.⁴⁹
+Nothing in the classic literature of rabbinic Judaism dwells in this land of anguish, conflict, isolation, divided self.⁴⁸ When R. Soloveitchik seeks a precedent he finds it in the prophets, or the voice of the lover in the Song of Songs, or in the image of Adam and Eve alone in the universe. His modernity consists in this, that his hero – so often reminiscent of Kierkegaard – lives in a world in which faith is uncommon: an act of choice made against the stream of his culture.⁴⁹
 
 footnotes:
-⁴⁸ Not only in the talmudic literature. Compare the essentially harmonious conception of the ideal personality in Saadia Gaon, Emunot ve Deot
+⁴⁸ Not only in the talmudic literature. Compare the essentially harmonious conception of the ideal personality in Saadia Gaon, Emunot ve Deot Book 10; Judah ha-Levi, Kuzari, II, 50; M.T. Hilkhot Deot ch. 1. Being caught in the grip of powerful and conflicting emotions is a barrier to prophecy: Maimonides, Shemoneh Perakim, ch. 7.
 ⁴⁹ See, for further analysis, J. Sacks, “Alienation and Faith,” op. cit.
 
 
@@ -8479,10 +8471,10 @@ Not only in content do we sense this alienation, but in form as well. R. Solovei
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/56](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/56)
 
 
-Eugene Borowitz has pointed out the shortcoming of this philosophical method: “What remains missing in Rabbi Soloveitchik’s thinking is the way by which searching, critical moderns might come to such faith.” *Halakhic Man* shows us the inner workings of the rabbinic personality. But why should we want to become such a personality, if not because we were independently persuaded of the truth of its axioms – revelation, covenant, the historicity of Sinai? “Most Jews do not begin with his faith but might be open to argument seeking to demonstrate its reasonableness.”⁵⁰, 241. Yet argument of this conventional kind is precisely what is absent from the writings of the Rav. Nowhere does he adopt the stance of “Let me convince you of the truth of my faith.” Instead he invites us to enter his world, leaving it to us to decide – by conviction or commitment – whether we will finally care to share it with him.
+Eugene Borowitz has pointed out the shortcoming of this philosophical method: “What remains missing in Rabbi Soloveitchik’s thinking is the way by which searching, critical moderns might come to such faith.” *Halakhic Man* shows us the inner workings of the rabbinic personality. But why should we want to become such a personality, if not because we were independently persuaded of the truth of its axioms – revelation, covenant, the historicity of Sinai? “Most Jews do not begin with his faith but might be open to argument seeking to demonstrate its reasonableness.”⁵⁰ Yet argument of this conventional kind is precisely what is absent from the writings of the Rav. Nowhere does he adopt the stance of “Let me convince you of the truth of my faith.” Instead he invites us to enter his world, leaving it to us to decide – by conviction or commitment – whether we will finally care to share it with him.
 
 footnotes:
-⁵⁰ E. Borowitz, Choices in Modern Jewish Thought
+⁵⁰ E. Borowitz, Choices in Modern Jewish Thought, 241.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 57
@@ -8490,10 +8482,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/57](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/57)
 
 
-Occasionally he touches upon these questions, only to dismiss them out of hand. He tells us that “I have never been seriously troubled by the problem of the biblical doctrine of creation vis-à-vis the scientific story of evolution…I have not been perplexed by the impossibility of fitting the mystery of revelation into the framework of historical empiricism…I have not even been troubled by the theories of biblical criticism which contradict the very foundations upon which the sanctity and integrity of the Scriptures rest.”⁵¹, 8–9. It is not that he has easy answers, but that he knows that there are no answers, nor could there be. “Covenantal commitment eludes cognitive analysis by the *logos* and hence does not lend itself completely to the act of cultural translation. There are simply no cognitive categories in which the total commitment of the man of faith could be spelled out.”⁵²
+Occasionally he touches upon these questions, only to dismiss them out of hand. He tells us that “I have never been seriously troubled by the problem of the biblical doctrine of creation vis-à-vis the scientific story of evolution…I have not been perplexed by the impossibility of fitting the mystery of revelation into the framework of historical empiricism…I have not even been troubled by the theories of biblical criticism which contradict the very foundations upon which the sanctity and integrity of the Scriptures rest.”⁵¹ It is not that he has easy answers, but that he knows that there are no answers, nor could there be. “Covenantal commitment eludes cognitive analysis by the *logos* and hence does not lend itself completely to the act of cultural translation. There are simply no cognitive categories in which the total commitment of the man of faith could be spelled out.”⁵²
 
 footnotes:
-⁵¹ The Lonely Man of Faith
+⁵¹ The Lonely Man of Faith, 8–9.
 ⁵² Ibid., 60.
 
 
@@ -8502,10 +8494,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/58](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/58)
 
 
-This is the post-Kantian heritage, the end of an optimistic friendship between revelation and reason of which many of the medieval ­Jewish philosophers dreamed. We would be wrong to overdramatise the breakdown. On the one hand Maimonides himself was acutely conscious of the limits of human language in speaking about God; on the other R. Soloveitchik remains committed to the role of intellect in the religious life. What is modern is the feeling which keeps breaking through of the impossibility of communication at the level of faith. We cannot speak to the secularist; we cannot have meaningful dialogue with other faith communities;⁵³, op. cit., pp. 18–21. R. Soloveitchik does not in fact rule out the possibility of dialogue but insists that it should be a confrontation which establishes “our otherness as a metaphysical covenantal community.” as soon as we approach the “faith gesture,” conversation falters and lapses into misunderstanding and silence.
+This is the post-Kantian heritage, the end of an optimistic friendship between revelation and reason of which many of the medieval ­Jewish philosophers dreamed. We would be wrong to overdramatise the breakdown. On the one hand Maimonides himself was acutely conscious of the limits of human language in speaking about God; on the other R. Soloveitchik remains committed to the role of intellect in the religious life. What is modern is the feeling which keeps breaking through of the impossibility of communication at the level of faith. We cannot speak to the secularist; we cannot have meaningful dialogue with other faith communities;⁵³ as soon as we approach the “faith gesture,” conversation falters and lapses into misunderstanding and silence.
 
 footnotes:
-⁵³ Confrontation
+⁵³ Confrontation, op. cit., pp. 18–21. R. Soloveitchik does not in fact rule out the possibility of dialogue but insists that it should be a confrontation which establishes “our otherness as a metaphysical covenantal community.”
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 59
@@ -8513,10 +8505,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/59](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/59)
 
 
-The most the modern halakhic Jew can say is: Here I stand. This is my vision. Perhaps that is all he could ever say. But never before were we so conscious of the limits of argument, the privacy of faith.⁵⁴ as objectification-through-action – all militate against religious subjectivity. It is just that the public language of a secular culture is unsympathetic to the aspirations of the man of faith and sees them as “absurd,” “insane,” “mad,” “unpardonable” and “foolish (*Lonely Man of Faith*, 61–62).
+The most the modern halakhic Jew can say is: Here I stand. This is my vision. Perhaps that is all he could ever say. But never before were we so conscious of the limits of argument, the privacy of faith.⁵⁴
 
 footnotes:
-⁵⁴ Privacy as distinct from subjectivity. The key concepts of the halakhic system – revelation, tradition, law, intellect, and mitzvah
+⁵⁴ Privacy as distinct from subjectivity. The key concepts of the halakhic system – revelation, tradition, law, intellect, and mitzvah as objectification-through-action – all militate against religious subjectivity. It is just that the public language of a secular culture is unsympathetic to the aspirations of the man of faith and sees them as “absurd,” “insane,” “mad,” “unpardonable” and “foolish (Lonely Man of Faith, 61–62).
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 60
@@ -8525,10 +8517,10 @@ footnotes:
 
 
 **Tragedy and *Kaddish***
-The third mark of the modernity of *Halakhic Man* is to be found in what it does not say. The kabbalists spoke of a time when the empty spaces between the letters of the Torah would be as lucid as the letters themselves.⁵⁵, Schocken, New York, 1972, 81–82. R. Soloveitchik’s empty spaces are eloquent.
+The third mark of the modernity of *Halakhic Man* is to be found in what it does not say. The kabbalists spoke of a time when the empty spaces between the letters of the Torah would be as lucid as the letters themselves.⁵⁵ R. Soloveitchik’s empty spaces are eloquent.
 
 footnotes:
-⁵⁵ A statement attributed to R. Levi Yitzchak of Berditchev. See Gershom Scholem, On the Kabbalah and its Symbolism
+⁵⁵ A statement attributed to R. Levi Yitzchak of Berditchev. See Gershom Scholem, On the Kabbalah and its Symbolism, Schocken, New York, 1972, 81–82.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 61
@@ -8544,10 +8536,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/62](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/62)
 
 
-R. Soloveitchik has defined the saying of *kaddish* as “courageous and heroic mourning” in which grief is transcended and we affirm that “However terrifying the grave is, however nonsensical and absurd everything appears…we declare and profess publicly and solemnly that we are not giving up, that we are not surrendering, that we will carry on the work of our ancestors as if nothing had happened, that we will not be satisfied with less than the full realization of the ultimate goal.”⁵⁶, op. cit., 20.
+R. Soloveitchik has defined the saying of *kaddish* as “courageous and heroic mourning” in which grief is transcended and we affirm that “However terrifying the grave is, however nonsensical and absurd everything appears…we declare and profess publicly and solemnly that we are not giving up, that we are not surrendering, that we will carry on the work of our ancestors as if nothing had happened, that we will not be satisfied with less than the full realization of the ultimate goal.”⁵⁶
 
 footnotes:
-⁵⁶ “A Eulogy for the Talner Rebbe” in Shiurei Ha Rav
+⁵⁶ “A Eulogy for the Talner Rebbe” in Shiurei Ha Rav, op. cit., 20.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 14; Rabbi Joseph B Soloveitchik; Halakhic Man 63
@@ -8571,10 +8563,10 @@ How so? It is as if, by constructing in the mind the ideal world of the halakhic
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/65](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2014%3B%20Rabbi%20Joseph%20B%20Soloveitchik%3B%20Halakhic%20Man/r/65)
 
 
-One contemporary scholar has suggested that the formation of the Mishnah in the wake of the destruction of the Temple follows the same psychological course. There were two responses – apocalypse and Gnosticism – which took that historical event to be of cosmic significance. But there was a third, chosen by the rabbis of the Mishnah, which responded to history by retreating from history. The rabbis’ “deepest yearning is not for historical change but for ahistorical stasis.”⁵⁷, University of Chicago Press, 1981, 27. Jerusalem lay in ruins, but survives in the Mishnah as “a city of the mind, a particular place, framed in all due locative dimensions and requisite spatial descriptions, which, in fact, existed nowhere but in the mind, which by nature is utopian.”⁵⁸ The resemblance between this and R. Soloveitchik’s characterisation of the halakhic universe is uncanny.
+One contemporary scholar has suggested that the formation of the Mishnah in the wake of the destruction of the Temple follows the same psychological course. There were two responses – apocalypse and Gnosticism – which took that historical event to be of cosmic significance. But there was a third, chosen by the rabbis of the Mishnah, which responded to history by retreating from history. The rabbis’ “deepest yearning is not for historical change but for ahistorical stasis.”⁵⁷ Jerusalem lay in ruins, but survives in the Mishnah as “a city of the mind, a particular place, framed in all due locative dimensions and requisite spatial descriptions, which, in fact, existed nowhere but in the mind, which by nature is utopian.”⁵⁸ The resemblance between this and R. Soloveitchik’s characterisation of the halakhic universe is uncanny.
 
 footnotes:
-⁵⁷ Jacob Neusner, Judaism: the Evidence of the Mishnah
+⁵⁷ Jacob Neusner, Judaism: the Evidence of the Mishnah, University of Chicago Press, 1981, 27.
 ⁵⁸ Ibid., 47.
 
 
@@ -8636,13 +8628,13 @@ B. Soloveitchik’s Early Epistemology**
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/2](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/2)
 
 
-In 1941, Rabbi Joseph B. Soloveitchik succeeded his late father as professor of Talmud at the Rabbi Isaac Elchanan Theological Seminary. In 1944, he published the now famous essay *Ish Ha-Halakhah*,¹ 1:3–4, New York, 1944. an epic phenomenological study of the halakhic personality. From then on, for twenty years, almost nothing appeared until “Confrontation”² 6:2, (Summer 1964), 5–28. – which argued the impossibility of theological interfaith dialogue – laid the ground for “The Lonely Man of Faith”³ 7:2, (Summer 1965), 5–67. a year later. This article, at one level an analysis of the perennial conflicts of the *homo religiosus*, at another a prescient critique of what has subsequently come to be known as “civil religion,”⁴, University of California Press, 1983; Jonathan S. Woocher, *Sacred Survival: The Civil Religion of American Jews*, Indiana University Press, 1986. The description given by Woocher of American Civil Judaism exactly mirrors the religion of majestic man described in the last twelve pages of “The Lonely Man of Faith.” firmly established Rabbi Soloveitchik as the outstanding Orthodox philosopher of the age.
+In 1941, Rabbi Joseph B. Soloveitchik succeeded his late father as professor of Talmud at the Rabbi Isaac Elchanan Theological Seminary. In 1944, he published the now famous essay *Ish Ha-Halakhah*,¹ an epic phenomenological study of the halakhic personality. From then on, for twenty years, almost nothing appeared until “Confrontation”² – which argued the impossibility of theological interfaith dialogue – laid the ground for “The Lonely Man of Faith”³ a year later. This article, at one level an analysis of the perennial conflicts of the *homo religiosus*, at another a prescient critique of what has subsequently come to be known as “civil religion,”⁴ firmly established Rabbi Soloveitchik as the outstanding Orthodox philosopher of the age.
 
 footnotes:
-¹ Published in Talpiot
-² Published in Tradition
-³ Published in Tradition
-⁴ See Charles Liebman and Eliezer Don-Yehiya, Civil Religion in Israel: Traditional Judaism and Political Culture in the Jewish State
+¹ Published in Talpiot 1:3–4, New York, 1944.
+² Published in Tradition 6:2, (Summer 1964), 5–28.
+³ Published in Tradition 7:2, (Summer 1965), 5–67.
+⁴ See Charles Liebman and Eliezer Don-Yehiya, Civil Religion in Israel: Traditional Judaism and Political Culture in the Jewish State, University of California Press, 1983; Jonathan S. Woocher, Sacred Survival: The Civil Religion of American Jews, Indiana University Press, 1986. The description given by Woocher of American Civil Judaism exactly mirrors the religion of majestic man described in the last twelve pages of “The Lonely Man of Faith.”
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 3
@@ -8650,12 +8642,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/3](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/3)
 
 
-To the initiated, however, he had held that position long before. Already by 1963 he was included as one of the three Americans in Simon Noveck’s collection of *Great Jewish Thinkers of the Twentieth Century*⁵, B’nai B’rith, 1963, 281–297. and Aharon Lichtenstein’s essay in that volume did much to project his thought to a wider audience. Those who were familiar with his philosophical positions at that stage knew them as *Torah shebe’al peh*, through the spoken medium of lectures, *derashot* and *shiurim.* Lichtenstein explained that this was not to be taken as a distaste for the act of writing, but rather as a perfectionist’s reluctance to publish. “The fact is, that although R. Soloveitchik has published very little, he has written a great deal.”⁶ Eugene Borowitz wrote that “I have been present when he has lectured by utilizing a portion of a sizable manuscript, but no book by him has appeared.”⁷, New York: Behrman House, 1983, 222. There was an air of mystery about this submerged iceberg of the unpublished corpus, added to by such tantalising hints, thrown out by Soloveitchik himself, as “The role of the multi-valued logic in Halakhah will be discussed by me, God willing, in a forthcoming paper.”⁸ This has now been at least somewhat dispelled by the publication of *The Halakhic Mind*.⁹
+To the initiated, however, he had held that position long before. Already by 1963 he was included as one of the three Americans in Simon Noveck’s collection of *Great Jewish Thinkers of the Twentieth Century*⁵ and Aharon Lichtenstein’s essay in that volume did much to project his thought to a wider audience. Those who were familiar with his philosophical positions at that stage knew them as *Torah shebe’al peh*, through the spoken medium of lectures, *derashot* and *shiurim.* Lichtenstein explained that this was not to be taken as a distaste for the act of writing, but rather as a perfectionist’s reluctance to publish. “The fact is, that although R. Soloveitchik has published very little, he has written a great deal.”⁶ Eugene Borowitz wrote that “I have been present when he has lectured by utilizing a portion of a sizable manuscript, but no book by him has appeared.”⁷ There was an air of mystery about this submerged iceberg of the unpublished corpus, added to by such tantalising hints, thrown out by Soloveitchik himself, as “The role of the multi-valued logic in Halakhah will be discussed by me, God willing, in a forthcoming paper.”⁸ This has now been at least somewhat dispelled by the publication of *The Halakhic Mind*.⁹
 
 footnotes:
-⁵ Simon Noveck (ed.), Great Jewish Thinkers of the Twentieth Century
+⁵ Simon Noveck (ed.), Great Jewish Thinkers of the Twentieth Century, B’nai B’rith, 1963, 281–297.
 ⁶ Ibid., 287.
-⁷ Eugene Borowitz, Choices in Modern Jewish Thought
+⁷ Eugene Borowitz, Choices in Modern Jewish Thought, New York: Behrman House, 1983, 222.
 ⁸ “The Lonely Man of Faith,” 51.
 ⁹ Published by Seth Press, distributed by The Free Press, 1986.
 
@@ -8665,13 +8657,13 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/4](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/4)
 
 
-This, the author notes, “was written in 1944 and is being published for the first time, without any revisions or additions.” It is a remarkable work, different in kind from his other writings: a sustained exposition of epistemology and the philosophy of science, quite devoid of the dialectical tension, rhapsodic prose,¹⁰, translated by Lawrence Kaplan, Jewish Publication Society of America, 1983, 77). One of the more interesting things about *Halakhic Man,* with its passionate rhetoric, is that it could not have been written by halakhic man. anecdotal digression and exegetical innovation that so animate the rest of his *oeuvre*. The most technical of his writings to appear thus far, it displays a yet more awesome command of the philosophical literature than that which astounded readers of *Ish Ha-Halakhah*. Most interesting, perhaps, is the reference in the footnote¹¹ to the essay *U-vikashetem Mi-Sham*, first published in 1978,¹² 47 (Tishri 5739), 1–83; subsequently in *Ish ha-Halakhah – Galui ve-Nistar*, Jerusalem: World Zionist Organisation, 1979, 115–235. The section on *shinui* and *chiddush* to which Soloveitchik alludes in *The Halakhic Mind* is to be found in the latter, pages 204–207. which contains some of Soloveitchik’s most profound theological reflections. It is now clear that a draft of this essay existed in the early forties,¹³, under the title of *Ish ha-Elokim*, was “already written in the years following the appearance of [*Ish ha-Halakhah*].” Aviezer Ravitzky, “Rabbi J.B. Soloveitchik on Human Knowledge: Between Maimonidean and neo-Kantian Philosophy,” *Modern Judaism* 6:2 (May 1986), 157–188, note 17. The present version was clearly written later, and is perhaps a reworking of several papers. and thus a much more complete picture of those years is beginning to emerge.
+This, the author notes, “was written in 1944 and is being published for the first time, without any revisions or additions.” It is a remarkable work, different in kind from his other writings: a sustained exposition of epistemology and the philosophy of science, quite devoid of the dialectical tension, rhapsodic prose,¹⁰ anecdotal digression and exegetical innovation that so animate the rest of his *oeuvre*. The most technical of his writings to appear thus far, it displays a yet more awesome command of the philosophical literature than that which astounded readers of *Ish Ha-Halakhah*. Most interesting, perhaps, is the reference in the footnote¹¹ to the essay *U-vikashetem Mi-Sham*, first published in 1978,¹² which contains some of Soloveitchik’s most profound theological reflections. It is now clear that a draft of this essay existed in the early forties,¹³ and thus a much more complete picture of those years is beginning to emerge.
 
 footnotes:
-¹⁰ “[Halakhic man’s] affective life is characterized by a fine equilibrium, a stoic tranquility” (Halakhic Man
+¹⁰ “[Halakhic man’s] affective life is characterized by a fine equilibrium, a stoic tranquility” (Halakhic Man, translated by Lawrence Kaplan, Jewish Publication Society of America, 1983, 77). One of the more interesting things about Halakhic Man, with its passionate rhetoric, is that it could not have been written by halakhic man.
 ¹¹ Note 98, 130.
-¹² First published in Ha-Darom
-¹³ Aviezer Ravitsky notes that an early version of U-vikashtem Misham
+¹² First published in Ha-Darom 47 (Tishri 5739), 1–83; subsequently in Ish ha-Halakhah – Galui ve-Nistar, Jerusalem: World Zionist Organisation, 1979, 115–235. The section on shinui and chiddush to which Soloveitchik alludes in The Halakhic Mind is to be found in the latter, pages 204–207.
+¹³ Aviezer Ravitsky notes that an early version of U-vikashtem Misham, under the title of Ish ha-Elokim, was “already written in the years following the appearance of [Ish ha-Halakhah].” Aviezer Ravitzky, “Rabbi J.B. Soloveitchik on Human Knowledge: Between Maimonidean and neo-Kantian Philosophy,” Modern Judaism 6:2 (May 1986), 157–188, note 17. The present version was clearly written later, and is perhaps a reworking of several papers.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 5
@@ -8680,10 +8672,10 @@ footnotes:
 
 
 **Epistemological Foundations**
-The long period between 1944 and 1964 during which no major writings of Soloveitchik were published led to a conception of his thought, based solely on *Ish Ha-Halakhah*, which had to be radically revised on the appearance of “The Lonely Man of Faith.” Here, and even more so in the essays published thirteen years later in *Tradition*,¹⁴ 17:2 (Spring 1978), 1–83. was an existentialism of divided selfhood and ceaseless conflict. The man of faith, wrote Soloveitchik, was condemned to move between the “majestic” and “covenantal” communities, “commanded to move on before he manages to strike roots in either,” an eternally wandering Aramean.¹⁵ Or as he was subsequently to write, yet more dramatically, “Man is a dialectical being; an inner schism runs through his personality at every level.… Judaic dialectic, unlike the Hegelian, is irreconcilable and hence interminable. Judaism accepted a dialectic, consisting only of thesis and antithesis. The third Hegelian stage, that of reconciliation, is missing.”¹⁶
+The long period between 1944 and 1964 during which no major writings of Soloveitchik were published led to a conception of his thought, based solely on *Ish Ha-Halakhah*, which had to be radically revised on the appearance of “The Lonely Man of Faith.” Here, and even more so in the essays published thirteen years later in *Tradition*,¹⁴ was an existentialism of divided selfhood and ceaseless conflict. The man of faith, wrote Soloveitchik, was condemned to move between the “majestic” and “covenantal” communities, “commanded to move on before he manages to strike roots in either,” an eternally wandering Aramean.¹⁵ Or as he was subsequently to write, yet more dramatically, “Man is a dialectical being; an inner schism runs through his personality at every level.… Judaic dialectic, unlike the Hegelian, is irreconcilable and hence interminable. Judaism accepted a dialectic, consisting only of thesis and antithesis. The third Hegelian stage, that of reconciliation, is missing.”¹⁶
 
 footnotes:
-¹⁴ “The Community,” Majesty and Humility,” “Catharsis,” “Redemption, Prayer, Talmud Torah,” “A Tribute to the Rebbitzen of Talne,” Tradition
+¹⁴ “The Community,” Majesty and Humility,” “Catharsis,” “Redemption, Prayer, Talmud Torah,” “A Tribute to the Rebbitzen of Talne,” Tradition 17:2 (Spring 1978), 1–83.
 ¹⁵ “The Lonely Man of Faith,” 55.
 ¹⁶ “Majesty and Humility,” 25.
 
@@ -8693,10 +8685,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/6](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/6)
 
 
-This was not what readers of *Ish Ha-Halakhah* had expected. As Eugene Borowitz notes in reference to the earlier essay, “Most readers thought that Rabbi Soloveitchik had restated the *mitnagdic,* anti-Chassidic, tradition of Eastern Europe and wanted intellect, as utilized in *halakhic* reasoning and living, to be the central feature of modern Jewish life. When his later papers…it became clear that the early impression was wrong. While an overarching intellectuality is manifest in these later publications, they are concerned with facing the conflicted human situation depicted by modern existentialism, not arguing for a latter-day rationalism.”¹⁷ 223.
+This was not what readers of *Ish Ha-Halakhah* had expected. As Eugene Borowitz notes in reference to the earlier essay, “Most readers thought that Rabbi Soloveitchik had restated the *mitnagdic,* anti-Chassidic, tradition of Eastern Europe and wanted intellect, as utilized in *halakhic* reasoning and living, to be the central feature of modern Jewish life. When his later papers…it became clear that the early impression was wrong. While an overarching intellectuality is manifest in these later publications, they are concerned with facing the conflicted human situation depicted by modern existentialism, not arguing for a latter-day rationalism.”¹⁷
 
 footnotes:
-¹⁷ Choices in Modern Jewish Thought,
+¹⁷ Choices in Modern Jewish Thought, 223.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 7
@@ -8704,13 +8696,13 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/7](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/7)
 
 
-The discrepancies perplexed a number of commentators.¹⁸, The Free Press, 1985, 60–88. In his early writings, Hartman argues, Soloveitchik was “struggling to present halakhic man as an attractive model for Orthodox Judaism in the modern era.” In his later writings he “senses that if there were a total translation of the halakhic experience into Western rational categories, commitment to halakhah would be weakened” (84–85). For much of the rest of the book, Hartman takes issue with the turn in Soloveitchik’s thought. Was the life of faith consummated in a serene equilibrium, or destined to remain torn and divided? Was the man of faith essentially creative (Halakhic Man) or submissive (the Lonely Man of Faith)? Was there, or was there not, a higher synthesis between the messages of creation and revelation? Some suggested that in *Halakhic Man*, Soloveitchik was drawing an ideal type while in the “Lonely Man” he was projecting his personal spiritual dilemmas.¹⁹ 2:3 (October 1982), 227–272. Others argued that Halakhic Man was only the first typological stage in the religious life, and that his full development was closer to the Lonely Man of Faith.²⁰ 14:2 (Fall 1973), 43–64, on the basis of the essay “Al Ahavat ha-Torah u-Geulat Nefesh ha-Dor.” A third possibility was that the differences could be traced to the languages in which the various essays were published and the audiences to which they were addressed. In his English essays, Soloveitchik warned of the dangers implicit in secular culture and argued that it must be counterbalanced by a different set of values. In his Hebrew essays, speaking to members of the halakhic community, he could afford to be less critical and more harmonising.²¹,” *Mechkerei Yerushalayim be-Machshevet Yisrael*, 4:3–4 (1985), 327–339.
+The discrepancies perplexed a number of commentators.¹⁸ Was the life of faith consummated in a serene equilibrium, or destined to remain torn and divided? Was the man of faith essentially creative (Halakhic Man) or submissive (the Lonely Man of Faith)? Was there, or was there not, a higher synthesis between the messages of creation and revelation? Some suggested that in *Halakhic Man*, Soloveitchik was drawing an ideal type while in the “Lonely Man” he was projecting his personal spiritual dilemmas.¹⁹ Others argued that Halakhic Man was only the first typological stage in the religious life, and that his full development was closer to the Lonely Man of Faith.²⁰ A third possibility was that the differences could be traced to the languages in which the various essays were published and the audiences to which they were addressed. In his English essays, Soloveitchik warned of the dangers implicit in secular culture and argued that it must be counterbalanced by a different set of values. In his Hebrew essays, speaking to members of the halakhic community, he could afford to be less critical and more harmonising.²¹
 
 footnotes:
-¹⁸ In addition to the articles cited below, see David Hartman, A Living Covenant
-¹⁹ David Singer and Moshe Sokol, “Joseph Soloveitchik: Lonely Man of Faith,” Modern Judaism
-²⁰ Lawrence Kaplan, “The Religious Philosophy of Rabbi Joseph Soloveitchik,” Tradition
-²¹ Lawrence Kaplan, “Degamin shel ha-Adam ha-Dati ha-Idiah be-Hagut ha-Rav Yosef Dov Soloveitchik
+¹⁸ In addition to the articles cited below, see David Hartman, A Living Covenant, The Free Press, 1985, 60–88. In his early writings, Hartman argues, Soloveitchik was “struggling to present halakhic man as an attractive model for Orthodox Judaism in the modern era.” In his later writings he “senses that if there were a total translation of the halakhic experience into Western rational categories, commitment to halakhah would be weakened” (84–85). For much of the rest of the book, Hartman takes issue with the turn in Soloveitchik’s thought.
+¹⁹ David Singer and Moshe Sokol, “Joseph Soloveitchik: Lonely Man of Faith,” Modern Judaism 2:3 (October 1982), 227–272.
+²⁰ Lawrence Kaplan, “The Religious Philosophy of Rabbi Joseph Soloveitchik,” Tradition 14:2 (Fall 1973), 43–64, on the basis of the essay “Al Ahavat ha-Torah u-Geulat Nefesh ha-Dor.”
+²¹ Lawrence Kaplan, “Degamin shel ha-Adam ha-Dati ha-Idiah be-Hagut ha-Rav Yosef Dov Soloveitchik,” Mechkerei Yerushalayim be-Machshevet Yisrael, 4:3–4 (1985), 327–339.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 8
@@ -8718,11 +8710,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/8](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/8)
 
 
-Nor did these exhaust the possibilities. A recent study suggests that the difference lies between the *religious* personality as a general phenomenon – man as such, facing God, the world and his fellow man – and the *halakhic* personality as a specifically Jewish mode of resolving the tensions of the former.²² Borowitz himself supplied the simplest solution. Soloveitchik had simply changed his mind: “We cannot now know if there have been major shifts in his thought over these four decades or whether the progress of his thought has come about by slow evolution.”²³, 223.
+Nor did these exhaust the possibilities. A recent study suggests that the difference lies between the *religious* personality as a general phenomenon – man as such, facing God, the world and his fellow man – and the *halakhic* personality as a specifically Jewish mode of resolving the tensions of the former.²² Borowitz himself supplied the simplest solution. Soloveitchik had simply changed his mind: “We cannot now know if there have been major shifts in his thought over these four decades or whether the progress of his thought has come about by slow evolution.”²³
 
 footnotes:
 ²² Aviezer Ravitsky, loc. cit.
-²³ Choices in Modern Jewish Thought
+²³ Choices in Modern Jewish Thought, 223.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 9
@@ -8750,10 +8742,10 @@ The programme of *The Halakhic Mind* is essentially prior to both these enterpri
 
 
 **Cognitive Pluralism**
-The central argument of *The Halakhic Mind* is that religion constitutes an *autonomous cognitive domain*. Soloveitchik has no taste for apologetics, for the justification of religion in terms drawn from outside itself. He notes “the passionate desire of every philosopher of religion to legitimate the cognitive validity and truthfulness of religious propositions. Yet the problem of evidence in religion will never be solved. The believer does not miss philosophic legitimation; the skeptic will never be satisfied with any cognitive demonstration.”²⁵, 118, note 58.
+The central argument of *The Halakhic Mind* is that religion constitutes an *autonomous cognitive domain*. Soloveitchik has no taste for apologetics, for the justification of religion in terms drawn from outside itself. He notes “the passionate desire of every philosopher of religion to legitimate the cognitive validity and truthfulness of religious propositions. Yet the problem of evidence in religion will never be solved. The believer does not miss philosophic legitimation; the skeptic will never be satisfied with any cognitive demonstration.”²⁵
 
 footnotes:
-²⁵ The Halakhic Mind
+²⁵ The Halakhic Mind, 118, note 58.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 12
@@ -8761,11 +8753,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/12](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/12)
 
 
-In the past, rationalisation had distorted the presentation of Judaism. Soloveitchik singles out for criticism – in terms highly reminiscent of Samson Raphael Hirsch²⁶, translated by J. Breuer and B. Drachman, New York: Feldheim, 1960, 117–132. and Abraham Isaac Kook²⁷ translated in Ben Zion Bokser, *Abraham Isaac Kook*, London: SPCK, 1979, 303–305. – Maimonides’ treatment, in *Guide for the Perplexed*, of the reasons of the commandments. “In rationalising the commandments genetically, Maimonides developed a religious ‘instrumentalism.’
+In the past, rationalisation had distorted the presentation of Judaism. Soloveitchik singles out for criticism – in terms highly reminiscent of Samson Raphael Hirsch²⁶ and Abraham Isaac Kook²⁷ – Maimonides’ treatment, in *Guide for the Perplexed*, of the reasons of the commandments. “In rationalising the commandments genetically, Maimonides developed a religious ‘instrumentalism.’
 
 footnotes:
-²⁶ Samson Raphael Hirsch, The Nineteen Letters
-²⁷ R. Abraham Isaac Ha-Cohen Kook, Talelei Orot,
+²⁶ Samson Raphael Hirsch, The Nineteen Letters, translated by J. Breuer and B. Drachman, New York: Feldheim, 1960, 117–132.
+²⁷ R. Abraham Isaac Ha-Cohen Kook, Talelei Orot, translated in Ben Zion Bokser, Abraham Isaac Kook, London: SPCK, 1979, 303–305.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 13
@@ -8773,11 +8765,11 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/13](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/13)
 
 
-Causality reverted to teleology…and Jewish religion was converted into technical wisdom.”²⁸, 91–99. He had subjected them to interpretation in terms foreign to themselves. He had sought the “why” instead of the “what,” a failing he avoided in the *Mishneh Torah*.²⁹ (M.T. *Teshuvah* 3:4; *Mikvaot* 11:12) as signifying “descriptive hermeneutics.”
+Causality reverted to teleology…and Jewish religion was converted into technical wisdom.”²⁸ He had subjected them to interpretation in terms foreign to themselves. He had sought the “why” instead of the “what,” a failing he avoided in the *Mishneh Torah*.²⁹
 
 footnotes:
-²⁸ The Halakhic Mind
-²⁹ Soloveitchik offers here a fascinating analysis of Maimonides’ use of the term remez
+²⁸ The Halakhic Mind, 91–99.
+²⁹ Soloveitchik offers here a fascinating analysis of Maimonides’ use of the term remez (M.T. Teshuvah 3:4; Mikvaot 11:12) as signifying “descriptive hermeneutics.”
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 14
@@ -8793,10 +8785,10 @@ The avoidance of rationalisation does not mean the suspension of the rational. S
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/15](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/15)
 
 
-The first and last sentences of *The Halakhic Mind* define the challenge: “It would be difficult to distinguish any epoch in the history of philosophy more amenable to the mediating *homo religiosus* than that of today.… Out of the sources of Halakhah, a new world view awaits formulation.”³⁰, 3, 102. The argument between is devoted to two questions: How has this happened? And what would be the shape of a religious philosophy that took advantage of it?
+The first and last sentences of *The Halakhic Mind* define the challenge: “It would be difficult to distinguish any epoch in the history of philosophy more amenable to the mediating *homo religiosus* than that of today.… Out of the sources of Halakhah, a new world view awaits formulation.”³⁰ The argument between is devoted to two questions: How has this happened? And what would be the shape of a religious philosophy that took advantage of it?
 
 footnotes:
-³⁰ The Halakhic Mind
+³⁰ The Halakhic Mind, 3, 102.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 16
@@ -8914,12 +8906,12 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/26](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/26)
 
 
-Third, there is a surprising but unmistakable echo of Samson Raphael Hirsch in the book’s closing pages. There is the same attack on Maimonides and others (Mendelssohn for Hirsch, Hermann Cohen for Soloveitchik) for interpreting Judaism through non-Jewish concepts. There is the same call “to know Judaism out of itself.”⁴³, 127. Hirsch writes that “the Bible…should be studied as the foundation of a new science. Nature should be contemplated with the spirit of David.”⁴⁴ For “Bible” read “halakhah” and we have the programme of *The Halakhic Mind*. Soloveitchik’s critique of religious liberalism is mounted on the same foundation as Hirsch’s critique of the Science of Judaism,⁴⁵, translated by I. Grunfeld, London: Soncino, 1959, vol. 2, 285–286. namely that any philosophical study of Judaism must live in the details of the text and command and be built bit by bit through an extended effort of exegesis.
+Third, there is a surprising but unmistakable echo of Samson Raphael Hirsch in the book’s closing pages. There is the same attack on Maimonides and others (Mendelssohn for Hirsch, Hermann Cohen for Soloveitchik) for interpreting Judaism through non-Jewish concepts. There is the same call “to know Judaism out of itself.”⁴³ Hirsch writes that “the Bible…should be studied as the foundation of a new science. Nature should be contemplated with the spirit of David.”⁴⁴ For “Bible” read “halakhah” and we have the programme of *The Halakhic Mind*. Soloveitchik’s critique of religious liberalism is mounted on the same foundation as Hirsch’s critique of the Science of Judaism,⁴⁵ namely that any philosophical study of Judaism must live in the details of the text and command and be built bit by bit through an extended effort of exegesis.
 
 footnotes:
-⁴³ Samson Raphael Hirsch, The Nineteen Letters
+⁴³ Samson Raphael Hirsch, The Nineteen Letters, 127.
 ⁴⁴ Ibid.
-⁴⁵ Samson Raphael Hirsch, Judaism Eternal
+⁴⁵ Samson Raphael Hirsch, Judaism Eternal, translated by I. Grunfeld, London: Soncino, 1959, vol. 2, 285–286.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 27
@@ -8935,10 +8927,10 @@ Indeed, even the weaknesses of *The Halakhic Mind* mirror those of Hirsch. There
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/28](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/28)
 
 
-Fourth, inevitably, the book has a somewhat dated feel about it. For those raised in the atmosphere of Wittgenstein’s *Philosophical Investigations*, philosophical pluralism is not the Copernican revolution it may have seemed forty years ago. Nor is science, after T.S. Kuhn’s *The Structure of Scientific Revolutions* (1962), the pristine paradigm of knowledge it once was. Indeed, the “scientific” outlook – cognition, control, creation – came to seem, to Soloveitchik of “The Lonely Man of Faith,” a more threatening force than the subjective religiosity he attacked in *The Halakhic Mind* and *Ish Ha-Halakhah*. Had Hans Georg Gadamer’s *Truth and Method* (1960) been available two decades earlier, one of the central arguments of *The Halakhic Mind* (the opposition between physics and modern humanistic sciences⁴⁶, 30–36.) might not have been necessary. None of this is to say that Soloveitchik’s case has been rendered obsolete. To the contrary, it has been reinforced to the point where it may have been rendered redundant. But the book will remain invaluable as his most explicit methodological statement, his point of departure, the external justification he gave for his long journey inward to a disciplined Jewish subjectivity.
+Fourth, inevitably, the book has a somewhat dated feel about it. For those raised in the atmosphere of Wittgenstein’s *Philosophical Investigations*, philosophical pluralism is not the Copernican revolution it may have seemed forty years ago. Nor is science, after T.S. Kuhn’s *The Structure of Scientific Revolutions* (1962), the pristine paradigm of knowledge it once was. Indeed, the “scientific” outlook – cognition, control, creation – came to seem, to Soloveitchik of “The Lonely Man of Faith,” a more threatening force than the subjective religiosity he attacked in *The Halakhic Mind* and *Ish Ha-Halakhah*. Had Hans Georg Gadamer’s *Truth and Method* (1960) been available two decades earlier, one of the central arguments of *The Halakhic Mind* (the opposition between physics and modern humanistic sciences⁴⁶) might not have been necessary. None of this is to say that Soloveitchik’s case has been rendered obsolete. To the contrary, it has been reinforced to the point where it may have been rendered redundant. But the book will remain invaluable as his most explicit methodological statement, his point of departure, the external justification he gave for his long journey inward to a disciplined Jewish subjectivity.
 
 footnotes:
-⁴⁶ The Halakhic Mind
+⁴⁶ The Halakhic Mind, 30–36.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 29
@@ -8947,10 +8939,10 @@ footnotes:
 
 
 **Liberation and Privation**
-*The Halakhic Mind* is a deeply impressive work, furnishing new evidence of Rabbi Soloveitchik’s unrivalled mastery of secular sources and disclosing a tone of voice we had not heard before, the Dr. Soloveitchik of Berlin rather than the Rav of Yeshiva University. It will raise two questions: Does it succeed in its own terms,⁴⁷, 1986, 127–128. in providing a philosophical justification for the cognitive autonomy of religion? And, what light does it shed on Soloveitchik’s other works and his intellectual development? Both are beyond the scope of this review and the competence of this reviewer. Some tentative speculations, though, seem inescapable.
+*The Halakhic Mind* is a deeply impressive work, furnishing new evidence of Rabbi Soloveitchik’s unrivalled mastery of secular sources and disclosing a tone of voice we had not heard before, the Dr. Soloveitchik of Berlin rather than the Rav of Yeshiva University. It will raise two questions: Does it succeed in its own terms,⁴⁷ in providing a philosophical justification for the cognitive autonomy of religion? And, what light does it shed on Soloveitchik’s other works and his intellectual development? Both are beyond the scope of this review and the competence of this reviewer. Some tentative speculations, though, seem inescapable.
 
 footnotes:
-⁴⁷ For some other questions, see Steven S Schwarzschild’s review of The Halakhic Mind
+⁴⁷ For some other questions, see Steven S Schwarzschild’s review of The Halakhic Mind, 1986, 127–128.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 30
@@ -8958,10 +8950,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/30](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/30)
 
 
-First, Soloveitchik insists at critical stages of the argument that the pluralism he is endorsing is nonetheless a form of *realism*. It corresponds to something real in the world. It is not pragmatism. It does not deny the absolute character of Being. “Teleological heterogeneity…does not invalidate the cognitive act, for, in the final analysis pluralism is founded on reality itself.… Pluralism asserts only that the object reveals itself in manifold ways to the subject, and that a certain *telos* corresponds to each of these ontological manifestations.”⁴⁸, 16.
+First, Soloveitchik insists at critical stages of the argument that the pluralism he is endorsing is nonetheless a form of *realism*. It corresponds to something real in the world. It is not pragmatism. It does not deny the absolute character of Being. “Teleological heterogeneity…does not invalidate the cognitive act, for, in the final analysis pluralism is founded on reality itself.… Pluralism asserts only that the object reveals itself in manifold ways to the subject, and that a certain *telos* corresponds to each of these ontological manifestations.”⁴⁸
 
 footnotes:
-⁴⁸ The Halakhic Mind
+⁴⁸ The Halakhic Mind, 16.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 31
@@ -8969,10 +8961,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/31](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/31)
 
 
-Yet the very force of the argument suggests that reality can be sliced up and interpreted in infinitely many ways. And if reality corresponds to each of them, is it significant to say that it corresponds to any? This is the conclusion reached by Richard Rorty in his *Philosophy and the Mirror of Nature* (1980), a work which in many ways parallels *The Halakhic Mind*. Rorty’s remarks on the implications of twentieth-century philosophy are directly relevant and challenging. “It would make for philosophical clarity if we just *gave* the notion of ‘cognition’ to predictive science, and stopped worrying about ‘alternative cognitive methods.’ The word *knowledge* would not seem worth fighting over were it not for the Kantian tradition that to be a philosopher is to have a ‘theory of knowledge.’”⁴⁹, Oxford: Blackwell, 1980, 356.
+Yet the very force of the argument suggests that reality can be sliced up and interpreted in infinitely many ways. And if reality corresponds to each of them, is it significant to say that it corresponds to any? This is the conclusion reached by Richard Rorty in his *Philosophy and the Mirror of Nature* (1980), a work which in many ways parallels *The Halakhic Mind*. Rorty’s remarks on the implications of twentieth-century philosophy are directly relevant and challenging. “It would make for philosophical clarity if we just *gave* the notion of ‘cognition’ to predictive science, and stopped worrying about ‘alternative cognitive methods.’ The word *knowledge* would not seem worth fighting over were it not for the Kantian tradition that to be a philosopher is to have a ‘theory of knowledge.’”⁴⁹
 
 footnotes:
-⁴⁹ Richard Rorty, Philosophy and the Mirror of Nature
+⁴⁹ Richard Rorty, Philosophy and the Mirror of Nature, Oxford: Blackwell, 1980, 356.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 32
@@ -8980,10 +8972,10 @@ footnotes:
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/32](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/32)
 
 
-Closely related to this is Soloveitchik’s demonstration that religion is indeed cognitive, namely that its mental acts are *intentional* or “coordinated with an object.” He alludes, in footnotes, to the problematic nature of the demonstration. Brentano denied that intentional acts were cognitive; Scheler disagreed; Soloveitchik declares his indebtedness to Scheler.⁵⁰, 41–44, 116 (note 50), 120 (note 62). But this spreads the net of cognition very wide indeed – to all mental acts – and would not justify the conclusion he wants to reach, namely, that some forms of religion are more cognitive than others, halakhic Judaism most of all.
+Closely related to this is Soloveitchik’s demonstration that religion is indeed cognitive, namely that its mental acts are *intentional* or “coordinated with an object.” He alludes, in footnotes, to the problematic nature of the demonstration. Brentano denied that intentional acts were cognitive; Scheler disagreed; Soloveitchik declares his indebtedness to Scheler.⁵⁰ But this spreads the net of cognition very wide indeed – to all mental acts – and would not justify the conclusion he wants to reach, namely, that some forms of religion are more cognitive than others, halakhic Judaism most of all.
 
 footnotes:
-⁵⁰ The Halakhic Mind
+⁵⁰ The Halakhic Mind, 41–44, 116 (note 50), 120 (note 62).
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 33
@@ -9019,10 +9011,10 @@ The transition from nineteenth-century liberalism to twentieth-century pluralism
 [https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/36](https://torahapp.org/share/book/Tradition%20in%20an%20Untraditional%20Age/s/THINKERS,_Chapter%2015%3B%20Rabbi%20Joseph%20B%20Soloveitchik%27s%20Early%20Epistemology/r/36)
 
 
-But the pluralism of knowledge was mirrored in society. It had correlatives in the real world. The single universe of pre-modernity – the universe inhabited by Maimonides, in which the God of Abraham and of Aristotle were indeed one; the universe in which science, philosophy and religion competed in a single arena; the universe whose last Jewish inhabitant was Rav Abraham Isaac Kook – was shattered. In its place were not merely pluralities of thought-worlds, but of identities, roles and lifestyles as well. Consider the markers of modernity invoked by one major sociological study: “plurality of life-worlds,” “dichotomy of public and private spheres” and “multi-relational synchronization.” Personal identity is “peculiarly open, differentiated, reflective, individuated.” Modern man is afflicted with a “permanent identity crisis,” and suffers “from a deepening condition of ‘homelessness.’”⁵³, London: Penguin Books, 1973, 62–77. This world is instantly recognisable. It is the world of “The Lonely Man of Faith.”
+But the pluralism of knowledge was mirrored in society. It had correlatives in the real world. The single universe of pre-modernity – the universe inhabited by Maimonides, in which the God of Abraham and of Aristotle were indeed one; the universe in which science, philosophy and religion competed in a single arena; the universe whose last Jewish inhabitant was Rav Abraham Isaac Kook – was shattered. In its place were not merely pluralities of thought-worlds, but of identities, roles and lifestyles as well. Consider the markers of modernity invoked by one major sociological study: “plurality of life-worlds,” “dichotomy of public and private spheres” and “multi-relational synchronization.” Personal identity is “peculiarly open, differentiated, reflective, individuated.” Modern man is afflicted with a “permanent identity crisis,” and suffers “from a deepening condition of ‘homelessness.’”⁵³ This world is instantly recognisable. It is the world of “The Lonely Man of Faith.”
 
 footnotes:
-⁵³ P.L. Berger, B. Berger and H. Kellner, The Homeless Mind
+⁵³ P.L. Berger, B. Berger and H. Kellner, The Homeless Mind, London: Penguin Books, 1973, 62–77.
 
 
 ###### Tradition in an Untraditional Age, THINKERS, Chapter 15; Rabbi Joseph B Soloveitchik's Early Epistemology 37

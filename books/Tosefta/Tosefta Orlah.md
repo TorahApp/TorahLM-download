@@ -29,7 +29,10 @@ Version (En): Sefaria Community Translation (Segments: 8)
 הנוטע לסייג לקורות ולעצים פטור מן הערלה אמר רבן שמעון בן גמליאל בד"א בזמן שנטע לסייג ולקורות ולעצים דבר הראוי להם אבל נטע לסייג ולקורות לעצים דבר שאין ראוי להם חייב בערלה נטעו לעצים וחשב עליו לאכילה מאימתי מונה לו משעת נטיעתו.
 
 
-One who plants [a fruit tree] to make a fence, for beams, or for firewood*, it is exempt from orlah. Said Rabban Shimon ben Gamaliel, to what case do these words apply? To a situation where he planted [a fruit tree] to make a fence, for beams, or for firewood, which are things that are fitting for [such trees]. But if he planted to make a fence, for beams, or for firewood, which are things that are not fitting for [such trees], he is liable in orlah. [If] he planted it for firewood, and then he reconsidered and [decided that the tree would be] for eating, from what time does he [begin to] count it[s years]? From the moment that he planted it.
+One who plants [a fruit tree] to make a fence, for beams, or for firewood¹, it is exempt from orlah. Said Rabban Shimon ben Gamaliel, to what case do these words apply? To a situation where he planted [a fruit tree] to make a fence, for beams, or for firewood, which are things that are fitting for [such trees]. But if he planted to make a fence, for beams, or for firewood, which are things that are not fitting for [such trees], he is liable in orlah. [If] he planted it for firewood, and then he reconsidered and [decided that the tree would be] for eating, from what time does he [begin to] count it[s years]? From the moment that he planted it.
+
+footnotes:
+¹ compare Orlah 1:1 (lacking "or for firewood")
 
 
 ###### Tosefta Orlah 1:2
@@ -40,7 +43,10 @@ One who plants [a fruit tree] to make a fence, for beams, or for firewood*, it i
 הנוטע לרבים חייב ור' יהודה פוטר ר"ש בן אלעזר אומר משמו הנוטע לרבים חייב בערלה העולה לרבים פטור מן הערלה.
 
 
-One who plants for [the benefit of] the masses: [The tree] is liable, and Rabbi Yehuda exempts it. Rabbi Shimon ben Elazar says in his own name, [as to] one who plants for the masses, [the tree] is liable in orlah. That which grows on its own* for the masses is exempt from orlah.
+One who plants for [the benefit of] the masses: [The tree] is liable, and Rabbi Yehuda exempts it. Rabbi Shimon ben Elazar says in his own name, [as to] one who plants for the masses, [the tree] is liable in orlah. That which grows on its own¹ for the masses is exempt from orlah.
+
+footnotes:
+¹ מאיליו ( MS Erfurt)
 
 
 ###### Tosefta Orlah 1:3
@@ -51,7 +57,10 @@ One who plants for [the benefit of] the masses: [The tree] is liable, and Rabbi 
 הנוטע בספינה בעציץ ובראש הגג חייב בערלה נזרעו בעציץ שאינו נקוב נשבר וחזר וזרען בעציץ נקוב אם יכול לחיות חייב ואם לאו פטור כיצד יודע אם יכול לחיות ואם לאו חופר לו גומא בארץ ונוטעו בה אם יכול לחיות חייב ואם לאו פטור.
 
 
-One who plants on a boat, in a flowerpot, or on top of the roof: [The tree] is liable* in orlah. [If] it was planted in an unperforated flowerpot, [and thereafter the flowerpot] broke and he went back and replanted it in a perforated flowerpot, if it could have lived on its own, it is liable, and if not, it is exempt. How would he know if it can live on its own or not? He digs a hole in the ground and plants [the tree] inside of it. If it can live on its own, it is liable, and if not, it is exempt.
+One who plants on a boat, in a flowerpot, or on top of the roof: [The tree] is liable¹ in orlah. [If] it was planted in an unperforated flowerpot, [and thereafter the flowerpot] broke and he went back and replanted it in a perforated flowerpot, if it could have lived on its own, it is liable, and if not, it is exempt. How would he know if it can live on its own or not? He digs a hole in the ground and plants [the tree] inside of it. If it can live on its own, it is liable, and if not, it is exempt.
+
+footnotes:
+¹ alt., "exempt" (MS Erfurt, MS Vienna)
 
 
 ###### Tosefta Orlah 1:4
@@ -84,7 +93,10 @@ A Gentile who grafts a fruit-bearing tree onto a barren tree: It[s years are] co
 ר' שמעון בן אלעזר אומר בשר בחלב מותר בהנאה בעלי מומין אסורין כל שהן רבי יוסי אומר בעלי מומין יבקר.
 
 
-Rabbi Shimon ben Elazar says, meat with milk is permitted to derive benefit from. Blemished [animals] are forbidden [to benefit from] in any amount. Rabbi Yosei says, blemished [animals] should be inspected [by an expert]*.
+Rabbi Shimon ben Elazar says, meat with milk is permitted to derive benefit from. Blemished [animals] are forbidden [to benefit from] in any amount. Rabbi Yosei says, blemished [animals] should be inspected [by an expert]¹.
+
+footnotes:
+¹ i.e., before declaring them unfit
 
 
 ###### Tosefta Orlah 1:7
@@ -95,7 +107,10 @@ Rabbi Shimon ben Elazar says, meat with milk is permitted to derive benefit from
 תנור שהסיקו בקליפי ערלה אם חדש יותץ אם ישן יוצן אפה ובשל בגחלים מותר אפה בכולן מותר חוץ מעצי אשירה אפר בגדים שנתנגעו ועפר בתים שנתנגעו אסורין בהנאה.
 
 
-An oven that they fired with peels of orlah: If it is new (i.e., fired for the first time), he must break it. If it is old, he lets it cool down. [If] he baked or cooked with [orlah] coals, it is permitted. The ashes* of any of them are permitted except for the wood of an Asherah. The ashes of leprous clothes, and the ashes of a leprous house (Lev. 14:34), are forbidden to derive benefit from.
+An oven that they fired with peels of orlah: If it is new (i.e., fired for the first time), he must break it. If it is old, he lets it cool down. [If] he baked or cooked with [orlah] coals, it is permitted. The ashes¹ of any of them are permitted except for the wood of an Asherah. The ashes of leprous clothes, and the ashes of a leprous house (Lev. 14:34), are forbidden to derive benefit from.
+
+footnotes:
+¹ אפר not אפה (see GR"A)
 
 
 ###### Tosefta Orlah 1:8

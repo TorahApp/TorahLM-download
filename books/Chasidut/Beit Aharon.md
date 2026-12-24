@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Beit Aharon, Brody, 1875. (Segments: 2388, License: Public Domain)
 
-Version (En): Ami Silver, 2020 (Segments: 10)
+Version (En): Sefaria Community Translation; Ami Silver, 2020 (Segments: 10)
 
 
 ## Title

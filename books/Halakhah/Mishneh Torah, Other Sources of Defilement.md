@@ -1058,7 +1058,7 @@ Any entity that contracts impurity from a primary source of impurity of Scriptur
 Any primary source of impurity – whether of Scriptural or Rabbinic origin – that imparts impurity [to a person] through touch, but does not impart impurity when carried,¹ does not impart impurity to the clothes a person who touches it is wearing. [This applies even] while he is touching [the source of impurity]. Nor does he impart impurity to another person or to earthenware utensils even though he has not yet separated himself from the source of impurity. Both after and before he separates himself from the source of impurity, his status is that of a derivative of impurity who imparts impurity to foods and makes them a secondary derivative of impurity, for he is a primary derivative.
 
 footnotes:
-¹ E.g., the carcass of a teeming animal or a false deity (see Halachah 2).Any primary source of impurity - whether of Scriptural or Rabbinic origin - that imparts impurity through touch, but does not impart impurity when carried, does not impart impurity to the clothes a person who touches it is wearing even while he is touching the source of impurity.
+¹ E.g., the carcass of a teeming animal or a false deity (see Halachah 2). Any primary source of impurity - whether of Scriptural or Rabbinic origin - that imparts impurity through touch, but does not impart impurity when carried, does not impart impurity to the clothes a person who touches it is wearing even while he is touching the source of impurity.
 
 
 ###### Mishneh Torah, Other Sources of Defilement 6:12

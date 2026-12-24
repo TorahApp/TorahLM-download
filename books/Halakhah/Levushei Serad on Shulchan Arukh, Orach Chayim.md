@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893 (Segments: 4607)
 
-Version (En): [fr] (Segments: 2)
-
 
 ## Siman 1
 
@@ -13859,18 +13857,12 @@ Version (En): [fr] (Segments: 2)
 ט"ז סק"ב וקשה האיך מפרש ר"י המשנה דנשים וכו' כצ"ל:
 
 
-Sur le Taz, §2 : Et il est difficile de comprendre comment Rabbi Yehouda HaKohen interprète la Michna disant que les femmes, etc., c’est ainsi qu’il faut lire.
-
-
 ###### Levushei Serad on Shulchan Arukh, Orach Chayim 199:3
 
 [https://torahapp.org/share/book/Levushei%20Serad%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/199:3](https://torahapp.org/share/book/Levushei%20Serad%20on%20Shulchan%20Arukh%2C%20Orach%20Chayim/r/199:3)
 
 
 מ"א סק"ה ומ"מ צריך שיבינו ב"ה. דזימון קיל מבהמ"ז דחיוב בזימון אינו כ"כ כחיובם בבהמ"ז משום די"א נשים בזימון רשות אפי' כשאוכלים עם אנשים:
-
-
-Sur le Taz, §2 : Et cela est prouvé dans le chapitre Mi Shemeto — il semble qu’il (le Taz) a été gêné par la question suivante : pourquoi la Guemara s’interroge-t-elle là-bas si une femme peut acquitter les autres, alors que cela est déjà enseigné dans la Michna, selon laquelle elle ne récite pas la bénédiction sur la coupe du zimoun ? C’est pourquoi il (le Taz) a expliqué que le passage du Talmud parle d’un cas où il n’y a pas de zimoun, et dans le même élan, le Taz a exposé la controverse entre Rabbi Yehouda HaKohen et le Rambam. Ensuite, il a écrit « et vois plus loin » — cela constitue une autre réponse à la question : comment Rabbi Yehouda HaKohen comprend-il la Michna disant que "les femmes, etc." ?
 
 
 ###### Levushei Serad on Shulchan Arukh, Orach Chayim 199:4

@@ -42,16 +42,16 @@ Version (En): The Rabbi Sacks Legacy, OU Press and Maggid Books, 2020 (Segments:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Foreword%3B%20The%20Secret%20of%20Our%20Staying%20Power/r/2](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Foreword%3B%20The%20Secret%20of%20Our%20Staying%20Power/r/2)
 
 
-בארי וייס¹. בעבר היתה עורכת בכירה במגזין *Tablet* ועורכת מדור ביקורת הספרים ב*וול סטריט ג'ורנל*. ספרה הראשון של גב' וייס, *How to Fight Anti-Semitism*, זכה בפרס הספר היהודי הלאומי לשנת 2019.
+בארי וייס¹
 
 footnotes:
-¹ בארי וייס היא עורכת וכותבת מאמרי דעה בניו יורק טיימס
+¹ בארי וייס היא עורכת וכותבת מאמרי דעה בניו יורק טיימס. בעבר היתה עורכת בכירה במגזין Tablet ועורכת מדור ביקורת הספרים בוול סטריט ג'ורנל. ספרה הראשון של גב' וייס, How to Fight Anti-Semitism, זכה בפרס הספר היהודי הלאומי לשנת 2019.
 
 
-Bari Weiss¹. She was previously senior editor at *Tablet* magazine and book review editor at the *Wall Street Journal*. Ms. Weiss’s first book, *How to Fight Anti-Semitism*, won a 2019 National Jewish Book Award.
+Bari Weiss¹
 
 footnotes:
-¹ Bari Weiss is an op-ed editor and writer at the New York Times
+¹ Bari Weiss is an op-ed editor and writer at the New York Times. She was previously senior editor at Tablet magazine and book review editor at the Wall Street Journal. Ms. Weiss’s first book, How to Fight Anti-Semitism, won a 2019 National Jewish Book Award.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Foreword; The Secret of Our Staying Power 3
@@ -444,16 +444,16 @@ Ideas change lives.
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Introduction%3B%20The%20Transformative%20Power%20of%20Ideas/r/18](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Introduction%3B%20The%20Transformative%20Power%20of%20Ideas/r/18)
 
 
-היהודים הם שתרמו לעולם כמה מן הגדולים ברעיונות ששינו את פניו. ראוי להקשיב לעדותם של כותבים לא־יהודים בנושא זה. ההיסטוריון הקתולי פול ג׳ונסון כתב: ״אנו חבים ליהודים את רעיון השוויון בפני החוק, האלוהי והאנושי כאחד; את רעיון קדושת החיים וכבודו של האדם כאדם; את מושגי המצפון האישי וגאולת הפרט, המצפון הקולקטיבי והאחריות החברתית; את השלום כאידיאל מופשט ואת האהבה כיסוד הצדק; ועוד פריטים רבים שהם מיסודות המוסר של התודעה האנושית״.², New York: Harper Perennial, 1987, p. 585.
+היהודים הם שתרמו לעולם כמה מן הגדולים ברעיונות ששינו את פניו. ראוי להקשיב לעדותם של כותבים לא־יהודים בנושא זה. ההיסטוריון הקתולי פול ג׳ונסון כתב: ״אנו חבים ליהודים את רעיון השוויון בפני החוק, האלוהי והאנושי כאחד; את רעיון קדושת החיים וכבודו של האדם כאדם; את מושגי המצפון האישי וגאולת הפרט, המצפון הקולקטיבי והאחריות החברתית; את השלום כאידיאל מופשט ואת האהבה כיסוד הצדק; ועוד פריטים רבים שהם מיסודות המוסר של התודעה האנושית״.²
 
 footnotes:
-² Paul Johnson, A History of the Jews
+² Paul Johnson, A History of the Jews, New York: Harper Perennial, 1987, p. 585.
 
 
-Jews contributed to the world some of its most transformative ideas. It’s worth listening to the testimony of non-Jewish writers on this subject. The Catholic historian Paul Johnson wrote: “To the Jews we owe the idea of equality before the law, both divine and human; of the sanctity of life and the dignity of the human person; of the individual conscience and so of personal redemption; of the collective conscience and so of social responsibility; of peace as an abstract ideal and love as the foundation of justice, and many other items which constitute the basic moral furniture of the human mind.”¹ (New York: Harper Perennial, 1987), 585.
+Jews contributed to the world some of its most transformative ideas. It’s worth listening to the testimony of non-Jewish writers on this subject. The Catholic historian Paul Johnson wrote: “To the Jews we owe the idea of equality before the law, both divine and human; of the sanctity of life and the dignity of the human person; of the individual conscience and so of personal redemption; of the collective conscience and so of social responsibility; of peace as an abstract ideal and love as the foundation of justice, and many other items which constitute the basic moral furniture of the human mind.”¹
 
 footnotes:
-¹ A History of the Jews
+¹ A History of the Jews (New York: Harper Perennial, 1987), 585.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Introduction; The Transformative Power of Ideas 19
@@ -467,10 +467,10 @@ footnotes:
 ³ תומס קהיל, מתת היהודים, מאנגלית: אריה אוריאל, אור יהודה: כנרת, 1999, עמ׳ 198.
 
 
-Another Catholic historian, Thomas Cahill, wrote: “The Jews gave us the Outside and the Inside – our outlook and our inner life. We can hardly get up in the morning or cross the street without being Jewish. We dream Jewish dreams and hope Jewish hopes. Most of our best words, in fact – new, adventure, surprise; unique, individual, person, vocation; time, history, future; freedom, progress, spirit; faith, hope, justice – are the gifts of the Jews.”² (New York: Talese/Anchor Books, 1998), 240–41.
+Another Catholic historian, Thomas Cahill, wrote: “The Jews gave us the Outside and the Inside – our outlook and our inner life. We can hardly get up in the morning or cross the street without being Jewish. We dream Jewish dreams and hope Jewish hopes. Most of our best words, in fact – new, adventure, surprise; unique, individual, person, vocation; time, history, future; freedom, progress, spirit; faith, hope, justice – are the gifts of the Jews.”²
 
 footnotes:
-² The Gifts of the Jews: How a Tribe of Desert Nomads Changed the Way Everyone Thinks and Feels
+² The Gifts of the Jews: How a Tribe of Desert Nomads Changed the Way Everyone Thinks and Feels (New York: Talese/Anchor Books, 1998), 240–41.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Introduction; The Transformative Power of Ideas 20
@@ -478,16 +478,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Introduction%3B%20The%20Transformative%20Power%20of%20Ideas/r/20](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Introduction%3B%20The%20Transformative%20Power%20of%20Ideas/r/20)
 
 
-ויליאם ריס־מוג המנוח, עורכו של ה**טיימס** הלונדוני, קתולי גם הוא, כתב פעם: ״אחת המתנות שנתנה התרבות היהודית לנצרות הייתה שהיא לימדה את הנוצרים לחשוב כמו יהודים״; והוא הוסיף, ״אדם מודרני שלא למד לחשוב כמו יהודי, קשה לומר שהוא למד לחשוב בכלל״.⁴, London: Hamilton, 1974, p. 11.
+ויליאם ריס־מוג המנוח, עורכו של ה**טיימס** הלונדוני, קתולי גם הוא, כתב פעם: ״אחת המתנות שנתנה התרבות היהודית לנצרות הייתה שהיא לימדה את הנוצרים לחשוב כמו יהודים״; והוא הוסיף, ״אדם מודרני שלא למד לחשוב כמו יהודי, קשה לומר שהוא למד לחשוב בכלל״.⁴
 
 footnotes:
-⁴ William Rees–Mogg, The Reigning Error: The Crisis of World Inflation
+⁴ William Rees–Mogg, The Reigning Error: The Crisis of World Inflation, London: Hamilton, 1974, p. 11.
 
 
-The late William Rees-Mogg, also a Catholic, once wrote, “One of the gifts of Jewish culture to Christianity is that it has taught Christians to think like Jews,” adding, “Any modern man who has not learned to think as though he were a Jew can hardly be said to have learned to think at all.”³ (London: Hamilton, 1974), 11.
+The late William Rees-Mogg, also a Catholic, once wrote, “One of the gifts of Jewish culture to Christianity is that it has taught Christians to think like Jews,” adding, “Any modern man who has not learned to think as though he were a Jew can hardly be said to have learned to think at all.”³
 
 footnotes:
-³ The Reigning Error: The Crisis of World Inflation
+³ The Reigning Error: The Crisis of World Inflation (London: Hamilton, 1974), 11.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Introduction; The Transformative Power of Ideas 21
@@ -512,10 +512,10 @@ footnotes:
 ⁵ פרידריך ניטשה, המדע העליז, ספר חמישי, סעיף 348, בתוך ניטשה, הולדתה של הטרגדיה; המדע העליז, מגרמנית: ישראל אלדד, ירושלים ותל אביב: שוקן, 1985, עמ׳ 367.
 
 
-Consider Jewish scholars in this light: All of them have a high regard for logic, that is for compelling agreement by force of reasons; they know with that they are bound to win, even where they encounter race and class prejudices…. Incidentally, Europe owes the Jews no small thanks for making people think more logically and for establishing cleanlier intellectual habits – nobody more so than the Germans, who are a lamentably *déraisonnable* race who to this day are still in need of having their “heads washed” first. Wherever Jews have won influence they have taught men to make finer distinctions, more rigorous inferences, and to write in a more luminous and cleanly fashion; their task was ever to bring a people “to listen to *raison*.”⁴, translated with commentary by Walter Kaufmann (New York: Vintage, 1974), 291.
+Consider Jewish scholars in this light: All of them have a high regard for logic, that is for compelling agreement by force of reasons; they know with that they are bound to win, even where they encounter race and class prejudices…. Incidentally, Europe owes the Jews no small thanks for making people think more logically and for establishing cleanlier intellectual habits – nobody more so than the Germans, who are a lamentably *déraisonnable* race who to this day are still in need of having their “heads washed” first. Wherever Jews have won influence they have taught men to make finer distinctions, more rigorous inferences, and to write in a more luminous and cleanly fashion; their task was ever to bring a people “to listen to *raison*.”⁴
 
 footnotes:
-⁴ Friedrich Nietzsche, The Gay Science
+⁴ Friedrich Nietzsche, The Gay Science, translated with commentary by Walter Kaufmann (New York: Vintage, 1974), 291.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Introduction; The Transformative Power of Ideas 23
@@ -677,10 +677,10 @@ The problems are obvious. First, why the preface, “Let us make…”? In no ot
 יש תשובות רבות, אך כאן אני רוצה להתמקד באחת מהן בלבד, הניתנת במדרש המובא במסכת סנהדרין בתלמוד. היא חריגה למדי. הרבים הם המלאכים שאלוהים התייעץ איתם. הוא עשה זאת מפני שהייתה לו התלבטות גורלית. הוא ידע כי בבוראו את האדם, את ההומו ספיינס, יברא את הישות היחידה לבד ממנו עצמו המסוגלת להשמיד את החיים על פני האדמה. אם תקראו בספריו של ג׳ארד דיימונד **רובים, חיידקים ופלדה** ו**התמוטטות** (שהופיעו גם בתרגום עברי) תגלו כמה הרסניים היו בני האדם בכל מקום שדרכה בו כף רגלם, איזה נזק סביבתי חוללו ואיזו כליה המונית המיטו על בני מינם ועל מינים אחרים. הנה כך מתאר המדרש במסכת סנהדרין את אשר אירע לפני בריאת האדם:
 
 
-There are many answers, but here I want to focus only on one given by the Talmud. It is quite extraordinary. The “us” refers to the angels with whom God consulted. He did so because He was faced with a fateful dilemma. By creating Homo sapiens, God was making the one being other than Himself capable of destroying life on earth. Read Jared Diamond’s *Guns, Germs and Steel* or *Collapse*¹ (New York: W. W. Norton and Co., 1997); *Collapse*: *How Societies Choose to Fail or Succeed* (New York: Viking Press, 2004). and you will discover how destructive humans have been wherever they have set foot, creating environmental damage and human devastation on a massive scale. We are still doing so. This is how the Talmud (Sanhedrin 38b) describes what happened before God created humankind:
+There are many answers, but here I want to focus only on one given by the Talmud. It is quite extraordinary. The “us” refers to the angels with whom God consulted. He did so because He was faced with a fateful dilemma. By creating Homo sapiens, God was making the one being other than Himself capable of destroying life on earth. Read Jared Diamond’s *Guns, Germs and Steel* or *Collapse*¹ and you will discover how destructive humans have been wherever they have set foot, creating environmental damage and human devastation on a massive scale. We are still doing so. This is how the Talmud (Sanhedrin 38b) describes what happened before God created humankind:
 
 footnotes:
-¹ Jared Diamond, Guns, Germs and Steel
+¹ Jared Diamond, Guns, Germs and Steel (New York: W. W. Norton and Co., 1997); Collapse: How Societies Choose to Fail or Succeed (New York: Viking Press, 2004).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Bereshit; The Faith of God 6
@@ -728,10 +728,10 @@ footnotes:
 ² ספרי דברים לב, ד.
 
 
-This is radical theology indeed. The Talmud is telling us is that the existence of humankind can only be explained by the fact that God had faith in man. As the *Sifrei* explains the phrase in Moses’ song, “the God of faith” (Deut. 32:4) – this means, “the God who had faith in the universe and created it.”², *Haazinu* 325. The real religious mystery, according to Judaism, is not our faith in God. It is God’s faith in us.
+This is radical theology indeed. The Talmud is telling us is that the existence of humankind can only be explained by the fact that God had faith in man. As the *Sifrei* explains the phrase in Moses’ song, “the God of faith” (Deut. 32:4) – this means, “the God who had faith in the universe and created it.”² The real religious mystery, according to Judaism, is not our faith in God. It is God’s faith in us.
 
 footnotes:
-² Sifrei
+² Sifrei, Haazinu 325.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Bereshit; The Faith of God 9
@@ -1088,18 +1088,18 @@ There is a strange blessing we say after eating or drinking something over which
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Noah%3B%20The%20Trace%20of%20God/r/16](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Noah%3B%20The%20Trace%20of%20God/r/16)
 
 
-תשובה יפה אחת¹ אומרת שאלמלא היו לנו חסרונות וחוסָרים לא היינו זקוקים לאנשים אחרים. היינו חיה מתבודדת, לא חיה חברתית. היות שכולנו שונים זה מזה, ולכולנו יש חסרונות, אנו זקוקים איש לרעהו. מה שחסר לך יש אולי לי, ומה שחסר לי יש אולי לך. במפגש בינינו אנו יכולים להשלים איש את מחסורו של רעהו. בזכות החסרונות וההבדלים אנו מגיעים לידי יחסים שכל הצדדים מרוויחים מהם.², Princeton: Princeton University Press, 2013. הרבגוניות שלנו עושה אותנו לחַיות חברתיות.
+תשובה יפה אחת¹ אומרת שאלמלא היו לנו חסרונות וחוסָרים לא היינו זקוקים לאנשים אחרים. היינו חיה מתבודדת, לא חיה חברתית. היות שכולנו שונים זה מזה, ולכולנו יש חסרונות, אנו זקוקים איש לרעהו. מה שחסר לך יש אולי לי, ומה שחסר לי יש אולי לך. במפגש בינינו אנו יכולים להשלים איש את מחסורו של רעהו. בזכות החסרונות וההבדלים אנו מגיעים לידי יחסים שכל הצדדים מרוויחים מהם.² הרבגוניות שלנו עושה אותנו לחַיות חברתיות.
 
 footnotes:
 ¹ אני מודה למר ג׳ושוע רואו איש מנצ׳סטר שמפיו שמעתיה לראשונה.
-² עניין זה גרם להוגים בני המאה השמונה־עשרה, כגון מונטסקיה, לראות את הסחר כחלופה למלחמה. כאשר שני שבטים שונים נפגשים, הם יכולים לסחור זה עם זה — או לחלופין להילחם זה בזה. אם הם נלחמים, צד אחד לפחות יפסיד, וגם הצד השני יספוג אבדות. אם הם סוחרים, שניהם ירוויחו. זו אחת מתרומותיה החשובות ביותר של כלכלת השוק לשלום, לסובלנות וליכולת לראות בהבדלים ברכה ולא קללה. ראו Albert O. Hirschman, The Passions and the Interests: Political Arguments for Capitalism before Its Triumph
+² עניין זה גרם להוגים בני המאה השמונה־עשרה, כגון מונטסקיה, לראות את הסחר כחלופה למלחמה. כאשר שני שבטים שונים נפגשים, הם יכולים לסחור זה עם זה — או לחלופין להילחם זה בזה. אם הם נלחמים, צד אחד לפחות יפסיד, וגם הצד השני יספוג אבדות. אם הם סוחרים, שניהם ירוויחו. זו אחת מתרומותיה החשובות ביותר של כלכלת השוק לשלום, לסובלנות וליכולת לראות בהבדלים ברכה ולא קללה. ראו Albert O. Hirschman, The Passions and the Interests: Political Arguments for Capitalism before Its Triumph, Princeton: Princeton University Press, 2013.
 
 
-One beautiful answer¹ is that if we had no deficiencies, then lacking nothing, we would never need anyone else. We would be solitary rather than social. The fact that we are all different, and all have deficiencies, means that we need one another. What you lack, I may have, and what I lack, you may have. It is by coming together that we can each give the other something he or she lacks. It is our deficiencies and differences that bring us together in mutual gain, in a win-win scenario.² (Princeton: Princeton University Press, 2013). It is our diversity that makes us social animals.
+One beautiful answer¹ is that if we had no deficiencies, then lacking nothing, we would never need anyone else. We would be solitary rather than social. The fact that we are all different, and all have deficiencies, means that we need one another. What you lack, I may have, and what I lack, you may have. It is by coming together that we can each give the other something he or she lacks. It is our deficiencies and differences that bring us together in mutual gain, in a win-win scenario.² It is our diversity that makes us social animals.
 
 footnotes:
 ¹ I thank Mr Joshua Rowe of Manchester from whom I first heard this lovely idea.
-² This is what led thinkers like Montesquieu in the eighteenth century to conceptualise trade as an alternative to war. When two different tribes meet, they can either trade or fight. If they fight, one at least will lose and the other, too, will suffer losses. If they trade, both will gain. This is one of the most important contributions of the market economy to peace, tolerance, and the ability to see difference as a blessing, not a curse. See Albert O. Hirschman, The Passions and the Interests: Political Arguments for Capitalism before Its Triumph
+² This is what led thinkers like Montesquieu in the eighteenth century to conceptualise trade as an alternative to war. When two different tribes meet, they can either trade or fight. If they fight, one at least will lose and the other, too, will suffer losses. If they trade, both will gain. This is one of the most important contributions of the market economy to peace, tolerance, and the ability to see difference as a blessing, not a curse. See Albert O. Hirschman, The Passions and the Interests: Political Arguments for Capitalism before Its Triumph (Princeton: Princeton University Press, 2013).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Noah; The Trace of God 17
@@ -1187,16 +1187,16 @@ Is character strictly personal – either you are or aren’t calm, courageous, 
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Lekh%20Lekha%3B%20Inner%20Directedness/r/3](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Lekh%20Lekha%3B%20Inner%20Directedness/r/3)
 
 
-את השאלה הזו העלו שלושה סוציולוגים יהודים־אמריקנים דגולים, דייוויד ריזמן, נייתן גלייזר ורעואל דני, ואת ממצאיהם העלו בספרם הקלאסי משנת 1950 **הקהל הבודד**.¹, New Haven: Yale University Press, 1950, Studies in National Policy #3. הם טענו כי סוגים שונים של נסיבות היסטוריות יוצרים סוגים שונים של אנשים. בחברות שיש בהן שיעור ילודה גבוה ותוחלת חיים נמוכה נוטים אנשים לפתח תכונות אופי שונות מאלו המתפתחות בחברות העומדות על סף צמיחה מהירה — ושונות מאלו המתפתחות בחברות דועכות. כמובן, לא כל האנשים בחברה מסוג מסוים דומים זה לזה באופיים, ובכל זאת אפשר לדבר על קווי אופי אופייניים לאוכלוסייה שלמה, לתרבות שלמה.
+את השאלה הזו העלו שלושה סוציולוגים יהודים־אמריקנים דגולים, דייוויד ריזמן, נייתן גלייזר ורעואל דני, ואת ממצאיהם העלו בספרם הקלאסי משנת 1950 **הקהל הבודד**.¹ הם טענו כי סוגים שונים של נסיבות היסטוריות יוצרים סוגים שונים של אנשים. בחברות שיש בהן שיעור ילודה גבוה ותוחלת חיים נמוכה נוטים אנשים לפתח תכונות אופי שונות מאלו המתפתחות בחברות העומדות על סף צמיחה מהירה — ושונות מאלו המתפתחות בחברות דועכות. כמובן, לא כל האנשים בחברה מסוג מסוים דומים זה לזה באופיים, ובכל זאת אפשר לדבר על קווי אופי אופייניים לאוכלוסייה שלמה, לתרבות שלמה.
 
 footnotes:
-¹ David Riesman, Nathan Glazer and Reuel Denney, The Lonely Crowd: A Study of the Changing American Character
+¹ David Riesman, Nathan Glazer and Reuel Denney, The Lonely Crowd: A Study of the Changing American Character, New Haven: Yale University Press, 1950, Studies in National Policy #3.
 
 
-That was the question posed by three great American-Jewish sociologists, David Riesman, Nathan Glazer, and Reuel Denney in their 1950 classic, *The Lonely Crowd*.¹ (New Haven: Yale University Press, 1950). Their argument was that particular kinds of historical circumstance give rise to particular kinds of people. It makes a difference, they said, whether you lived in a society with a high birth- and death-rate – where families had many children but life expectancy was short – or one on the brink of growth, or one in the early stages of decline. Each gave rise to its own type of character: not that everyone was the same but that you could discern certain traits in the population and culture as a whole.
+That was the question posed by three great American-Jewish sociologists, David Riesman, Nathan Glazer, and Reuel Denney in their 1950 classic, *The Lonely Crowd*.¹ Their argument was that particular kinds of historical circumstance give rise to particular kinds of people. It makes a difference, they said, whether you lived in a society with a high birth- and death-rate – where families had many children but life expectancy was short – or one on the brink of growth, or one in the early stages of decline. Each gave rise to its own type of character: not that everyone was the same but that you could discern certain traits in the population and culture as a whole.
 
 footnotes:
-¹ David Riesman, Nathan Glazer, and Reuel Denney, The Lonely Crowd: A Study of the Changing American Character
+¹ David Riesman, Nathan Glazer, and Reuel Denney, The Lonely Crowd: A Study of the Changing American Character (New Haven: Yale University Press, 1950).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Lekh Lekha; Inner Directedness 4
@@ -1476,16 +1476,16 @@ In ancient times, and in antiquity in Greece and Rome, the basic social unit was
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayera%3B%20The%20Space%20Between%20Us/r/12](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayera%3B%20The%20Space%20Between%20Us/r/12)
 
 
-התורה שברה את הכלים האלו. האנתרופולוגית מארי דאגלס כתבה שהתורה הייתה יוצאת דופן בעולם העתיק בכך שלא הרשתה להקריב מנחות לאבות המתים ואסרה לנסות לתקשר עם רוחות.², Oxford: Oxford University Press, 1999
+התורה שברה את הכלים האלו. האנתרופולוגית מארי דאגלס כתבה שהתורה הייתה יוצאת דופן בעולם העתיק בכך שלא הרשתה להקריב מנחות לאבות המתים ואסרה לנסות לתקשר עם רוחות.²
 
 footnotes:
-² .Mary Douglas, Leviticus as Literature
+² .Mary Douglas, Leviticus as Literature, Oxford: Oxford University Press, 1999
 
 
-The Torah was a radical break with this entire mindset. The anthropologist Mary Douglas points out that the Torah was unique in the ancient world in making no provision for sacrifices to dead ancestors, and forbidding the attempt to communicate with the spirits of the dead.² (Oxford: Oxford University Press, 1999).
+The Torah was a radical break with this entire mindset. The anthropologist Mary Douglas points out that the Torah was unique in the ancient world in making no provision for sacrifices to dead ancestors, and forbidding the attempt to communicate with the spirits of the dead.²
 
 footnotes:
-² Mary Douglas, Leviticus as Literature
+² Mary Douglas, Leviticus as Literature (Oxford: Oxford University Press, 1999).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayera; The Space Between Us 13
@@ -1493,16 +1493,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayera%3B%20The%20Space%20Between%20Us/r/13](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayera%3B%20The%20Space%20Between%20Us/r/13)
 
 
-המונותיאיזם האברהמי עניינו לא רק עצם האמונה באל אחד. הוא קובע כי כל אדם עשוי בצלם אלוהים, וכל אדם יכול לקיים קשר ישיר עם האל, בלא מתווכים — ומתוך כך, המונותיאיזם קובע לראשונה כי לכל יחיד יש משמעות. לא רק לאבות אלא גם לאימהות. לא רק להורים אלא גם לילדים. לא עוד התמזגות של המשפחה כולה ליחידה אטומית אחת, ששולט בה רצון יחיד. כל אחד מבני המשפחה הוא עתה אדם בזכות עצמו, עם זהות משלו ושלמות משלו.³, New York: Doubleday, 1967, p. 117. הוא מדבר שם על ״האדם בעל הצביון האישי מאוד״ אשר ״מאכלס את דפי הברית הישנה במידה שאין דומה לה בכל הספרות הדתית העתיקה״.
+המונותיאיזם האברהמי עניינו לא רק עצם האמונה באל אחד. הוא קובע כי כל אדם עשוי בצלם אלוהים, וכל אדם יכול לקיים קשר ישיר עם האל, בלא מתווכים — ומתוך כך, המונותיאיזם קובע לראשונה כי לכל יחיד יש משמעות. לא רק לאבות אלא גם לאימהות. לא רק להורים אלא גם לילדים. לא עוד התמזגות של המשפחה כולה ליחידה אטומית אחת, ששולט בה רצון יחיד. כל אחד מבני המשפחה הוא עתה אדם בזכות עצמו, עם זהות משלו ושלמות משלו.³
 
 footnotes:
-³ ראו בספרו של פיטר ברגר החופה המקודשת — Peter Berger, The Sacred Canopy
+³ ראו בספרו של פיטר ברגר החופה המקודשת — Peter Berger, The Sacred Canopy, New York: Doubleday, 1967, p. 117. הוא מדבר שם על ״האדם בעל הצביון האישי מאוד״ אשר ״מאכלס את דפי הברית הישנה במידה שאין דומה לה בכל הספרות הדתית העתיקה״.
 
 
-Monotheism was more than simply the belief in one God. Because each human was in His image, and because each could be in direct relationship with Him, the individual was suddenly given ­significance – not just fathers but also mothers, and not just parents but also children. No longer were they fused into a single unit, with a single controlling will. They were each to become persons in their own right, with their own identity and integrity.³ (New York: Doubleday, 1967), 117, where he speaks of “the highly individuated men” (and women) who “populate the pages of the Old Testament to a degree unique in ancient religious literature.”
+Monotheism was more than simply the belief in one God. Because each human was in His image, and because each could be in direct relationship with Him, the individual was suddenly given ­significance – not just fathers but also mothers, and not just parents but also children. No longer were they fused into a single unit, with a single controlling will. They were each to become persons in their own right, with their own identity and integrity.³
 
 footnotes:
-³ See Peter Berger, The Sacred Canopy
+³ See Peter Berger, The Sacred Canopy (New York: Doubleday, 1967), 117, where he speaks of “the highly individuated men” (and women) who “populate the pages of the Old Testament to a degree unique in ancient religious literature.”
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayera; The Space Between Us 14
@@ -1543,16 +1543,16 @@ In his recent book on sporting heroes, *The Greatest*, Matthew Syed notes how im
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayera%3B%20The%20Space%20Between%20Us/r/17](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayera%3B%20The%20Space%20Between%20Us/r/17)
 
 
-השחרור — זהו הפרדוקס המהותי של ההורות. אתם מטפלים, אתם מטפחים, אתם מקריבים, ואז אתם צופים בגוזלים שלכם עפים מן הקן אל הלא־נודע הגדול, לא פעם תוך שהם מטיחים בכם האשמות. אתם תחוו את הכאב מכווץ־המעיים של ההיפרדות, ובכל זאת תשחררו את הילדים בחיוך ובחיבוק, בידיעה שהתשוקה להגן ולאהוב אסור לה להתגלגל לכדי עריצותו של הפינוק.⁴, London: John Murray, 2017, p. 9
+השחרור — זהו הפרדוקס המהותי של ההורות. אתם מטפלים, אתם מטפחים, אתם מקריבים, ואז אתם צופים בגוזלים שלכם עפים מן הקן אל הלא־נודע הגדול, לא פעם תוך שהם מטיחים בכם האשמות. אתם תחוו את הכאב מכווץ־המעיים של ההיפרדות, ובכל זאת תשחררו את הילדים בחיוך ובחיבוק, בידיעה שהתשוקה להגן ולאהוב אסור לה להתגלגל לכדי עריצותו של הפינוק.⁴
 
 footnotes:
-⁴ .Matthew Syed, The Greatest: The Quest for Sporting Perfection
+⁴ .Matthew Syed, The Greatest: The Quest for Sporting Perfection, London: John Murray, 2017, p. 9
 
 
-Letting go – that is the essential paradox of parenthood. You care, you nurture, you sacrifice, and then you watch as the little ones fly into the great unknown, often shouting recriminations as they depart. You will experience the stomach clenching pain of separation, but you do so with a smile and a hug, aware that the desire to protect and love must never morph into the tyranny of mollycoddling.⁴ (London: John Murray, 2017), 9.
+Letting go – that is the essential paradox of parenthood. You care, you nurture, you sacrifice, and then you watch as the little ones fly into the great unknown, often shouting recriminations as they depart. You will experience the stomach clenching pain of separation, but you do so with a smile and a hug, aware that the desire to protect and love must never morph into the tyranny of mollycoddling.⁴
 
 footnotes:
-⁴ Matthew Syed, The Greatest: The Quest for Sporting Perfection
+⁴ Matthew Syed, The Greatest: The Quest for Sporting Perfection (London: John Murray, 2017), 9.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayera; The Space Between Us 18
@@ -1571,16 +1571,16 @@ It is this drama of separation that Abraham symbolically enacts in his relations
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayera%3B%20The%20Space%20Between%20Us/r/19](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayera%3B%20The%20Space%20Between%20Us/r/19)
 
 
-במילותיו המלבבות של המשורר האירי ג׳ון או׳דונוהיוּ, האתגר שלנו הוא ״לברך את הרווח שבינינו״.⁵, New York: Doubleday, 2008
+במילותיו המלבבות של המשורר האירי ג׳ון או׳דונוהיוּ, האתגר שלנו הוא ״לברך את הרווח שבינינו״.⁵
 
 footnotes:
-⁵ .John O׳Donohue, To Bless the Space Between Us
+⁵ .John O׳Donohue, To Bless the Space Between Us, New York: Doubleday, 2008
 
 
-In the lovely words of Irish poet John O’Donohue our challenge is: “To bless the space between us.”⁵ (New York: Doubleday, 2008).
+In the lovely words of Irish poet John O’Donohue our challenge is: “To bless the space between us.”⁵
 
 footnotes:
-⁵ John O’Donohue, To Bless the Space Between Us
+⁵ John O’Donohue, To Bless the Space Between Us (New York: Doubleday, 2008).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayera; The Space Between Us 20
@@ -1733,10 +1733,10 @@ footnotes:
 ¹ בשני סרטים מרתקים, ״מהדקי נייר״ (2004) ו״יומני החופש״ (2007), אפשר לראות את עומק ההשפעה של מפגשים עם השואה והניצולים ממנה על אמריקנים צעירים.
 
 
-It is impossible to generalise. Every life was different, every story unique. But this is what I discovered: In most cases, they did not talk about their experiences during the *Shoah*, even to their spouses, their children, and their closest friends. This silence lasted, in many cases, for as long as fifty years. Only then, when the future they had built was secure, did they allow themselves to look back and bear witness to what they had suffered and seen. Some of them wrote books. Many of them went around schools, telling their story so that the Holocaust could not be denied.¹ (2004) and *Freedom Writers* (2007). First they built a future. Only then did they allow themselves to remember the past.
+It is impossible to generalise. Every life was different, every story unique. But this is what I discovered: In most cases, they did not talk about their experiences during the *Shoah*, even to their spouses, their children, and their closest friends. This silence lasted, in many cases, for as long as fifty years. Only then, when the future they had built was secure, did they allow themselves to look back and bear witness to what they had suffered and seen. Some of them wrote books. Many of them went around schools, telling their story so that the Holocaust could not be denied.¹ First they built a future. Only then did they allow themselves to remember the past.
 
 footnotes:
-¹ For two fascinating portraits of how encounters with the Holocaust and its survivors were transformative for young Americans, see the films Paper Clips
+¹ For two fascinating portraits of how encounters with the Holocaust and its survivors were transformative for young Americans, see the films Paper Clips (2004) and Freedom Writers (2007).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Hayei Sara; The World's Oldest Man 13
@@ -1905,14 +1905,14 @@ footnotes:
 ⁶ בבא בתרא טז ע״ב.
 
 
-Ishmael worshipped idols.¹ He violated married women.² He tried to kill Isaac with his bow and arrow while making it look as if it was an accident.³ Esau was attracted, even in the womb, to idolatrous shrines.⁴ He trapped not only animals but also his father Isaac by pretending to be pious when he was not.⁵ 8. God cut short Abraham’s life by five years so that he would not live to see his grandson violate a betrothed woman, commit murder, deny God, deny the resurrection of the dead, and despise the birthright.⁶ Such is the way of Midrash. It helps us see Isaac and Jacob as perfectly good, Ishmael and Esau as dangerously bad. That is an important part of our tradition.
+Ishmael worshipped idols.¹ He violated married women.² He tried to kill Isaac with his bow and arrow while making it look as if it was an accident.³ Esau was attracted, even in the womb, to idolatrous shrines.⁴ He trapped not only animals but also his father Isaac by pretending to be pious when he was not.⁵ God cut short Abraham’s life by five years so that he would not live to see his grandson violate a betrothed woman, commit murder, deny God, deny the resurrection of the dead, and despise the birthright.⁶ Such is the way of Midrash. It helps us see Isaac and Jacob as perfectly good, Ishmael and Esau as dangerously bad. That is an important part of our tradition.
 
 footnotes:
 ¹ Genesis Rabba 53:11; Exodus Rabba 1:1.
 ² Genesis Rabba 53:11.
 ³ Ibid.
 ⁴ Ibid. 63:6.
-⁵ Tanḥuma, Toledot
+⁵ Tanḥuma, Toledot 8.
 ⁶ Bava Batra 16b.
 
 
@@ -1921,20 +1921,20 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Toledot%3B%20Why%20Isaac%3F%20Why%20Jacob%3F/r/9](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Toledot%3B%20Why%20Isaac%3F%20Why%20Jacob%3F/r/9)
 
 
-אך לא כך מופיע בתורה שבכתב — לפחות לא על פי עומק פשוטו של מקרא (כביטויו של הרשב״ם).⁷ התורה אינה מציירת את ישמעאל ואת עשו כרשעים. הדבר הגרוע ביותר שהיא אומרת על ישמעאל הוא ששרה ראתה אותו מְצַחֵק (בראשית כא, ט), מילה שמובניה רבים ולאו דווקא שליליים. הרי אותו פועל עצמו נאמר על יצחק: ״וַיַּשְׁקֵף אֲבִימֶלֶךְ מֶלֶךְ פְּלִשְׁתִּים בְּעַד הַחַלּוֹן וַיַּרְא וְהִנֵּה יִצְחָק מְצַחֵק אֵת רִבְקָה אִשְׁתּוֹ״ (בראשית כו, ח). משמעותו הפשוטה של הפועל ״ציחק״ קשורה בצחוק — והנה שמו של יצחק, שעניינו צחוק, ניתן לו בידי הקב״ה עצמו,⁸ ועל אברהם ושרה מסופר שצחקו.⁹ המילה ״מצחק״ כשלעצמה אינה מעידה בהכרח על התנהגות בלתי הולמת.¹⁰, New York: Norton, 2004, p. 103.
+אך לא כך מופיע בתורה שבכתב — לפחות לא על פי עומק פשוטו של מקרא (כביטויו של הרשב״ם).⁷ התורה אינה מציירת את ישמעאל ואת עשו כרשעים. הדבר הגרוע ביותר שהיא אומרת על ישמעאל הוא ששרה ראתה אותו מְצַחֵק (בראשית כא, ט), מילה שמובניה רבים ולאו דווקא שליליים. הרי אותו פועל עצמו נאמר על יצחק: ״וַיַּשְׁקֵף אֲבִימֶלֶךְ מֶלֶךְ פְּלִשְׁתִּים בְּעַד הַחַלּוֹן וַיַּרְא וְהִנֵּה יִצְחָק מְצַחֵק אֵת רִבְקָה אִשְׁתּוֹ״ (בראשית כו, ח). משמעותו הפשוטה של הפועל ״ציחק״ קשורה בצחוק — והנה שמו של יצחק, שעניינו צחוק, ניתן לו בידי הקב״ה עצמו,⁸ ועל אברהם ושרה מסופר שצחקו.⁹ המילה ״מצחק״ כשלעצמה אינה מעידה בהכרח על התנהגות בלתי הולמת.¹⁰
 
 footnotes:
 ⁷ רשב״ם לבראשית לז, ב, כח; שמות ג, יד; יג, ט.
 ⁸ בראשית יז, יט.
 ⁹ בראשית יז, יז; יח, יב.
-¹⁰ רוברט אורי אלטר אף מעלה הצעה מקורית, שהכוונה בפועל מצחֵק כאן היא שישמעאל חיקה את יצחק. Robert Alter, The Five Books of Moses: A Translation with Commentary
+¹⁰ רוברט אורי אלטר אף מעלה הצעה מקורית, שהכוונה בפועל מצחֵק כאן היא שישמעאל חיקה את יצחק. Robert Alter, The Five Books of Moses: A Translation with Commentary, New York: Norton, 2004, p. 103.
 
 
-But it is not the way of the written Torah itself, at least insofar as we seek what Rashbam called *omek peshuto shel mikra*, the “deep plain sense of Scripture.”⁷ The Torah does not portray Ishmael and Esau as wicked. The worst it has to say about Ishmael is that Sarah saw him *metzaḥek* (Gen. 21:9), a word with many meanings, most of them not negative. Literally, it means, “he was laughing.” But Abraham and Sarah also laughed (17:17, 18:12). So did Isaac (26:8). Indeed Isaac’s name,­ ­chosen by God Himself (17:19), means, “He will laugh.” There is nothing in the word itself that implies improper conduct.⁸ [New York: Norton, 2004], 103).
+But it is not the way of the written Torah itself, at least insofar as we seek what Rashbam called *omek peshuto shel mikra*, the “deep plain sense of Scripture.”⁷ The Torah does not portray Ishmael and Esau as wicked. The worst it has to say about Ishmael is that Sarah saw him *metzaḥek* (Gen. 21:9), a word with many meanings, most of them not negative. Literally, it means, “he was laughing.” But Abraham and Sarah also laughed (17:17, 18:12). So did Isaac (26:8). Indeed Isaac’s name,­ ­chosen by God Himself (17:19), means, “He will laugh.” There is nothing in the word itself that implies improper conduct.⁸
 
 footnotes:
 ⁷ Rashbam on Gen. 37:2, 28; Ex. 3:14, 13:9.
-⁸ Robert Alter makes the ingenious suggestion that it means that Ishmael was “Isaac-ing,” imitating his younger brother (Robert Alter, The Five Books of Moses: A Translation with Commentary
+⁸ Robert Alter makes the ingenious suggestion that it means that Ishmael was “Isaac-ing,” imitating his younger brother (Robert Alter, The Five Books of Moses: A Translation with Commentary [New York: Norton, 2004], 103).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Toledot; Why Isaac? Why Jacob? 10
@@ -2156,11 +2156,11 @@ In *Parashat Vayishlaḥ*, caught between his escape from Laban and his imminent
 זהו רגע הרה משמעות בתולדות האמונה. אנו רגילים לחשוב שמפגשים רוחניים גדולים מתקיימים בישימון או על ראש הר קירח, או שמא באשרם או במנזר או בסדנת ויפאסנה, במקום שהנפש נמצאת בו במנוחה והגוף רגוע והתודעה במצב המתנה. אך לא כן אצל יעקב; ובכלל, ביהדות זו אינה הדרך היחידה וגם לא העיקרית. המפגש עם אלוהים בחיל וברעדה אינו זר לנו. לרוב אורך ההיסטוריה היהודית — לא כולה, לשמחתנו, אבל רובה — אבותינו מצאו את אלוהים בלילות אפלים ובמקומות הסכנה. לא במקרה קרא הרב יוסף דב סולובייצ׳יק למפורסם בחיבוריו **איש האמונה הבודד**, ולחיבור חשוב אחר **ממעמקים**.
 
 
-This was no small moment in the history of faith. We normally assume that the great spiritual encounters happen in the desert, or a wilderness, or a mountain top, in an ashram, a monastery, a retreat, a place where the soul is at rest, the body calm, and the mind in a state of expectation. But that is not Jacob, nor is it the only, or even the primary, Jewish encounter. We know what it is to encounter God in fear and trembling. Through much – thankfully not all, but much – of Jewish history, our ancestors found God in dark nights and dangerous places. It is no accident that Rabbi Joseph Soloveitchik called his most famous essay *The Lonely Man of Faith*,¹ (Jerusalem: Maggid Books, 2018). nor that Rabbi Adin Steinsaltz called one of his books about Judaism *The Strife of the Spirit*.² (Jerusalem: Maggid Books, 2011).
+This was no small moment in the history of faith. We normally assume that the great spiritual encounters happen in the desert, or a wilderness, or a mountain top, in an ashram, a monastery, a retreat, a place where the soul is at rest, the body calm, and the mind in a state of expectation. But that is not Jacob, nor is it the only, or even the primary, Jewish encounter. We know what it is to encounter God in fear and trembling. Through much – thankfully not all, but much – of Jewish history, our ancestors found God in dark nights and dangerous places. It is no accident that Rabbi Joseph Soloveitchik called his most famous essay *The Lonely Man of Faith*,¹ nor that Rabbi Adin Steinsaltz called one of his books about Judaism *The Strife of the Spirit*.²
 
 footnotes:
-¹ Rabbi Joseph B. Soloveitchik, The Lonely Man of Faith
-² Rabbi Adin Steinsaltz, The Strife of the Spirit
+¹ Rabbi Joseph B. Soloveitchik, The Lonely Man of Faith (Jerusalem: Maggid Books, 2018).
+² Rabbi Adin Steinsaltz, The Strife of the Spirit (Jerusalem: Maggid Books, 2011).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayetzeh; Out of the Depths 7
@@ -2168,16 +2168,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayetzeh%3B%20Out%20of%20the%20Depths/r/7](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayetzeh%3B%20Out%20of%20the%20Depths/r/7)
 
 
-לפעמים, דווקא כשאנו מרגישים בדידות גמורה אנו מגלים שאיננו לבד. אנחנו יכולים לפגוש את אלוהים בעיצומה של האימה ובליבה של תחושת כישלון. כך קרה לי ברגעים קשים במיוחד, כאשר הרגשתי לא ראוי, קורס תחת הנטל, נטוש, מזולזל, מבוזה ומדוכדך. דווקא אז הרגשתי את יד ה׳ מושטת אליי להצילני, כאותה יד של איש זר שהציל אותי מטביעה בים באיטליה בירח הדבש שלי.¹, London: Fount, 2000. זוהי סגולתו של יעקב־ישראל, האיש שמצא את אלוהים בלב המאפליה.
+לפעמים, דווקא כשאנו מרגישים בדידות גמורה אנו מגלים שאיננו לבד. אנחנו יכולים לפגוש את אלוהים בעיצומה של האימה ובליבה של תחושת כישלון. כך קרה לי ברגעים קשים במיוחד, כאשר הרגשתי לא ראוי, קורס תחת הנטל, נטוש, מזולזל, מבוזה ומדוכדך. דווקא אז הרגשתי את יד ה׳ מושטת אליי להצילני, כאותה יד של איש זר שהציל אותי מטביעה בים באיטליה בירח הדבש שלי.¹ זוהי סגולתו של יעקב־ישראל, האיש שמצא את אלוהים בלב המאפליה.
 
 footnotes:
-¹ סיפרתי על כך בסרטון Understanding Prayer: Thanking and Thinking, וכן בספרי Celebrating Life
+¹ סיפרתי על כך בסרטון Understanding Prayer: Thanking and Thinking, וכן בספרי Celebrating Life, London: Fount, 2000.
 
 
-Sometimes it is when we feel most alone that we discover we are not alone. We can encounter God in the midst of fear or a sense of failure. I have done so at the very points when I felt most inadequate, overwhelmed, abandoned, looked down on by others, discarded, and disdained. It was then that I felt the hand of God reaching out to save me the way a stranger did when I was on the point of drowning in an Italian sea on my honeymoon.³ I also give an account of it in my book *Celebrating Life* (London: Fount, 2000). That is the gift of Jacob/Israel, the man who found God in the heart of darkness.
+Sometimes it is when we feel most alone that we discover we are not alone. We can encounter God in the midst of fear or a sense of failure. I have done so at the very points when I felt most inadequate, overwhelmed, abandoned, looked down on by others, discarded, and disdained. It was then that I felt the hand of God reaching out to save me the way a stranger did when I was on the point of drowning in an Italian sea on my honeymoon.³ That is the gift of Jacob/Israel, the man who found God in the heart of darkness.
 
 footnotes:
-³ I have told the story in the video Understanding Prayer: Thanking and Thinking.
+³ I have told the story in the video Understanding Prayer: Thanking and Thinking. I also give an account of it in my book Celebrating Life (London: Fount, 2000).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayetzeh; Out of the Depths 8
@@ -2417,17 +2417,17 @@ footnotes:
 ⁹ בבא בתרא טז ע״ב.
 
 
-To this there are two radically different answers. There is the Jacob of Midrash who even in the womb longed for a synagogue,¹ who spent his years as a young man studying in the *bet midrash*,² who looked like Abraham,³, Gen. 47:18. and whose arms were like pillars of marble.⁴ His motives were always pure. He bought Esau’s birthright because he could not bear to see Esau offering sacrifices (the privilege of the firstborn) to idols.⁵ As for his father’s blessing, the very reason Isaac became blind in old age was so that this could be possible.⁶ Esau was the opposite, a violent and mercurial character who had deceived his father into thinking he was ultra-pious,⁷ but who had – on the day he came in “tired” from the field – committed a whole series of crimes including murder.⁸.
+To this there are two radically different answers. There is the Jacob of Midrash who even in the womb longed for a synagogue,¹ who spent his years as a young man studying in the *bet midrash*,² who looked like Abraham,³ and whose arms were like pillars of marble.⁴ His motives were always pure. He bought Esau’s birthright because he could not bear to see Esau offering sacrifices (the privilege of the firstborn) to idols.⁵ As for his father’s blessing, the very reason Isaac became blind in old age was so that this could be possible.⁶ Esau was the opposite, a violent and mercurial character who had deceived his father into thinking he was ultra-pious,⁷ but who had – on the day he came in “tired” from the field – committed a whole series of crimes including murder.⁸
 
 footnotes:
 ¹ Genesis Rabba 63:6.
 ² Ibid. 63:10.
-³ Midrash Lekaḥ Tov
+³ Midrash Lekaḥ Tov, Gen. 47:18.
 ⁴ Genesis Rabba 65:17.
 ⁵ Ibid. 63:13.
 ⁶ Ibid. 65:8.
 ⁷ See Rashi on Gen. 25:27.
-⁸ Bava Batra 16b. See above on Parashat Toledot
+⁸ Bava Batra 16b. See above on Parashat Toledot.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayishlah; The Struggle of Faith 10
@@ -2442,10 +2442,10 @@ footnotes:
 ¹¹ חיבור זה נדפס בתחילתן של מהדורות עין יעקב הנפוצות.
 
 
-This is an extreme portrayal, but not without scriptural basis. Jacob is called an *ish tam*, which conveys the sense of simplicity, integrity, and single-mindedness. The plain sense of the oracle Rebecca received before the twins were born was that “the elder will serve the younger.” She knew Jacob was the son destined to prevail. Besides which, as Maharatz Chajes says in his “Introduction to the Aggadic Literature,”⁹ (printed at the beginning of standard editions of *Ein Yaakov*). Midrash paints biblical characters in moral black-and-white for obvious moral and educational reasons. It is difficult to teach children how to behave if all you have to offer is a series of studies in ambiguity, complexity, and shades of grey.
+This is an extreme portrayal, but not without scriptural basis. Jacob is called an *ish tam*, which conveys the sense of simplicity, integrity, and single-mindedness. The plain sense of the oracle Rebecca received before the twins were born was that “the elder will serve the younger.” She knew Jacob was the son destined to prevail. Besides which, as Maharatz Chajes says in his “Introduction to the Aggadic Literature,”⁹ Midrash paints biblical characters in moral black-and-white for obvious moral and educational reasons. It is difficult to teach children how to behave if all you have to offer is a series of studies in ambiguity, complexity, and shades of grey.
 
 footnotes:
-⁹ Rabbi Zvi Hirsch Chajes, Mevo HaAggadot
+⁹ Rabbi Zvi Hirsch Chajes, Mevo HaAggadot (printed at the beginning of standard editions of Ein Yaakov).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayishlah; The Struggle of Faith 11
@@ -2585,10 +2585,10 @@ footnotes:
 ¹ ג׳וזף הלר, גולד שווה זהב, מאנגלית: דוד נגב, תל אביב: זמורה ביתן מודן, 1981, עמ׳ 64.
 
 
-As we live from day to day, our life can seem like a meaningless sequence of random events, a series of accidents and happenstances that have no shape or inner logic. A traffic jam makes us late for an important meeting. A stray remark we make offends someone in a way we never intended. By a hair’s-breadth we fail to get the job we so sought. Life as we experience it can sometimes feel like Joseph Heller’s definition of history: “a trashbag of random coincidences blown open in a wind.”¹ (London: Vintage Books, 2011), 78.
+As we live from day to day, our life can seem like a meaningless sequence of random events, a series of accidents and happenstances that have no shape or inner logic. A traffic jam makes us late for an important meeting. A stray remark we make offends someone in a way we never intended. By a hair’s-breadth we fail to get the job we so sought. Life as we experience it can sometimes feel like Joseph Heller’s definition of history: “a trashbag of random coincidences blown open in a wind.”¹
 
 footnotes:
-¹ Good as Gold
+¹ Good as Gold (London: Vintage Books, 2011), 78.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayeshev; Improbable Endings and the Defeat of Despair 4
@@ -2693,12 +2693,12 @@ footnotes:
 ⁵ יומא לה ע״ב.
 
 
-Initially Joseph had flaws in his character. He was vain about his appearance;² he brought his father evil reports about his brothers;³ his narcissism led directly to the advances of Potiphar’s wife.⁴ 8. But the story of which he was a part was not a Greek tragedy. By its end – the death of Joseph in the final chapter of Genesis – he had become a different human being entirely, one who forgave his brothers the crime they committed against him, the man who saved an entire region from famine and starvation, the one Jewish tradition calls “the *tzaddik*.”⁵
+Initially Joseph had flaws in his character. He was vain about his appearance;² he brought his father evil reports about his brothers;³ his narcissism led directly to the advances of Potiphar’s wife.⁴ But the story of which he was a part was not a Greek tragedy. By its end – the death of Joseph in the final chapter of Genesis – he had become a different human being entirely, one who forgave his brothers the crime they committed against him, the man who saved an entire region from famine and starvation, the one Jewish tradition calls “the *tzaddik*.”⁵
 
 footnotes:
 ² Genesis Rabba 84:7; see Rashi on Gen. 37:2.
 ³ Gen. 37:2, and see Genesis Rabba 84:7.
-⁴ Tanḥuma, Vayeshev
+⁴ Tanḥuma, Vayeshev 8.
 ⁵ Yoma 35b.
 
 
@@ -2858,10 +2858,10 @@ footnotes:
 ¹ כביטוי של נסים ניקולס טאלב בספרו תעתועי האקראיות: הופעתו של הברבור השחור בשוקי ההון (ובחיים), מאנגלית: מיכל אילן, תל אביב: ידיעות ספרים, 2008.
 
 
-It began with Joseph who, in this *parasha*, became the world’s first economist. Interpreting Pharaoh’s dreams, he develops a theory of trade cycles – seven fat years followed by seven lean years – a cycle that still seems approximately to hold. Joseph also intuited that when a head of state dreams about cows and ears of corn, he is probably unconsciously thinking about macro-economics. The disturbing nature of the dreams suggested that God was sending an advance warning of a “black swan,”¹ (London: Allen Lane, 2011). a rare phenomenon for which conventional economics is unprepared.
+It began with Joseph who, in this *parasha*, became the world’s first economist. Interpreting Pharaoh’s dreams, he develops a theory of trade cycles – seven fat years followed by seven lean years – a cycle that still seems approximately to hold. Joseph also intuited that when a head of state dreams about cows and ears of corn, he is probably unconsciously thinking about macro-economics. The disturbing nature of the dreams suggested that God was sending an advance warning of a “black swan,”¹ a rare phenomenon for which conventional economics is unprepared.
 
 footnotes:
-¹ Nassim Nicholas Taleb, The Black Swan: The Impact of the Highly Improbable
+¹ Nassim Nicholas Taleb, The Black Swan: The Impact of the Highly Improbable (London: Allen Lane, 2011).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Miketz; Jews and Economics 5
@@ -2908,10 +2908,10 @@ footnotes:
 ² פרידריך האייק, הדרך לשעבוד, מאנגלית: אהרן אמיר, ירושלים: שלם, תשנ״ח.
 
 
-This nationalisation of livestock, labour, and land meant that power was now concentrated in the hands of Pharaoh, and the people themselves reduced to serfdom. Both of these developments would eventually be used against Joseph’s own people, when a new Pharaoh arose and enslaved the Israelites. It cannot be by accident that the Torah twice uses about the Egyptians the same phrase it will later use about the Israelites: *avadim lePharo*, they have become “Pharaoh’s slaves” (47:19, 25). There is already here a hint that too much economic power in the hands of the state leads to what Friedrich Hayek called “the road to serfdom”² (Chicago: University of Chicago Press, 1946). and the eclipse of liberty.
+This nationalisation of livestock, labour, and land meant that power was now concentrated in the hands of Pharaoh, and the people themselves reduced to serfdom. Both of these developments would eventually be used against Joseph’s own people, when a new Pharaoh arose and enslaved the Israelites. It cannot be by accident that the Torah twice uses about the Egyptians the same phrase it will later use about the Israelites: *avadim lePharo*, they have become “Pharaoh’s slaves” (47:19, 25). There is already here a hint that too much economic power in the hands of the state leads to what Friedrich Hayek called “the road to serfdom”² and the eclipse of liberty.
 
 footnotes:
-² Friedrich Hayek, The Road to Serfdom
+² Friedrich Hayek, The Road to Serfdom (Chicago: University of Chicago Press, 1946).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Miketz; Jews and Economics 9
@@ -2919,18 +2919,18 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Miketz%3B%20Jews%20and%20Economics/r/9](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Miketz%3B%20Jews%20and%20Economics/r/9)
 
 
-אפשר אפוא לטעון שיוסף היה הכלכלן הראשון. אבל מה פשר בולטותם של היהודים בתורת הכלכלה בעת החדשה? אינני רוצה לטעון שהיהודים יצרו את הקפיטליזם. הדבר אינו נכון. ידועה טענתו של הסוציולוג מקס ובר כי האתיקה הפרוטסטנטית (ובייחוד זו הקלוויניסטית) היא שעיצבה את ״רוח הקפיטליזם״.³ רודני סטארק טען שהכנסייה הקתולית היא אשר הולידה את הקפיטליזם, עוד לפני הרפורמציה.⁴, New York: Random House, 2007. אדם סמית, מחברו של **עושר העמים**, הספר הגדול הראשון על כלכלת השוק (1776), היה מהדמויות הבולטות בנאורות הסקוטית, והשקפותיו הדתיות נעו בין נצרות רגילה לבין דיאיזם. הטוענים לקרבה מיוחדת בין היהודים לקפיטליזם, ובראשם ורנר זומברט וקרל מרקס, לא חיבבו בדרך כלל לא את היהודים ולא את הקפיטליזם.
+אפשר אפוא לטעון שיוסף היה הכלכלן הראשון. אבל מה פשר בולטותם של היהודים בתורת הכלכלה בעת החדשה? אינני רוצה לטעון שהיהודים יצרו את הקפיטליזם. הדבר אינו נכון. ידועה טענתו של הסוציולוג מקס ובר כי האתיקה הפרוטסטנטית (ובייחוד זו הקלוויניסטית) היא שעיצבה את ״רוח הקפיטליזם״.³ רודני סטארק טען שהכנסייה הקתולית היא אשר הולידה את הקפיטליזם, עוד לפני הרפורמציה.⁴ אדם סמית, מחברו של **עושר העמים**, הספר הגדול הראשון על כלכלת השוק (1776), היה מהדמויות הבולטות בנאורות הסקוטית, והשקפותיו הדתיות נעו בין נצרות רגילה לבין דיאיזם. הטוענים לקרבה מיוחדת בין היהודים לקפיטליזם, ובראשם ורנר זומברט וקרל מרקס, לא חיבבו בדרך כלל לא את היהודים ולא את הקפיטליזם.
 
 footnotes:
 ³ מכס ובר, האתיקה הפרוטסטנטית ורוח הקפיטליזם, מגרמנית: ברוך מורן, תל אביב: עם עובד, תשמ״ד.
-⁴ Rodney Stark, The Victory of Reason: How Christianity Led to Freedom, Capitalism and Western Success
+⁴ Rodney Stark, The Victory of Reason: How Christianity Led to Freedom, Capitalism and Western Success, New York: Random House, 2007.
 
 
-So a reasonable case could be made that Joseph was the first economist. But why the predominance of Jews in economics in the modern age? I do not want to argue that Jews created capitalism. They didn’t. Max Weber famously argued that it was the Protestant (primarily Calvinist) ethic that shaped “the spirit of capitalism.”³ (London: G. Allen Unwin, 1930). Rodney Stark argued that it was the Catholic Church that did so, prior to the Reformation.⁴ (New York: Random House, 2007). The author of the first great text of market economics, Adam Smith’s *The Wealth of Nations* (1776), was a leading member of the Scottish Enlightenment whose religious views hovered between conventional Christianity and Deism. Those who have claimed a special kinship between Jews and capitalism – most notably Karl Marx and Werner Sombart – tended to like neither Jews nor capitalism.
+So a reasonable case could be made that Joseph was the first economist. But why the predominance of Jews in economics in the modern age? I do not want to argue that Jews created capitalism. They didn’t. Max Weber famously argued that it was the Protestant (primarily Calvinist) ethic that shaped “the spirit of capitalism.”³ Rodney Stark argued that it was the Catholic Church that did so, prior to the Reformation.⁴ The author of the first great text of market economics, Adam Smith’s *The Wealth of Nations* (1776), was a leading member of the Scottish Enlightenment whose religious views hovered between conventional Christianity and Deism. Those who have claimed a special kinship between Jews and capitalism – most notably Karl Marx and Werner Sombart – tended to like neither Jews nor capitalism.
 
 footnotes:
-³ Max Weber, The Protestant Ethic and the Spirit of Capitalism
-⁴ Rodney Stark, The Victory of Reason: How Christianity Led to Freedom, Capitalism and Western Success
+³ Max Weber, The Protestant Ethic and the Spirit of Capitalism (London: G. Allen  Unwin, 1930).
+⁴ Rodney Stark, The Victory of Reason: How Christianity Led to Freedom, Capitalism and Western Success (New York: Random House, 2007).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Miketz; Jews and Economics 10
@@ -2949,17 +2949,17 @@ Clearly, though, there is a strong affinity between the market economy and what 
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Miketz%3B%20Jews%20and%20Economics/r/11](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Miketz%3B%20Jews%20and%20Economics/r/11)
 
 
-ההיסטוריון והכלכלן דייוויד לנדס, איש הרווארד, העלה תובנה מעניינת בספרו החשוב **עושר העמים ועוניים**.⁵, London: Little, Brown, 1998, pp. 45–59 במקרא יש הקפדה רבה על זכות הקניין. לנדס מצטט את דבריו של משה בזמן מחלוקת קורח: ״לֹא חֲמוֹר אֶחָד מֵהֶם נָשָׂאתִי וְלֹא הֲרֵעֹתִי אֶת אַחַד מֵהֶם״ (במדבר טז, טו). דברים דומים אמר שמואל הנביא כשבני ישראל ביקשו לשים עליהם מלך: ״הִנְנִי, עֲנוּ בִי נֶגֶד ה׳ וְנֶגֶד מְשִׁיחוֹ: אֶת שׁוֹר מִי לָקַחְתִּי וַחֲמוֹר מִי לָקַחְתִּי וְאֶת מִי עָשַׁקְתִּי אֶת מִי רַצּוֹתִי וּמִיַּד מִי לָקַחְתִּי כֹפֶר וְאַעְלִים עֵינַי בּוֹ — וְאָשִׁיב לָכֶם״ (שמואל א׳ יב, ג). לנדס אומר שגישה זו מבדילה את בני ישראל מכל תרבויות זמנם. בשאר המקומות, זכותו של המלך להפקיע רכוש נתינים הייתה מובנת מאליה. הפילוסוף ג׳ון לוק, מאבות הליברליזם, כבר הראה כי זכויות הקניין הפרטי הן יסוד חיוני לקיום חברה חופשית.
+ההיסטוריון והכלכלן דייוויד לנדס, איש הרווארד, העלה תובנה מעניינת בספרו החשוב **עושר העמים ועוניים**.⁵ במקרא יש הקפדה רבה על זכות הקניין. לנדס מצטט את דבריו של משה בזמן מחלוקת קורח: ״לֹא חֲמוֹר אֶחָד מֵהֶם נָשָׂאתִי וְלֹא הֲרֵעֹתִי אֶת אַחַד מֵהֶם״ (במדבר טז, טו). דברים דומים אמר שמואל הנביא כשבני ישראל ביקשו לשים עליהם מלך: ״הִנְנִי, עֲנוּ בִי נֶגֶד ה׳ וְנֶגֶד מְשִׁיחוֹ: אֶת שׁוֹר מִי לָקַחְתִּי וַחֲמוֹר מִי לָקַחְתִּי וְאֶת מִי עָשַׁקְתִּי אֶת מִי רַצּוֹתִי וּמִיַּד מִי לָקַחְתִּי כֹפֶר וְאַעְלִים עֵינַי בּוֹ — וְאָשִׁיב לָכֶם״ (שמואל א׳ יב, ג). לנדס אומר שגישה זו מבדילה את בני ישראל מכל תרבויות זמנם. בשאר המקומות, זכותו של המלך להפקיע רכוש נתינים הייתה מובנת מאליה. הפילוסוף ג׳ון לוק, מאבות הליברליזם, כבר הראה כי זכויות הקניין הפרטי הן יסוד חיוני לקיום חברה חופשית.
 
 footnotes:
-⁵ .David Landes, The Wealth and Poverty of Nations
+⁵ .David Landes, The Wealth and Poverty of Nations, London: Little, Brown, 1998, pp. 45–59
 
 
-The Harvard historian and economist David Landes offered insight in his magisterial work *The Wealth and Poverty of Nations.*⁵ (London: Little, Brown and Co., 1998), 45–59. First is the biblical insistence on property rights. He quotes Moses’ words during the Koraḥ revolt: “I have not taken so much as a donkey from them, nor have I wronged any one of them” (Num. 16:15). Likewise, the prophet Samuel rhetorically asks the people who have come asking for a king: “Whose ox have I taken, or whose ass have I taken?” (I Sam. 12:3). Landes says that these remarks set the Israelites apart from any other culture of the time. Elsewhere, the king’s right to appropriate other people’s property was taken for granted.⁶ (Jerusalem, 1958), I:43–49. The philosopher John Locke understood that private property rights are an essential element of a free society.
+The Harvard historian and economist David Landes offered insight in his magisterial work *The Wealth and Poverty of Nations.*⁵ First is the biblical insistence on property rights. He quotes Moses’ words during the Koraḥ revolt: “I have not taken so much as a donkey from them, nor have I wronged any one of them” (Num. 16:15). Likewise, the prophet Samuel rhetorically asks the people who have come asking for a king: “Whose ox have I taken, or whose ass have I taken?” (I Sam. 12:3). Landes says that these remarks set the Israelites apart from any other culture of the time. Elsewhere, the king’s right to appropriate other people’s property was taken for granted.⁶ The philosopher John Locke understood that private property rights are an essential element of a free society.
 
 footnotes:
-⁵ David Landes, The Wealth and Poverty of Nations
-⁶ To be sure, a king of Israel was entitled to appropriate land for national necessities, but not for private gain. Hence Elijah’s denunciation of Ahab’s seizure of Naboth’s vineyard (I Kings 21). For a fine account of the halakhic and conceptual issues involved, see “Din Melekh BeYisrael” in Kol Kitvei Maharatz Chajes
+⁵ David Landes, The Wealth and Poverty of Nations (London: Little, Brown and Co., 1998), 45–59.
+⁶ To be sure, a king of Israel was entitled to appropriate land for national necessities, but not for private gain. Hence Elijah’s denunciation of Ahab’s seizure of Naboth’s vineyard (I Kings 21). For a fine account of the halakhic and conceptual issues involved, see “Din Melekh BeYisrael” in Kol Kitvei Maharatz Chajes (Jerusalem, 1958), I:43–49.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Miketz; Jews and Economics 12
@@ -2967,16 +2967,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Miketz%3B%20Jews%20and%20Economics/r/12](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Miketz%3B%20Jews%20and%20Economics/r/12)
 
 
-מאפיין שני הוא החשיבות שהתורה מייחסת לעבודה. אלוהים הציל את נח מהמבול, אבל דרש ממנו לבנות לשם כך תיבה. ומאפיין שלישי: תפיסת הזמן הליניארית של התורה. הזמן איננו סדרה של מעגלים שבה הכול שב להיות כשהיה, כמו בתרבויות האליליות הסוגדות לכוחות הטבע, אלא זירה של תמורות, התפתחות והתקדמות. רעיונות אלה נראים לנו פשוטים, שכן הם עומדים בתשתית התרבות המערבית, אבל לא תמיד אנו זוכרים שאין אלה אמיתות כלל־אנושיות. הפסיכולוג החברתי ג׳ונתן היידט קורא למאפיינים הללו WEIRD (באנגלית: מוזר), שכן הם אינם מובנים מאליהם, אלא שייכים לחברות שהן מערביות, משכילות, מתועשות, עשירות ודמוקרטיות (Western, Educated, Industrialised, Rich and Democratic).⁶ R*ighteous* M*ind*: W*hy* G*ood* P*eople* A*re* D*ivided* *by* P*olitics* *and* R*eligion*, London: Penguin, 2013.
+מאפיין שני הוא החשיבות שהתורה מייחסת לעבודה. אלוהים הציל את נח מהמבול, אבל דרש ממנו לבנות לשם כך תיבה. ומאפיין שלישי: תפיסת הזמן הליניארית של התורה. הזמן איננו סדרה של מעגלים שבה הכול שב להיות כשהיה, כמו בתרבויות האליליות הסוגדות לכוחות הטבע, אלא זירה של תמורות, התפתחות והתקדמות. רעיונות אלה נראים לנו פשוטים, שכן הם עומדים בתשתית התרבות המערבית, אבל לא תמיד אנו זוכרים שאין אלה אמיתות כלל־אנושיות. הפסיכולוג החברתי ג׳ונתן היידט קורא למאפיינים הללו WEIRD (באנגלית: מוזר), שכן הם אינם מובנים מאליהם, אלא שייכים לחברות שהן מערביות, משכילות, מתועשות, עשירות ודמוקרטיות (Western, Educated, Industrialised, Rich and Democratic).⁶
 
 footnotes:
-⁶ Jonathan Haidt, The
+⁶ Jonathan Haidt, The Righteous Mind: Why Good People Are Divided by Politics and Religion, London: Penguin, 2013.
 
 
-A second feature was Judaism’s respect for the dignity of labour. God saved Noah from the flood, but Noah had to build the ark. Third was the Judaic sense of linear time: time not as a series of cycles in which everything eventually returns to the way it was, but rather as an arena of change, development, and progress. We are so familiar with these ideas – they form the bedrock of Western culture – that we are not always aware that they are not human universals. Jonathan Haidt calls them WEIRD: that is, they belong to societies that are Western, Educated, Industrialised, Rich, and Democratic.⁷ (London: Penguin, 2013).
+A second feature was Judaism’s respect for the dignity of labour. God saved Noah from the flood, but Noah had to build the ark. Third was the Judaic sense of linear time: time not as a series of cycles in which everything eventually returns to the way it was, but rather as an arena of change, development, and progress. We are so familiar with these ideas – they form the bedrock of Western culture – that we are not always aware that they are not human universals. Jonathan Haidt calls them WEIRD: that is, they belong to societies that are Western, Educated, Industrialised, Rich, and Democratic.⁷
 
 footnotes:
-⁷ Jonathan Haidt, The Righteous Mind: Why Good People Are Divided by Politics and Religion
+⁷ Jonathan Haidt, The Righteous Mind: Why Good People Are Divided by Politics and Religion (London: Penguin, 2013).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Miketz; Jews and Economics 13
@@ -2987,10 +2987,10 @@ footnotes:
 בעיניי, הגורם המכריע — החריגה הגדולה של אמונת ישראל מעולם הכישוף, המסתורין והמיתוס של עמי קדם — היה **הסרת הקדושה מן הטבע**. אלוהים ברא את הטבע בפעולה רצונית, ובבוראו את האדם בצלמו נתן גם לנו את הכוח הבורא של הרצון. מתוך כך, בעיני היהודים הקדושה שורה לא בעולם כפי שהוא אלא בעולם כפי שהוא צריך להיות. העוני, החולי, הרעב, העוול ונגישת החזקים בחלשים — כל אלה אינם רצון האל. הם אולי חלק מטבע האדם, אבל לאדם ניתן הכוח, אם ירצה, להתעלות מעל הטבע. אלוהים אינו רוצה שנשלים עם המציאות. הוא רוצה שנתקן, שנרפא, שנמנע. לכן היהודים נוטים, מעל ומעבר לכל פרופורציה, להיות משפטנים הלוחמים בעוול, רופאים הנאבקים בחולי, מורים המבערים את הבערות, כלכלנים הממגרים את העוני, ו(במיוחד בישראל) חדשנים בתחום הטכנולוגיה החקלאית המוצאים דרכים לגדל מזון בסביבות שמזון לא גדל בהן מעולם.
 
 
-To my mind, the most decisive single factor – the great break of Judaism from the ancient world of magic, mystery, and myth – was the deconsecration of nature that followed from the fact that God created nature by an act of will, and by making us in His image, gave us too the creative power of will. That meant that for Jews, holiness lies not in the way the world is but in the way it ought to be. Poverty, disease, famine, injustice, and the exploitation of the powerless by the powerful are not the will of God. They may be part of human nature, but we have the power to rise above nature.⁸. God wants us not to accept but to heal, to cure, to prevent. So Jews have tended to become, out of all proportion to their numbers, lawyers fighting injustice, doctors fighting disease, teachers fighting ignorance, economists fighting poverty, and (especially in modern Israel) agricultural technologists finding new ways to grow food in environments where it has never grown before.
+To my mind, the most decisive single factor – the great break of Judaism from the ancient world of magic, mystery, and myth – was the deconsecration of nature that followed from the fact that God created nature by an act of will, and by making us in His image, gave us too the creative power of will. That meant that for Jews, holiness lies not in the way the world is but in the way it ought to be. Poverty, disease, famine, injustice, and the exploitation of the powerless by the powerful are not the will of God. They may be part of human nature, but we have the power to rise above nature.⁸ God wants us not to accept but to heal, to cure, to prevent. So Jews have tended to become, out of all proportion to their numbers, lawyers fighting injustice, doctors fighting disease, teachers fighting ignorance, economists fighting poverty, and (especially in modern Israel) agricultural technologists finding new ways to grow food in environments where it has never grown before.
 
 footnotes:
-⁸ See above on Parashat Toledot
+⁸ See above on Parashat Toledot.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Miketz; Jews and Economics 14
@@ -3060,18 +3060,18 @@ The phrase “Jewish thinker” may mean two very different things. It may mean 
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayigash%3B%20The%20First%20Psychotherapist/r/3](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayigash%3B%20The%20First%20Psychotherapist/r/3)
 
 
-ושמא, וזו השאלה המעניינת, ייתכן גם סוג שלישי של הוגה יהודי: כזה שהגותו היא בתחום דעת כללי, ואינה נוגעת במיוחד ליהדות, ובכל זאת היא יהודית באופייה? התשובה אינה פשוטה, אך אנו מרגישים בליבנו שהיא חיובית; כמו שאנו מרגישים שיש הומור יהודי, והוא לאו דווקא הומור של יהודים או הומור על יהדות. רות וייס אומרת דברים מעניינים על כך בספרה **זה לא צחוק**.¹Princeton: Princeton University Press, 2013 כך גם פיטר ברגר בספרו **לגאול את הצחוק**.², Boston: De Gruyter, .2014 ההומור אוניברסלי, אבל בתרבויות שונות הוא מדבר במבטאים שונים.
+ושמא, וזו השאלה המעניינת, ייתכן גם סוג שלישי של הוגה יהודי: כזה שהגותו היא בתחום דעת כללי, ואינה נוגעת במיוחד ליהדות, ובכל זאת היא יהודית באופייה? התשובה אינה פשוטה, אך אנו מרגישים בליבנו שהיא חיובית; כמו שאנו מרגישים שיש הומור יהודי, והוא לאו דווקא הומור של יהודים או הומור על יהדות. רות וייס אומרת דברים מעניינים על כך בספרה **זה לא צחוק**.¹ כך גם פיטר ברגר בספרו **לגאול את הצחוק**.² ההומור אוניברסלי, אבל בתרבויות שונות הוא מדבר במבטאים שונים.
 
 footnotes:
-¹ .Ruth Wisse, No Joke: Making Jewish Humor,
-² Peter Berger, Redeeming Laughter: The Comic Dimension of Human Experience
+¹ .Ruth Wisse, No Joke: Making Jewish Humor, Princeton: Princeton University Press, 2013
+² Peter Berger, Redeeming Laughter: The Comic Dimension of Human Experience, Boston: De Gruyter, .2014
 
 
-The interesting question is: Is there a third kind of Jewish thinker, one who contributes to the universe of knowledge, but does so in a recognisably Jewish way? The answer to this is never straightforward, yet we instinctively feel that there is such a thing. To give an analogy: There is often something recognisably Jewish about a certain kind of humour. Ruth Wisse has interesting things to say about it in her book, *No Joke*.¹ (Princeton: Princeton University Press, 2013). So does Peter Berger in his *Redeeming Laughter*.² (Boston: De Gruyter, 2014). Humour is universal, but it speaks in different accents in different cultures.
+The interesting question is: Is there a third kind of Jewish thinker, one who contributes to the universe of knowledge, but does so in a recognisably Jewish way? The answer to this is never straightforward, yet we instinctively feel that there is such a thing. To give an analogy: There is often something recognisably Jewish about a certain kind of humour. Ruth Wisse has interesting things to say about it in her book, *No Joke*.¹ So does Peter Berger in his *Redeeming Laughter*.² Humour is universal, but it speaks in different accents in different cultures.
 
 footnotes:
-¹ Ruth Wisse, No Joke: Making Jewish Humor
-² Peter Berger, Redeeming Laughter: The Comic Dimension of Human Experience
+¹ Ruth Wisse, No Joke: Making Jewish Humor (Princeton: Princeton University Press, 2013).
+² Peter Berger, Redeeming Laughter: The Comic Dimension of Human Experience (Boston: De Gruyter, 2014).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayigash; The First Psychotherapist 4
@@ -3102,10 +3102,10 @@ footnotes:
 ⁴ פראנקל כתב ספרים רבים, וכמה מהם הופיעו גם בעברית. הידוע בהם הוא האדם מחפש משמעות, אחד החיבורים המשפיעים ביותר במאה העשרים.
 
 
-By contrast, three of the most significant post-war psychotherapists were not merely Jewish by birth but profoundly Jewish in their approach to the human soul. Viktor Frankl, a survivor of Auschwitz, developed on the basis of his experiences there an approach he called logotherapy, based on “man’s search for meaning.”⁴ (Boston: Beacon Press, 2017), one of the most influential works of the twentieth century. Though the Nazis took away almost every vestige of humanity from those they consigned to the death factories, Frankl argued that there was one thing they could never take away from their prisoners: the freedom to decide how to respond.
+By contrast, three of the most significant post-war psychotherapists were not merely Jewish by birth but profoundly Jewish in their approach to the human soul. Viktor Frankl, a survivor of Auschwitz, developed on the basis of his experiences there an approach he called logotherapy, based on “man’s search for meaning.”⁴ Though the Nazis took away almost every vestige of humanity from those they consigned to the death factories, Frankl argued that there was one thing they could never take away from their prisoners: the freedom to decide how to respond.
 
 footnotes:
-⁴ Frankl wrote many books, but the most famous is Man’s Search for Meaning
+⁴ Frankl wrote many books, but the most famous is Man’s Search for Meaning (Boston: Beacon Press, 2017), one of the most influential works of the twentieth century.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayigash; The First Psychotherapist 6
@@ -3113,16 +3113,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayigash%3B%20The%20First%20Psychotherapist/r/6](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayigash%3B%20The%20First%20Psychotherapist/r/6)
 
 
-אהרן ט׳ בֵּק היה ממייסדי הטיפול הקוגניטיבי ההתנהגותי, הנחשב בעיני רבים לאחת מצורות הפסיכותרפיה היעילות ביותר.⁵, London: Penguin, 1989. ראו גם ספרו החשוב של בק P*risoners* *of Hate: The Cognitive Basis of Anger, Hostility and Violence*, New York: HarperCollins, 1999. הוא מצא כי אצל אנשים הסובלים מדיכאון, הרגשות כרוכים תדיר במחשבות שליליות על עצמם, על העולם ועל העתיד; וכי מצב רוחם משתפר אם גורמים להם לחשוב באופן מציאותי יותר.
+אהרן ט׳ בֵּק היה ממייסדי הטיפול הקוגניטיבי ההתנהגותי, הנחשב בעיני רבים לאחת מצורות הפסיכותרפיה היעילות ביותר.⁵ הוא מצא כי אצל אנשים הסובלים מדיכאון, הרגשות כרוכים תדיר במחשבות שליליות על עצמם, על העולם ועל העתיד; וכי מצב רוחם משתפר אם גורמים להם לחשוב באופן מציאותי יותר.
 
 footnotes:
-⁵ ראו ג׳ודית ס׳ בק, טיפול קוגניטיבי התנהגותי: מבוא לשיטה, כלים למטפלים ועוד (עם הקדמה מאת אהרון ט׳ בק), מאנגלית: איל כץ, קריית ביאליק: אח, תשע״ד; Aaron T. Beck, Cognitive Therapy and the Emotional Disorders
+⁵ ראו ג׳ודית ס׳ בק, טיפול קוגניטיבי התנהגותי: מבוא לשיטה, כלים למטפלים ועוד (עם הקדמה מאת אהרון ט׳ בק), מאנגלית: איל כץ, קריית ביאליק: אח, תשע״ד; Aaron T. Beck, Cognitive Therapy and the Emotional Disorders, London: Penguin, 1989. ראו גם ספרו החשוב של בק Prisoners of Hate: The Cognitive Basis of Anger, Hostility and Violence, New York: HarperCollins, 1999.
 
 
-Aaron T. Beck was the founder of what is widely regarded as one of the most effective forms of psychotherapy: Cognitive Behavioural Therapy.⁵ (London: Penguin, 1989). See also his *Prisoners of Hate: The Cognitive Basis of Anger, Hostility and Violence* (New York: HarperCollins, 1999). Among patients suffering from depression, he found that their feelings were often linked to highly negative thoughts about themselves, the world, and the future. By getting them to think more realistically, he found that their mood tended to improve.
+Aaron T. Beck was the founder of what is widely regarded as one of the most effective forms of psychotherapy: Cognitive Behavioural Therapy.⁵ Among patients suffering from depression, he found that their feelings were often linked to highly negative thoughts about themselves, the world, and the future. By getting them to think more realistically, he found that their mood tended to improve.
 
 footnotes:
-⁵ See Aaron T. Beck, Cognitive Therapy and the Emotional Disorders
+⁵ See Aaron T. Beck, Cognitive Therapy and the Emotional Disorders (London: Penguin, 1989). See also his Prisoners of Hate: The Cognitive Basis of Anger, Hostility and Violence (New York: HarperCollins, 1999).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayigash; The First Psychotherapist 7
@@ -3130,18 +3130,18 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayigash%3B%20The%20First%20Psychotherapist/r/7](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayigash%3B%20The%20First%20Psychotherapist/r/7)
 
 
-מרטין סליגמן הוא מייסד הפסיכולוגיה החיובית, החותרת לא רק לטפל בדיכאון אלא גם לקדם באופן פעיל את מה שסליגמן מכנה ״אושר אמיתי״ ו״אופטימיות נרכשת״.⁶, New York: Basic Books, .2008 הדיכאון, טען סליגמן, קשור תכופות לפסימיות, וזו מגיעה מדרך מסוימת של פירוש אירועים שהוא מכנה ״חוסר אונים נרכש״. אנשים פסימיים נוטים לראות כישלונות כתמידיים (״ככה זה אצלי תמיד״), אישיים (״זה קרה בגללי״) וכוללניים (״הכול ככה״). משום כך הם מרגישים שהחוויות השליליות שלהם בלתי נמנעות ואינן בשליטתם. אחרת היא הסתכלותם של האופטימיים. לדידם, אירועים שליליים הם חולפים, הם פרי גורמים חיצוניים, והם לא הכלל אלא היוצאים מן הכלל. וכך, אומנם בגבולות מסוימים,⁷, London: Nicolas Brealey, 2007 אפשר ללמוד להיפטר מהפסימיות, והתוצאה היא יותר אושר, בריאות והצלחה.
+מרטין סליגמן הוא מייסד הפסיכולוגיה החיובית, החותרת לא רק לטפל בדיכאון אלא גם לקדם באופן פעיל את מה שסליגמן מכנה ״אושר אמיתי״ ו״אופטימיות נרכשת״.⁶ הדיכאון, טען סליגמן, קשור תכופות לפסימיות, וזו מגיעה מדרך מסוימת של פירוש אירועים שהוא מכנה ״חוסר אונים נרכש״. אנשים פסימיים נוטים לראות כישלונות כתמידיים (״ככה זה אצלי תמיד״), אישיים (״זה קרה בגללי״) וכוללניים (״הכול ככה״). משום כך הם מרגישים שהחוויות השליליות שלהם בלתי נמנעות ואינן בשליטתם. אחרת היא הסתכלותם של האופטימיים. לדידם, אירועים שליליים הם חולפים, הם פרי גורמים חיצוניים, והם לא הכלל אלא היוצאים מן הכלל. וכך, אומנם בגבולות מסוימים,⁷ אפשר ללמוד להיפטר מהפסימיות, והתוצאה היא יותר אושר, בריאות והצלחה.
 
 footnotes:
-⁶ מרטין א׳ פ׳ סליגמן, אושר אמיתי: הגשמה עצמית באמצעות פסיכולוגיה חיובית, מאנגלית: יעל זיסקינד־קלר, בן שמן: מודן, 2005; Martin Seligman, Learned Optimism
-⁷ סליגמן מודה שיש בנו דברים שאינם יכולים להשתנות — אך הם המיעוט. ראו בספרו Martin .Seligman, What You Can Change and What You Can׳t
+⁶ מרטין א׳ פ׳ סליגמן, אושר אמיתי: הגשמה עצמית באמצעות פסיכולוגיה חיובית, מאנגלית: יעל זיסקינד־קלר, בן שמן: מודן, 2005; Martin Seligman, Learned Optimism, New York: Basic Books, .2008
+⁷ סליגמן מודה שיש בנו דברים שאינם יכולים להשתנות — אך הם המיעוט. ראו בספרו Martin .Seligman, What You Can Change and What You Can׳t, London: Nicolas Brealey, 2007
 
 
-Martin Seligman is the founder of Positive Psychology, which aims not just to treat depression but actively to promote what he calls “authentic happiness” and “learned optimism.”⁶ (New York: Free Press, 2002); *Learned Optimism* (New York: Vintage Books, 2008). Depression, Seligman argued, is often linked to pessimism, which comes from interpreting events in a particular kind of way that he calls “learned helplessness.” Pessimists tend to see misfortune as permanent (“It’s always like this”), personal (“It’s my fault”), and pervasive (“I always get things wrong”). This leaves them feeling that the bad they suffer is inevitable and beyond their control. Optimists look at things differently. For them, negative events are temporary, the result of outside factors, and exceptions rather than the rule. So, within limits,⁷ (London: Nicolas Brealey, 2007). you can unlearn pessimism, and the result is greater happiness, health, and success.
+Martin Seligman is the founder of Positive Psychology, which aims not just to treat depression but actively to promote what he calls “authentic happiness” and “learned optimism.”⁶ Depression, Seligman argued, is often linked to pessimism, which comes from interpreting events in a particular kind of way that he calls “learned helplessness.” Pessimists tend to see misfortune as permanent (“It’s always like this”), personal (“It’s my fault”), and pervasive (“I always get things wrong”). This leaves them feeling that the bad they suffer is inevitable and beyond their control. Optimists look at things differently. For them, negative events are temporary, the result of outside factors, and exceptions rather than the rule. So, within limits,⁷ you can unlearn pessimism, and the result is greater happiness, health, and success.
 
 footnotes:
-⁶ Martin Seligman, Authentic Happiness
-⁷ Seligman admits that there are things about us that we can’t change, but there is much about us that we can. See Martin Seligman, What You Can Change and What You Can’t
+⁶ Martin Seligman, Authentic Happiness (New York: Free Press, 2002); Learned Optimism (New York: Vintage Books, 2008).
+⁷ Seligman admits that there are things about us that we can’t change, but there is much about us that we can. See Martin Seligman, What You Can Change and What You Can’t (London: Nicolas Brealey, 2007).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayigash; The First Psychotherapist 8
@@ -3299,18 +3299,18 @@ It is important here to make a key distinction between forgiveness, which is cha
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayehi%3B%20What%20It%20Takes%20to%20Forgive/r/4](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayehi%3B%20What%20It%20Takes%20to%20Forgive/r/4)
 
 
-הנקמה היא דרך לשיקום הסדר החברתי. אך זוהי דרך יקרה ומסוכנת, כי היא עלולה לפתוח במעגל דמים שאין לו קו בלימה טבעי.¹ אחד מבני משפחתי פגע באחד מבני משפחתך (חשבו על משפחות מונטגיו וקפיולט מ**רומיאו ויוליה** או קורליאונה וטטאליה מ״הסנדק״), ולכן מישהו ממשפחתך נוקם, ומישהו ממשפחתי חייב להשיב על כך נקם כדי לשמור על כבוד המשפחה, וכן הלאה וכן הלאה, לעיתים לאורך דורות. המחיר גבוה מאוד, והאינטרס של כולם הוא למצוא דרך לעצור את המעגל. זו תופעה אוניברסלית. היא קיימת בכל חברה אנושית, וגם בכמה חברות של בעלי חיים.², MA: Harvard University Press, 1989.
+הנקמה היא דרך לשיקום הסדר החברתי. אך זוהי דרך יקרה ומסוכנת, כי היא עלולה לפתוח במעגל דמים שאין לו קו בלימה טבעי.¹ אחד מבני משפחתי פגע באחד מבני משפחתך (חשבו על משפחות מונטגיו וקפיולט מ**רומיאו ויוליה** או קורליאונה וטטאליה מ״הסנדק״), ולכן מישהו ממשפחתך נוקם, ומישהו ממשפחתי חייב להשיב על כך נקם כדי לשמור על כבוד המשפחה, וכן הלאה וכן הלאה, לעיתים לאורך דורות. המחיר גבוה מאוד, והאינטרס של כולם הוא למצוא דרך לעצור את המעגל. זו תופעה אוניברסלית. היא קיימת בכל חברה אנושית, וגם בכמה חברות של בעלי חיים.²
 
 footnotes:
 ¹ בספרו האלימות והקדושה טען רנה ז׳יראר כי הדת נולדה מתוך הניסיון למצוא דרך לעצור מעגלי נקם ודמים. רנא ז׳יראר, האלימות והקדושה, מצרפתית: יותם ראובני, תל אביב: נמרוד, 2009.
-² ראו Frans de Waal, Peacemaking among Primates, Cambridge
+² ראו Frans de Waal, Peacemaking among Primates, Cambridge, MA: Harvard University Press, 1989.
 
 
-Revenge is one way of restoring the social order, but it is a very costly and dangerous one because it can lead to a circle of retaliation that has no natural stopping point.¹ (Baltimore, MD: Johns Hopkins Press, 1977), argues that religion was born in the attempt to find a way to stop cycles of retaliation and revenge. One of my family offends one of your family (think of Montagues and Capulets, or Corleones and Tattaglias), so one of your family takes revenge, for which one of my family must retaliate for the sake of family honour, and so it goes, sometimes for generations. The cost is often so great that it is in everyone’s interest to find a way of stopping the cycle. That is universal. It exists in every human group, and some non-human ones as well.² (Cambridge, MA: Harvard University Press, 1989).
+Revenge is one way of restoring the social order, but it is a very costly and dangerous one because it can lead to a circle of retaliation that has no natural stopping point.¹ One of my family offends one of your family (think of Montagues and Capulets, or Corleones and Tattaglias), so one of your family takes revenge, for which one of my family must retaliate for the sake of family honour, and so it goes, sometimes for generations. The cost is often so great that it is in everyone’s interest to find a way of stopping the cycle. That is universal. It exists in every human group, and some non-human ones as well.²
 
 footnotes:
-¹ Rene Girard, in Violence and the Sacred
-² See Frans de Waal, Peacemaking among Primates
+¹ Rene Girard, in Violence and the Sacred (Baltimore, MD: Johns Hopkins Press, 1977), argues that religion was born in the attempt to find a way to stop cycles of retaliation and revenge.
+² See Frans de Waal, Peacemaking among Primates (Cambridge, MA: Harvard University Press, 1989).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayehi; What It Takes to Forgive 5
@@ -3318,16 +3318,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayehi%3B%20What%20It%20Takes%20to%20Forgive/r/5](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayehi%3B%20What%20It%20Takes%20to%20Forgive/r/5)
 
 
-הדרך הרווחת לשים קץ לסכסוכים מסוג זה היא זו שהיוונים הקדמונים כינו ״סיגְנוֹמי״. הביטוי מתורגם תדיר כ״סליחה״, אך לאמיתו של דבר — כפי שמראה דייוויד קונסטאן במחקרו המעולה **לפני הסליחה**³, Cambridge: Cambridge University Press, 2010. — מובנו הוא משהו מעין חנינה, פיוס, נכונות להתפשר או לקבל תירוץ או להעניק מחילה. התוצאה הסופית היא שהקורבן מוותר על הנקמה והתוקפן אינו מכפר על מעשהו, אלא משמיע מעין הצהרה של התרצוּת: זה קרה לי; זה לא היה כל כך נורא; זה טבע האדם; נסחפתי. הוא צריך גם להפגין, במילים או בשפת גוף, צורה כלשהי של ענווה או הכנעה.
+הדרך הרווחת לשים קץ לסכסוכים מסוג זה היא זו שהיוונים הקדמונים כינו ״סיגְנוֹמי״. הביטוי מתורגם תדיר כ״סליחה״, אך לאמיתו של דבר — כפי שמראה דייוויד קונסטאן במחקרו המעולה **לפני הסליחה**³ — מובנו הוא משהו מעין חנינה, פיוס, נכונות להתפשר או לקבל תירוץ או להעניק מחילה. התוצאה הסופית היא שהקורבן מוותר על הנקמה והתוקפן אינו מכפר על מעשהו, אלא משמיע מעין הצהרה של התרצוּת: זה קרה לי; זה לא היה כל כך נורא; זה טבע האדם; נסחפתי. הוא צריך גם להפגין, במילים או בשפת גוף, צורה כלשהי של ענווה או הכנעה.
 
 footnotes:
-³ David Konstan, Before Forgiveness: The Origins of a Moral Idea
+³ David Konstan, Before Forgiveness: The Origins of a Moral Idea, Cambridge: Cambridge University Press, 2010.
 
 
-The general way of bringing this kind of conflict to an end is what the ancient Greeks called *sungnome*, often translated as “forgiveness,” but which actually – as David Konstan shows in his masterly study, *Before Forgiveness*³ (Cambridge: Cambridge University Press, 2010). – means something like pardon, appeasement, a willingness to make allowances, or accept an excuse, or grant an indulgence. The end result is that the victim forgoes revenge. The offender does not atone. Instead he or she makes some kind of plea in mitigation: I couldn’t help it; it wasn’t that bad; it’s human nature; I was carried away. In addition the offender must show, in words or body language, some form of humility or submission.
+The general way of bringing this kind of conflict to an end is what the ancient Greeks called *sungnome*, often translated as “forgiveness,” but which actually – as David Konstan shows in his masterly study, *Before Forgiveness*³ – means something like pardon, appeasement, a willingness to make allowances, or accept an excuse, or grant an indulgence. The end result is that the victim forgoes revenge. The offender does not atone. Instead he or she makes some kind of plea in mitigation: I couldn’t help it; it wasn’t that bad; it’s human nature; I was carried away. In addition the offender must show, in words or body language, some form of humility or submission.
 
 footnotes:
-³ David Konstan, Before Forgiveness: The Origins of a Moral Idea
+³ David Konstan, Before Forgiveness: The Origins of a Moral Idea (Cambridge: Cambridge University Press, 2010).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayehi; What It Takes to Forgive 6
@@ -3482,10 +3482,10 @@ footnotes:
 ⁵ בתרבויות מסוימות הסליחה אינה דורשת חרטה, תשובה וכדומה. אפילו הרמב״ם אומר בהלכות דעות (ו, ט) שאם אדם שחטא לנו אינו מסוגל לסבול תוכחה, אפשר לסלוח לו באופן חד־צדדי — וזו ״מידת חסידות״. אולם בסוג זה של סליחה איננו מאותתים על הכרה בערכו המוסרי של האדם שסלחנו לו, אלא אפילו להפך: בעינינו, אפילו לבוז האיש הזה אינו ראוי. נראה שאפיק זה התקיים ביהדות תמיד. היטיב לתאר סוג זה של סליחה התיאולוג הנוצרי דיטריך בונהופר, שקרא לה ״חסד זול״.
 
 
-In guilt cultures, however, there is a fundamental distinction between the person and his or her acts. It was the act that was wrong, not the person. That is what makes forgiveness possible. I forgive you because, when you admit you did wrong, express remorse, and do all you can to make amends, especially when I see that, given the opportunity (as was Judah) to repeat the crime, you do not do so because you have changed, then I see that you have distanced yourself from your deed. Forgiveness means I fundamentally reaffirm your worth as a person, despite the fact that we both know your act was wrong.⁶ 6:9) that if you regard the person who wronged you as incapable of handling criticism, then you may forgive him unilaterally. Note however that this kind of forgiveness does not signal that you reaffirm the moral worth of the person you forgive. To the contrary, you regard him as beneath contempt. Judaism seems always to have known this. The Christian theologian who understood it best was Dietrich Bonhoeffer, who called it “cheap grace.”
+In guilt cultures, however, there is a fundamental distinction between the person and his or her acts. It was the act that was wrong, not the person. That is what makes forgiveness possible. I forgive you because, when you admit you did wrong, express remorse, and do all you can to make amends, especially when I see that, given the opportunity (as was Judah) to repeat the crime, you do not do so because you have changed, then I see that you have distanced yourself from your deed. Forgiveness means I fundamentally reaffirm your worth as a person, despite the fact that we both know your act was wrong.⁶
 
 footnotes:
-⁶ Note that in certain cultures, forgiveness does not require remorse, atonement, and the like. Maimonides himself says (Hilkhot Deot
+⁶ Note that in certain cultures, forgiveness does not require remorse, atonement, and the like. Maimonides himself says (Hilkhot Deot 6:9) that if you regard the person who wronged you as incapable of handling criticism, then you may forgive him unilaterally. Note however that this kind of forgiveness does not signal that you reaffirm the moral worth of the person you forgive. To the contrary, you regard him as beneath contempt. Judaism seems always to have known this. The Christian theologian who understood it best was Dietrich Bonhoeffer, who called it “cheap grace.”
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayehi; What It Takes to Forgive 19
@@ -3555,18 +3555,18 @@ Which is why Judaism remains the eternal alternative. What matters is not outwar
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Shemot%3B%20God%20Loves%20Those%20Who%20Argue/r/2](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Shemot%3B%20God%20Loves%20Those%20Who%20Argue/r/2)
 
 
-המתקפה על חופש הביטוי במערב, בייחוד בקמפוסים האוניברסיטאיים, מדאיגה אותי יותר ויותר.¹, בפרק שכותרתו ״החופש נסוג בשם החופש״ (עמ׳ 37–48). מאז הימים ההם החמיר המצב מאוד. [ראו גם בספרו של הרב זקס *Morality: Restoring the Common Good in Divided Times*, Jerusalem: Maggid, 2020, pp. 174–187. הספר עתיד להופיע בתרגום לעברית.] חופש הביטוי מוגבל בשם ״המרחב הבטוח״, כלומר מרחב המגן על אדם מפני שמיעת דעות המצערות אותו, בשם הדרישה ל״אזהרות טריגר״² London: William Collins, 2016. ובשם המלחמה נגד ״מיקרו־אגרסיות״, כלומר נגד כל אמירה שמישהו עלול לחוות אותה כמעליבה גם אם לא הייתה בה שום כוונה כזו.
+המתקפה על חופש הביטוי במערב, בייחוד בקמפוסים האוניברסיטאיים, מדאיגה אותי יותר ויותר.¹ חופש הביטוי מוגבל בשם ״המרחב הבטוח״, כלומר מרחב המגן על אדם מפני שמיעת דעות המצערות אותו, בשם הדרישה ל״אזהרות טריגר״² ובשם המלחמה נגד ״מיקרו־אגרסיות״, כלומר נגד כל אמירה שמישהו עלול לחוות אותה כמעליבה גם אם לא הייתה בה שום כוונה כזו.
 
 footnotes:
-¹ כתבתי על כך לראשונה לפני עשר שנים בספרי The Home We Build Together
-² על כך ראו בספר Mick Hume, Trigger Warning: Is the Fear of Being Offensive Killing Free Speech?
+¹ כתבתי על כך לראשונה לפני עשר שנים בספרי The Home We Build Together, בפרק שכותרתו ״החופש נסוג בשם החופש״ (עמ׳ 37–48). מאז הימים ההם החמיר המצב מאוד. [ראו גם בספרו של הרב זקס Morality: Restoring the Common Good in Divided Times, Jerusalem: Maggid, 2020, pp. 174–187. הספר עתיד להופיע בתרגום לעברית.]
+² על כך ראו בספר Mick Hume, Trigger Warning: Is the Fear of Being Offensive Killing Free Speech? London: William Collins, 2016.
 
 
-I have become increasingly concerned about the assault on free speech taking place throughout the West, particularly in university campuses.¹ (London: Continuum, 2007), in the chapter entitled “The Defeat of Freedom in the Name of Freedom,” 37–48. The situation has become significantly worse since then. This is being done in the name of “safe space,” that is, space in which you are protected against hearing views which might cause you distress, “trigger warnings,”² (London: William Collins, 2016). and “micro-aggressions” – namely, any remark that someone might find offensive even if no offence is meant.
+I have become increasingly concerned about the assault on free speech taking place throughout the West, particularly in university campuses.¹ This is being done in the name of “safe space,” that is, space in which you are protected against hearing views which might cause you distress, “trigger warnings,”² and “micro-aggressions” – namely, any remark that someone might find offensive even if no offence is meant.
 
 footnotes:
-¹ I first wrote about this in my book The Home We Build Together
-² See on this, Mick Hume, Trigger Warning: Is the Fear of Being Offensive Killing Free Speech?
+¹ I first wrote about this in my book The Home We Build Together (London: Continuum, 2007), in the chapter entitled “The Defeat of Freedom in the Name of Freedom,” 37–48. The situation has become significantly worse since then.
+² See on this, Mick Hume, Trigger Warning: Is the Fear of Being Offensive Killing Free Speech? (London: William Collins, 2016).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Shemot; God Loves Those Who Argue 3
@@ -3574,18 +3574,18 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Shemot%3B%20God%20Loves%20Those%20Who%20Argue/r/3](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Shemot%3B%20God%20Loves%20Those%20Who%20Argue/r/3)
 
 
-הדברים הרחיקו לכת כל כך, שבתחילת שנת הלימודים האקדמית הנוכחית אסר קולג׳ אוקספורד על השתתפות של נציג ״האיגוד הנוצרי״ ביריד בתחומו בעקבות דרישת סטודנטים. הללו טענו שהדבר פוגע בהם כי לנצרות יש ״היסטוריה של הומופוביה וקולוניאליזם״.³, October 10, 2017. המקרים של ביטולי הזמנת מרצים בעלי דעות ״שנויות במחלוקת״ התרבו מאוד: מספרם בקולג׳ים בארצות הברית עלה משישה בשנת 2000 לארבעים וארבעה בשנת 2016.⁴, New York: Atria, 2017, p. 253.
+הדברים הרחיקו לכת כל כך, שבתחילת שנת הלימודים האקדמית הנוכחית אסר קולג׳ אוקספורד על השתתפות של נציג ״האיגוד הנוצרי״ ביריד בתחומו בעקבות דרישת סטודנטים. הללו טענו שהדבר פוגע בהם כי לנצרות יש ״היסטוריה של הומופוביה וקולוניאליזם״.³ המקרים של ביטולי הזמנת מרצים בעלי דעות ״שנויות במחלוקת״ התרבו מאוד: מספרם בקולג׳ים בארצות הברית עלה משישה בשנת 2000 לארבעים וארבעה בשנת 2016.⁴
 
 footnotes:
-³ Camilla Turner and Tony Diver, ״Oxford college bans ׳harmful׳ Christian Union from freshers׳ fair״, The Telegraph
-⁴ Jean M. Twenge, iGen
+³ Camilla Turner and Tony Diver, ״Oxford college bans ׳harmful׳ Christian Union from freshers׳ fair״, The Telegraph, October 10, 2017.
+⁴ Jean M. Twenge, iGen, New York: Atria, 2017, p. 253.
 
 
-So far has this gone that at the beginning of the 2017 academic year, students at an Oxford College banned the presence of representatives of the Christian Union on the grounds that some might find their presence alienating and offensive.³ Increasingly, speakers with controversial views are being disinvited. The number of such incidents on American college campuses rose from six in 2000 to forty-four in 2016.⁴ (New York: Atria, 2017), 253.
+So far has this gone that at the beginning of the 2017 academic year, students at an Oxford College banned the presence of representatives of the Christian Union on the grounds that some might find their presence alienating and offensive.³ Increasingly, speakers with controversial views are being disinvited. The number of such incidents on American college campuses rose from six in 2000 to forty-four in 2016.⁴
 
 footnotes:
 ³ See http://www.telegraph.co.uk/education/2017/10/10/oxford-college-bans-harmful-christian-union-freshers-fair.
-⁴ Jean M. Twenge, iGen
+⁴ Jean M. Twenge, iGen (New York: Atria, 2017), 253.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Shemot; God Loves Those Who Argue 4
@@ -3610,11 +3610,11 @@ footnotes:
 ⁵ יצוינו לשבח אוניברסיטאות שיקגו, פרינסטון ואחרות הנוקטות עמדה ברורה בזכות חופש הדיבור בקמפוסים, ופרופ׳ ג׳ונתן היידט ועמיתיו שהקימו את ארגון ״האקדמיה ההטרודוקסית״ לקידום הרבגוניות האינטלקטואלית בחיים האקדמיים.
 
 
-But a safe space is not one in which you silence dissenting views. To the contrary: It is one in which you give a respectful hearing to views opposed to your own, knowing that your views too will be listened to respectfully. That is academic freedom, and it is essential to a free society.⁵ As George Orwell said, “If liberty means anything at all, it means the right to tell people what they do not want to hear.”⁶, first published in the *Times Literary Supplement* on September 15, 1972.
+But a safe space is not one in which you silence dissenting views. To the contrary: It is one in which you give a respectful hearing to views opposed to your own, knowing that your views too will be listened to respectfully. That is academic freedom, and it is essential to a free society.⁵ As George Orwell said, “If liberty means anything at all, it means the right to tell people what they do not want to hear.”⁶
 
 footnotes:
 ⁵ I salute the University of Chicago, Princeton, and other universities that have taken a strong stand in defence of free speech on campus; and Professor Jonathan Haidt and his colleagues at the Heterodox Academy, founded to promote intellectual diversity in academic life.
-⁶ From Orwell’s proposed preface to Animal Farm
+⁶ From Orwell’s proposed preface to Animal Farm, first published in the Times Literary Supplement on September 15, 1972.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Shemot; God Loves Those Who Argue 6
@@ -3628,11 +3628,11 @@ footnotes:
 ⁶ ז׳יליין בנדה, בגידת האינטלקטואלים, מצרפתית: ניר רצ׳קובסקי, ירושלים: כרמל, 2020, עמ׳ 62.
 
 
-John Stuart Mill likewise wrote that one of the worst offences against freedom is “to stigmatise those who hold the contrary opinion as bad and immoral men.”⁷ (Oxford: Oxford University Press, 1998), ch. 2. That is happening today in institutions that are supposed to be the guardians of academic freedom. We are coming perilously close to what Julian Benda called, in 1927, “the treason of the intellectuals.” He claimed that academic life had been degraded to the extent that it had allowed itself to become an arena for “the intellectual organisation of political hatreds.”⁸ (New Jersey: Transaction, 2007), 27.
+John Stuart Mill likewise wrote that one of the worst offences against freedom is “to stigmatise those who hold the contrary opinion as bad and immoral men.”⁷ That is happening today in institutions that are supposed to be the guardians of academic freedom. We are coming perilously close to what Julian Benda called, in 1927, “the treason of the intellectuals.” He claimed that academic life had been degraded to the extent that it had allowed itself to become an arena for “the intellectual organisation of political hatreds.”⁸
 
 footnotes:
-⁷ John Stuart Mill, On Liberty and Other Essays
-⁸ Julian Benda, The Treason of the Intellectuals
+⁷ John Stuart Mill, On Liberty and Other Essays (Oxford: Oxford University Press, 1998), ch. 2.
+⁸ Julian Benda, The Treason of the Intellectuals (New Jersey: Transaction, 2007), 27.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Shemot; God Loves Those Who Argue 7
@@ -3757,10 +3757,10 @@ footnotes:
 ¹³ עירובין יג ע״ב.
 
 
-The pursuit of truth and justice requires the freedom to disagree. Netziv (Rabbi Naftali Zvi Yehudah Berlin, 1816–1893, dean of Volozhyn Yeshiva, Russia) argued that it was the prohibition of disagreement that was the sin of the builders of Babel.¹⁴ on Gen. 11:4. What we need, therefore, is not “safe spaces” but rather, civility, that is to say, giving a respectful hearing to views with which we disagree. In one of its loveliest passages the Talmud tells us that the views of the school of Hillel became law “because they were pleasant and did not take offence, and because they taught the views of their opponents as well as their own, indeed they taught the views of their opponents before their own.”¹⁵
+The pursuit of truth and justice requires the freedom to disagree. Netziv (Rabbi Naftali Zvi Yehudah Berlin, 1816–1893, dean of Volozhyn Yeshiva, Russia) argued that it was the prohibition of disagreement that was the sin of the builders of Babel.¹⁴ What we need, therefore, is not “safe spaces” but rather, civility, that is to say, giving a respectful hearing to views with which we disagree. In one of its loveliest passages the Talmud tells us that the views of the school of Hillel became law “because they were pleasant and did not take offence, and because they taught the views of their opponents as well as their own, indeed they taught the views of their opponents before their own.”¹⁵
 
 footnotes:
-¹⁴ Haamek Davar
+¹⁴ Haamek Davar on Gen. 11:4.
 ¹⁵ Eiruvin 13b.
 
 
@@ -3839,10 +3839,10 @@ footnotes:
 ³ זו עמדתו של שד״ל. ראו פירושו לשמות ז, ג.
 
 
-Hence the problem that troubled the Sages and later commentators: If God was the cause and Pharaoh merely His passive vehicle, what was his sin? He had no choice, therefore no responsibility, therefore no culpability. The commentators give a broad range of answers. One: Pharaoh’s loss of free will during the last five plagues was a punishment for his obstinacy in the first five, where he acted freely.¹ 5:2–3, 6:1–3. Two: The relevant verb, CH-Z-K, does not mean “to harden” but “to strengthen.” God was not taking away Pharaoh’s free will but, to the contrary, preserving it in the face of the overwhelming disasters that were hitting Egypt.² Three: God is a partner in all human action, but we only usually attribute an act to God if it seems inexplicable in ordinary human terms. Pharaoh acted freely throughout, but it was only during the last five plagues that his behaviour was so strange that it was attributed to God.³
+Hence the problem that troubled the Sages and later commentators: If God was the cause and Pharaoh merely His passive vehicle, what was his sin? He had no choice, therefore no responsibility, therefore no culpability. The commentators give a broad range of answers. One: Pharaoh’s loss of free will during the last five plagues was a punishment for his obstinacy in the first five, where he acted freely.¹ Two: The relevant verb, CH-Z-K, does not mean “to harden” but “to strengthen.” God was not taking away Pharaoh’s free will but, to the contrary, preserving it in the face of the overwhelming disasters that were hitting Egypt.² Three: God is a partner in all human action, but we only usually attribute an act to God if it seems inexplicable in ordinary human terms. Pharaoh acted freely throughout, but it was only during the last five plagues that his behaviour was so strange that it was attributed to God.³
 
 footnotes:
-¹ This is roughly the position of Maimonides, who argues that after the first five refusals, God “closed the door of repentance” to Pharaoh. See Mishneh Torah, Hilkhot Teshuva
+¹ This is roughly the position of Maimonides, who argues that after the first five refusals, God “closed the door of repentance” to Pharaoh. See Mishneh Torah, Hilkhot Teshuva 5:2–3, 6:1–3.
 ² This is the view of Sforno on Ex. 7:3.
 ³ This is the view of Samuel David Luzzatto on Ex. 7:3.
 
@@ -3858,10 +3858,10 @@ footnotes:
 ⁴ הלכות תשובה ה, ד.
 
 
-Note how reluctant the commentators were to take the text at face value – rightly so, because free will is one of the fundamental beliefs of Judaism. Maimonides explains why: If we had no free will there would be, he says, no point to the commands and prohibitions, since we would behave as we were predestined to, regardless of what the law is. Nor would there be any justice in reward or punishment since neither the righteous nor the wrongdoer is free to be other than what they are.⁴ 5:4.
+Note how reluctant the commentators were to take the text at face value – rightly so, because free will is one of the fundamental beliefs of Judaism. Maimonides explains why: If we had no free will there would be, he says, no point to the commands and prohibitions, since we would behave as we were predestined to, regardless of what the law is. Nor would there be any justice in reward or punishment since neither the righteous nor the wrongdoer is free to be other than what they are.⁴
 
 footnotes:
-⁴ Maimonides, Mishneh Torah, Hilkhot Teshuva
+⁴ Maimonides, Mishneh Torah, Hilkhot Teshuva 5:4.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Va'era; Free Will, Use It or Lose It 5
@@ -3869,11 +3869,11 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Va%27era%3B%20Free%20Will,%20Use%20It%20or%20Lose%20It/r/5](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Va%27era%3B%20Free%20Will,%20Use%20It%20or%20Lose%20It/r/5)
 
 
-אם כן, הבעיה היא בעיה עתיקה.⁵ אך בעידן המודרני היא בולטת יותר, בשל הצטברותם של ערעורים על האמונה בחופש הבחירה של האדם. מרקס אמר שההיסטוריה נוצרת במשחק בין כוחות כלכליים. פרויד טען שאנחנו פועלים על פי דחפים לא מודעים. הניאו־דרוויניסטים אומרים שגם אם אנו מוצאים הצדקה רציונלית למעשינו, בעצם אנו פועלים כפי שאנו פועלים כי אנשים שפעלו כך בעבר שרדו והעבירו את הגנים שלהם לדורות הבאים. לאחרונה הראו מדעני מוח, בעזרת סריקות fMRI, שבמקרים מסוימים המוח מקבל החלטה עד שבע שניות לפני שאנו מודעים לה.⁶, April 11, 2008.
+אם כן, הבעיה היא בעיה עתיקה.⁵ אך בעידן המודרני היא בולטת יותר, בשל הצטברותם של ערעורים על האמונה בחופש הבחירה של האדם. מרקס אמר שההיסטוריה נוצרת במשחק בין כוחות כלכליים. פרויד טען שאנחנו פועלים על פי דחפים לא מודעים. הניאו־דרוויניסטים אומרים שגם אם אנו מוצאים הצדקה רציונלית למעשינו, בעצם אנו פועלים כפי שאנו פועלים כי אנשים שפעלו כך בעבר שרדו והעבירו את הגנים שלהם לדורות הבאים. לאחרונה הראו מדעני מוח, בעזרת סריקות fMRI, שבמקרים מסוימים המוח מקבל החלטה עד שבע שניות לפני שאנו מודעים לה.⁶
 
 footnotes:
 ⁵ גם אריסטו העלה אותה.
-⁶ Kerri Smith, ״Brain makes decisions before you even know it״, Nature online
+⁶ Kerri Smith, ״Brain makes decisions before you even know it״, Nature online, April 11, 2008.
 
 
 So the problem is an ancient one.⁵ But it has become much more salient in modern times because of the sheer accumulation of challenges to the belief in human freedom. Marx said history is formed by the play of economic forces. Freud argued that we are what we are because of unconscious drives. Neo-Darwinians say that however we rationalise our behaviour, we do what we do because people who behaved this way in the past survived to hand on their genes to future generations. Most recently, neuroscientists have shown, using fMRI scans, that in some cases our brain registers a decision up to seven seconds before we are consciously aware of it.⁶
@@ -3916,10 +3916,10 @@ footnotes:
 ⁷ במינוח של ספרות הקבלה, האמיגדלה והמערכת הלימבית הן ״הנפש הבהמית״ שבתוכנו.
 
 
-The truth is that the more we understand about the human brain, the better able we are to describe what free action really is. At present, scientists distinguish between the amygdala, the most primitive part of the brain, conditioned to sensitise us to potential danger; the limbic system, sometimes called the “social brain,” which is responsible for much of our emotional life; and the prefrontal cortex, which is analytical and capable of dispassionately weighing the consequences of alternative choices.⁷, the “animal soul” within us. The tensions between these three form the arena within which personal freedom is won or lost.
+The truth is that the more we understand about the human brain, the better able we are to describe what free action really is. At present, scientists distinguish between the amygdala, the most primitive part of the brain, conditioned to sensitise us to potential danger; the limbic system, sometimes called the “social brain,” which is responsible for much of our emotional life; and the prefrontal cortex, which is analytical and capable of dispassionately weighing the consequences of alternative choices.⁷ The tensions between these three form the arena within which personal freedom is won or lost.
 
 footnotes:
-⁷ The amygdala and the limbic system are what the Zohar and other Jewish mystical texts call the nefesh habehemit
+⁷ The amygdala and the limbic system are what the Zohar and other Jewish mystical texts call the nefesh habehemit, the “animal soul” within us.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Va'era; Free Will, Use It or Lose It 9
@@ -3927,16 +3927,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Va%27era%3B%20Free%20Will,%20Use%20It%20or%20Lose%20It/r/9](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Va%27era%3B%20Free%20Will,%20Use%20It%20or%20Lose%20It/r/9)
 
 
-הנתיבים העצביים המקשרים בין חלקים שונים של המוח מעצבים דפוסי התנהגות — ולא כל הדפוסים הללו טובים לנו. כך, למשל, אנו עלולים לפנות לסמים, לזלילה בולמוסית או להרפתקנות מופרזת כדי להסיח את דעתנו מהשפעתם של הנוירוטרנסמיטורים היוצרים רגשות שליליים כגון פחד וחרדה, שגם הם חלק ממוחנו. חזרות על דפוסי התנהגות מחזקות אותם: ככל שאנו חוזרים על התנהגות מסוימת, כך נעטף אותו נתיב הולכה עצבית במוחנו בעוד מיֶאלין וההתנהגות נעשית אינסטינקטיבית ומיידית יותר. לכן, ככל שדפוס פעולה נעשה הרגל קבע, כך קשה יותר להשתחרר ממנו. כדי להשתחרר נדרש מאיתנו לרכוש הרגלים חדשים; לא רק להתגבר פעם אחת על ההרגל, אלא גם להתמיד בכך. מחקרים מן העת האחרונה מדברים על מינימום של שישים ושישה ימים הנדרש לרכישת הרגל חדש.⁸, Avon, MA: Adams Media, 2016.
+הנתיבים העצביים המקשרים בין חלקים שונים של המוח מעצבים דפוסי התנהגות — ולא כל הדפוסים הללו טובים לנו. כך, למשל, אנו עלולים לפנות לסמים, לזלילה בולמוסית או להרפתקנות מופרזת כדי להסיח את דעתנו מהשפעתם של הנוירוטרנסמיטורים היוצרים רגשות שליליים כגון פחד וחרדה, שגם הם חלק ממוחנו. חזרות על דפוסי התנהגות מחזקות אותם: ככל שאנו חוזרים על התנהגות מסוימת, כך נעטף אותו נתיב הולכה עצבית במוחנו בעוד מיֶאלין וההתנהגות נעשית אינסטינקטיבית ומיידית יותר. לכן, ככל שדפוס פעולה נעשה הרגל קבע, כך קשה יותר להשתחרר ממנו. כדי להשתחרר נדרש מאיתנו לרכוש הרגלים חדשים; לא רק להתגבר פעם אחת על ההרגל, אלא גם להתמיד בכך. מחקרים מן העת האחרונה מדברים על מינימום של שישים ושישה ימים הנדרש לרכישת הרגל חדש.⁸
 
 footnotes:
-⁸ לספר העוסק בכך, חדש למדי וידידותי לקורא, ראו Loretta Graziano Breunin, Habits of a Happy Brain: Retrain Your Brain to Boost Your Serotonin, Dopamine, Oxytocin, & Endorphin Levels
+⁸ לספר העוסק בכך, חדש למדי וידידותי לקורא, ראו Loretta Graziano Breunin, Habits of a Happy Brain: Retrain Your Brain to Boost Your Serotonin, Dopamine, Oxytocin, & Endorphin Levels, Avon, MA: Adams Media, 2016.
 
 
-Patterns of behaviour are shaped by neural pathways connecting different parts of the brain, but not all of them are good for us. So, for instance, we might turn to drugs, or binge eating, or thrill-seeking to distract us from some of the unhappy chemicals – fears and anxieties, for instance – that are also part of the architecture of the brain. The more often we do so, the more myelin gets wrapped around the pathway, and the more rapid and instinctive the behaviour. So the more often we behave in certain ways, the harder it is to break the habit and create a new and different pathway. To do so requires the acquisition of new habits, acted on consistently for an extended period of time. Current scientific thinking suggests that a minimum of sixty-six days is needed to form a new habit.⁸ (Avon, MA: Adams Media, 2016).
+Patterns of behaviour are shaped by neural pathways connecting different parts of the brain, but not all of them are good for us. So, for instance, we might turn to drugs, or binge eating, or thrill-seeking to distract us from some of the unhappy chemicals – fears and anxieties, for instance – that are also part of the architecture of the brain. The more often we do so, the more myelin gets wrapped around the pathway, and the more rapid and instinctive the behaviour. So the more often we behave in certain ways, the harder it is to break the habit and create a new and different pathway. To do so requires the acquisition of new habits, acted on consistently for an extended period of time. Current scientific thinking suggests that a minimum of sixty-six days is needed to form a new habit.⁸
 
 footnotes:
-⁸ One easily accessible recent book on the subject is Loretta Graziano Breunin, Habits of a Happy Brain: Retrain Your Brain to Boost Your Serotonin, Dopamine, Oxytocin,  Endorphin Levels
+⁸ One easily accessible recent book on the subject is Loretta Graziano Breunin, Habits of a Happy Brain: Retrain Your Brain to Boost Your Serotonin, Dopamine, Oxytocin,  Endorphin Levels (Avon, MA: Adams Media, 2016).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Va'era; Free Will, Use It or Lose It 10
@@ -3955,17 +3955,17 @@ So we now have a scientific way of explaining the hardening taking place in Phar
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Va%27era%3B%20Free%20Will,%20Use%20It%20or%20Lose%20It/r/11](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Va%27era%3B%20Free%20Will,%20Use%20It%20or%20Lose%20It/r/11)
 
 
-פרשת השבוע ומדע המוח בן זמננו מספרים אפוא את אותו סיפור: החופש אינו נתון ואינו מוחלט. אנחנו צריכים לעבוד בשבילו. אנחנו רוכשים אותו לאט, בשלבים, ועלולים לאבד אותו — כמו שקרה לפרעה, וכמו שקורה לנרקומנים, לאלכוהוליסטים ולמכורים למשחקי מחשב. אחת משורות הפתיחה המפורסמות ביותר בספרות העולם היא זו שבראש **האמנה החברתית** של ז׳אן־ז׳אק רוסו: ״האדם נולד חופשי, ובכל מקום נתון הוא בכבלים״.⁹ אלא שההפך הוא הנכון. האופי הראשוני שלנו נקבע בחלקו במטען הגנטי שקיבלנו מהורינו והם קיבלו מהוריהם, ובחלקים נוספים שלו בידי חברינו¹⁰, New York: The Free Press, 2009. ובידי התרבות הסובבת אותנו. איננו נולדים חופשיים. עלינו לעבוד קשה כדי להשיג לנו חופש.
+פרשת השבוע ומדע המוח בן זמננו מספרים אפוא את אותו סיפור: החופש אינו נתון ואינו מוחלט. אנחנו צריכים לעבוד בשבילו. אנחנו רוכשים אותו לאט, בשלבים, ועלולים לאבד אותו — כמו שקרה לפרעה, וכמו שקורה לנרקומנים, לאלכוהוליסטים ולמכורים למשחקי מחשב. אחת משורות הפתיחה המפורסמות ביותר בספרות העולם היא זו שבראש **האמנה החברתית** של ז׳אן־ז׳אק רוסו: ״האדם נולד חופשי, ובכל מקום נתון הוא בכבלים״.⁹ אלא שההפך הוא הנכון. האופי הראשוני שלנו נקבע בחלקו במטען הגנטי שקיבלנו מהורינו והם קיבלו מהוריהם, ובחלקים נוספים שלו בידי חברינו¹⁰ ובידי התרבות הסובבת אותנו. איננו נולדים חופשיים. עלינו לעבוד קשה כדי להשיג לנו חופש.
 
 footnotes:
 ⁹ ז׳אן־ז׳אק רוסו, האמנה החברתית, מצרפתית: עידו בסוק, תל אביב: רסלינג, 2006.
-¹⁰ ראו Judith Harris, The Nurture Assumption
+¹⁰ ראו Judith Harris, The Nurture Assumption, New York: The Free Press, 2009.
 
 
-If so, then this *parasha* and contemporary science tell the same story: Freedom is not a given, nor is it an absolute. We have to work for it. We acquire it slowly in stages, and we can lose it, as Pharaoh lost his, and as drug addicts, workaholics, and people addicted to computer games lose theirs. In one of the most famous opening lines in all literature, Jean-Jacques Rousseau wrote, at the beginning of *The Social Contract*, that “man is born free and everywhere he is in chains.” In fact, the opposite is true. Our early character is determined partly by DNA – the genetic heritage of our parents, partly by our home and upbringing, partly by our friends,⁹ (New York: Free Press, 2009). and partly by the surrounding culture. We are not born free. We have to work hard to achieve freedom.
+If so, then this *parasha* and contemporary science tell the same story: Freedom is not a given, nor is it an absolute. We have to work for it. We acquire it slowly in stages, and we can lose it, as Pharaoh lost his, and as drug addicts, workaholics, and people addicted to computer games lose theirs. In one of the most famous opening lines in all literature, Jean-Jacques Rousseau wrote, at the beginning of *The Social Contract*, that “man is born free and everywhere he is in chains.” In fact, the opposite is true. Our early character is determined partly by DNA – the genetic heritage of our parents, partly by our home and upbringing, partly by our friends,⁹ and partly by the surrounding culture. We are not born free. We have to work hard to achieve freedom.
 
 footnotes:
-⁹ See Judith Harris, The Nurture Assumption
+⁹ See Judith Harris, The Nurture Assumption (New York: Free Press, 2009).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Va'era; Free Will, Use It or Lose It 12
@@ -4251,10 +4251,10 @@ With the hindsight of thirty-three centuries we can see how right Moses was. A s
 בסוף ספרו החדש **שבט המֶנטורים** מצטט טימותי פֶריס שיר מאת פורשיה נלסון ושמו ״אוטוביוגרפיה בחמישה פרקים קצרים״. הנה הוא:
 
 
-At the end of his new book, *Tribe of Mentors*,¹ (Boston: Houghton Mifflin Harcourt, 2017). Timothy Ferris cites the following poem by Portia Nelson. It’s called “Autobiography in Five Short Chapters”:
+At the end of his new book, *Tribe of Mentors*,¹ Timothy Ferris cites the following poem by Portia Nelson. It’s called “Autobiography in Five Short Chapters”:
 
 footnotes:
-¹ Timothy Ferris, Tribe of Mentors: Short Life Advice from the Best in the World
+¹ Timothy Ferris, Tribe of Mentors: Short Life Advice from the Best in the World (Boston: Houghton Mifflin Harcourt, 2017).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Beshallah; The Longer, Shorter Road 3
@@ -4405,16 +4405,16 @@ It seems, therefore, that the circuitous route by which God led the Israelites w
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Beshallah%3B%20The%20Longer,%20Shorter%20Road/r/16](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Beshallah%3B%20The%20Longer,%20Shorter%20Road/r/16)
 
 
-וכך, כבר בשחר הולדתו למד עם ישראל ש**הישג בר־קיימא נרכש בדרך ארוכה**.****כמאמר שלום חנוך, מה שבא בקלוּת באותה הקלוּת ייעלם. במחקריו של אנדֶרס אריקסון (שזכו לתפוצה בציבור הרחב בזכות כתיבתו הפופולרית של מלקולם גלדוול) נמצא כי בתחומים רבים נדרשות עשרת אלפים שעות הכשרה ותרגול כדי להגיע לגדוּלה.¹, Boston: Mariner, 2017; Malcolm Gladwell, *Outliers*, New York: Little, Brown, 2013. כמובן, כפי שציינו רבים, לא בכל התחומים הדבר נכון, ובכל מקרה התרגול אינו הגורם הרלוונטי היחיד. קורותיהן של מדינות רבות שהוקמו לאחר מלחמת העולם השנייה ופירוק האימפריות מלמדים שאין די בהחלטת או״ם כדי לכונן דמוקרטיה, ואין די בהצהרת זכויות אדם כדי לבסס חופש. אנשים המנסים להתעשר במהירות מגלים פעמים רבות שעושרם דומה לקיקיון של יונה: בן לילה היה ובן לילה אבד. מי שמחפש קיצורי דרך מוצא את עצמו, כמו המשוררת מתחילת דברינו, בתוך הבור.
+וכך, כבר בשחר הולדתו למד עם ישראל ש**הישג בר־קיימא נרכש בדרך ארוכה**.****כמאמר שלום חנוך, מה שבא בקלוּת באותה הקלוּת ייעלם. במחקריו של אנדֶרס אריקסון (שזכו לתפוצה בציבור הרחב בזכות כתיבתו הפופולרית של מלקולם גלדוול) נמצא כי בתחומים רבים נדרשות עשרת אלפים שעות הכשרה ותרגול כדי להגיע לגדוּלה.¹ קורותיהן של מדינות רבות שהוקמו לאחר מלחמת העולם השנייה ופירוק האימפריות מלמדים שאין די בהחלטת או״ם כדי לכונן דמוקרטיה, ואין די בהצהרת זכויות אדם כדי לבסס חופש. אנשים המנסים להתעשר במהירות מגלים פעמים רבות שעושרם דומה לקיקיון של יונה: בן לילה היה ובן לילה אבד. מי שמחפש קיצורי דרך מוצא את עצמו, כמו המשוררת מתחילת דברינו, בתוך הבור.
 
 footnotes:
-¹ ראו Anders Ericsson, Peak: Secrets from the New Science of Expertise
+¹ ראו Anders Ericsson, Peak: Secrets from the New Science of Expertise, Boston: Mariner, 2017; Malcolm Gladwell, Outliers, New York: Little, Brown, 2013. כמובן, כפי שציינו רבים, לא בכל התחומים הדבר נכון, ובכל מקרה התרגול אינו הגורם הרלוונטי היחיד.
 
 
-What this meant was that almost from the dawn of their history as a nation, Jews were forced to learn that *lasting achievement takes time*. You can never get there by the shortest road. Thanks to the work of Anders Ericsson, popularised by Malcolm Gladwell, we know that greatness in many fields takes 10,000 hours of practice.² (Boston: Houghton Mifflin Harcourt, 2016); Malcolm Gladwell, *Outliers* (New York: Little, Brown and Co., 2013). Of course, as many have pointed out, this is not true in all fields, nor is it the only relevant factor. The history of all too many nations born after the Second World War and the end of empire shows that you can’t create a democracy by United Nations decree, or freedom by a Universal Declaration of Human Rights. People who try to get rich fast often discover that their wealth is like Jonah’s gourd: it appears overnight and disappears the next day. When you try to take a shortcut, you find yourself, like the poet, falling into a hole.
+What this meant was that almost from the dawn of their history as a nation, Jews were forced to learn that *lasting achievement takes time*. You can never get there by the shortest road. Thanks to the work of Anders Ericsson, popularised by Malcolm Gladwell, we know that greatness in many fields takes 10,000 hours of practice.² The history of all too many nations born after the Second World War and the end of empire shows that you can’t create a democracy by United Nations decree, or freedom by a Universal Declaration of Human Rights. People who try to get rich fast often discover that their wealth is like Jonah’s gourd: it appears overnight and disappears the next day. When you try to take a shortcut, you find yourself, like the poet, falling into a hole.
 
 footnotes:
-² See Anders Ericsson, Peak: Secrets from the New Science of Expertise
+² See Anders Ericsson, Peak: Secrets from the New Science of Expertise (Boston: Houghton Mifflin Harcourt, 2016); Malcolm Gladwell, Outliers (New York: Little, Brown and Co., 2013). Of course, as many have pointed out, this is not true in all fields, nor is it the only relevant factor.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Beshallah; The Longer, Shorter Road 17
@@ -4551,16 +4551,16 @@ To grossly simplify a complex process, the Reformation developed in different di
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Yitro%3B%20The%20Bond%20of%20Loyalty%20and%20Love/r/8](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Yitro%3B%20The%20Bond%20of%20Loyalty%20and%20Love/r/8)
 
 
-אלא שלאורך הזמן, ובהשפעת ז׳אן־ז׳אק רוסו, המילה ״ברית״ התחלפה בביטוי ״אמנה חברתית״. יש דמיון בין השתיים, אך הן אינן זהות כלל. הן פועלות על פי הגיונות שונים ומכוננות מוסדות ומערכות־יחסים שונים.², London: Jonathan Cape, 1997.
+אלא שלאורך הזמן, ובהשפעת ז׳אן־ז׳אק רוסו, המילה ״ברית״ התחלפה בביטוי ״אמנה חברתית״. יש דמיון בין השתיים, אך הן אינן זהות כלל. הן פועלות על פי הגיונות שונים ומכוננות מוסדות ומערכות־יחסים שונים.²
 
 footnotes:
-² על ההיבטים הפילוסופיים של השוני הזה עמדתי בהרחבה רבה בספרי The Politics of Hope
+² על ההיבטים הפילוסופיים של השוני הזה עמדתי בהרחבה רבה בספרי The Politics of Hope, London: Jonathan Cape, 1997.
 
 
-Over time however, and under the influence of Jean-Jacques Rousseau, the word “covenant” was gradually supplanted by the phrase “social contract.” Clearly there is something similar between the two, but they are not the same thing at all. In fact, they operate on different logics and they create different relationships and institutions.² (London: Jonathan Cape, 1997). Most recently I have summarised this argument in a whiteboard animation video: http://rabbisacks.wpengine.com/the-politics-of-hope/.
+Over time however, and under the influence of Jean-Jacques Rousseau, the word “covenant” was gradually supplanted by the phrase “social contract.” Clearly there is something similar between the two, but they are not the same thing at all. In fact, they operate on different logics and they create different relationships and institutions.²
 
 footnotes:
-² I have set out the philosophy of this in The Politics of Hope
+² I have set out the philosophy of this in The Politics of Hope (London: Jonathan Cape, 1997). Most recently I have summarised this argument in a whiteboard animation video: http://rabbisacks.wpengine.com/the-politics-of-hope/.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Yitro; The Bond of Loyalty and Love 9
@@ -4602,10 +4602,10 @@ footnotes:
 ⁴ כל ספרי מהר״ץ חיות, ירושלים: דברי חכמים, תשי״ח, כרך א, עמ׳ 43–49.
 
 
-Commentators have long been puzzled by this chapter. Does it represent approval or disapproval of monarchy? The best answer ever given was provided by Rabbi Zvi Hirsch Chajes, who explained that what Samuel was doing at God’s behest was proposing a social contract precisely on the lines set out by Thomas Hobbes in *The Leviathan*. People are willing to give up certain of their rights, transferring them to a central power – a king or a government – who undertakes in return to ensure the defence of the realm externally and the rule of law within.⁴, I:43–49. The book of Samuel thus contains the first recorded instance of a social contract.
+Commentators have long been puzzled by this chapter. Does it represent approval or disapproval of monarchy? The best answer ever given was provided by Rabbi Zvi Hirsch Chajes, who explained that what Samuel was doing at God’s behest was proposing a social contract precisely on the lines set out by Thomas Hobbes in *The Leviathan*. People are willing to give up certain of their rights, transferring them to a central power – a king or a government – who undertakes in return to ensure the defence of the realm externally and the rule of law within.⁴ The book of Samuel thus contains the first recorded instance of a social contract.
 
 footnotes:
-⁴ Kol Kitvei Maharatz Chajes
+⁴ Kol Kitvei Maharatz Chajes, I:43–49.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Yitro; The Bond of Loyalty and Love 12
@@ -4624,10 +4624,10 @@ However, this was the *second* founding moment of Israel as a nation, not the fi
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Yitro%3B%20The%20Bond%20of%20Loyalty%20and%20Love/r/13](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Yitro%3B%20The%20Bond%20of%20Loyalty%20and%20Love/r/13)
 
 
-שני המוסדות המרכזיים בדמוקרטיות המערביות המודרניות הם מוסדות חוזיים. **השוק** מיוסד על חוזים מסחריים, ו**המדינה** על אמנה חברתית. השוק עוסק ביצירת עושר ובחלוקתו; המדינה עניינה יצירת כוח וחלוקתו. ברית, לעומת זאת, אינה נוגעת לא לעושר ולא לכוח, אלא לקשרי השייכוּת והאחריות המשותפת. אמנה חברתית מכוננת **מדינה**, ואילו ברית חברתית מכוננת **חברה**.⁵. חברה היא מכלול היחסים שאינם תלויים בעסקאות של כסף ושל כוח: נישואים, משפחות, קהילות, קהלי־מתפללים, ארגוני צדקה והתאגדויות וולונטריות. השוק והמדינה הם זירות של **תחרות**. החברה היא זירה של **שיתוף פעולה**. אנו זקוקים לשני הדברים.
+שני המוסדות המרכזיים בדמוקרטיות המערביות המודרניות הם מוסדות חוזיים. **השוק** מיוסד על חוזים מסחריים, ו**המדינה** על אמנה חברתית. השוק עוסק ביצירת עושר ובחלוקתו; המדינה עניינה יצירת כוח וחלוקתו. ברית, לעומת זאת, אינה נוגעת לא לעושר ולא לכוח, אלא לקשרי השייכוּת והאחריות המשותפת. אמנה חברתית מכוננת **מדינה**, ואילו ברית חברתית מכוננת **חברה**.⁵ חברה היא מכלול היחסים שאינם תלויים בעסקאות של כסף ושל כוח: נישואים, משפחות, קהילות, קהלי־מתפללים, ארגוני צדקה והתאגדויות וולונטריות. השוק והמדינה הם זירות של **תחרות**. החברה היא זירה של **שיתוף פעולה**. אנו זקוקים לשני הדברים.
 
 footnotes:
-⁵ כפי שהראיתי בספרי The Politics of Hope
+⁵ כפי שהראיתי בספרי The Politics of Hope.
 
 
 The two central institutions of modern Western liberal democracies are both contractual. There are commercial contracts that create the *market*; and there is the social contract that creates the *state*. The market is about the creation and distribution of wealth. The state is about the creation and distribution of power. But a covenant is about neither wealth nor power, but rather about the bonds of belonging and collective responsibility. As I put it in *The Politics of Hope*, a social contract creates a state. A social covenant creates a society. A society is the totality of relationships that do not depend on exchanges of wealth and power, namely marriages, families, congregations, communities, charities, and voluntary associations. The market and the state are arenas of competition. Society is an arena of cooperation. And we need both.
@@ -4740,16 +4740,16 @@ Covenant lifts our horizon from self-interest to the common good. There is nothi
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Mishpatim%3B%20The%20Power%20of%20Empathy/r/2](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Mishpatim%3B%20The%20Power%20of%20Empathy/r/2)
 
 
-ויליאם אורי, מייסד התוכנית ללימודי משא ומתן בהרווארד, מספר באחד מספריו סיפור מופלא.¹, London: Hodder Mobius, 2007, pp. 77–80. אמריקני צעיר, שגר ביפן כדי ללמוד שם אייקידו, ישב יום אחד אחר הצוהריים ברכבת בפרברי טוקיו. הקרון היה ריק למחצה. היו שם כמה אימהות עם ילדיהן וכמה פנסיונרים שיצאו לקניות.
+ויליאם אורי, מייסד התוכנית ללימודי משא ומתן בהרווארד, מספר באחד מספריו סיפור מופלא.¹ אמריקני צעיר, שגר ביפן כדי ללמוד שם אייקידו, ישב יום אחד אחר הצוהריים ברכבת בפרברי טוקיו. הקרון היה ריק למחצה. היו שם כמה אימהות עם ילדיהן וכמה פנסיונרים שיצאו לקניות.
 
 footnotes:
-¹ על פי William Ury, The Power of a Positive No
+¹ על פי William Ury, The Power of a Positive No, London: Hodder Mobius, 2007, pp. 77–80.
 
 
-William Ury, founder of the Harvard Program of Negotiation, tells a marvellous story in one of his books.¹ (New York: Bantam Books), 77–80. A young American, living in Japan to study aikido, was sitting one afternoon in a train in the suburbs of Tokyo. The carriage was half empty. There were some mothers with children, and elderly people going shopping.
+William Ury, founder of the Harvard Program of Negotiation, tells a marvellous story in one of his books.¹ A young American, living in Japan to study aikido, was sitting one afternoon in a train in the suburbs of Tokyo. The carriage was half empty. There were some mothers with children, and elderly people going shopping.
 
 footnotes:
-¹ Adapted from William Ury, The Power of a Positive No
+¹ Adapted from William Ury, The Power of a Positive No (New York: Bantam Books), 77–80.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Mishpatim; The Power of Empathy 3
@@ -4834,16 +4834,16 @@ What he had sought to achieve by muscle, the old man had achieved with kind word
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Mishpatim%3B%20The%20Power%20of%20Empathy/r/10](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Mishpatim%3B%20The%20Power%20of%20Empathy/r/10)
 
 
-הסיפור הזה ממחיש את כוחה של האמפתיה: הסתכלות בעולם דרך עיניו של אדם אחר, ניסיון להיכנס לנעליו ולחוות את רגשותיו, והתנהגות הנותנת לו לחוש שמבינים אותו, שמקשיבים לו, שחושבים שהוא חשוב.²London: Rider Books*,*2015; Peter Bazalgette, *The Empathy Instinct*, London: John Murray, 2017. וראו גם ספרו המרתק של סיימון ברון־כהן **ההבדל המהותי** (מאנגלית: יוסי מילוא, תל אביב: עם עובד, 2006), המסביר מדוע נשים מיטיבות בדרך כלל מגברים לחוש אמפתיה.
+הסיפור הזה ממחיש את כוחה של האמפתיה: הסתכלות בעולם דרך עיניו של אדם אחר, ניסיון להיכנס לנעליו ולחוות את רגשותיו, והתנהגות הנותנת לו לחוש שמבינים אותו, שמקשיבים לו, שחושבים שהוא חשוב.²
 
 footnotes:
-² שני ספרים טובים בנושא זה הופיעו לאחרונה: Roman Krznaric, Empathy,
+² שני ספרים טובים בנושא זה הופיעו לאחרונה: Roman Krznaric, Empathy, London: Rider Books, 2015; Peter Bazalgette, The Empathy Instinct, London: John Murray, 2017. וראו גם ספרו המרתק של סיימון ברון־כהן ההבדל המהותי (מאנגלית: יוסי מילוא, תל אביב: עם עובד, 2006), המסביר מדוע נשים מיטיבות בדרך כלל מגברים לחוש אמפתיה.
 
 
-A story like this illustrates the power of empathy, of seeing the world through someone else’s eyes, entering into their feelings, and of acting in such a way as to let them know that they are understood, that they are heard, that they matter.² (New York: A Perigee Book, 2014), and Peter Bazalgette, *The Empathy Instinct* (London: John Murray, 2017). See also Simon Baron-Cohen’s fascinating book, *The Essential Difference* (London: Penguin, 2004), on why women tend to be better at this than men.
+A story like this illustrates the power of empathy, of seeing the world through someone else’s eyes, entering into their feelings, and of acting in such a way as to let them know that they are understood, that they are heard, that they matter.²
 
 footnotes:
-² Two good recent books on the subject are Roman Krznaric, Empathy
+² Two good recent books on the subject are Roman Krznaric, Empathy (New York: A Perigee Book, 2014), and Peter Bazalgette, The Empathy Instinct (London: John Murray, 2017). See also Simon Baron-Cohen’s fascinating book, The Essential Difference (London: Penguin, 2004), on why women tend to be better at this than men.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Mishpatim; The Power of Empathy 11
@@ -4873,16 +4873,16 @@ Why *this* command? The need for empathy surely extends way beyond strangers. It
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Mishpatim%3B%20The%20Power%20of%20Empathy/r/13](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Mishpatim%3B%20The%20Power%20of%20Empathy/r/13)
 
 
-התשובה היא שכדברי פיטר בָּזַלְגֶ׳ט בספרו **אינסטינקט האמפתיה**, ״האמפתיה חזקה ביותר בקבוצות שחבריהן מזדהים אלה עם אלה: משפחה, חברים, מועדונים, כנופיות, דתות וגזעים״.³, p. 7. והצד השני, המתבקש, של המטבע: ככל שהקשר בתוך הקבוצה חזק, כך מחריפים החשש והחשד כלפי אלה שמחוצה לה. קל יחסית לאהוב את רענו כמונו; קשה הרבה יותר לאהוב את הזר, או אפילו לחוש כלפיו אמפתיה. כניסוחו של חוקר קופֵי־האדם פראנס דה ואל:
+התשובה היא שכדברי פיטר בָּזַלְגֶ׳ט בספרו **אינסטינקט האמפתיה**, ״האמפתיה חזקה ביותר בקבוצות שחבריהן מזדהים אלה עם אלה: משפחה, חברים, מועדונים, כנופיות, דתות וגזעים״.³ והצד השני, המתבקש, של המטבע: ככל שהקשר בתוך הקבוצה חזק, כך מחריפים החשש והחשד כלפי אלה שמחוצה לה. קל יחסית לאהוב את רענו כמונו; קשה הרבה יותר לאהוב את הזר, או אפילו לחוש כלפיו אמפתיה. כניסוחו של חוקר קופֵי־האדם פראנס דה ואל:
 
 footnotes:
-³ Bazalgette, The Empathy Instinct
+³ Bazalgette, The Empathy Instinct, p. 7.
 
 
-The answer is that “empathy is strongest in groups where people identify with each other: family, friends, clubs, gangs, religions or races.”³ 7. The corollary to this is that the stronger the bond within the group, the sharper the suspicion and fear of those outside the group. It is easy to “love your neighbour as yourself.” It is very hard indeed to love, or even feel empathy for, a stranger. As primatologist Frans de Waal puts it:
+The answer is that “empathy is strongest in groups where people identify with each other: family, friends, clubs, gangs, religions or races.”³ The corollary to this is that the stronger the bond within the group, the sharper the suspicion and fear of those outside the group. It is easy to “love your neighbour as yourself.” It is very hard indeed to love, or even feel empathy for, a stranger. As primatologist Frans de Waal puts it:
 
 footnotes:
-³ Bazalgette, The Empathy Instinct,
+³ Bazalgette, The Empathy Instinct, 7.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Mishpatim; The Power of Empathy 14
@@ -4890,16 +4890,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Mishpatim%3B%20The%20Power%20of%20Empathy/r/14](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Mishpatim%3B%20The%20Power%20of%20Empathy/r/14)
 
 
-האבולוציה כיוונה אותנו לשנוא את אויבינו, להתעלם מאנשים שאיננו מכירים, ולחשוד בכל מי שאינו דומה לנו. גם אם בתוך הקהילות שלנו אנו נוטים לשיתוף פעולה, ביחסנו כלפי זרים אנו הופכים את עורנו ונעשים כמעט לבעלי חיים אחרים.⁴, New York: Norton, 2010, p. 23.
+האבולוציה כיוונה אותנו לשנוא את אויבינו, להתעלם מאנשים שאיננו מכירים, ולחשוד בכל מי שאינו דומה לנו. גם אם בתוך הקהילות שלנו אנו נוטים לשיתוף פעולה, ביחסנו כלפי זרים אנו הופכים את עורנו ונעשים כמעט לבעלי חיים אחרים.⁴
 
 footnotes:
-⁴ Frans de Waal, ״The Evolution of Empathy״, in Dacher Keltner, Jason Marsh and Jeremy Adam Smith (eds.), The Compassionate Instinct: The Science of Human Goodness
+⁴ Frans de Waal, ״The Evolution of Empathy״, in Dacher Keltner, Jason Marsh and Jeremy Adam Smith (eds.), The Compassionate Instinct: The Science of Human Goodness, New York: Norton, 2010, p. 23.
 
 
-We’ve evolved to hate our enemies, to ignore people we barely know, and to distrust anybody who doesn’t look like us. Even if we are largely cooperative within our communities, we become almost a different animal in our treatment of strangers.⁴ (New York: Norton, 2010), 23.
+We’ve evolved to hate our enemies, to ignore people we barely know, and to distrust anybody who doesn’t look like us. Even if we are largely cooperative within our communities, we become almost a different animal in our treatment of strangers.⁴
 
 footnotes:
-⁴ Frans de Waal, “The Evolution of Empathy,” in Keltner, Marsh, and Smith (eds.), The Compassionate Instinct: the Science of Human Goodness
+⁴ Frans de Waal, “The Evolution of Empathy,” in Keltner, Marsh, and Smith (eds.), The Compassionate Instinct: the Science of Human Goodness (New York: Norton, 2010), 23.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Mishpatim; The Power of Empathy 15
@@ -4932,10 +4932,10 @@ And so it has proved to be. There were Jews helping Gandhi in his struggle for I
 בספרי **לא בשם האל** טענתי שבסיפורים מסוימים בתורה ארוגה אמפתיה עמוקה שהמספר נוטע בלב קוראיו כלפי הדמויות. כאלה הם סיפורם של הגר וישמעאל שנשלחו למדבר; סיפורו של עשו שבא להתברך מפי אביו וגילה לאסונו כי אחיו יעקב לקח את ברכתו במרמה; ודמותה של לאה המבינה שיעקב אוהב את אחותה רחל יותר מכפי שהוא אוהב אותה. סיפורים אלה **מכריחים אותנו להכיר באנושיותו של האחר**, זה שלכאורה הוא הלא־אהוב, הלא־נבחר, הדחוי.
 
 
-I have argued, in *Not in God’s Name*,⁵ (Jerusalem: Maggid Books, 2015). that empathy is structured into the way the Torah tells certain stories – about Hagar and Ishmael when they are sent away into the desert, about Esau when he enters his father’s presence to receive his blessing only to find that Jacob has taken it, and about Leah’s feelings when she realises that Jacob loves Rachel more. These stories *force us into recognising the humanity of the other*, the seemingly unloved, unchosen, rejected.
+I have argued, in *Not in God’s Name*,⁵ that empathy is structured into the way the Torah tells certain stories – about Hagar and Ishmael when they are sent away into the desert, about Esau when he enters his father’s presence to receive his blessing only to find that Jacob has taken it, and about Leah’s feelings when she realises that Jacob loves Rachel more. These stories *force us into recognising the humanity of the other*, the seemingly unloved, unchosen, rejected.
 
 footnotes:
-⁵ Jonathan Sacks, Not in God’s Name: Confronting Religious Violence
+⁵ Jonathan Sacks, Not in God’s Name: Confronting Religious Violence (Jerusalem: Maggid Books, 2015).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Mishpatim; The Power of Empathy 18
@@ -5011,16 +5011,16 @@ Not everyone can do what the elderly Japanese man did, and certainly not everyon
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Teruma%3B%20Why%20We%20Value%20What%20We%20Make/r/2](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Teruma%3B%20Why%20We%20Value%20What%20We%20Make/r/2)
 
 
-הכלכלן ההתנהגותי דן אריאלי ערך סדרת ניסויים על התופעה המוכרת כ״אפקט איקאה״: החיבה היתרה שאנו רוחשים לדברים שהם מעשה ידינו. שְׁמָהּ בא לה כמובן מרשת החנויות לריהוט בהרכבה עצמית. בשביל בעלי שתי ידיים שמאליות כמוני, הרכבה של חלקי רהיט דומה להרכבת פאזל ענק שחלק מהחלקים חסרים בו ואחרים נמצאים במקום הלא נכון. אבל בסופה של מלאכה, גם אם מדובר בהרכבה פשוטה אנו נוטים להרגיש איזו גאווה קלה. אנחנו מסוגלים לומר ״אני בניתי את זה״, אף כי מישהו אחר תכנן את המוצר, ייצר את החלקים וכתב את ההוראות. בדברים שהשקענו בהם עבודה יש מעין האמור בתהלים קכח, ״יְגִיעַ כַּפֶּיךָ כִּי תֹאכֵל אַשְׁרֶיךָ וְטוֹב לָךְ״.¹, London: Viking, 2010 (פורסם באמריקה תחת הכותרת *Shop Class as Soulcraft*). בקרב הציונים בדורות קודמים רווחה תחושה חזקה שעבודת האדמה היא לעצמה חוויה רוחנית. היטיב לבטא זאת א״ד גורדון, שהושפע מהתנ״ך וגם מכתבי טולסטוי.
+הכלכלן ההתנהגותי דן אריאלי ערך סדרת ניסויים על התופעה המוכרת כ״אפקט איקאה״: החיבה היתרה שאנו רוחשים לדברים שהם מעשה ידינו. שְׁמָהּ בא לה כמובן מרשת החנויות לריהוט בהרכבה עצמית. בשביל בעלי שתי ידיים שמאליות כמוני, הרכבה של חלקי רהיט דומה להרכבת פאזל ענק שחלק מהחלקים חסרים בו ואחרים נמצאים במקום הלא נכון. אבל בסופה של מלאכה, גם אם מדובר בהרכבה פשוטה אנו נוטים להרגיש איזו גאווה קלה. אנחנו מסוגלים לומר ״אני בניתי את זה״, אף כי מישהו אחר תכנן את המוצר, ייצר את החלקים וכתב את ההוראות. בדברים שהשקענו בהם עבודה יש מעין האמור בתהלים קכח, ״יְגִיעַ כַּפֶּיךָ כִּי תֹאכֵל אַשְׁרֶיךָ וְטוֹב לָךְ״.¹
 
 footnotes:
-¹ על תענוגות העבודה הפיזית בכלל ומלאכת היד בפרט ראו Matthew Crawford, The Case for Working with your Hands
+¹ על תענוגות העבודה הפיזית בכלל ומלאכת היד בפרט ראו Matthew Crawford, The Case for Working with your Hands, London: Viking, 2010 (פורסם באמריקה תחת הכותרת Shop Class as Soulcraft). בקרב הציונים בדורות קודמים רווחה תחושה חזקה שעבודת האדמה היא לעצמה חוויה רוחנית. היטיב לבטא זאת א״ד גורדון, שהושפע מהתנ״ך וגם מכתבי טולסטוי.
 
 
-The behavioural economist Dan Ariely did a series of experiments on what is known as the IKEA effect, or “Why we overvalue what we make.” The name comes, of course, from the store that sells self-assembly furniture. For practically challenged people like me, putting an item of furniture together is usually like doing a giant jigsaw puzzle in which various pieces are missing, and others are in the wrong place. But in the end, even if the item is amateurish, we tend to feel a certain pride in it. We can say, “I made this,” even if someone else designed it, produced the pieces, and wrote the instructions. There is, about something in which we have invested our labour, a feeling like that expressed in Psalm 128: “When you eat the fruit of the labour of your hands, you will be happy, and it will go well with you.”¹ (London: Viking, 2010); published in America as *Shop Class as Soul Craft.* Among the early Zionists there was a strong sense, best expressed by A. D. Gordon, that working on the land was itself a spiritual experience. Gordon was influenced here not only by Tanakh but also by the writings of Leo Tolstoy.
+The behavioural economist Dan Ariely did a series of experiments on what is known as the IKEA effect, or “Why we overvalue what we make.” The name comes, of course, from the store that sells self-assembly furniture. For practically challenged people like me, putting an item of furniture together is usually like doing a giant jigsaw puzzle in which various pieces are missing, and others are in the wrong place. But in the end, even if the item is amateurish, we tend to feel a certain pride in it. We can say, “I made this,” even if someone else designed it, produced the pieces, and wrote the instructions. There is, about something in which we have invested our labour, a feeling like that expressed in Psalm 128: “When you eat the fruit of the labour of your hands, you will be happy, and it will go well with you.”¹
 
 footnotes:
-¹ On the pleasures of physical work generally, especially craftsmanship, see Matthew Crawford, The Case for Working with Your Hands
+¹ On the pleasures of physical work generally, especially craftsmanship, see Matthew Crawford, The Case for Working with Your Hands (London: Viking, 2010); published in America as Shop Class as Soul Craft. Among the early Zionists there was a strong sense, best expressed by A. D. Gordon, that working on the land was itself a spiritual experience. Gordon was influenced here not only by Tanakh but also by the writings of Leo Tolstoy.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Teruma; Why We Value What We Make 3
@@ -5034,10 +5034,10 @@ footnotes:
 ² דן אריאלי, לא רציונלי אבל לא נורא, מאנגלית: לי מיכאל ברגר, אור יהודה: כנרת, זמורה ביתן, דביר, תשע״א. להרצאת TED של אריאלי בנושא ראו https://www.ted.com/talks/dan_ariely_what_makes_us_feel_good_about_our_work.
 
 
-Ariely wanted to test the reality and extent of this added value. So he got volunteers to make origami models by elaborate folding of paper. He then asked them how much they were prepared to pay to keep their own model. The average answer was 25 cents. He asked other people in the vicinity what they would be prepared to pay. The average answer was five cents. In other words, people were prepared to pay five times as much for something they had made themselves. His conclusions were: The effort that we put into something does not just change the object. It changes us and the way we evaluate that object. And the greater the labour, the greater the love for what we have made.² (New York: Harper Perennial, 2011), 83–106. His TED lecture on this subject can be seen at: https://www.ted.com/talks/dan_ariely_what_makes_us_feel_good_about_our_work.
+Ariely wanted to test the reality and extent of this added value. So he got volunteers to make origami models by elaborate folding of paper. He then asked them how much they were prepared to pay to keep their own model. The average answer was 25 cents. He asked other people in the vicinity what they would be prepared to pay. The average answer was five cents. In other words, people were prepared to pay five times as much for something they had made themselves. His conclusions were: The effort that we put into something does not just change the object. It changes us and the way we evaluate that object. And the greater the labour, the greater the love for what we have made.²
 
 footnotes:
-² Dan Ariely, The Upside of Irrationality
+² Dan Ariely, The Upside of Irrationality (New York: Harper Perennial, 2011), 83–106. His TED lecture on this subject can be seen at: https://www.ted.com/talks/dan_ariely_what_makes_us_feel_good_about_our_work.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Teruma; Why We Value What We Make 4
@@ -5152,10 +5152,10 @@ footnotes:
 ⁶ כמובן, הוא לא שמר את כל דיני השבת. היהודים והנוצרים כאחד מסכימים שהם נועדו ליהודים בלבד.
 
 
-We no longer have a Sanctuary in space, but we do have Shabbat, the “sanctuary in time.”⁵ (New York: Farrer, Straus and Giroux, 2005). Recently, a senior figure in the Church of England spent Shabbat with us in the Marble Arch Synagogue. He was with us for the full twenty-five hours, from *Kabbalat Shabbat* to Havdala. He prayed with us, learned with us, ate with us, and sang with us.⁶ “Why are you doing this?” I asked him. He replied, “One of the greatest gifts you Jews gave us Christians was the Sabbath. We are losing it. You are keeping it. I want to learn from you how you do it.”
+We no longer have a Sanctuary in space, but we do have Shabbat, the “sanctuary in time.”⁵ Recently, a senior figure in the Church of England spent Shabbat with us in the Marble Arch Synagogue. He was with us for the full twenty-five hours, from *Kabbalat Shabbat* to Havdala. He prayed with us, learned with us, ate with us, and sang with us.⁶ “Why are you doing this?” I asked him. He replied, “One of the greatest gifts you Jews gave us Christians was the Sabbath. We are losing it. You are keeping it. I want to learn from you how you do it.”
 
 footnotes:
-⁵ Abraham Joshua Heschel, The Sabbath: Its Meaning for Modern Man
+⁵ Abraham Joshua Heschel, The Sabbath: Its Meaning for Modern Man (New York: Farrer, Straus and Giroux, 2005).
 ⁶ He was not, of course, observing all the Shabbat laws; both Jews and Christians agree that these are imperatives for Jews alone.
 
 
@@ -5171,11 +5171,11 @@ footnotes:
 ⁸ זוהי ה״שבות״ ההלכתית — שלדעת הרמב״ן יסודה בתורה.
 
 
-The answer is simple. To be sure, it was God who at the dawn of time made the seventh day holy.⁷ But it was the Sages who, making “a fence around the law,” added many laws, customs, and regulations to protect and preserve its spirit.⁸ that Nahmanides saw as essentially biblical in origin. Almost every generation contributed something to the heritage of Shabbat, if only a new song, or even a new tune for old words. Not by accident do we speak of “making Shabbat.” The Jewish people did not create the day’s holiness, but they did co-create its *hadrat kodesh*, its sacred beauty. Ariely’s point applies here as well: The greater the effort we put into something, the greater the love for what we have made.
+The answer is simple. To be sure, it was God who at the dawn of time made the seventh day holy.⁷ But it was the Sages who, making “a fence around the law,” added many laws, customs, and regulations to protect and preserve its spirit.⁸ Almost every generation contributed something to the heritage of Shabbat, if only a new song, or even a new tune for old words. Not by accident do we speak of “making Shabbat.” The Jewish people did not create the day’s holiness, but they did co-create its *hadrat kodesh*, its sacred beauty. Ariely’s point applies here as well: The greater the effort we put into something, the greater the love for what we have made.
 
 footnotes:
 ⁷ As opposed to the festivals, whose date is dependent on the calendar that was determined by the Sanhedrin. This difference is reflected in the liturgy.
-⁸ Halakhically, this is the concept of shevut
+⁸ Halakhically, this is the concept of shevut that Nahmanides saw as essentially biblical in origin.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Teruma; Why We Value What We Make 14
@@ -5332,10 +5332,10 @@ footnotes:
 ¹ מנחות נג ע״ב.
 
 
-R. Yehoshua ben Levi asked, why is Israel compared to an olive? Just as an olive is first bitter, then sweet, so Israel suffers in the present but great good is stored up for them in the time to come. And just as the olive only yields its oil by being crushed – as it is written, “clear olive oil, crushed for the light” – so Israel fulfils [its full potential in] the Torah only when it is pressed by suffering.³, Num. 13:2.
+R. Yehoshua ben Levi asked, why is Israel compared to an olive? Just as an olive is first bitter, then sweet, so Israel suffers in the present but great good is stored up for them in the time to come. And just as the olive only yields its oil by being crushed – as it is written, “clear olive oil, crushed for the light” – so Israel fulfils [its full potential in] the Torah only when it is pressed by suffering.³
 
 footnotes:
-³ Midrash Pitron Torah
+³ Midrash Pitron Torah, Num. 13:2.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Tetzaveh; Crushed for the Light 12
@@ -5502,10 +5502,10 @@ The answer is provided by Maimonides in his law code, the *Mishneh Torah*. In *H
 וכן הכעס, דעה רעה היא עד למאוד; וראוי לאדם שיתרחק ממנה עד הקצה האחר, וילַמד עצמו שלא יכעוס, ואפילו על דבר שראוי לכעוס עליו... אמרו חכמים הראשונים: כל הכועס כאילו עובד עבודה זרה. ואמרו שכּל הכועס אם חכם הוא חכמתו מסתלקת ממנו ואם נביא הוא נבואתו מסתלקת ממנו. בעלֵי כעס, אין חייהם חיים. לפיכך ציוו להתרחק מן הכעס, עד שינהיג עצמו שלא ירגיש אפילו לדברים המכעיסים. וזו היא הדרך הטובה ודרך הצדיקים.
 
 
-Anger is an extremely bad attribute, and one should distance oneself from it by going to the other extreme. One should train oneself not to get angry, even about something to which anger might be the appropriate response…. The ancient Sages said, “One who yields to anger is as if he has worshipped idols.” They also said, “Whoever yields to anger, if he is wise, his wisdom deserts him, and if he is a prophet, his prophecy leaves him.” And “The life of an irascible person is not a life.” Therefore they have instructed us to keep far from anger, training ourselves to stay calm even in the face of provocation. This is the right way.⁴ 2:3.
+Anger is an extremely bad attribute, and one should distance oneself from it by going to the other extreme. One should train oneself not to get angry, even about something to which anger might be the appropriate response…. The ancient Sages said, “One who yields to anger is as if he has worshipped idols.” They also said, “Whoever yields to anger, if he is wise, his wisdom deserts him, and if he is a prophet, his prophecy leaves him.” And “The life of an irascible person is not a life.” Therefore they have instructed us to keep far from anger, training ourselves to stay calm even in the face of provocation. This is the right way.⁴
 
 footnotes:
-⁴ Maimonides, Mishneh Torah, Hilkhot Deot
+⁴ Maimonides, Mishneh Torah, Hilkhot Deot 2:3.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tissa; Anger, Its Uses and Abuses 9
@@ -5552,10 +5552,10 @@ According to Maimonides, the emotion of anger is always the wrong response. We m
 אם כן, מה עלינו לעשות? הרמב״ם, כאן ולא רק כאן, מאמץ עמדה שבימינו זכתה לאישור מדעי מפליא, בדמות גילוי הפלסטיות של המוח. מתברר שתרגול רב במשך תקופה ארוכה משנה את מעגלי הנוירונים שלנו. אנחנו יכולים לפתח דפוסי תגובה חדשים; הם דורשים תחילה שליטה עצמית חזקה, אך עם הזמן הם נעשים הרגל. קניית ההרגל להתגבר על הכעס קשה במיוחד. עבודה רבה נדרשת להסרת הכעס מהרפרטואר הרגשי שלנו.
 
 
-What then are we to do? Maimonides, here and elsewhere, adopts a position that has been strikingly vindicated by neuroscientists’ discovery of the plasticity of the brain. Intensive training over a prolonged period rewires our neural circuitry. We can develop new patterns of response, initially through intense self-control, but eventually through habit.⁶. This is particularly hard to do in the case of anger, which is why we have to work so hard to eliminate it from our emotional repertoire.
+What then are we to do? Maimonides, here and elsewhere, adopts a position that has been strikingly vindicated by neuroscientists’ discovery of the plasticity of the brain. Intensive training over a prolonged period rewires our neural circuitry. We can develop new patterns of response, initially through intense self-control, but eventually through habit.⁶ This is particularly hard to do in the case of anger, which is why we have to work so hard to eliminate it from our emotional repertoire.
 
 footnotes:
-⁶ For more on the plasticity of the brain, see above on Parashat Va’era
+⁶ For more on the plasticity of the brain, see above on Parashat Va’era.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tissa; Anger, Its Uses and Abuses 13
@@ -5572,10 +5572,10 @@ footnotes:
 ⁴ דוגמה לכך ראו במשנה תורה, הלכות ממרים ו, ט.
 
 
-But, says Maimonides, there is a fundamental difference between *feeling* anger and *showing* it. Sometimes it is necessary for a parent, teacher, or leader to *demonstrate* anger – to look angry even if you aren’t. It has a shock effect. When someone in authority displays anger, the person or group it is directed against is in danger, and knows it. It is almost like administering an electric shock, and it is often effective in bringing a person or group to order. It is, though, a very high-risk strategy. There is a danger it will provoke an angry response, making the situation worse, not better.⁷, *Hilkhot Mamrim* 6:9. It is a weapon to be used only rarely, but sometimes it is the only way.
+But, says Maimonides, there is a fundamental difference between *feeling* anger and *showing* it. Sometimes it is necessary for a parent, teacher, or leader to *demonstrate* anger – to look angry even if you aren’t. It has a shock effect. When someone in authority displays anger, the person or group it is directed against is in danger, and knows it. It is almost like administering an electric shock, and it is often effective in bringing a person or group to order. It is, though, a very high-risk strategy. There is a danger it will provoke an angry response, making the situation worse, not better.⁷ It is a weapon to be used only rarely, but sometimes it is the only way.
 
 footnotes:
-⁷ For one example of this see Maimonides Mishneh Torah
+⁷ For one example of this see Maimonides Mishneh Torah, Hilkhot Mamrim 6:9.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tissa; Anger, Its Uses and Abuses 14
@@ -5589,10 +5589,10 @@ footnotes:
 ⁵ ראו שמונה פרקים לרמב״ם, פרק ד.
 
 
-The key question then becomes: Is this a moment when anger is called for, or not? That calls for careful judgment. When people are dancing around an idol, anger is the right response. But when there is no water and the people are crying out in thirst, it is the wrong one.⁸, ch. 4. Their need is real, even if they do not express it in the right way.
+The key question then becomes: Is this a moment when anger is called for, or not? That calls for careful judgment. When people are dancing around an idol, anger is the right response. But when there is no water and the people are crying out in thirst, it is the wrong one.⁸ Their need is real, even if they do not express it in the right way.
 
 footnotes:
-⁸ See Maimonides’ introduction to Tractate Avot, Shemona Perakim
+⁸ See Maimonides’ introduction to Tractate Avot, Shemona Perakim, ch. 4.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tissa; Anger, Its Uses and Abuses 15
@@ -5728,16 +5728,16 @@ It is clear that the secular societies of the West have found a new god. It is n
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayak%27hel%3B%20Beyond%20the%20Self/r/4](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayak%27hel%3B%20Beyond%20the%20Self/r/4)
 
 
-בשנת 2017 קראתי על תסמונת רפואית חדשה שנקראת ״סֶלְפִיטִיס״.¹ (London), December 15, 2017. המונח נטבע ב־2014 כבדיחה, כדי לתאר אנשים המרגישים ממש אילוץ לצלם תמונות סלפי ולהעלותן לרשתות החברתיות. כעבור שלוש שנים, חוקרים בנוטינגהם ובהודו מצאו ראיות לכך שמדובר בהפרעה של ממש. בעלי התסמונת הטיפוסיים הם, לדברי החוקרים, ״רודפי תשומת לב, תכופות חסרי ביטחון עצמי״, המקווים ״להעצים את מיצובם החברתי״.
+בשנת 2017 קראתי על תסמונת רפואית חדשה שנקראת ״סֶלְפִיטִיס״.¹ המונח נטבע ב־2014 כבדיחה, כדי לתאר אנשים המרגישים ממש אילוץ לצלם תמונות סלפי ולהעלותן לרשתות החברתיות. כעבור שלוש שנים, חוקרים בנוטינגהם ובהודו מצאו ראיות לכך שמדובר בהפרעה של ממש. בעלי התסמונת הטיפוסיים הם, לדברי החוקרים, ״רודפי תשומת לב, תכופות חסרי ביטחון עצמי״, המקווים ״להעצים את מיצובם החברתי״.
 
 footnotes:
-¹ The Telegraph
+¹ The Telegraph (London), December 15, 2017.
 
 
-In 2017 I read about a new medical condition, called “selfitis.”¹ (London), December 15, 2017. The term was coined as a joke in 2014 to describe people who feel compelled to keep taking selfies and posting them on social media. Three years later, researchers in Nottingham and India had produced evidence that the condition actually exists. Typical “selfitis” sufferers, they say, are “attention seekers, often lacking in self-confidence,” and hoping to “boost their social standing.”
+In 2017 I read about a new medical condition, called “selfitis.”¹ The term was coined as a joke in 2014 to describe people who feel compelled to keep taking selfies and posting them on social media. Three years later, researchers in Nottingham and India had produced evidence that the condition actually exists. Typical “selfitis” sufferers, they say, are “attention seekers, often lacking in self-confidence,” and hoping to “boost their social standing.”
 
 footnotes:
-¹ The Telegraph
+¹ The Telegraph (London), December 15, 2017.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayak'hel; Beyond the Self 5
@@ -5756,16 +5756,16 @@ The self now rules in one domain after another. Politics is about individual rig
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayak%27hel%3B%20Beyond%20the%20Self/r/6](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayak%27hel%3B%20Beyond%20the%20Self/r/6)
 
 
-בני דור ה־Y, ילידי שנות השמונים והתשעים, פונים פחות אל האמונה בדבר־מה שמעבר להם עצמם, ויותר אל ספרים, מאמנים וגורואים המלמדים אותנו איך לעזור לעצמנו. הדת החדשה אומרת לנו שבכוחנו להשיג כל מה שנרצה אם נדע את ״הסוד״. אנחנו יכולים ״להעיר את הענק שבפנים״, ״לרכוש ידידים והשפעה״, ״לחשוב ולהתעשר״, ״להרגיש את הפחד ובכל זאת לעשות״, ולשנות את חיינו בעזרת ״סוד הקסם היפני״ המלמדנו ״איך להיפטר מהבלגן בבית לתמיד, ולהיות מאושרים יותר״. אנחנו יכולים ללמוד ״לאהוב את עצמנו כאילו חיינו תלויים בכך״.² (CreateSpace, 2012), כולם הופיעו גם בעברית.
+בני דור ה־Y, ילידי שנות השמונים והתשעים, פונים פחות אל האמונה בדבר־מה שמעבר להם עצמם, ויותר אל ספרים, מאמנים וגורואים המלמדים אותנו איך לעזור לעצמנו. הדת החדשה אומרת לנו שבכוחנו להשיג כל מה שנרצה אם נדע את ״הסוד״. אנחנו יכולים ״להעיר את הענק שבפנים״, ״לרכוש ידידים והשפעה״, ״לחשוב ולהתעשר״, ״להרגיש את הפחד ובכל זאת לעשות״, ולשנות את חיינו בעזרת ״סוד הקסם היפני״ המלמדנו ״איך להיפטר מהבלגן בבית לתמיד, ולהיות מאושרים יותר״. אנחנו יכולים ללמוד ״לאהוב את עצמנו כאילו חיינו תלויים בכך״.²
 
 footnotes:
-² כל אלה שמות ספרי עזרה עצמית, שרובם הופיעו בשנים האחרונות. למעט האחרון, ספרו של Kamal Ravikant, Love Yourself Like Your Life Depends on It
+² כל אלה שמות ספרי עזרה עצמית, שרובם הופיעו בשנים האחרונות. למעט האחרון, ספרו של Kamal Ravikant, Love Yourself Like Your Life Depends on It (CreateSpace, 2012), כולם הופיעו גם בעברית.
 
 
-Instead of turning to faith in something beyond ourselves, millennials turn to books, mentors, or gurus who teach us how to help ourselves. The new religion tells us we can achieve anything we want if we know “the secret.” We can awaken the giant within, win friends and influence people, think and grow rich, feel the fear and do it anyway, and discover the life-changing magic of tidying up. We can learn to “love yourself like your life depends on it.”² (CreateSpace, 2012).
+Instead of turning to faith in something beyond ourselves, millennials turn to books, mentors, or gurus who teach us how to help ourselves. The new religion tells us we can achieve anything we want if we know “the secret.” We can awaken the giant within, win friends and influence people, think and grow rich, feel the fear and do it anyway, and discover the life-changing magic of tidying up. We can learn to “love yourself like your life depends on it.”²
 
 footnotes:
-² From the title of the book by Kamal Ravikant, Love Yourself Like Your Life Depends on It
+² From the title of the book by Kamal Ravikant, Love Yourself Like Your Life Depends on It (CreateSpace, 2012).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayak'hel; Beyond the Self 7
@@ -5773,16 +5773,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayak%27hel%3B%20Beyond%20the%20Self/r/7](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayak%27hel%3B%20Beyond%20the%20Self/r/7)
 
 
-מבחינה מסוימת, אין בכך כל בעיה וגם לא חידוש. אלו הן המקבילות בנות המאות העשרים והעשרים ואחת למה שנקרא ״ספרות החוכמה״: מדריכים לחיים שכתבו אנשים בעלי ניסיון, הארה והיגיון פשוט. האמת היא שהטרנד העכשווי בספרי העזרה העצמית הוא לשוב אל כותבי החוכמה מיוון ורומא העתיקות, ובייחוד אל הסטואיקנים: סנקה, אפיקטטוס ומרקוס אאורליוס. אלא שאנשים נוטים לשכוח שהסטואיות הופיעה ביוון וברומא כאשר שתי התרבויות הגדולות הללו עברו את שיאן. אנשים איבדו אמונה באלים הישנים, וטרם מצאו חדשים. הסטואיות היא מתכון עילאי למציאת שלווה כשהעולם מתמוטט. והיא ממוקדת־עצמי מאין כמוה.³, August 25, 2017.
+מבחינה מסוימת, אין בכך כל בעיה וגם לא חידוש. אלו הן המקבילות בנות המאות העשרים והעשרים ואחת למה שנקרא ״ספרות החוכמה״: מדריכים לחיים שכתבו אנשים בעלי ניסיון, הארה והיגיון פשוט. האמת היא שהטרנד העכשווי בספרי העזרה העצמית הוא לשוב אל כותבי החוכמה מיוון ורומא העתיקות, ובייחוד אל הסטואיקנים: סנקה, אפיקטטוס ומרקוס אאורליוס. אלא שאנשים נוטים לשכוח שהסטואיות הופיעה ביוון וברומא כאשר שתי התרבויות הגדולות הללו עברו את שיאן. אנשים איבדו אמונה באלים הישנים, וטרם מצאו חדשים. הסטואיות היא מתכון עילאי למציאת שלווה כשהעולם מתמוטט. והיא ממוקדת־עצמי מאין כמוה.³
 
 footnotes:
-³ ראו Thomas Joiner, ״Mindfulness would be good for you. If it weren׳t so selfish״, Washington Post
+³ ראו Thomas Joiner, ״Mindfulness would be good for you. If it weren׳t so selfish״, Washington Post, August 25, 2017.
 
 
-In one way, there’s nothing wrong or strange about this. These works are the twentieth- and twenty-first-century equivalents of what used to be called “wisdom literature” – common sense guides to life by those with insight and experience. In fact, the most recent trend in self-help books is to turn back to wisdom writers from ancient Greece and Rome, in particular Seneca, Epictetus, and Marcus Aurelius, the sages of Stoicism. What people tend to forget, though, is that Stoicism appeared as a philosophy in Greece and Rome when those two great civilisations had passed their prime. People had lost faith in the old gods and not yet found new ones. Stoicism is a superb recipe for finding calm when the world is falling apart. It is, though, supremely self-centred.³, August 25, 2017.
+In one way, there’s nothing wrong or strange about this. These works are the twentieth- and twenty-first-century equivalents of what used to be called “wisdom literature” – common sense guides to life by those with insight and experience. In fact, the most recent trend in self-help books is to turn back to wisdom writers from ancient Greece and Rome, in particular Seneca, Epictetus, and Marcus Aurelius, the sages of Stoicism. What people tend to forget, though, is that Stoicism appeared as a philosophy in Greece and Rome when those two great civilisations had passed their prime. People had lost faith in the old gods and not yet found new ones. Stoicism is a superb recipe for finding calm when the world is falling apart. It is, though, supremely self-centred.³
 
 footnotes:
-³ See Thomas Joiner, “Mindfulness would be good for you. If it weren’t so selfish,” Washington Post
+³ See Thomas Joiner, “Mindfulness would be good for you. If it weren’t so selfish,” Washington Post, August 25, 2017.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayak'hel; Beyond the Self 8
@@ -5868,10 +5868,10 @@ footnotes:
 ⁵ משנה תורה, הלכות תשובה ג, יא.
 
 
-Even though he commits no transgression, he remains separated from the congregation of Israel, does not observe the commandments together with them, does not include himself in their troubles, nor afflict himself on their fast-days, but follows his own path as if he were one of the nations and not [a member of the Jewish people]. He has no share in the World to Come.⁵, *Hilkhot Teshuva* 3:11.
+Even though he commits no transgression, he remains separated from the congregation of Israel, does not observe the commandments together with them, does not include himself in their troubles, nor afflict himself on their fast-days, but follows his own path as if he were one of the nations and not [a member of the Jewish people]. He has no share in the World to Come.⁵
 
 footnotes:
-⁵ Mishneh Torah
+⁵ Mishneh Torah, Hilkhot Teshuva 3:11.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayak'hel; Beyond the Self 15
@@ -5907,18 +5907,18 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayak%27hel%3B%20Beyond%20the%20Self/r/17](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayak%27hel%3B%20Beyond%20the%20Self/r/17)
 
 
-סכנה חמורה של שכחה רובצת כיום לפתחו של עניין זה, בייחוד לנוכח תפוצת הסמארטפונים והרשתות החברתיות. מצטברות במהירות ראיות לכך שמערכות יחסים וירטואליות אינן דומות ליחסי פנים אל פנים, ושקהלים יצירי־מדיה שונים לחלוטין מקהילות. כפי שכתבה סוזן פינקר בספרה **אפקט הכפר**, ״בכוחן של הרשתות הדיגיטליות ותקשורת המסכים לגרום לעולם להיראות קטן יותר; אך בכל הנוגע לתמורות משנות־חיים, אין מתחרה לקשר פנים אל פנים״.⁷–*to*-*Face Contact Matters*, London: Atlantic Books, 2015, p. 8. היא, וכותבים אחרים כמותה,⁸Portland: Broadway Books, 2014; John Cacioppo and William Patrick, *Loneliness: Human Nature and the Need for Social Connection*, New York: Norton, 2009. מצביעים על מצבור נתונים המלמדים כי השתייכות לקהילה תורמת לבריאות, לאושר, ולהתמודדות מוצלחת עם אתגרי החיים.
+סכנה חמורה של שכחה רובצת כיום לפתחו של עניין זה, בייחוד לנוכח תפוצת הסמארטפונים והרשתות החברתיות. מצטברות במהירות ראיות לכך שמערכות יחסים וירטואליות אינן דומות ליחסי פנים אל פנים, ושקהלים יצירי־מדיה שונים לחלוטין מקהילות. כפי שכתבה סוזן פינקר בספרה **אפקט הכפר**, ״בכוחן של הרשתות הדיגיטליות ותקשורת המסכים לגרום לעולם להיראות קטן יותר; אך בכל הנוגע לתמורות משנות־חיים, אין מתחרה לקשר פנים אל פנים״.⁷ היא, וכותבים אחרים כמותה,⁸ מצביעים על מצבור נתונים המלמדים כי השתייכות לקהילה תורמת לבריאות, לאושר, ולהתמודדות מוצלחת עם אתגרי החיים.
 
 footnotes:
-⁷ Susan Pinker, The Village Effect: Why Face
-⁸ ראו גם Matthew Lieberman, Social: Why Our Brains Are Wired to Connect,
+⁷ Susan Pinker, The Village Effect: Why Face–to-Face Contact Matters, London: Atlantic Books, 2015, p. 8.
+⁸ ראו גם Matthew Lieberman, Social: Why Our Brains Are Wired to Connect, Portland: Broadway Books, 2014; John Cacioppo and William Patrick, Loneliness: Human Nature and the Need for Social Connection, New York: Norton, 2009.
 
 
-That is something we are in grave danger of forgetting, especially with the spread of smartphones and social media. The evidence is rapidly accumulating that virtual relationships are not the same as face-to-face ones and that social media-generated crowds are quite different from communities. As Susan Pinker writes in *The Village Effect*, “Digital networks and screen media have the power to make the world seem much smaller. But when it comes to certain life-changing transformations, they’re no match for face-to-face.”⁷ (London: Atlantic Books, 2015), 8. As she and others have documented,⁸ (Portland: Broadway Books, 2014); John Cacioppo and William Patrick, *Loneliness: Human Nature and the Need for Social Connection* (New York: Norton, 2009). being part of a community is good for health, happiness, and the successful negotiation of life’s challenges.
+That is something we are in grave danger of forgetting, especially with the spread of smartphones and social media. The evidence is rapidly accumulating that virtual relationships are not the same as face-to-face ones and that social media-generated crowds are quite different from communities. As Susan Pinker writes in *The Village Effect*, “Digital networks and screen media have the power to make the world seem much smaller. But when it comes to certain life-changing transformations, they’re no match for face-to-face.”⁷ As she and others have documented,⁸ being part of a community is good for health, happiness, and the successful negotiation of life’s challenges.
 
 footnotes:
-⁷ Susan Pinker, The Village Effect: Why Face-to-Face Contact Matters
-⁸ See also Matthew Lieberman, Social: Why Our Brains Are Wired to Connect
+⁷ Susan Pinker, The Village Effect: Why Face-to-Face Contact Matters (London: Atlantic Books, 2015), 8.
+⁸ See also Matthew Lieberman, Social: Why Our Brains Are Wired to Connect (Portland: Broadway Books, 2014); John Cacioppo and William Patrick, Loneliness: Human Nature and the Need for Social Connection (New York: Norton, 2009).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayak'hel; Beyond the Self 18
@@ -5969,10 +5969,10 @@ This is why self-help has its limits. A prisoner cannot release himself from pri
 פרשיות המשכן הארוכות, ואיתן ספר שמות כולו, מגיעים לסיומם בשיא מרהיב:
 
 
-This double *parasha*,¹ and *Pekudei* are very often combined. with its long account of the construction of the Sanctuary – one of the longest narratives in the Torah, taking a full thirteen chapters – comes to a magnificent climax:
+This double *parasha*,¹ with its long account of the construction of the Sanctuary – one of the longest narratives in the Torah, taking a full thirteen chapters – comes to a magnificent climax:
 
 footnotes:
-¹ Parashot Vayak’hel
+¹ Parashot Vayak’hel and Pekudei are very often combined.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Pekudei; Making Space 3
@@ -6400,16 +6400,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayikra%3B%20The%20Call/r/10](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayikra%3B%20The%20Call/r/10)
 
 
-אנחנו נוטים לראות את רעיון השליחות כמובן מאליו. אך אין הוא כזה. לא בכל תרבות הוא קיים. הסוציולוג הדגול מקס ובר הראה שרעיון השליחות, המרכזי כל כך באתיקה החברתית של תרבות המערב, הוא ביסודו ״רעיון דתי בדבר משימה שאלוהים מטיל״.¹, New York: The Free Press, 1996, p. 17.
+אנחנו נוטים לראות את רעיון השליחות כמובן מאליו. אך אין הוא כזה. לא בכל תרבות הוא קיים. הסוציולוג הדגול מקס ובר הראה שרעיון השליחות, המרכזי כל כך באתיקה החברתית של תרבות המערב, הוא ביסודו ״רעיון דתי בדבר משימה שאלוהים מטיל״.¹
 
 footnotes:
-¹ מצוטט אצל Michael Novak, Business as a Calling: Work and the Examined Life
+¹ מצוטט אצל Michael Novak, Business as a Calling: Work and the Examined Life, New York: The Free Press, 1996, p. 17.
 
 
-We tend to take the concept of a vocation – the word itself comes from the Latin for a “call” – for granted as if every culture has such an idea. However, it is not so. The great German sociologist Max Weber (1864–1920) pointed out that the idea of vocation, so central to the social ethic of Western culture, is essentially “a religious conception, that of a task set by God.”² (New York: Free Press, 1996), 17.
+We tend to take the concept of a vocation – the word itself comes from the Latin for a “call” – for granted as if every culture has such an idea. However, it is not so. The great German sociologist Max Weber (1864–1920) pointed out that the idea of vocation, so central to the social ethic of Western culture, is essentially “a religious conception, that of a task set by God.”²
 
 footnotes:
-² Quoted in Michael Novak, Business as a Calling: Work and the Examined Life
+² Quoted in Michael Novak, Business as a Calling: Work and the Examined Life (New York: Free Press, 1996), 17.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayikra; The Call 11
@@ -6483,16 +6483,16 @@ Frankl insisted that the call came from outside the self. He used to say that th
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayikra%3B%20The%20Call/r/17](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayikra%3B%20The%20Call/r/17)
 
 
-בתוך האפלה הזו התגבשה אצלי תחושה בדבר שליחות ייחודית שיש לי בעולם. ידעתי אז, ואני יודע עכשיו, שהחזקתי מעמד למען מטרה מסוימת, קטנה ככל שתהיה; משהו שרק אני יכול לעשות, ושיש חשיבות חיונית לכך שאעשה אותו... באפלה המבודדת של ה״בור״ שבני אדם נטשוני בו, היה מי שנמצא לי. לא ידעתי את שמו, אבל הוא היה שם; אלוהים היה שם.² New York: Simon & Schuster, 1975, p. 11. הספר הופיע בעברית (ויקטור א׳ פראנקל, **האל הלא מודע: פסיכותרפיה ודת**, מגרמנית: שמעון לוי, ירושלים: דביר, תשמ״ה), אך תורגם ממהדורה שקטע זה אינו כלול בה.
+בתוך האפלה הזו התגבשה אצלי תחושה בדבר שליחות ייחודית שיש לי בעולם. ידעתי אז, ואני יודע עכשיו, שהחזקתי מעמד למען מטרה מסוימת, קטנה ככל שתהיה; משהו שרק אני יכול לעשות, ושיש חשיבות חיונית לכך שאעשה אותו... באפלה המבודדת של ה״בור״ שבני אדם נטשוני בו, היה מי שנמצא לי. לא ידעתי את שמו, אבל הוא היה שם; אלוהים היה שם.²
 
 footnotes:
-² Viktor Frankl, The Unconscious God,
+² Viktor Frankl, The Unconscious God, New York: Simon & Schuster, 1975, p. 11. הספר הופיע בעברית (ויקטור א׳ פראנקל, האל הלא מודע: פסיכותרפיה ודת, מגרמנית: שמעון לוי, ירושלים: דביר, תשמ״ה), אך תורגם ממהדורה שקטע זה אינו כלול בה.
 
 
-But in the darkness, I had acquired a sense of my own unique mission in the world. I knew then, as I know now, that I must have been preserved for some reason, however small; it is something that only I can do, and it is vitally important that I do it…. In the solitary darkness of the “pit” where men had abandoned me, He was there. When I did not know His name, He was there; God was there.³ (New York: Simon Schuster, 1975), 11.
+But in the darkness, I had acquired a sense of my own unique mission in the world. I knew then, as I know now, that I must have been preserved for some reason, however small; it is something that only I can do, and it is vitally important that I do it…. In the solitary darkness of the “pit” where men had abandoned me, He was there. When I did not know His name, He was there; God was there.³
 
 footnotes:
-³ Viktor Frankl, The Unconscious God
+³ Viktor Frankl, The Unconscious God (New York: Simon  Schuster, 1975), 11.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayikra; The Call 18
@@ -6506,10 +6506,10 @@ footnotes:
 ³ בספרו לא אירא רע, מאנגלית: אביעזר גולן, תל אביב: עידנים, 1989.
 
 
-Reading Psalms in the prison to which the KGB had sent him, Natan Sharansky had a similar experience.⁴ (New York: Vintage Books, 1989).
+Reading Psalms in the prison to which the KGB had sent him, Natan Sharansky had a similar experience.⁴
 
 footnotes:
-⁴ Natan Sharansky, Fear No Evil
+⁴ Natan Sharansky, Fear No Evil (New York: Vintage Books, 1989).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayikra; The Call 19
@@ -6517,16 +6517,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayikra%3B%20The%20Call/r/19](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayikra%3B%20The%20Call/r/19)
 
 
-פראנקל האמין כי ״כל אדם בעולם הוא ברייה ייחודית שאין שנייה לה; כל מצב בחיים קורה רק פעם אחת. המשימה הקונקרטית של כל אדם קשורה לייחודיות ולחד־פעמיות הללו״.⁴, London: Souvenir Press, 1969, p. 57. משימה זו, מעצם טיבה, מרוממת את האדם. היא באה אלינו מבחוץ, וקוראת לנו לחיות לא רק על פי האינטרס האישי. לגלות משימה כזו הוא לגלות שלַחיים, חיַי, יש משמעות ותכלית.
+פראנקל האמין כי ״כל אדם בעולם הוא ברייה ייחודית שאין שנייה לה; כל מצב בחיים קורה רק פעם אחת. המשימה הקונקרטית של כל אדם קשורה לייחודיות ולחד־פעמיות הללו״.⁴ משימה זו, מעצם טיבה, מרוממת את האדם. היא באה אלינו מבחוץ, וקוראת לנו לחיות לא רק על פי האינטרס האישי. לגלות משימה כזו הוא לגלות שלַחיים, חיַי, יש משמעות ותכלית.
 
 footnotes:
-⁴ Viktor Frankl, The Doctor and the Soul
+⁴ Viktor Frankl, The Doctor and the Soul, London: Souvenir Press, 1969, p. 57.
 
 
-Frankl believed that “every human person constitutes something unique; each situation in life occurs only once. The concrete task of any person is relative to this uniqueness and singularity.”⁵ (London: Souvenir Press, 1969), 57. The essence of the task, he argued, is that it is self-transcending. It comes from outside the self and challenges us to live beyond mere self-interest. To discover such a task is to find that life – my life – has meaning and purpose.
+Frankl believed that “every human person constitutes something unique; each situation in life occurs only once. The concrete task of any person is relative to this uniqueness and singularity.”⁵ The essence of the task, he argued, is that it is self-transcending. It comes from outside the self and challenges us to live beyond mere self-interest. To discover such a task is to find that life – my life – has meaning and purpose.
 
 footnotes:
-⁵ Viktor Frankl, The Doctor and the Soul
+⁵ Viktor Frankl, The Doctor and the Soul (London: Souvenir Press, 1969), 57.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayikra; The Call 20
@@ -6534,16 +6534,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayikra%3B%20The%20Call/r/20](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Vayikra%3B%20The%20Call/r/20)
 
 
-איך מגלה אדם את שליחותו? מייקל נוֹבַק המנוח טען⁵, pp. 17–40. שלקריאה של אדם אל ייעודו יש ארבעה מאפיינים. ראשית, היא ייחודית לו. שנית, יש לו הכישרון לממש אותה. שלישית, זהו דבר שעשייתו מסיבה לאדם הזה הנאה ותחושת מרץ מתחדש. רביעית, בדרך כלל היא אינה מתגלה לאדם מייד. עד שאדם מוצא את שליחותו האמיתית, הוא הולך לא פעם לכמה וכמה כיוונים המתגלים לו כשגויים.
+איך מגלה אדם את שליחותו? מייקל נוֹבַק המנוח טען⁵ שלקריאה של אדם אל ייעודו יש ארבעה מאפיינים. ראשית, היא ייחודית לו. שנית, יש לו הכישרון לממש אותה. שלישית, זהו דבר שעשייתו מסיבה לאדם הזה הנאה ותחושת מרץ מתחדש. רביעית, בדרך כלל היא אינה מתגלה לאדם מייד. עד שאדם מוצא את שליחותו האמיתית, הוא הולך לא פעם לכמה וכמה כיוונים המתגלים לו כשגויים.
 
 footnotes:
-⁵ Novak, Business as a Calling
+⁵ Novak, Business as a Calling, pp. 17–40.
 
 
-How do you discover your vocation? The late Michael Novak argued⁶, 17–40. that a calling has four characteristics. First, it is unique to you. Second, you have the talent for it. Third, it is something which, when you do it, gives you a sense of enjoyment and renewed energy. Fourth, do not expect it to reveal itself immediately. You may have to follow many paths that turn out to be false before you find the true one.
+How do you discover your vocation? The late Michael Novak argued⁶ that a calling has four characteristics. First, it is unique to you. Second, you have the talent for it. Third, it is something which, when you do it, gives you a sense of enjoyment and renewed energy. Fourth, do not expect it to reveal itself immediately. You may have to follow many paths that turn out to be false before you find the true one.
 
 footnotes:
-⁶ Novak, Business as a Calling
+⁶ Novak, Business as a Calling, 17–40.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayikra; The Call 21
@@ -6666,16 +6666,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Tzav%3B%20Giving%20Thanks/r/6](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Tzav%3B%20Giving%20Thanks/r/6)
 
 
-בעיניי, הדחף הכמעט אוניברסלי להודות הוא מסימני השגב בחוויה האנושית.², New York: Doubleday, 1990. לא רק לטיָיס אנו רוצים להודות כשאנו נוחתים בשלום לאחר טיסה מסוכנת; ולא רק למנתח, משעברנו ניתוח קשה; ולא רק לשופט או לפוליטיקאי משהשתחררנו מהכלא או נפדינו מן השבי. בכל המקרים הללו אנו מרגישים כי לא רק יד אדם הייתה בדבר; שהיד המניעה את חיילי השחמט האנושיים על לוח המשבצות של המציאות חשבה עלינו; שהשמיים עצמם ירדו ארצה ובאו לעזרתנו.
+בעיניי, הדחף הכמעט אוניברסלי להודות הוא מסימני השגב בחוויה האנושית.² לא רק לטיָיס אנו רוצים להודות כשאנו נוחתים בשלום לאחר טיסה מסוכנת; ולא רק למנתח, משעברנו ניתוח קשה; ולא רק לשופט או לפוליטיקאי משהשתחררנו מהכלא או נפדינו מן השבי. בכל המקרים הללו אנו מרגישים כי לא רק יד אדם הייתה בדבר; שהיד המניעה את חיילי השחמט האנושיים על לוח המשבצות של המציאות חשבה עלינו; שהשמיים עצמם ירדו ארצה ובאו לעזרתנו.
 
 footnotes:
-² על רעיון זה ראו Peter Berger, A Rumor of Angels
+² על רעיון זה ראו Peter Berger, A Rumor of Angels, New York: Doubleday, 1990.
 
 
-For me, the almost universal instinct to give thanks is one of the signals of transcendence² (New York: Doubleday, 1990). in the human condition. It is not just the pilot we want to thank when we land safely after a hazardous flight; not just the surgeon when we survive an operation; not just the judge or politician when we are released from prison or captivity. It is as if some larger force was operative, as if the hand that moves the pieces on the human chessboard were thinking of us; as if heaven itself had reached down and come to our aid.
+For me, the almost universal instinct to give thanks is one of the signals of transcendence² in the human condition. It is not just the pilot we want to thank when we land safely after a hazardous flight; not just the surgeon when we survive an operation; not just the judge or politician when we are released from prison or captivity. It is as if some larger force was operative, as if the hand that moves the pieces on the human chessboard were thinking of us; as if heaven itself had reached down and come to our aid.
 
 footnotes:
-² On this idea, see Peter Berger, A Rumor of Angels
+² On this idea, see Peter Berger, A Rumor of Angels (New York: Doubleday, 1990).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Tzav; Giving Thanks 7
@@ -6689,10 +6689,10 @@ footnotes:
 ³ לא תמיד, כמובן. בפרק בלתי נשכח ב״משפחת סימפסון״ נושא בארט סימפסון את עיניו כלפי מעלה לפני סעודת חג ההודיה, ובמקום ברכה אומר, ״שילמנו על כל האוכל הזה בעצמנו, אז תודָה על שום דבר״.
 
 
-Insurance companies sometimes describe natural catastrophes as “acts of God.” Human emotion tends to do the opposite.³ in which Bart Simpson, before beginning his Thanksgiving meal, turns to heaven and says in place of grace, “We paid for all this stuff ourselves, so thanks for nothing.” God is in the good news, the miraculous deliverance, the escape from catastrophe. That instinct – to offer thanks to a force, a presence, over and above natural circumstances and human intervention – is itself a signal of transcendence. Though not a proof of the existence of God, it is nonetheless an intimation of something deeply spiritual in the human heart. It tells us that we are not random concatenations of selfish genes, blindly reproducing themselves. Our bodies may be products of nature (“Dust you are, and to dust you will return”), but there is something within us that reaches out to Someone beyond us: the soul of the universe, the divine “You” to whom we offer our thanks. That is what was once expressed in the thanksgiving offering, and still is, in the *HaGomel* blessing.
+Insurance companies sometimes describe natural catastrophes as “acts of God.” Human emotion tends to do the opposite.³ God is in the good news, the miraculous deliverance, the escape from catastrophe. That instinct – to offer thanks to a force, a presence, over and above natural circumstances and human intervention – is itself a signal of transcendence. Though not a proof of the existence of God, it is nonetheless an intimation of something deeply spiritual in the human heart. It tells us that we are not random concatenations of selfish genes, blindly reproducing themselves. Our bodies may be products of nature (“Dust you are, and to dust you will return”), but there is something within us that reaches out to Someone beyond us: the soul of the universe, the divine “You” to whom we offer our thanks. That is what was once expressed in the thanksgiving offering, and still is, in the *HaGomel* blessing.
 
 footnotes:
-³ Not always, of course. There was a memorable episode of The Simpsons
+³ Not always, of course. There was a memorable episode of The Simpsons in which Bart Simpson, before beginning his Thanksgiving meal, turns to heaven and says in place of grace, “We paid for all this stuff ourselves, so thanks for nothing.”
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Tzav; Giving Thanks 8
@@ -6706,10 +6706,10 @@ footnotes:
 ⁴ ראו רוברט א׳ אמונס, תודה!: מחקר מדעי חדש מוכיח: הכרת תודה תגרום לכם להיות מאושרים יותר, מאנגלית: מרינה גרוסלרנר, תל אביב: מטר, 2008.
 
 
-Not until the early 1990s did a major piece of medical research reveal the dramatic physical effects of thanksgiving. It became known as the Nun Study. Some 700 American nuns, all members of the School Sisters of Notre Dame in the United States, agreed to allow their records to be accessed by a research team investigating the process of ageing and Alzheimer’s Disease. At the start of the study the participants were aged between 75 and 102.⁴ (Boston: Houghton Mifflin, 2007).
+Not until the early 1990s did a major piece of medical research reveal the dramatic physical effects of thanksgiving. It became known as the Nun Study. Some 700 American nuns, all members of the School Sisters of Notre Dame in the United States, agreed to allow their records to be accessed by a research team investigating the process of ageing and Alzheimer’s Disease. At the start of the study the participants were aged between 75 and 102.⁴
 
 footnotes:
-⁴ See Robert Emmons, Thanks!: How the New Science of Gratitude Can Make You Happier
+⁴ See Robert Emmons, Thanks!: How the New Science of Gratitude Can Make You Happier (Boston: Houghton Mifflin, 2007).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Tzav; Giving Thanks 9
@@ -6728,16 +6728,16 @@ What gave this study its unusual longitudinal scope is that in 1930 the nuns, th
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Tzav%3B%20Giving%20Thanks/r/10](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Tzav%3B%20Giving%20Thanks/r/10)
 
 
-התוצאות, שפורסמו בשנת 2001, היו מדהימות.⁵ 80, 5 (2001), pp. 804–813. ככל שהנזירה ביטאה בצעירותה רגשות חיוביים יותר — שביעות רצון, הכרת תודה, אושר, אהבה ותקווה — כך גדלה הסבירות שכעבור שישים שנה ויותר תהיה חיה ובריאה. בין בעלות הרגשות החיוביים הרבים לבין אלו שנטו לרגשות שליליים יותר נמצא פער בן כשבע שנים בתוחלת החיים. ממצא זה היה כה מרשים, שהוא בישר את הולדתו של תחום מחקר חדש, חקר הכרת התודה, והיה אבן דרך בהעמקת ההבנה של השפעת הרגש על הבריאות.
+התוצאות, שפורסמו בשנת 2001, היו מדהימות.⁵ ככל שהנזירה ביטאה בצעירותה רגשות חיוביים יותר — שביעות רצון, הכרת תודה, אושר, אהבה ותקווה — כך גדלה הסבירות שכעבור שישים שנה ויותר תהיה חיה ובריאה. בין בעלות הרגשות החיוביים הרבים לבין אלו שנטו לרגשות שליליים יותר נמצא פער בן כשבע שנים בתוחלת החיים. ממצא זה היה כה מרשים, שהוא בישר את הולדתו של תחום מחקר חדש, חקר הכרת התודה, והיה אבן דרך בהעמקת ההבנה של השפעת הרגש על הבריאות.
 
 footnotes:
-⁵ Deborah D. Danner, David A. Snowdon and Wallace V. Friesen, ״Positive Emotions in Early Life and Longevity: Findings from the Nun Study״, Journal of Personality and Social Psychology,
+⁵ Deborah D. Danner, David A. Snowdon and Wallace V. Friesen, ״Positive Emotions in Early Life and Longevity: Findings from the Nun Study״, Journal of Personality and Social Psychology, 80, 5 (2001), pp. 804–813.
 
 
-The results, published in 2001, were startling.⁵ 80, no. 5 (2001): 804–13. The more positive emotions – contentment, gratitude, happiness, love, and hope – the nuns expressed in their autobiographical notes, the more likely they were to be alive and well sixty years later. The difference was as much as seven years in life expectancy. So remarkable was this finding that it has led, since then, to a new field of gratitude research, as well as a deepening understanding of the impact of emotions on physical health.
+The results, published in 2001, were startling.⁵ The more positive emotions – contentment, gratitude, happiness, love, and hope – the nuns expressed in their autobiographical notes, the more likely they were to be alive and well sixty years later. The difference was as much as seven years in life expectancy. So remarkable was this finding that it has led, since then, to a new field of gratitude research, as well as a deepening understanding of the impact of emotions on physical health.
 
 footnotes:
-⁵ Deborah D. Danner, David A. Snowdon, and Wallace V. Friesen, “Positive Emotions in Early Life and Longevity: Findings from the Nun Study,” Journal of Personality and Social Psychology
+⁵ Deborah D. Danner, David A. Snowdon, and Wallace V. Friesen, “Positive Emotions in Early Life and Longevity: Findings from the Nun Study,” Journal of Personality and Social Psychology 80, no. 5 (2001): 804–13.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Tzav; Giving Thanks 11
@@ -6751,10 +6751,10 @@ footnotes:
 ⁶ חלק נכבד מהמידע בפסקה זו שאוב מהאתר Greater Good: The Science of a Meaningful Life, http://greatergood.berkeley.edu.
 
 
-Since the publication of the Nun Study and the flurry of further research it inspired, we now know of the multiple effects of developing an attitude of gratitude. It improves physical health and immunity against disease. Grateful people are more likely to take regular exercise and go for regular medical check-ups. Thankfulness reduces toxic emotions such as resentment, frustration, and regret, and makes depression less likely. It helps people avoid over-reacting to negative experiences by seeking revenge. It even tends to make people sleep better. It enhances self-respect, making it less likely that you will envy others for their achievements or success. Grateful people tend to have better relationships. Saying “thank you” enhances friendships and elicits better performance from employees. It is also a major factor in strengthening resilience. One study of Vietnam War veterans found that those with higher levels of gratitude suffered lower incidence of post-traumatic stress disorder. Remembering the many things we have to be thankful for helps us survive painful experiences, from losing a job to bereavement.⁶ (London: Sphere, 2007), 87–124.
+Since the publication of the Nun Study and the flurry of further research it inspired, we now know of the multiple effects of developing an attitude of gratitude. It improves physical health and immunity against disease. Grateful people are more likely to take regular exercise and go for regular medical check-ups. Thankfulness reduces toxic emotions such as resentment, frustration, and regret, and makes depression less likely. It helps people avoid over-reacting to negative experiences by seeking revenge. It even tends to make people sleep better. It enhances self-respect, making it less likely that you will envy others for their achievements or success. Grateful people tend to have better relationships. Saying “thank you” enhances friendships and elicits better performance from employees. It is also a major factor in strengthening resilience. One study of Vietnam War veterans found that those with higher levels of gratitude suffered lower incidence of post-traumatic stress disorder. Remembering the many things we have to be thankful for helps us survive painful experiences, from losing a job to bereavement.⁶
 
 footnotes:
-⁶ Much of the material in this paragraph is to be found in articles published in Greater Good: The Science of a Meaningful Life @ http://greatergood.berkeley.edu. See also Sonja Lyubomirsky, The How of Happiness
+⁶ Much of the material in this paragraph is to be found in articles published in Greater Good: The Science of a Meaningful Life @ http://greatergood.berkeley.edu. See also Sonja Lyubomirsky, The How of Happiness (London: Sphere, 2007), 87–124.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Tzav; Giving Thanks 12
@@ -6779,10 +6779,10 @@ footnotes:
 ⁷ אליהו רבה, אורח חיים קכז, א.
 
 
-Gratitude also lies behind a fascinating feature of the *Amida*. When the leader of prayer repeats the *Amida* aloud, we are silent other than for the responses of *Kedusha*, and saying Amen after each blessing, with one exception. When the leader says the words *Modim anaḥnu lakh*, “We give thanks to You,” the congregation says a parallel passage known as *Modim DeRabbanan*. For every other blessing of the *Amida*, it is sufficient to assent to the words of the leader by saying Amen. The one exception is *Modim*, “We give thanks.” Rabbi Elijah Spira (1660–1712), in his work *Eliyahu Rabba*,⁷, *Oraḥ Ḥayim* 127:1. explains that when it comes to saying thank you, we cannot delegate this to someone else to do it on our behalf. Thanks has to come directly from us.
+Gratitude also lies behind a fascinating feature of the *Amida*. When the leader of prayer repeats the *Amida* aloud, we are silent other than for the responses of *Kedusha*, and saying Amen after each blessing, with one exception. When the leader says the words *Modim anaḥnu lakh*, “We give thanks to You,” the congregation says a parallel passage known as *Modim DeRabbanan*. For every other blessing of the *Amida*, it is sufficient to assent to the words of the leader by saying Amen. The one exception is *Modim*, “We give thanks.” Rabbi Elijah Spira (1660–1712), in his work *Eliyahu Rabba*,⁷ explains that when it comes to saying thank you, we cannot delegate this to someone else to do it on our behalf. Thanks has to come directly from us.
 
 footnotes:
-⁷ Eliyahu Rabba
+⁷ Eliyahu Rabba, Oraḥ Ḥayim 127:1.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Tzav; Giving Thanks 14
@@ -6801,16 +6801,16 @@ Hence the transformative idea: Giving thanks is beneficial to the body and the s
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Tzav%3B%20Giving%20Thanks/r/15](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Tzav%3B%20Giving%20Thanks/r/15)
 
 
-הדבר אינו קל ואינו טבעי. נטייתנו התורשתית היא להתמקד יותר ברע ופחות בטוב.⁸, 5, 4 (2001), pp. 323–370. מטעמים ביולוגיים ברורים, יש לנו רגישות־יתר לאיומים וסכנות פוטנציאליים. אם רצוננו להיות מודעים לטוּב הרב שעלינו להכיר תודה עליו, עלינו למקד אליו קשב מיוחד. כדי לעוררנו לכך קיבלנו מצוות רבות הגורמות לנו, באופן זה או אחר, להכיר תודה: התפילה, ברכות הנהנין, השבת, ועוד ועוד.
+הדבר אינו קל ואינו טבעי. נטייתנו התורשתית היא להתמקד יותר ברע ופחות בטוב.⁸ מטעמים ביולוגיים ברורים, יש לנו רגישות־יתר לאיומים וסכנות פוטנציאליים. אם רצוננו להיות מודעים לטוּב הרב שעלינו להכיר תודה עליו, עלינו למקד אליו קשב מיוחד. כדי לעוררנו לכך קיבלנו מצוות רבות הגורמות לנו, באופן זה או אחר, להכיר תודה: התפילה, ברכות הנהנין, השבת, ועוד ועוד.
 
 footnotes:
-⁸ המחקר הקלאסי בנושא זה הוא של רוי באומייסטר ועמיתיו: Roy Baumeister et al., ״Bad is Stronger than Good״, Review of General Psychology
+⁸ המחקר הקלאסי בנושא זה הוא של רוי באומייסטר ועמיתיו: Roy Baumeister et al., ״Bad is Stronger than Good״, Review of General Psychology, 5, 4 (2001), pp. 323–370.
 
 
-This is neither easy nor natural. We are genetically predisposed to paying more attention to the bad than the good.⁸, vol. 5, no. 4, (2001): 323–70. For sound biological reasons, we are hyper-alert to potential threats and dangers. It takes focused attention to become aware of how much we have to be grateful for. That, in different ways, is the logic of prayer, of making blessings, of Shabbat, and many other elements of Jewish life.
+This is neither easy nor natural. We are genetically predisposed to paying more attention to the bad than the good.⁸ For sound biological reasons, we are hyper-alert to potential threats and dangers. It takes focused attention to become aware of how much we have to be grateful for. That, in different ways, is the logic of prayer, of making blessings, of Shabbat, and many other elements of Jewish life.
 
 footnotes:
-⁸ The classic study of this is Roy Baumeister et al., “Bad is stronger than good,” Review of General Psychology
+⁸ The classic study of this is Roy Baumeister et al., “Bad is stronger than good,” Review of General Psychology, vol. 5, no. 4, (2001): 323–70.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Tzav; Giving Thanks 16
@@ -6902,16 +6902,16 @@ The Sages were puzzled by the instruction, “Come near.” This seems to imply 
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Shemini%3B%20When%20Weakness%20Becomes%20Strength/r/6](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Shemini%3B%20When%20Weakness%20Becomes%20Strength/r/6)
 
 
-יש לתסמונת הזאת שֵם. טבעו אותו ב־1978 שתי פסיכולוגיות קליניות, פאולין קְלאנס וסוזן איימס. הן קראו לה ״תסמונת המתחזה״.¹, 15, 3 (1978), pp. 241–247. הלוקים בתסמונת זו מרגישים שאינם ראויים להצלחה שלהם. הם מייחסים אותה לא למאמץ וליכולת שלהם, אלא למזל, לתזמון, או לכך שגרמו לאחרים לחשוב עליהם טובות שאין להן אחיזה במציאות. התסמונת נפוצה עד להפתיע, בייחוד בקרב בעלי הישגים גבוהים. מחקר הראה שכ־40 אחוזים מהאנשים המצליחים אינם מאמינים שהם ראויים להצלחה הזו, ו־70 אחוזים מהם הרגישו כך בהזדמנות זו או אחרת.
+יש לתסמונת הזאת שֵם. טבעו אותו ב־1978 שתי פסיכולוגיות קליניות, פאולין קְלאנס וסוזן איימס. הן קראו לה ״תסמונת המתחזה״.¹ הלוקים בתסמונת זו מרגישים שאינם ראויים להצלחה שלהם. הם מייחסים אותה לא למאמץ וליכולת שלהם, אלא למזל, לתזמון, או לכך שגרמו לאחרים לחשוב עליהם טובות שאין להן אחיזה במציאות. התסמונת נפוצה עד להפתיע, בייחוד בקרב בעלי הישגים גבוהים. מחקר הראה שכ־40 אחוזים מהאנשים המצליחים אינם מאמינים שהם ראויים להצלחה הזו, ו־70 אחוזים מהם הרגישו כך בהזדמנות זו או אחרת.
 
 footnotes:
-¹ Pauline Rose Clance and Suzanne Ament Imes, ״The Imposter Phenomenon in High Achieving Women: Dynamics and Therapeutic Intervention״, Psychotherapy: Theory, Research & Practice
+¹ Pauline Rose Clance and Suzanne Ament Imes, ״The Imposter Phenomenon in High Achieving Women: Dynamics and Therapeutic Intervention״, Psychotherapy: Theory, Research & Practice, 15, 3 (1978), pp. 241–247.
 
 
-There is a name for this syndrome, coined in 1978 by two clinical psychologists, Pauline Clance and Suzanne Imes. They called it the impostor syndrome.¹ 15, no. 3 (1978): 241–47. People who suffer from it feel that they do not deserve the success they have achieved. They attribute it not to their effort and ability but to luck, or timing, or to the fact that they have deceived others into thinking that they are better than they actually are. It turns out to be surprisingly widespread, and particularly so among high achievers. Research has shown that around 40 per cent of successful people do not believe they deserve their success, and that as many as 70 per cent have felt this way at some time or other.
+There is a name for this syndrome, coined in 1978 by two clinical psychologists, Pauline Clance and Suzanne Imes. They called it the impostor syndrome.¹ People who suffer from it feel that they do not deserve the success they have achieved. They attribute it not to their effort and ability but to luck, or timing, or to the fact that they have deceived others into thinking that they are better than they actually are. It turns out to be surprisingly widespread, and particularly so among high achievers. Research has shown that around 40 per cent of successful people do not believe they deserve their success, and that as many as 70 per cent have felt this way at some time or other.
 
 footnotes:
-¹ Pauline Clance and Suzanne Ament Imes, “The Imposter Phenomenon in High Achieving Women: Dynamics and Therapeutic Intervention,” Psychotherapy: Theory, Research and Practice
+¹ Pauline Clance and Suzanne Ament Imes, “The Imposter Phenomenon in High Achieving Women: Dynamics and Therapeutic Intervention,” Psychotherapy: Theory, Research and Practice 15, no. 3 (1978): 241–47.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Shemini; When Weakness Becomes Strength 7
@@ -7060,10 +7060,10 @@ The point here is not a simple “I’m OK, you’re OK” acceptance of weaknes
 המפתח, על פי רש״י לפרשתנו, הוא התפקיד שמשה מילא בפרשת דרכים זו בחיי אהרן. **הוא האמין באהרן גם כשאהרן לא האמין בעצמו**. זה אותו תפקיד עצמו שהקב״ה מילא, יותר מפעם אחת, בחייו של משה. וזהו גם התפקיד שהקב״ה ממלא בחיי כולנו, כל מי מאיתנו שלבבו פתוח אליו באמת. כבר כתבתי בהזדמנויות רבות שהמסתורין שבלב היהדות איננו אמונתנו באלוהים, כי אם אמונתו של אלוהים בָּנוּ.
 
 
-The key, according to Rashi in this *parasha*, is the role Moses played at this critical juncture in Aaron’s life. He had faith in Aaron even when Aaron lacked faith in himself. That is the role God Himself played, more than once, in Moses’ life. And that is the role God plays in all our lives if we are truly open to Him. I have often said that the mystery at the heart of Judaism is not our faith in God. It is God’s faith in us.³.
+The key, according to Rashi in this *parasha*, is the role Moses played at this critical juncture in Aaron’s life. He had faith in Aaron even when Aaron lacked faith in himself. That is the role God Himself played, more than once, in Moses’ life. And that is the role God plays in all our lives if we are truly open to Him. I have often said that the mystery at the heart of Judaism is not our faith in God. It is God’s faith in us.³
 
 footnotes:
-³ See above on Parashat Bereshit
+³ See above on Parashat Bereshit.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Shemini; When Weakness Becomes Strength 20
@@ -7133,16 +7133,16 @@ Better by far to know you are imperfect than to believe you are perfect. God lov
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Tazria%3B%20The%20Power%20of%20Bad/r/2](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Tazria%3B%20The%20Power%20of%20Bad/r/2)
 
 
-בספרם שהופיע לאחרונה, **כוחו של הרע**, מספרים ג׳ון טיירני ורוי באומייסטר סיפור.¹Allen Lane, 2019, p. 135. צעירה ושמה אלייזה בַּיינגטון עבדה בחברת הפקת סרטים בחוף המערבי של ארצות הברית. המשרד עוצב כחלל פתוח ובו עמדות עבודה אישיות, מתוך כוונה ברורה לעודד קשרי גומלין ושיתופי פעולה; אך דומה היה שהדבר אינו קורה. אנשי המכירות שעבדו בתאים הללו לא דיברו זה עם זה. המנהלים, שקיבלו משרדים אישיים, סגרו את הדלתות. לארוחות הצוהריים היו העובדים יוצאים לבדם, או שאכלו בעמדות העבודה שלהם — אך לא השתמשו במרחב המשותף שהוקצה לשם כך. סביבת העבודה הזאת, חשבה אלייזה, אינה נעימה כלל.
+בספרם שהופיע לאחרונה, **כוחו של הרע**, מספרים ג׳ון טיירני ורוי באומייסטר סיפור.¹ צעירה ושמה אלייזה בַּיינגטון עבדה בחברת הפקת סרטים בחוף המערבי של ארצות הברית. המשרד עוצב כחלל פתוח ובו עמדות עבודה אישיות, מתוך כוונה ברורה לעודד קשרי גומלין ושיתופי פעולה; אך דומה היה שהדבר אינו קורה. אנשי המכירות שעבדו בתאים הללו לא דיברו זה עם זה. המנהלים, שקיבלו משרדים אישיים, סגרו את הדלתות. לארוחות הצוהריים היו העובדים יוצאים לבדם, או שאכלו בעמדות העבודה שלהם — אך לא השתמשו במרחב המשותף שהוקצה לשם כך. סביבת העבודה הזאת, חשבה אלייזה, אינה נעימה כלל.
 
 footnotes:
-¹ John Tierney and Roy Baumeister, The Power of Bad,
+¹ John Tierney and Roy Baumeister, The Power of Bad, Allen Lane, 2019, p. 135.
 
 
-In their recent book *The Power of Bad*,¹ (Allen Lane, 2019), 135. John Tierney and Roy Baumeister tell the following story. A young woman, Eliza Byington, took a job at a video production company on the West Coast of America. The office was open-plan, with individual cubicles, clearly designed to encourage interaction and collaboration, but it did not seem to work. The sales representatives who worked in the cubicles did not talk to one another. The managers, who had their own individual offices, kept their doors shut. People either went out to lunch alone or ate at their desks rather than using the communal recreation space. It was, she thought, a most unpleasant work environment.
+In their recent book *The Power of Bad*,¹ John Tierney and Roy Baumeister tell the following story. A young woman, Eliza Byington, took a job at a video production company on the West Coast of America. The office was open-plan, with individual cubicles, clearly designed to encourage interaction and collaboration, but it did not seem to work. The sales representatives who worked in the cubicles did not talk to one another. The managers, who had their own individual offices, kept their doors shut. People either went out to lunch alone or ate at their desks rather than using the communal recreation space. It was, she thought, a most unpleasant work environment.
 
 footnotes:
-¹ John Tierney and Roy Baumeister, The Power of Bad
+¹ John Tierney and Roy Baumeister, The Power of Bad (Allen Lane, 2019), 135.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Tazria; The Power of Bad 3
@@ -7414,10 +7414,10 @@ That is all they have to do. It takes at most a minute or two. But it has to be 
 כתבתי כבר על לנה רסטין המנוחה, מן המרשימים באנשים שפגשתי בימי חיי. היא הייתה קלינאית תקשורת שהתמחתה בעזרה לילדים מגמגמים. היא הקימה את מרכז מייקל פיילין לגמגום בלונדון, והייתה לה גישה ייחודית לטיפול. רוב קלינאי התקשורת מתמקדים בטכניקות של דיבור ונשימה, ובמטופל עצמו. לנה האמינה שאת המגמגמים הצעירים שהיא טיפלה בהם — בני חמש שנים בממוצע — יש להבין בתוך ההקשר המשפחתי שלהם. היא התמקדה במערכות יחסים ועבדה עם ההורים, לא רק עם הילדים.
 
 
-I have written elsewhere¹ (Jerusalem: Maggid Books, 2015), 148. about the late Lena Rustin: one of the most remarkable people I have ever met. She was a speech therapist specialising in helping stammering children. She founded the Michael Palin Centre for Stammering in London, and she had a unique approach to her work. Most speech therapists focus on speaking and breathing techniques, and on the individual child (those she worked with were on average around five years old). Lena did more. She focused on relationships, and worked with parents, not just children.
+I have written elsewhere¹ about the late Lena Rustin: one of the most remarkable people I have ever met. She was a speech therapist specialising in helping stammering children. She founded the Michael Palin Centre for Stammering in London, and she had a unique approach to her work. Most speech therapists focus on speaking and breathing techniques, and on the individual child (those she worked with were on average around five years old). Lena did more. She focused on relationships, and worked with parents, not just children.
 
 footnotes:
-¹ Lessons in Leadership
+¹ Lessons in Leadership (Jerusalem: Maggid Books, 2015), 148.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Metzora; The Power of Praise 6
@@ -7498,10 +7498,10 @@ footnotes:
 ² ערכין טז ע״ב.
 
 
-The Sages spoke more dramatically about *lashon hara* than any other offence. They said that it is as bad as committing all three cardinal sins: idolatry, incest, and murder. They said that it kills three people: the one who says it, the one he says it about, and the one who listens to it.² 7:3. And in connection with *Parashot Tazria-Metzora*, they said that the punishment fitted the sin. One who speaks *lashon hara* creates dissension within the camp. Therefore his punishment as a *metzora* (a person stricken with *tzaraat*) was to be temporarily banished from the camp.³
+The Sages spoke more dramatically about *lashon hara* than any other offence. They said that it is as bad as committing all three cardinal sins: idolatry, incest, and murder. They said that it kills three people: the one who says it, the one he says it about, and the one who listens to it.² And in connection with *Parashot Tazria-Metzora*, they said that the punishment fitted the sin. One who speaks *lashon hara* creates dissension within the camp. Therefore his punishment as a *metzora* (a person stricken with *tzaraat*) was to be temporarily banished from the camp.³
 
 footnotes:
-² Maimonides, Mishneh Torah, Hilkhot Deot
+² Maimonides, Mishneh Torah, Hilkhot Deot 7:3.
 ³ Arakhin 16b.
 
 
@@ -7513,10 +7513,10 @@ footnotes:
 אל תלכו רכיל, תובעת מאיתנו התורה (ויקרא יט, טז). אל תכפישו. אל תדברו רעות על אנשים. ליהדות יש אתיקת דיבור נוקשה ומפורטת משום שלתפיסתה ״מָוֶת וְחַיִּים בְּיַד לָשׁוֹן״ (משלי יח, כא). האוזן מרכזית ביהדות מהעין; המילים חשובות בה מן המראות. אלוהים ברא את העולם הטבעי במילים, ואנחנו בוראים את העולם החברתי במילים — או הורסים אותו במילים. מילים יכולות לגרום פצעים רגשיים המכאיבים כמו פצעים גופניים ואולי אף יותר מכך.
 
 
-So far, so clear. Don’t gossip (Lev. 19:16). Don’t slander. Don’t speak badly about people. Judaism has a rigorous and detailed ethics of speech because it believes that “life and death are in the power of the tongue” (Prov. 18:21). Judaism is a religion of the ear more than the eye;⁴. of words rather than images. God created the natural world with words and we create or damage the social world with words. We do not say, “Sticks and stones may break my bones but words will never harm me.” To the contrary, words can cause emotional injuries that are as painful as physical ones, perhaps more so.
+So far, so clear. Don’t gossip (Lev. 19:16). Don’t slander. Don’t speak badly about people. Judaism has a rigorous and detailed ethics of speech because it believes that “life and death are in the power of the tongue” (Prov. 18:21). Judaism is a religion of the ear more than the eye;⁴ of words rather than images. God created the natural world with words and we create or damage the social world with words. We do not say, “Sticks and stones may break my bones but words will never harm me.” To the contrary, words can cause emotional injuries that are as painful as physical ones, perhaps more so.
 
 footnotes:
-⁴ See below on Parashat Ekev
+⁴ See below on Parashat Ekev.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Metzora; The Power of Praise 14
@@ -7524,16 +7524,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Metzora%3B%20The%20Power%20of%20Praise/r/14](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Metzora%3B%20The%20Power%20of%20Praise/r/14)
 
 
-חוק השבח של לנה רסטין הוא אפוא ההפך מלשון הרע. זהו לשון הטוב. דיבור חיובי ומעודד. לדעת הרמב״ם, הדיבור בשבחם של אנשים הוא חלק ממצוות ״ואהבת לרעך כמוך״.³Jerusalem: Maggid, 2015, pp. 223–227.
+חוק השבח של לנה רסטין הוא אפוא ההפך מלשון הרע. זהו לשון הטוב. דיבור חיובי ומעודד. לדעת הרמב״ם, הדיבור בשבחם של אנשים הוא חלק ממצוות ״ואהבת לרעך כמוך״.³
 
 footnotes:
-³ הלכות דעות ו, ג. במקום אחר דיברתי על הסוגיה בערכין טז ע״א האומרת שאין לדבר בשבחם של אחרים אם הדבר מעורר מחלוקת, ועל דעותיהם השונות של רש״י והרמב״ם: ראו ספרי Covenant and Conversation, Leviticus: The Book of Holiness,
+³ הלכות דעות ו, ג. במקום אחר דיברתי על הסוגיה בערכין טז ע״א האומרת שאין לדבר בשבחם של אחרים אם הדבר מעורר מחלוקת, ועל דעותיהם השונות של רש״י והרמב״ם: ראו ספרי Covenant and Conversation, Leviticus: The Book of Holiness, Jerusalem: Maggid, 2015, pp. 223–227.
 
 
-So Lena Rustin’s rule of praise is the opposite of *lashon hara*. It is *lashon hatov*: good, positive, encouraging speech. According to Maimonides, to speak in praise of people is part of the command to “love your neighbour as yourself.”⁵ 6:3. Elsewhere I have dealt with the problem of the passage in Arakhin 16a that says that one should not speak in praise of others in case this leads others to disagree. For the different views of Rashi and Maimonides on this, see *Covenant and Conversation: Leviticus – The Book of Holiness* (Jerusalem: Maggid Books, 2015), 223–27. That is straightforward.
+So Lena Rustin’s rule of praise is the opposite of *lashon hara*. It is *lashon hatov*: good, positive, encouraging speech. According to Maimonides, to speak in praise of people is part of the command to “love your neighbour as yourself.”⁵ That is straightforward.
 
 footnotes:
-⁵ Maimonides, Mishneh Torah, Hilkhot Deot
+⁵ Maimonides, Mishneh Torah, Hilkhot Deot 6:3. Elsewhere I have dealt with the problem of the passage in Arakhin 16a that says that one should not speak in praise of others in case this leads others to disagree. For the different views of Rashi and Maimonides on this, see Covenant and Conversation: Leviticus – The Book of Holiness (Jerusalem: Maggid Books, 2015), 223–27.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Metzora; The Power of Praise 15
@@ -7541,16 +7541,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Metzora%3B%20The%20Power%20of%20Praise/r/15](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Metzora%3B%20The%20Power%20of%20Praise/r/15)
 
 
-אבל לשיטתה של לנה יש גם קשר עמוק יותר לעניין לשון הרע. מדוע קשה כל כך לרפא אנשים מההרגל לדבר לשון הרע, ולרכל באופן כללי? הסוציולוג היהודי־אמריקני שמואל היילמן כתב ספר מאלף, **חיי בית כנסת**, על קהילה אורתודוקסית מודרנית שהוא היה חבר בה במשך כמה שנים.⁴Chicago: University of Chicago Press, 1976, pp. 151–192. פרק ארוך בו מוקדש לרכילות בבית הכנסת. פעילות זו, הוא אומר, היא מן הדברים העושים אדם לחלק מהקהילה. הנמנע מרכילות נתפס כזר.
+אבל לשיטתה של לנה יש גם קשר עמוק יותר לעניין לשון הרע. מדוע קשה כל כך לרפא אנשים מההרגל לדבר לשון הרע, ולרכל באופן כללי? הסוציולוג היהודי־אמריקני שמואל היילמן כתב ספר מאלף, **חיי בית כנסת**, על קהילה אורתודוקסית מודרנית שהוא היה חבר בה במשך כמה שנים.⁴ פרק ארוך בו מוקדש לרכילות בבית הכנסת. פעילות זו, הוא אומר, היא מן הדברים העושים אדם לחלק מהקהילה. הנמנע מרכילות נתפס כזר.
 
 footnotes:
-⁴ Samuel Heilman, Synagogue Life: A Study in Symbolic Interaction,
+⁴ Samuel Heilman, Synagogue Life: A Study in Symbolic Interaction, Chicago: University of Chicago Press, 1976, pp. 151–192.
 
 
-But at a deeper level, there is a reason why it is hard to cure people of *lashon hara*, and harder still to cure them of gossip in general. The American sociologist Samuel Heilman wrote an incisive book, *Synagogue Life*, about a Modern Orthodox congregation of which, for some years, he was a member.⁶ (Chicago: University of Chicago Press, 1976), 151–92. He devotes an entire lengthy chapter to synagogue gossip. Giving and receiving gossip, he says, is more or less constitutive of being part of the community. Not gossiping defines you as an outsider.
+But at a deeper level, there is a reason why it is hard to cure people of *lashon hara*, and harder still to cure them of gossip in general. The American sociologist Samuel Heilman wrote an incisive book, *Synagogue Life*, about a Modern Orthodox congregation of which, for some years, he was a member.⁶ He devotes an entire lengthy chapter to synagogue gossip. Giving and receiving gossip, he says, is more or less constitutive of being part of the community. Not gossiping defines you as an outsider.
 
 footnotes:
-⁶ Samuel Heilman, Synagogue Life: A Study in Symbolic Interaction
+⁶ Samuel Heilman, Synagogue Life: A Study in Symbolic Interaction (Chicago: University of Chicago Press, 1976), 151–92.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Metzora; The Power of Praise 16
@@ -7580,16 +7580,16 @@ Now, not only Heilman but probably every adult member of the community knew full
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Metzora%3B%20The%20Power%20of%20Praise/r/18](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Metzora%3B%20The%20Power%20of%20Praise/r/18)
 
 
-**חיי בית כנסת** יצא לאור עשרים שנה לפני ספרו המפורסם של האנתרופולוג הבריטי רובין דאנבּר **גרומינג, רכילות והתפתחות הלשון**.⁵, London: Faber, 1997. דאנבר טען כי קבוצות בטבע שומרות על ליכודן באמצעות הקדשת זמן רב לבניית מערכות יחסים ושותפויות. קופי־אדם עושים זאת באמצעות ״גרוּמינג״, פעילויות הדדיות של ליטוף, סירוק, פליית כינים וניקוי העור. אלא שפעילות זאת תובעת זמן רב ומגבילה את גודלה האפשרי של הקבוצה.
+**חיי בית כנסת** יצא לאור עשרים שנה לפני ספרו המפורסם של האנתרופולוג הבריטי רובין דאנבּר **גרומינג, רכילות והתפתחות הלשון**.⁵ דאנבר טען כי קבוצות בטבע שומרות על ליכודן באמצעות הקדשת זמן רב לבניית מערכות יחסים ושותפויות. קופי־אדם עושים זאת באמצעות ״גרוּמינג״, פעילויות הדדיות של ליטוף, סירוק, פליית כינים וניקוי העור. אלא שפעילות זאת תובעת זמן רב ומגבילה את גודלה האפשרי של הקבוצה.
 
 footnotes:
-⁵ Robin Dunbar, Grooming, Gossip and the Evolution of Language
+⁵ Robin Dunbar, Grooming, Gossip and the Evolution of Language, London: Faber, 1997.
 
 
-*Synagogue Life* was published twenty years before Oxford anthropologist Robin Dunbar’s famous book, *Grooming, Gossip and the Evolution of Language*.⁷ (London: Faber, 1997). Dunbar’s argument is that, in nature, groups are held together by devoting a considerable amount of time to building relationships and alliances. Non-human primates do this by “grooming,” stroking, and cleaning one another’s skin (hence the expression, “If you scratch my back, I’ll scratch yours”). But this is very time-consuming and puts a limit on the size of the group.
+*Synagogue Life* was published twenty years before Oxford anthropologist Robin Dunbar’s famous book, *Grooming, Gossip and the Evolution of Language*.⁷ Dunbar’s argument is that, in nature, groups are held together by devoting a considerable amount of time to building relationships and alliances. Non-human primates do this by “grooming,” stroking, and cleaning one another’s skin (hence the expression, “If you scratch my back, I’ll scratch yours”). But this is very time-consuming and puts a limit on the size of the group.
 
 footnotes:
-⁷ Robin Dunbar, Grooming, Gossip and the Evolution of Language
+⁷ Robin Dunbar, Grooming, Gossip and the Evolution of Language (London: Faber, 1997).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Metzora; The Power of Praise 19
@@ -7981,10 +7981,10 @@ footnotes:
 ¹ יש שפירשו כאן ״גר״ כ״גר צדק״, כמובנה הרווח כיום של המילה ״גר״; אך מקובל יותר הפירוש שהמדובר בגר־תושב שלא הצטרף לעם ישראל. כי אכן, לוז המצווה הזו הוא הדרישה להתעלות מעל הבדלים אתניים ודתיים.
 
 
-The opening chapter of *Parashat Kedoshim* contains two of the most powerful of all commands: to love your neighbour and to love the stranger. “Love your neighbour as yourself: I am the Lord” goes the first. “When a stranger comes to live in your land, do not mistreat him” goes the second, and continues, “Treat the stranger the way you treat your native-born. Love him as yourself, for you were strangers in Egypt. I am the Lord your God (Lev. 19:33–34).¹, a convert to Judaism. That, however, is to miss the point of the command, which is: do not allow ethnic differences (that is, between a born Jew and a convert) to influence your emotions. Judaism must be race- and colour-blind.
+The opening chapter of *Parashat Kedoshim* contains two of the most powerful of all commands: to love your neighbour and to love the stranger. “Love your neighbour as yourself: I am the Lord” goes the first. “When a stranger comes to live in your land, do not mistreat him” goes the second, and continues, “Treat the stranger the way you treat your native-born. Love him as yourself, for you were strangers in Egypt. I am the Lord your God (Lev. 19:33–34).¹
 
 footnotes:
-¹ Note that some read these two verses as referring specifically to a ger tzedek
+¹ Note that some read these two verses as referring specifically to a ger tzedek, a convert to Judaism. That, however, is to miss the point of the command, which is: do not allow ethnic differences (that is, between a born Jew and a convert) to influence your emotions. Judaism must be race- and colour-blind.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Kedoshim; Love Is Not Enough 3
@@ -8092,10 +8092,10 @@ footnotes:
 ³ ג׳ורדן ב׳ פיטרסון, 12 כללים לחיים, מאנגלית: דלית לאוב־סוטר, תל אביב: סלע מאיר, 2018.
 
 
-Jordan Peterson, the Canadian psychologist, has recently become one of the most prominent public intellectuals of our time. His book *12 Rules for Life* has been a massive best-seller in Britain and America.³ (London: Allen Lane, 2018). He has had the courage to be a contrarian, challenging the fashionable fallacies of the contemporary West. Particularly striking in the book is Rule 5: “Do not let your children do anything that makes you dislike them.”
+Jordan Peterson, the Canadian psychologist, has recently become one of the most prominent public intellectuals of our time. His book *12 Rules for Life* has been a massive best-seller in Britain and America.³ He has had the courage to be a contrarian, challenging the fashionable fallacies of the contemporary West. Particularly striking in the book is Rule 5: “Do not let your children do anything that makes you dislike them.”
 
 footnotes:
-³ Jordan Peterson, 12 Rules for Life: An Antidote to Chaos
+³ Jordan Peterson, 12 Rules for Life: An Antidote to Chaos (London: Allen Lane, 2018).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Kedoshim; Love Is Not Enough 12
@@ -8232,16 +8232,16 @@ Hence the life-changing idea that we have forgotten for far too long: Love is no
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Emor%3B%20In%20the%20Diary/r/2](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Emor%3B%20In%20the%20Diary/r/2)
 
 
-ניהול זמן הוא יותר מניהול, ולא רק של זמן. ניהול זמן הוא דרך חיים. חיינו הם הגדולה במתנות שה׳ נתן לנו. ואת המתנה הזו הוא מודד לכולנו באותה מידה. גם לעשירים שבעשירים יש רק עשרים וארבע שעות ביממה, שבע יממות בשבוע, וקצבת שנות חיים שאומנם אינה קבועה, אך ארוכה ככל שתהיה היא תמיד קצרה מדי. נהיה מי שנהיה, נעשה מה שנעשה, יהיו כישורינו אשר יהיו — הדבר החשוב ביותר בחיינו, הדבר שכל יתר הדברים תלויים בו, הוא האופן שאנו מבלים בו את זמננו.¹New York: Riverhead Books, 2018.
+ניהול זמן הוא יותר מניהול, ולא רק של זמן. ניהול זמן הוא דרך חיים. חיינו הם הגדולה במתנות שה׳ נתן לנו. ואת המתנה הזו הוא מודד לכולנו באותה מידה. גם לעשירים שבעשירים יש רק עשרים וארבע שעות ביממה, שבע יממות בשבוע, וקצבת שנות חיים שאומנם אינה קבועה, אך ארוכה ככל שתהיה היא תמיד קצרה מדי. נהיה מי שנהיה, נעשה מה שנעשה, יהיו כישורינו אשר יהיו — הדבר החשוב ביותר בחיינו, הדבר שכל יתר הדברים תלויים בו, הוא האופן שאנו מבלים בו את זמננו.¹
 
 footnotes:
-¹ על האופן שבו הזמן מושל בהתנהגותנו אפשר לקרוא בספר מצוין שהופיע לאחרונה: Daniel Pink, When: The Scientific Secrets of Perfect Timing,
+¹ על האופן שבו הזמן מושל בהתנהגותנו אפשר לקרוא בספר מצוין שהופיע לאחרונה: Daniel Pink, When: The Scientific Secrets of Perfect Timing, New York: Riverhead Books, 2018.
 
 
-Time management is more than management and larger than time. It is about life itself. God gives us one thing above all: life itself. And He gives it to us all on equal terms. However rich we are, there are still only twenty-four hours in a day, seven days in a week, and a span of years that, however long, is still all too short. Whoever we are, whatever we do, whatever gifts we have, the single most important fact about our life, on which all else depends, is how we spend our time.¹ (Edinburgh: Canongate Books Ltd, 2018).
+Time management is more than management and larger than time. It is about life itself. God gives us one thing above all: life itself. And He gives it to us all on equal terms. However rich we are, there are still only twenty-four hours in a day, seven days in a week, and a span of years that, however long, is still all too short. Whoever we are, whatever we do, whatever gifts we have, the single most important fact about our life, on which all else depends, is how we spend our time.¹
 
 footnotes:
-¹ For an excellent recent book about the way our behaviour is governed by time, see Daniel Pink, When: The Scientific Secrets of Perfect Timing
+¹ For an excellent recent book about the way our behaviour is governed by time, see Daniel Pink, When: The Scientific Secrets of Perfect Timing (Edinburgh: Canongate Books Ltd, 2018).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Emor; In the Diary 3
@@ -8266,16 +8266,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Emor%3B%20In%20the%20Diary/r/4](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Emor%3B%20In%20the%20Diary/r/4)
 
 
-הלקח המעשי מכך נשמע פשוט, אבל אין הוא כזה. **אל תסמכו רק על רשימת מטלות; השתמשו ביומן**. האנשים המצליחים בעולם רושמים את המשימות החשובות שלהם ביומנם, בתאריך מוגדר.³, 2017. הם יודעים שמה שאינו כלול ביומן, ספק רב אם יקרה. רשימות של מטלות הן דבר שימושי אך בלתי מספיק. הן מזכירות לנו מה עלינו לעשות, אבל אינן אומרות מתי. הן אינן מבחינות בין מה שחשוב לבין מה שהוא רק דחוף. הן מעמיסות על התודעה פרטים משניים ומפריעות לנו להתמקד בדברים החשובים לטווח הארוך. רק יומן, הקובע למשימותינו עיתים וזמנים, קושר את הַמָּה עם הַמָּתַי. דבר זה נכון לאדם היחיד — וגם לקהילות ולתרבויות שלמות.
+הלקח המעשי מכך נשמע פשוט, אבל אין הוא כזה. **אל תסמכו רק על רשימת מטלות; השתמשו ביומן**. האנשים המצליחים בעולם רושמים את המשימות החשובות שלהם ביומנם, בתאריך מוגדר.³ הם יודעים שמה שאינו כלול ביומן, ספק רב אם יקרה. רשימות של מטלות הן דבר שימושי אך בלתי מספיק. הן מזכירות לנו מה עלינו לעשות, אבל אינן אומרות מתי. הן אינן מבחינות בין מה שחשוב לבין מה שהוא רק דחוף. הן מעמיסות על התודעה פרטים משניים ומפריעות לנו להתמקד בדברים החשובים לטווח הארוך. רק יומן, הקובע למשימותינו עיתים וזמנים, קושר את הַמָּה עם הַמָּתַי. דבר זה נכון לאדם היחיד — וגם לקהילות ולתרבויות שלמות.
 
 footnotes:
-³ ראו Kevin Kruse, 15 Secrets Successful People Know about Time Management
+³ ראו Kevin Kruse, 15 Secrets Successful People Know about Time Management, 2017.
 
 
-Hence the following life-changing idea, which sounds simple, but isn’t. Do not rely exclusively on to-do lists. Use a diary. The most successful people schedule their most important tasks in their diary.³ (2017). They know that if it isn’t in there, it won’t get done. To-do lists are useful, but not sufficient. They remind us of what we have to do but not when. They fail to distinguish between what is important and what is merely urgent. They clutter the mind with trivia and distract us when we ought to be focusing on the things that matter most in the long run. Only a diary connects *what* with *when*. And what applies to individuals applies to communities and cultures as a whole.
+Hence the following life-changing idea, which sounds simple, but isn’t. Do not rely exclusively on to-do lists. Use a diary. The most successful people schedule their most important tasks in their diary.³ They know that if it isn’t in there, it won’t get done. To-do lists are useful, but not sufficient. They remind us of what we have to do but not when. They fail to distinguish between what is important and what is merely urgent. They clutter the mind with trivia and distract us when we ought to be focusing on the things that matter most in the long run. Only a diary connects *what* with *when*. And what applies to individuals applies to communities and cultures as a whole.
 
 footnotes:
-³ See Kevin Kruse, 15 Secrets Successful People Know about Time Management
+³ See Kevin Kruse, 15 Secrets Successful People Know about Time Management (2017).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Emor; In the Diary 5
@@ -8377,10 +8377,10 @@ footnotes:
 ⁴ כמובן, יום הכיפורים מכפר רק על עבירות שבין אדם למקום, לא על אלו שבין אדם לחברו. כפרה על אלו טעונה קבלת סליחה מהנפגע — אך בקשת הסליחה, והתשובה גם על חטאים שבין אדם לחברו, הן חלק בלתי נפרד מיום הכיפורים. למעשה, רוב החטאים המפורטים בווידוי הארוך ״על חטא״ הם חטאים שבין אדם לחברו.
 
 
-As Alain de Botton points out in his *Religion for Atheists*, we all know that it is important to mend broken relationships. But without Yom Kippur, there are psychological pressures that can make us endlessly delay such mending.⁴, are sins between humans and other humans. If we are the offended party, we may not want to show other people our hurt. It makes us look fragile, vulnerable. And if we are the offending party, it can be hard to admit our guilt, not least because we feel so guilty. As he puts it: “We can be so sorry that we find ourselves incapable of saying sorry.” The fact that Yom Kippur exists means that there is a day in the diary on which we have to do the mending – and this is made easier by the knowledge that everyone else is doing so likewise. In his words:
+As Alain de Botton points out in his *Religion for Atheists*, we all know that it is important to mend broken relationships. But without Yom Kippur, there are psychological pressures that can make us endlessly delay such mending.⁴ If we are the offended party, we may not want to show other people our hurt. It makes us look fragile, vulnerable. And if we are the offending party, it can be hard to admit our guilt, not least because we feel so guilty. As he puts it: “We can be so sorry that we find ourselves incapable of saying sorry.” The fact that Yom Kippur exists means that there is a day in the diary on which we have to do the mending – and this is made easier by the knowledge that everyone else is doing so likewise. In his words:
 
 footnotes:
-⁴ Of course, Yom Kippur atones only for sins between us and God, not for those between us and our fellows. But it is a day when, traditionally, we seek to make amends for the latter also. Indeed most of the sins we confess in the long list, al ḥet
+⁴ Of course, Yom Kippur atones only for sins between us and God, not for those between us and our fellows. But it is a day when, traditionally, we seek to make amends for the latter also. Indeed most of the sins we confess in the long list, al ḥet, are sins between humans and other humans.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Emor; In the Diary 14
@@ -8388,16 +8388,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Emor%3B%20In%20the%20Diary/r/14](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Emor%3B%20In%20the%20Diary/r/14)
 
 
-עצם היום הזה גורם לנו לשבת כאן ולדבר על התקרית ההיא מלפני שישה חודשים, כששיקרת לי והתלהמתי כלפייך והאשמת אותי בחוסר כנות ואני גרמתי לך לבכות — תקרית שלא את ולא אני יכולים לשכוח, אבל גם איננו יכולים להזכיר; תקרית ששחקה אט אט את האמון והאהבה שרחשנו זה לזו. עצם היום הזה הוא הנותן לנו את ההזדמנות, את האחריות בעצם, להפסיק לדבר על עסקי היומיום ולפתוח שוב את התיק שהעמדנו פנים כאילו פרח מזיכרוננו. אנחנו עושים את זה לא כי מתחשק לנו; אנחנו מצייתים לכללים.⁵, London: Hamish Hamilton, 2012, pp. 55–56.
+עצם היום הזה גורם לנו לשבת כאן ולדבר על התקרית ההיא מלפני שישה חודשים, כששיקרת לי והתלהמתי כלפייך והאשמת אותי בחוסר כנות ואני גרמתי לך לבכות — תקרית שלא את ולא אני יכולים לשכוח, אבל גם איננו יכולים להזכיר; תקרית ששחקה אט אט את האמון והאהבה שרחשנו זה לזו. עצם היום הזה הוא הנותן לנו את ההזדמנות, את האחריות בעצם, להפסיק לדבר על עסקי היומיום ולפתוח שוב את התיק שהעמדנו פנים כאילו פרח מזיכרוננו. אנחנו עושים את זה לא כי מתחשק לנו; אנחנו מצייתים לכללים.⁵
 
 footnotes:
-⁵ Alain De Botton, Religion for Atheists
+⁵ Alain De Botton, Religion for Atheists, London: Hamish Hamilton, 2012, pp. 55–56.
 
 
-It is the day itself that is making us sit here and talk about the peculiar incident six months ago when you lied and I blustered and you accused me of insincerity and I made you cry, an incident that neither of us can quite forget but that we can’t quite mention either and which has been slowly corroding the trust and love we once had for one another. It is the day that has given us the opportunity, indeed the responsibility, to stop talking of our usual business and to reopen a case we pretended to have put out of our minds. We are not satisfying ourselves, we are obeying the rules.⁵ (New York: Pantheon Books, 2012), 55–56.
+It is the day itself that is making us sit here and talk about the peculiar incident six months ago when you lied and I blustered and you accused me of insincerity and I made you cry, an incident that neither of us can quite forget but that we can’t quite mention either and which has been slowly corroding the trust and love we once had for one another. It is the day that has given us the opportunity, indeed the responsibility, to stop talking of our usual business and to reopen a case we pretended to have put out of our minds. We are not satisfying ourselves, we are obeying the rules.⁵
 
 footnotes:
-⁵ Alain De Botton, Religion for Atheists
+⁵ Alain De Botton, Religion for Atheists (New York: Pantheon Books, 2012), 55–56.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Emor; In the Diary 15
@@ -8438,16 +8438,16 @@ People no longer share a moral code, which is why students in universities seek 
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Emor%3B%20In%20the%20Diary/r/18](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Emor%3B%20In%20the%20Diary/r/18)
 
 
-אשר לזכירת קוצר החיים, הוגה הדעות בן זמננו רומן קְרְזְנָרִיק מציין שהחברה המודרנית ״מכוונת להסחת הדעת מהמוות. הפרסומות יוצרות עולם שכולם בו צעירים לנצח. את הקשישים אנו מסלקים למוסדות סיעודיים, רחוק מן העין ורחוק מן הלב״. המוות, הוא כותב, נעשה ״נושא טאבו, כפי שהיה המין בתקופה הוויקטוריאנית״.⁶, London: Unbound, 2017, p. 22.
+אשר לזכירת קוצר החיים, הוגה הדעות בן זמננו רומן קְרְזְנָרִיק מציין שהחברה המודרנית ״מכוונת להסחת הדעת מהמוות. הפרסומות יוצרות עולם שכולם בו צעירים לנצח. את הקשישים אנו מסלקים למוסדות סיעודיים, רחוק מן העין ורחוק מן הלב״. המוות, הוא כותב, נעשה ״נושא טאבו, כפי שהיה המין בתקופה הוויקטוריאנית״.⁶
 
 footnotes:
-⁶ Roman Krznaric, Carpe Diem Regained
+⁶ Roman Krznaric, Carpe Diem Regained, London: Unbound, 2017, p. 22.
 
 
-As for remembering the brevity of life, Roman Krznaric reminds us that modern society is “geared to distract us from death. Advertising creates a world where everyone is forever young. We shunt the elderly away in care homes, out of sight and mind.” Death has become “a topic as taboo as sex was during the Victorian era.”⁶ (London: Unbound, 2017), 22.
+As for remembering the brevity of life, Roman Krznaric reminds us that modern society is “geared to distract us from death. Advertising creates a world where everyone is forever young. We shunt the elderly away in care homes, out of sight and mind.” Death has become “a topic as taboo as sex was during the Victorian era.”⁶
 
 footnotes:
-⁶ Roman Krznaric, Carpe Diem Regained
+⁶ Roman Krznaric, Carpe Diem Regained (London: Unbound, 2017), 22.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Emor; In the Diary 19
@@ -8466,16 +8466,16 @@ Atonement and forgiveness have been driven out of public life, to be replaced by
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Emor%3B%20In%20the%20Diary/r/20](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Emor%3B%20In%20the%20Diary/r/20)
 
 
-לפני חמישים שנה רווחה התחזית שבימינו הכול יהיה אוטומטי. שבוע העבודה יתכווץ לכדי עשרים שעות, והבעיה הגדולה ביותר שלנו תהיה מה לעשות עם כל הפנאי. אך לא כך קרה. רובם של בני זמננו מוצאים עצמם עובדים קשה יותר מבעבר, וברשותם פחות ופחות זמן לעסוק בדברים המקנים לחיים משמעות. כניסוחו של ליאון קאס בפתח ספרו החדש, אנשים ״עדיין מקווים למצוא משמעות בחייהם״, אך הם נבוכים במידה גוברת והולכת ״באשר לשאלות מָהם חיים ראויים וכיצד נצליח לזכות בהם״.⁷, New York: Encounter Books, 2018, p. 9.
+לפני חמישים שנה רווחה התחזית שבימינו הכול יהיה אוטומטי. שבוע העבודה יתכווץ לכדי עשרים שעות, והבעיה הגדולה ביותר שלנו תהיה מה לעשות עם כל הפנאי. אך לא כך קרה. רובם של בני זמננו מוצאים עצמם עובדים קשה יותר מבעבר, וברשותם פחות ופחות זמן לעסוק בדברים המקנים לחיים משמעות. כניסוחו של ליאון קאס בפתח ספרו החדש, אנשים ״עדיין מקווים למצוא משמעות בחייהם״, אך הם נבוכים במידה גוברת והולכת ״באשר לשאלות מָהם חיים ראויים וכיצד נצליח לזכות בהם״.⁷
 
 footnotes:
-⁷ Leon Kass, Leading a Worthy Life: Finding Meaning in Modern Times
+⁷ Leon Kass, Leading a Worthy Life: Finding Meaning in Modern Times, New York: Encounter Books, 2018, p. 9.
 
 
-Fifty years ago, the most widespread prediction was that by now almost everything would have been automated. The work week would be down to twenty hours, and our biggest problem would be what to do with all our leisure. Instead, most people today find themselves working harder than ever with less and less time to pursue the things that make life meaningful. As Leon Kass recently put it, people “still hope to find meaning in their lives,” but they are increasingly confused about “what a worthy life might look like, and about how they might be able to live one.”⁷ (New York: Encounter Books, 2018), 9.
+Fifty years ago, the most widespread prediction was that by now almost everything would have been automated. The work week would be down to twenty hours, and our biggest problem would be what to do with all our leisure. Instead, most people today find themselves working harder than ever with less and less time to pursue the things that make life meaningful. As Leon Kass recently put it, people “still hope to find meaning in their lives,” but they are increasingly confused about “what a worthy life might look like, and about how they might be able to live one.”⁷
 
 footnotes:
-⁷ Leon Kass, Leading a Worthy Life: Finding Meaning in Modern Times
+⁷ Leon Kass, Leading a Worthy Life: Finding Meaning in Modern Times (New York: Encounter Books, 2018), 9.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Emor; In the Diary 21
@@ -8579,16 +8579,16 @@ When the week came to an end, Maurice said to Vivienne, “I am not going to giv
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Behar%3B%20We%20Are%20What%20We%20Do%20Not%20Own/r/7](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Behar%3B%20We%20Are%20What%20We%20Do%20Not%20Own/r/7)
 
 
-אני מספר את הסיפור הזה כי הוא ממחיש ממד של פרשת בהר שאנו נוטים להחמיץ. פרק כה בספר ויקרא עוסק בבעיה שחריפותה לא קהתה גם כיום, כעבור 3,300 שנה. הוא עוסק באי־שוויון הבלתי נמנע המתקיים בכל משק חופשי. כלכלת השוק מיטיבה ליצור עושר, אך בחלוקתו היא מוצלחת הרבה פחות. יהיה קו הזינוק אשר יהיה, עד מהרה יופיעו פערים בין המצליחים יותר למצליחים פחות, והם מתרחבים ככל שעובר הזמן.¹, Harvard: Harvard University Press, 2014.
+אני מספר את הסיפור הזה כי הוא ממחיש ממד של פרשת בהר שאנו נוטים להחמיץ. פרק כה בספר ויקרא עוסק בבעיה שחריפותה לא קהתה גם כיום, כעבור 3,300 שנה. הוא עוסק באי־שוויון הבלתי נמנע המתקיים בכל משק חופשי. כלכלת השוק מיטיבה ליצור עושר, אך בחלוקתו היא מוצלחת הרבה פחות. יהיה קו הזינוק אשר יהיה, עד מהרה יופיעו פערים בין המצליחים יותר למצליחים פחות, והם מתרחבים ככל שעובר הזמן.¹
 
 footnotes:
-¹ זהו הטיעון בספרו של תומס פיקטי: Thomas Piketty, Capital in the 21st Century
+¹ זהו הטיעון בספרו של תומס פיקטי: Thomas Piketty, Capital in the 21st Century, Harvard: Harvard University Press, 2014.
 
 
-I tell this story because it illustrates a dimension of *Parashat Behar* we often miss. Leviticus 25 deals with a problem that is as acute today as it was thirty-three centuries ago. It is about the inevitable inequalities that arise in every free market economy. Market economics is good at the creation of wealth but bad at its distribution. Whatever the starting point, inequalities emerge early on between the more and less successful, and they become more pronounced over time.¹ (Harvard: Harvard University Press, 2014).
+I tell this story because it illustrates a dimension of *Parashat Behar* we often miss. Leviticus 25 deals with a problem that is as acute today as it was thirty-three centuries ago. It is about the inevitable inequalities that arise in every free market economy. Market economics is good at the creation of wealth but bad at its distribution. Whatever the starting point, inequalities emerge early on between the more and less successful, and they become more pronounced over time.¹
 
 footnotes:
-¹ This is the argument of Thomas Piketty, Capital in the 21st Century
+¹ This is the argument of Thomas Piketty, Capital in the 21st Century (Harvard: Harvard University Press, 2014).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Behar; We Are What We Do Not Own 8
@@ -8793,16 +8793,16 @@ But at a simple personal level, it contains a genuinely life-changing idea. Thin
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Behukkotai%3B%20In%20Search%20of%20the%20Why/r/2](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Behukkotai%3B%20In%20Search%20of%20the%20Why/r/2)
 
 
-המשפט המצוטט ביותר של פרידריך ניטשה, אחד המשפטים המצוטטים ביותר בספרות ובהגות המודרניות בכלל, הוא הפתגם ״מי שיש לחייו לָמָה יוכל לשאת כמעט כל איך״.¹, Princeton: Princeton University Press, 2016. לספר ישראלי בנושא זה, המציע הסתכלות אחרת על יחסו של ניטשה לאנטישמיות, ראו ירמיהו יובל, **חידה אפלה: הגל, ניטשה והיהודים**, ירושלים ותל אביב: שוקן, 1996. אם יש לחיים משמעות, אם לחיינו שלנו יש תכלית, אם ישנה משימה המחכה שנגשים אותה, כי אז משהו בתוכנו נוסך בנו כוחות לעמוד בסבל ובאבל. הקריאה שקורא לנו העתיד עוזרת לנו להתגבר על כאב ההווה ועל טראומת העבר.
+המשפט המצוטט ביותר של פרידריך ניטשה, אחד המשפטים המצוטטים ביותר בספרות ובהגות המודרניות בכלל, הוא הפתגם ״מי שיש לחייו לָמָה יוכל לשאת כמעט כל איך״.¹ אם יש לחיים משמעות, אם לחיינו שלנו יש תכלית, אם ישנה משימה המחכה שנגשים אותה, כי אז משהו בתוכנו נוסך בנו כוחות לעמוד בסבל ובאבל. הקריאה שקורא לנו העתיד עוזרת לנו להתגבר על כאב ההווה ועל טראומת העבר.
 
 footnotes:
-¹ הניסוח המקורי אחר. מדובר בפתגם מס׳ 12 מתוך הפרק ״פתגמים וחיצים״ בספרו של ניטשה שקיעת האלילים. הנה הוא בתרגומו של ישראל אלדד: ״אם יש עמך ה׳למה?׳ של החיים, אתה משלים כמעט עם כל ׳איך?׳״ (בתוך הכרך שקיעת האלילים, ירושלים ותל אביב: שוקן, 1978, עמ׳ 52). מפיצו הגדול של פתגם זה הוא למרבה האירוניה ויקטור פראנקל, ניצול מחנה אושוויץ; על האנטישמיות של ניטשה ראו Robert C. Holub, Nietzsche׳s Jewish Problem
+¹ הניסוח המקורי אחר. מדובר בפתגם מס׳ 12 מתוך הפרק ״פתגמים וחיצים״ בספרו של ניטשה שקיעת האלילים. הנה הוא בתרגומו של ישראל אלדד: ״אם יש עמך ה׳למה?׳ של החיים, אתה משלים כמעט עם כל ׳איך?׳״ (בתוך הכרך שקיעת האלילים, ירושלים ותל אביב: שוקן, 1978, עמ׳ 52). מפיצו הגדול של פתגם זה הוא למרבה האירוניה ויקטור פראנקל, ניצול מחנה אושוויץ; על האנטישמיות של ניטשה ראו Robert C. Holub, Nietzsche׳s Jewish Problem, Princeton: Princeton University Press, 2016. לספר ישראלי בנושא זה, המציע הסתכלות אחרת על יחסו של ניטשה לאנטישמיות, ראו ירמיהו יובל, חידה אפלה: הגל, ניטשה והיהודים, ירושלים ותל אביב: שוקן, 1996.
 
 
-The most often quoted of all Nietzsche’s remarks – indeed one of the most quoted sentences of all in recent times – is his statement that one who has a *why* to live for can bear almost any *how*.¹, is: “If we possess our *why* of life we can put up with almost any *how*” (Nietzsche, *Twilight of the Idols and The Antichrist*, translated by R. J. Hollingdale [London: Penguin, 2003], 33). The irony is that the person who did most to popularise this quote was Viktor Frankl, a survivor of Auschwitz. On Nietzsche’s anti-Semitism, see Robert C. Holub, *Nietzsche’s Jewish Problem* (Princeton: Princeton University Press, 2016). If life has a meaning, if our own life has a purpose, if there is a task we have yet to fulfil, then something within us gives us the strength to survive suffering and sorrow. The call of the future helps us get through the pain of the present and the trauma of the past.
+The most often quoted of all Nietzsche’s remarks – indeed one of the most quoted sentences of all in recent times – is his statement that one who has a *why* to live for can bear almost any *how*.¹ If life has a meaning, if our own life has a purpose, if there is a task we have yet to fulfil, then something within us gives us the strength to survive suffering and sorrow. The call of the future helps us get through the pain of the present and the trauma of the past.
 
 footnotes:
-¹ The actual quote, from the “Maxims and Arrows” section of Twilight of the Idols
+¹ The actual quote, from the “Maxims and Arrows” section of Twilight of the Idols, is: “If we possess our why of life we can put up with almost any how” (Nietzsche, Twilight of the Idols and The Antichrist, translated by R. J. Hollingdale [London: Penguin, 2003], 33). The irony is that the person who did most to popularise this quote was Viktor Frankl, a survivor of Auschwitz. On Nietzsche’s anti-Semitism, see Robert C. Holub, Nietzsche’s Jewish Problem (Princeton: Princeton University Press, 2016).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Behukkotai; In Search of the Why 3
@@ -8827,10 +8827,10 @@ footnotes:
 ² פרידריך ניטשה, המדע העליז, ספר שלישי, סעיף 125, בתוך ניטשה, הולדתה של הטרגדיה; המדע העליז, מגרמנית: ישראל אלדד, ירושלים ותל אביב: שוקן, 1985, עמ׳ 274.
 
 
-What did we do when we unchained the earth from its sun? Whither is it moving now? Whither are we moving now? Away from all suns? Are we not perpetually falling? Backward, sideward, forward, in all directions? Is there any up or down left? Are we not straying as through an infinite nothing? Do we not feel the breath of empty space? Has it not become colder? Is it not more and more night coming on all the time?², translated by Walter Kaufmann (New York: Vintage Books, 1974), 181.
+What did we do when we unchained the earth from its sun? Whither is it moving now? Whither are we moving now? Away from all suns? Are we not perpetually falling? Backward, sideward, forward, in all directions? Is there any up or down left? Are we not straying as through an infinite nothing? Do we not feel the breath of empty space? Has it not become colder? Is it not more and more night coming on all the time?²
 
 footnotes:
-² Friedrich Nietzsche, The Gay Science
+² Friedrich Nietzsche, The Gay Science, translated by Walter Kaufmann (New York: Vintage Books, 1974), 181.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Behukkotai; In Search of the Why 5
@@ -8860,16 +8860,16 @@ Almost precisely the opposite insight occurred, more than two hundred years earl
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Behukkotai%3B%20In%20Search%20of%20the%20Why/r/7](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Behukkotai%3B%20In%20Search%20of%20the%20Why/r/7)
 
 
-אלוהי אברהם, יצחק ויעקב הוא האל המדבר אלינו, הקורא לנו, המקשיב לנו. החללים האינסופיים אינם דוממים. בהם ומעבר להם נשמע קול הדממה הדקה של אלוהים, והוא אשר נותן משמעות להיסטוריה ולחייו של כל יחיד. כפי שכתב ההיסטוריון הבריטי ג׳ון ה׳ פְּלַאם, ״נראה כי אצל היהודים הופיע הביטוי הראשון לרעיון כי בהיסטוריה האנושית מתחולל תהליך העתיד לעצב את עתידה״. אצל היהודים, אמר, ״העבר הוא יותר מאוסף של סיפורים״. הוא ״חלק בלתי נפרד מהייעוד; טמונה בו פרשנות של העתיד שהיא ודאית יותר, מוחלטת יותר וכוללת יותר ממה שמציעה כל התנבאות מסוג אחר, מקריאה בכוכבים עד שאלת אורַקל״.³, London: Pelican, 1973, pp. 56–57. היהודים היו הראשונים שמצאו משמעות בהיסטוריה. הם גילו את ה״למה״; ועל כן יכלו לשאת כמעט כל איך. היהדות היא הביטוי הקדום ביותר והעמוק ביותר להיותו של האדם חיה המחפשת משמעות ומוצאת אותה.
+אלוהי אברהם, יצחק ויעקב הוא האל המדבר אלינו, הקורא לנו, המקשיב לנו. החללים האינסופיים אינם דוממים. בהם ומעבר להם נשמע קול הדממה הדקה של אלוהים, והוא אשר נותן משמעות להיסטוריה ולחייו של כל יחיד. כפי שכתב ההיסטוריון הבריטי ג׳ון ה׳ פְּלַאם, ״נראה כי אצל היהודים הופיע הביטוי הראשון לרעיון כי בהיסטוריה האנושית מתחולל תהליך העתיד לעצב את עתידה״. אצל היהודים, אמר, ״העבר הוא יותר מאוסף של סיפורים״. הוא ״חלק בלתי נפרד מהייעוד; טמונה בו פרשנות של העתיד שהיא ודאית יותר, מוחלטת יותר וכוללת יותר ממה שמציעה כל התנבאות מסוג אחר, מקריאה בכוכבים עד שאלת אורַקל״.³ היהודים היו הראשונים שמצאו משמעות בהיסטוריה. הם גילו את ה״למה״; ועל כן יכלו לשאת כמעט כל איך. היהדות היא הביטוי הקדום ביותר והעמוק ביותר להיותו של האדם חיה המחפשת משמעות ומוצאת אותה.
 
 footnotes:
-³ J. H. Plumb, The Death of the Past
+³ J. H. Plumb, The Death of the Past, London: Pelican, 1973, pp. 56–57.
 
 
-The God of Abraham, Isaac, and Jacob is the God who speaks, who calls, who listens. The infinite spaces are not silent. Beneath and beyond them is the still, small voice of God, and it is this that gives meaning to history and to our individual lives. As the historian J. H. Plumb wrote: “The concept that within the history of mankind itself a process was at work which would mould his future…seems to have found its first expression among the Jews.” For the Jews, said Plumb, “the past became more than a collection of tales.” It became “an intimate part of destiny, and an interpretation of the future, more certain, more absolute, more comprehensive, than any divination, either by the stars or oracles could ever be.”³ (London: Pelican, 1973), 56–57. Jews were the first to find meaning in history. They discovered the *why*. That ­is why they were able to bear almost any *how*. Judaism is the oldest, deepest expression of humanity as the meaning-seeking and -finding animal.
+The God of Abraham, Isaac, and Jacob is the God who speaks, who calls, who listens. The infinite spaces are not silent. Beneath and beyond them is the still, small voice of God, and it is this that gives meaning to history and to our individual lives. As the historian J. H. Plumb wrote: “The concept that within the history of mankind itself a process was at work which would mould his future…seems to have found its first expression among the Jews.” For the Jews, said Plumb, “the past became more than a collection of tales.” It became “an intimate part of destiny, and an interpretation of the future, more certain, more absolute, more comprehensive, than any divination, either by the stars or oracles could ever be.”³ Jews were the first to find meaning in history. They discovered the *why*. That ­is why they were able to bear almost any *how*. Judaism is the oldest, deepest expression of humanity as the meaning-seeking and -finding animal.
 
 footnotes:
-³ J. H. Plumb, The Death of the Past
+³ J. H. Plumb, The Death of the Past (London: Pelican, 1973), 56–57.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Behukkotai; In Search of the Why 8
@@ -8975,10 +8975,10 @@ footnotes:
 ⁷ פיטרסון, 12 כללים לחיים, עמ׳ 222.
 
 
-Meaning is the Way, the path of life more abundant, the place you live when you are guided by Love and speaking Truth and when nothing you want or could possibly want takes any precedence over precisely that.⁶, 201.
+Meaning is the Way, the path of life more abundant, the place you live when you are guided by Love and speaking Truth and when nothing you want or could possibly want takes any precedence over precisely that.⁶
 
 footnotes:
-⁶ Peterson, 12 Rules for Life
+⁶ Peterson, 12 Rules for Life, 201.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Behukkotai; In Search of the Why 16
@@ -9189,10 +9189,10 @@ footnotes:
 מחבר ספרי העזרה העצמית טים פֶריס שאל אותי שאלה מעניינת: ״כשאתה מרגיש מוצף או לא ממוקד, מה אתה עושה?״ אמרתי לו שזמן קצר לפני שנתמניתי לרב ראשי בבריטניה, ב־1991, הבנתי שעצם הלחץ שגורמות התרחשויות בלתי צפויות בכלל, ובחייו של איש ציבור בפרט, עלול להוריד את האדם ממסלולו. כאשר שאל מישהו את ראש ממשלת בריטניה הרולד מקמילן ממה הוא מפחד יותר מכול השיב הלה: ״אירועים, נערי היקר, אירועים״. על כן התחוור לי שעליי להגדיר את מטרותיי מראש, באופן שיבטיח שלא אשכח אותן ושלא אסטה מהן.
 
 
-Timothy Ferris, compiler of the book *Tribe of Mentors*,² (Boston: Houghton Mifflin Harcourt, 2017). asked me an interesting question: “When you feel overwhelmed or unfocused, what do you do?” I told him that just before I became chief rabbi, in 1991, I realised that the sheer pressure of unexpected happenings, especially when you are in public life, can blow anyone off course. When someone asked British Prime Minister Harold Macmillan what he most feared, he replied, “Events, dear boy, events.” So it became clear to me that I had to set out my objectives in advance, in such a way as to ensure I would never forget or be distracted from them.
+Timothy Ferris, compiler of the book *Tribe of Mentors*,² asked me an interesting question: “When you feel overwhelmed or unfocused, what do you do?” I told him that just before I became chief rabbi, in 1991, I realised that the sheer pressure of unexpected happenings, especially when you are in public life, can blow anyone off course. When someone asked British Prime Minister Harold Macmillan what he most feared, he replied, “Events, dear boy, events.” So it became clear to me that I had to set out my objectives in advance, in such a way as to ensure I would never forget or be distracted from them.
 
 footnotes:
-² Timothy Ferris, Tribe of Mentors: Short Life Advice from the Best in the World
+² Timothy Ferris, Tribe of Mentors: Short Life Advice from the Best in the World (Boston: Houghton Mifflin Harcourt, 2017).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Bemidbar; The Two Journeys 16
@@ -9313,10 +9313,10 @@ footnotes:
 ² הביטוי הקיצוני לכך הוא כמובן מצבם של היהודים במחנות ההשמדה הנאציים.
 
 
-That is the image we have of Egypt of the Pharaohs. It is how the Sages understood the builders of Babel. They said that if a brick fell from the tower they wept. If a worker fell and died, they paid no attention.¹, 24. Almost a hundred million people died in the twentieth century in Stalin’s Russia, Mao’s Communist China, and Cambodia under the Khmer Rouge. We say of such regimes that people became “just numbers.”² That is what the Torah is rejecting as a matter of supreme religious principle. At the very moment when one might be maximally tempted to see people as “just numbers” – namely, when taking a census, as here – the Israelites were commanded to “lift people’s heads,” to raise their spirits, to make them feel they counted as individuals, not numbers in a mass, ciphers in a crowd.
+That is the image we have of Egypt of the Pharaohs. It is how the Sages understood the builders of Babel. They said that if a brick fell from the tower they wept. If a worker fell and died, they paid no attention.¹ Almost a hundred million people died in the twentieth century in Stalin’s Russia, Mao’s Communist China, and Cambodia under the Khmer Rouge. We say of such regimes that people became “just numbers.”² That is what the Torah is rejecting as a matter of supreme religious principle. At the very moment when one might be maximally tempted to see people as “just numbers” – namely, when taking a census, as here – the Israelites were commanded to “lift people’s heads,” to raise their spirits, to make them feel they counted as individuals, not numbers in a mass, ciphers in a crowd.
 
 footnotes:
-¹ Pirkei DeRabbi Eliezer
+¹ Pirkei DeRabbi Eliezer, 24.
 ² As Jews were in Auschwitz.
 
 
@@ -9531,10 +9531,10 @@ Gather for Me seventy of the elders of Israel…. I will take some of the spirit
 ה׳ כמו אומר כאן למשה, ״זכור את מה שאמר לך חותנך יתרו. אל תנסה להנהיג לבד. אל תנסה לחיות לבד. אפילו אתה, הגדול בנביאים, עדיין אדם; והאדם הוא יצור חברתי. גייס אחרים. בחר עוזרים. שים קץ לבידוד. עשה לך חברים״.
 
 
-It is as if God were saying to Moses, “Remember what your father-in-law Jethro told you. Do not try to lead alone. Do not try to live alone.¹, 1965, and as a book by Maggid Books, 2018). My first published essay, “Alienation and Faith” (published in *Tradition*, 1973; reprinted in *Tradition in an Untraditional Age* [Vallentine Mitchell, 1990], 219–44), was a critique of this view. It was, I argued, one possible reading of the tradition but not the only one. I still take the view that Rabbi Soloveitchik’s account in that essay flowed from the specifics of his life and times. It remains a classic of the genre, but it is not the only way Jewish spirituality has been understood through the ages. Even you, the greatest of the prophets, are still human, and humans are social animals. Enlist others. Choose associates. End your isolation. Have friends.”
+It is as if God were saying to Moses, “Remember what your father-in-law Jethro told you. Do not try to lead alone. Do not try to live alone.¹ Even you, the greatest of the prophets, are still human, and humans are social animals. Enlist others. Choose associates. End your isolation. Have friends.”
 
 footnotes:
-¹ To be sure, Rabbi Joseph Soloveitchik wrote a famous and poignant essay, “The Lonely Man of Faith” (published in Tradition
+¹ To be sure, Rabbi Joseph Soloveitchik wrote a famous and poignant essay, “The Lonely Man of Faith” (published in Tradition, 1965, and as a book by Maggid Books, 2018). My first published essay, “Alienation and Faith” (published in Tradition, 1973; reprinted in Tradition in an Untraditional Age [Vallentine Mitchell, 1990], 219–44), was a critique of this view. It was, I argued, one possible reading of the tradition but not the only one. I still take the view that Rabbi Soloveitchik’s account in that essay flowed from the specifics of his life and times. It remains a classic of the genre, but it is not the only way Jewish spirituality has been understood through the ages.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Behaalotekha; Faith and Friendship 8
@@ -9567,10 +9567,10 @@ In 2006, in the fittingly named Hope Square outside London’s Liverpool Street 
 דרושים לנו חברים. הם מעצבים את חיינו.
 
 
-Friends matter. They shape our lives. The Sages believed that good friends tend to make us good, and bad friends bad. The example they gave was the key figures in the Korah rebellion, who were encamped near one another. They concluded, “Woe to the wicked, and woe to his neighbour.” In the opposite direction, the tribes of Judah, Issachar, and Zebulun were encamped near Moses and Aaron, and they became distinguished for their expertise in Torah. Hence, “Happy the righteous, and happy his neighbour.”² (Buber), Numbers 13; Numbers Rabba, *Koraḥ,* 18:5. Maimonides summarised the idea thus:
+Friends matter. They shape our lives. The Sages believed that good friends tend to make us good, and bad friends bad. The example they gave was the key figures in the Korah rebellion, who were encamped near one another. They concluded, “Woe to the wicked, and woe to his neighbour.” In the opposite direction, the tribes of Judah, Issachar, and Zebulun were encamped near Moses and Aaron, and they became distinguished for their expertise in Torah. Hence, “Happy the righteous, and happy his neighbour.”² Maimonides summarised the idea thus:
 
 footnotes:
-² Tanḥuma
+² Tanḥuma (Buber), Numbers 13; Numbers Rabba, Koraḥ, 18:5.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Behaalotekha; Faith and Friendship 11
@@ -9581,10 +9581,10 @@ footnotes:
 --
 
 
-It is natural to be influenced in character and conduct by your friends and associates, and to follow the fashions of your fellow citizens. Therefore one ought to ensure that your friends are virtuous and that you frequent the company of the wise so that you learn from the way they live, and that you keep a distance from bad company.³, *Hilkhot Deot*, 6:1.
+It is natural to be influenced in character and conduct by your friends and associates, and to follow the fashions of your fellow citizens. Therefore one ought to ensure that your friends are virtuous and that you frequent the company of the wise so that you learn from the way they live, and that you keep a distance from bad company.³
 
 footnotes:
-³ Mishneh Torah
+³ Mishneh Torah, Hilkhot Deot, 6:1.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Behaalotekha; Faith and Friendship 12
@@ -9617,16 +9617,16 @@ This ancient idea has been revived recently, albeit in a secular context, by two
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Behaalotekha%3B%20Faith%20and%20Friendship/r/14](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Behaalotekha%3B%20Faith%20and%20Friendship/r/14)
 
 
-הממצאים מרשימים. החברותיות משפיעה על הבריאות, וגם הבחירה בחברים הנכונים. אם חבריכם רזים, פעילים, מאושרים ובעלי הרגלים בריאים, גדלה הסבירות שגם אתם תהיו כאלה; וכן להפך. מחקר אחר, משנת 2000, הראה שסטודנט שהשותף שלו לחדר משקיע בלימודים, גבוהה הסבירות שגם הוא יתאמץ. מחקר שנערך באוניברסיטת פרינסטון ב־2006 הראה שאנשים שלאחיהם או אחותם נולד ילד, הסבירות שגם הם יולידו ילד בשנתיים הבאות גבוהה ב־15 אחוזים מזו שהייתה אלמלא כן. התנהגויות הן דבר מידבק. הן מתפשטות במארגים החברתיים. גם לחברים של החברים שלכם, ולחברים שלהם, עשויה להיות השפעה על התנהגותכם.¹, New York: Little, Brown, 2011.
+הממצאים מרשימים. החברותיות משפיעה על הבריאות, וגם הבחירה בחברים הנכונים. אם חבריכם רזים, פעילים, מאושרים ובעלי הרגלים בריאים, גדלה הסבירות שגם אתם תהיו כאלה; וכן להפך. מחקר אחר, משנת 2000, הראה שסטודנט שהשותף שלו לחדר משקיע בלימודים, גבוהה הסבירות שגם הוא יתאמץ. מחקר שנערך באוניברסיטת פרינסטון ב־2006 הראה שאנשים שלאחיהם או אחותם נולד ילד, הסבירות שגם הם יולידו ילד בשנתיים הבאות גבוהה ב־15 אחוזים מזו שהייתה אלמלא כן. התנהגויות הן דבר מידבק. הן מתפשטות במארגים החברתיים. גם לחברים של החברים שלכם, ולחברים שלהם, עשויה להיות השפעה על התנהגותכם.¹
 
 footnotes:
-¹ Nicholas Christakis and James Fowler, Connected: The Surprising Power of Our Social Networks and How They Shape Our Lives
+¹ Nicholas Christakis and James Fowler, Connected: The Surprising Power of Our Social Networks and How They Shape Our Lives, New York: Little, Brown, 2011.
 
 
-Their discoveries were impressive. Not only does having friends matter; so too does having the right ones. If your friends are active, happy, and have healthy habits, the likelihood is that you will have the same characteristics, and the same is true of the reverse. Another study, in 2000, showed that if at college, you have a roommate who works hard at his or her studies, the probability is that you will work harder. A Princeton study in 2006 showed that if one of your siblings has a child, you are 15 per cent more likely to do so within the next two years. Habits are contagious. They spread through social networks. Even your friends’ friends and their friends can still have an influence on your behaviour.⁵ (New York: Little, Brown Spark, 2011).
+Their discoveries were impressive. Not only does having friends matter; so too does having the right ones. If your friends are active, happy, and have healthy habits, the likelihood is that you will have the same characteristics, and the same is true of the reverse. Another study, in 2000, showed that if at college, you have a roommate who works hard at his or her studies, the probability is that you will work harder. A Princeton study in 2006 showed that if one of your siblings has a child, you are 15 per cent more likely to do so within the next two years. Habits are contagious. They spread through social networks. Even your friends’ friends and their friends can still have an influence on your behaviour.⁵
 
 footnotes:
-⁵ Nicholas Christakis and James Fowler, Connected: the Surprising Power of Our Social Networks and How They Shape Our Lives
+⁵ Nicholas Christakis and James Fowler, Connected: the Surprising Power of Our Social Networks and How They Shape Our Lives (New York: Little, Brown Spark, 2011).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Behaalotekha; Faith and Friendship 15
@@ -9651,10 +9651,10 @@ footnotes:
 ² פיטרסון, 12 כללים לחיים, עמ׳ 89–106.
 
 
-Peterson’s point though is that when we do have the choice, it is important to exercise it well. Sometimes we choose the wrong friends because they boost our self-image. If we have a fault and know we do, we can find reassurance in the fact that the people we associate with have the same fault. This soothes our troubled mind but at the price of making it almost impossible to escape our deficiencies. Hence his Rule 3: Make friends with people who want the best for you.⁶, 67–83.
+Peterson’s point though is that when we do have the choice, it is important to exercise it well. Sometimes we choose the wrong friends because they boost our self-image. If we have a fault and know we do, we can find reassurance in the fact that the people we associate with have the same fault. This soothes our troubled mind but at the price of making it almost impossible to escape our deficiencies. Hence his Rule 3: Make friends with people who want the best for you.⁶
 
 footnotes:
-⁶ Peterson, 12 Rules for Life
+⁶ Peterson, 12 Rules for Life, 67–83.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Behaalotekha; Faith and Friendship 17
@@ -10015,16 +10015,16 @@ The story of Korah has much to teach us about one of the most disturbing phenome
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Korah%3B%20The%20First%20Populist/r/3](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Korah%3B%20The%20First%20Populist/r/3)
 
 
-פופוליזם הוא הפוליטיקה של הכעס.¹? Philadelphia: Penguin, 2017. ראו גם את המחקר החשוב *Populism: The Phenomenon*, Bridgewater Associates, March 22, 2017. הוא מופיע היכן ששוררת אי־נחת מהמנהיגות הפוליטית; כאשר רבים מרגישים שראשי הממסד עובדים למען האינטרסים האישיים שלהם ולא של הציבור הרחב; וכאשר יש אובדן נרחב של אמון וקריסה של מושג הטוב־המשותף.
+פופוליזם הוא הפוליטיקה של הכעס.¹ הוא מופיע היכן ששוררת אי־נחת מהמנהיגות הפוליטית; כאשר רבים מרגישים שראשי הממסד עובדים למען האינטרסים האישיים שלהם ולא של הציבור הרחב; וכאשר יש אובדן נרחב של אמון וקריסה של מושג הטוב־המשותף.
 
 footnotes:
-¹ מן הספרים על הנושא שהתפרסמו לאחרונה מומלץ במיוחד ספרו הקצר של יאן־ורנר מולר ״מהו פופוליזם״: Jan–Werner Muller, What Is Populism
+¹ מן הספרים על הנושא שהתפרסמו לאחרונה מומלץ במיוחד ספרו הקצר של יאן־ורנר מולר ״מהו פופוליזם״: Jan–Werner Muller, What Is Populism? Philadelphia: Penguin, 2017. ראו גם את המחקר החשוב Populism: The Phenomenon, Bridgewater Associates, March 22, 2017.
 
 
-Populism is the politics of anger.¹ (Philadelphia: University of Pennsylvania Press, 2016). See also the important paper, *Populism: The Phenomenon*, Bridgewater Associates, March 22, 2017. It makes its appearance when there is widespread discontent with political leaders, when people feel that heads of institutions are working in their own interest rather than that of the general public, when there is a widespread loss of trust and a breakdown of the sense of the common good.
+Populism is the politics of anger.¹ It makes its appearance when there is widespread discontent with political leaders, when people feel that heads of institutions are working in their own interest rather than that of the general public, when there is a widespread loss of trust and a breakdown of the sense of the common good.
 
 footnotes:
-¹ The best recent treatment is Jan-Werner Muller’s What Is Populism?
+¹ The best recent treatment is Jan-Werner Muller’s What Is Populism? (Philadelphia: University of Pennsylvania Press, 2016). See also the important paper, Populism: The Phenomenon, Bridgewater Associates, March 22, 2017.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Korah; The First Populist 4
@@ -10054,16 +10054,16 @@ Discontent takes the form of the rejection of current political and cultural eli
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Korah%3B%20The%20First%20Populist/r/6](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Korah%3B%20The%20First%20Populist/r/6)
 
 
-בשנת 2017, התמיכה במפלגות פופוליסטיות ברחבי אירופה נעה סביב 35 אחוזים — השיעור הגבוה ביותר מאז שנות השלושים. מפלגות ימין קיצוני עלו לשלטון בפולין ובהונגריה, ויש להן נוכחות חזקה באוסטריה, בצרפת ובהולנד. בדרום אירופה, במדינות כגון ספרד ויוון, הפופוליזם נוטה להיות שמאלני דווקא. כך וגם כך, כאשר הפופוליזם עולה הרודנות מחכה מעבר לפינה.², London: Bodley Head, 2017. זכויות האדם מוזחות הצידה. הציבור נותן למנהיג החזק סמכויות חריגות: כך היה בשנות השלושים עם פרנקו, היטלר ומוסוליני. הבריות מוכנות להקריב את חירותן על מזבח האוטופיה המובטחת, ולהבליג על עוולות חמורות כלפי מי שהמנהיג בוחר כשעיר לעזאזל ותולה בו את צרות האומה.
+בשנת 2017, התמיכה במפלגות פופוליסטיות ברחבי אירופה נעה סביב 35 אחוזים — השיעור הגבוה ביותר מאז שנות השלושים. מפלגות ימין קיצוני עלו לשלטון בפולין ובהונגריה, ויש להן נוכחות חזקה באוסטריה, בצרפת ובהולנד. בדרום אירופה, במדינות כגון ספרד ויוון, הפופוליזם נוטה להיות שמאלני דווקא. כך וגם כך, כאשר הפופוליזם עולה הרודנות מחכה מעבר לפינה.² זכויות האדם מוזחות הצידה. הציבור נותן למנהיג החזק סמכויות חריגות: כך היה בשנות השלושים עם פרנקו, היטלר ומוסוליני. הבריות מוכנות להקריב את חירותן על מזבח האוטופיה המובטחת, ולהבליג על עוולות חמורות כלפי מי שהמנהיג בוחר כשעיר לעזאזל ותולה בו את צרות האומה.
 
 footnotes:
-² ראו Timothy Snyder, On Tyranny: Twenty Lessons from the Twentieth Century
+² ראו Timothy Snyder, On Tyranny: Twenty Lessons from the Twentieth Century, London: Bodley Head, 2017.
 
 
-In 2017, support for populist parties throughout Europe was running at around 35 per cent, the highest level since the late 1930s. Parties of the Far Right gained power in Poland and Hungary, and made a strong showing in Austria, France, and Holland. In Southern Europe, in countries like Spain and Greece, populism tends to be of the Left. Regardless of what form it takes, when populism is on the rise, tyranny is around the corner.² (London: Bodley Head, 2017). Human rights are dispensed with. The public grants the strong leader exceptional powers. So it was in the 1930s with Franco, Hitler, and Mussolini. People are willing to sacrifice their freedom for the promised utopia, and to tolerate great evils against whichever scapegoat the leader chooses to blame for the nation’s problems.
+In 2017, support for populist parties throughout Europe was running at around 35 per cent, the highest level since the late 1930s. Parties of the Far Right gained power in Poland and Hungary, and made a strong showing in Austria, France, and Holland. In Southern Europe, in countries like Spain and Greece, populism tends to be of the Left. Regardless of what form it takes, when populism is on the rise, tyranny is around the corner.² Human rights are dispensed with. The public grants the strong leader exceptional powers. So it was in the 1930s with Franco, Hitler, and Mussolini. People are willing to sacrifice their freedom for the promised utopia, and to tolerate great evils against whichever scapegoat the leader chooses to blame for the nation’s problems.
 
 footnotes:
-² See Timothy Snyder, On Tyranny: Twenty Lessons from the Twentieth Century
+² See Timothy Snyder, On Tyranny: Twenty Lessons from the Twentieth Century (London: Bodley Head, 2017).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Korah; The First Populist 7
@@ -10328,10 +10328,10 @@ The most famous is that a *ḥok* is a law whose logic we cannot understand. It 
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Hukkat%3B%20Kohelet,%20Tolstoy,%20and%20the%20Defeat%20of%20Death/r/7](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Hukkat%3B%20Kohelet,%20Tolstoy,%20and%20the%20Defeat%20of%20Death/r/7)
 
 
-אנחנו בני תמותה, אך אין בכך כדי לרוקן את חיינו מחשיבות (כפי שחשב למשל טולסטוי),⁴, New York: The Free Press, 1973. משום שאנחנו חלק מדבר־מה גדול מאיתנו, דמויות בסיפור שהתחיל בשחר תולדות התרבות ויימשך עד שתכלה רגל אדם מן הארץ.
+אנחנו בני תמותה, אך אין בכך כדי לרוקן את חיינו מחשיבות (כפי שחשב למשל טולסטוי),⁴ משום שאנחנו חלק מדבר־מה גדול מאיתנו, דמויות בסיפור שהתחיל בשחר תולדות התרבות ויימשך עד שתכלה רגל אדם מן הארץ.
 
 footnotes:
-⁴ ראו המשל שלו, על הנוסע המתחבא בבאר, ב״וידוי״ (בתוך לב נ׳ טולסטוי, כתבי הגות, מרוסית: דינה מרקון, ירושלים: כרמל, תשע״ו); וכן הנובלה שלו ״מותו של איוואן איליץ׳״ (תורגמה לעברית כמה פעמים, למשל — בתוך טולסטוי, איוואן איליץ׳ ואחרים, מרוסית: פטר קריקסונוב, תל אביב: הספריה החדשה, תשנ״ט). ראו גם Ernest Becker, The Denial of Death
+⁴ ראו המשל שלו, על הנוסע המתחבא בבאר, ב״וידוי״ (בתוך לב נ׳ טולסטוי, כתבי הגות, מרוסית: דינה מרקון, ירושלים: כרמל, תשע״ו); וכן הנובלה שלו ״מותו של איוואן איליץ׳״ (תורגמה לעברית כמה פעמים, למשל — בתוך טולסטוי, איוואן איליץ׳ ואחרים, מרוסית: פטר קריקסונוב, תל אביב: הספריה החדשה, תשנ״ט). ראו גם Ernest Becker, The Denial of Death, New York: The Free Press, 1973.
 
 
 The Sages recognised that whereas gentiles might understand Jewish laws based on social justice (*mishpatim*) or historical memory (*edot*), commands such as the prohibition of eating meat and milk together seemed irrational and superstitious. The *ḥukkim* were laws of which “Satan and the nations of the world made fun.”¹
@@ -10395,16 +10395,16 @@ My own view is that *ḥukkim* are commands deliberately intended to bypass the 
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Hukkat%3B%20Kohelet,%20Tolstoy,%20and%20the%20Defeat%20of%20Death/r/12](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Hukkat%3B%20Kohelet,%20Tolstoy,%20and%20the%20Defeat%20of%20Death/r/12)
 
 
-ב־1967, ממש בראשית ימיי כסטודנט, הקשבתי לסדרת ״הרצאות ריית״ בבי־בי־סי; בשנה ההיא נשא אותן אדמונד ליץ׳, פרופסור לאנתרופולוגיה בקיימברידג׳. משפטי הפתיחה היו ״בני האדם נעשו למעין אֵלים. האם לא הגיע הזמן שנבין את האלוהיות שלנו?״⁶? Oxford: Oxford University Press, 1968. זכורני שברגע ששמעתי את המילים הללו הרגשתי שמשהו השתבש בציוויליזציה המערבית. איננו אֵלים, ודברים רעים קרו כשאנשים חשבו שהם כן.
+ב־1967, ממש בראשית ימיי כסטודנט, הקשבתי לסדרת ״הרצאות ריית״ בבי־בי־סי; בשנה ההיא נשא אותן אדמונד ליץ׳, פרופסור לאנתרופולוגיה בקיימברידג׳. משפטי הפתיחה היו ״בני האדם נעשו למעין אֵלים. האם לא הגיע הזמן שנבין את האלוהיות שלנו?״⁶ זכורני שברגע ששמעתי את המילים הללו הרגשתי שמשהו השתבש בציוויליזציה המערבית. איננו אֵלים, ודברים רעים קרו כשאנשים חשבו שהם כן.
 
 footnotes:
-⁶ Edmund Leach, A Runaway World
+⁶ Edmund Leach, A Runaway World? Oxford: Oxford University Press, 1968.
 
 
-In general, the non-rational parts of the brain are faster acting and more powerful than the rational ones. Emotions move us to act; rational reflections can sometimes leave us in the condition of Hamlet, with “the native hue of resolution sicklied o’er by the pale cast of thought.”³, Act 3, scene 1. Freud taught us that beneath the surface of apparently orderly lives were swiftly running currents of unconscious fears and drives. Daniel Kahneman and the late Amos Tversky created the field of behavioural economics by showing that people did not behave in the ways economic rationality said they would. They were irrational, in predictable ways. Split-brain patients often come up with elaborate explanations for why they feel as they do, which turn out to be ingenious but false. They rationalise something they feel but cannot explain.
+In general, the non-rational parts of the brain are faster acting and more powerful than the rational ones. Emotions move us to act; rational reflections can sometimes leave us in the condition of Hamlet, with “the native hue of resolution sicklied o’er by the pale cast of thought.”³ Freud taught us that beneath the surface of apparently orderly lives were swiftly running currents of unconscious fears and drives. Daniel Kahneman and the late Amos Tversky created the field of behavioural economics by showing that people did not behave in the ways economic rationality said they would. They were irrational, in predictable ways. Split-brain patients often come up with elaborate explanations for why they feel as they do, which turn out to be ingenious but false. They rationalise something they feel but cannot explain.
 
 footnotes:
-³ William Shakespeare, Hamlet
+³ William Shakespeare, Hamlet, Act 3, scene 1.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Hukkat; Kohelet, Tolstoy, and the Defeat of Death 13
@@ -10412,10 +10412,10 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Hukkat%3B%20Kohelet,%20Tolstoy,%20and%20the%20Defeat%20of%20Death/r/13](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Hukkat%3B%20Kohelet,%20Tolstoy,%20and%20the%20Defeat%20of%20Death/r/13)
 
 
-במקביל, כבפרדוקס, ככל שהעוצמה שבידי האנושות גדולה, כך **פוחתת** הערכתנו כלפי האדם. וולטר, ברומן שלו **זאדיג**, תיאר את בני האדם כ״חרקים הטורפים זה את זה על גבי אטום קטן של בוץ״. סטיבן הוקינג המנוח קבע כי ״הגזע האנושי הוא רק זיהום כימי על כוכב לכת בינוני המקיף כוכב ממוצע מאוד באגף מרוחק של גלקסיה אחת ממיליארד״. הפילוסוף ג׳ון גריי הכריז כי ״משמעות חיי האדם אינה גדולה ממשמעות חיי החזזית״.⁷, Stocksfield, UK: Acumen, 2013. בספרו **ההיסטוריה של המחר** משער יובל נח הררי כי ״במבט לאחור יסתבר שהחוויה האנושית היא רק אדווה חולפת בזרם המידע הקוסמי״.⁸
+במקביל, כבפרדוקס, ככל שהעוצמה שבידי האנושות גדולה, כך **פוחתת** הערכתנו כלפי האדם. וולטר, ברומן שלו **זאדיג**, תיאר את בני האדם כ״חרקים הטורפים זה את זה על גבי אטום קטן של בוץ״. סטיבן הוקינג המנוח קבע כי ״הגזע האנושי הוא רק זיהום כימי על כוכב לכת בינוני המקיף כוכב ממוצע מאוד באגף מרוחק של גלקסיה אחת ממיליארד״. הפילוסוף ג׳ון גריי הכריז כי ״משמעות חיי האדם אינה גדולה ממשמעות חיי החזזית״.⁷ בספרו **ההיסטוריה של המחר** משער יובל נח הררי כי ״במבט לאחור יסתבר שהחוויה האנושית היא רק אדווה חולפת בזרם המידע הקוסמי״.⁸
 
 footnotes:
-⁷ הציטוטים על פי Raymond Tallis, ״You Chemical Scum, You״, in Tallis, Reflections of a Metaphysical Flaneur
+⁷ הציטוטים על פי Raymond Tallis, ״You Chemical Scum, You״, in Tallis, Reflections of a Metaphysical Flaneur, Stocksfield, UK: Acumen, 2013.
 ⁸ יובל נח הררי, ההיסטוריה של המחר, אור יהודה: דביר, תשע״ה, עמ׳ 423.
 
 
@@ -10522,10 +10522,10 @@ Perhaps those who experienced the rite interpreted it differently, or perhaps di
 --
 
 
-One person in modern times who experienced what is expressed in Ecclesiastes was Tolstoy, who told the story in his essay *A Confession*. By the time he wrote it, in his early fifties, he had already published two of the greatest novels ever written, *War and Peace* and *Anna Karenina*. His literary legacy was secure. His greatness was universally recognised. He was married. He had children. He had a large estate. His health was good. Yet he was overcome with a sense of the meaninglessness of life in the face of the knowledge that we will all die. He quoted Ecclesiastes at length. He contemplated suicide. The question that haunted him was: “Is there any meaning in my life that will not be annihilated by the inevitability of death which awaits me?”⁴, Part V.
+One person in modern times who experienced what is expressed in Ecclesiastes was Tolstoy, who told the story in his essay *A Confession*. By the time he wrote it, in his early fifties, he had already published two of the greatest novels ever written, *War and Peace* and *Anna Karenina*. His literary legacy was secure. His greatness was universally recognised. He was married. He had children. He had a large estate. His health was good. Yet he was overcome with a sense of the meaninglessness of life in the face of the knowledge that we will all die. He quoted Ecclesiastes at length. He contemplated suicide. The question that haunted him was: “Is there any meaning in my life that will not be annihilated by the inevitability of death which awaits me?”⁴
 
 footnotes:
-⁴ Leo Tolstoy, A Confession
+⁴ Leo Tolstoy, A Confession, Part V.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Hukkat; Kohelet, Tolstoy, and the Defeat of Death 23
@@ -10663,10 +10663,10 @@ footnotes:
 ¹ יעקב הרצוג, עם לבדד ישכון, תל אביב: ספריית מעריב, 1975; נפתלי לאו־לביא, עם כלביא, תל אביב: ספריית מעריב, תשנ״ג.
 
 
-For two leading Israeli diplomats in the twentieth century – Yaacov Herzog and Naphtali Lau-Lavie – this verse epitomised their sense of Jewish peoplehood after the Holocaust and the establishment of the State of Israel. Herzog, son of a chief rabbi of Israel and brother of Chaim who became Israel’s president, was director-general of the prime minister’s office from 1965 to his death in 1972. Naphtali Lavie, a survivor of Auschwitz who became Israel’s consul-general in New York, lived to see his brother, Rabbi Yisrael Meir Lau, become Israel’s chief rabbi. Herzog’s collected essays were published under the title, drawn from Balaam’s words, *A People That Dwells Alone*. Lavie’s were entitled *Balaam’s Prophecy* – again a reference to this verse.¹ (London: Weidenfeld and Nicolson, 1975). Naphtali Lau-Lavie, *Balaam’s Prophecy* (Jerusalem: The Toby Press, 2015). In the introduction, Amichai Yehuda Lau-Lavie quotes this verse. In Hebrew, however, the work was entitled *Am KeLavi*, a reference to the later words of Balaam, “The people rise like a lion; they rouse themselves like a young lion” (Num. 23:24) – a play on the Hebrew name Lavie, meaning “lion.”
+For two leading Israeli diplomats in the twentieth century – Yaacov Herzog and Naphtali Lau-Lavie – this verse epitomised their sense of Jewish peoplehood after the Holocaust and the establishment of the State of Israel. Herzog, son of a chief rabbi of Israel and brother of Chaim who became Israel’s president, was director-general of the prime minister’s office from 1965 to his death in 1972. Naphtali Lavie, a survivor of Auschwitz who became Israel’s consul-general in New York, lived to see his brother, Rabbi Yisrael Meir Lau, become Israel’s chief rabbi. Herzog’s collected essays were published under the title, drawn from Balaam’s words, *A People That Dwells Alone*. Lavie’s were entitled *Balaam’s Prophecy* – again a reference to this verse.¹
 
 footnotes:
-¹ Yaacov Herzog, A People That Dwells Alone
+¹ Yaacov Herzog, A People That Dwells Alone (London: Weidenfeld and Nicolson, 1975). Naphtali Lau-Lavie, Balaam’s Prophecy (Jerusalem: The Toby Press, 2015). In the introduction, Amichai Yehuda Lau-Lavie quotes this verse. In Hebrew, however, the work was entitled Am KeLavi, a reference to the later words of Balaam, “The people rise like a lion; they rouse themselves like a young lion” (Num. 23:24) – a play on the Hebrew name Lavie, meaning “lion.”
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Balak; A People That Dwells Alone 7
@@ -10702,10 +10702,10 @@ footnotes:
 ² העמק דבר, במדבר כג, ט.
 
 
-The sentence, says Netziv, should therefore be read thus: “If it is a people content to be alone, faithful to its distinctive identity, then it will be able to dwell in peace. But if Jews seek to be like the nations, the nations will not consider them worthy of respect.”² on Num. 23:9.
+The sentence, says Netziv, should therefore be read thus: “If it is a people content to be alone, faithful to its distinctive identity, then it will be able to dwell in peace. But if Jews seek to be like the nations, the nations will not consider them worthy of respect.”²
 
 footnotes:
-² Haamek Davar
+² Haamek Davar on Num. 23:9.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Balak; A People That Dwells Alone 10
@@ -10982,11 +10982,11 @@ footnotes:
 ² ספרי, במדבר קלג.
 
 
-The Sages spoke of Zelophehad’s daughters in the highest praise. They were, they said, very wise and chose the right time to present their request. They knew how to interpret Scripture, and they were perfectly virtuous.¹ Even more consequentially, their love of the land of Israel was in striking contrast to that of the men. The spies had come back with a negative report about the land, and the people had said, “Let us appoint a [new] leader and return to Egypt” (Num. 14:4). But Zelophehad’s daughters wanted to have a share in the land, which they were duly granted.² Numbers 133.
+The Sages spoke of Zelophehad’s daughters in the highest praise. They were, they said, very wise and chose the right time to present their request. They knew how to interpret Scripture, and they were perfectly virtuous.¹ Even more consequentially, their love of the land of Israel was in striking contrast to that of the men. The spies had come back with a negative report about the land, and the people had said, “Let us appoint a [new] leader and return to Egypt” (Num. 14:4). But Zelophehad’s daughters wanted to have a share in the land, which they were duly granted.²
 
 footnotes:
 ¹ Bava Batra 110b.
-² Sifrei
+² Sifrei Numbers 133.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Pinhas; The Lost Masterpiece 11
@@ -10998,10 +10998,10 @@ footnotes:
 לכך פירט [הקב״ה, בפסוק, את המילה] ״אנשים״: לפי שאמרו רבותינו זיכרונם לברכה, האנשים היו שונאים את הארץ ואמרו ״נִתְּנָה רֹאשׁ וְנָשׁוּבָה מִצְרָיְמָה״, והנשים היו מחבבות הארץ ואמרו ״תְּנָה לָּנוּ אֲחֻזָּה״. ועל כן אמר הקב״ה: ״לפי דעתי שאני רואה בעתיד, היה יותר טוב לשלוח נשים המחבבות את הארץ, כי לא יספרו בגנותה. אבל לך, לדעתך, שאתה סבור שכשרים המה ואתה סבור שהארץ חביבה עליהם, תשלח אנשים. וזהו ׳שְׁלַח לְךָ׳, לדעתך, ׳אֲנָשִׁים׳; אבל לדעתי היה יותר טוב לשלוח נשים״.
 
 
-This led to the famous comment of Rabbi Ephraim Luntschitz of Prague (1550–1619) on the episode of the spies. Focusing on God’s words, “Send for yourself men to spy out the land of Canaan” (Num. 14:2), Luntschitz argued that God was not commanding Moses but permitting him to send men. God was saying, “From My perspective, seeing the future, it would have been better to send women, because they love and cherish the land and would never come to speak negatively about it. However, since you are convinced that these men are worthy and do indeed value the land, I give you permission to go ahead and send them.”³ on Num. 13:2.
+This led to the famous comment of Rabbi Ephraim Luntschitz of Prague (1550–1619) on the episode of the spies. Focusing on God’s words, “Send for yourself men to spy out the land of Canaan” (Num. 14:2), Luntschitz argued that God was not commanding Moses but permitting him to send men. God was saying, “From My perspective, seeing the future, it would have been better to send women, because they love and cherish the land and would never come to speak negatively about it. However, since you are convinced that these men are worthy and do indeed value the land, I give you permission to go ahead and send them.”³
 
 footnotes:
-³ Kli Yakar
+³ Kli Yakar on Num. 13:2.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Pinhas; The Lost Masterpiece 12
@@ -11121,10 +11121,10 @@ footnotes:
 ¹ פרידריך ניטשה, לגניאלוגיה של המוסר, מאמר שני, סעיף 1, בתוך ניטשה, מעבר לטוב ולרוע; לגניאלוגיה של המוסר, מגרמנית: ישראל אלדד, ירושלים ותל אביב: שוקן, תשל״ה, עמ׳ 261.
 
 
-To breed an animal with the prerogative to make promises – is that not precisely the paradoxical task which nature has set herself with regard to humankind? Is it not the real problem of humankind?¹, trans. Carol Diethe (New York: Cambridge University Press, 2007), 35–36.
+To breed an animal with the prerogative to make promises – is that not precisely the paradoxical task which nature has set herself with regard to humankind? Is it not the real problem of humankind?¹
 
 footnotes:
-¹ Friedrich Nietzsche, On the Genealogy of Morality
+¹ Friedrich Nietzsche, On the Genealogy of Morality, trans. Carol Diethe (New York: Cambridge University Press, 2007), 35–36.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Matot; Subject\Object 6
@@ -11243,10 +11243,10 @@ footnotes:
 ³ הרב אבישי דוד (עורך), דרֹש דרש יוסף: שיעורים ודרשות על סדר פרשת השבוע מאת רבנו יוסף דוב הלוי סולוביצ׳יק, ירושלים: מוסד הרב קוק, תש״ף, פרשת מטות, עמ׳ 271–275.
 
 
-This distinction led Rav Soloveitchik into a fascinating philosophical reflection on the existential difference between oaths and vows.³ (Jerusalem: Urim, 2011), 369–75. The difference between *gavra* and *ḥeftza*, he suggests, is the difference between subject and object. “When I say that I am writing a letter, I am the *gavra*, the subject of the action, while the letter is the *ḥeftza*.” A *gavra* acts, a *ḥeftza* is acted on. A *gavra* influences, a *ḥeftza* is influenced. A *gavra* is active, a *ḥeftza* passive. A doctor cures, a patient is cured. A judge passes sentence, a prisoner is sentenced. These are two different modes of being. Sometimes we are one, sometimes the other.
+This distinction led Rav Soloveitchik into a fascinating philosophical reflection on the existential difference between oaths and vows.³ The difference between *gavra* and *ḥeftza*, he suggests, is the difference between subject and object. “When I say that I am writing a letter, I am the *gavra*, the subject of the action, while the letter is the *ḥeftza*.” A *gavra* acts, a *ḥeftza* is acted on. A *gavra* influences, a *ḥeftza* is influenced. A *gavra* is active, a *ḥeftza* passive. A doctor cures, a patient is cured. A judge passes sentence, a prisoner is sentenced. These are two different modes of being. Sometimes we are one, sometimes the other.
 
 footnotes:
-³ Rabbi Avishai C. David, Darosh Darash Yosef: Discourses of Rav Yosef Dov Halevi Soloveitchik on the Weekly Parasha
+³ Rabbi Avishai C. David, Darosh Darash Yosef: Discourses of Rav Yosef Dov Halevi Soloveitchik on the Weekly Parasha (Jerusalem: Urim, 2011), 369–75.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Matot; Subject\Object 16
@@ -11260,10 +11260,10 @@ footnotes:
 ⁴ ילקוט שמעוני, כי תשא, שצג.
 
 
-By way of illustration, Soloveitchik cites the example of Moses at Mount Sinai and the difference between the first and second set of tablets. There is a commentary in the *Yalkut Shimoni* ⁴ 393. that suggests that Moses did not break the first set of tablets deliberately. Rather, as he descended the mountain at God’s command and saw the people dancing around the golden calf, the letters flew off the tablets which then became so heavy that he could no longer bear their weight. They fell from his hands and broke.
+By way of illustration, Soloveitchik cites the example of Moses at Mount Sinai and the difference between the first and second set of tablets. There is a commentary in the *Yalkut Shimoni* ⁴ that suggests that Moses did not break the first set of tablets deliberately. Rather, as he descended the mountain at God’s command and saw the people dancing around the golden calf, the letters flew off the tablets which then became so heavy that he could no longer bear their weight. They fell from his hands and broke.
 
 footnotes:
-⁴ Remez
+⁴ Remez 393.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Matot; Subject\Object 17
@@ -11322,11 +11322,11 @@ footnotes:
 ⁶ דוד, דרש דרש יוסף, עמ׳ 274.
 
 
-Rav Soloveitchik quotes the statement in the Gemara that an oath is administered to each of us before we are born, saying, “Be righteous and not wicked.”⁵ The fact that this is an oath not a vow is essential. It means: Be a *gavra* not a *ḥeftza*, be a free and responsible choosing subject, not the passive object of other people’s acts. “If a human being is to act as an emissary of God, then they must be a *gavra*, constantly moving upward.”⁶ 374.
+Rav Soloveitchik quotes the statement in the Gemara that an oath is administered to each of us before we are born, saying, “Be righteous and not wicked.”⁵ The fact that this is an oath not a vow is essential. It means: Be a *gavra* not a *ḥeftza*, be a free and responsible choosing subject, not the passive object of other people’s acts. “If a human being is to act as an emissary of God, then they must be a *gavra*, constantly moving upward.”⁶
 
 footnotes:
 ⁵ Nidda 30b.
-⁶ David, Darosh Darash Yosef,
+⁶ David, Darosh Darash Yosef, 374.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Matot; Subject\Object 22
@@ -11340,10 +11340,10 @@ footnotes:
 ⁷ הרב יוסף דב הלוי סולובייצ׳יק, איש ההלכה, בתוך איש ההלכה — גלוי ונסתר, ירושלים: ההסתדרות הציונית העולמית, תשל״ט, עמ׳ 105.
 
 
-The difference between a vow and an oath thus becomes a metaphor for two different kinds of life, one defined by others and one self-created. That is the distinction Rav Soloveitchik drew with great force in his essay, *Halakhic Man*. One kind of person, he says, is “receptive, passive…wholly under the influence of other people and their views.” The other is “not passive but active. His personality is not characterised by receptivity but by spontaneity. He does not simply abandon himself to the rule of the species but blazes his own individual trail.”⁷ (Philadelphia: Jewish Publication Society of America, 1983), 127–28. This latter, he says, is the man of God.
+The difference between a vow and an oath thus becomes a metaphor for two different kinds of life, one defined by others and one self-created. That is the distinction Rav Soloveitchik drew with great force in his essay, *Halakhic Man*. One kind of person, he says, is “receptive, passive…wholly under the influence of other people and their views.” The other is “not passive but active. His personality is not characterised by receptivity but by spontaneity. He does not simply abandon himself to the rule of the species but blazes his own individual trail.”⁷ This latter, he says, is the man of God.
 
 footnotes:
-⁷ Rabbi Joseph Soloveitchik, Halakhic Man
+⁷ Rabbi Joseph Soloveitchik, Halakhic Man (Philadelphia: Jewish Publication Society of America, 1983), 127–28.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Matot; Subject\Object 23
@@ -11391,16 +11391,16 @@ Things happen to us and they affect us, sometimes very deeply. To that extent we
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Masei%3B%20Miles%20to%20Go%20Before%20I%20Sleep/r/2](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Masei%3B%20Miles%20to%20Go%20Before%20I%20Sleep/r/2)
 
 
-״להיות במקום אחר — צרתו הגדולה של העם הזה, סגולתו הגדולה והחשאית, שליחותו הגדולה״. כך כתב המשורר והמסאי הצרפתי שארל פֶּגי (1873–1914), פילושמי בעידן של אנטישמיות. והוא המשיך: ״כל מעבר הוא להם כמעבר במדבר. הנוחים שבבתים, הבנויים מאבני גזית עצומות כעמודי המקדש, העידית שבעידית המקרקעין, ההדורים שבבתי הדירות — כל אלה תמיד יהיו בעיניהם פחותים מאוהל אחד במדבר״.¹, New York: Pantheon, 1943, p. 141.
+״להיות במקום אחר — צרתו הגדולה של העם הזה, סגולתו הגדולה והחשאית, שליחותו הגדולה״. כך כתב המשורר והמסאי הצרפתי שארל פֶּגי (1873–1914), פילושמי בעידן של אנטישמיות. והוא המשיך: ״כל מעבר הוא להם כמעבר במדבר. הנוחים שבבתים, הבנויים מאבני גזית עצומות כעמודי המקדש, העידית שבעידית המקרקעין, ההדורים שבבתי הדירות — כל אלה תמיד יהיו בעיניהם פחותים מאוהל אחד במדבר״.¹
 
 footnotes:
-¹ Charles Peguy, Basic Verities
+¹ Charles Peguy, Basic Verities, New York: Pantheon, 1943, p. 141.
 
 
-*Être ailleurs*, “To be elsewhere – the great vice of this race, its great and secret virtue, the great vocation of this people.” So wrote the French poet and essayist Charles Peguy (1873–1914), a philo-Semite in an age of anti-Semitism. He continued: “Any crossing for them means the crossing of the desert. The most comfortable houses, the best built from stones as big as the temple pillars, the most real of real estate, the most overwhelming of apartment houses will never mean more to them than a tent in the desert.”¹ (New York: Pantheon, 1943), 141.
+*Être ailleurs*, “To be elsewhere – the great vice of this race, its great and secret virtue, the great vocation of this people.” So wrote the French poet and essayist Charles Peguy (1873–1914), a philo-Semite in an age of anti-Semitism. He continued: “Any crossing for them means the crossing of the desert. The most comfortable houses, the best built from stones as big as the temple pillars, the most real of real estate, the most overwhelming of apartment houses will never mean more to them than a tent in the desert.”¹
 
 footnotes:
-¹ Charles Peguy, Basic Verities
+¹ Charles Peguy, Basic Verities (New York: Pantheon, 1943), 141.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Masei; Miles to Go Before I Sleep 3
@@ -11422,10 +11422,10 @@ What he meant was that history and destiny had combined to make Jews aware of th
 במובן מסוים, לפנינו מוטיב מוכר מעולם המיתוס. בתרבויות רבות רווחים סיפורים על מסעו של הגיבור. אוטו ראנק, מהמבריקים בתלמידיו של פרויד, כתב על כך. כמוהו גם ג׳וזף קמפבל, מאסכולת יונג, בספרו **הגיבור בעל אלף הפנים**. אולם הסיפור היהודי שונה מסיפורי המסע המיתולוגיים בהיבטים מרכזיים:
 
 
-In one sense this is a theme familiar from the world of myth. In many cultures, stories are told about the journey of the hero. Otto Rank, one of Freud’s most brilliant colleagues, wrote about it. So did Joseph Campbell, a Jungian, in his book, *The Hero with a Thousand Faces*.² (Novato, CA: New World Library, 2008). Nonetheless, the Jewish story is different in significant ways:
+In one sense this is a theme familiar from the world of myth. In many cultures, stories are told about the journey of the hero. Otto Rank, one of Freud’s most brilliant colleagues, wrote about it. So did Joseph Campbell, a Jungian, in his book, *The Hero with a Thousand Faces*.² Nonetheless, the Jewish story is different in significant ways:
 
 footnotes:
-² Joseph Campbell, The Hero with a Thousand Faces
+² Joseph Campbell, The Hero with a Thousand Faces (Novato, CA: New World Library, 2008).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Masei; Miles to Go Before I Sleep 5
@@ -11860,10 +11860,10 @@ footnotes:
 ¹ הדבר דומה, אך לא זהה, להבחנה של ישעיה ברלין בין חופש שלילי לחופש חיובי במסתו הידועה ״שני מושגים של חירות״, המופיעה בכרך מאמריו ארבע מסות על חירות, עברית: יעקב שרת, תל אביב: רשפים, תשל״א.
 
 
-Brooks agreed and noted that nowadays freedom is usually understood as freedom *from*, meaning the absence of restraint. We don’t like to be tied down. But the real freedom worth having, in his view, is freedom *to*, meaning the ability to do something that’s difficult and requires effort and expertise.¹, ed. Henry Hardy (Oxford: Oxford University Press, 2002), 166–217. So, for example, if you want to have the freedom to play the piano, you have to chain yourself to it and practise every day.
+Brooks agreed and noted that nowadays freedom is usually understood as freedom *from*, meaning the absence of restraint. We don’t like to be tied down. But the real freedom worth having, in his view, is freedom *to*, meaning the ability to do something that’s difficult and requires effort and expertise.¹ So, for example, if you want to have the freedom to play the piano, you have to chain yourself to it and practise every day.
 
 footnotes:
-¹ This is similar to, though not identical with, Isaiah Berlin’s distinction between negative and positive freedom, in his famous essay, “Two Concepts of Liberty,” reprinted in Isaiah Berlin, Liberty
+¹ This is similar to, though not identical with, Isaiah Berlin’s distinction between negative and positive freedom, in his famous essay, “Two Concepts of Liberty,” reprinted in Isaiah Berlin, Liberty, ed. Henry Hardy (Oxford: Oxford University Press, 2002), 166–217.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Va'ethanan; Making Love Last 5
@@ -12154,10 +12154,10 @@ footnotes:
 ¹ קריאת שמע משובצת בתפילות אך למען הדיוק, אין היא נחשבת תפילה. היא פעולה מסוג אחר לגמרי: תלמוד תורה (ראו מנחות צט ע״ב). בתפילה אנחנו מדברים אל ה׳; בלימוד התורה אנחנו מקשיבים לו.
 
 
-*Shema* is one of the key words of the book of Deuteronomy, where it appears no less than ninety-two times. It is, in fact, one of the key words of Judaism as a whole. It is central to the two passages that form the first two paragraphs of the prayer we call the *Shema*,¹ is not an act of prayer at all. It is a fundamentally different type of action: it is an act of *Talmud Torah*, of learning Torah (see Menaḥot 99b). In prayer, we speak to God. In study we listen to God. one in the previous *parasha*, the other in this *parasha*.
+*Shema* is one of the key words of the book of Deuteronomy, where it appears no less than ninety-two times. It is, in fact, one of the key words of Judaism as a whole. It is central to the two passages that form the first two paragraphs of the prayer we call the *Shema*,¹ one in the previous *parasha*, the other in this *parasha*.
 
 footnotes:
-¹ Technically, reciting the Shema
+¹ Technically, reciting the Shema is not an act of prayer at all. It is a fundamentally different type of action: it is an act of Talmud Torah, of learning Torah (see Menaḥot 99b). In prayer, we speak to God. In study we listen to God.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ekev; Listen, Really Listen 9
@@ -12209,16 +12209,16 @@ At the most basic level, *Shema* represents that aspect of Judaism that was most
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ekev%3B%20Listen,%20Really%20Listen/r/13](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ekev%3B%20Listen,%20Really%20Listen/r/13)
 
 
-ראו מה שונות הן המטפורות הלשוניות לידיעה באנגלית ובעברית. באנגלית, כמעט כל המילים המציינות הבנה או שכל נשענות על מטפורת האור. תובנת העומק, ראיית הנולד וההבנה בדיעבד הן insight, foresight ו־hindsight, שפירושן המילולי הוא ראייה פנימה, ראייה לפנים וראייה לאחור. הבחנה היא observation, תצפית. המחשה והדגמה הן illustrate, הארה. כשהאנגלי רוצה לומר שהבין הוא אומר I see, אני רואה. כשהוא מבחין באפשרות הוא אומר it appears that, נראה כי.², Chicago: University of Chicago Press, 1980. כל זה הוא מורשת תרבות יוון העתיקה — הדוגמה העילאית בהיסטוריה האנושית לתרבות ויזואלית, תרבות של העין.
+ראו מה שונות הן המטפורות הלשוניות לידיעה באנגלית ובעברית. באנגלית, כמעט כל המילים המציינות הבנה או שכל נשענות על מטפורת האור. תובנת העומק, ראיית הנולד וההבנה בדיעבד הן insight, foresight ו־hindsight, שפירושן המילולי הוא ראייה פנימה, ראייה לפנים וראייה לאחור. הבחנה היא observation, תצפית. המחשה והדגמה הן illustrate, הארה. כשהאנגלי רוצה לומר שהבין הוא אומר I see, אני רואה. כשהוא מבחין באפשרות הוא אומר it appears that, נראה כי.² כל זה הוא מורשת תרבות יוון העתיקה — הדוגמה העילאית בהיסטוריה האנושית לתרבות ויזואלית, תרבות של העין.
 
 footnotes:
-² ראו George Lakoff and Mark Johnson, Metaphors We Live By
+² ראו George Lakoff and Mark Johnson, Metaphors We Live By, Chicago: University of Chicago Press, 1980.
 
 
-This affects our most basic metaphors of knowing. To this day, in English, virtually all our words for understanding or intellect are governed by the metaphor of sight. We speak of insight, hindsight, foresight, vision, and imagination. We speak of people being perceptive, of making an observation, of adopting a perspective. We say, “It appears that.” When we understand something, we say, “I see.”² (Chicago: University of Chicago Press, 1980). This entire linguistic constellation is the legacy of the philosophers of ancient Greece, the supreme example in all history of a visual culture.
+This affects our most basic metaphors of knowing. To this day, in English, virtually all our words for understanding or intellect are governed by the metaphor of sight. We speak of insight, hindsight, foresight, vision, and imagination. We speak of people being perceptive, of making an observation, of adopting a perspective. We say, “It appears that.” When we understand something, we say, “I see.”² This entire linguistic constellation is the legacy of the philosophers of ancient Greece, the supreme example in all history of a visual culture.
 
 footnotes:
-² See George Lakoff and Mark Johnson, Metaphors We Live By
+² See George Lakoff and Mark Johnson, Metaphors We Live By (Chicago: University of Chicago Press, 1980).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ekev; Listen, Really Listen 14
@@ -12229,10 +12229,10 @@ footnotes:
 היהדות, לעומת זאת, היא תרבות של האוזן. ״הרב הנזיר״ דוד כהן, תלמידו של הראי״ה קוק, מציין בספרו **קול הנבואה** כי התלמוד הבבלי משתמש בעקביות במטפורת השמיעה. כשהוא מבקש להציג ראָיה הוא אומר ״תא שמע״, בוא ושמע. כשהוא מסיק מסקנה ממשהו הוא אומר ״שמע מינה״, שמע ממנה. כשאמורא חולק על טיעון, נאמר עליו ״לא שמיע ליה״, הוא אינו יכול לשמוע זאת. המילה ״משמע״ מציינת מסקנה (שימו לב שגם המילה המודרנית ״משמעות״ נגזרת מהשורש שמ״ע). הרמב״ם מכנה את מסורת התורה שבעל פה ״מפי השמועה״. בתרבות המערב, ההבנה היא צורה של ראייה. ביהדות, היא צורה של שמיעה.
 
 
-Judaism, by contrast, is a culture of the ear more than the eye. As Rabbi David Cohen, the disciple of Rav Kook known as “the Nazirite,” pointed out in his book, *Kol HaNevua*, the Babylonian Talmud consistently uses the metaphor of hearing. So when a proof is brought, it says *Ta shema*, “Come and hear.” When it speaks of inference it says, *Shema mina*, “Hear from this.” When someone disagrees with an argument, it says *Lo shemiya leih*, “He could not hear it.” When it draws a conclusion it says, *Mashma*, “From this it can be heard.” Maimonides calls the oral tradition, *Mipi hashemua*, “From the mouth of that which was heard.” In Western culture understanding is a form of seeing. In Judaism it is a form of listening.³.
+Judaism, by contrast, is a culture of the ear more than the eye. As Rabbi David Cohen, the disciple of Rav Kook known as “the Nazirite,” pointed out in his book, *Kol HaNevua*, the Babylonian Talmud consistently uses the metaphor of hearing. So when a proof is brought, it says *Ta shema*, “Come and hear.” When it speaks of inference it says, *Shema mina*, “Hear from this.” When someone disagrees with an argument, it says *Lo shemiya leih*, “He could not hear it.” When it draws a conclusion it says, *Mashma*, “From this it can be heard.” Maimonides calls the oral tradition, *Mipi hashemua*, “From the mouth of that which was heard.” In Western culture understanding is a form of seeing. In Judaism it is a form of listening.³
 
 footnotes:
-³ For more on the contrast between visual and hearing cultures, see Parashat Vayeḥi
+³ For more on the contrast between visual and hearing cultures, see Parashat Vayeḥi.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ekev; Listen, Really Listen 15
@@ -12284,16 +12284,16 @@ One can almost imagine the Israelites saying to Moses, “OK. Enough already. We
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ekev%3B%20Listen,%20Really%20Listen/r/19](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ekev%3B%20Listen,%20Really%20Listen/r/19)
 
 
-ההקשבה לאדם אחר, קל וחומר לקב״ה, היא מעשה של היפתחות אל נפש שהיא אחרת מיסודה מנפשנו. לשם כך דרוש אומץ. להקשיב הוא להיעשות פגיע. כשאני מקשיב, אני חושף את הוודאויות היסודיות ביותר שלי לסכנת ערעור, שכן אני נכנס אל תודעה החושבת על העולם אחרת ממני. אבל מעשה ההקשבה חיוני לאנושיות שלנו. הוא חיסון מפני נרקיסיזם: מפני האמונה שאנחנו מרכז העולם. הוא גם מחַסֵן מפני הלך הנפש הפונדמנטליסטי שפרופ׳ ברנרד לואיס, שנפטר לאחרונה, אפיין במילים ״אני צודק; אתה טועה; לך לעזאזל״.³, May 2003.
+ההקשבה לאדם אחר, קל וחומר לקב״ה, היא מעשה של היפתחות אל נפש שהיא אחרת מיסודה מנפשנו. לשם כך דרוש אומץ. להקשיב הוא להיעשות פגיע. כשאני מקשיב, אני חושף את הוודאויות היסודיות ביותר שלי לסכנת ערעור, שכן אני נכנס אל תודעה החושבת על העולם אחרת ממני. אבל מעשה ההקשבה חיוני לאנושיות שלנו. הוא חיסון מפני נרקיסיזם: מפני האמונה שאנחנו מרכז העולם. הוא גם מחַסֵן מפני הלך הנפש הפונדמנטליסטי שפרופ׳ ברנרד לואיס, שנפטר לאחרונה, אפיין במילים ״אני צודק; אתה טועה; לך לעזאזל״.³
 
 footnotes:
-³ Bernard Lewis, ״I׳m Right; You׳re Wrong; Go to Hell״, The Atlantic
+³ Bernard Lewis, ״I׳m Right; You׳re Wrong; Go to Hell״, The Atlantic, May 2003.
 
 
-Listening to another human being, let alone God, is an act of opening ourselves up to a mind radically other than our own. This takes courage. To listen is to make myself vulnerable. My deepest certainties may be shaken by entering into the mind of one who thinks quite differently about the world. But it is essential to our humanity. It is the antidote to narcissism: the belief that we are the centre of the universe. It is also the antidote to the fundamentalist mindset characterised by the late Professor Bernard Lewis as, “I’m right; you’re wrong; go to hell.”⁴, May 2003.
+Listening to another human being, let alone God, is an act of opening ourselves up to a mind radically other than our own. This takes courage. To listen is to make myself vulnerable. My deepest certainties may be shaken by entering into the mind of one who thinks quite differently about the world. But it is essential to our humanity. It is the antidote to narcissism: the belief that we are the centre of the universe. It is also the antidote to the fundamentalist mindset characterised by the late Professor Bernard Lewis as, “I’m right; you’re wrong; go to hell.”⁴
 
 footnotes:
-⁴ Bernard Lewis, “I’m Right; You’re Wrong; Go to Hell,” The Atlantic
+⁴ Bernard Lewis, “I’m Right; You’re Wrong; Go to Hell,” The Atlantic, May 2003.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ekev; Listen, Really Listen 20
@@ -12369,10 +12369,10 @@ footnotes:
 ¹ העובדה שהאשימו אותו באנטישמיות גורמת לי להתבייש מעומק ליבי באלו שאמרו זאת. יש לצערנו די אנטישמיות אמיתית בעולם היום, ואת מאבקנו יש למקד בה ולא ביריבים פוליטיים או רעיוניים שהם ידידי אמת של עם ישראל.
 
 
-In May 1944, at the age of sixteen, Edith Eger, together with her mother, father, and sister Magda, along with twelve thousand other Jews from her town, Kosice, in Hungary, were first interned and then taken to Auschwitz.¹ (London: Hodder Stoughton, 2020). Her parents were killed immediately. When she asked an inmate of the concentration camp when she would see her mother again, the woman pointed to the smoke rising from a chimney in the distance, and said, “She is burning there. Talk about her in the past tense.” Somehow Edith survived not only the horrors of Auschwitz but also the death march that killed almost all her companions. When she was eventually discovered by American GIs, lying beneath a pile of corpses, she had typhoid fever, pneumonia, pleurisy, and a broken back.
+In May 1944, at the age of sixteen, Edith Eger, together with her mother, father, and sister Magda, along with twelve thousand other Jews from her town, Kosice, in Hungary, were first interned and then taken to Auschwitz.¹ Her parents were killed immediately. When she asked an inmate of the concentration camp when she would see her mother again, the woman pointed to the smoke rising from a chimney in the distance, and said, “She is burning there. Talk about her in the past tense.” Somehow Edith survived not only the horrors of Auschwitz but also the death march that killed almost all her companions. When she was eventually discovered by American GIs, lying beneath a pile of corpses, she had typhoid fever, pneumonia, pleurisy, and a broken back.
 
 footnotes:
-¹ This opening section is taken from my book Morality: Restoring the Common Good in Divided Times
+¹ This opening section is taken from my book Morality: Restoring the Common Good in Divided Times (London: Hodder  Stoughton, 2020).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Re'eh; The Choice 3
@@ -12383,10 +12383,10 @@ footnotes:
 בשיחתנו היה רגע של עוצמה צורבת. פיטרסון סיפר על בתו מיכאילה. כשהייתה בת שש נתגלה שהיא לקתה בדלקת פרקים חריפה שמקורה אינו ידוע. שלושים ושבעה מפרקים בגופה נפגעו. לאורך שנות ילדותה ונעוריה היא עברה ניתוחי החלפת אגן והחלפת קרסול. היא סבלה כאבים עזים ובלתי פוסקים. כשאביה סיפר לי על מסכת ייסוריה קולו רעד והדמעות עמדו בגרונו. ואז אמר:
 
 
-She married a fellow patient at the hospital where she was recovering. Eventually she moved with her family to the United States, where she became a psychologist. But the trauma of Auschwitz remained, until, at the age of fifty-three, she returned there to confront her demons. Much later, at the age of ninety, vigorous and life-affirming, she wrote her autobiography, *The Choice*, which appeared in 2017 and became a bestseller.² (London: Rider, 2018). She is living testimony to the powerful assertion of Viktor Frankl, another survivor of Auschwitz, who said that in the death camps they took away every freedom except one: the freedom to decide how to respond. As Edith Eger’s mother said to her as they were being transported to Auschwitz: “Just remember, no one can take away from you what you’ve put in your mind.”
+She married a fellow patient at the hospital where she was recovering. Eventually she moved with her family to the United States, where she became a psychologist. But the trauma of Auschwitz remained, until, at the age of fifty-three, she returned there to confront her demons. Much later, at the age of ninety, vigorous and life-affirming, she wrote her autobiography, *The Choice*, which appeared in 2017 and became a bestseller.² She is living testimony to the powerful assertion of Viktor Frankl, another survivor of Auschwitz, who said that in the death camps they took away every freedom except one: the freedom to decide how to respond. As Edith Eger’s mother said to her as they were being transported to Auschwitz: “Just remember, no one can take away from you what you’ve put in your mind.”
 
 footnotes:
-² Edith Eger, The Choice
+² Edith Eger, The Choice (London: Rider, 2018).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Re'eh; The Choice 4
@@ -12511,10 +12511,10 @@ The Jewish idea that we are equally capable of good and evil, and that the choic
 כשהאסון בא והבית חרב אמר ירמיהו אחת מן האמירות החשובות ביותר בהיסטוריה. הוא לא ראה את הכיבוש הבבלי כתבוסה של יהודה **ושל** אלוהיה. הוא ראה אותה כתבוסה של יהודה **מידֵי** אלוהיה. ודווקא הבחנה זו הייתה חוט שָני של תקווה. אלוהים עדיין כאן, הוא אמר בעצם. שובו אליו — וישוב אליכם. אל תגדירו את עצמכם כקורבנות של הבבלים. הגדירו את עצמכם פועלים מוסריים חופשיים המסוגלים לבחור לעצמם עתיד טוב יותר.
 
 
-In an important recent book, *The Theology of Liberalism*,⁴ (Cambridge, MA: The Belknap Press, 2019). Eric Nelson, professor of government at Harvard University, argues that the founders of liberalism in the seventeenth century all embraced the Pelagian heresy. Without a belief in freedom of choice, the free society could not have been born.⁵ Judaism is that rare phenomenon of a faith that has persistently insisted on the human ability and responsibility to choose.
+In an important recent book, *The Theology of Liberalism*,⁴ Eric Nelson, professor of government at Harvard University, argues that the founders of liberalism in the seventeenth century all embraced the Pelagian heresy. Without a belief in freedom of choice, the free society could not have been born.⁵ Judaism is that rare phenomenon of a faith that has persistently insisted on the human ability and responsibility to choose.
 
 footnotes:
-⁴ Eric Nelson, The Theology of Liberalism
+⁴ Eric Nelson, The Theology of Liberalism (Cambridge, MA: The Belknap Press, 2019).
 ⁵ This is my interpretation, not necessarily Nelson’s. He is more interested in the concept of distributive justice.
 
 
@@ -12559,10 +12559,10 @@ There is a massive difference between the two. I can’t change the past, but I 
 יש ויש קורבנות בעולם הזה, ואין לנו רשות להפחית בערך סבלם. אבל ברוב המקרים (בהחלט לא בכולם) הדבר החשוב ביותר שאנו יכולים לעשות הוא **לעזור להם לשקם את ההכרה ביכולתם לפעול ולשנות**. אף פעם אין זה קל, אבל זה חיוני — לבל יתבוססו עד טביעה בחוסר האונים הנרכש שלהם. לעולם אין להאשים קורבן. אך לעולם גם אין לעודד קורבן להישאר קורבן. אומץ כביר נדרש ממיכאילה פיטרסון ומניצולי השואה להתרומם מתוך הקורבנוּת, אך מה מתוק היה ניצחונם, ניצחון החופש, האחריות והאצילות של האדם.
 
 
-That is what Edith Eger, survivor of Auschwitz, tells us in her book. “The most important truth I know,” she says, is “that the biggest prison is in your own mind, and in your pocket you already hold the key: the willingness to take absolute responsibility for your life.”⁶, 358. “You can’t change what happened, you can’t change what you did or what was done to you. But you can choose how you live now.”⁷
+That is what Edith Eger, survivor of Auschwitz, tells us in her book. “The most important truth I know,” she says, is “that the biggest prison is in your own mind, and in your pocket you already hold the key: the willingness to take absolute responsibility for your life.”⁶ “You can’t change what happened, you can’t change what you did or what was done to you. But you can choose how you live now.”⁷
 
 footnotes:
-⁶ Eger, The Choice
+⁶ Eger, The Choice, 358.
 ⁷ Ibid., 360.
 
 
@@ -12733,16 +12733,16 @@ The simplest answer was given by the outsider who saw most clearly that the Hebr
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Shofetim%3B%20To%20Lead%20Is%20to%20Serve/r/11](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Shofetim%3B%20To%20Lead%20Is%20to%20Serve/r/11)
 
 
-״המופת של עם התנ״ך הוא אשר הניח את המסילה אל החופש בעולם כולו... הוא העמיד את העיקרון כי כל גופי השררה הפוליטיים חייבים להיבחן ולהיתקן על פי קוד שלא אדם יצר אותו״.³Indianapolis: Liberty Classics, 1985, p. 8.
+״המופת של עם התנ״ך הוא אשר הניח את המסילה אל החופש בעולם כולו... הוא העמיד את העיקרון כי כל גופי השררה הפוליטיים חייבים להיבחן ולהיתקן על פי קוד שלא אדם יצר אותו״.³
 
 footnotes:
-³ Lord Acton, Essays on the History of Liberty,
+³ Lord Acton, Essays on the History of Liberty, Indianapolis: Liberty Classics, 1985, p. 8.
 
 
-Thus the example of the Hebrew nation laid down the parallel lines on which all freedom has been won…the principle that all political authorities must be tested and reformed according to a code which was not made by man.³ (Indianapolis, IN: Liberty Classics, 1985), 8.
+Thus the example of the Hebrew nation laid down the parallel lines on which all freedom has been won…the principle that all political authorities must be tested and reformed according to a code which was not made by man.³
 
 footnotes:
-³ Lord Acton, Essays on the History of Liberty
+³ Lord Acton, Essays on the History of Liberty (Indianapolis, IN: Liberty Classics, 1985), 8.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Shofetim; To Lead Is to Serve 12
@@ -12767,10 +12767,10 @@ footnotes:
 ⁴ תומס הובס, לויתן, מאנגלית: אהרן אמיר, ירושלים: שלם, תש״ע, חלק א, פרק יא, עמ׳ 68.
 
 
-Almost without exception, history has been about what Hobbes described as “a general inclination of all mankind: a perpetual and restless desire of power after power, that ceaseth only in death.”⁴, Book 1, ch. 11. Power is dangerous. It corrupts. It also diminishes. If I have power over you, then I stand as a limit to your freedom. I can force you to do what you don’t want to do. Or as the Athenians said to the Melians: The strong do what they want, and the weak suffer what they must.
+Almost without exception, history has been about what Hobbes described as “a general inclination of all mankind: a perpetual and restless desire of power after power, that ceaseth only in death.”⁴ Power is dangerous. It corrupts. It also diminishes. If I have power over you, then I stand as a limit to your freedom. I can force you to do what you don’t want to do. Or as the Athenians said to the Melians: The strong do what they want, and the weak suffer what they must.
 
 footnotes:
-⁴ Thomas Hobbes, The Leviathan
+⁴ Thomas Hobbes, The Leviathan, Book 1, ch. 11.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Shofetim; To Lead Is to Serve 14
@@ -12817,10 +12817,10 @@ footnotes:
 ⁵ ראו למשל מיכאל וולצר, בצלו של אלוהים: פוליטיקה במקרא, מאנגלית: יניב פרקש, ירושלים: מכון שלום הרטמן, 2016.
 
 
-Limitation: Israel’s kings were the only rulers in the ancient world without the power to legislate.⁵ (New Haven: Yale University Press, 2012). For us, the laws that matter come from God, not from human beings. To be sure, in Jewish law, kings may issue temporary regulations for the better ordering of society, but so may rabbis, courts, or local councils (the *shiva tuvei ha’ir*).
+Limitation: Israel’s kings were the only rulers in the ancient world without the power to legislate.⁵ For us, the laws that matter come from God, not from human beings. To be sure, in Jewish law, kings may issue temporary regulations for the better ordering of society, but so may rabbis, courts, or local councils (the *shiva tuvei ha’ir*).
 
 footnotes:
-⁵ See, e.g., Michael Walzer, In God’s Shadow: Politics in the Hebrew Bible
+⁵ See, e.g., Michael Walzer, In God’s Shadow: Politics in the Hebrew Bible (New Haven: Yale University Press, 2012).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Shofetim; To Lead Is to Serve 18
@@ -12895,10 +12895,10 @@ footnotes:
 ⁷ ג׳ים קולינס, גלגל התנופה: מטוב למצוין, מאנגלית: דורית לנדס, תל אביב: פקר, תשס״ב.
 
 
-In contemporary terms, Jim Collins in his book *From Good to Great*⁷ (New York: Harper Business, 2001). tells us on the basis of extensive research that the great organisations are those with what he calls “Level 5 leaders,” people who are personally modest but fiercely ambitious for the team. They seek, not their own success, but the success of those they lead.
+In contemporary terms, Jim Collins in his book *From Good to Great*⁷ tells us on the basis of extensive research that the great organisations are those with what he calls “Level 5 leaders,” people who are personally modest but fiercely ambitious for the team. They seek, not their own success, but the success of those they lead.
 
 footnotes:
-⁷ James Collins, From Good to Great
+⁷ James Collins, From Good to Great (New York: Harper Business, 2001).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Shofetim; To Lead Is to Serve 24
@@ -12997,11 +12997,11 @@ footnotes:
 ² משנה תורה, הלכות רוצח ושמירת הנפש יג הלכות ב ובייחוד יד.
 
 
-The Sages debated the precise logic of the command. Some held that it is motivated by concern for the welfare of the animal involved, the ox or the donkey, and that accordingly *tzaar baalei ḥayim*, prevention of suffering to animals, is a biblical command.¹ Others, notably Maimonides, held that it had to do with the welfare of the animal’s owner, who might be so distressed that he came to stay with the animal at a risk to his own safety ², *Hilkhot Rotze’aḥ* 13:2, 14. – the keyword here being “on the road.” The roadside in ancient times was a place of danger.
+The Sages debated the precise logic of the command. Some held that it is motivated by concern for the welfare of the animal involved, the ox or the donkey, and that accordingly *tzaar baalei ḥayim*, prevention of suffering to animals, is a biblical command.¹ Others, notably Maimonides, held that it had to do with the welfare of the animal’s owner, who might be so distressed that he came to stay with the animal at a risk to his own safety ² – the keyword here being “on the road.” The roadside in ancient times was a place of danger.
 
 footnotes:
 ¹ See Bava Metzia 31a.
-² Mishneh Torah
+² Mishneh Torah, Hilkhot Rotze’aḥ 13:2, 14.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tetzeh; Social Capital and Fallen Donkeys 6
@@ -13015,10 +13015,10 @@ footnotes:
 ³ בבא מציעא לב ע״ב. ראו גם תוספות, פסחים קיג ע״ב.
 
 
-Equally the Sages discussed the precise relationship between this command and the similar but different one in Exodus (23:5): “If you see your *enemy*’s donkey fallen under its load, do not pass by. Help him load it.” They said that, all other things being equal, if there is a choice between helping an enemy and helping a friend, helping an enemy takes precedence since it may “overcome the inclination,” that is, it may help end the animosity and turn an enemy into a friend.³, Pesaḥim 113b. This, the ethic of “help your enemy,” is a principle that works, unlike the ethic of “love your enemy,” which has never worked and has led to some truly tragic histories of hate.
+Equally the Sages discussed the precise relationship between this command and the similar but different one in Exodus (23:5): “If you see your *enemy*’s donkey fallen under its load, do not pass by. Help him load it.” They said that, all other things being equal, if there is a choice between helping an enemy and helping a friend, helping an enemy takes precedence since it may “overcome the inclination,” that is, it may help end the animosity and turn an enemy into a friend.³ This, the ethic of “help your enemy,” is a principle that works, unlike the ethic of “love your enemy,” which has never worked and has led to some truly tragic histories of hate.
 
 footnotes:
-³ Bava Metzia 32b; see also Tosafot
+³ Bava Metzia 32b; see also Tosafot, Pesaḥim 113b.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tetzeh; Social Capital and Fallen Donkeys 7
@@ -13032,10 +13032,10 @@ footnotes:
 ⁴ הלכות רוצח ושמירת הנפש יג, ד.
 
 
-In general, as Maimonides states, one should do for someone you find in distress what you would do for yourself in a similar situation. Better still, one should put aside all considerations of honour and go “beyond the limit of the law.” Even a prince, he says, should help the lowliest commoner, even if the circumstances do not accord with the dignity of his office or his personal standing.⁴ 13:4.
+In general, as Maimonides states, one should do for someone you find in distress what you would do for yourself in a similar situation. Better still, one should put aside all considerations of honour and go “beyond the limit of the law.” Even a prince, he says, should help the lowliest commoner, even if the circumstances do not accord with the dignity of his office or his personal standing.⁴
 
 footnotes:
-⁴ Hilkhot Rotze’aḥ
+⁴ Hilkhot Rotze’aḥ 13:4.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tetzeh; Social Capital and Fallen Donkeys 8
@@ -13054,16 +13054,16 @@ All of this is part of what sociologists nowadays call social capital: The wealt
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ki%20Tetzeh%3B%20Social%20Capital%20and%20Fallen%20Donkeys/r/9](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ki%20Tetzeh%3B%20Social%20Capital%20and%20Fallen%20Donkeys/r/9)
 
 
-על מצבו של ההון החברתי בזמננו הרבה לכתוב הסוציולוג מאוניברסיטת הרווארד רוברט פטנאם. במאמר מפורסם שכותרתו ״באולינג לבד״, ולאחר מכן בספר שנשא את אותה כותרת,⁵, New York: Simon & Schuster, 2000. הוא התרה על ירידה חדה בהון החברתי בתקופתנו. סמל לכך הוא מצא בעובדה שיותר ויותר אנשים הולכים לגלגל כדורים באולמות הכדורת, הבאולינג, אבל פחות ופחות עושים זאת במסגרת קבוצות וליגות. בעיניו הדבר מתמצת את האינדיבידואליזם של החברה בת זמננו ואת הצל המלווה אותו — הבדידות.
+על מצבו של ההון החברתי בזמננו הרבה לכתוב הסוציולוג מאוניברסיטת הרווארד רוברט פטנאם. במאמר מפורסם שכותרתו ״באולינג לבד״, ולאחר מכן בספר שנשא את אותה כותרת,⁵ הוא התרה על ירידה חדה בהון החברתי בתקופתנו. סמל לכך הוא מצא בעובדה שיותר ויותר אנשים הולכים לגלגל כדורים באולמות הכדורת, הבאולינג, אבל פחות ופחות עושים זאת במסגרת קבוצות וליגות. בעיניו הדבר מתמצת את האינדיבידואליזם של החברה בת זמננו ואת הצל המלווה אותו — הבדידות.
 
 footnotes:
-⁵ Robert Putnam, Bowling Alone: The Collapse and Revival of American Community
+⁵ Robert Putnam, Bowling Alone: The Collapse and Revival of American Community, New York: Simon & Schuster, 2000.
 
 
-The man who has done more than anyone else to chart the fate of social capital in modern times is Harvard sociologist Robert Putnam. In a famous article, “Bowling Alone,” and the subsequent book of the same title,⁵ (New York: Simon Schuster, 2000). he drew attention to the sharp loss of social capital in modern times. It was symbolised by the fact that more people than ever were going ten-pin bowling, but fewer than ever were joining bowling teams. Hence “bowling alone,” which seemed to epitomise the individualism of contemporary society and its corollary: loneliness.
+The man who has done more than anyone else to chart the fate of social capital in modern times is Harvard sociologist Robert Putnam. In a famous article, “Bowling Alone,” and the subsequent book of the same title,⁵ he drew attention to the sharp loss of social capital in modern times. It was symbolised by the fact that more people than ever were going ten-pin bowling, but fewer than ever were joining bowling teams. Hence “bowling alone,” which seemed to epitomise the individualism of contemporary society and its corollary: loneliness.
 
 footnotes:
-⁵ Robert Putnam, Bowling Alone: The Collapse and Revival of American Community
+⁵ Robert Putnam, Bowling Alone: The Collapse and Revival of American Community (New York: Simon  Schuster, 2000).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tetzeh; Social Capital and Fallen Donkeys 10
@@ -13071,16 +13071,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ki%20Tetzeh%3B%20Social%20Capital%20and%20Fallen%20Donkeys/r/10](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ki%20Tetzeh%3B%20Social%20Capital%20and%20Fallen%20Donkeys/r/10)
 
 
-כעבור עשר שנים, בספר מרתק לא פחות ושמו **חסד אמריקני**,⁶, New York: Simon & Schuster, 2010. הוא סייג את טענתו. ההון החברתי חי וקיים גם בארצות הברית — אבל במקומות מסוימים, הלוא הם קהילות דתיות: בתי תפילה שעדיין מאגדים אנשים יחדיו בתחושת שייכות ובאחריות הדדית.
+כעבור עשר שנים, בספר מרתק לא פחות ושמו **חסד אמריקני**,⁶ הוא סייג את טענתו. ההון החברתי חי וקיים גם בארצות הברית — אבל במקומות מסוימים, הלוא הם קהילות דתיות: בתי תפילה שעדיין מאגדים אנשים יחדיו בתחושת שייכות ובאחריות הדדית.
 
 footnotes:
-⁶ Robert Putnam, David E. Campbell and Shaylyn Romney Garrett, American Grace: How Religion Divides and Unites Us
+⁶ Robert Putnam, David E. Campbell and Shaylyn Romney Garrett, American Grace: How Religion Divides and Unites Us, New York: Simon & Schuster, 2010.
 
 
-Ten years later, in an equally fascinating study, *American Grace*,⁶ (New York: Simon Schuster, 2010). he argued that in fact social capital was alive and well in the United States, but in specific locations, namely religious communities: places of worship that still bring people together in shared belonging and mutual responsibility.
+Ten years later, in an equally fascinating study, *American Grace*,⁶ he argued that in fact social capital was alive and well in the United States, but in specific locations, namely religious communities: places of worship that still bring people together in shared belonging and mutual responsibility.
 
 footnotes:
-⁶ Robert Putnam, David E. Campbell, and Shaylyn Romney Garrett, American Grace: How Religion Divides and Unites Us
+⁶ Robert Putnam, David E. Campbell, and Shaylyn Romney Garrett, American Grace: How Religion Divides and Unites Us (New York: Simon  Schuster, 2010).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tetzeh; Social Capital and Fallen Donkeys 11
@@ -13110,16 +13110,16 @@ Regular attendance at a house of worship turns out to be the best predictor of a
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ki%20Tetzeh%3B%20Social%20Capital%20and%20Fallen%20Donkeys/r/13](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ki%20Tetzeh%3B%20Social%20Capital%20and%20Fallen%20Donkeys/r/13)
 
 
-האומנם לדתיוּת עצמה יד בדבר? ניסוי מפורסם מערער על כך. זהו ניסוי ״השומרוני הטוב״ שערכו בתחילת שנות השבעים שני פסיכולוגים חברתיים מאוניברסיטת פרינסטון, ג׳ון דארלי ודניאל בֶּטְסון.⁷, 27, 1 (1973), pp. 100–108. ״השומרוני הטוב״ הוא משל המופיע בברית החדשה על אדם פשוט העוזר לקורבן שוד שהוא רואה בדרך, בעוד אנשים בעלי מעמד חברתי גבוה יותר, כוהן ולוי, מתעלמים ממנו. החוקרים גייסו להשתתפות בניסוי סטודנטים מהסמינר ללימודי דת בפרינסטון. תחילה העבירו להם שאלונים שמהם אפשר היה ללמוד על האופי של דתיותם ועל המניעים שלהם בבחירת לימודי הדת. או אז אמרו להם להכין דרשה על תפקידו של כומר. מחציתם תודרכו לבנות את הדרשה סביב משל השומרוני הטוב. מחציתם האחרת לא.
+האומנם לדתיוּת עצמה יד בדבר? ניסוי מפורסם מערער על כך. זהו ניסוי ״השומרוני הטוב״ שערכו בתחילת שנות השבעים שני פסיכולוגים חברתיים מאוניברסיטת פרינסטון, ג׳ון דארלי ודניאל בֶּטְסון.⁷ ״השומרוני הטוב״ הוא משל המופיע בברית החדשה על אדם פשוט העוזר לקורבן שוד שהוא רואה בדרך, בעוד אנשים בעלי מעמד חברתי גבוה יותר, כוהן ולוי, מתעלמים ממנו. החוקרים גייסו להשתתפות בניסוי סטודנטים מהסמינר ללימודי דת בפרינסטון. תחילה העבירו להם שאלונים שמהם אפשר היה ללמוד על האופי של דתיותם ועל המניעים שלהם בבחירת לימודי הדת. או אז אמרו להם להכין דרשה על תפקידו של כומר. מחציתם תודרכו לבנות את הדרשה סביב משל השומרוני הטוב. מחציתם האחרת לא.
 
 footnotes:
-⁷ J. M. Darley and C. D. Batson, ״From Jerusalem to Jericho: A Study of Situational and Dispositional Variables in Helping Behavior״, Journal of Personality and Social Psychology
+⁷ J. M. Darley and C. D. Batson, ״From Jerusalem to Jericho: A Study of Situational and Dispositional Variables in Helping Behavior״, Journal of Personality and Social Psychology, 27, 1 (1973), pp. 100–108.
 
 
-At the same time one has to make sure that “religiosity” does not get in the way. One of the cruellest of all social science experiments was the “Good Samaritan” test organised, in the early 1970s, by two Princeton social psychologists, John Darley and Daniel Batson.⁷ 27, no. 1 (1973): 100–108. The well-known parable tells the story of how a priest and a Levite failed to stop and help a traveller by the roadside who had been attacked and robbed, while a Samaritan did so. Wanting to get to the reality behind the story, the psychologists recruited students from Princeton Theological Seminary and told them they were to prepare a talk about being a minister. Half were given no more instructions than that. The other half were told to construct the talk around the Good Samaritan parable.
+At the same time one has to make sure that “religiosity” does not get in the way. One of the cruellest of all social science experiments was the “Good Samaritan” test organised, in the early 1970s, by two Princeton social psychologists, John Darley and Daniel Batson.⁷ The well-known parable tells the story of how a priest and a Levite failed to stop and help a traveller by the roadside who had been attacked and robbed, while a Samaritan did so. Wanting to get to the reality behind the story, the psychologists recruited students from Princeton Theological Seminary and told them they were to prepare a talk about being a minister. Half were given no more instructions than that. The other half were told to construct the talk around the Good Samaritan parable.
 
 footnotes:
-⁷ J. M. Darley and C. D. Batson, “From Jerusalem to Jericho: A Study of Situational and Dispositional Variables in Helping Behavior,” Journal of Personality and Social Psychology
+⁷ J. M. Darley and C. D. Batson, “From Jerusalem to Jericho: A Study of Situational and Dispositional Variables in Helping Behavior,” Journal of Personality and Social Psychology 27, no. 1 (1973): 100–108.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tetzeh; Social Capital and Fallen Donkeys 14
@@ -13295,10 +13295,10 @@ footnotes:
 ¹ יוסף חיים ירושלמי, זכור: היסטוריה יהודית וזיכרון יהודי, מאנגלית: שמואל שביב, תל אביב: עם עובד, 1988.
 
 
-This passage is familiar to us because we expound part of it, the first four verses, in the Haggada on Seder night. But this was no mere ritual. As Yosef Hayim Yerushalmi explained in his *Zakhor: Jewish History and Memory*, it constituted one of the most revolutionary of all Judaism’s contributions to world civilisation.¹ (Seattle, WA: University of Washington Press, 1982).
+This passage is familiar to us because we expound part of it, the first four verses, in the Haggada on Seder night. But this was no mere ritual. As Yosef Hayim Yerushalmi explained in his *Zakhor: Jewish History and Memory*, it constituted one of the most revolutionary of all Judaism’s contributions to world civilisation.¹
 
 footnotes:
-¹ Yosef Hayim Yerushalmi, Zakhor: Jewish History and Memory
+¹ Yosef Hayim Yerushalmi, Zakhor: Jewish History and Memory (Seattle, WA: University of Washington Press, 1982).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tavo; The God of History 9
@@ -13378,16 +13378,16 @@ This is what was new about this worldview:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ki%20Tavo%3B%20The%20God%20of%20History/r/15](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ki%20Tavo%3B%20The%20God%20of%20History/r/15)
 
 
-(5) חשוב מכול: הסיפור היה בסיס הזהות. זהו, בעצם, ההבדל בין היסטוריה לזיכרון. היסטוריה היא התשובה לשאלה ״מה היה״; זיכרון הוא התשובה לשאלה ״מי אני״. אדם שלקה בשיטיון ואיבד את זיכרונו, איבד את זהותו; וכך גם אומה שאיבדה את זיכרונה.³, London: Head of Zeus, 2018. כשאנו מספרים את סיפור עברו של עמנו, אנו שבים ומחיים את זהותנו. בזכותו יש לנו הקשר המאפשר לנו להבין מי אנחנו בהווה ומה עלינו לעשות כדי להנחיל זהות זו לדורות העתיד.
+(5) חשוב מכול: הסיפור היה בסיס הזהות. זהו, בעצם, ההבדל בין היסטוריה לזיכרון. היסטוריה היא התשובה לשאלה ״מה היה״; זיכרון הוא התשובה לשאלה ״מי אני״. אדם שלקה בשיטיון ואיבד את זיכרונו, איבד את זהותו; וכך גם אומה שאיבדה את זיכרונה.³ כשאנו מספרים את סיפור עברו של עמנו, אנו שבים ומחיים את זהותנו. בזכותו יש לנו הקשר המאפשר לנו להבין מי אנחנו בהווה ומה עלינו לעשות כדי להנחיל זהות זו לדורות העתיד.
 
 footnotes:
-³ ההיסטוריון דייוויד אנדרס פרסם אך זה עתה ספר המחיל תובנה דומה על המערב בן זמננו: שיטיון תרבותי: איך איבד המערב את ההיסטוריה שלו ומדוע הוא עלול לאבד את כל השאר. ראו David Andress, Cultural Dementia: How the West Has Lost its History and Risks Losing Everything Else
+³ ההיסטוריון דייוויד אנדרס פרסם אך זה עתה ספר המחיל תובנה דומה על המערב בן זמננו: שיטיון תרבותי: איך איבד המערב את ההיסטוריה שלו ומדוע הוא עלול לאבד את כל השאר. ראו David Andress, Cultural Dementia: How the West Has Lost its History and Risks Losing Everything Else, London: Head of Zeus, 2018.
 
 
-5. Most importantly: The story was the basis of identity. Indeed, that is the difference between history and memory. History is an answer to the question, “What happened?” Memory is an answer to the question, “Who am I?” In Alzheimer’s Disease, when you lose your memory, you lose your identity. The same is true of a nation as a whole.³, subtitled *How the West Has Lost Its History and Risks Losing Everything Else* (London: Head of Zeus, 2018), applying a similar insight to the contemporary West. When we tell the story of our people’s past, we renew our identity. We have a context in which we can understand who we are in the present and what we must do to hand down our identity to the future.
+5. Most importantly: The story was the basis of identity. Indeed, that is the difference between history and memory. History is an answer to the question, “What happened?” Memory is an answer to the question, “Who am I?” In Alzheimer’s Disease, when you lose your memory, you lose your identity. The same is true of a nation as a whole.³ When we tell the story of our people’s past, we renew our identity. We have a context in which we can understand who we are in the present and what we must do to hand down our identity to the future.
 
 footnotes:
-³ The historian David Andress has just published a book, Cultural Dementia
+³ The historian David Andress has just published a book, Cultural Dementia, subtitled How the West Has Lost Its History and Risks Losing Everything Else (London: Head of Zeus, 2018), applying a similar insight to the contemporary West.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tavo; The God of History 16
@@ -13434,10 +13434,10 @@ footnotes:
 ⁴ יובל נח הררי, בספרו 21 מחשבות על המאה ה־21 (תל אביב: דביר, 2018), טוען בלהט נגד סיפורים, משמעויות וזהויות, ומציע במקומם את התודעה כבסיס לאנושיות שלנו ואת ההרהור כדרך לחיות עם היעדר המשמעות. עמדתו היא ניגודה הקוטבי של העמדה שאני מגולל פה. לאורך העת החדשה, יהודים — פילוסופים, מרקסיסטים, פוסטמודרניסטים, בודהיסטים — עמדו תכופות בראש ההתנגדות לזהות. הרב שלמה קרליבך ז״ל עמד על כך במימרתו הקולעת: ״אם מישהו אומר ׳אני קתולי׳, אני יודע שהוא קתולי. אם מישהו אומר ׳אני פרוטסטנטי׳, אני יודע שהוא פרוטסטנטי. אם מישהו אומר ׳אני רק אדם׳, אני יודע שהוא יהודי״.
 
 
-Since the 1960s, the West has been embarked on a second attempt to escape from identity, in favour not of the universal but the individual, in the belief that identity is something each of us freely creates for him- or herself. But identity is never created this way. It is always about membership in a group. Identity, like language, is essentially social.⁴y (London: Jonathan Cape, 2018), Yuval Harari argues passionately against stories, meanings, and identities and opts instead for consciousness as the basis of our humanity, and meditation as a way of living with meaninglessness. He takes a position diametrically opposed to everything argued for in this essay. In the modern age, Jews – whether as philosophers, Marxists, postmodernists, or Buddhists – have often been leaders of the opposition to identity. The late Shlomo Carlebach put it best: “If someone says, ‘I’m a Catholic,’ I know that’s a Catholic. If someone says, ‘I’m a Protestant,’ I know that’s a Protestant. If someone says, ‘I’m just a human being,’ I know that’s a Jew.”
+Since the 1960s, the West has been embarked on a second attempt to escape from identity, in favour not of the universal but the individual, in the belief that identity is something each of us freely creates for him- or herself. But identity is never created this way. It is always about membership in a group. Identity, like language, is essentially social.⁴
 
 footnotes:
-⁴ In his new book, 21 Lessons for the 21st Centur
+⁴ In his new book, 21 Lessons for the 21st Century (London: Jonathan Cape, 2018), Yuval Harari argues passionately against stories, meanings, and identities and opts instead for consciousness as the basis of our humanity, and meditation as a way of living with meaninglessness. He takes a position diametrically opposed to everything argued for in this essay. In the modern age, Jews – whether as philosophers, Marxists, postmodernists, or Buddhists – have often been leaders of the opposition to identity. The late Shlomo Carlebach put it best: “If someone says, ‘I’m a Catholic,’ I know that’s a Catholic. If someone says, ‘I’m a Protestant,’ I know that’s a Protestant. If someone says, ‘I’m just a human being,’ I know that’s a Jew.”
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tavo; The God of History 20
@@ -13467,16 +13467,16 @@ What was happening in Jerusalem when people brought their first fruits was of im
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ki%20Tavo%3B%20The%20God%20of%20History/r/22](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Ki%20Tavo%3B%20The%20God%20of%20History/r/22)
 
 
-כמובן, לא כל הזהויות דומות. לַזֶהות היהודית ולזהויות נוספות השואבות השראה מהתנ״ך אופייני מה שהפסיכולוג דן מק׳אדמס מכנה ״העצמי הגאולי״.⁵, Oxford: Oxford University Press, 2006. אנשים בעלי סוג זה של זהות, הוא אומר, ״מעצבים את חייהם כסיפור על גיבור מוכשר הנתקל בילדותו בסבלם של אחרים, מפתח בנעוריו אמונות מוסריות חזקות, ובשנות בגרותו חותר בהתמדה קדימה ולמעלה מתוך ביטחון שחוויות שליליות סופן להיגאל״. יותר מסוגים אחרים של סיפורי חיים, העצמי הגאולי ״מגלם את האמונה שאפשר להתגבר על דברים רעים, ומאשר את מחויבותו של המספֵּר לבניית עולם טוב יותר״.
+כמובן, לא כל הזהויות דומות. לַזֶהות היהודית ולזהויות נוספות השואבות השראה מהתנ״ך אופייני מה שהפסיכולוג דן מק׳אדמס מכנה ״העצמי הגאולי״.⁵ אנשים בעלי סוג זה של זהות, הוא אומר, ״מעצבים את חייהם כסיפור על גיבור מוכשר הנתקל בילדותו בסבלם של אחרים, מפתח בנעוריו אמונות מוסריות חזקות, ובשנות בגרותו חותר בהתמדה קדימה ולמעלה מתוך ביטחון שחוויות שליליות סופן להיגאל״. יותר מסוגים אחרים של סיפורי חיים, העצמי הגאולי ״מגלם את האמונה שאפשר להתגבר על דברים רעים, ומאשר את מחויבותו של המספֵּר לבניית עולם טוב יותר״.
 
 footnotes:
-⁵ Dan McAdams, The Redemptive Self: Stories Americans Live By
+⁵ Dan McAdams, The Redemptive Self: Stories Americans Live By, Oxford: Oxford University Press, 2006.
 
 
-Clearly, not all identities are the same. Characteristic of Jewish identities and others inspired by the Hebrew Bible are what Dan McAdams calls “the redemptive self.”⁵ (Oxford: Oxford University Press, 2006). People with this kind of identity, he says, “shape their lives into a narrative about how a gifted hero encounters the suffering of others as a child, develops strong moral convictions as an adolescent, and moves steadily upward and onward in the adult years, confident that negative experiences will ultimately be redeemed.” More than other kinds of life story, the redemptive self embodies the “belief that bad things can be overcome and affirms the narrator’s commitment to building a better world.”
+Clearly, not all identities are the same. Characteristic of Jewish identities and others inspired by the Hebrew Bible are what Dan McAdams calls “the redemptive self.”⁵ People with this kind of identity, he says, “shape their lives into a narrative about how a gifted hero encounters the suffering of others as a child, develops strong moral convictions as an adolescent, and moves steadily upward and onward in the adult years, confident that negative experiences will ultimately be redeemed.” More than other kinds of life story, the redemptive self embodies the “belief that bad things can be overcome and affirms the narrator’s commitment to building a better world.”
 
 footnotes:
-⁵ Dan McAdams, The Redemptive Self: Stories Americans Live By
+⁵ Dan McAdams, The Redemptive Self: Stories Americans Live By (Oxford: Oxford University Press, 2006).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Ki Tavo; The God of History 23
@@ -13684,10 +13684,10 @@ footnotes:
 ¹ אומנם חז״ל דרשו כי בסיני ה׳ כפה את הברית על העם, ובלשונם — ״כפה עליהם הר כגיגית״. אך הגמרא שם (שבת פח ע״א) תמהה מייד אם אין הדבר פותח פתח לערעור על סמכות התורה, ועונה כי העם חזר וקיבל את התורה מרצונו ״בימי אחשוורוש״. אם כן, השאלה איננה אם ניתנה הסכמה חופשית אלא רק מתי ניתנה.
 
 
-This is the first time in history that we encounter the phenomenon enshrined in the American Declaration of Independence, namely “the consent of the governed.” God only spoke the Ten Commandments after the people had signalled that they had given their consent to be bound by His word. God does not impose His rule by force.¹ was there free consent? At Sinai, covenant-making became mutual. Both sides had to agree.
+This is the first time in history that we encounter the phenomenon enshrined in the American Declaration of Independence, namely “the consent of the governed.” God only spoke the Ten Commandments after the people had signalled that they had given their consent to be bound by His word. God does not impose His rule by force.¹ At Sinai, covenant-making became mutual. Both sides had to agree.
 
 footnotes:
-¹ Of course, the Babylonian Talmud argues that at Sinai God did impose the covenant by force, namely by “suspending the mountain” over the people’s heads. But the Talmud then immediately notes that “this constitutes a fundamental challenge to the authority of the Torah” and concludes that the people finally accepted the Torah voluntarily “in the days of Ahasuerus” (Shabbat 88a). The only question, therefore, is: When
+¹ Of course, the Babylonian Talmud argues that at Sinai God did impose the covenant by force, namely by “suspending the mountain” over the people’s heads. But the Talmud then immediately notes that “this constitutes a fundamental challenge to the authority of the Torah” and concludes that the people finally accepted the Torah voluntarily “in the days of Ahasuerus” (Shabbat 88a). The only question, therefore, is: When was there free consent?
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Nitzavim; The World Is Waiting for You 17
@@ -13783,16 +13783,16 @@ Then in a lightning-flash of insight, I thought: What if I turn the entire scena
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Nitzavim%3B%20The%20World%20Is%20Waiting%20for%20You/r/25](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Nitzavim%3B%20The%20World%20Is%20Waiting%20for%20You/r/25)
 
 
-התחלתי לנסח זאת ככללים לחיים. אל תחכה שישבחו אותך: שבַּח אחרים. אל תחכה שיכבדו אותך: כבד אחרים. אל תעמוד ביציע ותבקר את אלה שעושים: עשה בעצמך משהו שישנה את פני הדברים לטובה. אל תחכה שהעולם ישתנה: התחל בתהליך בעצמך, וכך תגייס אליו אחרים. יש משפט המיוחס למהטמה גנדי (הוא מעולם לא אמר אותו,², 29.8.2011. הדברים הקרובים ביותר לכך שאמר גנדי היו אלה: ״אם נוכל לשנות את עצמנו, הנטיות בעולם ישתנו גם הן. כשאדם משנה את טבעו שלו, משתנה גם עמדת העולם כלפיו... אל נחכה לראות מה אחרים עושים״. אבל בעולם מקביל ייתכן בהחלט שאמר): ״היה אתה עצמך השינוי שאתה רוצה שיקרה בעולם״. קח את היוזמה.
+התחלתי לנסח זאת ככללים לחיים. אל תחכה שישבחו אותך: שבַּח אחרים. אל תחכה שיכבדו אותך: כבד אחרים. אל תעמוד ביציע ותבקר את אלה שעושים: עשה בעצמך משהו שישנה את פני הדברים לטובה. אל תחכה שהעולם ישתנה: התחל בתהליך בעצמך, וכך תגייס אליו אחרים. יש משפט המיוחס למהטמה גנדי (הוא מעולם לא אמר אותו,² אבל בעולם מקביל ייתכן בהחלט שאמר): ״היה אתה עצמך השינוי שאתה רוצה שיקרה בעולם״. קח את היוזמה.
 
 footnotes:
-² ראו Brian Morton, ״Falser Words Were Never Spoken״, New York Times
+² ראו Brian Morton, ״Falser Words Were Never Spoken״, New York Times, 29.8.2011. הדברים הקרובים ביותר לכך שאמר גנדי היו אלה: ״אם נוכל לשנות את עצמנו, הנטיות בעולם ישתנו גם הן. כשאדם משנה את טבעו שלו, משתנה גם עמדת העולם כלפיו... אל נחכה לראות מה אחרים עושים״.
 
 
-I began to formulate it as an ethic. Don’t wait to be praised: Praise others. Don’t wait to be respected: Respect others. Don’t stand on the sidelines, criticising others. Do something yourself to make things better. Don’t wait for the world to change: Begin the process yourself, and then win others to the cause. There is a statement attributed to Gandhi (actually he never said it,², August 29, 2011. The closest he came was, “If we could change ourselves, the tendencies in the world would also change. As a man changes his own nature, so does the attitude of the world change towards him.… We need not wait to see what others do.” but in a parallel universe he might have done): “Be the change you seek in the world.” Take the initiative.
+I began to formulate it as an ethic. Don’t wait to be praised: Praise others. Don’t wait to be respected: Respect others. Don’t stand on the sidelines, criticising others. Do something yourself to make things better. Don’t wait for the world to change: Begin the process yourself, and then win others to the cause. There is a statement attributed to Gandhi (actually he never said it,² but in a parallel universe he might have done): “Be the change you seek in the world.” Take the initiative.
 
 footnotes:
-² See Brian Morton, “Falser Words Were Never Spoken,” New York Times
+² See Brian Morton, “Falser Words Were Never Spoken,” New York Times, August 29, 2011. The closest he came was, “If we could change ourselves, the tendencies in the world would also change. As a man changes his own nature, so does the attitude of the world change towards him.… We need not wait to see what others do.”
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Nitzavim; The World Is Waiting for You 26
@@ -13912,10 +13912,10 @@ To understand what Moses epitomises at the end of his life, two closely related 
 המושג השני, הקשור לראשון, הוא ״ההר השני״, שטבע דייוויד בְּרוּק. הוא דיבר עם אנשים בני יותר משבעים, ומצא דפוס אופייני. בשלב מוקדם בחייהם הם זיהו את ההר שהם עתידים לטפס עליו: את משימת חייהם. היו להם שאיפות מסוימות לגבי משפחה וקריירה. היה להם חזון בדבר ה״עצמי״ שהם רוצים להיות. בהיותם בני שבעים, חלקם כבר הגיעו להר שלהם והיו מאושרים. אחרים הגיעו לראש ההר אך התאכזבו במעט או ברב. ועוד אחרים לא הצליחו להעפיל.
 
 
-The second and related idea is David Brooks’ concept of the second mountain.¹ (New York: Random House, 2019). Speaking to people over seventy, he found that early in their lives they had identified the mountain they were going to climb. They had specific aspirations about family and career. They had a vision of the self they wanted to become. By age seventy, some had achieved it and were happy. Others had achieved it only to find it not entirely satisfying. Yet others had been knocked off the mountain by misfortune.
+The second and related idea is David Brooks’ concept of the second mountain.¹ Speaking to people over seventy, he found that early in their lives they had identified the mountain they were going to climb. They had specific aspirations about family and career. They had a vision of the self they wanted to become. By age seventy, some had achieved it and were happy. Others had achieved it only to find it not entirely satisfying. Yet others had been knocked off the mountain by misfortune.
 
 footnotes:
-¹ See David Brooks, The Second Mountain
+¹ See David Brooks, The Second Mountain (New York: Random House, 2019).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Vayelekh; The Second Mountain 7
@@ -14076,16 +14076,16 @@ In March 2015 I had a public conversation at Yale with the university’s Presid
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Haazinu%3B%20Emotional%20Intelligence/r/3](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Haazinu%3B%20Emotional%20Intelligence/r/3)
 
 
-אבל באירוע ההוא הדהד קולו של מיתר רגשי נוסף. ייל היא אחת האוניברסיטאות הגדולות בעולם. אך היו ימים, לא כל כך מזמן, משנות העשרים עד שנות השישים, שיצא לה שם של אוניברסיטה המסתייגת עד כדי עוינות מנוכחותם של יהודים בקרב תלמידיה ובסגל שלה.¹, New Haven: Yale University Press, 1988. לשמחתנו פני הדברים השתנו מאז שנות השישים, עת הוציא נשיא האוניברסיטה דאז א׳ וויטני גריזוולד צו שאסר להכניס את שאלת הדת לשיקולי הקבלה לייל. כיום פתוחים שערי האוניברסיטה לרווחה לסטודנטים וסטודנטיות בלי הבדלי דת ומוצא. כשהנשיא דהיום ציין זאת בדבריו, הוא הוסיף שלא רק שהאוניברסיטה מארחת היום רב יהודי, גם הוא עצמו, סאלוביי, יהודי, נצר לשושלת רבנים. סאלוביי הוא עיבוד אנגלי לשם סולובייצ׳יק.
+אבל באירוע ההוא הדהד קולו של מיתר רגשי נוסף. ייל היא אחת האוניברסיטאות הגדולות בעולם. אך היו ימים, לא כל כך מזמן, משנות העשרים עד שנות השישים, שיצא לה שם של אוניברסיטה המסתייגת עד כדי עוינות מנוכחותם של יהודים בקרב תלמידיה ובסגל שלה.¹ לשמחתנו פני הדברים השתנו מאז שנות השישים, עת הוציא נשיא האוניברסיטה דאז א׳ וויטני גריזוולד צו שאסר להכניס את שאלת הדת לשיקולי הקבלה לייל. כיום פתוחים שערי האוניברסיטה לרווחה לסטודנטים וסטודנטיות בלי הבדלי דת ומוצא. כשהנשיא דהיום ציין זאת בדבריו, הוא הוסיף שלא רק שהאוניברסיטה מארחת היום רב יהודי, גם הוא עצמו, סאלוביי, יהודי, נצר לשושלת רבנים. סאלוביי הוא עיבוד אנגלי לשם סולובייצ׳יק.
 
 footnotes:
-¹ Dan A. Oren, Joining the Club: A History of Jews and Yale
+¹ Dan A. Oren, Joining the Club: A History of Jews and Yale, New Haven: Yale University Press, 1988.
 
 
-But it had another emotional resonance. Yale is one the world’s great universities. Yet there was a time, between the 1920s and 1960s, when it had a reputation for being guarded about, even quietly hostile to, the presence of Jews among its students and staff.¹ (New Haven: Yale University Press, 1988). Happily that has not been the case since 1960 when its president, A. Whitney Griswold, issued a directive that religion should play no role in the admissions process. Today it is warmly welcoming to people of all faiths and ethnicities. Noting that fact, the president pointed out that not only was Yale that afternoon hosting a rabbi, but he too – Salovey – was Jewish and the descendant of a great rabbinic dynasty. Salovey is an Anglicisation of the name Soloveitchik.
+But it had another emotional resonance. Yale is one the world’s great universities. Yet there was a time, between the 1920s and 1960s, when it had a reputation for being guarded about, even quietly hostile to, the presence of Jews among its students and staff.¹ Happily that has not been the case since 1960 when its president, A. Whitney Griswold, issued a directive that religion should play no role in the admissions process. Today it is warmly welcoming to people of all faiths and ethnicities. Noting that fact, the president pointed out that not only was Yale that afternoon hosting a rabbi, but he too – Salovey – was Jewish and the descendant of a great rabbinic dynasty. Salovey is an Anglicisation of the name Soloveitchik.
 
 footnotes:
-¹ Dan A. Oren, Joining the Club: A History of Jews and Yale
+¹ Dan A. Oren, Joining the Club: A History of Jews and Yale (New Haven: Yale University Press, 1988).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Haazinu; Emotional Intelligence 4
@@ -14104,16 +14104,16 @@ Thinking back to that occasion, I wondered whether there was a more than merely 
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Haazinu%3B%20Emotional%20Intelligence/r/5](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Haazinu%3B%20Emotional%20Intelligence/r/5)
 
 
-ובכן, יש קשר, והוא עתיר משמעות ופשר. תרומתו הגדולה של פיטר סאלוביי למחשבת זמננו הוא המושג שהוא פיתח עם ג׳ון מאייר במאמר משנת 1989 שהיה לציון דרך,², 9, 3 (1989), pp. 185–211. הלוא הוא המושג **אינטליגנציה רגשית**, שהונחל לציבור הרחב ב־1995 ברב־המכר של דניאל גולמן שנשא כותרת זו.
+ובכן, יש קשר, והוא עתיר משמעות ופשר. תרומתו הגדולה של פיטר סאלוביי למחשבת זמננו הוא המושג שהוא פיתח עם ג׳ון מאייר במאמר משנת 1989 שהיה לציון דרך,² הלוא הוא המושג **אינטליגנציה רגשית**, שהונחל לציבור הרחב ב־1995 ברב־המכר של דניאל גולמן שנשא כותרת זו.
 
 footnotes:
-² Peter Salovey and John D. Mayer, ״Emotional Intelligence״, Imagination, Cognition and Personality
+² Peter Salovey and John D. Mayer, ״Emotional Intelligence״, Imagination, Cognition and Personality, 9, 3 (1989), pp. 185–211.
 
 
-There is, and it is significant. Peter Salovey’s great contribution to the thought of our time is the concept he formulated together with John Mayer in a landmark 1989 article,², 9, no. 3 (1989): 185–211. namely emotional intelligence – popularised in 1995 by Daniel Goleman’s best-selling book of the same title.
+There is, and it is significant. Peter Salovey’s great contribution to the thought of our time is the concept he formulated together with John Mayer in a landmark 1989 article,² namely emotional intelligence – popularised in 1995 by Daniel Goleman’s best-selling book of the same title.
 
 footnotes:
-² P. Salovey and J. D. Mayer, “Emotional Intelligence,” Imagination, Cognition and Personality
+² P. Salovey and J. D. Mayer, “Emotional Intelligence,” Imagination, Cognition and Personality, 9, no. 3 (1989): 185–211.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Haazinu; Emotional Intelligence 6
@@ -14121,16 +14121,16 @@ footnotes:
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Haazinu%3B%20Emotional%20Intelligence/r/6](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Haazinu%3B%20Emotional%20Intelligence/r/6)
 
 
-לאורך עשרות שנים מושג ״מנת המשכל״, איי־קיו, הציב מערכת מסוימת של מבחני שכל והיגיון כמדד הראשי לאינטליגנציה, בינה. האינטליגנציה שנמדדה בהם נחשבה למנבא הטוב ביותר ליכולת לשמש, לדוגמה, קצין בצבא. את הפרדיגמה הזאת שבר פסיכולוג יהודי מבריק נוסף בן זמננו, הווארד גרדנר (מאוניברסיטת הרווארד). הוא העלה את רעיון ריבוי האינטליגנציות.³, New York: Basic Books, 1983. פתרון חידות מילוליות, לוגיות ומתמטיות, הראה, אינו הכישרון הקובע היחיד.
+לאורך עשרות שנים מושג ״מנת המשכל״, איי־קיו, הציב מערכת מסוימת של מבחני שכל והיגיון כמדד הראשי לאינטליגנציה, בינה. האינטליגנציה שנמדדה בהם נחשבה למנבא הטוב ביותר ליכולת לשמש, לדוגמה, קצין בצבא. את הפרדיגמה הזאת שבר פסיכולוג יהודי מבריק נוסף בן זמננו, הווארד גרדנר (מאוניברסיטת הרווארד). הוא העלה את רעיון ריבוי האינטליגנציות.³ פתרון חידות מילוליות, לוגיות ומתמטיות, הראה, אינו הכישרון הקובע היחיד.
 
 footnotes:
-³ Howard Gardner, Frames of Mind: The Theory of Multiple Intelligences
+³ Howard Gardner, Frames of Mind: The Theory of Multiple Intelligences, New York: Basic Books, 1983.
 
 
-For many decades, intelligence as measured by IQ (intelligence quotient) tests was viewed as the best indicator of ability and used, for example, to determine promotion in military rank. These tests focused on a specific set of cognitive and reasoning skills as the primary measure of intelligence. It took another brilliant Jewish psychologist of our time, Howard Gardner (of Harvard), to break this paradigm and argue for the idea of multiple intelligences.³ (New York: Basic Books, 1983). Solving puzzles is not the only skill that matters.
+For many decades, intelligence as measured by IQ (intelligence quotient) tests was viewed as the best indicator of ability and used, for example, to determine promotion in military rank. These tests focused on a specific set of cognitive and reasoning skills as the primary measure of intelligence. It took another brilliant Jewish psychologist of our time, Howard Gardner (of Harvard), to break this paradigm and argue for the idea of multiple intelligences.³ Solving puzzles is not the only skill that matters.
 
 footnotes:
-³ Howard Gardner, Frames of Mind: The Theory of Multiple Intelligences
+³ Howard Gardner, Frames of Mind: The Theory of Multiple Intelligences (New York: Basic Books, 1983).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Haazinu; Emotional Intelligence 7
@@ -14160,16 +14160,16 @@ Emotions matter. They guide our choices. They move us to action. Intellect alone
 [https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Haazinu%3B%20Emotional%20Intelligence/r/9](https://torahapp.org/share/book/Judaism%27s%20Life%20Changing%20Ideas%3B%20A%20Weekly%20Reading%20of%20the%20Jewish%20Bible/s/Haazinu%3B%20Emotional%20Intelligence/r/9)
 
 
-על הנקודה הזו בדיוק, הצורך בבינה רגשית, דיבר הרב סולובייצ׳יק באחת המרגשות בדרשותיו, ״הספד לרבנית מטאלנא״.⁴, 17, 2 (1978), pp. 73–83. טעות היא לחשוב, כותב הרב, שיש רק מסורת יהודית אחת העוברת מדור לדור. יש שתיים: זו שמנחילים האבות, וזו שמנחילות האימהות. הוא מצטט את הפתגם הידוע מספר משלי, ״שְׁמַע בְּנִי מוּסַר אָבִיךָ, וְאַל תִּטֹּשׁ תּוֹרַת אִמֶּךָ״ (א, ח). מוסר האב ותורת האם הם שני פתילים שונים הנשזרים יחדיו באישיות הדתית.
+על הנקודה הזו בדיוק, הצורך בבינה רגשית, דיבר הרב סולובייצ׳יק באחת המרגשות בדרשותיו, ״הספד לרבנית מטאלנא״.⁴ טעות היא לחשוב, כותב הרב, שיש רק מסורת יהודית אחת העוברת מדור לדור. יש שתיים: זו שמנחילים האבות, וזו שמנחילות האימהות. הוא מצטט את הפתגם הידוע מספר משלי, ״שְׁמַע בְּנִי מוּסַר אָבִיךָ, וְאַל תִּטֹּשׁ תּוֹרַת אִמֶּךָ״ (א, ח). מוסר האב ותורת האם הם שני פתילים שונים הנשזרים יחדיו באישיות הדתית.
 
 footnotes:
-⁴ Joseph B. Soloveitchik, ״A Tribute to the Rebbetzin of Talne״, Tradition
+⁴ Joseph B. Soloveitchik, ״A Tribute to the Rebbetzin of Talne״, Tradition, 17, 2 (1978), pp. 73–83.
 
 
-It was precisely this point – the need for emotional intelligence – about which Rabbi Soloveitchik spoke in one of his most moving addresses, “A Tribute to the Rebbetzin of Talne.”⁴, 17:2 (1978): 73–83. People, he said, are mistaken when they think there is only one *mesora*, one Jewish tradition handed on through the generations. In fact, he said, there are two: one handed down by fathers, the other by mothers. He quoted the famous verse from Proverbs 1:8, “Listen, my son, to the instruction of your father (*musar avikha*), and do not forsake the teaching of your mother (*torat imekha*).” These are two distinct but interwoven strands of the religious personality.
+It was precisely this point – the need for emotional intelligence – about which Rabbi Soloveitchik spoke in one of his most moving addresses, “A Tribute to the Rebbetzin of Talne.”⁴ People, he said, are mistaken when they think there is only one *mesora*, one Jewish tradition handed on through the generations. In fact, he said, there are two: one handed down by fathers, the other by mothers. He quoted the famous verse from Proverbs 1:8, “Listen, my son, to the instruction of your father (*musar avikha*), and do not forsake the teaching of your mother (*torat imekha*).” These are two distinct but interwoven strands of the religious personality.
 
 footnotes:
-⁴ Joseph B. Soloveitchik, “A Tribute to the Rebbetzin of Talne,” Tradition
+⁴ Joseph B. Soloveitchik, “A Tribute to the Rebbetzin of Talne,” Tradition, 17:2 (1978): 73–83.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Haazinu; Emotional Intelligence 10
@@ -14222,10 +14222,10 @@ footnotes:
 ⁶ אף כי שורה של הוגים וחוקרים הצביעה על עליונות האינטליגנציה הרגשית הנשית. ראו סיימון בארון־כהן, ההבדל המהותי: גברים, נשים והמוח הגברי הקיצוני, מאנגלית: יוסי מילוא, תל אביב: עם עובד, תשס״ו; סטיבן פינקר, הלוח החלק: על הכחשת טבעו המולד של האדם בימינו, מאנגלית: עמנואל לוטם, תל אביב: מטר, תשס״ה. ראו גם קרול גיליגן, בקול שונה: התיאוריה הפסיכולוגית והתפתחות האישה, מאנגלית: נעמי בן־חיים, תל אביב: ספריית פועלים, תשנ״ו.
 
 
-Speaking personally, I am disinclined to think of this in terms of a male-female dichotomy.⁶ (New York: Allen Lane, 2002); Simon Baron Cohen, *The Essential Difference* (New York: Penguin, 2004). See also Carol Gilligan’s classic, *In a Different Voice* (Harvard University Press, 1982). We are all called on to develop both sensibilities. But they are radically different. Halakha is part of *Torat Kohanim*, Judaism’s priestly voice. In the Torah, its key verbs are *lehavdil*, to distinguish/analyse/categorise, and *lehorot*, to instruct/guide/issue a ruling. But in Judaism there is also a prophetic voice. The key words for the prophet are *tzedek umishpat*, righteousness and justice, and *ḥesed veraḥamim*, kindness and compassion. These are about I-Thou relationships, between humans, and between us and God.
+Speaking personally, I am disinclined to think of this in terms of a male-female dichotomy.⁶ We are all called on to develop both sensibilities. But they are radically different. Halakha is part of *Torat Kohanim*, Judaism’s priestly voice. In the Torah, its key verbs are *lehavdil*, to distinguish/analyse/categorise, and *lehorot*, to instruct/guide/issue a ruling. But in Judaism there is also a prophetic voice. The key words for the prophet are *tzedek umishpat*, righteousness and justice, and *ḥesed veraḥamim*, kindness and compassion. These are about I-Thou relationships, between humans, and between us and God.
 
 footnotes:
-⁶ There are, to be sure, serious thinkers who have made just this claim, about the superior emotional intelligence of women. See Steven Pinker, The Blank Slate
+⁶ There are, to be sure, serious thinkers who have made just this claim, about the superior emotional intelligence of women. See Steven Pinker, The Blank Slate (New York: Allen Lane, 2002); Simon Baron Cohen, The Essential Difference (New York: Penguin, 2004). See also Carol Gilligan’s classic, In a Different Voice (Harvard University Press, 1982).
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, Haazinu; Emotional Intelligence 14
@@ -14559,10 +14559,10 @@ footnotes:
 ³ הלכות תשובה ה, ב.
 
 
-Maimonides writes in his law code that “every human being can become righteous like Moses our teacher or wicked like Jeroboam.”², *Hilkhot Teshuva* 5:2. That is an astonishing sentence. There only ever was one Moses. The Torah says so. Yet what Maimonides is saying is clear. Prophetically, there was only one Moses. But morally, the choice lies before us every time we make a decision that will affect the lives of others. That Moses was mortal, that the greatest leader who ever lived did not see his mission completed, that even he was capable of making a mistake, is the most profound gift God could give each of us.
+Maimonides writes in his law code that “every human being can become righteous like Moses our teacher or wicked like Jeroboam.”² That is an astonishing sentence. There only ever was one Moses. The Torah says so. Yet what Maimonides is saying is clear. Prophetically, there was only one Moses. But morally, the choice lies before us every time we make a decision that will affect the lives of others. That Moses was mortal, that the greatest leader who ever lived did not see his mission completed, that even he was capable of making a mistake, is the most profound gift God could give each of us.
 
 footnotes:
-² Mishneh Torah
+² Mishneh Torah, Hilkhot Teshuva 5:2.
 
 
 ###### Judaism's Life Changing Ideas; A Weekly Reading of the Jewish Bible, VeZot HaBerakha; Unfinished Symphony 19

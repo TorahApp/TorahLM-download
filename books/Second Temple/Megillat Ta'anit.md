@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Warsaw, 1874 (Segments: 79, License: Public Domain)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 43)
+Version (En): Megillat Taanit, trans. Solomon Zeitlin; Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 43)
 
 
 ## Nisan

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Chizkuni (Segments: 5837, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 5529)
+Version (En): Chizkuni, translated and annotated by Eliyahu Munk; Sefaria Community Translation (Segments: 5528)
 
 # Chizkuni — part 1 of 2
 
@@ -1962,9 +1962,6 @@ According to Rashi, this was a westerly wind. This sounds logical as the seat of
 
 
 **[השיאני ואכל** ומשפט לשון הקדש כשתהיה התנועה באות הבא אחר הוי״‎ו יפתחוהו].
-
-
-[Explicação gramatical em relação à língua sagrada: Quando a vogal estiver na letra que segue o vav, ela será aberta.]
 
 
 ###### Chizkuni, Genesis 3:14:1

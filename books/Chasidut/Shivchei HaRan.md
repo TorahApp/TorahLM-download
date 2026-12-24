@@ -108,10 +108,10 @@ It is self-evident that these ways are precious and holy. Every man can follow t
 וַאֲפִילוּ הַפָּחוּת שֶׁבְּיִשְׂרָאֵל אִם יִרְצֶה לָחוּס עַל חַיָּיו וְלַחְשֹׁב עַל תַּכְלִיתוֹ הַנִּצְחִי, וְיַרְגִּיל עַצְמוֹ לָלֶכֶת בִּנְתִיבוֹת וּדְרָכִים הַלָּלוּ הַמְּבֹאָרִים פֹּה, בְּוַדַּאי יִּזְכֶּה לְחַיֵּי עוֹלָם, וְיוּכַל לָבֹא לְמַעֲלוֹת גְּבוֹהוֹת קְדוֹשׁוֹת כְּחַד מִבְּנֵי עֲלִיָּה. אִם יִהְיֶה חָזָק בְּדַעְתּוֹ לֶאֱחֹז דַּרְכּוֹ הַטּוֹב תָּמִיד, כְּיָתֵד חָזָק בַּל יִמּוֹט, כְּכָל הַמְּבֹאָר פֹּה לְקַמָּן.
 
 
-No matter how low you are, you can follow the paths charted here. Have pity on your soul and consider your true purpose, and you will be worthy of eternal life, soaring like the Children of the Highest Abode.¹. Cf. *Sukkah* 45b; *Sanhedrin* 97b. Just be firm in your conviction, like a firmly-driven stake that cannot be moved, never straying from the path mapped out in this book.
+No matter how low you are, you can follow the paths charted here. Have pity on your soul and consider your true purpose, and you will be worthy of eternal life, soaring like the Children of the Highest Abode.¹ Just be firm in your conviction, like a firmly-driven stake that cannot be moved, never straying from the path mapped out in this book.
 
 footnotes:
-¹ Bnei Aliyah
+¹ Bnei Aliyah. Cf. Sukkah 45b; Sanhedrin 97b.
 
 
 ###### Shivchei HaRan, Introduction 9
@@ -227,10 +227,10 @@ We once heard of a great tzaddik who swallowed his food without chewing it, and 
 גַּם בִּהְיוֹתוֹ יוֹשֵׁב לִפְנֵי רַבּוֹ לִלְמֹד בִּימֵי קַטְנוּתוֹ, הָיָה רוֹצֶה תָּמִיד לְקַיֵּם: "שִׁוִּיתִי ה' לְנֶגְדִּי תָמִיד" וְהָיָה מִתְיַגֵּעַ לְצַיֵּר נֶגֶד עֵינָיו שֵׁם: "הוי"ה" בָּרוּךְ הוּא, וּמֵחֲמַת שֶׁהָיְתָה מַחֲשַׁבְתּוֹ טְרוּדָה בָּזֶה לֹא הָיָה יוֹדֵעַ מַה שֶּׁלּוֹמֵד וְהָיָה רַבּוֹ כּוֹעֵס עָלָיו.
 
 
-As a young child, the Rebbe wanted to literally fulfill the verse, “I have set God before me constantly” (Psalms 16:8). He continually tried to depict God’s Ineffable Name². before his eyes, even while studying with his tutor. His thoughts were so occupied that he often did not know his lessons, making his teacher very angry.
+As a young child, the Rebbe wanted to literally fulfill the verse, “I have set God before me constantly” (Psalms 16:8). He continually tried to depict God’s Ineffable Name² before his eyes, even while studying with his tutor. His thoughts were so occupied that he often did not know his lessons, making his teacher very angry.
 
 footnotes:
-² The four letters of the Tetragrammaton, YHVH
+² The four letters of the Tetragrammaton, YHVH.
 
 
 ###### Shivchei HaRan 2:2
@@ -255,12 +255,12 @@ Despite this, the Rebbe acted like a normal child his age – playing, jumping a
 אַחַר־כָּךְ נִתְגַּדֵּל יוֹתֵר וּכְשֶׁנַּעֲשָׂה בַּר־מִצְוָה, קָרָא אוֹתוֹ דּוֹדוֹ הַרַב הַקָּדוֹשׁ מוֹרֵנוּ הָרַב אֶפְרַיִם זצ"ל (אַב־בֵּית־דִּין דְּקְהִלַּת קֹדֶשׁ סִידִילְקוֹב) וְאָמַר לוֹ הַפָּסוּק: "אֲנִי הַיּוֹם יְלִדְתִּיךָ". כִּי זֶה נֶאֱמַר עַל הַיּוֹם שֶׁהָאָדָם נַעֲשֶׂה בַּר־מִצְוָה (כַּמּוּבָא בַּסְּפָרִים). וְאָמַר לוֹ קְצָת מְעַט דִּבְרֵי מוּסָר. וְהָיָה יָקָר בְּעֵינָיו מְאֹד מְאֹד "כְּמוֹצֵא שָׁלָל רָב".
 
 
-When he became bar mitzvah,³, the first day of Nisan 5532 (April 4, 1772); therefore his bar mitzvah occurred on *Rosh Chodesh* Nisan 5545 (March 11, 1785). This was also a Shabbat, during the Torah reading of *Vayikra*. his uncle, Rabbi Ephraim of Sudylkov,⁴ ("The Flag of Ephraim's Camp"). called him and pronounced over him the verse, “Today I have begotten you” (Psalms 2:7).⁵ ad loc., that this infers leadership of Israel. This verse speaks of the day a person becomes bar mitzvah, as discussed in the holy literature (cf. *Zohar Chadash* 10c). His uncle then spoke to him briefly regarding religious devotion, and these words were as dear to the Rebbe as if he had found a great treasure (Psalms 119:162).
+When he became bar mitzvah,³ his uncle, Rabbi Ephraim of Sudylkov,⁴ called him and pronounced over him the verse, “Today I have begotten you” (Psalms 2:7).⁵ This verse speaks of the day a person becomes bar mitzvah, as discussed in the holy literature (cf. *Zohar Chadash* 10c). His uncle then spoke to him briefly regarding religious devotion, and these words were as dear to the Rebbe as if he had found a great treasure (Psalms 119:162).
 
 footnotes:
-³ On his thirteenth birthday. Rebbe Nachman was born on the Shabbat of Rosh Chodesh
-⁴ Rabbi Moshe Chaim Ephraim (1746-1800) was the grandson and disciple of the Baal Shem Tov and author of the classic Chassidic work, Degel Machaneh Ephraim
-⁵ Cf. Rashi
+³ On his thirteenth birthday. Rebbe Nachman was born on the Shabbat of Rosh Chodesh, the first day of Nisan 5532 (April 4, 1772); therefore his bar mitzvah occurred on Rosh Chodesh Nisan 5545 (March 11, 1785). This was also a Shabbat, during the Torah reading of Vayikra.
+⁴ Rabbi Moshe Chaim Ephraim (1746-1800) was the grandson and disciple of the Baal Shem Tov and author of the classic Chassidic work, Degel Machaneh Ephraim ("The Flag of Ephraim's Camp").
+⁵ Cf. Rashi ad loc., that this infers leadership of Israel.
 
 
 ###### Shivchei HaRan 3:2
@@ -288,10 +288,10 @@ footnotes:
 גַּם בִּימֵי קַטְנוּתוֹ, הִתְחִיל לְהַתְמִיד מְאֹד מְאֹד בְּלִמּוּדוֹ, וְהָיָה מְשַׁלֵּם לְהַמְלַמֵּד מִכִּיסוֹ שְׁלֹשָׁה גְּדוֹלִים [סוג מטבע] בְּעַד כָּל דַּף גְּמָרָא שֶׁהָיָה לוֹמֵד עִמּוֹ, מִלְּבַד הַשְּׂכַר לִמּוּד שֶׁהָיָה אָבִיו מְשַׁלֵּם לְהַמְלַמֵּד, הָיָה הוּא בְּעַצְמוֹ ז"ל נוֹתֵן לְהַמְלַמֵּד מִשֶּׁלּוֹ שְׁלשָׁה גְּדוֹלִים בְּעַד כָּל דַּף וָדַף, כְּדֵי שֶׁהַמְלַמֵּד יַכְרִיחַ עַצְמוֹ לִלְמֹד עִמּוֹ הַרְבֵּה דַּפִּין גְּמָרָא בְּכָל יוֹם. וְכֵן הָיָה, שֶׁהָיָה הַמְלַמֵּד לוֹמֵד עִמּוֹ כַּמָּה וְכַמָּה דַּפִּין בְּכָל יוֹם וָיוֹם וְהוּא הָיָה מְשַׁלֵּם לוֹ כַּנַּ"ל ג' גְּדוֹלִים בְּעַד כָּל דַּף וָדַף מִלְּבַד הַשְַּׂכר־לִמּוּד.
 
 
-While still a child, the Rebbe began to devote every possible moment to his sacred studies. He would pay his tutor three silver coins⁷, meaning large coins. out of his own pocket for each page of Gemara⁸ taught. This was in addition to the regular tuition paid by his father. The Rebbe would add his own bonus for each page so his tutor would exert himself to teach him many pages each day. The Rebbe’s plan succeeded and his tutor taught him a considerable amount every day, collecting his three extra coins for each page.
+While still a child, the Rebbe began to devote every possible moment to his sacred studies. He would pay his tutor three silver coins⁷ out of his own pocket for each page of Gemara⁸ taught. This was in addition to the regular tuition paid by his father. The Rebbe would add his own bonus for each page so his tutor would exert himself to teach him many pages each day. The Rebbe’s plan succeeded and his tutor taught him a considerable amount every day, collecting his three extra coins for each page.
 
 footnotes:
-⁷ In Hebrew, gedolim
+⁷ In Hebrew, gedolim, meaning large coins.
 ⁸ The second part of the Talmud, completed in the year 505 C.E. by Mar bar Rav Ashi and Meremar in Babylonia. Gemara is the main curriculum of a Jewish scholar.
 
 
@@ -389,14 +389,14 @@ This happened time and again, and each time he would start all over again. He wo
 וְהָיָה מַתְמִיד בְּלִמּוּדוֹ מְאֹד. וְלָמַד הַרְבֵּה מְאֹד שַׁ"ס וּפוֹסְקִים וְתַנַ"ךְ וְעֵין יַעֲקֹב וְסִפְרֵי הַזֹּהַר וְתִקּוּנִים וְכָל כִּתְבֵי הָאֲרִ"י־ז"ל, וּשְׁאָר סְפָרִים הַרְבֵּה מְאֹד וְסִפְרֵי מוּסָר הַרְבֵּה מְאֹד.
 
 
-The Rebbe devoted every available moment to his sacred studies. He spent much time studying the Talmud, the *Shulchan Arukh*,⁹ the Bible, the *Ein Yaakov*,¹⁰ and the mystical books of the *Zohar*,¹¹ the *Tikkuney Zohar*¹²," a seventy-chapter commentary on the first word of the Torah, also written by Rabbi Shimon bar Yochai. See "*His Wisdom*" #285. and the writings of the holy Ari.¹³, referring to Rabbi Isaac Luria (1534-1572), dean of all Kabbalists and leader of the mystic community in Safed. He also delved into many other sacred works, especially those involving *Mussar*.¹⁴
+The Rebbe devoted every available moment to his sacred studies. He spent much time studying the Talmud, the *Shulchan Arukh*,⁹ the Bible, the *Ein Yaakov*,¹⁰ and the mystical books of the *Zohar*,¹¹ the *Tikkuney Zohar*¹² and the writings of the holy Ari.¹³ He also delved into many other sacred works, especially those involving *Mussar*.¹⁴
 
 footnotes:
 ⁹ "Set Table," the standard legal compendium governing all aspects of Jewish life, compiled in the sixteenth century by Rabbi Joseph Karo (1488-1575), with glosses added by Rabbi Moses Isserles (1530-1573).
 ¹⁰ "The Well of Jacob," a compilation of all the portions of the Talmud that do not deal with legal questions.
 ¹¹ The classic of Kabbalistic literature, written by Rabbi Shimon bar Yochai in the second century C.E.
-¹² "Emendations of Zohar
-¹³ An acronym for Ashkenazi Rabbi Isaac
+¹² "Emendations of Zohar," a seventy-chapter commentary on the first word of the Torah, also written by Rabbi Shimon bar Yochai. See "His Wisdom" #285.
+¹³ An acronym for Ashkenazi Rabbi Isaac, referring to Rabbi Isaac Luria (1534-1572), dean of all Kabbalists and leader of the mystic community in Safed.
 ¹⁴ Books involving devotion and morality.
 
 
@@ -408,10 +408,10 @@ footnotes:
 וְאָמַר: שֶׁכָּל הַסְּפָרִים קְטַנִּים הַמְדַבְּרִים מִמּוּסָר כֻּלָּם הָיוּ בְּבֵית אָבִיו. וְלָמַד מִכֻּלָּם. גַּם לָמַד הַרְבֵּה "רֵאשִׁית חָכְמָה" וְאָמַר בְּפֵרוּשׁ: שֶׁלָּמַד אֶת סֵפֶר "רֵאשִׁית חָכְמָה" פְּעָמִים אֵין מִסְפָּר.
 
 
-The Rebbe said that his father’s library contained all the small *Mussar* books and that he went through every one. He also spent much time with the *Reishit Chokhmah*,¹⁵ classics, written by Rabbi Eliyahu DiVadish of the Ari's school in 1575. stating that he reread this remarkable work countless times.
+The Rebbe said that his father’s library contained all the small *Mussar* books and that he went through every one. He also spent much time with the *Reishit Chokhmah*,¹⁵ stating that he reread this remarkable work countless times.
 
 footnotes:
-¹⁵ "Beginning of Wisdom," one of the great Kabbalistic Mussar
+¹⁵ "Beginning of Wisdom," one of the great Kabbalistic Mussar classics, written by Rabbi Eliyahu DiVadish of the Ari's school in 1575.
 
 
 ###### Shivchei HaRan 7:3
@@ -555,11 +555,11 @@ His father’s house had a small garret that was partitioned off as a storehouse
 וְהַכְּלָל: שֶׁכָּל הַמִּינֵי בַּקָּשׁוֹת שֶׁבָּעוֹלָם שֶׁנִּמְצָאִים בְּאֵיזֶה סֵפֶר שֶׁיִּהְיֶה הַמָּצוּי בֵּינֵינוּ הַכֹּל כַּאֲשֶׁר לַכֹּל – לֹא הִנִּיחַ שׁוּם תְּחִנָּה וּבַקָּשָׁה שֶׁלֹּא אֲמָרָהּ כַּמָּה וְכַמָּה פְּעָמִים, הֵן תְּהִלִּים וְסֵפֶר "שַׁעֲרֵי צִיּוֹן" וְהַבַּקָּשׁוֹת הַנִּדְפָּסִים בְּהַסִּדּוּרִים הַגְּדוֹלִים וּשְׁאָר מִינֵי בַּקָּשׁוֹת וּתְחִנּוֹת, וַאֲפִלּוּ הַתְּחִנּוֹת הַנִּדְפָּסִים בִּלְשׁוֹן אַשְׁכְּנַז – כֻּלָּם לֹא הִנִּיחַ מִלְּאָמְרָם, וְהָיָה רָגִיל לוֹמַר כָּל הַתְּחִנּוֹת שֶׁאַחַר "מַעֲמָדוֹת" הַנִּדְפָּסִים אַחַר כָּל יוֹם וָיוֹם. וְהוּא הָיָה רָגִיל לוֹמַר כָּל הַתְּחִנּוֹת כֻּלָּם שֶׁל כָּל הַיָּמִים, בְּפַעַם אֶחָד.
 
 
-Besides this, the Rebbe made use of every published prayer he could find. He went through all the books of prayers available, and there was not a prayer that he did not repeat countless times. He recited them all – the Psalms, the *Sha'arey Tzion*¹⁷ and the prayers printed in the large *siddurim*. He poured out his heart in every possible prayer and supplication, even those printed in Yiddish [for women]. Not a single one was omitted. The Rebbe also had the custom of reciting all the supplications following each day’s *ma’amodot*.¹⁸. He would say the prayers for all seven days of the week at one time.
+Besides this, the Rebbe made use of every published prayer he could find. He went through all the books of prayers available, and there was not a prayer that he did not repeat countless times. He recited them all – the Psalms, the *Sha'arey Tzion*¹⁷ and the prayers printed in the large *siddurim*. He poured out his heart in every possible prayer and supplication, even those printed in Yiddish [for women]. Not a single one was omitted. The Rebbe also had the custom of reciting all the supplications following each day’s *ma’amodot*.¹⁸ He would say the prayers for all seven days of the week at one time.
 
 footnotes:
 ¹⁷ "Gates of Zion," a book of devotional prayers compiled by the Kabbalist Rabbi Nathan Nata Hanover; first published in 1662.
-¹⁸ A compilation of readings from the Bible and Talmud for each day of the week. In his prayer book, Rabbi Yaakov Emden states that nothing is known of the origin of the ma’amadot
+¹⁸ A compilation of readings from the Bible and Talmud for each day of the week. In his prayer book, Rabbi Yaakov Emden states that nothing is known of the origin of the ma’amadot.
 
 
 ###### Shivchei HaRan 10:6
@@ -680,10 +680,10 @@ Then he was able to strengthen his resolve again. He would begin anew, pleading 
 
 The Rebbe used to engage in all sorts of simple devotions. When it came to serving God, he was utterly without sophistication.
 
-All the Rebbe’s devotions were also completely hidden. As soon as he found himself in public, he would make a special effort to do all sorts of childish things. He would jump and play so much that no one could tell he really wanted to devote himself to God.¹⁹, p. 23, #9.
+All the Rebbe’s devotions were also completely hidden. As soon as he found himself in public, he would make a special effort to do all sorts of childish things. He would jump and play so much that no one could tell he really wanted to devote himself to God.¹⁹
 
 footnotes:
-¹⁹ This was true even after he was married, when he would ice-skate with other youths his age. See Avenehah Barzel
+¹⁹ This was true even after he was married, when he would ice-skate with other youths his age. See Avenehah Barzel, p. 23, #9.
 
 
 ###### Shivchei HaRan 13:2
@@ -694,12 +694,12 @@ footnotes:
 וּבִתְחִלָּה, בִּימֵי יַלְדוּתוֹ, הָיָה נוֹהֵג שֶׁהָיָה לוֹקֵחַ אֵיזֶה גְּדוֹלִים [מטבעות גדולים] וְהֶחֱלִיפָם עַל טְפָלִים [מטבעות קטנים] וְנִכְנַס לְבֵית הַכְּנֶסֶת בְּהֶצְנֵעַ דֶּרֶךְ חַלּוֹן וְכַיּוֹצֵא, וְלָקַח עִמּוֹ הַסֵּפֶר "שַׁעֲרֵי צִיּוֹן" וְאָמַר הַ"לְּשֵׁם יִחוּד" שֶׁל עֲשִׂיַּת מִצְוָה. וְלָקַח טָפֵל אֶחָד וְהִשְׁלִיכָהּ לְתוֹךְ הַמַּתָּן בַּסֵּתֶר. וְאַחַר־כָּךְ חָזַר וְעָשָׂה עַצְמוֹ כְּאִלּוּ הוּא מַסִּיחַ דַּעְתּוֹ מִזֶּה, וְאַחַר כָּךְ חָזַר וְאָמַר "לְשֵׁם־יִחוּד" הַנַּ"ל וְחָזַר וְהִשְׁלִיךְ פְּרוּטָה אַחַת לְתוֹךְ הַ"מַּתָּן־בַּסֵּתֶר", וְחָזַר וְהִסִּיחַ דַּעְתּוֹ וְחָזַר וְאָמַר הַלְּשֵׁם־יִחוּד הַנַּ"ל וְהִשְׁלִיךְ עוֹד פְּרוּטָה אַחַת.
 
 
-The following childhood custom illustrates both these points. As a young child, the Rebbe would often exchange several silver coins for coppers.²⁰, meaning secondary coins. Then he would secretly enter the synagogue through the window, taking along his copy of *Sha'arey Tzion*.
+The following childhood custom illustrates both these points. As a young child, the Rebbe would often exchange several silver coins for coppers.²⁰ Then he would secretly enter the synagogue through the window, taking along his copy of *Sha'arey Tzion*.
 
 He would then joyfully recite the prayer, *LeShem Yichud*,²¹ asking that the elements of God’s Name be unified through the good deed he was about to do. As soon as he finished the prayer, he would take one copper and place it in the charity box for anonymous donors. He would then distract himself, as if he had completed the deed and was ready to leave. Then suddenly, he would begin again. He would say the *LeShem Yichud* a second time and deposit another copper in the charity box. He would distract himself again, and repeat the process.
 
 footnotes:
-²⁰ In Hebrew, tefalim
+²⁰ In Hebrew, tefalim, meaning secondary coins.
 ²¹ "For the Sake of the Unification," a prayer of Kabbalistic origin which asks that the letters of God's Name, representing the stages of His emanation, be reunified through the world's ultimate perfection.
 
 
@@ -829,10 +829,10 @@ For the Rebbe served God with all sorts of devotions requiring great exertion an
 וְהָיָה רָגִיל בִּנְדָרִים מְאֹד מְאֹד, שֶׁכַּמָּה פְּעָמִים כְּשֶׁבָּא הַיּוֹם, קִבֵּל עָלָיו בְּנֵדֶר כָּל סֵדֶר הָעֲבוֹדָה שֶׁהָיָה רוֹצֶה לַעֲשׂוֹת בְּאוֹתוֹ הַיּוֹם, וְאַחַר־כָּךְ אַף־עַל־פִּי שֶׁהָיָה קָשֶׁה עָלָיו מְאֹד, הָיָה מֻכְרָח לַעֲשׂוֹת מֵחֲמַת הַנֵּדֶר. וְכֵן עָשָׂה כַּמָּה וְכַמָּה פְּעָמִים.
 
 
-The Rebbe used to make frequent use of vows. He would plan out an order of devotion for each day and often at the beginning of the day, make a vow to fulfill it. Then, because of the vow, he would be obliged to complete his plan regardless of how difficult it was. This was a frequent practice.²², p. 25, #15. When Reb Noson heard this, he questioned it on the basis of the Talmudic dictum that one should not engage in vows frequently (*Nedarim* 20a; *Yoreh Dei'ah* 203:1). Rebbe Nachman responded that this only applies to a *schlim mazelnik*, a hapless individual (cf. *Yoreh Dei'ah* 203:7).
+The Rebbe used to make frequent use of vows. He would plan out an order of devotion for each day and often at the beginning of the day, make a vow to fulfill it. Then, because of the vow, he would be obliged to complete his plan regardless of how difficult it was. This was a frequent practice.²²
 
 footnotes:
-²² See Avenehah Barzel
+²² See Avenehah Barzel, p. 25, #15. When Reb Noson heard this, he questioned it on the basis of the Talmudic dictum that one should not engage in vows frequently (Nedarim 20a; Yoreh Dei'ah 203:1). Rebbe Nachman responded that this only applies to a schlim mazelnik, a hapless individual (cf. Yoreh Dei'ah 203:7).
 
 
 ###### Shivchei HaRan 15:2
@@ -843,10 +843,10 @@ footnotes:
 וְכֵן בְּכָל מִינֵי גְּדָרִים וּסְיָגִים שֶׁל פְּרִישׁוּת מֵאֵיזֶה תַּאֲוָה וּמֵאֵיזֶה מִדָּה הָיָה רָגִיל הַרְבֵּה בִּנְדָרִים כַּמָּה וְכַמָּה פְּעָמִים. וְכַמָּה וְכַמָּה פְּעָמִים נִשְׁבַּע עַל אֵיזֶה דְּבָרִים בִּ"נְקִיטַת חֵפֶץ" כְּדֵי שֶׁיִּהְיֶה חָזָק לִפְרֹשׁ מֵאוֹתוֹ הַדָּבָר שֶׁהָיָה רוֹצֶה לִפְרֹשׁ עַצְמוֹ.
 
 
-The Rebbe made use of all sorts of safeguards to keep him from particular temptations or bad traits. Among his many devices was his use of vows. Often he would make an inviolable oath, holding a sacred object in his hand,²³ 38b. This refers to grasping a Torah or *tefilin*. Cf. *Yad Chazakah*, *Shavuot* 11:7, 12; *Choshen Mishpat* 87:13, 15. just to strengthen his resolve and keep him from something he wished to avoid.
+The Rebbe made use of all sorts of safeguards to keep him from particular temptations or bad traits. Among his many devices was his use of vows. Often he would make an inviolable oath, holding a sacred object in his hand,²³ just to strengthen his resolve and keep him from something he wished to avoid.
 
 footnotes:
-²³ Shavuot
+²³ Shavuot 38b. This refers to grasping a Torah or tefilin. Cf. Yad Chazakah, Shavuot 11:7, 12; Choshen Mishpat 87:13, 15.
 
 
 
@@ -1086,10 +1086,10 @@ This was the Rebbe’s meaning. He had no reason to fear his thoughts, and there
 וְזֶה מְרֻמָּז קְצָת בְּדִבְרֵי רַבּוֹתֵינוּ ז"ל (קִדּוּשִׁין פא.): "אֲנָא בִּשְׂרָא וְאַנְתְּ אֵשׁ וַאֲנָא עֲדִיפְנָא מִנָּךְ" שֶׁאָמַר רַב עַמְרָם חֲסִידָא אֶל הַמַּלְאָךְ (וּמוּבָא בִּדְבָרָיו ז"ל, בְּהַתּוֹרָה "תִּקְעוּ מֶמְשָׁלָה" סִימָן א' בְּלִקּוּטֵי תִנְיָנָא עַיֵּן שָׁם הֵיטֵב וְהָבֵן).
 
 
-Our Sages allude to this concept to some degree, as the saintly Rav Amram said to an angel, “I am flesh and you are fire, and I am better than you” (*Kiddushin* 81a). The Rebbe explains this excerpt in *Likutey Moharan*. Read his words carefully and you will understand.²⁴ II, 1:2. It is explained there that man's dominion over the angels results from his attachment to the root of all Jewish souls. This is accomplished only by total subjugation of the sexual impulse. This is the meaning of, "I am flesh … ." The Aramaic word for flesh, *BiSRA*, is composed of the initial letters of the Midrashic statement, "*Shishim Rivoa Bekeres Achat* – Sixty myriads in one womb" (*Shir HaShirim Rabbah* 4:2). This alludes to the source of souls from which the 600,000 Jewish souls emanate. The very flesh (*bisra*) of the tzaddik is so purified that is connected to the root of souls.
+Our Sages allude to this concept to some degree, as the saintly Rav Amram said to an angel, “I am flesh and you are fire, and I am better than you” (*Kiddushin* 81a). The Rebbe explains this excerpt in *Likutey Moharan*. Read his words carefully and you will understand.²⁴
 
 footnotes:
-²⁴ Likutey Moharan
+²⁴ Likutey Moharan II, 1:2. It is explained there that man's dominion over the angels results from his attachment to the root of all Jewish souls. This is accomplished only by total subjugation of the sexual impulse. This is the meaning of, "I am flesh … ." The Aramaic word for flesh, BiSRA, is composed of the initial letters of the Midrashic statement, "Shishim Rivoa Bekeres Achat – Sixty myriads in one womb" (Shir HaShirim Rabbah 4:2). This alludes to the source of souls from which the 600,000 Jewish souls emanate. The very flesh (bisra) of the tzaddik is so purified that is connected to the root of souls.
 
 
 
@@ -1114,10 +1114,10 @@ During his childhood, the Rebbe constantly visited the grave of the holy Baal Sh
 וְהָיָה רָגִיל לֵילֵךְ לְשָׁם בַּלַּיְלָה. וּבִזְמַן הַחֹרֶף, בְּעֵת שֶׁהָיָה הַקְּרִירוּת גָּדוֹל מְאֹד, הָיָה הוֹלֵךְ לְשָׁם בַּלַּיְלָה, וּמִשָּׁם חָזַר וְהָלַךְ אֶל הַמִּקְוֶה. וְהָיָה שָׁם מִקְוֶה חוּץ לַמֶּרְחָץ, וּמִקְוֶה אֶחָד בְּתוֹךְ הַמֶּרְחָץ. וּבָחַר לוֹ לֵילֵךְ בְּהַמִּקְוֶה שֶׁחוּץ לַמֶּרְחָץ, בְּעֵת הַקְּרִירוּת גָּדוֹל.
 
 
-He would go at night, even during the great winter frosts. After leaving the gravesite he would immerse in a *mikvah*.²⁵ ad loc.; *Yad Chazakah, Mikvaot* 1:2. He may have immersed upon returning from the cemetery because the latter is considered an impure place. The town of Medzeboz, where he lived as a child, had two *mikvaot*. One was inside the bathhouse and the other was in the outside courtyard. The Rebbe always chose to immerse in the outdoor *mikvah*, even during the great frosts when he was thoroughly chilled from his trip to the Baal Shem Tov’s grave.
+He would go at night, even during the great winter frosts. After leaving the gravesite he would immerse in a *mikvah*.²⁵ The town of Medzeboz, where he lived as a child, had two *mikvaot*. One was inside the bathhouse and the other was in the outside courtyard. The Rebbe always chose to immerse in the outdoor *mikvah*, even during the great frosts when he was thoroughly chilled from his trip to the Baal Shem Tov’s grave.
 
 footnotes:
-²⁵ A special ritual pool used for purification, prescribed in Leviticus 11:32; cf. Sifra
+²⁵ A special ritual pool used for purification, prescribed in Leviticus 11:32; cf. Sifra ad loc.; Yad Chazakah, Mikvaot 1:2. He may have immersed upon returning from the cemetery because the latter is considered an impure place.
 
 
 ###### Shivchei HaRan 19:3
@@ -1150,10 +1150,10 @@ I heard this from another person who heard it from the Rebbe’s own holy lips. 
 וְכָל כָּךְ הָיָה מֻצְנָע בַּעֲבוֹדָתוֹ מִבְּנֵי אָדָם, עַד שֶׁפַּעַם אַחַת הָלַךְ לַמִּקְוֶה בַּבֹּקֶר בַּחֹרֶף, וּבָא מֵהַטְּבִילָה וְהַפֵּאוֹת הָיוּ לַחוֹת מֵהַמַּיִם. וְתָמְהוּ עָלָיו הָעוֹלָם; שֶׁבַּחֹרֶף יִהְיֶה הָאָדָם חוֹפֵף ראֹשׁוֹ?. כִּי לֹא עָלָה עַל דַּעְתָּם שֶׁהָיָה בַּמִּקְוֶה, רַק סָבְרוּ שֶׁחָפַף ראֹשׁוֹ. וְתָמְהוּ עָלָיו עַל שֶׁחָפַף ראֹשׁוֹ בִּקְרִירוּת כָּזֶה. וְהָיוּ מַחֲזִיקִים זֹאת לְמַעֲשֶׂה נַעֲרוּת שֶׁלּוֹ. כִּי הָיָה מֻצְנָע מְאֹד מְאֹד בַּעֲבוֹדָתוֹ.
 
 
-The Rebbe concealed his devotions to such an extent that there were often humorous results. One icy winter morning, he went to the *mikvah* and returned to the synagogue with dripping wet *peyot*.²⁶ and *Shaar HaMitzvot* ad loc. The people looked at him with surprise, wondering why his hair was wet. They never imagined that such a young child was immersing in the *mikvah*, and thought that he had washed his hair. But washing one’s hair early in the morning on such a frigid day seemed ludicrous, so they dismissed it as another one of his childish ways. No one ever imagined the truth, so completely did he conceal his devotions.
+The Rebbe concealed his devotions to such an extent that there were often humorous results. One icy winter morning, he went to the *mikvah* and returned to the synagogue with dripping wet *peyot*.²⁶ The people looked at him with surprise, wondering why his hair was wet. They never imagined that such a young child was immersing in the *mikvah*, and thought that he had washed his hair. But washing one’s hair early in the morning on such a frigid day seemed ludicrous, so they dismissed it as another one of his childish ways. No one ever imagined the truth, so completely did he conceal his devotions.
 
 footnotes:
-²⁶ Long sidelocks grown in accordance with the Kabbalistic interpretation of Leviticus 19:27. Cf. Likutey Torah HaAri
+²⁶ Long sidelocks grown in accordance with the Kabbalistic interpretation of Leviticus 19:27. Cf. Likutey Torah HaAri and Shaar HaMitzvot ad loc.
 
 
 ###### Shivchei HaRan 19:6
@@ -1178,12 +1178,12 @@ The same was true of his many great fasts. Not a single person knew about them, 
 וּבְעֵת שֶׁהָיָה יוֹשֵׁב בְּבֵית חוֹתְנוֹ, כְּשֶׁהָיָה חָפֵץ לְדַבֵּר עִם הַבַּעַל־שֵׁם־טוֹב ז"ל, דְּהַיְנוּ לֵילֵךְ עַל קִבְרוֹ וּלְבַקֵּשׁ מֵאִתּוֹ אֵיזֶה דְּבַר בַּקָּשָׁה, הָיָה רָגִיל לִנְסֹעַ לִקְהִלַּת סְמִילָא שֶׁהָיָה סָמוּךְ לְבֵית חוֹתְנוֹ. וְהָלַךְ עַל קֶבֶר הַצַּדִּיק הַמְפֻרְסָם מוֹרֵנוּ הָרַב יְשַׁעְיָה מִיַּאנוּב ז"ל, שֶׁהוּא מֻנָּח שָׁם. וְעָשָׂה אֶת הַצַּדִּיק הַנַּ"ל לְשָׁלִיחַ – שֶׁיֵּלֵךְ וְיוֹדִיעַ לְהַבַּעַל־שֵׁם־טוֹב ז"ל אֶת בַּקָּשָׁתוֹ מַה שֶּׁהָיָה צָרִיךְ אָז.
 
 
-When the Rebbe left Medzeboz and went to live with his father-in-law,²⁷ #2, #5; "*His Wisdom*" #117. there were still many occasions when he wanted to speak to the Baal Shem Tov. Since he could not actually visit his grave, he would go to the grave of the renowned Rabbi Yeshaya of Yanov²⁸. The traditional date ascribed to Rabbi Yeshaya’s passing is 22 Iyar 5534 (May 21, 1794), but this must be emended to an earlier date on the basis of what is written here. Rebbe Nachman left Ossatin around 1790. in the nearby city of Smela. He would ask the famed tzaddik to transmit his message to the Baal Shem Tov, telling him what he needed.²⁹, #14, p.25.
+When the Rebbe left Medzeboz and went to live with his father-in-law,²⁷ there were still many occasions when he wanted to speak to the Baal Shem Tov. Since he could not actually visit his grave, he would go to the grave of the renowned Rabbi Yeshaya of Yanov²⁸ in the nearby city of Smela. He would ask the famed tzaddik to transmit his message to the Baal Shem Tov, telling him what he needed.²⁹
 
 footnotes:
-²⁷ In Ossatin, where he lived between the ages of 13 and 18. See Tzaddik
-²⁸ Rabbi Yeshaya was a leading disciple of the Baal Shem Tov and the one to whom the latter entrusted his ethical will, Tzava'at HaBaal Shem Tov
-²⁹ This practice was also carried out with great secrecy; see Avenehah Barzel
+²⁷ In Ossatin, where he lived between the ages of 13 and 18. See Tzaddik #2, #5; "His Wisdom" #117.
+²⁸ Rabbi Yeshaya was a leading disciple of the Baal Shem Tov and the one to whom the latter entrusted his ethical will, Tzava'at HaBaal Shem Tov. The traditional date ascribed to Rabbi Yeshaya’s passing is 22 Iyar 5534 (May 21, 1794), but this must be emended to an earlier date on the basis of what is written here. Rebbe Nachman left Ossatin around 1790.
+²⁹ This practice was also carried out with great secrecy; see Avenehah Barzel, #14, p.25.
 
 
 
@@ -1384,10 +1384,10 @@ There are some people who are humble, but still have a trace of pride in their h
 גַּם הֵבַנּוּ מִדְּבָרָיו, שֶׁהָיָה מְסַפֵּר עִמָּנוּ: שֶׁבִּימֵי נְעוּרָיו, בְּעֵת שֶׁיָּגַע וְטָרַח בִּשְׁבִיל עֲבוֹדַת הַשֵּׁם, הָיוּ לוֹ כַּמָּה וְכַמָּה מִינֵי סִגּוּפִים. וּכְפִי הַנִּשְׁמָע וּמוּבָן מִדְּבָרָיו; שֶׁהָיָה לוֹ כָּל מִינֵי סִגּוּפִים שֶׁבָּעוֹלָם, הֵן גִּלְגּוּל שֶׁלֶג וְכוּ' וְכַיּוֹצֵא.
 
 
-From what the Rebbe told us, we understood that in his effort to achieve total self-mastery in his youth, he would often force himself to do things that caused him great pain. He would force upon himself every kind of self-mortification, including such practices as rolling naked in the snow.³⁰ #22. Cf. Isaiah 1:18. All this was to achieve complete self-control, in order that he could serve God more perfectly.
+From what the Rebbe told us, we understood that in his effort to achieve total self-mastery in his youth, he would often force himself to do things that caused him great pain. He would force upon himself every kind of self-mortification, including such practices as rolling naked in the snow.³⁰ All this was to achieve complete self-control, in order that he could serve God more perfectly.
 
 footnotes:
-³⁰ This form of self-mortification is explicitly described in the Ari's Sha'ar Ruach HaKodesh
+³⁰ This form of self-mortification is explicitly described in the Ari's Sha'ar Ruach HaKodesh #22. Cf. Isaiah 1:18.
 
 
 ###### Shivchei HaRan 24:2
@@ -1625,10 +1625,10 @@ Great mystery surrounded the entire trip. The Rebbe left his house suddenly and 
 וְנָסַע מִבֵּיתוֹ עַל הַדֶּרֶךְ שֶׁנּוֹסְעִין לְמֶזִ'בּוּז'. וְאָמַר שֶׁהוּא בְּעַצְמוֹ אֵינוֹ יוֹדֵעַ עֲדַיִן לְהֵיכָן הוּא נוֹסֵעַ. וְנָסַע לְמֶזִ'בּוּז'. וּבְמֶזִ'בּוּז' נִתְוַדַּע לוֹ מִן הַשָּׁמַיִם שֶׁהוּא צָרִיךְ לִנְסֹעַ לְקַאמִינִיץ, וְנָסַע לְקַאמִינִיץ.
 
 
-When he left his home in Medvedevka, taking the route to Medzeboz, he said, “I am going, but I myself do not know where.”² #26, the words are: “There is a journey before me, but I know not where.” These words were addressed to R' Shimon ben Ber, Rebbe Nachman’s first disciple, who accompanied him as far as Medzeboz. He came to Medzeboz and stayed there for a few days. There he was informed from on high that he was to travel to Kaminetz.³ He left and continued along the way.
+When he left his home in Medvedevka, taking the route to Medzeboz, he said, “I am going, but I myself do not know where.”² He came to Medzeboz and stayed there for a few days. There he was informed from on high that he was to travel to Kaminetz.³ He left and continued along the way.
 
 footnotes:
-² In Tzaddik
+² In Tzaddik #26, the words are: “There is a journey before me, but I know not where.” These words were addressed to R' Shimon ben Ber, Rebbe Nachman’s first disciple, who accompanied him as far as Medzeboz.
 ³ Rebbe Nachman stopped in Volkovitz on the way to Medzeboz and picked up another man. In Medzeboz, he stayed with his parents but did not visit the Baal Shem Tov’s grave. However, it was the Baal Shem Tov who came to him in a vision and informed him that he was to go to Kaminetz (ibid.).
 
 
@@ -1698,10 +1698,10 @@ The next morning, his attendant returned to the city and found the Rebbe, as he 
 וְאַחַר־כָּךְ נָסַע מִשָּׁם לְבֵיתוֹ. וְאַחַר־כָּךְ, אַחַר שֶׁלָּן שָׁם רַבֵּנוּ ז"ל, מֵאוֹתוֹ הָעֵת וָהָלְאָה – נִתַּן רְשׁוּת לְאַנְשֵׁי קַאמִינִיץ לָדוּר בְּתוֹךְ הָעִיר.
 
 
-Then the Rebbe returned home.⁵ #27, #28). Soon after he had spent that night in Kaminetz, Jews were granted permission to live within the city limits.
+Then the Rebbe returned home.⁵ Soon after he had spent that night in Kaminetz, Jews were granted permission to live within the city limits.
 
 footnotes:
-⁵ Immediately upon returning home, Rebbe Nachman spoke on the verse, “My soul cleaves after You” (Psalms 63:9). Soon after, one of his daughters died (Tzaddik
+⁵ Immediately upon returning home, Rebbe Nachman spoke on the verse, “My soul cleaves after You” (Psalms 63:9). Soon after, one of his daughters died (Tzaddik #27, #28).
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 2:1
@@ -1756,10 +1756,10 @@ Once he made a clever remark about this, saying that people constantly mislead t
 קְצָת אָמְרוּ: שֶׁנָּסַע כְּדֵי לִמְצֹא שָׁם אֶת הַכְּתָבִים שֶׁל הַבַּעַל־שֵׁם־טוֹב שֶׁסְּגָרָם בְּאֶבֶן, וְאוֹמְרִים קְצָת שֶׁהֵם טְמוּנִים שָׁם בְּקַאמִינִיץ וְאָמְרוּ שֶׁנָּסַע לְשָׁם בִּשְׁבִיל זֶה.
 
 
-There were some who said that the Rebbe went to Kaminetz to find some hidden writings of the Baal Shem Tov. It was said that the Baal Shem Tov had enclosed some of his writings in a stone,⁶ (Jerusalem, 5729), p. 52. and there was a rumor that it was hidden in Kaminetz. Some said this was the purpose of the Rebbe’s journey.
+There were some who said that the Rebbe went to Kaminetz to find some hidden writings of the Baal Shem Tov. It was said that the Baal Shem Tov had enclosed some of his writings in a stone,⁶ and there was a rumor that it was hidden in Kaminetz. Some said this was the purpose of the Rebbe’s journey.
 
 footnotes:
-⁶ These writings were bequeathed to him by Rabbi Adam Baal Shem Tov and hidden in a rock in a mountain. See Shevachey HaBaal Shem Tov
+⁶ These writings were bequeathed to him by Rabbi Adam Baal Shem Tov and hidden in a rock in a mountain. See Shevachey HaBaal Shem Tov (Jerusalem, 5729), p. 52.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 4:2
@@ -1814,10 +1814,10 @@ When the Rebbe’s wife heard this, she was beside herself. She sent her daughte
 וְהֵשִׁיב כָּךְ: "אַתְּ תִּסְעִי לִמְחֻתָּנֵךְ, אֲחוֹתֵךְ הַגְּדוֹלָה יִקַּח אֶחָד אוֹתָהּ לִהְיוֹת בְּבֵיתוֹ מְשָׁרֶתֶת קְטַנָּה (שֶׁקּוֹרִין נִיָאנְקֶע), אֲחוֹתֵךְ הַקְּטַנָּה יִקַּח אֶחָד אוֹתָהּ לְבֵיתוֹ מִצַּד רַחֲמָנוּת, וְאִמֵּךְ תִּהְיֶה מְשָׁרֶתֶת קֶעכִין, וְכָל מַה שֶּׁבְּבֵיתִי אֶמְכֹּר הַכֹּל עַל הוֹצָאַת הַדֶּרֶךְ".
 
 
-The Rebbe answered his daughter,⁷, there is no mention of Sarah’s engagement. This reference appears to indicate that she was engaged before Rebbe Nachman’s pilgrimage. It can be calculated that Adil was approximately eleven at the time; Sarah, nine; and Miriam, eight. “You can travel to your fiance’s parents. Someone will take in your older sister to live as a nursemaid. Another will take in your younger sister out of pity. Your mother can find work as a cook. I will sell everything in the house for traveling expenses.”
+The Rebbe answered his daughter,⁷ “You can travel to your fiance’s parents. Someone will take in your older sister to live as a nursemaid. Another will take in your younger sister out of pity. Your mother can find work as a cook. I will sell everything in the house for traveling expenses.”
 
 footnotes:
-⁷ The Rebbe was addressing his middle daughter, Sarah, and from the narrative, it appears that she was already engaged. Although the engagements of her older sister, Adil, and younger sister, Miriam, are recorded in Tzaddik
+⁷ The Rebbe was addressing his middle daughter, Sarah, and from the narrative, it appears that she was already engaged. Although the engagements of her older sister, Adil, and younger sister, Miriam, are recorded in Tzaddik, there is no mention of Sarah’s engagement. This reference appears to indicate that she was engaged before Rebbe Nachman’s pilgrimage. It can be calculated that Adil was approximately eleven at the time; Sarah, nine; and Miriam, eight.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 6:3
@@ -1898,11 +1898,11 @@ footnotes:
 וּבְחַ"י אִיָּר נָסַע מִבֵּיתוֹ מִקְּהִלַּת־קֹדֶשׁ מֶדְוֶדִיוְקָא לָעִיר נִיקוֹלַיֶיב. וְשָׁם הָיָה סְפִינָה עֲבוּר חִטִּים וְנָסַע עִם אוֹתָהּ הַסְּפִינָה דֶּרֶךְ אָדֶס.
 
 
-On Lag BaOmer, the Rebbe left his home in Medvedevka, heading toward Nikolayev.¹⁰ #156). Rabbi Menachem Mendel had settled in Israel in 1777 and passed away in 1788, eleven years later. There he found a ship transporting grain and took it as far as Odessa.¹¹ *#29*).
+On Lag BaOmer, the Rebbe left his home in Medvedevka, heading toward Nikolayev.¹⁰ There he found a ship transporting grain and took it as far as Odessa.¹¹
 
 footnotes:
-¹⁰ That year Lag BaOmer fell on a Friday. Rebbe Nachman spent the next day, Shabbat, in Sokila, where he saw Rabbi Menachem Mendel of Vitebsk in a vision (see Tzaddik
-¹¹ The Rebbe spent the festival of Shavuot in Kherson, where he heard the thunder of Mount Sinai (Tzaddik
+¹⁰ That year Lag BaOmer fell on a Friday. Rebbe Nachman spent the next day, Shabbat, in Sokila, where he saw Rabbi Menachem Mendel of Vitebsk in a vision (see Tzaddik #156). Rabbi Menachem Mendel had settled in Israel in 1777 and passed away in 1788, eleven years later.
+¹¹ The Rebbe spent the festival of Shavuot in Kherson, where he heard the thunder of Mount Sinai (Tzaddik #29).
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 8:2
@@ -1913,11 +1913,11 @@ footnotes:
 כִּי מִקֹּדֶם הָיוּ הַמְשֻׁלָּחִים וּשְׁאָר אֲנָשִׁים, יְרֵאִים לִנְסֹעַ דֶּרֶךְ אָדֶס, כִּי אָמְרוּ שֶׁהַיָּם מְסֻכָּן דֶּרֶךְ שָׁם. וְהוּא בְּחָכְמָתוֹ הַגְּדוֹלָה הֵבִין תֵּכֶף שֶׁטּוֹב יוֹתֵר מִכַּמָּה טְעָמִים לִנְסֹעַ עַל הַסְּפִינָה מֵאָדֶס. כִּי מְקַצְּרִים אֶת הַדֶּרֶךְ הָרַבָּה שֶׁיֵּשׁ מִמְּדִינָתֵנוּ לְגַלָּץ גַּם יוֹצְאִים מִן הַסַּכָּנָה שֶׁיֵּשׁ כְּשֶׁנּוֹסְעִים מִגַּלָּץ, שֶׁיֵּשׁ סַכָּנָה גְּדוֹלָה כְּשֶׁיּוֹרְדִים מֵהַנָּהָר טוּנָא עַל הַיָּם כַּמְפֻרְסָם. עַל־כֵּן לֹא הִשְׁגִּיחַ כְּלָל עַל דִּבְרֵי הָעוֹלָם וְנָסַע מִנִּיקוֹלַיֶיב דֶּרֶךְ אָדֶס, לִסְטַנְבּוּל.
 
 
-At that time, emissaries and other Jews traveling to the Holy Land were afraid to go by way of Odessa, as the route was rumored to be dangerous. But the Rebbe realized immediately that it was better to take a ship from Odessa for many reasons. First of all, the way from his home was much shorter than by the alternative route through Galatz.¹² Also, this route avoided a more serious peril, for the route through Galatz involved great danger in sailing from the Danube River¹³, corresponding to its Germanic name, Dunav. into the Black Sea. Therefore, the Rebbe ignored the rumors and departed from Nikolayev, taking the route through Odessa to Istanbul.
+At that time, emissaries and other Jews traveling to the Holy Land were afraid to go by way of Odessa, as the route was rumored to be dangerous. But the Rebbe realized immediately that it was better to take a ship from Odessa for many reasons. First of all, the way from his home was much shorter than by the alternative route through Galatz.¹² Also, this route avoided a more serious peril, for the route through Galatz involved great danger in sailing from the Danube River¹³ into the Black Sea. Therefore, the Rebbe ignored the rumors and departed from Nikolayev, taking the route through Odessa to Istanbul.
 
 footnotes:
 ¹² Galati, now in Romania.
-¹³ In Hebrew, Tuna
+¹³ In Hebrew, Tuna, corresponding to its Germanic name, Dunav.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 9:1
@@ -1950,10 +1950,10 @@ When they left Odessa, many people came to see the Rebbe off out of respect. Man
 וּבְבוֹאָם לַסְּפִינָה, וְהִתְחִילוּ לֵילֵךְ עַל הַיָּם הַשָּׁחוֹר, תֵּכֶף בַּמֵּעֵת־לְעֵת הָרִאשׁוֹן הָיָה 'פַּרְטִינֶע' גְּדוֹלָה דְּהַיְנוּ רוּחַ סְעָרָה, עַד שֶׁהַגַּלִּים קָפְצוּ עַל הַסְּפִינָה. וְהֻכְרְחוּ לִהְיוֹת בְּחֶדֶר סָגוּר וּמְסֻגָּר מֵחֲמַת הַמַּיִם שֶׁלֹּא יָבוֹאוּ עֲלֵיהֶם. וְהָיוּ בְּרָקִים וּרְעָמִים וְרוּחוֹת גְּדוֹלוֹת בְּלִי עֵרֶךְ. וְהָיָה פַּחַד גָּדוֹלמֵרַעַשׁ הָרְעָמִים וְהַגְּשָׁמִים וּשְׁאוֹן הַגַּלִּים וּמֵחֲמַת פַּחַד לֹא הָיָה בְּאֶפְשָׁרִי לִישֹׁן בַּלַּיְלָה וְכוּ'.
 
 
-They embarked on the ship and set off on the Black Sea. During their first day at sea, a great storm arose. The winds whipped up high waves that washed over the ship’s deck. The Rebbe and his attendant had to remain tightly closed up in their cabin so as not to get soaked by the spray. The thunder, lightning and howling winds were beyond description. The two were so terrified by the noise of the rain and thunder, and the roar of the waves, that they found it impossible to sleep at night.¹⁴ #34.
+They embarked on the ship and set off on the Black Sea. During their first day at sea, a great storm arose. The winds whipped up high waves that washed over the ship’s deck. The Rebbe and his attendant had to remain tightly closed up in their cabin so as not to get soaked by the spray. The thunder, lightning and howling winds were beyond description. The two were so terrified by the noise of the rain and thunder, and the roar of the waves, that they found it impossible to sleep at night.¹⁴
 
 footnotes:
-¹⁴ Regarding the vision they saw that night, see Tzaddik
+¹⁴ Regarding the vision they saw that night, see Tzaddik #34.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 9:4
@@ -2035,10 +2035,10 @@ footnotes:
 וְנִכְנְס בְּלִבָּם עַל רַבֵּנוּ ז"ל, שֶׁהוּא נוֹסֵעַ מֵהַקָּרְדַאן לַחֲלֹק עַל הֶחָסִיד הַמְפֻרְסָם בּוּצִינָא קַדִּישָׁא מוֹרֵנוּ הָרַב אַבְרָהָם קַלִּיסְקֶר ז"ל וְהַנִּלְוִים אֵלָיו. וְנִכְנְסוּ בְּטָעוּת זֶה עַד שֶׁהָיָה לָהֶם הוֹכָחוֹת גְּדוֹלוֹת עַל זֶה לְפִי טָעוּתָם. וְנִדְמָה לָהֶם כְּאִלּוּ הוּא ז"ל הוּא מְשֻׁלָּח מֵאֲנָשִׁים רַבִּים בִּשְׁבִיל לַחֲלֹק עָלָיו.
 
 
-They got the idea that the Rebbe was a government agent on his way to make trouble for the great leader, Rabbi Abraham Kalisker.¹⁶ (*Tanya*) in 1796, Rabbi Abraham joined the Chassidic leaders opposing this work. Rabbi Shneur Zalman, in turn, accused him of misusing charity funds sent to the Holy Land. The two emissaries who met Rebbe Nachman were followers of Rabbi Abraham. They imagined that he had been sent by a number of groups who were opposing Rabbi Abraham. They stubbornly clung to this mistaken idea, causing much conflict between themselves and the Rebbe.
+They got the idea that the Rebbe was a government agent on his way to make trouble for the great leader, Rabbi Abraham Kalisker.¹⁶ They imagined that he had been sent by a number of groups who were opposing Rabbi Abraham. They stubbornly clung to this mistaken idea, causing much conflict between themselves and the Rebbe.
 
 footnotes:
-¹⁶ Rabbi Abraham ben Alexander Katz of Kalisk (d. 1810) settled in Israel together with Rabbi Menachem Mendel of Vitebsk in 1777. When the latter passed away, Rabbi Abraham succeeded him as leader of the Chassidic community in Israel. He was a close friend of Rabbi Shneur Zalman of Liadi, but after the latter published his major work, Likutey Amorim
+¹⁶ Rabbi Abraham ben Alexander Katz of Kalisk (d. 1810) settled in Israel together with Rabbi Menachem Mendel of Vitebsk in 1777. When the latter passed away, Rabbi Abraham succeeded him as leader of the Chassidic community in Israel. He was a close friend of Rabbi Shneur Zalman of Liadi, but after the latter published his major work, Likutey Amorim (Tanya) in 1796, Rabbi Abraham joined the Chassidic leaders opposing this work. Rabbi Shneur Zalman, in turn, accused him of misusing charity funds sent to the Holy Land. The two emissaries who met Rebbe Nachman were followers of Rabbi Abraham.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 9:11
@@ -2236,10 +2236,10 @@ In the course of the conversation, they began to speak of the gift that the Kama
 וּכְשֶׁשָּׁאֲלוּ אוֹתוֹ: "לָמָה אַתָּה אוֹמֵר עַכְשָׁו שֶׁשִּׁמְךָ כָּךְ וְאַחַר־כָּךְ שֵׁם אַחֵר וְכֵן בְּשֵׁם מְקוֹמְךָ?", הֵשִׁיב לָהֶם גַּם־כֵּן שֶׁכָּל שֵׁם וְשֵׁם הוּא כְּפִי הַמִּדָּה וְהַסְּפִירָה שֶׁנֹּאחֵז בּוֹ וְכוּ' וַאֲנִי בָּרוּךְ הַשֵּׁם כָּלוּל מִכֻּלָּם.
 
 
-They fumed at him, “Why do you constantly change your name? One day you have one name and the next day, another. The name of your city seems to change just as often!” The Rebbe replied, “Every name is connected to a given attribute or *sefirah*.²² 8:2, *Shiur Kumah* 2. Thank God, I include them all.”
+They fumed at him, “Why do you constantly change your name? One day you have one name and the next day, another. The name of your city seems to change just as often!” The Rebbe replied, “Every name is connected to a given attribute or *sefirah*.²² Thank God, I include them all.”
 
 footnotes:
-²² A Divine emanation of creation. For the etymology of the word, see Rabbi Moshe Cordovero, Pardes Rimonim
+²² A Divine emanation of creation. For the etymology of the word, see Rabbi Moshe Cordovero, Pardes Rimonim 8:2, Shiur Kumah 2.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 10:6
@@ -2454,10 +2454,10 @@ He spoke with great friendliness. “Rebbe, may God be with you. I will do every
 וּבְיוֹם מָחָר בָּא וְאָמַר: שֶׁבָּא סְפִינָה מֵחוּץ־לָאָרֶץ עִם יְהוּדִים וְיֵשׁ לָהֶם גַּם־כֵּן שׁוֹחֵט מֻבְהָק. וְשָׁם בְּאוֹתָהּ סְפִינָה הָיָה הָרַב הֶחָסִיד הַמְפֻרְסָם מוֹרֵנוּ הָרַב זְאֵב וָלְף נ"י וּשְׁאָר אֲנָשִׁים חֲשׁוּבִים.
 
 
-The next day, the agent came and told them that a ship carrying some Jews had arrived from Europe. Among the group was an expert *shochet* who could provide them with proper kosher meat. The ship had also brought the renowned Rabbi Zev Wolf²⁵. See *Shem HaGedolim HeChadash* Z-9. of Charni, Austria, and other Jewish leaders.
+The next day, the agent came and told them that a ship carrying some Jews had arrived from Europe. Among the group was an expert *shochet* who could provide them with proper kosher meat. The ship had also brought the renowned Rabbi Zev Wolf²⁵ of Charni, Austria, and other Jewish leaders.
 
 footnotes:
-²⁵ Rabbi Zev Wolf (d. 1823) was a disciple of Rabbi Dov Ber, the Maggid of Mezeritch, and the mentor of Rabbi Shlomo of Soroka, author of Arvey Nachal
+²⁵ Rabbi Zev Wolf (d. 1823) was a disciple of Rabbi Dov Ber, the Maggid of Mezeritch, and the mentor of Rabbi Shlomo of Soroka, author of Arvey Nachal. See Shem HaGedolim HeChadash Z-9.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 12:2
@@ -2479,10 +2479,10 @@ The Rebbe’s attendant was introduced to Rabbi Zev, and told him the truth. Rab
 כִּי הָיָה עוֹשֶׂה בִּסְטַנְבּוּל כָּל מִינֵי קַטְנוּת, וְהָיָה הוֹלֵךְ יָחֵף וּבְלִי חֲגוֹרָה וּבְלִי כּוֹבַע עֶלְיוֹן, וְהָיָה מְלֻבָּשׁ רַק בְּהָ"אִנְטֶער־שְׁלַאק" שֶׁהָיָה לוֹ מֵאֵיזֶה מַלְבּוּשׁ, וְהָיָה הוֹלֵךְ בַּשּׁוּק כְּדֶרֶךְ בְּנֵי הַנְּעוּרִים הָרָצִים בַּשּׁוּק וּמְצַחֲקִים, וְהָיָה עוֹשֶׂה מִלְחָמוֹת בְּדֶרֶךְ צְחוֹק כְּדֶרֶךְ בְּנֵי הַנְּעוּרִים. וְהָיוּ מְכַנִּים אֶחָד בְּשֵׁם הַצָּרְפַת, וְאֶחָד בְּשֵׁם אַחֵר, וְעָשׂוּ מִלְחָמָה וְהָיָה כְּעֵין תַּכְסִיסֵי מִלְחָמָה מַמָּשׁ. וְהָיָה עוֹשֶׂה עִנְיְנֵי קַטְנוּת הַרְבֵּה מְאֹד שָׁם בִּסְטַאנְבּוּל.
 
 
-One reason why the Rebbe avoided Rabbi Zev was because he was doing all sorts of childish things in Istanbul. He went through the streets barefoot and hatless, wearing only his yarmulke and coat lining. Running in the street like a young child, the Rebbe played childish war games.²⁶" #77. He would name one child, "France," another something else, and engage in mock warfare using real battle strategy. This was one of the many childish things he did in Istanbul.
+One reason why the Rebbe avoided Rabbi Zev was because he was doing all sorts of childish things in Istanbul. He went through the streets barefoot and hatless, wearing only his yarmulke and coat lining. Running in the street like a young child, the Rebbe played childish war games.²⁶ He would name one child, "France," another something else, and engage in mock warfare using real battle strategy. This was one of the many childish things he did in Istanbul.
 
 footnotes:
-²⁶ Or maybe not so childish. See "His Wisdom
+²⁶ Or maybe not so childish. See "His Wisdom" #77.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 12:4
@@ -2515,10 +2515,10 @@ The Rebbe did many things that may have annoyed Rabbi Zev, but as the saying goe
 כִּי בְּכָל־עֵת שֶׁהָיָה ר' זְאֵב מִתְפַּלֵּל לִפְנֵי הָעַמּוּד בְּשַׁבָּת כְּדֶרֶךְ הַמְפֻרְסָמִים, וְרַבֵּנוּ ז"ל הָיָה אוֹכֵל בְּאוֹתוֹ הָעֵת. כִּי הָיָה מִתְפַּלֵּל מִקֹּדֶם עַד שֶׁבְּעֵת תְּפִלָּתוֹ שֶׁל ר' זְאֵב הָיָה הוּא ז"ל אוֹכֵל סְעֻדָּתוֹ. וְכֵן הָיָה בְּלֵיל שַׁבָּת, וּבְשַׁבָּת בְּשַׁחֲרִית, וּבִסְעֻדָּה שְׁלִישִׁית.
 
 
-The first Shabbat that the Rebbe stayed with them, Rabbi Zev led the Friday evening prayers, as was the custom with many great tzaddikim. The Rebbe had prayed earlier and was already eating the Shabbat evening meal when Rabbi Zev began his worship. This happened again during the morning prayers and again at the late-afternoon *seudah shelishit*.²⁷ prayers.
+The first Shabbat that the Rebbe stayed with them, Rabbi Zev led the Friday evening prayers, as was the custom with many great tzaddikim. The Rebbe had prayed earlier and was already eating the Shabbat evening meal when Rabbi Zev began his worship. This happened again during the morning prayers and again at the late-afternoon *seudah shelishit*.²⁷
 
 footnotes:
-²⁷ The third meal of Shabbat, which follows the afternoon Minchah
+²⁷ The third meal of Shabbat, which follows the afternoon Minchah prayers.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 12:7
@@ -2551,10 +2551,10 @@ Rabbi Zev was just beginning *seudah shelishit* in the way of the renowned maste
 וְהָיָה שָׁם עַל קֶבֶר שֶׁל ר' נַפְתָּלִי ז"ל. וְכָל מַה שֶּׁעָבַר עָלָיו בִּסְטַנְבּוּל בְּגַשְׁמִיּוּת וּבְרוּחָנִיּוּת תִּקְצַר הֲמוֹן יְרִיעוֹת לְסַפֵּר.
 
 
-All that happened in Istanbul, both spiritually and materially, would consume many volumes. There are the stories of all the Rebbe’s childish pranks, as well as the account of his visit to the grave of Rabbi Naftali.²⁸ I, 218.
+All that happened in Istanbul, both spiritually and materially, would consume many volumes. There are the stories of all the Rebbe’s childish pranks, as well as the account of his visit to the grave of Rabbi Naftali.²⁸
 
 footnotes:
-²⁸ Rabbi Naftali ben Isaac Katz of Posen, who embarked on a journey to the Holy Land but passed away en route in Istanbul on 26 Tevet 5479/1719. Rabbi Naftali was an ancestor of Rebbe Nachman, he lived in Breslov for a while, and his journey paralleled that of Rebbe Nachman in many ways. His grave was considered a shrine for pilgrims to the Holy Land; there is a record that it was also visited by Rabbi Menachem Mendel of Vitebsk on his journey there. See Likutey Moharan
+²⁸ Rabbi Naftali ben Isaac Katz of Posen, who embarked on a journey to the Holy Land but passed away en route in Istanbul on 26 Tevet 5479/1719. Rabbi Naftali was an ancestor of Rebbe Nachman, he lived in Breslov for a while, and his journey paralleled that of Rebbe Nachman in many ways. His grave was considered a shrine for pilgrims to the Holy Land; there is a record that it was also visited by Rabbi Menachem Mendel of Vitebsk on his journey there. See Likutey Moharan I, 218.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 12:10
@@ -2620,10 +2620,10 @@ Later, when he returned from his pilgrimage, he was very unique in this respect,
 כִּי זֶה יָדוּעַ שֶׁקֹּדֶם שֶׁיּוֹצְאִין מִדַּרְגָּא לְדַרְגָּה צָרִיךְ שֶׁיִּהְיֶה יְרִידָה קֹדֶם הָעֲלִיָּה וְכוּ', וְאָז צְרִיכִין לְעִנְיְנֵי קַטְנוּת לִהְיוֹת אִישׁ פָּשׁוּט לְגַמְרֵי וְכוּ'.
 
 
-It is a well-known fact that one must lower himself in order to proceed from one step to a higher one. At such a time, one must make use of childishness and absolute simplicity.²⁹ in *Shevachey HaBaal Shem Tov*, p. 224. Rebbe Nachman said that the Land of Israel is greatness of greatness, and therefore must be approached with smallness of smallness (*Tzaddik* #37).
+It is a well-known fact that one must lower himself in order to proceed from one step to a higher one. At such a time, one must make use of childishness and absolute simplicity.²⁹
 
 footnotes:
-²⁹ See Tzava'at HaBaal Shem Tov
+²⁹ See Tzava'at HaBaal Shem Tov in Shevachey HaBaal Shem Tov, p. 224. Rebbe Nachman said that the Land of Israel is greatness of greatness, and therefore must be approached with smallness of smallness (Tzaddik #37).
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 13:4
@@ -2846,10 +2846,10 @@ Soon a heavy surf arose, rocking the ship so much that it almost capsized. The c
 וְהָלְכוּ מִשָּׁם. וּבָאוּ בָּעֶרֶב לֵיל "זְכוֹר בְּרִית" לְעִיר־הַקֹּדֶשׁ חֵיפָה. וְעָמְדוּ אֵצֶל הַר הַכַּרְמֶל נֶגֶד מְעָרַת אֵלִיָּהוּ.
 
 
-They left Jaffa and arrived in Haifa on the eve of *Zakhor Brit*,³¹ which are recited on that day. the day before Rosh HaShanah. The ship rested at the foot of Mount Carmel, near the Cave of Elijah.
+They left Jaffa and arrived in Haifa on the eve of *Zakhor Brit*,³¹ the day before Rosh HaShanah. The ship rested at the foot of Mount Carmel, near the Cave of Elijah.
 
 footnotes:
-³¹ “Remember the Covenant” (of Abraham). It is so called because of the Selichot
+³¹ “Remember the Covenant” (of Abraham). It is so called because of the Selichot which are recited on that day.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 15:7
@@ -2896,10 +2896,10 @@ He set foot on the Holy Land! He was actually standing there! The tremendous joy
 כִּי תֵּכֶף וּמִיָּד הִשִּׂיג מַה שֶּׁהִשִּׂיג. כִּי אָמַר: שֶׁתֵּכֶף כְּשֶׁהָלַךְ אַרְבַּע אַמּוֹת בְּאֶרֶץ־יִשְׂרָאֵל פָּעַל מִיָּד מַה שֶׁרָצָה לְהַשִּׂיג.
 
 
-In that instant, the Rebbe attained everything. He later said, “The moment I walked four steps in the Holy Land,³³ 111a. I achieved my goal.”
+In that instant, the Rebbe attained everything. He later said, “The moment I walked four steps in the Holy Land,³³ I achieved my goal.”
 
 footnotes:
-³³ Regarding the concept of four steps, see Ketubot
+³³ Regarding the concept of four steps, see Ketubot 111a.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 15:11
@@ -3188,10 +3188,10 @@ The Rebbe’s attendant refused to listen. He said, “I am not yet ready to ret
 וְהֵשִׁיב לוֹ רַבֵּנוּ ז"ל: "מֵאַחַר שֶׁאַתָּה מִתְאַוֶּה לִהְיוֹת בִּטְבֶרְיָה, לֵךְ וּשְׂכֹר חֲמוֹרִים לְשָׁם". כִּי דַּרְכּוֹ הָיָה לִבְלִי לְהִתְעַקֵּשׁ הַרְבֵּה עַל שׁוּם דָּבָר וְכוּ'.
 
 
-The Rebbe replied, “If you really must see Tiberias, then hire donkeys and we will go.” This was always the Rebbe’s way; he was never stubborn about anything.³⁵ #119, #430-435; *Yemey Moharnat* #56; *Avenehah Barzel*, p. 18, #15.
+The Rebbe replied, “If you really must see Tiberias, then hire donkeys and we will go.” This was always the Rebbe’s way; he was never stubborn about anything.³⁵
 
 footnotes:
-³⁵ Cf. Tzaddik
+³⁵ Cf. Tzaddik #119, #430-435; Yemey Moharnat #56; Avenehah Barzel, p. 18, #15.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 18:9
@@ -3213,10 +3213,10 @@ They got the donkeys and traveled to Tiberias, arriving there in the evening. Al
 וּבִתְחִלָּה נִתְאַכְסֵן בְּבֵית שְׁאֵר־בְּשָׂרוֹ, נִין וָנֶכֶד שֶׁל הָרַב הַקָּדוֹשׁ מוֹרֵנוּ הָרַב נַחְמָן מֵהָרִידֶענְקֶא ז"ל. אַךְ רַבִּים אָמְרוּ שֶׁצְּרִיכִין לִרְאוֹת בִּשְׁבִילוֹ בַּיִת גָּדוֹל שֶׁיִּהְיֶה לוֹ הַרְחָבַת הַדַּעַת. וּמִיָּד הִסְכִּימוּ שֶׁיִּתְאַכְסֵן בְּבֵית הָרַבָּנִי הַמְפֻרְסָם הַוָּתִיק וְהֶחָסִיד מוֹרֵנוּ הָרַב צְבִי הַרְקֶער, וְנִכְנַס לְשָׁם.
 
 
-When the Rebbe first came to Tiberias, he stayed with a cousin who was also a grandson of Rabbi Nachman Horodenker. However, the community felt that a larger house would provide him with more peace of mind. It was agreed that the Rebbe should stay in the home of the saintly Rabbi Zvi Harker.³⁶ (Kehot, N.Y., 1971), p. 229, 303 (note 13).
+When the Rebbe first came to Tiberias, he stayed with a cousin who was also a grandson of Rabbi Nachman Horodenker. However, the community felt that a larger house would provide him with more peace of mind. It was agreed that the Rebbe should stay in the home of the saintly Rabbi Zvi Harker.³⁶
 
 footnotes:
-³⁶ Rabbi Zvi Hirsch ben Avraham of Horky (or Gorky). One of the leaders of the Tiberias community, he was later involved in the dispute between Rabbi Shneur Zalman of Liadi and Rabbi Abraham of Kalisk. See Nissan Mindel, Rabbi Shneur Zalman of Liadi
+³⁶ Rabbi Zvi Hirsch ben Avraham of Horky (or Gorky). One of the leaders of the Tiberias community, he was later involved in the dispute between Rabbi Shneur Zalman of Liadi and Rabbi Abraham of Kalisk. See Nissan Mindel, Rabbi Shneur Zalman of Liadi (Kehot, N.Y., 1971), p. 229, 303 (note 13).
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 18:11
@@ -3318,10 +3318,10 @@ That Sunday, Rabbi Abraham went to visit the Rebbe. The two conversed for a long
 וְאַחַר יוֹם אוֹ יוֹמַיִם נָפַל רַבֵּנוּ ז"ל עַל עֶרֶשׂ דְּוַי רַחֲמָנָא לִצְלָן, וְשָׁלַח עַל פִּדְיוֹן לְהַצַּדִּיק הַנַּ"ל. וּבְכָל יוֹם וָיוֹם הָיָה הוֹלֵךְ הָרַב מוֹרֵנוּ הָרַב אַבְרָהָם הַנַּ"ל לְבַקְּרוֹ.
 
 
-After a day or two, the Rebbe became extremely ill. He sent a *pidyon*³⁸" #175. to Rabbi Abraham, asking that he pray for him. As long as the Rebbe was sick, Rabbi Abraham visited him daily.
+After a day or two, the Rebbe became extremely ill. He sent a *pidyon*³⁸ to Rabbi Abraham, asking that he pray for him. As long as the Rebbe was sick, Rabbi Abraham visited him daily.
 
 footnotes:
-³⁸ Literally, "redemption." A small sum of money given as symbolic payment for a prayer. See "His Wisdom
+³⁸ Literally, "redemption." A small sum of money given as symbolic payment for a prayer. See "His Wisdom" #175.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 19:3
@@ -3453,10 +3453,10 @@ When the people returned to Tiberias, they all came to the Rebbe and made a grea
 וְהָלַךְ רַבֵּנוּ ז"ל, שָׁם עַל קֶבֶר זְקֵנוֹ רַבִּי נַחְמָן ז"ל. וְגַם שָׂכְרוּ חֲמוֹרִים וְנָסְעוּ עַל כָּל הַמְּעָרוֹת.
 
 
-The Rebbe then went to visit the grave of his grandfather, Rabbi Nachman Horodenker, who is buried in Tiberias.³⁹ 71b, p. 35), but others give it as 5520/1760, right after the Baal Shem Tov’s passing. It is known that Rabbi Nachman was with the Baal Shem at the time of his passing (*Shevachey HaBaal Shem Tov*, p. 160). Rabbi Nachman had visited Israel one time before, and left his son Shimshon there when he returned to Europe (ibid., p. 126). His tombstone cites the anniversary of his passing as 2 Tamuz, but no year is given. There is a tradition that he passed away on a Shabbat soon after returning to Israel the second time (ibid., p. 110). We also know that our Rebbe Nachman was named after him, so he must have passed away before the latter's birth in 5532/1772. The only year that 2 Tamuz fell on a Shabbat was 5521/1761, so this must be given as the year of his passing. He obtained donkeys and visited the other holy tombs there.
+The Rebbe then went to visit the grave of his grandfather, Rabbi Nachman Horodenker, who is buried in Tiberias.³⁹ He obtained donkeys and visited the other holy tombs there.
 
 footnotes:
-³⁹ Rabbi Nachman Horodenker immigrated to Israel together with Rabbi Menachem Mendel of Premishlan. One source gives the date of this pilgrimage as 5525/1765 (Tevor HaAretz
+³⁹ Rabbi Nachman Horodenker immigrated to Israel together with Rabbi Menachem Mendel of Premishlan. One source gives the date of this pilgrimage as 5525/1765 (Tevor HaAretz 71b, p. 35), but others give it as 5520/1760, right after the Baal Shem Tov’s passing. It is known that Rabbi Nachman was with the Baal Shem at the time of his passing (Shevachey HaBaal Shem Tov, p. 160). Rabbi Nachman had visited Israel one time before, and left his son Shimshon there when he returned to Europe (ibid., p. 126). His tombstone cites the anniversary of his passing as 2 Tamuz, but no year is given. There is a tradition that he passed away on a Shabbat soon after returning to Israel the second time (ibid., p. 110). We also know that our Rebbe Nachman was named after him, so he must have passed away before the latter's birth in 5532/1772. The only year that 2 Tamuz fell on a Shabbat was 5521/1761, so this must be given as the year of his passing.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 19:15
@@ -3489,10 +3489,10 @@ That night, they went from room to room in the cave. Again the Rebbe cautioned t
 וּמִשָּׁם נָסַע עִמָּהֶם לִמְעָרַת הִלֵּל וְשָׁם אָמַר גַּם הוּא קַפִּיטְל ל"ג ול"ד. וְשָׁם גַּם כֵּן הָיָה בְּשִׂמְחָה גְּדוֹלָה.
 
 
-From there, they all went to the cave where Hillel⁴⁰ (Pairs) that presided over the Sanhedrin during the late Second Temple era. Hillel was the *Nasi* (Prince) who headed the Sanhedrin, while Shammai was the *Av Bet Din* (head of the rabbinical court). Hillel was noted for his kindness and Shammai for his strictness (see *Shabbat* 31a). is buried. The Rebbe displayed great joy, chanting Psalms 33 and 34⁴¹ along with the others.
+From there, they all went to the cave where Hillel⁴⁰ is buried. The Rebbe displayed great joy, chanting Psalms 33 and 34⁴¹ along with the others.
 
 footnotes:
-⁴⁰ Hillel and Shammai (mentioned in the next paragraph) were leaders of the Jewish people in the first century B.C.E. They were the last of the Zugot
+⁴⁰ Hillel and Shammai (mentioned in the next paragraph) were leaders of the Jewish people in the first century B.C.E. They were the last of the Zugot (Pairs) that presided over the Sanhedrin during the late Second Temple era. Hillel was the Nasi (Prince) who headed the Sanhedrin, while Shammai was the Av Bet Din (head of the rabbinical court). Hillel was noted for his kindness and Shammai for his strictness (see Shabbat 31a).
 ⁴¹ These two Psalms are customarily recited at Hillel’s grave. Hillel’s school was humble and righteous, the theme of Psalm 33. The initial letters of each verse of Psalm 34 follow the Hebrew alphabet, signifying that Hillel taught every letter of the Torah.
 
 
@@ -3515,10 +3515,10 @@ Then they went to the grave of Shammai, where the Rebbe began to act very depres
 וּמִשָּׁם נָסְעוּ לִשְׁאָר מְעָרוֹת. וּבְבוֹאָם לָהָר הַגָּדוֹל, שֶׁיֵּשׁ שָׁם עַל רֹאשׁ הָהָר מְעָרַת הַתַּנָּא רַבִּי כְּרוֹסְפַּדַּאי, וְלֹא הָיָה בְּאֶפְשָׁרִי לֵילֵךְ עִם הַחֲמוֹר לְשָׁם, וְקָפַץ מֵעַל הַחֲמוֹר וְהָלַךְ הוּא בְּעַצְמוֹ עִם הָאִישׁ שֶׁהָיָה עִמּוֹ. וְהָלַךְ כִּמְעַט עַל יָדָיו וְעַל רַגְלָיו עַד בּוֹאוֹ לִמְעָרָה זוֹ.
 
 
-They also traveled to the other tombs. Approaching a very high mountain, they were informed that there was a cave near its peak where the *Tanna*, Rabbi Kruspedai,⁴² #37, the grave of Rabbi Kruspedai is described as being on the top of a mountain, south of the road running east of Safed. This is the Rabbi Kruspedai mentioned in the *Zohar* III, 164b, and *Tikkuney Zohar* #70, 136a. *Seder HaDorot* (p. 86b) identifies him with Rabbi Kruspedai, the son of Rabbi Shabsai, mentioned in *Niddah* 46a. He is not to be confused with the disciple of Rabbi Yochanan having the same name, who is mentioned in *Rosh HaShanah* 16b and *Keritot* 24a. is buried. They attempted the climb, but it was too steep for the donkeys. The Rebbe jumped down from his animal and practically climbed on his hands and knees to the top. His attendant followed close behind, and the two finally reached the cave.
+They also traveled to the other tombs. Approaching a very high mountain, they were informed that there was a cave near its peak where the *Tanna*, Rabbi Kruspedai,⁴² is buried. They attempted the climb, but it was too steep for the donkeys. The Rebbe jumped down from his animal and practically climbed on his hands and knees to the top. His attendant followed close behind, and the two finally reached the cave.
 
 footnotes:
-⁴² In Sha'ar HaGilgulim
+⁴² In Sha'ar HaGilgulim #37, the grave of Rabbi Kruspedai is described as being on the top of a mountain, south of the road running east of Safed. This is the Rabbi Kruspedai mentioned in the Zohar III, 164b, and Tikkuney Zohar #70, 136a. Seder HaDorot (p. 86b) identifies him with Rabbi Kruspedai, the son of Rabbi Shabsai, mentioned in Niddah 46a. He is not to be confused with the disciple of Rabbi Yochanan having the same name, who is mentioned in Rosh HaShanah 16b and Keritot 24a.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 19:20
@@ -3529,10 +3529,10 @@ footnotes:
 וְשָׁם נִשְׁתַּהָה קְצָת וְחָזְרוּ מִשָּׁם לִמְעָרָה אַחֶרֶת. וְהָיוּ עַל מְעָרָה שֶׁל יַנּוּקָא אֶחָד.
 
 
-After staying there a while, they went down the mountain. Then the group went to another cave, where a holy child was buried.⁴³. Rabbi Chaim ben Atar, author of *Or HaChaim*, identifies him with the child of Rabbi Hamnuna the Elder mentioned in the *Zohar* III, 186 (Rabbi Avraham Yishmael Chai Sangotini, *Ageres Masa* [1742], published by Benjamin Klar in *Eretz HaChaim* [Vienna, 1933], pp. 20-27; Zev Vilnai, *Matzevot Kodesh BeEretz Yisrael* [Jerusalem, 1963], p. 410). This cave is on the way to that of the Prophet Hosea (*Yemey Moharnat* II, #142).
+After staying there a while, they went down the mountain. Then the group went to another cave, where a holy child was buried.⁴³
 
 footnotes:
-⁴³ A holy child mentioned in the Zohar
+⁴³ A holy child mentioned in the Zohar. Rabbi Chaim ben Atar, author of Or HaChaim, identifies him with the child of Rabbi Hamnuna the Elder mentioned in the Zohar III, 186 (Rabbi Avraham Yishmael Chai Sangotini, Ageres Masa [1742], published by Benjamin Klar in Eretz HaChaim [Vienna, 1933], pp. 20-27; Zev Vilnai, Matzevot Kodesh BeEretz Yisrael [Jerusalem, 1963], p. 410). This cave is on the way to that of the Prophet Hosea (Yemey Moharnat II, #142).
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 19:21
@@ -3670,10 +3670,10 @@ Finally, the Rebbe left Tiberias and reached Safed. He was there for just a few 
 וּכְשֶׁשָּׁמַע זֹאת, שָׁלַח שָׁלִיחַ מְיֻחָד לְעַכּוֹ לִשְׂכֹּר הַסְּפִינָה מֵרֶגַאז שֶׁהִיא בְּשָׁלוֹם עִם כָּל הָאֻמּוֹת. הַיְנוּ כִּי יֵשׁ מְדִינַת רֶגַאז וְיֵשׁ לָהֶם שָׁלוֹם עִם כָּל הַמְּלָכִים, וּכְשֶׁאוֹתָהּ הַסְּפִינָה מוֹצִיאָה דֶּגֶל שֶׁלָּהּ אֲזַי אֵין לוֹקְחִין לְתוֹךְ הַפְּלֶען. כִּי דֶּרֶךְ הַסְּפִינוֹת שֶׁל מִלְחָמָה שֶׁחוֹטְפִין עַל הַיָּם סְפִינָה עִם הָאֲנָשִׁים שֶׁבָּהּ לְתוֹךְ הַפְּלֶען דְּהַיְנוּ בְּשִׁבְיָה, אֲבָל כְּשֶׁהַסְּפִינָה הַנַּ"ל מִמְּדִינַת רֶגַאז מוֹצִיאָה דֶּגֶל שֶׁלָּהּ, אֲזַי אֵין לוֹקְחִין מֵהֶם לְתוֹךְ הַפְּלֶען.
 
 
-As soon as the Rebbe heard this, he sent someone to Acre to obtain passage on a ship flying the flag of Ragusa.⁴⁶ in the Hebrew. Ragusa was a community in southeast Sicily with a flourishing maritime trade. Its flag was respected by the British, who were notorious for their acts of impressment both during the Napoleonic wars and before the War of 1812. It is reported that on February 5, 1799, after being cut off from Europe for five months, Napoleon finally received a letter on a Ragusan wine ship that had slipped through the British blockade (see J.M. Thomson, *Napoleon Bonaparte* (Oxford, N.Y., 1952), p. 138. This may have led to the rumor that these ships were safe. There are also indications that *Regez* was Dubrovnik, a city-state in Yugoslavia (see *Until the Mashiach*, p. 45). He knew that Ragusa was not involved in the war between the French and the Turks, and as a neutral nation, ships flying its flag were not subject to impressment. The Rebbe was quite aware of the practice of impressment, in which passengers on enemy ships were captured and forced into military service.
+As soon as the Rebbe heard this, he sent someone to Acre to obtain passage on a ship flying the flag of Ragusa.⁴⁶ He knew that Ragusa was not involved in the war between the French and the Turks, and as a neutral nation, ships flying its flag were not subject to impressment. The Rebbe was quite aware of the practice of impressment, in which passengers on enemy ships were captured and forced into military service.
 
 footnotes:
-⁴⁶ Regez
+⁴⁶ Regez in the Hebrew. Ragusa was a community in southeast Sicily with a flourishing maritime trade. Its flag was respected by the British, who were notorious for their acts of impressment both during the Napoleonic wars and before the War of 1812. It is reported that on February 5, 1799, after being cut off from Europe for five months, Napoleon finally received a letter on a Ragusan wine ship that had slipped through the British blockade (see J.M. Thomson, Napoleon Bonaparte (Oxford, N.Y., 1952), p. 138. This may have led to the rumor that these ships were safe. There are also indications that Regez was Dubrovnik, a city-state in Yugoslavia (see Until the Mashiach, p. 45).
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 20:2
@@ -3695,10 +3695,10 @@ The Rebbe’s envoy was successful in obtaining passage on a ship from Ragusa. N
 וַיֵּצֵא מִשָּׁם בְּעֶרֶב־שַׁבַּת־קֹדֶשׁ פָּרָשַׁת זָכוֹר. וְהָלְכוּ כָּל הַלַּיְלָה עַד שָׁלֹשׁ שָׁעוֹת קֹדֶם קַבָּלַת שַׁבָּת. אָז בָּאוּ לַסְּפָר שֶׁל עַכּוֹ.
 
 
-On Thursday evening before *Shabbat Zakhor*,⁴⁷ – Remember what Amalek did to you" (Deuteronomy 25:17) is read. The practice of "remembering Amalek" is one of the 613 *mitzvot* of the Torah. In the year of Rebbe Nachman's pilgrimage, *Shabbat Zakhor* fell on 9 Adar II (March 16, 1799). Napoleon had captured Jaffa on March 7 and began marching on Acre on March 14. He arrived there on March 20, just a day after Rebbe Nachman had left. the Rebbe left Safed with his attendant. They traveled all that night, arriving in Acre just three hours before Shabbat began.
+On Thursday evening before *Shabbat Zakhor*,⁴⁷ the Rebbe left Safed with his attendant. They traveled all that night, arriving in Acre just three hours before Shabbat began.
 
 footnotes:
-⁴⁷ The Shabbat of "Remember.” This is the Shabbat before Purim, when a passage from the Torah beginning, "Zakhor et asher asah lekha Amalek
+⁴⁷ The Shabbat of "Remember.” This is the Shabbat before Purim, when a passage from the Torah beginning, "Zakhor et asher asah lekha Amalek – Remember what Amalek did to you" (Deuteronomy 25:17) is read. The practice of "remembering Amalek" is one of the 613 mitzvot of the Torah. In the year of Rebbe Nachman's pilgrimage, Shabbat Zakhor fell on 9 Adar II (March 16, 1799). Napoleon had captured Jaffa on March 7 and began marching on Acre on March 14. He arrived there on March 20, just a day after Rebbe Nachman had left.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 20:4
@@ -3753,10 +3753,10 @@ The agent said to the Rebbe, “It is better to risk the danger at sea than to r
 וְכֵן הָיָה, וְהָלַךְ הַטַּלְמֶטְשׁ וְשָׂכַר סְפִינָה עֲבוּרָם וְנָתַן אַדְרוּף אֶחָד. וּבְתוֹךְ כָּךְ בָּאוּ עוֹד הַרְבֵּה סְפִינוֹת עִם אַנְשֵׁי חַיִל מֵעֶנְגְלַנְד גַּם־כֵּן לְעַכּוֹ וְנִתְרַבָּה שָׁם עוֹד הַפַּחַד יוֹתֵר וְיוֹתֵר. וְהָיָה דֹּחַק גָּדוֹל בָּעִיר, כִּי הָיָה הַמָּקוֹם צַר לָהֶם לְהָכִיל רִבּוּי אוֹכְלוּסִין כָּל־כָּךְ.
 
 
-The Rebbe agreed, and the agent paid a gold dinar as deposit for their passage on a Turkish trading vessel. Meanwhile, many British troopships arrived in Acre.⁴⁸ and *Tigre*, and the frigate, *Alliance*. Commander Smith led the defense of Acre and eventually forced Napoleon to retreat on May 17. The city became crowded with troops, and the terror of the civilians knew no bounds.
+The Rebbe agreed, and the agent paid a gold dinar as deposit for their passage on a Turkish trading vessel. Meanwhile, many British troopships arrived in Acre.⁴⁸ The city became crowded with troops, and the terror of the civilians knew no bounds.
 
 footnotes:
-⁴⁸ After capturing Napoleon’s siege train at Jaffa, Commander William Sidney Smith arrived to defend Acre with the line ships, Theseus
+⁴⁸ After capturing Napoleon’s siege train at Jaffa, Commander William Sidney Smith arrived to defend Acre with the line ships, Theseus and Tigre, and the frigate, Alliance. Commander Smith led the defense of Acre and eventually forced Napoleon to retreat on May 17.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 20:9
@@ -4064,10 +4064,10 @@ More and more, they began to understand the grave danger they were in. Their onl
 וּבַבֹּקֶר בָּאוּ אַל הַסְּפִינָה אַנְשֵׁי חַיִל שֶׁקּוֹרִין 'בְּרַנְדּ וַאךְ' (כְּמוֹ מִשְׁמַר הַגְּבוּל). וְרַבֵּנוּ ז"ל עִם הָאִישׁ שֶׁלּוֹ הַנַּ"ל רָצוּ עוֹד לָבוֹא לְהִתְנַפֵּל לִפְנֵי רַגְלֵי הַקַּפִּיטָן וּלְהִתְחַנֵּן לוֹ שֶׁיַּנִּיחַ אוֹתָם לָשׁוּב אֶל הַסְּפָר [החוף]. אַךְ בְּתוֹךְ כָּךְ עָקְרוּ הָאַנְקֶרְס (עוֹגְנֵי הַסְּפִינָה) וּבָרְחוּ לְצַד שֶׁהָרוּח נְשָׂאָם, מֵחֲמַת פַּחַד, כִּי הַמִּלְחָמָה נִתְעוֹרְרָה מִיָּד.
 
 
-The next morning, the harbor patrol⁴⁹, from the German for "fire watch" (*Yemey Moharnat* II, #80). It appears that this was a form of harbor patrol. boarded the ship. The Rebbe and his attendant searched for the captain, ready to fall before his feet if necessary and beg for permission to return with the patrol. But before they could find him, the ship lifted anchor and the wind carried them out of the harbor. The sounds of battle were coming closer and the sailors were very frightened, wanting to leave as quickly as possible.
+The next morning, the harbor patrol⁴⁹ boarded the ship. The Rebbe and his attendant searched for the captain, ready to fall before his feet if necessary and beg for permission to return with the patrol. But before they could find him, the ship lifted anchor and the wind carried them out of the harbor. The sounds of battle were coming closer and the sailors were very frightened, wanting to leave as quickly as possible.
 
 footnotes:
-⁴⁹ In Hebrew, brand wach
+⁴⁹ In Hebrew, brand wach, from the German for "fire watch" (Yemey Moharnat II, #80). It appears that this was a form of harbor patrol.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 21:2
@@ -4268,10 +4268,10 @@ The attendant replied that there was no logical way they could be saved without 
 וְאָמַר לוֹ הָאִישׁ: שֶׁעֲדַיִן לֹא הִתְפַּלֵּל. הֵשִׁיב לוֹ רַבֵּנוּ ז"ל: אֵין אַתָּה צָרִיךְ לְהִתְפַּלֵּל עַכְשָׁו, רַק תְּקַבֵּל עֹל מַלְכוּת שָׁמַיִם בְּפָסוּק רִאשׁוֹן, וְתֹאמַר שָׁלֹשׁ רִאשׁוֹנוֹת וְשָׁלֹשׁ אַחֲרוֹנוֹת וְכוּ'.
 
 
-The attendant then told the Rebbe that he had not yet said his morning prayers. The Rebbe told him, “You need not recite the entire service now. Accept the yoke of the Kingdom of Heaven in the first verse of the *Shma*,⁵¹," the declaration of faith in God's oneness, whose recital is termed "accepting the yoke of the Kingdom of Heaven" in *Berakhot* 13a. For the ruling mentioned here about not reciting the entire service, see ibid., 16a. and say the first and last three blessings of the *Amidah* (cf. *Orach Chaim* 110:1). That is enough at a time like this” (see *Berakhot* 4:5).
+The attendant then told the Rebbe that he had not yet said his morning prayers. The Rebbe told him, “You need not recite the entire service now. Accept the yoke of the Kingdom of Heaven in the first verse of the *Shma*,⁵¹ and say the first and last three blessings of the *Amidah* (cf. *Orach Chaim* 110:1). That is enough at a time like this” (see *Berakhot* 4:5).
 
 footnotes:
-⁵¹ "Shma Yisrael
+⁵¹ "Shma Yisrael," the declaration of faith in God's oneness, whose recital is termed "accepting the yoke of the Kingdom of Heaven" in Berakhot 13a. For the ruling mentioned here about not reciting the entire service, see ibid., 16a.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 21:20
@@ -4337,11 +4337,11 @@ The Rebbe’s attendant asked him, “Why don’t you pray for us? I cannot even
 וְהֵשִׁיב: "שֶׁעַכְשָׁו מֵחֲמַת הַמֹּחִין דְּקַטְנוּת אֲנִי מְרֻחָק מֵה' יִתְבָּרַךְ. אֲבָל עֲצָתִי אֱמוּנָה, מֵחֲמַת אֵין בְּרֵרָה מֵחֲמַת גֹּדֶל הַסַּכָּנָה שֶׁאֲנַחְנוּ עַכְשָׁו בְּסַכָּנָה נוֹרָאָה וַעֲצוּמָה כָּזוֹ, ה' יִתְבָּרַךְ יוֹדֵעַ שֶׁכָּל יְמֵי חַיַּי עֲדַיִן לֹא הָיִיתִי מִשְׁתַּמֵּשׁ מֵעוֹלָם בִּזְכוּת אָבוֹת, רַק מֵחֲמַת הַהֶכְרֵחַ מֻכְרָח אֲנִי לְבַקֵּשׁ מֵה' יִתְבָּרַךְ שֶׁיַּעֲשֶׂה זֹאת לְמַעַן זְכוּת זְקֵנִי רַבִּי יִשְׂרָאֵל בַּעַל־שֵׁם־טוֹב ז"ל, וּזְכוּת זְקֶנְתִּי אָדְל, וּזְכוּת זְקֵנִי רַבִּי נַחְמָן מֵהָרִידֶנְקָא". וְיֶתֶר מִזֶּה לֹא הִזְכִּיר עוֹד.
 
 
-The Rebbe replied, “I am now in a state of constricted consciousness.⁵², a Kabbalistic term referring to the immature state of the transcendental intellects. Cf. *Etz Chaim* 22. I am far from God. Still, my counsel is faithful. We are now in fierce danger and I have no other choice. God knows that I have never made use of the merit of my fathers, but now I am compelled. I pray that God help us for the sake of my grandfather, Rabbi Israel Baal Shem Tov, of blessed memory; for the sake of my grandmother, Adil; and for the sake of my grandfather, Rabbi Nachman Horodenker.”⁵³ #14. See *Tovot Zikhronot* 7, where it states that Rebbe Nachman used his ancestral merits threee times: Once, on his return from the Holy Land; the second time, to bring Rabbi Aharon to be the Rav in Breslov; the third time is unknown. The Rebbe said no more.
+The Rebbe replied, “I am now in a state of constricted consciousness.⁵² I am far from God. Still, my counsel is faithful. We are now in fierce danger and I have no other choice. God knows that I have never made use of the merit of my fathers, but now I am compelled. I pray that God help us for the sake of my grandfather, Rabbi Israel Baal Shem Tov, of blessed memory; for the sake of my grandmother, Adil; and for the sake of my grandfather, Rabbi Nachman Horodenker.”⁵³ The Rebbe said no more.
 
 footnotes:
-⁵² Mochin deKatnut
-⁵³ Cf. Tzaddik
+⁵² Mochin deKatnut, a Kabbalistic term referring to the immature state of the transcendental intellects. Cf. Etz Chaim 22.
+⁵³ Cf. Tzaddik #14. See Tovot Zikhronot 7, where it states that Rebbe Nachman used his ancestral merits threee times: Once, on his return from the Holy Land; the second time, to bring Rabbi Aharon to be the Rav in Breslov; the third time is unknown.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 21:26
@@ -4352,10 +4352,10 @@ footnotes:
 וְאַחַר זֶה, רָאוּ מֵרָחוֹק כְּמוֹ עָנָן גָּדוֹל אָפֵל מְאֹד, וְנָפַל עֲלֵיהֶם עוֹד פַּחַד גָּדוֹל, מֵחֲמַת שֶׁלִּפְעָמִים כְּשֶׁהֶעָנָן מִתְאַסֵּף וּמִתְקַשֵּׁר לִשְׁאֹב הַמַּיִם מֵהַיָּם, נַעֲשֶׂה שָׁם כְּמוֹ בִּקְעָה, וּכְשֶׁהַסְּפִינָה יוֹרֶדֶת לְשָׁם אֲזַי נִטְבָּעִין שָׁם. וְהַתַּקָּנָה לָזֶה: לִירוֹת בִּקְנֵי־שְׂרֵפָה וְהוֹרְמַאטֶעס כְּדֶרֶךְ הַמִּלְחָמָה, כְּדֵי לְשַׁבֵּר הָעֲנָנִים. וְלָהֶם לֹא הָיָה פְּנַאי לָזֶה מֵחֲמַת שֶׁהָיוּ צְרִיכִין לִשְׁאֹב הַמַּיִם מֵהַסְּפִינָה כַּנַּ"ל, וְהָיוּ הַצָּרוֹת צְרוֹרוֹת זוֹ לָזוֹ כְּמוֹ זִבּוֹרָא וְעַקְרַבָּא.
 
 
-They looked up and suddenly saw a thick, dark cloud in the distance. Their hearts filled with dread, since this was the type of cloud that usually creates a waterspout. If the ship were to be drawn into the vortex, it could easily be sunk. The only solution would be to fire at the cloud with cannon, but the sailors were too busy bailing out the ship and could not stop for an instant. It seemed as if one trouble was coming on top of another, like a wasp and a scorpion biting at the same time.⁵⁴ 5a.
+They looked up and suddenly saw a thick, dark cloud in the distance. Their hearts filled with dread, since this was the type of cloud that usually creates a waterspout. If the ship were to be drawn into the vortex, it could easily be sunk. The only solution would be to fire at the cloud with cannon, but the sailors were too busy bailing out the ship and could not stop for an instant. It seemed as if one trouble was coming on top of another, like a wasp and a scorpion biting at the same time.⁵⁴
 
 footnotes:
-⁵⁴ Each requiring conflicting remedies; Chagigah
+⁵⁴ Each requiring conflicting remedies; Chagigah 5a.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 21:27
@@ -4388,10 +4388,10 @@ God also enlightened the sailors’ eyes and they discovered the place where the
 וְהָיָה זֹאת בְּעֶרֶב־שַׁבַּת־קֹדֶשׁ. וְהָיָה לָהֶם שִׂמְחָה גְדוֹלָה. וְאָמַר רַבֵּנוּ ז"ל אָז "הוֹדוּ לַהשם" בְּשִׂמְחָה גְּדוֹלָה.
 
 
-They had been in fearsome peril, but had managed to come through safely. It was a Friday, and everybody on the ship rejoiced greatly. In the afternoon prayers before Shabbat, the Rebbe chanted Psalm 107 (“Give thanks to God”) with great joy.⁵⁵" #270.
+They had been in fearsome peril, but had managed to come through safely. It was a Friday, and everybody on the ship rejoiced greatly. In the afternoon prayers before Shabbat, the Rebbe chanted Psalm 107 (“Give thanks to God”) with great joy.⁵⁵
 
 footnotes:
-⁵⁵ This is a regular part of the Chassidic rite. See "His Wisdom
+⁵⁵ This is a regular part of the Chassidic rite. See "His Wisdom" #270.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 21:30
@@ -4471,13 +4471,13 @@ He began to think about it. What would he do if he were sold as a slave in a far
 וְהִתְחִיל לַחֲשֹׁב בְּדַעְתּוֹ בְּעִנְיָן זֶה, עַד שֶׁזָּכָה שֶׁבָּא עַל הַשָּׂגָה: שֶׁיּוּכַל לַעֲבֹד אֶת ה' יִתְבָּרַךְ אֲפִלּוּ כְּשֶׁלֹּא יוּכַל ח"ו לְקַיֵּם הַמִּצְווֹת. כִּי הִשִּׂיג אֶת הָעֲבוֹדָה שֶׁל אֲבוֹת הָעוֹלָם שֶׁהָיָה לָהֶם קֹדֶם מַתַּן תּוֹרָה, שֶׁקִּיְּמוּ כָּל הַמִּצְווֹת אַף־עַל־פִּי שֶׁלֹּא עָשׂוּ אֶת הַמִּצְווֹת כִּפְשׁוּטָן. כְּמוֹ יַעֲקֹב אָבִינוּ שֶׁקִּיֵּם מִצְוַת תְּפִלִּין עַל־יְדֵי הַמַּקְלוֹת אֲשֶׁר פִּצֵּל כַּיָּדוּעַ, וְכַיּוֹצֵא בָּזֶה, עַד שֶׁהִשִּׂיג אֵיךְ לְקַיֵּם אֶת כָּל הַמִּצְווֹת בְּדֶרֶךְ זֶה כְּשֶׁיִּהְיֶה אָנוּס שָׁם בְּמָקוֹם שֶׁיִּמְכְּרוּ אוֹתוֹ ח"ו.
 
 
-The Rebbe pondered the possibilities again and again. Finally, he was worthy of realizing that he could serve God even if he were unable to actually keep the commandments. He comprehended the devotion of the Patriarchs who lived before God even gave the Torah. They also kept all the commandments, even though they often did so only in a symbolic manner. Thus Jacob fulfilled the commandment of *tefilin* through the sticks he peeled while watching Laban’s sheep.⁵⁷ (*Sisrei Torah*) I, 162b.
+The Rebbe pondered the possibilities again and again. Finally, he was worthy of realizing that he could serve God even if he were unable to actually keep the commandments. He comprehended the devotion of the Patriarchs who lived before God even gave the Torah. They also kept all the commandments, even though they often did so only in a symbolic manner. Thus Jacob fulfilled the commandment of *tefilin* through the sticks he peeled while watching Laban’s sheep.⁵⁷
 
-The Rebbe thought along these lines until he understood how he could keep all the commandments in this manner. He could continue to serve God even if he were sold as a slave in the most distant land.⁵⁸ #39; *Parparaot LeChokhmah* II, 78; *Be’ibey HaNachal* II*,* 78. Also see *Likutey Moharan* I, 54.
+The Rebbe thought along these lines until he understood how he could keep all the commandments in this manner. He could continue to serve God even if he were sold as a slave in the most distant land.⁵⁸
 
 footnotes:
-⁵⁷ Genesis 30:37. See Zohar
-⁵⁸ Cf. Tzaddik
+⁵⁷ Genesis 30:37. See Zohar (Sisrei Torah) I, 162b.
+⁵⁸ Cf. Tzaddik #39; Parparaot LeChokhmah II, 78; Be’ibey HaNachal II, 78. Also see Likutey Moharan I, 54.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 22:4
@@ -4647,10 +4647,10 @@ In the course of the conversation, the sage said, “We heard that you are trave
 וְהֵשִׁיב: "הֵן", כִּי הַסְּפָרִים שֶׁל הַגָּאוֹן הֶחָסִיד אַב־בֵּית־דִּין דִּקְהִלַּת קֹדֶשׁ פּוּלְנָאָה נִמְצָאִים שָׁם.
 
 
-“Of course," the sage replied. "We are quite familiar with the works of the renowned chassid of Polonnoye.”⁶⁰, the first book discussing the Baal Shem Tov’s teachings, was published in 1780.
+“Of course," the sage replied. "We are quite familiar with the works of the renowned chassid of Polonnoye.”⁶⁰
 
 footnotes:
-⁶⁰ Rabbi Jacob Joseph of Polonnoye (1740-1810), one of the chief disciples of the Baal Shem Tov. His Toldos Yaakov Yosef
+⁶⁰ Rabbi Jacob Joseph of Polonnoye (1740-1810), one of the chief disciples of the Baal Shem Tov. His Toldos Yaakov Yosef, the first book discussing the Baal Shem Tov’s teachings, was published in 1780.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 23:14
@@ -4694,10 +4694,10 @@ The sage hurried with a small group of men to fetch the Rebbe. Meanwhile, two gr
 וְעָנָה הֶחָכָם וְאָמַר לוֹ: "תֵּדַע שֶׁאֲנִי מִנְּעוּרַי עוֹסֵק בְּתוֹרָה וַעֲבוֹדָה וּבְמִצְווֹת וּמַעֲשִׂים טוֹבִים, וּמִן הַסְּתָם יֵשׁ לִי שָׂכָר בִּשְׁבִיל זֶה חוּץ חֵלֶק עוֹלָם הַבָּא שֶׁיֵּשׁ לִי בִּכְלַל יִשְׂרָאֵל. זֹאת לָכֶם בְּמַשְׁכּוֹן: בְּאִם ח"ו לֹא אֶשְׁתַּדֵּל וְאֶתְאַמֵּץ אֶת עַצְמִי לְהוֹצִיא אֶתְכֶם, יֹאבַד הַכֹּל כַּאֲשֶׁר לַכֹּל.
 
 
-The sage then spoke up and said to the attendant, “From the time I was a child I have devoted my life to Torah, prayer and good deeds. I am sure that God will reward me for this. Besides this, I also have a portion in the World to Come along with every other Jew.⁶¹ 11:1. The present interpretation, that this is in addition to the reward for one's deeds, is a novel one. I am putting all this up as security. If, Heaven forbid, I do not exert myself to do everything in my power to free you, let me lose it all!
+The sage then spoke up and said to the attendant, “From the time I was a child I have devoted my life to Torah, prayer and good deeds. I am sure that God will reward me for this. Besides this, I also have a portion in the World to Come along with every other Jew.⁶¹ I am putting all this up as security. If, Heaven forbid, I do not exert myself to do everything in my power to free you, let me lose it all!
 
 footnotes:
-⁶¹ Sanhedrin
+⁶¹ Sanhedrin 11:1. The present interpretation, that this is in addition to the reward for one's deeds, is a novel one.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 23:18
@@ -4719,10 +4719,10 @@ footnotes:
 בְּכֵן תִּקַּח עִמְּךָ מַצּוֹת, הֵן מַצָּה שֶׁמוּרָה הֵן שְׁאָר מַצּוֹת אִם תִּרְצוּ לֶאֱכֹל, וְיַיִן טוֹב מֵהַמֻּבְחָר, וִירָקוֹת וּשְׁאָר דְּבָרִים הַשַּׁיָּכִים לְהַסֵּדֶר".
 
 
-“Now, hurry! Take all the matzah that you need for the Seder. I have *shemurah* *matzah*⁶² 40a; *Orach Chaim* 453:4. as well as regular matzah if you want it. Take some of my best wine and greens, and everything else you will need tonight. Take whatever you need.”
+“Now, hurry! Take all the matzah that you need for the Seder. I have *shemurah* *matzah*⁶² as well as regular matzah if you want it. Take some of my best wine and greens, and everything else you will need tonight. Take whatever you need.”
 
 footnotes:
-⁶² “Watched matzah,” which is prepared from wheat that is safeguarded from dampness from the time of its harvest; see Pesachim
+⁶² “Watched matzah,” which is prepared from wheat that is safeguarded from dampness from the time of its harvest; see Pesachim 40a; Orach Chaim 453:4.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 23:20
@@ -4859,10 +4859,10 @@ This accomplished, the sage went to the captain together with two prominent memb
 וְסִפֵּר לָהֶם אֶת כָּל הַתְּלָאוֹת אֲשֶׁר מְצָאָתַם בַּדֶּרֶךְ. וְאָמַר: "וְלֹא זֹאת בִּלְבַד מַה שֶּׁאֲנִי מְסַפֵּר לָכֶם, אֶלָּא שֶׁכִּמְעַט לֹא הָיָה רֶגַע בְּלֹא פֶּגַע. וְאֵלּוּ הַנְּפָשׁוֹת כְּבָר הָיִינוּ יְכוֹלִים לְטָבְעָם בַּיָּם אוֹ לְמָכְרָם לַיִּשְׁמְעֵאלִים וְכָל הַמָּעוֹת וְהַחֲפָצִים שֶׁלָּהֶם הָיוּ הַכֹּל שֶׁלָּנוּ בְּאֵין פּוֹצֶה פֶּה וּמְצַפְצֵף כְּלָל.
 
 
-The captain proceeded to tell them about all the travail that had befallen them on the way (Exodus 18:8). He added, “What I told you is nothing! During the entire voyage there was not an instant without distress.⁶⁴; *Shelah* 2:138a, quoted in "*His Wisdom*" #308. We could have drowned these two or sold them to the Arabs long ago, and all their money and possessions would have been ours. No one at all would have said a word or complained (cf. Isaiah 10:14).
+The captain proceeded to tell them about all the travail that had befallen them on the way (Exodus 18:8). He added, “What I told you is nothing! During the entire voyage there was not an instant without distress.⁶⁴ We could have drowned these two or sold them to the Arabs long ago, and all their money and possessions would have been ours. No one at all would have said a word or complained (cf. Isaiah 10:14).
 
 footnotes:
-⁶⁴ In Hebrew, ein rega belo pega
+⁶⁴ In Hebrew, ein rega belo pega; Shelah 2:138a, quoted in "His Wisdom" #308.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 24:5
@@ -5041,10 +5041,10 @@ On the way home from Galatz, they passed through Iasi and encountered a great pl
 וה' יִתְבָּרַךְ הָיָה בְּעֶזְרָם וְנִצּוֹלוּ מֵהַכֹּל, מִדֶּבֶר וְחֶרֶב וְרָעָב וְצִמָּאוֹן וּשְׁבִי דְּכֻלְּהוּ הַווֹ בְּהוּ. וּבְחֶסֶד הַשֵּׁם נִמְלְטוּ מִכֻּלָּם וּבָאוּ לְבֵיתָם בְּשָׁלוֹם.
 
 
-But God was with them, and they were led safely through it all. They had seen plague and sword and famine and thirst and captivity, but with God’s help, they returned home safely.⁶⁶ #42, #43, #46). Immediately upon his return home, he went to visit Rabbi Shneur Zalman (later of Liadi) in Liozna (*Avenehah Barzel*, p. 34, #46).
+But God was with them, and they were led safely through it all. They had seen plague and sword and famine and thirst and captivity, but with God’s help, they returned home safely.⁶⁶
 
 footnotes:
-⁶⁶ On his way home from Galatz, Rebbe Nachman passed through Iasi, Teplik and Uman. He also visited Rabbi Aryeh Leib, the Shpola Zeide (Grandfather or Sage of Shpola), and saw Rabbi Yekusiel, the Maggid of Terhovitza, when he passed through nearby Kornibolad (see Tzaddik
+⁶⁶ On his way home from Galatz, Rebbe Nachman passed through Iasi, Teplik and Uman. He also visited Rabbi Aryeh Leib, the Shpola Zeide (Grandfather or Sage of Shpola), and saw Rabbi Yekusiel, the Maggid of Terhovitza, when he passed through nearby Kornibolad (see Tzaddik #42, #43, #46). Immediately upon his return home, he went to visit Rabbi Shneur Zalman (later of Liadi) in Liozna (Avenehah Barzel, p. 34, #46).
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 26:3
@@ -5055,10 +5055,10 @@ footnotes:
 שָׁלוֹם בְּגוּפוֹ שָׁלוֹם בְּמָמוֹנוֹ שָׁלוֹם בְּתוֹרָתוֹ' כִּי זָכָה לְהַשָּׂגָה נִפְלָאָה בְּאֶרֶץ־יִשְׂרָאֵל גְּבֹהָה וַעֲצוּמָה מְאֹד עַד אֵין סוֹף וְאֵין תַּכְלִית.
 
 
-They returned complete and intact in body, possessions and Torah.⁶⁷ 33b on Genesis 33:18. Cf. *Rashi* ad loc. For in the Holy Land, the Rebbe was worthy of attaining a wondrously lofty perception, and his vision knew no bounds.
+They returned complete and intact in body, possessions and Torah.⁶⁷ For in the Holy Land, the Rebbe was worthy of attaining a wondrously lofty perception, and his vision knew no bounds.
 
 footnotes:
-⁶⁷ Shabbat
+⁶⁷ Shabbat 33b on Genesis 33:18. Cf. Rashi ad loc.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 27:1
@@ -5311,11 +5311,11 @@ When he visited the Rebbe, he asked all those present to leave. They were left a
 וְהִפְצִיר אוֹתוֹ הַגָּדוֹל הַנַּ"ל וְאָמַר לְרַבֵּנוּ ז"ל, בְּלָשׁוֹן זֶה: יָדַעְנוּ שֶׁכְּבוֹד־תּוֹרָתוֹ לֹא בָּא לְאֶרֶץ־יִשְׂרָאֵל כִּשְׁאָר הֶהָמוֹן בְּמֹחִין דְּקַטְנוּת, דְּהַיְנוּ כְּדֵי לֵילֵךְ אַרְבַּע אַמּוֹת בְּאֶרֶץ־יִשְׂרָאֵל וְיִהְיֶה בֶּן עוֹלָם הַבָּא אוֹ שְׁאָר מַחֲשָׁבוֹת כָּאֵלּוּ כְּדֶרֶךְ אֲנָשִׁים פְּשׁוּטִים.
 
 
-The leader pressed the Rebbe, saying, “I know that Your Excellency did not come to the Holy Land like most people. Others arrive with constricted consciousness,⁶⁸, a Kabbalistic term referring to the immature state of the transcendental intellects. Cf. *Etz Chaim* 22. merely to walk four steps in the Holy Land and thus be worthy of the World to Come,⁶⁹ 111a. or for similar, small-minded reasons.
+The leader pressed the Rebbe, saying, “I know that Your Excellency did not come to the Holy Land like most people. Others arrive with constricted consciousness,⁶⁸ merely to walk four steps in the Holy Land and thus be worthy of the World to Come,⁶⁹ or for similar, small-minded reasons.
 
 footnotes:
-⁶⁸ Mochin deKatnut
-⁶⁹ Regarding the concept of four steps, see Ketubot
+⁶⁸ Mochin deKatnut, a Kabbalistic term referring to the immature state of the transcendental intellects. Cf. Etz Chaim 22.
+⁶⁹ Regarding the concept of four steps, see Ketubot 111a.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 31:4
@@ -5326,10 +5326,10 @@ footnotes:
 רַק בְּוַדַּאי כְּבוֹד־תּוֹרָתוֹ בָּא לְכָאן בְּמֹחִין דְּגַדְלוּת וְלִפְעֹל הַשָּׂגָה גְּדוֹלָה בַּעֲבוֹדַת הַבּוֹרֵא יִתְבָּרַךְ. עַל־כֵּן רְצוֹנֵנוּ לֵידַע בְּאֵיזֶה נְקֻדָּה מִנְּקֻדַּת אֶרֶץ־יִשְׂרָאֵל נִכְנַס כְּבוֹד־תּוֹרָתוֹ, וּמַה הוּא רוֹצֶה לִפְעֹל כָּאן בַּעֲבוֹדַת הַבּוֹרֵא? וַאֲנִי מוּכָן לְשָׁרְתוֹ בְּגוּפִי וּבְנֶפֶשׁ־רוּחַ־נְשָׁמָה שֶׁלִּי וְכוּ'.
 
 
-“But Your Excellency certainly arrived here in a state of expanded consciousness,⁷⁰, a Kabbalistic term referring to the mature state of the transcendental intellects. to accomplish great acts of devotion. There are many points of devotion in the Holy Land, and we long to know into which of these points Your Excellency has entered. If you reveal the Godly things you wish to do here, I am prepared to serve you with body and soul.”
+“But Your Excellency certainly arrived here in a state of expanded consciousness,⁷⁰ to accomplish great acts of devotion. There are many points of devotion in the Holy Land, and we long to know into which of these points Your Excellency has entered. If you reveal the Godly things you wish to do here, I am prepared to serve you with body and soul.”
 
 footnotes:
-⁷⁰ Mochin DeGadlut
+⁷⁰ Mochin DeGadlut, a Kabbalistic term referring to the mature state of the transcendental intellects.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 31:5
@@ -5419,10 +5419,10 @@ As soon as the other saw this, he bowed his head and begged the Rebbe to pardon 
 גַּם תֵּכֶף כְּשֶׁבָּא לְשָׁם לִטְבֶרְיָה, שָׁלַח אֵלָיו הָרַב הֶחָסִיד הַמְפֻרְסָם הַגְּבִיר מוֹרֵנוּ הָרַב מֹשֶׁה ז"ל (בֶּן הָרַב הַקָּדוֹשׁ הַמְפֻרְסָם מוֹרֵנוּ הָרַב מְנַחֵם מֶנְדִּיל זצ"ל וִויטֶפְּסְקֶר) שֶׁרוֹצֶה לְהִתְחַתֵּן עִמּוֹ.
 
 
-When the Rebbe first came to Tiberias, the renowned chassid and philanthropist, Rabbi Moshe, son of the holy Rabbi Menachem Mendel of Vitebsk,⁷¹mentions that his son, Moshe, had a son named Shmuel. Most probably, Shmuel was the one matched with Rebbe Nachman’s daughter, Miriam. sent to the Rebbe, announcing that he would like to make a match between their children.
+When the Rebbe first came to Tiberias, the renowned chassid and philanthropist, Rabbi Moshe, son of the holy Rabbi Menachem Mendel of Vitebsk,⁷¹ sent to the Rebbe, announcing that he would like to make a match between their children.
 
 footnotes:
-⁷¹ Rabbi Menachem Mendel (1730-1788) was a leading disciple of Rabbi Dov Ber, the Maggid of Mezeritch. He led a massive pilgrimage to the Holy Land in 1777 and settled in Tiberias, becoming the leader of the Chassidic community in Israel (see above, n.46). A biography published together with his Likutey Amarim
+⁷¹ Rabbi Menachem Mendel (1730-1788) was a leading disciple of Rabbi Dov Ber, the Maggid of Mezeritch. He led a massive pilgrimage to the Holy Land in 1777 and settled in Tiberias, becoming the leader of the Chassidic community in Israel (see above, n.46). A biography published together with his Likutey Amarim mentions that his son, Moshe, had a son named Shmuel. Most probably, Shmuel was the one matched with Rebbe Nachman’s daughter, Miriam.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 32:2
@@ -5466,10 +5466,10 @@ All the leaders of the Holy Land, from Lithuania and Poland, great and small ali
 וְרֹאשׁ הַמְדַבְּרִים הָיָה זֶה הַגָּדוֹל הַנַּ"ל שֶׁרָצָה שֶׁרַבֵּנוּ יְגַלֶּה לוֹ הַנְּקֻדָּה וְכוּ'. בְּתוֹךְ דִּבְרֵיהֶם נִשְׁכַּח מֵהֶם אֵיזֶה רַשִׁ"י אַיֵּה אֵפוֹא מְקוֹמָהּ?. וְרָצוּ לְהַעֲלוֹתָהּ עַל זִכְרוֹנָם כִּי הָיָה מֻכְרָח לָהֶם מְאֹד לְעִנְיָנָם. וְלֹא יָכְלוּ לָזוּז מִשָּׁם מֵחֲמַת זֶה, וְהָיָה לָהֶם לְפֶלֶא. כִּי כָּל אֶחָד וְאֶחָד מֵהֶם סִיֵּם בְּסָמוּךְ כָּל הַשַּׁ"ס וְאֵין אֶחָד מֵהֶם יוֹדֵעַ מְקוֹם הָרַשִׁ"י הַנַּ"ל אֵיפֹה הִיא נִשְׁנֵית.
 
 
-The leading speaker was the one mentioned earlier, who had asked the Rebbe his intentions in the Holy Land. The conversation led them to a discussion of a quotation from *Rashi*,⁷² (1040-1105), leading commentator on the Talmud and *Tanakh* (Hebrew Bible). but nobody could remember its location. The conversation stopped, frustrated by the lack of this key quotation. Try as they did, no one could recall it. This in itself was a wonder, for here were the foremost sages, each one having recently reviewed the entire Talmud. Still, not one of them could locate this particular quotation.
+The leading speaker was the one mentioned earlier, who had asked the Rebbe his intentions in the Holy Land. The conversation led them to a discussion of a quotation from *Rashi*,⁷² but nobody could remember its location. The conversation stopped, frustrated by the lack of this key quotation. Try as they did, no one could recall it. This in itself was a wonder, for here were the foremost sages, each one having recently reviewed the entire Talmud. Still, not one of them could locate this particular quotation.
 
 footnotes:
-⁷² Acronym for Rabbi Shlomo Yitzchaki
+⁷² Acronym for Rabbi Shlomo Yitzchaki (1040-1105), leading commentator on the Talmud and Tanakh (Hebrew Bible).
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 32:6
@@ -5480,10 +5480,10 @@ footnotes:
 וְרַבֵּנוּ הָיָה דּוּמָם כְּמוֹ שֶׁאֵינוֹ יוֹדֵעַ גַּם־כֵּן, אַךְ בִּרְאוֹתוֹ שֶׁיֵּשׁ לָהֶם צַעַר גָּדוֹל מִזֶּה, וְהֵם הִפְצִירוּ בּוֹ עַד בּוֹשׁ, נַעֲנָה וְאָמַר לָהֶם: 'הֲלֹא רַשִׁ"י זוֹ מְקוֹמָהּ בְּמַסֶּכֶת זְבָחִים בְּדַף זֶה עַל רֹאשׁ הָעַמּוּד', וְכֵן הָיָה. וְהָיָה לָהֶם לְשָׂשׂוֹן וּלְשִׂמְחָה.
 
 
-Throughout this discussion, the Rebbe sat quietly as if he had nothing to contribute. But he realized how distressed they were, and when they urged him until he could no longer refuse, he said, “Is it not a quotation from *Rashi’s* commentary to *Zevachim*,⁷³.” at the very top of this page?” They realized that this was what they were seeking, and rejoiced immensely.
+Throughout this discussion, the Rebbe sat quietly as if he had nothing to contribute. But he realized how distressed they were, and when they urged him until he could no longer refuse, he said, “Is it not a quotation from *Rashi’s* commentary to *Zevachim*,⁷³ at the very top of this page?” They realized that this was what they were seeking, and rejoiced immensely.
 
 footnotes:
-⁷³ The Talmudic tractate dealing with sacrificial offerings. There is a tradition that this quotation appeared on page 45a, “hilkhata liMashicha
+⁷³ The Talmudic tractate dealing with sacrificial offerings. There is a tradition that this quotation appeared on page 45a, “hilkhata liMashicha.”
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 32:7
@@ -5505,11 +5505,11 @@ The feast lasted from early noon until dawn the next day, and the match was form
 אַךְ אַחַר כֵּן, כְּשֶׁיָּצָא רַבֵּנוּ מִשָּׁם מֵאֶרֶץ־יִשְׂרָאֵל לְחוּץ־לָאָרֶץ, נִפְטַר הֶחָתָן בְּנוֹ שֶׁל הָרַב מוֹרֵנוּ הָרַב רַבִּי מֹשֶׁה הַנַּ"ל, וְרַבֵּנוּ ז"ל נִשְׁתַּדֵּךְ עִם בִּתּוֹ שֶׁהָיְתָה הַכַּלָּה שֶׁל בֶּן הָרַב מוֹרֵנוּ רַבִּי מֹשֶׁה הַנַּ"ל, עִם כְּבוֹד הַגָּאוֹן הַמְפֻרְסָם הָרַב דִּקְהִלַּת קֹדֶשׁ וָלִיטְשִׁיסְק. וְנִתְגַּלְגֵּל אַחַר־כָּךְ מֵאֵת ה' שֶׁנָּסַע הָרַב הַגָּאוֹן הַנַּ"ל לָאָרֶץ הַקְּדוֹשָׁה, וְלָקַח אֶת בְּנוֹ חֲתַן רַבֵּנוּ ז"ל עִמּוֹ לְשָׁם כְּדֵי שֶׁיִּלְמַד אֶצְלוֹ שָׁם. וְאַחַר־כָּךְ נָסְעָה בַּת רַבֵּנוּ ז"ל, גַּם כֵּן לְשָׁם.
 
 
-Soon after the Rebbe returned home, Rabbi Moshe’s son died. The Rebbe’s daughter [then] married the son of the renowned Rabbi of Volochisk.⁷⁴, L-15). His son, Rabbi Pinchas, was engaged to Rebbe Nachman’s third daughter, Miriam, in Elul 5560/1800, fifteen months after his return from the Holy Land. They were married four years later, in Cheshvan 5565/1804 (*Tzaddik* *#*114, #117). God willed that the Rabbi of Volochisk would then settle in the Holy Land, taking along his son, the Rebbe’s son-in-law, to study with him. Not too long after that, the Rebbe’s daughter also settled there.⁷⁵ #36; *Tzaddik* #142; *Alim LeTerufah* (Jerusalem, 5728), unnumbered letter dated 12 Av 5569).
+Soon after the Rebbe returned home, Rabbi Moshe’s son died. The Rebbe’s daughter [then] married the son of the renowned Rabbi of Volochisk.⁷⁴ God willed that the Rabbi of Volochisk would then settle in the Holy Land, taking along his son, the Rebbe’s son-in-law, to study with him. Not too long after that, the Rebbe’s daughter also settled there.⁷⁵
 
 footnotes:
-⁷⁴ Rabbi Aryeh Leib of Volochisk, a leading disciple of Rabbi Dov Ber, the Maggid of Mezeritch (Shem HaGedolim HeChadash
-⁷⁵ Rabbi Aryeh Leib and his son Pinchas left for Israel in the summer of 1805, just a few months after the latter was married. Miriam joined them in the summer of 1809 together with Rabbi Aryeh Leib’s other children (Yemey Moharnat
+⁷⁴ Rabbi Aryeh Leib of Volochisk, a leading disciple of Rabbi Dov Ber, the Maggid of Mezeritch (Shem HaGedolim HeChadash, L-15). His son, Rabbi Pinchas, was engaged to Rebbe Nachman’s third daughter, Miriam, in Elul 5560/1800, fifteen months after his return from the Holy Land. They were married four years later, in Cheshvan 5565/1804 (Tzaddik #114, #117).
+⁷⁵ Rabbi Aryeh Leib and his son Pinchas left for Israel in the summer of 1805, just a few months after the latter was married. Miriam joined them in the summer of 1809 together with Rabbi Aryeh Leib’s other children (Yemey Moharnat #36; Tzaddik #142; Alim LeTerufah (Jerusalem, 5728), unnumbered letter dated 12 Av 5569).
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 32:9
@@ -5520,10 +5520,10 @@ footnotes:
 וְנִתְקַיְּמוּ דִּבְרֵי רַבֵּנוּ ז"ל, שֶׁאָמַר שֶׁמֵּאֵת הַשֵּׁם הוּא שֶׁבִּתּוֹ תִּהְיֶה בָּאָרֶץ הַקְּדוֹשָׁה. וְדָבָר אֶחָד מִדְּבָרָיו אָחוֹר לֹא יָשׁוּב רֵיקָם.
 
 
-Thus, the Rebbe’s words were fulfilled, for he had said that it was God’s will that his daughter settle in the Holy Land. For not one word that he spoke returned in vain.⁷⁶blessings, from Isaiah 55:11.
+Thus, the Rebbe’s words were fulfilled, for he had said that it was God’s will that his daughter settle in the Holy Land. For not one word that he spoke returned in vain.⁷⁶
 
 footnotes:
-⁷⁶ Haftarah
+⁷⁶ Haftarah blessings, from Isaiah 55:11.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 33:1
@@ -5633,10 +5633,10 @@ Although he reached awesomely high levels, he would constantly seek a higher lev
 וְכַמָּה וְכַמָּה פְּעָמִים הָיָה דַּרְכּוֹ שֶׁאָמַר שֶׁעַתָּה אֵינוֹ יוֹדֵעַ כְּלָל כְּלָל, וּכְלָל לֹא. וּפְעָמִים נִשְׁבַּע עַל זֶה שֶׁבֶּאֱמֶת אֵינוֹ יוֹדֵעַ כְּלָל. אַף־עַל־פִּי שֶׁבַּיּוֹם הַקּוֹדֵם וּבַשָּׁעָה הַקּוֹדֶמֶת גִּלָּה דְּבָרִים עַתִּיקִים, אַף־עַל־פִּי־כֵן אַחַר־כָּךְ אָמַר שֶׁאֵינוֹ יוֹדֵעַ כְּלָל. וּבְעִנְיָן זֶה הָיָה חִדּוּשׁ גָּדוֹל מְאֹד מְאֹד.
 
 
-Many times the Rebbe would say, “Now I know nothing, nothing, nothing at all.” There are times when he would swear, “In truth, I know absolutely nothing at all.”⁷⁷, the Shabbat after Tisha B’Av, 1 Av 5570 (August 11, 1810), in Uman, just about two months before his passing. See "*His Wisdom*" #153; *Yemey Moharnat* #51; *Tzaddik* #112. He would even say this shortly after he had revealed words of enduring truth (cf. *Pesachim* 119a; *Bava Batra* 91b). His wisdom shone forth and still he insisted that he was totally ignorant. In this respect, the Rebbe was most unique.
+Many times the Rebbe would say, “Now I know nothing, nothing, nothing at all.” There are times when he would swear, “In truth, I know absolutely nothing at all.”⁷⁷ He would even say this shortly after he had revealed words of enduring truth (cf. *Pesachim* 119a; *Bava Batra* 91b). His wisdom shone forth and still he insisted that he was totally ignorant. In this respect, the Rebbe was most unique.
 
 footnotes:
-⁷⁷ This occurred on Shabbat Nachamu
+⁷⁷ This occurred on Shabbat Nachamu, the Shabbat after Tisha B’Av, 1 Av 5570 (August 11, 1810), in Uman, just about two months before his passing. See "His Wisdom" #153; Yemey Moharnat #51; Tzaddik #112.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 33:11
@@ -5647,10 +5647,10 @@ footnotes:
 וְאָמַר בְּפֵרוּשׁ עַל־עַצְמוֹ: שֶׁהַתּוֹרָה שֶׁלּוֹ הוּא חִדּוּשׁ גָּדוֹל מְאֹד, אֲבָל "הָאֵינוֹ יוֹדֵעַ" שֶׁלּוֹ הוּא חִדּוּשׁ גָּדוֹל בְּיוֹתֵר. הַיְנוּ עִנְיָן הַנַּ"ל, כִּי בְּכָל פַּעַם הָיָה דַּרְכּוֹ לוֹמַר שֶׁעַכְשָׁו אֵינוֹ יוֹדֵעַ כְּלָל (וְעַיֵּן עוֹד מִזֶּה בְּמָקוֹם אַחֵר)
 
 
-The Rebbe said, “My teachings are very unique, but my ignorance is even more unique.” That is, he was unique in realizing his ultimate ignorance before God.⁷⁸ #51; "*His Wisdom*" loc. cit. Also see "*His Pilgrimage to the Holy Land*" #35; "*His Wisdom*" #3.
+The Rebbe said, “My teachings are very unique, but my ignorance is even more unique.” That is, he was unique in realizing his ultimate ignorance before God.⁷⁸
 
 footnotes:
-⁷⁸ Yemey Moharnat
+⁷⁸ Yemey Moharnat #51; "His Wisdom" loc. cit. Also see "His Pilgrimage to the Holy Land" #35; "His Wisdom" #3.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 34:1
@@ -5716,10 +5716,10 @@ The Rebbe spoke to us somewhat about the concept that the true goal of knowledge
 נִמְצָא שֶׁלְּעוֹלָם אֵין יוֹדְעִין כְּלָל, וְאַף־עַל־פִּי־כֵן לֹא הִתְחִיל עֲדַיִן לְהַשִּׂיג הַתַּכְלִית. (וּכְבָר מְבֹאָר מִזֶּה קְצָת בִּדְבָרֵינוּ בְּמָקוֹם אַחֵר) וְעִנְיָן זֶה עָמֹק וְנִסְתָּר מְאֹד מְאֹד. (וְעוֹד יֵשׁ בְּעִנְיָן זֶה מַה שֶּׁשָּׁמַעְנוּ פַּעַם אַחַת אַחַר פֶּסַח וְיִתְבָּאֵר בְּמָקוֹם אַחֵר אִם יִרְצֶה הַשֵּׁם.)
 
 
-Therefore, we never know anything, and still do not attain the true goal. This is a very deep and mysterious concept. We heard more regarding this once after Pesach⁷⁹ #282). Although there is a misprint in the date, it can be resolved on the basis of *Tzaddik* #150. and will discuss it elsewhere (see “*His Wisdom*” #3).
+Therefore, we never know anything, and still do not attain the true goal. This is a very deep and mysterious concept. We heard more regarding this once after Pesach⁷⁹ and will discuss it elsewhere (see “*His Wisdom*” #3).
 
 footnotes:
-⁷⁹ This was Pesach 5565/1805 (Tzaddik
+⁷⁹ This was Pesach 5565/1805 (Tzaddik #282). Although there is a misprint in the date, it can be resolved on the basis of Tzaddik #150.
 
 
 ###### Shivchei HaRan, An Account of His Pilgrimage to the Holy Land 36:1

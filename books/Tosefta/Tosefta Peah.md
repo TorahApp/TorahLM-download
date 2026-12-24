@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Tosefta Pei'ah - Machon Mamre (Segments: 80, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 80)
+Version (En): Sefaria Community Translation; The Tosefta Blog (Segments: 80)
 
 
 ## Chapter 1
@@ -219,7 +219,10 @@ If he took a little Peah and threw it upon the remainder, he does not get any of
 בעל הבית שנתן פאה לעניים ובא עני אחד ונטלה מאחוריהן הרי זה זכה [שני עניים שהיו מכתשין על העמוד ובא עני אחד ונטלו מאחוריהן ה"ז זכה] שאין עני זוכה בלקט בשכחה ובפאה ובסלע של מציאה עד שתפול לתוך ידו.
 
 
-A homeowner who gave Peah to the poor, and one poor person came and took [the Peah] from behind them, behold, he has acquired it. Two poor people were fighting with each other over a [single] sheaf* and then one poor person came and took [the sheaf] from behind them, behold, he has acquired it. For a poor person does not acquire anything [when it comes to] gleanings, forgotten [sheaves], or Peah, or found coins, until it comes into his hand.
+A homeowner who gave Peah to the poor, and one poor person came and took [the Peah] from behind them, behold, he has acquired it. Two poor people were fighting with each other over a [single] sheaf¹ and then one poor person came and took [the sheaf] from behind them, behold, he has acquired it. For a poor person does not acquire anything [when it comes to] gleanings, forgotten [sheaves], or Peah, or found coins, until it comes into his hand.
+
+footnotes:
+¹ עומר not עמוד
 
 
 ###### Tosefta Peah 2:3
@@ -241,7 +244,10 @@ Workers that were harvesting directly into their baskets [so as to prevent glean
 לא יטול בעל הבית לקט מן העניים על מנת ללקט מן העמרים ר"י אומר שחרית בעל הבית צריך שיאמר כל מה [שלקטו] העניים מן העמרים הרי זה הפקר ר' דוסא אומר לעתותי ערב [וחכ"א הפקר אונסין הפקר שאין אחריות לרמאין].
 
 
-The homeowner may not take away gleanings from the poor (to which they are entitled) in exchange [for permitting them] to glean from the sheaves (to which they are not entitled). [If he fears they will glean from the sheaves of their own accord] Rabbi Yehuda says, in the morning, the farmer has to say: "Everything the poor will gather from the sheaves, behold, it shall be [considered] ownerless." Rabbi Dosa says, [he makes the declaration] in the evening. And the Sages say, a [declaration of abandonment] under duress is not a [valid] abandonment*, for we are not responsible for [the actions of] tricksters.
+The homeowner may not take away gleanings from the poor (to which they are entitled) in exchange [for permitting them] to glean from the sheaves (to which they are not entitled). [If he fears they will glean from the sheaves of their own accord] Rabbi Yehuda says, in the morning, the farmer has to say: "Everything the poor will gather from the sheaves, behold, it shall be [considered] ownerless." Rabbi Dosa says, [he makes the declaration] in the evening. And the Sages say, a [declaration of abandonment] under duress is not a [valid] abandonment¹, for we are not responsible for [the actions of] tricksters.
+
+footnotes:
+¹ אין הפקר (see GR"A)
 
 
 ###### Tosefta Peah 2:5
@@ -285,7 +291,10 @@ A homeowner who gave Peah to poor people, [and] they said to him, "Give us from 
 נכרי [שמסר] קמתו לישראל ליקצר חייב בפאה ישראל [שמסר] קמתו לנכרי פטור מן הפאה.
 
 
-A Gentile that sells* standing grain to a Jew to harvest, [the Jew is] liable [in the laws of] peah. A Jew that sells standing grain to a Gentile, [the Jew is] exempt from [the laws of] peah.
+A Gentile that sells¹ standing grain to a Jew to harvest, [the Jew is] liable [in the laws of] peah. A Jew that sells standing grain to a Gentile, [the Jew is] exempt from [the laws of] peah.
+
+footnotes:
+¹ שמכר not שמסר (MS Erfurt)
 
 
 ###### Tosefta Peah 2:9
@@ -296,7 +305,10 @@ A Gentile that sells* standing grain to a Jew to harvest, [the Jew is] liable [i
 ישראל ונכרי שהיו שותפין בקמה חלקו של ישראל חייב וחלקו של נכרי פטור רבי ישמעאל אומר ישראל ונכרי שהיו שותפין בקמה פטור מן הפאה אימתי בזמן שהנכרי ממחה אבל אין הנכרי ממחה חייב בפאה.
 
 
-A Jew and a Gentile that formed a partnership in [regards to harvesting] the standing grain, the Jew's portion of is liable [in the laws of peah], and the Gentile's portion is exempt. Rabbi Yishmael* says, a Jew and a Gentle that formed a partnership in [regards to harvesting] the standing grain are [both] exempt from peah. When is this? At a time that the Gentile protests, but if he does not protest, [the Jew's portion remains] liable in peah.
+A Jew and a Gentile that formed a partnership in [regards to harvesting] the standing grain, the Jew's portion of is liable [in the laws of peah], and the Gentile's portion is exempt. Rabbi Yishmael¹ says, a Jew and a Gentle that formed a partnership in [regards to harvesting] the standing grain are [both] exempt from peah. When is this? At a time that the Gentile protests, but if he does not protest, [the Jew's portion remains] liable in peah.
+
+footnotes:
+¹ alt., "Rabbi Shimon" (see GR"A)
 
 
 ###### Tosefta Peah 2:10
@@ -307,7 +319,12 @@ A Jew and a Gentile that formed a partnership in [regards to harvesting] the sta
 [נכרי] שמת ובזבזו ישראל את נכסיו המחזיק במחובר לקרקע חייב בכל בתלוש מן הקרקע פטור מן הכל החזיק בקמה פטור [מן הלקט ומן השכחה ומן הפאה וחייב] במעשרות.
 
 
-A Gentile* who died and the Jews plundered his property [as he left no heirs*], it is presumed [that anything still] attached to the ground is liable in everything (i.e., peah, gleanings, forgotten sheaves, and tithes), and that all that is unattached from the ground is exempt from everything. The presumption is that standing grain is exempt from the [laws of] gleanings, from forgotten sheaves, and from peah, and liable in tithes*.
+A Gentile¹ who died and the Jews plundered his property [as he left no heirs²], it is presumed [that anything still] attached to the ground is liable in everything (i.e., peah, gleanings, forgotten sheaves, and tithes), and that all that is unattached from the ground is exempt from everything. The presumption is that standing grain is exempt from the [laws of] gleanings, from forgotten sheaves, and from peah, and liable in tithes³.
+
+footnotes:
+¹ alt., "convert" (MS Erfurt)
+² see Bava Batra 142a:3
+³ but see GR"A, switching "exempt" and "liable"
 
 
 ###### Tosefta Peah 2:11
@@ -318,7 +335,11 @@ A Gentile* who died and the Jews plundered his property [as he left no heirs*], 
 הלקט והשכחה והפאה של נכרי חייב במעשרות אימתי בזמן שהנכרי ממחה אבל אין הנכרי ממחה הפקר נכרי הפקר ופטור מן המעשרות.
 
 
-The gleanings and the forgotten sheaves and the peah [taken from the field] of a Gentile are liable in tithes*. When is this? At a time that the Gentile protests*, but if the Gentile does not protest [and consents to his property being deemed ownerless], the ownerless property of a Gentile is [indeed] ownerless, and exempt from tithes.
+The gleanings and the forgotten sheaves and the peah [taken from the field] of a Gentile are liable in tithes¹. When is this? At a time that the Gentile protests², but if the Gentile does not protest [and consents to his property being deemed ownerless], the ownerless property of a Gentile is [indeed] ownerless, and exempt from tithes.
+
+footnotes:
+¹ compare Peah 4:9 ("unless he declared them ownerless")
+² i.e., he protests his produce being deemed ownerless, thus rendering it liable for tithes (see Kulp at Peah 4:9)
 
 
 ###### Tosefta Peah 2:12
@@ -329,7 +350,10 @@ The gleanings and the forgotten sheaves and the peah [taken from the field] of a
 בעל הבית שנתן פאה לעניים אין רשאי שיאמר להן טלו זרע ותנו פשתן טלו תמרים ותנו מכבדות נשרו ואח"כ הפרישן אינו חייב משום פאה אלא זרע בלבד.
 
 
-[With respect to] a homeowner that gave peah to the poor, he has no right to say to them, "Take the seeds and give me the flax-stalks," [or] "Take the dates and give me the upper palm branches"*. [If] they (i.e., the produce) fell and afterwards he separated them, he is only liable [in the laws of] peah as to the seeds.
+[With respect to] a homeowner that gave peah to the poor, he has no right to say to them, "Take the seeds and give me the flax-stalks," [or] "Take the dates and give me the upper palm branches"¹. [If] they (i.e., the produce) fell and afterwards he separated them, he is only liable [in the laws of] peah as to the seeds.
+
+footnotes:
+¹ מכבדות (see Pes. 56b:3 (Steinsaltz tr.))
 
 
 ###### Tosefta Peah 2:13
@@ -340,7 +364,14 @@ The gleanings and the forgotten sheaves and the peah [taken from the field] of a
 ארבע מתנות בכרם פרט שכחה ופאה ועוללת שלש בתבואה לקט שכחה ופאה שתים באילן שכחה ופאה כל אלו אין בהן משום טובה ואפילו עני שבישראל מוציאין את שלו מידו ושאר מתנות כהונה כגון הזרוע והלחיים והקיבה יש בהן משום טובה וניתנין לכל כהן שירצה.
 
 
-[There are] four gifts [for the poor] from the vineyards: Peret*, forgotten sheaves*, peah*, and olelet*. [There are] three [gifts for the poor] from field-produce: Gleanings*, forgotten sheaves, and peah. [There are] two [gifts for the poor] from fruit trees: forgotten sheaves and peah. [And as to] all of these, they should not [be given as] a favor, and [others] can even take [gifts for the poor given as a favor] from a Jewish poor person from his hand (i.e., since it does not lawfully belong to him in the first place). And [as to] the remainder of the priestly gifts, such as the shankbone and the jawbone and the rough-stomach (see Deut. 18:3), these may be [given as] a favor. And we give [these] to every Kohen that desires [them].
+[There are] four gifts [for the poor] from the vineyards: Peret¹, forgotten sheaves², peah³, and olelet⁴. [There are] three [gifts for the poor] from field-produce: Gleanings⁵, forgotten sheaves, and peah. [There are] two [gifts for the poor] from fruit trees: forgotten sheaves and peah. [And as to] all of these, they should not [be given as] a favor, and [others] can even take [gifts for the poor given as a favor] from a Jewish poor person from his hand (i.e., since it does not lawfully belong to him in the first place). And [as to] the remainder of the priestly gifts, such as the shankbone and the jawbone and the rough-stomach (see Deut. 18:3), these may be [given as] a favor. And we give [these] to every Kohen that desires [them].
+
+footnotes:
+¹ i.e., grapes that fall during harvesting (see Lev. 19:10, Peah 7:3)
+² see Deut. 24:19
+³ see Lev. 23:22
+⁴ i.e., defective clusters (see Lev. 19:10, Peah 7:4)
+⁵ see Lev. 19:9
 
 
 ###### Tosefta Peah 2:14
@@ -395,7 +426,10 @@ An ear of grain that is among the standing grain, behold, it belongs to the home
 בעל הבית שנתן [כליבה] לעני למלאות לו מים אין בו משום לקט שכחה ופאה וחייב במעשרות.
 
 
-[With respect to] a homeowner who gave a box [of produce]* to a poor person to water it, there are no gleanings, forgotten sheaves, or peah [associated] with it, [but] it is liable in tithes.
+[With respect to] a homeowner who gave a box [of produce]¹ to a poor person to water it, there are no gleanings, forgotten sheaves, or peah [associated] with it, [but] it is liable in tithes.
+
+footnotes:
+¹ כליבה; alt., כריכא ("bundle") (see GR"A)
 
 
 ###### Tosefta Peah 2:19
@@ -428,7 +462,10 @@ When do we burn [alt., "How long do we wait until we burn," see the GR"A] the dr
 המרביץ את שדהו עד שלא נכנסו עניים לתוכו אם היה היזקו מרובה על של עניים מותר ואם היזק עניים מרובה על שלו אסור. רבי יהודה אומר בין כך ובין כך מלקט ומניח על גבי הגדר והעני בא ונוטל את שלו.
 
 
-[With respect to] one who beats down his field until the poor people no longer come inside it, if his [potential] loss is greater than the poor's *, it is permitted, and if the loss of the poor is greater than his, it is forbidden. Rabbi Yehuda says, either way, he collects [the part of the poor] and deposits it on top of the [stone] fence, and the poor person comes and takes what is his.
+[With respect to] one who beats down his field until the poor people no longer come inside it, if his [potential] loss is greater than the poor's ¹, it is permitted, and if the loss of the poor is greater than his, it is forbidden. Rabbi Yehuda says, either way, he collects [the part of the poor] and deposits it on top of the [stone] fence, and the poor person comes and takes what is his.
+
+footnotes:
+¹ see Y. Peah V.3.4 (Guggenheimer tr.)
 
 
 ###### Tosefta Peah 2:22
@@ -439,7 +476,10 @@ When do we burn [alt., "How long do we wait until we burn," see the GR"A] the dr
 השיבלין שבקשין ושבשדות הרי אלו של בעה"ב אמר ר"ע בזו נהגו בעלי בתים עין יפה.
 
 
-The stalks that are [left] in the straw or in the fields*, behold, these belong to the homeowner. Said Rabbi Akiva, with respect to these, the homeowners would act generously [and nonetheless leave them for the poor].
+The stalks that are [left] in the straw or in the fields¹, behold, these belong to the homeowner. Said Rabbi Akiva, with respect to these, the homeowners would act generously [and nonetheless leave them for the poor].
+
+footnotes:
+¹ alt., "in the rows" (ושבשורות) (see Lieberman)
 
 
 
@@ -607,7 +647,11 @@ Every olive [tree] that has a [distinguished] name in the field, such as the Oli
 [חבית שהוא נגד] ג' שורות של שני מלבנין ושכחו אין שכחה בד"א בזמן שאין מכירו אבל בזמן שמכירו רץ אחריו ונוטלו אפי' מאה [ומאה].
 
 
-[With respect to] a cask [of oil]* that [is found] against three rows [of trees] of two plots [per row], and he forgot it, it is not [considered] forgotten. When do these words apply? In a situation that he does not recognize it [as distinguished], but in a situation that he does recognize it, he may run after him (i.e., the poor person) and [the poor person] must give it back to him, even [if he runs after him for] one hundred amot*.
+[With respect to] a cask [of oil]¹ that [is found] against three rows [of trees] of two plots [per row], and he forgot it, it is not [considered] forgotten. When do these words apply? In a situation that he does not recognize it [as distinguished], but in a situation that he does recognize it, he may run after him (i.e., the poor person) and [the poor person] must give it back to him, even [if he runs after him for] one hundred amot².
+
+footnotes:
+¹ חבית; alt., "olive tree" (זית) (accord Peah 7:2)
+² מאה אמה, not מאה ומאה ("one hundred and one hundred") (see Lieberman)
 
 
 ###### Tosefta Peah 3:16
@@ -673,7 +717,11 @@ One who dedicates his orchard [to the Temple] does not dedicate the defective cl
 הנוטע כרם להקדש פטור [מן הערלה ומן הרבעי וחייב בשביעית מאימתי אדם רשאי לבצור כרמו בשביעית] משיודע הפרי שכבר נתחייב הכרם בגדולי עוללות.
 
 
-One who plants an orchard in order to dedicate it [to the Temple] is exempt from orlah and from the fourth-year vineyard*, but he is liable in shevi'it. From what time is a person permitted to harvest his vineyard*? From the time that he knows his fruit (i.e., whether each grape cluster is going to be normal or defective), because [at that point] the vineyard is already liable in (the laws of) the growth of defective clusters.
+One who plants an orchard in order to dedicate it [to the Temple] is exempt from orlah and from the fourth-year vineyard¹, but he is liable in shevi'it. From what time is a person permitted to harvest his vineyard²? From the time that he knows his fruit (i.e., whether each grape cluster is going to be normal or defective), because [at that point] the vineyard is already liable in (the laws of) the growth of defective clusters.
+
+footnotes:
+¹ (i.e., the laws forbidding benefiting from fruit in the first three years, or four years for a vineyard; and see Y. Peah VII.7.2, adding "and from [the laws of] defective clusters"
+² per Vilna Man. delete בשביעית ("during shevi'it")
 
 
 ###### Tosefta Peah 3:22
@@ -709,7 +757,11 @@ Rabbi Yehudah says, [with respect to] a place (i.e., a vineyard) that typically 
 אין פוחתין לעני בשנת מעשר עני מחצי קב חטין או קב שעורין בד"א על הגורן אבל בתוך ביתו נותן לו כל [שדהו] ואינו חושש ושאר מתנות כהונה ולויה נותן כל שהוא ואינו חושש רצה מציל מחצה ונותן מחצה אבא יוסי [בן דוסתאי] אומר משום ר"א רצה נותן לפניהם שליש ומניח שתי ידות לקרוביו.
 
 
-We do not reduce [the agricultural gifts] to the poor during the years of of the poor person's tithe* to less than half a kav of wheat or a kav of barley (Peah 8:5). In what context does this apply? [For grain that has been brought in to] the threshing floor, but [for grain brought] inside his house, we give [the poor person] any amount*, and we are not concerned [that it is too little]. And as to the remainder of the priestly and levitical gifts, we give any amount, and we are not concerned [that it is too little]. [If he is saving some to give to his poor relatives (Peah 8:6)], he can save half and give half. Abba Yosa ben Dostai said in the name of Rabbi Eliezer, "[If he] wants, he [can] place before [the poor people] a third and retain two-thirds for his [poor] relatives."
+We do not reduce [the agricultural gifts] to the poor during the years of of the poor person's tithe¹ to less than half a kav of wheat or a kav of barley (Peah 8:5). In what context does this apply? [For grain that has been brought in to] the threshing floor, but [for grain brought] inside his house, we give [the poor person] any amount², and we are not concerned [that it is too little]. And as to the remainder of the priestly and levitical gifts, we give any amount, and we are not concerned [that it is too little]. [If he is saving some to give to his poor relatives (Peah 8:6)], he can save half and give half. Abba Yosa ben Dostai said in the name of Rabbi Eliezer, "[If he] wants, he [can] place before [the poor people] a third and retain two-thirds for his [poor] relatives."
+
+footnotes:
+¹ i.e., the third and sixth years of the agricultural cycle
+² כל שהו not כל שדהו ("any field")
 
 
 ###### Tosefta Peah 4:3
@@ -720,7 +772,10 @@ We do not reduce [the agricultural gifts] to the poor during the years of of the
 כהנים ולוים שהיו עומדין על הגורן ובאו כהנים אחרים ועמדו אינן יכולין להוציא מידן אמר רבן שמעון בן גמליאל נהגו כהנים עין יפה שלא להוציא את אחיהם ריקנין אבל מקמצין ונותנין להם ר"ש בן אלעזר אומר אם באו עד שלא תחזור חלילה עומדין על העקוב ונוטלין.
 
 
-Kohanim and Levites that were standing around by the threshing floor, and other Kohanim came and stood [with them], they (i.e., the newcomers) cannot take [the priestly gifts] from their hands. Said Rabbi Shimon ben Gamaliel, Kohanim used to comport themselves generously, to not send away their brothers empty-handed, but took from their [own] share and gave to them. Rabbi Shimon ben Elazar says, if they came before the cycle [of donations] was repeated*, they stand there until the following [cycle] and they take [at that time].
+Kohanim and Levites that were standing around by the threshing floor, and other Kohanim came and stood [with them], they (i.e., the newcomers) cannot take [the priestly gifts] from their hands. Said Rabbi Shimon ben Gamaliel, Kohanim used to comport themselves generously, to not send away their brothers empty-handed, but took from their [own] share and gave to them. Rabbi Shimon ben Elazar says, if they came before the cycle [of donations] was repeated¹, they stand there until the following [cycle] and they take [at that time].
+
+footnotes:
+¹ תחזור חלילה (see Y. Eruv. VI.3.2)
 
 
 ###### Tosefta Peah 4:4
@@ -764,7 +819,14 @@ There are two presumptions [to establish a putative Kohen's status in the priest
 חומר בקדשי מקדש שאין בקדשי גבול ובקדשי הגבול שאין בקדשי מקדש קדשי הגבול קטנים חולקין בהן וטמאין חולקין בהן וחולקין אותן בטומאה וחולקין מנה כנגד מנה קדשי מקדש חייבין באחריותן ליטפל בהן ולהביאן לבית הבחירה קדשי הגבול ניתנין לכל חבר קדשי מקדש [אין נותנין אלא לאנשי משמר בלבד].
 
 
-[There is] a stringency with holy things in the Temple (i.e., sacrifices offered in the Temple) that does not exist with holy things in the outlying areas*, and [a stringency] with holy things in the outlying areas that does not exist with holy things in the Temple.* [In regards to] holy things in the outlying areas, minors have a share in them, and impure persons have a share in them, and they distribute them in a state of impurity*, and they weigh one against another*. [In regards to holy things] in the Temple, [the Kohen himself] is responsible for them and must take care of them, and take them to the Chosen House. [In regards to] holy things in the outlying area, [Kohanim] may only give them to a *chaver*, [while in regards to] holy things in the Temple, they [may additionally] give them to priests of the guard*.
+[There is] a stringency with holy things in the Temple (i.e., sacrifices offered in the Temple) that does not exist with holy things in the outlying areas¹, and [a stringency] with holy things in the outlying areas that does not exist with holy things in the Temple.² [In regards to] holy things in the outlying areas, minors have a share in them, and impure persons have a share in them, and they distribute them in a state of impurity³, and they weigh one against another⁴. [In regards to holy things] in the Temple, [the Kohen himself] is responsible for them and must take care of them, and take them to the Chosen House. [In regards to] holy things in the outlying area, [Kohanim] may only give them to a *chaver*, [while in regards to] holy things in the Temple, they [may additionally] give them to priests of the guard⁵.
+
+footnotes:
+¹ e.g., Terumah, the gift of the shankbone, cheek and maw, first of the fleece, redemption of the first born, etc. (see Ketubot 24b:15 and Minchat Yitzchak here)
+² Note: The clause "and ... the Temple" is absent from the Erfurt manuscript.
+³ contra Tos. Terumot 10:18
+⁴ i.e., they may substitute an equivalent amount of unconsecrated produce for Terumah (see Lieberman)
+⁵ לאנשי משמר (see Bikkurim 3:12); this translation follows the GR"A's emendations
 
 
 ###### Tosefta Peah 4:8
@@ -775,7 +837,11 @@ There are two presumptions [to establish a putative Kohen's status in the priest
 אין פוחתין לעני העובר ממקום למקום מככר בפונדיון מארבע סאין בסלע לן נותנין לו פרנסת לינה שמן וקטנית שבת נותנין לו מזון שלש סעודות שמן וקיטנית דג וירק בד"א בזמן שאין מכירין אותו אבל בזמן שמכירין אותו אף מכסין אותו היה מסבב על הפתחים אין נזקקין לו לכל דבר.
 
 
-They may not give a poor person wandering from place to place less than a loaf worth a pundion at a time when four seahs [of wheat cost] one sela*. If he spends the night [at a place], they must give him the cost of what he needs for the night, oil and pulse. If he stays over Shabbat they must give him enough food for three meals, oil, pulse, fish, and vegetables. In what case does this apply? [It applies] when they do not know him, but when they do know him, they even clothe him (Y. Peah VIII.6.8). [But] if he [is someone who] is just going around to all the entrances [i.e., begging from door to door], they do not get involved with him* in every thing.
+They may not give a poor person wandering from place to place less than a loaf worth a pundion at a time when four seahs [of wheat cost] one sela¹. If he spends the night [at a place], they must give him the cost of what he needs for the night, oil and pulse. If he stays over Shabbat they must give him enough food for three meals, oil, pulse, fish, and vegetables. In what case does this apply? [It applies] when they do not know him, but when they do know him, they even clothe him (Y. Peah VIII.6.8). [But] if he [is someone who] is just going around to all the entrances [i.e., begging from door to door], they do not get involved with him² in every thing.
+
+footnotes:
+¹ see Peah 8:7 (Kulp Tr.)
+² אין נזקקין לו (see Ket. 67b:9)
 
 
 ###### Tosefta Peah 4:9
@@ -797,7 +863,12 @@ They may not give a poor person wandering from place to place less than a loaf w
 עני שנתן פרוטה לקופה ופרוסה לתמחוי מקבלין אותה ממנו אם לא נתן אין מחייבין אותו ליתן [נתנו לו חדשים והחזיר להן שחקים מקבלין אותה ממנו אם לא נתן אין מחייבין אותו ליתן] היה משתמש בכלי מילת נותנין לו כלי מילת מטה נותנין לו מטה עיסה נותנין לו כלי עיסה פת נותנין לו פת להאכילו בתוך פיו מאכילין לו בתוך פיו שנא' (דברים ט״ו:ח׳) די מחסורו אשר יחסר לו אפי' עבד אפי' סוס לו זו אשה שנא' (בראשית ב׳:י״ח) אעשה לו עזר כנגדו מעשה בהלל הזקן שנתן לעני בן טובים סוס שהיה מתעמל בו ועבד שהיה משמשו שוב מעשה באנשי הגליל שהיו מעלין לזקן אחד ליטרא [אחת] בשר ציפורי בכל יום.
 
 
-A poor person who gave a perutah (a small copper coin) to the communal fund and a piece of bread to the charity plate, we accept it from him. If he doesn't give, we don't require him to give. [If] they gave him new [clothes] and he returned to them [worn out] clothes, we accept it from him. If he didn't give [anything], we do not require him to give. [If] he was used to silk clothes, we give him silk clothes (cf. Y. Peah VIII.7.5). [If he was accustomed to having] a *ma'ah**, we give him a *ma'ah*; [similarly, if he is accustomed to having] dough, we give him dough, bread we give him bread, to be fed inside his mouth we feed him inside his mouth, as it says (Deut. 15:8), "[pledge to him] sufficient for his lack that is lacking to him (לו)." Even a slave, even a horse. "To him (לו)" -- this [refers to] a wife, as it says (Gen. 2:18), "I will make for him (לו) a help-mate opposite him." It so happened with Hillel the Elder, he obtained for a poor person of noble descent a horse upon which to ride and a servant to run in front of him.* And moreover, it so happened with the people of the Galilee that they would bring a Sepphoris pound of meat to one old man every day.*
+A poor person who gave a perutah (a small copper coin) to the communal fund and a piece of bread to the charity plate, we accept it from him. If he doesn't give, we don't require him to give. [If] they gave him new [clothes] and he returned to them [worn out] clothes, we accept it from him. If he didn't give [anything], we do not require him to give. [If] he was used to silk clothes, we give him silk clothes (cf. Y. Peah VIII.7.5). [If he was accustomed to having] a *ma'ah*¹, we give him a *ma'ah*; [similarly, if he is accustomed to having] dough, we give him dough, bread we give him bread, to be fed inside his mouth we feed him inside his mouth, as it says (Deut. 15:8), "[pledge to him] sufficient for his lack that is lacking to him (לו)." Even a slave, even a horse. "To him (לו)" -- this [refers to] a wife, as it says (Gen. 2:18), "I will make for him (לו) a help-mate opposite him." It so happened with Hillel the Elder, he obtained for a poor person of noble descent a horse upon which to ride and a servant to run in front of him.² And moreover, it so happened with the people of the Galilee that they would bring a Sepphoris pound of meat to one old man every day.³
+
+footnotes:
+¹ מָעָה not מטה (see Ket. 5:9)
+² (see Ket. 67b:3, Steinsaltz tr.)
+³ see Y. Peah VIII.7.4 (Guggenheimer tr.)
 
 
 ###### Tosefta Peah 4:11
@@ -808,7 +879,11 @@ A poor person who gave a perutah (a small copper coin) to the communal fund and 
 היה משתמש בכלי זהב מוכרן ומשתמש בכלי כסף בכלי כסף מוכרן ומשתמש בכלי נחושת בכלי נחושת מוכרן ומשתמש בכלי זכוכית אמרו משפחת בית נבלטא היתה בירושלים והיתה מתיחסת על בני ארנן היבוסי העלו להם חכמים שלש מאות שקלי זהב ולא רצו להוציאן חוץ מירושלים.
 
 
-[If a poor person] was accustomed to using golden vessels [and presumably still has the vessels but no money], he sells them and uses silver utensils. [If he was accustomed to] silver vessels, he sells them and uses copper vessels. [If he was accustomed to] copper vessels, he sells them and uses glass vessels. They said, a family of Beit Nevaltah was in Jerusalem that was descended from the sons of Ornan the Jebusite (see I Chron. 21:20). The Sages brought to them (or they brought to the Sages) six hundred golden shekels* but they did not want to take them outside of Jerusalem*
+[If a poor person] was accustomed to using golden vessels [and presumably still has the vessels but no money], he sells them and uses silver utensils. [If he was accustomed to] silver vessels, he sells them and uses copper vessels. [If he was accustomed to] copper vessels, he sells them and uses glass vessels. They said, a family of Beit Nevaltah was in Jerusalem that was descended from the sons of Ornan the Jebusite (see I Chron. 21:20). The Sages brought to them (or they brought to the Sages) six hundred golden shekels¹ but they did not want to take them outside of Jerusalem²
+
+footnotes:
+¹ שש not שלש  ("three"), per Erfurt manuscript, i.e., the amount David paid Ornan for his threshing-floor, the future site of the Temple (see I Chron. 21:25)
+² Presumably, the family was now impoverished, and the Sages sought to return them to the status of their ancestor Ornan the Jebusite.
 
 
 ###### Tosefta Peah 4:12
@@ -841,7 +916,10 @@ If someone was saying, "I am unable to provide for myself," [we nonetheless] per
 המסמא את עינו והמצבה את כריסו והמעבה את שוקיו אין נפטר מן העולם עד שיהא לו כן.
 
 
-One who [pretends to] blind his eyes or who swells his legs or blows up his belly [feigning illness] does not leave this world until it really happens to him.*
+One who [pretends to] blind his eyes or who swells his legs or blows up his belly [feigning illness] does not leave this world until it really happens to him.¹
+
+footnotes:
+¹ Cf. Peah 8:9, Y. Peah VIII.8.3, Guggenheimer tr.)
 
 
 ###### Tosefta Peah 4:15
@@ -885,7 +963,10 @@ Charity collectors may not spread out from each other [each one collecting in a 
 מעשה במונבז המלך שעמד ובזבז את כל אוצרותיו בשני בצורת אמרו לו אחיו אבותיך גנזו אוצרות והוסיפו על [של] אבותם ואתה עמדת ובזבזת את כל אוצרותיך שלך ושל אבותיך אמר להם אבותי גנזו אוצרות למטה ואני גנזתי למעלה שנא' (תהילים פ״ה:י״ב) אמת מארץ תצמח וגו' אבותי גנזו [אוצרות] במקום שהיד שולטת בו ואני גנזתי אוצרות במקום שאין היד שולטת בו שנאמר (תהילים פ״ט:ט״ו) צדק ומשפט מכון כסאך וגו' אבותי גנזו אוצרות שאין עושין פירות ואני גנזתי אוצרות שעושין פירות שנאמר (ישעיהו ג׳:י׳) אמרו צדיק כי טוב [וגו'] אבותי גנזו אוצרות של ממון ואני גנזתי אוצרות של נפשות שנא' (משלי י״א:ל׳) פרי צדיק עץ חיים ולוקח נפשות חכם אבותי גנזו אוצרות לאחרים ואני גנזתי לעצמי שנא' (דברים כ״ד:י״ג) ולך תהיה צדקה לפני ה' אלהיך אבותי גנזו אוצרות בעוה"ז ואני גנזתי לעוה"ב שנא' (ישעיהו נ״ח:ח׳) והלך לפניך צדקך צדקה וגמילת חסדים שקולין כנגד כל מצות שבתורה אלא שהצדקה בחיים וגמ"ח בחיים ובמתים צדקה בעניים גמילות חסדים בעניים ובעשירים צדקה בממונו גמילות חסדים בממונו ובגופו.
 
 
-There was an incident involving King Munbaz, who went and gave away all of his treasures [to the poor] in the years of drought, and his brothers said to him, "Your ancestors stored up treasures, and added to those of their fathers, and you went and gave away all your treasures, and those of your fathers." He said to them, "My ancestors stored treasures below, but I stored treasures above, as it is written (Ps. 85:12), 'Truth will spring out of the earth [and righteousness (*tzedek*) will look down from heaven].' My ancestors stored treasures in a place that a [human] hand can reach, but I stored treasures in a place that no hand can reach, as it says (Ps. 89:15), 'Righteousness (*tzedek*) and justice are the foundation of Your throne.' My ancestors stored treasures that do not bear fruit (i.e., generate profit), but I stored treasures that do bear fruit, as it says (Is. 3:10), 'Say of the righteous (*tzaddik*), that it shall be well [with them, for they shall eat the fruit of their doings].' My ancestors stored treasures of money, whereas I am storing treasures of souls, as it says (Prov. 11:30), 'The fruit of the righteous (*tzaddik*) is a tree of life, and he that wins souls is wise.' My ancestors stored treasures for others, whereas I am storing treasures for myself, as it says (Deut. 24:13), 'And it shall be as righteousness (*tzedakah*) to you before Hashem your God.' My ancestors stored treasures for this world, whereas I am storing treasures for the world to come, as it says (Is. 58:8), 'And your righteousness (*tzid'kecha*) shall go before you, [the glory of the Lord shall be your rearguard].'" Charity (*tzedakah*) and kind deeds are as important as all commandments of the Torah. Charity applies to the living, works of lovingkindness apply to the living and the dead. Charity applies to the poor, works of lovingkindness apply to the poor and the rich. Charity is [performed] through a person's money, works of lovingkindness through his money and his person.*
+There was an incident involving King Munbaz, who went and gave away all of his treasures [to the poor] in the years of drought, and his brothers said to him, "Your ancestors stored up treasures, and added to those of their fathers, and you went and gave away all your treasures, and those of your fathers." He said to them, "My ancestors stored treasures below, but I stored treasures above, as it is written (Ps. 85:12), 'Truth will spring out of the earth [and righteousness (*tzedek*) will look down from heaven].' My ancestors stored treasures in a place that a [human] hand can reach, but I stored treasures in a place that no hand can reach, as it says (Ps. 89:15), 'Righteousness (*tzedek*) and justice are the foundation of Your throne.' My ancestors stored treasures that do not bear fruit (i.e., generate profit), but I stored treasures that do bear fruit, as it says (Is. 3:10), 'Say of the righteous (*tzaddik*), that it shall be well [with them, for they shall eat the fruit of their doings].' My ancestors stored treasures of money, whereas I am storing treasures of souls, as it says (Prov. 11:30), 'The fruit of the righteous (*tzaddik*) is a tree of life, and he that wins souls is wise.' My ancestors stored treasures for others, whereas I am storing treasures for myself, as it says (Deut. 24:13), 'And it shall be as righteousness (*tzedakah*) to you before Hashem your God.' My ancestors stored treasures for this world, whereas I am storing treasures for the world to come, as it says (Is. 58:8), 'And your righteousness (*tzid'kecha*) shall go before you, [the glory of the Lord shall be your rearguard].'" Charity (*tzedakah*) and kind deeds are as important as all commandments of the Torah. Charity applies to the living, works of lovingkindness apply to the living and the dead. Charity applies to the poor, works of lovingkindness apply to the poor and the rich. Charity is [performed] through a person's money, works of lovingkindness through his money and his person.¹
+
+footnotes:
+¹ Y. Peah I.1.20 (following Guggenheimer tr.)
 
 
 ###### Tosefta Peah 4:19
@@ -896,7 +977,10 @@ There was an incident involving King Munbaz, who went and gave away all of his t
 א"ר יהושע בן קרחה מנין שכל המעלים [את] עיניו מן הצדקה כאילו עובד ע"ז שנאמר (דברים ט״ו:ט׳) השמר לך פן יהיה דבר עם לבבך בליעל לאמר ולהלן הוא אומר (דברים י״ג:י״ד) יצאו אנשים בני בליעל מקרבך מה בליעל האמור להלן ע"ז אף בליעל האמור כאן ע"ז.
 
 
-Said Rabbi Yehoshuah ben Karha, "From where [do we learn] that everyone that turns his eyes away from [one seeking] charity is considered as if he worships idols? As it is written (Deut. 15:9), 'Beware that there be not a base (*bliya'al*) thought in your heart... [and your eye be evil against your poor brother, and you give him nothing].' And moreover it states (Deut. 13:14), 'Certain base (*bliya'al*) men have gone out […and have drawn away the inhabitants of their city, saying, Let us go and serve other gods].' Just as the "baseness" spoken of there is idolatry, so too the "baseness" spoken of here is [compared to] idolatry."*
+Said Rabbi Yehoshuah ben Karha, "From where [do we learn] that everyone that turns his eyes away from [one seeking] charity is considered as if he worships idols? As it is written (Deut. 15:9), 'Beware that there be not a base (*bliya'al*) thought in your heart... [and your eye be evil against your poor brother, and you give him nothing].' And moreover it states (Deut. 13:14), 'Certain base (*bliya'al*) men have gone out […and have drawn away the inhabitants of their city, saying, Let us go and serve other gods].' Just as the "baseness" spoken of there is idolatry, so too the "baseness" spoken of here is [compared to] idolatry."¹
+
+footnotes:
+¹ see Bava Batra 10a:10
 
 
 ###### Tosefta Peah 4:20

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Wikisource (Segments: 640, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 640)
+Version (En): Trans. Betzalel Avraham Feinstein, 2026; Sefaria Community Translation (Segments: 640)
 
 
 ## Introduction

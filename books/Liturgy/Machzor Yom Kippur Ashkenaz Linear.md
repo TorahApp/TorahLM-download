@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): The Metsudah Machzor. Metsudah Publications, New York (Segments: 17895, License: CC-BY)
 
-Version (En): The Metsudah Machzor. Metsudah Publications, New York (Segments: 16976)
+Version (En): The Metsudah Machzor. Metsudah Publications, New York; Sefaria Community Translation (Segments: 16976)
 
 
 ## Kaporos
@@ -10256,7 +10256,7 @@ May our prayer ascend, reach, be heard and accepted. Accept the prayer of Your p
 Light is sown¹ for the righteous
 
 footnotes:
-¹ Light is sown for the righteous in this world, but the harvest of that light awaits the future world.—RadakOthers say that while the light may sometimes be hidden like the seed in the earth, it is sure to spring forth.
+¹ Light is sown for the righteous in this world, but the harvest of that light awaits the future world.—Radak Others say that while the light may sometimes be hidden like the seed in the earth, it is sure to spring forth.
 
 
 ###### Machzor Yom Kippur Ashkenaz Linear, Kol Nidrei 3
@@ -10350,7 +10350,7 @@ we hereby grant permission
 to pray with transgressors.⁴
 
 footnotes:
-⁴ Anyone who has transgressed either a law of the Torah or Rabbinic law is called an “Avaryan” (transgressor) and is subject to excommunication from the community and hence cannot be included in any prayer or service which requires a quorum. (See Periesha to Tur Shulchan Aruch section 619, also Shulchan Aruch Yoreh Deah 324). Special permission is thus required in order to include them in our prayers. The above declaration is based on a talmudic statement: “Rabbi Shimon Chasidah says: A public fast wherein Jewish transgressors do not participate is not a [true] fast.” This is deduced from the fact that though the odor of galbanum is unpleasant, Scripture included it among the fragrant spices of the incense-offering.—Maseches Kerisos 6bAccording to Bach (Ibid.) permission granted is not a blanket dispensation but is predicated on the assumption that these transgressors will repent. This is implied in the words: עַל דַעַת הַמָקוֹם, with the consent of Hashem.
+⁴ Anyone who has transgressed either a law of the Torah or Rabbinic law is called an “Avaryan” (transgressor) and is subject to excommunication from the community and hence cannot be included in any prayer or service which requires a quorum. (See Periesha to Tur Shulchan Aruch section 619, also Shulchan Aruch Yoreh Deah 324). Special permission is thus required in order to include them in our prayers. The above declaration is based on a talmudic statement: “Rabbi Shimon Chasidah says: A public fast wherein Jewish transgressors do not participate is not a [true] fast.” This is deduced from the fact that though the odor of galbanum is unpleasant, Scripture included it among the fragrant spices of the incense-offering.—Maseches Kerisos 6b According to Bach (Ibid.) permission granted is not a blanket dispensation but is predicated on the assumption that these transgressors will repent. This is implied in the words: עַל דַעַת הַמָקוֹם, with the consent of Hashem.
 
 
 ###### Machzor Yom Kippur Ashkenaz Linear, Kol Nidrei 13
@@ -16575,7 +16575,7 @@ Who blots out your transgressions
 for My own sake;⁵¹
 
 footnotes:
-⁵¹ Were Hashem to destroy us because of our transgressions, His Name would be desecrated among the nations of the world. Thus says the prophet, He blots out our transgressions for His own sake.—Metsudas DovidAccording to Malbim, “for My own sake” implies for the sake of the favor and lovingkindness which is His attribute (כִּי חָפֵץ חֶסֶד אָנִי).
+⁵¹ Were Hashem to destroy us because of our transgressions, His Name would be desecrated among the nations of the world. Thus says the prophet, He blots out our transgressions for His own sake.—Metsudas Dovid According to Malbim, “for My own sake” implies for the sake of the favor and lovingkindness which is His attribute (כִּי חָפֵץ חֶסֶד אָנִי).
 
 
 ###### Machzor Yom Kippur Ashkenaz Linear, Maariv Service for Yom Kippur Eve, Amidah 165
@@ -25022,7 +25022,7 @@ footnotes:
 for My own sake;⁵¹
 
 footnotes:
-⁵¹ Were Hashem to destroy us because of our transgressions, His Name would be desecrated among the nations of the world. Thus says the prophet, He blots out our transgressions for His own sake.—Metsudas DovidAccording to Malbim, “for My own sake” implies for the sake of the favor and lovingkindness which is His attribute (כִּי חָפֵץ חֶסֶד אָנִי).
+⁵¹ Were Hashem to destroy us because of our transgressions, His Name would be desecrated among the nations of the world. Thus says the prophet, He blots out our transgressions for His own sake.—Metsudas Dovid According to Malbim, “for My own sake” implies for the sake of the favor and lovingkindness which is His attribute (כִּי חָפֵץ חֶסֶד אָנִי).
 
 
 ###### Machzor Yom Kippur Ashkenaz Linear, Maariv Service for Yom Kippur Eve, Yaaleh 313
@@ -76329,7 +76329,7 @@ Adonoy is our God,
 Adonoy is One.⁵⁸
 
 footnotes:
-⁵⁸ Devorim 6:4. It is customary to recite this verse aloud, the ear hearing what the lips utter. This helps one concentrate on the meaning of this important declaration. Interestingly, the last letter of the first word שְׁמַע and last letter of אֶחָד are written larger than the others. These two letters form the word עֵד “witness”—i.e., every Jew by saying Shema testifies to Hashem’s unity. —AvudrahamCustomarily one closes his eyes when pronouncing this testimony in order to shut out all distractions, and to concentrate all one’s thought on Hashem’s unity. The last word, אֶחָד “One,” is to be said with special emphasis, drawing it out for the length of time needed to reflect that Hashem, the Giver and Sustainer of life Whose Providence guides the destinies of all men, is the unique God of Yisrael, that He is alone in His world, ruling all four corners of the universe.
+⁵⁸ Devorim 6:4. It is customary to recite this verse aloud, the ear hearing what the lips utter. This helps one concentrate on the meaning of this important declaration. Interestingly, the last letter of the first word שְׁמַע and last letter of אֶחָד are written larger than the others. These two letters form the word עֵד “witness”—i.e., every Jew by saying Shema testifies to Hashem’s unity. —Avudraham Customarily one closes his eyes when pronouncing this testimony in order to shut out all distractions, and to concentrate all one’s thought on Hashem’s unity. The last word, אֶחָד “One,” is to be said with special emphasis, drawing it out for the length of time needed to reflect that Hashem, the Giver and Sustainer of life Whose Providence guides the destinies of all men, is the unique God of Yisrael, that He is alone in His world, ruling all four corners of the universe.
 
 
 ###### Machzor Yom Kippur Ashkenaz Linear, The Morning Prayers, Recitation of Shema 9
@@ -76365,7 +76365,7 @@ Whose glorious kingdom
 is forever and ever.⁵⁹
 
 footnotes:
-⁵⁹ Yaakov wished to reveal to his sons the ‘end of the days,’ whereupon the Shechinah departed from him. Said he, “Perhaps, Heaven forbid! there is one unfit among my children.” His sons exclaimed to him, “Hear Yisrael” etc., just as there is only One in your heart so is there only One in our heart. Ben Lakish explained that Yaakov said “Blessed [is His] Name” in response to his sons’ exclamation. The Sages wondered, “Shall we recite it aloud when our teacher Moshe did not say it? Shall we not say it at all, when Yaakov ordained it?” Thus the Rabbis enacted that it be said quietly.—Maseches Pesachim 56a.When Moshe went up to the heavens, he heard the angels praise Hashem by saying, “Blessed [is His] Name, etc.” When he returned to earth, he taught it to the Jewish People. We say it in an undertone so as not to offend the angels. On Yom Kippur however, when we are considered like angels, we are permitted to say בָּרוּךְ שֵׁם aloud.—Midrash Rabba to Devorim
+⁵⁹ Yaakov wished to reveal to his sons the ‘end of the days,’ whereupon the Shechinah departed from him. Said he, “Perhaps, Heaven forbid! there is one unfit among my children.” His sons exclaimed to him, “Hear Yisrael” etc., just as there is only One in your heart so is there only One in our heart. Ben Lakish explained that Yaakov said “Blessed [is His] Name” in response to his sons’ exclamation. The Sages wondered, “Shall we recite it aloud when our teacher Moshe did not say it? Shall we not say it at all, when Yaakov ordained it?” Thus the Rabbis enacted that it be said quietly.—Maseches Pesachim 56a. When Moshe went up to the heavens, he heard the angels praise Hashem by saying, “Blessed [is His] Name, etc.” When he returned to earth, he taught it to the Jewish People. We say it in an undertone so as not to offend the angels. On Yom Kippur however, when we are considered like angels, we are permitted to say בָּרוּךְ שֵׁם aloud.—Midrash Rabba to Devorim
 
 
 ###### Machzor Yom Kippur Ashkenaz Linear, The Morning Prayers, Recitation of Shema 12
@@ -78685,7 +78685,7 @@ Blessed are You, Adonoy,
 Who redeemed⁹³ Yisrael.
 
 footnotes:
-⁹³ While Hashem is always referred to as the Redeemer of Yisrael, this blessing utilizes the past tense, “Who redeemed Yisrael,” as it refers specifically to our redemption from Egypt. —Tzelosa d’AvrahamOur faith in the Redeemer of Yisrael Who redeemed us from Egypt, and our hope that He will redeem us from exile, give us the spiritual energy and courage to stand before Him, to pray and beseech Him for our needs, as we proceed to the Amidah.—Yesodos haTefillah
+⁹³ While Hashem is always referred to as the Redeemer of Yisrael, this blessing utilizes the past tense, “Who redeemed Yisrael,” as it refers specifically to our redemption from Egypt. —Tzelosa d’Avraham Our faith in the Redeemer of Yisrael Who redeemed us from Egypt, and our hope that He will redeem us from exile, give us the spiritual energy and courage to stand before Him, to pray and beseech Him for our needs, as we proceed to the Amidah.—Yesodos haTefillah
 
 
 
@@ -80517,7 +80517,7 @@ Who blots out your transgressions
 for My own sake;³⁰
 
 footnotes:
-³⁰ Were Hashem to destroy us because of our transgressions, His Name would be desecrated among the nations of the world. Thus says the prophet, He blots out our transgressions for His own sake.—Metsudas DovidAccording to Malbim, “for My own sake” implies for the sake of the favor and lovingkindness which is His attribute (כִּי חָפֵץ חֶסֶד אָנִי).
+³⁰ Were Hashem to destroy us because of our transgressions, His Name would be desecrated among the nations of the world. Thus says the prophet, He blots out our transgressions for His own sake.—Metsudas Dovid According to Malbim, “for My own sake” implies for the sake of the favor and lovingkindness which is His attribute (כִּי חָפֵץ חֶסֶד אָנִי).
 
 
 ###### Machzor Yom Kippur Ashkenaz Linear, The Morning Prayers, Amidah 165
@@ -87693,7 +87693,7 @@ while His right hand
 constructed the heavens²²
 
 footnotes:
-²² Ibid. It is implied that the left hand constructed the earth at the same time that the right hand constructed the heavens (Metsudah, ibid.)The term “טִפְּחָה” indicates that the heavens were measured according to the scale of Hashem’s hand.—Ibn Ezra
+²² Ibid. It is implied that the left hand constructed the earth at the same time that the right hand constructed the heavens (Metsudah, ibid.) The term “טִפְּחָה” indicates that the heavens were measured according to the scale of Hashem’s hand.—Ibn Ezra
 
 
 ###### Machzor Yom Kippur Ashkenaz Linear, The Morning Prayers, Reader's Repetition of the Amidah 272

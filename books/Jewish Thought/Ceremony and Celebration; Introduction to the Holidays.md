@@ -150,10 +150,10 @@ footnotes:
 ² רבנו בחיי, כד הקמח, ראש השנה, מאמר שני.
 
 
-Other than details of the sacrifices to be offered, that is all. There is no explanation of what the day represents, or what the sound – *terua* – signifies. Nor does the Torah specify what instrument is to be used. It might be a horn. But equally it might refer to the silver trumpets the Israelites were commanded to make to summon the people (Num. 10:1–10). The central motifs of the other festivals, the unleavened bread and bitter herbs of Pesaĥ, the booth of Sukkot, the affliction (fasting) of Yom Kippur, all have symbolic value. We know what they mean and how they connect with the mood of the day. But the Torah does not tell us what the sound of *terua* symbolizes. Is it the sound of celebration, of warning, of fear or tears? We do not know.¹, *Rosh HaShana* (2).
+Other than details of the sacrifices to be offered, that is all. There is no explanation of what the day represents, or what the sound – *terua* – signifies. Nor does the Torah specify what instrument is to be used. It might be a horn. But equally it might refer to the silver trumpets the Israelites were commanded to make to summon the people (Num. 10:1–10). The central motifs of the other festivals, the unleavened bread and bitter herbs of Pesaĥ, the booth of Sukkot, the affliction (fasting) of Yom Kippur, all have symbolic value. We know what they mean and how they connect with the mood of the day. But the Torah does not tell us what the sound of *terua* symbolizes. Is it the sound of celebration, of warning, of fear or tears? We do not know.¹
 
 footnotes:
-¹ Rabbeinu Baĥya, Kad HaKemaĥ
+¹ Rabbeinu Baĥya, Kad HaKemaĥ, Rosh HaShana (2).
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Rosh HaShana; The Anniversary of Creation, The Mystery 4
@@ -535,10 +535,10 @@ footnotes:
 ⁴ ראו לעיל, הערה 2.
 
 
-Underlying this is perhaps the most remarkable idea of all. “There is no king without a people.”¹, *Rosh HaShana* (2). The fact that the people of Israel accepted God as their King, and His covenant as their constitution, means that they bear witness to Him by their very existence and way of life. That is what the psalm means when it says, “You are the Holy One, enthroned on the praises of Israel” (Ps. 22:4). The praises of Israel are the visible symbol of God’s majesty. That confers extraordinary dignity on us.
+Underlying this is perhaps the most remarkable idea of all. “There is no king without a people.”¹ The fact that the people of Israel accepted God as their King, and His covenant as their constitution, means that they bear witness to Him by their very existence and way of life. That is what the psalm means when it says, “You are the Holy One, enthroned on the praises of Israel” (Ps. 22:4). The praises of Israel are the visible symbol of God’s majesty. That confers extraordinary dignity on us.
 
 footnotes:
-¹ Kad HaKemaĥ
+¹ Kad HaKemaĥ, Rosh HaShana (2).
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Rosh HaShana; The Anniversary of Creation, The Coronation 9
@@ -557,16 +557,16 @@ Rabbi Joseph Soloveitchik, doyen of Jewish thinkers in the twentieth century, us
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Rosh%20HaShana%3B%20The%20Anniversary%20of%20Creation,_The%20Coronation/r/10](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Rosh%20HaShana%3B%20The%20Anniversary%20of%20Creation,_The%20Coronation/r/10)
 
 
-עודני יכול לחוש את האווירה הייחודית שאפפה את החסידים בשעה שאמרו את התפילות שבהן הכריזו על ה' כמלכם. ותיקי החסידים כינו לילה זה "ליל ההכתרה". יהודים עניים ועשוקים אלה, שסבל ומרורים היו שגרת יומם, הצליחו לחוות את הכתרת ריבון העולם ואת המשמעות האמיתית של תפילות המלכויות של ראש השנה.⁵, vol. 2, Hoboken, NJ: KTAV Publishing House, p. 171.
+עודני יכול לחוש את האווירה הייחודית שאפפה את החסידים בשעה שאמרו את התפילות שבהן הכריזו על ה' כמלכם. ותיקי החסידים כינו לילה זה "ליל ההכתרה". יהודים עניים ועשוקים אלה, שסבל ומרורים היו שגרת יומם, הצליחו לחוות את הכתרת ריבון העולם ואת המשמעות האמיתית של תפילות המלכויות של ראש השנה.⁵
 
 footnotes:
-⁵ Aaron Rakeffet-Rothkoff, The Rav
+⁵ Aaron Rakeffet-Rothkoff, The Rav, vol. 2, Hoboken, NJ: KTAV Publishing House, p. 171.
 
 
-I can feel the unique atmosphere which enveloped these Hasidim as they recited the prayers by which they proclaimed Him their King. The older Hasidim termed this night the “Coronation Night” as they crowned Him as their King. These poor and down­trodden Jews, who suffered so much during their daily existence, were able to experience the enthroning of the Almighty and the true meaning of the Kingship prayers of the Rosh HaShana ­liturgy.², vol. 2 (Hoboken, NJ: KTAV Publishing House), 171.
+I can feel the unique atmosphere which enveloped these Hasidim as they recited the prayers by which they proclaimed Him their King. The older Hasidim termed this night the “Coronation Night” as they crowned Him as their King. These poor and down­trodden Jews, who suffered so much during their daily existence, were able to experience the enthroning of the Almighty and the true meaning of the Kingship prayers of the Rosh HaShana ­liturgy.²
 
 footnotes:
-² Aaron Rakeffet-Rothkoff, The Rav
+² Aaron Rakeffet-Rothkoff, The Rav, vol. 2 (Hoboken, NJ: KTAV Publishing House), 171.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Rosh HaShana; The Anniversary of Creation, The Coronation 11
@@ -1201,16 +1201,16 @@ Third, we are free. Judaism is the religion of the free human being freely respo
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Rosh%20HaShana%3B%20The%20Anniversary%20of%20Creation,_What%20Rosh%20HaShana%20Says%20to%20Us/r/10](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Rosh%20HaShana%3B%20The%20Anniversary%20of%20Creation,_What%20Rosh%20HaShana%20Says%20to%20Us/r/10)
 
 
-רביעית: לחיים יש משמעות. איננו רק תאונות של חומר, פריו של עולם שהתהווה בלי שהיה לכך טעם ואשר ביום מן הימים, גם זאת בלי טעם, יחדל להיות. אנחנו כאן מפני שאלוה אוהב ברא את העולם ואת החיים ואותנו – אלוה היודע את פחדינו, שומע את תפילותינו, מאמין בנו יותר מכפי שאנו מאמינים בנו־עצמנו, אלוה הסולח לנו כשאנו כושלים, מרים אותנו כשאנו נופלים ונותן לנו כוחות לגבור על הייאוש. ההיסטוריון פול ג'ונסון כתב פעם: "אין עוד עם שדָבַק כיהודים באמונה שלהיסטוריה יש תכלית ולאנושות יש ייעוד". הוא פירט ואז סיכם: "היהודים הם אפוא עמוד־הציר של המאמץ לנסוך על חיי האדם הוד של ייעוד".¹⁶, London: Phoenix, 2004, Prologue, p. 2. וגם זו היא מן האמיתוֹת שמלמד אותנו ראש השנה.
+רביעית: לחיים יש משמעות. איננו רק תאונות של חומר, פריו של עולם שהתהווה בלי שהיה לכך טעם ואשר ביום מן הימים, גם זאת בלי טעם, יחדל להיות. אנחנו כאן מפני שאלוה אוהב ברא את העולם ואת החיים ואותנו – אלוה היודע את פחדינו, שומע את תפילותינו, מאמין בנו יותר מכפי שאנו מאמינים בנו־עצמנו, אלוה הסולח לנו כשאנו כושלים, מרים אותנו כשאנו נופלים ונותן לנו כוחות לגבור על הייאוש. ההיסטוריון פול ג'ונסון כתב פעם: "אין עוד עם שדָבַק כיהודים באמונה שלהיסטוריה יש תכלית ולאנושות יש ייעוד". הוא פירט ואז סיכם: "היהודים הם אפוא עמוד־הציר של המאמץ לנסוך על חיי האדם הוד של ייעוד".¹⁶ וגם זו היא מן האמיתוֹת שמלמד אותנו ראש השנה.
 
 footnotes:
-¹⁶ Paul Johnson, A History of the Jews
+¹⁶ Paul Johnson, A History of the Jews, London: Phoenix, 2004, Prologue, p. 2.
 
 
-Fourth, life is meaningful. We are not mere accidents of matter, generated by a universe that came into being for no reason and will one day, for no reason, cease to be. We are here because a loving God brought the universe, and life, and us, into existence – a God who knows our fears, hears our prayers, believes in us more than we believe in ourselves, who forgives us when we fail, lifts us when we fall and gives us the strength to overcome despair. The historian Paul Johnson once wrote: “No people has ever insisted more firmly than the Jews that history has a purpose and humanity a destiny.” He concluded: “The Jews, therefore, stand right at the center of the perennial attempt to give human life the dignity of a purpose.”¹ (London: Phoenix, 2004), Prologue, 2. That too is one of the truths of Rosh HaShana.
+Fourth, life is meaningful. We are not mere accidents of matter, generated by a universe that came into being for no reason and will one day, for no reason, cease to be. We are here because a loving God brought the universe, and life, and us, into existence – a God who knows our fears, hears our prayers, believes in us more than we believe in ourselves, who forgives us when we fail, lifts us when we fall and gives us the strength to overcome despair. The historian Paul Johnson once wrote: “No people has ever insisted more firmly than the Jews that history has a purpose and humanity a destiny.” He concluded: “The Jews, therefore, stand right at the center of the perennial attempt to give human life the dignity of a purpose.”¹ That too is one of the truths of Rosh HaShana.
 
 footnotes:
-¹ Paul Johnson, A History of the Jews
+¹ Paul Johnson, A History of the Jews (London: Phoenix, 2004), Prologue, 2.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Rosh HaShana; The Anniversary of Creation, What Rosh HaShana Says to Us 11
@@ -1421,10 +1421,10 @@ footnotes:
 
 
 And this I have seen with my own eyes: first to go before [the High Priest] would be all those who were of the seed of the kings of Israel…. A herald would go before them, crying, “Give honor to the house of David.” After them came the house of Levi, and a herald crying, “Give honor to the house of Levi.” There were thirty-six thousand of them, and all the prefects wore clothing of blue silk; and the priests, of whom there were twenty-four thousand, wore clothing of white silk.
-After them came the singers, and after them, the instrumentalists, then the trumpeters, then the guards of the gate, then the incense-makers, then the curtain-makers, then the watchmen and the treasurers, then a class called *chartophylax*, then all the workingmen who worked in the Sanctuary, then the seventy of the Sanhedrin, then a hundred priests with silver rods in their hands to clear the way. Then came the High Priest, and after him all the elders of the priesthood, two by two. And the heads of the academies stood at vantage points and cried, “Lord High Priest, may you come in peace! Pray to our Maker to grant us long life that we may engage in His Torah.”¹ (c. 1550), cited in Shmuel Yosef Agnon, *Days of Awe* (New York: Schocken, 1948), 255–258.
+After them came the singers, and after them, the instrumentalists, then the trumpeters, then the guards of the gate, then the incense-makers, then the curtain-makers, then the watchmen and the treasurers, then a class called *chartophylax*, then all the workingmen who worked in the Sanctuary, then the seventy of the Sanhedrin, then a hundred priests with silver rods in their hands to clear the way. Then came the High Priest, and after him all the elders of the priesthood, two by two. And the heads of the academies stood at vantage points and cried, “Lord High Priest, may you come in peace! Pray to our Maker to grant us long life that we may engage in His Torah.”¹
 
 footnotes:
-¹ Solomon ibn Verga, Shevet Yehuda
+¹ Solomon ibn Verga, Shevet Yehuda (c. 1550), cited in Shmuel Yosef Agnon, Days of Awe (New York: Schocken, 1948), 255–258.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Yom Kippur; Seeking Forgiveness 9
@@ -1515,16 +1515,16 @@ More recently the story of Franz Rosenzweig (1886–1929) became emblematic. Thi
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Yom%20Kippur%3B%20Seeking%20Forgiveness/r/16](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Yom%20Kippur%3B%20Seeking%20Forgiveness/r/16)
 
 
-החוויה שינתה את חייו. כעבור ימים אחדים כתב כי "עזיבת היהדות כבר אינה נראית לי נחוצה... וגם לא אפשרית". הוא היה לבעל תשובה – מגדולי בעלי התשובה של השנים ההן. מלחמת העולם הראשונה פרצה, ובחפירות החזית הוא כתב על גלויות את יצירת המופת התיאולוגית **כוכב הגאולה**, מן היצירות החשובות במאה העשרים כולה. הוא התיידד עם מרטין בובר והקים בפרנקפורט את ה"יודישע לעהרהאוז", הבית ללימודים יהודיים.⁵, New York: Schocken, 1961. יום כיפור הוא היום הנוגע אל הלב היהודי – אפילו זה שמכל בחינה אחרת נטש את יהדותו: אל ליבו של הכמעט־מומר בן המאה העשרים, ממש כמו אל ליבם של המומרים־האנוסים בני המאה החמש־עשרה. זהו יומה של השיבה הביתה – כמובנה היסודי של המילה "תשובה".
+החוויה שינתה את חייו. כעבור ימים אחדים כתב כי "עזיבת היהדות כבר אינה נראית לי נחוצה... וגם לא אפשרית". הוא היה לבעל תשובה – מגדולי בעלי התשובה של השנים ההן. מלחמת העולם הראשונה פרצה, ובחפירות החזית הוא כתב על גלויות את יצירת המופת התיאולוגית **כוכב הגאולה**, מן היצירות החשובות במאה העשרים כולה. הוא התיידד עם מרטין בובר והקים בפרנקפורט את ה"יודישע לעהרהאוז", הבית ללימודים יהודיים.⁵ יום כיפור הוא היום הנוגע אל הלב היהודי – אפילו זה שמכל בחינה אחרת נטש את יהדותו: אל ליבו של הכמעט־מומר בן המאה העשרים, ממש כמו אל ליבם של המומרים־האנוסים בני המאה החמש־עשרה. זהו יומה של השיבה הביתה – כמובנה היסודי של המילה "תשובה".
 
 footnotes:
-⁵ Nahum N. Glatzer, Franz Rosenzweig: His Life and Thought
+⁵ Nahum N. Glatzer, Franz Rosenzweig: His Life and Thought, New York: Schocken, 1961.
 
 
-The experience changed his life. A few days later he wrote that “leaving Judaism no longer seems necessary to me and…no longer possible.” He became a *ba’al teshuva*, one of the greatest in the pre-war years. On postcards in the trenches of the First World War, he wrote one of the masterpieces of Jewish theology in the twentieth century, *The Star of Redemption*. He became a friend of Martin Buber and founded the *Judisches Lehrhaus*, the House of Jewish Learning, in Frankfurt.² (New York: Schocken, 1961). For the secular *marranos* of the twentieth century as for their medieval forerunners, Yom Kippur was the day that touched the heart even of those who were otherwise estranged from their faith. It was the day of “coming home,” one of the root meanings of the word *teshuva*.
+The experience changed his life. A few days later he wrote that “leaving Judaism no longer seems necessary to me and…no longer possible.” He became a *ba’al teshuva*, one of the greatest in the pre-war years. On postcards in the trenches of the First World War, he wrote one of the masterpieces of Jewish theology in the twentieth century, *The Star of Redemption*. He became a friend of Martin Buber and founded the *Judisches Lehrhaus*, the House of Jewish Learning, in Frankfurt.² For the secular *marranos* of the twentieth century as for their medieval forerunners, Yom Kippur was the day that touched the heart even of those who were otherwise estranged from their faith. It was the day of “coming home,” one of the root meanings of the word *teshuva*.
 
 footnotes:
-² Nahum N. Glatzer, Franz Rosenzweig: His Life and Thought
+² Nahum N. Glatzer, Franz Rosenzweig: His Life and Thought (New York: Schocken, 1961).
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Yom Kippur; Seeking Forgiveness 17
@@ -1616,16 +1616,16 @@ The birth of forgiveness is one such moment. It is one of the most radical ideas
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Yom%20Kippur%3B%20Seeking%20Forgiveness,_A%20Brief%20History%20of%20Forgiveness/r/3](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Yom%20Kippur%3B%20Seeking%20Forgiveness,_A%20Brief%20History%20of%20Forgiveness/r/3)
 
 
-הסליחה, כותב דיוויד קונסטן במחקרו הפילוסופי החשוב **לפני הסליחה**, לא התקיימה לפני היהדות.⁸, Cambridge: Cambridge University Press, 2010. לכאורה זוהי טענה משונה. הרי ברור שבכל תרבות קיים צורך למנוע מהכעס והנקם, הנגרמים מפגיעה של אדם בחברו, לחולל חורבן. זה נכון, ובכל זאת לא כל חברה מפתחת את רעיון הסליחה. היוונים הקדומים, למשל, לא הכירו מושג כזה. היה להם במקומו דבר שרק בטעות מבינים אותו רבים בימינו כסליחה: **ריצוי הכעס**.
+הסליחה, כותב דיוויד קונסטן במחקרו הפילוסופי החשוב **לפני הסליחה**, לא התקיימה לפני היהדות.⁸ לכאורה זוהי טענה משונה. הרי ברור שבכל תרבות קיים צורך למנוע מהכעס והנקם, הנגרמים מפגיעה של אדם בחברו, לחולל חורבן. זה נכון, ובכל זאת לא כל חברה מפתחת את רעיון הסליחה. היוונים הקדומים, למשל, לא הכירו מושג כזה. היה להם במקומו דבר שרק בטעות מבינים אותו רבים בימינו כסליחה: **ריצוי הכעס**.
 
 footnotes:
-⁸ David Konstan, Before Forgiveness: The Origins of a Moral Idea
+⁸ David Konstan, Before Forgiveness: The Origins of a Moral Idea, Cambridge: Cambridge University Press, 2010.
 
 
-Forgiveness, writes David Konstan in an important philo­sophical study, did not exist before Judaism.¹ (Cambridge: Cambridge University Press, 2010). It is, on the face of it, an odd claim to make. Surely every culture has a need to avoid the sheer ­destructiveness of anger and vengeance that arises in every society when one person wrongs another. That is true, but not every society develops the idea of forgiveness. The ancient Greeks, for example, did not. Instead they had something else often mistaken for forgiveness, namely the *appeasement of anger*.
+Forgiveness, writes David Konstan in an important philo­sophical study, did not exist before Judaism.¹ It is, on the face of it, an odd claim to make. Surely every culture has a need to avoid the sheer ­destructiveness of anger and vengeance that arises in every society when one person wrongs another. That is true, but not every society develops the idea of forgiveness. The ancient Greeks, for example, did not. Instead they had something else often mistaken for forgiveness, namely the *appeasement of anger*.
 
 footnotes:
-¹ David Konstan, Before Forgiveness: The Origins of a Moral Idea
+¹ David Konstan, Before Forgiveness: The Origins of a Moral Idea (Cambridge: Cambridge University Press, 2010).
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Yom Kippur; Seeking Forgiveness, A Brief History of Forgiveness 4
@@ -2090,10 +2090,10 @@ footnotes:
 ¹² יומא פו ע"ב; משנה תורה, הלכות תשובה ב, א.
 
 
-The reason is clear. Judah, who had many years earlier sold Joseph as a slave, is now willing to become a slave so that his brother Benjamin can go free. He has just demonstrated what the Talmud and Maimonides define as *complete repentance*, namely when circumstances repeat themselves and you have an opportunity to commit the same offense again, but *you refrain from doing so because you have changed*.² 86b; Maimonides, *Laws of Repentance* 2:1.
+The reason is clear. Judah, who had many years earlier sold Joseph as a slave, is now willing to become a slave so that his brother Benjamin can go free. He has just demonstrated what the Talmud and Maimonides define as *complete repentance*, namely when circumstances repeat themselves and you have an opportunity to commit the same offense again, but *you refrain from doing so because you have changed*.²
 
 footnotes:
-² Yoma
+² Yoma 86b; Maimonides, Laws of Repentance 2:1.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Yom Kippur; Seeking Forgiveness, A Brief History of Forgiveness 45
@@ -3634,16 +3634,16 @@ Any Jew who felt he or she had suffered an injustice could interrupt the reading
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Yom%20Kippur%3B%20Seeking%20Forgiveness,_New%20Insights%20into%20Ancient%20Texts/r/20](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Yom%20Kippur%3B%20Seeking%20Forgiveness,_New%20Insights%20into%20Ancient%20Texts/r/20)
 
 
-הגבאי היה מזמן שלושה בוררים שישמעו את הצדדים, ומכריז על מועד ליישוב המחלוקת. בדרך כלל היה הדבר מתקבל על דעתו של מעכב־הקריאה, אך אם סבר שעדיין לא קיבל יחס הוגן היה יכול להמשיך בעיכוב. יפה אליאך, שתיארה את ההליך הזה בספרה **היֹה היה עולם** על חיי עיירה יהודית בפולין בין מלחמות העולם, כותבת שם כי ההליך "התגלה כנשק חברתי רב כוח, שפעמים רבות סיפק לקהילה פתרונות מהירים ומשביעי רצון לבעיות סבוכות ביותר".²⁴, New York: Little, Brown and Company, 1998, pp. 84–87.
+הגבאי היה מזמן שלושה בוררים שישמעו את הצדדים, ומכריז על מועד ליישוב המחלוקת. בדרך כלל היה הדבר מתקבל על דעתו של מעכב־הקריאה, אך אם סבר שעדיין לא קיבל יחס הוגן היה יכול להמשיך בעיכוב. יפה אליאך, שתיארה את ההליך הזה בספרה **היֹה היה עולם** על חיי עיירה יהודית בפולין בין מלחמות העולם, כותבת שם כי ההליך "התגלה כנשק חברתי רב כוח, שפעמים רבות סיפק לקהילה פתרונות מהירים ומשביעי רצון לבעיות סבוכות ביותר".²⁴
 
 footnotes:
-²⁴ Yaffa Eliach, There Once Was a World
+²⁴ Yaffa Eliach, There Once Was a World, New York: Little, Brown and Company, 1998, pp. 84–87.
 
 
-The case would be discussed, the *gabbai* would mount the *bima* and announce the names of three arbitrators (*borerim*) who had been chosen to hear the case, and the deadline for settling the disagreement. Usually this was accepted, but if the plaintiff still felt unfairly treated, he could continue to delay the Torah reading. Yaffa Eliach, who describes how this worked in Poland in the interwar years, says that it “proved a potent social weapon, quite often providing the community with a ­satisfactory and speedy resolution to extremely knotty problems.”¹ (New York: Little, Brown and Company, 1998), 84–87.
+The case would be discussed, the *gabbai* would mount the *bima* and announce the names of three arbitrators (*borerim*) who had been chosen to hear the case, and the deadline for settling the disagreement. Usually this was accepted, but if the plaintiff still felt unfairly treated, he could continue to delay the Torah reading. Yaffa Eliach, who describes how this worked in Poland in the interwar years, says that it “proved a potent social weapon, quite often providing the community with a ­satisfactory and speedy resolution to extremely knotty problems.”¹
 
 footnotes:
-¹ Yaffa Eliach, There Once Was a World
+¹ Yaffa Eliach, There Once Was a World (New York: Little, Brown and Company, 1998), 84–87.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Yom Kippur; Seeking Forgiveness, New Insights into Ancient Texts 21
@@ -4734,16 +4734,16 @@ Writing as a self-confessed secular Jew, the philosopher Alain de Botton says th
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Yom%20Kippur%3B%20Seeking%20Forgiveness,_Yom%20Kippur%3B%20How%20It%20Changes%20Us/r/35](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Yom%20Kippur%3B%20Seeking%20Forgiveness,_Yom%20Kippur%3B%20How%20It%20Changes%20Us/r/35)
 
 
-ליום כיפור יש יתרון עצום: בקשת הסליחה נראית בו כרעיון שהגיע מבחוץ, כיוזמה שאיננה של הפוגע ולא של הנפגע. היום עצמו הוא הגורם לנו לשבת כאן ולדבר על אותו מקרה מסוים מלפני חצי שנה, כשאת שיקרת ואני איימתי ואת האשמת אותי בחוסר כנות ואני גרמתי לך לבכות; מקרה שלא את ולא אני שכחנו, אך לא את ולא אני יכולים להזכיר, וכך הוא שוחק אט אט את האמון והאהבה שרחשנו פעם זה לזו.³⁹, London: Hamish Hamilton, 2012.
+ליום כיפור יש יתרון עצום: בקשת הסליחה נראית בו כרעיון שהגיע מבחוץ, כיוזמה שאיננה של הפוגע ולא של הנפגע. היום עצמו הוא הגורם לנו לשבת כאן ולדבר על אותו מקרה מסוים מלפני חצי שנה, כשאת שיקרת ואני איימתי ואת האשמת אותי בחוסר כנות ואני גרמתי לך לבכות; מקרה שלא את ולא אני שכחנו, אך לא את ולא אני יכולים להזכיר, וכך הוא שוחק אט אט את האמון והאהבה שרחשנו פעם זה לזו.³⁹
 
 footnotes:
-³⁹ Alain de Botton, Religion for Atheists: A Non-Believer’s Guide to the Uses of Religion
+³⁹ Alain de Botton, Religion for Atheists: A Non-Believer’s Guide to the Uses of Religion, London: Hamish Hamilton, 2012.
 
 
-The Day of Atonement has the immense advantage of making the idea of saying sorry look like it came from somewhere else, the initiative of neither the perpetrator nor the victim. It is the day itself that is making us sit here and talk about the peculiar incident six months ago when you lied and I blustered and you accused me of insincerity and I made you cry, an incident that neither of us can quite forget but that we can’t quite mention either and which has slowly been corroding the trust and love we once had for each other.¹ (London: Hamish Hamilton, 2012).
+The Day of Atonement has the immense advantage of making the idea of saying sorry look like it came from somewhere else, the initiative of neither the perpetrator nor the victim. It is the day itself that is making us sit here and talk about the peculiar incident six months ago when you lied and I blustered and you accused me of insincerity and I made you cry, an incident that neither of us can quite forget but that we can’t quite mention either and which has slowly been corroding the trust and love we once had for each other.¹
 
 footnotes:
-¹ Alain de Botton, Religion for Atheists: A Non-Believer’s Guide to the Uses of Religion
+¹ Alain de Botton, Religion for Atheists: A Non-Believer’s Guide to the Uses of Religion (London: Hamish Hamilton, 2012).
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Yom Kippur; Seeking Forgiveness, Yom Kippur; How It Changes Us 36
@@ -4850,16 +4850,16 @@ And through history: many great thinkers, including Blaise ­Pascal and Leo Tols
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Yom%20Kippur%3B%20Seeking%20Forgiveness,_Yom%20Kippur%3B%20How%20It%20Changes%20Us/r/45](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Yom%20Kippur%3B%20Seeking%20Forgiveness,_Yom%20Kippur%3B%20How%20It%20Changes%20Us/r/45)
 
 
-בצעירותי ניסיתי לאמת את הפרשנות המטריאליסטית להיסטוריה על ידי הצמדתה לקורותיהם של עמים. אני זוכר כיצד קרסה פרשנות זו במקרה של היהודים, שגורלם נראה בלתי מתקבל על הדעת מנקודת מבט מטריאליסטית... הישרדותם היא תופעה מסתורית ומופלאה המלמדת שחייו של העם הזה נשלטים בידי נטייה מיוחדת שנקבעה מראש, המתגברת על תהליכי ההסתגלות שמציעה הפרשנות המטריאליסטית של ההיסטוריה. הישרדותם של היהודים, חסינותם מפני חורבנות, עמידותם בתנאים יוצאי דופן, התפקיד הגורלי שמילאו בהיסטוריה: כל אלה מצביעים על היסודות המיוחדים והמסתוריים שקורות ימיו של העם הזה מושתתים עליהם.⁴⁰, New Brunswick, NJ: Transaction Publishers, 2009, pp. 86-87.
+בצעירותי ניסיתי לאמת את הפרשנות המטריאליסטית להיסטוריה על ידי הצמדתה לקורותיהם של עמים. אני זוכר כיצד קרסה פרשנות זו במקרה של היהודים, שגורלם נראה בלתי מתקבל על הדעת מנקודת מבט מטריאליסטית... הישרדותם היא תופעה מסתורית ומופלאה המלמדת שחייו של העם הזה נשלטים בידי נטייה מיוחדת שנקבעה מראש, המתגברת על תהליכי ההסתגלות שמציעה הפרשנות המטריאליסטית של ההיסטוריה. הישרדותם של היהודים, חסינותם מפני חורבנות, עמידותם בתנאים יוצאי דופן, התפקיד הגורלי שמילאו בהיסטוריה: כל אלה מצביעים על היסודות המיוחדים והמסתוריים שקורות ימיו של העם הזה מושתתים עליהם.⁴⁰
 
 footnotes:
-⁴⁰ Nicolai Berdyaev, The Meaning of History
+⁴⁰ Nicolai Berdyaev, The Meaning of History, New Brunswick, NJ: Transaction Publishers, 2009, pp. 86-87.
 
 
-I remember how the materialist interpretation of history, when I attempted in my youth to verify it by applying it to the destinies of peoples, broke down in the case of the Jews, where destiny seemed absolutely inexplicable from the materialistic standpoint…. Its survival is a mysterious and wonderful phenomenon demonstrating that the life of this people is governed by a ­special predetermination, transcending the processes of adaptation expounded by the materialistic interpretation of history. The survival of the Jews, their resistance to destruction, their endurance under absolutely peculiar conditions and the fateful role played by them in history: all these point to the particular and mysterious foundations of their destiny.² (New Brunswick, NJ: Transaction, 2009), 86–87.
+I remember how the materialist interpretation of history, when I attempted in my youth to verify it by applying it to the destinies of peoples, broke down in the case of the Jews, where destiny seemed absolutely inexplicable from the materialistic standpoint…. Its survival is a mysterious and wonderful phenomenon demonstrating that the life of this people is governed by a ­special predetermination, transcending the processes of adaptation expounded by the materialistic interpretation of history. The survival of the Jews, their resistance to destruction, their endurance under absolutely peculiar conditions and the fateful role played by them in history: all these point to the particular and mysterious foundations of their destiny.²
 
 footnotes:
-² Nikolai Berdyaev, The Meaning of History
+² Nikolai Berdyaev, The Meaning of History (New Brunswick, NJ: Transaction, 2009), 86–87.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Yom Kippur; Seeking Forgiveness, Yom Kippur; How It Changes Us 46
@@ -4961,16 +4961,16 @@ footnotes:
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Yom%20Kippur%3B%20Seeking%20Forgiveness,_Yom%20Kippur%3B%20How%20It%20Changes%20Us/r/54](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Yom%20Kippur%3B%20Seeking%20Forgiveness,_Yom%20Kippur%3B%20How%20It%20Changes%20Us/r/54)
 
 
-ליהודים יש כישרון לגדולה רוחנית. אפילו זיגמונד פרויד, עם כל סלידתו מן הדת, לא יכול שלא להביע בספרו האחרון **משה ואמונת הייחוד** הערצה להצלחתה של היהדות להעמיד לא רק דמות כריזמטית חד־פעמית כמשה, אלא שרשרת ארוכה של דמויות כאלו, דור אחר דור. הפילוסוף לודוויג ויטגנשטיין, שרגשותיו המעורבים כלפי מוצאו היהודי נטו אל ההסתייגות עוד יותר מפרויד, כתב במחברתו ב־1931: "ה'גניוס' היהודי מצוי דווקא אצל אנשי הקודש".⁴³, Chicago: University of Chicago Press, 1980, 18e. הגניוס היהודי הזה קיים לא מפני שהיהודים טובים מאחרים – לפעמים, למקרא דברי הנביאים בתנ"ך, מתקבל הרושם שההפך הוא הנכון – אלא מפני שהם התאמצו יותר להשיגו. לא בכדי בחרו חז"ל במילה "עבודה" לציין גם את המעשה הדתי.
+ליהודים יש כישרון לגדולה רוחנית. אפילו זיגמונד פרויד, עם כל סלידתו מן הדת, לא יכול שלא להביע בספרו האחרון **משה ואמונת הייחוד** הערצה להצלחתה של היהדות להעמיד לא רק דמות כריזמטית חד־פעמית כמשה, אלא שרשרת ארוכה של דמויות כאלו, דור אחר דור. הפילוסוף לודוויג ויטגנשטיין, שרגשותיו המעורבים כלפי מוצאו היהודי נטו אל ההסתייגות עוד יותר מפרויד, כתב במחברתו ב־1931: "ה'גניוס' היהודי מצוי דווקא אצל אנשי הקודש".⁴³ הגניוס היהודי הזה קיים לא מפני שהיהודים טובים מאחרים – לפעמים, למקרא דברי הנביאים בתנ"ך, מתקבל הרושם שההפך הוא הנכון – אלא מפני שהם התאמצו יותר להשיגו. לא בכדי בחרו חז"ל במילה "עבודה" לציין גם את המעשה הדתי.
 
 footnotes:
-⁴³ Ludwig Wittgenstein, Culture and Value
+⁴³ Ludwig Wittgenstein, Culture and Value, Chicago: University of Chicago Press, 1980, 18e.
 
 
-Jews had a genius for spiritual greatness. Even Sigmund Freud, ­hostile as he was to religion in general, could not but express admiration in the last book he wrote, *Moses and Monotheism*, for the way Judaism ­produced not one charismatic figure but generation after generation of them. The philosopher Ludwig Wittgenstein, even more ambivalent about his Jewish ancestry, wrote in his notebook in 1931, “Amongst Jews ‘genius’ is found only in the holy man.”³ (Chicago: University of Chicago Press, 1980), 18e. Jews had this genius not because they are better than others – often, reading the prophets, you get the impression that the opposite was sometimes true – but because they worked harder at it. The Hebrew word for serving God, *avoda*, also means “hard work.”
+Jews had a genius for spiritual greatness. Even Sigmund Freud, ­hostile as he was to religion in general, could not but express admiration in the last book he wrote, *Moses and Monotheism*, for the way Judaism ­produced not one charismatic figure but generation after generation of them. The philosopher Ludwig Wittgenstein, even more ambivalent about his Jewish ancestry, wrote in his notebook in 1931, “Amongst Jews ‘genius’ is found only in the holy man.”³ Jews had this genius not because they are better than others – often, reading the prophets, you get the impression that the opposite was sometimes true – but because they worked harder at it. The Hebrew word for serving God, *avoda*, also means “hard work.”
 
 footnotes:
-³ Ludwig Wittgenstein, Culture and Value
+³ Ludwig Wittgenstein, Culture and Value (Chicago: University of Chicago Press, 1980), 18e.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Yom Kippur; Seeking Forgiveness, Yom Kippur; How It Changes Us 55
@@ -5765,10 +5765,10 @@ footnotes:
 ¹⁹ ראו ויקרא רבה כח, א; קהלת רבה א, ד; יא, ט; מדרש משלי כה, א.
 
 
-It was that many of the views expressed by Kohelet seem to verge on heresy.¹ 25:1. The same fate, he says, awaits the righteous and the wicked, the pure and impure, the good and the sinner (9:2). There is no correlation between effort and reward. The race is not to the swift, nor bread to the wise, nor grace to the learned: time and chance happen to them all (9:11). Kohelet sees “the victims’ tears and none to console them; power at the hands of their oppressors, and none to console them” (4:1). Where then is justice and the Judge?
+It was that many of the views expressed by Kohelet seem to verge on heresy.¹ The same fate, he says, awaits the righteous and the wicked, the pure and impure, the good and the sinner (9:2). There is no correlation between effort and reward. The race is not to the swift, nor bread to the wise, nor grace to the learned: time and chance happen to them all (9:11). Kohelet sees “the victims’ tears and none to console them; power at the hands of their oppressors, and none to console them” (4:1). Where then is justice and the Judge?
 
 footnotes:
-¹ See Leviticus Raba 28:1; Ecclesiastes Raba 1:4, 11:9; Midrash Mishlei
+¹ See Leviticus Raba 28:1; Ecclesiastes Raba 1:4, 11:9; Midrash Mishlei 25:1.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Sukkot; Season of Joy, The Strangest Book of the Bible 9
@@ -6482,10 +6482,10 @@ He recounts his crisis by way of a story. A traveler is crossing the steppes whe
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Sukkot%3B%20Season%20of%20Joy,_The%20Strangest%20Book%20of%20the%20Bible/r/69](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Sukkot%3B%20Season%20of%20Joy,_The%20Strangest%20Book%20of%20the%20Bible/r/69)
 
 
-אלה החיים, אמר טולסטוי. החיים כפי שהוא מרגיש אותם. כוחו הולך ודל, הוא עומד ליפול, העכבר השחור והעכבר הלבן – הימים והלילות – מכרסמים את חוט תקוותו, ואפילו טיפות הדבש יחדלו את מתקן בקרוב. השאלה שרדפה אותו הייתה שאלה פשוטה זו: "האם בחיי יש משמעות שהמוות האורב לי אינו מחסל?".³⁰, trans. Jane Kentish, London: Penguin, 2008, pp. 29-31.
+אלה החיים, אמר טולסטוי. החיים כפי שהוא מרגיש אותם. כוחו הולך ודל, הוא עומד ליפול, העכבר השחור והעכבר הלבן – הימים והלילות – מכרסמים את חוט תקוותו, ואפילו טיפות הדבש יחדלו את מתקן בקרוב. השאלה שרדפה אותו הייתה שאלה פשוטה זו: "האם בחיי יש משמעות שהמוות האורב לי אינו מחסל?".³⁰
 
 footnotes:
-³⁰ Leo Tolstoy, A Confession
+³⁰ Leo Tolstoy, A Confession, trans. Jane Kentish, London: Penguin, 2008, pp. 29-31.
 
 
 That, says Tolstoy, is how his life feels to him. He has almost no strength left, he is about to fall, the black and white mice – nights and days – are gnawing away at his future and even the drops of honey no longer give him pleasure. The question that haunted him was simply this: “Is there any meaning in my life that the inevitable death awaiting me does not destroy?” (Tolstoy, *A Confession*).
@@ -6648,10 +6648,10 @@ Happiness is something I can feel on my own. But joy in the Torah is essentially
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Sukkot%3B%20Season%20of%20Joy,_The%20Strangest%20Book%20of%20the%20Bible/r/83](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Sukkot%3B%20Season%20of%20Joy,_The%20Strangest%20Book%20of%20the%20Bible/r/83)
 
 
-היא גם רגש דתי. קירקגור כתב פעם: "כדי להתאבל צריך אומץ מוסרי; כדי לשמוח צריך אומץ דתי".³⁴, vol. 2, Bloomington: Indiana University Press, 1967, p. 493. השמחה היא סוג של הודיה. היא דרך של הכרה בחיים כמתנה – ואם הם מתנה, מוכרח להיות להם נותן. השמחה היא דוד המלך המכרכר בכל עוז לפני ארון ה' בעת העלאתו לירושלים. היא "חסידים ואנשי מעשה" העושים מעשי לוליינות ומלהטטים בלפידים בוערים בחצר המקדש בשמחת בית השואבה. השמחה היא חתונה יהודית. היא ריקוד לפני השכינה. אין בה שמץ של גאווה ולא קורטוב של שביעות רצון עצמית. היא מביסה את אימת המוות בהפנותה את מבטנו החוצה. לרגע אחד דומֵם ה"אני" שלנו ואנו נעשים חלק מה"אנחנו" החוגג. קולנו מתמזג עם קולם של האחרים בשיר שהבריאה שרה לבוראה, שהאומה מזמרת לריבונה האלוהי, שכולנו מרננים לה' על שהחיינו וקיימנו והגיענו לזמן הזה. השכינה, אמרו חז"ל, אינה שורה מתוך עצבות ודכדוך, אלא מתוך שמחה של מצווה.
+היא גם רגש דתי. קירקגור כתב פעם: "כדי להתאבל צריך אומץ מוסרי; כדי לשמוח צריך אומץ דתי".³⁴ השמחה היא סוג של הודיה. היא דרך של הכרה בחיים כמתנה – ואם הם מתנה, מוכרח להיות להם נותן. השמחה היא דוד המלך המכרכר בכל עוז לפני ארון ה' בעת העלאתו לירושלים. היא "חסידים ואנשי מעשה" העושים מעשי לוליינות ומלהטטים בלפידים בוערים בחצר המקדש בשמחת בית השואבה. השמחה היא חתונה יהודית. היא ריקוד לפני השכינה. אין בה שמץ של גאווה ולא קורטוב של שביעות רצון עצמית. היא מביסה את אימת המוות בהפנותה את מבטנו החוצה. לרגע אחד דומֵם ה"אני" שלנו ואנו נעשים חלק מה"אנחנו" החוגג. קולנו מתמזג עם קולם של האחרים בשיר שהבריאה שרה לבוראה, שהאומה מזמרת לריבונה האלוהי, שכולנו מרננים לה' על שהחיינו וקיימנו והגיענו לזמן הזה. השכינה, אמרו חז"ל, אינה שורה מתוך עצבות ודכדוך, אלא מתוך שמחה של מצווה.
 
 footnotes:
-³⁴ Søren Kierkegaard, Journals and Papers
+³⁴ Søren Kierkegaard, Journals and Papers, vol. 2, Bloomington: Indiana University Press, 1967, p. 493.
 
 
 It is also a religious one. Kierkegaard once wrote, “It is moral to grieve; it is religious to rejoice.” Joy is a form of thanksgiving. It is a way of acknowledging life as a gift – and if it is a gift, there must be a Giver. Joy is King David dancing before God the day the Ark was brought to Jerusalem. It is the “righteous and men of good deeds” doing somersaults and juggling with flaming torches in the Temple courtyard during *Simĥat Beit HaSho’eva*. Joy is a Jewish wedding. It is dancing in the presence of the Divine. There is nothing in it of pride or self-satisfaction. It defeats the fear of death by turning our attention outward. For a moment the “I” is silent and we become part of the celebrating “We,” our voice merging with others in the song creation sings to its Creator, the nation to its sovereign God, and we to God for “keeping us alive and sustaining us and bringing us to this day.” The *Shekhina*, said the sages, does not live in sadness or depression, but in the joy of fulfilling God’s command (*simĥa shel mitzva*).
@@ -8168,10 +8168,10 @@ The famous diarist Samuel Pepys decided to pay a visit to this new curiosity, to
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Sukkot%3B%20Season%20of%20Joy,_Simhat%20Torah/r/3](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Sukkot%3B%20Season%20of%20Joy,_Simhat%20Torah/r/3)
 
 
-והינה הוצאו החוקים מן התיבה והם נישאים בידי כמה אנשים, ארבע או חמש חבילות בסך הכול, והמשא עובר מיד ליד. אם זה מפני כובד המשא או משום שהכול משתוקקים לשאתו, לא אדע. וכך הם נושאים אותו סביב האולם, לקול שירת תפילות... אבל, אלי הטוב! לנוכח החיזיון הזה של האנדרלמוסיה, הצחוק, השעשוע נטול הריכוז, ציבור המתפללים המבולבלים הדומים לפראים יותר מלאנשים היודעים את אלוהי האמת – לנוכח חיזיון זה יכחיש הרואה כי ראהו אי פעם; ואכן, מימיי לא ראיתי כדבר הזה, וקשה לי להאמין שיש בכל העולם עוד דת שטקסיה אבסורדיים כל כך.⁵⁷, 14 October 1663.
+והינה הוצאו החוקים מן התיבה והם נישאים בידי כמה אנשים, ארבע או חמש חבילות בסך הכול, והמשא עובר מיד ליד. אם זה מפני כובד המשא או משום שהכול משתוקקים לשאתו, לא אדע. וכך הם נושאים אותו סביב האולם, לקול שירת תפילות... אבל, אלי הטוב! לנוכח החיזיון הזה של האנדרלמוסיה, הצחוק, השעשוע נטול הריכוז, ציבור המתפללים המבולבלים הדומים לפראים יותר מלאנשים היודעים את אלוהי האמת – לנוכח חיזיון זה יכחיש הרואה כי ראהו אי פעם; ואכן, מימיי לא ראיתי כדבר הזה, וקשה לי להאמין שיש בכל העולם עוד דת שטקסיה אבסורדיים כל כך.⁵⁷
 
 footnotes:
-⁵⁷ The Diary of Samuel Pepys
+⁵⁷ The Diary of Samuel Pepys, 14 October 1663.
 
 
 And anon their Laws that they take out of the press [i.e. the Ark] are carried by several men, four or five several burthens in all, and they do relieve one another; and whether it is that every one desires to have the carrying of it, I cannot tell, thus they carried it round about the room while such a service is singing…. But, Lord! to see the disorder, laughing, sporting, and no attention, but confusion in all their service, more like brutes than people knowing the true God, would make a man forswear ever seeing them more and indeed I never did see so much, or could have imagined there had been any religion in the whole world so absurdly performed as this.
@@ -8559,16 +8559,16 @@ First, close examination shows us that the Torah narrative of Genesis from Abrah
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Pesah%20and%20the%20Jewish%20Task/r/6](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Pesah%20and%20the%20Jewish%20Task/r/6)
 
 
-שנית, הזכירה כי "עבדים היינו במצרים" היא הטעם השכיח ביותר בתורה למצוות. יציאת מצרים לא הייתה רק מאורע היסטורי – אף כי אכן הייתה מאורע היסטורי.¹, Oxford: Oxford University Press, 1996; Colin J. Humphreys, *The Miracles of Exodus*, London: Continuum, 2003. היא גם נדבך מהותי בהגיונה של מערכת המצוות.
+שנית, הזכירה כי "עבדים היינו במצרים" היא הטעם השכיח ביותר בתורה למצוות. יציאת מצרים לא הייתה רק מאורע היסטורי – אף כי אכן הייתה מאורע היסטורי.¹ היא גם נדבך מהותי בהגיונה של מערכת המצוות.
 
 footnotes:
-¹ על ההיסטוריוּת של יציאת מצרים ראו בין היתר James K. Hoﬀmeier, Israel in Egypt: The Evidence for the Authenticity of the Exodus Tradition
+¹ על ההיסטוריוּת של יציאת מצרים ראו בין היתר James K. Hoﬀmeier, Israel in Egypt: The Evidence for the Authenticity of the Exodus Tradition, Oxford: Oxford University Press, 1996; Colin J. Humphreys, The Miracles of Exodus, London: Continuum, 2003.
 
 
-Second, remembering “that you were once slaves in Egypt” is the single most frequently invoked “reason for the commands.” The Exodus was not *just* an event in history – though it *was* an event in history.¹ (Oxford: Oxford University Press, 1996); Colin J. Humphreys, *The Miracles of Exodus* (London: Continuum, 2003). It forms an essential part of the logic of Jewish law.
+Second, remembering “that you were once slaves in Egypt” is the single most frequently invoked “reason for the commands.” The Exodus was not *just* an event in history – though it *was* an event in history.¹ It forms an essential part of the logic of Jewish law.
 
 footnotes:
-¹ On the historicity of the Exodus, see among others, James K. Hoffmeier, Israel in Egypt: The Evidence for the Authenticity of the Exodus Tradition
+¹ On the historicity of the Exodus, see among others, James K. Hoffmeier, Israel in Egypt: The Evidence for the Authenticity of the Exodus Tradition (Oxford: Oxford University Press, 1996); Colin J. Humphreys, The Miracles of Exodus (London: Continuum, 2003).
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Pesah and the Jewish Task 7
@@ -8755,16 +8755,16 @@ On the face of it, there is no connection between the events of Pesaĥ and the e
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Prefigurations%20of%20the%20Exodus/r/10](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Prefigurations%20of%20the%20Exodus/r/10)
 
 
-משה מבקש מפרעה, "שַׁלַּח אֶת עַמִּי" (שמות ה, א). יעקב מבקש מלבן, "שַׁלְּחֵנִי וְאֵלְכָה אֶל מְקוֹמִי וּלְאַרְצִי" (בראשית ל, כה). פרעה מסרב. לבן מתחמק. יעקב מוסיף אז ועובד את לבן שש שנים נוספות, כמספר שנות עבודתו של עבד עברי עד צאתו לחופשי (שמות כא, ב). בני ישראל ויעקב עוזבים לבסוף נגד רצון מארחיהם. פרעה ולבן יוצאים שניהם למרדף. בשני המקרים ה' מתערב ומגן על הנרדף מפני רודפו: ענן בלתי עביר התייצב בין בני ישראל לַמצרִים; ואלוהים עצמו התגלה ללבן והזהיר אותו לבל יפגע ביעקב (בראשית לא, כד). שוב, הקבלות מובהקות. ההגדה מסבה את תשומת ליבנו לקשר שייתכן כי עיננו הייתה מחמיצה בלעדיה.⁴, London: Faber and Faber, 1963.
+משה מבקש מפרעה, "שַׁלַּח אֶת עַמִּי" (שמות ה, א). יעקב מבקש מלבן, "שַׁלְּחֵנִי וְאֵלְכָה אֶל מְקוֹמִי וּלְאַרְצִי" (בראשית ל, כה). פרעה מסרב. לבן מתחמק. יעקב מוסיף אז ועובד את לבן שש שנים נוספות, כמספר שנות עבודתו של עבד עברי עד צאתו לחופשי (שמות כא, ב). בני ישראל ויעקב עוזבים לבסוף נגד רצון מארחיהם. פרעה ולבן יוצאים שניהם למרדף. בשני המקרים ה' מתערב ומגן על הנרדף מפני רודפו: ענן בלתי עביר התייצב בין בני ישראל לַמצרִים; ואלוהים עצמו התגלה ללבן והזהיר אותו לבל יפגע ביעקב (בראשית לא, כד). שוב, הקבלות מובהקות. ההגדה מסבה את תשומת ליבנו לקשר שייתכן כי עיננו הייתה מחמיצה בלעדיה.⁴
 
 footnotes:
-⁴ ראו David Daube, The Exodus Pattern in the Bible
+⁴ ראו David Daube, The Exodus Pattern in the Bible, London: Faber and Faber, 1963.
 
 
-Moses asks Pharaoh: “Let my people go” (Ex. 5:1). Jacob asks Laban: “Send me on my way so I can go back to my own homeland” (Gen. 30:25). Pharaoh refuses. Laban is reluctant. Jacob then works for Laban for a further six years – the length of service after which, in Jewish law, a slave goes free (Ex. 21:2). The Israelites and Jacob eventually leave, against the will of their hosts. Pharaoh and Laban both follow in pursuit. In both cases divine intervention protects pursued from pursuer: an impenetrable cloud comes between the Israelites and the Egyptians. God Himself appears to Laban telling him not to harm Jacob (31:24). Again the parallels are clear. The Haggada is drawing our attention to a connection we might otherwise have missed.¹ (London: Faber and Faber, 1963).
+Moses asks Pharaoh: “Let my people go” (Ex. 5:1). Jacob asks Laban: “Send me on my way so I can go back to my own homeland” (Gen. 30:25). Pharaoh refuses. Laban is reluctant. Jacob then works for Laban for a further six years – the length of service after which, in Jewish law, a slave goes free (Ex. 21:2). The Israelites and Jacob eventually leave, against the will of their hosts. Pharaoh and Laban both follow in pursuit. In both cases divine intervention protects pursued from pursuer: an impenetrable cloud comes between the Israelites and the Egyptians. God Himself appears to Laban telling him not to harm Jacob (31:24). Again the parallels are clear. The Haggada is drawing our attention to a connection we might otherwise have missed.¹
 
 footnotes:
-¹ See David Daube, The Exodus Pattern in the Bible
+¹ See David Daube, The Exodus Pattern in the Bible (London: Faber and Faber, 1963).
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Prefigurations of the Exodus 11
@@ -8960,16 +8960,16 @@ This made sense because the Israelites had been on the receiving end of Egypt. T
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Reasons%20for%20the%20Commands/r/12](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Reasons%20for%20the%20Commands/r/12)
 
 
-חוקרים הראו כי התורה נבדלת מקודים משפטיים אחרים בעולם העתיק בפנייתה אל השכל. המשפט הקדום היה בדרך כלל "אפודיקטי, בלי הצדקה ובלי הנמקה". סגנונו "קטגורי, תובעני ופוקד". הוא "מורה, מצווה וכופה, מצפה שיישמעו לו רק בזכות כוח היותו צו רשמי". הוא אינו מחפש הבנה ואינו מבקש הסכמה.⁶, Cambridge, MA: Harvard University Press, 1986, p. 5. לעומתם התורה מייצגת את "הנטייה היהודית לחוק מנומק".
+חוקרים הראו כי התורה נבדלת מקודים משפטיים אחרים בעולם העתיק בפנייתה אל השכל. המשפט הקדום היה בדרך כלל "אפודיקטי, בלי הצדקה ובלי הנמקה". סגנונו "קטגורי, תובעני ופוקד". הוא "מורה, מצווה וכופה, מצפה שיישמעו לו רק בזכות כוח היותו צו רשמי". הוא אינו מחפש הבנה ואינו מבקש הסכמה.⁶ לעומתם התורה מייצגת את "הנטייה היהודית לחוק מנומק".
 
 footnotes:
-⁶ David Weiss Halivni, Midrash, Mishnah, Gemara: The Jewish Predilection for Justified Law
+⁶ David Weiss Halivni, Midrash, Mishnah, Gemara: The Jewish Predilection for Justified Law, Cambridge, MA: Harvard University Press, 1986, p. 5.
 
 
-Scholars have drawn attention to the fact that what makes Torah law different from other law codes in the ancient world is its appeal to reason. Ancient law in general was “apodictic, without justification and without persuasion.” Its style is “categorical, demanding and commanding.” It “enjoins, prescribes and orders, expecting to be heeded solely on the strength of being an official decree.” It seeks no understanding and solicits no consent.¹ (Cambridge, MA: Harvard University Press, 1986), 5. Against this the Torah represents “the Jewish predilection for justified law.”
+Scholars have drawn attention to the fact that what makes Torah law different from other law codes in the ancient world is its appeal to reason. Ancient law in general was “apodictic, without justification and without persuasion.” Its style is “categorical, demanding and commanding.” It “enjoins, prescribes and orders, expecting to be heeded solely on the strength of being an official decree.” It seeks no understanding and solicits no consent.¹ Against this the Torah represents “the Jewish predilection for justified law.”
 
 footnotes:
-¹ David Weiss Halivni, Midrash, Mishnah, Gemara: The Jewish Predilection for Justified Law
+¹ David Weiss Halivni, Midrash, Mishnah, Gemara: The Jewish Predilection for Justified Law (Cambridge, MA: Harvard University Press, 1986), 5.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Reasons for the Commands 13
@@ -8994,10 +8994,10 @@ footnotes:
 ⁷ הרב יעקב ליב לוי (מהדיר), פירושי התורה לרבנו לוי בן גרשום, כרך ה: דברים, ירושלים: מוסד הרב קוק, תש"ס, עמ' ל (פרשת ואתחנן, התועלת הי"ד).
 
 
-Behold our Torah is unique among all the other doctrines and religions that other nations have had, in that our Torah contains nothing that does not originate in equity and reason. Therefore this Divine Law attracts people in virtue of its essence, so that they behave in accordance with it. The laws and religions of other nations are not like this: they do not conform to equity and wisdom, but are foreign to the nature of man, and people obey them because of compulsion, out of fear of the threat of punishment but not because of their essence.², par. 14.
+Behold our Torah is unique among all the other doctrines and religions that other nations have had, in that our Torah contains nothing that does not originate in equity and reason. Therefore this Divine Law attracts people in virtue of its essence, so that they behave in accordance with it. The laws and religions of other nations are not like this: they do not conform to equity and wisdom, but are foreign to the nature of man, and people obey them because of compulsion, out of fear of the threat of punishment but not because of their essence.²
 
 footnotes:
-² Gersonides, Commentary to Va’etĥanan
+² Gersonides, Commentary to Va’etĥanan, par. 14.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Reasons for the Commands 15
@@ -9011,10 +9011,10 @@ footnotes:
 ⁸ אפלטון, המדינה, ספר ב, 359a–360d.
 
 
-We now begin to see something singular about the Jewish experience. For as long as human beings have thought about morality, they have asked the question: Why be moral? Why act for the benefit of others if it is to your advantage to behave otherwise? We are self-seeking creatures, driven by desire. Why then desist from something you want to do and can do, merely because you ought not to? Plato, in *The Republic*, uses a thought experiment. He recalls the legend of Gyges’ ring which had the power to make anyone who wore it invisible. One who had such a ring could commit any crime and get away with it. Why then would such a person be moral?³, Book II:359a–360d.
+We now begin to see something singular about the Jewish experience. For as long as human beings have thought about morality, they have asked the question: Why be moral? Why act for the benefit of others if it is to your advantage to behave otherwise? We are self-seeking creatures, driven by desire. Why then desist from something you want to do and can do, merely because you ought not to? Plato, in *The Republic*, uses a thought experiment. He recalls the legend of Gyges’ ring which had the power to make anyone who wore it invisible. One who had such a ring could commit any crime and get away with it. Why then would such a person be moral?³
 
 footnotes:
-³ Plato, The Republic
+³ Plato, The Republic, Book II:359a–360d.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Reasons for the Commands 16
@@ -9022,16 +9022,16 @@ footnotes:
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Reasons%20for%20the%20Commands/r/16](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Reasons%20for%20the%20Commands/r/16)
 
 
-תשובות רבות ניתנו לכך לאורך הדורות, אף לא אחת מהן משביעת רצון לגמרי. הניסיון המפורסם ביותר במחצית השנייה של המאה העשרים הוא העיקרון "מסך הבערות" של ג'ון רוֹלְס.⁹, Cambridge, MA: Harvard University Press, 1971. לו נתבקשתם להתוות קווי יסוד לחברה שאתם עתידים להשתייך אליה, בלי לדעת דבר על זהותכם: לא על המוצא ולא על המגדר, לא על המצב הכלכלי ולא על הכישורים, לא על הדת ולא על המעמד – איזו חברה הייתם מתווים? לדברי רולס, חברה שיש בה חירויות שוות לכול – אותה חברה עצמה שהתורה שואפת ליצור במגבלות האנושיות, הפוליטיות והחברתיות של זמנה.
+תשובות רבות ניתנו לכך לאורך הדורות, אף לא אחת מהן משביעת רצון לגמרי. הניסיון המפורסם ביותר במחצית השנייה של המאה העשרים הוא העיקרון "מסך הבערות" של ג'ון רוֹלְס.⁹ לו נתבקשתם להתוות קווי יסוד לחברה שאתם עתידים להשתייך אליה, בלי לדעת דבר על זהותכם: לא על המוצא ולא על המגדר, לא על המצב הכלכלי ולא על הכישורים, לא על הדת ולא על המעמד – איזו חברה הייתם מתווים? לדברי רולס, חברה שיש בה חירויות שוות לכול – אותה חברה עצמה שהתורה שואפת ליצור במגבלות האנושיות, הפוליטיות והחברתיות של זמנה.
 
 footnotes:
-⁹ John Rawls, A Theory of Justice
+⁹ John Rawls, A Theory of Justice, Cambridge, MA: Harvard University Press, 1971.
 
 
-Many answers have been given in the history of thought, none of them wholly satisfactory. The most famous attempt in the second half of the twentieth century was John Rawls’ principle of “the veil of ignorance.”⁴ (Cambridge, MA: Harvard University Press, 1971). What kind of society would you construct if you did not know in advance who you would be: black or white, rich or poor, upper or lower class, gifted or otherwise? You would, he says, choose a society with equal liberties for all – precisely the kind of society the Torah seeks to create within the constraints of the human, political and social realities of its time.
+Many answers have been given in the history of thought, none of them wholly satisfactory. The most famous attempt in the second half of the twentieth century was John Rawls’ principle of “the veil of ignorance.”⁴ What kind of society would you construct if you did not know in advance who you would be: black or white, rich or poor, upper or lower class, gifted or otherwise? You would, he says, choose a society with equal liberties for all – precisely the kind of society the Torah seeks to create within the constraints of the human, political and social realities of its time.
 
 footnotes:
-⁴ John Rawls, A Theory of Justice
+⁴ John Rawls, A Theory of Justice (Cambridge, MA: Harvard University Press, 1971).
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Reasons for the Commands 17
@@ -9192,16 +9192,16 @@ The first-ever reference to Israel outside the Bible is an obituary: another tri
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Ozymandias/r/8](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Ozymandias/r/8)
 
 
-בכל קורות האנושות אין מתחרים לרעמסס השני במספר המונומנטים שבנה להנצחת גדולתו. שאפתנותו האדריכלית הייתה אדירה, והערצתו העצמית אדירה אף ממנה. הוא פקד להגדיל עוד את המקדש הגדול בלוקסור ולבנות מקדשים חדשים בכל כנפות ממלכתו, מן הלבנון ועד סודאן של ימינו. מיזם גרנדיוזי במיוחד היה מקדש רעמסס־אהוב־אמון באבו־סימבל. בכניסה לקטן משני הבניינים עומדת מכל צד שלישיית פסלים גבוהים עשרה מטרים, המלכה נפרטרי מוקפת בשני פסלי רעמסס. בחזית המקדש הגדול יותר ניצבים ארבעה פסלי ענק של המלך יושב, כל אחד מהם גובהו כ־21 מטרים. לאורך ההיכל פנימה עמודים־עמודים – פסלי רעמסס הנראה כאוזיריס, אל החיים שאחרי המוות. הללו מובילים אל ארבעה פסלי ענק של האלים הראשיים של מצרים: פתח, אמון, רע־הורחתי אל השמש, ורעמסס עצמו. כמאמר אחד ההיסטוריונים, "מעטים השליטים בהיסטוריה האנושית שיצרו ביטוי דרמטי יותר לפולחן האישיות שלהם".¹¹, London: Bloomsbury, 2010, p. 332. ברור שכאשר פרעה עונה בכעס לבקשתו של משה, בשם ה', לשלח את עמו, ואומר "מִי ה' אֲשֶׁר אֶשְׁמַע בְּקֹלוֹ לְשַׁלַּח אֶת יִשְׂרָאֵל? לֹא יָדַעְתִּי אֶת ה' וְגַם אֶת יִשְׂרָאֵל לֹא אֲשַׁלֵּחַ" (שמות ה, ב), הוא מתכוון לומר "כאן אני האלוהים".
+בכל קורות האנושות אין מתחרים לרעמסס השני במספר המונומנטים שבנה להנצחת גדולתו. שאפתנותו האדריכלית הייתה אדירה, והערצתו העצמית אדירה אף ממנה. הוא פקד להגדיל עוד את המקדש הגדול בלוקסור ולבנות מקדשים חדשים בכל כנפות ממלכתו, מן הלבנון ועד סודאן של ימינו. מיזם גרנדיוזי במיוחד היה מקדש רעמסס־אהוב־אמון באבו־סימבל. בכניסה לקטן משני הבניינים עומדת מכל צד שלישיית פסלים גבוהים עשרה מטרים, המלכה נפרטרי מוקפת בשני פסלי רעמסס. בחזית המקדש הגדול יותר ניצבים ארבעה פסלי ענק של המלך יושב, כל אחד מהם גובהו כ־21 מטרים. לאורך ההיכל פנימה עמודים־עמודים – פסלי רעמסס הנראה כאוזיריס, אל החיים שאחרי המוות. הללו מובילים אל ארבעה פסלי ענק של האלים הראשיים של מצרים: פתח, אמון, רע־הורחתי אל השמש, ורעמסס עצמו. כמאמר אחד ההיסטוריונים, "מעטים השליטים בהיסטוריה האנושית שיצרו ביטוי דרמטי יותר לפולחן האישיות שלהם".¹¹ ברור שכאשר פרעה עונה בכעס לבקשתו של משה, בשם ה', לשלח את עמו, ואומר "מִי ה' אֲשֶׁר אֶשְׁמַע בְּקֹלוֹ לְשַׁלַּח אֶת יִשְׂרָאֵל? לֹא יָדַעְתִּי אֶת ה' וְגַם אֶת יִשְׂרָאֵל לֹא אֲשַׁלֵּחַ" (שמות ה, ב), הוא מתכוון לומר "כאן אני האלוהים".
 
 footnotes:
-¹¹ Toby Wilkinson, The Rise and Fall of Ancient Egypt
+¹¹ Toby Wilkinson, The Rise and Fall of Ancient Egypt, London: Bloomsbury, 2010, p. 332.
 
 
-No one in history constructed more monuments to his glory than Rameses II. His architectural ambitions were vast, his self-adulation even more so. He undertook huge building projects at Luxor, where he enlarged the already spacious temple, as well as constructing new temples throughout his realm from Lebanon to Sudan. One of his most grandiose projects was the temple of Rameses-beloved-of-Amun at Abu Simbel. The entrance to the smaller of the two buildings has, on each side, a statue of Queen Nefertari, flanked by two giant statues of Rameses thirty feet high. The facade of the larger temple has four vast statues of the seated king, each seventy feet high (three-and-a-half times as tall as the Lincoln Memorial in Washington). Inside, the pillared hall – each column adorned with a statue of Rameses depicted as Osiris, the Egyptian god of the afterlife – leads to four vast statues of Egypt’s main gods, Ptah, Amun, Ra-Horakhty, the sun god, and Rameses himself. As one scholar writes, “Few autocrats in human history have conceived a more dramatic expression of their personality cult.”¹ (London: Bloomsbury, 2010), 332. It is clear that when Pharaoh responds angrily to Moses’ request in God’s name to let the Israelites go, saying, “Who is the Lord that I should obey His voice to let Israel go? I do not know the Lord,” what he means is, “Here, I am god.”
+No one in history constructed more monuments to his glory than Rameses II. His architectural ambitions were vast, his self-adulation even more so. He undertook huge building projects at Luxor, where he enlarged the already spacious temple, as well as constructing new temples throughout his realm from Lebanon to Sudan. One of his most grandiose projects was the temple of Rameses-beloved-of-Amun at Abu Simbel. The entrance to the smaller of the two buildings has, on each side, a statue of Queen Nefertari, flanked by two giant statues of Rameses thirty feet high. The facade of the larger temple has four vast statues of the seated king, each seventy feet high (three-and-a-half times as tall as the Lincoln Memorial in Washington). Inside, the pillared hall – each column adorned with a statue of Rameses depicted as Osiris, the Egyptian god of the afterlife – leads to four vast statues of Egypt’s main gods, Ptah, Amun, Ra-Horakhty, the sun god, and Rameses himself. As one scholar writes, “Few autocrats in human history have conceived a more dramatic expression of their personality cult.”¹ It is clear that when Pharaoh responds angrily to Moses’ request in God’s name to let the Israelites go, saying, “Who is the Lord that I should obey His voice to let Israel go? I do not know the Lord,” what he means is, “Here, I am god.”
 
 footnotes:
-¹ Toby Wilkinson, The Rise and Fall of Ancient Egypt
+¹ Toby Wilkinson, The Rise and Fall of Ancient Egypt (London: Bloomsbury, 2010), 332.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Ozymandias 9
@@ -9264,16 +9264,16 @@ Infant mortality was high, even in royal circles. We do not have independent evi
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Ozymandias/r/14](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Ozymandias/r/14)
 
 
-על הרקע הזה, תכונות מסוימות של התורה מתגלות באור חדש או מוגבר. הראשונה והבולטת מכול היא **הפסילה החריפה של ההיררכיה הכלכלית המתמדת**, כלומר של חברה שבה, לאין מפלט, ישנם בעלי עושר אגדי ולעומתם עניים עד ייאוש. אפילו מלך ישראל אינו רשאי להרבות לו כסף וזהב (דברים יז, יז). התורה מכוננת מערכת רווחה שלמה שמטרתה למנוע הישנות של הייאוש והאומללות שהתקיימו במצרים: מצוות מתנות העניים (לקט, שכחה ופאה), מעשר עני בשנים השלישית והשישית, שמיטת החובות בשנה השביעית ועוד. "דאגתו הגדולה של משה", כתב הכלכלן הנרי ג'ורג', "הייתה להניח יסוד למדינה סוציאלית, שעוני חמור ומחסור משפיל יהיו בה בגדר בל יימצא".¹², Berlin: J. Harrwitz, 1899. כשהשמנת של העשירים סימאה את עיניהם מראות את העניים, הנביאים קצפו עליהם:
+על הרקע הזה, תכונות מסוימות של התורה מתגלות באור חדש או מוגבר. הראשונה והבולטת מכול היא **הפסילה החריפה של ההיררכיה הכלכלית המתמדת**, כלומר של חברה שבה, לאין מפלט, ישנם בעלי עושר אגדי ולעומתם עניים עד ייאוש. אפילו מלך ישראל אינו רשאי להרבות לו כסף וזהב (דברים יז, יז). התורה מכוננת מערכת רווחה שלמה שמטרתה למנוע הישנות של הייאוש והאומללות שהתקיימו במצרים: מצוות מתנות העניים (לקט, שכחה ופאה), מעשר עני בשנים השלישית והשישית, שמיטת החובות בשנה השביעית ועוד. "דאגתו הגדולה של משה", כתב הכלכלן הנרי ג'ורג', "הייתה להניח יסוד למדינה סוציאלית, שעוני חמור ומחסור משפיל יהיו בה בגדר בל יימצא".¹² כשהשמנת של העשירים סימאה את עיניהם מראות את העניים, הנביאים קצפו עליהם:
 
 footnotes:
-¹² Henry George, Moses: A Lecture
+¹² Henry George, Moses: A Lecture, Berlin: J. Harrwitz, 1899.
 
 
-Against this background certain features of the Torah appear in a new or stronger light. First and most obvious is the sharpest possible *rejection of permanent economic hierarchy*, of a society in which some are fabulously rich while others are desperately poor. Even a king in Israel was not allowed to accumulate “much silver and gold” (Deut. 17:17). The entire welfare structure of the Torah, the corner of the field, other parts of the harvest, the tithe for the poor in the third and sixth years, the release of debts in the seventh and so on were intended to prevent the despair and destitution that existed in Egypt. “The great concern of Moses,” wrote Henry George, “was to lay the foundation of a social state in which deep poverty and degrading want should be unknown.”² (Berlin: J. Harrwitz, 1899). When the wealth of the rich led to indifference to the poor, the prophets were incensed:
+Against this background certain features of the Torah appear in a new or stronger light. First and most obvious is the sharpest possible *rejection of permanent economic hierarchy*, of a society in which some are fabulously rich while others are desperately poor. Even a king in Israel was not allowed to accumulate “much silver and gold” (Deut. 17:17). The entire welfare structure of the Torah, the corner of the field, other parts of the harvest, the tithe for the poor in the third and sixth years, the release of debts in the seventh and so on were intended to prevent the despair and destitution that existed in Egypt. “The great concern of Moses,” wrote Henry George, “was to lay the foundation of a social state in which deep poverty and degrading want should be unknown.”² When the wealth of the rich led to indifference to the poor, the prophets were incensed:
 
 footnotes:
-² Henry George, Moses: A Lecture
+² Henry George, Moses: A Lecture (Berlin: J. Harrwitz, 1899).
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Ozymandias 15
@@ -9310,10 +9310,10 @@ footnotes:
 ¹⁴ קידושין סו ע"א.
 
 
-Second, in reaction against Rameses II specifically and rulers of the ancient world generally, the Tanakh redefines the institution of monarchy. Leaving aside the well-known ambivalence of the Torah about monarchy altogether, two features in particular of the Jewish law of kings were unique for their time and significant for all time. One was that the king had no major religious role whatsoever.³, the septennial public reading of the Torah, but this was not a sacramental function, a form of worship. He was not the High Priest; he was not the performer of key rituals; he was not the intermediary of the nation in relation to the gods; he had no privileged access to their will or favor. The sages famously objected to the later Hasmonean kings because they broke this rule: they said to Alexander Jannaeus (king of Judea, 103–76 BCE), “Let the crown of kingship be sufficient for you; leave to the descendants of Aaron the crown of priesthood” (*Kiddushin* 66a).
+Second, in reaction against Rameses II specifically and rulers of the ancient world generally, the Tanakh redefines the institution of monarchy. Leaving aside the well-known ambivalence of the Torah about monarchy altogether, two features in particular of the Jewish law of kings were unique for their time and significant for all time. One was that the king had no major religious role whatsoever.³ He was not the High Priest; he was not the performer of key rituals; he was not the intermediary of the nation in relation to the gods; he had no privileged access to their will or favor. The sages famously objected to the later Hasmonean kings because they broke this rule: they said to Alexander Jannaeus (king of Judea, 103–76 BCE), “Let the crown of kingship be sufficient for you; leave to the descendants of Aaron the crown of priesthood” (*Kiddushin* 66a).
 
 footnotes:
-³ To be sure, the king officiated at Hak’hel
+³ To be sure, the king officiated at Hak’hel, the septennial public reading of the Torah, but this was not a sacramental function, a form of worship.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Ozymandias 18
@@ -9338,10 +9338,10 @@ footnotes:
 ¹⁵ מיכאל וולצר, בצלו של אלוהים: פוליטיקה במקרא, עברית: יניב פרקש, ירושלים: מכון שלום הרטמן, תשע"ז, עמ' 195.
 
 
-The effect of these two principles was to *secularize* power. The king rules; he is entitled to honor and has many rights, but the power he holds is conditional: first on God, second on God’s law, third on the will of the people. Divine sovereignty and human freedom are the fundamental realities in the politics of covenant. To these, monarchy (except in later messianic interpretations) comes a poor third. Michael Walzer puts it slightly differently: the Hebrew Bible “relativizes” all political regimes.⁴ (New Haven, CT: Yale University Press, 2012), 204. None is sacrosanct; none is written into the scheme of things. Ideally there would be no politics at all, just a vertical relationship between the people and God and a horizontal relationship of mutual responsibility between the people and one another. *The secularization and relativization of power in Judaism are a direct and specific rejection of the politics of the ancient world, never more clearly exemplified than by Rameses II, the ruler who turned himself into a god.*
+The effect of these two principles was to *secularize* power. The king rules; he is entitled to honor and has many rights, but the power he holds is conditional: first on God, second on God’s law, third on the will of the people. Divine sovereignty and human freedom are the fundamental realities in the politics of covenant. To these, monarchy (except in later messianic interpretations) comes a poor third. Michael Walzer puts it slightly differently: the Hebrew Bible “relativizes” all political regimes.⁴ None is sacrosanct; none is written into the scheme of things. Ideally there would be no politics at all, just a vertical relationship between the people and God and a horizontal relationship of mutual responsibility between the people and one another. *The secularization and relativization of power in Judaism are a direct and specific rejection of the politics of the ancient world, never more clearly exemplified than by Rameses II, the ruler who turned himself into a god.*
 
 footnotes:
-⁴ Michael Walzer, In God’s Shadow: Politics in the Hebrew Bible
+⁴ Michael Walzer, In God’s Shadow: Politics in the Hebrew Bible (New Haven, CT: Yale University Press, 2012), 204.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Ozymandias 20
@@ -9393,17 +9393,17 @@ Berdyaev may or may not be right in his characterization of Judaism and Christia
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Ozymandias/r/24](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Ozymandias/r/24)
 
 
-ניטיב להבין את היהדות ככל שנדע יותר על מה שהיא מגיבה לו.¹⁶, Cambridge, MA: Harvard University Press, 1997. ובמשוואה הזו, דמותו של רעמסס השני ממלאת תפקיד ראשי. בסיפורו של משה יש שני עניינים שרק כך אפשר להבינם. האחד הוא אמירתה של התורה, בפסוקיה האחרונים, כי משה נקבר בידי אלוהים עצמו בערבות מואב, אל מול ארץ ישראל, "וְלֹא יָדַע אִישׁ אֶת קְבֻרָתוֹ עַד הַיּוֹם הַזֶּה" (דברים לד, ו). דבר זה מכוון נגד המונומנטים והיכלי הקבורה במצרים העתיקה. התורה אומרת, בעצם: כדי שתיעשה בן אלמוות, איש אינו צריך לדעת את מקום קבורתך, קל וחומר לא לעלות אליו לרגל. "אין עושין נפשות [מצבות] לצדיקים: דבריהם הם הם זכרונם".¹⁷
+ניטיב להבין את היהדות ככל שנדע יותר על מה שהיא מגיבה לו.¹⁶ ובמשוואה הזו, דמותו של רעמסס השני ממלאת תפקיד ראשי. בסיפורו של משה יש שני עניינים שרק כך אפשר להבינם. האחד הוא אמירתה של התורה, בפסוקיה האחרונים, כי משה נקבר בידי אלוהים עצמו בערבות מואב, אל מול ארץ ישראל, "וְלֹא יָדַע אִישׁ אֶת קְבֻרָתוֹ עַד הַיּוֹם הַזֶּה" (דברים לד, ו). דבר זה מכוון נגד המונומנטים והיכלי הקבורה במצרים העתיקה. התורה אומרת, בעצם: כדי שתיעשה בן אלמוות, איש אינו צריך לדעת את מקום קבורתך, קל וחומר לא לעלות אליו לרגל. "אין עושין נפשות [מצבות] לצדיקים: דבריהם הם הם זכרונם".¹⁷
 
 footnotes:
-¹⁶ זוהי כמובן גישתו של הרמב"ם במורה נבוכים. ראו גם Jan Assmann, Moses the Egyptian
+¹⁶ זוהי כמובן גישתו של הרמב"ם במורה נבוכים. ראו גם Jan Assmann, Moses the Egyptian, Cambridge, MA: Harvard University Press, 1997.
 ¹⁷ ירושלמי, שקלים ב, ה.
 
 
-We will understand more of Judaism the more we know about what it was a reaction against,⁵. See also Jan Assmann, *Moses the Egyptian* (Cambridge, MA: Harvard University Press, 1997). and in this equation the figure of Rameses II plays a key role. There are two features in particular of the story of Moses that cannot be understood other than in this light. One is the statement, at the end of Deuteronomy, that Moses was buried by God Himself, in the Plain of Moab, opposite the Holy Land, and that “no one knows his burial place to this day” (Deut. 34:6). This is directed against the monuments and mausoleums of ancient Egypt. It says in effect: no one needs to know, let alone stand in awe, of the place where you are buried for you to be immortal. “We do not make monuments for the dead; their words are their memorial” (Yerushalmi, *Shekalim* 2:5).
+We will understand more of Judaism the more we know about what it was a reaction against,⁵ and in this equation the figure of Rameses II plays a key role. There are two features in particular of the story of Moses that cannot be understood other than in this light. One is the statement, at the end of Deuteronomy, that Moses was buried by God Himself, in the Plain of Moab, opposite the Holy Land, and that “no one knows his burial place to this day” (Deut. 34:6). This is directed against the monuments and mausoleums of ancient Egypt. It says in effect: no one needs to know, let alone stand in awe, of the place where you are buried for you to be immortal. “We do not make monuments for the dead; their words are their memorial” (Yerushalmi, *Shekalim* 2:5).
 
 footnotes:
-⁵ This, of course, is Maimonides’ approach in The Guide for the Perplexed
+⁵ This, of course, is Maimonides’ approach in The Guide for the Perplexed. See also Jan Assmann, Moses the Egyptian (Cambridge, MA: Harvard University Press, 1997).
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Ozymandias 25
@@ -9519,10 +9519,10 @@ footnotes:
 ¹⁸ הרב משה סילבר בפירושו לתורה חשוקי כסף על אתר.
 
 
-How then can there be both? This is the problem and it is not simple. The sages had a tradition that the question, “What is this ­service to you?” (Ex. 12:26), was asked by “the wicked son.” The Haggada attributes this to the phrase “to you” – implying “but not to me.” Other ­commentators¹ to Exodus 12:26. point to the verb used in the verse. Normally a question is *asked*, but here it is *said* (“And if your children should *say* to you…”). When you ask a question, you seek an answer, but when you state a question you merely seek to challenge and undermine.
+How then can there be both? This is the problem and it is not simple. The sages had a tradition that the question, “What is this ­service to you?” (Ex. 12:26), was asked by “the wicked son.” The Haggada attributes this to the phrase “to you” – implying “but not to me.” Other ­commentators¹ point to the verb used in the verse. Normally a question is *asked*, but here it is *said* (“And if your children should *say* to you…”). When you ask a question, you seek an answer, but when you state a question you merely seek to challenge and undermine.
 
 footnotes:
-¹ Rabbi Moshe Silber, Ĥashukei Kesef
+¹ Rabbi Moshe Silber, Ĥashukei Kesef to Exodus 12:26.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Exodus Politics 7
@@ -9594,10 +9594,10 @@ footnotes:
 ²⁰ וולצר, בצלו של אלוהים, עמ' 191.
 
 
-Unlike all other covenants in the ancient world this was not made on behalf of the people by their ruler. Moses is not empowered to speak on behalf of the Israelites. They all have to be asked; they all have to give their consent. This, argues political philosopher Michael Walzer, is part of what makes the political structure of the Torah an “almost democracy.”², 200.
+Unlike all other covenants in the ancient world this was not made on behalf of the people by their ruler. Moses is not empowered to speak on behalf of the Israelites. They all have to be asked; they all have to give their consent. This, argues political philosopher Michael Walzer, is part of what makes the political structure of the Torah an “almost democracy.”²
 
 footnotes:
-² Walzer, In God’s Shadow
+² Walzer, In God’s Shadow, 200.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Exodus Politics 13
@@ -9612,11 +9612,11 @@ footnotes:
 ²² כידוע, הגמרא (שבת פח ע"א) מערערת על חופשיות ההסכמה במתן תורה, ואומרת שה' כפה על בני ישראל "הר כגיגית". אולם היא ממשיכה ואומרת שהברית אושררה מרצון בהזדמנויות מאוחרות יותר.
 
 
-Note also that God insists on asking the people whether they agree to the covenant and its terms, despite the fact that He has rescued them from slavery, and that they have already called themselves, in the Song at the Sea, “the people You acquired” (Ex. 15:16). Implicit in this strong insistence on voluntary agreement is the principle (stated in the American Declaration of Independence³) that *there is no government without the consent of the governed, even when the governor is God Himself*. The presence or absence of assent is what makes the difference between freedom and slavery.⁴ 88a) famously questions whether the consent given at Mount Sinai was truly free. The covenant however was subsequently renewed several times under different circumstances.
+Note also that God insists on asking the people whether they agree to the covenant and its terms, despite the fact that He has rescued them from slavery, and that they have already called themselves, in the Song at the Sea, “the people You acquired” (Ex. 15:16). Implicit in this strong insistence on voluntary agreement is the principle (stated in the American Declaration of Independence³) that *there is no government without the consent of the governed, even when the governor is God Himself*. The presence or absence of assent is what makes the difference between freedom and slavery.⁴
 
 footnotes:
 ³ “To secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed.”
-⁴ The Talmud (Shabbat
+⁴ The Talmud (Shabbat 88a) famously questions whether the consent given at Mount Sinai was truly free. The covenant however was subsequently renewed several times under different circumstances.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Exodus Politics 14
@@ -9624,16 +9624,16 @@ footnotes:
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Exodus%20Politics/r/14](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Exodus%20Politics/r/14)
 
 
-הרכיב השני בתשובתה של התורה לטענה שעבודת ה' אינה חופשית הוא מנהגה של התורה לתת למצוות טעמים – בייחוד בספר דברים, שהוא המסמך העיקרי של הברית בין ה' לישראל. המצוות מוצגות בספר דברים לא כ"צו מלך" שיש לציית לו בשל עצם סמכותיותו, אלא כהוראות שיש להן תכלית. בדרך כלל, הטעם הוא שהמצוות מזכירות לנו שהיינו עבדים במצרים. ה' מבקש לשכנע את מקבלי תורתו באופן שכלי, ובכך הוא "מזמין אותם להבין את התועלת שבמצוותיו, ועל ידי כך מאציל עליהם מכבודו ונותן להם את התחושה שהם שותפים במצוות הללו".²³, p. 14.
+הרכיב השני בתשובתה של התורה לטענה שעבודת ה' אינה חופשית הוא מנהגה של התורה לתת למצוות טעמים – בייחוד בספר דברים, שהוא המסמך העיקרי של הברית בין ה' לישראל. המצוות מוצגות בספר דברים לא כ"צו מלך" שיש לציית לו בשל עצם סמכותיותו, אלא כהוראות שיש להן תכלית. בדרך כלל, הטעם הוא שהמצוות מזכירות לנו שהיינו עבדים במצרים. ה' מבקש לשכנע את מקבלי תורתו באופן שכלי, ובכך הוא "מזמין אותם להבין את התועלת שבמצוותיו, ועל ידי כך מאציל עליהם מכבודו ונותן להם את התחושה שהם שותפים במצוות הללו".²³
 
 footnotes:
-²³ Halivni, Midrash, Mishnah, Gemara
+²³ Halivni, Midrash, Mishnah, Gemara, p. 14.
 
 
-The second is that throughout Deuteronomy, the Torah’s key ­covenantal document, the commandments are not given as “decrees of the king” to be obeyed merely because they have been ordained. ­Reasons are constantly given, usually in terms of the phrase, “remember that you were slaves in the land of Egypt.” By this appeal to reason, God “invites the receiver of the law to join in grasping the beneficent effect of the law, thereby bestowing dignity upon him and giving him a sense that he is a partner in the law.”⁵, 14.
+The second is that throughout Deuteronomy, the Torah’s key ­covenantal document, the commandments are not given as “decrees of the king” to be obeyed merely because they have been ordained. ­Reasons are constantly given, usually in terms of the phrase, “remember that you were slaves in the land of Egypt.” By this appeal to reason, God “invites the receiver of the law to join in grasping the beneficent effect of the law, thereby bestowing dignity upon him and giving him a sense that he is a partner in the law.”⁵
 
 footnotes:
-⁵ Halivni, Midrash, Mishnah, Gemara
+⁵ Halivni, Midrash, Mishnah, Gemara, 14.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Exodus Politics 15
@@ -9738,16 +9738,16 @@ In a manuscript found among his papers after his death, the French political phi
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Exodus%20Politics/r/23](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Exodus%20Politics/r/23)
 
 
-במה טמון כוחה של מערכת חוקים שהצליחה לחולל פלאות כאלה, שיכלה לכיבושים, לגירושים, למהפכות, להגליות, שהצליחה לעמוד בפני החוקים והמנהגים של אימפריית כל האומות, ואשר מבטיחה להם, על ידי הניסיונות הללו, כי תוסיף לקיימם בכל תהפוכות האנושות ולשרוד עד עולם?²⁷, vol. III, London: Routledge and Kegan Paul, 1975, pp. 104–105.
+במה טמון כוחה של מערכת חוקים שהצליחה לחולל פלאות כאלה, שיכלה לכיבושים, לגירושים, למהפכות, להגליות, שהצליחה לעמוד בפני החוקים והמנהגים של אימפריית כל האומות, ואשר מבטיחה להם, על ידי הניסיונות הללו, כי תוסיף לקיימם בכל תהפוכות האנושות ולשרוד עד עולם?²⁷
 
 footnotes:
-²⁷ מצוטט אצל Leon Poliakov, The History of Anti-Semitism
+²⁷ מצוטט אצל Leon Poliakov, The History of Anti-Semitism, vol. III, London: Routledge and Kegan Paul, 1975, pp. 104–105.
 
 
-What must be the strength of legislation capable of working such wonders, capable of braving conquests, dispersions, revolutions, exiles, capable of surviving the customs, laws, empire of all the nations, and which finally promises them, by these trials, that it is going to continue to sustain them all, to conquer the vicissitudes of things human, and to last as long as the world?⁶, vol. III (London: Routledge and Kegan Paul, 1975), 104–5.
+What must be the strength of legislation capable of working such wonders, capable of braving conquests, dispersions, revolutions, exiles, capable of surviving the customs, laws, empire of all the nations, and which finally promises them, by these trials, that it is going to continue to sustain them all, to conquer the vicissitudes of things human, and to last as long as the world?⁶
 
 footnotes:
-⁶ Quoted in Leon Poliakov, The History of Anti-Semitism
+⁶ Quoted in Leon Poliakov, The History of Anti-Semitism, vol. III (London: Routledge and Kegan Paul, 1975), 104–5.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Exodus Politics 24
@@ -9940,10 +9940,10 @@ footnotes:
 ²⁸ ויקרא רבה כט, ב.
 
 
-Jews went into exile again, some to Babylon, others to Egypt, yet others to Rome and other parts of the Mediterranean and beyond. A rabbinic midrash,¹ 29. commenting on Jacob’s dream of a ladder stretching from earth to heaven with angels ascending and descending, interprets it as a reference to the empires that would conquer Jacob’s children. He saw the angels of Babylon, the Medes and Persians, and Greece rise and then come down, but the angel of Rome kept rising, showing no sign of decline, and Jacob was afraid. This was an exile seemingly without end.
+Jews went into exile again, some to Babylon, others to Egypt, yet others to Rome and other parts of the Mediterranean and beyond. A rabbinic midrash,¹ commenting on Jacob’s dream of a ladder stretching from earth to heaven with angels ascending and descending, interprets it as a reference to the empires that would conquer Jacob’s children. He saw the angels of Babylon, the Medes and Persians, and Greece rise and then come down, but the angel of Rome kept rising, showing no sign of decline, and Jacob was afraid. This was an exile seemingly without end.
 
 footnotes:
-¹ Leviticus Raba, Emor
+¹ Leviticus Raba, Emor 29.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, The Future of the Past 17
@@ -9987,16 +9987,16 @@ The centuries passed. Then came the 1860s and the childhood of a young member of
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_The%20Future%20of%20the%20Past/r/20](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_The%20Future%20of%20the%20Past/r/20)
 
 
-ערב אחד, כשהלכתי לישון, נזכרתי פתאום בסיפור יציאת מצרים. הסיפור ההיסטורי הזה, והאגדה על גאולה עתידית בהנהגת המלך המשיח, התבלבלו בתודעתי... לילה אחד חלמתי חלום נפלא: המשיח בא... והמשיח... פנה אליי: "לך ובשר לכל היהודים שאבוא בקרוב ואעשה ניסים גדולים לעמי ולעולם כולו".³⁰, Boston: Borgo Press, 2008, intro. Alex Bein, p. 17.
+ערב אחד, כשהלכתי לישון, נזכרתי פתאום בסיפור יציאת מצרים. הסיפור ההיסטורי הזה, והאגדה על גאולה עתידית בהנהגת המלך המשיח, התבלבלו בתודעתי... לילה אחד חלמתי חלום נפלא: המשיח בא... והמשיח... פנה אליי: "לך ובשר לכל היהודים שאבוא בקרוב ואעשה ניסים גדולים לעמי ולעולם כולו".³⁰
 
 footnotes:
-³⁰ מצוטט במבוא מאת אלכס ביין למהדורה האנגלית של מדינת היהודים מאת הרצל: Theodor Herzl, The Jewish State
+³⁰ מצוטט במבוא מאת אלכס ביין למהדורה האנגלית של מדינת היהודים מאת הרצל: Theodor Herzl, The Jewish State, Boston: Borgo Press, 2008, intro. Alex Bein, p. 17.
 
 
-One night, as I was going to sleep, I suddenly remembered the story of the Exodus from Egypt. The story of the historical exodus and the legend of the future redemption, which will be brought about by King Messiah, became confused in my mind…. One night I had a wonderful dream: King Messiah came…. On one of the clouds we met the figure of Moses…and the Messiah…turned to me: “Go and announce to the Jews that I will soon come and perform great miracles for my people and for the whole world.”² (Borgo Press, 2008), intro. Alex Bein, 17.
+One night, as I was going to sleep, I suddenly remembered the story of the Exodus from Egypt. The story of the historical exodus and the legend of the future redemption, which will be brought about by King Messiah, became confused in my mind…. One night I had a wonderful dream: King Messiah came…. On one of the clouds we met the figure of Moses…and the Messiah…turned to me: “Go and announce to the Jews that I will soon come and perform great miracles for my people and for the whole world.”²
 
 footnotes:
-² Quoted in T. Herzl, The Jewish State
+² Quoted in T. Herzl, The Jewish State (Borgo Press, 2008), intro. Alex Bein, 17.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, The Future of the Past 21
@@ -10029,10 +10029,10 @@ At the end of the Second World War, as in Moses’ day, the Jewish people had ba
 לפני כ־300 שנה הפליגה לעולם החדש אונייה ושמה מייפלאואר, ובה אנגלים שקצו בחברה ובמשטר האנגלי וחיפשו חוף שומם לחלוטין להתנחל בו ולהקים עולם חדש. הם נחתו באמריקה והיו ראשוני המייסדים והבונים של ארץ ואומה זו. היה זה מאורע גדול בתולדות אנגליה ואמריקה, ועל כן כל ילד אמריקני יודע שם זה מבית אביו, בית ספרו ועוד. אבל תאב אני לדעת אם יש אנגלי אחד היודע בדיוק יום ושעת הפלגת אונייה זו, וכמה אמריקנים יודעים זאת; מה יודע ילד אמריקני, ואף מבוגר, כמה אנשים היו באונייה זו, מה היו שמות משפחותיהם, מה לבשו, מה אכלו, מה מסלול הפלגתם ומה אירע להם כל הדרך, ממה ניזונו וכיצד שתו מים, היכן הנקודה שבה עלו על חוף הארץ שייסדו אבותיו אלה ובה הוא גר היום בזכותם? והנה, יותר משלושת אלפים ושלוש מאות שנה קודם הפלגת מייפלאואר יצאו היהודים ממצרים. כל ילד יהודי בעולם – באמריקה, ברוסיה הסובייטית, בתימן ובגרמניה – יודע בדיוק: אבות־אבותיו יצאו ממצרים בעלות השחר של החמישה עשר בניסן. מה לבשו? מותניהם חגורים ומקלם בידם. הם אכלו מצות והגיעו אחרי שבעה ימים לים סוף...
 
 
-Three hundred years ago a ship called the Mayflower set sail to the New World. This was a great event in the history of England. Yet I wonder if there is one Englishman who knows at what time the ship set sail? Do the English know how many people embarked on this voyage? What quality of bread did they eat? Yet more than 3,300 years ago…the Jews left Egypt. Every Jew in the world, even in America or Soviet Russia, knows on exactly what day they left – the fifteenth of the month of Nisan – and everyone knows what kind of bread the Jews ate.³ (Woodstock, VT: Jewish Lights, 2005), 114–15.
+Three hundred years ago a ship called the Mayflower set sail to the New World. This was a great event in the history of England. Yet I wonder if there is one Englishman who knows at what time the ship set sail? Do the English know how many people embarked on this voyage? What quality of bread did they eat? Yet more than 3,300 years ago…the Jews left Egypt. Every Jew in the world, even in America or Soviet Russia, knows on exactly what day they left – the fifteenth of the month of Nisan – and everyone knows what kind of bread the Jews ate.³
 
 footnotes:
-³ Quoted in Lawrence Hoffman, Israel: A Spiritual Travel Guide
+³ Quoted in Lawrence Hoffman, Israel: A Spiritual Travel Guide (Woodstock, VT: Jewish Lights, 2005), 114–15.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, The Future of the Past 24
@@ -10307,10 +10307,10 @@ footnotes:
 ³⁶ זוהר, אמור צז, ב. אפשר למצוא לכל אחת מן השיטות הללו מקבילה במצווה אחרת בספר ויקרא. האישה הנידה סופרת את הימים מן ההיטמאות והלאה, עד עת טהרתה (ויקרא טו, כח): ספירה מכאן-ואילך, כפי שהזוהר מבין את ספירת העומר. ואילו ספירת שבע השמיטות לקראת שנת היובל (שם כה, ח) היא ספירה לקראת, שכמותה תופס הרמב"ם את ספירת העומר.
 
 
-The rationalist and mystical traditions, in the form of Maimonides and the *Zohar*, understood this in their respective ways. For Maimonides (*Guide for the Perplexed*, III:43), it was a counting-to. The Israelites keenly anticipated their encounter with God at Sinai and counted the days as they traveled to the destination. For the *Zohar*, it was a counting-from. The Israelites, defiled by their long stay in Egypt, were engaged in a process of purification.², *Emor* 97a. This difference neatly coincides with two other commands of counting in Jewish law. A *nidda*, a woman who has menstruated, counts the days until she can become purified again – a counting-from (Lev. 15:28). And in biblical times the court counted the seven cycles of seven years to the Jubilee – a counting-to (Lev. 25:8). The former corresponds to the *Zohar*’s reading of the Omer count, the latter to Maimonides’ interpretation.
+The rationalist and mystical traditions, in the form of Maimonides and the *Zohar*, understood this in their respective ways. For Maimonides (*Guide for the Perplexed*, III:43), it was a counting-to. The Israelites keenly anticipated their encounter with God at Sinai and counted the days as they traveled to the destination. For the *Zohar*, it was a counting-from. The Israelites, defiled by their long stay in Egypt, were engaged in a process of purification.²
 
 footnotes:
-² Zohar
+² Zohar, Emor 97a. This difference neatly coincides with two other commands of counting in Jewish law. A nidda, a woman who has menstruated, counts the days until she can become purified again – a counting-from (Lev. 15:28). And in biblical times the court counted the seven cycles of seven years to the Jubilee – a counting-to (Lev. 25:8). The former corresponds to the Zohar’s reading of the Omer count, the latter to Maimonides’ interpretation.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, The Omer; Three Studies 12
@@ -10371,10 +10371,10 @@ footnotes:
 ³⁸ שבת פז ע"ב; רש"י לשמות ט"ז, א.
 
 
-This suggests that the Boethusians and other sectarians may have had a specific historical understanding of the Omer. It was a way of remembering the manna itself – the bread of freedom they ate in the wilderness once the unleavened bread of affliction had been ­consumed. This is not absurd: still today we observe the custom of having two loaves of bread on Shabbat to recall the double portion of manna that fell on Friday in honor of Shabbat. If this is so, then the Boethusians would have had another and yet more powerful argument to deploy in their debate with the Pharisees: *the manna first fell on a Sunday*! On this even the Talmud, the classic text of rabbinic Judaism, agrees.³ 87b; Rashi to Ex. 16:1. That, the Boethusians might have argued, is why the Omer is always offered on Sunday: it recalls the manna that first fell on Sunday.
+This suggests that the Boethusians and other sectarians may have had a specific historical understanding of the Omer. It was a way of remembering the manna itself – the bread of freedom they ate in the wilderness once the unleavened bread of affliction had been ­consumed. This is not absurd: still today we observe the custom of having two loaves of bread on Shabbat to recall the double portion of manna that fell on Friday in honor of Shabbat. If this is so, then the Boethusians would have had another and yet more powerful argument to deploy in their debate with the Pharisees: *the manna first fell on a Sunday*! On this even the Talmud, the classic text of rabbinic Judaism, agrees.³ That, the Boethusians might have argued, is why the Omer is always offered on Sunday: it recalls the manna that first fell on Sunday.
 
 footnotes:
-³ Shabbat
+³ Shabbat 87b; Rashi to Ex. 16:1.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, The Omer; Three Studies 17
@@ -10388,10 +10388,10 @@ footnotes:
 ³⁹ משנה תורה, הלכות תמידין ומוספין ז, יא. ראו גם אבן עזרא לויקרא כג, יא; וכן ספר הכוזרי לרבי יהודה הלוי, מאמר שלישי, מא.
 
 
-The mention of manna, however, brings us to one of the simplest and most compelling arguments against the Boethusians. It is given by Maimonides.⁴ 7:11. See also Ibn Ezra to Lev. 23:11; Judah HaLevi, *Kuzari*, III:41. He refers to the passage in the book of Joshua that we read as the Haftara for the first day of Pesaĥ:
+The mention of manna, however, brings us to one of the simplest and most compelling arguments against the Boethusians. It is given by Maimonides.⁴ He refers to the passage in the book of Joshua that we read as the Haftara for the first day of Pesaĥ:
 
 footnotes:
-⁴ Laws of Daily and Additional Offerings
+⁴ Laws of Daily and Additional Offerings 7:11. See also Ibn Ezra to Lev. 23:11; Judah HaLevi, Kuzari, III:41.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, The Omer; Three Studies 18
@@ -10546,10 +10546,10 @@ footnotes:
 ⁴⁶ שמות א, יג. אומנם, מקובל יותר להבין ביטוי זה כמציין עבודה המשברת את הגוף. וראו ספרא, בהר ו, ו.
 
 
-Work is dignity. Work without cease, however, is slavery. *Parekh*, the term used to characterize the labor the Egyptians imposed on the Israelites, probably means work without rest and without an end in sight.⁷, *Behar* 6:6. That is why Shabbat is central to the project of constructing a world that is not Egypt. Keep Shabbat, said Moses in the second iteration of the Ten Commandments, in Deuteronomy, so that “your male and female slaves may rest as you do. Remember that you were slaves in Egypt…. It is for this reason that the Lord your God has commanded you to observe the Sabbath day” (Deut. 5:13–14). Freedom does not mean not working. It means the ability to stop working. Shabbat is the first taste of freedom. That is why the first day of Pesaĥ is described in the Torah as Shabbat.
+Work is dignity. Work without cease, however, is slavery. *Parekh*, the term used to characterize the labor the Egyptians imposed on the Israelites, probably means work without rest and without an end in sight.⁷ That is why Shabbat is central to the project of constructing a world that is not Egypt. Keep Shabbat, said Moses in the second iteration of the Ten Commandments, in Deuteronomy, so that “your male and female slaves may rest as you do. Remember that you were slaves in Egypt…. It is for this reason that the Lord your God has commanded you to observe the Sabbath day” (Deut. 5:13–14). Freedom does not mean not working. It means the ability to stop working. Shabbat is the first taste of freedom. That is why the first day of Pesaĥ is described in the Torah as Shabbat.
 
 footnotes:
-⁷ Ex. 1:13, 14; normally translated as “with rigor”; Sifra
+⁷ Ex. 1:13, 14; normally translated as “with rigor”; Sifra, Behar 6:6.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, The Omer; Three Studies 30
@@ -11077,10 +11077,10 @@ footnotes:
 ⁵⁸ רמ"א שם, ג.
 
 
-Beginning in the period of the *Geonim*, from the eighth century onward, we find the period of the Omer given a character it had not had before, as a time of mourning. The customs developed not to celebrate a wedding during this period, or have a haircut.⁹, 109; *Tur*, *OĤ* 493. The earliest sources speak of this applying to the whole of the Omer period with the exception of Lag BaOmer, the thirty-third day. Later sources speak of thirty-three days of mourning only, but here customs start to diverge. Sephardim – the Jews of Spain and Portugal, as well as the majority of those in Israel – observe the period from Pesaĥ to Lag BaOmer (*Shulĥan Arukh*, *OĤ* 493:2), while Ashkenazi communities begin the ban on weddings and haircuts after Rosh Ĥodesh Iyar (Rema ad loc. 493:3).
+Beginning in the period of the *Geonim*, from the eighth century onward, we find the period of the Omer given a character it had not had before, as a time of mourning. The customs developed not to celebrate a wedding during this period, or have a haircut.⁹ The earliest sources speak of this applying to the whole of the Omer period with the exception of Lag BaOmer, the thirty-third day. Later sources speak of thirty-three days of mourning only, but here customs start to diverge. Sephardim – the Jews of Spain and Portugal, as well as the majority of those in Israel – observe the period from Pesaĥ to Lag BaOmer (*Shulĥan Arukh*, *OĤ* 493:2), while Ashkenazi communities begin the ban on weddings and haircuts after Rosh Ĥodesh Iyar (Rema ad loc. 493:3).
 
 footnotes:
-⁹ Rabbi Yitzĥak ibn Ghayyat (Spain, 1038–1089), Me’a She’arim
+⁹ Rabbi Yitzĥak ibn Ghayyat (Spain, 1038–1089), Me’a She’arim, 109; Tur, OĤ 493.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, The Omer; Three Studies 75
@@ -11289,10 +11289,10 @@ footnotes:
 ⁶⁶ "גזירות שנת תתנ"ו לר' שלמה ב"ר שמשון", ספר גזירות אשכנז וצרפת, ההדיר אברהם מאיר הברמן, ירושלים: ספרי תרשיש, תש"ו, עמ' כד. מובא אצל חיים הלל בן-ששון, תולדות עם ישראל, כרך שני: תולדות ישראל בימי-הביניים, ירושלים: דביר, תשכ"ט, עמ' 40.
 
 
-Another traumatic tragedy, almost a thousand years later, explains the differences of custom between Ashkenazim and Sephardim as to whether the thirty-three days of mourning are at the beginning or end of the Omer period. In 1095 Pope Urban II proclaimed the First Crusade, to take back Jerusalem and the Holy Land from Muslim to Christian hands. On their way toward the East, the Crusaders interrupted their journey in order to massacre Jewish communities in northern Europe. As Rabbi Solomon ben Samson, a Jewish chronicler of those times, puts it, the Crusaders argued, “Here are the Jews dwelling in our midst…. First let us take vengeance on them and destroy them as a people, so that the name of Israel shall no longer be remembered.”¹⁰, quoted in H.H. Ben Sasson (ed.), *A History of the Jewish People* (Cambridge, MA: Harvard University Press, 1976), 413.
+Another traumatic tragedy, almost a thousand years later, explains the differences of custom between Ashkenazim and Sephardim as to whether the thirty-three days of mourning are at the beginning or end of the Omer period. In 1095 Pope Urban II proclaimed the First Crusade, to take back Jerusalem and the Holy Land from Muslim to Christian hands. On their way toward the East, the Crusaders interrupted their journey in order to massacre Jewish communities in northern Europe. As Rabbi Solomon ben Samson, a Jewish chronicler of those times, puts it, the Crusaders argued, “Here are the Jews dwelling in our midst…. First let us take vengeance on them and destroy them as a people, so that the name of Israel shall no longer be remembered.”¹⁰
 
 footnotes:
-¹⁰ Rabbi Solomon ben Samson, The Massacres of 1096
+¹⁰ Rabbi Solomon ben Samson, The Massacres of 1096, quoted in H.H. Ben Sasson (ed.), A History of the Jewish People (Cambridge, MA: Harvard University Press, 1976), 413.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, The Omer; Three Studies 92
@@ -11448,16 +11448,16 @@ footnotes:
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_The%20Song%20of%20Songs%3B%20Faith%20as%20Love/r/5](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_The%20Song%20of%20Songs%3B%20Faith%20as%20Love/r/5)
 
 
-לצערי נקודה זו טעונה הדגשה יתרה, מפני שאויבי היהדות מדביקים לה זה דורות רבים דימוי של דת המעדיפה את המצווה על פני האהבה, את הדין על פני הסליחה, את הנקם על פני הרחמים. סיימון מאי, בספרו **אהבה: היסטוריה**, הגדיר זאת בצדק "אחת מן האי־הבנות המופלגות ביותר בהיסטוריה המערבית כולה".⁶⁹, New Haven, CT: Yale University Press, 2011, p. 20.
+לצערי נקודה זו טעונה הדגשה יתרה, מפני שאויבי היהדות מדביקים לה זה דורות רבים דימוי של דת המעדיפה את המצווה על פני האהבה, את הדין על פני הסליחה, את הנקם על פני הרחמים. סיימון מאי, בספרו **אהבה: היסטוריה**, הגדיר זאת בצדק "אחת מן האי־הבנות המופלגות ביותר בהיסטוריה המערבית כולה".⁶⁹
 
 footnotes:
-⁶⁹ Simon May, Love: A History
+⁶⁹ Simon May, Love: A History, New Haven, CT: Yale University Press, 2011, p. 20.
 
 
-Sadly, one must emphasize this point because it has long been said by the enemies of Judaism that it is a religion of law not love, justice not forgiveness, retribution not compassion. Simon May in his *Love: A History* rightly calls this “one of the most extraordinary misunderstandings in all of Western history.”² (New Haven, CT: Yale University Press, 2011), 20.
+Sadly, one must emphasize this point because it has long been said by the enemies of Judaism that it is a religion of law not love, justice not forgiveness, retribution not compassion. Simon May in his *Love: A History* rightly calls this “one of the most extraordinary misunderstandings in all of Western history.”²
 
 footnotes:
-² Simon May, Love: A History
+² Simon May, Love: A History (New Haven, CT: Yale University Press, 2011), 20.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, The Song of Songs; Faith as Love 6
@@ -11636,10 +11636,10 @@ footnotes:
 ⁷⁰ הכתב והקבלה לבראשית א, ד.
 
 
-The Torah does not give an explicit answer, but one is implicit. God loves. Love seeks otherness. Love is emotion turned outward. Love seeks to give, to share, to create. Rabbi Yaakov Tzvi Mecklenburg translated the repeated phrase in Genesis 1 not as “God saw *that* it was good” but as “God saw *because* He is good.”³ to Gen. 1:4. Goodness creates goodness. Love creates life. God sought to bestow the gift of being on beings other than Himself. We exist and the universe exists because God loves.
+The Torah does not give an explicit answer, but one is implicit. God loves. Love seeks otherness. Love is emotion turned outward. Love seeks to give, to share, to create. Rabbi Yaakov Tzvi Mecklenburg translated the repeated phrase in Genesis 1 not as “God saw *that* it was good” but as “God saw *because* He is good.”³ Goodness creates goodness. Love creates life. God sought to bestow the gift of being on beings other than Himself. We exist and the universe exists because God loves.
 
 footnotes:
-³ Rabbi Yaakov Tzvi Mecklenburg, HaKetav VeHaKabbala
+³ Rabbi Yaakov Tzvi Mecklenburg, HaKetav VeHaKabbala to Gen. 1:4.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, The Song of Songs; Faith as Love 22
@@ -11901,10 +11901,10 @@ footnotes:
 ⁷² היוצא דופן העיקרי הוא הנזיר, המפריש את עצמו מן היין, ובקרב חז"ל חלוקות הדעות אם לראותו בחיוב. חכמים אף פירשו שביקורתם של אהרן ומרים על משה (במדבר יב, א) נסבה על כך שפרש מקיום יחסי אישות עם רעייתו (ספרי צט).
 
 
-In Judaism there is no renunciation of the physical: no monasteries, convents, celibacy or other asceticisms of the flesh.⁵, 99). In this context, the Song of Songs is a restatement of the case for *eros*. It is not passion that corrupts, but power. The two lovers sing of a love that is faith, not faithlessness. Their songs evoke the innocence of Eden before the sin. They seek to escape from the city to the garden, the hills, the countryside. This is love as it might have been without the serpent, love that is as strong as death, love like purifying fire. The Song of Songs is about the power of love purged of the love of power.
+In Judaism there is no renunciation of the physical: no monasteries, convents, celibacy or other asceticisms of the flesh.⁵ In this context, the Song of Songs is a restatement of the case for *eros*. It is not passion that corrupts, but power. The two lovers sing of a love that is faith, not faithlessness. Their songs evoke the innocence of Eden before the sin. They seek to escape from the city to the garden, the hills, the countryside. This is love as it might have been without the serpent, love that is as strong as death, love like purifying fire. The Song of Songs is about the power of love purged of the love of power.
 
 footnotes:
-⁵ The major exception was the voluntary adoption of Naziriteship, about which some of the sages were critical. The sages even interpreted Miriam and Aaron’s criticism of Moses (Num. 12:1) as condemnation of his refusal to have relations with his wife (Sifri
+⁵ The major exception was the voluntary adoption of Naziriteship, about which some of the sages were critical. The sages even interpreted Miriam and Aaron’s criticism of Moses (Num. 12:1) as condemnation of his refusal to have relations with his wife (Sifri, 99).
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, The Song of Songs; Faith as Love 45
@@ -12168,16 +12168,16 @@ Simon May’s comment is very much to the point:
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_The%20Song%20of%20Songs%3B%20Faith%20as%20Love/r/68](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_The%20Song%20of%20Songs%3B%20Faith%20as%20Love/r/68)
 
 
-תפיסת הצדק פורצת הדרך שביסוד מצוות האהבה בספר ויקרא היא אבן דרך בהיסטוריה של האהבה במערב. לא צדק קר, הקובע סולם מכני של תגמולים קבועים, אלא צדק המכניס את הזולת, כיחיד בעל צרכים ואינטרסים, אל תוך מערכת יחסים של כבוד הדדי.⁷⁴, p. 17.
+תפיסת הצדק פורצת הדרך שביסוד מצוות האהבה בספר ויקרא היא אבן דרך בהיסטוריה של האהבה במערב. לא צדק קר, הקובע סולם מכני של תגמולים קבועים, אלא צדק המכניס את הזולת, כיחיד בעל צרכים ואינטרסים, אל תוך מערכת יחסים של כבוד הדדי.⁷⁴
 
 footnotes:
-⁷⁴ May, Love: A History
+⁷⁴ May, Love: A History, p. 17.
 
 
-What we must note here, for it is fundamental to the history of Western love, is the remarkable and radical justice that underlies the love command of Leviticus. Not a cold justice in which due deserts are mechanically handed out, but a justice that brings the other, as an individual with needs and interests, into a ­relationship of respect.⁶, 17.
+What we must note here, for it is fundamental to the history of Western love, is the remarkable and radical justice that underlies the love command of Leviticus. Not a cold justice in which due deserts are mechanically handed out, but a justice that brings the other, as an individual with needs and interests, into a ­relationship of respect.⁶
 
 footnotes:
-⁶ May, Love: A History
+⁶ May, Love: A History, 17.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, The Song of Songs; Faith as Love 69
@@ -12467,16 +12467,16 @@ They are also opposed to one feature of civic republican societies, namely the b
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Renewing%20the%20Covenant%3B%20On%20the%20Haftara%20of%20the%20Second%20Day/r/14](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_Renewing%20the%20Covenant%3B%20On%20the%20Haftara%20of%20the%20Second%20Day/r/14)
 
 
-אשר לפוליטיקה החוזית, היא חדשה מכדי שנדע לאן תוביל. המונח "חוזה חברתי", או "אמנה חברתית", נקשר עם משנותיהם של הובס, של לוק ושל רוסו, אך כשהללו טבעו את המונח הם לא התכוונו לגלגולו בדמוקרטיות הליברליות המערביות משנות השישים ואילך: חברה שאין לה ערכי מוסר משותפים, הערכים העליונים בה הם אוטונומיה וזכויות, והשיקולים הפוליטיים העיקריים הם שיקולי תועלת יחסית. ברור למדי שהשטחיות הערכית של חברות אלו לא תאפשר להן לשרוד, בפרט לנוכח הקושי שלהן לצקת משמעות בערך היחיד שהפוליטיקה כולה תלויה בו, ערך הנאמנות.⁷⁸, Cambridge: Cambridge University Press, 1982; Paul Kahn, *Putting Liberalism in Its Place*, Princeton, NJ: Princeton University Press, 2005.
+אשר לפוליטיקה החוזית, היא חדשה מכדי שנדע לאן תוביל. המונח "חוזה חברתי", או "אמנה חברתית", נקשר עם משנותיהם של הובס, של לוק ושל רוסו, אך כשהללו טבעו את המונח הם לא התכוונו לגלגולו בדמוקרטיות הליברליות המערביות משנות השישים ואילך: חברה שאין לה ערכי מוסר משותפים, הערכים העליונים בה הם אוטונומיה וזכויות, והשיקולים הפוליטיים העיקריים הם שיקולי תועלת יחסית. ברור למדי שהשטחיות הערכית של חברות אלו לא תאפשר להן לשרוד, בפרט לנוכח הקושי שלהן לצקת משמעות בערך היחיד שהפוליטיקה כולה תלויה בו, ערך הנאמנות.⁷⁸
 
 footnotes:
-⁷⁸ ראו Michael Sandel, Liberalism and the Limits of Justice
+⁷⁸ ראו Michael Sandel, Liberalism and the Limits of Justice, Cambridge: Cambridge University Press, 1982; Paul Kahn, Putting Liberalism in Its Place, Princeton, NJ: Princeton University Press, 2005.
 
 
-As for the politics of contract, it is too new to know what its future will be. The phrase “social contract” is associated with Hobbes, Locke and Rousseau, but they did not mean by it what Western liberal democracies have taken it to be since the 1960s: societies with no shared morality, where the supreme values are autonomy and rights, and the primary political calculations are those of advantage. Almost certainly such societies are too shallow to survive in this form, especially since they fail to make sense of the one value on which all politics depends, namely loyalty.² (Cambridge: Cambridge University Press, 1982); Paul Kahn, *Putting Liberalism in Its Place* (Princeton, NJ: Princeton University Press, 2005).
+As for the politics of contract, it is too new to know what its future will be. The phrase “social contract” is associated with Hobbes, Locke and Rousseau, but they did not mean by it what Western liberal democracies have taken it to be since the 1960s: societies with no shared morality, where the supreme values are autonomy and rights, and the primary political calculations are those of advantage. Almost certainly such societies are too shallow to survive in this form, especially since they fail to make sense of the one value on which all politics depends, namely loyalty.²
 
 footnotes:
-² See Michael Sandel, Liberalism and the Limits of Justice
+² See Michael Sandel, Liberalism and the Limits of Justice (Cambridge: Cambridge University Press, 1982); Paul Kahn, Putting Liberalism in Its Place (Princeton, NJ: Princeton University Press, 2005).
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Renewing the Covenant; On the Haftara of the Second Day 15
@@ -12738,16 +12738,16 @@ Of the two phrases emphasized above, the second phrase, “the water was like a 
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_The%20Division%20of%20the%20Reed%20Sea%3B%20On%20the%20Torah%20Reading%20for%20the%20Seventh%20Day/r/18](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Pesah%3B%20Finding%20Freedom,_The%20Division%20of%20the%20Reed%20Sea%3B%20On%20the%20Torah%20Reading%20for%20the%20Seventh%20Day/r/18)
 
 
-אלא שהתיאור המודגש הראשון, "וַיּוֹלֶךְ ה' אֶת הַיָּם בְּרוּחַ קָדִים עַזָּה", מציע הבנה אחרת. לא נדרשה השעיה של חוקי הטבע. רוח מזרחית עזה נשבה, בזמן הנכון ובמקום הנכון, ויצרה שפל בים. המדע העכשווי מראה שהדבר אפשרי. אם להזכיר מחקר אחד מרבים, בספטמבר 2010 הראו חוקרים מהמרכז האמריקני הלאומי לחקר האטמוספרה ומאוניברסיטת קולורדו, בהדמיית מחשב, כיצד רוח מזרחית במהירות 101 קמ"ש הנושבת במשך לילה שלם יכולה להסיג מים בנקודה מסוימת בדלתת הנילוס שנהר עתיק התמזג בה עם לגונת חוף. המים התפצלו בעיקול הנהר לשני העברים, אל הנהר מזה והלגונה מזה, וביניהם נחשף מעין גשר יבשתי: מישור בוץ המאפשר מעבר של הולכי רגל. ראש צוות החוקרים אמר עם פרסום הממצאים: "ההדמיות הולמות במידה רבה של קרבה את התיאור בספר שמות".⁸², London Continuum, 2003. זהו אחד מכמה הסברים שונים שמדענים הציעו להיתכנות טבעית של קריעת ים.
+אלא שהתיאור המודגש הראשון, "וַיּוֹלֶךְ ה' אֶת הַיָּם בְּרוּחַ קָדִים עַזָּה", מציע הבנה אחרת. לא נדרשה השעיה של חוקי הטבע. רוח מזרחית עזה נשבה, בזמן הנכון ובמקום הנכון, ויצרה שפל בים. המדע העכשווי מראה שהדבר אפשרי. אם להזכיר מחקר אחד מרבים, בספטמבר 2010 הראו חוקרים מהמרכז האמריקני הלאומי לחקר האטמוספרה ומאוניברסיטת קולורדו, בהדמיית מחשב, כיצד רוח מזרחית במהירות 101 קמ"ש הנושבת במשך לילה שלם יכולה להסיג מים בנקודה מסוימת בדלתת הנילוס שנהר עתיק התמזג בה עם לגונת חוף. המים התפצלו בעיקול הנהר לשני העברים, אל הנהר מזה והלגונה מזה, וביניהם נחשף מעין גשר יבשתי: מישור בוץ המאפשר מעבר של הולכי רגל. ראש צוות החוקרים אמר עם פרסום הממצאים: "ההדמיות הולמות במידה רבה של קרבה את התיאור בספר שמות".⁸² זהו אחד מכמה הסברים שונים שמדענים הציעו להיתכנות טבעית של קריעת ים.
 
 footnotes:
-⁸² אפשר למצוא את דוח החוקרים במרשתת: Atmos News, “Parting the waters: Computer modeling applies physics to red sea escape route,” 21.9.2010. לתיאור נוסף מאת פרופסור למדעי החומר באוניברסיטת קיימברידג' ראו: Colin Humphreys, The Miracles of Exodus
+⁸² אפשר למצוא את דוח החוקרים במרשתת: Atmos News, “Parting the waters: Computer modeling applies physics to red sea escape route,” 21.9.2010. לתיאור נוסף מאת פרופסור למדעי החומר באוניברסיטת קיימברידג' ראו: Colin Humphreys, The Miracles of Exodus, London Continuum, 2003.
 
 
-But the first phrase, *moved the sea with a strong easterly wind,* suggests a different reading. No suspension of the laws of nature is needed for a strong east wind, in the right place at the right time, to uncover dry land where, at other times, there was sea. To mention just one of many recent scientific accounts, in September 2010, researchers at the US National Center for Atmospheric Research and the University of Colorado showed by computer simulation how a sixty-three-miles-per-hour east wind, blowing overnight, would have pushed back water at a point in the Nile Delta where an ancient river merged with a coastal lagoon. The water would have been driven back into the two waterways and a land bridge opened at the bend, allowing people to walk across the exposed mud flats. As soon as the wind died down, the waters would have rushed back. The leader of the project said when the report was published: “The simulations match fairly closely with the account in Exodus.”¹ (London: Continuum, 2003). This is one of several explanations offered by scientists to show how the division of the sea might have happened naturally.
+But the first phrase, *moved the sea with a strong easterly wind,* suggests a different reading. No suspension of the laws of nature is needed for a strong east wind, in the right place at the right time, to uncover dry land where, at other times, there was sea. To mention just one of many recent scientific accounts, in September 2010, researchers at the US National Center for Atmospheric Research and the University of Colorado showed by computer simulation how a sixty-three-miles-per-hour east wind, blowing overnight, would have pushed back water at a point in the Nile Delta where an ancient river merged with a coastal lagoon. The water would have been driven back into the two waterways and a land bridge opened at the bend, allowing people to walk across the exposed mud flats. As soon as the wind died down, the waters would have rushed back. The leader of the project said when the report was published: “The simulations match fairly closely with the account in Exodus.”¹ This is one of several explanations offered by scientists to show how the division of the sea might have happened naturally.
 
 footnotes:
-¹ A report can be found at https://www2.ucar.edu/atmosnews/news/2663/parting-waters-computer-modeling-applies-physics-red-sea-escape-route. For another account by a professor of materials science at Cambridge University, see Colin Humphreys, The Miracles of Exodus
+¹ A report can be found at https://www2.ucar.edu/atmosnews/news/2663/ parting-waters-computer-modeling-applies-physics-red-sea-escape-route. For another account by a professor of materials science at Cambridge University, see Colin Humphreys, The Miracles of Exodus (London: Continuum, 2003).
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, The Division of the Reed Sea; On the Torah Reading for the Seventh Day 19
@@ -12761,10 +12761,10 @@ footnotes:
 ⁸³ חז"ל הציעו אפשרות שלישית, אפשרות ביניים. על הפסוק בפרשת קריעת ים סוף "וַיָּשָׁב הַיָּם לִפְנוֹת בֹּקֶר לְאֵיתָנוֹ" (שמות יד, כז) דורש רבי יוחנן: "לאיתנו – לתְנָאוֹ שהתנה עמו". ועל כך מוסיף רבי ירמיה בן אלעזר: "לא עם הים בלבד התנה הקדוש ברוך הוא אלא עם כל מה שנברא בששת ימי בראשית" (בראשית רבה ה, ה). כלומר, קריעת ים סוף הייתה חלק מתוכנית הבריאה. בזאת מיישרים הדרשנים את ההדורים בין העל-טבעי לטבעי: תיתכן חריגה מחוקי הטבע הרגילים, אבל גם היא כלולה בחוקי הטבע שנקבעו מלכתחילה.
 
 
-This does not mean that it was not a miracle. Rather, it suggests a different way of understanding the nature of a miracle: not an event that suspends the laws of nature but rather one that, by happening when, how and to whom it did, constituted a deliverance that was a signal of transcendence, written unmistakably in God’s handwriting, a divine intervention but not a scientific impossibility.², “the sea returned *to its original strength*,” the sages said, this means *letano*, “to its condition,” suggesting that “the Holy One, blessed be He, made a condition with the elements of the universe during the six days of creation.” One of these was that the sea should split before the Israelites (Genesis Raba 5:5). On this reading the division of the sea was programmed into the script of nature from the beginning of time. Thus did the sages seek to reconcile the supernatural with the natural: miracles happen but the universe retains its law-like character.
+This does not mean that it was not a miracle. Rather, it suggests a different way of understanding the nature of a miracle: not an event that suspends the laws of nature but rather one that, by happening when, how and to whom it did, constituted a deliverance that was a signal of transcendence, written unmistakably in God’s handwriting, a divine intervention but not a scientific impossibility.²
 
 footnotes:
-² The sages offered a third, mediating possibility. By a play on the word le’eitano
+² The sages offered a third, mediating possibility. By a play on the word le’eitano, “the sea returned to its original strength,” the sages said, this means letano, “to its condition,” suggesting that “the Holy One, blessed be He, made a condition with the elements of the universe during the six days of creation.” One of these was that the sea should split before the Israelites (Genesis Raba 5:5). On this reading the division of the sea was programmed into the script of nature from the beginning of time. Thus did the sages seek to reconcile the supernatural with the natural: miracles happen but the universe retains its law-like character.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, The Division of the Reed Sea; On the Torah Reading for the Seventh Day 20
@@ -12979,10 +12979,10 @@ footnotes:
 ⁹⁴ ראו ז'יראר, האלימות והקדושה.
 
 
-The law in Deuteronomy refers to an Israelite releasing a slave. But there is no reason to doubt that the same logic applies to God’s insistence that the Israelites receive gifts from the Egyptians. The Torah is calibrated to human nature. It was, as the sages say, “not given to angels” (*Berakhot* 25b). Humiliation, resentment and the desire for revenge have destroyed civilizations in the past.¹ (Baltimore: Johns Hopkins University Press, 1977). They are no basis for a nation about to create a free society under the sovereignty of God. The Israelites were to leave Egypt without a legacy of hate.
+The law in Deuteronomy refers to an Israelite releasing a slave. But there is no reason to doubt that the same logic applies to God’s insistence that the Israelites receive gifts from the Egyptians. The Torah is calibrated to human nature. It was, as the sages say, “not given to angels” (*Berakhot* 25b). Humiliation, resentment and the desire for revenge have destroyed civilizations in the past.¹ They are no basis for a nation about to create a free society under the sovereignty of God. The Israelites were to leave Egypt without a legacy of hate.
 
 footnotes:
-¹ See Rene Girard, Violence and the Sacred
+¹ See Rene Girard, Violence and the Sacred (Baltimore: Johns Hopkins University Press, 1977).
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Empathizing with Your Enemies; On Some Laws and Customs of Pesah 14
@@ -13128,10 +13128,10 @@ footnotes:
 ⁹⁵ משנה, גיטין ה, ט.
 
 
-If Rabbi Yaakov Emden is right, then there is a statement to this effect at the very beginning of the Seder. The first words we say at the opening of *Maggid* are: “This is the bread of oppression our fathers ate in the land of Egypt. Let all who are hungry come in and eat; let all who are in need come and join us for the Pesaĥ.” The difference between the first invocation and the second, says Rabbi Emden, is that the first, “Let all who are hungry come in and eat,” is addressed to non-Jews, on the basis of the principle that “We must support non-Jews as well as Jews because of the ways of peace” (*Gittin* 61a).².
+If Rabbi Yaakov Emden is right, then there is a statement to this effect at the very beginning of the Seder. The first words we say at the opening of *Maggid* are: “This is the bread of oppression our fathers ate in the land of Egypt. Let all who are hungry come in and eat; let all who are in need come and join us for the Pesaĥ.” The difference between the first invocation and the second, says Rabbi Emden, is that the first, “Let all who are hungry come in and eat,” is addressed to non-Jews, on the basis of the principle that “We must support non-Jews as well as Jews because of the ways of peace” (*Gittin* 61a).²
 
 footnotes:
-² Rabbi Yaakov Emden, Siddur Amudei VeSha’arei Shamayim
+² Rabbi Yaakov Emden, Siddur Amudei VeSha’arei Shamayim.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Pesah; Finding Freedom, Empathizing with Your Enemies; On Some Laws and Customs of Pesah 27
@@ -14215,10 +14215,10 @@ footnotes:
 ²⁰ שבת י ע"א.
 
 
-Quite how deeply the passion for education went can be seen in the following law. The Torah rules that someone found guilty of manslaughter was to be exiled to one of the Cities of Refuge. The rabbis ruled that *if a student is exiled, his teacher must go with him* – not because he shares in the blame, but because the Bible says that the exiled person shall live, “and *life without a teacher is not life*.”² 7:1 following *Makkot* 10a. When the fourth-century teacher Rava found one of his students late for class because he was praying slowly he said, “You are forsaking eternal life for the sake of life in the here-and-now” (*Shabbat* 10a). Study was a religious experience higher than prayer, because in prayer we speak to God, but in study we learn to hear God speaking to us.
+Quite how deeply the passion for education went can be seen in the following law. The Torah rules that someone found guilty of manslaughter was to be exiled to one of the Cities of Refuge. The rabbis ruled that *if a student is exiled, his teacher must go with him* – not because he shares in the blame, but because the Bible says that the exiled person shall live, “and *life without a teacher is not life*.”² When the fourth-century teacher Rava found one of his students late for class because he was praying slowly he said, “You are forsaking eternal life for the sake of life in the here-and-now” (*Shabbat* 10a). Study was a religious experience higher than prayer, because in prayer we speak to God, but in study we learn to hear God speaking to us.
 
 footnotes:
-² Maimonides, Laws of the Murderer
+² Maimonides, Laws of the Murderer 7:1 following Makkot 10a.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Shavuot; The Greatest Gift, The Enigma of Shavuot 92
@@ -14329,16 +14329,16 @@ Few have put more eloquently than Jacob Neusner what Jews remembered and Shavuot
 [https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Shavuot%3B%20The%20Greatest%20Gift,_The%20Enigma%20of%20Shavuot/r/101](https://torahapp.org/share/book/Ceremony%20and%20Celebration%3B%20Introduction%20to%20the%20Holidays/s/Shavuot%3B%20The%20Greatest%20Gift,_The%20Enigma%20of%20Shavuot/r/101)
 
 
-הציוויליזציה כולה תלויה על קורי העכביש הדקיקים של הזיכרון המעבירים אותה מדור לדור. אם רק מחזור אחד של אימהות ואבות לא ינחיל לילדיו את מה שלמד מהוריו, תנותק השלשלת הגדולה של הלימוד והחוכמה. אם שומרי הידע האנושי ימעדו רק פעם אחת, נפילתם תמוטט את כל היכל הידע וההבנה.²³, Lafayette, LA: Huntington House, 1993, p. 35.
+הציוויליזציה כולה תלויה על קורי העכביש הדקיקים של הזיכרון המעבירים אותה מדור לדור. אם רק מחזור אחד של אימהות ואבות לא ינחיל לילדיו את מה שלמד מהוריו, תנותק השלשלת הגדולה של הלימוד והחוכמה. אם שומרי הידע האנושי ימעדו רק פעם אחת, נפילתם תמוטט את כל היכל הידע וההבנה.²³
 
 footnotes:
-²³ Jacob Neusner, Conservative, American and Jewish
+²³ Jacob Neusner, Conservative, American and Jewish, Lafayette, LA: Huntington House, 1993, p. 35.
 
 
-Civilization hangs suspended, from generation to generation, by the gossamer strand of memory. If only one cohort of mothers and fathers fails to convey to its children what it has learned from its parents, then the great chain of learning and ­wisdom snaps. If the guardians of human knowledge stumble only one time, in their fall collapses the whole edifice of knowledge and understanding.³ (Lafayette, La.: Huntington House, 1993), 35.
+Civilization hangs suspended, from generation to generation, by the gossamer strand of memory. If only one cohort of mothers and fathers fails to convey to its children what it has learned from its parents, then the great chain of learning and ­wisdom snaps. If the guardians of human knowledge stumble only one time, in their fall collapses the whole edifice of knowledge and understanding.³
 
 footnotes:
-³ Jacob Neusner, Conservative, American and Jewish
+³ Jacob Neusner, Conservative, American and Jewish (Lafayette, La.: Huntington House, 1993), 35.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Shavuot; The Greatest Gift, The Enigma of Shavuot 102
@@ -14543,17 +14543,17 @@ What proof do we have that this really happened, that what the Israelites heard 
 
 
 מראה מפליא ויוצא דופן הוא: עם גולה, שזה כמעט אלפיים שנה אין לו מקום ואין לו ארץ, עם שהתערב בנוכרים וספק אם עוד נותר בו צאצא אחד לגזעו הקדמוני, עם משועבד, נרדף, נלעג בפי כל האומות, הצליח בכל זאת לשמר את תכונותיו, את חוקיו, את מנהגיו, את אהבתו הפטריוטית לישות המדינית העתיקה שלו שלכאורה אבד לו כל קשר איתה. היהודים העמידו לנו מחזה מרהיב. חוקי נוָמה, ליקורגוס וסולון גוועו מזמן – ואילו חוקיו של משה, העתיקים מהם בהרבה, עודם חיים. אתונה, ספרטה ורומא נפחו נפשן עריריות, ולא נותרו להן צאצאים על פני האדמה; ואילו ציון החרבה לא איבדה את ילדיה.
-הם מתערבבים בכל האומות אך לעולם אינם נטמעים בהן; כבר אין להם מנהיגים, ועדיין הם אומה; כבר אין להם מולדת, אך הם תמיד אזרחיה... כל אדם באשר הוא מוכרח להודות כי זהו פלא יחיד במינו, שהגורמים לו, אלוהיים או אנושיים, ראויים לחקירתם של חכמים ולהערצתם, שבע־שבעתיים מחוכמתן המדינית והחברתית הנערצה של יוון ורומא.²⁶, no. 7843 (Neuchâtel.
+הם מתערבבים בכל האומות אך לעולם אינם נטמעים בהן; כבר אין להם מנהיגים, ועדיין הם אומה; כבר אין להם מולדת, אך הם תמיד אזרחיה... כל אדם באשר הוא מוכרח להודות כי זהו פלא יחיד במינו, שהגורמים לו, אלוהיים או אנושיים, ראויים לחקירתם של חכמים ולהערצתם, שבע־שבעתיים מחוכמתן המדינית והחברתית הנערצה של יוון ורומא.²⁶
 
 footnotes:
-²⁶ (Rousseau, Cahiers de brouillons, notes et extraits
+²⁶ (Rousseau, Cahiers de brouillons, notes et extraits, no. 7843 (Neuchâtel.
 
 
 But an astonishing and truly unique spectacle is to see an expatriated people, who have had neither place nor land for nearly two thousand years, a people mingled with foreigners, no longer perhaps having a single descendant of the early races, a scattered people, dispersed over the world, enslaved, persecuted, scorned by all nations, nonetheless preserving its characteristics, its laws, its customs, its patriotic love of the early social union, when all ties with it seem broken. The Jews provide us with an astonishing spectacle: the laws of Numa, Lycurgus, Solon are dead; the very much older laws of Moses are still alive. Athens, Sparta, Rome have perished and no longer have children left on earth; Zion, destroyed, has not lost its children.
-They mingle with all the nations and never merge with them; they no longer have leaders, and are still a nation; they no longer have a homeland, and are always citizens of it…. Any man whosoever he is, must acknowledge this as a unique marvel, the causes of which, divine or human, certainly deserve the study and admiration of the sages, in preference to all that Greece and Rome offer of what is admirable in the way of political institutions and human settlements.¹, no. 7843 (Neuchâtel).
+They mingle with all the nations and never merge with them; they no longer have leaders, and are still a nation; they no longer have a homeland, and are always citizens of it…. Any man whosoever he is, must acknowledge this as a unique marvel, the causes of which, divine or human, certainly deserve the study and admiration of the sages, in preference to all that Greece and Rome offer of what is admirable in the way of political institutions and human settlements.¹
 
 footnotes:
-¹ Rousseau, Cahiers de brouillons, notes et extraits
+¹ Rousseau, Cahiers de brouillons, notes et extraits, no. 7843 (Neuchâtel).
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Shavuot; The Greatest Gift, What Happened at Sinai? 18
@@ -16305,10 +16305,10 @@ footnotes:
 ⁴² איגרות הרמב"ם, ההדיר ותרגם יצחק שילת, מעלה אדומים: מעליות, תשמ"ח, כרך א, עמ' 231–235.
 
 
-The phrase, “Some will say, ‘I belong to the Lord,’” says Maimonides, refers to converts, while “others will call themselves by the name of Jacob” refers to born Jews.¹, ed. Yitzĥak Sheilat [Hebrew and Arabic], vol. 1 (Maale Adumim: Maaliyot, 1988), 231–35. “Do not let your ancestry be a small thing in your eyes,” he concludes, “for we are descendants of Abraham, Isaac and Jacob while you derive from Him by whose word the world was created.”
+The phrase, “Some will say, ‘I belong to the Lord,’” says Maimonides, refers to converts, while “others will call themselves by the name of Jacob” refers to born Jews.¹ “Do not let your ancestry be a small thing in your eyes,” he concludes, “for we are descendants of Abraham, Isaac and Jacob while you derive from Him by whose word the world was created.”
 
 footnotes:
-¹ Letters of Maimonides
+¹ Letters of Maimonides, ed. Yitzĥak Sheilat [Hebrew and Arabic], vol. 1 (Maale Adumim: Maaliyot, 1988), 231–35.
 
 
 ###### Ceremony and Celebration; Introduction to the Holidays, Shavuot; The Greatest Gift, Ruth; The Book of Loyalty and Love 103

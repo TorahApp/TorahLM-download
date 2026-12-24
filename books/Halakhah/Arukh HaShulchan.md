@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Arukh HaShulchan, Yoreh De'ah -- Wikisource (Segments: 25265, License: CC-BY-SA)
 
-Version (En): Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975 (Segments: 276)
+Version (En): Sefaria Community Translation; Hupah veKiddushin, trans. by Norman T. Roman. HUC, 1975; Wikisource; YU Torah miTzion Beit Midrash (Segments: 273)
 
 
 ## Introduction
@@ -138874,12 +138874,12 @@ footnotes:
 הרמב"ם ז"ל בפ"י כתב דארוסה אסורה עד שיביא אותה לתוך ביתו ויתיחד עמה ויפרישנה לו, ויחוד זה הוא הנקרא "כניסה לחופה" והוא הנקרא נשואין בכל מקום, והבא על ארוסתו לשם נשואין אחר שקידשה משיערה בה קנאה ונעשית נשואה והרי היא אשתו לכל דבר. כיון שנכנסה הארוסה לחופה ה"ז מותרת לבא עליה בכל עת שירצה והרי היא אשתו גמורה לכל דבר, משתכנס לחופה נקראת נשואה אע"פ שלא נבעלה והוא שתהיה ראויה לבעילה, אבל אם היתה נדה אע"פ שנכנסה לחופה ונתייחד עמה לא גמרו הנשואים והרי היא כארוסה עדיין, עכ"ל.
 
 
-The Rambam³⁰ is a compendium known as the *Mishne Torah*., may his memory be for a blessing, wrote in Chapter 10
+The Rambam³⁰, may his memory be for a blessing, wrote in Chapter 10
 One’s betrothed is prohibited (to him) until he brings her into his hosue and (there) has “yiḥud” with her, thereby formally setting her apart for him. This “yiḥud” is called taking her into the “ḥupah” and is universally recognized as (legal) marriage. (In the case of) one who has intercourse with his betrothed for the sake of marriage after he has betrothed her - she is considered married from the moment of initial sexual (genital) contact; she is then his wife in all matters.
 From the moment when the betrothed enters into the “ḥupah”, it is permissable (for him) to have intercourse with her whenever he wishes: for behold, she is his wife completely, in every respect. And after she has entered the “ḥupah”, she is called “married” (i.e. their marriage is recognized [acknowledged] from the moment when she enters the “ḥupah”), even though he may not have had intercourse with her; provided, that is, that she is fit (permissable) for having intercourse (she is not menstruating at the time). But, if she was menstruating (at the time), even though she entered into the “ḥupah” and he may have been alone with her (“yiḥud”), the marriage is not completed, and, hence, she is still (to be considered) as betrothed.
 
 footnotes:
-³⁰ Moses ben Maimon (1135-1204), Egypt. Considered to be the greatest scholar of post-Talmudic times. His magnum opus
+³⁰ Moses ben Maimon (1135-1204), Egypt. Considered to be the greatest scholar of post-Talmudic times. His magnum opus is a compendium known as the Mishne Torah.
 
 
 ###### Arukh HaShulchan, Even HaEzer 55:4
@@ -138910,11 +138910,11 @@ This is what he (the Rambam) wrote: “If he has intercourse with her for the sa
 [illegible] (see above) is merely to take her to his house, for if such were the case, there would be no need for intercourse - “yiḥud” alone would suffice. Rather, he certainly holds, that since the sages decided that with “yiḥud” subsequent to the preparations (see above) she is considered married, and the “yiḥud” is only a preparation for (an act of) intercourse, how much the less is any preparation required for the intercourse proper.
 It is possible that there is no need for witnesses to the “yiḥud” (leading) to this intercourse, for this intercourse is not similar to intercourse for the sake of betrothal which requires witnesses; for it (intercourse) is the first stage in his acquisition (of her).
 Intercourse (for the sake of) marriage can be compared to intercourse (with) a “ybamah”³¹.
-And also (the case of) such an intercourse (i.e. for marriage) is more lenient than intercourse for (the sake of) betrothal, for in that (latter) case, complete intercourse is required, according to the opinions of the Rif³² is the earliest medieval major compendium. and the Rambam, as it is written in Chapter 33 paragraph 4. However, (in the case of) intercourse for (the sake of) marriage, the Rambam has written that (mere) sexual-genital contact suffices (his source is yebamot 55b. As the Rif wrote there, and see the Rin to Chapter 1, they are questionning the version in the Gemara.) Intercourse for (the sake of) marriage of “ḥupah”, since it is revealed for all (too see their entering the chamber together), behold, they are like witnesses, as it is written in Chapter 149, and see what is written in Chapter 26, paragraph 5.
+And also (the case of) such an intercourse (i.e. for marriage) is more lenient than intercourse for (the sake of) betrothal, for in that (latter) case, complete intercourse is required, according to the opinions of the Rif³² and the Rambam, as it is written in Chapter 33 paragraph 4. However, (in the case of) intercourse for (the sake of) marriage, the Rambam has written that (mere) sexual-genital contact suffices (his source is yebamot 55b. As the Rif wrote there, and see the Rin to Chapter 1, they are questionning the version in the Gemara.) Intercourse for (the sake of) marriage of “ḥupah”, since it is revealed for all (too see their entering the chamber together), behold, they are like witnesses, as it is written in Chapter 149, and see what is written in Chapter 26, paragraph 5.
 
 footnotes:
 ³¹ A childless widow who has a brother-in-law. The brother-in-law may marry her with intercourse alone, without a preceding ceremony. (Later, the rabbis instituted a ceremony in this case, also.).
-³² Isaac of Fez (1013 - 1103), North Africa. His Malakhot
+³² Isaac of Fez (1013 - 1103), North Africa. His Malakhot is the earliest medieval major compendium.
 
 
 ###### Arukh HaShulchan, Even HaEzer 55:6
@@ -138972,10 +138972,10 @@ footnotes:
 ורבינו הרמ"א כתב די"א שהחופה הוא שפורסים סודר על ראשם בשעת הברכה, עכ"ל. ודחו דיעה זו [ע' חמ"ח סק"ז], אמנם כוונת דיעה זו הוא כעין מנהגינו שמעמידין כלונסאות ויריעה פרוסה עליהם ונקראת בלשון בני אדם "חופה" ומעמידין במקום מיוחד כמו בחצר ביהכ"נ וכדומה לזה ומכניסין תחתיה החתן והכלה והשושבינים ושם אומרים הברכות.
 
 
-Our rabbi, the Remah³⁵., wrote; “There are those who say that the ‘ḥupah’ is when they spread a cloth over their heads at the time of the benediction.” This view has been rejected (cf. *Ḥelkat Meḥokek*, Chapter 107), but the intention (purpose) of this opinion is that, similarly to our custom, they place beams with a curtain spread over them, and in ordinary language this is called a “ḥupah”. It is positioned in a special place, e.g. in the synagogue courtyard (see below and Chapter 3) or a similar place, (whereupon) the groom and the bride are led under it with their “friends” (grooms’ men, attendants), and there they recite the benedictions.
+Our rabbi, the Remah³⁵, wrote; “There are those who say that the ‘ḥupah’ is when they spread a cloth over their heads at the time of the benediction.” This view has been rejected (cf. *Ḥelkat Meḥokek*, Chapter 107), but the intention (purpose) of this opinion is that, similarly to our custom, they place beams with a curtain spread over them, and in ordinary language this is called a “ḥupah”. It is positioned in a special place, e.g. in the synagogue courtyard (see below and Chapter 3) or a similar place, (whereupon) the groom and the bride are led under it with their “friends” (grooms’ men, attendants), and there they recite the benedictions.
 
 footnotes:
-³⁵ Moses ben Israel Isserles (1530 - 1572), Poland. Ashkenazi commentator to the Sefardi-oriented Shulḥan Arukh
+³⁵ Moses ben Israel Isserles (1530 - 1572), Poland. Ashkenazi commentator to the Sefardi-oriented Shulḥan Arukh.
 
 
 ###### Arukh HaShulchan, Even HaEzer 55:10
@@ -139005,11 +139005,11 @@ footnotes:
 
 He (the Rmah) also wrote:
 The custom is widespread now: to call the “ḥupah” that place where a spread curtain is brought in (placed) on (four) poles, under which the bride and groom are led in public and he betrothes her there, and the benedictions of betrothal and marriage are pronounced; after which they are led to their house and they eat together in a private place. This is the customary “ḥupah” nowadays.
-According to this (then), the basic completion of the “ḥupah” is their eating together in a private place, for this is (like) “yiḥud”. Therefore, others should be prevented from going there (to the private place with them) *(Bayit* *Ḥadash*³⁷.). Not even one person should enter there, for if such were the case (if someone else was with them), the “yiḥud” would not be fitting for (an act of) intercourse. Hence, (care must be taken to) prevent anyone from entering there, so it can be a complete “yiḥud” (*Bet Shmuel*³⁸, Chapter 105).
+According to this (then), the basic completion of the “ḥupah” is their eating together in a private place, for this is (like) “yiḥud”. Therefore, others should be prevented from going there (to the private place with them) *(Bayit* *Ḥadash*³⁷). Not even one person should enter there, for if such were the case (if someone else was with them), the “yiḥud” would not be fitting for (an act of) intercourse. Hence, (care must be taken to) prevent anyone from entering there, so it can be a complete “yiḥud” (*Bet Shmuel*³⁸, Chapter 105).
 In our time, since we do not have the custom of the groom and the bride eating together in one room where no one can enter (there); on the contrary, (since) all the attendants and members of the bridal party are there, (we) must know (exactly) what now constitutes the “ḥupah” which makes her (the bride) married (officially).
 
 footnotes:
-³⁷ Rabbi Joel Sirkhes (1561 - 1640), Poland. Commentary on the Tur
+³⁷ Rabbi Joel Sirkhes (1561 - 1640), Poland. Commentary on the Tur.
 ³⁸ Rabbi Samuel ben Uri Phoebus (17th century), Germany. Commentary on Even HaEzer.
 
 
@@ -139021,12 +139021,12 @@ footnotes:
 ומצאתי לאחד מהראשונים שכתב בזה וז"ל: נ"ל שהדברים כך הם, האב מוסר בתו תחלה לחתנו להיות לו לאשה עם אחוזת מריעיו וזהו הנקרא נשואין, ואחר שהיתה עומדת יום או יומים להכין צרכי סעודה ומלבושין היה מייחד בית אחת לשמוח שם עם שושביניו ואוהביו ולעשות סעודה כדי לבעול בלילה, והיו מכניסין שם הכלה, ואותו בית המתוקן לכך הוא הנקרא חופה והוא מה שאמרו בירושלמי "לא סוף דבר לחופה אלא לבית שיש שם חופה" כלומר שאע"פ שעדיין לא הושיבו באפריון אלא בבית שיש שם אפריון מיד אוכלת בתרומה, ועל כן אני אומר שהחופה שלנו היא הכנסת הכלה שאנו מכניסים לבית שיש בו סדינים המצויירים. והנה משעת נשואין דהיינו משעת מסירת האב לבעל הוא יורשה, אבל אינו מטמא לה ואינו מיפר נדריה עד שתכנס לחופה, ומשתכנס לחופה הרי היא כאשתו לכל דבר אלא שאסור לבא עליה עד שיברך ז' ברכות, וכן אם בא עליה אחר נשואין בלא חופה לא קנאה לדברים הללו, דכל שלא ע"י חופה כזנות חשיבה וכו', עכ"ל. [הובא בשער המלך בקונטרס חופת חתנים].
 
 
-I found that one of the “Rishonim”³⁹. wrote:
+I found that one of the “Rishonim”³⁹ wrote:
 It appears to me that the things are as follows (thus): the father delivers his daughter first to his son-in-law amidst a group of his friends to be his wife; this is what is called marriage. After she has stood (stayed) one or two days, preparing the necessities for meals and dress, a house would be especially designated for (them) to rejoice there with the wedding guests and friends, and to make a meal, so that (in that house) they can have intercourse that night - there they bring in the bride; that house which has been prepared for his purpose is called a “ḥupah”. This is what is said in the Jerusalem Talmud: “The “ḥupah” is not an end in and of itself, rather (it is) a house wherein is a “ḥupah”, that is to say, that even though they have not yet placed (her) in the (marriage) litter, rather in a house wherein there is a litter, she immediately eats of the ‘Trumah’”. (If she is the wife of a Cohen, she now has the privilege of eating the “Trumah” - offering).
 Therefore (based on this) I say that our (idea of) “ḥupah” is the bringing of the bride when we lead her into a house where there are embroidered sheets; behold, the (exact) time of marriage in this case is the time of the father’s delivering (her) to the husband. He (the groom) may (now) inherit her, but he may not be defiled because of her, nor does he have the right to annul her vows, until she enters the “ḥupah”. And once she enters the “ḥupah.”, she is (considered) as his wife in all matters, except that he is forbidden from having intercourse with her until he recites the seven benedictions. And if he does have intercourse with her after the marriage but without the “ḥupah” (i.e. without the benedictions), he has not properly acquired her with respect to these matters. For whenever (he lives with her without the “ḥupah”) it is considered a lewd act. (Quoted in the *Shulḥan Arukh* of Shneor Zalman in the commentary on *Ḥafets Ḥayyim*.)⁴⁰
 
 footnotes:
-³⁹ Lit. “the first ones” or “the earlier ones”. Those rabbinical authorities whose decisions preceded the Shulḥan Arukh
+³⁹ Lit. “the first ones” or “the earlier ones”. Those rabbinical authorities whose decisions preceded the Shulḥan Arukh.
 ⁴⁰ Rabbi Shneor Zalman ben Baruch of Liady (1747-1812). Leader of the rational Ḥasidic movement known as ḤaBaD.
 
 
@@ -139231,7 +139231,10 @@ There are some among our rabbis who hold that a betrothed woman has a “Ketubah
 However, the Rosh, may his memory be for a blessing, wrote: “even if he did not write (it) for her, she collects from the mortgaged property because of the ‘Ktnai Bet Din’ ” (a stipulation of the rabbinical court that a woman without a “Ketubah” is still entitled to the benefits of a “Ketubah”) (Ketubot, Chapter 4, paragraph 64). And it appears, in the words of the Rosh in another place, that he is in doubt with respect to this law (ibid. Chapter 5, paragraph 5). And not only this, (but) “even if he wrote (it) for her from the betrothal, and later wrote (it again) for her from the marriage, she foregoes her claim to the mortgaged property from the first (of the two ‘Ketubot’)” (ibid.), and she can only collect from the purchasers that which has been sold since the time of marriage.
 All this is in the matter of “the basic ‘Ketubah’ ”, but in the matter of “the additional ‘Ketubah’ ” everyone agrees that, even if he did write (it) for her, she does not collect from the time of the betrothal, for it is (based on the) general assumption that he only wrote (it) for her in order to marry her.
 The Halakhic authorities wrote that the custom is according to the Rambam, not to let a betrothed woman collect the “Ketubah”, for in all the places where in the Gmara it is clear that a betrothed woman has a “Ketubah”, the Rambam shows that (in those cases indeed) he did actually write (it) for her.
-And, the same is the position of the Geonim44 that, since in the Gemara it is questioned whether or not a betrothed woman has a “Ketubah”, and it is not solved there (Baba Metsia 17a), she does not receive the “Ketubah”.
+And, the same is the position of the Geonim⁴⁴ that, since in the Gemara it is questioned whether or not a betrothed woman has a “Ketubah”, and it is not solved there (Baba Metsia 17a), she does not receive the “Ketubah”.
+
+footnotes:
+⁴⁴ Singular “Gaon”, Lit. “pride”; the title given to the heads of the two rabbinic academies in Babylonia (Sura and Pumbedita). During the Geonic Period” (late sixth to early eleventh centuries), these men were considered the highest religious authorities, and were a strong unifying force for the Jewish community of the Diaspora.
 
 
 ###### Arukh HaShulchan, Even HaEzer 55:28
@@ -139266,10 +139269,10 @@ If he (the one who betrothes) dies, she is not obligated to defile herself becau
 
 
 And it is a similar matter with her inheritance when she (a betrothed woman) dies: he (the one who betrothes) is not eligible for her inheritance, for also in the matter of inheritance is it written: “his near kin”. And since he does not inherit her, he is not obligated to bury her (i.e. provide for her burial). Rather, her father will inherit her and he will bury her. And even if the father does not bury her, he (the father) will (still) inherit her. Even, if there remains no inheritance from her at all, it is not incumbent upon the one who betrothed to bury her or to make any payments (whatsoever).
-And even if she was married to him in a place where he does not inherit her because of the ordinance in Chapter 53⁴⁵ Even HaEzer details all of the rabbinic ordiances and injunctions concerning inheritance upon the death of either member of the betrothed couple., he is not obligated to bury her. And in a place where he inherits half of her dowry, there are those who say that the burial is incumbent upon both of them (the one who betrothed and the father) (*Ḥelkat Meḥokek*). And there are those who say (that the burial is incumbent) upon the husband alone (*Bet Shmuel*).
+And even if she was married to him in a place where he does not inherit her because of the ordinance in Chapter 53⁴⁵, he is not obligated to bury her. And in a place where he inherits half of her dowry, there are those who say that the burial is incumbent upon both of them (the one who betrothed and the father) (*Ḥelkat Meḥokek*). And there are those who say (that the burial is incumbent) upon the husband alone (*Bet Shmuel*).
 
 footnotes:
-⁴⁵ Chapter 53 of Arukh HaShulḥan
+⁴⁵ Chapter 53 of Arukh HaShulḥan Even HaEzer details all of the rabbinic ordiances and injunctions concerning inheritance upon the death of either member of the betrothed couple.
 
 
 ###### Arukh HaShulchan, Even HaEzer 55:31
@@ -161558,18 +161561,12 @@ If he accepts testimony of an Arab [i.e. gentile], it is as effective as if he a
 המקלל דיין קבוע עובר בלאו דאלקים לא תקלל נוסף על הלאו של כל ישראל והמקלל אחד מישראל אפילו מקלל לחרש שאינו שומע ואינו מצטער מזה כלל מ"מ עובר בלאו שנאמר לא תקלל חרש כלומר אפילו חרש וכ"ש לאינו חרש ובדיין עובר בשני לאוין מלבד שהוא עלבון כלל התורה אחרי שדנו ד"ת כשמבזה הדיין כמבזה התורה ח"ו ואיסור גדול יש כשמבזה את הדיין באיזה דיבור של גנאי או מקללו באיזה מין קללה שהוא אך מלקות אינו חייב רק כשמקללו בשם או בכינוי ואף בשמות לע"ז שקוראים להקב"ה האומות חייב מלקות בזמן המקדש אם היה בעדים והתראה ואפילו מחל המתקלל אבל בלא התראה או שקילל בלי שם וכינוי או שהקללה באה משלילת הברכה כגון שאמר אל יהי פלוני ברוך לד' או מקלל את המת אינו חייב מלקות אבל איסור גדול יש בזה וכן המקלל את עצמו האיסור כמו מקלל לאחרים ואם חירף לת"ח עונשים אותו והרשות בידם לעשות כשכוונתם לשמים ואף כשחירף לע"ה עונשין אותו כפי ראות עיניהם כשיש יכולת בידם [עתה אין נוהגים דינים אלו]:
 
 
-Qu’il est interdit de maudire un juge ou quiconque – Ce chapitre comporte trois paragraphes: Celui qui maudit un juge attitré transgresse un interdit supplémentaire : « Tu ne maudiras pas un dieu [=juge] » (Exode 22, 27), en plus de l’interdit général concernant tout Israélite. Et celui qui maudit un simple Juif, même s’il s’agit d’un sourd qui n’entend pas et ne souffre donc pas de l’insulte, transgresse tout de même un interdit, comme il est dit : « Tu ne maudiras pas un sourd » (Lévitique 19, 14) — c’est-à-dire : même un sourd, et à plus forte raison quelqu’un qui entend. Quant à celui qui maudit un juge, il transgresse deux interdits, en plus du fait qu’il offense la Torah dans son ensemble, car rabaisser un juge équivaut à mépriser la Torah, à Dieu ne plaise. Il y a une grande interdiction à mépriser un juge, que ce soit par une parole injurieuse ou par n’importe quelle forme de malédiction. Toutefois, on n’est passible de flagellation (malkout) que si l’on a maudit en utilisant le Nom divin ou un substitut du Nom. Même si la malédiction est faite au moyen des noms que les nations attribuent à Dieu (en dehors de la Terre d’Israël), cela entraîne flagellation à l’époque du Temple, à condition qu’il y ait eu des témoins et un avertissement préalable, même si ensuite celui qui a été maudit pardonne. Mais s’il n’y a pas eu d’avertissement, ou si la malédiction a été prononcée sans le Nom divin ou son substitut, ou si la malédiction consiste à nier la bénédiction (par exemple : « Qu’un tel ne soit pas béni par Dieu »), ou si l’on maudit une personne décédée — alors, il n’y a pas de flagellation, mais cela reste une très grande interdiction. De même, celui qui se maudit lui-même est dans l’interdit tout comme celui qui maudit les autres. Et s’il insulte un talmid ḥakham (savant en Torah), on peut le punir, et les sages ont autorité pour agir s’ils le font pour l’honneur du Ciel. Même lorsqu’il insulte un juif ignorant (‘am haarets), il peut être puni selon la gravité des faits, dans la mesure où les autorités en ont la capacité. [De nos jours, ces lois ne sont plus appliquées.]
-
-
 ###### Arukh HaShulchan, Choshen Mishpat 27:2
 
 [https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/27:2](https://torahapp.org/share/book/Arukh%20HaShulchan/s/Choshen%20Mishpat/r/27:2)
 
 
 מי שנתחייב עונש מפני שהפקר בב"ד או בשארי ת"ח ורוצים למחול על כבודם הרשות בידם ודווקא כשלא יהיה בזה הפסד בכבוד ד' ותורתו הקדושה כמו אם ימנעו מלהענישו יהיה בזה פירצה לפני ההמון וכיוצא בזה [ג"ז אין נוהג עתה כי אין לנו רשות על זה מהממשלה הרוממה]:
-
-
-Celui qui s’est rendu passible d’une punition en raison d’un mépris exprimé envers un tribunal ou envers des sages peut se voir pardonner si ceux-ci veulent renoncer à leur honneur. Mais cela est permis uniquement s’il n’y a pas, ce faisant, atteinte à l’honneur de Dieu et de Sa sainte Torah — par exemple, si renoncer à punir engendre une brèche dans le respect dû par le public (et autres cas similaires). [Mais cela non plus ne s’applique pas de nos jours, car nous n’avons pas autorité dans ce domaine, en vertu des lois gouvernementales.]
 
 
 ###### Arukh HaShulchan, Choshen Mishpat 27:3
@@ -161579,9 +161576,6 @@ Celui qui s’est rendu passible d’une punition en raison d’un mépris expri
 
 הרבה גדולים צווחו ככרוכיא על מה שמזכירין שם שמים במכתבי חול שכותבים איש לרעהו הן שמזכירים בלה"ק הן בלשון חול או באיזה לשון שהוא כי אח"כ המכתבים מוטלים באשפה ובאים שמות לידי בזיון ועניות ירדה לעולם בהעון הגדול הזה והרי אבותינו קבעו יו"ט כשחדלו מלהזכיר שם שמים בשטרות מפני חששא זו שלמחר זה פורע חובו ומוטל השטר באשפה [ר"ה י"ח:] ולכן כידוע שאצל נשים ועמי הארץ רגיל עון זה לכן יזהר כל אחד שלא להשתמש במכתבים שום דבר של גנאי ובזיון ועון חמור הוא עד מאד ועל כיוצא בזה נאמר כי מכבדי אכבד ובוזי יקלו ולכן טוב לבער מכתבי חול בכבוד ולשורפם אמנם אם ידוע שכתוב בהם שם ה' אסור לשורפם ע"כ יחתוך השמות ויגנזם בכבוד והשומע תבא עליו ברכת טוב אמן ואמן: 
 סליק הלכות דיינים בס"ד
-
-
-De nombreux grands sages ont crié comme des grues à propos de ceux qui mentionnent le Nom divin dans des lettres profanes qu’ils s’échangent, que ce soit en hébreu ou dans une langue étrangère, car ces lettres finissent souvent jetées aux ordures et les Noms saints y sont alors profanés. Ce péché grave a attiré la pauvreté sur le monde. En effet, nos ancêtres avaient institué un jour de fête quand on cessa de mentionner le Nom divin dans les contrats, par crainte que ceux-ci soient jetés après remboursement de la dette, ce qui entraînerait une profanation (Roch Hachana 18b). Il est bien connu que ce péché est fréquent chez les femmes et les personnes ignorantes ; chacun devra donc être vigilant de ne pas utiliser dans ses lettres des expressions indignes ou susceptibles d’entraîner un manque de respect. C’est une faute extrêmement grave. Il est dit à ce propos : « Car ceux qui Me glorifient, Je les glorifierai ; et ceux qui Me méprisent seront méprisés. » Il est donc bon de faire disparaître les lettres profanes de manière honorable, en les brûlant. Toutefois, si l’on sait que le Nom divin y est écrit, il est interdit de les brûler ; on devra découper les parties contenant le Nom et les enterrer avec respect. Et qu’une bonne bénédiction repose sur celui qui agit ainsi. Amen, amen. Fin des lois relatives aux juges, avec l’aide de Dieu.
 
 
 ###### Arukh HaShulchan, Choshen Mishpat 28:1

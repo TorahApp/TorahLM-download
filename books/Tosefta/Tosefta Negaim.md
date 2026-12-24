@@ -484,7 +484,11 @@ Version (En): Sefaria Community Translation (Segments: 2)
 בית המנוגע לא היה ולא עתיד להיות למה נכתב אלא לומר דרוש וקבל שכר. ר"א בר"ש אומר מקום היה בתחום עזה והיו קורין אותו חורבתא סגירתא. ר"ש בן יהודה אומר איש כפר עכו מקום היה בגליל והיו מציינין אותו שהיו אומרים אבנים מנוגעות היה בו וירושלים אינה מטמאה בנגעים אמר רבי יהודה אני לא שמעתי אלא בבית המקדש בלבד.
 
 
-A leprous house (Lev. 14:33) has never existed and never will exist. Why, then, is it written about? Only to say, "Expound it and receive your reward." [However,] Rabbi Elazar son of Rabbi Shimon says, there was a place in the area of Gaza, and they would call it a "leprous ruin"* (specifically, a ruin declared leprous after its period of quarantine). Rabbi Shimon ben Yehuda says in the name of* a man from K'far Akko, there was a place in the Galilee, and they would mark it, for they would would say that there were leprous stones in it. And Jerusalem was never contaminated with leprosy. Said Rabbi Yehuda, I never heard that [about all of Jerusalem]; rather, only about the Holy Temple.
+A leprous house (Lev. 14:33) has never existed and never will exist. Why, then, is it written about? Only to say, "Expound it and receive your reward." [However,] Rabbi Elazar son of Rabbi Shimon says, there was a place in the area of Gaza, and they would call it a "leprous ruin"¹. Rabbi Shimon ben Yehuda says in the name of² a man from K'far Akko, there was a place in the Galilee, and they would mark it, for they would would say that there were leprous stones in it. And Jerusalem was never contaminated with leprosy. Said Rabbi Yehuda, I never heard that [about all of Jerusalem]; rather, only about the Holy Temple.
+
+footnotes:
+¹ churvata s'girta (specifically, a ruin declared leprous after its period of quarantine)
+² משום (GR"A)
 
 
 ###### Tosefta Negaim 6:2
@@ -701,7 +705,10 @@ A leprous house (Lev. 14:33) has never existed and never will exist. Why, then, 
 אמר רבי יהודה שבתי היתה והלכתי אצל רבי טרפון בביתו אמר לי יהודה בני תן לי סנדלי ונתתי לו הימנה מקל אמר לי בני בזו טהרתי שלשה מצורעים ולמדתי בה שבע הלכות שהן של אברית וראשה טרוף ארכה אמה ועביה אמה ברבוע כרע המטה חלוק לאחד ושנים לארבעה מזין שנים ומשלשה ומטהרין בפני הבית ושלא בפני הבית ומטהרין בגבולין.
 
 
-Said Rabbi Yehuda, it was my Shabbat [to serve], and I went to the place of Rabbi Tarfon. In his house, he said to me, "Yehuda, by son, give me my sandal," and I gave it to him. He stretched his hand out to the window, and handed me a staff.* He said to me, "My son, with this I purified three lepers." And I learned seven laws [from this]: That it is made of a cypress branch; and its head is covered with leaves; that its length is a cubit; and its thickness is a quarter of the leg of of bedstead, cut in two and then in four; that it can be used for sprinkling twice or three times; that it may purify [when the leper is] inside the house and when not inside the house; and that it may be used for purification in the outlying areas (i.e., outside Jerusalem).
+Said Rabbi Yehuda, it was my Shabbat [to serve], and I went to the place of Rabbi Tarfon. In his house, he said to me, "Yehuda, by son, give me my sandal," and I gave it to him. He stretched his hand out to the window, and handed me a staff.¹ He said to me, "My son, with this I purified three lepers." And I learned seven laws [from this]: That it is made of a cypress branch; and its head is covered with leaves; that its length is a cubit; and its thickness is a quarter of the leg of of bedstead, cut in two and then in four; that it can be used for sprinkling twice or three times; that it may purify [when the leper is] inside the house and when not inside the house; and that it may be used for purification in the outlying areas (i.e., outside Jerusalem).
+
+footnotes:
+¹ Translation follows MS Vienna, GR"A.
 
 
 ###### Tosefta Negaim 8:4

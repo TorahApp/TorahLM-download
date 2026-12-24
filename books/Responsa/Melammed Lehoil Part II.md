@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Frankfurt am Main, 1926-1932 (Segments: 465, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 24)
+Version (En): Sefaria Responsa Anthology; Sefaria Community Translation; YU Torah miTzion Beit Midrash (Segments: 24)
 
 
 ## Teshuva 1

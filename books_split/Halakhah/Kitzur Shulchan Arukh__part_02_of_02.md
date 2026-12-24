@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat Emet 357 (Segments: 2765, License: Public Domain)
 
-Version (En): Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996 (Segments: 2765)
+Version (En): Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996; Kitzur Shulchan Aruch, translated by Eli Rubin.  (Segments: 2765)
 
 # Kitzur Shulchan Arukh — part 2 of 2
 
@@ -30,11 +30,11 @@ Version (En): Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 
 אָסוּר לִגְזוֹל אוֹ לִגְנוֹב אֲפִלּוּ כָּל שֶׁהוּא, בֵּין מִיִשְֹרָאֵל בֵּין מִגּוֹי. אִיתָא בְּתַנָּא דְבֵי אֵלִיָהוּ, מַעֲשֶׂה בְּאֶחָד שֶׁסִּפֵּר לִי, שֶׁעָשָׂה עַוְלָה לַגּוֹי בִּמְדִידַת הַתְּמָרִים שֶׁמָּכַר לוֹ, וְאַחַר כָּךְ קָנָה בְּכָל הַמָּעוֹת שֶׁמֶן, וְנִשְׁבַּר הַכַּד וְנִשְׁפַּךְ הַשֶׁמֶן. וְאָמַרְתִּי, בָּרוךְ הַמָּקוֹם שֶׁאֵין לְפָנָיו מַשּׂוֹא פָּנִים. הַכָּתוּב אוֹמֵר, לֹא תַעֲשׂק אֶת רֵעֲךָ וְלֹא תִגְזֹל. וְגֵזֶל הַנָכְרִי, גָּזֵל.
 
 
-It is forbidden to rob or to steal even an article of trivial value from a Jew or from a non-Jew. It is recorded in *Tanna Devei Eliyohu:*¹ It happened that a man told me [Eliyah] that he had wronged a non-Jew in measuring dates that he sold to him. Thereafter, he bought oil with all that money and the jug broke and the oil spilled. I said, "Blessed is the Omnipotent that shows no favoritism." The Torah says, "Do not cheat your fellow, nor rob him,"² 19:13. and robbery of a non-Jew also constitutes robbery.
+It is forbidden to rob or to steal even an article of trivial value from a Jew or from a non-Jew. It is recorded in *Tanna Devei Eliyohu:*¹ It happened that a man told me [Eliyah] that he had wronged a non-Jew in measuring dates that he sold to him. Thereafter, he bought oil with all that money and the jug broke and the oil spilled. I said, "Blessed is the Omnipotent that shows no favoritism." The Torah says, "Do not cheat your fellow, nor rob him,"² and robbery of a non-Jew also constitutes robbery.
 
 footnotes:
 ¹ Chapter 15.
-² Leviticus
+² Leviticus 19:13.
 
 
 ###### Kitzur Shulchan Arukh 182:2
@@ -67,12 +67,12 @@ Even stealing with the intention of returning it, but just for the sake of annoy
 אָסוּר לַעֲשׂק אֶת חֲבֵרוֹ אֲפִלּוּ כָּל שֶׁהוּא, שֶׁנֶּאֱמַר, לֹא תַעֲשׂק אֶת רֵעֲךָ. וְאֵיזֶהוּ עושֵׁק. זֶה שֶׁבָּא מָמוֹן חֲבֵרוֹ לְיָדוֹ בִּרְצוֹן חֲבֵרוֹ, כְּגוֹן שֶׁיֵשׁ לוֹ בְיָדוֹ הַלְוָאָה אוֹ שְׂכִירוּת, וְאֵינוֹ רוֹצֶה לְשַׁלֵּם לוֹ, אוֹ שֶׁדּוֹחֵהוּ בְּלֵךְ וָשׁוּב, לֵךְ וָשׁוּב. וְכֵיוָן דִּכְתִיב רֵעֲךָ, אֵינוֹ אָסוּר בַּגּוֹי. וְהוּא שֶׁאֵין חִלוּל הַשֵּׁם בַּדָּבָר, כְּגוֹן שֶׁלָּוָה מִגּוֹי וָמֵת, רַשַׁאי לְכַחֵשׁ לִבְנוֹ, שֶׁאֵינוֹ יוֹדֵעַ בְּבֵרוּר שֶׁהוּא מְשַׁקֵּר. אֲבָל כְּשֶׁהַגּוֹי יוֹדֵעַ שֶׁהוּא מְשַּׁקֵּר, אָסוּר, מִפְּנֵי חִלוּל הַשֵּׁם. וְאַף בְּמָקוֹם שֶׁאֵינוֹ יוֹדֵעַ, אֵינוֹ רַשַׁאי אֶלָּא לְהַפְקִיעַ הַלְוָאָתוֹ אוֹ שְׁאָר חוֹב שֶׁהוּא חַיָב לוֹ. אֲבָל חֵפֶץ שֶׁהוּא בְעָיִן, אָסוּר לִכְפֹּר, שֶׁהֲרֵי זֶה הֲוֵי גָזֵל מַמָּשׁ. וְלֹא עוֹד, אֶלָּא אֲפִלּוּ קָנָה מִמֶּנוּ חֵפֶץ, אָסוּר לְהַטְעוֹת אוֹתוֹ בְּחֶשְׁבּוֹן בִּנְתִינַת הַמָּעוֹת, כְּמוֹ שֶׁנֶּאֱמַר, וְחִשַּׁב עִם קוֹנֵהוּ, דְּמַיְרֵי בַּגּוֹי, שֶׁהֲרֵי אֵינוֹ מַקְנֶה לוֹ הַחֵפֶץ אֶלָּא בְּעַד הַסְּכוּם שֶהִשְׁתַּוּוּ. וְהַמַּטְעֵהוּ בְּחֶשְׁבּוֹן הַמָּעוֹת, הֲרֵי זֶה כְּגוֹנֵב אֶת הַחֵפֶץ וְלֹא כְּמַפְקִיעַ חוֹבוֹ. וַאֲפִלּוּ גְנֵבַת דַּעַת שֶׁאֵין בָּהּ חֶסְרוֹן מָעוֹת, אָסוּר בְּמַשָּׂא וּמַתָּן, כְּמוֹ שֶׁכָּתַבְתִּי בְסִימָן סג. וּמִכָּל מָקוֹם אִם הַגּוֹי טָעָה בְעַצְמוֹ, מֻתָּר אִם לֹא יִהְיֶה חִלוּל הַשֵׁם בַּדָּבָר, שֶׁלֹּא יִוָּדַע לוֹ. וְנָכוֹן שֶׁיֹּאמַר לוֹ הַיִשְֹרָאֵל, רְאֵה שֶעַל חֶשְׁבּוֹנְךָ אֲנִי סוֹמֵךְ.
 
 
-It is forbidden to cheat your fellow even in the slightest degree, as it is said, "Do not cheat your neighbor."³ 19:13. What is cheating? If your neighbor's money comes into your possession with his consent; for example, if he lent you money, or you owe him wages (or rent), and you do not wish to pay him, or you put him off by saying, "Go," "and return [later]." Since the verse states: your [*Jewish*] neighbor, it is not forbidden to do so with a non-Jew. This is true only if this will not cause the Name of God to be desecrated; for example if you borrowed from a non-Jew and he died, it is permitted to deny the loan to his son, because he does not know for sure that you are lying. However, if the non-Jew knows you are lying, it is forbidden because of the desecration of God's Name. And even if the son is not sure, it is only permitted to deny a loan, or any other such debt you owed him. If you have in your possession an article you received from a non-Jew which is intact, you are forbidden to deny it, for this constitutes actual robbery. Moreover, even if you buy something from a non-Jew, you are forbidden to fool him in counting out the money, as it is said, "And he shall reckon with his buyer,"⁴ 25:50. which refers to a non-Jew. For he is only conveying the article to you in consideration of the sum agreed upon, and if you fool him in the payment, it is tantamount to stealing the article, and not merely denying a debt.⁵ 348:2) Even deception not involving any loss of money is forbidden in business dealing, as was explained in Chapter 63. Nevertheless, if the non-Jew makes a mistake, it is permitted to benefit from it, provided there will be no desecration of God's Name, [for example] in such a case where he remains unaware of his mistake. It is best to say to him, "I am relying on your estimate or your bill."
+It is forbidden to cheat your fellow even in the slightest degree, as it is said, "Do not cheat your neighbor."³ What is cheating? If your neighbor's money comes into your possession with his consent; for example, if he lent you money, or you owe him wages (or rent), and you do not wish to pay him, or you put him off by saying, "Go," "and return [later]." Since the verse states: your [*Jewish*] neighbor, it is not forbidden to do so with a non-Jew. This is true only if this will not cause the Name of God to be desecrated; for example if you borrowed from a non-Jew and he died, it is permitted to deny the loan to his son, because he does not know for sure that you are lying. However, if the non-Jew knows you are lying, it is forbidden because of the desecration of God's Name. And even if the son is not sure, it is only permitted to deny a loan, or any other such debt you owed him. If you have in your possession an article you received from a non-Jew which is intact, you are forbidden to deny it, for this constitutes actual robbery. Moreover, even if you buy something from a non-Jew, you are forbidden to fool him in counting out the money, as it is said, "And he shall reckon with his buyer,"⁴ which refers to a non-Jew. For he is only conveying the article to you in consideration of the sum agreed upon, and if you fool him in the payment, it is tantamount to stealing the article, and not merely denying a debt.⁵ Even deception not involving any loss of money is forbidden in business dealing, as was explained in Chapter 63. Nevertheless, if the non-Jew makes a mistake, it is permitted to benefit from it, provided there will be no desecration of God's Name, [for example] in such a case where he remains unaware of his mistake. It is best to say to him, "I am relying on your estimate or your bill."
 
 footnotes:
-³ Leviticus
-⁴ Leviticus
-⁵ Which is permitted in a situation when it will not cause profanity of God’s name. (Ramah
+³ Leviticus 19:13.
+⁴ Leviticus 25:50.
+⁵ Which is permitted in a situation when it will not cause profanity of God’s name. (Ramah 348:2)
 
 
 ###### Kitzur Shulchan Arukh 182:5
@@ -83,11 +83,11 @@ footnotes:
 כָּל הַחוֹמֵד בֵּיתוֹ אוֹ כֵּילָיו שֶׁל חֲבֵרוֹ, אוֹ כָּל דָּבָר שֶׁאֵין בְּדַעַת חֲבֵרוֹ לְמָכְרוֹ, וְהוּא הִרְבָּה עָלָיו רֵעִים אוֹ שֶׁהִפְצִיר בּוֹ בְעַצְמוֹ עַד שֶׁמְּכָרוֹ לוֹ, הֲרֵי זֶה עוֹבֵר בְּלֹא תַחְמֹד. וּמִשָּׁעָה שֶׁנִּפְתָּה בְּלִבּוֹ וְחָשַׁב אֵיךְ יִקְנֶה חֵפֶץ זֶה, עָבַר בְּלֹא תִתְאַוֶּה, כִּי אֵין תַּאֲוָה אֶלָּא בַלֵּב בִּלְבָד, וְהַתַּאֲוָה מְבִיאָה לִידֵי חִמּוּד. וְהַקּוֹנֶה אֶת הַדָּבָר שֶׁהִתְאַוָּה לוֹ, עוֹבֵר בִּשְׁנֵי לָאוִין. וּלְכָךְ נֶאֱמַר, לֹא תַחְמֹד וְלֹא תִתְאַוֶּה.
 
 
-If you covet the house or the vessels of your neighbor, or anything which your neighbor has no intention of selling, and you ask his friends to influence him, or if you, yourself, pressure him until he agrees to sell it to you, you have violated the injunction, "You shall not covet."⁶ 20: 14. From the moment you were tempted, and began to think, how will you acquire this item, you have violated the command, "You shall not desire";⁷ 5:18. for desire is only in the heart, and desire leads one to covet. If you ultimately buy that which you had desired, you will have transgressed two negative commands. That is why it is said, "You shall not covet" and "You shall not desire."⁸
+If you covet the house or the vessels of your neighbor, or anything which your neighbor has no intention of selling, and you ask his friends to influence him, or if you, yourself, pressure him until he agrees to sell it to you, you have violated the injunction, "You shall not covet."⁶ From the moment you were tempted, and began to think, how will you acquire this item, you have violated the command, "You shall not desire";⁷ for desire is only in the heart, and desire leads one to covet. If you ultimately buy that which you had desired, you will have transgressed two negative commands. That is why it is said, "You shall not covet" and "You shall not desire."⁸
 
 footnotes:
-⁶ Exodus
-⁷ Deuteronomy
+⁶ Exodus 20: 14.
+⁷ Deuteronomy 5:18.
 ⁸ These are two separate negative commands.
 
 
@@ -99,11 +99,11 @@ footnotes:
 מִצְוַת עֲשֵׂה עַל הַגּוֹזֵל לְהַחֲזִיר אֶת הַגְּזֵלָה עַצְמָהּ אִם הִיא בְעֵינָהּ וְלֹא נִשְּׁתַּנֵית, שֶׁנֶּאֱמַר, וְהֵשִׁיב אֶת הַגְּזֵלָה אֲשֶׁר גָּזָל. וְהוּא הַדִין לְגַנָּב. וְאֵינוֹ יוֹצֵא יְדֵי חוֹבָתוֹ בִּנְתִינַת דָּמִים, אֲפִלּוּ אִם כְּבָר נִתְיָאֲשׁוּ הַבְּעָלִים. אֲבָל אִם אָבְדָה אוֹ שֶׁנִּשְׁתַּנִית בְּשִׁנוּי שֶׁאֵינוֹ חוֹזֵר לִבְרִיָתוֹ אוֹ שֶׁשִקְעָהּ בַּבִנְיָן, שֶׁיִהְיֶה לוֹ הֶפְסֵד גָּדוֹל לִסְתֹּר אֶת הַבִּנְיָן, יוֹצֵא יְדֵי חוֹבָתוֹ בִּנְתִינַת דָּמִים, כְּמוֹ שֶׁהָיְתָה שָוֶה בִּשְׁעַת הַגְּזֵלָּה. וְאִם הַנִּגְזָל הוּא בְּמָקוֹם אַחֵר, אֵינוֹ צָרִיךְ לִשְׁלוֹחַ אֶת הַמָּעוֹת לִמְקוֹמוֹ, אֶלָּא מוֹדִיעוֹ שֶׁיָבוֹא וִישַׁלֵּם לוֹ. אִם מֵת הַנִּגְזָל, יַחֲזִיר לְיוֹרְשָׁיו.
 
 
-The robber is enjoined by a positive command, to return the stolen article if it is in its original state, and has not been altered. As it is said, "He shall return *that* which he robbed."⁹ 5:23. The same law applies to a thief.¹⁰) steals openly, in the presence of others, the thief (*ganav*) steals when no one is looking. This obligation cannot be fulfilled merely with the return of money to the owner, even when he had already given up hope of getting it back. However, if the stolen article was lost or altered in such a way that it cannot be restored to its original state, or it was sunk into a building, and will cause him a great loss to tear down the building, the obligation may be fulfilled by paying a sum of money equivalent to its worth at the time of the robbery. If the victim of the robbery is in another town, the robber is not required to send the money to him, but he should notify him to come and get it. If the victim died, the robber must pay the restitution to his heirs.
+The robber is enjoined by a positive command, to return the stolen article if it is in its original state, and has not been altered. As it is said, "He shall return *that* which he robbed."⁹ The same law applies to a thief.¹⁰ This obligation cannot be fulfilled merely with the return of money to the owner, even when he had already given up hope of getting it back. However, if the stolen article was lost or altered in such a way that it cannot be restored to its original state, or it was sunk into a building, and will cause him a great loss to tear down the building, the obligation may be fulfilled by paying a sum of money equivalent to its worth at the time of the robbery. If the victim of the robbery is in another town, the robber is not required to send the money to him, but he should notify him to come and get it. If the victim died, the robber must pay the restitution to his heirs.
 
 footnotes:
-⁹ Leviticus
-¹⁰ The Robber (gazlan
+⁹ Leviticus 5:23.
+¹⁰ The Robber (gazlan) steals openly, in the presence of others, the thief (ganav) steals when no one is looking.
 
 
 ###### Kitzur Shulchan Arukh 182:7
@@ -114,10 +114,10 @@ footnotes:
 הַגּוֹזֵל אֶת הָרַבִּים, כְּגוֹן שֶׁהָיָה חֶנְוָנִי וּמָדַד בְּמִדָּה חֲסֵרָה אוֹ שֶׁשָּׁקַל בְּמִשְׁקָל חָסֵר וְכַדּוֹמֶה, אוֹ שֶׁהָיָה מְמֻנֶּה בַּקָּהָל וְהֵקֵל עַל קְרוֹבָיו וְהִכְבִּיד עַל אֲחֵרִים, וְכֵן מִי שֶׁנָטַל רִבִּית מֵרַבִּים, תְּשׁוּבָתוֹ קָשָה. לְפִיכָךְ יַעֲשֶׂה צָרְכֵי רַבִּים, שֶׁגַּם הַנִּגְזָלִים יֵהָנוּ מֵהֶם. וּמִכָּל מָקוֹם לָאֵלֶּה שֶׁהוּא יוֹדֵעַ שֶׁגָּזַל מֵהֶם, מְחֻיָב לְהַחֲזִיר לָהֶם, וְאֵינוֹ יוֹצֵא יְדֵי חוֹבָתוֹ בְּמַה שֶׁעָשָׂה צָרְכֵי רַבִּים.
 
 
-He who robs the public—such as a shopkeeper who gives a short measure, or weighs with a short weight, or the like, or a public official who is lenient towards his relatives, and exacting towards others, or one who took usury from the public, will find it difficult to repent adequately. Therefore, he should establish a community service, so that his victims, too, might benefit from them.¹¹ 231:19, *Smah*) Nevertheless, if the identity of his victims are known to him, he is obligated to make restitution, and he does not fulfill this obligation merely by contributing to a public service.
+He who robs the public—such as a shopkeeper who gives a short measure, or weighs with a short weight, or the like, or a public official who is lenient towards his relatives, and exacting towards others, or one who took usury from the public, will find it difficult to repent adequately. Therefore, he should establish a community service, so that his victims, too, might benefit from them.¹¹ Nevertheless, if the identity of his victims are known to him, he is obligated to make restitution, and he does not fulfill this obligation merely by contributing to a public service.
 
 footnotes:
-¹¹ This is the best he can do, but is still not a complete repentance. (Shulchan Aruch
+¹¹ This is the best he can do, but is still not a complete repentance. (Shulchan Aruch 231:19, Smah)
 
 
 ###### Kitzur Shulchan Arukh 182:8
@@ -128,10 +128,10 @@ footnotes:
 אָסוּר לִקְנוֹת מֵהַגַנָּב אוֹ מֵהַגַּזְלָן אֶת הַחֵפֶץ שֶׁגָּנַב אוֹ גָזָל. וְאֵין חִלּוּק בֵּין שֶׁהוּא יִשְֹרָאֵל אוֹ נָכְרִי, כִּי גַם הַנָּכְרִי נִצְטַוֶּה עַל אִסּוּר גְּנֵבָה וּגְזֵלָה אֲפִלּוּ מִנָּכְרִי חֲבֵרוֹ, וְהוּא מִשֶּׁבַע מִצְוֹת שֶׁנִּצְטַוּוּ עֲלֵיהֶם. וְעָוֹן גָּדוֹל הוּא לִקְנוֹת מִן הַגַּנָּב אוֹ מִן הַגַּזְלָן, שֶׁהֲרֵי הוּא מַחֲזִיק יְדֵי עוֹבְרֵי עֲבֵרָה. וְעַל זֶה נֶאֱמַר, חוֹלֵק עִם גַּנָּב שׂוֹנֵא נַפְשׁוֹ, וְגוֹרֵם לַגַּנָּב שֶׁיִגְנוֹב עוֹד גַּם גְּנֵבוֹת אֲחֵרוֹת, וְאִם לֹא יִמְצָא לוֹקֵחַ, לֹא יִגְנוֹב. וְאַף עַל פִּי שֶׁאֶפְשָׁר לוֹ לְהוֹלִיךְ אֶת הַגְּנֵבָה לְמָקוֹם שֶׁאֵין מַכִּירִין אוֹתוֹ, אֵין זֶה מָצוּי לוֹ כָּל כָּךְ. וְאִם הַקּוֹנֶה מִתְכַּוֵּן לְטוֹבַת הַבְּעָלִים לְהַחֲזִירוֹ לָהֶם כְּשֶׁיַחֲזִירוּ לוֹ מְעוֹתָיו, מֻתָּר. וְדַוְקָא כְּשֶׁלֹּא הָיָה אֶפְשָׁרִי לַבְּעָלִים בְּעַצְמָם לְהַצִיל. וְכֵן אָסוּר לְקַבֵּל בְּפִקָּדוֹן דָּבָר שֶׁנִּרְאֶה שֶׁהוּא גָנוּב אוֹ גָזוּל.
 
 
-It is forbidden to buy from a thief, or a robber, any article that was stolen or robbed. There is no difference if he is a Jew or a non-Jew, for the non-Jew is also commanded not to steal or rob even from another non-Jew; and this is one of the seven precepts which they have been commanded. It is a serious sin to buy from a thief or a robber, for in doing so you are abetting evildoers. With reference to this it is said, "He who is a partner with a thief, hates his own soul,"¹² 29:24. and he causes the thief to commit other acts of stealing; for if he will find no buyer he will not steal. Although it is possible for the thief to take the stolen article to a place where he is not known, this course is not always available to him. If the buyer's intention is for the owner's benefit, in order to restore it to him, upon payment of the money he advanced, it is permissible; provided it is impossible for the owner himself to recover it. It is also forbidden to accept for safekeeping, anything which appears to be stolen.
+It is forbidden to buy from a thief, or a robber, any article that was stolen or robbed. There is no difference if he is a Jew or a non-Jew, for the non-Jew is also commanded not to steal or rob even from another non-Jew; and this is one of the seven precepts which they have been commanded. It is a serious sin to buy from a thief or a robber, for in doing so you are abetting evildoers. With reference to this it is said, "He who is a partner with a thief, hates his own soul,"¹² and he causes the thief to commit other acts of stealing; for if he will find no buyer he will not steal. Although it is possible for the thief to take the stolen article to a place where he is not known, this course is not always available to him. If the buyer's intention is for the owner's benefit, in order to restore it to him, upon payment of the money he advanced, it is permissible; provided it is impossible for the owner himself to recover it. It is also forbidden to accept for safekeeping, anything which appears to be stolen.
 
 footnotes:
-¹² Proverbs
+¹² Proverbs 29:24.
 
 
 ###### Kitzur Shulchan Arukh 182:9
@@ -186,10 +186,10 @@ If you inadvertently exchanged coats at a wedding hall or another public place, 
 אָסוּר לֵהָנוֹת מִשׁוּם דָּבָר שֶׁל חֲבֵרוֹ שֶׁלֹּא מִדַּעְתּוֹ. אַף עַל פִּי שֶׁבָּרוּר לוֹ שֶׁכְּשֶיִוָּדַע לִבְעָלָיו יִשְׂמְחוּ וְיָגִילוּ מִפְנֵי אַהֲבָתָם אוֹתוֹ. מִכָּל מָקוֹם אָסוּר. לְפִיכָךְ הַנִּכְנָס לְפַרְדֵּס אוֹ לְגִנַּת חֲבֵרוֹ, אָסוּר לוֹ לִלְקֹט פֵּרוֹת שֶׁלֹּא מִדַּעַת הַבְּעָלִים. אַף עַל פִּי שֶׁבַּעַל הַפַּרְדֵּס וּבַעַל הַגִּנָּה אוֹהֲבוֹ וְרֵעוֹ אֲשֶׁר כְּנַפְשוֹ, וּבְּוַדַּאי יִשְׂמַח וְיָגִיל כְּשֶׁיִוָּדַע לוֹ שֶׁנֶּהֱנָה זֶה מִפֵּרוֹתָיו, מִכָּל מָקוֹם כֵּיוָן שֶׁעַכְשָו אֵינוֹ יוֹדֵעַ מִזֶה, הֲרֵי הוּא נֶהֱנֶה בְּאִסּוּר. וְצָרִיךְ לְהַזְהִיר לָרַבִּים, שֶׁנִּכְשָׁלִין בָּזֶה מֵחֲמַת חֶסְרוֹן יְדִיעָה.
 
 
-It is forbidden to use anything belonging to your fellow without his knowledge. Even if you are certain that when the owner finds out he will be happy and elated that you used it, because of his good feelings towards you; nevertheless it is forbidden. Therefore, if you enter the orchard or garden belonging to your neighbor, it is forbidden to pluck fruit without the owner's knowledge, even though the owner of the orchard and the owner of the garden is truly a dear, cherished friend, and will certainly be happy and elated when finding out that you enjoyedhis fruit. Nevertheless, since at the present time he knows nothing of this, you are enjoying it unlawfully.¹³ 22a, *Ashri*, *Mordechai*. The *Shach* 358:1. It is necessary to warn the public regarding this; for they break this rule for lack of knowledge.
+It is forbidden to use anything belonging to your fellow without his knowledge. Even if you are certain that when the owner finds out he will be happy and elated that you used it, because of his good feelings towards you; nevertheless it is forbidden. Therefore, if you enter the orchard or garden belonging to your neighbor, it is forbidden to pluck fruit without the owner's knowledge, even though the owner of the orchard and the owner of the garden is truly a dear, cherished friend, and will certainly be happy and elated when finding out that you enjoyedhis fruit. Nevertheless, since at the present time he knows nothing of this, you are enjoying it unlawfully.¹³ It is necessary to warn the public regarding this; for they break this rule for lack of knowledge.
 
 footnotes:
-¹³ Tosafos Baba Metziah
+¹³ Tosafos Baba Metziah 22a, Ashri, Mordechai. The Shach 358:1.
 
 
 ###### Kitzur Shulchan Arukh 182:14
@@ -222,10 +222,10 @@ If you find fruit on the road underneath a tree, that overhangs the road, if it 
 דִּינָא דְּמַלְכוּתָא דִּינָא.
 
 
-The law of existing government must be recognized as the law (in civil matters).¹⁴ 369:11)
+The law of existing government must be recognized as the law (in civil matters).¹⁴
 
 footnotes:
-¹⁴ This too applies only to laws that are designed for the benefit of the government or of its citizens. However, it does not apply to laws of inheritance or similar circumstances relative to individual or family obligations. (Ramah
+¹⁴ This too applies only to laws that are designed for the benefit of the government or of its citizens. However, it does not apply to laws of inheritance or similar circumstances relative to individual or family obligations. (Ramah 369:11)
 
 
 
@@ -250,10 +250,10 @@ It is forbidden to damage someone's property even with the intention of making r
 אֲפִלּוּ מִי שֶׁבָּא אֵיזֶה נֶזֶק עָלָיו, אָסוּר לְסַלְּקוֹ מֵעָלָיו, אִם עַל יְדֵי זֶה יִגְרוֹם שֶׁיָבוֹא עַל חֲבֵרוֹ, כִּי אָסוּר לְהַצִּיל אֶת עַצְמוֹ אֲפִלּוּ בִּגְרַם נֶזֶק מָמוֹן שֶׁל חֲבֵרוֹ. אֲבָל קֹדֶם שֶׁבָּא הַנֶּזֶק עָלָיו, מֻתָּר לִדְחוֹתוֹ שֶׁלֹּא יָבוֹא עָלָיו, אַף עַל פִּי שֶׁעַל יְדֵי זֶה יָבוֹא עַל חֲבֵרוֹ. כְּגוֹן אַמַּת הַמַּיִם שֶׁבָּאָה לִשְׁטֹף שָׂדֵהוּ, עַד שֶׁלֹּא נִכְנְסָה לְשָׂדֵהוּ, מֻתָּר לִגְדֹּר בְפָנֶיהָ, אַף עַל פִּי שֶׁעַל יְדֵי זֶה הִיא שׁוֹטֶפֶת שְׂדֵה חֲבֵרוֹ. אֲבָל מִשֶּׁנִּכְנְסָה לְשָׂדֵהוּ, אָסוּר לְהוֹצִיאָה בְעִנְיָן שֶׁתַּגִּיעַ לִשְׂדֵה חֲבֵרוֹ, שֶׁכֵּיוָן שֶׁהַנֶּזֶק מֻטָּל עָלָיו, אֵינוֹ רַשַׁאי לְסַלְּקוֹ מֵעָלָיו וּלְהַטִּילוֹ עַל חֲבֵרוֹ.
 
 
-Even if you sustain a loss, you are forbidden to remove the cause of your damage if by doing so you will cause damage to your neighbor, for it is forbidden to salvage your property by causing damage to another even indirectly. However, before the damage is done to you, it is permitted to forestall it so that it doesn't occur, even though by doing so, it will cause a loss to your neighbor. For example, if a stream of water is threatening to flood your field, before the water reaches your field, you are permitted to construct a dam in its path, even though this will cause it to flood your neighbor's field.¹. But if the water had already entered your field, you are forbidden to divert it to your neighbor's field. For since the damage has already occured, you are not permitted to divert it from your field, and direct it to your neighbor's field.
+Even if you sustain a loss, you are forbidden to remove the cause of your damage if by doing so you will cause damage to your neighbor, for it is forbidden to salvage your property by causing damage to another even indirectly. However, before the damage is done to you, it is permitted to forestall it so that it doesn't occur, even though by doing so, it will cause a loss to your neighbor. For example, if a stream of water is threatening to flood your field, before the water reaches your field, you are permitted to construct a dam in its path, even though this will cause it to flood your neighbor's field.¹ But if the water had already entered your field, you are forbidden to divert it to your neighbor's field. For since the damage has already occured, you are not permitted to divert it from your field, and direct it to your neighbor's field.
 
 footnotes:
-¹ Yerushalmi
+¹ Yerushalmi.
 
 
 ###### Kitzur Shulchan Arukh 183:3
@@ -322,12 +322,12 @@ Even on your own premises it is forbidden to engage in an activity that may caus
 אָסוּר לְאָדָם לְהַכּוֹת אֶת חֲבֵרוֹ. וְאִם הִכָּהוּ, עוֹבֵר בְּלֹא תַעֲשֶׂה, שֶׁנֶּאֱמַר, וְהָיָה אִם בִּן הַכּוֹת הָרָשָׁע וְגוֹ', אַרְבָּעִים יַכֶּנּוּ לֹא יֹסִיף פֶּן יֹסִיף וְגוֹ', אִם הִקְפִּידָה הַתּוֹרָה בְּהַכָּאַת הָרָשָׁע שֶׁלֹּא לְהַכּוֹתוֹ יוֹתֵר עַל רִשְׁעוֹ, קַל וָחֹמֶר בְּהַכָּאַת צַדִּיק. וְכָל הַמֵּרִים יַד עַל חֲבֵרוֹ לְהַכּוֹתוֹ, אַף עַל פִּי שֶׁלֹּא הִכָּהוּ, נִקְרָא רָשָׁע, שֶׁנֶאֱמַר, וַיֹּאמֶר לָרָשָׁע לָמָּה תַכֶּה רֵעֶךָ, לָמָּה הִכִּיתָ לֹא נֶאֱמַר, אֶלָּא לָמָּה תַכֶּה, אַף עַל פִּי שֶׁעֲדַיִן לֹא הִכָּהוּ, נִקְרָא רָשָׁע. וְכָל מִי שֶׁהִכָּה אֶת חֲבֵרוֹ, הֲרֵי הוּא מָחֳרָם בְּחֵרֶם הַקַּדְמוֹנִים, וְאֵין לְצָרְפוֹ לְמִנְיַן עֲשָׂרָה לְכָל דָּבָר שֶׁבִּקְדֻשָּׁה, עַד שֶׁיַתִּירוּ לוֹ בֵּית דִּין אֶת הַחֵרֶם, כְּשֶׁמְּקַבֵּל עָלָיו לִשְׁמֹעַ דִּינָם. וְאִם אֶחַד מַכֶּה אוֹתוֹ אוֹ לְיִשְֹרָאֵל אַחֵר וְאִ אֶפְשָׁר לְהַצִיל אֶת עַצְמוֹ אוֹ אֶת חֲבֵרוֹ מִיַד מַכֵּהוּ אֶלָּא עַל יְדֵי שֶׁיַכֶּה אוֹתוֹ, מֻתָּר לְהַכּוֹתוֹ.
 
 
-It is forbidden to strike your fellow Jew, and if you do strike him you are transgressing a Divine negative command, as it is said, "If the wicked man deserves to be beaten etc., he should be given forty stripes, he shall not exceed, lest he exceed."¹ 25:2,3. If the Torah is concerned not to strike a wicked person more than prescribed for his evil, all the more so does this apply to the striking of the righteous. Whoever raises his hand against another to strike him, even if he does not actually strike him, is called a *rasha* (wicked person) as it is said, "And he said to the *rasha:* 'Why will you strike your neighbor?'"² 2:13. It is not said, "Why have you struck," but "Why will you strike;" although he did not actually strike him, he is called a *rasha*. Whoever strikes his fellow Jew has been excommunicated by the early Sages. He can not be counted as one of a quorum of ten required for the performance of sacred rituals, until *Beis Din* releases him from excommunication, upon his acceptance to abide by their decisions.³ 420:1. *Smah* 420:4 says that from the *Ramah* we learn that even now, one who does this is automatically excommunicated, by virtue of this ancient ruling, and requires a *Beis Din* of three to annull it. *Chasam Sofer* Responsa 182 says that nowadays if we were to follow the example of the early Sages, we would not be able to deal with the majority of the population. However, if someone strikes you or a fellow Jew, and you are unable to save yourself or your fellow Jew from the attacker unless you strike him, you are permitted to strike him.
+It is forbidden to strike your fellow Jew, and if you do strike him you are transgressing a Divine negative command, as it is said, "If the wicked man deserves to be beaten etc., he should be given forty stripes, he shall not exceed, lest he exceed."¹ If the Torah is concerned not to strike a wicked person more than prescribed for his evil, all the more so does this apply to the striking of the righteous. Whoever raises his hand against another to strike him, even if he does not actually strike him, is called a *rasha* (wicked person) as it is said, "And he said to the *rasha:* 'Why will you strike your neighbor?'"² It is not said, "Why have you struck," but "Why will you strike;" although he did not actually strike him, he is called a *rasha*. Whoever strikes his fellow Jew has been excommunicated by the early Sages. He can not be counted as one of a quorum of ten required for the performance of sacred rituals, until *Beis Din* releases him from excommunication, upon his acceptance to abide by their decisions.³ However, if someone strikes you or a fellow Jew, and you are unable to save yourself or your fellow Jew from the attacker unless you strike him, you are permitted to strike him.
 
 footnotes:
-¹ Deuteronomy
-² Exodus
-³ Ramah
+¹ Deuteronomy 25:2,3.
+² Exodus 2:13.
+³ Ramah 420:1. Smah 420:4 says that from the Ramah we learn that even now, one who does this is automatically excommunicated, by virtue of this ancient ruling, and requires a Beis Din of three to annull it. Chasam Sofer Responsa 182 says that nowadays if we were to follow the example of the early Sages, we would not be able to deal with the majority of the population.
 
 
 ###### Kitzur Shulchan Arukh 184:2
@@ -360,10 +360,10 @@ You must be careful not to throw pieces of broken glass and the like in any plac
 אִם יֵשׁ לִשְׁכֵנוֹ חֳלִי הָרֹאשׁ, רַחֲמָנָא לִצְּלָן, וְקוֹל הַהַכָּאָה מַזִּיק לוֹ, לֹא יכְתּוֹשׁ אֲפִלּוּ בְבֵיתוֹ רִיפוֹת וְכַיוֹצֵא בָהֶן, דְּבָרִים שֶׁקּוֹל הַכָּאָתָם מַגִּיעַ לְבֵית שְׁכֵנוֹ וּמַזִּיק לוֹ.
 
 
-If your neighbor suffers from a headache, which may be aggravated by the noise of hammering, you are forbidden to pound grits even in your own house, or anything similar to them, should the sound of their pounding carry to your neighbor's house and cause him harm.⁴ says the reason is because it is easier for you to remove the causative factor, than it is for him to move.
+If your neighbor suffers from a headache, which may be aggravated by the noise of hammering, you are forbidden to pound grits even in your own house, or anything similar to them, should the sound of their pounding carry to your neighbor's house and cause him harm.⁴
 
 footnotes:
-⁴ This is included among the things that are not permitted, even if you were living in your house before your neighbor moved there. Ashri
+⁴ This is included among the things that are not permitted, even if you were living in your house before your neighbor moved there. Ashri says the reason is because it is easier for you to remove the causative factor, than it is for him to move.
 
 
 ###### Kitzur Shulchan Arukh 184:5
@@ -385,10 +385,10 @@ There are many more things that are forbidden because they cause harm to your ne
 הַמַּבְעִית אֶת חֲבֵרוֹ, כְּגוֹן שֶׁצָּעַק עָלָיו מֵאֲחֲרָיו אוֹ שֶׁנִּרְאָה לוֹ בַּאֲפֵלָה וְכַיּוֹצֵא בָזֶה, חַיָב בְּדִינֵי שָׁמָיִם.
 
 
-If you frighten someone, such as by suddenly screaming behind him, or by appearing suddenly before him in the dark, or anything similar, you will be answerable to the Heavenly court.⁵. (*Shulchan Aruch* 420:32)
+If you frighten someone, such as by suddenly screaming behind him, or by appearing suddenly before him in the dark, or anything similar, you will be answerable to the Heavenly court.⁵
 
 footnotes:
-⁵ If you touched him while you did it, you are obliged to pay in Beis Din
+⁵ If you touched him while you did it, you are obliged to pay in Beis Din. (Shulchan Aruch 420:32)
 
 
 ###### Kitzur Shulchan Arukh 184:7
@@ -410,12 +410,12 @@ If you injure your neighbor, although you paid the injured person all that you o
 הָרוֹאֶה אֶת חֲבֵרוֹ בְּצָרָה, רַחְמָנָא לִצְּלָן, וְיָכוֹל לְהַצִּילוֹ הוּא בְעַצְמוֹ אוֹ לִשְׂכֹּר אֲחֵרִים לְהַצִּילוֹ, חַיָב לִטְרֹחַ וְלִשְׂכֹּר וּלְהַצִּילוֹ, וְחוֹזֵר וְנִפְרָע מִמֶּנּוּ אִם יֶשׁ לוֹ. וְאִם אֵין לוֹ, מִכָּל מָקוֹם לֹא יִמָּנַע בִּשְׁבִיל זֶה, וְיַצִּילֶנּוּ בְמָמוֹן שֶׁלּוֹ. וְאִם נִמְנַע, עוֹבֵר עַל לֹא תַעֲמֹד עַל דַּם רֵעֶךָ. וְכֵן אִם שָׁמַע מֵאֵיזֶה רְשָׁעִים מְחַשְׁבִים רָעָה עַל חֲבֵרוֹ אוֹ טוֹמְנִים לוֹ פַח וְלֹא גִלָּה אָזְנוֹ לְהוֹדִיעוֹ, אוֹ שֶׁיָכוֹל לְפַיְסָם בְּמָמוֹן בִּגְלַל חֲבֵרוֹ וּלְהָסִיר מַה שֶׁבִּלְבָבָם וְלֹא פַיְסָם, וְכַיּוֹצֵא בַּדְבָרִים אֵלּוּ, עוֹבֵר עַל לֹא תַעֲמֹד עַל דַּם רֵעֶךָ. וְכָל הַמְקַיֵם נֶפֶשׁ אַחַת מִיִשְֹרָאֵל, כְּאִלּוּ קִיֵם עוֹלָם מָלֵא (וְעַיֵּן יורה דעה סִימָן קנח).
 
 
-If you see that your neighbor is in trouble, and you are able to save him, or to hire others to save him, you are obliged to trouble yourself or to hire others to save him. If he has the money to pay, you may ask him to repay the money you spent to save him. If he does not have the money, nevertheless, you may not shirk your duty because of this, and you must save him at your own expense. If you refuse to do so, you are guilty of transgressing the negative command, "Do not stand idly by when the blood of your neighbor [is in danger]."⁶ 19:16. Likewise, if you hear wicked people devising a plot against your fellow Jew, or setting a trap for him, and you did not reveal it to him, or if you were able to appease them with money on his behalf, and thereby cause them to discard their plot, and you did not appease them, and other matters similar to this, you are guilty of transgressing the negative command, "Do not stand idly by when the blood of your neighbor" is in danger.⁶ 19:16. He who saves one Jewish life is considered as if he had saved the whole world.⁷ 37a.
+If you see that your neighbor is in trouble, and you are able to save him, or to hire others to save him, you are obliged to trouble yourself or to hire others to save him. If he has the money to pay, you may ask him to repay the money you spent to save him. If he does not have the money, nevertheless, you may not shirk your duty because of this, and you must save him at your own expense. If you refuse to do so, you are guilty of transgressing the negative command, "Do not stand idly by when the blood of your neighbor [is in danger]."⁶ Likewise, if you hear wicked people devising a plot against your fellow Jew, or setting a trap for him, and you did not reveal it to him, or if you were able to appease them with money on his behalf, and thereby cause them to discard their plot, and you did not appease them, and other matters similar to this, you are guilty of transgressing the negative command, "Do not stand idly by when the blood of your neighbor" is in danger.⁶ He who saves one Jewish life is considered as if he had saved the whole world.⁷
 
 footnotes:
-⁶ Leviticus
-⁶ Leviticus
-⁷ Maseches Sanhedrin
+⁶ Leviticus 19:16.
+⁶ Leviticus 19:16.
+⁷ Maseches Sanhedrin 37a.
 
 
 ###### Kitzur Shulchan Arukh 184:9
@@ -454,12 +454,12 @@ footnotes:
 מְעֻבֶּרֶת שֶׁהִיא מַקְשָה לֵילֵד, כָּל זְמַן שֶהָעֻבָּר בְּתוֹךְ מֵעֶיהָ, מֻתָּרִין לְחַתְּכוֹ בֵּין בְסַם בֵּין בְּיָד, שֶׁכֹּל שֶׁלֹּא יָצָא לַאֲוִיר הָעוֹלָם, אֵין שֵׁם נֶפֶשׁ עָלָיו. וּבִשְׁבִיל לְהַצִּיל אֶת הָאֵם, מֻתָּרִין לְחַתְּכוֹ, מִשׁוּם דַּהֲוֵי לֵהּ כְּמוֹ רוֹדֵף אַחַר חֲבֵרוֹ לְהָרְגוֹ. אֲבָל כְּשֶׁהוֹצִיא רֹאשׁוֹ, אֵין נוֹגְעִין בּוֹ, שֶׁאֵין דּוֹחִין נֶפֶשׁ מִפְּנֵי נֶפֶשׁ, וְזֶהוּ טִבְעוֹ שֶׁל עוֹלָם.
 
 
-When a woman has severe complications in childbirth, so long as the fetus is unborn, it may be destroyed, either with medicine or with instruments; for as long as it is unborn it is not considered a living soul; and in order to save the [life of the] mother, it is permitted to destroy it; for it is like someone attempting to take the life of another.¹⁰ However, as soon as its head protrudes,¹¹ Responsa Vol. 3:8.) it must not be touched, for one life is not to be sacrificed to save another, and this is the way of nature.¹² 425:8.)
+When a woman has severe complications in childbirth, so long as the fetus is unborn, it may be destroyed, either with medicine or with instruments; for as long as it is unborn it is not considered a living soul; and in order to save the [life of the] mother, it is permitted to destroy it; for it is like someone attempting to take the life of another.¹⁰ However, as soon as its head protrudes,¹¹ it must not be touched, for one life is not to be sacrificed to save another, and this is the way of nature.¹²
 
 footnotes:
 ¹⁰ It is permitted to kill the attacker in order to save the life of the victim.
-¹¹ If the feet emerged first, the birth of most of its body is the criteria. (Punim Meiros
-¹² Therefore, we do not view this as an attack of the child on its mother’s life. (See Rambam, Smah
+¹¹ If the feet emerged first, the birth of most of its body is the criteria. (Punim Meiros Responsa Vol. 3:8.)
+¹² Therefore, we do not view this as an attack of the child on its mother’s life. (See Rambam, Smah 425:8.)
 
 
 
@@ -484,13 +484,13 @@ If you borrow or rent an animal or other articles from your neighbor, you are no
 מִצְוָה לָתֵת שְׂכַר פְּעֻלַּת שָׂכִיר בִּזְמַנּוֹ. וְאִם אֵחַר, עוֹבֵר בְּלֹא תַעֲשֶׂה, שֶׁנֶאֱמַר, בְּיוֹמוֹ תִתֵּן שְׂכָרוֹ וְלֹא תָבוֹא עָלָיו הַשֶׁמֶשׁ. וּכְמוֹ כֵן מִצְוָה לָתֵת שְׂכַר בְּהֵמָה אוֹ כְלִי בִּזְמַנּוֹ. וְאִם אַחֲרוֹ, עוֹבֵר בְּלָאו, שֶנֶּאֱמַר, לֹא תַעֲשׂק שָׂכִיר עָנִי וְאֶבְיוֹן וְגוֹ' בְּיוֹמוֹ תִתֵּן שְׂכָרוֹ. וְאֵיזֶהוּ זְמַנּוֹ. אִם כָּלְתָה הַמְּלָאכָה בַּיּוֹם, זְמַנּוֹ כָּל הַיּוֹם. וְאִם עָבַר הַיּוֹם וְלֹא נָתַן לוֹ, עוֹבֵר עַל בְּיוֹמוֹ תִתֵּן שְׂכָרוֹ וְלֹא תָבוֹא עָלָיו הַשֶׁמֶשׁ. וְאִם כָּלְתָה הַמְּלָאכָה לְאַחַר שֶׁיָצָא הַיוֹם וְנִכְנַס הַלַּיְלָה, זְמַנוֹ כָּל הַלָּיְלָה. עָבַר הַלַּיְלָה וְלֹא נָתַן לוֹ, עוֹבֵר עַל לֹא תָלִין פְּעֻלַת שָׂכִיר אִתְּךָ עַד בֹּקֶר. וְכֵן שְׂכִיר שָׁבוּעַ, שְׂכִיר חֹדֶשׁ, שְׂכִיר שָׁנָה, יָצָא מִמְּלַאכְתּוֹ בַיוֹם, יֶשׁ לוֹ זְמָן כָּל הַיוֹם. יָצָא מִמְּלַאכְתּוֹ בַלַּיְלָה, יֶשׁ לוֹ זְמָן כָּל הַלַּיְלָה וְלֹא יוֹתֵר.
 
 
-It is a mitzvah to pay the wages of a hired workman on time, and if you delay such payment, you are transgressing a negative commandment, as it is said, "On the same day you shall give him his wages, and the sun shall not go down on it."¹ 24:15. It is also a mitzvah to pay for the hire of an animal or a utensil at the proper time, and if you delay such payment, you are transgressing a negative command, as it is said "You shall not oppress a hired worker who is poor and needy etc., in the same day you must give his wage."² 24:14. What is the proper time? If he finished his work during the day, he should be paid before the end of that day. If the day has passed and you still did not pay him, you are transgressing the mitzvah of "In the same day you should give him his wage, and the sun shall not go down on it."¹ 24:15. If he finished his work during the evening, he should be paid during that night. If the night passed and you had not paid him, you are transgressing the negative command, "The wages of your worker shall not abide with you (all the night) until the morning."³ 19:13. Similarly, a workman who is hired by the week, or month, or year, if he has finished his work during the day, he should be paid during that day; if he finished during the night, he should be paid during that night and not later.
+It is a mitzvah to pay the wages of a hired workman on time, and if you delay such payment, you are transgressing a negative commandment, as it is said, "On the same day you shall give him his wages, and the sun shall not go down on it."¹ It is also a mitzvah to pay for the hire of an animal or a utensil at the proper time, and if you delay such payment, you are transgressing a negative command, as it is said "You shall not oppress a hired worker who is poor and needy etc., in the same day you must give his wage."² What is the proper time? If he finished his work during the day, he should be paid before the end of that day. If the day has passed and you still did not pay him, you are transgressing the mitzvah of "In the same day you should give him his wage, and the sun shall not go down on it."¹ If he finished his work during the evening, he should be paid during that night. If the night passed and you had not paid him, you are transgressing the negative command, "The wages of your worker shall not abide with you (all the night) until the morning."³ Similarly, a workman who is hired by the week, or month, or year, if he has finished his work during the day, he should be paid during that day; if he finished during the night, he should be paid during that night and not later.
 
 footnotes:
-¹ Deuteronomy
-² Deuteronomy
-¹ Deuteronomy
-³ Leviticus
+¹ Deuteronomy 24:15.
+² Deuteronomy 24:14.
+¹ Deuteronomy 24:15.
+³ Leviticus 19:13.
 
 
 ###### Kitzur Shulchan Arukh 185:3
@@ -512,12 +512,12 @@ Also, if you gave your garment to a tailor to repair, for a set price, and the t
 אֵינוֹ עוֹבֵר משּׁוּם בַּל תָּלִין וְלֹא תָבוֹא עָלָיו הַשֶּׁמֶשׁ, אֶלָּא אִם כֵּן תְּבָעוֹ הַשָּׂכִיר וְיֶשׁ לוֹ מָעוֹת לִתֵּן לוֹ. אֲבָל אִם לֹא תְבָעוֹ הַשָּׂכִיר, אוֹ שֶׁתְּבָעוֹ וְאֵין לוֹ מָעוֹת, אֵינוֹ עוֹבֵר. וּמִכָּל מָקוֹם מִדַּת חֲסִידוּת הִיא לִלְווֹת וְלִפְרֹעַ לַשָּׂכִיר בִּזְמַנּוֹ, כִּי הוּא עָנִי וְאֵלָיו הוּא נוֹשֵׁא אֶת נַפְשׁוֹ. וּמִי שֶׁדַּרְכּוֹ שֶׁלֹּא לִפְרֹעַ לַפּוֹעֲלִים עַד לְאַחַר הַחֶשְׁבּוֹן, אֲפִלּוּ תָבְעוּ מִמֶּנּוּ דָבָר מֻעָט שֶׁבְּוַדַּאי מַגִּיעַ לָהֶם, מִכָּל מָקוֹם אֵינוֹ עוֹבֵר, שֶׁכֵּיוָן שֶׁיָדוּעַ שֶׁדַּרְכּוֹ כֵן, עַל דַּעַת כֵּן נִשְׂכְּרו אֶצְלוֹ.
 
 
-You have not transgressed the law of: "The wages of your worker shall not abide with you"³ 19:13. [or the law of] "That the sun shall not go down on it,"¹ 24:15. unless the worker demands his wages, and you have the money to pay him. But if the worker did not demand his wages, or he demanded his wages but you do not have the money, you are not in violation of the law. Nevertheless,⁴—*Ariz’l*. a scrupulous person will borrow money to pay his worker in the proper time, for he is poor and sets his heart upon his wage. If your system is not to pay the workers until after a certain sum is due, even if they demand a small sum, which they have undoubtedly already earned, nevertheless, (if you refuse to give it to them), you are not guilty of transgressing the law, since it is known that this is your system of payment, and on such condition they hired themselves out to you.
+You have not transgressed the law of: "The wages of your worker shall not abide with you"³ [or the law of] "That the sun shall not go down on it,"¹ unless the worker demands his wages, and you have the money to pay him. But if the worker did not demand his wages, or he demanded his wages but you do not have the money, you are not in violation of the law. Nevertheless,⁴ a scrupulous person will borrow money to pay his worker in the proper time, for he is poor and sets his heart upon his wage. If your system is not to pay the workers until after a certain sum is due, even if they demand a small sum, which they have undoubtedly already earned, nevertheless, (if you refuse to give it to them), you are not guilty of transgressing the law, since it is known that this is your system of payment, and on such condition they hired themselves out to you.
 
 footnotes:
-³ Leviticus
-¹ Deuteronomy
-⁴ Shulchan Aruch Horav
+³ Leviticus 19:13.
+¹ Deuteronomy 24:15.
+⁴ Shulchan Aruch Horav—Ariz’l.
 
 
 ###### Kitzur Shulchan Arukh 185:5
@@ -528,12 +528,12 @@ footnotes:
 שָׂכִיר שֶׁעָשָׂה מְלָאכָה לְבַעַל הַבַּיִת וְהִפְסִידָהּ, אֲפִלּוּ בִפְשִׁיעָה, בְּאֹפֶן שֶׁעַל פִּי הַדִין הוּא חַיָב בְּתַשְׁלוּמִין, מִצְוָה עַל בַּעַל הַבַּיִת לְהִכָּנֵס עִמּוֹ לִפְנִים מִשׁוּרַת הַדִּין וְלִמְחוֹל לוֹ, שֶׁנֶּאֱמַר, לְמַעַן תֵּלֵךְ בְּדֶרֶךְ טוֹבִים. וְאִם הַשָׂכִיר עָנִי הוּא וְאֵין לוֹ מַה יֹּאכַל, מִצְוָה לִתֵּן לוֹ שְׂכָרוֹ, שֶׁנֶּאֶמַר, וְאָרְחוֹת צַדִּיקִים תִּשְׁמֹר. וְזֶה הוּא אֹרַח צַדִּיקִים, לִשְׁמֹר דֶרֶךְ ה' לַעֲשׂוֹת צְדָקָה וּמִשְׁפָּט לִפְנִים מִשׁוּרַת הַדִּין.
 
 
-If a hired workman was working for you, and spoiled the article on which he had worked, even if it was caused by his negligence, in a manner in which he is legally bound to make reparation, it is a mitzvah for you to waive your legal rights, and release him from liability, as it is said: "That you may walk in the way of good men."⁵ 2:20. If the worker is a poor man, and has no food, it is a mitzvah to give him his wages, as it is said, "And keep the paths of the righteous."⁵ 2:20. and the path of the righteous is to keep the way of Hashem, to practice charity and justice, to an even greater degree than is required by law.⁶ 83a.
+If a hired workman was working for you, and spoiled the article on which he had worked, even if it was caused by his negligence, in a manner in which he is legally bound to make reparation, it is a mitzvah for you to waive your legal rights, and release him from liability, as it is said: "That you may walk in the way of good men."⁵ If the worker is a poor man, and has no food, it is a mitzvah to give him his wages, as it is said, "And keep the paths of the righteous."⁵ and the path of the righteous is to keep the way of Hashem, to practice charity and justice, to an even greater degree than is required by law.⁶
 
 footnotes:
-⁵ Proverbs
-⁵ Proverbs
-⁶ See Maseches Baba Metziah
+⁵ Proverbs 2:20.
+⁵ Proverbs 2:20.
+⁶ See Maseches Baba Metziah 83a.
 
 
 ###### Kitzur Shulchan Arukh 185:6
@@ -544,10 +544,10 @@ footnotes:
 כְּדֶרֶךְ שֶׁבַּעַל הַבַּיִת מֻזְהָר שֶׁלֹּא לִגְזֹל שְׂכַר הֶעָנִי וְלֹא לְאַחֲרוֹ, כָּךְ הֶעָנִי מֻזְהָר שֶׁלֹא יִבָּטֵל מִמְּלֶאכֶת בַּעַל הַבָּיִת. וְחַיָב לַעֲבוֹד בְּכָל כֹּחוֹ, כְּמוֹ שֶׁאָמַר יַעֲקֹב אָבִינוּ עָלָיו הַשָׁלוֹם, כִּי בְּכָל כֹּחִי עָבַדְתִּי אֶת אֲבִיכֶן. לְפִיכָךְ אֵין הַפּוֹעֵל רַשַּׁאי לַעֲשׂוֹת מְלָאכָה בַלַּיְלָה וּלְהַשְׂכִּיר עַצְמוֹ בַיּוֹם, (שֶׁכְּבָר נֶחֱלַשׁ מֵהַלַּיְלָה), וְכֵן אֵינוֹ רַשַּׁאי לַעֲשׂוֹת מְלָאכָה בִּבְהֶמְתּוֹ בַלַּיְלָה וּלְהַשְׂכִּירָהּ בַּיוֹם. וְאֵין הַפּוֹעֵל רַשַּׁאי לְהַרְעִיב וּלְסַגֵּף עַצְמוֹ, שֶׁהֲרֵי מַחֲלִישׁ כֹּחוֹ וְלֹא יוּכַל לַעֲשׂוֹת מְלֶאכֶת בַּעַל הַבִַּיִת כָּרָאוּי. וְכֵן הוּא דִּין הַמְלַמֵּד (עַיֵּן לְעֵיל סִימָן קסה סָעִיף יב).
 
 
-Just as the employer is admonished not to rob the worker of his wages, and not to delay payment, so is the worker admonished not to cheat his employer by wasting time at work. He must work with all his strength [ability,] as our father, Jacob, peace unto him, said, "That I served your father with all my strength."⁷ 31:6. Therefore, a worker is not permitted to work all night, and hire himself out during the day because he has been weakened by the night work. Similarly, it is not permitted to work your animal at night and hire it out for work during the day. A worker is not permitted to starve or afflict himself, for this weakens his physical strength, and he will not be able to do the work for his employer properly. This law applies also to a teacher. (see Chapter 165:12)
+Just as the employer is admonished not to rob the worker of his wages, and not to delay payment, so is the worker admonished not to cheat his employer by wasting time at work. He must work with all his strength [ability,] as our father, Jacob, peace unto him, said, "That I served your father with all my strength."⁷ Therefore, a worker is not permitted to work all night, and hire himself out during the day because he has been weakened by the night work. Similarly, it is not permitted to work your animal at night and hire it out for work during the day. A worker is not permitted to starve or afflict himself, for this weakens his physical strength, and he will not be able to do the work for his employer properly. This law applies also to a teacher. (see Chapter 165:12)
 
 footnotes:
-⁷ Genesis
+⁷ Genesis 31:6.
 
 
 
@@ -561,10 +561,10 @@ footnotes:
 כָּל הַמּוֹנֵעַ אֶת הַבְּהֵמָה מִלֶּאֱכֹל בִּשְׁעַת מְלַאכְתָּהּ, לוֹקֶה, שֶׁנֶּאֱמַר, לֹא תַחְסֹם שׁוֹר בְּדִישׁוֹ. אֶחָד שׁוֹר וְאֶחָד כָּל מִינֵי בְהֵמָה וְחַיָה, בֵּין טְמֵאִים בֵּין טְהוֹרִים, וְאֶחָד הַדִּישָׁה וְאֶחָד כָּל שְׁאָר מְלָאכוֹת שֶׁל גִּדּוּלֵי קַרְקַע. וְלֹא נֶאֱמַר שׁוֹר בְּדִישׁוֹ, אֶלָא בַּהֹוֶה. וַאֲפִלּוּ חֲסָמָהּ בְּקוֹל, דְהַיְנוּ שֶׁצָּעַק עָלֶיהָ וְעַל יְדֵי זֶה לֹא תֹאכַל, חַיַב מַלְקוֹת.
 
 
-Anyone who prevents an animal from eating while working is liable to be punished by flogging as it is said, "You shall not muzzle the ox when it is threshing."¹ 25:4. It is immaterial whether it is an ox, or any other animal or beast, whether unclean or clean, whether it is threshing or any other work concerned with produce of the ground. The Torah mentions the ox and threshing only because it speaks of the usual circumstance. Even if it is muzzled by voice, that is, it is shouted at, and is thus prevented from eating, it is punishable by flogging.
+Anyone who prevents an animal from eating while working is liable to be punished by flogging as it is said, "You shall not muzzle the ox when it is threshing."¹ It is immaterial whether it is an ox, or any other animal or beast, whether unclean or clean, whether it is threshing or any other work concerned with produce of the ground. The Torah mentions the ox and threshing only because it speaks of the usual circumstance. Even if it is muzzled by voice, that is, it is shouted at, and is thus prevented from eating, it is punishable by flogging.
 
 footnotes:
-¹ Deuteronomy
+¹ Deuteronomy 25:4.
 
 
 ###### Kitzur Shulchan Arukh 186:2
@@ -586,10 +586,10 @@ A Jew who threshes (grain) even with an animal belonging to a non-Jew, and even 
 אִם הַבְּהֵמָה אֵינָהּ יְכוֹלָה לֶאֱכֹל, מִפְּנֵי שֶׁהִיא צְמֵאָה, צָרִיךְ לְהַשְׁקוֹתָהּ.
 
 
-If the animal is unable to eat because it is thirsty, you must give it to drink.² 338:6)
+If the animal is unable to eat because it is thirsty, you must give it to drink.²
 
 footnotes:
-² This, however, is not punishable by flogging. (Shulchan Aruch
+² This, however, is not punishable by flogging. (Shulchan Aruch 338:6)
 
 
 ###### Kitzur Shulchan Arukh 186:4
@@ -614,10 +614,10 @@ If an animal is working with something which would be harmful to its intestines,
 הָרוֹאֶה אֲבֵדַת יִשְֹרָאֵל, חַיָב לִטַּפֵּל בָּהּ לַהֲשִׁיבָהּ לִבְעָלֶיהָ, שֶׁנֶּאֱמַר, הָשֵב תְּשִׁיבֵם. וְכֵן כָּל מָמוֹן שֶׁל חֲבֵרוֹ שֶׁאָדָם יָכוֹל לְהַצִּיל שֶׁלֹּא יֹּאבַד, חַיָב לְהַצִּיל, וְהוּא בִּכְלַל הֲשָׁבַת אֲבֵדָה.
 
 
-If you see an article that was lost by a Jew, it is your duty to care for it, and return it to its owner, as it is said, "You shall surely return them."¹ 22:1. Similarly, any of your neighbor's property, that you are able to save from destruction, you are obliged to do so, for this is included in the mitzvah of returning a lost article.
+If you see an article that was lost by a Jew, it is your duty to care for it, and return it to its owner, as it is said, "You shall surely return them."¹ Similarly, any of your neighbor's property, that you are able to save from destruction, you are obliged to do so, for this is included in the mitzvah of returning a lost article.
 
 footnotes:
-¹ Deuteronomy
+¹ Deuteronomy 22:1.
 
 
 ###### Kitzur Shulchan Arukh 187:2
@@ -628,10 +628,10 @@ footnotes:
 אַף עַל פִּי שֶׁמִּן הַדִין בְּמָקוֹם שֶׁרֹב גּוֹיִם מְצוּיִים, אֲפִלוּ נָתַן בָּהּ יִשְֹרָאֵל סִימָן, אֵינוֹ חַיָב לְהַחֲזִיר, מִשּׁוּם דְמִסְּתָמָא כְּבָר נִתְיָאֵשׁ הֵימֶנָּה, מִכָּל מָקוֹם טוֹב וְיָשָׁר לַעֲשׂוֹת לִפְנִים מִשּׁוּרַת הַדִּין לְהַחֲזִיר לְיִשְֹרָאֵל שֶׁנָּתַן בָּהּ סִימָן. וְכוֹפִין עַל זֶה. וְאִם הַמּוֹצֵא הוּא עָנִי, וּבַעַל הָאֲבֵדָה הוּא עָשִׁיר, אֵינוֹ צָרִיךְ לַעֲשׂוֹת לִפְנִים מִשּׁוּרַת הַדִין. וּבְמָקוֹם שֶׁיֵשׁ דִּינָא דְמַלְכוּתָא לְהַחֲזִיר אֲבֵדָה, חַיָב בְּכָל עִנְיָן לְהַחֲזִיר.
 
 
-Although according to *halachah*, in a place where the majority of the people are non-Jewish, even if the Jew identifies it you are not obliged to return it to him, because we assume he already had despaired of its recovery, nevertheless, it is good and proper to do more than the *halachah* requires, and return it to the Jew who identifies it; and we force him to do this.² 259—*Raviah* If the finder is a poor man, and the owner of the article is wealthy, the finder is not obligated to do more than the *halachah* requires. In a place where you are required by civil law to return a lost article, you must return it in all circumstances.
+Although according to *halachah*, in a place where the majority of the people are non-Jewish, even if the Jew identifies it you are not obliged to return it to him, because we assume he already had despaired of its recovery, nevertheless, it is good and proper to do more than the *halachah* requires, and return it to the Jew who identifies it; and we force him to do this.² If the finder is a poor man, and the owner of the article is wealthy, the finder is not obligated to do more than the *halachah* requires. In a place where you are required by civil law to return a lost article, you must return it in all circumstances.
 
 footnotes:
-² Shach
+² Shach 259—Raviah
 
 
 ###### Kitzur Shulchan Arukh 187:3
@@ -642,10 +642,10 @@ footnotes:
 כָּל הַמּוֹצֵא אֲבֵדָה, בֵּין שֶׁיֵשׁ בָּהּ סִימָן בֵּין שֶׁאֵין בָּהּ סִימָן, אִם מְצָאָהּ דֶּרֶךְ הַנָּחָה, כְּגוֹן טַלִּית וְקַרְדֹּם בְּצַד הַגָּדֵר, וַאֲפִלּוּ יֵשׁ לְהִסְתַּפֵּק אִם הִנִּיחָם שָׁם בְּכַוָּנָה אוֹ אִבְּדָם שָׁם, אָסוּר לִגַּע בָּהֶם.
 
 
-If you find an article regardless if it has an identification mark or not, if upon finding it, it was apparent that it had been placed there, such as a garment or an ax, that was left at the side of a fence;³ 260:10, *Shach-Poskim*. Otherwise, if it is in a totally unprotected place and bears a mark of identification, you must take it and return it to its owner. If it bears no mark, you may take it for yourself. If you found it in a place that is partially protected, if it bears a mark, you must take it and return it to its owner. If it bears no mark, you must not touch it; just leave it there (*Ramah* 260:10). If in the last instance you picked it up, the *Ramah* says you must hold it until *Eliyohu*, the prophet, comes and reveals who the owner is. (*Shach* 260:32) and even if it is doubtful whether they were purposely placed there, or lost there, it is forbidden to touch them.
+If you find an article regardless if it has an identification mark or not, if upon finding it, it was apparent that it had been placed there, such as a garment or an ax, that was left at the side of a fence;³ and even if it is doubtful whether they were purposely placed there, or lost there, it is forbidden to touch them.
 
 footnotes:
-³ Or any other place where it is protected. Ramah
+³ Or any other place where it is protected. Ramah 260:10, Shach-Poskim. Otherwise, if it is in a totally unprotected place and bears a mark of identification, you must take it and return it to its owner. If it bears no mark, you may take it for yourself. If you found it in a place that is partially protected, if it bears a mark, you must take it and return it to its owner. If it bears no mark, you must not touch it; just leave it there (Ramah 260:10). If in the last instance you picked it up, the Ramah says you must hold it until Eliyohu, the prophet, comes and reveals who the owner is. (Shach 260:32)
 
 
 ###### Kitzur Shulchan Arukh 187:4
@@ -739,12 +739,12 @@ When you return the deposit, you should not return it to any member of the depos
 מִי שֶׁפָּגַע בַּחֲבֵרוֹ בַּדֶּרֶךְ וּבְהֶמְתּוֹ רוֹבֶצֶת תַּחַת מַשָּׂאָהּ, בֵּין שֶׁהָיָה עָלֶיהָ מַשָּׂא הָרָאוּי לָהּ, בֵּין שֶׁהָיָה עָלֶיהָ יוֹתֵר מִמַּה שֶׁרָאוּי לָהּ, הֲרֵי זֶה מְצֻוֶה לְסַיְעוֹ לִפְרֹק מֵעָלֶיהָ, שֶׁנֶּאֱמַר, עָזֹב תַּעֲזֹב עִמּוֹ. וּלְאַחַר שֶׁפָּרַק, לֹא יַנִּיחַ אֶת חֲבֵרוֹ בְּצַעַר וְיֵלֵךְ לוֹ, אֶלָּא יַעֲזוֹר לוֹ לַחֲזוֹר וְלִטְעוֹן עָלֶיהָ, שֶׁנֶּאֱמַר, הָקֵם תָּקִים. וְאִם הִנִּיחַ אֶת חַבֵרוֹ וְלֹא פָרַק וְלֹא טָעַן, בִּטֵּל מִצְוַת עֲשֵׂה וְעָבַר עַל מִצְוַת לֹא תַעֲשֶׂה, שֶׁנֶּאֱמַר, לֹא תִרְאֶה אֶת חֲמוֹר אָחִיךָ וְגוֹ'.
 
 
-If you meet your neighbor on the road and his animal is lying underneath its load, whether its burden was a proper load for it, or it was burdened with a load that was too heavy for it, it is a mitzvah to assist him to unload the burden, as it is said, "You shall surely help him."¹ 23:5. After you have helped unload the burden, you should not leave your neighbor in distress, and go on your way, but you should help him reload it, as it is said, "You shall surely help him lift it up again."² 22:4. If you leave your neighbor, and did not help him in unloading and loading, you have neglected to perform an affirmative command, and have transgressed a negative command, as it is said, "You shall not see the donkey of your neighbor [or his ox fallen down by the way and conceal yourself.]"² 22:4.
+If you meet your neighbor on the road and his animal is lying underneath its load, whether its burden was a proper load for it, or it was burdened with a load that was too heavy for it, it is a mitzvah to assist him to unload the burden, as it is said, "You shall surely help him."¹ After you have helped unload the burden, you should not leave your neighbor in distress, and go on your way, but you should help him reload it, as it is said, "You shall surely help him lift it up again."² If you leave your neighbor, and did not help him in unloading and loading, you have neglected to perform an affirmative command, and have transgressed a negative command, as it is said, "You shall not see the donkey of your neighbor [or his ox fallen down by the way and conceal yourself.]"²
 
 footnotes:
-¹ Exodus
-² Deuteronomy
-² Deuteronomy
+¹ Exodus 23:5.
+² Deuteronomy 22:4.
+² Deuteronomy 22:4.
 
 
 ###### Kitzur Shulchan Arukh 189:2
@@ -755,11 +755,11 @@ footnotes:
 פָּרַק וְטָעַן וְחָזַר וְנָפַל, חַיָב לִפְרֹק וְלִטְעֹן פַּעַם אַחֶרֶת, וַאֲפִלּוּ מֵאָה פְעָמִים, שֶׁנֶּאֱמַר, עָזֹב תַּעֲזֹב, הָקֵם תָּקִים עִמּוֹ. לְפִיכָךְ צָרִיךְ לֵילֵךְ עִמּוֹ עַד פַּרְסָה, שֶׁמָּא יִצְטָרֵךְ לוֹ, אֶלָּא אִם כֵּן אוֹמֵר לוֹ בַּעַל הַמַּשָּׂא, אֵינִי צָרִיךְ לָךְ.
 
 
-If after you helped to unload and reload, the animal fell down again, you must help unload and reload again, even a hundred times, as it is said, "You shall surely help"¹ 23:5. (and) "You shall surely help him lift it up."² 22:4. Therefore, you must go with him a distance of a *parsah*,³ as he might need your help again, unless the owner of the load tells you, "I no longer need your help."
+If after you helped to unload and reload, the animal fell down again, you must help unload and reload again, even a hundred times, as it is said, "You shall surely help"¹ (and) "You shall surely help him lift it up."² Therefore, you must go with him a distance of a *parsah*,³ as he might need your help again, unless the owner of the load tells you, "I no longer need your help."
 
 footnotes:
-¹ Exodus
-² Deuteronomy
+¹ Exodus 23:5.
+² Deuteronomy 22:4.
 ³ See Glossary.
 
 
@@ -793,13 +793,13 @@ If the animal belongs to a non-Jew, and the non-Jew was driving the animal, whet
 כְּתִיב, כִּי תִרְאֶה חֲמוֹר שׂנַאֲךָ רֹבֵץ תַּחַת מַשָּׂאוֹ וְגוֹ', שׂוֹנֵא זֶה לֹא מֵהַגּוֹיִם הוּא, (שֶׁהֲרֵי אֵינָם בְּמִצְוַת טְעִינָה וּפְרִיקָה, אֶלָּא מִשּׁוּם צַעַר בַּעֲלֵי חַיִּים), אֶלָּא מִיִשְֹרָאֵל. וְהֵיאַךְ יִהְיֶה יִשְֹרָאֵל שׂוֹנֵא לְיִשְֹרָאֵל, וְהַכָּתוּב אוֹמֵר, לֹא תִשְׂנָא אֶת אָחִיךָ בִּלְבָבֶךָ. אָמְרוּ חֲכָמִים, כְּגוֹן שֶׁהוּא לְבַדּוֹ רָאָהוּ שֶׁעָבַר עֲבֵרָה, וְהִתְרָה בוֹ וְלֹא חָזַר, הֲרֵי מְצֻוֶּה לִשְׂנֹאתוֹ עַד שֶׁיַעֲשֶה תְשׁוּבָה וְיָשׁוּב מֵרִשְׁעָתוֹ. וְאַף עַל פִּי שֶׁעֲדַיִן לֹא עָשָׂה תְשׁוּבָה, אִם מְצָאוֹ בְּצַעַר עַל מַשָּׂאוֹ, מִצְוָה לִפְרֹק וְלִטְעֹן עִמּוֹ וְלֹא יַנִּיחֶנּוּ כָּךְ, כִּי שֶׁמָּא יִשְׁהֶה בִּשְׁבִיל מָמוֹנוֹ וְיָבוֹא לִידֵי סַכָּנָה, וְהַתּוֹרָה הִקְפִּידָה עַל נַפְשׁוֹת יִשְֹרָאֵל, בֵּין רְשָׁעִים בֵּין צַדִּיקִים, מֵאַחַר שֶׁהֵם נִלְוִים אֶל ה' וּמַאֲמִינִים בְעִקַּר הַדָּת, שֶׁנֶּאֱמַר, אֱמוֹר אֲלֵיהֶם חַי אָנִי נְאֻם ה' אֱלֹהִים אִם אֶחְפֹּץ בְּמוֹת הָרָשָׁע כִּי אִם בְּשׁוּב רָשָׁע מִדַרְכּוֹ וְחָיָה.
 
 
-It is written,⁴ 23:5. "If you see the donkey of your enemy lying under its burden," etc. This "enemy" does not refer to a non-Jew. (They are not included in the command regarding loading and unloading, unless the animal suffers), but it refers to a Jew. And how can one Jew hate another Jew since the Torah states, "You shall not hate your brother in your heart"?⁵ 19:17. The Sages said: "For instance: if you actually saw him transgress a law, and warned him against it, and he did not desist, it is a mitzvah to hate him until he repents,⁶ 113b. and abandons his wickedness. Even though he has not yet repented, if you find him in distress on the account of his load, it is a mitzvah to help him unload and reload, and not leave him without help, for he may stay there out of concern for his money and may endanger his life." The Torah is concerned regarding Jewish lives, whether they are wicked or righteous, so long as they cleave to Hashem, and believe in the principal tenets of our religion, as it is said, "Say to them: as I live says *Hashem Elokim*, I do not desire the death of the wicked, but that the wicked turn from his way and live."⁷ 33:11.
+It is written,⁴ "If you see the donkey of your enemy lying under its burden," etc. This "enemy" does not refer to a non-Jew. (They are not included in the command regarding loading and unloading, unless the animal suffers), but it refers to a Jew. And how can one Jew hate another Jew since the Torah states, "You shall not hate your brother in your heart"?⁵ The Sages said: "For instance: if you actually saw him transgress a law, and warned him against it, and he did not desist, it is a mitzvah to hate him until he repents,⁶ and abandons his wickedness. Even though he has not yet repented, if you find him in distress on the account of his load, it is a mitzvah to help him unload and reload, and not leave him without help, for he may stay there out of concern for his money and may endanger his life." The Torah is concerned regarding Jewish lives, whether they are wicked or righteous, so long as they cleave to Hashem, and believe in the principal tenets of our religion, as it is said, "Say to them: as I live says *Hashem Elokim*, I do not desire the death of the wicked, but that the wicked turn from his way and live."⁷
 
 footnotes:
-⁴ Exodus
-⁵ Leviticus
-⁶ See Maseches Pesachim
-⁷ Ezekiel
+⁴ Exodus 23:5.
+⁵ Leviticus 19:17.
+⁶ See Maseches Pesachim 113b.
+⁷ Ezekiel 33:11.
 
 
 ###### Kitzur Shulchan Arukh 189:6
@@ -824,12 +824,12 @@ If a group was traveling together, and it happened to one of them that the legs 
 מִצְוַת עֲשֵׂה לַעֲשׂוֹת מַעֲקֶה לְגַגּוֹ, שֶׁנֶּאֱמַר, וְעָשִׂיתָ מַּעֲקֶה לְגַגֶּךָ. גֹּבַהּ הַמַּעֲקֶה אֵינוֹ פָּחוֹת מֵעֲשָׂרָה טְפָחִים, וִיהֵא חָזָק כְּדֵי שֶׁיִשָׁעֵן אָדָם עָלָיו וְלֹא יִפּוֹל. גַגּוֹת שֶׁלָּנוּ שֶׁאֵין מִשְׁתַּמְשִׁין בָּהֶם, פְּטוּרִין. וְאָמְנָם לֹא הַגַּג בִּלְבַד חַיָב בַּמַּעֲקֶה, אֶלָּא כָּל דָּבָר שֶׁיֶשׁ בּוֹ סַכָּנָה, שֶׁיִכָּשֵל בּוֹ אָדָם וְיָמוּת, חַיָב בְּמַעֲקֶה וְתִקּוּן. וְכָל הַמַּנִּיחוֹ בְּלִי מַעֲקֶה, בִּטֵל מִצְוַת עֲשֵׂה וְעָבַר עַל לֹא תַעֲשֶׂה, שֶׁנֶּאֱמַר, וְלֹא תָשִׂים דָּמִים בְּבֵיתֶךָ. כְּגוֹן מִי שֶׁיֶשׁ לוֹ בּוֹר בְּתוֹךְ חֲצֵרוֹ, חַיָב לַעֲשֹוֹת לוֹ חֻלְיָא גְּבוֹהָה עֲשָׂרָה טְפָחִים אוֹ לַעֲשׂוֹת לוֹ כִּסּוּי שֶׁלֹא יִפּוֹל בּוֹ אָדָם.
 
 
-It is an affirmative mitzvah to make a fence around the rooftop of your house, as it is said, "And you shall make a fence for your roof."¹ 22:8. The height of the fence must not be less than ten *tefachim* [high],² and it should be so strong that if a man leans against it, it will not fall. The roofs of our houses, which we do not use, are exempt from this law. Indeed, not only rooftops require a fence, but any place where there is danger that a person could meet a fatal accident must have a fence and or other protection. Anyone who leaves it without a fence violates an affirmative precept and transgresses a negative precept, as it is said, "You shall not bring blood upon your house."³ 22:8. For instance, if there is a hole (well) in your property, you are obligated to make a fence around it, [that is at least] ten *tefachim* high, or you must cover it so that no one will fall in to it.
+It is an affirmative mitzvah to make a fence around the rooftop of your house, as it is said, "And you shall make a fence for your roof."¹ The height of the fence must not be less than ten *tefachim* [high],² and it should be so strong that if a man leans against it, it will not fall. The roofs of our houses, which we do not use, are exempt from this law. Indeed, not only rooftops require a fence, but any place where there is danger that a person could meet a fatal accident must have a fence and or other protection. Anyone who leaves it without a fence violates an affirmative precept and transgresses a negative precept, as it is said, "You shall not bring blood upon your house."³ For instance, if there is a hole (well) in your property, you are obligated to make a fence around it, [that is at least] ten *tefachim* high, or you must cover it so that no one will fall in to it.
 
 footnotes:
-¹ Deuteronomy
+¹ Deuteronomy 22:8.
 ² See Glossary.
-³ Deuteronomy
+³ Deuteronomy 22:8.
 
 
 ###### Kitzur Shulchan Arukh 190:2
@@ -945,13 +945,13 @@ It is forbidden to tell a non-Jew to castrate our animals. According to some *Po
 אָמַר רַב יִצְחָק בְּרֵהּ דְּרַב יְהוּדָה, לְעוֹלָם יְבַקֵּשׁ אָדָם רַחֲמִים שֶׁלֹּא יֶחֱלֶה. שֶׁאִם חָלָה, אוֹמְרִים לוֹ, הָבֵא זְכוּת וְהִפָּטֵר. אָמַר מַר עֻקְבָא, מַאי קְרָאָהּ. כִּי יִפֹּל הַנּוֹפֵל מִמֶּנּוּ, מִמֶּנּוּ לְהָבִיא רְאָיָה. פֵּרוּשׁ, מֵאַחַר שֶׁהוּא נוֹפֵל, צָרִיךְ לִמְצוֹא מִמֶּנּוּ וּמִמַּעַשָיו רְאָיָה לִזְכוּת. עוֹד אִיתָא בַגְּמָרָא, חָשׁ בְּרֹאשּׁוֹ, יְהִי דוֹמֶה בְעֵינָיו כְּמִי שֶׁנְּתָנוּהוּ בְקוֹלָר. עָלָה לַמִּטָּה וְנָפַל לְמִשְּׁכָּב, יְהִי דוֹמֶה בְּעֵינָיו כְּמִי שֶהֶעֱלוּהוּ לְגַרְדּוֹם (מָקוֹם שֶׁדָּנִין דִּינֵי נְפָשׁוֹת) לִדוֹן, שֶכָּל הָעוֹלֶה לְגַרְדּוֹם לִדוֹן, אִם יֶשׁ לוֹ פְּרַקְלִיטִין גְּדוֹלִים, נִצּוֹל. וְאִם לָאו, אֵינוֹ נִצּוֹל. וְאֵלּוּ הֵן פְּרַקְלִיטִין שֶׁל אָדָם, תְּשׁוּבָה וּמַעֲשִׂים טוֹבִים. וַאֲפִלּוּ תְּשַׁע מֵאוֹת וְתִשְׁעִים וְתִשְׁעָה מְלַמְּדִים עָלָיו חוֹבָה, וְאֶחָד מְלַמֵּד עָלָיו זְכוּת, נִצּוֹל, שֶׁנֶּאֱמַר, אִם יֵשׁ עָלָיו מַלְאָךְ מֵלִיץ אֶחָד מִנִּי אָלֶף לְהַגִּיד לְאָדָם יָשְׁרוֹ, וַיְחֻנֶּנּוּ וַיֹּאמֶר, פְּדָעֵהוּ מִרֶדֶת שַׁחַת וְגוֹ'.
 
 
-Said *Rav Yitzchok* the son of *Rav Yehudah*, "One should always plead for mercy that he should not get sick, for if one falls sick, he is told, 'Demonstrate your merit and you will be acquitted.'" Said *Mar Ukva*, "From which verse in the Torah is this inferred?" From the verse, "Lest any man fall from (*mimenu*) there."¹ From within himself (*mimenu*) he must produce evidence; which means, since he has fallen, he must produce from within himself and from his deeds, evidence of his merit."² It is also stated in the Talmud,² "If a person has a headache he should view it as if he were put in chains. If he becomes ill and is confined to bed, he should view it as if he were placed onto a scaffold, (a place where capital cases are tried) for trial. Anyone who is placed onto the scaffold for trial, if he has great advocates, may be saved. But if he has none, he cannot be saved. These are the advocates of man: repentance and good deeds. Even if nine hundred and ninety-nine accuse him, and only one advocate defends him, he is saved, as it is said, "If there be for him an angel, an advocate, [even] one among a thousand, to vouch for man's uprightness, then he is gracious unto him, and says, 'Redeem him from going down to the pit.'"³ 33:23, 24.
+Said *Rav Yitzchok* the son of *Rav Yehudah*, "One should always plead for mercy that he should not get sick, for if one falls sick, he is told, 'Demonstrate your merit and you will be acquitted.'" Said *Mar Ukva*, "From which verse in the Torah is this inferred?" From the verse, "Lest any man fall from (*mimenu*) there."¹ From within himself (*mimenu*) he must produce evidence; which means, since he has fallen, he must produce from within himself and from his deeds, evidence of his merit."² It is also stated in the Talmud,² "If a person has a headache he should view it as if he were put in chains. If he becomes ill and is confined to bed, he should view it as if he were placed onto a scaffold, (a place where capital cases are tried) for trial. Anyone who is placed onto the scaffold for trial, if he has great advocates, may be saved. But if he has none, he cannot be saved. These are the advocates of man: repentance and good deeds. Even if nine hundred and ninety-nine accuse him, and only one advocate defends him, he is saved, as it is said, "If there be for him an angel, an advocate, [even] one among a thousand, to vouch for man's uprightness, then he is gracious unto him, and says, 'Redeem him from going down to the pit.'"³
 
 footnotes:
 ¹ Deuteronomy 22:8.
 ² Maseches Shabbos 32a.
 ² Maseches Shabbos 32a.
-³ Job
+³ Job 33:23, 24.
 
 
 ###### Kitzur Shulchan Arukh 192:2
@@ -962,11 +962,11 @@ footnotes:
 דָּרַשׁ רַבִּי פִּינְחָס בַּר חָמָא, כָּל מִי שֶׁיֵשׁ לוֹ חוֹלֶה בְּתוֹךְ בֵּיתוֹ, יֵלֵךְ אֵצֶל חָכָם וִיבַקֵּשׁ עָלָיו רַחֲמִים, שֶׁנֶּאֱמַר, חֲמַת מֶלֶךְ מַלְאֲכֵי מָוֶת, וְאִישׁ חָכָם יְכַפְּרֶנָּה. וְנוֹהֲגִין לָתֵת צְדָקָה לַעֲנִיִים בַּעֲדוֹ, כִּי תְּשׁוּבָה וּתְפִלָּה וּצְדָקָה, מַעֲבִירִין אֶת רֹעַ הַגְּזֵרָה. גַּם נוֹהֲגִין לְבָרֵךְ אֶת הַחוֹלִים בְּבֵית הַכְּנֶסֶת. וְאִם הוּא מְסֻכָּן, מְבָרְכִין אוֹתוֹ אֲפִלּוּ בְּשַׁבָּת וְיוֹם טוֹב. וְלִפְעָמִים מְשַׁנִּים אֶת שֵׁם הַחוֹלֶה, כִּי גַּם שִׁנּוּי הַשֵׁם, קוֹרֵעַ גְּזַר דִּינוֹ.
 
 
-Rabbi Pinchas, the son of Chama, expounded,⁴ 116. "Anyone who has a sick person in his house, should go to a Sage and ask him to plead for mercy on his behalf, as it is said, "The wrath of a king is like messengers of death. But a wise man will pacify it."⁵ 16:14. It is customary to give charity to the poor on a sick person's behalf, for repentance, prayer, and charity, avert the evil decree. It is also customary to bless the sick person in the synagogue, and if he is critically ill, we bless him even on Shabbos and Yom Tov. At times the name of the sick person is changed, for a change of name may also nullify the decree.
+Rabbi Pinchas, the son of Chama, expounded,⁴ "Anyone who has a sick person in his house, should go to a Sage and ask him to plead for mercy on his behalf, as it is said, "The wrath of a king is like messengers of death. But a wise man will pacify it."⁵ It is customary to give charity to the poor on a sick person's behalf, for repentance, prayer, and charity, avert the evil decree. It is also customary to bless the sick person in the synagogue, and if he is critically ill, we bless him even on Shabbos and Yom Tov. At times the name of the sick person is changed, for a change of name may also nullify the decree.
 
 footnotes:
-⁴ Maseches Bava Basrah
-⁵ Proverbs
+⁴ Maseches Bava Basrah 116.
+⁵ Proverbs 16:14.
 
 
 ###### Kitzur Shulchan Arukh 192:3
@@ -977,10 +977,10 @@ footnotes:
 הַתּוֹרָה נָתְנָה רְשׁוּת לָרוֹפֵא שֶׁיְרַפֵּא, שֶׁנֶּאֱמַר, וְרַפֹּא יְרַפֵּא. וְלָכֵן אֵין לוֹ לַחוֹלֶה לִסְמֹךְ עַל הַנֵּס, אֶלָּא חַיָב לְהִתְנַהֵג בְּדֶרֶךְ הָעוֹלָם לִקְרוֹא לְרוֹפֵא שֶׁיְרַפֵּהוּ. וּכְבָר כַּמָה חֲסִידֵי עוֹלָם נִתְרַפְּאוּ עַל יְדֵי רוֹפְאִים. וּמִי שֶׁמּוֹנֵעַ אֶת עַצְמוֹ מִלִּקְרוֹא לָרוֹפֵא, שְׁתַּיִם רָעוֹת הִנֵּהוּ עוֹשֶׂה, הָאַחַת, דְּאָסוּר לִסְמֹךְ עַל הַנֵּס בְּמָקוֹם שֶׁיֵּשׁ סַכָּנָה, וְדָבָר זֶה גּוֹרֵם שֶׁיִזָּכְרוּ עֲוֹנוֹתָיו בִּשְׁעַת חָלְיוֹ. וְעוֹד, דַּהֲוֵי יֻהֲרָא וְגֵאוֹת שֶׁסּוֹמֵךְ עַל צִדְקָתוֹ שֶׁיִתְרַפֵּא בְּדֶרֶךְ הַנֵּס. וְיֶשׁ לוֹ לִקְרוֹא לָרוֹפֵא הַיוֹתֵר מֻמְחֶה, וּבְכָל זֹאת לִבּוֹ יְהֵא לַשָׁמַיִם, וִיבַקֵּשׁ רַחֲמִים מֵאֵת הָרוֹפֵא הַנֶּאֱמָן יִתְבָּרַךְ שְׁמוֹ, וְאַךְ בּוֹ יִבְטַח לִבּוֹ (ברכי יוסף) (וְעַיֵּן לְעֵיל סִימָן סא סָעִיף ד).
 
 
-The Torah permits a doctor to heal the sick, as it is said "And he shall [pay] to have him healed properly."⁶ 21:19. Therefore, a sick person should not rely on a miracle, but is obliged to follow the accepted procedure and call a physician to heal him. Many of the world's pious men have been cured by physicians. A person who refrains from calling in a physician (for himself) commits two wrongs: For one, it is forbidden to rely on a miracle in a life-threatening situation. This behavior causes one's sins to be remembered at a time of illness. Secondly, it is arrogant and presumptuous to rely on your righteousness that you will be healed in some miraculous manner. You should call the most competent physician but with all that, your heart should be turned to Heaven, and pray for mercy from the Faithful Healer, blessed is His Name trusting in Him alone.
+The Torah permits a doctor to heal the sick, as it is said "And he shall [pay] to have him healed properly."⁶ Therefore, a sick person should not rely on a miracle, but is obliged to follow the accepted procedure and call a physician to heal him. Many of the world's pious men have been cured by physicians. A person who refrains from calling in a physician (for himself) commits two wrongs: For one, it is forbidden to rely on a miracle in a life-threatening situation. This behavior causes one's sins to be remembered at a time of illness. Secondly, it is arrogant and presumptuous to rely on your righteousness that you will be healed in some miraculous manner. You should call the most competent physician but with all that, your heart should be turned to Heaven, and pray for mercy from the Faithful Healer, blessed is His Name trusting in Him alone.
 
 footnotes:
-⁶ Exodus
+⁶ Exodus 21:19.
 
 
 ###### Kitzur Shulchan Arukh 192:4
@@ -1016,10 +1016,10 @@ footnotes:
 יֵשׁ אוֹמְרִים, דְּכָל אִסּוּרֵי הֲנָאָה מִדְּרַבָּנָן מֻתָּר לְהִתְרַפְּאוֹת בָּהֶן, אֲפִלּוּ חוֹלֶה שֶׁאֵין בּוֹ סַכָּנָה, וַאֲפִלּוּ כְּדֶרֶךְ הֲנָאָתָן (עַיֵּן לְעֵיל סִימָן מז סָעִיף ב), וּבִלְבַד שֶׁלֹּא יֹאכַל וְלֹא יִשְׁתֶּה אֶת הָאִסּוּר.
 
 
-Some *Poskim* say⁸ 154:3 and see *Shach*, note 14. that all things, the enjoyment of which is Rabbinically prohibited, are permitted to be used for a cure, even for one who is not critically ill, and even in the manner by which they are regularly enjoyed, provided he does not eat or drink the forbidden article.
+Some *Poskim* say⁸ that all things, the enjoyment of which is Rabbinically prohibited, are permitted to be used for a cure, even for one who is not critically ill, and even in the manner by which they are regularly enjoyed, provided he does not eat or drink the forbidden article.
 
 footnotes:
-⁸ See Shulchan Aruch Yoreh Deiah
+⁸ See Shulchan Aruch Yoreh Deiah 154:3 and see Shach, note 14.
 
 
 ###### Kitzur Shulchan Arukh 192:7
@@ -1077,13 +1077,13 @@ If you possess medication and your neighbor is ill and needs them, you are forbi
 כְּשֶׁחָלָה הָאָדָם, מִצְוָה עַל כָּל אָדָם לְבַקְרוֹ, שֶׁכֵּן מָצִינוּ בְּהַקָּדושׁ בָּרוּךְ הוּא שֶׁמְּבַקֵּר חוֹלִים, כְּמוֹ שֶׁדָּרְשׁוּ רַבּוֹתֵינוּ, זִכְרוֹנָם לִבְרָכָה, בְּפָסוּק וַיֵרָא אֵלָיו ה' בְּאֵלוֹנֵי מַמְרֵא, מְלַמֵּד שֶׁבָּא אֵלָיו לְבַקֵּר הַחוֹלֶה. הַקְּרוֹבִים וְהַחֲבֵרִים שֶׁרְגִילִים לִכָּנֵס לְבֵיתוֹ תָמִיד, הֵמָה הוֹלְכִים לְבַקְּרוֹ מִיָד כְּשֶׁשָּׁמְעוּ שֶׁהוּא חוֹלֶה. אֲבָל הָרְחוֹקִים שֶׁאֵינָם רְגִילִים בְּבֵיתוֹ, לֹא יִכָּנְסוּ מִיָד, כִּי הֵיכִי דְלָא לִתְרַע מַזָּלֵהּ לְהַטִּיל עָלָיו שֵׁם חוֹלֶה. וְאֵינָם נִכְנָסִים עַד לְאַחַר שְׁלשָׁה יָמִים. וְאִם קָפַץ עָלָיו הַחוֹלִי, גַּם הָרְחוֹקִים נִכְנָסִים מִיָד. אֲפִלּוּ הַגָּדוֹל, יֵלֵךְ לְבַקֵּר אֶת הַקָּטָן, וַאֲפִלּוּ כַּמָּה פְעָמִים בַּיוֹם. וְכָל הַמּוֹסִיף, הֲרֵי זֶה מְשֻׁבָּח, וּבִלְבַד שֶׁלֹּא יִהְיֶה לָטֹרַח עַל הַחוֹלֶה. הַשּׂוֹנֵא לֹא יְבַקֵּר אֶת שׂוֹנְאוֹ הַחוֹלֶה, וְלֹא יְנַחֲמֶנּוּ כְּשֶׁהוּא אָבֵל, שֶלֹּא יַחְשׂב שֶׁשָּׂמֵחַ לְאֵידוֹ. אֲבָל מֻתָּר לְלַוּותוֹ, וְלֵיכָּא לְמֵיחַשׁ, שֶׁיֹּאמְרוּ כִּי הוּא שָׂמֵחַ לְאֵידוֹ, בַּאֲשֶׁר זֶהוּ סוֹף כָּל אָדָם. (עַיֵן לְקַמָּן סִימָן רז סָעִיף ב, דְּהַחוֹלֶה אֵינוֹ צָרִיךְ לַעֲמֹד אֲפִלּוּ מִפְּנֵי נָשִׂיא. וְאִם רוֹצֶה לַעֲמֹד, אֵין אוֹמְרִים לוֹ שֵׁב).
 
 
-When a person is ill it is a mitzvah for everyone to visit him, for we find that the Holy One, Blessed is He, visits the sick, as our Sages of blessed memory,¹ 86b. explained the verse, "And God appeared unto him [Abraham] in the plains of *Mamre*,"² 18:1. teaching us that He came to visit Abraham when he was sick.³ Relatives and friends who are accustomed to visit him often, should go to visit him as soon as they hear of his illness. But casual acquaintances, who are not accustomed to visit him often, should not visit him immediately, so as not to deter his chances of recovery by labeling him as a sick person. They should therefore not visit Him until after three days. If, however, one becomes suddenly ill, even casual acquaintances should visit at once. Even a great man should visit a less important person, and even many times a day. The more often one visits, the more praiseworthy it is, providing it is not bothersome for the sick person. You should not visit your sick enemy, nor should you comfort him in his mourning, lest he think that you are rejoicing at his calamity. However, you may attend his funeral, for there is no concern that people will say that you are rejoicing at his downfall, since this is the end of every mortal. (In chapter 207:2 we learn that a sick person need not rise even before the *Nasi*,⁴ was recognized as the leader of all Jewry. but if he wishes to stand we do not tell him to remain seated.)
+When a person is ill it is a mitzvah for everyone to visit him, for we find that the Holy One, Blessed is He, visits the sick, as our Sages of blessed memory,¹ explained the verse, "And God appeared unto him [Abraham] in the plains of *Mamre*,"² teaching us that He came to visit Abraham when he was sick.³ Relatives and friends who are accustomed to visit him often, should go to visit him as soon as they hear of his illness. But casual acquaintances, who are not accustomed to visit him often, should not visit him immediately, so as not to deter his chances of recovery by labeling him as a sick person. They should therefore not visit Him until after three days. If, however, one becomes suddenly ill, even casual acquaintances should visit at once. Even a great man should visit a less important person, and even many times a day. The more often one visits, the more praiseworthy it is, providing it is not bothersome for the sick person. You should not visit your sick enemy, nor should you comfort him in his mourning, lest he think that you are rejoicing at his calamity. However, you may attend his funeral, for there is no concern that people will say that you are rejoicing at his downfall, since this is the end of every mortal. (In chapter 207:2 we learn that a sick person need not rise even before the *Nasi*,⁴ but if he wishes to stand we do not tell him to remain seated.)
 
 footnotes:
-¹ Maseches Bava Metzia
-² Genesis
+¹ Maseches Bava Metzia 86b.
+² Genesis 18:1.
 ³ After Abraham was circumcised he was ill.
-⁴ The Nasi
+⁴ The Nasi was recognized as the leader of all Jewry.
 
 
 ###### Kitzur Shulchan Arukh 193:2
@@ -1094,10 +1094,10 @@ footnotes:
 כְּשֶׁהַחוֹלֶה שׁוֹכֵב עַל הָאָרֶץ, לֹא יֵשֵׁב הַמְבַקֵּר עַל גַּבֵּי כִסֵּא שֶׁגָּבֹהַּ מִמֶּנּוּ, לְפִי שֶהַשְׁכִינָה לְמַעְלָה מְרַאֲשׁוֹתָיו שֶׁל חוֹלֶה, שֶׁנֶּאֱמַר, ה' יִסְעָדֶנוּ עַל עֶרֶשׂ דְוָי. אֲבָל כְּשֶׁהַחוֹלֶה שׁוֹכֵב בַּמִּטָּה, מֻתָּר לַמְבַקֵּר לֵישֵׁב עַל כִּסֵּא וְסַפְסָל (עַיֵן לְקַמָּן סִימָן רז סָעִיף ב).
 
 
-When the patient lies on the ground, the visitor may not sit upon a chair which is more elevated than he is, because the Divine Presence is above the head of the sick, as it is said, "*Hashem* will support him on the bed of his illness."⁵ 41:4. But when the patient lies in bed, the visitor may sit on a chair or a bench.
+When the patient lies on the ground, the visitor may not sit upon a chair which is more elevated than he is, because the Divine Presence is above the head of the sick, as it is said, "*Hashem* will support him on the bed of his illness."⁵ But when the patient lies in bed, the visitor may sit on a chair or a bench.
 
 footnotes:
-⁵ Psalms
+⁵ Psalms 41:4.
 
 
 ###### Kitzur Shulchan Arukh 193:3
@@ -1163,10 +1163,10 @@ If the sick man has young children, or if he has both young and grown-up childre
 חוֹלֶה שֶׁבִּקֵּש לַעֲשׂוֹת קַבָּלַת קִנְיָן לְחַזֵק אֶת הַצַוָּאָה, קוֹנִין מִמֶּנוּ אֲפִלּוּ בַּשַׁבָּת. וְכֵן אִם מְבַקֵּשׁ לִשְׁלֹחַ לִקְרוֹבָיו, מֻתָּר לִשְׂכֹּר גּוֹי בַּשַׁבָּת וּלְשָׁלְחוֹ (וְעַיֵּן לְעֵיל סִימָן צ סָעִיף יט).
 
 
-If the sick person wants to make a *Kinyan*⁶ is a legal form which binds an agreement. It is usually done by handing over an object from one to the other of the two contracting individuals. in order to confirm his will, it may be done even on Shabbos. Also, if he wants to send for his relatives, it is permitted to hire a non-Jew on Shabbos, and to send him to bring them.
+If the sick person wants to make a *Kinyan*⁶ in order to confirm his will, it may be done even on Shabbos. Also, if he wants to send for his relatives, it is permitted to hire a non-Jew on Shabbos, and to send him to bring them.
 
 footnotes:
-⁶ Kinyan
+⁶ Kinyan is a legal form which binds an agreement. It is usually done by handing over an object from one to the other of the two contracting individuals.
 
 
 ###### Kitzur Shulchan Arukh 193:9
@@ -1221,13 +1221,13 @@ A non-Jew may be visited during his illness, for the sake of maintaining harmoni
 תַּנְיָא בְּסִפְרֵי, רַבִּי נָתָן אוֹמֵר, וְאָשְׁמָה הַנֶּפֶשׁ הַהִיא וְהִתְוַדָּה, זֶה בָּנָה אָב עַל כָּל הַמֵּתִים שֶׁיִטָּעֲנוּ וִדּוּי. וְאִיתָא בַּמִּשְׁנָה, שֶכָּל הַמִּתְוָדֶּה יֶשׁ לוֹ חֵלֶק לָעוֹלָם הַבָּא, שֶׁכֵּן מָצִינוּ בְּעָכָן, שֶׁאָמַר לוֹ יְהוֹשֻׁעַ, בְּנִי שִׂים נָא כָבוֹד לַה' אֱלֹקֵי יִשְׂרָאֵל וְתֶן לוֹ תוֹדָה וְהַגֶּד נָא לִי מֶה עָשִׂיתָ אַל תְּכַחֵד מִמֶּנִּי. וַיַּעַן עָכָן אֶת יְהוֹשֻׁעַ וַיֹּאמַר אָמְנָה אָנֹכִי חָטָאתִי לַה אֱלֹקֵי יִשְׂרָאֵל וְכָזֹאת וְכָזֹאת עָשִׂיתִי. וּמִנַּיִן שֶׁכִּפֶּר לוֹ וִדּוּיוֹ. שֶׁנֶּאֱמַר, וַיֹּאמֶר יְהוֹשֻׁעַ מֶה עֲכַרְתָּנוּ יַעְכֳּרְךָ ה' בַּיּוֹם הַזֶּה, בַּיוֹם הַזֶּה אַתָּה עָכוּר, וְאִי אַתָּה עָכוּר לָעוֹלָם הַבָּא. לָכֵן חוֹלֶה שֶׁרוֹאִין בּוֹ שֶׁהוּא נוֹטֶה לָמוּת, מְסַבְּבִים עִמּוֹ בִּדְבָרִים וְאוֹמְרִים לוֹ, הִתְוַדֵּה וְאַל תִּדְאַג מִזֶּה, הַרְבֵּה הִתְוַדוּ וְעָמְדוּ מֵחָלְיָם וְהֵמָה בַּחַיִּים, וְהַרְבֵּה שֶׁלֹּא הִתְוַדּוּ וּמֵתוּ. וּבִשְׂכַר שֶׁאַתָּה מִתְוַדֶּה, אַתָּה חָי. וְכָל הַמִּתְוַדֶה, יֶשׁ לוֹ חֵלֶק לָעוֹלָם הַבָּא. וְאִם אֵינוֹ יָכוֹל לְהִתְוַדּוֹת בְּפִיו, יִתְוַדֶה בְּלִבּוּ. וְאִם יָכוֹל לְדַבֵּר אַךְ מְעַט, אוֹמְרִים לוֹ, אֱמֹר, תְּהֵא מִיתָתִי כַּפָּרָה עַל כָּל עֲוֹנוֹתָי. וְגַם יֹאמְרוּ לוֹ, שֶׁיְבַקֵּשׁ מְחִילָה מִכָּל אָדָם שֶׁחָטָא כְּנֶגְדּוֹ, בֵּין בְּמָמוֹן בֵּין בִּדְבָרִים. וְכָל אֵלוּ הַדְּבָרִים, אֵין אוֹמְרִים לוֹ, לֹא בִפְנֵי עַמֵּי הָאָרֶץ, וְלֹא בִּפְנֵי נָשִּׁים, וְלֹא בִּפְנֵי קְטַנִּים, שֶׁמָּא יִבְכוּ וְיִשְׁבְּרוּ לִבּוֹ.
 
 
-It is taught in the *Sifrei*,⁷ 5:6. Rabbi Nossan says, "The verse, 'and that person is guilty, they shall confess,'⁸ 5:6. teaches that all dying persons must confess." It is said in the *Mishnah*,⁹ 43a. "Everyone who confesses has a share in the World to Come, for so we find with Achar, to whom Joshua said, 'My son, please give glory to *Adonoy*, God of Yisrael, and confess to Him. Tell me what you have done, do not hide anything from me.'¹⁰ 7:19. Achar answered Joshua, and he said, 'Indeed I have sinned against *Adonoy*, God of Yisrael, and this is what I have done.'¹¹ How do we know his confession atoned for him? As it is said, 'Joshua said, "Why have you afflicted us? *Adonoy* will afflict you *this day*."'¹² *This day* you will be afflicted, but you will not be afflicted in the World to Come." Therefore if the visitors notice that the patient is near death, they should tactfully turn the conversation and say to him, "Make confession but don't be disturbed about it, for many have confessed and have recovered, and are alive, and many who did not confess have died. As a reward for your confession, you will be granted life, and all who confess have a share in the World to Come." If he cannot confess by word of mouth, he should confess with his heart. If he is able to speak only a few words, he should be told to say, "May my death be an atonement for all my sins." He should also be told to ask the forgiveness of all he had wronged, whether in money matters or with words. None of these words should be said to him in the presence of the unlearned, or in the presence of women or children, for it may cause them to weep and thereby break the heart of the sick man.
+It is taught in the *Sifrei*,⁷ Rabbi Nossan says, "The verse, 'and that person is guilty, they shall confess,'⁸ teaches that all dying persons must confess." It is said in the *Mishnah*,⁹ "Everyone who confesses has a share in the World to Come, for so we find with Achar, to whom Joshua said, 'My son, please give glory to *Adonoy*, God of Yisrael, and confess to Him. Tell me what you have done, do not hide anything from me.'¹⁰ Achar answered Joshua, and he said, 'Indeed I have sinned against *Adonoy*, God of Yisrael, and this is what I have done.'¹¹ How do we know his confession atoned for him? As it is said, 'Joshua said, "Why have you afflicted us? *Adonoy* will afflict you *this day*."'¹² *This day* you will be afflicted, but you will not be afflicted in the World to Come." Therefore if the visitors notice that the patient is near death, they should tactfully turn the conversation and say to him, "Make confession but don't be disturbed about it, for many have confessed and have recovered, and are alive, and many who did not confess have died. As a reward for your confession, you will be granted life, and all who confess have a share in the World to Come." If he cannot confess by word of mouth, he should confess with his heart. If he is able to speak only a few words, he should be told to say, "May my death be an atonement for all my sins." He should also be told to ask the forgiveness of all he had wronged, whether in money matters or with words. None of these words should be said to him in the presence of the unlearned, or in the presence of women or children, for it may cause them to weep and thereby break the heart of the sick man.
 
 footnotes:
-⁷ Sifrei, Numbers
-⁸ Numbers
-⁹ Maseches Sanhedrin
-¹⁰ Joshua
+⁷ Sifrei, Numbers 5:6.
+⁸ Numbers 5:6.
+⁹ Maseches Sanhedrin 43a.
+¹⁰ Joshua 7:19.
 ¹¹ Ibid 7:20.
 ¹² Ibid 7:25.
 
@@ -1254,11 +1254,11 @@ A brief form of confession [is as follows]: I avow unto You *Adonoy*, my God, an
 הַגּוֹסֵס (פֵּרוּשׁ, הַמַּעַלֶה לֵחָה בִּגְרוֹנוֹ מִפְּנֵי צָרוּת הֶחָזֶה, וְזֶה יִקְרֶה סָמוּךְ לַמִּיתָה, וּלְשׁוֹן גוֹסֵס הוּא מִלְּשׁוֹן מֵגִיס בִּקְדֵרָה, שֶׁהַלֵּחָה מִתְהַפֶּכֶת בִּגְרוֹנוֹ, כְּמוֹ הַמֵּגִיס בִּקְדֵרָה תוספת יום טוב, פרק א דערכין) הֲרֵי הוּא כְּחַי לְכָל דְבָרָיו. וְלָכֵן אָסוּר לִגַּע בּוֹ, שֶׁכָּל הַנּוֹגֵעַ בּוֹ, הֲרֵי זֶה שׁוֹפֵךְ דָמִים. לְמָה הַדָּבָר דּוֹמֶה. לְנֵּר מְטַפְטֵף, שֶׁכֵּיוָן שֶׁנּוֹגֵעַ בּוֹ אָדָם, מִיָד נִכְבֶּה. וְאַף עַל פִּי שֶׁהוּא גוֹסֵס זְמַן אָרֹךְ וְיֵשׁ צַעַר גָדוֹל לוֹ וְלִקְרוֹבָיו, מִכָּל מָקוֹם אָסוּר לִגְרֹם שֶׁיָמוּת מְהֵרָה, כְּגוֹן לְהַשְׁמִיט הַכַּר וְהַכֶּסֶת מִתַּחְתָּיו, מֵחֲמַת שֶׁאוֹמְרִים, שֶׁיֵשׁ נוֹצוֹת מִקְּצָת עוֹפוֹת שֶׁגּוֹרְמִים לְעַכֵּב אֶת הַמִּיתָה, אוֹ לָשׂוּם מַפְתְּחוֹת בֵּית הַכְּנֶסֶת תַּחַת רֹאשׁוֹ, כָּל זֶה אָסוּר. אֲבָל אִם יֵשׁ שָׁם דָּבָר שֶׁגּוֹרֵם עִכּוב יְצִיאַת הַנֶּפֶשׁ, כְּגוֹן קוֹל דוֹפֵק וְכַיּוֹצֵא בָזֶה, מֻתָּר לַהֲסִירוֹ, דְּאֵין בָּזֶה מַעֲשֶׂה, אֶלָּא שֶׁמֵּסִיר אֶת הַמּוֹנֵעַ וְאֵינוֹ נוֹגֵעַ בּוֹ.
 
 
-A person who is very near death is considered as a living being in every respect.¹ is forbidden to enter the house of a dying person. See Chapter 205:1 for details. It is, therefore, forbidden to touch him, for anyone who touches him is considered like one who sheds blood. To what can this be compared? To a dripping [flickering] candle, which becomes extinguished as soon as someone touches it. Even if he is critical over a long period, and he and his family are in great agony, it is, nevertheless, forbidden to hasten his death in any way.² Volume III Response 75, it is permitted to do so only if the majority of the doctors concur and the chief *Poseik* agrees. [It is forbidden] for example to remove a feathered pillow from under him, because some people say that feathers of certain birds defer death, or for example to place the keys to the synagogue under his head; all these things are forbidden. However, if there is something which prevents the departure of the soul, such as a pounding noise or something similar, it is permitted to remove it since this is not a direct act, but merely the removal of the deterrent [to his death], without touching the dying person.
+A person who is very near death is considered as a living being in every respect.¹ It is, therefore, forbidden to touch him, for anyone who touches him is considered like one who sheds blood. To what can this be compared? To a dripping [flickering] candle, which becomes extinguished as soon as someone touches it. Even if he is critical over a long period, and he and his family are in great agony, it is, nevertheless, forbidden to hasten his death in any way.² [It is forbidden] for example to remove a feathered pillow from under him, because some people say that feathers of certain birds defer death, or for example to place the keys to the synagogue under his head; all these things are forbidden. However, if there is something which prevents the departure of the soul, such as a pounding noise or something similar, it is permitted to remove it since this is not a direct act, but merely the removal of the deterrent [to his death], without touching the dying person.
 
 footnotes:
-¹ Nevertheless, a kohein
-² There is a question if it is permitted to give him a drastic, medicine that could either cure him or perhaps hasten his death. According to Shevus Yaakov
+¹ Nevertheless, a kohein is forbidden to enter the house of a dying person. See Chapter 205:1 for details.
+² There is a question if it is permitted to give him a drastic, medicine that could either cure him or perhaps hasten his death. According to Shevus Yaakov Volume III Response 75, it is permitted to do so only if the majority of the doctors concur and the chief Poseik agrees.
 
 
 ###### Kitzur Shulchan Arukh 194:2
@@ -1280,10 +1280,10 @@ Although it is forbidden to touch a dying person, nevertheless, if a fire breaks
 הָעוֹמְדִים אֵצֶל הַגּוֹסֵס, יַשְׁגִּיחוּ שֶׁלֹּא יוֹצִיא שׁוּם אֵבֶר חוּץ לַמִּטָּה, כְּמוֹ שֶׁנֶּאֱמַר בְּיַעֲקֹב, וַיֶאֱסֹף רַגְלָיו אֶל הַמִּטָּה. וְלָכֵן יַעֲמִידוּ כִּסְאוֹת אֵצֶל הַמִּטָּה, שֶלֹּא יוּכַל לְהוֹצִיא יָד אוֹ רָגֶל. וּמִכָּל מָקוֹם אִם לֹא עָשׂוּ כֵן וְהוֹצִיא, אָסוּר לִגַּע בּוֹ לְהַחֲזִירוֹ.
 
 
-Those who are attending the dying person, should see to it that no limb of his projects from his bed, as it is said concerning Jacob, "And he gathered up his feet to the bed."³ 49:33. Therefore, they should place chairs at [the side of] the bed, so that he cannot extend a hand or foot outside it. Nevertheless, if this was not done, and his hand or foot was extended, it is forbidden to touch him in order to put it back.
+Those who are attending the dying person, should see to it that no limb of his projects from his bed, as it is said concerning Jacob, "And he gathered up his feet to the bed."³ Therefore, they should place chairs at [the side of] the bed, so that he cannot extend a hand or foot outside it. Nevertheless, if this was not done, and his hand or foot was extended, it is forbidden to touch him in order to put it back.
 
 footnotes:
-³ Genesis
+³ Genesis 49:33.
 
 
 ###### Kitzur Shulchan Arukh 194:4
@@ -1294,10 +1294,10 @@ footnotes:
 כֵּיוָן שֶׁנָּטָה אָדָם לָמוּת, אֵין שׁוּם אָדָם רַשַּׁאי לִפָּרֵד מִמֶּנּוּ, שֶׁלֹא תֵצֵא נַפְשׁוֹ וְהוּא יְחִידִי, מִפְּנֵי שֶׁהַנֶפֶשׁ מִשְׁתּוֹמֶמֶת בְּשָׁעָה שֶׁיוֹצֵאת מִן הַגּוּף, וּמִצְוָה לַעֲמֹד עַל הָאָדָם בִּשְׁעַת יְצִיאַת נְשָׁמָה, שֶׁנֶאֱמַר, וִיחִי עוֹד לָנֶצַח לֹא יִרְאֶה הַשָּׁחַת כִּי יִרְאֶה חֲכָמִים יָמוּתוּ, וְגוֹ'. וְרָאוּי לְקַבֵּץ עֲשָׂרָה, שֶׁיִהְיוּ בִּשְׁעַת יְצִיאַת נְשָׁמָה, וְלֹא יַעַסְקוּ, חס וְשָׁלוֹם, בְּדְבָרִים בְּטֵלִים אֶלָא יַעַסְקוּ בַּתּוֹרָה וּבַתְּהִלִּים וּבִשְׁאָר מִזְמוֹרִים, כִּמְסֻדָּר בְּסֵפֶר מַעֲבַר יַבֹּק. וְנוֹהֲגִין לְהַדְלִיק נֵרוֹת בִּפְנֵי הַגּוֹסֵס.
 
 
-From the moment that his death is imminent, no one is permitted to leave him, so that his soul does not depart when he is alone, because the soul is shocked as it departs from the body. It is a mitzvah to stand by a person, as the soul is departing from him, as it is said, "Shall he then live forever, shall he never see the grave? For he sees that wise men die, etc."⁴ 49:10–11. It is proper to gather ten adult males to be present at the departure of the soul. They must not God forbid engage in idle talk, rather they should engage in Torah subjects, and in the recitation of Psalms and other supplication, as arranged in the *seifer, Maavar Yabbok*. It is customary to light candles in the presence of a dying person.
+From the moment that his death is imminent, no one is permitted to leave him, so that his soul does not depart when he is alone, because the soul is shocked as it departs from the body. It is a mitzvah to stand by a person, as the soul is departing from him, as it is said, "Shall he then live forever, shall he never see the grave? For he sees that wise men die, etc."⁴ It is proper to gather ten adult males to be present at the departure of the soul. They must not God forbid engage in idle talk, rather they should engage in Torah subjects, and in the recitation of Psalms and other supplication, as arranged in the *seifer, Maavar Yabbok*. It is customary to light candles in the presence of a dying person.
 
 footnotes:
-⁴ Psalms
+⁴ Psalms 49:10–11.
 
 
 ###### Kitzur Shulchan Arukh 194:5
@@ -1319,10 +1319,10 @@ After the departure of the soul, a light feather is placed at his nostrils. If i
 וְכָל הָעוֹמְדִין עַל הַמֵּת בִּשְׁעַת יְצִיאַת נְשָׁמָה, חַיָבִין לִקְרֹעַ. הָא לְמַה זֶּה דוֹמֶה, לְסֵפֶר תּוֹרָה שֶׁנִּשְׂרָף, שֶׁאֵין רֵיק בְּיִשְֹרָאֵל שֶׁאֵין בּוֹ תּוֹרָה וּמִצְוֹת. וַאֲפִלּוּ עַל קָטֹן שֶׁלָּמַד מִקְרָא אוֹ עַל אִשָּׁה חַיָבִין לִקְרֹעַ. וַאֲפִלוּ הָיָה זֶה הַמֵּת לִפְעָמִים עוֹשֶׂה עֲבֵרָה לְתֵּאָבוֹן, חַיָבִין לִקְרֹעַ עָלָיו. אֲבָל אִם הָיָה רָגִיל לַעֲשׂוֹת עֲבֵרָה, אֲפִלּוּ רַק לְתֵאָבוֹן, הֲרֵי זֶה בִּכְלַל הַפּוֹרְשִׁים מִדַּרְכֵי הַצִּבּוּר, שֶׁאֵין קוֹרְעִין עָלָיו. וּקְרִיעָה זוֹ שֶׁעַל הַמֵּת שֶׁאֵין מִתְאַבְּלִים עָלָיו אֶלָּא שֶׁקּוֹרְעִין מִפְּנֵי שֶׁעוֹמְדִין בִּשְׁעַת יְצִיאַת נְשָׁמָה, סַגֵּי בִּקְרִיאָה מֻעֶטֶת. וַאֲפִלּוּ מִן הַצַּד אוֹ בְּשׁוּלֵי הַבֶּגֶד סַגֵּי.
 
 
-All those attending the deceased when the soul departs, must tear their garments.⁵, our custom is that those who are present when the soul departs *do not tear* their garments. The reason is that we do not want the person to die alone, as people will not want to be present if it means tearing their garments. To what is this [death] compared? To the burning of a *Seifer* Torah, for there is no one in Yisrael who is [totally] void of Torah knowledge and the performance of mitzvos. Even at the death of a child who studied Scriptures, or at the death of a woman, the garments must be torn. Even if the deceased had at times committed a sin to satisfy his lustful desire, the garments must be torn at his death. However if the person committed a sin regularly, even though he did so only to satisfy his lustful desire, he is considered among those who have departed from the ways of the community, and the garments are not torn at his death. Regarding the tearing of the garments at the death of one for whom you are not a mourner, and you are tearing your garment only because you are present at the time of the soul's departure, it is sufficient if you make a slight tear, even at the side or at the hem.
+All those attending the deceased when the soul departs, must tear their garments.⁵ To what is this [death] compared? To the burning of a *Seifer* Torah, for there is no one in Yisrael who is [totally] void of Torah knowledge and the performance of mitzvos. Even at the death of a child who studied Scriptures, or at the death of a woman, the garments must be torn. Even if the deceased had at times committed a sin to satisfy his lustful desire, the garments must be torn at his death. However if the person committed a sin regularly, even though he did so only to satisfy his lustful desire, he is considered among those who have departed from the ways of the community, and the garments are not torn at his death. Regarding the tearing of the garments at the death of one for whom you are not a mourner, and you are tearing your garment only because you are present at the time of the soul's departure, it is sufficient if you make a slight tear, even at the side or at the hem.
 
 footnotes:
-⁵ According to Zohor L’Avrohom
+⁵ According to Zohor L’Avrohom, our custom is that those who are present when the soul departs do not tear their garments. The reason is that we do not want the person to die alone, as people will not want to be present if it means tearing their garments.
 
 
 ###### Kitzur Shulchan Arukh 194:7
@@ -1333,10 +1333,10 @@ footnotes:
 מַעֲצִמִין עֵינָיו שֶׁל הַמֵת. וּמִי שֶׁיֵשׁ לוֹ בָּנִים, יַעֲשֶׂה זֹאת בְּנוֹ, כְּמוֹ שֶׁנֶּאֱמַר, וְיוֹסֵף יָשִׁית יָדוֹ עַל עֵינֶיךָ. וְאִם יֵשׁ בְּכוֹר, יַעֲשֶׂה הוּא.
 
 
-The eyes of the deceased must be closed. If there are sons, it should be done by his son, as it is said, "Joseph shall place his hand upon your eyes."⁶ 46:4. If there is a firstborn son, he should do it.
+The eyes of the deceased must be closed. If there are sons, it should be done by his son, as it is said, "Joseph shall place his hand upon your eyes."⁶ If there is a firstborn son, he should do it.
 
 footnotes:
-⁶ Genesis
+⁶ Genesis 46:4.
 
 
 ###### Kitzur Shulchan Arukh 194:8
@@ -1369,12 +1369,12 @@ It is customary to pour out all the water from the vessels in the vicinity of th
 הַמְשַׁמֵּר אֶת הַמֵּת אֲפִלּוּ אֵינוֹ מֵתוֹ, פָּטוּר מִקְּרִיאת שְׁמַע וּמִתְּפִלָה וּמִכָּל מִצְוֹת הָאֲמוּרוֹת בַּתּוֹרָה, כִּי הָעוֹסֵק בְּמִצְוָה, פָּטוּר מִמִּצְוָה אַחֶרֶת (וְעַיֵּן לְקַמָּן סִימָן קצו סָעִיף ב). הָיוּ שְׁנַיִם, זֶה מְשַׁמֵר, וְזֶה קוֹרֵא וּמִתְפַּלֵּל.
 
 
-The person who guards the deceased,⁷ 71:12. even if he is not a mourner, is exempt from *Kerias Shema* and *Shemoneh Esrei*, and from all other mitzvos of the Torah,⁸, Ibid. for he who is engaged in the performance of a mitzvah is exempt from performing another mitzvah.⁹ 38:8, See *Mishnah Berurah*.) If there are two watchmen, [they should alternate] one of them should guard, while the other says *Krias Shema* and *Shemoneh Esrei*.
+The person who guards the deceased,⁷ even if he is not a mourner, is exempt from *Kerias Shema* and *Shemoneh Esrei*, and from all other mitzvos of the Torah,⁸ for he who is engaged in the performance of a mitzvah is exempt from performing another mitzvah.⁹ If there are two watchmen, [they should alternate] one of them should guard, while the other says *Krias Shema* and *Shemoneh Esrei*.
 
 footnotes:
-⁷ The deceased must be guarded from rodents. See Mishnah Beruch
-⁸ He is not permitted to be stringent in this matter. Mishnah Berurah
-⁹ This general rule applies only if the second mitzvah involves some extra effort, but if they can both be done without extra effort, both mitzvos should be performed. (Rema
+⁷ The deceased must be guarded from rodents. See Mishnah Beruch 71:12.
+⁸ He is not permitted to be stringent in this matter. Mishnah Berurah, Ibid.
+⁹ This general rule applies only if the second mitzvah involves some extra effort, but if they can both be done without extra effort, both mitzvos should be performed. (Rema 38:8, See Mishnah Berurah.)
 
 
 ###### Kitzur Shulchan Arukh 194:11
@@ -1385,10 +1385,10 @@ footnotes:
 אָסוּר לֶאֱכֹל בְּחֶדֶר שֶׁהַמֵת שָׁם, אִם לֹא עַל יְדֵי מְחִצָּה (כְּדִלְקַמָּן סִימָן קצו סָעִיף א). וַאֲפִלּוּ אֲכִילַת אַרְעַי. וַאֲפִלּוּ אֲכִילַת פֵּרוֹת אוֹ שְׁתִיַת מַיִם, אָסוּר. וּצְרִיכִין לְהַזְהִיר אֶת הַשׁוֹמְרִים עַל זֹאת. וְגַם אָסוּר לְבָרֵךְ שָׁם אֵיזוֹ בְרָכָה. (וְעַיֵּן לְקַמָּן סִימָן קצט סָעִיף טו)
 
 
-It is forbidden to eat [a meal] in the room where the deceased lies,¹⁰, Laws of mourning, 116.) unless there is a partition. It is even forbidden to have a snack, even to eat fruit or drink water is forbidden. It is necessary to instruct the guards about this. It is also forbidden to recite a berachah there.
+It is forbidden to eat [a meal] in the room where the deceased lies,¹⁰ unless there is a partition. It is even forbidden to have a snack, even to eat fruit or drink water is forbidden. It is necessary to instruct the guards about this. It is also forbidden to recite a berachah there.
 
 footnotes:
-¹⁰ It is also forbidden to smoke in that room. (Sdei Chemed
+¹⁰ It is also forbidden to smoke in that room. (Sdei Chemed, Laws of mourning, 116.)
 
 
 ###### Kitzur Shulchan Arukh 194:12
@@ -1478,11 +1478,11 @@ When tearing garments for all other deceased, it may be done by hand or with an 
 עַל כָּל הַמֵּתִים, אִם מַחֲלִיף בְּגָדָיו בְּתוֹךְ שִׁבְעָה, אֵינוֹ צָרִךְ לִקְרֹעַ בְּאֵלוּ שֶׁהוּא לוֹבֵשׁ עָתָּה. וְעַל אָבִיו וְאִמּוֹ, אִם הוּא מַחֲלִיף בְּגָדָיו בִּימֵי הַחֹל שֶׁבְּתוֹךְ שִׁבְעָה, צָרִיךְ לִקְרֹעַ בָּהֶם. אַךְ לִכְבוֹד שַׁבָּת, יַחֲלִיף בְּגָדָיו וְלֹא יִלְבַּשׁ אֶת הַבֶּגֶד הַקָּרוּעַ. וְאִם אֵין לוֹ בְּגָדִים אֲחֵרִים לְהַחֲלִיף, יַחֲזִיר אֶת הַקֶּרַע לַאֲחוֹרָיו. וְהָא דְמַחֲלִיף בַּשַׁבָּת, הַיְנוּ שֶׁלּוֹבֵשׁ בִּגְדֵי חֹל אֲחֵרִים. אֲבָל לִלְבּושׁ בִּגְדֵי שַׁבָּת, אָסוּר. (כְּדִלְקַמָּן סִימָן ריא סָעִיף י).
 
 
-For all other relatives, if the mourner changes his garments during the *shivah* period,⁵ he need not tear the garments, that he is now going to wear; but for his father or mother, if he changes garments during the weekdays of the *shivah* period, he must tear the garments into which he has changed. However, in honor of Shabbos, he should change garments, and not wear garments that are torn. If he has no other garments in which to change, he should turn the torn part backwards to conceal it. Changing garments for Shabbos in this instance, means putting on other weekday clothes, but he is forbidden to wear his usual Shabbos garments.⁶. *Radvaz* II 693, *Birkei Yosef* 400, Gra.
+For all other relatives, if the mourner changes his garments during the *shivah* period,⁵ he need not tear the garments, that he is now going to wear; but for his father or mother, if he changes garments during the weekdays of the *shivah* period, he must tear the garments into which he has changed. However, in honor of Shabbos, he should change garments, and not wear garments that are torn. If he has no other garments in which to change, he should turn the torn part backwards to conceal it. Changing garments for Shabbos in this instance, means putting on other weekday clothes, but he is forbidden to wear his usual Shabbos garments.⁶
 
 footnotes:
 ⁵ The seven days of mourning.
-⁶ Today the prevailing custom is to wear regular Shabbos clothing even on the first Shabbos of the Shivah
+⁶ Today the prevailing custom is to wear regular Shabbos clothing even on the first Shabbos of the Shivah. Radvaz II 693, Birkei Yosef 400, Gra.
 
 
 ###### Kitzur Shulchan Arukh 195:7
@@ -1580,11 +1580,11 @@ footnotes:
 בְּחֹל הַמּוֹעֵד, נוֹהֲגִים בִּמְדִינוֹת אֵלוּ, שֶׁאֵין קוֹרְעִין כִּי אִם עַל אָבִיו וְאִמוֹ, בֵּין בְּיוֹם הַקְּבוּרָה, בֵּין בְּיוֹם הַשְׁמוּעָה, וַאֲפִלּוּ בִּשְׁמוּעָה רְחוֹקָה. אַךְ אִם מֵתוּ אָבִיו אוֹ אִמּוֹ בְּיוֹם טוֹב, הוֹאִיל וְנִדְחֲתָה הַקְּרִיעָה, לֹא יִקְרַע בְּחֹל הַמּוֹעֵד עַד לְאַחַר הָרֶגֶל כְּשֶׁמַּתְחִיל לְהִתְאַבֵּל. וְעַל שְׁאָר קְרוֹבִים, אֵין קוֹרְעִין בְּחֹל הַמּוֹעֵד עַד לְאַחַר הָרֶגֶל. אַךְ אִם שָׁמַע בְּחֹל הַמּוֹעֵד שְׁמוּעָה קְרוֹבָה, שֶׁלְּאַחַר יוֹם טוֹב תְּהֵא רְחוֹקָה, בְּכִי הַאי גַּוְנָא יִקְרַע בְּחֹל הַמּוֹעֵד. (אִסּוּר שְׂרִיטָה וְקָרְחָה עַל הַמֵּת, כָּתוּב בְּסִימָן קסט).
 
 
-When death occurs on *Chol Hamoed*, it is the custom in these areas,⁹ ¹⁰ quotes from *Rema* (547:6) that the Jews of *Ashkenaz* have the custom not to tear garments except for a father or mother (as the Kitzur Shuchan Aruch wrote). *Mishah Berurah* then defines *Ashkenaz* as the area of Germany-Austria, and says that in Poland the custom is to tear the garments for all relatives on *Chol Hamoed*. In places where there is no established custom, the garments should be torn for all relatives. (See *Mishnah Berurah* 547:17, 16, 11.) to tear the garments only for father or mother, whether it is the day of burial or the day when he heard even delayed news of their death.¹¹ However, if his father or mother died on Yom Tov, since the tearing of the garments had been postponed, he should not tear them on *Chol Hamoed*, [but wait] until after Yom Tov when the period of mourning begins. But for all other relatives, the garments are not torn on *Chol Hamoed*, until after the Yom Tov. However, if he heard on *Chol Hamoed, current news* of their death, which will become *delayed news* if he waits till after Yom Tov, in such an instance, he should tear his garments on *Chol Hamoed*.
+When death occurs on *Chol Hamoed*, it is the custom in these areas,⁹ ¹⁰ to tear the garments only for father or mother, whether it is the day of burial or the day when he heard even delayed news of their death.¹¹ However, if his father or mother died on Yom Tov, since the tearing of the garments had been postponed, he should not tear them on *Chol Hamoed*, [but wait] until after Yom Tov when the period of mourning begins. But for all other relatives, the garments are not torn on *Chol Hamoed*, until after the Yom Tov. However, if he heard on *Chol Hamoed, current news* of their death, which will become *delayed news* if he waits till after Yom Tov, in such an instance, he should tear his garments on *Chol Hamoed*.
 
 footnotes:
 ⁹ The author of Kitzur Shulchan Aruch refers to the areas of Hungary-Czechoslovakia.
-¹⁰ Mishnah Berurah
+¹⁰ Mishnah Berurah quotes from Rema (547:6) that the Jews of Ashkenaz have the custom not to tear garments except for a father or mother (as the Kitzur Shuchan Aruch wrote). Mishah Berurah then defines Ashkenaz as the area of Germany-Austria, and says that in Poland the custom is to tear the garments for all relatives on Chol Hamoed. In places where there is no established custom, the garments should be torn for all relatives. (See Mishnah Berurah 547:17, 16, 11.)
 ¹¹ See details, below chapter 206.
 
 
@@ -1599,11 +1599,11 @@ footnotes:
 מִי שֶׁמֵּת לוֹ מֵת שֶׁהוּא חַיָב לְהִתְאַבֵּל עָלָיו, הֲרֵי זֶה אוֹנֵן עַד לְאַחַר הַקְּבוּרָה. לֹא יִנְהַג קַלּוּת רֹאשׁ, כְּדֵי שֶׁלֹּא יֹאמְרוּ עַל הַמֵּת, שֶׁהָיָה אָדָם קַל וְלָכֵן אֵין זֶה טָרוּד בִּקְבוּרָתוֹ וּבְאֶבְלוֹ וְאֵינוֹ חוֹשֵׁשׁ בְמִיתָתוֹ. וְזֶהוּ גְּנַאי גָּדוֹל לַמֵּת, וְהוּא בִּכְלַל לוֹעֵג לָרָשׁ, אֶלָּא יִתְרָאֶה לַכֹּל, שֶׁהוּא טָרוּד וְנִבְהָל עַל מִיתָתוֹ וּקְבוּרָתוֹ. לֹא יֹאכַל בַּחֶדֶר שֶׁהַמֵּת בּוֹ, אֶלָּא בְּחֶדֶר אַחֵר. וְאִם אֵין לוֹ חֶדֶר אַחֵר, יֹאכַל בְּבֵית חֲבֵרוֹ. וְאִם אֵין לוֹ בֵּית חָבֵר, יַעֲשֶׂה בִּפְנֵי הַמֵּת מְחִצָּה גְבֹהָה עֲשָׂרָה טְפָחִים, וְלֹא יְהֵא רֶוַח פָּתוּחַ תַּחְתֶּיהָ שְׁלֹשָׁה טְפָחִים, וּתְהֵא רְאוּיָה לַעֲמֹד בִּפְנֵי הָרוּחַ. וְאִם אֵין לוֹ דָבָר לַעֲשׂוֹת בּוֹ מְחִצָה, מַחֲזִיר פָּנָיו וְאוֹכֵל. בֵּין כָךְ וּבֵין כָּךְ, וַאֲפִלּוּ הוּא בְעִיר אַחֶרֶת, אֵינוֹ מֵסֵב וְאוֹכֵל דֶּרֶךְ קְבִיעוּת, אֶלָּא דֶרֶךְ אַרְעַי, וְאֵינוֹ אוֹכֵל בָּשָׂר וְאֵינוֹ שׁוֹתֶה יָיִן.
 
 
-When a person suffers the loss [death] of a relative for whom he is obligated to observe the ritual mourning,¹ he is considered an *onein* until after the burial.² until they arrive at the city of burial. (See Shulchan Aruch 71:1, *Biyur Halacha*.) An *onein* must avoid [all kinds of] levity, lest his conduct lead people to say that the deceased was a worthless person, and therefore he is not bothered about his burial, and his mourning, and is not concerned about his death. This is a tremendous disgrace to the deceased, and such a person is included among those "Who ridicule the poor." Rather he should manifest to all that he is distressed and concerned about the deceased and his burial. He should not eat in the room where the deceased lies, but in another room. If there is no other room, he should eat in his neighbor's house. If he has no neighbor, he should put up a partition in front of the deceased, that is at least ten *tefachem* high,³ and the open space below [the partition] should be less than three tefachim. It should be strong enough to resist the wind. If he has no material with which to make a partition, he should turn his face aside and eat. Under all circumstances, and even if he happens to be in another city, he should not have an elaborate meal, but only a simple snack, and he must not eat meat or drink wine.
+When a person suffers the loss [death] of a relative for whom he is obligated to observe the ritual mourning,¹ he is considered an *onein* until after the burial.² An *onein* must avoid [all kinds of] levity, lest his conduct lead people to say that the deceased was a worthless person, and therefore he is not bothered about his burial, and his mourning, and is not concerned about his death. This is a tremendous disgrace to the deceased, and such a person is included among those "Who ridicule the poor." Rather he should manifest to all that he is distressed and concerned about the deceased and his burial. He should not eat in the room where the deceased lies, but in another room. If there is no other room, he should eat in his neighbor's house. If he has no neighbor, he should put up a partition in front of the deceased, that is at least ten *tefachem* high,³ and the open space below [the partition] should be less than three tefachim. It should be strong enough to resist the wind. If he has no material with which to make a partition, he should turn his face aside and eat. Under all circumstances, and even if he happens to be in another city, he should not have an elaborate meal, but only a simple snack, and he must not eat meat or drink wine.
 
 footnotes:
 ¹ See below, Chapter 203.
-² However if the deceased is being taken for burial to a distant place which will delay his burial for several days, the mourner is not considered an onein
+² However if the deceased is being taken for burial to a distant place which will delay his burial for several days, the mourner is not considered an onein until they arrive at the city of burial. (See Shulchan Aruch 71:1, Biyur Halacha.)
 ³ See Glossary.
 
 
@@ -1615,12 +1615,12 @@ footnotes:
 אוֹנֵן, פָּטוּר מִכָּל הַמִצְוֹת שֶׁבַּתּוֹרָה, וַאֲפִלּוּ אִם אֵינוֹ צָרִיךְ לַעֲסֹק בְּצָרְכֵי הַמֵּת, כְּגוֹן שֶׁיֶשׁ לוֹ אֲחֵרִים שֶׁעוֹסְקִים בִּשְׁבִילוֹ. וַאֲפִלּוּ אִם רוֹצֶה לְהַחְמִיר עַל עַצְמוֹ, אֵינוֹ רַשַּׁאי, מִפְּנֵי כְּבוֹד הַמֵּת. אֵינוֹ מְבָרֵךְ לֹא הַמּוֹצִיא וְלֹא בִּרְכַּת הַמָּזוֹן. וַאֲפִילוּ אִם אֲחֵרִים אוֹכְלִין וּמְבָרְכִין, אֵינוֹ עוֹנֶה אָמֵן. וְאֵינוֹ מִצְטָרֵף לֹא לַזִּמוּן וְלֹא לַעֲשָׂרָה. אֲבָל מַה שֶׁהוּא מִצְוַת לֹא תַעֲשֶׂה, אֲפִילּוּ מִדְּרַבָּנָן, אָסוּר גַּם לוֹ. וְלָכֵן אִם בָּא לֶאֱכֹל פַּת, צָרִיךְ לִטּוֹל יָדָיו, וְלֹא יְבָרֵךְ עַל נְטִילַת יָדָיִם, כְּמוֹ שֶׁאֵינוֹ מְבָרֵךְ הַמּוֹצִיא. וְכֵן בִּנְטִילַת יָדַיִם שַׁחֲרִית נוֹטֵל יָדָיו שָׁלֹשׁ פְּעָמִים כְּדַרְכּוֹ, וְאֵינוֹ מְבָרֵךְ (עַיֵּן בהלכות אונן להגאון מוהרא"ז מרגליות זצ"ל אות ו).
 
 
-An *onein* is exempt⁴ lasts until the deceased has been covered with earth. Once the attendants begin throwing earth on the body, the mourner should immediately go into a house or building on the cemetery and say *Kerias Shema* and *Shemoneh Esrei*. (*Mishnah Berurah* 71:2) from all mitzvos of the Torah, even if it is not necessary for him to be occupied with the arrangements for the deceased, as he has others to do so in his behalf. Even if he wants to be stringent [and perform mitzvos] he is not permitted to do so,⁵ etc. while he was an *onein*, he did not fulfil his obligation and must repeat his prayers after the burial (Ibid 71:3). out of respect to the deceased.⁶, as this is a mark of respect. This is certainly true on Shabbos and Yom Tov when there is no burial. (*Mishna Berurah* 71:7) He should not say the *berachah* of *Hamotzei* on bread nor recite *Birkas Hamazon* after eating. Even if others eat and recite *berachos*, he should not respond *Amein* [to their *berachos*]. He cannot be included in a quorum of three for *Birkas Hamazon*, or in quorum of ten (a *minyan*) for prayers. However, prohibitory mitzvos, even those enacted by the Sages, are forbidden even to an *onein*. Therefore if he wants to eat bread, he must wash his hands, but he must not say the *berachah, Al Netilas Yadayim*, just as he must not say the *Hamotzi*. Regarding the washing of hands upon arising in the morning, he should wash his three times as customary but without saying the *berachah*.
+An *onein* is exempt⁴ from all mitzvos of the Torah, even if it is not necessary for him to be occupied with the arrangements for the deceased, as he has others to do so in his behalf. Even if he wants to be stringent [and perform mitzvos] he is not permitted to do so,⁵ out of respect to the deceased.⁶ He should not say the *berachah* of *Hamotzei* on bread nor recite *Birkas Hamazon* after eating. Even if others eat and recite *berachos*, he should not respond *Amein* [to their *berachos*]. He cannot be included in a quorum of three for *Birkas Hamazon*, or in quorum of ten (a *minyan*) for prayers. However, prohibitory mitzvos, even those enacted by the Sages, are forbidden even to an *onein*. Therefore if he wants to eat bread, he must wash his hands, but he must not say the *berachah, Al Netilas Yadayim*, just as he must not say the *Hamotzi*. Regarding the washing of hands upon arising in the morning, he should wash his three times as customary but without saying the *berachah*.
 
 footnotes:
-⁴ The period of onein
-⁵ If he said Kerias Shema
-⁶ When there are others who are occupied with the burial arrangements, the son is permitted to go to the synagogue to say Kaddish
+⁴ The period of onein lasts until the deceased has been covered with earth. Once the attendants begin throwing earth on the body, the mourner should immediately go into a house or building on the cemetery and say Kerias Shema and Shemoneh Esrei. (Mishnah Berurah 71:2)
+⁵ If he said Kerias Shema etc. while he was an onein, he did not fulfil his obligation and must repeat his prayers after the burial (Ibid 71:3).
+⁶ When there are others who are occupied with the burial arrangements, the son is permitted to go to the synagogue to say Kaddish, as this is a mark of respect. This is certainly true on Shabbos and Yom Tov when there is no burial. (Mishna Berurah 71:7)
 
 
 ###### Kitzur Shulchan Arukh 196:3
@@ -1675,10 +1675,10 @@ So long as the deceased is not buried, the *onein* does not remove his shoes, an
 מִי שֶׁהוּא אוֹנֵן בִּשְׁעַת קְרִיאַת שְׁמַע וּתְפִלָּה, וּלְאַחַר שֶׁנִּקְבַּר הַמֵּת עָבְרָה רְבִיעִית הַיוֹם שֶׁהוּא זְמַן קְרִיאַת שְׁמַע, מִכָּל מָקוֹם אוֹמֵר גַּם קְרִיאַת שְׁמַע וּבִרְכוֹתֶיהָ (בְּלֹא תְפִלִּין) עַד שְׁלִישׁ הַיּוֹם. אֲבָל אִם עָבַר גַּם שְׁלִישׁ הַיּוֹם, אוֹמֵר קְרִיאַת שְׁמַע בְּלֹא הַבְּרָכוֹת (עַיֵן לְעֵיל סִימָן יז סוֹף סָעִיף א, וְצָרִיךְ עִיוּן). וּתְפִלַּת שְׁמוֹנֶה עֶשְׂרֵה, מֻתָּר לְהִתְפַּלֵל עַד חֲצוֹת הַיוֹם. וּמוּסָף בְּרֹאשׁ חֹדֶשׁ, יָכוֹל לְהִתְפַּלֵל גַם אַחַר כָּךְ, שֶׁזְּמַנָּה כָּל הַיּוֹם. וּמִבִּרְכוֹת הַשַׁחַר לֹא יֹאמַר כִּי אִם שָׁלֹשׁ בְּרָכוֹת, שֶׁלֹּא עָשַׂנִי גוֹי, שֶׁלֹּא עָשַׂנִי עָבֶד, שֶלֹּא עָשַׂנִי אִשָׁה, וּבִרְכוֹת הַתּוֹרָה, שֶׁאֵלּוּ זְמַנָּן כָּל הַיוֹם. וּשְׁאָר הַבְּרָכוֹת, לֹא יֹאמַר לְאַחַר שֶׁעָבַר זְמַנָן, כֵּיוָן שֶׁבִּשְׁעַת חוֹבָתָן, הַיְנוּ בַבֹּקֶר, הָיָה פָטוּר. וְאִם נִקְבַּר הַמֵּת קֹדֶם שְׁלִישׁ הַיוֹם וּבֵיתוֹ רָחוֹק מִבֵּית הַקְּבָרוֹת שֶׁעַד שֶׁיַגִּיעַ לְבֵיתוֹ יַעֲבֹר שְׁלִישׁ הַיוֹם, טוֹב יוֹתֵר שֶׁיִכָּנֵס לְאֵיזֶה בַיִת סָמוּךְ לְבֵית הַקְּבָרוֹת לִקְרוֹא קְרִיאַת שְׁמַע וּלְהִתְפַּלֵל בַּזְמַן הָרָאוּי, אוֹ אֲפִלּוּ בַחוּץ בְּמָקוֹם נָקִי. וּמִיָד כְּשֶׁמַּתְחִילִין לְהַשְׁלִיךְ עָפָר עַל הַמֵּת, יָכוֹל לִקְרוֹא קְרִיאַת שְׁמַע וּלְהִתְפַּלֵל, אַף עַל פִּי שֶׁהָאֲבֵלוּת עֲדַיִן אֵינָהּ חָלָה (כְּדִלְקַמָּן רֵישׁ סִימָן רד)
 
 
-If a person is an *onein*, when it is time to recite *Krias Shema*⁷ will extend right up to end of the time of *Kerias Shema*, which is a fourth of the day, and if he begins his prayers in proper order, he will pass the time of *Kerias Shema*, he should first say *Kerias Shema* without its *berachos*, and then begin to pray in the proper order and repeat the *Kerias Shema* with its *berachos*. (*Mishnah Berurah* 71:4) and *Shemoneh Esrei*, and by the time the burial is finished, a fourth of the day will have passed, (which is the time limit for saying *Krias Shema*), he may say *Kerias Shema* and its *berachos* without Tefillin until the third of the day. If a third of the day had passed before the burial he may still say *Kerias Shema*, [but] without its *berachos*. [However] the prayer of *Shemoneh Esrei* may be said until midday; and the *Musaph* service of *Rosh Chodesh* may be said even later, for it may be said the entire day. Of the morning *berachos* he should say only three: "Who did not make me a gentile," "Who did not make me a slave," "Who not make me a woman." He should also say the *berachos* over the Torah as they may be said the entire day. The other *berachos* should not be said after their time has passed, since at the proper time, which is the morning, he was exempt. If the deceased was buried before a third of the day, and his house is far away from the cemetery, so that by the time he reaches his house, a third of the day will have passed, it is best that he should enter a house near the cemetery, to say *Kerias Shema* and *Shemoneh Esrei*, at the proper time, or he may do so even in the open in a clean place. As soon as they begin to throw earth on the body, he may recite the *Kerias Shema* and *Shemoneh Esrei* even though the period of mourning has not yet begun.⁸
+If a person is an *onein*, when it is time to recite *Krias Shema*⁷ and *Shemoneh Esrei*, and by the time the burial is finished, a fourth of the day will have passed, (which is the time limit for saying *Krias Shema*), he may say *Kerias Shema* and its *berachos* without Tefillin until the third of the day. If a third of the day had passed before the burial he may still say *Kerias Shema*, [but] without its *berachos*. [However] the prayer of *Shemoneh Esrei* may be said until midday; and the *Musaph* service of *Rosh Chodesh* may be said even later, for it may be said the entire day. Of the morning *berachos* he should say only three: "Who did not make me a gentile," "Who did not make me a slave," "Who not make me a woman." He should also say the *berachos* over the Torah as they may be said the entire day. The other *berachos* should not be said after their time has passed, since at the proper time, which is the morning, he was exempt. If the deceased was buried before a third of the day, and his house is far away from the cemetery, so that by the time he reaches his house, a third of the day will have passed, it is best that he should enter a house near the cemetery, to say *Kerias Shema* and *Shemoneh Esrei*, at the proper time, or he may do so even in the open in a clean place. As soon as they begin to throw earth on the body, he may recite the *Kerias Shema* and *Shemoneh Esrei* even though the period of mourning has not yet begun.⁸
 
 footnotes:
-⁷ If he sees that the period of oneenas
+⁷ If he sees that the period of oneenas will extend right up to end of the time of Kerias Shema, which is a fourth of the day, and if he begins his prayers in proper order, he will pass the time of Kerias Shema, he should first say Kerias Shema without its berachos, and then begin to pray in the proper order and repeat the Kerias Shema with its berachos. (Mishnah Berurah 71:4)
 ⁸ See below, Chapter 204.
 
 
@@ -1704,13 +1704,13 @@ footnotes:
 מִי שֶׁמֵּת לוֹ מֵת בַּשַׁבָּת, כֵּיוָן דְּאָסוּר לְקָבְרוֹ הַיוֹם, לֹא חָלָה עָלָיו אֲנִינוּת, וּמֻתָּר בְּבָשָׂר וָיַיִן, וְחַיָּב בְּכָל הַמִצְוֹת, חוּץ מִתַּשְׁמִישׁ הַמִּטָּה שֶׁאָסוּר לוֹ. וְגַם אָסוּר בְּתַלְמוּד תּוֹרָה, דְּהַוְיָן דְבָרִים שֶׁבְּצִנְעָא. וְאִם הוּא שְּׁלִיחַ צִבּוּר, אִם יֵשׁ אַחַר לְהִתְפַּלֵל, לֹא יִתְפַּלֵל הוּא. וְאִי לֵיכָּא אַחֵר, יִתְפַּלֵל הוּא. אִם הַמֵּת הוּא אָבִיו אוֹ אִמּוֹ, יָכוֹל לוֹמַר קַדִּישׁ בִּמְקוֹם שֶׁאֵין שְאָר אֲבֵלִים. אֲבָל בִּמְקוֹם שְׁאָר אֲבֵלִים, לֹא יֹאמַר קַדִּישׁ קֹדֶם הַקְּבוּרָה (עַיֵּן בספר שערי דעה). וְאִם הָאוֹנֵן הוּא אָבֵל מִכְּבָר עַל אָבִיו אוֹ עַל אִמּוֹ, אוֹ שֶׁיֶשׁ לוֹ יָארצֵייט, יֹאמַר קַדִּישׁ כְּמוֹ שְׁאָר אָבֵל אוֹ יָארצֵייט.
 
 
-If death occurs on Shabbos, since it is forbidden to bury him on that day, the mourner is not restricted by the laws of *onein*, and is permitted to eat meat and to drink wine, He must fulfil all the mitzvos,¹⁰ 71:8) except that of having marital relations which is forbidden to him. He is also forbidden to study Torah,¹¹. (*Magein* Avrohom). *Bigdei Yeishah*, question this ruling. Since the person is not yet considered an *onein*, why should he be forbidden to study Torah? because these two are private activities. If he is the Chazzan of the synagogue, and there is someone else to lead the prayers, he should not lead the prayers. If there is no one else, he may lead the prayers. If the deceased is his father or his mother, he may say the *Kaddish*, if there are no other mourners, but if there are other mourners, he should not say *Kaddish* before the burial.¹² If the *onein* had already been in mourning for his father or his mother, or if he was observing *Yahrtseit*,¹³ is the yearly observance of the anniversary of the death of a parent or relative. he may recite *Kaddish*, as any other mourner or *Yahrtseit* observer.
+If death occurs on Shabbos, since it is forbidden to bury him on that day, the mourner is not restricted by the laws of *onein*, and is permitted to eat meat and to drink wine, He must fulfil all the mitzvos,¹⁰ except that of having marital relations which is forbidden to him. He is also forbidden to study Torah,¹¹ because these two are private activities. If he is the Chazzan of the synagogue, and there is someone else to lead the prayers, he should not lead the prayers. If there is no one else, he may lead the prayers. If the deceased is his father or his mother, he may say the *Kaddish*, if there are no other mourners, but if there are other mourners, he should not say *Kaddish* before the burial.¹² If the *onein* had already been in mourning for his father or his mother, or if he was observing *Yahrtseit*,¹³ he may recite *Kaddish*, as any other mourner or *Yahrtseit* observer.
 
 footnotes:
-¹⁰ He is also permitted to go to the synagogue to pray. (Mishnah Berurah
-¹¹ It is forbidden to call him to the Torah for an Aliyah
+¹⁰ He is also permitted to go to the synagogue to pray. (Mishnah Berurah 71:8)
+¹¹ It is forbidden to call him to the Torah for an Aliyah. (Magein Avrohom). Bigdei Yeishah, question this ruling. Since the person is not yet considered an onein, why should he be forbidden to study Torah?
 ¹² See note 6.
-¹³ Yahrtseit
+¹³ Yahrtseit is the yearly observance of the anniversary of the death of a parent or relative.
 
 
 ###### Kitzur Shulchan Arukh 196:10
@@ -1754,10 +1754,10 @@ If the death occured *erev* Shabbos before *Minchah*, when it was impossible to 
 מֵת בְּיוֹם רִאשׁוֹן שֶׁל יוֹם טוֹב, אִם רוֹצֶה לְקָבְרוֹ הַיוֹם עַל יְדֵי גּוֹי, חָלָה עָלָיו מִיָד אֲנִינוּת. וּמִכָּל שֶׁכֵּן בְּיוֹם שֵׁנִי, שֶׁיָכוֹל לְקָבְרוֹ גַּם בְּעַצְמוֹ, דְּחָלָה עָלָיו מִיָד אֲנִינוּת, וַאֲפִלוּ הוּא אֵינוֹ רוֹצֶה לְקָבְרוֹ הַיוֹם.
 
 
-If the death occured on the first day of Yom Tov, and the mourner wants to bury him on that day using the services of non-Jews, he immediately becomes subject to the laws of *onein*. This is certainly true when death occurs on the second day of Yom Tov, when the mourner himself is permitted to bury him. He immediately becomes subject to the laws of *onein*, even if he does not intend to bury him on that day.¹⁴. (*Mishnah Berurah* 71:11)
+If the death occured on the first day of Yom Tov, and the mourner wants to bury him on that day using the services of non-Jews, he immediately becomes subject to the laws of *onein*. This is certainly true when death occurs on the second day of Yom Tov, when the mourner himself is permitted to bury him. He immediately becomes subject to the laws of *onein*, even if he does not intend to bury him on that day.¹⁴
 
 footnotes:
-¹⁴ This is true only when it is possible to bury the deceased but the mourner does not want to, but if it is impossible because of a secular holiday or some other emergency, he does not yet become an onein
+¹⁴ This is true only when it is possible to bury the deceased but the mourner does not want to, but if it is impossible because of a secular holiday or some other emergency, he does not yet become an onein. (Mishnah Berurah 71:11)
 
 
 ###### Kitzur Shulchan Arukh 196:14
@@ -1768,11 +1768,11 @@ footnotes:
 מִי שֶׁמֵּתוֹ מוּטָל לְפָנָיו בְּלֵיל יוֹם טוֹב שֵׁנִי, מָקוֹם שֶׁנָּהַגוּ לְקָבְרוֹ עַל יְדֵי יִשְֹרָאֵל, נוֹהֵג דִּין אֲנִינוּת אֲפִלּוּ בַּלַּיְלָה, וְאֵינוֹ אוֹמֵר קִדּוּשׁ, וְאֵינוֹ אוֹכֵל בָּשָׂר, וְאֵינוֹ שׁוֹתֶה יָיִן. אֲבָל בְּלֵיל יוֹם טוֹב רִאשׁוֹן, אוֹ אֲפִלּוּ בְּלֵיל יוֹם טוֹב שֵׁנִי בְּמָקוֹם שֶׁנָּהֲגוּ לְהִתְעַסֵּק גַּם בְּיוֹם טוֹב שֵׁנִי דַּוְקָּא עַל יְדֵי גוֹיִם, אֵין לִנְהֹג דִּין אֲנִינוּת בַּלָּיְלָה.
 
 
-If his dead¹⁵ lies before him on the night of the second day of Yom Tov, when the custom of the community is to bury the deceased using the services of Jews, the mourner is subject to the laws of *onein* even at night. He therefore should not recite *Kiddush*, nor should he eat meat or drink wine.¹⁶ writes that many of the later *poskim* agreed that since it is not customary to have burials at night, the mourner should say *Kiddush*, pray as always, and is permitted to do everything except to study Torah which is a source of joy. (*Mishna Berurah* 71:11) However, on the night of the first day of Yom Tov, or even on the night of the second day of Yom Tov, when the custom of the community is that even on the second day of Yom Tov, burial is made only through the services of non-Jews, the mourner is not subject to the laws of *onein* at night.
+If his dead¹⁵ lies before him on the night of the second day of Yom Tov, when the custom of the community is to bury the deceased using the services of Jews, the mourner is subject to the laws of *onein* even at night. He therefore should not recite *Kiddush*, nor should he eat meat or drink wine.¹⁶ However, on the night of the first day of Yom Tov, or even on the night of the second day of Yom Tov, when the custom of the community is that even on the second day of Yom Tov, burial is made only through the services of non-Jews, the mourner is not subject to the laws of *onein* at night.
 
 footnotes:
 ¹⁵ See Chapter 203.
-¹⁶ Mishna Berurah
+¹⁶ Mishna Berurah writes that many of the later poskim agreed that since it is not customary to have burials at night, the mourner should say Kiddush, pray as always, and is permitted to do everything except to study Torah which is a source of joy. (Mishna Berurah 71:11)
 
 
 ###### Kitzur Shulchan Arukh 196:15
@@ -1794,10 +1794,10 @@ If one is an *onein* at the conclusion of Yom Tov, he may recite *Havdalah* on t
 אוֹנֵן שֶׁיֶשׁ לוֹ בֵּן לָמוּל, אִם אֶפְשָׁר לִקְבֹּר אֶת הַמֵּת קֹדֶם שֶׁיֵצְאוּ מִבֵּית הַכְּנֶסֶת שַׁחֲרִית, אֲזַי יִתְפַּלְּלוּ הַקַּבְּרָנִים תְּחִלָּה, וְיִקְבְּרוּ אֶת הַמֵּת, וְיָמוּלוּ אֶת הַתִּינוֹק. וְאִם אִי אֶפְשָׁר, מִכָּל מָקוֹם יָמוּלוּ אֶת הַתִּינוֹק שַׁחֲרִית בְּבֵית הַכְּנֶסֶת, וְהַסַּנְדָּק יְבָרֵךְ בִּרְכַּת לְהַכְנִיסוֹ, מִשּׁוּם דְּמֵת וּמִילָה, מִילָה קוֹדֶמֶת.
 
 
-If an *onein* has a son that must be circumcised, and it is possible to bury the deceased before the men leave the synagogue after the *Shacharis* prayers, those who are involved in the burial should first pray *Shacharis*, then bury the deceased, and the child is then circumcised. If that is impossible, the child should nevertheless be circumcised in the morning at the synagogue, and the *sandeik*¹⁷ is the person who holds the child on his knees during the circumcision. The father who is an *onein* cannot say the *berachah*. should say the *berachah*, *"Lehachniso,"* because circumcision has preference over burial.
+If an *onein* has a son that must be circumcised, and it is possible to bury the deceased before the men leave the synagogue after the *Shacharis* prayers, those who are involved in the burial should first pray *Shacharis*, then bury the deceased, and the child is then circumcised. If that is impossible, the child should nevertheless be circumcised in the morning at the synagogue, and the *sandeik*¹⁷ should say the *berachah*, *"Lehachniso,"* because circumcision has preference over burial.
 
 footnotes:
-¹⁷ The sandeik
+¹⁷ The sandeik is the person who holds the child on his knees during the circumcision. The father who is an onein cannot say the berachah.
 
 
 ###### Kitzur Shulchan Arukh 196:17
@@ -1808,10 +1808,10 @@ footnotes:
 אוֹנֵן בְּאוֹר לְאַרְבָּעָה עָשָׂר בְּנִיסָן, יַעֲשֶׂה שְּׁלִיחַ לִבְדֹּק אֶת הֶחָמֵץ, וְכָל חֲמִירָא וְכוּ' יֹאמַר בְּעַצְמוֹ.
 
 
-If a person is an *onein* on the night of the fourteenth day of *Nisan*, he should appoint an agent to search for *chametz*, but he himself should recite, "*Kol Chamirah*.¹⁸ is the declaration whereby a person nulifies all leaven in his possession and causes it to be ownerless.
+If a person is an *onein* on the night of the fourteenth day of *Nisan*, he should appoint an agent to search for *chametz*, but he himself should recite, "*Kol Chamirah*.¹⁸
 
 footnotes:
-¹⁸ Kol Chamirah
+¹⁸ Kol Chamirah is the declaration whereby a person nulifies all leaven in his possession and causes it to be ownerless.
 
 
 ###### Kitzur Shulchan Arukh 196:18
@@ -1880,13 +1880,13 @@ If a death occured, and the relative is unaware of it, if there is no one else t
 נוֹהֲגִין לְהַדֵּר אַחַר בִּגְדֵי פִשְׁתָּן לְבָנִים לְתַכְרִיכִין, וְיִהְיוּ נָאִים, לְסִימָן שֶׁמּוֹדִים בִּתְחִיַת הַמֵּתִים, דְּאָמַר רַב חִיָא בַּר יוֹסֵף, עֲתִידִין הַצַּדִּיקִים שֶׁיַעַמְדוּ בִּלְבוּשֵׁיהֶן. אֲבָל לֹא יִהְיוּ חֲשׁוּבִים יוֹתֵר מִדַּי, כִי זֶה אָסוּר. אֵין לַעֲשׂוֹת בַּתַּכְרִיכִין לֹא אִמְרָא וְלֹא שׁוּם קֶשֶׁר, הֵן בְּחוּטִין שֶׁתּוֹפְרִין בָּהֶם, הֵן בִּלְבִישָׁה. קוֹבְרִין אֶת הָאִישׁ בְּטַלִית שֶׁיֶשׁ בָּהּ צִיצִית, אַךְ פּוֹסְלִין אֶחָת. וְהַיוֹתֵר נָכוֹן, שֶׁכְּשֶׁמֻנָּח בַּקֶּבֶר, אָז יַכְנִיסוּ צִיצָה בְּתוֹךְ הַכָּנָף. אִם הָיְתָה לוֹ טַלִּית נָאֶה שֶׁהִתְפַּלֵּל בָּהּ בְּחַיָיו, אֵינוֹ רָאוּי לְהַחֲלִיפָהּ לְאַחַר מוֹתוֹ בְּטַלִּית אַחֶרֶת שֶׁאֵינָהּ נָאֶה, כִּי נְיָחָ לוֹ לָאָדָם לְהִקָּבֵר בַּטַּלִית שֶׁהִתְפַּלֵּל בָּהּ בְּחַיָיו. כְּשֶׁמַּלְבִּישִׁין אֶת הַמֵּת, יְכַוְּנוּ שֶׁכְּשֵׁם שֶׁהֵם מַלְבִּישִׁים אֶת הַגּוּף, כָּךְ תִּתְלַבֵּשׁ נִשְׁמָתוֹ בְּמַלְבּוּשִׁים רוּחָנִיִים בְּגַן עֵדֶן.
 
 
-It is a custom of respect to make garments of white linen for shrouds.¹ to *Maseches Berachos* 28b) They should be made nicely to indicate our belief in the resurrection of the dead, for Rav Chiya bar Yosef said, "The righteous will arise with their garments on them."² 11b. However if the deceased was not dressed in shrouds, it is forbidden to open the grave and to dress him. Rather the grave is opened and the shrouds placed on the casket. (*Beir Heitiv* 355) However they should not be too elaborate, for that is forbidden. One should not make the shrouds with a hem, or a knot of any sort, either when sewing the shrouds or when dressing the deceased with them. A man should be buried in a *tallis* with *tzitzis* [fringes], but one [of the four *tzitzis*] should be invalidated. The better procedure however is to insert one of the *tzitzis* in a corner pocket of the *tallis* when the body is in the grave. If he had a beautiful *tallis*³ in which he prayed on *Yom Kippur*. in which he prayed during his lifetime, it is not proper to exchange it after his death with a *tallis* that is not as beautiful, for a person is desirous of being buried in the *tallis* in which he prayed during his lifetime.⁴ in his lifetime, there are various customs regarding dressing him with a *tallis*. If the deceased was a Torah scholar and a God-fearing person, it is the custom in some places to dress him with a *tallis*, while others have the custom to dress him with a *tallis kattan*. (*Mishmeres Sholom* 27) When dressing the deceased, they should think: "Just as his body is being clothed, so may his soul be attired in spiritial garments in *Gan Eiden*."
+It is a custom of respect to make garments of white linen for shrouds.¹ They should be made nicely to indicate our belief in the resurrection of the dead, for Rav Chiya bar Yosef said, "The righteous will arise with their garments on them."² However they should not be too elaborate, for that is forbidden. One should not make the shrouds with a hem, or a knot of any sort, either when sewing the shrouds or when dressing the deceased with them. A man should be buried in a *tallis* with *tzitzis* [fringes], but one [of the four *tzitzis*] should be invalidated. The better procedure however is to insert one of the *tzitzis* in a corner pocket of the *tallis* when the body is in the grave. If he had a beautiful *tallis*³ in which he prayed during his lifetime, it is not proper to exchange it after his death with a *tallis* that is not as beautiful, for a person is desirous of being buried in the *tallis* in which he prayed during his lifetime.⁴ When dressing the deceased, they should think: "Just as his body is being clothed, so may his soul be attired in spiritial garments in *Gan Eiden*."
 
 footnotes:
-¹ Linen is preferable because it deteriorates quickly and therefore does not delay the deterioration of the body. (Tzelach
-² Maseches Kesubos
-³ This also applies if he had a beautiful Kittel
-⁴ When an unmarried person dies, who did not pray with a tallis
+¹ Linen is preferable because it deteriorates quickly and therefore does not delay the deterioration of the body. (Tzelach to Maseches Berachos 28b)
+² Maseches Kesubos 11b. However if the deceased was not dressed in shrouds, it is forbidden to open the grave and to dress him. Rather the grave is opened and the shrouds placed on the casket. (Beir Heitiv 355)
+³ This also applies if he had a beautiful Kittel in which he prayed on Yom Kippur.
+⁴ When an unmarried person dies, who did not pray with a tallis in his lifetime, there are various customs regarding dressing him with a tallis. If the deceased was a Torah scholar and a God-fearing person, it is the custom in some places to dress him with a tallis, while others have the custom to dress him with a tallis kattan. (Mishmeres Sholom 27)
 
 
 ###### Kitzur Shulchan Arukh 197:2
@@ -1908,10 +1908,10 @@ The purification of the body is done in this manner: His entire body and head is
 שִעוּר תִּשְׁעָה קַבִּין יֶשׁ בּוֹ מַחֲלֹקֶת. (וְיֵשׁ לִקַּח לְעֵרֶךְ עֶשְׂרִים וְאַרְבָּעָה קְווָארְט פּוֹילִישׁ). וְאֵין צְרִיכִין שֶׁיִהְיוּ כֻלָם בְּכְלִי אֶחָד דַּוְקָא, אֶלָּא גַּם מִשֵּׁנֵי כֵלִים אוֹ מִשְׁלשָׁה, מִצְטָרְפִין, רַק שֶׁהַשֵּׁנִי יַתְחִיל לִצּוֹק בְּעוֹד שֶׁלֹּא הִפְסִיק הָרִאשׁוֹן, וְכֵן הַשְּׁלִישִׁי בְּעוֹד שֶׁלֹּא הִפְסִיק הַשֵּׁנִי. וְגַם אִם מְעָרֶה מִּכְּלִי אֶחָד, לֹא יַפְסִיק הַקִּלּוּחַ. וּמִתּוֹךְ אַרְבָּעָה כֵלִים, אֲפִלּוּ שׁוֹפְכִין בְּפַעַם אַחַת, אֵין מִצְטָרְפִין.
 
 
-Regarding the capacity of nine *kavvim*,⁵ is equal to 24 *Kabeitza* or 16 *Revi’is*. See Glossary. there are diverse opinions (It is best to take about twenty four quarts, one liter according to the Polish measurements.) It is not necessary that all the water be contained in one vessel; but even two or three vessels can be combined to make up nine *kavvim*. It is however necessary that the second vessel be poured before the first is emptied, and the third one be poured before the second is emptied. Even when pouring from one vessel, the flow must not be interrupted. However, four vessels, even if they are poured simultaneously, cannot be combined.
+Regarding the capacity of nine *kavvim*,⁵ there are diverse opinions (It is best to take about twenty four quarts, one liter according to the Polish measurements.) It is not necessary that all the water be contained in one vessel; but even two or three vessels can be combined to make up nine *kavvim*. It is however necessary that the second vessel be poured before the first is emptied, and the third one be poured before the second is emptied. Even when pouring from one vessel, the flow must not be interrupted. However, four vessels, even if they are poured simultaneously, cannot be combined.
 
 footnotes:
-⁵ A Kav
+⁵ A Kav is equal to 24 Kabeitza or 16 Revi’is. See Glossary.
 
 
 ###### Kitzur Shulchan Arukh 197:4
@@ -1933,10 +1933,10 @@ Afterwards, an egg is beaten with wine. The egg is beaten together with its shel
 צְרִיכִין לְהַשְׁגִיחַ שֶׁלֹּא יִקְמֹץ הַמֵּת אֶצְבְּעוֹת יָדָיו. וּמַה שֶׁבִּקְּצָת מְקוֹמוֹת נוֹהֲגִין לִקְמֹץ אֶת הָאֶצְבָּעוֹת, יֵשׁ לְבַטֵל מִנְהָג זֶה. וּמַה שֶׁקְּצָת אוֹמְרִים, שֶׁמְּרַמְּזִים בָּזֶה שֵׁמוֹת קְדוֹשִׁים, דָבָר בָּדוּי הוּא. גַּם מַה שֶׁנּוֹתְנִין בְּיָדוֹ שַׁרְבִיטִין שֶׁקּוֹרִין גֶּעפְּלִיךְ, מִנְהָג שְׁטוּת הוּא. וְאִם רוֹצִים דַּוְקָא לָתֵת אוֹתָן, יַנִּיחוּם אֶצְלוֹ.
 
 
-Care should be taken that the fingers of the deceased do not remain closed. The custom in some places to close his fingers, should be abolished. The belief of those who say that by doing so, they symbolize sacred names, is a mere fabrication. Similarly the custom of placing twigs in his hand generally called forks, is a foolish custom.⁶ the custom should be upheld as it is an old, accepted custom. See *Chassam Sofer Yora Deiah* 175. If they insist on placing them, they should be put alongside the deceased.
+Care should be taken that the fingers of the deceased do not remain closed. The custom in some places to close his fingers, should be abolished. The belief of those who say that by doing so, they symbolize sacred names, is a mere fabrication. Similarly the custom of placing twigs in his hand generally called forks, is a foolish custom.⁶ If they insist on placing them, they should be put alongside the deceased.
 
 footnotes:
-⁶ According to Chassam Sofer
+⁶ According to Chassam Sofer the custom should be upheld as it is an old, accepted custom. See Chassam Sofer Yora Deiah 175.
 
 
 ###### Kitzur Shulchan Arukh 197:6
@@ -2060,11 +2060,11 @@ If a death occurs in a small village, the inhabitants should not exchange greeti
 אָסוּר לְהָלִין אֶת הַמֵּת, שֶׁנֶּאֱמַר, לֹא תָלִין וְגוֹ' כִּי קָבוֹר תִּקְבְּרֶנּוּ בַּיוֹם הַהוּא. וְאִם מְלִינוֹ מִשׁוּם כְּבוֹדוֹ לְהָבִיא לוֹ אָרוֹן וְתַכְרִיכִין אוֹ שֶׁיָבוֹאוּ קְרוֹבָיו אוֹ סַפְדָּנִים, מֻתָּר, דְּלֹא אָסְרָה תוֹרָה אֶלָּא דֻמְיָא דְתָלוּי, שֶׁהוּא דֶרֶךְ בִּזָיוֹן. אֲבָל לֹא כְּשֶׁהוּא לִכְבוֹדוֹ. וְכֵן אִם נִמְצָא אֵיזֶה מֵת וְלֹא נוֹדַע בְּבֵרוּר מִי הוּא, מֻתָּר לַהֲלִינוֹ עַד שֶׁיָבוֹאוּ עֵדִים אוֹ אִשְׁתּוֹ לְהַכִּירוֹ.
 
 
-It is forbidden to allow the deceased to remain overnight, as it is said, "You shall not let it remain etc., but you shall surely bury him the same day."¹ 21:23. To let him remain for his honor, to arrange for a coffin, or shrouds, or to await the arrival of relatives, or eulogizers, is permitted.² who maintain that even for the honor of the deceased it is forbidden to delay the burial for more than twenty four hours. *Divrei Malkiel* Volume II 95, *Chamisha Mamuros* folio 129 For the Torah forbids delaying the burial only in such a case as when one is hanged, for it leads to disgrace of the dead, but not when it is for his honor. Likewise, if a corpse was found and his identity has not been established, it is permitted to keep the body until witnesses come, or until his wife comes to identify him.
+It is forbidden to allow the deceased to remain overnight, as it is said, "You shall not let it remain etc., but you shall surely bury him the same day."¹ To let him remain for his honor, to arrange for a coffin, or shrouds, or to await the arrival of relatives, or eulogizers, is permitted.² For the Torah forbids delaying the burial only in such a case as when one is hanged, for it leads to disgrace of the dead, but not when it is for his honor. Likewise, if a corpse was found and his identity has not been established, it is permitted to keep the body until witnesses come, or until his wife comes to identify him.
 
 footnotes:
-¹ Deuteronomy
-² There are later Poskim
+¹ Deuteronomy 21:23.
+² There are later Poskim who maintain that even for the honor of the deceased it is forbidden to delay the burial for more than twenty four hours. Divrei Malkiel Volume II 95, Chamisha Mamuros folio 129
 
 
 ###### Kitzur Shulchan Arukh 198:4
@@ -2111,10 +2111,10 @@ footnotes:
 כָּל הַמּוֹרִיד דְּמָעוֹת עַל אָדָם כָּשֵׁר שֶׁמֵּת, הַקָּדוֹשׁ בָּרוּךְ הוּא סוֹפְרָן וּמַנִּיחָן בְּבֵית גְּנָזָיו, וְיֵשׁ בָּזֶה תִּקּוּן לַעֲוֹן קֶרִי, וְהַצָּלָה לְבָנָיו הַקְּטַנִּים מִן הַמִּיתָה רַחֲמָנָא לִצְלָן.
 
 
-When a person sheds tears over the death of a virtuous person, the Holy One, blessed is He, counts the tears, and stores them in His treasure house.⁴ 105b. This is also an atonement for the sin of pollution, and prevents the death of his small children, God forbid.
+When a person sheds tears over the death of a virtuous person, the Holy One, blessed is He, counts the tears, and stores them in His treasure house.⁴ This is also an atonement for the sin of pollution, and prevents the death of his small children, God forbid.
 
 footnotes:
-⁴ Maseches Shabbos
+⁴ Maseches Shabbos 105b.
 
 
 ###### Kitzur Shulchan Arukh 198:8
@@ -2125,10 +2125,10 @@ footnotes:
 הָרוֹאֶה אֶת הַמֵּת וְאֵינוֹ מְלַוֶּה אוֹתוֹ, עוֹבֵר מִשּׁוּם לוֹעֵג לָרָשׁ, וּבַר נִדּוּי הוּא. וּלְפָחוֹת יְלַוֵּהוּ אַרְבַּע אַמּוֹת. וּבִמְקוֹם שֶׁאֵינוֹ צָרִיךְ לְלַוּוֹתוֹ (כְּדִלְקַמָּן סָעִיף ט), מִכָּל מָקוֹם צָרִיךְ לַעֲמֹד בְּפָנָיו. וְלֹא לִפְנֵי הַמֵּת הוּא עוֹמֵד, אֶלָּא מִפְּנֵי הָעוֹסְקִים בּוֹ, שֶׁהֵם עֲסוּקִים בַּמִּצְוָה. וְכֵן הַדִּין בְּכָל דְּבַר מִצְוָה שֶׁהָאָדָם עוֹסֵק בּוֹ, צְרִיכִין לַעֲמֹד בְּפָנָיו. וְכֵן הָיוּ בַעֲלֵי אֻמָּנִיּוֹת עוֹמְדִין בִּפְנֵי מְבִיאֵי בִכּוּרִים.
 
 
-If a person sees the funeral procession, and fails to join the procession, he is guilty of *mocking the poor*, and is deserving of excommunication. He should accompany the dead at least a distance of four *Amos*. Even when one is exempt from accompanying the dead (as in paragraph 9), he, nevertheless, must rise before the procession. He does not rise in deference to the dead, but to those attending to the dead, for they are engaged in performing a mitzvah. This is the law with regard to every mitzvah in which a person is engaged. It is required that all must rise before him; and, therefore, workmen used to rise before those bringing *Bikkurim*.⁵ 3:3.
+If a person sees the funeral procession, and fails to join the procession, he is guilty of *mocking the poor*, and is deserving of excommunication. He should accompany the dead at least a distance of four *Amos*. Even when one is exempt from accompanying the dead (as in paragraph 9), he, nevertheless, must rise before the procession. He does not rise in deference to the dead, but to those attending to the dead, for they are engaged in performing a mitzvah. This is the law with regard to every mitzvah in which a person is engaged. It is required that all must rise before him; and, therefore, workmen used to rise before those bringing *Bikkurim*.⁵
 
 footnotes:
-⁵ See Maseches Bikurim
+⁵ See Maseches Bikurim 3:3.
 
 
 ###### Kitzur Shulchan Arukh 198:9
@@ -2172,11 +2172,11 @@ The pallbearers should not wear sandals on their feet (the kind without heels th
 כְּשֶׁמַּגִּיעִים עִם הַמֵּת לְעֵרֶךְ שְׁלֹשִׁים אַמָּה מִן הַקֶּבֶר, יַעַמְדוּ עִמּוֹ כָּל אַרְבַּע אַמּוֹת, כְּדֵי שֶׁיַעַמְדוּ שֶׁבַע פְּעָמִים כְּנֶגֶד שִׁבְעָה מַעֲמָדוֹת, שֶׁהֵם כְּנֶגֶד שִׁבְעָה הֲבָלִים שֶׁבְּקֹהֶלֶת, וְשִׁבְעָה מְדוֹרֵי גֵיהִנָּם, וְשִׁבְעָה דִינִים הַחוֹלְפִים עַל הַמֵּת, וְיִשְׁהוּ מְעַט שָׁם, שֶׁזּוֹהִי קְצָת כַּפָרָה לַמֵּת. וּבְיוֹם שֶׁאֵין אוֹמְרִים תַּחֲנוּן, אֵין צְרִיכִין לְהַעֲמִיד, כִּי אָז אֵין הַדִּין קָשֶׁה.
 
 
-At approximately thirty *amos* from the grave the pallbearers should halt with the coffin every four *amos*, so that they can halt seven times. These seven stops are symbolic of the seven *maamados*⁶ which are equal to the seven times that *vanity* is mentioned in *Koheles*, and to the seven portals of Gehenom, and to the seven judgements that are passed upon the dead. They should wait a little at each stop, for the delay atones, somewhat, for the dead. On a day that *tachanun*⁷ Chapter 22:8. is not recited, these halts are not necessary, for on those days the judgement is not that severe.
+At approximately thirty *amos* from the grave the pallbearers should halt with the coffin every four *amos*, so that they can halt seven times. These seven stops are symbolic of the seven *maamados*⁶ which are equal to the seven times that *vanity* is mentioned in *Koheles*, and to the seven portals of Gehenom, and to the seven judgements that are passed upon the dead. They should wait a little at each stop, for the delay atones, somewhat, for the dead. On a day that *tachanun*⁷ is not recited, these halts are not necessary, for on those days the judgement is not that severe.
 
 footnotes:
 ⁶ See Maseches Taanis 27b.
-⁷ See Kitzur Shulchan Aruch
+⁷ See Kitzur Shulchan Aruch Chapter 22:8.
 
 
 ###### Kitzur Shulchan Arukh 198:13
@@ -2187,10 +2187,10 @@ footnotes:
 כְּשֶׁבָּאִים לְבֵית הַקְּבָרוֹת, מִי שֶׁלֹּא רָאָה אֶת הַקְּבָרִים שְׁלֹשִׁים יוֹם, צָרִיךְ לְבָרֵךְ אֲשֶׁר יָצַר אֶתְכֶם בַּדִּין וְכוּ' (עַיֵּן לְעֵיל סִימָן ס סָעִיף יא), וְאַחַר כָּךְ אוֹמְרִים אַתָּה גִבּוֹר וְכוּ' עַד לְהַחֲיוֹת מֵתִים.
 
 
-Upon reaching the cemetery, those who have not seen graves in thirty days⁸ 218:11) According to *Birkei Yosef*, if one sees graves from a window in his house that is near a cemetery, nevertheless when he enters the cemetery he still says the *berachah*. (See *Shaarei Teshuvah Ohr Hachaim* 224:9.) If one saw only the tombstones but not the graves, he can still recite the *berachah*. (*Halachah L’Moshe* 9.) must say the *berachah*, "*Asher Yatzar Esschem Baddin*" etc. ("Who has created you in judgement"), after which, is said: "*Attah Gibbor*" ("You are mighty") etc. until, "*Lehachayos meisim*" ("To restore the dead to life").
+Upon reaching the cemetery, those who have not seen graves in thirty days⁸ must say the *berachah*, "*Asher Yatzar Esschem Baddin*" etc. ("Who has created you in judgement"), after which, is said: "*Attah Gibbor*" ("You are mighty") etc. until, "*Lehachayos meisim*" ("To restore the dead to life").
 
 footnotes:
-⁸ Excluding the day in which he last saw a grave and excluding the present day. (Mishnah Berurah
+⁸ Excluding the day in which he last saw a grave and excluding the present day. (Mishnah Berurah 218:11) According to Birkei Yosef, if one sees graves from a window in his house that is near a cemetery, nevertheless when he enters the cemetery he still says the berachah. (See Shaarei Teshuvah Ohr Hachaim 224:9.) If one saw only the tombstones but not the graves, he can still recite the berachah. (Halachah L’Moshe 9.)
 
 
 ###### Kitzur Shulchan Arukh 198:14
@@ -2237,11 +2237,11 @@ For an infant less than thirty days old, *Tzidduk Haddin* is not recited.
 קְבוּרָה הָאֲמוּרָה בַּתּוֹרָה, הִיא שֶׁיִּתֵּן אֶת הַמֵּת בַּקַּרְקַע מַמָּשׁ. וּבְהַרְבֵּה מְקוֹמוֹת נוֹהֲגִין לְהַנִּיחַ אֶת הַמֵּת בְּאָרוֹן הֶעָשׂוּי מִנְּסָרִים וְכָךְ קוֹבְרִין אוֹתוֹ, דְּאִי אֶפְשָׁר שֶׁלֹּא יִהְיוּ נְקָבִים בְּאָרוֹן זֶה, וְסַגֵּי בְּהָכִי. וְיֵשׁ מְקוֹמוֹת שֶׁקּוֹבְרִין בְּלֹא אָרוֹן, אֶלָּא מַנִּיחִין אוֹתוֹ עַל הַקַּרְקַע מַמָּשׁ בְלֹא דַף תַּחְתָּיו, אֶלָּא מִן הַצְּדָדִין נוֹתְנִים שְׁנֵי דַפִּים, וְעַל אֵלּוּ נוֹתְנִים עוֹד דַּף אֶחָד, כְּדֵי שֶׁלֹּא יִפּוֹל הֶעָפָר עַל גּוּף הַמֵּת, שֶׁזֶּה בִזָּיוֹן לוֹ. וְיֵשׁ עוֹד מְקוֹמוֹת שֶׁקּוֹבְרִין שְׁאָר מֵתִים כָּךְ בְּלֹא אָרוֹן, וְרַק לְכֹהֲנִים וּבְכוֹרִים שֶׁהֵם חֲשׁוּבִים, עוֹשִׂים אָרוֹן. כְּשֶׁעוֹשִׂין אָרוֹן, יֵשׁ לִזָּהֵר בְּשִׁיּוּרֵי הַנְּסָרִים, שֶׁלֹּא לַעֲשֹוֹת מֵהֶם אֵיזֶה תַשְׁמִישׁ, וְיֵשׁ לְהַסִּיק בָּהֶן תַּחַת הַכְּלִי שֶׁמְּחַמְּמִים אֶת הַמַּיִם לְטָהֳרָה. טוֹבֵי לֵבָב שֶׁהֶאֱכִילוּ עֲנִיִים עַל שֻׁלְחָנָם, יֵש לַעֲשוֹת לָהֶם אָרוֹן מִן הַשֻׁלְחָן, כְּמוֹ שֶׁכָּתוּב, וְהָלַךְ לְפָנֶיךָ צִדְקֶךָ.
 
 
-The burial mentioned in the Torah, means actually placing the body in the earth.¹ 345:5) In many places it is customary to place the deceased in a wooden coffin, and he is buried in that manner. Since it is impossible that such a coffin is without holes [at the bottom], it is sufficient to bury him is such a way. In some places the body is buried without a coffin, rather it is placed actually on the earth, without a board underneath, but with one board placed on each side, and one more board on top of them to prevent any dirt from falling upon the body, which would be a dishonor to him. In other communities, ordinary men are buried without a coffin, and only for *kohanim* and firstborn males, who are of special importance, are coffins made. When making a coffin, care must be taken that the remnants of the boards not be used for any other purpose. They should be burned for fuel to heat the cauldron in which water is warmed for the ritual purification of the deceased. Benevolent people, who in their lifetime fed the poor at their table, should be buried in a coffin made of boards from the table, as it is written, "And your righteousness shall go before you."² 58:8.
+The burial mentioned in the Torah, means actually placing the body in the earth.¹ In many places it is customary to place the deceased in a wooden coffin, and he is buried in that manner. Since it is impossible that such a coffin is without holes [at the bottom], it is sufficient to bury him is such a way. In some places the body is buried without a coffin, rather it is placed actually on the earth, without a board underneath, but with one board placed on each side, and one more board on top of them to prevent any dirt from falling upon the body, which would be a dishonor to him. In other communities, ordinary men are buried without a coffin, and only for *kohanim* and firstborn males, who are of special importance, are coffins made. When making a coffin, care must be taken that the remnants of the boards not be used for any other purpose. They should be burned for fuel to heat the cauldron in which water is warmed for the ritual purification of the deceased. Benevolent people, who in their lifetime fed the poor at their table, should be buried in a coffin made of boards from the table, as it is written, "And your righteousness shall go before you."²
 
 footnotes:
-¹ Cremation of the body is forbidden and those who ask to be cremated are considered transgressors and heretics as they deny the resurrection. Their ashes are forbidden to be interred in a Jewish cemetery and there should be no mourning over them. (See Yora Deiah
-² Isaiah
+¹ Cremation of the body is forbidden and those who ask to be cremated are considered transgressors and heretics as they deny the resurrection. Their ashes are forbidden to be interred in a Jewish cemetery and there should be no mourning over them. (See Yora Deiah 345:5)
+² Isaiah 58:8.
 
 
 ###### Kitzur Shulchan Arukh 199:2
@@ -2252,10 +2252,10 @@ footnotes:
 מַנִּיחִין אֶת הַמֵּת עַל גַבָּיו וּפָנָיו לְמַעְלָה, וּמִי שֶׁיֶשׁ לוֹ עֲפַר אֶרֶץ יִשְֹרָאֵל, מְפַזְרִין קְצַת תַּחְתָיו וּקְצָת עָלָיו, עַל שֵׁם וְכִפֶּר אַדְמָתוֹ עַמּוֹ. וְהָעִקָּר לָתֵת עַל בְּרִית הַקֹּדֶשׁ, וְגַם עַל פִּיו וְעַל עֵינָיו וְעַל כַּפָּיו.
 
 
-The body is laid on its back, its face upward. If the deceased had prepared earth from *Eretz Yisroel*, some of it is spread underneath his body and some on top of it, as it is said "And His land shall atone His people."³ 32:43. The main place to put this earth is on the "holy covenant" (of circumcision) and also on his mouth, his eyes, and his hands.
+The body is laid on its back, its face upward. If the deceased had prepared earth from *Eretz Yisroel*, some of it is spread underneath his body and some on top of it, as it is said "And His land shall atone His people."³ The main place to put this earth is on the "holy covenant" (of circumcision) and also on his mouth, his eyes, and his hands.
 
 footnotes:
-³ Deuteronomy
+³ Deuteronomy 32:43.
 
 
 ###### Kitzur Shulchan Arukh 199:3
@@ -2299,10 +2299,10 @@ Two coffins must not be placed one atop the other, unless there is at least six 
 אֵין קוֹבְרִים רָשָׁע אֵצֶל צַדִּיק, שֶנֶּאֱמַר, אַל תֶּאֱסֹף עִם חַטָּאִים נַפְשִׁי. וַאֲפִלּוּ רָשָׁע חָמוּר אֵצֶל רָשָׁע קַל, אֵין קוֹבְרִים. וְכֵן אֵין קוֹבְרִין צַדִּיק וְכָל שֶּׁכֵּן בֵּינוֹנִי וְכָשֵׁר אֵצֶל חָסִיד מֻפְלָג. שְׁנַיִם שֶׁהָיוּ שׂוֹנְאִים זֶה לָזֶה, אֵין לְקָבְרָם יַחַד, שֶׁגַּם בְּמוֹתָם אֵין לָהֶם מְנוּחָה יָחַד.
 
 
-A wicked person should not be buried next to a righteous person, as it is said, "Do not gather my soul with sinners."⁴ 26:9. Even a very wicked man, should not be buried next to a less wicked man. Similarly, a righteous man should not be buried, and certainly a man of average piety and virtue, should not be buried next to a man who excelled in saintliness. Two people who hated one another should not be buried next to each other, for even in their death they will have no peace together.
+A wicked person should not be buried next to a righteous person, as it is said, "Do not gather my soul with sinners."⁴ Even a very wicked man, should not be buried next to a less wicked man. Similarly, a righteous man should not be buried, and certainly a man of average piety and virtue, should not be buried next to a man who excelled in saintliness. Two people who hated one another should not be buried next to each other, for even in their death they will have no peace together.
 
 footnotes:
-⁴ Psalms
+⁴ Psalms 26:9.
 
 
 ###### Kitzur Shulchan Arukh 199:7
@@ -2324,10 +2324,10 @@ One should be mindful of the custom not to take a shovel or a pick axe from the 
 לְאַחַר שֶׁהִנִּיחוּ אֶת הַמֵּת בַּקֶּבֶר, מְהַפְּכִין אֶת הַמִּטָּה שָׁלֹשׁ פְּעָמִים, כִּי מִטָּה בְּגִימַטְרִיָא דִין, לְרַמֵּז שֶׁיִתְהַפֵּךְ הַדִין לְרַחֲמִים וְהַהֶסְפֵּד לְמָחוֹל. זֵכֶר לַדָּבָר, הָפַכְתָּ מִסְפְּדִי לְמָחוֹל לִי. וּבְיוֹם שֶׁאֵין אוֹמְרִים תַּחֲנוּן, אֵין עוֹשִׂין זֹאת.
 
 
-After the body is laid in the grave, the bier is turned over three times, for the numerical value of the word *mittah* (bed, bier) is the same as that of the word *Din* (judgement). This is an omen that the judgement will be turned into mercy, and the mourning into joy. The verse alludes to this, "You turned my mourning into dancing."⁵ 30:12. On a day when *Tachanun* is not said, this is not done.
+After the body is laid in the grave, the bier is turned over three times, for the numerical value of the word *mittah* (bed, bier) is the same as that of the word *Din* (judgement). This is an omen that the judgement will be turned into mercy, and the mourning into joy. The verse alludes to this, "You turned my mourning into dancing."⁵ On a day when *Tachanun* is not said, this is not done.
 
 footnotes:
-⁵ Psalms
+⁵ Psalms 30:12.
 
 
 ###### Kitzur Shulchan Arukh 199:9
@@ -2338,11 +2338,11 @@ footnotes:
 אִם יֵשׁ יָתוֹם בְּבֵית הַקְּבָרוֹת, אֲזַי לְאַחַר הַקְּבוּרָה (אִם הוּא יוֹם) מַרְחִיקִין לְכָל הַפָּחוֹת אַרְבַּע אַמּוֹת מֵהַקְּבָרִים, וְאוֹמְרִים אֶת הַמִּזְמוֹר לַמְנַצֵּחַ וְגוֹ' שִׁמְעוּ זֹאת וְגוֹ' (תהילים מ״ט:ב׳). וּבְיוֹם שֶׁאֵין אוֹמְרִים תַּחֲנוּן, אוֹמְרִים מִכְתָּם לְדָוִד וְגוֹ' (תהילים ט״ז:א׳), וְהַיָתוֹם אוֹמֵר קַדִּישׁ דְּהוּא עָתִיד לְאִתְחַדָּתָא, וְהַקָּהָל אוֹמְרִים עִמּוֹ עַד וִיקָרֵהּ. וְיֵשׁ מְקוֹמוֹת נוֹהֲגִין שֶׁגַּם הַקַּדִּישׁ אוֹמְרִים תְּחִלָּה קֹדֶּם הַקְּבוּרָה לְאַחַר צִדּוּק הַדִּין. וְיֵשׁ מְקוֹמוֹת, שֶׁגַּם צִדּוּקַ הַדִּין אֵין אוֹמְרִים עַד לְאַחַר הַקְּבוּרָה.
 
 
-If an orphan is present in the cemetery, then, after the burial, (if it is still day) the people should step away a distance of at least four *amos* from the graves and recite the psalm, *"Lamenatzaich"* ("To the chief musician") etc. *"Shimu Zos"* ("Hear this") etc.⁶ 49. On a day when *Tachanun* is not said, *"Michtam Le'Dovid"* etc. is said.⁷ 16. The orphan then says the *Kaddish*: *"D'Hu Assid Lehischadetah"* ("That he will renew"), and those present recite with him up to *"Vikarei"* (And may this happen). In some communities it is customary that the *Kaddish* is recited first before the burial, following *Tzidduk Haddin*. There are communities where even *Tzidduk Haddin* is not said until after the burial.
+If an orphan is present in the cemetery, then, after the burial, (if it is still day) the people should step away a distance of at least four *amos* from the graves and recite the psalm, *"Lamenatzaich"* ("To the chief musician") etc. *"Shimu Zos"* ("Hear this") etc.⁶ On a day when *Tachanun* is not said, *"Michtam Le'Dovid"* etc. is said.⁷ The orphan then says the *Kaddish*: *"D'Hu Assid Lehischadetah"* ("That he will renew"), and those present recite with him up to *"Vikarei"* (And may this happen). In some communities it is customary that the *Kaddish* is recited first before the burial, following *Tzidduk Haddin*. There are communities where even *Tzidduk Haddin* is not said until after the burial.
 
 footnotes:
-⁶ Psalms
-⁷ Psalms
+⁶ Psalms 49.
+⁷ Psalms 16.
 
 
 ###### Kitzur Shulchan Arukh 199:10
@@ -2353,14 +2353,14 @@ footnotes:
 נוֹהֲגִין שֶׁכְּשֶׁהוֹלְכִין מִבֵּית הַקְּבָרוֹת, תּוֹלְשִׁין עֲשָׂבִים וּמַשְׂלִיכִין אַחֲרֵי גֵוָם וְאוֹמְרִים, זָכוּר כִּי עָפָר אֲנָחְנוּ. וְגַם הוּא רֶמֶז לִתְחִיַת הַמֵּתִים, שֶׁיִחְיוּ מֵעֲפָרָם, עַל דֶּרֶךְ, וְיָצִיצוּ מֵעִיר כְּעֵשֶב הָאָרֶץ. וִיכוֹלִין לַעֲשׂוֹת כֵּן גַּם בְּחֹל הַמּוֹעֵד (מבי"ט חלק א סִימָן רג). וְרוֹחֲצִין יְדֵיהֶם. וְיֵשׁ רֶמֶז, שֶׁאֵין טֻמְאָה זֹאת נִטְהֶרֶת אֶלָּא בִּשִׁלשָׁה דְבָרִים אֵלּוּ, מַיִם וְאֵפֶר פָּרָה וְאֵזוֹב. אֵין לִרְחוֹץ אֶת הַיָדַיִם בַּנָּהָר אֶלָּא מִכֶּלִי (א"ר סוֹף סִימָן רכד). וְאֵין לִטּוֹל אֶת הַכְּלִי מִיַּד מִי שֶׁרָחַץ, אֶלָּא זֶה מַעֲמִידוֹ וְזֶה נוֹטְלוֹ. וְאֵין לְנַגֵּב אֶת הַיָדָיִם. יֵשׁ אוֹמְרִים, שֶׁיּוֹשְׁבִים שֶׁבַע פְּעָמִים, מִפְּנֵי שֶׁהָרוּחוֹת מְלַוּוֹת אוֹתוֹ, וְכָל זְמַן שֶׁיּוֹשְׁבִין, בּוֹרְחִין מִמֶּנוּ. וּבִקְצָת מְקוֹמוֹת נוֹהֲגִין לֵישֵׁב רַק שָׁלֹשׁ פְּעָמִים לְאַחַר שֶׁרָחֲצוּ אֶת הַיָדַיִם, וְאוֹמְרִים בְּכָל פַּעַם וִיהִי נֹעַם וְגוֹ'. וְגַם כְּשֶׁנִּקְבַּר הַמֵּת בְּיוֹם טוֹב, יְכוֹלִין לֵיֹשֵב כָּךְ שָׁלֹשׁ פְעָמִים כְּמוֹ בַּחֹל. וְנוֹהֲגִין לְהַקְפִּיד, אִם יִכָּנֵס אָדָם לְבֵיתוֹ קֹדֶם שֶׁיִרְחַץ יָדָיו וְיֵשֵׁב. וּמִנְהַג אֲבוֹתֵינוּ, תּוֹרָה.
 
 
-It is customary, upon leaving the cemetery to pluck some grass⁸, 547:12, this should not be done when a burial takes place on *Chol Hamoed*. and throw it behind your back and say, "He is mindful that we are dust."⁹ 103:14. This is also symbolic of the resurrection of the dead, who will emerge living from their dust, as it is said, "And may they blossom out of the city like grass of the earth."¹⁰ 72:16. This may also be done on *Chol Hamoed*.¹¹ They should then wash their hands. There is a symbolic allusion to this practice, for this impurity (death) can be purified only by means of these three things: water, ashes of the *Red Cow*, and the hyssop. This handwashing should not be done in a river, but with water poured from a vessel. You should not take the vessel from the hand of another who washed; rather the first one puts it down and the others take it, and the hands should not be wiped. Some say that one should sit down seven times, because of the evil spirits that accompany him, and when one sits, they flee. In some places they are accustomed to sit only three times after they wash their hands, and they say each time: "*Vehi Noam*" etc. [And may the pleasantness (of our master etc.)]¹² 90:17. Even when the burial takes place on Yom Tov they can sit three times, as on the weekdays. It is our custom to be mindful that a person should not enter his house before washing his hands and sitting down. The customs of our ancestors have the validity of Torah law.
+It is customary, upon leaving the cemetery to pluck some grass⁸ and throw it behind your back and say, "He is mindful that we are dust."⁹ This is also symbolic of the resurrection of the dead, who will emerge living from their dust, as it is said, "And may they blossom out of the city like grass of the earth."¹⁰ This may also be done on *Chol Hamoed*.¹¹ They should then wash their hands. There is a symbolic allusion to this practice, for this impurity (death) can be purified only by means of these three things: water, ashes of the *Red Cow*, and the hyssop. This handwashing should not be done in a river, but with water poured from a vessel. You should not take the vessel from the hand of another who washed; rather the first one puts it down and the others take it, and the hands should not be wiped. Some say that one should sit down seven times, because of the evil spirits that accompany him, and when one sits, they flee. In some places they are accustomed to sit only three times after they wash their hands, and they say each time: "*Vehi Noam*" etc. [And may the pleasantness (of our master etc.)]¹² Even when the burial takes place on Yom Tov they can sit three times, as on the weekdays. It is our custom to be mindful that a person should not enter his house before washing his hands and sitting down. The customs of our ancestors have the validity of Torah law.
 
 footnotes:
-⁸ According to Shulchan Aruch
-⁹ Psalms
-¹⁰ Psalms
+⁸ According to Shulchan Aruch, 547:12, this should not be done when a burial takes place on Chol Hamoed.
+⁹ Psalms 103:14.
+¹⁰ Psalms 72:16.
 ¹¹ See note 8.
-¹² Psalms
+¹² Psalms 90:17.
 
 
 ###### Kitzur Shulchan Arukh 199:11
@@ -2415,13 +2415,13 @@ It is forbidden to step upon graves because some *Poskim* maintain that it is fo
 לֹא יֵלֵךְ בְּבֵית הַקְבָרוֹת אוֹ בְּתוֹךְ אַרְבַּע אַמּוֹת שֶׁל מֵת וְכֵן בְּכָל הַחֶדֶר שֶׁהַמֵּת הוּא שָׁם כְּשֶׁתְּפִלִּין בְּרֹאשׁוֹ אוֹ צִיצִית בְּבִגְדוֹ, מִשּׁוּם לוֹעֵג לָרָשׁ. וְאִם הֵם מְכֻסִּים, מֻתָּר. וְכֵן לֹא יִתְפַּלֵּל שָׁם וְלֹא יֹאמַר שָׁם מִזְמוֹרִים, אֶלָּא מַה שֶׁהוּא לִכְבוֹד הַמֵּת.
 
 
-You may not go to the cemetery,¹³ of the entrance to the cemetery unless there is a separation between the entrance and the actual cemetery. According to *Magin Avrohom* it is forbidden to wear them in the cemetery itself, even if you are more than four *amos* away from a grave. Others are lenient in their respect. or within four *amos* of the deceased, or in a room where the deceased lies while wearing *Tefillin* upon your head or *tzitzit* in your garment, for it seems as if you are "mocking the poor."¹⁴ refers to their inabilty to perform *mitzvos*. (See *Mishnah Berurah* 45:1.) This applies even regarding the grave of a child for his soul may be that of a great person. This does not apply to a grave of a woman for even in her lifetime she was poor (exempt) from *mitzvos. Mishnah Berurah* 23:5. But if they¹⁵ are covered. The straps of the *Tefillin* must also be covered. are covered, it is permitted. Likewise, you are not allowed to pray there,¹⁶ 71:15, 17. or to recite Psalms, unless it is in honor of the dead.
+You may not go to the cemetery,¹³ or within four *amos* of the deceased, or in a room where the deceased lies while wearing *Tefillin* upon your head or *tzitzit* in your garment, for it seems as if you are "mocking the poor."¹⁴ But if they¹⁵ are covered, it is permitted. Likewise, you are not allowed to pray there,¹⁶ or to recite Psalms, unless it is in honor of the dead.
 
 footnotes:
-¹³ This applies even within four amos
-¹⁴ Poor
-¹⁵ If the Tefillin
-¹⁶ It is also forbidden to recite the Krias Shema. Mishnah Berurah
+¹³ This applies even within four amos of the entrance to the cemetery unless there is a separation between the entrance and the actual cemetery. According to Magin Avrohom it is forbidden to wear them in the cemetery itself, even if you are more than four amos away from a grave. Others are lenient in their respect.
+¹⁴ Poor refers to their inabilty to perform mitzvos. (See Mishnah Berurah 45:1.) This applies even regarding the grave of a child for his soul may be that of a great person. This does not apply to a grave of a woman for even in her lifetime she was poor (exempt) from mitzvos. Mishnah Berurah 23:5.
+¹⁵ If the Tefillin are covered. The straps of the Tefillin must also be covered.
+¹⁶ It is also forbidden to recite the Krias Shema. Mishnah Berurah 71:15, 17.
 
 
 ###### Kitzur Shulchan Arukh 199:16
@@ -2457,11 +2457,10 @@ It is customary in some communities not to put up a tombstone until after twelve
 מֵת הַמֻטָּל לְקָבְרוֹ בְּיוֹם טוֹב, בַּיּוֹם הָרִאשׁוֹן לֹא יִתְעַסְּקוּ בוֹ יִשְֹרָאֵל. אֲפִלּוּ אִם אִי אֶפְשָׁר לְקָבְרוֹ עַל יְדֵי גוֹיִם וְיֵשׁ חֲשָׁשׁ שֶׁמָּא יַסְרִיחַ עַד לְמָחָר, מִכָּל מָקוֹם לֹא יִקְבְּרוּהוּ יִשְֹרָאֵל בַּיּוֹם הָרִאשׁוֹן. אַךְ אִם אֶפְשָׁר, לְקָבְרוֹ עַל יְדֵי גוֹיִם, דְּהַיְנוּ שֶׁהַגּוֹיִם יַעֲשׂוּ אֶת הַקֶּבֶר וְיַחְתְּכו אֶת הַדַּפִּין שֶׁל עֵץ, אוֹ יַעֲשׂוּ אָרוֹן בְּמָקוֹם שֶׁנָּהֲגוּ, וְגַם יִתְפְּרו אֶת הַתַּכְרִיכִין אִם צְרִיכִין. אֲבָל לְהַלְבִּישׁוֹ וּלְחַמֵּם מַיִם וּלְטַהֲרוֹ ולְהוֹצִיאוֹ ולְשׂוּמוֹ בַקֶּבֶר, מֻתָּר עַל יְדֵי יִשְֹרָאֵל. וְהַכִּסּוּי בֶּעָפָר, יַעֲשׂו גַם כֵּן עַל יְדֵי גוֹיִם, וְאִם אֶפְשָׁר, יֵשׁ לִזָּהֵר לְטַהֲרוֹ בְּלֹא בֶגֶד, שֶׁלֹּא יָבוֹאוּ לִידֵי סְחִיטָה.
 
 
-If the deceased awaits burial on the first day of (Yom Tov,) a Jew is not allowed to bury him. Even if it is impossible to have it done by non-Jews, and there is concern that decay might set in before the next day, nevertheless, a Jew may not bury him on the first day of Yom Tov. But if it is possible to have non-Jews bury him, that is to have non-Jews dig the grave, and cut the wooden planks, or make the coffin, where it is customary, and sew the shrouds if necessary; then dressing him, heating the water, washing him, removing him, and placing him into the grave, are permitted to be done by a Jew.¹ (*Rishonim*) disagree with this ruling. They maintain that since the major part of the burial will be done through non-Jews, it is best to have them do everything. This is also the opinion of *Radvaz* and the *Gra*. See *Mishnah Berurah* 526:12.
-Please note *Igros Moshe, Orach Chaim*, Responsa 76. In America, one should not make a funeral on the second day of Yom Tov. One must not do anything without consultation with a competent Rav. Covering him with earth must also be done only by non-Jews. If possible, care should be taken to cleanse and purify him without using a cloth, in order not to wring out the water.
+If the deceased awaits burial on the first day of (Yom Tov,) a Jew is not allowed to bury him. Even if it is impossible to have it done by non-Jews, and there is concern that decay might set in before the next day, nevertheless, a Jew may not bury him on the first day of Yom Tov. But if it is possible to have non-Jews bury him, that is to have non-Jews dig the grave, and cut the wooden planks, or make the coffin, where it is customary, and sew the shrouds if necessary; then dressing him, heating the water, washing him, removing him, and placing him into the grave, are permitted to be done by a Jew.¹ Covering him with earth must also be done only by non-Jews. If possible, care should be taken to cleanse and purify him without using a cloth, in order not to wring out the water.
 
 footnotes:
-¹ Many earlier poskim
+¹ Many earlier poskim (Rishonim) disagree with this ruling. They maintain that since the major part of the burial will be done through non-Jews, it is best to have them do everything. This is also the opinion of Radvaz and the Gra. See Mishnah Berurah 526:12. Please note Igros Moshe, Orach Chaim, Responsa 76. In America, one should not make a funeral on the second day of Yom Tov. One must not do anything without consultation with a competent Rav.
 
 
 ###### Kitzur Shulchan Arukh 200:2
@@ -2585,12 +2584,12 @@ On *Chol Hamoed*, the deceased should not be brought to the cemetery before the 
 הַמְאַבֵּד עַצְמוֹ לָדַעַת, הוּא רָשָׁע שֶׁאֵין לְמַעְלָה מִמֶּנּוּ, שֶׁנֶּאֱמַר, וְאַךְ אֶת דִּמְכֶם לְנַפְשׁוֹתֵיכֶם אֶדְרשׁ. וּבִשְׁבִיל יָחִיד, נִבְרָא הָעוֹלָם. וְכָל הַמְאַבֵּד נֶפֶשׁ אַחַת מִיִשְֹרָאֵל, מְאַבֵּד עוֹלָם מָלֵא. וְלָכֵן אֵין מִתְעַסְּקִין עִמּוֹ לְכָל דָּבָר. לֹא קוֹרְעִין וְלֹא מִתְאַבְלִין עָלָיו, וְאֵין מַסְפִּידִין אוֹתוֹ. אֲבָל קוֹבְרִין אוֹתוֹ, וּמְטַהֲרִין אוֹתוֹ, וּמַלְבִּישִׁין אוֹתוֹ תַּכְרִיכִין. כְּלָלוֹ שֶׁל דָּבָר, כֹּל שֶׁהוּא מִשּׁוּם כְּבוֹד הַחַיִּים עושִׁין לוֹ. (וּלְעִנְיַן אֲמִירַת קַדִישׁ, עַיֵן בַּחֲתַם סוֹפֵר יוֹרֶה דֵעָה סִימָן שכו, וְאִמְרֵי אֵשׁ סִימָן קכב. וְעַיֵּן תְּשׁוּבוֹת רד"ך בַּיִת ל).
 
 
-A person who commits suicide is unsurpassed in wickedness, as it is said, "However of the blood of your souls, I will demand an account."¹ 9:5. The world was created for a single person, (to indicate that) anyone who destroys one Jewish life is considered to have destroyed a whole world.² 37a. He should, therefore, not be attended in any way. Garments should not be torn for him, he should not be mourned, nor should he be eulogized. However, he should be buried, ritually purified and dressed in shrouds. The rule is: anything that is done out of respect to the living, should be done for him.³, see *Chassam Sofer* Section *Yorah Deiah* 326.
+A person who commits suicide is unsurpassed in wickedness, as it is said, "However of the blood of your souls, I will demand an account."¹ The world was created for a single person, (to indicate that) anyone who destroys one Jewish life is considered to have destroyed a whole world.² He should, therefore, not be attended in any way. Garments should not be torn for him, he should not be mourned, nor should he be eulogized. However, he should be buried, ritually purified and dressed in shrouds. The rule is: anything that is done out of respect to the living, should be done for him.³
 
 footnotes:
-¹ Genesis
-² Maseches Sanhedrin
-³ Regarding the saying of Kaddish
+¹ Genesis 9:5.
+² Maseches Sanhedrin 37a.
+³ Regarding the saying of Kaddish, see Chassam Sofer Section Yorah Deiah 326.
 
 
 ###### Kitzur Shulchan Arukh 201:2
@@ -2623,11 +2622,11 @@ A minor who committed suicide is considered like one who had taken his life unin
 כָּל הַפּוֹרְשְׁים מִדַּרְכֵי הַצִּבּוּר, וְהֵם הָאֲנָשִׁים שֶׁפָּרְקוּ עֹל הַמִצְוֹת מֵעַל צַוָּארָם, וְאֵין נִכְלָלִים בִּכְלַל יִשְֹרָאֵל בַּעֲשִׂיָתָם, אֶלָּא הֲרֵי הֵם כִּבְנֵי חוֹרִין לְעַצְמָן, וְכֵן הַמּוּמָרִים וְהַמּוֹסְרִים וְהָאֶפִּיקוֹרְסִים, כָּל אֵלּוּ, אֵין אוֹנְנִים וְאֵין מִתְאַבְּלִים עֲלֵיהֶם, אֶלָּא אֲחֵיהֶם ושְׁאָר קְרוֹבֵיהֶם לוֹבְשִׁים לְבָנִים וּמִתְעַטְּפִים לְבָנִים, וְאוֹכְלִים וְשוֹתִים וּשְׂמֵחִים עַל שֶׁאִבְּדוּ שׂוֹנְאוֹ שֶׁל מָקוֹם. וַעֲלֵיהֶם הַכָּתוּב אוֹמֵר, הֲלֹּא מְשַׂנְאֶיךָ ה', אֶשְׂנָא. וְאוֹמֵר, וּבַאֲבֹד רְשָׁעִים רִנָּה. (יו"ד סימן שמ"ה).
 
 
-All those who separate themselves from the ways of the community, such as those people who have cast off the yoke of *mitzvos* from themselves, and do not include themselves among the Jewish people with regard to observance of the *mitzvos*, but are like a liberated sect of their own; for all these, including apostates, informers, and heretics, the laws of *Onein* are not observed, and their death is not mourned. Their brothers and other relatives dress in white and adorn themselves in white, eat, drink, and rejoice that the enemies of the Almighty have perished. Concerning such people, the Scripture says,⁴ 139:21. "Behold those who hate you Adonoy, I hate" also it is said, "When the wicked perish there is joy."⁵ 11:10.
+All those who separate themselves from the ways of the community, such as those people who have cast off the yoke of *mitzvos* from themselves, and do not include themselves among the Jewish people with regard to observance of the *mitzvos*, but are like a liberated sect of their own; for all these, including apostates, informers, and heretics, the laws of *Onein* are not observed, and their death is not mourned. Their brothers and other relatives dress in white and adorn themselves in white, eat, drink, and rejoice that the enemies of the Almighty have perished. Concerning such people, the Scripture says,⁴ "Behold those who hate you Adonoy, I hate" also it is said, "When the wicked perish there is joy."⁵
 
 footnotes:
-⁴ Psalms
-⁵ Proverbs
+⁴ Psalms 139:21.
+⁵ Proverbs 11:10.
 
 
 ###### Kitzur Shulchan Arukh 201:5
@@ -2677,10 +2676,10 @@ footnotes:
 הַכֹּהֵן מֻזְהָר שֶׁלֹא לְטַּמֵּא לְמֵת. וַאֲפִלּוּ נֵפֶל שֶׁעֲדַיִן לֹא נִתְקַשְּׁרוּ אֵבָרָיו בְּגִידִין, חָשׁוּב מֵת. (אֵךְ אִם הִפִּילָה תּוֹךְ אַרְבָּעִים יוֹם, לָא חָשִׁיב אֶלָּא כְּמַיָא בְעָלְמָא). וְלָאו דַּוְקָא לְמֵת שָׁלֵם, אֶלָּא אֲפִלּוּ לִדְבָרִים שֶׁנִּפְרָשִׁים מִמֶּנוּ, כְּמוֹ דָם וְכַדּוֹמֶה. וְכֵן אָסוּר לִטַמֵּא לְאֵבֶר מִן הַחַי, אִם יֵשׁ עָלָיו בָּשָׂר כָּל כָּךְ, שֶׁאִם הָיָה מְחֻבָּר, הָיָה רָאוּי לְהַעֲלוֹת אֲרוּכָה. וַאֲפִלּוּ לְאֵבֶר שֶׁל עַצְמוֹ, אָסוּר לוֹ לִטַּמֵּא. וְאָסוּר לְכֹהֵן לִכָּנֵס לְבַיִת שֶׁיֵשׁ שָׁם גּוֹסֵס. וְאַף עַל פִּי שֶׁהַגּוֹסֵס הֲרֵי הוּא כְחַי לְכָל דָּבָר וְאֵינוֹ מְטַמֵּא. מִכָּל מָקוֹם עוֹבֵר הַכֹּהֵן עַל לֹא יְחַלֵּל, שֶׁהוּא מֻזְהָר שֶׁיִשְׁמֹר כְּהֻנָּתוֹ שֶׁלֹּא תִתְחַלֵּל, וְשֶׁמָּא יָמוּת זֶה תֵּכֶף.
 
 
-The *Kohein* is commanded not to defile himself through any form of contact with the deceased. Even an abortive fetus, whose limbs have not yet been connected with ligamentous tissue, is considered in this regard as a dead body. (If, however, the abortion occurred within forty days from conception, it is considered like water). The dead body need not be in its entirety, for this law applies even to things that have separated from the corpse such as blood and the like. He is also forbidden to defile himself through contact with the severed limb of a living person, if there is enough flesh on it that were it still connected, it would have possibly healed. Even if it is his own limb, he is forbidden to defile himself by touching it. A *Kohein* is forbidden to enter a house where a person is close to death, and even though a *gosseis* (dying person) is considered alive with regard to everything else, and he is not considered impure, nevertheless, the *Kohein* [by entering such a house] violates the command, "You shall not desecrate,"¹ 21:12. A *Kohein* is forbidden to attend Medical School. See *Igros Moshe, Yorah Deiah* III 155. for he is commanded to guard his priesthood so that it does not become profaned, and the *gosseis* may die at any moment.
+The *Kohein* is commanded not to defile himself through any form of contact with the deceased. Even an abortive fetus, whose limbs have not yet been connected with ligamentous tissue, is considered in this regard as a dead body. (If, however, the abortion occurred within forty days from conception, it is considered like water). The dead body need not be in its entirety, for this law applies even to things that have separated from the corpse such as blood and the like. He is also forbidden to defile himself through contact with the severed limb of a living person, if there is enough flesh on it that were it still connected, it would have possibly healed. Even if it is his own limb, he is forbidden to defile himself by touching it. A *Kohein* is forbidden to enter a house where a person is close to death, and even though a *gosseis* (dying person) is considered alive with regard to everything else, and he is not considered impure, nevertheless, the *Kohein* [by entering such a house] violates the command, "You shall not desecrate,"¹ for he is commanded to guard his priesthood so that it does not become profaned, and the *gosseis* may die at any moment.
 
 footnotes:
-¹ Leviticus
+¹ Leviticus 21:12. A Kohein is forbidden to attend Medical School. See Igros Moshe, Yorah Deiah III 155.
 
 
 ###### Kitzur Shulchan Arukh 202:2
@@ -2843,12 +2842,12 @@ Some ignorant *Kohanim* are accustomed to visit the graves of the righteous, mai
 כְּשֵׁם שֶׁהַכֹּהֵן מֻזְהָר שֶׁלֹּא לִטַּמֵּא, כָּךְ מֻזְהָרִים הַגְּדוֹלִים עַל הַקְּטַנִּים, שֶׁנֶּאֱמַר, אֱמֹר אֶל הַכֹּהֲנִים וְאָמַרְתָּ. וּמִדִּכְתִיב שְׁתֵּי אֲמִירוֹת, דָּרְשׁוּ רַבּוֹתֵינוּ, זִכְרוֹנָם לִבְרָכָה, לְהַזְהִיר גְּדוֹלִים עַל הַקְּטַנִּים. וְדַוְקָא לְטַמְּאוֹתָן בְּיָדָיִם. דְּהַיְנוּ לְהַכְנִיסָן לְאֹהֶל הַמֵּת. אֲבָל אִם הַקָּטָן מִטַּמֵּא מֵעַצְמוֹ, אֵין צְרִיכִין לְהַפְרִישׁוֹ. אַךְ אִם הִגִּיעַ לְחִנּוךְ, יֵשׁ לְהַפְרִישׁוֹ. וְאֵשֶׁת כֹּהֵן מְעֻבֶּרֶת, מֻתֶּרֶת לִכָּנֵס בְּאֹהֶל הַמֵּת.
 
 
-Just as an [adult] *Kohein* is warned against defiling himself, so too are adult *Kohanim* warned concerning minors, as it is said, "Say to the *Kohanim*… and say (to them)."³ 21:1. Because the word "say" is written twice, our Sages, of blessed memory,⁴ 114a. inferred from this that the adults are warned concerning the minors. They must not be the direct cause of their defilement by bringing them into a house where there is a deceased person, but if the minor defiles himself on his own, there is no need to remove him. However, if he has reached the age of training, he should be removed. The pregnant wife of a *Kohein* is permitted to enter a house containing a corpse.⁵ 343:3.
+Just as an [adult] *Kohein* is warned against defiling himself, so too are adult *Kohanim* warned concerning minors, as it is said, "Say to the *Kohanim*… and say (to them)."³ Because the word "say" is written twice, our Sages, of blessed memory,⁴ inferred from this that the adults are warned concerning the minors. They must not be the direct cause of their defilement by bringing them into a house where there is a deceased person, but if the minor defiles himself on his own, there is no need to remove him. However, if he has reached the age of training, he should be removed. The pregnant wife of a *Kohein* is permitted to enter a house containing a corpse.⁵
 
 footnotes:
-³ Leviticus
-⁴ Maseches Yevomos
-⁵ Even if it seems she will give birth there, because perhaps it will be a girl; and if not, it may not be a viable child. Mishnah Berurah
+³ Leviticus 21:1.
+⁴ Maseches Yevomos 114a.
+⁵ Even if it seems she will give birth there, because perhaps it will be a girl; and if not, it may not be a viable child. Mishnah Berurah 343:3.
 
 
 ###### Kitzur Shulchan Arukh 202:16
@@ -2859,11 +2858,11 @@ footnotes:
 הַכֹּהֲנִים אֵינָם יְכוֹלִים לְכוֹף קְרוֹבֵי הַמֵּת שֶׁיְמַהֲרוּ לְהוֹצִיא אֶת הַמֵּת מִמְקוֹמוֹ כְּדֵי שֶׁיִכָּנְסוּ לְבָתֵּיהֶם, אִם לֹא כְּשֶׁהַכֹּהֵן הוּא חוֹלֶה שֶׁאֵינוֹ יָכוֹל לָצֵאת מִבֵּיתוֹ, כּוֹפִין אֶת הַקְּרוֹבִים לְהוֹצִיא אֶת הַמֵּת, כְּדֵי שֶׁלֹּא יָבֹא הַחוֹלֶה לִידֵי אִסּוּר דְּאוֹרָיְתָא. וְאִם הַמֵּת הוּא נֵפֶל, כּוֹפִין אוֹתוֹ בְּכָל עִנְיָן וַאֲפִלּוּ בַשַׁבָּת, לְהוֹצִיאוֹ עַל יְדֵי גוֹי.
 
 
-The *Kohanim* cannot force⁶ 311:13. the relatives of the deceased to hasten the removal of the deceased from its place so that they may enter their homes,⁷ are prevented from entering. *Mishnah Berurah* 311.13 unless the *Kohein* is ill and is unable to leave the house. In that case the relatives are forced to remove the deceased, so as not to cause the sick [*Kohein*] to transgress a law of the Torah. If the deceased is an aborted fetus, its relatives can be forced, in any event, to remove it, even on Shabbos through a non-Jew.
+The *Kohanim* cannot force⁶ the relatives of the deceased to hasten the removal of the deceased from its place so that they may enter their homes,⁷ unless the *Kohein* is ill and is unable to leave the house. In that case the relatives are forced to remove the deceased, so as not to cause the sick [*Kohein*] to transgress a law of the Torah. If the deceased is an aborted fetus, its relatives can be forced, in any event, to remove it, even on Shabbos through a non-Jew.
 
 footnotes:
-⁶ If it was customary to remove the body quickly to the place where they wash it, you may force them. Mishnah Berurah
-⁷ Even if the synagogue is under the same roof and the Kohanim
+⁶ If it was customary to remove the body quickly to the place where they wash it, you may force them. Mishnah Berurah 311:13.
+⁷ Even if the synagogue is under the same roof and the Kohanim are prevented from entering. Mishnah Berurah 311.13
 
 
 
@@ -2888,10 +2887,10 @@ One is obligated to mourn for seven relatives: his father and mother, his son an
 נוֹהֲגִין שֶׁגַּם שְׁאָר קְרוֹבִים, מַרְאִים קְצָת אֲבֵלוּת בְּעַצְמָם שָׁבוּעַ הַרִאשוֹן עַד אַחַר הַשַׁבָּת, שֶׁאֵין רוֹחֲצִין בְּחַמִּין, וְאֵין מְשַׁנִּין קְצָת בִּגְדֵיהֶם כְּמוֹ בִּשְׁאָר שַׁבָּת. וְאֵין כָּל הַקְּרוֹבִים שָׁוִין בָּזֶה. אִם הָיוּ שְׁנֵי בְשֵׁנִי, אוֹ בֶּן בְּנוֹ אוֹ בֶּן בִּתּוֹ, לוֹבֵשׁ כָּל בִּגְדֵי שַׁבָּת, חוּץ מִבֶּגֶד הָעֶלְיּוֹן. וְעַל חָמִיו וַחֲמוֹתוֹ, אוֹ עַל אֲבִי אָבִיו וַאֲבִי אִמּוֹ, וְכֵן הָאִשָּׁה עַל חָמִיהָ וַחֲמוֹתָהּ, וַאֲבִי אָבִיהָ אוֹ אֲבִי אִמָּהּ, אֵינָן לוֹבְשִׁין רַק כֻּתֹּנֶת לְבָנָה, וְהָאִשָּׁה גַּם צָעִיף לָבָן. וְכֵן הַמִּנְהָג שֶׁלֹּא לֵילֵךְ לְבֵית הַמֶּרְחָץ, וְלֹא לָחֹף אֶת הָרֹאשׁ. גַּם אֵין לֶאֱכוֹל חוּץ לְבֵיתוֹ לֹא בִסְעוּדַת מִצְוָה וְלֹא בִּסְעוּדַת מְרֵעִים. וּלְאַחַר שַׁבָּת, מֻתָּר בְּכָל דָּבָר.
 
 
-It is customary for other relatives too, to observe partial mourning during the first week until after Shabbos. It is therefore customary not to bathe in warm water, and not to change their clothing as they do every other Shabbos. Not all relatives are alike in this respect. For a first cousin, a son's son or a daughter's son, one should wear all his Shabbos clothing except for his outer garment. For a father-in-law, a mother-in-law, or for a paternal or maternal grandfather; also a woman for her father-in-law, her mother-in-law, and for her paternal or maternal grandfather, they should wear only a white Shabbos shirt, and a woman may also wear her white scarf. It is also customary not to bathe, and not to shampoo the hair. One should also not eat out of the house at a religious feast or at any social gatherings. After Shabbos, all of these activities are permitted.¹ 374:7.
+It is customary for other relatives too, to observe partial mourning during the first week until after Shabbos. It is therefore customary not to bathe in warm water, and not to change their clothing as they do every other Shabbos. Not all relatives are alike in this respect. For a first cousin, a son's son or a daughter's son, one should wear all his Shabbos clothing except for his outer garment. For a father-in-law, a mother-in-law, or for a paternal or maternal grandfather; also a woman for her father-in-law, her mother-in-law, and for her paternal or maternal grandfather, they should wear only a white Shabbos shirt, and a woman may also wear her white scarf. It is also customary not to bathe, and not to shampoo the hair. One should also not eat out of the house at a religious feast or at any social gatherings. After Shabbos, all of these activities are permitted.¹
 
 footnotes:
-¹ All these things depend on the prevailing customs. Shach
+¹ All these things depend on the prevailing customs. Shach 374:7.
 
 
 ###### Kitzur Shulchan Arukh 203:3
@@ -2971,14 +2970,14 @@ In places where the deceased are sent to another city for burial, and they do no
 מִי שֶׁטָּבַע בַּמַיִם אוֹ שֶׁהֲרָגוּהוּ גוֹיִם וְאֵינוֹ נִמְצָא לְקָבְרוֹ, כָּל זְמַן שֶׁלֹּא נִתְיָאֲשׁוּ מִלְּבַקְשוֹ, לֹא חָלָה לֹא אֲנִינוּת וְלֹא אֲבֵלוּת, וּמֻתָּרִין אֲפִלּוּ בַּתַּשְׁמִישׁ. וּמִשָּׁעָה שֶׁנִּתְיָאֲשׁוּ מִלְּבַקְּשׁוֹ עוֹד, מַתְחִילִין לְהִתְאַבֵּל. וְאִם לְאַחַר יְמֵי הָאֵבֶל נִמְצָא וְהוּבָא לִקְבוּרָה, אֵינָן צְרִיכִין לִנְהוֹג אֲבֵלוּת עוֹד, אֶלָא שֶׁאִם הוּא אָבִיו אוֹ אִמּוֹ, צָרִיךְ לִקְרוֹעַ. וּמִי שֶׁטָּבַע בַּמַּיִם וְיֶשׁ לוֹ אִשָּׁה וְהוּא בְעִנְיָן שֶׁאֵין מַתִּירִין אוֹתָהּ לְהִנָּשֵׂא, אֵין נוֹהֲגִין עָלָיו אֲבֵלוּת, וְאֵין אוֹמְרִים אַחֲרָיו קַדִּישׁ. וּמִכָּל מָקוֹם יִשְׁתַּדְּלוּ לַעֲשוֹת נַחַת רוּחַ לַנְּשְׁמָה לְהִתְפַּלֵּל לִפְרָקִים לִפְנֵי הַתֵּבָה, וְלִקְרוֹת הַהַפְטָרָה, וּלְבָרֵךְ בְּזִמּוּן, וְלִתֵּן צְדָקָה, וְלִלְמוֹד אוֹ לִשְׂכּוֹר מִי שֶׁיִלְמַד עֲבוּרוֹ.
 
 
-If a person drowned, or was murdered by non-Jews, and his body was not found for burial, so long as the search has not been abandoned, the laws of *onein* and mourning do not apply, and even marital relations are permitted. From the time the search is finally abandoned, they begin to observe the laws of mourning. If, after they finish the period of mourning, the body is found, and brought to burial they need not observe another mourning period. However, if the deceased is his father or mother, he must tear his garments. If a man drowned and left a wife,¹ Responsa I:103. However, the *Maharam Habib* and *Shach* 375:7 maintain even if he is not married one may not observe the rites of mourning for we fear people will exterpolate from this to other cases and subsequently will permit the wife of such a person to remarry. And this is forbidden. The *Chassam Sofer*, Responsa 344, says one may rely on the *Shvuss Yaakov*. and proof of his death is so unsubstantiated² that she cannot be permitted to remarry, mourning should not be observed for him,³, on this basis, that her husband died.) This law is the opinion of the *Rif* and *Beis Yoseif*. But the majority permit mourning (*Rashba, Ra’avan, Rambam, Tur, Mordecai*, etc.) However, we are strict like the *Rif*. and *Kaddish*⁴ Responsa 91. But the *Knessess Yechezel*, Responsa 53, and *Mishkenos Yaakov* Responsa 69 permit the son to say *Kaddish*. should not be recited for him. Nevertheless, his kin should try to ease his soul by occasionally leading the prayers at services in the synagogue, by reading the *Haftorah*, by leading the *Birkas Hamazon*,⁵, Chapter. 45. by giving charity, and by learning Torah, or by hiring someone else to learn Torah in his memory.
+If a person drowned, or was murdered by non-Jews, and his body was not found for burial, so long as the search has not been abandoned, the laws of *onein* and mourning do not apply, and even marital relations are permitted. From the time the search is finally abandoned, they begin to observe the laws of mourning. If, after they finish the period of mourning, the body is found, and brought to burial they need not observe another mourning period. However, if the deceased is his father or mother, he must tear his garments. If a man drowned and left a wife,¹ and proof of his death is so unsubstantiated² that she cannot be permitted to remarry, mourning should not be observed for him,³ and *Kaddish*⁴ should not be recited for him. Nevertheless, his kin should try to ease his soul by occasionally leading the prayers at services in the synagogue, by reading the *Haftorah*, by leading the *Birkas Hamazon*,⁵ by giving charity, and by learning Torah, or by hiring someone else to learn Torah in his memory.
 
 footnotes:
-¹ Shvuss Yaakov
+¹ Shvuss Yaakov Responsa I:103. However, the Maharam Habib and Shach 375:7 maintain even if he is not married one may not observe the rites of mourning for we fear people will exterpolate from this to other cases and subsequently will permit the wife of such a person to remarry. And this is forbidden. The Chassam Sofer, Responsa 344, says one may rely on the Shvuss Yaakov.
 ² As when he drowned in a sea where he possibly came out and was just not noticed.
-³ So as not to mistakenly allow his wife to remarry. (For someone may testify in Beis Din
-⁴ Chinuch Beis Yehudah
-⁵ See Kitzur Shulchan Aruch
+³ So as not to mistakenly allow his wife to remarry. (For someone may testify in Beis Din, on this basis, that her husband died.) This law is the opinion of the Rif and Beis Yoseif. But the majority permit mourning (Rashba, Ra’avan, Rambam, Tur, Mordecai, etc.) However, we are strict like the Rif.
+⁴ Chinuch Beis Yehudah Responsa 91. But the Knessess Yechezel, Responsa 53, and Mishkenos Yaakov Responsa 69 permit the son to say Kaddish.
+⁵ See Kitzur Shulchan Aruch, Chapter. 45.
 
 
 ###### Kitzur Shulchan Arukh 204:5
@@ -3044,12 +3043,12 @@ Who is called the head of the family? It is the one whose judgement would be acc
 מִי שֶׁשָּׁמַע שֶׁמֵּת לוֹ מֵת, וּכְבָר הִתְפַּלְּלוּ הַצִּבּוּר עַרְבִית וַעֲדַיִן הוּא יוֹם, אִם הוּא עֲדַיִן לֹא הִתְפַּלֵּל עַרְבִית, אֵינוֹ נִגְרָר אַחַר הַצִּבּוּר, וְאוֹתוֹ הַיּוֹם עוֹלֶה לוֹ. אֲבָל אִם הִתְפַּלֵּל עַרְבִית, שׁוּב אֵינוֹ עוֹלֶה לוֹ אוֹתוֹ הַיּוֹם, וּמוֹנֶה שִׁבְעָה וּשְׁלשִׁים מִיּוֹם הַמָּחֳרָת. וְדַוְקָא לְחֻמְרָא אָמְרִינָן הָכִי, וְלָא לְקֻלָּא. שֶׁאִם שָׁמַע בַּיּוֹם הַשְּׁלשִׁים לְאַחַר שֶׁהִתְפַּלֵל עַרְבִית, לָא אָמְרִינָן שֶׁכְּבָר הוּא לַיְלָה וַהֲוֵי לֵהּ שְׁמוּעָה רְחוֹקָה (שֶׁיִתְבָּאֵר דִּינָהּ בְּסִימָן רו) לְהָקֵל עַלָיו, אֶלָּא חָשְׁבִינָן לָהּ לְיוֹם, וַהֲוֵי לֵהּ שְׁמוּעָה קְרוֹבָה, וְיוֹם זֶה עוֹלֶה לוֹ בְּמִמַּה נַּפְשָׁךְ. וּלְעִנְיַן תְּפִלִין בִּשְׁאָר הַיָמִים, אִם שָׁמַע לְאַחַר שֶׁהִתְפַּלֵל עַרְבִית וַעֲדַיִן הוּא יוֹם, יַנִּיחֵם לְמָחָר בְּלֹא בְרָכָה וִיכַסֶּה אוֹתָם. וְאִם הָיָה כֵן בַּיּוֹם הַשְׁלֹשִׁים, מֵנִּיחַ לְמָחָר תְּפִלִין וּמְבָרֵךְ עֲלֵיהֶם בְּמִמַּה נַּפְשָךְ. וְאִשָּׁה שֶׁשָּׁמְעָה שֶׁמֵּת לָהּ מֵת וּכְבָר הִתְפַּלְּלוּ הַצִּבּוּר עַרְבִית, אֶלָּא שֶׁעֲדַיִן הוּא יוֹם, אִם אֵין דַרְכָּהּ לְהִתְפַּלֵל עַרְבִית, נִגְרֶרֶת אַחַר הַצִבּוּר לְחֻמְרָא, וְאוֹתוֹ הַיוֹם אֵינוֹ עוֹלֶה לָּה.
 
 
-If one becomes aware of the death of his relative after the congregation had prayed the *Maariv* service, but it is still day,⁶, Chapter. 70:1. if he has not yet prayed *Maariv*, he is not drawn after the congregation, and he can include that day in his mourning period. If, however, he too had already prayed *Maariv*, that day is not counted, and he must count the seven days of mourning and the thirty days of mourning from the following day. This rule is applied only for stricter observance and not for leniency. Thus if he becomes aware of the death on the thirtieth day after the burial, after he has already prayed *Maariv*, we do not say that it is already night and it is delayed news⁷ to make it lenient for him, but we consider it as day, and thus it is a timely news. Either way this day counts towards the mourning period. With regard to *Tefillin* on the other days, if he heard of the death after he has prayed *Maariv* but it is still daytime, he should put them on the next day without reciting the *berachah* and he should cover them. If this happened on the thirtieth day, he should put on *Tefillin* the following day, and should recite the *berachah* regardless. If a woman heard of the death of a relative, after the congregation prayed the *Maariv* service, but it is still daytime, if she usually does not pray *Maariv*, she is drawn after the congregation for the strict application of the law, and that day is not counted as one of the days of mourning.⁸. But the *Shach* 375:14 disagrees.
+If one becomes aware of the death of his relative after the congregation had prayed the *Maariv* service, but it is still day,⁶ if he has not yet prayed *Maariv*, he is not drawn after the congregation, and he can include that day in his mourning period. If, however, he too had already prayed *Maariv*, that day is not counted, and he must count the seven days of mourning and the thirty days of mourning from the following day. This rule is applied only for stricter observance and not for leniency. Thus if he becomes aware of the death on the thirtieth day after the burial, after he has already prayed *Maariv*, we do not say that it is already night and it is delayed news⁷ to make it lenient for him, but we consider it as day, and thus it is a timely news. Either way this day counts towards the mourning period. With regard to *Tefillin* on the other days, if he heard of the death after he has prayed *Maariv* but it is still daytime, he should put them on the next day without reciting the *berachah* and he should cover them. If this happened on the thirtieth day, he should put on *Tefillin* the following day, and should recite the *berachah* regardless. If a woman heard of the death of a relative, after the congregation prayed the *Maariv* service, but it is still daytime, if she usually does not pray *Maariv*, she is drawn after the congregation for the strict application of the law, and that day is not counted as one of the days of mourning.⁸
 
 footnotes:
-⁶ See Kitzur Shulchan Aruch
+⁶ See Kitzur Shulchan Aruch, Chapter. 70:1.
 ⁷ See Chapter 206.
-⁸ Maharshal
+⁸ Maharshal. But the Shach 375:14 disagrees.
 
 
 ###### Kitzur Shulchan Arukh 204:11
@@ -3264,10 +3263,10 @@ If one found out after Yom Tov that a relative had died before Yom Tov, although
 מִי שֶׁמֵּת לוֹ מֵת וְלֹא נוֹדַע לוֹ, אֵין לְהַגִּיד לוֹ. וְעַל הַמַּגִּיד נֶאֱמַר, וּמוֹצִיא דִבָּה הוּא כְסִיל. וּמֻתָּרִין לְהַזְמִינוֹ לִסְעוּדַת אֵרוּסִין וּלְכָל שִׂמְחָה, כִּי כָּל זְמַן שֶׁהוּא אֵינוֹ יוֹדֵעַ, הֲרֵי הוּא כִּשְׁאָר כָּל אָדָם. וְכֵן בַּעַל שֶיּוֹדֵעַ שֶׁמֵּת אֵיזֶה קָרוֹב לְאִשְׁתּוֹ, מֻתָּר לוֹ לְשַׁמֵּשׁ עִמָּהּ, כֵּיוָן שֶׁהִיא אֵינָהּ יוֹדָעַת.
 
 
-If a person lost a relative and does not know about it, you should not inform him of it. Concerning one who bears such news it is said, "He who utters a report is a fool."¹ 10:18. You are permitted to invite him to a betrothal feast and to any other joyful gathering, for as long as he is uninformed, he is like any other person. Also, if a husband knows that his wife's relative died, he is permitted to have marital relations with her, since she does not know about it.
+If a person lost a relative and does not know about it, you should not inform him of it. Concerning one who bears such news it is said, "He who utters a report is a fool."¹ You are permitted to invite him to a betrothal feast and to any other joyful gathering, for as long as he is uninformed, he is like any other person. Also, if a husband knows that his wife's relative died, he is permitted to have marital relations with her, since she does not know about it.
 
 footnotes:
-¹ Proverbs
+¹ Proverbs 10:18.
 
 
 ###### Kitzur Shulchan Arukh 206:10
@@ -3278,10 +3277,10 @@ footnotes:
 אֲבָל אִם אֶחָד שׁוֹאֵל אוֹתוֹ עַל קְרוֹבוֹ (שֶׁמֵּת) אִם הוּא חַי, אֵין לוֹ לְשַׁקֵּר וְלוֹמַר, חַי הוּא, שֶׁנֶּאֱמַר, מִדְּבַר שֶׁקֶר תִּרְחָק. אֶלָּא יֹאמַר בְּלָשׁוֹן דְּמִשְׁתְּמַע בִּתְרֵי אַנְפִּין, וִישַׁעֵר בְעַצְמוֹ שֶׁמֵּת.
 
 
-However, if you are asked if a relative is alive, you should not lie and say he is alive, for it says, "Keep far from a false matter,"² 23:7. but you should answer him in an ambiguous way, so that he will understand himself that he had died.
+However, if you are asked if a relative is alive, you should not lie and say he is alive, for it says, "Keep far from a false matter,"² but you should answer him in an ambiguous way, so that he will understand himself that he had died.
 
 footnotes:
-² Exodus
+² Exodus 23:7.
 
 
 ###### Kitzur Shulchan Arukh 206:11
@@ -3306,14 +3305,14 @@ It is customary to notify sons when their mother or father pass away so that the
 מִצְוָה גְדוֹלָה לְנַחֵם אֲבֵלִים. וּמָצִינוּ בְהַקָּדוֹשׁ בָּרוּךְ הוּא שֶנִּחֵם אֲבֵלִים, דִּכְתִיב, וַיְהִי אַחֲרֵי מוֹת אַבְרָהָם, וַיְבָרֶךְ אֱלֹהִים אֶת יִצְחָק בְּנוֹ. וְהוּא גְמִילוּת חֶסֶד עִם הַחַיִּים וְעִם הַמֵּתִים (וְעַיֵּן לְעֵיל סִימָן קצג סָעִיף יא). אֵין הַמְנַחֲמִים רַשָּׁאִים לִפְתּוֹחַ פִּיהֶם עַד שֶׁיִפְתַּח הָאָבֵל תְּחִלָּה, כִּדְמָצִינוּ בְאִיּוֹב, שֶׁנֶּאֱמַר, וְאֵין דֹּבֵר אֵלָיו דָּבָר. וּכְתִיב, אַחֲרֵי כֵן פָּתַח אִיּוֹב אֶת פִּיהוּ, וַהֲדָר, וַיַעַן אֱלִיפַז הַתֵּמָנִי. כְּשֶׁרוֹאִים הַמְנַחֲמִים שֶׁהָאָבֵל פּוֹטֵר אוֹתָם, אֵינָן רַשָׁאִים לֵישֵׁב אֶצְלוֹ.
 
 
-It is a great mitzvah to console mourners. We find that the Holy One blessed is He, consoled mourners, as it is written, "And it came to pass after the death of Avraham, that God blessed his son,"¹ 25:11. Yitchak, This is an act of kindness to the living as well as to the deceased.² 14a. The comforters are not allowed to speak before the mourner begins to speak, as it is said concerning Job, "And none spoke a word to him;"³ 2:13. and it is written, "And after this Job opened his mouth;"⁴ 3:11. and later it is written "*Eliphaz Hateimani* answered."⁵ 25b. If the comforters perceive that the mourner wishes them to leave, they are not allowed to remain there.
+It is a great mitzvah to console mourners. We find that the Holy One blessed is He, consoled mourners, as it is written, "And it came to pass after the death of Avraham, that God blessed his son,"¹ Yitchak, This is an act of kindness to the living as well as to the deceased.² The comforters are not allowed to speak before the mourner begins to speak, as it is said concerning Job, "And none spoke a word to him;"³ and it is written, "And after this Job opened his mouth;"⁴ and later it is written "*Eliphaz Hateimani* answered."⁵ If the comforters perceive that the mourner wishes them to leave, they are not allowed to remain there.
 
 footnotes:
-¹ Genesis
-² Maseches Sotah
-³ Job
-⁴ Job
-⁵ See Maseches Mo’ed Kattan
+¹ Genesis 25:11.
+² Maseches Sotah 14a.
+³ Job 2:13.
+⁴ Job 3:11.
+⁵ See Maseches Mo’ed Kattan 25b.
 
 
 ###### Kitzur Shulchan Arukh 207:2
@@ -3338,10 +3337,10 @@ footnotes:
 לֹא יֹאמַר אָדָם, לֹא נִפְרַעְתִּי כְּפִי מַעֲשַׂי הָרָעִים, וְכַיּוֹצֵא בִּדְבָרִים אֵלּוּ, שֶׁלֹּא יִפְתַּח פֶּה לְשָׂטָן (עַיֵן לְעֵיל סוֹף סִימָן לג)
 
 
-A person should not say, "I have not been punished sufficiently for my evil deeds," or similar expressions, so as not to open the mouth of the Satan.⁷ chapter 33:14; note 7.
+A person should not say, "I have not been punished sufficiently for my evil deeds," or similar expressions, so as not to open the mouth of the Satan.⁷
 
 footnotes:
-⁷ See Kitzur Shulchan Aruch
+⁷ See Kitzur Shulchan Aruch chapter 33:14; note 7.
 
 
 ###### Kitzur Shulchan Arukh 207:4
@@ -3352,10 +3351,10 @@ footnotes:
 לֹא יֹאמַר אָדָם לָאָבֵל, מַה לְּךָ לַעֲשׂוֹת, אִי אֶפְשָר לְשַׁנּוֹת מַה שֶׁעָשָׂה הַקָּדוֹשׁ בָּרוּךְ הוּא, כִּי זֶהוּ כְּעֵין גִּדּוּף, דְמַשְׁמָע, הָא אִם הָיָה אֶפְשָׁר לְשַׁנּוֹת, הָיָה מְשַׁנֶּה. אֶלָּא צָרִיךְ הָאָדָם לְקַבֵּל עָלָיו גְּזֵרַת הַשֵּׁם, יִתְבָּרַךְ שְׁמוֹ, בְּאַהֲבָה (עַיֵן לְעֵיל סִימָן נט סָעִיף ב).
 
 
-You should not say to the mourner, "What can you do? It is impossible to change what the Holy One blessed is He has done," for this is like blasphemy, for it implies that were it possible to change it, he would do so. Rather a person must accept upon himself the decree of the Almighty, blessed is He, with love.⁸ chapter 59:2.
+You should not say to the mourner, "What can you do? It is impossible to change what the Holy One blessed is He has done," for this is like blasphemy, for it implies that were it possible to change it, he would do so. Rather a person must accept upon himself the decree of the Almighty, blessed is He, with love.⁸
 
 footnotes:
-⁸ See Kitzur Shulchan Aruch
+⁸ See Kitzur Shulchan Aruch chapter 59:2.
 
 
 ###### Kitzur Shulchan Arukh 207:5
@@ -3366,10 +3365,10 @@ footnotes:
 הָאֲבֵלִים, יֵשׁ לָהֶם לְהִתְאַבֵּל בִּמְקוֹם שֶׁיָצְאָה נִשְׁמָתוֹ שֶל הַמֵּת, כִּי בְּאוֹתוֹ מָקוֹם, נֶפֶשׁ הַמֵּת מִתְאַבֶּלֶת וְשָׁם צְרִיכִין לִתֵּן לָהּ תַּנְחוּמִין. וּמִצְוָה לְהִתְפַּלֵל שָׁם בַּעֲשָׂרָה שַׁחֲרִית וְעַרְבִית (וְעַיֵּן לְעֵיל סִימָן ו', שֶׁאֵין אוֹמְרִים בְּבֵית הָאָבֵל, אֱלֹקֵינוּ וֵאלֹקֵי אֲבוֹתֵינוּ בָּרְכֵנוּ בַּבְרָכָה וְכוּ'), וַאֲפִלּוּ אֵין שָׁם אָבֵל, כִּי יֵשׁ בָּזֶה נַחַת רוּחַ לַנְּשָׁמָה. וְאִם יֶשׁ שָׁם אָבֵל, מִצְטָרֵף לַמִּנְיָן. וְיָבִיאוּ לְשָׁם סֵפֶר תּוֹרָה מִקֹּדֶם, וְיָכִינוּ לוֹ מָקוֹם כָּרָאוּי עַל זְמַן שֶׁיִתְפַּלְלוּ שָׁם. אִם יֵשׁ בִּשְׁנֵי בָתִּים מֵתִים, בְּאֶחָד יֶשׁ שָׁם אָבֵל וּבְאֶחָד אֵין שָׁם אָבֵל, וְאֵין בָּעִיר הַהִיא כְּדֵי לְחַלֵּק שֶׁיִתְפַּלְלוּ כָּאן וְכָאן בָּעֲשָׂרָה, יִתְפַּלְלוּ בְּבַיִת שֶׁאֵין שָׁם אָבֵל. נוֹהֲגִין לוֹמַר בְּבֵית הַנִפְטָר לְאַחַר תְּפִלַּת שַׁחֲרִית וּמִנְחָה, אֶת הַמִּזְמוֹר לַמְנַצֵחַ וְגוֹ' שִׁמְעוּ זֹאת כָּל הָעַמִּים וְגוֹ' (תהילים מ״ט:ב׳). וּמַה טּוֹב לִלְמוֹד שָׁם מִשְׁנָיוֹת לְתִקּוּן הַנְשָׁמָה (מִשְׁנָה אוֹתִיּוֹת נְשָׁמָה).
 
 
-Mourners should observe their mourning in the place where the soul of the deceased departed, for in that place, the soul of the deceased grieves, and that is the place to comfort it. It is a mitzvah to pray there with a *minyan* of ten men in the morning and evening, even if there is no mourner present, for it is a consolation for the soul. If there is a mourner present, he may be counted in the *minyan*. A *Seifer Torah* should be brought there earlier, and a suitable place should be prepared for it, for the entire time they will pray there. If two deaths occurred in two separate houses, in one of which there is a mourner, while in the other there is no mourner, and there are not enough worshipers in the city to have a *minyan* of ten pray in each house, they should pray in the house where there is no mourner. In the house of the deceased it is customary to say, *Psalm*,⁹ 49. "*Lamanetzeach*, etc. *Shimu Zoss Kol Ha'ammim*" etc. after *Shacharis* and *Minchah*. And it is certainly good to study *Mishnayos* there, for the benefit of the soul. (The Hebrew letters of the word *Mishnah*. are the same as the word *neshoma* (soul).)
+Mourners should observe their mourning in the place where the soul of the deceased departed, for in that place, the soul of the deceased grieves, and that is the place to comfort it. It is a mitzvah to pray there with a *minyan* of ten men in the morning and evening, even if there is no mourner present, for it is a consolation for the soul. If there is a mourner present, he may be counted in the *minyan*. A *Seifer Torah* should be brought there earlier, and a suitable place should be prepared for it, for the entire time they will pray there. If two deaths occurred in two separate houses, in one of which there is a mourner, while in the other there is no mourner, and there are not enough worshipers in the city to have a *minyan* of ten pray in each house, they should pray in the house where there is no mourner. In the house of the deceased it is customary to say, *Psalm*,⁹ "*Lamanetzeach*, etc. *Shimu Zoss Kol Ha'ammim*" etc. after *Shacharis* and *Minchah*. And it is certainly good to study *Mishnayos* there, for the benefit of the soul. (The Hebrew letters of the word *Mishnah*. are the same as the word *neshoma* (soul).)
 
 footnotes:
-⁹ Psalms
+⁹ Psalms 49.
 
 
 ###### Kitzur Shulchan Arukh 207:6
@@ -3380,11 +3379,11 @@ footnotes:
 אֵין אוֹמְרִים הַלֵּל בְּבֵית הַנִּפְטָר, אִם יֵשׁ שָׁם אָבֵל תּוֹךְ שִׁבְעָה (מִשּׁוּם דַּהֲוֵי כְּמוֹ לוֹעֵג לָרָשׁ, שֶׁאוֹמְרִים בּוֹ, לֹא הַמֵּתִים יְהַלְלוּ יָהּ). וְאִם יֶשׁ שָׁם חֶדֶר אַחֵר, יֵלֵךְ הָאָבֵל לְחֶדֶר אַחֵר, וְהַצִּבּוּר יֹאמְרוּ הַלֵּל. וְאִם אֵין חֶדֶר אַחֵר, אֲזַי בְּרֹאשׁ חֹדֶשׁ, אֵין צְרִיכִין לוֹמַר אַחַר כָּךְ הַלֵל בְבֵיתָם. אֲבָל בַּחֲנֻכָּה, צְרִיכִין לוֹמַר הַלֵּל בְּבֵיתָם. וְאִם מִתְלְפַּלְּלִים בְבֵית הַנִּפְטָר וְאֵין שָׁם אָבֵל, אוֹ בְבֵית הָאָבֵל שֶׁאֵינוֹ בְבֵית הַנִּפְטָר, אוֹמְרִים גַּם בְּרֹאשׁ חֹדֶשׁ הַלֵּל, אֶלָּא שֶׁהָאָבֵל לֹא יֹאמַר (משּׁוּם שֶׁנֶּאֱמַר בּוֹ, זֶה הַיוֹם עָשָׂה ה' נָגִילָה וְנִשְׂמְחָה בוֹ). אִם יוֹם הַשְׁבִיעִי הוּא בַחֲנֻכָּה, אֲזַי לְאַחַר שֶׁהָלְכוּ הַמְנַחֲמִים שֶׁפָּסְקָה הַאֲבֵלוּת, יֹאמַר גַּם הָאָבֵל הַלֵּל, מִפְּנֵי שֶׁהוּא חִיּוֹב (עַיֵן בְפִתְחֵי תְשׁוּבָה סִימָן שעו סָעִיף קָטָן ב). וְיֵשׁ אוֹמְרִים, דְּבַחֲנֻכָּה אוֹמְרִים הַלֵּל גַּם בְּבֵית הָאָבֵל בַּצִּבּוּר. בְּרֹאשׁ חֹדֶשׁ שֶׁחָל בְּשַׁבָּת, אוֹמְרִים הַלֵּל בַּצִּבּוּר גַּם בְּבֵית הָאָבֵל, דְּאֵין אֲבֵלוּת בְּשַׁבָּת.
 
 
-*Hallel* is not said in the house where the death occured, if the mourner is present during the first seven days of mourning, (because it is considered like mocking the poor, for in *Hallel* we say, "The dead do not praise God.") If there is another room, the mourner should go into that room, and the congregation should say *Hallel*. And if there is no other room, then on *Rosh Chodesh*, those who prayed there need not say *Hallel* at home afterwards. But on Chanukah, they must say *Hallel* in their homes. And if they are praying in the house where the death occured but where there is no mourner present, or in the mourner's house, but the death did not occur there,¹⁰ 131:20 does not agree with this. *Hallel* should be recited even on *Rosh Chodesh*, but the mourner should not recite it, (because in it, it is said, "This day was made by Adonoy; let us exult and rejoice in Him.") If the seventh day of mourning occurs during the days of Chanukah, then after the comforters leave, at which time mourning ceases, the mourner, too, must recite the *Hallel*, because it is obligatory. Other *Poskim* are of the opinion that on Chanukah, *Hallel* should be recited even in the house of a mourner¹¹ in any case. with the *Minyan*. If *Rosh Chodesh* occurs on Shabbos, *Hallel* should be recited with the *Minyan*, even in the house of a mourner, for on Shabbos, public mourning is not observed.
+*Hallel* is not said in the house where the death occured, if the mourner is present during the first seven days of mourning, (because it is considered like mocking the poor, for in *Hallel* we say, "The dead do not praise God.") If there is another room, the mourner should go into that room, and the congregation should say *Hallel*. And if there is no other room, then on *Rosh Chodesh*, those who prayed there need not say *Hallel* at home afterwards. But on Chanukah, they must say *Hallel* in their homes. And if they are praying in the house where the death occured but where there is no mourner present, or in the mourner's house, but the death did not occur there,¹⁰ *Hallel* should be recited even on *Rosh Chodesh*, but the mourner should not recite it, (because in it, it is said, "This day was made by Adonoy; let us exult and rejoice in Him.") If the seventh day of mourning occurs during the days of Chanukah, then after the comforters leave, at which time mourning ceases, the mourner, too, must recite the *Hallel*, because it is obligatory. Other *Poskim* are of the opinion that on Chanukah, *Hallel* should be recited even in the house of a mourner¹¹ with the *Minyan*. If *Rosh Chodesh* occurs on Shabbos, *Hallel* should be recited with the *Minyan*, even in the house of a mourner, for on Shabbos, public mourning is not observed.
 
 footnotes:
-¹⁰ It appears the Mishnah Berurah
-¹¹ The mourner himself, however, certainly is not allowed to say Hallel
+¹⁰ It appears the Mishnah Berurah 131:20 does not agree with this.
+¹¹ The mourner himself, however, certainly is not allowed to say Hallel in any case.
 
 
 ###### Kitzur Shulchan Arukh 207:7
@@ -3420,11 +3419,11 @@ These are the things a mourner is forbidden to do during the first seven days: t
 מְלָאכָה כֵּיצַד. כָּל שְׁלשָׁה יָמִים הָרִאשׁוֹנִים, אָסוּר בִּמְלָאכָה, אֲפִלּוּ הוּא עָנִי הַמִּתְפַּרְנֵס מִן הַצְדָקָה. מִיּוֹם הָרְבִיעִי וְאֵילֵךְ, אִם הוּא עָנִי וְאֵין לוֹ מַה יֹאכַל, עוֹשֶׂה בְּצִנְעָא בְּתוֹךְ בֵּיתוֹ. וְכֵן הָאִשָּׁה עוֹשָׂה מְלַאכְתָּהּ בְּתוֹךְ בֵּיתָהּ בְּצִנְעָא כְּדֵי פַּרְנָסָתָהּ. אֲבָל אָמְרוּ חֲכָמִים, תָּבוֹא מְאֵרָה לִשְׁכֵנָיו שֶׁהִצְרִיכוּהוּ לְכָךְ, כִּי עֲלֵיהֶם מֻטָּל לְהַשְׁגִּיחַ עַל הֶעָנִי, וּמִכָּל שֶׁכֵּן בִּימֵי אֶבְלוֹ.
 
 
-What are the rules concerning work? During the first three days¹ (*Yoreh Deah* 380) *Matzevas Moshe*. a mourner must not perform any work, even if he is a poor man who relies on charity. But after the fourth day if the mourner is a poor man, and has nothing to eat, he may work privately at home. A woman may also work privately in her own home to earn enough for her sustenance. But our Sages say:² 3:5. "May a curse fall on the mourner's neighbors who made it necessary for him to do work," for it is their duty to provide for the poor, especially during the days of his mourning.
+What are the rules concerning work? During the first three days¹ a mourner must not perform any work, even if he is a poor man who relies on charity. But after the fourth day if the mourner is a poor man, and has nothing to eat, he may work privately at home. A woman may also work privately in her own home to earn enough for her sustenance. But our Sages say:² "May a curse fall on the mourner's neighbors who made it necessary for him to do work," for it is their duty to provide for the poor, especially during the days of his mourning.
 
 footnotes:
-¹ With regard to this we do not say that part of the day is like the whole day. Rabbi Akiva Eiger
-² Yerushalmi Maseches Moed Kattan
+¹ With regard to this we do not say that part of the day is like the whole day. Rabbi Akiva Eiger (Yoreh Deah 380) Matzevas Moshe.
+² Yerushalmi Maseches Moed Kattan 3:5.
 
 
 ###### Kitzur Shulchan Arukh 208:3
@@ -3446,10 +3445,10 @@ It is forbidden even to have his work done by others, and even by a non-Jew. If 
 כְּשֵׁם שֶׁאָסוּר בִּמְלָאכָה, כָּךְ אָסוּר לוֹ לִשָּׂא וְלִתֵּן בִּסְחוֹרָה. וְאִם יֶשׁ לוֹ סְחוֹרָה שֶׁאִם לֹא יִמְכְּרֶנָה עַכְשָׁו יִהְיֶה לּוֹ הֶפְסֵד מִן הַקֶּרֶן, יַעֲשֶׂה גַּם כֵּן שְׁאֵלַת חָכָם. וְאִם בָּאוּ שַׁיָרוֹת אוֹ סְפִינוֹת שֶׁמּוֹכְרִים עַתָּה בְּזֹל וְאַחַר כָּךְ לֹא יִמְצָא, וְכֵן אִם הוּא בְיָרִיד וְשָׁמַע שְׁמוּעָה קְרוֹבָה, יָכוֹל לִמְכּוֹר וְלִקְנוֹת עַל יְדֵי אֲחֵרִים.
 
 
-Just as he is forbidden to do work, so is he forbidden to transact business. If he possesses merchandise, which unless he sells now he will sustain a loss of the principle, he should consult a competent Rav. If caravans or ships arrived with merchandise, which is now being sold at a low price, and will be unavailable later, or, if he was at the market when he received *timely* news,³ chapter 208. he may transact business through others.
+Just as he is forbidden to do work, so is he forbidden to transact business. If he possesses merchandise, which unless he sells now he will sustain a loss of the principle, he should consult a competent Rav. If caravans or ships arrived with merchandise, which is now being sold at a low price, and will be unavailable later, or, if he was at the market when he received *timely* news,³ he may transact business through others.
 
 footnotes:
-³ See Kitzur Shulchan Aruch
+³ See Kitzur Shulchan Aruch chapter 208.
 
 
 ###### Kitzur Shulchan Arukh 208:5
@@ -3675,11 +3674,11 @@ A mourner is forbidden to engage in marital relations. Embracing and kissing are
 אָסוּר בְּתַלְמוּד תּוֹרָה, מִשּׁוּם דִּכְתִיב פִּקּוּדֵי ה' יְשָׁרִים מְשַׂמְּחֵי לֵב, וְאָבֵל אָסוּר בְּשִׂמְחָה. וְאָסוּר בַּתּוֹרָה, נְבִיאִים וּכְתוּבִים, מִשְׁנָה, תַּלְמוּד, הֲלָכוֹת וְאַגָּדוֹת. אֲבָל מֻתָּר לִקְרוֹת בְּאִיּוֹב וּבְקִינוֹת, וּבִדְבָרִים הָרָעִים שֶׁבְּסֵפֶר יִרְמְיָה, וּבִגְמָרָא פֶּרֶק אֵלּוּ מְגַלְּחִין, דְּמַיְרִי מִדִינֵי מְנֻדֶּה וְאָבֵל, וּבְמַסֶּכֶת שְׂמָחוֹת. וּבְסִפְרֵי פּוֹסְקִים, מֻתָּר לִלְמוֹד הִלְכוֹת אֲבֵלוּת. וְגַם בִּדְבָרִים שֶׁהוּא מֻתָּר לִלְמוֹד, אָסוּר לְעַיֵן קֻשְיָא אוֹ תֵרוּץ.
 
 
-A mourner is forbidden to study Torah, for it is written, "The precepts of *Adonoy*, are upright, rejoicing the heart."¹ 19:9. and a mourner is forbidden to rejoice. He is forbidden to study the Scriptures, the *Mishnah*, and the *Talmud*, including the laws and *Aggadah*. But he is permitted to read the book of *Job, Lamentations*, and the mournful sections of *Jeremiah*. In the *Talmud*, he may study chapter, *V'eelu Megalchin*,². dealing with the laws of the excommunicated and the mourner, and also *Maseches Semachos*. And in the *Seforim* (books) of *Halachah* (laws), he may study the laws concerning mourning. However, he is forbidden to probe and analyze even the subjects he is permitted to study.
+A mourner is forbidden to study Torah, for it is written, "The precepts of *Adonoy*, are upright, rejoicing the heart."¹ and a mourner is forbidden to rejoice. He is forbidden to study the Scriptures, the *Mishnah*, and the *Talmud*, including the laws and *Aggadah*. But he is permitted to read the book of *Job, Lamentations*, and the mournful sections of *Jeremiah*. In the *Talmud*, he may study chapter, *V'eelu Megalchin*,² dealing with the laws of the excommunicated and the mourner, and also *Maseches Semachos*. And in the *Seforim* (books) of *Halachah* (laws), he may study the laws concerning mourning. However, he is forbidden to probe and analyze even the subjects he is permitted to study.
 
 footnotes:
-¹ Psalms
-² The third chapter of Masechess Moed Kattan
+¹ Psalms 19:9.
+² The third chapter of Masechess Moed Kattan.
 
 
 ###### Kitzur Shulchan Arukh 210:2
@@ -3712,10 +3711,10 @@ Even if the mourner is a *Kohein* and there is no other *Kohein* in the synagogu
 בִּתְפִלָּתוֹ כָּל שִׁבְעָה, לֹא יֹאמַר פִּטוּם הַקְּטֹרֶת, וְגַם לֹא יֹאמַר סֵדֶר מַעֲמָדוֹת. וּבְפֶרֶק אֵיזֶהוּ מְקוֹמָן, לֹא יֹאמַר יְהִי רָצוֹן כְּאִלּוּ הִקְרַבְתִּי וְכוּ' (דְּאָבֵל אֵינוֹ מְשַׁלֵּחַ קָרְבְּנוֹתָיו). וּכְשֶׁעוֹשֶׂה הַבְדָּלָה בְּמוֹצָאֵי שַׁבָּת עַל הַכּוֹס, לֹא יֹאמַר פְּסוּקֵי שִׂמְחָה שֶׁקּוֹדְמִים לָהּ, אֶלָּא יַתְחִיל מִן הַבְּרָכוֹת.
 
 
-When he prays during all seven days of mourning, a mourner should not recite *Pittum Haketoress, Keitsad* [How was the incense compounded] nor should he say *Maamados*, and after the Chapter of *Eizehu Mekoman*,³ is recited daily. he should not say *Yehi Ratzon* etc. [May it be Your will] (because a mourner may not send offerings). When reciting *Havdalah* at the conclusion of Shabbos over a cup [of wine], he should not say the introductary verses of joy, but should begin immediately with the *berachos*.
+When he prays during all seven days of mourning, a mourner should not recite *Pittum Haketoress, Keitsad* [How was the incense compounded] nor should he say *Maamados*, and after the Chapter of *Eizehu Mekoman*,³ he should not say *Yehi Ratzon* etc. [May it be Your will] (because a mourner may not send offerings). When reciting *Havdalah* at the conclusion of Shabbos over a cup [of wine], he should not say the introductary verses of joy, but should begin immediately with the *berachos*.
 
 footnotes:
-³ “Where are the offerings slaughtered.” This chapter of Mishnayos
+³ “Where are the offerings slaughtered.” This chapter of Mishnayos is recited daily.
 
 
 ###### Kitzur Shulchan Arukh 210:5
@@ -3726,12 +3725,12 @@ footnotes:
 אָבֵל תּוֹךְ שִׁבְעָה, אֵין לוֹ לְהִתְפַּלֵּל לִפְנֵי הַתֵּבָה אֶלָּא אִם אֵין שָׁם אַחֵר שֶׁיִתְפַּלֵל. אַךְ אִם הוּא אָבֵל עַל אָבִיו אוֹ אִמּוֹ, נוֹהֲגִין שֶׁמִּתְפַּלְּלִין לִפְנֵי הַתֵּבָה, אַף עַל פִּי שֶׁיֶשׁ שָׁם אַחֵר. וּבְשַׁבָּתוֹת וְיָמִים טוֹבִים, נוֹהֲגִין שֶׁאֵינוֹ מִתְפַּלֵל לִפְנֵי הַתֵּבָה כָּל הַשָּׁנָה אֶלָּא בִּדְלֵיכָּא אַחֵר. וְאִם הָיָה דַרְכּוֹ לְהִתְפַּלֵּל לִפְנֵי הַתֵּבָה גַּם קֹדֶם שֶׁנַּעֲשָּה אָבֵל, יֵשׁ לְהַתִּיר בְּכָל עִנְיָן (מֵּאִיר נְתִיבִים סִימָן פ). וְעַיֵּן לְעֵיל סִימָן קכח סָעִיף ח (שעו שפד)
 
 
-During his seven days of mourning a mourner should not officiate as *Chazzan* unless there is no one else to lead the prayers. But if he is in mourning for his father or mother, the custom is to permit him to be the *Chazzan* even if there is someone else capable of doing so. It is customary that a mourner not be the *Chazzan* on Shabbos and Yom Tov⁴ and *Kail Erech Appaim* are not said, a mourner should not be the *Chazzan*, except on the day before *Yom Kippur*. *Biur Halachah* 132. On *Rosh Chodesh* he may be the *Chazzan* for *Shacharis*, provided someone else continues with the *Hallel*. However, the *Chayei Adam* says that the *Gra* did not allow a mourner to be the *Chazzan* at *Shacharis* on *Rosh Chodesh*. *Mishna Berurah* 581:7. A mourner should not be the *Chazzan* at *Shacharis* on *Chanukah*. *Mishna Berurah* 683:1 A mourner is allowed to be *Chazzan* at *Mincha* and *Ma’ariv* on *Chanukah*. But not on *Chol Hamoed*. *Mishna Berurah* 671:44—*Peri Megadim*. during his entire year⁵ 581:7. [of mourning] unless there is no one else to do so.⁶ as accurately as he, he should read it for everyone. *Mishnah Berurah* 696:12. If he was accustomed to be the *Chazzan* even before he became a mourner, he is permitted to do so in any event. See Chapter 128:8 above.
+During his seven days of mourning a mourner should not officiate as *Chazzan* unless there is no one else to lead the prayers. But if he is in mourning for his father or mother, the custom is to permit him to be the *Chazzan* even if there is someone else capable of doing so. It is customary that a mourner not be the *Chazzan* on Shabbos and Yom Tov⁴ during his entire year⁵ [of mourning] unless there is no one else to do so.⁶ If he was accustomed to be the *Chazzan* even before he became a mourner, he is permitted to do so in any event. See Chapter 128:8 above.
 
 footnotes:
-⁴ On days when Lamanetzaiach
-⁵ If he is mourning the loss of a parent, or thirty days if he is mourning the loss of another relative. Mishnah Berurah
-⁶ If no one else can read the Megillah
+⁴ On days when Lamanetzaiach and Kail Erech Appaim are not said, a mourner should not be the Chazzan, except on the day before Yom Kippur. Biur Halachah 132. On Rosh Chodesh he may be the Chazzan for Shacharis, provided someone else continues with the Hallel. However, the Chayei Adam says that the Gra did not allow a mourner to be the Chazzan at Shacharis on Rosh Chodesh. Mishna Berurah 581:7. A mourner should not be the Chazzan at Shacharis on Chanukah. Mishna Berurah 683:1 A mourner is allowed to be Chazzan at Mincha and Ma’ariv on Chanukah. But not on Chol Hamoed. Mishna Berurah 671:44—Peri Megadim.
+⁵ If he is mourning the loss of a parent, or thirty days if he is mourning the loss of another relative. Mishnah Berurah 581:7.
+⁶ If no one else can read the Megillah as accurately as he, he should read it for everyone. Mishnah Berurah 696:12.
 
 
 ###### Kitzur Shulchan Arukh 210:6
@@ -3753,10 +3752,10 @@ What is the rule concerning the exchange of greetings? During the first three da
 כֵּיוָן שֶׁהוּא אָסוּר בִּשְׁאֵילַת שָׁלוֹם, מִכָּל שֶׁכֵּן שֶׁאָסוּר בִשְׂחוֹק. וְלָכֵן כָּל שִׁבְעָה לֹא יֹאחַז תִּינוֹק בְּיָדוֹ, כְּדֵי שֶׁלֹּא יְבִאֶנּוּ לִידֵי שְׂחוֹק. וְכֵן אָסוּר לוֹ לְהַרְבּוֹת בִּדְבָרִים עִם הַבְּרִיּוֹת. אַךְ אִם עוֹשֶׂה לִכְבוֹד רַבִּים, כְּגוֹן שֶׁרַבִּים בָּאִים לְנַחֲמוֹ, מֻתָּר לוֹ לוֹמַר לָהֶם לְכוּ לְבָתֵּיכֶם לְשָׁלוֹם, דְּלִכְבוֹד רַבִּים שָׁרֵי.
 
 
-Since he is forbidden to greet anybody, he is certainly forbidden to laugh. Therefore, during the seven days of mourning, he must not take a child in his arms, so he should not be induced to laughter. He is also forbidden to engage in lengthy conversation with people.⁷ 384:9 writes, “It is obviously forbidden for a mourner to read secular books and certainly newspapers.” However, if he does so out of respect for a group of people, as when many come together to console him, he is permitted to say (when they are leaving), "Go to your homes in peace," for out of respect for a group of people, it is permitted.
+Since he is forbidden to greet anybody, he is certainly forbidden to laugh. Therefore, during the seven days of mourning, he must not take a child in his arms, so he should not be induced to laughter. He is also forbidden to engage in lengthy conversation with people.⁷ However, if he does so out of respect for a group of people, as when many come together to console him, he is permitted to say (when they are leaving), "Go to your homes in peace," for out of respect for a group of people, it is permitted.
 
 footnotes:
-⁷ Aruch HaShulchan
+⁷ Aruch HaShulchan 384:9 writes, “It is obviously forbidden for a mourner to read secular books and certainly newspapers.”
 
 
 ###### Kitzur Shulchan Arukh 210:8
@@ -3891,10 +3890,10 @@ He is permitted to wash and and iron his garments after the seven days of mourni
 אָסוּר לִלְבּוֹשׁ תּוֹךְ שְׁלֹשִׁים בִּגְדֵי שַׁבָּת אֲפִלּוּ בְשַׁבָּת, וּמִכָּל שֶׁכֵּן לְִלְבּוֹשׁ בְּגָדִים חֲדָשִׁים. וְעַל אָבִיו וְאִמּוֹ, נָהֲגוּ אִסּוּר לִלְבּוֹשׁ בְּגָדִים חֲדָשִׁים כָּל שְׁנֵים עָשָׂר חֹדֶשׁ (עַיֵן לְקַמָּן סִימָן רטז סָעִיף ג). אַךְ אִם צָרִיךְ לָהֶם, יִתֵּן לְאַחֵר לְלָבְשָׁם תְּחִלָּה שְׁנַיִם אוֹ שְׁלשָׁה יָמִים.
 
 
-During the first thirty days he is forbidden to wear Shabbos clothes even on Shabbos,¹, Chapter 21:10:4). and he certainly may not wear new clothing. When mourning the loss of his father or mother, he is by custom forbidden to wear new clothes during the entire twelve months. If, however, he needs them, he should let another person wear them first, for two or three days.
+During the first thirty days he is forbidden to wear Shabbos clothes even on Shabbos,¹ and he certainly may not wear new clothing. When mourning the loss of his father or mother, he is by custom forbidden to wear new clothes during the entire twelve months. If, however, he needs them, he should let another person wear them first, for two or three days.
 
 footnotes:
-¹ The prevailing custom today is to permit Shabbos clothing even during the first week. (Gesher HaChaim
+¹ The prevailing custom today is to permit Shabbos clothing even during the first week. (Gesher HaChaim, Chapter 21:10:4).
 
 
 ###### Kitzur Shulchan Arukh 211:11
@@ -3974,10 +3973,10 @@ A mourner is forbidden to eat at the feasts of either a circumcision, redemption
 אֵינוֹ רַשַׁאי לְהַזְמִין אֲחֵרִים אוֹ לְהִזָּמֵן עִם אֲחֵרִים. לֹא יִשְׁלַח מָנוֹת לַאֲחֵרִים, וַאֲחֵרִים לֹא יִשְׁלְחוּ לוֹ, כָּל שְׁלֹשִׁים. וְהוּא הַדִּין כָּל שְׁנֵים עָשָׂר חֹדֶשׁ עַל אָבִיו וְאִמּוֹ. וּבְשַׁבָּת, תַּלְיָא בְמִנְהָג דִּלְעֵיל סִימָן רי סָעִיף ח.
 
 
-He is not permitted to invite others or to accept invitations from others. He may not send gifts to others, and others should not send gifts to him during the entire thirty days of mourning, or during the twelve months of mourning for his father or mother. Concerning Shabbos, it depends on the custom,¹ 385:3. This formula applies to *Purim* as well. *Magen Avraham* 656. *Taz* disagrees regarding Purim and forbids sending him *Mishloach Monos*. see Chapter 210:8.
+He is not permitted to invite others or to accept invitations from others. He may not send gifts to others, and others should not send gifts to him during the entire thirty days of mourning, or during the twelve months of mourning for his father or mother. Concerning Shabbos, it depends on the custom,¹ see Chapter 210:8.
 
 footnotes:
-¹ Where it is customary to offer greetings to a mourner on Shabbos, you may send him gifts on Shabbos as well, and if not, not. Rama
+¹ Where it is customary to offer greetings to a mourner on Shabbos, you may send him gifts on Shabbos as well, and if not, not. Rama 385:3. This formula applies to Purim as well. Magen Avraham 656. Taz disagrees regarding Purim and forbids sending him Mishloach Monos.
 
 
 ###### Kitzur Shulchan Arukh 212:3
@@ -4002,10 +4001,10 @@ footnotes:
 אָסוּר לִכָּנֵס לְבֵית נִשּׂוּאִין כָּל שְׁלֹשִׁים עַל שְׁאָר קְרוֹבִים, וּשְׁנֵים עָשָׂר חֹדֶשׁ עַל אָבִיו וְאִמּוֹ, אֲפִלּוּ לִשְׁמוֹעַ אֶת הַבְּרָכוֹת שֶׁמְּבָרְכִין שָׁם. אֲבָל בַּחֻפָּה שֶׁעוֹשִׂין בַּחֲצַר בֵּית הַכְּנֶסֶת וּמְבָרְכִין שָׁם בִּרְכַּת אֵרוּסִין וְנִשּׂוּאִין, מֻתָּר לַעֲמוֹד וְלִשְׁמוֹעַ אֶת הַבְּרָכוֹת לְאַחַר שְׁלֹשִׁים אֲפִלּוּ עַל אָבִיו וְאִמּוֹ. וְגַם הוּא בְעַצְמוֹ יָכוֹל לְבָרֵךְ אֶת הַבְּרָכוֹת. וְגַם יָכוֹל לִהְיוֹת שׁוֹשְׁבִין לְהַכְנִיס אֶת הֶחָתָן תַּחַת הַחֻפָּה. וְיָכוֹל לִלְבּוֹשׁ בִּגְדֵי שַׁבָּת. וּבִלְבַד שֶׁיְהֵא לְאַחַר שְׁלֹשִׁים. אֲבָל לֹא יִכָּנֵס לֶאֱכוֹל עַל הַסְּעוּדָה. וְיֵשׁ מְקִלִּין גַּם לֶאֱכוֹל עַל הַסְעוּדָה.
 
 
-He is forbidden to enter a house where a wedding feast is being held, during the entire thirty days of mourning for a relative, or the twelve months of mourning for his father or mother, even to hear the *berachos* that are said there. However, during a wedding ceremony that is held in the court of the synagogue, where they are reciting, the *berachos* of betrothal and marriage, he is permitted to stand there and listen to the *berachos* after thirty days of mourning even for his father or mother. He is even permitted to recite the *berachos*, and may even act as best man to escort the bridegroom under the *chupah*. He may wear his Shabbos clothing, provided it is after the thirty days of mourning. However, he is not allowed to enter [the house or hall] to partake of the feast.³ 391:4. Some *Poskim* are lenient, and even permit him to partake of the feast.
+He is forbidden to enter a house where a wedding feast is being held, during the entire thirty days of mourning for a relative, or the twelve months of mourning for his father or mother, even to hear the *berachos* that are said there. However, during a wedding ceremony that is held in the court of the synagogue, where they are reciting, the *berachos* of betrothal and marriage, he is permitted to stand there and listen to the *berachos* after thirty days of mourning even for his father or mother. He is even permitted to recite the *berachos*, and may even act as best man to escort the bridegroom under the *chupah*. He may wear his Shabbos clothing, provided it is after the thirty days of mourning. However, he is not allowed to enter [the house or hall] to partake of the feast.³ Some *Poskim* are lenient, and even permit him to partake of the feast.
 
 footnotes:
-³ Taz
+³ Taz 391:4.
 
 
 ###### Kitzur Shulchan Arukh 212:5
@@ -4041,12 +4040,12 @@ During the thirty days of mourning it is forbidden for a man to marry. Likewise,
 מֵתָה אִשְׁתּוֹ, לֹא יִשָּׂא אַחֶרֶת, עַד לְאַחַר שָׁלֹשׁ רְגָלִים, כְּדֵי שֶׁעַל יְדֵי שִׂמְחַת הַרְגָלִים, תִּשְׁתַּכַּח מִמֶּנוּ אַהֲבַת הָרִאשׁוֹנָה בְּשָׁעָה שֶׁיִהְיֶה עִם הַשְּׁנִיָה, שֶׁלֹּא יִשְׁתֶּה בְכוֹס זֶה וְיִתֵּן דַּעְתּוֹ עַל הָרִאשׁוֹנָה. וְרֹאשׁ הַשָּׁנָה וְיוֹם הַכִּפּוּרִים, אֵינָם חֲשּׁוּבִים כִּרְגָלִים לְעִנְיָן זֶה. וְגַם שְׁמִינִי עֲצֶרֶת אֵינוֹ נֶחְשָׁב לְרֶגֶל בִּפְנֵי עַצְמוֹ לְעִנְיָן זֶה (עַיֵן חֲתַם סוֹפֵר סִימָן שג). וְאִם עֲדַיִן לֹא קִיֵּם מִצְוַת פִּרְיָה וְרִבְיָה (עַיֵן לְעֵיל סִימָן קמה סָעִיף ב) אוֹ שֶׁיֵשׁ לוֹ בָּנִים קְטַנִּים, אוֹ שֶׁאֵין לוֹ מִי שֶׁיְשַׁמְּשֶׁנּוּ, אֵינוֹ צָרִיךְ לְהַמְתִּין שָׁלֹשׁ רְגָלִים. וּמִכָּל מָקוֹם נִרְאֶה דְּיֵשׁ לְהַמְתִּין עַד לְאַחַר שְׁלֹשִׁים. וְאִשָּׁה שֶׁמֵּת בַּעְלָהּ, צְרִיכָה לְהַמְתִּין תִּשְׁעִים יוֹם (כְּדִלְעֵיל סִימָן קמב סָעִיף יג).
 
 
-If one's wife dies, he should not remarry until the three Festivals have passed (*Pesach*, *Shavuos*, *Sukkos*). Rejoicing on the Festivals will help him forget his love for his first wife when he marries the second, so that he will not drink from this cup and have his mind on the first cup. *Rosh Hashanah* and *Yom Kippur* are not considered Festivals in this respect. *Shemini Atzeress*, too, is¹ (see *Chassam Sofer* resp. 350), but the *Dagul Marevava* says it is counted as a separate Festival in this regard. not considered a separate Festival in this respect. If he has not yet fulfilled the mitzvah of propagation,² 145:2. or if he has young children, or if he has no one to look after him, he need not wait for the passage of three Festivals. Nevertheless, it seems [proper] that he should wait until after thirty days have passed. A woman whose husband died, must wait ninety days before remarrying.³ 145:13.
+If one's wife dies, he should not remarry until the three Festivals have passed (*Pesach*, *Shavuos*, *Sukkos*). Rejoicing on the Festivals will help him forget his love for his first wife when he marries the second, so that he will not drink from this cup and have his mind on the first cup. *Rosh Hashanah* and *Yom Kippur* are not considered Festivals in this respect. *Shemini Atzeress*, too, is¹ not considered a separate Festival in this respect. If he has not yet fulfilled the mitzvah of propagation,² or if he has young children, or if he has no one to look after him, he need not wait for the passage of three Festivals. Nevertheless, it seems [proper] that he should wait until after thirty days have passed. A woman whose husband died, must wait ninety days before remarrying.³
 
 footnotes:
-¹ Rabbi Akiva Eiger
-² See Kitzur Shulchan Aruch
-³ See Kitzur Shulchan Aruch
+¹ Rabbi Akiva Eiger (see Chassam Sofer resp. 350), but the Dagul Marevava says it is counted as a separate Festival in this regard.
+² See Kitzur Shulchan Aruch 145:2.
+³ See Kitzur Shulchan Aruch 145:13.
 
 
 ###### Kitzur Shulchan Arukh 213:3
@@ -4057,10 +4056,10 @@ footnotes:
 מִי שֶׁהֵכִין צָרְכֵי חֻפָתוֹ, וּמֵת אֶחָד מִן הַקְּרוֹבִים שֶׁל הֶחָתָן אוֹ שֶׁל הַכַּלָּה, וַאֲפִלּוּ אֲבִי הֶחָתָן וְאֵם הַכַּלָּה, בַּזְמַן הַזֶּה שֶׁיְכוֹלִים גַּם אֲחֵרִים לְהָכִין צָרְכֵי נִשּׂוּאִין, דּוֹחִין אֶת הַנִּשּׂוּאִין עַד לְאַחַר יְמֵי הָאֵבֶל.
 
 
-When everything had been prepared for the wedding, and one of the relatives of the bridegroom died, or one of the bride's relatives died, even if it was the groom's father or the bride's mother, in our times, since others are able to prepare what is needed for the wedding, the wedding must be postponed until after the days of mourning.⁴ 342:1.
+When everything had been prepared for the wedding, and one of the relatives of the bridegroom died, or one of the bride's relatives died, even if it was the groom's father or the bride's mother, in our times, since others are able to prepare what is needed for the wedding, the wedding must be postponed until after the days of mourning.⁴
 
 footnotes:
-⁴ Nekudos Hakeseff
+⁴ Nekudos Hakeseff 342:1.
 
 
 ###### Kitzur Shulchan Arukh 213:4
@@ -4132,13 +4131,13 @@ If a mourner has to circumcise his son, he may go to the synagogue for this purp
 אֵין מִתְקַשִּׁין עַל הַמֵּת יוֹתֵר מִדָּי, שֶׁנֶּאֱמַר, אַל תִּבְכּוּ לְמֵת וְאַל תָּנוּדוּ לוֹ. וְאָמְרוּ חֲכָמֵינוּ, זִכְרוֹנָם לִבְרָכָה, וְכִי אֶפְשָׁר לוֹמַר כֵּן. אֶלָּא עַל תִּבְכּוּ לְמֵת יוֹתֵר מִדָּי, וְאַל תָּנוּדוּ לוֹ יוֹתֵר מִכְּשִׁעוּר. הָא כֵּיצַד. שְׁלֹשָׁה יָמִים לְבֶכִי, שִׁבְעָה לְהֶסְפֵּד, וּשְׁלשִׁים לְגִהוּץ וּלְתִסְפֹּרֶת (וְכִמְבֹאָר לְעֵיל). מִכָּאן וְאֵילָךְ, אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא, אִי אַתֶּם רַשָּׁאִים לְרַחֵם עָלָיו יוֹתֵר מִמֶּנִּי. וְאָמְרוּ חֲכָמֵינוּ, זכְרוֹנָם לִבְרָכָה, כָּל הַמִּתְקַשֶּׁה עַל הַמֵּת יוֹתֵר מִדָּי, עַל מֵת אַחֵר הוּא בוֹכֶה. בַּמֶּה דְבָרִים אֲמּוּרִים, בִּשְׁאָר הָעָם. אֲבָל תַּלְמִיד חָכָם, הַכֹּל לְפִי חָכְמָתוֹ. וּמִכָּל מָקוֹם, אֵין בּוֹכִין עָלָיו יוֹתֵר מִשְּׁלשִׁים יוֹם, דְּלָא עָדִיף מִמּשֶׁה רַבֵּנוּ, עָלָיו הַשָּׁלוֹם, דִּכְתִיב בּוֹ, וַיִבְכּוּ בְנֵי יִשְֹרָאֵל אֶת משֶׁה וְגוֹ'. שְׁלֹשִׁים יוֹם.
 
 
-It is forbidden to grieve excessively over the dead, as it is said, "Do not weep for the dead, and do not bemoan him."¹ 22:10. Our Sages of blessed memory, said,² 27b. "Is it possible to say so? But it means, "Do not weep for the dead excessively, and do not bemoan him inordinately." How should one mourn? Three days are appropriate for weeping, seven days for mourning, and thirty days for abstaining from wearing ironed clothes, and from having the hair cut. Thereafter the Holy One, blessed is He, says, "You are not permitted to show him more compassion than I do." Our Sages, of blessed memory, said,³ "One who grieves excessively over the dead, will have cause to weep over another death." This applies only when the deceased was an ordinary person, but if he was a Torah scholar, he is mourned in proportion to his wisdom. Nevertheless, you should not weep over him more than thirty days, for he is not greater than Moshe *Rabbeinu*, peace unto him, of whom it is written, "And the Children of Yisrael wept for Moshe thirty days."⁴ 34:8.
+It is forbidden to grieve excessively over the dead, as it is said, "Do not weep for the dead, and do not bemoan him."¹ Our Sages of blessed memory, said,² "Is it possible to say so? But it means, "Do not weep for the dead excessively, and do not bemoan him inordinately." How should one mourn? Three days are appropriate for weeping, seven days for mourning, and thirty days for abstaining from wearing ironed clothes, and from having the hair cut. Thereafter the Holy One, blessed is He, says, "You are not permitted to show him more compassion than I do." Our Sages, of blessed memory, said,³ "One who grieves excessively over the dead, will have cause to weep over another death." This applies only when the deceased was an ordinary person, but if he was a Torah scholar, he is mourned in proportion to his wisdom. Nevertheless, you should not weep over him more than thirty days, for he is not greater than Moshe *Rabbeinu*, peace unto him, of whom it is written, "And the Children of Yisrael wept for Moshe thirty days."⁴
 
 footnotes:
-¹ Jeremiah
-² Masechess Moed Kattan
+¹ Jeremiah 22:10.
+² Masechess Moed Kattan 27b.
 ³ Ibid.
-⁴ Deuteronomy
+⁴ Deuteronomy 34:8.
 
 
 ###### Kitzur Shulchan Arukh 215:2
@@ -4149,10 +4148,10 @@ footnotes:
 אָמְרוּ רַבּוֹתֵינוּ, זִכְרוֹנָם לִבְרָכָה, אֶחָד מִבְּנֵי הַמִּשְׁפָּחָה שֶׁמֵּת, יִדְאֲגוּ כָּל הַמִּשְׁפָּחָה. מָֹשָל לְמָה הַדָּבָר דּוֹמֶה, לְכִפָּה שֶל אֲבָנִים, כֵּיוָן שֶׁנִּזְדַּעזְעָה אַחַת מֵהֶן, נִזְדַּעְזְעוּ כֻלָן. כְּלוֹמַר, שֶׁמִּדַת הַדִּין מָתוּחָה כְנֶגְדָּם עַד שֶׁתִּתְרַפֶּה מְעַט מְעָט. כִּי כָל שִׁבְעָה, הַחֶרֶב שְׁלוּפָה, וְעַד שְׁלֹשִׁים, הִיא רוֹפֶפֶת, וְאֵינָהּ חוֹזֶרֶת לְתַעְרָהּ עַד אַחַר שְׁנֵים עָשָׂר חֹדֶשׁ. לְפִיכָךְ שְׁלשָׁה יָמִים הָרִאשׁוֹנִים, יִרְאֶה הָאָבֵל אֶת עַצְמוֹ, כְּאִלּוּ חֶרֶב מֻנַּחַת לוֹ בֵּין כְתֵפָיו. מִשְּׁלֹשָׁה וְעַד שִׁבְעָה, כְּאִלּוּ זְקוּפָה כְנֶגְדּוֹ בְּקֶרֶן זָוִית. מִשִּׁבְעָה וְעַד שְׁלֹשִׁים, כְּאִלּוּ עוֹבֶרֶת לְפָנָיו בַּשּׁוּק. וְאַחַר כָּךְ כָּל אוֹתָהּ הַשָּׁנָה, עֲדַיִן מִדַּת הַדִּין מְתוּחָה כְּנֶגֶד אוֹתָה הַמִּשְׁפָּחָה. וְאִם נוֹלַד בֵּן זָכָר בְּאוֹתָה מִשְׁפָּחָה, נִתְרַפְּאָה כָּל הַמִּשְׁפָּחָה. וְדַוְּקָא זָכָר. דְזָכָר בָּא לָעוֹלָם, שָׁלוֹם בָּא לָעוֹלָם. וְכֵן אֶחָד מֵהַחֲבוּרָה שֶׁמֵּת, מִדַּת הַדִּין מְתוּחָה כְּנֶגֶד כָּל הַחֲבוּרָה וְיִדְאֲגו כֻלָּם.
 
 
-Our Rabbis of blessed memory, said,⁵ 3:7, and *Maseches Shabbos* 105b. "When a family member dies, the entire family has cause for concern." To what can this be compared? To an arch made of stone, when one stone shakes all of them are insecure. In other words, severe judgement hovers over them, until it is gradually diminished. For during the first seven days of mourning the sword is drawn, and up to thirty days it is gradually withdrawn, and is not returned to its sheath until after twelve months. Therefore, during the first three days the mourner should perceive himself as if the sword is resting between his shoulders; from the third day to the seventh day, as if it were standing in a corner, facing him; from the seventh day to the thirtieth as if it were passing before him in the street. And thereafter during the entire year, the severe judgement still hangs over that family. If a son is born in that family, the entire family is healed [saved]. This is true only if a male child was born; for when a male comes to this world, peace comes to the world. Likewise when a member of a group dies, judgement hangs over the entire group, and they all have cause to be concerned.
+Our Rabbis of blessed memory, said,⁵ "When a family member dies, the entire family has cause for concern." To what can this be compared? To an arch made of stone, when one stone shakes all of them are insecure. In other words, severe judgement hovers over them, until it is gradually diminished. For during the first seven days of mourning the sword is drawn, and up to thirty days it is gradually withdrawn, and is not returned to its sheath until after twelve months. Therefore, during the first three days the mourner should perceive himself as if the sword is resting between his shoulders; from the third day to the seventh day, as if it were standing in a corner, facing him; from the seventh day to the thirtieth as if it were passing before him in the street. And thereafter during the entire year, the severe judgement still hangs over that family. If a son is born in that family, the entire family is healed [saved]. This is true only if a male child was born; for when a male comes to this world, peace comes to the world. Likewise when a member of a group dies, judgement hangs over the entire group, and they all have cause to be concerned.
 
 footnotes:
-⁵ See Yerushalmi Moed Kattan
+⁵ See Yerushalmi Moed Kattan 3:7, and Maseches Shabbos 105b.
 
 
 ###### Kitzur Shulchan Arukh 215:3
@@ -4163,10 +4162,10 @@ footnotes:
 כָּל מִי שֶׁאֵינוֹ מִתְאַבֵּל כְּמוֹ שֶׁצִוּוּ חֲכָמִים, הֲרֵי זֶה אַכְזָר. אֶלָּא יֵעוֹר מִשְׁנָתוֹ, וְיִפְחַד וְיִדְאַג וִיפַשְׁפֵּשׁ בְּמַעֲשָׂיו, וְיַחֲזֹר בִּתְשׁוּבָה, אוּלַי יִנָצֵל מֵחַרְבּוֹ שֶׁל מַלְאַךְ הַמָּוֶת. הֲרֵי הוּא אוֹמֵר, הִכִּיתָה אֹתָם וְלֹא חָלוּ, מִכְּלָל שֶׁצָּרִיךְ לְהָקִיץ וְלָחוּל וְלַחֲזוֹר בִּתשׁוּבָה.
 
 
-He who does not mourn, in the manner the Sages have ordained, is considered a heartless person. But he should arouse himself from his sleep, examine his deeds with fear and anxiety, and repent and then, perhaps he may be spared from the sword of the angel of death. For it is said, "You have smitten them, but they were not greived,"⁶ 5:3. which indicates that a person must awaken, examine [his deeds] and repent.
+He who does not mourn, in the manner the Sages have ordained, is considered a heartless person. But he should arouse himself from his sleep, examine his deeds with fear and anxiety, and repent and then, perhaps he may be spared from the sword of the angel of death. For it is said, "You have smitten them, but they were not greived,"⁶ which indicates that a person must awaken, examine [his deeds] and repent.
 
 footnotes:
-⁶ Jeremiah
+⁶ Jeremiah 5:3.
 
 
 
@@ -4227,10 +4226,10 @@ A mourner who neglected to observe mourning during the first seven days, whether
 קָטֹן שֶׁמֵּת לוֹ מֵת, אֲפִלּוּ גָדַל תּוֹךְ שִׁבְעָה, כֵּיוָן שֶׁבִּשְעַת מִיתָה הָיָה פָטוּר, בָטֵל מִמֶּנּוּ כָּל דִּין אֲבֵלוּת, אַךְ בַּאֲבֵלוּת דִּשְׁנֵים עָשָׂר חֹדֶשׁ עַל אָבִיו וְאִמּוֹ שֶׁהִיא מִשּׁוּם כְּבוֹדָם, יֶשׁ לוֹ לִנְהוֹג.
 
 
-If a child under thirteen years loses a relative, even if he becomes thirteen years of age during the first seven days of mourning, since he was exempt at the time of death, the laws of mourning are cancelled for him.¹ disagree and prevailing custom is that he should observe the remaining days. See *Gesher HaChaim* 19:3:3. A Rav should be consulted. However he should observe the twelve month period of mourning for his father or mother, which is for their honor.
+If a child under thirteen years loses a relative, even if he becomes thirteen years of age during the first seven days of mourning, since he was exempt at the time of death, the laws of mourning are cancelled for him.¹ However he should observe the twelve month period of mourning for his father or mother, which is for their honor.
 
 footnotes:
-¹ Some Poskim
+¹ Some Poskim disagree and prevailing custom is that he should observe the remaining days. See Gesher HaChaim 19:3:3. A Rav should be consulted.
 
 
 ###### Kitzur Shulchan Arukh 217:3
@@ -4255,10 +4254,10 @@ If a sick person was notified about the death of a relative for whom he must mou
 מִתְאַבְּלִין עַל פִּי עֵד אֶחָד, וְעֵד מִפִּי עֵד, וּבְנָכְרִי מֵסִיחַ לְפִי תֻמוֹ.
 
 
-A person must observe the laws of mourning on the testimony of one witness, or the testimony of a witness who heard about is from another witness, or by the disinterested statement of a non-Jew.¹.
+A person must observe the laws of mourning on the testimony of one witness, or the testimony of a witness who heard about is from another witness, or by the disinterested statement of a non-Jew.¹
 
 footnotes:
-¹ Any testimony that is sufficient to permit one’s wife to remarry is certainly sufficient for the laws of mourning. Ramban
+¹ Any testimony that is sufficient to permit one’s wife to remarry is certainly sufficient for the laws of mourning. Ramban.
 
 
 ###### Kitzur Shulchan Arukh 218:2
@@ -4269,12 +4268,12 @@ footnotes:
 מִי שֶׁקִּבֵּל אִגֶּרֶת שֶׁמֵּת קְרוֹבוֹ וְאֵין מְבֹאָר בָּהּ אִם הוּא עֲדַיִן תּוֹךְ שְׁלֹשִׁים אוֹ לְאַחַר שְׁלֹשִׁים, אִם הַכּוֹתֵב אֵינוֹ בַעל תּוֹרָה, מוֹקְמֵינָן לָאָדָם בְחֶזְקַת חַי, וְאָמְרִינָן שֶׁלֹּא מֵת עַד סָמוּךְ לִכְתִיבַת הָאִגֶּרֶת, וְחַיָב לְהִתְאַבֵּל. אֲבָל אִם הַכּוֹתֵב הוּא בַעַל תּוֹרָה, אָמְרִינָן מִסְּתָמָא הוּא לְאַחַר שְׁלֹשִׁים. דְּאִם אִיתָא שֶׁהָיָה אֶפְשָׁר שֶׁתַּגִּיעַ הָאִגֶּרֶת לְיָדוֹ תּוֹךְ שְׁלֹשִׁים, לֹא הָיָה כוֹתֵב בִּסְתָם. אַךְ אִם הוּא אָבִיו אוֹ אִמּוֹ, כֵּיוָן שֶהַמִּנְהָג הוּא לְהוֹדִיעַ מִיָד (לְעֵיל סוֹף סִימָן רו), חַיָּב לְהִתְאַבֵּל.
 
 
-How should one who receives a letter notifying him of the death of his relative conduct himself when it is not clear whether it is still within thirty days of the death, or after thirty days. If the writer is not learned in Torah, we assume that the relative was alive, and did not die until right before the letter was written, and thus he must observe mourning for him. However, if the writer is learned in Torah, we assume it is after the thirty days, for if it were possible that the letter would arrive during the first thirty days, he would not have written it without specifiying the date.². If however, he was informed of the death of his father or his mother, since it is customary to notify [the son] immediately,³. he must observe the laws of mourning.⁴ vol. 1 Responsa 98.
+How should one who receives a letter notifying him of the death of his relative conduct himself when it is not clear whether it is still within thirty days of the death, or after thirty days. If the writer is not learned in Torah, we assume that the relative was alive, and did not die until right before the letter was written, and thus he must observe mourning for him. However, if the writer is learned in Torah, we assume it is after the thirty days, for if it were possible that the letter would arrive during the first thirty days, he would not have written it without specifiying the date.² If however, he was informed of the death of his father or his mother, since it is customary to notify [the son] immediately,³ he must observe the laws of mourning.⁴
 
 footnotes:
-² Bach, Shach
-³ So that he can say Kaddish
-⁴ Sh’vuss Yaakov
+² Bach, Shach.
+³ So that he can say Kaddish.
+⁴ Sh’vuss Yaakov vol. 1 Responsa 98.
 
 
 
@@ -4288,12 +4287,12 @@ footnotes:
 שַׁבָּת שֶׁבְּתוֹךְ הַשִׁבְעָה, נוֹהֵג בָּה דְּבָרִים שֶׁבְּצִנְעָא, דְּהַיְנוּ שֶׁאָסוּר בְּתַשְׁמִישׁ הַמִּטָּה וּבִרְחִיצָה. אֲבָל דְּבָרִים שֶׁבְּפַרְהֶסְיָא, אֵינוֹ נוֹהֵג. וְלָכֵן קֹדֶם מִזְמוֹר שִׁיר לְיוֹם הַשַׁבָּת, נוֹעֵל אֶת הַמִּנְעָלִים, וְיוֹשֵׁב עַל כִּסֵּא, וּמַחֲלִיף אֶת הַבֶּגֶד הַקָּרוּעַ, כְּדִלְעֵיל סִימָן קצה, סָעִיף ו. וְתַלְמוּד תּוֹרָה, הֲוֵי דָּבָר שֶׁבְּצִנְעָא. אֲבָל לַחֲזוֹר אֶת הַפָּרָשָׁה שְׁנַיִם מִקְרָא וְאֶחָד תַּרְגוּם, מֻתָּר, דְּכֵיוָן שֶׁחַיָּב אָדָם לְהַשְׁלִים פָּרָשִׁיּוֹתָיו, הֲוֵי לֵהּ כְקוֹרֵא אֶת שְׁמַע וְכַדּוֹמֶה מִסֵּדֶר הַיוֹם.
 
 
-On Shabbos during the seven days of mourning, the mourner must observe the laws that concern his private life. This means he is forbidden to have marital relations, and to bathe.¹ 548:16. But he should not observe any mourning in public. Therefore, before saying "*Mizmor Shir Leyom Ha'Shabbos*" he should put on his shoes, sit on a chair, and change his torn garment, as stated above, Chapter 195:6. Torah study is considered a private matters,² and *Ran, Masechess Moed Kattan* 22. The *Maharil* used to learn the laws of mourning (on Shabbos when he was in mourning), and Rabbi Yosef S. Natanzohn in his *Yosef Da’as*, resp. 376 permits the learning of the sad things in Scripture, and everything one may learn on *Tisha B’av*. but, to review the weekly portion of the Torah, the Scripture twice, and the Targum once,³ forbids this even on Shabbos. is permissible. Since it is the duty of every Jew to complete the weekly portion of the Torah, it is likened to the reading of the *Shema*, and other such portions of the daily prayers.
+On Shabbos during the seven days of mourning, the mourner must observe the laws that concern his private life. This means he is forbidden to have marital relations, and to bathe.¹ But he should not observe any mourning in public. Therefore, before saying "*Mizmor Shir Leyom Ha'Shabbos*" he should put on his shoes, sit on a chair, and change his torn garment, as stated above, Chapter 195:6. Torah study is considered a private matters,² but, to review the weekly portion of the Torah, the Scripture twice, and the Targum once,³ is permissible. Since it is the duty of every Jew to complete the weekly portion of the Torah, it is likened to the reading of the *Shema*, and other such portions of the daily prayers.
 
 footnotes:
-¹ In warm water. Mishnah Berurah
-² And is forbidden. Ritva
-³ He may do this even on Friday afternoon. Kerem Shlomo. Maharil
+¹ In warm water. Mishnah Berurah 548:16.
+² And is forbidden. Ritva and Ran, Masechess Moed Kattan 22. The Maharil used to learn the laws of mourning (on Shabbos when he was in mourning), and Rabbi Yosef S. Natanzohn in his Yosef Da’as, resp. 376 permits the learning of the sad things in Scripture, and everything one may learn on Tisha B’av.
+³ He may do this even on Friday afternoon. Kerem Shlomo. Maharil forbids this even on Shabbos.
 
 
 ###### Kitzur Shulchan Arukh 219:2
@@ -4304,12 +4303,12 @@ footnotes:
 אִם קָרְאוּ אֶת הָאָבֵל לַעֲלוֹת לַתּוֹרָה, צָרִיךְ לַעֲלוֹת. כִּי אִם הָיָה נִמְנָע, הֲוֵי דָּבָר שֶׁבְּפַרְהֶסְיָא. וְרַבֵּינוּ תָּם הָיוּ קוֹרִין אוֹתוֹ בְּכָל שַׁבָּת לִשְׁלִישִׁי, וְאֵרַע לוֹ אֵבֶל וְלֹא קְרָאוֹ הַחַזָן, וְעָלָה הוּא מֵעַצְמוֹ וְאָמַר, כֵּיוָן שֶׁהֻרְגַּל לִקְרוֹת שְׁלִישִׁי בְּכָל שַׁבָּת, הָרוֹאֶה שֶׁאֵינוֹ עוֹלֶה הַיּוֹם, יֵדַע שֶׁהוּא מֵחֲמַת אֲבֵלוּת, וַהֲוֵי פַרְהֶסְיָא. וְכֵן אִם הַכֹּהֵן הוּא אָבֵל וְאֵין כֹּהֵן אַחֵר בְּבֵית הַכְּנֶסֶת, צְרִיכִין לִקְרוֹתוֹ. אֲבָל יוֹתֵר טוֹב שֶׁיֵצֵא מִבֵּית הַכְּנֶסֶת קֹדֶם הוֹצָאַת סֵפֶר הַתּוֹרָה. וְכֵן אִם יֵשׁ לְאָבֵל בֵּן לָמוּל וְהַמִּנְהָג שֶׁהוּא חִיוּב לַעֲלוֹת לַתּוֹרָה, יִקְרָאוּהוּ. דְּאִם לֹא יִקְרָאוּהוּ, הֲוֵי פַרְהֶסְיָא, וְיוֹתֵר טוֹב שֶׁלֹּא יְהֵא בְּבֵית הַכְנֶסֶת בִּשְׁעַת קְרִיאַת הַתּוֹרָה. (אִשָּׁה שֶׁהִגִּיעַ זְמַנָּה לָלֶכֶת לְבֵית הַכְּנֶסֶת בְּשַׁבָּת שֶׁבִּימֵי אֶבְלָהּ, עַיֵן לְעֵיל סִימָן ריא סָעִיף יא)
 
 
-If the mourner was called to the reading of the Torah, he must go up, for if he were to refuse, it would constitute a public display of mourning. *Rabbeinu Tam* used to be called to the Torah to the reading of the third portion every Shabbos; and when he happened to be in mourning and the *Chazzan* failed to call him, he went up himself. He said that since he had been accustomed to read the third portion every Shabbos, those who would see that he did not go up this day would understand that it was due to his mourning, and this would be a public display of mourning. Also, if a *Kohein* is a mourner, and there is no other *Kohein* in the synagogue, they must call him up to the reading of the Torah. However, it is preferable that he leave the synagogue⁴ to leave in order for a *Yisroel* to be called up. See *Chassam Sofer* resp. *Yoreh* Deah 352. *Tashbatz* 2:276 states he should not go out, because doing so constitutes public display of mourning. And so the *Rabbeinu Tam* did not go out either. before the *Seifer Torah* is taken out of the *Aron HaKodesh*. Also, if the mourner has a son to be circumcised and it is the custom that he must go up to the Torah reading, they should call him up. For if they do not call him, it constitutes a public display of mourning.⁵ 1:289, *Aish Dos* resp. 7. The *Maharshal* responsa 71 says not to call him. But it is preferable that he not be in the synagogue during the reading of the Torah.⁶ 132:4. (As for a woman whose time has come to go to the synagogue occurs on the Shabbos during her mourning, see chapter 211:11, above.)
+If the mourner was called to the reading of the Torah, he must go up, for if he were to refuse, it would constitute a public display of mourning. *Rabbeinu Tam* used to be called to the Torah to the reading of the third portion every Shabbos; and when he happened to be in mourning and the *Chazzan* failed to call him, he went up himself. He said that since he had been accustomed to read the third portion every Shabbos, those who would see that he did not go up this day would understand that it was due to his mourning, and this would be a public display of mourning. Also, if a *Kohein* is a mourner, and there is no other *Kohein* in the synagogue, they must call him up to the reading of the Torah. However, it is preferable that he leave the synagogue⁴ before the *Seifer Torah* is taken out of the *Aron HaKodesh*. Also, if the mourner has a son to be circumcised and it is the custom that he must go up to the Torah reading, they should call him up. For if they do not call him, it constitutes a public display of mourning.⁵ But it is preferable that he not be in the synagogue during the reading of the Torah.⁶ (As for a woman whose time has come to go to the synagogue occurs on the Shabbos during her mourning, see chapter 211:11, above.)
 
 footnotes:
-⁴ This is true only if it is the accepted practice for the Kohein
-⁵ Halachos Ketanos
-⁶ Eliyohu Rabba
+⁴ This is true only if it is the accepted practice for the Kohein to leave in order for a Yisroel to be called up. See Chassam Sofer resp. Yoreh Deah 352. Tashbatz 2:276 states he should not go out, because doing so constitutes public display of mourning. And so the Rabbeinu Tam did not go out either.
+⁵ Halachos Ketanos 1:289, Aish Dos resp. 7. The Maharshal responsa 71 says not to call him.
+⁶ Eliyohu Rabba 132:4.
 
 
 ###### Kitzur Shulchan Arukh 219:3
@@ -4342,13 +4341,13 @@ Shabbos is included in the seven days of mourning. Even if he received *timely* 
 הַקּוֹבֵר אֶת מֵתוֹ אוֹ שָׁמַע שְׁמוּעָה קְרוֹבָה (עַיֵן לְעֵיל סִימָן רו) בָּרֶגֶל, בֵּין בְּיוֹם טוֹב בֵּין בְּחֹל הַמּוֹעֵד, לֹא חָלָה עָלָיו אֲבֵלוּת עַד לְאַחַר הָרֶגֶל. (וְדִין אֲנִנוּת, עַיֵן לְעֵיל סִימָן קצו). וְהַנֵי מִלֵּי, בִּדְבָרִים שֶׁל פַּרְהֶסְיָא. אֲבָל דְּבָרִים שֶׁבְּצִנְעָא, נוֹהֵג גַּם בָּרֶגֶל. לֹא יַחֲלִיף בְּגָדָיו, דְּזֶה הֲוֵי פַרְהֶסְיָא. (וְאַף עַל גַּב דִּשְׁאָר אָבֵל מְשַׁנֶה בְגָדָיו גַּם בַּרֶגֶל, מִכָּל מָקוֹם זֶה שֶׁלֹּא הִתְחִיל עֲדַיִן אֲבֵלוּת, אֵין לוֹ לְשַׁנּוֹת בָּרֶגֶל). וּמִי שֶׁמַּנִיחַ תְּפִלִּין בְּחֹל הַמּוֹעֵד, יַנִּיחַ גַּם בַּיּוֹם הָרִאשׁוֹן שֶׁלְּאַחַר הַקְּבוּרָה.
 
 
-If he buried his dead, or received *timely* news of his relatives death, on a *Yom Tov*, whether on Yom Tov itself, or on *Chol Hamoed*, he is not subject to the laws of mourning,⁷ until after the Yom Tov. This rule applies to the observance of mourning in public. But the laws concerning his private life must be observed even on a *Yom Tov*. He should not change his garments,⁸ is doubtful. *Sha’ar Hatziyon* 548:9. ⁹ 548:15. for this would constitute a public display of mourning. (Although every other mourner must change his clothing during a Yom Tov, nevertheless, this person who has not yet begun to mourn, should not change his garments during the Festival). One who puts on *Tefillin* during *Chol Hamoed*, should also put them on on the first day after the burial.¹⁰ is doubtful about this. *Mishnah Berurah* 38:16.
+If he buried his dead, or received *timely* news of his relatives death, on a *Yom Tov*, whether on Yom Tov itself, or on *Chol Hamoed*, he is not subject to the laws of mourning,⁷ until after the Yom Tov. This rule applies to the observance of mourning in public. But the laws concerning his private life must be observed even on a *Yom Tov*. He should not change his garments,⁸ ⁹ for this would constitute a public display of mourning. (Although every other mourner must change his clothing during a Yom Tov, nevertheless, this person who has not yet begun to mourn, should not change his garments during the Festival). One who puts on *Tefillin* during *Chol Hamoed*, should also put them on on the first day after the burial.¹⁰
 
 footnotes:
 ⁷ However he should light a candle, as is done on the seven days of mourning. It should not be lit where he eats and not where the person died. On Yom Tov it must be lit by a non-Jew, because the candle is not for his personal needs for Yom Tov.
-⁸ He should not remove his Yom Tov garments. With regard to new clothing, the Peri Megadim
-⁹ He should also not change his place in the synagogue. Mishnah Berurah
-¹⁰ The Peri Megadim
+⁸ He should not remove his Yom Tov garments. With regard to new clothing, the Peri Megadim is doubtful. Sha’ar Hatziyon 548:9.
+⁹ He should also not change his place in the synagogue. Mishnah Berurah 548:15.
+¹⁰ The Peri Megadim is doubtful about this. Mishnah Berurah 38:16.
 
 
 ###### Kitzur Shulchan Arukh 219:6
@@ -4392,11 +4391,11 @@ However, if a bridegroom marries before a Yom Tov, and the Yom Tov occurs in the
 אַף עַל פִּי שֶׁאֵין אֲבֵלוּת בָרֶגֶל, מִתְעַסְּקִין בּוֹ לְנַחֲמוֹ (וְאֵין בָזֶה מִשּׁוּם אֲבֵלוּת, כֵּיוָן דְּהָאָבֵל לָאו מִדִּי קָעֲבֵד). וּלְאַחַר הָרֶגֶל כְּשֶׁיִכְלוּ שִׁבְעָה מִיּוֹם הַקְּבוּרָה, אַף עַל פִּי שֶׁעֲדַיִן לֹא כָלוּ שִׁבְעַת יְמֵי הָאֲבֵלוּת, מְלַאכְתּוֹ נַעֲשֵׂית עַל יְדֵי אֲחֵרִים בְּבָתֵּיהֶם, וַעֲבָדָיו עוֹשִׂין לוֹ בְצִנְעָא בְּתוֹךְ בֵּיתוֹ. וְאֵין צְרִיכִין לְנַחֲמוֹ אַחַר הָרֶגֶל מִנְיַן הַיָמִים שֶׁנִּחֲמוּהוּ בָרֶגֶל, אֲבָל מַרְאִין לוֹ פָּנִים (דִּין אָבֵל בְּפוּרִים, עַיֵן לְעֵיל סִימָן קמא סָעִיף כ, וְסִימָן קמב סָעִיף ז).
 
 
-Although no mourning is observed on a Yom Tov, it is still proper to console the mourner (this does not constitute mourning, since the mourner himself does nothing). After the Yom Tov, at the end of seven days from the burial, although, as yet, the seven days of mourning have not expired, he may employ¹¹ others to do his work¹² permits it even if he could find others to do it. *Mishnah Berurah* 548:22. in their homes, and his servants may work for him privately in his home. It is not necessary to console him after the Yom Tov, for as many days as they comforted him during the Yom Tov, but they should visit him during those days.
+Although no mourning is observed on a Yom Tov, it is still proper to console the mourner (this does not constitute mourning, since the mourner himself does nothing). After the Yom Tov, at the end of seven days from the burial, although, as yet, the seven days of mourning have not expired, he may employ¹¹ others to do his work¹² in their homes, and his servants may work for him privately in his home. It is not necessary to console him after the Yom Tov, for as many days as they comforted him during the Yom Tov, but they should visit him during those days.
 
 footnotes:
 ¹¹ Even though they did not recieve the work before his becoming a mourner.
-¹² If he cannot find workers to do it, and he will suffer a loss, perhaps he may do it himself as the Levush
+¹² If he cannot find workers to do it, and he will suffer a loss, perhaps he may do it himself as the Levush permits it even if he could find others to do it. Mishnah Berurah 548:22.
 
 
 
@@ -4410,10 +4409,10 @@ footnotes:
 הָרֶגֶל, מְבַטֵּל גְזֵרַת שִׁבְעָה וּגְזֵרַת שְׁלֹשִׁים. כֵּיצַד. הַקּוֹבֵר אֶת מֵתוֹ קֹדֶם הָרֶגֶל וְנָהַג אֲבֵלוּת, כֵּיוָן שֶׁבָּא הָרֶגֶל, מַפְסִיק אֶת הָאֲבֵלוּת. וַאֲפִלּוּ נִקְבַּר בְּעֶרֶב יוֹם טוֹב לְעֵת עֶרֶב בְּעִנְיָן שֶׁחָלָה עָלָיו אֲבֵלּוּת, אֲפִלּוּ שֶׁחָלַץ מִנְעָלָיו רַק שָׁעָה מֻעֶטֶת קֹדֶם יוֹם טוֹב, מַפְסִיק אֶת הָאֲבֵלוּת וְנֶחְשָׁב לוֹ כְּאִלּוּ כְּבָר נָהַג אֲבֵלוּת כָּל שִׁבְעָה, וְיוֹם טוֹב הָרִאשׁוֹן הוּא שְׁמִינִי, וּמַשְׁלִים עַד שְׁלֹשִׁים (וְעַיֵּן לְקַמָּן סָעִיף ח). וַאֲפִלּו אִם הָיָה עֶרֶב יוֹם טוֹב בְּיוֹם שַׁבָּת וְשָׁמַע שְׁמוּעָה קְרוֹבָה סָמוּךְ לָעֶרֶב, אַף עַל פִּי שֶׁבַּשַׁבָּת אֵין נוֹהֵג אֶלָּא דְּבָרִים שֶׁבְּצִנְעָא, כֵּיוָן שֶׁנָּהַג אֲפִלּוּ רַק בָּזֶה, גַּם כֵּן הָרֶגֶל מְבַטֵל אֶת הַשִׁבְעָה.
 
 
-A Festival cancels the seven-day and the thirty day periods of mourning. Thus, if one buries his dead before a Festival, and observed some time in mourning, as soon as the Festival begins, his mourning is suspended. Even if the burial took place on the eve of Yom Tov, toward the close of the day, so that the laws of mourning pertained to him, even if he merely removed his shoes for just a short time before Yom Tov, the Festival suspends the mourning, and we consider it as though he had observed the entire seven days of mourning. The first day of the Yom Tov is counted as the eighth day,¹ 548:22. and he then completes the thirty day mourning period. Even if the eve of Yom Tov is Shabbos, and he received *timely* news towards the evening, although on Shabbos the only laws of mourning observed are those concerning his private life, since at least these laws were observed, the Festival cancels the seven days of mourning.
+A Festival cancels the seven-day and the thirty day periods of mourning. Thus, if one buries his dead before a Festival, and observed some time in mourning, as soon as the Festival begins, his mourning is suspended. Even if the burial took place on the eve of Yom Tov, toward the close of the day, so that the laws of mourning pertained to him, even if he merely removed his shoes for just a short time before Yom Tov, the Festival suspends the mourning, and we consider it as though he had observed the entire seven days of mourning. The first day of the Yom Tov is counted as the eighth day,¹ and he then completes the thirty day mourning period. Even if the eve of Yom Tov is Shabbos, and he received *timely* news towards the evening, although on Shabbos the only laws of mourning observed are those concerning his private life, since at least these laws were observed, the Festival cancels the seven days of mourning.
 
 footnotes:
-¹ Although it is a Festival, since it is during the thirty days of mourning he may not wear freshly pressed garments. Ramban, Mishnah Berurah
+¹ Although it is a Festival, since it is during the thirty days of mourning he may not wear freshly pressed garments. Ramban, Mishnah Berurah 548:22.
 
 
 ###### Kitzur Shulchan Arukh 220:2
@@ -4438,12 +4437,12 @@ footnotes:
 אִם חָל אֶחָד מִימֵי הָאֲבֵלוּת חוּץ מִיּוֹם הַשְּׁבִיעִי בְּעֶרֶב הָרֶגֶל, יֵשׁ מַתִּירִין לְכַבֵּס כְּסוּתוֹ, וְלֹא יִלְבָּשֶׁנָּה עַד הַלַּיְלָה, כֵּיוָן דְּהָרֶגֶל יְבַטֵּל גְּזֵרַת שִׁבְעָה. וְטוֹב לִזָּהֵר מִלְּכַבֵּס עַד לְאַחַר חֲצוֹת, כְּדֵי שֶׁיִהְיֶה נִכָּר שֶׁמִּפְנֵי הָרֶגֶל הוּא מְכַבֵּס. וְלִרְחוֹץ, אָסוּר עַד הַלָּיְלָה. וְיֵשׁ מַתִּירִין לִרְחוֹץ אַחַר תְּפִלַּת מִנְחָה סָמוּךְ לַחֲשֵׁכָה. וְהֵיכָא דְנָהוּג, נָהוּג. וּבְגִלּוּחַ, לְכֻלֵּי עָלְמָא, אָסוּר.
 
 
-If one of the days of mourning, except the seventh day, occurs on the eve of a Festival, since the Festival will cancel the seven-day mourning period, some *Poskim* permit him to wash his clothes, provided he does not wear them until nightfall. It is best to take care not to wash them until the afternoon,³ in the following paragraph says not to wash until near the evening. This is also the ruling of the *Mishnah Berurah* 548:37. so that it is evident that he is washing them on account of the Festival. He is forbidden to bathe until nightfall, but some *Poskim* permit bathing⁴ 548:39. after the *Minchah* service,⁵. Even then, he is permitted only near twilight. *Yeshuos Yaakov, Mishnah Berurah* 548:40. close to nightfall. In places where this custom prevails one may follow it. With regard to having his hair cut, all *Poskim* agree that it is forbidden.
+If one of the days of mourning, except the seventh day, occurs on the eve of a Festival, since the Festival will cancel the seven-day mourning period, some *Poskim* permit him to wash his clothes, provided he does not wear them until nightfall. It is best to take care not to wash them until the afternoon,³ so that it is evident that he is washing them on account of the Festival. He is forbidden to bathe until nightfall, but some *Poskim* permit bathing⁴ after the *Minchah* service,⁵ close to nightfall. In places where this custom prevails one may follow it. With regard to having his hair cut, all *Poskim* agree that it is forbidden.
 
 footnotes:
-³ The Kitzur Shulchan Aruch
-⁴ Only bathing, but all other laws of mourning are observed until nightfall. Mishna Berurah
-⁵ Only after he already prayed the Minchah service. Mogein Avraham
+³ The Kitzur Shulchan Aruch in the following paragraph says not to wash until near the evening. This is also the ruling of the Mishnah Berurah 548:37.
+⁴ Only bathing, but all other laws of mourning are observed until nightfall. Mishna Berurah 548:39.
+⁵ Only after he already prayed the Minchah service. Mogein Avraham. Even then, he is permitted only near twilight. Yeshuos Yaakov, Mishnah Berurah 548:40.
 
 
 ###### Kitzur Shulchan Arukh 220:4
@@ -4454,10 +4453,10 @@ footnotes:
 קָבַר אֶת מֵתוֹ שִׁבְעָה יָמִים לִפְנֵי הָרֶגֶל, כֵּיוָן שֶׁנָּהַג שִׁבְעָה קֹדֶם הָרֶגֶל, הָרֶגֶל מְבַטֵל גְּזֵרַת שְׁלֹשִׁים. וַאֲפִלּוּ הָיָה יוֹם הַשְּׁבִיעִי בְּעֶרֶב יוֹם טוֹב, כֵּיוָן דְּאָמְרִינָן מִקְצָת הַיּוֹם כְּכֻלוֹ, הֲרֵי לְאַחַר יְצִיאָה מִבֵּית הַכְּנֶסֶת, נִשְׁלְמוּ הַשִּׁבְעָה, וּשְׁאָר הַיוֹם הוּא בְּתוֹרַת שְׁלֹשִׁים, וּבָא הָרֶגֶל וּמַפְסִיק, וּמֻתָּר לְכַבֵּס וְלִרְחוֹץ וּלְגַלֵּחַ בְּעֶרֶב הָרֶגֶל סָמוּךְ לַחֲשֵׁכָה, כֵּיוָן שֶׁהוּא עוֹשֶׂה לִכְבוֹד הָרֶגֶל, וְהָרֶגֶל מְבַטֵּל גְּזֵרַת שְׁלֹשִׁים. וּבְעֶרֶב פֶּסַח, כֵּיוָן דִּלְאַחַר חֲצוֹת שֶׁהוּא זְמַן שְׁחִיטַת הַפֶּסַח, נֶחְשָׁב קְצָת כְּמוֹ יוֹם טוֹב, מֻתָּר בִּרְחִיצָה תֵּכֶף לְאַחַר חֲצוֹת, וּבְגִלּוּחַ קֹדֶם חֲצוֹת (כֵּיוָן דִּלְאַחַר חֲצוֹת אָסוּר לְאַחֵר שֶׁיְגַלֵּחַ אוֹתוֹ).
 
 
-If he buried his dead seven days before the Festival, since he observed seven days of mourning before the Festival, the Festival cancels the thirty day mourning period. This is true even when the seventh day occurs on the day before Yom Tov; since we maintain that part of the day is like an entire day; as soon as the people leave the synagogue (in the morning), the seven day mourning period has been completed, and the remainder of the day is counted as part of the thirty-day mourning period, which is cancelled by the Festival. The mourner may wash his clothing, bathe, and have his hair cut on the eve of the Festival towards nightfall.⁶ 548. In case of emergency one can rely on the *Shulchan Aruch* and do these things in the afternoon. *Mishnah Berurah* 548:31. since he is doing it in honor of the Festival, and the Festival cancels the thirty-day mourning period. If the seventh day occurs on the eve of *Pesach*, since the afternoon which is the time the Pascal lamb was offered, is regarded somewhat as a Yom Tov, he is permitted to bathe immediately after midday and to have his hair cut before noon (since after midday, another person is forbidden to cut his hair for him).
+If he buried his dead seven days before the Festival, since he observed seven days of mourning before the Festival, the Festival cancels the thirty day mourning period. This is true even when the seventh day occurs on the day before Yom Tov; since we maintain that part of the day is like an entire day; as soon as the people leave the synagogue (in the morning), the seven day mourning period has been completed, and the remainder of the day is counted as part of the thirty-day mourning period, which is cancelled by the Festival. The mourner may wash his clothing, bathe, and have his hair cut on the eve of the Festival towards nightfall.⁶ since he is doing it in honor of the Festival, and the Festival cancels the thirty-day mourning period. If the seventh day occurs on the eve of *Pesach*, since the afternoon which is the time the Pascal lamb was offered, is regarded somewhat as a Yom Tov, he is permitted to bathe immediately after midday and to have his hair cut before noon (since after midday, another person is forbidden to cut his hair for him).
 
 footnotes:
-⁶ Ramah
+⁶ Ramah 548. In case of emergency one can rely on the Shulchan Aruch and do these things in the afternoon. Mishnah Berurah 548:31.
 
 
 ###### Kitzur Shulchan Arukh 220:5
@@ -4468,10 +4467,10 @@ footnotes:
 חָל שְׁבִיעִי שֶׁלּוֹ בְּעֶרֶב שַׁבָּת, וְיוֹם הַשַׁבָּת יִהְיֶה עֶרֶב יוֹם טוֹב, מֻתָּר לְכַבֵּס וְלִרְחוֹץ וּלְגַלֵּחַ בְּעֶרֶב שַׁבָּת.
 
 
-If the seventh day of mourning occurs on Friday, and Shabbos will be the eve of Yom Tov, he is permitted to wash his clothing, bathe, and have his hair cut on the eve of Shabbos.⁷ prayer. See *Biur Halacha* 548:8.
+If the seventh day of mourning occurs on Friday, and Shabbos will be the eve of Yom Tov, he is permitted to wash his clothing, bathe, and have his hair cut on the eve of Shabbos.⁷
 
 footnotes:
-⁷ In this case he may do it even before he says the Minchah
+⁷ In this case he may do it even before he says the Minchah prayer. See Biur Halacha 548:8.
 
 
 ###### Kitzur Shulchan Arukh 220:6
@@ -4493,10 +4492,10 @@ If a mourner neglected to have his hair cut on the eve of Shabbos, or on the eve
 הָא דְרֶגֶל מְבַטֵּל גְּזֵרַת שְׁלֹשִׁים, דַּוְקָא עַל שְׁאָר מֵתִים. אֲבָל עַל אָבִיו וְאִמּוֹ שֶׁאָסוּר לְגַלֵּחַ עַד שֶׁיִגְעֲרוּ בוֹ חֲבֵרָיו, אֵין הָרֶגֶל מְבַטֵּל זֹאת.
 
 
-A Festival cancels the thirty-day mourning period, only if the mourning is for other relatives; but if he is mourning for his father or mother, since he is forbidden to have his hair cut until his friends reprove him,⁸ 548:34. the Festival does not cancel this regulation.
+A Festival cancels the thirty-day mourning period, only if the mourning is for other relatives; but if he is mourning for his father or mother, since he is forbidden to have his hair cut until his friends reprove him,⁸ the Festival does not cancel this regulation.
 
 footnotes:
-⁸ If they reprove him, he is permitted on the thirtieth day of mourning. Mishnah Berurah
+⁸ If they reprove him, he is permitted on the thirtieth day of mourning. Mishnah Berurah 548:34.
 
 
 ###### Kitzur Shulchan Arukh 220:8
@@ -4507,10 +4506,10 @@ footnotes:
 נָהַג שָׁעָה אַחַת (לָאו דַּוְקָא שָׁעָה אֶלָּא אֲפִלּוּ פָחוֹת) לִפְנֵי פֶסַח, אוֹתָהּ שָׁעָה חֲשׁוּבָה כְּמוֹ שִׁבְעָה, וּשְׁמוֹנָה יְמֵי פֶסַח (בְּחוּץ לָאָרֶץ) הֲרֵי לוֹ חֲמִשָּׁה עָשָׂר יוֹם, וּמַשְׁלִים עוֹד חֲמִשָּׁה עָשָׂר לְמִנְיַן שְׁלֹשִׁים. נָהַג שָׁעָה אַחַת לִפְנֵי שָׁבוּעוֹת, אוֹתָה שָׁעָה הִיא כְּמוֹ שִׁבְעָה, וְיוֹם הָרִאשׁוֹן שֶׁל שָׁבוּעוֹת נֶחְשָׁב גַּם כֵּן שִׁבְעָה יָמִים (כֵּיוָן שֶׁקָּרְבְּנוֹתָיו יֵש לָהֶם תַּשְׁלוּמִין כָּל שִׁבְעָה). וְיוֹם שֵׁנִי שֶׁל שָׁבוּעוֹת הוּא לוֹ יוֹם חֲמִשָּׁה עָשָׂר, וּמַשְׁלִים אַחַר כָּךְ גַּם כֵּן עוֹד חֲמִשָּׁה עָשָׂר יוֹם. נָהַג שָׁעָה אַחַת לִפְנֵי חַג הַסֻכּוֹת, הֲרֵי שִׁבְעָה. וְשִׁבְעָה יְמֵי סֻכּוֹת, הֲרֵי אַרְבָּעָה עָשָׂר יוֹם. וּשְׁמִינִי עֲצֶרֶת נֶחְשָׁב גַּם כֵּן לְשִׁבְעָה (שֶׁהוּא רֶגֶל בִּפְנֵי עַצְמוֹ, וְיֵשׁ לְקָרְבְּנוֹתָיו תַּשְׁלוּמִין) הֲרֵי עֶשְׂרִים וְאֶחָד יוֹם. וְיוֹם שִׂמְחַת תּוֹרָה, יוֹם הָעֶשְׂרִים וּשְׁנַיִם, וּמַשְׁלִים עוֹד שְׁמוֹנָה יָמִים.
 
 
-If one had observed mourning for one hour, (not exactly, but even less than an hour) before *Pesach*, that hour is considered like seven days, which together with the eight days of *Pesach*, make a total of fifteen days, to which he must add another fifteen days to complete the thirty-day mourning period. If he observed mourning for one hour before *Shavuos*, that hour is regarded as seven days, and the first day of *Shavuos* is also regarded as seven days (since its sacred offerings can be brought on any of the following seven days,) and the second day of *Shavuos* is counted as his fifteenth day, after which he must add another fifteen days. If he observed mourning for one hour before the Festival of *Sukkos*, it is counted as seven days, which together with the seven days of *Sukkos* make a total of fourteen days. The Festival of *Shemini Atzeress* is also counted as seven days (for it is a Festival in its own right, and amends⁹, too, counts as seven days. *Mishnah Berurah* 548:46. can be made for its sacrifices), making it a total of twenty-one days. The day of *Simchas Torah* counts as the twenty-second day, and he must add another eight days.
+If one had observed mourning for one hour, (not exactly, but even less than an hour) before *Pesach*, that hour is considered like seven days, which together with the eight days of *Pesach*, make a total of fifteen days, to which he must add another fifteen days to complete the thirty-day mourning period. If he observed mourning for one hour before *Shavuos*, that hour is regarded as seven days, and the first day of *Shavuos* is also regarded as seven days (since its sacred offerings can be brought on any of the following seven days,) and the second day of *Shavuos* is counted as his fifteenth day, after which he must add another fifteen days. If he observed mourning for one hour before the Festival of *Sukkos*, it is counted as seven days, which together with the seven days of *Sukkos* make a total of fourteen days. The Festival of *Shemini Atzeress* is also counted as seven days (for it is a Festival in its own right, and amends⁹ can be made for its sacrifices), making it a total of twenty-one days. The day of *Simchas Torah* counts as the twenty-second day, and he must add another eight days.
 
 footnotes:
-⁹ Amends actually cannot be made for its sacrifices, but since all the Festivals are compared to one another, Shemini Atzeress
+⁹ Amends actually cannot be made for its sacrifices, but since all the Festivals are compared to one another, Shemini Atzeress, too, counts as seven days. Mishnah Berurah 548:46.
 
 
 ###### Kitzur Shulchan Arukh 220:9
@@ -4521,10 +4520,10 @@ footnotes:
 רֹאשׁ הַשָׁנָה וְיוֹם הַכִּפּוּרִים, נֶחְשָׁבִים גַּם כֵּן כִּרְגָלִים לְעִנְיַן בִּטּוּל שִׁבְעָה וּשְׁלשִׁים. נָהַג שָׁעָה אַחַת לִפְנֵי רֹאשׁ הַשָּׁנָה, בִּטֵּל רֹאשׁ הַשָּׁנָה גְּזֵרַת שִׁבְעָה, וְיוֹם הַכִּפּוּרִים מְבַטֵּל גְּזֵרַת שְׁלֹשִׁים. נָהַג שָׁעָה אַחַת לִפְנֵי יוֹם הַכִּפּוּרִים, בִּטֵּל יוֹם הַכִּפּוּרִים שִׁבְעָה, וְחַג הַסֻּכּוֹת מְבַטֵּל שְׁלֹשִׁים.
 
 
-*Rosh Hashanah* and *Yom Kippur* are also considered Festivals with regard to canceling the seven and thirty-day mourning periods. Thus, if one observed mourning for one hour before *Rosh Hashanah, Rosh Hashanah* cancels the seven day period, and *Yom Kippur* cancels the thirty-day period. If he observed mourning for one hour before *Yom Kippur, Yom Kippur* cancels the seven day period,¹⁰, he is permitted to wash in warm water that very day, because immersion in a *mikvah* on the day before Yom Kippur is a mitzvah. He is permitted to do so even though he usually does not do so on the day before a Festival. Since he must immerse in the *mikveh* the day before *Yom Kippur*, he is also permitted to bathe to remove any interposition. See *Mishnah Berurah* 606:23–27. The *Mogein Avraham* maintains in this case he should not bathe more than an hour or two before nightfall. If it is the last day of the seven days of mourning, he may bathe earlier (in the afternoon) *Mishnah Berurah* 548:24. and *Sukkos* cancels the thirty-day period.
+*Rosh Hashanah* and *Yom Kippur* are also considered Festivals with regard to canceling the seven and thirty-day mourning periods. Thus, if one observed mourning for one hour before *Rosh Hashanah, Rosh Hashanah* cancels the seven day period, and *Yom Kippur* cancels the thirty-day period. If he observed mourning for one hour before *Yom Kippur, Yom Kippur* cancels the seven day period,¹⁰ and *Sukkos* cancels the thirty-day period.
 
 footnotes:
-¹⁰ If the burial took place the day before Yom Kippur
+¹⁰ If the burial took place the day before Yom Kippur, he is permitted to wash in warm water that very day, because immersion in a mikvah on the day before Yom Kippur is a mitzvah. He is permitted to do so even though he usually does not do so on the day before a Festival. Since he must immerse in the mikveh the day before Yom Kippur, he is also permitted to bathe to remove any interposition. See Mishnah Berurah 606:23–27. The Mogein Avraham maintains in this case he should not bathe more than an hour or two before nightfall. If it is the last day of the seven days of mourning, he may bathe earlier (in the afternoon) Mishnah Berurah 548:24.
 
 
 ###### Kitzur Shulchan Arukh 220:10
@@ -4560,10 +4559,10 @@ It is a *Mitzvah* to fast, every year, on the anniversary of the death of one's 
 מִתְעַנִּין לְעוֹלָם בְּיוֹם הַמִּיתָה, וַאֲפִלּוּ בַּשָׁנָה הָרִאשׁוֹנָה. וַאֲפִלּוּ מֵת בְּסוֹף הַיּוֹם לְאַחַר שֶׁהִתְפַּלְּלוּ עַרְבִית, אִם עֲדַיִן הוּא יוֹם, נִקְבַע זֶה הַיּוֹם לְיָארְצַייט. אַךְ אִם הַקְבוּרָה נִמְשְׁכָה מִן הַמִּיתָה אֵיזֶה יָמִים, אֲזַי יִתְעַנֶּה שָׁנָה הָרִאשׁוֹנָה בְיוֹם הַקְּבוּרָה, וְאַחַר כָּךְ תָּמִיד בְּיוֹם הַמִּיתָה.
 
 
-The *Yahrzeit* fast is always observed on the day of death even in the first year. Even if the death occurred towards the end of the day, after the congregation said the *Maariv* prayer, if it is still day, that day is fixed as the day of *Yahrzeit*. However, if the burial took place several days after the death occurred, the *Yahrzeit* fast should be observed the first year on the date of the burial,¹ 568:44 brings two opinions on this matter. but in subsequent years on the day of death.
+The *Yahrzeit* fast is always observed on the day of death even in the first year. Even if the death occurred towards the end of the day, after the congregation said the *Maariv* prayer, if it is still day, that day is fixed as the day of *Yahrzeit*. However, if the burial took place several days after the death occurred, the *Yahrzeit* fast should be observed the first year on the date of the burial,¹ but in subsequent years on the day of death.
 
 footnotes:
-¹ The Mishnah Berurah
+¹ The Mishnah Berurah 568:44 brings two opinions on this matter.
 
 
 ###### Kitzur Shulchan Arukh 221:3
@@ -4574,11 +4573,11 @@ footnotes:
 אִם מֵת לוֹ מֵת בְשָׁנָה מְעֻבֶּרֶת בַּאֲדָר רִאשׁוֹן אוֹ בַּאֲדָר שֵׁנִי, אֲזַי בְּשָׁנָה פְשוּטָה מִתְעַנֶּה כֵּן בַּאֲדָר, וּבְשָׁנָה מְעֻבֶּרֶת מִתְעַנֶה בְּזֶה הָאֲדָר שֶׁמֵּת. אִם בָּרִאשׁוֹן, בָּרִאשׁוֹן. וְאִם בַּשֵּׁנִי, בַּשֵּׁנִי. וְאִם מֵת בְּשָׁנָה פְשׁוּטָה, אֲזַי בְּשָׁנָה מְעֻבֶּרֶת, יִתְעַנֶּה בַּאֲדָר רִאשׁוֹן, וְגַם בַּאֲדָר שֵׁנִי יֹאמַר קַדִּישׁ, אַךְ אַל יַסִּיג גְּבוּל אֲחֵרִים.
 
 
-If death occurs during a leap year, either in the first or second month of *Adar*, then, in a regular year, the *Yahrzeit* fast is observed on that day of *Adar*. And in a leap year it should be observed in the month when the death occurred; if in the first *Adar*, it is observed in the first, and if in the second, it is observed in the second.². *Sha’ar Hatziyun* 568:38. If the death occurred in (*Adar* of) a regular year, then, during a leap year it is observed in the first *Adar*.³ etc., and this is the custom. If it is not too difficult, he should fast on both. If he vowed to fast on the *Yahrzeit* he must fast on both. See *Mogen Avraham, Gra, Mishnah Berurah* 568:42. In the second *Adar*, too, he should say *Kaddish* but he may not encroach upon the rights of others.
+If death occurs during a leap year, either in the first or second month of *Adar*, then, in a regular year, the *Yahrzeit* fast is observed on that day of *Adar*. And in a leap year it should be observed in the month when the death occurred; if in the first *Adar*, it is observed in the first, and if in the second, it is observed in the second.² If the death occurred in (*Adar* of) a regular year, then, during a leap year it is observed in the first *Adar*.³ In the second *Adar*, too, he should say *Kaddish* but he may not encroach upon the rights of others.
 
 footnotes:
-² If he does not know which, he should fast on the second Adar
-³ Maharik, Ramah
+² If he does not know which, he should fast on the second Adar. Sha’ar Hatziyun 568:38.
+³ Maharik, Ramah etc., and this is the custom. If it is not too difficult, he should fast on both. If he vowed to fast on the Yahrzeit he must fast on both. See Mogen Avraham, Gra, Mishnah Berurah 568:42.
 
 
 ###### Kitzur Shulchan Arukh 221:4
@@ -4611,13 +4610,13 @@ Since *Rosh Chodesh Teives* is sometimes only one day, that is, on the sixth day
 בְּיוֹם שֶׁאֵין אוֹמְרִים בּוֹ תַחֲנוּן, אֵין מִתְעַנִין תַּעֲנִית יָארְצַייט. וְכֵן בְּיוֹם מִילָה, הָאָב וְהַסַּנְדָק וְהַמּוֹהֵל אֵין מִתְעַנִּין. וְכֵן בְּפִדְיוֹן הַבֵּן, הָאָב וְהַכֹּהֵן אֵין מִתְעַנִּין. וְכֵן הֶחָתָן בְּשִׁבְעַת יְמֵי הַמִּשְׁתֶּה, אֵינוֹ מִתְעַנֶּה. אֲבָל בִּסְעוּדַת סִיּוּם, אָסוּר לֶאֱכוֹל בְּיוֹם הַיָארְצַייט (ש"ך יו"ד סִימָן רמו סָעִיף קָטָן כז בשם תשובת מהרי"ל). וּבְיָמִים שֶׁאֵינוֹ מִתְעַנֶּה, עַל כָּל פָּנִים יַעֲסֹק בַּתּוֹרָה וּבְמִצְוֹת וּבִשְׁאָר מַעֲשִׂים טוֹבִים לְזַכּוֹת נִשְׁמַת אָבִיו וְאִמּוֹ.
 
 
-On days that *Tachanun* is not said fasting should not be observed on the *Yahrzeit*. Also, on the day of a circumcision, the father, the *Sandek*, and the *Mohel* should not observe the *Yahrzeit* fast.⁴ Also, on the day of redemption of the firstborn, the father and *Kohein*⁵ 568:46 *Sha’arei Teshuvah* 568:19. But the *Ponim Meiros* 2:99 says the *Kohein* must fast. should not observe the *Yahrzeit* fast. Also, a bridegroom, during the wedding week, should not observe a *Yahrzeit* fast.⁶ 550:12. He does, however, need an annulment of his vow to fast. *Biur Halacha* 559:9-*Chochmas Shlomo*. But it is forbidden to partake of a meal at a *Siyum*⁷ is the completion of a *Masechess* of the Talmud. If he also took part in learning the *Masechess*, he may definitely partake of the meal at the *Siyum. Maharam Shick* Responsa *Yoreh Deah* 367. on the day of a *Yahrzeit*. On the days when fasting is not observed, he should at least devote his time to study Torah and to practice *Mitzvos* and good deeds to bring merit to the souls of his father and mother.
+On days that *Tachanun* is not said fasting should not be observed on the *Yahrzeit*. Also, on the day of a circumcision, the father, the *Sandek*, and the *Mohel* should not observe the *Yahrzeit* fast.⁴ Also, on the day of redemption of the firstborn, the father and *Kohein*⁵ should not observe the *Yahrzeit* fast. Also, a bridegroom, during the wedding week, should not observe a *Yahrzeit* fast.⁶ But it is forbidden to partake of a meal at a *Siyum*⁷ on the day of a *Yahrzeit*. On the days when fasting is not observed, he should at least devote his time to study Torah and to practice *Mitzvos* and good deeds to bring merit to the souls of his father and mother.
 
 footnotes:
 ⁴ If they want, they may fast a half a day.
-⁵ Mishnah Berurah
-⁶ If either the groom or the bride are married for the first time. Mishna Berurah
-⁷ A Siyum
+⁵ Mishnah Berurah 568:46 Sha’arei Teshuvah 568:19. But the Ponim Meiros 2:99 says the Kohein must fast.
+⁶ If either the groom or the bride are married for the first time. Mishna Berurah 550:12. He does, however, need an annulment of his vow to fast. Biur Halacha 559:9-Chochmas Shlomo.
+⁷ A Siyum is the completion of a Masechess of the Talmud. If he also took part in learning the Masechess, he may definitely partake of the meal at the Siyum. Maharam Shick Responsa Yoreh Deah 367.
 
 
 ###### Kitzur Shulchan Arukh 221:7
@@ -4628,10 +4627,10 @@ footnotes:
 בַּלַּיְלָה אֲשֶׁר בְּיוֹם הַמָּחֳרָת יִהְיֶה לוֹ יָארְצַייט, אֵין לוֹ לֶאֱכוֹל בִּסְעוּדַת חַתֻנָּה שֶׁיֶשׁ שָׁם מִזְמוּטֵי חָתָן וְכַלָּה וְיֶשׁ בָּהּ שִׂמְחָה. אֲבָל בִּסְעוּדַת בְּרִית מִילָה וּפִדְיוֹן הַבֵּן וְסִיּוּם מַסֶּכֶת, מֻתָּר.
 
 
-In the night preceding the day when one must observe *Yahrzeit*, he should not partake of a wedding meal, for there is music for the groom and bride and there is merriment. But to partake of a meal in honor of a circumcision, or the redemption of the firstborn or *siyum* is permitted.⁸ Responsa 80. However, the *Eliyohu Rabba* 568 :15 forbids attending the meal of a circumcision.
+In the night preceding the day when one must observe *Yahrzeit*, he should not partake of a wedding meal, for there is music for the groom and bride and there is merriment. But to partake of a meal in honor of a circumcision, or the redemption of the firstborn or *siyum* is permitted.⁸
 
 footnotes:
-⁸ Mekom Shmuel
+⁸ Mekom Shmuel Responsa 80. However, the Eliyohu Rabba 568 :15 forbids attending the meal of a circumcision.
 
 
 ###### Kitzur Shulchan Arukh 221:8

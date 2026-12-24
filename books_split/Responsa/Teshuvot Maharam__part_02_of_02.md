@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sefer She'elot uTeshuvot, Kremonah, 1557 (Segments: 3375, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 994)
+Version (En): Rabbi Meir of Rothenburg, his life and his works, by Irving A. Agus. Philadelphia, 1947; Sefaria Responsa Anthology; Sefaria Community Translation (Segments: 994)
 
 # Teshuvot Maharam — part 2 of 2
 
@@ -1450,11 +1450,11 @@ SOURCES: L. 145.
 
 
 *Q*. When, on occasion, the stocks of wine in our locality are completely exhausted, are we justified in assuming that our beer is "the wine of the country" and thus may be used as wine for all religious purposes?
-*A*. The term "wine of the country" is applied to a drink when no real wine is available throughout an entire country. Thus no wine is available in Westphalia. But, there is an abundance of wine throughout your country. Moreover, even in your locality wine is available in large quantities most of the year. If toward the end of the year a shortage develops, you have no right to call your beer "the wine of the country". Knowing how superior wine is, and how much it is preferred to other drinks for *kiddush* and other religious uses, you should provide yourself with enough wine to last throughout the year. A bottle,¹ reads: “two full *lugin*.” of wine, which costs twelve pennies, should last you a long time.
+*A*. The term "wine of the country" is applied to a drink when no real wine is available throughout an entire country. Thus no wine is available in Westphalia. But, there is an abundance of wine throughout your country. Moreover, even in your locality wine is available in large quantities most of the year. If toward the end of the year a shortage develops, you have no right to call your beer "the wine of the country". Knowing how superior wine is, and how much it is preferred to other drinks for *kiddush* and other religious uses, you should provide yourself with enough wine to last throughout the year. A bottle,¹ of wine, which costs twelve pennies, should last you a long time.
 SOURCES: L. 146; *Tashbetz* 301.
 
 footnotes:
-¹ Tashbetz
+¹ Tashbetz reads: “two full lugin.”
 
 
 ###### Teshuvot Maharam, Lemberg Edition 147:1
@@ -2153,12 +2153,12 @@ footnotes:
 ² במשנה כתוב ואזני.
 
 
-*Q*. Is the wooden handle of a leather bag¹ reads: “frying pan.” considered an interposition when the bag is to be immersed in a ritual bath?
+*Q*. Is the wooden handle of a leather bag¹ considered an interposition when the bag is to be immersed in a ritual bath?
 *A*. Handles, that are permanently attached to vessels, are not considered interpositions.
 SOURCES: L. 194; *Tashbetz* 363.
 
 footnotes:
-¹ Tashbetz
+¹ Tashbetz reads: “frying pan.”
 
 
 ###### Teshuvot Maharam, Lemberg Edition 195:1
@@ -4144,15 +4144,15 @@ footnotes:
 ¹ ארוכות שי' ל' קצרות סי' ס"ה מרדכי יבמות פ"ד סי' כ"ד כ"ה.
 
 
-*Q*. A believed that his brother's (childless) widow had retained from her husband's estate more than the amount due her for her *ketubah*, and he refused to go through with the ceremony of *halitzah*, unless she paid him some money. They finally agreed on the sum of 20¹. *marks*. Before the ceremony of *halitzah* she gave the money to a trustee in A's presence. A said to the trustee: "After the ceremony, you must give me the 20¹. *marks*". To this, the trustee replied, "I shall." After the ceremony, the widow produced her *ketubah*, swore that she had not received enough to cover same, and demanded the 20¹. *marks* back. The court decided that the 20¹. *marks* belong to the widow. Is the decision of the court correct?
+*Q*. A believed that his brother's (childless) widow had retained from her husband's estate more than the amount due her for her *ketubah*, and he refused to go through with the ceremony of *halitzah*, unless she paid him some money. They finally agreed on the sum of 20¹ *marks*. Before the ceremony of *halitzah* she gave the money to a trustee in A's presence. A said to the trustee: "After the ceremony, you must give me the 20¹ *marks*". To this, the trustee replied, "I shall." After the ceremony, the widow produced her *ketubah*, swore that she had not received enough to cover same, and demanded the 20¹ *marks* back. The court decided that the 20¹ *marks* belong to the widow. Is the decision of the court correct?
 *A*. The question is not sufficiently clear for us to express an opinion. If the widow told the trustee, in A's presence, to give the money to A after the ceremony, the money belongs to A; since this money is simply a gift which the trustee received for A's benefit. But, if the widow said nothing while she gave the money to the trustee, A's words are of no avail, and she can reclaim her money in payment of her *ketubah*.
 SOURCES: Cr. 65: Pr. 30; L. 339; Mord. Yeb. 24.
 
 footnotes:
-¹ In Mord. ibid. L. ibid. the reading is — 2 marks
-¹ In Mord. ibid. L. ibid. the reading is — 2 marks
-¹ In Mord. ibid. L. ibid. the reading is — 2 marks
-¹ In Mord. ibid. L. ibid. the reading is — 2 marks
+¹ In Mord. ibid. L. ibid. the reading is — 2 marks.
+¹ In Mord. ibid. L. ibid. the reading is — 2 marks.
+¹ In Mord. ibid. L. ibid. the reading is — 2 marks.
+¹ In Mord. ibid. L. ibid. the reading is — 2 marks.
 
 
 ###### Teshuvot Maharam, Lemberg Edition 340:1
@@ -4453,15 +4453,15 @@ footnotes:
 ⁶ צ"ל במבשרני אלמא כיון דהמקבל כו'.
 
 
-*Q*. B promised his young daughter in marriage to A's minor son. He gave A a written document obligating himself, from the time of the promise, to be A's debtor for 20¹.” The discrepancy arose because of the similarity of the two Hebrew letters of *Khaf* and *Beth*, which stand for 20 and 2 respectively. The Cremona source and the Mord., however, used the word *Esrim*, 20, specifically. *marks* should his daughter refuse to accept *kiddushin* from B's son when he will have arrived at his majority, or in case A himself should refuse to accept the *kiddushin* for his daughter. B died before A's son reached the age of 13, and his daughter married someone else. Now A demands the 20¹.” The discrepancy arose because of the similarity of the two Hebrew letters of *Khaf* and *Beth*, which stand for 20 and 2 respectively. The Cremona source and the Mord., however, used the word *Esrim*, 20, specifically. *marks* from B's heirs.
-*A*. Since B has been prevented, by death, from fulfilling his promise, he never became obligated to pay the 20¹.” The discrepancy arose because of the similarity of the two Hebrew letters of *Khaf* and *Beth*, which stand for 20 and 2 respectively. The Cremona source and the Mord., however, used the word *Esrim*, 20, specifically. *marks* to A. Consequently his heirs owe nothing to A.
+*Q*. B promised his young daughter in marriage to A's minor son. He gave A a written document obligating himself, from the time of the promise, to be A's debtor for 20¹ *marks* should his daughter refuse to accept *kiddushin* from B's son when he will have arrived at his majority, or in case A himself should refuse to accept the *kiddushin* for his daughter. B died before A's son reached the age of 13, and his daughter married someone else. Now A demands the 20¹ *marks* from B's heirs.
+*A*. Since B has been prevented, by death, from fulfilling his promise, he never became obligated to pay the 20¹ *marks* to A. Consequently his heirs owe nothing to A.
 This question was also sent to R. Meir by his father, R. Baruch, who was one of the judges in this case.
 SOURCES: Cr. 31; Pr. 50; Pr. 939; L. 355; Mord. B.M. 247; cf. Jacob Weil, *Responsa* 105; ibid. 142.
 
 footnotes:
-¹ In some sources (Pr. 50, L. 355) the reading is “marks
-¹ In some sources (Pr. 50, L. 355) the reading is “marks
-¹ In some sources (Pr. 50, L. 355) the reading is “marks
+¹ In some sources (Pr. 50, L. 355) the reading is “marks.” The discrepancy arose because of the similarity of the two Hebrew letters of Khaf and Beth, which stand for 20 and 2 respectively. The Cremona source and the Mord., however, used the word Esrim, 20, specifically.
+¹ In some sources (Pr. 50, L. 355) the reading is “marks.” The discrepancy arose because of the similarity of the two Hebrew letters of Khaf and Beth, which stand for 20 and 2 respectively. The Cremona source and the Mord., however, used the word Esrim, 20, specifically.
+¹ In some sources (Pr. 50, L. 355) the reading is “marks.” The discrepancy arose because of the similarity of the two Hebrew letters of Khaf and Beth, which stand for 20 and 2 respectively. The Cremona source and the Mord., however, used the word Esrim, 20, specifically.
 
 
 ###### Teshuvot Maharam, Lemberg Edition 355:2
@@ -12846,11 +12846,11 @@ SOURCES: Am II, 14.
 
 
 *Q*. A's estate was not sufficient for the purpose of paying his wife's *ketubah*. The widow, however, improved the estate. Is she entitled to collect her *ketubah*, from the increase in value that resulted from her efforts? I believe that such increase belongs to the orphans.
-*A*. Your decision is correct. Since the widow derived her sustenance from the property of the orphans¹, the estate belonged to the orphans., the fruit of her labor belonged to them.
+*A*. Your decision is correct. Since the widow derived her sustenance from the property of the orphans¹, the fruit of her labor belonged to them.
 SOURCES: Am II, 15.
 
 footnotes:
-¹ As long as the widow did not take the required oath regarding her ketubah
+¹ As long as the widow did not take the required oath regarding her ketubah, the estate belonged to the orphans.
 
 
 ###### Teshuvot Maharam, Berlin Edition, Part II 16:1
@@ -14705,14 +14705,14 @@ SOURCES: Cr. 166; Am II, 164.
 שאלה. ראובן תובע לשמעון לדין כי אמר שאשתו הלותה לו חוב שהיה לה על לוי ואמרה ללוי בע"ח שלה ד' ליטרי' מעות שאתה חייב לי תנם לשמעון למחצית שכר ויהי' אחריות המעות הקרן והמחצית שכר על שמעון לפרוע לי וענה לוי אני פטור ממך ואמרה האשה כן ובמעמד שלשתן היו אלו התנאים ועלך דידך קא סמכה כשהניחה לוי לפטור ותקע לוי כפו לשמעון לתן ותקע שמעון כפו להשתעבד לה. ועוד אמר ובשביל האחריות שקבל שמעון על הקרן כלו וכחצי ריוח נתתי לך רשות לקבל תרנגולין דורנות מן הגוים והאשה נושאת ונותנת בתוך הבית ומשיב שמעון לראובן אשתך לקחה אותם מעות בלא ידיעתך והבריחה אותם ממך כי היתה יראה ממך והלותה אותם ללוי ואח"כ באה לגבות החוב מלוי ותבעה אותם המעות ממנו ולא היתה יכולה להוציא ממנו כי לא הי' לו מה לפרוע ואז בקשה ממני שהייתי לוקח החוב מלוי אולי הייתי מוציא מידו ואם הייתי יכול להוציא אז הייתי משועבד מן הקרן ומן חצי הריוח כאשר התניתה עמי אבל לא נשתעבדתי מעולם אם לא הי' נותן לי והוא לא נתן לי וכל אלו התנאי' היו שלא בפני לוי וגם העמיד שמעון ערבים לאשה שלא בפני לוי ואח"כ באו לפני לוי האשה ושמעון אחיה ואמרה האשה ללוי תן לשמעון אחי החוב שיש לי עליך ובמעמ"ש לא דברו מן התנאים כלום רק שאמרה לו תן לו וכשבא שמעון לתבוע החוב והמעות מלוי אמר לו לוי אין לי תן לי זמן ב"ד ד' שבועות אז חזר שמעון אצל אחותו וא"כל דברי לוי ואז אמרה לאחיה תן לו זמן ולואי שיתן לו אז והרויח לו זמן כאשר צותה אחותו ולקץ הימים הנודעים שאל שמעון מלוי פעם שנייה ועל פיה עשה הכל ולעולם אמר שמעון לאחותו איני רוצה להשתעבד לך אם לא שיתן לי לוי וכל פעם משיבה לו אחותו למה הי' לך להשתעבד אם לא הי' נותן לך ועוד טוען הבעל עכשיו אני חפץ מה שעשתה אשתי ולוי טוען כי לא הי' כי אם שליח בעלמא כדי להוציא מידו. עתה תבאר לנו אם התנאי תנאי הואיל שהתובע טוען על הנתבע שקבל עליו אחריות קרן כלו וחצי השכר וסבור שמותר לעשות כן הואיל שהרשה לו לקבל דורנות מן הגוים שיביאו לו והאפטרופוס שמנתה האשה הוא העיד כאשר טען הוא כי הי' במעמ"ש ועוד טען שהתנה והתרה בו כי לא יהי' מלוה מעות כי אם על משכנות ועבר ע"ז ונתן זמן ללוי.
 
 
-*Q*. A summoned B, the brother of his wife L, to court. A claimed that his wife, L, who took part in managing his business, had transferred to her brother, B, a debt of four pounds of coins due her from C; that in B's presence L told C to pay his debt to B, and that the latter would be under obligation to repay to her that money as well as half of the profit he (B) would earn therewith; that L released C from obligation to her because B had undertaken to be responsible for the money; that C promised by solemn hand-clasp to repay his debt to B, and that the latter consequently promised L by solemn hand-clasp to repay her the money and half of his profit therefrom; and that L permitted B to retain for himself the chickens he might receive from his Gentile debtors as presents.¹, Constantinople edition, to *Hilkot Malveh*, chap. 9: אם המקבל לוקח עצמו הדורונות שמביאין הנוים כשבאים לפדות את משכנותיהן בהא נראה דסגי בשכר עמלו. Thus Gentile debtors used to bring presents to their creditors, when they came to redeem their pledges.
+*Q*. A summoned B, the brother of his wife L, to court. A claimed that his wife, L, who took part in managing his business, had transferred to her brother, B, a debt of four pounds of coins due her from C; that in B's presence L told C to pay his debt to B, and that the latter would be under obligation to repay to her that money as well as half of the profit he (B) would earn therewith; that L released C from obligation to her because B had undertaken to be responsible for the money; that C promised by solemn hand-clasp to repay his debt to B, and that the latter consequently promised L by solemn hand-clasp to repay her the money and half of his profit therefrom; and that L permitted B to retain for himself the chickens he might receive from his Gentile debtors as presents.¹
 B averred that L had stealthily taken the four pounds from A and had lent them to C; that she acted stealthily because she was afraid of her husband; that subsequently she encountered difficulty in collecting the money from C who had no money with which to repay her; that consequently she asked B to collect the money for her; that he, B, obligated himself to pay L the principal plus half the profit he might earn therewith, should he succeed in collecting the money from C; that his obligation to L was not to begin till C repaid his debt; and that C never paid him the money. B further claimed that he had not in C's presence provided L with sureties for the debt nor came to an agreement with her regarding the conditions of the transaction; but that L merely told C to repay his debt to B, without any further qualification; that when he subsequently came to demand the money from C, the latter asked him for an extension of the loan for four weeks; that L advised him to grant C that extension; that in all his dealings with C he consulted L and followed her instructions; that he reminded L repeatedly that his obligation toward her would not begin till C repay his debt, and that she invariably agreed with him.
 The trustee appointed by L confirmed (in her name) A's claims and denied those of B. The trustee further claimed that L had stipulated in her agreement with B that he invest her money only against pledges, and that B violated this agreement by granting C an extension. Does the granting of permission to the active partner to receive gifts from the prospective Gentile debtors legitimize the aforesaid seemingly usurious transaction (for the plaintiff thinks that such stipulation does legitimatize the transaction) according to which B was to be responsible for the entire principal and was also expected to share the profits with L?
 *A*. If L released C because B took over C's obligation and told L to release C, B's responsibility was that of a surety who guaranteed a loan at the time it was consumated, and was, therefore, responsible even if his act was not accompanied by a *kinyan*. But, if L merely told C to pay his debt to B, the latter is not responsible for the debt, even if he did not expressly stipulate the condition that his responsibility begin only after C had repaid his debt. Although L claims that B promised by solemn hand-clasp to go surety for C, since B denies this claim he is free from obligation and is not required to take an oath. Had B made such promise by solemn hand-clasp, we would compel him to carry out his promise. However, we impose no oath on a person who denies having promised by solemn hand-clasp, when such a person would be under no obligation to the alleged promisee if he truly made no promise by solemn hand-clasp. Therefore, if B take an oath to the effect that L did not release C because of B's promise, or that he, B, had expressly stipulated the condition that he was not to become obligated till C has repaid his debt, he would be free from obligation. B's alleged solemn hand-clasp, however, does not take the place of such oath. Since aside from that hand-clasp, B would have been under obligation to L if her other claims were true, such a hand-clasp does not take the place of a judicial oath administered while holding the Scroll of the Law.
 SOURCES: Am II, 165; Sinai VII (1943), 5–6, 53; *Mordecai Hagadol*, p. 361a.
 
 footnotes:
-¹ Cf. Hagahot Maimuniot
+¹ Cf. Hagahot Maimuniot, Constantinople edition, to Hilkot Malveh, chap. 9: אם המקבל לוקח עצמו הדורונות שמביאין הנוים כשבאים לפדות את משכנותיהן בהא נראה דסגי בשכר עמלו. Thus Gentile debtors used to bring presents to their creditors, when they came to redeem their pledges.
 
 
 ###### Teshuvot Maharam, Berlin Edition, Part II 165:2

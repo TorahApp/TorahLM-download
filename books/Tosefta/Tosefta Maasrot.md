@@ -29,7 +29,10 @@ Version (En): Sefaria Community Translation (Segments: 54)
 [גרנן למעשרות חייב עליו משום טבל משתיגמר מלאכתו ומלאכת מכנסתו].
 
 
-The "granary" for tithes [of produce] (i.e., the point at which produce must be tithed) rendering one liable on account of the laws of *tevel**, is once their work is completed -- [meaning] the work of being brought in [from the field]. (See Bava Metzia 88b:6).)
+The "granary" for tithes [of produce] (i.e., the point at which produce must be tithed) rendering one liable on account of the laws of *tevel*¹, is once their work is completed -- [meaning] the work of being brought in [from the field]. (See Bava Metzia 88b:6).)
+
+footnotes:
+¹ i.e., the prohibited consumption of or benefit from untithed produce
 
 
 ###### Tosefta Maasrot 1:2
@@ -40,7 +43,10 @@ The "granary" for tithes [of produce] (i.e., the point at which produce must be 
 כל שתחלתו אוכל וסופו אוכל כגון ירק חייב בתחלתו וחייב בסופו כל שתחלתו אוכל ואין סופו אוכל כגון המקיים זרע לירק חייב בתחלתו ופטור בסופו כל שאין תחלתו אוכל [אבל סופו] אוכל כגון פירות אילן פטור בתחלתו וחייב בסופו ר' ישמעאל בר' יוסי אומר משום אביו אפילו לא הביא איש אלא גרגיר אחד באשכול כל האשכול כולו ה"ז חייב.
 
 
-Anything that is [treated as] food from the beginning to the end [of its growth], such as vegetables, is liable [for tithes] at the beginning and liable at the end. Anything that begins as food but does not end up as food, such as vegetables that have gone to seed, is liable at the beginning and exempt at the end. Anything that does not begin as food but ends as food, such as fruits of the tree, is exempt at the beginning and liable to the end. Rabbi Yishmael son of Rabbi Yosei says in the name of his father, even if a man has only taken (i.e., plucked) a single grape from a cluster, the entire cluster -- behold -- is liable [for tithing]*.
+Anything that is [treated as] food from the beginning to the end [of its growth], such as vegetables, is liable [for tithes] at the beginning and liable at the end. Anything that begins as food but does not end up as food, such as vegetables that have gone to seed, is liable at the beginning and exempt at the end. Anything that does not begin as food but ends as food, such as fruits of the tree, is exempt at the beginning and liable to the end. Rabbi Yishmael son of Rabbi Yosei says in the name of his father, even if a man has only taken (i.e., plucked) a single grape from a cluster, the entire cluster -- behold -- is liable [for tithing]¹.
+
+footnotes:
+¹ i.e., if one grape has ripened to the point that it is treated as food, the entire cluster to which it is connected must also be treated as food
 
 
 ###### Tosefta Maasrot 1:3
@@ -51,7 +57,10 @@ Anything that is [treated as] food from the beginning to the end [of its growth]
 [האלסרין] והאפרסקין והאסטרובלין משיעשו קליפה האגוזין השקדין משיעשו מגורה רבי יהודה אומר משיעשו קליפה באיזו קליפה אמרו בקליפה תחתונה שעל גב אוכל נהוראי בן שוניא אומר משום ר"ש תפוחין קטנים פטורין [תפוחי נמלא] חייבין בין גדולים בין קטנים ר' ישמעאל ברבי יוסי אמר משם אביו שקדים המרים חייבין בין קטנים בין גדולים שקדים מתוקין משתפרוש קליפתן החיצונה ר' ישמעאל פוטר את המלפפונות בקטנן [משיקרחו].
 
 
-Hazelnuts and peaches and the fruit of the cedar (איסטרובילין) [are liable] from the time that their peel/shell forms. The nuts and the almonds from when they form "compartments." Rabbi Yehuda says, from the time that their peel/shell forms. They said this as to the inner peel/shell that is [directly] on top of the food (i.e., the nut itself). Nehorai ben Sonya says in the name of Rabbi Shimon, small apples are exempt and honey apples* are liable, whether large or small. Rabbi Yishmael bar Rabbi Yosei says in the name of his father, bitter almonds are liable, whether small or large. Sweet almonds [are liable] from when the outer shell is formed. Rabbi Yishmael exempts small cucumbers from the time that their skin grows smooth.
+Hazelnuts and peaches and the fruit of the cedar (איסטרובילין) [are liable] from the time that their peel/shell forms. The nuts and the almonds from when they form "compartments." Rabbi Yehuda says, from the time that their peel/shell forms. They said this as to the inner peel/shell that is [directly] on top of the food (i.e., the nut itself). Nehorai ben Sonya says in the name of Rabbi Shimon, small apples are exempt and honey apples¹ are liable, whether large or small. Rabbi Yishmael bar Rabbi Yosei says in the name of his father, bitter almonds are liable, whether small or large. Sweet almonds [are liable] from when the outer shell is formed. Rabbi Yishmael exempts small cucumbers from the time that their skin grows smooth.
+
+footnotes:
+¹ תפוחי נמלא, see Y. Maasr. I.3.3, Guggenheimer tr.
 
 
 ###### Tosefta Maasrot 1:4
@@ -62,7 +71,10 @@ Hazelnuts and peaches and the fruit of the cedar (איסטרובילין) [are l
 הסיאה והאיזוב והקורנית משיניצו וכל האובים אדומין משיניצו היתה שניה ונכנסה שלישית הרי הן של שלישית היתה ערב שביעית ונכנסה שביעית הרי הן של שביעית רשב"ג אומר לא נחלקו ב"ש וב"ה על הגמור שהוא לשעבר ועל שלא הנץ שהוא לעתיד לבא על מה נחלקו על [האונין] שב"ש אומר לשעבר וב"ה אומר לעתיד לבא [היה מקפיץ] ראשון ראשון ומשליק ראשון ראשון כיון שגמר כל צרכו הרי זה חייב.
 
 
-*Siah* (a hyssop-like plant) and Syrian oregano and thyme [are liable] from when they blossom, and all the red herbs, from when they blossom. If it was the second [year of the agricultural cycle] and the third began [as they were blossoming], behold, they are [considered to] belong to the third. [If] it was the eve of *shevi'it* (the seventh year of the agricultural cycle, when fields lie fallow), and [the blossoms formed when] the *shevi'it* year started, behold, they [are considered to] belong to the *shevi'it* year. Rabban Shimon ben Gamaliel says, Beit Shammai and Beit Hillel did not disagree about the [produce that already became] ripe [for purposes of tithing before the onset of the new year], that it [belongs] to the previous [year even if it was not picked by the time the new year started], or about that which has not yet blossomed, that it [belongs] to the coming [year]. On what did they disagree? On fruit that blossomed in the previous year and ripened in this year -- per Beit Shammai, we go according to when it blossomed, and per Beit Hillel, we go according to when it became ripe* of Minchat Bikkurim here.
+*Siah* (a hyssop-like plant) and Syrian oregano and thyme [are liable] from when they blossom, and all the red herbs, from when they blossom. If it was the second [year of the agricultural cycle] and the third began [as they were blossoming], behold, they are [considered to] belong to the third. [If] it was the eve of *shevi'it* (the seventh year of the agricultural cycle, when fields lie fallow), and [the blossoms formed when] the *shevi'it* year started, behold, they [are considered to] belong to the *shevi'it* year. Rabban Shimon ben Gamaliel says, Beit Shammai and Beit Hillel did not disagree about the [produce that already became] ripe [for purposes of tithing before the onset of the new year], that it [belongs] to the previous [year even if it was not picked by the time the new year started], or about that which has not yet blossomed, that it [belongs] to the coming [year]. On what did they disagree? On fruit that blossomed in the previous year and ripened in this year -- per Beit Shammai, we go according to when it blossomed, and per Beit Hillel, we go according to when it became ripe¹.
+
+footnotes:
+¹ Note: This reading follows the girsah of Minchat Bikkurim here
 
 
 ###### Tosefta Maasrot 1:5
@@ -95,7 +107,10 @@ One who gathers [produce] in the field -- as soon as he gathered for all his nee
 המקדיש את הבור עד שלא שילה וקופה ומששלה וקיפה בא גיזבר ופדאו חייב הקדישו עד שלא שילה וקיפה ובא גזבר ושילה וקיפה ואח"כ פדאו הואיל ובשעת חובתו פטור [היין] משיקפה אע"פ שקיפה קולט מן הגת העליונה ומן הצינור ושותה.
 
 
-One who consecrates his wine vat -- [it is liable for tithes] before the seeds formed lumps and he siphoned off the froth* [he is exempt] -- but once the seeds formed lumps and he siphoned off the froth, and the Temple Treasurer came or he redeemed it -- he is liable. [If] he consecrated it before the seeds formed lumps and he siphoned off the froth, and [before] the Temple Treasurer came, or the seeds formed lumps and he siphoned off the froth and and afterwards he redeemed it -- since at the time that [the vat] was subject to being liable (i.e., as the processing had finished) he was exempt, he is exempt. [With respect to] wine whose froth has been siphoned off, even though it has been siphoned off, he may [still] take it from the upper winepress and from the ducts and drink it [without tithing] (Maasr. 1:7).
+One who consecrates his wine vat -- [it is liable for tithes] before the seeds formed lumps and he siphoned off the froth¹ [he is exempt] -- but once the seeds formed lumps and he siphoned off the froth, and the Temple Treasurer came or he redeemed it -- he is liable. [If] he consecrated it before the seeds formed lumps and he siphoned off the froth, and [before] the Temple Treasurer came, or the seeds formed lumps and he siphoned off the froth and and afterwards he redeemed it -- since at the time that [the vat] was subject to being liable (i.e., as the processing had finished) he was exempt, he is exempt. [With respect to] wine whose froth has been siphoned off, even though it has been siphoned off, he may [still] take it from the upper winepress and from the ducts and drink it [without tithing] (Maasr. 1:7).
+
+footnotes:
+¹ שילה וקופה, see Y. Chal. II.3.9, Guggenheimer Tr.
 
 
 ###### Tosefta Maasrot 1:8
@@ -106,7 +121,11 @@ One who consecrates his wine vat -- [it is liable for tithes] before the seeds f
 [הצינור] השמן משירד לעוקל אע"פ שירד נוטל מן העוקל ומן המלול ומבין הפסין ונותן [לחמיתה] ולתמחוי אבל לא יקבל [בכלי] להיות משתמש ממנו והולך היה אוכל והותיר וחשיכה בליל שבת מותר א"ר שמעון בן אלעזר בד"א בזמן שאכל והותיר וחשיכה בליל שבת אבל לא יתכוין ויתן לתוך אנגרון הרבה בשביל שיותיר ויכניס לתוך ביתו.
 
 
-The pipes that bring oil down to the barrel -- even though it has gone down goes down, he may take [the oil that remains] from the barrel and from the pressing bale, and from the press beam, and may put [the oil] on a cake or on a large plate (Maasr. 1:7, following Kulp. tr.). But he may not collect it in a dish in order to continue to make use of it*. [If] he was eating and left some over and it got dark on Sabbath Eve, he is permitted [to continue making use of it]. Said Rabbi Shimon ben Elazar, *In what case does this apply?* When he ate and left over and it got dark on Sabbath Eve, but not when he intended [this result], or when he puts a large quantity inside *anigron**
+The pipes that bring oil down to the barrel -- even though it has gone down goes down, he may take [the oil that remains] from the barrel and from the pressing bale, and from the press beam, and may put [the oil] on a cake or on a large plate (Maasr. 1:7, following Kulp. tr.). But he may not collect it in a dish in order to continue to make use of it¹. [If] he was eating and left some over and it got dark on Sabbath Eve, he is permitted [to continue making use of it]. Said Rabbi Shimon ben Elazar, *In what case does this apply?* When he ate and left over and it got dark on Sabbath Eve, but not when he intended [this result], or when he puts a large quantity inside *anigron*²
+
+footnotes:
+¹ see Avot D'Rabbi Natan 28:5
+² אנגרון, a sauce of oil and garum (see Jastrow), in order to have some left over and to bring it into his house.
 
 
 ###### Tosefta Maasrot 1:9
@@ -150,7 +169,10 @@ The oil-pressers (=בדדין, Jastrow) who [take their] lighting oil from press
 היה דש בחבית [ומעלה במגורה נשברה החבית ונפתחה המגורה אסור לאכול מהן עראי רבי יוסי מתיר מפני שהתחתונות צריכות לעליונות.
 
 
-[If] one was pressing [dried figs] into a jar, or a circle [of dried figs] into a container (מְעַגֵּל בַּמְּגוּרָה, see Maasr. 1:8) and [in the process] the jar broke or the container opened, it is forbidden to casually eat them [without tithing]. Rabbi Yosei permits it because "the bottom layer needs the upper layer"*.
+[If] one was pressing [dried figs] into a jar, or a circle [of dried figs] into a container (מְעַגֵּל בַּמְּגוּרָה, see Maasr. 1:8) and [in the process] the jar broke or the container opened, it is forbidden to casually eat them [without tithing]. Rabbi Yosei permits it because "the bottom layer needs the upper layer"¹.
+
+footnotes:
+¹ i.e., until the entire jar or container is filled, the "work" of pressing figs is not completed (see Minchat Bikkurim here)
 
 
 
@@ -164,7 +186,11 @@ The oil-pressers (=בדדין, Jastrow) who [take their] lighting oil from press
 החמרין ובעלי [הגתים] שהיו עוברין ממקום למקום אוכלין ופטורין עד שמגיעין לאותו מקום אם ייחד להן בעל הבית בית בפני עצמן אם לנין שם חייבין לעשר ואם לאו פטורין מלעשר.
 
 
-The donkey-drivers (i.e., merchants) and the homeowners* that are traveling from town to town -- they may eat and are exempt [from tithes] until they arrive at the same place*. [Therefore,] if the homeowner singles out a house that is before them, if they sleep there they are liable, and if not they are exempt from tithing.
+The donkey-drivers (i.e., merchants) and the homeowners¹ that are traveling from town to town -- they may eat and are exempt [from tithes] until they arrive at the same place². [Therefore,] if the homeowner singles out a house that is before them, if they sleep there they are liable, and if not they are exempt from tithing.
+
+footnotes:
+¹ בעלי הבתים not  בעלי הגתים ("owners of the winepress") (see GR"A)
+² cf. Maasr. 2:3, מְקוֹם הַלִּינָה ("the place that they intend to spend the night")
 
 
 ###### Tosefta Maasrot 2:2
@@ -395,7 +421,10 @@ Rabbi Shimon ben Elazar says in the name of Rabbi Akiva, any [courtyard] that on
 בית הכנסת ובית התלמוד אם יש בהן בית דירה אין אוכל בהן עראי ואם לאו אוכל בהן עראי האוריות והאוצרות שבשדה העשויות למכנס אוכל בהן עראי לבית דירה אין אוכל בהן עראי רבי נחמיה אומר חצר [הנעדרים] הרי היא כגנה ואוכל בה עראי.
 
 
-A synagogue or a house of study -- if it has living quarters within it, one may not eat within them casually, and if not (i.e., if it has no living quarters), he may eat within them casually. The אוריות and the storehouses that are in the field, they are made to bring [food inside, and thus] one may eat in them casually. [However,] one may not eat casually inside living quarters. Rabbi Nechemiah says, a regularly hoed courtyard* is like a [vegetable] garden and one may eat there casually.
+A synagogue or a house of study -- if it has living quarters within it, one may not eat within them casually, and if not (i.e., if it has no living quarters), he may eat within them casually. The אוריות and the storehouses that are in the field, they are made to bring [food inside, and thus] one may eat in them casually. [However,] one may not eat casually inside living quarters. Rabbi Nechemiah says, a regularly hoed courtyard¹ is like a [vegetable] garden and one may eat there casually.
+
+footnotes:
+¹ חצר נֶעֱדֶרֶת not חצר הנעדרים ("a courtyard of hoers"), see Y. Maasr. III.3.8 and GR"A)
 
 
 ###### Tosefta Maasrot 2:23
@@ -417,7 +446,10 @@ A potter's hut -- others says in the name of Rabbi Nathan -- their insides are l
 אילן שמקצתו נטוע בארץ ומקצתו בחוצה לארץ הואיל ומקצתו נטוע בארץ כאילו כולו נטוע בארץ דברי רבי רבן שמעון בן גמליאל אומר [חצר] הנטוע בארץ ישראל הרי הוא כארץ ישראל [חצר] הנטועה בחוצה לארץ הרי הוא כחו"ל.
 
 
-A tree that part of it is planted in the Land [of Israel] and part of it is planted outside of the Land, since part of it is planted inside the Land, it is [treated] as though all of is planted in the Land, the words of Rebbi. Rabban Shimon ben Gamaliel says, the side* planted in the Land of Israel -- behold, it[s produce] is [treated] like [produce grown in] the Land of Israel; and the side planted outside the Land -- behold, it[s produce] is [treated] like [produce grown] outside of the Land.
+A tree that part of it is planted in the Land [of Israel] and part of it is planted outside of the Land, since part of it is planted inside the Land, it is [treated] as though all of is planted in the Land, the words of Rebbi. Rabban Shimon ben Gamaliel says, the side¹ planted in the Land of Israel -- behold, it[s produce] is [treated] like [produce grown in] the Land of Israel; and the side planted outside the Land -- behold, it[s produce] is [treated] like [produce grown] outside of the Land.
+
+footnotes:
+¹ הצד not חצר ("a courtyard") (see Y. Orl. I.1.17)
 
 
 
@@ -442,7 +474,10 @@ Rabbi Shimon ben Yehuda says in the name of Rabbi Shimon, one who singes [produc
 תינוקות שטמנו תאנים לשבת שחורות ומצאו לבנות לבנות ומצאו שחורות הרי אלו אסורות [מפני שספקן אסור ספקן אסור ספק] מוכנן אסור.
 
 
-Children that hid figs [in the field] on Shabbat -- [if they hid] black ones and they found white ones, [or they hid] white ones and found black ones, behold, those are forbidden, because there is a doubt as to whether they are forbidden, and anything that is certainly untithed is forbidden, and [anything] that is doubtful [as to whether it is] "prepared" [to be eaten from before Shabbat] is forbidden*.
+Children that hid figs [in the field] on Shabbat -- [if they hid] black ones and they found white ones, [or they hid] white ones and found black ones, behold, those are forbidden, because there is a doubt as to whether they are forbidden, and anything that is certainly untithed is forbidden, and [anything] that is doubtful [as to whether it is] "prepared" [to be eaten from before Shabbat] is forbidden¹.
+
+footnotes:
+¹ וכל שודאן אסור ספק מוכנן אסור (following GR"A)
 
 
 ###### Tosefta Maasrot 3:3
@@ -453,7 +488,10 @@ Children that hid figs [in the field] on Shabbat -- [if they hid] black ones and
 כלכלת השבת ב"ש פוטרים וב"ה מחייבין רבי יהודה אומר הלל לעצמו היה אוסר [המלקט כלכלה לשלוח לחבירו לא יאכל עד שיעשר רבי יהודה אומר הלל לעצמו היה אוסר].
 
 
-A "Shabbat basket" (i.e., a basket of fruits prepared especially for Shabbat) -- Beit Shammai exempts it [from tithes] and Beit Hillel renders it liable. Rabbi Yehuda says, *Hillel forbade it for himself. One who gathers a basket [of fruit] to send to his friend -- [his friend] may not eat it until he tithes it. Rabbi Yehuda says, Hillel forbade it for himself.* is **הלל לעצמו היה אוסר** ("Hillel forbade it for himself") or **הלל עצמו היה אוסר** ("Hillel himself forbade it").
+A "Shabbat basket" (i.e., a basket of fruits prepared especially for Shabbat) -- Beit Shammai exempts it [from tithes] and Beit Hillel renders it liable. Rabbi Yehuda says, *Hillel forbade it for himself. One who gathers a basket [of fruit] to send to his friend -- [his friend] may not eat it until he tithes it. Rabbi Yehuda says, Hillel forbade it for himself.¹
+
+footnotes:
+¹ Note: The manuscripts and commentators differ as to whether the correct girsah is  הלל לעצמו היה אוסר ("Hillel forbade it for himself") or  הלל עצמו היה אוסר ("Hillel himself forbade it").
 
 
 ###### Tosefta Maasrot 3:4
@@ -464,7 +502,10 @@ A "Shabbat basket" (i.e., a basket of fruits prepared especially for Shabbat) --
 [המעביר תאנים ממקום למקום ועברה עליהן שבת למוצאי שבת לא יאכל עד שיעשר] ר' יהודה אומר הלל לעצמו היה אוסר.
 
 
-One who transports figs from place to place, and [during his travels] passed Shabbat with them -- once Shabbat finishes, he may not eat [them] until he tithes. Rabbi Yehuda says, Hillel forbade it for himself.*
+One who transports figs from place to place, and [during his travels] passed Shabbat with them -- once Shabbat finishes, he may not eat [them] until he tithes. Rabbi Yehuda says, Hillel forbade it for himself.¹
+
+footnotes:
+¹ alternatively, "Hillel himself forbade it" (see previous)
 
 
 ###### Tosefta Maasrot 3:5
@@ -497,7 +538,10 @@ One who peels two barley kernels [and eats them without tithing] is exempt. Thre
 כסבר שזרעה לזרע וחשב עליה לירק מתעשרת זרע וירק חרדל שזרעו לירק וחשב עליו לזרע מתעשר זרע וירק נהגו בירקות היתר דברי ר"א אמר רבי יהושע בן קבוסאי מימי לא [גס לבי לומר לאדם] צא ולקט תמרות של [חרדל וכבוש] והוי פטור מן המעשרות.
 
 
-Coriander that he planted for [the purpose of] its seed, and he changed his mind [to instead grow it] for the plant [itself] -- he tithes the seed and the plant. Mustard that he planted for [the purpose of] the plant, and he changed his mind [to instead grow it] for the seed -- he tithes the seed and the plant. They treated the plants [themselves] as permissible, the words of Rabbi Eliezer. Said Rabbi Yehoshua ben Kevusai, in my days, I did not venture to say to a person, "Go out and gather shoots of fenugreek or mustard or white beans and boil [them] in order to exempt them from tithes."*
+Coriander that he planted for [the purpose of] its seed, and he changed his mind [to instead grow it] for the plant [itself] -- he tithes the seed and the plant. Mustard that he planted for [the purpose of] the plant, and he changed his mind [to instead grow it] for the seed -- he tithes the seed and the plant. They treated the plants [themselves] as permissible, the words of Rabbi Eliezer. Said Rabbi Yehoshua ben Kevusai, in my days, I did not venture to say to a person, "Go out and gather shoots of fenugreek or mustard or white beans and boil [them] in order to exempt them from tithes."¹
+
+footnotes:
+¹ Note: The translation of "fenugreek ... from tithes" follows Minchat Yitzchak.
 
 
 ###### Tosefta Maasrot 3:8
@@ -541,7 +585,11 @@ Onions that took root -- this one with that one -- inside a box (i.e., a planter
 [גומות] הלוף בורר גסה גסה [ומניח בתוך ידו] דקה דקה הרי זה פטור [בארץ] ובכלי ה"ז חייב אר"ש בן אלעזר לא נחלקו ב"ש וב"ה על הבורר בארץ שהוא פטור ועל הבורר בכלי שהוא חייב על מה נחלקו על הבורר ביד שב"ש מחייבין וב"ה פוטרין.
 
 
-Arum [pods] in a storeroom* -- [if] he selects the large ones [or] the small ones [that are] inside his hand or on the ground*, behold, he is exempt, [but as to arum] in a vessel, behold, he is liable. Said Rabbi Shimon ben Elazar, Beit Shammai and Beit Hillel did not disagree about one who selects [arum] on the ground, that he is exempt, or about one who selects in a vessel, that he is liable. *About what did they disagree?* About one who selects [from that which is] in his hand -- that Beit Shammai deemed him liable and Beit Hillel exempted him.
+Arum [pods] in a storeroom¹ -- [if] he selects the large ones [or] the small ones [that are] inside his hand or on the ground², behold, he is exempt, [but as to arum] in a vessel, behold, he is liable. Said Rabbi Shimon ben Elazar, Beit Shammai and Beit Hillel did not disagree about one who selects [arum] on the ground, that he is exempt, or about one who selects in a vessel, that he is liable. *About what did they disagree?* About one who selects [from that which is] in his hand -- that Beit Shammai deemed him liable and Beit Hillel exempted him.
+
+footnotes:
+¹ הלוף שבגומות (see GR"A)
+² דקה דקה בארץ ובתוך ידו, see GR"A)
 
 
 ###### Tosefta Maasrot 3:12
@@ -574,7 +622,11 @@ One who [picks and] slices figs [to eat] but is watching over his field because 
 הזורה תבנו סתם ולקחו אחר [אפילו] להוציא הימנו פטור א"ר שמעון בן גמליאל מודין בית שמאי ובית הלל שלא ימכור אדם גדיש של תבואה ועביט של ענבים ומעטן של זיתים אלא לחבר ולעושה בטהרה מוכר לו חטים אע"פ שיודע בו שאינו גובל עיסתו בטהרה וכן בן לוי שנתמנו לו [עריסין ועושין בזיתים] הרי זה מפריש עשור זיתים ושמן טבל מתוך ביתו [אם אמר] מה שזיתים האלו ראויין לעשות מעשר בדרומן ותרו"מ בדרום דרומן.
 
 
-One who winnows his straw without the intention of selling it (סתם) -- even if another bought it in order to remove [the wheat kernels] from it, he is exempt. Said Rabban Shimon ben Gamaliel, Beit Shammai and Beit Hillel agree that a person should not sell a heap of produce or a large basket of grapes or a vat of olives except to a *chaver* or to one who prepares [food] in a state of purity, [but] he may sell wheat [without such concern] even though he knows that [the buyer] does not knead his dough in a state of purity. And so too a person should not give his neighbor a dish to cook or dough to bake for him unless he knows that [the neighbor] separates challah from it and prepares [the food] in a state of purity.* And so too a Levite who they appointed to pack olives in a vat *, behold, he separates a tenth. [If he has] certainly untithed olives [for] oil inside his house, he says, "Whichever of these olives is fit to process, [their] tithe is to their north, and the priestly portion of the tithe is to the north of their north."
+One who winnows his straw without the intention of selling it (סתם) -- even if another bought it in order to remove [the wheat kernels] from it, he is exempt. Said Rabban Shimon ben Gamaliel, Beit Shammai and Beit Hillel agree that a person should not sell a heap of produce or a large basket of grapes or a vat of olives except to a *chaver* or to one who prepares [food] in a state of purity, [but] he may sell wheat [without such concern] even though he knows that [the buyer] does not knead his dough in a state of purity. And so too a person should not give his neighbor a dish to cook or dough to bake for him unless he knows that [the neighbor] separates challah from it and prepares [the food] in a state of purity.¹ And so too a Levite who they appointed to pack olives in a vat ², behold, he separates a tenth. [If he has] certainly untithed olives [for] oil inside his house, he says, "Whichever of these olives is fit to process, [their] tithe is to their north, and the priestly portion of the tithe is to the north of their north."
+
+footnotes:
+¹ Note: The previous sentence ("And so too ... state of purity") is added in the printed editions and MS.
+² עטונין not עריסין ("espaliers") (see GR"A)
 
 
 ###### Tosefta Maasrot 3:15
@@ -618,5 +670,8 @@ What are "Cicilician beans" (Maasr. 5:8)? They are the large ones (אילו גס
 פירות לא הלכו בהן חכמים לא אחר הטעם ולא אחר הריח ולא אחר המראה ולא אחר הדמים אלא אחר הרוב בלבד ושאר זרעוני גינה כגון זרע קשואין ודלועין וזרע לפת וצנונות שאין נאכלין פטורין מן המעשרות ונלקחין מכל אדם בשביעית ר' יהודה אומר לא אמרו אלא זרעוני גינה בלבד רבי יוסי אומר אף זרעוני שדה כגון זרע אסטים [ובקיא].
 
 
-For fruits, the Sages did not consider either the taste or the smell or the appearance or the value, but only the plurality (i.e., if fruits are mixed, the obligation of tithing follows the status of the group which forms a plurality). And the other garden seeds, such as seeds of the cucumber, and the pumpkin, and the turnip or radish seed, [all of] which are not eaten, are exempt from tithes, and may be purchased by any person in the seventh year. Rabbi Yehuda says, they *only* spoke about garden seeds (i.e., the Sages subjected these seeds to tithes, and not edible seeds such as mustard seeds). Rabbi Yosei says, even seeds of the field, such as the seed of the *isatis** and the vetch.
+For fruits, the Sages did not consider either the taste or the smell or the appearance or the value, but only the plurality (i.e., if fruits are mixed, the obligation of tithing follows the status of the group which forms a plurality). And the other garden seeds, such as seeds of the cucumber, and the pumpkin, and the turnip or radish seed, [all of] which are not eaten, are exempt from tithes, and may be purchased by any person in the seventh year. Rabbi Yehuda says, they *only* spoke about garden seeds (i.e., the Sages subjected these seeds to tithes, and not edible seeds such as mustard seeds). Rabbi Yosei says, even seeds of the field, such as the seed of the *isatis*¹ and the vetch.
+
+footnotes:
+¹ אִסָּטִיס, a plant producing a blue dye
 

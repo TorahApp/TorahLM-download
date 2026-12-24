@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897 (Segments: 687, License: CC0)
 
-Version (En): Sefaria Community Translation (Segments: 22)
+Version (En): Sefaria Community Translation (Segments: 21)
 
 
 ## Introduction
@@ -4280,9 +4280,6 @@ Anyone who benefits from this world without a blessing is as if they are robbing
 
 
 **עֲתִידִין כָּל בַּחוּרֵי יִשְׂרָאֵל שֶׁלֹּא טָעֲמוּ טַעַם חֵטְא, שֶׁיִּתְּנוּ רֵיחַ כַּלְּבָנוֹן.** נראה לי בס"ד לְּבָנוֹן רמז לאור מקיף בסוד לְבֹנָה זַכָּה האמור בסמני קטורת, שהיא כנגד אור מקיף, וידוע כי אור מקיף אין הקליפות יכולים להנות ממנו בשום זמן ועידן, ולכן בַּחוּרֵי יִשְׂרָאֵל שלא נתנו שליטה ליצר הרע עליהם יהיה להם רֵיחַ כַּלְּבָנוֹן, הוא אור מקיף שאין שליטה לחיצונים בו, ולזה אמר (הושע יד, ז) וִיהִי כַזַּיִת הוֹדוֹ, על דרך מה שאמרו בזוהר הקדוש בפסוק (תהלים קכח, ג) בָּנֶיךָ כִּשְׁתִלֵי זֵיתִים, מה זית דא בין בסוותא בין בקייטא לא אתאבידו טרפו, ולזה ידמה אור מקיף דבין ישראל עושים רצונו של מקום בין אם אין עושים לא יוכלו החיצונים להנות ממנו, מה שאין כן או"פ זה תלוי במעשה התחתונים.
-
-
-« À l’avenir, tous les jeunes gens d’Israël qui n’ont jamais goûté au péché dégageront un parfum comme celui du Liban. »Il me semble, avec l’aide du Ciel (בס״ד), que le mot Liban (לבנון) est une allusion à la lumière environnante (or makif), selon le secret de la « pure encens » (לבונה זכה), mentionnée dans les ingrédients de l'encens du Temple, et qui correspond à la lumière environnante.Or il est connu que la lumière environnante est telle que les forces du mal (les klipot) ne peuvent en profiter en aucune époque ni circonstance.C’est pourquoi, les jeunes d’Israël qui n’ont pas laissé le mauvais penchant (yétser hara) dominer sur eux, auront en eux le parfum du Liban — c’est-à-dire une lumière environnante sur laquelle les forces extérieures n’ont aucun pouvoir. C’est à cela que fait allusion le verset (Hoshéa 14,7) : « Sa splendeur sera comme celle de l’olivier » —selon ce que dit le Zohar haKadosh à propos du verset (Téhilim 128,3) : « Tes enfants comme des plants d’olivier » —de même que l’olivier conserve son feuillage aussi bien en hiver qu’en été, sans jamais perdre ses feuilles, ainsi en est-il de la lumière environnante : que les enfants d’Israël fassent ou non la volonté de Dieu, les forces du mal ne peuvent en tirer profit. Ce qui n’est pas le cas de la lumière intérieure (or pnimi), qui depend, elle, des actes des hommes d’en bas
 
 
 ###### Ben Yehoyada on Berakhot 43b:3

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Gerlitz edition, published by Oraita (Segments: 361, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 4)
+Version (En): Sefaria Community Translation (Segments: 2)
 
 
 ## Daf 2a
@@ -204,9 +204,6 @@ Version (En): Sefaria Community Translation (Segments: 4)
 
 
 **מסייע ליה לרבי יוחנן דאמר רבי יוחנן אי זהו בן העולם הבא, זה הסומך גאולה לתפלה.** ואיכא למידק אנן דעבדינן כמאן, דהא מפסיקים בפסוקי דברוך ה' לעולם ויראו עינינו וחותמין בה ואומרין קדיש אחריה. ועל כן נמנעו הרבה מן הגדולים שלא לאומרם כל עיקר. וכן כתבו בתוס' בשם רבי שמואל ז"ל שלא היה אומרם כל עיקר. אבל מי שאומרם סומך על מה שאמרו לקמן (ברכות כז, ב) דתפלת ערבית רשות. ומכל מקום היא בעצמה הויא דבר של תימה שכיון שתקנו בה ברכה למה אינה פותחת בברוך, שהרי אינה סמוכה לברכות של קריאת שמע דתקנה היתה לומר פסוקים אלו שיש בהן שמונה עשר הזכרות מפני שבתי כנסיות שלהן היו רחוקין מן הישוב והיו מתיראין להתעכב שם עד לאחר תפלת ערבית, ולפיכך תקנו להם פסוקים אלו שיש בהן שמונה עשר הזכרות כנגד שמונה עשרה ברכות של שמונה עשרה, וכשהיו בבתיהם היו מתפללין שמונה עשרה. ועל כן יש לתמוה מפני מה לא פתחו בברכה שלאחריהן בברוך.
-
-
-Cela soutient l’opinion de Rabbi Yoḥanan, car Rabbi Yoḥanan a dit : « Qui est [digne] du monde futur ? Celui qui juxtapose la bénédiction de la Délivrance à la prière » (i.e., sommekh gueoula le-tefilla). Mais on peut objecter : selon qui agissons-nous, nous ? En effet, nous faisons une interruption par les versets de « Baroukh Hachem le-‘olam » et « Yir’ou ‘Einénou », et nous concluons avec une bénédiction, puis nous disons le Kaddish après cela. C’est pourquoi de nombreux grands maîtres se sont abstenus de les dire entièrement. C’est aussi ce qu’écrivent les Tosafot au nom de Rabbi Shmouel, de mémoire bénie, qui ne les disait pas du tout. Mais celui qui les dit s’appuie sur ce que dit la Guemara plus loin (Berakhot 27b), à savoir que la prière du soir est facultative (reshout). Néanmoins, cela reste étonnant en soi : puisqu’une bénédiction a été instituée à cet endroit, pourquoi ne commence-t-elle pas par la formule « Baroukh » ? Car elle n’est pas adjacente aux bénédictions du Shema‘ (elle n’est pas considérée comme une berakha semoukha le-ḥaverta). En effet, on a institué de dire ces versets — dans lesquels se trouvent dix-huit mentions du Nom divin — parce que leurs synagogues étaient éloignées des lieux d’habitation, et ils craignaient de rester sur place jusqu’après la prière du soir. C’est pourquoi on leur a institué ces versets, contenant dix-huit mentions du Nom divin, correspondant aux dix-huit bénédictions de la ‘Amida, et ensuite, chez eux, ils faisaient la ‘Amida. Dès lors, il est étonnant qu’on n’ait pas commencé la bénédiction qui suit ces versets par « Baroukh ».
 
 
 
@@ -2600,9 +2597,6 @@ The skins of pomegranates and their seeds are subject to the laws of Orlah, just
 
 
 **אמר מר זוטרא האי מאן דמורח באתרוגא או בחבושא מברך ברוך שנתן ריח טוב בפירות.** ואותן ורדים שאנו קורין רושאש כתב הראב"ד ז"ל שמברכין עליהן ריח טוב בפירות. ונראה דהוא הדין למריח במי ורדים שמימיהן כמותן, שהרי אפילו משחא כבישא דהיינו שמן שכובשין בתוכו בשמים וקולט הריח מן הבשמים בלבד מברכין עליו בורא עצי בשמים כל שכן זה שהוא מן הורד בעצמו. ואף על גב דאמרינן לעיל (ברכות לח, א) גבי דובשא דתמרי דלא מברכין עליה אלא שהכל, ולומר דלגבי ברכה אין היוצא מן הפירות כפרי עצמן, ואוקימנא כרבי יהושע דפטר דבש תמרים ויין תפוחים וחומץ סתוניות ושאר כל מי פירות של תרומה מחומש. התם הוא לגבי אכילתן, אבל בריחן לא והראיה ממשחא כבישא כדאמרן. ומצאתי לרב האי גאון ז"ל דבר, יראה ממנו כמו שכתבתי, שהוא ז"ל פירש: משחא כבישא כגון שומשמין שכובשין אותן עם ורד ועם בנפסנן ועם זולתן מעצי בשמים עד שמתיישן וקולט את הריח. עד כאן לשון גאון ז"ל. דאלמא אפילו שמן הקולט ריח הורד מברכין עליו בורא עצי בשמים כל שכן מי הורד בעצמן.
-
-
-Mar Zoutra a dit : Celui qui sent un étrog ou une pomme de coing récite la bénédiction : « Béni soit Celui qui a donné une bonne odeur aux fruits. » Et à propos des roses que nous appelons roshash, le Raavad z’’l a écrit qu’on récite sur elles la bénédiction « qui a donné une bonne odeur aux fruits ». Il semble que la même règle s’applique à celui qui sent de l’eau de rose, car leur eau est comme elles-mêmes. En effet, même une huile macérée (mashcha kevisha), c’est-à-dire une huile dans laquelle on a fait macérer des parfums et qui n’a absorbé que leur odeur, on récite sur elle la bénédiction « qui crée des arbres odoriférants » (boré atsé besamim), à plus forte raison pour de l’eau de rose qui provient directement de la rose elle-même. Et bien que nous disions plus haut (Berakhot 38a), à propos du miel de dattes, qu’on ne récite que la bénédiction shehakol dessus – ce qui indiquerait que, concernant les bénédictions, ce qui sort d’un fruit n’est pas équivalent au fruit lui-même – et que là-bas nous avons établi cela selon Rabbi Yehoshua, qui dispense le miel de dattes, le vin de pommes, le vinaigre de sorbier (stomlin), et les autres eaux de fruits issues de la térouma de la cinquième partie [de la valeur], ce n’est valable que pour ce qui concerne la consommation, mais non pour l’odeur. Et la preuve en est tirée de l’huile macérée mentionnée plus haut. Et j’ai trouvé une déclaration de Rav Haï Gaon z’’l qui confirme ce que j’ai dit. Il a expliqué ainsi : « Mashcha kevisha, c’est par exemple du sésame qu’on fait macérer avec des roses, du benzos (banafshan) et d’autres bois odoriférants jusqu’à ce qu’il vieillisse et absorbe l’odeur. » Fin de citation du Gaon z’’l. Il ressort de là que même une huile qui a seulement absorbé l’odeur de la rose nécessite la bénédiction boré atsé besamim, à plus forte raison l’eau de rose elle-même.
 
 
 

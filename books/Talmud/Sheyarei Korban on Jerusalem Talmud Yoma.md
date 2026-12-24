@@ -16,8 +16,6 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Piotrków, 1898-1900 (Segments: 125, License: Public Domain)
 
-Version (En): [fr] (Segments: 1)
-
 
 ## Chapter 1
 
@@ -958,9 +956,6 @@ Version (En): [fr] (Segments: 1)
 
 
 **היה זקן אחד וכו'.** ונראה דנדמה לו כזקן דכשהוא דן יושב כזקן וכן הוא בדניאל עד די אתה עתיק יומיא ודיניא יהב וגו' ויה"כ יומא דדינא הוא:
-
-
-« Il y avait un vieillard, etc. — Il semble qu’il [le Cohen Gadol] ait eu une vision [divine] sous l’apparence d’un vieillard, car lorsqu’Il juge, [Dieu] se manifeste comme un vieillard. Ainsi est-il dit dans le livre de Daniel : "Jusqu’à ce que vienne l’Ancien des jours (עתיק יומיא), et que le jugement soit rendu..." Et Yom Kippour est un jour de jugement (יומא דדינא). »
 
 
 

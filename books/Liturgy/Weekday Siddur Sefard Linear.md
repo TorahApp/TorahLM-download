@@ -285,10 +285,10 @@ accurately and with full intent,
 וְתַרְיַ"ג מִצְווֹת
 
 
-and the 613¹ of the Torah. This symbolizes the Talmudic statement (Maseches Nedarim 25a) that the wearing of *tzitzis* equals the observance of the whole Torah. commandments
+and the 613¹ commandments
 
 footnotes:
-¹ The numerical value of the word צִיצִית is 600 which, with the 8 threads and 5 knots of the צִיצִית itself, makes 613, the exact number of the mitzvos
+¹ The numerical value of the word צִיצִית is 600 which, with the 8 threads and 5 knots of the צִיצִית itself, makes 613, the exact number of the mitzvos of the Torah. This symbolizes the Talmudic statement (Maseches Nedarim 25a) that the wearing of tzitzis equals the observance of the whole Torah.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Upon Arising in the Morning 28
@@ -957,10 +957,10 @@ footnotes:
 וַיְ֒דַבֵּר יְהֹוָה אֶל־משֶׁה לֵּאמֹר: קַדֶּשׁ־לִי כָל־בְּכוֹר פֶּֽטֶר כָּל־רֶֽחֶם בִּבְ֒נֵי יִשְׂרָאֵל בָּאָדָם וּבַבְּ֒הֵמָה לִי הוּא: וַיֹּֽאמֶר משֶׁה אֶל־הָעָם זָכוֹר אֶת־הַיּוֹם הַזֶּה אֲשֶׁר יְצָאתֶם מִמִּצְרַֽיִם מִבֵּית עֲבָדִים כִּי בְּחֹֽזֶק יָד הוֹצִיא יְהֹוָה אֶתְ֒כֶם מִזֶּה וְלֹא יֵאָכֵל חָמֵץ: הַיּוֹם אַתֶּם יֹצְ֒אִים בְּחֹֽדֶשׁ הָאָבִיב: וְהָיָה כִי־יְבִיאֲךָ יְהֹוָה אֶל־אֶֽרֶץ הַכְּ֒נַעֲנִי וְהַחִתִּי וְהָאֱמֹרִי וְהַחִוּי וְהַיְ֒בוּסִי אֲשֶׁר נִשְׁבַּע לַאֲבֹתֶֽיךָ לָֽתֶת לָךְ אֶֽרֶץ זָבַת חָלָב וּדְבָשׁ וְעָבַדְתָּ אֶת־הָעֲבֹדָה הַזֹּאת בַּחֹֽדֶשׁ הַזֶּה: שִׁבְעַת יָמִים תֹּאכַל מַצֹּת וּבַיּוֹם הַשְּׁ֒בִיעִי חַג לַיהוָֹה: מַצּוֹת יֵאָכֵל אֵת שִׁבְעַת הַיָּמִים וְלֹא־יֵרָאֶה לְךָ חָמֵץ וְלֹא־יֵרָאֶה לְךָ שְׂאֹר בְּכָל־גְּבֻלֶֽךָ: וְהִגַּדְתָּ לְבִנְ֒ךָ בַּיּוֹם הַהוּא לֵאמֹר בַּֽעֲבוּר זֶה עָשָׂה יְהֹוָה לִי בְּצֵאתִי מִמִּצְרָֽיִם: וְהָיָה לְךָ לְאוֹת עַל־יָדְ֒ךָ וּלְ֒זִכָּרוֹן בֵּין עֵינֶֽיךָ לְמַֽעַן תִּֽהְיֶה תּוֹרַת יְהֹוָה בְּפִֽיךָ כִּי בְּיָד חֲזָקָה הוֹצִאֲךָ יְהֹוָה מִמִּצְרָֽיִם: וְשָׁמַרְתָּ אֶת־הַחֻקָּה הַזֹּאת לְמוֹעֲדָהּ מִיָּמִים יָמִֽימָה:
 
 
-Adonoy spoke to Moses, saying: "Sanctify unto me all the firstborn whatsoever opens the womb among the Children of Israel, both of man and beast is Mine." And Moses said to the people: "Remember this day on which you came out of Egypt, out of the house of bondage, for with a strong hand Adonoy brought you out from here, and [therefore] you must not eat *chametz.* This day you are departing, in the month of springtime. And it will be when Adonoy will bring you to the land of the Canaanites and the Hittites, and the Emorites, and the Hivites, and the Jebusites, which He swore to your fathers to give you, a land flowing with milk and honey, you shall perform this service in this month. Seven days, you shall eat matzos, and on the seventh day there shall be a festival [dedicated] to Adonoy. Matzos shall be eaten during these seven days, and no *chametz* and no leaven shall be seen in your possession within all your boundaries. And you shall relate to your son on that day, saying: ‘Because of this Adonoy acted on my behalf when I came out of Egypt. And it shall be for a sign upon your arm², affection for the mitzvah. and for a reminder between your eyes³ so that Adonoy's teaching will be [the words of] your mouth; for with a strong hand Adonoy brought you out of Egypt. And you shall keep this ordinance in its appointed time from year to year.
+Adonoy spoke to Moses, saying: "Sanctify unto me all the firstborn whatsoever opens the womb among the Children of Israel, both of man and beast is Mine." And Moses said to the people: "Remember this day on which you came out of Egypt, out of the house of bondage, for with a strong hand Adonoy brought you out from here, and [therefore] you must not eat *chametz.* This day you are departing, in the month of springtime. And it will be when Adonoy will bring you to the land of the Canaanites and the Hittites, and the Emorites, and the Hivites, and the Jebusites, which He swore to your fathers to give you, a land flowing with milk and honey, you shall perform this service in this month. Seven days, you shall eat matzos, and on the seventh day there shall be a festival [dedicated] to Adonoy. Matzos shall be eaten during these seven days, and no *chametz* and no leaven shall be seen in your possession within all your boundaries. And you shall relate to your son on that day, saying: ‘Because of this Adonoy acted on my behalf when I came out of Egypt. And it shall be for a sign upon your arm² and for a reminder between your eyes³ so that Adonoy's teaching will be [the words of] your mouth; for with a strong hand Adonoy brought you out of Egypt. And you shall keep this ordinance in its appointed time from year to year.
 
 footnotes:
-² It is customary here, to touch the tefillin of the arm with the tallis or hand. Some then kiss the tallis or hand as an act of chivuv mitzvah
+² It is customary here, to touch the tefillin of the arm with the tallis or hand. Some then kiss the tallis or hand as an act of chivuv mitzvah, affection for the mitzvah.
 ³ It is customary here, to touch the tefillin of the head. See previous note.
 
 
@@ -972,10 +972,10 @@ footnotes:
 וְהָיָה כִּי־יְבִאֲךָ יְהֹוָה אֶל־אֶֽרֶץ הַכְּ֒נַעֲנִי כַּאֲשֶׁר נִשְׁבַּע לְךָ וְלַאֲבֹתֶֽיךָ וּנְ֒תָנָהּ לָךְ: וְהַעֲבַרְתָּ כָל־פֶּֽטֶר־רֶֽחֶם לַֽיהוָֹה וְכָל פֶּֽטֶר שֶֽׁגֶר בְּהֵמָה אֲשֶׁר יִהְיֶה לְךָ הַזְּ֒כָרִים לַיהוָֹה: וְכָל־פֶּֽטֶר חֲמֹר תִּפְדֶּה בְשֶׂה וְאִם־לֹא תִפְדֶּה וַעֲרַפְתּוֹ וְכֹל בְּכוֹר אָדָם בְּבָנֶֽיךָ תִּפְדֶּה: וְהָיָה כִּי־יִשְׁאָלְ֒ךָ בִנְ֒ךָ מָחָר לֵאמֹר מַה־זֹּאת וְאָמַרְתָּ אֵלָיו בְּחֹֽזֶק יָד הוֹצִיאָֽנוּ יְהֹוָה מִמִּצְרַֽיִם מִבֵּית עֲבָדִים: וַיְ֒הִי כִּי־הִקְשָׁה פַרְעֹה לְשַׁלְּ֒חֵנוּ וַיַּהֲרֹג יְהֹוָה כָּל־בְּכוֹר בְּאֶֽרֶץ מִצְרַֽיִם מִבְּֽ֒כֹר אָדָם וְעַד־בְּכוֹר בְּהֵמָה עַל־כֵּן אֲנִי זֹבֵֽחַ לַֽיהוָֹה כָּל־פֶּֽטֶר רֶֽחֶם הַזְּ֒כָרִים וְכָל־בְּכוֹר בָּנַי אֶפְדֶּה: וְהָיָה לְאוֹת עַל־יָדְ֒כָה וּלְ֒טוֹטָפֹת בֵּין עֵינֶֽיךָ כִּי בְּחֹֽזֶק יָד הוֹצִיאָֽנוּ יְהֹוָה מִמִּצְרָֽיִם:
 
 
-And it will be, when Adonoy will bring you to the land of the Canaanites as He swore unto you and to your fathers, and will have given it to you. Then you shall bring to Adonoy every one that opens the womb, and every firstling that is dropped by cattle that belong to you, the males shall belong to Adonoy, The firstling of a donkey you shall redeem with a lamb; and if you do not redeem it, then you must kill it by breaking its neck. You must redeem every firstborn of man among your children. And it will be when your son asks you in future times, saying: ‘What is this?' You shall say to him: ‘With a strong hand Adonoy brought us out of Egypt, out of the house of bondage. And it was when Pharaoh unyieldingly refused to let us go, that Adonoy killed all the firstborn in the land of Egypt, from the firstborn of man, to the firstborn of beast; therefore I sacrifice to Adonoy all that opens the womb that are males, and every firstborn of my sons, I redeem.' And it shall be a sign upon your arm,⁴, affection for the mitzvah. and for *totafos* between your eyes,⁵ for with a strong hand, Adonoy brought us out of Egypt.
+And it will be, when Adonoy will bring you to the land of the Canaanites as He swore unto you and to your fathers, and will have given it to you. Then you shall bring to Adonoy every one that opens the womb, and every firstling that is dropped by cattle that belong to you, the males shall belong to Adonoy, The firstling of a donkey you shall redeem with a lamb; and if you do not redeem it, then you must kill it by breaking its neck. You must redeem every firstborn of man among your children. And it will be when your son asks you in future times, saying: ‘What is this?' You shall say to him: ‘With a strong hand Adonoy brought us out of Egypt, out of the house of bondage. And it was when Pharaoh unyieldingly refused to let us go, that Adonoy killed all the firstborn in the land of Egypt, from the firstborn of man, to the firstborn of beast; therefore I sacrifice to Adonoy all that opens the womb that are males, and every firstborn of my sons, I redeem.' And it shall be a sign upon your arm,⁴ and for *totafos* between your eyes,⁵ for with a strong hand, Adonoy brought us out of Egypt.
 
 footnotes:
-⁴ It is customary here, to touch the tefillin of the arm with the tallis or hand. Some then kiss the tallis or hand as an act of chivuv mitzvah
+⁴ It is customary here, to touch the tefillin of the arm with the tallis or hand. Some then kiss the tallis or hand as an act of chivuv mitzvah, affection for the mitzvah.
 ⁵ It is customary here, to touch the tefillin of the head. See previous note.
 
 
@@ -4526,10 +4526,10 @@ In his hand he took
 אֶת־הָאֵשׁ וְאֶת־הַמַּאֲכֶֽלֶת
 
 
-the fire and the knife,⁶ (root: אכל = to eat) which means that it renders meat fit for eating through slaughtering the animal. Another interpretation is: his knife is called *ma’acheles*because we still enjoy (eat) the reward of Abraham’s virtue when he agreed to use it to slaughter his son.—*Rashi*
+the fire and the knife,⁶
 
 footnotes:
-⁶ The Hebrew word is ma’acheles
+⁶ The Hebrew word is ma’acheles (root: אכל = to eat) which means that it renders meat fit for eating through slaughtering the animal. Another interpretation is: his knife is called ma’acheles because we still enjoy (eat) the reward of Abraham’s virtue when he agreed to use it to slaughter his son.—Rashi
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Akeidah (The Binding of Isaac) 47
@@ -8531,10 +8531,10 @@ And Adonoy spoke to Moses to say:
 צַו אֶת־בְּנֵי יִשְׂרָאֵל
 
 
-Command the Children of Israel,¹, under which representatives of all 12 tribes were always present when these sacrifices were offered. These representatives were rotated each week.
+Command the Children of Israel,¹
 
 footnotes:
-¹ Kohanim, Levites and Israelites were to be present at the offering of the two daily public burnt-offerings. The Sages instituted the program of Ma’amodos
+¹ Kohanim, Levites and Israelites were to be present at the offering of the two daily public burnt-offerings. The Sages instituted the program of Ma’amodos, under which representatives of all 12 tribes were always present when these sacrifices were offered. These representatives were rotated each week.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Korban Tamid (Daily Offering) 20
@@ -8721,10 +8721,10 @@ offer in the afternoon.
 וַֽעֲשִׂירִית הָאֵיפָה סֹֽלֶת
 
 
-And a tenth of an *ephah*² is the equivalent of 43-⅕ eggs. of fine flour
+And a tenth of an *ephah*² of fine flour
 
 footnotes:
-² One-tenth of an ephah
+² One-tenth of an ephah is the equivalent of 43-⅕ eggs.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Korban Tamid (Daily Offering) 37
@@ -8757,10 +8757,10 @@ mixed with oil of crushed [olives]
 רְבִיעִת הַהִין:
 
 
-measuring one-fourth of a *hin.*³ is a liquid measure containing 12 *logs*, of which each *log* is approximately 6 eggs.
+measuring one-fourth of a *hin.*³
 
 footnotes:
-³ The hin
+³ The hin is a liquid measure containing 12 logs, of which each log is approximately 6 eggs.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Korban Tamid (Daily Offering) 40
@@ -9231,10 +9231,10 @@ a compound mixed by a compounder,
 מְמֻלָּח טָהוֹר קֹֽדֶשׁ:
 
 
-salted,² is rendered by Onkelos as mixed, to indicate that the spices should be well mixed together.—*Rashi* undefiled, and holy.
+salted,² undefiled, and holy.
 
 footnotes:
-² The Hebrew word, memulach
+² The Hebrew word, memulach is rendered by Onkelos as mixed, to indicate that the spices should be well mixed together.—Rashi
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ketores (Incense Offering) 10
@@ -9446,10 +9446,10 @@ Three hundred and sixty-eight
 מָנִים הָיוּ בָהּ,
 
 
-*manim*⁴ is a weight; plural, *manim*. were comprised therein,
+*manim*⁴ were comprised therein,
 
 footnotes:
-⁴ A maneh
+⁴ A maneh is a weight; plural, manim.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ketores (Incense Offering) 31
@@ -9757,10 +9757,10 @@ and 11) nine of cinnamon.
 בֹּרִית כַּרְשִׁינָה תִּשְׁעָה קַבִּין,
 
 
-[Also used in the incense compound were:] Nine *kabin*⁵ is a sixth of a *se’ah*. of Carshina lye,
+[Also used in the incense compound were:] Nine *kabin*⁵ of Carshina lye,
 
 footnotes:
-⁵ A kab
+⁵ A kab is a sixth of a se’ah.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ketores (Incense Offering) 59
@@ -10072,10 +10072,10 @@ the water of Raglayim into the Temple
 מִפְּנֵי הַכָּבוֹד:
 
 
-because it would be disrespectful.¹¹ (lit., water from the feet) is a euphemism for urine, it would have been disrespectful to use this water in the Temple. Others hold that the term “waters of Raglayim” actually refers to urine, which could have been used as a soaking agent were it not indecent to bring it into a sacred place.—*Kol Bo*
+because it would be disrespectful.¹¹
 
 footnotes:
-¹¹ Since Mei Raglayim
+¹¹ Since Mei Raglayim (lit., water from the feet) is a euphemism for urine, it would have been disrespectful to use this water in the Temple. Others hold that the term “waters of Raglayim” actually refers to urine, which could have been used as a soaking agent were it not indecent to bring it into a sacred place.—Kol Bo
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ketores (Incense Offering) 86
@@ -10155,10 +10155,10 @@ footnotes:
 פִּטְּ֒מָהּ לַחֲצָאִין
 
 
-If half¹³ instead of 368. the quantity of incense was prepared
+If half¹³ the quantity of incense was prepared
 
 footnotes:
-¹³ 184 manim
+¹³ 184 manim instead of 368.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ketores (Incense Offering) 93
@@ -10326,10 +10326,10 @@ Bar Kappara says,
 אַחַת לְשִׁשִּׁים אוֹ לְשִׁבְעִים שָׁנָה
 
 
-Once in sixty or seventy years¹⁵ from which he took two handfuls each Yom Kippur.
+Once in sixty or seventy years¹⁵
 
 footnotes:
-¹⁵ The exact number of years varied with the size of the hands of the High Priests over the years, for the surplus was what remained of these three manim
+¹⁵ The exact number of years varied with the size of the hands of the High Priests over the years, for the surplus was what remained of these three manim from which he took two handfuls each Yom Kippur.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ketores (Incense Offering) 108
@@ -11811,10 +11811,10 @@ without blemish.
 וּשְׁלשָׁה עֶשְׂרֹנִים סֹֽלֶת
 
 
-And three-tenths [of an *epha*²⁶ is a measure in volume equal to the displacement of:129-3/5 eggs.] of fine flour
+And three-tenths [of an *epha*²⁶] of fine flour
 
 footnotes:
-²⁶ Three-tenths of an ephah
+²⁶ Three-tenths of an ephah is a measure in volume equal to the displacement of:129-3/5 eggs.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ketores (Incense Offering) 243
@@ -11847,10 +11847,10 @@ for each bullock;
 וּשְׁ֒נֵי עֶשְׂרֹנִים סֹֽלֶת
 
 
-and two-tenths²⁷ is the equivalent of 86-⅖ eggs. of fine flour
+and two-tenths²⁷ of fine flour
 
 footnotes:
-²⁷ Two-tenths of an ephah
+²⁷ Two-tenths of an ephah is the equivalent of 86-⅖ eggs.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ketores (Incense Offering) 246
@@ -11883,10 +11883,10 @@ for the one ram.
 וְעִשָּׂרֹן עִשָּׂרוֹן סֹֽלֶת
 
 
-And one-tenth²⁸ is the equivalent of 43-⅕ eggs. of fine flour each
+And one-tenth²⁸ of fine flour each
 
 footnotes:
-²⁸ One-tenth of an ephah
+²⁸ One-tenth of an ephah is the equivalent of 43-⅕ eggs.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ketores (Incense Offering) 249
@@ -11952,10 +11952,10 @@ Their libations shall be:
 חֲצִי הַהִין יִהְיֶה לַפָּר
 
 
-half a *hin*²⁹ is a liquid measure containing 12 *logs*, of which each *log* is approximately 6 eggs. for [each] bullock,
+half a *hin*²⁹ for [each] bullock,
 
 footnotes:
-²⁹ The hin
+²⁹ The hin is a liquid measure containing 12 logs, of which each log is approximately 6 eggs.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ketores (Incense Offering) 255
@@ -12331,7 +12331,7 @@ The bullocks that are burned entirely,
 and the he-goats that are burned entirely,³⁷
 
 footnotes:
-³⁷ A bullock was brought as a burnt-offering in one of two cases:It was brought as an atonement when the entire nation sinned unknowingly, as a result of an erroneous ruling by the Sanhedrin, Supreme Court; it was brought by the Kohein Gadol when he sinned unknowingly as a result of an erroneous interpretation of the law on his part.A he-goat was brought as an atonement when the king sinned in similar circumstances, or when an entire tribe committed an idolatrous sin.
+³⁷ A bullock was brought as a burnt-offering in one of two cases: It was brought as an atonement when the entire nation sinned unknowingly, as a result of an erroneous ruling by the Sanhedrin, Supreme Court; it was brought by the Kohein Gadol when he sinned unknowingly as a result of an erroneous interpretation of the law on his part. A he-goat was brought as an atonement when the king sinned in similar circumstances, or when an entire tribe committed an idolatrous sin.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ketores (Incense Offering) 289
@@ -13162,10 +13162,10 @@ footnotes:
 אֲשַׁם מְצוֹרָע
 
 
-the guilt-offering of a *metzora,*⁵¹ when he was cured and declared undefiled by the Kohein.
+the guilt-offering of a *metzora,*⁵¹
 
 footnotes:
-⁵¹ This offering was brought by the metsora
+⁵¹ This offering was brought by the metsora when he was cured and declared undefiled by the Kohein.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ketores (Incense Offering) 361
@@ -14563,10 +14563,10 @@ and in earlier years.
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Kaddish d'Rabanan 5
@@ -14776,10 +14776,10 @@ above (*Ten Days of Penitence:* far above)
 מִן כָּל בִּרְכָתָא וְשִׁירָתָא,
 
 
-all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14.
+all the blessings and hymns,⁶
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Kaddish d'Rabanan 23
@@ -15458,10 +15458,10 @@ and do not harm My prophets."
 שִֽׁירוּ לַיהוָֹה כָּל־הָאָֽרֶץ
 
 
-Sing to Adonoy all the earth,⁹ maintains that this verse directs Jewry to sing to God in all the lands in which they are dispersed during their exile. *Tzelosa d'Avrohom* understands the verse to direct all the nations of the earth to sing to God.
+Sing to Adonoy all the earth,⁹
 
 footnotes:
-⁹ Siach Yitzchok
+⁹ Siach Yitzchok maintains that this verse directs Jewry to sing to God in all the lands in which they are dispersed during their exile. Tzelosa d'Avrohom understands the verse to direct all the nations of the earth to sing to God.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Hodu 39
@@ -15472,10 +15472,10 @@ footnotes:
 בַּשְּׂ֒רוּ מִיּוֹם־אֶל־יוֹם יְשׁוּעָתוֹ:
 
 
-proclaim His deliverance from day to day.¹⁰ experience.—*Tzelosa d'Avrohom*
+proclaim His deliverance from day to day.¹⁰
 
 footnotes:
-¹⁰ a) We are to proclaim our deliverance by God even 7 day; b) We are to proclaim that our deliverance by God is a daily
+¹⁰ a) We are to proclaim our deliverance by God even 7 day; b) We are to proclaim that our deliverance by God is a daily experience.—Tzelosa d'Avrohom
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Hodu 40
@@ -15632,10 +15632,10 @@ prostrate yourselves before Adonoy
 בְּהַדְרַת־קֹֽדֶשׁ:
 
 
-in the splendor of holiness.¹² understands this as the “holy splendor” of God's Sanctuary. *Tzelosa d'Avrohom* sees it as the splendor and joy of worship before God, as contrasted with secular, frivolous manifestations of beauty and splendor.
+in the splendor of holiness.¹²
 
 footnotes:
-¹² Etz Yosef
+¹² Etz Yosef understands this as the “holy splendor” of God's Sanctuary. Tzelosa d'Avrohom sees it as the splendor and joy of worship before God, as contrasted with secular, frivolous manifestations of beauty and splendor.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Hodu 54
@@ -15690,10 +15690,10 @@ The heavens will rejoice,
 וְתָגֵל הָאָֽרֶץ
 
 
-the earth will exult,¹³ (rejoicing) describes one's feelings at a new experience of happiness, whereas *gila*(exultation) describes the feeling one experiences over an ongoing situation of joy. Since there is nothing new on the earth ואין כל־חדש תחת השמש (Koheles 1:9), it is said the earth will exult (*gila);*but the heavens will rejoice (*simcha*) because there is חידוש in the heavens.—*Vilna Gaon*
+the earth will exult,¹³
 
 footnotes:
-¹³ Simcha
+¹³ Simcha (rejoicing) describes one's feelings at a new experience of happiness, whereas gila (exultation) describes the feeling one experiences over an ongoing situation of joy. Since there is nothing new on the earth ואין כל־חדש תחת השמש (Koheles 1:9), it is said the earth will exult (gila); but the heavens will rejoice (simcha) because there is חידוש in the heavens.—Vilna Gaon
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Hodu 59
@@ -16129,10 +16129,10 @@ footnotes:
 תְּנוּ עֹז לֵאלֹהִים
 
 
-Give might to God,²⁰and others hold that since God's actions are a reflection of Israel's deeds, the latter are, in a sense, the source of His might. Thus when Israel follows the wishes of God, they give might to Him.
+Give might to God,²⁰
 
 footnotes:
-²⁰ Attribute your victories to God's might rather than to your own.—Siach Yitzchok. Rashbam
+²⁰ Attribute your victories to God's might rather than to your own.—Siach Yitzchok. Rashbam and others hold that since God's actions are a reflection of Israel's deeds, the latter are, in a sense, the source of His might. Thus when Israel follows the wishes of God, they give might to Him.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Hodu 98
@@ -16176,10 +16176,10 @@ You are awesome, God,
 מִמִּקְדָּשֶֽׁיךָ
 
 
-from Your Sanctuaries,²¹ The Talmud (*Maseches Zevachim* 115b) notes that the word ממקדשיך may also be read ממקדשיך, *from Your holy people*, indicating that God is especially demanding of the most adherent to the Torah. When this occurs, the world is filled with awe and fear of God.
+from Your Sanctuaries,²¹
 
 footnotes:
-²¹ There is a spiritual Temple in the heavens which corresponds to the Temple on earth.—Radak.
+²¹ There is a spiritual Temple in the heavens which corresponds to the Temple on earth.—Radak. The Talmud (Maseches Zevachim 115b) notes that the word ממקדשיך may also be read ממקדשיך, from Your holy people, indicating that God is especially demanding of the most adherent to the Torah. When this occurs, the world is filled with awe and fear of God.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Hodu 102
@@ -16383,10 +16383,10 @@ and bless Your inheritance,
 וּרְעֵם וְנַשְּׂ֒אֵם עַד־הָעוֹלָם:
 
 
-tend them and uplift them forever.²⁴ understands David to be asking God to raise the People of Israel above their enemies. *Ibn Ezra* says that God is being asked to act like a shepherd who brings his flock to high ground to save them from beasts of prey.
+tend them and uplift them forever.²⁴
 
 footnotes:
-²⁴ Radak
+²⁴ Radak understands David to be asking God to raise the People of Israel above their enemies. Ibn Ezra says that God is being asked to act like a shepherd who brings his flock to high ground to save them from beasts of prey.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Hodu 120
@@ -16532,10 +16532,10 @@ Who brought you up from the land of Egypt;
 הַרְחֶב־פִּֽיךָ וַאֲמַלְאֵֽהוּ:
 
 
-open your mouth wide, and I will fill it.²⁶ The Jerusalem Talmud (*Maseches Taanis* 3:6) indicates that the more one requests God׳s providence—the “wider he opens his mouth"—the more he shows his belief in God's ability to provide all of man's needs.
+open your mouth wide, and I will fill it.²⁶
 
 footnotes:
-²⁶ Request all that you desire and I will fulfill every request.—Ibn Ezra.
+²⁶ Request all that you desire and I will fulfill every request.—Ibn Ezra. The Jerusalem Talmud (Maseches Taanis 3:6) indicates that the more one requests God׳s providence—the “wider he opens his mouth"—the more he shows his belief in God's ability to provide all of man's needs.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Hodu 133
@@ -16676,10 +16676,10 @@ I will exalt You, Adonoy,
 כִּי דִלִּיתָֽנִי
 
 
-for You have upheld me,² writes that the Hebrew word דליתני is an expression used to describe either a down-trodden or an uplifted state. The downtrodden state of the Jewish people is actually part of their uplifting says the *Sfas Emes,* as it is said, “when I was brought low, He delivered me” (Psalms 116:6). “My downtrodden state was the cause of my salvation,” proclaims David, just as when one lowers a bucket (דלי) into a well in order to bring up the water.
+for You have upheld me,²
 
 footnotes:
-² Radak
+² Radak writes that the Hebrew word דליתני is an expression used to describe either a down-trodden or an uplifted state. The downtrodden state of the Jewish people is actually part of their uplifting says the Sfas Emes, as it is said, “when I was brought low, He delivered me” (Psalms 116:6). “My downtrodden state was the cause of my salvation,” proclaims David, just as when one lowers a bucket (דלי) into a well in order to bring up the water.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Mizmor Shir 7
@@ -18160,10 +18160,10 @@ footnotes:
 יְהֹוָה זִכְרְ֒ךָ לְדֹר־וָדֹר:
 
 
-Adonoy, Your Mention⁴ In this world God's name is only *written* as *Y-H-V-H*but is pronouced *Adonoy.* In the future world, however, God's Name will be pronounced as it is written. Thus the Psalmist means: “Your Name is eternal, but Your mention is solely from generation to generation.—*Siach Yitzchok* is for generations.⁵
+Adonoy, Your Mention⁴ is for generations.⁵
 
 footnotes:
-⁴ God's “mention” is the name spelled Alef-Daled-Nun-Yud.
+⁴ God's “mention” is the name spelled Alef-Daled-Nun-Yud. In this world God's name is only written as Y-H-V-H but is pronouced Adonoy. In the future world, however, God's Name will be pronounced as it is written. Thus the Psalmist means: “Your Name is eternal, but Your mention is solely from generation to generation.—Siach Yitzchok
 ⁵ Psalms 135:13.
 
 
@@ -19088,10 +19088,10 @@ Adonoy is near to all who call upon Him,
 לְכֹל אֲשֶׁר יִקְרָאֻֽהוּ בֶאֱמֶת:
 
 
-to all who call upon Him in truth.¹⁰ by those who call upon Him in truth, who truly mean to have God enter into their lives.—*S.R. Hirsch*
+to all who call upon Him in truth.¹⁰
 
 footnotes:
-¹⁰ He is near to all who call upon Him, but His nearness can be perceived only
+¹⁰ He is near to all who call upon Him, but His nearness can be perceived only by those who call upon Him in truth, who truly mean to have God enter into their lives.—S.R. Hirsch
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei 49
@@ -19113,10 +19113,10 @@ The will of those who fear Him, He fulfills;
 וְאֶת־שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם:
 
 
-He hears their cry and delivers them.¹¹ all who cry unto Him in truth. He *answers* those who fear Him, who subject their desires to His will.—*Siach Yitzchok*
+He hears their cry and delivers them.¹¹
 
 footnotes:
-¹¹ While God hears
+¹¹ While God hears all who cry unto Him in truth. He answers those who fear Him, who subject their desires to His will.—Siach Yitzchok
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei 51
@@ -19204,10 +19204,10 @@ from now forever.
 הַלְ֒לוּיָהּ:
 
 
-Praise God.¹² the word הללויה is not connected to the preceding verse.
+Praise God.¹²
 
 footnotes:
-¹² Psalms 115:18. You should pause between עולם and הללויה. Similarly, in all the Psalms,
+¹² Psalms 115:18. You should pause between עולם and הללויה. Similarly, in all the Psalms, the word הללויה is not connected to the preceding verse.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei 60
@@ -19298,10 +19298,10 @@ in man who has no [power of] deliverance.
 יָשֻׁב לְאַדְמָתוֹ
 
 
-he returns to his earth;¹⁴ of all the world they are the one possession which is guaranteed to him.—*S.R. Hirsch*
+he returns to his earth;¹⁴
 
 footnotes:
-¹⁴ Only the four cubits of ground which will receive him one day are his;
+¹⁴ Only the four cubits of ground which will receive him one day are his; of all the world they are the one possession which is guaranteed to him.—S.R. Hirsch
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei 68
@@ -19982,10 +19982,10 @@ He declares His word to Jacob,
 חֻקָּיו וּמִשְׁפָּטָיו לְיִשְׂרָאֵל:
 
 
-His statutes and His laws to Israel.²²statutes which confine the physical, sensual aspects of man within the bounds of moral purity, and also *mishpotim,* laws which govern communal life. Among the nations, law is determined by the views they hold at a given time and place concerning the needs of a society, and so their laws are based on expediency.—*S.R. Hirsch*
+His statutes and His laws to Israel.²²
 
 footnotes:
-²² Israel is the receiver and preserver of God's divine Law, the Torah, which includes chukim,
+²² Israel is the receiver and preserver of God's divine Law, the Torah, which includes chukim, statutes which confine the physical, sensual aspects of man within the bounds of moral purity, and also mishpotim, laws which govern communal life. Among the nations, law is determined by the views they hold at a given time and place concerning the needs of a society, and so their laws are based on expediency.—S.R. Hirsch
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei 129
@@ -20178,10 +20178,10 @@ for as long as the world exists;
 חָק־נָתַן וְלֹא יַעֲבוֹר:
 
 
-He decreed it and it is unalterable.²⁵ the verse might also be translated “He issued a decree which will not pass away,” for God's *decree* is permanent and immutable.
+He decreed it and it is unalterable.²⁵
 
 footnotes:
-²⁵ None of the heavenly bodies transgresses the Divine decree about its functions in the role for which it was created. The sun never violates its mandate to serve by day or the moon by night. According to Ibn Ezra,
+²⁵ None of the heavenly bodies transgresses the Divine decree about its functions in the role for which it was created. The sun never violates its mandate to serve by day or the moon by night. According to Ibn Ezra, the verse might also be translated “He issued a decree which will not pass away,” for God's decree is permanent and immutable.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei 147
@@ -20324,10 +20324,10 @@ Young men and also maidens,
 זְקֵנִים עִם־נְעָרִים:
 
 
-elders together with lads.²⁶ while the young men must be separated from the maidens. In the Temple separate facilities were erected for the women. So too must there be separate seating in our synagogues.
+elders together with lads.²⁶
 
 footnotes:
-²⁶ Elders and youngsters praise God together
+²⁶ Elders and youngsters praise God together while the young men must be separated from the maidens. In the Temple separate facilities were erected for the women. So too must there be separate seating in our synagogues.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei 160
@@ -20476,10 +20476,10 @@ Israel will rejoice in its Maker;
 בְּנֵי־צִיּוֹן יָגִֽילוּ בְמַלְכָּם:
 
 
-the children of Zion will exult in their King.²⁹ is the nation as a whole, the *children of Zion* are the elite of the people.—*Seporno*
+the children of Zion will exult in their King.²⁹
 
 footnotes:
-²⁹ Israel
+²⁹ Israel is the nation as a whole, the children of Zion are the elite of the people.—Seporno
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei 174
@@ -20769,10 +20769,10 @@ according to the abundance of His greatness.
 הַלְ֒לֽוּהוּ בְּתֵֽקַע שׁוֹפָר
 
 
-Praise Him with the blowing of the *shofar*;³⁵ is the solemn instrument which awakens and calls us to God.—*S.R. Hirsch*
+Praise Him with the blowing of the *shofar*;³⁵
 
 footnotes:
-³⁵ The shofar
+³⁵ The shofar is the solemn instrument which awakens and calls us to God.—S.R. Hirsch
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei 200
@@ -20783,10 +20783,10 @@ footnotes:
 הַלְ֒לֽוּהוּ בְּנֵֽבֶל וְכִנּוֹר:
 
 
-praise Him with lyre and harp.³⁶.—*S.R. Hirsch*
+praise Him with lyre and harp.³⁶
 
 footnotes:
-³⁶ Lyre and harp are instruments which express man's meditation upon God
+³⁶ Lyre and harp are instruments which express man's meditation upon God.—S.R. Hirsch
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei 201
@@ -20894,10 +20894,10 @@ Let every soul praise God.
 הַלְ֒לוּיָהּ:
 
 
-Praise God.⁴⁰.—*Avudraham*
+Praise God.⁴⁰
 
 footnotes:
-⁴⁰ This verse is repeated to mark the end of the psalms included in the Pesukei Dezimrah
+⁴⁰ This verse is repeated to mark the end of the psalms included in the Pesukei Dezimrah.—Avudraham
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei 211
@@ -20980,10 +20980,10 @@ God of Israel
 עֹשֵׂה נִפְלָאוֹת לְבַדּוֹ:
 
 
-Who alone performs wonders.⁴³); also without the beneficiary's awareness.—(*Vilna Gaon*)
+Who alone performs wonders.⁴³
 
 footnotes:
-⁴³ “Alone” means without intermediaries (Malbim
+⁴³ “Alone” means without intermediaries (Malbim); also without the beneficiary's awareness.—(Vilna Gaon)
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei 218
@@ -21429,10 +21429,10 @@ footnotes:
 **וְכָרוֹת** עִמּוֹ הַבְּ֒רִית
 
 
-and You made the covenant with him⁵⁴ indicate that a new paragraph begins here. But it is actually a continuation of the verse.
+and You made the covenant with him⁵⁴
 
 footnotes:
-⁵⁴ In some congregations, וכרות is recited responsively on the day of a circumcision. Consequently, some siddurim
+⁵⁴ In some congregations, וכרות is recited responsively on the day of a circumcision. Consequently, some siddurim indicate that a new paragraph begins here. But it is actually a continuation of the verse.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei 261
@@ -22072,10 +22072,10 @@ You sent forth Your fury,
 יֹֽאכְ֒לֵמוֹ כַּקַּשׁ:
 
 
-it consumed them like straw.⁷ send forth Your fury: it *will* consume them like straw.” According to the *Zohar,* it thus refers to the time of the Resurrection, when God will destroy all the wicked.
+it consumed them like straw.⁷
 
 footnotes:
-⁷ This verse is also translated, “You will
+⁷ This verse is also translated, “You will send forth Your fury: it will consume them like straw.” According to the Zohar, it thus refers to the time of the Resurrection, when God will destroy all the wicked.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shiras Hayam 36
@@ -22221,10 +22221,10 @@ the sea covered them;
 צָלֲלוּ כַּעוֹפֶֽרֶת בְּמַֽיִם אַדִּירִים:
 
 
-they sank like lead in the mighty waters.⁹ and others interpret the verse to read: “They, the mighty, sank like lead in the waters,” “mighty,” referring to the Egyptian officers rather than to the waters.
+they sank like lead in the mighty waters.⁹
 
 footnotes:
-⁹ Seporno
+⁹ Seporno and others interpret the verse to read: “They, the mighty, sank like lead in the waters,” “mighty,” referring to the Egyptian officers rather than to the waters.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shiras Hayam 49
@@ -22558,10 +22558,10 @@ the Sanctuary, my Master,
 כּוֹנְ֒נוּ יָדֶֽיךָ:
 
 
-[which] Your hands established.¹⁵.—*Rashi*
+[which] Your hands established.¹⁵
 
 footnotes:
-¹⁵ God's “habitat” on earth, the Holy Temple, is a parallel of the Holy Temple on high
+¹⁵ God's “habitat” on earth, the Holy Temple, is a parallel of the Holy Temple on high.—Rashi
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shiras Hayam 78
@@ -22572,10 +22572,10 @@ footnotes:
 יְהֹוָה יִמְלֹךְ לְעֹלָם וָעֶד:
 
 
-Adonoy will reign forever and ever.¹⁶ But it is repeated in prayer to signify the end of the Ode, just as the last verse of Psalms 150 is repeated in the prayer whereas it is not repeated in the *Book of Psalms*.—*Avudraham*
+Adonoy will reign forever and ever.¹⁶
 
 footnotes:
-¹⁶ This verse is not repeated in Exodus.
+¹⁶ This verse is not repeated in Exodus. But it is repeated in prayer to signify the end of the Ode, just as the last verse of Psalms 150 is repeated in the prayer whereas it is not repeated in the Book of Psalms.—Avudraham
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shiras Hayam 79
@@ -22702,10 +22702,10 @@ For the kingship is Adonoy's
 וּמשֵׁל בַּגּוֹיִם:
 
 
-and He rules over nations.¹⁹ over nations.”*—Vilna Gaon*
+and He rules over nations.¹⁹
 
 footnotes:
-¹⁹ Psalms 22:29. The word “king” signifies one whose leadership is accepted freely by all his subjects. Therefore, in reference to Israel who willingly accept the Kingship of God, it says, “For the kingship is Adonoy's.” A “ruler,” however, is one who forcibly rules people, without their consent. Regarding the nations who do not willingly submit to Adonoy's Kingship, the Psalmist says, “And He rules
+¹⁹ Psalms 22:29. The word “king” signifies one whose leadership is accepted freely by all his subjects. Therefore, in reference to Israel who willingly accept the Kingship of God, it says, “For the kingship is Adonoy's.” A “ruler,” however, is one who forcibly rules people, without their consent. Regarding the nations who do not willingly submit to Adonoy's Kingship, the Psalmist says, “And He rules over nations.”—Vilna Gaon
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shiras Hayam 90
@@ -24121,10 +24121,10 @@ footnotes:
 **תִּתְבָּרֵךְ** לָנֶצַח צוּרֵֽנוּ מַלְכֵּֽנוּ
 
 
-Be blessed eternally our Former,¹⁴ our Creator, He *is* our King, and He *will* be our Redeemer. our King,
+Be blessed eternally our Former,¹⁴ our King,
 
 footnotes:
-¹⁴ Some render צורנו “our Rock.” The Gaon of Vilna, however, maintains that it refers to God as our Creator, thus describing Him in the tri-epochal aspect of His Unity: past, present, and future. He was
+¹⁴ Some render צורנו “our Rock.” The Gaon of Vilna, however, maintains that it refers to God as our Creator, thus describing Him in the tri-epochal aspect of His Unity: past, present, and future. He was our Creator, He is our King, and He will be our Redeemer.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, The Blessings of Shema 54
@@ -24226,10 +24226,10 @@ King of the Universe.
 כֻּלָם אֲהוּבִים
 
 
-All of them are beloved,¹⁶—there is no envy, jealousy or rivalry among them. *Pure*—they have no selfish or ulterior motives; they serve God with all their being.—*Siddur HaGra*
+All of them are beloved,¹⁶
 
 footnotes:
-¹⁶ Beloved
+¹⁶ Beloved—there is no envy, jealousy or rivalry among them. Pure—they have no selfish or ulterior motives; they serve God with all their being.—Siddur HaGra
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, The Blessings of Shema 63
@@ -24538,10 +24538,10 @@ is Adonoy of Hosts,
 **מְלֹא כָל־הָאָֽרֶץ כְּבוֹדוֹ:**
 
 
-the fullness of all the earth is His glory.²¹ paraphrases this verse: “Holy [is God] in the highest heights of heaven, the abode of His Divine Presence; holy upon earth, the work of His almighty power; holy [is He] forever and for all eternity.” The Talmud, (*Masechcs Chulin* 91b) refers to this verse as the “Sanctification of the Angels.” According to *Avudraham* and *Ya'avetz;* this *Kedushah* has been inserted here to refute those who maintain that God relinquished His control over the heavenly bodies, and they are now able to function independently. We are therefore told that all the heavenly hosts proclaim God's sanctification and dominion over all the universe.
+the fullness of all the earth is His glory.²¹
 
 footnotes:
-²¹ Isaiah 6:3. Targum Yonoson
+²¹ Isaiah 6:3. Targum Yonoson paraphrases this verse: “Holy [is God] in the highest heights of heaven, the abode of His Divine Presence; holy upon earth, the work of His almighty power; holy [is He] forever and for all eternity.” The Talmud, (Masechcs Chulin 91b) refers to this verse as the “Sanctification of the Angels.” According to Avudraham and Ya'avetz; this Kedushah has been inserted here to refute those who maintain that God relinquished His control over the heavenly bodies, and they are now able to function independently. We are therefore told that all the heavenly hosts proclaim God's sanctification and dominion over all the universe.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, The Blessings of Shema 90
@@ -24552,10 +24552,10 @@ footnotes:
 וְהָאוֹפַנִּים וְחַיּוֹת הַקֹּֽדֶשׁ
 
 
-And the Ofanim²² and *Serafim* are various classes of Angels. *Ofanim* denotes animated wheels as conceived in association with the Heavenly throne. (*Avudraham*); *Chayos* are those angels who exist eternally (*Ya'avetz;* some angels exist only for short times for specific functions.) *Serafim* indicate “beings of fire.” and the holy Chayos,
+And the Ofanim²² and the holy Chayos,
 
 footnotes:
-²² Ofanim, Chayos haKodesh,
+²² Ofanim, Chayos haKodesh, and Serafim are various classes of Angels. Ofanim denotes animated wheels as conceived in association with the Heavenly throne. (Avudraham); Chayos are those angels who exist eternally (Ya'avetz; some angels exist only for short times for specific functions.) Serafim indicate “beings of fire.”
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, The Blessings of Shema 91
@@ -24610,10 +24610,10 @@ Blessed is the glory of Adonoy
 **מִמְּ֒קוֹמוֹ:**
 
 
-from His place.²³ God's glory is a euphemism for God Himself. Thus the verse means, “Blessed is Adonoy from His place,” conveying this concept: God is more blessed (i.e., greater) than His place; He is not confined to any place. Another view set forth in the *Kuzari* is that “God's glory” includes the angels. His throne, His chariot, the firmament, and the spheres. These are called God's glory, similar to a king's retinue, which is his royal splendor.
+from His place.²³
 
 footnotes:
-²³ Ezekiel 3:12. According to the Kuzari,
+²³ Ezekiel 3:12. According to the Kuzari, God's glory is a euphemism for God Himself. Thus the verse means, “Blessed is Adonoy from His place,” conveying this concept: God is more blessed (i.e., greater) than His place; He is not confined to any place. Another view set forth in the Kuzari is that “God's glory” includes the angels. His throne, His chariot, the firmament, and the spheres. These are called God's glory, similar to a king's retinue, which is his royal splendor.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, The Blessings of Shema 96
@@ -24737,10 +24737,10 @@ Master of battles,
 זוֹרֵֽעַ צְדָקוֹת
 
 
-Sower of acts of righteousness,²⁵Deuteronomy 3:6
+Sower of acts of righteousness,²⁵
 
 footnotes:
-²⁵ Rabbi Pinchos ben Ya'ir was given two measures of barley for safekeeping. The owner forgot about it for a number of years. Rabbi Pinchos ben Ya'ir planted the barley seed, and each year replanted the previous year's harvest until it grew to be a substantial crop. After seven years, the owner returned to claim his two measures of barley and Rabbi Pinchos told him, “Come I will show you the great fortune you have accumulated.” God does the same with the good and righteous deeds of man. He sows each righteous deed, and when the person is ready to receive his reward, God returns the original righteous investment plus all the accumulated dividends.—Midrash Rabba,
+²⁵ Rabbi Pinchos ben Ya'ir was given two measures of barley for safekeeping. The owner forgot about it for a number of years. Rabbi Pinchos ben Ya'ir planted the barley seed, and each year replanted the previous year's harvest until it grew to be a substantial crop. After seven years, the owner returned to claim his two measures of barley and Rabbi Pinchos told him, “Come I will show you the great fortune you have accumulated.” God does the same with the good and righteous deeds of man. He sows each righteous deed, and when the person is ready to receive his reward, God returns the original righteous investment plus all the accumulated dividends.—Midrash Rabba, Deuteronomy 3:6
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, The Blessings of Shema 107
@@ -24939,10 +24939,10 @@ footnotes:
 **אַהֲבַת עוֹלָם** אֲהַבְתָּֽנוּ
 
 
-[With] everlasting love You have loved us³⁰ writes, “When reciting the blessing ׳Unbounded Love’ אהבה רבה, one should bear in mind that God's Divine influence is especially directed at the Jewish People who receive it as naturally as a mirror receives rays of light. He should also bear in mind that the Torah is the expression of God's will and through it He establishes His dominion on earth as in heaven. Whenever an individual or a community attains a high degree of spiritual purity, they become worthy of receiving the Divine light to guide their destiny in a miraculous manner far removed from the ordinary course of events which affect the world. This special relationship with the Creator is called “love.”
+[With] everlasting love You have loved us³⁰
 
 footnotes:
-³⁰ The Kuzari
+³⁰ The Kuzari writes, “When reciting the blessing ׳Unbounded Love’ אהבה רבה, one should bear in mind that God's Divine influence is especially directed at the Jewish People who receive it as naturally as a mirror receives rays of light. He should also bear in mind that the Torah is the expression of God's will and through it He establishes His dominion on earth as in heaven. Whenever an individual or a community attains a high degree of spiritual purity, they become worthy of receiving the Divine light to guide their destiny in a miraculous manner far removed from the ordinary course of events which affect the world. This special relationship with the Creator is called “love.”
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, The Blessings of Shema 125
@@ -24964,10 +24964,10 @@ Adonoy, our God;
 חֶמְלָה גְדוֹלָה וִיתֵרָה
 
 
-[With] great and abundant pity³¹) for His Divine Presence to dwell among us.—*Siach Yitzchok*
+[With] great and abundant pity³¹
 
 footnotes:
-³¹ God bestowed His great and abundant pity on us after we sinned in making the golden calf. He not only pardoned us, but gave us the Second Tablets and ordained the construction of the Tabernacle (Mishkan
+³¹ God bestowed His great and abundant pity on us after we sinned in making the golden calf. He not only pardoned us, but gave us the Second Tablets and ordained the construction of the Tabernacle (Mishkan) for His Divine Presence to dwell among us.—Siach Yitzchok
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, The Blessings of Shema 127
@@ -25154,10 +25154,10 @@ to listen, to learn, and to teach,
 לִשְׁמֹר וְלַעֲשׂוֹת וּלְקַיֵּם
 
 
-to preserve, to practice, and to fulfill³² the Torah by not forgetting its teachings; we *practice* the commandments and we *fulfill* them by making them permanent parts of our lives.—*Siach Yitzchok*
+to preserve, to practice, and to fulfill³²
 
 footnotes:
-³² We preserve
+³² We preserve the Torah by not forgetting its teachings; we practice the commandments and we fulfill them by making them permanent parts of our lives.—Siach Yitzchok
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, The Blessings of Shema 144
@@ -25608,10 +25608,9 @@ Who chooses His people Israel with love.
 
 
 **Adonoy is One.**¹
-Customarily one closes his eyes when pronouncing this testimony in order to shut out all distractions, and to concentrate all of one's thoughts on God's oneness. The last word, אחד, “One,” is to be said with special emphasis, drawing it out for the length of time needed to reflect that God, the Giver and Sustainer of life Whose Providence guides the destinies of all men, is the unique God of Israel, that He is alone in His world, ruling all four corners of the universe.
 
 footnotes:
-¹ Deuteronomy 6:4. It is customary to recite this verse aloud, the ear hearing what the lips utter. This helps one concentrate on the meaning of this important declaration. Interestingly, the last letter of the first word שמע and last letter of אחד arc written larger than the others. These two letters form the word עד “witness”—i.e., every Jew by saying Shema testifies to God's oneness.—Avudraham
+¹ Deuteronomy 6:4. It is customary to recite this verse aloud, the ear hearing what the lips utter. This helps one concentrate on the meaning of this important declaration. Interestingly, the last letter of the first word שמע and last letter of אחד arc written larger than the others. These two letters form the word עד “witness”—i.e., every Jew by saying Shema testifies to God's oneness.—Avudraham Customarily one closes his eyes when pronouncing this testimony in order to shut out all distractions, and to concentrate all of one's thoughts on God's oneness. The last word, אחד, “One,” is to be said with special emphasis, drawing it out for the length of time needed to reflect that God, the Giver and Sustainer of life Whose Providence guides the destinies of all men, is the unique God of Israel, that He is alone in His world, ruling all four corners of the universe.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Recitation of Shema 9
@@ -25633,11 +25632,10 @@ Blessed [is His] Name, Whose glorious kingdom
 לְעוֹלָם וָעֶד:
 
 
-is forever and ever.² 56a.
-When Moses went up to the heavens, he heard the angels praise God by saying, “Blessed [is His] Name, etc.” When he returned to earth, he taught it to the Jewish People. We say it in an undertone so as not to offend the angels. On Yom Kippur however, when we are considered like angels, we are permitted to say ברוך שם aloud.—*Midrash Rabba* to *Deuteronomy*
+is forever and ever.²
 
 footnotes:
-² Jacob wished to reveal to his sons the ‘end of the days,׳ whereupon the Shechinah departed from him. Said he, “Perhaps, Heaven forbid! there is one unfit among my children.” His sons exclaimed to him, “Hear Israel” etc., just as there is only One in your heart so is there only One in our heart. Ben Lakish explained that Jacob said, “Blessed [is His] Name” in response to his sons’ exclamation. The Sages wondered, “Shall we recite it aloud when our teacher Moses did not say it? Shall we not say it at all, when Jacob ordained it?” Thus, the Rabbis enacted that it be said quietly.—Maseches Pesachim
+² Jacob wished to reveal to his sons the ‘end of the days,׳ whereupon the Shechinah departed from him. Said he, “Perhaps, Heaven forbid! there is one unfit among my children.” His sons exclaimed to him, “Hear Israel” etc., just as there is only One in your heart so is there only One in our heart. Ben Lakish explained that Jacob said, “Blessed [is His] Name” in response to his sons’ exclamation. The Sages wondered, “Shall we recite it aloud when our teacher Moses did not say it? Shall we not say it at all, when Jacob ordained it?” Thus, the Rabbis enacted that it be said quietly.—Maseches Pesachim 56a. When Moses went up to the heavens, he heard the angels praise God by saying, “Blessed [is His] Name, etc.” When he returned to earth, he taught it to the Jewish People. We say it in an undertone so as not to offend the angels. On Yom Kippur however, when we are considered like angels, we are permitted to say ברוך שם aloud.—Midrash Rabba to Deuteronomy
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Recitation of Shema 11
@@ -25659,10 +25657,10 @@ And you shall love Adonoy your God
 בְּכָל֯־לְ֯בָבְךָ
 
 
-with all your heart³ to Deuteronomy 31) explain “With all your heart” to mean “With all your desires—including the evil inclination,” i.e., subject your earthly passions and ambitions to God's Law and make them instruments for His service.
+with all your heart³
 
 footnotes:
-³ Our Sages (Sifrei
+³ Our Sages (Sifrei to Deuteronomy 31) explain “With all your heart” to mean “With all your desires—including the evil inclination,” i.e., subject your earthly passions and ambitions to God's Law and make them instruments for His service.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Recitation of Shema 13
@@ -25712,10 +25710,10 @@ And these words
 אֲשֶׁר֯ אָ֯נֹכִי מְצַוְּךָ הַיּוֹם
 
 
-which I command you today,⁶.—*Ibid.*
+which I command you today,⁶
 
 footnotes:
-⁶ The teachings of the Torah should be ever fresh in your minds, as though you received it today
+⁶ The teachings of the Torah should be ever fresh in your minds, as though you received it today.—Ibid.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Recitation of Shema 17
@@ -25872,10 +25870,10 @@ upon the doorposts of your house
 וּבִשְׁעָרֶֽיךָ:
 
 
-and upon your gateways.⁸ of the hand and head; 10) putting up *mezuzos* on the door-posts.
+and upon your gateways.⁸
 
 footnotes:
-⁸ Deuteronomy 6:5-9. This paragraph contains 10 commandments: 1) accepting the “yoke” of heaven; 2) proclaiming the Unity of God; 3) loving God; 4) studying Torah (and you shall speak of them); 5) teaching your children; 6-7) reciting Shema in the evening and in the morning; 8-9) putting on the tefillin
+⁸ Deuteronomy 6:5-9. This paragraph contains 10 commandments: 1) accepting the “yoke” of heaven; 2) proclaiming the Unity of God; 3) loving God; 4) studying Torah (and you shall speak of them); 5) teaching your children; 6-7) reciting Shema in the evening and in the morning; 8-9) putting on the tefillin of the hand and head; 10) putting up mezuzos on the door-posts.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Recitation of Shema 31
@@ -26162,10 +26160,10 @@ and the earth will not yield its produce;
 וַאֲבַדְתֶּם֯ מְ֯הֵרָה
 
 
-and you will perish swiftly¹³ cited by *Rashi*
+and you will perish swiftly¹³
 
 footnotes:
-¹³ No extension will be given. The “generation of the flood” was granted a reprieve of 120 years (Genesis 6:3) because they did not have from whom to learn; but you do have from whom to learn.—Sifrei,
+¹³ No extension will be given. The “generation of the flood” was granted a reprieve of 120 years (Genesis 6:3) because they did not have from whom to learn; but you do have from whom to learn.—Sifrei, cited by Rashi
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Recitation of Shema 56
@@ -26198,10 +26196,10 @@ which Adonoy gives you.
 וְשַׂמְתֶּם֯ אֶ֯ת־דְּבָרַי֯ אֵֽ֯לֶּה
 
 
-Place these words of Mine¹⁴ cited by *Rashi*
+Place these words of Mine¹⁴
 
 footnotes:
-¹⁴ Even in exile you must fulfill God's commandments—Sifrei
+¹⁴ Even in exile you must fulfill God's commandments—Sifrei cited by Rashi
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Recitation of Shema 59
@@ -26256,10 +26254,10 @@ and they shall be for *totafos*
 בֵּין עֵינֵיכֶם:
 
 
-between your eyes.¹⁵) is at the edge of the hair line directly above the place which is between the eyes.
+between your eyes.¹⁵
 
 footnotes:
-¹⁵ Between your eyes is not to be taken literally. The correct position of the phylactery of the head (shel rosh
+¹⁵ Between your eyes is not to be taken literally. The correct position of the phylactery of the head (shel rosh) is at the edge of the hair line directly above the place which is between the eyes.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Recitation of Shema 64
@@ -26449,10 +26447,10 @@ Speak to the children of Israel,
 וְאָמַרְתָּ אֲלֵהֶם
 
 
-and tell them¹⁷ because of six important things contained therein: 1. the commandment of fringes, 2. mention of the Exodus, 3. the call to assume the yoke of God׳s commandments, 4. the warning against heretical concepts, 5. the warning against straying after sinful desires, and 6. the warning against idolatrous worship.—*Maseches Berachos* 12b
+and tell them¹⁷
 
 footnotes:
-¹⁷ Rabbi Yehuda bar Chaviva said that this third section was added to Shema
+¹⁷ Rabbi Yehuda bar Chaviva said that this third section was added to Shema because of six important things contained therein: 1. the commandment of fringes, 2. mention of the Exodus, 3. the call to assume the yoke of God׳s commandments, 4. the warning against heretical concepts, 5. the warning against straying after sinful desires, and 6. the warning against idolatrous worship.—Maseches Berachos 12b
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Recitation of Shema 81
@@ -26562,10 +26560,10 @@ and you will remember
 אֶ֯ת־כָּל־מִצְוֹת֯ יְ֯הֹוָה
 
 
-all the commandments of Adonoy,¹⁸). The outward act of looking upon the *tzitzis* leads the Jew to inward spiritual conformity with the precepts of God.
+all the commandments of Adonoy,¹⁸
 
 footnotes:
-¹⁸ Rabbi Meir says: “The blue thread of the fringes resembles the sea, the sea reflects the heavens, and heavens resemble the Throne of Glory” (Sifrei
+¹⁸ Rabbi Meir says: “The blue thread of the fringes resembles the sea, the sea reflects the heavens, and heavens resemble the Throne of Glory” (Sifrei). The outward act of looking upon the tzitzis leads the Jew to inward spiritual conformity with the precepts of God.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Recitation of Shema 91
@@ -26587,10 +26585,10 @@ and you will perform them;
 וְלֹא תָתֽוּרוּ אַחֲרֵי לְבַבְכֶם
 
 
-and you will not turn aside after your hearts¹⁹ cited by *Rashi.*
+and you will not turn aside after your hearts¹⁹
 
 footnotes:
-¹⁹ The heart and the eyes of a person are the agents of sin—the eye sees, the heart desires, and thus the person sins —Tanchuma
+¹⁹ The heart and the eyes of a person are the agents of sin—the eye sees, the heart desires, and thus the person sins —Tanchuma cited by Rashi.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Recitation of Shema 93
@@ -26933,10 +26931,10 @@ and His sovereignty and His faithfulness
 לָעַד קַיָּֽמֶת:
 
 
-endure forever.²⁵ is true, firm, certain, enduring, etc., we take an oath and testify that we accept the “yoke of heaven” upon ourselves as did our fathers before us and as will our children after us, forever and ever. Thus we say in the following prayer: “For our fathers, for us, for our children and for our descendants—Your word is good and lasting—a Law that will never be abrogated.”—*Kuzari*
+endure forever.²⁵
 
 footnotes:
-²⁵ After having affirmed that all that was said in Shema
+²⁵ After having affirmed that all that was said in Shema is true, firm, certain, enduring, etc., we take an oath and testify that we accept the “yoke of heaven” upon ourselves as did our fathers before us and as will our children after us, forever and ever. Thus we say in the following prayer: “For our fathers, for us, for our children and for our descendants—Your word is good and lasting—a Law that will never be abrogated.”—Kuzari
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Recitation of Shema 126
@@ -27167,10 +27165,10 @@ besides You, ever.
 **עֶזְרַת** אֲבוֹתֵֽינוּ
 
 
-The help²⁶ indicates that the recipient also participated in his rescue, whereas the words *shield* and *deliverer* indicate that the rescue was made without any help from the rescued party. Our fathers who were righteous, participated in their rescue, and God “helped” them. Since we are not that righteous, God shields and delivers us even though we have no merit.—*Siach Yitzchok* of our fathers
+The help²⁶ of our fathers
 
 footnotes:
-²⁶ The word help
+²⁶ The word help indicates that the recipient also participated in his rescue, whereas the words shield and deliverer indicate that the rescue was made without any help from the rescued party. Our fathers who were righteous, participated in their rescue, and God “helped” them. Since we are not that righteous, God shields and delivers us even though we have no merit.—Siach Yitzchok
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Recitation of Shema 147
@@ -27363,10 +27361,10 @@ Truly, You are First
 וְאַתָּה הוּא אַחֲרוֹן
 
 
-and You are Last,²⁹ assert that He has a beginning or a fixed term.—*Kuzari*
+and You are Last,²⁹
 
 footnotes:
-²⁹ We refer to God as First and Last only in order to preclude the notion that anything existed before Him, and to repudiate the idea that there is an end to His existence. We do not
+²⁹ We refer to God as First and Last only in order to preclude the notion that anything existed before Him, and to repudiate the idea that there is an end to His existence. We do not assert that He has a beginning or a fixed term.—Kuzari
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Recitation of Shema 164
@@ -27976,11 +27974,10 @@ Blessed are You, Adonoy,
 גָּאַל יִשְׂרָאֵל:
 
 
-Who redeemed³⁶
-Our faith in the Redeemer of Israel, Who redeemed us from Egypt, and our hope that He will redeem us from exile, give us the spiritual energy and courage to stand before Him, to pray and beseech Him for our needs, as we proceed to the Amidah.—*Yesodos HaTefillah* Israel.
+Who redeemed³⁶ Israel.
 
 footnotes:
-³⁶ While God is always referred to as the Redeemer of Israel, this blessing utilizes the past tense, “Who redeemed Israel,” as it refers specifically to our redemption from Egypt.—Tzelosa d'Avrohom
+³⁶ While God is always referred to as the Redeemer of Israel, this blessing utilizes the past tense, “Who redeemed Israel,” as it refers specifically to our redemption from Egypt.—Tzelosa d'Avrohom Our faith in the Redeemer of Israel, Who redeemed us from Egypt, and our hope that He will redeem us from exile, give us the spiritual energy and courage to stand before Him, to pray and beseech Him for our needs, as we proceed to the Amidah.—Yesodos HaTefillah
 
 
 
@@ -27994,10 +27991,10 @@ footnotes:
 אֲדֹנָי שְׂפָתַי תִּפְתָּח
 
 
-My Master,¹ it means “my Master”, i.e., it is a personal declaration of the person uttering it. When it is spelled *Yud-Hey-Vov-Hey,* it indicates God as the Creator of all.—*Avudraham* open my lips,
+My Master,¹ open my lips,
 
 footnotes:
-¹ When God's name is spelled Alef-Daled-Nun-Yud
+¹ When God's name is spelled Alef-Daled-Nun-Yud it means “my Master”, i.e., it is a personal declaration of the person uttering it. When it is spelled Yud-Hey-Vov-Hey, it indicates God as the Creator of all.—Avudraham
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 2
@@ -28033,10 +28030,10 @@ footnotes:
 **בָּרוּךְ** אַתָּה יְהֹוָה
 
 
-Blessed³ contains *eighteen* expressions of praise which parallel the *Eighteen* Benedictions. are You, Adonoy,
+Blessed³ are You, Adonoy,
 
 footnotes:
-³ The first blessing of Shemoneh Esrei
+³ The first blessing of Shemoneh Esrei contains eighteen expressions of praise which parallel the Eighteen Benedictions.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 5
@@ -28226,10 +28223,10 @@ footnotes:
 מֶֽלֶךְ עוֹזֵר וּמוֹשִֽׁיעַ וּמָגֵן:
 
 
-King, Helper, and Deliverer and Shield.⁵ in all the fortunes of life by giving us the necessary energy and talents to succeed. He *delivers* us from both moral and physical suffering, and He *shields* us by keeping tragedy and evil influences from us.
+King, Helper, and Deliverer and Shield.⁵
 
 footnotes:
-⁵ God is a helper
+⁵ God is a helper in all the fortunes of life by giving us the necessary energy and talents to succeed. He delivers us from both moral and physical suffering, and He shields us by keeping tragedy and evil influences from us.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 24
@@ -28251,10 +28248,10 @@ Blessed are You, Adonoy,
 מָגֵן אַבְרָהָם:
 
 
-Shield of Abraham.⁶ called “Avos” (Patriarchs). And here too we bend our knees and bow when saying, “Blessed are You.” The major theme of this section is to praise God as “the Great”, as manifested in the Divine protection and providence He gave to the Patriarchs, of whom Abraham was the first.—*Vilna Gaon*
+Shield of Abraham.⁶
 
 footnotes:
-⁶ These words complete the first blessing of Shemoneh Esrei
+⁶ These words complete the first blessing of Shemoneh Esrei called “Avos” (Patriarchs). And here too we bend our knees and bow when saying, “Blessed are You.” The major theme of this section is to praise God as “the Great”, as manifested in the Divine protection and providence He gave to the Patriarchs, of whom Abraham was the first.—Vilna Gaon
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 26
@@ -28304,10 +28301,10 @@ footnotes:
 רַב לְהוֹשִֽׁיעַ:
 
 
-the Powerful One⁹ called “Gevuros” (Might) and its major theme is to praise God as “the Mighty One.” Who alone restores man to life, health, freedom, and well-being.—*Vilna Gaon* to deliver us.
+the Powerful One⁹ to deliver us.
 
 footnotes:
-⁹ This passage begins the section of Shemoneh Esrei
+⁹ This passage begins the section of Shemoneh Esrei called “Gevuros” (Might) and its major theme is to praise God as “the Mighty One.” Who alone restores man to life, health, freedom, and well-being.—Vilna Gaon
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 31
@@ -28340,10 +28337,10 @@ Causer of the wind to blow
 וּמוֹרִיד הַגֶּֽשֶׁם:
 
 
-and of the rain to fall.¹⁰ 7a) declares in the name of Rabbi Avohu: “The day when rain falls is greater than the day of the resurrection of the dead.” Rabbi Yochanan said, (*Ibid,* 2a): “There are three ׳keys’ which God retains in His own hands and does not entrust to any emissary: the key to rain, the key to childbirth, and the key to the resurrection of the dead.”
+and of the rain to fall.¹⁰
 
 footnotes:
-¹⁰ God's might is as much manifested in causing the rain as it is in reviving the dead. In fact the Talmud (Maseches Taanis
+¹⁰ God's might is as much manifested in causing the rain as it is in reviving the dead. In fact the Talmud (Maseches Taanis 7a) declares in the name of Rabbi Avohu: “The day when rain falls is greater than the day of the resurrection of the dead.” Rabbi Yochanan said, (Ibid, 2a): “There are three ׳keys’ which God retains in His own hands and does not entrust to any emissary: the key to rain, the key to childbirth, and the key to the resurrection of the dead.”
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 36
@@ -28365,10 +28362,10 @@ Sustainer of the living with kindliness,
 מְחַיֵּה מֵתִים בְּרַחֲמִים רַבִּים
 
 
-Resurrector of the dead¹¹ writes that the three following praises represent various examples of how God restores life to those who arc near death. When a person falls (either physically or morally) he is often near death; thus, when God supports the fallen he restores their lives. When a person is sick, he often faces death, so when God heals the sick He restores their lives. A person who is imprisoned—i.e., confined—is like dead; thus when God releases the imprisoned He restores their lives. with great mercy,
+Resurrector of the dead¹¹ with great mercy,
 
 footnotes:
-¹¹ The most extraordinary manifestation of God's might—to our perception—is when He restores the dead to life. Avudraham
+¹¹ The most extraordinary manifestation of God's might—to our perception—is when He restores the dead to life. Avudraham writes that the three following praises represent various examples of how God restores life to those who arc near death. When a person falls (either physically or morally) he is often near death; thus, when God supports the fallen he restores their lives. When a person is sick, he often faces death, so when God heals the sick He restores their lives. A person who is imprisoned—i.e., confined—is like dead; thus when God releases the imprisoned He restores their lives.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 38
@@ -28517,10 +28514,10 @@ in His mercy)
 וְנֶאֱמָן אַתָּה
 
 
-And You are faithful¹⁴ says the blessing of “Resurrector of the dead,” the Jew responds, “Amein” even though he has not seen God restore the dead to life; when the *Chazzan* says the blessing “Redeemer of Israel,” he responds “Amein”, even though he has not yet been delivered; and when the *Chazzan* says the blessing “Builder of Jerusalem,” he responds “Amein” even though Jerusalem has not yet been rebuilt.—*Midrash Tanchuma*
+And You are faithful¹⁴
 
 footnotes:
-¹⁴ How remarkable is the Jew's conviction of God's faithfulness. When the Chazzan
+¹⁴ How remarkable is the Jew's conviction of God's faithfulness. When the Chazzan says the blessing of “Resurrector of the dead,” the Jew responds, “Amein” even though he has not seen God restore the dead to life; when the Chazzan says the blessing “Redeemer of Israel,” he responds “Amein”, even though he has not yet been delivered; and when the Chazzan says the blessing “Builder of Jerusalem,” he responds “Amein” even though Jerusalem has not yet been rebuilt.—Midrash Tanchuma
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 53
@@ -28840,10 +28837,10 @@ Blessed are You, Adonoy,
 הָאֵל הַקָּדוֹשׁ:
 
 
-the Almighty, the Holy One.¹⁹ called *Kedushah* (Holiness) which emphasizes that God is indeed awesome.
+the Almighty, the Holy One.¹⁹
 
 footnotes:
-¹⁹ This blessing completes the section of Shemoneh Esrei
+¹⁹ This blessing completes the section of Shemoneh Esrei called Kedushah (Holiness) which emphasizes that God is indeed awesome.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 90
@@ -28887,10 +28884,10 @@ the King, the Holy One.
 **אַתָּה חוֹנֵן** לְאָדָם דַּֽעַת
 
 
-You favor man with perception²⁰ The first six petitions (blessings 4-9) are for our individual needs and well-being: understanding, repentance, forgiveness of sins, deliverance from trouble, from illness, and from want. Though these six petitions are of a personal nature, they voice the needs of all mankind. Note that the worshipper prays for his spiritual needs—knowledge, repentance, and forgiveness before he prays for his physical wants.
+You favor man with perception²⁰
 
 footnotes:
-²⁰ The blessing “You favor man with perception” begins the group of thirteen petitions which make up the “intermediate” section of Shemoneh Esrei.
+²⁰ The blessing “You favor man with perception” begins the group of thirteen petitions which make up the “intermediate” section of Shemoneh Esrei. The first six petitions (blessings 4-9) are for our individual needs and well-being: understanding, repentance, forgiveness of sins, deliverance from trouble, from illness, and from want. Though these six petitions are of a personal nature, they voice the needs of all mankind. Note that the worshipper prays for his spiritual needs—knowledge, repentance, and forgiveness before he prays for his physical wants.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 95
@@ -29017,10 +29014,10 @@ and bring us back
 בִּתְשׁוּבָה שְׁלֵמָה לְפָנֶֽיךָ:
 
 
-in whole-hearted repentance²³ 2:10), and every day may be our last, we petition God daily for Divine guidance in repenting. before You
+in whole-hearted repentance²³ before You
 
 footnotes:
-²³ Since the Sages say, “Repent the day before you die” (Maseches Avos
+²³ Since the Sages say, “Repent the day before you die” (Maseches Avos 2:10), and every day may be our last, we petition God daily for Divine guidance in repenting.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 106
@@ -29042,10 +29039,10 @@ Blessed are You, Adonoy,
 הָרוֹצֶה בִּתְשׁוּבָה:
 
 
-Who desires penitence.²⁴ 38b) declares, הבא ליטהר מסיעין אותו. God desires penitence as it is written, “I do not desire the death of the wicked: but (rather) that the wicked return from his way and live” (Ezekiel 33:11).
+Who desires penitence.²⁴
 
 footnotes:
-²⁴ Repentance in Judaism implies regret for past misconduct and firm resolve for correct conduct in the future. God holds out His hand to the erring sinner and leads him back to righteousness, as the Talmud (Maseches Yoma
+²⁴ Repentance in Judaism implies regret for past misconduct and firm resolve for correct conduct in the future. God holds out His hand to the erring sinner and leads him back to righteousness, as the Talmud (Maseches Yoma 38b) declares, הבא ליטהר מסיעין אותו. God desires penitence as it is written, “I do not desire the death of the wicked: but (rather) that the wicked return from his way and live” (Ezekiel 33:11).
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 108
@@ -29599,10 +29596,10 @@ upon the face of the earth;
 וְשַׂבְּ֒עֵֽנוּ מִטּוּבֶֽךָ
 
 
-satisfy us from Your bounty³⁰ bounty”, referring to the bounty of Eretz Yisroel.
+satisfy us from Your bounty³⁰
 
 footnotes:
-³⁰ According to the Gaon of Vilna, the petition here reads מטובה, “Satisfy us from its
+³⁰ According to the Gaon of Vilna, the petition here reads מטובה, “Satisfy us from its bounty”, referring to the bounty of Eretz Yisroel.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 161
@@ -29930,10 +29927,10 @@ the King of Justice.
 **וְלַמַּלְשִׁינִים** אַל תְּהִי תִקְוָה
 
 
-For informers let there be no hope³⁴ in Yavneh, according to the text of Shmuel HaKattan, its author (*Maseches Berachos* 28:b). It is directed against the early Christians who informed against Jews to the Roman authorities after the destruction of the Second Temple, causing them to be put to an excruciatingly painful death.
+For informers let there be no hope³⁴
 
 footnotes:
-³⁴ This petition was added to the original Eighteen Benedictions. It was ordained by Rabban Gamliel and his Bais Din
+³⁴ This petition was added to the original Eighteen Benedictions. It was ordained by Rabban Gamliel and his Bais Din in Yavneh, according to the text of Shmuel HaKattan, its author (Maseches Berachos 28:b). It is directed against the early Christians who informed against Jews to the Roman authorities after the destruction of the Second Temple, causing them to be put to an excruciatingly painful death.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 194
@@ -29944,10 +29941,10 @@ footnotes:
 וְכָל הָרִשְׁעָה כְּרֶגַע תֺּאבֵד
 
 
-and may all wickedness³⁵,” but “*wickedness*.” This particular prayer is based on the Talmudic interpretation of the verse, “Let sins be terminated on earth and the wicked will be no more” (Psalms 104:36). instantly perish
+and may all wickedness³⁵ instantly perish
 
 footnotes:
-³⁵ Not the “wicked
+³⁵ Not the “wicked,” but “wickedness.” This particular prayer is based on the Talmudic interpretation of the verse, “Let sins be terminated on earth and the wicked will be no more” (Psalms 104:36).
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 195
@@ -30060,10 +30057,10 @@ and Subduer of the insolent.
 **עַל־הַצַּדִּיקִים** וְעַל־הַחֲסִידִים
 
 
-Upon the righteous³⁷ 17b, upon the pious,
+Upon the righteous³⁷, upon the pious,
 
 footnotes:
-³⁷ The prayer for the righteous follows the prayer against the wicked, following the same sequence of the Psalmist's verse, “And all the pride of the wicked, I shall cut down; exalted will be the pride of the righteous” (75:11).—Talmud, Maseches Megillah
+³⁷ The prayer for the righteous follows the prayer against the wicked, following the same sequence of the Psalmist's verse, “And all the pride of the wicked, I shall cut down; exalted will be the pride of the righteous” (75:11).—Talmud, Maseches Megillah 17b
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 205
@@ -30151,10 +30148,10 @@ Grant bountiful reward
 לְכָל־הַבּוֹטְ֒חִים בְּשִׁמְךָ בֶּאֱמֶת
 
 
-to all who trust in Your Name in truth;³⁸Your Name will *trust* in You” (Psalms 9:11). These men who perceive God's ways with undistorted clarity are of the highest caliber. They see God's hand guiding the world and they know with certainty that He directs all.—*Avudraham, Malbim*
+to all who trust in Your Name in truth;³⁸
 
 footnotes:
-³⁸ As King David said, “Those knowing
+³⁸ As King David said, “Those knowing Your Name will trust in You” (Psalms 9:11). These men who perceive God's ways with undistorted clarity are of the highest caliber. They see God's hand guiding the world and they know with certainty that He directs all.—Avudraham, Malbim
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 213
@@ -30234,10 +30231,10 @@ Support and Trust of the righteous.
 **וְלִירוּשָׁלַֽיִם** עִירְ֒ךָ
 
 
-And to Jerusalem,⁴⁰ 17b Your city,
+And to Jerusalem,⁴⁰ Your city,
 
 footnotes:
-⁴⁰ The “pride of the righteous will be exalted” in the restored city of Jerusalem. Hence in this blessing we plead for the reconstruction of Jerusalem, as it is stated, “Pray for the peace of Jerusalem; may they who love You have peace” (Psalms 122:6)—Maseches Megillah
+⁴⁰ The “pride of the righteous will be exalted” in the restored city of Jerusalem. Hence in this blessing we plead for the reconstruction of Jerusalem, as it is stated, “Pray for the peace of Jerusalem; may they who love You have peace” (Psalms 122:6)—Maseches Megillah 17b
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 220
@@ -30347,10 +30344,10 @@ Builder of Jerusalem.
 **אֶת־צֶֽמַח** דָּוִד עַבְדְּ֒ךָ
 
 
-The sprout of David,⁴¹ 18a Your servant,
+The sprout of David,⁴¹ Your servant,
 
 footnotes:
-⁴¹ The prayer for the Messiah, descendant of David, follows the prayer for Jerusalem, following the sequence of Hosea's prophecy (3:5), “Afterward, the Children of Israel will return to Jerusalem and seek Adonoy their God, and David their King “—Masechcs Megillah
+⁴¹ The prayer for the Messiah, descendant of David, follows the prayer for Jerusalem, following the sequence of Hosea's prophecy (3:5), “Afterward, the Children of Israel will return to Jerusalem and seek Adonoy their God, and David their King “—Masechcs Megillah 18a
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 230
@@ -30700,10 +30697,10 @@ to the Holy of Holies in Your abode,
 וְאִשֵּׁי יִשְׂרָאֵל,
 
 
-and the fire-offerings⁴⁶ (priests) every day following the morning fire-offering.—*Maseches Berachos* 11b of Israel;
+and the fire-offerings⁴⁶ of Israel;
 
 footnotes:
-⁴⁶ The prayer “Be pleased” in a different form was recited by the Kohanim
+⁴⁶ The prayer “Be pleased” in a different form was recited by the Kohanim (priests) every day following the morning fire-offering.—Maseches Berachos 11b
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 262
@@ -32371,10 +32368,10 @@ and You it is fitting to praise.
 **ברכת כהנים**
 
 
-**Birkas Kohanim⁵⁴ uttered the priestly blessing after performing the Temple Service. In our days, on the occasions when the *kohanim* recite the priestly blessings, they do so immediately after the “We are thankful” prayer which terminates the *Avodah* (Service) section of the *Shemoneh Esrei.* When *Kohanim* do not recite the blessings, the blessings are mentioned by the *Chazzan* in his repetition of the *Shemoneh Esrei*.—*Avudraham***
+**Birkas Kohanim⁵⁴**
 
 footnotes:
-⁵⁴ In Leviticus 9:22, we find that after he completed the Divine offering, Aaron lifted up his hands and blessed the people. In a like manner, his descendants, the Kohanim,
+⁵⁴ In Leviticus 9:22, we find that after he completed the Divine offering, Aaron lifted up his hands and blessed the people. In a like manner, his descendants, the Kohanim, uttered the priestly blessing after performing the Temple Service. In our days, on the occasions when the kohanim recite the priestly blessings, they do so immediately after the “We are thankful” prayer which terminates the Avodah (Service) section of the Shemoneh Esrei. When Kohanim do not recite the blessings, the blessings are mentioned by the Chazzan in his repetition of the Shemoneh Esrei.—Avudraham
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 425
@@ -32495,10 +32492,10 @@ Adonoy turn His countenance toward you
 וְיָשֵׂם לְךָ שָׁלוֹם:
 
 
-and grant you peace.⁵⁵ paraphrases this blessing with the words יכבש כעסו, “May He withhold His anger.”
+and grant you peace.⁵⁵
 
 footnotes:
-⁵⁵ Rashi
+⁵⁵ Rashi paraphrases this blessing with the words יכבש כעסו, “May He withhold His anger.”
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 437
@@ -32586,10 +32583,10 @@ for a safeguard to peace.
 **שִׂים שָׁלוֹם** טוֹבָה וּבְרָכָה
 
 
-Grant peace,⁵⁶ concludes with a blessing for peace, this concluding blessing is a restatement of the last benediction in the form of a congregational prayer.—*Pesher Dovor* goodness, and blessing,
+Grant peace,⁵⁶ goodness, and blessing,
 
 footnotes:
-⁵⁶ Since the Birkas Kohanim
+⁵⁶ Since the Birkas Kohanim concludes with a blessing for peace, this concluding blessing is a restatement of the last benediction in the form of a congregational prayer.—Pesher Dovor
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 445
@@ -32666,10 +32663,10 @@ You gave us Adonoy our God,
 תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד
 
 
-a Torah of life and the love of kindliness,⁵⁷ of the “Torah of Life” is the mitzvah of doing kindness. But it is incomplete unless there is a love of kindliness in the heart which precedes the act of kindliness.—*Pesher Dovor*
+a Torah of life and the love of kindliness,⁵⁷
 
 footnotes:
-⁵⁷ One of the most important mitzvos
+⁵⁷ One of the most important mitzvos of the “Torah of Life” is the mitzvah of doing kindness. But it is incomplete unless there is a love of kindliness in the heart which precedes the act of kindliness.—Pesher Dovor
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 452
@@ -32922,10 +32919,10 @@ Adonoy, my Rock and my Redeemer.
 **אֱלֹהַי** נְצוֹר לְשׁוֹנִי מֵרָע
 
 
-My God, guard my tongue from evil⁵⁸ 17a), and it is therefore expressed in the singular. The Jew prays that his mouth, his tongue, and his lips, which have just served as the instruments for his communion with God, will not forfeit any of their moral purity in his dealings with his fellow men*—Yaavetz*
+My God, guard my tongue from evil⁵⁸
 
 footnotes:
-⁵⁸ This prayer was the personal meditation of Mar the son of Ravina, which he recited after he completed his prayers (Maseches Berachos
+⁵⁸ This prayer was the personal meditation of Mar the son of Ravina, which he recited after he completed his prayers (Maseches Berachos 17a), and it is therefore expressed in the singular. The Jew prays that his mouth, his tongue, and his lips, which have just served as the instruments for his communion with God, will not forfeit any of their moral purity in his dealings with his fellow men—Yaavetz
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 477
@@ -32991,10 +32988,10 @@ Open my heart to Your Torah
 וְאַחֲרֵי מִצְוֹתֶֽיךָ תִּרְדּוֹף נַפְשִׁי
 
 
-and let my soul pursue Your commandments.⁵⁹ let my soul know no indifference, indolence, or passivity. Let me demonstrate zealous and vigorous endeavor in all things pertaining to Your *mitzvos*.—*Etz Yosef; S.R. Hirsch*
+and let my soul pursue Your commandments.⁵⁹
 
 footnotes:
-⁵⁹ May I have an open, receptive and understanding mind and spirit in the study of Torah. When it comes to mitzvos,
+⁵⁹ May I have an open, receptive and understanding mind and spirit in the study of Torah. When it comes to mitzvos, let my soul know no indifference, indolence, or passivity. Let me demonstrate zealous and vigorous endeavor in all things pertaining to Your mitzvos.—Etz Yosef; S.R. Hirsch
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Shemoneh Esrei 483
@@ -34621,10 +34618,10 @@ and You Adonoy, how long?
 שׁוּבָה יְהֹוָה חַלְּ֒צָה נַפְשִׁי
 
 
-Return Adonoy, free my soul,⁷ 41a) states that a person does not recover from his illness until all of his sins are forgiven, as it says, “Who forgives all your sins. Who heals all your ailments” (Psalms 103:3). David first requests that God free his soul by forgiving his sins; only then can his shattered body be healed.—*Imros Tehoros*
+Return Adonoy, free my soul,⁷
 
 footnotes:
-⁷ Since all physical illness stems from blemishes and sins of the soul, the Talmud (Maseches Nedarim
+⁷ Since all physical illness stems from blemishes and sins of the soul, the Talmud (Maseches Nedarim 41a) states that a person does not recover from his illness until all of his sins are forgiven, as it says, “Who forgives all your sins. Who heals all your ailments” (Psalms 103:3). David first requests that God free his soul by forgiving his sins; only then can his shattered body be healed.—Imros Tehoros
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Tachanun 109
@@ -34701,10 +34698,10 @@ every night I cause my bed to float;
 בְּדִמְעָתִי עַרְשִׂי אַמְסֶה:
 
 
-with my tears, I melt my couch.⁸ (*Samuel*165)
+with my tears, I melt my couch.⁸
 
 footnotes:
-⁸ During the twenty-two years the Holy Spirit departed from him, David shed a cupful of tears and drank it every single day.—Yalkut
+⁸ During the twenty-two years the Holy Spirit departed from him, David shed a cupful of tears and drank it every single day.—Yalkut (Samuel 165)
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Tachanun 116
@@ -38495,10 +38492,10 @@ and they abominate us
 כְּטֻמְאַת הַנִּדָּה:
 
 
-like the impurity of the *nidah.*²⁷ is menstrual uncleanliness. See Leviticus 12:2.
+like the impurity of the *nidah.*²⁷
 
 footnotes:
-²⁷ Nidah
+²⁷ Nidah is menstrual uncleanliness. See Leviticus 12:2.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Vehu Rachum 200
@@ -38884,7 +38881,7 @@ tortured and humiliated.
 And yet despite all this,³¹
 
 footnotes:
-³¹ This refrain gives striking expression to the steadfastness of the Jew amid all his agony and martyrdom.The one concept which, more than anything else, protected Israel from the base impulse of vengefulness, is proclaimed in these last few petitions. They teach us that we must commit to none other than God all vengeance and retribution for the suffering we sustain at the hands of others. Sacred literature is replete with assurances of God's retribution for all that we have suffered at the hands of our foes.
+³¹ This refrain gives striking expression to the steadfastness of the Jew amid all his agony and martyrdom. The one concept which, more than anything else, protected Israel from the base impulse of vengefulness, is proclaimed in these last few petitions. They teach us that we must commit to none other than God all vengeance and retribution for the suffering we sustain at the hands of others. Sacred literature is replete with assurances of God's retribution for all that we have suffered at the hands of our foes.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Vehu Rachum 234
@@ -40419,10 +40416,10 @@ do not hide Your presence from us.
 חֽוּסָה יְהֹוָה עַל־יִשְׂרָאֵל עַמֶּֽךָ
 
 
-Adonoy, spare Your people¹ to be recited by latecomers to the synagogue, instead of the entire “*Vehu Rachum*”, so that they could pay attention to the reading of the Torah.
+Adonoy, spare Your people¹
 
 footnotes:
-¹ This verse from Joel (2:17) was inserted here by the sages of Italy as an abbreviated form of Tachanun
+¹ This verse from Joel (2:17) was inserted here by the sages of Italy as an abbreviated form of Tachanun to be recited by latecomers to the synagogue, instead of the entire “Vehu Rachum”, so that they could pay attention to the reading of the Torah.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Reading of the Torah 9
@@ -41203,10 +41200,10 @@ May the Father of mercy have compassion
 עַם עֲמוּסִים,
 
 
-on the people borne² See Isaiah 46:3, “Israel which are *borne* by Me from the belly, which are *carried* by Me from the womb.” by Him,
+on the people borne² by Him,
 
 footnotes:
-² See Exodus 19:4, “You have seen what I did to the Egyptians, and how I carried you on eagles’ wings.”
+² See Exodus 19:4, “You have seen what I did to the Egyptians, and how I carried you on eagles’ wings.” See Isaiah 46:3, “Israel which are borne by Me from the belly, which are carried by Me from the womb.”
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Reading of the Torah 85
@@ -41272,10 +41269,10 @@ and may He rebuke the evil impulse
 מִן הַנְּ֒שׂוּאִים,
 
 
-from those who have been carried³ See Isaiah 46:3, “Israel which are *borne* by Me from the belly, which are *carried* by Me from the womb.” by Him;
+from those who have been carried³ by Him;
 
 footnotes:
-³ See Exodus 19:4, “You have seen what I did to the Egyptians, and how I carried you on eagles’ wings.”
+³ See Exodus 19:4, “You have seen what I did to the Egyptians, and how I carried you on eagles’ wings.” See Isaiah 46:3, “Israel which are borne by Me from the belly, which are carried by Me from the womb.”
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Reading of the Torah 91
@@ -41787,11 +41784,10 @@ who has released me
 מֵעָנְשׁוֹ שֶׁל זֶה:
 
 
-from the punishment¹ the father is no longer responsible for their sins.
-Why then is this Beracha recited at the time of Bar Mitzvah? The *Dover Meisharim*, cites sources stating that on the contrary, children sometimes perish because of their fathers׳ sins. The fathers, in turn, are punished for causing the untimely deaths of their young children. Thus when they reach thirteen and are no longer liable for their *fathers’ sins,* the fathers too are released from the punishment they could have received for causing their children to perish. The Beracha is therefore recited at the Bar Mitzvah when the son becomes fully independent of his father. of this [boy].
+from the punishment¹ of this [boy].
 
 footnotes:
-¹ The father is liable for the sins of his children only until they have been taught and trained to perform and observe the mitzvos. Once they have reached this level, even though they are not yet thirteen years of age,
+¹ The father is liable for the sins of his children only until they have been taught and trained to perform and observe the mitzvos. Once they have reached this level, even though they are not yet thirteen years of age, the father is no longer responsible for their sins. Why then is this Beracha recited at the time of Bar Mitzvah? The Dover Meisharim, cites sources stating that on the contrary, children sometimes perish because of their fathers׳ sins. The fathers, in turn, are punished for causing the untimely deaths of their young children. Thus when they reach thirteen and are no longer liable for their fathers’ sins, the fathers too are released from the punishment they could have received for causing their children to perish. The Beracha is therefore recited at the Bar Mitzvah when the son becomes fully independent of his father.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Berachah for Father of Bar Mitzvah 7
@@ -43467,10 +43463,10 @@ And You, Holy One,
 יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל:
 
 
-are enthroned upon the praises of Israel.⁴God waits until the very last congregation of Jews has completed its prayers and then accepts the prayers of all Israel at one time.—*Avudraham*
+are enthroned upon the praises of Israel.⁴
 
 footnotes:
-⁴ God waits to hear the praises of Israel before He listens to the praises of the angels.—Etz Yosef
+⁴ God waits to hear the praises of Israel before He listens to the praises of the angels.—Etz Yosef God waits until the very last congregation of Jews has completed its prayers and then accepts the prayers of all Israel at one time.—Avudraham
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei U'va L'Tzion 104
@@ -43503,10 +43499,10 @@ Holy, holy, holy
 יְהֹוָה צְבָאוֹת
 
 
-is Adonoy of Hosts:⁵ does not indicate three ascending degrees of sanctification. Instead, it implies a declaration that He Who is holy in the loftiest regions of His heavenly abode is holy not only there but also on earth, the creation of His Almighty power; and that He was not only holy in the past, but that He is holy even now and will be holy throughout all the ages.—*S.R. Hirsch*
+is Adonoy of Hosts:⁵
 
 footnotes:
-⁵ According to the Targum interpretation, the thrice “holy” in the Kedushah
+⁵ According to the Targum interpretation, the thrice “holy” in the Kedushah does not indicate three ascending degrees of sanctification. Instead, it implies a declaration that He Who is holy in the loftiest regions of His heavenly abode is holy not only there but also on earth, the creation of His Almighty power; and that He was not only holy in the past, but that He is holy even now and will be holy throughout all the ages.—S.R. Hirsch
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei U'va L'Tzion 107
@@ -43879,11 +43875,11 @@ as the intention of the hearts of Your people,
 וְהָכֵן לְבָבָם אֵלֶֽיךָ:
 
 
-and direct their hearts to You.¹⁰ ¹¹ inspire our thoughts and direct our hearts to serve You.—*Avudraham*
+and direct their hearts to You.¹⁰ ¹¹
 
 footnotes:
 ¹⁰ I Chronicles 29:18.
-¹¹ May our recitation of the Kedushah
+¹¹ May our recitation of the Kedushah inspire our thoughts and direct our hearts to serve You.—Avudraham
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei U'va L'Tzion 140
@@ -44013,10 +44009,10 @@ You will grant truth to Jacob,
 חֶֽסֶד לְאַבְרָהָם
 
 
-kindliness to Abraham,¹⁵ the Temple service and *gemilas chasadim—*kindliness. Jacob epitomized Torah, which is the ultimate truth; Isaac personified Divine service in his readiness to be offered as a sacrifice to God; and Abraham exemplified the ideal and practice of kindliness throughout his life. We thus pray to be granted a share in the Divine truth of Torah in Jacob's merit, and to receive God's kindliness in Abraham's merit.
+kindliness to Abraham,¹⁵
 
 footnotes:
-¹⁵ The patriarchs symbolize the three pillars of the universe—Torah, avodah,—
+¹⁵ The patriarchs symbolize the three pillars of the universe—Torah, avodah,— the Temple service and gemilas chasadim—kindliness. Jacob epitomized Torah, which is the ultimate truth; Isaac personified Divine service in his readiness to be offered as a sacrifice to God; and Abraham exemplified the ideal and practice of kindliness throughout his life. We thus pray to be granted a share in the Divine truth of Torah in Jacob's merit, and to receive God's kindliness in Abraham's merit.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei U'va L'Tzion 151
@@ -44038,10 +44034,10 @@ as You have sworn to our fathers
 מִֽימֵי קֶֽדֶם:
 
 
-from the days of old.¹⁶ 7:20.
+from the days of old.¹⁶
 
 footnotes:
-¹⁶ Micah
+¹⁶ Micah 7:20.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei U'va L'Tzion 153
@@ -44063,10 +44059,10 @@ Blessed is my Master day by day;
 יַעֲמָס לָֽנוּ
 
 
-He loads us [with blessings],¹⁷ interprets the verse in this manner: “Blessed is Adonoy who loads us each day with His blessings and goodness.”
+He loads us [with blessings],¹⁷
 
 footnotes:
-¹⁷ Etz Yosef
+¹⁷ Etz Yosef interprets the verse in this manner: “Blessed is Adonoy who loads us each day with His blessings and goodness.”
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei U'va L'Tzion 155
@@ -44202,10 +44198,10 @@ footnotes:
 וְהִבְדִּילָֽנוּ מִן הַתּוֹעִים
 
 
-and set us apart from those who go astray;²³ 24:2-3, “Your fathers dwelt on the other side of the river—and they served other gods. And I took your father Abraham from the other side of the river.” See Genesis 20:13 as interpreted by *Onkelos.*
+and set us apart from those who go astray;²³
 
 footnotes:
-²³ This prayer is based on Joshua
+²³ This prayer is based on Joshua 24:2-3, “Your fathers dwelt on the other side of the river—and they served other gods. And I took your father Abraham from the other side of the river.” See Genesis 20:13 as interpreted by Onkelos.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei U'va L'Tzion 166
@@ -44293,10 +44289,10 @@ so that we shall not labor in vain
 וְלֺא נֵלֵד לַבֶּהָלָה:
 
 
-nor bring forth that which causes dismay.²⁴ and have a *lasting influence* on our lives.—*Siddur HaGra*
+nor bring forth that which causes dismay.²⁴
 
 footnotes:
-²⁴ Some women are barren; they cannot bear children at all. Others have children who are unable to live. Similarly, there arc those who study Torah only to criticize and ridicule what they learn, while others learn sincerely but later rebel against its teachings. Those who study to ridicule are comparable to the barren women who are unable to give birth. But those who later rebel are like those who bear children and bury them. We pray to God to instill His love and fear in our hearts so that our learning will bear fruit
+²⁴ Some women are barren; they cannot bear children at all. Others have children who are unable to live. Similarly, there arc those who study Torah only to criticize and ridicule what they learn, while others learn sincerely but later rebel against its teachings. Those who study to ridicule are comparable to the barren women who are unable to give birth. But those who later rebel are like those who bear children and bury them. We pray to God to instill His love and fear in our hearts so that our learning will bear fruit and have a lasting influence on our lives.—Siddur HaGra
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Ashrei U'va L'Tzion 174
@@ -46889,10 +46885,10 @@ the earth is Adonoy's
 וּמְ֒לוֹאָהּ
 
 
-and the fullness thereof,¹ 31a
+and the fullness thereof,¹
 
 footnotes:
-¹ Rabbi Judah says in the name of Rabbi Akiva, “On the first day of the week, the Levites sang psalm 24, The earth is Adonoy's and the fullness thereof, because on that day God took possession of His newly created world for Himself, in order to give possession to mankind. Yet He remained the sole Master of the world.”—Maseches Rosh Hashana
+¹ Rabbi Judah says in the name of Rabbi Akiva, “On the first day of the week, the Levites sang psalm 24, The earth is Adonoy's and the fullness thereof, because on that day God took possession of His newly created world for Himself, in order to give possession to mankind. Yet He remained the sole Master of the world.”—Maseches Rosh Hashana 31a
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm of the Day 113
@@ -47267,10 +47263,10 @@ in the Holy Temple:
 שִׁיר מִזְמוֹר לִבְנֵי קֹֽרַח:
 
 
-A song, a psalm by the sons of Korach.⁶ 31a
+A song, a psalm by the sons of Korach.⁶
 
 footnotes:
-⁶ On the second day, psalm 48, “Adonoy is great and highly extolled,” was sung by the Levites because on the second day of creation God separated the heavenly and earthly parts of the universe and ruled over both.—Maseches Rosh Hashana
+⁶ On the second day, psalm 48, “Adonoy is great and highly extolled,” was sung by the Levites because on the second day of creation God separated the heavenly and earthly parts of the universe and ruled over both.—Maseches Rosh Hashana 31a
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm of the Day 148
@@ -47337,10 +47333,9 @@ the joy of all the earth is Mount Zion,
 
 
 on the northern extremities (of Jerusalem);⁷
-*Tziyun* is the Hebrew word for a monument, a memorial for someone who has died. When it is spelled “*Tziyon,* it refers to the site of God's Sanctuary, a timeless memorial for the preservation of truth in the midst of mankind. Even though the Temple has been destroyed, the mountain symbolically reminds man of the presence of the true God.—*S.R. Hirsch*
 
 footnotes:
-⁷ Jerusalem is the source of all the joy in the world. Joy radiates from Jerusalem to the rest of the world because it is the center of the universe, both in terms of geography and history. The Temple era is the midpoint of the generations—of the generations which preceded the Temple, and of those which followed its destruction. The generations before the Temple were uplifted and imbued with the hopes of its realization; the later generations are drawn to its light by recalling its radiant glory and by anticipating its rebuilding. We mention Jerusalem at every joyous occasion to emphasize that it is the true source of joy.—Sfas Emes
+⁷ Jerusalem is the source of all the joy in the world. Joy radiates from Jerusalem to the rest of the world because it is the center of the universe, both in terms of geography and history. The Temple era is the midpoint of the generations—of the generations which preceded the Temple, and of those which followed its destruction. The generations before the Temple were uplifted and imbued with the hopes of its realization; the later generations are drawn to its light by recalling its radiant glory and by anticipating its rebuilding. We mention Jerusalem at every joyous occasion to emphasize that it is the true source of joy.—Sfas Emes Tziyun is the Hebrew word for a monument, a memorial for someone who has died. When it is spelled “Tziyon, it refers to the site of God's Sanctuary, a timeless memorial for the preservation of truth in the midst of mankind. Even though the Temple has been destroyed, the mountain symbolically reminds man of the presence of the true God.—S.R. Hirsch
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm of the Day 154
@@ -47696,10 +47691,10 @@ forever and ever,
 הוּא יְנַהֲגֵֽנוּ עַל מוּת:
 
 
-He will lead us like children.¹³ into two words *al mus.* Our translation follows Rashi, who renders it as one word.
+He will lead us like children.¹³
 
 footnotes:
-¹³ Hirsch and others translate, “He will lead us beyond death.” They divide almus
+¹³ Hirsch and others translate, “He will lead us beyond death.” They divide almus into two words al mus. Our translation follows Rashi, who renders it as one word.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm of the Day 187
@@ -47743,10 +47738,10 @@ in the Holy Temple:
 מִזְמוֹר לְאָסָף
 
 
-A psalm of Assaf¹⁴ he wrote eleven psalms (73-83). The leading Levite musician of his times, he was also endowed with the spirit of prophecy.
+A psalm of Assaf¹⁴
 
 footnotes:
-¹⁴ Assaf was one of the ten composers who contributed to the Book of Psalms;
+¹⁴ Assaf was one of the ten composers who contributed to the Book of Psalms; he wrote eleven psalms (73-83). The leading Levite musician of his times, he was also endowed with the spirit of prophecy.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm of the Day 191
@@ -47768,10 +47763,10 @@ God stands
 בַּעֲדַת אֵל
 
 
-in the congregation of the Almighty,¹⁵.—*Maseches Rosh Hashana* 31a
+in the congregation of the Almighty,¹⁵
 
 footnotes:
-¹⁵ The Talmud designates psalm 82 for the third day of the week because on the third day of Creation, God in His wisdom revealed the earth and established the world for His chosen “congregation.” This psalm is an allusion to Genesis 1:9 where we read, “God said, ‘Let the waters beneath the heavens be gathered (congregate) into one place, so that the dry land may appear’.”
+¹⁵ The Talmud designates psalm 82 for the third day of the week because on the third day of Creation, God in His wisdom revealed the earth and established the world for His chosen “congregation.” This psalm is an allusion to Genesis 1:9 where we read, “God said, ‘Let the waters beneath the heavens be gathered (congregate) into one place, so that the dry land may appear’.”.—Maseches Rosh Hashana 31a
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm of the Day 193
@@ -47884,10 +47879,10 @@ they walk along in darkness,
 יִמּֽוֹטוּ כָּל מֽוֹסְ֒דֵי אָֽרֶץ:
 
 
-all the foundations of the earth are shaken.¹⁷ 1:18). Without justice there is no stability in the world.
+all the foundations of the earth are shaken.¹⁷
 
 footnotes:
-¹⁷ Justice is one of the three pillars upon which the earth rests (Maseches Avos
+¹⁷ Justice is one of the three pillars upon which the earth rests (Maseches Avos 1:18). Without justice there is no stability in the world.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm of the Day 203
@@ -48718,10 +48713,10 @@ in the Holy Temple:
 לַמְנַצֵּֽחַ
 
 
-To Him Who grants victory—²⁰ 31a
+To Him Who grants victory—²⁰
 
 footnotes:
-²⁰ Psalm 81 was designated for the fifth day “Because God created the birds and fish on that day.” These creatures bring joy to the world and when people observe the vast variety of the bird and fish species, they are awed by God's creativity. They are thus inspired to sing joyously to God.—Maseches Rosh Hashana
+²⁰ Psalm 81 was designated for the fifth day “Because God created the birds and fish on that day.” These creatures bring joy to the world and when people observe the vast variety of the bird and fish species, they are awed by God's creativity. They are thus inspired to sing joyously to God.—Maseches Rosh Hashana 31a
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm of the Day 282
@@ -48757,10 +48752,10 @@ Sing joyously to God, our strength,
 הָרִֽיעוּ לֵאלֺהֵי יַעֲקֹב:
 
 
-shout for joy to the God of Jacob.²² Thus the verse reads, “Sound the *shofar* to the God of Jacob.”
+shout for joy to the God of Jacob.²²
 
 footnotes:
-²² Meiri associates the word הריעו with תרועה, sounding the shofar.
+²² Meiri associates the word הריעו with תרועה, sounding the shofar. Thus the verse reads, “Sound the shofar to the God of Jacob.”
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm of the Day 285
@@ -48804,10 +48799,10 @@ Blow the *shofar* on the *Rosh Chodesh,*
 בַּכֶּֽסֶה לְיוֹם חַגֵּֽנוּ:
 
 
-at the appointed time for our festive day.²³ All other festivals occur when the moon is clearly visible. Rosh Hashana occurs at the beginning of the month when the moon is barely visible.—*Maseches Rosh Hashana* 8a
+at the appointed time for our festive day.²³
 
 footnotes:
-²³ The Talmud relates the word כסה with כסה, covering.
+²³ The Talmud relates the word כסה with כסה, covering. All other festivals occur when the moon is clearly visible. Rosh Hashana occurs at the beginning of the month when the moon is barely visible.—Maseches Rosh Hashana 8a
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm of the Day 289
@@ -48843,10 +48838,10 @@ footnotes:
 עֵדוּת בִּיהוֹסֵף שָׂמוֹ
 
 
-As a testimony for Yehosef, He ordained it²⁵ from God's Name should be added to his name, making it Yehosef, יהוסף.—*Maseches Sotah* 10b.
+As a testimony for Yehosef, He ordained it²⁵
 
 footnotes:
-²⁵ Joseph feared God's Name and refused to give in to the wiles of Potiphar's wife. Because he sanctified God's Name, he merited that the letter hei
+²⁵ Joseph feared God's Name and refused to give in to the wiles of Potiphar's wife. Because he sanctified God's Name, he merited that the letter hei from God's Name should be added to his name, making it Yehosef, יהוסף.—Maseches Sotah 10b.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm of the Day 292
@@ -49248,10 +49243,10 @@ in the Holy Temple:
 יְהֹוָה מָלָךְ
 
 
-Adonoy has begun His reign,²⁸ 31a
+Adonoy has begun His reign,²⁸
 
 footnotes:
-²⁸ On the sixth day, the Levites sang Psalm 93, “Adonoy has begun his reign, with majesty He has clothed Himself,” because He completed the work of creation and reigned over all His creatures.—Maseches Rosh Hashana
+²⁸ On the sixth day, the Levites sang Psalm 93, “Adonoy has begun his reign, with majesty He has clothed Himself,” because He completed the work of creation and reigned over all His creatures.—Maseches Rosh Hashana 31a
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm of the Day 330
@@ -50872,10 +50867,10 @@ One thing I request of Adonoy,
 שִׁבְתִּי בְּבֵית יְהֹוָה
 
 
-that I may dwell³ 40b in the House of Adonoy
+that I may dwell³ in the House of Adonoy
 
 footnotes:
-³ The literal translation of שבתי is “my sitting.” The Talmud states that “no man may ‘sit’ in the courtyard of the Temple except for the kings of the House of David.”—Maseches Sotah
+³ The literal translation of שבתי is “my sitting.” The Talmud states that “no man may ‘sit’ in the courtyard of the Temple except for the kings of the House of David.”—Maseches Sotah 40b
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm from Rosh Chodesh Elul 19
@@ -51267,10 +51262,10 @@ the goodness of Adonoy
 בְּאֶֽרֶץ חַיִּים:
 
 
-in the land of living.¹⁰ holds that it refers to the World-to-Come; and Malbim says that it refers to Eretz Yisroel.
+in the land of living.¹⁰
 
 footnotes:
-¹⁰ There are various interpretations of the “Land of the living.” Some hold that it refers to the present world in which we live—Metsudas Tzion; Ramban
+¹⁰ There are various interpretations of the “Land of the living.” Some hold that it refers to the present world in which we live—Metsudas Tzion; Ramban holds that it refers to the World-to-Come; and Malbim says that it refers to Eretz Yisroel.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm from Rosh Chodesh Elul 53
@@ -51361,10 +51356,10 @@ listen all inhabitants of the decaying world!
 גַּם בְּנֵי אָדָם גַּם בְּנֵי אִישׁ
 
 
-Sons of Adam and sons of men,¹ “Men of low degree” or “Men without pedigree,” and *b'nei ish,* “Men of high degree” who can trace their ancestry to men of distinction.
+Sons of Adam and sons of men,¹
 
 footnotes:
-¹ Others translate b'nei adam,
+¹ Others translate b'nei adam, “Men of low degree” or “Men without pedigree,” and b'nei ish, “Men of high degree” who can trace their ancestry to men of distinction.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm in the House of a Mourner 8
@@ -51621,10 +51616,10 @@ and leave their wealth to others.
 קִרְבָּם
 
 
-Their inner⁷ as “their graves,” by transposing the letters to *kivrom.*Because they have no merits, the wicked will not arise at the time of resurrection and therefore, “Their graves are their houses forever” (*Ibn Ezra*). thoughts are
+Their inner⁷ thoughts are
 
 footnotes:
-⁷ Some translate the word kirbom
+⁷ Some translate the word kirbom as “their graves,” by transposing the letters to kivrom. Because they have no merits, the wicked will not arise at the time of resurrection and therefore, “Their graves are their houses forever” (Ibn Ezra).
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm in the House of a Mourner 30
@@ -51982,10 +51977,10 @@ is likened to the silenced animals.
 מִכְתָּם לְדָוִד
 
 
-A *Michtam*¹⁰ was a very special musical arrangement composed for this psalm. of David.
+A *Michtam*¹⁰ of David.
 
 footnotes:
-¹⁰ According to Rashi, a michtam
+¹⁰ According to Rashi, a michtam was a very special musical arrangement composed for this psalm.
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm in the House of a Mourner 64
@@ -52255,10 +52250,10 @@ in which my mind admonished me.
 שִׁוּיתִי יְהֺוָה לְנֶגְדִּי תָמִיד
 
 
-I have set Adonoy before me always;¹³ 22a
+I have set Adonoy before me always;¹³
 
 footnotes:
-¹³ Rabbi Hana Ben Bizra said in the name of Rabbi Shimon the Pious, “He who prays should regard himself as though the Shechina, the Divine Presence, were before him, as it is written, ‘I have set Adonoy before me always’.”—Maseches Sanhedrin
+¹³ Rabbi Hana Ben Bizra said in the name of Rabbi Shimon the Pious, “He who prays should regard himself as though the Shechina, the Divine Presence, were before him, as it is written, ‘I have set Adonoy before me always’.”—Maseches Sanhedrin 22a
 
 
 ###### Weekday Siddur Sefard Linear, The Morning Prayers, Psalm in the House of a Mourner 88
@@ -57260,10 +57255,9 @@ the return to Zion
 
 
 we will have been like dreamers.¹
-The splendor of the return to Zion will be like the realization of an impossible dream.—*Seporno*
 
 footnotes:
-¹ Upon the redemption and return to Zion, the harshness of the exile will seem to the Jews like a terrible dream.—Radak
+¹ Upon the redemption and return to Zion, the harshness of the exile will seem to the Jews like a terrible dream.—Radak The splendor of the return to Zion will be like the realization of an impossible dream.—Seporno
 
 
 ###### Weekday Siddur Sefard Linear, Birkas Hamazon 36
@@ -57274,10 +57268,10 @@ footnotes:
 אָז יִמָּלֵא שְׂחוֹק פִּֽינוּ
 
 
-Then will our mouths be filled with laughter,² 31a) Rabbi Shimon bar Yochai rules that a Jew is forbidden to fill his mouth with laughter in this world until the time comes when all nations declare: “Adonoy has done great things for them”—as the verse states: אז ימלא שחוק פינו, *then*: only then, when God’s love for us is universally recognized, may we experience total exultation.
+Then will our mouths be filled with laughter,²
 
 footnotes:
-² In the Talmud (Maseches Berachos
+² In the Talmud (Maseches Berachos 31a) Rabbi Shimon bar Yochai rules that a Jew is forbidden to fill his mouth with laughter in this world until the time comes when all nations declare: “Adonoy has done great things for them”—as the verse states: אז ימלא שחוק פינו, then: only then, when God’s love for us is universally recognized, may we experience total exultation.
 
 
 ###### Weekday Siddur Sefard Linear, Birkas Hamazon 37
@@ -57657,10 +57651,10 @@ with His goodness,
 בְּחֵן בְּ֒חֶֽסֶד וּבְ֒רַחֲמִים
 
 
-with favor, with kindness, and with mercy.⁵ in the eyes of God and are nourished because of their merit. Those who are not so worthy and do not find favor, are provided for through God’s beneficent *kindness*; while even the least worthy are recipients of God’s *mercy.*— *Maharal* in *Nesivos Olom*
+with favor, with kindness, and with mercy.⁵
 
 footnotes:
-⁵ The righteous find favor
+⁵ The righteous find favor in the eyes of God and are nourished because of their merit. Those who are not so worthy and do not find favor, are provided for through God’s beneficent kindness; while even the least worthy are recipients of God’s mercy.— Maharal in Nesivos Olom
 
 
 ###### Weekday Siddur Sefard Linear, Birkas Hamazon 79
@@ -57842,10 +57836,10 @@ Blessed are You, Adonoy
 הַזָּן אֶת הַכֹּל:
 
 
-Who nourishes all.⁸ was composed by Moses in appreciation for the manna which God provided for the Jews in the desert. The second blessing, beginning with “Let us thank You,” was composed by Joshua in gratitude for the privilege of entering the Promised Land. The third blessing, beginning with “Have mercy,” was composed by David who conquered Jerusalem, and by Solomon who built the Temple. The fourth blessing “Who is good and beneficent to all” was composed by Rabban Gamliel the Elder and his court in Yavneh in gratitude to God for preserving the bodies of the victims of the Roman massacre at Betar, and for being enabled to bring them to proper burial.—*Maseches Berachos* 48b
+Who nourishes all.⁸
 
 footnotes:
-⁸ The first blessing of the Birkas Hamazon
+⁸ The first blessing of the Birkas Hamazon was composed by Moses in appreciation for the manna which God provided for the Jews in the desert. The second blessing, beginning with “Let us thank You,” was composed by Joshua in gratitude for the privilege of entering the Promised Land. The third blessing, beginning with “Have mercy,” was composed by David who conquered Jerusalem, and by Solomon who built the Temple. The fourth blessing “Who is good and beneficent to all” was composed by Rabban Gamliel the Elder and his court in Yavneh in gratitude to God for preserving the bodies of the victims of the Roman massacre at Betar, and for being enabled to bring them to proper burial.—Maseches Berachos 48b
 
 
 ###### Weekday Siddur Sefard Linear, Birkas Hamazon 95
@@ -57969,10 +57963,10 @@ which You sealed in our flesh;
 וְעַל תּוֹרָתְ֒ךָ שֶׁלִּמַּדְתָּֽנוּ
 
 
-for Your Torah¹⁰ “Statutes” (חֻקִים) are beyond human understanding and are therefore merely *made known* to man, for man cannot comprehend them. *Eyun Tefilloh* which You taught us;
+for Your Torah¹⁰ which You taught us;
 
 footnotes:
-¹⁰ “Torah” refers to laws which are comprehensible to the human intellect; it is therefore taught.
+¹⁰ “Torah” refers to laws which are comprehensible to the human intellect; it is therefore taught. “Statutes” (חֻקִים) are beyond human understanding and are therefore merely made known to man, for man cannot comprehend them. Eyun Tefilloh
 
 
 ###### Weekday Siddur Sefard Linear, Birkas Hamazon 106
@@ -59670,10 +59664,10 @@ Blessed are You, Adonoy,
 בּוֹנֵה בְרַחֲמָיו יְרוּשָׁלָֽיִם, אָמֵן:
 
 
-Builder of Jerusalem in His mercy. Amein.¹⁶ 45b
+Builder of Jerusalem in His mercy. Amein.¹⁶
 
 footnotes:
-¹⁶ It is unusual for one to answer Amein after his own blessing. This blessing ends with Amein because it marks the end of the three blessings, authority for which is derived from Deuteronomy (8:10) and separates them from the next blessing which is Rabbinic in origin.—Maseches Berachos
+¹⁶ It is unusual for one to answer Amein after his own blessing. This blessing ends with Amein because it marks the end of the three blessings, authority for which is derived from Deuteronomy (8:10) and separates them from the next blessing which is Rabbinic in origin.—Maseches Berachos 45b
 
 
 ###### Weekday Siddur Sefard Linear, Birkas Hamazon 269
@@ -60347,10 +60341,10 @@ and all that is theirs.
 יְהִי רָצוֹן
 
 
-May¹⁸ 46a). It has been omitted in most Siddurim. The Mishnah Berura (201:5) takes issue with its omission. We have incorporated it in this edition. it be God's will that the
+May¹⁸ it be God's will that the
 
 footnotes:
-¹⁸ This blessing is quoted from the talmud (Maseches Berachos
+¹⁸ This blessing is quoted from the talmud (Maseches Berachos 46a). It has been omitted in most Siddurim. The Mishnah Berura (201:5) takes issue with its omission. We have incorporated it in this edition.
 
 
 ###### Weekday Siddur Sefard Linear, Birkas Hamazon 333
@@ -64173,10 +64167,10 @@ Heed the blessing of the children of Jeshurun
 בְּנֵי אַהֲרֹן:
 
 
-(and) the sons of Aaron.¹ mentioned in Numbers, 6:24-26.
+(and) the sons of Aaron.¹
 
 footnotes:
-¹ The blessing of the children of Jeshurun refers to the blessings recited by all Jews, whereas the blessings of the sons of Aaron refers to the special Birkas Kohanim,
+¹ The blessing of the children of Jeshurun refers to the blessings recited by all Jews, whereas the blessings of the sons of Aaron refers to the special Birkas Kohanim, mentioned in Numbers, 6:24-26.
 
 
 ###### Weekday Siddur Sefard Linear, Birchas Hamazon for Sheva Berachos 15
@@ -66928,10 +66922,10 @@ May the Merciful One send us
 כֹּהֵן צֶֽדֶק
 
 
-the righteous *Kohein*². Others understand it as a reference to Aaron, the original *Kohein Gadol* who is to come alive again after the coming of the Moshiach.
+the righteous *Kohein*²
 
 footnotes:
-² Some consider this as a reference to the Prophet Elijah, who, according to one view, is considered a Kohein
+² Some consider this as a reference to the Prophet Elijah, who, according to one view, is considered a Kohein. Others understand it as a reference to Aaron, the original Kohein Gadol who is to come alive again after the coming of the Moshiach.
 
 
 ###### Weekday Siddur Sefard Linear, Birkas Hamzon for Bris Milah 115
@@ -78903,10 +78897,9 @@ He frequently withdraws His anger
 
 
 and does not arouse all His rage.¹
-Midrash Tanchuma (*Pinchos* 13) notes that the morning sacrifice (תמיד של שחר) atoned for sins committed during the night, while the afternoon sacrifice (תמיד של בין הערבים) atoned for sins committed during the day. Since the evening service does not represent Temple sacrifice, it became customary to recite this verse because it mentions that God “atones iniquity.”—*Avudraham*
 
 footnotes:
-¹ Psalms 78:38. This verse consists of thirteen Hebrew words. It recalls the “thirteen attributes of Divine mercy” (Exodus 34:67). In the evening when man pauses from the rush of his daily activities, he is conscious of having sinned during the day, and thus begins his prayer with this appeal for Divine mercy.—Machzor Vitry
+¹ Psalms 78:38. This verse consists of thirteen Hebrew words. It recalls the “thirteen attributes of Divine mercy” (Exodus 34:67). In the evening when man pauses from the rush of his daily activities, he is conscious of having sinned during the day, and thus begins his prayer with this appeal for Divine mercy.—Machzor Vitry Midrash Tanchuma (Pinchos 13) notes that the morning sacrifice (תמיד של שחר) atoned for sins committed during the night, while the afternoon sacrifice (תמיד של בין הערבים) atoned for sins committed during the day. Since the evening service does not represent Temple sacrifice, it became customary to recite this verse because it mentions that God “atones iniquity.”—Avudraham
 
 
 ###### Weekday Siddur Sefard Linear, Maariv, Berachos Preceding Shema 9
@@ -80677,10 +80670,10 @@ Who exacts payment [punishment]
 מִצָּרֵֽינוּ
 
 
-from our oppressors,⁴ says that “oppressors” (צרינו) refers to those who actively persecute us whereas “enemies” (אויבינו) refers to those who would rejoice over our misfortune without necessarily contributing to our downfall in an outright manner.
+from our oppressors,⁴
 
 footnotes:
-⁴ The Malbim
+⁴ The Malbim says that “oppressors” (צרינו) refers to those who actively persecute us whereas “enemies” (אויבינו) refers to those who would rejoice over our misfortune without necessarily contributing to our downfall in an outright manner.
 
 
 ###### Weekday Siddur Sefard Linear, Maariv, Berachos Following Shema 14
@@ -81287,10 +81280,10 @@ and direct us to better ourselves
 בְּעֵצָה טוֹבָה מִלְּ֒פָנֶֽיךָ
 
 
-through Your good counsel;¹³ and *Siach Yitzchak*
+through Your good counsel;¹³
 
 footnotes:
-¹³ We particularly ask of Him at night to bless us with wise counsel. Daytime is the time for achievement, but the rest that comes with nightfall is made to allow man to compose his thoughts. By virtue of the complete relaxation It affords, sleep endows the mind and spirit with renewed vigor. We pray therefore for Divine aid so that our nightly rest will help us take wise counsel and affirm worthy resolution for future days.—Avudraham
+¹³ We particularly ask of Him at night to bless us with wise counsel. Daytime is the time for achievement, but the rest that comes with nightfall is made to allow man to compose his thoughts. By virtue of the complete relaxation It affords, sleep endows the mind and spirit with renewed vigor. We pray therefore for Divine aid so that our nightly rest will help us take wise counsel and affirm worthy resolution for future days.—Avudraham and Siach Yitzchak
 
 
 ###### Weekday Siddur Sefard Linear, Maariv, Berachos Following Shema 68
@@ -81348,10 +81341,10 @@ famine and sorrow.
 וְהָסֵר שָׂטָן מִלְּ֒פָנֵֽינוּ
 
 
-Remove the adversary¹⁵ and others from before us
+Remove the adversary¹⁵ from before us
 
 footnotes:
-¹⁵ The Hebrew word שטן (Satan) used in the Prayer Book refers to the Evil Impulse, the lower passions which are a hindrance to man's pursuit of the nobler aims in life. It is against the dominance of this impulse that the Jew prays. The “adversary,” therefore, is any person, spirit, or Evil Impulse that seduces us to do wrong.—Dover Sholom
+¹⁵ The Hebrew word שטן (Satan) used in the Prayer Book refers to the Evil Impulse, the lower passions which are a hindrance to man's pursuit of the nobler aims in life. It is against the dominance of this impulse that the Jew prays. The “adversary,” therefore, is any person, spirit, or Evil Impulse that seduces us to do wrong.—Dover Sholom and others
 
 
 ###### Weekday Siddur Sefard Linear, Maariv, Berachos Following Shema 73
@@ -93318,10 +93311,10 @@ footnotes:
 וּמַעֲשֵׂה יָדֵֽינוּ כּוֹנְ֒נָה עָלֵֽינוּ.
 
 
-and the work³ be willingly accepted by God. Then he prays that even the work we do for our own needs be acceptable before Gold.—*Iyun T’Filoh* of our hands establish for us
+and the work³ of our hands establish for us
 
 footnotes:
-³ David prays first that the service Jewry performs in the Sanctuary, the sacrificial offerings, and the general performance of mitzvos
+³ David prays first that the service Jewry performs in the Sanctuary, the sacrificial offerings, and the general performance of mitzvos be willingly accepted by God. Then he prays that even the work we do for our own needs be acceptable before Gold.—Iyun T’Filoh
 
 
 ###### Weekday Siddur Sefard Linear, Prayer Before Retiring at Night 93
@@ -93332,10 +93325,10 @@ footnotes:
 וּמַעֲשֵׂה יָדֵֽינוּ כּוֹנְ֒נֵֽהוּ:
 
 
-and the work⁴ refers to the actual endeavors of our hands, whereas the second mention of *work* refers to what was achieved by our hands.—*Iyun Tefilloh* of our hands may He establish.
+and the work⁴ of our hands may He establish.
 
 footnotes:
-⁴ The first mention of work
+⁴ The first mention of work refers to the actual endeavors of our hands, whereas the second mention of work refers to what was achieved by our hands.—Iyun Tefilloh
 
 
 ###### Weekday Siddur Sefard Linear, Prayer Before Retiring at Night 94
@@ -93558,10 +93551,10 @@ Only with your eyes will you behold
 וְשִׁלֻּמַת רְשָׁעִים תִּרְאֶה.
 
 
-and see the punishment of the wicked.⁶ the destruction but you will not be harmed by it.
+and see the punishment of the wicked.⁶
 
 footnotes:
-⁶ You will only see
+⁶ You will only see the destruction but you will not be harmed by it.
 
 
 ###### Weekday Siddur Sefard Linear, Prayer Before Retiring at Night 114
@@ -99767,10 +99760,10 @@ You gave Rosh Chodesh days to Your People,
 זְמַן כַּפָּרָה
 
 
-[as] a time of atonement¹ beginnings are holy, and the beginning of the month calls forth serious reflections regarding sins committed during the previous month. This concept was crystallized by Rabbi Moshe Cordovero of Safed, who inaugurated the practice of fasting on the day before Rosh Chodesh (except at the end of Nisan, Elul, Tishrei and Kislev) as Yom Kippur Koton, a minor day of atonement.
+[as] a time of atonement¹
 
 footnotes:
-¹ Rosh Chodesh is designated as “a time of atonement,” a reminder of its solemn aspect which should be deeply stressed. In Judaism all
+¹ Rosh Chodesh is designated as “a time of atonement,” a reminder of its solemn aspect which should be deeply stressed. In Judaism all beginnings are holy, and the beginning of the month calls forth serious reflections regarding sins committed during the previous month. This concept was crystallized by Rabbi Moshe Cordovero of Safed, who inaugurated the practice of fasting on the day before Rosh Chodesh (except at the end of Nisan, Elul, Tishrei and Kislev) as Yom Kippur Koton, a minor day of atonement.
 
 
 ###### Weekday Siddur Sefard Linear, Musaf for Rosh Chodesh 93
@@ -99803,10 +99796,10 @@ When they brought before You
 זִבְחֵי רָצוֹן
 
 
-free-will offerings,² burnt-offerings, which are a free-will expression of our resolve to strive upward toward a rejuvenated future.—*S.R. Hirsch*
+free-will offerings,²
 
 footnotes:
-² These are burnt-offerings, “olos,
+² These are burnt-offerings, “olos, burnt-offerings, which are a free-will expression of our resolve to strive upward toward a rejuvenated future.—S.R. Hirsch
 
 
 ###### Weekday Siddur Sefard Linear, Musaf for Rosh Chodesh 96
@@ -99842,10 +99835,10 @@ to atone for them.
 זִכָּרוֹן לְכֻלָּם יִהְיוּ
 
 
-These were a memorial for all of them,⁴ each, which each male adult member of the House of Israel had to make annually. Therefore these offerings served as a memorial that represented all the contributors.—*S.R. Hirsch*
+These were a memorial for all of them,⁴
 
 footnotes:
-⁴ The communal-offerings were purchased from a fund comprised of individual donations of a half shekel
+⁴ The communal-offerings were purchased from a fund comprised of individual donations of a half shekel each, which each male adult member of the House of Israel had to make annually. Therefore these offerings served as a memorial that represented all the contributors.—S.R. Hirsch
 
 
 ###### Weekday Siddur Sefard Linear, Musaf for Rosh Chodesh 99
@@ -99867,10 +99860,10 @@ and the deliverance of their soul
 מִיַּד שׂוֹנֵא:
 
 
-from the hand of the enemy.⁵) which drives man to undermine the purity of his soul through lust and passion.—*S.R. Hirsch*
+from the hand of the enemy.⁵
 
 footnotes:
-⁵ This refers to man's eternal enemy, the Evil Inclination (yetzer hara
+⁵ This refers to man's eternal enemy, the Evil Inclination (yetzer hara) which drives man to undermine the purity of his soul through lust and passion.—S.R. Hirsch
 
 
 ###### Weekday Siddur Sefard Linear, Musaf for Rosh Chodesh 101
@@ -100338,10 +100331,10 @@ and one-tenth for each lamb,
 וְיַֽיִן כְּנִסְכּוֹ
 
 
-and wine according to each libation;⁸ for each bullock, a third of a *hin* for the ram, and a fourth of a *hin* for each lamb.
+and wine according to each libation;⁸
 
 footnotes:
-⁸ Half a hin
+⁸ Half a hin for each bullock, a third of a hin for the ram, and a fourth of a hin for each lamb.
 
 
 ###### Weekday Siddur Sefard Linear, Musaf for Rosh Chodesh 143

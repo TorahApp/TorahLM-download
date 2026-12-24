@@ -726,10 +726,10 @@ footnotes:
 **כמה מעלות טובות למקום עלינו.** יש מפרשין לפי שאילו התנאים היו מעלין כל אחד ואחד בחשבון לפיכך אמר [כמה מעלות טובות] כלומר עדיין נוכל לספר ולהרבות במעלות הטובות והנסים שעשה לנו המקום כמה וכמה מרוב חיבתו עלינו.
 
 
-**Dayyenu:** **How many favors (*ma’alot*) has the omnipresent bestowed upon us:** There are those who explain that since these *Tana’im*⁶ refers to those sages who lived in the period prior to or contemporary with Rabbi Judah the prince (200 CE), the author of the *Mishnah.* These three sages appeared in the passages prior to this with. They are famous for having multiplied the number of plagues to 50, 200, and 250. multiplied (*ma’alim*) the number each of the plagues and miracles, therefore the *Maggid* said “How many favors (*ma’alot*)…” That is, (even with all the miracles we have mentioned), we can still increase and speak of the favors and miracles that omnipresent did for us and how great is God’s love for us.
+**Dayyenu:** **How many favors (*ma’alot*) has the omnipresent bestowed upon us:** There are those who explain that since these *Tana’im*⁶ multiplied (*ma’alim*) the number each of the plagues and miracles, therefore the *Maggid* said “How many favors (*ma’alot*)…” That is, (even with all the miracles we have mentioned), we can still increase and speak of the favors and miracles that omnipresent did for us and how great is God’s love for us.
 
 footnotes:
-⁶ They are Rabbi Yosi, Rabbi Eliezer, and Rabbi Akiva. The word Tana’im
+⁶ They are Rabbi Yosi, Rabbi Eliezer, and Rabbi Akiva. The word Tana’im refers to those sages who lived in the period prior to or contemporary with Rabbi Judah the prince (200 CE), the author of the Mishnah. These three sages appeared in the passages prior to this with. They are famous for having multiplied the number of plagues to 50, 200, and 250.
 
 
 ###### Shibolei HaLeket on Pesach Haggadah, Magid, Dayenu 2:1
@@ -740,12 +740,12 @@ footnotes:
 וכן מפרש והולך אלו הוציאנו ממצרים ולא עשה בהם שפטים היה נס גדול והיה די לנו כמפורש באגדה או הנסה אלהים לבא לקחת לו גוי מקרב גוי מהו גוי מקרב גוי כזה שמושך את העובר ממעי אמו בלא זמנו שלא היו ראויין לצאת שהיתה מדת הדין מקטרגת עליהן אלו עובדי ע"ז ואלו עובדי ע"ז אלו מגלי עריות ואלו מגלי עריות כו'.
 
 
-This explanation continues: “**If he took us out of Egypt and did not pass judgment**,”⁷ it would have been a great miracle and it would have been enough for us as it is explained in the Midrash, “Has God ever come to take a nation out of another nation? (Deut. 4:34) What does the text mean when it says “a nation out of another nation?” This like one who takes a fetus out of its mother before its time, when it is was not ready yet. Israel was not ready yet since the attribute of justice could accuse Israel and say: “These (the Egyptians) are idolaters and these (the Israelites) are idolaters⁸. These commit acts of sexual immorality and these commit acts of sexual immorality.⁹) and these wear their hair in the manner of the gentile.” *Migadlay b’lorit and migalei arayot* are similar to one another.
+This explanation continues: “**If he took us out of Egypt and did not pass judgment**,”⁷ it would have been a great miracle and it would have been enough for us as it is explained in the Midrash, “Has God ever come to take a nation out of another nation? (Deut. 4:34) What does the text mean when it says “a nation out of another nation?” This like one who takes a fetus out of its mother before its time, when it is was not ready yet. Israel was not ready yet since the attribute of justice could accuse Israel and say: “These (the Egyptians) are idolaters and these (the Israelites) are idolaters⁸. These commit acts of sexual immorality and these commit acts of sexual immorality.⁹
 
 footnotes:
 ⁷ Note that the way Shibbolei Haleket reads dayyenu is not the standard way IF God had done A and not done B, it would have been enough. Instead he read it If God had done A and B and not done C it would have been enough for us!
 ⁸ The idea here is that the Israelites were not worthy of being redeemed since they were still copying their idolatrous neighbors.
-⁹ One version of this statement suggests that it should read, “These wear their hair in the manner of the gentiles (migadlay b’lorit
+⁹ One version of this statement suggests that it should read, “These wear their hair in the manner of the gentiles (migadlay b’lorit) and these wear their hair in the manner of the gentile.” Migadlay b’lorit and migalei arayot are similar to one another.
 
 
 ###### Shibolei HaLeket on Pesach Haggadah, Magid, Dayenu 3:1

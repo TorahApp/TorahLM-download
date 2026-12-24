@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat Emet 357 (Segments: 3721, License: unknown)
 
-Version (En): Mishnah Yomit by Dr. Joshua Kulp (Segments: 1974)
+Version (En): Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981; Sefaria Community Translation; The Standard Prayer Book, tr. by Simeon Singer, [1915]; Mishnah Yomit by Dr. Joshua Kulp; Mourner’s Kaddish in Aramaic Transliteration; Siddur sha'ar zahav (Segments: 1974)
 
 
 ## Weekday
@@ -129,10 +129,10 @@ Blessed are You, Adonoy our God, King of the Universe, Who sanctified us with Hi
 **יְהִי רָצוֹן** מִלְּ֒פָנֶיךָ יְהֹוָה אֱלֹהַי וֵאלֹהֵי אֲבוֹתַי שֶׁתְּ֒הֵא חֲשׁוּבָה מִצְוַת צִיצִית לְפָנֶֽיךָ כְּאִלּוּ קִיַּמְתִּֽיהָ בְּכָל פְּרָטֶֽיהָ וְדִקְדּוּקֶֽיהָ וְכַוָּנוֹתֶֽיהָ וְתַרְיַ"ג מִצְווֹת הַתְּ֒לוּיוֹת בָּהּ, אָמֵן סֶלָה:
 
 
-May it be Your will Adonoy, my God, and God of my fathers, to consider [my fulfillment of] the *mitzva* of *tzitzis* before You as though I had fulfilled it in every detail, accurately and with full intent, and the 613¹ of the Torah. This symbolizes the Talmudic statement (Maseches Nedarim 25a) that the wearing of *tzitzis* equals the observance of the whole Torah. commandments that depend on it. Amein, Selah.
+May it be Your will Adonoy, my God, and God of my fathers, to consider [my fulfillment of] the *mitzva* of *tzitzis* before You as though I had fulfilled it in every detail, accurately and with full intent, and the 613¹ commandments that depend on it. Amein, Selah.
 
 footnotes:
-¹ The numerical value of the word צִיצִית is 600 which, with the 8 threads and 5 knots of the צִיצִית itself, makes 613, the exact number of the mitzvos
+¹ The numerical value of the word צִיצִית is 600 which, with the 8 threads and 5 knots of the צִיצִית itself, makes 613, the exact number of the mitzvos of the Torah. This symbolizes the Talmudic statement (Maseches Nedarim 25a) that the wearing of tzitzis equals the observance of the whole Torah.
 
 
 
@@ -411,10 +411,10 @@ footnotes:
 **וַיְדַבֵּר** יְהֹוָה אֶל־משֶׁה לֵּאמֹר: קַדֶּשׁ־לִי כָל־בְּכוֹר פֶּֽטֶר כָּל־רֶֽחֶם בִּבְנֵי יִשְׂרָאֵל בָּאָדָם וּבַבְּ֒הֵמָה לִי הוּא: וַיֹּֽאמֶר משֶׁה אֶל־הָעָם זָכוֹר אֶת־הַיּוֹם הַזֶּה אֲשֶׁר יְצָאתֶם מִמִּצְרַֽיִם מִבֵּית עֲבָדִים כִּי בְּחֹֽזֶק יָד הוֹצִיא יְהֹוָה אֶתְכֶם מִזֶּה וְלֹא יֵאָכֵל חָמֵץ: הַיּוֹם אַתֶּם יֹצְ֒אִים בְּחֹֽדֶשׁ הָאָבִיב: וְהָיָה כִי־יְבִיאֲךָ יְהֹוָה אֶל־אֶֽרֶץ הַכְּ֒נַעֲנִי וְהַחִתִּי וְהָאֱמֹרִי וְהַחִוִּי וְהַיְבוּסִי אֲשֶׁר נִשְׁבַּע לַאֲבֹתֶֽיךָ לָֽתֶת לָךְ אֶֽרֶץ זָבַת חָלָב וּדְבָשׁ וְעָבַדְתָּ אֶת־הָעֲבֹדָה הַזֹּאת בַּחֹֽדֶשׁ הַזֶּה: שִׁבְעַת יָמִים תֹּאכַל מַצֹּת וּבַיּוֹם הַשְּׁ֒בִיעִי חַג לַיהוָֹה: מַצּוֹת יֵאָכֵל אֵת שִׁבְעַת הַיָּמִים וְלֹא־יֵרָאֶה לְךָ חָמֵץ וְלֹא־יֵרָאֶה לְךָ שְׂאֹר בְּכָל־גְּבֻלֶֽךָ: וְהִגַּדְתָּ לְבִנְךָ בַּיּוֹם הַהוּא לֵאמֹר בַּֽעֲבוּר זֶה עָשָׂה יְהֹוָה לִי בְּצֵאתִי מִמִּצְרָֽיִם: וְהָיָה לְךָ לְאוֹת עַל־יָדְ֒ךָ וּלְזִכָּרוֹן בֵּין עֵינֶֽיךָ לְמַֽעַן תִּֽהְיֶה תּוֹרַת יְהֹוָה בְּפִֽיךָ כִּי בְּיָד חֲזָקָה הוֹצִאֲךָ יְהֹוָה מִמִּצְרָֽיִם: וְשָׁמַרְתָּ אֶת־הַחֻקָּה הַזֹּאת לְמוֹעֲדָהּ מִיָּמִים יָמִֽימָה:
 
 
-Adonoy spoke to Moses, saying: “Sanctify unto Me all the firstborn, whatsoever opens the womb among the Children of Israel, both of man and beast is Mine.” And Moses said to the people: “Remember this day on which you came out of Egypt, out of the house of bondage, for with a strong hand Adonoy brought you out from here, and [therefore] you must not eat *chametz.* This day you are departing, in the month of springtime. And it will be when Adonoy will bring you to the land of the Canaanites and the Hittites, and the Emorites, and the Hivites, and the Jebusites, which He swore to your fathers to give you, a land flowing with milk and honey, you shall perform this service in this month. Seven days, you shall eat matzos, and on the seventh day there shall be a festival [dedicated] to Adonoy. Matzos shall be eaten during these seven days, and no *chametz* and no leaven shall be seen in your possession within all your boundaries. And you shall relate to your son on that day, saying: ‘Because of this Adonoy acted on my behalf when I came out of Egypt. And it shall be for a sign upon your arm², affection for the mitzvah. and for a reminder between your eyes³ so that Adonoy’s teaching will be [the words of] your mouth; for with a strong hand Adonoy brought you out of Egypt. And you shall keep this ordinance in its appointed time from year to year.
+Adonoy spoke to Moses, saying: “Sanctify unto Me all the firstborn, whatsoever opens the womb among the Children of Israel, both of man and beast is Mine.” And Moses said to the people: “Remember this day on which you came out of Egypt, out of the house of bondage, for with a strong hand Adonoy brought you out from here, and [therefore] you must not eat *chametz.* This day you are departing, in the month of springtime. And it will be when Adonoy will bring you to the land of the Canaanites and the Hittites, and the Emorites, and the Hivites, and the Jebusites, which He swore to your fathers to give you, a land flowing with milk and honey, you shall perform this service in this month. Seven days, you shall eat matzos, and on the seventh day there shall be a festival [dedicated] to Adonoy. Matzos shall be eaten during these seven days, and no *chametz* and no leaven shall be seen in your possession within all your boundaries. And you shall relate to your son on that day, saying: ‘Because of this Adonoy acted on my behalf when I came out of Egypt. And it shall be for a sign upon your arm² and for a reminder between your eyes³ so that Adonoy’s teaching will be [the words of] your mouth; for with a strong hand Adonoy brought you out of Egypt. And you shall keep this ordinance in its appointed time from year to year.
 
 footnotes:
-² It is customary here, to touch the tefillin of the arm with the tallis or hand. Some then kiss the tallis or hand as an act of chivuv mitzvah
+² It is customary here, to touch the tefillin of the arm with the tallis or hand. Some then kiss the tallis or hand as an act of chivuv mitzvah, affection for the mitzvah.
 ³ It is customary here, to touch the tefillin of the head. See previous note.
 
 
@@ -426,10 +426,10 @@ footnotes:
 **וְהָיָה כִּי־יְבִאֲךָ** יְהֹוָה אֶל־אֶֽרֶץ הַכְּ֒נַעֲנִי כַּאֲשֶׁר נִשְׁבַּע לְךָ וְלַאֲבֹתֶֽיךָ וּנְתָנָהּ לָךְ: וְהַעֲבַרְתָּ כָל־פֶּֽטֶר־רֶֽחֶם לַֽיהוָֹה וְכָל פֶּֽטֶר שֶֽׁגֶר בְּהֵמָה אֲשֶׁר יִהְיֶה לְךָ הַזְּ֒כָרִים לַיהוָֹה: וְכָל־פֶּֽטֶר חֲמֹר תִּפְדֶּה בְשֶׂה וְאִם־לֹא תִפְדֶּה וַעֲרַפְתּוֹ וְכֹל בְּכוֹר אָדָם בְּבָנֶֽיךָ תִּפְדֶּה: וְהָיָה כִּי־יִשְׁאָלְ֒ךָ בִנְךָ מָחָר לֵאמֹר מַה־זֹּאת וְאָמַרְתָּ אֵלָיו בְּחֹֽזֶק יָד הוֹצִיאָֽנוּ יְהֹוָה מִמִּצְרַֽיִם מִבֵּית עֲבָדִים: וַיְהִי כִּי־הִקְשָׁה פַרְעֹה לְשַׁלְּ֒חֵנוּ וַיַּהֲרֹג יְהֹוָה כָּל־בְּכוֹר בְּאֶֽרֶץ מִצְרַֽיִם מִבְּֽ֒כֹר אָדָם וְעַד־בְּכוֹר בְּהֵמָה עַל־כֵּן אֲנִי זֹבֵֽחַ לַֽיהוָֹה כָּל־פֶּֽטֶר רֶֽחֶם הַזְּ֒כָרִים וְכָל־בְּכוֹר בָּנַי אֶפְדֶּה: וְהָיָה לְאוֹת עַל־יָדְ֒כָה וּלְטוֹטָפֹת בֵּין עֵינֶֽיךָ כִּי בְּחֹֽזֶק יָד הוֹצִיאָֽנוּ יְהֹוָה מִמִּצְרָֽיִם:
 
 
-And it will be, when Adonoy will bring you to the land of the Canaanites as He swore unto you and to your fathers, and will have given it to you. Then you shall bring to Adonoy every one that opens the womb, and every firstling that is dropped by cattle that belong to you, the males shall belong to Adonoy, The firstling of a donkey you shall redeem with a lamb; and if you do not redeem it, then you must kill it by breaking its neck. You must redeem every firstborn of man among your children. And it will be when your son asks you in future times, saying: ‘What is this?’ You shall say to him: ‘With a strong hand Adonoy brought us out of Egypt, out of the house of bondage. And it was when Pharaoh unyieldingly refused to let us go, that Adonoy killed all the firstborn in the land of Egypt, from the firstborn of man, to the firstborn of beast; therefore I sacrifice to Adonoy all that opens the womb that are males, and every firstborn of my sons, I redeem.’ And it shall be a sign upon your arm,⁴, affection for the mitzvah. and for *totafos* between your eyes,⁵ for with a strong hand, Adonoy brought us out of Egypt.
+And it will be, when Adonoy will bring you to the land of the Canaanites as He swore unto you and to your fathers, and will have given it to you. Then you shall bring to Adonoy every one that opens the womb, and every firstling that is dropped by cattle that belong to you, the males shall belong to Adonoy, The firstling of a donkey you shall redeem with a lamb; and if you do not redeem it, then you must kill it by breaking its neck. You must redeem every firstborn of man among your children. And it will be when your son asks you in future times, saying: ‘What is this?’ You shall say to him: ‘With a strong hand Adonoy brought us out of Egypt, out of the house of bondage. And it was when Pharaoh unyieldingly refused to let us go, that Adonoy killed all the firstborn in the land of Egypt, from the firstborn of man, to the firstborn of beast; therefore I sacrifice to Adonoy all that opens the womb that are males, and every firstborn of my sons, I redeem.’ And it shall be a sign upon your arm,⁴ and for *totafos* between your eyes,⁵ for with a strong hand, Adonoy brought us out of Egypt.
 
 footnotes:
-⁴ It is customary here, to touch the tefillin of the arm with the tallis or hand. Some then kiss the tallis or hand as an act of chivuv mitzvah
+⁴ It is customary here, to touch the tefillin of the arm with the tallis or hand. Some then kiss the tallis or hand as an act of chivuv mitzvah, affection for the mitzvah.
 ⁵ It is customary here, to touch the tefillin of the head. See previous note.
 
 
@@ -1118,14 +1118,14 @@ footnotes:
 **וַיְהִי** אַחַר הַדְּ֒בָרִים הָאֵֽלֶּה וְהָאֱלֹהִים נִסָּה אֶת־אַבְרָהָם וַיֹּֽאמֶר אֵלָיו אַבְרָהָם וַיֹּֽאמֶר הִנֵּֽנִי: וַיֹּֽאמֶר קַח־נָא אֶת־בִּנְךָ אֶת־יְחִידְ֒ךָ אֲשֶׁר־אָהַֽבְתָּ אֶת־יִצְחָק וְלֶךְ־לְךָ אֶל־אֶֽרֶץ הַמֹּרִיָּה וְהַעֲלֵֽהוּ שָׁם לְעֹלָה עַל אַחַד הֶהָרִים אֲשֶׁר אֹמַר אֵלֶֽיךָ: וַיַּשְׁכֵּם אַבְרָהָם בַּבֹּֽקֶר וַיַּחֲבשׁ אֶת־חֲמֹרוֹ וַיִּקַּח אֶת־שְׁנֵי נְעָרָיו אִתּוֹ וְאֵת יִצְחָק בְּנוֹ וַיְבַקַּע עֲצֵי עֹלָה וַיָּֽקָם וַיֵּֽלֶךְ אֶל־הַמָּקוֹם אֲשֶׁר־אָֽמַר־לוֹ הָאֱלֹהִֽים: בַּיּוֹם הַשְּׁ֒לִישִׁי וַיִּשָּׂא אַבְרָהָם אֶת־עֵינָיו וַיַּרְא אֶת־הַמָּקוֹם מֵרָחֹק: וַיֹּֽאמֶר אַבְרָהָם אֶל־נְעָרָיו שְׁבוּ־לָכֶם פֹּה עִם־הַחֲמוֹר וַאֲנִי וְהַנַּֽעַר נֵלְ֒כָה עַד־כֹּה וְנִשְׁתַּחֲוֶה וְנָשֽׁוּבָה אֲלֵיכֶם: וַיִּקַּח אַבְרָהָם אֶת־עֲצֵי הָעֹלָה וַיָּֽשֶׂם עַל־יִצְחָק בְּנוֹ וַיִּקַּח בְּיָדוֹ אֶת־הָאֵשׁ וְאֶת־הַמַּאֲכֶֽלֶת וַיֵּלְ֒כוּ שְׁנֵיהֶם יַחְדָּו: וַיֹּֽאמֶר יִצְחָק אֶל־אַבְרָהָם אָבִיו וַיֹּֽאמֶר אָבִי וַיֹּֽאמֶר הִנֶּֽנִּי בְנִי וַיֹּֽאמֶר הִנֵּה הָאֵשׁ וְהָעֵצִים וְאַיֵּה הַשֶּׂה לְעֹלָֽה: וַיֹּֽאמֶר אַבְרָהָם אֱלֹהִים יִרְאֶה־לּוֹ הַשֶּׂה לְעֹלָה בְּנִי וַיֵּלְ֒כוּ שְׁנֵיהֶם יַחְדָּו: וַיָּבֹֽאוּ אֶל־הַמָּקוֹם אֲשֶׁר אָֽמַר־לוֹ הָאֱלֹהִים וַיִּֽבֶן שָׁם אַבְרָהָם אֶת־הַמִּזְבֵּֽחַ וַיַּעֲרֹךְ אֶת־הָעֵצִים וַיַּעֲקֹד אֶת־יִצְחָק בְּנוֹ וַיָּֽשֶׂם אֹתוֹ עַל־הַמִּזְבֵּֽחַ מִמַּֽעַל לָעֵצִים: וַיִּשְׁלַח אַבְרָהָם אֶת־יָדוֹ וַיִּקַּח אֶת־הַמַּאֲכֶֽלֶת לִשְׁחֹט אֶת־בְּנוֹ: וַיִּקְרָא אֵלָיו מַלְאַךְ יְהֹוָה מִן־הַשָּׁמַֽיִם וַיֹּֽאמֶר אַבְרָהָם אַבְרָהָם וַיֹּֽאמֶר הִנֵּֽנִי: וַיֹּֽאמֶר אַל־תִּשְׁלַח יָֽדְ֒ךָ אֶל־הַנַּֽעַר וְאַל־תַּֽעַשׂ לוֹ מְאוּמָה כִּי עַתָּה יָדַֽעְתִּי כִּי־יְרֵא אֱלֹהִים אַֽתָּה וְלֹא חָשַֽׂכְתָּ אֶת־בִּנְךָ אֶת־יְחִידְ֒ךָ מִמֶּֽנִּי: וַיִּשָּׂא אַבְרָהָם אֶת־עֵינָיו וַיַּרְא וְהִנֵּה־אַֽיִל אַחַר נֶאֱחַז בַּסְּ֒בַךְ בְּקַרְנָיו וַיֵּֽלֶךְ אַבְרָהָם וַיִּקַּח אֶת־הָאַֽיִל וַיַּעֲלֵֽהוּ לְעֹלָה תַּֽחַת בְּנוֹ: וַיִּקְרָא אַבְרָהָם שֵׁם־הַמָּקוֹם הַהוּא יְהֹוָה יִרְאֶה אֲשֶׁר יֵאָמֵר הַיּוֹם בְּהַר יְהֹוָה יֵרָאֶה: וַיִּקְרָא מַלְאַךְ יְהֹוָה אֶל־אַבְרָהָם שֵׁנִית מִן־הַשָּׁמָֽיִם: וַיֹּֽאמֶר בִּי נִשְׁבַּֽעְתִּי נְאֻם־יְהֹוָה כִּי יַֽעַן אֲשֶׁר עָשִֽׂיתָ אֶת־הַדָּבָר הַזֶּה וְלֹא חָשַֽׂכְתָּ אֶת־בִּנְךָ אֶת־יְחִידֶֽךָ: כִּי־בָרֵךְ אֲבָרֶכְ֒ךָ וְהַרְבָּה אַרְבֶּה אֶת־זַרְעֲךָ כְּכוֹכְ֒בֵי הַשָּׁמַֽיִם וְכַחוֹל אֲשֶׁר עַל־שְׂפַת הַיָּם וְיִרַשׁ זַרְעֲךָ אֵת שַֽׁעַר אֹיְ֒בָיו: וְהִתְבָּרְ֒כוּ בְזַרְעֲךָ כֹּל גּוֹיֵי הָאָֽרֶץ עֵֽקֶב אֲשֶׁר שָׁמַֽעְתָּ בְּקֹלִי: וַיָּֽשָׁב אַבְרָהָם אֶל־נְעָרָיו וַיָּקֻֽמוּ וַיֵּלְ֒כוּ יַחְדָּו אֶל־בְּאֵר שָֽׁבַע וַיֵּֽשֶׁב אַבְרָהָם בִּבְאֵר שָֽׁבַע:
 
 
-After these events,² God tested Abraham and said to him, “Abraham!” and he [Abraham] said, “Here I am.” He said, “Please, take your son, your only one,³ whom you love—Isaac— and go to the land of Moriah, and bring him up as a burnt-offering on one of the mountains which I will designate to you. Abraham awoke early in the morning, saddled his donkey, and took his two attendants⁴ with him, and also his son Isaac. He split the wood of the burnt-offering, and rose up, and went to the place that God had designated to him. On the third day, Abraham lifted his eyes and saw the place from afar. Abraham said to his attendants, You stay here with the donkey, and I and the boy will go to that place. We will prostrate ourselves [in worship] and return⁵ to you.” And Abraham took the wood of the burnt-offering and placed it on his son Isaac. In his hand he took the fire and the knife,⁶ (root: אכל = to eat) which means that it renders meat fit for eating through slaughtering the animal. Another interpretation is: his knife is called *ma’acheles*because we still enjoy (eat) the reward of Abraham’s virtue when he agreed to use it to slaughter his son.—*Rashi* and they both went together. Isaac spoke to Abraham his father and said, “Father,” and he said, “Here I am my son.” He said, “Here are the fire and the wood, but where is the lamb for the burnt-offering?” Abraham said, God Himself will show the lamb for a burnt offering, my son.” And the two of them went together.⁷ They came to the place that God had designated to him, and Abraham built the⁸ altar there, and arranged the wood, and bound his son Isaac, and placed him on the altar, on top of the wood. Abraham reached out his hand and took the knife to slaughter his son. An angel of Adonoy called to him from heaven and said, “Abraham! Abraham!” and he said, “Here I am.” He [God] said, Do not harm the boy, nor do anything to him; for now I know that you are one who fears God and have not withheld your son, your only one, from Me.” Abraham raised his eyes and beheld a ram⁹ after it had been caught in the thicket by its horns; and Abraham went and took the ram, and brought it up as a burnt-offering instead of his son. Abraham called the name of that place, Adonoy will see;¹⁰ as it is said [to] this day On Adonoy’s mountain, He will be seen. An angel of Adonoy called to Abraham a second time from heaven, and said, ‘I have sworn by Myself,’ declares Adonoy, ‘that because you performed this deed, and did not withhold your only son, I will greatly bless you and make your descendants as numerous¹¹ as the stars of the sky and like the sand on the seashore, and your descendants will inherit the gate of their enemies. All the nations of the world will be blessed Through your children, because you heeded My voice.’” Abraham returned to his attendants, and they rose and went together to Beer Sheva, and Abraham dwelt in Beer Sheva.
+After these events,² God tested Abraham and said to him, “Abraham!” and he [Abraham] said, “Here I am.” He said, “Please, take your son, your only one,³ whom you love—Isaac— and go to the land of Moriah, and bring him up as a burnt-offering on one of the mountains which I will designate to you. Abraham awoke early in the morning, saddled his donkey, and took his two attendants⁴ with him, and also his son Isaac. He split the wood of the burnt-offering, and rose up, and went to the place that God had designated to him. On the third day, Abraham lifted his eyes and saw the place from afar. Abraham said to his attendants, You stay here with the donkey, and I and the boy will go to that place. We will prostrate ourselves [in worship] and return⁵ to you.” And Abraham took the wood of the burnt-offering and placed it on his son Isaac. In his hand he took the fire and the knife,⁶ and they both went together. Isaac spoke to Abraham his father and said, “Father,” and he said, “Here I am my son.” He said, “Here are the fire and the wood, but where is the lamb for the burnt-offering?” Abraham said, God Himself will show the lamb for a burnt offering, my son.” And the two of them went together.⁷ They came to the place that God had designated to him, and Abraham built the⁸ altar there, and arranged the wood, and bound his son Isaac, and placed him on the altar, on top of the wood. Abraham reached out his hand and took the knife to slaughter his son. An angel of Adonoy called to him from heaven and said, “Abraham! Abraham!” and he said, “Here I am.” He [God] said, Do not harm the boy, nor do anything to him; for now I know that you are one who fears God and have not withheld your son, your only one, from Me.” Abraham raised his eyes and beheld a ram⁹ after it had been caught in the thicket by its horns; and Abraham went and took the ram, and brought it up as a burnt-offering instead of his son. Abraham called the name of that place, Adonoy will see;¹⁰ as it is said [to] this day On Adonoy’s mountain, He will be seen. An angel of Adonoy called to Abraham a second time from heaven, and said, ‘I have sworn by Myself,’ declares Adonoy, ‘that because you performed this deed, and did not withhold your only son, I will greatly bless you and make your descendants as numerous¹¹ as the stars of the sky and like the sand on the seashore, and your descendants will inherit the gate of their enemies. All the nations of the world will be blessed Through your children, because you heeded My voice.’” Abraham returned to his attendants, and they rose and went together to Beer Sheva, and Abraham dwelt in Beer Sheva.
 
 footnotes:
 ² These events refer to the previous nine tests by which God tested Abraham. This was to be the tenth and the most difficult test of all.—Ha’amek Dovor
 ³ Isaac was Abraham’s only son by Sarah.
 ⁴ Ishmael and Eliezer.—Rashi
 ⁵ Abraham unwittingly prophesied that both of them would return.—Rashi
-⁶ The Hebrew word is ma’acheles
+⁶ The Hebrew word is ma’acheles (root: אכל = to eat) which means that it renders meat fit for eating through slaughtering the animal. Another interpretation is: his knife is called ma’acheles because we still enjoy (eat) the reward of Abraham’s virtue when he agreed to use it to slaughter his son.—Rashi
 ⁷ Although Isaac understood that he was going to be slaughtered, “They went together”—with like hearts.—Rashi
 ⁸ The Torah says that he built “the” altar not just “an” altar, to indicate that Abraham rebuilt the same altar which was originally built by Adam and used by Cain, Abel and by Noah.—Targum Yonoson ben Uziel
 ⁹ Tradition tells us that this ram was prepared for this purpose from the time of creation. Rashi (in Maseches Avos 5:6)
@@ -1441,11 +1441,11 @@ You are Adonoy, our God, before Whom our fathers burned the incense of spices wh
 
 
 (Exodus 30:34-36)
-And Adonoy said to Moses, Take for yourself spices— stacte, onycha, and galbanum—¹ spices, and pure frankincense, [they] shall be in equal weights. You will make it into incense, a compound mixed by a compounder, salted,² is rendered by Onkelos as mixed, to indicate that the spices should be well mixed together.—*Rashi* undefiled, and holy. You will pulverize some of it very fine, and place it before the [Ark of] Testimony³ in the Tent of Meeting, where I will meet with you; it will be to you holy of holies.” It is also written:
+And Adonoy said to Moses, Take for yourself spices— stacte, onycha, and galbanum—¹ spices, and pure frankincense, [they] shall be in equal weights. You will make it into incense, a compound mixed by a compounder, salted,² undefiled, and holy. You will pulverize some of it very fine, and place it before the [Ark of] Testimony³ in the Tent of Meeting, where I will meet with you; it will be to you holy of holies.” It is also written:
 
 footnotes:
 ¹ Galbanum has an offensive odor. The Torah includes it among the other spices to teach us to include even Jewish sinners among the rest of Jewry at our assemblies of fasting and prayers.—Rashi
-² The Hebrew word, memulach
+² The Hebrew word, memulach is rendered by Onkelos as mixed, to indicate that the spices should be well mixed together.—Rashi
 ³ This incense was offered each day upon the Innermost Altar which is inside the Tent of Meeting.—Rashi
 
 
@@ -1470,11 +1470,11 @@ And Aaron shall burn incense of spices upon it [the Altar] every morning; when h
 
 
 (Maseches Kreisos 6a; Jerusalem Talmud, Maseches Yoma 4:5)
-The Rabbis taught: How was the incense compounded? Three hundred and sixty-eight *manim*⁴ is a weight; plural, *manim*. were comprised therein, three hundred and sixty-five corresponding to the number of days in the solar year, one *maneh* for each day— half in the morning and half in the afternoon. From the three remaining *manim* the Kohein Gadol brought two handfuls [into the Holy of Holies] on Yom Kippur; [for which purpose] they were put back into the mortar on the eve of Yom Kippur, and ground [again] very thoroughly, in order to make them very fine. Eleven kinds of spices were used for it. They were: 1) balm, 2) onycha, 3) galbanum, 4) frankincense— by weight, seventy *maneh* of each; 5) myrrh, 6) cassia, 7) spikenard and 8) saffron— in weight sixteen *maneh* of each; 9) twelve *maneh* of costus, 10) three of aromatic bark, and 11) nine of cinnamon. [Also used in the incense compound were:] Nine *kabin*⁵ is a sixth of a *se’ah*. of Carshina lye, Cyprus wine [measuring] three *s’in* and three *kabin*— if he had no Cyprus wine, he could use strong white wine— a fourth of a *kab* of Sodom salt, and a minute quantity of *maaleh ashan.*⁶ Rabbi Nosson of Babylonia says, Jordan amber was added of a minute quantity, and if one added honey,⁷ it (the incense) became unfit; and if one omitted⁸ any of its spices he was liable to the death penalty.”⁹
+The Rabbis taught: How was the incense compounded? Three hundred and sixty-eight *manim*⁴ were comprised therein, three hundred and sixty-five corresponding to the number of days in the solar year, one *maneh* for each day— half in the morning and half in the afternoon. From the three remaining *manim* the Kohein Gadol brought two handfuls [into the Holy of Holies] on Yom Kippur; [for which purpose] they were put back into the mortar on the eve of Yom Kippur, and ground [again] very thoroughly, in order to make them very fine. Eleven kinds of spices were used for it. They were: 1) balm, 2) onycha, 3) galbanum, 4) frankincense— by weight, seventy *maneh* of each; 5) myrrh, 6) cassia, 7) spikenard and 8) saffron— in weight sixteen *maneh* of each; 9) twelve *maneh* of costus, 10) three of aromatic bark, and 11) nine of cinnamon. [Also used in the incense compound were:] Nine *kabin*⁵ of Carshina lye, Cyprus wine [measuring] three *s’in* and three *kabin*— if he had no Cyprus wine, he could use strong white wine— a fourth of a *kab* of Sodom salt, and a minute quantity of *maaleh ashan.*⁶ Rabbi Nosson of Babylonia says, Jordan amber was added of a minute quantity, and if one added honey,⁷ it (the incense) became unfit; and if one omitted⁸ any of its spices he was liable to the death penalty.”⁹
 
 footnotes:
-⁴ A maneh
-⁵ A kab
+⁴ A maneh is a weight; plural, manim.
+⁵ A kab is a sixth of a se’ah.
 ⁶ This herb causes the smoke of the burning incense to ascend in a straight line.
 ⁷ Included are various sweeteners such as dates and other fruits.
 ⁸ The same is true if one were to add to the prescribed number of eleven spices.—Etz Yosef
@@ -1489,11 +1489,11 @@ footnotes:
 **רַבָּן** שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר הַצֳּרִי אֵינוֹ אֶלָּא שְׂרָף הַנּוֹטֵף מֵעֲצֵי הַקְּ֒טָף, בֹּרִית כַּרְשִׁינָה לָמָּה הִיא בָֽאָה כְּדֵי לְיַפּוֹת בָּהּ אֶת הַצִּפֹּרֶן כְּדֵי שֶׁתְּ֒הֵא נָאָה. יֵין קַפְרִיסִין לָמָּה הוּא בָא כְּדֵי לִשְׁרוֹת בּוֹ אֶת הַצִפֹּרֶן כְּדֵי שֶׁתְּ֒הֵא עַזָּה. וַהֲלֹא מֵי רַגְלַֽיִם יָפִין לָהּ אֶלָּא שֶׁאֵין מַכְנִיסִין מֵי רַגְלַֽיִם בַּמִּקְדָּשׁ מִפְּ֒נֵי הַכָּבוֹד:
 
 
-Rabbi Shimon ben Gamliel says: “The balm is nothing but sap which drips from the balsam tree. Why was the Carshina lye used? To refine the onycha in order to make it pleasant. Why was Cyprus wine used? The onycha was soaked in it to give it a pungent odor. Though the water of Raglayim¹⁰ was well suited for that purpose, they did not bring the water of Raglayim into the Temple because it would be disrespectful.¹¹ (lit., water from the feet) is a euphemism for urine, it would have been disrespectful to use this water in the Temple. Others hold that the term “waters of Raglayim” actually refers to urine, which could have been used as a soaking agent were it not indecent to bring it into a sacred place.—*Kol Bo*
+Rabbi Shimon ben Gamliel says: “The balm is nothing but sap which drips from the balsam tree. Why was the Carshina lye used? To refine the onycha in order to make it pleasant. Why was Cyprus wine used? The onycha was soaked in it to give it a pungent odor. Though the water of Raglayim¹⁰ was well suited for that purpose, they did not bring the water of Raglayim into the Temple because it would be disrespectful.¹¹
 
 footnotes:
 ¹⁰ 10 This water came from a well named Raglayim.—Kol Bo
-¹¹ Since Mei Raglayim
+¹¹ Since Mei Raglayim (lit., water from the feet) is a euphemism for urine, it would have been disrespectful to use this water in the Temple. Others hold that the term “waters of Raglayim” actually refers to urine, which could have been used as a soaking agent were it not indecent to bring it into a sacred place.—Kol Bo
 
 
 ######## Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Korbanot, Ketoret 6
@@ -1504,11 +1504,11 @@ footnotes:
 **תַּנְיָא** רַבִּי נָתָן אוֹמֵר כְּשֶׁהוּא שׁוֹחֵק אוֹמֵר הָדֵק הֵיטֵב הֵיטֵב הָדֵק מִפְּ֒נֵי שֶׁהַקּוֹל יָפֶה לַבְּ֒שָׂמִים, פִּטְּ֒מָהּ לַחֲצָאִין כְּשֵׁרָה לִשְׁלִישׁ וְלִרְבִֽיעַ לֹא שָׁמַֽעְנוּ: אָמַר רַבִּי יְהוּדָה זֶה הַכְּ֒לָל אִם כְּמִדָּתָהּ כְּשֵׁרָה לַחֲצָאִין וְאִם חִסַּר אַחַת מִכָּל סַמָּנֶֽיהָ חַיָּב מִיתָה:
 
 
-It was taught in a *Boraysa*: Rabbi Nosson says, While [the Kohein] ground [the incense] he would say, *‘Hodeik heiteiv, heiteiv hodeik,’* because the sound¹² is good for the spices. If half¹³ instead of 368. the quantity of incense was prepared, it was acceptable; but we have not heard if only a third or a fourth [of it was prepared] ¹⁴ [whether it was acceptable].”
+It was taught in a *Boraysa*: Rabbi Nosson says, While [the Kohein] ground [the incense] he would say, *‘Hodeik heiteiv, heiteiv hodeik,’* because the sound¹² is good for the spices. If half¹³ the quantity of incense was prepared, it was acceptable; but we have not heard if only a third or a fourth [of it was prepared] ¹⁴ [whether it was acceptable].”
 
 footnotes:
 ¹² Some suggest that the sound of these specific words affects the spices.
-¹³ 184 manim
+¹³ 184 manim instead of 368.
 ¹⁴ I.e., we did not hear our teachers expound this question.
 
 
@@ -1520,10 +1520,10 @@ footnotes:
 **תַּנְיָא** בַּר קַפָּרָא אוֹמֵר אַחַת לְשִׁשִּׁים אוֹ לְשִׁבְעִים שָׁנָה הָיְ֒תָה בָאָה שֶׁל שִׁירַֽיִם לַחֲצָאִין: וְעוֹד תָּנֵי בַּר קַפָּרָא אִלּוּ הָיָה נוֹתֵן בָּהּ קוֹרְ֒טוֹב שֶׁל דְּבַשׁ אֵין אָדָם יָכוֹל לַעֲמֹד מִפְּ֒נֵי רֵיחָהּ וְלָֽמָּה אֵין מְעָרְ֒בִין בָּהּ דְּבַשׁ מִפְּ֒נֵי שֶׁהַתּוֹרָה אָמְ֒רָה כִּי כָל־שְׂאֹר וְכָל־דְּבַשׁ לֹא־תַקְטִֽירוּ מִמֶּֽנּוּ אִשֶּׁה לַיהוָֹה:
 
 
-It was taught in a *Boraysa*: Bar Kappara says, Once in sixty or seventy years¹⁵ from which he took two handfuls each Yom Kippur. the accumulated surplus was sufficient to provide half [the yearly quantity of incense.”] Bar Kappara also taught, If he would have put into it a minute quantity of honey, no one could have withstood [resisted] the scent. Why was no honey mixed with it? Because the Torah says, (*Leviticus* 2:11) For any leaven or honey, do not burn from them, [as] a fire-offering to Adonoy.
+It was taught in a *Boraysa*: Bar Kappara says, Once in sixty or seventy years¹⁵ the accumulated surplus was sufficient to provide half [the yearly quantity of incense.”] Bar Kappara also taught, If he would have put into it a minute quantity of honey, no one could have withstood [resisted] the scent. Why was no honey mixed with it? Because the Torah says, (*Leviticus* 2:11) For any leaven or honey, do not burn from them, [as] a fire-offering to Adonoy.
 
 footnotes:
-¹⁵ The exact number of years varied with the size of the hands of the High Priests over the years, for the surplus was what remained of these three manim
+¹⁵ The exact number of years varied with the size of the hands of the High Priests over the years, for the surplus was what remained of these three manim from which he took two handfuls each Yom Kippur.
 
 
 ######## Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Korbanot, Ketoret 8
@@ -1616,13 +1616,13 @@ footnotes:
 **וּבְרָאשֵׁי חָדְשֵׁיכֶם** תַּקְרִֽיבוּ עֹלָה לַיהוָֹה פָּרִים בְּנֵי־בָקָר שְׁנַֽיִם וְאַֽיִל אֶחָד כְּבָשִׂים בְּנֵי־שָׁנָה שִׁבְעָה תְּמִימִם: וּשְׁלשָׁה עֶשְׂרֹנִים סֹֽלֶת מִנְחָה בְּלוּלָה בַשֶּֽׁמֶן לַפָּר הָאֶחָד וּשְׁנֵי עֶשְׂרֹנִים סֹֽלֶת מִנְחָה בְּלוּלָה בַשֶּֽׁמֶן לָאַֽיִל הָאֶחָד: וְעִשָּׂרֹן עִשָּׂרוֹן סֹֽלֶת מִנְחָה בְּלוּלָה בַשֶּֽׁמֶן לַכֶּֽבֶשׂ הָאֶחָד עֹלָה רֵֽיחַ נִיחֹֽחַ אִשֶּׁה לַיהוָֹה: וְנִסְכֵּיהֶם חֲצִי הַהִין יִהְיֶה לַפָּר וּשְׁלִישִׁת הַהִין לָאַֽיִל וּרְבִיעִת הַהִין לַכֶּֽבֶשׂ יָֽיִן זֹאת עֹלַת חֹֽדֶשׁ בְּחָדְשׁוֹ לְחָדְשֵׁי הַשָּׁנָה: וּשְׂעִיר עִזִּים אֶחָד לְחַטָּאת לַיהוָֹה עַל עֹלַת הַתָּמִיד יֵעָשֶׂה וְנִסְכּוֹ:
 
 
-And on your Rosh Chodesh days you shall bring a burnt-offering to Adonoy. Two young bullocks, one ram, seven male yearling lambs without blemish. And three-tenths [of an *epha*²⁶ is a measure in volume equal to the displacement of:129-3/5 eggs.] of fine flour for a meal-offering mixed with the [olive] oil, for each bullock; and two-tenths²⁷ is the equivalent of 86-⅖ eggs. of fine flour for a meal-offering mixed with the [olive] oil, for the one ram. And one-tenth²⁸ is the equivalent of 43-⅕ eggs. of fine flour each for a meal-offering mixed with the [olive] oil, for each lamb; a burnt-offering of pleasing savor, a fire-offering to Adonoy. Their libations shall be: half a *hin*²⁹ is a liquid measure containing 12 *logs*, of which each *log* is approximately 6 eggs. for [each] bullock, a third of a *hin* for the ram, and a fourth of a *hin* for each lamb—wine; this is the burnt-offering of Rosh Chodesh, each Rosh Chodesh, for [all] the Rosh Chodesh days of the year. And one he-goat for a sin-offering³⁰ to Adonoy, in addition to the daily burnt-offering and its libation.
+And on your Rosh Chodesh days you shall bring a burnt-offering to Adonoy. Two young bullocks, one ram, seven male yearling lambs without blemish. And three-tenths [of an *epha*²⁶] of fine flour for a meal-offering mixed with the [olive] oil, for each bullock; and two-tenths²⁷ of fine flour for a meal-offering mixed with the [olive] oil, for the one ram. And one-tenth²⁸ of fine flour each for a meal-offering mixed with the [olive] oil, for each lamb; a burnt-offering of pleasing savor, a fire-offering to Adonoy. Their libations shall be: half a *hin*²⁹ for [each] bullock, a third of a *hin* for the ram, and a fourth of a *hin* for each lamb—wine; this is the burnt-offering of Rosh Chodesh, each Rosh Chodesh, for [all] the Rosh Chodesh days of the year. And one he-goat for a sin-offering³⁰ to Adonoy, in addition to the daily burnt-offering and its libation.
 
 footnotes:
-²⁶ Three-tenths of an ephah
-²⁷ Two-tenths of an ephah
-²⁸ One-tenth of an ephah
-²⁹ The hin
+²⁶ Three-tenths of an ephah is a measure in volume equal to the displacement of:129-3/5 eggs.
+²⁷ Two-tenths of an ephah is the equivalent of 86-⅖ eggs.
+²⁸ One-tenth of an ephah is the equivalent of 43-⅕ eggs.
+²⁹ The hin is a liquid measure containing 12 logs, of which each log is approximately 6 eggs.
 ³⁰ This offering atoned for unintentional defilement of the Sanctuary and its holy vessels.
 
 
@@ -1670,7 +1670,7 @@ footnotes:
 **MISHNAH II** The bullocks that are burned entirely, and the he-goats that are burned entirely,³⁷ are slaughtered on the north side, and their blood is received in a sacred vessel, on the north side; their blood must be thrown in front of the curtain³⁸ and upon the Gold Altar; [omission of] any one of these applications prevents [atonement]. The remainder of the blood [in the vessel] he [the Kohein] would pour on the western base of the Outer Altar; [but] if he did not do so, it did not prevent [atonement]. These [offerings] and those³⁹ are burned at the place where the ashes were put.⁴⁰
 
 footnotes:
-³⁷ A bullock was brought as a burnt-offering in one of two cases:It was brought as an atonement when the entire nation sinned unknowingly, as a result of an erroneous ruling by the Sanhedrin, Supreme Court; it was brought by the Kohein Gadol when he sinned unknowingly as a result of an erroneous interpretation of the law on his part.A he-goat was brought as an atonement when the king sinned in similar circumstances, or when an entire tribe committed an idolatrous sin.
+³⁷ A bullock was brought as a burnt-offering in one of two cases: It was brought as an atonement when the entire nation sinned unknowingly, as a result of an erroneous ruling by the Sanhedrin, Supreme Court; it was brought by the Kohein Gadol when he sinned unknowingly as a result of an erroneous interpretation of the law on his part. A he-goat was brought as an atonement when the king sinned in similar circumstances, or when an entire tribe committed an idolatrous sin.
 ³⁸ Separating the Holy of Holies from the Holy.
 ³⁹ This includes the Yom Kippur offerings mentioned in Mishnah I.
 ⁴⁰ The ashes removed from the Outer Altar every morning were deposited outside Jerusalem. The sin-offerings burned there did not have to be burned by a Kohen, but could be burned by an Israelite.
@@ -1716,14 +1716,14 @@ footnotes:
 משנה ה **זִבְחֵי** שַׁלְמֵי צִבּוּר וַאֲשָׁמוֹת, אֵֽלּוּ הֵן אֲשָׁמוֹת אֲשַׁם גְּזֵלוֹת אֲשַׁם מְעִילוֹת אֲשַׁם שִׁפְחָה חֲרוּפָה אֲשַׁם נָזִיר אֲשַׁם מְצוֹרָע אָשָׁם תָּלוּי, שְׁחִיטָתָן בַּצָּפוֹן וְקִבּוּל דָּמָן בִּכְלִי שָׁרֵת בַּצָּפוֹן, וְדָמָן טָעוּן שְׁתֵּי מַתָּנוֹת שֶׁהֵן אַרְבַּע, וְנֶאֱכָלִין לִפְנִים מִן הַקְּ֒לָעִים לְזִכְרֵי כְהֻנָּה בְּכָל מַאֲכָל לְיוֹם וָלַֽיְלָה עַד חֲצוֹת:
 
 
-**MISHNAH V** Communal peace-offerings⁴⁷ and guilt-offerings. These are the guilt-offerings: the guilt-offering for robbery,⁴⁸ the guilt-offering for unauthorized use of sacred objects, the guilt-offering for violating a betrothed handmaiden,⁴⁹ the guilt-offering of a Nazirite,⁵⁰ the guilt-offering of a *metzora,*⁵¹ when he was cured and declared undefiled by the Kohein. the guilt-offering for suspension.⁵² These are slaughtered on the north side and their blood received in a sacred vessel on the north side; their blood requires two applications which are [like] four.⁵³ These [offerings] were eaten within the Courtyard by the male Kohanim, prepared for eating in any fashion.⁵⁴ On that day and [the following] night until midnight.
+**MISHNAH V** Communal peace-offerings⁴⁷ and guilt-offerings. These are the guilt-offerings: the guilt-offering for robbery,⁴⁸ the guilt-offering for unauthorized use of sacred objects, the guilt-offering for violating a betrothed handmaiden,⁴⁹ the guilt-offering of a Nazirite,⁵⁰ the guilt-offering of a *metzora,*⁵¹ the guilt-offering for suspension.⁵² These are slaughtered on the north side and their blood received in a sacred vessel on the north side; their blood requires two applications which are [like] four.⁵³ These [offerings] were eaten within the Courtyard by the male Kohanim, prepared for eating in any fashion.⁵⁴ On that day and [the following] night until midnight.
 
 footnotes:
 ⁴⁷ The communal peace-offering were the two lambs offered on Shavuos (Leviticus 23:20).
 ⁴⁸ This offering was brought when a person denied and swore falsely that he had been entrusted with something for safekeeping.
 ⁴⁹ This offering was brought only when the handmaiden was half-slave, half-free and was betrothed to an Israelite servant.
 ⁵⁰ This offering was brought by a Nazirite who had become ritually defiled by a dead body.
-⁵¹ This offering was brought by the metsora
+⁵¹ This offering was brought by the metsora when he was cured and declared undefiled by the Kohein.
 ⁵² This offering was brought by a person in doubt whether an act he had committed required a sin-offering.
 ⁵³ See note 1 on Mishnah IV.
 ⁵⁴ See note 4 on Mishnah III.
@@ -1960,10 +1960,10 @@ May it be Your will Adonoy, our God and God of our fathers, that the Holy Temple
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ######## Siddur Ashkenaz, Weekday, Shacharit, Preparatory Prayers, Korbanot, Kaddish DeRabbanan 3
@@ -2017,10 +2017,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -2082,11 +2082,11 @@ He Who makes peace (*Ten Days of Penitence:* the peace) in His high heavens may 
 **מִזְמוֹר** שִׁיר־חֲנֻכַּת הַבַּֽיִת לְדָוִד: אֲרוֹמִמְךָ יְהֹוָה כִּי דִלִּיתָֽנִי וְלֹא־שִׂמַּֽחְתָּ אֹיְ֒בַי לִי: יְהֹוָה אֱלֹהָי שִׁוַּעְתִּי אֵלֶֽיךָ וַתִּרְפָּאֵֽנִי: יְהֹוָה הֶעֱלִֽיתָ מִן־שְׁאוֹל נַפְשִׁי חִיִּיתַֽנִי מִיָּרְ֒דִי־בוֹר: זַמְּ֒רוּ לַיהוָֹה חֲסִידָיו וְהוֹדוּ לְזֵֽכֶר קָדְשׁוֹ: כִּי רֶֽגַע בְּאַפּוֹ חַיִּים בִּרְצוֹנוֹ בָּעֶֽרֶב יָלִין בֶּֽכִי וְלַבֹּֽקֶר רִנָּה: וַאֲנִי אָמַֽרְתִּי בְשַׁלְוִי בַּל־אֶמּוֹט לְעוֹלָם: יְהֹוָה בִּרְצוֹנְ֒ךָ הֶעֱמַֽדְתָּה לְהַרְרִי עֹז הִסְתַּֽרְתָּ פָנֶֽיךָ הָיִֽיתִי נִבְהָל: אֵלֶֽיךָ יְהֹוָה אֶקְרָא וְאֶל־אֲדֹנָי אֶתְחַנָּן: מַה־בֶּֽצַע בְּדָמִי בְּרִדְתִּי אֶל שָֽׁחַת הֲיוֹדְ֒ךָ עָפָר הֲיַגִּיד אֲמִתֶּֽךָ: שְׁמַע יְהֹוָה וְחָנֵּֽנִי יְהֹוָה הֱיֵה־עֹזֵר לִי: הָפַֽכְתָּ מִסְפְּדִי לְמָחוֹל לִי פִּתַּחְתָּ שַׂקִּי וַתְּ֒אַזְּ֒רֵֽנִי שִׂמְחָה: לְמַֽעַן יְזַמֶּרְךָ כָבוֹד וְלֹא יִדֹּם יְהֹוָה אֱלֹהַי לְעוֹלָם אוֹדֶֽךָּ:
 
 
-A Psalm, a song for the inauguration of the Temple, by David.¹ I will exalt You, Adonoy, for You have upheld me,² writes that the Hebrew word דליתני is an expression used to describe either a down-trodden or an uplifted state. The downtrodden state of the Jewish people is actually part of their uplifting says the *Sfas Emes,* as it is said, “when I was brought low, He delivered me” (Psalms 116:6). “My downtrodden state was the cause of my salvation,” proclaims David, just as when one lowers a bucket (דלי) into a well in order to bring up the water. and not let my foes rejoice over me. Adonoy, my God, I cried out to You, and You healed me. Adonoy, You have raised my soul from the lower world. You have kept me alive, lest I descend to the Pit. Sing to Adonoy, [you,] His pious ones, and give thanks to His holy Name.³ For His anger lasts only a moment,⁴ but there is [long] life, in His conciliation. In the evening, one retires weeping, but in the morning there is [a cry of] joy! I said, in my serenity, I would never be moved. [But,] Adonoy, it was Your will [alone] that established my mountain as a stronghold. When You concealed Your Presence, I was terrified. To You, Adonoy, I called, and my Master I beseeched. What gain is there in [the shedding of] my blood? In my going down to destruction? Will the dust acknowledge You? Will it proclaim Your truth? Hear [me] Adonoy, and be gracious to me, Adonoy, be a help to me. You have turned my mourning into dancing, You have loosened my sackcloth and supported me with joy. In order that my soul⁵ might sing to You and not be stilled, Adonoy, my God, forever will I thank You.
+A Psalm, a song for the inauguration of the Temple, by David.¹ I will exalt You, Adonoy, for You have upheld me,² and not let my foes rejoice over me. Adonoy, my God, I cried out to You, and You healed me. Adonoy, You have raised my soul from the lower world. You have kept me alive, lest I descend to the Pit. Sing to Adonoy, [you,] His pious ones, and give thanks to His holy Name.³ For His anger lasts only a moment,⁴ but there is [long] life, in His conciliation. In the evening, one retires weeping, but in the morning there is [a cry of] joy! I said, in my serenity, I would never be moved. [But,] Adonoy, it was Your will [alone] that established my mountain as a stronghold. When You concealed Your Presence, I was terrified. To You, Adonoy, I called, and my Master I beseeched. What gain is there in [the shedding of] my blood? In my going down to destruction? Will the dust acknowledge You? Will it proclaim Your truth? Hear [me] Adonoy, and be gracious to me, Adonoy, be a help to me. You have turned my mourning into dancing, You have loosened my sackcloth and supported me with joy. In order that my soul⁵ might sing to You and not be stilled, Adonoy, my God, forever will I thank You.
 
 footnotes:
 ¹ Solomon built the Temple. Why, then, is its inauguration attributed to David? Rashi explains: David composed the song which would be sung at the inauguration later, in Solomon’s days.
-² Radak
+² Radak writes that the Hebrew word דליתני is an expression used to describe either a down-trodden or an uplifted state. The downtrodden state of the Jewish people is actually part of their uplifting says the Sfas Emes, as it is said, “when I was brought low, He delivered me” (Psalms 116:6). “My downtrodden state was the cause of my salvation,” proclaims David, just as when one lowers a bucket (דלי) into a well in order to bring up the water.
 ³ The literal translation of זכר קודשו is His ׳holy remembrance,’ but it refers to His Name; for the titles we bestow upon Him are our means of remembering Him.— Radak
 ⁴ A moment is a measure of time. God’s anger is limited to time (be it long or short) but God’s favor is unlimited.—Sfas Emes
 ⁵ The literal translation of כבוד is glory. Rabbi Yerucham Levovitz explained that the soul is called כבוד because its only function is to give glory to God.
@@ -2103,10 +2103,10 @@ footnotes:
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Mourner's Kaddish 2
@@ -2160,10 +2160,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -2231,7 +2231,7 @@ footnotes:
 **הוֹדוּ** לַיהוָֹה קִרְאוּ בִשְׁמוֹ הוֹדִֽיעוּ בָעַמִּים עֲלִילֹתָיו: שִֽׁירוּ לוֹ זַמְּ֒רוּ־לוֹ שִֽׂיחוּ בְּכָל־נִפְלְ֒אוֹתָיו: הִתְהַלְּ֒לוּ בְּשֵׁם קָדְשׁוֹ יִשְׂמַח לֵב מְבַקְשֵׁי יְהֹוָה: דִּרְשׁוּ יְהֹוָה וְעֻזּוֹ בַּקְּ֒שׁוּ פָנָיו תָּמִיד: זִכְרוּ נִפְלְ֒אֹתָיו אֲשֶׁר עָשָׂה מֹפְ֒תָיו וּמִשְׁפְּ֒טֵי־פִֽיהוּ: זֶֽרַע יִשְׂרָאֵל עַבְדּוֹ בְּנֵי יַעֲקֹב בְּחִירָיו: הוּא יְהֹוָה אֱלֹהֵֽינוּ בְּכָל־הָאָֽרֶץ מִשְׁפָּטָיו: זִכְרוּ לְעוֹלָם בְּרִיתוֹ דָּבָר צִוָּה לְאֶֽלֶף דּוֹר: אֲשֶׁר כָּרַת אֶת־אַבְרָהָם וּשְׁבוּעָתוֹ לְיִצְחָק: וַיַּעֲמִידֶֽהָ לְיַעֲקֹב לְחֹק לְיִשְׂרָאֵל בְּרִית עוֹלָם: לֵאמֹר לְךָ אֶתֵּן אֶֽרֶץ־כְּנָעַן חֶֽבֶל נַחֲלַתְכֶם: בִּהְיוֹתְ֒כֶם מְתֵי מִסְפָּר כִּמְעַט וְגָרִים בָּהּ: וַיִּתְהַלְּ֒כוּ מִגּוֹי אֶל־גּוֹי וּמִמַּמְלָכָה אֶל־עַם אַחֵר: לֹא־הִנִּֽיחַ לְאִישׁ לְעָשְׁקָם וַיּֽוֹכַח עֲלֵיהֶם מְלָכִים: אַל־תִּגְּ֒עוּ בִּמְשִׁיחָי וּבִנְבִיאַי אַל־תָּרֵֽעוּ: שִֽׁירוּ לַיהוָֹה כָּל־הָאָֽרֶץ בַּשְּׂ֒רוּ מִיּוֹם־אֶל־יוֹם יְשׁוּעָתוֹ: סַפְּ֒רוּ בַגּוֹיִם אֶת־כְּבוֹדוֹ בְּכָל־הָעַמִּים נִפְלְאֹתָיו: כִּי גָדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד וְנוֹרָא הוּא עַל־כָּל־אֱלֹהִים: כִּי כָּל־אֱלֹהֵי הָעַמִּים אֱלִילִים וַיהוָֹה שָׁמַֽיִם עָשָׂה:
 
 
-Give thanks to Adonoy, proclaim His Name; make His deeds¹ known among the nations. Sing to Him, compose songs to Him, speak of all His wonders. Take pride² in [uttering] His holy Name, let the heart rejoice of those who seek³ Adonoy. Search for Adonoy and His might, seek His presence continually. Remember the wonders He has performed, His miracles,⁴ and the laws from His mouth. [You,] the seed of Israel⁵ His servant, children of Jacob, His chosen ones. He is Adonoy our God; the entire earth is governed by His laws. Remember His covenant forever— the word He commanded to a thousand generations— which He made as a treaty with Abraham, and [which was] His oath to Isaac. He established it for Jacob as a statute, for Israel as an everlasting covenant.⁶ Saying, To you I will give the Land of Canaan, the portion of your inheritance. When you were only few in number— very few, and strangers in it. They wandered from nation to nation, and from one kingdom to another people. He permitted no one to oppress them, and admonished kings⁷ for their sakes. Do not touch My anointed ones,⁸ and do not harm My prophets.” Sing to Adonoy all the earth,⁹ maintains that this verse directs Jewry to sing to God in all the lands in which they are dispersed during their exile. *Tzelosa d’Avrohom* understands the verse to direct all the nations of the earth to sing to God. proclaim His deliverance from day to day.¹⁰ experience.—*Tzelosa d’Avrohom* Recount His glory among the nations, His wonders among all the peoples. For Adonoy is great and most extolled; Awesome is He above all gods. For all the gods of the peoples are idols, whereas Adonoy made the heavens.
+Give thanks to Adonoy, proclaim His Name; make His deeds¹ known among the nations. Sing to Him, compose songs to Him, speak of all His wonders. Take pride² in [uttering] His holy Name, let the heart rejoice of those who seek³ Adonoy. Search for Adonoy and His might, seek His presence continually. Remember the wonders He has performed, His miracles,⁴ and the laws from His mouth. [You,] the seed of Israel⁵ His servant, children of Jacob, His chosen ones. He is Adonoy our God; the entire earth is governed by His laws. Remember His covenant forever— the word He commanded to a thousand generations— which He made as a treaty with Abraham, and [which was] His oath to Isaac. He established it for Jacob as a statute, for Israel as an everlasting covenant.⁶ Saying, To you I will give the Land of Canaan, the portion of your inheritance. When you were only few in number— very few, and strangers in it. They wandered from nation to nation, and from one kingdom to another people. He permitted no one to oppress them, and admonished kings⁷ for their sakes. Do not touch My anointed ones,⁸ and do not harm My prophets.” Sing to Adonoy all the earth,⁹ proclaim His deliverance from day to day.¹⁰ Recount His glory among the nations, His wonders among all the peoples. For Adonoy is great and most extolled; Awesome is He above all gods. For all the gods of the peoples are idols, whereas Adonoy made the heavens.
 
 footnotes:
 ¹ Make His Divine attributes (mercy, kindness, etc.) known to the world.—Siach Yitzchok
@@ -2242,8 +2242,8 @@ footnotes:
 ⁶ This verse in following the preceding verse indicates that the original covenant which God made with Abraham was later confirmed to Isaac in an oath and then established for Jacob as a statute. After Jacob was given the name Israel, it became an everlasting covenant.—Tzelosa d’Avrohom
 ⁷ Both Pharaoh and Avimclcch were admonished for Abraham’s sake (Genesis 13:17; 20:3,7).
 ⁸ The Hebrew word משיחי can also be translated as “My great ones” and as such refers to the Patriarchs. “My prophets” refers to the Matriarchs, who were known to be prophets. Both were afforded extraordinary Divine protection.—Etz Yosef
-⁹ Siach Yitzchok
-¹⁰ a) We are to proclaim our deliverance by God even 7 day; b) We are to proclaim that our deliverance by God is a daily
+⁹ Siach Yitzchok maintains that this verse directs Jewry to sing to God in all the lands in which they are dispersed during their exile. Tzelosa d’Avrohom understands the verse to direct all the nations of the earth to sing to God.
+¹⁰ a) We are to proclaim our deliverance by God even 7 day; b) We are to proclaim that our deliverance by God is a daily experience.—Tzelosa d’Avrohom
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Hodu 2
@@ -2254,12 +2254,12 @@ footnotes:
 **הוֹד וְהָדָר** לְפָנָיו עֹז וְחֶדְוָה בִּמְקֹמוֹ: הָבוּ לַיהוָֹה מִשְׁפְּ֒חוֹת עַמִּים הָבוּ לַיהוָֹה כָּבוֹד וָעֹז: הָבוּ לַיהוָֹה כְּבוֹד שְׁמוֹ שְׂאוּ מִנְחָה וּבֹֽאוּ לְפָנָיו הִשְׁתַּחֲווּ לַיהוָֹה בְּהַדְרַת־קֹֽדֶשׁ: חִֽילוּ מִלְּ֒פָנָיו כָּל־הָאָֽרֶץ אַף־תִּכּוֹן תֵּבֵל בַּל־תִּמּוֹט: יִשְׂמְחוּ הַשָּׁמַֽיִם וְתָגֵל הָאָֽרֶץ וְיֹאמְ֒רוּ בַגּוֹיִם יְהֹוָה מָלָךְ: יִרְעַם הַיָּם וּמְלוֹאוֹ יַעֲלֹץ הַשָּׂדֶה וְכָל־אֲשֶׁר־בּוֹ: אָז יְרַנְּ֒נוּ עֲצֵי הַיָּעַר מִלִּפְנֵי יְהֹוָה כִּי־בָא לִשְׁפּוֹט אֶת־הָאָֽרֶץ: הוֹדוּ לַיהוָֹה כִּי טוֹב כִּי לְעוֹלָם חַסְדּוֹ: וְאִמְרוּ הוֹשִׁיעֵֽנוּ אֱלֹהֵי יִשְׁעֵֽנוּ וְקַבְּ֒צֵֽנוּ וְהַצִּילֵֽנוּ מִן־הַגּוֹיִם לְהוֹדוֹת לְשֵׁם קָדְשֶֽׁךָ לְהִשְׁתַּבֵּֽחַ בִּתְהִלָּתֶֽךָ: בָּרוּךְ יְהֹוָה אֱלֹהֵי יִשְׂרָאֵל מִן־הָעוֹלָם וְעַד הָעֹלָם וַיֹּאמְ֒רוּ כָל־הָעָם אָמֵן וְהַלֵּל לַיהוָֹה: רוֹמְ֒מוּ יְהֹוָה אֱלֹהֵֽינוּ וְהִשְׁתַּחֲווּ לַהֲדֹם רַגְלָיו קָדוֹשׁ הוּא: רוֹמְ֒מוּ יְהֹוָה אֱלֹהֵֽינוּ וְהִשְׁתַּחֲווּ לְהַר קָדְשׁוֹ כִּי קָדוֹשׁ יְהֹוָה אֱלֹהֵֽינוּ:
 
 
-Beauty and splendor are before Him,¹¹ strength and joy are in His presence. Give to Adonoy families of peoples— give to Adonoy glory and might. Give to Adonoy the glory due His Name, bring an offering and come before Him, prostrate yourselves before Adonoy in the splendor of holiness.¹² understands this as the “holy splendor” of God’s Sanctuary. *Tzelosa d’Avrohom* sees it as the splendor and joy of worship before God, as contrasted with secular, frivolous manifestations of beauty and splendor. Tremble before Him all [peoples of] the earth, for He established the inhabited world so that it cannot be moved. The heavens will rejoice, the earth will exult,¹³ (rejoicing) describes one’s feelings at a new experience of happiness, whereas *gila*(exultation) describes the feeling one experiences over an ongoing situation of joy. Since there is nothing new on the earth ואין כל־חדש תחת השמש (Koheles 1:9), it is said the earth will exult (*gila);*but the heavens will rejoice (*simcha*) because there is חידוש in the heavens.—*Vilna Gaon* and they will proclaim among the nations: Adonoy has begun His reign. The sea and its fullness will roar; the field and all that is in it will jubilate. Then the trees of the forest will sing with joy, [receding] before Adonoy when He comes to judge the earth. Give thanks to Adonoy, for He is good, for His kindness is everlasting. And say, “Deliver us, God of our deliverance; gather us and save us from the nations, to give thanks to Your holy Name, to be extolled in Your praise.”¹⁴ Blessed is Adonoy, the God of Israel for all eternity, and all the people said: “Amein” and [they] praised Adonoy.” Exalt Adonoy, our God, and prostrate yourselves at His footstool.¹⁵ Holy is He!¹⁶ Exalt Adonoy, our God, and prostrate yourselves at His holy mountain,¹⁷ for Adonoy our God is holy.
+Beauty and splendor are before Him,¹¹ strength and joy are in His presence. Give to Adonoy families of peoples— give to Adonoy glory and might. Give to Adonoy the glory due His Name, bring an offering and come before Him, prostrate yourselves before Adonoy in the splendor of holiness.¹² Tremble before Him all [peoples of] the earth, for He established the inhabited world so that it cannot be moved. The heavens will rejoice, the earth will exult,¹³ and they will proclaim among the nations: Adonoy has begun His reign. The sea and its fullness will roar; the field and all that is in it will jubilate. Then the trees of the forest will sing with joy, [receding] before Adonoy when He comes to judge the earth. Give thanks to Adonoy, for He is good, for His kindness is everlasting. And say, “Deliver us, God of our deliverance; gather us and save us from the nations, to give thanks to Your holy Name, to be extolled in Your praise.”¹⁴ Blessed is Adonoy, the God of Israel for all eternity, and all the people said: “Amein” and [they] praised Adonoy.” Exalt Adonoy, our God, and prostrate yourselves at His footstool.¹⁵ Holy is He!¹⁶ Exalt Adonoy, our God, and prostrate yourselves at His holy mountain,¹⁷ for Adonoy our God is holy.
 
 footnotes:
 ¹¹ The word הוד (beauty) indicates that which is itself beautiful, while הדר (splendor) is the reflection of beauty. For example: the sun’s light is “beauty” itself while the moon’s light is splendor—a reflection of the sun.—Siddur HaGra
-¹² Etz Yosef
-¹³ Simcha
+¹² Etz Yosef understands this as the “holy splendor” of God’s Sanctuary. Tzelosa d’Avrohom sees it as the splendor and joy of worship before God, as contrasted with secular, frivolous manifestations of beauty and splendor.
+¹³ Simcha (rejoicing) describes one’s feelings at a new experience of happiness, whereas gila (exultation) describes the feeling one experiences over an ongoing situation of joy. Since there is nothing new on the earth ואין כל־חדש תחת השמש (Koheles 1:9), it is said the earth will exult (gila); but the heavens will rejoice (simcha) because there is חידוש in the heavens.—Vilna Gaon
 ¹⁴ The fact that we are privileged to sing Your praises and cling to You will make us praiseworthy.—Etz Yosef
 ¹⁵ The Holy Temple.
 ¹⁶ Or Holy is it—i.e., the Temple.
@@ -2274,13 +2274,13 @@ footnotes:
 **וְהוּא רַחוּם** יְכַפֵּר עָוֹן וְלֹא־יַשְׁחִית וְהִרְבָּה לְהָשִׁיב אַפּוֹ וְלֹא־יָעִיר כָּל־חֲמָתוֹ: אַתָּה יְהֹוָה לֹא־תִכְלָא רַחֲמֶֽיךָ מִמֶּֽנִּי חַסְדְּ֒ךָ וַאֲמִתְּ֒ךָ תָּמִיד יִצְּ֒רֽוּנִי: זְכֹר רַחֲמֶֽיךָ יְהֹוָה וַחֲסָדֶֽיךָ כִּי מֵעוֹלָם הֵֽמָּה: תְּנוּ עֹז לֵאלֹהִים עַל־יִשְׂרָאֵל גַּאֲוָתוֹ וְעֻזּוֹ בַּשְּׁ֒חָקִים: נוֹרָא אֱלֹהִים מִמִּקְדָּשֶֽׁיךָ אֵל יִשְׂרָאֵל הוּא נֹתֵן עֹז וְתַעֲצֻמוֹת לָעָם בָּרוּךְ אֱלֹהִים: אֵל־נְקָמוֹת יְהֹוָה אֵל נְקָמוֹת הוֹפִֽיעַ: הִנָּשֵׂא שֹׁפֵט הָאָֽרֶץ הָשֵׁב גְּמוּל עַל־גֵּאִים: לַיהוָֹה הַיְשׁוּעָה עַל־עַמְּ֒ךָ בִרְכָתֶֽךָ סֶּֽלָה: יְהֹוָה צְבָאוֹת עִמָּנוּ מִשְׂגָּב לָֽנוּ אֱלֹהֵי יַעֲקֹב סֶֽלָה: יְהֹוָה צְבָאוֹת אַשְׁרֵי אָדָם בֹּטֵֽחַ בָּךְ: יְהֹוָה הוֹשִֽׁיעָה הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם־קָרְאֵֽנוּ:
 
 
-And He, the Merciful One, atones iniquity and does not destroy; He frequently withdraws His anger and does not arouse all His rage. You, Adonoy, withhold not Your mercy from me; may Your kindness and Your truth¹⁸ always protect me. Remember Your mercies Adonoy and kindnesses, for they are from the beginning of the world.¹⁹ Give might to God,²⁰and others hold that since God’s actions are a reflection of Israel’s deeds, the latter are, in a sense, the source of His might. Thus when Israel follows the wishes of God, they give might to Him. His pride (majesty) hovers over Israel, and His might is in the clouds. You are awesome, God, from Your Sanctuaries,²¹ The Talmud (Maseches Zevachim 115b) notes that the word ממקדשיך may also be read ממקדשיך, *from Your holy people*, indicating that God is especially demanding of the most adherent to the Torah. When this occurs, the world is filled with awe and fear of God. Almighty of Israel—He grants might and power to the people; blessed is God. Almighty of vengeance, Adonoy, Almighty of vengeance, reveal Yourself.²² Arise, Judge of the earth! Repay the arrogant their just reward. Deliverance is Adonoy’s.²³ Upon Your people is Your blessing. Selah. Adonoy of Hosts is with us, a stronghold for us is the God of Jacob. Selah. Adonoy of Hosts! Fortunate is the man who trusts in You. Adonoy, deliver [us]. The King will answer us on the day we call.
+And He, the Merciful One, atones iniquity and does not destroy; He frequently withdraws His anger and does not arouse all His rage. You, Adonoy, withhold not Your mercy from me; may Your kindness and Your truth¹⁸ always protect me. Remember Your mercies Adonoy and kindnesses, for they are from the beginning of the world.¹⁹ Give might to God,²⁰ His pride (majesty) hovers over Israel, and His might is in the clouds. You are awesome, God, from Your Sanctuaries,²¹ Almighty of Israel—He grants might and power to the people; blessed is God. Almighty of vengeance, Adonoy, Almighty of vengeance, reveal Yourself.²² Arise, Judge of the earth! Repay the arrogant their just reward. Deliverance is Adonoy’s.²³ Upon Your people is Your blessing. Selah. Adonoy of Hosts is with us, a stronghold for us is the God of Jacob. Selah. Adonoy of Hosts! Fortunate is the man who trusts in You. Adonoy, deliver [us]. The King will answer us on the day we call.
 
 footnotes:
 ¹⁸ חסד (kindness) is the good God bestows without a promise, whereas אמת (truth) is the fulfillment of His promise.—Siach Yitzchok
 ¹⁹ God’s mercies to mankind started from the very day that Adam was created. God created the world in order to fill it with kindness as it is said: “A world of kindness was built” (Psalms 89:3).—Rashi
-²⁰ Attribute your victories to God’s might rather than to your own.—Siach Yitzchok. Rashbam
-²¹ There is a spiritual Temple in the heavens which corresponds to the Temple on earth.—Radak.
+²⁰ Attribute your victories to God’s might rather than to your own.—Siach Yitzchok. Rashbam and others hold that since God’s actions are a reflection of Israel’s deeds, the latter are, in a sense, the source of His might. Thus when Israel follows the wishes of God, they give might to Him.
+²¹ There is a spiritual Temple in the heavens which corresponds to the Temple on earth.—Radak. The Talmud (Maseches Zevachim 115b) notes that the word ממקדשיך may also be read ממקדשיך, from Your holy people, indicating that God is especially demanding of the most adherent to the Torah. When this occurs, the world is filled with awe and fear of God.
 ²² These two verses (94:1-2) are an appeal to God during a time fraught with the sufferings of exile, when it seems as if God has forsaken His people. He is urged to reveal Himself as the Mighty champion of justice—S.R. Hirsch
 ²³ Only God knows what is true deliverance for a person. Prayer is not always answered, because God in His infinite wisdom knows that granting the request is not always for our benefit. We must therefore bless and offer thanks to God regardless of whether our petition has been granted.—Siach Yitzchok
 
@@ -2293,12 +2293,12 @@ footnotes:
 **הוֹשִֽׁיעָה** אֶת־עַמֶּֽךָ וּבָרֵךְ אֶת־נַחֲלָתֶֽךָ וּרְעֵם וְנַשְּׂ֒אֵם עַד־הָעוֹלָם: נַפְשֵֽׁנוּ חִכְּ֒תָה לַיהוָֹה עֶזְרֵֽנוּ וּמָגִנֵּֽנוּ הוּא: כִּי־בוֹ יִשְׂמַח לִבֵּֽנוּ כִּי בְשֵׁם קָדְשׁוֹ בָטָֽחְנוּ: יְהִי־חַסְדְּ֒ךָ יְהֹוָה עָלֵֽינוּ כַּאֲשֶׁר יִחַֽלְנוּ לָךְ: הַרְאֵֽנוּ יְהֹוָה חַסְדֶּֽךָ וְיֶשְׁעֲךָ תִּֽתֶּן־לָֽנוּ: קֽוּמָה עֶזְרָֽתָה לָּנוּ וּפְדֵֽנוּ לְמַֽעַן חַסְדֶּֽךָ: אָנֹכִי יְהֹוָה אֱלֹהֶֽיךָ הַמַּעַלְךָ מֵאֶֽרֶץ מִצְרָֽיִם הַרְחֶב־פִּֽיךָ וַאֲמַלְאֵֽהוּ: אַשְׁרֵי הָעָם שֶׁכָּֽכָה לּוֹ אַשְׁרֵי הָעָם שֶׁיְהֹוָה אֱלֹהָיו: וַאֲנִי בְּחַסְדְּ֒ךָ בָטַֽחְתִּי יָגֵל לִבִּי בִּישׁוּעָתֶֽךָ אָשִֽׁירָה לַיהוָֹה כִּי גָמַל עָלָי:
 
 
-Deliver Your people and bless Your inheritance, tend them and uplift them forever.²⁴ understands David to be asking God to raise the People of Israel above their enemies. *Ibn Ezra* says that God is being asked to act like a shepherd who brings his flock to high ground to save them from beasts of prey. Our soul yearned for Adonoy, our help and our shield is He. For in Him our hearts will rejoice, for in His holy Name we trusted. May Your kindness, Adonoy, be upon us, as we have waited for You. Show us Your kindness, Adonoy, and grant²⁵ us Your deliverance. Arise—come to our aid, and redeem us for the sake of Your kindness. I am Adonoy, Your God, Who brought you up from the land of Egypt; open your mouth wide, and I will fill it.²⁶ The Jerusalem Talmud (Maseches Taanis 3:6) indicates that the more one requests God׳s providence—the “wider he opens his mouth”—the more he shows his belief in God’s ability to provide all of man’s needs. Fortunate is the people whose lot is thus, fortunate is the people for whom Adonoy is their God. In Your loving kindness I trust, My heart will exult in Your deliverance; I will sing to Adonoy, for He dealt kindly with me.²⁷
+Deliver Your people and bless Your inheritance, tend them and uplift them forever.²⁴ Our soul yearned for Adonoy, our help and our shield is He. For in Him our hearts will rejoice, for in His holy Name we trusted. May Your kindness, Adonoy, be upon us, as we have waited for You. Show us Your kindness, Adonoy, and grant²⁵ us Your deliverance. Arise—come to our aid, and redeem us for the sake of Your kindness. I am Adonoy, Your God, Who brought you up from the land of Egypt; open your mouth wide, and I will fill it.²⁶ Fortunate is the people whose lot is thus, fortunate is the people for whom Adonoy is their God. In Your loving kindness I trust, My heart will exult in Your deliverance; I will sing to Adonoy, for He dealt kindly with me.²⁷
 
 footnotes:
-²⁴ Radak
+²⁴ Radak understands David to be asking God to raise the People of Israel above their enemies. Ibn Ezra says that God is being asked to act like a shepherd who brings his flock to high ground to save them from beasts of prey.
 ²⁵ We hope to earn redemption through our deeds, but if we are found wanting, then “show us Your kindness”—overlook our deficiencies and “grant” us salvation.—Radak
-²⁶ Request all that you desire and I will fulfill every request.—Ibn Ezra.
+²⁶ Request all that you desire and I will fulfill every request.—Ibn Ezra. The Jerusalem Talmud (Maseches Taanis 3:6) indicates that the more one requests God׳s providence—the “wider he opens his mouth”—the more he shows his belief in God’s ability to provide all of man’s needs.
 ²⁷ The foremost level of man’s trust in God is manifested in three situations: a) when he is confronted with trouble, b) when he seeks help, and c) after he has been helped. The Psalmist says: In my time of trouble, I trust in Your kindliness; I seek only Your help, for my heart exults in Your salvation; and I will sing to You afterwards for You have dealt kindly with me.—Siddur HaGra
 
 
@@ -2355,13 +2355,13 @@ footnotes:
 **יְהִי כְבוֹד** יְהֹוָה לְעוֹלָם יִשְׂמַח יְהֹוָה בְּמַעֲשָׂיו: יְהִי שֵׁם יְהֹוָה מְבֹרָךְ מֵעַתָּה וְעַד־עוֹלָם: מִמִּזְרַח־שֶֽׁמֶשׁ עַד־מְבוֹאוֹ מְהֻלָּל שֵׁם יְהֹוָה: רָם עַל־כָּל־גּוֹיִם יְהֹוָה עַל הַשָּׁמַֽיִם כְּבוֹדוֹ: יְהֹוָה שִׁמְךָ לְעוֹלָם יְהֹוָה זִכְרְ֒ךָ לְדֹר־וָדֹר: יְהֹוָה בַּשָּׁמַֽיִם הֵכִין כִּסְאוֹ וּמַלְכוּתוֹ בַּכֹּל מָשָֽׁלָה: יִשְׂמְחוּ הַשָּׁמַֽיִם וְתָגֵל הָאָֽרֶץ וְיֹאמְ֒רוּ בַגּוֹיִם יְהֹוָה מָלָךְ: יְהֹוָה מֶֽלֶךְ יְהֹוָה מָלָךְ יְהֹוָה יִמְלֹךְ לְעֹלָם וָעֶד: יְהֹוָה מֶֽלֶךְ עוֹלָם וָעֶד אָבְ֒דוּ גוֹיִם מֵאַרְצוֹ: יְהֹוָה הֵפִיר עֲצַת־גּוֹיִם הֵנִיא מַחְשְׁבוֹת עַמִּים: רַבּוֹת מַחֲשָׁבוֹת בְּלֶב־אִישׁ וַעֲצַת יְהֹוָה הִיא תָקוּם: עֲצַת יְהֹוָה לְעוֹלָם תַּעֲמֹד מַחְשְׁבוֹת לִבּוֹ לְדֹר וָדֹר: כִּי הוּא אָמַר וַיֶּֽהִי הוּא־צִוָּה וַיַּעֲמֹד: כִּי בָחַר יְהֹוָה בְּצִיּוֹן אִוָּהּ לְמוֹשָׁב לוֹ: כִּי־יַעֲקֹב בָּחַר לוֹ יָהּ יִשְׂרָאֵל לִסְגֻלָּתוֹ: כִּי לֹא יִטּשׁ יְהֹוָה עַמּוֹ וְנַחֲלָתוֹ לֹא יַעֲזֹב: וְהוּא רַחוּם יְכַפֵּר עָוֹן וְלֹא־יַשְׁחִית וְהִרְבָּה לְהָשִׁיב אַפּוֹ וְלֹא־יָעִיר כָּל־חֲמָתוֹ: יְהֹוָה הוֹשִׁיעָה הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם־קָרְאֵֽנוּ:
 
 
-The glory of Adonoy will endure forever; Adonoy will rejoice in His works.¹ The Name of Adonoy will be blessed from now forever. From the rising of the sun to its setting, praised is the Name of Adonoy. High above all nations is Adonoy, above the heavens is His glory.² Adonoy, Your Name³ is forever, Adonoy, Your Mention⁴ In this world God’s name is only *written* as *Y-H-V-H*but is pronouced *Adonoy.* In the future world, however, God’s Name will be pronounced as it is written. Thus the Psalmist means: “Your Name is eternal, but Your mention is solely from generation to generation.—*Siach Yitzchok* is for generations.⁵ Adonoy has established His throne in heaven, [but] His dominion rules over all.⁶ The heavens will rejoice, the earth will exult, and they will proclaim among the nations: Adonoy has begun His reign.⁷ Adonoy is King, Adonoy was King; Adonoy will be King forever and ever.” Adonoy will reign for all eternity [when] nations have perished from His earth.⁸ Adonoy annuls the counsel of nations, He disrupts the intention of peoples.⁹ Many thoughts are in the heart of man, but [only] Adonoy’s counsel will endure.¹⁰ The counsel of Adonoy will stand forever, the thoughts of His heart throughout all generations.¹¹ For He spoke and it came to be; He commanded and it stood.¹² For Adonoy has chosen Zion; He desired it for His dwelling place.¹³ For God chose Jacob to be His, Israel for His treasure.¹⁴ For Adonoy will not cast off His people, and His inheritance, He will not abandon.¹⁵ And He, the Merciful One, atones iniquity; and does not destroy. He frequently withdraws His anger and does not arouse all His rage.¹⁶ Adonoy, deliver [us!] The King will answer us on the day we call.¹⁷
+The glory of Adonoy will endure forever; Adonoy will rejoice in His works.¹ The Name of Adonoy will be blessed from now forever. From the rising of the sun to its setting, praised is the Name of Adonoy. High above all nations is Adonoy, above the heavens is His glory.² Adonoy, Your Name³ is forever, Adonoy, Your Mention⁴ is for generations.⁵ Adonoy has established His throne in heaven, [but] His dominion rules over all.⁶ The heavens will rejoice, the earth will exult, and they will proclaim among the nations: Adonoy has begun His reign.⁷ Adonoy is King, Adonoy was King; Adonoy will be King forever and ever.” Adonoy will reign for all eternity [when] nations have perished from His earth.⁸ Adonoy annuls the counsel of nations, He disrupts the intention of peoples.⁹ Many thoughts are in the heart of man, but [only] Adonoy’s counsel will endure.¹⁰ The counsel of Adonoy will stand forever, the thoughts of His heart throughout all generations.¹¹ For He spoke and it came to be; He commanded and it stood.¹² For Adonoy has chosen Zion; He desired it for His dwelling place.¹³ For God chose Jacob to be His, Israel for His treasure.¹⁴ For Adonoy will not cast off His people, and His inheritance, He will not abandon.¹⁵ And He, the Merciful One, atones iniquity; and does not destroy. He frequently withdraws His anger and does not arouse all His rage.¹⁶ Adonoy, deliver [us!] The King will answer us on the day we call.¹⁷
 
 footnotes:
 ¹ Psalms 104:31.
 ² Psalms 113:4.
 ³ God’s “Name” is the name spelled Yud-Hey-Vuv-Hey.
-⁴ God’s “mention” is the name spelled Alef-Daled-Nun-Yud.
+⁴ God’s “mention” is the name spelled Alef-Daled-Nun-Yud. In this world God’s name is only written as Y-H-V-H but is pronouced Adonoy. In the future world, however, God’s Name will be pronounced as it is written. Thus the Psalmist means: “Your Name is eternal, but Your mention is solely from generation to generation.—Siach Yitzchok
 ⁵ Psalms 135:13.
 ⁶ Psalms 103:19.
 ⁷ I Chronicles 16:31.
@@ -2399,7 +2399,7 @@ footnotes:
 **אַשְׁרֵי** יוֹשְׁ֒בֵי בֵיתֶֽךָ עוֹד יְהַלְלֽוּךָ סֶּֽלָה: אַשְׁרֵי הָעָם שֶׁכָּֽכָה לּוֹ אַשְׁרֵי הָעָם שֶׁיְהֹוָה אֱלֹהָיו: תְּהִלָּה לְדָוִד אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּֽלֶךְ וַאֲבָרְ֒כָה שִׁמְךָ לְעוֹלָם וָעֶד: בְּכָל־יוֹם אֲבָרְ֒כֶֽךָּ וַאֲהַלְלָה שִׁמְךָ לְעוֹלָם וָעֶד: גָּדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ אֵין חֵֽקֶר: דּוֹר לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶֽיךָ יַגִּֽידוּ: הֲדַר כְּבוֹד הוֹדֶֽךָ וְדִבְרֵי נִפְלְ֒אֹתֶֽיךָ אָשִֽׂיחָה: וֶעֱזוּז נוֹרְ֒אֹתֶֽיךָ יֹאמֵרוּ וּגְדֻלָּתְ֒ךָ אֲסַפְּ֒רֶֽנָּה: זֵֽכֶר רַב־טוּבְ֒ךָ יַבִּֽיעוּ וְצִדְקָתְ֒ךָ יְרַנֵּֽנוּ: חַנּוּן וְרַחוּם יְהֹוָה אֶֽרֶךְ אַפַּֽיִם וּגְדָל־חָֽסֶד: טוֹב־יְהֹוָה לַכֹּל וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו: יוֹדֽוּךָ יְהֹוָה כָּל־מַעֲשֶֽׂיךָ וַחֲסִידֶֽיךָ יְבָרְ֒כֽוּכָה: כְּבוֹד מַלְכוּתְ֒ךָ יֹאמֵרוּ וּגְבוּרָתְ֒ךָ יְדַבֵּֽרוּ: לְהוֹדִֽיעַ לִבְנֵי הָאָדָם גְּבוּרֹתָיו וּכְבוֹד הֲדַר מַלְכוּתוֹ: מַלְכוּתְ֒ךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשַׁלְתְּ֒ךָ בְּכָל־דּוֹר וָדֹר: סוֹמֵךְ יְהֹוָה לְכָל־הַנֹּפְ֒לִים וְזוֹקֵף לְכָל־הַכְּ֒פוּפִים: עֵינֵי־כֹל אֵלֶֽיךָ יְשַׂבֵּֽרוּ וְאַתָּה נוֹתֵן־לָהֶם אֶת־אָכְלָם בְּעִתּוֹ: פּוֹתֵֽחַ אֶת־יָדֶֽךָ וּמַשְׂבִּֽיעַ לְכָל־חַי רָצוֹן: צַדִּיק יְהֹוָה בְּכָל־דְּרָכָיו וְחָסִיד בְּכָל־מַעֲשָׂיו: קָרוֹב יְהֹוָה לְכָל־קֹרְ֒אָיו לְכֹל אֲשֶׁר יִקְרָאֻֽהוּ בֶאֱמֶת: רְצוֹן־יְרֵאָיו יַעֲשֶׂה וְאֶת־שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם: שׁוֹמֵר יְהֹוָה אֶת־כָּל־אֹהֲבָיו וְאֵת כָּל־הָרְ֒שָׁעִים יַשְׁמִיד: תְּהִלַּת יְהֹוָה יְדַבֶּר פִּי וִיבָרֵךְ כָּל־בָּשָׂר שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד: וַאֲנַֽחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־עוֹלָם הַלְ֒לוּיָהּ:
 
 
-Fortunate are those who dwell in Your house;¹ may they continue to praise You, Selah.² Fortunate is the people whose lot is thus; fortunate is the people for whom Adonoy is their God.³ A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever. Every day I will bless You⁴ and extol Your Name forever and ever. Adonoy is great and highly extolled, and His greatness is unfathomable. One generation to another will praise Your works, and Your mighty acts they will declare. The splendor of Your glorious majesty, and the words⁵ of Your wonders I will speak. Of Your awesome might, they⁶ will speak, and Your greatness I will recount. Mention of Your bountifulness they will express, and in Your righteousness joyfully exult. Adonoy is gracious and merciful,⁷ slow to anger and great in kindliness. Adonoy is good to all, His mercy encompasses all His works. All Your works will thank You, Adonoy, and Your pious ones will bless You.⁸ Of the honor of Your kingship, they will speak, and Your might they will declare. To reveal to men His mighty acts, and the glorious splendor of His kingship. Your kingship is the kingship for all times, and Your dominion is in every generation. Adonoy supports all the fallen, and straightens all the bent. The eyes of all look expectantly to You, and You give them their food at its proper time. You open Your hand and satisfy the desire of every living being. Adonoy is just in all His ways and benevolent in all His deeds.⁹ Adonoy is near to all who call upon Him, to all who call upon Him in truth.¹⁰ by those who call upon Him in truth, who truly mean to have God enter into their lives.—*S.R. Hirsch* The will of those who fear Him, He fulfills; He hears their cry and delivers them.¹¹ all who cry unto Him in truth. He *answers* those who fear Him, who subject their desires to His will.—*Siach Yitzchok* Adonoy watches over all those who love Him, and will destroy all the wicked. Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever. And we will bless God from now forever. Praise God.¹² the word הללויה is not connected to the preceding verse.
+Fortunate are those who dwell in Your house;¹ may they continue to praise You, Selah.² Fortunate is the people whose lot is thus; fortunate is the people for whom Adonoy is their God.³ A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever. Every day I will bless You⁴ and extol Your Name forever and ever. Adonoy is great and highly extolled, and His greatness is unfathomable. One generation to another will praise Your works, and Your mighty acts they will declare. The splendor of Your glorious majesty, and the words⁵ of Your wonders I will speak. Of Your awesome might, they⁶ will speak, and Your greatness I will recount. Mention of Your bountifulness they will express, and in Your righteousness joyfully exult. Adonoy is gracious and merciful,⁷ slow to anger and great in kindliness. Adonoy is good to all, His mercy encompasses all His works. All Your works will thank You, Adonoy, and Your pious ones will bless You.⁸ Of the honor of Your kingship, they will speak, and Your might they will declare. To reveal to men His mighty acts, and the glorious splendor of His kingship. Your kingship is the kingship for all times, and Your dominion is in every generation. Adonoy supports all the fallen, and straightens all the bent. The eyes of all look expectantly to You, and You give them their food at its proper time. You open Your hand and satisfy the desire of every living being. Adonoy is just in all His ways and benevolent in all His deeds.⁹ Adonoy is near to all who call upon Him, to all who call upon Him in truth.¹⁰ The will of those who fear Him, He fulfills; He hears their cry and delivers them.¹¹ Adonoy watches over all those who love Him, and will destroy all the wicked. Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever. And we will bless God from now forever. Praise God.¹²
 
 footnotes:
 ¹ This verse referred to the Kohanim and the Levites who served (dwelt) in the Holy Temple (Your House); it is at all times applicable to scholars and devout men who study and pray in houses of worship and study.
@@ -2411,9 +2411,9 @@ footnotes:
 ⁷ He is gracious in bestowing reward and merciful in punishment.—Siach Yitzchok
 ⁸ Your works, which are the cause of your being thanked by sensitive people; similarly, cause your pious ones to bless You.—based on S.R. Hirsch.
 ⁹ The penalties for transgressions are just, but God is gracious in the actual punishment inflicted on the sinner.—Siddur HaGra
-¹⁰ He is near to all who call upon Him, but His nearness can be perceived only
-¹¹ While God hears
-¹² Psalms 115:18. You should pause between עולם and הללויה. Similarly, in all the Psalms,
+¹⁰ He is near to all who call upon Him, but His nearness can be perceived only by those who call upon Him in truth, who truly mean to have God enter into their lives.—S.R. Hirsch
+¹¹ While God hears all who cry unto Him in truth. He answers those who fear Him, who subject their desires to His will.—Siach Yitzchok
+¹² Psalms 115:18. You should pause between עולם and הללויה. Similarly, in all the Psalms, the word הללויה is not connected to the preceding verse.
 
 
 
@@ -2427,11 +2427,11 @@ footnotes:
 **הַלְ֒לוּיָהּ** הַלְ֒לִי נַפְשִׁי אֶת־יְהֹוָה: אֲהַלְלָה יְהֹוָה בְּחַיָּי אֲזַמְּ֒רָה לֵאלֹהַי בְּעוֹדִי: אַל־תִּבְטְחוּ בִנְדִיבִים בְּבֶן־אָדָם שֶׁאֵין לוֹ תְשׁוּעָה: תֵּצֵא רוּחוֹ יָשֻׁב לְאַדְמָתוֹ בַּיּוֹם הַהוּא אָבְ֒דוּ עֶשְׁתֹּנֹתָיו: אַשְׁרֵי שֶׁאֵל יַעֲקֹב בְּעֶזְרוֹ, שִׂבְרוֹ עַל־יְהֹוָה אֱלֹהָיו: עֹשֶׂה שָׁמַֽיִם וָאָֽרֶץ אֶת־הַיָּם וְאֶת־כָּל־אֲשֶׁר־בָּם, הַשֹּׁמֵר אֱמֶת לְעוֹלָם: עֹשֶׂה מִשְׁפָּט לַעֲשׁוּקִים נֹתֵן לֶֽחֶם לָרְ֒עֵבִים יְהֹוָה מַתִּיר אֲסוּרִים: יְהֹוָה פֹּקֵֽחַ עִוְרִים יְהֹוָה זֹקֵף כְּפוּפִים יְהֹוָה אֹהֵב צַדִּיקִים: יְהֹוָה שֹׁמֵר אֶת־גֵּרִים יָתוֹם וְאַלְמָנָה יְעוֹדֵד וְדֶֽרֶךְ רְשָׁעִים יְעַוֵּת: יִמְלֹךְ יְהֹוָה לְעוֹלָם אֱלֹהַֽיִךְ צִיּוֹן לְדֹר וָדֹר הַלְ֒לוּיָהּ:
 
 
-Praise God! My soul, praise Adonoy. I will praise Adonoy with my life; I will sing to my God as long as I live. Do not place your trust [even] in noble men,¹³ in man who has no [power of] deliverance. [When] his spirit departs, he returns to his earth;¹⁴ of all the world they are the one possession which is guaranteed to him.—*S.R. Hirsch* on that day his plans come to naught. Fortunate [is he] when the Almighty of Jacob is his help,¹⁵ whose expectation is on Adonoy, his God. He makes heaven and earth, the sea and all that is in them; He keeps His promises faithfully forever.¹⁶ He performs justice for the oppressed; He gives bread to the hungry; Adonoy releases the imprisoned. Adonoy gives sight to the blind; Adonoy straightens the bent. Adonoy loves the righteous. Adonoy protects strangers; the orphan and widow He enables to stand firm; and the way of the wicked He thwarts. Adonoy will reign forever; your God, Zion, throughout all generations. Praise God.
+Praise God! My soul, praise Adonoy. I will praise Adonoy with my life; I will sing to my God as long as I live. Do not place your trust [even] in noble men,¹³ in man who has no [power of] deliverance. [When] his spirit departs, he returns to his earth;¹⁴ on that day his plans come to naught. Fortunate [is he] when the Almighty of Jacob is his help,¹⁵ whose expectation is on Adonoy, his God. He makes heaven and earth, the sea and all that is in them; He keeps His promises faithfully forever.¹⁶ He performs justice for the oppressed; He gives bread to the hungry; Adonoy releases the imprisoned. Adonoy gives sight to the blind; Adonoy straightens the bent. Adonoy loves the righteous. Adonoy protects strangers; the orphan and widow He enables to stand firm; and the way of the wicked He thwarts. Adonoy will reign forever; your God, Zion, throughout all generations. Praise God.
 
 footnotes:
 ¹³ According to the Sages, it is implied that one should not rely even on the merit of his sainted ancestors, the Patriarchs, for deliverance.
-¹⁴ Only the four cubits of ground which will receive him one day are his;
+¹⁴ Only the four cubits of ground which will receive him one day are his; of all the world they are the one possession which is guaranteed to him.—S.R. Hirsch
 ¹⁵ Jacob, more than anyone, sensed God’s nearness and protection throughout his difficult life and through all the trials to which he was subjected.—S.R. Hirsch
 ¹⁶ He alone has always proven dependable and faithful, for there are no limits to His essence and to His power.—Ibn Ezra, Radak
 
@@ -2447,7 +2447,7 @@ footnotes:
 **הַלְ֒לוּיָהּ** כִּי־טוֹב זַמְּ֒רָה אֱלֹהֵֽינוּ, כִּי־נָעִים נָאוָה תְהִלָּה: בּוֹנֵה יְרוּשָׁלַֽםִ יְהֹוָה נִדְחֵי יִשְׂרָאֵל יְכַנֵּס: הָרוֹפֵא לִשְׁבֽוּרֵי לֵב וּמְחַבֵּשׁ לְעַצְּ֒בוֹתָם: מוֹנֶה מִסְפָּר לַכּוֹכָבִים לְכֻלָּם שֵׁמוֹת יִקְרָא: גָּדוֹל אֲדוֹנֵֽינוּ וְרַב־כֹּֽחַ לִתְבוּנָתוֹ אֵין מִסְפָּר: מְעוֹדֵד עֲנָוִים יְהֹוָה מַשְׁפִּיל רְשָׁעִים עֲדֵי־אָֽרֶץ: עֱנוּ לַיהוָֹה בְּתוֹדָה זַמְּ֒רוּ לֵאלֹהֵֽינוּ בְכִנּוֹר: הַמְכַסֶּה שָׁמַֽיִם בְּעָבִים הַמֵּכִין לָאָֽרֶץ מָטָר הַמַּצְמִֽיחַ הָרִים חָצִיר: נוֹתֵן לִבְהֵמָה לַחְמָהּ לִבְנֵי עֹרֵב אֲשֶׁר יִקְרָֽאוּ: לֹא בִגְבוּרַת הַסּוּס יֶחְפָּץ לֹא בְשׁוֹקֵי הָאִישׁ יִרְצֶה: רוֹצֶה יְהֹוָה אֶת־יְרֵאָיו אֶת־הַמְיַחֲלִים לְחַסְדּוֹ: שַׁבְּ֒חִי יְרוּשָׁלַֽםִ אֶת יְהֹוָה הַלְ֒לִי אֱלֹהַֽיִךְ צִיּוֹן: כִּי־חִזַּק בְּרִיחֵי שְׁעָרָֽיִךְ בֵּרַךְ בָּנַֽיִךְ בְּקִרְבֵּךְ: הַשָּׂם־גְּבוּלֵךְ שָׁלוֹם חֵֽלֶב חִטִּים יַשְׂבִּיעֵךְ: הַשֹּׁלֵֽחַ אִמְרָתוֹ אָֽרֶץ עַד־מְהֵרָה יָרוּץ דְּבָרוֹ: הַנֹּתֵן שֶֽׁלֶג כַּצָּֽמֶר כְּפוֹר כָּאֵֽפֶר יְפַזֵּר: מַשְׁלִיךְ קַרְחוֹ כְפִתִּים לִפְנֵי קָרָתוֹ מִי יַעֲמֹד: יִשְׁלַח דְּבָרוֹ וְיַמְסֵם יַשֵּׁב רוּחוֹ יִזְּ֒לוּ־מָֽיִם: מַגִּיד דְּבָרָיו לְיַעֲקֹב חֻקָּיו וּמִשְׁפָּטָיו לְיִשְׂרָאֵל: לֹא עָֽשָׂה כֵן לְכָל־גּוֹי וּמִשְׁפָּטִים בַּל־יְדָעוּם הַלְ֒לוּיָהּ:
 
 
-Praise God! for it is good to sing to our God; for [His] praise is pleasant, befitting. The builder of Jerusalem is Adonoy; the banished ones of Israel He will gather. [He is] the Healer of the broken-hearted and [also] binds up their wounds.¹⁷ He fixes the number of stars; He calls all of them by names.¹⁸ Great is our Master and abundant in power; His understanding is beyond reckoning. Adonoy causes the humble to stand firm; He casts down the wicked to the ground. Cry out to Adonoy in thanksgiving; sing to our God with the harp.¹⁹ [He] Who covers the heaven with clouds, Who prepares rain for the earth; Who causes grass to grow upon the hills. Who gives the animal its fodder; [also] to the young ravens which call. Not the power of the horse does He desire, nor the thighs of man does He want.²⁰ Adonoy wants those who fear Him, those who hope for His kindliness. Jerusalem, praise Adonoy; Zion, extol your God.²¹ For He has fortified the bars of your gates; He has blessed your children in your midst. He established peace at your border; with prime wheat He satisfies you. He dispatches His command earthward; His word races swiftly. He provides snow like fleece, He scatters frost like ashes. He hurls His ice like crumbs; who can withstand His cold? He dispatches His word and melts them; He blows His wind, they flow as water. He declares His word to Jacob, His statutes and His laws to Israel.²²statutes which confine the physical, sensual aspects of man within the bounds of moral purity, and also *mishpotim,* laws which govern communal life. Among the nations, law is determined by the views they hold at a given time and place concerning the needs of a society, and so their laws are based on expediency.—*S.R. Hirsch* He did not do so to any [other] nation; and of His laws they were not informed. Praise God.
+Praise God! for it is good to sing to our God; for [His] praise is pleasant, befitting. The builder of Jerusalem is Adonoy; the banished ones of Israel He will gather. [He is] the Healer of the broken-hearted and [also] binds up their wounds.¹⁷ He fixes the number of stars; He calls all of them by names.¹⁸ Great is our Master and abundant in power; His understanding is beyond reckoning. Adonoy causes the humble to stand firm; He casts down the wicked to the ground. Cry out to Adonoy in thanksgiving; sing to our God with the harp.¹⁹ [He] Who covers the heaven with clouds, Who prepares rain for the earth; Who causes grass to grow upon the hills. Who gives the animal its fodder; [also] to the young ravens which call. Not the power of the horse does He desire, nor the thighs of man does He want.²⁰ Adonoy wants those who fear Him, those who hope for His kindliness. Jerusalem, praise Adonoy; Zion, extol your God.²¹ For He has fortified the bars of your gates; He has blessed your children in your midst. He established peace at your border; with prime wheat He satisfies you. He dispatches His command earthward; His word races swiftly. He provides snow like fleece, He scatters frost like ashes. He hurls His ice like crumbs; who can withstand His cold? He dispatches His word and melts them; He blows His wind, they flow as water. He declares His word to Jacob, His statutes and His laws to Israel.²² He did not do so to any [other] nation; and of His laws they were not informed. Praise God.
 
 footnotes:
 ¹⁷ Others render “their sorrows.” Both translations co-exist! God not only heals their physical pains but also abbreviates their sorrows as well.
@@ -2455,7 +2455,7 @@ footnotes:
 ¹⁹ Each musical instrument has its unique function. In the times of King David, the harp was used to arouse those who slept. The psalmist may be indicating that the harp arouses the sleeping soul of man to recognition of the miraculous ways in which God shows His Divine Providence for us every day.—Siach Yitzchok
 ²⁰ God does not delight in those who place their trust in the strength of horses or in their own strength.—Tzelosa d’Avrohom
 ²¹ The Psalmist addresses the dwellers in Jerusalem and Zion, not the city itself.—Tzelosa d’Avrohom
-²² Israel is the receiver and preserver of God’s divine Law, the Torah, which includes chukim,
+²² Israel is the receiver and preserver of God’s divine Law, the Torah, which includes chukim, statutes which confine the physical, sensual aspects of man within the bounds of moral purity, and also mishpotim, laws which govern communal life. Among the nations, law is determined by the views they hold at a given time and place concerning the needs of a society, and so their laws are based on expediency.—S.R. Hirsch
 
 
 
@@ -2469,13 +2469,13 @@ footnotes:
 **הַלְ֒לוּיָהּ** הַלְ֒לוּ אֶת־יְהֹוָה מִן הַשָּׁמַֽיִם הַלְ֒לֽוּהוּ בַּמְּ֒רוֹמִים: הַלְ֒לֽוּהוּ כָּל־מַלְאָכָיו הַלְ֒לֽוּהוּ כָּל־צְבָאָיו: הַלְ֒לֽוּהוּ שֶֽׁמֶשׁ וְיָרֵֽחַ הַלְ֒לֽוּהוּ כָּל־כּֽוֹכְ֒בֵי אוֹר: הַלְ֒לֽוּהוּ שְׁמֵי הַשָּׁמָֽיִם וְהַמַּֽיִם אֲשֶׁר מֵעַל הַשָּׁמָֽיִם: יְהַלְ֒לוּ אֶת־שֵׁם יְהֹוָה כִּי הוּא צִוָּה וְנִבְרָֽאוּ: וַיַּעֲמִידֵם לָעַד לְעוֹלָם חָק־נָתַן וְלֹא יַעֲבוֹר: הַלְ֒לוּ אֶת־יְהֹוָה מִן־הָאָֽרֶץ תַּנִּינִים וְכָל־תְּהֹמוֹת: אֵשׁ וּבָרָד שֶֽׁלֶג וְקִיטוֹר רֽוּחַ סְעָרָה עֹשָׂה דְבָרוֹ: הֶהָרִים וְכָל־גְּבָעוֹת עֵץ פְּרִי וְכָל־אֲרָזִים: הַחַיָּה וְכָל־בְּהֵמָה רֶֽמֶשׂ וְצִפּוֹר כָּנָף: מַלְכֵי־אֶֽרֶץ וְכָל־לְאֻמִּים שָׂרִים וְכָל־שֹׁפְטֵי אָֽרֶץ: בַּחוּרִים וְגַם־בְּתוּלוֹת זְקֵנִים עִם־נְעָרִים: יְהַלְ֒לוּ אֶת־שֵׁם יְהֹוָה כִּי־נִשְׂגָּב שְׁמוֹ לְבַדּוֹ הוֹדוֹ עַל־אֶֽרֶץ וְשָׁמָֽיִם: וַיָּֽרֶם קֶֽרֶן לְעַמּוֹ תְּהִלָּה לְכָל־חֲסִידָיו לִבְנֵי יִשְׂרָאֵל עַם קְרֹבוֹ הַלְ֒לוּיָהּ:
 
 
-Praise God. Praise Adonoy from the sky; Praise Him in the heights! Praise Him, all His angels; Praise Him, all His hosts! Praise Him, sun and moon; Praise Him, all the stars of light. Praise Him, skies of skies, and the waters that are above the skies.²³ They will praise the Name of Adonoy, for He commanded it and they were created. He established them for all time,²⁴ for as long as the world exists; He decreed it and it is unalterable.²⁵ the verse might also be translated “He issued a decree which will not pass away,” for God’s *decree* is permanent and immutable. Praise Adonoy from the earth, sea-monsters and all [that dwell in] the depths. Fire and hail, snow and vapor, stormwind, [all] fulfilling His word. The mountains and all the hills, fruit trees and all cedars. Wild beasts and all animals, creeping things and winged fowl. Earthly kings and all peoples, ministers and all earthly judges. Young men and also maidens, elders together with lads.²⁶ while the young men must be separated from the maidens. In the Temple separate facilities were erected for the women. So too must there be separate seating in our synagogues. They will praise the Name of Adonoy, for His Name alone is exalted; His majesty is over the earth and the skies. He will raise the might of His people, [which is] praise for all His pious ones, for the Children of Israel, the people near²⁷ to Him. Praise God.
+Praise God. Praise Adonoy from the sky; Praise Him in the heights! Praise Him, all His angels; Praise Him, all His hosts! Praise Him, sun and moon; Praise Him, all the stars of light. Praise Him, skies of skies, and the waters that are above the skies.²³ They will praise the Name of Adonoy, for He commanded it and they were created. He established them for all time,²⁴ for as long as the world exists; He decreed it and it is unalterable.²⁵ Praise Adonoy from the earth, sea-monsters and all [that dwell in] the depths. Fire and hail, snow and vapor, stormwind, [all] fulfilling His word. The mountains and all the hills, fruit trees and all cedars. Wild beasts and all animals, creeping things and winged fowl. Earthly kings and all peoples, ministers and all earthly judges. Young men and also maidens, elders together with lads.²⁶ They will praise the Name of Adonoy, for His Name alone is exalted; His majesty is over the earth and the skies. He will raise the might of His people, [which is] praise for all His pious ones, for the Children of Israel, the people near²⁷ to Him. Praise God.
 
 footnotes:
 ²³ Genesis 1:6-7 indicates that there are waters above the heavens.
 ²⁴ The heavenly bodies, unlike humans and earthly things, were created from materials that do not deteriorate.—Kuzari
-²⁵ None of the heavenly bodies transgresses the Divine decree about its functions in the role for which it was created. The sun never violates its mandate to serve by day or the moon by night. According to Ibn Ezra,
-²⁶ Elders and youngsters praise God together
+²⁵ None of the heavenly bodies transgresses the Divine decree about its functions in the role for which it was created. The sun never violates its mandate to serve by day or the moon by night. According to Ibn Ezra, the verse might also be translated “He issued a decree which will not pass away,” for God’s decree is permanent and immutable.
+²⁶ Elders and youngsters praise God together while the young men must be separated from the maidens. In the Temple separate facilities were erected for the women. So too must there be separate seating in our synagogues.
 ²⁷ The fulfillment of the last two verses will take place in the Messianic era.
 
 
@@ -2490,11 +2490,11 @@ footnotes:
 **הַלְ֒לוּיָהּ** שִֽׁירוּ לַיהוָֹה שִׁיר חָדָשׁ תְּהִלָּתוֹ בִּקְהַל חֲסִידִים: יִשְׂמַח יִשְׂרָאֵל בְּעֹשָׂיו בְּנֵי־צִיּוֹן יָגִֽילוּ בְמַלְכָּם: יְהַלְ֒לוּ שְׁמוֹ בְמָחוֹל בְּתֹף וְכִנּוֹר יְזַמְּ֒רוּ־לוֹ: כִּי־רוֹצֶה יְהֹוָה בְּעַמּוֹ יְפָאֵר עֲנָוִים בִּישׁוּעָה: יַעְלְזוּ חֲסִידִים בְּכָבוֹד יְרַנְּנוּ עַל־מִשְׁכְּבוֹתָם: רוֹמְ֒מוֹת אֵל בִּגְרוֹנָם וְחֶֽרֶב פִּיפִיּוֹת בְּיָדָם: לַעֲשׂוֹת נְקָמָה בַגּוֹיִם תּוֹכֵחוֹת בַּלְאֻמִּים: לֶאְסֹר מַלְכֵיהֶם בְּזִקִּים וְנִכְבְּדֵיהֶם בְּכַבְלֵי בַרְזֶל: לַעֲשׂוֹת בָּהֶם מִשְׁפָּט כָּתוּב הָדָר הוּא לְכָל־חֲסִידָיו הַלְ֒לוּיָהּ:
 
 
-Praise God. Sing a new song to Adonoy,²⁸ His praise in the assembly of the pious. Israel will rejoice in its Maker; the children of Zion will exult in their King.²⁹ is the nation as a whole, the *children of Zion* are the elite of the people.—*Seporno* They will praise His Name with dance; with drum and harp they will make music to Him. Because Adonoy desires His people; He will adorn the humble with deliverance.³⁰ The pious will rejoice in honor; they will sing joyously upon their beds. High praises of the Almighty in their throats, and a double-edged sword in their hand.³¹ To perform vengeance upon the nations, chastisement upon the peoples. To bind their kings with chains, and their nobles with iron fetters. To execute upon them [the] written judgment; it³² is the splendor of all His pious ones. Praise God.
+Praise God. Sing a new song to Adonoy,²⁸ His praise in the assembly of the pious. Israel will rejoice in its Maker; the children of Zion will exult in their King.²⁹ They will praise His Name with dance; with drum and harp they will make music to Him. Because Adonoy desires His people; He will adorn the humble with deliverance.³⁰ The pious will rejoice in honor; they will sing joyously upon their beds. High praises of the Almighty in their throats, and a double-edged sword in their hand.³¹ To perform vengeance upon the nations, chastisement upon the peoples. To bind their kings with chains, and their nobles with iron fetters. To execute upon them [the] written judgment; it³² is the splendor of all His pious ones. Praise God.
 
 footnotes:
 ²⁸ The old songs will not suffice to express the joy at the wonders in the Messianic future.—Radak
-²⁹ Israel
+²⁹ Israel is the nation as a whole, the children of Zion are the elite of the people.—Seporno
 ³⁰ Although God desires all His people, nevertheless, our ultimate salvation will come through the merit of His humble ones.—Rav Simcha Bunim of Preshischa
 ³¹ One’s praise of God emanating from deep within him, (not mere lip service) becomes a two-edged sword, for it protects him against attack from his fellow men and it guards him from adversity in the approaching Divine judgment.—S.R. Hirsch
 ³² The Divine judgment itself is honor and recognition for those who commit their entire lives and efforts to God.—S.R. Hirsch
@@ -2511,17 +2511,17 @@ footnotes:
 **הַלְ֒לוּיָהּ** הַֽלְ֒לוּ־אֵל בְּקָדְשׁוֹ הַלְ֒לֽוּהוּ בִּרְקִֽיעַ עֻזּוֹ: הַלְ֒לֽוּהוּ בִּגְבוּרֹתָיו הַלְ֒לֽוּהוּ כְּרֹב גֻּדְלוֹ: הַלְ֒לֽוּהוּ בְּתֵֽקַע שׁוֹפָר הַלְ֒לֽוּהוּ בְּנֵֽבֶל וְכִנּוֹר: הַלְ֒לֽוּהוּ בְּתֹף וּמָחוֹל הַלְ֒לֽוּהוּ בְּמִנִּים וְעֻגָב: הַלְ֒לֽוּהוּ בְצִלְצְלֵי־שָֽׁמַע הַלְ֒לֽוּהוּ בְּצִלְצְלֵי תְרוּעָה: כֹּל הַנְּ֒שָׁמָה תְּהַלֵּל יָהּ הַלְ֒לוּיָהּ: כֹּל הַנְּ֒שָׁמָה תְּהַלֵּל יָהּ הַלְ֒לוּיָהּ:
 
 
-Praise God. Praise the Almighty in His Sanctuary³³ Praise God in the firmament of His might³⁴ Praise Him for His mighty deeds; Praise Him according to the abundance of His greatness. Praise Him with the blowing of the *shofar*;³⁵ is the solemn instrument which awakens and calls us to God.—*S.R. Hirsch* praise Him with lyre and harp.³⁶.—*S.R. Hirsch* Praise Him with drum and dance.³⁷ Praise Him with stringed instruments and flute.³⁸ Praise Him with resounding cymbals.³⁹ Praise Him with clanging cymbals. Let every soul praise God. Praise God. Let every soul praise God. Praise God.⁴⁰.—*Avudraham*
+Praise God. Praise the Almighty in His Sanctuary³³ Praise God in the firmament of His might³⁴ Praise Him for His mighty deeds; Praise Him according to the abundance of His greatness. Praise Him with the blowing of the *shofar*;³⁵ praise Him with lyre and harp.³⁶ Praise Him with drum and dance.³⁷ Praise Him with stringed instruments and flute.³⁸ Praise Him with resounding cymbals.³⁹ Praise Him with clanging cymbals. Let every soul praise God. Praise God. Let every soul praise God. Praise God.⁴⁰
 
 footnotes:
 ³³ His “Sanctuary” refers to the world of angels who minister to Him as He appears on His throne.—Radak
 ³⁴ The firmament of His might refers to the heavenly spheres through which God reveals His mastery over the physical world.—Radak
-³⁵ The shofar
-³⁶ Lyre and harp are instruments which express man’s meditation upon God
+³⁵ The shofar is the solemn instrument which awakens and calls us to God.—S.R. Hirsch
+³⁶ Lyre and harp are instruments which express man’s meditation upon God.—S.R. Hirsch
 ³⁷ Drum and dance are public manifestations of exultation in God.—S.R. Hirsch
 ³⁸ Stringed instruments and the flute may serve to express the quieter rejoicing of an individual.׳—S.R. Hirsch
 ³⁹ The cymbal is an instrument of extremely loud sound which may serve to call whole groups to attentive participation.—S.R. Hirsch
-⁴⁰ This verse is repeated to mark the end of the psalms included in the Pesukei Dezimrah
+⁴⁰ This verse is repeated to mark the end of the psalms included in the Pesukei Dezimrah.—Avudraham
 
 
 
@@ -2546,12 +2546,12 @@ footnotes:
 **בָּרוּךְ יְהֹוָה** לְעוֹלָם אָמֵן וְאָמֵן: בָּרוּךְ יְהֹוָה מִצִּיּוֹן שֹׁכֵן יְרוּשָׁלָֽםִ הַלְ֒לוּיָהּ: בָּרוּךְ יְהֹוָה אֱלֹהִים אֱלֹהֵי יִשְׂרָאֵל עֹשֵׂה נִפְלָאוֹת לְבַדּוֹ: וּבָרוּךְ שֵׁם כְּבוֹדוֹ לְעוֹלָם וְיִמָּלֵא כְבוֹדוֹ אֶת־כָּל־הָאָֽרֶץ אָמֵן וְאָמֵן:
 
 
-Blessed is Adonoy forever, Amein and Amein!⁴¹ Blessed is Adonoy from Zion, Who dwells in Jerusalem. Praise God.⁴² Blessed is Adonoy, God, God of Israel Who alone performs wonders.⁴³); also without the beneficiary’s awareness.—(*Vilna Gaon*) And blessed is the Name of His glory forever, and may His glory fill the whole earth. Amein and Amein!⁴⁴
+Blessed is Adonoy forever, Amein and Amein!⁴¹ Blessed is Adonoy from Zion, Who dwells in Jerusalem. Praise God.⁴² Blessed is Adonoy, God, God of Israel Who alone performs wonders.⁴³ And blessed is the Name of His glory forever, and may His glory fill the whole earth. Amein and Amein!⁴⁴
 
 footnotes:
 ⁴¹ Psalms 89:53. God is the eternal source of blessing. We merely declare His blessedness, we do not bless Him.
 ⁴² Psalms 135:21.
-⁴³ “Alone” means without intermediaries (Malbim
+⁴³ “Alone” means without intermediaries (Malbim); also without the beneficiary’s awareness.—(Vilna Gaon)
 ⁴⁴ Psalms 72:18-19. This verse will be fulfilled in Messianic times when all men will be invested with a true awareness of God’s majesty. The prophet (Isaiah 11:9) foretells, “For (then) the earth shall be filled with the knowledge of Adonoy as the waters cover the sea.”—Radak
 
 
@@ -2626,10 +2626,10 @@ footnotes:
 **וְכָרוֹת** עִמּוֹ הַבְּ֒רִית לָתֵת אֶת־אֶרֶץ הַכְּ֒נַֽעֲנִי הַחִתִּי הָֽאֱמֹרִי וְהַפְּ֒רִזִּי וְהַיְבוּסִי וְהַגִּרְגָּשִׁי לָתֵת לְזַרְעוֹ. וַתָּקֶם אֶת־דְּבָרֶיךָ כִּי צַדִּיק אָֽתָּה. וַתֵּרֶא אֶת־עֳנִי אֲבֹתֵינוּ בְּמִצְרָיִם וְאֶת־זַֽעֲקָתָם שָׁמַעְתָּ עַל־יַם־סֽוּף. וַתִּתֵּן אֹתֹת וּמֹֽפְ֒תִים בְּפַרְעֹה וּבְכָל־עֲבָדָיו וּבְכָל־עַם אַרְצוֹ כִּי יָדַעְתָּ כִּי הֵזִידוּ עֲלֵיהֶם. וַתַּֽעַשׂ־לְךָ שֵׁם כְּהַיּוֹם הַזֶּֽה. וְהַיָּם בָּקַעְתָּ לִפְנֵיהֶם וַיַּֽעַבְרוּ בְתוֹךְ־הַיָּם בַּיַּבָּשָׁה. וְֽאֶת־רֹדְ֒פֵיהֶם הִשְׁלַכְתָּ בִמְצוֹלֹת כְּמוֹ־אֶבֶן בְּמַיִם עַזִּֽים.
 
 
-and You made the covenant with him⁵⁴ indicate that a new paragraph begins here. But it is actually a continuation of the verse. to give the land of the Canaanites, the Hittites, the Amorites, the Perizites, the Jebusites, and the Girgashites, to give to his seed; and You kept Your word, for You are righteous. And You saw the affliction of our fathers in Egypt, and their cry You heard at the Sea of Reeds. And You imposed signs and wonders against Pharaoh and all his servants and all the people of his land, for You knew that they acted malevolently against them;⁵⁵ and (thus) You have made a name for Yourself, like this day.⁵⁶ And the sea, You split before them, and they went through the midst of the sea on the dry land; and their pursuers You hurled into the depths, like a stone into mighty waters.⁵⁷
+and You made the covenant with him⁵⁴ to give the land of the Canaanites, the Hittites, the Amorites, the Perizites, the Jebusites, and the Girgashites, to give to his seed; and You kept Your word, for You are righteous. And You saw the affliction of our fathers in Egypt, and their cry You heard at the Sea of Reeds. And You imposed signs and wonders against Pharaoh and all his servants and all the people of his land, for You knew that they acted malevolently against them;⁵⁵ and (thus) You have made a name for Yourself, like this day.⁵⁶ And the sea, You split before them, and they went through the midst of the sea on the dry land; and their pursuers You hurled into the depths, like a stone into mighty waters.⁵⁷
 
 footnotes:
-⁵⁴ In some congregations, וכרות is recited responsively on the day of a circumcision. Consequently, some siddurim
+⁵⁴ In some congregations, וכרות is recited responsively on the day of a circumcision. Consequently, some siddurim indicate that a new paragraph begins here. But it is actually a continuation of the verse.
 ⁵⁵ Them, i.e., the Jews in Egypt.
 ⁵⁶ The miracles and wonders of the Exodus have not and will not be forgotten. Each generation reaffirms its testimony to God’s might against the Egyptians and thus the event remains as vivid and real as though it occurred today.
 ⁵⁷ Nechemyah 9:6-11
@@ -2646,11 +2646,11 @@ footnotes:
 תקנו לומר וישע ה' ביום ההוא ושירת הים והוא זכר ליציאת מצרים. וכופלין פסוק ה' ימלוך לעולם ועד מפני שהוא סוף השירה (אבודרהם). כל האומר שירת הים בשמחה ובעצמו שיער כאלו הוא ניצול מהים ופרעה וחילו הם נטבעו ואמר שירה מכפרים לו עונותיו (צפורן שמיר)
 
 
-*In Temple times Shiras Hayam, the Song of the Sea, was sung by the Levites when the daily afternoon sacrifice was offered.¹ 31a, mentions that the Ode was sung at*Minchah*on Shabbos.* After the destruction, the Jews of the Holy Land continued the tradition, reciting the Shira at the end of the Pesukei Dezimrah.*The custom spread to Italy and from there to other Jewish communities. This daily recital is mentioned by Rav Saadya Gaon but not as an obligatory part of the service. Rambam calls it a “custom.”² 7:13.* Subsequently adopted by all communities, reciting the Shira became an integral part of our daily prayers. Some hold that the Shira should be chanted aloud while standing. It should be sung with joy as at the time of the Exodus. “Sheloh”*writes that reciting the Shira atones for sin, so that if one wishes to repent a serious sin, he should recite the Shira every day with great fervor. The*Zohar*says, “If one recites this song with elation and joy, he will be worthy to sing it in the next world. He will also be worthy to sing it when he greets the Messiah.”*
+*In Temple times Shiras Hayam, the Song of the Sea, was sung by the Levites when the daily afternoon sacrifice was offered.¹Minchah on Shabbos.* After the destruction, the Jews of the Holy Land continued the tradition, reciting the Shira at the end of the Pesukei Dezimrah.*The custom spread to Italy and from there to other Jewish communities. This daily recital is mentioned by Rav Saadya Gaon but not as an obligatory part of the service. Rambam calls it a “custom.”² Subsequently adopted by all communities, reciting the Shira became an integral part of our daily prayers. Some hold that the Shira should be chanted aloud while standing. It should be sung with joy as at the time of the Exodus.*“Sheloh”*writes that reciting the Shira atones for sin, so that if one wishes to repent a serious sin, he should recite the Shira every day with great fervor. The*Zohar*says, “If one recites this song with elation and joy, he will be worthy to sing it in the next world. He will also be worthy to sing it when he greets the Messiah.”*
 
 footnotes:
-¹ Maseches Rosh Hashanah
-² Hilchos Tefillah
+¹ Maseches Rosh Hashanah 31a, mentions that the Ode was sung at
+² Hilchos Tefillah 7:13.
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Az Yashir 2
@@ -2676,24 +2676,24 @@ footnotes:
 **אָז יָשִׁיר**־משֶׁה וּבְנֵי יִשְׂרָאֵל אֶת־הַשִּׁירָה הַזֹּאת לַיהוָֹה וַיֹּאמְרוּ לֵאמֹר אָשִֽׁירָה לַיהוָֹה כִּי־גָאֹה גָּאָה סוּס וְרֹכְ֒בוֹ רָמָה בַיָּם: עָזִּי וְזִמְרָת יָהּ וַיְהִי־לִי לִישׁוּעָה זֶה אֵלִי וְאַנְוֵֽהוּ אֱלֹהֵי אָבִי וַאֲרֹמְ֒מֶֽנְהוּ: יְהֹוָה אִישׁ מִלְחָמָה יְהֹוָה שְׁמוֹ: מַרְכְּבֹת פַּרְעֹה וְחֵילוֹ יָרָה בַיָּם וּמִבְחַר שָׁלִשָׁיו טֻבְּ֒עוּ בְיַם־סוּף: תְּהֹמֹת יְכַסְיֻֽמוּ יָרְ֒דוּ בִמְצוֹלֹת כְּמוֹ־אָֽבֶן: יְמִינְ֒ךָ יְהֹוָה נֶאְדָּרִי בַּכֹּֽחַ יְמִֽינְ֒ךָ יְהֹוָה תִּרְעַץ אוֹיֵב: וּבְרֹב גְּאוֹנְ֒ךָ תַּהֲרֹס קָמֶֽיךָ תְּשַׁלַּח חֲרֹנְ֒ךָ יֹֽאכְ֒לֵמוֹ כַּקַּשׁ: וּבְרֽוּחַ אַפֶּֽיךָ נֶֽעֶרְמוּ מַֽיִם נִצְּ֒בוּ כְמוֹ־נֵד נֹזְ֒לִים קָפְ֒אוּ תְהֹמֹת בְּלֶב־יָם: אָמַר אוֹיֵב אֶרְדֹּף אַשִּׂיג אֲחַלֵּק שָׁלָל תִּמְלָאֵֽמוֹ נַפְשִׁי אָרִיק חַרְבִּי תּוֹרִישֵֽׁמוֹ יָדִי: נָשַֽׁפְתָּ בְרוּחֲךָ כִּסָּֽמוֹ יָם צָלֲלוּ כַּעוֹפֶֽרֶת בְּמַֽיִם אַדִּירִים: מִי־כָמֹֽכָה בָּאֵלִם יְהֹוָה מִי כָּמֹֽכָה נֶאְדָּר בַּקֹּֽדֶשׁ נוֹרָא תְהִלֹּת עֹֽשֵׂה־פֶֽלֶא: נָטִֽיתָ יְמִינְ֒ךָ תִּבְלָעֵֽמוֹ אָֽרֶץ: נָחִֽיתָ בְחַסְדְּ֒ךָ עַם־זוּ גָּאָֽלְתָּ נֵהַֽלְתָּ בְעָזְּ֒ךָ אֶל־נְוֵה קָדְשֶֽׁךָ: שָֽׁמְ֒עוּ עַמִּים יִרְגָּזוּן חִיל אָחַז ישְׁ֒בֵי פְּלָֽשֶׁת: אָז נִבְהֲלוּ אַלּוּפֵי אֱדוֹם אֵילֵי מוֹאָב יֹֽאחֲזֵֽמוֹ רָֽעַד נָמֹֽגוּ כֹּל ישְׁ֒בֵי כְנָֽעַן: תִּפֹּל עֲלֵיהֶם אֵימָֽתָה וָפַֽחַד בִּגְדֹל זְרוֹעֲךָ יִדְּ֒מוּ כָּאָֽבֶן עַד־יַֽעֲבֹר עַמְּ֒ךָ יְהֹוָה עַד־יַֽעֲבֹר עַם־זוּ קָנִֽיתָ: תְּבִאֵֽמוֹ וְתִטָּעֵֽמוֹ בְּהַר נַחֲלָתְ֒ךָ מָכוֹן לְשִׁבְתְּ֒ךָ פָּעַֽלְתָּ יְהֹוָה מִקְּ֒דָשׁ אֲדֹנָי כּוֹנְ֒נוּ יָדֶֽיךָ: יְהֹוָה יִמְלֹךְ לְעֹלָם וָעֶד: יְהֹוָה יִמְלֹךְ לְעֹלָם וָעֶד: יְהֹוָה מַלְכוּתֵהּ קָאֵים לְעָלַם וּלְעָלְ֒מֵי עָלְ֒מַיָּא: כִּי בָא סוּס פַּרְעֹה בְּרִכְבּוֹ וּבְפָרָשָׁיו בַּיָּם וַיָּֽשֶׁב יְהֹוָה עֲלֵהֶם אֶת־מֵי הַיָּם וּבְנֵי יִשְׂרָאֵל הָלְ֒כוּ בַיַּבָּשָׁה בְּתוֹךְ הַיָּֽם: כִּי לַיהוָֹה הַמְּ֒לוּכָה וּמשֵׁל בַּגּוֹיִם: וְעָלוּ מוֹשִׁעִים בְּהַר צִיּוֹן לִשְׁפֹּט אֶת־הַר עֵשָׂו, וְהָיְ֒תָה לַיהוָֹה הַמְּ֒לוּכָה: וְהָיָה יְהֹוָה לְמֶֽלֶךְ עַל־כָּל הָאָֽרֶץ בַּיּוֹם הַהוּא יִהְיֶה יְהֹוָה אֶחָד וּשְׁמוֹ אֶחָד:
 
 
-Then Moses and the Children of Israel sang this song to Adonoy, and they said: I will sing to Adonoy for He is most high;⁵ the horse with its rider, He threw into the sea. The strength and retribution of God was the cause of my deliverance;⁶ this is my Almighty and I will glorify Him, God of my father and I will exalt Him. Adonoy is master of war Adonoy is His Name. Pharaoh’s chariots and army, He hurled into the sea; and his elite officers were drowned in the Sea of Reeds. The deep waters covered them; they descended into the depths like stone. Your right hand Adonoy is adorned with power, Your right hand Adonoy crushes the enemy. And in Your great majesty, You destroyed Your opponents; You sent forth Your fury, it consumed them like straw.⁷ send forth Your fury: it *will* consume them like straw.” According to the *Zohar,* it thus refers to the time of the Resurrection, when God will destroy all the wicked. And with the wind from Your nostrils the waters were heaped up, flowing water stood erect like a wall; the deep waters congealed in the heart of the sea.⁸ The enemy (Pharaoh) said: I will pursue [them], I will overtake [them], I will divide the spoils; I will satisfy myself; I will unsheathe my sword, my hand will destroy them. You blew with Your wind, the sea covered them; they sank like lead in the mighty waters.⁹ and others interpret the verse to read: “They, the mighty, sank like lead in the waters,” “mighty,” referring to the Egyptian officers rather than to the waters. Who is like You among the mighty, Adonoy! who is like You? [You are] adorned in holiness, awesome in praise, performing wonders.¹⁰ You stretched out Your right hand, the earth swallowed them. You led in Your kindliness, the people whom You redeemed; You guided them with Your might to Your holy dwelling place. The peoples heard and trembled, pangs of fear gripped the inhabitants of Philistia.¹¹ Then the chieftains of Edom panicked, the mighty men of Moab were seized with trembling, all the inhabitants of Canaan melted away.¹² Terror and dread fall upon them; at the greatness of Your arm they were still as stone; until Your people cross over, Adonoy, until [they] cross over,¹³ —the people You have acquired. You will bring them and plant them¹⁴ on the mountain of Your inheritance, the place for Your habitation which You, Adonoy, have made; the Sanctuary, my Master, [which] Your hands established.¹⁵.—*Rashi* Adonoy will reign forever and ever.¹⁶ But it is repeated in prayer to signify the end of the Ode, just as the last verse of Psalms 150 is repeated in the prayer whereas it is not repeated in the *Book of Psalms*.—*Avudraham* Adonoy will reign forever and ever. Adonoy! His sovereignty is established forever and to all eternity.¹⁷ When Pharaoh’s horses, with his chariots, and his horsemen, went into the sea, Adonoy turned back on them the waters of the sea; and the Children of Israel walked on dry land in the midst of the sea.¹⁸ For the kingship is Adonoy’s and He rules over nations.¹⁹ over nations.”*—Vilna Gaon* And deliverers will go up to Mount Zion to judge Mount Esau, and the kingdom will be Adonoy’s.²⁰ And Adonoy will be King over the whole earth; on that day Adonoy will be One and His Name One.²¹
+Then Moses and the Children of Israel sang this song to Adonoy, and they said: I will sing to Adonoy for He is most high;⁵ the horse with its rider, He threw into the sea. The strength and retribution of God was the cause of my deliverance;⁶ this is my Almighty and I will glorify Him, God of my father and I will exalt Him. Adonoy is master of war Adonoy is His Name. Pharaoh’s chariots and army, He hurled into the sea; and his elite officers were drowned in the Sea of Reeds. The deep waters covered them; they descended into the depths like stone. Your right hand Adonoy is adorned with power, Your right hand Adonoy crushes the enemy. And in Your great majesty, You destroyed Your opponents; You sent forth Your fury, it consumed them like straw.⁷ And with the wind from Your nostrils the waters were heaped up, flowing water stood erect like a wall; the deep waters congealed in the heart of the sea.⁸ The enemy (Pharaoh) said: I will pursue [them], I will overtake [them], I will divide the spoils; I will satisfy myself; I will unsheathe my sword, my hand will destroy them. You blew with Your wind, the sea covered them; they sank like lead in the mighty waters.⁹ Who is like You among the mighty, Adonoy! who is like You? [You are] adorned in holiness, awesome in praise, performing wonders.¹⁰ You stretched out Your right hand, the earth swallowed them. You led in Your kindliness, the people whom You redeemed; You guided them with Your might to Your holy dwelling place. The peoples heard and trembled, pangs of fear gripped the inhabitants of Philistia.¹¹ Then the chieftains of Edom panicked, the mighty men of Moab were seized with trembling, all the inhabitants of Canaan melted away.¹² Terror and dread fall upon them; at the greatness of Your arm they were still as stone; until Your people cross over, Adonoy, until [they] cross over,¹³ —the people You have acquired. You will bring them and plant them¹⁴ on the mountain of Your inheritance, the place for Your habitation which You, Adonoy, have made; the Sanctuary, my Master, [which] Your hands established.¹⁵ Adonoy will reign forever and ever.¹⁶ Adonoy will reign forever and ever. Adonoy! His sovereignty is established forever and to all eternity.¹⁷ When Pharaoh’s horses, with his chariots, and his horsemen, went into the sea, Adonoy turned back on them the waters of the sea; and the Children of Israel walked on dry land in the midst of the sea.¹⁸ For the kingship is Adonoy’s and He rules over nations.¹⁹ And deliverers will go up to Mount Zion to judge Mount Esau, and the kingdom will be Adonoy’s.²⁰ And Adonoy will be King over the whole earth; on that day Adonoy will be One and His Name One.²¹
 
 footnotes:
 ⁵ When people praise a mortal, they often declare undeserved praise. But God is so great that any praise we offer is insufficient.—Rashi
 ⁶ This translation follows Rashi’s commentary.
-⁷ This verse is also translated, “You will
+⁷ This verse is also translated, “You will send forth Your fury: it will consume them like straw.” According to the Zohar, it thus refers to the time of the Resurrection, when God will destroy all the wicked.
 ⁸ The water became hard as stone and the Egyptians were hurled against it with great force.—Rash i
-⁹ Seporno
+⁹ Seporno and others interpret the verse to read: “They, the mighty, sank like lead in the waters,” “mighty,” referring to the Egyptian officers rather than to the waters.
 ¹⁰ God is “awesome in praise” for we fear that all our praise will prove inadequate. In truth, it is impossible to praise God fully, and David therefore said (Psalms 65:2) “For You, silence is praise.”—Rashi
 ¹¹ The Philistines had killed the Ephraimites thirty years earlier when they left Egypt by force. The Philistines were thus gripped with terror when they heard that Israel had escaped from Egypt.—Rashi
 ¹² Nations on all sides panicked: The Philistines to the west, the Edomites to the south, the Moabites to the east and the Canaanites to the north. The Philistines feared revenge. The Edomites panicked because they feared that Israel would now seek revenge for what Esau (Edom) had done to Jacob. The Moabites, the descendants of Lot, feared they would be punished because of the dispute between Lot and Abraham (Genesis 13:7). Canaan “melted away” because they realized that Israel was destined to take their land, and their astrologers told them that there was no way out.—Rabbeinu Bachya
 ¹³ The two crossings are the respective crossings of the Arnon and the Jordan rivers before entering the Promised Land.—Onkelos
 ¹⁴ Moses here prophesied that he would not be entering the Promised Land, and he therefore prayed that God should bring the Jews into His inheritance.— Rashi
-¹⁵ God’s “habitat” on earth, the Holy Temple, is a parallel of the Holy Temple on high
-¹⁶ This verse is not repeated in Exodus.
+¹⁵ God’s “habitat” on earth, the Holy Temple, is a parallel of the Holy Temple on high.—Rashi
+¹⁶ This verse is not repeated in Exodus. But it is repeated in prayer to signify the end of the Ode, just as the last verse of Psalms 150 is repeated in the prayer whereas it is not repeated in the Book of Psalms.—Avudraham
 ¹⁷ This verse is a paraphrase of the previous verse as found in Targum Onkelos.
 ¹⁸ Exodus 14:30-15:19.
-¹⁹ Psalms 22:29. The word “king” signifies one whose leadership is accepted freely by all his subjects. Therefore, in reference to Israel who willingly accept the Kingship of God, it says, “For the kingship is Adonoy’s.” A “ruler,” however, is one who forcibly rules people, without their consent. Regarding the nations who do not willingly submit to Adonoy’s Kingship, the Psalmist says, “And He rules
+¹⁹ Psalms 22:29. The word “king” signifies one whose leadership is accepted freely by all his subjects. Therefore, in reference to Israel who willingly accept the Kingship of God, it says, “For the kingship is Adonoy’s.” A “ruler,” however, is one who forcibly rules people, without their consent. Regarding the nations who do not willingly submit to Adonoy’s Kingship, the Psalmist says, “And He rules over nations.”—Vilna Gaon
 ²⁰ Ovadyah 1:21.
 ²¹ Zecharyah 14:9. In the future, God will be recognized by all the nations of the world who will accept Him willingly as their King.
 
@@ -2765,10 +2765,10 @@ A Song of Ascents. Out of the depths I have called to You, Adonoy. My Master, he
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Pesukei Dezimra, Half Kaddish 3
@@ -2819,10 +2819,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -2948,12 +2948,12 @@ footnotes:
 **תִּתְבָּרַךְ צוּרֵֽנוּ** מַלְכֵּֽנוּ וְגוֹאֲלֵֽנוּ בּוֹרֵא קְדוֹשִׁים. יִשְׁתַּבַּח שִׁמְךָ לָעַד מַלְכֵּֽנוּ יוֹצֵר מְשָׁרְ֒תִים. וַאֲשֶׁר מְשָׁרְ֒תָיו כֻּלָּם עוֹמְ֒דִים בְּרוּם עוֹלָם וּמַשְׁמִיעִים בְּיִרְאָה יַֽחַד בְּקוֹל דִּבְרֵי אֱלֹהִים חַיִּים וּמֶֽלֶךְ עוֹלָם. כֻּלָּם אֲהוּבִים. כֻּלָּם בְּרוּרִים. כֻּלָּם גִּבּוֹרִים. וְכֻלָּם עוֹשִׂים בְּאֵימָה וּבְיִרְאָה רְצוֹן קוֹנָם. וְכֻלָּם פּוֹתְ֒חִים אֶת־פִּיהֶם בִּקְדֻשָּׁה וּבְטָהֳרָה. בְּשִׁירָה וּבְזִמְרָה. וּמְבָרְ֒כִים וּמְשַׁבְּ֒חִים וּמְפָאֲרִים וּמַעֲרִיצִים וּמַקְדִּישִׁים וּמַמְלִיכִים:
 
 
-Be blessed our Former,¹⁴ our Creator, He *is* our King, and He *will* be our Redeemer. our King, and our Redeemer—Creator of holy beings.¹⁵ Praised be Your Name forever, our King, Who forms ministering angels; and Whose ministering angels all stand at the height of the Universe, and proclaim with reverence, in unison aloud the words of the living God, King of the Universe. All of them are beloved,¹⁶—there is no envy, jealousy or rivalry among them. *Pure*—they have no selfish or ulterior motives; they serve God with all their being.—*Siddur HaGra* all of them are pure, all of them are mighty and all of them perform with awe and reverence the will of their Possessor. And they all open their mouths in holiness and purity, with song and music, and they bless, and praise, and glorify, and revere, and sanctify, and proclaim the sovereignty of—
+Be blessed our Former,¹⁴ our King, and our Redeemer—Creator of holy beings.¹⁵ Praised be Your Name forever, our King, Who forms ministering angels; and Whose ministering angels all stand at the height of the Universe, and proclaim with reverence, in unison aloud the words of the living God, King of the Universe. All of them are beloved,¹⁶ all of them are pure, all of them are mighty and all of them perform with awe and reverence the will of their Possessor. And they all open their mouths in holiness and purity, with song and music, and they bless, and praise, and glorify, and revere, and sanctify, and proclaim the sovereignty of—
 
 footnotes:
-¹⁴ Some render צורנו “our Rock.” The Gaon of Vilna, however, maintains that it refers to God as our Creator, thus describing Him in the tri-epochal aspect of His Unity: past, present, and future. He was
+¹⁴ Some render צורנו “our Rock.” The Gaon of Vilna, however, maintains that it refers to God as our Creator, thus describing Him in the tri-epochal aspect of His Unity: past, present, and future. He was our Creator, He is our King, and He will be our Redeemer.
 ¹⁵ These are the Jewish People, who are sanctified in body and soul. The word Creator implies a creation of real substance—the Jewish People rather than angels.—Vilna Gaon
-¹⁶ Beloved
+¹⁶ Beloved—there is no envy, jealousy or rivalry among them. Pure—they have no selfish or ulterior motives; they serve God with all their being.—Siddur HaGra
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Blessings of the Shema, First Blessing before Shema 4
@@ -2981,10 +2981,10 @@ footnotes:
 **קָדוֹשׁ קָדוֹשׁ, קָדוֹשׁ יְהֹוָה צְבָאוֹת. מְלֹא כָל־הָאָֽרֶץ כְּבוֹדוֹ:**
 
 
-Holy, holy, holy is Adonoy of Hosts, the fullness of all the earth is His glory.²¹ paraphrases this verse: “Holy [is God] in the highest heights of heaven, the abode of His Divine Presence; holy upon earth, the work of His almighty power; holy [is He] forever and for all eternity.” The Talmud, (*Masechcs Chulin* 91b) refers to this verse as the “Sanctification of the Angels.” According to *Avudraham* and *Ya’avetz;* this *Kedushah* has been inserted here to refute those who maintain that God relinquished His control over the heavenly bodies, and they are now able to function independently. We are therefore told that all the heavenly hosts proclaim God’s sanctification and dominion over all the universe.
+Holy, holy, holy is Adonoy of Hosts, the fullness of all the earth is His glory.²¹
 
 footnotes:
-²¹ Isaiah 6:3. Targum Yonoson
+²¹ Isaiah 6:3. Targum Yonoson paraphrases this verse: “Holy [is God] in the highest heights of heaven, the abode of His Divine Presence; holy upon earth, the work of His almighty power; holy [is He] forever and for all eternity.” The Talmud, (Masechcs Chulin 91b) refers to this verse as the “Sanctification of the Angels.” According to Avudraham and Ya’avetz; this Kedushah has been inserted here to refute those who maintain that God relinquished His control over the heavenly bodies, and they are now able to function independently. We are therefore told that all the heavenly hosts proclaim God’s sanctification and dominion over all the universe.
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Blessings of the Shema, First Blessing before Shema 6
@@ -2995,10 +2995,10 @@ footnotes:
 וְהָאוֹפַנִּים וְחַיּוֹת הַקֹּֽדֶשׁ בְּרַֽעַשׁ גָּדוֹל מִתְנַשְּׂ֒אִים לְעֻמַּת שְׂרָפִים לְעֻמָּתָם מְשַׁבְּ֒חִים וְאוֹמְ֒רִים:
 
 
-And the Ofanim²² and *Serafim* are various classes of Angels. *Ofanim* denotes animated wheels as conceived in association with the Heavenly throne. (*Avudraham*); *Chayos* are those angels who exist eternally (*Ya’avetz;* some angels exist only for short times for specific functions.) *Serafim* indicate “beings of fire.” and the holy Chayos, with a mighty sound rise toward the Serafim. Facing them, they offer praise and say,
+And the Ofanim²² and the holy Chayos, with a mighty sound rise toward the Serafim. Facing them, they offer praise and say,
 
 footnotes:
-²² Ofanim, Chayos haKodesh,
+²² Ofanim, Chayos haKodesh, and Serafim are various classes of Angels. Ofanim denotes animated wheels as conceived in association with the Heavenly throne. (Avudraham); Chayos are those angels who exist eternally (Ya’avetz; some angels exist only for short times for specific functions.) Serafim indicate “beings of fire.”
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Blessings of the Shema, First Blessing before Shema 7
@@ -3009,10 +3009,10 @@ footnotes:
 **בָּרוּךְ כְּבוֹד־יְהֹוָה מִמְּ֒קוֹמוֹ:**
 
 
-Blessed is the glory of Adonoy from His place.²³ God’s glory is a euphemism for God Himself. Thus the verse means, “Blessed is Adonoy from His place,” conveying this concept: God is more blessed (i.e., greater) than His place; He is not confined to any place. Another view set forth in the *Kuzari* is that “God’s glory” includes the angels. His throne, His chariot, the firmament, and the spheres. These are called God’s glory, similar to a king’s retinue, which is his royal splendor.
+Blessed is the glory of Adonoy from His place.²³
 
 footnotes:
-²³ Ezekiel 3:12. According to the Kuzari,
+²³ Ezekiel 3:12. According to the Kuzari, God’s glory is a euphemism for God Himself. Thus the verse means, “Blessed is Adonoy from His place,” conveying this concept: God is more blessed (i.e., greater) than His place; He is not confined to any place. Another view set forth in the Kuzari is that “God’s glory” includes the angels. His throne, His chariot, the firmament, and the spheres. These are called God’s glory, similar to a king’s retinue, which is his royal splendor.
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Blessings of the Shema, First Blessing before Shema 8
@@ -3023,11 +3023,11 @@ footnotes:
 **לְאֵל** בָּרוּךְ נְעִימוֹת יִתֵּֽנוּ. לְמֶֽלֶךְ אֵל חַי וְקַיָּם זְמִרוֹת יֹאמֵֽרוּ וְתִשְׁבָּחוֹת יַשְׁמִֽיעוּ. כִּי הוּא לְבַדּוֹ פּוֹעֵל גְּבוּרוֹת. עוֹשֶׂה חֲדָשׁוֹת. בַּֽעַל מִלְחָמוֹת. זוֹרֵֽעַ צְדָקוֹת. מַצְמִֽיחַ יְשׁוּעוֹת. בּוֹרֵא רְפוּאוֹת. נוֹרָא תְהִלּוֹת. אֲדוֹן הַנִּפְלָאוֹת: הַמְ֒חַדֵּשׁ בְּטוּבוֹ בְּכָל־יוֹם תָּמִיד מַעֲשֵׂה בְרֵאשִׁית: כָּאָמוּר לְעֹשֵׂה אוֹרִים גְּדֹלִים כִּי לְעוֹלָם חַסְדּֽוֹ: אוֹר חָדָשׁ עַל־צִיּוֹן תָּאִיר וְנִזְכֶּה כֻלָּֽנוּ מְהֵרָה לְאוֹרוֹ: בָּרוּךְ אַתָּה יְהֹוָה יוֹצֵר הַמְּ֒אוֹרוֹת:
 
 
-To the Blessed Almighty, they²⁴ offer pleasant melodies; to the King, the Almighty, [Who is] living and enduring, they utter hymns and make praises heard. For He alone is the Performer of mighty deeds, Maker of new things; Master of battles, Sower of acts of righteousness,²⁵Deuteronomy 3:6 Causer of deliverance to sprout forth; Creator of cures. Awesome in praise, Master of wonders, He renews in His goodness, each day, continuously,²⁶ the work of creation, as it is said: “[Give thanks to Him] Who makes the great luminaries,” for His kindness is everlasting.”²⁷ Shine a new light upon Zion,²⁸ and may we all soon be privileged to [enjoy] its brightness. Blessed are You, Adonoy, Former of the luminaries.²⁹
+To the Blessed Almighty, they²⁴ offer pleasant melodies; to the King, the Almighty, [Who is] living and enduring, they utter hymns and make praises heard. For He alone is the Performer of mighty deeds, Maker of new things; Master of battles, Sower of acts of righteousness,²⁵ Causer of deliverance to sprout forth; Creator of cures. Awesome in praise, Master of wonders, He renews in His goodness, each day, continuously,²⁶ the work of creation, as it is said: “[Give thanks to Him] Who makes the great luminaries,” for His kindness is everlasting.”²⁷ Shine a new light upon Zion,²⁸ and may we all soon be privileged to [enjoy] its brightness. Blessed are You, Adonoy, Former of the luminaries.²⁹
 
 footnotes:
 ²⁴ The angels.
-²⁵ Rabbi Pinchos ben Ya’ir was given two measures of barley for safekeeping. The owner forgot about it for a number of years. Rabbi Pinchos ben Ya’ir planted the barley seed, and each year replanted the previous year’s harvest until it grew to be a substantial crop. After seven years, the owner returned to claim his two measures of barley and Rabbi Pinchos told him, “Come I will show you the great fortune you have accumulated.” God does the same with the good and righteous deeds of man. He sows each righteous deed, and when the person is ready to receive his reward, God returns the original righteous investment plus all the accumulated dividends.—Midrash Rabba,
+²⁵ Rabbi Pinchos ben Ya’ir was given two measures of barley for safekeeping. The owner forgot about it for a number of years. Rabbi Pinchos ben Ya’ir planted the barley seed, and each year replanted the previous year’s harvest until it grew to be a substantial crop. After seven years, the owner returned to claim his two measures of barley and Rabbi Pinchos told him, “Come I will show you the great fortune you have accumulated.” God does the same with the good and righteous deeds of man. He sows each righteous deed, and when the person is ready to receive his reward, God returns the original righteous investment plus all the accumulated dividends.—Midrash Rabba, Deuteronomy 3:6
 ²⁶ Since the blessing began with the praise of God as the Former of light Who continually renews the creation, it concludes on the same note.
 ²⁷ Psalms 136:7.
 ²⁸ We pray that we will be worthy of enjoying the original light of creation, which God put aside for the righteous in the future world.—Ya’avetz
@@ -3093,10 +3093,9 @@ footnotes:
 
 
 **Hear, Israel: Adonoy is our God, Adonoy is One.**¹
-Customarily one closes his eyes when pronouncing this testimony in order to shut out all distractions, and to concentrate all of one’s thoughts on God’s oneness. The last word, אחד, “One,” is to be said with special emphasis, drawing it out for the length of time needed to reflect that God, the Giver and Sustainer of life Whose Providence guides the destinies of all men, is the unique God of Israel, that He is alone in His world, ruling all four corners of the universe.
 
 footnotes:
-¹ Deuteronomy 6:4. It is customary to recite this verse aloud, the ear hearing what the lips utter. This helps one concentrate on the meaning of this important declaration. Interestingly, the last letter of the first word שמע and last letter of אחד arc written larger than the others. These two letters form the word עד “witness”—i.e., every Jew by saying Shema testifies to God’s oneness.—Avudraham
+¹ Deuteronomy 6:4. It is customary to recite this verse aloud, the ear hearing what the lips utter. This helps one concentrate on the meaning of this important declaration. Interestingly, the last letter of the first word שמע and last letter of אחד arc written larger than the others. These two letters form the word עד “witness”—i.e., every Jew by saying Shema testifies to God’s oneness.—Avudraham Customarily one closes his eyes when pronouncing this testimony in order to shut out all distractions, and to concentrate all of one’s thoughts on God’s oneness. The last word, אחד, “One,” is to be said with special emphasis, drawing it out for the length of time needed to reflect that God, the Giver and Sustainer of life Whose Providence guides the destinies of all men, is the unique God of Israel, that He is alone in His world, ruling all four corners of the universe.
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Blessings of the Shema, Shema 4
@@ -3118,11 +3117,10 @@ footnotes:
 בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד:
 
 
-Blessed [is His] Name, Whose glorious kingdom is forever and ever.² 56a.
-When Moses went up to the heavens, he heard the angels praise God by saying, “Blessed [is His] Name, etc.” When he returned to earth, he taught it to the Jewish People. We say it in an undertone so as not to offend the angels. On Yom Kippur however, when we are considered like angels, we are permitted to say ברוך שם aloud.—*Midrash Rabba* to *Deuteronomy*
+Blessed [is His] Name, Whose glorious kingdom is forever and ever.²
 
 footnotes:
-² Jacob wished to reveal to his sons the ‘end of the days,׳ whereupon the Shechinah departed from him. Said he, “Perhaps, Heaven forbid! there is one unfit among my children.” His sons exclaimed to him, “Hear Israel” etc., just as there is only One in your heart so is there only One in our heart. Ben Lakish explained that Jacob said, “Blessed [is His] Name” in response to his sons’ exclamation. The Sages wondered, “Shall we recite it aloud when our teacher Moses did not say it? Shall we not say it at all, when Jacob ordained it?” Thus, the Rabbis enacted that it be said quietly.—Maseches Pesachim
+² Jacob wished to reveal to his sons the ‘end of the days,׳ whereupon the Shechinah departed from him. Said he, “Perhaps, Heaven forbid! there is one unfit among my children.” His sons exclaimed to him, “Hear Israel” etc., just as there is only One in your heart so is there only One in our heart. Ben Lakish explained that Jacob said, “Blessed [is His] Name” in response to his sons’ exclamation. The Sages wondered, “Shall we recite it aloud when our teacher Moses did not say it? Shall we not say it at all, when Jacob ordained it?” Thus, the Rabbis enacted that it be said quietly.—Maseches Pesachim 56a. When Moses went up to the heavens, he heard the angels praise God by saying, “Blessed [is His] Name, etc.” When he returned to earth, he taught it to the Jewish People. We say it in an undertone so as not to offend the angels. On Yom Kippur however, when we are considered like angels, we are permitted to say ברוך שם aloud.—Midrash Rabba to Deuteronomy
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Blessings of the Shema, Shema 6
@@ -3133,15 +3131,15 @@ footnotes:
 **וְאָהַבְתָּ** אֵת יְהֹוָה אֱלֹהֶֽיךָ בְּכָל֯־לְ֯בָבְ֒ךָ וּבְכָל־נַפְשְׁ֒ךָ וּבְכָל־מְאֹדֶֽךָ: וְהָיוּ הַדְּ֒בָרִים הָאֵֽלֶּה אֲשֶׁר֯ אָ֯נֹכִי מְצַוְּ֒ךָ הַיּוֹם עַל֯־לְ֯בָבֶֽךָ: וְשִׁנַּנְתָּם לְבָנֶֽיךָ וְדִבַּרְתָּ בָּם בְּשִׁבְתְּ֒ךָ בְּבֵיתֶֽךָ וּבְלֶכְתְּ֒ךָ בַדֶּֽרֶךְ וּבְשָׁכְבְּ֒ךָ וּבְקוּמֶֽךָ: וּקְשַׁרְתָּם לְאוֹת עַל֯־יָ֯דֶֽךָ וְהָיוּ לְטֹטָפֹת בֵּין עֵינֶֽיךָ: וּכְתַבְתָּם עַל־מְזֻזוֹת בֵּיתֶֽךָ וּבִשְׁעָרֶֽיךָ:
 
 
-And you shall love Adonoy your God with all your heart³ to Deuteronomy 31) explain “With all your heart” to mean “With all your desires—including the evil inclination,” i.e., subject your earthly passions and ambitions to God’s Law and make them instruments for His service. and with all your soul⁴ and with all your possessions.⁵ And these words which I command you today,⁶.—*Ibid.* shall be upon your heart. And you shall teach them sharply⁷ to your children. And you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise. And you shall bind them for a sign upon your hand, and they shall be for *totafos* between your eyes. And you shall write them upon the doorposts of your house and upon your gateways.⁸ of the hand and head; 10) putting up *mezuzos* on the door-posts.
+And you shall love Adonoy your God with all your heart³ and with all your soul⁴ and with all your possessions.⁵ And these words which I command you today,⁶ shall be upon your heart. And you shall teach them sharply⁷ to your children. And you shall discuss them when you sit in your house, and when you travel on the road, and when you lie down and when you rise. And you shall bind them for a sign upon your hand, and they shall be for *totafos* between your eyes. And you shall write them upon the doorposts of your house and upon your gateways.⁸
 
 footnotes:
-³ Our Sages (Sifrei
+³ Our Sages (Sifrei to Deuteronomy 31) explain “With all your heart” to mean “With all your desires—including the evil inclination,” i.e., subject your earthly passions and ambitions to God’s Law and make them instruments for His service.
 ⁴ The Sages (ibid.) take these words to mean “With your whole life—even to the last drop of blood.” It was such an understanding that led Rabbi Akiva to say, when the executioner was tearing his flesh with iron hooks, “All my life, I have longed for this moment. I have loved God with all my heart and with all my might; and now at last, I can love Him with my whole life.” It was this concept that gave Jewish martyrs the courage to lay down their lives for their faith.
 ⁵ The Sages (ibid.) explain, “With whatever lot Providence has assigned to you,” i.e., despite whatever material sacrifice your loyalty to God and to Torah might entail.
-⁶ The teachings of the Torah should be ever fresh in your minds, as though you received it today
+⁶ The teachings of the Torah should be ever fresh in your minds, as though you received it today.—Ibid.
 ⁷ See to it that your children have a clear, and not a confused, stammering knowledge of the Torah.—Ibid.
-⁸ Deuteronomy 6:5-9. This paragraph contains 10 commandments: 1) accepting the “yoke” of heaven; 2) proclaiming the Unity of God; 3) loving God; 4) studying Torah (and you shall speak of them); 5) teaching your children; 6-7) reciting Shema in the evening and in the morning; 8-9) putting on the tefillin
+⁸ Deuteronomy 6:5-9. This paragraph contains 10 commandments: 1) accepting the “yoke” of heaven; 2) proclaiming the Unity of God; 3) loving God; 4) studying Torah (and you shall speak of them); 5) teaching your children; 6-7) reciting Shema in the evening and in the morning; 8-9) putting on the tefillin of the hand and head; 10) putting up mezuzos on the door-posts.
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Blessings of the Shema, Shema 7
@@ -3152,16 +3150,16 @@ footnotes:
 **וְהָיָה** אִם־שָׁמֹֽעַ תִּשְׁמְ֒עוּ אֶל־מִצְוֹתַי אֲשֶׁר֯ אָ֯נֹכִי מְצַוֶּה אֶתְכֶם הַיּוֹם לְאַהֲבָה אֶת־יְהֹוָה אֱלֹהֵיכֶם וּלְעָבְדוֹ בְּכָל֯־לְ֯בַבְכֶם וּבְכָל־נַפְשְׁ֒כֶם: וְנָתַתִּי מְטַר֯־אַ֯רְצְ֒כֶם בְּעִתּוֹ֯ י֯וֹרֶה וּמַלְקוֹשׁ וְאָסַפְתָּ דְגָנֶֽךָ וְתִירשְׁ֒ךָ וְיִצְהָרֶֽךָ: וְנָתַתִּי עֵֽשֶׂב֯ בְּ֯שָׂדְ֒ךָ לִבְהֶמְתֶּֽךָ וְאָכַלְתָּ וְשָׂבָֽעְתָּ: הִשָּׁמְ֒רוּ לָכֶם פֶּן֯־יִ֯פְתֶּה לְבַבְכֶם וְסַרְתֶּם וַעֲבַדְתֶּם אֱלֹהִים֯ אֲ֯חֵרִים וְהִשְׁתַּחֲוִיתֶם לָהֶם: וְחָרָה אַף־יְהֹוָה בָּכֶם וְעָצַר֯ אֶ֯ת־הַשָּׁמַֽיִם וְלֹא֯־יִ֯הְיֶה מָטָר וְהָאֲדָמָה לֹא תִתֵּן אֶת֯־יְ֯בוּלָהּ וַאֲבַדְתֶּם֯ מְ֯הֵרָה מֵעַל הָאָֽרֶץ הַטֹּבָה אֲשֶׁר֯ יְ֯הֹוָה נֹתֵן לָכֶם: וְשַׂמְתֶּם֯ אֶ֯ת־דְּבָרַי֯ אֵֽ֯לֶּה עַל֯־לְ֯בַבְכֶם וְעַל־נַפְשְׁ֒כֶם וּקְשַׁרְתֶּם֯ אֹ֯תָם לְאוֹת עַל֯־יֶ֯דְכֶם וְהָיוּ לְטוֹטָפֹת בֵּין עֵינֵיכֶם: וְלִמַּדְתֶּם֯ אֹ֯תָם אֶת־בְּנֵיכֶם לְדַבֵּר בָּם בְּשִׁבְתְּ֒ךָ בְּבֵיתֶֽךָ וּבְלֶכְתְּ֒ךָ בַדֶּֽרֶךְ וּבְשָׁכְבְּ֒ךָ וּבְקוּמֶֽךָ: וּכְתַבְתָּם עַל־מְזוּזוֹת בֵּיתֶֽךָ וּבִשְׁעָרֶֽיךָ: לְמַֽעַן֯ יִ֯רְבּוּ יְמֵיכֶם וִימֵי בְנֵיכֶם עַל הָאֲדָמָה אֲשֶׁר נִשְׁבַּע יְהֹוָה לַאֲבֹתֵיכֶם לָתֵת לָהֶם כִּימֵי הַשָּׁמַֽיִם עַל־הָאָֽרֶץ:
 
 
-And it will be— if you vigilantly obey My commandments which I command you this day, to love Adonoy your God, and serve Him with your entire hearts⁹ and with your entire souls— that I will give rain for your land in its proper time,¹⁰ the early (autumn) rain and the late (spring) rain;¹¹ and you will harvest your grain and your wine and your oil. And I will put grass in your fields for your cattle, and you will eat and be satisfied. Beware lest your hearts be swayed¹² and you turn astray, and you worship alien gods and bow to them. And Adonoy’s fury will blaze among you, and He will close off the heavens and there will be no rain and the earth will not yield its produce; and you will perish swiftly¹³ cited by *Rashi* from the good land which Adonoy gives you. Place these words of Mine¹⁴ cited by *Rashi* upon your hearts and upon your souls,— and bind them for a sign upon your hands, and they shall be for *totafos* between your eyes.¹⁵) is at the edge of the hair line directly above the place which is between the eyes. And you shall teach them to your sons, to speak them¹⁶ when you sit in your house, and when you travel on the road, and when you lie down and when you rise. And you shall write them upon the doorposts of your house and upon your gateways. In order that your days be prolonged, and the days of your children, upon the land which Adonoy swore to your fathers to give them [for as long] as the heavens are above the earth.
+And it will be— if you vigilantly obey My commandments which I command you this day, to love Adonoy your God, and serve Him with your entire hearts⁹ and with your entire souls— that I will give rain for your land in its proper time,¹⁰ the early (autumn) rain and the late (spring) rain;¹¹ and you will harvest your grain and your wine and your oil. And I will put grass in your fields for your cattle, and you will eat and be satisfied. Beware lest your hearts be swayed¹² and you turn astray, and you worship alien gods and bow to them. And Adonoy’s fury will blaze among you, and He will close off the heavens and there will be no rain and the earth will not yield its produce; and you will perish swiftly¹³ from the good land which Adonoy gives you. Place these words of Mine¹⁴ upon your hearts and upon your souls,— and bind them for a sign upon your hands, and they shall be for *totafos* between your eyes.¹⁵ And you shall teach them to your sons, to speak them¹⁶ when you sit in your house, and when you travel on the road, and when you lie down and when you rise. And you shall write them upon the doorposts of your house and upon your gateways. In order that your days be prolonged, and the days of your children, upon the land which Adonoy swore to your fathers to give them [for as long] as the heavens are above the earth.
 
 footnotes:
 ⁹ The service of the heart is prayer, as David said (Psalms 141:2) “May my prayers be acceptable to You as an incense [service].”
 ¹⁰ God will make it rain at night so as not to cause you discomfort.—Rashi
 ¹¹ Reward and punishment are here connected with the rainfalls vital to the Land of Israel. The heavy rains which open the growing season in the fall and the showers which fall while the grain is ripening are of utmost importance.
 ¹² One who is satisfied can easily be induced to forget the Source of his fullness.—Rashi
-¹³ No extension will be given. The “generation of the flood” was granted a reprieve of 120 years (Genesis 6:3) because they did not have from whom to learn; but you do have from whom to learn.—Sifrei,
-¹⁴ Even in exile you must fulfill God’s commandments—Sifrei
-¹⁵ Between your eyes is not to be taken literally. The correct position of the phylactery of the head (shel rosh
+¹³ No extension will be given. The “generation of the flood” was granted a reprieve of 120 years (Genesis 6:3) because they did not have from whom to learn; but you do have from whom to learn.—Sifrei, cited by Rashi
+¹⁴ Even in exile you must fulfill God’s commandments—Sifrei cited by Rashi
+¹⁵ Between your eyes is not to be taken literally. The correct position of the phylactery of the head (shel rosh) is at the edge of the hair line directly above the place which is between the eyes.
 ¹⁶ From the moment your son knows how to talk, begin teaching him the Torah.—Rashi.
 
 
@@ -3173,12 +3171,12 @@ footnotes:
 **וַֽיֹּאמֶר֯** יְ֯הֹוָה֯ אֶ֯ל־משֶׁה לֵּאמֹר: דַּבֵּר֯ אֶ֯ל־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם וְעָשׂוּ לָהֶם צִיצִת עַל־כַּנְפֵי בִגְ֒דֵיהֶם לְדֹרֹתָם וְנָתְ֒נוּ עַל־צִיצִת הַכָּנָף֯ פְּ֯תִיל תְּכֵֽלֶת: וְהָיָה לָכֶם לְצִיצִת וּרְאִיתֶם֯ אֹ֯תוֹ וּזְכַרְתֶּם֯ אֶ֯ת־כָּל־מִצְוֹת֯ יְ֯הֹוָה וַעֲשִׂיתֶם֯ אֹ֯תָם וְלֹא תָתֽוּרוּ אַחֲרֵי לְבַבְכֶם וְאַחֲרֵי עֵינֵיכֶם אֲשֶׁר֯־אַ֯תֶּם זֹנִים֯ אַ֯חֲרֵיהֶם: לְמַֽעַן תִּזְכְּ֒רוּ וַעֲשִׂיתֶם֯ אֶ֯ת־כָּל־מִצְוֹתָי וִהְיִיתֶם קְדשִׁים לֵאלֹהֵיכֶם: אֲנִי יְהֹוָה אֱלֹהֵיכֶם֯ אֲ֯שֶׁר הוֹצֵֽאתִי אֶתְכֶם֯ מֵ֯אֶֽרֶץ מִצְרַֽיִם לִהְיוֹת לָכֶם לֵאלֹהִים֯ אֲ֯נִי יְהֹוָה אֱלֹהֵיכֶם֯:
 
 
-And Adonoy spoke to Moses saying: Speak to the children of Israel, and tell them¹⁷ because of six important things contained therein: 1. the commandment of fringes, 2. mention of the Exodus, 3. the call to assume the yoke of God׳s commandments, 4. the warning against heretical concepts, 5. the warning against straying after sinful desires, and 6. the warning against idolatrous worship.—*Maseches Berachos* 12b to make for themselves fringes on the corners of their garments throughout their generations; and they will place with the fringes of each corner a thread of blue. And it will be to you for fringes, and you will look upon it and you will remember all the commandments of Adonoy,¹⁸). The outward act of looking upon the *tzitzis* leads the Jew to inward spiritual conformity with the precepts of God. and you will perform them; and you will not turn aside after your hearts¹⁹ cited by *Rashi.* and after your eyes which cause you to go astray. In order that you will remember and perform all My commandments; and you will be holy unto your God. I am Adonoy, your God, Who brought you out of the land of Egypt to be your God: I am Adonoy, your God—²⁰
+And Adonoy spoke to Moses saying: Speak to the children of Israel, and tell them¹⁷ to make for themselves fringes on the corners of their garments throughout their generations; and they will place with the fringes of each corner a thread of blue. And it will be to you for fringes, and you will look upon it and you will remember all the commandments of Adonoy,¹⁸ and you will perform them; and you will not turn aside after your hearts¹⁹ and after your eyes which cause you to go astray. In order that you will remember and perform all My commandments; and you will be holy unto your God. I am Adonoy, your God, Who brought you out of the land of Egypt to be your God: I am Adonoy, your God—²⁰
 
 footnotes:
-¹⁷ Rabbi Yehuda bar Chaviva said that this third section was added to Shema
-¹⁸ Rabbi Meir says: “The blue thread of the fringes resembles the sea, the sea reflects the heavens, and heavens resemble the Throne of Glory” (Sifrei
-¹⁹ The heart and the eyes of a person are the agents of sin—the eye sees, the heart desires, and thus the person sins —Tanchuma
+¹⁷ Rabbi Yehuda bar Chaviva said that this third section was added to Shema because of six important things contained therein: 1. the commandment of fringes, 2. mention of the Exodus, 3. the call to assume the yoke of God׳s commandments, 4. the warning against heretical concepts, 5. the warning against straying after sinful desires, and 6. the warning against idolatrous worship.—Maseches Berachos 12b
+¹⁸ Rabbi Meir says: “The blue thread of the fringes resembles the sea, the sea reflects the heavens, and heavens resemble the Throne of Glory” (Sifrei). The outward act of looking upon the tzitzis leads the Jew to inward spiritual conformity with the precepts of God.
+¹⁹ The heart and the eyes of a person are the agents of sin—the eye sees, the heart desires, and thus the person sins —Tanchuma cited by Rashi.
 ²⁰ Numbers 15:37-41.
 
 
@@ -3248,14 +3246,14 @@ Adonoy, your God, is true.
 **וְיַצִּיב** וְנָכוֹן וְקַיָּם וְיָשָׁר וְנֶאֱמָן וְאָהוּב וְחָבִיב וְנֶחְמָד וְנָעִים וְנוֹרָא וְאַדִּיר וּמְתֻקָּן וּמְקֻבָּל וְטוֹב וְיָפֶה הַדָּבָר הַזֶּה עָלֵֽינוּ לְעוֹלָם וָעֶד: אֱמֶת אֱלֹהֵי עוֹלָם מַלְכֵּֽנוּ צוּר יַעֲקֹב מָגֵן יִשְׁעֵֽנוּ, לְדֹר וָדֹר הוּא קַיָּם וּשְׁמוֹ קַיָּם וְכִסְאוֹ נָכוֹן וּמַלְכוּתוֹ וֶאֱמוּנָתוֹ לָעַד קַיָּֽמֶת: וּדְבָרָיו חָיִים וְקַיָּמִים נֶאֱמָנִים וְנֶחֱמָדִים לָעַד וּלְעוֹלְ֒מֵי עוֹלָמִים, עַל אֲבוֹתֵֽינוּ וְעָלֵֽינוּ עַל בָּנֵֽינוּ וְעַל דּוֹרוֹתֵֽינוּ וְעַל כָּל דּוֹרוֹת זֶֽרַע יִשְׂרָאֵל עֲבָדֶֽיךָ:
 
 
-—and firm, certain and enduring, upright and faithful, beloved and cherished, desired and pleasant,²¹ awesome and mighty, correct²² and acceptable,²³ good and beautiful is this²⁴ [affirmation] to us for all eternity. It is true, that the God of the Universe, is our King, the Stronghold of Jacob is the Shield of our deliverance. Throughout the generations He endures and His Name endures, and His throne is confirmed; and His sovereignty and His faithfulness endure forever.²⁵ is true, firm, certain, enduring, etc., we take an oath and testify that we accept the “yoke of heaven” upon ourselves as did our fathers before us and as will our children after us, forever and ever. Thus we say in the following prayer: “For our fathers, for us, for our children and for our descendants—Your word is good and lasting—a Law that will never be abrogated.”—*Kuzari* His words are alive and enduring, faithful and desirable forever and to all eternity; for our fathers and for us, for our children and for our generations, and for all generations of the seed of Israel, Your servants.
+—and firm, certain and enduring, upright and faithful, beloved and cherished, desired and pleasant,²¹ awesome and mighty, correct²² and acceptable,²³ good and beautiful is this²⁴ [affirmation] to us for all eternity. It is true, that the God of the Universe, is our King, the Stronghold of Jacob is the Shield of our deliverance. Throughout the generations He endures and His Name endures, and His throne is confirmed; and His sovereignty and His faithfulness endure forever.²⁵ His words are alive and enduring, faithful and desirable forever and to all eternity; for our fathers and for us, for our children and for our generations, and for all generations of the seed of Israel, Your servants.
 
 footnotes:
 ²¹ The Jew declares his commitment to God, and states that His precepts are not forced upon him. On the contrary, they are beloved, cherished, delightful and pleasant to him.—Siach Yitzchok
 ²² The teachings of Torah are correct in their totality. They lack nothing and are eternally valid for all situations.—Siach Yitzchok
 ²³ Even those precepts that are not easily understood and appear to contradict human nature, are accepted by us.—Siach Yitzchok
 ²⁴ All that was affirmed above in Shema.
-²⁵ After having affirmed that all that was said in Shema
+²⁵ After having affirmed that all that was said in Shema is true, firm, certain, enduring, etc., we take an oath and testify that we accept the “yoke of heaven” upon ourselves as did our fathers before us and as will our children after us, forever and ever. Thus we say in the following prayer: “For our fathers, for us, for our children and for our descendants—Your word is good and lasting—a Law that will never be abrogated.”—Kuzari
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Blessings of the Shema, Blessing after Shema 3
@@ -3277,13 +3275,13 @@ Upon the first and upon the last, [generations] [it is] a matter that is good an
 **עֶזְרַת אֲבוֹתֵֽינוּ** אַתָּה הוּא מֵעוֹלָם מָגֵן וּמוֹשִֽׁיעַ לִבְנֵיהֶם אַחֲרֵיהֶם בְּכָל־דּוֹר וָדוֹר: בְּרוּם עוֹלָם מוֹשָׁבֶֽךָ וּמִשְׁפָּטֶֽיךָ וְצִדְקָתְ֒ךָ עַד־אַפְסֵי־אָֽרֶץ: אַשְׁרֵי אִישׁ שֶׁיִּשְׁמַע לְמִצְוֹתֶֽיךָ וְתוֹרָתְ֒ךָ וּדְבָרְ֒ךָ יָשִׂים עַל־לִבּוֹ: אֱמֶת אַתָּה הוּא אָדוֹן לְעַמֶּֽךָ וּמֶֽלֶךְ גִּבּוֹר לָרִיב רִיבָם: אֱמֶת אַתָּה הוּא רִאשׁוֹן וְאַתָּה הוּא אַחֲרוֹן וּמִבַּלְעָדֶֽיךָ אֵין לָֽנוּ מֶֽלֶךְ גּוֹאֵל וּמוֹשִֽׁיעַ: מִמִּצְרַֽיִם גְּאַלְתָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ וּמִבֵּית עֲבָדִים פְּדִיתָֽנוּ: כָּל־בְּכוֹרֵיהֶם הָרָֽגְתָּ וּבְכוֹרְ֒ךָ גָּאָֽלְתָּ וְיַם־סוּף בָּקַֽעְתָּ וְזֵדִים טִבַּֽעְתָּ וִידִידִים הֶעֱבַֽרְתָּ וַיְכַסּוּ־מַיִם צָרֵיהֶם אֶחָד מֵהֶם לֹא נוֹתָֽר: עַל־זֹאת שִׁבְּ֒חוּ אֲהוּבִים וְרוֹמְ֒מוּ אֵל וְנָתְ֒נוּ יְדִידִים זְמִירוֹת שִׁירוֹת וְתִשְׁבָּחוֹת בְּרָכוֹת וְהוֹדָאוֹת לְמֶֽלֶךְ אֵל חַי וְקַיָּם: רָם וְנִשָּׂא גָּדוֹל וְנוֹרָא מַשְׁפִּיל גֵּאִים וּמַגְבִּֽיהַּ שְׁפָלִים מוֹצִיא אֲסִירִים וּפוֹדֶה עֲנָוִים וְעוֹזֵר דַּלִּים וְעוֹנֶה לְעַמּוֹ בְּעֵת שַׁוְּ֒עָם אֵלָיו:
 
 
-You have always been the Help²⁶ indicates that the recipient also participated in his rescue, whereas the words *shield* and *deliverer* indicate that the rescue was made without any help from the rescued party. Our fathers who were righteous, participated in their rescue, and God “helped” them. Since we are not that righteous, God shields and delivers us even though we have no merit.—*Siach Yitzchok* of our fathers; a Shield and a Deliverer to their children after them in every generation. The heights of the universe is Your habitation, and Your judgments and Your righteousness [reach] to the ends of the earth.²⁷ Fortunate is man who heeds Your commandments; and takes Your Torah and Your word to his heart.²⁸ Truly, You are the Master of Your people and a mighty King to defend their cause. Truly, You are First and You are Last,²⁹ assert that He has a beginning or a fixed term.—*Kuzari* and we have no king, redeemer, or deliverer besides You. You redeemed us from Egypt. Adonoy, our God, You liberated us from the house of bondage. You slew all their firstborn and You redeemed Your firstborn,.³⁰ You split the Sea of Reeds, and You drowned the wicked. You caused the beloved ones to pass through, while the waters covered their enemies; not one of them remained. Because of this, the beloved ones praised and exalted the Almighty; and the beloved ones offered hymns, songs, and praises, blessings and thanksgiving to the King, the Almighty, [Who is] living and enduring. (He is) exalted and uplifted, great and awesome; He humbles the haughty and raises the lowly.³¹ He frees the captives and redeems the humble, helps the impoverished,³² and He answers His people when they cry out to Him.
+You have always been the Help²⁶ of our fathers; a Shield and a Deliverer to their children after them in every generation. The heights of the universe is Your habitation, and Your judgments and Your righteousness [reach] to the ends of the earth.²⁷ Fortunate is man who heeds Your commandments; and takes Your Torah and Your word to his heart.²⁸ Truly, You are the Master of Your people and a mighty King to defend their cause. Truly, You are First and You are Last,²⁹ and we have no king, redeemer, or deliverer besides You. You redeemed us from Egypt. Adonoy, our God, You liberated us from the house of bondage. You slew all their firstborn and You redeemed Your firstborn,.³⁰ You split the Sea of Reeds, and You drowned the wicked. You caused the beloved ones to pass through, while the waters covered their enemies; not one of them remained. Because of this, the beloved ones praised and exalted the Almighty; and the beloved ones offered hymns, songs, and praises, blessings and thanksgiving to the King, the Almighty, [Who is] living and enduring. (He is) exalted and uplifted, great and awesome; He humbles the haughty and raises the lowly.³¹ He frees the captives and redeems the humble, helps the impoverished,³² and He answers His people when they cry out to Him.
 
 footnotes:
-²⁶ The word help
+²⁶ The word help indicates that the recipient also participated in his rescue, whereas the words shield and deliverer indicate that the rescue was made without any help from the rescued party. Our fathers who were righteous, participated in their rescue, and God “helped” them. Since we are not that righteous, God shields and delivers us even though we have no merit.—Siach Yitzchok
 ²⁷ Alternatively: “Affect mankind to the end of earthly time.”—Avudraham
 ²⁸ Your Torah” means the basic concepts of the Torah itself, and “Your word” refers to ethical concepts, derived from events described in the Torah and by the Prophets.—Siach Yitzchok
-²⁹ We refer to God as First and Last only in order to preclude the notion that anything existed before Him, and to repudiate the idea that there is an end to His existence. We do not
+²⁹ We refer to God as First and Last only in order to preclude the notion that anything existed before Him, and to repudiate the idea that there is an end to His existence. We do not assert that He has a beginning or a fixed term.—Kuzari
 ³⁰ See Exodus 4:22.
 ³¹ God humbled the Egyptians who were haughty and raised high the Jews who had been lowly captives in Egypt.
 ³² God also helps those who are spiritually impoverished.—Rabbi Yehuda ben Yakar
@@ -3345,12 +3343,11 @@ Adonoy will reign forever and ever.
 **צוּר יִשְׂרָאֵל** קֽוּמָה בְּעֶזְרַת יִשְׂרָאֵל וּפְדֵה כִנְאֻמֶֽךָ יְהוּדָה וְיִשְׂרָאֵל, גֹּאֲלֵֽנוּ יְהֹוָה צְבָאוֹת שְׁמוֹ קְדוֹשׁ יִשְׂרָאֵל: בָּרוּךְ אַתָּה יְהֹוָה גָּאַל יִשְׂרָאֵל:
 
 
-Rock of Israel, arise to the aid of Israel, and liberate Judah and Israel as You promised.³⁵ Our Redeemer— ‘Adonoy of hosts’ is His Name, the Holy One of Israel Blessed are You, Adonoy, Who redeemed³⁶
-Our faith in the Redeemer of Israel, Who redeemed us from Egypt, and our hope that He will redeem us from exile, give us the spiritual energy and courage to stand before Him, to pray and beseech Him for our needs, as we proceed to the Amidah.—*Yesodos HaTefillah* Israel.
+Rock of Israel, arise to the aid of Israel, and liberate Judah and Israel as You promised.³⁵ Our Redeemer— ‘Adonoy of hosts’ is His Name, the Holy One of Israel Blessed are You, Adonoy, Who redeemed³⁶ Israel.
 
 footnotes:
 ³⁵ As it is said, “And a redeemer will come to Zion and to those of Jacob who repent of their transgression, said Adonoy” (Isaiah 59:20).
-³⁶ While God is always referred to as the Redeemer of Israel, this blessing utilizes the past tense, “Who redeemed Israel,” as it refers specifically to our redemption from Egypt.—Tzelosa d’Avrohom
+³⁶ While God is always referred to as the Redeemer of Israel, this blessing utilizes the past tense, “Who redeemed Israel,” as it refers specifically to our redemption from Egypt.—Tzelosa d’Avrohom Our faith in the Redeemer of Israel, Who redeemed us from Egypt, and our hope that He will redeem us from exile, give us the spiritual energy and courage to stand before Him, to pray and beseech Him for our needs, as we proceed to the Amidah.—Yesodos HaTefillah
 
 
 
@@ -3385,10 +3382,10 @@ When reciting*Shemoneh Esrei,*you must adhere to these rules:
 אֲדֹנָי שְׂפָתַי תִּפְתָּח וּפִי יַגִּיד תְּהִלָּתֶֽךָ:
 
 
-My Master,¹ it means “my Master”, i.e., it is a personal declaration of the person uttering it. When it is spelled *Yud-Hey-Vov-Hey,* it indicates God as the Creator of all.—*Avudraham* open my lips, and my mouth will declare Your praise.²
+My Master,¹ open my lips, and my mouth will declare Your praise.²
 
 footnotes:
-¹ When God’s name is spelled Alef-Daled-Nun-Yud
+¹ When God’s name is spelled Alef-Daled-Nun-Yud it means “my Master”, i.e., it is a personal declaration of the person uttering it. When it is spelled Yud-Hey-Vov-Hey, it indicates God as the Creator of all.—Avudraham
 ² Psalms 51:17.
 
 
@@ -3400,10 +3397,10 @@ footnotes:
 **בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
 
 
-Blessed³ contains *eighteen* expressions of praise which parallel the *Eighteen* Benedictions. are You, Adonoy, our God, and God of our fathers, God of Abraham, God of Isaac, and God of Jacob, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children’s children, for the sake of His Name, with love.
+Blessed³ are You, Adonoy, our God, and God of our fathers, God of Abraham, God of Isaac, and God of Jacob, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children’s children, for the sake of His Name, with love.
 
 footnotes:
-³ The first blessing of Shemoneh Esrei
+³ The first blessing of Shemoneh Esrei contains eighteen expressions of praise which parallel the Eighteen Benedictions.
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Patriarchs 4
@@ -3439,11 +3436,11 @@ footnotes:
 מֶֽלֶךְ עוֹזֵר וּמוֹשִֽׁיעַ וּמָגֵן: בָּרוּךְ אַתָּה יְהֹוָה מָגֵן אַבְרָהָם:
 
 
-King, Helper, and Deliverer and Shield.⁵ in all the fortunes of life by giving us the necessary energy and talents to succeed. He *delivers* us from both moral and physical suffering, and He *shields* us by keeping tragedy and evil influences from us. Blessed are You, Adonoy, Shield of Abraham.⁶ called “Avos” (Patriarchs). And here too we bend our knees and bow when saying, “Blessed are You.” The major theme of this section is to praise God as “the Great”, as manifested in the Divine protection and providence He gave to the Patriarchs, of whom Abraham was the first.—*Vilna Gaon*
+King, Helper, and Deliverer and Shield.⁵ Blessed are You, Adonoy, Shield of Abraham.⁶
 
 footnotes:
-⁵ God is a helper
-⁶ These words complete the first blessing of Shemoneh Esrei
+⁵ God is a helper in all the fortunes of life by giving us the necessary energy and talents to succeed. He delivers us from both moral and physical suffering, and He shields us by keeping tragedy and evil influences from us.
+⁶ These words complete the first blessing of Shemoneh Esrei called “Avos” (Patriarchs). And here too we bend our knees and bow when saying, “Blessed are You.” The major theme of this section is to praise God as “the Great”, as manifested in the Divine protection and providence He gave to the Patriarchs, of whom Abraham was the first.—Vilna Gaon
 
 
 
@@ -3457,12 +3454,12 @@ footnotes:
 **אַתָּה גִבּוֹר** לְעוֹלָם אֲדֹנָי מְחַיֵּה מֵתִים אַתָּה רַב לְהוֹשִֽׁיעַ:
 
 
-You are mighty forever,⁷ my Master; You are the Resurrector of the dead⁸ the Powerful One⁹ called “Gevuros” (Might) and its major theme is to praise God as “the Mighty One.” Who alone restores man to life, health, freedom, and well-being.—*Vilna Gaon* to deliver us.
+You are mighty forever,⁷ my Master; You are the Resurrector of the dead⁸ the Powerful One⁹ to deliver us.
 
 footnotes:
 ⁷ God’s rule of the world is permanent and perpetual.—Kuzari
 ⁸ This is the emphatic expression of our belief in the immortality of the soul.—Kuzari
-⁹ This passage begins the section of Shemoneh Esrei
+⁹ This passage begins the section of Shemoneh Esrei called “Gevuros” (Might) and its major theme is to praise God as “the Mighty One.” Who alone restores man to life, health, freedom, and well-being.—Vilna Gaon
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Divine Might 2
@@ -3506,10 +3503,10 @@ He causes the dew to descend.
 מַשִּׁיב הָרֽוּחַ וּמוֹרִיד הַגֶּֽשֶׁם:
 
 
-Causer of the wind to blow and of the rain to fall.¹⁰ 2a): “There are three 'keys' which God retains in His own hands and does not entrust to any emissary: the key to rain, the key to childbirth, and the key to the resurrection of the dead.”
+Causer of the wind to blow and of the rain to fall.¹⁰
 
 footnotes:
-¹⁰ God’s might is as much manifested in causing the rain as it is in reviving the dead. In fact the Talmud (Maseches Taanis 7a) declares in the name of Rabbi Avohu: “The day when rain falls is greater than the day of the resurrection of the dead.” Rabbi Yochanan said, (Ibid,
+¹⁰ God’s might is as much manifested in causing the rain as it is in reviving the dead. In fact the Talmud (Maseches Taanis 7a) declares in the name of Rabbi Avohu: “The day when rain falls is greater than the day of the resurrection of the dead.” Rabbi Yochanan said, (Ibid, 2a): “There are three 'keys' which God retains in His own hands and does not entrust to any emissary: the key to rain, the key to childbirth, and the key to the resurrection of the dead.”
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Divine Might 6
@@ -3531,10 +3528,10 @@ footnotes:
 מְכַלְכֵּל חַיִּים בְּחֶֽסֶד מְחַיֵּה מֵתִים בְּרַחֲמִים רַבִּים סוֹמֵךְ נוֹפְ֒לִים וְרוֹפֵא חוֹלִים וּמַתִּיר אֲסוּרִים וּמְקַיֵּם אֱמוּנָתוֹ לִישֵׁנֵי עָפָר, מִי כָמֽוֹךָ בַּֽעַל גְּבוּרוֹת וּמִי דּֽוֹמֶה לָּךְ מֶֽלֶךְ מֵמִית וּמְחַיֵּה וּמַצְמִֽיחַ יְשׁוּעָה:
 
 
-Sustainer of the living with kindliness, Resurrector of the dead¹¹ writes that the three following praises represent various examples of how God restores life to those who arc near death. When a person falls (either physically or morally) he is often near death; thus, when God supports the fallen he restores their lives. When a person is sick, he often faces death, so when God heals the sick He restores their lives. A person who is imprisoned—i.e., confined—is like dead; thus when God releases the imprisoned He restores their lives. with great mercy, Supporter of the fallen, and Healer of the sick, and Releaser of the imprisoned, and Fulfiller of His faithfulness to those who sleep in the dust.¹² Who is like You, Master of mighty deeds, and who can be compared to You? King Who causes death and restores life, and causes deliverance to sprout forth.¹³
+Sustainer of the living with kindliness, Resurrector of the dead¹¹ with great mercy, Supporter of the fallen, and Healer of the sick, and Releaser of the imprisoned, and Fulfiller of His faithfulness to those who sleep in the dust.¹² Who is like You, Master of mighty deeds, and who can be compared to You? King Who causes death and restores life, and causes deliverance to sprout forth.¹³
 
 footnotes:
-¹¹ The most extraordinary manifestation of God’s might—to our perception—is when He restores the dead to life. Avudraham
+¹¹ The most extraordinary manifestation of God’s might—to our perception—is when He restores the dead to life. Avudraham writes that the three following praises represent various examples of how God restores life to those who arc near death. When a person falls (either physically or morally) he is often near death; thus, when God supports the fallen he restores their lives. When a person is sick, he often faces death, so when God heals the sick He restores their lives. A person who is imprisoned—i.e., confined—is like dead; thus when God releases the imprisoned He restores their lives.
 ¹² Just as God shows His faithfulness to the living, so too will He keep faith with the dead who lie in the dust. Others say that “Those who sleep in the dust” refers to the Patriarchs; God will remember the oath He made to them and keep His promises to them.—Avudraham
 ¹³ Deliverance will “grow” in stages rather than all at once.
 
@@ -3569,10 +3566,10 @@ footnotes:
 וְנֶאֱמָן אַתָּה לְהַחֲיוֹת מֵתִים: בָּרוּךְ אַתָּה יְהֹוָה מְחַיֵּה הַמֵּתִים:
 
 
-And You are faithful¹⁴ says the blessing of “Resurrector of the dead,” the Jew responds, “Amein” even though he has not seen God restore the dead to life; when the *Chazzan* says the blessing “Redeemer of Israel,” he responds “Amein”, even though he has not yet been delivered; and when the *Chazzan* says the blessing “Builder of Jerusalem,” he responds “Amein” even though Jerusalem has not yet been rebuilt.—*Midrash Tanchuma* to restore the dead to life. Blessed are You, Adonoy, Resurrector of the dead.
+And You are faithful¹⁴ to restore the dead to life. Blessed are You, Adonoy, Resurrector of the dead.
 
 footnotes:
-¹⁴ How remarkable is the Jew’s conviction of God’s faithfulness. When the Chazzan
+¹⁴ How remarkable is the Jew’s conviction of God’s faithfulness. When the Chazzan says the blessing of “Resurrector of the dead,” the Jew responds, “Amein” even though he has not seen God restore the dead to life; when the Chazzan says the blessing “Redeemer of Israel,” he responds “Amein”, even though he has not yet been delivered; and when the Chazzan says the blessing “Builder of Jerusalem,” he responds “Amein” even though Jerusalem has not yet been rebuilt.—Midrash Tanchuma
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Divine Might 11
@@ -3608,10 +3605,10 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 בָּרוּךְ אַתָּה יְהֹוָה הָאֵל הַקָּדוֹשׁ:
 
 
-Blessed are You, Adonoy, the Almighty, the Holy One.¹⁹ called *Kedushah* (Holiness) which emphasizes that God is indeed awesome.
+Blessed are You, Adonoy, the Almighty, the Holy One.¹⁹
 
 footnotes:
-¹⁹ This blessing completes the section of Shemoneh Esrei
+¹⁹ This blessing completes the section of Shemoneh Esrei called Kedushah (Holiness) which emphasizes that God is indeed awesome.
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Holiness of God 3
@@ -3799,10 +3796,10 @@ footnotes:
 **לְדוֹר** וָדוֹר נַגִּיד גָּדְלֶֽךָ וּלְנֵֽצַח נְצָחִים קְדֻשָּׁתְךָ נַקְדִּישׁ וְשִׁבְחֲךָ אֱלֹהֵֽינוּ מִפִּֽינוּ לֹא יָמוּשׁ לְעוֹלָם וָעֶד כִּי אֵל מֶֽלֶךְ גָּדוֹל וְקָדוֹשׁ אָֽתָּה: בָּרוּךְ אַתָּה יְהֹוָה הָאֵל הַקָּדוֹשׁ: בעשי"ת מסיים: בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
 
 
-From generation to generation we will declare Your greatness, and to all eternity, we will sanctify Your holiness, and Your praise, our God, will not depart from our mouth forever and ever; because You are the Almighty Who is King; Great, and Holy. Blessed are You, Adonoy, the Almighty, the Holy One.¹⁹ called *Kedushah* (Holiness) which emphasizes that God is indeed awesome.
+From generation to generation we will declare Your greatness, and to all eternity, we will sanctify Your holiness, and Your praise, our God, will not depart from our mouth forever and ever; because You are the Almighty Who is King; Great, and Holy. Blessed are You, Adonoy, the Almighty, the Holy One.¹⁹
 
 footnotes:
-¹⁹ This blessing completes the section of Shemoneh Esrei
+¹⁹ This blessing completes the section of Shemoneh Esrei called Kedushah (Holiness) which emphasizes that God is indeed awesome.
 
 
 
@@ -3816,10 +3813,10 @@ footnotes:
 **אַתָּה חוֹנֵן** לְאָדָם דַּֽעַת וּמְלַמֵּד לֶאֱנוֹשׁ בִּינָה: חָנֵּֽנוּ מֵאִתְּ֒ךָ דֵּעָה בִּינָה וְהַשְׂכֵּל: בָּרוּךְ אַתָּה יְהֹוָה חוֹנֵן הַדָּֽעַת:
 
 
-You favor man with perception²⁰ The first six petitions (blessings 4-9) are for our individual needs and well-being: understanding, repentance, forgiveness of sins, deliverance from trouble, from illness, and from want. Though these six petitions are of a personal nature, they voice the needs of all mankind. Note that the worshipper prays for his spiritual needs—knowledge, repentance, and forgiveness before he prays for his physical wants. and teach mankind understanding. Grant us knowledge, understanding and intellect from You. Blessed are You, Adonoy, Grantor of perception.
+You favor man with perception²⁰ and teach mankind understanding. Grant us knowledge, understanding and intellect from You. Blessed are You, Adonoy, Grantor of perception.
 
 footnotes:
-²⁰ The blessing “You favor man with perception” begins the group of thirteen petitions which make up the “intermediate” section of Shemoneh Esrei.
+²⁰ The blessing “You favor man with perception” begins the group of thirteen petitions which make up the “intermediate” section of Shemoneh Esrei. The first six petitions (blessings 4-9) are for our individual needs and well-being: understanding, repentance, forgiveness of sins, deliverance from trouble, from illness, and from want. Though these six petitions are of a personal nature, they voice the needs of all mankind. Note that the worshipper prays for his spiritual needs—knowledge, repentance, and forgiveness before he prays for his physical wants.
 
 
 
@@ -4004,10 +4001,10 @@ dew and rain for a blessing*
 עַל פְּנֵי הָאֲדָמָה וְשַׂבְּ֒עֵֽנוּ מִטּוּבֶֽךָ וּבָרֵךְ שְׁנָתֵֽנוּ כַּשָּׁנִים הַטּוֹבוֹת: בָּרוּךְ אַתָּה יְהֹוָה מְבָרֵךְ הַשָּׁנִים:
 
 
-upon the face of the earth; satisfy us from Your bounty³⁰ bounty”, referring to the bounty of Eretz Yisroel. and bless our year, like the good years. Blessed are You, Adonoy, Blesser of the years.
+upon the face of the earth; satisfy us from Your bounty³⁰ and bless our year, like the good years. Blessed are You, Adonoy, Blesser of the years.
 
 footnotes:
-³⁰ According to the Gaon of Vilna, the petition here reads מטובה, “Satisfy us from its
+³⁰ According to the Gaon of Vilna, the petition here reads מטובה, “Satisfy us from its bounty”, referring to the bounty of Eretz Yisroel.
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Prosperity 7
@@ -4100,11 +4097,11 @@ Blessed are You, Adonoy, King, Lover of righteousness and justice.
 **וְלַמַּלְשִׁינִים** אַל תְּהִי תִקְוָה וְכָל הָרִשְׁעָה כְּרֶֽגַע תֹּאבֵד וְכָל אֹיְבֶֽיךָ מְהֵרָה יִכָּרֵֽתוּ וְהַזֵּדִים מְהֵרָה תְעַקֵּר וּתְשַׁבֵּר וּתְמַגֵּר וְתַכְנִֽיעַ בִּמְהֵרָה בְיָמֵֽינוּ: בָּרוּךְ אַתָּה יְהֹוָה שׁוֹבֵר אֹיְ֒בִים וּמַכְנִֽיעַ זֵדִים:
 
 
-Let there be no hope for informers ³⁴ in Yavneh, according to the text of Shmuel HaKattan, its author (Maseches Berachos 28:b). It is directed against the early Christians who informed against Jews to the Roman authorities after the destruction of the Second Temple, causing them to be put to an excruciatingly painful death. and may all wickedness³⁵,” but “*wickedness*.” This particular prayer is based on the Talmudic interpretation of the verse, “Let sins be terminated on earth and the wicked will be no more” (Psalms 104:36). instantly perish; may all the enemies of Your people³⁶ be swiftly cut off, and may You quickly uproot, crush, rout and subdue the insolent, speedily in our days. Blessed are You, Adonoy, Crusher of enemies. and Subduer of the insolent.
+Let there be no hope for informers ³⁴ and may all wickedness³⁵ instantly perish; may all the enemies of Your people³⁶ be swiftly cut off, and may You quickly uproot, crush, rout and subdue the insolent, speedily in our days. Blessed are You, Adonoy, Crusher of enemies. and Subduer of the insolent.
 
 footnotes:
-³⁴ This petition was added to the original Eighteen Benedictions. It was ordained by Rabban Gamliel and his Bais Din
-³⁵ Not the “wicked
+³⁴ This petition was added to the original Eighteen Benedictions. It was ordained by Rabban Gamliel and his Bais Din in Yavneh, according to the text of Shmuel HaKattan, its author (Maseches Berachos 28:b). It is directed against the early Christians who informed against Jews to the Roman authorities after the destruction of the Second Temple, causing them to be put to an excruciatingly painful death.
+³⁵ Not the “wicked,” but “wickedness.” This particular prayer is based on the Talmudic interpretation of the verse, “Let sins be terminated on earth and the wicked will be no more” (Psalms 104:36).
 ³⁶ The internal enemies of the Jews, against whom this prayer was originally directed, disappeared within a short time.
 
 
@@ -4119,11 +4116,11 @@ footnotes:
 **עַל־הַצַּדִּיקִים** וְעַל־הַחֲסִידִים וְעַל־זִקְנֵי עַמְּ֒ךָ בֵּית יִשְׂרָאֵל וְעַל פְּלֵיטַת סוֹפְ֒רֵיהֶם וְעַל גֵּרֵי הַצֶּֽדֶק וְעָלֵֽינוּ יֶהֱמוּ רַחֲמֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וְתֵן שָׂכָר טוֹב לְכָל הַבּוֹטְ֒חִים בְּשִׁמְךָ בֶּאֱמֶת וְשִׂים חֶלְקֵֽנוּ עִמָּהֶם לְעוֹלָם וְלֹא נֵבוֹשׁ כִּי בְךָ בָּטָֽחְנוּ: בָּרוּךְ אַתָּה יְהֹוָה מִשְׁעָן וּמִבְטָח לַצַּדִּיקִים:
 
 
-May Your mercy be aroused, Adonoy our God, upon the righteous,³⁷ 17b upon the pious, upon the elders of Your people, Israel, upon the remnant of their scholars, upon the true proselytes and upon us. Grant bountiful reward to all who trust in Your Name in truth;³⁸Your Name will *trust* in You” (Psalms 9:11). These men who perceive God’s ways with undistorted clarity are of the highest caliber. They see God’s hand guiding the world and they know with certainty that He directs all.—*Avudraham, Malbim* and place our lot among them, and may we never be put to shame,³⁹ for we have put our trust in You. Blessed are You, Adonoy, Support and Trust of the righteous.
+May Your mercy be aroused, Adonoy our God, upon the righteous,³⁷ upon the pious, upon the elders of Your people, Israel, upon the remnant of their scholars, upon the true proselytes and upon us. Grant bountiful reward to all who trust in Your Name in truth;³⁸ and place our lot among them, and may we never be put to shame,³⁹ for we have put our trust in You. Blessed are You, Adonoy, Support and Trust of the righteous.
 
 footnotes:
-³⁷ The prayer for the righteous follows the prayer against the wicked, following the same sequence of the Psalmist’s verse, “And all the pride of the wicked, I shall cut down; exalted will be the pride of the righteous” (75:11).—Talmud, Maseches Megillah
-³⁸ As King David said, “Those knowing
+³⁷ The prayer for the righteous follows the prayer against the wicked, following the same sequence of the Psalmist’s verse, “And all the pride of the wicked, I shall cut down; exalted will be the pride of the righteous” (75:11).—Talmud, Maseches Megillah 17b
+³⁸ As King David said, “Those knowing Your Name will trust in You” (Psalms 9:11). These men who perceive God’s ways with undistorted clarity are of the highest caliber. They see God’s hand guiding the world and they know with certainty that He directs all.—Avudraham, Malbim
 ³⁹ The worshiper begs to be saved from the inner catastrophe of feeling that his trust in God has been in vain.—Pesher Dovor
 
 
@@ -4138,10 +4135,10 @@ footnotes:
 **וְלִירוּשָׁלַֽיִם** עִירְ֒ךָ בְּרַחֲמִים תָּשׁוּב וְתִשְׁכּוֹן בְּתוֹכָהּ כַּאֲשֶׁר דִּבַּֽרְתָּ וּבְנֵה אוֹתָהּ בְּקָרוֹב בְּיָמֵֽינוּ בִּנְיַן עוֹלָם וְכִסֵּא דָוִד מְהֵרָה לְתוֹכָהּ תָּכִין: בָּרוּךְ אַתָּה יְהֹוָה בּוֹנֵה יְרוּשָׁלָֽיִם:
 
 
-And return in mercy to Jerusalem,⁴⁰ 17b Your city, and dwell therein as You have spoken; and rebuild it soon, in our days, as an everlasting structure, and may You speedily establish the throne of David therein. Blessed are You, Adonoy, Builder of Jerusalem.
+And return in mercy to Jerusalem,⁴⁰ Your city, and dwell therein as You have spoken; and rebuild it soon, in our days, as an everlasting structure, and may You speedily establish the throne of David therein. Blessed are You, Adonoy, Builder of Jerusalem.
 
 footnotes:
-⁴⁰ The “pride of the righteous will be exalted” in the restored city of Jerusalem. Hence in this blessing we plead for the reconstruction of Jerusalem, as it is stated, “Pray for the peace of Jerusalem; may they who love You have peace” (Psalms 122:6)—Maseches Megillah
+⁴⁰ The “pride of the righteous will be exalted” in the restored city of Jerusalem. Hence in this blessing we plead for the reconstruction of Jerusalem, as it is stated, “Pray for the peace of Jerusalem; may they who love You have peace” (Psalms 122:6)—Maseches Megillah 17b
 
 
 
@@ -4155,10 +4152,10 @@ footnotes:
 **אֶת־צֶֽמַח** דָּוִד עַבְדְּ֒ךָ מְהֵרָה תַצְמִֽיחַ וְקַרְנוֹ תָּרוּם בִּישׁוּעָתֶֽךָ כִּי לִישׁוּעָתְ֒ךָ קִוִּֽינוּ כָּל הַיּוֹם: בָּרוּךְ אַתָּה יְהֹוָה מַצְמִֽיחַ קֶֽרֶן יְשׁוּעָה:
 
 
-Speedily cause the sprout of David,⁴¹ 18a Your servant, to flourish and exalt his power with Your deliverance. We hope all day for Your deliverance. Blessed are You, Adonoy, Who causes the power of salvation to sprout.
+Speedily cause the sprout of David,⁴¹ Your servant, to flourish and exalt his power with Your deliverance. We hope all day for Your deliverance. Blessed are You, Adonoy, Who causes the power of salvation to sprout.
 
 footnotes:
-⁴¹ The prayer for the Messiah, descendant of David, follows the prayer for Jerusalem, following the sequence of Hosea’s prophecy (3:5), “Afterward, the Children of Israel will return to Jerusalem and seek Adonoy their God, and David their King “—Masechcas Megillah
+⁴¹ The prayer for the Messiah, descendant of David, follows the prayer for Jerusalem, following the sequence of Hosea’s prophecy (3:5), “Afterward, the Children of Israel will return to Jerusalem and seek Adonoy their God, and David their King “—Masechcas Megillah 18a
 
 
 
@@ -4190,12 +4187,12 @@ footnotes:
 **רְצֵה** יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּ֒ךָ יִשְׂרָאֵל וּבִתְפִלָּתָם וְהָשֵׁב אֶת הָעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ וְאִשֵּׁי יִשְׂרָאֵל וּתְפִלָּתָם בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ:
 
 
-Be pleased,⁴⁴ Adonoy, our God, with Your people, Israel, and their prayer;⁴⁵ and restore the service to the Holy of Holies in Your abode, and the fire-offerings⁴⁶ (priests) every day following the morning fire-offering.—*Maseches Berachos* 11b of Israel; and accept their prayer, lovingly and willingly. And may You always find pleasure with the service of Your people, Israel.
+Be pleased,⁴⁴ Adonoy, our God, with Your people, Israel, and their prayer;⁴⁵ and restore the service to the Holy of Holies in Your abode, and the fire-offerings⁴⁶ of Israel; and accept their prayer, lovingly and willingly. And may You always find pleasure with the service of Your people, Israel.
 
 footnotes:
 ⁴⁴ The three concluding benedictions are known as the benedictions of thanksgiving. They consist of prayers for the re-establishment of God’s service at Jerusalem; thanksgiving for God’s daily wonders in our behalf; and a prayer for peace and prosperity.
 ⁴⁵ In the previous blessings the first person was used: “Heal us,” “Have mercy on us,” whereas here the third person is used: “Their prayer,” “Accept their prayer.” In order to achieve a level in which we will be a source of pleasure to God, we must possess greater merit than what we as individuals can claim. We therefore ask God to take pleasure in the entire people of Israel among whom there are pious and righteous individuals who possess great merit, and we ask Him to accept “their prayer” with love and satisfaction.—Siach Yitzchok
-⁴⁶ The prayer “Be pleased” in a different form was recited by the Kohanim
+⁴⁶ The prayer “Be pleased” in a different form was recited by the Kohanim (priests) every day following the morning fire-offering.—Maseches Berachos 11b
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Temple Service 2
@@ -4283,10 +4280,10 @@ footnotes:
 כשיגיע שליח צבור למודים וכורע כל העם שוחין ואומרין הודאה קטנה המתחלת כמו כן במודים. שאין דרך העבד להודות לרבו ולומר לו אדוני אתה על ידי שליח אלא כל אדם צריך לקבל בפיו עול מלכות שמים ואם יקבל על ידי שליח אינה קבלה גמורה שיוכל להכחיש ולומר לא שלחתיו. (אבודרהם)
 
 
-*(When the Chazzan repeats the*Shemoneh Esrei*and says, “Who returns His Divine Presence to Zion”, the congregation responds by saying “Amein” and then the following prayer.⁵¹], and for this reason it is called*Modim D’Rabanan.**)
+*(When the Chazzan repeats the*Shemoneh Esrei*and says, “Who returns His Divine Presence to Zion”, the congregation responds by saying “Amein” and then the following prayer.⁵¹Modim D’Rabanan.*)
 
 footnotes:
-⁵¹ This prayer was ordained by Rav and his colleagues. It is an abstract of several prayers recited by various Rabbis [=Rabanan
+⁵¹ This prayer was ordained by Rav and his colleagues. It is an abstract of several prayers recited by various Rabbis [=Rabanan], and for this reason it is called
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Thanksgiving 4
@@ -4460,10 +4457,10 @@ Adonoy shine His countenance upon you and be gracious unto you.
 יִשָּׂא יְהֹוָה פָּנָיו אֵלֶֽיךָ וְיָשֵׂם לְךָ שָׁלוֹם:
 
 
-Adonoy turn His countenance toward you and grant you peace.⁵⁵ paraphrases this blessing with the words יכבש כעסו, “May He withhold His anger.”
+Adonoy turn His countenance toward you and grant you peace.⁵⁵
 
 footnotes:
-⁵⁵ Rashi
+⁵⁵ Rashi paraphrases this blessing with the words יכבש כעסו, “May He withhold His anger.”
 
 
 
@@ -4477,11 +4474,11 @@ footnotes:
 **שִׂים שָׁלוֹם** טוֹבָה וּבְרָכָה חֵן וָחֶֽסֶד וְרַחֲמִים עָלֵֽינוּ וְעַל כָּל־יִשְׂרָאֵל עַמֶּֽךָ. בָּרְ֒כֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ. כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם. וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּ֒ךָ יִשְׂרָאֵל בְּכָל־עֵת וּבְכָל־שָׁעָה בִּשְׁלוֹמֶֽךָ:
 
 
-Grant peace,⁵⁶ concludes with a blessing for peace, this concluding blessing is a restatement of the last benediction in the form of a congregational prayer.—*Pesher Dovor* goodness, and blessing, favor, kindness and compassion upon us and upon all Israel, Your people. Bless us, our Father, all of us as one with the light of Your countenance. For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness,⁵⁷ of the “Torah of Life” is the mitzvah of doing kindness. But it is incomplete unless there is a love of kindliness in the heart which precedes the act of kindliness.—*Pesher Dovor* righteousness, blessing, compassion, life and peace. And may it be good in Your sight to bless Your people, Israel, at all times and at every moment with Your peace.
+Grant peace,⁵⁶ goodness, and blessing, favor, kindness and compassion upon us and upon all Israel, Your people. Bless us, our Father, all of us as one with the light of Your countenance. For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness,⁵⁷ righteousness, blessing, compassion, life and peace. And may it be good in Your sight to bless Your people, Israel, at all times and at every moment with Your peace.
 
 footnotes:
-⁵⁶ Since the Birkat Kohanim
-⁵⁷ One of the most important mitzvos
+⁵⁶ Since the Birkat Kohanim concludes with a blessing for peace, this concluding blessing is a restatement of the last benediction in the form of a congregational prayer.—Pesher Dovor
+⁵⁷ One of the most important mitzvos of the “Torah of Life” is the mitzvah of doing kindness. But it is incomplete unless there is a love of kindliness in the heart which precedes the act of kindliness.—Pesher Dovor
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Peace 2
@@ -4539,11 +4536,11 @@ May the words of my mouth and the thoughts of my heart be acceptable before You,
 **אֱלֹהַי** נְצוֹר לְשׁוֹנִי מֵרָע וּשְׂפָתַי מִדַּבֵּר מִרְמָה. וְלִמְקַלְ֒לַי נַפְשִׁי תִדּוֹם וְנַפְשִׁי כֶּעָפָר לַכֹּל תִּהְיֶה. פְּתַח לִבִּי בְּתוֹרָתֶֽךָ וּבְמִצְוֹתֶֽיךָ תִּרְדֹּף נַפְשִׁי. וְכֹל הַחוֹשְׁ֒בִים עָלַי רָעָה מְהֵרָה הָפֵר עֲצָתָם וְקַלְקֵל מַחֲשַׁבְתָּם: עֲשֵׂה לְמַֽעַן שְׁמֶֽךָ עֲשֵׂה לְמַֽעַן יְמִינֶֽךָ עֲשֵׂה לְמַֽעַן קְדֻשָּׁתֶֽךָ עֲשֵׂה לְמַֽעַן תּוֹרָתֶֽךָ. לְמַֽעַן יֵחָלְ֒צוּן יְדִידֶֽיךָ הוֹשִֽׁיעָה יְמִינְ֒ךָ וַעֲנֵֽנִי: יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶֽיךָ יְהֹוָה צוּרִי וְגוֹאֲלִי:
 
 
-My God, guard my tongue from evil⁵⁸ and my lips from speaking deceitfully. May my soul be unresponsive to those who curse me; and let my soul be like dust to all. Open my heart to Your Torah and let my soul pursue Your commandments.⁵⁹ let my soul know no indifference, indolence, or passivity. Let me demonstrate zealous and vigorous endeavor in all things pertaining to Your *mitzvos*.—*Etz Yosef; S.R. Hirsch* And all who plan evil against me, quickly annul their counsel and frustrate their intention. Act for the sake of Your Name. Act for the sake of Your right hand. Act for the sake of Your holiness. Act for the sake of Your Torah. In order that Your loved ones be released, deliver [with] Your right hand and answer me. May the words of my mouth and the thoughts of my heart be acceptable before You Adonoy, my Rock and my Redeemer.
+My God, guard my tongue from evil⁵⁸ and my lips from speaking deceitfully. May my soul be unresponsive to those who curse me; and let my soul be like dust to all. Open my heart to Your Torah and let my soul pursue Your commandments.⁵⁹ And all who plan evil against me, quickly annul their counsel and frustrate their intention. Act for the sake of Your Name. Act for the sake of Your right hand. Act for the sake of Your holiness. Act for the sake of Your Torah. In order that Your loved ones be released, deliver [with] Your right hand and answer me. May the words of my mouth and the thoughts of my heart be acceptable before You Adonoy, my Rock and my Redeemer.
 
 footnotes:
 ⁵⁸ This prayer was the personal meditation of Mar the son of Ravina, which he recited after he completed his prayers (Maseches Berachos 17a), and it is therefore expressed in the singular. The Jew prays that his mouth, his tongue, and his lips, which have just served as the instruments for his communion with God, will not forfeit any of their moral purity in his dealings with his fellow men—Yaavetz
-⁵⁹ May I have an open, receptive and understanding mind and spirit in the study of Torah. When it comes to mitzvos,
+⁵⁹ May I have an open, receptive and understanding mind and spirit in the study of Torah. When it comes to mitzvos, let my soul know no indifference, indolence, or passivity. Let me demonstrate zealous and vigorous endeavor in all things pertaining to Your mitzvos.—Etz Yosef; S.R. Hirsch
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Amidah, Concluding Passage 3
@@ -5431,10 +5428,10 @@ footnotes:
 **הַפּוֹתֵֽחַ יָד** בִּתְ֒שׁוּבָה לְקַבֵּל פּוֹשְׁ֒עִים וְחַטָּאִים נִבְהֲלָה נַפְשֵֽׁנוּ מֵרוֹב עִצְּ֒בוֹנֵֽנוּ אַל־תִּשְׁכָּחֵֽנוּ נֶֽצַח: קֽוּמָה וְהוֹשִׁיעֵֽנוּ כִּי חָסִֽינוּ בָךְ: אָבִֽינוּ מַלְכֵּֽנוּ אִם אֵין בָּֽנוּ צְדָקָה וּמַעֲשִׂים טוֹבִים זְכָר־לָֽנוּ אֶת־בְּרִית אֲבוֹתֵֽינוּ וְעֵדוֹתֵֽינוּ בְּכָל־יוֹם יְהֹוָה אֶחָד: הַבִּֽיטָה בְעָנְיֵֽנוּ כִּי רַבּוּ מַכְאוֹבֵֽינוּ וְצָרוֹת לְבָבֵֽנוּ: חֽוּסָה יְהֹוָה עָלֵֽינוּ בְּאֶֽרֶץ שִׁבְיֵֽנוּ ואַל־תִּשְׁפּוֹךְ חֲרוֹנְ֒ךָ עָלֵֽינוּ כִּי אֲנַֽחְנוּ עַמְּ֒ךָ בְּנֵי בְרִיתֶֽךָ: אֵל הַבִּֽיטָה דַּל כְּבוֹדֵֽנוּ בַּגּוֹיִם וְשִׁקְּ֒צֽוּנוּ כְּטֻמְאַת הַנִּדָּה: עַד מָתַי עֻזְּ֒ךָ בַּשְּׁ֒בִי וְתִפְאַרְתְּ֒ךָ בְּיַד־צָר: עוֹרְ֒רָה גְבוּרָתְ֒ךָ וְקִנְאָתְךָ עַל־אֹיְבֶֽיךָ הֵם יֵבֽשׁוּ וְיֵחַֽתּוּ מִגְבוּרָתָם וְאַל־יִמְעֲטוּ לְפָנֶֽיךָ תְּלָאוֹתֵֽינוּ: מַהֵר יְקַדְּ֒מֽוּנוּ רַחֲמֶֽיךָ בְּיוֹם צָרָתֵֽינוּ וְאִם־לֺֹא לְמַעֲנֵֽנוּ לְמַעַנְךָ פְעַל וְאַל־תַּשְׁחִית זֵֽכֶר שְׁאֵרִיתֵֽנוּ: וְחוֹן אוֹם הַמְיַחֲדִים שִׁמְךָ פַּעֲמַֽיִם בְּכָל־יוֹם תָּמִיד בְּאַהֲבָה ואוֹמְ֒רִים: שְׁמַע יִשְׂרָאֵל יְהֹוָה אֱלֺהֵֽינוּ יְהֹוָה אֶחָד:
 
 
-You Who opens Your hand to [accept] repentance, to receive transgressors and sinners: our soul is terrified from our great sorrow— forget us not forever; arise and deliver us, for we trust in You. Our Father, our King, if we are without righteousness and good deeds, remember for us the covenant of our fathers and our testimony each day [that] Adonoy is One. Look at our afflictions, for our sufferings and the miseries of our hearts are many. Adonoy, spare us in the land of our captivity. Do not pour out Your wrath upon us, for we are Your people, the children of Your covenant. Almighty, look! Our glory has sunk low among the nations, and they abominate us like the impurity of the *nidah.*²⁷ is menstrual uncleanliness. See Leviticus 12:2. How long will Your strength be in captivity and Your glory in the hand of the foe?²⁸ Arouse Your might and Your zeal upon Your enemies, that they be put to shame and be broken from their might. Let our sufferings not seem trivial to You. May Your mercy come swiftly toward us on the day of our distress. And if not for our sake, do it for Your sake; and do not obliterate the remembrance of our remnant; and be gracious to the people who proclaim the unity of Your Name twice every day in constant love: Hear Israel, Adonoy is our God, Adonoy is One.
+You Who opens Your hand to [accept] repentance, to receive transgressors and sinners: our soul is terrified from our great sorrow— forget us not forever; arise and deliver us, for we trust in You. Our Father, our King, if we are without righteousness and good deeds, remember for us the covenant of our fathers and our testimony each day [that] Adonoy is One. Look at our afflictions, for our sufferings and the miseries of our hearts are many. Adonoy, spare us in the land of our captivity. Do not pour out Your wrath upon us, for we are Your people, the children of Your covenant. Almighty, look! Our glory has sunk low among the nations, and they abominate us like the impurity of the *nidah.*²⁷ How long will Your strength be in captivity and Your glory in the hand of the foe?²⁸ Arouse Your might and Your zeal upon Your enemies, that they be put to shame and be broken from their might. Let our sufferings not seem trivial to You. May Your mercy come swiftly toward us on the day of our distress. And if not for our sake, do it for Your sake; and do not obliterate the remembrance of our remnant; and be gracious to the people who proclaim the unity of Your Name twice every day in constant love: Hear Israel, Adonoy is our God, Adonoy is One.
 
 footnotes:
-²⁷ Nidah
+²⁷ Nidah is menstrual uncleanliness. See Leviticus 12:2.
 ²⁸ This prayer is a paraphrase of Psalms 78:61. We read concerning the Ark of the Covenant, which had fallen into the hands of the Philistines, “And delivered His strength into captivity and His glory into the hand of the foe.”
 
 
@@ -5492,7 +5489,7 @@ Look³⁰ from heaven and behold that we have become [an object] of scorn and de
 
 footnotes:
 ³⁰ The following prayers enable us to visualize the horrors of persecution that were so often the lot of the Jews in the dark ages and even more so in our days.
-³¹ This refrain gives striking expression to the steadfastness of the Jew amid all his agony and martyrdom.The one concept which, more than anything else, protected Israel from the base impulse of vengefulness, is proclaimed in these last few petitions. They teach us that we must commit to none other than God all vengeance and retribution for the suffering we sustain at the hands of others. Sacred literature is replete with assurances of God’s retribution for all that we have suffered at the hands of our foes.
+³¹ This refrain gives striking expression to the steadfastness of the Jew amid all his agony and martyrdom. The one concept which, more than anything else, protected Israel from the base impulse of vengefulness, is proclaimed in these last few petitions. They teach us that we must commit to none other than God all vengeance and retribution for the suffering we sustain at the hands of others. Sacred literature is replete with assurances of God’s retribution for all that we have suffered at the hands of our foes.
 
 
 ######## Siddur Ashkenaz, Weekday, Shacharit, Post Amidah, Tachanun, God of Israel 3
@@ -5695,10 +5692,10 @@ footnotes:
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ######## Siddur Ashkenaz, Weekday, Shacharit, Post Amidah, Tachanun, Half Kaddish 3
@@ -5749,10 +5746,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -5795,10 +5792,10 @@ footnotes:
 **אֵל אֶֽרֶךְ אַפַּֽיִם** וְרַב־חֶֽסֶד וֶאֱמֶת אַל בְּאַפְּךָ תוֹכִיחֵֽנוּ: חֽוּסָה יְהֹוָה עַל עַמֶּֽךָ וְהוֹשִׁיעֵֽנוּ מִכָּל־רָע: חָטָֽאנוּ לְךָ אָדוֹן סְלַח נָא כְּרוֹב רַחֲמֶֽיךָ אֵל:
 
 
-Almighty who is slow to anger and of great kindness and truth, do not rebuke us in Your anger. Adonoy, spare Your people¹ to be recited by latecomers to the synagogue, instead of the entire “*Vehu Rachum*”, so that they could pay attention to the reading of the Torah. and deliver us from all evil. We have sinned against You, Master, forgive us, please, in keeping with Your abundant mercy, Almighty.
+Almighty who is slow to anger and of great kindness and truth, do not rebuke us in Your anger. Adonoy, spare Your people¹ and deliver us from all evil. We have sinned against You, Master, forgive us, please, in keeping with Your abundant mercy, Almighty.
 
 footnotes:
-¹ This verse from Joel (2:17) was inserted here by the sages of Italy as an abbreviated form of Tachanun
+¹ This verse from Joel (2:17) was inserted here by the sages of Italy as an abbreviated form of Tachanun to be recited by latecomers to the synagogue, instead of the entire “Vehu Rachum”, so that they could pay attention to the reading of the Torah.
 
 
 
@@ -5909,11 +5906,11 @@ Blessed is the Name of the Master of the universe. Blessed is Your crown and You
 **אָב הָרַחֲמִים** הוּא יְרַחֵם עַם עֲמוּסִים, וְיִזְכֹּר בְּרִית אֵיתָנִים, וְיַצִּיל נַפְשׁוֹתֵֽינוּ מִן הַשָּׁעוֹת הָרָעוֹת, וְיִגְעַר בְּיֵֽצֶר הָרָע מִן הַנְּ֒שׂוּאִים, וְיָחוֹן אוֹתָֽנוּ לִפְ֒לֵטַת עוֹלָמִים, וִימַלֵּא מִשְׁאֲלוֹתֵֽינוּ בְּמִדָּה טוֹבָה יְשׁוּעָה וְרַחֲמִים:
 
 
-May the Father of mercy have compassion on the people borne² See Isaiah 46:3, “Israel which are *borne* by Me from the belly, which are *carried* by Me from the womb.” by Him, and may He remember the covenant with the patriarchs; may He rescue our souls from evil times; and may He rebuke the evil impulse from those who have been carried³ See Isaiah 46:3, “Israel which are *borne* by Me from the belly, which are *carried* by Me from the womb.” by Him; and may He graciously grant us eternal survival; and fulfill our requests in beneficent measure, [for] deliverance and compassion.
+May the Father of mercy have compassion on the people borne² by Him, and may He remember the covenant with the patriarchs; may He rescue our souls from evil times; and may He rebuke the evil impulse from those who have been carried³ by Him; and may He graciously grant us eternal survival; and fulfill our requests in beneficent measure, [for] deliverance and compassion.
 
 footnotes:
-² See Exodus 19:4, “You have seen what I did to the Egyptians, and how I carried you on eagles’ wings.”
-³ See Exodus 19:4, “You have seen what I did to the Egyptians, and how I carried you on eagles’ wings.”
+² See Exodus 19:4, “You have seen what I did to the Egyptians, and how I carried you on eagles’ wings.” See Isaiah 46:3, “Israel which are borne by Me from the belly, which are carried by Me from the womb.”
+³ See Exodus 19:4, “You have seen what I did to the Egyptians, and how I carried you on eagles’ wings.” See Isaiah 46:3, “Israel which are borne by Me from the belly, which are carried by Me from the womb.”
 
 
 
@@ -6115,11 +6112,10 @@ Blessed are You, Adonoy our God, King of the Universe, Who bestows goodness upon
 בָּרוּךְ שֶׁפְּ֒טָרַֽנִי מֵעָנְשׁוֹ שֶׁל זֶה:
 
 
-Blessed (are You) who has released me from the punishment¹ the father is no longer responsible for their sins.
-Why then is this Beracha recited at the time of Bar Mitzvah? The *Dover Meisharim*, cites sources stating that on the contrary, children sometimes perish because of their fathers׳ sins. The fathers, in turn, are punished for causing the untimely deaths of their young children. Thus when they reach thirteen and are no longer liable for their *fathers’ sins,* the fathers too are released from the punishment they could have received for causing their children to perish. The Beracha is therefore recited at the Bar Mitzvah when the son becomes fully independent of his father. of this [boy].
+Blessed (are You) who has released me from the punishment¹ of this [boy].
 
 footnotes:
-¹ The father is liable for the sins of his children only until they have been taught and trained to perform and observe the mitzvos. Once they have reached this level, even though they are not yet thirteen years of age,
+¹ The father is liable for the sins of his children only until they have been taught and trained to perform and observe the mitzvos. Once they have reached this level, even though they are not yet thirteen years of age, the father is no longer responsible for their sins. Why then is this Beracha recited at the time of Bar Mitzvah? The Dover Meisharim, cites sources stating that on the contrary, children sometimes perish because of their fathers׳ sins. The fathers, in turn, are punished for causing the untimely deaths of their young children. Thus when they reach thirteen and are no longer liable for their fathers’ sins, the fathers too are released from the punishment they could have received for causing their children to perish. The Beracha is therefore recited at the Bar Mitzvah when the son becomes fully independent of his father.
 
 
 
@@ -6133,10 +6129,10 @@ footnotes:
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ######## Siddur Ashkenaz, Weekday, Shacharit, Torah Reading, Reading from Sefer, Half Kaddish 2
@@ -6187,10 +6183,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -6349,10 +6345,10 @@ May it be the will of our Father in heaven that we may hear and receive good tid
 **לְדָוִד מִזְמוֹר** לַיהוָֹה הָאָֽרֶץ וּמְלוֹאָהּ תֵּבֵל וְיֽשְׁ֒בֵי בָהּ: כִּי הוּא עַל יַמִּים יְסָדָהּ וְעַל נְהָרוֹת יְכוֹנְ֒נֶֽהָ: מִי יַעֲלֶה בְהַר יְהֹוָה וּמִי יָקוּם בִּמְ֒קוֹם קָדְשׁוֹ: נְקִי כַפַּֽיִם וּבַר לֵבָב אֲשֶׁר לֺא נָשָׂא לַשָּׁוְא נַפְשִׁי וְלֺא נִשְׁבַּע לְמִרְמָה: יִשָּׂא בְרָכָה מֵאֵת יְהֹוָה וּצְדָקָה מֵאֱלֺהֵי יִשְׁעוֹ: זֶה דּוֹר דּוֹרְ֒שָׁיו מְבַקְשֵׁי פָנֶֽיךָ יַעֲקֹב סֶֽלָה: שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם וְהִנָּשְׂ֒אוּ פִּתְ֒חֵי עוֹלָם וְיָבוֹא מֶֽלֶךְ הַכָּבוֹד: מִי זֶה מֶֽלֶךְ הַכָּבוֹד יְהֹוָה עִזּוּז וְגִבּוֹר יְהֹוָה גִּבּוֹר מִלְחָמָה: שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם וּשְׂ֒אוּ פִּתְ֒חֵי עוֹלָם וְיָבוֹא מֶֽלֶךְ הַכָּבוֹד: מִי הוּא זֶה מֶֽלֶךְ הַכָּבוֹד יְהֹוָה צְבָאוֹת הוּא מֶֽלֶךְ הַכָּבוֹד סֶֽלָה:
 
 
-A psalm of David: the earth is Adonoy’s and the fullness thereof,¹ 31a the inhabited world and those who dwell in it. For He founded it upon the seas, and established it upon rivers. Who may ascend the mountain² of Adonoy, and who may stand in the place of His holiness? The clean of hands and the pure of heart, who has not borne My soul in vain, and has not sworn deceitfully.³ He will bear Adonoy’s blessing⁴ and righteousness from the God of his deliverance. This is the generation of those who seek Him, the seekers of Your Presence, [God of] Jacob,⁵ *Selah.* Lift up your heads, gates, and be uplifted [you] entranceways to eternity, so that the King of Glory may enter. Who is this King of Glory? Adonoy, strong and mighty; Adonoy, the Mighty One in battle. Lift up your heads, gates, and lift, entranceways to eternity, so that the King of Glory may enter. Who is He, this King of Glory? Adonoy of hosts, He is the King of Glory, *Selah.*
+A psalm of David: the earth is Adonoy’s and the fullness thereof,¹ the inhabited world and those who dwell in it. For He founded it upon the seas, and established it upon rivers. Who may ascend the mountain² of Adonoy, and who may stand in the place of His holiness? The clean of hands and the pure of heart, who has not borne My soul in vain, and has not sworn deceitfully.³ He will bear Adonoy’s blessing⁴ and righteousness from the God of his deliverance. This is the generation of those who seek Him, the seekers of Your Presence, [God of] Jacob,⁵ *Selah.* Lift up your heads, gates, and be uplifted [you] entranceways to eternity, so that the King of Glory may enter. Who is this King of Glory? Adonoy, strong and mighty; Adonoy, the Mighty One in battle. Lift up your heads, gates, and lift, entranceways to eternity, so that the King of Glory may enter. Who is He, this King of Glory? Adonoy of hosts, He is the King of Glory, *Selah.*
 
 footnotes:
-¹ Rabbi Judah says in the name of Rabbi Akiva, “On the first day of the week, the Levites sang psalm 24, The earth is Adonoy’s and the fullness thereof, because on that day God took possession of His newly created world for Himself, in order to give possession to mankind. Yet He remained the sole Master of the world.”—Maseches Rosh Hashana
+¹ Rabbi Judah says in the name of Rabbi Akiva, “On the first day of the week, the Levites sang psalm 24, The earth is Adonoy’s and the fullness thereof, because on that day God took possession of His newly created world for Himself, in order to give possession to mankind. Yet He remained the sole Master of the world.”—Maseches Rosh Hashana 31a
 ² Ibn Ezra says that “mountain” refers to Mount Moriah, the location of the Temple. David composed this psalm on the day he purchased the Temple site from Aravna the Jebusite.
 ³ He whose piety is genuine and who will not use the Name of God to deceive others.—S.R. Hirsch
 ⁴ This person can expect that God will give him whatever will best serve his genuine welfare.—S.R. Hirsch
@@ -6463,11 +6459,11 @@ The Redeemer shall come to Zion and to those of Jacob who repent from sin, says 
 **וְאַתָּה קָדוֹשׁ** יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל: וְקָרָא זֶה אֶל זֶה וְאָמַר: **קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת מְלֺא כָל הָאָֽרֶץ כְּבוֹדוֹ**:
 
 
-And You, Holy One, are enthroned upon the praises of Israel.⁴God waits until the very last congregation of Jews has completed its prayers and then accepts the prayers of all Israel at one time.—*Avudraham* And [the angels] call one to another and say: Holy, holy, holy is Adonoy of Hosts:⁵ does not indicate three ascending degrees of sanctification. Instead, it implies a declaration that He Who is holy in the loftiest regions of His heavenly abode is holy not only there but also on earth, the creation of His Almighty power; and that He was not only holy in the past, but that He is holy even now and will be holy throughout all the ages.—*S.R. Hirsch* the fullness of all the earth is His glory.”⁶
+And You, Holy One, are enthroned upon the praises of Israel.⁴ And [the angels] call one to another and say: Holy, holy, holy is Adonoy of Hosts:⁵ the fullness of all the earth is His glory.”⁶
 
 footnotes:
-⁴ God waits to hear the praises of Israel before He listens to the praises of the angels.—Etz Yosef
-⁵ According to the Targum interpretation, the thrice “holy” in the Kedushah
+⁴ God waits to hear the praises of Israel before He listens to the praises of the angels.—Etz Yosef God waits until the very last congregation of Jews has completed its prayers and then accepts the prayers of all Israel at one time.—Avudraham
+⁵ According to the Targum interpretation, the thrice “holy” in the Kedushah does not indicate three ascending degrees of sanctification. Instead, it implies a declaration that He Who is holy in the loftiest regions of His heavenly abode is holy not only there but also on earth, the creation of His Almighty power; and that He was not only holy in the past, but that He is holy even now and will be holy throughout all the ages.—S.R. Hirsch
 ⁶ Isaiah 6:3
 
 
@@ -6541,17 +6537,17 @@ Adonoy, His kingdom is established forever and to all eternity.
 יְהֹוָה אֱלֺהֵי אַבְרָהָם יִצְחָק וְיִשְׂרָאֵל אֲבוֹתֵֽינוּ שָׁמְ֒רָה זֹאת לְעֹלָם לְיֵֽצֶר מַחְשְׁ֒בוֹת לְבַב עַמֶּֽךָ וְהָכֵן לְבָבָם אֵלֶֽיךָ: וְהוּא רַחוּם יְכַפֵּר עָוֹן וְלֺא יַשְׁחִית וְהִרְבָּה לְהָשִׁיב אַפּוֹ וְלֺא יָעִיר כָּל חֲמָתוֹ: כִּי אַתָּה אֲדֹנָי טוֹב וְסַלָּח וְרַב חֶֽסֶד לְכָל קֹרְ֒אֶֽיךָ: צִדְ֒קָתְ֒ךָ צֶֽדֶק לְעוֹלָם וְתוֹרָתְ֒ךָ אֱמֶת: תִּתֵּן אֱמֶת לְיַעֲקֹב חֶֽסֶד לְאַבְרָהָם אֲשֶׁר נִשְׁבַּֽעְתָּ לַאֲבוֹתֵֽינוּ מִֽימֵי קֶֽדֶם: בָּרוּךְ אֲדֹנָי יוֹם יוֹם יַעֲמָס לָֽנוּ הָאֵל יְשׁוּעָתֵֽנוּ סֶֽלָה: יְהֹוָה צְבָאוֹת עִמָּֽנוּ מִשְׂגָּב לָֽנוּ אֱלֺהֵי יַעֲקֹב סֶֽלָה: יְהֹוָה צְבָאוֹת אַשְׁרֵי אָדָם בֹּטֵֽחַ בָּךְ: יְהֹוָה הוֹשִֽׁיעָה הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם קָרְאֵֽנוּ:
 
 
-Adonoy, God of Abraham, Isaac, and Israel, our fathers, keep this forever as the intention of the hearts of Your people, and direct their hearts to You.¹⁰ ¹¹ inspire our thoughts and direct our hearts to serve You.—*Avudraham* And He, the merciful One, atones iniquity and does not destroy; He frequently withdraws His anger and does not arouse all His rage.¹² For You, my Master, are good and forgiving, and abounding in kindness to all who call upon You.¹³ Your righteousness is everlasting and Your Torah is truth.¹⁴ You will grant truth to Jacob, kindliness to Abraham,¹⁵ the Temple service and *gemilas chasadim—*kindliness. Jacob epitomized Torah, which is the ultimate truth; Isaac personified Divine service in his readiness to be offered as a sacrifice to God; and Abraham exemplified the ideal and practice of kindliness throughout his life. We thus pray to be granted a share in the Divine truth of Torah in Jacob’s merit, and to receive God’s kindliness in Abraham’s merit. as You have sworn to our fathers from the days of old.¹⁶ 7:20. Blessed is my Master day by day; He loads us [with blessings],¹⁷ interprets the verse in this manner: “Blessed is Adonoy who loads us each day with His blessings and goodness.” the Almighty Who is our deliverance, forever.¹⁸ Adonoy of Hosts is with us a stronghold for us is the God of Jacob, *Selah.*¹⁹ Adonoy of Hosts, fortunate is the man who trusts in You.²⁰ Adonoy, deliver [us]; the King will answer us on the day we call.²¹
+Adonoy, God of Abraham, Isaac, and Israel, our fathers, keep this forever as the intention of the hearts of Your people, and direct their hearts to You.¹⁰ ¹¹ And He, the merciful One, atones iniquity and does not destroy; He frequently withdraws His anger and does not arouse all His rage.¹² For You, my Master, are good and forgiving, and abounding in kindness to all who call upon You.¹³ Your righteousness is everlasting and Your Torah is truth.¹⁴ You will grant truth to Jacob, kindliness to Abraham,¹⁵ as You have sworn to our fathers from the days of old.¹⁶ Blessed is my Master day by day; He loads us [with blessings],¹⁷ the Almighty Who is our deliverance, forever.¹⁸ Adonoy of Hosts is with us a stronghold for us is the God of Jacob, *Selah.*¹⁹ Adonoy of Hosts, fortunate is the man who trusts in You.²⁰ Adonoy, deliver [us]; the King will answer us on the day we call.²¹
 
 footnotes:
 ¹⁰ I Chronicles 29:18.
-¹¹ May our recitation of the Kedushah
+¹¹ May our recitation of the Kedushah inspire our thoughts and direct our hearts to serve You.—Avudraham
 ¹² Psalms 78:38.
 ¹³ Psalms 86:5.
 ¹⁴ Psalms 119:142.
-¹⁵ The patriarchs symbolize the three pillars of the universe—Torah, avodah,—
-¹⁶ Micah
-¹⁷ Etz Yosef
+¹⁵ The patriarchs symbolize the three pillars of the universe—Torah, avodah,— the Temple service and gemilas chasadim—kindliness. Jacob epitomized Torah, which is the ultimate truth; Isaac personified Divine service in his readiness to be offered as a sacrifice to God; and Abraham exemplified the ideal and practice of kindliness throughout his life. We thus pray to be granted a share in the Divine truth of Torah in Jacob’s merit, and to receive God’s kindliness in Abraham’s merit.
+¹⁶ Micah 7:20.
+¹⁷ Etz Yosef interprets the verse in this manner: “Blessed is Adonoy who loads us each day with His blessings and goodness.”
 ¹⁸ Psalms 68:20.
 ¹⁹ Psalms 46:8.
 ²⁰ Psalms 84:13.
@@ -6566,12 +6562,12 @@ footnotes:
 בָּרוּךְ הוּא אֱלֺהֵֽינוּ שֶׁבְּ֒רָאָֽנוּ לִכְ֒בוֹדוֹ וְהִבְדִּילָֽנוּ מִן הַתּוֹעִים וְנָֽתַן לָֽנוּ תּוֹרַת אֱמֶת וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵֽנוּ הוּא יִפְתַּח לִבֵּֽנוּ בְּתוֹרָתוֹ וְיָשֵׂם בְּלִבֵּֽנוּ אַהֲבָתוֹ וְיִרְאָתוֹ וְלַעֲשׂוֹת רְצוֹנוֹ וּלְעָבְ֒דוֹ בְּלֵבָב שָׁלֵם לְמַֽעַן לֺא נִיגַע לָרִיק וְלֺא נֵלֵד לַבֶּהָלָה:
 
 
-Blessed is He, our God, Who created us for His glory,²² and set us apart from those who go astray;²³ 24:2-3, “Your fathers dwelt on the other side of the river—and they served other gods. And I took your father Abraham from the other side of the river.” See Genesis 20:13 as interpreted by *Onkelos.* and gave us the Torah of truth, and eternal life He implanted within us. May He open our heart to His Torah, and instill in our heart love and awe of Him, to do His will and serve Him with a perfect heart, so that we shall not labor in vain nor bring forth that which causes dismay.²⁴ and have a *lasting influence* on our lives.—*Siddur HaGra*
+Blessed is He, our God, Who created us for His glory,²² and set us apart from those who go astray;²³ and gave us the Torah of truth, and eternal life He implanted within us. May He open our heart to His Torah, and instill in our heart love and awe of Him, to do His will and serve Him with a perfect heart, so that we shall not labor in vain nor bring forth that which causes dismay.²⁴
 
 footnotes:
 ²² This phrase is based on Isaiah 43:7, “Everything that is called by My Name, I have created it for My glory.”
-²³ This prayer is based on Joshua
-²⁴ Some women are barren; they cannot bear children at all. Others have children who are unable to live. Similarly, there arc those who study Torah only to criticize and ridicule what they learn, while others learn sincerely but later rebel against its teachings. Those who study to ridicule are comparable to the barren women who are unable to give birth. But those who later rebel are like those who bear children and bury them. We pray to God to instill His love and fear in our hearts so that our learning will bear fruit
+²³ This prayer is based on Joshua 24:2-3, “Your fathers dwelt on the other side of the river—and they served other gods. And I took your father Abraham from the other side of the river.” See Genesis 20:13 as interpreted by Onkelos.
+²⁴ Some women are barren; they cannot bear children at all. Others have children who are unable to live. Similarly, there arc those who study Torah only to criticize and ridicule what they learn, while others learn sincerely but later rebel against its teachings. Those who study to ridicule are comparable to the barren women who are unable to give birth. But those who later rebel are like those who bear children and bury them. We pray to God to instill His love and fear in our hearts so that our learning will bear fruit and have a lasting influence on our lives.—Siddur HaGra
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Uva Letzion 11
@@ -6605,10 +6601,10 @@ footnotes:
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Kaddish Shalem 2
@@ -6659,10 +6655,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -6743,10 +6739,10 @@ footnotes:
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Mourner's Kaddish 2
@@ -6800,10 +6796,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -6873,10 +6869,10 @@ Today is the first day of the week, on which the Levites used to recite in the H
 **לְדָוִד מִזְמוֹר** לַיהוָֹה הָאָֽרֶץ וּמְלוֹאָהּ תֵּבֵל וְיֽשְׁ֒בֵי בָהּ: כִּי הוּא עַל יַמִּים יְסָדָהּ וְעַל נְהָרוֹת יְכוֹנְ֒נֶֽהָ: מִי יַעֲלֶה בְהַר יְהֹוָה וּמִי יָקוּם בִּמְ֒קוֹם קָדְשׁוֹ: נְקִי כַפַּֽיִם וּבַר לֵבָב אֲשֶׁר לֺא נָשָׂא לַשָּׁוְא נַפְשִׁי וְלֺא נִשְׁבַּע לְמִרְמָה: יִשָּׂא בְרָכָה מֵאֵת יְהֹוָה וּצְדָקָה מֵאֱלֺהֵי יִשְׁעוֹ: זֶה דּוֹר דּוֹרְ֒שָׁיו מְבַקְשֵׁי פָנֶֽיךָ יַעֲקֹב סֶֽלָה: שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם וְהִנָּשְׂ֒אוּ פִּתְ֒חֵי עוֹלָם וְיָבוֹא מֶֽלֶךְ הַכָּבוֹד: מִי זֶה מֶֽלֶךְ הַכָּבוֹד יְהֹוָה עִזּוּז וְגִבּוֹר יְהֹוָה גִּבּוֹר מִלְחָמָה: שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם וּשְׂ֒אוּ פִּתְ֒חֵי עוֹלָם וְיָבוֹא מֶֽלֶךְ הַכָּבוֹד: מִי הוּא זֶה מֶֽלֶךְ הַכָּבוֹד יְהֹוָה צְבָאוֹת הוּא מֶֽלֶךְ הַכָּבוֹד סֶֽלָה:
 
 
-A psalm of David: the earth is Adonoy’s and the fullness thereof,¹ 31a the inhabited world and those who dwell in it. For He founded it upon the seas, and established it upon rivers. Who may ascend the mountain² of Adonoy, and who may stand in the place of His holiness? The clean of hands and the pure of heart, who has not borne My soul in vain, and has not sworn deceitfully.³ He will bear Adonoy’s blessing⁴ and righteousness from the God of his deliverance. This is the generation of those who seek Him, the seekers of Your Presence, [God of] Jacob,⁵ *Selah.* Lift up your heads, gates, and be uplifted [you] entranceways to eternity, so that the King of Glory may enter. Who is this King of Glory? Adonoy, strong and mighty; Adonoy, the Mighty One in battle. Lift up your heads, gates, and lift, entranceways to eternity, so that the King of Glory may enter. Who is He, this King of Glory? Adonoy of hosts, He is the King of Glory, *Selah.*
+A psalm of David: the earth is Adonoy’s and the fullness thereof,¹ the inhabited world and those who dwell in it. For He founded it upon the seas, and established it upon rivers. Who may ascend the mountain² of Adonoy, and who may stand in the place of His holiness? The clean of hands and the pure of heart, who has not borne My soul in vain, and has not sworn deceitfully.³ He will bear Adonoy’s blessing⁴ and righteousness from the God of his deliverance. This is the generation of those who seek Him, the seekers of Your Presence, [God of] Jacob,⁵ *Selah.* Lift up your heads, gates, and be uplifted [you] entranceways to eternity, so that the King of Glory may enter. Who is this King of Glory? Adonoy, strong and mighty; Adonoy, the Mighty One in battle. Lift up your heads, gates, and lift, entranceways to eternity, so that the King of Glory may enter. Who is He, this King of Glory? Adonoy of hosts, He is the King of Glory, *Selah.*
 
 footnotes:
-¹ Rabbi Judah says in the name of Rabbi Akiva, “On the first day of the week, the Levites sang psalm 24, The earth is Adonoy’s and the fullness thereof, because on that day God took possession of His newly created world for Himself, in order to give possession to mankind. Yet He remained the sole Master of the world.”—Maseches Rosh Hashana
+¹ Rabbi Judah says in the name of Rabbi Akiva, “On the first day of the week, the Levites sang psalm 24, The earth is Adonoy’s and the fullness thereof, because on that day God took possession of His newly created world for Himself, in order to give possession to mankind. Yet He remained the sole Master of the world.”—Maseches Rosh Hashana 31a
 ² Ibn Ezra says that “mountain” refers to Mount Moriah, the location of the Temple. David composed this psalm on the day he purchased the Temple site from Aravna the Jebusite.
 ³ He whose piety is genuine and who will not use the Name of God to deceive others.—S.R. Hirsch
 ⁴ This person can expect that God will give him whatever will best serve his genuine welfare.—S.R. Hirsch
@@ -6913,18 +6909,17 @@ Today is the second day of the week, on which the Levites used to recite in the 
 **שִׁיר מִזְמוֹר לִבְנֵי קֹֽרַח:** גָּדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד בְּעִיר אֱלֺהֵֽינוּ הַר קָדְשׁוֹ: יְפֵה נוֹף מְשׂוֹשׂ כָּל הָאָֽרֶץ הַר צִיּוֹן יַרְכְּתֵי צָפוֹן קִרְיַת מֶֽלֶךְ רָב: אֱלֺהִים בְּאַרְמְנוֹתֶֽיהָ נוֹדַע לְמִשְׂגָּב: כִּי הִנֵּה הַמְּ֒לָכִים נוֹעֲדוּ עָבְ֒רוּ יַחְדָּו: הֵֽמָּה רָאוּ כֵּן תָּמָֽהוּ נִבְהֲלוּ נֶחְפָּֽזוּ: רְעָדָה אֲחָזָֽתַם שָׁם חִיל כַּיּוֹלֵדָה: בְּרֽוּחַ קָדִים תְּשַׁבֵּר אֳנִיּוֹת תַּרְשִׁישׁ: כַּאֲשֶׁר שָׁמַֽעְנוּ כֵּן רָאִֽינוּ בְּעִיר יְהֹוָה צְבָאוֹת בְּעִיר אֱלֺהֵֽינוּ אֱלֺהִים יְכוֹנְ֒נֶֽהָ עַד עוֹלָם סֶֽלָה: דִּמִּֽינוּ אֱלֺהִים חַסְדֶּֽךָ בְּקֶֽרֶב הֵיכָלֶֽךָ: כְּשִׁמְךָ אֱלֺהִים כֵּן תְּהִלָּתְ֒ךָ עַל קַצְוֵי אֶֽרֶץ צֶֽדֶק מָלְ֒אָה יְמִינֶֽךָ: יִשְׂמַח הַר צִיּוֹן תָּגֵֽלְנָה בְּנוֹת יְהוּדָה לְמַֽעַן מִשְׁפָּטֶֽיךָ: סֹֽבּוּ צִיּוֹן וְהַקִּיפֽוּהָ סִפְ֒רוּ מִגְדָּלֶֽיהָ: שִֽׁיתוּ לִבְּ֒כֶם לְחֵילָה פַּסְּ֒גוּ אַרְמְ֒נוֹתֶֽיהָ לְמַֽעַן תְּסַפְּ֒רוּ לְדוֹר אַחֲרוֹן: כִּי זֶה אֱלֺהִים אֱלֺהֵֽינוּ עוֹלָם וָעֶד הוּא יְנַהֲגֵֽנוּ עַל מוּת:
 
 
-A song, a psalm by the sons of Korach.⁶ 31a Adonoy is great and highly extolled in the city of our God, the mountain of His Sanctuary. Beautiful in its panoramic vista, the joy of all the earth is Mount Zion, on the northern extremities (of Jerusalem);⁷
-*Tziyun* is the Hebrew word for a monument, a memorial for someone who has died. When it is spelled “*Tziyon,* it refers to the site of God’s Sanctuary, a timeless memorial for the preservation of truth in the midst of mankind. Even though the Temple has been destroyed, the mountain symbolically reminds man of the presence of the true God.—*S.R. Hirsch* the city of the great King.⁸ God, in its palaces, has become known as a Stronghold. For behold, the kings assembled,⁹ they passed by together. They saw and were astounded,¹⁰ they panicked and fled in haste. Trembling siezed them there, like the pangs of a woman in labor. With an east wind You smashed the ships of Tarshish. As we heard, so we saw in the city of Adonoy of hosts, in the city of our God; may God establish it for eternity, *Selah.* We hoped, God, for Your lovingkindness in the midst of Your Sanctuary. As Your Name, God, so is Your praise—¹¹ to the ends of the earth; Your right hand is full of righteousness. Let Mount Zion rejoice, let the daughters¹² of Judah exult, because of Your judgments. Rally around Zion and encircle her, count her towers. Consider well her ramparts, raise high her citadels, that you may recount it to future generations. That this is God, our God forever and ever, He will lead us like children.¹³ into two words *al mus.* Our translation follows Rashi, who renders it as one word.
+A song, a psalm by the sons of Korach.⁶ Adonoy is great and highly extolled in the city of our God, the mountain of His Sanctuary. Beautiful in its panoramic vista, the joy of all the earth is Mount Zion, on the northern extremities (of Jerusalem);⁷ the city of the great King.⁸ God, in its palaces, has become known as a Stronghold. For behold, the kings assembled,⁹ they passed by together. They saw and were astounded,¹⁰ they panicked and fled in haste. Trembling siezed them there, like the pangs of a woman in labor. With an east wind You smashed the ships of Tarshish. As we heard, so we saw in the city of Adonoy of hosts, in the city of our God; may God establish it for eternity, *Selah.* We hoped, God, for Your lovingkindness in the midst of Your Sanctuary. As Your Name, God, so is Your praise—¹¹ to the ends of the earth; Your right hand is full of righteousness. Let Mount Zion rejoice, let the daughters¹² of Judah exult, because of Your judgments. Rally around Zion and encircle her, count her towers. Consider well her ramparts, raise high her citadels, that you may recount it to future generations. That this is God, our God forever and ever, He will lead us like children.¹³
 
 footnotes:
-⁶ On the second day, psalm 48, “Adonoy is great and highly extolled,” was sung by the Levites because on the second day of creation God separated the heavenly and earthly parts of the universe and ruled over both.—Maseches Rosh Hashana
-⁷ Jerusalem is the source of all the joy in the world. Joy radiates from Jerusalem to the rest of the world because it is the center of the universe, both in terms of geography and history. The Temple era is the midpoint of the generations—of the generations which preceded the Temple, and of those which followed its destruction. The generations before the Temple were uplifted and imbued with the hopes of its realization; the later generations are drawn to its light by recalling its radiant glory and by anticipating its rebuilding. We mention Jerusalem at every joyous occasion to emphasize that it is the true source of joy.—Sfas Emes
+⁶ On the second day, psalm 48, “Adonoy is great and highly extolled,” was sung by the Levites because on the second day of creation God separated the heavenly and earthly parts of the universe and ruled over both.—Maseches Rosh Hashana 31a
+⁷ Jerusalem is the source of all the joy in the world. Joy radiates from Jerusalem to the rest of the world because it is the center of the universe, both in terms of geography and history. The Temple era is the midpoint of the generations—of the generations which preceded the Temple, and of those which followed its destruction. The generations before the Temple were uplifted and imbued with the hopes of its realization; the later generations are drawn to its light by recalling its radiant glory and by anticipating its rebuilding. We mention Jerusalem at every joyous occasion to emphasize that it is the true source of joy.—Sfas Emes Tziyun is the Hebrew word for a monument, a memorial for someone who has died. When it is spelled “Tziyon, it refers to the site of God’s Sanctuary, a timeless memorial for the preservation of truth in the midst of mankind. Even though the Temple has been destroyed, the mountain symbolically reminds man of the presence of the true God.—S.R. Hirsch
 ⁸ Some commentators say that the great king refers to David, rather than to God.
 ⁹ The kings had assembled to attack Jerusalem.—Rashi
 ¹⁰ When the kings, who assembled to attack Jerusalem, witnessed the wondrous deeds which God performed in His victorious battle against their armies, they were astounded and terrified.—Radak
 ¹¹ We testify that Your wondrous deeds match the praise and exalted names which the Prophets used to describe Your might.—Radak
 ¹² Or cities of Judah.
-¹³ Hirsch and others translate, “He will lead us beyond death.” They divide almus
+¹³ Hirsch and others translate, “He will lead us beyond death.” They divide almus into two words al mus. Our translation follows Rashi, who renders it as one word.
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Song of the Day 8
@@ -6957,11 +6952,11 @@ Today is the third day of the week, on which the Levites used to recite in the H
 **מִזְמוֹר לְאָסָף** אֱלֺהִים נִצָּב בַּעֲדַת אֵל בְּקֶֽרֶב אֱלֺהִים יִשְׁפֹּט: עַד מָתַי תִּשְׁפְּטוּ עָֽוֶל וּפְנֵי רְשָׁעִים תִּשְׂ֒אוּ סֶֽלָה: שִׁפְ֒טוּ דָל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּֽיקוּ: פַּלְּ֒טוּ דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּֽילוּ: לֺא יָדְ֒עוּ וְלֺא יָבִֽינוּ בַּחֲשֵׁכָה יִתְהַלָּֽכוּ יִמּֽוֹטוּ כָּל מֽוֹסְ֒דֵי אָֽרֶץ: אֲנִי אָמַֽרְתִּי אֱלֺהִים אַתֶּם וּבְנֵי עֶלְיוֹן כֻּלְּ֒כֶם: אָכֵן כְּאָדָם תְּמוּתוּן וּכְאַחַד הַשָּׂרִים תִּפֹּֽלוּ: קוּמָה אֱלֺהִים שָׁפְ֒טָה הָאָרֶץ כִּי אַתָּה תִנְחַל בְּכָל הַגּוֹיִם:
 
 
-A psalm of Assaf¹⁴ he wrote eleven psalms (73-83). The leading Levite musician of his times, he was also endowed with the spirit of prophecy. God stands in the congregation of the Almighty,¹⁵.—*Maseches Rosh Hashana* 31a in the midst of the judges He gives judgement. How long will you judge lawlessly and show partiality to the wicked forever? Render justice to the lowly and the orphan, deal righteously with the poor and destitute. Rescue the lowly and the needy, save them from the hand of the wicked. They neither know nor understand,¹⁶ they walk along in darkness, all the foundations of the earth are shaken.¹⁷ I had said “You are godlike beings, all of you, sons of the Most High.” Nevertheless, you shall die like men, and fall like one of the princes. Arise, God, judge the earth, for You will inherit all the nations.
+A psalm of Assaf¹⁴ God stands in the congregation of the Almighty,¹⁵ in the midst of the judges He gives judgement. How long will you judge lawlessly and show partiality to the wicked forever? Render justice to the lowly and the orphan, deal righteously with the poor and destitute. Rescue the lowly and the needy, save them from the hand of the wicked. They neither know nor understand,¹⁶ they walk along in darkness, all the foundations of the earth are shaken.¹⁷ I had said “You are godlike beings, all of you, sons of the Most High.” Nevertheless, you shall die like men, and fall like one of the princes. Arise, God, judge the earth, for You will inherit all the nations.
 
 footnotes:
-¹⁴ Assaf was one of the ten composers who contributed to the Book of Psalms;
-¹⁵ The Talmud designates psalm 82 for the third day of the week because on the third day of Creation, God in His wisdom revealed the earth and established the world for His chosen “congregation.” This psalm is an allusion to Genesis 1:9 where we read, “God said, ‘Let the waters beneath the heavens be gathered (congregate) into one place, so that the dry land may appear’.”
+¹⁴ Assaf was one of the ten composers who contributed to the Book of Psalms; he wrote eleven psalms (73-83). The leading Levite musician of his times, he was also endowed with the spirit of prophecy.
+¹⁵ The Talmud designates psalm 82 for the third day of the week because on the third day of Creation, God in His wisdom revealed the earth and established the world for His chosen “congregation.” This psalm is an allusion to Genesis 1:9 where we read, “God said, ‘Let the waters beneath the heavens be gathered (congregate) into one place, so that the dry land may appear’.”.—Maseches Rosh Hashana 31a
 ¹⁶ “They” refers to the judges.
 ¹⁷ Justice is one of the three pillars upon which the earth rests (Maseches Avos 1:18). Without justice there is no stability in the world.
 
@@ -7033,15 +7028,15 @@ Today is the fifth day of the week, on which the Levites used to recite in the H
 **לַמְנַצֵּֽחַ** עַל הַגִּתִּית לְאָסָף: הַרְנִֽינוּ לֵאלֺהִים עֻזֵּנוּ הָרִֽיעוּ לֵאלֺהֵי יַעֲקֹב: שְׂאוּ זִמְרָה וּתְנוּ תֹף כִּנּוֹר נָעִים עִם נָֽבֶל: תִּקְ֒עוּ בַחֹֽדֶשׁ שׁוֹפָר בַּכֶּֽסֶה לְיוֹם חַגֵּֽנוּ: כִּי חֹק לְיִשְׂרָאֵל הוּא מִשְׁפָּט לֵאלֺהֵי יַעֲקֹב: עֵדוּת בִּיהוֹסֵף שָׂמוֹ בְּצֵאתוֹ עַל אֶֽרֶץ מִצְרָֽיִם שְׂפַת לֺא יָדַֽעְתִּי אֶשְׁמָע: הֲסִירֽוֹתִי מִסֵּֽבֶל שִׁכְמוֹ כַּפָּיו מִדּוּד תַּעֲבֹֽרְ֒נָה: בַּצָּרָה קָרָֽאתָ וָאֲחַלְּ֒צֶֽךָּ אֶעֶנְךָ בְּסֵֽתֶר רַֽעַם אֶבְחָנְ֒ךָ עַל מֵי מְרִיבָה סֶֽלָה: שְׁמַע עַמִּי וְאָעִֽידָה בָּךְ יִשְׂרָאֵל אִם תִּשְׁמַע לִי: לֺא יִהְיֶה בְךָ אֵל זָר וְלֺא תִשְׁתַּחֲוֶה לְאֵל נֵכָר: אָנֹכִי יְהֹוָה אֱלֺהֶֽיךָ הַמַּעַלְךָ מֵאֶֽרֶץ מִצְרָֽיִם הַרְחֶב פִּֽיךָ וַאֲמַלְאֵֽהוּ: וְלֺא שָׁמַע עַמִּי לְקוֹלִי וְיִשְׂרָאֵל לֺא אָֽבָה לִי: וָאֲשַׁלְּ֒חֵֽהוּ בִּשְׁרִירוּת לִבָּם יֵלְ֒כוּ בְּמוֹעֲצוֹתֵיהֶם: לוּ עַמִּי שֹׁמֵֽעַ לִי יִשְׂרָאֵל בִּדְ֒רָכַי יְהַלֵּֽכוּ: כִּמְ֒עַט אוֹיְ֒בֵיהֶם אַכְנִֽיעַ וְעַל צָרֵיהֶם אָשִׁיב יָדִי: מְשַׂנְאֵי יְהֹוָה יְכַחֲשׁוּ לוֹ וִיהִי עִתָּם לְעוֹלָם: וַיַּאֲכִילֵֽהוּ מֵחֵֽלֶב חִטָּה וּמִצּוּר דְּבַשׁ אַשְׂבִּיעֶֽךָּ:
 
 
-To Him Who grants victory—²⁰ 31a upon the Gittis,²¹ a psalm of Assaf: Sing joyously to God, our strength, shout for joy to the God of Jacob.²² Thus the verse reads, “Sound the *shofar* to the God of Jacob.” Take up the hymn, sound the drum, the pleasant harp and the lute. Blow the *shofar* on the *Rosh Chodesh,* at the appointed time for our festive day.²³ All other festivals occur when the moon is clearly visible. Rosh Hashana occurs at the beginning of the month when the moon is barely visible.—*Maseches Rosh Hashana* 8a For it is a statute for Israel, a [day of] judgement of the God of Jacob.²⁴ As a testimony for Yehosef, He ordained it²⁵ from God’s Name should be added to his name, making it Yehosef, יהוסף.—*Maseches Sotah* 10b. when he went out over the land of Egypt, [where] an unfamiliar language I heard. From the burden, I removed his shoulder, his hands were removed from the cauldron.²⁶ In distress you called out, and I released you, I answered you [though you called] in secret [I answered you] thunderously; I tested you at the waters of Merivah. *Selah.* Hear, My people, I will testify about you, Israel, if you would just listen to Me. Let no strange god be within you, nor bow before a foreign god. I am Adonoy, your God, Who brought you up from the land of Egypt, open your mouth wide, and I will fill it.²⁷ But My people did not heed My voice, and Israel did not want Me. So I sent them to follow their heart’s desires, let them follow their own devices. If only My people would heed Me, if Israel would walk in My ways. I would immediately subdue their enemies, and turn My hand against their tormentors. Those who cause hate of Adonoy deceive [pretend obedience to] Him, but their time (of punishment) will be forever. But He would feed him (Israel) from the cream of the wheat, and from the rock, I would sate you with honey.
+To Him Who grants victory—²⁰ upon the Gittis,²¹ a psalm of Assaf: Sing joyously to God, our strength, shout for joy to the God of Jacob.²² Take up the hymn, sound the drum, the pleasant harp and the lute. Blow the *shofar* on the *Rosh Chodesh,* at the appointed time for our festive day.²³ For it is a statute for Israel, a [day of] judgement of the God of Jacob.²⁴ As a testimony for Yehosef, He ordained it²⁵ when he went out over the land of Egypt, [where] an unfamiliar language I heard. From the burden, I removed his shoulder, his hands were removed from the cauldron.²⁶ In distress you called out, and I released you, I answered you [though you called] in secret [I answered you] thunderously; I tested you at the waters of Merivah. *Selah.* Hear, My people, I will testify about you, Israel, if you would just listen to Me. Let no strange god be within you, nor bow before a foreign god. I am Adonoy, your God, Who brought you up from the land of Egypt, open your mouth wide, and I will fill it.²⁷ But My people did not heed My voice, and Israel did not want Me. So I sent them to follow their heart’s desires, let them follow their own devices. If only My people would heed Me, if Israel would walk in My ways. I would immediately subdue their enemies, and turn My hand against their tormentors. Those who cause hate of Adonoy deceive [pretend obedience to] Him, but their time (of punishment) will be forever. But He would feed him (Israel) from the cream of the wheat, and from the rock, I would sate you with honey.
 
 footnotes:
-²⁰ Psalm 81 was designated for the fifth day “Because God created the birds and fish on that day.” These creatures bring joy to the world and when people observe the vast variety of the bird and fish species, they are awed by God’s creativity. They are thus inspired to sing joyously to God.—Maseches Rosh Hashana
+²⁰ Psalm 81 was designated for the fifth day “Because God created the birds and fish on that day.” These creatures bring joy to the world and when people observe the vast variety of the bird and fish species, they are awed by God’s creativity. They are thus inspired to sing joyously to God.—Maseches Rosh Hashana 31a
 ²¹ Gittis was a musical instrument that was manufactured in the town of Gat.
-²² Meiri associates the word הריעו with תרועה, sounding the shofar.
-²³ The Talmud relates the word כסה with כסה, covering.
+²² Meiri associates the word הריעו with תרועה, sounding the shofar. Thus the verse reads, “Sound the shofar to the God of Jacob.”
+²³ The Talmud relates the word כסה with כסה, covering. All other festivals occur when the moon is clearly visible. Rosh Hashana occurs at the beginning of the month when the moon is barely visible.—Maseches Rosh Hashana 8a
 ²⁴ S.R. Hirsch translates, “The God of Jacob sits in judgment.”
-²⁵ Joseph feared God’s Name and refused to give in to the wiles of Potiphar’s wife. Because he sanctified God’s Name, he merited that the letter hei
+²⁵ Joseph feared God’s Name and refused to give in to the wiles of Potiphar’s wife. Because he sanctified God’s Name, he merited that the letter hei from God’s Name should be added to his name, making it Yehosef, יהוסף.—Maseches Sotah 10b.
 ²⁶ Rashi says that this refers to the cooking and menial kitchen tasks which the Jewish slaves were forced to do in Egypt.
 ²⁷ “Open your mouth wide” and state all your desires.
 
@@ -7076,10 +7071,10 @@ Today is the sixth day of the week, on which the Levites used to recite in the H
 **יְהֹוָה מָלָךְ** גֵּאוּת לָבֵשׁ לָבֵשׁ יְהֹוָה עֹז הִתְאַזָּר אַף תִּכּוֹן תֵּבֵל בַּל תִּמּוֹט: נָכוֹן כִּסְאֲךָ מֵאָז מֵעוֹלָם אָֽתָּה: נָשְׂ֒אוּ נְהָרוֹת יְהֹוָה נָשְׂ֒אוּ נְהָרוֹת קוֹלָם יִשְׂ֒אוּ נְהָרוֹת דָּכְיָם: מִקֹּלוֹת מַֽיִם רַבִּים אַדִּירִים מִשְׁבְּ֒רֵי יָם אַדִּיר בַּמָּרוֹם יְהֹוָה: עֵדֹתֶֽיךָ נֶאֶמְ֒נוּ מְאֹד לְבֵיתְ֒ךָ נָאֲוָה קֹֽדֶשׁ יְהֹוָה לְאֹֽרֶךְ יָמִים:
 
 
-Adonoy has begun His reign,²⁸ 31a with majesty He has clothed Himself; Adonoy clothed Himself, with strength He has girded Himself; He has firmly established the world, so that it cannot be moved. Your throne stands firm from of old, You are from eternity. The rivers have raised—Adonoy— the rivers have raised their voice, the rivers raise their raging waves. More than the roar of many waters, mightier than the breakers of the sea, mighty on high are You “Adonoy.” Your testimonies are extremely faithful; holiness is becoming to Your House, Adonoy,—for the length of days.
+Adonoy has begun His reign,²⁸ with majesty He has clothed Himself; Adonoy clothed Himself, with strength He has girded Himself; He has firmly established the world, so that it cannot be moved. Your throne stands firm from of old, You are from eternity. The rivers have raised—Adonoy— the rivers have raised their voice, the rivers raise their raging waves. More than the roar of many waters, mightier than the breakers of the sea, mighty on high are You “Adonoy.” Your testimonies are extremely faithful; holiness is becoming to Your House, Adonoy,—for the length of days.
 
 footnotes:
-²⁸ On the sixth day, the Levites sang Psalm 93, “Adonoy has begun his reign, with majesty He has clothed Himself,” because He completed the work of creation and reigned over all His creatures.—Maseches Rosh Hashana
+²⁸ On the sixth day, the Levites sang Psalm 93, “Adonoy has begun his reign, with majesty He has clothed Himself,” because He completed the work of creation and reigned over all His creatures.—Maseches Rosh Hashana 31a
 
 
 
@@ -7219,19 +7214,19 @@ footnotes:
 **לְדָוִד** יְהֹוָה אוֹרִי וְיִשְׁעִי מִמִּי אִירָא יְהֹוָה מָעוֹז חַיַּי מִמִּי אֶפְחָד: בִּקְ֒רֹב עָלַי מְרֵעִים לֶאֱכֹל אֶת בְּשָׂרִי צָרַי וְאֹיְ֒בַי לִי הֵֽמָּה כָשְׁ֒לוּ וְנָפָֽלוּ: אִם תַּחֲנֶה עָלַי מַחֲנֶה לֺא יִירָא לִבִּי אִם תָּקוּם עָלַי מִלְחָמָה בְּזֹאת אֲנִי בוֹטֵֽחַ: אַחַת שָׁאַֽלְתִּי מֵאֵת יְהֹוָה אוֹתָהּ אֲבַקֵּשׁ שִׁבְתִּי בְּבֵית יְהֹוָה כָּל יְמֵי חַיַּי לַחֲזוֹת בְּנֹֽעַם יְהֹוָה וּלְבַקֵּר בְּהֵיכָלוֹ: כִּי יִצְפְּ֒נֵֽנִי בְּסֻכֹּה בְּיוֹם רָעָה יַסְתִּרֵֽנִי בְּסֵֽתֶר אָהֳלוֹ בְּצוּר יְרוֹמְ֒מֵֽנִי: וְעַתָּה יָרוּם רֹאשִׁי עַל אֹיְ֒בַי סְבִיבוֹתָי וְאֶזְבְּחָה בְאָהֳלוֹ זִבְחֵי תְרוּעָה אָשִֽׁירָה וַאֲזַמְּ֒רָה לַיהוָֹה: שְׁמַע יְהֹוָה קוֹלִי אֶקְרָא וְחָנֵּֽנִי וַעֲנֵֽנִי: לְךָ אָמַר לִבִּי בַּקְּ֒שׁוּ פָנָי אֶת פָּנֶֽיךָ יְהֹוָה אֲבַקֵּשׁ: אַל תַּסְתֵּר פָּנֶֽיךָ מִמֶּֽנִּי אַל תַּט בְּאַף עַבְדֶּֽךָ עֶזְרָתִי הָיִֽיתָ אַל תִּטְּ֒שֵֽׁנִי וְאַל תַּעַזְבֵֽנִי אֱלֺהֵי יִשְׁעִי: כִּי אָבִי וְאִמִּי עֲזָבֽוּנִי וַיהוָֹה יַאַסְפֵֽנִי: הוֹרֵֽנִי יְהֹוָה דַּרְכֶּֽךָ וּנְחֵֽנִי בְּאֹֽרַח מִישׁוֹר לְמַֽעַן שׁוֹרְ֒רָי: אַל תִּתְּ֒נֵֽנִי בְּנֶֽפֶשׁ צָרָי כִּי קָֽמוּ בִי עֵֽדֵי שֶֽׁקֶר וִיפֵֽחַ חָמָס: לוּלֵא הֶאֱמַֽנְתִּי לִרְאוֹת בְּטוּב יְהֹוָה בְּאֶֽרֶץ חַיִּים: קַוֵּה אֶל יְהֹוָה חֲזַק וְיַאֲמֵץ לִבֶּךָ וְקַוֵּה אֶל יְהֹוָה:
 
 
-By David: Adonoy is my light and my salvation, whom shall I fear? Adonoy is the strength¹ of my life, of whom shall I be afraid? When evildoers approach me to devour my flesh— my tormentors and my foes they stumble and fall. If an army should encamp against me, my heart would not fear; if war were to rise against me, in this² I trust. One thing I request of Adonoy, [only] that shall I seek, that I may dwell³ 40b in the House of Adonoy all the days of my life, to behold the pleasantness of Adonoy, and to meditate in His Sanctuary. For He will hide me in His Tabernacle⁴ on the day of distress, He will conceal me in the shelter of His Tent, upon a rock He will lift me. And now my head is raised high above my enemies around me;⁵ and I will offer in His Tent, sacrifices accompanied by trumpets of joy; I will sing and chant to Adonoy. Adonoy, hear my voice⁶ when I call; be gracious to me and answer me. Of You, my heart has said, Seek My Presence; Your Presence, Adonoy I will seek. Conceal not Your Presence from me, do not turn away Your servant in anger. You have been my help; neither cast me off nor abandon me, God of my deliverance. When my father and mother abandon⁷ me, Adonoy will gather me up. Adonoy, teach me Your way, and lead me in the path of uprightness, because of my watchers.⁸ Do not deliver me to the will of my tormentors, for false witnesses have risen against me, who breathe violence. Had I not believed⁹ that I would see the goodness of Adonoy in the land of living.¹⁰ holds that it refers to the World-to-Come; and Malbim says that it refers to Eretz Yisroel. Hope to Adonoy, be strong and He will give you courage; and hope to Adonoy.
+By David: Adonoy is my light and my salvation, whom shall I fear? Adonoy is the strength¹ of my life, of whom shall I be afraid? When evildoers approach me to devour my flesh— my tormentors and my foes they stumble and fall. If an army should encamp against me, my heart would not fear; if war were to rise against me, in this² I trust. One thing I request of Adonoy, [only] that shall I seek, that I may dwell³ in the House of Adonoy all the days of my life, to behold the pleasantness of Adonoy, and to meditate in His Sanctuary. For He will hide me in His Tabernacle⁴ on the day of distress, He will conceal me in the shelter of His Tent, upon a rock He will lift me. And now my head is raised high above my enemies around me;⁵ and I will offer in His Tent, sacrifices accompanied by trumpets of joy; I will sing and chant to Adonoy. Adonoy, hear my voice⁶ when I call; be gracious to me and answer me. Of You, my heart has said, Seek My Presence; Your Presence, Adonoy I will seek. Conceal not Your Presence from me, do not turn away Your servant in anger. You have been my help; neither cast me off nor abandon me, God of my deliverance. When my father and mother abandon⁷ me, Adonoy will gather me up. Adonoy, teach me Your way, and lead me in the path of uprightness, because of my watchers.⁸ Do not deliver me to the will of my tormentors, for false witnesses have risen against me, who breathe violence. Had I not believed⁹ that I would see the goodness of Adonoy in the land of living.¹⁰ Hope to Adonoy, be strong and He will give you courage; and hope to Adonoy.
 
 footnotes:
 ¹ Rav S.R. Hirsch translates, “Adonoy is the source of my life’s strength,” thus David declares that God is the fount from which his life derives its power to resist all foes.
 ² David says that he trusts in the declaration stated in the opening verse, “Adonoy is my light and my salvation; whom shall I fear?—Rashi, Radak
-³ The literal translation of שבתי is “my sitting.” The Talmud states that “no man may ‘sit’ in the courtyard of the Temple except for the kings of the House of David.”—Maseches Sotah
+³ The literal translation of שבתי is “my sitting.” The Talmud states that “no man may ‘sit’ in the courtyard of the Temple except for the kings of the House of David.”—Maseches Sotah 40b
 ⁴ The Vilna Gaon comments that all the commandments pertaining to Succos are implied in this verse and the next.
 ⁵ David declares, “Because I look up to God in every aspect of my existence, I am so exalted that no enemy can harm me.—S.R. Hirsch
 ⁶ This verse alludes to Rosh Hashana and Yom Kippur. “Hear my voice,” refers to Rosh Hashana when we sound the shofar. The word “my voice (sound)” refers to the “voice” of the shofar. “When I call” refers to Yom Kippur, about which Isaiah (55:6) said, “call to Him when He is near.”—Siddur HaGra
 ⁷ Even if I were so depraved that my own mother and father would abandon me to my own devices, God would still gather me up and believe in my ability to mend my ways.—S.R. Hirsch
 ⁸ I.e., his enemies. David asks for Divine help that he be saved even from the mere semblance of wrongdoing so that his foes should not be able to rejoice over his faults.—S.R. Hirsch
 ⁹ “These false witnesses would have destroyed me had I not believed that I would see the goodness of God in the land of the living.”—Rashi, Radak
-¹⁰ There are various interpretations of the “Land of the living.” Some hold that it refers to the present world in which we live—Metsudas Tzion; Ramban
+¹⁰ There are various interpretations of the “Land of the living.” Some hold that it refers to the present world in which we live—Metsudas Tzion; Ramban holds that it refers to the World-to-Come; and Malbim says that it refers to Eretz Yisroel.
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, LeDavid 3
@@ -7242,10 +7237,10 @@ footnotes:
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ####### Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, LeDavid 4
@@ -7299,10 +7294,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -7425,10 +7420,10 @@ Rabbi Eliezer said on behalf of Rabbi Chanina: the disciples of the wise increas
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ######## Siddur Ashkenaz, Weekday, Shacharit, Concluding Prayers, Korbanot (Israel), Mourner's Kaddish 2
@@ -7482,10 +7477,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -7972,7 +7967,7 @@ footnotes:
 **אַשְׁרֵי** יוֹשְׁ֒בֵי בֵיתֶֽךָ עוֹד יְהַלְלֽוּךָ סֶּֽלָה: אַשְׁרֵי הָעָם שֶׁכָּֽכָה לּוֹ אַשְׁרֵי הָעָם שֶׁיְהֹוָה אֱלֹהָיו: תְּהִלָּה לְדָוִד אֲרוֹמִמְךָ אֱלוֹהַי הַמֶּֽלֶךְ וַאֲבָרְ֒כָה שִׁמְךָ לְעוֹלָם וָעֶד: בְּכָל־יוֹם אֲבָרְ֒כֶֽךָּ וַאֲהַלְלָה שִׁמְךָ לְעוֹלָם וָעֶד: גָּדוֹל יְהֹוָה וּמְהֻלָּל מְאֹד וְלִגְדֻלָּתוֹ אֵין חֵֽקֶר: דּוֹר לְדוֹר יְשַׁבַּח מַעֲשֶׂיךָ וּגְבוּרֹתֶֽיךָ יַגִּֽידוּ: הֲדַר כְּבוֹד הוֹדֶֽךָ וְדִבְרֵי נִפְלְ֒אֹתֶֽיךָ אָשִֽׂיחָה: וֶעֱזוּז נוֹרְ֒אֹתֶֽיךָ יֹאמֵרוּ וּגְדֻלָּתְ֒ךָ אֲסַפְּ֒רֶֽנָּה: זֵֽכֶר רַב־טוּבְ֒ךָ יַבִּֽיעוּ וְצִדְקָתְ֒ךָ יְרַנֵּֽנוּ: חַנּוּן וְרַחוּם יְהֹוָה אֶֽרֶךְ אַפַּֽיִם וּגְדָל־חָֽסֶד: טוֹב־יְהֹוָה לַכֹּל וְרַחֲמָיו עַל־כָּל־מַעֲשָׂיו: יוֹדֽוּךָ יְהֹוָה כָּל־מַעֲשֶֽׂיךָ וַחֲסִידֶֽיךָ יְבָרְ֒כֽוּכָה: כְּבוֹד מַלְכוּתְ֒ךָ יֹאמֵרוּ וּגְבוּרָתְ֒ךָ יְדַבֵּֽרוּ: לְהוֹדִֽיעַ לִבְנֵי הָאָדָם גְּבוּרֹתָיו וּכְבוֹד הֲדַר מַלְכוּתוֹ: מַלְכוּתְ֒ךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשַׁלְתְּ֒ךָ בְּכָל־דּוֹר וָדֹר: סוֹמֵךְ יְהֹוָה לְכָל־הַנֹּפְ֒לִים וְזוֹקֵף לְכָל־הַכְּ֒פוּפִים: עֵינֵי־כֹל אֵלֶֽיךָ יְשַׂבֵּֽרוּ וְאַתָּה נוֹתֵן־לָהֶם אֶת־אָכְלָם בְּעִתּוֹ: פּוֹתֵֽחַ אֶת־יָדֶֽךָ וּמַשְׂבִּֽיעַ לְכָל־חַי רָצוֹן: צַדִּיק יְהֹוָה בְּכָל־דְּרָכָיו וְחָסִיד בְּכָל־מַעֲשָׂיו: קָרוֹב יְהֹוָה לְכָל־קֹרְ֒אָיו לְכֹל אֲשֶׁר יִקְרָאֻֽהוּ בֶאֱמֶת: רְצוֹן־יְרֵאָיו יַעֲשֶׂה וְאֶת־שַׁוְעָתָם יִשְׁמַע וְיוֹשִׁיעֵם: שׁוֹמֵר יְהֹוָה אֶת־כָּל־אֹהֲבָיו וְאֵת כָּל־הָרְ֒שָׁעִים יַשְׁמִיד: תְּהִלַּת יְהֹוָה יְדַבֶּר פִּי וִיבָרֵךְ כָּל־בָּשָׂר שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד: וַאֲנַֽחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־עוֹלָם הַלְ֒לוּיָהּ:
 
 
-Fortunate are those who dwell in Your house;¹ may they continue to praise You, Selah.² Fortunate is the people whose lot is thus; fortunate is the people for whom Adonoy is their God.³ A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever. Every day I will bless You⁴ and extol Your Name forever and ever. Adonoy is great and highly extolled, and His greatness is unfathomable. One generation to another will praise Your works, and Your mighty acts they will declare. The splendor of Your glorious majesty, and the words⁵ of Your wonders I will speak. Of Your awesome might, they⁶ will speak, and Your greatness I will recount. Mention of Your bountifulness they will express, and in Your righteousness joyfully exult. Adonoy is gracious and merciful,⁷ slow to anger and great in kindliness. Adonoy is good to all, His mercy encompasses all His works. All Your works will thank You, Adonoy, and Your pious ones will bless You.⁸ Of the honor of Your kingship, they will speak, and Your might they will declare. To reveal to men His mighty acts, and the glorious splendor of His kingship. Your kingship is the kingship for all times, and Your dominion is in every generation. Adonoy supports all the fallen, and straightens all the bent. The eyes of all look expectantly to You, and You give them their food at its proper time. You open Your hand and satisfy the desire of every living being. Adonoy is just in all His ways and benevolent in all His deeds.⁹ Adonoy is near to all who call upon Him, to all who call upon Him in truth.¹⁰ by those who call upon Him in truth, who truly mean to have God enter into their lives.—*S.R. Hirsch* The will of those who fear Him, He fulfills; He hears their cry and delivers them.¹¹ all who cry unto Him in truth. He *answers* those who fear Him, who subject their desires to His will.—*Siach Yitzchok* Adonoy watches over all those who love Him, and will destroy all the wicked. Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever. And we will bless God from now forever. Praise God.¹² the word הללויה is not connected to the preceding verse.
+Fortunate are those who dwell in Your house;¹ may they continue to praise You, Selah.² Fortunate is the people whose lot is thus; fortunate is the people for whom Adonoy is their God.³ A praise by David! I will exalt You, my God, the King, and bless Your Name forever and ever. Every day I will bless You⁴ and extol Your Name forever and ever. Adonoy is great and highly extolled, and His greatness is unfathomable. One generation to another will praise Your works, and Your mighty acts they will declare. The splendor of Your glorious majesty, and the words⁵ of Your wonders I will speak. Of Your awesome might, they⁶ will speak, and Your greatness I will recount. Mention of Your bountifulness they will express, and in Your righteousness joyfully exult. Adonoy is gracious and merciful,⁷ slow to anger and great in kindliness. Adonoy is good to all, His mercy encompasses all His works. All Your works will thank You, Adonoy, and Your pious ones will bless You.⁸ Of the honor of Your kingship, they will speak, and Your might they will declare. To reveal to men His mighty acts, and the glorious splendor of His kingship. Your kingship is the kingship for all times, and Your dominion is in every generation. Adonoy supports all the fallen, and straightens all the bent. The eyes of all look expectantly to You, and You give them their food at its proper time. You open Your hand and satisfy the desire of every living being. Adonoy is just in all His ways and benevolent in all His deeds.⁹ Adonoy is near to all who call upon Him, to all who call upon Him in truth.¹⁰ The will of those who fear Him, He fulfills; He hears their cry and delivers them.¹¹ Adonoy watches over all those who love Him, and will destroy all the wicked. Praise of Adonoy, my mouth will declare and all flesh will bless His holy Name forever and ever. And we will bless God from now forever. Praise God.¹²
 
 footnotes:
 ¹ This verse referred to the Kohanim and the Levites who served (dwelt) in the Holy Temple (Your House); it is at all times applicable to scholars and devout men who study and pray in houses of worship and study.
@@ -7984,9 +7979,9 @@ footnotes:
 ⁷ He is gracious in bestowing reward and merciful in punishment.—Siach Yitzchok
 ⁸ Your works, which are the cause of your being thanked by sensitive people; similarly, cause your pious ones to bless You.—based on S.R. Hirsch.
 ⁹ The penalties for transgressions are just, but God is gracious in the actual punishment inflicted on the sinner.—Siddur HaGra
-¹⁰ He is near to all who call upon Him, but His nearness can be perceived only
-¹¹ While God hears
-¹² Psalms 115:18. You should pause between עולם and הללויה. Similarly, in all the Psalms,
+¹⁰ He is near to all who call upon Him, but His nearness can be perceived only by those who call upon Him in truth, who truly mean to have God enter into their lives.—S.R. Hirsch
+¹¹ While God hears all who cry unto Him in truth. He answers those who fear Him, who subject their desires to His will.—Siach Yitzchok
+¹² Psalms 115:18. You should pause between עולם and הללויה. Similarly, in all the Psalms, the word הללויה is not connected to the preceding verse.
 
 
 ###### Siddur Ashkenaz, Weekday, Minchah, Ashrei 2
@@ -8008,10 +8003,10 @@ footnotes:
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ###### Siddur Ashkenaz, Weekday, Minchah, Ashrei 4
@@ -8062,10 +8057,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -8112,10 +8107,10 @@ When I proclaim Adonoy’s Name attribute greatness to our God.
 אֲדֹנָי שְׂפָתַי תִּפְתָּח וּפִי יַגִּיד תְּהִלָּתֶֽךָ:
 
 
-My Master,¹ it means “my Master”, i.e., it is a personal declaration of the person uttering it. When it is spelled *Yud-Hey-Vov-Hey,* it indicates God as the Creator of all.—*Avudraham* open my lips, and my mouth will declare Your praise.²
+My Master,¹ open my lips, and my mouth will declare Your praise.²
 
 footnotes:
-¹ When God’s name is spelled Alef-Daled-Nun-Yud
+¹ When God’s name is spelled Alef-Daled-Nun-Yud it means “my Master”, i.e., it is a personal declaration of the person uttering it. When it is spelled Yud-Hey-Vov-Hey, it indicates God as the Creator of all.—Avudraham
 ² Psalms 51:17.
 
 
@@ -8127,10 +8122,10 @@ footnotes:
 **בָּרוּךְ** אַתָּה יְהֹוָה אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא אֵל עֶלְיוֹן גּוֹמֵל חֲסָדִים טוֹבִים וְקוֹנֵה הַכֹּל וְזוֹכֵר חַסְדֵי אָבוֹת וּמֵבִיא גוֹאֵל לִבְנֵי בְנֵיהֶם לְמַֽעַן שְׁמוֹ בְּאַהֲבָה:
 
 
-Blessed³ contains *eighteen* expressions of praise which parallel the *Eighteen* Benedictions. are You, Adonoy, our God, and God of our fathers, God of Abraham, God of Isaac, and God of Jacob, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children’s children, for the sake of His Name, with love.
+Blessed³ are You, Adonoy, our God, and God of our fathers, God of Abraham, God of Isaac, and God of Jacob, the Almighty, the Great, the Powerful, the Awesome, most high Almighty, Who bestows beneficent kindness, Who possesses everything, Who remembers the piety of the Patriarchs, and Who brings a redeemer to their children’s children, for the sake of His Name, with love.
 
 footnotes:
-³ The first blessing of Shemoneh Esrei
+³ The first blessing of Shemoneh Esrei contains eighteen expressions of praise which parallel the Eighteen Benedictions.
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Patriarchs 5
@@ -8166,11 +8161,11 @@ footnotes:
 מֶֽלֶךְ עוֹזֵר וּמוֹשִֽׁיעַ וּמָגֵן: בָּרוּךְ אַתָּה יְהֹוָה מָגֵן אַבְרָהָם:
 
 
-King, Helper, and Deliverer and Shield.⁵ in all the fortunes of life by giving us the necessary energy and talents to succeed. He *delivers* us from both moral and physical suffering, and He *shields* us by keeping tragedy and evil influences from us. Blessed are You, Adonoy, Shield of Abraham.⁶ called “Avos” (Patriarchs). And here too we bend our knees and bow when saying, “Blessed are You.” The major theme of this section is to praise God as “the Great”, as manifested in the Divine protection and providence He gave to the Patriarchs, of whom Abraham was the first.—*Vilna Gaon*
+King, Helper, and Deliverer and Shield.⁵ Blessed are You, Adonoy, Shield of Abraham.⁶
 
 footnotes:
-⁵ God is a helper
-⁶ These words complete the first blessing of Shemoneh Esrei
+⁵ God is a helper in all the fortunes of life by giving us the necessary energy and talents to succeed. He delivers us from both moral and physical suffering, and He shields us by keeping tragedy and evil influences from us.
+⁶ These words complete the first blessing of Shemoneh Esrei called “Avos” (Patriarchs). And here too we bend our knees and bow when saying, “Blessed are You.” The major theme of this section is to praise God as “the Great”, as manifested in the Divine protection and providence He gave to the Patriarchs, of whom Abraham was the first.—Vilna Gaon
 
 
 
@@ -8184,12 +8179,12 @@ footnotes:
 **אַתָּה גִבּוֹר** לְעוֹלָם אֲדֹנָי מְחַיֶּה מֵתִים אַתָּה רַב לְהוֹשִֽׁיעַ:
 
 
-You are mighty forever,⁷ my Master; You are the Resurrector of the dead⁸ the Powerful One⁹ called “Gevuros” (Might) and its major theme is to praise God as “the Mighty One.” Who alone restores man to life, health, freedom, and well-being.—*Vilna Gaon* to deliver us.
+You are mighty forever,⁷ my Master; You are the Resurrector of the dead⁸ the Powerful One⁹ to deliver us.
 
 footnotes:
 ⁷ God’s rule of the world is permanent and perpetual.—Kuzari
 ⁸ This is the emphatic expression of our belief in the immortality of the soul.—Kuzari
-⁹ This passage begins the section of Shemoneh Esrei
+⁹ This passage begins the section of Shemoneh Esrei called “Gevuros” (Might) and its major theme is to praise God as “the Mighty One.” Who alone restores man to life, health, freedom, and well-being.—Vilna Gaon
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Divine Might 2
@@ -8233,10 +8228,10 @@ He causes the dew to descend.
 מַשִּׁיב הָרֽוּחַ וּמוֹרִיד הַגֶּֽשֶׁם:
 
 
-Causer of the wind to blow and of the rain to fall.¹⁰ 2a): “There are three ׳keys’ which God retains in His own hands and does not entrust to any emissary: the key to rain, the key to childbirth, and the key to the resurrection of the dead.”
+Causer of the wind to blow and of the rain to fall.¹⁰
 
 footnotes:
-¹⁰ God’s might is as much manifested in causing the rain as it is in reviving the dead. In fact the Talmud (Maseches Taanis 7a) declares in the name of Rabbi Avohu: “The day when rain falls is greater than the day of the resurrection of the dead.” Rabbi Yochanan said, (Ibid,
+¹⁰ God’s might is as much manifested in causing the rain as it is in reviving the dead. In fact the Talmud (Maseches Taanis 7a) declares in the name of Rabbi Avohu: “The day when rain falls is greater than the day of the resurrection of the dead.” Rabbi Yochanan said, (Ibid, 2a): “There are three ׳keys’ which God retains in His own hands and does not entrust to any emissary: the key to rain, the key to childbirth, and the key to the resurrection of the dead.”
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Divine Might 6
@@ -8258,10 +8253,10 @@ footnotes:
 מְכַלְכֵּל חַיִּים בְּחֶֽסֶד מְחַיֵּה מֵתִים בְּרַחֲמִים רַבִּים סוֹמֵךְ נוֹפְ֒לִים וְרוֹפֵא חוֹלִים וּמַתִּיר אֲסוּרִים וּמְקַיֵּם אֱמוּנָתוֹ לִישֵׁנֵי עָפָר, מִי כָמֽוֹךָ בַּֽעַל גְּבוּרוֹת וּמִי דּֽוֹמֶה לָּךְ מֶֽלֶךְ מֵמִית וּמְחַיֶּה וּמַצְמִֽיחַ יְשׁוּעָה:
 
 
-Sustainer of the living with kindliness, Resurrector of the dead¹¹ writes that the three following praises represent various examples of how God restores life to those who arc near death. When a person falls (either physically or morally) he is often near death; thus, when God supports the fallen he restores their lives. When a person is sick, he often faces death, so when God heals the sick He restores their lives. A person who is imprisoned—i.e., confined—is like dead; thus when God releases the imprisoned He restores their lives. with great mercy, Supporter of the fallen, and Healer of the sick, and Releaser of the imprisoned, and Fulfiller of His faithfulness to those who sleep in the dust.¹² Who is like You, Master of mighty deeds, and who can be compared to You? King Who causes death and restores life, and causes deliverance to sprout forth.¹³
+Sustainer of the living with kindliness, Resurrector of the dead¹¹ with great mercy, Supporter of the fallen, and Healer of the sick, and Releaser of the imprisoned, and Fulfiller of His faithfulness to those who sleep in the dust.¹² Who is like You, Master of mighty deeds, and who can be compared to You? King Who causes death and restores life, and causes deliverance to sprout forth.¹³
 
 footnotes:
-¹¹ The most extraordinary manifestation of God’s might—to our perception—is when He restores the dead to life. Avudraham
+¹¹ The most extraordinary manifestation of God’s might—to our perception—is when He restores the dead to life. Avudraham writes that the three following praises represent various examples of how God restores life to those who arc near death. When a person falls (either physically or morally) he is often near death; thus, when God supports the fallen he restores their lives. When a person is sick, he often faces death, so when God heals the sick He restores their lives. A person who is imprisoned—i.e., confined—is like dead; thus when God releases the imprisoned He restores their lives.
 ¹² Just as God shows His faithfulness to the living, so too will He keep faith with the dead who lie in the dust. Others say that “Those who sleep in the dust” refers to the Patriarchs; God will remember the oath He made to them and keep His promises to them.—Avudraham
 ¹³ Deliverance will “grow” in stages rather than all at once.
 
@@ -8296,10 +8291,10 @@ footnotes:
 וְנֶאֱמָן אַתָּה לְהַחֲיוֹת מֵתִים: בָּרוּךְ אַתָּה יְהֹוָה מְחַיֵּה הַמֵּתִים:
 
 
-And You are faithful¹⁴ says the blessing of “Resurrector of the dead,” the Jew responds, “Amein” even though he has not seen God restore the dead to life; when the *Chazzan* says the blessing “Redeemer of Israel,” he responds “Amein”, even though he has not yet been delivered; and when the *Chazzan* says the blessing “Builder of Jerusalem,” he responds “Amein” even though Jerusalem has not yet been rebuilt.—*Midrash Tanchuma* to restore the dead to life. Blessed are You, Adonoy, Resurrector of the dead.
+And You are faithful¹⁴ to restore the dead to life. Blessed are You, Adonoy, Resurrector of the dead.
 
 footnotes:
-¹⁴ How remarkable is the Jew’s conviction of God’s faithfulness. When the Chazzan
+¹⁴ How remarkable is the Jew’s conviction of God’s faithfulness. When the Chazzan says the blessing of “Resurrector of the dead,” the Jew responds, “Amein” even though he has not seen God restore the dead to life; when the Chazzan says the blessing “Redeemer of Israel,” he responds “Amein”, even though he has not yet been delivered; and when the Chazzan says the blessing “Builder of Jerusalem,” he responds “Amein” even though Jerusalem has not yet been rebuilt.—Midrash Tanchuma
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Divine Might 11
@@ -8335,10 +8330,10 @@ You are holy and Your Name is holy and holy beings praise You every day, forever
 בָּרוּךְ אַתָּה יְהֹוָה הָאֵל הַקָּדוֹשׁ:
 
 
-Blessed are You, Adonoy, the Almighty, the Holy One.¹⁹ called *Kedushah* (Holiness) which emphasizes that God is indeed awesome.
+Blessed are You, Adonoy, the Almighty, the Holy One.¹⁹
 
 footnotes:
-¹⁹ This blessing completes the section of Shemoneh Esrei
+¹⁹ This blessing completes the section of Shemoneh Esrei called Kedushah (Holiness) which emphasizes that God is indeed awesome.
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Holiness of God 3
@@ -8526,10 +8521,10 @@ footnotes:
 **לְדוֹר** וָדוֹר נַגִּיד גָּדְלֶֽךָ וּלְנֵֽצַח נְצָחִים קְדֻשָּׁתְךָ נַקְדִּישׁ וְשִׁבְחֲךָ אֱלֹהֵֽינוּ מִפִּֽינוּ לֹא יָמוּשׁ לְעוֹלָם וָעֶד כִּי אֵל מֶֽלֶךְ גָּדוֹל וְקָדוֹשׁ אָֽתָּה: בָּרוּךְ אַתָּה יְהֹוָה הָאֵל הַקָּדוֹשׁ: בעשי"ת מסיים: בָּרוּךְ אַתָּה יְהֹוָה הַמֶּֽלֶךְ הַקָּדוֹשׁ:
 
 
-From generation to generation we will declare Your greatness, and to all eternity, we will sanctify Your holiness, and Your praise, our God, will not depart from our mouth forever and ever; because You are the Almighty Who is King; Great, and Holy. Blessed are You, Adonoy, the Almighty, the Holy One.¹⁹ called *Kedushah* (Holiness) which emphasizes that God is indeed awesome.
+From generation to generation we will declare Your greatness, and to all eternity, we will sanctify Your holiness, and Your praise, our God, will not depart from our mouth forever and ever; because You are the Almighty Who is King; Great, and Holy. Blessed are You, Adonoy, the Almighty, the Holy One.¹⁹
 
 footnotes:
-¹⁹ This blessing completes the section of Shemoneh Esrei
+¹⁹ This blessing completes the section of Shemoneh Esrei called Kedushah (Holiness) which emphasizes that God is indeed awesome.
 
 
 
@@ -8543,10 +8538,10 @@ footnotes:
 **אַתָּה חוֹנֵן** לְאָדָם דַּֽעַת וּמְלַמֵּד לֶאֱנוֹשׁ בִּינָה: חָנֵּֽנוּ מֵאִתְּ֒ךָ דֵּעָה בִּינָה וְהַשְׂכֵּל: בָּרוּךְ אַתָּה יְהֹוָה חוֹנֵן הַדָּֽעַת:
 
 
-You favor man with perception²⁰ The first six petitions (blessings 4-9) are for our individual needs and well-being: understanding, repentance, forgiveness of sins, deliverance from trouble, from illness, and from want. Though these six petitions are of a personal nature, they voice the needs of all mankind. Note that the worshipper prays for his spiritual needs—knowledge, repentance, and forgiveness before he prays for his physical wants. and teach mankind understanding. Grant us knowledge, understanding and intellect from You. Blessed are You, Adonoy, Grantor of perception.
+You favor man with perception²⁰ and teach mankind understanding. Grant us knowledge, understanding and intellect from You. Blessed are You, Adonoy, Grantor of perception.
 
 footnotes:
-²⁰ The blessing “You favor man with perception” begins the group of thirteen petitions which make up the “intermediate” section of Shemoneh Esrei.
+²⁰ The blessing “You favor man with perception” begins the group of thirteen petitions which make up the “intermediate” section of Shemoneh Esrei. The first six petitions (blessings 4-9) are for our individual needs and well-being: understanding, repentance, forgiveness of sins, deliverance from trouble, from illness, and from want. Though these six petitions are of a personal nature, they voice the needs of all mankind. Note that the worshipper prays for his spiritual needs—knowledge, repentance, and forgiveness before he prays for his physical wants.
 
 
 
@@ -8731,10 +8726,10 @@ dew and rain for a blessing*
 עַל פְּנֵי הָאֲדָמָה וְשַׂבְּ֒עֵֽנוּ מִטּוּבֶֽךָ וּבָרֵךְ שְׁנָתֵֽנוּ כַּשָּׁנִים הַטּוֹבוֹת: בָּרוּךְ אַתָּה יְהֹוָה מְבָרֵךְ הַשָּׁנִים:
 
 
-upon the face of the earth; satisfy us from Your bounty³⁰ bounty”, referring to the bounty of Eretz Yisroel. and bless our year, like the good years. Blessed are You, Adonoy, Blesser of the years.
+upon the face of the earth; satisfy us from Your bounty³⁰ and bless our year, like the good years. Blessed are You, Adonoy, Blesser of the years.
 
 footnotes:
-³⁰ According to the Gaon of Vilna, the petition here reads מטובה, “Satisfy us from its
+³⁰ According to the Gaon of Vilna, the petition here reads מטובה, “Satisfy us from its bounty”, referring to the bounty of Eretz Yisroel.
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Prosperity 7
@@ -8827,11 +8822,11 @@ Blessed are You, Adonoy, King, Lover of righteousness and justice.
 **וְלַמַּלְשִׁינִים** אַל תְּהִי תִקְוָה וְכָל הָרִשְׁעָה כְּרֶֽגַע תֹּאבֵד וְכָל אֹיְבֶֽיךָ מְהֵרָה יִכָּרֵֽתוּ וְהַזֵּדִים מְהֵרָה תְעַקֵּר וּתְשַׁבֵּר וּתְמַגֵּר וְתַכְנִֽיעַ בִּמְהֵרָה בְיָמֵֽינוּ: בָּרוּךְ אַתָּה יְהֹוָה שׁוֹבֵר אֹיְ֒בִים וּמַכְנִֽיעַ זֵדִים:
 
 
-Let there be no hope for informers ³⁴ in Yavneh, according to the text of Shmuel HaKattan, its author (Maseches Berachos 28:b). It is directed against the early Christians who informed against Jews to the Roman authorities after the destruction of the Second Temple, causing them to be put to an excruciatingly painful death. and may all wickedness³⁵,” but “*wickedness*.” This particular prayer is based on the Talmudic interpretation of the verse, “Let sins be terminated on earth and the wicked will be no more” (Psalms 104:36). instantly perish; may all the enemies of Your people³⁶ be swiftly cut off, and may You quickly uproot, crush, rout and subdue the insolent, speedily in our days. Blessed are You, Adonoy, Crusher of enemies. and Subduer of the insolent.
+Let there be no hope for informers ³⁴ and may all wickedness³⁵ instantly perish; may all the enemies of Your people³⁶ be swiftly cut off, and may You quickly uproot, crush, rout and subdue the insolent, speedily in our days. Blessed are You, Adonoy, Crusher of enemies. and Subduer of the insolent.
 
 footnotes:
-³⁴ This petition was added to the original Eighteen Benedictions. It was ordained by Rabban Gamliel and his Bais Din
-³⁵ Not the “wicked
+³⁴ This petition was added to the original Eighteen Benedictions. It was ordained by Rabban Gamliel and his Bais Din in Yavneh, according to the text of Shmuel HaKattan, its author (Maseches Berachos 28:b). It is directed against the early Christians who informed against Jews to the Roman authorities after the destruction of the Second Temple, causing them to be put to an excruciatingly painful death.
+³⁵ Not the “wicked,” but “wickedness.” This particular prayer is based on the Talmudic interpretation of the verse, “Let sins be terminated on earth and the wicked will be no more” (Psalms 104:36).
 ³⁶ The internal enemies of the Jews, against whom this prayer was originally directed, disappeared within a short time.
 
 
@@ -8846,11 +8841,11 @@ footnotes:
 **עַל־הַצַּדִּיקִים** וְעַל־הַחֲסִידִים וְעַל־זִקְנֵי עַמְּ֒ךָ בֵּית יִשְׂרָאֵל וְעַל פְּלֵיטַת סוֹפְ֒רֵיהֶם וְעַל גֵּרֵי הַצֶּֽדֶק וְעָלֵֽינוּ יֶהֱמוּ רַחֲמֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וְתֵן שָׂכָר טוֹב לְכָל הַבּוֹטְ֒חִים בְּשִׁמְךָ בֶּאֱמֶת וְשִׂים חֶלְקֵֽנוּ עִמָּהֶם לְעוֹלָם וְלֹא נֵבוֹשׁ כִּי בְךָ בָּטָֽחְנוּ: בָּרוּךְ אַתָּה יְהֹוָה מִשְׁעָן וּמִבְטָח לַצַּדִּיקִים:
 
 
-May Your mercy be aroused, Adonoy our God, upon the righteous,³⁷ 17b upon the pious, upon the elders of Your people, Israel, upon the remnant of their scholars, upon the true proselytes and upon us. Grant bountiful reward to all who trust in Your Name in truth;³⁸Your Name will *trust* in You” (Psalms 9:11). These men who perceive God’s ways with undistorted clarity are of the highest caliber. They see God’s hand guiding the world and they know with certainty that He directs all.—*Avudraham, Malbim* and place our lot among them, and may we never be put to shame,³⁹ for we have put our trust in You. Blessed are You, Adonoy, Support and Trust of the righteous.
+May Your mercy be aroused, Adonoy our God, upon the righteous,³⁷ upon the pious, upon the elders of Your people, Israel, upon the remnant of their scholars, upon the true proselytes and upon us. Grant bountiful reward to all who trust in Your Name in truth;³⁸ and place our lot among them, and may we never be put to shame,³⁹ for we have put our trust in You. Blessed are You, Adonoy, Support and Trust of the righteous.
 
 footnotes:
-³⁷ The prayer for the righteous follows the prayer against the wicked, following the same sequence of the Psalmist’s verse, “And all the pride of the wicked, I shall cut down; exalted will be the pride of the righteous” (75:11).—Talmud, Maseches Megillah
-³⁸ As King David said, “Those knowing
+³⁷ The prayer for the righteous follows the prayer against the wicked, following the same sequence of the Psalmist’s verse, “And all the pride of the wicked, I shall cut down; exalted will be the pride of the righteous” (75:11).—Talmud, Maseches Megillah 17b
+³⁸ As King David said, “Those knowing Your Name will trust in You” (Psalms 9:11). These men who perceive God’s ways with undistorted clarity are of the highest caliber. They see God’s hand guiding the world and they know with certainty that He directs all.—Avudraham, Malbim
 ³⁹ The worshiper begs to be saved from the inner catastrophe of feeling that his trust in God has been in vain.—Pesher Dovor
 
 
@@ -8865,10 +8860,10 @@ footnotes:
 **וְלִירוּשָׁלַֽיִם** עִירְ֒ךָ בְּרַחֲמִים תָּשׁוּב וְתִשְׁכּוֹן בְּתוֹכָהּ כַּאֲשֶׁר דִּבַּֽרְתָּ וּבְנֵה אוֹתָהּ בְּקָרוֹב בְּיָמֵֽינוּ בִּנְיַן עוֹלָם וְכִסֵּא דָוִד מְהֵרָה לְתוֹכָהּ תָּכִין:
 
 
-And return in mercy to Jerusalem,⁴⁰ 17b Your city, and dwell therein as You have spoken; and rebuild it soon, in our days, as an everlasting structure, and may You speedily establish the throne of David therein.
+And return in mercy to Jerusalem,⁴⁰ Your city, and dwell therein as You have spoken; and rebuild it soon, in our days, as an everlasting structure, and may You speedily establish the throne of David therein.
 
 footnotes:
-⁴⁰ The “pride of the righteous will be exalted” in the restored city of Jerusalem. Hence in this blessing we plead for the reconstruction of Jerusalem, as it is stated, “Pray for the peace of Jerusalem; may they who love You have peace” (Psalms 122:6)—Maseches Megillah
+⁴⁰ The “pride of the righteous will be exalted” in the restored city of Jerusalem. Hence in this blessing we plead for the reconstruction of Jerusalem, as it is stated, “Pray for the peace of Jerusalem; may they who love You have peace” (Psalms 122:6)—Maseches Megillah 17b
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Rebuilding Jerusalem 2
@@ -8920,10 +8915,10 @@ Blessed are You, Adonoy, Builder of Jerusalem.
 **אֶת־צֶֽמַח** דָּוִד עַבְדְּ֒ךָ מְהֵרָה תַצְמִֽיחַ וְקַרְנוֹ תָּרוּם בִּישׁוּעָתֶֽךָ כִּי לִישׁוּעָתְ֒ךָ קִוִּֽינוּ כָּל הַיּוֹם: בָּרוּךְ אַתָּה יְהֹוָה מַצְמִֽיחַ קֶֽרֶן יְשׁוּעָה:
 
 
-Speedily cause the sprout of David,⁴¹ 18a Your servant, to flourish and exalt his power with Your deliverance. We hope all day for Your deliverance. Blessed are You, Adonoy, Who causes the power of salvation to sprout.
+Speedily cause the sprout of David,⁴¹ Your servant, to flourish and exalt his power with Your deliverance. We hope all day for Your deliverance. Blessed are You, Adonoy, Who causes the power of salvation to sprout.
 
 footnotes:
-⁴¹ The prayer for the Messiah, descendant of David, follows the prayer for Jerusalem, following the sequence of Hosea’s prophecy (3:5), “Afterward, the Children of Israel will return to Jerusalem and seek Adonoy their God, and David their King “—Masechcas Megillah
+⁴¹ The prayer for the Messiah, descendant of David, follows the prayer for Jerusalem, following the sequence of Hosea’s prophecy (3:5), “Afterward, the Children of Israel will return to Jerusalem and seek Adonoy their God, and David their King “—Masechcas Megillah 18a
 
 
 
@@ -8991,12 +8986,12 @@ for You hear the prayers of Your people, Israel, with compassion. Blessed are Yo
 **רְצֵה** יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּ֒ךָ יִשְׂרָאֵל וּבִתְפִלָּתָם וְהָשֵׁב אֶת הָעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ וְאִשֵּׁי יִשְׂרָאֵל וּתְפִלָּתָם בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ:
 
 
-Be pleased,⁴⁴ Adonoy, our God, with Your people, Israel, and their prayer;⁴⁵ and restore the service to the Holy of Holies in Your abode, and the fire-offerings⁴⁶ (priests) every day following the morning fire-offering.—*Maseches Berachos* 11b of Israel; and accept their prayer, lovingly and willingly. And may You always find pleasure with the service of Your people, Israel.
+Be pleased,⁴⁴ Adonoy, our God, with Your people, Israel, and their prayer;⁴⁵ and restore the service to the Holy of Holies in Your abode, and the fire-offerings⁴⁶ of Israel; and accept their prayer, lovingly and willingly. And may You always find pleasure with the service of Your people, Israel.
 
 footnotes:
 ⁴⁴ The three concluding benedictions are known as the benedictions of thanksgiving. They consist of prayers for the re-establishment of God’s service at Jerusalem; thanksgiving for God’s daily wonders in our behalf; and a prayer for peace and prosperity.
 ⁴⁵ In the previous blessings the first person was used: “Heal us,” “Have mercy on us,” whereas here the third person is used: “Their prayer,” “Accept their prayer.” In order to achieve a level in which we will be a source of pleasure to God, we must possess greater merit than what we as individuals can claim. We therefore ask God to take pleasure in the entire people of Israel among whom there are pious and righteous individuals who possess great merit, and we ask Him to accept “their prayer” with love and satisfaction.—Siach Yitzchok
-⁴⁶ The prayer “Be pleased” in a different form was recited by the Kohanim
+⁴⁶ The prayer “Be pleased” in a different form was recited by the Kohanim (priests) every day following the morning fire-offering.—Maseches Berachos 11b
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Temple Service 2
@@ -9084,10 +9079,10 @@ footnotes:
 כשיגיע שליח צבור למודים וכורע כל העם שוחין ואומרין הודאה קטנה המתחלת כמו כן במודים. שאין דרך העבד להודות לרבו ולומר לו אדוני אתה על ידי שליח אלא כל אדם צריך לקבל בפיו עול מלכות שמים ואם יקבל על ידי שליח אינה קבלה גמורה שיוכל להכחיש ולומר לא שלחתיו. (אבודרהם)
 
 
-*(When the Chazzan repeats the*Shemoneh Esrei*and says, “Who returns His Divine Presence to Zion”, the congregation responds by saying “Amein” and then the following prayer.⁵¹], and for this reason it is called*Modim D’Rabanan.**)
+*(When the Chazzan repeats the*Shemoneh Esrei*and says, “Who returns His Divine Presence to Zion”, the congregation responds by saying “Amein” and then the following prayer.⁵¹Modim D’Rabanan.*)
 
 footnotes:
-⁵¹ This prayer was ordained by Rav and his colleagues. It is an abstract of several prayers recited by various Rabbis [=Rabanan
+⁵¹ This prayer was ordained by Rav and his colleagues. It is an abstract of several prayers recited by various Rabbis [=Rabanan], and for this reason it is called
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Thanksgiving 4
@@ -9228,10 +9223,10 @@ And all the living shall thank You forever and praise Your Name with sincerity �
 אֱלֹהֵֽינוּ וֵאלֹהֵי אֲבוֹתֵֽינוּ בָּרְ֒כֵֽנוּ בַבְּ֒רָכָה הַמְּ֒שֻׁלֶּֽשֶׁת בַּתּוֹרָה הַכְּ֒תוּבָה עַל יְדֵי משֶׁה עַבְדֶּֽךָ, הָאֲמוּרָה מִפִּי אַהֲרֹן וּבָנָיו כֹּהֲנִים עַם קְדוֹשֶֽׁךָ כָּאָמוּר: יְבָרֶכְ֒ךָ יְהֹוָה וְיִשְׁמְ֒רֶֽךָ: יָאֵר יְהֹוָה פָּנָיו אֵלֶֽיךָ וִיחֻנֶּֽךָּ: יִשָּׂא יְהֹוָה פָּנָיו אֵלֶֽיךָ וְיָשֵׂם לְךָ שָׁלוֹם:
 
 
-Our God, and God of our fathers, bless us with the threefold blessing of the Torah, written by the hand of Moses, Your servant, pronounced from the mouth of Aaron and his sons, the *kohanim,* Your holy people; as it is said: Adonoy bless you and guard you. Adonoy shine His countenance upon you and be gracious unto you. Adonoy turn His countenance toward you and grant you peace.⁵⁵ paraphrases this blessing with the words יכבש כעסו, “May He withhold His anger.”
+Our God, and God of our fathers, bless us with the threefold blessing of the Torah, written by the hand of Moses, Your servant, pronounced from the mouth of Aaron and his sons, the *kohanim,* Your holy people; as it is said: Adonoy bless you and guard you. Adonoy shine His countenance upon you and be gracious unto you. Adonoy turn His countenance toward you and grant you peace.⁵⁵
 
 footnotes:
-⁵⁵ Rashi
+⁵⁵ Rashi paraphrases this blessing with the words יכבש כעסו, “May He withhold His anger.”
 
 
 
@@ -9256,11 +9251,11 @@ Bestow abundant peace upon Israel, Your people, forever. For You are King, the M
 לתענית ציבור: **שִׂים שָׁלוֹם** טוֹבָה וּבְרָכָה חֵן וָחֶֽסֶד וְרַחֲמִים עָלֵֽינוּ וְעַל כָּל־יִשְׂרָאֵל עַמֶּֽךָ. בָּרְ֒כֵֽנוּ אָבִֽינוּ כֻּלָּֽנוּ כְּאֶחָד בְּאוֹר פָּנֶֽיךָ. כִּי בְאוֹר פָּנֶֽיךָ נָתַֽתָּ לָּֽנוּ יְהֹוָה אֱלֹהֵֽינוּ תּוֹרַת חַיִּים וְאַהֲבַת חֶֽסֶד וּצְדָקָה וּבְרָכָה וְרַחֲמִים וְחַיִּים וְשָׁלוֹם. וְטוֹב בְּעֵינֶֽיךָ לְבָרֵךְ אֶת עַמְּ֒ךָ יִשְׂרָאֵל בְּכָל־עֵת וּבְכָל־שָׁעָה בִּשְׁלוֹמֶֽךָ:
 
 
-Grant peace,⁵⁶ concludes with a blessing for peace, this concluding blessing is a restatement of the last benediction in the form of a congregational prayer.—*Pesher Dovor* goodness, and blessing, favor, kindness and compassion upon us and upon all Israel, Your people. Bless us, our Father, all of us as one with the light of Your countenance. For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness,⁵⁷ of the “Torah of Life” is the mitzvah of doing kindness. But it is incomplete unless there is a love of kindliness in the heart which precedes the act of kindliness.—*Pesher Dovor* righteousness, blessing, compassion, life and peace. And may it be good in Your sight to bless Your people, Israel, at all times and at every moment with Your peace.
+Grant peace,⁵⁶ goodness, and blessing, favor, kindness and compassion upon us and upon all Israel, Your people. Bless us, our Father, all of us as one with the light of Your countenance. For by the light of Your countenance You gave us Adonoy our God, a Torah of life and the love of kindliness,⁵⁷ righteousness, blessing, compassion, life and peace. And may it be good in Your sight to bless Your people, Israel, at all times and at every moment with Your peace.
 
 footnotes:
-⁵⁶ Since the Birkat Kohanim
-⁵⁷ One of the most important mitzvos
+⁵⁶ Since the Birkat Kohanim concludes with a blessing for peace, this concluding blessing is a restatement of the last benediction in the form of a congregational prayer.—Pesher Dovor
+⁵⁷ One of the most important mitzvos of the “Torah of Life” is the mitzvah of doing kindness. But it is incomplete unless there is a love of kindliness in the heart which precedes the act of kindliness.—Pesher Dovor
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Peace 3
@@ -9318,11 +9313,11 @@ May the words of my mouth and the thoughts of my heart be acceptable before You,
 **אֱלֹהַי** נְצוֹר לְשׁוֹנִי מֵרָע וּשְׂפָתַי מִדַּבֵּר מִרְמָה. וְלִמְקַלְ֒לַי נַפְשִׁי תִדּוֹם וְנַפְשִׁי כֶּעָפָר לַכֹּל תִּהְיֶה. פְּתַח לִבִּי בְּתוֹרָתֶֽךָ וּבְמִצְוֹתֶֽיךָ תִּרְדֹּף נַפְשִׁי. וְכֹל הַחוֹשְׁ֒בִים עָלַי רָעָה מְהֵרָה הָפֵר עֲצָתָם וְקַלְקֵל מַחֲשַׁבְתָּם: עֲשֵׂה לְמַֽעַן שְׁמֶֽךָ עֲשֵׂה לְמַֽעַן יְמִינֶֽךָ עֲשֵׂה לְמַֽעַן קְדֻשָּׁתֶֽךָ עֲשֵׂה לְמַֽעַן תּוֹרָתֶֽךָ. לְמַֽעַן יֵחָלְ֒צוּן יְדִידֶֽיךָ הוֹשִֽׁיעָה יְמִינְ֒ךָ וַעֲנֵֽנִי: יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶֽיךָ יְהֹוָה צוּרִי וְגוֹאֲלִי:
 
 
-My God, guard my tongue from evil⁵⁸ and my lips from speaking deceitfully. May my soul be unresponsive to those who curse me; and let my soul be like dust to all. Open my heart to Your Torah and let my soul pursue Your commandments.⁵⁹ let my soul know no indifference, indolence, or passivity. Let me demonstrate zealous and vigorous endeavor in all things pertaining to Your *mitzvos*.—*Etz Yosef; S.R. Hirsch* And all who plan evil against me, quickly annul their counsel and frustrate their intention. Act for the sake of Your right hand. Act for the sake of Your holiness. Act for the sake of Your Torah. In order that Your loved ones be released, deliver [with] Your right hand and answer me. May the words of my mouth and the thoughts of my heart be acceptable before You Adonoy, my Rock and my Redeemer.
+My God, guard my tongue from evil⁵⁸ and my lips from speaking deceitfully. May my soul be unresponsive to those who curse me; and let my soul be like dust to all. Open my heart to Your Torah and let my soul pursue Your commandments.⁵⁹ And all who plan evil against me, quickly annul their counsel and frustrate their intention. Act for the sake of Your right hand. Act for the sake of Your holiness. Act for the sake of Your Torah. In order that Your loved ones be released, deliver [with] Your right hand and answer me. May the words of my mouth and the thoughts of my heart be acceptable before You Adonoy, my Rock and my Redeemer.
 
 footnotes:
 ⁵⁸ This prayer was the personal meditation of Mar the son of Ravina, which he recited after he completed his prayers (Maseches Berachos 17a), and it is therefore expressed in the singular. The Jew prays that his mouth, his tongue, and his lips, which have just served as the instruments for his communion with God, will not forfeit any of their moral purity in his dealings with his fellow men—Yaavetz
-⁵⁹ May I have an open, receptive and understanding mind and spirit in the study of Torah. When it comes to mitzvos,
+⁵⁹ May I have an open, receptive and understanding mind and spirit in the study of Torah. When it comes to mitzvos, let my soul know no indifference, indolence, or passivity. Let me demonstrate zealous and vigorous endeavor in all things pertaining to Your mitzvos.—Etz Yosef; S.R. Hirsch
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Amida, Concluding Passage 3
@@ -10074,10 +10069,10 @@ footnotes:
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Post Amidah, Kaddish Shalem 2
@@ -10128,10 +10123,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -10215,10 +10210,10 @@ footnotes:
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ####### Siddur Ashkenaz, Weekday, Minchah, Concluding Prayers, Mourner's Kaddish 2
@@ -10272,10 +10267,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -10326,11 +10321,10 @@ He Who makes peace (*Ten Days of Penitence:* the peace) in His high heavens may 
 **וְהוּא רַחוּם** יְכַפֵּר עָוֹן וְלֹא־יַשְׁחִית וְהִרְבָּה לְהָשִׁיב אַפּוֹ וְלֹא־יָעִיר כָּל־חֲמָתוֹ: יְהֹוָה הוֹשִׁיעָה הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם־קָרְאֵֽנוּ:
 
 
-And He, the Merciful One, atones iniquity; and does not destroy. He frequently withdraws His anger and does not arouse all His rage.¹
-Midrash Tanchuma (*Pinchos* 13) notes that the morning sacrifice (תמיד של שחר) atoned for sins committed during the night, while the afternoon sacrifice (תמיד של בין הערבים) atoned for sins committed during the day. Since the evening service does not represent Temple sacrifice, it became customary to recite this verse because it mentions that God “atones iniquity.”—*Avudraham* Adonoy, deliver [us!] The King will answer us on the day we call.²
+And He, the Merciful One, atones iniquity; and does not destroy. He frequently withdraws His anger and does not arouse all His rage.¹ Adonoy, deliver [us!] The King will answer us on the day we call.²
 
 footnotes:
-¹ Psalms 78:38. This verse consists of thirteen Hebrew words. It recalls the “thirteen attributes of Divine mercy” (Exodus 34:67). In the evening when man pauses from the rush of his daily activities, he is conscious of having sinned during the day, and thus begins his prayer with this appeal for Divine mercy.—Machzor Vitry
+¹ Psalms 78:38. This verse consists of thirteen Hebrew words. It recalls the “thirteen attributes of Divine mercy” (Exodus 34:67). In the evening when man pauses from the rush of his daily activities, he is conscious of having sinned during the day, and thus begins his prayer with this appeal for Divine mercy.—Machzor Vitry Midrash Tanchuma (Pinchos 13) notes that the morning sacrifice (תמיד של שחר) atoned for sins committed during the night, while the afternoon sacrifice (תמיד של בין הערבים) atoned for sins committed during the day. Since the evening service does not represent Temple sacrifice, it became customary to recite this verse because it mentions that God “atones iniquity.”—Avudraham
 ² Psalms 20:10.
 
 
@@ -10578,13 +10572,13 @@ Adonoy, your God, is true.
 **וֶאֱמוּנָה** כָּל־זֹאת וְקַיָּם עָלֵֽינוּ כִּי הוּא יְהֹוָה אֱלֹהֵֽינוּ וְאֵין זוּלָתוֹ וַאֲנַֽחְנוּ יִשְׂרָאֵל עַמּוֹ: הַפּוֹדֵֽנוּ מִיַּד מְלָכִים מַלְכֵּֽנוּ הַגּוֹאֲלֵֽנוּ מִכַּף כָּל־הֶעָרִיצִים: הָאֵל הַנִּפְרָע לָֽנוּ מִצָּרֵֽינוּ וְהַמְשַׁלֵּם גְּמוּל לְכָל אֹיְ֒בֵי נַפְשֵֽׁנוּ: הָעֹשֶׂה גְדוֹלוֹת עַד־אֵין חֵֽקֶר וְנִפְלָאוֹת עַד־אֵין מִסְפָּר: הַשָּׂם נַפְשֵֽׁנוּ בַּחַיִּים וְלֹא־נָתַן לַמּוֹט רַגְלֵֽנוּ הַמַּדְרִיכֵֽנוּ עַל בָּמוֹת אֹיְ֒בֵֽינוּ וַיָּֽרֶם קַרְנֵֽנוּ עַל כָּל־שׂוֹנְ֒אֵֽינוּ: הָעֹֽשֶׂה לָּֽנוּ נִסִּים וּנְקָמָה בְּפַרְעֹה אוֹתוֹת וּמוֹפְ֒תִים בְּאַדְמַת בְּנֵי חָם: הַמַּכֶּה בְעֶבְרָתוֹ כָּל בְּכוֹרֵי מִצְרָֽיִם וַיּוֹצֵא אֶת־עַמּוֹ יִשְׂרָאֵל מִתּוֹכָם לְחֵרוּת עוֹלָם: הַמַּעֲבִיר בָּנָיו בֵּין גִּזְרֵי יַם סוּף אֶת־רוֹדְ֒פֵיהֶם וְאֶת־שׂוֹנְ֒אֵיהֶם בִּתְהוֹמוֹת טִבַּע: וְרָאוּ בָנָיו גְּבוּרָתוֹ שִׁבְּ֒חוּ וְהוֹדוּ לִשְׁמוֹ: וּמַלְכוּתוֹ בְרָצוֹן קִבְּ֒לוּ עֲלֵיהֶם משֶׁה וּבְנֵי יִשְׂרָאֵל לְךָ עָנוּ שִׁירָה בְּשִׂמְחָה רַבָּה וְאָמְ֒רוּ כֻלָּם:
 
 
-—and faithful is all this,¹ and it is permanently established with us that he is Adonoy, our God, and there is nothing besides Him, and that we, Israel, are His people. [He] Who liberated us from the hand of kings,² [is] our King, Who redeemed us from the grasp of all the tyrants.³ [He is] the Almighty Who exacts payment [punishment] from our oppressors,⁴ says that “oppressors” (צרינו) refers to those who actively persecute us whereas “enemies” (אויבינו) refers to those who would rejoice over our misfortune without necessarily contributing to our downfall in an outright manner. and brings retribution on all those who are enemies of our soul. He does great things⁵ beyond comprehension, miracles and wonders without number. He sustains our soul in life⁶ and does not allow our feet to slip. He makes us tread upon the high places of our enemies, and exalts our strength over all who hate us. He performed miracles for us and vengeance upon Pharaoh, signs and wonders in the land of the Hamites. He slew in His wrath, all the firstborn of Egypt, and brought out His people, Israel, from their midst to everlasting⁷ freedom. He led His children through the divided parts of the Sea of Reeds, their pursuers and their enemies He drowned in its depths. And His children saw His mighty power— they praised and gave thanks to His Name, His sovereignty they willingly accepted; Moses and the children of Israel sang unto You with great joy, and they all said:
+—and faithful is all this,¹ and it is permanently established with us that he is Adonoy, our God, and there is nothing besides Him, and that we, Israel, are His people. [He] Who liberated us from the hand of kings,² [is] our King, Who redeemed us from the grasp of all the tyrants.³ [He is] the Almighty Who exacts payment [punishment] from our oppressors,⁴ and brings retribution on all those who are enemies of our soul. He does great things⁵ beyond comprehension, miracles and wonders without number. He sustains our soul in life⁶ and does not allow our feet to slip. He makes us tread upon the high places of our enemies, and exalts our strength over all who hate us. He performed miracles for us and vengeance upon Pharaoh, signs and wonders in the land of the Hamites. He slew in His wrath, all the firstborn of Egypt, and brought out His people, Israel, from their midst to everlasting⁷ freedom. He led His children through the divided parts of the Sea of Reeds, their pursuers and their enemies He drowned in its depths. And His children saw His mighty power— they praised and gave thanks to His Name, His sovereignty they willingly accepted; Moses and the children of Israel sang unto You with great joy, and they all said:
 
 footnotes:
 ¹ All that we have affirmed in the Shema. is true and trustworthy.—Etz Yosef
 ² He redeemed us from Pharaoh, and saved us from Sichon and Og in the days of Moses and from the thirty-one kings in the days of Joshua.—Etz Yosef
 ³ “Tyrants” include Amalek and others who wanted to destroy us.—Etz Yosef
-⁴ The Malbim
+⁴ The Malbim says that “oppressors” (צרינו) refers to those who actively persecute us whereas “enemies” (אויבינו) refers to those who would rejoice over our misfortune without necessarily contributing to our downfall in an outright manner.
 ⁵ “Great things” refers to the way God rules according to the laws of nature and “wonders” refers to those things that are classified as miracles.—Siach Yitzchak
 ⁶ Not only does God sustain our souls in exile, but He also sustains our physical well-being.—Siach Yitzchak
 ⁷ The redemption from Egypt is the source for all later redemptions; it is the source from which our final and total salvation will spring. We became free, never again to taste the bitterness of spiritual or physical bondage.—Sfas Emes
@@ -10642,13 +10636,13 @@ footnotes:
 **הַשְׁכִּיבֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ לְשָׁלוֹם וְהַעֲמִידֵֽנוּ מַלְכֵּֽנוּ לְחַיִּים וּפְרוֹשׂ עָלֵֽינוּ סֻכַּת שְׁלוֹמֶֽךָ וְתַקְּ֒נֵֽנוּ בְּעֵצָה טוֹבָה מִלְּ֒פָנֶֽיךָ וְהוֹשִׁיעֵֽנוּ לְמַֽעַן שְׁמֶֽךָ וְהָגֵן בַּעֲדֵֽנוּ וְהָסֵר מֵעָלֵֽינוּ אוֹיֵב דֶּֽבֶר וְחֶֽרֶב וְרָעָב וְיָגוֹן וְהָסֵר שָׂטָן מִלְּ֒פָנֵֽינוּ וּמֵאַחֲרֵֽינוּ וּבְצֵל כְּנָפֶֽיךָ תַּסְתִּירֵֽנוּ כִּי אֵל שׁוֹמְ֒רֵֽנוּ וּמַצִּילֵֽנוּ אָֽתָּה כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה וּשְׁמוֹר צֵאתֵֽנוּ וּבוֹאֵֽנוּ לְחַיִּים וּלְשָׁלוֹם מֵעַתָּה וְעַד עוֹלָם: בָּרוּךְ אַתָּה יְהֹוָה שׁוֹמֵר עַמּוֹ יִשְׂרָאֵל לָעַד:
 
 
-Adonoy our God; make us lie down in peace, our King, raise us again to life¹² Spread over us the shelter of Your peace, and direct us to better ourselves through Your good counsel;¹³ and *Siach Yitzchak* and deliver us for Your Name’s sake. Shield us, and remove from us¹⁴ enemies, pestilence, sword, famine and sorrow. Remove the adversary¹⁵ and others from before us and from behind us, and shelter us in the shadow of Your wings. For, Almighty, You are our Protector and Rescuer, For, Almighty You are a gracious and merciful King. Guard our going out and our coming in for life and peace for now forever. Blessed are You, Adonoy, Who guards His people Israel forever.
+Adonoy our God; make us lie down in peace, our King, raise us again to life¹² Spread over us the shelter of Your peace, and direct us to better ourselves through Your good counsel;¹³ and deliver us for Your Name’s sake. Shield us, and remove from us¹⁴ enemies, pestilence, sword, famine and sorrow. Remove the adversary¹⁵ from before us and from behind us, and shelter us in the shadow of Your wings. For, Almighty, You are our Protector and Rescuer, For, Almighty You are a gracious and merciful King. Guard our going out and our coming in for life and peace for now forever. Blessed are You, Adonoy, Who guards His people Israel forever.
 
 footnotes:
 ¹² Undisturbed peace, and strength for a new day of vigorous living, are the gifts that night brings and for which we pray to God.—S.R. Hirsch
-¹³ We particularly ask of Him at night to bless us with wise counsel. Daytime is the time for achievement, but the rest that comes with nightfall is made to allow man to compose his thoughts. By virtue of the complete relaxation It affords, sleep endows the mind and spirit with renewed vigor. We pray therefore for Divine aid so that our nightly rest will help us take wise counsel and affirm worthy resolution for future days.—Avudraham
+¹³ We particularly ask of Him at night to bless us with wise counsel. Daytime is the time for achievement, but the rest that comes with nightfall is made to allow man to compose his thoughts. By virtue of the complete relaxation It affords, sleep endows the mind and spirit with renewed vigor. We pray therefore for Divine aid so that our nightly rest will help us take wise counsel and affirm worthy resolution for future days.—Avudraham and Siach Yitzchak
 ¹⁴ Shield us from trouble before it comes, and remove it from us if it has already come.—Siach Yitzchak
-¹⁵ The Hebrew word שטן (Satan) used in the Prayer Book refers to the Evil Impulse, the lower passions which are a hindrance to man’s pursuit of the nobler aims in life. It is against the dominance of this impulse that the Jew prays. The “adversary,” therefore, is any person, spirit, or Evil Impulse that seduces us to do wrong.—Dover Sholom
+¹⁵ The Hebrew word שטן (Satan) used in the Prayer Book refers to the Evil Impulse, the lower passions which are a hindrance to man’s pursuit of the nobler aims in life. It is against the dominance of this impulse that the Jew prays. The “adversary,” therefore, is any person, spirit, or Evil Impulse that seduces us to do wrong.—Dover Sholom and others
 
 
 
@@ -10727,10 +10721,10 @@ May our eyes behold, our heart rejoice, and our soul exalt in Your true delivera
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ####### Siddur Ashkenaz, Weekday, Maariv, Blessings of the Shema, Half Kaddish 3
@@ -10781,10 +10775,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -10922,10 +10916,10 @@ He causes the dew to descend.
 מַשִּׁיב הָרֽוּחַ וּמוֹרִיד הַגֶּֽשֶׁם:
 
 
-Causer of the wind to blow and of the rain to fall.¹⁰ 2a): “There are three ׳keys’ which God retains in His own hands and does not entrust to any emissary: the key to rain, the key to childbirth, and the key to the resurrection of the dead.”
+Causer of the wind to blow and of the rain to fall.¹⁰
 
 footnotes:
-¹⁰ God’s might is as much manifested in causing the rain as it is in reviving the dead. In fact the Talmud (Maseches Taanis 7a) declares in the name of Rabbi Avohu: “The day when rain falls is greater than the day of the resurrection of the dead.” Rabbi Yochanan said, (Ibid,
+¹⁰ God’s might is as much manifested in causing the rain as it is in reviving the dead. In fact the Talmud (Maseches Taanis 7a) declares in the name of Rabbi Avohu: “The day when rain falls is greater than the day of the resurrection of the dead.” Rabbi Yochanan said, (Ibid, 2a): “There are three ׳keys’ which God retains in His own hands and does not entrust to any emissary: the key to rain, the key to childbirth, and the key to the resurrection of the dead.”
 
 
 ####### Siddur Ashkenaz, Weekday, Maariv, Amidah, Divine Might 6
@@ -11052,10 +11046,10 @@ Blessed are You, Adonoy, the Almighty, the Holy One.
 **אַתָּה חוֹנֵן** לְאָדָם דַּֽעַת וּמְלַמֵּד לֶאֱנוֹשׁ בִּינָה:
 
 
-You favor man with perception²⁰ The first six petitions (blessings 4-9) are for our individual needs and well-being: understanding, repentance, forgiveness of sins, deliverance from trouble, from illness, and from want. Though these six petitions are of a personal nature, they voice the needs of all mankind. Note that the worshipper prays for his spiritual needs—knowledge, repentance, and forgiveness before he prays for his physical wants. and teach mankind understanding.
+You favor man with perception²⁰ and teach mankind understanding.
 
 footnotes:
-²⁰ The blessing “You favor man with perception” begins the group of thirteen petitions which make up the “intermediate” section of Shemoneh Esrei.
+²⁰ The blessing “You favor man with perception” begins the group of thirteen petitions which make up the “intermediate” section of Shemoneh Esrei. The first six petitions (blessings 4-9) are for our individual needs and well-being: understanding, repentance, forgiveness of sins, deliverance from trouble, from illness, and from want. Though these six petitions are of a personal nature, they voice the needs of all mankind. Note that the worshipper prays for his spiritual needs—knowledge, repentance, and forgiveness before he prays for his physical wants.
 
 
 ####### Siddur Ashkenaz, Weekday, Maariv, Amidah, Knowledge 2
@@ -11191,10 +11185,10 @@ Bless for us, Adonoy our God, this year and all the varieties of its produce for
 עַל פְּנֵי הָאֲדָמָה וְשַׂבְּעֵֽנוּ מִטּוּבֶֽךָ וּבָרֵךְ שְׁנָתֵֽנוּ כַּשָּׁנִים הַטּוֹבוֹת: בָּרוּךְ אַתָּה יְהֹוָה מְבָרֵךְ הַשָּׁנִים:
 
 
-upon the face of the earth; satisfy us from Your bounty³⁰ bounty”, referring to the bounty of Eretz Yisroel. and bless our year, like the good years. Blessed are You, Adonoy, Blesser of the years.
+upon the face of the earth; satisfy us from Your bounty³⁰ and bless our year, like the good years. Blessed are You, Adonoy, Blesser of the years.
 
 footnotes:
-³⁰ According to the Gaon of Vilna, the petition here reads מטובה, “Satisfy us from its
+³⁰ According to the Gaon of Vilna, the petition here reads מטובה, “Satisfy us from its bounty”, referring to the bounty of Eretz Yisroel.
 
 
 ####### Siddur Ashkenaz, Weekday, Maariv, Amidah, Prosperity 5
@@ -11287,11 +11281,11 @@ Blessed are You, Adonoy, King, Lover of righteousness and justice.
 **וְלַמַּלְשִׁינִים** אַל תְּהִי תִקְוָה וְכָל הָרִשְׁעָה כְּרֶֽגַע תֹּאבֵד וְכָל אֹיְבֶֽיךָ מְהֵרָה יִכָּרֵֽתוּ וְהַזֵּדִים מְהֵרָה תְעַקֵּר וּתְשַׁבֵּר וּתְמַגֵּר וְתַכְנִֽיעַ בִּמְהֵרָה בְיָמֵֽינוּ: בָּרוּךְ אַתָּה יְהֹוָה שׁוֹבֵר אֹיְבִים וּמַכְנִֽיעַ זֵדִים:
 
 
-Let there be no hope for informers ³⁴ in Yavneh, according to the text of Shmuel HaKattan, its author (Maseches Berachos 28b). It is directed against the early Christians who informed against Jews to the Roman authorities after the destruction of the Second Temple, causing them to be put to an excruciatingly painful death. and may all wickedness³⁵,” but “*wickedness*.” This particular prayer is based on the Talmudic interpretation of the verse, “Let sins be terminated on earth and the wicked will be no more” (Psalms 104:36). instantly perish; may all the enemies of Your people³⁶ be swiftly cut off, and may You quickly uproot, crush, rout and subdue the insolent, speedily in our days. Blessed are You, Adonoy, Crusher of enemies. and Subduer of the insolent.
+Let there be no hope for informers ³⁴ and may all wickedness³⁵ instantly perish; may all the enemies of Your people³⁶ be swiftly cut off, and may You quickly uproot, crush, rout and subdue the insolent, speedily in our days. Blessed are You, Adonoy, Crusher of enemies. and Subduer of the insolent.
 
 footnotes:
-³⁴ This petition was added to the original Eighteen Benedictions. It was ordained by Rabban Gamliel and his Bais Din
-³⁵ Not the “wicked
+³⁴ This petition was added to the original Eighteen Benedictions. It was ordained by Rabban Gamliel and his Bais Din in Yavneh, according to the text of Shmuel HaKattan, its author (Maseches Berachos 28b). It is directed against the early Christians who informed against Jews to the Roman authorities after the destruction of the Second Temple, causing them to be put to an excruciatingly painful death.
+³⁵ Not the “wicked,” but “wickedness.” This particular prayer is based on the Talmudic interpretation of the verse, “Let sins be terminated on earth and the wicked will be no more” (Psalms 104:36).
 ³⁶ The internal enemies of the Jews, against whom this prayer was originally directed, disappeared within a short time.
 
 
@@ -11306,11 +11300,11 @@ footnotes:
 **עַל־הַצַּדִּיקִים** וְעַל־הַחֲסִידִים וְעַל־זִקְנֵי עַמְּךָ בֵּית יִשְׂרָאֵל וְעַל פְּלֵיטַת סוֹפְרֵיהֶם וְעַל גֵּרֵי הַצֶּֽדֶק וְעָלֵֽינוּ יֶהֱמוּ רַחֲמֶֽיךָ יְהֹוָה אֱלֹהֵֽינוּ וְתֵן שָׂכָר טוֹב לְכָל הַבּוֹטְחִים בְּשִׁמְךָ בֶּאֱמֶת וְשִׂים חֶלְקֵֽנוּ עִמָּהֶם לְעוֹלָם וְלֹא נֵבוֹשׁ כִּי בְךָ בָּטָֽחְנוּ: בָּרוּךְ אַתָּה יְהֹוָה מִשְׁעָן וּמִבְטָח לַצַּדִּיקִים:
 
 
-May Your mercy be aroused, Adonoy our God, upon the righteous,³⁷ 17b upon the pious, upon the elders of Your people, Israel, upon the remnant of their scholars, upon the true proselytes and upon us. Grant bountiful reward to all who trust in Your Name in truth;³⁸Your Name will *trust* in You” (Psalms 9:11). These men who perceive God’s ways with undistorted clarity are of the highest caliber. They see God’s hand guiding the world and they know with certainty that He directs all.—*Avudraham, Malbim* and place our lot among them, and may we never be put to shame,³⁹ for we have put our trust in You. Blessed are You, Adonoy, Support and Trust of the righteous.
+May Your mercy be aroused, Adonoy our God, upon the righteous,³⁷ upon the pious, upon the elders of Your people, Israel, upon the remnant of their scholars, upon the true proselytes and upon us. Grant bountiful reward to all who trust in Your Name in truth;³⁸ and place our lot among them, and may we never be put to shame,³⁹ for we have put our trust in You. Blessed are You, Adonoy, Support and Trust of the righteous.
 
 footnotes:
-³⁷ The prayer for the righteous follows the prayer against the wicked, following the same sequence of the Psalmist’s verse, “And all the pride of the wicked, I shall cut down; exalted will be the pride of the righteous” (75:11).—Talmud, Maseches Megillah
-³⁸ As King David said, “Those knowing
+³⁷ The prayer for the righteous follows the prayer against the wicked, following the same sequence of the Psalmist’s verse, “And all the pride of the wicked, I shall cut down; exalted will be the pride of the righteous” (75:11).—Talmud, Maseches Megillah 17b
+³⁸ As King David said, “Those knowing Your Name will trust in You” (Psalms 9:11). These men who perceive God’s ways with undistorted clarity are of the highest caliber. They see God’s hand guiding the world and they know with certainty that He directs all.—Avudraham, Malbim
 ³⁹ The worshiper begs to be saved from the inner catastrophe of feeling that his trust in God has been in vain.—Pesher Dovor
 
 
@@ -11325,10 +11319,10 @@ footnotes:
 **וְלִירוּשָׁלַֽיִם** עִירְךָ בְּרַחֲמִים תָּשׁוּב וְתִשְׁכּוֹן בְּתוֹכָהּ כַּאֲשֶׁר דִּבַּֽרְתָּ וּבְנֵה אוֹתָהּ בְּקָרוֹב בְּיָמֵֽינוּ בִּנְיַן עוֹלָם וְכִסֵּא דָוִד מְהֵרָה לְתוֹכָהּ תָּכִין: בָּרוּךְ אַתָּה יְהֹוָה בּוֹנֵה יְרוּשָׁלָֽיִם:
 
 
-And return in mercy to Jerusalem,⁴⁰ 17b Your city, and dwell therein as You have spoken; and rebuild it soon, in our days, as an everlasting structure, and may You speedily establish the throne of David therein. Blessed are You, Adonoy, Builder of Jerusalem.
+And return in mercy to Jerusalem,⁴⁰ Your city, and dwell therein as You have spoken; and rebuild it soon, in our days, as an everlasting structure, and may You speedily establish the throne of David therein. Blessed are You, Adonoy, Builder of Jerusalem.
 
 footnotes:
-⁴⁰ The “pride of the righteous will be exalted” in the restored city of Jerusalem. Hence in this blessing we plead for the reconstruction of Jerusalem, as it is stated, “Pray for the peace of Jerusalem; may they who love You have peace” (Psalms 122:6)—Maseches Megillah
+⁴⁰ The “pride of the righteous will be exalted” in the restored city of Jerusalem. Hence in this blessing we plead for the reconstruction of Jerusalem, as it is stated, “Pray for the peace of Jerusalem; may they who love You have peace” (Psalms 122:6)—Maseches Megillah 17b
 
 
 
@@ -11342,10 +11336,10 @@ footnotes:
 **אֶת־צֶֽמַח** דָּוִד עַבְדְּךָ מְהֵרָה תַצְמִֽיחַ וְקַרְנוֹ תָּרוּם בִּישׁוּעָתֶֽךָ כִּי לִישׁוּעָתְךָ קִוִּֽינוּ כָּל הַיּוֹם: בָּרוּךְ אַתָּה יְהֹוָה מַצְמִֽיחַ קֶֽרֶן יְשׁוּעָה:
 
 
-Speedily cause the sprout of David,⁴¹ 18a Your servant, to flourish and exalt his power with Your deliverance. We hope all day for Your deliverance. Blessed are You, Adonoy, Who causes the power of salvation to sprout.
+Speedily cause the sprout of David,⁴¹ Your servant, to flourish and exalt his power with Your deliverance. We hope all day for Your deliverance. Blessed are You, Adonoy, Who causes the power of salvation to sprout.
 
 footnotes:
-⁴¹ The prayer for the Messiah, descendant of David, follows the prayer for Jerusalem, following the sequence of Hosea’s prophecy (3:5), “Afterward, the Children of Israel will return to Jerusalem and seek Adonoy their God, and David their King “—Masechcas Megillah
+⁴¹ The prayer for the Messiah, descendant of David, follows the prayer for Jerusalem, following the sequence of Hosea’s prophecy (3:5), “Afterward, the Children of Israel will return to Jerusalem and seek Adonoy their God, and David their King “—Masechcas Megillah 18a
 
 
 
@@ -11377,12 +11371,12 @@ footnotes:
 **רְצֵה** יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּךָ יִשְׂרָאֵל וּבִתְפִלָּתָם וְהָשֵׁב אֶת הָעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ וְאִשֵּׁי יִשְׂרָאֵל וּתְפִלָּתָם בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ:
 
 
-Be pleased,⁴⁴ Adonoy, our God, with Your people, Israel, and their prayer;⁴⁵ and restore the service to the Holy of Holies in Your abode, and the fire-offerings⁴⁶ (priests) every day following the morning fire-offering.—*Maseches Berachos* 11b of Israel; and accept their prayer, lovingly and willingly. And may You always find pleasure with the service of Your people, Israel.
+Be pleased,⁴⁴ Adonoy, our God, with Your people, Israel, and their prayer;⁴⁵ and restore the service to the Holy of Holies in Your abode, and the fire-offerings⁴⁶ of Israel; and accept their prayer, lovingly and willingly. And may You always find pleasure with the service of Your people, Israel.
 
 footnotes:
 ⁴⁴ The three concluding benedictions are known as the benedictions of thanksgiving. They consist of prayers for the re-establishment of God’s service at Jerusalem; thanksgiving for God’s daily wonders in our behalf; and a prayer for peace and prosperity.
 ⁴⁵ In the previous blessings the first person was used: “Heal us,” “Have mercy on us,” whereas here the third person is used: “Their prayer,” “Accept their prayer.” In order to achieve a level in which we will be a source of pleasure to God, we must possess greater merit than what we as individuals can claim. We therefore ask God to take pleasure in the entire people of Israel among whom there are pious and righteous individuals who possess great merit, and we ask Him to accept “their prayer” with love and satisfaction.—Siach Yitzchok
-⁴⁶ The prayer “Be pleased” in a different form was recited by the Kohanim
+⁴⁶ The prayer “Be pleased” in a different form was recited by the Kohanim (priests) every day following the morning fire-offering.—Maseches Berachos 11b
 
 
 ####### Siddur Ashkenaz, Weekday, Maariv, Amidah, Temple Service 2
@@ -11608,11 +11602,11 @@ May the words of my mouth and the thoughts of my heart be acceptable before You,
 **אֱלֹהַי** נְצוֹר לְשׁוֹנִי מֵרָע וּשְׂפָתַי מִדַּבֵּר מִרְמָה. וְלִמְקַלְלַי נַפְשִׁי תִדּוֹם וְנַפְשִׁי כֶּעָפָר לַכֹּל תִּהְיֶה. פְּתַח לִבִּי בְּתוֹרָתֶֽךָ וּבְמִצְוֹתֶֽיךָ תִּרְדֹּף נַפְשִׁי. וְכֹל הַחוֹשְׁבִים עָלַי רָעָה מְהֵרָה הָפֵר עֲצָתָם וְקַלְקֵל מַחֲשַׁבְתָּם: עֲשֵׂה לְמַֽעַן שְׁמֶֽךָ עֲשֵׂה לְמַֽעַן יְמִינֶֽךָ עֲשֵׂה לְמַֽעַן קְדֻשָּׁתֶֽךָ עֲשֵׂה לְמַֽעַן תּוֹרָתֶֽךָ. לְמַֽעַן יֵחָלְצוּן יְדִידֶֽיךָ הוֹשִֽׁיעָה יְמִינְךָ וַעֲנֵֽנִי: יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶֽיךָ יְהֹוָה צוּרִי וְגוֹאֲלִי:
 
 
-My God, guard my tongue from evil⁵⁸ and my lips from speaking deceitfully. May my soul be unresponsive to those who curse me; and let my soul be like dust to all. Open my heart to Your Torah and let my soul pursue Your commandments.⁵⁹ let my soul know no indifference, indolence, or passivity. Let me demonstrate zealous and vigorous endeavor in all things pertaining to Your *mitzvos*.—*Etz Yosef; S.R. Hirsch* And all who plan evil against me, quickly annul their counsel and frustrate their intention. Act for the sake of Your right hand. Act for the sake of Your holiness. Act for the sake of Your Torah. In order that Your loved ones be released, deliver [with] Your right hand and answer me. May the words of my mouth and the thoughts of my heart be acceptable before You Adonoy, my Rock and my Redeemer.
+My God, guard my tongue from evil⁵⁸ and my lips from speaking deceitfully. May my soul be unresponsive to those who curse me; and let my soul be like dust to all. Open my heart to Your Torah and let my soul pursue Your commandments.⁵⁹ And all who plan evil against me, quickly annul their counsel and frustrate their intention. Act for the sake of Your right hand. Act for the sake of Your holiness. Act for the sake of Your Torah. In order that Your loved ones be released, deliver [with] Your right hand and answer me. May the words of my mouth and the thoughts of my heart be acceptable before You Adonoy, my Rock and my Redeemer.
 
 footnotes:
 ⁵⁸ This prayer was the personal meditation of Mar the son of Ravina, which he recited after he completed his prayers (Maseches Berachos 17a), and it is therefore expressed in the singular. The Jew prays that his mouth, his tongue, and his lips, which have just served as the instruments for his communion with God, will not forfeit any of their moral purity in his dealings with his fellow men—Yaavetz
-⁵⁹ May I have an open, receptive and understanding mind and spirit in the study of Torah. When it comes to mitzvos,
+⁵⁹ May I have an open, receptive and understanding mind and spirit in the study of Torah. When it comes to mitzvos, let my soul know no indifference, indolence, or passivity. Let me demonstrate zealous and vigorous endeavor in all things pertaining to Your mitzvos.—Etz Yosef; S.R. Hirsch
 
 
 ####### Siddur Ashkenaz, Weekday, Maariv, Amidah, Concluding Passage 3
@@ -11659,10 +11653,10 @@ May it be Your will, Adonoy, our God, and the God of our Fathers that the Holy T
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ###### Siddur Ashkenaz, Weekday, Maariv, Kaddish Shalem 3
@@ -11713,10 +11707,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -11789,11 +11783,11 @@ He who dwells in the shelter of the Supreme One, under the protection of Shadai 
 **וְאַתָּה קָדוֹשׁ** יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל: וְקָרָא זֶה אֶל זֶה וְאָמַר: **קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת מְלֺא כָל הָאָֽרֶץ כְּבוֹדוֹ**:
 
 
-And You, Holy One, are enthroned upon the praises of Israel.⁴God waits until the very last congregation of Jews has completed its prayers and then accepts the prayers of all Israel at one time.—*Avudraham* And [the angels] call one to another and say: Holy, holy, holy is Adonoy of Hosts:⁵ does not indicate three ascending degrees of sanctification. Instead, it implies a declaration that He Who is holy in the loftiest regions of His heavenly abode is holy not only there but also on earth, the creation of His Almighty power; and that He was not only holy in the past, but that He is holy even now and will be holy throughout all the ages.—*S.R. Hirsch* the fullness of all the earth is His glory.”⁶
+And You, Holy One, are enthroned upon the praises of Israel.⁴ And [the angels] call one to another and say: Holy, holy, holy is Adonoy of Hosts:⁵ the fullness of all the earth is His glory.”⁶
 
 footnotes:
-⁴ God waits to hear the praises of Israel before He listens to the praises of the angels.—Etz Yosef
-⁵ According to the Targum interpretation, the thrice “holy” in the Kedushah
+⁴ God waits to hear the praises of Israel before He listens to the praises of the angels.—Etz Yosef God waits until the very last congregation of Jews has completed its prayers and then accepts the prayers of all Israel at one time.—Avudraham
+⁵ According to the Targum interpretation, the thrice “holy” in the Kedushah does not indicate three ascending degrees of sanctification. Instead, it implies a declaration that He Who is holy in the loftiest regions of His heavenly abode is holy not only there but also on earth, the creation of His Almighty power; and that He was not only holy in the past, but that He is holy even now and will be holy throughout all the ages.—S.R. Hirsch
 ⁶ Isaiah 6:3
 
 
@@ -11867,17 +11861,17 @@ Adonoy, His kingdom is established forever and to all eternity.
 יְהֹוָה אֱלֺהֵי אַבְרָהָם יִצְחָק וְיִשְׂרָאֵל אֲבוֹתֵֽינוּ שָׁמְ֒רָה זֹאת לְעֹלָם לְיֵֽצֶר מַחְשְׁ֒בוֹת לְבַב עַמֶּֽךָ וְהָכֵן לְבָבָם אֵלֶֽיךָ: וְהוּא רַחוּם יְכַפֵּר עָוֹן וְלֺא יַשְׁחִית וְהִרְבָּה לְהָשִׁיב אַפּוֹ וְלֺא יָעִיר כָּל חֲמָתוֹ: כִּי אַתָּה אֲדֹנָי טוֹב וְסַלָּח וְרַב חֶֽסֶד לְכָל קֹרְ֒אֶֽיךָ: צִדְ֒קָתְ֒ךָ צֶֽדֶק לְעוֹלָם וְתוֹרָתְ֒ךָ אֱמֶת: תִּתֵּן אֱמֶת לְיַעֲקֹב חֶֽסֶד לְאַבְרָהָם אֲשֶׁר נִשְׁבַּֽעְתָּ לַאֲבוֹתֵֽינוּ מִֽימֵי קֶֽדֶם: בָּרוּךְ אֲדֹנָי יוֹם יוֹם יַעֲמָס לָֽנוּ הָאֵל יְשׁוּעָתֵֽנוּ סֶֽלָה: יְהֹוָה צְבָאוֹת עִמָּֽנוּ מִשְׂגָּב לָֽנוּ אֱלֺהֵי יַעֲקֹב סֶֽלָה: יְהֹוָה צְבָאוֹת אַשְׁרֵי אָדָם בֹּטֵֽחַ בָּךְ: יְהֹוָה הוֹשִֽׁיעָה הַמֶּֽלֶךְ יַעֲנֵֽנוּ בְיוֹם קָרְאֵֽנוּ:
 
 
-Adonoy, God of Abraham, Isaac, and Israel, our fathers, keep this forever as the intention of the hearts of Your people, and direct their hearts to You.¹⁰ ¹¹ inspire our thoughts and direct our hearts to serve You.—*Avudraham* And He, the merciful One, atones iniquity and does not destroy; He frequently withdraws His anger and does not arouse all His rage.¹² For You, my Master, are good and forgiving, and abounding in kindness to all who call upon You.¹³ Your righteousness is everlasting and Your Torah is truth.¹⁴ You will grant truth to Jacob, kindliness to Abraham,¹⁵ the Temple service and *gemilas chasadim—*kindliness. Jacob epitomized Torah, which is the ultimate truth; Isaac personified Divine service in his readiness to be offered as a sacrifice to God; and Abraham exemplified the ideal and practice of kindliness throughout his life. We thus pray to be granted a share in the Divine truth of Torah in Jacob’s merit, and to receive God’s kindliness in Abraham’s merit. as You have sworn to our fathers from the days of old.¹⁶ 7:20. Blessed is my Master day by day; He loads us [with blessings],¹⁷ interprets the verse in this manner: “Blessed is Adonoy who loads us each day with His blessings and goodness.” the Almighty Who is our deliverance, forever.¹⁸ Adonoy of Hosts is with us a stronghold for us is the God of Jacob, *Selah.*¹⁹ Adonoy of Hosts, fortunate is the man who trusts in You.²⁰ Adonoy, deliver [us]; the King will answer us on the day we call.²¹
+Adonoy, God of Abraham, Isaac, and Israel, our fathers, keep this forever as the intention of the hearts of Your people, and direct their hearts to You.¹⁰ ¹¹ And He, the merciful One, atones iniquity and does not destroy; He frequently withdraws His anger and does not arouse all His rage.¹² For You, my Master, are good and forgiving, and abounding in kindness to all who call upon You.¹³ Your righteousness is everlasting and Your Torah is truth.¹⁴ You will grant truth to Jacob, kindliness to Abraham,¹⁵ as You have sworn to our fathers from the days of old.¹⁶ Blessed is my Master day by day; He loads us [with blessings],¹⁷ the Almighty Who is our deliverance, forever.¹⁸ Adonoy of Hosts is with us a stronghold for us is the God of Jacob, *Selah.*¹⁹ Adonoy of Hosts, fortunate is the man who trusts in You.²⁰ Adonoy, deliver [us]; the King will answer us on the day we call.²¹
 
 footnotes:
 ¹⁰ I Chronicles 29:18.
-¹¹ May our recitation of the Kedushah
+¹¹ May our recitation of the Kedushah inspire our thoughts and direct our hearts to serve You.—Avudraham
 ¹² Psalms 78:38.
 ¹³ Psalms 86:5.
 ¹⁴ Psalms 119:142.
-¹⁵ The patriarchs symbolize the three pillars of the universe—Torah, avodah,—
-¹⁶ Micah
-¹⁷ Etz Yosef
+¹⁵ The patriarchs symbolize the three pillars of the universe—Torah, avodah,— the Temple service and gemilas chasadim—kindliness. Jacob epitomized Torah, which is the ultimate truth; Isaac personified Divine service in his readiness to be offered as a sacrifice to God; and Abraham exemplified the ideal and practice of kindliness throughout his life. We thus pray to be granted a share in the Divine truth of Torah in Jacob’s merit, and to receive God’s kindliness in Abraham’s merit.
+¹⁶ Micah 7:20.
+¹⁷ Etz Yosef interprets the verse in this manner: “Blessed is Adonoy who loads us each day with His blessings and goodness.”
 ¹⁸ Psalms 68:20.
 ¹⁹ Psalms 46:8.
 ²⁰ Psalms 84:13.
@@ -11892,12 +11886,12 @@ footnotes:
 בָּרוּךְ הוּא אֱלֺהֵֽינוּ שֶׁבְּ֒רָאָֽנוּ לִכְ֒בוֹדוֹ וְהִבְדִּילָֽנוּ מִן הַתּוֹעִים וְנָֽתַן לָֽנוּ תּוֹרַת אֱמֶת וְחַיֵּי עוֹלָם נָטַע בְּתוֹכֵֽנוּ הוּא יִפְתַּח לִבֵּֽנוּ בְּתוֹרָתוֹ וְיָשֵׂם בְּלִבֵּֽנוּ אַהֲבָתוֹ וְיִרְאָתוֹ וְלַעֲשׂוֹת רְצוֹנוֹ וּלְעָבְ֒דוֹ בְּלֵבָב שָׁלֵם לְמַֽעַן לֺא נִיגַע לָרִיק וְלֺא נֵלֵד לַבֶּהָלָה:
 
 
-Blessed is He, our God, Who created us for His glory,²² and set us apart from those who go astray;²³ 24:2-3, “Your fathers dwelt on the other side of the river—and they served other gods. And I took your father Abraham from the other side of the river.” See Genesis 20:13 as interpreted by *Onkelos.* and gave us the Torah of truth, and eternal life He implanted within us. May He open our heart to His Torah, and instill in our heart love and awe of Him, to do His will and serve Him with a perfect heart, so that we shall not labor in vain nor bring forth that which causes dismay.²⁴ and have a *lasting influence* on our lives.—*Siddur HaGra*
+Blessed is He, our God, Who created us for His glory,²² and set us apart from those who go astray;²³ and gave us the Torah of truth, and eternal life He implanted within us. May He open our heart to His Torah, and instill in our heart love and awe of Him, to do His will and serve Him with a perfect heart, so that we shall not labor in vain nor bring forth that which causes dismay.²⁴
 
 footnotes:
 ²² This phrase is based on Isaiah 43:7, “Everything that is called by My Name, I have created it for My glory.”
-²³ This prayer is based on Joshua
-²⁴ Some women are barren; they cannot bear children at all. Others have children who are unable to live. Similarly, there arc those who study Torah only to criticize and ridicule what they learn, while others learn sincerely but later rebel against its teachings. Those who study to ridicule are comparable to the barren women who are unable to give birth. But those who later rebel are like those who bear children and bury them. We pray to God to instill His love and fear in our hearts so that our learning will bear fruit
+²³ This prayer is based on Joshua 24:2-3, “Your fathers dwelt on the other side of the river—and they served other gods. And I took your father Abraham from the other side of the river.” See Genesis 20:13 as interpreted by Onkelos.
+²⁴ Some women are barren; they cannot bear children at all. Others have children who are unable to live. Similarly, there arc those who study Torah only to criticize and ridicule what they learn, while others learn sincerely but later rebel against its teachings. Those who study to ridicule are comparable to the barren women who are unable to give birth. But those who later rebel are like those who bear children and bury them. We pray to God to instill His love and fear in our hearts so that our learning will bear fruit and have a lasting influence on our lives.—Siddur HaGra
 
 
 ####### Siddur Ashkenaz, Weekday, Maariv, Additions for Motza'ei Shabbat, Viyehi Noam 11
@@ -12667,10 +12661,10 @@ footnotes:
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ###### Siddur Ashkenaz, Weekday, Maariv, Mourner's Kaddish 2
@@ -12724,10 +12718,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -12775,19 +12769,19 @@ He Who makes peace (*Ten Days of Penitence:* the peace) in His high heavens may 
 לְדָוִד יְהֹוָה אוֹרִי וְיִשְׁעִי מִמִּי אִירָא יְהֹוָה מָעוֹז חַיַּי מִמִּי אֶפְחָד: בִּקְ֒רֹב עָלַי מְרֵעִים לֶאֱכֹל אֶת בְּשָׂרִי צָרַי וְאֹיְ֒בַי לִי הֵֽמָּה כָשְׁ֒לוּ וְנָפָֽלוּ: אִם תַּחֲנֶה עָלַי מַחֲנֶה לֺא יִירָא לִבִּי אִם תָּקוּם עָלַי מִלְחָמָה בְּזֹאת אֲנִי בוֹטֵֽחַ: אַחַת שָׁאַֽלְתִּי מֵאֵת יְהֹוָה אוֹתָהּ אֲבַקֵּשׁ שִׁבְתִּי בְּבֵית יְהֹוָה כָּל יְמֵי חַיַּי לַחֲזוֹת בְּנֹֽעַם יְהֹוָה וּלְבַקֵּר בְּהֵיכָלוֹ: כִּי יִצְפְּ֒נֵֽנִי בְּסֻכֹּה בְּיוֹם רָעָה יַסְתִּרֵֽנִי בְּסֵֽתֶר אָהֳלוֹ בְּצוּר יְרוֹמְ֒מֵֽנִי: וְעַתָּה יָרוּם רֹאשִׁי עַל אֹיְ֒בַי סְבִיבוֹתָי וְאֶזְבְּחָה בְאָהֳלוֹ זִבְחֵי תְרוּעָה אָשִֽׁירָה וַאֲזַמְּ֒רָה לַיהוָֹה: שְׁמַע יְהֹוָה קוֹלִי אֶקְרָא וְחָנֵּֽנִי וַעֲנֵֽנִי: לְךָ אָמַר לִבִּי בַּקְּ֒שׁוּ פָנָי אֶת פָּנֶֽיךָ יְהֹוָה אֲבַקֵּשׁ: אַל תַּסְתֵּר פָּנֶֽיךָ מִמֶּֽנִּי אַל תַּט בְּאַף עַבְדֶּֽךָ עֶזְרָתִי הָיִֽיתָ אַל תִּטְּ֒שֵֽׁנִי וְאַל תַּעַזְבֵֽנִי אֱלֺהֵי יִשְׁעִי: כִּי אָבִי וְאִמִּי עֲזָבֽוּנִי וַיהוָֹה יַאַסְפֵֽנִי: הוֹרֵֽנִי יְהֹוָה דַּרְכֶּֽךָ וּנְחֵֽנִי בְּאֹֽרַח מִישׁוֹר לְמַֽעַן שׁוֹרְ֒רָי: אַל תִּתְּ֒נֵֽנִי בְּנֶֽפֶשׁ צָרָי כִּי קָֽמוּ בִי עֵֽדֵי שֶֽׁקֶר וִיפֵֽחַ חָמָס: לוּלֵא הֶאֱמַֽנְתִּי לִרְאוֹת בְּטוּב יְהֹוָה בְּאֶֽרֶץ חַיִּים: קַוֵּה אֶל יְהֹוָה חֲזַק וְיַאֲמֵץ לִבֶּךָ וְקַוֵּה אֶל יְהֹוָה:
 
 
-By David: Adonoy is my light and my salvation, whom shall I fear? Adonoy is the strength¹ of my life, of whom shall I be afraid? When evildoers approach me to devour my flesh— my tormentors and my foes they stumble and fall. If an army should encamp against me, my heart would not fear; if war were to rise against me, in this² I trust. One thing I request of Adonoy, [only] that shall I seek, that I may dwell³ 40b in the House of Adonoy all the days of my life, to behold the pleasantness of Adonoy, and to meditate in His Sanctuary. For He will hide me in His Tabernacle⁴ on the day of distress, He will conceal me in the shelter of His Tent, upon a rock He will lift me. And now my head is raised high above my enemies around me;⁵ and I will offer in His Tent, sacrifices accompanied by trumpets of joy; I will sing and chant to Adonoy. Adonoy, hear my voice⁶ when I call; be gracious to me and answer me. Of You, my heart has said, Seek My Presence; Your Presence, Adonoy I will seek. Conceal not Your Presence from me, do not turn away Your servant in anger. You have been my help; neither cast me off nor abandon me, God of my deliverance. When my father and mother abandon⁷ me, Adonoy will gather me up. Adonoy, teach me Your way, and lead me in the path of uprightness, because of my watchers.⁸ Do not deliver me to the will of my tormentors, for false witnesses have risen against me, who breathe violence. Had I not believed⁹ that I would see the goodness of Adonoy in the land of living.¹⁰ holds that it refers to the World-to-Come; and Malbim says that it refers to Eretz Yisroel. Hope to Adonoy, be strong and He will give you courage; and hope to Adonoy.
+By David: Adonoy is my light and my salvation, whom shall I fear? Adonoy is the strength¹ of my life, of whom shall I be afraid? When evildoers approach me to devour my flesh— my tormentors and my foes they stumble and fall. If an army should encamp against me, my heart would not fear; if war were to rise against me, in this² I trust. One thing I request of Adonoy, [only] that shall I seek, that I may dwell³ in the House of Adonoy all the days of my life, to behold the pleasantness of Adonoy, and to meditate in His Sanctuary. For He will hide me in His Tabernacle⁴ on the day of distress, He will conceal me in the shelter of His Tent, upon a rock He will lift me. And now my head is raised high above my enemies around me;⁵ and I will offer in His Tent, sacrifices accompanied by trumpets of joy; I will sing and chant to Adonoy. Adonoy, hear my voice⁶ when I call; be gracious to me and answer me. Of You, my heart has said, Seek My Presence; Your Presence, Adonoy I will seek. Conceal not Your Presence from me, do not turn away Your servant in anger. You have been my help; neither cast me off nor abandon me, God of my deliverance. When my father and mother abandon⁷ me, Adonoy will gather me up. Adonoy, teach me Your way, and lead me in the path of uprightness, because of my watchers.⁸ Do not deliver me to the will of my tormentors, for false witnesses have risen against me, who breathe violence. Had I not believed⁹ that I would see the goodness of Adonoy in the land of living.¹⁰ Hope to Adonoy, be strong and He will give you courage; and hope to Adonoy.
 
 footnotes:
 ¹ Rav S.R. Hirsch translates, “Adonoy is the source of my life’s strength,” thus David declares that God is the fount from which his life derives its power to resist all foes.
 ² David says that he trusts in the declaration stated in the opening verse, “Adonoy is my light and my salvation; whom shall I fear?—Rashi, Radak
-³ The literal translation of שבתי is “my sitting.” The Talmud states that “no man may ‘sit’ in the courtyard of the Temple except for the kings of the House of David.”—Maseches Sotah
+³ The literal translation of שבתי is “my sitting.” The Talmud states that “no man may ‘sit’ in the courtyard of the Temple except for the kings of the House of David.”—Maseches Sotah 40b
 ⁴ The Vilna Gaon comments that all the commandments pertaining to Succos are implied in this verse and the next.
 ⁵ David declares, “Because I look up to God in every aspect of my existence, I am so exalted that no enemy can harm me.—S.R. Hirsch
 ⁶ This verse alludes to Rosh Hashana and Yom Kippur. “Hear my voice,” refers to Rosh Hashana when we sound the shofar. The word “my voice (sound)” refers to the “voice” of the shofar. “When I call” refers to Yom Kippur, about which Isaiah (55:6) said, “call to Him when He is near.”—Siddur HaGra
 ⁷ Even if I were so depraved that my own mother and father would abandon me to my own devices, God would still gather me up and believe in my ability to mend my ways.—S.R. Hirsch
 ⁸ I.e., his enemies. David asks for Divine help that he be saved even from the mere semblance of wrongdoing so that his foes should not be able to rejoice over his faults.—S.R. Hirsch
 ⁹ “These false witnesses would have destroyed me had I not believed that I would see the goodness of God in the land of the living.”—Rashi, Radak
-¹⁰ There are various interpretations of the “Land of the living.” Some hold that it refers to the present world in which we live—Metsudas Tzion; Ramban
+¹⁰ There are various interpretations of the “Land of the living.” Some hold that it refers to the present world in which we live—Metsudas Tzion; Ramban holds that it refers to the World-to-Come; and Malbim says that it refers to Eretz Yisroel.
 
 
 ###### Siddur Ashkenaz, Weekday, Maariv, LeDavid 3
@@ -12798,10 +12792,10 @@ footnotes:
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ###### Siddur Ashkenaz, Weekday, Maariv, LeDavid 4
@@ -12855,10 +12849,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -13225,12 +13219,12 @@ And Adonoy spoke to Moses saying: Speak to the children of Israel, and tell them
 **וִיהִי נֹֽעַם** אֲדֹנָי אֱלֹהֵֽינוּ עָלֵֽינוּ וּמַעֲשֵׂה יָדֵֽינוּ כּוֹנְנָה עָלֵֽינוּ וּמַעֲשֵׂה יָדֵֽינוּ כּוֹנְנֵֽהוּ:
 
 
-May the pleasantness of my Master, our God, be upon us,² and the work³ be willingly accepted by God. Then he prays that even the work we do for our own needs be acceptable before Gold.—*Iyun T’Filoh* of our hands be established for us and may the work⁴ refers to the actual endeavors of our hands, whereas the second mention of *work* refers to what was achieved by our hands.—*Iyun Tefilloh* of our hands—establish it.
+May the pleasantness of my Master, our God, be upon us,² and the work³ of our hands be established for us and may the work⁴ of our hands—establish it.
 
 footnotes:
 ² In this closing sentence of Psalm 90, Moses prays that the Divine Presence rest on the Jewish nation exclusively.
-³ David prays first that the service Jewry performs in the Sanctuary, the sacrificial offerings, and the general performance of mitzvos
-⁴ The first mention of work
+³ David prays first that the service Jewry performs in the Sanctuary, the sacrificial offerings, and the general performance of mitzvos be willingly accepted by God. Then he prays that even the work we do for our own needs be acceptable before Gold.—Iyun T’Filoh
+⁴ The first mention of work refers to the actual endeavors of our hands, whereas the second mention of work refers to what was achieved by our hands.—Iyun Tefilloh
 
 
 ###### Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita 11
@@ -13241,11 +13235,11 @@ footnotes:
 **ישֵׁב** בְּסֵֽתֶר עֶלְיוֹן בְּצֵל שַׁדַּי יִתְלוֹנָן: אֹמַר לַיהֹוָה מַחְסִי וּמְצוּדָתִי אֱלֹהַי אֶבְטַח־בּוֹ: כִּי הוּא יַצִּילְךָ מִפַּח יָקוּשׁ מִדֶּֽבֶר הַוָּוֹת: בְּאֶבְרָתוֹ יָֽסֶךְ לָךְ וְתַֽחַת־כְּנָפָיו תֶּחְסֶה צִנָּה וְסֹחֵרָה אֲמִתּוֹ: לֹא־תִירָא מִפַּֽחַד לָֽיְלָה מֵחֵץ יָעוּף יוֹמָם: מִדֶּֽבֶר בָּאֹֽפֶל יַהֲלֹךְ מִקֶּֽטֶב יָשׁוּד צָהֳרָֽיִם: יִפֹּל מִצִּדְּךָ אֶֽלֶף וּרְבָבָה מִימִינֶֽךָ אֵלֶֽיךָ לֹא יִגָּשׁ: רַק בְּעֵינֶֽיךָ תַבִּיט וְשִׁלֻּמַת רְשָׁעִים תִּרְאֶה: כִּי־אַתָּה יְהֹוָה מַחְסִי עֶלְיוֹן שַֽׂמְתָּ מְעוֹנֶֽךָ: לֹא־תְאֻנֶּה אֵלֶֽיךָ רָעָה וְנֶֽגַע לֹא־יִקְרַב בְּאָהֳלֶֽךָ: כִּי מַלְאָכָיו יְצַוֶּה־לָּךְ לִשְׁמָרְךָ בְּכָל־דְּרָכֶֽיךָ: עַל־כַּפַּֽיִם יִשָּׂאֽוּנְךָ פֶּן־תִּגֹּף בָּאֶֽבֶן רַגְלֶֽךָ: עַל־שַֽׁחַל וָפֶֽתֶן תִּדְרֹךְ תִּרְמֹס כְּפִיר וְתַנִּין: כִּי בִי חָשַׁק וַאֲפַלְּטֵֽהוּ אֲשַׂגְּבֵֽהוּ כִּי־יָדַע שְׁמִי: יִקְרָאֵֽנִי וְאֶעֱנֵֽהוּ עִמּוֹ־אָנֹכִי בְצָרָה אֲחַלְּצֵֽהוּ וַאֲכַבְּדֵֽהוּ: אֹֽרֶךְ יָמִים אַשְׂבִּיעֵֽהוּ וְאַרְאֵֽהוּ בִּישׁוּעָתִי: אֹֽרֶךְ יָמִים אַשְׂבִּיעֵֽהוּ וְאַרְאֵֽהוּ בִּישׁוּעָתִי:
 
 
-He who dwells in the shelter of the Supreme One, under the protection of Shadai He will abide. I say of Adonoy, [He is] my refuge and my stronghold, my God in Whom I trust. For He will save you from the snare-trap, from destructive pestilence. With His wings He will cover you and beneath His wings, you will find refuge; His truth is a shield, a full shield. You will not fear the terror of night, nor the arrow that flies by day, the pestilence that prowls in darkness, nor the deadly plague that ravages at noon. A thousand will fall at your [left] side, and ten thousand at your [right] side but it⁵ shall not come near you. Only with your eyes will you behold and see the punishment of the wicked.⁶ the destruction but you will not be harmed by it. For you [have proclaimed]: Adonoy is my refuge, the Supreme One you have made your dwelling No evil shall befall you, and no plague shall come near your tent. For His angels He will command on your behalf— to guard you in all your ways. They will carry you upon their hands, lest you hurt your foot on a rock. You will tread upon lion and snake, you will trample young lion and serpent. Because he clings to Me with desire, I will save him; I will strengthen him, for he knows My Name. When he calls upon Me, I will answer him; I am with him in distress, I will free him and honor him. I will satiate him with longevity, and will let him see My deliverance. I will satiate him with longevity and will let him see My deliverance.
+He who dwells in the shelter of the Supreme One, under the protection of Shadai He will abide. I say of Adonoy, [He is] my refuge and my stronghold, my God in Whom I trust. For He will save you from the snare-trap, from destructive pestilence. With His wings He will cover you and beneath His wings, you will find refuge; His truth is a shield, a full shield. You will not fear the terror of night, nor the arrow that flies by day, the pestilence that prowls in darkness, nor the deadly plague that ravages at noon. A thousand will fall at your [left] side, and ten thousand at your [right] side but it⁵ shall not come near you. Only with your eyes will you behold and see the punishment of the wicked.⁶ For you [have proclaimed]: Adonoy is my refuge, the Supreme One you have made your dwelling No evil shall befall you, and no plague shall come near your tent. For His angels He will command on your behalf— to guard you in all your ways. They will carry you upon their hands, lest you hurt your foot on a rock. You will tread upon lion and snake, you will trample young lion and serpent. Because he clings to Me with desire, I will save him; I will strengthen him, for he knows My Name. When he calls upon Me, I will answer him; I am with him in distress, I will free him and honor him. I will satiate him with longevity, and will let him see My deliverance. I will satiate him with longevity and will let him see My deliverance.
 
 footnotes:
 ⁵ “It” refers to “arrow,” “pestilence,” and “plague” of the previous verse.
-⁶ You will only see
+⁶ You will only see the destruction but you will not be harmed by it.
 
 
 ###### Siddur Ashkenaz, Weekday, Maariv, Keri'at Shema al Hamita 12
@@ -14061,15 +14055,15 @@ footnotes:
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**) בְּעָלְ֒מָֽא דִּי־בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ **אָמֵן**: **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְ֒מֵי עָלְ֒מַיָּא** יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא **בְּרִיךְ הוּא** לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**: עַל יִשְׂרָאֵל וְעַל רַבָּנָן וְעַל תַלְמִידֵיהוֹן וְעַל כָּל תַּלְמִידֵי תַלְמִידֵיהוֹן. וְעַל כָּל מָאן דְּעָסְ֒קִין בְּאוֹרַיְתָא. דִּי בְאַתְרָא הָדֵין וְדִי בְכָל אֲתַר וַאֲתַר. יְהֵא לְהוֹן וּלְכוֹן שְׁלָמָא רַבָּא חִנָּא וְחִסְדָּא וְרַחֲמִין וְחַיִּין אֲרִיכִין וּמְזוֹנָא רְוִיחֵי וּפוּרְקָנָא מִן קֳדָם אֲבוּהוֹן דְבִשְׁמַיָּא (וְאַרְעָא) וְאִמְרוּ **אָמֵן**: יְהֵא שְׁלָמָֽא רַבָּֽא מִן־שְׁמַיָּֽא וְחַיִּים עָלֵֽינוּ וְעַל־כָּל־יִשְׂרָאֵל וְאִמְרוּ **אָמֵן**: עוֹשֶׂה שָׁלוֹם (בעשי"ת הַשָּׁלוֹם) בִּמְרוֹמָיו הוּא יַעֲשֶׂה שָׁלוֹם עָלֵֽינוּ וְעַל כָּל יִשְׂרָאֵל וְאִמְרוּ **אָמֵן**:
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name in the world which He created according to His will and may He rule His kingdom.² In your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future³— and say Amein. May His great Name be blessed forever and for all eternity.⁴ Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled⁵ be the Name of the Holy One, blessed is He; above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein. Upon Israel, and upon our Sages, and upon their disciples, and upon all the disciples of their disciples, and upon all those who engage in Torah study in this land and in every land. May there be unto them and unto you abundant peace, favor, kindness, compassion, long life, ample sustenance and redemption from their Father Who is in heaven and on earth, —and say Amein. May there be abundant peace from heaven and a good life for us and for all Israel, —and say Amein. He Who makes peace (*Ten Days of Penitence:* the peace) in His high heavens may He, in His mercy, make peace for us and for all Israel, —and say Amein.
+Exalted and sanctified¹ be His great Name in the world which He created according to His will and may He rule His kingdom.² In your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future³— and say Amein. May His great Name be blessed forever and for all eternity.⁴ Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled⁵ be the Name of the Holy One, blessed is He; above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein. Upon Israel, and upon our Sages, and upon their disciples, and upon all the disciples of their disciples, and upon all those who engage in Torah study in this land and in every land. May there be unto them and unto you abundant peace, favor, kindness, compassion, long life, ample sustenance and redemption from their Father Who is in heaven and on earth, —and say Amein. May there be abundant peace from heaven and a good life for us and for all Israel, —and say Amein. He Who makes peace (*Ten Days of Penitence:* the peace) in His high heavens may He, in His mercy, make peace for us and for all Israel, —and say Amein.
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 ² May His sovereignty be revealed.
 ³ We pray that the redemption will come speedily and that the process of the redemption itself will not be prolonged.—Siddur HaGra
 ⁴ This phrase, the heart of the Kaddish, is found almost verbatim in Daniel 2:20.
 ⁵ The ten expressions of praise in the Kaddish refer to the ten utterances by which God created the world. (See Maseches Avos 5:1.)
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -14186,10 +14180,10 @@ Rabbi Eliezer said on behalf of Rabbi Chanina: the disciples of the wise increas
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ###### Siddur Ashkenaz, Shabbat, Kabbalat Shabbat, Kaddish DeRabbanan 2
@@ -14243,10 +14237,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -14446,13 +14440,13 @@ And Adonoy spoke to Moses saying: Speak to the children of Israel, and tell them
 **וֶאֱמוּנָה** כָּל־זֹאת וְקַיָּם עָלֵֽינוּ כִּי הוּא יְהֹוָה אֱלֹהֵֽינוּ וְאֵין זוּלָתוֹ וַאֲנַֽחְנוּ יִשְׂרָאֵל עַמּוֹ: הַפּוֹדֵֽנוּ מִיַּד מְלָכִים מַלְכֵּֽנוּ הַגּוֹאֲלֵֽנוּ מִכַּף כָּל־הֶעָרִיצִים: הָאֵל הַנִּפְרָע לָֽנוּ מִצָּרֵֽינוּ וְהַמְשַׁלֵּם גְּמוּל לְכָל אֹיְ֒בֵי נַפְשֵֽׁנוּ: הָעֹשֶׂה גְדוֹלוֹת עַד־אֵין חֵֽקֶר וְנִפְלָאוֹת עַד־אֵין מִסְפָּר: הַשָּׂם נַפְשֵֽׁנוּ בַּחַיִּים וְלֹא־נָתַן לַמּוֹט רַגְלֵֽנוּ הַמַּדְרִיכֵֽנוּ עַל בָּמוֹת אֹיְ֒בֵֽינוּ וַיָּֽרֶם קַרְנֵֽנוּ עַל כָּל־שׂוֹנְ֒אֵֽינוּ: הָעֹֽשֶׂה לָּֽנוּ נִסִּים וּנְקָמָה בְּפַרְעֹה אוֹתוֹת וּמוֹפְ֒תִים בְּאַדְמַת בְּנֵי חָם: הַמַּכֶּה בְעֶבְרָתוֹ כָּל בְּכוֹרֵי מִצְרָֽיִם וַיּוֹצֵא אֶת־עַמּוֹ יִשְׂרָאֵל מִתּוֹכָם לְחֵרוּת עוֹלָם: הַמַּעֲבִיר בָּנָיו בֵּין גִּזְרֵי יַם סוּף אֶת־רוֹדְ֒פֵיהֶם וְאֶת־שׂוֹנְ֒אֵיהֶם בִּתְהוֹמוֹת טִבַּע: וְרָאוּ בָנָיו גְּבוּרָתוֹ שִׁבְּ֒חוּ וְהוֹדוּ לִשְׁמוֹ: וּמַלְכוּתוֹ בְרָצוֹן קִבְּ֒לוּ עֲלֵיהֶם משֶׁה וּבְנֵי יִשְׂרָאֵל לְךָ עָנוּ שִׁירָה בְּשִׂמְחָה רַבָּה וְאָמְ֒רוּ כֻלָּם:
 
 
-—and faithful is all this,¹ and it is permanently established with us that he is Adonoy, our God, and there is nothing besides Him, and that we, Israel, are His people. [He] Who liberated us from the hand of kings,² [is] our King, Who redeemed us from the grasp of all the tyrants.³ [He is] the Almighty Who exacts payment [punishment] from our oppressors,⁴ says that “oppressors” (צרינו) refers to those who actively persecute us whereas “enemies” (אויבינו) refers to those who would rejoice over our misfortune without necessarily contributing to our downfall in an outright manner. and brings retribution on all those who are enemies of our soul. He does great things⁵ beyond comprehension, miracles and wonders without number. He sustains our soul in life⁶ and does not allow our feet to slip. He makes us tread upon the high places of our enemies, and exalts our strength over all who hate us. He performed miracles for us and vengeance upon Pharaoh, signs and wonders in the land of the Hamites. He slew in His wrath, all the firstborn of Egypt, and brought out His people, Israel, from their midst to everlasting⁷ freedom. He led His children through the divided parts of the Sea of Reeds, their pursuers and their enemies He drowned in its depths. And His children saw His mighty power— they praised and gave thanks to His Name, His sovereignty they willingly accepted; Moses and the children of Israel sang unto You with great joy, and they all said:
+—and faithful is all this,¹ and it is permanently established with us that he is Adonoy, our God, and there is nothing besides Him, and that we, Israel, are His people. [He] Who liberated us from the hand of kings,² [is] our King, Who redeemed us from the grasp of all the tyrants.³ [He is] the Almighty Who exacts payment [punishment] from our oppressors,⁴ and brings retribution on all those who are enemies of our soul. He does great things⁵ beyond comprehension, miracles and wonders without number. He sustains our soul in life⁶ and does not allow our feet to slip. He makes us tread upon the high places of our enemies, and exalts our strength over all who hate us. He performed miracles for us and vengeance upon Pharaoh, signs and wonders in the land of the Hamites. He slew in His wrath, all the firstborn of Egypt, and brought out His people, Israel, from their midst to everlasting⁷ freedom. He led His children through the divided parts of the Sea of Reeds, their pursuers and their enemies He drowned in its depths. And His children saw His mighty power— they praised and gave thanks to His Name, His sovereignty they willingly accepted; Moses and the children of Israel sang unto You with great joy, and they all said:
 
 footnotes:
 ¹ All that we have affirmed in the Shema. is true and trustworthy.—Etz Yosef
 ² He redeemed us from Pharaoh, and saved us from Sichon and Og in the days of Moses and from the thirty-one kings in the days of Joshua.—Etz Yosef
 ³ “Tyrants” include Amalek and others who wanted to destroy us.—Etz Yosef
-⁴ The Malbim
+⁴ The Malbim says that “oppressors” (צרינו) refers to those who actively persecute us whereas “enemies” (אויבינו) refers to those who would rejoice over our misfortune without necessarily contributing to our downfall in an outright manner.
 ⁵ “Great things” refers to the way God rules according to the laws of nature and “wonders” refers to those things that are classified as miracles.—Siach Yitzchak
 ⁶ Not only does God sustain our souls in exile, but He also sustains our physical well-being.—Siach Yitzchak
 ⁷ The redemption from Egypt is the source for all later redemptions; it is the source from which our final and total salvation will spring. We became free, never again to taste the bitterness of spiritual or physical bondage.—Sfas Emes
@@ -14499,13 +14493,13 @@ footnotes:
 **הַשְׁכִּיבֵֽנוּ** יְהֹוָה אֱלֹהֵֽינוּ לְשָׁלוֹם וְהַעֲמִידֵֽנוּ מַלְכֵּֽנוּ לְחַיִּים וּפְרוֹשׂ עָלֵֽינוּ סֻכַּת שְׁלוֹמֶֽךָ וְתַקְּ֒נֵֽנוּ בְּעֵצָה טוֹבָה מִלְּ֒פָנֶֽיךָ וְהוֹשִׁיעֵֽנוּ לְמַֽעַן שְׁמֶֽךָ וְהָגֵן בַּעֲדֵֽנוּ וְהָסֵר מֵעָלֵֽינוּ אוֹיֵב דֶּֽבֶר וְחֶֽרֶב וְרָעָב וְיָגוֹן וְהָסֵר שָׂטָן מִלְּ֒פָנֵֽינוּ וּמֵאַחֲרֵֽינוּ וּבְצֵל כְּנָפֶֽיךָ תַּסְתִּירֵֽנוּ כִּי אֵל שׁוֹמְ֒רֵֽנוּ וּמַצִּילֵֽנוּ אָֽתָּה כִּי אֵל מֶֽלֶךְ חַנּוּן וְרַחוּם אָֽתָּה וּשְׁמוֹר צֵאתֵֽנוּ וּבוֹאֵֽנוּ לְחַיִּים וּלְשָׁלוֹם מֵעַתָּה וְעַד עוֹלָם: וּפְרוֹשׂ עָלֵֽינוּ סֻכַּת שְׁלוֹמֶךָ: בָּרוּךְ אַתָּה יְהֹוָה הַפּוֹרֵשׂ סֻכַּת שָׁלוֹם עָלֵֽינוּ וְעַל כָּל עַמּוֹ יִשְׂרָאֵל וְעַל יְרוּשָׁלָֽיִם:
 
 
-Adonoy our God; make us lie down in peace, our King, raise us again to life¹² Spread over us the shelter of Your peace, and direct us to better ourselves through Your good counsel;¹³ and *Siach Yitzchak* and deliver us for Your Name’s sake. Shield us, and remove from us¹⁴ enemies, pestilence, sword, famine and sorrow. Remove the adversary¹⁵ and others from before us and from behind us, and shelter us in the shadow of Your wings. For, Almighty, You are our Protector and Rescuer, For, Almighty You are a gracious and merciful King. Guard our going out and our coming in for life and peace for now forever. And spread over us²¹ the shelter of Your peace. Blessed are You, Adonoy, Who spreads the shelter of peace over us and over all His people, Israel and over Jerusalem.
+Adonoy our God; make us lie down in peace, our King, raise us again to life¹² Spread over us the shelter of Your peace, and direct us to better ourselves through Your good counsel;¹³ and deliver us for Your Name’s sake. Shield us, and remove from us¹⁴ enemies, pestilence, sword, famine and sorrow. Remove the adversary¹⁵ from before us and from behind us, and shelter us in the shadow of Your wings. For, Almighty, You are our Protector and Rescuer, For, Almighty You are a gracious and merciful King. Guard our going out and our coming in for life and peace for now forever. And spread over us²¹ the shelter of Your peace. Blessed are You, Adonoy, Who spreads the shelter of peace over us and over all His people, Israel and over Jerusalem.
 
 footnotes:
 ¹² Undisturbed peace, and strength for a new day of vigorous living, are the gifts that night brings and for which we pray to God.—S.R. Hirsch
-¹³ We particularly ask of Him at night to bless us with wise counsel. Daytime is the time for achievement, but the rest that comes with nightfall is made to allow man to compose his thoughts. By virtue of the complete relaxation It affords, sleep endows the mind and spirit with renewed vigor. We pray therefore for Divine aid so that our nightly rest will help us take wise counsel and affirm worthy resolution for future days.—Avudraham
+¹³ We particularly ask of Him at night to bless us with wise counsel. Daytime is the time for achievement, but the rest that comes with nightfall is made to allow man to compose his thoughts. By virtue of the complete relaxation It affords, sleep endows the mind and spirit with renewed vigor. We pray therefore for Divine aid so that our nightly rest will help us take wise counsel and affirm worthy resolution for future days.—Avudraham and Siach Yitzchak
 ¹⁴ Shield us from trouble before it comes, and remove it from us if it has already come.—Siach Yitzchak
-¹⁵ The Hebrew word שטן (Satan) used in the Prayer Book refers to the Evil Impulse, the lower passions which are a hindrance to man’s pursuit of the nobler aims in life. It is against the dominance of this impulse that the Jew prays. The “adversary,” therefore, is any person, spirit, or Evil Impulse that seduces us to do wrong.—Dover Sholom
+¹⁵ The Hebrew word שטן (Satan) used in the Prayer Book refers to the Evil Impulse, the lower passions which are a hindrance to man’s pursuit of the nobler aims in life. It is against the dominance of this impulse that the Jew prays. The “adversary,” therefore, is any person, spirit, or Evil Impulse that seduces us to do wrong.—Dover Sholom and others
 ²¹ Up to this point the Shabbos Maariv Service is identical to the week night services. Since this Friday evening prayer is the point of transition to the Shabbos Shemoneh Esrei, the concluding phrase of this blessing is changed from שׁוֹמֵר עַמוֹ יִשְׂרָאֵל לָעַד , “Who guards His people Israel forever,” for the Shabbos does not require protection. The Shabbos itself protects the Jew and causes every thought of grief and anxiety to fade away. It brings us the blissful sense of security that we lack during the week when we feel the need for protection.
 
 
@@ -14551,14 +14545,14 @@ footnotes:
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**) בְּעָלְ֒מָֽא דִּי־בְרָא כִרְעוּתֵהּ וְיַמְלִיךְ מַלְכוּתֵהּ בְּחַיֵּיכוֹן וּבְיוֹמֵיכוֹן וּבְחַיֵּי דְכָל־בֵּית יִשְׂרָאֵל בַּעֲגָלָא וּבִזְמַן קָרִיב וְאִמְרוּ **אָמֵן**: **יְהֵא שְׁמֵהּ רַבָּא מְבָרַךְ לְעָלַם וּלְעָלְ֒מֵי עָלְ֒מַיָּא** יִתְבָּרַךְ וְיִשְׁתַּבַּח וְיִתְפָּאַר וְיִתְרוֹמַם וְיִתְנַשֵּׂא וְיִתְהַדָּר וְיִתְעַלֶּה וְיִתְהַלָּל שְׁמֵהּ דְקוּדְשָׁא **בְּרִיךְ הוּא** לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name in the world which He created according to His will and may He rule His kingdom.² In your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future³— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled⁵ be the Name of the Holy One, blessed is He; above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+Exalted and sanctified¹ be His great Name in the world which He created according to His will and may He rule His kingdom.² In your lifetime and in your days, and in the lifetime of the entire House of Israel, speedily and in the near future³— and say Amein. May His great Name be blessed forever and for all eternity. Blessed and praised, glorified, and exalted and uplifted, honored and elevated and extolled⁵ be the Name of the Holy One, blessed is He; above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 ² May His sovereignty be revealed.
 ³ We pray that the redemption will come speedily and that the process of the redemption itself will not be prolonged.—Siddur HaGra
 ⁵ The ten expressions of praise in the Kaddish refer to the ten utterances by which God created the world. (See Maseches Avos 5:1.)
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -14634,11 +14628,11 @@ You are mighty forever, my Master; You are the Resurrector of the dead the Power
 בחורף: מַשִּׁיב הָרֽוּחַ וּמוֹרִיד הַגֶּֽשֶׁם: בקיץ: מוֹרִיד הַטָּל
 
 
-*From the Musaf of*Shemini Atzeres*until the*Musaf*of the first day of Pesach you should say:* Causer of the wind to blow and of the rain to fall.¹⁰ 2a): “There are three ׳keys’ which God retains in His own hands and does not entrust to any emissary: the key to rain, the key to childbirth, and the key to the resurrection of the dead.”
+*From the Musaf of*Shemini Atzeres*until the*Musaf*of the first day of Pesach you should say:* Causer of the wind to blow and of the rain to fall.¹⁰
 *From the Musaf of the first day of Pesach until the Musaf of Shemini Atzeres one should say:* He causes the dew to descend.
 
 footnotes:
-¹⁰ God’s might is as much manifested in causing the rain as it is in reviving the dead. In fact the Talmud (Maseches Taanis 7a) declares in the name of Rabbi Avohu: “The day when rain falls is greater than the day of the resurrection of the dead.” Rabbi Yochanan said, (Ibid,
+¹⁰ God’s might is as much manifested in causing the rain as it is in reviving the dead. In fact the Talmud (Maseches Taanis 7a) declares in the name of Rabbi Avohu: “The day when rain falls is greater than the day of the resurrection of the dead.” Rabbi Yochanan said, (Ibid, 2a): “There are three ׳keys’ which God retains in His own hands and does not entrust to any emissary: the key to rain, the key to childbirth, and the key to the resurrection of the dead.”
 
 
 ####### Siddur Ashkenaz, Shabbat, Maariv, Amidah, Divine Might 3
@@ -14743,12 +14737,12 @@ Our God, and God of our fathers, be pleased with our rest, sanctify us with Your
 **רְצֵה** יְהֹוָה אֱלֹהֵֽינוּ בְּעַמְּךָ יִשְׂרָאֵל וּבִתְפִלָּתָם וְהָשֵׁב אֶת הָעֲבוֹדָה לִדְבִיר בֵּיתֶֽךָ וְאִשֵּׁי יִשְׂרָאֵל וּתְפִלָּתָם בְּאַהֲבָה תְקַבֵּל בְּרָצוֹן וּתְהִי לְרָצוֹן תָּמִיד עֲבוֹדַת יִשְׂרָאֵל עַמֶּֽךָ:
 
 
-Be pleased,⁴⁴ Adonoy, our God, with Your people, Israel, and their prayer;⁴⁵ and restore the service to the Holy of Holies in Your abode, and the fire-offerings⁴⁶ (priests) every day following the morning fire-offering.—*Maseches Berachos* 11b of Israel; and accept their prayer, lovingly and willingly. And may You always find pleasure with the service of Your people, Israel.
+Be pleased,⁴⁴ Adonoy, our God, with Your people, Israel, and their prayer;⁴⁵ and restore the service to the Holy of Holies in Your abode, and the fire-offerings⁴⁶ of Israel; and accept their prayer, lovingly and willingly. And may You always find pleasure with the service of Your people, Israel.
 
 footnotes:
 ⁴⁴ The three concluding benedictions are known as the benedictions of thanksgiving. They consist of prayers for the re-establishment of God’s service at Jerusalem; thanksgiving for God’s daily wonders in our behalf; and a prayer for peace and prosperity.
 ⁴⁵ In the previous blessings the first person was used: “Heal us,” “Have mercy on us,” whereas here the third person is used: “Their prayer,” “Accept their prayer.” In order to achieve a level in which we will be a source of pleasure to God, we must possess greater merit than what we as individuals can claim. We therefore ask God to take pleasure in the entire people of Israel among whom there are pious and righteous individuals who possess great merit, and we ask Him to accept “their prayer” with love and satisfaction.—Siach Yitzchok
-⁴⁶ The prayer “Be pleased” in a different form was recited by the Kohanim
+⁴⁶ The prayer “Be pleased” in a different form was recited by the Kohanim (priests) every day following the morning fire-offering.—Maseches Berachos 11b
 
 
 ####### Siddur Ashkenaz, Shabbat, Maariv, Amidah, Temple Service 2
@@ -14922,11 +14916,11 @@ May the words of my mouth and the thoughts of my heart be acceptable before You,
 **אֱלֹהַי** נְצוֹר לְשׁוֹנִי מֵרָע וּשְׂפָתַי מִדַּבֵּר מִרְמָה. וְלִמְקַלְלַי נַפְשִׁי תִדּוֹם וְנַפְשִׁי כֶּעָפָר לַכֹּל תִּהְיֶה. פְּתַח לִבִּי בְּתוֹרָתֶֽךָ וּבְמִצְוֹתֶֽיךָ תִּרְדֹּף נַפְשִׁי. וְכֹל הַחוֹשְׁבִים עָלַי רָעָה מְהֵרָה הָפֵר עֲצָתָם וְקַלְקֵל מַחֲשַׁבְתָּם: עֲשֵׂה לְמַֽעַן שְׁמֶֽךָ עֲשֵׂה לְמַֽעַן יְמִינֶֽךָ עֲשֵׂה לְמַֽעַן קְדֻשָּׁתֶֽךָ עֲשֵׂה לְמַֽעַן תּוֹרָתֶֽךָ. לְמַֽעַן יֵחָלְצוּן יְדִידֶֽיךָ הוֹשִֽׁיעָה יְמִינְךָ וַעֲנֵֽנִי: יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶֽיךָ יְהֹוָה צוּרִי וְגוֹאֲלִי:
 
 
-My God, guard my tongue from evil⁵⁸ and my lips from speaking deceitfully. May my soul be unresponsive to those who curse me; and let my soul be like dust to all. Open my heart to Your Torah and let my soul pursue Your commandments.⁵⁹ let my soul know no indifference, indolence, or passivity. Let me demonstrate zealous and vigorous endeavor in all things pertaining to Your *mitzvos*.—*Etz Yosef; S.R. Hirsch* And all who plan evil against me, quickly annul their counsel and frustrate their intention. Act for the sake of Your right hand. Act for the sake of Your holiness. Act for the sake of Your Torah. In order that Your loved ones be released, deliver [with] Your right hand and answer me. May the words of my mouth and the thoughts of my heart be acceptable before You Adonoy, my Rock and my Redeemer.
+My God, guard my tongue from evil⁵⁸ and my lips from speaking deceitfully. May my soul be unresponsive to those who curse me; and let my soul be like dust to all. Open my heart to Your Torah and let my soul pursue Your commandments.⁵⁹ And all who plan evil against me, quickly annul their counsel and frustrate their intention. Act for the sake of Your right hand. Act for the sake of Your holiness. Act for the sake of Your Torah. In order that Your loved ones be released, deliver [with] Your right hand and answer me. May the words of my mouth and the thoughts of my heart be acceptable before You Adonoy, my Rock and my Redeemer.
 
 footnotes:
 ⁵⁸ This prayer was the personal meditation of Mar the son of Ravina, which he recited after he completed his prayers (Maseches Berachos 17a), and it is therefore expressed in the singular. The Jew prays that his mouth, his tongue, and his lips, which have just served as the instruments for his communion with God, will not forfeit any of their moral purity in his dealings with his fellow men—Yaavetz
-⁵⁹ May I have an open, receptive and understanding mind and spirit in the study of Torah. When it comes to mitzvos,
+⁵⁹ May I have an open, receptive and understanding mind and spirit in the study of Torah. When it comes to mitzvos, let my soul know no indifference, indolence, or passivity. Let me demonstrate zealous and vigorous endeavor in all things pertaining to Your mitzvos.—Etz Yosef; S.R. Hirsch
 
 
 ####### Siddur Ashkenaz, Shabbat, Maariv, Amidah, Concluding Passage 3
@@ -15056,10 +15050,10 @@ Our God, and God of our fathers, be pleased with our rest, sanctify us with Your
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ###### Siddur Ashkenaz, Shabbat, Maariv, Kaddish Shalem 2
@@ -15110,10 +15104,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -15351,10 +15345,10 @@ footnotes:
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ###### Siddur Ashkenaz, Shabbat, Maariv, Mourner's Kaddish 2
@@ -15408,10 +15402,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -15459,19 +15453,19 @@ He Who makes peace (*Ten Days of Penitence:* the peace) in His high heavens may 
 לְדָוִד יְהֹוָה אוֹרִי וְיִשְׁעִי מִמִּי אִירָא יְהֹוָה מָעוֹז חַיַּי מִמִּי אֶפְחָד: בִּקְ֒רֹב עָלַי מְרֵעִים לֶאֱכֹל אֶת בְּשָׂרִי צָרַי וְאֹיְ֒בַי לִי הֵֽמָּה כָשְׁ֒לוּ וְנָפָֽלוּ: אִם תַּחֲנֶה עָלַי מַחֲנֶה לֺא יִירָא לִבִּי אִם תָּקוּם עָלַי מִלְחָמָה בְּזֹאת אֲנִי בוֹטֵֽחַ: אַחַת שָׁאַֽלְתִּי מֵאֵת יְהֹוָה אוֹתָהּ אֲבַקֵּשׁ שִׁבְתִּי בְּבֵית יְהֹוָה כָּל יְמֵי חַיַּי לַחֲזוֹת בְּנֹֽעַם יְהֹוָה וּלְבַקֵּר בְּהֵיכָלוֹ: כִּי יִצְפְּ֒נֵֽנִי בְּסֻכֹּה בְּיוֹם רָעָה יַסְתִּרֵֽנִי בְּסֵֽתֶר אָהֳלוֹ בְּצוּר יְרוֹמְ֒מֵֽנִי: וְעַתָּה יָרוּם רֹאשִׁי עַל אֹיְ֒בַי סְבִיבוֹתָי וְאֶזְבְּחָה בְאָהֳלוֹ זִבְחֵי תְרוּעָה אָשִֽׁירָה וַאֲזַמְּ֒רָה לַיהוָֹה: שְׁמַע יְהֹוָה קוֹלִי אֶקְרָא וְחָנֵּֽנִי וַעֲנֵֽנִי: לְךָ אָמַר לִבִּי בַּקְּ֒שׁוּ פָנָי אֶת פָּנֶֽיךָ יְהֹוָה אֲבַקֵּשׁ: אַל תַּסְתֵּר פָּנֶֽיךָ מִמֶּֽנִּי אַל תַּט בְּאַף עַבְדֶּֽךָ עֶזְרָתִי הָיִֽיתָ אַל תִּטְּ֒שֵֽׁנִי וְאַל תַּעַזְבֵֽנִי אֱלֺהֵי יִשְׁעִי: כִּי אָבִי וְאִמִּי עֲזָבֽוּנִי וַיהוָֹה יַאַסְפֵֽנִי: הוֹרֵֽנִי יְהֹוָה דַּרְכֶּֽךָ וּנְחֵֽנִי בְּאֹֽרַח מִישׁוֹר לְמַֽעַן שׁוֹרְ֒רָי: אַל תִּתְּ֒נֵֽנִי בְּנֶֽפֶשׁ צָרָי כִּי קָֽמוּ בִי עֵֽדֵי שֶֽׁקֶר וִיפֵֽחַ חָמָס: לוּלֵא הֶאֱמַֽנְתִּי לִרְאוֹת בְּטוּב יְהֹוָה בְּאֶֽרֶץ חַיִּים: קַוֵּה אֶל יְהֹוָה חֲזַק וְיַאֲמֵץ לִבֶּךָ וְקַוֵּה אֶל יְהֹוָה:
 
 
-By David: Adonoy is my light and my salvation, whom shall I fear? Adonoy is the strength¹ of my life, of whom shall I be afraid? When evildoers approach me to devour my flesh— my tormentors and my foes they stumble and fall. If an army should encamp against me, my heart would not fear; if war were to rise against me, in this² I trust. One thing I request of Adonoy, [only] that shall I seek, that I may dwell³ 40b in the House of Adonoy all the days of my life, to behold the pleasantness of Adonoy, and to meditate in His Sanctuary. For He will hide me in His Tabernacle⁴ on the day of distress, He will conceal me in the shelter of His Tent, upon a rock He will lift me. And now my head is raised high above my enemies around me;⁵ and I will offer in His Tent, sacrifices accompanied by trumpets of joy; I will sing and chant to Adonoy. Adonoy, hear my voice⁶ when I call; be gracious to me and answer me. Of You, my heart has said, Seek My Presence; Your Presence, Adonoy I will seek. Conceal not Your Presence from me, do not turn away Your servant in anger. You have been my help; neither cast me off nor abandon me, God of my deliverance. When my father and mother abandon⁷ me, Adonoy will gather me up. Adonoy, teach me Your way, and lead me in the path of uprightness, because of my watchers.⁸ Do not deliver me to the will of my tormentors, for false witnesses have risen against me, who breathe violence. Had I not believed⁹ that I would see the goodness of Adonoy in the land of living.¹⁰ holds that it refers to the World-to-Come; and Malbim says that it refers to Eretz Yisroel. Hope to Adonoy, be strong and He will give you courage; and hope to Adonoy.
+By David: Adonoy is my light and my salvation, whom shall I fear? Adonoy is the strength¹ of my life, of whom shall I be afraid? When evildoers approach me to devour my flesh— my tormentors and my foes they stumble and fall. If an army should encamp against me, my heart would not fear; if war were to rise against me, in this² I trust. One thing I request of Adonoy, [only] that shall I seek, that I may dwell³ in the House of Adonoy all the days of my life, to behold the pleasantness of Adonoy, and to meditate in His Sanctuary. For He will hide me in His Tabernacle⁴ on the day of distress, He will conceal me in the shelter of His Tent, upon a rock He will lift me. And now my head is raised high above my enemies around me;⁵ and I will offer in His Tent, sacrifices accompanied by trumpets of joy; I will sing and chant to Adonoy. Adonoy, hear my voice⁶ when I call; be gracious to me and answer me. Of You, my heart has said, Seek My Presence; Your Presence, Adonoy I will seek. Conceal not Your Presence from me, do not turn away Your servant in anger. You have been my help; neither cast me off nor abandon me, God of my deliverance. When my father and mother abandon⁷ me, Adonoy will gather me up. Adonoy, teach me Your way, and lead me in the path of uprightness, because of my watchers.⁸ Do not deliver me to the will of my tormentors, for false witnesses have risen against me, who breathe violence. Had I not believed⁹ that I would see the goodness of Adonoy in the land of living.¹⁰ Hope to Adonoy, be strong and He will give you courage; and hope to Adonoy.
 
 footnotes:
 ¹ Rav S.R. Hirsch translates, “Adonoy is the source of my life’s strength,” thus David declares that God is the fount from which his life derives its power to resist all foes.
 ² David says that he trusts in the declaration stated in the opening verse, “Adonoy is my light and my salvation; whom shall I fear?—Rashi, Radak
-³ The literal translation of שבתי is “my sitting.” The Talmud states that “no man may ‘sit’ in the courtyard of the Temple except for the kings of the House of David.”—Maseches Sotah
+³ The literal translation of שבתי is “my sitting.” The Talmud states that “no man may ‘sit’ in the courtyard of the Temple except for the kings of the House of David.”—Maseches Sotah 40b
 ⁴ The Vilna Gaon comments that all the commandments pertaining to Succos are implied in this verse and the next.
 ⁵ David declares, “Because I look up to God in every aspect of my existence, I am so exalted that no enemy can harm me.—S.R. Hirsch
 ⁶ This verse alludes to Rosh Hashana and Yom Kippur. “Hear my voice,” refers to Rosh Hashana when we sound the shofar. The word “my voice (sound)” refers to the “voice” of the shofar. “When I call” refers to Yom Kippur, about which Isaiah (55:6) said, “call to Him when He is near.”—Siddur HaGra
 ⁷ Even if I were so depraved that my own mother and father would abandon me to my own devices, God would still gather me up and believe in my ability to mend my ways.—S.R. Hirsch
 ⁸ I.e., his enemies. David asks for Divine help that he be saved even from the mere semblance of wrongdoing so that his foes should not be able to rejoice over his faults.—S.R. Hirsch
 ⁹ “These false witnesses would have destroyed me had I not believed that I would see the goodness of God in the land of the living.”—Rashi, Radak
-¹⁰ There are various interpretations of the “Land of the living.” Some hold that it refers to the present world in which we live—Metsudas Tzion; Ramban
+¹⁰ There are various interpretations of the “Land of the living.” Some hold that it refers to the present world in which we live—Metsudas Tzion; Ramban holds that it refers to the World-to-Come; and Malbim says that it refers to Eretz Yisroel.
 
 
 ###### Siddur Ashkenaz, Shabbat, Maariv, LeDavid 3
@@ -15482,10 +15476,10 @@ footnotes:
 **יִתְגַּדַּל** וְיִתְקַדַּשׁ שְׁמֵהּ רַבָּא (**אָמֵן**)
 
 
-Exalted and sanctified¹. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yis*k*adal (יִתְקַּדַל),” from the word קְדָל which means neck.—*Mishnah Berurah 56:2* be His great Name
+Exalted and sanctified¹ be His great Name
 
 footnotes:
-¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra
+¹ These opening words refer to the fulfillment of God’s prophecy, through Ezekiel (38:23) “And I will thus exalt Myself and sanctify Myself; and I will be known in the eyes of the many nations, and they will know that I am Adonoy.”—Levush, Siddur HaGra. One should be very careful to emphasize the letter gimel (ג) when saying the word “Yisgadal (יִתְגַּדַּל),” in order that it not be heard as “Yiskadal (יִתְקַּדַל),” from the word קְדָל which means neck.—Mishnah Berurah 56:2
 
 
 ###### Siddur Ashkenaz, Shabbat, Maariv, LeDavid 4
@@ -15539,10 +15533,10 @@ footnotes:
 לְעֵֽלָּא מִן־כָּל־ (בעשי"ת לְעֵֽלָּא לְעֵֽלָּא מִכָּל) בִּרְכָתָֽא וְשִׁירָתָֽא תֻּשְׁבְּ֒חָתָֽא וְנֶחָמָתָֽא דַּאֲמִירָן בְּעָלְ֒מָֽא וְאִמְרוּ **אָמֵן**:
 
 
-above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶in the name of the Vilna Gaon 56:14. praises and consolations⁷ which we utter in the world—and say Amein.
+above (*Ten Days of Penitence:* far above) all the blessings and hymns,⁶ praises and consolations⁷ which we utter in the world—and say Amein.
 
 footnotes:
-⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah
+⁶ May God be praised and exalted far beyond all the blessings, hymns and praises that are uttered.—Mishnah Berurah in the name of the Vilna Gaon 56:14.
 ⁷ Consolations are uttered because God is in mourning over the destruction of the Holy Temple and the exile of His people.
 
 
@@ -29846,11 +29840,11 @@ You blessed him like a tree planted beside streams of water.
 גְּנַנְתּו הִצַּלְתּו מֵאֵשׁ וּמִמַּיִם.
 
 
-You protected him,¹⁰ You rescued him from fire¹¹ 38:13. and from water;¹²
+You protected him,¹⁰ You rescued him from fire¹¹ and from water;¹²
 
 footnotes:
 ¹⁰ See Genesis 15:1, “Fear not Abram, I am your shield.”
-¹¹ This refers to the fiery pit into which Abraham was thrown by Nimrod. See Midrash, Bereishis Rabba
+¹¹ This refers to the fiery pit into which Abraham was thrown by Nimrod. See Midrash, Bereishis Rabba 38:13.
 ¹² This refers to the water that threatened Abraham on his way to Mt. Moriah to sacrifice Isaac. See Midrash Tanchuma to Genesis 32.
 
 
@@ -37883,12 +37877,11 @@ By the rivers of Babylon, there we sat and we also wept, when we remembered Zion
 **שִׁיר הַמַּעֲלוֹת** בְּשׁוּב יְהֹוָה אֶת־שִׁיבַת צִיּוֹן הָיִֽינוּ כְּחֹלְ֒מִים: אָז יִמָּלֵא שְׂחוֹק פִּֽינוּ וּלְשׁוֹנֵֽנוּ רִנָּה, אָז יֹאמְ֒רוּ בַגּוֹיִם הִגְדִּיל יְהֹוָה לַעֲשׂוֹת עִם־אֵֽלֶּה: הִגְדִּיל יְהֹוָה לַעֲשׂוֹת עִמָּֽנוּ, הָיִֽינוּ שְׂמֵחִים: שׁוּבָה יְהֹוָה אֶת־שְׁבִיתֵֽנוּ כַּאֲפִיקִים בַּנֶּֽגֶב: הַזֹּרְ֒עִים בְּדִמְעָה, בְּרִנָּה יִקְצֹֽרוּ: הָלוֹךְ יֵלֵךְ וּבָכֹה, נֹשֵׂא מֶֽשֶׁךְ־הַזָּֽרַע, בֹּא־יָבֹא בְרִנָּה, נֹשֵׂא אֲלֻמֹּתָיו:
 
 
-A Song of Ascents. When Adonoy brings about the return to Zion we will have been like dreamers.¹
-The splendor of the return to Zion will be like the realization of an impossible dream.—*Seporno* Then will our mouths be filled with laughter,²: only then, when God’s love for us is universally recognized, may we experience total exultation. and our tongue with joyous song. Then will they say among the nations: ‘Adonoy has done great things for them.’ Adonoy had done great things for us; we will [then] rejoice. Adonoy! bring back our exiles like springs in the desert.³ Those who sow in tears will reap with joyous song.⁴ [Though] he walks along weeping, carrying the bag of seed, he will return with joyous song carrying his sheaves.
+A Song of Ascents. When Adonoy brings about the return to Zion we will have been like dreamers.¹ Then will our mouths be filled with laughter,² and our tongue with joyous song. Then will they say among the nations: ‘Adonoy has done great things for them.’ Adonoy had done great things for us; we will [then] rejoice. Adonoy! bring back our exiles like springs in the desert.³ Those who sow in tears will reap with joyous song.⁴ [Though] he walks along weeping, carrying the bag of seed, he will return with joyous song carrying his sheaves.
 
 footnotes:
-¹ Upon the redemption and return to Zion, the harshness of the exile will seem to the Jews like a terrible dream.—Radak
-² In the Talmud (Maseches Berachos 31a) Rabbi Shimon bar Yochai rules that a Jew is forbidden to fill his mouth with laughter in this world until the time comes when all nations declare: “Adonoy has done great things for them”—as the verse states: אז ימלא שחוק פינו, then
+¹ Upon the redemption and return to Zion, the harshness of the exile will seem to the Jews like a terrible dream.—Radak The splendor of the return to Zion will be like the realization of an impossible dream.—Seporno
+² In the Talmud (Maseches Berachos 31a) Rabbi Shimon bar Yochai rules that a Jew is forbidden to fill his mouth with laughter in this world until the time comes when all nations declare: “Adonoy has done great things for them”—as the verse states: אז ימלא שחוק פינו, then: only then, when God’s love for us is universally recognized, may we experience total exultation.
 ³ Just as springs of water can transform an arid desert into a fertile oasis, so will we be transformed, and flourish when God delivers us from exile.—Rashi
 ⁴ A person who plants in desert-like soil is always fearful that his crops will not grow. If a spring of water should suddenly appear on his land, his joy will know no bounds. So great will our joy be at the ultimate redemption that will follow the oppression of exile.—Radak
 
@@ -38088,13 +38081,13 @@ Blessed is (our God) He, and His Name constantly, forever and ever.
 **בָּרוּךְ** אַתָּה יְהֹוָה אֱלֺהֵֽינוּ מֶֽלֶךְ הָעוֹלָם הַזָּן אֶת־הָעוֹלָם כֻּלּוֹ בְּטוּבוֹ בְּחֵן בְּחֶֽסֶד וּבְרַחֲמִים הוּא נוֹתֵן לֶֽחֶם לְכָל־בָּשָׂר כִּי לְעוֹלָם חַסְדּוֹ וּבְטוּבוֹ הַגָּדוֹל תָּמִיד לֺא־חָסַר לָֽנוּ וְאַל־יֶחְסַר לָֽנוּ מָזוֹן לְעוֹלָם וָעֶד בַּעֲבוּר שְׁמוֹ הַגָּדוֹל כִּי הוּא אֵל זָן וּמְפַרְנֵס לַכֹּל וּמֵטִיב לַכֹּל וּמֵכִין מָזוֹן לְכָל־בְּרִיּוֹתָיו אֲשֶׁר בָּרָא: בָּרוּךְ אַתָּה יְהֹוָה הַזָּן אֶת־הַכֹּל:
 
 
-Blessed are You, Adonoy our God, King of the Universe, Who nourishes the entire world with His goodness, with favor, with kindness, and with mercy.⁵ in the eyes of God and are nourished because of their merit. Those who are not so worthy and do not find favor, are provided for through God’s beneficent *kindness*; while even the least worthy are recipients of God’s *mercy.*— *Maharal* in *Nesivos Olom* He provides food for all flesh,⁶ for His kindness endures forever. And through His great goodness, we have never lacked and we will not lack food forever and ever, for the sake of His great Name. For He is Almighty Who nourishes⁷ and maintains all, does good to all, and prepares nourishment for all His creatures which He has created. Blessed are You, Adonoy Who nourishes all.⁸ was composed by Moses in appreciation for the manna which God provided for the Jews in the desert. The second blessing, beginning with “Let us thank You,” was composed by Joshua in gratitude for the privilege of entering the Promised Land. The third blessing, beginning with “Have mercy,” was composed by David who conquered Jerusalem, and by Solomon who built the Temple. The fourth blessing “Who is good and beneficent to all” was composed by Rabban Gamliel the Elder and his court in Yavneh in gratitude to God for preserving the bodies of the victims of the Roman massacre at Betar, and for being enabled to bring them to proper burial.—*Maseches Berachos* 48b
+Blessed are You, Adonoy our God, King of the Universe, Who nourishes the entire world with His goodness, with favor, with kindness, and with mercy.⁵ He provides food for all flesh,⁶ for His kindness endures forever. And through His great goodness, we have never lacked and we will not lack food forever and ever, for the sake of His great Name. For He is Almighty Who nourishes⁷ and maintains all, does good to all, and prepares nourishment for all His creatures which He has created. Blessed are You, Adonoy Who nourishes all.⁸
 
 footnotes:
-⁵ The righteous find favor
+⁵ The righteous find favor in the eyes of God and are nourished because of their merit. Those who are not so worthy and do not find favor, are provided for through God’s beneficent kindness; while even the least worthy are recipients of God’s mercy.— Maharal in Nesivos Olom
 ⁶ This citation from Psalms 136:25 indicates that God’s kindness and compassion are universal, relating to all flesh, including animals.—Avudraham.
 ⁷ “Nourishes” refers to food, “maintains” refers to clothing and “does good” refers to shelter. These are the basic needs of man, all of which God provides.—Etz Yosef
-⁸ The first blessing of the Birkas Hamazon
+⁸ The first blessing of the Birkas Hamazon was composed by Moses in appreciation for the manna which God provided for the Jews in the desert. The second blessing, beginning with “Let us thank You,” was composed by Joshua in gratitude for the privilege of entering the Promised Land. The third blessing, beginning with “Have mercy,” was composed by David who conquered Jerusalem, and by Solomon who built the Temple. The fourth blessing “Who is good and beneficent to all” was composed by Rabban Gamliel the Elder and his court in Yavneh in gratitude to God for preserving the bodies of the victims of the Roman massacre at Betar, and for being enabled to bring them to proper burial.—Maseches Berachos 48b
 
 
 ###### Siddur Ashkenaz, Berachot, Birkat HaMazon 23
@@ -38116,11 +38109,11 @@ footnotes:
 **נוֹדֶה** לְּךָ יְהֹוָה אֱלֺהֵֽינוּ עַל שֶׁהִנְחַֽלְתָּ לַאֲבוֹתֵֽינוּ אֶֽרֶץ חֶמְדָּה טוֹבָה וּרְחָבָה וְעַל שֶׁהוֹצֵאתָֽנוּ יְהֹוָה אֱלֺהֵֽינוּ מֵאֶֽרֶץ מִצְרַֽיִם וּפְדִיתָֽנוּ מִבֵּית עֲבָדִים וְעַל בְּרִיתְ֒ךָ שֶׁחָתַֽמְתָּ בִּבְשָׂרֵֽנוּ וְעַל תּוֹרָתְ֒ךָ שֶׁלִּמַּדְתָּֽנוּ וְעַל חֻקֶּֽיךָ שֶׁהוֹדַעְתָּֽנוּ וְעַל חַיִּים חֵן וָחֶֽסֶד שֶׁחוֹנַנְתָּֽנוּ וְעַל אֲכִילַת מָזוֹן שָׁאַתָּה זָן וּמְפַרְנֵס אוֹתָֽנוּ תָּמִיד בְּכָל־יוֹם וּבְכָל־עֵת וּבְכָל שָׁעָה:
 
 
-We thank You, Adonoy, our God, for Your parceling out as a heritage to our fathers, a land⁹ which is desirable, good, and spacious; for Your bringing us out, Adonoy, our God, from the land of Egypt, and redeeming us from the house of bondage; for Your covenant which You sealed in our flesh; for Your Torah¹⁰ “Statutes” (חֻקִים) are beyond human understanding and are therefore merely *made known* to man, for man cannot comprehend them. *Eyun Tefilloh* which You taught us; for Your statutes which You made known to us; for the life, favor, and kindness which You granted us; and for the provision of food with which You nourish and maintain us constantly, every day, at all times and in every hour.
+We thank You, Adonoy, our God, for Your parceling out as a heritage to our fathers, a land⁹ which is desirable, good, and spacious; for Your bringing us out, Adonoy, our God, from the land of Egypt, and redeeming us from the house of bondage; for Your covenant which You sealed in our flesh; for Your Torah¹⁰ which You taught us; for Your statutes which You made known to us; for the life, favor, and kindness which You granted us; and for the provision of food with which You nourish and maintain us constantly, every day, at all times and in every hour.
 
 footnotes:
 ⁹ The land is mentioned even before the Exodus from Egypt because God demonstrated His extraordinary concern for the Jewish people at the very beginning of their history; first by the promise He gave to the Patriarchs concerning the Land of Israel and then, with the fulfillment of that promise, once He redeemed them from Egypt to enter the Land.—S.R. Hirsch
-¹⁰ “Torah” refers to laws which are comprehensible to the human intellect; it is therefore taught.
+¹⁰ “Torah” refers to laws which are comprehensible to the human intellect; it is therefore taught. “Statutes” (חֻקִים) are beyond human understanding and are therefore merely made known to man, for man cannot comprehend them. Eyun Tefilloh
 
 
 ###### Siddur Ashkenaz, Berachot, Birkat HaMazon 25
@@ -38378,10 +38371,10 @@ Remember us Adonoy, our God, on this day for well-being; be mindful of us on thi
 **וּבְנֵה** יְרוּשָׁלַֽיִם עִיר הַקֹּֽדֶשׁ בִּמְהֵרָה בְיָמֵֽינוּ: בָּרוּךְ אַתָּה יְהֹוָה בּוֹנֵה בְרַחֲמָיו יְרוּשָׁלָֽיִם, אָמֵן:
 
 
-Rebuild Jerusalem, city of the Holy Sanctuary, speedily, in our days. Blessed are You, Adonoy, Builder of Jerusalem in His mercy. Amein.¹⁶ 45b
+Rebuild Jerusalem, city of the Holy Sanctuary, speedily, in our days. Blessed are You, Adonoy, Builder of Jerusalem in His mercy. Amein.¹⁶
 
 footnotes:
-¹⁶ It is unusual for one to answer Amein after his own blessing. This blessing ends with Amein because it marks the end of the three blessings, authority for which is derived from Deuteronomy (8:10) and separates them from the next blessing which is Rabbinic in origin.—Maseches Berachos
+¹⁶ It is unusual for one to answer Amein after his own blessing. This blessing ends with Amein because it marks the end of the three blessings, authority for which is derived from Deuteronomy (8:10) and separates them from the next blessing which is Rabbinic in origin.—Maseches Berachos 45b
 
 
 ###### Siddur Ashkenaz, Berachot, Birkat HaMazon 48

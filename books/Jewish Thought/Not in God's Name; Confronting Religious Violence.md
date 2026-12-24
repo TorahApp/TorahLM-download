@@ -205,10 +205,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_1%3B%20Altruistic%20Evil/r/1](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_1%3B%20Altruistic%20Evil/r/1)
 
 
-לעולם אין אדם עושה רעה במידה שלמה כל כך ובלב עליז כל כך כבשעה שהוא עושה אותה מתוך אמונה. (בלז פסקל¹, trans. A. J. Krailsheimer, London, Penguin, 1995, no. 895. הערת המתרגם.)
+לעולם אין אדם עושה רעה במידה שלמה כל כך ובלב עליז כל כך כבשעה שהוא עושה אותה מתוך אמונה. (בלז פסקל¹)
 
 footnotes:
-¹ בלז פסקל, הגיגים, מצרפתית: יוסף אוּר, ירושלים: מאגנס, תשל״ו, סעיף 895, עמ׳ 209. בתרגומו של אור הסיפא היא ״כבשעה שהוא עושה אותה על פי מצפונו״. כאן שינינו בהתאם לגרסה שעמדה בפני מחבר הספר, הלוא היא תרגום אנגלי זה של פסקל: Blaise Pascal, Pensées
+¹ בלז פסקל, הגיגים, מצרפתית: יוסף אוּר, ירושלים: מאגנס, תשל״ו, סעיף 895, עמ׳ 209. בתרגומו של אור הסיפא היא ״כבשעה שהוא עושה אותה על פי מצפונו״. כאן שינינו בהתאם לגרסה שעמדה בפני מחבר הספר, הלוא היא תרגום אנגלי זה של פסקל: Blaise Pascal, Pensées, trans. A. J. Krailsheimer, London, Penguin, 1995, no. 895. הערת המתרגם.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 1; Altruistic Evil 2
@@ -318,11 +318,11 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_1%3B%20Altruistic%20Evil/r/14](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_1%3B%20Altruistic%20Evil/r/14)
 
 
-במצרים, חמישה מיליוני נוצרים קופטים חיים בפחד. ב־2013, בהתקפה הגדולה ביותר נגד נוצרים מאז המאה התשע־עשרה, פוצצו ונשרפו יותר מחמישים כנסיות; האירוע זכה לכינוי ״ליל הבדולח של מצרים״.⁴ ילדות קופטיות נחטפות, מאוסלמות בכפייה ומושאות בכוח לגברים מוסלמים. אלו מהן המנסות לחזור לאמונתן הנוצרית צפויות למאסר ולמוות.⁵, 21 May 2011.
+במצרים, חמישה מיליוני נוצרים קופטים חיים בפחד. ב־2013, בהתקפה הגדולה ביותר נגד נוצרים מאז המאה התשע־עשרה, פוצצו ונשרפו יותר מחמישים כנסיות; האירוע זכה לכינוי ״ליל הבדולח של מצרים״.⁴ ילדות קופטיות נחטפות, מאוסלמות בכפייה ומושאות בכוח לגברים מוסלמים. אלו מהן המנסות לחזור לאמונתן הנוצרית צפויות למאסר ולמוות.⁵
 
 footnotes:
 ⁴ לורד אלטון, נאום בבית הלורדים, 24 ביולי 2014. אני מודה ללורד אלטון על שסיפק לי רבות מן הדוגמאות המובאות כאן.
-⁵ Angela Shanahan, “No Going Back for Egypt’s Converted Copts”,The Australian
+⁵ Angela Shanahan, “No Going Back for Egypt’s Converted Copts”,The Australian, 21 May 2011.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 1; Altruistic Evil 15
@@ -397,10 +397,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_1%3B%20Altruistic%20Evil/r/23](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_1%3B%20Altruistic%20Evil/r/23)
 
 
-לא רק מאמיני דתות הייחוד האברהמיות נתונים לאיום. כמוהם גם בודהיסטים, הינדים, סיקים, זורואסטרים ובהאים. כת היזידים העתיקה שבצפון עיראק ניצלה בעור שיניה מרצח־עם בידי דאע״ש. כמה מן הדתות הלא־אברהמיות מצויות לעתים גם בצד התוקפן, בפרט לאומנים בודהיסטים והינדים. חופש הדת, זכות שנתקדשה בסעיף 18 בהצהרת זכויות האדם של האו״ם, מאוים כיום ביותר מרבע ממדינות העולם. דו״ח שכותרתו ״חופש הדת בעולם״,⁷2014. העוסק בשנים 2012–2014, טוען להידרדרות ניכרת בחופש הדת ב־55 מתוך 196 מדינות העולם, אם בלחץ משטרים סמכותניים אם בגלל קבוצות איסלאמיסטיות. אלה הם ימים של דאגה.
+לא רק מאמיני דתות הייחוד האברהמיות נתונים לאיום. כמוהם גם בודהיסטים, הינדים, סיקים, זורואסטרים ובהאים. כת היזידים העתיקה שבצפון עיראק ניצלה בעור שיניה מרצח־עם בידי דאע״ש. כמה מן הדתות הלא־אברהמיות מצויות לעתים גם בצד התוקפן, בפרט לאומנים בודהיסטים והינדים. חופש הדת, זכות שנתקדשה בסעיף 18 בהצהרת זכויות האדם של האו״ם, מאוים כיום ביותר מרבע ממדינות העולם. דו״ח שכותרתו ״חופש הדת בעולם״,⁷ העוסק בשנים 2012–2014, טוען להידרדרות ניכרת בחופש הדת ב־55 מתוך 196 מדינות העולם, אם בלחץ משטרים סמכותניים אם בגלל קבוצות איסלאמיסטיות. אלה הם ימים של דאגה.
 
 footnotes:
-⁷ “Aid to the Church in Need”, Religious Freedom in the World Report
+⁷ “Aid to the Church in Need”, Religious Freedom in the World Report 2014.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 1; Altruistic Evil 24
@@ -416,10 +416,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_1%3B%20Altruistic%20Evil/r/25](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_1%3B%20Altruistic%20Evil/r/25)
 
 
-רבים מעושי הרע הזה, ובכללם מחבלים מתאבדים ולוחמי ג׳יהאד, גדלו בבתים אירופיים, זכו להשכלה אוניברסיטאית, ועד הקצנתם נחשבו בעיני מכריהם לאנשים חביבים וידידותיים. להבדיל מן הנאצים, שהתאמצו להחביא את פשעיהם מעיני העולם, הטרוריסטים של ימינו מתאמצים דווקא לפרסם אותם בעזרת הפקות וידיאו מקצועניות ומיטב טכנולוגיית הרשתות החברתיות. העדר נקיפות המצפון שלהם בעשיית מה שחכמי דת והלכה מוסלמים פסקו שהוא פשע האסור על פי הקוראן הוא מדהים ממש. ניצוֹל מִטֶּבח שערכו אנשי הארגון האיסלאמיסטי בוקו חראם בגְווֹזָה שבניגריה תיאר באוזני עיתונאי כיצד רצחו הקיצונים בקור רוח, בזה אחר זה, מוסלמים אחרים. ״הם אמרו לנו שהם עושים את מלאכתו של אלוהים, אף על פי שכל האנשים שהם ירו בהם לנגד עיניי היו מוסלמים. הם נראו שמחים״.⁸, 16 November 2014.
+רבים מעושי הרע הזה, ובכללם מחבלים מתאבדים ולוחמי ג׳יהאד, גדלו בבתים אירופיים, זכו להשכלה אוניברסיטאית, ועד הקצנתם נחשבו בעיני מכריהם לאנשים חביבים וידידותיים. להבדיל מן הנאצים, שהתאמצו להחביא את פשעיהם מעיני העולם, הטרוריסטים של ימינו מתאמצים דווקא לפרסם אותם בעזרת הפקות וידיאו מקצועניות ומיטב טכנולוגיית הרשתות החברתיות. העדר נקיפות המצפון שלהם בעשיית מה שחכמי דת והלכה מוסלמים פסקו שהוא פשע האסור על פי הקוראן הוא מדהים ממש. ניצוֹל מִטֶּבח שערכו אנשי הארגון האיסלאמיסטי בוקו חראם בגְווֹזָה שבניגריה תיאר באוזני עיתונאי כיצד רצחו הקיצונים בקור רוח, בזה אחר זה, מוסלמים אחרים. ״הם אמרו לנו שהם עושים את מלאכתו של אלוהים, אף על פי שכל האנשים שהם ירו בהם לנגד עיניי היו מוסלמים. הם נראו שמחים״.⁸
 
 footnotes:
-⁸ Sunday Times
+⁸ Sunday Times, 16 November 2014.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 1; Altruistic Evil 26
@@ -470,11 +470,11 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_1%3B%20Altruistic%20Evil/r/31](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_1%3B%20Altruistic%20Evil/r/31)
 
 
-אף לא אחת מהתשובות הללו נכונה. אשר לראשונה, צ׳רלס פיליפס ואלן אקסלרוד תיעדו 1,800 סכסוכים בספרם **אנציקלופדיית המלחמות**, ומצאו כי הדת הייתה מעורבת בפחות מעשירית מהם.¹⁰, New York, Facts on File, 2004. מחקר ושמו **אלוהים והמלחמה** שנערך בחסות הבי־בי־סי העלה כי הדת מילאה תפקיד כלשהו ב־40 אחוז מהסכסוכים, אך בדרך כלל זה היה תפקיד משני.¹¹BBC, 2003.
+אף לא אחת מהתשובות הללו נכונה. אשר לראשונה, צ׳רלס פיליפס ואלן אקסלרוד תיעדו 1,800 סכסוכים בספרם **אנציקלופדיית המלחמות**, ומצאו כי הדת הייתה מעורבת בפחות מעשירית מהם.¹⁰ מחקר ושמו **אלוהים והמלחמה** שנערך בחסות הבי־בי־סי העלה כי הדת מילאה תפקיד כלשהו ב־40 אחוז מהסכסוכים, אך בדרך כלל זה היה תפקיד משני.¹¹
 
 footnotes:
-¹⁰ C. Phillips and A. Axelrod, Encyclopedia of Wars
-¹¹ G. Austin, T. Kranock and T. Oommen, God and War: An Audit and an Exploration,
+¹⁰ C. Phillips and A. Axelrod, Encyclopedia of Wars, New York, Facts on File, 2004.
+¹¹ G. Austin, T. Kranock and T. Oommen, God and War: An Audit and an Exploration, BBC, 2003.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 1; Altruistic Evil 32
@@ -490,10 +490,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_1%3B%20Altruistic%20Evil/r/33](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_1%3B%20Altruistic%20Evil/r/33)
 
 
-התשובה השלישית היא דוגמה קלאסית להטיה תוך־קבוצתית. כמעט תמיד סבורים אנשים שהקבוצה שלהם עליונה על האחרות. הנרי טג׳פל, מחלוצי תיאוריית הזהות החברתית, הראה עד היכן מגיעים הדברים אפילו בקבוצות שחולקו באופן מקרי. באחד הניסויים שלו חילק את הנבדקים לקבוצות על פי הטלת מטבע. הם לא הכירו איש את רעהו קודם לכן, וידעו היטב שחולקו לקבוצות באופן אקראי לחלוטין — ובכל זאת דירגו את חברי קבוצתם כנחמדים יותר מחברי קבוצות אחרות. לקבוצות, כמו ליחידים, יש צורך בהערכה עצמית, והן מפרשות עובדות באופן שיאשר את תחושת העליונות שלהן.¹², Chicago, Nelson-Hall, 1986, pp. 7–24. ראה גם Donald M. Taylor and Janet R. Doria, “Self-serving and Group-Serving Bias in Attribution”, *Journal of Social Psychology*, 113.2, April 1981, pp. 201–211. היהדות, הנצרות והאיסלאם מגדירות את עצמן כדתות של שלום, אף כי כל אחת מהן חוללה אלימות בנקודות מסוימות בהיסטוריה.
+התשובה השלישית היא דוגמה קלאסית להטיה תוך־קבוצתית. כמעט תמיד סבורים אנשים שהקבוצה שלהם עליונה על האחרות. הנרי טג׳פל, מחלוצי תיאוריית הזהות החברתית, הראה עד היכן מגיעים הדברים אפילו בקבוצות שחולקו באופן מקרי. באחד הניסויים שלו חילק את הנבדקים לקבוצות על פי הטלת מטבע. הם לא הכירו איש את רעהו קודם לכן, וידעו היטב שחולקו לקבוצות באופן אקראי לחלוטין — ובכל זאת דירגו את חברי קבוצתם כנחמדים יותר מחברי קבוצות אחרות. לקבוצות, כמו ליחידים, יש צורך בהערכה עצמית, והן מפרשות עובדות באופן שיאשר את תחושת העליונות שלהן.¹² היהדות, הנצרות והאיסלאם מגדירות את עצמן כדתות של שלום, אף כי כל אחת מהן חוללה אלימות בנקודות מסוימות בהיסטוריה.
 
 footnotes:
-¹² ראה H. Tajfel and J. C. Turner, “The Social Identity Theory of Intergroup Behaviour”, in S. Worchel and W. G. Austin (eds.), Psychology of Intergroup Relations
+¹² ראה H. Tajfel and J. C. Turner, “The Social Identity Theory of Intergroup Behaviour”, in S. Worchel and W. G. Austin (eds.), Psychology of Intergroup Relations, Chicago, Nelson-Hall, 1986, pp. 7–24. ראה גם Donald M. Taylor and Janet R. Doria, “Self-serving and Group-Serving Bias in Attribution”, Journal of Social Psychology, 113.2, April 1981, pp. 201–211.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 1; Altruistic Evil 34
@@ -789,10 +789,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_1%3B%20Altruistic%20Evil/r/70](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_1%3B%20Altruistic%20Evil/r/70)
 
 
-אי־אפשר לשים לו סוף באמצעים צבאיים בלבד. מויסס נעים, במחקרו המשפיע **קץ הכוח**, מבהיר זאת כַּשֶּׁמש. המלחמות, הוא אומר, נעשות יותר ויותר א־סימטריות: צבאות גדולים נגד צבאות קטנים ולא מסורתיים. ולא זו אף זו, **בחלק גדל והולך מן המקרים הצד המנצח הוא דווקא הצד החלש מבחינה צבאית**. מחקר שנערך באוניברסיטת הרווארד הראה כי בעימותים א־סימטריים במחצית הראשונה של המאה התשע־עשרה, הצד החלש מבחינת גודל הצבא והיקף אמצעי הלחימה השיג את מטרתו ב־12 אחוז מהמקרים — ואילו במחצית השנייה של המאה העשרים (עד 1998) הצד החלש ניצח ב־55 אחוזים מהמקרים. מכך מסיק נעים כי ״כשמדינות לאום יוצאות בימינו למלחמה, כוח צבאי גדול מניב פחות מכפי שהניב בעבר״.¹³, New York, Basic Books, 2013, p. 5.
+אי־אפשר לשים לו סוף באמצעים צבאיים בלבד. מויסס נעים, במחקרו המשפיע **קץ הכוח**, מבהיר זאת כַּשֶּׁמש. המלחמות, הוא אומר, נעשות יותר ויותר א־סימטריות: צבאות גדולים נגד צבאות קטנים ולא מסורתיים. ולא זו אף זו, **בחלק גדל והולך מן המקרים הצד המנצח הוא דווקא הצד החלש מבחינה צבאית**. מחקר שנערך באוניברסיטת הרווארד הראה כי בעימותים א־סימטריים במחצית הראשונה של המאה התשע־עשרה, הצד החלש מבחינת גודל הצבא והיקף אמצעי הלחימה השיג את מטרתו ב־12 אחוז מהמקרים — ואילו במחצית השנייה של המאה העשרים (עד 1998) הצד החלש ניצח ב־55 אחוזים מהמקרים. מכך מסיק נעים כי ״כשמדינות לאום יוצאות בימינו למלחמה, כוח צבאי גדול מניב פחות מכפי שהניב בעבר״.¹³
 
 footnotes:
-¹³ Moisés Naím, The End of Power: From Boardrooms to Battlefields and Churches to States, Why Being in Charge Isn’t What It Used to Be
+¹³ Moisés Naím, The End of Power: From Boardrooms to Battlefields and Churches to States, Why Being in Charge Isn’t What It Used to Be, New York, Basic Books, 2013, p. 5.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 1; Altruistic Evil 71
@@ -1011,10 +1011,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_2%3B%20Violence%20and%20Identity/r/7](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_2%3B%20Violence%20and%20Identity/r/7)
 
 
-בלשונו של דרווין, האמיצים ביותר, אלה המוכנים יותר מאחרים להקריב את עצמם, ״ימותו בממוצע במספרים גדולים יותר מאנשים אחרים״, ואצילי הנפש ״לעתים תכופות לא יותירו אחריהם צאצאים להוריש להם את טבעם האצילי״.¹, London, John Murray, 1871, p. 163. האלטרואיזם אמור אפוא להיכחד לאורך הדורות. אין הוא אסטרטגיה טובה של הישרדות. מוטב לתת לאחרים להסתכן, ולוודא כי אתם עצמכם, לכל הפחות, בטוחים.
+בלשונו של דרווין, האמיצים ביותר, אלה המוכנים יותר מאחרים להקריב את עצמם, ״ימותו בממוצע במספרים גדולים יותר מאנשים אחרים״, ואצילי הנפש ״לעתים תכופות לא יותירו אחריהם צאצאים להוריש להם את טבעם האצילי״.¹ האלטרואיזם אמור אפוא להיכחד לאורך הדורות. אין הוא אסטרטגיה טובה של הישרדות. מוטב לתת לאחרים להסתכן, ולוודא כי אתם עצמכם, לכל הפחות, בטוחים.
 
 footnotes:
-¹ Charles Darwin, The Descent of Man, and Selection in Relation to Sex
+¹ Charles Darwin, The Descent of Man, and Selection in Relation to Sex, London, John Murray, 1871, p. 163.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 2; Violence and Identity 8
@@ -1305,10 +1305,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_2%3B%20Violence%20and%20Identity/r/41](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_2%3B%20Violence%20and%20Identity/r/41)
 
 
-זהו, על כל פנים, הטיעון שהציגה קבוצה של חוקרי אבולוציה, ובהם דייוויד סלואן וילסון, סקוט אטרן וְארה נורנזאיאן. הם מצביעים, בין היתר, על מחקר שערך ריצ׳רד סוסיס על מאתיים קומונות שנוסדו במאה התשע־עשרה. קומונות הן דוגמה מצוינת לשיתוף פעולה בלי שארוּת. סוסיס מצא כי שיעור הקומונות שנותרו קיימות עשרים שנה לאחר הקמתן עמד על 6 אחוזים בקומונות החילוניות ועל 39 אחוזים בקומונות הדתיות. במחקר־המשך גילה כי ככל שהחיים בקבוצה הדתית היו תובעניים יותר, כך האריכה הקבוצה ימים.⁵, 34.1, 2000, pp. 70–87; Richard Sosis and Candace Alcorta, “Signaling, Solidarity, and the Sacred: The Evolution of Religious Behavior”, *Evolutionary Anthropology: Issues, News, and Reviews*, 12.6, 2003, pp. 264–274; Richard Sosis and Eric R. Bressler, “Cooperation and Commune Longevity: A Test of the Costly Signaling Theory of Religion”, *Cross-Cultural Research*, 37.2, 2003, pp. 211–239. הדת יוצרת קהילות ומשמרת אותן.
+זהו, על כל פנים, הטיעון שהציגה קבוצה של חוקרי אבולוציה, ובהם דייוויד סלואן וילסון, סקוט אטרן וְארה נורנזאיאן. הם מצביעים, בין היתר, על מחקר שערך ריצ׳רד סוסיס על מאתיים קומונות שנוסדו במאה התשע־עשרה. קומונות הן דוגמה מצוינת לשיתוף פעולה בלי שארוּת. סוסיס מצא כי שיעור הקומונות שנותרו קיימות עשרים שנה לאחר הקמתן עמד על 6 אחוזים בקומונות החילוניות ועל 39 אחוזים בקומונות הדתיות. במחקר־המשך גילה כי ככל שהחיים בקבוצה הדתית היו תובעניים יותר, כך האריכה הקבוצה ימים.⁵ הדת יוצרת קהילות ומשמרת אותן.
 
 footnotes:
-⁵ Richard Sosis, “Religion and Intragroup Cooperation: Preliminary Results of a Comparative Analysis of Utopian Communities”, Cross-Cultural Research
+⁵ Richard Sosis, “Religion and Intragroup Cooperation: Preliminary Results of a Comparative Analysis of Utopian Communities”, Cross-Cultural Research, 34.1, 2000, pp. 70–87; Richard Sosis and Candace Alcorta, “Signaling, Solidarity, and the Sacred: The Evolution of Religious Behavior”, Evolutionary Anthropology: Issues, News, and Reviews, 12.6, 2003, pp. 264–274; Richard Sosis and Eric R. Bressler, “Cooperation and Commune Longevity: A Test of the Costly Signaling Theory of Religion”, Cross-Cultural Research, 37.2, 2003, pp. 211–239.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 2; Violence and Identity 42
@@ -1316,10 +1316,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_2%3B%20Violence%20and%20Identity/r/42](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_2%3B%20Violence%20and%20Identity/r/42)
 
 
-היא גם יוצרת אמון. ניקולס ראו חקר את חיי החברה בדֶלוס, מרכז הסחר הימי של רומא העתיקה. מה אִפשר לסוחרים לפתח את האמון ההדדי, החיוני כל כך לקיום מסחר עם קצווי תבל? הם יצרו ארגוני אחווה דתיים וזימנו את האלים כעדים להסכמים שלהם. ״תפקיד זה של האלים סיפק, יותר מכל דבר אחר, את המכנה המשותף לשווקים ביוון ולאחר מכן ברומא״.⁶, 166–87 BC, Amsterdam, J. C. Gieben, 1993, p. 129.
+היא גם יוצרת אמון. ניקולס ראו חקר את חיי החברה בדֶלוס, מרכז הסחר הימי של רומא העתיקה. מה אִפשר לסוחרים לפתח את האמון ההדדי, החיוני כל כך לקיום מסחר עם קצווי תבל? הם יצרו ארגוני אחווה דתיים וזימנו את האלים כעדים להסכמים שלהם. ״תפקיד זה של האלים סיפק, יותר מכל דבר אחר, את המכנה המשותף לשווקים ביוון ולאחר מכן ברומא״.⁶
 
 footnotes:
-⁶ Nicholas K. Rauh, The Sacred Bonds of Commerce: Religion, Economy, and Trade Society at Hellenistic Roman Delos
+⁶ Nicholas K. Rauh, The Sacred Bonds of Commerce: Religion, Economy, and Trade Society at Hellenistic Roman Delos, 166–87 BC, Amsterdam, J. C. Gieben, 1993, p. 129.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 2; Violence and Identity 43
@@ -1327,11 +1327,11 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_2%3B%20Violence%20and%20Identity/r/43](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_2%3B%20Violence%20and%20Identity/r/43)
 
 
-בשנת 2007, לקראת הבחירות המקדימות למועמדי המפלגות לנשיאות ארצות־הברית, הראה סקר גאלופ כי יותר מ־90 אחוז מוכנים להצביע למועמד מאמין קתולי או יהודי, אבל רק 45 אחוז מוכנים להצביע למועמד אתיאיסט.⁷, Princeton University Press, 2013, pp. 66–67 (להלן **אלים גדולים**). ולא רק באמריקה. בסקר כלל־עולמי, שנערך בשנים 2002-1999 בשמונים ואחת מדינות, שני שלישים מהנסקרים ציינו שהם סומכים על הדת, מחצית מהם סמכו על ממשלתם, ורק שליש סמך על המפלגות הפוליטיות.⁸, 65.1, 2000, pp. 19–51.
+בשנת 2007, לקראת הבחירות המקדימות למועמדי המפלגות לנשיאות ארצות־הברית, הראה סקר גאלופ כי יותר מ־90 אחוז מוכנים להצביע למועמד מאמין קתולי או יהודי, אבל רק 45 אחוז מוכנים להצביע למועמד אתיאיסט.⁷ ולא רק באמריקה. בסקר כלל־עולמי, שנערך בשנים 2002-1999 בשמונים ואחת מדינות, שני שלישים מהנסקרים ציינו שהם סומכים על הדת, מחצית מהם סמכו על ממשלתם, ורק שליש סמך על המפלגות הפוליטיות.⁸
 
 footnotes:
-⁷ מצוטט אצל Ara Norenzayan, Big Gods: How Religion Transformed Cooperation and Conflict, Princeton
-⁸ Ronald Inglehart and Wayne E. Baker, “Modernization, Cultural Change, and the Persistence of Traditional Values”, American Sociological Review
+⁷ מצוטט אצל Ara Norenzayan, Big Gods: How Religion Transformed Cooperation and Conflict, Princeton, Princeton University Press, 2013, pp. 66–67 (להלן אלים גדולים).
+⁸ Ronald Inglehart and Wayne E. Baker, “Modernization, Cultural Change, and the Persistence of Traditional Values”, American Sociological Review, 65.1, 2000, pp. 19–51.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 2; Violence and Identity 44
@@ -1358,10 +1358,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_2%3B%20Violence%20and%20Identity/r/46](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_2%3B%20Violence%20and%20Identity/r/46)
 
 
-ואכן, כפי שהראה מחקרו של איש מדע המדינה מאוניברסיטת הרווארד רוברט פוטנם,¹⁰, New York, Simon and Schuster, 2010. קהילות דתיות הן המקומות שאפשר למצוא בהם את מאגרי ההון החברתי החזקים ביותר בארצות־הברית, את מרב הנכונות לעזור לזרים, לתת צדקה למטרות דתיות וחילוניות כאחת ולהיות פעיל בארגוני התנדבות, בקבוצות שכונתיות וכיוצא באלה. לדעתו הדבר נובע לאו דווקא מהאמונה הדתית עצמה, אלא מהחבֵרוּת בקהילה דתית.
+ואכן, כפי שהראה מחקרו של איש מדע המדינה מאוניברסיטת הרווארד רוברט פוטנם,¹⁰ קהילות דתיות הן המקומות שאפשר למצוא בהם את מאגרי ההון החברתי החזקים ביותר בארצות־הברית, את מרב הנכונות לעזור לזרים, לתת צדקה למטרות דתיות וחילוניות כאחת ולהיות פעיל בארגוני התנדבות, בקבוצות שכונתיות וכיוצא באלה. לדעתו הדבר נובע לאו דווקא מהאמונה הדתית עצמה, אלא מהחבֵרוּת בקהילה דתית.
 
 footnotes:
-¹⁰ המובא בספר שחיבר עם דייוויד קמפבל, חסד אמריקני: Robert D. Putnam and David E. Campbell, American Grace: How Religion Divides and Unites Us
+¹⁰ המובא בספר שחיבר עם דייוויד קמפבל, חסד אמריקני: Robert D. Putnam and David E. Campbell, American Grace: How Religion Divides and Unites Us, New York, Simon and Schuster, 2010.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 2; Violence and Identity 47
@@ -1501,10 +1501,10 @@ footnotes:
 הַגְזִימוּ בְּכָל תָּו, עַד שֶׁהָאִישׁ / יִהְיֶה חַיָּה, מִפְלֶצֶת, עַכָּבִישׁ. 
 מַלְּאוּ אֶת כָּל הָרֶקַע בִּדְמוּיוֹת / זְוָעָה בְּנוֹת עַתִּיקוּת וְקַדְמֻיּוֹת – 
 שָׂטָן וְשֵׁד, שָׂרָף וּמִירְמִידוֹן. / עַכְשָׁו, כְּשֶׁלָּאוֹיֵב חֲזוּת־זָדוֹן, 
-תּוּכְלוּ לִנְעֹץ בּוֹ חֶרֶב וְכִידוֹן, / לִטְבֹּחַ — וְדָבָר לֹא לְהַרְגִּישׁ.¹, New York, HarperSanFrancisco, 1992.
+תּוּכְלוּ לִנְעֹץ בּוֹ חֶרֶב וְכִידוֹן, / לִטְבֹּחַ — וְדָבָר לֹא לְהַרְגִּישׁ.¹
 
 footnotes:
-¹ Sam Keen, Faces of the Enemy: Reflections of the Hostile Imagination
+¹ Sam Keen, Faces of the Enemy: Reflections of the Hostile Imagination, New York, HarperSanFrancisco, 1992.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 3; Dualism 2
@@ -1584,10 +1584,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/11](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/11)
 
 
-מאין באו הרעיונות המוזרים הללו? ודאי לא מתוך היהדות או הנצרות, שכן הדואליזם איננו מונותיאיזם. היהודים נתקלו בהם לראשונה בתקופה הפרסית, כשנחשפו לדת זרתוסטרה. דת עתיקה זו חילקה את הכוחות העל־טבעיים לשניים: אהורא מזדא, אלוהי האור, ואהרימן, אלוהי החושך, ״רוח ההרס המקוללת שכולה רִשעה ומלוֹאה מוות״.², Ithaca, Cornell University Press, 1989, p. 20. בעזרת צבא שדים ושבעה שטנים אוסר אהרימן מלחמה על האור, משנה את צורתו שלו לכל מה שירצה, מאריה דרך לטאה עד עלם נאה. כעבור זמן, כשאהרימן מבין שנחרץ גורלו למפלה, הוא אוזר כוחות לקרב אחרון, שבו השמש והירח מחווירים בשמים והכוכבים מרטטים במרומים. לבסוף, מותש, הוא מגורש לעולמים.
+מאין באו הרעיונות המוזרים הללו? ודאי לא מתוך היהדות או הנצרות, שכן הדואליזם איננו מונותיאיזם. היהודים נתקלו בהם לראשונה בתקופה הפרסית, כשנחשפו לדת זרתוסטרה. דת עתיקה זו חילקה את הכוחות העל־טבעיים לשניים: אהורא מזדא, אלוהי האור, ואהרימן, אלוהי החושך, ״רוח ההרס המקוללת שכולה רִשעה ומלוֹאה מוות״.² בעזרת צבא שדים ושבעה שטנים אוסר אהרימן מלחמה על האור, משנה את צורתו שלו לכל מה שירצה, מאריה דרך לטאה עד עלם נאה. כעבור זמן, כשאהרימן מבין שנחרץ גורלו למפלה, הוא אוזר כוחות לקרב אחרון, שבו השמש והירח מחווירים בשמים והכוכבים מרטטים במרומים. לבסוף, מותש, הוא מגורש לעולמים.
 
 footnotes:
-² Jeffrey B. Russell, The Prince of Darkness
+² Jeffrey B. Russell, The Prince of Darkness, Ithaca, Cornell University Press, 1989, p. 20.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 3; Dualism 12
@@ -1753,10 +1753,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/31](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/31)
 
 
-זהו ההסבר לנטייתו של האדם לגלוש לדואליזם גם אם הוא מאמין בדת מונותיאיסטית. **הדואליזם מיישב מורכבויות**. במחקר שנערך לאחרונה מצאו שני פסיכולוגים אמריקנים, ריצ׳רד בק ושרה טיילור, שאמונה בשטן ככוח רע עוזרת לנוצרים לחוות רגש חיובי יותר כלפי אלוהים, ולהאשימו פחות בסבלותיהם שלהם ובמדווי העולם.⁵, 36.3, 2008, pp. 151–160. החלוקה בין השטן לאלוהים מיישבת את הדו־ערכיות שלהם. אך מה אם המונותיאיזם **תובע** מאתנו את היכולת לנהל מצבים מורכבים?
+זהו ההסבר לנטייתו של האדם לגלוש לדואליזם גם אם הוא מאמין בדת מונותיאיסטית. **הדואליזם מיישב מורכבויות**. במחקר שנערך לאחרונה מצאו שני פסיכולוגים אמריקנים, ריצ׳רד בק ושרה טיילור, שאמונה בשטן ככוח רע עוזרת לנוצרים לחוות רגש חיובי יותר כלפי אלוהים, ולהאשימו פחות בסבלותיהם שלהם ובמדווי העולם.⁵ החלוקה בין השטן לאלוהים מיישבת את הדו־ערכיות שלהם. אך מה אם המונותיאיזם **תובע** מאתנו את היכולת לנהל מצבים מורכבים?
 
 footnotes:
-⁵ Richard Beck and Sara Taylor, “The Emotional Burden of Monotheism: Satan, Theodicy, and Relationship with God”, Journal of Psychology and Theology
+⁵ Richard Beck and Sara Taylor, “The Emotional Burden of Monotheism: Satan, Theodicy, and Relationship with God”, Journal of Psychology and Theology, 36.3, 2008, pp. 151–160.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 3; Dualism 32
@@ -1796,10 +1796,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/36](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/36)
 
 
-הדוגמה של גרמניה הנאצית שימושית מפני שהיא מראה כיצד אמונות הנראות מרחוק ילדותיות ואבסורדיות עלולות להיות מאומצות בידי אנשים אינטליגנטיים עד מאוד. האנשים שסיפקו לנאציזם את כובד משקלו האינטלקטואלי היו מן הבולטים שבהוגי הדעות הגרמנים. היו בהם דמויות כגון חוקר המקרא גרהרד קיטל, הפילוסוף מרטין היידגר וההוגה המשפטי־מדיני קרל שמיט.⁶, Cambridge MA, Belknap Press of Harvard University Press, 2003, pp. 46–68 (להלן **המצפון הנאצי**). יוזף גבלס, המוח שמאחורי התעמולה הנאצית, היה בעל תואר שלישי בספרות גרמנית מאוניברסיטת היידלברג. יוזף מנגלה, המנהל הרפואי המפלצתי של אושוויץ, החזיק בתוארי דוקטור ברפואה ובאנתרופולוגיה והיה פרופסור־עוזר במכון לגנטיקה על שם הקיסר וילהלם.
+הדוגמה של גרמניה הנאצית שימושית מפני שהיא מראה כיצד אמונות הנראות מרחוק ילדותיות ואבסורדיות עלולות להיות מאומצות בידי אנשים אינטליגנטיים עד מאוד. האנשים שסיפקו לנאציזם את כובד משקלו האינטלקטואלי היו מן הבולטים שבהוגי הדעות הגרמנים. היו בהם דמויות כגון חוקר המקרא גרהרד קיטל, הפילוסוף מרטין היידגר וההוגה המשפטי־מדיני קרל שמיט.⁶ יוזף גבלס, המוח שמאחורי התעמולה הנאצית, היה בעל תואר שלישי בספרות גרמנית מאוניברסיטת היידלברג. יוזף מנגלה, המנהל הרפואי המפלצתי של אושוויץ, החזיק בתוארי דוקטור ברפואה ובאנתרופולוגיה והיה פרופסור־עוזר במכון לגנטיקה על שם הקיסר וילהלם.
 
 footnotes:
-⁶ על כך ראה למשל Claudia Koonz, The Nazi Conscience
+⁶ על כך ראה למשל Claudia Koonz, The Nazi Conscience, Cambridge MA, Belknap Press of Harvard University Press, 2003, pp. 46–68 (להלן המצפון הנאצי).
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 3; Dualism 37
@@ -1807,12 +1807,12 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/37](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/37)
 
 
-בשורות האינטליגנציה הגרמנית לא קמה התנגדות של ממש למצע הנאצי. אקדמאים נמנו עם הקנאים שבתומכיו. הם סילקו עמיתים יהודים ואסרו את השימוש בספריהם, מבלי להשמיע קול מחאה. שופטים יישמו בצייתנות את חוקי נירנברג אשר שללו מן היהודים את כל זכויות האדם. על פי החוקר אינגו מילר, אפילו בית המשפט העליון הפגין ״נחישות אובססיבית לרדוף את כל היהודים״.⁷, trans. Deborah Lucas Schneider, Cambridge MA, Harvard University Press, 1991, pp. 92–96. רופאים הפעילו את תכניות העיקור והמתת החסד. באושוויץ, ״תכנית הרצח נוהלה בידי רופאים מהחל ועד כלה״.⁸, New York, Basic Books, 1986, p. 18 (להלן **הרופאים הנאצים**). מחצית הרופאים בגרמניה הצטרפו ל״ליגת הרופאים״ הנאצית.⁹, Chicago, Ivan R. Dee, 1996, p. 296 (להלן **אידיאולוגיה של מוות**).
+בשורות האינטליגנציה הגרמנית לא קמה התנגדות של ממש למצע הנאצי. אקדמאים נמנו עם הקנאים שבתומכיו. הם סילקו עמיתים יהודים ואסרו את השימוש בספריהם, מבלי להשמיע קול מחאה. שופטים יישמו בצייתנות את חוקי נירנברג אשר שללו מן היהודים את כל זכויות האדם. על פי החוקר אינגו מילר, אפילו בית המשפט העליון הפגין ״נחישות אובססיבית לרדוף את כל היהודים״.⁷ רופאים הפעילו את תכניות העיקור והמתת החסד. באושוויץ, ״תכנית הרצח נוהלה בידי רופאים מהחל ועד כלה״.⁸ מחצית הרופאים בגרמניה הצטרפו ל״ליגת הרופאים״ הנאצית.⁹
 
 footnotes:
-⁷ Ingo Müller, Hitler’s Justice: The Courts of the Third Reich
-⁸ ראה Robert Jay Lifton, The Nazi Doctors
-⁹ John Weiss, Ideology of Death: Why the Holocaust Happened in Germany
+⁷ Ingo Müller, Hitler’s Justice: The Courts of the Third Reich, trans. Deborah Lucas Schneider, Cambridge MA, Harvard University Press, 1991, pp. 92–96.
+⁸ ראה Robert Jay Lifton, The Nazi Doctors, New York, Basic Books, 1986, p. 18 (להלן הרופאים הנאצים).
+⁹ John Weiss, Ideology of Death: Why the Holocaust Happened in Germany, Chicago, Ivan R. Dee, 1996, p. 296 (להלן אידיאולוגיה של מוות).
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 3; Dualism 38
@@ -1820,12 +1820,12 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/38](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/38)
 
 
-יותר ממחצית המשתתפים בוועידת ואנזה, המפגש בינואר 1942 שהוחלט בו על ״הפתרון הסופי״ של השמדת כלל יהודי אירופה, נשאו את התואר דוקטור למיניו.¹⁰, London, Allen Lane, 2002, p. 67. י41 אחוזים מקציני האס־אס היו בוגרי אוניברסיטה, לעומת 2 אחוזים מכלל האוכלוסייה.¹¹ New York, Oxford University Press, 1996, pp. 136–138. ההוגה הצרפתי ג׳וליאן בֶּנְדָה פרסם ב־1927 את ספרו המפורסם **בגידת האינטלקטואלים**, והראה בו כיצד הפך השיח הציבורי ל״ארגונן האינטלקטואלי של שְׂנָאות פוליטיות״. זה יהיה, כך אמר, ״אחד מסעיפי האישום העיקריים שלו במשפט ההיסטוריה של המוסר״.¹², trans. Richard Aldington, New York, Norton, 1928, p. 27.
+יותר ממחצית המשתתפים בוועידת ואנזה, המפגש בינואר 1942 שהוחלט בו על ״הפתרון הסופי״ של השמדת כלל יהודי אירופה, נשאו את התואר דוקטור למיניו.¹⁰ י41 אחוזים מקציני האס־אס היו בוגרי אוניברסיטה, לעומת 2 אחוזים מכלל האוכלוסייה.¹¹ ההוגה הצרפתי ג׳וליאן בֶּנְדָה פרסם ב־1927 את ספרו המפורסם **בגידת האינטלקטואלים**, והראה בו כיצד הפך השיח הציבורי ל״ארגונן האינטלקטואלי של שְׂנָאות פוליטיות״. זה יהיה, כך אמר, ״אחד מסעיפי האישום העיקריים שלו במשפט ההיסטוריה של המוסר״.¹²
 
 footnotes:
-¹⁰ Mark Roseman, The Villa, the Lake, the Meeting: Wannsee and the Final Solution.
-¹¹ George Browder, Hitler’s Enforcers,
-¹² Julian Benda, The Treason of the Intellectuals (Le Trahison des Clercs)
+¹⁰ Mark Roseman, The Villa, the Lake, the Meeting: Wannsee and the Final Solution., London, Allen Lane, 2002, p. 67.
+¹¹ George Browder, Hitler’s Enforcers, New York, Oxford University Press, 1996, pp. 136–138.
+¹² Julian Benda, The Treason of the Intellectuals (Le Trahison des Clercs), trans. Richard Aldington, New York, Norton, 1928, p. 27.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 3; Dualism 39
@@ -1873,10 +1873,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/44](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/44)
 
 
-השלב הראשון הוא **דה־הומניזציה**. הוא המבוא לרצח עם. הפרדוקס בביטוי ״פשעים נגד האנושות״ הוא שהפשעים הגדולים ביותר מבוצעים דווקא נגד אלה שהפושע אינו מחשיב לאנושיים כמוהו. בעיני בני שבט הוּטוּ ברואנדה, בני־טוטסי היו ״אִינְיֶנְזִי״, תיקנים. לדידם של הנאצים, היהודים היו כנימות, כינים, טפילים, גידולים סרטניים שיש להסירם, איברים נגועים שצריך לקטוע. גבלס דיבר על חיסול היהודים כעל ״היגיינה חברתית״, ממש כפי ש״רופאים משמידים חיידקי בצילוס״.¹³, Cambridge MA, Belknap Press of Harvard University Press, 2008, p. 38 (להלן **האויב היהודי**). ״היהודים הם הכינים של האנושות המתורבתת״, אמר ב־1941. ״צריך להשמיד אותם איכשהו״.¹⁴ היטלר דיבר על ״השחפת הגזעית״ של היהודים, וקרא ״לחסן״ את גרמניה; ״אם רצוננו להחלים, אנחנו חייבים לחסל את הרעל״.¹⁵ היהודים הם ״טפיל בגופם של גזעים אחרים״¹⁶ ו״זיהום הגוף האתני הלאומי שלנו באמצעות הרעלת דם״.¹⁷
+השלב הראשון הוא **דה־הומניזציה**. הוא המבוא לרצח עם. הפרדוקס בביטוי ״פשעים נגד האנושות״ הוא שהפשעים הגדולים ביותר מבוצעים דווקא נגד אלה שהפושע אינו מחשיב לאנושיים כמוהו. בעיני בני שבט הוּטוּ ברואנדה, בני־טוטסי היו ״אִינְיֶנְזִי״, תיקנים. לדידם של הנאצים, היהודים היו כנימות, כינים, טפילים, גידולים סרטניים שיש להסירם, איברים נגועים שצריך לקטוע. גבלס דיבר על חיסול היהודים כעל ״היגיינה חברתית״, ממש כפי ש״רופאים משמידים חיידקי בצילוס״.¹³ ״היהודים הם הכינים של האנושות המתורבתת״, אמר ב־1941. ״צריך להשמיד אותם איכשהו״.¹⁴ היטלר דיבר על ״השחפת הגזעית״ של היהודים, וקרא ״לחסן״ את גרמניה; ״אם רצוננו להחלים, אנחנו חייבים לחסל את הרעל״.¹⁵ היהודים הם ״טפיל בגופם של גזעים אחרים״¹⁶ ו״זיהום הגוף האתני הלאומי שלנו באמצעות הרעלת דם״.¹⁷
 
 footnotes:
-¹³ Jeffrey Herf, The Jewish Enemy
+¹³ Jeffrey Herf, The Jewish Enemy, Cambridge MA, Belknap Press of Harvard University Press, 2008, p. 38 (להלן האויב היהודי).
 ¹⁴ שם, עמ׳ 121.
 ¹⁵ קונץ, המצפון הנאצי, עמ׳ 20.
 ¹⁶ שם, עמ׳ 24.
@@ -1947,11 +1947,11 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/51](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/51)
 
 
-זו הייתה טענתו הקבועה והפרדוקסלית של היטלר. כפי שמציין ההיסטוריון ג׳פרי הֶרְף, היטלר ותועמלניו החזיקו בשני רעיונות סותרים לחלוטין: ״האחד מעוגן ברעיון הגרנדיוזי בדבר גזע עליון ושליטה עולמית, ואילו האחר בפרנויה עמוסת הרחמים העצמיים של הקרבן המותקף על לא עוול בכפו״.²³ בכלל, מעיר ומיק וולקן, דואליסטים נוטים לשילוב ״פרדוקסלי של רגשות כול־יְכוֹלוּת ורגשות קרבניוּת״.²⁴, Charlottesville, Pitchstone Publishing, 2004, p. 136. מצד אחד אנחנו אדוני העולם; מצד שני השטן רודה בנו.
+זו הייתה טענתו הקבועה והפרדוקסלית של היטלר. כפי שמציין ההיסטוריון ג׳פרי הֶרְף, היטלר ותועמלניו החזיקו בשני רעיונות סותרים לחלוטין: ״האחד מעוגן ברעיון הגרנדיוזי בדבר גזע עליון ושליטה עולמית, ואילו האחר בפרנויה עמוסת הרחמים העצמיים של הקרבן המותקף על לא עוול בכפו״.²³ בכלל, מעיר ומיק וולקן, דואליסטים נוטים לשילוב ״פרדוקסלי של רגשות כול־יְכוֹלוּת ורגשות קרבניוּת״.²⁴ מצד אחד אנחנו אדוני העולם; מצד שני השטן רודה בנו.
 
 footnotes:
 ²³ הרף, האויב היהודי, עמ׳ 5.
-²⁴ Vamik Volkan, Blind Trust
+²⁴ Vamik Volkan, Blind Trust, Charlottesville, Pitchstone Publishing, 2004, p. 136.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 3; Dualism 52
@@ -1983,10 +1983,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/54](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/54)
 
 
-גם האנגלים הם, אליבא דהיטלר, עבדי היהודים: ״היום אנחנו יודעים עם מי מתמודדים באנגליה: עם אויב מספר אחת של העולם — היהודים הבינלאומיים ויהדות העולם הרעבה לכוח והמתפוצצת משנאה״.²⁸, 18 September 1939. הד לדברים נשמע מפי גבלס, באמרו כי האנגלים, ״עם כל הגסות והשקרנות שלהם, כל הצביעות הצדקנית וההתחסדות הדתית, הם היהודים שבין הארים. הם מסוג האנשים שאי־אפשר לדבר אתם בצורה הגיונית לפני שמכניסים להם קודם אגרוף בשיניים״.²⁹ מאמר המערכת בביטאון הנאצי **דֶר פוֹלְקִישֶׁר בּיאוֹבַּכטר** הכריז: ״צ׳רצ׳יל מבטיח ליהודים את גרמניה כשלל; מתחדשת הסולידריות בין טפילי העולם״.³⁰
+גם האנגלים הם, אליבא דהיטלר, עבדי היהודים: ״היום אנחנו יודעים עם מי מתמודדים באנגליה: עם אויב מספר אחת של העולם — היהודים הבינלאומיים ויהדות העולם הרעבה לכוח והמתפוצצת משנאה״.²⁸ הד לדברים נשמע מפי גבלס, באמרו כי האנגלים, ״עם כל הגסות והשקרנות שלהם, כל הצביעות הצדקנית וההתחסדות הדתית, הם היהודים שבין הארים. הם מסוג האנשים שאי־אפשר לדבר אתם בצורה הגיונית לפני שמכניסים להם קודם אגרוף בשיניים״.²⁹ מאמר המערכת בביטאון הנאצי **דֶר פוֹלְקִישֶׁר בּיאוֹבַּכטר** הכריז: ״צ׳רצ׳יל מבטיח ליהודים את גרמניה כשלל; מתחדשת הסולידריות בין טפילי העולם״.³⁰
 
 footnotes:
-²⁸ Wolff Heinrichsdorff, “The Jewish Decision: The Jews on England’s Side”, Die Judenfrage
+²⁸ Wolff Heinrichsdorff, “The Jewish Decision: The Jews on England’s Side”, Die Judenfrage, 18 September 1939.
 ²⁹ הרף, האויב היהודי, עמ׳ 69.
 ³⁰ שם, עמ׳ 77.
 
@@ -1996,11 +1996,11 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/55](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/55)
 
 
-היהודים אחראים גם לקומוניזם. היטלר אמר באסיפה נאצית במינכן ב־1941: ״המשרתת הגדולה ביותר של היהדות היא ברית־המועצות״.³¹, vol. 2, Neustadt, Schmidt, 1962, p. 1055. לשאלה איך ייתכן שהיהודים עומדים מאחורי הקפיטליזם והקומוניזם גם יחד, ומנהלים הן את ארצות־הברית הן את ברית־המועצות, הייתה לו תשובה פשוטה: ״במבט שטחי, שלטון ההון ודיקטטורת הפרולטריון שונות זו מזו כמו שהאש שונה מהמים. אבל למעשה אלה הם שני צדדים של אותו מטבע. המכנה המשותף שלהם הוא היהודים״.³², pp. 93–95.
+היהודים אחראים גם לקומוניזם. היטלר אמר באסיפה נאצית במינכן ב־1941: ״המשרתת הגדולה ביותר של היהדות היא ברית־המועצות״.³¹ לשאלה איך ייתכן שהיהודים עומדים מאחורי הקפיטליזם והקומוניזם גם יחד, ומנהלים הן את ארצות־הברית הן את ברית־המועצות, הייתה לו תשובה פשוטה: ״במבט שטחי, שלטון ההון ודיקטטורת הפרולטריון שונות זו מזו כמו שהאש שונה מהמים. אבל למעשה אלה הם שני צדדים של אותו מטבע. המכנה המשותף שלהם הוא היהודים״.³²
 
 footnotes:
-³¹ Max Domarus (ed.), Hitler: Reden und Proklamationen
-³² Joseph Goebbels, “Wer will den Krieg”, Die Zeit ohne Beispiel, Reden und Aufsatze aus den Jahren 1939/40/41
+³¹ Max Domarus (ed.), Hitler: Reden und Proklamationen, vol. 2, Neustadt, Schmidt, 1962, p. 1055.
+³² Joseph Goebbels, “Wer will den Krieg”, Die Zeit ohne Beispiel, Reden und Aufsatze aus den Jahren 1939/40/41, pp. 93–95.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 3; Dualism 56
@@ -2047,10 +2047,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/60](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/60)
 
 
-מי דוחף את הרוסים, האנגלים והאמריקנים אל האש, ומקריב את חייהם של נכרים רבים עד בלי די במלחמתו הנואשת נגד העם הגרמני? היהודים!... מי ממציא תכניות חדשות של שנאה והשמדה נגדנו, ועל ידי כך הופך את המלחמה הזאת למעשה זוועות של טבח עצמי והשמדה עצמית של אירופה — של חייה, של כלכלתה, של החינוך שלה, של התרבות שלה? היהודים! מי המציא את הברית המתועבת בין אנגליה וארצות־הברית לבין הבולשביזם, מי הוציא אותה לפועל, מי משגיח עליה בקנאות?... היהודים, רק היהודים!... היכן שרק תביטו תראו יהודים.³⁶, New York, Behrman, 1976, pp. 120ff.
+מי דוחף את הרוסים, האנגלים והאמריקנים אל האש, ומקריב את חייהם של נכרים רבים עד בלי די במלחמתו הנואשת נגד העם הגרמני? היהודים!... מי ממציא תכניות חדשות של שנאה והשמדה נגדנו, ועל ידי כך הופך את המלחמה הזאת למעשה זוועות של טבח עצמי והשמדה עצמית של אירופה — של חייה, של כלכלתה, של החינוך שלה, של התרבות שלה? היהודים! מי המציא את הברית המתועבת בין אנגליה וארצות־הברית לבין הבולשביזם, מי הוציא אותה לפועל, מי משגיח עליה בקנאות?... היהודים, רק היהודים!... היכן שרק תביטו תראו יהודים.³⁶
 
 footnotes:
-³⁶ מצוטט, למשל, אצל Lucy Dawidowicz, A Holocaust Reader
+³⁶ מצוטט, למשל, אצל Lucy Dawidowicz, A Holocaust Reader, New York, Behrman, 1976, pp. 120ff.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 3; Dualism 61
@@ -2104,10 +2104,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/66](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/66)
 
 
-בפעם הראשונה שהימלר ביקר באושוויץ, הוא הקיא בגועל. ובכל זאת הוא דרש מעצמו את אותן דרישות נוקשות שדרש מפקודיו. הוא הכריח את עצמו לחזור. בפעם הבאה הוא נעצר ליד הבור הבוער והמתין עד שיביאו לו זוג כפפות. אחר כך העלה את הכפפות על ידיו, נטל גווייה מערימת הגוויות והשליכה אל תוך האש. ״תודה לאל״, קרא בקול. ״סוף־סוף זכיתי גם אני לשרוף יהודי במו ידיי״.³⁹ London, Athlone, 1970, p. 23.
+בפעם הראשונה שהימלר ביקר באושוויץ, הוא הקיא בגועל. ובכל זאת הוא דרש מעצמו את אותן דרישות נוקשות שדרש מפקודיו. הוא הכריח את עצמו לחזור. בפעם הבאה הוא נעצר ליד הבור הבוער והמתין עד שיביאו לו זוג כפפות. אחר כך העלה את הכפפות על ידיו, נטל גווייה מערימת הגוויות והשליכה אל תוך האש. ״תודה לאל״, קרא בקול. ״סוף־סוף זכיתי גם אני לשרוף יהודי במו ידיי״.³⁹
 
 footnotes:
-³⁹ E.H. Gombrich, Myth and Reality in German War-Time Broadcasts,
+³⁹ E.H. Gombrich, Myth and Reality in German War-Time Broadcasts, London, Athlone, 1970, p. 23.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 3; Dualism 67
@@ -2126,10 +2126,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/68](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_3%3B%20Dualism/r/68)
 
 
-היסטוריון האמנות הדגול א״ה גומבריך עבד בשנות המלחמה בבי־בי־סי, בניתוח התעמולה הגרמנית. לאחר המלחמה הסביר בהרצאה כי יעילותה של התעמולה ההיא הייתה טמונה ״פחות בשקרים שסיפרה, ויותר ביצירת תבנית פרנואידית של האירועים בעולם״. הדואליזם הפתולוגי יוצר עולם ברשות־עצמו, הנעשה עולם המאשר־את־עצמו. ״כשאתם לכודים ביקום האשלייתי הזה, הוא נעשה לכם מציאות; כי מי שנלחם בכולם, כולם נלחמים בו. וככל שאתם מגלים פחות רחמים, כך אתם מעמיקים את המחויבות של הצד שלכם להילחם עד הסוף. מי שנלכד במעגל הקסמים הזה, לא ימצא ממנו מפלט״.⁴¹ London, Athlone, 1970, p. 23.
+היסטוריון האמנות הדגול א״ה גומבריך עבד בשנות המלחמה בבי־בי־סי, בניתוח התעמולה הגרמנית. לאחר המלחמה הסביר בהרצאה כי יעילותה של התעמולה ההיא הייתה טמונה ״פחות בשקרים שסיפרה, ויותר ביצירת תבנית פרנואידית של האירועים בעולם״. הדואליזם הפתולוגי יוצר עולם ברשות־עצמו, הנעשה עולם המאשר־את־עצמו. ״כשאתם לכודים ביקום האשלייתי הזה, הוא נעשה לכם מציאות; כי מי שנלחם בכולם, כולם נלחמים בו. וככל שאתם מגלים פחות רחמים, כך אתם מעמיקים את המחויבות של הצד שלכם להילחם עד הסוף. מי שנלכד במעגל הקסמים הזה, לא ימצא ממנו מפלט״.⁴¹
 
 footnotes:
-⁴¹ E.H. Gombrich, Myth and Reality in German War-Time Broadcasts,
+⁴¹ E.H. Gombrich, Myth and Reality in German War-Time Broadcasts, London, Athlone, 1970, p. 23.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 3; Dualism 69
@@ -2229,10 +2229,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/5](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/5)
 
 
-• 21 בינואר 2010, נשיא מלזיה לשעבר ד״ר מהטיר מוחמד: ״היהודים היו תמיד בעיה בארצות אירופה. צריך היה להכניסם לגטאות ולהרוג בהם מפעם לפעם. ובכל זאת הם נשארו, שגשגו והחזיקו ממשלות שלמות כבנות־ערובה... אפילו אחרי שהנאצים הגרמנים טבחו בהם, הם שרדו והמשיכו ליצור בעיות לעולם כולו — בעיות גדולות אפילו יותר מקודם״.⁴, 21 January 2010.
+• 21 בינואר 2010, נשיא מלזיה לשעבר ד״ר מהטיר מוחמד: ״היהודים היו תמיד בעיה בארצות אירופה. צריך היה להכניסם לגטאות ולהרוג בהם מפעם לפעם. ובכל זאת הם נשארו, שגשגו והחזיקו ממשלות שלמות כבנות־ערובה... אפילו אחרי שהנאצים הגרמנים טבחו בהם, הם שרדו והמשיכו ליצור בעיות לעולם כולו — בעיות גדולות אפילו יותר מקודם״.⁴
 
 footnotes:
-⁴ Jakarta Globe
+⁴ Jakarta Globe, 21 January 2010.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 4; The Scapegoat 6
@@ -2240,10 +2240,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/6](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/6)
 
 
-• 17 בינואר 2009, טלוויזיית אל־רחמה, איש הדת המצרי מוחמד חוסיין יעקוב: ״ואם היהודים יעזבו את פלסטין ויֵצאו ממנה, האם נתחיל לאהוב אותם? מובן שלא. לעולם לא נאהב אותם... הם אויבינו לא מפני שהם כבשו את פלסטין. הם היו אויבינו גם אילו לא כבשו כלום... חובתכם להאמין שאנו נילחם בהם, ננצח אותם ונהרוג בהם, עד שלא יישאר יהודי אחד על פני האדמה... אתם היהודים זרעתם שנאה בלבבות שלנו, ואנחנו הורשנו אותה לילדינו ולנכדינו. כל עוד נשאר בעולם מוסלמי אחד, אתם לא תשרדו״.⁵, Toronto, McClelland and Stewart, 2010, p. xxi.
+• 17 בינואר 2009, טלוויזיית אל־רחמה, איש הדת המצרי מוחמד חוסיין יעקוב: ״ואם היהודים יעזבו את פלסטין ויֵצאו ממנה, האם נתחיל לאהוב אותם? מובן שלא. לעולם לא נאהב אותם... הם אויבינו לא מפני שהם כבשו את פלסטין. הם היו אויבינו גם אילו לא כבשו כלום... חובתכם להאמין שאנו נילחם בהם, ננצח אותם ונהרוג בהם, עד שלא יישאר יהודי אחד על פני האדמה... אתם היהודים זרעתם שנאה בלבבות שלנו, ואנחנו הורשנו אותה לילדינו ולנכדינו. כל עוד נשאר בעולם מוסלמי אחד, אתם לא תשרדו״.⁵
 
 footnotes:
-⁵ Tarek Fatah, The Jew Is Not My Enemy
+⁵ Tarek Fatah, The Jew Is Not My Enemy, Toronto, McClelland and Stewart, 2010, p. xxi.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 4; The Scapegoat 7
@@ -2262,10 +2262,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/8](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/8)
 
 
-• 29 באפריל 2002, היומון המצרי **אל־אחבאר**, מאמר מאת בעלת הטור פטמה עבדאללה מחמוד: ״היהודים ארורים בשמים ובארץ. הם מקוללים מיום שנברא גזע האדם ומיום שאימהותיהם ילדום... הארורים הם אסון לגזע האדם. הם נגיף כל הדורות... אשר לתרמית השואה... סטודנטים צרפתים רבים הוכיחו שזהו בסך הכול פברוק, שקר והונאה... אבל אני... מתלוננת על היטלר, ואומרת לו ממעמקי לבי: הלוואי שהיית עושה את זה, אחי. הלוואי שזה באמת היה קורה״.⁷, San Francisco, Encounter Books, 2004, p. 13.
+• 29 באפריל 2002, היומון המצרי **אל־אחבאר**, מאמר מאת בעלת הטור פטמה עבדאללה מחמוד: ״היהודים ארורים בשמים ובארץ. הם מקוללים מיום שנברא גזע האדם ומיום שאימהותיהם ילדום... הארורים הם אסון לגזע האדם. הם נגיף כל הדורות... אשר לתרמית השואה... סטודנטים צרפתים רבים הוכיחו שזהו בסך הכול פברוק, שקר והונאה... אבל אני... מתלוננת על היטלר, ואומרת לו ממעמקי לבי: הלוואי שהיית עושה את זה, אחי. הלוואי שזה באמת היה קורה״.⁷
 
 footnotes:
-⁷ מצוטט אצל Gabriel Schoenfeld, The Return of Anti-Semitism
+⁷ מצוטט אצל Gabriel Schoenfeld, The Return of Anti-Semitism, San Francisco, Encounter Books, 2004, p. 13.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 4; The Scapegoat 9
@@ -2385,10 +2385,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/23](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/23)
 
 
-מקרהו של האיסלאם שונה מעט. היסטוריון האיסלאם הגדול ברנרד לואיס טוען שלאורך ההיסטוריה יחס האיסלאם ליהודים היה בוז, לא שנאה.⁸, 1 September 1990. מבוז לא מתים. משנאה כן. כפי שנראה להלן, המיתוסים שעיצבו את האנטישמיות החדשה חדרו אל האיסלאם מבחוץ. הם אינם ילידיו. עניין לנו אפוא בתופעה שהיא אובססיבית, אי־רציונלית, וגם אם לא חדשה לגמרי הרי היא לכל הפחות מוטציה חדשה של צורות איבה קודמות.
+מקרהו של האיסלאם שונה מעט. היסטוריון האיסלאם הגדול ברנרד לואיס טוען שלאורך ההיסטוריה יחס האיסלאם ליהודים היה בוז, לא שנאה.⁸ מבוז לא מתים. משנאה כן. כפי שנראה להלן, המיתוסים שעיצבו את האנטישמיות החדשה חדרו אל האיסלאם מבחוץ. הם אינם ילידיו. עניין לנו אפוא בתופעה שהיא אובססיבית, אי־רציונלית, וגם אם לא חדשה לגמרי הרי היא לכל הפחות מוטציה חדשה של צורות איבה קודמות.
 
 footnotes:
-⁸ Bernard Lewis, “The Roots of Muslim Rage”, The Atlantic
+⁸ Bernard Lewis, “The Roots of Muslim Rage”, The Atlantic, 1 September 1990.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 4; The Scapegoat 24
@@ -2575,11 +2575,11 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/46](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/46)
 
 
-עמנואל קאנט כינה את היהודים ״ערפדי החברה״ וקרא ל״המתת חסד של היהדות״.¹⁰, in *Werke*, 11:321, cited in Paul Lawrence Rose, *Revolutionary Antisemitism in Germany from Kant to Wagner*, Princeton, Princeton University Press, 1990. גיאורג פרידריך הגל ראה את היהודים ואת היהדות כפרדיגמות של ״מוסר העבדים״, שאין ביכולתו להבין או לקיים דת של אהבה.¹¹, p. 201, cited in Rose, *Revolutionary Antisemitism*, p. 111. משדחו היהודים את הנצרות נטשה אותם ההיסטוריה, והם נותרו ״אומה מאובנת״, ״גזע רפאים״.
+עמנואל קאנט כינה את היהודים ״ערפדי החברה״ וקרא ל״המתת חסד של היהדות״.¹⁰ גיאורג פרידריך הגל ראה את היהודים ואת היהדות כפרדיגמות של ״מוסר העבדים״, שאין ביכולתו להבין או לקיים דת של אהבה.¹¹ משדחו היהודים את הנצרות נטשה אותם ההיסטוריה, והם נותרו ״אומה מאובנת״, ״גזע רפאים״.
 
 footnotes:
-¹⁰ Immanuel Kant, Streit
-¹¹ Georg Wilhelm Friedrich Hegel, Early Theological Writings
+¹⁰ Immanuel Kant, Streit, in Werke, 11:321, cited in Paul Lawrence Rose, Revolutionary Antisemitism in Germany from Kant to Wagner, Princeton, Princeton University Press, 1990.
+¹¹ Georg Wilhelm Friedrich Hegel, Early Theological Writings, p. 201, cited in Rose, Revolutionary Antisemitism, p. 111.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 4; The Scapegoat 47
@@ -2587,10 +2587,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/47](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/47)
 
 
-יוהן גוטליב פיכטה גרס שהיהודים הם אויבי החופש. ״אשר למתן זכויות אזרח [ליהודים]״, כתב, ״הדרך היחידה העולה על דעתי היא להסיר באיזה לילה את ראשיהם מעליהם, ולשים במקומם ראשים אחרים שאין בהם רק מחשבה יהודית יחידה״. לחלופין אפשר ״לשַלח אותם לארצם המובטחת״.¹², New York, Oxford University Press, 1995, p. 257; León Poliakov, *The History of Antisemitism*, 4 vols., Philadelphia, University of Pennsylvania Press, 2003, p. 180. לדברי ארתור שופנהאואר, היהודים ״אינם טובים מן הבקָר״, הם ״חלאת הארץ״ ויש לגרש אותם. פרידריך ניטשה הוקיע את היהדות כ״סילוף״ של כל הערכים הטבעיים. להבדיל מקודמיו, הוא לא ביקר את היהודים על כך שדחו את הנצרות, אלא על כך שהולידוה.
+יוהן גוטליב פיכטה גרס שהיהודים הם אויבי החופש. ״אשר למתן זכויות אזרח [ליהודים]״, כתב, ״הדרך היחידה העולה על דעתי היא להסיר באיזה לילה את ראשיהם מעליהם, ולשים במקומם ראשים אחרים שאין בהם רק מחשבה יהודית יחידה״. לחלופין אפשר ״לשַלח אותם לארצם המובטחת״.¹² לדברי ארתור שופנהאואר, היהודים ״אינם טובים מן הבקָר״, הם ״חלאת הארץ״ ויש לגרש אותם. פרידריך ניטשה הוקיע את היהדות כ״סילוף״ של כל הערכים הטבעיים. להבדיל מקודמיו, הוא לא ביקר את היהודים על כך שדחו את הנצרות, אלא על כך שהולידוה.
 
 footnotes:
-¹² Johann Gottlieb Fichte, “On the French Revolution”, in Paul R. Mendes-Flohr and Jehuda Reinharz (eds.), The Jew in the Modern World
+¹² Johann Gottlieb Fichte, “On the French Revolution”, in Paul R. Mendes-Flohr and Jehuda Reinharz (eds.), The Jew in the Modern World, New York, Oxford University Press, 1995, p. 257; León Poliakov, The History of Antisemitism, 4 vols., Philadelphia, University of Pennsylvania Press, 2003, p. 180.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 4; The Scapegoat 48
@@ -2606,10 +2606,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/49](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/49)
 
 
-לאורך 850 השנים שבין 1095 ל־1945, מהקריאה למסע הצלב הראשון עד קץ השואה, נוצרו כמה מיתוסים אנטישמיים, ובשניים מהם יש לנו עניין מיוחד. הראשון היה עלילת הדם. בנוריץ׳ שבאנגליה נתגלה בשנת 1144 ילד נוצרי ושמו ויליאם דקור למוות. נפוצה שמועה שהיהודים אחראים לכך. איש לא התייחס אליה ברצינות, אבל כעבור חמש שנים אחריותם של היהודים למוות כבר צוינה כעובדה הידועה לכול בדו״ח שכתב הנזיר תומס מִמוֹנמָאוּת.¹³, New Haven, Yale University Press, 1988; Hermann Strack,*The Jew and Human Sacrifice; Human Blood and Jewish Ritual, an Historical and Sociological Inquiry*, trans. Henry Blanchamp, New York, Blom, 1971; Joshua Trachtenberg,*The Devil and the Jews: The Medieval Conception of the Jew and its Relation to Modern Antisemitism*, Philadelphia, Jewish Publication Society, 1993; Alan Dundes (ed.), *The Blood Libel Legend: A Casebook in Anti-Semitic Folklore*, Madison, University of Wisconsin Press, 1991; Ronald Florence,*Blood Libel: The Damascus Affair of 1840*, Madison, University of Wisconsin Press, 2004. הוא טען שהיהודים הורגים ילדים נוצרים כדי לצקת את דמם במצות שהם אופים לפסח. האבסורד זועק: אם יש דברים שהיהודים מתעבים במיוחד, הרי אלה אכילת דם (על פי ההלכה טיפת דם שנמצאה בתבשיל אוסרת אותו למאכל) והקרבת ילדים. כמה אפיפיורים גינו את עלילות הדם, ביניהם אינוצנטיוס הרביעי, גרגוריוס העשירי, מרטינוס החמישי, פאולוס השלישי וניקולס החמישי, וכמוהם גם קיסר האימפריה הרומית הקדושה פרידריך השני. אך הדבר לא בלם את תפוצתה של העלילה על פני כל אירופה. יש יותר מ־150 מקרים מתועדים. רבים מהם הובילו לטבח באוכלוסייה היהודית המקומית.
+לאורך 850 השנים שבין 1095 ל־1945, מהקריאה למסע הצלב הראשון עד קץ השואה, נוצרו כמה מיתוסים אנטישמיים, ובשניים מהם יש לנו עניין מיוחד. הראשון היה עלילת הדם. בנוריץ׳ שבאנגליה נתגלה בשנת 1144 ילד נוצרי ושמו ויליאם דקור למוות. נפוצה שמועה שהיהודים אחראים לכך. איש לא התייחס אליה ברצינות, אבל כעבור חמש שנים אחריותם של היהודים למוות כבר צוינה כעובדה הידועה לכול בדו״ח שכתב הנזיר תומס מִמוֹנמָאוּת.¹³ הוא טען שהיהודים הורגים ילדים נוצרים כדי לצקת את דמם במצות שהם אופים לפסח. האבסורד זועק: אם יש דברים שהיהודים מתעבים במיוחד, הרי אלה אכילת דם (על פי ההלכה טיפת דם שנמצאה בתבשיל אוסרת אותו למאכל) והקרבת ילדים. כמה אפיפיורים גינו את עלילות הדם, ביניהם אינוצנטיוס הרביעי, גרגוריוס העשירי, מרטינוס החמישי, פאולוס השלישי וניקולס החמישי, וכמוהם גם קיסר האימפריה הרומית הקדושה פרידריך השני. אך הדבר לא בלם את תפוצתה של העלילה על פני כל אירופה. יש יותר מ־150 מקרים מתועדים. רבים מהם הובילו לטבח באוכלוסייה היהודית המקומית.
 
 footnotes:
-¹³ מבחר מחקרים על עלילות הדם: בצלאל לנדאו, ״עלילת הדם בתולדות ישראל״, מחניים פ, ניסן תשכ״ג (זמין באתר ״דעת״); יונתן פרנקל, דם ופוליטיקה: עלילת דמשק, היהודים והעולם, ירושלים: מרכז זלמן שזר, 2003; א״מ הברמן, ספר גזרות אשכנז וצרפת, ירושלים: תרשיש, תש״ו; R. Po-chia Hsia, The Myth of Ritual Murder: Jews and Magic in Reformation Germany
+¹³ מבחר מחקרים על עלילות הדם: בצלאל לנדאו, ״עלילת הדם בתולדות ישראל״, מחניים פ, ניסן תשכ״ג (זמין באתר ״דעת״); יונתן פרנקל, דם ופוליטיקה: עלילת דמשק, היהודים והעולם, ירושלים: מרכז זלמן שזר, 2003; א״מ הברמן, ספר גזרות אשכנז וצרפת, ירושלים: תרשיש, תש״ו; R. Po-chia Hsia, The Myth of Ritual Murder: Jews and Magic in Reformation Germany, New Haven, Yale University Press, 1988; Hermann Strack,The Jew and Human Sacrifice; Human Blood and Jewish Ritual, an Historical and Sociological Inquiry, trans. Henry Blanchamp, New York, Blom, 1971; Joshua Trachtenberg,The Devil and the Jews: The Medieval Conception of the Jew and its Relation to Modern Antisemitism, Philadelphia, Jewish Publication Society, 1993; Alan Dundes (ed.), The Blood Libel Legend: A Casebook in Anti-Semitic Folklore, Madison, University of Wisconsin Press, 1991; Ronald Florence,Blood Libel: The Damascus Affair of 1840, Madison, University of Wisconsin Press, 2004.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 4; The Scapegoat 50
@@ -2648,10 +2648,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/53](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/53)
 
 
-שֶׁעַם כזה, עם של פליטים שלולי זכויות, יתעסק בניהול סודי של העולם — זהו רעיון אבסורדי שהגיחוך שבו אינו צריך ראיה. אבל אם מבינים אותו כתשוקה מודחקת ומושלכת של ממציאיו, יש בו היגיון פנימי. המפברקים היו הוזיה האחרונים של גדולת האימפריה הרוסית. רגע לפני שמהפכות 1905 ו־1917 סתמו את הגולל על עולמם, השליכו על היהודים את תשוקת ההתפשטות האימפריאלית. מנגנון זה של השלכה הוא גם המנגנון שגרם להיטלר, בעל החלומות על שליטה עולמית, להיקסם מן הפרוטוקולים, אף שהיה מודע לחשיפתם כזיוף (ההכחשות שהשמיעו היהודים לָאָמוּר בפרוטוקולים היו לדידו עדות מושלמת לאותנטיות שלהם). ״תיאור כל כך מבריק של שאיפות היהודים לשליטה עולמית יכולים לתת רק היהודים עצמם״, אמר לגבלס ב־13 במאי 1943.¹⁷, 11/8, pp. 287–291.
+שֶׁעַם כזה, עם של פליטים שלולי זכויות, יתעסק בניהול סודי של העולם — זהו רעיון אבסורדי שהגיחוך שבו אינו צריך ראיה. אבל אם מבינים אותו כתשוקה מודחקת ומושלכת של ממציאיו, יש בו היגיון פנימי. המפברקים היו הוזיה האחרונים של גדולת האימפריה הרוסית. רגע לפני שמהפכות 1905 ו־1917 סתמו את הגולל על עולמם, השליכו על היהודים את תשוקת ההתפשטות האימפריאלית. מנגנון זה של השלכה הוא גם המנגנון שגרם להיטלר, בעל החלומות על שליטה עולמית, להיקסם מן הפרוטוקולים, אף שהיה מודע לחשיפתם כזיוף (ההכחשות שהשמיעו היהודים לָאָמוּר בפרוטוקולים היו לדידו עדות מושלמת לאותנטיות שלהם). ״תיאור כל כך מבריק של שאיפות היהודים לשליטה עולמית יכולים לתת רק היהודים עצמם״, אמר לגבלס ב־13 במאי 1943.¹⁷
 
 footnotes:
-¹⁷ יומני יוזף גבלס, 13 במאי 1943: Die Tagebucher von Joseph Goebbels
+¹⁷ יומני יוזף גבלס, 13 במאי 1943: Die Tagebucher von Joseph Goebbels, 11/8, pp. 287–291.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 4; The Scapegoat 54
@@ -2667,11 +2667,11 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/55](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/55)
 
 
-ב־1983 כתב שר ההגנה הסורי מוסטפה טלאס את הספר **מצת ציון**, שטען כי ההאשמה בדמשק ב־1840 הייתה נכונה, ושהיהודים ממשיכים להרוג ילדי גויים כדי לאפות מצות בדמם. הספר תורגם לאנגלית וחזר ונדפס כמה פעמים. על פי סוכנות הידיעות ״ג׳ואיש טלגרף אייג׳נסי״, ב־8 בפברואר 1991 שיבח הנציג הסורי במועצת האו״ם לזכויות אדם את ״הספר רב־הערך״, ואמר כי הוא ״מסיר את המסכה מאופייה הגזעני של הציונות״.¹⁸, New York, Random House, 2010, p. 792. העיתון המצרי **אל־אהראם** חזר על ההאשמות ב־2001, והוסיף, ״הדחף המפלצתי ללוש מצות בדם גויים מתועד ברישומי המשטרה הפלסטינית; בידיה תיאורים של מקרים רבים שבהם ילדים ערבים נעלמו, וגוויותיהם נמצאו מבותרות לגזרים בלי טיפת דם אחת״.¹⁹, 19 December 2006.
+ב־1983 כתב שר ההגנה הסורי מוסטפה טלאס את הספר **מצת ציון**, שטען כי ההאשמה בדמשק ב־1840 הייתה נכונה, ושהיהודים ממשיכים להרוג ילדי גויים כדי לאפות מצות בדמם. הספר תורגם לאנגלית וחזר ונדפס כמה פעמים. על פי סוכנות הידיעות ״ג׳ואיש טלגרף אייג׳נסי״, ב־8 בפברואר 1991 שיבח הנציג הסורי במועצת האו״ם לזכויות אדם את ״הספר רב־הערך״, ואמר כי הוא ״מסיר את המסכה מאופייה הגזעני של הציונות״.¹⁸ העיתון המצרי **אל־אהראם** חזר על ההאשמות ב־2001, והוסיף, ״הדחף המפלצתי ללוש מצות בדם גויים מתועד ברישומי המשטרה הפלסטינית; בידיה תיאורים של מקרים רבים שבהם ילדים ערבים נעלמו, וגוויותיהם נמצאו מבותרות לגזרים בלי טיפת דם אחת״.¹⁹
 
 footnotes:
-¹⁸ Robert Wistrich, A Lethal Obsession
-¹⁹ Judith Apter Klinghoffer, “Blood Libel”, History News Network
+¹⁸ Robert Wistrich, A Lethal Obsession, New York, Random House, 2010, p. 792.
+¹⁹ Judith Apter Klinghoffer, “Blood Libel”, History News Network, 19 December 2006.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 4; The Scapegoat 56
@@ -2679,11 +2679,11 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/56](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/56)
 
 
-אל המזרח התיכון הגיעו **הפרוטוקולים של זקני ציון** בתרגום ערבי, לצד **מיין קאמפף** מאת היטלר, בשנות השלושים. בין המייבאים — המופתי הגדול של ירושלים, חאג׳ אמין אל־חוסייני. בשנות מלחמת העולם השנייה שהה המופתי בברלין, הפיק תכניות רדיו בערבית למען הנאצים, וגייס מוסלמים בוסנים לוואפן אס־אס. בעשורים הבאים הוסיף התרגום הערבי לפרוטוקולים להידפס, להימכר ולהיקרא. **פרש בלי סוס**, סדרת טלוויזיה בת 41 פרקים הממחיזה את הפרוטוקולים, הופקה במימון חיזבאללה ושודרה בטלוויזיה המצרית בחודש הרמדאן בשנת 2002.²⁰No. 114, “Arab Press Debates Antisemitic Egyptian Series ‘Knight Without a Horse’ – Part III”, 10 December 2002. סדרה דומה, **א־שתאת** (״תפוצות״), שודרה בשנה שלאחר מכן בטלוויזיה הסורית.²¹, No. 610, 18 November 2003.
+אל המזרח התיכון הגיעו **הפרוטוקולים של זקני ציון** בתרגום ערבי, לצד **מיין קאמפף** מאת היטלר, בשנות השלושים. בין המייבאים — המופתי הגדול של ירושלים, חאג׳ אמין אל־חוסייני. בשנות מלחמת העולם השנייה שהה המופתי בברלין, הפיק תכניות רדיו בערבית למען הנאצים, וגייס מוסלמים בוסנים לוואפן אס־אס. בעשורים הבאים הוסיף התרגום הערבי לפרוטוקולים להידפס, להימכר ולהיקרא. **פרש בלי סוס**, סדרת טלוויזיה בת 41 פרקים הממחיזה את הפרוטוקולים, הופקה במימון חיזבאללה ושודרה בטלוויזיה המצרית בחודש הרמדאן בשנת 2002.²⁰ סדרה דומה, **א־שתאת** (״תפוצות״), שודרה בשנה שלאחר מכן בטלוויזיה הסורית.²¹
 
 footnotes:
-²⁰ לסקירת תגובות לסדרה פרש בלי סוס: MEMRI Inquiry and Analysis Series,
-²¹ MEMRI Inquiry and Analysis Series
+²⁰ לסקירת תגובות לסדרה פרש בלי סוס: MEMRI Inquiry and Analysis Series, No. 114, “Arab Press Debates Antisemitic Egyptian Series ‘Knight Without a Horse’ – Part III”, 10 December 2002.
+²¹ MEMRI Inquiry and Analysis Series, No. 610, 18 November 2003.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 4; The Scapegoat 57
@@ -2699,10 +2699,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/58](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_4%3B%20The%20Scapegoat/r/58)
 
 
-במהלך החיפוש נתקלו אנשי הבולשת במסמך שהכין מנהיג האחים המוסלמים בארצות־הברית, מוחמד אכרם, הנושא את התאריך 22 במאי 1991. תחת הכותרת ״מִזכַּר־הסבֵּר על מטרתו האסטרטגית הכללית של הארגון בצפון אמריקה״ נמצאת בין היתר פסקה זו: ״האחים חייבים להבין שמלאכתם באמריקה היא ג׳יהאד גדול שמטרתו חיסול והרס הציביליזציה המערבית מבפנים, וחבלה בביתה העלוב, בידיהם ובידי המאמינים — עד שתעבור הציביליזציה הזאת מן העולם ודת אללה תנצח את כל הדתות האחרות״.²², New York, Encounter, 2010; Lorenzo Vidino, *The New Muslim Brotherhood in the West*, New York, Columbia University Press, 2010; Thomas M. Pick, *Home-grown Terrorism*, Amsterdam, IOS Press, 2009; Jan McDaniel, *Irredentist Islam and Multicultural America*, 2008; Zeyno Baran, *Citizen Islam,* New York, Bloombury Academic, 2011. הנה כי כן, כאשר אנשים מאשימים אחרים כי הם מנסים להשתלט על העולם, ייתכן שבאורח בלתי־מודע הם משליכים עליהם את רצונם שלהם הכמוס והאסור, רצון שהם חוששים לבטא בפומבי. **אם רצוננו להבין מה קבוצה באמת רוצה, עלינו להתבונן בהאשמות שהיא מטיחה באויביה.**
+במהלך החיפוש נתקלו אנשי הבולשת במסמך שהכין מנהיג האחים המוסלמים בארצות־הברית, מוחמד אכרם, הנושא את התאריך 22 במאי 1991. תחת הכותרת ״מִזכַּר־הסבֵּר על מטרתו האסטרטגית הכללית של הארגון בצפון אמריקה״ נמצאת בין היתר פסקה זו: ״האחים חייבים להבין שמלאכתם באמריקה היא ג׳יהאד גדול שמטרתו חיסול והרס הציביליזציה המערבית מבפנים, וחבלה בביתה העלוב, בידיהם ובידי המאמינים — עד שתעבור הציביליזציה הזאת מן העולם ודת אללה תנצח את כל הדתות האחרות״.²² הנה כי כן, כאשר אנשים מאשימים אחרים כי הם מנסים להשתלט על העולם, ייתכן שבאורח בלתי־מודע הם משליכים עליהם את רצונם שלהם הכמוס והאסור, רצון שהם חוששים לבטא בפומבי. **אם רצוננו להבין מה קבוצה באמת רוצה, עלינו להתבונן בהאשמות שהיא מטיחה באויביה.**
 
 footnotes:
-²² http://www.centerforsecuritypolicy.org/wp-content/uploads/2014/05/Explanatory_Memoradum.pdf. המסמך מצוטט אצל Andrew C. McCarthy, The Grand Jihad
+²² http://www.centerforsecuritypolicy.org/wp-content/uploads/2014/05/Explanatory_Memoradum.pdf. המסמך מצוטט אצל Andrew C. McCarthy, The Grand Jihad, New York, Encounter, 2010; Lorenzo Vidino, The New Muslim Brotherhood in the West, New York, Columbia University Press, 2010; Thomas M. Pick, Home-grown Terrorism, Amsterdam, IOS Press, 2009; Jan McDaniel, Irredentist Islam and Multicultural America, 2008; Zeyno Baran, Citizen Islam, New York, Bloombury Academic, 2011.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 4; The Scapegoat 59
@@ -2807,7 +2807,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/4](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/4)
 
 
-התשוקה המימטית היא רצייה בדבר שיש למישהו אחר רק מפני שהוא ישנו למישהו אחר. זו התנהגות שאנו רואים תכופות אצל ילדים. כשילד מקבל צעצוע חדש, הילדים האחרים מגלים לפתע שהם רוצים אותו. ייתכן שעד היום מעולם לא רצו בצעצוע הזה, אבל עכשיו הם רוצים אותו כי למישהו אחר יש. התשוקה המימטית איננה רק קניינית, תשוקת בעלות; בעיצומה, היא גם הרצון **להיות** מה שאדם אחר הנו. כאשר ״גּוֹרָל זָרִים אֶחְמֹד, פְּלוֹנִי כִּשְׁרוֹנוֹתָיו״,(supfootnote-marker״)2 אני רוצה להיות הם: להיות הזָרים הללו, הפלוני הזה. זוהי תשוקה מימטית. תדיר היא מובילה לאלימות, כי אם אני רוצה את מה שיש לך, במוקדם או במאוחר נילחם זה בזה. ז׳יראר מוסיף ומציע כי לא המתח בין אב לבן הוא מקורה הקדום המרכזי של האלימות, כי אם המתח בין אחים: יריבות האחים.
+התשוקה המימטית היא רצייה בדבר שיש למישהו אחר רק מפני שהוא ישנו למישהו אחר. זו התנהגות שאנו רואים תכופות אצל ילדים. כשילד מקבל צעצוע חדש, הילדים האחרים מגלים לפתע שהם רוצים אותו. ייתכן שעד היום מעולם לא רצו בצעצוע הזה, אבל עכשיו הם רוצים אותו כי למישהו אחר יש. התשוקה המימטית איננה רק קניינית, תשוקת בעלות; בעיצומה, היא גם הרצון **להיות** מה שאדם אחר הנו. כאשר ״גּוֹרָל זָרִים אֶחְמֹד, פְּלוֹנִי כִּשְׁרוֹנוֹתָיו״,(supfootnote-marker״)2¹ אני רוצה להיות הם: להיות הזָרים הללו, הפלוני הזה. זוהי תשוקה מימטית. תדיר היא מובילה לאלימות, כי אם אני רוצה את מה שיש לך, במוקדם או במאוחר נילחם זה בזה. ז׳יראר מוסיף ומציע כי לא המתח בין אב לבן הוא מקורה הקדום המרכזי של האלימות, כי אם המתח בין אחים: יריבות האחים.
+
+footnotes:
+¹ ויליאם שייקספיר, סונטה 29, מאנגלית: אריה סתיו, בתוך סתיו, סונטות שייקספיר, לוד: דביר, 2000, עמ׳ 84.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 5; Sibling Rivalry 5
@@ -2856,10 +2859,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/9](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/9)
 
 
-במכתב לסופר תומס מאן העיר פרויד על יחסיו של נפוליאון עם אחיו הגדול ז׳וזף כי ״האח הגדול הוא היריב הטבעי; הצעיר חש כלפיו עוינות יסודית, עמוקה עד אין חקר, עוינות שבהמשך חייו הביטויים ׳איווּי מוות׳ ו׳כוונה רצחנית׳ עשויים להימצא מתאימים לה. לחסל את ז׳וזף, לרשת את מקומו, להיעשות ז׳וזף בעצמו — זה היה בלי ספק הרגש החזק ביותר של נפוליאון בהיותו ילד רך״.⁴, London, Hogarth Press, 1970, p. 428.
+במכתב לסופר תומס מאן העיר פרויד על יחסיו של נפוליאון עם אחיו הגדול ז׳וזף כי ״האח הגדול הוא היריב הטבעי; הצעיר חש כלפיו עוינות יסודית, עמוקה עד אין חקר, עוינות שבהמשך חייו הביטויים ׳איווּי מוות׳ ו׳כוונה רצחנית׳ עשויים להימצא מתאימים לה. לחסל את ז׳וזף, לרשת את מקומו, להיעשות ז׳וזף בעצמו — זה היה בלי ספק הרגש החזק ביותר של נפוליאון בהיותו ילד רך״.⁴
 
 footnotes:
-⁴ The Letters of Sigmund Freud 1873–1939
+⁴ The Letters of Sigmund Freud 1873–1939, London, Hogarth Press, 1970, p. 428.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 5; Sibling Rivalry 10
@@ -2867,10 +2870,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/10](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/10)
 
 
-בהרצאה על הנשיות אמר, ״הילד נוטר טינה ליריבו הפולש הבלתי־רצוי לא רק על ההנקה, אלא גם על כל יתר סממניה של הדאגה האימהית. הוא מרגיש מודח, מוזנח, מופלה; הוא רושף שנאת קנאות כלפי התינוק החדש, ומפתח תרעומת כלפי האם הבוגדנית... אנחנו ממעטים לעמוד כראוי על כוחם של דחפי קנאה אלה, על עקשנותם ועל גודל השפעתם על ההתפתחות בהמשך״.⁵ (1933), in *Complete Psychological Works*, vol. 22, p. 123.
+בהרצאה על הנשיות אמר, ״הילד נוטר טינה ליריבו הפולש הבלתי־רצוי לא רק על ההנקה, אלא גם על כל יתר סממניה של הדאגה האימהית. הוא מרגיש מודח, מוזנח, מופלה; הוא רושף שנאת קנאות כלפי התינוק החדש, ומפתח תרעומת כלפי האם הבוגדנית... אנחנו ממעטים לעמוד כראוי על כוחם של דחפי קנאה אלה, על עקשנותם ועל גודל השפעתם על ההתפתחות בהמשך״.⁵
 
 footnotes:
-⁵ Sigmund Freud, Femininity
+⁵ Sigmund Freud, Femininity (1933), in Complete Psychological Works, vol. 22, p. 123.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 5; Sibling Rivalry 11
@@ -2889,10 +2892,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/12](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/12)
 
 
-כך או כך, פרויד לא ידע את היקף התופעה שהביולוגים עתידים היו לתאר שנים לאחר מותו: שיריבות אחים רחוקה מלהיות תופעה אנושית בלבד. דאגלס מוק ליקט את הממצאים לגבי התופעה בקרב בעלי חיים בספרו **קרוב מִקָּרוב, ולא מקורב**.⁷, Cambridge MA, Belknap Press of Harvard University Press, 2004. באיי גלפגוס, דובֵּי ים צעירים נוהגים לתקוף את אחיהם הנולדים להם, ואם אימא דובת־ים אינה מספיקה להתערב, הם תופסים את הקטנטנים בגרונם, זורקים אותם לאוויר והורגים אותם.
+כך או כך, פרויד לא ידע את היקף התופעה שהביולוגים עתידים היו לתאר שנים לאחר מותו: שיריבות אחים רחוקה מלהיות תופעה אנושית בלבד. דאגלס מוק ליקט את הממצאים לגבי התופעה בקרב בעלי חיים בספרו **קרוב מִקָּרוב, ולא מקורב**.⁷ באיי גלפגוס, דובֵּי ים צעירים נוהגים לתקוף את אחיהם הנולדים להם, ואם אימא דובת־ים אינה מספיקה להתערב, הם תופסים את הקטנטנים בגרונם, זורקים אותם לאוויר והורגים אותם.
 
 footnotes:
-⁷ Douglas W. Mock, More than Kin and Less than Kind: The Evolution of Family Conflict
+⁷ Douglas W. Mock, More than Kin and Less than Kind: The Evolution of Family Conflict, Cambridge MA, Belknap Press of Harvard University Press, 2004.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 5; Sibling Rivalry 13
@@ -2916,10 +2919,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/15](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/15)
 
 
-השלב השני במסענו מביאנו אל השנים שלאחר השואה. ההיסטוריון היהודי־צרפתי ז׳יל איזאק, ששרד במלחמה אך איבד את אשתו ואת בתו באושוויץ, החל לאסוף ראיות מן ההיסטוריה הארוכה של האינדוקטרינציה הנוצרית האנטי־יהודית, שהוא כינה ״משנת הבוז״. עבודתו הגיעה לידיעת האפיפיור יוחנן העשרים ושלושה, ובשנת 1961 השניים נפגשו. מפגש זה היה כנראה אחד הגורמים שהובילו את האפיפיור ואת יורשו פאולוס השישי להתניע את התהליך שהגיע לשיאו בוועידת הוותיקן השנייה ב־1965 ובמסמך ״נוֹסְטְרָה אָאֵטָטֶה״ ששינה את היחסים בין הכנסייה הקתולית ובין דתות אחרות, ובפרט היהדות.⁸, Manchester, Manchester University Press, 1988.
+השלב השני במסענו מביאנו אל השנים שלאחר השואה. ההיסטוריון היהודי־צרפתי ז׳יל איזאק, ששרד במלחמה אך איבד את אשתו ואת בתו באושוויץ, החל לאסוף ראיות מן ההיסטוריה הארוכה של האינדוקטרינציה הנוצרית האנטי־יהודית, שהוא כינה ״משנת הבוז״. עבודתו הגיעה לידיעת האפיפיור יוחנן העשרים ושלושה, ובשנת 1961 השניים נפגשו. מפגש זה היה כנראה אחד הגורמים שהובילו את האפיפיור ואת יורשו פאולוס השישי להתניע את התהליך שהגיע לשיאו בוועידת הוותיקן השנייה ב־1965 ובמסמך ״נוֹסְטְרָה אָאֵטָטֶה״ ששינה את היחסים בין הכנסייה הקתולית ובין דתות אחרות, ובפרט היהדות.⁸
 
 footnotes:
-⁸ Geoffrey Wigoder, Jewish-Christian Relations since the Second World War
+⁸ Geoffrey Wigoder, Jewish-Christian Relations since the Second World War, Manchester, Manchester University Press, 1988.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 5; Sibling Rivalry 16
@@ -2927,10 +2930,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/16](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/16)
 
 
-באותה תקופה החלה קבוצה של תיאולוגים נוצרים אמיצים לחקור בעצמה את שורשי האנטי־יהודיות הנוצרית. בקבוצה היו אישים כגון רוזמרי רדפורד רויטר, גרגורי באום, אדוארד פלאנרי, פאול ון־בורן, קנדל סולן, מרי בויז והסופר ג׳יימס קרול.⁹, New York, Seabury Press, 1974 (להלן **אמונה ורצח אח**); Gregory Baum, *The Jews and the Gospel: A Re-Examination of the New Testament*, Westminster MD, Newman Press, 1961; Edward H. Flannery, *The Anguish of the Jews: Twenty-Three Centuries of Anti-Semitism*, New York, Macmillan, 1965; Paul M. van Buren, *A Theology of the Jewish-Christian Reality*, Lanham, University Press of America, 1995; R. Kendall Soulen, *The God of Israel and Christian Theology*, Minneapolis, Fortress Press, 1996; Mary C. Boys, *Has God Only One Blessing? Judaism as a Source of Christian Self-Understanding*, New York, Paulist Press, 2000; James Carroll, *Constantine’s Sword: The Church and the Jews: A History*, Boston, Houghton Mifflin, 2001. ברקע עבודתם ריחפה השאלה הגדולה — איך הייתה השואה אפשרית בלב אירופה הנוצרית?
+באותה תקופה החלה קבוצה של תיאולוגים נוצרים אמיצים לחקור בעצמה את שורשי האנטי־יהודיות הנוצרית. בקבוצה היו אישים כגון רוזמרי רדפורד רויטר, גרגורי באום, אדוארד פלאנרי, פאול ון־בורן, קנדל סולן, מרי בויז והסופר ג׳יימס קרול.⁹ ברקע עבודתם ריחפה השאלה הגדולה — איך הייתה השואה אפשרית בלב אירופה הנוצרית?
 
 footnotes:
-⁹ Rosemary Radford Ruether, Faith and Fratricide: The Theological Roots of Anti-Semitism
+⁹ Rosemary Radford Ruether, Faith and Fratricide: The Theological Roots of Anti-Semitism, New York, Seabury Press, 1974 (להלן אמונה ורצח אח); Gregory Baum, The Jews and the Gospel: A Re-Examination of the New Testament, Westminster MD, Newman Press, 1961; Edward H. Flannery, The Anguish of the Jews: Twenty-Three Centuries of Anti-Semitism, New York, Macmillan, 1965; Paul M. van Buren, A Theology of the Jewish-Christian Reality, Lanham, University Press of America, 1995; R. Kendall Soulen, The God of Israel and Christian Theology, Minneapolis, Fortress Press, 1996; Mary C. Boys, Has God Only One Blessing? Judaism as a Source of Christian Self-Understanding, New York, Paulist Press, 2000; James Carroll, Constantine’s Sword: The Church and the Jews: A History, Boston, Houghton Mifflin, 2001.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 5; Sibling Rivalry 17
@@ -2938,11 +2941,11 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/17](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/17)
 
 
-השואה **לא** הייתה תוצאת הנצרות; חשוב לקבוע זאת חד־משמעית כבר עתה. כפי שציין יוסף חיים ירושלמי, לנצרות היה עניין ב**שימור** היהודים, לא בהשמדתם.¹⁰, New York, KTAV Pub. Co., 1977, pp. 97–108. תולדות יחסי הנצרות והיהדות אינן רקמה אחידה של חושך.¹¹, Westport, Greenwood Press, 1982. היו בישופים שהגנו על יהודים בזמן רדיפות, ואפיפיורים שדחו מיתוסים אנטי־יהודיים כגון עלילת הדם. מעשי טבח המוני היו גם היו, אולם היו גם תקופות של פריחה יהודית בחסות שליטים נוצרים.
+השואה **לא** הייתה תוצאת הנצרות; חשוב לקבוע זאת חד־משמעית כבר עתה. כפי שציין יוסף חיים ירושלמי, לנצרות היה עניין ב**שימור** היהודים, לא בהשמדתם.¹⁰ תולדות יחסי הנצרות והיהדות אינן רקמה אחידה של חושך.¹¹ היו בישופים שהגנו על יהודים בזמן רדיפות, ואפיפיורים שדחו מיתוסים אנטי־יהודיים כגון עלילת הדם. מעשי טבח המוני היו גם היו, אולם היו גם תקופות של פריחה יהודית בחסות שליטים נוצרים.
 
 footnotes:
-¹⁰ Yosef Hayim Yerushalmi, “Response to Rosemary Ruether”, in Eva Fleischner (ed.), Auschwitz, Beginning of a New Era? Reflections on the Holocaust: Papers Given at the International Symposium on the Holocaust, Held at the Cathedral of Saint John the Divine, New York City, June 3 to 6, 1974
-¹¹ Alan Edelstein, An Unacknowledged Harmony: Philo-Semitism and the Survival of European Jewry
+¹⁰ Yosef Hayim Yerushalmi, “Response to Rosemary Ruether”, in Eva Fleischner (ed.), Auschwitz, Beginning of a New Era? Reflections on the Holocaust: Papers Given at the International Symposium on the Holocaust, Held at the Cathedral of Saint John the Divine, New York City, June 3 to 6, 1974, New York, KTAV Pub. Co., 1977, pp. 97–108.
+¹¹ Alan Edelstein, An Unacknowledged Harmony: Philo-Semitism and the Survival of European Jewry, Westport, Greenwood Press, 1982.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 5; Sibling Rivalry 18
@@ -2969,10 +2972,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/20](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/20)
 
 
-הנצרות — וזו מעלתה הגדולה — ריסנה במשהו את תאוות המלחמה של הגרמנים, אבל לא היה בכוחה להכרית אותה. אם קמע המגן הזה, הצלב, ינותץ, חמת הטירוף של הלוחמים הקדומים, אותו זעם בֶּרְסֶרְקי שיגעוני שהזמרים הנודדים הנורדים דיברו בו ושרו עליו כה רבות, יבער שוב בלהבה... ואז... תתחולל בגרמניה דרמה שלעומתה המהפכה הצרפתית תיראה כאידיליה קלילה.¹³, vol. 3, p. 505.
+הנצרות — וזו מעלתה הגדולה — ריסנה במשהו את תאוות המלחמה של הגרמנים, אבל לא היה בכוחה להכרית אותה. אם קמע המגן הזה, הצלב, ינותץ, חמת הטירוף של הלוחמים הקדומים, אותו זעם בֶּרְסֶרְקי שיגעוני שהזמרים הנודדים הנורדים דיברו בו ושרו עליו כה רבות, יבער שוב בלהבה... ואז... תתחולל בגרמניה דרמה שלעומתה המהפכה הצרפתית תיראה כאידיליה קלילה.¹³
 
 footnotes:
-¹³ Heinrich Heine, “Zur Geschichte von Religion und Philosphie im Deutschland”, Sämtliche Schriften
+¹³ Heinrich Heine, “Zur Geschichte von Religion und Philosphie im Deutschland”, Sämtliche Schriften, vol. 3, p. 505.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 5; Sibling Rivalry 21
@@ -3156,10 +3159,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/41](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/41)
 
 
-הטענה מתחזקת. עשו ויעקב היו בנים לאותו אב ואף לאותה אם. הם היו תאומים. ובכל זאת, יעקב ירש את הברית ועשו לא. אכן, על פי הבנתו של פאולוס את האמור בספר בראשית, בחירה אלוהית זו ביעקב, ״קריאתו של הקורא״, הוכרזה עוד לפני שהתאומים נולדו. מעשיהם של יעקב ושל עשו לא השפיעו על הבחירה. אלוהים הוליך את הנבחר אל הירושה וגרם לנישולו של זה שלא נבחר. משמע, אין די בכך שהוריך יהודים. הדבר אינו רלוונטי כלל. חסידיו של ישו הם יעקב. אלו שאינם הולכים אחר ישו הרי הם עשו, גם אם הם יהודים. יתרה מזאת, אומר פאולוס ומצטט את הנביא מלאכי (א׳, ג), אלוהים **שונא** את עשו; כלומר, לא רק שאלוהים דוחה מעליו את היהודים שנשארו נאמנים לאמונתם, הוא אפילו שונא אותם.²⁰, New York, Oxford University Press, 1983.
+הטענה מתחזקת. עשו ויעקב היו בנים לאותו אב ואף לאותה אם. הם היו תאומים. ובכל זאת, יעקב ירש את הברית ועשו לא. אכן, על פי הבנתו של פאולוס את האמור בספר בראשית, בחירה אלוהית זו ביעקב, ״קריאתו של הקורא״, הוכרזה עוד לפני שהתאומים נולדו. מעשיהם של יעקב ושל עשו לא השפיעו על הבחירה. אלוהים הוליך את הנבחר אל הירושה וגרם לנישולו של זה שלא נבחר. משמע, אין די בכך שהוריך יהודים. הדבר אינו רלוונטי כלל. חסידיו של ישו הם יעקב. אלו שאינם הולכים אחר ישו הרי הם עשו, גם אם הם יהודים. יתרה מזאת, אומר פאולוס ומצטט את הנביא מלאכי (א׳, ג), אלוהים **שונא** את עשו; כלומר, לא רק שאלוהים דוחה מעליו את היהודים שנשארו נאמנים לאמונתם, הוא אפילו שונא אותם.²⁰
 
 footnotes:
-²⁰ אמנם, ממקומות אחרים בכתבי פאולוס, ובייחוד באל הרומים ב, עולה תפיסה חיובית יותר של היהודים והיהדות. ראה John Gager, Origins of Anti-Semitism
+²⁰ אמנם, ממקומות אחרים בכתבי פאולוס, ובייחוד באל הרומים ב, עולה תפיסה חיובית יותר של היהודים והיהדות. ראה John Gager, Origins of Anti-Semitism, New York, Oxford University Press, 1983.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 5; Sibling Rivalry 42
@@ -3167,10 +3170,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/42](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/42)
 
 
-אבות הכנסייה הוסיפו ושכללו את הטיעון. במאה השלישית פיתח קיפריאנוס ניגוד חדש בין שתי נשות יעקב, לאה ורחל: ״גם יעקב קיבל שתי נשים: לאה הבכורה, חלושת העיניים, טיפוס של בית הכנסת; ורחל הצעירה והיפה, הטיפוס הכנסייתי...״.²¹, 20. מצוטט אצל רויטר, **אמונה ורצח אח**, עמ׳ 135.
+אבות הכנסייה הוסיפו ושכללו את הטיעון. במאה השלישית פיתח קיפריאנוס ניגוד חדש בין שתי נשות יעקב, לאה ורחל: ״גם יעקב קיבל שתי נשים: לאה הבכורה, חלושת העיניים, טיפוס של בית הכנסת; ורחל הצעירה והיפה, הטיפוס הכנסייתי...״.²¹
 
 footnotes:
-²¹ Cyprian, Three Books of Testimonies against the Jews
+²¹ Cyprian, Three Books of Testimonies against the Jews, 20. מצוטט אצל רויטר, אמונה ורצח אח, עמ׳ 135.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 5; Sibling Rivalry 43
@@ -3197,10 +3200,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/45](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/I%3B%20Bad%20Faith,_5%3B%20Sibling%20Rivalry/r/45)
 
 
-מקסימינוס, ּטרטוליאנוס, יוחנן כריסוסטומוס ואַפְרָהָט עשו את הצעד הסופי וההרסני: הם קבעו שהיהודים הם קין אשר רצח את אחיו ונידון לגלות מתמדת. בלשונו של הכותב בן המאה הרביעית פּרוּדֶנטיוס: ״ממקום למקום נודד היהודי חסר הבית בגלות שאין בה מנוח... גזע אציל זה... מפוזר ומשועבד... שבוי בידי הדת הצעירה״.²³, 541–550. עוד בנושא זה ראה אצל *Galit Hasan-Rokem and Alan Dundes (eds.), The Wandering Jew: Essays in the Interpretation of a Christian Legend, Bloomington, Indiana University Press, 1986*. אוגוסטינוס אימץ בחום את ההקבלה הזאת. בימי הביניים היא שימשה להצדקת גירושי היהודים מארצות מערב אירופה — אותה סדרת גירושים שהחלה באנגליה ב־1290 והגיעה לשיאה בספרד ב־1492.
+מקסימינוס, ּטרטוליאנוס, יוחנן כריסוסטומוס ואַפְרָהָט עשו את הצעד הסופי וההרסני: הם קבעו שהיהודים הם קין אשר רצח את אחיו ונידון לגלות מתמדת. בלשונו של הכותב בן המאה הרביעית פּרוּדֶנטיוס: ״ממקום למקום נודד היהודי חסר הבית בגלות שאין בה מנוח... גזע אציל זה... מפוזר ומשועבד... שבוי בידי הדת הצעירה״.²³ אוגוסטינוס אימץ בחום את ההקבלה הזאת. בימי הביניים היא שימשה להצדקת גירושי היהודים מארצות מערב אירופה — אותה סדרת גירושים שהחלה באנגליה ב־1290 והגיעה לשיאה בספרד ב־1492.
 
 footnotes:
-²³ רויטר, אמונה ורצח אח, עמ׳ 134; Prudentius, Apotheosis
+²³ רויטר, אמונה ורצח אח, עמ׳ 134; Prudentius, Apotheosis, 541–550. עוד בנושא זה ראה אצל Galit Hasan-Rokem and Alan Dundes (eds.), The Wandering Jew: Essays in the Interpretation of a Christian Legend, Bloomington, Indiana University Press, 1986.
 
 
 ###### Not in God's Name; Confronting Religious Violence, I; Bad Faith, 5; Sibling Rivalry 46
@@ -3667,14 +3670,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_6%3B%20The%20Half%20Brothers/r/35](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_6%3B%20The%20Half%20Brothers/r/35)
 
 
-ומה בדבר הנימה הרגשית בתמונות הגר וישמעאל בסיפור?⁵, Hoboken, KTAV, 1985, pp. 39, 52–53. 
-במחזהו **הסוחר מוונציה** הועיד שייקספיר לשיילוק — ובמשתמע, ליהודים בכלל — תפקיד של היפוך אירוני. כאן, בני יצחק ויעקב הם המנודים בעולם של ״הישמעאל״ (מערכה שנייה, תמונה חמישית, שורה 44, על פי תרגומו של דורי פרנס המופיע באתר ״שייקספיר ושות׳ ״). 
-בשירו ״הזרע נובט בחשאי״ הציג המשורר האנגלי בן המאה השבע־עשרה הנרי ווהן את ישמעאל כסמל לגויים, שלכאורה גורשו אך בסופו של דבר הם מקבליו של החסד האלוהי הגואל: ״אִם צַעַר הַצַּדִּיק שִׂמְחָה הוּא בַּשָּׁמַיִם / מַלֵּא אֶת בַּקְבּוּקוֹ! בִּנְךָ בּוֹכֶה!״. 
-הופעתו הידועה ביותר של ישמעאל בספרות היפה היא דמות המספר ברומן **מובי דיק** מאת הרמן מלוויל, עם שורת הפתיחה המפורסמת ״קִראו לי ישמעאל״. ג׳יימס ביירד, בספרו **ישמעאל: מחקר על המודוס הסימבולי בפרימיטיביזם** (*James Baird, Ishmael: A Study of the Symbolic Mode in Primitivism, Baltimore, Johns Hopkins University Press, 1956*), טוען כי ״ישמעאל הוא המשגיח בכל היצירות הספרותיות העיקריות של מלוויל״: טום ב**טאי־פי**, פול ב־*Omoo*, טאג׳י ב**מארדי**, הגיבורים המלחים הצעירים ב־*Redburn*וב־*White-Jacket*, הגיבור הטרגי של *Pierr*e בשלב המוקדם בחייו, המלך יפה התואר ב**בילי באד**, וכן הלאה: ״הוא ישמעאל, המנודה, הנידון לנדודים״ (עמ׳ 92–93). להפניות אלו ראה *Antony Westenbroek, “Ishmael”, in Genesis: The Book of Beginnings, Oxford, Lion Classic Bible Series, 1997, pp. 91–93*. 
-יוצרים אלו, כמוהם כחכמינו זכרונם לברכה, הבחינו בכבודם הסגולי של הגר ובנה. סיפור יצחק וישמעאל איננו טרגדיה, אבל גם אין הוא מעשייה מוסרנית פשוטה של שחור ולבן, טוב ורע, נבחר ודחוי. מאפיין אחד בולט במיוחד. בדרך כלל מקמץ המקרא במסירת רגשותיהן של הדמויות. איננו יודעים, למשל, מה הרגיש נוח כאשר התבשר שכל היצורים החיים עומדים להיספות במבול, או מה חש אברהם כשנצטווה לעזוב את ארצו ואת מולדתו ואת בית אביו. לעומת זאת, שתי הסצנות שהגר משתתפת בהן טעונות דרמה. הראשונה מציירת תמונה רוטטת של הגר ההולכת לבדה במדבר, נהדפת אל סף ייאוש, והמלאך מנחם אותה. והשנייה — אין דומה לה במקרא בעוצמתה הרגשית.
+ומה בדבר הנימה הרגשית בתמונות הגר וישמעאל בסיפור?⁵ מאפיין אחד בולט במיוחד. בדרך כלל מקמץ המקרא במסירת רגשותיהן של הדמויות. איננו יודעים, למשל, מה הרגיש נוח כאשר התבשר שכל היצורים החיים עומדים להיספות במבול, או מה חש אברהם כשנצטווה לעזוב את ארצו ואת מולדתו ואת בית אביו. לעומת זאת, שתי הסצנות שהגר משתתפת בהן טעונות דרמה. הראשונה מציירת תמונה רוטטת של הגר ההולכת לבדה במדבר, נהדפת אל סף ייאוש, והמלאך מנחם אותה. והשנייה — אין דומה לה במקרא בעוצמתה הרגשית.
 
 footnotes:
-⁵ ביצירה הספרותית העוסקת בשרה ובהגר, ביצחק ובישמעאל, אהדת המחבר נתונה בדרך כלל להגר ולישמעאל. וכך כותב היסטוריון הספרות סול ליפְּצין: ״כמעט כל המשוררים והסופרים המודרניים, כאיש אחד בלב אחד, אוהדים אותה [את הגר] ומוקיעים את אדונה ואת אדוניתה... בסיפור הגר, לבנו אינו עם אברהם אלא עם הנסיכה שהייתה לשפחה, הפילגש שאדונה ואדוניתה התעמרו בה ואז נטשוה. היא, ולא האב, נמצאת במרכז ענייננו...״ Sol Liptzin, Biblical Themes in World Literature
+⁵ ביצירה הספרותית העוסקת בשרה ובהגר, ביצחק ובישמעאל, אהדת המחבר נתונה בדרך כלל להגר ולישמעאל. וכך כותב היסטוריון הספרות סול ליפְּצין: ״כמעט כל המשוררים והסופרים המודרניים, כאיש אחד בלב אחד, אוהדים אותה [את הגר] ומוקיעים את אדונה ואת אדוניתה... בסיפור הגר, לבנו אינו עם אברהם אלא עם הנסיכה שהייתה לשפחה, הפילגש שאדונה ואדוניתה התעמרו בה ואז נטשוה. היא, ולא האב, נמצאת במרכז ענייננו...״ Sol Liptzin, Biblical Themes in World Literature, Hoboken, KTAV, 1985, pp. 39, 52–53. במחזהו הסוחר מוונציה הועיד שייקספיר לשיילוק — ובמשתמע, ליהודים בכלל — תפקיד של היפוך אירוני. כאן, בני יצחק ויעקב הם המנודים בעולם של ״הישמעאל״ (מערכה שנייה, תמונה חמישית, שורה 44, על פי תרגומו של דורי פרנס המופיע באתר ״שייקספיר ושות׳ ״). בשירו ״הזרע נובט בחשאי״ הציג המשורר האנגלי בן המאה השבע־עשרה הנרי ווהן את ישמעאל כסמל לגויים, שלכאורה גורשו אך בסופו של דבר הם מקבליו של החסד האלוהי הגואל: ״אִם צַעַר הַצַּדִּיק שִׂמְחָה הוּא בַּשָּׁמַיִם / מַלֵּא אֶת בַּקְבּוּקוֹ! בִּנְךָ בּוֹכֶה!״. הופעתו הידועה ביותר של ישמעאל בספרות היפה היא דמות המספר ברומן מובי דיק מאת הרמן מלוויל, עם שורת הפתיחה המפורסמת ״קִראו לי ישמעאל״. ג׳יימס ביירד, בספרו ישמעאל: מחקר על המודוס הסימבולי בפרימיטיביזם (James Baird, Ishmael: A Study of the Symbolic Mode in Primitivism, Baltimore, Johns Hopkins University Press, 1956), טוען כי ״ישמעאל הוא המשגיח בכל היצירות הספרותיות העיקריות של מלוויל״: טום בטאי־פי, פול ב־Omoo, טאג׳י במארדי, הגיבורים המלחים הצעירים ב־Redburnוב־White-Jacket, הגיבור הטרגי של Pierre בשלב המוקדם בחייו, המלך יפה התואר בבילי באד, וכן הלאה: ״הוא ישמעאל, המנודה, הנידון לנדודים״ (עמ׳ 92–93). להפניות אלו ראה Antony Westenbroek, “Ishmael”, in Genesis: The Book of Beginnings, Oxford, Lion Classic Bible Series, 1997, pp. 91–93. יוצרים אלו, כמוהם כחכמינו זכרונם לברכה, הבחינו בכבודם הסגולי של הגר ובנה. סיפור יצחק וישמעאל איננו טרגדיה, אבל גם אין הוא מעשייה מוסרנית פשוטה של שחור ולבן, טוב ורע, נבחר ודחוי.
 
 
 ###### Not in God's Name; Confronting Religious Violence, II; Siblings, 6; The Half Brothers 36
@@ -3757,10 +3756,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_6%3B%20The%20Half%20Brothers/r/45](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_6%3B%20The%20Half%20Brothers/r/45)
 
 
-שרה, כמוה כגיבורות מקראיות נוספות — רבקה, רחל, חנה ועוד — אינה יכולה ללדת באורח טבעי. היא עקרה, ועתה היא גם בת תשעים, לאחר גיל הבלות: ״חָדַל לִהְיוֹת לְשָׂרָה אֹרַח כַּנָּשִׁים״ (בראשית י״ח, יא). מקומו של אדם בעולם נגזר בסיפור הזה לא על פי אביו, כמקובל בעולם העתיק, אלא על פי אמו: ישמעאל הוא בנו של אברהם אך איננו בנה של שרה. נקודה זו, המטרימה את ההלכה הקובעת שהזהות היהודית נקבעת על פי האם, היא נקודה מכרעת. ויסודי מכול: ליצחק אין שום תכונה של גיבור מיתי. שלא כישמעאל, הוא **איננו** חזק, גופני, איש שדה ויער. אותו ניגוד יעלה לימים גם בין עשו ליעקב. לאורך כל הסיפור יצחק נשאר בצֵל; אדם סביל, שיותר משהוא עושה — הדברים נעשים בו. אם במיתוס מעשֵׂי הגבורה של אדם הם ההוכחה לתכונות אופיו, הנה יצחק הוא לא־גיבור, הוא דמות של ציות שקט, גילומה של השורה שכתב המשורר ג׳ון מילטון ״גַּם הָעוֹמְדִים וּמְחַכִּים עוֹשִׂים״.⁷.
+שרה, כמוה כגיבורות מקראיות נוספות — רבקה, רחל, חנה ועוד — אינה יכולה ללדת באורח טבעי. היא עקרה, ועתה היא גם בת תשעים, לאחר גיל הבלות: ״חָדַל לִהְיוֹת לְשָׂרָה אֹרַח כַּנָּשִׁים״ (בראשית י״ח, יא). מקומו של אדם בעולם נגזר בסיפור הזה לא על פי אביו, כמקובל בעולם העתיק, אלא על פי אמו: ישמעאל הוא בנו של אברהם אך איננו בנה של שרה. נקודה זו, המטרימה את ההלכה הקובעת שהזהות היהודית נקבעת על פי האם, היא נקודה מכרעת. ויסודי מכול: ליצחק אין שום תכונה של גיבור מיתי. שלא כישמעאל, הוא **איננו** חזק, גופני, איש שדה ויער. אותו ניגוד יעלה לימים גם בין עשו ליעקב. לאורך כל הסיפור יצחק נשאר בצֵל; אדם סביל, שיותר משהוא עושה — הדברים נעשים בו. אם במיתוס מעשֵׂי הגבורה של אדם הם ההוכחה לתכונות אופיו, הנה יצחק הוא לא־גיבור, הוא דמות של ציות שקט, גילומה של השורה שכתב המשורר ג׳ון מילטון ״גַּם הָעוֹמְדִים וּמְחַכִּים עוֹשִׂים״.⁷
 
 footnotes:
-⁷ John Milton, “Sonnet: On His Blindness” (1650s)
+⁷ John Milton, “Sonnet: On His Blindness” (1650s).
 
 
 ###### Not in God's Name; Confronting Religious Violence, II; Siblings, 6; The Half Brothers 46
@@ -3792,10 +3791,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_6%3B%20The%20Half%20Brothers/r/49](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_6%3B%20The%20Half%20Brothers/r/49)
 
 
-אבל אין זה סוף הסיפור. אחרי חתימת המקרא, עולם ההגות והמחשבה על ייעודו של עם ישראל עבר מידי הנביאים לידי החכמים, מההתגלות אל הפרשנות, מהסיפור המקראי אל השלמתו והעשרתו באגדה המדרשית.⁸; *The Exegetical Imagination: On Jewish Thought and Theology*, *Cambridge MA, Harvard University Press, 1998; Moshe Halbertal, People of the Book: Canon, Meaning, and Authority, Cambridge MA, Harvard University Press, 1997; Geoffrey H. Hartman and Sanford Budick (eds.), Midrash and Literature, New Haven, CT, Yale University Press, 1986; Jacob Neusner, Judaism and the Interpretation of Scripture: Introduction to the Rabbinic Midrash, New York, Hendrickson Publishers, 2004; Midrash in Context: Exegesis in Formative Judaism, Philadelphia, Fortress Press, 1983*. על המדרש כהמשך לתנ״ך ראה ספרו פורץ הדרך של מייקל פישביין *Michael Fishbane, Biblical Interpretation in Ancient Israel, Oxford, Clarendon Press, 1985*. בסיפור אברהם מצאו חז״ל כמה רמזים מטלטלים שהובילו אותם בסופו של דבר לגיבוש המשך יוצא דופן לסיפור. הרמז הראשון מופיע בדיווח על מות אברהם:
+אבל אין זה סוף הסיפור. אחרי חתימת המקרא, עולם ההגות והמחשבה על ייעודו של עם ישראל עבר מידי הנביאים לידי החכמים, מההתגלות אל הפרשנות, מהסיפור המקראי אל השלמתו והעשרתו באגדה המדרשית.⁸ בסיפור אברהם מצאו חז״ל כמה רמזים מטלטלים שהובילו אותם בסופו של דבר לגיבוש המשך יוצא דופן לסיפור. הרמז הראשון מופיע בדיווח על מות אברהם:
 
 footnotes:
-⁸ המבוא הקלאסי לספרות האגדה הוא ספרו של יצחק היינמן דרכי האגדה, ירושלים: מאגנס, 1970. וראה עוד ספרי מבוא בעברית: יונה פרנקל, דרכי האגדה והמדרש, תל אביב: מסדה (יד לתלמוד), תשנ״א; אביגדור שנאן, עולמה של ספרות האגדה, תל אביב: משרד הביטחון, האוניברסיטה המשודרת, תשמ״ז. למבואות באנגלית ראה Michael Fishbane (ed.), The Midrashic Imagination: Jewish Exegesis, Thought, and History, Albany, State University of New York Press, 1993
+⁸ המבוא הקלאסי לספרות האגדה הוא ספרו של יצחק היינמן דרכי האגדה, ירושלים: מאגנס, 1970. וראה עוד ספרי מבוא בעברית: יונה פרנקל, דרכי האגדה והמדרש, תל אביב: מסדה (יד לתלמוד), תשנ״א; אביגדור שנאן, עולמה של ספרות האגדה, תל אביב: משרד הביטחון, האוניברסיטה המשודרת, תשמ״ז. למבואות באנגלית ראה Michael Fishbane (ed.), The Midrashic Imagination: Jewish Exegesis, Thought, and History, Albany, State University of New York Press, 1993; The Exegetical Imagination: On Jewish Thought and Theology, Cambridge MA, Harvard University Press, 1998; Moshe Halbertal, People of the Book: Canon, Meaning, and Authority, Cambridge MA, Harvard University Press, 1997; Geoffrey H. Hartman and Sanford Budick (eds.), Midrash and Literature, New Haven, CT, Yale University Press, 1986; Jacob Neusner, Judaism and the Interpretation of Scripture: Introduction to the Rabbinic Midrash, New York, Hendrickson Publishers, 2004; Midrash in Context: Exegesis in Formative Judaism, Philadelphia, Fortress Press, 1983. על המדרש כהמשך לתנ״ך ראה ספרו פורץ הדרך של מייקל פישביין Michael Fishbane, Biblical Interpretation in Ancient Israel, Oxford, Clarendon Press, 1985.
 
 
 ###### Not in God's Name; Confronting Religious Violence, II; Siblings, 6; The Half Brothers 50
@@ -4208,11 +4207,11 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_7%3B%20Wrestling%20with%20the%20Angel/r/20](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_7%3B%20Wrestling%20with%20the%20Angel/r/20)
 
 
-תמונת יעקב הנאבק עד עלות השחר עם אדם שאין לו שם היא התעלומה המסתורית ביותר בתנ״ך.². בארת מראה בפרוטרוט כיצד הסיפור חותר תחת המוסכמות של סיפור העם — כפי שלטענתי קורה בכל סיפורי־הנגד בספר בראשית. כזכור, יעקב ברח לחרן, לבית דודו לבן, לאחר שרבקה הזהירה אותו שעשו זומם להרגו, ונשאר שם עשרים שנה. בדרכו הביתה שמע שעשו מתכונן להיפגש עמו בראש כוח בן ארבע מאות איש. הוא מבוהל: ״וַיִּירָא יַעֲקֹב מְאֹד וַיֵּצֶר לוֹ״ (בראשית ל״ב, ח).³. הוא מתכונן בכל דרך אפשרית. הוא שולח לעשו שליחים עם עדרי בקר וצאן כמתנה. הוא מתפלל. הוא מחלק את מחנהו לשניים, כדי שאם האחד ייספה יישאר השני. ואז מתחוללת הסצנה המכוננת של ספר בראשית, התקרית שבה עם ישראל, עם הברית, מקבל את שמו.
+תמונת יעקב הנאבק עד עלות השחר עם אדם שאין לו שם היא התעלומה המסתורית ביותר בתנ״ך.² כזכור, יעקב ברח לחרן, לבית דודו לבן, לאחר שרבקה הזהירה אותו שעשו זומם להרגו, ונשאר שם עשרים שנה. בדרכו הביתה שמע שעשו מתכונן להיפגש עמו בראש כוח בן ארבע מאות איש. הוא מבוהל: ״וַיִּירָא יַעֲקֹב מְאֹד וַיֵּצֶר לוֹ״ (בראשית ל״ב, ח).³ הוא מתכונן בכל דרך אפשרית. הוא שולח לעשו שליחים עם עדרי בקר וצאן כמתנה. הוא מתפלל. הוא מחלק את מחנהו לשניים, כדי שאם האחד ייספה יישאר השני. ואז מתחוללת הסצנה המכוננת של ספר בראשית, התקרית שבה עם ישראל, עם הברית, מקבל את שמו.
 
 footnotes:
-² ראה בעניין זה מסתו הנאה של רולן בארת ״המאבק עם המלאך״ (לנוסח אנגלי: Roland Barthes, “The Struggle with the Angel”, in Barthes, Image, Music, Text, London, Fontana, 1977, pp. 125–410
-³ פירוש נאה מציע כאן רש״י, המסתמך על המדרש: ״וַיִּירָא — שמא ייהרג; וַיֵּצֶר לוֹ — אם יהרוג הוא את אחרים״. אפילו הֶרג לשם הגנה עצמית, המותר מבחינה מוסרית, צריך לגרום נקיפות מצפון. ראה ניתוח נאה אצל Everett Gendler, “War in the Jewish Tradition”, in Menachem Kellner (ed.), Contemporary Jewish Ethics, New York, Sanhedrin Press, 1978, pp. 189–210
+² ראה בעניין זה מסתו הנאה של רולן בארת ״המאבק עם המלאך״ (לנוסח אנגלי: Roland Barthes, “The Struggle with the Angel”, in Barthes, Image, Music, Text, London, Fontana, 1977, pp. 125–410. בארת מראה בפרוטרוט כיצד הסיפור חותר תחת המוסכמות של סיפור העם — כפי שלטענתי קורה בכל סיפורי־הנגד בספר בראשית.
+³ פירוש נאה מציע כאן רש״י, המסתמך על המדרש: ״וַיִּירָא — שמא ייהרג; וַיֵּצֶר לוֹ — אם יהרוג הוא את אחרים״. אפילו הֶרג לשם הגנה עצמית, המותר מבחינה מוסרית, צריך לגרום נקיפות מצפון. ראה ניתוח נאה אצל Everett Gendler, “War in the Jewish Tradition”, in Menachem Kellner (ed.), Contemporary Jewish Ethics, New York, Sanhedrin Press, 1978, pp. 189–210.
 
 
 ###### Not in God's Name; Confronting Religious Violence, II; Siblings, 7; Wrestling with the Angel 21
@@ -4314,10 +4313,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_7%3B%20Wrestling%20with%20the%20Angel/r/32](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_7%3B%20Wrestling%20with%20the%20Angel/r/32)
 
 
-יש כאן דרמה, והיא קשורה לפנים.⁶, trans. Michael B. Smith, Stanford, Stanford University Press, 1996. ראה גם בספרי מבוא למשנתו: דניאל אפשטיין, ‏**קרוב ורחוק: על משנתו של עמנואל לוינס**, תל אביב: משרד הביטחון, אוניברסיטה משודרת, 2006; *Seán Hand (ed.), The Levinas Reader, Oxford, Blackwell, 1989*. ספר נגיש המתבסס על פילוסופיית הפנים של לוינס הוא ספרו של אלן פינקלקראוט **חכמת האהבה**, שהופיע בצרפתית ובתרגום לאנגלית: *Alain Finkielkraut, The Wisdom of Love*, trans. Kevin O׳Neill and David Suchoff, Lincoln, NE, University of Nebraska Press, 1997. לדיון בהשקפותיו של לוינס על האחרוּת ראה זאב לוי,**האחר והאחריות: עיונים בפילוסופיה של עמנואל לוינס,** ירושלים: מאגנס, 1997; *Jeffrey Bloechl (ed.), The Face of the Other and the Trace of God: Essays on the Philosophy of Emmanuel Levinas, New York,Fordham University Press, 2000*; וגם *Simon Critchley and Robert Bernasconi (eds.), The Cambridge Companion to Levinas, Cambridge, Cambridge University Press, 2002*. פניו של עשו, פניו של יעקב, פניו של אלוהים בכבודו ובעצמו. מה קורה כאן?
+יש כאן דרמה, והיא קשורה לפנים.⁶ פניו של עשו, פניו של יעקב, פניו של אלוהים בכבודו ובעצמו. מה קורה כאן?
 
 footnotes:
-⁶ ה״פנים״ הם, כידוע, אבן יסוד בפילוסופיית ״האחר״ של עמנואל לוינס. ראה, בין יתר כתביו הרבים, הומניזם של האדם האחר, מצרפתית: סמדר בוסתן, ירושלים: מוסד ביאליק, 2004; הזמן והאחר, מצרפתית: אלעד לפידות, תל אביב: הקיבוץ המאוחד, 2014; כוליות ואינסוף, מצרפתית: רמה איילון, ירושלים: מאגנס, 2010; מעבר לפסוק, מצרפתית: אליזבט גולדווין, תל אביב: שוקן, 2007; על אלוהים העולה על הדעת, מצרפתית: רמה איילון, ירושלים: מאגנס, 2013; Proper Names
+⁶ ה״פנים״ הם, כידוע, אבן יסוד בפילוסופיית ״האחר״ של עמנואל לוינס. ראה, בין יתר כתביו הרבים, הומניזם של האדם האחר, מצרפתית: סמדר בוסתן, ירושלים: מוסד ביאליק, 2004; הזמן והאחר, מצרפתית: אלעד לפידות, תל אביב: הקיבוץ המאוחד, 2014; כוליות ואינסוף, מצרפתית: רמה איילון, ירושלים: מאגנס, 2010; מעבר לפסוק, מצרפתית: אליזבט גולדווין, תל אביב: שוקן, 2007; על אלוהים העולה על הדעת, מצרפתית: רמה איילון, ירושלים: מאגנס, 2013; Proper Names, trans. Michael B. Smith, Stanford, Stanford University Press, 1996. ראה גם בספרי מבוא למשנתו: דניאל אפשטיין, ‏קרוב ורחוק: על משנתו של עמנואל לוינס, תל אביב: משרד הביטחון, אוניברסיטה משודרת, 2006; Seán Hand (ed.), The Levinas Reader, Oxford, Blackwell, 1989. ספר נגיש המתבסס על פילוסופיית הפנים של לוינס הוא ספרו של אלן פינקלקראוט חכמת האהבה, שהופיע בצרפתית ובתרגום לאנגלית: Alain Finkielkraut, The Wisdom of Love, trans. Kevin O׳Neill and David Suchoff, Lincoln, NE, University of Nebraska Press, 1997. לדיון בהשקפותיו של לוינס על האחרוּת ראה זאב לוי, האחר והאחריות: עיונים בפילוסופיה של עמנואל לוינס, ירושלים: מאגנס, 1997; Jeffrey Bloechl (ed.), The Face of the Other and the Trace of God: Essays on the Philosophy of Emmanuel Levinas, New York,Fordham University Press, 2000; וגם Simon Critchley and Robert Bernasconi (eds.), The Cambridge Companion to Levinas, Cambridge, Cambridge University Press, 2002.
 
 
 ###### Not in God's Name; Confronting Religious Violence, II; Siblings, 7; Wrestling with the Angel 33
@@ -4365,10 +4364,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_7%3B%20Wrestling%20with%20the%20Angel/r/38](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_7%3B%20Wrestling%20with%20the%20Angel/r/38)
 
 
-זרע וארץ הן ברכות הברית. אלה הם הדברים שאלוהים הבטיח לאברהם. הם חולשים על ספר בראשית כולו.⁷. שוב ושוב מברך אלוהים את האבות — אבל תמיד הוא מברכם רק בילדים ובארץ. לעולם אין הוא מבטיח להם שיקבלו את משמני הארץ או שאחיהם ישתחוו להם. ההון והשלטון אינם נוגעים לברית. הם אינם חלק מייעודו של עם ישראל. כאשר יצחק מברך את יעקב בפעם השנייה, הוא מוסר לו את מורשת אברהם. למעשה, הוא אומר לו: אתה הוא שתמשיך את הברית ותעביר אותה אל העתיד.
+זרע וארץ הן ברכות הברית. אלה הם הדברים שאלוהים הבטיח לאברהם. הם חולשים על ספר בראשית כולו.⁷ שוב ושוב מברך אלוהים את האבות — אבל תמיד הוא מברכם רק בילדים ובארץ. לעולם אין הוא מבטיח להם שיקבלו את משמני הארץ או שאחיהם ישתחוו להם. ההון והשלטון אינם נוגעים לברית. הם אינם חלק מייעודו של עם ישראל. כאשר יצחק מברך את יעקב בפעם השנייה, הוא מוסר לו את מורשת אברהם. למעשה, הוא אומר לו: אתה הוא שתמשיך את הברית ותעביר אותה אל העתיד.
 
 footnotes:
-⁷ לאברהם, למשל, מובטחת הארץ חמש פעמים — בראשית י״ב, ז; י״ג, יד–יח; ט״ו, ז; ט״ו, יח–כא; י״ז, א–ח — וצאצאים מובטחים לו חמש פעמים: י״ב, ב; י״ג, טז; ט״ו, ה; י״ז, ב; י״ז, ה–ו. ראה גם David J.A. Clines, The Theme of the Pentateuch, Sheffield, Dept. of Biblical Studies, University of Sheffield, 1978
+⁷ לאברהם, למשל, מובטחת הארץ חמש פעמים — בראשית י״ב, ז; י״ג, יד–יח; ט״ו, ז; ט״ו, יח–כא; י״ז, א–ח — וצאצאים מובטחים לו חמש פעמים: י״ב, ב; י״ג, טז; ט״ו, ה; י״ז, ב; י״ז, ה–ו. ראה גם David J.A. Clines, The Theme of the Pentateuch, Sheffield, Dept. of Biblical Studies, University of Sheffield, 1978.
 
 
 ###### Not in God's Name; Confronting Religious Violence, II; Siblings, 7; Wrestling with the Angel 39
@@ -4414,10 +4413,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_7%3B%20Wrestling%20with%20the%20Angel/r/43](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_7%3B%20Wrestling%20with%20the%20Angel/r/43)
 
 
-עשו הוא מסוג הגיבור הארכיטיפי של מאות מיתוסים ואגדות. הוא איננו נטול כבוד סגולי או רגשות אנושיים. אהבתו לאביו אמיתית, כמוה כאהבת אביו כלפיו. המדרש, מטעמים חינוכיים, הפך את עשו לאדם רע.¹⁰. אך לא זה הדיוקן שמצייר לו המקרא. הוא אדם **טבעי**, המממש בכל און את המידות־הטובות נוסח הומרוס ואת הרצון־לעוצמה נוסח ניטשה.
+עשו הוא מסוג הגיבור הארכיטיפי של מאות מיתוסים ואגדות. הוא איננו נטול כבוד סגולי או רגשות אנושיים. אהבתו לאביו אמיתית, כמוה כאהבת אביו כלפיו. המדרש, מטעמים חינוכיים, הפך את עשו לאדם רע.¹⁰ אך לא זה הדיוקן שמצייר לו המקרא. הוא אדם **טבעי**, המממש בכל און את המידות־הטובות נוסח הומרוס ואת הרצון־לעוצמה נוסח ניטשה.
 
 footnotes:
-¹⁰ רבי צבי הירש חיות מסביר שהמדרש, הרואה במקרא ספר ללימוד מוסר, מוכרח לאפיין את גיבוריו בבירור כגיבורים או נבלים. הסיפור המקראי מלא בדקויות. אין בו נבלים בלי איזו מידה טובה, ואין בו גיבורים בלי חסרונות. אך מורכבות זו מקשה את השימוש בסיפורים ללימוד מוסר השכל. ראה מהר״ץ חיות, מבוא האגדות, מודפס בתחילת המהדורות הרגילות של עין יעקב. הבעיה שהרב חיות מזכיר מוצגת בהרחבה אצל John Barton, Ethics and the Old Testament, Harrisburg, PA., Trinity Press International, 1998
+¹⁰ רבי צבי הירש חיות מסביר שהמדרש, הרואה במקרא ספר ללימוד מוסר, מוכרח לאפיין את גיבוריו בבירור כגיבורים או נבלים. הסיפור המקראי מלא בדקויות. אין בו נבלים בלי איזו מידה טובה, ואין בו גיבורים בלי חסרונות. אך מורכבות זו מקשה את השימוש בסיפורים ללימוד מוסר השכל. ראה מהר״ץ חיות, מבוא האגדות, מודפס בתחילת המהדורות הרגילות של עין יעקב. הבעיה שהרב חיות מזכיר מוצגת בהרחבה אצל John Barton, Ethics and the Old Testament, Harrisburg, PA., Trinity Press International, 1998.
 
 
 ###### Not in God's Name; Confronting Religious Violence, II; Siblings, 7; Wrestling with the Angel 44
@@ -4621,10 +4620,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_8%3B%20Role%20Reversal/r/2](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_8%3B%20Role%20Reversal/r/2)
 
 
-בסיפור יוסף ואחיו, יריבות האחים נפרסת כבמחזה. אין בתורה עוד סיפור ארוך כל כך — הוא תופס שליש מחומש בראשית — ועם זאת מהודק כל כך. כמו פרק אחרון בסימפוניה גדולה, הוא ממקד את כל המתחים מן הפרקים הקודמים ונאבק בהם עד שהם מגיעים לכלל יישוב.¹.
+בסיפור יוסף ואחיו, יריבות האחים נפרסת כבמחזה. אין בתורה עוד סיפור ארוך כל כך — הוא תופס שליש מחומש בראשית — ועם זאת מהודק כל כך. כמו פרק אחרון בסימפוניה גדולה, הוא ממקד את כל המתחים מן הפרקים הקודמים ונאבק בהם עד שהם מגיעים לכלל יישוב.¹
 
 footnotes:
-¹ לניתוח ספרותי של סיפור יוסף ראה אוריאל סימון, ״יוסף ואחיו: סיפור של השתנות״, באתר האינטרנט ״דעת״ ובתוך ספרו בקש שלום ורדפהו: שאלות השעה באור המקרא, המקרא באור שאלות השעה, תל אביב: משכל, 2002; Eric I. Lowenthal, The Joseph Narrative in Genesis, New York, KTAV, 1973; James L. Kugel, In Potiphar’s House: The Interpretive Life of Biblical Texts, Cambridge MA, Harvard University Press, 1994
+¹ לניתוח ספרותי של סיפור יוסף ראה אוריאל סימון, ״יוסף ואחיו: סיפור של השתנות״, באתר האינטרנט ״דעת״ ובתוך ספרו בקש שלום ורדפהו: שאלות השעה באור המקרא, המקרא באור שאלות השעה, תל אביב: משכל, 2002; Eric I. Lowenthal, The Joseph Narrative in Genesis, New York, KTAV, 1973; James L. Kugel, In Potiphar’s House: The Interpretive Life of Biblical Texts, Cambridge MA, Harvard University Press, 1994.
 
 
 ###### Not in God's Name; Confronting Religious Violence, II; Siblings, 8; Role Reversal 3
@@ -4724,10 +4723,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_8%3B%20Role%20Reversal/r/13](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_8%3B%20Role%20Reversal/r/13)
 
 
-אם אנו מפקפקים בכפל המשמעות של הפסוק הזה, בא פסוק כ הקרוב אליו מאוד ומסיר את הספק. האחים אומרים ״וְעַתָּה לְכוּ וְנַהַרְגֵהוּ וְנַשְׁלִכֵהוּ בְּאַחַד הַבֹּרוֹת וְאָמַרְנוּ חַיָּה רָעָה אֲכָלָתְהוּ, **וְנִרְאֶה מַה יִּהְיוּ חֲלֹמֹתָיו**״ (ל״ז, כ). האירוניה כאן מפורשת. משמעות אחת למילים הללו בעיני האחים, ומשמעות הפוכה לגמרי בעינינו הקוראים.⁸. כשאנו מגיעים לסוף הסיפור וחוזרים לתחילתו לקרוא אותו שוב, אנו מבינים שאותה פעולה עצמה שנועדה לסכל את התגשמות החלומות, באמצעות הרג החולם, היא שהתניעה רצף אירועים שעתיד היה לגרום להתגשמות זו. הנה לנו רֵעַ עברי לסיפור אדיפוס. לאיוס, אביו של אדיפוס, שמע מהאורקל בדלפי שהוא עתיד להירצח בידי בנו. כדי להפר את עצת הגורל הוא נוטש את בנו התינוק וממסמר אותו אל סלע כדי שימות. אלא שהדבר מחולל רצף מאורעות המוביל להתגשמות דבר האורקל. האירוניה זהה בשני המקרים. ההבדל הוא שהסיפור היווני טרגי, והסיפור המקראי לא.
+אם אנו מפקפקים בכפל המשמעות של הפסוק הזה, בא פסוק כ הקרוב אליו מאוד ומסיר את הספק. האחים אומרים ״וְעַתָּה לְכוּ וְנַהַרְגֵהוּ וְנַשְׁלִכֵהוּ בְּאַחַד הַבֹּרוֹת וְאָמַרְנוּ חַיָּה רָעָה אֲכָלָתְהוּ, **וְנִרְאֶה מַה יִּהְיוּ חֲלֹמֹתָיו**״ (ל״ז, כ). האירוניה כאן מפורשת. משמעות אחת למילים הללו בעיני האחים, ומשמעות הפוכה לגמרי בעינינו הקוראים.⁸ כשאנו מגיעים לסוף הסיפור וחוזרים לתחילתו לקרוא אותו שוב, אנו מבינים שאותה פעולה עצמה שנועדה לסכל את התגשמות החלומות, באמצעות הרג החולם, היא שהתניעה רצף אירועים שעתיד היה לגרום להתגשמות זו. הנה לנו רֵעַ עברי לסיפור אדיפוס. לאיוס, אביו של אדיפוס, שמע מהאורקל בדלפי שהוא עתיד להירצח בידי בנו. כדי להפר את עצת הגורל הוא נוטש את בנו התינוק וממסמר אותו אל סלע כדי שימות. אלא שהדבר מחולל רצף מאורעות המוביל להתגשמות דבר האורקל. האירוניה זהה בשני המקרים. ההבדל הוא שהסיפור היווני טרגי, והסיפור המקראי לא.
 
 footnotes:
-⁸ ראה רש״י על אתר, המייחס את הדברים ל״רוח הקודש״. הפרשנים הקלאסיים לא הכירו את המושג אירוניה. על השימוש באירוניה במקרא ראה Edwin M. Good, Irony in the Old Testament, Philadelphia, Westminster Press, 1965
+⁸ ראה רש״י על אתר, המייחס את הדברים ל״רוח הקודש״. הפרשנים הקלאסיים לא הכירו את המושג אירוניה. על השימוש באירוניה במקרא ראה Edwin M. Good, Irony in the Old Testament, Philadelphia, Westminster Press, 1965.
 
 
 ###### Not in God's Name; Confronting Religious Violence, II; Siblings, 8; Role Reversal 14
@@ -4879,10 +4878,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_8%3B%20Role%20Reversal/r/31](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_8%3B%20Role%20Reversal/r/31)
 
 
-המַענה של פאולוס היה ליצור, בעצם, יהדות בלי מצוות: דת לנשמה ולא לגוף, דת של אמונה ולא של מעשים. לחז״ל היה מענה אחר. נכון, אנחנו חוטאים. לכל אחד מאתנו יש יצר הרע.¹¹. אבל כבר אמר אלוהים לקין, ״לַפֶּתַח חַטָּאת רֹבֵץ וְאֵלֶיךָ תְּשׁוּקָתוֹ וְאַתָּה תִּמְשָׁל בּוֹ״ (בראשית ד׳, ז). אלוהים אינו תובע מאתנו שלמות. ספר בראשית כולו מתנקז אל הרעיון שאלוהים מנמיך את רף הדרישות אל הגובה האפשרי, ואינו מעמיד לכולנו קוד היאה לקדושים בלבד. כשאנחנו חוטאים, כל שעלינו לעשות הוא להכיר בחטאנו, לבטא חרטה, ולקבל על עצמנו להתנהג טוב יותר בעתיד — בקיצור, לחזור בתשובה. כך מגדיר זאת הרמב״ם:
+המַענה של פאולוס היה ליצור, בעצם, יהדות בלי מצוות: דת לנשמה ולא לגוף, דת של אמונה ולא של מעשים. לחז״ל היה מענה אחר. נכון, אנחנו חוטאים. לכל אחד מאתנו יש יצר הרע.¹¹ אבל כבר אמר אלוהים לקין, ״לַפֶּתַח חַטָּאת רֹבֵץ וְאֵלֶיךָ תְּשׁוּקָתוֹ וְאַתָּה תִּמְשָׁל בּוֹ״ (בראשית ד׳, ז). אלוהים אינו תובע מאתנו שלמות. ספר בראשית כולו מתנקז אל הרעיון שאלוהים מנמיך את רף הדרישות אל הגובה האפשרי, ואינו מעמיד לכולנו קוד היאה לקדושים בלבד. כשאנחנו חוטאים, כל שעלינו לעשות הוא להכיר בחטאנו, לבטא חרטה, ולקבל על עצמנו להתנהג טוב יותר בעתיד — בקיצור, לחזור בתשובה. כך מגדיר זאת הרמב״ם:
 
 footnotes:
-¹¹ ראה אורבך, חז״ל, עמ׳ 415–427; Solomon Schechter, Aspects of Rabbinic Theology: Major Concepts of the Talmud, New York, Schocken, 1961, pp. 219–343
+¹¹ ראה אורבך, חז״ל, עמ׳ 415–427; Solomon Schechter, Aspects of Rabbinic Theology: Major Concepts of the Talmud, New York, Schocken, 1961, pp. 219–343.
 
 
 ###### Not in God's Name; Confronting Religious Violence, II; Siblings, 8; Role Reversal 32
@@ -5105,10 +5104,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_9%3B%20The%20Rejection%20of%20Rejection/r/2](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/II%3B%20Siblings,_9%3B%20The%20Rejection%20of%20Rejection/r/2)
 
 
-המקרא נועד ביסודו **להישמע** יותר משנועד להיקרא. הוא נוצר בצומת ההיסטורי שבין האוראליות לאוריינות. כשהוא החל להיכתב, האלפבית עוד היה המצאה חדשה. האלפבית הראשון בעולם היה שמי, כפי שמרמז עצם המונח אלף־בית.¹. על מערכות כתב שמיות קדומות ראה יוסף נוה, **ראשית תולדותיו של האלפבית: מבוא לאפיגרפיה ולפליאוגרפיה שמית-מערבית**, ירושלים: מאגנס, תשמ״ט. על האותיות העבריות ראה ספרו המענג של מארק־אלן אוקנין *Marc-Alain Ouaknin, Delightful Mysteries of the Alphabet: The Origins of Writing*, trans. Josephine Bacon, New York, Abbeville Press, 1999. על השפעת האוריינות על המודעות ראה ספריו המעולים והמועילים של ולטר ג׳ אונג *Walter J. Ong, The Presence of the Word: Some Prolegomena for Cultural and Religious History, New Haven, Yale University Press, 1967; Orality and Literacy: The Technologizing of the Word, London, Routledge, 1991*. ראה גם *Jack Goody, The Domestication of the Savage Mind, Cambridge, Cambridge University Press, 1977; The Logic of Writing and the Organization of Society, Cambridge, Cambridge University Press, 1986; The Interface between the Written and the Oral, Cambridge, Cambridge University Press, 1987*. הפועל ״לקרוא״, הוראתו המקורית העיקרית הייתה לקרוא בקול למישהו. ״מקרא״ עניינו אפוא הזמנה, הכרזה, הוצאת קול קורא.² עד היום, בשבתות ובחגים (ובגרסה מקוצרת עוד שלוש פעמים בשבוע), פרשת השבוע נקראת בקול רם בבתי הכנסת, מתוך גווילי קלף הכתובים ביד. כדי להבין את המקרא צריך לפעמים **להקשיב** לו ולא רק לקרוא בו.
+המקרא נועד ביסודו **להישמע** יותר משנועד להיקרא. הוא נוצר בצומת ההיסטורי שבין האוראליות לאוריינות. כשהוא החל להיכתב, האלפבית עוד היה המצאה חדשה. האלפבית הראשון בעולם היה שמי, כפי שמרמז עצם המונח אלף־בית.¹ הפועל ״לקרוא״, הוראתו המקורית העיקרית הייתה לקרוא בקול למישהו. ״מקרא״ עניינו אפוא הזמנה, הכרזה, הוצאת קול קורא.² עד היום, בשבתות ובחגים (ובגרסה מקוצרת עוד שלוש פעמים בשבוע), פרשת השבוע נקראת בקול רם בבתי הכנסת, מתוך גווילי קלף הכתובים ביד. כדי להבין את המקרא צריך לפעמים **להקשיב** לו ולא רק לקרוא בו.
 
 footnotes:
-¹ ראה יוסף נוה, אותיות ותולדותיהן, ירושלים: כתר, 1979; David Diringer, Writing, New York, Praeger, 1962; The Alphabet: A Key to the History of Mankind, New York, Funk and Wagnalls, 1968; The Story of the Aleph Beth, New York, Yoseloff, 1958; Robert K. Logan, The Alphabet Effect: A Media Ecology Understanding of the Making of Western Civilization, Cresskill, NJ, Hampton Press, 2004; John Man, Alpha Beta: How our Alphabet Changed the Western World, London, Headline, 2000; David Sacks, The Alphabet: Unravelling the Mystery of the Alphabet from A to Z, London, Hutchinson,2003
+¹ ראה יוסף נוה, אותיות ותולדותיהן, ירושלים: כתר, 1979; David Diringer, Writing, New York, Praeger, 1962; The Alphabet: A Key to the History of Mankind, New York, Funk and Wagnalls, 1968; The Story of the Aleph Beth, New York, Yoseloff, 1958; Robert K. Logan, The Alphabet Effect: A Media Ecology Understanding of the Making of Western Civilization, Cresskill, NJ, Hampton Press, 2004; John Man, Alpha Beta: How our Alphabet Changed the Western World, London, Headline, 2000; David Sacks, The Alphabet: Unravelling the Mystery of the Alphabet from A to Z, London, Hutchinson,2003. על מערכות כתב שמיות קדומות ראה יוסף נוה, ראשית תולדותיו של האלפבית: מבוא לאפיגרפיה ולפליאוגרפיה שמית-מערבית, ירושלים: מאגנס, תשמ״ט. על האותיות העבריות ראה ספרו המענג של מארק־אלן אוקנין Marc-Alain Ouaknin, Delightful Mysteries of the Alphabet: The Origins of Writing, trans. Josephine Bacon, New York, Abbeville Press, 1999. על השפעת האוריינות על המודעות ראה ספריו המעולים והמועילים של ולטר ג׳ אונג Walter J. Ong, The Presence of the Word: Some Prolegomena for Cultural and Religious History, New Haven, Yale University Press, 1967; Orality and Literacy: The Technologizing of the Word, London, Routledge, 1991. ראה גם Jack Goody, The Domestication of the Savage Mind, Cambridge, Cambridge University Press, 1977; The Logic of Writing and the Organization of Society, Cambridge, Cambridge University Press, 1986; The Interface between the Written and the Oral, Cambridge, Cambridge University Press, 1987.
 ² דוגמאות רבות במקרא עצמו מלמדות שקריאת התורה משמעה קריאה בקול. במצוות הַקהל מצֻווה המלך ״בְּבוֹא כָל יִשְׂרָאֵל לֵרָאוֹת אֶת פְּנֵי ה׳ אֱלֹהֶיךָ... תִּקְרָא אֶת הַתּוֹרָה הַזֹּאת נֶגֶד כָּל יִשְׂרָאֵל בְּאָזְנֵיהֶם״ (דברים ל״א, יא). כאשר נתגלה ״ספר התורה״ בימי המלך יאשיהו מסופר: ״וַיַּעַל הַמֶּלֶךְ בֵּית ה׳, וְכָל אִישׁ יְהוּדָה וְכָל יֹשְׁבֵי יְרוּשָׁלַ‍ִם אִתּוֹ, וְהַכֹּהֲנִים וְהַנְּבִיאִים וְכָל הָעָם לְמִקָּטֹן וְעַד גָּדוֹל — וַיִּקְרָא בְאָזְנֵיהֶם אֶת כָּל דִּבְרֵי סֵפֶר הַבְּרִית הַנִּמְצָא בְּבֵית ה׳״ (מלכים ב׳ כ״ג, ב). בכינוס ההיסטורי של שבי ציון מבבל, עזרא הביא את ספר התורה לפני הקהל — ״וַיִּקְרָא בוֹ לִפְנֵי הָרְחוֹב אֲשֶׁר לִפְנֵי שַׁעַר הַמַּיִם מִן הָאוֹר עַד מַחֲצִית הַיּוֹם נֶגֶד הָאֲנָשִׁים וְהַנָּשִׁים וְהַמְּבִינִים, וְאָזְנֵי כָל הָעָם אֶל סֵפֶר הַתּוֹרָה״ (נחמיה ח׳, ג).
 
 
@@ -5554,10 +5553,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_10%3B%20The%20Stranger/r/9](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_10%3B%20The%20Stranger/r/9)
 
 
-טענתנו כאן היא שהטוב והרע שבנו באים מאותו מקור: מהנטייה שלנו ליצור קבוצות, ולחשוב טובות על קבוצתנו ורעות על האחרות. המוסר, במילותיו של ג׳ונתן היידט, מחַבֵּר ומעַוֵר.¹, New York, Pantheon, 2012. הוא מחבר אותנו לאחרים בחיבור של אלטרואיזם הדדי. אבל הוא גם מעוור אותנו מלראות את אנושיותם של המצויים מחוץ לחיבור הזה. הוא הופך את ה״אני״ של האינטרס האישי ל״אנחנו״ של הטוב המשותף. אבל עצם המעשה של יצירת ״אנחנו״ יוצר בו בזמן גם ״הם״, האנשים שאינם כמונו. אפילו הדתות האוניברסליסטיות ביותר, המיוסדות על עקרונות האהבה והחמלה, ראו לא פעם את המצויים מחוץ לגבולן כשטנים, ככופרים, כאנטיכריסט, כבני־החושך, כאלה שלא נושעו. בשם האלוהים הן ביצעו מעשי אכזריות שלשמעם תצילינה האוזניים.
+טענתנו כאן היא שהטוב והרע שבנו באים מאותו מקור: מהנטייה שלנו ליצור קבוצות, ולחשוב טובות על קבוצתנו ורעות על האחרות. המוסר, במילותיו של ג׳ונתן היידט, מחַבֵּר ומעַוֵר.¹ הוא מחבר אותנו לאחרים בחיבור של אלטרואיזם הדדי. אבל הוא גם מעוור אותנו מלראות את אנושיותם של המצויים מחוץ לחיבור הזה. הוא הופך את ה״אני״ של האינטרס האישי ל״אנחנו״ של הטוב המשותף. אבל עצם המעשה של יצירת ״אנחנו״ יוצר בו בזמן גם ״הם״, האנשים שאינם כמונו. אפילו הדתות האוניברסליסטיות ביותר, המיוסדות על עקרונות האהבה והחמלה, ראו לא פעם את המצויים מחוץ לגבולן כשטנים, ככופרים, כאנטיכריסט, כבני־החושך, כאלה שלא נושעו. בשם האלוהים הן ביצעו מעשי אכזריות שלשמעם תצילינה האוזניים.
 
 footnotes:
-¹ Jonathan Haidt, The Righteous Mind: Why Good People Are Divided by Politics and Religion
+¹ Jonathan Haidt, The Righteous Mind: Why Good People Are Divided by Politics and Religion, New York, Pantheon, 2012.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 10; The Stranger 10
@@ -5724,10 +5723,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_10%3B%20The%20Stranger/r/29](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_10%3B%20The%20Stranger/r/29)
 
 
-למקרא יש מאפיין ספרותי בולט. זהו מה שכינתה ג׳וליה קריסטבה ״אינטרטקסטואליות״: האופן שבו טקסט אחד עשוי להיות ״ספיגה ושינוי של טקסט אחר״. את האינטרטקסטואליות במקרא, הטבועה במבנהו, מכנה מייקל פישביין ״פרשנות פנים־מקראית״.⁴. ״דברי תורה עניים במקומן ועשירים במקום אחר״, אמרו חז״ל,⁵ והתכוונו לכך שהמשמעות המלאה של מילה או של ביטוי תימצא רק בהתבוננות במכלול השלם. משמעותה של מילה המופיעה **פה** טמונה לפעמים במילה המופיעה **שם**, בריחוק עניינים וזמנים.
+למקרא יש מאפיין ספרותי בולט. זהו מה שכינתה ג׳וליה קריסטבה ״אינטרטקסטואליות״: האופן שבו טקסט אחד עשוי להיות ״ספיגה ושינוי של טקסט אחר״. את האינטרטקסטואליות במקרא, הטבועה במבנהו, מכנה מייקל פישביין ״פרשנות פנים־מקראית״.⁴ ״דברי תורה עניים במקומן ועשירים במקום אחר״, אמרו חז״ל,⁵ והתכוונו לכך שהמשמעות המלאה של מילה או של ביטוי תימצא רק בהתבוננות במכלול השלם. משמעותה של מילה המופיעה **פה** טמונה לפעמים במילה המופיעה **שם**, בריחוק עניינים וזמנים.
 
 footnotes:
-⁴ ראה Julia Kristeva, Desire in Language: A Semiotic Approach to Literature and Art, New York, Columbia University Press, 1980; Michael Fishbane, Biblical Interpretation in Ancient Israel, Oxford, Clarendon Press, 1985
+⁴ ראה Julia Kristeva, Desire in Language: A Semiotic Approach to Literature and Art, New York, Columbia University Press, 1980; Michael Fishbane, Biblical Interpretation in Ancient Israel, Oxford, Clarendon Press, 1985.
 ⁵ ירושלמי ראש השנה פ״ג, ה״ה.
 
 
@@ -5977,10 +5976,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_11%3B%20The%20Universality%20of%20Justice,%20the%20Particularity%20of%20Love/r/15](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_11%3B%20The%20Universality%20of%20Justice,%20the%20Particularity%20of%20Love/r/15)
 
 
-ההפך הוא הנכון: התופעה של שפה אחת ודברים אחדים, המתוארת בתחילת פרק יא, איננה מצב טבעי ראשוני אלא מציאות כפויה. האחדת השפה הייתה מנהגן של האימפריות הקדומות. עדויות היסטוריות מימי האימפריה האשורית החדשה מלמדות שכובשים כפו את לשונם על העמים המנוצחים. כתובת מן התקופה מתעדת כי אשורבניפל השני ״גרם לכל העמים **לדבר שפה אחת**״. כתובת־גליל של סרגון השני אומרת, ״יושבי ארבע כנפות הארץ, דוברי לשונות נכר שלא יבינו איש את אשר ידבר רעהו... אשר לקחתי לשלל בפקודת אשור אדוני ובכוח סמכותי אילצתי **לדבר שפה אחת**״.³, Grand Rapids, Brazos, 2005, p. 224. האימפריה האשורית החדשה הפגינה את עליונותה בהתעקשה כי כל העמים והאוכלוסיות שכבשה ידברו את לשונה. סיפור מגדל בבל הוא ביקורת על האימפריאליזם.
+ההפך הוא הנכון: התופעה של שפה אחת ודברים אחדים, המתוארת בתחילת פרק יא, איננה מצב טבעי ראשוני אלא מציאות כפויה. האחדת השפה הייתה מנהגן של האימפריות הקדומות. עדויות היסטוריות מימי האימפריה האשורית החדשה מלמדות שכובשים כפו את לשונם על העמים המנוצחים. כתובת מן התקופה מתעדת כי אשורבניפל השני ״גרם לכל העמים **לדבר שפה אחת**״. כתובת־גליל של סרגון השני אומרת, ״יושבי ארבע כנפות הארץ, דוברי לשונות נכר שלא יבינו איש את אשר ידבר רעהו... אשר לקחתי לשלל בפקודת אשור אדוני ובכוח סמכותי אילצתי **לדבר שפה אחת**״.³ האימפריה האשורית החדשה הפגינה את עליונותה בהתעקשה כי כל העמים והאוכלוסיות שכבשה ידברו את לשונה. סיפור מגדל בבל הוא ביקורת על האימפריאליזם.
 
 footnotes:
-³ J. Richard Middleton, The Liberating Image: The Imago Dei in Genesis 1
+³ J. Richard Middleton, The Liberating Image: The Imago Dei in Genesis 1, Grand Rapids, Brazos, 2005, p. 224.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 11; The Universality of Justice, the Particularity of Love 16
@@ -6079,10 +6078,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_11%3B%20The%20Universality%20of%20Justice,%20the%20Particularity%20of%20Love/r/27](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_11%3B%20The%20Universality%20of%20Justice,%20the%20Particularity%20of%20Love/r/27)
 
 
-התנ״ך משלב אפוא בין שני היסודות הנבדלים של החיים המוסריים־אתיים. ישנו הצדק, וישנה האהבה. הצדק הוא אוניברסלי. האהבה פרטיקולרית. הצדק חייב להיות מנותק ואחיד ולחול על הכול בשווה. אסור שהאהבה תיגע בו. אם שופט מכריע בדין לטובת בעל־דין מסוים מפני שהוא בן־משפחתו או חברו, אין זה צדק אלא סילוף של הצדק. האהבה, לעומת זאת, פרטיקולרית לגמרי. קראו בדואט הנפלא שאנו מכירים בשם ״שיר השירים״, ותשמעו את האוהב והאוהבת מפליגים בשבחי הדברים היפים בעיניהם איש אצל רעותו ואישה אצל דודה: השיער, הצוואר, המצח, הרגליים. לאוניברסליות אין כאן דריסת רגל. כאן, במשכן האהבה, עניין לנו ב״פרטיה הפרטיים של הטָרֶפֶת״, כדברי המשורר ואלאס סטיבנס.⁵. מתוך *Wallace Stevens, “Notes Toward a Supreme Fiction”, II, iv*. מכאן ש״אלוהים״, הפן האוניברסלי של אלוהים, מבטא את מידת הדין שלו, וה׳, הפן הפרטיקולרי, מבטא את ההיבט האוהב שלו, את מידת הרחמים.
+התנ״ך משלב אפוא בין שני היסודות הנבדלים של החיים המוסריים־אתיים. ישנו הצדק, וישנה האהבה. הצדק הוא אוניברסלי. האהבה פרטיקולרית. הצדק חייב להיות מנותק ואחיד ולחול על הכול בשווה. אסור שהאהבה תיגע בו. אם שופט מכריע בדין לטובת בעל־דין מסוים מפני שהוא בן־משפחתו או חברו, אין זה צדק אלא סילוף של הצדק. האהבה, לעומת זאת, פרטיקולרית לגמרי. קראו בדואט הנפלא שאנו מכירים בשם ״שיר השירים״, ותשמעו את האוהב והאוהבת מפליגים בשבחי הדברים היפים בעיניהם איש אצל רעותו ואישה אצל דודה: השיער, הצוואר, המצח, הרגליים. לאוניברסליות אין כאן דריסת רגל. כאן, במשכן האהבה, עניין לנו ב״פרטיה הפרטיים של הטָרֶפֶת״, כדברי המשורר ואלאס סטיבנס.⁵ מכאן ש״אלוהים״, הפן האוניברסלי של אלוהים, מבטא את מידת הדין שלו, וה׳, הפן הפרטיקולרי, מבטא את ההיבט האוהב שלו, את מידת הרחמים.
 
 footnotes:
-⁵ במקור: the particulars of rapture
+⁵ במקור: the particulars of rapture. מתוך Wallace Stevens, “Notes Toward a Supreme Fiction”, II, iv.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 11; The Universality of Justice, the Particularity of Love 28
@@ -6098,10 +6097,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_11%3B%20The%20Universality%20of%20Justice,%20the%20Particularity%20of%20Love/r/29](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_11%3B%20The%20Universality%20of%20Justice,%20the%20Particularity%20of%20Love/r/29)
 
 
-ברית נוח היא הקוד האוניברסלי של המקרא, תשתיתו של הסדר החברתי הצודק. שבע מצוות בני־נוח, כפי שהבינון חז״ל, מעמידות אמות מידה כלליות לחברה הוגנת: כבוד בסיסי לאלוהים, לחיי אדם, למשפחה, לרכוש, לרווחת בעלי החיים ולשלטון החוק.⁶. אלה הם עקרונות כלליים, לא ספציפיים: דקים, לא עבים. הם חלים על כל אדם באשר הוא עשוי בצלם אלוהים, ועל כן ראוי לכָבוד סגולי ולהתחשבות. אלה הם כללים אוניברסליים של מה שאנו מכנים כיום תחומי אחריות וזכויות.
+ברית נוח היא הקוד האוניברסלי של המקרא, תשתיתו של הסדר החברתי הצודק. שבע מצוות בני־נוח, כפי שהבינון חז״ל, מעמידות אמות מידה כלליות לחברה הוגנת: כבוד בסיסי לאלוהים, לחיי אדם, למשפחה, לרכוש, לרווחת בעלי החיים ולשלטון החוק.⁶ אלה הם עקרונות כלליים, לא ספציפיים: דקים, לא עבים. הם חלים על כל אדם באשר הוא עשוי בצלם אלוהים, ועל כן ראוי לכָבוד סגולי ולהתחשבות. אלה הם כללים אוניברסליים של מה שאנו מכנים כיום תחומי אחריות וזכויות.
 
 footnotes:
-⁶ משנה תורה, הלכות מלכים ומלחמותיהם ט א. ראה David Novak, The Image of the Non-Jew in Judaism: An Historical and Constructive Study of the NoahideLaws, New York, E. Mellen Press, 1983; Natural Law in Judaism, Cambridge, Cambridge University Press, 1998
+⁶ משנה תורה, הלכות מלכים ומלחמותיהם ט א. ראה David Novak, The Image of the Non-Jew in Judaism: An Historical and Constructive Study of the NoahideLaws, New York, E. Mellen Press, 1983; Natural Law in Judaism, Cambridge, Cambridge University Press, 1998.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 11; The Universality of Justice, the Particularity of Love 30
@@ -6149,10 +6148,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_11%3B%20The%20Universality%20of%20Justice,%20the%20Particularity%20of%20Love/r/35](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_11%3B%20The%20Universality%20of%20Justice,%20the%20Particularity%20of%20Love/r/35)
 
 
-השלכותיה של נקודה זו עצומות. **עם נבחר הוא היפוכו של גזע אדונים**, ראשית מפני שאין כאן גזע אלא ברית; שנית, כי הוא קיים כדי לעבוד את האלוהים, לא כדי לשעבד אחרים.⁷. גזע אדונים סוגד לעצמו; עם נבחר סוגד להוויה שמעבר לו. גזע אדונים מעריץ את החוזק; עם נבחר דואג לחלש. גזע אדונים מאמין בזכויותיו; עם נבחר יודע רק שיש לו אחריות. אצל גזע אדונים, הסגולות החשובות הן הגאווה, הכבוד והתהילה; אצל עם נבחר, הסגולה המוערכת היא הענווה. גזע אדונים מקים מבנים מונומנטליים, חורת כתובות ניצחון ויוצר ספרות של האדרה עצמית. עם ישראל יצר ספרות העסוקה, במידה שאין דוגמתה בהיסטוריה, בביקורת עצמית.
+השלכותיה של נקודה זו עצומות. **עם נבחר הוא היפוכו של גזע אדונים**, ראשית מפני שאין כאן גזע אלא ברית; שנית, כי הוא קיים כדי לעבוד את האלוהים, לא כדי לשעבד אחרים.⁷ גזע אדונים סוגד לעצמו; עם נבחר סוגד להוויה שמעבר לו. גזע אדונים מעריץ את החוזק; עם נבחר דואג לחלש. גזע אדונים מאמין בזכויותיו; עם נבחר יודע רק שיש לו אחריות. אצל גזע אדונים, הסגולות החשובות הן הגאווה, הכבוד והתהילה; אצל עם נבחר, הסגולה המוערכת היא הענווה. גזע אדונים מקים מבנים מונומנטליים, חורת כתובות ניצחון ויוצר ספרות של האדרה עצמית. עם ישראל יצר ספרות העסוקה, במידה שאין דוגמתה בהיסטוריה, בביקורת עצמית.
 
 footnotes:
-⁷ אני אומר זאת מתוך מודעות למאות שנות ביקורת על הרעיון. ראה, לדוגמה עכשווית, Clifford Longley, Chosen People: The Big Idea that Shaped England and America, London, Hodder and Stoughton, 2002
+⁷ אני אומר זאת מתוך מודעות למאות שנות ביקורת על הרעיון. ראה, לדוגמה עכשווית, Clifford Longley, Chosen People: The Big Idea that Shaped England and America, London, Hodder and Stoughton, 2002.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 11; The Universality of Justice, the Particularity of Love 36
@@ -6627,11 +6626,11 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_12%3B%20Hard%20Texts/r/28](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_12%3B%20Hard%20Texts/r/28)
 
 
-עמלק נשאר סמל לרוע סתמי, חסר הצדקה; מדובר במטפורה, לא בעם ממשי. אצל רבי לוי יצחק מברדיצ׳ב, למשל, עמלק הוא יצר הרע השוכן בקרבו של כל אחד מאתנו, ומוטלת עלינו החובה להדבירו.¹². המלחמה, אם אינה מלחמת מגן, אינה מתרחשת עוד בשדה הקרב; היא הפכה למאבק בתוך הנפש (באיסלאם קיימת פרשנות מחודשת דומה למושג ״ג׳יהאד״).¹³. באבחת פרשנות הופג תוקפם של הכתובים המקראיים הנוגעים לאויבי ישראל. הם מדברים על ״אז״, לא על עכשיו; על עמים עתיקים, לא על עמים הקיימים בזמננו.
+עמלק נשאר סמל לרוע סתמי, חסר הצדקה; מדובר במטפורה, לא בעם ממשי. אצל רבי לוי יצחק מברדיצ׳ב, למשל, עמלק הוא יצר הרע השוכן בקרבו של כל אחד מאתנו, ומוטלת עלינו החובה להדבירו.¹² המלחמה, אם אינה מלחמת מגן, אינה מתרחשת עוד בשדה הקרב; היא הפכה למאבק בתוך הנפש (באיסלאם קיימת פרשנות מחודשת דומה למושג ״ג׳יהאד״).¹³ באבחת פרשנות הופג תוקפם של הכתובים המקראיים הנוגעים לאויבי ישראל. הם מדברים על ״אז״, לא על עכשיו; על עמים עתיקים, לא על עמים הקיימים בזמננו.
 
 footnotes:
-¹² לוי יצחק מברדיצ׳ב, קדושת לוי, סלאוויטא, תקנ״ח, בחלק על פורים; Gerald Cromer, “Amalek as Other, Other as Amalek: Interpreting a Violent Narrative”, Qualitative Sociology, 24.2, 2001, pp. 191–202
-¹³ ראה David Cook, Understanding Jihad, Berkeley, University of California Press, 2005
+¹² לוי יצחק מברדיצ׳ב, קדושת לוי, סלאוויטא, תקנ״ח, בחלק על פורים; Gerald Cromer, “Amalek as Other, Other as Amalek: Interpreting a Violent Narrative”, Qualitative Sociology, 24.2, 2001, pp. 191–202.
+¹³ ראה David Cook, Understanding Jihad, Berkeley, University of California Press, 2005.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 12; Hard Texts 29
@@ -6921,10 +6920,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_13%3B%20Relinquishing%20Power/r/11](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_13%3B%20Relinquishing%20Power/r/11)
 
 
-המרד הכושל ברומא, והמשכו הרה האסון מרד בר־כוכבא (בשנים 132 עד 135 לספירה), עשו שמות בחיים היהודיים. המקדש נחרב. ירושלים שוטחה עד עפר ונבנתה מחדש כעיר רומית, איליה קפיטולינה. היהודים שנותרו בארץ החלו לזלוג לכל עבר — לבבל, למצרים ולאגן הים התיכון. כך החלה הגלות שעתידה הייתה להימשך כמעט אלפיים שנה. הידיעה שמדובר באסון מתוצרת עצמית הֵמֵרה עוד את ההרגשה. אבדו כל המוסדות שהחיים היהודיים והישראליים היו מאורגנים סביבם בתקופת המקרא. לא עוד מדינה, לא עוד ריבונות, לא עוד בית לאומי. חלף עבר עידן הכוהנים, הנביאים והמלכים. המקדש וקודשיו לא היו עוד. מאז ועד ימי עליית האנטישמיות באירופה בשלהי המאה התשע־עשרה לא חזר העם היהודי להתארגן התארגנות מדינית.⁵.
+המרד הכושל ברומא, והמשכו הרה האסון מרד בר־כוכבא (בשנים 132 עד 135 לספירה), עשו שמות בחיים היהודיים. המקדש נחרב. ירושלים שוטחה עד עפר ונבנתה מחדש כעיר רומית, איליה קפיטולינה. היהודים שנותרו בארץ החלו לזלוג לכל עבר — לבבל, למצרים ולאגן הים התיכון. כך החלה הגלות שעתידה הייתה להימשך כמעט אלפיים שנה. הידיעה שמדובר באסון מתוצרת עצמית הֵמֵרה עוד את ההרגשה. אבדו כל המוסדות שהחיים היהודיים והישראליים היו מאורגנים סביבם בתקופת המקרא. לא עוד מדינה, לא עוד ריבונות, לא עוד בית לאומי. חלף עבר עידן הכוהנים, הנביאים והמלכים. המקדש וקודשיו לא היו עוד. מאז ועד ימי עליית האנטישמיות באירופה בשלהי המאה התשע־עשרה לא חזר העם היהודי להתארגן התארגנות מדינית.⁵
 
 footnotes:
-⁵ לסקירה מאוזנת של הנושא ראה David Biale, Power and Powerlessness in Jewish History, New York, Schocken Books, 1986
+⁵ לסקירה מאוזנת של הנושא ראה David Biale, Power and Powerlessness in Jewish History, New York, Schocken Books, 1986.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 13; Relinquishing Power 12
@@ -6972,10 +6971,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_13%3B%20Relinquishing%20Power/r/17](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_13%3B%20Relinquishing%20Power/r/17)
 
 
-הנצרות, שקודם לכן הייתה מרווחת דייה כדי להכיל את הרנסנס, לא יכלה עוד לשמש משענת: איך אפשר ליישב בעזרתה מחלוקות, כאשר היא עצמה הדבר השנוי ביותר במחלוקת? כפי שאמר אברהם לינקולן שנים רבות לאחר מכן, במהלך מלחמת האזרחים האמריקנית: ״שני הצדדים קוראים באותו תנ״ך ומתפללים לאותו אל, אך כל אחד מהם מגייס את התנ״ך שלו ואת האל שלו נגד יריבו״.⁶. אם שני נוצרים מושבעים, האחד פרוטסטנטי ומשנהו קתולי, אינם יכולים ליישב את חילוקי הדעות שיש ביניהם בלי חרמות, נידויים ואלימות, אות הוא שהדת אינה יכולה לשמש בסיס לסדר חברתי בר־קיימא.
+הנצרות, שקודם לכן הייתה מרווחת דייה כדי להכיל את הרנסנס, לא יכלה עוד לשמש משענת: איך אפשר ליישב בעזרתה מחלוקות, כאשר היא עצמה הדבר השנוי ביותר במחלוקת? כפי שאמר אברהם לינקולן שנים רבות לאחר מכן, במהלך מלחמת האזרחים האמריקנית: ״שני הצדדים קוראים באותו תנ״ך ומתפללים לאותו אל, אך כל אחד מהם מגייס את התנ״ך שלו ואת האל שלו נגד יריבו״.⁶ אם שני נוצרים מושבעים, האחד פרוטסטנטי ומשנהו קתולי, אינם יכולים ליישב את חילוקי הדעות שיש ביניהם בלי חרמות, נידויים ואלימות, אות הוא שהדת אינה יכולה לשמש בסיס לסדר חברתי בר־קיימא.
 
 footnotes:
-⁶ Abraham Lincoln, “Second Inaugural Address”, in Andrew Delbanco (ed.), The Portable Abraham Lincoln, New York, Viking, 1992, p. 321
+⁶ Abraham Lincoln, “Second Inaugural Address”, in Andrew Delbanco (ed.), The Portable Abraham Lincoln, New York, Viking, 1992, p. 321.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 13; Relinquishing Power 18
@@ -6983,10 +6982,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_13%3B%20Relinquishing%20Power/r/18](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_13%3B%20Relinquishing%20Power/r/18)
 
 
-הפילוסוף סטיבן טולמין היטיב להסביר מה הניע את מחפשי הדרך החדשה: ״משנכשלו כל הניסיונות הפוליטיים לגרום לבני־הפלגים לחדול מן ההרג ההדדי, עלתה השאלה אם אמנם אין מוצא אפשרי אחר. שמא, למשל, הפילוסופים יוכלו לגלות בסיס חדש, רציונלי יותר, לכינון מסגרת מושגית ורעיונית להגעה אל אותה ודאות מיוחלת שהספקנים כבר נואשו ממנה?״⁷.
+הפילוסוף סטיבן טולמין היטיב להסביר מה הניע את מחפשי הדרך החדשה: ״משנכשלו כל הניסיונות הפוליטיים לגרום לבני־הפלגים לחדול מן ההרג ההדדי, עלתה השאלה אם אמנם אין מוצא אפשרי אחר. שמא, למשל, הפילוסופים יוכלו לגלות בסיס חדש, רציונלי יותר, לכינון מסגרת מושגית ורעיונית להגעה אל אותה ודאות מיוחלת שהספקנים כבר נואשו ממנה?״⁷
 
 footnotes:
-⁷ Stephen Toulmin, Cosmopolis: The Hidden Agenda of Modernity, Chicago, University of Chicago Press, 1992, p. 55
+⁷ Stephen Toulmin, Cosmopolis: The Hidden Agenda of Modernity, Chicago, University of Chicago Press, 1992, p. 55.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 13; Relinquishing Power 19
@@ -7107,10 +7106,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_13%3B%20Relinquishing%20Power/r/31](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_13%3B%20Relinquishing%20Power/r/31)
 
 
-יש כמובן הבדל מהותי בין התפיסה הפוליטית היוונית לזו היהודית. לאתונה ולספרטה הייתה אתיקה אזרחית.¹⁵. בעיני היוונים הקדומים, הטוב הנעלה מכל טוב הוא לשרת את הפוליס, לכבד את חוקיה, להשתתף בדיוניה, להיות נכון להילחם למענה ואם צריך גם למסור את הנפש בקרב. כמאמר המשורר הרומי הורציוס, *Dulce et decorum est pro patria mori*: טוֹב וְנָעִים הוּא לָמוּת עַל מִזְבַּח הַמּוֹלֶדֶת.
+יש כמובן הבדל מהותי בין התפיסה הפוליטית היוונית לזו היהודית. לאתונה ולספרטה הייתה אתיקה אזרחית.¹⁵ בעיני היוונים הקדומים, הטוב הנעלה מכל טוב הוא לשרת את הפוליס, לכבד את חוקיה, להשתתף בדיוניה, להיות נכון להילחם למענה ואם צריך גם למסור את הנפש בקרב. כמאמר המשורר הרומי הורציוס, *Dulce et decorum est pro patria mori*: טוֹב וְנָעִים הוּא לָמוּת עַל מִזְבַּח הַמּוֹלֶדֶת.
 
 footnotes:
-¹⁵ לסקירה תמציתית טובה ראה Harry Redner, Ethical Life: The Past and Present of Ethical Cultures, Lanham, Rowman and Littlefield, 2001, pp. 68–85
+¹⁵ לסקירה תמציתית טובה ראה Harry Redner, Ethical Life: The Past and Present of Ethical Cultures, Lanham, Rowman and Littlefield, 2001, pp. 68–85.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 13; Relinquishing Power 32
@@ -7159,10 +7158,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_13%3B%20Relinquishing%20Power/r/36](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_13%3B%20Relinquishing%20Power/r/36)
 
 
-בחברה פלורליסטית באמת, אין חופה קדושה אחת. **בכוונה** אין. בגרעינה הרוחני יש דבִיר ריק. הדביר מושאר ריק מתוך ידיעה ששום מילה אחת, דימוי אחד או סמל אחד אינם עשויים לגלם את מה שהכול מחפשים שם. ריקנותו מייצגת אפוא את השגב שמייחסות לו תודעות חופשיות הבאות ממספר כמעט אינסופי של כיוונים.¹⁹. ״חופה קדושה״ הוא מונח שטבע הסוציולוג פיטר ברגר לציון אתוס המאחד תרבות שלמה, או דת שלמה, בהנחות יסוד משותפות. הערת המתרגם.
+בחברה פלורליסטית באמת, אין חופה קדושה אחת. **בכוונה** אין. בגרעינה הרוחני יש דבִיר ריק. הדביר מושאר ריק מתוך ידיעה ששום מילה אחת, דימוי אחד או סמל אחד אינם עשויים לגלם את מה שהכול מחפשים שם. ריקנותו מייצגת אפוא את השגב שמייחסות לו תודעות חופשיות הבאות ממספר כמעט אינסופי של כיוונים.¹⁹
 
 footnotes:
-¹⁹ Michael Novak, The Spirit of Democratic Capitalism, London, Institute of Economic Affairs, 1991, p. 53
+¹⁹ Michael Novak, The Spirit of Democratic Capitalism, London, Institute of Economic Affairs, 1991, p. 53. ״חופה קדושה״ הוא מונח שטבע הסוציולוג פיטר ברגר לציון אתוס המאחד תרבות שלמה, או דת שלמה, בהנחות יסוד משותפות. הערת המתרגם.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 13; Relinquishing Power 37
@@ -7200,10 +7199,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_13%3B%20Relinquishing%20Power/r/40](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_13%3B%20Relinquishing%20Power/r/40)
 
 
-העולם הפוליטי הוא פוליתיאיסטי במהותו, במובן זה שלכל מוקד כוח, קטן וזניח ככל שיהיה, יש נטייה להעמיד את עצמו כישות אבסולוטית בעולם, שאינה תלויה בקיומם המקביל של מוקדים אחרים הרואים עצמם אבסולוטיים באותה מידה.²².
+העולם הפוליטי הוא פוליתיאיסטי במהותו, במובן זה שלכל מוקד כוח, קטן וזניח ככל שיהיה, יש נטייה להעמיד את עצמו כישות אבסולוטית בעולם, שאינה תלויה בקיומם המקביל של מוקדים אחרים הרואים עצמם אבסולוטיים באותה מידה.²²
 
 footnotes:
-²² Eric Voegelin, Order and History, vol. 1, Israel and Revelation, Baton Rouge, Louisiana State University Press, 1956, p. 37
+²² Eric Voegelin, Order and History, vol. 1, Israel and Revelation, Baton Rouge, Louisiana State University Press, 1956, p. 37.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 13; Relinquishing Power 41
@@ -7274,10 +7273,10 @@ footnotes:
 
 
 תּוֹעִים בֵּין עוֹלָמוֹת: עוֹלָם אֶחָד שֶׁמֵּת, 
-וְעוֹד עוֹלָם שֶּׁכֹּחַ אֵין בּוֹ הִוָּלֵד.²⁵.
+וְעוֹד עוֹלָם שֶּׁכֹּחַ אֵין בּוֹ הִוָּלֵד.²⁵
 
 footnotes:
-²⁵ Matthew Arnold, “Stanzas from the Grande Chartreuse”, c. 1850
+²⁵ Matthew Arnold, “Stanzas from the Grande Chartreuse”, c. 1850.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 13; Relinquishing Power 49
@@ -7285,11 +7284,11 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_13%3B%20Relinquishing%20Power/r/49](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_13%3B%20Relinquishing%20Power/r/49)
 
 
-לתופעה זו יש גם גילויים חילוניים. הוגי המהפכות הצרפתית והסובייטית חשבו במונחים שההיסטוריון המנוח יעקב טלמון כינה ״משיחיות פוליטית״ או ״דמוקרטיה טוטליטרית״.²⁶ ישנן שתי דרכים לתרגם את סיפור יציאת מצרים למחשבה פוליטית. האחת, המתמקדת ביציאה ממצרים, מבינה שהמסע ארוך ורב־משוכות. המעבר מעבדות לחירות הוא תהליך ממושך הדורש זמן ומאמץ של דורות על גבי דורות. השנייה, המתמקדת בהגעה אל הארץ המובטחת, גורסת כי היעד קרוב הוא ואלוהים מתדפק על דלתנו. ״מכאן באה נכונותם של מיליטנטים משיחיים לברך על - ואף ליזום את - מוראות סף אחרית הימים״, כותב מייקל וולצר. ״מכאן באה גם הפוליטיקה המשונה של ׳ככל שרע יותר, טוב יותר׳; ומכאן הרצון לחטוא, להסתכן בכל פשע, על מנת לזרז את הקץ״.²⁷.
+לתופעה זו יש גם גילויים חילוניים. הוגי המהפכות הצרפתית והסובייטית חשבו במונחים שההיסטוריון המנוח יעקב טלמון כינה ״משיחיות פוליטית״ או ״דמוקרטיה טוטליטרית״.²⁶ ישנן שתי דרכים לתרגם את סיפור יציאת מצרים למחשבה פוליטית. האחת, המתמקדת ביציאה ממצרים, מבינה שהמסע ארוך ורב־משוכות. המעבר מעבדות לחירות הוא תהליך ממושך הדורש זמן ומאמץ של דורות על גבי דורות. השנייה, המתמקדת בהגעה אל הארץ המובטחת, גורסת כי היעד קרוב הוא ואלוהים מתדפק על דלתנו. ״מכאן באה נכונותם של מיליטנטים משיחיים לברך על - ואף ליזום את - מוראות סף אחרית הימים״, כותב מייקל וולצר. ״מכאן באה גם הפוליטיקה המשונה של ׳ככל שרע יותר, טוב יותר׳; ומכאן הרצון לחטוא, להסתכן בכל פשע, על מנת לזרז את הקץ״.²⁷
 
 footnotes:
 ²⁶ יעקב טלמון, ראשיתה של הדמוקרטיה הטוטליטרית, תל אביב: דביר, תשט״ו.
-²⁷ Michael Walzer, Exodus and Revolution, New York, Basic Books, 1985, p. 145
+²⁷ Michael Walzer, Exodus and Revolution, New York, Basic Books, 1985, p. 145.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 13; Relinquishing Power 50
@@ -7413,10 +7412,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_14%3B%20Letting%20Go%20of%20Hate/r/1](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_14%3B%20Letting%20Go%20of%20Hate/r/1)
 
 
-חושך לא יגרש חושך: רק אור יעשה זאת. שנאה לא תגרש שנאה: רק אהבה מסוגלת לכך. שנאה מכפילה שנאה, אלימות מכפילה אלימות, ונוקשות מכפילה נוקשות. (מרטין לותר קינג¹.)
+חושך לא יגרש חושך: רק אור יעשה זאת. שנאה לא תגרש שנאה: רק אהבה מסוגלת לכך. שנאה מכפילה שנאה, אלימות מכפילה אלימות, ונוקשות מכפילה נוקשות. (מרטין לותר קינג¹)
 
 footnotes:
-¹ Martin Luther King, Strength to Love, New York, Harper and Row, 1963
+¹ Martin Luther King, Strength to Love, New York, Harper and Row, 1963.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 14; Letting Go of Hate 2
@@ -7605,10 +7604,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_14%3B%20Letting%20Go%20of%20Hate/r/22](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_14%3B%20Letting%20Go%20of%20Hate/r/22)
 
 
-היו נדיבים כלפי העניים. תנו להם לאכול משאריות יבולכם. השאירו להם את פאת השדה. חלקו את ברכתכם עם אחרים. אל תקפחו את פרנסתן של הבריות. מערכת המצוות כולה מעוגנת בחוויית העבדות במצרים, כמו לומר: אתם יודעים בלבבכם כיצד מרגישים אנשים נרדפים; אל תרדפו אחרים. האתיקה המקראית מבוססת על פעולות חוזרות של היפוך תפקידים: העיקרון שהדגמנו לעיל, בפרק ח, מסיפור יוסף. כדי להיות מוסרי גם בתקופות קשות, וגם כלפי זרים, נדרש דבר־מה חזק יותר מההיגיון הקנטיאני ומהסימפתיה נוסח יוּם. אותו ״דבר־מה חזק יותר״ הוא הזיכרון.³, ed., trans., and with an introduction by Lewis A. Coser, Chicago, University of Chicago Press, 1992; *Eviatar Zerubavel, Time Maps: Collective Memory and the Social Shape of the Past*, Chicago, University of Chicago Press, 2003. על שימוש לרעה בזיכרון בסכסוכים אתניים מודרניים ראה *Stuart J. Kaufman, Modern Hatreds: The Symbolic Politics of Ethnic War*, *New York, Cornell University Press, 2001*. בספר שמות ובספר דברים הזיכרון נעשה לכוח מוסרי: לא מכשיר לשימור שנאה, אלא, להפך, מכשיר לכיבוש השנאה, באמצעות הזכירה מהו להיות קרבן שנאה. ״זכור״ — **לא לחיות בעבר, אלא למנוע את חזרתו**.
+היו נדיבים כלפי העניים. תנו להם לאכול משאריות יבולכם. השאירו להם את פאת השדה. חלקו את ברכתכם עם אחרים. אל תקפחו את פרנסתן של הבריות. מערכת המצוות כולה מעוגנת בחוויית העבדות במצרים, כמו לומר: אתם יודעים בלבבכם כיצד מרגישים אנשים נרדפים; אל תרדפו אחרים. האתיקה המקראית מבוססת על פעולות חוזרות של היפוך תפקידים: העיקרון שהדגמנו לעיל, בפרק ח, מסיפור יוסף. כדי להיות מוסרי גם בתקופות קשות, וגם כלפי זרים, נדרש דבר־מה חזק יותר מההיגיון הקנטיאני ומהסימפתיה נוסח יוּם. אותו ״דבר־מה חזק יותר״ הוא הזיכרון.³ בספר שמות ובספר דברים הזיכרון נעשה לכוח מוסרי: לא מכשיר לשימור שנאה, אלא, להפך, מכשיר לכיבוש השנאה, באמצעות הזכירה מהו להיות קרבן שנאה. ״זכור״ — **לא לחיות בעבר, אלא למנוע את חזרתו**.
 
 footnotes:
-³ על הזיכרון ראה יוסף חיים ירושלמי, זכור: היסטוריה יהודית וזיכרון יהודי, מאנגלית: שמואל שביב, תל אביב: עם עובד, 1988; Maurice Halbwachs, On Collective Memory
+³ על הזיכרון ראה יוסף חיים ירושלמי, זכור: היסטוריה יהודית וזיכרון יהודי, מאנגלית: שמואל שביב, תל אביב: עם עובד, 1988; Maurice Halbwachs, On Collective Memory, ed., trans., and with an introduction by Lewis A. Coser, Chicago, University of Chicago Press, 1992; Eviatar Zerubavel, Time Maps: Collective Memory and the Social Shape of the Past, Chicago, University of Chicago Press, 2003. על שימוש לרעה בזיכרון בסכסוכים אתניים מודרניים ראה Stuart J. Kaufman, Modern Hatreds: The Symbolic Politics of Ethnic War, New York, Cornell University Press, 2001.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 14; Letting Go of Hate 23
@@ -7667,10 +7666,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_14%3B%20Letting%20Go%20of%20Hate/r/29](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_14%3B%20Letting%20Go%20of%20Hate/r/29)
 
 
-יש במקרא יסוד שמרבים לשגות בהבנתו. המקרא מדבר לא פעם על נקמה אלוהית. מזמורי תהלים מפללים לה. איך זה קורה בדת המסורה לאהבה ולסליחה, ואשר עיניה נשואות אל העתיד? אחד האנשים שפענחו את התעלומה הוא התיאולוג איש אוניברסיטת ייל מירוסלב וולף, יליד קרואטיה שחווה על בשרו את המלחמות האתניות האיומות ביוגוסלביה לשעבר. חוויות אלו עיצבו את ספרו האמיץ על פיוס, **הדרה וקבלה**.⁵.
+יש במקרא יסוד שמרבים לשגות בהבנתו. המקרא מדבר לא פעם על נקמה אלוהית. מזמורי תהלים מפללים לה. איך זה קורה בדת המסורה לאהבה ולסליחה, ואשר עיניה נשואות אל העתיד? אחד האנשים שפענחו את התעלומה הוא התיאולוג איש אוניברסיטת ייל מירוסלב וולף, יליד קרואטיה שחווה על בשרו את המלחמות האתניות האיומות ביוגוסלביה לשעבר. חוויות אלו עיצבו את ספרו האמיץ על פיוס, **הדרה וקבלה**.⁵
 
 footnotes:
-⁵ Miroslav Volf, Exclusion and Embrace: A Theological Exploration of Identity, Otherness, and Reconciliation, Nashville, Abingdon Press, 1996
+⁵ Miroslav Volf, Exclusion and Embrace: A Theological Exploration of Identity, Otherness, and Reconciliation, Nashville, Abingdon Press, 1996.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 14; Letting Go of Hate 30
@@ -7678,10 +7677,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_14%3B%20Letting%20Go%20of%20Hate/r/30](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_14%3B%20Letting%20Go%20of%20Hate/r/30)
 
 
-בסיומם של כשלוש מאות עמודים שעסקו בצורך להיפתח אל האחר, הוא משמיע הערה לגמרי בלתי־צפויה. הוא מדבר על ״הזיקה ההדוקה בין אי־אלימות אנושית ובין אישורו של הנקם האלוהי״. התזה שלו, ששותף לה המלומד היהודי הנרי נפתלי אטלן,⁶. גורסת כי **האמונה שאלוהים ינקום במחוללי עוולות גורמת למאמין שלא ינקום בכוחות עצמו**. לא כל עוול, ובוודאי לא כל מה שנתפס כעוול, יכול להיפתר בידי אדם. הניסיון לעשות זאת מחולל עוד אלימות ועוד מעשים הנתפסים כעוול. ״בעמידתה העיקשת על הפער המהותי בין אלוהים ובין מה שאינו אלוהים, קובעת המסורת המקראית כי יש דברים שרק לאלוהים מותר לעשות״.
+בסיומם של כשלוש מאות עמודים שעסקו בצורך להיפתח אל האחר, הוא משמיע הערה לגמרי בלתי־צפויה. הוא מדבר על ״הזיקה ההדוקה בין אי־אלימות אנושית ובין אישורו של הנקם האלוהי״. התזה שלו, ששותף לה המלומד היהודי הנרי נפתלי אטלן,⁶ גורסת כי **האמונה שאלוהים ינקום במחוללי עוולות גורמת למאמין שלא ינקום בכוחות עצמו**. לא כל עוול, ובוודאי לא כל מה שנתפס כעוול, יכול להיפתר בידי אדם. הניסיון לעשות זאת מחולל עוד אלימות ועוד מעשים הנתפסים כעוול. ״בעמידתה העיקשת על הפער המהותי בין אלוהים ובין מה שאינו אלוהים, קובעת המסורת המקראית כי יש דברים שרק לאלוהים מותר לעשות״.
 
 footnotes:
-⁶ Henri Atlan, “Founding Violence and Divine Referent”, in Paul Dumouchel (ed.), Violence and Truth: On the Work of René Girard, Stanford, Stanford University Press, 1988, pp. 198–208
+⁶ Henri Atlan, “Founding Violence and Divine Referent”, in Paul Dumouchel (ed.), Violence and Truth: On the Work of René Girard, Stanford, Stanford University Press, 1988, pp. 198–208.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 14; Letting Go of Hate 31
@@ -7816,10 +7815,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_14%3B%20Letting%20Go%20of%20Hate/r/45](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_14%3B%20Letting%20Go%20of%20Hate/r/45)
 
 
-לפני כמה שנים ישבתי במחלקה לטיפול נמרץ למרגלות מיטתו של צעיר שאך זה ניצל ממוות. הצעיר, בחור ישיבה בן עשרים מצפון אנגליה, ישב באוטובוס בלונדון ולמד מתוך כרך תלמוד, ומחבל התנפל עליו ודקר אותו עשרים ושתיים פעם. כשהתוקף נעצר הוא אמר לשוטרים: ״ישראל היא רוצחת... לכן דקרתי אותו״.¹². התקפה ללא התגרות מוקדמת נגד תלמיד חף מפשע, אפילו לא ישראלי ולא ציוני, פשוט יהודי — מתורצת כהגנה עצמית.
+לפני כמה שנים ישבתי במחלקה לטיפול נמרץ למרגלות מיטתו של צעיר שאך זה ניצל ממוות. הצעיר, בחור ישיבה בן עשרים מצפון אנגליה, ישב באוטובוס בלונדון ולמד מתוך כרך תלמוד, ומחבל התנפל עליו ודקר אותו עשרים ושתיים פעם. כשהתוקף נעצר הוא אמר לשוטרים: ״ישראל היא רוצחת... לכן דקרתי אותו״.¹² התקפה ללא התגרות מוקדמת נגד תלמיד חף מפשע, אפילו לא ישראלי ולא ציוני, פשוט יהודי — מתורצת כהגנה עצמית.
 
 footnotes:
-¹² Phyllis Chesler, The New Anti-Semitism: The Current Crisis and What We Must Do About It, San Francisco, Jossey-Bass, 2003, p. 105
+¹² Phyllis Chesler, The New Anti-Semitism: The Current Crisis and What We Must Do About It, San Francisco, Jossey-Bass, 2003, p. 105.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 14; Letting Go of Hate 46
@@ -8017,10 +8016,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_15%3B%20The%20Will%20to%20Power%20or%20the%20Will%20to%20Life/r/21](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_15%3B%20The%20Will%20to%20Power%20or%20the%20Will%20to%20Life/r/21)
 
 
-עם אבדן אמונתו הדתית, החל המערב לאבד גם את האידיאלים שהשרו עליו רוח אלטרואיסטית: יראת הכבוד, הנאמנות, כבוד האדם, המלחמה בעוני, שירות הציבור, האחריות הקולקטיבית, הזהות הלאומית והכבוד לערכים דתיים שאין עמו ויתור על חופש המצפון ועל אפשרות קיומן של אמונות רבות זו לצד זו. כיום נראית הפוליטיקה במערב כמי שנטשה כל חזון שמעבר למנטרה ״חופש ודמוקרטיה״ ולחישובי עלות-תועלת של מסים לעומת שירותים לאזרח. לנוכח תרבות האינדיבידואליזם והנהנתנות, אין זה מפתיע שרדיקלים צעירים, הלהוטים לשנות את העולם, מחפשים נתיבים אחרים לבטא בהם את האלטרואיזם שלהם, אפילו אם נתיבים אלו מתפתלים במחוזות ברוטליים וברבריים. ״מעשה השלילה העצמית נתפס כאילו הוא נותן לנו את הזכות להיות קשוחים ואכזרים כלפי אחרים״, כתב אריק הופר בספרו **המאמין האמיתי**.⁴. אלטרואיזם המוכוון שלא כראוי יכול להוביל לרוע: זו התזה של סִפרנו. ועל כן חייב המערב לשקם את האידיאלים שלו.
+עם אבדן אמונתו הדתית, החל המערב לאבד גם את האידיאלים שהשרו עליו רוח אלטרואיסטית: יראת הכבוד, הנאמנות, כבוד האדם, המלחמה בעוני, שירות הציבור, האחריות הקולקטיבית, הזהות הלאומית והכבוד לערכים דתיים שאין עמו ויתור על חופש המצפון ועל אפשרות קיומן של אמונות רבות זו לצד זו. כיום נראית הפוליטיקה במערב כמי שנטשה כל חזון שמעבר למנטרה ״חופש ודמוקרטיה״ ולחישובי עלות-תועלת של מסים לעומת שירותים לאזרח. לנוכח תרבות האינדיבידואליזם והנהנתנות, אין זה מפתיע שרדיקלים צעירים, הלהוטים לשנות את העולם, מחפשים נתיבים אחרים לבטא בהם את האלטרואיזם שלהם, אפילו אם נתיבים אלו מתפתלים במחוזות ברוטליים וברבריים. ״מעשה השלילה העצמית נתפס כאילו הוא נותן לנו את הזכות להיות קשוחים ואכזרים כלפי אחרים״, כתב אריק הופר בספרו **המאמין האמיתי**.⁴ אלטרואיזם המוכוון שלא כראוי יכול להוביל לרוע: זו התזה של סִפרנו. ועל כן חייב המערב לשקם את האידיאלים שלו.
 
 footnotes:
-⁴ Eric Hoffer, The True Believer: Thoughts on the Nature of Mass Movements, London, Secker and Warburg, 1952, p. 103
+⁴ Eric Hoffer, The True Believer: Thoughts on the Nature of Mass Movements, London, Secker and Warburg, 1952, p. 103.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 15; The Will to Power or the Will to Life 22
@@ -8202,10 +8201,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_15%3B%20The%20Will%20to%20Power%20or%20the%20Will%20to%20Life/r/43](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_15%3B%20The%20Will%20to%20Power%20or%20the%20Will%20to%20Life/r/43)
 
 
-עלינו גם לעמוד על העיקרון המוסרי הפשוט מכולם, הראשון (כזכור מפרק ב) שאושש בהדמיית מחשב: עקרון האלטרואיזם ההדדי, ״מידה כנגד מידה״. הוא אומר: כפי שתנהג באחרים, הם ינהגו בך. **אם רצונך שיכבדוך, מחובתך לכבד אחרים. אם רצונך שינהגו כלפיך בסובלנות, הפגן סובלנות גם אתה. אם אינך רוצה להיפגע, אל תפְגע**. כדברי ג׳ון לוק, ״אין זה מתקבל על הדעת כי מי שנהנה בעצמו מחופש דת לא יכיר בעיקרון שאסור לרדוף את הזולת או להציק לו בשל מחלוקת דתית״.⁵. לו היה עיקרון זה, ואפילו הוא לבדו, מיושם כראוי, די היה בכך כדי לחסל בעריסתה את תופעת מסיתי השנאה הרדיקלים ששיבשו את דעתם של המוני צעירים מערביים נוחים להשפעה והפכו אותם לרוצחים בשם אלוהים.
+עלינו גם לעמוד על העיקרון המוסרי הפשוט מכולם, הראשון (כזכור מפרק ב) שאושש בהדמיית מחשב: עקרון האלטרואיזם ההדדי, ״מידה כנגד מידה״. הוא אומר: כפי שתנהג באחרים, הם ינהגו בך. **אם רצונך שיכבדוך, מחובתך לכבד אחרים. אם רצונך שינהגו כלפיך בסובלנות, הפגן סובלנות גם אתה. אם אינך רוצה להיפגע, אל תפְגע**. כדברי ג׳ון לוק, ״אין זה מתקבל על הדעת כי מי שנהנה בעצמו מחופש דת לא יכיר בעיקרון שאסור לרדוף את הזולת או להציק לו בשל מחלוקת דתית״.⁵ לו היה עיקרון זה, ואפילו הוא לבדו, מיושם כראוי, די היה בכך כדי לחסל בעריסתה את תופעת מסיתי השנאה הרדיקלים ששיבשו את דעתם של המוני צעירים מערביים נוחים להשפעה והפכו אותם לרוצחים בשם אלוהים.
 
 footnotes:
-⁵ John Locke, Political Essays, Cambridge University Press, 1997, p. 152
+⁵ John Locke, Political Essays, Cambridge University Press, 1997, p. 152.
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 15; The Will to Power or the Will to Life 44
@@ -8256,10 +8255,10 @@ footnotes:
 [https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_15%3B%20The%20Will%20to%20Power%20or%20the%20Will%20to%20Life/r/49](https://torahapp.org/share/book/Not%20in%20God%27s%20Name%3B%20Confronting%20Religious%20Violence/s/III%3B%20The%20Open%20Heart,_15%3B%20The%20Will%20to%20Power%20or%20the%20Will%20to%20Life/r/49)
 
 
-הטרור הוא האלילות בהתגלמותה. שפתו היא שפת הכוח, ועל דגלו חרות חיסולם של נושאי דגלים אחרים. זוהי הצורה הקדומה והפרימיטיבית ביותר של יישוב סכסוכים. זו הייתה דרכו של קין. אם יש בעולם דבר אחד רע, הרי זה הטרור. בפיגועי ההתאבדות וביתר מתקפות הטרור הקרבנות נבחרים באקראי, בשרירות ובלא הבחנה. טרוריסטים, כותב מייקל וולצר, ״דומים לרוצחים הנתונים באמוק, למעט העובדה שהאמוק שלהם אינו רק ביטוי לזעם או לטירוף; זעמם מכוון ומתוכנן. הוא מכוון אל פגיעוּת קולקטיבית: הורג את מי שהורג כדי להלך אימים על אחֵרים״.⁷ (להלן **מתווכחים על המלחמה**).
+הטרור הוא האלילות בהתגלמותה. שפתו היא שפת הכוח, ועל דגלו חרות חיסולם של נושאי דגלים אחרים. זוהי הצורה הקדומה והפרימיטיבית ביותר של יישוב סכסוכים. זו הייתה דרכו של קין. אם יש בעולם דבר אחד רע, הרי זה הטרור. בפיגועי ההתאבדות וביתר מתקפות הטרור הקרבנות נבחרים באקראי, בשרירות ובלא הבחנה. טרוריסטים, כותב מייקל וולצר, ״דומים לרוצחים הנתונים באמוק, למעט העובדה שהאמוק שלהם אינו רק ביטוי לזעם או לטירוף; זעמם מכוון ומתוכנן. הוא מכוון אל פגיעוּת קולקטיבית: הורג את מי שהורג כדי להלך אימים על אחֵרים״.⁷
 
 footnotes:
-⁷ Michael Walzer, Arguing about War, New Haven, Yale University Press, 2004, p. 51
+⁷ Michael Walzer, Arguing about War, New Haven, Yale University Press, 2004, p. 51 (להלן מתווכחים על המלחמה).
 
 
 ###### Not in God's Name; Confronting Religious Violence, III; The Open Heart, 15; The Will to Power or the Will to Life 50

@@ -383,10 +383,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/Introduction/r/40](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/Introduction/r/40)
 
 
-כשהמונותיאיזם נתן לחיים משמעות, הוא גאל אותם מידיה של הטרגדיה. היוונים הבינו את מושג הטרגדיה טוב יותר מכל תרבות לפניהם או אחריהם. ישראל הקדומה, אף על פי שהייתה מלומדת בייסורים, לא היה לה חוש טרגי. לא הייתה לה אפילו מילה שתבטא את המושג הזה. המונותיאיזם הוא תבוסתה הרעיונית של הטרגדיה בידי התקווה. עולם שאין בו אמונה דתית הוא עולם שאין בו בסיס בר־קיימא לתקווה. אופטימיות אולי יש בו, אך אופטימיות היא דבר אחר לגמרי מתקווה, ורדוד ממנה שבעתיים.³ New York, Harper, 2010. על ההבדל בין תקווה לאופטימיות ראה ספרי Jonathan Sacks, *From Optimism to Hope: Thoughts for the Day*, London, Continuum, 2004, ובקצרה, בעברית, בספרי **לרפא עולם שבור: החיים כקריאה לאחריות**, מאנגלית: צור ארליך, ירושלים: מגיד, 2010, עמ׳ 203.
+כשהמונותיאיזם נתן לחיים משמעות, הוא גאל אותם מידיה של הטרגדיה. היוונים הבינו את מושג הטרגדיה טוב יותר מכל תרבות לפניהם או אחריהם. ישראל הקדומה, אף על פי שהייתה מלומדת בייסורים, לא היה לה חוש טרגי. לא הייתה לה אפילו מילה שתבטא את המושג הזה. המונותיאיזם הוא תבוסתה הרעיונית של הטרגדיה בידי התקווה. עולם שאין בו אמונה דתית הוא עולם שאין בו בסיס בר־קיימא לתקווה. אופטימיות אולי יש בו, אך אופטימיות היא דבר אחר לגמרי מתקווה, ורדוד ממנה שבעתיים.³
 
 footnotes:
-³ ראה למשל Matt Ridley, The Rational Optimist: How Prosperity Evolves,
+³ ראה למשל Matt Ridley, The Rational Optimist: How Prosperity Evolves, New York, Harper, 2010. על ההבדל בין תקווה לאופטימיות ראה ספרי Jonathan Sacks, From Optimism to Hope: Thoughts for the Day, London, Continuum, 2004, ובקצרה, בעברית, בספרי לרפא עולם שבור: החיים כקריאה לאחריות, מאנגלית: צור ארליך, ירושלים: מגיד, 2010, עמ׳ 203.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, Introduction 41
@@ -474,10 +474,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/Introduction/r/51](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/Introduction/r/51)
 
 
-אנחנו יודעים שהעולם לא נוצר למעננו, ולא אנו למען העולם; שההיסטוריה שלנו אינה מספרת לנו שום סיפור שיש בו יד מכוונת, ושאין שום נקודת ייחוס מחוץ לעולם או מחוץ להיסטוריה שאנו יכולים לקוות לשאוב ממנה אישור למעשינו.⁴, Berkeley, University of California, 1993, p. 166.
+אנחנו יודעים שהעולם לא נוצר למעננו, ולא אנו למען העולם; שההיסטוריה שלנו אינה מספרת לנו שום סיפור שיש בו יד מכוונת, ושאין שום נקודת ייחוס מחוץ לעולם או מחוץ להיסטוריה שאנו יכולים לקוות לשאוב ממנה אישור למעשינו.⁴
 
 footnotes:
-⁴ Bernard Williams, Shame and Necessity
+⁴ Bernard Williams, Shame and Necessity, Berkeley, University of California, 1993, p. 166.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, Introduction 52
@@ -501,10 +501,10 @@ footnotes:
 אִם בְּסוּפָה חָרְפִּית יִבְעַר בָּאָח 
 אוֹ אִם בְּבֵית מִדּוֹת יֻצַּב לְתֶמֶךְ: 
 פּוֹעֵל שָׁחוּחַ בֵּין קִירוֹת זָרִים 
-בְּעוֹד מוֹלֶדֶת גִּדּוּלוֹ שׁוֹמֶמֶת.⁵, IV: 263–269 [תרגום השיר שלי, צ״א. כך הדבר בכל מקום שלא ציינתי בו את שם המתרגם ואת הפרטים הביבליוגרפיים של התרגום].
+בְּעוֹד מוֹלֶדֶת גִּדּוּלוֹ שׁוֹמֶמֶת.⁵
 
 footnotes:
-⁵ שם, עמ׳ 167. Pindar, Pythian Odes
+⁵ שם, עמ׳ 167. Pindar, Pythian Odes, IV: 263–269 [תרגום השיר שלי, צ״א. כך הדבר בכל מקום שלא ציינתי בו את שם המתרגם ואת הפרטים הביבליוגרפיים של התרגום].
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, Introduction 54
@@ -520,11 +520,11 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/Introduction/r/55](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/Introduction/r/55)
 
 
-פעם אחת ויחידה סר ברנרד אִתגר את אמונתי. הוא שאל, ״האם אינך מאמין שחובה על האדם לִחיות בתקופתו שלו?״ זו הייתה שאלה מרתקת, אופיינית לעומק מחשבתו. תשובתי הכנה הייתה ״לא״. הסכמתי עם ט״ס אליוט, שלחיות רק בתוך גבולות תקופתך הוא סוג של קרתנות.⁶, New York, Harcourt Brace Jovanovich, 1975, p. 130. עלינו לחיות לא **בתוך** העבר, אבל **אתו** ועם חכמתו. דומני שלאחר זמן ויליאמס הגיע לאותה מסקנה, משום שב**בושה והכרח**הוא כתב כי ״מבחינות רבות, אנחנו, במצבנו האתי הנוכחי, דומים לבני־האדם בעת העתיקה יותר מכפי שהייתה אומה מערבית כלשהי מאז ועד היום״.⁷, p. 167. גם הוא ביקש בסופו של דבר עצה מן העבר. למרות ההבדלים בינינו למדתי ממנו הרבה, גם על משמעות האמונה עצמה. אסביר זאת בפרק ד.
+פעם אחת ויחידה סר ברנרד אִתגר את אמונתי. הוא שאל, ״האם אינך מאמין שחובה על האדם לִחיות בתקופתו שלו?״ זו הייתה שאלה מרתקת, אופיינית לעומק מחשבתו. תשובתי הכנה הייתה ״לא״. הסכמתי עם ט״ס אליוט, שלחיות רק בתוך גבולות תקופתך הוא סוג של קרתנות.⁶ עלינו לחיות לא **בתוך** העבר, אבל **אתו** ועם חכמתו. דומני שלאחר זמן ויליאמס הגיע לאותה מסקנה, משום שב**בושה והכרח**הוא כתב כי ״מבחינות רבות, אנחנו, במצבנו האתי הנוכחי, דומים לבני־האדם בעת העתיקה יותר מכפי שהייתה אומה מערבית כלשהי מאז ועד היום״.⁷ גם הוא ביקש בסופו של דבר עצה מן העבר. למרות ההבדלים בינינו למדתי ממנו הרבה, גם על משמעות האמונה עצמה. אסביר זאת בפרק ד.
 
 footnotes:
-⁶ T. S. Eliot, “What Is a Classic?”, in Frank Kermode (ed.), Selected Prose of T. S. Eliot
-⁷ Williams, Shame and Necessity
+⁶ T. S. Eliot, “What Is a Classic?”, in Frank Kermode (ed.), Selected Prose of T. S. Eliot, New York, Harcourt Brace Jovanovich, 1975, p. 130.
+⁷ Williams, Shame and Necessity, p. 167.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, Introduction 56
@@ -669,10 +669,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/1](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/1)
 
 
-לדעת תשובה לשאלה ״מהי משמעות החיים האנושיים״, פירושו להיות דתי. (אלברט איינשטיין¹, New York, Dell Publishers, 1954, p. 11.)
+לדעת תשובה לשאלה ״מהי משמעות החיים האנושיים״, פירושו להיות דתי. (אלברט איינשטיין¹)
 
 footnotes:
-¹ Albert Einstein, Ideas and Opinions
+¹ Albert Einstein, Ideas and Opinions, New York, Dell Publishers, 1954, p. 11.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 1; The Meaning Seeking Animal 2
@@ -691,10 +691,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/3](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/3)
 
 
-להאמין באלוהים משמעו להבין את השאלה על משמעות החיים.להאמין באלוהים משמעו לראות שהעובדות בדבר העולם אינן סוף הסיפור. להאמין באלוהים משמעו למצוא שלחיים יש משמעות. (לודוויג ויטגנשטיין³, 2nd ed., trans. G. E. M. Anscombe, Chicago, University of Chicago Press, 1979, p. 74e.)
+להאמין באלוהים משמעו להבין את השאלה על משמעות החיים.להאמין באלוהים משמעו לראות שהעובדות בדבר העולם אינן סוף הסיפור. להאמין באלוהים משמעו למצוא שלחיים יש משמעות. (לודוויג ויטגנשטיין³)
 
 footnotes:
-³ Ludwig Wittgenstein, Notebooks, 1914–1916
+³ Ludwig Wittgenstein, Notebooks, 1914–1916, 2nd ed., trans. G. E. M. Anscombe, Chicago, University of Chicago Press, 1979, p. 74e.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 1; The Meaning Seeking Animal 4
@@ -702,10 +702,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/4](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/4)
 
 
-אחרי שנפענח את כל התעלומות ונאבד את כל המשמעות, נישאר לבד, על חוף שומם. (טום סטופארד ⁴, London, Faber and Faber, 1993, Act 2, scene 7.)
+אחרי שנפענח את כל התעלומות ונאבד את כל המשמעות, נישאר לבד, על חוף שומם. (טום סטופארד ⁴)
 
 footnotes:
-⁴ Tom Stoppard, Arcadia
+⁴ Tom Stoppard, Arcadia, London, Faber and Faber, 1993, Act 2, scene 7.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 1; The Meaning Seeking Animal 5
@@ -889,10 +889,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/27](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/27)
 
 
-יהיו אלה שיאמרו שמעבר לעובדות ולהסבר העובדות אין שום משמעות. יהיו אחרים שיאמרו שיש. העולם לא הגיע אלינו עם תגית המציינת את הכוונה שמאחוריו. לאמידתה של כוונה זו הקדישה האנושות במשך מאות רבות את מרב חכמתה, ענוותנותה וניסיונה. לשם ביטויה נדרשים מוסיקה ואמנות, פולחנים וחגים. אבל לומר ״מה שישנו ישנו, ואין שום סיבה אחרת לכך״ הוא להמית בטרם עת את הנטייה האנושית לִשאול ולשאול ולעולם לא לנוח על זרי הדפנה של התשובה ״ככה זה״.⁵, Oxford, Oxford University Press, 2010, p. 8. הסקרנות מוליכה אל המדע, אבל היא מוליכה גם לשאלות שהמדע אינו יכול לענות עליהן.
+יהיו אלה שיאמרו שמעבר לעובדות ולהסבר העובדות אין שום משמעות. יהיו אחרים שיאמרו שיש. העולם לא הגיע אלינו עם תגית המציינת את הכוונה שמאחוריו. לאמידתה של כוונה זו הקדישה האנושות במשך מאות רבות את מרב חכמתה, ענוותנותה וניסיונה. לשם ביטויה נדרשים מוסיקה ואמנות, פולחנים וחגים. אבל לומר ״מה שישנו ישנו, ואין שום סיבה אחרת לכך״ הוא להמית בטרם עת את הנטייה האנושית לִשאול ולשאול ולעולם לא לנוח על זרי הדפנה של התשובה ״ככה זה״.⁵ הסקרנות מוליכה אל המדע, אבל היא מוליכה גם לשאלות שהמדע אינו יכול לענות עליהן.
 
 footnotes:
-⁵ תומס נייגל, פילוסוף חילוני, ניסח זאת היטב. כמענה לאלה האומרים שהעולם קיים רק משום שהוא קיים הוא כתב כי ״בעיניי זו נראתה תמיד התחמקות. תשובה כזאת דורשת שנניח לשאלה הגדולה ביותר שטרם ניתנה לה תשובה—ובעצם, שננטוש אותה בלתי־נשאלת, משל אינה קיימת כלל. אבל היא קיימת: זאת השאלה ׳מה אני עושה כאן?׳ והיא אינה מסתלקת גם כשהמדע יורש את מקומה של השקפת העולם הדתית״. Thomas Nagel, Secular Philosophy and the Religious Temperament: Essays 2002–2008
+⁵ תומס נייגל, פילוסוף חילוני, ניסח זאת היטב. כמענה לאלה האומרים שהעולם קיים רק משום שהוא קיים הוא כתב כי ״בעיניי זו נראתה תמיד התחמקות. תשובה כזאת דורשת שנניח לשאלה הגדולה ביותר שטרם ניתנה לה תשובה—ובעצם, שננטוש אותה בלתי־נשאלת, משל אינה קיימת כלל. אבל היא קיימת: זאת השאלה ׳מה אני עושה כאן?׳ והיא אינה מסתלקת גם כשהמדע יורש את מקומה של השקפת העולם הדתית״. Thomas Nagel, Secular Philosophy and the Religious Temperament: Essays 2002–2008, Oxford, Oxford University Press, 2010, p. 8.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 1; The Meaning Seeking Animal 28
@@ -916,10 +916,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/30](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/30)
 
 
-האדם חייב להתעורר סוף־סוף מחלומו בן האלף, ולגלות את בדידותו המוחלטת, את בידודו היסודי. הוא חייב להבין שכמו צועני, הוא חי על גבולו של עולם זר, עולם חירש למוסיקה שלו, עולם אדיש לתקוותיו ממש כשם שהוא אדיש לייסוריו ולעוונותיו.⁶, New York, Vintage, 1972, p. 160.
+האדם חייב להתעורר סוף־סוף מחלומו בן האלף, ולגלות את בדידותו המוחלטת, את בידודו היסודי. הוא חייב להבין שכמו צועני, הוא חי על גבולו של עולם זר, עולם חירש למוסיקה שלו, עולם אדיש לתקוותיו ממש כשם שהוא אדיש לייסוריו ולעוונותיו.⁶
 
 footnotes:
-⁶ Jacques Monod, Chance and Necessity: An Essay on the Natural Philosophy of Modern Biology
+⁶ Jacques Monod, Chance and Necessity: An Essay on the Natural Philosophy of Modern Biology, New York, Vintage, 1972, p. 160.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 1; The Meaning Seeking Animal 31
@@ -935,10 +935,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/32](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/32)
 
 
-אנו, בני־האדם, כמעט חסרי אונים לנוכח הפיתוי להאמין שיש לנו איזו זיקה מיוחדת ליקום, שחיינו אינם רק תוצר מבדח למדי של שרשרת מקרים שתחילתה בשלוש הדקות הראשונות להיווצרות היקום, אלא איכשהו היינו שם כבר בהתחלה… קשה עד מאוד להכיר בכך שכל זה אינו אלא פירור זערורי בתוך יקום עצום וזר…קשה אפילו יותר מכך להכיר בכך שהיקום העכשווי הזה התפתח מתוך מצב עניינים מוקדם שאין לנו מילים שתבענה את נכריותו, והוא עתיד להיכחד אל תוך קור לאין־קץ או להט בלתי־נסבל. ככל שהיקום נראה מובן, כך הוא נראה סתמי.⁷, New York, Basic, 1977, pp. 154–155.
+אנו, בני־האדם, כמעט חסרי אונים לנוכח הפיתוי להאמין שיש לנו איזו זיקה מיוחדת ליקום, שחיינו אינם רק תוצר מבדח למדי של שרשרת מקרים שתחילתה בשלוש הדקות הראשונות להיווצרות היקום, אלא איכשהו היינו שם כבר בהתחלה… קשה עד מאוד להכיר בכך שכל זה אינו אלא פירור זערורי בתוך יקום עצום וזר…קשה אפילו יותר מכך להכיר בכך שהיקום העכשווי הזה התפתח מתוך מצב עניינים מוקדם שאין לנו מילים שתבענה את נכריותו, והוא עתיד להיכחד אל תוך קור לאין־קץ או להט בלתי־נסבל. ככל שהיקום נראה מובן, כך הוא נראה סתמי.⁷
 
 footnotes:
-⁷ Steven Weinberg, The First Three Minutes: A Modern View of the Origin of the Universe
+⁷ Steven Weinberg, The First Three Minutes: A Modern View of the Origin of the Universe, New York, Basic, 1977, pp. 154–155.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 1; The Meaning Seeking Animal 33
@@ -970,10 +970,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/36](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/36)
 
 
-שהאדם הוא תוצר של גורמים שלא הייתה להם שום ידיעה מוקדמת על המטרה שהם הובילו אליה; שמוצאו וצמיחתו, תקוותיו ופחדיו, אהבותיו ואמונותיו, אינם אלא תוצאה של יחסי־מיקום מקריים בין אטומים; ששום להט, שום גבורה, שום עוצמה של הגות ורגש, אינם יכולים לחלץ את חייו של אדם מסופיותם; שכל עמלם של הדורות, כל המסירות, כל ההשראה, כל בוהַק הצהריים של גאון האדם, כולם נחרץ גורלם להיכחד במותה הכביר של מערכת השמש, ושהיכַל הישגיו של האדם ייקבר בסופו של דבר מהמסד עד הטפחות תחת עיי החרבות של היקום — כל הדברים הללו, גם אם אינם עומדים מעל לכל ספק, עדיין הם קרובים כל כך אל הוודאות הגמורה שאין תקומה לשום פילוסופיה המבקשת לדחות אותם. רק על גבי הפיגומים של האמיתות הללו, רק על יסודותיו האיתנים של הייאוש הנחרץ, אפשר לבנות בבטחה את ישועתה של הנפש.⁸, London, Routledge Classics, 2009, p. 39.
+שהאדם הוא תוצר של גורמים שלא הייתה להם שום ידיעה מוקדמת על המטרה שהם הובילו אליה; שמוצאו וצמיחתו, תקוותיו ופחדיו, אהבותיו ואמונותיו, אינם אלא תוצאה של יחסי־מיקום מקריים בין אטומים; ששום להט, שום גבורה, שום עוצמה של הגות ורגש, אינם יכולים לחלץ את חייו של אדם מסופיותם; שכל עמלם של הדורות, כל המסירות, כל ההשראה, כל בוהַק הצהריים של גאון האדם, כולם נחרץ גורלם להיכחד במותה הכביר של מערכת השמש, ושהיכַל הישגיו של האדם ייקבר בסופו של דבר מהמסד עד הטפחות תחת עיי החרבות של היקום — כל הדברים הללו, גם אם אינם עומדים מעל לכל ספק, עדיין הם קרובים כל כך אל הוודאות הגמורה שאין תקומה לשום פילוסופיה המבקשת לדחות אותם. רק על גבי הפיגומים של האמיתות הללו, רק על יסודותיו האיתנים של הייאוש הנחרץ, אפשר לבנות בבטחה את ישועתה של הנפש.⁸
 
 footnotes:
-⁸ Bertrand Russell, “A Free Man’s Worship”, in The Basic Writings of Bertrand Russell
+⁸ Bertrand Russell, “A Free Man’s Worship”, in The Basic Writings of Bertrand Russell, London, Routledge Classics, 2009, p. 39.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 1; The Meaning Seeking Animal 37
@@ -1083,10 +1083,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/49](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_1%3B%20The%20Meaning%20Seeking%20Animal/r/49)
 
 
-כשהמונותיאיזם נתן לחיים משמעות, הוא גאל אותם מידיה של הטרגדיה. היוונים הבינו את מושג הטרגדיה טוב יותר מכל תרבות לפניהם או אחריהם. ישראל הקדומה, אף על פי שהייתה מלומדת בייסורים, לא היה לה חוש טרגי. לא הייתה לה אפילו מילה שתבטא את המושג הזה. המונותיאיזם הוא תבוסתה הרעיונית של הטרגדיה בידי התקווה. עולם שאין בו אמונה דתית הוא עולם שאין בו בסיס בר־קיימא לתקווה. אופטימיות אולי יש בו, אך אופטימיות היא דבר אחר לגמרי מתקווה, ורדוד ממנה שבעתיים. ¹⁰ New York, Harper, 2010. על ההבדל בין תקווה לאופטימיות ראה ספרי Jonathan Sacks, *From Optimism to Hope: Thoughts for the Day*, London, Continuum, 2004, ובקצרה, בעברית, בספרי **לרפא עולם שבור: החיים כקריאה לאחריות**, מאנגלית: צור ארליך, ירושלים: מגיד, 2010, עמ׳ 203.
+כשהמונותיאיזם נתן לחיים משמעות, הוא גאל אותם מידיה של הטרגדיה. היוונים הבינו את מושג הטרגדיה טוב יותר מכל תרבות לפניהם או אחריהם. ישראל הקדומה, אף על פי שהייתה מלומדת בייסורים, לא היה לה חוש טרגי. לא הייתה לה אפילו מילה שתבטא את המושג הזה. המונותיאיזם הוא תבוסתה הרעיונית של הטרגדיה בידי התקווה. עולם שאין בו אמונה דתית הוא עולם שאין בו בסיס בר־קיימא לתקווה. אופטימיות אולי יש בו, אך אופטימיות היא דבר אחר לגמרי מתקווה, ורדוד ממנה שבעתיים. ¹⁰
 
 footnotes:
-¹⁰ ראה למשל Matt Ridley, The Rational Optimist: How Prosperity Evolves,
+¹⁰ ראה למשל Matt Ridley, The Rational Optimist: How Prosperity Evolves, New York, Harper, 2010. על ההבדל בין תקווה לאופטימיות ראה ספרי Jonathan Sacks, From Optimism to Hope: Thoughts for the Day, London, Continuum, 2004, ובקצרה, בעברית, בספרי לרפא עולם שבור: החיים כקריאה לאחריות, מאנגלית: צור ארליך, ירושלים: מגיד, 2010, עמ׳ 203.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 1; The Meaning Seeking Animal 50
@@ -1172,10 +1172,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/2](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/2)
 
 
-המדע חוקר, הדת מפרשת… הדת והמדע הם שתי הֵמיספרות של המחשבה האנושית. (מרטין לותר קינג², VI: *Advocate of the Social Gospel: September 1948 – March 1963*, Berkeley, University of California Press, 2007, p. 108.)
+המדע חוקר, הדת מפרשת… הדת והמדע הם שתי הֵמיספרות של המחשבה האנושית. (מרטין לותר קינג²)
 
 footnotes:
-² Luther King and Susan Carson, The Papers of Martin Luther King, Jr.
+² Luther King and Susan Carson, The Papers of Martin Luther King, Jr., VI: Advocate of the Social Gospel: September 1948 – March 1963, Berkeley, University of California Press, 2007, p. 108.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 2; In Two Minds 3
@@ -1183,10 +1183,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/3](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/3)
 
 
-מִצֶּמֶד דְּבָרִים יִשְׁמְרֶנּוּ הַשֵּׁם: / מֵהַשְׁקָפָה יְחִידָה וּמִנְּיוּטוֹן הַיָּשֵׁן. (ויליאם בלייק³, London, Rupert Hart Davis, 1956, p. 79.)
+מִצֶּמֶד דְּבָרִים יִשְׁמְרֶנּוּ הַשֵּׁם: / מֵהַשְׁקָפָה יְחִידָה וּמִנְּיוּטוֹן הַיָּשֵׁן. (ויליאם בלייק³)
 
 footnotes:
-³ William Blake, letter to Thomas Butt, 22 November 1802, quoted in Geoffrey Keynes (ed.), The Letters of William Blake
+³ William Blake, letter to Thomas Butt, 22 November 1802, quoted in Geoffrey Keynes (ed.), The Letters of William Blake, London, Rupert Hart Davis, 1956, p. 79.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 2; In Two Minds 4
@@ -1218,10 +1218,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/7](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/7)
 
 
-אבל אפתח במה שהיה בשבילי רגע ה״אאוריקה!״. תגלית שנראית טריוויאלית להפליא, אך היא הדליקה אצלי רשת של חיבורים עצביים שכמה מהם אתאר בפרק זה. וזו התגלית: מערכות אלפבית נטולות אותיות תנועה, כגון הכתב העברי והכתב הערבי, נכתבות מימין לשמאל; מערכות אלפבית שיש בהן אותיות תנועה, כגון זו המשמשת את האנגלית, נכתבות משמאל לימין.⁴, Berlin, Springer-Verlag, 1988; Robert Ornstein, *The Right Mind: Making Sense of the Hemispheres*, New York, Harcourt Brace, 1997, pp. 26–42; Iain McGilchrist, *The Master and His Emissary: The Divided Brain and the Making of the Western World*, New Haven, Yale University Press, 2009, pp. 276–279. למראית עין, לא בדיוק התגלית שתשנה את העולם. אבל הבה נשעה את השיפוט המוקדם שלנו, ונסביר את חשיבותה.
+אבל אפתח במה שהיה בשבילי רגע ה״אאוריקה!״. תגלית שנראית טריוויאלית להפליא, אך היא הדליקה אצלי רשת של חיבורים עצביים שכמה מהם אתאר בפרק זה. וזו התגלית: מערכות אלפבית נטולות אותיות תנועה, כגון הכתב העברי והכתב הערבי, נכתבות מימין לשמאל; מערכות אלפבית שיש בהן אותיות תנועה, כגון זו המשמשת את האנגלית, נכתבות משמאל לימין.⁴ למראית עין, לא בדיוק התגלית שתשנה את העולם. אבל הבה נשעה את השיפוט המוקדם שלנו, ונסביר את חשיבותה.
 
 footnotes:
-⁴ ראה Derrick De Kerckhove and Charles J. Lumsden, The Alphabet and the Brain: The Lateralization of Writing
+⁴ ראה Derrick De Kerckhove and Charles J. Lumsden, The Alphabet and the Brain: The Lateralization of Writing, Berlin, Springer-Verlag, 1988; Robert Ornstein, The Right Mind: Making Sense of the Hemispheres, New York, Harcourt Brace, 1997, pp. 26–42; Iain McGilchrist, The Master and His Emissary: The Divided Brain and the Making of the Western World, New Haven, Yale University Press, 2009, pp. 276–279.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 2; In Two Minds 8
@@ -1288,10 +1288,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/15](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/15)
 
 
-ייחודו של האלפבית הוא שהוא הומצא רק פעם אחת. כל מערכות האלפבית הן צאצאיות ישירות או עקיפות של אותה מערכת ראשונה, שהשתמשו בה אנשים שחיו באזור המוכר היום כארץ ישראל: העברים ואולי עובדים־נודדים אחרים, הכנענים, הפיניקים וכן הלאה. המילה הבינלאומית ״אלפבית״ עצמה מאותתת שכך הדבר, שהרי אלף ובית הן שמות שתי האותיות העבריות הראשונות. לאלפביתים הראשונים לא היו אותיות תנועה, והם נכתבו מימין לשמאל.⁶, London, Thames and Hudson, 1962; *The Alphabet: A Key to the History of Mankind*, London, Hutchinson, 1968; *The Story of the Aleph Beth*, New York, Yoseloff, 1958. עוד ראה David Sacks, *The Alphabet: Unravelling the Mystery of the Alphabet from A to Z*, London, Hutchinson, 2003 וכן ספרו המרתק של דייוויד שליין David Shlain, *The Alphabet versus the Goddess: Male Words and Female Images*, London, Penguin, 2000.
+ייחודו של האלפבית הוא שהוא הומצא רק פעם אחת. כל מערכות האלפבית הן צאצאיות ישירות או עקיפות של אותה מערכת ראשונה, שהשתמשו בה אנשים שחיו באזור המוכר היום כארץ ישראל: העברים ואולי עובדים־נודדים אחרים, הכנענים, הפיניקים וכן הלאה. המילה הבינלאומית ״אלפבית״ עצמה מאותתת שכך הדבר, שהרי אלף ובית הן שמות שתי האותיות העבריות הראשונות. לאלפביתים הראשונים לא היו אותיות תנועה, והם נכתבו מימין לשמאל.⁶
 
 footnotes:
-⁶ ראה ספריו של יוסף נווה אותיות ותולדותיהן, ירושלים: כתר, 1979, וראשית תולדותיו של האלפבית: מבוא לאפיגרפיה ולפליאוגרפיה שמית־מערבית, ירושלים: מאגנס, תשמ״ט. כן ראה ספריו של דייוויד דירינג׳ר: David Diringer, Writing
+⁶ ראה ספריו של יוסף נווה אותיות ותולדותיהן, ירושלים: כתר, 1979, וראשית תולדותיו של האלפבית: מבוא לאפיגרפיה ולפליאוגרפיה שמית־מערבית, ירושלים: מאגנס, תשמ״ט. כן ראה ספריו של דייוויד דירינג׳ר: David Diringer, Writing, London, Thames and Hudson, 1962; The Alphabet: A Key to the History of Mankind, London, Hutchinson, 1968; The Story of the Aleph Beth, New York, Yoseloff, 1958. עוד ראה David Sacks, The Alphabet: Unravelling the Mystery of the Alphabet from A to Z, London, Hutchinson, 2003 וכן ספרו המרתק של דייוויד שליין David Shlain, The Alphabet versus the Goddess: Male Words and Female Images, London, Penguin, 2000.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 2; In Two Minds 16
@@ -1339,11 +1339,11 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/21](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/21)
 
 
-לאופן שאנו רושמים בו ומוסרים בו מידע יש השלכות עצומות על צורת החשיבה שלנו. בעודי כותב ספר זה מתפרסמים עוד ועוד מחקרים וספרים על הדרך שבה האינטרנט, גוגל, פייסבוק וטוויטר משנים את דרך החשיבה שלנו; ספרים הגדושים בצירופים כגון ״עומס יתר של מידע״, ״עודף קוגניטיבי״ ו״הפרעת קשב״.⁷, London, Atlantic, 2010; Richard Watson,*Future Minds: How the Digital Age Is Changing Our Minds, Why This Matters, and What We Can Do About It*, London, Nicholas Brealey Publishers, 2010; Clay Shirky, *Cognitive Surplus: Creativity and Generosity in a Connected Age*, New York, Penguin, 2010. ראה גם John G. Palfrey and Urs Gasser, *Born Digital: Understanding the First Generation of Digital Natives*, New York, Basic, 2008. כשטכנולוגיית המידע משתנה, משתנה גם צורת החשיבה שלנו. כניסוחו של וולטר ג׳ אוֹנג בדברו על המעבר מתרבות שבעל פה לתרבות שבכתב, ״הכתיבה בונה את ההכרה מחדש״.⁸, London, Routledge, 2002.
+לאופן שאנו רושמים בו ומוסרים בו מידע יש השלכות עצומות על צורת החשיבה שלנו. בעודי כותב ספר זה מתפרסמים עוד ועוד מחקרים וספרים על הדרך שבה האינטרנט, גוגל, פייסבוק וטוויטר משנים את דרך החשיבה שלנו; ספרים הגדושים בצירופים כגון ״עומס יתר של מידע״, ״עודף קוגניטיבי״ ו״הפרעת קשב״.⁷ כשטכנולוגיית המידע משתנה, משתנה גם צורת החשיבה שלנו. כניסוחו של וולטר ג׳ אוֹנג בדברו על המעבר מתרבות שבעל פה לתרבות שבכתב, ״הכתיבה בונה את ההכרה מחדש״.⁸
 
 footnotes:
-⁷ Nicholas G. Carr, The Shallows: How the Internet Is Changing the Way We Think, Read and Remember
-⁸ Walter J. Ong, Orality and Literacy: The Technologizing of the Word
+⁷ Nicholas G. Carr, The Shallows: How the Internet Is Changing the Way We Think, Read and Remember, London, Atlantic, 2010; Richard Watson,Future Minds: How the Digital Age Is Changing Our Minds, Why This Matters, and What We Can Do About It, London, Nicholas Brealey Publishers, 2010; Clay Shirky, Cognitive Surplus: Creativity and Generosity in a Connected Age, New York, Penguin, 2010. ראה גם John G. Palfrey and Urs Gasser, Born Digital: Understanding the First Generation of Digital Natives, New York, Basic, 2008.
+⁸ Walter J. Ong, Orality and Literacy: The Technologizing of the Word, London, Routledge, 2002.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 2; In Two Minds 22
@@ -1386,11 +1386,11 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/26](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/26)
 
 
-אני מבקש לקחת אתכם עכשיו לסיור בכמה אזורי נוף, שונים זה מזה, שימחישו את ההבדל בין שני סגנונות החשיבה. זכרו נא שאינני מפעיל שום שיפוט ערכי. לִשאול איזו מחצית־מוח חשובה יותר, הימנית או השמאלית, הרי זה כמו לשאול איזה חדר בלב חשוב יותר, הימני או השמאלי. אנחנו זקוקים לשניהם. האי־סימטריה בין מחציות המוח היא מאפיין ביולוגי של בני־האדם ושל מינים נוספים, ופירושו של דבר הוא שיש באי־סימטריה הזאת יתרון הסתגלותי חיוני. נוסף על כך, יש לזכור שהדיבור הדיכוטומי על תפקוד מחציות המוח הוא הכללה לשם פישוט, ושלמעשה הדברים מורכבים הרבה יותר. עוד מראשית הניסויים בטכנולוגיית PET, המדמה את פעילות המוח, בשנות השמונים, אנחנו יודעים שאפילו פעילות מוחית פשוטה, כגון יצירת החיבור בין המילה ״כיסא״ למילה ״יושב״, מתרחשת בשתי מחציות המוח גם יחד. המחקר המדעי גם התוודע לגמישות המדהימה של המוח.¹⁰ ילדים שאיבדו המיספרה שלמה מסוגלים במקרים רבים לנהל חיים נורמליים מלאים, למעט ליקויים קלים בראייה ההיקפית ובמוטוריקה העדינה.¹¹, London, HarperPress, 2009.
+אני מבקש לקחת אתכם עכשיו לסיור בכמה אזורי נוף, שונים זה מזה, שימחישו את ההבדל בין שני סגנונות החשיבה. זכרו נא שאינני מפעיל שום שיפוט ערכי. לִשאול איזו מחצית־מוח חשובה יותר, הימנית או השמאלית, הרי זה כמו לשאול איזה חדר בלב חשוב יותר, הימני או השמאלי. אנחנו זקוקים לשניהם. האי־סימטריה בין מחציות המוח היא מאפיין ביולוגי של בני־האדם ושל מינים נוספים, ופירושו של דבר הוא שיש באי־סימטריה הזאת יתרון הסתגלותי חיוני. נוסף על כך, יש לזכור שהדיבור הדיכוטומי על תפקוד מחציות המוח הוא הכללה לשם פישוט, ושלמעשה הדברים מורכבים הרבה יותר. עוד מראשית הניסויים בטכנולוגיית PET, המדמה את פעילות המוח, בשנות השמונים, אנחנו יודעים שאפילו פעילות מוחית פשוטה, כגון יצירת החיבור בין המילה ״כיסא״ למילה ״יושב״, מתרחשת בשתי מחציות המוח גם יחד. המחקר המדעי גם התוודע לגמישות המדהימה של המוח.¹⁰ ילדים שאיבדו המיספרה שלמה מסוגלים במקרים רבים לנהל חיים נורמליים מלאים, למעט ליקויים קלים בראייה ההיקפית ובמוטוריקה העדינה.¹¹
 
 footnotes:
 ¹⁰ נורמן דוידג׳, המוח הגמיש: סיפורים של ניצחון אישי מקו החזית של חקר המוח, מאנגלית: חנה עמית, ירושלים: כתר, 2009. לתיאור מרגש של אישה שחזרה לתפקוד מלא לאחר שבץ קשה ששיתק את כל מוחה השמאלי, ראה ג׳יל בולטה טיילור, התקף התובנה שלי: סיפור אמיתי, מאנגלית: נעמי כרמל, בן שמן: מודן, 2010.
-¹¹ James Le Fanu, Why Us? How Science Rediscovered the Mystery of Ourselves
+¹¹ James Le Fanu, Why Us? How Science Rediscovered the Mystery of Ourselves, London, HarperPress, 2009.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 2; In Two Minds 27
@@ -1460,10 +1460,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/34](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/34)
 
 
-אכן, שוב: יוון הקדומה מול ישראל הקדומה. התזה של גיליגן עוררה מחלוקת,¹⁴, 55.3, 1984, p. 677; Sara Jaffee and Janet Shibley Hyde, “Gender Differences in Moral Orientation: A Meta-analysis”, *Psychological Bulletin*, 126.5, 2000, pp. 703–726; Christina Hoff Sommers, *The War against Boys: How Misguided Feminism Is Harming Our Young Men*, New York, Simon & Schuster, 2000. וכמוה עורר מחלוקת כל מחקר אחר, כמעט, המייחס הבדל בין־מגדרי לביולוגיה ולא לתרבות. ואף על פי כן, סטיבן פינקר בספרו **הלוח החלק** מתעקש שישנם הבדלים כאלה, ושהם אוניברסליים, חוצי תרבויות. בכל חברה הגברים נוטים יותר להתחרות זה בזה באלימות, והנשים נוטות יותר לקיים יחסים חברתיים קרובים. נשים ״רגישות יותר לקולות ולריחות, תפיסת העומק שלהן טובה יותר, הן מתאימות צורות מהר יותר, והן הרבה יותר טובות בקריאת הבעות פנים ושפת גוף״ מגברים. גברים ״נכונים יותר לסכן את חייהם ואת גופם למען סטטוס, תשומת לב ותגמולים מפוקפקים אחרים״. וכן הלאה.¹⁵
+אכן, שוב: יוון הקדומה מול ישראל הקדומה. התזה של גיליגן עוררה מחלוקת,¹⁴ וכמוה עורר מחלוקת כל מחקר אחר, כמעט, המייחס הבדל בין־מגדרי לביולוגיה ולא לתרבות. ואף על פי כן, סטיבן פינקר בספרו **הלוח החלק** מתעקש שישנם הבדלים כאלה, ושהם אוניברסליים, חוצי תרבויות. בכל חברה הגברים נוטים יותר להתחרות זה בזה באלימות, והנשים נוטות יותר לקיים יחסים חברתיים קרובים. נשים ״רגישות יותר לקולות ולריחות, תפיסת העומק שלהן טובה יותר, הן מתאימות צורות מהר יותר, והן הרבה יותר טובות בקריאת הבעות פנים ושפת גוף״ מגברים. גברים ״נכונים יותר לסכן את חייהם ואת גופם למען סטטוס, תשומת לב ותגמולים מפוקפקים אחרים״. וכן הלאה.¹⁵
 
 footnotes:
-¹⁴ Lawrence J. Walker, “Sex Differences in the Development of Moral Reasoning: A Critical Review”, Child Development
+¹⁴ Lawrence J. Walker, “Sex Differences in the Development of Moral Reasoning: A Critical Review”, Child Development, 55.3, 1984, p. 677; Sara Jaffee and Janet Shibley Hyde, “Gender Differences in Moral Orientation: A Meta-analysis”, Psychological Bulletin, 126.5, 2000, pp. 703–726; Christina Hoff Sommers, The War against Boys: How Misguided Feminism Is Harming Our Young Men, New York, Simon & Schuster, 2000.
 ¹⁵ סטיבן פינקר, הלוח החלק: על הכחשת טבעו המולד של האדם בימינו, מאנגלית: עמנואל לוטם, תל אביב: מטר, 2005, עמ׳ 361 (ולאורך הפרק ״מגדר״ כולו, עמ׳ 355–387).
 
 
@@ -1515,10 +1515,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/40](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/40)
 
 
-ג׳רום ברונר, יהודי אמריקני, הוא פסיכולוג קוגניטיבי ותיאורטיקן של החינוך, שבשלהי שנות החמישים היה שותף למהלך להחזרת הממד האנושי, המתבונן פנימה, הרפלקסיבי, אל הפסיכולוגיה. בימים ההם, פסיכולוגים שרצו לבסס את מעמדם המדעי נטו לעקוף את העיסוק במנגנוניה הפנימיים של התודעה, ולהתמקד במקום זאת בהתנהגות ניתנת לצפייה, בתבניות של גירוי ותגובה, או אפילו, בהשראת התפתחותו של מדע המחשב, ב״עיבוד מידע״. אלא שכל הדברים הללו מתעלמים מהמאפיין המרכזי של התודעה: מהדרך שבה היא שואפת לחלץ מהעולם משמעות. פעולותיה העיקריות של התודעה — האמונה, ההשתוקקות, ההתכוונות, הבחירה — נוגעות לדרך שהאדם מנסה לעמוד בה באינטראקציה עם העולם. ההתמקדות בהתנהגות החיצונית מחמיצה את מהותה ההתכוונותית של הפעולה. משימתם של ברונר ועמיתיו הייתה ״לכונן את המשמעות כמושג המרכזי של הפסיכולוגיה״ ולהבין את בני־האדם כבעלי חיים ״יוצרי משמעות״.¹⁷, Cambridge, Harvard University Press, 1994.
+ג׳רום ברונר, יהודי אמריקני, הוא פסיכולוג קוגניטיבי ותיאורטיקן של החינוך, שבשלהי שנות החמישים היה שותף למהלך להחזרת הממד האנושי, המתבונן פנימה, הרפלקסיבי, אל הפסיכולוגיה. בימים ההם, פסיכולוגים שרצו לבסס את מעמדם המדעי נטו לעקוף את העיסוק במנגנוניה הפנימיים של התודעה, ולהתמקד במקום זאת בהתנהגות ניתנת לצפייה, בתבניות של גירוי ותגובה, או אפילו, בהשראת התפתחותו של מדע המחשב, ב״עיבוד מידע״. אלא שכל הדברים הללו מתעלמים מהמאפיין המרכזי של התודעה: מהדרך שבה היא שואפת לחלץ מהעולם משמעות. פעולותיה העיקריות של התודעה — האמונה, ההשתוקקות, ההתכוונות, הבחירה — נוגעות לדרך שהאדם מנסה לעמוד בה באינטראקציה עם העולם. ההתמקדות בהתנהגות החיצונית מחמיצה את מהותה ההתכוונותית של הפעולה. משימתם של ברונר ועמיתיו הייתה ״לכונן את המשמעות כמושג המרכזי של הפסיכולוגיה״ ולהבין את בני־האדם כבעלי חיים ״יוצרי משמעות״.¹⁷
 
 footnotes:
-¹⁷ Jerome Bruner, Acts of Meaning
+¹⁷ Jerome Bruner, Acts of Meaning, Cambridge, Harvard University Press, 1994.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 2; In Two Minds 41
@@ -1526,10 +1526,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/41](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/41)
 
 
-אבן יסוד בתיאוריה של ברונר, שהוצגה בספרו **תודעות ממשיות, עולמות אפשריים**, היא ההבדל בין שני סוגים של הבנָיה מנטלית: **טיעון** ו**נראטיב**. אפשר להציג טענות, ואפשר לספר סיפור; שתי פעולות אלו שונות בשיטה, בהיגיון הפנימי ובמטרה. הטיעון מציג אמת שאפשר לוודא, ואילו הסיפור מתיימר רק להיות סביר, להיות דְמוי מציאות. לטיעון נלווים תיאוריה, ניתוח, לכידות לוגית ובדיקה אמפירית. לעומת זאת, הנראטיב מדבר אל הדמיון ואל הרגשות. הוא יוצק דרמה למצבים אנושיים מתקבלים על הדעת. הוא חוגג את מה שג׳יימס ג׳ויס כינה ״ההתגלויות של היומיומי״. הטיעון מתייחס לעקרונות האוניברסליים של הלוגיקה והמדע; הסיפור — לפרטים הייחודיים של החוויה האנושית. אפשר לבחון טיעון; אי־אפשר לבחון סיפור, ובכל זאת הוא עשוי לחשוף בפנינו אמיתות עמוקות.¹⁸, Cambridge, Harvard University Press, 1986.
+אבן יסוד בתיאוריה של ברונר, שהוצגה בספרו **תודעות ממשיות, עולמות אפשריים**, היא ההבדל בין שני סוגים של הבנָיה מנטלית: **טיעון** ו**נראטיב**. אפשר להציג טענות, ואפשר לספר סיפור; שתי פעולות אלו שונות בשיטה, בהיגיון הפנימי ובמטרה. הטיעון מציג אמת שאפשר לוודא, ואילו הסיפור מתיימר רק להיות סביר, להיות דְמוי מציאות. לטיעון נלווים תיאוריה, ניתוח, לכידות לוגית ובדיקה אמפירית. לעומת זאת, הנראטיב מדבר אל הדמיון ואל הרגשות. הוא יוצק דרמה למצבים אנושיים מתקבלים על הדעת. הוא חוגג את מה שג׳יימס ג׳ויס כינה ״ההתגלויות של היומיומי״. הטיעון מתייחס לעקרונות האוניברסליים של הלוגיקה והמדע; הסיפור — לפרטים הייחודיים של החוויה האנושית. אפשר לבחון טיעון; אי־אפשר לבחון סיפור, ובכל זאת הוא עשוי לחשוף בפנינו אמיתות עמוקות.¹⁸
 
 footnotes:
-¹⁸ Jerome Bruner, Actual Minds, Possible Worlds
+¹⁸ Jerome Bruner, Actual Minds, Possible Worlds, Cambridge, Harvard University Press, 1986.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 2; In Two Minds 42
@@ -1553,10 +1553,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/44](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/44)
 
 
-ההבדל בין התנהגות לפעולה מזכיר לנו דבר נוסף. נקודת השוני המכרעת בין בני־האדם ובין כל יתר בעלי החיים היא שאנחנו יוצרים משמעויות. השם שאנו נותנים למערכות משותפות של משמעויות הוא תרבות.¹⁹, Oxford and New York, Oxford University Press, 2005. כדי להבין את הפעולה האנושית עלינו להיות מסוגלים להבחין בין טבע לתרבות, ועל ידי כך בין מדעי הטבע למדעי הרוח. מערכות מסבירות טבע. סיפורים עוזרים לנו להבין את טבע האדם.
+ההבדל בין התנהגות לפעולה מזכיר לנו דבר נוסף. נקודת השוני המכרעת בין בני־האדם ובין כל יתר בעלי החיים היא שאנחנו יוצרים משמעויות. השם שאנו נותנים למערכות משותפות של משמעויות הוא תרבות.¹⁹ כדי להבין את הפעולה האנושית עלינו להיות מסוגלים להבחין בין טבע לתרבות, ועל ידי כך בין מדעי הטבע למדעי הרוח. מערכות מסבירות טבע. סיפורים עוזרים לנו להבין את טבע האדם.
 
 footnotes:
-¹⁹ Roy F. Baumeister, The Cultural Animal: Human Nature, Meaning, and Social Life
+¹⁹ Roy F. Baumeister, The Cultural Animal: Human Nature, Meaning, and Social Life, Oxford and New York, Oxford University Press, 2005.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 2; In Two Minds 45
@@ -1572,10 +1572,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/46](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/46)
 
 
-יש אמיתות שאפשר לבטא במערכות, אבל יש אמיתות אחרות שאפשר רק לספרן כסיפור. ישנו סוג של ידע שבשבילו דרוש ריחוק אובייקטיבי, אבל יש גם סוג אחר של ידע, שאפשר להגיע אליו רק בהתקרבות וחיבור: באמפתיה ובהזדהות עם אדם אחר. יש אמיתות הנכונות לכל הזמנים ולכל המקומות, אך ישנן אחרות שהן תלויות הקשר. יש אמיתות שאפשר לספרן בפרוזה, אבל לאחרות מתאימה רק השירה. בספר **צדק פואטי** מסבירה מרתה נוסבאום מדוע ראוי ששופטים יקראו ספרות יפה. רק בעזרת תרגול ההזדהות שעל דרך הדמיון, אומרת נוסבאום, יכולים שופטים לאזן בין האוניברסליות של החוק ובין הבנת המכלול האנושי של האדם הייחודי העומד על דוכן הנאשמים.²⁰, Boston, Beacon, 1995.
+יש אמיתות שאפשר לבטא במערכות, אבל יש אמיתות אחרות שאפשר רק לספרן כסיפור. ישנו סוג של ידע שבשבילו דרוש ריחוק אובייקטיבי, אבל יש גם סוג אחר של ידע, שאפשר להגיע אליו רק בהתקרבות וחיבור: באמפתיה ובהזדהות עם אדם אחר. יש אמיתות הנכונות לכל הזמנים ולכל המקומות, אך ישנן אחרות שהן תלויות הקשר. יש אמיתות שאפשר לספרן בפרוזה, אבל לאחרות מתאימה רק השירה. בספר **צדק פואטי** מסבירה מרתה נוסבאום מדוע ראוי ששופטים יקראו ספרות יפה. רק בעזרת תרגול ההזדהות שעל דרך הדמיון, אומרת נוסבאום, יכולים שופטים לאזן בין האוניברסליות של החוק ובין הבנת המכלול האנושי של האדם הייחודי העומד על דוכן הנאשמים.²⁰
 
 footnotes:
-²⁰ Martha Nussbaum, Poetic Justice: The Literary Imagination and Public Life
+²⁰ Martha Nussbaum, Poetic Justice: The Literary Imagination and Public Life, Boston, Beacon, 1995.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 2; In Two Minds 47
@@ -1607,10 +1607,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/50](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_2%3B%20In%20Two%20Minds/r/50)
 
 
-ניסיתי להראות בפרק זה את ההבדל התהומי שיש בין שתי צורות חשיבה שהמדע והדת הם נציגיהן המובהקים. **המדע מפרק דברים כדי להבין איך הם פועלים. הדת מצרפת דברים כדי להבין מה משמעותם.**הבדל יסודי זה, בין אטומיזציה לאינטגרציה, בין הסבר לפרשנות, בין הפרדה וניתוק לבין חיבור ואיחוי, נוגע בשורשי הזהות שלנו ודרך המחשבה שלנו. בסופו של דבר, זה ההבדל בין ידע בלתי־אישי ובין ידע אישי; בין הבנת דברים ובין הבנת אנשים.²¹, Chicago, University of Chicago Press, 1958; John Macmurray, *Persons in Relation*, Atlantic Highlands, Humanities International, 1991.
+ניסיתי להראות בפרק זה את ההבדל התהומי שיש בין שתי צורות חשיבה שהמדע והדת הם נציגיהן המובהקים. **המדע מפרק דברים כדי להבין איך הם פועלים. הדת מצרפת דברים כדי להבין מה משמעותם.**הבדל יסודי זה, בין אטומיזציה לאינטגרציה, בין הסבר לפרשנות, בין הפרדה וניתוק לבין חיבור ואיחוי, נוגע בשורשי הזהות שלנו ודרך המחשבה שלנו. בסופו של דבר, זה ההבדל בין ידע בלתי־אישי ובין ידע אישי; בין הבנת דברים ובין הבנת אנשים.²¹.
 
 footnotes:
-²¹ ראה Michael Polanyi, Personal Knowledge: Towards a Post-Critical Philosophy
+²¹ ראה Michael Polanyi, Personal Knowledge: Towards a Post-Critical Philosophy, Chicago, University of Chicago Press, 1958; John Macmurray, Persons in Relation, Atlantic Highlands, Humanities International, 1991
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 2; In Two Minds 51
@@ -1664,10 +1664,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/3](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/3)
 
 
-בכניסתם לעולמה של יוון, לממלכתו של אפלטון, יצקו הנוצרים הראשונים רעיונות מקראיים בתבניות יווניות שעיוותו לא פעם את משמעותם המקורית. (הרווי קוקס², New York, HarperOne, 2009, p. 221.)
+בכניסתם לעולמה של יוון, לממלכתו של אפלטון, יצקו הנוצרים הראשונים רעיונות מקראיים בתבניות יווניות שעיוותו לא פעם את משמעותם המקורית. (הרווי קוקס²)
 
 footnotes:
-² Harvey Cox, The Future of Faith
+² Harvey Cox, The Future of Faith, New York, HarperOne, 2009, p. 221.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 3; Diverging Paths 4
@@ -1691,10 +1691,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/6](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/6)
 
 
-לתרבות המערב שני הורים, שתי תרבויות־אם: יוון העתיקה וישראל הקדומה; ההלניזם מורשת אתונה וההבראיזם שהנחילה ירושלים. ההבדל ביניהן היה אחת המטפורות הגדולות של הכתיבה על תרבות במאה התשע־עשרה. הרדר והיינה כתבו עליו בגרמניה, רנאן בצרפת, ומתיו ארנולד, במסתו **תרבות ואנרכיה**, באנגליה.³, Chicago, University of Chicago Press, 1968; Heinrich Heine, *Sämtliche Werke*, Darmstadt, Wissenschaftliche Buchgesellschaft, 1992; Ernest Renan, *History of the People of Israel till the Time of King David*, Boston, Little, Brown, 1905; Matthew Arnold, *Culture and Anarchy*, Oxford, Oxford University Press, 2006; David J. Delaura, *Hebrew and Hellene in Victorian England: Newman, Arnold, and Pater*, Austin, University of Texas Press, 1969; Jacob Shavit, *Athens in Jerusalem: Classical Antiquity and Hellenism in the Making of the Modern Secular Jew*, London, Littman Library of Jewish Civilization, 1997. למבוא קצר ראה Tessa Rajak, “Jews and Greeks: The Invention and Exploitation of Polarities in the 19th Century”, in Tessa Rajak, *The Jewish Dialogue with Greece and Rome: Studies in Cultural and Social Interaction*, Leiden, Brill, 2001, pp. 535–557. אלו היו שתי התרבויות הראשונות שהתנתקו מהמיתוס, אך הן עשו זאת בדרכים שונות בתכלית: היוונים פנו אל נתיב הפילוסופיה והתבונה, והיהודים — אל המונותיאיזם וההתגלות.
+לתרבות המערב שני הורים, שתי תרבויות־אם: יוון העתיקה וישראל הקדומה; ההלניזם מורשת אתונה וההבראיזם שהנחילה ירושלים. ההבדל ביניהן היה אחת המטפורות הגדולות של הכתיבה על תרבות במאה התשע־עשרה. הרדר והיינה כתבו עליו בגרמניה, רנאן בצרפת, ומתיו ארנולד, במסתו **תרבות ואנרכיה**, באנגליה.³ אלו היו שתי התרבויות הראשונות שהתנתקו מהמיתוס, אך הן עשו זאת בדרכים שונות בתכלית: היוונים פנו אל נתיב הפילוסופיה והתבונה, והיהודים — אל המונותיאיזם וההתגלות.
 
 footnotes:
-³ Johann Gottfried Herder and Frank Edward Manuel, Reflections on the Philosophy of the History of Mankind
+³ Johann Gottfried Herder and Frank Edward Manuel, Reflections on the Philosophy of the History of Mankind, Chicago, University of Chicago Press, 1968; Heinrich Heine, Sämtliche Werke, Darmstadt, Wissenschaftliche Buchgesellschaft, 1992; Ernest Renan, History of the People of Israel till the Time of King David, Boston, Little, Brown, 1905; Matthew Arnold, Culture and Anarchy, Oxford, Oxford University Press, 2006; David J. Delaura, Hebrew and Hellene in Victorian England: Newman, Arnold, and Pater, Austin, University of Texas Press, 1969; Jacob Shavit, Athens in Jerusalem: Classical Antiquity and Hellenism in the Making of the Modern Secular Jew, London, Littman Library of Jewish Civilization, 1997. למבוא קצר ראה Tessa Rajak, “Jews and Greeks: The Invention and Exploitation of Polarities in the 19th Century”, in Tessa Rajak, The Jewish Dialogue with Greece and Rome: Studies in Cultural and Social Interaction, Leiden, Brill, 2001, pp. 535–557.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 3; Diverging Paths 7
@@ -1702,10 +1702,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/7](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/7)
 
 
-היו זמנים שהיחסים בין השתיים היו חמים. היהודים רחשו כבוד למדע היווני, ומנגד תלמידו של אריסטו תיאופראסטוס תיאר את היהודים כאומה של פילוסופים. אבל היו גם תקופות מתוחות, בייחוד כשיהודה הוכפפה לשלטון בית סלווקוס במאה השנייה לפנה״ס. אחד השליטים הסלווקים, אנטיוכוס הרביעי, ניסה לכפות על היהודים את התרבות ההלנית, אסר קיום מצוות יהודיות בפומבי והעמיד פסל של זאוס בבית המקדש. בעקבות זאת יצאו היהודים למלחמת חירות, שהניצחון בה מצוין עד היום בחג החנוכה. אלא שמאה שנים לאחר מכן פלשו לארץ כוחות רומיים בראשות פומפיוס, כבשו את ירושלים, וסיפחו את הממלכה החשמונאית לאימפריה הרומית.⁴, London, SCM Press, 1989; E. P. Sanders, *Judaism: Practice and Belief, 63 bce – 66 ce*, London, SCM Press, 1992; Louis H. Feldman, *Jew and Gentile in the Ancient World: Attitudes and Interactions from Alexander to Justinian*, Princeton, Princeton University Press, 1993; Lee I. Levine, *Judaism and Hellenism in Antiquity: Conflict or Confluence*, Seattle, University of Washington Press, 1998; Martin Goodman, *Jews in a Graeco-Roman World*, Oxford, Clarendon, 1998; Tessa Rajak, *The Jewish Dialogue with Greece and Rome: Studies in Cultural and Social Interaction*, Leiden, Brill, 2001.
+היו זמנים שהיחסים בין השתיים היו חמים. היהודים רחשו כבוד למדע היווני, ומנגד תלמידו של אריסטו תיאופראסטוס תיאר את היהודים כאומה של פילוסופים. אבל היו גם תקופות מתוחות, בייחוד כשיהודה הוכפפה לשלטון בית סלווקוס במאה השנייה לפנה״ס. אחד השליטים הסלווקים, אנטיוכוס הרביעי, ניסה לכפות על היהודים את התרבות ההלנית, אסר קיום מצוות יהודיות בפומבי והעמיד פסל של זאוס בבית המקדש. בעקבות זאת יצאו היהודים למלחמת חירות, שהניצחון בה מצוין עד היום בחג החנוכה. אלא שמאה שנים לאחר מכן פלשו לארץ כוחות רומיים בראשות פומפיוס, כבשו את ירושלים, וסיפחו את הממלכה החשמונאית לאימפריה הרומית.⁴
 
 footnotes:
-⁴ ספרות נרחבת עוסקת בנושאים אלו. ראה למשל Martin Hengel, The “Hellenization” of Judaea in the First Century after Christ
+⁴ ספרות נרחבת עוסקת בנושאים אלו. ראה למשל Martin Hengel, The “Hellenization” of Judaea in the First Century after Christ, London, SCM Press, 1989; E. P. Sanders, Judaism: Practice and Belief, 63 bce – 66 ce, London, SCM Press, 1992; Louis H. Feldman, Jew and Gentile in the Ancient World: Attitudes and Interactions from Alexander to Justinian, Princeton, Princeton University Press, 1993; Lee I. Levine, Judaism and Hellenism in Antiquity: Conflict or Confluence, Seattle, University of Washington Press, 1998; Martin Goodman, Jews in a Graeco-Roman World, Oxford, Clarendon, 1998; Tessa Rajak, The Jewish Dialogue with Greece and Rome: Studies in Cultural and Social Interaction, Leiden, Brill, 2001.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 3; Diverging Paths 8
@@ -1761,10 +1761,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/14](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/14)
 
 
-ניסיוני האישי מעמיד זאת, לגביי, מעל לכל ספק. אדם שבילה את רוב ימי חייו, כמוני, בחקר טקסטים בעברית ובלשונות שמיות אחרות, ולאחר שהות מסוימת חזר ובחן מקרוב את הברית החדשה, אינו יכול שלא לחוש בַּיַּוְנוּת המאפיינת את זו האחרונה… הניסיון לטעון שגם אם המילים בברית החדשה יווניות דרכי המחשבה בה עבריות ביסודן, ניסיון שזכה לפופולריות ולהשפעה רבה, היה כישלון מזהיר.⁵, Oxford, Clarendon, 1994, p. 56.
+ניסיוני האישי מעמיד זאת, לגביי, מעל לכל ספק. אדם שבילה את רוב ימי חייו, כמוני, בחקר טקסטים בעברית ובלשונות שמיות אחרות, ולאחר שהות מסוימת חזר ובחן מקרוב את הברית החדשה, אינו יכול שלא לחוש בַּיַּוְנוּת המאפיינת את זו האחרונה… הניסיון לטעון שגם אם המילים בברית החדשה יווניות דרכי המחשבה בה עבריות ביסודן, ניסיון שזכה לפופולריות ולהשפעה רבה, היה כישלון מזהיר.⁵
 
 footnotes:
-⁵ James Barr, Biblical Faith and Natural Theology
+⁵ James Barr, Biblical Faith and Natural Theology, Oxford, Clarendon, 1994, p. 56.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 3; Diverging Paths 15
@@ -1890,10 +1890,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/29](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/29)
 
 
-היסוד החמישי, ההבדל העמוק ביותר בין שתי המסורות הדתיות, טמון באופן שהן הבינו בו את צירוף הלשון שאלוהים הגדיר בו את עצמו באוזני משה בסנה. משה שאל את אלוהים מה לומר לבני־ישראל אם ישאלוהו לשמו, ואלוהים ענה ״אֶהְיֶה אֲשֶׁר אֶהְיֶה״ (שמות ג, יד). ביטוי זה תורגם ליוונית במילים *ego eimi ho on*, וללטינית במילים *ego sum qui sum*, שפירושן ״אני מי שאני״ או ״אני מי שהוא״. התיאולוגים הנוצרים בשלהי העת העתיקה ובימי הביניים הבינו כולם ביטוי זה כמדבר על אונטולוגיה, על מהותו המטפיזית של הקיום האלוהי. פירוש הביטוי, על דרך זו, היה שאלוהים הוא ״ההוויה עצמה, העומדת מעל לזמן, שאינה משתנה, שאין לה גוף, והיא עילת העילות של כל הקיים״. אוגוסטינוס הגדיר את האלוהים כמי שאינו משתנה ואינו יכול להשתנות. תומס אקווינס, בהמשך לאותה מסורת, מפרש את נוסחת ״אהיה אשר אהיה״ כאומרת שאלוהים הוא ״הוויה אמיתית, כלומר הוויה שהִנה נצחית, שאין לה גוף, פשוטה, מספיקה לעצמה, והיא הסיבה והעיקר לכל ברייה״.⁸, Bloomington, Indiana University Press, 2001, pp. 20–38.
+היסוד החמישי, ההבדל העמוק ביותר בין שתי המסורות הדתיות, טמון באופן שהן הבינו בו את צירוף הלשון שאלוהים הגדיר בו את עצמו באוזני משה בסנה. משה שאל את אלוהים מה לומר לבני־ישראל אם ישאלוהו לשמו, ואלוהים ענה ״אֶהְיֶה אֲשֶׁר אֶהְיֶה״ (שמות ג, יד). ביטוי זה תורגם ליוונית במילים *ego eimi ho on*, וללטינית במילים *ego sum qui sum*, שפירושן ״אני מי שאני״ או ״אני מי שהוא״. התיאולוגים הנוצרים בשלהי העת העתיקה ובימי הביניים הבינו כולם ביטוי זה כמדבר על אונטולוגיה, על מהותו המטפיזית של הקיום האלוהי. פירוש הביטוי, על דרך זו, היה שאלוהים הוא ״ההוויה עצמה, העומדת מעל לזמן, שאינה משתנה, שאין לה גוף, והיא עילת העילות של כל הקיים״. אוגוסטינוס הגדיר את האלוהים כמי שאינו משתנה ואינו יכול להשתנות. תומס אקווינס, בהמשך לאותה מסורת, מפרש את נוסחת ״אהיה אשר אהיה״ כאומרת שאלוהים הוא ״הוויה אמיתית, כלומר הוויה שהִנה נצחית, שאין לה גוף, פשוטה, מספיקה לעצמה, והיא הסיבה והעיקר לכל ברייה״.⁸
 
 footnotes:
-⁸ ראה במחקרו מאיר העיניים של ריצ׳רד קירני, שהמקורות המצוטטים כאן לקוחים ממנו, Richard Kearney, The God Who May Be: A Hermeneutics of Religion
+⁸ ראה במחקרו מאיר העיניים של ריצ׳רד קירני, שהמקורות המצוטטים כאן לקוחים ממנו, Richard Kearney, The God Who May Be: A Hermeneutics of Religion, Bloomington, Indiana University Press, 2001, pp. 20–38.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 3; Diverging Paths 30
@@ -1939,10 +1939,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/34](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/34)
 
 
-קו מחשבה זה מדבר על ״החוק הטבעי״. המחשבה על הטבע מלמדת אותנו איך להתנהג באופן שיתיישר עם הסדר של היקום. הדבר מוביל אותנו לטפח מידות טובות, לרדוף צדק ולדאוג לטוב המשותף. וישנה, באותו אופן, תיאולוגיה טבעית. את כוונותיו של אלוהים אפשר לקרוא בבריאה עצמה, שכן אלוהים כתב שני ספרים — אחד במילים ושמו התנ״ך, והשני במעשים ושמו העולם. כך כתב הוגו מסנט ויקטור במאה השתים־עשרה, וכך כתב גם פרנסיס בייקון במאה השבע־עשרה, בפתח עידן המדע.¹¹. ״אל נעלה על דעתנו… שאדם יכול להרחיק לכת במחקר ובלימוד בספר דברי אלוהים או בספר מפעלי אלוהים… אדרבה, ראוי לו לאדם להשתדל להתקדם ולהשתלם בשניהם בלי סוף״. Francis Bacon, *The Advancement of Learning (1605)*. צ׳רלס דרווין קבע שתי מובאות אלו בפתח ספרו **מוצא המינים**, מאנגלית: שאול אדלר, ירושלים: מוסד ביאליק, 1960, עמ׳ מה [במהדורה העברית לא משובץ הציטוט מדברי הוגו מסנט ויקטור].
+קו מחשבה זה מדבר על ״החוק הטבעי״. המחשבה על הטבע מלמדת אותנו איך להתנהג באופן שיתיישר עם הסדר של היקום. הדבר מוביל אותנו לטפח מידות טובות, לרדוף צדק ולדאוג לטוב המשותף. וישנה, באותו אופן, תיאולוגיה טבעית. את כוונותיו של אלוהים אפשר לקרוא בבריאה עצמה, שכן אלוהים כתב שני ספרים — אחד במילים ושמו התנ״ך, והשני במעשים ושמו העולם. כך כתב הוגו מסנט ויקטור במאה השתים־עשרה, וכך כתב גם פרנסיס בייקון במאה השבע־עשרה, בפתח עידן המדע.¹¹
 
 footnotes:
-¹¹ ״כל העולם המוחשי הוא מעין ספר שנכתב באצבע אלוהים״, הוגו מסנט ויקטור, De Tribus Diebus
+¹¹ ״כל העולם המוחשי הוא מעין ספר שנכתב באצבע אלוהים״, הוגו מסנט ויקטור, De Tribus Diebus. ״אל נעלה על דעתנו… שאדם יכול להרחיק לכת במחקר ובלימוד בספר דברי אלוהים או בספר מפעלי אלוהים… אדרבה, ראוי לו לאדם להשתדל להתקדם ולהשתלם בשניהם בלי סוף״. Francis Bacon, The Advancement of Learning (1605). צ׳רלס דרווין קבע שתי מובאות אלו בפתח ספרו מוצא המינים, מאנגלית: שאול אדלר, ירושלים: מוסד ביאליק, 1960, עמ׳ מה [במהדורה העברית לא משובץ הציטוט מדברי הוגו מסנט ויקטור].
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 3; Diverging Paths 35
@@ -2000,10 +2000,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/40](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/40)
 
 
-ובכל זאת נותרתי תוהה לנוכח עובדה אחת, שהיא מן המוזרות ביותר בהיסטוריה האינטלקטואלית של היהדות. הפרק הראשון בספר בראשית, בפשטותו העילאית הבנויה על נוסחת ״וַיֹּאמֶר אֱלֹהִים יְהִי…וַיְהִי… וַיַּרְא אֱלֹהִים כִּי טוֹב״, תואר בידי מקס ובר, ובדורנו בידי פיטר ברגר,¹⁶, New York, Free Press, 1967 (originally published 1952); Peter Berger, *The Sacred Canopy: Elements of a Sociological Theory of Religion*, Garden City, Doubleday, 1967. כמקורה של הרציונליות המערבית. בניגוד לכל המיתוסים הקוסמולוגיים של העולם העתיק, כאן אין שום התנגשות בין האלים ליריביהם. שום מלחמות קוסמיות כגון זו שבין תיאמת למרדוך, בין סת לאוזיריס או בין קרונוס לזאוס. אין כאן מיתוס כלל. אלוהים מדבר, והיקום מתחולל. העולם הופשט ממעטה המסתורין והגחמה. אירעה כאן, במינוחו המפורסם של ובר, ״הסרת הקסם״. בראשית א הוא תחילת הסוף של החשיבה המיתית.
+ובכל זאת נותרתי תוהה לנוכח עובדה אחת, שהיא מן המוזרות ביותר בהיסטוריה האינטלקטואלית של היהדות. הפרק הראשון בספר בראשית, בפשטותו העילאית הבנויה על נוסחת ״וַיֹּאמֶר אֱלֹהִים יְהִי…וַיְהִי… וַיַּרְא אֱלֹהִים כִּי טוֹב״, תואר בידי מקס ובר, ובדורנו בידי פיטר ברגר,¹⁶ כמקורה של הרציונליות המערבית. בניגוד לכל המיתוסים הקוסמולוגיים של העולם העתיק, כאן אין שום התנגשות בין האלים ליריביהם. שום מלחמות קוסמיות כגון זו שבין תיאמת למרדוך, בין סת לאוזיריס או בין קרונוס לזאוס. אין כאן מיתוס כלל. אלוהים מדבר, והיקום מתחולל. העולם הופשט ממעטה המסתורין והגחמה. אירעה כאן, במינוחו המפורסם של ובר, ״הסרת הקסם״. בראשית א הוא תחילת הסוף של החשיבה המיתית.
 
 footnotes:
-¹⁶ Max Weber, Ancient Judaism
+¹⁶ Max Weber, Ancient Judaism, New York, Free Press, 1967 (originally published 1952); Peter Berger, The Sacred Canopy: Elements of a Sociological Theory of Religion, Garden City, Doubleday, 1967.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 3; Diverging Paths 41
@@ -2083,10 +2083,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/50](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/50)
 
 
-אלא שיש הבדל בין חכמה לתורה.¹⁷, London, Hodder & Stoughton, 2009, pp. 207–230. החכמה אומרת לנו מהו העולם. התורה אומרת לנו מה העולם צריך להיות. החכמה עניינה הוא הטבע. התורה עניינה הוא הרצון. היא עוסקת בחופש האנושי ובבחירה ובדרך ההתנהגות שאלוהים קורא לנו לנקוט. החכמה עוסקת בעולם שאלוהים יוצר. התורה עוסקת בעולם שאלוהים קורא **לנו** ליצור, תוך שאנו מכבדים את הזולת הנושא אף הוא את צלם אלוהים, ומיישמים את החופש שלנו בדרך שלא תשלול מאחרים את החופש שלהם.
+אלא שיש הבדל בין חכמה לתורה.¹⁷ החכמה אומרת לנו מהו העולם. התורה אומרת לנו מה העולם צריך להיות. החכמה עניינה הוא הטבע. התורה עניינה הוא הרצון. היא עוסקת בחופש האנושי ובבחירה ובדרך ההתנהגות שאלוהים קורא לנו לנקוט. החכמה עוסקת בעולם שאלוהים יוצר. התורה עוסקת בעולם שאלוהים קורא **לנו** ליצור, תוך שאנו מכבדים את הזולת הנושא אף הוא את צלם אלוהים, ומיישמים את החופש שלנו בדרך שלא תשלול מאחרים את החופש שלהם.
 
 footnotes:
-¹⁷ ראה, בפירוט רב יותר, בספרי Jonathan Sacks, Future Tense
+¹⁷ ראה, בפירוט רב יותר, בספרי Jonathan Sacks, Future Tense, London, Hodder & Stoughton, 2009, pp. 207–230.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 3; Diverging Paths 51
@@ -2094,10 +2094,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/51](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/51)
 
 
-ההבדל בין השתיים הוא החופש. היקום הטבעי הנו כפי שהוא מפני שככה הוא. כוכבי הלכת אינם חופשיים במסלוליהם. היסודות הכימיים אינם בוחרים באיזו דרך להתרכב. הגֶנים אינם מקבלים החלטות. ואילו אנחנו כן חופשיים; אנחנו כן בוחרים; אנחנו כן מקבלים החלטות. אם מסלולי כוכבי הלכת אינם מצייתים לחוק התנועה המעגלית של אריסטו, אין זה מפני שהם מפרי חוק אלא מפני שהחוק של אריסטו שגוי. לעומת זאת, אם בני־אדם אינם מצייתים לחוק האוסר לרצוח, לשדוד או לגנוב, אין זה מפני שמשהו השתבש בחוקים, אלא מפני שמשהו השתבש אצלנו.¹⁸, vol. 64, 1955, pp. 3–13. חוקי המוסר אינם חוקים מדעיים. הם שייכים לעולם שונה, לעולם האנושי, לעולם החופש, מתנתו הרת הגורל של אלוהים. התנ״ך נתון כולו בדרמה הזאת של החופש האנושי. מכאן האפשרות להעריץ את המדע כחכמה, ובו בזמן לראות אותו כדיסציפלינה נפרדת שמוטב להשאירה למדענים.
+ההבדל בין השתיים הוא החופש. היקום הטבעי הנו כפי שהוא מפני שככה הוא. כוכבי הלכת אינם חופשיים במסלוליהם. היסודות הכימיים אינם בוחרים באיזו דרך להתרכב. הגֶנים אינם מקבלים החלטות. ואילו אנחנו כן חופשיים; אנחנו כן בוחרים; אנחנו כן מקבלים החלטות. אם מסלולי כוכבי הלכת אינם מצייתים לחוק התנועה המעגלית של אריסטו, אין זה מפני שהם מפרי חוק אלא מפני שהחוק של אריסטו שגוי. לעומת זאת, אם בני־אדם אינם מצייתים לחוק האוסר לרצוח, לשדוד או לגנוב, אין זה מפני שמשהו השתבש בחוקים, אלא מפני שמשהו השתבש אצלנו.¹⁸ חוקי המוסר אינם חוקים מדעיים. הם שייכים לעולם שונה, לעולם האנושי, לעולם החופש, מתנתו הרת הגורל של אלוהים. התנ״ך נתון כולו בדרמה הזאת של החופש האנושי. מכאן האפשרות להעריץ את המדע כחכמה, ובו בזמן לראות אותו כדיסציפלינה נפרדת שמוטב להשאירה למדענים.
 
 footnotes:
-¹⁸ ראה John Rawls, “Two Concepts of Rules”, The Philosophical Review
+¹⁸ ראה John Rawls, “Two Concepts of Rules”, The Philosophical Review, vol. 64, 1955, pp. 3–13.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 3; Diverging Paths 52
@@ -2105,11 +2105,11 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/52](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/52)
 
 
-הסיפור השלישי יסופר בפשטות. עדיין איננו יודעים מה היה בה, במאה השבע־עשרה, שגרם לעלייתו של המדע הניסויי. יש אומרים שהייתה זו הדת — הפרוטסטנטיות בכלל, או הקלוויניזם בפרט — ויש המייחסים זאת דווקא לדעיכתה של הדת. יש אומרים שזה היה ניסיון לתקן את חטאו הקדמון של האדם, שגורש מגן עדן משום שאכל מפרי עץ הדעת — ויש אומרים שזה היה דווקא ניסיון לבנות, בתבונה שֶכולה חילונית, גן עדן עלי אדמות.¹⁹, Princeton, Princeton University Press, 1986; Peter Harrison, *The Bible, Protestantism, and the Rise of Natural Science*, Cambridge, Cambridge University Press, 1998; Peter Harrison, *The Fall of Man and the Foundations of Science*, Cambridge, Cambridge University Press, 2007; R. Hooykaas, *Religion and the Rise of Modern Science*, Grand Rapids, Eerdmans, 1972; Rodney Stark, *For the Glory of God: How Monotheism Led to Reformations, Science, Witch-Hunts, and the End of Slavery*, Princeton, Princeton University Press, 2003. סטיבן טולמין טען, וטענתו נראית לי משכנעת, שהרושם שהותירו מלחמות הדת במאות השש־עשרה והשבע־עשרה הוא אשר דרבן אישים כגון דקרט וניוטון לחפש ודאויות שתישענה על ידע ולא על חשיבה דוגמטית.²⁰, Chicago, University of Chicago Press, 1994.
+הסיפור השלישי יסופר בפשטות. עדיין איננו יודעים מה היה בה, במאה השבע־עשרה, שגרם לעלייתו של המדע הניסויי. יש אומרים שהייתה זו הדת — הפרוטסטנטיות בכלל, או הקלוויניזם בפרט — ויש המייחסים זאת דווקא לדעיכתה של הדת. יש אומרים שזה היה ניסיון לתקן את חטאו הקדמון של האדם, שגורש מגן עדן משום שאכל מפרי עץ הדעת — ויש אומרים שזה היה דווקא ניסיון לבנות, בתבונה שֶכולה חילונית, גן עדן עלי אדמות.¹⁹ סטיבן טולמין טען, וטענתו נראית לי משכנעת, שהרושם שהותירו מלחמות הדת במאות השש־עשרה והשבע־עשרה הוא אשר דרבן אישים כגון דקרט וניוטון לחפש ודאויות שתישענה על ידע ולא על חשיבה דוגמטית.²⁰
 
 footnotes:
-¹⁹ ראה Amos Funkenstein, Theology and the Scientific Imagination: From the Middle Ages to the Seventeenth Century
-²⁰ Stephen Toulmin, Cosmopolis: The Hidden Agenda of Modernity
+¹⁹ ראה Amos Funkenstein, Theology and the Scientific Imagination: From the Middle Ages to the Seventeenth Century, Princeton, Princeton University Press, 1986; Peter Harrison, The Bible, Protestantism, and the Rise of Natural Science, Cambridge, Cambridge University Press, 1998; Peter Harrison, The Fall of Man and the Foundations of Science, Cambridge, Cambridge University Press, 2007; R. Hooykaas, Religion and the Rise of Modern Science, Grand Rapids, Eerdmans, 1972; Rodney Stark, For the Glory of God: How Monotheism Led to Reformations, Science, Witch-Hunts, and the End of Slavery, Princeton, Princeton University Press, 2003.
+²⁰ Stephen Toulmin, Cosmopolis: The Hidden Agenda of Modernity, Chicago, University of Chicago Press, 1994.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 3; Diverging Paths 53
@@ -2173,10 +2173,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/60](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/60)
 
 
-אם תנסו להשתית את ה״דעת״ שלכם על המדע בלבד, תוכלו, עם כל רצונכם הטוב, לתפוס רק היבט מסוים אחד של האלוהות, זה המכונה במקרא ״אלוהים״: האל העל־אישי של הבריאה, להבדיל מהאל האישי של ההתגלות.²¹. זהו אלוהי שפינוזה ואיינשטיין, ושניהם אכן היו אנשים רליגיוזיים מעומק לבם; הסופר והפילוסוף נובאליס כינה את שפינוזה ״שיכור אלוהים״. שפינוזה ואיינשטיין ראו את אלוהים בתוך הטבע, וחשו יראה כלפי המורכבות והחוקיות של העולם. אולם הם לא תפסו את אלוהים כיסוד המקודש בחייו של היחיד, כאלוהות שיוצרת בנו את האנושיות.
+אם תנסו להשתית את ה״דעת״ שלכם על המדע בלבד, תוכלו, עם כל רצונכם הטוב, לתפוס רק היבט מסוים אחד של האלוהות, זה המכונה במקרא ״אלוהים״: האל העל־אישי של הבריאה, להבדיל מהאל האישי של ההתגלות.²¹ זהו אלוהי שפינוזה ואיינשטיין, ושניהם אכן היו אנשים רליגיוזיים מעומק לבם; הסופר והפילוסוף נובאליס כינה את שפינוזה ״שיכור אלוהים״. שפינוזה ואיינשטיין ראו את אלוהים בתוך הטבע, וחשו יראה כלפי המורכבות והחוקיות של העולם. אולם הם לא תפסו את אלוהים כיסוד המקודש בחייו של היחיד, כאלוהות שיוצרת בנו את האנושיות.
 
 footnotes:
-²¹ ראה על כך Sacks, Future Tense
+²¹ ראה על כך Sacks, Future Tense.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 3; Diverging Paths 61
@@ -2208,11 +2208,11 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/64](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/64)
 
 
-האמונה איננה צורה של ״ידיעה״, בהוראתה של מילה זו המשמשת במדע ובפילוסופיה. במקרא, האמונה היא צורה של **הקשבה**. בביטוי העילאי של האמונה היהודית, הקריאה ״שְׁמַע יִשְׂרָאֵל, ה׳ אֱלֹהֵינוּ, ה׳ אֶחָד״ (דברים ו, ד), ״שְׁמַע״ פירושו ״הַקְשֵׁב״.²², London, Collins, 2007. ההקשבה היא פעולה קיומית של מפגש, דרך לשמוע את האדם שמעבר למילים, את המוסיקה שמעבר לרעש. פרויד, שהתנגד לדת ונטש את יהדותו, היה בכל זאת יהודי מספיק כדי להמציא, בפסיכואנליזה שלו, את הריפוי־בהקשבה: את ההקשבה כריפוי של הנפש.²³, London, Routledge, 2000, pp. 19–20; Greg Mogenson, *The Dove in the Consulting Room: Hysteria and the Anima in Bollas and Jung*, Hove, Brunner-Routledge, 2003, pp. 71–82.
+האמונה איננה צורה של ״ידיעה״, בהוראתה של מילה זו המשמשת במדע ובפילוסופיה. במקרא, האמונה היא צורה של **הקשבה**. בביטוי העילאי של האמונה היהודית, הקריאה ״שְׁמַע יִשְׂרָאֵל, ה׳ אֱלֹהֵינוּ, ה׳ אֶחָד״ (דברים ו, ד), ״שְׁמַע״ פירושו ״הַקְשֵׁב״.²² ההקשבה היא פעולה קיומית של מפגש, דרך לשמוע את האדם שמעבר למילים, את המוסיקה שמעבר לרעש. פרויד, שהתנגד לדת ונטש את יהדותו, היה בכל זאת יהודי מספיק כדי להמציא, בפסיכואנליזה שלו, את הריפוי־בהקשבה: את ההקשבה כריפוי של הנפש.²³
 
 footnotes:
-²² ראה במבוא לסידור התפילה בעריכתי, Jonathan Sacks, The Authorised Daily Prayer Book of the United Hebrew Congregations of the Commonwealth: With a New Translation and Commentary
-²³ ראה Pamela Thurschwell, Sigmund Freud
+²² ראה במבוא לסידור התפילה בעריכתי, Jonathan Sacks, The Authorised Daily Prayer Book of the United Hebrew Congregations of the Commonwealth: With a New Translation and Commentary, London, Collins, 2007.
+²³ ראה Pamela Thurschwell, Sigmund Freud, London, Routledge, 2000, pp. 19–20; Greg Mogenson, The Dove in the Consulting Room: Hysteria and the Anima in Bollas and Jung, Hove, Brunner-Routledge, 2003, pp. 71–82.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 3; Diverging Paths 65
@@ -2252,10 +2252,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/69](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_3%3B%20Diverging%20Paths/r/69)
 
 
-הפרדיגמה החדשה תוביל גם בלי ספק להתעניינות מחודשת בדת, ולאהדה מחודשת כלפיה; הדת במובנה הרחב, כאמצעי לביטוי הפליאה לנוכח ״המסתורין נורא ההוד״ של הטבע. אחת האירוניות הגדולות של הגנטיקה החדשה ושל ״עשור חקר המוח״ היא שהם מְתַקפים שניים מהתמריצים העיקריים לאמונה הדתית — המציאות הבלתי־חומרית של הנפש האנושית, והיופי והרבגוניות של עולם החי והצומח — ובאותה שעה מערערים על אמיתות היסוד של המטריאליזם: על כך שהסיבתיות מבית מדרשו של דרווין יכולה להסביר את כל עולם הטבע ואת מוצא האדם, ועל כך שניתן ״לצמצם״ את החיים לכדי גֶנים כִימִיִים ואת התודעה לכדי המוח הפיזי שלנו.²⁴, London, HarperPress, 2009, p. 258.
+הפרדיגמה החדשה תוביל גם בלי ספק להתעניינות מחודשת בדת, ולאהדה מחודשת כלפיה; הדת במובנה הרחב, כאמצעי לביטוי הפליאה לנוכח ״המסתורין נורא ההוד״ של הטבע. אחת האירוניות הגדולות של הגנטיקה החדשה ושל ״עשור חקר המוח״ היא שהם מְתַקפים שניים מהתמריצים העיקריים לאמונה הדתית — המציאות הבלתי־חומרית של הנפש האנושית, והיופי והרבגוניות של עולם החי והצומח — ובאותה שעה מערערים על אמיתות היסוד של המטריאליזם: על כך שהסיבתיות מבית מדרשו של דרווין יכולה להסביר את כל עולם הטבע ואת מוצא האדם, ועל כך שניתן ״לצמצם״ את החיים לכדי גֶנים כִימִיִים ואת התודעה לכדי המוח הפיזי שלנו.²⁴
 
 footnotes:
-²⁴ James Le Fanu, Why Us?: How Science Rediscovered the Mystery of Ourselves
+²⁴ James Le Fanu, Why Us?: How Science Rediscovered the Mystery of Ourselves, London, HarperPress, 2009, p. 258.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 3; Diverging Paths 70
@@ -2365,10 +2365,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/9](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/9)
 
 
-הטבע משפד את בני־האדם, מרוצץ את גופם כעל גלגל שבירה, משליך אותם להיטרף כאילו היו חיות השדה, שורף אותם למוות… מצמית אותם ברעב, מקפיא אותם בקרה, מרעיל אותם בארס המהיר או האטי של נשיפותיו, ושומר במחסניו עוד מאות מיתות משונות… אם יש בכלל בבריאה סימנים כלשהם לתכנון, אחד הבולטים בהם הוא בוודאי שיעורם הגדול של בעלי החיים המבלים את חייהם בגרימת ייסורים לבעלי חיים אחרים ובטריפתם… אם הטבע והאדם שניהם יצירי כַּפֶּיהָ של ישות בעלת טוּב מושלם, ישות זו שרטטה את הטבע כתכנית שעל האדם לשפצה, לא לחקותה.², London, Kessinger Publishing, 2010, pp. 28–30.
+הטבע משפד את בני־האדם, מרוצץ את גופם כעל גלגל שבירה, משליך אותם להיטרף כאילו היו חיות השדה, שורף אותם למוות… מצמית אותם ברעב, מקפיא אותם בקרה, מרעיל אותם בארס המהיר או האטי של נשיפותיו, ושומר במחסניו עוד מאות מיתות משונות… אם יש בכלל בבריאה סימנים כלשהם לתכנון, אחד הבולטים בהם הוא בוודאי שיעורם הגדול של בעלי החיים המבלים את חייהם בגרימת ייסורים לבעלי חיים אחרים ובטריפתם… אם הטבע והאדם שניהם יצירי כַּפֶּיהָ של ישות בעלת טוּב מושלם, ישות זו שרטטה את הטבע כתכנית שעל האדם לשפצה, לא לחקותה.²
 
 footnotes:
-² John Stuart Mill, Nature
+² John Stuart Mill, Nature, London, Kessinger Publishing, 2010, pp. 28–30.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 4; Finding God 10
@@ -2376,10 +2376,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/10](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/10)
 
 
-אך האין זה בדיוק מה שחז״ל כיוונו אליו באמרם שאברהם נתקל באלוהים לראשונה במחזה של ״בירה דולקת״ (מגדל בוער) — משמע: כן, יש בעולם סדר (המגדל), אבל יש בו אי־סדר, אלימות, כאוס, עוול (השריפה)?³, New York, Free Press, 2000, pp. 51–60. אלוהים אמר לאברהם לעזוב את ביתו וללכת ״אֶל הָאָרֶץ אֲשֶׁר אַרְאֶךָּ״, אבל כשהגיע אברהם לארץ זו, פקד אותה רעָב והוא נאלץ לעזבה. יש אולי תכנון, אבל הוא איננו כה מובהק, לפחות לא על פני השטח, וּודאי שאין הוא מובן מאליו.
+אך האין זה בדיוק מה שחז״ל כיוונו אליו באמרם שאברהם נתקל באלוהים לראשונה במחזה של ״בירה דולקת״ (מגדל בוער) — משמע: כן, יש בעולם סדר (המגדל), אבל יש בו אי־סדר, אלימות, כאוס, עוול (השריפה)?³ אלוהים אמר לאברהם לעזוב את ביתו וללכת ״אֶל הָאָרֶץ אֲשֶׁר אַרְאֶךָּ״, אבל כשהגיע אברהם לארץ זו, פקד אותה רעָב והוא נאלץ לעזבה. יש אולי תכנון, אבל הוא איננו כה מובהק, לפחות לא על פני השטח, וּודאי שאין הוא מובן מאליו.
 
 footnotes:
-³ בראשית רבה לט א. וראה Jonathan Sacks, A Letter in the Scroll: Understanding Our Jewish Identity and Exploring the Legacy of the World’s Oldest Religion
+³ בראשית רבה לט א. וראה Jonathan Sacks, A Letter in the Scroll: Understanding Our Jewish Identity and Exploring the Legacy of the World’s Oldest Religion, New York, Free Press, 2000, pp. 51–60.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 4; Finding God 11
@@ -2441,10 +2441,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/17](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/17)
 
 
-למרבה האירוניה, דווקא האתיאיסט ברנרד ויליאמס, לימים מנחה עבודת הדוקטור שלי, הוא שהבהיר לי את הסוגיה לעומקה. במאמר שהיה ככל הנראה אחד ממאמריו הראשונים שראו אור, ״הפרדוקס של טרטוליאנוס״, הוא יצא למלחמה כוללת נגד האי־רציונליות שבחיים הדתיים.⁶, London, SCM Press, 1955, pp. 187–211. יעד המתקפה שלו היה הצהרתו המפורסמת של טרטוליאנוס, מאבות הכנסייה, בן המאה השלישית לספירה, *Certum est, quia impossibile*: ״ודאי הוא, מפני שהוא בלתי־אפשרי״. האמונה מתעלה מעל האי־הבנה.
+למרבה האירוניה, דווקא האתיאיסט ברנרד ויליאמס, לימים מנחה עבודת הדוקטור שלי, הוא שהבהיר לי את הסוגיה לעומקה. במאמר שהיה ככל הנראה אחד ממאמריו הראשונים שראו אור, ״הפרדוקס של טרטוליאנוס״, הוא יצא למלחמה כוללת נגד האי־רציונליות שבחיים הדתיים.⁶ יעד המתקפה שלו היה הצהרתו המפורסמת של טרטוליאנוס, מאבות הכנסייה, בן המאה השלישית לספירה, *Certum est, quia impossibile*: ״ודאי הוא, מפני שהוא בלתי־אפשרי״. האמונה מתעלה מעל האי־הבנה.
 
 footnotes:
-⁶ Bernard Williams, “Tertullian’s Paradox”, in Anthony Flew and Alasdair MacIntyre (eds.), New Essays in Philosophical Theology
+⁶ Bernard Williams, “Tertullian’s Paradox”, in Anthony Flew and Alasdair MacIntyre (eds.), New Essays in Philosophical Theology, London, SCM Press, 1955, pp. 187–211.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 4; Finding God 18
@@ -2559,10 +2559,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/31](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/31)
 
 
-באותה תקופה בערך התוודעתי לג׳ורג׳ שטיינר, שהיה אז ראש המחלקה לאנגלית בקיימברידג׳. התנצחתי אתו במועדון הדיבייטינג הוותיק ״קיימברידג׳ יוניון״. הוא פרסם אז ספר מסות ושמו **לשון ושתיקה**, שגם הוא הותיר עליי רושם גדול. על השואה כתב שם שטיינר שהיא הראתה שההומניסטיקה אינה יוצרת בהכרח הומניות. ״עכשיו אנחנו יודעים״, כתב, ״שאדם יכול לקרוא גתה או רילקה בערב, לנגן באך ושוברט, ובבוקר ללכת לעבודת יומו באושוויץ״. זה היה חדש לי, וככל שהוספתי לקרוא בשנים הבאות, כך הטרידו אותי הדברים יותר.⁸, London, Faber & Faber, 1967.
+באותה תקופה בערך התוודעתי לג׳ורג׳ שטיינר, שהיה אז ראש המחלקה לאנגלית בקיימברידג׳. התנצחתי אתו במועדון הדיבייטינג הוותיק ״קיימברידג׳ יוניון״. הוא פרסם אז ספר מסות ושמו **לשון ושתיקה**, שגם הוא הותיר עליי רושם גדול. על השואה כתב שם שטיינר שהיא הראתה שההומניסטיקה אינה יוצרת בהכרח הומניות. ״עכשיו אנחנו יודעים״, כתב, ״שאדם יכול לקרוא גתה או רילקה בערב, לנגן באך ושוברט, ובבוקר ללכת לעבודת יומו באושוויץ״. זה היה חדש לי, וככל שהוספתי לקרוא בשנים הבאות, כך הטרידו אותי הדברים יותר.⁸
 
 footnotes:
-⁸ George Steiner, Language and Silence
+⁸ George Steiner, Language and Silence, London, Faber & Faber, 1967.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 4; Finding God 32
@@ -2570,10 +2570,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/32](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/32)
 
 
-השואה התחוללה לא רחוק מהכאן והעכשיו שלנו. היא קרתה בלב אירופה הרציונליסטית, הליברלית, אירופה שלאחר הנאורות: אירופה של קאנט והגל, גתה ושילר, בטהובן וברהמס. אחדים ממוקדי הפעילות האנטישמית, כגון ברלין ווינה, היו מרכזיה של תרבות האוונגרד הקוסמופוליטית. הנאצים זכו לתמיכתם של רופאים, עורכי דין, מדענים, שופטים ואקדמאים. יותר ממחצית המשתתפים בוועידת ואנזה בינואר 1942, שבה הוחלט על ״הפתרון הסופי לבעיה היהודית״, כלומר רצח כל יהודי אירופה, היו בעלי תואר דוקטור — חלקם רופאים, חלקם אקדמאים בעלי תואר שלישי.⁹, London, Allen Lane/Penguin, 2002. המידע הזה המם אותי. הכרתי אנשים שאיבדו את אמונתם באלוהים במהלך השואה, ואחרים ששמרו עליה. אבל שמישהו יכול עוד להאמין באנושות אחרי אושוויץ — בזאת התקשיתי להאמין.
+השואה התחוללה לא רחוק מהכאן והעכשיו שלנו. היא קרתה בלב אירופה הרציונליסטית, הליברלית, אירופה שלאחר הנאורות: אירופה של קאנט והגל, גתה ושילר, בטהובן וברהמס. אחדים ממוקדי הפעילות האנטישמית, כגון ברלין ווינה, היו מרכזיה של תרבות האוונגרד הקוסמופוליטית. הנאצים זכו לתמיכתם של רופאים, עורכי דין, מדענים, שופטים ואקדמאים. יותר ממחצית המשתתפים בוועידת ואנזה בינואר 1942, שבה הוחלט על ״הפתרון הסופי לבעיה היהודית״, כלומר רצח כל יהודי אירופה, היו בעלי תואר דוקטור — חלקם רופאים, חלקם אקדמאים בעלי תואר שלישי.⁹ המידע הזה המם אותי. הכרתי אנשים שאיבדו את אמונתם באלוהים במהלך השואה, ואחרים ששמרו עליה. אבל שמישהו יכול עוד להאמין באנושות אחרי אושוויץ — בזאת התקשיתי להאמין.
 
 footnotes:
-⁹ Mark Roseman, The Villa, the Lake, the Meeting: Wannsee and the Final Solution
+⁹ Mark Roseman, The Villa, the Lake, the Meeting: Wannsee and the Final Solution, London, Allen Lane/Penguin, 2002.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 4; Finding God 33
@@ -2597,10 +2597,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/35](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/35)
 
 
-את הֶגל שימשה היהדות כדי להדגים את רעיון ״מוסר העבדים״. ניטשה האשים את היהודים שנתנו לעולם אתיקה של חמלה וחסד, שבעיניו היא ״סילוף״ של המוסר הטבעי, הלוא הוא הרצון לעוצמה. הארסי מכל האנטישמים הפילוסופיים, שהנאצים ציטטו מכתביו דרך שגרה, היה שופנהאואר. הוא תיאר את היהודים כמי ש״אינם טובים מבני־בקר״ וכ״חלאת תבל״, ואמר שיש לגרשם מגרמניה. הלוגיקן גוטלוב פְרֶגֶה כתב ב־1924 (הוא היה אז באמצע שנות השבעים לחייו) כי ״זהו ביש מזל שיש בגרמניה יהודים כה רבים, ושבעתיד יהיה להם שוויון פוליטי מלא עם האזרחים הגרמנים״.¹⁰, London, Routledge and Kegan Paul, 1975; Nathan Rotenstreich, *Jews and German Philosophy: The Polemics of Emancipation*, New York, Schocken, 1984; Paul Lawrence Rose, *Revolutionary Antisemitism in Germany from Kant to Wagner*, Princeton, Princeton University Press, 1990.
+את הֶגל שימשה היהדות כדי להדגים את רעיון ״מוסר העבדים״. ניטשה האשים את היהודים שנתנו לעולם אתיקה של חמלה וחסד, שבעיניו היא ״סילוף״ של המוסר הטבעי, הלוא הוא הרצון לעוצמה. הארסי מכל האנטישמים הפילוסופיים, שהנאצים ציטטו מכתביו דרך שגרה, היה שופנהאואר. הוא תיאר את היהודים כמי ש״אינם טובים מבני־בקר״ וכ״חלאת תבל״, ואמר שיש לגרשם מגרמניה. הלוגיקן גוטלוב פְרֶגֶה כתב ב־1924 (הוא היה אז באמצע שנות השבעים לחייו) כי ״זהו ביש מזל שיש בגרמניה יהודים כה רבים, ושבעתיד יהיה להם שוויון פוליטי מלא עם האזרחים הגרמנים״.¹⁰
 
 footnotes:
-¹⁰ ראה Léon Poliakov, From Voltaire to Wagner
+¹⁰ ראה Léon Poliakov, From Voltaire to Wagner, London, Routledge and Kegan Paul, 1975; Nathan Rotenstreich, Jews and German Philosophy: The Polemics of Emancipation, New York, Schocken, 1984; Paul Lawrence Rose, Revolutionary Antisemitism in Germany from Kant to Wagner, Princeton, Princeton University Press, 1990.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 4; Finding God 36
@@ -2608,10 +2608,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/36](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/36)
 
 
-מרטין היידגר, גדול הפילוסופים הגרמנים במאה העשרים, הצטרף למפלגה הנאצית ב־1933. מעט לאחר מכן התמנה לרקטור אוניברסיטת פרייבורג. בין הצהרותיו הראשונות הייתה הקביעה כי ״הפיהרר לבדו הוא המציאות הגרמנית והחוק הגרמני בהווה ובעתיד״. אחרי המלחמה הוא לא ניסה כלל להתנצל על פעילותו הנאצית, על הערצתו להיטלר או על בגידתו בעמיתיו היהודים. הפילוסוף ג׳ונתן גלובר מגדיר את התנהגותו בעניין זה כ״תערובת של שתיקה והתחמקות גרנדיוזית״.¹¹, London, Jonathan Cape, 1999.
+מרטין היידגר, גדול הפילוסופים הגרמנים במאה העשרים, הצטרף למפלגה הנאצית ב־1933. מעט לאחר מכן התמנה לרקטור אוניברסיטת פרייבורג. בין הצהרותיו הראשונות הייתה הקביעה כי ״הפיהרר לבדו הוא המציאות הגרמנית והחוק הגרמני בהווה ובעתיד״. אחרי המלחמה הוא לא ניסה כלל להתנצל על פעילותו הנאצית, על הערצתו להיטלר או על בגידתו בעמיתיו היהודים. הפילוסוף ג׳ונתן גלובר מגדיר את התנהגותו בעניין זה כ״תערובת של שתיקה והתחמקות גרנדיוזית״.¹¹
 
 footnotes:
-¹¹ Jonathan Glover, Humanity: A Moral History of the Twentieth Century
+¹¹ Jonathan Glover, Humanity: A Moral History of the Twentieth Century, London, Jonathan Cape, 1999.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 4; Finding God 37
@@ -2659,10 +2659,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/42](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/42)
 
 
-חורחה לואיס בורחס חיבר סיפור ושמו ״הדרך לאל־מועתצם״.¹², New York, Viking, 1998, pp. 82–87. המשורר והסופר הארגנטינאי מדמיין בו צעיר שנקלע לשכונת מצוקה בבומביי. הוא נמלט ממשהו, איננו יודעים ממה. הוא מוצא מקלט בין אנשים ״מהזן הנתעב ביותר״, ובהדרגה מתרגל אליהם ״במעין תחרות של קלון״. הוא מסתתר ביניהם ונעשה כאחד מהם. פעם אחת, באמצע שיחה שהוא מנהל שם, הוא מזהה צרימה בדיבורו של אחד מבני־שיחו. איזו נימת קול, איזו הַנְגָנה, שלא הייתה שייכת.
+חורחה לואיס בורחס חיבר סיפור ושמו ״הדרך לאל־מועתצם״.¹² המשורר והסופר הארגנטינאי מדמיין בו צעיר שנקלע לשכונת מצוקה בבומביי. הוא נמלט ממשהו, איננו יודעים ממה. הוא מוצא מקלט בין אנשים ״מהזן הנתעב ביותר״, ובהדרגה מתרגל אליהם ״במעין תחרות של קלון״. הוא מסתתר ביניהם ונעשה כאחד מהם. פעם אחת, באמצע שיחה שהוא מנהל שם, הוא מזהה צרימה בדיבורו של אחד מבני־שיחו. איזו נימת קול, איזו הַנְגָנה, שלא הייתה שייכת.
 
 footnotes:
-¹² Jorge Luis Borges and Andrew Hurley, Jorge Luis Borges: Collected Fictions
+¹² Jorge Luis Borges and Andrew Hurley, Jorge Luis Borges: Collected Fictions, New York, Viking, 1998, pp. 82–87.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 4; Finding God 43
@@ -2686,10 +2686,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/45](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/45)
 
 
-כך חיפשתי את אלוהים. לא בהוכחות פילוסופיות, בהמחשות מדעיות או בטיעונים תיאולוגיים; לא בנסים, בתעלומות, בקולות פנימיים או בהתגלויות מפתיעות; לא בהשתקת השאלות, הקושיות והספקות; לא באמונה עיוורת או בזינוק קיומי; ודאי לא בנטישת התבונה ובפנייה אל האי־רציונלי. כל הדברים הללו הביאו אנשים רבים אל אלוהים, אבל הם גם הביאו אנשים רבים לסגוד לדברים שאינם אלוהים, כגון כוח ואידיאולוגיה וגזע. במקום לחפש את אלוהים שם, חיפשתי אותו אצל בני־האדם: אצל אנשים שנראו לי כמצביעים אל משהו, או מישהו, שמעבר להם. ב־1931 כתב ויטגנשטיין במחברתו משפט זה: ״בקרב היהודים, ׳גאונות׳ נמצאת רק אצל האנשים הקדושים״.¹³, Chicago, University of Chicago Press, 1980, p. 18e. בקיץ 1968 יצאתי לחפש איש קדוש.
+כך חיפשתי את אלוהים. לא בהוכחות פילוסופיות, בהמחשות מדעיות או בטיעונים תיאולוגיים; לא בנסים, בתעלומות, בקולות פנימיים או בהתגלויות מפתיעות; לא בהשתקת השאלות, הקושיות והספקות; לא באמונה עיוורת או בזינוק קיומי; ודאי לא בנטישת התבונה ובפנייה אל האי־רציונלי. כל הדברים הללו הביאו אנשים רבים אל אלוהים, אבל הם גם הביאו אנשים רבים לסגוד לדברים שאינם אלוהים, כגון כוח ואידיאולוגיה וגזע. במקום לחפש את אלוהים שם, חיפשתי אותו אצל בני־האדם: אצל אנשים שנראו לי כמצביעים אל משהו, או מישהו, שמעבר להם. ב־1931 כתב ויטגנשטיין במחברתו משפט זה: ״בקרב היהודים, ׳גאונות׳ נמצאת רק אצל האנשים הקדושים״.¹³ בקיץ 1968 יצאתי לחפש איש קדוש.
 
 footnotes:
-¹³ Ludwig Wittgenstein, Culture and Value
+¹³ Ludwig Wittgenstein, Culture and Value, Chicago, University of Chicago Press, 1980, p. 18e.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 4; Finding God 46
@@ -2697,10 +2697,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/46](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/46)
 
 
-נסעתי לאמריקה. הבחירה לחפש איש קדוש דווקא באמריקה תישמע אולי מוזרה — אך אני חיפשתי הוגי דעות יהודים שאינם חוששים להתמודד עם אתגרי הפילוסופיה. באמצע שנות השישים התנהלו בבריטניה ובארצות־הברית פולמוסים ציבוריים בסוגיית ״מות האלוהים״, ויוזמיהם בשני עברי האוקיינוס, היו לא האתיאיסטים אלא דווקא התיאולוגים. כתב העת היהודי־אמריקני **קומנטארי**, שביקש לתרום לדיון את המבט היהודי, פרסם שורת מאמרים מאת רבנים בולטים.¹⁴, Northvale, Jason Aronson, 1989. החלטתי לחפש את האיש הקדוש ביניהם, ולפגוש רבים מהם ככל שאוכל. קניתי אפוא כרטיס רב־פעמי של חברת האוטובוסים היבשתית גרייהאונד, וביליתי את הקיץ כולו בנסיעות מעיר לעיר בקנדה ובארצות־הברית, מרב לרעהו, ובהצגת השאלות הגדולות.
+נסעתי לאמריקה. הבחירה לחפש איש קדוש דווקא באמריקה תישמע אולי מוזרה — אך אני חיפשתי הוגי דעות יהודים שאינם חוששים להתמודד עם אתגרי הפילוסופיה. באמצע שנות השישים התנהלו בבריטניה ובארצות־הברית פולמוסים ציבוריים בסוגיית ״מות האלוהים״, ויוזמיהם בשני עברי האוקיינוס, היו לא האתיאיסטים אלא דווקא התיאולוגים. כתב העת היהודי־אמריקני **קומנטארי**, שביקש לתרום לדיון את המבט היהודי, פרסם שורת מאמרים מאת רבנים בולטים.¹⁴ החלטתי לחפש את האיש הקדוש ביניהם, ולפגוש רבים מהם ככל שאוכל. קניתי אפוא כרטיס רב־פעמי של חברת האוטובוסים היבשתית גרייהאונד, וביליתי את הקיץ כולו בנסיעות מעיר לעיר בקנדה ובארצות־הברית, מרב לרעהו, ובהצגת השאלות הגדולות.
 
 footnotes:
-¹⁴ המאמרים פורסמו לבסוף בספר: The Condition of Jewish Belief: A Symposium
+¹⁴ המאמרים פורסמו לבסוף בספר: The Condition of Jewish Belief: A Symposium, Northvale, Jason Aronson, 1989.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 4; Finding God 47
@@ -2820,10 +2820,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/61](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/61)
 
 
-אולם פה ושם אנחנו נתקלים במעשים, באנשים, בסיפורי חיים, שכמדומה מגיעים ממקום אחר, שמשיבים רוח גדולה יותר. הם מצטרפים לסיפור שסיפרנו בפרק הראשון, על אל שבורא את העולם באהבה, שמאמין בנו, שקורא לנו להעפיל בסולם החזון, ושסולח לנו כשאנו נופלים, כי איך אפשר שלא ניפול; האל שהיצירתיות שלו מתבטאת בהצטנעות, בהשארת מקום לאחֵרוּת שהיא אנחנו. לכך אין שום קשר לחוקים הפיזיקליים, דרוויניסטיים ואחרים, השוררים בעולם הביולוגי — אך יש לכך קשר עז ליצירת משמעויות מתוך איחוד של נפשות המאוגדות בנאמנות ובאהבה. סטיבן ג׳יי גוּלד וריצ׳רד לבונטין משווים את פרצי הפריחה הללו של הרוח לסְפַּנְדְרֶלים, משולשי האבן הקישוטיים הממלאים את החלל שבין קשת לכרכוב שמעליה: הם מייפים את הבניין, כלומר את החיים, אך אין להם כל תרומה בנשיאת המשקל שלו.¹⁵, series B, vol. 205, 1979. אולם כמו רוב הבריות, גם אני רואה חריגות רוח אלו כגאולתם של החיים, כהעלאתם ממדרגה של קיום גרידא למדרגה של שותפות עם האלוהי. כמו שאמר ישעיה ברלין, גם בקליטת רוחניות יש אנשים שהם חירשים לצלילים. אין סיבה לצפות שכל אדם יאמין באלוהים, או בנשמה, או במוסיקה של היקום השרה את פלא קיומו.
+אולם פה ושם אנחנו נתקלים במעשים, באנשים, בסיפורי חיים, שכמדומה מגיעים ממקום אחר, שמשיבים רוח גדולה יותר. הם מצטרפים לסיפור שסיפרנו בפרק הראשון, על אל שבורא את העולם באהבה, שמאמין בנו, שקורא לנו להעפיל בסולם החזון, ושסולח לנו כשאנו נופלים, כי איך אפשר שלא ניפול; האל שהיצירתיות שלו מתבטאת בהצטנעות, בהשארת מקום לאחֵרוּת שהיא אנחנו. לכך אין שום קשר לחוקים הפיזיקליים, דרוויניסטיים ואחרים, השוררים בעולם הביולוגי — אך יש לכך קשר עז ליצירת משמעויות מתוך איחוד של נפשות המאוגדות בנאמנות ובאהבה. סטיבן ג׳יי גוּלד וריצ׳רד לבונטין משווים את פרצי הפריחה הללו של הרוח לסְפַּנְדְרֶלים, משולשי האבן הקישוטיים הממלאים את החלל שבין קשת לכרכוב שמעליה: הם מייפים את הבניין, כלומר את החיים, אך אין להם כל תרומה בנשיאת המשקל שלו.¹⁵ אולם כמו רוב הבריות, גם אני רואה חריגות רוח אלו כגאולתם של החיים, כהעלאתם ממדרגה של קיום גרידא למדרגה של שותפות עם האלוהי. כמו שאמר ישעיה ברלין, גם בקליטת רוחניות יש אנשים שהם חירשים לצלילים. אין סיבה לצפות שכל אדם יאמין באלוהים, או בנשמה, או במוסיקה של היקום השרה את פלא קיומו.
 
 footnotes:
-¹⁵ Stephen Jay Gould and Richard Lewontin, “The Spandrels of San Marco and the Panglossian Paradigm: A Critique of the Adaptationist Programme”, Proceedings of the Royal Society of London
+¹⁵ Stephen Jay Gould and Richard Lewontin, “The Spandrels of San Marco and the Panglossian Paradigm: A Critique of the Adaptationist Programme”, Proceedings of the Royal Society of London, series B, vol. 205, 1979.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 4; Finding God 62
@@ -2847,10 +2847,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/64](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/64)
 
 
-ויליאמס הציג שאלה: מהו הדבר שהיה מצדיק את החלטתו של גוגן? הוא נעשה לאחד מגדולי הציירים בזמנו, והדבר גורם לנו לחשוב שהוא פעל נכון. אבל הוא גם עלול היה שלא להיעשות צייר דגול. אולי היה מתברר שאין לו די כשרון. גוגן לא יכול לדעת זאת מראש. איש מאתנו אינו יכול. איננו יודעים אם אנו יכולים להיעשות לדבר מה, עד שאנחנו מנסים להיות כאלה. המזל אפוא הוא שהצדיק את החלטתו של גוגן. מכאן שבחיים המוסריים יש מקום למזל.¹⁶, Cambridge, Cambridge University Press, 1981, pp. 20–39. אולי לא מיותר לציין שהתיאור שהעליתי כאן הוא תמצית גסה של טיעון מעודן להפליא.
+ויליאמס הציג שאלה: מהו הדבר שהיה מצדיק את החלטתו של גוגן? הוא נעשה לאחד מגדולי הציירים בזמנו, והדבר גורם לנו לחשוב שהוא פעל נכון. אבל הוא גם עלול היה שלא להיעשות צייר דגול. אולי היה מתברר שאין לו די כשרון. גוגן לא יכול לדעת זאת מראש. איש מאתנו אינו יכול. איננו יודעים אם אנו יכולים להיעשות לדבר מה, עד שאנחנו מנסים להיות כאלה. המזל אפוא הוא שהצדיק את החלטתו של גוגן. מכאן שבחיים המוסריים יש מקום למזל.¹⁶
 
 footnotes:
-¹⁶ Bernard Williams, Moral Luck
+¹⁶ Bernard Williams, Moral Luck, Cambridge, Cambridge University Press, 1981, pp. 20–39. אולי לא מיותר לציין שהתיאור שהעליתי כאן הוא תמצית גסה של טיעון מעודן להפליא.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 4; Finding God 65
@@ -2869,10 +2869,10 @@ footnotes:
 מִשֵּׂכֶל הָאָדָם נִדְרֶשֶׁת הַבְּחִירָה 
 בֵּין צֶמֶד שְׁלֵמֻיּוֹת: חַיִּים — אוֹ יְצִירָה. 
 אִם בַּשְּׁנִיָּה בָּחַר, וִתֵּר עַל מִבְטָחוֹ שֶׁל 
-מִשְׁכַּן הַבֶּטַח לְטוֹבַת כְּמִיהָה בַּחֹשֶׁךְ.¹⁷, Contemporary Publishing Company, 1994, p. 209.
+מִשְׁכַּן הַבֶּטַח לְטוֹבַת כְּמִיהָה בַּחֹשֶׁךְ.¹⁷
 
 footnotes:
-¹⁷ W. B. Yeats, “The Choice”, in The Collected Poems of W. B. Yeats
+¹⁷ W. B. Yeats, “The Choice”, in The Collected Poems of W. B. Yeats, Contemporary Publishing Company, 1994, p. 209.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 4; Finding God 67
@@ -2936,10 +2936,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/74](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/I%3B%20God%20and%20the%20Search%20for%20Meaning,_4%3B%20Finding%20God/r/74)
 
 
-המדע מציע הסברים. הדת מציעה משמעות. כפי שגילה ויקטור פראנקל באושוויץ, למצוא משמעות בחיים פירושו לשמוע קריאה. ״לאחר ייאוש, אדם אינו צריך לשאול 'מהי משמעות חיי?׳ אלא להבין שהוא עצמו זה שנשאל״.¹⁸, New York, Vintage, 1986, p. 13. אלוהים קורא כל אחד מאתנו למשימה; הוא שואל כל אחד מאתנו ״אייכּה״. אבל כדי לשמוע את הקריאה הזאת, עלינו ללמוד להקשיב. וכשאנו שומעים אותה, לעולם איננו יכולים לדעת בוודאות ששמענו נכון. לעולם איננו יכולים להיות בטוחים לגמרי שהקול היה קולו של אלוהים. משום כך סממניה העמוקים ביותר של האמונה הם ענווה ולא יהירות, הסתכנות ולא ודאות. יתרה מכך, אף פעם איננו יכולים לקבל התחייבות מראש שהמסע שאנחנו יוצאים אליו בעקבות הקריאה אכן יוליך אותנו ליעד המבוקש. וזאת — בעיית גוגן — היא הסיבה שאנחנו צריכים אמונה. אני חב תגלית זאת למורי, ברנרד ויליאמס, אולי גדול האתיאיסטים בזמננו.
+המדע מציע הסברים. הדת מציעה משמעות. כפי שגילה ויקטור פראנקל באושוויץ, למצוא משמעות בחיים פירושו לשמוע קריאה. ״לאחר ייאוש, אדם אינו צריך לשאול 'מהי משמעות חיי?׳ אלא להבין שהוא עצמו זה שנשאל״.¹⁸ אלוהים קורא כל אחד מאתנו למשימה; הוא שואל כל אחד מאתנו ״אייכּה״. אבל כדי לשמוע את הקריאה הזאת, עלינו ללמוד להקשיב. וכשאנו שומעים אותה, לעולם איננו יכולים לדעת בוודאות ששמענו נכון. לעולם איננו יכולים להיות בטוחים לגמרי שהקול היה קולו של אלוהים. משום כך סממניה העמוקים ביותר של האמונה הם ענווה ולא יהירות, הסתכנות ולא ודאות. יתרה מכך, אף פעם איננו יכולים לקבל התחייבות מראש שהמסע שאנחנו יוצאים אליו בעקבות הקריאה אכן יוליך אותנו ליעד המבוקש. וזאת — בעיית גוגן — היא הסיבה שאנחנו צריכים אמונה. אני חב תגלית זאת למורי, ברנרד ויליאמס, אולי גדול האתיאיסטים בזמננו.
 
 footnotes:
-¹⁸ Viktor Frankl, The Doctor and the Soul: From Psychotherapy to Logotherapy
+¹⁸ Viktor Frankl, The Doctor and the Soul: From Psychotherapy to Logotherapy, New York, Vintage, 1986, p. 13.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, I; God and the Search for Meaning, 4; Finding God 75
@@ -2961,10 +2961,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_5%3B%20What%20We%20Stand%20to%20Lose/r/1](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_5%3B%20What%20We%20Stand%20to%20Lose/r/1)
 
 
-סילוקו של אלוהים, כשהוא עקבי ונעשה מתוך עיון, גוזר על האדם חורבן, במובן זה שהוא מחסל את כל מה שנהגנו להחשיב כמהותה של האנושיות, או שולל ממנה את משמעותה: חיפוש האמת, ידיעת טוב ורע, התביעה לכבוד אנושי, התביעה ליצור משהו שיעמוד בפני הרסנותו האדישה של הזמן. (לשק קוֹלָקובסקי¹, London, Fontana, 1982, p. 215.)
+סילוקו של אלוהים, כשהוא עקבי ונעשה מתוך עיון, גוזר על האדם חורבן, במובן זה שהוא מחסל את כל מה שנהגנו להחשיב כמהותה של האנושיות, או שולל ממנה את משמעותה: חיפוש האמת, ידיעת טוב ורע, התביעה לכבוד אנושי, התביעה ליצור משהו שיעמוד בפני הרסנותו האדישה של הזמן. (לשק קוֹלָקובסקי¹)
 
 footnotes:
-¹ Leszek Kolakowski, Religion
+¹ Leszek Kolakowski, Religion, London, Fontana, 1982, p. 215.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 5; What We Stand to Lose 2
@@ -2996,10 +2996,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_5%3B%20What%20We%20Stand%20to%20Lose/r/5](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_5%3B%20What%20We%20Stand%20to%20Lose/r/5)
 
 
-האבדן אינו ניכר לעין מיד, אבל ערכנו האנושי מתכרסם בסמוי. פוליטיקאים מודדים את ערכנו על פי הפתק שאנו תוחבים למעטפה בקלפי, כלכלנים מודדים אותנו על פי תלוש המשכורת שקיבלנו, פרסומאים על פי הרגלי הקנייה שלנו, ואנשי התרבות והבידור על פי התנהלותנו בשעות הפנאי. העולם שמחוץ לדת אינו מציע שום בסיס יציב למתן ערך בלתי־מותנה לאדם; שום בסיס שימלא את התפקיד שרעיון צלם אלוהים ממלא בדתות המערב. אמנם רבים ניסו ליצור חלופה חילונית, אבל כל הניסיונות הללו סופם היה לנחול כישלון.², Bloomington, Indiana University Press, 1994, p. 270. גם ניסוי מדעי לבחינת עמידותו של הבסיס הקאנטיאני לכבוד האדם הראה שהוא קורס בתנאי לחץ. אף לא אחד מהם החזיק מעמד תחת לחץ. בעת החדשה הוכח הדבר ארבע פעמים, בארבעת הניסיונות הגדולים של יצירת סדר חברתי חדש על בסיס חילוני: המהפכה הצרפתית, ברית־המועצות הסטליניסטית, גרמניה הנאצית וסין הקומוניסטית. כשהקודשים מושלכים למדורה, חיי אדם עולים באש.
+האבדן אינו ניכר לעין מיד, אבל ערכנו האנושי מתכרסם בסמוי. פוליטיקאים מודדים את ערכנו על פי הפתק שאנו תוחבים למעטפה בקלפי, כלכלנים מודדים אותנו על פי תלוש המשכורת שקיבלנו, פרסומאים על פי הרגלי הקנייה שלנו, ואנשי התרבות והבידור על פי התנהלותנו בשעות הפנאי. העולם שמחוץ לדת אינו מציע שום בסיס יציב למתן ערך בלתי־מותנה לאדם; שום בסיס שימלא את התפקיד שרעיון צלם אלוהים ממלא בדתות המערב. אמנם רבים ניסו ליצור חלופה חילונית, אבל כל הניסיונות הללו סופם היה לנחול כישלון.² אף לא אחד מהם החזיק מעמד תחת לחץ. בעת החדשה הוכח הדבר ארבע פעמים, בארבעת הניסיונות הגדולים של יצירת סדר חברתי חדש על בסיס חילוני: המהפכה הצרפתית, ברית־המועצות הסטליניסטית, גרמניה הנאצית וסין הקומוניסטית. כשהקודשים מושלכים למדורה, חיי אדם עולים באש.
 
 footnotes:
-² הניסיון הראשון העולה על הדעת הוא זה של עמנואל קאנט, בצו המוסרי הקטגורי שלו, הקובע שישויות רציונליות (קרי האדם) הן מטרות בפני עצמן ולא אמצעים למשהו אחר. ראה עמנואל קאנט, הנחת יסוד למטפיזיקה של המידות, מגרמנית: מ׳ שפי, ירושלים: מאגנס, תשמ״ד, וכן בתרגום חנן אלשטיין, תל אביב: עליית הגג וידיעות ספרים, 2011. אולם כפי שציינתי בפרק הקודם, קאנט ביטא השקפות אנטישמיות ארסיות. יתרה מזאת, אדולף אייכמן, הנחשב לאדריכל השואה, הציג את עצמו כקאנטיאני שפעל על פי הצו הקטגורי. כמו שהראה הפילוסוף אמיל פקנהיים, אייכמן אכן נענה לשני עקרונות היסוד של קאנט: טוהר המוטיבציה והאוניברסליזציה. הוא היה ״רוצח המונים אידיאליסט ונאמן לתפקידו, לא סתם רוצח סדיסט או אופורטוניסט״, והסיסמה המכוננת של פעילותו הייתה ״לעשות על ידי רצונו שלו את רצון הפיהרר לחוק אוניברסלי״. Emil Fackenheim, To Mend the World: Foundations of Post-Holocaust Jewish Thought
+² הניסיון הראשון העולה על הדעת הוא זה של עמנואל קאנט, בצו המוסרי הקטגורי שלו, הקובע שישויות רציונליות (קרי האדם) הן מטרות בפני עצמן ולא אמצעים למשהו אחר. ראה עמנואל קאנט, הנחת יסוד למטפיזיקה של המידות, מגרמנית: מ׳ שפי, ירושלים: מאגנס, תשמ״ד, וכן בתרגום חנן אלשטיין, תל אביב: עליית הגג וידיעות ספרים, 2011. אולם כפי שציינתי בפרק הקודם, קאנט ביטא השקפות אנטישמיות ארסיות. יתרה מזאת, אדולף אייכמן, הנחשב לאדריכל השואה, הציג את עצמו כקאנטיאני שפעל על פי הצו הקטגורי. כמו שהראה הפילוסוף אמיל פקנהיים, אייכמן אכן נענה לשני עקרונות היסוד של קאנט: טוהר המוטיבציה והאוניברסליזציה. הוא היה ״רוצח המונים אידיאליסט ונאמן לתפקידו, לא סתם רוצח סדיסט או אופורטוניסט״, והסיסמה המכוננת של פעילותו הייתה ״לעשות על ידי רצונו שלו את רצון הפיהרר לחוק אוניברסלי״. Emil Fackenheim, To Mend the World: Foundations of Post-Holocaust Jewish Thought, Bloomington, Indiana University Press, 1994, p. 270. גם ניסוי מדעי לבחינת עמידותו של הבסיס הקאנטיאני לכבוד האדם הראה שהוא קורס בתנאי לחץ.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 5; What We Stand to Lose 6
@@ -3098,10 +3098,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_5%3B%20What%20We%20Stand%20to%20Lose/r/17](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_5%3B%20What%20We%20Stand%20to%20Lose/r/17)
 
 
-**מקבת** של שייקספיר מהדהד בשורות אלו בקולי קולות. וכמו ליידי מקבת, גם ניטשה עצמו יצא בסופו של דבר מדעתו, ובאחת־עשרה שנות חייו האחרונות היה חולה נפש. ניטשה פרסם את **המדע העליז** ב־1882. עד אז, רבים מגדולי האינטלקטואלים איבדו את אמונתם. בבריטניה היו ביניהם ג׳ורג׳ אליוט, מתיו ארנולד, וכן מי שהשפיע עמוקות על הגותו של ניטשה אף שהאחרון סירב להודות בכך, צ׳רלס דרווין.⁴Oxford, Oxford University Press, 2004. על אבדן אמונתם הדתית של אנשי רוח אנגלים במאה התשע־עשרה ראה A. N. Wilson, *God’s Funeral*, New York, W. W. Norton & Co., 1999.
+**מקבת** של שייקספיר מהדהד בשורות אלו בקולי קולות. וכמו ליידי מקבת, גם ניטשה עצמו יצא בסופו של דבר מדעתו, ובאחת־עשרה שנות חייו האחרונות היה חולה נפש. ניטשה פרסם את **המדע העליז** ב־1882. עד אז, רבים מגדולי האינטלקטואלים איבדו את אמונתם. בבריטניה היו ביניהם ג׳ורג׳ אליוט, מתיו ארנולד, וכן מי שהשפיע עמוקות על הגותו של ניטשה אף שהאחרון סירב להודות בכך, צ׳רלס דרווין.⁴
 
 footnotes:
-⁴ על השפעתו של דרווין על ניטשה ראה John Richardson, Nietzsche’s New Darwinism,
+⁴ על השפעתו של דרווין על ניטשה ראה John Richardson, Nietzsche’s New Darwinism, Oxford, Oxford University Press, 2004. על אבדן אמונתם הדתית של אנשי רוח אנגלים במאה התשע־עשרה ראה A. N. Wilson, God’s Funeral, New York, W. W. Norton & Co., 1999.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 5; What We Stand to Lose 18
@@ -3120,10 +3120,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_5%3B%20What%20We%20Stand%20to%20Lose/r/19](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_5%3B%20What%20We%20Stand%20to%20Lose/r/19)
 
 
-ניטשה לא היה דמות שולית בתולדות ההגות האירופית. אם עלינו להכתיר אדם אחד כנביא המוסר — או האנטי־מוסר — הבכיר של העידן המודרני, אין ספק שזהו ניטשה. מנחה עבודת הדוקטור שלי, ברנרד ויליאמס, העריץ אותו ואמר שהיה רוצה לצטט מדבריו מדי עשרים דקות. לבהירות שראה בה את תוצאות נטישתה של האתיקה הנוצרית לא היו מתחרים. ניטשה חרץ בלי היסוס את המסקנה הדרוויניסטית. החזק מוכרח לחסל את החלש. העיקרון הנוצרי של אכפתיות כלפי החלש נוגד את הטבע ואת ההיגיון של העוצמה. הרעיון הנוצרי של אהבה אוניברסלית לאנושות משמעו למעשה ״העדפת כל הסובל, הכושל, המנוון: אהבה אשר כזאת דלדלה והחלישה בפועל את הכוח ואת האחריות ואת החובה העליונה להקריב בני־אדם״.⁶, trans. Walter Kaufmann, New York, Random House, 1967, par. 246, p. 142.
+ניטשה לא היה דמות שולית בתולדות ההגות האירופית. אם עלינו להכתיר אדם אחד כנביא המוסר — או האנטי־מוסר — הבכיר של העידן המודרני, אין ספק שזהו ניטשה. מנחה עבודת הדוקטור שלי, ברנרד ויליאמס, העריץ אותו ואמר שהיה רוצה לצטט מדבריו מדי עשרים דקות. לבהירות שראה בה את תוצאות נטישתה של האתיקה הנוצרית לא היו מתחרים. ניטשה חרץ בלי היסוס את המסקנה הדרוויניסטית. החזק מוכרח לחסל את החלש. העיקרון הנוצרי של אכפתיות כלפי החלש נוגד את הטבע ואת ההיגיון של העוצמה. הרעיון הנוצרי של אהבה אוניברסלית לאנושות משמעו למעשה ״העדפת כל הסובל, הכושל, המנוון: אהבה אשר כזאת דלדלה והחלישה בפועל את הכוח ואת האחריות ואת החובה העליונה להקריב בני־אדם״.⁶
 
 footnotes:
-⁶ Friedrich Nietzsche, The Will to Power
+⁶ Friedrich Nietzsche, The Will to Power, trans. Walter Kaufmann, New York, Random House, 1967, par. 246, p. 142.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 5; What We Stand to Lose 20
@@ -3304,10 +3304,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/6](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/6)
 
 
-לא מושג מוגדר, גם לא חזות מסוימת ושי מיוחד העניקו לך, הו אדם, למען תוכל להשיג כל דבר אשר בו חפצת בתודעתך, ברצונך וברגשותיך; וכך הדבר הזה שלך יהיה. טבעם, המוגדר מראש, של היצורים האחרים, תחום בתוך גבולותיהם של חוקים שאנו קבענו. ואילו אתה, שלא תיאלץ להיות נתון בתוך שום סייג, לפי בחירתך — והלוא לשלטון בחירה זו נתתיך — תקבע אתה עצמך את מהות טבעך… לא עשינוך שמימי גם לא ארצי, לא בן־תמותה גם לא בן־אלמוות, כדי שאתה — שהנך, אם אפשר להגדיר זאת כך, בעל תואר־כבוד של יוצר־עצמך וצר־צורתך שלך — אתה תיצור את עצמך בצורה בה תבחר.³, Chicago, University of Chicago Press, 1948; M. V. Dougherty (ed.), *Pico della Mirandola: New Essays*, Cambridge, Cambridge University Press, 2008.
+לא מושג מוגדר, גם לא חזות מסוימת ושי מיוחד העניקו לך, הו אדם, למען תוכל להשיג כל דבר אשר בו חפצת בתודעתך, ברצונך וברגשותיך; וכך הדבר הזה שלך יהיה. טבעם, המוגדר מראש, של היצורים האחרים, תחום בתוך גבולותיהם של חוקים שאנו קבענו. ואילו אתה, שלא תיאלץ להיות נתון בתוך שום סייג, לפי בחירתך — והלוא לשלטון בחירה זו נתתיך — תקבע אתה עצמך את מהות טבעך… לא עשינוך שמימי גם לא ארצי, לא בן־תמותה גם לא בן־אלמוות, כדי שאתה — שהנך, אם אפשר להגדיר זאת כך, בעל תואר־כבוד של יוצר־עצמך וצר־צורתך שלך — אתה תיצור את עצמך בצורה בה תבחר.³
 
 footnotes:
-³ ג׳ובאני פיקו דלה־מירנדולה, נאום על כבוד האדם, מלטינית: גאיו שילוני, ירושלים: כרמל, 1990, עמ׳ 24–25. ראה Ernst Cassirer, Paul Oskar Kristeller, and John Herman Randall, Jr., The Renaissance Philosophy of Man
+³ ג׳ובאני פיקו דלה־מירנדולה, נאום על כבוד האדם, מלטינית: גאיו שילוני, ירושלים: כרמל, 1990, עמ׳ 24–25. ראה Ernst Cassirer, Paul Oskar Kristeller, and John Herman Randall, Jr., The Renaissance Philosophy of Man, Chicago, University of Chicago Press, 1948; M. V. Dougherty (ed.), Pico della Mirandola: New Essays, Cambridge, Cambridge University Press, 2008.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 6; Human Dignity 7
@@ -3331,10 +3331,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/9](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/9)
 
 
-איך הגיע פיקו לפרשנותו לבריאת האדם, שהתיאולוגיה הנוצרית הוקיעה עד ימיו כדברי כפירה מבית מדרשו הדחוי של הנזיר פלאגיאנוס? ככל הידוע, זו הייתה תוצאת מפגשו של פיקו בפדובה עם המלומד היהודי רבי אליהו דֶלְמֶדִיגוֹ, שלימד אותו עברית וארמית, הכיר לו את התלמוד הבבלי ואת פרשני המקרא היהודיים הקלאסיים, ואף הדריך אותו בשבילי תורת הקבלה.⁴, Philadelphia, University of Pennsylvania Press, 2004, pp. 39–66. מפגשים מסוג זה היו נדירים מאוד. הנוצרים לא חיזרו אחר תורתם של יהודים, והיהודים מצדם נזהרו מללמד נוצרים. הידידות בין צמד המלומדים גרמה סבל לשניהם, איש־איש בקהילתו הדתית. פיקו הואשם בכפירה, ולדלמדיגו התייחסו מעתה יהודי איטליה בחשדנות**.**
+איך הגיע פיקו לפרשנותו לבריאת האדם, שהתיאולוגיה הנוצרית הוקיעה עד ימיו כדברי כפירה מבית מדרשו הדחוי של הנזיר פלאגיאנוס? ככל הידוע, זו הייתה תוצאת מפגשו של פיקו בפדובה עם המלומד היהודי רבי אליהו דֶלְמֶדִיגוֹ, שלימד אותו עברית וארמית, הכיר לו את התלמוד הבבלי ואת פרשני המקרא היהודיים הקלאסיים, ואף הדריך אותו בשבילי תורת הקבלה.⁴ מפגשים מסוג זה היו נדירים מאוד. הנוצרים לא חיזרו אחר תורתם של יהודים, והיהודים מצדם נזהרו מללמד נוצרים. הידידות בין צמד המלומדים גרמה סבל לשניהם, איש־איש בקהילתו הדתית. פיקו הואשם בכפירה, ולדלמדיגו התייחסו מעתה יהודי איטליה בחשדנות**.**
 
 footnotes:
-⁴ על דלמדיגו ראה במבוא שכתב יעקב יהושע רוס לספרו של דלמדיגו שההדיר, ספר בחינת הדת לרבי אליהו דלמדיגו מקנדיא, תל אביב: אוניברסיטת תל אביב, 1984. וכן ראה Harvey Hames, “Elijah DelMedigo: An Archetype of the Halakhic Man?” in David Ruderman and Giuseppe Veltri (eds.), Cultural Intermediaries: Jewish Intellectuals in Early Modern Italy
+⁴ על דלמדיגו ראה במבוא שכתב יעקב יהושע רוס לספרו של דלמדיגו שההדיר, ספר בחינת הדת לרבי אליהו דלמדיגו מקנדיא, תל אביב: אוניברסיטת תל אביב, 1984. וכן ראה Harvey Hames, “Elijah DelMedigo: An Archetype of the Halakhic Man?” in David Ruderman and Giuseppe Veltri (eds.), Cultural Intermediaries: Jewish Intellectuals in Early Modern Italy, Philadelphia, University of Pennsylvania Press, 2004, pp. 39–66.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 6; Human Dignity 10
@@ -3366,10 +3366,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/13](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/13)
 
 
-אילו סוגיות מוסריות יעלה שיבוט בני־אדם? דתות מסוימות קובעות כי בני־האדם שונים באופן יסודי מיונקים אחרים: בני־האדם ניחנו בידי ישות אלוהית בנשמות בנות־אלמוות, והדבר מקנה להם ערך שאינו בר־השוואה לערכם של יצורים אחרים. טבע האדם נחשב ייחודי ומקודש… ככל שהידע המדעי מאפשר לקבוע, ההומו ספיינס הוא בן לממלכת החי. היכולות האנושיות נמצאו שונות מאלו שישנן לבעלי החיים המפותחים לא במהות אלא במידה. הרפרטואר העשיר של המחשבות, הרגשות, השאיפות והתקוות הבא לידי ביטוי אצל בני־האדם נובע כנראה מתהליכים אלקטרומכניים במוח, ולא מנֶפש נטולת חומריות הפועלת בדרכים שאינן יכולות להתגלות בעזרת שום מכשור…לא ראוי שתפיסה של טבע האדם ששורשיה בעברה המיתי של האנושות תשמש אַמת המידה העיקרית שלנו בבואנו לקבל החלטות מוסריות בשאלת השיבוט.⁵, vol. 17, no. 3, 1997. ראה Leon Kass, *Life, Liberty, and the Defense of Dignity: The Challenge for Bioethics*, San Francisco, Encounter Books, 2002. למאמר תמציתי יותר של קאס בנושא זה בעברית ראה ליאון קאס, ״השיבוט ועתיד האנושות״, **תכלת** 12, אביב תשס״ב/2002, עמ׳ 24–50.
+אילו סוגיות מוסריות יעלה שיבוט בני־אדם? דתות מסוימות קובעות כי בני־האדם שונים באופן יסודי מיונקים אחרים: בני־האדם ניחנו בידי ישות אלוהית בנשמות בנות־אלמוות, והדבר מקנה להם ערך שאינו בר־השוואה לערכם של יצורים אחרים. טבע האדם נחשב ייחודי ומקודש… ככל שהידע המדעי מאפשר לקבוע, ההומו ספיינס הוא בן לממלכת החי. היכולות האנושיות נמצאו שונות מאלו שישנן לבעלי החיים המפותחים לא במהות אלא במידה. הרפרטואר העשיר של המחשבות, הרגשות, השאיפות והתקוות הבא לידי ביטוי אצל בני־האדם נובע כנראה מתהליכים אלקטרומכניים במוח, ולא מנֶפש נטולת חומריות הפועלת בדרכים שאינן יכולות להתגלות בעזרת שום מכשור…לא ראוי שתפיסה של טבע האדם ששורשיה בעברה המיתי של האנושות תשמש אַמת המידה העיקרית שלנו בבואנו לקבל החלטות מוסריות בשאלת השיבוט.⁵
 
 footnotes:
-⁵ Free Inquiry Magazine
+⁵ Free Inquiry Magazine, vol. 17, no. 3, 1997. ראה Leon Kass, Life, Liberty, and the Defense of Dignity: The Challenge for Bioethics, San Francisco, Encounter Books, 2002. למאמר תמציתי יותר של קאס בנושא זה בעברית ראה ליאון קאס, ״השיבוט ועתיד האנושות״, תכלת 12, אביב תשס״ב/2002, עמ׳ 24–50.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 6; Human Dignity 14
@@ -3453,10 +3453,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/23](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/23)
 
 
-ולבסוף (המילה ״לבסוף״ נכונה לרגע כתיבת שורות אלו, אך מי יודע אם גם לרגע קריאתן) הגיעו הניאו־דרוויניסטים, ועל הכוונת שלהם הדבר האחרון שעוד נותר לבני־האדם להתגאות בו: האלטרואיזם שלהם, נכונותם לתת מעצמם למען אחרים. זה רק נדמה לנו, טוענים הסוציוביולוגים. האדם, ככלות הכול, אינו אלא אמצעי שכפול של גנים. אנחנו יכולים לספר לעצמנו סיפורים על הקרָבה ואצילות נפש מעכשיו עד מחרתיים, אבל על פי האמת מעשינו האלטרואיסטיים־כביכול הם רק אמצעים להבטחת הישרדות הגנים שלנו ומעברם לדור הבא. אנחנו עוזרים רק לבני־מיננו, וביחס ישר לשיעור הגנים שהם חולקים אתנו. ״גָרֵד אלטרואיסט״, אמר מייקל גיזלין, ״ותקבל צָבוּע מדמם״.⁸, Berkeley, University of California Press, 1974, p. 247.
+ולבסוף (המילה ״לבסוף״ נכונה לרגע כתיבת שורות אלו, אך מי יודע אם גם לרגע קריאתן) הגיעו הניאו־דרוויניסטים, ועל הכוונת שלהם הדבר האחרון שעוד נותר לבני־האדם להתגאות בו: האלטרואיזם שלהם, נכונותם לתת מעצמם למען אחרים. זה רק נדמה לנו, טוענים הסוציוביולוגים. האדם, ככלות הכול, אינו אלא אמצעי שכפול של גנים. אנחנו יכולים לספר לעצמנו סיפורים על הקרָבה ואצילות נפש מעכשיו עד מחרתיים, אבל על פי האמת מעשינו האלטרואיסטיים־כביכול הם רק אמצעים להבטחת הישרדות הגנים שלנו ומעברם לדור הבא. אנחנו עוזרים רק לבני־מיננו, וביחס ישר לשיעור הגנים שהם חולקים אתנו. ״גָרֵד אלטרואיסט״, אמר מייקל גיזלין, ״ותקבל צָבוּע מדמם״.⁸
 
 footnotes:
-⁸ Michael T. Ghiselin, The Economy of Nature and the Evolution of Sex
+⁸ Michael T. Ghiselin, The Economy of Nature and the Evolution of Sex, Berkeley, University of California Press, 1974, p. 247.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 6; Human Dignity 24
@@ -3464,10 +3464,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/24](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/24)
 
 
-וזה לא הכול. לניאו־דרוויניסטים קוסמת האפשרות שהאבולוציה מתנהלת במקריות גמורה, במוטציות גנטיות אקראיות המפיקות את כל המגוון שמתוכו נעשית הברירה הטבעית. סטיבן ג׳ גוּלד הגיע למסקנה שאם הסרט של האבולוציה היה מורץ פעם נוספת, אין שום ודאות שהמין האנושי היה מופיע שוב.⁹, New York, W. W. Norton & Co., 1989, p. 51. אם כן, לא רק שהאדם לא נוצר במעשה מיוחד של בריאה אלוהית, עצם קיומו הוא פרי מקרה.
+וזה לא הכול. לניאו־דרוויניסטים קוסמת האפשרות שהאבולוציה מתנהלת במקריות גמורה, במוטציות גנטיות אקראיות המפיקות את כל המגוון שמתוכו נעשית הברירה הטבעית. סטיבן ג׳ גוּלד הגיע למסקנה שאם הסרט של האבולוציה היה מורץ פעם נוספת, אין שום ודאות שהמין האנושי היה מופיע שוב.⁹ אם כן, לא רק שהאדם לא נוצר במעשה מיוחד של בריאה אלוהית, עצם קיומו הוא פרי מקרה.
 
 footnotes:
-⁹ Stephen Jay Gould, Wonderful Life
+⁹ Stephen Jay Gould, Wonderful Life, New York, W. W. Norton & Co., 1989, p. 51.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 6; Human Dignity 25
@@ -3521,10 +3521,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/30](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/30)
 
 
-אין לזה שום הצדקה. העובדה שאנחנו ממלאים רק חלקיק מזערי מנפחו של היקום ופלח קטנטן מכּוּלִיוּתו של הזמן אינה אומרת דבר על מידת חשיבותנו. נכון, יש לנו מניעים אפלים, אבל יש לנו גם אידיאלים נשגבים, ולפעמים האחרונים מצליחים לרומם אותנו אל מחוץ לשדה הכבידה של הראשונים. אין שום הכרח לוגי לאמץ את ״הרמנויטיקת החשד״¹², New Haven, Yale University Press, 1970. של המרקסיסטים, הפרוידיאנים והניאו־דרוויניסטים, הטוענת שאיננו מתכוונים באמת למה שאנחנו אומרים, ושתקשורת אנושית היא תמיד הונאה או הונאה עצמית. נאמר זאת בלי כחל ושרק: זוהי ציניות טהורה, המערערת את האמון שהיחסים האנושיים והמוסדות האנושיים תלויים בו.
+אין לזה שום הצדקה. העובדה שאנחנו ממלאים רק חלקיק מזערי מנפחו של היקום ופלח קטנטן מכּוּלִיוּתו של הזמן אינה אומרת דבר על מידת חשיבותנו. נכון, יש לנו מניעים אפלים, אבל יש לנו גם אידיאלים נשגבים, ולפעמים האחרונים מצליחים לרומם אותנו אל מחוץ לשדה הכבידה של הראשונים. אין שום הכרח לוגי לאמץ את ״הרמנויטיקת החשד״¹² של המרקסיסטים, הפרוידיאנים והניאו־דרוויניסטים, הטוענת שאיננו מתכוונים באמת למה שאנחנו אומרים, ושתקשורת אנושית היא תמיד הונאה או הונאה עצמית. נאמר זאת בלי כחל ושרק: זוהי ציניות טהורה, המערערת את האמון שהיחסים האנושיים והמוסדות האנושיים תלויים בו.
 
 footnotes:
-¹² המונח שאוב מכתביו של פול ריקר. ראה ספרו Paul Ricoeur, Freud and Philosophy: An Essay on Interpretation
+¹² המונח שאוב מכתביו של פול ריקר. ראה ספרו Paul Ricoeur, Freud and Philosophy: An Essay on Interpretation, New Haven, Yale University Press, 1970.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 6; Human Dignity 31
@@ -3532,10 +3532,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/31](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/31)
 
 
-אין מדובר כאן בהתחשבנות על קוצה של יו״ד. למרקסיזם ולדרוויניזם נצמד תג מחיר בחיי אדם, שגבוה כמוהו לא היה מעולם בתולדות הרעיונות. אבהיר: אין שום סיבה לחשוב שמרקס ודרווין עצמם היו מסכימים לשימוש שנעשה ברעיונותיהם. לו ידעו מה עתיד להיעשות בשמם, שערותיהם היו סומרות. ובכל זאת, אסור לנו לשכוח שהמרקסיזם הוליד את ברית־המועצות ואת משטר הבלהות של סטלין, ושהדרוויניזם החברתי היה אחד ממקורות ההשראה העיקריים של גרמניה הנאצית, ושל היטלר בפרט.¹³, Palgrave, Macmillan, 2004. ראה גם Dennis Sewell, *The Political Gene*, London, Picador, 2009.
+אין מדובר כאן בהתחשבנות על קוצה של יו״ד. למרקסיזם ולדרוויניזם נצמד תג מחיר בחיי אדם, שגבוה כמוהו לא היה מעולם בתולדות הרעיונות. אבהיר: אין שום סיבה לחשוב שמרקס ודרווין עצמם היו מסכימים לשימוש שנעשה ברעיונותיהם. לו ידעו מה עתיד להיעשות בשמם, שערותיהם היו סומרות. ובכל זאת, אסור לנו לשכוח שהמרקסיזם הוליד את ברית־המועצות ואת משטר הבלהות של סטלין, ושהדרוויניזם החברתי היה אחד ממקורות ההשראה העיקריים של גרמניה הנאצית, ושל היטלר בפרט.¹³
 
 footnotes:
-¹³ העיון המרשים ביותר בנושא נמצא אצל Richard Weikart, From Darwin to Hitler
+¹³ העיון המרשים ביותר בנושא נמצא אצל Richard Weikart, From Darwin to Hitler, Palgrave, Macmillan, 2004. ראה גם Dennis Sewell, The Political Gene, London, Picador, 2009.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 6; Human Dignity 32
@@ -3567,10 +3567,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/35](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/35)
 
 
-גזע חזק ידחק את רגליו של החלש ממנו, שכן דחף החיים בצורתו הסופית יבתק את כל הכבלים המגוחכים של הדבר המכונֶה האנושיות של יחידים, כדי לפנות מקום לאנושיות של הטבע — זו המחסלת את החלש ומפלסת דרך לחזק.¹⁴, Munich, 1943, pp. 144–145, מצוטט אצל Weikart, *From Darwin to Hitler*, p. 211.
+גזע חזק ידחק את רגליו של החלש ממנו, שכן דחף החיים בצורתו הסופית יבתק את כל הכבלים המגוחכים של הדבר המכונֶה האנושיות של יחידים, כדי לפנות מקום לאנושיות של הטבע — זו המחסלת את החלש ומפלסת דרך לחזק.¹⁴
 
 footnotes:
-¹⁴ Adolf Hitler, Mein Kampf
+¹⁴ Adolf Hitler, Mein Kampf, Munich, 1943, pp. 144–145, מצוטט אצל Weikart, From Darwin to Hitler, p. 211.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 6; Human Dignity 36
@@ -3605,10 +3605,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/39](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/39)
 
 
-ההידרדרות בגרמניה הייתה כמעט חלקה. זה התחיל בעיקור כפוי של טיפוסים בלתי־רצויים, המשיך בהריגת ״ילדים פגומים״ בבתי החולים, עבר להריגת מבוגרים ״פגומים״ (נכים בגופם או בשכלם) במרכזים מיוחדים באמצעות גז פחמן חד־חמצני, והתרחב למחנות הריכוז וההשמדה. התכנית כולה הוצאה לפועל בידי רופאים ופסיכיאטרים, ורק קומץ מאלה שנקראו למלאכה התנגדו. היא הופסקה באוגוסט 1941 בשל מחאה שהתעוררה נגדה, בעיקר מכיוון הכנסיות.¹⁶, 2nd ed., New York, Basic Books, 2000, בעיקר בעמ׳ 80–95.
+ההידרדרות בגרמניה הייתה כמעט חלקה. זה התחיל בעיקור כפוי של טיפוסים בלתי־רצויים, המשיך בהריגת ״ילדים פגומים״ בבתי החולים, עבר להריגת מבוגרים ״פגומים״ (נכים בגופם או בשכלם) במרכזים מיוחדים באמצעות גז פחמן חד־חמצני, והתרחב למחנות הריכוז וההשמדה. התכנית כולה הוצאה לפועל בידי רופאים ופסיכיאטרים, ורק קומץ מאלה שנקראו למלאכה התנגדו. היא הופסקה באוגוסט 1941 בשל מחאה שהתעוררה נגדה, בעיקר מכיוון הכנסיות.¹⁶
 
 footnotes:
-¹⁶ הסיפור המלא מסופר אצל Robert Jay Lifton, The Nazi Doctors
+¹⁶ הסיפור המלא מסופר אצל Robert Jay Lifton, The Nazi Doctors, 2nd ed., New York, Basic Books, 2000, בעיקר בעמ׳ 80–95.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 6; Human Dignity 40
@@ -3710,10 +3710,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/50](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/50)
 
 
-לכל תרבות יש דרך לזהות תבניות התנהגות מזיקות ולהציב להן גבולות. לכל תרבות יש דרך לומר ״לא״ ו״אַל״. בחברות המיתולוגיות מילא את התפקיד מושג הטאבו. במורשת היודיאו־נוצרית עושה זאת המצווה האלוהית. יש דברים מסוימים שאסור לאדם לעשות, יהיה אשר יהיה. זה מה שאבד בעידן המודרני. פרידריך האייק קרא לזה ״היהירות הרת האסון״: המחשבה שאנחנו יודעים טוב יותר מאבותינו, שאנחנו יכולים לחשב את תוצאות מעשינו טוב מהם, להשתמט מהאיסורים שהם הקפידו עליהם ולהשיג מה שידם קצרה מלהשיג.²¹, Chicago, University of Chicago Press, 1989.
+לכל תרבות יש דרך לזהות תבניות התנהגות מזיקות ולהציב להן גבולות. לכל תרבות יש דרך לומר ״לא״ ו״אַל״. בחברות המיתולוגיות מילא את התפקיד מושג הטאבו. במורשת היודיאו־נוצרית עושה זאת המצווה האלוהית. יש דברים מסוימים שאסור לאדם לעשות, יהיה אשר יהיה. זה מה שאבד בעידן המודרני. פרידריך האייק קרא לזה ״היהירות הרת האסון״: המחשבה שאנחנו יודעים טוב יותר מאבותינו, שאנחנו יכולים לחשב את תוצאות מעשינו טוב מהם, להשתמט מהאיסורים שהם הקפידו עליהם ולהשיג מה שידם קצרה מלהשיג.²¹
 
 footnotes:
-²¹ Friedrich A. Von Hayek and William Warren Bartley, The Fatal Conceit: The Errors of Socialism
+²¹ Friedrich A. Von Hayek and William Warren Bartley, The Fatal Conceit: The Errors of Socialism, Chicago, University of Chicago Press, 1989.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 6; Human Dignity 51
@@ -3785,10 +3785,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/59](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/59)
 
 
-כל מדיקליזציה של התנהגות אנושית, הפיכתה לעניין רפואי, היא סילוקה של התנהגות זו מתחומי החופש והאחריות. מגמת המדיקליזציה המתרחבת עלולה אפוא ביום מן הימים להעמיד באור בעייתי את כל רעיון החופש והאחריות האישית. כשזה יקרה, הצדק הפלילי כולו — החוקים, בתי המשפט, המשפטים, העונשים — יתרוקנו ממשמעות, ומפרי חוק יטופלו בלובוטומיה, ניתוח לניתוק בין אונות מוח, כפי שנעשה בכמה מקומות בשנות הארבעים ובתחילת שנות החמישים. הצדק ייעלם, ואת מקומו תתפוס השליטה החברתית. יקום עולם חדש אמיץ, ברוח הרומן הידוע של אלדוס האקסלי שנשא שם זה: עולם שבו אנשים כבר אינם מקווים, שואפים ואוהבים, אלא מכוּוָנים לשביעות רצון מתמדת באמצעות תרופות משנות־תודעה וחוויות וירטואליות. עולם כזה אפשרי לחלוטין כבר היום. את גלישתנו אליו עוצרת רק האמונה שאנחנו חופשיים, שאנחנו ראויים לאושר שהוא יותר מאקסטזה נרקוטית פרי מעלליו הנוירוכימיים של הסרוטונין.²², Basic Books, New York, 1974, pp. 42–45: אם יציעו לנו את האפשרות לוותר על חיינו הממשיים ולבלות את כל זמננו מחוברים למכונה שתדמה זרם מתמיד של חוויות מענגות שאנו נהיו משוכנעים שהן ממשיות, האם נסכים? נוזיק משער שהתשובה תהיה ״לא״. אבל אין שום ערובה שתמיד נחשוב כך.
+כל מדיקליזציה של התנהגות אנושית, הפיכתה לעניין רפואי, היא סילוקה של התנהגות זו מתחומי החופש והאחריות. מגמת המדיקליזציה המתרחבת עלולה אפוא ביום מן הימים להעמיד באור בעייתי את כל רעיון החופש והאחריות האישית. כשזה יקרה, הצדק הפלילי כולו — החוקים, בתי המשפט, המשפטים, העונשים — יתרוקנו ממשמעות, ומפרי חוק יטופלו בלובוטומיה, ניתוח לניתוק בין אונות מוח, כפי שנעשה בכמה מקומות בשנות הארבעים ובתחילת שנות החמישים. הצדק ייעלם, ואת מקומו תתפוס השליטה החברתית. יקום עולם חדש אמיץ, ברוח הרומן הידוע של אלדוס האקסלי שנשא שם זה: עולם שבו אנשים כבר אינם מקווים, שואפים ואוהבים, אלא מכוּוָנים לשביעות רצון מתמדת באמצעות תרופות משנות־תודעה וחוויות וירטואליות. עולם כזה אפשרי לחלוטין כבר היום. את גלישתנו אליו עוצרת רק האמונה שאנחנו חופשיים, שאנחנו ראויים לאושר שהוא יותר מאקסטזה נרקוטית פרי מעלליו הנוירוכימיים של הסרוטונין.²² אבל אין שום ערובה שתמיד נחשוב כך.
 
 footnotes:
-²² טיעון זה נוסח היטב בפסקה המפורסמת של רוברט נוזיק על ״מכונת החוויות״, בספרו Robert Nozick, Anarchy, State, and Utopia
+²² טיעון זה נוסח היטב בפסקה המפורסמת של רוברט נוזיק על ״מכונת החוויות״, בספרו Robert Nozick, Anarchy, State, and Utopia, Basic Books, New York, 1974, pp. 42–45: אם יציעו לנו את האפשרות לוותר על חיינו הממשיים ולבלות את כל זמננו מחוברים למכונה שתדמה זרם מתמיד של חוויות מענגות שאנו נהיו משוכנעים שהן ממשיות, האם נסכים? נוזיק משער שהתשובה תהיה ״לא״.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 6; Human Dignity 60
@@ -3796,10 +3796,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/60](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_6%3B%20Human%20Dignity/r/60)
 
 
-אם בני־האדם הם אורגניזמים מן השורה, שדבר אינו מייחד אותם מן החיות, אין שום הצדקה לרעיון שעלינו להתייחס לכל בני־האדם כאל מטרות ולא כאל אמצעים. למרבה האירוניה, האתיקה החילונית העכשווית מתייחסת אל בני־האדם כאל בעלי זכויות מפני שיש להם אוטונומיה, יכולת בחירה, בשעה שהפסיכולוגיה האבולוציונית ומדע המוח מערערים על עצם הרעיון שאנחנו חופשיים. סתירה זו, העומדת בלב ההשקפה החילונית על האנושיות, לא תוכל להתקיים לאורך ימים.²³, Princeton, Princeton University Press, 2008.
+אם בני־האדם הם אורגניזמים מן השורה, שדבר אינו מייחד אותם מן החיות, אין שום הצדקה לרעיון שעלינו להתייחס לכל בני־האדם כאל מטרות ולא כאל אמצעים. למרבה האירוניה, האתיקה החילונית העכשווית מתייחסת אל בני־האדם כאל בעלי זכויות מפני שיש להם אוטונומיה, יכולת בחירה, בשעה שהפסיכולוגיה האבולוציונית ומדע המוח מערערים על עצם הרעיון שאנחנו חופשיים. סתירה זו, העומדת בלב ההשקפה החילונית על האנושיות, לא תוכל להתקיים לאורך ימים.²³
 
 footnotes:
-²³ ראה Nicholas Wolterstorff, Justice: Rights and Wrongs
+²³ ראה Nicholas Wolterstorff, Justice: Rights and Wrongs, Princeton, Princeton University Press, 2008.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 6; Human Dignity 61
@@ -3834,10 +3834,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/1](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/1)
 
 
-אלוהים אשר נתן לנו את החיים נתן לנו את החירות. וכלום יכולות חירויותיה של אומה להיחשב מובטחות משהסרנו את הבסיס האיתן היחיד שלהן, אותה אמונה של הבריות שחירויות אלו הן מתת האל? (תומס ג׳פרסון¹ XVIII, p. 237.)
+אלוהים אשר נתן לנו את החיים נתן לנו את החירות. וכלום יכולות חירויותיה של אומה להיחשב מובטחות משהסרנו את הבסיס האיתן היחיד שלהן, אותה אמונה של הבריות שחירויות אלו הן מתת האל? (תומס ג׳פרסון¹)
 
 footnotes:
-¹ Thomas Jefferson, “Notes on the State of Virginia”, Query
+¹ Thomas Jefferson, “Notes on the State of Virginia”, Query XVIII, p. 237.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 7; The Politics of Freedom 2
@@ -3875,10 +3875,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/5](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/5)
 
 
-יש רק בעיה אחת בסיפור הזה. הוא כוזב, או לכל היותר אמיתי בחלקו. הפוליטיקה של המערב נוצרה על ידי הדת של המערב — דת אלוהי אברהם, האל שכאשר התערב לראשונה התערבות גדולה בהיסטוריה, היה זה כדי לשחרר אומה של עבדים ולהוציאה לחירות. חופש המצפון, אותה צורת חופש ייחודית למודרנה שלא הייתה לה מקבילה בעת העתיקה, נולד בתקופה הדתית מכל התקופות, התבסס על טקסטים דתיים וקוּדַם מתוך חזון דתי.⁴, London, Longman, 1963, pp. 45–88.
+יש רק בעיה אחת בסיפור הזה. הוא כוזב, או לכל היותר אמיתי בחלקו. הפוליטיקה של המערב נוצרה על ידי הדת של המערב — דת אלוהי אברהם, האל שכאשר התערב לראשונה התערבות גדולה בהיסטוריה, היה זה כדי לשחרר אומה של עבדים ולהוציאה לחירות. חופש המצפון, אותה צורת חופש ייחודית למודרנה שלא הייתה לה מקבילה בעת העתיקה, נולד בתקופה הדתית מכל התקופות, התבסס על טקסטים דתיים וקוּדַם מתוך חזון דתי.⁴
 
 footnotes:
-⁴ John Plamenatz, Man and Society
+⁴ John Plamenatz, Man and Society, London, Longman, 1963, pp. 45–88.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 7; The Politics of Freedom 6
@@ -3886,10 +3886,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/6](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/6)
 
 
-המאה השבע־עשרה הייתה המאה של התנ״ך. שלושה גורמים עשו אותה לכזו. הראשון היה הרפורמציה, שבהשפעתה פרצה סדרת מלחמות בכל אירופה ששיאה במלחמת שלושים השנה (1618–1648). השני הוא האפקט המצטבר של המצאת הדפוס, התפשטות האוריינות ותפוצתם ההמונית של הספרים, שהגיעו לפתע להישג ידן של שכבות אוכלוסייה נרחבות. השלישי היה סיסמתה של הרפורמציה, *Sola Scriptura*, ״על פי התנ״ך לבדו״, שמשמעותה הייתה שהתנ״ך, ולא הכנסייה או המסורת, הוא הסמכות היחידה בחיי הדת. כוחות אלו חברו יחדיו לכדי כוח מחץ, ושינו את פניה של אירופה.⁵, London, Allen Lane, 1993.
+המאה השבע־עשרה הייתה המאה של התנ״ך. שלושה גורמים עשו אותה לכזו. הראשון היה הרפורמציה, שבהשפעתה פרצה סדרת מלחמות בכל אירופה ששיאה במלחמת שלושים השנה (1618–1648). השני הוא האפקט המצטבר של המצאת הדפוס, התפשטות האוריינות ותפוצתם ההמונית של הספרים, שהגיעו לפתע להישג ידן של שכבות אוכלוסייה נרחבות. השלישי היה סיסמתה של הרפורמציה, *Sola Scriptura*, ״על פי התנ״ך לבדו״, שמשמעותה הייתה שהתנ״ך, ולא הכנסייה או המסורת, הוא הסמכות היחידה בחיי הדת. כוחות אלו חברו יחדיו לכדי כוח מחץ, ושינו את פניה של אירופה.⁵
 
 footnotes:
-⁵ Christopher Hill, The English Bible and the Seventeenth-Century Revolution
+⁵ Christopher Hill, The English Bible and the Seventeenth-Century Revolution, London, Allen Lane, 1993.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 7; The Politics of Freedom 7
@@ -3937,10 +3937,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/12](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/12)
 
 
-מאות רבות לאחר מכן, כשהבבלים כבשו את יהודה והחריבו את ירושלים, הנביא ירמיהו לא פירש את האסון כתבוסה של עם **וגם** של אלוהיו, אלא כתבוסה של עם **בידי**אלוהיו, שהבבלים היו מכשיר בידיו. זה היה שינוי פרדיגמטי.⁶, New York, Harper & Row, 1982. אלוהים מייצג לא את הכוח, אלא את הצדק. בפעם הראשונה הדת גילמה לא רק צידוק של העוצמה, אלא גם ביקורת כלפיה.
+מאות רבות לאחר מכן, כשהבבלים כבשו את יהודה והחריבו את ירושלים, הנביא ירמיהו לא פירש את האסון כתבוסה של עם **וגם** של אלוהיו, אלא כתבוסה של עם **בידי**אלוהיו, שהבבלים היו מכשיר בידיו. זה היה שינוי פרדיגמטי.⁶ אלוהים מייצג לא את הכוח, אלא את הצדק. בפעם הראשונה הדת גילמה לא רק צידוק של העוצמה, אלא גם ביקורת כלפיה.
 
 footnotes:
-⁶ ראה Dan Jacobson, The Story of the Stories: The Chosen People and Its God
+⁶ ראה Dan Jacobson, The Story of the Stories: The Chosen People and Its God, New York, Harper & Row, 1982.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 7; The Politics of Freedom 13
@@ -3948,10 +3948,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/13](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/13)
 
 
-את הרעיונות הללו הִפנימה בשלהי המאה השש־עשרה ובתחילת המאה השבע־עשרה קבוצה של הוגים מדיניים שווייצרים, הולנדים ואנגלים, ביניהם תומס אֵרַסטוּס, ריצ׳רד הוּקר, הוגו גרוטיוס, פטר קוּנאיוס וההבראיסטים האנגלים תומס קוֹלמן, ג׳ון לַייטפוּט וג׳ון סֶלדֶן, אשר הניחה את התשתית הרעיונית לפוליטיקה המודרנית. ג׳יימס הרינגטון, תומס הובס, ג׳ון מילטון וג׳ון לוק כוננו את הגותם המדינית־חברתית על התשתית הזאת. כל אלה טענו בזכות מונרכיה חוקתית (כלומר מוגבלת) ובזכות עקרון הסובלנות וחופש המצפון. סיפורם סופר לאחרונה בידי אריק נלסון בספרו **הרפובליקה העברית**, שכותרת המשנה שלו היא ״המקורות היהודיים והשתנותה של המחשבה הפוליטית באירופה״.⁷, Cambridge, Harvard University Press, 2010.
+את הרעיונות הללו הִפנימה בשלהי המאה השש־עשרה ובתחילת המאה השבע־עשרה קבוצה של הוגים מדיניים שווייצרים, הולנדים ואנגלים, ביניהם תומס אֵרַסטוּס, ריצ׳רד הוּקר, הוגו גרוטיוס, פטר קוּנאיוס וההבראיסטים האנגלים תומס קוֹלמן, ג׳ון לַייטפוּט וג׳ון סֶלדֶן, אשר הניחה את התשתית הרעיונית לפוליטיקה המודרנית. ג׳יימס הרינגטון, תומס הובס, ג׳ון מילטון וג׳ון לוק כוננו את הגותם המדינית־חברתית על התשתית הזאת. כל אלה טענו בזכות מונרכיה חוקתית (כלומר מוגבלת) ובזכות עקרון הסובלנות וחופש המצפון. סיפורם סופר לאחרונה בידי אריק נלסון בספרו **הרפובליקה העברית**, שכותרת המשנה שלו היא ״המקורות היהודיים והשתנותה של המחשבה הפוליטית באירופה״.⁷
 
 footnotes:
-⁷ Eric Nelson, The Hebrew Republic: Jewish Sources and the Transformation of European Political Thought
+⁷ Eric Nelson, The Hebrew Republic: Jewish Sources and the Transformation of European Political Thought, Cambridge, Harvard University Press, 2010.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 7; The Politics of Freedom 14
@@ -4007,11 +4007,11 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/20](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/20)
 
 
-רעיון זה ביטא ההיסטוריון חדור האמונה הלורד אקטון במכתמו המפורסם, ״כוח נוטה להשחית, וכוח מוחלט נוטה להשחית במוחלט״. מאז ומתמיד שאפו אנשים לכוח, כדרך להבטיח שרצונם של אחרים יוכפף לרצונם שלהם. תומס הובס, אותו מנתח קר דעת של המצב האנושי, מדבר על ״נטייה כללית של כל המין האנושי, תשוקה מתמדת וחסרת מרגוע להשגת כוח אחר כוח, שאינה פוסקת אלא במוות״.⁸ תורת המדינה של המסורת האברהמית עוסקת בשימוש בכוח רק באופן משני; עניינה העיקרי הוא בגבולות הכוח.⁹, ed. J. Rufus Fears, Indianapolis, Liberty Classics, 1985–1988, pp. 5–28.
+רעיון זה ביטא ההיסטוריון חדור האמונה הלורד אקטון במכתמו המפורסם, ״כוח נוטה להשחית, וכוח מוחלט נוטה להשחית במוחלט״. מאז ומתמיד שאפו אנשים לכוח, כדרך להבטיח שרצונם של אחרים יוכפף לרצונם שלהם. תומס הובס, אותו מנתח קר דעת של המצב האנושי, מדבר על ״נטייה כללית של כל המין האנושי, תשוקה מתמדת וחסרת מרגוע להשגת כוח אחר כוח, שאינה פוסקת אלא במוות״.⁸ תורת המדינה של המסורת האברהמית עוסקת בשימוש בכוח רק באופן משני; עניינה העיקרי הוא בגבולות הכוח.⁹
 
 footnotes:
 ⁸ תומס הובס, לויתן, מאנגלית: אהרן אמיר, ירושלים: שלם, 2009, עמ׳ 68.
-⁹ Lord Acton, “The History of Freedom in Antiquity”, in Essays in the History of Liberty: Selected Writings of Lord Acton
+⁹ Lord Acton, “The History of Freedom in Antiquity”, in Essays in the History of Liberty: Selected Writings of Lord Acton, ed. J. Rufus Fears, Indianapolis, Liberty Classics, 1985–1988, pp. 5–28.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 7; The Politics of Freedom 21
@@ -4019,10 +4019,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/21](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/21)
 
 
-האם יכול סדר פוליטי להתקיים **בלי** שימוש בכוח? כפי שהבינו ניטשה וחנה ארנדט,¹⁰, Chicago, University of Chicago Press, 1998, pp. 23–47. לכוח יש רק חלופה אחת, הלוא היא ההבטחה. ההבטחה היא המעשה המוסרי הבסיסי. כשאני מבטיח, אני מסכים מרצוני החופשי לכבול את עצמי. ההבטחה היא היכולת האנושית להתחייב לעשות (או להימנע מלעשות) מעשים מסוימים, יכולת המארגנת יחסים בין בני־אדם בלי להשתמש בכוח כפייה. ניטשה היה ההוגה הראשון ששם את הדברים על השולחן:
+האם יכול סדר פוליטי להתקיים **בלי** שימוש בכוח? כפי שהבינו ניטשה וחנה ארנדט,¹⁰ לכוח יש רק חלופה אחת, הלוא היא ההבטחה. ההבטחה היא המעשה המוסרי הבסיסי. כשאני מבטיח, אני מסכים מרצוני החופשי לכבול את עצמי. ההבטחה היא היכולת האנושית להתחייב לעשות (או להימנע מלעשות) מעשים מסוימים, יכולת המארגנת יחסים בין בני־אדם בלי להשתמש בכוח כפייה. ניטשה היה ההוגה הראשון ששם את הדברים על השולחן:
 
 footnotes:
-¹⁰ Hannah Arendt, The Human Condition
+¹⁰ Hannah Arendt, The Human Condition, Chicago, University of Chicago Press, 1998, pp. 23–47.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 7; The Politics of Freedom 22
@@ -4049,10 +4049,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/24](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/24)
 
 
-הברית היא הניסיון הרדיקלי ביותר שנעשה אי פעם ליצור פוליטיקה של חופש, על ידי הוצאת הריבונות מידיהם של בני־האדם. על פי המקרא, כל מי שמושל בעם ישראל עושה זאת רק מתוך האצלת סמכות מאת אלוהים מהצד האחד והעם מהצד האחר, ואם יחרוג מהסמכות שקיבל הוא צפוי לביקורת ואף להדחה. ומשום כך, באותה עת שנולדה המלוכה בישראל הקדומה, נולד גם מוסד הנביא־כמבקר־חברתי שיש לו הזכות להשמיע בשם ה׳ ביקורת על מלכים.¹², Philadelphia, Muhlenberg, 1962; Michael Walzer, *Interpretation and Social Criticism*, Cambridge, Harvard University Press, 1987.
+הברית היא הניסיון הרדיקלי ביותר שנעשה אי פעם ליצור פוליטיקה של חופש, על ידי הוצאת הריבונות מידיהם של בני־האדם. על פי המקרא, כל מי שמושל בעם ישראל עושה זאת רק מתוך האצלת סמכות מאת אלוהים מהצד האחד והעם מהצד האחר, ואם יחרוג מהסמכות שקיבל הוא צפוי לביקורת ואף להדחה. ומשום כך, באותה עת שנולדה המלוכה בישראל הקדומה, נולד גם מוסד הנביא־כמבקר־חברתי שיש לו הזכות להשמיע בשם ה׳ ביקורת על מלכים.¹²
 
 footnotes:
-¹² ראה Johannes Lindblom, Prophecy in Ancient Israel
+¹² ראה Johannes Lindblom, Prophecy in Ancient Israel, Philadelphia, Muhlenberg, 1962; Michael Walzer, Interpretation and Social Criticism, Cambridge, Harvard University Press, 1987.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 7; The Politics of Freedom 25
@@ -4060,10 +4060,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/25](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/25)
 
 
-במאות השש־עשרה והשבע־עשרה קם רעיון הברית לתחייה. הוא עמד ביסוד ההגות המדינית החדשה שהתפתחה אז בז׳נבה של קלווין וברפובליקה ההולנדית, בין אנשי תנועת הברית (הקובננטרים) הסקוטים, אצל הפוריטנים האנגלים, ובקרב ״האבות הצליינים״ של מה שיהיה לימים ארצות־הברית, הלוא הם מייסדי המושבה פליימות שהגיעו באנייה מייפלאואר. חילונה הגובר של אירופה במאה השמונה־עשרה מוסס את הרעיון, אך במילון הפוליטי האמריקני הוא נמצא עד היום.¹³, Boulder, Westview Press, 2000; Glenn A. Moots, *Politics Reformed: The Anglo-American Legacy of Covenant Theology*, Columbia, University of Missouri, 2010.
+במאות השש־עשרה והשבע־עשרה קם רעיון הברית לתחייה. הוא עמד ביסוד ההגות המדינית החדשה שהתפתחה אז בז׳נבה של קלווין וברפובליקה ההולנדית, בין אנשי תנועת הברית (הקובננטרים) הסקוטים, אצל הפוריטנים האנגלים, ובקרב ״האבות הצליינים״ של מה שיהיה לימים ארצות־הברית, הלוא הם מייסדי המושבה פליימות שהגיעו באנייה מייפלאואר. חילונה הגובר של אירופה במאה השמונה־עשרה מוסס את הרעיון, אך במילון הפוליטי האמריקני הוא נמצא עד היום.¹³
 
 footnotes:
-¹³ ראה ספריו של דניאל אלעזר ברשימת הקריאה המומלצת שבסוף ספר זה. ראה גם John Witte, Jr., Religion and the American Constitutional Experiment: Essential Rights and Liberties
+¹³ ראה ספריו של דניאל אלעזר ברשימת הקריאה המומלצת שבסוף ספר זה. ראה גם John Witte, Jr., Religion and the American Constitutional Experiment: Essential Rights and Liberties, Boulder, Westview Press, 2000; Glenn A. Moots, Politics Reformed: The Anglo-American Legacy of Covenant Theology, Columbia, University of Missouri, 2010.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 7; The Politics of Freedom 26
@@ -4083,10 +4083,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/27](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/27)
 
 
-לברית יש תמיד **סיפור**. במקרה המקראי, זהו סיפור יציאת מצרים. במקרה של ארצות־הברית, זהו סיפור המסע מדיכוי לחירות בעולם החדש, כמעט אפשר לומר לארץ המובטחת. את הסיפור חוזרים ומספרים ברגעים חשובים וסמליים; בארצות־הברית עושים זאת בנאום ההשבעה הנשיאותי. וכשמספרים אותו מתלווה לכך, במשתמע או במפורש, חידוש של הברית, התחייבות **לשמור אמונים** למייסדים ולחזונם. הפוליטיקה של הברית היא פוליטיקה של אמונה ושל תקווה. האמונה שביחד אפשר לבנות עתיד טוב, והתקווה שההיסטוריה תיגאל מן הטרגיות. אומה שברית היא המכוננת אותה יכולה תמיד להתחדש.¹⁶, New York, Scribner, 1952; וכן Robert Bellah, *The Broken Covenant: American Civil Religion in a Time of Trial*, New York, Seabury, 1975. ספק רב אם הדבר נכון גם לתצורות פוליטיות אחרות.
+לברית יש תמיד **סיפור**. במקרה המקראי, זהו סיפור יציאת מצרים. במקרה של ארצות־הברית, זהו סיפור המסע מדיכוי לחירות בעולם החדש, כמעט אפשר לומר לארץ המובטחת. את הסיפור חוזרים ומספרים ברגעים חשובים וסמליים; בארצות־הברית עושים זאת בנאום ההשבעה הנשיאותי. וכשמספרים אותו מתלווה לכך, במשתמע או במפורש, חידוש של הברית, התחייבות **לשמור אמונים** למייסדים ולחזונם. הפוליטיקה של הברית היא פוליטיקה של אמונה ושל תקווה. האמונה שביחד אפשר לבנות עתיד טוב, והתקווה שההיסטוריה תיגאל מן הטרגיות. אומה שברית היא המכוננת אותה יכולה תמיד להתחדש.¹⁶ ספק רב אם הדבר נכון גם לתצורות פוליטיות אחרות.
 
 footnotes:
-¹⁶ להגות קלאסית על חידוש הברית ראה Reinhold Niebuhr, The Irony of American History
+¹⁶ להגות קלאסית על חידוש הברית ראה Reinhold Niebuhr, The Irony of American History, New York, Scribner, 1952; וכן Robert Bellah, The Broken Covenant: American Civil Religion in a Time of Trial, New York, Seabury, 1975.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 7; The Politics of Freedom 28
@@ -4207,11 +4207,11 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/41](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/41)
 
 
-כך קרה שבאנגליה, ובהמשך, באופן אחר, בארצות־הברית, נוצר חופש הדת בידי אנשים שהדת הייתה חשובה להם מאוד — לגודל תימהונם של משקיפים צרפתים. בתחילת המאה השמונה־עשרה אמר מונטסקיה כי ״אין עוד עם בעולם שידע כעם האנגלי להפיק בד בבד יתרון משלושת הדברים הגדולים: הדת, המסחר והחירות״.²⁰ במאה התשע־עשרה עוד השמיע אלקסיס דה־טוקוויל דברי השתאות דומים. ״באנגליה נהניתי ממה שנחסך ממני זמן רב: איחוד בין העולם הדתי לעולם המדיני, בין המידה הטובה הפרטית לציבורית, בין הנצרות לחירות״. אכן, זה הדבר שהפתיע את הצרפתים: שהדת יכולה להיות קטר של חופש.²¹, London, 1861, vol. 2, p. 397, letter to M. De Corcelle, 2 July 1857. למובאה זו, ולקודמת לה, הגעתי בזכותה של גרטרוד הימלפרב שציטטה אותן בספרה Gertrude Himmelfarb, *The Roads to Modernity*, New York, Knopf, 2004, pp. 25–52.
+כך קרה שבאנגליה, ובהמשך, באופן אחר, בארצות־הברית, נוצר חופש הדת בידי אנשים שהדת הייתה חשובה להם מאוד — לגודל תימהונם של משקיפים צרפתים. בתחילת המאה השמונה־עשרה אמר מונטסקיה כי ״אין עוד עם בעולם שידע כעם האנגלי להפיק בד בבד יתרון משלושת הדברים הגדולים: הדת, המסחר והחירות״.²⁰ במאה התשע־עשרה עוד השמיע אלקסיס דה־טוקוויל דברי השתאות דומים. ״באנגליה נהניתי ממה שנחסך ממני זמן רב: איחוד בין העולם הדתי לעולם המדיני, בין המידה הטובה הפרטית לציבורית, בין הנצרות לחירות״. אכן, זה הדבר שהפתיע את הצרפתים: שהדת יכולה להיות קטר של חופש.²¹
 
 footnotes:
 ²⁰ מונטסקיה, על רוח החוקים, מצרפתית: עידו בסוק, ירושלים: מאגנס, תשנ״ח, ספר עשרים, פרק ז, עמ׳ 205.
-²¹ Memoir, Letters, and Remains of Alexis de Tocqueville
+²¹ Memoir, Letters, and Remains of Alexis de Tocqueville, London, 1861, vol. 2, p. 397, letter to M. De Corcelle, 2 July 1857. למובאה זו, ולקודמת לה, הגעתי בזכותה של גרטרוד הימלפרב שציטטה אותן בספרה Gertrude Himmelfarb, The Roads to Modernity, New York, Knopf, 2004, pp. 25–52.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 7; The Politics of Freedom 42
@@ -4267,11 +4267,11 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/48](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_7%3B%20The%20Politics%20of%20Freedom/r/48)
 
 
-הסיבה השלישית נוגעת לדרכים השונות שהמסורת הפוליטית המקראית וזו המהפכנית הבינו בהן את מושג הזכויות. שניים מגדולי הכותבים על החירות באמצע המאה העשרים, פרידריך האייק בספרו **חוקת החירות** ויעקב טלמון בספרו **ראשיתה של הדמוקרטיה הטוטליטרית**, הבחינו בין שתי גישות כלפי החירות: הגישה האנגלית והגישה הצרפתית.²², Chicago, University of Chicago Press, 1960; יעקב טלמון, **ראשיתה של הדמוקרטיה הטוטליטרית**, תל אביב: דביר, תשט״ו. הגישה האנגלית היא הדרגתית, התפתחותית, מודעת לתהליכים היסטוריים ורוחשת כבוד למסורת. הגישה הצרפתית היא פרפקציוניסטית, פילוסופית ואף מבטאת משיחיות חילונית. בעיני המהפכנים הצרפתים, יש תבנית אידיאלית של חברה, ותבנית זו ניתנת למימוש באמצעות החדרת הפעולה הפוליטית לכל תחומי החיים. האנגלים, לעומת זאת, ידעו שרק ״מִעוּט קָטָן מִכָּל סוּגֵי הַמַּר וְהַמָּצוֹק / יוּכְלוּ לִגְרֹם, אוֹ לְרַפֵּא, הַמֶּלֶךְ אוֹ הַחֹק״.²³.
+הסיבה השלישית נוגעת לדרכים השונות שהמסורת הפוליטית המקראית וזו המהפכנית הבינו בהן את מושג הזכויות. שניים מגדולי הכותבים על החירות באמצע המאה העשרים, פרידריך האייק בספרו **חוקת החירות** ויעקב טלמון בספרו **ראשיתה של הדמוקרטיה הטוטליטרית**, הבחינו בין שתי גישות כלפי החירות: הגישה האנגלית והגישה הצרפתית.²² הגישה האנגלית היא הדרגתית, התפתחותית, מודעת לתהליכים היסטוריים ורוחשת כבוד למסורת. הגישה הצרפתית היא פרפקציוניסטית, פילוסופית ואף מבטאת משיחיות חילונית. בעיני המהפכנים הצרפתים, יש תבנית אידיאלית של חברה, ותבנית זו ניתנת למימוש באמצעות החדרת הפעולה הפוליטית לכל תחומי החיים. האנגלים, לעומת זאת, ידעו שרק ״מִעוּט קָטָן מִכָּל סוּגֵי הַמַּר וְהַמָּצוֹק / יוּכְלוּ לִגְרֹם, אוֹ לְרַפֵּא, הַמֶּלֶךְ אוֹ הַחֹק״.²³
 
 footnotes:
-²² Friedrich A. Von Hayek, The Constitution of Liberty
-²³ מתוך שירו של הסופר האירי בן המאה השמונה־עשרה אוליבר גולדסמית “The Traveller”
+²² Friedrich A. Von Hayek, The Constitution of Liberty, Chicago, University of Chicago Press, 1960; יעקב טלמון, ראשיתה של הדמוקרטיה הטוטליטרית, תל אביב: דביר, תשט״ו.
+²³ מתוך שירו של הסופר האירי בן המאה השמונה־עשרה אוליבר גולדסמית “The Traveller”.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 7; The Politics of Freedom 49
@@ -4349,10 +4349,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/1](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/1)
 
 
-בדברי ימי העולם, עד לתקופתנו, אין שום דוגמה משמעותית לחברה שהצליחה להתמיד בחיים מוסריים בלי עזרתה של דת. (ויל ואריאל דוראנט¹, New York, Simon & Schuster, 1996, p. 51.)
+בדברי ימי העולם, עד לתקופתנו, אין שום דוגמה משמעותית לחברה שהצליחה להתמיד בחיים מוסריים בלי עזרתה של דת. (ויל ואריאל דוראנט¹)
 
 footnotes:
-¹ Will and Ariel Durant, The Lessons of History
+¹ Will and Ariel Durant, The Lessons of History, New York, Simon & Schuster, 1996, p. 51.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 2
@@ -4387,10 +4387,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/5](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/5)
 
 
-החוש המוסרי קודֵם לחוש הדתי. לילדים קטנים יש תפיסה של הוגנות וצדק, והם אף תובעים אותם בעקשנות, זמן רב לפני שהם מתחילים לחשוב על אלוהים או על המצב האנושי. אדם סמית סבר שכולנו (כמעט) מסוגלים לאמפתיה. כאבו של הזולת כואב לנו, מצוקתו מכווצת את לבנו. ״גם אדם הנחשב אנוכי מאין כמוהו, יש בנפשו בלי ספק יסודות הגורמים לו להתעניין בגורלם של אחרים ולמצוא נחיצות באושרם, אף שהוא עצמו אינו מקבל מאושר זה דבר למעט עצם העונג שבראייתו״.³, Oxford, Clarendon, 1976, opening.
+החוש המוסרי קודֵם לחוש הדתי. לילדים קטנים יש תפיסה של הוגנות וצדק, והם אף תובעים אותם בעקשנות, זמן רב לפני שהם מתחילים לחשוב על אלוהים או על המצב האנושי. אדם סמית סבר שכולנו (כמעט) מסוגלים לאמפתיה. כאבו של הזולת כואב לנו, מצוקתו מכווצת את לבנו. ״גם אדם הנחשב אנוכי מאין כמוהו, יש בנפשו בלי ספק יסודות הגורמים לו להתעניין בגורלם של אחרים ולמצוא נחיצות באושרם, אף שהוא עצמו אינו מקבל מאושר זה דבר למעט עצם העונג שבראייתו״.³
 
 footnotes:
-³ Adam Smith, The Theory of Moral Sentiments
+³ Adam Smith, The Theory of Moral Sentiments, Oxford, Clarendon, 1976, opening.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 6
@@ -4398,12 +4398,12 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/6](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/6)
 
 
-כיום אנחנו יודעים איך זה עובד. במוח יש נוירונֵי מראָה. אלה הם תאי עצב המגיבים לא רק כשאנחנו מבצעים פעולות, אלא גם כשאנחנו רואים אחרים עושים זאת.⁴, New York, Harmony, 2009, p. 79. על ידי כך אנחנו מזדהים עם אחרים — בדמיוננו. כשאנחנו צופים בלוליין ההולך על חבל, אנחנו חולקים עמו את המתח. כשאנו רואים אדם מושפל, אנחנו חולקים עמו את המבוכה והבושה. בתוך קבוצה, רגשות הם דבר מידבק. כשמישהו צוחק, צוחקת כל החבריה. האֵם ועוללהּ מחקים זה את זה בשפת גוף מסונכרנת היטב. למרבה התדהמה, אפילו תינוקות בני־יומם בוכים בשמעם קול בכי של תינוק אחר.⁵, New York, W. W. Norton & Co., 2009, p. 232. אנחנו מתוכנתים לאמפתיה. אנחנו ״החיה המוסרית״.⁶, New York, Pantheon, 1994.
+כיום אנחנו יודעים איך זה עובד. במוח יש נוירונֵי מראָה. אלה הם תאי עצב המגיבים לא רק כשאנחנו מבצעים פעולות, אלא גם כשאנחנו רואים אחרים עושים זאת.⁴ על ידי כך אנחנו מזדהים עם אחרים — בדמיוננו. כשאנחנו צופים בלוליין ההולך על חבל, אנחנו חולקים עמו את המתח. כשאנו רואים אדם מושפל, אנחנו חולקים עמו את המבוכה והבושה. בתוך קבוצה, רגשות הם דבר מידבק. כשמישהו צוחק, צוחקת כל החבריה. האֵם ועוללהּ מחקים זה את זה בשפת גוף מסונכרנת היטב. למרבה התדהמה, אפילו תינוקות בני־יומם בוכים בשמעם קול בכי של תינוק אחר.⁵ אנחנו מתוכנתים לאמפתיה. אנחנו ״החיה המוסרית״.⁶
 
 footnotes:
-⁴ Frans de Waal, The Age of Empathy: Nature’s Lessons for a Kinder Society
-⁵ Dacher Keltner, Born to Be Good: The Science of a Meaningful Life
-⁶ Robert Wright, The Moral Animal: The New Science of Evolutionary Psychology
+⁴ Frans de Waal, The Age of Empathy: Nature’s Lessons for a Kinder Society, New York, Harmony, 2009, p. 79.
+⁵ Dacher Keltner, Born to Be Good: The Science of a Meaningful Life, New York, W. W. Norton & Co., 2009, p. 232.
+⁶ Robert Wright, The Moral Animal: The New Science of Evolutionary Psychology, New York, Pantheon, 1994.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 7
@@ -4411,10 +4411,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/7](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/7)
 
 
-ולא החיה המוסרית היחידה. מחקרי הקופים של ג׳יין גודול ופרנס דה־ואל מלמדים שהאמפתיה נפוצה מאוד בממלכת החי. דה־ואל מספר על שימפנזה ננסית ושמה קוּני שמצאה ציפור פצועה במתחם שלה בגן החיות טוויקרוס באנגליה. היא הרימה את הציפור, וכשעובד גן החיות סימן לה לשחרר אותה היא טיפסה על עץ, פתחה את כנפיה הסגורות של הציפור ומתחה אותן לרוחב: מחווה שבין שימפנזים ננסיים אין לה משמעות, אך כשהיא נעשית לציפור הזקוקה לעזרה לעוּף היא אומרת הכול. הציפור לא הצליחה לעוף, וקוני ירדה מהעץ והשגיחה עליה עד שבסוף אותו יום היא הצליחה לעופף בבטחה.⁷, p. 91; Dacher Keltner, Jason Marsh and Jeremy Adam Smith, *The Compassionate Instinct: The Science of Human Goodness*, New York, W. W. Norton & Co., 2010, p. 19.
+ולא החיה המוסרית היחידה. מחקרי הקופים של ג׳יין גודול ופרנס דה־ואל מלמדים שהאמפתיה נפוצה מאוד בממלכת החי. דה־ואל מספר על שימפנזה ננסית ושמה קוּני שמצאה ציפור פצועה במתחם שלה בגן החיות טוויקרוס באנגליה. היא הרימה את הציפור, וכשעובד גן החיות סימן לה לשחרר אותה היא טיפסה על עץ, פתחה את כנפיה הסגורות של הציפור ומתחה אותן לרוחב: מחווה שבין שימפנזים ננסיים אין לה משמעות, אך כשהיא נעשית לציפור הזקוקה לעזרה לעוּף היא אומרת הכול. הציפור לא הצליחה לעוף, וקוני ירדה מהעץ והשגיחה עליה עד שבסוף אותו יום היא הצליחה לעופף בבטחה.⁷
 
 footnotes:
-⁷ De Waal, The Age of Empathy
+⁷ De Waal, The Age of Empathy, p. 91; Dacher Keltner, Jason Marsh and Jeremy Adam Smith, The Compassionate Instinct: The Science of Human Goodness, New York, W. W. Norton & Co., 2010, p. 19.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 8
@@ -4441,10 +4441,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/10](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/10)
 
 
-זאת התשובה הקצרה. אבל יש תשובה ארוכה יותר. וולטיר התייחס בספקנות רבה לאמונות דתיות מקובלות, אבל אמר, ״אני רוצה שעורך הדין שלי, החייט שלי, המשרתים שלי, אפילו אשתי, יאמינו באלוהים, מפני שאני חושב שכך יגנבו ממני וינאפו תחתיי לעתים נדירות יותר״.⁹, ed. David Williams, Cambridge, Cambridge University Press, 1994, p. 190.
+זאת התשובה הקצרה. אבל יש תשובה ארוכה יותר. וולטיר התייחס בספקנות רבה לאמונות דתיות מקובלות, אבל אמר, ״אני רוצה שעורך הדין שלי, החייט שלי, המשרתים שלי, אפילו אשתי, יאמינו באלוהים, מפני שאני חושב שכך יגנבו ממני וינאפו תחתיי לעתים נדירות יותר״.⁹
 
 footnotes:
-⁹ Voltaire, Political Writings
+⁹ Voltaire, Political Writings, ed. David Williams, Cambridge, Cambridge University Press, 1994, p. 190.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 11
@@ -4463,10 +4463,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/12](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/12)
 
 
-ג׳ורג׳ ושינגטון אמר בנאום הפרידה שלו, ״ההיגיון והניסיון כאחד אינם מרשים לנו לצפות שהמוסר הלאומי יתקיים בהעדר העיקרון הדתי״.¹¹, Charlottesville, University of Virginia Press, 1986, p. 213.
+ג׳ורג׳ ושינגטון אמר בנאום הפרידה שלו, ״ההיגיון והניסיון כאחד אינם מרשים לנו לצפות שהמוסר הלאומי יתקיים בהעדר העיקרון הדתי״.¹¹
 
 footnotes:
-¹¹ מצוטט אצל Robert Horwitz, The Moral Foundations of the American Republic
+¹¹ מצוטט אצל Robert Horwitz, The Moral Foundations of the American Republic, Charlottesville, University of Virginia Press, 1986, p. 213.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 13
@@ -4490,10 +4490,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/15](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/15)
 
 
-ההנחיות שנותנת מוסריות חילונית אשר אינה מבוססת על משנה דתית דומות בדיוק לאלו שייתן אדם חסר השכלה מוסיקלית אם יתמנה למנצח וינופף בידיו מול תזמורת מיומנת היטב. המוסיקה תוסיף להתנגן זמן מה, מכוח המומנטום שלה עצמה ובזכות מה שמנצחים קודמים לימדו את הנגנים. אולם מחוות המקל של הבּוּר העומד לפני התזמורת תהיינה מיותרות, וסופן שתבלבלנה את הנגנים ותטינה את המוסיקה ממהלכה.¹², Harmondsworth, Penguin, 1987, p. 150.
+ההנחיות שנותנת מוסריות חילונית אשר אינה מבוססת על משנה דתית דומות בדיוק לאלו שייתן אדם חסר השכלה מוסיקלית אם יתמנה למנצח וינופף בידיו מול תזמורת מיומנת היטב. המוסיקה תוסיף להתנגן זמן מה, מכוח המומנטום שלה עצמה ובזכות מה שמנצחים קודמים לימדו את הנגנים. אולם מחוות המקל של הבּוּר העומד לפני התזמורת תהיינה מיותרות, וסופן שתבלבלנה את הנגנים ותטינה את המוסיקה ממהלכה.¹²
 
 footnotes:
-¹² Leo Tolstoy and Jane Kentish, A Confession and Other Religious Writings
+¹² Leo Tolstoy and Jane Kentish, A Confession and Other Religious Writings, Harmondsworth, Penguin, 1987, p. 150.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 16
@@ -4501,10 +4501,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/16](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/16)
 
 
-אבחנתו של טולסטוי דקה ומהותית. כשאנשים מתחילים לאבד את אמונותיהם הדתיות, הדבר הראשון שהם מפסיקים לעשות הוא, בדרך כלל, הריטואלים הדתיים, ואילו הדבר האחרון שהם מאבדים הוא השקפותיהם המוסריות. דור שלם של אינטלקטואלים אנגלים בני אמצע התקופה הוויקטוריאנית, שהבולטים בו בהקשר זה הם ג׳ורג׳ אליוט ומתיו ארנולד, סר מאמונתו הנוצרית אך נצמד למוסר הנוצרי שלו.¹³, New York, W. W. Norton & Co., 1999. אך דבר זה, רומז טולסטוי, אינו יכול להימשך לעד. באים דורות חדשים, והכבלים המוסריים הישנים הם לדידם חסרי משמעות, והם נפטרים מהם. גסיסתן של מערכות מוסר עשויה להאריך ימים, אך לבסוף, בהעדר האמונה שהן התבססו עליה, הן מתות.
+אבחנתו של טולסטוי דקה ומהותית. כשאנשים מתחילים לאבד את אמונותיהם הדתיות, הדבר הראשון שהם מפסיקים לעשות הוא, בדרך כלל, הריטואלים הדתיים, ואילו הדבר האחרון שהם מאבדים הוא השקפותיהם המוסריות. דור שלם של אינטלקטואלים אנגלים בני אמצע התקופה הוויקטוריאנית, שהבולטים בו בהקשר זה הם ג׳ורג׳ אליוט ומתיו ארנולד, סר מאמונתו הנוצרית אך נצמד למוסר הנוצרי שלו.¹³ אך דבר זה, רומז טולסטוי, אינו יכול להימשך לעד. באים דורות חדשים, והכבלים המוסריים הישנים הם לדידם חסרי משמעות, והם נפטרים מהם. גסיסתן של מערכות מוסר עשויה להאריך ימים, אך לבסוף, בהעדר האמונה שהן התבססו עליה, הן מתות.
 
 footnotes:
-¹³ A. N. Wilson, God’s Funeral
+¹³ A. N. Wilson, God’s Funeral, New York, W. W. Norton & Co., 1999.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 17
@@ -4512,10 +4512,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/17](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/17)
 
 
-הפילוסופית האנגלייה אליזבת אנסקומב כתבה ב־1959 מאמר מרתק שבו אמרה, בעצם, שתחזיתו של טולסטוי התגשמה.¹⁴, Exeter, Imprint Academic, 2005, pp. 169–194. המוסר נעשה חסר לכידות מפני שאיבדנו את היסודות שהוא נבנה עליהם. מילים כמו ״מחויבות״ ו״ראוי״ שייכות לתרבות שבניה מאמינים שישנו חוק אלוהי; אמונה שאכן הייתה משותפת, בין היתר, ליהודים, לסטואיקנים היוונים ולנוצרים. טול מתרבות זו את תוקפה — ונטלת ממילים אלו את משמעותן. אנסקומב המחישה זאת במשל משדה־משמעות אחר. לוּ בוטל החוק הפלילי כולו ונשכח מלב, אך המילה ״פלילי״ הייתה נשארת במילון, מצבה היה כמצבן של המילים ״מחויבות״ ו״ראוי״ בימינו: מילה ריקה.
+הפילוסופית האנגלייה אליזבת אנסקומב כתבה ב־1959 מאמר מרתק שבו אמרה, בעצם, שתחזיתו של טולסטוי התגשמה.¹⁴ המוסר נעשה חסר לכידות מפני שאיבדנו את היסודות שהוא נבנה עליהם. מילים כמו ״מחויבות״ ו״ראוי״ שייכות לתרבות שבניה מאמינים שישנו חוק אלוהי; אמונה שאכן הייתה משותפת, בין היתר, ליהודים, לסטואיקנים היוונים ולנוצרים. טול מתרבות זו את תוקפה — ונטלת ממילים אלו את משמעותן. אנסקומב המחישה זאת במשל משדה־משמעות אחר. לוּ בוטל החוק הפלילי כולו ונשכח מלב, אך המילה ״פלילי״ הייתה נשארת במילון, מצבה היה כמצבן של המילים ״מחויבות״ ו״ראוי״ בימינו: מילה ריקה.
 
 footnotes:
-¹⁴ Elizabeth Anscombe, “Modern Moral Philosophy”, reprinted in G. E. M. Anscombe, Mary Geach and Luke Gormally, Human Life, Action, and Ethics: Essays
+¹⁴ Elizabeth Anscombe, “Modern Moral Philosophy”, reprinted in G. E. M. Anscombe, Mary Geach and Luke Gormally, Human Life, Action, and Ethics: Essays, Exeter, Imprint Academic, 2005, pp. 169–194.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 18
@@ -4585,10 +4585,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/25](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/25)
 
 
-חל פה מעתָק יסודי שממדיו היסטוריים. אחד הראשונים שאבחנו אותו היה הסוציולוג האמריקני דייוויד ריזמן. הוא טען עוד בשנות החמישים שהחברה האמריקנית נמצאת במעבר מחברה מוכוונת־פְּנים לחברה מוכוונת־אחֵר. חברה מוכוונת־פנים היא חברה שבניה מפנימים את כושר השיפוט בין טוב לרע, ובעזרתו הם מכוונים את מעשיהם. ואילו בחברה מוכוונת־אחר כל אדם מחפש אצל האחרים רמזים שעל פיהם הוא מחליט על מעשיו. רק בחברה מהסוג השני יימצאו אנשים האומרים ״אם כולם עושים את זה, זה לא יכול להיות לא בסדר״.¹⁷, New Haven, Yale University Press, 1961.
+חל פה מעתָק יסודי שממדיו היסטוריים. אחד הראשונים שאבחנו אותו היה הסוציולוג האמריקני דייוויד ריזמן. הוא טען עוד בשנות החמישים שהחברה האמריקנית נמצאת במעבר מחברה מוכוונת־פְּנים לחברה מוכוונת־אחֵר. חברה מוכוונת־פנים היא חברה שבניה מפנימים את כושר השיפוט בין טוב לרע, ובעזרתו הם מכוונים את מעשיהם. ואילו בחברה מוכוונת־אחר כל אדם מחפש אצל האחרים רמזים שעל פיהם הוא מחליט על מעשיו. רק בחברה מהסוג השני יימצאו אנשים האומרים ״אם כולם עושים את זה, זה לא יכול להיות לא בסדר״.¹⁷
 
 footnotes:
-¹⁷ David Riesman, The Lonely Crowd: A Study of the Changing American Character
+¹⁷ David Riesman, The Lonely Crowd: A Study of the Changing American Character, New Haven, Yale University Press, 1961.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 26
@@ -4639,10 +4639,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/31](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/31)
 
 
-אדמונד בֶּרק כתב פעם, ״התאמתו של אדם לחירות אזרחית עומדת ביחס ישר לנטייתו לשים כבלים מוסריים על חשקיו שלו. חברה אינה יכולה להתקיים בלי כוח המרַסן את התאוות והרצונות; וככל שכוח זה קטן בפנים, כך הוא גדול בחוץ״.¹⁹, London, F. & J. Rivington, 1852, vol. 4, p. 319. רוצה לומר, ככל שיהיה לנו פחות ריסון עצמי, כך ניאלץ להגדיל את תלותנו במשטרה, בפיקוח ובכל יתר צורות הפלישה לפרטיות שהתוודענו אליהן לאורך מחצית המאה האחרונה. וכך אכן קרה. בשעה שהשתכנענו שלכל אדם זכות לעשות ככל אשר יעלה על לבו, איבדנו את הרעיון של קוד מוסרי משותף הנאכף מרצון, והתחלנו להישען על רשויות אכיפת החוק. החברה נעשתה בוטחת פחות ופתוחה פחות מכפי שהייתה כשאפשר היה להשאיר דלתות לא נעולות וכשאנשים יכלו ללכת ברחוב בלילה בלי פחד.
+אדמונד בֶּרק כתב פעם, ״התאמתו של אדם לחירות אזרחית עומדת ביחס ישר לנטייתו לשים כבלים מוסריים על חשקיו שלו. חברה אינה יכולה להתקיים בלי כוח המרַסן את התאוות והרצונות; וככל שכוח זה קטן בפנים, כך הוא גדול בחוץ״.¹⁹ רוצה לומר, ככל שיהיה לנו פחות ריסון עצמי, כך ניאלץ להגדיל את תלותנו במשטרה, בפיקוח ובכל יתר צורות הפלישה לפרטיות שהתוודענו אליהן לאורך מחצית המאה האחרונה. וכך אכן קרה. בשעה שהשתכנענו שלכל אדם זכות לעשות ככל אשר יעלה על לבו, איבדנו את הרעיון של קוד מוסרי משותף הנאכף מרצון, והתחלנו להישען על רשויות אכיפת החוק. החברה נעשתה בוטחת פחות ופתוחה פחות מכפי שהייתה כשאפשר היה להשאיר דלתות לא נעולות וכשאנשים יכלו ללכת ברחוב בלילה בלי פחד.
 
 footnotes:
-¹⁹ Edmund Burke, “Letter to a Member of the French Assembly”, in The Works and Correspondence of Edmund Burke
+¹⁹ Edmund Burke, “Letter to a Member of the French Assembly”, in The Works and Correspondence of Edmund Burke, London, F. & J. Rivington, 1852, vol. 4, p. 319.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 32
@@ -4650,10 +4650,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/32](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/32)
 
 
-הצרה עם בני־דורנו, העיר ההוגה ריצ׳רד ויבֶר, היא שהם שוכחים לקרוא את סיכום הישיבה הקודמת.²⁰, Chicago, University of Chicago Press, 1948, p. 176. קל לנו להתמכר לאשליה שמאחר שמבחינה מדעית וטכנולוגית אנחנו מתקדמים הרבה יותר מחברות העבר, אנחנו מתקדמים יותר גם מבחינה מוסרית. השארנו מאחורי גבנו את האמונות התפלות והעכבות מן העבר, ואנחנו מוכנים לקדם פני עולם חדש ואמיץ.
+הצרה עם בני־דורנו, העיר ההוגה ריצ׳רד ויבֶר, היא שהם שוכחים לקרוא את סיכום הישיבה הקודמת.²⁰ קל לנו להתמכר לאשליה שמאחר שמבחינה מדעית וטכנולוגית אנחנו מתקדמים הרבה יותר מחברות העבר, אנחנו מתקדמים יותר גם מבחינה מוסרית. השארנו מאחורי גבנו את האמונות התפלות והעכבות מן העבר, ואנחנו מוכנים לקדם פני עולם חדש ואמיץ.
 
 footnotes:
-²⁰ Richard M. Weaver, Ideas Have Consequences
+²⁰ Richard M. Weaver, Ideas Have Consequences, Chicago, University of Chicago Press, 1948, p. 176.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 33
@@ -4680,11 +4680,11 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/35](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/35)
 
 
-האפיקוראיות היא דרך מצוינת לחסוך מעצמנו את כאבי הלב של העולם. אבל כמה דַלת השראה היא הדרך מפחיתת־הסיכונים הזאת, כמה עלוב הוא מדריך יווני זה לעזרה עצמית, בהשוואה לחזון האמת, הטוב והיופי! בספרו **צֶלם האדם**²², New York, Harper & Row, 1961, pp. 84–88. אומר הרשל בייקר שהפילוסופיה האפיקוראית היא ״מתסמיני שקיעתה של המחשבה היוונית״ ושהיא שייכת ל״חברה מתפוררת״. ב״פתלתלותה ורדידותה״, הוא מוסיף, היא מייצגת ״מאמץ אחרון, תשוש, של העולם הפגאני״. אפילו ברטרנד ראסל אמר כי ״עידן אפיקורוס היה עידן נלאה, והכחדה עשויה הייתה להיתפס כמרגוע מבורך מעמל הרוח״.²³, New York, Simon & Schuster, 1972, p. 258.
+האפיקוראיות היא דרך מצוינת לחסוך מעצמנו את כאבי הלב של העולם. אבל כמה דַלת השראה היא הדרך מפחיתת־הסיכונים הזאת, כמה עלוב הוא מדריך יווני זה לעזרה עצמית, בהשוואה לחזון האמת, הטוב והיופי! בספרו **צֶלם האדם**²² אומר הרשל בייקר שהפילוסופיה האפיקוראית היא ״מתסמיני שקיעתה של המחשבה היוונית״ ושהיא שייכת ל״חברה מתפוררת״. ב״פתלתלותה ורדידותה״, הוא מוסיף, היא מייצגת ״מאמץ אחרון, תשוש, של העולם הפגאני״. אפילו ברטרנד ראסל אמר כי ״עידן אפיקורוס היה עידן נלאה, והכחדה עשויה הייתה להיתפס כמרגוע מבורך מעמל הרוח״.²³
 
 footnotes:
-²² Herschel Baker, The Image of Man: A Study of the Idea of Human Dignity in Classical Antiquity, the Middle Ages, and the Renaissance
-²³ Bertrand Russell, A History of Western Philosophy
+²² Herschel Baker, The Image of Man: A Study of the Idea of Human Dignity in Classical Antiquity, the Middle Ages, and the Renaissance, New York, Harper & Row, 1961, pp. 84–88.
+²³ Bertrand Russell, A History of Western Philosophy, New York, Simon & Schuster, 1972, p. 258.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 36
@@ -4700,10 +4700,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/37](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/37)
 
 
-עוד משהו קושר את היוונים בני המאה השלישית לפנה״ס עם ההשקפות המוסריות בנות־זמננו. היוונים לא האמינו בקדושת החיים. הם ביצעו הפלות בהיקף נרחב. הם גם הנהיגו רצח יילוֹדים.²⁴, Oxford, Clarendon, 1983. תינוקות עם פגמים מולדים הופקרו תכופות למותם. כך מתחיל סיפור אדיפוס — כשאביו לאיוס עקד את קרסוליו ומסר אותו למשרתו, שינטוש אותו על הר סמוך. גם אותנזיה, ״המתת חסד״, לא הסבה להם ייסורי מצפון. המילה עצמה היא יוונית, ופירושה המילולי ״מיתה יפה״.
+עוד משהו קושר את היוונים בני המאה השלישית לפנה״ס עם ההשקפות המוסריות בנות־זמננו. היוונים לא האמינו בקדושת החיים. הם ביצעו הפלות בהיקף נרחב. הם גם הנהיגו רצח יילוֹדים.²⁴ תינוקות עם פגמים מולדים הופקרו תכופות למותם. כך מתחיל סיפור אדיפוס — כשאביו לאיוס עקד את קרסוליו ומסר אותו למשרתו, שינטוש אותו על הר סמוך. גם אותנזיה, ״המתת חסד״, לא הסבה להם ייסורי מצפון. המילה עצמה היא יוונית, ופירושה המילולי ״מיתה יפה״.
 
 footnotes:
-²⁴ Michael Tooley, Abortion and Infanticide
+²⁴ Michael Tooley, Abortion and Infanticide, Oxford, Clarendon, 1983.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 38
@@ -4711,10 +4711,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/38](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/38)
 
 
-יחסם להתאבדויות היה קליל להדהים. בעיני הסטואיקנים, הציניקנים, הספקנים והאפיקוראים, ההתאבדות הייתה ביטוי לגיטימי לחלוטין של חירות האדם. אם החיים קשים, שימו להם קץ. אם החיים דורשים מכם להתפשר על דרישותיכם, בחרו במוות. לאפיקטטוס, עבד לשעבר שנעשה פילוסוף סטואי, יצאו מוניטין על אמירתו שעזיבת החיים אינה הרת גורל יותר מעזיבת חדר אפוף עשן. מסופר אפילו שזנון, הסטואיקן הראשון, מעד, שבר בוהן, ומיד התאבד.²⁵, Lanham, Rowman & Littlefield, 2005; אנתוני גוטליב, **חלום התבונה: סיפורה של הפילוסופיה מראשיתה עד הולדת המדע המודרני**, מאנגלית: אסף שור, תל אביב: ספרי עליית הגג, 2009.
+יחסם להתאבדויות היה קליל להדהים. בעיני הסטואיקנים, הציניקנים, הספקנים והאפיקוראים, ההתאבדות הייתה ביטוי לגיטימי לחלוטין של חירות האדם. אם החיים קשים, שימו להם קץ. אם החיים דורשים מכם להתפשר על דרישותיכם, בחרו במוות. לאפיקטטוס, עבד לשעבר שנעשה פילוסוף סטואי, יצאו מוניטין על אמירתו שעזיבת החיים אינה הרת גורל יותר מעזיבת חדר אפוף עשן. מסופר אפילו שזנון, הסטואיקן הראשון, מעד, שבר בוהן, ומיד התאבד.²⁵
 
 footnotes:
-²⁵ Ian Dowbiggin, A Concise History of Euthanasia: Life, Death, God, and Medicine
+²⁵ Ian Dowbiggin, A Concise History of Euthanasia: Life, Death, God, and Medicine, Lanham, Rowman & Littlefield, 2005; אנתוני גוטליב, חלום התבונה: סיפורה של הפילוסופיה מראשיתה עד הולדת המדע המודרני, מאנגלית: אסף שור, תל אביב: ספרי עליית הגג, 2009.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 39
@@ -4722,10 +4722,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/39](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/39)
 
 
-המערב של זמננו צועד בכיוון הזה. ההפלות חוקיות, יש תמיכה ציבורית נרחבת בהמתת חסד מרצון ובסיוע להתאבדויות, וכמה אתיקנים, ביניהם פיטר סינגר מהרווארד, טוענים בזכות התרתה של המתת תינוקות.²⁶, New York, St Martin’s Griffin, 1996.
+המערב של זמננו צועד בכיוון הזה. ההפלות חוקיות, יש תמיכה ציבורית נרחבת בהמתת חסד מרצון ובסיוע להתאבדויות, וכמה אתיקנים, ביניהם פיטר סינגר מהרווארד, טוענים בזכות התרתה של המתת תינוקות.²⁶
 
 footnotes:
-²⁶ Peter Singer, Rethinking Life and Death: the Collapse of Our Traditional Ethics
+²⁶ Peter Singer, Rethinking Life and Death: the Collapse of Our Traditional Ethics, New York, St Martin’s Griffin, 1996.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 40
@@ -4773,10 +4773,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/45](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/45)
 
 
-״האנשים האמיצים ביותר, הנכונים למסור את נפשם״, כתב, ״אמורים, בממוצע, למות במספרים גדולים יותר מאנשים אחרים״. אדם אציל נפש ״לעתים קרובות לא ישאיר אחריו צאצאים שיירשו את אופיו האצילי״. קשה להניח אפוא שהמידות הטובות ״עשויות להתפשט באמצעות ברירה טבעית, קרי באמצעות הישרדות המתאימים ביותר״.²⁷, Princeton, Princeton University Press, 1981, pp. 158–184.
+״האנשים האמיצים ביותר, הנכונים למסור את נפשם״, כתב, ״אמורים, בממוצע, למות במספרים גדולים יותר מאנשים אחרים״. אדם אציל נפש ״לעתים קרובות לא ישאיר אחריו צאצאים שיירשו את אופיו האצילי״. קשה להניח אפוא שהמידות הטובות ״עשויות להתפשט באמצעות ברירה טבעית, קרי באמצעות הישרדות המתאימים ביותר״.²⁷
 
 footnotes:
-²⁷ Charles Darwin, The Descent of Man
+²⁷ Charles Darwin, The Descent of Man, Princeton, Princeton University Press, 1981, pp. 158–184.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 46
@@ -4827,10 +4827,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/51](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/51)
 
 
-ואת הדבר הזה, טוען הביולוג האבולוציוני דייוויד סלואן וילסון, מצליחה הדת לעשות טוב יותר מכל מערכת אחרת.²⁹, Chicago, University of Chicago Press, 2002. אלוהים הוא קולו של הזולת שבתוך העצמי. אלוהים הוא שמלמד אותנו לאהוב לרעֵנו כמונו, לאהוב את הגר, לדאוג לעני, לאלמנה וליתום, להקשיב למי שקולו אינו נשמע, להאכיל את הרעב, לתת קורת גג לחסר הבית ולרכך את מידת הדין במידה מספקת של רחמים. ניטשה, בן־זמנו הצעיר של דרווין, היטיב להבחין בחוסר הטבעיות של כל אלה. הטבע הוא הרצון לעוצמה. ואילו האמונה, במסורת היודיאו־נוצרית, היא הדאגה לחסרי העוצמה. הדת היא הדוגמה הראשונה במעלה לכך שאצל ההומו ספיינס התרבות גוברת על הטבע.
+ואת הדבר הזה, טוען הביולוג האבולוציוני דייוויד סלואן וילסון, מצליחה הדת לעשות טוב יותר מכל מערכת אחרת.²⁹ אלוהים הוא קולו של הזולת שבתוך העצמי. אלוהים הוא שמלמד אותנו לאהוב לרעֵנו כמונו, לאהוב את הגר, לדאוג לעני, לאלמנה וליתום, להקשיב למי שקולו אינו נשמע, להאכיל את הרעב, לתת קורת גג לחסר הבית ולרכך את מידת הדין במידה מספקת של רחמים. ניטשה, בן־זמנו הצעיר של דרווין, היטיב להבחין בחוסר הטבעיות של כל אלה. הטבע הוא הרצון לעוצמה. ואילו האמונה, במסורת היודיאו־נוצרית, היא הדאגה לחסרי העוצמה. הדת היא הדוגמה הראשונה במעלה לכך שאצל ההומו ספיינס התרבות גוברת על הטבע.
 
 footnotes:
-²⁹ David Sloan Wilson, Darwin’s Cathedral: Evolution, Religion, and the Nature of Society
+²⁹ David Sloan Wilson, Darwin’s Cathedral: Evolution, Religion, and the Nature of Society, Chicago, University of Chicago Press, 2002.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 52
@@ -4838,10 +4838,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/52](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/52)
 
 
-דרווין, אולי בלי שהבין את מלוא משמעות מעשהו, הפנה את מבטנו לדרמה המרכזית של הציביליזציה. האבולוציה הביולוגית מעדיפה את היחידים, אבל האבולוציה התרבותית מבכרת את הקבוצות. משום כך — וכפי שהיהדות והנצרות יודעות זה מכבר — בתוך כל אחד מאתנו יש מאבק שליטה בין הדאגה לעצמנו ובין הדאגה לאחרים; בין אגואיזם לאלטרואיזם. האגואיזם מועיל ליחיד, אך הוא הרסני לקבוצה; ובלי קבוצה אין היחיד יכול לשרוד. כדברי דרווין עצמו, ״אנשים אנוכיים ואנשי מדנים אינם מתלכדים, ובלי ליכוד שום דבר אינו יכול לצאת לפועל״.³⁰, p. 162.
+דרווין, אולי בלי שהבין את מלוא משמעות מעשהו, הפנה את מבטנו לדרמה המרכזית של הציביליזציה. האבולוציה הביולוגית מעדיפה את היחידים, אבל האבולוציה התרבותית מבכרת את הקבוצות. משום כך — וכפי שהיהדות והנצרות יודעות זה מכבר — בתוך כל אחד מאתנו יש מאבק שליטה בין הדאגה לעצמנו ובין הדאגה לאחרים; בין אגואיזם לאלטרואיזם. האגואיזם מועיל ליחיד, אך הוא הרסני לקבוצה; ובלי קבוצה אין היחיד יכול לשרוד. כדברי דרווין עצמו, ״אנשים אנוכיים ואנשי מדנים אינם מתלכדים, ובלי ליכוד שום דבר אינו יכול לצאת לפועל״.³⁰
 
 footnotes:
-³⁰ Darwin, The Descent of Man
+³⁰ Darwin, The Descent of Man, p. 162.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 53
@@ -4908,10 +4908,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/60](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/60)
 
 
-כוחה של התקווה מצלצל מהמילים הללו. אולי המבנה החברתי הקיים אינו נצחי. אולי יש צדק, ככלות הכול. מוסר חילוני, אומר וולצר, ״מתקשה בדרך כלל להתקרב אל מידת החדשנות הרדיקלית והממשיות החריפה של ההתגלות האלוהית״. הוא מציע לבחון, כדוגמה, את ״העיקרון המוסרי האובייקטיבי״ של תומס נייגל, הקובע כי אַל לנו להיות אדישים לסבלם של אנשים אחרים. מעיר וולצר: ״אני מסכים עם העיקרון, אבל חסרה לי ההתרגשות ההתגלותית: ידעתי את זה כבר קודם״.³¹, Cambridge, Harvard University Press, 1987, p. 6.
+כוחה של התקווה מצלצל מהמילים הללו. אולי המבנה החברתי הקיים אינו נצחי. אולי יש צדק, ככלות הכול. מוסר חילוני, אומר וולצר, ״מתקשה בדרך כלל להתקרב אל מידת החדשנות הרדיקלית והממשיות החריפה של ההתגלות האלוהית״. הוא מציע לבחון, כדוגמה, את ״העיקרון המוסרי האובייקטיבי״ של תומס נייגל, הקובע כי אַל לנו להיות אדישים לסבלם של אנשים אחרים. מעיר וולצר: ״אני מסכים עם העיקרון, אבל חסרה לי ההתרגשות ההתגלותית: ידעתי את זה כבר קודם״.³¹
 
 footnotes:
-³¹ Michael Walzer, Interpretation and Social Criticism
+³¹ Michael Walzer, Interpretation and Social Criticism, Cambridge, Harvard University Press, 1987, p. 6.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 61
@@ -4999,10 +4999,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/71](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/71)
 
 
-היהדות והנצרות רגילות להיות כוחות של תרבות נגד. הנצרות החלה כמיעוט קטן ונרדף. היהדות בילתה שיעור ניכר מארבעת אלפי שנותיה במצב זה. שתיהן יודעות אפוא לקיים זהות ולשמר עקרונות גם כשהדבר כרוך בהליכה נגד הזרם. משום כך הן מצליחות להעמיד ערכים ומוסדות הנחוצים להישרדותנו, ואשר נעלמים והולכים בעולם הרחב שמחוץ להן. נוצרים רבים נאבקו בעבדות.³², Boston, Houghton Mifflin Harcourt, 2009. יהודים רבים נאבקו באפרטהייד בדרום אפריקה. אנשים מוכווני־אחר נסחפים אחר ההמון, ואילו אנשים מוכווני־פְּנים מקשיבים לקולו הקט של המצפון שהופנם בתוכם. אנחנו זקוקים לדת כדי שתזכיר לנו את חשיבותם של הנישואים, של האמונים ושל הנאמנות; כדי שתזכיר לנו שהצלחה, תהילה, עושר, שפע, כל שירוֹת הסירנה המפתות של התרבות העכשווית, הם זוטות בהשוואה ליושר ולהגינות ולאופי הטוב. אנחנו זקוקים גם לקהילות, שהן מרחב המחיה, התרגול וההוקרה של המידות הטובות. כדי לגדל ילד, אומרת המימרה האפריקנית, נדרש כפר; ובאותו אופן, כדי לקיים חיים מוסריים נדרשת קהילה.
+היהדות והנצרות רגילות להיות כוחות של תרבות נגד. הנצרות החלה כמיעוט קטן ונרדף. היהדות בילתה שיעור ניכר מארבעת אלפי שנותיה במצב זה. שתיהן יודעות אפוא לקיים זהות ולשמר עקרונות גם כשהדבר כרוך בהליכה נגד הזרם. משום כך הן מצליחות להעמיד ערכים ומוסדות הנחוצים להישרדותנו, ואשר נעלמים והולכים בעולם הרחב שמחוץ להן. נוצרים רבים נאבקו בעבדות.³² יהודים רבים נאבקו באפרטהייד בדרום אפריקה. אנשים מוכווני־אחר נסחפים אחר ההמון, ואילו אנשים מוכווני־פְּנים מקשיבים לקולו הקט של המצפון שהופנם בתוכם. אנחנו זקוקים לדת כדי שתזכיר לנו את חשיבותם של הנישואים, של האמונים ושל הנאמנות; כדי שתזכיר לנו שהצלחה, תהילה, עושר, שפע, כל שירוֹת הסירנה המפתות של התרבות העכשווית, הם זוטות בהשוואה ליושר ולהגינות ולאופי הטוב. אנחנו זקוקים גם לקהילות, שהן מרחב המחיה, התרגול וההוקרה של המידות הטובות. כדי לגדל ילד, אומרת המימרה האפריקנית, נדרש כפר; ובאותו אופן, כדי לקיים חיים מוסריים נדרשת קהילה.
 
 footnotes:
-³² ביניהם, חשוב לציין, גם דרווין. ראה Adrian J. Desmond and James R. Moore, Darwin’s Sacred Cause: How a Hatred of Slavery Shaped Darwin’s Views on Human Evolution
+³² ביניהם, חשוב לציין, גם דרווין. ראה Adrian J. Desmond and James R. Moore, Darwin’s Sacred Cause: How a Hatred of Slavery Shaped Darwin’s Views on Human Evolution, Boston, Houghton Mifflin Harcourt, 2009.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 72
@@ -5018,10 +5018,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/73](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/73)
 
 
-בכל פעם שהתרופפו הכבלים המרסנים, ובמידה התואמת את מידת ההתרופפות, חזרה ונתגלתה נטייתו הטבעית של האדם לאנרכיה. המדינה נעשתה חסרת ארגון פנימי; סכסוכים למען מטרות אנוכיות גזלו את האנרגיות שנדרשו למאבק בגורמי הרוע הטבעיים; והאומה, בתום תהליך שקיעה ממושך או קצר, הייתה לאחת מהשתיים: שִפחה לעריצוּת או טרף לפולש זר.³³, Indianapolis, Bobbs-Merrill, 1965, p. 111.
+בכל פעם שהתרופפו הכבלים המרסנים, ובמידה התואמת את מידת ההתרופפות, חזרה ונתגלתה נטייתו הטבעית של האדם לאנרכיה. המדינה נעשתה חסרת ארגון פנימי; סכסוכים למען מטרות אנוכיות גזלו את האנרגיות שנדרשו למאבק בגורמי הרוע הטבעיים; והאומה, בתום תהליך שקיעה ממושך או קצר, הייתה לאחת מהשתיים: שִפחה לעריצוּת או טרף לפולש זר.³³
 
 footnotes:
-³³ John Stuart Mill, On the Logic of the Moral Sciences
+³³ John Stuart Mill, On the Logic of the Moral Sciences, Indianapolis, Bobbs-Merrill, 1965, p. 111.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 74
@@ -5037,10 +5037,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/75](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_8%3B%20Morality/r/75)
 
 
-השחרור מהאזיקים יצר יחידים נמרצים ויצירתיים, שהפיקו זוהר נדיר של גאונות; אבל האנרכיה והבוגדנות שהתפתחו משקיעת כללי המוסר הפכו את האיטלקים, כקבוצה, לחסרי אונים, וכמו היוונים לפניהם הם נפלו לידיהן של אומות מתורבתות פחות מהם אך לא נטולות לכידות חברתית כמותם.³⁴, p. 19.
+השחרור מהאזיקים יצר יחידים נמרצים ויצירתיים, שהפיקו זוהר נדיר של גאונות; אבל האנרכיה והבוגדנות שהתפתחו משקיעת כללי המוסר הפכו את האיטלקים, כקבוצה, לחסרי אונים, וכמו היוונים לפניהם הם נפלו לידיהן של אומות מתורבתות פחות מהם אך לא נטולות לכידות חברתית כמותם.³⁴
 
 footnotes:
-³⁴ Russell, A History of Western Philosophy
+³⁴ Russell, A History of Western Philosophy, p. 19.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 8; Morality 76
@@ -5127,10 +5127,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/3](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/3)
 
 
-כל עוד תחושת המשפחתיות חיה, יריביו של הדיכוי אינם בודדים. (אלקסיס דה־טוקוויל¹, New York, Free Press, 1992, p. 2.)
+כל עוד תחושת המשפחתיות חיה, יריביו של הדיכוי אינם בודדים. (אלקסיס דה־טוקוויל¹)
 
 footnotes:
-¹ מצוטט אצל Ferdinand Mount, The Subversive Family: An Alternative History of Love and Marriage
+¹ מצוטט אצל Ferdinand Mount, The Subversive Family: An Alternative History of Love and Marriage, New York, Free Press, 1992, p. 2.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 9; Relationships 4
@@ -5202,10 +5202,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/12](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/12)
 
 
-מה אובד כשהדת שוקעת? התשובה הרווחת היא עוצמתם של אנשי הדת. אלוהים בדמות נציגיו הרשמיים, הכמורה במקרה האירופי, זוכה לנוכחות פוחתת והולכת במערכות הממשל, במערכת תיווך הידע של בתי הספר והאוניברסיטאות, ולבסוף בתרבות בכללותה. ההגדרה המקובלת של חילון היא יציאתם של עוד ועוד תחומי חיים משליטתם של מוסדות הדת.², New York, Schocken, 1969; *A General Theory of Secularization*, New York, Harper & Row, 1979; Charles Taylor, *A Secular Age*, Cambridge, Harvard University Press, 2007.
+מה אובד כשהדת שוקעת? התשובה הרווחת היא עוצמתם של אנשי הדת. אלוהים בדמות נציגיו הרשמיים, הכמורה במקרה האירופי, זוכה לנוכחות פוחתת והולכת במערכות הממשל, במערכת תיווך הידע של בתי הספר והאוניברסיטאות, ולבסוף בתרבות בכללותה. ההגדרה המקובלת של חילון היא יציאתם של עוד ועוד תחומי חיים משליטתם של מוסדות הדת.²
 
 footnotes:
-² David Martin, The Religious and the Secular: Studies in Secularization
+² David Martin, The Religious and the Secular: Studies in Secularization, New York, Schocken, 1969; A General Theory of Secularization, New York, Harper & Row, 1979; Charles Taylor, A Secular Age, Cambridge, Harvard University Press, 2007.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 9; Relationships 13
@@ -5229,11 +5229,11 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/15](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/15)
 
 
-כיום, בחברות רבות במערב, כמעט מחצית מהילדים נולדים מחוץ למסגרת נישואים, גיל הנישואים עולה ואתו גם שיעורם של אלה שאינם נישאים כלל, כמחצית הזוגות הנשואים מתגרשים בסופו של דבר, וסיכוייו של ילד לגדול מלידה ועד בשלות בתוך מערכת יחסים יציבה עם הוריו הביולוגיים מועטים מכפי שהיו זה עידן ועידנים. מדוע כל זה חשוב? כי הילדים משלמים את המחיר. כשנישואים יציבים חדלים להיות הנורמה, ילדים רבים יותר עלולים לחיות בעוני, ומתרחב פלח הילדים הנתונים להתעללות, לתקיפה מינית, לנטישה, לאיומים או להזנחה.³, London, Centre for Policy Studies, 2002; David Popenoe, *War over the Family*, New Brunswick, Transaction, 2005. השינוי מתרחש לנגד עינינו. במהלך שני הדורות האחרונים הייתה בריטניה במגמה כמעט רציפה של הגדלת העושר, ובכל זאת נרשמה בתקופה זו, בקרב אוכלוסיית הצעירים, עלייה בת 300 עד 1,000 אחוזים בשיעור ההתמכרויות לאלכוהול ולסמים, הפרעות האכילה, תסמונות העקה הנפשית, הדיכאון, הפשיעה האלימה, ההתאבדויות וניסיונות ההתאבדות.⁴, London, Arrow, 1998.
+כיום, בחברות רבות במערב, כמעט מחצית מהילדים נולדים מחוץ למסגרת נישואים, גיל הנישואים עולה ואתו גם שיעורם של אלה שאינם נישאים כלל, כמחצית הזוגות הנשואים מתגרשים בסופו של דבר, וסיכוייו של ילד לגדול מלידה ועד בשלות בתוך מערכת יחסים יציבה עם הוריו הביולוגיים מועטים מכפי שהיו זה עידן ועידנים. מדוע כל זה חשוב? כי הילדים משלמים את המחיר. כשנישואים יציבים חדלים להיות הנורמה, ילדים רבים יותר עלולים לחיות בעוני, ומתרחב פלח הילדים הנתונים להתעללות, לתקיפה מינית, לנטישה, לאיומים או להזנחה.³ השינוי מתרחש לנגד עינינו. במהלך שני הדורות האחרונים הייתה בריטניה במגמה כמעט רציפה של הגדלת העושר, ובכל זאת נרשמה בתקופה זו, בקרב אוכלוסיית הצעירים, עלייה בת 300 עד 1,000 אחוזים בשיעור ההתמכרויות לאלכוהול ולסמים, הפרעות האכילה, תסמונות העקה הנפשית, הדיכאון, הפשיעה האלימה, ההתאבדויות וניסיונות ההתאבדות.⁴
 
 footnotes:
-³ Jill Kirby, Broken Hearts: Family Decline and the Consequences for Society
-⁴ Oliver James, Britain on the Couch: Why We’re Unhappier Compared with 1950 Despite Being Richer: A Treatment for the Low-Serotonin Society
+³ Jill Kirby, Broken Hearts: Family Decline and the Consequences for Society, London, Centre for Policy Studies, 2002; David Popenoe, War over the Family, New Brunswick, Transaction, 2005.
+⁴ Oliver James, Britain on the Couch: Why We’re Unhappier Compared with 1950 Despite Being Richer: A Treatment for the Low-Serotonin Society, London, Arrow, 1998.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 9; Relationships 16
@@ -5300,10 +5300,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/23](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/23)
 
 
-מהותה של המהפכה השנייה תובהר בדרך הטובה ביותר בעזרת התבוננות בספר מרשים שפרסמו לאחרונה שני פילוסופים אמריקנים מכובדים, הוברט דרייפוס ושון דוֹרֶנס קֶלי, ושמו **כל הדברים זוהרים**.⁶, New York, Free Press, 2011. הספר, שכותרת המשנה שלו היא ״לקרוא את הקלאסיקות של המערב כדי למצוא משמעות בעידן החילוני״, מודה בכנות שהתרבות נטולת האל של זמננו נגועה בניהיליזם. התרופה שהמחברים מציעים איננה שיבה למונותיאיזם. הם מציעים לחזור לפוליתיאיזם, לעולמו של הומרוס.
+מהותה של המהפכה השנייה תובהר בדרך הטובה ביותר בעזרת התבוננות בספר מרשים שפרסמו לאחרונה שני פילוסופים אמריקנים מכובדים, הוברט דרייפוס ושון דוֹרֶנס קֶלי, ושמו **כל הדברים זוהרים**.⁶ הספר, שכותרת המשנה שלו היא ״לקרוא את הקלאסיקות של המערב כדי למצוא משמעות בעידן החילוני״, מודה בכנות שהתרבות נטולת האל של זמננו נגועה בניהיליזם. התרופה שהמחברים מציעים איננה שיבה למונותיאיזם. הם מציעים לחזור לפוליתיאיזם, לעולמו של הומרוס.
 
 footnotes:
-⁶ Hubert Dreyfus and Sean Dorrance Kelly, All Things Shining
+⁶ Hubert Dreyfus and Sean Dorrance Kelly, All Things Shining, New York, Free Press, 2011.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 9; Relationships 24
@@ -5481,13 +5481,13 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/44](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/44)
 
 
-סיפור אדם וחווה נקרא במסורת הנוצרית כסיפור על חטא קדמון שכולנו מוכתמים בו. יש סיבות טובות מאוד שלא לקרוא אותו כך. ראשית, רעיון החטא הקדמון איננו נמצא בשום מקום אחר בתנ״ך.⁹, Oxford, Clarendon, 1993, p. 59. שנית, זהו עלבון לַצדק. כפי שאמרו הנביאים ירמיהו ויחזקאל, העוון דבק בחוטא בלבד, לא בצאצאיו.¹⁰ שלישית, אחרי המבול אלוהים מוחל לאנושות במפורש: ״לֹא אֹסִף לְקַלֵּל עוֹד אֶת הָאֲדָמָה בַּעֲבוּר הָאָדָם **כִּי יֵצֶר לֵב הָאָדָם רַע מִנְּעֻרָיו**״ (בראשית ח, כא; ״כי״ בהוראת ״אף על פי ש־״). רביעית, ברית סיני היא שיבה חלקית לגן עדן: הארון שבני־ישראל נשאו עמם בנדודיהם עטור בכרובים, שאזכורם הנוסף היחיד בתורה הוא בקשר לגן עדן;¹¹, Northvale, Jason Aronson, 1995. התורה מתוארת בספר משלֵי (ג, יח) כ״עֵץ חַיִּים״, שגם הוא מוכר מגן עדן; והמִשכן במרחב, והשבת בזמן, מסמלים חזרה לגן עדן.¹², New York, Harper Torch, 1966.
+סיפור אדם וחווה נקרא במסורת הנוצרית כסיפור על חטא קדמון שכולנו מוכתמים בו. יש סיבות טובות מאוד שלא לקרוא אותו כך. ראשית, רעיון החטא הקדמון איננו נמצא בשום מקום אחר בתנ״ך.⁹ שנית, זהו עלבון לַצדק. כפי שאמרו הנביאים ירמיהו ויחזקאל, העוון דבק בחוטא בלבד, לא בצאצאיו.¹⁰ שלישית, אחרי המבול אלוהים מוחל לאנושות במפורש: ״לֹא אֹסִף לְקַלֵּל עוֹד אֶת הָאֲדָמָה בַּעֲבוּר הָאָדָם **כִּי יֵצֶר לֵב הָאָדָם רַע מִנְּעֻרָיו**״ (בראשית ח, כא; ״כי״ בהוראת ״אף על פי ש־״). רביעית, ברית סיני היא שיבה חלקית לגן עדן: הארון שבני־ישראל נשאו עמם בנדודיהם עטור בכרובים, שאזכורם הנוסף היחיד בתורה הוא בקשר לגן עדן;¹¹ התורה מתוארת בספר משלֵי (ג, יח) כ״עֵץ חַיִּים״, שגם הוא מוכר מגן עדן; והמִשכן במרחב, והשבת בזמן, מסמלים חזרה לגן עדן.¹²
 
 footnotes:
-⁹ ראה James Barr, Biblical Faith and Natural Theology: The Gifford Lectures for 1991, Delivered in the University of Edinburgh
+⁹ ראה James Barr, Biblical Faith and Natural Theology: The Gifford Lectures for 1991, Delivered in the University of Edinburgh, Oxford, Clarendon, 1993, p. 59.
 ¹⁰ ירמיה לא, כח-כט; יחזקאל יח, ב-ד.
-¹¹ ראה Joshua Berman, The Temple: Its Symbolism and Meaning Then and Now
-¹² Abraham Joshua Heschel, The Earth Is the Lord’s, and The Sabbath
+¹¹ ראה Joshua Berman, The Temple: Its Symbolism and Meaning Then and Now, Northvale, Jason Aronson, 1995.
+¹² Abraham Joshua Heschel, The Earth Is the Lord’s, and The Sabbath, New York, Harper Torch, 1966.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 9; Relationships 45
@@ -5521,10 +5521,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/48](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/48)
 
 
-כדי להבין את הפרשה הזאת, עלינו להבחין תחילה בכך שהיא איננה מיתוס, אלא משל פילוסופי על לשון ועל יחסים, על ההבדל בין המין האנושי לבין בני־אדם יחידים ובין שמות עצם כלליים לשמות עצם פרטיים, ועל מה שמרומם את היחסים שבין בעל לאישה מהביולוגי אל האנתרופולוגי, מֵהָרְבִייה החייתית אל האהבה האנושית ומערכת היחסים האנושית.¹³, New Milford, Maggid & The Orthodox Union, 2009.
+כדי להבין את הפרשה הזאת, עלינו להבחין תחילה בכך שהיא איננה מיתוס, אלא משל פילוסופי על לשון ועל יחסים, על ההבדל בין המין האנושי לבין בני־אדם יחידים ובין שמות עצם כלליים לשמות עצם פרטיים, ועל מה שמרומם את היחסים שבין בעל לאישה מהביולוגי אל האנתרופולוגי, מֵהָרְבִייה החייתית אל האהבה האנושית ומערכת היחסים האנושית.¹³
 
 footnotes:
-¹³ כתבתי על כך עוד בספרי Jonathan Sacks, Covenant and Conversation, a Weekly Reading of the Jewish Bible: Genesis, the Book of Beginnings
+¹³ כתבתי על כך עוד בספרי Jonathan Sacks, Covenant and Conversation, a Weekly Reading of the Jewish Bible: Genesis, the Book of Beginnings, New Milford, Maggid & The Orthodox Union, 2009.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 9; Relationships 49
@@ -5771,10 +5771,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/78](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/78)
 
 
-אחת מנקודות המפנה בחיי אירעה כשהאזנתי לאנתרופולוג אדמונד ליץ׳, איש קיימברידג׳, שנבחר לשאת ב־1967 את סדרת הרצאות הרדיו השנתית על שם ריית. עמדתי אז בתחילת שנתי השנייה באוניברסיטה, ונחרדתי לשמוע מפיו כי ״ודאי שהמשפחה איננה הבסיס לחברה הטובה; אדרבה, בסודותיה התפלים ובפרטיותה הדחוסה היא המקור לכל האי־נחת בחברה״.¹⁷ New York, Oxford University Press, 1968.
+אחת מנקודות המפנה בחיי אירעה כשהאזנתי לאנתרופולוג אדמונד ליץ׳, איש קיימברידג׳, שנבחר לשאת ב־1967 את סדרת הרצאות הרדיו השנתית על שם ריית. עמדתי אז בתחילת שנתי השנייה באוניברסיטה, ונחרדתי לשמוע מפיו כי ״ודאי שהמשפחה איננה הבסיס לחברה הטובה; אדרבה, בסודותיה התפלים ובפרטיותה הדחוסה היא המקור לכל האי־נחת בחברה״.¹⁷
 
 footnotes:
-¹⁷ Edmund Leach, A Runaway World?
+¹⁷ Edmund Leach, A Runaway World? New York, Oxford University Press, 1968.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 9; Relationships 79
@@ -5782,10 +5782,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/79](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_9%3B%20Relationships/r/79)
 
 
-ברגע ההוא התחוור לי שדמויות המופת האקדמיות שלנו שוגות שגיאה קשה, ושאני צריך לצאת למסע משלי אל אמונת אבותיי. ״סודות תפלים״ ו״פרטיות דחוסה״ לא הזכירו לי כלל את ילדותי שלי. לי ולרוב חבריי, המשפחה הייתה מקור תחושת הביתיות שלנו בעולם, המקום היחיד שיכולנו לפנות אליו כדי לקבל אהבה בלתי־מותנית. ״הבית הוא מקום שאם אתה חייב לשוב אליו תמיד פתוחה בו דלת לקראתך״, כתב רוברט פרוסט,¹⁸, Mineola, Dover Publications, 2001. הנוסח העברי של השורות המצוטטות הוא מעשי ידי נתן יונתן, ששיבצן בשירו ״צלילי קסטה רחוקים״. וזו הייתה גם החוויה שלי. הרגשתי נבגד. איש מאתנו לא יכול היה לדעת אז כמה גדול יהיה המחיר שהילדים בני הדורות הבאים ישלמו על אותה השתמטות־מאחריות שרוממות הקִדמה בגרונה.
+ברגע ההוא התחוור לי שדמויות המופת האקדמיות שלנו שוגות שגיאה קשה, ושאני צריך לצאת למסע משלי אל אמונת אבותיי. ״סודות תפלים״ ו״פרטיות דחוסה״ לא הזכירו לי כלל את ילדותי שלי. לי ולרוב חבריי, המשפחה הייתה מקור תחושת הביתיות שלנו בעולם, המקום היחיד שיכולנו לפנות אליו כדי לקבל אהבה בלתי־מותנית. ״הבית הוא מקום שאם אתה חייב לשוב אליו תמיד פתוחה בו דלת לקראתך״, כתב רוברט פרוסט,¹⁸ וזו הייתה גם החוויה שלי. הרגשתי נבגד. איש מאתנו לא יכול היה לדעת אז כמה גדול יהיה המחיר שהילדים בני הדורות הבאים ישלמו על אותה השתמטות־מאחריות שרוממות הקִדמה בגרונה.
 
 footnotes:
-¹⁸ Robert Frost, “Death of the Hired Man”, in Robert Frost, Birches and Other Poems
+¹⁸ Robert Frost, “Death of the Hired Man”, in Robert Frost, Birches and Other Poems, Mineola, Dover Publications, 2001. הנוסח העברי של השורות המצוטטות הוא מעשי ידי נתן יונתן, ששיבצן בשירו ״צלילי קסטה רחוקים״.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 9; Relationships 80
@@ -5812,10 +5812,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/1](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/1)
 
 
-כְּאִלּוּ הִגַּעְנוּ לִקְצֵה הַדִּמְיוֹן דּוֹמְמִים בִּידִיעָה דְּמוּמָה. (ואלאס סטיבנס¹, New York, Library of America, 1997, p. 428. נוסח עברי: יהודה ויזן.)
+כְּאִלּוּ הִגַּעְנוּ לִקְצֵה הַדִּמְיוֹן דּוֹמְמִים בִּידִיעָה דְּמוּמָה. (ואלאס סטיבנס¹)
 
 footnotes:
-¹ Wallace Stevens, “The Plain Sense of Things”, in Wallace Stevens, Collected Poetry and Prose
+¹ Wallace Stevens, “The Plain Sense of Things”, in Wallace Stevens, Collected Poetry and Prose, New York, Library of America, 1997, p. 428. נוסח עברי: יהודה ויזן.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 10; A Meaningful Life 2
@@ -5823,10 +5823,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/2](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/2)
 
 
-בצד העצוב של החיים האנושיים, השֶׂגב אינו נוגע. (רבּקה גולדסטיין², New York, Pantheon, 2010, p. 308.)
+בצד העצוב של החיים האנושיים, השֶׂגב אינו נוגע. (רבּקה גולדסטיין²)
 
 footnotes:
-² Rebecca Goldstein, 36 Arguments of the Existence of God: A Work of Fiction
+² Rebecca Goldstein, 36 Arguments of the Existence of God: A Work of Fiction, New York, Pantheon, 2010, p. 308.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 10; A Meaningful Life 3
@@ -5994,10 +5994,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/23](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/23)
 
 
-הבה נתחיל בטולסטוי. השנה היא 1879. טולסטוי בן חמישים ואחת. הוא כבר פרסם שניים מהרומנים הדגולים ביותר שנכתבו אי פעם, **מלחמה ושלום** ו**אנה קרנינה**. היו לו, לדבריו, ״אישה טובה, אוהבת ואהובה, ילדים טובים ונחלה גדולה״. הוא צבר הון מסוים, חלקו בירושה וחלקו פרי הצלחתו הספרותית. לא היה לו ספק קל שבקלים באשר לגאוניותו או למקומו בהיסטוריה. הוא כותב, ״אז יופי, אתה תהיה מפורסם יותר מגוגול, פושקין, שייקספיר, מולייר, מפורסם יותר מכל הסופרים בעולם״. ובכל זאת שאלה אחת אינה מרפה ממנו: ״אז מה?״ אז יש לי הכול, עושר, תהילה, עבודה, אהבה, הכרה וכבוד. אבל מה עושים עם כל זה? בשביל מה להמשיך לחיות? ״לא הייתה לי שום תשובה״, הוא כותב על מצב רוחו בתקופה ההיא.³, trans. Jane Kentish, London, Penguin, 2008, p. 29.
+הבה נתחיל בטולסטוי. השנה היא 1879. טולסטוי בן חמישים ואחת. הוא כבר פרסם שניים מהרומנים הדגולים ביותר שנכתבו אי פעם, **מלחמה ושלום** ו**אנה קרנינה**. היו לו, לדבריו, ״אישה טובה, אוהבת ואהובה, ילדים טובים ונחלה גדולה״. הוא צבר הון מסוים, חלקו בירושה וחלקו פרי הצלחתו הספרותית. לא היה לו ספק קל שבקלים באשר לגאוניותו או למקומו בהיסטוריה. הוא כותב, ״אז יופי, אתה תהיה מפורסם יותר מגוגול, פושקין, שייקספיר, מולייר, מפורסם יותר מכל הסופרים בעולם״. ובכל זאת שאלה אחת אינה מרפה ממנו: ״אז מה?״ אז יש לי הכול, עושר, תהילה, עבודה, אהבה, הכרה וכבוד. אבל מה עושים עם כל זה? בשביל מה להמשיך לחיות? ״לא הייתה לי שום תשובה״, הוא כותב על מצב רוחו בתקופה ההיא.³
 
 footnotes:
-³ Leo Tolstoy, A Confession
+³ Leo Tolstoy, A Confession, trans. Jane Kentish, London, Penguin, 2008, p. 29.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 10; A Meaningful Life 24
@@ -6051,10 +6051,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/29](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/29)
 
 
-אין זה היגד הניתן לבחינה. אין ניסוי מדעי שיקבע אם הוא אמיתי או שקרי. זו אמונה, ויותר מכך. זו גישה לחיים, מה שוויטגנשטיין כינה ״מִבְטָח״.⁶, trans. Peter Winch, Chicago, University of Chicago Press, 1980, p. 72e. זהו היפוכו של הֲלַך הנפש המאפיין את המיתוס העתיק ואת האתיאיזם בן־זמננו, הלך הנפש החווה את העולם כאדיש לקיומנו במקרה הטוב ועוין אותו במקרה הגרוע: ״כְּמוֹ זְבוּב בִּידֵי פִּרְחָח אֲנַחְנוּ לָאֵלִים, וְהֵם הוֹרְגִים אוֹתָנוּ סְתָם כְּשַׁעֲשׁוּעַ״.⁷ לא: מתוך האהבה שהאינסופי רוחש כלפינו, אנחנו מוצאים את הנצח בכאן ובעכשיו.
+אין זה היגד הניתן לבחינה. אין ניסוי מדעי שיקבע אם הוא אמיתי או שקרי. זו אמונה, ויותר מכך. זו גישה לחיים, מה שוויטגנשטיין כינה ״מִבְטָח״.⁶ זהו היפוכו של הֲלַך הנפש המאפיין את המיתוס העתיק ואת האתיאיזם בן־זמננו, הלך הנפש החווה את העולם כאדיש לקיומנו במקרה הטוב ועוין אותו במקרה הגרוע: ״כְּמוֹ זְבוּב בִּידֵי פִּרְחָח אֲנַחְנוּ לָאֵלִים, וְהֵם הוֹרְגִים אוֹתָנוּ סְתָם כְּשַׁעֲשׁוּעַ״.⁷ לא: מתוך האהבה שהאינסופי רוחש כלפינו, אנחנו מוצאים את הנצח בכאן ובעכשיו.
 
 footnotes:
-⁶ ״אינה דומה הדעה הקדומה לאמונה הדתית. הראשונה נובעת מפחד, והיא סוג של מדע כוזב. השנייה היא מבטח״. Ludwig Wittgenstein, Culture and Value
+⁶ ״אינה דומה הדעה הקדומה לאמונה הדתית. הראשונה נובעת מפחד, והיא סוג של מדע כוזב. השנייה היא מבטח״. Ludwig Wittgenstein, Culture and Value, trans. Peter Winch, Chicago, University of Chicago Press, 1980, p. 72e.
 ⁷ ויליאם שייקספיר, המלך ליר, מערכה רביעית, תמונה ראשונה.
 
 
@@ -6100,10 +6100,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/34](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/34)
 
 
-בפרקי הפתיחה של המגילה מבקש קהלת לומר שאין טעם לבקש מפלט בעושר ובנכסים, ואפילו לא בספרים ובחכמה, משום שהחיים אינם אלא משב אוויר חולף. מגילת קהלת היא הרהור מתמשך על שבריריותם של החיים. קהלת מדבר על ההבל, הנשימה, בדרך המזכירה את דבריו של המלך ליר בסוף מחזהו של שייקספיר, כשהוא נושא על זרועותיו את בתו המתה קורדליה: ״מַדּוּעַ יֵשׁ / לְכֶלֶב, סוּס אוֹ עַכבְּרוֹשׁ חַיִּים, / וְלָךְ אַף נְשִׁימָה?״⁹, Act 5, scene 3.
+בפרקי הפתיחה של המגילה מבקש קהלת לומר שאין טעם לבקש מפלט בעושר ובנכסים, ואפילו לא בספרים ובחכמה, משום שהחיים אינם אלא משב אוויר חולף. מגילת קהלת היא הרהור מתמשך על שבריריותם של החיים. קהלת מדבר על ההבל, הנשימה, בדרך המזכירה את דבריו של המלך ליר בסוף מחזהו של שייקספיר, כשהוא נושא על זרועותיו את בתו המתה קורדליה: ״מַדּוּעַ יֵשׁ / לְכֶלֶב, סוּס אוֹ עַכבְּרוֹשׁ חַיִּים, / וְלָךְ אַף נְשִׁימָה?״⁹
 
 footnotes:
-⁹ “Why should a dog, a horse, a rat, have life / And thou no breath at all?” William Shakespeare, King Lear
+⁹ “Why should a dog, a horse, a rat, have life / And thou no breath at all?” William Shakespeare, King Lear, Act 5, scene 3.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 10; A Meaningful Life 35
@@ -6262,10 +6262,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/52](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/52)
 
 
-אם כן, כיצד משפיעים שינויי הזמן על משמעותה של המשמעות ועל האפשרות לחיים בעלי משמעות? מערכת מושגית שעשויה לענות על כך הוצעה בידי פיליפ ריף המנוח (1922–2006), עוף מוזר בעולם ביקורת התרבות, בביקורתו על מה שהוא כינה התרבות ״התרפויטית״ שלנו. בספרו **חיַי בין עבודות המוות**¹⁴, Charlottesville, University of Virginia Press, 2006. הוא הציג את תולדות הציביליזציה כסיפורו של מעבר **מגורל לאמונה** וממנה **לבדיון**.
+אם כן, כיצד משפיעים שינויי הזמן על משמעותה של המשמעות ועל האפשרות לחיים בעלי משמעות? מערכת מושגית שעשויה לענות על כך הוצעה בידי פיליפ ריף המנוח (1922–2006), עוף מוזר בעולם ביקורת התרבות, בביקורתו על מה שהוא כינה התרבות ״התרפויטית״ שלנו. בספרו **חיַי בין עבודות המוות**¹⁴ הוא הציג את תולדות הציביליזציה כסיפורו של מעבר **מגורל לאמונה** וממנה **לבדיון**.
 
 footnotes:
-¹⁴ Philip Rieff, My Life among the Deathworks: Illustrations of the Aesthetics of Authority
+¹⁴ Philip Rieff, My Life among the Deathworks: Illustrations of the Aesthetics of Authority, Charlottesville, University of Virginia Press, 2006.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 10; A Meaningful Life 53
@@ -6316,10 +6316,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/58](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/58)
 
 
-זוהי **משמעות כזהות מוסרית**. האדם רוכש אותה בהיוולדו אל תוך קהילה מסוימת שיש לה היסטוריה מובחנת, ובקבלו על עצמו לחיות את האמונה ולמסרה לדורות הבאים, ובכך לבטא נאמנות כלפי העבר ואחריות כלפי העתיד. על פי אדמונד בֶּרק, זוהי מהותה של חֶברָה: ״שותפות לא רק בין החיים, אלא בין החיים, המתים ואלה שטרם נולדו״.¹⁶, Oxford, Oxford University Press, 1993, p. 96. זו אינה משמעות **שנמצאה** וגם לא משמעות **שהומצאה**, אלא משמעות ש**נוצרה ונתחדשה** בידי קיבוץ אנשים ובנוכחותו המודעת של אלוהים — כלומר סמכות הנמצאת מחוץ לנו ומעבר למעשים ולרצונות האנושיים שלנו.
+זוהי **משמעות כזהות מוסרית**. האדם רוכש אותה בהיוולדו אל תוך קהילה מסוימת שיש לה היסטוריה מובחנת, ובקבלו על עצמו לחיות את האמונה ולמסרה לדורות הבאים, ובכך לבטא נאמנות כלפי העבר ואחריות כלפי העתיד. על פי אדמונד בֶּרק, זוהי מהותה של חֶברָה: ״שותפות לא רק בין החיים, אלא בין החיים, המתים ואלה שטרם נולדו״.¹⁶ זו אינה משמעות **שנמצאה** וגם לא משמעות **שהומצאה**, אלא משמעות ש**נוצרה ונתחדשה** בידי קיבוץ אנשים ובנוכחותו המודעת של אלוהים — כלומר סמכות הנמצאת מחוץ לנו ומעבר למעשים ולרצונות האנושיים שלנו.
 
 footnotes:
-¹⁶ Edmund Burke, Reflections on the Revolution in France
+¹⁶ Edmund Burke, Reflections on the Revolution in France, Oxford, Oxford University Press, 1993, p. 96.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 10; A Meaningful Life 59
@@ -6351,10 +6351,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/62](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/62)
 
 
-**באמצעות הטקסים שאנו מקיימים:** האנתרופולוג האמריקני רוי רפפורט (1926–1997) הבין, יותר משהבינו חוקרים אחרים, שהטקס הוא מעשה של יצירת סדר. כמו עולם הטבע, גם חברות אנושיות נתונות לאנטרופיה — הידרדרות מתמדת מסדר לאי־סדר. הדת היא הכוח נוגד־האנטרופיה הגדול ביותר. היא מונעת את ההתפוררות וההתנוונות של הסדר באמצעות מעשים מחוֹללי מציאוּת (פֶּרפוֹרמטיביים) המאשררים את הסדר המשותף של הקבוצה. טקס הוא **תפעול של משמעות**. זו הסיבה שבית תפילה אינו תיאטרון, וקהל מתפללים איננו קהל צופים. קהל מתפללים משתתף בטקס; קהל צופים רק מתבונן ומאזין. קהל מתפללים חי את המציאות המקודדת בטקס; קהל צופים רק מַשעה את האי־אמון שלו כל עוד ההצגה נמשכת, ויודע שמה שהוא רואה הוא בדיוֹן. טקס הוא פעולה על המציאות. דרמה לא. היא רק חיקוי של המציאות. רפפורט מכנה את הטקס ״המעשה החברתי הבסיסי״, מפני שהוא יוצר משמעויות.¹⁷, Cambridge, Cambridge University Press, 1999, pp. 107–138.
+**באמצעות הטקסים שאנו מקיימים:** האנתרופולוג האמריקני רוי רפפורט (1926–1997) הבין, יותר משהבינו חוקרים אחרים, שהטקס הוא מעשה של יצירת סדר. כמו עולם הטבע, גם חברות אנושיות נתונות לאנטרופיה — הידרדרות מתמדת מסדר לאי־סדר. הדת היא הכוח נוגד־האנטרופיה הגדול ביותר. היא מונעת את ההתפוררות וההתנוונות של הסדר באמצעות מעשים מחוֹללי מציאוּת (פֶּרפוֹרמטיביים) המאשררים את הסדר המשותף של הקבוצה. טקס הוא **תפעול של משמעות**. זו הסיבה שבית תפילה אינו תיאטרון, וקהל מתפללים איננו קהל צופים. קהל מתפללים משתתף בטקס; קהל צופים רק מתבונן ומאזין. קהל מתפללים חי את המציאות המקודדת בטקס; קהל צופים רק מַשעה את האי־אמון שלו כל עוד ההצגה נמשכת, ויודע שמה שהוא רואה הוא בדיוֹן. טקס הוא פעולה על המציאות. דרמה לא. היא רק חיקוי של המציאות. רפפורט מכנה את הטקס ״המעשה החברתי הבסיסי״, מפני שהוא יוצר משמעויות.¹⁷
 
 footnotes:
-¹⁷ Roy A. Rappaport, Ritual and Religion in the Making of Humanity
+¹⁷ Roy A. Rappaport, Ritual and Religion in the Making of Humanity, Cambridge, Cambridge University Press, 1999, pp. 107–138.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 10; A Meaningful Life 63
@@ -6370,10 +6370,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/64](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/64)
 
 
-אני מתבוננת מבעד לחלוני במצב רוח חרד ונרגז, מנותקת מהנעשה סביבי, שקועה בשרעפים על אודות איזה נזק שנגרם לתדמית שלי. לפתע צדה עיני בז במעופו. ובן רגע הכול משתנה. העצמי המהרהר בכאבו היהיר נעלם. הכול נעלם: יש רק בז. וכשאני שבה אל המחשבה על העניין האחר ההוא, הוא נראה חשוב פחות.¹⁸, London, Routledge and Kegan Paul, 1970, p. 84.
+אני מתבוננת מבעד לחלוני במצב רוח חרד ונרגז, מנותקת מהנעשה סביבי, שקועה בשרעפים על אודות איזה נזק שנגרם לתדמית שלי. לפתע צדה עיני בז במעופו. ובן רגע הכול משתנה. העצמי המהרהר בכאבו היהיר נעלם. הכול נעלם: יש רק בז. וכשאני שבה אל המחשבה על העניין האחר ההוא, הוא נראה חשוב פחות.¹⁸
 
 footnotes:
-¹⁸ Iris Murdoch, The Sovereignty of Good
+¹⁸ Iris Murdoch, The Sovereignty of Good, London, Routledge and Kegan Paul, 1970, p. 84.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 10; A Meaningful Life 65
@@ -6491,10 +6491,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/76](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/76)
 
 
-טוני ג׳אדט דיבר בשמם של רבים כאשר בפתח ספרו **רַע לה לארץ**, שהופיע זמן קצר לפני פטירתו ב־2010, כתב, ״יש משהו שגוי ביסודו באופן שאנו חיים בו היום״. והוא המשיך והסביר: ״זה שלושים שנה שהמרוץ אחר הרווח החומרי נחשב אצלנו אחת מן המידות הטובות. אכן, המרוץ הזה עצמו הוא הדבר היחיד שנותר מתחושת הייעוד המשותף שלנו. אנחנו יודעים כמה דברים עולים, אבל אין לנו מושג כמה הם שווים״.²³, London, Allen Lane, 2010, p. 1.
+טוני ג׳אדט דיבר בשמם של רבים כאשר בפתח ספרו **רַע לה לארץ**, שהופיע זמן קצר לפני פטירתו ב־2010, כתב, ״יש משהו שגוי ביסודו באופן שאנו חיים בו היום״. והוא המשיך והסביר: ״זה שלושים שנה שהמרוץ אחר הרווח החומרי נחשב אצלנו אחת מן המידות הטובות. אכן, המרוץ הזה עצמו הוא הדבר היחיד שנותר מתחושת הייעוד המשותף שלנו. אנחנו יודעים כמה דברים עולים, אבל אין לנו מושג כמה הם שווים״.²³
 
 footnotes:
-²³ Tony Judt, Ill Fares the Land
+²³ Tony Judt, Ill Fares the Land, London, Allen Lane, 2010, p. 1.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 10; A Meaningful Life 77
@@ -6526,10 +6526,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/80](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/80)
 
 
-כפי שראינו בפרק הקודם, מערכות היחסים שבריריות כיום מכפי שהיו. מוסד הנישואים התערער. במקומו באו מערכות יחסים סדרתיות שאין עמן מחויבות פורמלית. כל אחת מהן אורכת בממוצע שנתיים.²⁴. כך הוא גם בעולם העבודה. הציפייה למקום עבודה לכל החיים ירדה מן הפרק. חברינו למקום העבודה אינם נתפסים בעינינו כחברים פוטנציאליים לכל החיים, אלא כרֵעים ארעיים. כל מערכות היחסים שלנו נהיו מותנות. פירוש הדבר שאנו משקיעים בהן מידה פחותה של רגש, והן, מצדן, מחזירות לנו סיפוק רגשי מופחת.
+כפי שראינו בפרק הקודם, מערכות היחסים שבריריות כיום מכפי שהיו. מוסד הנישואים התערער. במקומו באו מערכות יחסים סדרתיות שאין עמן מחויבות פורמלית. כל אחת מהן אורכת בממוצע שנתיים.²⁴ כך הוא גם בעולם העבודה. הציפייה למקום עבודה לכל החיים ירדה מן הפרק. חברינו למקום העבודה אינם נתפסים בעינינו כחברים פוטנציאליים לכל החיים, אלא כרֵעים ארעיים. כל מערכות היחסים שלנו נהיו מותנות. פירוש הדבר שאנו משקיעים בהן מידה פחותה של רגש, והן, מצדן, מחזירות לנו סיפוק רגשי מופחת.
 
 footnotes:
-²⁴ ראה http://www.civitas.org.uk/hwu/cohabitation.php
+²⁴ ראה http://www.civitas.org.uk/hwu/cohabitation.php.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 10; A Meaningful Life 81
@@ -6553,10 +6553,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/83](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/83)
 
 
-הרבי, כך המשיך החסיד וסיפר לי, שלח תשובה מעמיקה בלי לכתוב ולו מילה אחת. הוא פשוט הקיף בעיגול את המילה הראשונה בכל משפט: ״אני״. הרמז היה ברור: התמקדותו של האיש בעצמו היא שורש דיכאונו. הרבי כמו הציג בפניו את האמרה שוויקטור פראנקל נהג לצטט בשמו של קירקגור, ״הדלת לאושר נפתחת כלפי חוץ״.²⁵, New York, Vintage, 1986, p. 32. ככל הנראה זהו ניסוח תמציתי של פראנקל למשפטו הארוך של קירקגור בספרו **או־או**: ״אכן, דלתות המזל אינן נפתחות כלפי פנים, כך שניתן יהיה לפותחן בכוח; הן נפתחות כלפי חוץ, ולכן אין מה לעשות״.
+הרבי, כך המשיך החסיד וסיפר לי, שלח תשובה מעמיקה בלי לכתוב ולו מילה אחת. הוא פשוט הקיף בעיגול את המילה הראשונה בכל משפט: ״אני״. הרמז היה ברור: התמקדותו של האיש בעצמו היא שורש דיכאונו. הרבי כמו הציג בפניו את האמרה שוויקטור פראנקל נהג לצטט בשמו של קירקגור, ״הדלת לאושר נפתחת כלפי חוץ״.²⁵
 
 footnotes:
-²⁵ Viktor Frankl, The Doctor and the Soul: From Psychotherapy to Logotherapy
+²⁵ Viktor Frankl, The Doctor and the Soul: From Psychotherapy to Logotherapy, New York, Vintage, 1986, p. 32. ככל הנראה זהו ניסוח תמציתי של פראנקל למשפטו הארוך של קירקגור בספרו או־או: ״אכן, דלתות המזל אינן נפתחות כלפי פנים, כך שניתן יהיה לפותחן בכוח; הן נפתחות כלפי חוץ, ולכן אין מה לעשות״.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, II; Why It Matters, 10; A Meaningful Life 84
@@ -6607,12 +6607,12 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/89](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/II%3B%20Why%20It%20Matters,_10%3B%20A%20Meaningful%20Life/r/89)
 
 
-ואף על פי שלדברים פשוטים כגון אלו תמיד נמצאו מְתַעבים תרבותיים, הרי גדולי הרוח האמיתיים, אפילו אלה שלא האמינו, הכירו בקשר שבין אמונה למשמעות. הנה אלברט איינשטיין: ״לדעת תשובה לשאלה ׳מהי משמעות החיים האנושיים׳, פירושו להיות דתי״.²⁷, New York, Dell, 1954, p. 11. והנה זיגמונד פרויד: ״השאלה לתכליתם של החיים אין לה קיום מחוץ למערכי הדת״.²⁸ והנה ויטגנשטיין: ״להאמין באלוהים משמעו למצוא שלחיים יש משמעות״.²⁹, p. 74e, 8.7.16. ולבסוף ניטשה, שאמר כי פרשנות ״מדעית״ טהורה של החיים תחמיץ את מהותם, שכן ״עולם מכאני במהותו לא יהא אלא עולם חסר־טעם במהותו״, ומניסיון להעריך, למשל, מוסיקה באופן מדעי לא יובן ״לא כלום, ממש לא כלום מכל מה שהוא בעצם ׳המוסיקה׳ שבה״.³⁰
+ואף על פי שלדברים פשוטים כגון אלו תמיד נמצאו מְתַעבים תרבותיים, הרי גדולי הרוח האמיתיים, אפילו אלה שלא האמינו, הכירו בקשר שבין אמונה למשמעות. הנה אלברט איינשטיין: ״לדעת תשובה לשאלה ׳מהי משמעות החיים האנושיים׳, פירושו להיות דתי״.²⁷ והנה זיגמונד פרויד: ״השאלה לתכליתם של החיים אין לה קיום מחוץ למערכי הדת״.²⁸ והנה ויטגנשטיין: ״להאמין באלוהים משמעו למצוא שלחיים יש משמעות״.²⁹ ולבסוף ניטשה, שאמר כי פרשנות ״מדעית״ טהורה של החיים תחמיץ את מהותם, שכן ״עולם מכאני במהותו לא יהא אלא עולם חסר־טעם במהותו״, ומניסיון להעריך, למשל, מוסיקה באופן מדעי לא יובן ״לא כלום, ממש לא כלום מכל מה שהוא בעצם ׳המוסיקה׳ שבה״.³⁰
 
 footnotes:
-²⁷ Albert Einstein, Ideas and Opinions
+²⁷ Albert Einstein, Ideas and Opinions, New York, Dell, 1954, p. 11.
 ²⁸ זיגמונד פרויד, ״תרבות בלא נחת״, עמ׳ 127.
-²⁹ Wittgenstein, Notebooks 1914–1916
+²⁹ Wittgenstein, Notebooks 1914–1916, p. 74e, 8.7.16.
 ³⁰ פרידריך ניטשה, המדע העליז, ספר חמישי, סעיף 373, עמ׳ 405.
 
 
@@ -6667,10 +6667,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/1](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/1)
 
 
-לתאר את העולם כבריאה, אין פירושו להוקיע את תורת האבולוציה ולהציג את המדע ככלי ריק. להפך: פירושו לצרף ברית ומדע יחדיו, מתוך הכרה בשלמותה של הבריאה… לראות את העולם כבריאה פירושו לאשרר את מחויבותנו לטיפוחו, לא על תקן היצורים החזקים והמסתגלים ביותר על פני פלנטת החיים, אלא משום שאנחנו מין שיש לו אחריות ייחודית לשגשוגה של הבריאה. (ויליאם פ׳ בראון¹, New York, Oxford University Press, 2010, p. 240.)
+לתאר את העולם כבריאה, אין פירושו להוקיע את תורת האבולוציה ולהציג את המדע ככלי ריק. להפך: פירושו לצרף ברית ומדע יחדיו, מתוך הכרה בשלמותה של הבריאה… לראות את העולם כבריאה פירושו לאשרר את מחויבותנו לטיפוחו, לא על תקן היצורים החזקים והמסתגלים ביותר על פני פלנטת החיים, אלא משום שאנחנו מין שיש לו אחריות ייחודית לשגשוגה של הבריאה. (ויליאם פ׳ בראון¹)
 
 footnotes:
-¹ William P. Brown, The Seven Pillars of Creation: The Bible, Science, and the Ecology of Wonder
+¹ William P. Brown, The Seven Pillars of Creation: The Bible, Science, and the Ecology of Wonder, New York, Oxford University Press, 2010, p. 240.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 11; Darwin 2
@@ -6678,10 +6678,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/2](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/2)
 
 
-אנחנו ישויות תבוניות. ישויות תבוניות אינן יכולות להיווצר בידי ישות אדישה, עיוורת וגסה… לפיכך, תבונתו של ניוטון מגיעה מתבונה אחרת. (וולטיר², selected and trans. H. I. Woolf, Knopf, 1924.)
+אנחנו ישויות תבוניות. ישויות תבוניות אינן יכולות להיווצר בידי ישות אדישה, עיוורת וגסה… לפיכך, תבונתו של ניוטון מגיעה מתבונה אחרת. (וולטיר²)
 
 footnotes:
-² Voltaire, The Philosophical Dictionary
+² Voltaire, The Philosophical Dictionary, selected and trans. H. I. Woolf, Knopf, 1924.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 11; Darwin 3
@@ -6689,10 +6689,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/3](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/3)
 
 
-ככל שאנו יודעים, אותם מקטעים זעירים של היקום המגולמים באדם הם המרכזים היחידים של מחשבה ושל אחריות בכל העולם הנראה לעין. אם כך הוא, הרי שהופעתה של התודעה האנושית היא לעת עתה נקודת השיא בתקומתו של העולם. (מיכאל פולני³, Chicago, Chicago University Press, 1974, p. 405.)
+ככל שאנו יודעים, אותם מקטעים זעירים של היקום המגולמים באדם הם המרכזים היחידים של מחשבה ושל אחריות בכל העולם הנראה לעין. אם כך הוא, הרי שהופעתה של התודעה האנושית היא לעת עתה נקודת השיא בתקומתו של העולם. (מיכאל פולני³)
 
 footnotes:
-³ Michael Polanyi, Personal Knowledge
+³ Michael Polanyi, Personal Knowledge, Chicago, Chicago University Press, 1974, p. 405.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 11; Darwin 4
@@ -6700,10 +6700,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/4](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/4)
 
 
-המדע אינו יכול לפענח את חידת הטבע עד תומה. וזאת מפני שבסופו של דבר, אנו עצמנו חלק מהטבע, ולפיכך חלק מהחידה שאנו מנסים לפתור. (מקס פלאנק⁴ trans. J. Murphy, London, Allen and Unwin, 1933.)
+המדע אינו יכול לפענח את חידת הטבע עד תומה. וזאת מפני שבסופו של דבר, אנו עצמנו חלק מהטבע, ולפיכך חלק מהחידה שאנו מנסים לפתור. (מקס פלאנק⁴)
 
 footnotes:
-⁴ Max Planck, Where Is Science Going?
+⁴ Max Planck, Where Is Science Going? trans. J. Murphy, London, Allen and Unwin, 1933.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 11; Darwin 5
@@ -6806,10 +6806,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/15](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/15)
 
 
-תורת דרווין, עשרות שנים לאחר מכן, נראתה מאתגרת הרבה יותר מבחינה דתית, משום שהיא הראתה שלפחות בתחום אחד של הטבע, הביולוגיה, אין צורך אפילו להניח תכנון מוקדם: החיים אינם מכניסטיים, ועל כן אינם מתוכננים. הם הופיעו כתוצאה של תהליך אקראי ועיוור. קיומם של החיים, של החושים, של המודעוּת ושל ההומו ספיינס עצמו — כולו על טהרת המקרה. ״האדם״, כתב ג׳ורג׳ גיילורד סימפסון בספרו **משמעות האבולוציה**, ״הוא פריו של תהליך טבעי חסר תכלית שלא התכוון ליצור אותו״.¹⁰, New Haven, Yale University Press, 1949.
+תורת דרווין, עשרות שנים לאחר מכן, נראתה מאתגרת הרבה יותר מבחינה דתית, משום שהיא הראתה שלפחות בתחום אחד של הטבע, הביולוגיה, אין צורך אפילו להניח תכנון מוקדם: החיים אינם מכניסטיים, ועל כן אינם מתוכננים. הם הופיעו כתוצאה של תהליך אקראי ועיוור. קיומם של החיים, של החושים, של המודעוּת ושל ההומו ספיינס עצמו — כולו על טהרת המקרה. ״האדם״, כתב ג׳ורג׳ גיילורד סימפסון בספרו **משמעות האבולוציה**, ״הוא פריו של תהליך טבעי חסר תכלית שלא התכוון ליצור אותו״.¹⁰
 
 footnotes:
-¹⁰ George Gaylord Simpson, The Meaning of Evolution, A Study of the History of Life and of Its Significance for Man
+¹⁰ George Gaylord Simpson, The Meaning of Evolution, A Study of the History of Life and of Its Significance for Man, New Haven, Yale University Press, 1949.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 11; Darwin 16
@@ -6860,10 +6860,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/21](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/21)
 
 
-אינני טוען כאן בזכותו של ה**מידור**, כלומר תפיסתם של המדע והדת, כדרכו של סטיבן ג׳ גוּלד, כ״שתי ממלכות שאין האחת נוגעת בחברתה״, כשני עולמות נפרדים.¹², March 1997. הם דווקא חופפים, מפני ששניהם עוסקים באותו עולם, העולם שאנו חיים ונושמים ומתקיימים בו. הטיעון שלי הוא בזכות **שיחה**, והוא אפילו מעז לקוות לאינטגרציה. מפני שאם המדע עוסק בעולם שיֶשנו, והדת עוסקת בעולם שראוי שיהיה, כי אז הדת זקוקה למדע, שהרי **איננו יכולים לממש את רצונו של אלוהים בעולם אם איננו מבינים את העולם**. אם ננסה לתקן את העולם בלי להבינו, התוצאה תהיה מאגיה או על־טבעיות שלא במקומה. נצטרך לסמוך על נסים, וחז״ל כבר קבעו כי אין סומכים על הנס: ״לעולם אל יעמוד אדם במקום סכנה לומר שעושין לו נס שמא אין עושים לו נס״.¹³
+אינני טוען כאן בזכותו של ה**מידור**, כלומר תפיסתם של המדע והדת, כדרכו של סטיבן ג׳ גוּלד, כ״שתי ממלכות שאין האחת נוגעת בחברתה״, כשני עולמות נפרדים.¹² הם דווקא חופפים, מפני ששניהם עוסקים באותו עולם, העולם שאנו חיים ונושמים ומתקיימים בו. הטיעון שלי הוא בזכות **שיחה**, והוא אפילו מעז לקוות לאינטגרציה. מפני שאם המדע עוסק בעולם שיֶשנו, והדת עוסקת בעולם שראוי שיהיה, כי אז הדת זקוקה למדע, שהרי **איננו יכולים לממש את רצונו של אלוהים בעולם אם איננו מבינים את העולם**. אם ננסה לתקן את העולם בלי להבינו, התוצאה תהיה מאגיה או על־טבעיות שלא במקומה. נצטרך לסמוך על נסים, וחז״ל כבר קבעו כי אין סומכים על הנס: ״לעולם אל יעמוד אדם במקום סכנה לומר שעושין לו נס שמא אין עושים לו נס״.¹³
 
 footnotes:
-¹² Steven J. Gould, “Non-Overlapping Magisteria”, Natural History
+¹² Steven J. Gould, “Non-Overlapping Magisteria”, Natural History, March 1997.
 ¹³ תלמוד בבלי, שבת לב ע״א.
 
 
@@ -6880,10 +6880,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/23](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/23)
 
 
-המדע יכול רק לברר מה יש, לא מה צריך להיות. והשיפוט הערכי, מכל הסוגים, המצוי מחוץ לתחומו של המדע, נותר הכרחי… אנשי מדע מנסים תכופות ליצור שיפוט ערכי על בסיס השיטה המדעית, ועל ידי כך הם מתייצבים כאופוזיציה לדת. אלא שעימותים אלו מיוסדים על שגיאות פטליות.¹⁴, New York, Philosophical Library, 1950, p. 25.
+המדע יכול רק לברר מה יש, לא מה צריך להיות. והשיפוט הערכי, מכל הסוגים, המצוי מחוץ לתחומו של המדע, נותר הכרחי… אנשי מדע מנסים תכופות ליצור שיפוט ערכי על בסיס השיטה המדעית, ועל ידי כך הם מתייצבים כאופוזיציה לדת. אלא שעימותים אלו מיוסדים על שגיאות פטליות.¹⁴
 
 footnotes:
-¹⁴ Albert Einstein, Out of My Later Years (Essays)
+¹⁴ Albert Einstein, Out of My Later Years (Essays), New York, Philosophical Library, 1950, p. 25.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 11; Darwin 24
@@ -7052,10 +7052,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/42](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/42)
 
 
-זכרו שמגלי צופן הדנ״א, ווטסון וקריק, פעלו בקיימברידג׳ בשנות החמישים, פחות מעשור לאחר שאלן טיורינג הציג את רעיונותיו החלוציים על האפשרות ליצור מכונה המעבדת מידע. זכרו גם שפרנסיס קולינס, שעמד בראש אחד משני הפרויקטים למיפוי הגנום האנושי, הגיע בעקבות החוויה הזאת לידי אמונה דתית, ולספרו קרא **שפתו של אלוהים**.¹⁹, New York, Free Press, 2006. ההבנה שהחיים מקודדים במנגנון אינטליגנטי בעל אופי לשוני נופחת רוח חדשה ברעיון שמקור החיים הוא הוויה תבונית המשתמשת בשפה, ושהטבע, לא פחות מהתנ״ך, איננו מכונה שיש לפרקה אלא ספר שיש לפענחו. נזקקנו לפיתוח הבינה המלאכותית כדי לראות באור חדש את הבינה האלוהית.
+זכרו שמגלי צופן הדנ״א, ווטסון וקריק, פעלו בקיימברידג׳ בשנות החמישים, פחות מעשור לאחר שאלן טיורינג הציג את רעיונותיו החלוציים על האפשרות ליצור מכונה המעבדת מידע. זכרו גם שפרנסיס קולינס, שעמד בראש אחד משני הפרויקטים למיפוי הגנום האנושי, הגיע בעקבות החוויה הזאת לידי אמונה דתית, ולספרו קרא **שפתו של אלוהים**.¹⁹ ההבנה שהחיים מקודדים במנגנון אינטליגנטי בעל אופי לשוני נופחת רוח חדשה ברעיון שמקור החיים הוא הוויה תבונית המשתמשת בשפה, ושהטבע, לא פחות מהתנ״ך, איננו מכונה שיש לפרקה אלא ספר שיש לפענחו. נזקקנו לפיתוח הבינה המלאכותית כדי לראות באור חדש את הבינה האלוהית.
 
 footnotes:
-¹⁹ Francis Collins, The Language of God: A Scientist Presents Evidence for Belief
+¹⁹ Francis Collins, The Language of God: A Scientist Presents Evidence for Belief, New York, Free Press, 2006.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 11; Darwin 43
@@ -7063,10 +7063,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/43](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/43)
 
 
-חמישית, **קישוריוּת הגומלין**של כל צורות החיים — העובדה שלצמחים, לבעלי החיים ולאדם מוצא משותף — עוזרת לנו להבין ברובד עמוק יותר את מטבע הלשון המקראית ״תּוֹצֵא הָאָרֶץ…״ האמורה על הצמחים ועל החיות (בראשית א, יב, כד), ואת הקשר בין שמו הגנרי של המין האנושי, אדם, ובין האדמה. הרב יוסף דוב סולובייצ׳יק²⁰, Jersey City, Ktav Publishing House, 2005. סבר שזו אחת התובנות המרכזיות העולות מהביולוגיה הדרוויניסטית, ושמהדהדים בה פסוקים מן המקרא:
+חמישית, **קישוריוּת הגומלין**של כל צורות החיים — העובדה שלצמחים, לבעלי החיים ולאדם מוצא משותף — עוזרת לנו להבין ברובד עמוק יותר את מטבע הלשון המקראית ״תּוֹצֵא הָאָרֶץ…״ האמורה על הצמחים ועל החיות (בראשית א, יב, כד), ואת הקשר בין שמו הגנרי של המין האנושי, אדם, ובין האדמה. הרב יוסף דוב סולובייצ׳יק²⁰ סבר שזו אחת התובנות המרכזיות העולות מהביולוגיה הדרוויניסטית, ושמהדהדים בה פסוקים מן המקרא:
 
 footnotes:
-²⁰ Joseph Dov Soloveitchik and Michael S. Berger, The Emergence of Ethical Man
+²⁰ Joseph Dov Soloveitchik and Michael S. Berger, The Emergence of Ethical Man, Jersey City, Ktav Publishing House, 2005.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 11; Darwin 44
@@ -7277,10 +7277,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/68](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/68)
 
 
-הטיעון הישן על התכנון בטבע, כפי שביטא אותו פיילי, אשר נראה לי פעם כה פסקני, מתמוטט עכשיו משנתגלה חוק הברירה הטבעית. איננו יכולים עוד לטעון, למשל, שצִיר יפהפה של קונכיית צדפה חייב היה להיעשות בידי ישות תבונית, כפי שציר דלת נעשה בידי אדם. נראה שבשונות שבין היצורים החיים, ובפעולתה של הברירה הטבעית, לא משוקע תכנון רב יותר מזה המשוקע במסלול נשיבתה של הרוח.²⁴, London, Penguin, 2002, p. 50.
+הטיעון הישן על התכנון בטבע, כפי שביטא אותו פיילי, אשר נראה לי פעם כה פסקני, מתמוטט עכשיו משנתגלה חוק הברירה הטבעית. איננו יכולים עוד לטעון, למשל, שצִיר יפהפה של קונכיית צדפה חייב היה להיעשות בידי ישות תבונית, כפי שציר דלת נעשה בידי אדם. נראה שבשונות שבין היצורים החיים, ובפעולתה של הברירה הטבעית, לא משוקע תכנון רב יותר מזה המשוקע במסלול נשיבתה של הרוח.²⁴
 
 footnotes:
-²⁴ Charles Darwin, Autobiographies
+²⁴ Charles Darwin, Autobiographies, London, Penguin, 2002, p. 50.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 11; Darwin 69
@@ -7307,10 +7307,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/71](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/71)
 
 
-למערכת בשלמותה — השוק החופשי — יש נכס שאין אף לא לאחד ממרכיביה, הלוא הוא האנשים והנשים והעסקאות המרובות שלהם הגורמות למערכת לעבוד. התוצאה היא הטוב **המשותף**, אבל האנשים שבתוך המערכת מתכוונים רק לטובתם הפרטית, האישית. סמית תיאר את הפרדוקס הזה במונחים כמעט מיסטיים: ״כשהיצרן מכוון את עבודתו כך שלמוצר שלו יהיה הערך הגבוה ביותר האפשרי, עומד לנגד עיניו רק הרווח האישי שלו — אבל כמו במקרים רבים אחרים, הוא מובל בידי **יד נעלמה** לקדם מטרה שלא הייתה כלולה בכוונותיו״.²⁶, Book IV, II, 9.
+למערכת בשלמותה — השוק החופשי — יש נכס שאין אף לא לאחד ממרכיביה, הלוא הוא האנשים והנשים והעסקאות המרובות שלהם הגורמות למערכת לעבוד. התוצאה היא הטוב **המשותף**, אבל האנשים שבתוך המערכת מתכוונים רק לטובתם הפרטית, האישית. סמית תיאר את הפרדוקס הזה במונחים כמעט מיסטיים: ״כשהיצרן מכוון את עבודתו כך שלמוצר שלו יהיה הערך הגבוה ביותר האפשרי, עומד לנגד עיניו רק הרווח האישי שלו — אבל כמו במקרים רבים אחרים, הוא מובל בידי **יד נעלמה** לקדם מטרה שלא הייתה כלולה בכוונותיו״.²⁶
 
 footnotes:
-²⁶ Adam Smith, The Wealth of Nations
+²⁶ Adam Smith, The Wealth of Nations, Book IV, II, 9.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 11; Darwin 72
@@ -7326,10 +7326,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/73](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/73)
 
 
-זוהי תכונה המאפיינת מערכות בכלל, ממושבות נמלים ועד כרכים. יחידים יוצרים יחדיו מבנים מאורגנים של התנהגות בלי שמישהו או משהו מנווט את התהליך. השם שניתן לתהליך זה הוא ״התהוות״, ולתוצאה שלו ניתן השם ״מורכבות מאורגנת״.²⁷, New York, Scribner, 2001.
+זוהי תכונה המאפיינת מערכות בכלל, ממושבות נמלים ועד כרכים. יחידים יוצרים יחדיו מבנים מאורגנים של התנהגות בלי שמישהו או משהו מנווט את התהליך. השם שניתן לתהליך זה הוא ״התהוות״, ולתוצאה שלו ניתן השם ״מורכבות מאורגנת״.²⁷
 
 footnotes:
-²⁷ Steven Johnson, Emergence: The Connected Lives of Ants, Brains, Cities, and Software
+²⁷ Steven Johnson, Emergence: The Connected Lives of Ants, Brains, Cities, and Software, New York, Scribner, 2001.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 11; Darwin 74
@@ -7380,10 +7380,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/79](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/79)
 
 
-כיוון ההתפתחות אינו בעל גמישות אינסופית. האבולוציה היא תהליך מצטבר, סיפור על אורגניזמים בעלי מורכבות גדלה והולכת המסוגלים לשגשג בנישות אקולוגיות שונות, לעתים בסימביוזה עם צורות חיים אחרות. ידועה אמירתו של סטיבן ג׳ גוּלד שאם הסרט של האבולוציה היה מורץ שוב, אין שום ערובה שההומו ספיינס היה מופיע גם הפעם. אלא שאם ההתכנסות היא מתכונותיה של האבולוציה, הרי במוקדם או במאוחר היה מופיע משהו כמו ההומו ספיינס — ברייה בעלת תבונה ומודעות עצמית. כדבריו של קונוויי מוריס, ״ממה שידוע לנו על האבולוציה עולה ההפך הגמור [מהשקפתו של סטיבן ג׳ גולד]: ההתכנסות הוֹוָה בַּכול, ומגבלות החיים הופכות את הופעתן של תכונות ביולוגיות רבות [למשל אינטליגנציה] לסבירה מאוד אם לא בלתי־נמנעת״.²⁹, Cambridge, Cambridge University Press, 2003, pp. 283–284. בקצרה, אפשר לתכנן עולם שבסופו של דבר יצמיח דבר מה דומה מאוד להומו ספיינס, גם אם תהליך צמיחתו יהיה מורכב משלבים שאף לא אחד מהם מכוון כשהוא לעצמו לתוצאה הזאת.
+כיוון ההתפתחות אינו בעל גמישות אינסופית. האבולוציה היא תהליך מצטבר, סיפור על אורגניזמים בעלי מורכבות גדלה והולכת המסוגלים לשגשג בנישות אקולוגיות שונות, לעתים בסימביוזה עם צורות חיים אחרות. ידועה אמירתו של סטיבן ג׳ גוּלד שאם הסרט של האבולוציה היה מורץ שוב, אין שום ערובה שההומו ספיינס היה מופיע גם הפעם. אלא שאם ההתכנסות היא מתכונותיה של האבולוציה, הרי במוקדם או במאוחר היה מופיע משהו כמו ההומו ספיינס — ברייה בעלת תבונה ומודעות עצמית. כדבריו של קונוויי מוריס, ״ממה שידוע לנו על האבולוציה עולה ההפך הגמור [מהשקפתו של סטיבן ג׳ גולד]: ההתכנסות הוֹוָה בַּכול, ומגבלות החיים הופכות את הופעתן של תכונות ביולוגיות רבות [למשל אינטליגנציה] לסבירה מאוד אם לא בלתי־נמנעת״.²⁹ בקצרה, אפשר לתכנן עולם שבסופו של דבר יצמיח דבר מה דומה מאוד להומו ספיינס, גם אם תהליך צמיחתו יהיה מורכב משלבים שאף לא אחד מהם מכוון כשהוא לעצמו לתוצאה הזאת.
 
 footnotes:
-²⁹ Simon Conway Morris, Life’s Solution: Inevitable Humans in a Lonely Universe
+²⁹ Simon Conway Morris, Life’s Solution: Inevitable Humans in a Lonely Universe, Cambridge, Cambridge University Press, 2003, pp. 283–284.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 11; Darwin 80
@@ -7466,10 +7466,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/89](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/89)
 
 
-קהלת אומר שמבחינה ביולוגית ״מוֹתַר הָאָדָם מִן הַבְּהֵמָה אָיִן״ (קהלת ג, יט). כולנו מעפר, כולנו ישויות חומריות בעלות דחפים חומריים. אנחנו חיים, אנחנו אוכלים, אנחנו ישנים, אנחנו מתרבים, אנחנו מזדקנים ומתים. ובכל זאת, בני־האדם מיוחדים. אנחנו חיות יוצרות־תרבות. חיות חברתיות יש גם אחרות, אבל אף לא אחת מהחיות יצרה — מעֵבר לרמה בסיסית מאוד — תרבויות, סמלים ומערכות משמעות. זה מקורו של כושר ההסתגלות הייחודי שלנו, בני־האדם. לחיות אחרות יש התניה גנטית לפעול בדרכים מסוימות כשהן נתונות בתנאים מסוימים. לנו יש דבר מה חזק יותר מאינסטינקטים המקודדים בגנים. אנחנו חיות יוצרות־תרבות, חולקות־מידע, לומדות־משמעות. הטבע בנה אותנו לְתַרבות.³¹.
+קהלת אומר שמבחינה ביולוגית ״מוֹתַר הָאָדָם מִן הַבְּהֵמָה אָיִן״ (קהלת ג, יט). כולנו מעפר, כולנו ישויות חומריות בעלות דחפים חומריים. אנחנו חיים, אנחנו אוכלים, אנחנו ישנים, אנחנו מתרבים, אנחנו מזדקנים ומתים. ובכל זאת, בני־האדם מיוחדים. אנחנו חיות יוצרות־תרבות. חיות חברתיות יש גם אחרות, אבל אף לא אחת מהחיות יצרה — מעֵבר לרמה בסיסית מאוד — תרבויות, סמלים ומערכות משמעות. זה מקורו של כושר ההסתגלות הייחודי שלנו, בני־האדם. לחיות אחרות יש התניה גנטית לפעול בדרכים מסוימות כשהן נתונות בתנאים מסוימים. לנו יש דבר מה חזק יותר מאינסטינקטים המקודדים בגנים. אנחנו חיות יוצרות־תרבות, חולקות־מידע, לומדות־משמעות. הטבע בנה אותנו לְתַרבות.³¹
 
 footnotes:
-³¹ Roy Baumeister, The Cultural Animal: Human Nature, Meaning, and Social Life
+³¹ Roy Baumeister, The Cultural Animal: Human Nature, Meaning, and Social Life.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 11; Darwin 90
@@ -7493,10 +7493,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/92](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_11%3B%20Darwin/r/92)
 
 
-ברונו סנֶל טוען בספרו **גילוי התודעה** שהיוונים גילו את האדם כיחיד, כאינדיבידואל, מתישהו בין הומרוס לאריסטופאנס, בין המאה התשיעית למאה החמישית לפנה״ס.³², Oxford, Blackwell, 1953. התנ״ך ממקם את האירוע ההוא כמה אלפי שנים קודם לכן, בשחר הציביליזציה. אדם וחווה הם ייצוגים טיפולוגיים של המונותיאיסטים הראשונים. במצאם אלוהים יחיד ובלבדי, הם מצאו גם את האדם היחיד והבלבדי.
+ברונו סנֶל טוען בספרו **גילוי התודעה** שהיוונים גילו את האדם כיחיד, כאינדיבידואל, מתישהו בין הומרוס לאריסטופאנס, בין המאה התשיעית למאה החמישית לפנה״ס.³² התנ״ך ממקם את האירוע ההוא כמה אלפי שנים קודם לכן, בשחר הציביליזציה. אדם וחווה הם ייצוגים טיפולוגיים של המונותיאיסטים הראשונים. במצאם אלוהים יחיד ובלבדי, הם מצאו גם את האדם היחיד והבלבדי.
 
 footnotes:
-³² Bruno Snell, The Discovery of the Mind
+³² Bruno Snell, The Discovery of the Mind, Oxford, Blackwell, 1953.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 11; Darwin 93
@@ -7551,10 +7551,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_12%3B%20The%20Problem%20of%20Evil/r/1](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_12%3B%20The%20Problem%20of%20Evil/r/1)
 
 
-התנ״ך אינו הספר המומלץ ביותר למי שרוצה להרגיש עם העולם בנוח. (הרברט שניידאו¹, Berkeley, University of California Press, 1977, p. 2.)
+התנ״ך אינו הספר המומלץ ביותר למי שרוצה להרגיש עם העולם בנוח. (הרברט שניידאו¹)
 
 footnotes:
-¹ Herbert N. Schneidau, Sacred Discontent
+¹ Herbert N. Schneidau, Sacred Discontent, Berkeley, University of California Press, 1977, p. 2.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 12; The Problem of Evil 2
@@ -7562,10 +7562,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_12%3B%20The%20Problem%20of%20Evil/r/2](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_12%3B%20The%20Problem%20of%20Evil/r/2)
 
 
-חוש צדק הבוטח בצדקתו יתר על המידה מוביל תמיד לאי־צדק. (ריינהולד ניבּוּר², Chicago, University of Chicago Press, 2008, p. 138.)
+חוש צדק הבוטח בצדקתו יתר על המידה מוביל תמיד לאי־צדק. (ריינהולד ניבּוּר²)
 
 footnotes:
-² Reinhold Niebuhr, The Irony of American History
+² Reinhold Niebuhr, The Irony of American History, Chicago, University of Chicago Press, 2008, p. 138.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 12; The Problem of Evil 3
@@ -7819,10 +7819,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_12%3B%20The%20Problem%20of%20Evil/r/33](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_12%3B%20The%20Problem%20of%20Evil/r/33)
 
 
-כן, יש חיים אחרי המוות. בתנ״ך מדובר בהם. החיים שלאחר המוות הם מעיקרי האמונה. אך המקום שהם תופסים בו, בספר שהוא דבר האלוהים, זניח עד להפתיע.³, Cambridge, Cambridge University Press, 1991. ״חזון העצמות היבשות״ בספר יחזקאל הוא תיאור נשגב וחי של שלדי מתים הקורמים בשר ועור וקמים לתחייה. אבל אין זה חזון של החיים לאחר המוות בגן עדן. זוהי הצצה לרנסנס לאומי עתידי על פני האדמה.
+כן, יש חיים אחרי המוות. בתנ״ך מדובר בהם. החיים שלאחר המוות הם מעיקרי האמונה. אך המקום שהם תופסים בו, בספר שהוא דבר האלוהים, זניח עד להפתיע.³ ״חזון העצמות היבשות״ בספר יחזקאל הוא תיאור נשגב וחי של שלדי מתים הקורמים בשר ועור וקמים לתחייה. אבל אין זה חזון של החיים לאחר המוות בגן עדן. זוהי הצצה לרנסנס לאומי עתידי על פני האדמה.
 
 footnotes:
-³ ראה John Bowker, The Meanings of Death
+³ ראה John Bowker, The Meanings of Death, Cambridge, Cambridge University Press, 1991.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 12; The Problem of Evil 34
@@ -8179,10 +8179,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_12%3B%20The%20Problem%20of%20Evil/r/75](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_12%3B%20The%20Problem%20of%20Evil/r/75)
 
 
-כמובן, ישנה גם התנגדות לנקודת המבט הזאת. ביטא אותה היטב הפילוסוף הרוסי ניקולאי בֶּרְדְיָאיֶב.¹¹, New Brunswick, Transaction, 2006, pp. 86–107. הוא גרס שהיהודים שגו שגיאה חרוצה כשחשבו שאפשר למצוא את הצדק במסגרת המצב האנושי, בעולמנו שלנו. הוא מדבר על ״חתירה יהודית נמרצת לאמת, לצדק ולאושר על פני האדמה״, ורואה אותה כ״התעקשות בלתי־מוצדקת להתעמת עם אלוהים, חוסר נכונות להשלים עם רצונו. לפנינו התנגדות לאלוהים, טענה שרירותית בדבר אמת וצדק אנושיים ואפשרות להגשימם בעולמנו — תוך התעלמות מכך שגורלה של האנושות כולה, כפי שהוא מתגלה בטבע ובהיסטוריה, מתנהל כולו על פי רצונותיו ותכניותיו הנעלמים של אלוהים״.
+כמובן, ישנה גם התנגדות לנקודת המבט הזאת. ביטא אותה היטב הפילוסוף הרוסי ניקולאי בֶּרְדְיָאיֶב.¹¹ הוא גרס שהיהודים שגו שגיאה חרוצה כשחשבו שאפשר למצוא את הצדק במסגרת המצב האנושי, בעולמנו שלנו. הוא מדבר על ״חתירה יהודית נמרצת לאמת, לצדק ולאושר על פני האדמה״, ורואה אותה כ״התעקשות בלתי־מוצדקת להתעמת עם אלוהים, חוסר נכונות להשלים עם רצונו. לפנינו התנגדות לאלוהים, טענה שרירותית בדבר אמת וצדק אנושיים ואפשרות להגשימם בעולמנו — תוך התעלמות מכך שגורלה של האנושות כולה, כפי שהוא מתגלה בטבע ובהיסטוריה, מתנהל כולו על פי רצונותיו ותכניותיו הנעלמים של אלוהים״.
 
 footnotes:
-¹¹ Nikolai Berdyaev, The Meaning of History
+¹¹ Nikolai Berdyaev, The Meaning of History, New Brunswick, Transaction, 2006, pp. 86–107.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 12; The Problem of Evil 76
@@ -8214,10 +8214,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_12%3B%20The%20Problem%20of%20Evil/r/79](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_12%3B%20The%20Problem%20of%20Evil/r/79)
 
 
-העם בעל הרוחניות העמוקה ביותר והדתיות הנלהבת ביותר בתולדות האנושות, העם שהצמיח את משה ואת הנביאים ואת ישו ופאולוס, הוא עם שקורותיו רצופים סבל נורא: הטראומה ההרסנית של העבדות, הנדודים במדבר, החיים במולדת בסכנה מתמדת של מלחמת השמֵד, שבי אכזרי, גלות, דיכוי חסר רחמים בידי סדרה של אימפריות משעבדות. זהו העם שחשב בלי הרף על חסד, העם שיצר את המילים בנות־האלמוות ״אַךְ טוֹב וָחֶסֶד יִרְדְּפוּנִי כָּל יְמֵי חַיָּי״ (תהלים כג, ו).¹², Cambridge, Cambridge University Press, 2005, p. 23.
+העם בעל הרוחניות העמוקה ביותר והדתיות הנלהבת ביותר בתולדות האנושות, העם שהצמיח את משה ואת הנביאים ואת ישו ופאולוס, הוא עם שקורותיו רצופים סבל נורא: הטראומה ההרסנית של העבדות, הנדודים במדבר, החיים במולדת בסכנה מתמדת של מלחמת השמֵד, שבי אכזרי, גלות, דיכוי חסר רחמים בידי סדרה של אימפריות משעבדות. זהו העם שחשב בלי הרף על חסד, העם שיצר את המילים בנות־האלמוות ״אַךְ טוֹב וָחֶסֶד יִרְדְּפוּנִי כָּל יְמֵי חַיָּי״ (תהלים כג, ו).¹²
 
 footnotes:
-¹² John Cottingham, The Spiritual Dimension
+¹² John Cottingham, The Spiritual Dimension, Cambridge, Cambridge University Press, 2005, p. 23.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 12; The Problem of Evil 80
@@ -8241,10 +8241,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_12%3B%20The%20Problem%20of%20Evil/r/82](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_12%3B%20The%20Problem%20of%20Evil/r/82)
 
 
-הרברט שניידאו השתמש בביטוי ״אי־נחת קדוֹשה״ כדי לתאר את תרומתו של התנ״ך לציביליזציה המערבית. ההיסטוריון כריסטופר דאוסון אמר, באותה רוח, שמכל הציביליזציות בעולם רק אירופה ״היטלטלה והשתנתה בלי הרף מתוך אנרגיה של אי־נחת רוחנית״. הוא ייחס זאת לעובדה ש״האידיאל הדתי שלה לא היה לסגוד לשלמות נצחית ובלתי־משתנית, אלא לשאוף להשתלב בחיי האנושות ולשנות את העולם״.¹³, New York, Doubleday, 1957, p. 15. טענתי בפסקאות הקודמות שאנרגיה זו מקורה בדיסוננס הקוגניטיבי של אמונה הרואה את העולם כפי שהנו, בלי כחל ושרק, אך מסרבת לוותר על חזונה בדבר העולם כפי שראוי שיהיה. את הדיסוננס הזה, ואף את הסתירה שמעלה בעיית הרע, אפשר לפתור לא בחשיבה פילוסופית אלא במעשה גאולי.
+הרברט שניידאו השתמש בביטוי ״אי־נחת קדוֹשה״ כדי לתאר את תרומתו של התנ״ך לציביליזציה המערבית. ההיסטוריון כריסטופר דאוסון אמר, באותה רוח, שמכל הציביליזציות בעולם רק אירופה ״היטלטלה והשתנתה בלי הרף מתוך אנרגיה של אי־נחת רוחנית״. הוא ייחס זאת לעובדה ש״האידיאל הדתי שלה לא היה לסגוד לשלמות נצחית ובלתי־משתנית, אלא לשאוף להשתלב בחיי האנושות ולשנות את העולם״.¹³ טענתי בפסקאות הקודמות שאנרגיה זו מקורה בדיסוננס הקוגניטיבי של אמונה הרואה את העולם כפי שהנו, בלי כחל ושרק, אך מסרבת לוותר על חזונה בדבר העולם כפי שראוי שיהיה. את הדיסוננס הזה, ואף את הסתירה שמעלה בעיית הרע, אפשר לפתור לא בחשיבה פילוסופית אלא במעשה גאולי.
 
 footnotes:
-¹³ Christopher Dawson, Religion and the Rise of Western Culture
+¹³ Christopher Dawson, Religion and the Rise of Western Culture, New York, Doubleday, 1957, p. 15.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 12; The Problem of Evil 83
@@ -8323,11 +8323,11 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/4](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/4)
 
 
-המאמינים הגדולים ידעו זאת תמיד. בלז פסקל אמר, ״לעולם אין אדם עושה רעה במידה שלמה כל כך ובלב עליז כל כך כבשעה שהוא עושה אותה מתוך אמונה״.² ג׳ונתן סוויפט אמר, ״כמות הדת שיש לנו גדולה דייה לגרום לנו לשנוא זה את זה, וקטנה מכדי שתגרום לנו לאהוב זה את זה״.³, vol. 6, p. 249. וק״ס לואיס כתב, ״מחובתנו להתמודד בכנות עם העובדה שכאשר הנצרות אינה הופכת אדם לטוב הרבה יותר, היא הופכת אותו לרע הרבה יותר״.⁴
+המאמינים הגדולים ידעו זאת תמיד. בלז פסקל אמר, ״לעולם אין אדם עושה רעה במידה שלמה כל כך ובלב עליז כל כך כבשעה שהוא עושה אותה מתוך אמונה״.² ג׳ונתן סוויפט אמר, ״כמות הדת שיש לנו גדולה דייה לגרום לנו לשנוא זה את זה, וקטנה מכדי שתגרום לנו לאהוב זה את זה״.³ וק״ס לואיס כתב, ״מחובתנו להתמודד בכנות עם העובדה שכאשר הנצרות אינה הופכת אדם לטוב הרבה יותר, היא הופכת אותו לרע הרבה יותר״.⁴
 
 footnotes:
 ² בלז פסקל, הגיגים, מצרפתית: יוסף אוּר, ירושלים: מאגנס, תשל״ו, סעיף 895, עמ׳ 209.
-³ מצוטט בידי ג׳וזף אדיסון בתוך The Spectator
+³ מצוטט בידי ג׳וזף אדיסון בתוך The Spectator, vol. 6, p. 249.
 ⁴ C. S. Lewis, letter to Bede Griffiths, 20 December 1961.
 
 
@@ -8344,10 +8344,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/6](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/6)
 
 
-הדבר נכון לכל אידיאל נישא, חילוני כדתי. סטיבן ויינברג טעה כשאמר, ״עם הדת או בלעדיה, אפשר להיות אנשים טובים שעושים דברים טובים, ואנשים רעים שעושים דברים רעים. אבל כדי שאנשים טובים יעשו דברים רעים — לשם כך דרושה דת״. התומכים, ה״חברים לדרך״ וה״תליינים מרצון״ של לנין, סטלין, היטלר, גבלס, הימלר, אייכמן, מוסוליני, מאו, פול פוט, אידי אמין, רוברט מוגאבה, רדובן קרדז׳יץ׳, סלובודן מילושביץ׳, סדאם חוסיין וקים ג׳ונג איל מוכיחים כולם שאין זה כך. קריאה בספרו של ג׳ונתן גלובר **האנושות**, על תולדות הרוע החילוני במאה השנים האחרונות, תזכיר לכל מי ששכח שלא רק דת יכולה להניע אנשים לעשות את הרע ולהאמין שהם עושים את הטוב.⁵, London, Jonathan Cape, 1999.
+הדבר נכון לכל אידיאל נישא, חילוני כדתי. סטיבן ויינברג טעה כשאמר, ״עם הדת או בלעדיה, אפשר להיות אנשים טובים שעושים דברים טובים, ואנשים רעים שעושים דברים רעים. אבל כדי שאנשים טובים יעשו דברים רעים — לשם כך דרושה דת״. התומכים, ה״חברים לדרך״ וה״תליינים מרצון״ של לנין, סטלין, היטלר, גבלס, הימלר, אייכמן, מוסוליני, מאו, פול פוט, אידי אמין, רוברט מוגאבה, רדובן קרדז׳יץ׳, סלובודן מילושביץ׳, סדאם חוסיין וקים ג׳ונג איל מוכיחים כולם שאין זה כך. קריאה בספרו של ג׳ונתן גלובר **האנושות**, על תולדות הרוע החילוני במאה השנים האחרונות, תזכיר לכל מי ששכח שלא רק דת יכולה להניע אנשים לעשות את הרע ולהאמין שהם עושים את הטוב.⁵
 
 footnotes:
-⁵ Jonathan Glover, Humanity: A Moral History of the Twentieth Century
+⁵ Jonathan Glover, Humanity: A Moral History of the Twentieth Century, London, Jonathan Cape, 1999.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 13; When Religion Goes Wrong 7
@@ -8355,10 +8355,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/7](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/7)
 
 
-גם במדע ובטכנולוגיה אפשר להשתמש לרעה, והתוצאות הרסניות. המאה העשרים הצמיחה את הדרוויניזם החברתי, את מה שהתקרא מדע הגזע, את הציקלון בי, את מחנות ההשמדה, את האידיאולוגיה הכלכלית המרקסיסטית, את הגולג, את ההנדסה החברתית, את ב״פ סקינר וחזונו בדבר עולם העומד ״מעבר לחופש ולכבוד״, את הלובוטומיה, השימוש בניתוח מוח כדי להרגיע פושעים, את האאוגניקה, את העיקור הכפוי, את האותנזיה, את ההפלות כבקשתך, ואת יתר זוועותיו המגוונות של העידן הטכנולוגי, ובתוכן שיטות מודרניות של עינויים ושל שטיפת מוח.⁶, New York, Crown Forum, 2008.
+גם במדע ובטכנולוגיה אפשר להשתמש לרעה, והתוצאות הרסניות. המאה העשרים הצמיחה את הדרוויניזם החברתי, את מה שהתקרא מדע הגזע, את הציקלון בי, את מחנות ההשמדה, את האידיאולוגיה הכלכלית המרקסיסטית, את הגולג, את ההנדסה החברתית, את ב״פ סקינר וחזונו בדבר עולם העומד ״מעבר לחופש ולכבוד״, את הלובוטומיה, השימוש בניתוח מוח כדי להרגיע פושעים, את האאוגניקה, את העיקור הכפוי, את האותנזיה, את ההפלות כבקשתך, ואת יתר זוועותיו המגוונות של העידן הטכנולוגי, ובתוכן שיטות מודרניות של עינויים ושל שטיפת מוח.⁶
 
 footnotes:
-⁶ להצגה מקיפה של טיעון זה ראה David Berlinski, The Devil’s Delusion
+⁶ להצגה מקיפה של טיעון זה ראה David Berlinski, The Devil’s Delusion, New York, Crown Forum, 2008.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 13; When Religion Goes Wrong 8
@@ -8374,11 +8374,11 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/9](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/9)
 
 
-כיום נשמעת לעתים הטענה שהדת יכולה לעשות דבר שמערכות חילוניות אינן יכולות: לשכנע אנשים להפוך את עצמם לפצצות ולזכות בחיי נצח בגן עדן. אין זה נכון. המחבל המתאבד הראשון בהיסטוריה המודרנית היה האנרכיסט שרצח את הצאר הרוסי אלכסנדר השני ב־1881. ארגון ״הנמרים הטמילים״ בסרי לנקה, הראשון שהשתמש בפיגועי התאבדות כבטקטיקה שיטתית, לא היה ארגון דתי. גם לא טייסי הקמיקזה היפנים במלחמת העולם השנייה, שיצאו למשימות הפצצה התאבדותיות. כפי שכתב אריק הופר בספרו **המאמין האמיתי**, טרוריסטים אידיאולוגיים ממזגים את זהותם בזהות הקבוצתית. הם רוצים לוותר על חייהם לא למען חלקם בעולם הבא, אלא למען הקבוצה שהם מזדהים אִתה בעולם הזה.⁷, London, Secker and Warburg, 1951. בספר שהופיע לאחרונה, **לדבר אל האויב**, סקוט אטרן מתעד זאת בצבעים חיים.⁸, London, Allen Lane, 2010. הוא שהה בחברתם של מחבלים מתאבדים, וגילה שהם רוצחים לא למען הרעיון, אלא למען החברים: מתוך אחווה ונאמנות קבוצתית. אטרן מותח ביקורת על האתיאיסטים החדשים, המשתמשים בטרור כטיעון נגד הדת.
+כיום נשמעת לעתים הטענה שהדת יכולה לעשות דבר שמערכות חילוניות אינן יכולות: לשכנע אנשים להפוך את עצמם לפצצות ולזכות בחיי נצח בגן עדן. אין זה נכון. המחבל המתאבד הראשון בהיסטוריה המודרנית היה האנרכיסט שרצח את הצאר הרוסי אלכסנדר השני ב־1881. ארגון ״הנמרים הטמילים״ בסרי לנקה, הראשון שהשתמש בפיגועי התאבדות כבטקטיקה שיטתית, לא היה ארגון דתי. גם לא טייסי הקמיקזה היפנים במלחמת העולם השנייה, שיצאו למשימות הפצצה התאבדותיות. כפי שכתב אריק הופר בספרו **המאמין האמיתי**, טרוריסטים אידיאולוגיים ממזגים את זהותם בזהות הקבוצתית. הם רוצים לוותר על חייהם לא למען חלקם בעולם הבא, אלא למען הקבוצה שהם מזדהים אִתה בעולם הזה.⁷ בספר שהופיע לאחרונה, **לדבר אל האויב**, סקוט אטרן מתעד זאת בצבעים חיים.⁸ הוא שהה בחברתם של מחבלים מתאבדים, וגילה שהם רוצחים לא למען הרעיון, אלא למען החברים: מתוך אחווה ונאמנות קבוצתית. אטרן מותח ביקורת על האתיאיסטים החדשים, המשתמשים בטרור כטיעון נגד הדת.
 
 footnotes:
-⁷ Eric Hoffer, The True Believer: Thoughts on the Nature of Mass Movements
-⁸ Scott Atran, Talking to the Enemy
+⁷ Eric Hoffer, The True Believer: Thoughts on the Nature of Mass Movements, London, Secker and Warburg, 1951.
+⁸ Scott Atran, Talking to the Enemy, London, Allen Lane, 2010.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 13; When Religion Goes Wrong 10
@@ -8429,10 +8429,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/15](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/15)
 
 
-יהודים, נוצרים ומוסלמים נפתלו עם המשמעויות של כתבי הקודש שלהם, ופיתחו בתוך כך שיטות משוכללות של הרמנויטיקה ושל פסיקה. לנצרות של ימי הביניים היו ארבע רמות פרשנות — מילולית, אלגורית, מוסרית ואסכטולוגית — המקבילות לחלוקה היהודית לפשט, רמז, דרש וסוד.¹⁰, Notre Dame, Notre Dame University Press, 1964. לאיסלאם ישנו הפִקְהְּ, ישנן ארבע אסכולות הפסיקה הסוניות ומקבילותיהן השיעיות, וישנם עקרונות התקליד, האִג׳תִהאד והקיאס. בכל המערכות הללו, המשימה היא לגשר בין דבר האלוהים האינסופי לעולמנו הסוֹפי, להבהיר פרטים שאינם אמורים בכתוב, וליישב מה שנראה כסתירות בתוך הטקסט.
+יהודים, נוצרים ומוסלמים נפתלו עם המשמעויות של כתבי הקודש שלהם, ופיתחו בתוך כך שיטות משוכללות של הרמנויטיקה ושל פסיקה. לנצרות של ימי הביניים היו ארבע רמות פרשנות — מילולית, אלגורית, מוסרית ואסכטולוגית — המקבילות לחלוקה היהודית לפשט, רמז, דרש וסוד.¹⁰ לאיסלאם ישנו הפִקְהְּ, ישנן ארבע אסכולות הפסיקה הסוניות ומקבילותיהן השיעיות, וישנם עקרונות התקליד, האִג׳תִהאד והקיאס. בכל המערכות הללו, המשימה היא לגשר בין דבר האלוהים האינסופי לעולמנו הסוֹפי, להבהיר פרטים שאינם אמורים בכתוב, וליישב מה שנראה כסתירות בתוך הטקסט.
 
 footnotes:
-¹⁰ ראה Beryl Smalley, The Study of the Bible in the Middle Ages
+¹⁰ ראה Beryl Smalley, The Study of the Bible in the Middle Ages, Notre Dame, Notre Dame University Press, 1964.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 13; When Religion Goes Wrong 16
@@ -8476,12 +8476,12 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/20](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/20)
 
 
-ואשר לעמלקים, שהתורה ציוותה את בני־ישראל למחות את זכרם מתחת השמים — גם אותם כבר אי־אפשר לזהות,¹³ 87, 1994, pp. 323–346. מפני שהאומות בנות־זמננו אינן האומות של ימי המקרא. ״עמלק״ נשאר סמל לרוע רדיקלי, מטפורה, לא אומה.¹⁴, 24.2, 2001, pp. 191–202. המלחמה, אם אינה מלחמת מגן, אינה מתרחשת עוד בשדה הקרב; היא הפכה למאבק בתוך הנפש.¹⁵, Berkeley, University of California Press, 2005. הביטוי המקראי ״מלחמות ה׳״ מתגלגל בתלמוד לתיאור של ויכוח בבית המדרש.¹⁶ התלמוד כה מרחיק לכת בסוגיה זו, עד שהוא מספר שכאשר המצרים שרדפו אחר בני־ישראל טבעו בים סוף, רצו מלאכי השרת לשיר שירת ניצחון, אך אלוהים נזף בהם: ״מעשה ידיי טובעין בים — ואתם אומרים שירה?״¹⁷ אויבי ישראל נהיו עתה ״מעשה ידיי״.
+ואשר לעמלקים, שהתורה ציוותה את בני־ישראל למחות את זכרם מתחת השמים — גם אותם כבר אי־אפשר לזהות,¹³ מפני שהאומות בנות־זמננו אינן האומות של ימי המקרא. ״עמלק״ נשאר סמל לרוע רדיקלי, מטפורה, לא אומה.¹⁴ המלחמה, אם אינה מלחמת מגן, אינה מתרחשת עוד בשדה הקרב; היא הפכה למאבק בתוך הנפש.¹⁵ הביטוי המקראי ״מלחמות ה׳״ מתגלגל בתלמוד לתיאור של ויכוח בבית המדרש.¹⁶ התלמוד כה מרחיק לכת בסוגיה זו, עד שהוא מספר שכאשר המצרים שרדפו אחר בני־ישראל טבעו בים סוף, רצו מלאכי השרת לשיר שירת ניצחון, אך אלוהים נזף בהם: ״מעשה ידיי טובעין בים — ואתם אומרים שירה?״¹⁷ אויבי ישראל נהיו עתה ״מעשה ידיי״.
 
 footnotes:
-¹³ ראה אבי שגיא, יהדות: בין דת למוסר, הקיבוץ המאוחד בשיתוף מכון שלום הרטמן ומרכז יעקב הרצוג, 1998, עמ׳ 199–219; Avi Sagi, “The Punishment of Amalek in Jewish Tradition: Coping with the Moral Problem”, Harvard Theological Review
-¹⁴ לוי יצחק מברדיצ׳ב, קדושת לוי: על המועדים, ירושלים: 2001, בחלק העוסק בפורים; Gerald Cromer, “Amalek as Other, Other as Amalek: Interpreting a Violent Narrative”, Qualitative Sociology
-¹⁵ באיסלאם קיימת פרשנות דומה לגבי הג׳יהאד. ראה David Cook, Understanding Jihad
+¹³ ראה אבי שגיא, יהדות: בין דת למוסר, הקיבוץ המאוחד בשיתוף מכון שלום הרטמן ומרכז יעקב הרצוג, 1998, עמ׳ 199–219; Avi Sagi, “The Punishment of Amalek in Jewish Tradition: Coping with the Moral Problem”, Harvard Theological Review 87, 1994, pp. 323–346.
+¹⁴ לוי יצחק מברדיצ׳ב, קדושת לוי: על המועדים, ירושלים: 2001, בחלק העוסק בפורים; Gerald Cromer, “Amalek as Other, Other as Amalek: Interpreting a Violent Narrative”, Qualitative Sociology, 24.2, 2001, pp. 191–202.
+¹⁵ באיסלאם קיימת פרשנות דומה לגבי הג׳יהאד. ראה David Cook, Understanding Jihad, Berkeley, University of California Press, 2005.
 ¹⁶ תלמוד בבלי, קידושין ל ע״ב.
 ¹⁷ תלמוד בבלי, מגילה י ע״ב.
 
@@ -8539,10 +8539,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/27](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/27)
 
 
-שמו של הדואליזם מרמז שהוא איננו מונותיאיזם. ובכל זאת, בעתות משבר הוא הופיע בכל שלוש אמונות אברהם. השפעתו רצחנית. בנצרות של ימי הביניים, למשל, היהדות נתפסה ככוח דמוני האשם בהרעלת בארות, בהתפשטות דֶבר, במות ילדים, בחילול לחם הקודש ועוד ועוד, והאשמות אלו הוליכו למעשי טבח וגירוש.¹⁸, New Haven, Yale University Press, 1943. בשלהי המאה התשע־עשרה הופיע הדואליזם שוב, הפעם במתכונת חילונית, בדמות הפרוטוקולים של זקני ציון.¹⁹ אף שמקורו של הזיוף הזה ברוסיה הצארית, נעשה בו שימוש תעמולתי בידי מכונת הרצח של היטלר, והוא ממשיך להיות פופולרי כיום בחלקים רבים של המזרח התיכון.
+שמו של הדואליזם מרמז שהוא איננו מונותיאיזם. ובכל זאת, בעתות משבר הוא הופיע בכל שלוש אמונות אברהם. השפעתו רצחנית. בנצרות של ימי הביניים, למשל, היהדות נתפסה ככוח דמוני האשם בהרעלת בארות, בהתפשטות דֶבר, במות ילדים, בחילול לחם הקודש ועוד ועוד, והאשמות אלו הוליכו למעשי טבח וגירוש.¹⁸ בשלהי המאה התשע־עשרה הופיע הדואליזם שוב, הפעם במתכונת חילונית, בדמות הפרוטוקולים של זקני ציון.¹⁹ אף שמקורו של הזיוף הזה ברוסיה הצארית, נעשה בו שימוש תעמולתי בידי מכונת הרצח של היטלר, והוא ממשיך להיות פופולרי כיום בחלקים רבים של המזרח התיכון.
 
 footnotes:
-¹⁸ ספר המחקר הקלאסי בנושא זה הוא Joshua Trachtenberg, The Devil and the Jews, the Medieval Conception of the Jew and Its Relation to Modern Antisemitism
+¹⁸ ספר המחקר הקלאסי בנושא זה הוא Joshua Trachtenberg, The Devil and the Jews, the Medieval Conception of the Jew and Its Relation to Modern Antisemitism, New Haven, Yale University Press, 1943.
 ¹⁹ למחקרים מקיפים על הפרוטוקולים ראה נורמן כהן, הכשר לרצח עם: תולדות ה״פרוטוקולים של זקני־ציון״, מאנגלית: מירי אליאב, תל אביב: עם עובד, 1972; הדסה בן־עתו, השקר מסרב למות: מאה שנות ״הפרוטוקולים של זקני ציון״, תל אביב: דביר, 1998.
 
 
@@ -8559,10 +8559,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/29](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/29)
 
 
-הדואליזם הוא הדוקטרינה היעילה ביותר לשכנוע אנשים טובים לעשות דברים רעים. טובי חוקריה של השִׂנאה, ביניהם אהרן בק, פרנק באומייסטר, וָמיק ווֹלקן ומרק יורגנסמאייר,²⁰, New York, W. H. Freeman, 1997; Aaron T. Beck, *Prisoners of Hate: The Cognitive Basis of Anger, Hostility and Violence*, New York, HarperCollins, 1999; Vamik Volkan, *The Need to Have Enemies and Allies: From Clinical Practice to International Relationships*, Northvale, Jason Aronson, 1988; Mark Juergensmeyer, *Terror in the Mind of God: The Global Rise of Religious Violence*, Berkeley: University of California Press, 2003. מזכירים לנו ששום אדם העושה רע אינו מאמין שהוא עושה רע. רוצחי המונים רואים את עצמם כמגִנים על בני־עמם, כנוקמים על השפלתם, כמצילי העולם ממגפות, וכתורמים לביסוס ניצחונה של האמת הגזעית, הפוליטית או הדתית. אלמלא הייתה למעשי רצח העם תמיכה עממית, ואפילו הסכמה שבשתיקה, לא היה אפשר לבצעם. לדואליזם יש הכוח להפוך רצח למעשה מוסרי בעיני עושהו. זהו ההיגיון של **הרוע האלטרואיסטי**, והוא תמיד בעל פוטנציאל של השמדת עם.
+הדואליזם הוא הדוקטרינה היעילה ביותר לשכנוע אנשים טובים לעשות דברים רעים. טובי חוקריה של השִׂנאה, ביניהם אהרן בק, פרנק באומייסטר, וָמיק ווֹלקן ומרק יורגנסמאייר,²⁰ מזכירים לנו ששום אדם העושה רע אינו מאמין שהוא עושה רע. רוצחי המונים רואים את עצמם כמגִנים על בני־עמם, כנוקמים על השפלתם, כמצילי העולם ממגפות, וכתורמים לביסוס ניצחונה של האמת הגזעית, הפוליטית או הדתית. אלמלא הייתה למעשי רצח העם תמיכה עממית, ואפילו הסכמה שבשתיקה, לא היה אפשר לבצעם. לדואליזם יש הכוח להפוך רצח למעשה מוסרי בעיני עושהו. זהו ההיגיון של **הרוע האלטרואיסטי**, והוא תמיד בעל פוטנציאל של השמדת עם.
 
 footnotes:
-²⁰ Roy F. Baumeister, Evil: Inside Human Cruelty and Violence
+²⁰ Roy F. Baumeister, Evil: Inside Human Cruelty and Violence, New York, W. H. Freeman, 1997; Aaron T. Beck, Prisoners of Hate: The Cognitive Basis of Anger, Hostility and Violence, New York, HarperCollins, 1999; Vamik Volkan, The Need to Have Enemies and Allies: From Clinical Practice to International Relationships, Northvale, Jason Aronson, 1988; Mark Juergensmeyer, Terror in the Mind of God: The Global Rise of Religious Violence, Berkeley: University of California Press, 2003.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 13; When Religion Goes Wrong 30
@@ -8586,11 +8586,11 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/32](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/32)
 
 
-ענף אחד של הפוליטיקה המשיחית מתגלם בתנועות המילנאריות, דוגמת הרנטרים והלֶוֶלֶרים באנגליה של המאה השבע־עשרה וההוסיטים בצ׳כיה במאה החמש־עשרה, תנועות שנורמן כהן סוקר בספרו **בעקבות המילניום**.²¹ כהן שואל שם מדוע קמו התנועות הללו, ואל איזה קהל דיברו. אלה שנמשכים דווקא ל״פנטזיות טעונות רגשית על מאבק אפוקליפטי סופי״ הם, לדברי כהן, ״בניהן של חברות נחשלות מבחינה טכנולוגית, שלא רק שהן סובלות מצפיפות אוכלוסין יתרה ומעוני מייאש, הן גם נמצאות במעבר בעייתי לעולם המודרני, וחשות עקורות ומבולבלות״. המטיפים המרכזיים הם במקרים רבים ״אלמנטים שוליים מבחינה פוליטית בחברות מתקדמות מבחינה טכנולוגית, בפרט פועלים צעירים או מובטלים, ומיעוט קטן של אינטלקטואלים וסטודנטים״.²², London, Paladin, 1970, pp. 285–286. מה שהציעו המנהיגים הכריזמטיים הסוחפים את התנועות הללו לחסידיהם היה:
+ענף אחד של הפוליטיקה המשיחית מתגלם בתנועות המילנאריות, דוגמת הרנטרים והלֶוֶלֶרים באנגליה של המאה השבע־עשרה וההוסיטים בצ׳כיה במאה החמש־עשרה, תנועות שנורמן כהן סוקר בספרו **בעקבות המילניום**.²¹ כהן שואל שם מדוע קמו התנועות הללו, ואל איזה קהל דיברו. אלה שנמשכים דווקא ל״פנטזיות טעונות רגשית על מאבק אפוקליפטי סופי״ הם, לדברי כהן, ״בניהן של חברות נחשלות מבחינה טכנולוגית, שלא רק שהן סובלות מצפיפות אוכלוסין יתרה ומעוני מייאש, הן גם נמצאות במעבר בעייתי לעולם המודרני, וחשות עקורות ומבולבלות״. המטיפים המרכזיים הם במקרים רבים ״אלמנטים שוליים מבחינה פוליטית בחברות מתקדמות מבחינה טכנולוגית, בפרט פועלים צעירים או מובטלים, ומיעוט קטן של אינטלקטואלים וסטודנטים״.²² מה שהציעו המנהיגים הכריזמטיים הסוחפים את התנועות הללו לחסידיהם היה:
 
 footnotes:
 ²¹ נורמן כהן, בעקבות המילניום: מילנריאנים מהפכנים ואנרכיסטים מיסטיקנים בימי הביניים, מאנגלית: יוסי מילוא, ירושלים: מוסד ביאליק, 2003.
-²² המובאות בפסקה זו אינן מופיעות במהדורה שעל פיה תורגם הספר לעברית. הן לקוחות ממהדורה אנגלית מוקדמת זו: Norman Cohn, The Pursuit of the Millennium: Revolutionary Millenarians and Mystical Anarchists of the Middle Ages
+²² המובאות בפסקה זו אינן מופיעות במהדורה שעל פיה תורגם הספר לעברית. הן לקוחות ממהדורה אנגלית מוקדמת זו: Norman Cohn, The Pursuit of the Millennium: Revolutionary Millenarians and Mystical Anarchists of the Middle Ages, London, Paladin, 1970, pp. 285–286.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 13; When Religion Goes Wrong 33
@@ -8617,10 +8617,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/35](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/35)
 
 
-גם המשיחיות הבתר־דתית ממשיכה לשמור על המסגרת האפוקליפטית שהאמונה הציבה. מכאן נכונותם של הפעילים המשיחיים לשׂושׂ אלי הזוועות המקדמות את בואה של אחרית הימים, ואף ליזום אותן; מכאן הפוליטיקה המוזרה הגורסת שככל שיֵרע כך ייטב; ומכאן גם הנכונות לעשות כל חטא ופשע ובלבד שיגיע קץ הימים.²⁴, New York, Basic, 1985, pp. 135, 145.
+גם המשיחיות הבתר־דתית ממשיכה לשמור על המסגרת האפוקליפטית שהאמונה הציבה. מכאן נכונותם של הפעילים המשיחיים לשׂושׂ אלי הזוועות המקדמות את בואה של אחרית הימים, ואף ליזום אותן; מכאן הפוליטיקה המוזרה הגורסת שככל שיֵרע כך ייטב; ומכאן גם הנכונות לעשות כל חטא ופשע ובלבד שיגיע קץ הימים.²⁴
 
 footnotes:
-²⁴ Michael Walzer, Exodus and Revolution
+²⁴ Michael Walzer, Exodus and Revolution, New York, Basic, 1985, pp. 135, 145.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 13; When Religion Goes Wrong 36
@@ -8679,10 +8679,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/42](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/42)
 
 
-כפי שכבר הזכרנו, המרד הכושל ברומא, והמשכו הרה האסון, מרד בר כוכבא, הוליכו את העם היהודי למשבר חסר תקדים. אבדו כל המוסדות שהחיים היהודיים והישראליים היו מאורגנים סביבם בתקופת המקרא ובימי בית שני. לא עוד מדינה, לא עוד ריבונות, לא עוד בית לאומי. חלף עבר עידן הכוהנים, הנביאים והמלכים. המקדש וקודשיו אינם עוד. אלא שבמקומם צמח דבר חדש. אמונה שנבנתה סביב הבית, בית הכנסת ובית הספר — ובזכות זאת הייתה ניידת. מאז ועד שלהי המאה התשע־עשרה לא חזר העם היהודי להתארגן התארגנות מדינית.²⁶, New York, Schocken Books, 1986. ועדיין, אף שהתפזרו ברחבי העולם, היהודים והיהדות שרדו. הם הגיעו לתגלית הגורלית שדת יכולה לשרוד בלי כוח.
+כפי שכבר הזכרנו, המרד הכושל ברומא, והמשכו הרה האסון, מרד בר כוכבא, הוליכו את העם היהודי למשבר חסר תקדים. אבדו כל המוסדות שהחיים היהודיים והישראליים היו מאורגנים סביבם בתקופת המקרא ובימי בית שני. לא עוד מדינה, לא עוד ריבונות, לא עוד בית לאומי. חלף עבר עידן הכוהנים, הנביאים והמלכים. המקדש וקודשיו אינם עוד. אלא שבמקומם צמח דבר חדש. אמונה שנבנתה סביב הבית, בית הכנסת ובית הספר — ובזכות זאת הייתה ניידת. מאז ועד שלהי המאה התשע־עשרה לא חזר העם היהודי להתארגן התארגנות מדינית.²⁶ ועדיין, אף שהתפזרו ברחבי העולם, היהודים והיהדות שרדו. הם הגיעו לתגלית הגורלית שדת יכולה לשרוד בלי כוח.
 
 footnotes:
-²⁶ לסקירה מאוזנת של הנושא ראה David Biale, Power and Powerlessness in Jewish History
+²⁶ לסקירה מאוזנת של הנושא ראה David Biale, Power and Powerlessness in Jewish History, New York, Schocken Books, 1986.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 13; When Religion Goes Wrong 43
@@ -8698,10 +8698,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/44](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/44)
 
 
-המאה השבע־עשרה הייתה באירופה ערש המודרנה. במאה זו הופיע המדע המודרני (בייקון, גליליאו, ניוטון), והפילוסופיה (דקרט) והפוליטיקה (הובס, לוֹק) יצאו לדרך חדשה. המשותף לכל אלה היה חיפוש אחר עקרונות בסיסיים שאינם מושתתים על יסודות דתיים. הנצרות, שקודם לכן הייתה מרווחת דייה כדי להכיל את הרנסנס, כבר לא הייתה יכולה לשמש משענת: איך אפשר ליישב בעזרתה מחלוקות, כאשר היא עצמה הדבר השנוי ביותר במחלוקת? אברהם לינקולן ניסח את הרעיון הזה שנים רבות לאחר מכן, במהלך מלחמת האזרחים האמריקנית, באמרו ״שני הצדדים קוראים באותו תנ״ך ומתפללים לאותו אל, אך כל אחד מהם מגייס את התנ״ך שלו ואת האל שלו נגד יריבו״.²⁷, New York, Viking, 1992, p. 321. אם שני נוצרים מושבעים, האחד פרוטסטנטי ומשנהו קתולי, אינם יכולים ליישב את חילוקי הדעות שיש ביניהם בלי חרמות, נידויים ואלימות, אות הוא שהדת אינה יכולה לשמש בסיס לסדר חברתי בר־קיימא.
+המאה השבע־עשרה הייתה באירופה ערש המודרנה. במאה זו הופיע המדע המודרני (בייקון, גליליאו, ניוטון), והפילוסופיה (דקרט) והפוליטיקה (הובס, לוֹק) יצאו לדרך חדשה. המשותף לכל אלה היה חיפוש אחר עקרונות בסיסיים שאינם מושתתים על יסודות דתיים. הנצרות, שקודם לכן הייתה מרווחת דייה כדי להכיל את הרנסנס, כבר לא הייתה יכולה לשמש משענת: איך אפשר ליישב בעזרתה מחלוקות, כאשר היא עצמה הדבר השנוי ביותר במחלוקת? אברהם לינקולן ניסח את הרעיון הזה שנים רבות לאחר מכן, במהלך מלחמת האזרחים האמריקנית, באמרו ״שני הצדדים קוראים באותו תנ״ך ומתפללים לאותו אל, אך כל אחד מהם מגייס את התנ״ך שלו ואת האל שלו נגד יריבו״.²⁷ אם שני נוצרים מושבעים, האחד פרוטסטנטי ומשנהו קתולי, אינם יכולים ליישב את חילוקי הדעות שיש ביניהם בלי חרמות, נידויים ואלימות, אות הוא שהדת אינה יכולה לשמש בסיס לסדר חברתי בר־קיימא.
 
 footnotes:
-²⁷ Abraham Lincoln, “Second Inaugural Address”, in Andrew Delbanco (ed.), The Portable Abraham Lincoln
+²⁷ Abraham Lincoln, “Second Inaugural Address”, in Andrew Delbanco (ed.), The Portable Abraham Lincoln, New York, Viking, 1992, p. 321.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 13; When Religion Goes Wrong 45
@@ -8752,10 +8752,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/50](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/50)
 
 
-מעטים הדברים שהסבו נזק רב יותר מאמונתם של יחידים וקבוצות (או שבטים, או מדינות, או אומות, או כנסיות), שהם בעליה הבלעדיים של האמת… ושהשונים מהם הם לא רק טועים, אלא גם רשעים או מטורפים, ויש לרסנם או אף לדכאם.²⁹, ed. Henry Hardy, Oxford, Oxford University Press, 2002, p. 345.
+מעטים הדברים שהסבו נזק רב יותר מאמונתם של יחידים וקבוצות (או שבטים, או מדינות, או אומות, או כנסיות), שהם בעליה הבלעדיים של האמת… ושהשונים מהם הם לא רק טועים, אלא גם רשעים או מטורפים, ויש לרסנם או אף לדכאם.²⁹
 
 footnotes:
-²⁹ Isaiah Berlin, Liberty
+²⁹ Isaiah Berlin, Liberty, ed. Henry Hardy, Oxford, Oxford University Press, 2002, p. 345.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 13; When Religion Goes Wrong 51
@@ -8774,10 +8774,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/52](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/52)
 
 
-כשל זה רווח כיום בקרב האתיאיסטים החדשים לא פחות מכפי שהוא רווח אצל פונדמנטליסטים דתיים. אלו ואלו משוכנעים תכופות שמי שדעתם שונה משלהם הם ״לא רק טועים, אלא גם רשעים או מטורפים״.³¹, April 9, 1989, section VII, p. 35. בחוסר יכולתם להבין ש״יש שלוש־עשרה דרכים להסתכל על שַחרור״, כדבריו של המשורר ואלאס סטיבנס, כלומר שאפשר לארגן את המציאות ביותר ממסגרת קוגניטיבית אחת, הם אינם סתם טועים; הם טועים באופן מסוכן.
+כשל זה רווח כיום בקרב האתיאיסטים החדשים לא פחות מכפי שהוא רווח אצל פונדמנטליסטים דתיים. אלו ואלו משוכנעים תכופות שמי שדעתם שונה משלהם הם ״לא רק טועים, אלא גם רשעים או מטורפים״.³¹ בחוסר יכולתם להבין ש״יש שלוש־עשרה דרכים להסתכל על שַחרור״, כדבריו של המשורר ואלאס סטיבנס, כלומר שאפשר לארגן את המציאות ביותר ממסגרת קוגניטיבית אחת, הם אינם סתם טועים; הם טועים באופן מסוכן.
 
 footnotes:
-³¹ דוגמה לכך היא הערתו המפורסמת של ריצ׳רד דוקינס כי ״אפשר לומר בוודאות גמורה שאם אתם פוגשים אדם הטוען שאינו מאמין באבולוציה, אדם זה הוא בור או טיפש או לא־שפוי (או רשע, אך אני מעדיף שלא לחשוב על כך)״. Richard Dawkins, “Put Your Money on Evolution”, The New York Times
+³¹ דוגמה לכך היא הערתו המפורסמת של ריצ׳רד דוקינס כי ״אפשר לומר בוודאות גמורה שאם אתם פוגשים אדם הטוען שאינו מאמין באבולוציה, אדם זה הוא בור או טיפש או לא־שפוי (או רשע, אך אני מעדיף שלא לחשוב על כך)״. Richard Dawkins, “Put Your Money on Evolution”, The New York Times, April 9, 1989, section VII, p. 35.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 13; When Religion Goes Wrong 53
@@ -8823,10 +8823,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/57](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_13%3B%20When%20Religion%20Goes%20Wrong/r/57)
 
 
-אנחנו זקוקים לדו־שיח חריף, נלהב ומאתגר בין הדת ובין המדע על הבעיות העצומות העומדות בפני האנושות במאה העשרים ואחת, זו שלסכנותיה אין תקדים.³⁴, Philadelphia, Templeton Foundation, 2006. הדת והמדע צריכים זה את זה כדי שלא ליפול במלכודת הגאווה היומרנית והאימפריאליזם האינטלקטואלי. דברים רעים קורים כשהדת מפסיקה לראות את עצמה מחויבת למציאות האמפירית, כשהיא זורה הרס ואכזריות על פני האדמה בשמה של ישועה בשמים. ודברים רעים קורים כשהמדע מכריז על עצמו כשלב חדש במצב האנושי, ועוסק בהִנדוּס החברה והביולוגיה, ובכך מתייחס לבני־אדם כאל אובייקטים במקום סובייקטים ומחליף את המחשבה, הרצון והבחירה במכניקה של סיבה ותוצאה.
+אנחנו זקוקים לדו־שיח חריף, נלהב ומאתגר בין הדת ובין המדע על הבעיות העצומות העומדות בפני האנושות במאה העשרים ואחת, זו שלסכנותיה אין תקדים.³⁴ הדת והמדע צריכים זה את זה כדי שלא ליפול במלכודת הגאווה היומרנית והאימפריאליזם האינטלקטואלי. דברים רעים קורים כשהדת מפסיקה לראות את עצמה מחויבת למציאות האמפירית, כשהיא זורה הרס ואכזריות על פני האדמה בשמה של ישועה בשמים. ודברים רעים קורים כשהמדע מכריז על עצמו כשלב חדש במצב האנושי, ועוסק בהִנדוּס החברה והביולוגיה, ובכך מתייחס לבני־אדם כאל אובייקטים במקום סובייקטים ומחליף את המחשבה, הרצון והבחירה במכניקה של סיבה ותוצאה.
 
 footnotes:
-³⁴ ראה Fraser N. Watts and Kevin Dutton, Why the Science and Religion Dialogue Matters: Voices from the International Society for Science and Religion
+³⁴ ראה Fraser N. Watts and Kevin Dutton, Why the Science and Religion Dialogue Matters: Voices from the International Society for Science and Religion, Philadelphia, Templeton Foundation, 2006.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 13; When Religion Goes Wrong 58
@@ -8869,10 +8869,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_14%3B%20Why%20God%3F/r/1](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_14%3B%20Why%20God%3F/r/1)
 
 
-בין כל המטופלים שלי במחצית השנייה של חיי… לא היה אפילו אחד ששורש הבעיה שלו לא נגע לגיבוש מבט דתי על החיים…ובין אלה מהם שלא הצליחו לגבש מבט כזה, איש לא הבריא באמת. (קרל יונג¹, vol. 11, 509.)
+בין כל המטופלים שלי במחצית השנייה של חיי… לא היה אפילו אחד ששורש הבעיה שלו לא נגע לגיבוש מבט דתי על החיים…ובין אלה מהם שלא הצליחו לגבש מבט כזה, איש לא הבריא באמת. (קרל יונג¹)
 
 footnotes:
-¹ Carl Jung, “Psychotherapists or the Clergy”, in Carl Jung, Collected Works
+¹ Carl Jung, “Psychotherapists or the Clergy”, in Carl Jung, Collected Works, vol. 11, 509.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 14; Why God? 2
@@ -8891,10 +8891,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_14%3B%20Why%20God%3F/r/3](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_14%3B%20Why%20God%3F/r/3)
 
 
-רגעים של היתוך אנרגטי בין דת חיה ובין תרבות חיה הם הרגעים היצירתיים של ההיסטוריה, ולעומתם כל ההישגים החיצוניים בתחום הכלכלי והמדיני הם ארעיים וחסרי חשיבות. (כריסטופר דאוסון³, New York, Doubleday, 1957, p. 224.)
+רגעים של היתוך אנרגטי בין דת חיה ובין תרבות חיה הם הרגעים היצירתיים של ההיסטוריה, ולעומתם כל ההישגים החיצוניים בתחום הכלכלי והמדיני הם ארעיים וחסרי חשיבות. (כריסטופר דאוסון³)
 
 footnotes:
-³ Christopher Dawson, Religion and the Rise of Western Culture
+³ Christopher Dawson, Religion and the Rise of Western Culture, New York, Doubleday, 1957, p. 224.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 14; Why God? 4
@@ -8993,10 +8993,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_14%3B%20Why%20God%3F/r/15](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_14%3B%20Why%20God%3F/r/15)
 
 
-ובלתי־מסתבר אפילו יותר: מתברר שגֶנֵי־המַפתח המנצחים על בנייתן של צורות חיים מורכבות זהים בקרב מינים שונים. אותם גנים הגורמים לזבוב להיות זבוב — גורמים לעכבר להיות עכבר. כאשר גן מסוים, Pax 6, שאצל העכבר גורם לצמיחתה של העין העכברית דמוית המצלמה, מושתל בעובּר זבוב, הוא גורם לצמיחת עין מטיפוס אחר לגמרי, העין המורכבת, זו האופיינית לזבובים. הגן הבודד איננו, אפוא, ״אנוכי״. הוא דומה יותר לנגָן בתזמורת המשתלב בה ובמשימה שהוטלה עליה, ומנגן בכל יצירה את התפקיד שנועד בה לכלי שלו. בדרכים נעלמות ״יודע״ הגן איזו ״יצירה״ הוא צריך לנגן: מהי הישות שהוא נמצא בתוכה, מהו ההקשר שהוא נדרש לפעול על פיו. סטיבן ג׳ גולד אמר שהחשיבות המיוחדת של ממצאים אלו ״טמונה לא בידע החדש שהם מספקים לנו, אלא במהותם הבלתי־צפויה״.⁵, p. 141. שוב, האי־סבירות.
+ובלתי־מסתבר אפילו יותר: מתברר שגֶנֵי־המַפתח המנצחים על בנייתן של צורות חיים מורכבות זהים בקרב מינים שונים. אותם גנים הגורמים לזבוב להיות זבוב — גורמים לעכבר להיות עכבר. כאשר גן מסוים, Pax 6, שאצל העכבר גורם לצמיחתה של העין העכברית דמוית המצלמה, מושתל בעובּר זבוב, הוא גורם לצמיחת עין מטיפוס אחר לגמרי, העין המורכבת, זו האופיינית לזבובים. הגן הבודד איננו, אפוא, ״אנוכי״. הוא דומה יותר לנגָן בתזמורת המשתלב בה ובמשימה שהוטלה עליה, ומנגן בכל יצירה את התפקיד שנועד בה לכלי שלו. בדרכים נעלמות ״יודע״ הגן איזו ״יצירה״ הוא צריך לנגן: מהי הישות שהוא נמצא בתוכה, מהו ההקשר שהוא נדרש לפעול על פיו. סטיבן ג׳ גולד אמר שהחשיבות המיוחדת של ממצאים אלו ״טמונה לא בידע החדש שהם מספקים לנו, אלא במהותם הבלתי־צפויה״.⁵ שוב, האי־סבירות.
 
 footnotes:
-⁵ James Le Fanu, Why Us? How Science Rediscovered the Mystery of Ourselves
+⁵ James Le Fanu, Why Us? How Science Rediscovered the Mystery of Ourselves, p. 141.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 14; Why God? 16
@@ -9004,10 +9004,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_14%3B%20Why%20God%3F/r/16](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/III%3B%20Faith%20and%20Its%20Challenges,_14%3B%20Why%20God%3F/r/16)
 
 
-עוד לא התקרבנו כלל להבנה כיצד ייתכן שהאבולוציה של מיני החי, כתהליך ביולוגי, הִצמיחה יצור המסוגל למודעות עצמית, לחשיבה, להתבוננות, לזכירה, להעלאת השאלה ״למה?״ זוהי אולי התופעה הבלתי־סבירה מכולן, ובה בעת היא גם זו שתוצאותיה מרחיקות לכת מכולן. בלי אותה ״ישות חושבת והוגה, האדם״, כתב האנציקלופדיסט הצרפתי דֶני דידרו, העולם היה ״בדידות עצומה, תופעה המתרחשת באפילה, באין רואים״.⁶, Indianapolis, Hackett Publishing, 2001, p. 292. עם ההומו ספיינס, היקום נעשה לראשונה מודע לעצמו.
+עוד לא התקרבנו כלל להבנה כיצד ייתכן שהאבולוציה של מיני החי, כתהליך ביולוגי, הִצמיחה יצור המסוגל למודעות עצמית, לחשיבה, להתבוננות, לזכירה, להעלאת השאלה ״למה?״ זוהי אולי התופעה הבלתי־סבירה מכולן, ובה בעת היא גם זו שתוצאותיה מרחיקות לכת מכולן. בלי אותה ״ישות חושבת והוגה, האדם״, כתב האנציקלופדיסט הצרפתי דֶני דידרו, העולם היה ״בדידות עצומה, תופעה המתרחשת באפילה, באין רואים״.⁶ עם ההומו ספיינס, היקום נעשה לראשונה מודע לעצמו.
 
 footnotes:
-⁶ Dennis Diderot, Rameau’s Nephew and Other Works
+⁶ Dennis Diderot, Rameau’s Nephew and Other Works, Indianapolis, Hackett Publishing, 2001, p. 292.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, III; Faith and Its Challenges, 14; Why God? 17
@@ -9283,10 +9283,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/Epilogue%3B%20Letter%20to%20a%20Scientific%20Atheist/r/3](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/Epilogue%3B%20Letter%20to%20a%20Scientific%20Atheist/r/3)
 
 
-כמה צדק ניוטון כשאמר, ״אינני יודע איך אני נראה בעיני העולם, אבל בעיניי דומה אני לילד המשתעשע על חוף האוקיינוס ומגלה מפעם לפעם, לששון לבו, חלוק אבן חָלק במיוחד או קונכייה יפה מהרגיל, שעה שאוקיינוס האמת הפרוס לפניו צופן שכיות כאלו לאין ספור״.¹, 1855, vol. II, ch. 27. מאז ימי ניוטון נגלו לעינינו עוד כמה ממכמני האוקיינוס, ואת הפלאות שיורשי ניוטון המוסיפים להפליג בים הדעת עתידים לגלות בשנים הבאות אנחנו מתקשים אפילו לנחש.
+כמה צדק ניוטון כשאמר, ״אינני יודע איך אני נראה בעיני העולם, אבל בעיניי דומה אני לילד המשתעשע על חוף האוקיינוס ומגלה מפעם לפעם, לששון לבו, חלוק אבן חָלק במיוחד או קונכייה יפה מהרגיל, שעה שאוקיינוס האמת הפרוס לפניו צופן שכיות כאלו לאין ספור״.¹ מאז ימי ניוטון נגלו לעינינו עוד כמה ממכמני האוקיינוס, ואת הפלאות שיורשי ניוטון המוסיפים להפליג בים הדעת עתידים לגלות בשנים הבאות אנחנו מתקשים אפילו לנחש.
 
 footnotes:
-¹ Sir David Brewster, Memoirs of the Life, Writings, and Discoveries of Sir Isaac Newton
+¹ Sir David Brewster, Memoirs of the Life, Writings, and Discoveries of Sir Isaac Newton, 1855, vol. II, ch. 27.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, Epilogue; Letter to a Scientific Atheist 4
@@ -9445,10 +9445,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/Epilogue%3B%20Letter%20to%20a%20Scientific%20Atheist/r/22](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/Epilogue%3B%20Letter%20to%20a%20Scientific%20Atheist/r/22)
 
 
-כי הדת והמדע הם שני הכוחות המשפיעים ביותר כיום בעולם, ובארצות־הברית במיוחד. אם הדת והמדע יצליחו להתאחד על הבסיס המשותף של השימור הביולוגי, הבעיה תיפתר במהירות.³, New York, W. W. Norton & Co., 2006, p. 5.
+כי הדת והמדע הם שני הכוחות המשפיעים ביותר כיום בעולם, ובארצות־הברית במיוחד. אם הדת והמדע יצליחו להתאחד על הבסיס המשותף של השימור הביולוגי, הבעיה תיפתר במהירות.³
 
 footnotes:
-³ Edward O. Wilson, The Creation: An Appeal to Save Live on Earth
+³ Edward O. Wilson, The Creation: An Appeal to Save Live on Earth, New York, W. W. Norton & Co., 2006, p. 5.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, Epilogue; Letter to a Scientific Atheist 23
@@ -9472,10 +9472,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/Epilogue%3B%20Letter%20to%20a%20Scientific%20Atheist/r/25](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/Epilogue%3B%20Letter%20to%20a%20Scientific%20Atheist/r/25)
 
 
-אפשר לומר שאמונה, פשעה האידיאולוגי של כל דת, היא מהרעות הגדולות של העולם, בת־השוואה לאבעבועות שחורות אבל קשה יותר להכחדה. האמונה היא התחמקות גדולה.⁴, January/February 1997.
+אפשר לומר שאמונה, פשעה האידיאולוגי של כל דת, היא מהרעות הגדולות של העולם, בת־השוואה לאבעבועות שחורות אבל קשה יותר להכחדה. האמונה היא התחמקות גדולה.⁴
 
 footnotes:
-⁴ Richard Dawkins, “Is Science a Religion?” The Humanist
+⁴ Richard Dawkins, “Is Science a Religion?” The Humanist, January/February 1997.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, Epilogue; Letter to a Scientific Atheist 26
@@ -9491,10 +9491,10 @@ footnotes:
 [https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/Epilogue%3B%20Letter%20to%20a%20Scientific%20Atheist/r/27](https://torahapp.org/share/book/The%20Great%20Partnership%3B%20God%2C%20Science%2C%20and%20the%20Search%20for%20Meaning/s/Epilogue%3B%20Letter%20to%20a%20Scientific%20Atheist/r/27)
 
 
-כל מי שעסק פעם ברצינות בעבודה מדעית מכל סוג שהוא מבין שעל שער הכניסה להיכל המדע חקוקות המילים **עליכם להיות בעלי אמונה**. זו תכונה שהמדען איננו יכול לוותר עליה.⁵, trans. J. Murphy, London, Allen and Unwin, 1933, p. 217.
+כל מי שעסק פעם ברצינות בעבודה מדעית מכל סוג שהוא מבין שעל שער הכניסה להיכל המדע חקוקות המילים **עליכם להיות בעלי אמונה**. זו תכונה שהמדען איננו יכול לוותר עליה.⁵
 
 footnotes:
-⁵ Max Planck, Where Is Science Going? With a Preface by Albert Einstein
+⁵ Max Planck, Where Is Science Going? With a Preface by Albert Einstein, trans. J. Murphy, London, Allen and Unwin, 1933, p. 217.
 
 
 ###### The Great Partnership; God, Science, and the Search for Meaning, Epilogue; Letter to a Scientific Atheist 28

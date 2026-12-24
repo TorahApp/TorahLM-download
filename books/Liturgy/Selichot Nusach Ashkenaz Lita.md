@@ -11357,12 +11357,12 @@ footnotes:
 אֱמֶת גָּמַרְתָּ שִׁשָּׁה פְּעָמִים אֱלֹהִים חַיִּים. מִבְּרֵאשִׁית וְעַד לַעֲשׂוֹת חֲתוּמִים תְּווּיִם. וְכֻלָּם סוֹפֵי תֵבוֹת הֵמָּה הֲגוּיִם. סְמוּכִים לָעַד לְעוֹלָם עֲשׂוּיִם בֶּאֱמֶת:
 
 
-[The word] אֶמֶת (truth) you signed six times, O living God, from “B’reishis” until “la’asos” they are signed and outlined.⁴ And all of them are expressed in the ending of words⁵ they⁶ of the Torah. are strongly supported forever for they were founded in Truth.
+[The word] אֶמֶת (truth) you signed six times, O living God, from “B’reishis” until “la’asos” they are signed and outlined.⁴ And all of them are expressed in the ending of words⁵ they⁶ are strongly supported forever for they were founded in Truth.
 
 footnotes:
 ⁴ [The word] … outlined: The word אמת is alluded to six times from the first word in the Torah until “la’asos” (Genesis II, 3).
 ⁵ In Genesis I, 1:ברא אלקים את end in אֶמֶת; in I, 4 “וירא אלקים את“ end in אֶמֶת. So, too, I, 28: I, 27; I, 31, II, 3.
-⁶ I.e. the mitzvos
+⁶ I.e. the mitzvos of the Torah.
 
 
 ###### Selichot Nusach Ashkenaz Lita, Erev Rosh Hashana 11:6
@@ -12410,11 +12410,11 @@ O King! Rise in Your [lit. His] anger to destroy as You promised those who eat t
 מֶלֶךְ רַב, הָסֵר מִמֶּנּוּ לֵב הָאֶבֶן. כַּשֶּׁלֶג וְכַצֶּמֶר חַטָּאֵינוּ הַלְבֵּן. וְדַבְּקֵנוּ בְּךָ כְּמוֹ אֹדֶם לְלֹבֶן. מִשְׁפָּטֶיךָ לְמֶלֶךְ תֵּן וְצִדְקָתְךָ לְבֶן־מֶלֶךְ:
 
 
-O Great King, remove from us the heart of stone, whiten our sins like snow and wool, that we may cling to You like the red to the white;¹⁰ grant the king [Moshiach] Your justice and Your righteousness to the king’s son[s].¹¹ (בְּנֵי מְלָכִים).
+O Great King, remove from us the heart of stone, whiten our sins like snow and wool, that we may cling to You like the red to the white;¹⁰ grant the king [Moshiach] Your justice and Your righteousness to the king’s son[s].¹¹
 
 footnotes:
 ¹⁰ The yolk of the egg to the albumen.
-¹¹ The Children of Israel are called the sons of kings
+¹¹ The Children of Israel are called the sons of kings (בְּנֵי מְלָכִים).
 
 
 ###### Selichot Nusach Ashkenaz Lita, Erev Rosh Hashana 13:22
@@ -14662,10 +14662,10 @@ Hear, Israel, Adonoy is our God, Adonoy is one.
 פַּסּוּ עֲבוֹדוֹת־פְּנִימָה וּשְׂעִירֵי כַפָּרָה. וְאָפֵס כֹּהֵן לְשַׁכֵּךְ עֶבְרָה. וְנִשְׁאַרְנוּ כְּלֵב אִשָּׁה מְצֵרָה. שְׁעוּנִים בְּאֹמֶר יַעַנְךָ יְהֹוָה בְּיוֹם צָרָה: צָרָה בִּהְיוֹת לְיַעֲקֹב. זֶה־יֹאמַר לַיהֹוָה־אָנִי בְּלִי לַעֲקֹב. וְזֶה יִקְרָא בְשֵׁם יַעֲקֹב. וְכֻלָּם שְׁעוּנִים בְּהַבְטָחַת שֵׁם אֱלֹהֵי יַעֲקֹב:
 
 
-The Inside Services have come to an end⁶ in the Holy of Holies can no longer be performed. [so, too, the Service of] the goats of atonement.⁷ And the priest is no more to placate the anger [of God], and we have been left like the heart of a woman who is in fear of her labor pains, we depend on that which was said: “Adonoy will answer you on the day of distress.” When affliction comes to Jacob, this one [the righteous] says: “I am for Adonoy” without deceit⁸ and the other one [the unrighteous] proclaim that they are of Jacob,⁹ and they all depend on the promise that the God of Jacob [will redeem them].
+The Inside Services have come to an end⁶ [so, too, the Service of] the goats of atonement.⁷ And the priest is no more to placate the anger [of God], and we have been left like the heart of a woman who is in fear of her labor pains, we depend on that which was said: “Adonoy will answer you on the day of distress.” When affliction comes to Jacob, this one [the righteous] says: “I am for Adonoy” without deceit⁸ and the other one [the unrighteous] proclaim that they are of Jacob,⁹ and they all depend on the promise that the God of Jacob [will redeem them].
 
 footnotes:
-⁶ I.e. the Service of Yom Kippur
+⁶ I.e. the Service of Yom Kippur in the Holy of Holies can no longer be performed.
 ⁷ I.e. the service of the “two goats” performed only on Yom Kippur.
 ⁸ I.e. they say this with all sincerity.
 ⁹ I.e. despite their wrongdoing, their allegiance remains with the Jewish nation.
@@ -15542,12 +15542,12 @@ footnotes:
 מַחְצַצְרִים בָּאִים עָמַד לוֹ אֵצֶל (בֶּן אַרְזָא). צְרָדָה מַקִּישׁ לְשֵׁמַע צִלְצֵל: לְוִיִּם דִּבְּרוּ בְּשִׁיר הַחֲוָיָה. לְפֶרֶק תְּקִיעָה וְהִשְׁתַּחֲוָיָה:
 
 
-The trumpeteers²⁶ came and stood next to Ben Arza²⁷ who with his thumb and middle finger caused the *tsaltsal*²⁸ was a musical instrument that could be heard at a distance. to be heard. When the Levites heard the sound, they chanted songs of praise; at the conclusion of each psalm, they sounded trumpets and prostrated themselves.
+The trumpeteers²⁶ came and stood next to Ben Arza²⁷ who with his thumb and middle finger caused the *tsaltsal*²⁸ to be heard. When the Levites heard the sound, they chanted songs of praise; at the conclusion of each psalm, they sounded trumpets and prostrated themselves.
 
 footnotes:
 ²⁶ These were kohanim.
 ²⁷ A member of the only family who knew how to make these sounds.
-²⁸ The tsaltsal
+²⁸ The tsaltsal was a musical instrument that could be heard at a distance.
 
 
 ###### Selichot Nusach Ashkenaz Lita, Erev Rosh Hashana 30:22
@@ -16991,10 +16991,10 @@ The insolent deride us in our plight, save us that we may thank You, our Rock, t
 חֻקּוֹת הָעַמִּים תֹּהוּ. חֲשׁוּקֶיךָ אַחֲרֶיךָ יִנָּהוּ. כִּי־חַנּוּן וְרַחוּם הוּא: טִירָתְךָ הֻשְֹמָה לְעִיִּים. טַיְּבָהּ בְּחוֹמוֹת בְּנוּיִים. כִּי־טוֹב חַסְדְּךָ מֵחַיִּים:
 
 
-The laws of the heathen peoples are vanity, but Your desired ones follow You longingly for You are gracious and merciful. Your Temple was turned into ruins, favor her with rebuilt walls, for Your kindness¹ to dwell among us. is better than life.
+The laws of the heathen peoples are vanity, but Your desired ones follow You longingly for You are gracious and merciful. Your Temple was turned into ruins, favor her with rebuilt walls, for Your kindness¹ is better than life.
 
 footnotes:
-¹ In returning Your Shechinah
+¹ In returning Your Shechinah to dwell among us.
 
 
 ###### Selichot Nusach Ashkenaz Lita, Fast of Gedaliah 7:7
@@ -17460,10 +17460,10 @@ Our God and God of our fathers!
 **אִם אָפֵס רֹבַע הַקֵּן.** אֹהֶל שִׁכֵּן אִם־רִקֵּן. אַל־נֹאבְדָה עַל־כֵּן. יֶשׁ לָנוּ אָב זָקֵן:
 
 
-Though the pigeon offerings have ceased,¹ for his offerings. though the tent of His dwelling is now empty, we need not lose hope for we have the merit of our old father.²
+Though the pigeon offerings have ceased,¹ though the tent of His dwelling is now empty, we need not lose hope for we have the merit of our old father.²
 
 footnotes:
-¹ The literal translation of the word רֶבַע is a quarter. In the time of the Temple a poor man was permitted to bring doves or young pigeons which were worth a quarter of a dinar
+¹ The literal translation of the word רֶבַע is a quarter. In the time of the Temple a poor man was permitted to bring doves or young pigeons which were worth a quarter of a dinar for his offerings.
 ² Abraham.
 
 
@@ -17641,10 +17641,10 @@ May the memory be before You in heaven, engraved forever in [Your] book, an ever
 קוֹרְאֶיךָ בָּאִים לִקּוֹד. בְּצֶדֶק עֲקֵדָה תִשְׁקֹד. צֹאנְךָ בְּרַחֲמִים תִּפְקֹד. פְּנֵי הַצֹּאן אֶל־עָקֹד:
 
 
-Your worshippers have come to bow to You; regard the righteousness of that binding and remember Your flock with compassion, [for] the faces of Your flock look to the merit of the binding.⁷ [binding].
+Your worshippers have come to bow to You; regard the righteousness of that binding and remember Your flock with compassion, [for] the faces of Your flock look to the merit of the binding.⁷
 
 footnotes:
-⁷ Israel hopes that it will be redeemed in the merit of the Akeidah
+⁷ Israel hopes that it will be redeemed in the merit of the Akeidah [binding].
 
 
 ###### Selichot Nusach Ashkenaz Lita, Fast of Gedaliah 9:19
@@ -17922,12 +17922,12 @@ This prayer is based on the Midrash of the ten martyrs who were killed by the Ro
 יָקְרוּ רֵעֶיךָ רַב מְחוֹלֵל. אֶדּוֹם לַיהֹוָה וְאֶתְחוֹלֵל. בְּאוֹיֵב אֲשֶׁר בְּעַמִּי מִסְתּוֹלֵל. וְעַל זֹאת יִתְפַּלֵּל: יִתְפַּלֵּל כָּל־חָסִיד וְיִלְבַּשׁ שַׂקִּים. לְפַתֵּחַ רַגְלֵי אֲסוּרֵי בְזִקִּים. וְעַתָּה הִנֵּה עֲבָדֶיךָ לוֹקִים. וְאֵלּוּ הֵן הַלּוֹקִין:
 
 
-Your “friends”¹ are dear, Master, Creator I shall wait for God and hope [for His help] [that You take vengeance] from the enemy that maltreats My nation. For this shall one pray. Let every pious person pray and let him don sackcloths² to free the legs of those who are tied in chains. As of now Your servants are still smitten. “These are flogged.”¹
+Your “friends”¹ are dear, Master, Creator I shall wait for God and hope [for His help] [that You take vengeance] from the enemy that maltreats My nation. For this shall one pray. Let every pious person pray and let him don sackcloths² to free the legs of those who are tied in chains. As of now Your servants are still smitten. “These are flogged.”³
 
 footnotes:
 ¹ “Friends,” the righteous are considered God’s “friends.”
 ² As a sign of suffering.
-¹ “These are flogged.” Each verse ends with a punishment meted out by the בֵּית דִין—the Jewish court.
+³ “These are flogged.” Each verse ends with a punishment meted out by the בֵּית דִין—the Jewish court.
 
 
 ###### Selichot Nusach Ashkenaz Lita, Fast of Gedaliah 11:3
@@ -24934,12 +24934,12 @@ Our God and God of our fathers!
 **אַרְבָּעָה אֲבוֹת** נְזִיקִין הֵן. הַזְּאֵב וְהָאֲרִי וְהַדֹּב וְגוּרֵיהֶן. נָמֵר שׁוֹקֵד עַל עָרֵיהֶם וַחֲזִיר עִמָּהֶם. תֵּן לָהֶם כְּפָעֳלָם וּכְרֹעַ מַעַלְלֵיהֶם:
 
 
-There are four major damagers¹: the wolf, the lion, the bear, and their cubs.² The leopard [who] kept vigil on their cities and the pig with them. Pay them according to their deeds and according to their evil acts.¹
+There are four major damagers¹: the wolf, the lion, the bear, and their cubs.² The leopard [who] kept vigil on their cities and the pig with them. Pay them according to their deeds and according to their evil acts.³
 
 footnotes:
 ¹ v. Bava Kamma 2a. Here an allusion to the kingdoms to which we were exiled 1) Medea compared to a wolf, 2) Babylonia to a lion, 3) Persia, to a bear, and 4) Greece to a leopard. Edom is compared to a pig.
 ² I.e. those nations that joined them in subjugating us.
-¹ V. Psalms 28:4.
+³ V. Psalms 28:4.
 
 
 ###### Selichot Nusach Ashkenaz Lita, Fourth Day of the Ten Days of Penitence 5:4
@@ -24966,11 +24966,11 @@ footnotes:
 יָבֹא דְּבָרְךָ וְלֹא יְאַחֵר. תַּכְרִית נִין־וּשְׁאֵר, וְטוּבוֹ סוֹחֵר. וּטְבֹחַ־טֶבַח וְהָכֵן תְּהִי עוֹקֵר וְנוֹחֵר. כִּי שִׁלַּח אֶת־הַבְּעֵרָה וּבִעֵר בִּשְׂדֵה אַחֵר:
 
 
-Let your word [promise] come and let it not be delayed. Cut off their⁵ descendants and remnants, and with his best let us profit.⁶ sell *them* into slavery for a change. Prepare for them a day of slaughter and all kinds of destruction.⁷ For he set forth the flames⁸ which consumed the other’s field.⁹
+Let your word [promise] come and let it not be delayed. Cut off their⁵ descendants and remnants, and with his best let us profit.⁶ Prepare for them a day of slaughter and all kinds of destruction.⁷ For he set forth the flames⁸ which consumed the other’s field.⁹
 
 footnotes:
 ⁵ The nations who persecuted us.
-⁶ I.e Let us
+⁶ I.e Let us sell them into slavery for a change.
 ⁷ “עוֹקִר וְנוֹחֵר“ lit. different means of slaughter.
 ⁸ Which destroyed the Temple.
 ⁹ Based on Exodus 22, v. 4.
@@ -28602,10 +28602,10 @@ footnotes:
 סַמְּךָ סַם חַיִּים מֻפְלָאָה לְמַלָּנִית. עִקָּרֵי כוֹסְךָ יָפִים וְקִלּוּרֵי מַטְלָנִית. פָּתוֹחַ בְּיָדְךָ כֵּיוָן נַרְתֵּק הָאִסְפְּלָנִית. צֳרִי לְהַתְעִיל מַחַץ חִבַּת חוֹלָנִית:
 
 
-Your cure [the Torah] is the wonderful elixir of life for the dark one;⁴). the ingredients You blend are perfect as is the lotion on the bandage. Open swiftly, with Your hand, the medicine kit to provide balm for the wounds of the lovesick one [Israel].
+Your cure [the Torah] is the wonderful elixir of life for the dark one;⁴ the ingredients You blend are perfect as is the lotion on the bandage. Open swiftly, with Your hand, the medicine kit to provide balm for the wounds of the lovesick one [Israel].
 
 footnotes:
-⁴ The Jewish People (Song of Songs
+⁴ The Jewish People (Song of Songs).
 
 
 ###### Selichot Nusach Ashkenaz Lita, Fifth Day of the Ten Days of Penitence 7:8
@@ -28786,10 +28786,10 @@ footnotes:
 דַּת הַטֶּנֶא לְפָנַי לְהַנִּיחֵהוּ הֵן קַח נָא אֶת בִּנְךָ לְאֶשְׁכָּר סְפָחֵהוּ. וַאֲנִי בְּחַרְתִּיו קוּם מְשָׁחֵהוּ שֶׁמֶן מִשְׁחַת קֹדֶשׁ:
 
 
-“Like the law for the basket,⁴ 26:4. place him before Me your son here, bring him as a bread offering; I have chosen him, come anoint him with the oil of sanctified anointment.”
+“Like the law for the basket,⁴ place him before Me your son here, bring him as a bread offering; I have chosen him, come anoint him with the oil of sanctified anointment.”
 
 footnotes:
-⁴ The basket of first fruits; see Devorim
+⁴ The basket of first fruits; see Devorim 26:4.
 
 
 ###### Selichot Nusach Ashkenaz Lita, Fifth Day of the Ten Days of Penitence 8:5
@@ -28847,10 +28847,10 @@ footnotes:
 קָפַץ לִבְכּוֹת כֹּפֶר אֶשְׁכּוֹל. רְאוֹתוֹ אָבִיו נִשְׁכַּל שָׁכוֹל. שָׁלַח יָדוֹ לַעֲשֹוֹת אֶת־כֹּל מְלֶאכֶת עֲבוֹדַת־הַקֹּדֶשׁ:
 
 
-Kofer Eshkol⁶ Raba 1:14. burst into tears when he thought of his father bereft of his son. He grabbed the knife to perform the entire sanctified service.
+Kofer Eshkol⁶ burst into tears when he thought of his father bereft of his son. He grabbed the knife to perform the entire sanctified service.
 
 footnotes:
-⁶ An allusion to Isaac. See Shir HaShirim
+⁶ An allusion to Isaac. See Shir HaShirim Raba 1:14.
 
 
 ###### Selichot Nusach Ashkenaz Lita, Fifth Day of the Ten Days of Penitence 8:10
@@ -28897,11 +28897,11 @@ footnotes:
 וַאֲנִי יָדַעְתִּי דַּרְכְּךָ בְּשֶׁפֶר דּוּץ וְרוּץ וְקַח אַיִל תַּחַת עֹפֶר הֲכִינוֹתִי כֹפֶר לְאַשְׁכֹּל הַכֹּפֶר. וְהָיָה הוּא וּתְמוּרָתוֹ יִהְיֶה קֹדֶשֹ:
 
 
-“I know the beautiful integrity of your way. Rejoice and take a ram instead of the buck.⁸ I’ve prepared a substitute for the Eshkol Hakofer⁶ Raba 1:14. and he and his replacement will be sanctified.”
+“I know the beautiful integrity of your way. Rejoice and take a ram instead of the buck.⁸ I’ve prepared a substitute for the Eshkol Hakofer⁶ and he and his replacement will be sanctified.”
 
 footnotes:
 ⁸ An allusion to Isaac. See above.
-⁶ An allusion to Isaac. See Shir HaShirim
+⁶ An allusion to Isaac. See Shir HaShirim Raba 1:14.
 
 
 ###### Selichot Nusach Ashkenaz Lita, Fifth Day of the Ten Days of Penitence 8:14
@@ -29170,10 +29170,10 @@ We have sinned, our Rock; forgive us, our Creator.
 גֵּאִים הֶחֱזַקְתָּ בְּיָדָם. גְּבוּלִי הֶחֱרִיבוּ בְּסוֹדָם. גָּבְרוּ עָלַי בְּמַעֲמָדָם, וַיְמַהֲרוּ לִשְׁפֹּךְ דָּם: דָּם שָׁפְכוּ כַּמַּיִם. דַּרְכוּ־כְּגַת יְפַת פַּעֲמַיִם. דִּמְעָה הִזִּילוּ כַּמַּיִם. וְאַתָּה תִּשְׁמַע הַשָּׁמַיִם:
 
 
-The haughty whom You supported together destroyed my land; overpowered me from their positions and hastened to shed blood. Blood they shed like water; trampled like grapes the beautiful-footed¹ 7:2. one. They gushed tears like water which You heard in Heaven.
+The haughty whom You supported together destroyed my land; overpowered me from their positions and hastened to shed blood. Blood they shed like water; trampled like grapes the beautiful-footed¹ one. They gushed tears like water which You heard in Heaven.
 
 footnotes:
-¹ Jewry. See Song of Songs
+¹ Jewry. See Song of Songs 7:2.
 
 
 ###### Selichot Nusach Ashkenaz Lita, Fifth Day of the Ten Days of Penitence 10:5

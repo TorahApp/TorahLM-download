@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Klalei Hatchalat HaChochmah, Jerusalem 2018 (Segments: 244, License: CC-BY-SA)
 
-Version (En): El Principio de la Sabiduría 8 [es] (Segments: 227)
+Version (En): The Beginning of Wisdom, trans. by Rabbi Amiram Markel and Michoel Tzvi Wolkenfeld, 2022; Sefaria Community Translation (Segments: 226)
 
 
 ## Introduction
@@ -93,10 +93,10 @@ Version (En): El Principio de la Sabiduría 8 [es] (Segments: 227)
 
 
 **(The matter of the Sefirot, the conducts and their names)**
-1. [Our sages, of blessed memory, stated,¹). “Before the creation of the world there was Him and His Name alone.” This Name *HaShem-*יהו"ה is the name of His Essential Self (*Atzmut*) and is called *Shem HaEtzem-*the Name of the Essential Self. Therefore, just as He is unknowable to any being other than Himself, so is His Essential Name unknowable.] Therefore, since *HaShem-*יהו"ה, blessed is He, is beyond the limitations of space and time or any other limitations, Kabbalah refers to Him as *Ein Sof* – The Unlimited One, blessed is He. As He is Unlimited and Boundless, so is the power of His will.²
+1. [Our sages, of blessed memory, stated,¹ “Before the creation of the world there was Him and His Name alone.” This Name *HaShem-*יהו"ה is the name of His Essential Self (*Atzmut*) and is called *Shem HaEtzem-*the Name of the Essential Self. Therefore, just as He is unknowable to any being other than Himself, so is His Essential Name unknowable.] Therefore, since *HaShem-*יהו"ה, blessed is He, is beyond the limitations of space and time or any other limitations, Kabbalah refers to Him as *Ein Sof* – The Unlimited One, blessed is He. As He is Unlimited and Boundless, so is the power of His will.²
 
 footnotes:
-¹ Pirkei D’Rabbi Eliezer, Chapter 3; See Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of Intrinsic Being (Shaar HaHavayah
+¹ Pirkei D’Rabbi Eliezer, Chapter 3; See Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of Intrinsic Being (Shaar HaHavayah).
 ² See Part 8, #21 and #22.
 
 
@@ -288,10 +288,10 @@ footnotes:
 [יד] ספירת מלכות, הוא הנהגה להשגיח בתחתונים, ולגלות מלכותו בעולם שתהי׳ שכינתו יתברך בעולם, (פירוש, שיהי׳ נודע שהוא שוכן בקרבם) ושיקבל מעשי המצות שלהם ותפלתם, ולעשות שיקבלו התחתונים עול מלכותו עליהם כו׳ (עיין בפירוש הגר"א ז"ל על רעיא מהימנא סוף חלק א', מהזוהר במהדורה תנינא ד"ה ויחלום כו'), (וע"ע בספר קנאת ה׳ צבאות חלק א', נתבאר גם כן ענין עשר ספירות ולמה הם עשר, ע"ש).
 
 
-14. *Malchut* is the medium for Divine Providence through which the kingdom of *HaShem-*יהו"ה and His Indwelling Presence – the *Shechinah,*will be realized and accepted by all. This *Sefirah* has a dual function; it is a conduit that accepts man’s good deeds and prayers, and responds by transmitting Divine influence upon them.¹⁹-ויחלם. Also see Sefer Kinat HaShem Tzvaot of the Ramchal, Part One, which explains the reason for ten sefirot.
+14. *Malchut* is the medium for Divine Providence through which the kingdom of *HaShem-*יהו"ה and His Indwelling Presence – the *Shechinah,*will be realized and accepted by all. This *Sefirah* has a dual function; it is a conduit that accepts man’s good deeds and prayers, and responds by transmitting Divine influence upon them.¹⁹
 
 footnotes:
-¹⁹ Commentary of the GRA on Raaya Mehemna, end of Part One of Zohar, second edition, starting with the word Vayachalom
+¹⁹ Commentary of the GRA on Raaya Mehemna, end of Part One of Zohar, second edition, starting with the word Vayachalom-ויחלם. Also see Sefer Kinat HaShem Tzvaot of the Ramchal, Part One, which explains the reason for ten sefirot.
 
 
 ###### The Beginning of Wisdom 1:15
@@ -605,10 +605,10 @@ footnotes:
 
 
 **(The matter of the six hundred and thirteen (613) limbs and organs of man and their spiritual counterparts, as well as the subject of the *Partzufim.*)**
-34. Above, the limbs of man and their spiritual counterparts were categorized in a general way. More specifically, the conducts are further subdivided. Every general *Sefirah* of *Keter* contains ten *Sefirot*, *Keter* of *Keter*, *Chochmah* of *Keter*, *Binah* of *Keter*, etc., until *Malchut* of *Keter*. So, also the general *Sefirah* of *Chochmah* contains ten *Sefirot*: *Keter* of *Chochmah*, *Chochmah* of *Chochmah*, etc. This principle applies to all the *Sefirot*.³⁷ contains something of all the other *sefirot* in it. *Keter* contains everything in a state of potentiality, since it is the source of all. Since *Malchut* is the final result of all, it receives from all. All the intermediate levels between these two extremities both receive from the levels above and contain the potentiality for the levels subsequent to them. This may be compared to the generations. Our father Avraham was the first Jew and thus bore the potential for every subsequent Jew throughout the generations. The Jews of our generation, being the final result, carry all the influence of our ancestry, all the way back through the generations to Avraham. We also have something of every other Jew of our generation within us. This is because we are all related and intertwined with each other, as stated (Sifra Bechukotai 7:5), “All Israel are intertwined with each other.”
+34. Above, the limbs of man and their spiritual counterparts were categorized in a general way. More specifically, the conducts are further subdivided. Every general *Sefirah* of *Keter* contains ten *Sefirot*, *Keter* of *Keter*, *Chochmah* of *Keter*, *Binah* of *Keter*, etc., until *Malchut* of *Keter*. So, also the general *Sefirah* of *Chochmah* contains ten *Sefirot*: *Keter* of *Chochmah*, *Chochmah* of *Chochmah*, etc. This principle applies to all the *Sefirot*.³⁷
 
 footnotes:
-³⁷ Every sefirah
+³⁷ Every sefirah contains something of all the other sefirot in it. Keter contains everything in a state of potentiality, since it is the source of all. Since Malchut is the final result of all, it receives from all. All the intermediate levels between these two extremities both receive from the levels above and contain the potentiality for the levels subsequent to them. This may be compared to the generations. Our father Avraham was the first Jew and thus bore the potential for every subsequent Jew throughout the generations. The Jews of our generation, being the final result, carry all the influence of our ancestry, all the way back through the generations to Avraham. We also have something of every other Jew of our generation within us. This is because we are all related and intertwined with each other, as stated (Sifra Bechukotai 7:5), “All Israel are intertwined with each other.”
 
 
 ###### The Beginning of Wisdom 2:2
@@ -769,10 +769,10 @@ footnotes:
 [מד] ולפי מה שכתבנו שגם הכתר נחלק לעשר ספירות, והרישין הנ"ל הם בחינת ראשית שבכתר, לכן הם הספירות הראשונים שבכתר, שהם: כתר שבכתר, וחכמה שבכתר. ולעיל כתבנו שהכתר נקרא גלגלתא והחכמה נקרא מוח, ולכן נקראו התלת רישין הנ"ל – רישא חדא גלגלתא, שהוא כתר שבכתר. רישא חדא נקרא מוחא, שהוא חכמה שבכתר (ולהגר"א ז"ל כלול בו חכמה ובינה שבכתר כמ"ש בביאורו לספרא דצניעותא פ"א ד"ה ועוד נ"ל כו' ע"ש).
 
 
-44. These three heads constitute the highest of the ten *Sefirot* of *Keter*. They are called *Gulgalta -* Skull, *Moach* – Brain,⁴³ and *Binah* of *Keter* are included in *Mocha Stima’ah*(The Hidden Brain). See his commentary to Sifra D’Tzniuta, Chapter one. and *Avira* – Gaseous Membrane; that is, *Keter* of *Keter*, *Chochmah* of *Keter*, and the median conduct between them.⁴⁴
+44. These three heads constitute the highest of the ten *Sefirot* of *Keter*. They are called *Gulgalta -* Skull, *Moach* – Brain,⁴³ and *Avira* – Gaseous Membrane; that is, *Keter* of *Keter*, *Chochmah* of *Keter*, and the median conduct between them.⁴⁴
 
 footnotes:
-⁴³ According to the GRA, Chochmah
+⁴³ According to the GRA, Chochmah and Binah of Keter are included in Mocha Stima’ah (The Hidden Brain). See his commentary to Sifra D’Tzniuta, Chapter one.
 ⁴⁴ See Klach Pitchei Chochmah 8:95
 
 
@@ -1015,13 +1015,13 @@ footnotes:
 
 
 **(The matter of the Divine names and principles pertaining to them)**
-60. [When our teacher Moshe was about to go down to Egypt to redeem the children of Israel, he asked God,⁶¹ “Now, when I come to the children of Israel and say to them, ‘The God of your forefathers sent me to you,’ and they will ask me, ‘What is His name?’ what should I say to them?” He was asking to know the Essential Name *HaShem-*יהו"ה, which is called *Shem HaEtzem-*the Name of His Essential Self. Since this Name cannot be grasped by any being other than *HaShem-*יהו"ה Himself, *HaShem-*יהו"ה did not fulfill his request, but instead answered, “I shall be as I shall be – אהי"ה אשר אהי"ה.”]⁶²), section on *Eheyeh*-אהי״ה. In Midrash Rabba, our sages, of blessed memory explained,⁶³ “*HaShem-*יהו"ה said to Moshe, ‘You wish to know My name? [In My relationship to My world] I am called according to my deeds. I may be called *El Shaddai-*א"ל שד"י, *Tzvaoth-*צבאות, *Eloh”im-*אלהי"ם or *HaShem-*יהו"ה. When I judge the creatures, I am called *Eloh”im-*אלהי"ם, when I battle the wicked, I am called *Tzvaoth-*צבאות, when I suspend the sins of man, I am called⁶⁴שד"י-314. *El Shaddai-א"ל שד"י* and when I have mercy upon My world, I am called *HaShem-*יהו"ה.’” In His relationship with His world the name *HaShem-*יהו"ה always denotes the quality of mercy, as stated, “*HaShem*-יהו״ה*, HaShem-*יהו״ה is a merciful and gracious God.”⁶⁵ This is the meaning of “I shall be as I shall be,”⁶⁶ that is “I will be called according to my deeds.” (The sages stated that also the names of the angels correspond to their mission, and differ accordingly.)⁶⁷
+60. [When our teacher Moshe was about to go down to Egypt to redeem the children of Israel, he asked God,⁶¹ “Now, when I come to the children of Israel and say to them, ‘The God of your forefathers sent me to you,’ and they will ask me, ‘What is His name?’ what should I say to them?” He was asking to know the Essential Name *HaShem-*יהו"ה, which is called *Shem HaEtzem-*the Name of His Essential Self. Since this Name cannot be grasped by any being other than *HaShem-*יהו"ה Himself, *HaShem-*יהו"ה did not fulfill his request, but instead answered, “I shall be as I shall be – אהי"ה אשר אהי"ה.”]⁶² In Midrash Rabba, our sages, of blessed memory explained,⁶³ “*HaShem-*יהו"ה said to Moshe, ‘You wish to know My name? [In My relationship to My world] I am called according to my deeds. I may be called *El Shaddai-*א"ל שד"י, *Tzvaoth-*צבאות, *Eloh”im-*אלהי"ם or *HaShem-*יהו"ה. When I judge the creatures, I am called *Eloh”im-*אלהי"ם, when I battle the wicked, I am called *Tzvaoth-*צבאות, when I suspend the sins of man, I am called⁶⁴ *El Shaddai-א"ל שד"י* and when I have mercy upon My world, I am called *HaShem-*יהו"ה.’” In His relationship with His world the name *HaShem-*יהו"ה always denotes the quality of mercy, as stated, “*HaShem*-יהו״ה*, HaShem-*יהו״ה is a merciful and gracious God.”⁶⁵ This is the meaning of “I shall be as I shall be,”⁶⁶ that is “I will be called according to my deeds.” (The sages stated that also the names of the angels correspond to their mission, and differ accordingly.)⁶⁷
 
 footnotes:
 ⁶¹ Exodus 3:13
-⁶² See at length in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of Intrinsic Being (Shaar HaHavayah
+⁶² See at length in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of Intrinsic Being (Shaar HaHavayah), section on Eheyeh-אהי״ה.
 ⁶³ Midrash Rabbah, Shemot, Parasha 3.
-⁶⁴ The Lunar year consists of 354 days. The forty days from the beginning of the month of Elul are days of Judgement. Minus these days, there are the 314 days of the rest of the year, the numerical value of Shaddai-
+⁶⁴ The Lunar year consists of 354 days. The forty days from the beginning of the month of Elul are days of Judgement. Minus these days, there are the 314 days of the rest of the year, the numerical value of Shaddai-שד"י-314.
 ⁶⁵ Exodus 34:6
 ⁶⁶ Exodus 3:14
 ⁶⁷ Rashi, Genesis 32:30 based on Midrash Rabbah, Bereshit, Parsha 78.
@@ -1052,8 +1052,8 @@ footnotes:
 62. The Ancients, therefore, mention ten unerasable names, corresponding to the vessels of the ten general *Sefirot* through which *HaShem-*יהו"ה relates to his world, as follows:
 *Keter* corresponds to *Eheyeh-*אהי"ה
 *Chochmah* to *Yah-*י"ה
-*Binah* to *HaShem-*יהו"ה with the vowel points of *Eloh”im-*אלהי"ם ⁶⁹יהו״ה indicates mercy while *Eloh”im-*אלהי״ם indicates judgment. The quality of *Binah* is primarily merciful but since discernments begin to arise in it (for the purpose of ultimate goodness) it’s essential name is *HaShem-*יהו״ה, with the vowel points of *Eloh”im-*אלהי״ם.
-(*Daat* to אהו"ה)⁷⁰ in this world, it contains the first two letters of *Eheyeh-*אהי״ה (אה) which is its concealed aspect, and the last two letters of *HaShem-*יהו״ה (וה) representing its revealed aspect.
+*Binah* to *HaShem-*יהו"ה with the vowel points of *Eloh”im-*אלהי"ם ⁶⁹
+(*Daat* to אהו"ה)⁷⁰
 *Chesed* to *El-*א"ל
 *Gevurah* to *Eloh”im*-אלהי"ם
 *Tiferet* to *HaShem*-יהו"ה
@@ -1063,8 +1063,8 @@ Netzach to *HaShem Tzvaoth-*יהו"ה צבאות
 and⁷¹ *Malchut* to *Adonai-*אדנ"י
 
 footnotes:
-⁶⁹ HaShem-
-⁷⁰ Since it represents the miniscule revelation of Keter
+⁶⁹ HaShem-יהו״ה indicates mercy while Eloh”im-אלהי״ם indicates judgment. The quality of Binah is primarily merciful but since discernments begin to arise in it (for the purpose of ultimate goodness) it’s essential name is HaShem-יהו״ה, with the vowel points of Eloh”im-אלהי״ם.
+⁷⁰ Since it represents the miniscule revelation of Keter in this world, it contains the first two letters of Eheyeh-אהי״ה (אה) which is its concealed aspect, and the last two letters of HaShem-יהו״ה (וה) representing its revealed aspect.
 ⁷¹ See Zohar, Vayikra 10b-11a; Also see Sefer Yetzirah, Part 6, Mishnah 6 and the comments of the GRA there.
 
 
@@ -1092,10 +1092,10 @@ and the final *Hey-*ה to *Malchut*.
 [סד] וכתבנו למעלה בסעיף כ"ה וכ"ו, שהנהגת הכתר בהתגלות יהי׳ לעולם הבא, ורק עכשיו הוא בהעלם גדול. ולכן מורה על זה שם אהי"ה על הנהגת הכתר, לשון עתיד להיות (ולא עכשיו), כן כתב הגר"א ז"ל בשם הזוהר. ולכן בשם הוי"ה, שהוא מורה על הנהגות של עכשיו, שהוא היה הוה ויהיה והוא מהוה הכל (עיין ביאור הגר"א ז"ל על או"ח סימן ה', ובפירושו להיכלות הזוהר דפקודי בהתחלת היכל הב') – ולכן אין בו על הנהגת הכתר אות בפני עצמו, רק רמז בקוצו של יו"ד (עיין ביאור הגר"א ז"ל ספרא דצניעותא פרק ב בד"ה בהא זימנא כו' ע"ש).
 
 
-64. The Name *HaShem-*יהו"ה indicates that He was, is, and will be, and is the source of all being.⁷²); Tanya, Shaar HeYichud EvHaEmunah, Chapter 4. It also alludes to the manner in which the world is presently conducted. *Keter* (or *Eheyeh*), though the underlying and motivating factor in the world, is exceedingly hidden, and will only be revealed in the coming world.⁷³ For this reason, it is merely hinted at in the Name *HaShem-*יהו"ה, by the tip of the *Yod*-י.⁷⁴
+64. The Name *HaShem-*יהו"ה indicates that He was, is, and will be, and is the source of all being.⁷² It also alludes to the manner in which the world is presently conducted. *Keter* (or *Eheyeh*), though the underlying and motivating factor in the world, is exceedingly hidden, and will only be revealed in the coming world.⁷³ For this reason, it is merely hinted at in the Name *HaShem-*יהו"ה, by the tip of the *Yod*-י.⁷⁴
 
 footnotes:
-⁷² See Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of Intrinsic Being (Shaar HaHavayah
+⁷² See Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of Intrinsic Being (Shaar HaHavayah); Tanya, Shaar HeYichud EvHaEmunah, Chapter 4.
 ⁷³ GRA Heichalot, Zohar Pekudei, Heichal 2.
 ⁷⁴ GRA Sifra D’Tznoota, Chapter 2, Pg. 20a.
 
@@ -1129,12 +1129,12 @@ footnotes:
 *Chirik* ( ִ ) for *Netzach*
 *Koobootz* ( ֻ ) for *Hod*
 *Shoorook* ( ּ ) for *Yesod*
-and *Malchut*⁷⁷ of *Malchut* has no vowels since *Malchut*, being the last Sefirah, has no light of its own, but rather, only receives from the *Sefirot* that are above it. without vowels⁷⁸
+and *Malchut*⁷⁷ without vowels⁷⁸
 
 footnotes:
 ⁷⁵ See #115
 ⁷⁶ According to the GRA, since Shvah represents judgment, it should be pronounced quickly.
-⁷⁷ The Sefirah
+⁷⁷ The Sefirah of Malchut has no vowels since Malchut, being the last Sefirah, has no light of its own, but rather, only receives from the Sefirot that are above it.
 ⁷⁸ See Etz Chaim, Shaar HaShemot, Chapters 1 and 3.
 
 
@@ -1151,11 +1151,11 @@ footnotes:
 *Tzeirei* for the *Hey* (הֵ)
 *Kamatz* for the *Vav* (וָ)
 and *Tzeirei* for the final *Hey* (הֵ)
-The name *HaShem-*יהו"ה with these vowel points is called⁷⁹ “The Explicit Name” (שם המפורש).⁸⁰ (מה) which has the numerical value of *Mah-*מ״ה-45, is the *Shem HaMeforash* (The Explicit Name). It is spelled as follows: יו"ד ה"א וא"ו ה"א.
+The name *HaShem-*יהו"ה with these vowel points is called⁷⁹ “The Explicit Name” (שם המפורש).⁸⁰
 
 footnotes:
 ⁷⁹ See Etz Chaim, Shaar HaShemot, Chapter 1.
-⁸⁰ According to the GRA to Sefer Yetzirah 1:1, the Divine name of Mah
+⁸⁰ According to the GRA to Sefer Yetzirah 1:1, the Divine name of Mah (מה) which has the numerical value of Mah-מ״ה-45, is the Shem HaMeforash (The Explicit Name). It is spelled as follows: יו"ד ה"א וא"ו ה"א.
 
 
 ###### The Beginning of Wisdom 3:9
@@ -1191,19 +1191,17 @@ footnotes:
 [סט] ועל פי הרוב, נדרש בספרים את שם הוי"ה במילואו על ד׳ אופנים. אופן האחד כזה: יו"ד ה"י וי"ו ה׳׳י, שהוא כולו במילוי יודין, והוא בגימטריא ע"ב, ונקרא שם ע"ב. אופן שני כזה: יו"ד ה"י וא"ו ה׳׳י, היינו הההין במילוי יו"דין כנ"ל, והוא"ו במילוי א׳, והוא גימטריא ס"ג, ונקרא שם של ס"ג. אופן שלישי כזה: יו"ד ה"א וא"ו ה"א, היינו כולו במילוי אל"פין, והוא בגימטריא מ"ה, ונקרא שם מ"ה. [והגר"א ז"ל בספר יצירה פרק א משנה א אופן ג׳ כתב, ששם זה נקרא שם המפורש, ע"ש]. אופן ד׳ כזה: יו"ד ה"ה ו"ו ה"ה, הה"ין במילוי ה׳ והו"ו בלי מילוי אות באמצע, והוא גימטריא נ"ב, ונקרא שם ב"ן – פירוש – גימטריא נ"ב, ונתחלף בכתיבה [ובקריאה] הנ׳ אחר הב׳, שלא יתחלף במבטא השם נ"ב בשם ע"ב.‏² וזכור כלל זה, שכל מקום שתמצא ב"ן, פירושו שם הוי"ה במילוי ההי"ן הנ"ל, שהוא גימטריא נ"ב כנ"ל.
 
 footnotes:
-² הג׳׳ה – על דרך מה שאומרים העולם בשם הקדוש מהר׳׳ש מאסטריפאליא על המדרש פליאה: מפני מה ג' דרגין פשטין וחד מהפיך, מפני שחותמו של הקב״ה הוא אמת. ואמר הקדוש מהר״ש מאסטריפאליא על זה שהכוונה הוא על ד׳ מילואי שמות, שהם: ע״ב, ס״ג, מ״ה, ב״ן. שהג׳ שמות הראשונים נקראים כסדרן, אותיות העשיריות קודמין לאותיות האחדים – היינו הע' קודם להב', וכן הס׳ קודם להג׳, והמ׳ להה׳. והוא כסדר המורגל בתורה, מספר המרובה קודם למספר המועט. משא״כ השם ב״ן, נקרא בהיפוך, הב׳ קודם להן׳. ועל זה אמר המדרש, מפני שחותמו של הקב״ה אמת, כי אמ״ת במספר קטן ט׳, וכן כל הד׳ שמות הנ״ל הם כל אחד בגימטריא ט׳: ע״ב מספר קטן שלו ט', ס״ג במספר קטן הוא ט׳, וכן מ״ה מספר קטן הוא ט׳, וכן ב״ן, אם נחשב הנו״ן לנון פשוטה [שהוא על דרך חשבון מנצפ״ך, ואז הנון היא שבע מאות בחשבון כידוע] היא גם כן במספר קטן ט׳ – הנון ז׳, והב׳ שנים, הרי ט'.וכל זה אם נחשב הנון אחרון אחר הב׳, והוא נון פשוטה. משא״כ אם יכתוב הנון קודם, כדרך כל השמות הנ״ל, אז לא יעלה מספרו כי אם רק ז׳. נון כפופה במספר קטן היא ה׳, והב׳, הרי רק ז׳. ולכן נתהפך השם הנ״ל, הב׳ קודם הנון. כן אומרים שתירץ המדרש, הקדוש מהר״ש הנ״ל.ושאל הגר״א ז״ל את אדוני אבי זקני החסיד כו׳ הר״ר קלונימוס קלמן זלל״ה (מק״ק טשאוס) כך על זה: מאחר שלפי משפט הלשון צריך להיות באמת הנון קודם, והוא נון כפופה, ומספרו במספר קטן רק ה׳, מה תועלת מזה שאם מהפכים הסדר בכוונה ואומרים האות ב׳ קודם והנון אחרון. וכי בשביל שאנו מהפכים באמרי פינו, יתהפך הענין להעשות מנון כפופה נון פשוטה.והשיב לו אא״ז החסיד כו׳ מהר״ק ז״ל הנ״ל, כי באמת בעומק הענין, הנון דשם ב״ן הוא נון פשוטה מעיקרו. כי נודע הוא שהשם ב״ן הוא הוי"ה כפולה, ומספר הוי"ה הוא כ״ו. וכאשר נצרף המספר כ״ו כולם יחד האותיות, היינו: א׳, ב׳, ג׳, ד׳, ה׳, ו׳, ז׳, ח׳, ט׳, י׳, י״א, י״ב, י״ג, י״ד, ט״ו, ט״ז, י״ז, י״ח, י״ט, כ׳, כ״א, כ״ב, כ״ג, כ״ד, כ״ה, כ״ו – שהוא מספר הוי"ה, יעלה גימטריא שנ"א. והוא מספר הוי"ה א׳, וכן הוי"ה ב׳ כנ״ל, שהרי שם ב״ן הוא ב׳ הויות כנ״ל, יעלה בסך הכל תש״ב [גימטריא שב״ת, וזהו שבת שלום מכל סטרוהי, מכתב יד של אא״ז מהר״ק ז״ל].ואם כן, על חשבון מנצפ״ך, שהנון הוא ז׳ מאות, ועם ב׳ הוא הוי"ה כפולה כנ״ל, ועל כן נמצא שהשם ב״ן הוא מעיקרו נון פשוטה, כי הוא הוי"ה כפולה וכנ"ל.כן קבלתי במכתב מהרב הגאון וצדיק כו׳ הר״ר שלמה במהרי״ח עליאשאוו שליט״א, וכן נמצא אתי בכתב יד גם כן בשם אא״ז החסיד ז"ל, רק בשינוי לשון קצת. ויובא אי״ה בהסידור ארון המאיר. [המעתיק.]
+² הג׳׳ה – על דרך מה שאומרים העולם בשם הקדוש מהר׳׳ש מאסטריפאליא על המדרש פליאה: מפני מה ג' דרגין פשטין וחד מהפיך, מפני שחותמו של הקב״ה הוא אמת. ואמר הקדוש מהר״ש מאסטריפאליא על זה שהכוונה הוא על ד׳ מילואי שמות, שהם: ע״ב, ס״ג, מ״ה, ב״ן. שהג׳ שמות הראשונים נקראים כסדרן, אותיות העשיריות קודמין לאותיות האחדים – היינו הע' קודם להב', וכן הס׳ קודם להג׳, והמ׳ להה׳. והוא כסדר המורגל בתורה, מספר המרובה קודם למספר המועט. משא״כ השם ב״ן, נקרא בהיפוך, הב׳ קודם להן׳. ועל זה אמר המדרש, מפני שחותמו של הקב״ה אמת, כי אמ״ת במספר קטן ט׳, וכן כל הד׳ שמות הנ״ל הם כל אחד בגימטריא ט׳: ע״ב מספר קטן שלו ט', ס״ג במספר קטן הוא ט׳, וכן מ״ה מספר קטן הוא ט׳, וכן ב״ן, אם נחשב הנו״ן לנון פשוטה [שהוא על דרך חשבון מנצפ״ך, ואז הנון היא שבע מאות בחשבון כידוע] היא גם כן במספר קטן ט׳ – הנון ז׳, והב׳ שנים, הרי ט'. וכל זה אם נחשב הנון אחרון אחר הב׳, והוא נון פשוטה. משא״כ אם יכתוב הנון קודם, כדרך כל השמות הנ״ל, אז לא יעלה מספרו כי אם רק ז׳. נון כפופה במספר קטן היא ה׳, והב׳, הרי רק ז׳. ולכן נתהפך השם הנ״ל, הב׳ קודם הנון. כן אומרים שתירץ המדרש, הקדוש מהר״ש הנ״ל. ושאל הגר״א ז״ל את אדוני אבי זקני החסיד כו׳ הר״ר קלונימוס קלמן זלל״ה (מק״ק טשאוס) כך על זה: מאחר שלפי משפט הלשון צריך להיות באמת הנון קודם, והוא נון כפופה, ומספרו במספר קטן רק ה׳, מה תועלת מזה שאם מהפכים הסדר בכוונה ואומרים האות ב׳ קודם והנון אחרון. וכי בשביל שאנו מהפכים באמרי פינו, יתהפך הענין להעשות מנון כפופה נון פשוטה. והשיב לו אא״ז החסיד כו׳ מהר״ק ז״ל הנ״ל, כי באמת בעומק הענין, הנון דשם ב״ן הוא נון פשוטה מעיקרו. כי נודע הוא שהשם ב״ן הוא הוי"ה כפולה, ומספר הוי"ה הוא כ״ו. וכאשר נצרף המספר כ״ו כולם יחד האותיות, היינו: א׳, ב׳, ג׳, ד׳, ה׳, ו׳, ז׳, ח׳, ט׳, י׳, י״א, י״ב, י״ג, י״ד, ט״ו, ט״ז, י״ז, י״ח, י״ט, כ׳, כ״א, כ״ב, כ״ג, כ״ד, כ״ה, כ״ו – שהוא מספר הוי"ה, יעלה גימטריא שנ"א. והוא מספר הוי"ה א׳, וכן הוי"ה ב׳ כנ״ל, שהרי שם ב״ן הוא ב׳ הויות כנ״ל, יעלה בסך הכל תש״ב [גימטריא שב״ת, וזהו שבת שלום מכל סטרוהי, מכתב יד של אא״ז מהר״ק ז״ל]. ואם כן, על חשבון מנצפ״ך, שהנון הוא ז׳ מאות, ועם ב׳ הוא הוי"ה כפולה כנ״ל, ועל כן נמצא שהשם ב״ן הוא מעיקרו נון פשוטה, כי הוא הוי"ה כפולה וכנ"ל. כן קבלתי במכתב מהרב הגאון וצדיק כו׳ הר״ר שלמה במהרי״ח עליאשאוו שליט״א, וכן נמצא אתי בכתב יד גם כן בשם אא״ז החסיד ז"ל, רק בשינוי לשון קצת. ויובא אי״ה בהסידור ארון המאיר. [המעתיק.]
 
 
 69. There are four general expansions of the name *HaShem-*יהו"ה;
 The first is יו"ד ה"י וי"ו ה"י and is expanded with Yods-י. This is the name of *A"V*-ע"ב-72 which is its numerical value.
 The second is יו"ד ה"י וא"ו ה"י and is expanded with Yods-י and an Aleph-א. This is the name of *SA”G-*ס״ג-63 which is its numerical value.
 The third is יו"ד ה"א וא"ו ה"א and is expanded with Alephs-א. This is the name of *MA”H-*מ״ה-45 which is its numerical value.
-The last is יו"ד ה"ה ו"ו ה"ה. This is the name of *BA”N*-ב״ן-52 which is its numerical value. It is called *BA”N*-ב"ן though the proper grammatical form would be *NA”V*-נ"ב, with the greater value preceding the lesser. This is to avoid the confusion of *A”V*-ע"ב with *NA”V-*נ"ב.⁸²יהו״ה. The first three are written in their proper order with the greater value preceding the lesser value, as follows: *AV*-ע"ב is 70 & 2 = 72, SAG (ס"ג) is 60 & 3 = 63, *MAH*-מ"ה is 40 & 5 = 45. Accordingly, the proper form of the expansion of the Divine name of 52 would seem to be *NAV*-נ"ב which is 50 & 2 = 52. However, we find that this name is reversed to read *BAN-*ב"ן which is 2 & 50 = 52. This is because the signet of the Holy One, blessed be He, is Truth-*Emet*-אמת. The numerical value of the word Truth-*Emet*-אמת is 441 (א=1 מ=40 ת=400 =441). Its “Reduced Gematria,” which is the value of the letters, minus the zeros, is 9, as follows: א=1 מ=4 ת=4 is 9. So too, the “Reduced Gematria” of these Divine names equals 9 as follows: *AV-*ע"ב is 7 & 2 = 9, *SAG*-ס"ג is 6 & 3 = 9, *MAH*-מ"ה is 4 & 5 = 9. Now, if the name of 52 would be spelled in its (seemingly) proper order, its “Reduced Gematria” would only be 7, as follows: *NAV*-נ"ב is 5 & 2 = 7. However, since the numerical value of a “Final Nun” (ן) is 700, when the letters of this Divine name are reversed, its “Reduced Gematria” also equals 9, as follows: *BAN-* ב"ן is 2 & 7 = 9, which is also the “Reduced Gematria” of the word Truth-*Emet*-אמת. It is for this reason that the letters of this name are reversed.
-The GRA once asked Rabbi Kalonimus Kalman of Tzus, “Since the correct grammatical form of the Divine name of 52 would be *NAV-*נ"ב, with the number of greater value preceding the number of lesser value, in which the letter Nun (נ) only equals 5 in “Reduced Gematria,” then of what value is it to forcibly reverse the form in order to change the numerical value?” Rabbi Kalonimus responded, “Actually, in its deeper sense, the Nun (נ) of this Divine name is a “Final Nun” (ן) in essence, rather than a simple Nun (נ). As known, the name of 52 (ב"ן) has double the numerical value of the name *HaShem*. *HaShem*=26x2=52. If we count up the number 26 adding all the numbers together, we arrive at the sum total of 351, as follows: 1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26=351. 
-Now, the Divine name of 52 is twice 26. Double 351 equals 702. (2x351=702) which is the numerical value of the name of 52, *BAN*-ב"ן when it is spelled with a final Nun (ן) as follows: ב=2 ן=700 is 702. Therefore, its value in “Reduced Gematria” is 2+7=9, which is the value of the word Truth-*Emet*-אמת in “Reduced Gematria.” From this we see that, actually, the appropriate form of the Divine name of 52 is *BAN*-ב"ן rather than *NAV-*נ"ב. [Note that the reduced value of 351 is also 9. (3+5+1=9).]
+The last is יו"ד ה"ה ו"ו ה"ה. This is the name of *BA”N*-ב״ן-52 which is its numerical value. It is called *BA”N*-ב"ן though the proper grammatical form would be *NA”V*-נ"ב, with the greater value preceding the lesser. This is to avoid the confusion of *A”V*-ע"ב with *NA”V-*נ"ב.⁸²
 
 footnotes:
-⁸² The Midrash Pley’ah states, “Why are three levels straight-forward and one reversed? Because the signet of the Holy One, blessed be He, is אמת-Truth. The holy MaHaRaSH of Astropolia explains that this Midrash refers to the four expansions of the name HaShem-
+⁸² The Midrash Pley’ah states, “Why are three levels straight-forward and one reversed? Because the signet of the Holy One, blessed be He, is אמת-Truth. The holy MaHaRaSH of Astropolia explains that this Midrash refers to the four expansions of the name HaShem-יהו״ה. The first three are written in their proper order with the greater value preceding the lesser value, as follows: AV-ע"ב is 70 & 2 = 72, SAG (ס"ג) is 60 & 3 = 63, MAH-מ"ה is 40 & 5 = 45. Accordingly, the proper form of the expansion of the Divine name of 52 would seem to be NAV-נ"ב which is 50 & 2 = 52. However, we find that this name is reversed to read BAN-ב"ן which is 2 & 50 = 52. This is because the signet of the Holy One, blessed be He, is Truth-Emet-אמת. The numerical value of the word Truth-Emet-אמת is 441 (א=1 מ=40 ת=400 =441). Its “Reduced Gematria,” which is the value of the letters, minus the zeros, is 9, as follows: א=1 מ=4 ת=4 is 9. So too, the “Reduced Gematria” of these Divine names equals 9 as follows: AV-ע"ב is 7 & 2 = 9, SAG-ס"ג is 6 & 3 = 9, MAH-מ"ה is 4 & 5 = 9. Now, if the name of 52 would be spelled in its (seemingly) proper order, its “Reduced Gematria” would only be 7, as follows: NAV-נ"ב is 5 & 2 = 7. However, since the numerical value of a “Final Nun” (ן) is 700, when the letters of this Divine name are reversed, its “Reduced Gematria” also equals 9, as follows: BAN- ב"ן is 2 & 7 = 9, which is also the “Reduced Gematria” of the word Truth-Emet-אמת. It is for this reason that the letters of this name are reversed. The GRA once asked Rabbi Kalonimus Kalman of Tzus, “Since the correct grammatical form of the Divine name of 52 would be NAV-נ"ב, with the number of greater value preceding the number of lesser value, in which the letter Nun (נ) only equals 5 in “Reduced Gematria,” then of what value is it to forcibly reverse the form in order to change the numerical value?” Rabbi Kalonimus responded, “Actually, in its deeper sense, the Nun (נ) of this Divine name is a “Final Nun” (ן) in essence, rather than a simple Nun (נ). As known, the name of 52 (ב"ן) has double the numerical value of the name HaShem. HaShem=26x2=52. If we count up the number 26 adding all the numbers together, we arrive at the sum total of 351, as follows: 1+2+3+4+5+6+7+8+9+10+11+12+13+14+15+16+17+18+19+20+21+22+23+24+25+26=351. Now, the Divine name of 52 is twice 26. Double 351 equals 702. (2x351=702) which is the numerical value of the name of 52, BAN-ב"ן when it is spelled with a final Nun (ן) as follows: ב=2 ן=700 is 702. Therefore, its value in “Reduced Gematria” is 2+7=9, which is the value of the word Truth-Emet-אמת in “Reduced Gematria.” From this we see that, actually, the appropriate form of the Divine name of 52 is BAN-ב"ן rather than NAV-נ"ב. [Note that the reduced value of 351 is also 9. (3+5+1=9).]
 
 
 ###### The Beginning of Wisdom 3:11
@@ -1234,12 +1232,12 @@ footnotes:
 
 71. The letters Yod-י, Aleph-א, and Hey-ה, represent the three modes of conduct; Kindness, Mercy and Judgment.⁸⁴ 
 *AV-*ע״ב-72 (יו״ד ה״י וי״ו ה״י) represents *Keter* and *Chochmah*, because it is filled entirely with Yods (י), and is pure Kindness. 
-*Sag*-ס״ג-63 (יו״ד ה״י וא״ו ה״י) is filled with Yods (י) except for the Aleph-א in the Vav-ו**א**״ו. This indicates that it is mostly kindness with a portion of mercy. It therefore represents *Binah*.⁸⁵. In Kabbalistic terminology this is called *Iboor* *Ima*-The pregnancy of Mother. The Aleph-א appears in the Vav-ו**א**״ו of Sag-ס״ג-63 because the Vav (ו), as well, represents the quality of mercy.⁸⁶ *Anpin*, which is represented by the letter Vav (ו) in the name *HaShem*, is the aspect of mercy, since both its lights and vessels are composed of the name *HaShem*. The name *HaShem* always indicates mercy. So too, the letter Alef (א) indicated mercy since it is composed of two letters Yud (י) and a Vav (ו). Two Yuds-י and a Vav-ו have the numerical value of 26 which equals the numerical value of the name *HaShem-*יהו״ה.
+*Sag*-ס״ג-63 (יו״ד ה״י וא״ו ה״י) is filled with Yods (י) except for the Aleph-א in the Vav-ו**א**״ו. This indicates that it is mostly kindness with a portion of mercy. It therefore represents *Binah*.⁸⁵ The Aleph-א appears in the Vav-ו**א**״ו of Sag-ס״ג-63 because the Vav (ו), as well, represents the quality of mercy.⁸⁶
 
 footnotes:
 ⁸⁴ See Sefer Yetzirah, Chapter 3, Also see Chapter 2:13 of this book.
-⁸⁵ The Vav of the Divine name SAG represents Zeir Anpin in the potential or “embryonic” state within Binah
-⁸⁶ Zeir
+⁸⁵ The Vav of the Divine name SAG represents Zeir Anpin in the potential or “embryonic” state within Binah. In Kabbalistic terminology this is called Iboor Ima-The pregnancy of Mother.
+⁸⁶ Zeir Anpin, which is represented by the letter Vav (ו) in the name HaShem, is the aspect of mercy, since both its lights and vessels are composed of the name HaShem. The name HaShem always indicates mercy. So too, the letter Alef (א) indicated mercy since it is composed of two letters Yud (י) and a Vav (ו). Two Yuds-י and a Vav-ו have the numerical value of 26 which equals the numerical value of the name HaShem-יהו״ה.
 
 
 ###### The Beginning of Wisdom 3:13
@@ -1251,10 +1249,10 @@ footnotes:
 
 
 72. *Mah*-מ״ה-45 (יו״ד ה״א וא״ו ה״א) is merciful and inclines toward kindness (as does the *Sefirah* of *Tiferet*) because it is filled entirely with Alephs-א. It therefore corresponds to *Zeir Anpin*, the qualified system of justice.
-*Ban*-ב״ן-52 (יו״ד ה״ה ו״ו ה״ה) is Judgment. This is because it is filled with Heys-ה and its Vav-ו״ו is empty.⁸⁷ע״ב, *Sag-*ס״ג, and *Mah*-מ״ה) are complete, in that they each possess a total of ten letters, whereas the Divine name of *Ban*-ב״ן (which corresponds to Kingship-*Malchut*) only possesses nine letters. It therefore, represents *Malchut*, which is "Righteous Judgment"⁸⁸ and may be severe.
+*Ban*-ב״ן-52 (יו״ד ה״ה ו״ו ה״ה) is Judgment. This is because it is filled with Heys-ה and its Vav-ו״ו is empty.⁸⁷ It therefore, represents *Malchut*, which is "Righteous Judgment"⁸⁸ and may be severe.
 
 footnotes:
-⁸⁷ It is also noteworthy that all the other names (Av-
+⁸⁷ It is also noteworthy that all the other names (Av-ע״ב, Sag-ס״ג, and Mah-מ״ה) are complete, in that they each possess a total of ten letters, whereas the Divine name of Ban-ב״ן (which corresponds to Kingship-Malchut) only possesses nine letters.
 ⁸⁸ See #20
 
 
@@ -1596,10 +1594,10 @@ footnotes:
 [צד] ולפי שהשמות והאותיות הם לפי פעולותיו, לכן, כשמדברים על איזה הנהגה שיהיו לעתיד בנצחיות, ואין בהנהגה ההיא מאומה עכשיו כלל, נאמר שלא נתגלה בזה שום אות. וכשיבוא להנהגה שיש ממנה מקצת עכשיו, אפילו הוא בהסתר גדול ורק לפרקים, נאמר שמתגלה בזה אות או שם, וזהו שכתב בספר קל"ח פתחי חכמה סימן י"ח בזה הלשון: כל האורות העליונים (נקראו אורות בדרך משל, מטעם שיתבאר) עד שיגיעו להעשות מהם פעולה במעשה, צריך שיבואו לסוד אותיות, עכ"ל. והוא על דרך הנ"ל ע"ש.
 
 
-94. If a Divine conduct is destined to be revealed only in the coming world, the letters of its name are regarded as being hidden. However, if a conduct is presently revealed to a degree, the letters of its name are considered to be partially revealed.¹⁰², will only be revealed in “the coming world”, each of its letters is regarded as being totally hidden. However, the name אהו״ה, which represents *Daat*, is considered to be partially revealed since it represents the minute revelation of *Keter* as it is in “this world.” It therefore is comprised of the first two letters of the concealed aspect, (א'ה) and the last two letters of the revealed aspect (ו'ה); Also see #24 and #25.
+94. If a Divine conduct is destined to be revealed only in the coming world, the letters of its name are regarded as being hidden. However, if a conduct is presently revealed to a degree, the letters of its name are considered to be partially revealed.¹⁰²
 
 footnotes:
-¹⁰² See Klach Pitcei Chochmah, #18; Because the name אהי״ה, which represents Keter
+¹⁰² See Klach Pitcei Chochmah, #18; Because the name אהי״ה, which represents Keter, will only be revealed in “the coming world”, each of its letters is regarded as being totally hidden. However, the name אהו״ה, which represents Daat, is considered to be partially revealed since it represents the minute revelation of Keter as it is in “this world.” It therefore is comprised of the first two letters of the concealed aspect, (א'ה) and the last two letters of the revealed aspect (ו'ה); Also see #24 and #25.
 
 
 ###### The Beginning of Wisdom 3:36
@@ -1610,10 +1608,10 @@ footnotes:
 [צה] וכל ספירה נדרש עליה כינויים רבים מה שהספירה ההיא נקראת בה, והם גם כן על דרך הנ"ל, לפי ריבוי ההנהגות והפעולות שכוללות כל אחד כנ"ל. והכינויים שמוזכר בספרי הראשונים מבוארים בספר שערי אורה בעשרת פרקי הספר, כל פרק לכינוי ספירה אחת. וכן מבוארים בספר פרדס רימונים שער ערכי הכינויים, ובסוף ספרו אור הנערב בקצרה ע"ש.
 
 
-95. Each *Sefirah* has many titles by which it is called, corresponding to the various facets of its conduct.¹⁰³) and towards the end of his book Ohr Ne’erav. Also see the book Al Ha-Ilan.
+95. Each *Sefirah* has many titles by which it is called, corresponding to the various facets of its conduct.¹⁰³
 
 footnotes:
-¹⁰³ The primary explanation of the Names is expounded upon at length in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1; The classes and divisions of many of the other Divine tites and their qualities are explained at length in the ten chapters of Shaarei Orah of Rabbi Yosef Gikatillia; Rabbi Moshe Cordovero cites many of them in his book Pardes Rimonim, Chapter 23 (Archei HaKinuyim
+¹⁰³ The primary explanation of the Names is expounded upon at length in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1; The classes and divisions of many of the other Divine tites and their qualities are explained at length in the ten chapters of Shaarei Orah of Rabbi Yosef Gikatillia; Rabbi Moshe Cordovero cites many of them in his book Pardes Rimonim, Chapter 23 (Archei HaKinuyim) and towards the end of his book Ohr Ne’erav. Also see the book Al Ha-Ilan.
 
 
 ###### The Beginning of Wisdom 3:37
@@ -1651,7 +1649,7 @@ Chaf-כ
 Peh-פ
 Raish-ר
 Tav-ת
-These are called the double letters since they can be read hard or soft as indicated by the presence or absence of a *Dagesh*. Though Reish-ר is not generally written with a Dagesh, it is nonetheless pronounced hard or soft,¹⁰⁵ and although Gimmel-ג and Dalet-ד may possess a *Dagesh*, their proper pronunciation without the *Dagesh* has been lost to most people.¹⁰⁶, is like the letter R in French, which is made with the middle of the tongue slightly resting upon the mid-palate. The proper pronunciation of the soft Dalet-ד, when there is no *Dagesh*, is like the sound of the letters TH when saying the words “This” or “That,” which is different than the pronunciation of TH when saying the words “Thought” or “Thanks.” These seven double letters represent the seven lower *Sefirot*, *Chesed*, *Gevurah*, *Tiferet*, *Netzach*, *Hod*, *Yesod*, and *Malchut*, and are therefore pronounced hard and soft corresponding to Chesed (Kindness) and Rachamim (Mercy).¹⁰⁷ 
+These are called the double letters since they can be read hard or soft as indicated by the presence or absence of a *Dagesh*. Though Reish-ר is not generally written with a Dagesh, it is nonetheless pronounced hard or soft,¹⁰⁵ and although Gimmel-ג and Dalet-ד may possess a *Dagesh*, their proper pronunciation without the *Dagesh* has been lost to most people.¹⁰⁶ These seven double letters represent the seven lower *Sefirot*, *Chesed*, *Gevurah*, *Tiferet*, *Netzach*, *Hod*, *Yesod*, and *Malchut*, and are therefore pronounced hard and soft corresponding to Chesed (Kindness) and Rachamim (Mercy).¹⁰⁷ 
 The third category of letters consists of the twelve remaining letters, which represent the diagonal “pipes”:
 Hey
 (ה)
@@ -1678,7 +1676,7 @@ The twenty-two letters represent twenty-two primary creative forces that are exp
 
 footnotes:
 ¹⁰⁵ There are several places in scripture in which the letter Reish-ר is pronounced with a Dagesh. Samuel I 1:6, Samuel I 10:24, Samuel I 17:25, Kings II 6:32, Jeremiah 39:12, twice in Ezekiel 16:4, Chabakuk 3:13, Psalms 52:5, Ezra 9:6, Chronicles II 26:10.
-¹⁰⁶ The proper pronunciation of the soft Gimmel-ג, when there is no Dagesh
+¹⁰⁶ The proper pronunciation of the soft Gimmel-ג, when there is no Dagesh, is like the letter R in French, which is made with the middle of the tongue slightly resting upon the mid-palate. The proper pronunciation of the soft Dalet-ד, when there is no Dagesh, is like the sound of the letters TH when saying the words “This” or “That,” which is different than the pronunciation of TH when saying the words “Thought” or “Thanks.”
 ¹⁰⁷ Since these represent the “System of Justice”, they also possess kindness, as indicated by the soft pronunciation of these letters. Mercy is indicated by the hard pronunciation of the letters and judgment is indicated by the letter itself. All twenty-two letters represent the paths by which the ten sefirot are connected and inter-included. The “Three Mothers” (א'מ'ש) represent the horizontal paths. The seven double letters (ב'ג'ד'כ'פ'ר'ת) represent the vertical paths and the twelve simple letters (ה'ו'ז'ח'ט'י'ל'נ'ס'ע'צ'ק) represent the diagonal paths.
 
 
@@ -1693,11 +1691,11 @@ footnotes:
 ⁵ רוצה לומר, מאות ה' עד סוף הא"ב, כהמשך הרצף הנ"ל ¬– הערת המוציא לאור, תשע"ח.
 
 
-All subsequent conducts and forces arise through combinations of these. There are two hundred and thirty-one possible two letter combinations.¹⁰⁸ These are called “The two hundred and thirty-one Gates.”¹⁰⁹-רל״א שערים; See at length in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 3. Two hundred and thirty-one units are in forward order, indicating kindness, and two hundred and thirty-one units are in reverse order, indicating judgment.¹¹⁰
+All subsequent conducts and forces arise through combinations of these. There are two hundred and thirty-one possible two letter combinations.¹⁰⁸ These are called “The two hundred and thirty-one Gates.”¹⁰⁹ Two hundred and thirty-one units are in forward order, indicating kindness, and two hundred and thirty-one units are in reverse order, indicating judgment.¹¹⁰
 
 footnotes:
 ¹⁰⁸ These two letter combinations are the primary foundational roots of the Hebrew language. However, for actual language to occur there must be three letter roots. Being that almost all words in the Hebrew language are made up of three letter roots, we see that the two letter combinations are the “Roots of the roots.”
-¹⁰⁹ RALA She’arim
+¹⁰⁹ RALA She’arim-רל״א שערים; See at length in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 3.
 ¹¹⁰ See GRA on Sefer Yetzirah. Also see VaYakhel Moshe.
 
 
@@ -1741,7 +1739,7 @@ and *Yechidah* to *Keter*.
 [ק] והנה שלש ספירות ראשונות, עיקר הנהגתם בגלוי יהי' לעולם הבא. ועולם הזה, עיקר הנהגתו מתנהג על פי שבעה התחתונות (שהם חג"ת נהי"מ). לכן יש הרבה דברים שהם שבעה נגד שבעה הנ"ל (ומבוארים בספר יצירה פ"ד ע"ש, וביאור הגר"א ז"ל ע"ש). ושבעה דברים באים מהנהגת השבעה הנ"ל, והם: חכמה מחסד, עושר מגבורה, זרע מתפארת, חיים מנצח, ממשלה מהוד, שלום מיסוד, וחן ממלכות.
 
 
-100. There are many units of seven which correspond to the seven lower *Sefirot* through which the world is conducted.¹¹¹ (The three upper *Sefirot*¹¹², *Binah*, and *Da’at* (*ChaBa”D*). being presently concealed);
+100. There are many units of seven which correspond to the seven lower *Sefirot* through which the world is conducted.¹¹¹ (The three upper *Sefirot*¹¹² being presently concealed);
 *Chesed* corresponds to Wisdom
 *Gevurah* to Wealth,
 *Tiferet* to Offspring,
@@ -1752,7 +1750,7 @@ and *Malchut* to Grace.
 
 footnotes:
 ¹¹¹ Sefer Yetzirah, Chapter 4 and commentary of GRA there.
-¹¹² Chochmah
+¹¹² Chochmah, Binah, and Da’at (ChaBa”D).
 
 
 ###### The Beginning of Wisdom 4:4
@@ -2008,7 +2006,7 @@ footnotes:
 
 112. Another aspect of the *Sefirot* is that of “Enclothing” (*Heetlabshoot-*התלבשות), whereby one conduct is concealed in and acts through a second conduct, which is the external expression of the inner, motivating one. The revealed conduct is considered to be the garment of the conduct concealed within it. Scripture thus states,¹³⁴ “Good is a revealed rebuke coming from a hidden love,”¹³⁵ for example, a father who punishes or disciplines his child does so out of great love of the child and for his ultimate betterment, by correcting the negative characteristics he sees in him. If he did not care for the child, he would not be moved to discipline him. However, to the casual observer it may seem to be cruel. In such a case, the love and kindness of the father is enclothed, so to speak, within the external expression of punishment and discipline.
 
-112B. Sometimes in *HaShem’s-*יהו"ה relationship to Israel, the conduct of kindness is enclothed in that of judgment, for their ultimate good, as Scripture states,¹³⁶ “As a man chastens his son, so does the *HaShem-*יהו"ה your God chasten you.” So too, concerning the suffering of the righteous,¹³⁷ the sages stated,¹³⁸ “It is good for the righteous that [*HaShem*] does not countenance [their transgressions] in this world.” Scripture describes punishment as the concealment of *HaShem’s-*יהו"ה countenance, as it is written,¹³⁹ “I shall surely conceal my countenance on that day.”¹⁴⁰ kindness, which is the inner, motivating force, is concealed by judgement, which is expressed in its stead.
+112B. Sometimes in *HaShem’s-*יהו"ה relationship to Israel, the conduct of kindness is enclothed in that of judgment, for their ultimate good, as Scripture states,¹³⁶ “As a man chastens his son, so does the *HaShem-*יהו"ה your God chasten you.” So too, concerning the suffering of the righteous,¹³⁷ the sages stated,¹³⁸ “It is good for the righteous that [*HaShem*] does not countenance [their transgressions] in this world.” Scripture describes punishment as the concealment of *HaShem’s-*יהו"ה countenance, as it is written,¹³⁹ “I shall surely conceal my countenance on that day.”¹⁴⁰
 
 footnotes:
 ¹³⁴ Proverbs 27:5
@@ -2017,7 +2015,7 @@ footnotes:
 ¹³⁷ See #10
 ¹³⁸ Talmud Bavli, Yoma 87a
 ¹³⁹ Deuteronomy 31:18
-¹⁴⁰ The deeper meaning of this verse is, “I shall surely conceal my inner aspect (Panim-פנים) on that day.” This signifies that HaShem’s
+¹⁴⁰ The deeper meaning of this verse is, “I shall surely conceal my inner aspect (Panim-פנים) on that day.” This signifies that HaShem’s kindness, which is the inner, motivating force, is concealed by judgement, which is expressed in its stead.
 
 
 ###### The Beginning of Wisdom 5:7
@@ -2080,12 +2078,12 @@ footnotes:
 116. Kabbalah speaks of three kinds of light;
 The first is revelation which is beyond grasp and cannot be contained within the vessel. It, therefore, is described as encompassing the vessel from a distance and is called, “Direct encompassing light” (*Ohr Makif HaYashar-*אור מקיף הישר).
 The second is that light which is grasped and contained within the vessel. It is called, “Inner Light” (*Ohr Pnimi-*אור פנימי).
-The final light is called, “Rebounding encompassing light,” (*Ohr Makif HaChozer-*אור מקיף החוזר) in that it enters the vessel but cannot be contained within it, due to the limitations of the vessel.¹⁴⁴ This light therefore rebounds and encompasses the vessel¹⁴⁵-Inner Light, whereas that which is beyond human understanding is called *Ohr Makif*-Encompassing Light. For example, *Keter*, which is the underlying, motivating force in Creation, contains all three categories of light. That which we understand of *Keter*, i.e., that *HaShem’s* ultimate intent is good and benefits all, is *Ohr Pnimi* – the Inner Light. The increased perception and revelation of *Keter* as it will be in the coming world is *Ohr Makif HaChozer*-אור מקיף החוזר-The Rebounding Encompassing Light. *HaShem’s* ultimate and essential purpose for the creation of the world, however, is unknowable and is called, “The Direct Encompassing Light. closely.¹⁴⁶-אור ממלה-The Filling Light, is the light of *HaShem*-יהו״ה, blessed is He, which fills all worlds, whereas *Ohr Sovev-*אור סובב-The Surrounding Light is the transcendent light of *HaShem*-יהו״ה that surrounds all worlds.
+The final light is called, “Rebounding encompassing light,” (*Ohr Makif HaChozer-*אור מקיף החוזר) in that it enters the vessel but cannot be contained within it, due to the limitations of the vessel.¹⁴⁴ This light therefore rebounds and encompasses the vessel¹⁴⁵ closely.¹⁴⁶
 
 footnotes:
 ¹⁴⁴ Klach Pitchei Chochmah, Petach 28.
-¹⁴⁵ That which may be grasped by human intellect is called Ohr Pnimi
-¹⁴⁶ In the larger scheme, there also are two categories of light: Ohr Memalleh
+¹⁴⁵ That which may be grasped by human intellect is called Ohr Pnimi-Inner Light, whereas that which is beyond human understanding is called Ohr Makif-Encompassing Light. For example, Keter, which is the underlying, motivating force in Creation, contains all three categories of light. That which we understand of Keter, i.e., that HaShem’s ultimate intent is good and benefits all, is Ohr Pnimi – the Inner Light. The increased perception and revelation of Keter as it will be in the coming world is Ohr Makif HaChozer-אור מקיף החוזר-The Rebounding Encompassing Light. HaShem’s ultimate and essential purpose for the creation of the world, however, is unknowable and is called, “The Direct Encompassing Light.
+¹⁴⁶ In the larger scheme, there also are two categories of light: Ohr Memalleh-אור ממלה-The Filling Light, is the light of HaShem-יהו״ה, blessed is He, which fills all worlds, whereas Ohr Sovev-אור סובב-The Surrounding Light is the transcendent light of HaShem-יהו״ה that surrounds all worlds.
 
 
 ###### The Beginning of Wisdom 5:11
@@ -2124,9 +2122,6 @@ footnotes:
 ולכן מבואר בעץ חיים שער השמות פ"ג על כל אחד מהחמשה בחינות הנ"ל, ג' מיני אור, ושני בחינות כלי – פנימי וחיצון, על כל אחד שם בפני עצמו, ועיי"ש.
 
 
-El GR"A (Gaon de Vilna) aplica este principio a la relación entre las tres Sefirot superiores y las siete Sefirot inferiores de Zeir Anpin y Nukvah. Debido a que los discernimientos comienzan a surgir en Binah, su luz puede revestirse dentro de las siete Sefirot inferiores como una luz interna (Ohr Pnimi - אור פנימי). No obstante, debido a las limitaciones de las vasijas receptoras (en lugar de alguna limitación en Binah en sí misma), solo una fracción de su luz se reviste en ellas. Dado que Chochmah no es tan absolutamente bondadosa y misericordiosa como Keter, su luz puede penetrar las vasijas momentáneamente, pero rebota instantáneamente debido a su incapacidad para comprenderla. Por lo tanto, representa la Luz Envolvente que Rebota (Ohr Makif Hachozer - אור מקיף החוזר). Keter es una bondad y misericordia absoluta e incondicional, y por lo tanto representa la luz envolvente directa (Ohr Makif Hayashar - אור מקיף הישר). No puede ser comprendida en absoluto dentro de las siete Sefirot inferiores y, como tal, está más allá de la comprensión y es sumamente oculta.
-
-
 
 ## Chapter 6
 
@@ -2140,12 +2135,12 @@ El GR"A (Gaon de Vilna) aplica este principio a la relación entre las tres Sefi
 
 
 **(The world of *Tohu*-Chaos, the world of *Tikkun-*Repair, the connection of the three upper *Sefirot* with the seven lower ones, *Yisroel Saba*, *Tevunah*, the seven Repairs, and the thirteen Repairs of the Beard.)**
-119. The Sages noted,¹⁴⁹ – Genesis 1:1). “At first the world was created through the attribute of Judgment. He saw that the world could not withstand this so He joined¹⁵⁰-שיתוף (Joining), in which two conducts act in partnership, thus tempering each other. the attribute of Mercy to it.” For this reason, the Torah begins with the name *Eloh”im*-אלהי״ם, signifying Judgment, and only later, in order to soften its nature¹⁵¹אלהי״ם. This is indicated by the fact that the numerical value of the word for nature-*HaTeva*-הטבע is 86, which is the same numerical value as the name *Eloh”im*-אלהי"ם. See at greater length in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of His Title (*Shaar HaKinuy*). the name *HaShem-*יהו"ה, which signifies mercy is used, as is written “On the day that *HaShem-*יהו"ה God-אלהי״ם made Earth and Heaven.” The primary and fixed nature of the world is that of Judgment, since it was originally created through this attribute. Mercy, however, is added to the world to soften its natural harshness in accordance to the degree of man’s righteousness. Conversely, to the degree of his transgressions, it is withdrawn, resulting in a regression to its primary nature.
+119. The Sages noted,¹⁴⁹ “At first the world was created through the attribute of Judgment. He saw that the world could not withstand this so He joined¹⁵⁰ the attribute of Mercy to it.” For this reason, the Torah begins with the name *Eloh”im*-אלהי״ם, signifying Judgment, and only later, in order to soften its nature¹⁵¹ the name *HaShem-*יהו"ה, which signifies mercy is used, as is written “On the day that *HaShem-*יהו"ה God-אלהי״ם made Earth and Heaven.” The primary and fixed nature of the world is that of Judgment, since it was originally created through this attribute. Mercy, however, is added to the world to soften its natural harshness in accordance to the degree of man’s righteousness. Conversely, to the degree of his transgressions, it is withdrawn, resulting in a regression to its primary nature.
 
 footnotes:
-¹⁴⁹ See Rashi to the first verse in the Torah (Bereshit
-¹⁵⁰ This is the concept of Shitoof
-¹⁵¹ The nature of the world is generally severe since its source is in the Divine name Eloh”im-
+¹⁴⁹ See Rashi to the first verse in the Torah (Bereshit – Genesis 1:1).
+¹⁵⁰ This is the concept of Shitoof-שיתוף (Joining), in which two conducts act in partnership, thus tempering each other.
+¹⁵¹ The nature of the world is generally severe since its source is in the Divine name Eloh”im-אלהי״ם. This is indicated by the fact that the numerical value of the word for nature-HaTeva-הטבע is 86, which is the same numerical value as the name Eloh”im-אלהי"ם. See at greater length in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 1, The Gate of His Title (Shaar HaKinuy).
 
 
 ###### The Beginning of Wisdom 6:2
@@ -2157,7 +2152,7 @@ footnotes:
  [השמטה: ומה שכתבנו, שבתחלה יצאה הנהגה בבחינת שם ב"ן, הדין, שעלי' אמרו חז"ל – ראה שאין העולם מתקיים וכו', עליהם מרומז הפרשה (בפרשת וישלח): "ואלה המלכים אשר מלכו בארץ אדום" וכו', (אדום רומז לדין – כידוע שמראה הלבן מורה על חסד, והאדום מורה על דין), בלע בן בעור – הוא דעת, יובב וחושם – הם חסד וגבורה, הדד בן בדד – הוא תפארת, שמלה – הוא נצח, שאול – הוא הוד, בעל חנן בן עכבור – הוא יסוד, הדר – הוא עטרת היסוד, בחינת מלכות, והוא גם כן בחינת שם מ"ה, שהוא התיקון שיצא אחר כך, כמו שאמרו: שאחר כך שיתף עמו מדת הרחמים, ואז הי' התיקון. ולכן, לא כתיב בהדר הנ"ל מיתה כלל. וכמו שאמרו: ראה שאין העולם מתקיים בהנהגת הדין, לכן נאמר עליהם בדרך משל 'וימת', וכמו שפירש באדרא רבא זוהר נשא דף קל"ה ע"ב ע"ש, שהכוונה שנתבטל ההנהגה במקצת, אך לא לגמרי, ורק היתה במדרגה יותר נמוכה. וז"ל שם: אתבטלו ואסתלקו מההוא תיקונא כו', ולא אתבטלו לגמרי, אלא כל מאן דנחית מדרגא קדמאה דהוה קם ביה [נקרא מיתה], עכ"ל שם. וכוונתו למה שדרשו בזוהר (שמות י"ט ב') האי קרא: "וימת מלך מצרים", על שר של מצרים (כפירוש הגר"א ז"ל). ונתבארו ענין המלכים הנ"ל באריכות רב, בפירוש הגר"א ז"ל לספרא דצניעותא פ"א ע"ש. וכן בענין האדם, כשאבד מדרגת הרוחניות שלו, שאינו משיג ברוחניות כל כך, נקרא גם כן מיתה, כמו שכתוב בזוהר משפטים דף רט"ז ע"ב ע"ש באריכות. ועיין עוד בספר פתחי חכמה ודעת דף כ"ד ע"ב, שבחינת הסתלקות – בחינה שאנו קוראין אותה פנימיות מן הבחינה שנקראת חיצוניות – נקרא זאת בדרך משל מיתה (שהפנימיות נמשל לנשמה והחיצוניות נמשל לגוף, ופירוד שלהם כפירוד הנשמה מן הגוף וכנ"ל). ולכן כשההנהגה במדרגה נמוכה, שאין בחינה עליונה מתלבשת בה, נמשל על דרך הנ"ל. והכל בדרך משל הוא, וכנ"ל. עד כאן השמטה.]
 
 
-120. As explained previously the name of *Ban*-ב״ן-52 (יו״ד ה״ה ו״ו ה״ה), indicates absolute judgment, and the name of *Mah*-45 (יו״ד ה״א וא״ו ה״א), indicates mercy. As such the *Sefirot* were first ordered through this aspect of *Ban*-ב״ן-52. Because the conduct of judgment, in and of itself, could not bring about *HaShem’s-*יהו"ה ultimate intent in creation, flaws resulted.¹⁵²), that making man a free agent though the creation of free choice between good and evil. These flaws are described as the shattering and fall of the vessels.¹⁵³) took place because of the inherent incompatibility of the sefirot of Tohu, in that each was absolute in its characteristic and therefore unsympathetic to the others. Because of this one quality could not coexist with the other. This stage of creation is referred to as the World of *Nekudim*-Points or *Tohu*-Chaos, during which the light and revelation intended for the ultimate good, was withdrawn. This is alluded to in the verse,¹⁵⁴ “And these are the kings that reigned in the land of Edom before there reigned any king of the Children of Israel.”¹⁵⁵ *Edom* (“red”),¹⁵⁶ indicates Judgment, alluding to the named of *Ban*-ב״ן-52, the World of *Tohu-*Chaos. Each of the kings of Edom indicates one of the *Sefirot* of Tohu as follows;
+120. As explained previously the name of *Ban*-ב״ן-52 (יו״ד ה״ה ו״ו ה״ה), indicates absolute judgment, and the name of *Mah*-45 (יו״ד ה״א וא״ו ה״א), indicates mercy. As such the *Sefirot* were first ordered through this aspect of *Ban*-ב״ן-52. Because the conduct of judgment, in and of itself, could not bring about *HaShem’s-*יהו"ה ultimate intent in creation, flaws resulted.¹⁵² These flaws are described as the shattering and fall of the vessels.¹⁵³ This stage of creation is referred to as the World of *Nekudim*-Points or *Tohu*-Chaos, during which the light and revelation intended for the ultimate good, was withdrawn. This is alluded to in the verse,¹⁵⁴ “And these are the kings that reigned in the land of Edom before there reigned any king of the Children of Israel.”¹⁵⁵ *Edom* (“red”),¹⁵⁶ indicates Judgment, alluding to the named of *Ban*-ב״ן-52, the World of *Tohu-*Chaos. Each of the kings of Edom indicates one of the *Sefirot* of Tohu as follows;
 Bela ben Beor – *Daat*
 Yovav & Chusham – *Chesed* & *Gevurah*
 Hadad ben Badad – *Tiferet*
@@ -2168,8 +2163,8 @@ and Hadar – *Malchut*
 Concerning each of these kings (with the exception of Hadar,) Scripture speaks of their demise, thus alluding to the shattering of their vessels. This was not the case with Hadar – *Malchut*, for at that stage the attributes of Mercy, alluded to by the name of *Mah-*מ״ה-45, was introduced in order to bring about the eventual *Tikkun* – Repair. What is meant here by death is not a total cessation but rather a descent to a lesser state of being as explained in the Zohar, Idra Rabba,¹⁵⁷ “They were nullified and withdrew from that state of being, not that they were totally nullified, but rather, whenever there is a descent from a higher level to a lower level, it is considered to be like death.” This concept is also explained in Zohar¹⁵⁸ on the verse “And the king of Egypt died.” Such is also the case whenever a person falls from his level of spiritual awareness.¹⁵⁹ This concept of death applies when an inner aspect is withdrawn from an external one, the inner aspect symbolizing the soul and the external one symbolizing the body. Therefore, when a conduct descends to a lower level, within which the higher aspect is no longer enclothed, it is considered to be similar to death.¹⁶⁰
 
 footnotes:
-¹⁵² The resulting flaws were not accidental but were, rather, intentional, in order to bring about the side that is the opposite of good (Sitra Achara
-¹⁵³ The “shattering of the vessels” (Shevirat HaKeilim
+¹⁵² The resulting flaws were not accidental but were, rather, intentional, in order to bring about the side that is the opposite of good (Sitra Achara), that making man a free agent though the creation of free choice between good and evil.
+¹⁵³ The “shattering of the vessels” (Shevirat HaKeilim) took place because of the inherent incompatibility of the sefirot of Tohu, in that each was absolute in its characteristic and therefore unsympathetic to the others. Because of this one quality could not coexist with the other.
 ¹⁵⁴ Genesis 37:31-39.
 ¹⁵⁵ Klach Pitchei Chochmah, Petach 36-55.
 ¹⁵⁶ The Divine attributes are symbolized by specific colors; red for judgment, white for kindness etc.
@@ -2252,10 +2247,10 @@ footnotes:
 [קכו] וחסד, גבורה, תפארת של התבונה הנ"ל, שהוא מלכות דבינה הנ"ל, נעשה בבחינת אור חוזר על הכלי, שכתבנו למעלה וכנ"ל. והם שלשה בכללות עשר גם כן, ועל זה מורה אות למ"ד. והארבעה ראשונות של התבונה הנ"ל: כתר, חכמה, בינה, דעת, של התבונה – היא בבחינת אור מקיף מרחוק וכנ"ל, והם ארבעים בכללות כנ"ל, עליהם מורה אות מ"ם. הרי שלשה בחינות הנ"ל המה צל"ם. (עיין קל"ח פתחי חכמה סימן קכ"ז, קכ"ט).
 
 
-126. *Chesed*, *Gevurah*, and *Tiferet* of *Tevunah* become an *Ohr Chozer-*Rebounding encompassing light, relative to *Zeir Anpin*. They too consist of ten subdivisions totaling 30, the numerical value of the letter *Lamed*-ל. The four upper *Sefirot* of *Tevunah*; *Keter*, *Chochmah*, *Binah*, and *Daat*, are *Ohr Yashar*- a direct encompassing light from a distance, in relation to *Zeir Anpin*, which consists of a total of 40 subdivisions, the numerical value of the letter *Mem*-ם. All these aspects together make up the word¹⁶⁵-צלם) of God.” “Image-*Tzelem*-צלם.”¹⁶⁶
+126. *Chesed*, *Gevurah*, and *Tiferet* of *Tevunah* become an *Ohr Chozer-*Rebounding encompassing light, relative to *Zeir Anpin*. They too consist of ten subdivisions totaling 30, the numerical value of the letter *Lamed*-ל. The four upper *Sefirot* of *Tevunah*; *Keter*, *Chochmah*, *Binah*, and *Daat*, are *Ohr Yashar*- a direct encompassing light from a distance, in relation to *Zeir Anpin*, which consists of a total of 40 subdivisions, the numerical value of the letter *Mem*-ם. All these aspects together make up the word¹⁶⁵ “Image-*Tzelem*-צלם.”¹⁶⁶
 
 footnotes:
-¹⁶⁵ Genesis 1:27 – “He created him in the image (Tzelem
+¹⁶⁵ Genesis 1:27 – “He created him in the image (Tzelem-צלם) of God.”
 ¹⁶⁶ Klach Pitchei Chochmah, Petach 127-128.
 
 
@@ -2267,12 +2262,12 @@ footnotes:
 [קכז] ובאשר האדם בעניניו וטבעיו נברא באופן שרומז על ההנהגות שלמעלה, וגם בו בנשמתו יש שלשה חלקים הנ"ל: מה שהוא בתוך גופו, ומה שהוא מקיף עליו מקרוב, ומה שהוא עליו מקיף מרחוק, וכמו שיתבאר בס"ד לקמן (פרק ט סעיף כ"ז וכ"ח) – בשלשה חלקים: נשמה, יחידה, חי', ולכן כתוב עליו: בצל"ם אלקים עשה את האדם, שבו השלשה בחינות צל"מ הנ"ל. ונדרש גם בהנהגות בשמות הדברים שיש כנגדם באדם, וכמו שכתבנו למעלה. (ועיין בהתחלת ספר נפש החיים בההגה הארוכה אשר שם ע"ש).
 
 
-127. In that man’s nature and characteristics were created in a manner that hints at the supernal conducts, his soul consists of three components corresponding to *Tzelem-*צלם; The *Neshama* which is enclothed within him, the *Chayah* which encompasses above him closely, and the *Yechidah* which encompasses above him at a distance.¹⁶⁷ This is the meaning of the verse “God made man in his Image- *Tzelem-*צלם.” Kabbalah sometimes refers to the corresponding supernal conducts by these¹⁶⁸ names.¹⁶⁹, *Ru’ach*, *Neshamah*, *Chayah*, and the *Yechidah* essence). However, they are divided into the above three categories, with the *Nefesh*, *Ru’ach* and *Neshamah* being enclothed within him, the *Chayah* which encompasses him closely (*Makif HaKarov*), and the *Yechidah* which encompasses above him at a distance (*Makif HaRachok*).
+127. In that man’s nature and characteristics were created in a manner that hints at the supernal conducts, his soul consists of three components corresponding to *Tzelem-*צלם; The *Neshama* which is enclothed within him, the *Chayah* which encompasses above him closely, and the *Yechidah* which encompasses above him at a distance.¹⁶⁷ This is the meaning of the verse “God made man in his Image- *Tzelem-*צלם.” Kabbalah sometimes refers to the corresponding supernal conducts by these¹⁶⁸ names.¹⁶⁹
 
 footnotes:
 ¹⁶⁷ See Chapter 9:208-209.
 ¹⁶⁸ See Nefesh HaChaim, footnote on page 1.
-¹⁶⁹ As mentioned before, the soul actualy consists of 5 primary levels (Nefesh
+¹⁶⁹ As mentioned before, the soul actualy consists of 5 primary levels (Nefesh, Ru’ach, Neshamah, Chayah, and the Yechidah essence). However, they are divided into the above three categories, with the Nefesh, Ru’ach and Neshamah being enclothed within him, the Chayah which encompasses him closely (Makif HaKarov), and the Yechidah which encompasses above him at a distance (Makif HaRachok).
 
 
 ###### The Beginning of Wisdom 6:10
@@ -2283,11 +2278,11 @@ footnotes:
 [קכח] והנה, כל זה אם התחתונים זוכים הרבה. אך אם התחתונים אינם זוכים, אז בא שיתוף הרחמים, היינו בחינת הבינה בהנהגת הז"א רק חלק מיעוט – היינו שנאמר רק חלק עשירית מהתבונה הנ"ל – היינו מלכות שבתבונה הנ"ל, היא משתתפת בהנהגת הז"א, וגם היא מתחלקת על הבחינות הנ"ל צל"מ וכנ"ל. ואז היא נקראת תבונה שניה. (ועיין קל"ח פתחי חכמה סימן קכ"ח וקכ"ט).
 
 
-128. When mankind is meritorious, there is a *Shituf-*Joining of *Tevunah* itself with *Zeir Anpin*. However, when this is not the case, only *Malchut* of *Tevunah*, which is its tenth part, joins *Zeir Anpin*. This is considered to be a distinct *Partzuf*-Stature and is called the Second *Tevunah*¹⁷⁰ (תבונה שניה).¹⁷¹ of *Malchut* of *Binah*
+128. When mankind is meritorious, there is a *Shituf-*Joining of *Tevunah* itself with *Zeir Anpin*. However, when this is not the case, only *Malchut* of *Tevunah*, which is its tenth part, joins *Zeir Anpin*. This is considered to be a distinct *Partzuf*-Stature and is called the Second *Tevunah*¹⁷⁰ (תבונה שניה).¹⁷¹
 
 footnotes:
 ¹⁷⁰ Klach Pitchei Chochmah, Petach 128-129
-¹⁷¹ Malchut
+¹⁷¹ Malchut of Malchut of Binah
 
 
 ###### The Beginning of Wisdom 6:11
@@ -2309,10 +2304,10 @@ footnotes:
 [קל] וכשיש עוד זכות, אז גם מחכמה בא השיתוף להנהגת הז"א, הכל כנ"ל אצל בינה, ומלכות דחכמה משתתפת בו, על דרך שכתבנו בתבונה. ונקרא מלכות דחכמה גם כן שם בפני עצמו, ישראל סבא. ובמדרגה טובה משתתף כל המלכות דחכמה, היינו כל הישראל סבא על דרך שלשה בחינות הנ"ל – פנימי, ושני מקיפין כנ"ל, שהם שלשה בחינות צל"מ כנ"ל. וכשלא זוכין ובא במדרגה נמוכה, בא השיתוף רק מלכות דישראל סבא הנ"ל, ונקרא ישראל סבא שני. והכל על דרך שכתבנו בתבונה שניה של בינה – גם כן בשלשה בחינות הנ"ל וכנ"ל. ופשוט ששיתוף החכמה הוא יותר במעלה מבינה כנ"ל, ונצרך לזכות יותר.
 
 
-130. If mankind achieves greater merit, then a Joining-*Shituf*is affected between the level of *Malchut* of *Chochmah*, and *Zeir Anpin*. This too becomes a distinct *Partzuf* called *Yisrael Saba* (ישראל סבא), and similar to *Tevunah*, joins in an aspect of *Tzelem-*צלם*,*that is, one inner light and two encompassing ones. But when mankind is not so meritorious, only the *Malchut* of *Yisroel Saba*influences *Zeir Anpin*. This is called the Second *Yisroel Saba* (ישראל סבא שני),¹⁷² of *Malchut* of *Chochmah*. and also influences *Zeir Anpin* through the three aspects of *Tzelem-*צלם. Certainly, the influence of *Chochmah* is higher than that of *Binah* and requires greater merit.
+130. If mankind achieves greater merit, then a Joining-*Shituf*is affected between the level of *Malchut* of *Chochmah*, and *Zeir Anpin*. This too becomes a distinct *Partzuf* called *Yisrael Saba* (ישראל סבא), and similar to *Tevunah*, joins in an aspect of *Tzelem-*צלם*,*that is, one inner light and two encompassing ones. But when mankind is not so meritorious, only the *Malchut* of *Yisroel Saba*influences *Zeir Anpin*. This is called the Second *Yisroel Saba* (ישראל סבא שני),¹⁷² and also influences *Zeir Anpin* through the three aspects of *Tzelem-*צלם. Certainly, the influence of *Chochmah* is higher than that of *Binah* and requires greater merit.
 
 footnotes:
-¹⁷² Malchut
+¹⁷² Malchut of Malchut of Chochmah.
 
 
 ###### The Beginning of Wisdom 6:13
@@ -2373,12 +2368,12 @@ footnotes:
 [קלה] והנה כתיב: "ועתה יגדל נא כח ה'" כו'. שכשהשם יתברך עושה חסד ונסים וטוב בעולם, מקרי שכחו נתגדל כביכול, לפי שכל מה שאנו מדברים בו, הוא הכל לפי פעולותיו וכנ"ל ע"ש. וכשח"ו הוא מתנהג בדין ובהסתר פנים, כביכול נקרא שאין שמו נתגדל ח"ו אז, ונקרא בדרך משל קטנות ח"ו (ולזה רומז האדם בקטנותו). וכשבא השראת ושיתוף הבינה לבד, נקרא גדלות ראשון. וכשבא גם שיתוף והתלבשות החכמה, נקרא גדלות שני. (עיין קל"ח פתחי חכמה סימן קכ"ט).
 
 
-135. It is written,¹⁷⁵ “May the power of the Lord-*Adonai-*אדנ"י be magnified.” When *HaShem-*יהו"ה, blessed is He, influences kindness, miracles and goodness towards the world, this is considered to be a magnification of his power and Lordship-*Adonai-*אדנ"י, since we only speak of His actions, as mentioned before. Conversely, when He conducts the world with severity and withholds His influence and revelation, His name is not magnified, but is rather diminished. This is called *Katnut*-Smallness or Immaturity. (This is symbolized by the stages of childhood in human development.) When *Binah* joins and influences the world, it is called *Gadlut Rishon*-The First or Initial Maturation and when there is a further joining and influence of *Chochmah*, it is called¹⁷⁶ *Gadlut Sheini*-The Second or Greater Maturation.¹⁷⁷) which adds to his maturity. This is called (*Gadlut Rishon*) Beginning maturity. Afterwards, he is influenced by the father (*Chochmah*) in Torah and mitzvoth, to bring him to the point of full maturity and responsibility, as a mature adult (*Gadlut*).
+135. It is written,¹⁷⁵ “May the power of the Lord-*Adonai-*אדנ"י be magnified.” When *HaShem-*יהו"ה, blessed is He, influences kindness, miracles and goodness towards the world, this is considered to be a magnification of his power and Lordship-*Adonai-*אדנ"י, since we only speak of His actions, as mentioned before. Conversely, when He conducts the world with severity and withholds His influence and revelation, His name is not magnified, but is rather diminished. This is called *Katnut*-Smallness or Immaturity. (This is symbolized by the stages of childhood in human development.) When *Binah* joins and influences the world, it is called *Gadlut Rishon*-The First or Initial Maturation and when there is a further joining and influence of *Chochmah*, it is called¹⁷⁶ *Gadlut Sheini*-The Second or Greater Maturation.¹⁷⁷
 
 footnotes:
 ¹⁷⁵ Numbers 14:17
 ¹⁷⁶ Klach Pitchei Chochmah, Petach 129.
-¹⁷⁷ A small child lacks a mature intellect and therefore is chiefly motivated by his emotions. The first influence upon the child is from the mother (Binah
+¹⁷⁷ A small child lacks a mature intellect and therefore is chiefly motivated by his emotions. The first influence upon the child is from the mother (Binah) which adds to his maturity. This is called (Gadlut Rishon) Beginning maturity. Afterwards, he is influenced by the father (Chochmah) in Torah and mitzvoth, to bring him to the point of full maturity and responsibility, as a mature adult (Gadlut).
 
 
 ###### The Beginning of Wisdom 6:18
@@ -2423,11 +2418,11 @@ footnotes:
 [קלח] ומה שאמרנו, שגם מן הנהגת הכתר משתתף להנהגת הז"א אחר התיקון, הנה נאמר בכתר אחר התיקון שני מיני תיקונים. והיינו, כי לעיל (פרק ב סעיף י') כתבנו שבהנהגת הכתר נדרש תלת רישין, שהם שורש החסד, והדין, והרחמים. ועיקרם תרין רישין, שהם כתר שבכתר – שנקרא גלגלתא רישא חדא, וחכמה שבכתר – שנקרא מוחא רישא תנינא. ולהגר"א ז"ל, היא מבחינת חכמה ובינה שבכתר.
 
 
-138. *Keter* also influences *Zeir Anpin* through its two heads,¹⁸⁶ has three heads corresponding to *Chessed*-Kindness, *Din*-Judgment and *Rachamim*-Mercy, but two of them are considered to be more essential. (See chapter 2:10-12) *Keter* of *Keter* which is the *Gulgalta-*Skull, and *Chochmah* of *Keter* which is the *Mocha*-Brain.¹⁸⁷ and *Binah* of *Keter*.
+138. *Keter* also influences *Zeir Anpin* through its two heads,¹⁸⁶ *Keter* of *Keter* which is the *Gulgalta-*Skull, and *Chochmah* of *Keter* which is the *Mocha*-Brain.¹⁸⁷
 
 footnotes:
-¹⁸⁶ Actually, Keter
-¹⁸⁷ According to the GR’A this influence comes from Chochmah
+¹⁸⁶ Actually, Keter has three heads corresponding to Chessed-Kindness, Din-Judgment and Rachamim-Mercy, but two of them are considered to be more essential. (See chapter 2:10-12)
+¹⁸⁷ According to the GR’A this influence comes from Chochmah and Binah of Keter.
 
 
 ###### The Beginning of Wisdom 6:21
@@ -2445,11 +2440,11 @@ footnotes:
 4. The White Hair of the Head-*Amar Nakki*
 5. The Primal Desire or Will-*Ra'ava D'Ra'avin* (which is revealed in prayer) and is also called "The Forehead of Will"-*Metzach Ratzon*
 6. Conscious Supervision-*Ashgacha P'Kicha-*Also called- The Eye-*Aiyna*
-7. The Two Nostrils-*Trayn Nukvin D'Pardashka*- Also called- The Nose-*Chutmah.*¹⁸⁸ but, rather, counts each nostril separately.
+7. The Two Nostrils-*Trayn Nukvin D'Pardashka*- Also called- The Nose-*Chutmah.*¹⁸⁸
 All these terms indicate types of influences¹⁸⁹ from *Keter* of *Keter* and, as such, are exceedingly hidden. They are collectively called The Seven of The Skull-*Shiva D'Gulgalta*.
 
 footnotes:
-¹⁸⁸ The GRA does not enumerate Talla D’Bedulcha
+¹⁸⁸ The GRA does not enumerate Talla D’Bedulcha but, rather, counts each nostril separately.
 ¹⁸⁹ GRA to Sifra D’tzniuta.
 
 
@@ -2465,22 +2460,22 @@ footnotes:
 1. *E-L* – Benevolent G-d
 2. *Rachum* – Compassionate
 3. *V'Chanun* – and Gracious
-4. *Erech* – Long (slow)¹⁹¹-Long Suffering (slow to anger), is counted as two, as stated in Talmud Bavli, Bava Kama 50b, “Long suffering to the righteous, as well as to the wicked.”
+4. *Erech* – Long (slow)¹⁹¹
 5. *Apayim* – Suffering (to anger)
 6. *V'Rav Chessed* – and Abounding in Kindness
 7. *V'Emet* – and Truth
-8. *Notzer Chesed* – He Preserves Kindness¹⁹²-He preserves kindness for two thousand generations, is also counted as two.
+8. *Notzer Chesed* – He Preserves Kindness¹⁹²
 9. *L'Alaphim* – for two thousand generations
 10. *Noseh Avon* – Pardoning Iniquity
 11. *VaPeshah* – and Transgression
 12. *V'Chata'a* – and Sin
-13. *V'Nakeh*¹⁹³-He preserves kindness, is a higher level than *V’Nakeh*- and HE cleanses, since there, kindness is stated explicitly, whereas here, the shortcoming of the recipient of kindness are recognized. Therefore, *V’Nakeh* only applies to the penitent. – and He Cleanses.
+13. *V'Nakeh*¹⁹³ – and He Cleanses.
 
 footnotes:
 ¹⁹⁰ See Exodus 34:6-7.
-¹⁹¹ Erech Apayim
-¹⁹² Notzer Chesed L’Alalaphim
-¹⁹³ From here we see that Notzer Chesed
+¹⁹¹ Erech Apayim-Long Suffering (slow to anger), is counted as two, as stated in Talmud Bavli, Bava Kama 50b, “Long suffering to the righteous, as well as to the wicked.”
+¹⁹² Notzer Chesed L’Alalaphim-He preserves kindness for two thousand generations, is also counted as two.
+¹⁹³ From here we see that Notzer Chesed-He preserves kindness, is a higher level than V’Nakeh- and HE cleanses, since there, kindness is stated explicitly, whereas here, the shortcoming of the recipient of kindness are recognized. Therefore, V’Nakeh only applies to the penitent.
 
 
 ###### The Beginning of Wisdom 6:23
@@ -2681,14 +2676,11 @@ Formation – *Yetzirah –*יצירה
 Action – *Asiyah –*עשיה.
 The first and highest of the created worlds is *Briyah*, since *Atzilut*, being an emanation of Godliness is an extension of Him, in a sense, like the light of a luminary relative to its source in the luminary. The world of *Briyah* is feminine relative to *Atzilut*.²¹² Before the sin of Adam, the two were in a state of *Zivug*, which is the union of the male and female aspects, in which the one gives and the other receives. Adam’s sin resulted in their separation. This is the meaning of the statement in Zohar that the *Matronita* separated from her husband.
 
-152b. *Briyah* is called *Matronita* – Mother, since it is the highest and first of the created worlds that issue from her. Similarly, the Torah often compares the relationship of *HaShem-*יהו"ה and the Jewish people to that of man and wife.²¹³ is *Atzilut* – *Yod-*י
-The seat of *Binah* is *Briyah* – *Heh-*ה
-The seat of *Zeir Anpin* is *Yetzirah* – Vav-ו
-The seat of *Nukva* is in *Asiyah* – *Heh-*ה
+152b. *Briyah* is called *Matronita* – Mother, since it is the highest and first of the created worlds that issue from her. Similarly, the Torah often compares the relationship of *HaShem-*יהו"ה and the Jewish people to that of man and wife.²¹³
 
 footnotes:
 ²¹² GRA to Sifra D’Tzniuta, Ch. 4.
-²¹³ The seat of Chochmah
+²¹³ The seat of Chochmah is Atzilut – Yod-י The seat of Binah is Briyah – Heh-ה The seat of Zeir Anpin is Yetzirah – Vav-ו The seat of Nukva is in Asiyah – Heh-ה
 
 
 ###### The Beginning of Wisdom 7:10
@@ -2713,10 +2705,10 @@ footnotes:
 [קנד] ועולם הבריאה, שהוא מטרוניתא הנ"ל, נקרא גם כן לפעמים מלכות (ועיין ספר מגיד מישרים פרשת דברים, מה שכתב על כל מה שכתב בעל המחבר ספר שערי אורה, בענין המלכות ע"ש).
 
 
-154. The world of *Briyah*, which is the *Matronita*, is sometimes called *Malchut*.²¹⁵ and *Binah* are represented by a *Heh*-ה in the name *HaShem*-יהו״ה. *Binah* is the upper *Heh-*ה and *Malchut* is the lower *Heh*-ה.
+154. The world of *Briyah*, which is the *Matronita*, is sometimes called *Malchut*.²¹⁵
 
 footnotes:
-²¹⁵ Maggid Meisharim, Devarim. Because of this both Malchut
+²¹⁵ Maggid Meisharim, Devarim. Because of this both Malchut and Binah are represented by a Heh-ה in the name HaShem-יהו״ה. Binah is the upper Heh-ה and Malchut is the lower Heh-ה.
 
 
 ###### The Beginning of Wisdom 7:12
@@ -3237,13 +3229,13 @@ footnotes:
 [קפח] היכל השלישי היכל נוגה, נגד הנהגת הנצח. וכאן ממונים על המלחמות, ועל הרפואות, ולדין על שאר דברים, זולת החיים – שנידון בהיכל הזכות, ולחתום כל הדינים ביום כיפור אחר תפילת מנחה, ועל המחוייבים להתנדות – לנדותם ח"ו, ולשלם שכר טוב למשכימים לבית הכנסת ולמתפללים כראוי, ולהולכים לדבר מצוה, ומבקרים חולים ומחזירין אותם בתשובה, ויתר מצוות בהליכה ברגלים, ולמביאים בניהם לבית הספר. וממונים על עוד דברים, ונתבאר בזוהר פקודי (רמ"ח, רמ"ט, ר"נ). ושני ההיכלות הנ"ל המה היכלי הנביאים.
 
 
-188. The third palace is called Brilliance – *Nogah*. It corresponds to the *Sefirah* of *Netzach*. In this palace are angels who oversee war and healing. On the Day of Atonement (*Yom Kippur*), they facilitate the judgment of all matters, with the exception of “Life” (which is judged in the palace of Merit – *Zechut*) and seal all judgments after the *Minchah* (afternoon) service. Furthermore, they may also impose a spiritual ban on those deserving of it.²⁵⁵ In addition, they implement good reward to those who rise early to attend the morning services and who pray with the proper intent, as well as all matters pertaining to walking, such as running to perform a mitzvah, visiting the sick and drawing them toward *HaShem-*יהו"ה and bringing one’s children to *Cheder*,²⁵⁶ etc. The second and third palaces are called²⁵⁷ the palaces of the prophets.²⁵⁸ and *Hod* are both sources of prophetic inspiration.
+188. The third palace is called Brilliance – *Nogah*. It corresponds to the *Sefirah* of *Netzach*. In this palace are angels who oversee war and healing. On the Day of Atonement (*Yom Kippur*), they facilitate the judgment of all matters, with the exception of “Life” (which is judged in the palace of Merit – *Zechut*) and seal all judgments after the *Minchah* (afternoon) service. Furthermore, they may also impose a spiritual ban on those deserving of it.²⁵⁵ In addition, they implement good reward to those who rise early to attend the morning services and who pray with the proper intent, as well as all matters pertaining to walking, such as running to perform a mitzvah, visiting the sick and drawing them toward *HaShem-*יהו"ה and bringing one’s children to *Cheder*,²⁵⁶ etc. The second and third palaces are called²⁵⁷ the palaces of the prophets.²⁵⁸
 
 footnotes:
 ²⁵⁵ Pardes Rimonim, Shaar Heichalot, Ch. 3; The spiritual ban takes on three forms: a) His prayers are rejected b) His soul does not ascend heavenward during sleep c) The two angels that usually escort him abandon him.
 ²⁵⁶ A Torah School for elementary level children is called Cheder.
 ²⁵⁷ Zohar Pekudei, 248-249.
-²⁵⁸ Since the sefirot of Netzach
+²⁵⁸ Since the sefirot of Netzach and Hod are both sources of prophetic inspiration.
 
 
 ###### The Beginning of Wisdom 9:8
@@ -3290,11 +3282,11 @@ footnotes:
 ⁴ הג"ה, עיין ביאור הגר"א שם בהיכלות הזוהר פקודי רנ"ד אות מ"א בד"ה אבל תרין כו׳ ע"ש.
 
 
-191. The sixth palace is the palace of Will²⁶¹ corresponding to the conduct of *Tiferet.*²⁶² is higher than *Chesed* and *Gevurah* because since *Tiferet* is a synthesis of the two, the result is not only that it contains elements of both, but that it is also a novel quality, in and of itself, over and above *Chesed* and *Gevurah*. In such a case, the whole is greater than the number of its parts. In this palace are the four archangels;²⁶³ Michael to the right – south, corresponding to *Chesed*. Gavriel to the left – north, corresponding to Judgment. Rafael, forward – east, and is an intermediate conduct between *Chesed* and *Din*. Uriel backward – west, and is sometimes called Nuriel. This too is an intermediate conduct, therefore when it inclines toward *Chesed* it is called Uriel,²⁶⁴ but when it inclines toward *Din* it is called Nuriel. The Acronym for these angels is ARGaMa”N-ארגמ"ן (purple).
+191. The sixth palace is the palace of Will²⁶¹ corresponding to the conduct of *Tiferet.*²⁶² In this palace are the four archangels;²⁶³ Michael to the right – south, corresponding to *Chesed*. Gavriel to the left – north, corresponding to Judgment. Rafael, forward – east, and is an intermediate conduct between *Chesed* and *Din*. Uriel backward – west, and is sometimes called Nuriel. This too is an intermediate conduct, therefore when it inclines toward *Chesed* it is called Uriel,²⁶⁴ but when it inclines toward *Din* it is called Nuriel. The Acronym for these angels is ARGaMa”N-ארגמ"ן (purple).
 
 footnotes:
 ²⁶¹ It also is called The Palace of the Scarlet Thread. See Heichalot HaZohar, Bereishit, 44b.
-²⁶² Here Tiferet
+²⁶² Here Tiferet is higher than Chesed and Gevurah because since Tiferet is a synthesis of the two, the result is not only that it contains elements of both, but that it is also a novel quality, in and of itself, over and above Chesed and Gevurah. In such a case, the whole is greater than the number of its parts.
 ²⁶³ Heichalot HaZohar, Pekudei, pg. 253-254.
 ²⁶⁴ See GRA on Heichalot HaZohar, ibid.
 
@@ -3357,11 +3349,11 @@ Uriel (Raphael)
 Intermediate Conduct
 West
 
-This palace contains six additional palaces each of which has its specific angels. This is the Palace²⁶⁷ of Yaakov.²⁶⁸ and is sometimes called The Palace of Moshe. See Heichalot HaZohar Bereshit, p. 44 and GRA there.
+This palace contains six additional palaces each of which has its specific angels. This is the Palace²⁶⁷ of Yaakov.²⁶⁸
 
 footnotes:
 ²⁶⁷ Zohar Pekudei, pg. 253b-258.
-²⁶⁸ The Palace Of Yaakov corresponds to Tiferet
+²⁶⁸ The Palace Of Yaakov corresponds to Tiferet and is sometimes called The Palace of Moshe. See Heichalot HaZohar Bereshit, p. 44 and GRA there.
 
 
 ###### The Beginning of Wisdom 9:13
@@ -3612,11 +3604,11 @@ footnotes:
 The thorn of the Yod-י Adam Kadmon
 Yechidah
 Yud-י Atzilut Chayah First Hey-ה Briyah Neshamah Vav-ו Yetzirah Ruach Last Hey-ה Asiyah Nefesh
-The GR"A wrote²⁸⁴ that the levels of the *Nefesh* and *Ruach* are predominant in man, especially *Ruach*, which is his essential identity. It is the *Ruach* that receives reward and punishment, is cognizant, possesses faculties and is conscious of the senses. With its departure, death results. The *Neshamah* is a higher level that is generally beyond our consciousness. It is the source of Divine guidance and inspiration. In this sense it is sometimes referred to as a person’s *Mazal* or *Malach* (angel) since it influences him from above. Occasionally one may experience an inspirational flash from the *Neshamah* level which guides him and elevates his awareness. Therefore, the term *Ruach* refers to man’s essential identity, whereas *Neshamah* refers to that which guides him from above.²⁸⁵ may often include within it, both *Chaya* and *Yechidah*.
+The GR"A wrote²⁸⁴ that the levels of the *Nefesh* and *Ruach* are predominant in man, especially *Ruach*, which is his essential identity. It is the *Ruach* that receives reward and punishment, is cognizant, possesses faculties and is conscious of the senses. With its departure, death results. The *Neshamah* is a higher level that is generally beyond our consciousness. It is the source of Divine guidance and inspiration. In this sense it is sometimes referred to as a person’s *Mazal* or *Malach* (angel) since it influences him from above. Occasionally one may experience an inspirational flash from the *Neshamah* level which guides him and elevates his awareness. Therefore, the term *Ruach* refers to man’s essential identity, whereas *Neshamah* refers to that which guides him from above.²⁸⁵
 
 footnotes:
 ²⁸⁴ Sefer Yetzirah, Chapter 1, Mishnah 1.
-²⁸⁵ Nefesh HaChaim, Shaar 1, Ch. 15, 17 and 18; For this reason the term Neshamah
+²⁸⁵ Nefesh HaChaim, Shaar 1, Ch. 15, 17 and 18; For this reason the term Neshamah may often include within it, both Chaya and Yechidah.
 
 
 ###### The Beginning of Wisdom 9:28

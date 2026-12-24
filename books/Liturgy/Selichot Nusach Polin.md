@@ -12810,12 +12810,12 @@ footnotes:
 מַחְצַצְרִים בָּאִים עָמַד לוֹ אֵצֶל (בֶּן אַרְזָא). צְרָדָה מַקִּישׁ לְשֵׁמַע צִלְצֵל: לְוִיִּם דִּבְּרוּ בְּשִׁיר הַחֲוָיָה. לְפֶרֶק תְּקִיעָה וְהִשְׁתַּחֲוָיָה:
 
 
-The trumpeteers²⁶ came and stood next to Ben Arza²⁷ who with his thumb and middle finger caused the *tsaltsal*²⁸ was a musical instrument that could be heard at a distance. to be heard. When the Levites heard the sound, they chanted songs of praise; at the conclusion of each psalm, they sounded trumpets and prostrated themselves.
+The trumpeteers²⁶ came and stood next to Ben Arza²⁷ who with his thumb and middle finger caused the *tsaltsal*²⁸ to be heard. When the Levites heard the sound, they chanted songs of praise; at the conclusion of each psalm, they sounded trumpets and prostrated themselves.
 
 footnotes:
 ²⁶ These were kohanim.
 ²⁷ A member of the only family who knew how to make these sounds.
-²⁸ The tsaltsal
+²⁸ The tsaltsal was a musical instrument that could be heard at a distance.
 
 
 ###### Selichot Nusach Polin, Erev Rosh Hashana 25:22
@@ -14005,10 +14005,10 @@ The insolent deride us in our plight, save us that we may thank You, our Rock, t
 חֻקּוֹת הָעַמִּים תֹּהוּ. חֲשׁוּקֶיךָ אַחֲרֶיךָ יִנָּהוּ. כִּי־חַנּוּן וְרַחוּם הוּא: טִירָתְךָ הֻשְֹמָה לְעִיִּים. טַיְּבָהּ בְּחוֹמוֹת בְּנוּיִים. כִּי־טוֹב חַסְדְּךָ מֵחַיִּים:
 
 
-The laws of the heathen peoples are vanity, but Your desired ones follow You longingly for You are gracious and merciful. Your Temple was turned into ruins, favor her with rebuilt walls, for Your kindness¹ to dwell among us. is better than life.
+The laws of the heathen peoples are vanity, but Your desired ones follow You longingly for You are gracious and merciful. Your Temple was turned into ruins, favor her with rebuilt walls, for Your kindness¹ is better than life.
 
 footnotes:
-¹ In returning Your Shechinah
+¹ In returning Your Shechinah to dwell among us.
 
 
 ###### Selichot Nusach Polin, Fast of Gedaliah 7:7
@@ -14577,10 +14577,10 @@ footnotes:
 דַּת הַטֶּנֶא לְפָנַי לְהַנִּיחֵהוּ הֵן קַח נָא אֶת בִּנְךָ לְאֶשְׁכָּר סְפָחֵהוּ. וַאֲנִי בְּחַרְתִּיו קוּם מְשָׁחֵהוּ שֶׁמֶן מִשְׁחַת קֹדֶשׁ:
 
 
-“Like the law for the basket,⁴ 26:4. place him before Me your son here, bring him as a bread offering; I have chosen him, come anoint him with the oil of sanctified anointment.”
+“Like the law for the basket,⁴ place him before Me your son here, bring him as a bread offering; I have chosen him, come anoint him with the oil of sanctified anointment.”
 
 footnotes:
-⁴ The basket of first fruits; see Devorim
+⁴ The basket of first fruits; see Devorim 26:4.
 
 
 ###### Selichot Nusach Polin, Fast of Gedaliah 10:5
@@ -14638,10 +14638,10 @@ footnotes:
 קָפַץ לִבְכּוֹת כֹּפֶר אֶשְׁכּוֹל. רְאוֹתוֹ אָבִיו נִשְׁכַּל שָׁכוֹל. שָׁלַח יָדוֹ לַעֲשֹוֹת אֶת־כֹּל מְלֶאכֶת עֲבוֹדַת־הַקֹּדֶשׁ:
 
 
-Kofer Eshkol⁶ Raba 1:14. burst into tears when he thought of his father bereft of his son. He grabbed the knife to perform the entire sanctified service.
+Kofer Eshkol⁶ burst into tears when he thought of his father bereft of his son. He grabbed the knife to perform the entire sanctified service.
 
 footnotes:
-⁶ An allusion to Isaac. See Shir HaShirim
+⁶ An allusion to Isaac. See Shir HaShirim Raba 1:14.
 
 
 ###### Selichot Nusach Polin, Fast of Gedaliah 10:10
@@ -14688,11 +14688,11 @@ footnotes:
 וַאֲנִי יָדַעְתִּי דַּרְכְּךָ בְּשֶׁפֶר דּוּץ וְרוּץ וְקַח אַיִל תַּחַת עֹפֶר הֲכִינוֹתִי כֹפֶר לְאַשְׁכֹּל הַכֹּפֶר. וְהָיָה הוּא וּתְמוּרָתוֹ יִהְיֶה קֹדֶשֹ:
 
 
-“I know the beautiful integrity of your way. Rejoice and take a ram instead of the buck.⁸ I’ve prepared a substitute for the Eshkol Hakofer⁶ Raba 1:14. and he and his replacement will be sanctified.”
+“I know the beautiful integrity of your way. Rejoice and take a ram instead of the buck.⁸ I’ve prepared a substitute for the Eshkol Hakofer⁶ and he and his replacement will be sanctified.”
 
 footnotes:
 ⁸ An allusion to Isaac. See above.
-⁶ An allusion to Isaac. See Shir HaShirim
+⁶ An allusion to Isaac. See Shir HaShirim Raba 1:14.
 
 
 ###### Selichot Nusach Polin, Fast of Gedaliah 10:14
@@ -20808,10 +20808,10 @@ Our God, and God of our fathers!
 **אִם אָפֵס רֹבַע הַקֵּן.** אֹהֶל שִׁכֵּן אִם־רִקֵּן. אַל־נֹאבְדָה עַל־כֵּן. יֶשׁ לָנוּ אָב זָקֵן:
 
 
-Though the pigeon offerings have ceased,¹ for his offerings. though the tent of His dwelling is now empty, we need not lose hope for we have the merit of our old father.²
+Though the pigeon offerings have ceased,¹ though the tent of His dwelling is now empty, we need not lose hope for we have the merit of our old father.²
 
 footnotes:
-¹ The literal translation of the word רֶבַע is a quarter. In the time of the Temple a poor man was permitted to bring doves or young pigeons which were worth a quarter of a dinar
+¹ The literal translation of the word רֶבַע is a quarter. In the time of the Temple a poor man was permitted to bring doves or young pigeons which were worth a quarter of a dinar for his offerings.
 ² Abraham.
 
 
@@ -20989,10 +20989,10 @@ May the memory be before You in heaven, engraved forever in [Your] book, an ever
 קוֹרְאֶיךָ בָּאִים לִקּוֹד. בְּצֶדֶק עֲקֵדָה תִשְׁקֹד. צֹאנְךָ בְּרַחֲמִים תִּפְקֹד. פְּנֵי הַצֹּאן אֶל־עָקֹד:
 
 
-Your worshippers have come to bow to You; regard the righteousness of that binding and remember Your flock with compassion, [for] the faces of Your flock look to the merit of the binding.⁷ [binding].
+Your worshippers have come to bow to You; regard the righteousness of that binding and remember Your flock with compassion, [for] the faces of Your flock look to the merit of the binding.⁷
 
 footnotes:
-⁷ Israel hopes that it will be redeemed in the merit of the Akeidah
+⁷ Israel hopes that it will be redeemed in the merit of the Akeidah [binding].
 
 
 ###### Selichot Nusach Polin, Fourth Day of the Ten Days of Penitence 9:19

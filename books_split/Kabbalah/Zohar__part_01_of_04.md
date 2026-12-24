@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vocalized Zohar, Israel 2013 (Segments: 16852, License: unknown)
 
-Version (En): The Zohar; London, Soncino Press, 1933 (Segments: 11301)
+Version (En): The Zohar; London, Soncino Press, 1933; Sefaria Community Translation; Rabbi Dr. David Mevorach Seidenberg, from "Kabbalah and Ecology" (Segments: 11301)
 
 # Zohar — part 1 of 4
 
@@ -33,10 +33,10 @@ Version (En): The Zohar; London, Soncino Press, 1933 (Segments: 11301)
 רִבִּי חִזְקִיָּה פָּתַח, כְּתִיב, (שיר השירים ב׳:ב׳) (פנחס רלג, ופ' תשא קפט) כְּשׁוֹשַׁנָּה בֵּין הַחוֹחִים. מָאן שׁוֹשַׁנָּה, דָּא כְּנֶסֶת יִשְׂרָאֵל. (בגין דאית שושנה ואית שושנה), מַה שּׁוֹשַׁנָּה דְּאִיהִי בֵּין הַחוֹחִים אִית בַּהּ סוּמָק וְחִוָּר, אוּף כְּנֶסֶת יִשְׂרָאֵל אִית בַּהּ דִּין וְרַחֲמֵי. מַה שּׁוֹשַׁנָּה אִית בַּהּ תְּלֵיסַר עָלִין, אוּף כְּנֶסֶת יִשְׂרָאֵל אִית בַּהּ תְּלֵיסַר מְכִילָן דְּרַחֲמֵי דְּסַחֲרִין לַהּ מִכָּל סִטְרָהָא. אוּף אֱלהִים דְּהָכָא (נשא דף קלא ב, וקלח, וקמז) (שמות קפו א) מִשַׁעְתָּא דְּאִדְכַּר אַפִּיק תְּלֵיסַר תֵּיבִין לְסַחֲרָא לִכְנְסֶת יִשְׂרָאֵל וּלְנַטְרָא לַהּ.
 
 
-¹. Rabbi Hizkiah opened his discourse with the text: *As a lily among thorns, etc*. (S.S. 2, 2). ‘What’, he said, ‘does the lily symbolise? It symbolises the Community of Israel. As the lily among thorns is tinged with red and white, so the Community of Israel is visited now with justice and now with mercy; as the lily possesses thirteen leaves, so the Community of Israel is vouchsafed thirteen categories of mercy which surround it on every side. For this reason, the term *Elohim* (God) mentioned here (in the first verse of Genesis) is separated by thirteen words from the next mention of *Elohim*, symbolising the thirteen categories of mercy which surround the Community of Israel to protect it.
+¹ Rabbi Hizkiah opened his discourse with the text: *As a lily among thorns, etc*. (S.S. 2, 2). ‘What’, he said, ‘does the lily symbolise? It symbolises the Community of Israel. As the lily among thorns is tinged with red and white, so the Community of Israel is visited now with justice and now with mercy; as the lily possesses thirteen leaves, so the Community of Israel is vouchsafed thirteen categories of mercy which surround it on every side. For this reason, the term *Elohim* (God) mentioned here (in the first verse of Genesis) is separated by thirteen words from the next mention of *Elohim*, symbolising the thirteen categories of mercy which surround the Community of Israel to protect it.
 
 footnotes:
-¹ This chapter, a preliminary exposition of Gen. 1, serves to introduce the reader to the circle of R. Simeon and his colleagues, and to give him an idea of the scope and nature of their discussions. It is somewhat more discursive and fanciful than the main body of the Zohar
+¹ This chapter, a preliminary exposition of Gen. 1, serves to introduce the reader to the circle of R. Simeon and his colleagues, and to give him an idea of the scope and nature of their discussions. It is somewhat more discursive and fanciful than the main body of the Zohar.
 
 
 ###### Zohar, Introduction 1:2
@@ -927,10 +927,10 @@ He commenced thus: ‘It is written: *‘eth Shabthothai* (“My sabbaths”) (L
 אִשְׁתָּאַר שַׁבָּת (יתרו צ"ב א' בר"מ) אָחֳרָא דְּלָא אִדְכַּר וְהֲוָה בְּכִסּוּפָא. אָמְרָה קַמֵּיהּ מָארֵי דְעָלְמָא מִיּוֹמָא דְּעַבְדַּת לִי שַׁבָּת אִתְקָרֵינָא וְיוֹמָא לָאו אִיהוּ בְּלָא לֵילְיָא. אָמַר לָהּ בְּרַתִּי שַׁבָּת אַנְתְּ וְשַׁבָּת קָרֵינָא לָךְ, אֲבָל הָא אֲנָא מְעַטֵּר לָךְ בְּעִטְרָא עִלָּאָה יַתִּיר. אַעֲבַר כְּרוֹזָא וְאָמַר מִקְדָּשִׁי תִּירָאוּ. וְדָא שַׁבָּת דְּמַעֲלֵי שַׁבַּתָּא דְּאִיהִי יִרְאָה, וְשַׁרְיָא בָהּ יִרְאָה. וּמָאן אִיהוּ. דְּקוּדְשָׁא בְּרִיךְ הוּא אַכְלִיל וְאָמַר אֲנִי ה'. וְאֲנָא שְׁמַעְנָא מֵאַבָּא דְּאָמַר הָכִי. וְדַיֵּיק אֶת לְאַסְגָּאָה תְּחוּם שַׁבָּת. שַׁבְּתוֹתַי דָּא עִגּוּלָא (רכ"ט א', תצוה ק"פ א', ויקהל ר"ה א) וְרִבּוּעַ דִּלְגוֹ, וְאִנּוּן תְּרֵין. וּלְקֳבֵיל אִנּוּן תְּרֵין אִית תְּרֵי קְדוּשָׁתֵי דְּאִית לָנוּ לְאַדְכָּרָא, חַד וַיְכֻלּוּ, וְחַד קָדוֹשׁ. וַיְכֻלּוּ אִית בֵּיהּ תְּלָתִין וְחֲמֵשׁ תֵּיבִין. וּבִקְדוּשָׁה (ובקידושא) דְּאֲנַן מְקַדְּשִׁין תְּלָתִין וְחֲמֵשׁ תֵּיבִין. וְסָלִיק כֹּלָּא לְשִׁבְעִין שְׁמָהָן דְּקוּדְשָׁא בְּרִיךְ הוּא וּכְנְסֶת יִשְׂרָאֵל אִתְעַטַּר בְּהוּ.
 
 
-There was still one Sabbath left unmentioned. Feeling humiliated, she pleaded before the Creator, saying, “O Lord of the universe, since the time when Thou didst create me, I have been called merely ‘day of Sabbath’, but surely a day must have for companion a night.” Said the Lord to her, “O my daughter, thou art Sabbath, and Sabbath I will call thee. But I will confer on thee an even more glorious crown.” He then made proclamation, “And ye shall fear my sanctuary” (*Ibid.*). This is a reference to the Sabbath of the eve of Sabbath, which inspires fear, and upon which fear rests. And it is the Holy One, blessed be He, Himself who identified Himself with her, saying “I am the Lord” (*Ibid.*). I have further heard’ (continued the stranger) ‘the following exposition from my father. He stressed the particle *eth* as signifying the limit of the Sabbath walk. “My Sabbaths,” he said, denotes the circle and the square within¹. ., and corresponding to these two the sanctification recital consists of two parts, one the verses Genesis 2, 1-3, commencing *Vaikhulu* (and were completed) and the other the sanctification proper (*Kiddush). Vaikhulu* contains thirty-five words, and the *Kiddush* contains thirty five words, making together seventy, corresponding to the seventy names of the Holy One, blessed be He, by which the congregation of Israel is crowned.
+There was still one Sabbath left unmentioned. Feeling humiliated, she pleaded before the Creator, saying, “O Lord of the universe, since the time when Thou didst create me, I have been called merely ‘day of Sabbath’, but surely a day must have for companion a night.” Said the Lord to her, “O my daughter, thou art Sabbath, and Sabbath I will call thee. But I will confer on thee an even more glorious crown.” He then made proclamation, “And ye shall fear my sanctuary” (*Ibid.*). This is a reference to the Sabbath of the eve of Sabbath, which inspires fear, and upon which fear rests. And it is the Holy One, blessed be He, Himself who identified Himself with her, saying “I am the Lord” (*Ibid.*). I have further heard’ (continued the stranger) ‘the following exposition from my father. He stressed the particle *eth* as signifying the limit of the Sabbath walk. “My Sabbaths,” he said, denotes the circle and the square within¹, and corresponding to these two the sanctification recital consists of two parts, one the verses Genesis 2, 1-3, commencing *Vaikhulu* (and were completed) and the other the sanctification proper (*Kiddush). Vaikhulu* contains thirty-five words, and the *Kiddush* contains thirty five words, making together seventy, corresponding to the seventy names of the Holy One, blessed be He, by which the congregation of Israel is crowned.
 
 footnotes:
-¹ The circle, square, and point were used by the Cabbalists to symbolise the three highest Sefiroth
+¹ The circle, square, and point were used by the Cabbalists to symbolise the three highest Sefiroth. .
 
 
 ###### Zohar, Introduction 12:10
@@ -3565,10 +3565,10 @@ But when the children of Israel perform the ceremonies of the myrtle and the cup
 יְהִי רָקִיעַ אִתְפַּשַּׁט פְּשִׁיטוּ דָא מִן דָּא. א"ל קִטְפָא יָמִינָא אֵ"ל גָּדוֹל אִתְפְּשַׁט פְּשִׁיטוּ מִן גּוֹ מַיָיא לְאִשְׁתַּלָּמָא שְׁמָא דָא אֵ"ל וּלְאִתְכַּלָּלָא בְּהַהוּא פְּשִׁיטוּ דָּא בְּדָא, וְאִתְפַּשַּׁט מֵאֵל אֱלֹהִים הי"ם אִלֵּין אִתְפַּשָּׁטוּ וְאִתְהַפָּכוּ לְמֶהוֵי מַיִין תַּתָּאִין ימ"ה הַהוּא פְּשִׁיטוּ דְּאִתְפַּשַּׁט בַּשֵּׁנִי, מַיִין עִלָּאִין הי"ם זֶה הַיָּ"ם גָּדוֹל. הי"ם מַיִין עִלָּאִין, הִפּוּכָא דְּאִלֵּין אַתְוָון ימ"ה מַיִין תַּתָּאִין. כֵּיוָן דְּאִתְתַּקְּנוּ אִתְעֲבִידוּ כֹּלָּא כְּלָלָא חָדָא וְאִתְפַּשַּׁט שְׁמָא דָא בְּכַמָּה דוּכְתֵּי.
 
 
-LET THERE BE A FIRMAMENT: i.e. let there be a gradual extension. Thereupon *El* (God), the “right cluster”,¹ (kindness). *El Gadol* (Great God), spread forth from the midst of the waters to complete this name *El* and to combine with this extension, and so *El* was extended into *Elohim (=El+H, Y*, M). These *H, Y, M*, extended and became reversed so as to form lower waters, *Y, M, H*. This extension which took place on the second day is the upper waters. The *he, yod, mim*, form *hayam* (the sea), which is the upper waters. The reversal of these letters, *yamah* (seaward), is the lower waters. When they were firmly established, all became one whole, and this name was extended to a number of places.
+LET THERE BE A FIRMAMENT: i.e. let there be a gradual extension. Thereupon *El* (God), the “right cluster”,¹ *El Gadol* (Great God), spread forth from the midst of the waters to complete this name *El* and to combine with this extension, and so *El* was extended into *Elohim (=El+H, Y*, M). These *H, Y, M*, extended and became reversed so as to form lower waters, *Y, M, H*. This extension which took place on the second day is the upper waters. The *he, yod, mim*, form *hayam* (the sea), which is the upper waters. The reversal of these letters, *yamah* (seaward), is the lower waters. When they were firmly established, all became one whole, and this name was extended to a number of places.
 
 footnotes:
-¹ al. ‘shoulder’: in either case a designation of the grade Hesed
+¹ al. ‘shoulder’: in either case a designation of the grade Hesed (kindness).
 
 
 ###### Zohar, Bereshit 6:17
@@ -4157,10 +4157,10 @@ AND GOD MADE THE TWO GREAT LIGHTS. The word “made” signifies the due expansi
 הַגְּדוֹלִים דְּאִתְבְּרִיאוּ (נ"א דאתרביאו) בִּשְׁמָא דָא כְּדָא לְאִתְקְרֵי בְּהוּ שְׁמָא דְכֹלָּא. מצפץ מצפץ אִלֵּין שְׁמָהָן עִלָּאִין דִּתְלֵיסַר מְכִּילָן דְּרַחֲמֵי. הַגְּדוֹלִים, אִלֵּין אִתְרַבִּיאוּ וְסָלְקִין לְעֵילָא. בְּגִין דְּאִנּוּן עִלָּאִין מֵרָזָא עִלָּאָה וְסָלְקִין לְתוֹעַלְתָא דְּעָלְמָא דְאִתְקַיְימָא בְּהוֹן עָלְמִין. כְּגַוְונָא דָא שְׁנֵי הַמְאוֹרוֹת תַרְוַויְיהוּ כְּחֲדָא סְלִיקוּ בִּרְבוּתָא חָדָא.
 
 
-The word “great” shows that at their creation they were dignified with the same name, so that through them the name of the Whole was called *Mazpaz Mazpaz,¹.* the two highest names of the thirteen categories of mercy.¹ These were invested with greater dignity, and they are placed at the head because they derive from on high and ascend for the benefit of the world and for the preservation of worlds. Similarly the two lights ascended together with the same dignity.
+The word “great” shows that at their creation they were dignified with the same name, so that through them the name of the Whole was called Mazpaz Mazpaz,¹ the two highest names of the thirteen categories of mercy.¹ These were invested with greater dignity, and they are placed at the head because they derive from on high and ascend for the benefit of the world and for the preservation of worlds. Similarly the two lights ascended together with the same dignity.
 
 footnotes:
-¹ If the Hebrew alphabet is inverted, M= Y, Z=H, P=V
+¹ If the Hebrew alphabet is inverted, M= Y, Z=H, P=V.
 ¹ v. Ex. 34, 6.
 
 
@@ -4546,10 +4546,10 @@ The reason why Jacob’s thigh was weak was because the side of impurity touched
 וְתוּ קוּדְשָׁא בְּרִיךְ הוּא כָּלִיל לֵיהּ לְבָתַר בְּהוֹד. אֵימָתַי לְבָתַר דְּמָשַׁח מַלְכִין. וְעַל דָּא שָׁקִיל אִיהוּ (תרומה קמח ע"א) כְּמשֶׁה וְאַהֲרֹן. מַה מֹשֶׁה וְאַהֲרֹן בִּתְרֵין סִטְרִין דִּלְעֵילָא, אַף הוּא לְתַתָּא כְּגַוְונָא דְּאִנּוּן תְּרֵין סִטְרֵי. וּמָאן אִנּוּן. נֶצַח וְהוֹד. כְּגַוְונָא דְמשֶׁה וְאַהֲרֹן דִּלְעֵילָא. וְכֻלְהוּ דַּרְגִין אֲחִידָן דָּא בְּדָא דִּכְתִיב, (תהילים צ״ט:ו׳) משֶׁה וְאַהֲרֹן בְּכֹהֲנָיו וּשְׁמוּאֵל בְּקוֹרְאֵי שְׁמוֹ. דְּהָא שִׁית סִטְרִין אִתְכְּלִילוּ וְאֲחִידָן דָּא בְּדָא.
 
 
-Later, however, God brought him under the aegis of *Hod*, after he had anointed kings. On this account he is ranked with Moses and Aaron, since he combined two lower grades, as they combined two upper grades, though all the grades are linked with one another.¹, p. 22a) dealing with the prophetic grades of Moses and Jacob as typified respectively by the ‘Jubilee’ and the ‘Shemitah’. It has been omitted from the translation as being both highly technical and in the nature of a digression.²
+Later, however, God brought him under the aegis of *Hod*, after he had anointed kings. On this account he is ranked with Moses and Aaron, since he combined two lower grades, as they combined two upper grades, though all the grades are linked with one another.¹²
 
 footnotes:
-¹ Here in the text follows a passage (up to behai’ alma
+¹ Here in the text follows a passage (up to behai’ alma, p. 22a) dealing with the prophetic grades of Moses and Jacob as typified respectively by the ‘Jubilee’ and the ‘Shemitah’. It has been omitted from the translation as being both highly technical and in the nature of a digression.
 ² The first 16 lines of the Hebrew text do not appear in our translation.
 
 
@@ -4682,10 +4682,10 @@ All those supernal lights exist in their image below-some of them in their image
 וַיֹּאמֶר אֱלהִים נַעֲשֶׂה אָדָם (תהילים כ״ה:י״ד) סוֹד יְיָ לִירֵאָיו וְגו' פָּתַח הַהוּא סָבָא דְסָבִין וְאָמַר, שִׁמְעוֹן שִׁמְעוֹן מָאן הוּא דְּאָמַר וַיֹּאמֶר אֱלהִים נַעֲשֶׂה אָדָם. (ויאמר אלהים) מַאי נִיהוּ הָכָא הַאי אֱלֹהִים. אַדְהָכִי פָּרַח הַהוּא סָבָא דְסָבִין וְלָא חָמָא לֵיהּ. וּכְמָה דִשְׁמַע רִבִּי שִׁמְעוֹן דְּהֲוָה קָרֵי לֵיהּ שִׁמְעוֹן וְלָא רִבִּי שִׁמְעוֹן, אָמַר לְחַבְרוֹי וַדַּאי הַאי הוּא קוּדְשָׁא בְּרִיךְ הוּא דְּאִתְּמַר בֵּיהּ (דניאל ז׳:ט׳) וְעַתִּיק יוֹמִין יָתִיב. הָא כְּעַן אִיהוּ שַׁעֲתָא לְמִפְתַּח בְּהַאי רָזָא. דְּוַדַּאי הָכָא אִית רָזָא דְּלָא אִתְיְהִיב רְשׁוּ לְאִתְגַּלְיָא. וּכְעָן מַשְׁמַע דִּרְשׁוּתָא אִתְיְהִיב לְאִתְגַּלְּיָא.
 
 
-AND GOD SAID, LET US MAKE MAN.¹) is obviously, from its style, not an intrinsic part of the *Zohar*. It seems, however, to fill a gap in the Zoharic exposition, and therefore most of it has been translated. It is written, “The secret of the Lord is to them that fear him” (Ps. 25, 14). That most reverend Elder opened an exposition of this verse by saying ‘Simeon Simeon, who is it that said: “Let us make man?” Who is this *Elohim*?’ With these words the most reverend Elder vanished before anyone saw him. R. Simeon, hearing that he had called him plain “Simeon”, and not “Rabbi Simeon”, said to his colleagues: ‘Of a surety this is the Holy One, blessed be He, of whom it is written: “And the Ancient of days was seated” (Dan. 7, 9). Truly now is the time to expound this mystery, because certainly there is here a mystery which hitherto it was not permitted to divulge, but now we perceive that permission is given.’
+AND GOD SAID, LET US MAKE MAN.¹ It is written, “The secret of the Lord is to them that fear him” (Ps. 25, 14). That most reverend Elder opened an exposition of this verse by saying ‘Simeon Simeon, who is it that said: “Let us make man?” Who is this *Elohim*?’ With these words the most reverend Elder vanished before anyone saw him. R. Simeon, hearing that he had called him plain “Simeon”, and not “Rabbi Simeon”, said to his colleagues: ‘Of a surety this is the Holy One, blessed be He, of whom it is written: “And the Ancient of days was seated” (Dan. 7, 9). Truly now is the time to expound this mystery, because certainly there is here a mystery which hitherto it was not permitted to divulge, but now we perceive that permission is given.’
 
 footnotes:
-¹ The commentator, Derekh Emeth, remarks that from here to 29a (Bereshith teninan
+¹ The commentator, Derekh Emeth, remarks that from here to 29a (Bereshith teninan) is obviously, from its style, not an intrinsic part of the Zohar. It seems, however, to fill a gap in the Zoharic exposition, and therefore most of it has been translated.
 
 
 ###### Zohar, Bereshit 14:2
@@ -5059,10 +5059,10 @@ On Sabbath God himself comes down with the three patriarchs to welcome his only 
 בְּהַהוּא זִמְנָא מִתְפַּתְּחִין שִׁבְעָה הֵיכָלִין. הֵיכַל קַדְמָאָה הֵיכָלָא דְאַהֲבָה. תִּנְיָינָא הֵיכָלָא דְיִרְאָה. תְּלִיתָאָה הֵיכָלָא דְרַחֲמֵי. (תקונים כב). רְבִיעָאָה הֵיכָלָא דִנְבוּאָה דְּאַסְפַּקְלַרְיָאָה דְנַהֲרָא. חֲמִישָׁאָה הֵיכָלָא דִנְבוּאָה דְּאַסְפַּקְלַרְיָאָה דְּלָא נָהֲרָא. שְׁתִיתָאָה הֵיכָלָא דְצֶדֶק. שְׁבִיעָאָה הֵיכָלָא דְדִי"ן.
 
 
-and straightway the doors of seven palaces fly open. The first palace is the palace of love; the second, of fear; the third, of mercy; the fourth, of prophecy through the clear mirror; the fifth, of prophecy through the hazy mirror; the sixth, of righteousness; the seventh, of justice.¹ on 24b is a dissertation on the relation of prayer to the various *Sefimth*, involving much manipulation of Hebrew letters and vowel-points, and therefore unsuitable for translation.²
+and straightway the doors of seven palaces fly open. The first palace is the palace of love; the second, of fear; the third, of mercy; the fourth, of prophecy through the clear mirror; the fifth, of prophecy through the hazy mirror; the sixth, of righteousness; the seventh, of justice.¹²
 
 footnotes:
-¹ From here to razin t’mirin
+¹ From here to razin t’mirin on 24b is a dissertation on the relation of prayer to the various Sefimth, involving much manipulation of Hebrew letters and vowel-points, and therefore unsuitable for translation.
 ² The translation resumes on line 29 of the Hebrew text.
 
 
@@ -5682,10 +5682,10 @@ footnotes:
 וְדָא אִיהוּ וְנָהָר יוֹצֵא מֵעֵדֶן לְהַשְׁקוֹת אֶת הַגָּן. וּמִשָּׁם יִפָּרֵד וְהָיָה לְאַרְבָּעָה רָאשִׁים. דְּאִנּוּן חֶסֶ"ד דְּרוֹעָא יָמִינָא. וּבְהַהוּא זִמְנָא הָרוֹצֶה לְהַחְכִּים יַדְרִים. וּמַחֲנֶה מִיכָאֵ"ל אִתְשַׁקְיָין מִנֵּיהּ וְעִמֵּיהּ מַטֵּה יְהוּדָה וּתְרֵין שִׁבְטִין. גְּבוּרָ"ה דְּרוֹעָא שְׂמָאלָא. וּבְהַהוּא זִמְנָא הָרוֹצֶה לְהַעֲשִׁיר יַצְפִּין. וּמַחֲנֶה גַּבְרִיאֵ"ל אִתְשַׁקְיָין מִנֵּיהּ וְעִמֵּיהּ מַטֵּה דָן וּתְרֵין שִׁבְטִין. נְצַ"ח שׁוֹקָא יָמִינָא וּמִנָּהּ אִתְשַׁקְיָין מַשִּׁרְיָיא דְּנוּרִיאֵ"ל וְעִמֵּיהּ מַטֵּה רְאוּבֵן וּתְרֵין שִׁבְטִין עִמֵּיהּ. הוֹ"ד שׁוֹקָא שְׂמָאלָא דְּעֲלָהּ אִתְּמָר לְיַעֲקֹב (בראשית ל״ב:ל״ב) וְהוּא צוֹלֵעַ עַל יְרֵכוֹ וּמִנֵּיהּ אִתְשַׁקְיָין מַשִּׁרְיָיא דִּרְפָאֵל דְּאִיהוּ מְמַנָּא עַל אַסְוָותָא דְגָלוּתָא וְעִמֵּיהּ מַטֵּה אֶפְרָיִם וּב' שִׁבְטִין.
 
 
-Further, the river “shall part from thence and become four heads” (Gen. 2, 10). The first of these is *Hesed* (Kindness), which is the right arm. From this shall drink the camp of Michael, and with it the tribe of Judah and his two accompanying tribes. The second is *Geburah* (Force), and from it shall drink the camp of Gabriel, and with it the tribe of Dan and his two accompanying tribes. The third is *Nezah* (Victory), the right leg, and from it shall drink the camp of Nuriel, and with it the tribe of Reuben and his two accompanying tribes. The fourth is *Hod* (Majesty), the “left leg” (referred to in what was said of Jacob, that “he halted on his left thigh”), and from it shall drink the camp of Raphael, whose mission is to heal the ills of the captivity, and with it the tribe of Ephraim and his two accompanying tribes.¹, p. 27a) on a saying of R. Akiba about the esoteric study, too technical for translation into English.²
+Further, the river “shall part from thence and become four heads” (Gen. 2, 10). The first of these is *Hesed* (Kindness), which is the right arm. From this shall drink the camp of Michael, and with it the tribe of Judah and his two accompanying tribes. The second is *Geburah* (Force), and from it shall drink the camp of Gabriel, and with it the tribe of Dan and his two accompanying tribes. The third is *Nezah* (Victory), the right leg, and from it shall drink the camp of Nuriel, and with it the tribe of Reuben and his two accompanying tribes. The fourth is *Hod* (Majesty), the “left leg” (referred to in what was said of Jacob, that “he halted on his left thigh”), and from it shall drink the camp of Raphael, whose mission is to heal the ills of the captivity, and with it the tribe of Ephraim and his two accompanying tribes.¹²
 
 footnotes:
-¹ Here follows a digression (up to abathreh
+¹ Here follows a digression (up to abathreh, p. 27a) on a saying of R. Akiba about the esoteric study, too technical for translation into English.
 ² The Hebrew text of this page does not correspond entirely to the English translation.
 
 
@@ -6498,10 +6498,10 @@ AND GOD SAW THE LIGHT THAT IT WAS GOOD. We have learnt that every dream which co
 ט' תְּשִׁיעָאָה דְּכֹלָּא. אָת דְּאִתְנְהִיר מֵעִלָּאָה רִאשִׁיתָא וְאִתְכְּלִיל בֵּיהּ וְאִתְעֲבִיד בִּסְתִימוּ דִּנְקוּדָה רָזָא דְּי' דְּהִיא נְקוּדָה חָדָא. ו' מֵחֵילֵיהּ נָפִיק. בֵּיהּ אִתְעֲבִיד שָׁמַיִם. כַּד אִסְתַּיָּים בִּנְקוּדָה חַד וְאִתְגְּנִיז גּוֹ, אִתְנַהֲרָא ב'. מִנֵּיהּ נָפְקוּ עִלָּאָה וְתַתָּאָה. עִלָאָה טְמִירָא. תַּתָּאָה אִתְגַּלְיָיא בְּרָזָא דִתְרֵין. וְקַיְימָא בְּחֵילָא דִלְעֵילָא.
 
 
-¹, viz. *teth*, representing the ninth grade (from the end, i.e. Wisdom) *vau*, the heavens, and *beth*, the two worlds.
+¹
 
 footnotes:
-¹ Here follow some lines on the inner significance of the letters of the word tob
+¹ Here follow some lines on the inner significance of the letters of the word tob, viz. teth, representing the ninth grade (from the end, i.e. Wisdom) vau, the heavens, and beth, the two worlds.
 
 
 ###### Zohar, Bereshit 31:3
@@ -8116,10 +8116,10 @@ When Adam was expelled from the Garden of Eden, he tried to keep hold of this bo
 וְכֵן תָּנִינָן סֵפֶר הֲוָה לֵיהּ לְחָנוֹךְ. וְדָא סֵפֶר מֵאֲתַר דְּסִפְרָא דְתוֹלְדוֹת אָדָם הֲוָה. וְדָא הוּא רָזָא דְחָכְמְתָא. דְּהָא מֵאַרְעָא אִתְנְטִיל הֲדָא הוּא דִכְתִיב וְאֵינֶנּוּ כִּי לָקַח אוֹתוֹ אֱלהִים. וְהוּא הַנַּעַר. כְּדִכְתִיב, (משלי כ״ב:ו׳) חֲנוֹךְ לַנַּעַר עַל פִּי דַרְכּוֹ.
 
 
-Tradition further tells us that Enoch also had a book, which came from the same place as the book of the generations of Adam….¹.
+Tradition further tells us that Enoch also had a book, which came from the same place as the book of the generations of Adam….¹
 
 footnotes:
-¹ Here follows a highly allusive passage identifying Enoch with “the lad” (v. Prov. 22, 6), i.e. Metatron
+¹ Here follows a highly allusive passage identifying Enoch with “the lad” (v. Prov. 22, 6), i.e. Metatron.
 
 
 ###### Zohar, Bereshit 48:6
@@ -8204,10 +8204,10 @@ R. Isaac said: ‘The generations which followed in the steps of Seth were all p
 רַבִּי אֶלְעָזָר אָמַר זַמִין קוּדְשָׁא בְּרִיךְ הוּא לְתַקָּנָא עָלְמָא וּלְאַתְקָנָא רוּחָא בִּבְנֵי נְשָׁא בְּגִין דְּיוֹרְכוּן יוֹמִין לְעָלְמִין הֲדָא הוּא דִכְתִיב, (ישעיהו ס״ה:כ״ב) כִּי כִּימֵי הָעֵץ יְמֵי עַמִּי וְגו' וּכְתִיב, (שם כה) בִלַּע הַמָּוֶת לָנֶצַח וּמָחָה יְיָ אֱלֹהִים דִּמְעָה מֵעַל כָּל פָּנִים וְחֶרְפַּת עַמּוֹ יָסִיר מֵעַל כָּל הָאָרֶץ כִּי יְיָ דִּבֵּר: עַד כָּאן אִשְׁתַּכְלָלוּ מִילִין מִכָּאן וּלְהָלְאָה תִּקוּנָא דְּפָרְשָׁתָא: בְּרֵאשִׁית
 
 
-R. Eleazar said: ‘God will one day re-establish the world and strengthen the spirit of the sons of men so that they may prolong their days for ever, as it is written, “For as the days of a tree shall be the days of my people, etc.” (Is. 65, 22), and also, “He hath swallowed up death for ever, and the Lord God will wipe away tears from all faces, and the reproach of his people shall he take away from off all the earth, for the Lord hath spoken it” (Ibid. 25, 8).¹. A third commences on the fifth line of p. 39b, goes on to the eighth line of p. 40a, and is then interrupted and resumed towards the end of p. 45b. Pp. 38a-39b and 40a-45b contain a dissertation, or rather three allied dissertations, on the abodes of the righteous in Paradise, and of the angels (*Hekaloth* and *Medorin*), and on the halls of prayer (also called *Hekaloth*). These really constitute a separate work called *Hekaloth*, and therefore have not been included in this translation.²
+R. Eleazar said: ‘God will one day re-establish the world and strengthen the spirit of the sons of men so that they may prolong their days for ever, as it is written, “For as the days of a tree shall be the days of my people, etc.” (Is. 65, 22), and also, “He hath swallowed up death for ever, and the Lord God will wipe away tears from all faces, and the reproach of his people shall he take away from off all the earth, for the Lord hath spoken it” (Ibid. 25, 8).¹²
 
 footnotes:
-¹ Here closes the second exposition of the section Bereshith
+¹ Here closes the second exposition of the section Bereshith. A third commences on the fifth line of p. 39b, goes on to the eighth line of p. 40a, and is then interrupted and resumed towards the end of p. 45b. Pp. 38a-39b and 40a-45b contain a dissertation, or rather three allied dissertations, on the abodes of the righteous in Paradise, and of the angels (Hekaloth and Medorin), and on the halls of prayer (also called Hekaloth). These really constitute a separate work called Hekaloth, and therefore have not been included in this translation.
 ² This page is not translated in our text as explained in the Translator’s note on page 37b.
 
 
@@ -9447,10 +9447,10 @@ R. Simeon said: ‘The expression “God saw the light that it was good” means
 תָּא חֲזֵי, נְהִירוּ עִלָּאָה לְמֶהוֵי נָהִיר הַאי אוֹר. וּמֵהַהוּא נְהִירוּ חַדוּ לְכֹלָּא בֵּיהּ. וְהוּא יָמִינָא לְאִתְעַטְּרָא גּוּלְפוֹי (נ"א גליפי) גְּלִיפִין בַּהֲדֵיהּ וְהָא אִתְּמָר. כְּתִיב, (תהילים ל״א:כ׳) מָה רַב טוּבְךָ אֲשֶׁר צָפַנְתָּ לִירֵאֶיךָ פָּעַלְתָּ לַחוֹסִים בָּךְ. מָה רַב טוּבְךָ דָּא אוֹר קַדְמָאָה דְּגָנִיז קוּדְשָׁא בְּרִיךְ הוּא, לִירֵאֶיךָ לַצַּדִּיקִים לְאִנּוּן דַּחֲלֵי חַטָּאָה כִּדְקָאֲמָרָן.
 
 
-this light continued to emanate from the supernal radiance, and through that radiance to bring gladness to all. This also is the Right Hand through which the most deeply graven letters¹, of the sacred name. are crowned, as has been explained. The treasuring up of this primal light is referred to in the verse, “How great is thy goodness which thou hast laid up for them that fear thee, which thou hast wrought for them that trust in thee” (Ps. 31, 20).
+this light continued to emanate from the supernal radiance, and through that radiance to bring gladness to all. This also is the Right Hand through which the most deeply graven letters¹ are crowned, as has been explained. The treasuring up of this primal light is referred to in the verse, “How great is thy goodness which thou hast laid up for them that fear thee, which thou hast wrought for them that trust in thee” (Ps. 31, 20).
 
 footnotes:
-¹ The letters Yod, He, Vau
+¹ The letters Yod, He, Vau, of the sacred name.
 
 
 ###### Zohar, Bereshit 71:1
@@ -10754,10 +10754,10 @@ All colours seen in a dream are of good presage, except blue; this is ever consu
 וְאִי תֵימָא הָכִי נָמֵי שָׁרְיָא בִּשְׁמַיָא לְעֵילָא וְכַמָּה חַיָּלִין אִנּוּן לְעֵילָא וְכֻלְהוּ (שצי ואכיל) קָיְימֵי. תָּא חֲזֵי, כָּל אִנּוּן דִּלְעֵילָא בְּהַהוּא נְהוֹרָא תִּכְלָא אִתְכַּלְּלָן. אֲבָל תַּתָּאֵי לָאו הָכִי דְּאִנּוּן מִלָּה גַּסָּה עָלְמָא (נ"א אחרא לתתא על מה) דְּקָיְימָא וְשָׁרְיָא עֲלֵיהּ. וּבְגִין כָּךְ אָכִיל וְשָׁצֵי לוֹן. וְלֵית לָהּ מִלָּה אָחֳרָא לְתַתָּא בְּעָלְמָא דְּלָא אִשְׁתְּצֵי. בְּגִין דִּנְהוֹרָא תִּכְלָא שָׁצֵי לְכָל מַה דְּקָיְימָא עֲלֵיהּ.
 
 
-It is true that it also pervades the heaven, and there are many objects there which are imperishable. These, however, are constituted of this blue light, whereas the lower ones are of coarser material, and constitute a lower world on which the upper one rests. Hence the blue light consumes and destroys them.’¹ is a Cabbalistic interpolation on the origin of the Serpent.²
+It is true that it also pervades the heaven, and there are many objects there which are imperishable. These, however, are constituted of this blue light, whereas the lower ones are of coarser material, and constitute a lower world on which the upper one rests. Hence the blue light consumes and destroys them.’¹²
 
 footnotes:
-¹ From this point to 52a ad fin.
+¹ From this point to 52a ad fin. is a Cabbalistic interpolation on the origin of the Serpent.
 ² Our translation of the Hebrew text resumes with the fifth line from the bottom of page 52a.
 
 
@@ -12511,10 +12511,10 @@ R. Judah said: ‘The word *ish* (man) is applied to him because he was righteou
 רַבִּי יְהוּדָה פָּתַח (תהילים מ״ו:ט׳) לְכוּ חֲזוּ מִפְעֲלוֹת אֱלֹהִים אֲשֶׁר שָׂם שַׁמּוֹת בָּאָרֶץ. הַאי קְרָא אוּקְמוּהָ וְאִתְּמָר. אֲבָל לְכוּ חֲזוּ וְגו'. (מאי חזו כמא דאת אמר, (ישעיהו כ״א:ב׳) חזות קשה הוגד לי. בעובדוי דקודשא בריך הוא אתגלי נבואה עלאה לבני נשא. אשר שם שמות בארץ. שמות ודאי דהא שמא גרים לכלא) (והוא לשון שממון) דְּאִלּוּ הֲווּ מִפְעֲלוֹת יוד הא ואו הא שָׂם קִיּוּם בָּאָרֶץ, אֲבָל בְּגִין דְּהֲווּ מִפְעֲלוֹת שְׁמָא דֵאלהִים שָׂם שַׁמּוֹת בָּאָרֶץ.
 
 
-R. Judah once expounded the text: *Come, behold the works of the Lord*,¹). But it is obvious from what follows that the *Zohar* read *Elohim* (God). *who hath made desolations in the earth* (Ps. 46, 9). ‘If,’ he said, ‘it had been the works of *Tetragrammaton*, then they would have brought more life into the world, but being the works of *Elohim*, they made desolation in the world.’
+R. Judah once expounded the text: *Come, behold the works of the Lord*,¹ *who hath made desolations in the earth* (Ps. 46, 9). ‘If,’ he said, ‘it had been the works of *Tetragrammaton*, then they would have brought more life into the world, but being the works of *Elohim*, they made desolation in the world.’
 
 footnotes:
-¹ So our texts (Tetragrammaton
+¹ So our texts (Tetragrammaton). But it is obvious from what follows that the Zohar read Elohim (God).
 
 
 ###### Zohar, Bereshit 102:2
@@ -14892,10 +14892,10 @@ This accords with a remark of R. Simeon, that a man possessed of an evil eye car
 (ועל דא) מַה כְּתִיב בְּבִלְעָם (במדבר כ״ד:ג׳) וּנְאֻם הַגֶּבֶר שְׁתֻם הָעָיִן. דְּעֵינָא בִּישָׁא הֲוָה לֵיהּ וּבְכָל אֲתַר דְּהֲוָה מִסְתַּכֵּל בֵּיהּ הֲוָה אַמְשִׁיךְ עֲלֵיהּ רוּחַ מְחַבְּלָא. וּבְגִין כָּךְ הֲוָה בָּעֵי לְאִסְתַּכָּלָא בְּהוּ בְּיִשְׂרָאֵל בְּגִין דִּישֵׁצֵי בְּכָל אֲתַר דְּעֵינֵיהּ הֲוָה מִסְתַּכֵּל. מַה כְּתִיב וַיִּשָּׂא בִּלְעָם אֶת עֵינָיו דְּזָקִיף עֵינָא חַד וּמָאִיךְ עֵינָא חַד בְּגִין לְאִסְתַּכָּלָא בְּהוּ בְּיִשְׂרָאֵל בְּעֵינָא בִּישָׁא.
 
 
-An example of a man with an evil eye was Balaam, of whom it is written, “thus saith the man whose eye is closed”¹. (Num. 24, 3); this means that he was possessed of an evil eye, and on whatsoever he fixed his gaze he drew thereon the destroying spirit. Knowing this, he sought to fix his gaze on Israel, in order that he might destroy everything upon which his look should fall. Thus it is written, “And Balaam lifted up his eye” (*Ibid.* 2), indicating that he raised one eye and lowered the other, so that his evil eye should fall upon Israel.
+An example of a man with an evil eye was Balaam, of whom it is written, “thus saith the man whose eye is closed”¹ (Num. 24, 3); this means that he was possessed of an evil eye, and on whatsoever he fixed his gaze he drew thereon the destroying spirit. Knowing this, he sought to fix his gaze on Israel, in order that he might destroy everything upon which his look should fall. Thus it is written, “And Balaam lifted up his eye” (*Ibid.* 2), indicating that he raised one eye and lowered the other, so that his evil eye should fall upon Israel.
 
 footnotes:
-¹ So the Rabbinical interpretation of the word sh’thum
+¹ So the Rabbinical interpretation of the word sh’thum.
 
 
 ###### Zohar, Noach 26:6
@@ -15016,10 +15016,10 @@ For when the day comes on which the Holy One, blessed be He, will raise the dead
 וְלָא יָהִיב לוֹן קוּדְשָׁא בְּרִיךְ הוּא נִשְׁמָתִין אֶלָּא בְּאַרְעָא דְיִשְׂרָאֵל. דִּכְתִיב, (יחזקאל ל״ז:י״ב) הִנֵּה אֲנִי פּוֹתֵחַ אֶת קִבְרוֹתֵיכֶם וְהַעֲלֵיתִי אֶתְכֶם מִקִּבְרוֹתֵיכֶם עַמִּי וְהֵבֵאתִי אֶתְכֶם אֶל אַדְמַת יִשְׂרָאֵל. דְּיִתְגַּלְגְּלוּן תְּחוֹת אַרְעָא. וּלְבָתַר מַה כְּתִיב וְנָתַתִּי רוּחִי בָכֶם וִחְיִיתֶם וְגו'. דְּהָא בְּאַרְעָא דְיִשְׂרָאֵל יְקַבְּלוּן נִשְׁמָתִין כָּל (אנון) בְּנֵי עָלְמָא. בַּר אִלֵּין (דרא דטופנא) דְּאִסְתָּאֲבוּ וּסְאִיבוּ אַרְעָא. בְּאִלֵּין כְּתִיב וַיִּמָּחוּ מִן הָאָרֶץ. מִן הָאָרֶץ דַּיְיקָא. וְאַף עַל גַּב דְּאַקְשׁוּ וְאַפְלִיגוּ קַדְמָאֵי עַל דָּא. וַיִּמָּחוּ כְּמָא דְאַתְּ אָמֵר, (תהילים ס״ט:כ״ט) יִמָּחוּ מִסֵּפֶר חַיִים.
 
 
-But God will not restore their souls¹ (v. pp. 203, 278). to them save in the land of Israel, as it is written, “Behold I will open your graves, and cause you to come up out of your graves, O my people, and I will bring you into the land of Israel” (to which they will roll through subterranean passages), and then “I will put my spirit in you and you shall live” (Ezek. 37, 12, 14). We see thus that only in the land of Israel will souls be provided for the resurrected. But those will be excluded who defile themselves and defile the earth, and of them it is written, “and they were blotted out of the earth”. The word “earth” we take to mean here “the land of the living” (although some of the ancient sages question this), and the whole expression is analogous to the verse, “let them be blotted out of the book of the living” (Ps. 69, 29).’
+But God will not restore their souls¹ to them save in the land of Israel, as it is written, “Behold I will open your graves, and cause you to come up out of your graves, O my people, and I will bring you into the land of Israel” (to which they will roll through subterranean passages), and then “I will put my spirit in you and you shall live” (Ezek. 37, 12, 14). We see thus that only in the land of Israel will souls be provided for the resurrected. But those will be excluded who defile themselves and defile the earth, and of them it is written, “and they were blotted out of the earth”. The word “earth” we take to mean here “the land of the living” (although some of the ancient sages question this), and the whole expression is analogous to the verse, “let them be blotted out of the book of the living” (Ps. 69, 29).’
 
 footnotes:
-¹ The neshamah
+¹ The neshamah (v. pp. 203, 278).
 
 
 ###### Zohar, Noach 27:7
@@ -18268,10 +18268,10 @@ Thus had not Sarai been taken to Pharaoh, he would not have been plagued, and it
 רַבִּי יוֹסֵי פָּתַח וְאָמַר (תהילים ג׳:ד׳) וְאַתָּה יְיָ מָגֵן בַּעֲדִי כְּבוֹדִי וּמֵרִים רֹאשִׁי. אָמַר דָּוִד אַף עַל גַּב דְּכָל בְּנֵי עָלְמָא יֵיתוּן לַאֲגָחָא בִּי קְרָבָא, וְאַתָּה יְיָ מָגֵן בַּעֲדִי. תָּא חֲזֵי, כְּתִיב מָגֵן בַּעֲדִי. אָמַר דָּוִד לְקוּדְשָׁא בְּרִיךְ הוּא, רִבּוֹנוֹ שֶׁל עוֹלָם מִפְּנֵי מָה לָא עַבְדֵי בִּי חֲתִימָה דִבְרָכָה כְּמָה דְּחָתְמֵי בְּרָכָה בְּאַבְרָהָם דִּכְתִיב אָנֹכִי מָגֵן לָךְ. וְאָמְרֵי מָגֵן אַבְרָהָם.
 
 
-R. Jose expounded the text: *Thou, O Lord, art a shield about me, my glory and the lifter up of mine head* (Ps. 3, 4). He said: ‘What David meant was: “though the whole world should come to make war on me, thou, O Lord, art a shield about me”. David further said to God: “Sovereign of the Universe, wherefore do not the Israelites conclude one of their blessings with my name as they do with the name of Abraham,¹. of whom it is written ‘I am thy shield’ (Gen. 15, 1)?”
+R. Jose expounded the text: *Thou, O Lord, art a shield about me, my glory and the lifter up of mine head* (Ps. 3, 4). He said: ‘What David meant was: “though the whole world should come to make war on me, thou, O Lord, art a shield about me”. David further said to God: “Sovereign of the Universe, wherefore do not the Israelites conclude one of their blessings with my name as they do with the name of Abraham,¹ of whom it is written ‘I am thy shield’ (Gen. 15, 1)?”
 
 footnotes:
-¹ The first blessing of the Amidah
+¹ The first blessing of the Amidah.
 
 
 ###### Zohar, Lech Lecha 13:6
@@ -18304,10 +18304,10 @@ my thoughts should not have passed my mouth’ (Ps. 17, 3). I said, Examine me, 
 וְעִם כָּל דָּא חָתְמִין בֵּיהּ בְּרָכָה דְּקָאֲמָרָן מָגֵן דָּוִד, וּבְגִין כָּךְ אָמַר דָּוִד וְאַתָּה יְיָ מָגֵן בַּעֲדִי, כְּבוֹד וּמֵרִים רֹאשִׁי. (ד"א ל"ג והאי) וַדַּאי דַּרְגָּא דָּא יְקָרָא דִילִי דְּאֲנָא מִתְעַטַּרְנָא בֵּיהּ:
 
 
-(And with all this the Israelites do conclude a blessing with his name.¹. Therefore David said: “‘Thou, O Lord, art a shield about me, my glory and the lifter up of my head’: this grade assuredly is my glory with which I am crowned.”’
+(And with all this the Israelites do conclude a blessing with his name.¹ Therefore David said: “‘Thou, O Lord, art a shield about me, my glory and the lifter up of my head’: this grade assuredly is my glory with which I am crowned.”’
 
 footnotes:
-¹ The third blessing after the Haftarah
+¹ The third blessing after the Haftarah.
 
 
 ###### Zohar, Lech Lecha 13:9
@@ -19800,10 +19800,10 @@ AND HE WAS A PRIEST TO THE MOST HIGH GOD, the whole thus being in the most perfe
 וַיִּתֶּן לוֹ מַעֲשֵׂר מִכֹּל. מַאי מַעֲשֵׂר מִכֹּל מֵאִנּוּן בִּרְכָאן דְּנָפְקֵי מִכֹּל. בְּגִין דְּאִיהוּ אֲתַר דְּכָל בִּרְכָאן דְּנָחֲתֵי לְעָלְמָא מִתַּמָּן נָפְקֵי. דָּבָר אַחֵר וַיִּתֵּן לוֹ מַעֲשֵׂר מִכֹּל. קוּדְשָׁא בְּרִיךְ הוּא יַהַב לֵיהּ מַעַשְׂרָא. וּמַאן אִיהוּ, דָּא דַרְגָּא דְּכָל פִּתְחִין דִּמְהֵימְנוּתָא וּבִרְכָאן דְּעָלְמָא בֵּיהּ קָיְימֵי וְאִיהוּ מַעֲשֵׂר וְאִיהוּ חַד מֵעֲשָׂרָה וְאִיהוּ עֲשָׂרָה מִמֵּאָה. מִכָּאן וּלְהָלְאָה עָאל אַבְרָהָם בְּקִיּוּמָא דִלְעֵילָא כְּדְקָא חָזֵי.
 
 
-AND HE GAVE HIM A TENTH OF ALL, to wit, of those blessings which issue from “all”, the source of all the blessings which descend upon the world. According to another explanation, God gave Abram a tenth, namely, the grade¹. in which all the sources of faith and blessing are established, and which is the tenth, one out of ten and ten out of a hundred; and from this point onwards Abram was fully confirmed from above.’
+AND HE GAVE HIM A TENTH OF ALL, to wit, of those blessings which issue from “all”, the source of all the blessings which descend upon the world. According to another explanation, God gave Abram a tenth, namely, the grade¹ in which all the sources of faith and blessing are established, and which is the tenth, one out of ten and ten out of a hundred; and from this point onwards Abram was fully confirmed from above.’
 
 footnotes:
-¹ Malkuth
+¹ Malkuth.
 
 
 ###### Zohar, Lech Lecha 24:22
@@ -21267,10 +21267,10 @@ Another then discoursed on the text: *Though an host should encamp against me,�
 וְאִי תֵימָא אִי הָכִי הָא שְׁאָר בְּנֵי עָלְמָא הָכִי. אַמַּאי דָּוִד בִּלְחוֹדוֹי וְלָא אָחֳרָא. אֶלָּא בְּגִין דְּאֲחִידָא בֵּיהּ וְאִתְרְמִיזָא בֵּיהּ וְהוּא כִתְרָא דְּמַלְכוּתָא.
 
 
-If so, it may be said, why should David alone be confident in it and not everyone else? The answer is that this *zoth* was attached to him in a peculiar degree, being the crown of the kingdom¹, of which David’s throne was the counterpart below..
+If so, it may be said, why should David alone be confident in it and not everyone else? The answer is that this *zoth* was attached to him in a peculiar degree, being the crown of the kingdom¹.
 
 footnotes:
-¹ i.e. of the Sefirah Malkuth
+¹ i.e. of the Sefirah Malkuth, of which David’s throne was the counterpart below.
 
 
 ###### Zohar, Lech Lecha 35:18
@@ -21721,10 +21721,10 @@ Further we may ask, why is the term “God Almighty” (*El Shaddai*) used here 
 וּרְשִׁימִין בְּהוֹן, וּמַאי רִשּׁוּמָא אִית בְּהוֹן, דְּאִתְחֲזֵי בְּהוּ שי"ן דל"ת וְלָא יַתִּיר, וּבְגִין כָּךְ אִסְתַּאֲבוּן בְּהוּ וְאִתְדַּבְּקוּן בְּהוּ. בָּתַר דְּאִתְגְּזָרוּ נָפְקִין מֵאִלֵּין וְעָאלִין בְּגַדְפוֹי דִּשְׁכִינְתָּא וְאִתְגַּלְּיָא בְּהוּ יו"ד רְשִׁימָא קַדִּישָׁא אָת קְיָימָא שְׁלִים וְאִתְרְשִׁים בְּהוּ שד"י וְאִשְׁתְּלִים בְּקִיּוּמָא שְׁלִים, וְעַל דָּא כְּתִיב בְּהַאי אֲנִי אֵל שַׁדַּי.
 
 
-The mark consists of the letters *Shin* and *Daleth*,¹ (demon). and therefore they are polluted with the demons and cling to them. After circumcision, however, they escape from them and enter under the wings of the Shekinah, as they display the letter *Yod*, the holy mark and the sign of the perfect covenant, and there is stamped upon them the name *Shaddai* (Almighty), complete in all its letters. Hence we find written in this connection, “I am *El Shaddai*.”
+The mark consists of the letters *Shin* and *Daleth*,¹ and therefore they are polluted with the demons and cling to them. After circumcision, however, they escape from them and enter under the wings of the Shekinah, as they display the letter *Yod*, the holy mark and the sign of the perfect covenant, and there is stamped upon them the name *Shaddai* (Almighty), complete in all its letters. Hence we find written in this connection, “I am *El Shaddai*.”
 
 footnotes:
-¹ Forming the word Shed
+¹ Forming the word Shed (demon).
 
 
 ###### Zohar, Lech Lecha 35:59
@@ -26600,10 +26600,10 @@ In this way the Holy One will have dwelt with her in exile vears to the number o
 אָמַר לֵיהּ רַבִּי יוֹסֵי שַׁפִּיר קָאֲמַרְתְּ בְּגִין דְּאִיהוּ גּוֹ רָזָא דְּאַתְוָון. וְלֵית לָן לְאַתְעָרָא חוּשְׁבַּן וְקִצִּין אָחֳרָנִין, דְּהָא בְּסִפְרָא דְּרַב יֵיבָא סָבָא אַשְׁכְּחָן חוּשְׁבַּן דָּא דִּכְתִיב, (ויקרא כ״ו:ל״ד) אָז תִּרְצֶה הָאָרֶץ. וְהוּא רָזָא דְּוא"ו דִּכְתִיב, (ויקרא כ״ו:מ״ב) וְזָכַרְתִּי אֶת בְּרִיתִי יַעֲקוֹב וְדָא הוּא וא"ו כֹּלָּא כְּחֲדָא, וְעַל דָּא אֶזְכּוֹר, וּלְבָתַר וְהָאָרֶץ אֶזְכּוֹר, דָּא כְּנֶסֶת יִשְׂרָאֵל. תִּרְצֶה. תִּתְרְעֵי אַרְעָא לְגַבֵּי קוּדְשָׁא בְּרִיךְ הוּא.
 
 
-Said R. Jose to him: ‘All you say is right, being mystically indicated by the letters, and we need not enter upon any other calculations regarding the end (*qets*). For in the book of the venerable R. Yeba we find the same calculation. The verse, “Then shall the land satisfy her Sabbaths” (Lev. 26, 34) is an allusion to the mystical implication of the Vau, as indicated in a subsequent verse, “And I will remember my covenant with Jacob”¹, i.e. with a *vau*. v. *infra*, p. 369. (*Ibid.* 42), and then it says, “and I will remember the land” (*Ibid.*), indicating the community of Israel. The word “will satisfy” (*tirzeh*) signifies that the Holy One will be favourable to her.
+Said R. Jose to him: ‘All you say is right, being mystically indicated by the letters, and we need not enter upon any other calculations regarding the end (*qets*). For in the book of the venerable R. Yeba we find the same calculation. The verse, “Then shall the land satisfy her Sabbaths” (Lev. 26, 34) is an allusion to the mystical implication of the Vau, as indicated in a subsequent verse, “And I will remember my covenant with Jacob”¹ (*Ibid.* 42), and then it says, “and I will remember the land” (*Ibid.*), indicating the community of Israel. The word “will satisfy” (*tirzeh*) signifies that the Holy One will be favourable to her.
 
 footnotes:
-¹ The name Jacob is in this verse exceptionally spelt plene
+¹ The name Jacob is in this verse exceptionally spelt plene, i.e. with a vau. v. infra, p. 369.
 
 
 ###### Zohar, Vayera 30:14
@@ -35444,10 +35444,10 @@ God said in reply to him: “Am I the one that kills the sons of men? Have the g
 וְשַׁעֲרֵי צַלְמָוֶת תִּרְאֶה. מַאן אִינוּן שַׁעֲרֵי מָוֶת ומַאן אִינוּן שַׁעֲרֵי צַלְמָוֶת. אֶלָּא מָוֶת וְצַלְמָוֶת כְּחֲדָא אִינוּן, וְזִוּוּגָא חָדָא אִינוּן. מָוֶת הָא אִתְּמָר, דָּא מַלְאַךְ הַמָּוְת, וְהָא אוּקְמוּהָ. צַלְמָוֶת, צֵל מָוֶת. הַאי אִיהוּ מַאן דְּרָכִיב עֲלֵיהּ, וְאִיהוּ צִלָּא דִילֵיהּ, וְתוּקְפָא דִילֵיהּ, לְאִזְדַּוְּוגָא כְּחֲדָא, בְּקִשּׁוּרָא חַד וְאִינוּן חַד.
 
 
-There are here mentioned both “death” and “the shadow of death”. These are a pair, the one being the angel of death, the other his rider,¹. who also is his protecting shadow and strength, the two being linked together and forming but one being.
+There are here mentioned both “death” and “the shadow of death”. These are a pair, the one being the angel of death, the other his rider,¹ who also is his protecting shadow and strength, the two being linked together and forming but one being.
 
 footnotes:
-¹ The grade Geburah
+¹ The grade Geburah.
 
 
 ###### Zohar, Vayetzei 28:4
@@ -36060,10 +36060,10 @@ Now Jacob desired to institute evening prayer and so restore the light of the mo
 וְיַעֲקֹב כַּד בָּעָא לְאַתְקָנָא לְהַאי דַרְגָּא, סָלִיק לְכָל אִינוּן דִּינִין וּגְבוּרָן מִינָהּ, וְאוֹקִים לוֹן בָּרְהָטִים, בְּאִינוּן רְהָטִים אַרְבַּע, דְּקָיְימֵי תְּחוֹת הַאי (במדבר כ״א:י״ח) בְּאֵר חֲפָרוּהָ שָׂרִים, דְּאִתְמַלְיָיא מֵאִינוּן נַחֲלִין וּמַבּוּעִין עִלָּאִין. בְּגִין דְּכַד נָפְקִין מַיִין מֵהַאי בְּאֵר קַדִּישָׁא, אִלֵּין אַרְבַּע נָטְלֵי כֹּלָּא. וְעַל דָּא אִקְרוּן רְהָטִים, וּמִתַּמָּן אַתְיָין כֹּלָּא לְמִשְׁתֵּי. וְאִינוּן דִּינִין וּגְבוּרָן, כֻּלְּהוּ קָיְימֵי תַּמָּן, לְנַטְלָא לְכָל חַד וְחַד כְּדְקָא חָזֵי לֵיהּ.
 
 
-So Jacob, in his desire to put himself right with that grade, “set the rods”, that is, he removed all the influences of severity and force symbolised by the rods, and “placed them in the gutters”, to wit, those four gutters¹, v. Ezek. 1, 5. that stand underneath “the well, which the princes digged” (Num. 21, 18), the well which was filled from those supernal rivers and fountains; for when water comes forth out of that sacred well, these four receive the whole of it, they being called gutters (*rehatim=swift* runners) for that reason, and to that source they all come to drink, taking of those implements of severity and force what is fitting for each.
+So Jacob, in his desire to put himself right with that grade, “set the rods”, that is, he removed all the influences of severity and force symbolised by the rods, and “placed them in the gutters”, to wit, those four gutters¹ that stand underneath “the well, which the princes digged” (Num. 21, 18), the well which was filled from those supernal rivers and fountains; for when water comes forth out of that sacred well, these four receive the whole of it, they being called gutters (*rehatim=swift* runners) for that reason, and to that source they all come to drink, taking of those implements of severity and force what is fitting for each.
 
 footnotes:
-¹ i.e. the four Hayyoth
+¹ i.e. the four Hayyoth, v. Ezek. 1, 5.
 
 
 ###### Zohar, Vayetzei 38:8
@@ -36228,10 +36228,10 @@ R. Isaac and R. Jesse were once walking together on the road. Said R. Jesse: ‘
 פָּתַח רִבִּי יִצְחָק וְאָמַר, (תהילים י״ח:מ״ז) חַי יְיָ וּבָרוּךְ צוּרִי וְיָרוּם אֱלֹהֵי יִשְׁעִי, הַאי קְרָא אִיהוּ רָזָא. חַי יְיָ, וְכִי לָא יְדַעְנָא דְּקוּדְשָׁא בְּרִיךְ הוּא אִקְרֵי חַי, אֶלָּא אֲפִילּוּ צַדִּיק, אִיהוּ אִקְרֵי חַי, דְּהָא חַי, צַדִּיק אִיהוּ לְעֵילָא וְצַדִּיק אִיהוּ לְתַתָּא. לְעֵילָא קוּדְשָׁא בְּרִיךְ הוּא אִקְרֵי חַי. לְתַתָּא צַדִּיק אִקְרֵי חַי, דִּכְתִיב, (שמואל ב כ״ג:כ׳) וּבְנָיָהוּ בֶּן יְהוֹיָדָע בֶּן אִישׁ חַי, אַמַּאי אִקְרֵי חַי בְּגִין דְּאִיהוּ צַדִּיק, דְּהָא צַדִּיק חַי אִקְרֵי, חַי הָעוֹלָמִים. וּבָרוּךְ צוּרִי, כֹּלָּא חַד, חַי וּבָרוּךְ, דְּלָא מִתְפָּרְשֵׁי מֵהַדָּדֵי, דְּכַד מִתְחַבְּרִין כְּחֲדָא. אִקְרֵי (שיר השירים ד׳:ט״ו) בְּאֵר מַיִם חַיִּים. דָּא נְבִיעַ לְגוֹ, וְדָא אִתְמַלְיָיא מִנֵּיהּ.
 
 
-R. Isaac then began a discourse on the verse: *The Lord liveth, and blessed be my Rock, and exalted be the God of my salvation* (Ps. 18, 47). ‘This verse’, he said, ‘has a recondite meaning We know that God is called “the living one”. But this verse indicates that the perfectly righteous man also is called “living one”, so that there is a righteous living one on high, and correspondingly a righteous living one here on earth. On high it is God who is called “living one”, and here below it is the righteous man who is called “living one”, as it is written: “And Benaiah the son of Jehoiada, the son of a living man”¹. (II Sam. 23, 20). He was so called because he was a righteous man, and the righteous man is called “living one”. The words “blessed by my Rock” have the same reference, since the Living One and the Blessed One are never parted, and when united are called “well of living waters”; the one flows in, and the other is filled therewith.
+R. Isaac then began a discourse on the verse: *The Lord liveth, and blessed be my Rock, and exalted be the God of my salvation* (Ps. 18, 47). ‘This verse’, he said, ‘has a recondite meaning We know that God is called “the living one”. But this verse indicates that the perfectly righteous man also is called “living one”, so that there is a righteous living one on high, and correspondingly a righteous living one here on earth. On high it is God who is called “living one”, and here below it is the righteous man who is called “living one”, as it is written: “And Benaiah the son of Jehoiada, the son of a living man”¹ (II Sam. 23, 20). He was so called because he was a righteous man, and the righteous man is called “living one”. The words “blessed by my Rock” have the same reference, since the Living One and the Blessed One are never parted, and when united are called “well of living waters”; the one flows in, and the other is filled therewith.
 
 footnotes:
-¹ According to the K’tib
+¹ According to the K’tib.
 
 
 ###### Zohar, Vayetzei 39:3

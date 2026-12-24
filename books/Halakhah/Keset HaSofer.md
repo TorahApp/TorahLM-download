@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Keset Hasofer, Ungvar 1871 (Segments: 256, License: Public Domain)
 
-Version (En): Keset Hasofer, J. Wilhelm, 2024 [fr] (Segments: 54)
+Version (En): Keset HaSofer, trans. Jen Taylor Friedman; Sefaria Community Translation (Segments: 37)
 
 
 ## Siman 1
@@ -515,18 +515,12 @@ Those who write sefarim, tefillin and mezuzot: when they come to lay the sheet d
 כל אות שיש בה ספק שמא אין בה כשיעור הראוי בענין שהוא פסולה או שמא אין צורתה עלי' בענין שהיא פסולה. מראין אותה לתינוק שאינו לא חכם ולא טיפש אם יודע לקרותה כהלכתה כשרה. ודוקא כשאנו מסופקים מועיל הבחנת התינוק משום דאז לא הוי רק גילוי מילתא בעלמ'. אבל אם אנו רואים שאין האות כהלכתו. וכן אם נפסק ויוד"י האלו"ף מן האלו"ף או יוד"י העי"ן והשי"ן ורגלי התי"ו וכדומה אעפ"י שהתינוק קורא אותו מאחר שעינינו רואות שאין האות כתיקונו פסול:
 
 
-1. Si l'on ne peut déterminer si une lettre a les proportions correctes, ou si l'on doute de sa forme, et que l'on pense qu'il pourrait s'agir d'une lettre incorrecte (pasul), on la montre à un enfant d'un niveau moyen. Si celui-ci la lit correctement, la lettre est valide. Le recours à un enfant pour vérifier la validité d'une lettre n'est pertinent que lorsqu'il est difficile de déterminer si la lettre est valide. Si l'on constate que la lettre est invalide (par exemple, si le yud de l'aleph, le shin ou l'ayin, ou la jambe du tav, est détachée), l'interprétation de l'enfant est inutile, car nous avons nous-mêmes constaté que la lettre est incorrecte et invalide.
-
-
 ###### Keset HaSofer 6:2
 
 [https://torahapp.org/share/book/Keset%20HaSofer/r/6:2](https://torahapp.org/share/book/Keset%20HaSofer/r/6:2)
 
 
 תינוק שאינו לא חכם ולא טיפש היינו שאינו מבין את הענין אבל יודע ומבין את האותיו' היטב. ואין צריכין לכסות בפניו את האותיות שלאחר האות שמסופקין בו אבל האותיות שלפניו נוהגין לכסות:
-
-
-2. Un enfant ni particulièrement intelligent ni particulièrement en retard est un enfant qui ne comprend pas le contexte mais qui connaît et reconnaît les lettres avec certitude. Il n'est pas nécessaire de cacher les lettres qui suivent celle en question, mais il est d'usage de cacher les lettres précédentes.
 
 
 ###### Keset HaSofer 6:3
@@ -537,18 +531,12 @@ Those who write sefarim, tefillin and mezuzot: when they come to lay the sheet d
 אות שנפסק בנקב ונשאר מקצתו גם מן הנקב ולמטה. אזי כשמראין אותו לתינוק לדעת אם נשאר בו שיעור אות צריכין לכסות את החלק שמתחת לנקב כי התינוק יצרפו ובאמת אין לו צירוף (ט"ז סי' ל"ב ס"ק י') וכן אם קפצה הדיו ממקצת אות ונשאר שם רושם. כשמראין לתינוק את הנשאר שהוא שחור להבחין אם בזה שהוא שחור יש בו שיעור אות צריכין לכסות את הרושם שלא יצרפו התינוק (פרמ"ג):
 
 
-3. Si une lettre est brisée par un trou, de sorte qu'il est impossible de déterminer si la partie restante est suffisamment grande pour former une lettre, et qu'il faut interroger un enfant, et qu'une partie de la lettre demeure sous le trou, il faut recouvrir cette partie. Sinon, l'enfant lira cette partie avec le reste de la lettre, et son jugement sera altéré car les deux parties ne pourront pas être jointes (Mishnah Berurah 32:10). De même, si l'encre s'est écaillée d'une partie de la lettre, laissant une empreinte, lorsqu'on montre la partie intacte à un enfant pour déterminer si elle est assez grande pour former une lettre, il faut recouvrir l'empreinte afin que l'enfant ne la lise pas avec la lettre (Peri Megadim).
-
-
 ###### Keset HaSofer 6:4
 
 [https://torahapp.org/share/book/Keset%20HaSofer/r/6:4](https://torahapp.org/share/book/Keset%20HaSofer/r/6:4)
 
 
 אם התינוקות מחולקין הולכין אחר הרוב (לדוד אמת):
-
-
-4. Si les enfants ne sont pas d’accord, on suit la majorité (Le-David Emet).
 
 
 
@@ -2136,18 +2124,12 @@ Those who write sefarim, tefillin and mezuzot: when they come to lay the sheet d
 כבר מבואר בסי' כ"ב סעיף א' סדר הנחת הפרשיות בשל ראש. קדש. והיה כי יבאך. שמע. והיה אם שמע. וכן בשל יד כך הן מסודרו'. וזו היא שיטת רש"י והרמב"ם וכן הוא מנהג העולם. אבל רבינו תם יש לו שיטה אחרת. דהיינו קדש משמאל המניח. ואחרי' והיה כי יבאך. ואחרי' בבית הג' והי' אם שמע. ובבית הד' שהוא החיצון מצד הימין שמע. וכן בשל יד מסודרות כך. קדש. והכ"י והא"ש. שמע:
 
 
-1. Nous avons déjà expliqué, au chapitre 22:1, l'ordre d'insertion des portions dans le shel rosh : kadesh, ve-haya ki, shema, ve-haya im. Cet ordre se retrouve également dans le shel yad. C'est l'avis de Rachi et de Maïmonide, et c'est la coutume universelle. Cependant, Rabeinou Tam avait un avis différent : le kadesh devait se trouver à gauche de celui qui le porte, puis ve-haya ki et ve-haya im dans le troisième compartiment, et le shema dans le compartiment extérieur à droite. L'ordre était le même dans le shel yad : kadesh, ve-haya ki, ve-haya im, shema.
-
-
 ###### Keset HaSofer 26:2
 
 [https://torahapp.org/share/book/Keset%20HaSofer/r/26:2](https://torahapp.org/share/book/Keset%20HaSofer/r/26:2)
 
 
 ואף שמנהג העולם כרש"י והרמב"ם. מ"מ ירא שמים יצא ידי שניהם ויעשה שתי זוגות תפילין ויניח שתיהן. ויכוין בהנחתן שבאותן שהן כהלכה יוצא ידי חובתו והאחרות הן כרצועות בעלמא. כי מקום יש בראש להניח שתי תפילין וכן בזרוע. ובלבד שלא יהיו רחבות עם המעברתא והתיתורא יותר משתי אצבעות כי אין מקום בראש כ"א שיעור ארבע אצבעות (מחה"ש) ואם אינו יודע לכוין את המקום ולהניח שתיהן יחד נוהגין שמניחין של רש"י ומברכין עליהן ומתפללין בהן ואחר התפלה מניחין של ר"ת בלא ברכות וקורין בהן פרשות שמע. והיה אם שמע (אבל פ' ויאמר אינו צריך לקרות בהן. עטז"ק):
-
-
-2. Bien que la coutume universelle soit de suivre Rachi et Maïmonide, les plus pieux observent les deux avis, confectionnant et posant deux paires de tefillin. Ils souhaitent que, lorsqu'ils les posent, la paire correcte soit celle avec laquelle ils accomplissent la mitsva, l'autre servant simplement de lanière. En effet, les emplacements sur la tête et le bras où l'on pose les tefillin sont suffisamment grands pour les deux paires, à condition que les tefillin, y compris la titura et la ma-abarta, mesurent moins de deux doigts de large, l'emplacement correct sur la tête ne mesurant que quatre doigts (Maḥatzit ha-Shekel). Si l'on ne sait pas comment trouver l'emplacement correct pour poser les deux paires simultanément, il est d'usage de poser les tefillin selon Rachi, de réciter la bénédiction et de prier avec. Après la prière, on pose les tefillin selon Rabeinu Tam sans bénédiction et on récite le Shema et le Ve-haya im (mais il n'est pas nécessaire de réciter le Vayomer avec ces tefillin – Ateret Zekenim).
 
 
 ###### Keset HaSofer 26:3
@@ -2158,9 +2140,6 @@ Those who write sefarim, tefillin and mezuzot: when they come to lay the sheet d
 גם לר"ת צריכין לכתבן כסדר שהן כתובות בתורה. לכן בשל יד שהן בקלף אחד יניח חלק כשיעור פ' והיה אם שמע ויכתוב מתחלה שמע ואהב והא"ש. וצריך להניח בסוף פ' והא"ש. חלק כשיעור ט' אותיות כדי שפרשת שמע שאחריה תהא פתוחה כמו שהיא פתוחה בתורה. ופרשת והיה אם שמע שאנו נוהגין בתפילין של רש"י לעשותה בסתומה חלוקה כמ"ש בסי' כ' סעיף ז' גם בתפילין דר"ת יעשו כן דהיינו שיניחו בסוף פ' והיה כי יבאך שיעור פחות מט' אותיות (יודי"ן) וכן בתחלת והא"ש ובצירוף יהי' כשיעור ט' אותיות (יודי"ן):
 
 
-3. Rabbeinou Tam confirme que les versets doivent être écrits dans l'ordre de leur apparition dans la Torah. Par conséquent, dans le shel yad, où ils figurent tous sur une seule pièce de klaf, il laisse suffisamment d'espace pour écrire Ve-haya im avant d'écrire Shema, puis écrit Shema et revient ensuite sur Ve-haya im. À la fin de Ve-haya im, il doit laisser un espace de la taille de neuf lettres, afin que Shema, qui suit, soit petuḥa, comme dans la Torah. La portion Ve-haya im est écrite différemment dans les tefillin de Rachi – un espace est laissé pour former la setuma, comme expliqué au chapitre 20:7 – et c'est également le cas dans les tefillin de Rabbeinou Tam. C'est-à-dire qu'il laisse un espace de moins de neuf lettres (yuds) à la fin de Ve-haya ki, et un autre espace de moins de neuf lettres (yuds) au début de Ve-haya im, de sorte que les deux espaces ensemble mesurent neuf lettres (yuds).
-
-
 ###### Keset HaSofer 26:4
 
 [https://torahapp.org/share/book/Keset%20HaSofer/r/26:4](https://torahapp.org/share/book/Keset%20HaSofer/r/26:4)
@@ -2169,18 +2148,12 @@ Those who write sefarim, tefillin and mezuzot: when they come to lay the sheet d
 לא יניח שתי הזוגות בכיס אחד כי האחת מהן חול ואסור להניחן בכיס של תפילין אלא יעשה שני כיסים וסימן לכל כיס שלא להחליפן וכל שכן שאין להחליף את הרצועו' והבתים והפרשיות (הרמ"ע) ואל יעשה סימנים של אותיות בגופי התפילין להכיר בין של רש"י לשל ר"ת אלא ימציאו להם סמניות אחרות שיהי' בהן טביעת עין וסימנים מובהקים בגדלן ובקטנן של בתים או ברצועותיהן וכיוצא לא זולת (שם סי' ל"ח):
 
 
-4. Il est interdit de mettre les deux paires dans le même sac, car l'une des paires n'est pas sacrée et ne peut être placée dans un sac à tefillin ; il convient plutôt d'avoir deux sacs distincts, étiquetés afin d'éviter toute confusion. Il est d'autant plus interdit d'intervertir les lanières, les boîtiers ou toute autre partie des tefillin (R' Menaḥem Azariyah). Il est interdit d'étiqueter les tefillin eux-mêmes pour les distinguer de ceux de Rachi et de ceux de Rabbeinou Tam ; il faut se fier à d'autres caractéristiques physiques pour les différencier. Des différences notables, telles que la taille relative des boîtiers ou des lanières, ne sont pas considérées comme inférieures (ibid., chap. 38).
-
-
 ###### Keset HaSofer 26:5
 
 [https://torahapp.org/share/book/Keset%20HaSofer/r/26:5](https://torahapp.org/share/book/Keset%20HaSofer/r/26:5)
 
 
 אם נמצאה רצועה ואין יודעין אם היא של רש"י או של ר"ת. במדינות אלו שרוב העולם מניחין רק תפילין דרש"י תולין שזו הרצועה משל רש"י ואסורה בשל ר"ת:
-
-
-5. Si l'on trouve une lanière de tefillin sans savoir si elle provient de Rachi ou de Rabinou Tam, il convient, dans ces régions, de supposer qu'il s'agit d'une lanière de Rachi, car la grande majorité des gens portent uniquement des tefillin de Rachi. Par conséquent, il est déconseillé de la mettre sur des tefillin de Rabbeinou Tam.
 
 
 
@@ -2195,18 +2168,12 @@ Those who write sefarim, tefillin and mezuzot: when they come to lay the sheet d
 כיצד כותבין המזוזה. כותבין שתי פרשיות שמע והיה אם שמע על דף אחד ביריעה אחת . ומניח לה ריוח מלמעלה כמו הצי ציפורן וכן מלמטה כחצי ציפורן. ובתחלתה ישייר כדי לגול אותה אחר שתכרך. ובסופה אין צריכין להניח כלל רק כדי הקפת גויל לאותיו' (ש"ך):
 
 
-1. Comment on écrit la mezouza ? On écrit les deux paragraphes « Chéma » et « Ve-haya im shemoa » dans une seule colonne sur un feuillet, et on laisse un espace en haut aussi large qu'un demi-ongle, ainsi qu’un espace similaire d'un demi-ongle en bas. Sur les bords, on laisse suffisamment d’espace pour que lorsqu'on le roule, et à la fin, on n'a rien à laisser du tout au-delà de ce qui entoure les lettres (Sha'kh).
-
-
 ###### Keset HaSofer 27:2
 
 [https://torahapp.org/share/book/Keset%20HaSofer/r/27:2](https://torahapp.org/share/book/Keset%20HaSofer/r/27:2)
 
 
 צריך לכתבה בדף אחד ואם כתבה בב' או בג' דפין כשרה. כתבה בשני עורות אעפ"י שתפרן יחד פסולה. וכבר נתבאר בסי' ט' שצריכין לכתבה כסדרן:
-
-
-2. Elle doit être écrit sur une seule colonne, mais s’elle a été écrit sur deux ou trois colonnes, elle est casher. Si c’était écrit sur deux feuillets, même si elles étaient cousues ensemble, c’est invalide. Et il a déjà été expliqué au chapitre 9 que cela doit être écrit séquentiellement.
 
 
 ###### Keset HaSofer 27:3
@@ -2217,18 +2184,12 @@ Those who write sefarim, tefillin and mezuzot: when they come to lay the sheet d
 הריוח שבין פרשת שמע לפ' והא"ש מצוה לעשותו פ' סתומה. וכיון שנהגו להתחיל שיטה ז' בוהיה אם שמע אינו יכול לעשותו סתומה אליבא דכ"ע רק לדעת הרמב"ם:
 
 
-3. Pour l’espace entre « Chéma » avant « Ve-haya im shmoa », c'est une mitsva de le rendre stouma. Mais comme il est d'usage de commencer la septième ligne par « Ve-haya im shmoa », nous ne pouvons pas le faire stouma, selon la plupart des gens, sauf de l'avis du Rambam.
-
-
 ###### Keset HaSofer 27:4
 
 [https://torahapp.org/share/book/Keset%20HaSofer/r/27:4](https://torahapp.org/share/book/Keset%20HaSofer/r/27:4)
 
 
 צריכה עיבוד לשמה. ודעת רוב הפוסקים דאם כתבה בעור שאינו מעובד לשמה אפילו דיעבד פסולה. ומיהו בשעת הדחק שאם ימתין לעור מעובד לשמה תבטל המצוה יכתבנה על עור שאינו מעובד לשמה ויקבענה בלא ברכה וישתדל למצוא אחרת כשרה:
-
-
-4. Le parchemin nécessite un traitement lishmah. La plupart des halakhistes sont d’avis que si l’on écrit sur un parchemin qui n’a pas été traité lishmah, cela n’est pas valide, même a posteriori. Cependant, si attendre un parchemin jusqu’à qu’il soit lishma vous empêche de faire la mitsva, on peut écrire sur un parchemin ordinaire et le fixer sans bénédiction, et il faut essayer d'en obtenir un casher.
 
 
 ###### Keset HaSofer 27:5
@@ -2239,18 +2200,12 @@ Those who write sefarim, tefillin and mezuzot: when they come to lay the sheet d
 נהגו לעשותה כ"ב שיטין. על הארץ יכתוב בראש השיטה האחרונה ולא יכתוב בה יותר:
 
 
-5. Il est d'usage de le faire en 22 lignes, avec « Al ha-aretz » en tête de la dernière ligne ; sans rien écrire d’autre.
-
-
 ###### Keset HaSofer 27:6
 
 [https://torahapp.org/share/book/Keset%20HaSofer/r/27:6](https://torahapp.org/share/book/Keset%20HaSofer/r/27:6)
 
 
 כותב כל שטותיה שוות שלא תהא אחת ארוכ' מחברתה. ואם האריך בשיטה אחת יותר מבאותה שלפניה ובאותה שתחתי' קיצר יותר מבאותה שלפני פניה כשרה. ובלבד שלא יעשנה כקובה פי' אהל שהוא צר למעלה ורחב למטה כזה % או כזנב רחב למעלה וקצר למטה כזה % או כעיגול ואפי' אם עשאה רק מצד אחד כקובה או כזנב פסולה:
-
-
-6. Toutes les lignes sont écrites de la même longueur, de sorte qu'aucune n'est plus longue qu’un autre. Si une ligne sort plus longue que la ligne qui la précède et que la ligne suivante sort plus longue que celle qui la précède, elle est casher. Mais il ne doit pas être en forme de tente, c'est-à-dire étroit en haut et large en bas, ni avoir une queue, c'est-à-dire large en haut et étroit en bas, ni arrondi. Même si un seul côté était en tente ou en queue, c’est invalide.
 
 
 ###### Keset HaSofer 27:7
@@ -2261,18 +2216,12 @@ Those who write sefarim, tefillin and mezuzot: when they come to lay the sheet d
 מבפנים אסור להוסיף בה מאומה. אבל מבחוץ כותבים השם שדי כנגד הריוח שבין הפרשיות. ובקנה שמשימין אותה בו עושין שם נקב נגד השם שיהיה נראה מבחוץ. עוד נוהגין לכתוב מבחוץ כנגד ה' אלהינו ה' כוז"ו במוכס"ז כוז"ו שהן האותיות הסמוכות להן באלפא ביתא. ויהפוך אלה האותיות מכתיבת המזוזה כדי שיגיע כל אות נגד האות שהוא מתחלף בו:
 
 
-7. On ne peut rien ajouter d'autre dans la partie intérieure. À l'extérieur, on écrit le nom Shaddai en face de l'espace entre les paragraphes, et sur le boîtier de la mezouza [lit. le roseau dans lequel il est mis] on fait un trou en face du nom, afin qu'il soit visible de l'extérieur. Il est également d'usage d'écrire à l'extérieur, en face de « יקוק אלקינו יקוק », la séquence « כוזו במוכסז כוזו », qui sont les lettres qui les suivent dans l’alphabet. On écrit ces lettres à l'envers par rapport aux lettres de la mezouza, de sorte que chaque lettre soit en face de sa lettre de remplacement.
-
-
 ###### Keset HaSofer 27:8
 
 [https://torahapp.org/share/book/Keset%20HaSofer/r/27:8](https://torahapp.org/share/book/Keset%20HaSofer/r/27:8)
 
 
 מזוזת היחיד נבדקת שתי פעמים בשבע שנים ושל רבים (שאין להטריח עליהם) נבדקת שתי פעמים ביובל (ע' רא"ש סוף ה' תפילין):
-
-
-8. Les mezuzot d'un individu doivent être vérifiées deux fois tous les sept ans, et les mezuzot publiques (qui ne sont pas tellement utilisées) deux fois tous les cinquante ans (voir le Rosh à la fin des téfilines hilkhot).
 
 
 

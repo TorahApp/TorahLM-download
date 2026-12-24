@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 1818, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 1817)
+Version (En): Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934; Rashi Chumash, Metsudah Publications, 2009; Sefaria Community Translation (Segments: 1817)
 
 
 ## Chapter 1

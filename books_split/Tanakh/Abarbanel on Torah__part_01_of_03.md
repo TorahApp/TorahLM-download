@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torah Commentary of Yitzchak Abarbanel, Warsaw 1862 (Segments: 3514, License: Public Domain)
 
-Version (En): Etzion VBM (Segments: 237)
+Version (En): Abrabanel on 15:22; Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; The Biblical Exegesis of Don Isaac Abrabanel. PhD thesis by Dr. David E. Cohen, University of London, 2015; YU Torah miTzion Beit Midrash; Etzion VBM (Segments: 237)
 
 # Abarbanel on Torah — part 1 of 3
 

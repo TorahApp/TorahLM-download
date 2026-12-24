@@ -29,12 +29,12 @@ Version (En): The Way of The Baal Shem Tov. Adapted into English by Rabbi Amiram
 **צוואת הריב"ש ע"ה.** להיות תמים בעבודתו יתברך עבודה תמה ועיקר שלא לשכוח הדברים. ועיקר ללמוד בכל יום שיעור מוסר הן רב הן מעט.
 
 
-Rabbi Yisrael Baal Shem, peace be upon him, taught us to be wholehearted in our service of *HaShem*, blessed is He and to serve Him with simplicity.¹ Of primary importance is not to forget the Commandments we received directly from *HaShem*at *Chorev*² (*Aseret HaDvarim-עשרת הדברים*),³, your God, at *Chorev* etc.” and to study teachings of *Mussar*, that deal with developing good character traits and right conduct, on a daily basis, whether one studies a little or a lot.
+Rabbi Yisrael Baal Shem, peace be upon him, taught us to be wholehearted in our service of *HaShem*, blessed is He and to serve Him with simplicity.¹ Of primary importance is not to forget the Commandments we received directly from *HaShem*at *Chorev*² (*Aseret HaDvarim-עשרת הדברים*),³ and to study teachings of *Mussar*, that deal with developing good character traits and right conduct, on a daily basis, whether one studies a little or a lot.
 
 footnotes:
 ¹ Deuteronomy 18:13 and Rashi there.
 ² Mount Sinai
-³ Deuteronomy 4:9-10 – “Only beware for yourself and greatly beware for your soul, lest you forget the things that your eyes have beheld and lest you remove them from your heart all the days of your life, and make them known to your children and your children’s children – the day that you stood before HaShem
+³ Deuteronomy 4:9-10 – “Only beware for yourself and greatly beware for your soul, lest you forget the things that your eyes have beheld and lest you remove them from your heart all the days of your life, and make them known to your children and your children’s children – the day that you stood before HaShem, your God, at Chorev etc.”
 
 
 ###### Tzava'at HaRivash 1:2
@@ -78,10 +78,10 @@ footnotes:
 וכל דבר שיארע לו יאמר הלא זה הוא מאתו יתברך ואם בעיניו הגון וכו' וכל כוונתו לש"ש אבל מצד עצמו אין חילוק וזה מדרגה גדולה מאד.
 
 
-Whatever happens to you, say to yourself, “Is this not from *HaShem*, blessed is He? If it is proper in His eyes, it certainly is proper in mine.” That is, your motivation should be entirely for the sake of *HaShem*, blessed is He, but from your own perspective, it makes no difference. This is a very lofty level.⁸-שויתי” of the year 5720 by the Lubavitcher Rebbe, as well as Tanya, Igeret HaKodesh, Epistle 11.
+Whatever happens to you, say to yourself, “Is this not from *HaShem*, blessed is He? If it is proper in His eyes, it certainly is proper in mine.” That is, your motivation should be entirely for the sake of *HaShem*, blessed is He, but from your own perspective, it makes no difference. This is a very lofty level.⁸
 
 footnotes:
-⁸ See the Chassidic discourse entitled “Shiviti
+⁸ See the Chassidic discourse entitled “Shiviti-שויתי” of the year 5720 by the Lubavitcher Rebbe, as well as Tanya, Igeret HaKodesh, Epistle 11.
 
 
 
@@ -372,11 +372,11 @@ If you hear someone preaching with love and fear of *HaShem*, cleave to his word
 **קודם כל יזהר** בכל תנועה ותנועה בעבודתו שיהא בלתי פני' ח"ו ולזה צריך התחכמות גדול עמוק עמוק מי ימצאנה א"כ אין ברירה רק להיות דבר זה לזכרון תמיד ואל יסיח דעתו ממנו אפילו רגע אחד והוא דבר הפוסל בהיסח הדעת.
 
 
-First and foremost, be careful that every gesture in your service of *HaShem* should be free of ulterior motive, God forbid. This requires great wisdom for,²³ “It is exceedingly deep; who can fathom it?” This being so, there is no choice but to keep it in mind always. Do not remove your attention from it for even an instant, for it is something that becomes invalidated by the removal of attention (*Hese’ach HaDa’at*).²⁴ by Rabbi DovBer of Lubavitch, translated as Essential Faith.
+First and foremost, be careful that every gesture in your service of *HaShem* should be free of ulterior motive, God forbid. This requires great wisdom for,²³ “It is exceedingly deep; who can fathom it?” This being so, there is no choice but to keep it in mind always. Do not remove your attention from it for even an instant, for it is something that becomes invalidated by the removal of attention (*Hese’ach HaDa’at*).²⁴
 
 footnotes:
 ²³ Ecclesiastes 7:24
-²⁴ See the introduction to Shaar HaEmunah
+²⁴ See the introduction to Shaar HaEmunah by Rabbi DovBer of Lubavitch, translated as Essential Faith.
 
 
 ###### Tzava'at HaRivash 15:2
@@ -529,12 +529,12 @@ footnotes:
 **לשמור שבת כהלכתו** בכל דקדוקי' ופרטי' וסימנך תשב אנוש עד דכא. תשב אותיות שבת אנוש היינו אפילו עובד ע"ז כדור אנוש.
 
 
-Keep the Shabbat strictly, according to the *Halachah*,³⁶ with all its details and specifics. The mnemonic by which to remember this, is the verse,³⁷ “You turn back-*Tashev*-*תשב*man-*Enosh*-*אנוש* into pulp.” The word “You turn back-*Tashev*-*תשב*” consists of the same letters as, “Shabbat-*שבת*.” The word used for man here is, “*Enosh*-*אנוש*” indicating that, “Even if he is an idolater, like the generation of *Enosh,*he will be forgiven.”³⁸ who does this, and the person who holds strong to it, one who guards the Shabbat from desecrating it-*Mechalelo*, and guards his hand from doing any evil.’ (Isaiah 56:2). Do not read ‘from desecrating it-*Mechalelo-*מחללו,’ but rather, ‘he is forgiven-*Machul Lo-*מחל לו.’”
+Keep the Shabbat strictly, according to the *Halachah*,³⁶ with all its details and specifics. The mnemonic by which to remember this, is the verse,³⁷ “You turn back-*Tashev*-*תשב*man-*Enosh*-*אנוש* into pulp.” The word “You turn back-*Tashev*-*תשב*” consists of the same letters as, “Shabbat-*שבת*.” The word used for man here is, “*Enosh*-*אנוש*” indicating that, “Even if he is an idolater, like the generation of *Enosh,*he will be forgiven.”³⁸
 
 footnotes:
 ³⁶ Torah law
 ³⁷ Psalms 90:3
-³⁸ Talmud Bavli, Shabbat 118b; See Genesis 4:26; Mishneh Torah, Hilchot Avoda Zara Ch. 1 – Rabbi Chiyah bar Abba said that Rabbi Yochanan said: Anyone who observes Shabbat in accordance with its laws, even if he worships idolatry as in the generation of Enosh, he is forgiven, as it states, ‘Fortunate is the man-Enosh
+³⁸ Talmud Bavli, Shabbat 118b; See Genesis 4:26; Mishneh Torah, Hilchot Avoda Zara Ch. 1 – Rabbi Chiyah bar Abba said that Rabbi Yochanan said: Anyone who observes Shabbat in accordance with its laws, even if he worships idolatry as in the generation of Enosh, he is forgiven, as it states, ‘Fortunate is the man-Enosh who does this, and the person who holds strong to it, one who guards the Shabbat from desecrating it-Mechalelo, and guards his hand from doing any evil.’ (Isaiah 56:2). Do not read ‘from desecrating it-Mechalelo-מחללו,’ but rather, ‘he is forgiven-Machul Lo-מחל לו.’”
 
 
 
@@ -548,11 +548,11 @@ footnotes:
 ולכל הפחות לדקדק בק"ש הנאמר פעמים בכל יום ויום לאומרה בלי מחשבה זרה ח"ו והוא דבר גדול לאין ערך וסימנך כל הקורא ק"ש מזיקין בדילין וכו' מזיקין היינו המזיקי' שבעולם הן בגופם הן בנפשם.
 
 
-At the very least, be scrupulous with the *Shema* that is recited twice daily, taking care to recite it without any extraneous thoughts, God forbid. This is an important matter of immeasurable greatness. The mnemonic by which to remember this is the statement,³⁹ “Whoever recites the *Shema* upon his bed, the forces of harm (*Mazikin*⁴⁰מזיקין generally refers to the demonic forces, but is used here to refer to anything that may cause harm in the world.) depart from him.” The term, “the forces of harm-*Mazikin*-*מזיקין*” means all forms of harm in the world, whether bodily harm or spiritual harm.
+At the very least, be scrupulous with the *Shema* that is recited twice daily, taking care to recite it without any extraneous thoughts, God forbid. This is an important matter of immeasurable greatness. The mnemonic by which to remember this is the statement,³⁹ “Whoever recites the *Shema* upon his bed, the forces of harm (*Mazikin*⁴⁰) depart from him.” The term, “the forces of harm-*Mazikin*-*מזיקין*” means all forms of harm in the world, whether bodily harm or spiritual harm.
 
 footnotes:
 ³⁹ Talmud Bavli, Brachot 5a
-⁴⁰ Talmudic usage of the term Mazikin-
+⁴⁰ Talmudic usage of the term Mazikin-מזיקין generally refers to the demonic forces, but is used here to refer to anything that may cause harm in the world.
 
 
 ###### Tzava'at HaRivash 19:2
@@ -597,11 +597,11 @@ footnotes:
 וכשמניח הטלית יראה את התכלת פירוש שתפול עליו יראה.
 
 
-When you don the prayer shawl (*Talit*), “Observe the *Techeilet-*blue string.”⁴³ The explanation of this is that fear of *HaShem* should come upon you.⁴⁴-commandment merits receiving the Divine Presence. For with respect to the fringes-*Tzitzit*it is written, ‘That you may look upon it-*u’Re’item Oto*-וראיתם אותו’ (Num. 15:39) and it is written, ‘You shall fear *HaShem*, your God, and Him you shall serve-*Et HaShem Elohecha Tirah, V’Oto Ta’avod*-את ה׳ אלהי״ך תירא ואותו תעבוד.’ (Deut. 6:13).”
+When you don the prayer shawl (*Talit*), “Observe the *Techeilet-*blue string.”⁴³ The explanation of this is that fear of *HaShem* should come upon you.⁴⁴
 
 footnotes:
 ⁴³ Numbers 15:38
-⁴⁴ Talmud Bavli, Menachot 43b: “Rabbi Shimon Bar Yochai says: Anyone who is diligent in this Mitzvah
+⁴⁴ Talmud Bavli, Menachot 43b: “Rabbi Shimon Bar Yochai says: Anyone who is diligent in this Mitzvah-commandment merits receiving the Divine Presence.  For with respect to the fringes-Tzitzit it is written, ‘That you may look upon it-u’Re’item Oto-וראיתם אותו’ (Num. 15:39) and it is written, ‘You shall fear HaShem, your God, and Him you shall serve-Et HaShem Elohecha Tirah, V’Oto Ta’avod-את ה׳ אלהי״ך תירא ואותו תעבוד.’ (Deut. 6:13).”
 
 
 
@@ -862,12 +862,12 @@ Even though at the beginning of prayer you cannot pray with such great adhesion 
 צריך האדם ללמוד ולהרגיל א"ע שיתפלל אפילו הזמירות בקול נמוך ויצעק בלחש ויאמר הדבר בין בזמירות בין בלימוד בכל כחו כדכתיב כל עצמותי תאמרנה. והצעקה שתהי' מחמת דביקות תהי' בלחש:
 
 
-A person must train and accustom himself to pray in a low voice and to cry out silently, even when reciting the songs of praise. Nonetheless, he should say the words, whether of prayer or of Torah, with all his might, as the verse states,⁵⁴ “All my bones⁵⁵-כל עצמותי-All my bones also means “My very essence.” shall say, ‘*HaShem*, who is like You.’” A cry that results from true adhesion to *HaShem* is a silent cry.⁵⁶) and divine inspiration during prayer, see Kuntres HaHitpaalut of Rabbi DovBer of Lubavitch, translated as Divine Inspiration.
+A person must train and accustom himself to pray in a low voice and to cry out silently, even when reciting the songs of praise. Nonetheless, he should say the words, whether of prayer or of Torah, with all his might, as the verse states,⁵⁴ “All my bones⁵⁵ shall say, ‘*HaShem*, who is like You.’” A cry that results from true adhesion to *HaShem* is a silent cry.⁵⁶
 
 footnotes:
 ⁵⁴ Psalms 35:10
-⁵⁵ Kol Atzmotai
-⁵⁶ For an extensive explanation of the varying levels of adhesion (Dveikut
+⁵⁵ Kol Atzmotai-כל עצמותי-All my bones also means “My very essence.”
+⁵⁶ For an extensive explanation of the varying levels of adhesion (Dveikut) and divine inspiration during prayer, see Kuntres HaHitpaalut of Rabbi DovBer of Lubavitch, translated as Divine Inspiration.
 
 
 
@@ -923,10 +923,10 @@ At times a person is able to pray very quickly because his heart is burning with
 בתפלה בלחש כשהוא מדבק עצמו למעלה אז זוכה ומעלין אותו יותר למעלה באותה תפלה כמ"ש רז"ל הבא לטהר מסייעין אותו וע"י התפלה זו זוכה שידבק במחשבתו למעלה. ומכח זה יוכל לבא עוד למדריגה יותר גדולה אפילו שלא בשעת התפלה שיהא דבוק למעלה:
 
 
-If a person bonds himself to *HaShem*above during the silent prayer,⁵⁷ silent prayer also called the *Amidah*-standing prayer. he could then merit to be elevated even higher during that prayer, as our sages, of blessed memory, taught,⁵⁸ “One who comes to purify himself is granted assistance.” Thus, through the strength of this prayer, in which he merits to attain adhesion of thought to *HaShem* above, he can merit to attain an even greater level, which is to be in a state of adhesion-*Dveikut*to *HaShem*above, even while not engaged in prayer.
+If a person bonds himself to *HaShem*above during the silent prayer,⁵⁷ he could then merit to be elevated even higher during that prayer, as our sages, of blessed memory, taught,⁵⁸ “One who comes to purify himself is granted assistance.” Thus, through the strength of this prayer, in which he merits to attain adhesion of thought to *HaShem* above, he can merit to attain an even greater level, which is to be in a state of adhesion-*Dveikut*to *HaShem*above, even while not engaged in prayer.
 
 footnotes:
-⁵⁷ The Shemonah Esreh
+⁵⁷ The Shemonah Esreh silent prayer also called the Amidah-standing prayer.
 ⁵⁸ Talmud Bavli, Shabbat 104a
 
 
@@ -955,10 +955,10 @@ Before praying, do not recite many Psalms with great adhesion to *HaShem*, becau
 קודם נעילה ביוה"כ יאמר מחזור בקטנות כדי שיוכל אח"כ להתפלל בדביקות:
 
 
-Before *Ne’ilah* (The concluding prayer of *Yom Kippur-* the Day of Atonement) reserve your strength and recite the *Machzor*⁵⁹liturgy in a diminished state of Godly awareness-*Katnut*.⁶⁰ In this way, when you come to *Ne’ilah*, you will have the strength to recite it with great adhesion-*Dveikut* to *HaShem.*
+Before *Ne’ilah* (The concluding prayer of *Yom Kippur-* the Day of Atonement) reserve your strength and recite the *Machzor*⁵⁹ in a diminished state of Godly awareness-*Katnut*.⁶⁰ In this way, when you come to *Ne’ilah*, you will have the strength to recite it with great adhesion-*Dveikut* to *HaShem.*
 
 footnotes:
-⁵⁹ The Yom Kippur
+⁵⁹ The Yom Kippur liturgy
 ⁶⁰ See chapters 34 & 35 of Shaar HaYichud of Rabbi DovBer of Lubavitch, translated with commentary as The Gate of Unity, as well as the different levels described in Kuntres HaHitpaalut translated as Divine Inspiration.
 
 
@@ -1185,10 +1185,10 @@ footnotes:
 גם לא יתגאה שאם מתגאה בתעניתא לכלבא אתמסר.
 
 
-Moreover, do not be prideful, for whoever is prideful in his abstinence, his abstinence, “is given over to the dog.”⁷⁴).
+Moreover, do not be prideful, for whoever is prideful in his abstinence, his abstinence, “is given over to the dog.”⁷⁴
 
 footnotes:
-⁷⁴ Zohar, Tikkunim, Tikkun 18, 33b – “One whose offering is blemished and not as it should be, it is given over to the dog, and his requests and supplications are pushed aside,” that is, they are given over to the external forces of evil (Kelipot
+⁷⁴ Zohar, Tikkunim, Tikkun 18, 33b – “One whose offering is blemished and not as it should be, it is given over to the dog, and his requests and supplications are pushed aside,” that is, they are given over to the external forces of evil (Kelipot).
 
 
 ###### Tzava'at HaRivash 43:13
@@ -1727,11 +1727,11 @@ At times, when you are in a state of adhesion (*Dveikut*) to *HaShem*, it is pos
 פעמים שנופל אדם ממדרגה מחמת עצמו שהשי"ת יודע שצריך לכך. ופעמים העולם גורמים שיפול אדם ממדריגתו והירידה הוא צורך עלי' כדי לבא למדריגה גדולה. כמ"ש הוא ינהגנו על מות וכתיב וירד אברם מצרימה ויעל אברם ממצרים. אברם הוא הנשמה ומצרים הם הקליפות:
 
 
-Sometimes, when a person falls from his level by himself, it is because *HaShem*, blessed is He, knows that this is necessary for him. At other times, the environment can cause him to fall from his level. Nonetheless, the descent is for the purpose of ascent, so that he may come to an even greater level.⁹⁴ This is as stated,⁹⁵-על מות, is translated literally here according to the context, although it can also be translated as “beyond death,” i.e. “eternally.” “He will guide us unto death.” It is similarly written,⁹⁶ “And Avram descended to Egypt,” but later it states,⁹⁷ “And Avram ascended from Egypt.” Avram refers to the soul,⁹⁸ whereas Egypt refers to the external husks of evil (*Kelipot*).⁹⁹
+Sometimes, when a person falls from his level by himself, it is because *HaShem*, blessed is He, knows that this is necessary for him. At other times, the environment can cause him to fall from his level. Nonetheless, the descent is for the purpose of ascent, so that he may come to an even greater level.⁹⁴ This is as stated,⁹⁵ “He will guide us unto death.” It is similarly written,⁹⁶ “And Avram descended to Egypt,” but later it states,⁹⁷ “And Avram ascended from Egypt.” Avram refers to the soul,⁹⁸ whereas Egypt refers to the external husks of evil (*Kelipot*).⁹⁹
 
 footnotes:
 ⁹⁴ See Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, Vol. 2, pg. 422-442.
-⁹⁵ Psalms 48:15 – Al Moot
+⁹⁵ Psalms 48:15 – Al Moot-על מות, is translated literally here according to the context, although it can also be translated as “beyond death,” i.e. “eternally.”
 ⁹⁶ Genesis 12:10
 ⁹⁷ Genesis 13:1
 ⁹⁸ Zohar Vol. 1, 122b
@@ -1780,10 +1780,10 @@ footnotes:
 **פעמים אין אדם עובד רק בקטנות** דהיינו שאינו נכנס בעולמות עליונים כלל רק שמחשב שמלא כל הארץ כבודו והוא קרוב אצלו והוא באותו שעה כמו קטן שאין שכלו גדול רק מעט. ומ"מ אף שהוא עובד בקטנות עובד בדביקות גדול:
 
 
-At times a person can only serve *HaShem* in a diminished state.¹⁰¹-diminished intellect. See Chapters 34 & 35 of Shaar HaYichud by Rabbi DovBer of Lubavitch translated as The Gate of Unity for lengthier explanations of *Katnut*-diminished intellect and *Gadlut*-expanded intellect. Also see *Kuntres HaHitpaalut* by the same author, translated as Divine Inspiration, for an expanded explanation of all levels of ascent of Divine Inspiration and *Dveikut*-adhesion. In other words, he does not ascend and enter the Upper Worlds at all. Rather, he simply contemplates the reality that, “The whole earth is filled with His Glory,”¹⁰² and that therefore *HaShem* is close to him. At such times he is like a child who does not have a big intellect, but only a small one. Nonetheless, even though he serves in this lesser state, he can serve with great adhesion to *HaShem*.
+At times a person can only serve *HaShem* in a diminished state.¹⁰¹ In other words, he does not ascend and enter the Upper Worlds at all. Rather, he simply contemplates the reality that, “The whole earth is filled with His Glory,”¹⁰² and that therefore *HaShem* is close to him. At such times he is like a child who does not have a big intellect, but only a small one. Nonetheless, even though he serves in this lesser state, he can serve with great adhesion to *HaShem*.
 
 footnotes:
-¹⁰¹ Katnut
+¹⁰¹ Katnut-diminished intellect.  See Chapters 34 & 35 of Shaar HaYichud by Rabbi DovBer of Lubavitch translated as The Gate of Unity for lengthier explanations of Katnut-diminished intellect and Gadlut-expanded intellect.  Also see Kuntres HaHitpaalut by the same author, translated as Divine Inspiration, for an expanded explanation of all levels of ascent of Divine Inspiration and Dveikut-adhesion.
 ¹⁰² Isaiah 6:3
 
 
@@ -1840,10 +1840,10 @@ If you are in a diminished state of consciousness (*Katnut*) but are nonetheless
 הדביקות הוא כשאומר תיבה הוא מאריך באותה תיבה הרבה שמחמת דביקות אינו רוצה לפרוד עצמו מהתיבה ולכך מאריך באותה תיבה:
 
 
-When in a state of adhesion-*Dveikut*to *HaShem,* every word of prayer you say can become very elongated, because you are so bonded to it that you do not want to pull yourself away from it. It thus becomes elongated.¹⁰⁴-אחד” (of the *Shema* recital), his days and years will be extended,” referring to the contemplation and adhesion to the unity of *HaShem* in the heavens, the earth and the four directions of the world.
+When in a state of adhesion-*Dveikut*to *HaShem,* every word of prayer you say can become very elongated, because you are so bonded to it that you do not want to pull yourself away from it. It thus becomes elongated.¹⁰⁴
 
 footnotes:
-¹⁰⁴ This does not necessarily mean elongation the words in speech alone, but in thought and all of one’s faculties.  In other words, this is adhesion to the great illumination of the intent contained in the words and letters of the prayer, which act as vessels for the light.  For example, our sages, of blessed memory stated, (Brachot 13b), “Whosoever lengthens the word “One-Echad
+¹⁰⁴ This does not necessarily mean elongation the words in speech alone, but in thought and all of one’s faculties.  In other words, this is adhesion to the great illumination of the intent contained in the words and letters of the prayer, which act as vessels for the light.  For example, our sages, of blessed memory stated, (Brachot 13b), “Whosoever lengthens the word “One-Echad-אחד” (of the Shema recital), his days and years will be extended,” referring to the contemplation and adhesion to the unity of HaShem in the heavens, the earth and the four directions of the world.
 
 
 
@@ -1857,12 +1857,12 @@ footnotes:
 **אם אדם מתפלל ויש לו מחשבה אחרת** אזי ח"ו הקליפה רוכבת על הדיבור כי מחשבה רוכבת על הדיבור וזהו לסוסתי ברכבי פרעה. סוסים נקראים הדיבורים וכשפרעה היינו המחשבה זרה רוכבת עליו אזי דמיתיך רעיתי יותר טוב אלו שותק אבל דבר היוצא מהלב נכנס בלב. פי' בלב עליון ע"י ההבל כידוע:
 
 
-If a person is praying and has a thought that is extraneous to the words of prayer, this means that the external husks of evil are riding upon the words of his speech, God forbid. This is the meaning of the verse,¹⁰⁵ “I have compared you (*Deemeteech*-*דמיתיך*), my beloved, to My horse in Pharaoh’s chariots.” That is, words are called “horses”¹⁰⁶ because they carry meaning and intention, just like a horse carries its rider. When Pharaoh, which refers to the extraneous thought, rides upon speech, then, “I have silenced you (*Deemeeteech*-*דמיתיך*), my beloved.”¹⁰⁷-דמיתיך also means, “be silent.” In other words, you would be better off to be silent. In contrast, “Words that come from the heart enter the heart,”¹⁰⁸ meaning that they enter the “upper heart” by means of the intellect,¹⁰⁹ as known.
+If a person is praying and has a thought that is extraneous to the words of prayer, this means that the external husks of evil are riding upon the words of his speech, God forbid. This is the meaning of the verse,¹⁰⁵ “I have compared you (*Deemeteech*-*דמיתיך*), my beloved, to My horse in Pharaoh’s chariots.” That is, words are called “horses”¹⁰⁶ because they carry meaning and intention, just like a horse carries its rider. When Pharaoh, which refers to the extraneous thought, rides upon speech, then, “I have silenced you (*Deemeeteech*-*דמיתיך*), my beloved.”¹⁰⁷ In other words, you would be better off to be silent. In contrast, “Words that come from the heart enter the heart,”¹⁰⁸ meaning that they enter the “upper heart” by means of the intellect,¹⁰⁹ as known.
 
 footnotes:
 ¹⁰⁵ Song of Songs 1:9
 ¹⁰⁶ (See Tikkunei Zohar, Tikkun 47, 84b, and elsewhere.)
-¹⁰⁷ The word Deemeeteech
+¹⁰⁷ The word Deemeeteech-דמיתיך also means, “be silent.”
 ¹⁰⁸ Sefer HaYashar, Ch. 13
 ¹⁰⁹ See Shaar HaYichud of Rabbi DovBer of Lubavitch, Ch. 37, translated as The Gate of Unity.
 
@@ -1999,11 +1999,11 @@ footnotes:
 **ריב"ש ע"ה אמר**צוהר תעשה לתיבה שתהא התיבה מצהיר עכ"ד.
 
 
-Rabbi Yisrael Baal Shem Tov said: The verse states,¹¹⁵ “Make a light (*Tzohar-צהר*) for the ark (*Teivah-תיבה*).” That is, the word-*Teivah*-*תיבה*that you speak, should illuminate-*Matzhir*-*מצהיר*all things.¹¹⁶-תיבה refers to the Ark of Noah, the term *Teivah*-תיבה also means a “word.”
+Rabbi Yisrael Baal Shem Tov said: The verse states,¹¹⁵ “Make a light (*Tzohar-צהר*) for the ark (*Teivah-תיבה*).” That is, the word-*Teivah*-*תיבה*that you speak, should illuminate-*Matzhir*-*מצהיר*all things.¹¹⁶
 
 footnotes:
 ¹¹⁵ Genesis 6:16
-¹¹⁶ Although in the verse the word Teivah
+¹¹⁶ Although in the verse the word Teivah-תיבה refers to the Ark of Noah, the term Teivah-תיבה also means a “word.”
 
 
 ###### Tzava'at HaRivash 75:2
@@ -2042,10 +2042,10 @@ footnotes:
 ואל אמה תכלנה מלמעלה היינו אימה. או יש לומר אחר שיצא התיבה מפיו אין צריך לזכור אותה להלן הענין שלא יראה שהולכת למקום גבוה. דוגמא שאין יכול לראות בשמש. וזהו תכלינ' מלמעלה וכמוה יעשה כן בא אתה וכל גופך אל התיבה:
 
 
-The continuation reads, “Complete it to a cubit above (*Amah-אמה*),” referring to the upper mother-*Imma*-*אמה*.¹²¹, which is called the Upper Mother-*Imma Ila’ah*. Or we can say that once a word has left your mouth, there is no need to keep it in mind any longer, because you cannot see its ascent to its lofty place, just as you cannot gaze at the sun. This is the meaning of, “finish it above.”¹²² Now, how is one to accomplish this? The verse says,¹²³ “Come, you and all your household into the ark-*תיבה*,” that is, put your body and all the power of your faculties into the word-*Teivah*-*תיבה*,” and think joyfully when you speak.
+The continuation reads, “Complete it to a cubit above (*Amah-אמה*),” referring to the upper mother-*Imma*-*אמה*.¹²¹ Or we can say that once a word has left your mouth, there is no need to keep it in mind any longer, because you cannot see its ascent to its lofty place, just as you cannot gaze at the sun. This is the meaning of, “finish it above.”¹²² Now, how is one to accomplish this? The verse says,¹²³ “Come, you and all your household into the ark-*תיבה*,” that is, put your body and all the power of your faculties into the word-*Teivah*-*תיבה*,” and think joyfully when you speak.
 
 footnotes:
-¹²¹ In other words, the faculty of speech is complete when it is connected above to the faculty of Understanding-Binah
+¹²¹ In other words, the faculty of speech is complete when it is connected above to the faculty of Understanding-Binah, which is called the Upper Mother-Imma Ila’ah.
 ¹²² The words, תכלנה למעלה-Techalena LeMaalah, can also mean that, “They dissipate above.” That is, once the words go above, they dissipate from your consciousness.
 ¹²³ Genesis 7:1
 
@@ -2224,13 +2224,13 @@ Moreover, be zealous to regularly rise at midnight, and to join night and day wi
 **איתא בספרא אותו היצה"ר תעבירו מלבבכם** כשם שהוא יחידי בעולם כך תהי' עבודתכם מיוחדת לפניו זה הכלל גדול שיהי' לאדם תמיד רק מחשבה אחת בעבודת הבורא יתב' כמ"ש והאלקים עשה שיראו מלפניו וגומר והמה בקשו חשבונות רבים שמכח רבות מחשבות מתבלבל:
 
 
-It states in Sifra,¹³² “Moshe said to the Jewish people: ‘Remove the evil inclination (*Yetzer Harah*) from your hearts, and let all of you be of one fear and one council, to serve in the presence of *HaShem,* the Ever Present One, blessed is He. Just as He is Singular in the world, so likewise, your service should be singularly devoted to Him.” This is a very important principle. That is, only have one thought in your service of *HaShem,* the Creator, blessed is He. This is as stated,¹³³ “And God has made it so that they should fear before Him,” and,¹³⁴ “God made man upright; but they have sought out many thoughts-*Cheshbonot*-*חשבנות*.”¹³⁵-חשבנות shares the same root as thought-*Machshavah-*מחשבה, as elucidated in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, beginning of Vol. 3. That is,¹³⁶ because of the, “many thoughts-*Machshavot Rabot*-*רבות מחשבות,*” a person becomes confused.
+It states in Sifra,¹³² “Moshe said to the Jewish people: ‘Remove the evil inclination (*Yetzer Harah*) from your hearts, and let all of you be of one fear and one council, to serve in the presence of *HaShem,* the Ever Present One, blessed is He. Just as He is Singular in the world, so likewise, your service should be singularly devoted to Him.” This is a very important principle. That is, only have one thought in your service of *HaShem,* the Creator, blessed is He. This is as stated,¹³³ “And God has made it so that they should fear before Him,” and,¹³⁴ “God made man upright; but they have sought out many thoughts-*Cheshbonot*-*חשבנות*.”¹³⁵ That is,¹³⁶ because of the, “many thoughts-*Machshavot Rabot*-*רבות מחשבות,*” a person becomes confused.
 
 footnotes:
 ¹³² Sifra, Shemini, Mechilta D’Miluim 2:6
 ¹³³ Ecclesiastes 3:14
 ¹³⁴ Ecclesiastes 7:29
-¹³⁵ The word Cheshbonot
+¹³⁵ The word Cheshbonot-חשבנות shares the same root as thought-Machshavah-מחשבה, as elucidated in Ginat Egoz of Rabbi Yosef Gikatilla, translated as HaShem Is One, beginning of Vol. 3.
 ¹³⁶ Proverbs 19:21
 
 
@@ -3447,11 +3447,11 @@ Therefore, see to it to pray to *HaShem* with great fervor and adhesion, for by 
 **יחשוב כשלומד מה שאמרו בגמרא אין להקב"ה בעולמו אלא ד' אמות של הלכה.** ויאמר בלבו הלא הוא ית' צימצם א"ע ושורה בכאן וראוי לו ללמוד בשמחה וביראה ובאהבה:
 
 
-When studying Torah, contemplate that, as the Talmud states,¹⁹³ “The Holy One, blessed is He, has no place in His world, except for the four cubits of *Halachah*.”¹⁹⁴ – Torah Law Think in your heart, “*HaShem*, blessed is He, has constricted Himself into the Torah subject I am learning. It therefore is appropriate that I study with joy, fear, and love.”
+When studying Torah, contemplate that, as the Talmud states,¹⁹³ “The Holy One, blessed is He, has no place in His world, except for the four cubits of *Halachah*.”¹⁹⁴ Think in your heart, “*HaShem*, blessed is He, has constricted Himself into the Torah subject I am learning. It therefore is appropriate that I study with joy, fear, and love.”
 
 footnotes:
 ¹⁹³ Talmud Bavli, Brachot 8a
-¹⁹⁴ Halachah
+¹⁹⁴ Halachah – Torah Law
 
 
 
@@ -3806,12 +3806,12 @@ This is why when we do good, the bad also becomes good. However, if we sin, God 
 **"כל ימי עני רעים"** על פי מה שאמרו רז"ל אין עני אלא מן הדעת כך פירושו. כל ימי עני שהוא בדעת רעים ר"ל שאין תפלתו ולמודו נחשבת כלל לפניו ית' כי בוודאי הם בלא דחילא ורחימא ולא פרחת לעילא.
 
 
-It states in Proverbs,²¹⁵ “All the days of the poor are bad.” This may be understood in accordance with what our sages, of blessed memory, stated,²¹⁶ “There is no one poorer than a person who lacks knowledge of *HaShem*-*Da’at*.”²¹⁷. We may therefore understand the verse in Proverbs to mean, “All the days of a person who is poor in the knowledge of *HaShem*-*Da’at* are bad.” That is, *HaShem,*blessed is He, takes no notice of his prayer and Torah study, for certainly they lack love of *HaShem* and fear of *HaShem*, and thus do not ascend to *HaShem* above.²¹⁸
+It states in Proverbs,²¹⁵ “All the days of the poor are bad.” This may be understood in accordance with what our sages, of blessed memory, stated,²¹⁶ “There is no one poorer than a person who lacks knowledge of *HaShem*-*Da’at*.”²¹⁷ We may therefore understand the verse in Proverbs to mean, “All the days of a person who is poor in the knowledge of *HaShem*-*Da’at* are bad.” That is, *HaShem,*blessed is He, takes no notice of his prayer and Torah study, for certainly they lack love of *HaShem* and fear of *HaShem*, and thus do not ascend to *HaShem* above.²¹⁸
 
 footnotes:
 ²¹⁵ Proverbs 15:15
 ²¹⁶ Talmud Bavli, Nedarim 41a
-²¹⁷ Which as previously mentioned in section 98 is a term of adhesion and bonding, Dveikut
+²¹⁷ Which as previously mentioned in section 98 is a term of adhesion and bonding, Dveikut.
 ²¹⁸ Tikkunei Zohar 10:25b
 
 
@@ -4045,10 +4045,10 @@ It is necessary to descend to a diminished intellectual awareness, several times
 **פעמים יכול לדבק עצמו שלא בשעת התפלה למעלה** שיחשוב במחשבתו שהוא למעלה מכיפת הרקיע. אח"כ יחזק עצמו לעלות למעלה.
 
 
-One is sometimes able to enter a state of adhesion (*Dveikut*) to *HaShem* above, in a state of expansive awareness, even when not engaged in prayer. At such times, he should consider himself to be higher than the dome²³⁹-ערבות and is the ninth level of the physical universe, in ascending order. The tenth level is that of the angelic beings called separate intellects (*Sichliyim*). See HaShem is One, Volume Two. of the firmament (*Rakia*) and then strengthen himself to ascend even higher.
+One is sometimes able to enter a state of adhesion (*Dveikut*) to *HaShem* above, in a state of expansive awareness, even when not engaged in prayer. At such times, he should consider himself to be higher than the dome²³⁹ of the firmament (*Rakia*) and then strengthen himself to ascend even higher.
 
 footnotes:
-²³⁹ The dome of the firmament is called Aravot
+²³⁹ The dome of the firmament is called Aravot-ערבות and is the ninth level of the physical universe, in ascending order. The tenth level is that of the angelic beings called separate intellects (Sichliyim). See HaShem is One, Volume Two.
 
 
 ###### Tzava'at HaRivash 136:2

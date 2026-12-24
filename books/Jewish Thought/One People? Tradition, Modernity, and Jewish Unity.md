@@ -241,10 +241,10 @@ London
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/2](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/2)
 
 
-Alasdair MacIntyre begins his revolutionary diagnosis of contemporary moral theory, *After Virtue,*¹ (London: Duckworth, 1981). with a chilling parable. Imagine, he says, that there is a widespread revolution against science. There is a series of ecological disasters. Science and technology are blamed. There is public panic. There are riots. Laboratories are burned down. A new political party comes to power on a wave of anti-scientific feeling and eliminates all science teaching and scientific activity. A century later, the mood subsides. People begin to try to reconstruct what was destroyed. But all they have is fragments of what was once a coherent scientific culture: odd pages from old books, scientific instruments whose use has been forgotten, bits and pieces of information about theories and experiments without the background knowledge of their context. These pieces are reassembled into a discipline called science. Its terminology and some of its practices resemble science. But the systematic corpus of beliefs which once underlay them has gone. There would be no unitary conception of what science was about, what its practices were for, or what its key terms signified. The illusion would persist that science had been recovered; but it would have been lost, and there would be no way of discovering that it had been lost.
+Alasdair MacIntyre begins his revolutionary diagnosis of contemporary moral theory, *After Virtue,*¹ with a chilling parable. Imagine, he says, that there is a widespread revolution against science. There is a series of ecological disasters. Science and technology are blamed. There is public panic. There are riots. Laboratories are burned down. A new political party comes to power on a wave of anti-scientific feeling and eliminates all science teaching and scientific activity. A century later, the mood subsides. People begin to try to reconstruct what was destroyed. But all they have is fragments of what was once a coherent scientific culture: odd pages from old books, scientific instruments whose use has been forgotten, bits and pieces of information about theories and experiments without the background knowledge of their context. These pieces are reassembled into a discipline called science. Its terminology and some of its practices resemble science. But the systematic corpus of beliefs which once underlay them has gone. There would be no unitary conception of what science was about, what its practices were for, or what its key terms signified. The illusion would persist that science had been recovered; but it would have been lost, and there would be no way of discovering that it had been lost.
 
 footnotes:
-¹ Alasdair MacIntyre, After Virtue: A Study in Moral Theory
+¹ Alasdair MacIntyre, After Virtue: A Study in Moral Theory (London: Duckworth, 1981).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 3
@@ -304,10 +304,10 @@ The problem that threatens to render all contemporary Jewish thought systematica
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/9](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/9)
 
 
-The issue was the State of Israel’s Declaration of Independence. The moment was fraught with meaning. But which meaning? Conceived *religiously*, the people of Israel were returning to their land after an exile of almost two thousand years. The hand of God was once again manifest in history. The period of the “hiding of the face” of God was, said Rabbi Joseph Soloveitchik,³ (Jerusalem: WZO, 1979), 34–39. at an end. The biblical resonance of the ingathering of exiles was unmistakable. “Even if you have been banished to the most distant land under the heavens, from there the Lord your God will gather you and bring you back. He will bring you to the land that belonged to your fathers, and you will take possession of it.”⁴ It was the fulfilment of a prophecy, the consummation of an ancient religious hope.
+The issue was the State of Israel’s Declaration of Independence. The moment was fraught with meaning. But which meaning? Conceived *religiously*, the people of Israel were returning to their land after an exile of almost two thousand years. The hand of God was once again manifest in history. The period of the “hiding of the face” of God was, said Rabbi Joseph Soloveitchik,³ at an end. The biblical resonance of the ingathering of exiles was unmistakable. “Even if you have been banished to the most distant land under the heavens, from there the Lord your God will gather you and bring you back. He will bring you to the land that belonged to your fathers, and you will take possession of it.”⁴ It was the fulfilment of a prophecy, the consummation of an ancient religious hope.
 
 footnotes:
-³ Abraham R. Besdin, Reflections of the Rav: Lessons in Jewish Thought Adapted from the Lectures of R. Joseph B. Soloveitchik
+³ Abraham R. Besdin, Reflections of the Rav: Lessons in Jewish Thought Adapted from the Lectures of R. Joseph B. Soloveitchik (Jerusalem: WZO, 1979), 34–39.
 ⁴ Deut. 30:4–5.
 
 
@@ -316,10 +316,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/10](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/10)
 
 
-Even that father of modern Jewish heresies, Baruch Spinoza, had predicated his abandonment of Judaism on the fact of exile, and had envisaged a possibility that would overturn his analysis. “I would go so far as to believe,” he wrote of the Jews, “that if the foundations of their religion have not so emasculated their minds they may even, if occasion offers, so changeable are human affairs, raise up their empire afresh, and that God may a second time elect them.”⁵ [1670], trans. R. H. M. Elwes (New York: Dover, 1951), 56. Even for Spinoza, then, the rebirth of a Jewish state in Israel would have vindicated a religious interpretation of history.
+Even that father of modern Jewish heresies, Baruch Spinoza, had predicated his abandonment of Judaism on the fact of exile, and had envisaged a possibility that would overturn his analysis. “I would go so far as to believe,” he wrote of the Jews, “that if the foundations of their religion have not so emasculated their minds they may even, if occasion offers, so changeable are human affairs, raise up their empire afresh, and that God may a second time elect them.”⁵ Even for Spinoza, then, the rebirth of a Jewish state in Israel would have vindicated a religious interpretation of history.
 
 footnotes:
-⁵ Baruch Spinoza, Tractatus Theologico-Politicus
+⁵ Baruch Spinoza, Tractatus Theologico-Politicus [1670], trans. R. H. M. Elwes (New York: Dover, 1951), 56.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 11
@@ -335,11 +335,11 @@ But Spinoza had added a rider: “if the foundations of their religion have not 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/12](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/12)
 
 
-The point was made with passion by Joseph Chayyim Brenner. “In their prayers, their liturgy, and sacred books the Jews complained to God for not redeeming them, for not restoring them forever to their homeland.... At the same time, however, they were always quite content to remain where they were, among the wicked gentiles, so long as the latter allowed them to remain.”⁶ (New York: Atheneum, 1981), 310. Nachman Syrkin, the theorist of Zionist socialism, described religion as “the major impediment confronting the Jewish nation on the road to culture, science, freedom.” Ber Borochov chose to identify with the “wicked son” of the Passover text, the Haggadah, because he refused to accept a freedom given by God but instead insisted on creating it for himself. For Borochov, it was the “wicked sons” of the present generation who were creating “the foundation for the construction of new Jewish life.”⁷ (Berkeley: University of California Press, 1983), 36–37.
+The point was made with passion by Joseph Chayyim Brenner. “In their prayers, their liturgy, and sacred books the Jews complained to God for not redeeming them, for not restoring them forever to their homeland.... At the same time, however, they were always quite content to remain where they were, among the wicked gentiles, so long as the latter allowed them to remain.”⁶ Nachman Syrkin, the theorist of Zionist socialism, described religion as “the major impediment confronting the Jewish nation on the road to culture, science, freedom.” Ber Borochov chose to identify with the “wicked son” of the Passover text, the Haggadah, because he refused to accept a freedom given by God but instead insisted on creating it for himself. For Borochov, it was the “wicked sons” of the present generation who were creating “the foundation for the construction of new Jewish life.”⁷
 
 footnotes:
-⁶ In Arthur Hertzberg (ed.), The Zionist Idea
-⁷ Quoted in Charles Liebman and Eliezer Don-Yehiya, Civil Religion in Israel: Traditional Judaism and Political Culture in the Jewish State
+⁶ In Arthur Hertzberg (ed.), The Zionist Idea (New York: Atheneum, 1981), 310.
+⁷ Quoted in Charles Liebman and Eliezer Don-Yehiya, Civil Religion in Israel: Traditional Judaism and Political Culture in the Jewish State (Berkeley: University of California Press, 1983), 36–37.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 13
@@ -355,11 +355,11 @@ How then was the culminating moment of these conflicting visions – Israel’s 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/14](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/14)
 
 
-Nor was this all. Translated into religious and secular frames of reference, the whole sentence reverberated with multiple evocations and associations. Did “Homeland” signify the Holy Land of the covenantal promise to the patriarchs, or was it merely the geographical-historical locus of the Jewish people that Spinoza described as “a certain strip of territory”?⁸, 46. See Arnold Eisen, *Galut: Modern Jewish Reflection on Homelessness and Homecoming* (Bloomington, IN: Indiana University Press, 1986), 59–90; Arnold Eisen, “Off Center: The Concept of the Land of Israel in Modern Jewish Thought,” in Lawrence A. Hoffman (ed.), *The Land of Israel* (Notre Dame, IN: University of Notre Dame Press, 1986), 263–96. Was “the eve of the Sabbath” to be understood in its secular, modern sense, as Friday? Or was it meant in its religious usage as the threshold of the day of rest, the gateway to Israel’s sanctuary in time, the Sabbath? Beyond this, did the phrase “the eve of the Sabbath” carry its traditional metaphorical significance as the period penultimate to the messianic age? If so, was this the religious-redemptive vision of the Bible or the secular utopia of Zionist socialism? And in which framework of time was the declaration signed? In religious time – Iyar 5708 – or in the secular twentieth century – May 1948?⁹ (New York: St. Martin’s Press, 1978), 79–96; Charles Liebman and Eliezer Don-Yehiya, *Religion and Politics in Israel* (Bloomington, IN: Indiana University Press, 1984), 17–18.
+Nor was this all. Translated into religious and secular frames of reference, the whole sentence reverberated with multiple evocations and associations. Did “Homeland” signify the Holy Land of the covenantal promise to the patriarchs, or was it merely the geographical-historical locus of the Jewish people that Spinoza described as “a certain strip of territory”?⁸ Was “the eve of the Sabbath” to be understood in its secular, modern sense, as Friday? Or was it meant in its religious usage as the threshold of the day of rest, the gateway to Israel’s sanctuary in time, the Sabbath? Beyond this, did the phrase “the eve of the Sabbath” carry its traditional metaphorical significance as the period penultimate to the messianic age? If so, was this the religious-redemptive vision of the Bible or the secular utopia of Zionist socialism? And in which framework of time was the declaration signed? In religious time – Iyar 5708 – or in the secular twentieth century – May 1948?⁹
 
 footnotes:
-⁸ Spinoza, Tractatus Theologico-Politicus
-⁹ See Harold Fisch, The Zionist Revolution: A New Perspective
+⁸ Spinoza, Tractatus Theologico-Politicus, 46. See Arnold Eisen, Galut: Modern Jewish Reflection on Homelessness and Homecoming (Bloomington, IN: Indiana University Press, 1986), 59–90; Arnold Eisen, “Off Center: The Concept of the Land of Israel in Modern Jewish Thought,” in Lawrence A. Hoffman (ed.), The Land of Israel (Notre Dame, IN: University of Notre Dame Press, 1986), 263–96.
+⁹ See Harold Fisch, The Zionist Revolution: A New Perspective (New York: St. Martin’s Press, 1978), 79–96; Charles Liebman and Eliezer Don-Yehiya, Religion and Politics in Israel (Bloomington, IN: Indiana University Press, 1984), 17–18.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 15
@@ -379,11 +379,11 @@ footnotes:
 
 
 **INTERPRETING THE HOLOCAUST**
-This helps to explain the extraordinary history of the impact on Jewish consciousness of the two decisive events of the present century: the Holocaust and the birth of the State of Israel. No event in Jewish history since biblical times has so nakedly disclosed the shared fate of Jews as Hitler’s Final Solution. The gas chambers at Auschwitz made no distinction between assimilators and traditionalists, believers and heretics, atheists and Jews of faith. Every Jew after the Holocaust knows that he or she is in some sense a survivor – in Emil Fackenheim’s phrase, part of an accidental remnant.¹¹ (New York: Schocken, 1982), 308. We have become acutely conscious, to use Rabbi Soloveitchik’s terminology, of the *berit goral,* the “covenant of fate,” that unites all Jews, willingly or against their will.¹² (Jerusalem: WZO, 1981), 32–48.
+This helps to explain the extraordinary history of the impact on Jewish consciousness of the two decisive events of the present century: the Holocaust and the birth of the State of Israel. No event in Jewish history since biblical times has so nakedly disclosed the shared fate of Jews as Hitler’s Final Solution. The gas chambers at Auschwitz made no distinction between assimilators and traditionalists, believers and heretics, atheists and Jews of faith. Every Jew after the Holocaust knows that he or she is in some sense a survivor – in Emil Fackenheim’s phrase, part of an accidental remnant.¹¹ We have become acutely conscious, to use Rabbi Soloveitchik’s terminology, of the *berit goral,* the “covenant of fate,” that unites all Jews, willingly or against their will.¹²
 
 footnotes:
-¹¹ Emil Fackenheim, To Mend the World: Foundations of Future Jewish Thought
-¹² Joseph Soloveitchik, Divrei Hagut Veha’arakhah
+¹¹ Emil Fackenheim, To Mend the World: Foundations of Future Jewish Thought (New York: Schocken, 1982), 308.
+¹² Joseph Soloveitchik, Divrei Hagut Veha’arakhah (Jerusalem: WZO, 1981), 32–48.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 17
@@ -391,10 +391,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/17](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/17)
 
 
-Yet, though the Holocaust has made its impact on every group within the Jewish world, it has pointed, like a compass gone wild, in all directions sequentially.¹³ (London: Vallentine, Mitchell, 1990), 139–60. For some, like the late Rabbi Joel Teitelbaum, the leader of the Satmar group of Hasidim, it represented the God of history taking retribution for the sin of Zionism. The Zionist movement was an unprecedented rebellion against the terms of Jewish history in exile. As a result, the nations into which Jews had been exiled rose as terrible instruments of divine vengeance. For others the Holocaust represented the God of history taking retribution for the sin of *anti*-Zionism. Since emancipation, for the first time in eighteen hundred years of exile, Jews had ceased to wish for a return to their land and had instead sought to make their permanent home in Europe. The Holocaust was the hand of Heaven signalling that exile is not home. For both these schools of thought there was, in the catastrophe, a divinely ordained punishment. But for which of two contradictory sins? A third school, equally Orthodox, rejected this approach and instead saw the Holocaust as the ultimate “hiding of the face” of God. A fourth, throwing off religious categories altogether, saw it as the decisive refutation of the God of history.
+Yet, though the Holocaust has made its impact on every group within the Jewish world, it has pointed, like a compass gone wild, in all directions sequentially.¹³ For some, like the late Rabbi Joel Teitelbaum, the leader of the Satmar group of Hasidim, it represented the God of history taking retribution for the sin of Zionism. The Zionist movement was an unprecedented rebellion against the terms of Jewish history in exile. As a result, the nations into which Jews had been exiled rose as terrible instruments of divine vengeance. For others the Holocaust represented the God of history taking retribution for the sin of *anti*-Zionism. Since emancipation, for the first time in eighteen hundred years of exile, Jews had ceased to wish for a return to their land and had instead sought to make their permanent home in Europe. The Holocaust was the hand of Heaven signalling that exile is not home. For both these schools of thought there was, in the catastrophe, a divinely ordained punishment. But for which of two contradictory sins? A third school, equally Orthodox, rejected this approach and instead saw the Holocaust as the ultimate “hiding of the face” of God. A fourth, throwing off religious categories altogether, saw it as the decisive refutation of the God of history.
 
 footnotes:
-¹³ See “The Holocaust in Jewish Theology,” in Jonathan Sacks, Tradition in an Untraditional Age
+¹³ See “The Holocaust in Jewish Theology,” in Jonathan Sacks, Tradition in an Untraditional Age (London: Vallentine, Mitchell, 1990), 139–60.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 18
@@ -422,12 +422,12 @@ footnotes:
 
 
 **THE SIGNIFICANCE OF ISRAEL**
-The same applies to the State of Israel. Not only has identification with Israel become a primary axis of Jewish identity in the diaspora,¹⁵ (Bloomington IN: Indiana University Press, 1986); Calvin Goldscheider, *Jewish Continuity and Change: Emerging Patterns in America* (Bloomington IN: Indiana University Press, 1986). but the events surrounding the 1967 Six Day War catalysed a revolution in Jewish sensibilities the like of which had not been seen since the beginnings of emancipation. For many Jews, Israel represented a defiant “Never Again” to the Holocaust. It transformed the tragic sense of *kiddush hashem*, sanctification by martyrdom, into an affirmative *kiddush hachayim*, sanctification by refusing to suffer martyrdom.¹⁶, the sanctification of life, and not for *kiddush hashem*, the holiness of martyrdom. Previously the Jew’s enemy sought his soul and the Jew sanctified his body in martyrdom; now the oppressor demands the Jew’s body, and the Jew is obliged therefore to defend it, to preserve his life.” Quoted in Shaul Esh, “The Dignity of the Destroyed,” in Y. Gutman and L. Rothkirchen (eds.), *The Catastrophe of European Jewry* (Jerusalem: Yad Vashem, 1976), 355. It stood, as Irving Greenberg diagnosed, for the Jewish emergence from powerlessness into an ethic of power. It embodied, as Emil Fackenheim argued, a determination to survive, experienced as a religious imperative, a “614th commandment.” It symbolized what the Christian theologian A. Roy Eckardt has called “the new Jewish stand.”¹⁷ (Bloomington, IN: Indiana University Press, 1986), 37–61. Israel more than any other component of contemporary Jewish life evokes the recognition that “We are one.”
+The same applies to the State of Israel. Not only has identification with Israel become a primary axis of Jewish identity in the diaspora,¹⁵ but the events surrounding the 1967 Six Day War catalysed a revolution in Jewish sensibilities the like of which had not been seen since the beginnings of emancipation. For many Jews, Israel represented a defiant “Never Again” to the Holocaust. It transformed the tragic sense of *kiddush hashem*, sanctification by martyrdom, into an affirmative *kiddush hachayim*, sanctification by refusing to suffer martyrdom.¹⁶ It stood, as Irving Greenberg diagnosed, for the Jewish emergence from powerlessness into an ethic of power. It embodied, as Emil Fackenheim argued, a determination to survive, experienced as a religious imperative, a “614th commandment.” It symbolized what the Christian theologian A. Roy Eckardt has called “the new Jewish stand.”¹⁷ Israel more than any other component of contemporary Jewish life evokes the recognition that “We are one.”
 
 footnotes:
-¹⁵ See Jonathan Woocher, Sacred Survival: The Civil Religion of American Jews
-¹⁶ This transformation was born earlier, in the Warsaw Ghetto uprising, when Rabbi Isaac Nissenbaum declared: “This is a time for kiddush hachayim
-¹⁷ A. Roy Eckardt, Jews and Christians: The Contemporary Meeting
+¹⁵ See Jonathan Woocher, Sacred Survival: The Civil Religion of American Jews (Bloomington IN: Indiana University Press, 1986); Calvin Goldscheider, Jewish Continuity and Change: Emerging Patterns in America (Bloomington IN: Indiana University Press, 1986).
+¹⁶ This transformation was born earlier, in the Warsaw Ghetto uprising, when Rabbi Isaac Nissenbaum declared: “This is a time for kiddush hachayim, the sanctification of life, and not for kiddush hashem, the holiness of martyrdom. Previously the Jew’s enemy sought his soul and the Jew sanctified his body in martyrdom; now the oppressor demands the Jew’s body, and the Jew is obliged therefore to defend it, to preserve his life.” Quoted in Shaul Esh, “The Dignity of the Destroyed,” in Y. Gutman and L. Rothkirchen (eds.), The Catastrophe of European Jewry (Jerusalem: Yad Vashem, 1976), 355.
+¹⁷ A. Roy Eckardt, Jews and Christians: The Contemporary Meeting (Bloomington, IN: Indiana University Press, 1986), 37–61.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 21
@@ -435,10 +435,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/21](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/21)
 
 
-But Israel, the concept, is a concatenation of ambiguities. What does “Israel” represent to the contemporary Jewish imagination? Does it signify the land, the nation, the people, the state, or the government? Is it, in Eliezer Schweid’s open question, a homeland or the land of destiny?¹⁸ (London: Associated University Presses, 1985); see also his *Israel at the Crossroads* (Philadelphia: JPS, 1973). Does Israel support or refute the diaspora? Is it the culmination or the conscious rejection of Jewish history in exile? Is it the normalization of Jewish existence or a breathtaking demonstration that Jewish existence cannot be normalized? Is it a Jewish state or merely a state populated by Jews? Does it have religious significance, and if so, how? What is the implication of Israel’s existence for the present connotation of the word *galut*, exile? And where, above all, does Israel stand on the road to the messianic age, secularly or religiously conceived?
+But Israel, the concept, is a concatenation of ambiguities. What does “Israel” represent to the contemporary Jewish imagination? Does it signify the land, the nation, the people, the state, or the government? Is it, in Eliezer Schweid’s open question, a homeland or the land of destiny?¹⁸ Does Israel support or refute the diaspora? Is it the culmination or the conscious rejection of Jewish history in exile? Is it the normalization of Jewish existence or a breathtaking demonstration that Jewish existence cannot be normalized? Is it a Jewish state or merely a state populated by Jews? Does it have religious significance, and if so, how? What is the implication of Israel’s existence for the present connotation of the word *galut*, exile? And where, above all, does Israel stand on the road to the messianic age, secularly or religiously conceived?
 
 footnotes:
-¹⁸ Eliezer Schweid, The Land of Israel: National Home or Land of Destiny
+¹⁸ Eliezer Schweid, The Land of Israel: National Home or Land of Destiny (London: Associated University Presses, 1985); see also his Israel at the Crossroads (Philadelphia: JPS, 1973).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 22
@@ -446,11 +446,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/22](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/22)
 
 
-To these questions every conceivable combination of answers is possible and actual. Israel’s centrality in current Jewish self-definition rests precisely on its conceptual ambiguity and on a tacit agreement, pragmatically justified, not to push clarification too far. As David Vital put it recently, writing about the terms in which Israel is discussed by Jews, “Obfuscation, hidden agenda, double-talk and, commonest of all, double-think are still very much the order of the day.”¹⁹ (Cambridge, MA: Harvard University Press, 1990), viii. What contemporary sociologists term “civil Judaism,” the new public consensus of Jews, rests on a subtle investiture of the traditional language of Jewish destiny with secular meanings and the tolerance of a high level of indeterminacy with regard to all the potentially divisive issues of Israel’s relationship with the diaspora.²⁰; Woocher, *Sacred Survival*.
+To these questions every conceivable combination of answers is possible and actual. Israel’s centrality in current Jewish self-definition rests precisely on its conceptual ambiguity and on a tacit agreement, pragmatically justified, not to push clarification too far. As David Vital put it recently, writing about the terms in which Israel is discussed by Jews, “Obfuscation, hidden agenda, double-talk and, commonest of all, double-think are still very much the order of the day.”¹⁹ What contemporary sociologists term “civil Judaism,” the new public consensus of Jews, rests on a subtle investiture of the traditional language of Jewish destiny with secular meanings and the tolerance of a high level of indeterminacy with regard to all the potentially divisive issues of Israel’s relationship with the diaspora.²⁰
 
 footnotes:
-¹⁹ David Vital, The Future of the Jews
-²⁰ Liebman and Don-Yehiya, Civil Religion in Israel
+¹⁹ David Vital, The Future of the Jews (Cambridge, MA: Harvard University Press, 1990), viii.
+²⁰ Liebman and Don-Yehiya, Civil Religion in Israel; Woocher, Sacred Survival.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 23
@@ -458,11 +458,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/23](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/23)
 
 
-The fate of Israel in current Jewish philosophy is the reverse of that of the Holocaust. While the latter has been subjected to massive and conflicting theological treatment, the former has been largely neglected. Yet Zionism had been the concept into which thinkers of all kinds, from the most avowedly secular to the most incandescently spiritual, had poured their visions of the Jewish vocation from the late nineteenth century up until the creation of the state. As Steven Katz notes, “It is all the more remarkable given the richness of pre-state Zionist literature that there is not even one major post-1948 work emanating either from the diaspora or Israel, which offers a satisfying Jewish philosophical account of Zionism and Jewish nationalism.”²¹ (Lanham, MD: University Press of America, 1987), 94. Or as Jacob Neusner put it, rather more acerbically, “The creation of the first Jewish state in two thousand years yielded nothing more interesting than a flag and a rather domestic politics, not a world view and a way of life.... The rise of the State of Israel destroyed a system, the Zionist one, but replaced it with nothing pertinent to Jewry at large.”²² (Atlanta: Scholars’ Press, 1986), 101–2.
+The fate of Israel in current Jewish philosophy is the reverse of that of the Holocaust. While the latter has been subjected to massive and conflicting theological treatment, the former has been largely neglected. Yet Zionism had been the concept into which thinkers of all kinds, from the most avowedly secular to the most incandescently spiritual, had poured their visions of the Jewish vocation from the late nineteenth century up until the creation of the state. As Steven Katz notes, “It is all the more remarkable given the richness of pre-state Zionist literature that there is not even one major post-1948 work emanating either from the diaspora or Israel, which offers a satisfying Jewish philosophical account of Zionism and Jewish nationalism.”²¹ Or as Jacob Neusner put it, rather more acerbically, “The creation of the first Jewish state in two thousand years yielded nothing more interesting than a flag and a rather domestic politics, not a world view and a way of life.... The rise of the State of Israel destroyed a system, the Zionist one, but replaced it with nothing pertinent to Jewry at large.”²²
 
 footnotes:
-²¹ Steven T. Katz, “An Agenda for Jewish Philosophy in the 1980s,” in Norbert M. Samuelson (ed.), Studies in Jewish Philosophy
-²² Jacob Neusner, Understanding Seeking Faith
+²¹ Steven T. Katz, “An Agenda for Jewish Philosophy in the 1980s,” in Norbert M. Samuelson (ed.), Studies in Jewish Philosophy (Lanham, MD: University Press of America, 1987), 94.
+²² Jacob Neusner, Understanding Seeking Faith (Atlanta: Scholars’ Press, 1986), 101–2.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 24
@@ -471,12 +471,12 @@ footnotes:
 
 
 **UNDERSTANDING PEOPLEHOOD**
-The same phenomenon has afflicted the third component of contemporary Jewish thought, the concept of *peoplehood.* Enlightenment thought had stressed the idea of universal humanity on the one hand, and the abstract individual on the other, freed from the constraints of tradition to make his own world of meanings through his choices.²³ (London: Weidenfeld and Nicolson, 1991). This was a language into which traditional Jewish identity could not be translated, and the sense of Jewish peoplehood suffered accordingly, especially in Western Europe. The terms of emancipation liberated Jews as individuals, not as a collectivity. John Murray Cuddihy has defined “assimilation in the diaspora” as “seeking status-enhancement for yourself alone, not for your group.”²⁴, 2nd ed. (Boston: Beacon Press, 1987), x. Social advancement at the price of denying, disguising, or diluting Jewish origins was, in Norman Podhoretz’s phrase, the “brutal bargain” of emancipation.²⁵ (New York: Random House, 1967).
+The same phenomenon has afflicted the third component of contemporary Jewish thought, the concept of *peoplehood.* Enlightenment thought had stressed the idea of universal humanity on the one hand, and the abstract individual on the other, freed from the constraints of tradition to make his own world of meanings through his choices.²³ This was a language into which traditional Jewish identity could not be translated, and the sense of Jewish peoplehood suffered accordingly, especially in Western Europe. The terms of emancipation liberated Jews as individuals, not as a collectivity. John Murray Cuddihy has defined “assimilation in the diaspora” as “seeking status-enhancement for yourself alone, not for your group.”²⁴ Social advancement at the price of denying, disguising, or diluting Jewish origins was, in Norman Podhoretz’s phrase, the “brutal bargain” of emancipation.²⁵
 
 footnotes:
-²³ See Jonathan Sacks, The Persistence of Faith
-²⁴ John Murray Cuddihy, “Introduction,” in The Ordeal of Civility: Freud, Marx, Levi- Strauss and the Jewish Struggle with Modernity
-²⁵ Norman Podhoretz, Making It
+²³ See Jonathan Sacks, The Persistence of Faith (London: Weidenfeld and Nicolson, 1991).
+²⁴ John Murray Cuddihy, “Introduction,” in The Ordeal of Civility: Freud, Marx, Levi- Strauss and the Jewish Struggle with Modernity, 2nd ed. (Boston: Beacon Press, 1987), x.
+²⁵ Norman Podhoretz, Making It (New York: Random House, 1967).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 25
@@ -492,11 +492,11 @@ The new Jewish political-ethnic assertiveness since the 1960s has therefore been
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/26](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/26)
 
 
-Jewish peoplehood emerged as a key component of identity. Daniel Elazar has called this a “neo-Sadducean Judaism.” Its adherents are “Jews who seek to be Jewish through identification with the Jewish people as a corporate entity, its history, culture and tradition, but without necessarily accepting the authoritative character of halakhah [Jewish law] or the centrality of halakhah in defining their Jewishness.”²⁶ (Aug.–Sept. 1978), 20–25. The most potent phrases of American civil Judaism and its fund-raising rhetoric are “We are One” and *am echad*, “One people.” Jonathan Woocher has described Jewish unity as the primary article of the civil Jewish faith.²⁷, 67–71.
+Jewish peoplehood emerged as a key component of identity. Daniel Elazar has called this a “neo-Sadducean Judaism.” Its adherents are “Jews who seek to be Jewish through identification with the Jewish people as a corporate entity, its history, culture and tradition, but without necessarily accepting the authoritative character of halakhah [Jewish law] or the centrality of halakhah in defining their Jewishness.”²⁶ The most potent phrases of American civil Judaism and its fund-raising rhetoric are “We are One” and *am echad*, “One people.” Jonathan Woocher has described Jewish unity as the primary article of the civil Jewish faith.²⁷
 
 footnotes:
-²⁶ Daniel J. Elazar, “The New Sadducees,” Midstream
-²⁷ Woocher, Sacred Survival
+²⁶ Daniel J. Elazar, “The New Sadducees,” Midstream (Aug.–Sept. 1978), 20–25.
+²⁷ Woocher, Sacred Survival, 67–71.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 27
@@ -515,11 +515,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/28](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/28)
 
 
-But though the idea of a single Jewish people dominates contemporary Jewish awareness, it has never been more problematic ideologically, halakhically, and existentially. *Ideologically*, the issue is most acute in terms of the conflicting modes of Israel’s and the diaspora’s definition of Jewishness. Though the sharp conflicts between diasporists and Zionists in the nineteenth and early twentieth centuries have softened, the abyss remains between those who see Jewish identity in geographical, political, and national terms, and those who see it as an essentially religious construct.²⁹. Living testimony to the conceptual impasse is the unprecedented phenomenon of *yoredim,* Jews who have left Israel for the diaspora, of whom there are an estimated three hundred thousand in the United States. Alienated from the diaspora’s religious institutions of Jewish continuity, regarded as betrayers of Zionism by Israel itself, they are Jews whose identity is wholly defined in terms of living in a land from which they are absent. They appear to be almost the first group since the lost ten tribes to have no theoretical basis for their Jewish survival.³⁰ (Ithaca, NY: Cornell University Press, 1988).
+But though the idea of a single Jewish people dominates contemporary Jewish awareness, it has never been more problematic ideologically, halakhically, and existentially. *Ideologically*, the issue is most acute in terms of the conflicting modes of Israel’s and the diaspora’s definition of Jewishness. Though the sharp conflicts between diasporists and Zionists in the nineteenth and early twentieth centuries have softened, the abyss remains between those who see Jewish identity in geographical, political, and national terms, and those who see it as an essentially religious construct.²⁹ Living testimony to the conceptual impasse is the unprecedented phenomenon of *yoredim,* Jews who have left Israel for the diaspora, of whom there are an estimated three hundred thousand in the United States. Alienated from the diaspora’s religious institutions of Jewish continuity, regarded as betrayers of Zionism by Israel itself, they are Jews whose identity is wholly defined in terms of living in a land from which they are absent. They appear to be almost the first group since the lost ten tribes to have no theoretical basis for their Jewish survival.³⁰
 
 footnotes:
-²⁹ See, e.g., Eisen, Galut
-³⁰ See Moshe Shokeid, Children of Circumstances: Israeli Emigrants in New York
+²⁹ See, e.g., Eisen, Galut.
+³⁰ See Moshe Shokeid, Children of Circumstances: Israeli Emigrants in New York (Ithaca, NY: Cornell University Press, 1988).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 29
@@ -527,10 +527,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/29](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/29)
 
 
-*Halakhically* the problem is dramatized in the political-religious battles over the question “Who is a Jew?” Orthodoxy had long refused to grant halakhic validity to conversions performed by Reform and Conservative rabbis. Some or all of the requisites were lacking: acceptance of the commandments, circumcision in the case of males, and immersion in a *mikveh* (ritual bath). But the issue has been heightened by two factors. First was the official acceptance, in 1983, by the American Reform movement of the “patrilineal principle” which accords Jewish status to a child either of whose parents is Jewish, on the basis of “appropriate and timely acts of identification with the Jewish faith and people.” Jewish law, by contrast, recognizes only the child of a Jewish mother as a born Jew. Second has been Orthodoxy’s unexpected return to demographic and political power, and hence the increased likelihood of confrontation. Some writers have warned of an impending schism that would resemble the rift between Judaism and Christianity and divide Jews irreparably into two peoples.³¹ (Oakville, Ontario: Mosaic Press, 1984); Irving Greenberg, *Will There Be One Jewish People by the Year 2000?* (New York: National Jewish Center for Learning and Leadership, 1986).
+*Halakhically* the problem is dramatized in the political-religious battles over the question “Who is a Jew?” Orthodoxy had long refused to grant halakhic validity to conversions performed by Reform and Conservative rabbis. Some or all of the requisites were lacking: acceptance of the commandments, circumcision in the case of males, and immersion in a *mikveh* (ritual bath). But the issue has been heightened by two factors. First was the official acceptance, in 1983, by the American Reform movement of the “patrilineal principle” which accords Jewish status to a child either of whose parents is Jewish, on the basis of “appropriate and timely acts of identification with the Jewish faith and people.” Jewish law, by contrast, recognizes only the child of a Jewish mother as a born Jew. Second has been Orthodoxy’s unexpected return to demographic and political power, and hence the increased likelihood of confrontation. Some writers have warned of an impending schism that would resemble the rift between Judaism and Christianity and divide Jews irreparably into two peoples.³¹
 
 footnotes:
-³¹ Reuven P. Bulka, The Coming Cataclysm
+³¹ Reuven P. Bulka, The Coming Cataclysm (Oakville, Ontario: Mosaic Press, 1984); Irving Greenberg, Will There Be One Jewish People by the Year 2000? (New York: National Jewish Center for Learning and Leadership, 1986).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 30
@@ -538,10 +538,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/30](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/30)
 
 
-*Existentially* the issue is best seen through an argument currently raging among American Jewish sociologists and demographers. The question is neatly posed in the title of a book by Steven Cohen, *American Assimilation or Jewish Revival?*³² (Bloomington, IN: Indiana University Press, 1988). Judged by traditional indices of Jewish continuity, the American Jewish community – along with other diaspora populations – is undergoing rapid disintegration and decline. The rate of increase of intermarriage and divorce, which accelerated sharply in the 1960s, has slowed, but it continues on its upward path. Jews are marrying later than other ethnic and religious groups and having fewer children. The doom-laden prediction of the 1970s, that American Jewry would be reduced within a century from six million to one hundred thousand, is being revised, but no one disputes that the community is shrinking. Religious behaviour, hitherto the one vehicle of diaspora continuity, continues its downward trend. Increasing numbers neither attend nor affiliate with a synagogue and receive no form of Jewish education.
+*Existentially* the issue is best seen through an argument currently raging among American Jewish sociologists and demographers. The question is neatly posed in the title of a book by Steven Cohen, *American Assimilation or Jewish Revival?*³² Judged by traditional indices of Jewish continuity, the American Jewish community – along with other diaspora populations – is undergoing rapid disintegration and decline. The rate of increase of intermarriage and divorce, which accelerated sharply in the 1960s, has slowed, but it continues on its upward path. Jews are marrying later than other ethnic and religious groups and having fewer children. The doom-laden prediction of the 1970s, that American Jewry would be reduced within a century from six million to one hundred thousand, is being revised, but no one disputes that the community is shrinking. Religious behaviour, hitherto the one vehicle of diaspora continuity, continues its downward trend. Increasing numbers neither attend nor affiliate with a synagogue and receive no form of Jewish education.
 
 footnotes:
-³² Steven M. Cohen, American Assimilation or Jewish Revival?
+³² Steven M. Cohen, American Assimilation or Jewish Revival? (Bloomington, IN: Indiana University Press, 1988).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 31
@@ -549,11 +549,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/31](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/31)
 
 
-On the other hand, a number of observers – most notably Charles Silberman³³ (New York: Summit Books, 1985). and Calvin Goldscheider³⁴ (Chicago: University of Chicago Press, 1984); Goldscheider, *Jewish Continuity and Change*; id., *The American Jewish Community* (Providence, RI: Brown University Press, 1986). – have recently argued to the contrary, that the American Jewish community is undergoing unprecedented revival. Against expectation, Jews are not disappearing as an identifiable ethnic group. Jews remain Jewish in their social reference groups and political affiliations, most notably in their support for Israel. Their peculiar modes of educational and career mobility have, in the very course of their integration into American society, tended to make them more like one another and less like other Americans. More than any other religious or ethnic grouping, they go to university and pursue academic, managerial, or other professional careers. Work, neighbourhood, cultural background, and economic status tend to reinforce intra-Jewish interaction. Even intermarriage might not be seen as a net loss to the Jewish community, since those who have married out no longer wish to be dissociated from the community, and a proportion wish to raise their children as Jews. Increasingly they are being accommodated, especially by the Reform movement.
+On the other hand, a number of observers – most notably Charles Silberman³³ and Calvin Goldscheider³⁴ – have recently argued to the contrary, that the American Jewish community is undergoing unprecedented revival. Against expectation, Jews are not disappearing as an identifiable ethnic group. Jews remain Jewish in their social reference groups and political affiliations, most notably in their support for Israel. Their peculiar modes of educational and career mobility have, in the very course of their integration into American society, tended to make them more like one another and less like other Americans. More than any other religious or ethnic grouping, they go to university and pursue academic, managerial, or other professional careers. Work, neighbourhood, cultural background, and economic status tend to reinforce intra-Jewish interaction. Even intermarriage might not be seen as a net loss to the Jewish community, since those who have married out no longer wish to be dissociated from the community, and a proportion wish to raise their children as Jews. Increasingly they are being accommodated, especially by the Reform movement.
 
 footnotes:
-³³ Charles Silberman, A Certain People: American Jews and Their Lives Today
-³⁴ Calvin Goldscheider and Alan Zuckerman, The Transformation of the Jews
+³³ Charles Silberman, A Certain People: American Jews and Their Lives Today (New York: Summit Books, 1985).
+³⁴ Calvin Goldscheider and Alan Zuckerman, The Transformation of the Jews (Chicago: University of Chicago Press, 1984); Goldscheider, Jewish Continuity and Change; id., The American Jewish Community (Providence, RI: Brown University Press, 1986).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 32
@@ -561,12 +561,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/32](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/32)
 
 
-At stake in this argument is the very definition of what it is to be a Jew and how Jewishness is to be measured. Goldscheider has argued that “the definition of the Jewishness of the family in terms of biology (or halakhah) is becoming less important for American Jews than it was in the past and less relevant to Jewish communal continuity than how people define themselves behaviourally, communally, and culturally, and how the community defines them.”³⁵, 19. Needless to say, others have argued that predicating Jewish revival on criteria that have no basis in halakhah, tradition, or commitment is both complacent and methodologically unsound. Arthur Hertzberg has argued that mere ethnic difference “hardly seems worth suffering for,” and that Judaism cannot be semantically reduced to “no more than a triumph of adjustment to suburban life.”³⁶, 118. Charles Liebman has put the problem well. “The major categories for the expression of and determination of Jewish authenticity have always been legalistic, but the primary modes of Jewish expression today simply do not fit these categories.”³⁷ (Philadelphia: JPS, 1973), 182.
+At stake in this argument is the very definition of what it is to be a Jew and how Jewishness is to be measured. Goldscheider has argued that “the definition of the Jewishness of the family in terms of biology (or halakhah) is becoming less important for American Jews than it was in the past and less relevant to Jewish communal continuity than how people define themselves behaviourally, communally, and culturally, and how the community defines them.”³⁵ Needless to say, others have argued that predicating Jewish revival on criteria that have no basis in halakhah, tradition, or commitment is both complacent and methodologically unsound. Arthur Hertzberg has argued that mere ethnic difference “hardly seems worth suffering for,” and that Judaism cannot be semantically reduced to “no more than a triumph of adjustment to suburban life.”³⁶ Charles Liebman has put the problem well. “The major categories for the expression of and determination of Jewish authenticity have always been legalistic, but the primary modes of Jewish expression today simply do not fit these categories.”³⁷
 
 footnotes:
-³⁵ Goldscheider, The American Jewish Community
-³⁶ Quoted in Steven M. Cohen, American Assimilation or Jewish Revival?
-³⁷ Charles Liebman, The Ambivalent American Jew
+³⁵ Goldscheider, The American Jewish Community, 19.
+³⁶ Quoted in Steven M. Cohen, American Assimilation or Jewish Revival?, 118.
+³⁷ Charles Liebman, The Ambivalent American Jew (Philadelphia: JPS, 1973), 182.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 33
@@ -591,10 +591,10 @@ The language of contemporary Judaism, in other words, bears all the signs of col
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/35](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/35)
 
 
-It is hardly surprising, given the impact of enlightenment and emancipation on Jewish thought, that much of the most powerful work of nineteenth-century Jewish self-definition was explicitly confrontational and built on negation. Reform thought was constructed in terms of liberation from an antiquated and dysfunctional tradition, redolent of the ghetto, still embodied in the few vivid outposts of anachronistic Orthodoxy which would be swept away on the tide of modernization. Orthodox traditionalism for its part sustained a fierce rhetoric against Reform, as it did against the entire secularization of contemporary culture. Samson Raphael Hirsch, architect of Neo-Orthodoxy, waged a battle on both fronts – against traditionalists who bore Judaism in their hands “as a sacred relic, as a revered mummy, and fear to awaken its spirit,” and against Reformers who saw Judaism “as a lifeless framework, as something which should be interred in the grave of a past long since dead and buried.”³⁸ [1836], trans. Bernard Drachman (New York: Feldheim, 1960), 126–27. The same affirmation-through-negation marked the Zionist and anti-Zionist polemics of the half century prior to Jewish statehood, the former seeing diaspora Judaism as lifeless, equivocating, and doomed to extinction, the latter seeing Zionism as a secularization of Jewish history and a route to collective assimilation.
+It is hardly surprising, given the impact of enlightenment and emancipation on Jewish thought, that much of the most powerful work of nineteenth-century Jewish self-definition was explicitly confrontational and built on negation. Reform thought was constructed in terms of liberation from an antiquated and dysfunctional tradition, redolent of the ghetto, still embodied in the few vivid outposts of anachronistic Orthodoxy which would be swept away on the tide of modernization. Orthodox traditionalism for its part sustained a fierce rhetoric against Reform, as it did against the entire secularization of contemporary culture. Samson Raphael Hirsch, architect of Neo-Orthodoxy, waged a battle on both fronts – against traditionalists who bore Judaism in their hands “as a sacred relic, as a revered mummy, and fear to awaken its spirit,” and against Reformers who saw Judaism “as a lifeless framework, as something which should be interred in the grave of a past long since dead and buried.”³⁸ The same affirmation-through-negation marked the Zionist and anti-Zionist polemics of the half century prior to Jewish statehood, the former seeing diaspora Judaism as lifeless, equivocating, and doomed to extinction, the latter seeing Zionism as a secularization of Jewish history and a route to collective assimilation.
 
 footnotes:
-³⁸ Samson Raphael Hirsch, The Nineteen Letters on Judaism
+³⁸ Samson Raphael Hirsch, The Nineteen Letters on Judaism [1836], trans. Bernard Drachman (New York: Feldheim, 1960), 126–27.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 36
@@ -602,10 +602,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/36](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/36)
 
 
-Nor is it surprising that in an effort to heal the wounds caused by this divisive cast of thought, some of the most resonant Jewish thinkers of the twentieth century – Martin Buber, A. J. Heschel, and Rabbi Avraham Hacohen Kook among them – wrote in poetic, enigmatic, and aphoristic prose whose precise meaning is almost impossible to determine. Their language is a curious hybrid of theology and diplomacy, hovering above the inevitably fragmenting ground of referential precision. Nor, in this context, is it hard to understand why another central thinker, Rabbi Joseph Soloveitchik, forswore any aspiration to universality in his most famous essay, “The Lonely Man of Faith,” and chose instead the route of philosophy as conceptualized autobiography. “My interpretive gesture,” he writes, in a remarkable abdication of authority, “is completely subjective and lays no claim to representing a definite halakhic philosophy…. I shall not feel hurt if my thoughts will find no response in the hearts of my listeners.”³⁹, 7:2 (1965), 10. Jewish thought, it seems, is caught between being denominational and divisive, or global and ambiguous, or determinate and private.
+Nor is it surprising that in an effort to heal the wounds caused by this divisive cast of thought, some of the most resonant Jewish thinkers of the twentieth century – Martin Buber, A. J. Heschel, and Rabbi Avraham Hacohen Kook among them – wrote in poetic, enigmatic, and aphoristic prose whose precise meaning is almost impossible to determine. Their language is a curious hybrid of theology and diplomacy, hovering above the inevitably fragmenting ground of referential precision. Nor, in this context, is it hard to understand why another central thinker, Rabbi Joseph Soloveitchik, forswore any aspiration to universality in his most famous essay, “The Lonely Man of Faith,” and chose instead the route of philosophy as conceptualized autobiography. “My interpretive gesture,” he writes, in a remarkable abdication of authority, “is completely subjective and lays no claim to representing a definite halakhic philosophy…. I shall not feel hurt if my thoughts will find no response in the hearts of my listeners.”³⁹ Jewish thought, it seems, is caught between being denominational and divisive, or global and ambiguous, or determinate and private.
 
 footnotes:
-³⁹ Joseph Soloveitchik, “The Lonely Man of Faith,” Tradition
+³⁹ Joseph Soloveitchik, “The Lonely Man of Faith,” Tradition, 7:2 (1965), 10.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 37
@@ -613,10 +613,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/37](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/37)
 
 
-There is a pragmatic issue here, and an intellectual one. The intellectual one was put fairly by Menachem Kellner in an essay in which he argued that contemporary Jewish philosophy has now become impossible. “The first task of the thinker seeking to recreate Jewish philosophy as it is classically understood is the examination of Judaism: What is unhyphenated Judaism? Since I personally believe that what holds Jews together in the modern world is a kind of un-reflective nationalism and not shared theology, I am not too optimistic about this project. But it ought to be undertaken, even if only to show that it cannot succeed.”⁴⁰, 20. There is, for Kellner, no longer any substantive single entity described by the words Judaism, Jewish identity, or Jewish peoplehood. The philosophical enterprise, which was to give systematic and rigorous content to these ideas and their interrelationships, can therefore not be undertaken except, perhaps, from a partial and denominational perspective.
+There is a pragmatic issue here, and an intellectual one. The intellectual one was put fairly by Menachem Kellner in an essay in which he argued that contemporary Jewish philosophy has now become impossible. “The first task of the thinker seeking to recreate Jewish philosophy as it is classically understood is the examination of Judaism: What is unhyphenated Judaism? Since I personally believe that what holds Jews together in the modern world is a kind of un-reflective nationalism and not shared theology, I am not too optimistic about this project. But it ought to be undertaken, even if only to show that it cannot succeed.”⁴⁰ There is, for Kellner, no longer any substantive single entity described by the words Judaism, Jewish identity, or Jewish peoplehood. The philosophical enterprise, which was to give systematic and rigorous content to these ideas and their interrelationships, can therefore not be undertaken except, perhaps, from a partial and denominational perspective.
 
 footnotes:
-⁴⁰ Menachem Kellner, “Is Contemporary Jewish Philosophy Possible? – No,” in Samuelson (ed.), Studies in Jewish Philosophy
+⁴⁰ Menachem Kellner, “Is Contemporary Jewish Philosophy Possible? – No,” in Samuelson (ed.), Studies in Jewish Philosophy, 20.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 38
@@ -632,10 +632,10 @@ The pragmatic point is that not only is Jewish thought impossible; it is undesir
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/39](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%201%3B%20The%20Crisis%20of%20Contemporary%20Jewish%20Thought/r/39)
 
 
-For the civil religion, Judaism is very much a matter of concern; God is not. This does not, however, imply that civil Judaism is atheistic. The existence of God is never questioned, much less denied.… Rather, the civil religion is by and large simply silent on the matter.… The watchword of civil Judaism is unity. Theology, except at the most rudimentary formulaic level...is inherently divisive in contemporary Jewish life.… By remaining silent on the nature or role of God in human life and Jewish destiny…it also avoids having to deal with potentially difficult, even embarrassing theological issues.… Such assertions, vital, we have seen, to the civil religion, are perhaps better left as incoherent statements of faith rather than being subject to theological examination. It is then not so much God who is missing from civil Judaism as it is any serious theological discussion.⁴¹, 91–92.
+For the civil religion, Judaism is very much a matter of concern; God is not. This does not, however, imply that civil Judaism is atheistic. The existence of God is never questioned, much less denied.… Rather, the civil religion is by and large simply silent on the matter.… The watchword of civil Judaism is unity. Theology, except at the most rudimentary formulaic level...is inherently divisive in contemporary Jewish life.… By remaining silent on the nature or role of God in human life and Jewish destiny…it also avoids having to deal with potentially difficult, even embarrassing theological issues.… Such assertions, vital, we have seen, to the civil religion, are perhaps better left as incoherent statements of faith rather than being subject to theological examination. It is then not so much God who is missing from civil Judaism as it is any serious theological discussion.⁴¹
 
 footnotes:
-⁴¹ Woocher, Sacred Survival
+⁴¹ Woocher, Sacred Survival, 91–92.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 1; The Crisis of Contemporary Jewish Thought 40
@@ -703,10 +703,10 @@ The word “Jew” testifies to conflict. Before there were Jews, there was Isra
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/3](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/3)
 
 
-The idea of Jewish unity is not marginal to Jewish self-understanding. Its appearance in the early rabbinic literature is evidence of a long and disastrous series of internal conflicts which at times threatened the integrity and survival of the Jewish people. To take a single example: an early rabbinic commentary contains a remark that sheds light on the rabbis’ understanding of their people’s past. The subject under discussion is the moment when the Israelites prepared to accept the Torah at Sinai, their constitution as a holy people. The biblical verse reads: “They departed from Refidim and arrived at the Sinai Desert and camped in the wilderness; *and Israel camped there* opposite the mountain” (Ex. 19:2). In the Hebrew, the first three verbs are in the plural, the last in the singular. The plural “they” had become, momentarily, a single “Israel.” The rabbis, sensitive to the nuance and sensing that form mirrored content, understood this to mean that it was at this point that a fissiparous collection of individuals was fused into a single nation. Rashi cites the traditional comment thus: “And Israel camped there – *as one person with one heart.* But all their other encampments were marked by dissension and argument.”¹ of Rabbi Yishmael ad loc.
+The idea of Jewish unity is not marginal to Jewish self-understanding. Its appearance in the early rabbinic literature is evidence of a long and disastrous series of internal conflicts which at times threatened the integrity and survival of the Jewish people. To take a single example: an early rabbinic commentary contains a remark that sheds light on the rabbis’ understanding of their people’s past. The subject under discussion is the moment when the Israelites prepared to accept the Torah at Sinai, their constitution as a holy people. The biblical verse reads: “They departed from Refidim and arrived at the Sinai Desert and camped in the wilderness; *and Israel camped there* opposite the mountain” (Ex. 19:2). In the Hebrew, the first three verbs are in the plural, the last in the singular. The plural “they” had become, momentarily, a single “Israel.” The rabbis, sensitive to the nuance and sensing that form mirrored content, understood this to mean that it was at this point that a fissiparous collection of individuals was fused into a single nation. Rashi cites the traditional comment thus: “And Israel camped there – *as one person with one heart.* But all their other encampments were marked by dissension and argument.”¹
 
 footnotes:
-¹ Rashi on Ex. 19:2. Rashi is paraphrasing the Mekhilta
+¹ Rashi on Ex. 19:2. Rashi is paraphrasing the Mekhilta of Rabbi Yishmael ad loc.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 4
@@ -750,10 +750,10 @@ But the rabbinic idea of unity is evidence of more than a divided past. It sugge
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/8](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/8)
 
 
-It is at this stage that the concept of Jewish peoplehood began to take on a moral-mystical dimension that was to exercise a hold over the Jewish imagination for sixteen centuries. A striking early expression occurs in the *Mekhilta Derabbi Shimon bar Yochai.* On the biblical phrase “And you shall be to me a kingdom of priests and a holy nation” the midrash supplies the following interpretation: “‘A nation’ – this teaches that they are like a single body and a single soul, and thus it says, ‘And who is like your people Israel, a nation one on earth’ [II Sam. 7:23]. If one of them sins, they are all punished, as it is said, ‘When Achan the son of Zerach acted unfaithfully regarding the devoted things, did not wrath come upon the whole community of Israel?’ [Josh. 22:20]. If one of them is smitten, they all feel pain.”⁴ on Ex. 19:6. Texts here are martialled to prove what could no longer be taken for granted: the collective responsibility and indivisible destiny of Israel. A holy nation, even exiled and dispersed, remains a single entity. The covenant binding Jews, not only to God but to one another, remains in force. No longer a political fact, Jewish unity persists as a religious reality.
+It is at this stage that the concept of Jewish peoplehood began to take on a moral-mystical dimension that was to exercise a hold over the Jewish imagination for sixteen centuries. A striking early expression occurs in the *Mekhilta Derabbi Shimon bar Yochai.* On the biblical phrase “And you shall be to me a kingdom of priests and a holy nation” the midrash supplies the following interpretation: “‘A nation’ – this teaches that they are like a single body and a single soul, and thus it says, ‘And who is like your people Israel, a nation one on earth’ [II Sam. 7:23]. If one of them sins, they are all punished, as it is said, ‘When Achan the son of Zerach acted unfaithfully regarding the devoted things, did not wrath come upon the whole community of Israel?’ [Josh. 22:20]. If one of them is smitten, they all feel pain.”⁴ Texts here are martialled to prove what could no longer be taken for granted: the collective responsibility and indivisible destiny of Israel. A holy nation, even exiled and dispersed, remains a single entity. The covenant binding Jews, not only to God but to one another, remains in force. No longer a political fact, Jewish unity persists as a religious reality.
 
 footnotes:
-⁴ In Mekhilta Derabbi Shimon bar Yochai
+⁴ In Mekhilta Derabbi Shimon bar Yochai on Ex. 19:6.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 9
@@ -769,10 +769,10 @@ It was a mystical vision. But in retrospect it proved to be a surprisingly accur
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/10](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/10)
 
 
-Sa’adia’s answer was simple and at the time incontestable. “Our nation, the children of Israel, is a nation only in virtue of its religious laws.”⁵, iii. 7. Jews were a single religious-political entity because they shared the same laws and constitution: the Torah. To be sure, there were different groupings, Ashkenazim and Sephardim, rationalists and mystics, and a host of regional differences in customs and manners. There were periodic serious divisions, the Maimonidean controversy of the twelfth to fourteenth centuries and the collisions between Hasidim and their opponents in the eighteenth among them. But they were a single entity, united by Torah and its practical expression, *halakhah* (Jewish law), the architecture of Jewish life.
+Sa’adia’s answer was simple and at the time incontestable. “Our nation, the children of Israel, is a nation only in virtue of its religious laws.”⁵ Jews were a single religious-political entity because they shared the same laws and constitution: the Torah. To be sure, there were different groupings, Ashkenazim and Sephardim, rationalists and mystics, and a host of regional differences in customs and manners. There were periodic serious divisions, the Maimonidean controversy of the twelfth to fourteenth centuries and the collisions between Hasidim and their opponents in the eighteenth among them. But they were a single entity, united by Torah and its practical expression, *halakhah* (Jewish law), the architecture of Jewish life.
 
 footnotes:
-⁵ Sa’adia Gaon, Emunot Vede’ot
+⁵ Sa’adia Gaon, Emunot Vede’ot, iii. 7.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 11
@@ -797,10 +797,10 @@ The most striking manifestation of what has changed is that it is no longer poss
 
 
 **SECULARIZATION AND THE PERSISTENCE OF RELIGION**
-In the nineteenth and early twentieth centuries, virtually every social theorist foresaw the demise of religion in the civilized world.⁶ (London: Pelican, 1969); id., *Religion in a Sociological Perspective* (Oxford: Oxford University Press, 1982); Peter L. Berger, *The Sacred Canopy: Elements of a Sociological Theory of Religion* (New York: Doubleday, 1967); id., *Facing up to Modernity* (New York: Basic Books, 1977); id., *A Rumour of Angels* (London: Allen Lane, 1970); Peter L. Berger, Brigitte Berger, and Hansfried Kellner, *The Homeless Mind: Modernization and Consciousness* (London: Pelican, 1974); Michael Hill, *A Sociology of Religion* (London: Heinemann, 1973); Charles Glock and Rodney Stark, *Religion and Society in Tension* (Chicago: Rand McNally, 1965); Phillip E. Hammond (ed.), *The Sacred in a Secular Age* (Berkeley: University of California Press, 1985); Sacks, *The Persistence of Faith*. Under the impact of industrialization, *Gemeinschaft* was giving way to *Gesellschaft:* the small traditional community to urban anonymity. Science was displacing theology as the means of explaining the world. The key factor in decision making was no longer tradition but rationality. Bureaucracy was displacing personal authority. The calculation of consequences was replacing the ethics of obligation. Objects no longer had an essence but a function, and persons no longer a substantive identity given by birth, but instead a set of roles. The social universe was rapidly becoming, in Max Weber’s word, “disenchanted,” stripped of supernaturalism. Religion was in the process of being marginalized and would eventually be eclipsed.
+In the nineteenth and early twentieth centuries, virtually every social theorist foresaw the demise of religion in the civilized world.⁶ Under the impact of industrialization, *Gemeinschaft* was giving way to *Gesellschaft:* the small traditional community to urban anonymity. Science was displacing theology as the means of explaining the world. The key factor in decision making was no longer tradition but rationality. Bureaucracy was displacing personal authority. The calculation of consequences was replacing the ethics of obligation. Objects no longer had an essence but a function, and persons no longer a substantive identity given by birth, but instead a set of roles. The social universe was rapidly becoming, in Max Weber’s word, “disenchanted,” stripped of supernaturalism. Religion was in the process of being marginalized and would eventually be eclipsed.
 
 footnotes:
-⁶ For the argument of this section see Bryan Wilson, Religion in Secular Society
+⁶ For the argument of this section see Bryan Wilson, Religion in Secular Society (London: Pelican, 1969); id., Religion in a Sociological Perspective (Oxford: Oxford University Press, 1982); Peter L. Berger, The Sacred Canopy: Elements of a Sociological Theory of Religion (New York: Doubleday, 1967); id., Facing up to Modernity (New York: Basic Books, 1977); id., A Rumour of Angels (London: Allen Lane, 1970); Peter L. Berger, Brigitte Berger, and Hansfried Kellner, The Homeless Mind: Modernization and Consciousness (London: Pelican, 1974); Michael Hill, A Sociology of Religion (London: Heinemann, 1973); Charles Glock and Rodney Stark, Religion and Society in Tension (Chicago: Rand McNally, 1965); Phillip E. Hammond (ed.), The Sacred in a Secular Age (Berkeley: University of California Press, 1985); Sacks, The Persistence of Faith.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 14
@@ -808,10 +808,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/14](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/14)
 
 
-The transformation of society was profound and irreversible. It was taking place in several dimensions: through industrialization, economically; urbanization, geographically; the rise of the nation-state, politically; and the philosophy of the Enlightenment, intellectually. Modernization meant secularization, which meant “the process by which sectors of society and culture are removed from the domination of religious institutions and symbols.”⁷, 107. Twentieth-century humanity was succeeding where the men on the plain of Shinar, after the Flood, had failed: in building a tower of Babel. Nietzsche drew the inevitable conclusion. Man was supplanting God.
+The transformation of society was profound and irreversible. It was taking place in several dimensions: through industrialization, economically; urbanization, geographically; the rise of the nation-state, politically; and the philosophy of the Enlightenment, intellectually. Modernization meant secularization, which meant “the process by which sectors of society and culture are removed from the domination of religious institutions and symbols.”⁷ Twentieth-century humanity was succeeding where the men on the plain of Shinar, after the Flood, had failed: in building a tower of Babel. Nietzsche drew the inevitable conclusion. Man was supplanting God.
 
 footnotes:
-⁷ Berger, The Sacred Canopy
+⁷ Berger, The Sacred Canopy, 107.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 15
@@ -827,10 +827,10 @@ The prediction proved false. In the late twentieth century, religious life is st
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/16](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/16)
 
 
-The liberal democratic state transfers tradition, morality, and meaning from the public to the private domain. It substantively separates church from state, though a nominal connection may remain. The state itself is no longer conceived as the embodiment of a collective morality, which it enforces by law. Instead it becomes the arena of competing interests and makes decisions on the basis of a rational computation of consequences. Individuals – on John Stuart Mill’s influential account of liberty⁸, repr. in H. B. Acton (ed.), *Utilitarianism, Liberty, Representative Government* (London: Dent, 1987). – are afforded the maximum freedom to pursue their own choices consistent with the avoidance of harm to others.
+The liberal democratic state transfers tradition, morality, and meaning from the public to the private domain. It substantively separates church from state, though a nominal connection may remain. The state itself is no longer conceived as the embodiment of a collective morality, which it enforces by law. Instead it becomes the arena of competing interests and makes decisions on the basis of a rational computation of consequences. Individuals – on John Stuart Mill’s influential account of liberty⁸ – are afforded the maximum freedom to pursue their own choices consistent with the avoidance of harm to others.
 
 footnotes:
-⁸ John Stuart Mill, On Liberty
+⁸ John Stuart Mill, On Liberty, repr. in H. B. Acton (ed.), Utilitarianism, Liberty, Representative Government (London: Dent, 1987).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 17
@@ -838,10 +838,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/17](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/17)
 
 
-Though the modern state vastly increases the scope of individual rights and freedoms, it is not without its discontents. In particular, the absence of a shared moral culture is experienced as a loss of personal meaning: anomie, as Durkheim called it. Instead of experiencing identity as something given by birth, tradition, and community, individuals are thrown in upon themselves, facing a vast choice of educational, career, and relationship patterns. “On the one hand, modern identity is open-ended, transitory, liable to ongoing change. On the other hand, a subjective realm of identity is the individual’s main foothold in reality. Something that is constantly changing is supposed to be the *ens realissimum.* Consequently it should not be a surprise that modern man is afflicted with a *permanent identity crisis.*”⁹, 74.
+Though the modern state vastly increases the scope of individual rights and freedoms, it is not without its discontents. In particular, the absence of a shared moral culture is experienced as a loss of personal meaning: anomie, as Durkheim called it. Instead of experiencing identity as something given by birth, tradition, and community, individuals are thrown in upon themselves, facing a vast choice of educational, career, and relationship patterns. “On the one hand, modern identity is open-ended, transitory, liable to ongoing change. On the other hand, a subjective realm of identity is the individual’s main foothold in reality. Something that is constantly changing is supposed to be the *ens realissimum.* Consequently it should not be a surprise that modern man is afflicted with a *permanent identity crisis.*”⁹
 
 footnotes:
-⁹ Berger, Berger, and Kellner, The Homeless Mind
+⁹ Berger, Berger, and Kellner, The Homeless Mind, 74.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 18
@@ -857,10 +857,10 @@ It is here that religion re-enters contemporary society. For its great strength 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/19](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/19)
 
 
-But though religion has not been eclipsed, it has moved from the public to the private domain. Its new setting is the individual, the family, and the local congregation. The distinguishing feature of modern religious affiliation is that it is voluntary: a matter of personal choice rather than external authority. In the traditional community a single vision united its members. In the modern conurbation a vast variety of creeds, ideologies, and lifestyles is on offer. The religious situation becomes a marketplace of competing choices. For the first time, religions are offered not as truth and command but as satisfying the psychological needs of the individual. This, as Peter Berger notes, “represents a severe rupture of the traditional task of religion, which was precisely the establishment of an integrated set of definitions of reality that could serve as a common universe of meanings for the members of a society.”¹⁰, 133. Faith is privatized, pluralized, and subjectivized.
+But though religion has not been eclipsed, it has moved from the public to the private domain. Its new setting is the individual, the family, and the local congregation. The distinguishing feature of modern religious affiliation is that it is voluntary: a matter of personal choice rather than external authority. In the traditional community a single vision united its members. In the modern conurbation a vast variety of creeds, ideologies, and lifestyles is on offer. The religious situation becomes a marketplace of competing choices. For the first time, religions are offered not as truth and command but as satisfying the psychological needs of the individual. This, as Peter Berger notes, “represents a severe rupture of the traditional task of religion, which was precisely the establishment of an integrated set of definitions of reality that could serve as a common universe of meanings for the members of a society.”¹⁰ Faith is privatized, pluralized, and subjectivized.
 
 footnotes:
-¹⁰ Berger, The Sacred Canopy
+¹⁰ Berger, The Sacred Canopy, 133.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 20
@@ -869,11 +869,11 @@ footnotes:
 
 
 **ACCOMMODATION OR RESISTANCE?**
-Two broad strategies are available to religious leadership in the secular situation: accommodation and resistance. Accommodation, going with society’s flow, means a substantial sacrifice of the certainties of the past. It means, among other things, de-emphasizing authority, objective truth, and the value of obedience, and stressing instead “relevance,” personal autonomy, and self-fulfilment. Liberal theologies translate religious terms from the language of the external world into that of the self. “History becomes biography,” and religion becomes a phenomenon of consciousness. Religious groups that accommodate to modernity recognize that “secularization brings about a demonopolization of religious traditions and thus, *ipso facto,* leads to a pluralistic situation.”¹¹ The characteristic mode of religious organization that emerges is the *denomination,* which has been defined as a body that has had to come to terms with the permanent presence and competition of other religious groups within its own territory.¹², 71–97. Reform and Conservative Judaism are the results of two such accommodating strategies.
+Two broad strategies are available to religious leadership in the secular situation: accommodation and resistance. Accommodation, going with society’s flow, means a substantial sacrifice of the certainties of the past. It means, among other things, de-emphasizing authority, objective truth, and the value of obedience, and stressing instead “relevance,” personal autonomy, and self-fulfilment. Liberal theologies translate religious terms from the language of the external world into that of the self. “History becomes biography,” and religion becomes a phenomenon of consciousness. Religious groups that accommodate to modernity recognize that “secularization brings about a demonopolization of religious traditions and thus, *ipso facto,* leads to a pluralistic situation.”¹¹ The characteristic mode of religious organization that emerges is the *denomination,* which has been defined as a body that has had to come to terms with the permanent presence and competition of other religious groups within its own territory.¹² Reform and Conservative Judaism are the results of two such accommodating strategies.
 
 footnotes:
 ¹¹ Ibid., 134.
-¹² Ibid., 136; see Hill, A Sociology of Religion
+¹² Ibid., 136; see Hill, A Sociology of Religion, 71–97.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 21
@@ -881,10 +881,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/21](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/21)
 
 
-But those whose primary concern is with the conservation and preservation of religion’s traditional contents must opt to resist secularization. This necessarily involves a measure of withdrawal from society. Pluralism, relativism, and individualism run deep in contemporary culture. Since these are incompatible with traditional religion, traditionalists must, as far as possible, exclude that culture and its manifestations. They must construct an enclosed and enclosing alternative culture of their own. This, again to quote Berger, “entails the maintenance of *sectarian* forms of socio-religious organization.”¹³, 163.
+But those whose primary concern is with the conservation and preservation of religion’s traditional contents must opt to resist secularization. This necessarily involves a measure of withdrawal from society. Pluralism, relativism, and individualism run deep in contemporary culture. Since these are incompatible with traditional religion, traditionalists must, as far as possible, exclude that culture and its manifestations. They must construct an enclosed and enclosing alternative culture of their own. This, again to quote Berger, “entails the maintenance of *sectarian* forms of socio-religious organization.”¹³
 
 footnotes:
-¹³ Berger, The Sacred Canopy
+¹³ Berger, The Sacred Canopy, 163.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 22
@@ -892,11 +892,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/22](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/22)
 
 
-The sociological analysis of sects, which we owe to such scholars as Troeltsch, Weber, and H. Richard Niebuhr, is largely confined to the study of Christianity. But some features, as outlined by Bryan Wilson,¹⁴, 24:1 (Feb. 1959), 3–15; id., *Sects and Society* (London: Heinemann, 1961); id., *Religion in Secular Society*, 207–49. are of general relevance. The sect is marked by its condemnation of or distance from secular society. It is exclusive. It tends to see itself as a small group of the elect. It demands a higher level of commitment from its members than do other forms of religious organization. “The sect provides a total reference group for the individual who belongs, rather as the ghetto community provided such a group for eighteenth-century European Jews.”¹⁵, 211.
+The sociological analysis of sects, which we owe to such scholars as Troeltsch, Weber, and H. Richard Niebuhr, is largely confined to the study of Christianity. But some features, as outlined by Bryan Wilson,¹⁴ are of general relevance. The sect is marked by its condemnation of or distance from secular society. It is exclusive. It tends to see itself as a small group of the elect. It demands a higher level of commitment from its members than do other forms of religious organization. “The sect provides a total reference group for the individual who belongs, rather as the ghetto community provided such a group for eighteenth-century European Jews.”¹⁵
 
 footnotes:
-¹⁴ Bryan Wilson, “An Analysis of Sect Development,” American Sociological Review
-¹⁵ Id., Religion in Secular Society
+¹⁴ Bryan Wilson, “An Analysis of Sect Development,” American Sociological Review, 24:1 (Feb. 1959), 3–15; id., Sects and Society (London: Heinemann, 1961); id., Religion in Secular Society, 207–49.
+¹⁵ Id., Religion in Secular Society, 211.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 23
@@ -921,10 +921,10 @@ Emancipation promised Jews for the first time an equal place in European society
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/25](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/25)
 
 
-This was what the Count of Clermont-Tonerre meant when he delivered his speech in the French National Assembly in 1789 on the eligibility of Jews for citizenship in the new democratic state. “Jews must be citizens,” he said. “It is intolerable that the Jews should become a separate political formation or class in the country. Every one of them must individually become a citizen; if they do not want this, they must inform us and we shall be compelled to expel them.” The terms of emancipation were made brutally clear, and they were to determine the shape of the debate for the next century. “The Jews should be denied everything as a nation, but granted everything as individuals.”¹⁶ (New York: Oxford University Press, 1980), 103–5.
+This was what the Count of Clermont-Tonerre meant when he delivered his speech in the French National Assembly in 1789 on the eligibility of Jews for citizenship in the new democratic state. “Jews must be citizens,” he said. “It is intolerable that the Jews should become a separate political formation or class in the country. Every one of them must individually become a citizen; if they do not want this, they must inform us and we shall be compelled to expel them.” The terms of emancipation were made brutally clear, and they were to determine the shape of the debate for the next century. “The Jews should be denied everything as a nation, but granted everything as individuals.”¹⁶
 
 footnotes:
-¹⁶ Paul Mendes-Flohr and Jehuda Reinharz (eds.), The Jew in the Modern World: A Documentary History
+¹⁶ Paul Mendes-Flohr and Jehuda Reinharz (eds.), The Jew in the Modern World: A Documentary History (New York: Oxford University Press, 1980), 103–5.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 26
@@ -932,10 +932,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/26](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/26)
 
 
-The transfer of religion from the public to the private domain, which for other religions took place slowly and imperceptibly over an extended period, was demanded of Judaism almost overnight. It was a fateful and in a sense impossible request. Judaism is not a religion in the Protestant sense, the personal religious persuasion of choosing individuals. It is the faith of a people with its own distinctive culture, history, and destiny. This was how Jews saw themselves; more significantly, it was how they were seen by others. The abstract rationalism of the Enlightenment, with its image of universal humanity and its neat dichotomization of public and private spheres, failed to take account of powerful forces of feeling. Max Nordau, speaking a century later at the first Zionist Congress, said in retrospect, “The emancipation of the Jews was an example of the automatic application of the rationalistic method...the emancipation of the Jews was proclaimed in France, not out of fraternal feeling for the Jews, but because logic demanded it.”¹⁷, 236. By then the Dreyfus affair had exposed a deep current of antisemitism in France and had radicalized Theodor Herzl into Zionism.
+The transfer of religion from the public to the private domain, which for other religions took place slowly and imperceptibly over an extended period, was demanded of Judaism almost overnight. It was a fateful and in a sense impossible request. Judaism is not a religion in the Protestant sense, the personal religious persuasion of choosing individuals. It is the faith of a people with its own distinctive culture, history, and destiny. This was how Jews saw themselves; more significantly, it was how they were seen by others. The abstract rationalism of the Enlightenment, with its image of universal humanity and its neat dichotomization of public and private spheres, failed to take account of powerful forces of feeling. Max Nordau, speaking a century later at the first Zionist Congress, said in retrospect, “The emancipation of the Jews was an example of the automatic application of the rationalistic method...the emancipation of the Jews was proclaimed in France, not out of fraternal feeling for the Jews, but because logic demanded it.”¹⁷ By then the Dreyfus affair had exposed a deep current of antisemitism in France and had radicalized Theodor Herzl into Zionism.
 
 footnotes:
-¹⁷ In Hertzberg (ed.), The Zionist Idea
+¹⁷ In Hertzberg (ed.), The Zionist Idea, 236.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 27
@@ -943,10 +943,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/27](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/27)
 
 
-But the demand of Clermont-Tonerre met with compliance. Already in his Preface (1782) to Menasseh ben Israel’s *Vindiciae Judaeorum, a*nd his great defence of religious liberty, *Jerusalem* (1783), Moses Mendelssohn had argued that the Jewish community should relinquish its internal ecclesiastical powers, in particular the right to excommunicate. “Excommunication and the right to banish...are diametrically opposed to the spirit of religion.”¹⁸, trans. Allan Arkush (Hanover, NH: University Press of New England, 1983), 73. Over the next century, and with surprisingly little protest or debate, Jewish communities ceded the right. The way was open to the collapse of the traditional *kehillah,* the vehicle of Jewish social and political autonomy. Though Jewish law itself remained unchanged, its authority was now to be voluntary. The Jewish public domain had been secularized. The consequences were dramatic.
+But the demand of Clermont-Tonerre met with compliance. Already in his Preface (1782) to Menasseh ben Israel’s *Vindiciae Judaeorum, a*nd his great defence of religious liberty, *Jerusalem* (1783), Moses Mendelssohn had argued that the Jewish community should relinquish its internal ecclesiastical powers, in particular the right to excommunicate. “Excommunication and the right to banish...are diametrically opposed to the spirit of religion.”¹⁸ Over the next century, and with surprisingly little protest or debate, Jewish communities ceded the right. The way was open to the collapse of the traditional *kehillah,* the vehicle of Jewish social and political autonomy. Though Jewish law itself remained unchanged, its authority was now to be voluntary. The Jewish public domain had been secularized. The consequences were dramatic.
 
 footnotes:
-¹⁸ Moses Mendelssohn, Jerusalem
+¹⁸ Moses Mendelssohn, Jerusalem, trans. Allan Arkush (Hanover, NH: University Press of New England, 1983), 73.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 28
@@ -955,10 +955,10 @@ footnotes:
 
 
 **THE ADJECTIVAL JEW**
-In 1806 Napoleon convened a group of French Jewish “Notables” to elicit their answers to a series of questions designed to test whether Judaism was compatible with citizenship and civic morality. A year later he summoned Jewish religious leaders to constitute a “Sanhedrin” to give these answers the force of halakhah, binding law. It was during the discussions of the “Sanhedrin” that Abraham Furtado (1756–1817), an advocate of emancipation and enlightenment, described the more conservative rabbis as “Orthodox Jews.” The phrase itself had probably been in circulation for some years, but this is its first recorded use.¹⁹, 2:1 (1982), 25–26. The disjunction, proposed by Clermont-Tonerre, between the Jew as member of a people and Judaism as a religion of individuals, had entered Jewish consciousness. The adjectival Jew was born.
+In 1806 Napoleon convened a group of French Jewish “Notables” to elicit their answers to a series of questions designed to test whether Judaism was compatible with citizenship and civic morality. A year later he summoned Jewish religious leaders to constitute a “Sanhedrin” to give these answers the force of halakhah, binding law. It was during the discussions of the “Sanhedrin” that Abraham Furtado (1756–1817), an advocate of emancipation and enlightenment, described the more conservative rabbis as “Orthodox Jews.” The phrase itself had probably been in circulation for some years, but this is its first recorded use.¹⁹ The disjunction, proposed by Clermont-Tonerre, between the Jew as member of a people and Judaism as a religion of individuals, had entered Jewish consciousness. The adjectival Jew was born.
 
 footnotes:
-¹⁹ See Samuel C. Heilman, “The Many Faces of Orthodoxy,” Modern Judaism
+¹⁹ See Samuel C. Heilman, “The Many Faces of Orthodoxy,” Modern Judaism, 2:1 (1982), 25–26.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 29
@@ -986,12 +986,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/31](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/31)
 
 
-Non-Jewish opponents of emancipation had argued that the Jewish hope for a return to Zion meant that Jews could not be true European citizens. Their loyalties would be divided. They still had aspirations to independent nationhood.²² (Cambridge, MA: Harvard University Press, 1973). When the Reform temple opened in Hamburg in 1817, it diluted those passages in the liturgy referring to the return to Zion.²³ (New York: Oxford University Press, 1988), 53–61. Meyer writes, “Without question the omission and alteration of certain liturgical passages dealing with the messianic return to Zion was the most audacious innovation of the Hamburg reformers. It cast doubt on a central principle of Jewish faith firmly grounded in all layers of Jewish tradition.” Its designation as a “temple” was itself a symbolic gesture. Its members no longer mourned the ruined Temple in Jerusalem. Judaism was henceforth to be seen as a purely religious confession, without ethnic, national, or geographic particularity. A temple could be built in Hamburg no less than in Israel.²⁴ (New York: World Union for Progressive Judaism, 1963).
+Non-Jewish opponents of emancipation had argued that the Jewish hope for a return to Zion meant that Jews could not be true European citizens. Their loyalties would be divided. They still had aspirations to independent nationhood.²² When the Reform temple opened in Hamburg in 1817, it diluted those passages in the liturgy referring to the return to Zion.²³ Its designation as a “temple” was itself a symbolic gesture. Its members no longer mourned the ruined Temple in Jerusalem. Judaism was henceforth to be seen as a purely religious confession, without ethnic, national, or geographic particularity. A temple could be built in Hamburg no less than in Israel.²⁴
 
 footnotes:
-²² See Jacob Katz, Out of the Ghetto: The Social Background of Jewish Emancipation 1770–1870
-²³ For a recent history see Michael A. Meyer, Response to Modernity: A History of the Reform Movement in Judaism
-²⁴ See W. Gunther Plaut, The Rise of Reform Judaism: A Sourcebook of its European Origins
+²² See Jacob Katz, Out of the Ghetto: The Social Background of Jewish Emancipation 1770–1870 (Cambridge, MA: Harvard University Press, 1973).
+²³ For a recent history see Michael A. Meyer, Response to Modernity: A History of the Reform Movement in Judaism (New York: Oxford University Press, 1988), 53–61. Meyer writes, “Without question the omission and alteration of certain liturgical passages dealing with the messianic return to Zion was the most audacious innovation of the Hamburg reformers. It cast doubt on a central principle of Jewish faith firmly grounded in all layers of Jewish tradition.”
+²⁴ See W. Gunther Plaut, The Rise of Reform Judaism: A Sourcebook of its European Origins (New York: World Union for Progressive Judaism, 1963).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 32
@@ -999,10 +999,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/32](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/32)
 
 
-The traditional rabbinate, quick to see the implications, responded with a condemnation: “They have perpetrated a sore evil by removing all references to the Ingathering of the Exiles.... This belief is one of the major tenets of our holy Torah.”²⁵ [Altona, 1819]; trans, in Mendes-Flohr and Reinharz (eds.), *The Jew in the Modern World*, 150–56. But the dynamic of reform could not rest here. Not only Jewish belief but Jewish law stood in the way of acculturation. The dietary laws impeded social mixing. The laws of the Sabbath hindered Jewish entry into certain occupations, and were proving difficult for Jewish pupils at non-Jewish schools. The Jewish laws of divorce seemed to indicate a reluctance to accept civil law and a maintenance of rabbinic authority.
+The traditional rabbinate, quick to see the implications, responded with a condemnation: “They have perpetrated a sore evil by removing all references to the Ingathering of the Exiles.... This belief is one of the major tenets of our holy Torah.”²⁵ But the dynamic of reform could not rest here. Not only Jewish belief but Jewish law stood in the way of acculturation. The dietary laws impeded social mixing. The laws of the Sabbath hindered Jewish entry into certain occupations, and were proving difficult for Jewish pupils at non-Jewish schools. The Jewish laws of divorce seemed to indicate a reluctance to accept civil law and a maintenance of rabbinic authority.
 
 footnotes:
-²⁵ Eleh Divrei Haberit
+²⁵ Eleh Divrei Haberit [Altona, 1819]; trans, in Mendes-Flohr and Reinharz (eds.), The Jew in the Modern World, 150–56.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 33
@@ -1010,10 +1010,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/33](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/33)
 
 
-German Reform, by midway through the nineteenth century, was to abandon all these areas of halakhah to a greater or lesser extent. The most cogent rationale was given by one of its more radical thinkers, Samuel Holdheim, who argued, as Spinoza had done, that Jewish law had been the constitution of a nation. Now that Jews no longer saw themselves as a nation, all laws that had the effect of segregating Jews were null and void, and were to be replaced by a dramatic extension of the rabbinic rule *dina demalkhuta dina,* “the law of the land is law.”²⁶ (Tuscaloosa, AL: University of Alabama Press, 1985), 110–32.
+German Reform, by midway through the nineteenth century, was to abandon all these areas of halakhah to a greater or lesser extent. The most cogent rationale was given by one of its more radical thinkers, Samuel Holdheim, who argued, as Spinoza had done, that Jewish law had been the constitution of a nation. Now that Jews no longer saw themselves as a nation, all laws that had the effect of segregating Jews were null and void, and were to be replaced by a dramatic extension of the rabbinic rule *dina demalkhuta dina,* “the law of the land is law.”²⁶
 
 footnotes:
-²⁶ See Gil Graff, Separation of Church and State: “Dina de-Mmalkhuta Dina” in Jewish Law, 1750–1848
+²⁶ See Gil Graff, Separation of Church and State: “Dina de-Mmalkhuta Dina” in Jewish Law, 1750–1848 (Tuscaloosa, AL: University of Alabama Press, 1985), 110–32.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 34
@@ -1021,10 +1021,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/34](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/34)
 
 
-Reform thus became a radical movement of accommodation.²⁷, 5 (1965), 117–29; Rodney Stark, “Church and Sect,” in *Hammond* (ed.), *The Sacred in a Secular Age*, 139–49. See also Norman L. Friedman, “Boundary Issues for Liberal Judaism,” *Midstream*, 19:9 (1973), 47–52. To be sure, its early founders had counter-assimilatory as well as assimilatory motives. They sought to recast Judaism in a form that would retain the loyalties of rapidly Germanizing Jews. They hoped to stem the tide of conversion and defection. They believed that a Judaism purged of much of its ritual would not only be less restrictive of social integration, but it would recover, too, some of its pristine spiritual force. None the less, in effect if not in intention, it provided religious legitimation for the acculturating processes Jews were undergoing in early nineteenth-century Germany and subsequently in America. It did so by substituting for halakhah a conception of Judaism as ethics, and later as personal autonomy. It transposed the key term, *exile,* from a word that signified not-at-homeness into one that meant the mission to the gentiles. Exile was turned from dislocation into vocation.
+Reform thus became a radical movement of accommodation.²⁷ To be sure, its early founders had counter-assimilatory as well as assimilatory motives. They sought to recast Judaism in a form that would retain the loyalties of rapidly Germanizing Jews. They hoped to stem the tide of conversion and defection. They believed that a Judaism purged of much of its ritual would not only be less restrictive of social integration, but it would recover, too, some of its pristine spiritual force. None the less, in effect if not in intention, it provided religious legitimation for the acculturating processes Jews were undergoing in early nineteenth-century Germany and subsequently in America. It did so by substituting for halakhah a conception of Judaism as ethics, and later as personal autonomy. It transposed the key term, *exile,* from a word that signified not-at-homeness into one that meant the mission to the gentiles. Exile was turned from dislocation into vocation.
 
 footnotes:
-²⁷ Sociologically, the Reform movement is unusual in that it was a schismatic movement that moved from a higher to a lower state of tension with its sociocultural environment. Most schisms produce sects, groups that break away from religious establishments that they see as having accommodated too far to society. Reform Judaism was the opposite. See Stephen Steinberg, “Reform Judaism: The Origin and Evolution of a Church Movement,” Journal for the Scientific Study of Religion
+²⁷ Sociologically, the Reform movement is unusual in that it was a schismatic movement that moved from a higher to a lower state of tension with its sociocultural environment. Most schisms produce sects, groups that break away from religious establishments that they see as having accommodated too far to society. Reform Judaism was the opposite. See Stephen Steinberg, “Reform Judaism: The Origin and Evolution of a Church Movement,” Journal for the Scientific Study of Religion, 5 (1965), 117–29; Rodney Stark, “Church and Sect,” in Hammond (ed.), The Sacred in a Secular Age, 139–49. See also Norman L. Friedman, “Boundary Issues for Liberal Judaism,” Midstream, 19:9 (1973), 47–52.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 35
@@ -1040,10 +1040,10 @@ There were other accommodationist movements, some that saw Reform as having gone
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/36](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/36)
 
 
-The Conservative rabbinical school in New York, the Jewish Theological Seminary, had on its faculty in the 1920s a radical thinker, Mordecai Kaplan, who had been deeply influenced by Emil Durkheim’s sociology and Achad Ha’am’s cultural Zionism. Durkheim had seen religion not as an expression of the transcendental but as performing the social function of maintaining group identity. Achad Ha’am had seen Judaism not as the word of God but as the embodiment of the Jewish people’s creative genius. Kaplan called his philosophy, and the movement that later emerged from it, Reconstructionism, best summed up in the title of his most influential book, *Judaism as a Civilization*.²⁸ [1934] (Philadelphia: JPS, 1981). This was a Judaism without supernaturalism, which celebrated Jewish culture while eliminating its belief in a personal God. It was an ideological statement of what might best be called religion as ethnicity.
+The Conservative rabbinical school in New York, the Jewish Theological Seminary, had on its faculty in the 1920s a radical thinker, Mordecai Kaplan, who had been deeply influenced by Emil Durkheim’s sociology and Achad Ha’am’s cultural Zionism. Durkheim had seen religion not as an expression of the transcendental but as performing the social function of maintaining group identity. Achad Ha’am had seen Judaism not as the word of God but as the embodiment of the Jewish people’s creative genius. Kaplan called his philosophy, and the movement that later emerged from it, Reconstructionism, best summed up in the title of his most influential book, *Judaism as a Civilization*.²⁸ This was a Judaism without supernaturalism, which celebrated Jewish culture while eliminating its belief in a personal God. It was an ideological statement of what might best be called religion as ethnicity.
 
 footnotes:
-²⁸ Mordecai M. Kaplan, Judaism as a Civilization
+²⁸ Mordecai M. Kaplan, Judaism as a Civilization [1934] (Philadelphia: JPS, 1981).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 37
@@ -1060,10 +1060,10 @@ Reconstructionism, Reform, and Conservatism were all responses not to seculariza
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/38](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/38)
 
 
-Which brings us to a central point about the contemporary Jewish situation. The accommodationist strategy, as we have seen, accepts one of the most striking features of modernity, what sociologists have described as the “plurality of life worlds.”²⁹, 62–77. The “urbanization of consciousness” involves the individual in constant awareness that he is surrounded by others whose lifestyles and beliefs are vastly different from his own. They are accessible to him if he chooses to adopt them. He may choose not to; but then his own lifestyle is the result not of necessity but of choice. The denomination is the institutional equivalent of this consciousness. It announces itself as one way, but not the only way, of being religious; in this case, of being Jewish.
+Which brings us to a central point about the contemporary Jewish situation. The accommodationist strategy, as we have seen, accepts one of the most striking features of modernity, what sociologists have described as the “plurality of life worlds.”²⁹ The “urbanization of consciousness” involves the individual in constant awareness that he is surrounded by others whose lifestyles and beliefs are vastly different from his own. They are accessible to him if he chooses to adopt them. He may choose not to; but then his own lifestyle is the result not of necessity but of choice. The denomination is the institutional equivalent of this consciousness. It announces itself as one way, but not the only way, of being religious; in this case, of being Jewish.
 
 footnotes:
-²⁹ See Berger, Berger, and Kellner, The Homeless Mind
+²⁹ See Berger, Berger, and Kellner, The Homeless Mind, 62–77.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 39
@@ -1071,10 +1071,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/39](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/39)
 
 
-As Will Herberg pointed out in the 1950s, being Protestant or Catholic or Jewish is no longer regarded as making a personal statement about ultimate reality; rather, these are three alternative modes of being American.³⁰ (Garden City, NY: Doubleday, 1956). Within Judaism itself, Orthodoxy, Conservatism, Reform, and Reconstructionism are regularly portrayed as the four Jewish denominations. Those who think in these terms see such a description as just that: neutrally descriptive. But it contains a momentous hidden premiss. It imports *pluralism* into Judaism. And this itself is an accommodation to secularization.
+As Will Herberg pointed out in the 1950s, being Protestant or Catholic or Jewish is no longer regarded as making a personal statement about ultimate reality; rather, these are three alternative modes of being American.³⁰ Within Judaism itself, Orthodoxy, Conservatism, Reform, and Reconstructionism are regularly portrayed as the four Jewish denominations. Those who think in these terms see such a description as just that: neutrally descriptive. But it contains a momentous hidden premiss. It imports *pluralism* into Judaism. And this itself is an accommodation to secularization.
 
 footnotes:
-³⁰ Will Herberg, Protestant-Catholic-Jew
+³⁰ Will Herberg, Protestant-Catholic-Jew (Garden City, NY: Doubleday, 1956).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 40
@@ -1091,10 +1091,10 @@ Orthodoxy does not, and cannot, make this accommodation. It recognizes pluralism
 
 
 **DENOMINATION AND MUTUAL MISUNDERSTANDING**
-There is therefore a systematic mutual misunderstanding between Orthodox and non-Orthodox Jews about the nature of Orthodoxy. Those outside Orthodoxy allocate it to a category that, within Orthodoxy, does not exist: the denomination. This category-error is embedded in the language of contemporary Judaism, for “Orthodox” is an adjective linguistically on a par with “Reconstructionist,” “Reform,” and “Conservative.” It was just this that led Samson Raphael Hirsch to object to the term “Orthodox.” It was, he wrote, “not the so-called orthodox Jews who introduced the name orthodoxy into the Jewish sphere.” Reform Jews had coined the word as a term of abuse. Against this, Hirsch insisted that “Judaism does not recognise any variants. It knows of no mosaic, prophetic or rabbinic, and of no orthodox or progressive Judaism. It either is Judaism or it is not.”³¹ (London: Mitre Press, 1950), 9. But the term persisted, giving rise to conflicts of understanding.
+There is therefore a systematic mutual misunderstanding between Orthodox and non-Orthodox Jews about the nature of Orthodoxy. Those outside Orthodoxy allocate it to a category that, within Orthodoxy, does not exist: the denomination. This category-error is embedded in the language of contemporary Judaism, for “Orthodox” is an adjective linguistically on a par with “Reconstructionist,” “Reform,” and “Conservative.” It was just this that led Samson Raphael Hirsch to object to the term “Orthodox.” It was, he wrote, “not the so-called orthodox Jews who introduced the name orthodoxy into the Jewish sphere.” Reform Jews had coined the word as a term of abuse. Against this, Hirsch insisted that “Judaism does not recognise any variants. It knows of no mosaic, prophetic or rabbinic, and of no orthodox or progressive Judaism. It either is Judaism or it is not.”³¹ But the term persisted, giving rise to conflicts of understanding.
 
 footnotes:
-³¹ Quoted in Hermann Schwab, The History of Orthodox Jewry in Germany
+³¹ Quoted in Hermann Schwab, The History of Orthodox Jewry in Germany (London: Mitre Press, 1950), 9.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 42
@@ -1118,11 +1118,11 @@ So Orthodoxy is fated to be misunderstood by those who stand outside it. But thi
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/44](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/44)
 
 
-From this premiss follow a number of consequences relating to Jewish unity. The subject of the covenantal promises is not the sub-community of pious Jews but *keneset Yisrael,* the collective entity of the people of Israel. All Jews are responsible for one another.³² Israel, as we have seen, was for the rabbis a single body. When one sins, all suffer. When one is injured, all feel pain. The power of the sages to legislate was circumscribed by the need to unite, not divide, the community. No decree may be enacted, they ruled, to which the majority of the community is unable to adhere.³³ (henceforth, Yad), *Mamrim* 2:5. These propositions follow from the fact that, classically, Judaism is neither a denomination nor a sect, but what sociologists call a “church” – in Jewish terms, *keneset Yisrael* – namely a body that claims both unique legitimacy and total inclusivity.
+From this premiss follow a number of consequences relating to Jewish unity. The subject of the covenantal promises is not the sub-community of pious Jews but *keneset Yisrael,* the collective entity of the people of Israel. All Jews are responsible for one another.³² Israel, as we have seen, was for the rabbis a single body. When one sins, all suffer. When one is injured, all feel pain. The power of the sages to legislate was circumscribed by the need to unite, not divide, the community. No decree may be enacted, they ruled, to which the majority of the community is unable to adhere.³³ These propositions follow from the fact that, classically, Judaism is neither a denomination nor a sect, but what sociologists call a “church” – in Jewish terms, *keneset Yisrael* – namely a body that claims both unique legitimacy and total inclusivity.
 
 footnotes:
 ³² Sanhedrin 27b; Shevuot 39a.
-³³ Avodah Zarah 36a; Maimonides’ Mishneh Torah, Yad Chazakah
+³³ Avodah Zarah 36a; Maimonides’ Mishneh Torah, Yad Chazakah (henceforth, Yad), Mamrim 2:5.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 45
@@ -1130,12 +1130,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/45](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/45)
 
 
-Rabbinic Judaism contains no terminology that would sustain the existence of denominational alternatives. Jews were either Jews or apostates. True, the either-or was not absolute. There was considerable debate as to whether an apostate still retained his Jewish status. How far, in other words, did the principle that “Although he has sinned, he remains a Jew” extend?³⁴ (Oxford: Oxford University Press, 1961), 67–76; Gerald Blidstein, “Who Is Not a Jew? The Medieval Discussion,” *Israel Law Review*, II (1976), 369–90. There was the question of the halakhic status of *conversos* or *marranos,* Jews who had ostensibly converted to Christianity or Islam but maintained their Judaism in secret.³⁵, trans. Abraham Halkin, *Crisis and Leadership: Epistles of Maimonides* (Philadelphia: JPS, 1985), 13–90. There was the significant category of the *tinok shenishbah,* the “child raised among gentiles,” to which could be assigned groups whose apostasy was considered not to be deliberate.³⁶ 3:3. But the existence of these grey areas and borderline cases cannot conceal the fact that to be a Jew and to be a member of the halakhic community were coextensive. There was no third alternative: a Jew whose Jewishness was positive but not halakhic.
+Rabbinic Judaism contains no terminology that would sustain the existence of denominational alternatives. Jews were either Jews or apostates. True, the either-or was not absolute. There was considerable debate as to whether an apostate still retained his Jewish status. How far, in other words, did the principle that “Although he has sinned, he remains a Jew” extend?³⁴ There was the question of the halakhic status of *conversos* or *marranos,* Jews who had ostensibly converted to Christianity or Islam but maintained their Judaism in secret.³⁵ There was the significant category of the *tinok shenishbah,* the “child raised among gentiles,” to which could be assigned groups whose apostasy was considered not to be deliberate.³⁶ But the existence of these grey areas and borderline cases cannot conceal the fact that to be a Jew and to be a member of the halakhic community were coextensive. There was no third alternative: a Jew whose Jewishness was positive but not halakhic.
 
 footnotes:
-³⁴ See Jacob Katz, Exclusiveness and Tolerance
-³⁵ See, e.g., Maimonides, The Epistle on Martyrdom
-³⁶ See, e.g., Yad, Mamrim
+³⁴ See Jacob Katz, Exclusiveness and Tolerance (Oxford: Oxford University Press, 1961), 67–76; Gerald Blidstein, “Who Is Not a Jew? The Medieval Discussion,” Israel Law Review, II (1976), 369–90.
+³⁵ See, e.g., Maimonides, The Epistle on Martyrdom, trans. Abraham Halkin, Crisis and Leadership: Epistles of Maimonides (Philadelphia: JPS, 1985), 13–90.
+³⁶ See, e.g., Yad, Mamrim 3:3.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 46
@@ -1143,10 +1143,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/46](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/46)
 
 
-The absence of this intermediate category can be seen most clearly in a famous ruling of Maimonides. Jewish law had recognized certain circumstances in which a husband could be forced by a *beit din* (rabbinical court) to grant his wife a divorce. This raised an obvious question. A divorce must be freely given to be valid. A divorce given under pressure of a Jewish court of law seemed, therefore, to be a contradiction in terms. Maimonides explains as follows. The concept of coercion applies when a person is forced to do something he is not obliged to do in Jewish law. But when he is forced to do something he is already legally obliged to do, he is not being coerced against his will. For ultimately he wishes to do it. His apparent reluctance is merely the prompting of his “evil inclination,” not an index of his true desires. “Since he wishes to be a Jew [*rotzeh liheyot miYisrael*], and wishes to fulfil all the commandments and avoid transgressions,” his true desire is to abide by the decision of the court and the law on which it was based. The court’s coercion liberates rather than frustrates his will.³⁷ 2:20.
+The absence of this intermediate category can be seen most clearly in a famous ruling of Maimonides. Jewish law had recognized certain circumstances in which a husband could be forced by a *beit din* (rabbinical court) to grant his wife a divorce. This raised an obvious question. A divorce must be freely given to be valid. A divorce given under pressure of a Jewish court of law seemed, therefore, to be a contradiction in terms. Maimonides explains as follows. The concept of coercion applies when a person is forced to do something he is not obliged to do in Jewish law. But when he is forced to do something he is already legally obliged to do, he is not being coerced against his will. For ultimately he wishes to do it. His apparent reluctance is merely the prompting of his “evil inclination,” not an index of his true desires. “Since he wishes to be a Jew [*rotzeh liheyot miYisrael*], and wishes to fulfil all the commandments and avoid transgressions,” his true desire is to abide by the decision of the court and the law on which it was based. The court’s coercion liberates rather than frustrates his will.³⁷
 
 footnotes:
-³⁷ Ibid., Gerushin
+³⁷ Ibid., Gerushin 2:20.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 47
@@ -1162,10 +1162,10 @@ Such a view of coercion is possible only when a profound coincidence can be assu
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/48](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/48)
 
 
-Orthodoxy, confronting this phenomenon, is faced with a conflict. On the one hand it recognizes a kinship with and responsibility for all Jews, Jewishness here being defined in terms of birth, not faith. On the other hand, it cannot recognize as legitimate any other interpretation of Judaism that secularizes halakhah into “civilization,” “personal autonomy,” or “historical process.” Charles Liebman has put the dilemma well: “If non-Orthodox Jews were unorganized, the consequences of Orthodoxy’s doctrinal position would not be contradictory. It could simply undertake missions to the non-Orthodox. But when, in fact, about half of the non-Orthodox [in America] are organized in the Conservative and Reform movements, and the remainder are almost beyond reach of any religious group in Jewish life, then Orthodoxy is confronted with two mutually exclusive mandates – to promote faith and observance among non-Orthodox Jews, while giving no recognition and comfort to the only existing institutions which can reach those Jews.”³⁸ (New York: Ktav, 1983), 48–49.
+Orthodoxy, confronting this phenomenon, is faced with a conflict. On the one hand it recognizes a kinship with and responsibility for all Jews, Jewishness here being defined in terms of birth, not faith. On the other hand, it cannot recognize as legitimate any other interpretation of Judaism that secularizes halakhah into “civilization,” “personal autonomy,” or “historical process.” Charles Liebman has put the dilemma well: “If non-Orthodox Jews were unorganized, the consequences of Orthodoxy’s doctrinal position would not be contradictory. It could simply undertake missions to the non-Orthodox. But when, in fact, about half of the non-Orthodox [in America] are organized in the Conservative and Reform movements, and the remainder are almost beyond reach of any religious group in Jewish life, then Orthodoxy is confronted with two mutually exclusive mandates – to promote faith and observance among non-Orthodox Jews, while giving no recognition and comfort to the only existing institutions which can reach those Jews.”³⁸
 
 footnotes:
-³⁸ Charles Liebman, “Orthodoxy in American Jewish Life,” in Reuven P. Bulka (ed.), Dimensions of Orthodox Judaism
+³⁸ Charles Liebman, “Orthodoxy in American Jewish Life,” in Reuven P. Bulka (ed.), Dimensions of Orthodox Judaism (New York: Ktav, 1983), 48–49.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 49
@@ -1214,10 +1214,10 @@ But only the first. For at this point the problem was not yet acute. The radical
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/54](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/54)
 
 
-The precondition of the problem was created in the nineteenth century, but the problem itself was not. It has been only in recent decades that the idea of Jewish unity has resurfaced with compelling urgency. As we saw in the last chapter, both the Holocaust and the State of Israel have, in their different ways, powerfully suggested to Jews the indivisibility of their fate. The ancient rabbinic texts have recovered their salience. Jews see themselves interconnected as if into a single body. So, at any rate, the logic of modern antisemitism and anti-Zionism implied. The idea that Jews might simply dissolve into a nation-state in Israel and a series of diaspora denominations with no collective bond between them has not materialized. There is a profound desire for unity, but an equally profound uncertainty as to what such unity represents. This, then, is the problem. Sa’adia Gaon had stated that only halakhah, Jewish law, joined Jews together into a people. What then becomes of peoplehood once the majority of Jews worldwide – some 80 per cent, according to Daniel Elazar³⁹ (Detroit: Wayne State University Press, 1989), 153. – no longer see themselves as bound by halakhah?
+The precondition of the problem was created in the nineteenth century, but the problem itself was not. It has been only in recent decades that the idea of Jewish unity has resurfaced with compelling urgency. As we saw in the last chapter, both the Holocaust and the State of Israel have, in their different ways, powerfully suggested to Jews the indivisibility of their fate. The ancient rabbinic texts have recovered their salience. Jews see themselves interconnected as if into a single body. So, at any rate, the logic of modern antisemitism and anti-Zionism implied. The idea that Jews might simply dissolve into a nation-state in Israel and a series of diaspora denominations with no collective bond between them has not materialized. There is a profound desire for unity, but an equally profound uncertainty as to what such unity represents. This, then, is the problem. Sa’adia Gaon had stated that only halakhah, Jewish law, joined Jews together into a people. What then becomes of peoplehood once the majority of Jews worldwide – some 80 per cent, according to Daniel Elazar³⁹ – no longer see themselves as bound by halakhah?
 
 footnotes:
-³⁹ Daniel J. Elazar, People and Polity
+³⁹ Daniel J. Elazar, People and Polity (Detroit: Wayne State University Press, 1989), 153.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 55
@@ -1233,10 +1233,10 @@ For at least eighteen hundred years, from the destruction of the Second Temple t
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/56](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/56)
 
 
-One serious attempt to give Jewish unity a theological basis in a secular age deserves, in this context, careful consideration. It comes from the American thinker Irving Greenberg. It provides a vivid demonstration of the extent to which the idea of unity becomes de-traditionalized when applied to the contemporary Jewish situation. Greenberg’s position, in outline, is this.⁴⁰ (New York: Ktav, 1977), 7–56; id., *On the Third Era in Jewish History: Power and Politics* (New York: National Jewish Resource Center, 1980); id., *The Third Great Cycle in Jewish History* (New York: National Jewish Resource Center, 1981); id., *Voluntary Covenant* (New York: National Jewish Resource Center, 1982); id., *The Ethics of Jewish Power* (New York: National Jewish Resource Center, n.d.); id., *Toward a Principled Pluralism* (New York: National Jewish Center for Learning and Leadership, 1986). The key categories of Judaism – exodus and redemption – are historical. Judaism itself is thus a phenomenon of history. That history can be divided into three great epochs.
+One serious attempt to give Jewish unity a theological basis in a secular age deserves, in this context, careful consideration. It comes from the American thinker Irving Greenberg. It provides a vivid demonstration of the extent to which the idea of unity becomes de-traditionalized when applied to the contemporary Jewish situation. Greenberg’s position, in outline, is this.⁴⁰ The key categories of Judaism – exodus and redemption – are historical. Judaism itself is thus a phenomenon of history. That history can be divided into three great epochs.
 
 footnotes:
-⁴⁰ Irving Greenberg, “Cloud of Smoke, Pillar of Fire: Judaism, Christianity and Modernity after the Holocaust,” in Eva Fleischner (ed.), Auschwitz: Beginning of a New Era?
+⁴⁰ Irving Greenberg, “Cloud of Smoke, Pillar of Fire: Judaism, Christianity and Modernity after the Holocaust,” in Eva Fleischner (ed.), Auschwitz: Beginning of a New Era? (New York: Ktav, 1977), 7–56; id., On the Third Era in Jewish History: Power and Politics (New York: National Jewish Resource Center, 1980); id., The Third Great Cycle in Jewish History (New York: National Jewish Resource Center, 1981); id., Voluntary Covenant (New York: National Jewish Resource Center, 1982); id., The Ethics of Jewish Power (New York: National Jewish Resource Center, n.d.); id., Toward a Principled Pluralism (New York: National Jewish Center for Learning and Leadership, 1986).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 57
@@ -1260,10 +1260,10 @@ The third era, that of modern Judaism, was born in the Holocaust. The Holocaust 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/59](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/59)
 
 
-We have entered a period of what Greenberg calls “holy secularity.” In the passage from biblical to rabbinic Judaism, sanctity was transferred from holy people and places to every Jew and everywhere. Halakhah created an environment of holy acts. Now, in the passage from rabbinic to modern Judaism, halakhah itself must broaden to embrace what have hitherto been seen as secular activities. “Every act of social justice, every humane or productive factory, every sport contest in community centers, every act of human socializing and dignity will become a secularized halakhah as Jewish religious insight deepens and the sacred dimensions of the profane are uncovered.”⁴¹, 20–21.
+We have entered a period of what Greenberg calls “holy secularity.” In the passage from biblical to rabbinic Judaism, sanctity was transferred from holy people and places to every Jew and everywhere. Halakhah created an environment of holy acts. Now, in the passage from rabbinic to modern Judaism, halakhah itself must broaden to embrace what have hitherto been seen as secular activities. “Every act of social justice, every humane or productive factory, every sport contest in community centers, every act of human socializing and dignity will become a secularized halakhah as Jewish religious insight deepens and the sacred dimensions of the profane are uncovered.”⁴¹
 
 footnotes:
-⁴¹ In Greenberg, The Third Great Cycle
+⁴¹ In Greenberg, The Third Great Cycle, 20–21.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 60
@@ -1279,10 +1279,10 @@ Greenberg’s thought involves a radical secularization of the key terms of Juda
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/61](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/61)
 
 
-Religious pluralism necessarily follows. As long as one could speak of theological certainties, there could be Orthodoxy on the one hand, heresy on the other. But after the Holocaust there are no certainties. The very basis of covenant has become voluntary. Any Jew who chooses to associate with his people demonstrates faith, however that faith is expressed. The traditional opposition of Orthodoxy and Reform must be replaced by a vision which sees both as “aligned along a continuum of attempts to live by the covenant.”⁴², 23.
+Religious pluralism necessarily follows. As long as one could speak of theological certainties, there could be Orthodoxy on the one hand, heresy on the other. But after the Holocaust there are no certainties. The very basis of covenant has become voluntary. Any Jew who chooses to associate with his people demonstrates faith, however that faith is expressed. The traditional opposition of Orthodoxy and Reform must be replaced by a vision which sees both as “aligned along a continuum of attempts to live by the covenant.”⁴²
 
 footnotes:
-⁴² Id., Voluntary Covenant
+⁴² Id., Voluntary Covenant, 23.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 62
@@ -1298,10 +1298,10 @@ This analysis is an attempt to give theological justification to secular Judaism
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/63](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/63)
 
 
-Greenberg’s analysis, a strenuous attempt to arrive at a pluralistic understanding of Jewish unity, is a vivid demonstration of how far the contemporary search for unity takes us from tradition. The premiss on which all else rests is that “we are entering a period of silence in theology.”⁴³, 16. We can now no longer make statements about God; we can make statements only about the image of God that is man. Were we able to make statements about God, Orthodoxy would be possible. Were Orthodoxy possible, pluralism would be impossible. Here then is the irony. Once the presence of God was believed to make peace between Jews. Now peace is believed to require his absence.
+Greenberg’s analysis, a strenuous attempt to arrive at a pluralistic understanding of Jewish unity, is a vivid demonstration of how far the contemporary search for unity takes us from tradition. The premiss on which all else rests is that “we are entering a period of silence in theology.”⁴³ We can now no longer make statements about God; we can make statements only about the image of God that is man. Were we able to make statements about God, Orthodoxy would be possible. Were Orthodoxy possible, pluralism would be impossible. Here then is the irony. Once the presence of God was believed to make peace between Jews. Now peace is believed to require his absence.
 
 footnotes:
-⁴³ Id., The Third Great Cycle
+⁴³ Id., The Third Great Cycle, 16.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 64
@@ -1361,10 +1361,10 @@ Orthodoxy *is* divided, and the tensions between its component groups have escal
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/70](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/70)
 
 
-Not only, then, has modernity turned “Orthodox” into an adjective descriptive of some, not all, Jews. More than this: Orthodoxy itself must now be qualified by secondary adjectives – modern and ultra-, left, centrist, and right-wing, Zionist, non-Zionist, and anti-Zionist, *dati* (religious) and *charedi* (pietistic). Rabbi Louis Bernstein, honorary president of the Rabbinical Council of America, epitomized the condition of Orthodoxy in America as “flourishing but divided.” He drew this picture. “The yeshiva world...flares into verbal conflagration with the chassidic elements.... On occasion (far too frequent) verbal differences are translated to violence.” Concerted action is impossible. “Orthodoxy’s major problem...is itself.”⁴⁵, 36:2 (1987), 174–78.
+Not only, then, has modernity turned “Orthodox” into an adjective descriptive of some, not all, Jews. More than this: Orthodoxy itself must now be qualified by secondary adjectives – modern and ultra-, left, centrist, and right-wing, Zionist, non-Zionist, and anti-Zionist, *dati* (religious) and *charedi* (pietistic). Rabbi Louis Bernstein, honorary president of the Rabbinical Council of America, epitomized the condition of Orthodoxy in America as “flourishing but divided.” He drew this picture. “The yeshiva world...flares into verbal conflagration with the chassidic elements.... On occasion (far too frequent) verbal differences are translated to violence.” Concerted action is impossible. “Orthodoxy’s major problem...is itself.”⁴⁵
 
 footnotes:
-⁴⁵ Louis Bernstein, “Orthodoxy: Flourishing but Divided,” Judaism
+⁴⁵ Louis Bernstein, “Orthodoxy: Flourishing but Divided,” Judaism, 36:2 (1987), 174–78.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 71
@@ -1372,10 +1372,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/71](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/71)
 
 
-In fact, the divisive issues of recent decades have usually been trivial when weighed against the transcending value of unity. Rabbi Aharon Lichtenstein, surveying American Jewish Orthodoxy, was moved to write of being “overwhelmed by the impression that the major challenges confronting American Orthodoxy were neither demographic nor ideological, not how to deepen Jewish identity and weld the community, and not how to come to grips boldly with the social and intellectual impact of secular culture. These were, rather, determining the status of metropolitan *eiruvin* [devices to allow carrying on the Sabbath] and finding the right tuna fish.”⁴⁶, 20:1 (1982), 50. Issues of halakhic disagreement, instead of being subjects for debate and resolution by consensus, become emblems of factional division and mutual delegitimation. Halakhah itself, once the basis of a community of action, is drawn into the vortex of strife and adds to its momentum. Faced with such a situation, one must seriously question the current power of Torah to unite.
+In fact, the divisive issues of recent decades have usually been trivial when weighed against the transcending value of unity. Rabbi Aharon Lichtenstein, surveying American Jewish Orthodoxy, was moved to write of being “overwhelmed by the impression that the major challenges confronting American Orthodoxy were neither demographic nor ideological, not how to deepen Jewish identity and weld the community, and not how to come to grips boldly with the social and intellectual impact of secular culture. These were, rather, determining the status of metropolitan *eiruvin* [devices to allow carrying on the Sabbath] and finding the right tuna fish.”⁴⁶ Issues of halakhic disagreement, instead of being subjects for debate and resolution by consensus, become emblems of factional division and mutual delegitimation. Halakhah itself, once the basis of a community of action, is drawn into the vortex of strife and adds to its momentum. Faced with such a situation, one must seriously question the current power of Torah to unite.
 
 footnotes:
-⁴⁶ Aharon Lichtenstein, “The State of Orthodoxy: A Symposium,” Tradition
+⁴⁶ Aharon Lichtenstein, “The State of Orthodoxy: A Symposium,” Tradition, 20:1 (1982), 50.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 72
@@ -1392,10 +1392,10 @@ The question is not addressed to Torah itself, but to the fate of Torah in a sec
 
 
 **A RELIGIOUS IDEA IN A SECULAR AGE**
-These are questions that go to the heart of Jewry and Judaism. The mystical tradition spoke of three interconnected unities. “The Holy One, blessed be he, the Torah, and Israel are one.”⁴⁷, 73a. That is a mystical doctrine, but it can be unravelled into its non-mystical components. Judaism is monotheism. The rabbis, no less than the prophets, fought against the concept of *shetei reshuyot,* “dualism,” or the idea that there is more than one ultimate cosmic power. Fundamental to Jewish belief is the unity of God.
+These are questions that go to the heart of Jewry and Judaism. The mystical tradition spoke of three interconnected unities. “The Holy One, blessed be he, the Torah, and Israel are one.”⁴⁷ That is a mystical doctrine, but it can be unravelled into its non-mystical components. Judaism is monotheism. The rabbis, no less than the prophets, fought against the concept of *shetei reshuyot,* “dualism,” or the idea that there is more than one ultimate cosmic power. Fundamental to Jewish belief is the unity of God.
 
 footnotes:
-⁴⁷ This particular formulation may be relatively late. For an early version of it see Zohar, Acharei Mot
+⁴⁷ This particular formulation may be relatively late. For an early version of it see Zohar, Acharei Mot, 73a.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 74
@@ -1414,10 +1414,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/75](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/75)
 
 
-The rabbis fought equally against the idea – though they did not use the phrase – of *shetei umot,* two nations. In one dazzling image they said that just as Jews bind themselves to God by wearing tefillin (phylacteries), so God binds himself to Israel. Our tefillin, containing the verse “Hear O Israel, the Lord our God, the Lord is one,” assert the unity of God. God’s tefillin, containing the verse “Who is like your people Israel, a nation one on earth?” assert the unity of Israel.⁴⁹ might be translated as either “a nation one on earth” or “a nation unique on earth.” In choosing to understand it in the first sense, the rabbis were undoubtedly influenced by Ezek. 37:22 (“I will make them a single nation in the land...never again shall they be two nations, and never again shall they be divided into two kingdoms”), where it clearly bears this meaning. The sages were concerned to stress the *unity* as well as the *uniqueness* of the Jewish people. The early rabbinic literature is set against the backdrop of a people divided politically, culturally, and religiously. Its insistence on “one people” is therefore a theological affirmation in the face of crisis. The unity of the Jews, like that of Torah, is the counterpart, as it were, of the unity of God. To destroy one is to compromise the others. Rabbinic Judaism rests on these three unities – Israel, the Holy One, blessed be he, and the Torah – themselves united by the covenant at Sinai.
+The rabbis fought equally against the idea – though they did not use the phrase – of *shetei umot,* two nations. In one dazzling image they said that just as Jews bind themselves to God by wearing tefillin (phylacteries), so God binds himself to Israel. Our tefillin, containing the verse “Hear O Israel, the Lord our God, the Lord is one,” assert the unity of God. God’s tefillin, containing the verse “Who is like your people Israel, a nation one on earth?” assert the unity of Israel.⁴⁹ The early rabbinic literature is set against the backdrop of a people divided politically, culturally, and religiously. Its insistence on “one people” is therefore a theological affirmation in the face of crisis. The unity of the Jews, like that of Torah, is the counterpart, as it were, of the unity of God. To destroy one is to compromise the others. Rabbinic Judaism rests on these three unities – Israel, the Holy One, blessed be he, and the Torah – themselves united by the covenant at Sinai.
 
 footnotes:
-⁴⁹ I Chr. 17:21 and II Sam. 7:23; Berakhot 6a. The biblical phrase goy echad ba’aretz
+⁴⁹ I Chr. 17:21 and II Sam. 7:23; Berakhot 6a. The biblical phrase goy echad ba’aretz might be translated as either “a nation one on earth” or “a nation unique on earth.” In choosing to understand it in the first sense, the rabbis were undoubtedly influenced by Ezek. 37:22 (“I will make them a single nation in the land...never again shall they be two nations, and never again shall they be divided into two kingdoms”), where it clearly bears this meaning. The sages were concerned to stress the unity as well as the uniqueness of the Jewish people.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 76
@@ -1425,10 +1425,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/76](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%202%3B%20The%20Birth%20of%20the%20Adjectival%20Jew/r/76)
 
 
-Daniel Elazar is surely correct when he writes: “The Jewish people today are in the process of millennial change, the kind of change that has not taken place since the triumph of Pharisaic Judaism eighteen hundred years ago or the emergence of the diaspora nine hundred years before that.”⁵⁰, 475. But do Jews hold enough in common for their shared nationhood to persist through such change? Can we still speak of the Jewish people?
+Daniel Elazar is surely correct when he writes: “The Jewish people today are in the process of millennial change, the kind of change that has not taken place since the triumph of Pharisaic Judaism eighteen hundred years ago or the emergence of the diaspora nine hundred years before that.”⁵⁰ But do Jews hold enough in common for their shared nationhood to persist through such change? Can we still speak of the Jewish people?
 
 footnotes:
-⁵⁰ Elazar, People and Polity
+⁵⁰ Elazar, People and Polity, 475.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 2; The Birth of the Adjectival Jew 77
@@ -1515,11 +1515,11 @@ The eternity of the covenant was the eternity of the people. This gave Judaism i
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/8](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/8)
 
 
-This made some aspects of modern consciousness wholly unacceptable to Orthodoxy. Reform’s abandonment of the binding authority of halakhah was one. Conservative Judaism’s historicization² (Manchester: Manchester University Press, 1992). of the halakhic process was another. Reconstructionism’s removal of the category of revelation was a third. Each of these was a significant secularization of the concept of covenant, and none could be contemplated by even the most liberal of Orthodox thinkers. The notion of historical progress which so dominated the nineteenth century was profoundly at odds with the traditional Jewish idea of revelation, in which the past addressed the present and could not be superseded by it. Even the most enthusiastic of all Orthodox advocates of modernity, Samson Raphael Hirsch, made this principle clear. “We declare before heaven and earth,” he wrote in 1854, “that if our religion demanded that we should renounce what is called civilisation and progress we would obey unquestioningly, because our religion is for us truly religion, the word of God before which every other consideration has to give way.”³, trans. I. Grunfeld (2 vols.; London: Soncino, 1959), ii. 234–35.
+This made some aspects of modern consciousness wholly unacceptable to Orthodoxy. Reform’s abandonment of the binding authority of halakhah was one. Conservative Judaism’s historicization² of the halakhic process was another. Reconstructionism’s removal of the category of revelation was a third. Each of these was a significant secularization of the concept of covenant, and none could be contemplated by even the most liberal of Orthodox thinkers. The notion of historical progress which so dominated the nineteenth century was profoundly at odds with the traditional Jewish idea of revelation, in which the past addressed the present and could not be superseded by it. Even the most enthusiastic of all Orthodox advocates of modernity, Samson Raphael Hirsch, made this principle clear. “We declare before heaven and earth,” he wrote in 1854, “that if our religion demanded that we should renounce what is called civilisation and progress we would obey unquestioningly, because our religion is for us truly religion, the word of God before which every other consideration has to give way.”³
 
 footnotes:
-² On this see Jonathan Sacks, Crisis and Covenant: Jewish Thought after the Holocaust
-³ Samson Raphael Hirsch, “Religion Allied to Progress,” in Judaism Eternal
+² On this see Jonathan Sacks, Crisis and Covenant: Jewish Thought after the Holocaust (Manchester: Manchester University Press, 1992).
+³ Samson Raphael Hirsch, “Religion Allied to Progress,” in Judaism Eternal, trans. I. Grunfeld (2 vols.; London: Soncino, 1959), ii. 234–35.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 9
@@ -1544,10 +1544,10 @@ Taking the first point first: social change required evaluation from the point o
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/11](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/11)
 
 
-The point is exemplified in the shifting history of Orthodox responses to the return to Zion. The Hamburg rabbinical court, as noted in the previous chapter, was severely critical of the programme of the reformers who had built the Hamburg temple. Among other innovations, they had deleted from the prayer book certain references to the ingathering of exiles and the restoration of Jewish life in Israel. The Orthodox response, published in 1819, condemned this as the abandonment of one of the fundamentals of Jewish faith. The return to Zion was affirmed by the traditional rabbinate as central to Jewish hope. One of the contributors to the volume, Rabbi Moses Sofer (1762–1839; known as the Chatam Sofer), was an enthusiastic supporter of Jewish settlement in Israel and was seen by some, in retrospect, as one of the early inspirations of the Zionist movement.⁴ (Jerusalem: Hasifriya Hatzionit, 1966), 364; S. Ehrmann, “Moses Sofer,” in Leo Jung (ed.), *Jewish Leaders* (New York: Bloch, 1953), 117–38.
+The point is exemplified in the shifting history of Orthodox responses to the return to Zion. The Hamburg rabbinical court, as noted in the previous chapter, was severely critical of the programme of the reformers who had built the Hamburg temple. Among other innovations, they had deleted from the prayer book certain references to the ingathering of exiles and the restoration of Jewish life in Israel. The Orthodox response, published in 1819, condemned this as the abandonment of one of the fundamentals of Jewish faith. The return to Zion was affirmed by the traditional rabbinate as central to Jewish hope. One of the contributors to the volume, Rabbi Moses Sofer (1762–1839; known as the Chatam Sofer), was an enthusiastic supporter of Jewish settlement in Israel and was seen by some, in retrospect, as one of the early inspirations of the Zionist movement.⁴
 
 footnotes:
-⁴ See D. Zahavi, Mehachatam Sofer ad Herzl
+⁴ See D. Zahavi, Mehachatam Sofer ad Herzl (Jerusalem: Hasifriya Hatzionit, 1966), 364; S. Ehrmann, “Moses Sofer,” in Leo Jung (ed.), Jewish Leaders (New York: Bloch, 1953), 117–38.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 12
@@ -1555,10 +1555,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/12](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/12)
 
 
-In his reply to the reformers, Sofer had written dismissively of the benefits of European emancipation and longingly of his feelings for the land of Israel. “We do not need to eat the fruits and be sated with the goodness [of an easy and tranquil life among the nations. Were this so] one could then make the blasphemous claim, “Have we not found tranquillity and goodness among the Gentiles, so what need have we for the land of Israel?” Heaven forbid! We do not pour out our hearts and wait in anticipation all our days for an illusory material tranquillity. Rather our hope is to dwell in the presence of God there [in the land of Israel], the place designated for His service and for the observance of His Torah.”⁵, 154–55. There is the same mood here of yearning for Israel that we find in the writings of Judah Halevi and Nachmanides in the Middle Ages. Sofer was a passionate particularist, who saw the cultural force of Enlightenment universalism as antithetical to Jewish sensibilities and ultimately destructive of them. Far from heralding a new golden age for Jews, emancipation was a trial, tempting Jews through integration into assimilation.
+In his reply to the reformers, Sofer had written dismissively of the benefits of European emancipation and longingly of his feelings for the land of Israel. “We do not need to eat the fruits and be sated with the goodness [of an easy and tranquil life among the nations. Were this so] one could then make the blasphemous claim, “Have we not found tranquillity and goodness among the Gentiles, so what need have we for the land of Israel?” Heaven forbid! We do not pour out our hearts and wait in anticipation all our days for an illusory material tranquillity. Rather our hope is to dwell in the presence of God there [in the land of Israel], the place designated for His service and for the observance of His Torah.”⁵ There is the same mood here of yearning for Israel that we find in the writings of Judah Halevi and Nachmanides in the Middle Ages. Sofer was a passionate particularist, who saw the cultural force of Enlightenment universalism as antithetical to Jewish sensibilities and ultimately destructive of them. Far from heralding a new golden age for Jews, emancipation was a trial, tempting Jews through integration into assimilation.
 
 footnotes:
-⁵ Eleh Divrei Haberit
+⁵ Eleh Divrei Haberit, 154–55.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 13
@@ -1566,10 +1566,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/13](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/13)
 
 
-But a quite different attitude was possible within the same framework of Jewish values. In 1836, the young Samson Raphael Hirsch (1808–88) published, under a pseudonym, an enthusiastic Orthodox response to emancipation. The *Nineteen Letters* were a guide to the perplexed of his time, and they argued that the new social and intellectual avenues open to Jews held the possibility of a renewal of Judaism. The impact of the work was dramatic. A young intellectual, Heinrich Graetz (1817–91), later to become nineteenth-century Jewry’s greatest historian, wrote on first reading it, “With avidity I devoured every word. Disloyal though I had been to the Talmud, this book reconciled me with it.”⁶ (Philadelphia: JPS, 1976), 71. He went to stay with Hirsch and studied under him for three years.
+But a quite different attitude was possible within the same framework of Jewish values. In 1836, the young Samson Raphael Hirsch (1808–88) published, under a pseudonym, an enthusiastic Orthodox response to emancipation. The *Nineteen Letters* were a guide to the perplexed of his time, and they argued that the new social and intellectual avenues open to Jews held the possibility of a renewal of Judaism. The impact of the work was dramatic. A young intellectual, Heinrich Graetz (1817–91), later to become nineteenth-century Jewry’s greatest historian, wrote on first reading it, “With avidity I devoured every word. Disloyal though I had been to the Talmud, this book reconciled me with it.”⁶ He went to stay with Hirsch and studied under him for three years.
 
 footnotes:
-⁶ Quoted in Noah Rosenbloom, Tradition in an Age of Reform
+⁶ Quoted in Noah Rosenbloom, Tradition in an Age of Reform (Philadelphia: JPS, 1976), 71.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 14
@@ -1577,10 +1577,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/14](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/14)
 
 
-In the *Nineteen Letters,* Hirsch de-emphasized the Zionist dimension of Judaism. First, it was only a means, not an end. “The independent national life of Israel was never the essence or the purpose of our existence as a nation, but only a means of fulfilling our spiritual mission.”⁷, 107. Second, the ingathering of exiles was part of metaphysical, not political, history. “We hope and pray” for the messianic ingathering, “but actively to accelerate its coming is prohibited to us.”⁸ Third, even the rebirth of Israel will not be primarily a revival of Jewish nationhood, but the inauguration of an era of universal humanity when “hand in hand with us, the entire [human] race will be joined in universal brotherhood through the recognition of God.”⁹
+In the *Nineteen Letters,* Hirsch de-emphasized the Zionist dimension of Judaism. First, it was only a means, not an end. “The independent national life of Israel was never the essence or the purpose of our existence as a nation, but only a means of fulfilling our spiritual mission.”⁷ Second, the ingathering of exiles was part of metaphysical, not political, history. “We hope and pray” for the messianic ingathering, “but actively to accelerate its coming is prohibited to us.”⁸ Third, even the rebirth of Israel will not be primarily a revival of Jewish nationhood, but the inauguration of an era of universal humanity when “hand in hand with us, the entire [human] race will be joined in universal brotherhood through the recognition of God.”⁹
 
 footnotes:
-⁷ Hirsch, Nineteen Letters
+⁷ Hirsch, Nineteen Letters, 107.
 ⁸ Ibid., 108.
 ⁹ Ibid.
 
@@ -1627,11 +1627,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/18](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/18)
 
 
-The particularism implicit in Rabbi Moses Sofer was taken further by Zvi Hirsch Kalischer (1795–1874) and Yehudah Alkalai (1798–1878), two Orthodox rabbis who argued that the process of redemption must begin with human efforts to resettle the land of Israel.¹⁶, 101–14; Jacob Katz, *Jewish Emancipation and Self-Emancipation* (Philadelphia: JPS, 1986), 89–115, 153–66. The work of Kalischer in particular struck a chord with a secularist Jew and one-time colleague of Karl Marx, Moses Hess. Hess’s *Rome and Jerusalem* (1862) laid the basis for secular Zionism, and was an attack on emancipation and Reform as powerful as any delivered by Orthodoxy. Where Clermont-Tonerre had argued that Jews should be emancipated individually, not nationally, Hess argued that only national, not individual, emancipation was possible. He was savage in his critique of Jews who had “religionized” Judaism and de-emphasized its national component. The Jew who denies Jewish nationalism, he wrote, is “a traitor to his people and to his family.”¹⁷ [1862], trans. Maurice J. Bloom (New York: Philosophical Library, 1958), 27. He was particularly critical of those who welcomed integration into European society and spoke as if “the *dispersion* of the Jews were the *Mission* of Judaism.”¹⁸
+The particularism implicit in Rabbi Moses Sofer was taken further by Zvi Hirsch Kalischer (1795–1874) and Yehudah Alkalai (1798–1878), two Orthodox rabbis who argued that the process of redemption must begin with human efforts to resettle the land of Israel.¹⁶ The work of Kalischer in particular struck a chord with a secularist Jew and one-time colleague of Karl Marx, Moses Hess. Hess’s *Rome and Jerusalem* (1862) laid the basis for secular Zionism, and was an attack on emancipation and Reform as powerful as any delivered by Orthodoxy. Where Clermont-Tonerre had argued that Jews should be emancipated individually, not nationally, Hess argued that only national, not individual, emancipation was possible. He was savage in his critique of Jews who had “religionized” Judaism and de-emphasized its national component. The Jew who denies Jewish nationalism, he wrote, is “a traitor to his people and to his family.”¹⁷ He was particularly critical of those who welcomed integration into European society and spoke as if “the *dispersion* of the Jews were the *Mission* of Judaism.”¹⁸
 
 footnotes:
-¹⁶ On Alkalai and Kalischer see Hertzberg (ed.), The Zionist Idea
-¹⁷ Moses Hess, Rome and Jerusalem
+¹⁶ On Alkalai and Kalischer see Hertzberg (ed.), The Zionist Idea, 101–14; Jacob Katz, Jewish Emancipation and Self-Emancipation (Philadelphia: JPS, 1986), 89–115, 153–66.
+¹⁷ Moses Hess, Rome and Jerusalem [1862], trans. Maurice J. Bloom (New York: Philosophical Library, 1958), 27.
 ¹⁸ Ibid., 58.
 
 
@@ -1640,10 +1640,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/19](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/19)
 
 
-In the opposite direction, German Reform and Orthodox rabbis – the so-called *Protestrabbiner* – were to come together in a rare demonstration of solidarity to denounce the first Zionist Congress (1897) and to assert: “The efforts of the so-called Zionists to create a Jewish National State in Palestine are antagonistic to the messianic promises of Judaism.”¹⁹, 427–29. The rabbis hinted ominously that political Zionism conflicted with the loyalty of German Jews to their country. Herzl, under pressure, had to transfer the congress from Munich to Basle.
+In the opposite direction, German Reform and Orthodox rabbis – the so-called *Protestrabbiner* – were to come together in a rare demonstration of solidarity to denounce the first Zionist Congress (1897) and to assert: “The efforts of the so-called Zionists to create a Jewish National State in Palestine are antagonistic to the messianic promises of Judaism.”¹⁹ The rabbis hinted ominously that political Zionism conflicted with the loyalty of German Jews to their country. Herzl, under pressure, had to transfer the congress from Munich to Basle.
 
 footnotes:
-¹⁹ In Mendes-Flohr and Reinharz (eds.), The Jew in the Modern World
+¹⁹ In Mendes-Flohr and Reinharz (eds.), The Jew in the Modern World, 427–29.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 20
@@ -1651,11 +1651,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/20](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/20)
 
 
-Zionism had thus brought one group of Orthodox Jews – mainly East European – into a temporary kinship with secularists, and another – mostly from Western Europe – into a momentary alliance with Reform. The shifts and ironies were to continue. Almost all the children and grandchildren of the anti-Zionist *Protestrabbiner* eventually settled in Israel.²⁰ (Jerusalem: Keter, 1972), xiii. 1255. East and West European Orthodoxy, divided between the influences of Sofer and Hirsch, eventually converged in the non-Zionist Agudat Yisrael (1912). Rabbi Solomon Breuer, a student of Moses Sofer’s son, Abraham, and son-in-law and successor of Hirsch,²¹, 115–26. symbolized this new consensus, and took an active part in Agudat Yisrael. Zionism was variously to be conceived by Orthodoxy as satanic (Rabbi Joel Teitelbaum), messianic (Rabbi Abraham Isaac Kook), a pragmatic solution to persecution (Rabbi Isaac Reines), and the context of Judaic renewal (Isaac Breuer).
+Zionism had thus brought one group of Orthodox Jews – mainly East European – into a temporary kinship with secularists, and another – mostly from Western Europe – into a momentary alliance with Reform. The shifts and ironies were to continue. Almost all the children and grandchildren of the anti-Zionist *Protestrabbiner* eventually settled in Israel.²⁰ East and West European Orthodoxy, divided between the influences of Sofer and Hirsch, eventually converged in the non-Zionist Agudat Yisrael (1912). Rabbi Solomon Breuer, a student of Moses Sofer’s son, Abraham, and son-in-law and successor of Hirsch,²¹ symbolized this new consensus, and took an active part in Agudat Yisrael. Zionism was variously to be conceived by Orthodoxy as satanic (Rabbi Joel Teitelbaum), messianic (Rabbi Abraham Isaac Kook), a pragmatic solution to persecution (Rabbi Isaac Reines), and the context of Judaic renewal (Isaac Breuer).
 
 footnotes:
-²⁰ See “Protestrabbiner,” Encyclopaedia Judaica
-²¹ Schwab, The History of Orthodox Jewry in Germany
+²⁰ See “Protestrabbiner,” Encyclopaedia Judaica (Jerusalem: Keter, 1972), xiii. 1255.
+²¹ Schwab, The History of Orthodox Jewry in Germany, 115–26.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 21
@@ -1704,11 +1704,11 @@ As noted in the previous chapter, secularization involves the transference of re
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/26](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/26)
 
 
-The transition from Jew to Jewish German, Frenchman, or Englishman was profound. Jews in Germany were called on, and summoned themselves, to drop Yiddish or *Judendeutsch* and learn pure German. Jewish children were to be given a secular education. A common assumption of Jewish and non-Jewish liberals of the Enlightenment was that the culture of the ghetto was anachronistic and unrefined. It stood in the way of social acceptance. Great emphasis was placed on new kinds of school that would provide Jews with *Bildung* and *Sittlichkeit,* education in character and respectability. Jewish periodicals like *Sulamith* and *Hame’asef* delivered homilies on the need for culture and rectitude.²²; George L. Mosse, “Jewish Emancipation: Between Bildung and Respectability,” in Jehuda Reinharz and Walter Schatzberg (eds.), *The Jewish Response to German Culture* (Hanover, NH: University Press of New England, 1985), 1–16. Jews passed through the trauma of what John Murray Cuddihy has called “the ordeal of civility.”²³.
+The transition from Jew to Jewish German, Frenchman, or Englishman was profound. Jews in Germany were called on, and summoned themselves, to drop Yiddish or *Judendeutsch* and learn pure German. Jewish children were to be given a secular education. A common assumption of Jewish and non-Jewish liberals of the Enlightenment was that the culture of the ghetto was anachronistic and unrefined. It stood in the way of social acceptance. Great emphasis was placed on new kinds of school that would provide Jews with *Bildung* and *Sittlichkeit,* education in character and respectability. Jewish periodicals like *Sulamith* and *Hame’asef* delivered homilies on the need for culture and rectitude.²² Jews passed through the trauma of what John Murray Cuddihy has called “the ordeal of civility.”²³
 
 footnotes:
-²² See Katz, Out of the Ghetto
-²³ Cuddihy, The Ordeal of Civility
+²² See Katz, Out of the Ghetto; George L. Mosse, “Jewish Emancipation: Between Bildung and Respectability,” in Jehuda Reinharz and Walter Schatzberg (eds.), The Jewish Response to German Culture (Hanover, NH: University Press of New England, 1985), 1–16.
+²³ Cuddihy, The Ordeal of Civility.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 27
@@ -1724,10 +1724,10 @@ Culturally, intellectually, and socially, the Jewish reference-group was, for th
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/28](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/28)
 
 
-What, then, remained of Judaism? Precisely that: Judaism. The word itself is a symptom of modernity, no less than the word “Orthodox.” “Judaism” signifies a religion in the peculiarly modern sense, a personal set of convictions acted out for the most part in private contexts. “The conception of Judaism as an organized body of doctrine...derives from an age in which people had determined that Judaism belonged to the category of *religion*.*..*. The source of the categorical power of “Judaism” derives from the Protestant philosophical heritage that has defined scholarship, including category-formation, from the time of Kant onward.”²⁴ (New York: Hunter College, 1986), 4–5. The environing culture of traditional Jewish societies could not be expressed by a word as narrow in its compass as “Judaism.” The question was therefore: Could Torah as hitherto conceived survive within this circumscribed space, *as* Judaism?
+What, then, remained of Judaism? Precisely that: Judaism. The word itself is a symptom of modernity, no less than the word “Orthodox.” “Judaism” signifies a religion in the peculiarly modern sense, a personal set of convictions acted out for the most part in private contexts. “The conception of Judaism as an organized body of doctrine...derives from an age in which people had determined that Judaism belonged to the category of *religion*.*..*. The source of the categorical power of “Judaism” derives from the Protestant philosophical heritage that has defined scholarship, including category-formation, from the time of Kant onward.”²⁴ The environing culture of traditional Jewish societies could not be expressed by a word as narrow in its compass as “Judaism.” The question was therefore: Could Torah as hitherto conceived survive within this circumscribed space, *as* Judaism?
 
 footnotes:
-²⁴ Jacob Neusner, From “Judaism” to “Torah”: An Essay in Inductive Category Formation
+²⁴ Jacob Neusner, From “Judaism” to “Torah”: An Essay in Inductive Category Formation (New York: Hunter College, 1986), 4–5.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 29
@@ -1735,10 +1735,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/29](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/29)
 
 
-The early reformers answered the question in the negative. Only an abridged Torah could survive, one that had been pruned of its segregating beliefs and prohibitions. It was Samson Raphael Hirsch’s genius to see that an affirmative answer could be given. Precisely because Jewish entry into German society was a question, not of religion but of culture – *derekh eretz,* as he called it – emancipation was religiously neutral and could be undergone without a single compromise of halakhah. Hirsch called his symbiosis of secular culture and Jewish religiosity *Mensch-Jissroel,* or Man-Israel. Adopting a phrase from the Mishnah which had originally meant “Torah combined with a worldly occupation,” he called his programme *torah im derekh eretz.*²⁵ in this context. That had been done earlier by Naftali Herz Wessely in his tract on enlightened Jewish education, *Divrei Shalom Ve’emet* (Berlin, 1782). In Hirsch’s usage the phrase now evoked a rich set of associations: Torah together with civility, secular culture, and exemplary citizenship.
+The early reformers answered the question in the negative. Only an abridged Torah could survive, one that had been pruned of its segregating beliefs and prohibitions. It was Samson Raphael Hirsch’s genius to see that an affirmative answer could be given. Precisely because Jewish entry into German society was a question, not of religion but of culture – *derekh eretz,* as he called it – emancipation was religiously neutral and could be undergone without a single compromise of halakhah. Hirsch called his symbiosis of secular culture and Jewish religiosity *Mensch-Jissroel,* or Man-Israel. Adopting a phrase from the Mishnah which had originally meant “Torah combined with a worldly occupation,” he called his programme *torah im derekh eretz.*²⁵ In Hirsch’s usage the phrase now evoked a rich set of associations: Torah together with civility, secular culture, and exemplary citizenship.
 
 footnotes:
-²⁵ Mish. Avot 2:2. Hirsch was not the first to use the phrase torah im derekh eretz
+²⁵ Mish. Avot 2:2. Hirsch was not the first to use the phrase torah im derekh eretz in this context. That had been done earlier by Naftali Herz Wessely in his tract on enlightened Jewish education, Divrei Shalom Ve’emet (Berlin, 1782).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 30
@@ -1746,10 +1746,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/30](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/30)
 
 
-In his early career, as a young rabbi in Oldenburg, Hirsch was something of a radical, preaching sermons in high literary German, wearing canonicals, introducing a choir into the synagogue, and abolishing the *Kol Nidrei* prayer on Yom Kippur. These were all innovations later to be regarded, especially by the Hungarian Orthodox rabbinate, as symptoms of Reform. Hirsch, of course, was in no way a reformer: of his generation, he was the most ardent and successful polemicist against Reform. His importation into the synagogue of non-Jewish models of decorum had already become the norm in the Orthodox establishments of countries such as England and France, where the process of emancipation was more advanced.²⁶ (Oxford: Transaction Books, 1987), 159–70, 225–46. Hirsch was merely demonstrating that the “ordeal of civility” required only cosmetic changes. It was a matter not of substance but of style. Reform could be successfully confronted on its own ground – cultural accommodation – without any sacrifice of principle or practice.
+In his early career, as a young rabbi in Oldenburg, Hirsch was something of a radical, preaching sermons in high literary German, wearing canonicals, introducing a choir into the synagogue, and abolishing the *Kol Nidrei* prayer on Yom Kippur. These were all innovations later to be regarded, especially by the Hungarian Orthodox rabbinate, as symptoms of Reform. Hirsch, of course, was in no way a reformer: of his generation, he was the most ardent and successful polemicist against Reform. His importation into the synagogue of non-Jewish models of decorum had already become the norm in the Orthodox establishments of countries such as England and France, where the process of emancipation was more advanced.²⁶ Hirsch was merely demonstrating that the “ordeal of civility” required only cosmetic changes. It was a matter not of substance but of style. Reform could be successfully confronted on its own ground – cultural accommodation – without any sacrifice of principle or practice.
 
 footnotes:
-²⁶ For comparisons between the English and French Jewish adjustment to modernity and the German experience see Michael Graetz, “The History of an Estrangement between Two Jewish Communities: German and French Jewry during the Nineteenth Century,” and Todd Endelman, “The Englishness of Jewish Modernity in England,” both in Jacob Katz (ed.), Toward Modernity: The European Jewish Model
+²⁶ For comparisons between the English and French Jewish adjustment to modernity and the German experience see Michael Graetz, “The History of an Estrangement between Two Jewish Communities: German and French Jewry during the Nineteenth Century,” and Todd Endelman, “The Englishness of Jewish Modernity in England,” both in Jacob Katz (ed.), Toward Modernity: The European Jewish Model (Oxford: Transaction Books, 1987), 159–70, 225–46.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 31
@@ -1758,12 +1758,12 @@ footnotes:
 
 
 **DUAL SENSIBILITIES**
-But Hirsch’s substantive achievement did not so much lie in synagogue life as in education. It was here that *torah im derekh eretz* offered the possibility of a genuinely creative synthesis. It brought together two strong currents: the traditional Jewish reverence for study, and the early nineteenth-century German preoccupation with educational philosophy. Hirsch was deeply critical of the Jewish education of his day, divided as it was between highly secularized schools such as the Philantropin in Frankfurt, and the traditional *chadarim* (Hebrew schools) which had offered no response to new economic and cultural challenges. The former were technically proficient in training young people for careers but were cursory in their treatment of Judaism and in what Hirsch called “the education of the heart.”²⁷, 115 The latter taught “uncomprehended Judaism as a mechanical habit... without its spirit.”²⁸ Evidently Hirsch’s parents took the same view, for they sent their son to the local non-Jewish grammar school in Hamburg in preference to the several available Jewish schools.²⁹, 53–56. The way was open for a new kind of Jewish day school, one that would combine secular excellence with rigorous Torah study; and in 1853, as the newly appointed rabbi in Frankfurt, Hirsch created it.
+But Hirsch’s substantive achievement did not so much lie in synagogue life as in education. It was here that *torah im derekh eretz* offered the possibility of a genuinely creative synthesis. It brought together two strong currents: the traditional Jewish reverence for study, and the early nineteenth-century German preoccupation with educational philosophy. Hirsch was deeply critical of the Jewish education of his day, divided as it was between highly secularized schools such as the Philantropin in Frankfurt, and the traditional *chadarim* (Hebrew schools) which had offered no response to new economic and cultural challenges. The former were technically proficient in training young people for careers but were cursory in their treatment of Judaism and in what Hirsch called “the education of the heart.”²⁷ The latter taught “uncomprehended Judaism as a mechanical habit... without its spirit.”²⁸ Evidently Hirsch’s parents took the same view, for they sent their son to the local non-Jewish grammar school in Hamburg in preference to the several available Jewish schools.²⁹ The way was open for a new kind of Jewish day school, one that would combine secular excellence with rigorous Torah study; and in 1853, as the newly appointed rabbi in Frankfurt, Hirsch created it.
 
 footnotes:
-²⁷ Hirsch, Nineteen Letters
+²⁷ Hirsch, Nineteen Letters, 115
 ²⁸ Ibid., 126.
-²⁹ See Rosenbloom, Tradition in an Age of Reform
+²⁹ See Rosenbloom, Tradition in an Age of Reform, 53–56.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 32
@@ -1771,13 +1771,13 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/32](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/32)
 
 
-Hirsch’s educational philosophy has been characterized as one of compartmentalization. The “with” of “Torah with *derekh eretz*” suggested dualism rather than dialogue. Torah and secular knowledge, on this view, “can co-operate, even as the limbs of a body co-operate and co-ordinate; but they cannot interact and speak to each other, even as a sane and balanced person does not talk to himself.”³⁰ (New York: Ktav, 1971), 71. Hirsch himself certainly aspired to something larger. He believed that Jewish spirituality had atrophied in the ghetto. Cut off from general culture, “every mind that felt the desire for independent activity was obliged to forsake the paths of study and research open in general to the human intellect and to take recourse in dialectical subtleties and hair-splittings.”³¹, 121. Hirsch felt that the emancipation of Jews would be the emancipation of Torah and its re-engagement with the real world. This would in turn inform the way a Jew studied secular disciplines. “Nature should be contemplated with the spirit of David; history should be perceived with the ear of an Isaiah.”³² Hirsch believed in synthesis and in the essential harmony of all knowledge. “It is the Jewish view that truth, like God its source, is one and indivisible, and that therefore knowledge of it can be only one and indivisible.”³³, i. 207–8. History reveals Providence; science discloses Creation. Secular education, quite apart from training for a career and livelihood, “contributes greatly at the same time to deepening and broadening Jewish religious education.”³⁴
+Hirsch’s educational philosophy has been characterized as one of compartmentalization. The “with” of “Torah with *derekh eretz*” suggested dualism rather than dialogue. Torah and secular knowledge, on this view, “can co-operate, even as the limbs of a body co-operate and co-ordinate; but they cannot interact and speak to each other, even as a sane and balanced person does not talk to himself.”³⁰ Hirsch himself certainly aspired to something larger. He believed that Jewish spirituality had atrophied in the ghetto. Cut off from general culture, “every mind that felt the desire for independent activity was obliged to forsake the paths of study and research open in general to the human intellect and to take recourse in dialectical subtleties and hair-splittings.”³¹ Hirsch felt that the emancipation of Jews would be the emancipation of Torah and its re-engagement with the real world. This would in turn inform the way a Jew studied secular disciplines. “Nature should be contemplated with the spirit of David; history should be perceived with the ear of an Isaiah.”³² Hirsch believed in synthesis and in the essential harmony of all knowledge. “It is the Jewish view that truth, like God its source, is one and indivisible, and that therefore knowledge of it can be only one and indivisible.”³³ History reveals Providence; science discloses Creation. Secular education, quite apart from training for a career and livelihood, “contributes greatly at the same time to deepening and broadening Jewish religious education.”³⁴
 
 footnotes:
-³⁰ Norman Lamm, “Two Versions of Synthesis,” in Faith and Doubt
-³¹ Hirsch, Nineteen Letters
+³⁰ Norman Lamm, “Two Versions of Synthesis,” in Faith and Doubt (New York: Ktav, 1971), 71.
+³¹ Hirsch, Nineteen Letters, 121.
 ³² Ibid., 127–28.
-³³ Hirsch, Judaism Eternal
+³³ Hirsch, Judaism Eternal, i. 207–8.
 ³⁴ Ibid., 209.
 
 
@@ -1786,11 +1786,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/33](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/33)
 
 
-By and large, the synthesis did not happen. The fault lay in neither Hirsch nor his ideals, but in the social context.³⁵ synthesis be achieved?’ might have had a different answer” (Judith Bleich, personal communication). The very secularization of European culture, which allowed Jews to participate in it, frustrated attempts to Judaize it. If the products of Hirsch’s school were compartmentalized, it was because the wider society of which they were a part produced compartmentalized identities. In response to the large, faceless, and value-neutral structures of corporate and bureaucratic life has come “the creation of the private sphere as a distinctive and largely segregated sector of social life, along with the dichotomization of the individual’s societal involvements between the private and public spheres.... A specific private identity provides shelter from the threats of anonymity.”³⁶, 166–67. The nineteenth-century aphorism that one should be “A man in the street and a Jew at home” deserves to be seen as part of a universal process – the disjunction between private identities and public roles – and not a specifically Jewish one.
+By and large, the synthesis did not happen. The fault lay in neither Hirsch nor his ideals, but in the social context.³⁵ The very secularization of European culture, which allowed Jews to participate in it, frustrated attempts to Judaize it. If the products of Hirsch’s school were compartmentalized, it was because the wider society of which they were a part produced compartmentalized identities. In response to the large, faceless, and value-neutral structures of corporate and bureaucratic life has come “the creation of the private sphere as a distinctive and largely segregated sector of social life, along with the dichotomization of the individual’s societal involvements between the private and public spheres.... A specific private identity provides shelter from the threats of anonymity.”³⁶ The nineteenth-century aphorism that one should be “A man in the street and a Jew at home” deserves to be seen as part of a universal process – the disjunction between private identities and public roles – and not a specifically Jewish one.
 
 footnotes:
-³⁵ To my sociological interpretation, Professor Judith Bleich adds another explanation: “One of the major deficiencies of Hirsch’s school system appears to have been the lack of an intensive higher-level Judaic Studies curriculum. Had this been instituted, the question ‘Can a torah im derekh eretz
-³⁶ Berger, Berger, and Kellner, The Homeless Mind
+³⁵ To my sociological interpretation, Professor Judith Bleich adds another explanation: “One of the major deficiencies of Hirsch’s school system appears to have been the lack of an intensive higher-level Judaic Studies curriculum. Had this been instituted, the question ‘Can a torah im derekh eretz synthesis be achieved?’ might have had a different answer” (Judith Bleich, personal communication).
+³⁶ Berger, Berger, and Kellner, The Homeless Mind, 166–67.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 34
@@ -1809,10 +1809,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/35](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/35)
 
 
-In his reflections on Hirsch’s school, Jacob Rosenheim noted that its success in producing religious commitment was not due to the school itself, its curriculum, or its methodology, but to its close links with Hirsch’s synagogue and the Frankfurt community. Those who remained within the community stayed Orthodox; those who left Frankfurt tended not to. A recent study of Frankfurt Jewry concluded that “the long-term effectiveness of the school in educating its pupils depended on the success and strength of the community itself.”³⁸ (Westport, CT: Greenwood Press, 1985), 154.
+In his reflections on Hirsch’s school, Jacob Rosenheim noted that its success in producing religious commitment was not due to the school itself, its curriculum, or its methodology, but to its close links with Hirsch’s synagogue and the Frankfurt community. Those who remained within the community stayed Orthodox; those who left Frankfurt tended not to. A recent study of Frankfurt Jewry concluded that “the long-term effectiveness of the school in educating its pupils depended on the success and strength of the community itself.”³⁸
 
 footnotes:
-³⁸ Robert Liberies, Religious Conflict in Social Context: The Resurgence of Orthodox Judaism in Frankfurt am Main 1838–1877
+³⁸ Robert Liberies, Religious Conflict in Social Context: The Resurgence of Orthodox Judaism in Frankfurt am Main 1838–1877 (Westport, CT: Greenwood Press, 1985), 154.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 36
@@ -1828,10 +1828,10 @@ Hirsch had thus found one way of solving the dilemma of modern Jewish identity. 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/37](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/37)
 
 
-Hirsch’s solution came to be known as Neo-Orthodoxy. The description is not altogether apt. It was not Modern Orthodoxy in the sense which came to be attached to the phrase in America in the 1960s. Hirsch was and saw himself as a traditionalist rather than a modernist. His enthusiasm for emancipation lay in the fact that he saw in it the opportunity for a return to a richer version of tradition than had been possible in the narrow centuries following the Spanish expulsion. But he was, none the less, conscious of living at a time of massive social change, and believed that Judaism should meet the challenge directly rather than cling to the manners and mores of the ghetto. He recognized, *de facto,* that Jewish institutions and culture no longer comprised the totality of life for the modern Jew. Jewish juridical autonomy had ceased. Much of Judaism’s civil law had become inoperative. Jews were part of a wider culture. The few specifically Jewish contexts that remained were the “four cubits” of family, synagogue, school, and the fellowship of study. Jewish experience had contracted to fit the space available for it. It had become “Judaism.”³⁹ (Chicago: University of Chicago Press, 1983), 147–64.
+Hirsch’s solution came to be known as Neo-Orthodoxy. The description is not altogether apt. It was not Modern Orthodoxy in the sense which came to be attached to the phrase in America in the 1960s. Hirsch was and saw himself as a traditionalist rather than a modernist. His enthusiasm for emancipation lay in the fact that he saw in it the opportunity for a return to a richer version of tradition than had been possible in the narrow centuries following the Spanish expulsion. But he was, none the less, conscious of living at a time of massive social change, and believed that Judaism should meet the challenge directly rather than cling to the manners and mores of the ghetto. He recognized, *de facto,* that Jewish institutions and culture no longer comprised the totality of life for the modern Jew. Jewish juridical autonomy had ceased. Much of Judaism’s civil law had become inoperative. Jews were part of a wider culture. The few specifically Jewish contexts that remained were the “four cubits” of family, synagogue, school, and the fellowship of study. Jewish experience had contracted to fit the space available for it. It had become “Judaism.”³⁹
 
 footnotes:
-³⁹ See Charles Liebman, “Religion and the Chaos of Modernity: The Case of Contemporary Judaism,” in Jacob Neusner (ed.), Take Judaism, for Example
+³⁹ See Charles Liebman, “Religion and the Chaos of Modernity: The Case of Contemporary Judaism,” in Jacob Neusner (ed.), Take Judaism, for Example (Chicago: University of Chicago Press, 1983), 147–64.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 38
@@ -1840,10 +1840,10 @@ footnotes:
 
 
 ***DEREKH ERETZ*: JEWISH OR SECULAR?**
-It was here that a critical argument emerged over the phrase *derekh eretz.* At all periods, rabbinic Judaism had recognized a domain outside Torah but essential to it. In the Mishnah in which the phrase *torah im derekh eretz* originally appeared, it meant an occupation, a means of earning a living. Elsewhere it carried a spectrum of senses: good manners and etiquette, practical wisdom, or civilized or socially constructive behaviour.⁴⁰ (Jerusalem, 1947– ), vii. 672–706. *Derekh eretz* bore roughly the same relationship to rabbinic Judaism as did the Wisdom literature, such as the book of Proverbs, to biblical Judaism.
+It was here that a critical argument emerged over the phrase *derekh eretz.* At all periods, rabbinic Judaism had recognized a domain outside Torah but essential to it. In the Mishnah in which the phrase *torah im derekh eretz* originally appeared, it meant an occupation, a means of earning a living. Elsewhere it carried a spectrum of senses: good manners and etiquette, practical wisdom, or civilized or socially constructive behaviour.⁴⁰ *Derekh eretz* bore roughly the same relationship to rabbinic Judaism as did the Wisdom literature, such as the book of Proverbs, to biblical Judaism.
 
 footnotes:
-⁴⁰ “Derekh Eretz,” in Entziklopediah Talmudit
+⁴⁰ “Derekh Eretz,” in Entziklopediah Talmudit (Jerusalem, 1947– ), vii. 672–706.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 39
@@ -1870,10 +1870,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/41](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/41)
 
 
-There were those who concluded that Torah, though it was still to be accompanied by *derekh eretz,* needed a specifically Jewish *derekh eretz.* The culture of the ghetto might have been, in its time, halakhically neutral, but it now took on a new significance. It was an essential bearer of tradition and continuity. No change could be regarded as merely cosmetic. The abandonment of Yiddish in favour of the vernacular, the application to the synagogue of non-Jewish models of decorum and refinement, and the pursuit of a general education were concessions to an intrusive secularity. Hirsch’s programme was a Trojan horse. The point was made in the twentieth century by a Jewish secularist, Gershom Scholem. *Torah im derekh eretz*, he argued, became “a vehicle of a kind of assimilation whose demonic triumphs in the Orthodox camp would require a Jewish Balzac to describe them in their full extent.” It was intended “to strengthen the Jewish backbone of the pious.” Instead it “has done more than anything else to break it.”⁴², 354–55. This perception had been registered at the very beginning of the nineteenth century. Its chief proponent was Rabbi Moses Sofer.
+There were those who concluded that Torah, though it was still to be accompanied by *derekh eretz,* needed a specifically Jewish *derekh eretz.* The culture of the ghetto might have been, in its time, halakhically neutral, but it now took on a new significance. It was an essential bearer of tradition and continuity. No change could be regarded as merely cosmetic. The abandonment of Yiddish in favour of the vernacular, the application to the synagogue of non-Jewish models of decorum and refinement, and the pursuit of a general education were concessions to an intrusive secularity. Hirsch’s programme was a Trojan horse. The point was made in the twentieth century by a Jewish secularist, Gershom Scholem. *Torah im derekh eretz*, he argued, became “a vehicle of a kind of assimilation whose demonic triumphs in the Orthodox camp would require a Jewish Balzac to describe them in their full extent.” It was intended “to strengthen the Jewish backbone of the pious.” Instead it “has done more than anything else to break it.”⁴² This perception had been registered at the very beginning of the nineteenth century. Its chief proponent was Rabbi Moses Sofer.
 
 footnotes:
-⁴² Quoted in Rosenbloom, Tradition in an Age of Reform
+⁴² Quoted in Rosenbloom, Tradition in an Age of Reform, 354–55.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 42
@@ -1892,11 +1892,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/43](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/43)
 
 
-In retrospect we can understand the logic of this position. The rabbis of the mishnaic and talmudic periods had seen as part of their mandate not merely the direct enforcement of biblical law but also its indirect protection. According to the Mishnah at the beginning of tractate Avot, the Men of the Great Assembly had formulated the principle “Make a fence for the Torah.”⁴⁴ The sages were accordingly empowered to enact decrees forbidding what was otherwise permitted on the grounds that certain acts, in themselves neutral, might eventually lead to transgressions of biblical law or other forms of social disintegration.⁴⁵, v. 529–40. This power had lapsed in the post-talmudic, or at least post-gaonic, period. None the less, the perception which underlay it was still germane. Not everything that was halakhically permissible was neutral from the broad perspective of halakhic continuity. On the contrary, minor aesthetic or educational changes today might lead tomorrow to substantive and unacceptable reforms. So the prehistory of the Reform movement showed.
+In retrospect we can understand the logic of this position. The rabbis of the mishnaic and talmudic periods had seen as part of their mandate not merely the direct enforcement of biblical law but also its indirect protection. According to the Mishnah at the beginning of tractate Avot, the Men of the Great Assembly had formulated the principle “Make a fence for the Torah.”⁴⁴ The sages were accordingly empowered to enact decrees forbidding what was otherwise permitted on the grounds that certain acts, in themselves neutral, might eventually lead to transgressions of biblical law or other forms of social disintegration.⁴⁵ This power had lapsed in the post-talmudic, or at least post-gaonic, period. None the less, the perception which underlay it was still germane. Not everything that was halakhically permissible was neutral from the broad perspective of halakhic continuity. On the contrary, minor aesthetic or educational changes today might lead tomorrow to substantive and unacceptable reforms. So the prehistory of the Reform movement showed.
 
 footnotes:
 ⁴⁴ Mish. Avot 1:1.
-⁴⁵ For a survey of the nature and scope of such decrees see Entziklopediah Talmudit
+⁴⁵ For a survey of the nature and scope of such decrees see Entziklopediah Talmudit, v. 529–40.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 44
@@ -1912,11 +1912,11 @@ Rabbi Sofer’s perception seems to have been that in an age marked by flight fr
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/45](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/45)
 
 
-Sofer’s followers took a markedly negative view of secular culture. They therefore needed an institutional base quite different from Hirsch’s Frankfurt model of the *torah im derekh eretz* day school. It came in the form of the yeshiva. Rabbi Sofer founded his yeshiva in Pressburg and it quickly became the largest in Europe.⁴⁶ (Jerusalem: Magnes Press, 1967), 115–48. Its significance was immediately grasped by the Hungarian reformers, one of whom, Wolf Breisach, made a determined attempt to have it closed.⁴⁷, 107–58. Others flourished throughout Austro-Hungary, among them Eisenstadt, Huszt, and Satmar. They were particularly effective in training dedicated and learned alumni, many of whom subsequently occupied rabbinic positions. But the true home of the modern yeshiva proved to be Lithuania, where Volozhin, founded in 1803 by Rabbi Chayyim Volozhiner (1749–1821), quickly became the model which others sought to emulate.
+Sofer’s followers took a markedly negative view of secular culture. They therefore needed an institutional base quite different from Hirsch’s Frankfurt model of the *torah im derekh eretz* day school. It came in the form of the yeshiva. Rabbi Sofer founded his yeshiva in Pressburg and it quickly became the largest in Europe.⁴⁶ Its significance was immediately grasped by the Hungarian reformers, one of whom, Wolf Breisach, made a determined attempt to have it closed.⁴⁷ Others flourished throughout Austro-Hungary, among them Eisenstadt, Huszt, and Satmar. They were particularly effective in training dedicated and learned alumni, many of whom subsequently occupied rabbinic positions. But the true home of the modern yeshiva proved to be Lithuania, where Volozhin, founded in 1803 by Rabbi Chayyim Volozhiner (1749–1821), quickly became the model which others sought to emulate.
 
 footnotes:
-⁴⁶ See Jacob Katz, “Contribution towards a Biography of R. Moses Sofer,” in Studies in Mysticism and Religion Presented to Gershom Scholem
-⁴⁷ See Michael Silber, “The Historical Experience of German Jewry and Its Impact on the Haskalah and Reform in Hungary,” in Jacob Katz (ed.), Toward Modernity
+⁴⁶ See Jacob Katz, “Contribution towards a Biography of R. Moses Sofer,” in Studies in Mysticism and Religion Presented to Gershom Scholem (Jerusalem: Magnes Press, 1967), 115–48.
+⁴⁷ See Michael Silber, “The Historical Experience of German Jewry and Its Impact on the Haskalah and Reform in Hungary,” in Jacob Katz (ed.), Toward Modernity, 107–58.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 46
@@ -1932,10 +1932,10 @@ The Lithuanian-style yeshiva differed from its predecessors in a number of ways.
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/47](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/47)
 
 
-Throughout Eastern Europe during the nineteenth century, new yeshivot emerged. Mir, Slobodka, Telz, Kovno, and Ponevezh developed into leading centres. As in Pressburg, they faced fierce opposition from *maskilim*, enthusiasts of the Enlightenment, who described them as “nurseries of fanatical rabbis.” Determined attempts were made within the yeshivot to counteract the corrosive effects of secular culture, to which the students were not immune. A decision was taken, in 1892, to let Volozhin yeshiva be closed rather than accede to government insistence that it teach the Russian language and elementary general knowledge.⁴⁸, 2 (1990), 76–133. Some believed that traditional textual learning was no longer enough. Rabbi Israel Salanter developed a vigorous system of personal ethical discipline, *musar*, which eventually gained ground in the Lithuanian yeshivot. The yeshiva became the locus of a Jewish counter-culture. It was perceived by supporters and opponents alike as the last refuge of tradition as a total and indivisible way of life.
+Throughout Eastern Europe during the nineteenth century, new yeshivot emerged. Mir, Slobodka, Telz, Kovno, and Ponevezh developed into leading centres. As in Pressburg, they faced fierce opposition from *maskilim*, enthusiasts of the Enlightenment, who described them as “nurseries of fanatical rabbis.” Determined attempts were made within the yeshivot to counteract the corrosive effects of secular culture, to which the students were not immune. A decision was taken, in 1892, to let Volozhin yeshiva be closed rather than accede to government insistence that it teach the Russian language and elementary general knowledge.⁴⁸ Some believed that traditional textual learning was no longer enough. Rabbi Israel Salanter developed a vigorous system of personal ethical discipline, *musar*, which eventually gained ground in the Lithuanian yeshivot. The yeshiva became the locus of a Jewish counter-culture. It was perceived by supporters and opponents alike as the last refuge of tradition as a total and indivisible way of life.
 
 footnotes:
-⁴⁸ See Jacob J. Schachter, “Haskalah, Secular Studies and the Close of the Yeshiva in Volozhin in 1892,” The Torah U-Madda Journal
+⁴⁸ See Jacob J. Schachter, “Haskalah, Secular Studies and the Close of the Yeshiva in Volozhin in 1892,” The Torah U-Madda Journal, 2 (1990), 76–133.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 48
@@ -1944,10 +1944,10 @@ footnotes:
 
 
 **PRINCIPLE AND POLICY**
-As in the case of Zionism, the issue of Torah and secular culture was to undergo evolutions and ironies. Rabbi Abraham Isaac Kook developed a mystical synthesis that attempted to transcend the dichotomy as set out by the Hirsch and Sofer schools. Like Hirsch he believed that Judaism could and should embrace secular culture. Like the Chatam Sofer he believed that Judaism demanded a distinctively Jewish culture. The two propositions were incompatible only because of the terms of Jewish existence in an emancipating diaspora. Their resolution was to be found in Jewish national rebirth in the land of Israel. There, Jewish spirituality would undergo a renaissance, led by a new type of yeshiva that would combine Talmud with Jewish poetry, philosophy, and mysticism. Jewish culture as a whole would be transfigured and sanctified. Rabbi Kook celebrated the founding of the Bezalel Academy of Arts and delivered a warm address at the opening of the Hebrew University on Mount Scopus. That which seemed secular was only apparently so. Once Torah radiated through Israel, it would reveal the essential harmony and holiness of all branches of human endeavour. He saw secular culture not as something to be studied, or avoided, but as something to be transformed.⁴⁹ (Jerusalem: WZO, 1974), 189–230; Eliezer Schweid, “Two Neo-Orthodox Responses to Secularisation,” *Immanuel*, 20 (1986), 107–17.
+As in the case of Zionism, the issue of Torah and secular culture was to undergo evolutions and ironies. Rabbi Abraham Isaac Kook developed a mystical synthesis that attempted to transcend the dichotomy as set out by the Hirsch and Sofer schools. Like Hirsch he believed that Judaism could and should embrace secular culture. Like the Chatam Sofer he believed that Judaism demanded a distinctively Jewish culture. The two propositions were incompatible only because of the terms of Jewish existence in an emancipating diaspora. Their resolution was to be found in Jewish national rebirth in the land of Israel. There, Jewish spirituality would undergo a renaissance, led by a new type of yeshiva that would combine Talmud with Jewish poetry, philosophy, and mysticism. Jewish culture as a whole would be transfigured and sanctified. Rabbi Kook celebrated the founding of the Bezalel Academy of Arts and delivered a warm address at the opening of the Hebrew University on Mount Scopus. That which seemed secular was only apparently so. Once Torah radiated through Israel, it would reveal the essential harmony and holiness of all branches of human endeavour. He saw secular culture not as something to be studied, or avoided, but as something to be transformed.⁴⁹
 
 footnotes:
-⁴⁹ On Kook and secular culture see Zvi Yaron, Mishnato shel Harav Kook
+⁴⁹ On Kook and secular culture see Zvi Yaron, Mishnato shel Harav Kook (Jerusalem: WZO, 1974), 189–230; Eliezer Schweid, “Two Neo-Orthodox Responses to Secularisation,” Immanuel, 20 (1986), 107–17.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 49
@@ -1955,11 +1955,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/49](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/49)
 
 
-Meanwhile, Hirsch’s programme was in retreat among his own followers. His son-in-law, Solomon Breuer, student of Abraham Sofer, instituted a yeshiva on the Pressburg model in Frankfurt. Hirsch’s daughter intimated that her father had intended *torah im derekh eretz* as a model for German Jewry only.⁵⁰ Thus began a sustained revisionist reading of Hirsch which maintained that he had permitted secular studies only as a means to earning a livelihood or as a temporary concession to social crisis.⁵¹ (London: Jewish Post Publications, 1958); Immanuel Jakobovits, “*Torah im Derekh Eretz* Today,” *L’Eylah*, 20 (1985), 36–41. There was an equally dramatic move in the opposite direction. Rabbi Chayyim Soloveichik (of Brisk, 1853–1918) had been one of the great intellectual influences of East European traditionalism, as teacher and animating genius of the Volozhin yeshiva. His grandson, Rabbi Joseph Soloveitchik, became the dominant influence of American Modern Orthodoxy. Volozhin had rigorously excluded all secular disciplines. Two generations later, Joseph Soloveitchik brought to his expositions of Judaism an encyclopaedic mastery of Western philosophy, hermeneutics, theology, and theoretical physics. In his essay *The Lonely Man of Faith* (1965) he was to develop the most complete, if ultimately tragic, exposition of the modern Jew as a man divided between two sensibilities, the secular and the religious.
+Meanwhile, Hirsch’s programme was in retreat among his own followers. His son-in-law, Solomon Breuer, student of Abraham Sofer, instituted a yeshiva on the Pressburg model in Frankfurt. Hirsch’s daughter intimated that her father had intended *torah im derekh eretz* as a model for German Jewry only.⁵⁰ Thus began a sustained revisionist reading of Hirsch which maintained that he had permitted secular studies only as a means to earning a livelihood or as a temporary concession to social crisis.⁵¹ There was an equally dramatic move in the opposite direction. Rabbi Chayyim Soloveichik (of Brisk, 1853–1918) had been one of the great intellectual influences of East European traditionalism, as teacher and animating genius of the Volozhin yeshiva. His grandson, Rabbi Joseph Soloveitchik, became the dominant influence of American Modern Orthodoxy. Volozhin had rigorously excluded all secular disciplines. Two generations later, Joseph Soloveitchik brought to his expositions of Judaism an encyclopaedic mastery of Western philosophy, hermeneutics, theology, and theoretical physics. In his essay *The Lonely Man of Faith* (1965) he was to develop the most complete, if ultimately tragic, exposition of the modern Jew as a man divided between two sensibilities, the secular and the religious.
 
 footnotes:
 ⁵⁰ See Heilman, “The Many Faces of Orthodoxy,” 42–51, and the sources cited there.
-⁵¹ See I. Grunfeld, Three Generations
+⁵¹ See I. Grunfeld, Three Generations (London: Jewish Post Publications, 1958); Immanuel Jakobovits, “Torah im Derekh Eretz Today,” L’Eylah, 20 (1985), 36–41.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 50
@@ -1967,11 +1967,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/50](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/50)
 
 
-With Zionism, the question had been the evaluation of history. With *torah im derekh eretz* the question was the evaluation of culture. As before, there was much common ground. All agreed that Torah was primary, that its authority was non-negotiable, and that its lines traced the contours of Jewish identity. But how far did Torah extend? Did the “four cubits of halakhah” include, as Maimonides had said, all natural and human sciences,⁵², Intro. or did they exclude them? How far was secular culture neutral, or a positive aid to the understanding of Torah, or a negative force undermining it?⁵³ (Northvale, NJ: Jason Aronson, 1990). How far was the traditional Jewish culture of the ghetto and *shtetl* accidental or essential to Jewish self-definition? These questions could not be answered by reference to Torah alone, for it was precisely the definition of Torah that was at stake. The key sources – which until now had been unproblematic – were revealed, on application to the new cultural circumstances, to be systematically ambiguous. The principle of *torah im derekh eretz*, if not the phrase itself, was subscribed to by all parties but given a different interpretation by each.
+With Zionism, the question had been the evaluation of history. With *torah im derekh eretz* the question was the evaluation of culture. As before, there was much common ground. All agreed that Torah was primary, that its authority was non-negotiable, and that its lines traced the contours of Jewish identity. But how far did Torah extend? Did the “four cubits of halakhah” include, as Maimonides had said, all natural and human sciences,⁵² or did they exclude them? How far was secular culture neutral, or a positive aid to the understanding of Torah, or a negative force undermining it?⁵³ How far was the traditional Jewish culture of the ghetto and *shtetl* accidental or essential to Jewish self-definition? These questions could not be answered by reference to Torah alone, for it was precisely the definition of Torah that was at stake. The key sources – which until now had been unproblematic – were revealed, on application to the new cultural circumstances, to be systematically ambiguous. The principle of *torah im derekh eretz*, if not the phrase itself, was subscribed to by all parties but given a different interpretation by each.
 
 footnotes:
-⁵² Berakhot 8a: “From the day the Temple was destroyed, the Holy One, blessed be He, has had nothing in His world except the four cubits of halakhah alone.” See Maimonides, Commentary on the Mishnah
-⁵³ The argument is explored in detail in Norman Lamm, Torah Umadda
+⁵² Berakhot 8a: “From the day the Temple was destroyed, the Holy One, blessed be He, has had nothing in His world except the four cubits of halakhah alone.” See Maimonides, Commentary on the Mishnah, Intro.
+⁵³ The argument is explored in detail in Norman Lamm, Torah Umadda (Northvale, NJ: Jason Aronson, 1990).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 51
@@ -1987,10 +1987,10 @@ The issue was not only one of principle but also of policy. Which strategy would
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/52](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%203%3B%20Orthodoxy,%20History,%20and%20Culture/r/52)
 
 
-But behind the Chatam Sofer’s resistance to modernity lay an opposite but no less profound sociological assessment. Marion J. Levy has drawn attention to a general feature of the encounter between traditional societies and the modernization process. The acculturating avant-garde “see before them many and various results of the process” on which they are to embark, some benign, others destructive. They “are obsessed with the belief that they can take what they please and leave the rest.” This selective accommodation lies at the heart of the Neo-Orthodox strategy. Levy, however, concludes that “the myth of easy independent selectivity from among the social structures of highly modernized societies must be recognized for what it is and has always been – a hybrid of wishful thinking and sentimental piety.” Modernity exercises an “explosive subversion” of tradition.⁵⁴ (Princeton, NJ: Princeton University Press, 1965), cited in Cuddihy, *The Ordeal of Civility*, 180–81. Those who chose to avoid any accommodation to secular society had an alternative logic on their side. The strategic issue that divided followers of Samson Raphael Hirsch from those of Rabbi Sofer still divides sociologists.
+But behind the Chatam Sofer’s resistance to modernity lay an opposite but no less profound sociological assessment. Marion J. Levy has drawn attention to a general feature of the encounter between traditional societies and the modernization process. The acculturating avant-garde “see before them many and various results of the process” on which they are to embark, some benign, others destructive. They “are obsessed with the belief that they can take what they please and leave the rest.” This selective accommodation lies at the heart of the Neo-Orthodox strategy. Levy, however, concludes that “the myth of easy independent selectivity from among the social structures of highly modernized societies must be recognized for what it is and has always been – a hybrid of wishful thinking and sentimental piety.” Modernity exercises an “explosive subversion” of tradition.⁵⁴ Those who chose to avoid any accommodation to secular society had an alternative logic on their side. The strategic issue that divided followers of Samson Raphael Hirsch from those of Rabbi Sofer still divides sociologists.
 
 footnotes:
-⁵⁴ Marion J. Levy, Modernization and the Structures of Societies
+⁵⁴ Marion J. Levy, Modernization and the Structures of Societies (Princeton, NJ: Princeton University Press, 1965), cited in Cuddihy, The Ordeal of Civility, 180–81.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 3; Orthodoxy, History, and Culture 53
@@ -2028,11 +2028,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/2](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/2)
 
 
-Two issues, the historical and cultural dimensions of emancipation, divided Orthodoxy. But have they fragmented it? To answer this we must confront a third dilemma of modernity. It concerns the concept of the covenantal community. In traditional Jewish thought, the bearer of the covenant was *keneset Yisrael,* the Jewish people in its totality – past, present, and future. The Jewish community was linked not merely by faith but also by birth. It was a biological family.¹ (Minneapolis, MN: Seabury Press, 1983). The commands of the Torah were not addressed universally to mankind, nor restrictively to Jews who voluntarily chose the life of faith, but to a particular people. Judaism was therefore particularist in its concept of a chosen people,² (Bloomington, IN: Indiana University Press, 1983). and at the same time inclusivist in its attitudes towards the members of that people. The Jew who sins remains a Jew.
+Two issues, the historical and cultural dimensions of emancipation, divided Orthodoxy. But have they fragmented it? To answer this we must confront a third dilemma of modernity. It concerns the concept of the covenantal community. In traditional Jewish thought, the bearer of the covenant was *keneset Yisrael,* the Jewish people in its totality – past, present, and future. The Jewish community was linked not merely by faith but also by birth. It was a biological family.¹ The commands of the Torah were not addressed universally to mankind, nor restrictively to Jews who voluntarily chose the life of faith, but to a particular people. Judaism was therefore particularist in its concept of a chosen people,² and at the same time inclusivist in its attitudes towards the members of that people. The Jew who sins remains a Jew.
 
 footnotes:
-¹ On this concept see Michael Wyschogrod, The Body of Faith: Judaism as Corporeal Election
-² On the stresses to which this concept has been subject in modernity see Arnold Eisen, The Chosen People in America: A Study in Jewish Religious Ideology
+¹ On this concept see Michael Wyschogrod, The Body of Faith: Judaism as Corporeal Election (Minneapolis, MN: Seabury Press, 1983).
+² On the stresses to which this concept has been subject in modernity see Arnold Eisen, The Chosen People in America: A Study in Jewish Religious Ideology (Bloomington, IN: Indiana University Press, 1983).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 3
@@ -2057,10 +2057,10 @@ It is striking, in retrospect, how the great arguments over Orthodoxy were shape
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/5](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/5)
 
 
-In England, emancipation took place both earlier and more smoothly than in Germany.³ (Oxford: Blackwell, 1988); David Cesarani (ed.), *The Making of Modern Anglo-Jewry* (Oxford: Blackwell, 1990); Anne and Roger Cowen, *Victorian Jews through British Eyes* (Oxford: Oxford University Press for the Littman Library, 1987); Todd M. Endelman, *The Jews of Georgian England* (Philadelphia: JPS, 1979); id., *Radical Assimilation in English Jewish History, 1656–1945* (Bloomington, IN: Indiana University Press, 1990); Vivian Lipman, *A History of the Jews in Britain since 1858* (Leicester: Leicester University Press, 1990); Bill Williams, *The Making of Manchester Jewry, 1740–1875* (Manchester: Manchester University Press, 1976). As early as the end of the eighteenth century, Jews had become considerably integrated into English society. At the top end of the social scale, wealthy Jewish bankers and businessmen had made their entry into London social life and had acquired the dress and manners of their non-Jewish peers. In the summer of 1755 the famous Rabbi Chayyim Yosef Azulai visited London to collect funds for his yeshiva in Hebron. He found that the leading Jews were not there: they had left for their country houses. Jews had been admitted to Masonic lodges and elected as Fellows of the Royal Society. At the lower levels, too, the Jewish street-traders became part of their urban environment and quickly adopted its way of life.⁴
+In England, emancipation took place both earlier and more smoothly than in Germany.³ As early as the end of the eighteenth century, Jews had become considerably integrated into English society. At the top end of the social scale, wealthy Jewish bankers and businessmen had made their entry into London social life and had acquired the dress and manners of their non-Jewish peers. In the summer of 1755 the famous Rabbi Chayyim Yosef Azulai visited London to collect funds for his yeshiva in Hebron. He found that the leading Jews were not there: they had left for their country houses. Jews had been admitted to Masonic lodges and elected as Fellows of the Royal Society. At the lower levels, too, the Jewish street-traders became part of their urban environment and quickly adopted its way of life.⁴
 
 footnotes:
-³ For useful studies of Anglo-Jewish history see Eugene C. Black, The Social Politics of Anglo-Jewry, 1880–1920
+³ For useful studies of Anglo-Jewish history see Eugene C. Black, The Social Politics of Anglo-Jewry, 1880–1920 (Oxford: Blackwell, 1988); David Cesarani (ed.), The Making of Modern Anglo-Jewry (Oxford: Blackwell, 1990); Anne and Roger Cowen, Victorian Jews through British Eyes (Oxford: Oxford University Press for the Littman Library, 1987); Todd M. Endelman, The Jews of Georgian England (Philadelphia: JPS, 1979); id., Radical Assimilation in English Jewish History, 1656–1945 (Bloomington, IN: Indiana University Press, 1990); Vivian Lipman, A History of the Jews in Britain since 1858 (Leicester: Leicester University Press, 1990); Bill Williams, The Making of Manchester Jewry, 1740–1875 (Manchester: Manchester University Press, 1976).
 ⁴ See Endelman, “The Englishness of Jewish Modernity in England.”
 
 
@@ -2096,10 +2096,10 @@ As a result, until the 1930s there was no serious movement of Reform. A Reform c
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/9](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/9)
 
 
-In France, the Jewish experience was altogether different.⁶ (Ramat Gan: Bar-Ilan University Press, 1986), 31–60; Dominique Schnapper, “The Jews and Political Modernity in France,” in S. N. Eisenstadt (ed.), *Patterns of Modernity*, vol. i: *The West* (London: Frances Pinter, 1987), 157–71; Graetz, “The History of an Estrangement.” The issue of emancipation had been raised by the Revolution, and Jews became citizens of the new state in 1790–1. Napoleon, however, had a clearly articulated programme for the integration and assimilation of Jews into French life. This proceeded through a series of highly formal stages: the Assembly of Jewish Notables in 1806, the convening of a “Sanhedrin” in 1807, and the establishment of a consistorial system for the governance of Jewish life in 1808. The rabbinate and the direction of Judaism itself were thus brought into the ambit of the state.
+In France, the Jewish experience was altogether different.⁶ The issue of emancipation had been raised by the Revolution, and Jews became citizens of the new state in 1790–1. Napoleon, however, had a clearly articulated programme for the integration and assimilation of Jews into French life. This proceeded through a series of highly formal stages: the Assembly of Jewish Notables in 1806, the convening of a “Sanhedrin” in 1807, and the establishment of a consistorial system for the governance of Jewish life in 1808. The rabbinate and the direction of Judaism itself were thus brought into the ambit of the state.
 
 footnotes:
-⁶ For recent studies see Ilan Greilshammer, “Challenges to the Institutions of the Jewish Community of France during the Nineteenth and Twentieth Centuries,” in Stuart Cohen and Eliezer Don-Yehiya (eds.), Conflict and Consensus in Jewish Political Life
+⁶ For recent studies see Ilan Greilshammer, “Challenges to the Institutions of the Jewish Community of France during the Nineteenth and Twentieth Centuries,” in Stuart Cohen and Eliezer Don-Yehiya (eds.), Conflict and Consensus in Jewish Political Life (Ramat Gan: Bar-Ilan University Press, 1986), 31–60; Dominique Schnapper, “The Jews and Political Modernity in France,” in S. N. Eisenstadt (ed.), Patterns of Modernity, vol. i: The West (London: Frances Pinter, 1987), 157–71; Graetz, “The History of an Estrangement.”
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 10
@@ -2118,10 +2118,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/11](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/11)
 
 
-English and French Jewry, in their different ways, thus succeeded in confronting modernity without the sharp ideological wars that marked the communities of Germany and Hungary in the nineteenth century. This is not to deny that there was a continuing Anglo-Jewish debate during the nineteenth century about the demands and price of emancipation, that non-Jews occasionally questioned whether Jews could ever become fully integrated, and that Jews questioned whether they wished to be. But for the most part the debate was mild, and most Anglo-Jews were untouched by it.⁸, 20 (1964), 113–43; id., *Post-Emancipation Jewry: The Anglo-Jewish Experience,* The Seventh Sacks Lecture (Oxford: Oxford Centre for Postgraduate Hebrew Studies, 1980). The Orthodox programme of aesthetic modifications alongside a loyal adherence to halakhah – innovation in style but not in substance – was strikingly similar to that undertaken by Samson Raphael Hirsch in his early years. Hirsch himself had been a candidate for the English chief rabbinate in 1844, and the man who was appointed, Nathan Marcus Adler, had been his predecessor at Oldenburg. But the social environment was different. In England and France, Jewish institutions were not fragmented by the struggle for emancipation. The pressures which in Germany gave birth to radical Reform were here less sharp and less disruptive of religious continuity.
+English and French Jewry, in their different ways, thus succeeded in confronting modernity without the sharp ideological wars that marked the communities of Germany and Hungary in the nineteenth century. This is not to deny that there was a continuing Anglo-Jewish debate during the nineteenth century about the demands and price of emancipation, that non-Jews occasionally questioned whether Jews could ever become fully integrated, and that Jews questioned whether they wished to be. But for the most part the debate was mild, and most Anglo-Jews were untouched by it.⁸ The Orthodox programme of aesthetic modifications alongside a loyal adherence to halakhah – innovation in style but not in substance – was strikingly similar to that undertaken by Samson Raphael Hirsch in his early years. Hirsch himself had been a candidate for the English chief rabbinate in 1844, and the man who was appointed, Nathan Marcus Adler, had been his predecessor at Oldenburg. But the social environment was different. In England and France, Jewish institutions were not fragmented by the struggle for emancipation. The pressures which in Germany gave birth to radical Reform were here less sharp and less disruptive of religious continuity.
 
 footnotes:
-⁸ See Israel Finestein, “Anglo-Jewish Opinion during the Struggle for Emancipation,” Transactions of the Jewish Historical Society of England
+⁸ See Israel Finestein, “Anglo-Jewish Opinion during the Struggle for Emancipation,” Transactions of the Jewish Historical Society of England, 20 (1964), 113–43; id., Post-Emancipation Jewry: The Anglo-Jewish Experience, The Seventh Sacks Lecture (Oxford: Oxford Centre for Postgraduate Hebrew Studies, 1980).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 12
@@ -2129,10 +2129,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/12](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/12)
 
 
-Adjectival Judaism, the division of the community into denominations, was for the most part avoided. The necessary adjustments could be made within the boundaries of halakhah by Orthodoxy itself. As Robert Liberles summarizes it, “the Jewish establishment responded to emancipation in time to avoid a serious religious schism. This meant that until the arrival of East European immigrants around the turn of the century, the religious institutions of England and France represented neither Neo-Orthodoxy nor old Orthodoxy, but simply Jews and Judaism.”⁹, 230.
+Adjectival Judaism, the division of the community into denominations, was for the most part avoided. The necessary adjustments could be made within the boundaries of halakhah by Orthodoxy itself. As Robert Liberles summarizes it, “the Jewish establishment responded to emancipation in time to avoid a serious religious schism. This meant that until the arrival of East European immigrants around the turn of the century, the religious institutions of England and France represented neither Neo-Orthodoxy nor old Orthodoxy, but simply Jews and Judaism.”⁹
 
 footnotes:
-⁹ Liberles, Religious Conflict in Social Context
+⁹ Liberles, Religious Conflict in Social Context, 230.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 13
@@ -2149,13 +2149,13 @@ In Eastern Europe Reform made no significant progress, but for quite different r
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/14](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/14)
 
 
-Ironically, it was the German socialist Moses Hess who, in the 1860s, gave the earliest formulation of this Eastern orientation.¹⁰ (New York: New York University Press, 1985). He was deeply critical of Western Reform as the attempt to deny Judaism’s national component. It sought “to separate the political from the religious element in Judaism.”¹¹, trans. Bloom, Foreword. In so doing it hoped to reduce antisemitism and provide a religious basis for social integration. But it was based on several miscalculations. First, it underestimated the deep roots of German antisemitism. “Because of the Jew-hatred which surrounds him, the German Jew is only too eager to cast aside everything Jewish and to deny his race.” But “even baptism itself does not save him from the nightmare of German Jew-hatred.”¹² Second, it was a self-deception which robbed Jews of national pride and was seen as such by non-Jews. “It is not the old Orthodox Jew, who would rather have his tongue cut out than betray his nationality – but the modern Jew, who denies his nationality, who is being despised.”¹³, trans. from Avineri, *Moses Hess*, 194. Third, it misconceived the very basis of Jewish identity. Judaism is a matter of birth more than faith. The apostate Jew remains a Jew. When Jews pray they do so collectively, on behalf of the entire people. Jewish law functioned to preserve the identity of the people in its dispersions. “First and foremost, Judaism is a nationality.”
+Ironically, it was the German socialist Moses Hess who, in the 1860s, gave the earliest formulation of this Eastern orientation.¹⁰ He was deeply critical of Western Reform as the attempt to deny Judaism’s national component. It sought “to separate the political from the religious element in Judaism.”¹¹ In so doing it hoped to reduce antisemitism and provide a religious basis for social integration. But it was based on several miscalculations. First, it underestimated the deep roots of German antisemitism. “Because of the Jew-hatred which surrounds him, the German Jew is only too eager to cast aside everything Jewish and to deny his race.” But “even baptism itself does not save him from the nightmare of German Jew-hatred.”¹² Second, it was a self-deception which robbed Jews of national pride and was seen as such by non-Jews. “It is not the old Orthodox Jew, who would rather have his tongue cut out than betray his nationality – but the modern Jew, who denies his nationality, who is being despised.”¹³ Third, it misconceived the very basis of Jewish identity. Judaism is a matter of birth more than faith. The apostate Jew remains a Jew. When Jews pray they do so collectively, on behalf of the entire people. Jewish law functioned to preserve the identity of the people in its dispersions. “First and foremost, Judaism is a nationality.”
 
 footnotes:
-¹⁰ For a recent study see Shlomo Avineri, Moses Hess: Prophet of Communism and Zionism
-¹¹ In Hess, Rome and Jerusalem
+¹⁰ For a recent study see Shlomo Avineri, Moses Hess: Prophet of Communism and Zionism (New York: New York University Press, 1985).
+¹¹ In Hess, Rome and Jerusalem, trans. Bloom, Foreword.
 ¹² Ibid., 25.
-¹³ Hess, Rome and Jerusalem
+¹³ Hess, Rome and Jerusalem, trans. from Avineri, Moses Hess, 194.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 15
@@ -2193,11 +2193,11 @@ Hess was ahead of his time. It was not until the Russian pogroms of 1881–3 and
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/18](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/18)
 
 
-In one sense, of course, Hess’s hope was unfulfilled. The secularizing ambitions of the post-Herzl Zionists led to the estrangement of most of Eastern Europe’s religious leaders from the cause, Hasidim among them. But the collectivist strand remained prominent in their thought, despite their often bitter battles with the *maskilim,* proponents of Enlightenment. The great Naftali Zvi Yehuda Berlin (1817–93; known as the Netziv), for example, head of the Volozhin yeshiva, was an active supporter of the Chibbat Zion movement in its early years and urged Orthodox Jews to support settlement in Israel despite the fact that many of the settlers were irreligious Jews.¹⁶ (Jerusalem: Artscroll, 1988). His conception of the Jewish people as “one union” also led him strongly to oppose setting up separatist Orthodox communities – a tendency which he considered “as painful as a dagger in the body of the nation.”¹⁷, i. 42.
+In one sense, of course, Hess’s hope was unfulfilled. The secularizing ambitions of the post-Herzl Zionists led to the estrangement of most of Eastern Europe’s religious leaders from the cause, Hasidim among them. But the collectivist strand remained prominent in their thought, despite their often bitter battles with the *maskilim,* proponents of Enlightenment. The great Naftali Zvi Yehuda Berlin (1817–93; known as the Netziv), for example, head of the Volozhin yeshiva, was an active supporter of the Chibbat Zion movement in its early years and urged Orthodox Jews to support settlement in Israel despite the fact that many of the settlers were irreligious Jews.¹⁶ His conception of the Jewish people as “one union” also led him strongly to oppose setting up separatist Orthodox communities – a tendency which he considered “as painful as a dagger in the body of the nation.”¹⁷
 
 footnotes:
-¹⁶ Rabbi Barukh Halevi Epstein’s biography (1928) has been translated into English by Moshe Dombey, My Uncle, the Netziv
-¹⁷ Meshiv Davar
+¹⁶ Rabbi Barukh Halevi Epstein’s biography (1928) has been translated into English by Moshe Dombey, My Uncle, the Netziv (Jerusalem: Artscroll, 1988).
+¹⁷ Meshiv Davar, i. 42.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 19
@@ -2205,11 +2205,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/19](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/19)
 
 
-Two alumni of the Volozhin yeshiva, Rabbi Isaac Reines and Rabbi Abraham Hacohen Kook, went on to develop the implications of peoplehood in different directions. Reines saw the emergent Zionist movement as a practical solution to several of the most pressing Jewish needs.¹⁸ (Jerusalem: Mosad Harav Kook, 1985). See also Hayyim Z. Reines, “Isaac Jacob Reines,” in Leo Jung (ed.), *Jewish Leaders* *(1750–1940)* (New York: Bloch, 1953), 275–93. In the light of the Russian persecutions of the 1880s it was clear that Jews needed a safe haven away from Europe. A Jewish settlement in Eretz Israel would also be the most effective safeguard against assimilation. And the Zionist movement itself both encouraged and expressed national identity. Peoplehood and Judaism, he argued, were inseparable. “Peoplehood is the main foundation of the faith of Israel. Even when they were dispersed among the nations, Jews were identified as a specific people because of their hope to return to their land. The combination of a specific people with a specific religion is conceivable only when it has a land or the hope of a return to it.”¹⁹, v. 9; quoted in Bat-Yehudah, *Ish Hame’orot*, 87.
+Two alumni of the Volozhin yeshiva, Rabbi Isaac Reines and Rabbi Abraham Hacohen Kook, went on to develop the implications of peoplehood in different directions. Reines saw the emergent Zionist movement as a practical solution to several of the most pressing Jewish needs.¹⁸ In the light of the Russian persecutions of the 1880s it was clear that Jews needed a safe haven away from Europe. A Jewish settlement in Eretz Israel would also be the most effective safeguard against assimilation. And the Zionist movement itself both encouraged and expressed national identity. Peoplehood and Judaism, he argued, were inseparable. “Peoplehood is the main foundation of the faith of Israel. Even when they were dispersed among the nations, Jews were identified as a specific people because of their hope to return to their land. The combination of a specific people with a specific religion is conceivable only when it has a land or the hope of a return to it.”¹⁹
 
 footnotes:
-¹⁸ For a recent study of Reines, see Geulah Bat-Yehudah, Ish Hame’orot
-¹⁹ Isaac Reines, Or Chadash
+¹⁸ For a recent study of Reines, see Geulah Bat-Yehudah, Ish Hame’orot (Jerusalem: Mosad Harav Kook, 1985). See also Hayyim Z. Reines, “Isaac Jacob Reines,” in Leo Jung (ed.), Jewish Leaders (1750–1940) (New York: Bloch, 1953), 275–93.
+¹⁹ Isaac Reines, Or Chadash, v. 9; quoted in Bat-Yehudah, Ish Hame’orot, 87.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 20
@@ -2225,10 +2225,10 @@ Reines radically distinguished the Zionist programme from the metahistorical rel
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/21](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/21)
 
 
-Reines was also one of the few Eastern Europeans to attempt an educational synthesis along the lines of Samson Raphael Hirsch’s *torah im derekh eretz.* He opened a yeshiva in Sventsyany which combined secular with talmudic studies. The project aroused fierce local opposition and had to be abandoned. Twenty years later he revived it in the form of the Torah Veda’at yeshiva in Lida (1905). It was aimed at producing two groups of alumni: rabbis and educated laymen. The former needed sufficient secular education and training in the art of homiletics to command respect in congregations. The latter needed basic secular skills to be qualified for a livelihood, together with deep talmudic grounding. It was an effort to heal the growing rift between the *maskilim* (Jewish advocates of enlightenment) and the religious, and it eventually succeeded in attracting a large student body and a distinguished reputation.²⁰, 25–28.
+Reines was also one of the few Eastern Europeans to attempt an educational synthesis along the lines of Samson Raphael Hirsch’s *torah im derekh eretz.* He opened a yeshiva in Sventsyany which combined secular with talmudic studies. The project aroused fierce local opposition and had to be abandoned. Twenty years later he revived it in the form of the Torah Veda’at yeshiva in Lida (1905). It was aimed at producing two groups of alumni: rabbis and educated laymen. The former needed sufficient secular education and training in the art of homiletics to command respect in congregations. The latter needed basic secular skills to be qualified for a livelihood, together with deep talmudic grounding. It was an effort to heal the growing rift between the *maskilim* (Jewish advocates of enlightenment) and the religious, and it eventually succeeded in attracting a large student body and a distinguished reputation.²⁰
 
 footnotes:
-²⁰ On this project see Lamm, Torah Umadda
+²⁰ On this project see Lamm, Torah Umadda, 25–28.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 22
@@ -2236,10 +2236,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/22](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/22)
 
 
-Reines was a pragmatist; Kook was a mystic.²¹. For him, Jewish unity was more than an ethical commitment and a practical concern. It lay at the heart of his vision of the universe. All things radiated a divine light. Existence in its totality is holy. Evil and error arise only when a part is detached from the whole. All secularly proceeds from the idea of independence; all holiness discloses the sense of interdependence. For a Jew, to be united with God is to be united with the Jewish people. When the Jewish people is united with God, humanity itself is united. The concepts of unity and harmony are thus the axes on which his whole philosophy turns.
+Reines was a pragmatist; Kook was a mystic.²¹ For him, Jewish unity was more than an ethical commitment and a practical concern. It lay at the heart of his vision of the universe. All things radiated a divine light. Existence in its totality is holy. Evil and error arise only when a part is detached from the whole. All secularly proceeds from the idea of independence; all holiness discloses the sense of interdependence. For a Jew, to be united with God is to be united with the Jewish people. When the Jewish people is united with God, humanity itself is united. The concepts of unity and harmony are thus the axes on which his whole philosophy turns.
 
 footnotes:
-²¹ On Kook see Yaron, Mishnato shel Harav Kook
+²¹ On Kook see Yaron, Mishnato shel Harav Kook.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 23
@@ -2247,10 +2247,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/23](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/23)
 
 
-For Kook, secularization and the divisions within the Jewish world were intimately related. Both stemmed from exile, and both would be cured by a return of Jews to their land. If there was something profoundly wrong about secular Zionism, for Kook it was the error of taking the part for the whole, in this case seeing nationalism as an end in itself. But there was also a saving dimension. The Zionist movement was an expression of collective as opposed to individual Jewish identity. And this for Kook was a constitutive element of Jewish spirituality. Criticizing secular Zionism, he added: “Nevertheless it cannot be denied that, with all this, we have here also a great positive force, a deep love for our people, a firm dedication to extend the practical work of rebuilding Eretz Yisrael, to direct the spirit of our generation to draw closer to the land and the nation, in keeping with the historic character of our people.”²² (3 vols.; Jerusalem: Mosad Harav Kook, 1962), ii, no. 427, 79–80.
+For Kook, secularization and the divisions within the Jewish world were intimately related. Both stemmed from exile, and both would be cured by a return of Jews to their land. If there was something profoundly wrong about secular Zionism, for Kook it was the error of taking the part for the whole, in this case seeing nationalism as an end in itself. But there was also a saving dimension. The Zionist movement was an expression of collective as opposed to individual Jewish identity. And this for Kook was a constitutive element of Jewish spirituality. Criticizing secular Zionism, he added: “Nevertheless it cannot be denied that, with all this, we have here also a great positive force, a deep love for our people, a firm dedication to extend the practical work of rebuilding Eretz Yisrael, to direct the spirit of our generation to draw closer to the land and the nation, in keeping with the historic character of our people.”²²
 
 footnotes:
-²² Abraham Isaac Kook, Igerot Harayah
+²² Abraham Isaac Kook, Igerot Harayah (3 vols.; Jerusalem: Mosad Harav Kook, 1962), ii, no. 427, 79–80.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 24
@@ -2258,11 +2258,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/24](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/24)
 
 
-A central theme in the work of Rabbi Kook is that of *teshuvah,* return, understood in its full range of biblical and rabbinic resonances: spiritual return to Torah, geographical return to Eretz Yisrael, and affective return to the Jewish people. “The basic step in *teshuvah* is to attach oneself again to the soul of the people.”²³ (Jerusalem: Yeshivat Or Etzion, 1966), iv, no. 7. In this remark of Kook there is something evocative of the sentence with which Moses Hess began his *Rome and Jerusalem*, the work which marked his conversion from communism to Zionism: “Here I stand again in the midst of my people, after being estranged from it for twenty years, and actively participate in its feasts and fasts, in its memories and hopes, in its inner spiritual struggles and its contacts with the civilized nations of the world.”²⁴, 13. The awakening sense of identification with peoplehood seemed, to Kook, to presage not only a return to the land but ultimately a return to Jewish spirituality.
+A central theme in the work of Rabbi Kook is that of *teshuvah,* return, understood in its full range of biblical and rabbinic resonances: spiritual return to Torah, geographical return to Eretz Yisrael, and affective return to the Jewish people. “The basic step in *teshuvah* is to attach oneself again to the soul of the people.”²³ In this remark of Kook there is something evocative of the sentence with which Moses Hess began his *Rome and Jerusalem*, the work which marked his conversion from communism to Zionism: “Here I stand again in the midst of my people, after being estranged from it for twenty years, and actively participate in its feasts and fasts, in its memories and hopes, in its inner spiritual struggles and its contacts with the civilized nations of the world.”²⁴ The awakening sense of identification with peoplehood seemed, to Kook, to presage not only a return to the land but ultimately a return to Jewish spirituality.
 
 footnotes:
-²³ Id., Orot Hateshuvah
-²⁴ Hess, Rome and Jerusalem
+²³ Id., Orot Hateshuvah (Jerusalem: Yeshivat Or Etzion, 1966), iv, no. 7.
+²⁴ Hess, Rome and Jerusalem, 13.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 25
@@ -2278,10 +2278,10 @@ The prevailing attitudes of secularism and atheism were, he argued, a natural re
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/26](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/26)
 
 
-These were more positive evaluations of Jewish rebellion than had ever been seen before in the rabbinic literature, and could be justified only by Kook’s mysticism and his sense of the dynamic of modern Jewish history. Rebellion was a passing phenomenon, part of the “pangs of cleansing”²⁵ (Jerusalem: Mosad Harav Kook, 1963), 124. that must precede redemption. Eventually it would be absorbed into the renaissance of religious creativity that a return to the holy land would set in motion. “The sounds of song, the majesty of the holy tongue, the beauty of our precious land, which was chosen by God, the ecstasy of heroism and holiness, will return to the mountains of Zion.”²⁶
+These were more positive evaluations of Jewish rebellion than had ever been seen before in the rabbinic literature, and could be justified only by Kook’s mysticism and his sense of the dynamic of modern Jewish history. Rebellion was a passing phenomenon, part of the “pangs of cleansing”²⁵ that must precede redemption. Eventually it would be absorbed into the renaissance of religious creativity that a return to the holy land would set in motion. “The sounds of song, the majesty of the holy tongue, the beauty of our precious land, which was chosen by God, the ecstasy of heroism and holiness, will return to the mountains of Zion.”²⁶
 
 footnotes:
-²⁵ Abraham Isaac Kook, Orot
+²⁵ Abraham Isaac Kook, Orot (Jerusalem: Mosad Harav Kook, 1963), 124.
 ²⁶ Ibid., 134.
 
 
@@ -2291,10 +2291,10 @@ footnotes:
 
 
 **EAST EUROPEAN ECHOES**
-For Reines and Kook, the theme of peoplehood was primarily linked to the efforts of Jews to re-establish a Jewish settlement in Zion. But it had other dimensions and could be taken in different directions. One of these lay in the mysticism of the group of Hasidim known as Lubavitch or Chabad. Its first leader or *rebbe,* Rabbi Shneur Zalman of Lyady (1745–1813), had developed the mystical implications of the command “You shall love your neighbour as yourself.” In the physical domain there was division; in the spirit there was unity. Jews were distinct as bodies, but they had a collective soul. “Your neighbour” *was,* in this sense, “yourself.” Jews were therefore bound by a mutual love that underlay the apparently confrontational commands to rebuke the wrongdoer and hate evil. Jewish unity was a counterpart of, and embraced by, the unity of God.²⁷, i. 32.
+For Reines and Kook, the theme of peoplehood was primarily linked to the efforts of Jews to re-establish a Jewish settlement in Zion. But it had other dimensions and could be taken in different directions. One of these lay in the mysticism of the group of Hasidim known as Lubavitch or Chabad. Its first leader or *rebbe,* Rabbi Shneur Zalman of Lyady (1745–1813), had developed the mystical implications of the command “You shall love your neighbour as yourself.” In the physical domain there was division; in the spirit there was unity. Jews were distinct as bodies, but they had a collective soul. “Your neighbour” *was,* in this sense, “yourself.” Jews were therefore bound by a mutual love that underlay the apparently confrontational commands to rebuke the wrongdoer and hate evil. Jewish unity was a counterpart of, and embraced by, the unity of God.²⁷
 
 footnotes:
-²⁷ Tanya
+²⁷ Tanya, i. 32.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 28
@@ -2302,11 +2302,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/28](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/28)
 
 
-These themes were developed by the *rebbe* of Chabad, Rabbi Menachem Mendel Schneerson, into a practical programme of worldwide outreach to alienated Jews.²⁸, 139–60. Jews are, for Chabad as for Judah Halevi in the Middle Ages, qualitatively different from non- Jews.²⁹, i. I; Judah Halevi, *Kuzari*, i. 103, 115. The difference lies not so much in what Jews do, or what they are called on to do, as in what they are. Their souls have a different structure. This has immediate practical implications. Even the most estranged Jew possesses an intrinsic holiness. The Jewish imperative is to disclose this holiness by removing the “husks” which conceal it. Chabad can therefore regard the non- or anti-religious lifestyle of alienated Jews as a superficial phenomenon, unrelated to the essence of character. Using the early Hasidic metaphor that the souls of Jews are like the letters of a Torah scroll (and a Torah scroll which has a letter missing or erased is invalid), it sees its task as restoring all Jews to their religious heritage so that the congregation of Israel once again regains its essential completeness.
+These themes were developed by the *rebbe* of Chabad, Rabbi Menachem Mendel Schneerson, into a practical programme of worldwide outreach to alienated Jews.²⁸ Jews are, for Chabad as for Judah Halevi in the Middle Ages, qualitatively different from non- Jews.²⁹ The difference lies not so much in what Jews do, or what they are called on to do, as in what they are. Their souls have a different structure. This has immediate practical implications. Even the most estranged Jew possesses an intrinsic holiness. The Jewish imperative is to disclose this holiness by removing the “husks” which conceal it. Chabad can therefore regard the non- or anti-religious lifestyle of alienated Jews as a superficial phenomenon, unrelated to the essence of character. Using the early Hasidic metaphor that the souls of Jews are like the letters of a Torah scroll (and a Torah scroll which has a letter missing or erased is invalid), it sees its task as restoring all Jews to their religious heritage so that the congregation of Israel once again regains its essential completeness.
 
 footnotes:
-²⁸ For a study of Lubavitch’s work among one particular group of estranged Jews – Israeli emigrants living in New York – see Shokeid, Children of Circumstances
-²⁹ Tanya
+²⁸ For a study of Lubavitch’s work among one particular group of estranged Jews – Israeli emigrants living in New York – see Shokeid, Children of Circumstances, 139–60.
+²⁹ Tanya, i. I; Judah Halevi, Kuzari, i. 103, 115.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 29
@@ -2314,11 +2314,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/29](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/29)
 
 
-This is an apolitical religious programme³⁰ which has made Chabad unique in the modern Jewish world in the intensity and scope of its efforts to bring about religious return. The State of Israel as such does not figure centrally in its thought, which explains the apparent contradiction between its positive commitment to Israel as a Jewish home – something that has aroused the violent opposition of the anti-Zionist Hasidic group, Satmar – and its denial of redemptive significance to the state. At one time, indeed, Chabad – in the form of its fifth *rebbe*, Rabbi Shalom Baer Schneersohn (1866–1920) – expressed strong opposition to the secularizing aims of the Zionist movement, a critique shared by most of the East European Torah leadership of the early twentieth century.³¹ (London: Hamadfis, 1958), 179–244. Chabad shares with Rabbi Reines the clear distinction between the political and pragmatic forces that shape the Jewish presence in Israel and the quite different spiritual forces that govern the dynamic from exile to redemption. Unlike Reines, its primary concern is with the latter.
+This is an apolitical religious programme³⁰ which has made Chabad unique in the modern Jewish world in the intensity and scope of its efforts to bring about religious return. The State of Israel as such does not figure centrally in its thought, which explains the apparent contradiction between its positive commitment to Israel as a Jewish home – something that has aroused the violent opposition of the anti-Zionist Hasidic group, Satmar – and its denial of redemptive significance to the state. At one time, indeed, Chabad – in the form of its fifth *rebbe*, Rabbi Shalom Baer Schneersohn (1866–1920) – expressed strong opposition to the secularizing aims of the Zionist movement, a critique shared by most of the East European Torah leadership of the early twentieth century.³¹ Chabad shares with Rabbi Reines the clear distinction between the political and pragmatic forces that shape the Jewish presence in Israel and the quite different spiritual forces that govern the dynamic from exile to redemption. Unlike Reines, its primary concern is with the latter.
 
 footnotes:
 ³⁰ To be sure, in recent years the Lubavitch movement has been actively and controversially involved in Israeli politics. This involvement dismayed many of its supporters, and has been followed by the more usual pattern of detachment.
-³¹ See I. Domb, The Transformation: The Case of the Neturei Karta
+³¹ See I. Domb, The Transformation: The Case of the Neturei Karta (London: Hamadfis, 1958), 179–244.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 30
@@ -2326,10 +2326,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/30](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/30)
 
 
-A quite different approach to peoplehood characterized the thought of Rabbi Chaim Hirschensohn (1857–1935).³² (Jerusalem: Magnes Press, 1978). Hirschensohn was the son of an East European rabbi who had been, with Rabbi Zvi Hirsch Kalischer and Rabbi Elijah Guttmacher, one of the early supporters of the movement for Jewish settlement in Eretz Israel. He had moved to Safed in 1848, where Chaim was born. Chaim’s sympathetic involvement with secular aspects of Zionist renewal brought him – as it did his contemporary, Rabbi Kook – into conflict with the traditionalists of the old *yishuv,* and in 1904 he left for America, where he served as a rabbi.
+A quite different approach to peoplehood characterized the thought of Rabbi Chaim Hirschensohn (1857–1935).³² Hirschensohn was the son of an East European rabbi who had been, with Rabbi Zvi Hirsch Kalischer and Rabbi Elijah Guttmacher, one of the early supporters of the movement for Jewish settlement in Eretz Israel. He had moved to Safed in 1848, where Chaim was born. Chaim’s sympathetic involvement with secular aspects of Zionist renewal brought him – as it did his contemporary, Rabbi Kook – into conflict with the traditionalists of the old *yishuv,* and in 1904 he left for America, where he served as a rabbi.
 
 footnotes:
-³² On Hirschensohn see Eliezer Schweid, Demokratiah Vehalakhah
+³² On Hirschensohn see Eliezer Schweid, Demokratiah Vehalakhah (Jerusalem: Magnes Press, 1978).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 31
@@ -2345,10 +2345,10 @@ Initially he had shared the assumption of both Reines and Kook that the secular 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/32](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/32)
 
 
-He noted a fundamental asymmetry between the outlook of the religious and non-religious Jew. For the former, he argued, religion was inseparable from peoplehood. But for the latter, peoplehood was separable from religion. The religious must therefore work for the promotion of Torah within the Jewish people, but they must recognize that the sense of peoplehood itself – even secularized – was a positive value. That sense persisted in all Jews who had not deliberately abandoned their identity or totally assimilated. “The religion of Israel is national, but the nationality of Israel is not exclusively religious.”³³ (6 vols.; St. Louis, MO: Moirester Printing Co., 1919–28), iv. 244. Rabbi Hirschensohn draws from the prophetic literature, in the spirit of Maimonides’ moving *Epistle on Martyrdom,* to argue that even when the majority of Israel were idolaters, they were still called “the people of God”: a sinning nation, but a nation none the less. The Jewish people without Judaism was impoverished, living a spiritual death, but it remained the Jewish people. And since Judaism was essentially national, religion must drive the Jew to identify with his people, even if identifying with his people did not drive the Jew to Judaism.
+He noted a fundamental asymmetry between the outlook of the religious and non-religious Jew. For the former, he argued, religion was inseparable from peoplehood. But for the latter, peoplehood was separable from religion. The religious must therefore work for the promotion of Torah within the Jewish people, but they must recognize that the sense of peoplehood itself – even secularized – was a positive value. That sense persisted in all Jews who had not deliberately abandoned their identity or totally assimilated. “The religion of Israel is national, but the nationality of Israel is not exclusively religious.”³³ Rabbi Hirschensohn draws from the prophetic literature, in the spirit of Maimonides’ moving *Epistle on Martyrdom,* to argue that even when the majority of Israel were idolaters, they were still called “the people of God”: a sinning nation, but a nation none the less. The Jewish people without Judaism was impoverished, living a spiritual death, but it remained the Jewish people. And since Judaism was essentially national, religion must drive the Jew to identify with his people, even if identifying with his people did not drive the Jew to Judaism.
 
 footnotes:
-³³ Chayyim Hirschensohn, Malki Bakodesh.
+³³ Chayyim Hirschensohn, Malki Bakodesh. (6 vols.; St. Louis, MO: Moirester Printing Co., 1919–28), iv. 244.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 33
@@ -2376,10 +2376,10 @@ Rabbi Hirschensohn, who died in the same year as Rabbi Kook, did not live to see
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/35](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/35)
 
 
-The clearest theological definition of this mood was given by Rabbi Joseph Baer Soloveitchik in his essay “Kol Dodi Dofek.”³⁶, 9–56. Jews are, he argues, united by two covenants, the *berit goral* and the *berit ye’ud,* respectively the covenants of history and of destiny. The former was born in the shared historical experience of the exodus from Egypt. The latter was forged in the revelation of Torah at Sinai. The *berit goral* has four components: the sense Jews have of sharing a history; their collective emotional involvement in Jewish suffering; their mutual responsibility; and their collective action to improve the material situation of Jews. The concept of a *berit goral*, which has some affinities with Rabbi Hirschensohn’s idea of a national covenant, is an attempt to give religious dignity to the secular fact of peoplehood as it has emerged in twentieth-century Jewish history.
+The clearest theological definition of this mood was given by Rabbi Joseph Baer Soloveitchik in his essay “Kol Dodi Dofek.”³⁶ Jews are, he argues, united by two covenants, the *berit goral* and the *berit ye’ud,* respectively the covenants of history and of destiny. The former was born in the shared historical experience of the exodus from Egypt. The latter was forged in the revelation of Torah at Sinai. The *berit goral* has four components: the sense Jews have of sharing a history; their collective emotional involvement in Jewish suffering; their mutual responsibility; and their collective action to improve the material situation of Jews. The concept of a *berit goral*, which has some affinities with Rabbi Hirschensohn’s idea of a national covenant, is an attempt to give religious dignity to the secular fact of peoplehood as it has emerged in twentieth-century Jewish history.
 
 footnotes:
-³⁶ Soloveitchik, Divrei Hagut Veha’arakhah
+³⁶ Soloveitchik, Divrei Hagut Veha’arakhah, 9–56.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 36
@@ -2387,12 +2387,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/36](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/36)
 
 
-Joseph Soloveitchik is, in this respect, a distinctively East European figure, drawing both on his memories of his grandfather, Rabbi Chayyim Soloveichik of Brisk,³⁷, trans. Lawrence Kaplan (Philadelphia: JPS, 1983), 90. and on ideas borrowed from Chabad mysticism. Like Kook and Hirschensohn before him, Soloveitchik is pained by the phenomenon of an Orthodoxy in which the idea of kinship with all Jews is in eclipse. He tells of the moment in his youth when he first became aware of it, when “a famous German rabbi, fully observant, let slip the remark...that he had more in common with a German than he had with an irreligious Polish Jew.”³⁸ (Jerusalem: Tal Orot, 1974), 94. Such an attitude, he argues, at its most basic level is contradicted by history. What the rabbi and the irreligious Polish Jew had in common was Hitler’s hatred. But it is not history alone that enforces the *berit goral.* Faith in *keneset Yisrael,* the collective entity of Israel, is an essential component of Jewish belief, dramatically symbolized in Jewish law by the sacrifice brought by the High Priest on the Day of Atonement which atones collectively for the whole people. Accordingly, “a Jew who has lost faith in *keneset Yisrael,* even though he may personally sanctify and purify himself by being strict in his observance of the precepts and by assuming prohibitions upon himself – such a Jew is incorrigible and is totally unfit to join in the Day of Atonement which encompasses the whole of *keneset Yisrael*, in all its components and all its generations.”³⁹, ed. P. Peli (Jerusalem: WZO, 1974), 98.
+Joseph Soloveitchik is, in this respect, a distinctively East European figure, drawing both on his memories of his grandfather, Rabbi Chayyim Soloveichik of Brisk,³⁷ and on ideas borrowed from Chabad mysticism. Like Kook and Hirschensohn before him, Soloveitchik is pained by the phenomenon of an Orthodoxy in which the idea of kinship with all Jews is in eclipse. He tells of the moment in his youth when he first became aware of it, when “a famous German rabbi, fully observant, let slip the remark...that he had more in common with a German than he had with an irreligious Polish Jew.”³⁸ Such an attitude, he argues, at its most basic level is contradicted by history. What the rabbi and the irreligious Polish Jew had in common was Hitler’s hatred. But it is not history alone that enforces the *berit goral.* Faith in *keneset Yisrael,* the collective entity of Israel, is an essential component of Jewish belief, dramatically symbolized in Jewish law by the sacrifice brought by the High Priest on the Day of Atonement which atones collectively for the whole people. Accordingly, “a Jew who has lost faith in *keneset Yisrael,* even though he may personally sanctify and purify himself by being strict in his observance of the precepts and by assuming prohibitions upon himself – such a Jew is incorrigible and is totally unfit to join in the Day of Atonement which encompasses the whole of *keneset Yisrael*, in all its components and all its generations.”³⁹
 
 footnotes:
-³⁷ See id., Halakhic Man
-³⁸ Id., Chamesh Derashot
-³⁹ Id., Al Hateshuvah
+³⁷ See id., Halakhic Man, trans. Lawrence Kaplan (Philadelphia: JPS, 1983), 90.
+³⁸ Id., Chamesh Derashot (Jerusalem: Tal Orot, 1974), 94.
+³⁹ Id., Al Hateshuvah, ed. P. Peli (Jerusalem: WZO, 1974), 98.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 37
@@ -2433,10 +2433,10 @@ The movement for Reform – or Neology, as it was then called – was initially 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/41](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/41)
 
 
-A similar process occurred throughout Germany.⁴⁰; Schwab, *The History of Orthodox Jewry in Germany*. As in Hungary, the initial impetus for Jewish communal unity came from outside, as a governmental administrative convenience. In Frankfurt, for example, the senate passed a law in 1864 removing all extant limitations on the political rights of its Jewish citizens, with one exception: that Jews were still required to hold membership in the Jewish community, which bore the responsibility for providing for their health-care, education, and religious facilities. The problem arose where Reform was in a majority on the community council and insisted on imposing halakhically unacceptable innovations on the Orthodox minority.
+A similar process occurred throughout Germany.⁴⁰ As in Hungary, the initial impetus for Jewish communal unity came from outside, as a governmental administrative convenience. In Frankfurt, for example, the senate passed a law in 1864 removing all extant limitations on the political rights of its Jewish citizens, with one exception: that Jews were still required to hold membership in the Jewish community, which bore the responsibility for providing for their health-care, education, and religious facilities. The problem arose where Reform was in a majority on the community council and insisted on imposing halakhically unacceptable innovations on the Orthodox minority.
 
 footnotes:
-⁴⁰ On secession in German Jewry see Liberles, Religious Conflict in Social Context
+⁴⁰ On secession in German Jewry see Liberles, Religious Conflict in Social Context; Schwab, The History of Orthodox Jewry in Germany.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 42
@@ -2444,10 +2444,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/42](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/42)
 
 
-In 1869, twenty-five Orthodox members of the Baden community broke away from the community board, the Oberrat, after the majority had voted to introduce organ music into the Sabbath services. The government upheld the legality of the action. Samson Raphael Hirsch, in Frankfurt, was quick to defend the secessionists against the charge of divisiveness. “Religious unity,” he wrote, “has not existed for some time and wherever it is missing, the enforced unity of the community...is nothing but an empty, meaningless form.”⁴¹, 202. It was clear that he was preparing to take similar action himself in Frankfurt.
+In 1869, twenty-five Orthodox members of the Baden community broke away from the community board, the Oberrat, after the majority had voted to introduce organ music into the Sabbath services. The government upheld the legality of the action. Samson Raphael Hirsch, in Frankfurt, was quick to defend the secessionists against the charge of divisiveness. “Religious unity,” he wrote, “has not existed for some time and wherever it is missing, the enforced unity of the community...is nothing but an empty, meaningless form.”⁴¹ It was clear that he was preparing to take similar action himself in Frankfurt.
 
 footnotes:
-⁴¹ Liberles, Religious Conflict in Social Context
+⁴¹ Liberles, Religious Conflict in Social Context, 202.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 43
@@ -2471,10 +2471,10 @@ Hirsch remained implacable, and Germany’s leading talmudist, Rabbi Seligmann B
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/45](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/45)
 
 
-Frankfurt, like Hungarian Orthodoxy, was now divided in two. The rabbi of the new non-separatist Orthodox community was a distinguished talmudist, Rabbi Marcus Horovitz (1844–1910).⁴², 261–72. Hirsch’s own position, initially opposed to that of Rabbi Sofer in Hungary, was now launched on a path of convergence. As we saw in the last chapter, this occurred in the next generation in the person of Rabbi Solomon Breuer, Hirsch’s son-in-law and successor and a student of Rabbi Abraham Sofer. Breuer was a participant in the formation of Agudat Yisrael, which in bringing together Orthodox rabbinic leadership from across Europe sought at the same time to exclude non-secessionist (*Gemeinde*) rabbis and those associated with Mizrachi.
+Frankfurt, like Hungarian Orthodoxy, was now divided in two. The rabbi of the new non-separatist Orthodox community was a distinguished talmudist, Rabbi Marcus Horovitz (1844–1910).⁴² Hirsch’s own position, initially opposed to that of Rabbi Sofer in Hungary, was now launched on a path of convergence. As we saw in the last chapter, this occurred in the next generation in the person of Rabbi Solomon Breuer, Hirsch’s son-in-law and successor and a student of Rabbi Abraham Sofer. Breuer was a participant in the formation of Agudat Yisrael, which in bringing together Orthodox rabbinic leadership from across Europe sought at the same time to exclude non-secessionist (*Gemeinde*) rabbis and those associated with Mizrachi.
 
 footnotes:
-⁴² On Horovitz see Isaac Heinemann, “Marcus Horovitz,” in Jung (ed.), Jewish Leaders
+⁴² On Horovitz see Isaac Heinemann, “Marcus Horovitz,” in Jung (ed.), Jewish Leaders, 261–72.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 46
@@ -2482,10 +2482,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/46](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/46)
 
 
-The issue of secession had been, except for Samson Raphael Hirsch, a matter not of principle but of practical politics. Seligmann Bamberger, who opposed secession in Frankfurt, supported it in Karlsruhe, Vienna, and Wiesbaden. Another leader of German Orthodoxy, Rabbi Azriel Hildesheimer, said of it, “It has caused me many sleepless nights in which I have shed many tears.”⁴³ (New York: Bloch, 1958), 227. It arose when two factors were present: a government attempt to impose a unified Jewish communal structure, and an intransigent Reform majority. For the most part, Orthodox leaders of the nineteenth century in principle preferred communal unity, and abandoned it only when halakhic integrity made it impossible in practice. But a half-century later, largely through the efforts of Isaac Breuer, Solomon’s son, it had been elevated to the status of a fundamental shibboleth. Orthodoxy was now divided between those for whom concerted action sanctioned working with Jews who did not share their views, and those for whom such joint efforts represented a fundamental compromise of halakhic integrity.
+The issue of secession had been, except for Samson Raphael Hirsch, a matter not of principle but of practical politics. Seligmann Bamberger, who opposed secession in Frankfurt, supported it in Karlsruhe, Vienna, and Wiesbaden. Another leader of German Orthodoxy, Rabbi Azriel Hildesheimer, said of it, “It has caused me many sleepless nights in which I have shed many tears.”⁴³ It arose when two factors were present: a government attempt to impose a unified Jewish communal structure, and an intransigent Reform majority. For the most part, Orthodox leaders of the nineteenth century in principle preferred communal unity, and abandoned it only when halakhic integrity made it impossible in practice. But a half-century later, largely through the efforts of Isaac Breuer, Solomon’s son, it had been elevated to the status of a fundamental shibboleth. Orthodoxy was now divided between those for whom concerted action sanctioned working with Jews who did not share their views, and those for whom such joint efforts represented a fundamental compromise of halakhic integrity.
 
 footnotes:
-⁴³ I. Unna, “Esriel Hildesheimer,” in Leo Jung (ed.), Guardians of our Faith
+⁴³ I. Unna, “Esriel Hildesheimer,” in Leo Jung (ed.), Guardians of our Faith (New York: Bloch, 1958), 227.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 47
@@ -2493,10 +2493,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/47](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/47)
 
 
-As with the debates over Zionism and *torah im derekh eretz,* the ground shared by all sides of the argument was substantial. All agreed on the non-negotiability of halakhah in any collective undertaking. All agreed that Reform on the one hand, secular Zionism on the other, were categorical breaches with traditional Judaism on which no legitimation could be conferred. The pain we discern in the writings of Kook at the conduct of the rebels he undertook to defend is no less than that of Moses Sofer or Samson Raphael Hirsch, who chose the path of disassociation. Nor was there, among the secessionists, a retreat from the principle of Jewish unity. The question was in part strategic, in part empirical, in part a matter of priority. Did isolation or communal involvement better promise the achievement of Torah goals? Was Jewish unity obtainable or irretrievably lost? And which took priority: the strengthening of Orthodoxy as a group or the Jewish people as a whole? In part, too, one can sense a difference of temperaments between Rabbi Kook, the poet and peacemaker, and Samson Raphael Hirsch, who had identified, as a child, with the figures of Pinchas and Elijah, the two biblical zealots who had fought to defend the faith.⁴⁴, 124–33.
+As with the debates over Zionism and *torah im derekh eretz,* the ground shared by all sides of the argument was substantial. All agreed on the non-negotiability of halakhah in any collective undertaking. All agreed that Reform on the one hand, secular Zionism on the other, were categorical breaches with traditional Judaism on which no legitimation could be conferred. The pain we discern in the writings of Kook at the conduct of the rebels he undertook to defend is no less than that of Moses Sofer or Samson Raphael Hirsch, who chose the path of disassociation. Nor was there, among the secessionists, a retreat from the principle of Jewish unity. The question was in part strategic, in part empirical, in part a matter of priority. Did isolation or communal involvement better promise the achievement of Torah goals? Was Jewish unity obtainable or irretrievably lost? And which took priority: the strengthening of Orthodoxy as a group or the Jewish people as a whole? In part, too, one can sense a difference of temperaments between Rabbi Kook, the poet and peacemaker, and Samson Raphael Hirsch, who had identified, as a child, with the figures of Pinchas and Elijah, the two biblical zealots who had fought to defend the faith.⁴⁴
 
 footnotes:
-⁴⁴ See Liberles, Religious Conflict in Social Context
+⁴⁴ See Liberles, Religious Conflict in Social Context, 124–33.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 48
@@ -2505,12 +2505,12 @@ footnotes:
 
 
 **CONSEQUENCES OF SECESSION**
-Secession revealed, in paradoxical ways, the impact of secularization on Orthodoxy. The opening shot in the Jewish campaign for emancipation had been fired by Moses Mendelssohn. In his *Jerusalem* (1783) he had argued for freedom of religious conscience as the hallmark of the liberal state. Religious affiliation should be the private and voluntary choice of the individual. Mendelssohn’s two severest critics had been Rabbi Moses Sofer and Samson Raphael Hirsch. Sofer had carried on an unceasing battle against the Mendelssohnian projects of translating the Torah into German and developing a philosophical understanding of Judaism.⁴⁵, ed. J. N. Stern (Klausenberg: Friedman and Weinstein, 1929), i. 81a, 113b, 142b. Hirsch, in the *Nineteen Letters*, had accused Mendelssohn of approaching Judaism from outside, through metaphysics and aesthetics, rather than from within its own categories.⁴⁶, 123–25. Yet both Hirsch and the followers of Sofer relied on the Mendelssohnian argument of freedom of conscience in proposing secession. To be forced to associate with a non-traditional Jewish community, they contended, infringed the very liberties on which the modern state was based. Hirsch entitled one of his secessionist pamphlets “The Principle of Freedom of Conscience.”⁴⁷, 68.
+Secession revealed, in paradoxical ways, the impact of secularization on Orthodoxy. The opening shot in the Jewish campaign for emancipation had been fired by Moses Mendelssohn. In his *Jerusalem* (1783) he had argued for freedom of religious conscience as the hallmark of the liberal state. Religious affiliation should be the private and voluntary choice of the individual. Mendelssohn’s two severest critics had been Rabbi Moses Sofer and Samson Raphael Hirsch. Sofer had carried on an unceasing battle against the Mendelssohnian projects of translating the Torah into German and developing a philosophical understanding of Judaism.⁴⁵ Hirsch, in the *Nineteen Letters*, had accused Mendelssohn of approaching Judaism from outside, through metaphysics and aesthetics, rather than from within its own categories.⁴⁶ Yet both Hirsch and the followers of Sofer relied on the Mendelssohnian argument of freedom of conscience in proposing secession. To be forced to associate with a non-traditional Jewish community, they contended, infringed the very liberties on which the modern state was based. Hirsch entitled one of his secessionist pamphlets “The Principle of Freedom of Conscience.”⁴⁷
 
 footnotes:
-⁴⁵ Moses Sofer, Derashot
-⁴⁶ Hirsch, Nineteen Letters
-⁴⁷ See Schwab, The History of Orthodox Jewry in Germany
+⁴⁵ Moses Sofer, Derashot, ed. J. N. Stern (Klausenberg: Friedman and Weinstein, 1929), i. 81a, 113b, 142b.
+⁴⁶ Hirsch, Nineteen Letters, 123–25.
+⁴⁷ See Schwab, The History of Orthodox Jewry in Germany, 68.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 49
@@ -2599,10 +2599,10 @@ Secondly, the Holocaust and the State of Israel have immeasurably deepened the s
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/59](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%204%3B%20Orthodoxy%20and%20Jewish%20Peoplehood/r/59)
 
 
-Thirdly, Jewish destiny is a sustained defiance of history. Nietzsche, a fierce and fateful critic of Judaism, saw the point clearly: “The Jews are the most remarkable nation of world history because, faced with the question of being or not being, they preferred, with a perfectly uncanny conviction, being at any price.… They defined themselves counter to all those conditions under which a nation was previously able to live, was permitted to live – they made of themselves an antithesis to natural conditions.”⁴⁸ and *The Anti-Christ*, trans. R. J. Hollingxdale (London: Penguin, 1968), 134. A century later, having witnessed the consequences of a Nietzschean ethos that placed nature above morality, that Jewish vision remains undimmed. Judaism does not lightly resign itself to historical processes. But the fragmentation of Jewish peoplehood is the result of just such a resignation. It grew out of a shared conviction that in the modern world, Jewish tradition would survive only among a minority of Jews. The non-Orthodox preferred the path of the majority. Orthodoxy chose the way of the minority. But a resignation towards the future is profoundly out of key with traditional Jewish attitudes. Judaism radically distinguishes between fact and value. That secularization is a fact does not entail that it is to be embraced as a value. If it leads to denominationalism and sectarianism, that may itself be a reason to resist the process.
+Thirdly, Jewish destiny is a sustained defiance of history. Nietzsche, a fierce and fateful critic of Judaism, saw the point clearly: “The Jews are the most remarkable nation of world history because, faced with the question of being or not being, they preferred, with a perfectly uncanny conviction, being at any price.… They defined themselves counter to all those conditions under which a nation was previously able to live, was permitted to live – they made of themselves an antithesis to natural conditions.”⁴⁸ A century later, having witnessed the consequences of a Nietzschean ethos that placed nature above morality, that Jewish vision remains undimmed. Judaism does not lightly resign itself to historical processes. But the fragmentation of Jewish peoplehood is the result of just such a resignation. It grew out of a shared conviction that in the modern world, Jewish tradition would survive only among a minority of Jews. The non-Orthodox preferred the path of the majority. Orthodoxy chose the way of the minority. But a resignation towards the future is profoundly out of key with traditional Jewish attitudes. Judaism radically distinguishes between fact and value. That secularization is a fact does not entail that it is to be embraced as a value. If it leads to denominationalism and sectarianism, that may itself be a reason to resist the process.
 
 footnotes:
-⁴⁸ Friedrich Nietzsche, Twilight of the Idols
+⁴⁸ Friedrich Nietzsche, Twilight of the Idols and The Anti-Christ, trans. R. J. Hollingxdale (London: Penguin, 1968), 134.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 4; Orthodoxy and Jewish Peoplehood 60
@@ -2661,10 +2661,10 @@ The past two centuries have therefore been profoundly destructive of the coheren
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/6](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/6)
 
 
-I have had recourse to terminology drawn from the sociology of religion. That terminology sounds strange and not a little alien in a Jewish context, developed as it was from the study of Christianity. But it helps in stating the dilemma with some precision. The key terms have been “church” (for which we used the phrase *keneset Yisrael*), “denomination,” and “sect.” Using Roland Robertson’s cogent analysis, we can see these terms as lying along two axes. The first is the principle of *inclusivity* or *exclusivity.* Does the religious body under review aim to embrace as many members as possible within its ranks, or does it propose high standards of admission, necessarily excluding many? The second is the principle of *unique* or *pluralistic* legitimacy. Does it hold itself to be the only legitimate interpretation of the faith, or merely one of several acceptable options? A “church” is uniquely legitimate and inclusive. A “sect” is uniquely legitimate and exclusive. A “denomination” is pluralistically legitimate and inclusive.¹ (Oxford: Blackwell, 1970). See also John Milton Yinger, *The Scientific Study of Religion* (London: Collier-Macmillan, 1970); Hill, *A Sociology of Religion*.
+I have had recourse to terminology drawn from the sociology of religion. That terminology sounds strange and not a little alien in a Jewish context, developed as it was from the study of Christianity. But it helps in stating the dilemma with some precision. The key terms have been “church” (for which we used the phrase *keneset Yisrael*), “denomination,” and “sect.” Using Roland Robertson’s cogent analysis, we can see these terms as lying along two axes. The first is the principle of *inclusivity* or *exclusivity.* Does the religious body under review aim to embrace as many members as possible within its ranks, or does it propose high standards of admission, necessarily excluding many? The second is the principle of *unique* or *pluralistic* legitimacy. Does it hold itself to be the only legitimate interpretation of the faith, or merely one of several acceptable options? A “church” is uniquely legitimate and inclusive. A “sect” is uniquely legitimate and exclusive. A “denomination” is pluralistically legitimate and inclusive.¹
 
 footnotes:
-¹ Roland Robertson, The Sociological Interpretation of Religion
+¹ Roland Robertson, The Sociological Interpretation of Religion (Oxford: Blackwell, 1970). See also John Milton Yinger, The Scientific Study of Religion (London: Collier-Macmillan, 1970); Hill, A Sociology of Religion.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 7
@@ -2672,12 +2672,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/7](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/7)
 
 
-The dilemma of Jewish modernity is this. Jewish tradition is predicated on the idea of “church,” which is to say, *keneset Yisrael.* It is inclusive of all Jews. To be sure, it was possible to leave Judaism by apostasy, or to join it by conversion. There were exits and entrances, but these were the exceptions, not the rule. There is a line of thought that runs through the Middle Ages which seeks to include even the Jewish apostate within the rule that “though he sins, he remains a Jew.”², 28 (1958), 84–85; id., *Exclusiveness and Tolerance*, 67–81; Aharon Lichtenstein, “Brother Daniel and the Jewish Fraternity,” *Judaism*, 12:3 (1963), 260–80; Blidstein, “Who Is Not a Jew? The Medieval Discussion.” What is more, even Isaac Arama (1420–94), living in Spain at a time of unprecedented Jewish conversions to Christianity, was able to take it as axiomatic that the majority of Jews will remain faithful to their tradition. This for him had the status of natural law. As natural as it is for living things to desire life, so it is for the Jew to desire Judaism.³ (Salonika, 1522) s.v. “Nitzavim.” Arama calls the internalized imperative of the covenant a *chok mutba*, a “natural law” of Jewish character. On Arama and the conversos of Spain see Paul Johnson, *A History of the Jews* (London: Weidenfeld and Nicolson, 1987), 224. Though it is normal for Jewish writers in the Middle Ages to bemoan the “many sins” of their generation, none prior to modernity conceives the possibility that Jewish tradition might be adhered to by only a minority of Jews. Sa’adia Gaon’s axiom, that “Israel is a people only in virtue of its religious laws,” held true.⁴, 3:7. For an English version see S. Rosenblatt’s translation, *The Book of Beliefs and Opinions* (New Haven, CT: Yale University Press, 1948). The laws of Torah might occasionally be as honoured in the breach as in the observance, but there was no doubt that they constituted the basis of peoplehood. Tradition was thus inclusive and uniquely legitimate. It embraced all Jews, and denied the possibility of any alternative basis of identity. Torah was essentially linked to the idea of *keneset Yisrael.*
+The dilemma of Jewish modernity is this. Jewish tradition is predicated on the idea of “church,” which is to say, *keneset Yisrael.* It is inclusive of all Jews. To be sure, it was possible to leave Judaism by apostasy, or to join it by conversion. There were exits and entrances, but these were the exceptions, not the rule. There is a line of thought that runs through the Middle Ages which seeks to include even the Jewish apostate within the rule that “though he sins, he remains a Jew.”² What is more, even Isaac Arama (1420–94), living in Spain at a time of unprecedented Jewish conversions to Christianity, was able to take it as axiomatic that the majority of Jews will remain faithful to their tradition. This for him had the status of natural law. As natural as it is for living things to desire life, so it is for the Jew to desire Judaism.³ Though it is normal for Jewish writers in the Middle Ages to bemoan the “many sins” of their generation, none prior to modernity conceives the possibility that Jewish tradition might be adhered to by only a minority of Jews. Sa’adia Gaon’s axiom, that “Israel is a people only in virtue of its religious laws,” held true.⁴ The laws of Torah might occasionally be as honoured in the breach as in the observance, but there was no doubt that they constituted the basis of peoplehood. Tradition was thus inclusive and uniquely legitimate. It embraced all Jews, and denied the possibility of any alternative basis of identity. Torah was essentially linked to the idea of *keneset Yisrael.*
 
 footnotes:
-² Sanhedrin 44a; Jacob Katz, “Af Al Pi Shechata, Yisrael Hu,” Tarbitz
-³ Akedat Yitzchak
-⁴ Sa’adia Gaon, Emunot Vede’ot
+² Sanhedrin 44a; Jacob Katz, “Af Al Pi Shechata, Yisrael Hu,” Tarbitz, 28 (1958), 84–85; id., Exclusiveness and Tolerance, 67–81; Aharon Lichtenstein, “Brother Daniel and the Jewish Fraternity,” Judaism, 12:3 (1963), 260–80; Blidstein, “Who Is Not a Jew? The Medieval Discussion.”
+³ Akedat Yitzchak (Salonika, 1522) s.v. “Nitzavim.” Arama calls the internalized imperative of the covenant a chok mutba, a “natural law” of Jewish character. On Arama and the conversos of Spain see Paul Johnson, A History of the Jews (London: Weidenfeld and Nicolson, 1987), 224.
+⁴ Sa’adia Gaon, Emunot Vede’ot, 3:7. For an English version see S. Rosenblatt’s translation, The Book of Beliefs and Opinions (New Haven, CT: Yale University Press, 1948).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 8
@@ -2685,10 +2685,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/8](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/8)
 
 
-Judaism cannot be translated without remainder into the language of denominations or sects. It cannot be translated into denominations because, however loosely interpreted, it has dogmas or constitutive beliefs. There were many arguments over Maimonides’ specific formulation of the “Thirteen Principles” of faith, but all parties agreed that there were principles of faith.⁵ (Oxford: Oxford University Press for the Littman Library, 1986). It was precisely over such principles that the great schisms were formed between Pharisees and Sadducees, Jews and Christians, Rabbanites and Karaites. Judaism is not pluralist as between acceptance and non-acceptance of its fundamentals. It cannot accord legitimacy to movements that deny revelation, the binding force of the commandments, or the authority of rabbinic interpretation. It cannot, consistently with its beliefs, accept the validity of Reform and Conservative Judaisms as alternative readings of Torah. Pluralism here founders on the rock of Orthodoxy.
+Judaism cannot be translated without remainder into the language of denominations or sects. It cannot be translated into denominations because, however loosely interpreted, it has dogmas or constitutive beliefs. There were many arguments over Maimonides’ specific formulation of the “Thirteen Principles” of faith, but all parties agreed that there were principles of faith.⁵ It was precisely over such principles that the great schisms were formed between Pharisees and Sadducees, Jews and Christians, Rabbanites and Karaites. Judaism is not pluralist as between acceptance and non-acceptance of its fundamentals. It cannot accord legitimacy to movements that deny revelation, the binding force of the commandments, or the authority of rabbinic interpretation. It cannot, consistently with its beliefs, accept the validity of Reform and Conservative Judaisms as alternative readings of Torah. Pluralism here founders on the rock of Orthodoxy.
 
 footnotes:
-⁵ See Menachem Kellner, Dogma in Medieval Jewish Thought
+⁵ See Menachem Kellner, Dogma in Medieval Jewish Thought (Oxford: Oxford University Press for the Littman Library, 1986).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 9
@@ -2696,13 +2696,13 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/9](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/9)
 
 
-Nor can Judaism be translated into sects. To be sure, its history is punctuated with elite forms of spirituality – sometimes philosophical, sometimes mystical, sometimes pietistic. The most common was the elite of learning, which set the *talmid chakham* (disciple of the wise) against the *am ha’aretz* (common man).⁶ (Jerusalem: Magnes Press, 1975), 630–48. But there were always countervailing tendencies, aimed at preserving the dignity of the non-elite and the integrity of the people as a whole. Jewish taw recognized a distinction between *din* and *lifnim mishurat hadin*, “law” and “beyond the letter of the law,” and Jewish life generalized it. The saint, the mystic, or the philosopher represented exceptional piety, to be admired but not to be prescribed as a universal norm. The Torah was “not given to the ministering angels.”⁷ It was necessarily within the reach of the ordinary Jew. There were exclusive circles of elite piety, but they were not constitutive of Judaism. Rather, they were heroic deviations from the norm. The primary bearer of Jewish identity – halakhah – was addressed to the “majority of the community.”⁸ 2:5. It was *law,* which is to say – as Maimonides noted – the constitution of a people.⁹, ii. 40; iii. 34. One might go beyond the letter of the law, but one might not confuse supererogation with the law itself. Halakhah was inclusive as Judaism itself was inclusive. The exclusivism of secessionist Orthodoxy therefore, though it commends itself as a survival strategy, runs counter to a – perhaps the – basic Jewish value. Sectarianism here founders on the rock of *keneset Yisrael.*
+Nor can Judaism be translated into sects. To be sure, its history is punctuated with elite forms of spirituality – sometimes philosophical, sometimes mystical, sometimes pietistic. The most common was the elite of learning, which set the *talmid chakham* (disciple of the wise) against the *am ha’aretz* (common man).⁶ But there were always countervailing tendencies, aimed at preserving the dignity of the non-elite and the integrity of the people as a whole. Jewish taw recognized a distinction between *din* and *lifnim mishurat hadin*, “law” and “beyond the letter of the law,” and Jewish life generalized it. The saint, the mystic, or the philosopher represented exceptional piety, to be admired but not to be prescribed as a universal norm. The Torah was “not given to the ministering angels.”⁷ It was necessarily within the reach of the ordinary Jew. There were exclusive circles of elite piety, but they were not constitutive of Judaism. Rather, they were heroic deviations from the norm. The primary bearer of Jewish identity – halakhah – was addressed to the “majority of the community.”⁸ It was *law,* which is to say – as Maimonides noted – the constitution of a people.⁹ One might go beyond the letter of the law, but one might not confuse supererogation with the law itself. Halakhah was inclusive as Judaism itself was inclusive. The exclusivism of secessionist Orthodoxy therefore, though it commends itself as a survival strategy, runs counter to a – perhaps the – basic Jewish value. Sectarianism here founders on the rock of *keneset Yisrael.*
 
 footnotes:
-⁶ See E. E. Urbach, The Sages: Their Concepts and Beliefs
+⁶ See E. E. Urbach, The Sages: Their Concepts and Beliefs (Jerusalem: Magnes Press, 1975), 630–48.
 ⁷ Berakhot 25b.
-⁸ Avodah Zarah 36a; Yad, Mamrim
-⁹ See Guide of the Perplexed
+⁸ Avodah Zarah 36a; Yad, Mamrim 2:5.
+⁹ See Guide of the Perplexed, ii. 40; iii. 34.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 10
@@ -2743,11 +2743,11 @@ The community of faith shares a language. Because it shares a language, it can h
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/14](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/14)
 
 
-Because there was essential agreement on the rules that constituted the language of faith, conversation and argument were not only possible; they celebrated the fact of shared language. The Christian spokesmen at the Barcelona Disputation of 1263 were frankly astonished at the ease with which Nachmanides, the Jewish representative, took issue with some of the classic rabbinic texts on the subject of the messianic age. Nachmanides patiently explained to them the difference between *halakhah* and *aggadah*, law and exegesis. Law was binding. So too was belief in the fundamentals. But there were areas of interpretation where argument was open-ended.¹⁰, vol. i, ed. C. D. Chavel (Jerusalem: Mosad Harav Kook, 1964), 308. An English version can be found in Hyam Maccoby, *Judaism on Trial: Jewish-Christian Disputations in the Middle Ages* (London: Associated Universities Presses for the Littman Library, 1982), 115–16. See the notes of Chavel and Maccoby, ad loc. See also in this context Marvin Fox, “Nahmanides on the Status of Aggadot: Perspectives on the Disputation at Barcelona, 1263,” *Journal of Jewish Studies*, II:I (1989), 95–109. That the messiah would come, all Jews believed. But as to how and when, there was no normative Jewish view.¹¹ 12:2.
+Because there was essential agreement on the rules that constituted the language of faith, conversation and argument were not only possible; they celebrated the fact of shared language. The Christian spokesmen at the Barcelona Disputation of 1263 were frankly astonished at the ease with which Nachmanides, the Jewish representative, took issue with some of the classic rabbinic texts on the subject of the messianic age. Nachmanides patiently explained to them the difference between *halakhah* and *aggadah*, law and exegesis. Law was binding. So too was belief in the fundamentals. But there were areas of interpretation where argument was open-ended.¹⁰ That the messiah would come, all Jews believed. But as to how and when, there was no normative Jewish view.¹¹
 
 footnotes:
-¹⁰ Kitvei Ramban
-¹¹ So Maimonides rules in Yad, Melakhim
+¹⁰ Kitvei Ramban, vol. i, ed. C. D. Chavel (Jerusalem: Mosad Harav Kook, 1964), 308. An English version can be found in Hyam Maccoby, Judaism on Trial: Jewish-Christian Disputations in the Middle Ages (London: Associated Universities Presses for the Littman Library, 1982), 115–16. See the notes of Chavel and Maccoby, ad loc. See also in this context Marvin Fox, “Nahmanides on the Status of Aggadot: Perspectives on the Disputation at Barcelona, 1263,” Journal of Jewish Studies, II:I (1989), 95–109.
+¹¹ So Maimonides rules in Yad, Melakhim 12:2.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 15
@@ -2763,11 +2763,11 @@ In terms of the analogy I have been drawing, belief in the messianic age was one
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/16](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/16)
 
 
-This distinction was not unique to Nachmanides. In one form or another it was shared by all the medieval thinkers. Maimonides, both in his law-code and in his philosophical writings, feels free to provide explanations of Jewish law other than those expounded in the classic rabbinic texts.¹² [1767] (New York: Bet Hasefer, 1974), 182 (*Kelalei Harambam*, rule 4). Rashbam and Ibn Ezra were the most conspicuous examples of a general tendency among the biblical commentators to give interpretations which conflicted with midrashic tradition.¹³ (Jerusalem: Magnes Press, 1975). See also the speculation of David Weiss Halivni, *Midrash, Mishnah, and Gemara* (Cambridge, MA: Harvard University Press, 1986), 105–16, who suggests that “medieval exegesis is...another manifestation of an abiding concern for explaining and justifying the law.” Commentators such as Rashbam, Halivni argues, believed that studying the plain sense of the text was part of the command of Torah study, even where it conflicted with the accepted halakhic interpretation. The explanation is intriguing, but it is more likely that this kind of exegesis grew out of the challenge of Karaite and Christian polemics against rabbinic readings of the text. Rashi, perhaps the most traditional of the medieval commentators, does likewise at a number of points. There are, he says, midrashic interpretations, but the plain sense of the text is otherwise.¹⁴ Nachmanides’ own work in this respect is stunning in its sophistication. In his Bible commentary he will cite the rabbinic tradition, together with Rashi’s understanding of it, defend it, provide alternative interpretations at the level of plain sense, and then allude to mystical dimensions of the same words. Reading Nachmanides is an object-lesson in seeing a text from multiple perspectives – first traditionally, then historically, then mystically.
+This distinction was not unique to Nachmanides. In one form or another it was shared by all the medieval thinkers. Maimonides, both in his law-code and in his philosophical writings, feels free to provide explanations of Jewish law other than those expounded in the classic rabbinic texts.¹² Rashbam and Ibn Ezra were the most conspicuous examples of a general tendency among the biblical commentators to give interpretations which conflicted with midrashic tradition.¹³ Rashi, perhaps the most traditional of the medieval commentators, does likewise at a number of points. There are, he says, midrashic interpretations, but the plain sense of the text is otherwise.¹⁴ Nachmanides’ own work in this respect is stunning in its sophistication. In his Bible commentary he will cite the rabbinic tradition, together with Rashi’s understanding of it, defend it, provide alternative interpretations at the level of plain sense, and then allude to mystical dimensions of the same words. Reading Nachmanides is an object-lesson in seeing a text from multiple perspectives – first traditionally, then historically, then mystically.
 
 footnotes:
-¹² See Malakhi Hacohen, Yad Malakhi
-¹³ For a general survey see Ezra Zion Melammed, Mefarshei Hamikra
+¹² See Malakhi Hacohen, Yad Malakhi [1767] (New York: Bet Hasefer, 1974), 182 (Kelalei Harambam, rule 4).
+¹³ For a general survey see Ezra Zion Melammed, Mefarshei Hamikra (Jerusalem: Magnes Press, 1975). See also the speculation of David Weiss Halivni, Midrash, Mishnah, and Gemara (Cambridge, MA: Harvard University Press, 1986), 105–16, who suggests that “medieval exegesis is...another manifestation of an abiding concern for explaining and justifying the law.” Commentators such as Rashbam, Halivni argues, believed that studying the plain sense of the text was part of the command of Torah study, even where it conflicted with the accepted halakhic interpretation. The explanation is intriguing, but it is more likely that this kind of exegesis grew out of the challenge of Karaite and Christian polemics against rabbinic readings of the text.
 ¹⁴ See, e.g., Rashi on Gen. 3:8, 23; 35:16; Ex. 6:3.
 
 
@@ -2776,12 +2776,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/17](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/17)
 
 
-In short, the post-talmudic tradition recognized that there were matters on which a normative consensus was crucial, and others on which many different stances could be taken, and from many points of view. Maimonides formulated the general rule that any issue of attitude or interpretation that did not have direct legal consequences did not call for a definitive resolution.¹⁵, Sanhedrin 10:3. The point is frequently made in the rabbinic literature. The Talmud interprets Jeremiah’s phrase “Is not my word like fire and like the hammer that breaks the rock in pieces?” (Jer. 23:29) to mean that every word of Torah split into seventy languages or interpretations (Shabbat 88b, Sanhedrin 34a). Aggadah represents speculative possibility rather than received and normative tradition; see Hai Gaon, *Otzar Hageonim*, Chagigah 67 (vol. iv, ed. B. M. Lewin [Jerusalem: Hebrew University Press, 1931], pp. 59–60, paras. 67–68). It is open-ended (Sherirah Gaon, ibid. 68). There are “seventy faces to the Torah”: *Radbaz*, iii. 643 and see Nachmanides on Gen. 8:4. Accordingly, *ein meshivin al haderush* (“One does not attempt to refute a midrashic exegesis”): Isaac b. Judah Halevi, *Pane’ach Raza* [1607] (Warsaw, 1860), ch. 7:1. For the sake of clarity let us give this territory a name, *aggadah*, and define it negatively as that which is not halakhah.¹⁶, printed at the end of the Vilna ed. of tractate Berakhot. See also *Entziklopediah Talmudit*, i. 60–62. Traditionally, aggadah referred to non-legal parts of the early rabbinic literature: homiletical or ethical interpretations of biblical narrative. For our purposes I shall use the term “aggadah” more widely to include also the areas of philosophy and mysticism, and historical or ethical evaluation. But the essential quality of aggadah, however understood, is that it is not halakhah. It designates, in other words, the domain where rabbinic tradition refrained from issuing authoritative rulings applicable to all Jews at all times. When two halakhic opinions conflict, we must decide between them. When two aggadic opinions conflict, we need not.¹⁷, 48.
+In short, the post-talmudic tradition recognized that there were matters on which a normative consensus was crucial, and others on which many different stances could be taken, and from many points of view. Maimonides formulated the general rule that any issue of attitude or interpretation that did not have direct legal consequences did not call for a definitive resolution.¹⁵ For the sake of clarity let us give this territory a name, *aggadah*, and define it negatively as that which is not halakhah.¹⁶ Traditionally, aggadah referred to non-legal parts of the early rabbinic literature: homiletical or ethical interpretations of biblical narrative. For our purposes I shall use the term “aggadah” more widely to include also the areas of philosophy and mysticism, and historical or ethical evaluation. But the essential quality of aggadah, however understood, is that it is not halakhah. It designates, in other words, the domain where rabbinic tradition refrained from issuing authoritative rulings applicable to all Jews at all times. When two halakhic opinions conflict, we must decide between them. When two aggadic opinions conflict, we need not.¹⁷
 
 footnotes:
-¹⁵ Maimonides, Commentary on the Mishnah
-¹⁶ See Shmuel Hanaggid, Mavo Hatalmud
-¹⁷ Hyam Maccoby, writing in the context of Nachmanides’ remarks at the Barcelona Disputation, puts the matter finely when he says: “In Judaism, the centre is occupied by the Law, which regulates the behaviour of the community and the individual. It is in the sphere of law that the serious effort towards definition and precision occurs. Here it was that methods of formal logic and dialectic were developed in order to arrive at hard-and-fast solutions of any problems that arose. But there was no such logic or dialectic for dealing with matters which Christians would have called ‘theological’... There was no real argument on such matters, for in this area contradictory propositions could both be true”: Maccoby, Judaism on Trial
+¹⁵ Maimonides, Commentary on the Mishnah, Sanhedrin 10:3. The point is frequently made in the rabbinic literature. The Talmud interprets Jeremiah’s phrase “Is not my word like fire and like the hammer that breaks the rock in pieces?” (Jer. 23:29) to mean that every word of Torah split into seventy languages or interpretations (Shabbat 88b, Sanhedrin 34a). Aggadah represents speculative possibility rather than received and normative tradition; see Hai Gaon, Otzar Hageonim, Chagigah 67 (vol. iv, ed. B. M. Lewin [Jerusalem: Hebrew University Press, 1931], pp. 59–60, paras. 67–68). It is open-ended (Sherirah Gaon, ibid. 68). There are “seventy faces to the Torah”: Radbaz, iii. 643 and see Nachmanides on Gen. 8:4. Accordingly, ein meshivin al haderush (“One does not attempt to refute a midrashic exegesis”): Isaac b. Judah Halevi, Pane’ach Raza [1607] (Warsaw, 1860), ch. 7:1.
+¹⁶ See Shmuel Hanaggid, Mavo Hatalmud, printed at the end of the Vilna ed. of tractate Berakhot. See also Entziklopediah Talmudit, i. 60–62.
+¹⁷ Hyam Maccoby, writing in the context of Nachmanides’ remarks at the Barcelona Disputation, puts the matter finely when he says: “In Judaism, the centre is occupied by the Law, which regulates the behaviour of the community and the individual. It is in the sphere of law that the serious effort towards definition and precision occurs. Here it was that methods of formal logic and dialectic were developed in order to arrive at hard-and-fast solutions of any problems that arose. But there was no such logic or dialectic for dealing with matters which Christians would have called ‘theological’... There was no real argument on such matters, for in this area contradictory propositions could both be true”: Maccoby, Judaism on Trial, 48.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 18
@@ -2801,11 +2801,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/19](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/19)
 
 
-Both passages assume that two conflicting positions can both be the words of the living God, which is to say, legitimate interpretations of Torah. This is itself a sublime vindication of the ethic of argument. Disagreement need not always be between truth and falsehood. It may be between truth and truth. But at this point, the two passages diverge. The first concerns halakhah. The second concerns aggadah, a point of biblical interpretation that does not have direct legal consequences. When the conflict concerns halakhah, there must be a normative resolution, in this case in favour of the school of Hillel.²⁰ and *halakhah lema’aseh*, respectively a defensible halakhic opinion and a binding halakhic ruling. But when no issue of halakhah is directly at stake, there need be no resolution. Both Rabbi Abiatar and Rabbi Jonathan are right, each in his own way.²¹, on *Ein Ya’akov*, Gittin 6b.
+Both passages assume that two conflicting positions can both be the words of the living God, which is to say, legitimate interpretations of Torah. This is itself a sublime vindication of the ethic of argument. Disagreement need not always be between truth and falsehood. It may be between truth and truth. But at this point, the two passages diverge. The first concerns halakhah. The second concerns aggadah, a point of biblical interpretation that does not have direct legal consequences. When the conflict concerns halakhah, there must be a normative resolution, in this case in favour of the school of Hillel.²⁰ But when no issue of halakhah is directly at stake, there need be no resolution. Both Rabbi Abiatar and Rabbi Jonathan are right, each in his own way.²¹
 
 footnotes:
-²⁰ Later rabbinic terminology was to distinguish between halakhah
-²¹ See the comments of Chanokh Zundel in Etz Yosef
+²⁰ Later rabbinic terminology was to distinguish between halakhah and halakhah lema’aseh, respectively a defensible halakhic opinion and a binding halakhic ruling.
+²¹ See the comments of Chanokh Zundel in Etz Yosef, on Ein Ya’akov, Gittin 6b.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 20
@@ -2827,13 +2827,13 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/21](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/21)
 
 
-Why? Several answers are possible. It may be that some disagreements concern matters where religious truth is not monolithic, where its fullness is perceived only through a multiplicity of perspectives.²⁶ (2 vols.; Jerusalem: Mosad Harav Kook, 1962), i. 330–31. Some may involve judgements that are specific to the place and time: now one, now the other is appropriate.²⁷ on Yad, *Shekhenim* 14:4). Some may represent an ongoing tension between the demands of realism and pursuit of the ideal.²⁸ Some may involve differing evaluations of history or society, such that only the passage of time will vindicate one view against another.²⁹ on Yad, *Megillah* 2:18. The fact remains, however, that within the rabbinic tradition not every question of religious import called for a single normative answer. Some did, and thus became halakhah. Others did not, and thus by definition remained within the category of aggadah.
+Why? Several answers are possible. It may be that some disagreements concern matters where religious truth is not monolithic, where its fullness is perceived only through a multiplicity of perspectives.²⁶ Some may involve judgements that are specific to the place and time: now one, now the other is appropriate.²⁷ Some may represent an ongoing tension between the demands of realism and pursuit of the ideal.²⁸ Some may involve differing evaluations of history or society, such that only the passage of time will vindicate one view against another.²⁹ The fact remains, however, that within the rabbinic tradition not every question of religious import called for a single normative answer. Some did, and thus became halakhah. Others did not, and thus by definition remained within the category of aggadah.
 
 footnotes:
-²⁶ Kook, Olat Rayah
-²⁷ “It was not appropriate in all this [the domain of ethics] to command details, for the commandments of the Torah are obligatory for every period and all time and in every circumstance, but the virtues of man and his conduct vary according to the time and the people”(Magid Mishneh
+²⁶ Kook, Olat Rayah (2 vols.; Jerusalem: Mosad Harav Kook, 1962), i. 330–31.
+²⁷ “It was not appropriate in all this [the domain of ethics] to command details, for the commandments of the Torah are obligatory for every period and all time and in every circumstance, but the virtues of man and his conduct vary according to the time and the people”(Magid Mishneh on Yad, Shekhenim 14:4).
 ²⁸ On the argument between Rabbi Shimon bar Yochai and Rabbi Ishmael, for example, as to whether one should study all the time or engage in a worldly occupation also, the Talmud (Berakhot 35a) records the pragmatic judgement, “Many acted in accordance with the view of Rabbi Ishmael and succeeded. Some acted in accordance with Rabbi Shimon and did not succeed.”
-²⁹ See Magid Mishneh
+²⁹ See Magid Mishneh on Yad, Megillah 2:18.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 22
@@ -2849,10 +2849,10 @@ Aggadah, then, is rabbinic Judaism’s domain of pluralism, the realm in which t
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/23](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/23)
 
 
-Peter Strawson has proposed a general philosophical analysis that illuminates this distinction.³⁰ (London: Methuen, 1974), 26–44. He differentiates between “social morality” and “individual ideal.” Social morality refers to the “rules or principles governing human behaviour which apply universally within a community or class.” This, in Judaism, is the domain of halakhah. Individual ideal refers to the “region of diverse, certainly incompatible and possibly practically conflicting ideal images or pictures of a human life, or of human life.” It is, he says, the region in which “there are truths but no [single] truth.” This is the domain of aggadah. True, the two are not watertight categories. There is a rich and complex interplay between them. But the basic distinction is clear. Halakhah constitutes the Jewish people as a community of faith and action. Aggadah provides it with a vocabulary of diverse and sometimes conflicting ideals. Halakhah is the domain of consensus and norm. Aggadah is the territory of legitimate difference.
+Peter Strawson has proposed a general philosophical analysis that illuminates this distinction.³⁰ He differentiates between “social morality” and “individual ideal.” Social morality refers to the “rules or principles governing human behaviour which apply universally within a community or class.” This, in Judaism, is the domain of halakhah. Individual ideal refers to the “region of diverse, certainly incompatible and possibly practically conflicting ideal images or pictures of a human life, or of human life.” It is, he says, the region in which “there are truths but no [single] truth.” This is the domain of aggadah. True, the two are not watertight categories. There is a rich and complex interplay between them. But the basic distinction is clear. Halakhah constitutes the Jewish people as a community of faith and action. Aggadah provides it with a vocabulary of diverse and sometimes conflicting ideals. Halakhah is the domain of consensus and norm. Aggadah is the territory of legitimate difference.
 
 footnotes:
-³⁰ P. F. Strawson, “Social Morality and Individual Ideal,” in his Freedom and Resentment
+³⁰ P. F. Strawson, “Social Morality and Individual Ideal,” in his Freedom and Resentment (London: Methuen, 1974), 26–44.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 24
@@ -2869,12 +2869,12 @@ To which category, then, are we to assign the conflicts we have studied in the p
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/25](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/25)
 
 
-The point was made early on in the debate over Samson Raphael Hirsch’s programme of *torah im derekh eretz.* It was, claimed the revisionists – among them, as we have seen, Hirsch’s own daughter – merely a *hora’at sha’ah,* a temporary ruling, a concession to time and place. Hirsch himself certainly believed otherwise. But the revisionists were correct. Where they erred was in seeing the alternative – Torah without *derekh eretz* – as a permanent ideal. As we have seen, it was not. The rejection of secular education was equally a response to the times. The argument over whether Torah was to be combined with *derekh eretz –* variously conceived as secular knowledge, vocational training, or a worldly occupation – has persisted since the earliest rabbinic literature and continued unabated through the Middle Ages. It was debated by Rabbi Ishmael and Rabbi Shimon bar Yochai in the second century CE,³¹ by Maimonides and Rabbi Shimon ben Zemach Duran in medieval times,³², Av. 4:7; Yad, *Talmud Torah* 3:10; *Tashbetz*, i. 142–48; see also *Kesef Mishneh* on Yad, *Talmud Torah* 3:10. and by Rabbi Moses Isserles and Rabbi Shlomo Luria in the sixteenth century.³³, 5–7. Which side prevailed depended on cultural circumstance and evaluation. The debate was left open-ended. Rulings on both sides were invariably *hora’ot sha’ah,* specific to their time and place.
+The point was made early on in the debate over Samson Raphael Hirsch’s programme of *torah im derekh eretz.* It was, claimed the revisionists – among them, as we have seen, Hirsch’s own daughter – merely a *hora’at sha’ah,* a temporary ruling, a concession to time and place. Hirsch himself certainly believed otherwise. But the revisionists were correct. Where they erred was in seeing the alternative – Torah without *derekh eretz* – as a permanent ideal. As we have seen, it was not. The rejection of secular education was equally a response to the times. The argument over whether Torah was to be combined with *derekh eretz –* variously conceived as secular knowledge, vocational training, or a worldly occupation – has persisted since the earliest rabbinic literature and continued unabated through the Middle Ages. It was debated by Rabbi Ishmael and Rabbi Shimon bar Yochai in the second century CE,³¹ by Maimonides and Rabbi Shimon ben Zemach Duran in medieval times,³² and by Rabbi Moses Isserles and Rabbi Shlomo Luria in the sixteenth century.³³ Which side prevailed depended on cultural circumstance and evaluation. The debate was left open-ended. Rulings on both sides were invariably *hora’ot sha’ah,* specific to their time and place.
 
 footnotes:
 ³¹ Berakhot 35b.
-³² Maimonides, Commentary on the Mishnah
-³³ Rema
+³² Maimonides, Commentary on the Mishnah, Av. 4:7; Yad, Talmud Torah 3:10; Tashbetz, i. 142–48; see also Kesef Mishneh on Yad, Talmud Torah 3:10.
+³³ Rema, 5–7.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 26
@@ -2890,10 +2890,10 @@ One twentieth-century authority, Rabbi Abraham Isaac Bloch, head of the yeshiva 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/27](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/27)
 
 
-In these matters it is difficult to give a clear halakhic response, because they concern issues which are largely based on ideological stances and opinions which are linked to aggadah, and which are therefore governed by the specific character of aggadic issues, as is the case in matters of opinion and ethics. Even though this is an area where there are several positive and negative biblical commands, nonetheless one cannot here establish fixed positions, as is the case in halakhah, and establish rulings that are appropriate to everyone. For the matter depends to a large extent on the temperament of the person concerned and his particular circumstances, as well as the variables of time, place, situation and environment.³⁴ (Jerusalem: Feldheim, 1981), 296–301. It is summarized in the English translation of this work: id., *Torah Study* (Jerusalem: Feldheim, 1990), 275–77.
+In these matters it is difficult to give a clear halakhic response, because they concern issues which are largely based on ideological stances and opinions which are linked to aggadah, and which are therefore governed by the specific character of aggadic issues, as is the case in matters of opinion and ethics. Even though this is an area where there are several positive and negative biblical commands, nonetheless one cannot here establish fixed positions, as is the case in halakhah, and establish rulings that are appropriate to everyone. For the matter depends to a large extent on the temperament of the person concerned and his particular circumstances, as well as the variables of time, place, situation and environment.³⁴
 
 footnotes:
-³⁴ The responsum is cited in full in Yehudah Levi, Sha’arei Talmud Torah
+³⁴ The responsum is cited in full in Yehudah Levi, Sha’arei Talmud Torah (Jerusalem: Feldheim, 1981), 296–301. It is summarized in the English translation of this work: id., Torah Study (Jerusalem: Feldheim, 1990), 275–77.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 28
@@ -2926,12 +2926,12 @@ Why has this occurred? One of the most profound effects of secularization has be
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/31](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/31)
 
 
-This congruence is torn asunder by the social and intellectual processes of modernity.³⁵, esp. 30. See also Berger, Berger, and Kellner, *The Homeless Mind*, for a sociological study of the same phenomenon. Much of what was hitherto given is now chosen. Individuals construct their own life-plan, not least their choice of values. Kantian ethics introduces this radical development in terms of a distinction between heteronomy (legislation from outside) and autonomy (self-legislation). To be ethical is to be autonomous, to accept only the authority of self. A consistent motif of post-Enlightenment ethics is the rejection of religious authority as an external command to which one submits. For this reason Hegel is sharply critical of the Jewish structure of law. “Of spirit,” he writes of Judaism, “nothing remained save obstinate pride in slavish obedience.”³⁶, trans. T. M. Knox and R. Kroner (1948), 178. Quoted in Don Cupitt, *Crisis of Moral Authority* (London: SCM Press, 1985), 111. Much of Nietzsche’s work is a deepening set of variations on this theme. Judaism, he says, introduced “a God who *demands*.”³⁷ and *The Anti-Christ*, 136. The autonomous self, central to modern ethics, is radically incompatible with the structures of Jewish spirituality, built as they are on the concept of *mitzvah*, command.
+This congruence is torn asunder by the social and intellectual processes of modernity.³⁵ Much of what was hitherto given is now chosen. Individuals construct their own life-plan, not least their choice of values. Kantian ethics introduces this radical development in terms of a distinction between heteronomy (legislation from outside) and autonomy (self-legislation). To be ethical is to be autonomous, to accept only the authority of self. A consistent motif of post-Enlightenment ethics is the rejection of religious authority as an external command to which one submits. For this reason Hegel is sharply critical of the Jewish structure of law. “Of spirit,” he writes of Judaism, “nothing remained save obstinate pride in slavish obedience.”³⁶ Much of Nietzsche’s work is a deepening set of variations on this theme. Judaism, he says, introduced “a God who *demands*.”³⁷ The autonomous self, central to modern ethics, is radically incompatible with the structures of Jewish spirituality, built as they are on the concept of *mitzvah*, command.
 
 footnotes:
-³⁵ See the pertinent comments of MacIntyre, After Virtue
-³⁶ On Christianity: Early Theological Writings of Friedrich Hegel
-³⁷ Nietzsche, Twilight of the Idols
+³⁵ See the pertinent comments of MacIntyre, After Virtue, esp. 30. See also Berger, Berger, and Kellner, The Homeless Mind, for a sociological study of the same phenomenon.
+³⁶ On Christianity: Early Theological Writings of Friedrich Hegel, trans. T. M. Knox and R. Kroner (1948), 178. Quoted in Don Cupitt, Crisis of Moral Authority (London: SCM Press, 1985), 111.
+³⁷ Nietzsche, Twilight of the Idols and The Anti-Christ, 136.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 32
@@ -2939,11 +2939,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/32](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/32)
 
 
-The threat to tradition has therefore been not simply the dethronement of halakhah in favour of some other source of authority, but the loss of authority altogether. Against a cultural background in which religious authority was taken for granted, a distinction could be made between areas where Torah issued authoritative commands and those where a range of options was left open. In the modern situation it has seemed increasingly necessary to emphasize authority as such, even on questions to which authority had not hitherto been brought to bear. This was quickly apparent in the emergence of a new style of leadership amongst the Hasidim of the eighteenth century: the *tzadik* or *rebbe.* It appeared in the early nineteenth century in non-Hasidic East European Jewry in the form of the *rosh yeshivah.* Though, as is evident from a famous letter from Maimonides to Rabbi Shmuel ibn Tibbon,³⁸, trans. Leon Stitskin (New York: Yeshiva University Press, 1982), 130–36. the practice of consulting a Torah sage on matters outside halakhah is not new, its institutionalization was.³⁹, *to know what to do in matters pertaining to the physical* [i.e., secular] *world*. Questions of this kind were not asked of even the greatest of the early sages of Israel, the tannaim and amoraim, ‘from whom no secret was hidden’ and ‘all the paths of heaven were clear to them’”: “Igeret Hakodesh,” *Tanya*, ch. 22. Rabbi Shneur Zalman adds that a sage can give advice only in matters of Torah and the fear of heaven. Only a prophet can give advice in other things. Opponents of the Hasidic movement often argued that the bond between a *rebbe* and his followers went beyond the bounds of the traditional relationship between teacher and disciple.
+The threat to tradition has therefore been not simply the dethronement of halakhah in favour of some other source of authority, but the loss of authority altogether. Against a cultural background in which religious authority was taken for granted, a distinction could be made between areas where Torah issued authoritative commands and those where a range of options was left open. In the modern situation it has seemed increasingly necessary to emphasize authority as such, even on questions to which authority had not hitherto been brought to bear. This was quickly apparent in the emergence of a new style of leadership amongst the Hasidim of the eighteenth century: the *tzadik* or *rebbe.* It appeared in the early nineteenth century in non-Hasidic East European Jewry in the form of the *rosh yeshivah.* Though, as is evident from a famous letter from Maimonides to Rabbi Shmuel ibn Tibbon,³⁸ the practice of consulting a Torah sage on matters outside halakhah is not new, its institutionalization was.³⁹ Opponents of the Hasidic movement often argued that the bond between a *rebbe* and his followers went beyond the bounds of the traditional relationship between teacher and disciple.
 
 footnotes:
-³⁸ English version in Letters of Maimonides
-³⁹ This is evident in the comments of one of the early Hasidic leaders. In his “Igeret Hakodesh” Rabbi Shneur Zalman of Lyady, leader of what came to be known as the Chabad or Lubavitch movement, writes as follows: “Has this ever happened since the beginning of time, and where have you found a precedent for this custom in any of the books of the early or later sages of Israel, that there should be a custom and practice of asking for advice in mundane matters
+³⁸ English version in Letters of Maimonides, trans. Leon Stitskin (New York: Yeshiva University Press, 1982), 130–36.
+³⁹ This is evident in the comments of one of the early Hasidic leaders. In his “Igeret Hakodesh” Rabbi Shneur Zalman of Lyady, leader of what came to be known as the Chabad or Lubavitch movement, writes as follows: “Has this ever happened since the beginning of time, and where have you found a precedent for this custom in any of the books of the early or later sages of Israel, that there should be a custom and practice of asking for advice in mundane matters, to know what to do in matters pertaining to the physical [i.e., secular] world. Questions of this kind were not asked of even the greatest of the early sages of Israel, the tannaim and amoraim, ‘from whom no secret was hidden’ and ‘all the paths of heaven were clear to them’”: “Igeret Hakodesh,” Tanya, ch. 22. Rabbi Shneur Zalman adds that a sage can give advice only in matters of Torah and the fear of heaven. Only a prophet can give advice in other things.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 33
@@ -2951,10 +2951,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/33](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/33)
 
 
-The issue of authority lay at the heart of Samson Raphael Hirsch’s exchange of correspondence with Rabbi Seligmann Baer Bamberger on the question of secession. Hirsch argued that Bamberger had no right to interfere with his decision, and quoted the halakhic rule that “One cannot permit what one’s colleague has forbidden.” Bamberger replied that the rule was irrelevant to the case in hand. Hirsch’s decision had not been accepted by the community. Moreover, there were scholars of equal or greater weight in Frankfurt who disagreed with it. Hirsch had cast aspersions on his opponents, men of unquestionable learning and piety. Bamberger in effect accused Hirsch of improper authoritarianism, and argued that he should have placed the issue before other rabbinical authorities rather than decide it himself.⁴⁰, 76–79; Liberles, *Religious Conflict in Social Context*, 221–24. The controversy turned not so much on the substantive issue of secession as on the authority of a congregational rabbi as *mara de’atra,* “master of the locality,” empowered to make binding decisions on its behalf.
+The issue of authority lay at the heart of Samson Raphael Hirsch’s exchange of correspondence with Rabbi Seligmann Baer Bamberger on the question of secession. Hirsch argued that Bamberger had no right to interfere with his decision, and quoted the halakhic rule that “One cannot permit what one’s colleague has forbidden.” Bamberger replied that the rule was irrelevant to the case in hand. Hirsch’s decision had not been accepted by the community. Moreover, there were scholars of equal or greater weight in Frankfurt who disagreed with it. Hirsch had cast aspersions on his opponents, men of unquestionable learning and piety. Bamberger in effect accused Hirsch of improper authoritarianism, and argued that he should have placed the issue before other rabbinical authorities rather than decide it himself.⁴⁰ The controversy turned not so much on the substantive issue of secession as on the authority of a congregational rabbi as *mara de’atra,* “master of the locality,” empowered to make binding decisions on its behalf.
 
 footnotes:
-⁴⁰ Schwab, The History of Orthodox Jewry in Germany
+⁴⁰ Schwab, The History of Orthodox Jewry in Germany, 76–79; Liberles, Religious Conflict in Social Context, 221–24.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 34
@@ -2970,10 +2970,10 @@ The collapse of the traditional *kehillah* meant that, in organizational terms, 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/35](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/35)
 
 
-Secession meant sacrificing community-wide influence in favour of a heightening of the rabbi’s powers within the narrow ambit of his disciples. Jewish tradition had spoken of three modes of leadership, practical, intellectual, and ritual – the crowns of *malkhut* (kingship), *torah*, and *kehunah* (priesthood) respectively – which were standardly distributed among different groups within the community.⁴¹ (Bloomington, IN: Indiana University Press, 1985). See also Stuart Cohen’s more recent and detailed study, *The Three Crowns* (Cambridge: Cambridge University Press, 1990). Within the total environment of the Hasidic group or yeshiva these functions were often concentrated in a single person, so that separatism, while fragmenting Orthodoxy, greatly intensified its focus of authority on charismatic figures.
+Secession meant sacrificing community-wide influence in favour of a heightening of the rabbi’s powers within the narrow ambit of his disciples. Jewish tradition had spoken of three modes of leadership, practical, intellectual, and ritual – the crowns of *malkhut* (kingship), *torah*, and *kehunah* (priesthood) respectively – which were standardly distributed among different groups within the community.⁴¹ Within the total environment of the Hasidic group or yeshiva these functions were often concentrated in a single person, so that separatism, while fragmenting Orthodoxy, greatly intensified its focus of authority on charismatic figures.
 
 footnotes:
-⁴¹ For a historical survey of Jewish political organization, in terms of the “three crowns,” see D. J. Elazar and Stuart A. Cohen, The Jewish Polity
+⁴¹ For a historical survey of Jewish political organization, in terms of the “three crowns,” see D. J. Elazar and Stuart A. Cohen, The Jewish Polity (Bloomington, IN: Indiana University Press, 1985). See also Stuart Cohen’s more recent and detailed study, The Three Crowns (Cambridge: Cambridge University Press, 1990).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 36
@@ -2981,10 +2981,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/36](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/36)
 
 
-This new authority found expression in a concept that surfaced with increasing prominence from the late nineteenth century onward: *da’at torah*, “a, or the, Torah view.”⁴² is found in the Talmud (Chullin 90b). Its usage in the sense of authoritative ideology is, however, recent. See the controversial comments of Lawrence Kaplan, “Rabbi Isaac Hutner’s ‘*Da’at Torah* Perspective’ on the Holocaust: A Critical Analysis,” *Tradition*, 18:3 (1980), 235–48, esp. nn. 5, 7. *Da’at torah* bridged the gap between aggadah and halakhah. It lent unqualified authority to the views of a sage on precisely those issues of interpretation and evaluation that lay beyond the parameters of halakhah. The idea itself is deeply rooted in tradition. But it contains a fateful ambiguity. It may mean *a* Torah view or *the* Torah view. In principle, since the subjects with which it deals are not given to halakhic resolution, it means *a* Torah view. But in practice, since the institutions in which it is voiced are usually monolithic, it has come to mean *the* Torah view.
+This new authority found expression in a concept that surfaced with increasing prominence from the late nineteenth century onward: *da’at torah*, “a, or the, Torah view.”⁴² *Da’at torah* bridged the gap between aggadah and halakhah. It lent unqualified authority to the views of a sage on precisely those issues of interpretation and evaluation that lay beyond the parameters of halakhah. The idea itself is deeply rooted in tradition. But it contains a fateful ambiguity. It may mean *a* Torah view or *the* Torah view. In principle, since the subjects with which it deals are not given to halakhic resolution, it means *a* Torah view. But in practice, since the institutions in which it is voiced are usually monolithic, it has come to mean *the* Torah view.
 
 footnotes:
-⁴² The phrase da’at torah
+⁴² The phrase da’at torah is found in the Talmud (Chullin 90b). Its usage in the sense of authoritative ideology is, however, recent. See the controversial comments of Lawrence Kaplan, “Rabbi Isaac Hutner’s ‘Da’at Torah Perspective’ on the Holocaust: A Critical Analysis,” Tradition, 18:3 (1980), 235–48, esp. nn. 5, 7.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 37
@@ -2992,10 +2992,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/37](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/37)
 
 
-What *da’at torah* signifies is not always clear. One writer has defined it as “a special endowment or capacity to penetrate objective reality, recognise facts as they really are, and apply the pertinent halakhic principles. It is a form of *ruach hakodesh* [quasi-prophetic insight], as it were, which borders if only remotely on the periphery of prophecy.”⁴³ (Oct. 1963), 11. Others see it as an extension of halakhic ruling; yet others as the consensus of the great sages of the generation, considered authoritative in virtue of their role as the collective conscience of the Jewish people. This much, however, is clear. First, *da’at torah* is invoked in areas where the halakhic guidelines are not unequivocal. Second, it is appealed to on precisely those matters which have been, in the past two centuries, the subject of ideological debate within the Orthodox community itself. It has been brought into the arguments, for example, over secular studies, attitudes to the State of Israel, national service for yeshiva students in Israel’s armed services, Orthodox participation in rabbinical associations which include non-Orthodox members, and whether or not Israel may exchange land for peace. Third, a *da’at torah* view is usually presented as intuitive, oracular, and prophetic, rather than in the normal form of a halakhic ruling with sources, inference, argument, and rational consideration of contrary positions. *Da’at torah* is, in short, the extension of halakhic authority to matters which are not halakhic only but include elements of evaluation, ideology, and communal policy.
+What *da’at torah* signifies is not always clear. One writer has defined it as “a special endowment or capacity to penetrate objective reality, recognise facts as they really are, and apply the pertinent halakhic principles. It is a form of *ruach hakodesh* [quasi-prophetic insight], as it were, which borders if only remotely on the periphery of prophecy.”⁴³ Others see it as an extension of halakhic ruling; yet others as the consensus of the great sages of the generation, considered authoritative in virtue of their role as the collective conscience of the Jewish people. This much, however, is clear. First, *da’at torah* is invoked in areas where the halakhic guidelines are not unequivocal. Second, it is appealed to on precisely those matters which have been, in the past two centuries, the subject of ideological debate within the Orthodox community itself. It has been brought into the arguments, for example, over secular studies, attitudes to the State of Israel, national service for yeshiva students in Israel’s armed services, Orthodox participation in rabbinical associations which include non-Orthodox members, and whether or not Israel may exchange land for peace. Third, a *da’at torah* view is usually presented as intuitive, oracular, and prophetic, rather than in the normal form of a halakhic ruling with sources, inference, argument, and rational consideration of contrary positions. *Da’at torah* is, in short, the extension of halakhic authority to matters which are not halakhic only but include elements of evaluation, ideology, and communal policy.
 
 footnotes:
-⁴³ Bernard Weinberger, “The Role of the Gedolim,” Jewish Observer
+⁴³ Bernard Weinberger, “The Role of the Gedolim,” Jewish Observer (Oct. 1963), 11.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 38
@@ -3003,16 +3003,16 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/38](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/38)
 
 
-*Da’at torah* in a restricted sense is surely a Judaically well-founded idea. There are matters which lie outside halakhah which the sages none the less called Torah.⁴⁴ In such matters one might seek the advice of a sage, or emulate his example.⁴⁵ 2:1, 6:2. But in its unrestricted modern usage it is more problematic.⁴⁶ (Northvale, NJ: Jason Aronson, 1991), 78–93; Yehuda Amichai, “Da’at Torah Be’inyanim She’einam Halachti’im Muvhakim,” *Techumin*, 11 (1991), 24–30. The status of intuition or prophetic insight in the halakhic process is highly controversial.⁴⁷, 18 (1947), 1–27. The Talmud contains the principle that the Torah is “not in Heaven,”⁴⁸ meaning that rulings are to be determined not by prophetic insight but by the majority vote of the sages. Maimonides adds that in a matter of Jewish law, a thousand prophets would be outweighed by a thousand and one sages.⁴⁹, Intro. Rabbi Zvi Hirsch Chajes differentiates between the legislative power of the sage and the prophet precisely in that while both have the power to make enactments “to protect” the institutions of Judaism, the sage must demonstrate the clear and beneficial consequences of his rule, while the prophet may rely on his intuition.⁵⁰, ch. 5.
+*Da’at torah* in a restricted sense is surely a Judaically well-founded idea. There are matters which lie outside halakhah which the sages none the less called Torah.⁴⁴ In such matters one might seek the advice of a sage, or emulate his example.⁴⁵ But in its unrestricted modern usage it is more problematic.⁴⁶ The status of intuition or prophetic insight in the halakhic process is highly controversial.⁴⁷ The Talmud contains the principle that the Torah is “not in Heaven,”⁴⁸ meaning that rulings are to be determined not by prophetic insight but by the majority vote of the sages. Maimonides adds that in a matter of Jewish law, a thousand prophets would be outweighed by a thousand and one sages.⁴⁹ Rabbi Zvi Hirsch Chajes differentiates between the legislative power of the sage and the prophet precisely in that while both have the power to make enactments “to protect” the institutions of Judaism, the sage must demonstrate the clear and beneficial consequences of his rule, while the prophet may rely on his intuition.⁵⁰
 
 footnotes:
 ⁴⁴ Berakhot 62a.
-⁴⁵ See, e.g., Yad, De’ot
-⁴⁶ See J. Simcha Cohen, Timely Jewish Questions, Timeless Rabbinic Answers
-⁴⁷ The classic study is Ephraim Urbach, “Halakhah Unevuah,” Tarbitz
+⁴⁵ See, e.g., Yad, De’ot 2:1, 6:2.
+⁴⁶ See J. Simcha Cohen, Timely Jewish Questions, Timeless Rabbinic Answers (Northvale, NJ: Jason Aronson, 1991), 78–93; Yehuda Amichai, “Da’at Torah Be’inyanim She’einam Halachti’im Muvhakim,” Techumin, 11 (1991), 24–30.
+⁴⁷ The classic study is Ephraim Urbach, “Halakhah Unevuah,” Tarbitz, 18 (1947), 1–27.
 ⁴⁸ Bava Metzia 59b.
-⁴⁹ Maimonides, Commentary on the Mishnah
-⁵⁰ Chajes, Torat Hanevi’im
+⁴⁹ Maimonides, Commentary on the Mishnah, Intro.
+⁵⁰ Chajes, Torat Hanevi’im, ch. 5.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 39
@@ -3020,11 +3020,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/39](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/39)
 
 
-Equally problematic is the concept of authority that *da’at torah* embodies. A rabbi certainly has authority over his disciple; a constituted Sanhedrin has authority over Israel; the great sage of a generation has authority in virtue of the informal consensus which recognizes his unrivalled erudition and judgement. The idea of *da’at torah* is, however, often used to make larger claims: to undercut the authority of other halakhists or to negate other Orthodox approaches.⁵¹ must be distinguished from such concepts as the command to heed sages generally (Deut. 17:11), the authority of a rabbinic court of law, *emunat chakhamim* (“faith in the sages”), and so forth. The question behind *da’at torah* is precisely how far these concepts extend, and how far they authorize one rabbinic opinion against others. Its development has gone hand in hand with an extension of the influence of the *rosh yeshivah* and the Hasidic leader as against the local rabbi and, in Israel, the chief rabbinate. It is not clear that Jewish tradition recognizes such authority in the absence of discipleship or formally constituted powers. Nor is it certain that Jewish law recognizes the exclusive authority of rabbinic bodies in policy issues that were traditionally the preserve of *keter malkhut,* monarchy, or *takanot hakahal,* communal governance.⁵², s.v. *Takkanot hakahal*, xv. 728–37. At the very least, these are controversial issues which call for clarification.
+Equally problematic is the concept of authority that *da’at torah* embodies. A rabbi certainly has authority over his disciple; a constituted Sanhedrin has authority over Israel; the great sage of a generation has authority in virtue of the informal consensus which recognizes his unrivalled erudition and judgement. The idea of *da’at torah* is, however, often used to make larger claims: to undercut the authority of other halakhists or to negate other Orthodox approaches.⁵¹ Its development has gone hand in hand with an extension of the influence of the *rosh yeshivah* and the Hasidic leader as against the local rabbi and, in Israel, the chief rabbinate. It is not clear that Jewish tradition recognizes such authority in the absence of discipleship or formally constituted powers. Nor is it certain that Jewish law recognizes the exclusive authority of rabbinic bodies in policy issues that were traditionally the preserve of *keter malkhut,* monarchy, or *takanot hakahal,* communal governance.⁵² At the very least, these are controversial issues which call for clarification.
 
 footnotes:
-⁵¹ The idea of da’at torah
-⁵² For a good survey in English of the concept of communal governance in Jewish law see Encyclopaedia Judaica
+⁵¹ The idea of da’at torah must be distinguished from such concepts as the command to heed sages generally (Deut. 17:11), the authority of a rabbinic court of law, emunat chakhamim (“faith in the sages”), and so forth. The question behind da’at torah is precisely how far these concepts extend, and how far they authorize one rabbinic opinion against others.
+⁵² For a good survey in English of the concept of communal governance in Jewish law see Encyclopaedia Judaica, s.v. Takkanot hakahal, xv. 728–37.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 40
@@ -3040,11 +3040,11 @@ The extension of authority implicit in modern uses of *da’at torah* means, in 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/41](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/41)
 
 
-It abolishes the distinction between what I have called the rules of the language and the many sentences possible within it. It means that all difference becomes fundamental and schismatic. The organizational and intellectual forms of sectarianization are mutually reinforcing. For the members of a given institution or group, *a* Torah view of social process and policy comes to seem the only authentic one. In extreme cases it leads one revered Torah sage to accuse another of heresy,⁵³, 115–26. or traditionalists to speak of modernists as idolaters.⁵⁴ (New York: Ktav, 1983), 253. In most cases it means a marked lack of contact, dialogue, and kinship between the various Orthodox sectors who may be differentiated by nothing other than their affiliation to a particular yeshiva or Hasidic group. In the process, halakhic norms of personal relationships are either circumvented or abandoned.
+It abolishes the distinction between what I have called the rules of the language and the many sentences possible within it. It means that all difference becomes fundamental and schismatic. The organizational and intellectual forms of sectarianization are mutually reinforcing. For the members of a given institution or group, *a* Torah view of social process and policy comes to seem the only authentic one. In extreme cases it leads one revered Torah sage to accuse another of heresy,⁵³ or traditionalists to speak of modernists as idolaters.⁵⁴ In most cases it means a marked lack of contact, dialogue, and kinship between the various Orthodox sectors who may be differentiated by nothing other than their affiliation to a particular yeshiva or Hasidic group. In the process, halakhic norms of personal relationships are either circumvented or abandoned.
 
 footnotes:
-⁵³ This occurred before the Israeli general election of November 1988, when a rosh yeshivah levelled this accusation against the distinguished head of a Hasidic group. He refused to be associated with a political party, Agudat Yisrael, which had any connection with the group or accepted its advertisements in its party newspaper. Exclusion of other Orthodox rabbis on ideological grounds has marked Agudat Yisrael since its inception. See Schwab, The History of Orthodox Jewry in Germany
-⁵⁴ See the remark of Rabbi Elya Meir Bloch quoted in Chaim Dov Keller, “Modern Orthodoxy: An Analysis and a Response,” in Reuven Bulka (ed.), Dimensions of Orthodox Judaism
+⁵³ This occurred before the Israeli general election of November 1988, when a rosh yeshivah levelled this accusation against the distinguished head of a Hasidic group. He refused to be associated with a political party, Agudat Yisrael, which had any connection with the group or accepted its advertisements in its party newspaper. Exclusion of other Orthodox rabbis on ideological grounds has marked Agudat Yisrael since its inception. See Schwab, The History of Orthodox Jewry in Germany, 115–26.
+⁵⁴ See the remark of Rabbi Elya Meir Bloch quoted in Chaim Dov Keller, “Modern Orthodoxy: An Analysis and a Response,” in Reuven Bulka (ed.), Dimensions of Orthodox Judaism (New York: Ktav, 1983), 253.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 42
@@ -3069,11 +3069,11 @@ A similar process has occurred in the domain of halakhah itself. This is not the
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/44](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/44)
 
 
-This suggests that there is ultimately only one normative answer to any halakhic question. In many cases this may be so, but not in all. As in any legal system, hard cases arise. Sometimes they involve considerations of policy as well as precedent.⁵⁵ (London: Duckworth, 1978), 81–130; id., *A Matter of Principle* (Oxford: Clarendon Press, 1986), 72–103, 119–77; id., *Law’s Empire* (London: Fontana, 1986). Not only past decisions but also future consequences must be taken into consideration. The question then arises: *What* are the values by which halakhic policy is to be judged? In its broadest sense, the answer is relatively clear. The sages are the guardians of the halakhic system. They act to ensure its realization and continuity through the vicissitudes of time. Maimonides states the aim of rabbinic legislation to be “to strengthen the religion and improve the world.” The rabbis have power temporarily to suspend biblical laws “to bring the masses back to religion or save them from corruption.”⁵⁶ 1:2, 2:4. But these propositions may be too broad to provide an answer to difficult questions. To pose a key dilemma of modernity: Which takes precedence, defence of the *content* or of the *constituency* of the halakhic system? If a strict ruling will enhance the commitment of the few but alienate the many, is it to be preferred to a lenient ruling that will include the many but compromise the religious intensity of the few?
+This suggests that there is ultimately only one normative answer to any halakhic question. In many cases this may be so, but not in all. As in any legal system, hard cases arise. Sometimes they involve considerations of policy as well as precedent.⁵⁵ Not only past decisions but also future consequences must be taken into consideration. The question then arises: *What* are the values by which halakhic policy is to be judged? In its broadest sense, the answer is relatively clear. The sages are the guardians of the halakhic system. They act to ensure its realization and continuity through the vicissitudes of time. Maimonides states the aim of rabbinic legislation to be “to strengthen the religion and improve the world.” The rabbis have power temporarily to suspend biblical laws “to bring the masses back to religion or save them from corruption.”⁵⁶ But these propositions may be too broad to provide an answer to difficult questions. To pose a key dilemma of modernity: Which takes precedence, defence of the *content* or of the *constituency* of the halakhic system? If a strict ruling will enhance the commitment of the few but alienate the many, is it to be preferred to a lenient ruling that will include the many but compromise the religious intensity of the few?
 
 footnotes:
-⁵⁵ I have dealt with this subject at greater length in the fifth Jakobovits Lecture, “Three Approaches to Halakhah” (unpublished). On the general jurisprudential point, Ronald Dworkin has suggestive things to say in his Taking Rights Seriously
-⁵⁶ Yad, Mamrim
+⁵⁵ I have dealt with this subject at greater length in the fifth Jakobovits Lecture, “Three Approaches to Halakhah” (unpublished). On the general jurisprudential point, Ronald Dworkin has suggestive things to say in his Taking Rights Seriously (London: Duckworth, 1978), 81–130; id., A Matter of Principle (Oxford: Clarendon Press, 1986), 72–103, 119–77; id., Law’s Empire (London: Fontana, 1986).
+⁵⁶ Yad, Mamrim 1:2, 2:4.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 45
@@ -3081,15 +3081,15 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/45](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/45)
 
 
-Put in the context of the past, the question can probably have only one answer. Halakhah conceived as the constitution of a people necessarily aims at including all. A rabbinic decree to which the majority of the community was unable to adhere was *ultra vires.*⁵⁷ Many of the leniencies introduced into Jewish law – including those circumventing the prohibition on taking interest, and formalizing the sale of *chametz* (leaven) during Passover – were overtly or implicitly justified on the basis of economic necessity, itself considered a factor in halakhic policy on the ground that “the Torah treats protectively the money of Israel.”⁵⁸ (New York: Jewish Education Committee, 1967), 106–13; Eliezer Berkovits, *Not in Heaven: The Nature and Function of Halakhah* (New York: Ktav, 1983), 14–19. A Judaism economically unviable for many of its adherents would be exclusive. Wherever possible the halakhah was *in*clusive. Among the principles by which the Talmud justified its rulings were: “so as not to close the door to borrowers,”⁵⁹ “so as not to discourage penitents,”⁶⁰ and “so as not to put to shame those who lacked means.”⁶¹ Rabbi Shimon ben Adret justified one ruling on the grounds that it would “open the door to those who wished to perform *mitzvot.*”⁶², 581. Those who wished to adopt a higher standard could do so voluntarily. The standard rubric was: “He who wishes to be strict with himself will receive blessing, but he who is lenient has not lost thereby.”
+Put in the context of the past, the question can probably have only one answer. Halakhah conceived as the constitution of a people necessarily aims at including all. A rabbinic decree to which the majority of the community was unable to adhere was *ultra vires.*⁵⁷ Many of the leniencies introduced into Jewish law – including those circumventing the prohibition on taking interest, and formalizing the sale of *chametz* (leaven) during Passover – were overtly or implicitly justified on the basis of economic necessity, itself considered a factor in halakhic policy on the ground that “the Torah treats protectively the money of Israel.”⁵⁸ A Judaism economically unviable for many of its adherents would be exclusive. Wherever possible the halakhah was *in*clusive. Among the principles by which the Talmud justified its rulings were: “so as not to close the door to borrowers,”⁵⁹ “so as not to discourage penitents,”⁶⁰ and “so as not to put to shame those who lacked means.”⁶¹ Rabbi Shimon ben Adret justified one ruling on the grounds that it would “open the door to those who wished to perform *mitzvot.*”⁶² Those who wished to adopt a higher standard could do so voluntarily. The standard rubric was: “He who wishes to be strict with himself will receive blessing, but he who is lenient has not lost thereby.”
 
 footnotes:
 ⁵⁷ Ibid., 2:5.
-⁵⁸ See Mish. Nega’im 12:5, Yoma 39a and references cited there. For further examples of such legislation see Leo Jung, Human Relations in Jewish Law
+⁵⁸ See Mish. Nega’im 12:5, Yoma 39a and references cited there. For further examples of such legislation see Leo Jung, Human Relations in Jewish Law (New York: Jewish Education Committee, 1967), 106–13; Eliezer Berkovits, Not in Heaven: The Nature and Function of Halakhah (New York: Ktav, 1983), 14–19.
 ⁵⁹ Sanhedrin 3a.
 ⁶⁰ Gittin 55a; Bava Kama 94a–95a.
 ⁶¹ Ta’anit 31a.
-⁶² Rashba
+⁶² Rashba, 581.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 46
@@ -3105,10 +3105,10 @@ Until the threshold of modernity, halakhah was the constitution of a people, in 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/47](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/47)
 
 
-What then had become of Maimonides’ guiding objectives of the halakhic system? “To improve the world” had become in part the responsibility of the state, in part the province of Jewish communal organizations that were often unanswerable to Jewish law. “To bring the masses back to religion” had, in the frank assessment of many rabbinic leaders, become impossible. The masses were in full flight from religion. Rabbi Israel Meir Hacohen (the Chafetz Chayyim, 1838–1933), a leading halakhist and a figure of outstanding saintliness, put the dilemma simply. The honour of God, he writes, is being daily desecrated. The Torah and its commandments are being abandoned. He who cares for the sanctity of Torah cannot be silent. But what can he do? If he protests, he will not be heeded. The Chafetz Chayyim’s response is to distinguish between those who are already effectively lost to the faith, and those who still have some kinship with it. One must attend to the latter. For the former, nothing can be done.⁶³, i.
+What then had become of Maimonides’ guiding objectives of the halakhic system? “To improve the world” had become in part the responsibility of the state, in part the province of Jewish communal organizations that were often unanswerable to Jewish law. “To bring the masses back to religion” had, in the frank assessment of many rabbinic leaders, become impossible. The masses were in full flight from religion. Rabbi Israel Meir Hacohen (the Chafetz Chayyim, 1838–1933), a leading halakhist and a figure of outstanding saintliness, put the dilemma simply. The honour of God, he writes, is being daily desecrated. The Torah and its commandments are being abandoned. He who cares for the sanctity of Torah cannot be silent. But what can he do? If he protests, he will not be heeded. The Chafetz Chayyim’s response is to distinguish between those who are already effectively lost to the faith, and those who still have some kinship with it. One must attend to the latter. For the former, nothing can be done.⁶³
 
 footnotes:
-⁶³ Israel Meir Hacohen, Chizuk Hadat
+⁶³ Israel Meir Hacohen, Chizuk Hadat, i.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 48
@@ -3125,10 +3125,10 @@ For many halakhists, then, “to strengthen the religion” was the sole objecti
 
 
 **THE SEARCH FOR STRINGENCY**
-Strict rulings have therefore come to dominate the halakhic system in recent decades. Norms that were halakhically acceptable to previous generations have come to seem inauthentic and compromising. In the 1960s Rabbi Simcha Elberg, editor of the Orthodox journal *HaPardes,* gave a name to the phenomenon. He called it “Bnei Braqism,” after the religious township in Israel. “The Bnei Braq concept embodies a major revolution in the very structure of religious life. Bnei Braq is looking for increased rather than decreased stringency.... A young yeshiva student...will, when approaching the *Shulchan Arukh* [Rabbi Joseph Caro’s code of Jewish law], search out that opinion which forbids, which restricts, which is more stringent. He will not look for the phrase, ‘and there are those who are more lenient’ nor will he abide by that sort of decision, but will be on the watch for the words, ‘there are those who are stricter.’” When he finds a new stringency, Rabbi Elberg adds in Yiddish, the student *iz zekh mechaye nefesh*; he “refreshes his soul.”⁶⁴ (Albany, NY: State University of New York Press, 1987), 235–36.
+Strict rulings have therefore come to dominate the halakhic system in recent decades. Norms that were halakhically acceptable to previous generations have come to seem inauthentic and compromising. In the 1960s Rabbi Simcha Elberg, editor of the Orthodox journal *HaPardes,* gave a name to the phenomenon. He called it “Bnei Braqism,” after the religious township in Israel. “The Bnei Braq concept embodies a major revolution in the very structure of religious life. Bnei Braq is looking for increased rather than decreased stringency.... A young yeshiva student...will, when approaching the *Shulchan Arukh* [Rabbi Joseph Caro’s code of Jewish law], search out that opinion which forbids, which restricts, which is more stringent. He will not look for the phrase, ‘and there are those who are more lenient’ nor will he abide by that sort of decision, but will be on the watch for the words, ‘there are those who are stricter.’” When he finds a new stringency, Rabbi Elberg adds in Yiddish, the student *iz zekh mechaye nefesh*; he “refreshes his soul.”⁶⁴
 
 footnotes:
-⁶⁴ Cited in Menachem Friedman, “Life Tradition and Book Tradition in the Development of Ultra-Orthodox Judaism,” in Harvey Goldberg (ed.), Judaism Viewed from Within and from Without
+⁶⁴ Cited in Menachem Friedman, “Life Tradition and Book Tradition in the Development of Ultra-Orthodox Judaism,” in Harvey Goldberg (ed.), Judaism Viewed from Within and from Without (Albany, NY: State University of New York Press, 1987), 235–36.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 50
@@ -3136,11 +3136,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/50](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/50)
 
 
-In some respects, this development runs not only against the overall tenor of the halakhic system but also against its traditional vehicles of continuity: family and local community practice. The halakhic literature generally embodies a respect for extant traditions, and tries where possible to vindicate them.⁶⁵ The revolution to which Rabbi Elberg refers implicitly involves a reversal of this process: a willingness to criticize the standards of previous generations. That this was possible is due to the confluence of several historical and social factors. First has been the growth, in Israel and America, of yeshivot on the East European model. Here, during the critical period of maturation, the student is separated from his family and local community. The yeshiva and its head act *in loco parentis* and the influence of local custom is lost. Second was the geographical dislocation of world Jewry – the mass migrations of 1880–1920 and 1930–40 – which ruptured the continuity of Jewish community life. Third was the impact of the Holocaust itself on the next generation. Lost worlds were being rebuilt by those who had themselves not experienced them. The living past, embodied in family and communal traditions, was thus replaced by a reconstructed past.⁶⁶, ii (Bloomington, IN: Indiana University Press, 1986), 74–96.
+In some respects, this development runs not only against the overall tenor of the halakhic system but also against its traditional vehicles of continuity: family and local community practice. The halakhic literature generally embodies a respect for extant traditions, and tries where possible to vindicate them.⁶⁵ The revolution to which Rabbi Elberg refers implicitly involves a reversal of this process: a willingness to criticize the standards of previous generations. That this was possible is due to the confluence of several historical and social factors. First has been the growth, in Israel and America, of yeshivot on the East European model. Here, during the critical period of maturation, the student is separated from his family and local community. The yeshiva and its head act *in loco parentis* and the influence of local custom is lost. Second was the geographical dislocation of world Jewry – the mass migrations of 1880–1920 and 1930–40 – which ruptured the continuity of Jewish community life. Third was the impact of the Holocaust itself on the next generation. Lost worlds were being rebuilt by those who had themselves not experienced them. The living past, embodied in family and communal traditions, was thus replaced by a reconstructed past.⁶⁶
 
 footnotes:
 ⁶⁵ See, e.g., Rivash, 158.
-⁶⁶ See Friedman, “Life Tradition,” and id., “Haredim Confront the Modem City,” in Peter Medding (ed.), Studies in Contemporary Jewry
+⁶⁶ See Friedman, “Life Tradition,” and id., “Haredim Confront the Modem City,” in Peter Medding (ed.), Studies in Contemporary Jewry, ii (Bloomington, IN: Indiana University Press, 1986), 74–96.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 51
@@ -3148,12 +3148,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/51](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/51)
 
 
-As a result, stricter norms have developed on such issues as modesty of dress, separation of the sexes, and *kashrut* (dietary laws). Traditional *shiurim*, measurements of size, weight, and volume in relation to Jewish law, have been displaced by the more stringent rulings of Rabbi Avraham Karelitz (the Chazon Ish, 1878–1953). The construction of *eiruvin –* devices to allow carrying in the streets on Shabbat – hitherto regarded as a religious imperative,⁶⁷, 99. has increasingly come to be viewed as a dangerous leniency. Deepening scepticism has prevailed on the religious significance of secular education and the State of Israel. The bearers of contemporary culture – secular newspapers⁶⁸ (2 vols.; Tel Aviv, 1971), i. 138, 163. and television – are forbidden. Factors which in the past tempered religious exclusivity – mixed neighbourhoods, and the need to earn a living – have been less in evidence. The urban ghetto facilitates homogeneous neighbourhoods. The development of the welfare state and rises in living standards have enabled the period spent in yeshiva study to be considerably extended.⁶⁹, 119–37.
+As a result, stricter norms have developed on such issues as modesty of dress, separation of the sexes, and *kashrut* (dietary laws). Traditional *shiurim*, measurements of size, weight, and volume in relation to Jewish law, have been displaced by the more stringent rulings of Rabbi Avraham Karelitz (the Chazon Ish, 1878–1953). The construction of *eiruvin –* devices to allow carrying in the streets on Shabbat – hitherto regarded as a religious imperative,⁶⁷ has increasingly come to be viewed as a dangerous leniency. Deepening scepticism has prevailed on the religious significance of secular education and the State of Israel. The bearers of contemporary culture – secular newspapers⁶⁸ and television – are forbidden. Factors which in the past tempered religious exclusivity – mixed neighbourhoods, and the need to earn a living – have been less in evidence. The urban ghetto facilitates homogeneous neighbourhoods. The development of the welfare state and rises in living standards have enabled the period spent in yeshiva study to be considerably extended.⁶⁹
 
 footnotes:
-⁶⁷ See, e.g., Chatam Sofer: Orach Chayim
-⁶⁸ The Netziv was an avid reader of newspapers. See Meir Bar-Ilan, Mivolozhin ad Yerushalayim
-⁶⁹ See, in addition to Friedman’s studies, Liebman and Don-Yehiya, Religion and Politics in Israel
+⁶⁷ See, e.g., Chatam Sofer: Orach Chayim, 99.
+⁶⁸ The Netziv was an avid reader of newspapers. See Meir Bar-Ilan, Mivolozhin ad Yerushalayim (2 vols.; Tel Aviv, 1971), i. 138, 163.
+⁶⁹ See, in addition to Friedman’s studies, Liebman and Don-Yehiya, Religion and Politics in Israel, 119–37.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 52
@@ -3161,11 +3161,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/52](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/52)
 
 
-An élite religiosity has thus developed within Orthodoxy itself, in opposition not only to non-Jews and non-Orthodox Jews, but to Orthodox Jews who temper their spirituality with an involvement with the world. A sharp contrast is drawn between *benei torah* (scholars) and *baalebatim* (laymen) in such remarks as “the opinion of the *baalebatim* is the reverse of the opinion of the Torah,” or “the truth is the opposite of what is believed by the masses.”⁷⁰ Halakhic practice becomes emblematic of membership of the élite.⁷¹, 89–120. Stringency reinforces the conception of Judaism as an act of segregation from a corrupt and corrupting world.
+An élite religiosity has thus developed within Orthodoxy itself, in opposition not only to non-Jews and non-Orthodox Jews, but to Orthodox Jews who temper their spirituality with an involvement with the world. A sharp contrast is drawn between *benei torah* (scholars) and *baalebatim* (laymen) in such remarks as “the opinion of the *baalebatim* is the reverse of the opinion of the Torah,” or “the truth is the opposite of what is believed by the masses.”⁷⁰ Halakhic practice becomes emblematic of membership of the élite.⁷¹ Stringency reinforces the conception of Judaism as an act of segregation from a corrupt and corrupting world.
 
 footnotes:
 ⁷⁰ Friedman, “Life Tradition,” 243, 253.
-⁷¹ This, of course, is a characteristic of sectarian religious organizations. See Wilson, Religion in Sociological Perspective
+⁷¹ This, of course, is a characteristic of sectarian religious organizations. See Wilson, Religion in Sociological Perspective, 89–120.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 53
@@ -3174,10 +3174,10 @@ footnotes:
 
 
 **MODERATION AS A RELIGIOUS NORM**
-Charles Liebman, a sociologist of unusual insight, has concluded from these phenomena that “extremism” is a “religious norm.”⁷², 22 (Mar. 1983), 75–86. He argues that “a propensity to religious extremism does not require explanation since it is entirely consistent with basic religious tenets and authentic religious orientations. It is religious moderation or religious liberalism, the willingness of religious adherents to accommodate themselves to their environment, to adapt their behavioural and belief patterns to prevailing cultural norms, to make peace with the world, that requires explanation.” On this interpretation, the unexpected rise of centres of Orthodox intensity in the last two decades is not an anomaly. It is the reinstatement of classic Jewish values.
+Charles Liebman, a sociologist of unusual insight, has concluded from these phenomena that “extremism” is a “religious norm.”⁷² He argues that “a propensity to religious extremism does not require explanation since it is entirely consistent with basic religious tenets and authentic religious orientations. It is religious moderation or religious liberalism, the willingness of religious adherents to accommodate themselves to their environment, to adapt their behavioural and belief patterns to prevailing cultural norms, to make peace with the world, that requires explanation.” On this interpretation, the unexpected rise of centres of Orthodox intensity in the last two decades is not an anomaly. It is the reinstatement of classic Jewish values.
 
 footnotes:
-⁷² Charles Liebman, “Extremism as a Religious Norm,” Journal for the Scientific Study of Religion
+⁷² Charles Liebman, “Extremism as a Religious Norm,” Journal for the Scientific Study of Religion, 22 (Mar. 1983), 75–86.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 54
@@ -3185,12 +3185,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/54](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/54)
 
 
-There is truth in this view, but not the whole truth. Jewish law aimed at the perfection of both society and the individual. To be sure, these did not wholly coincide. Maimonides developed two different typologies of the religious personality. He called them the *chakham* and the *chasid*, the sage and the saint.⁷³, 4; Yad, *De’ot*, 1; see also *Guide of the Perplexed*, iii. 53–54. The sage embodied in his character Judaism’s social ideals. He mediated between conflicting claims. He pursued the “middle way,” which Maimonides identified with the way of God. The concept of the *chakham* is closely linked with Maimonides’ understanding of Jewish law and prophetic leadership as essentially political.⁷⁴ (Philadelphia: JPS, 1987), 79–110; Lawrence V. Berman, “Maimonides on Political Leadership,” in Daniel Elazar (ed.), *Kinship and Consent* (Ramat Gan: Turtledove, 1981), 113–25. A religious leader must be able to “regulate the actions of man; he must complete every shortcoming, remove every excess, and prescribe for the conduct of all, so that the natural variety [of temperament within a society] should be counterbalanced by the uniformity of legislation, and the order of society be well established.”⁷⁵, ii. 40. Reconciling opposites and resolving conflicts are the art of governance, and it is through governance that man strives to imitate God.⁷⁶ The sage is one who has developed this skill, handling the conflicts within himself and his environment judiciously and with emotional detachment. He is the ideal type of the halakhic system considered as a social code.
+There is truth in this view, but not the whole truth. Jewish law aimed at the perfection of both society and the individual. To be sure, these did not wholly coincide. Maimonides developed two different typologies of the religious personality. He called them the *chakham* and the *chasid*, the sage and the saint.⁷³ The sage embodied in his character Judaism’s social ideals. He mediated between conflicting claims. He pursued the “middle way,” which Maimonides identified with the way of God. The concept of the *chakham* is closely linked with Maimonides’ understanding of Jewish law and prophetic leadership as essentially political.⁷⁴ A religious leader must be able to “regulate the actions of man; he must complete every shortcoming, remove every excess, and prescribe for the conduct of all, so that the natural variety [of temperament within a society] should be counterbalanced by the uniformity of legislation, and the order of society be well established.”⁷⁵ Reconciling opposites and resolving conflicts are the art of governance, and it is through governance that man strives to imitate God.⁷⁶ The sage is one who has developed this skill, handling the conflicts within himself and his environment judiciously and with emotional detachment. He is the ideal type of the halakhic system considered as a social code.
 
 footnotes:
-⁷³ Maimonides, Shemoneh Perakim
-⁷⁴ See on this Leo Strauss, Philosophy and Law
-⁷⁵ Guide of the Perplexed
+⁷³ Maimonides, Shemoneh Perakim, 4; Yad, De’ot, 1; see also Guide of the Perplexed, iii. 53–54.
+⁷⁴ See on this Leo Strauss, Philosophy and Law (Philadelphia: JPS, 1987), 79–110; Lawrence V. Berman, “Maimonides on Political Leadership,” in Daniel Elazar (ed.), Kinship and Consent (Ramat Gan: Turtledove, 1981), 113–25.
+⁷⁵ Guide of the Perplexed, ii. 40.
 ⁷⁶ Ibid., 54.
 
 
@@ -3199,12 +3199,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/55](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/55)
 
 
-The *chasid* or saint is altogether different. The term, for Maimonides, denotes excess.⁷⁷, Av. 5:6; *Guide of the Perplexed*, iii. 53. The *chasid* does not base his ethic on imitating the ways of God. His virtue arises from the imperfections of the human personality. Because man is more easily inclined to cowardice than courage, or to miserliness than generosity, the *chasid* maintains a psychic equilibrium by tending somewhat to the opposite extreme. The sage acts according to the law, and the law maximizes social perfection; but the saint acts “beyond the letter of the law.”⁷⁸ 1:5. His saintliness is the product of victory in a constant struggle against baser emotions, something unnecessary for the sage, who acts out of judgement, not passion. The *chasid* is the ideal type of the halakhic system considered as a code of individual, not social, perfection.⁷⁹ (New York: Sanhedrin Press, 1978), 102–23. Lichtenstein understands the chasid in terms of supererogation, but fails, I think, to do justice to Maimonides’ general preference for the *chakham* over the *chasid*. On this point see *Igerot Harayah*, i, nos. 89, 99–100, on the distinction between *chakhemei* and *chasidei umot haolam*. For other interpretations see Norman Lamm, “Hechakham Vehachasid Bemishnat Harambam,” in *Samuel Belkin Memorial Volume* (New York: Yeshiva University, 1981), 11–28; Marvin Fox, “The Doctrine of the Mean in Aristotle and Maimonides: A Comparative Study,” in id., *Interpreting Maimonides* (Chicago: University of Chicago Press, 1990), 93–123.
+The *chasid* or saint is altogether different. The term, for Maimonides, denotes excess.⁷⁷ The *chasid* does not base his ethic on imitating the ways of God. His virtue arises from the imperfections of the human personality. Because man is more easily inclined to cowardice than courage, or to miserliness than generosity, the *chasid* maintains a psychic equilibrium by tending somewhat to the opposite extreme. The sage acts according to the law, and the law maximizes social perfection; but the saint acts “beyond the letter of the law.”⁷⁸ His saintliness is the product of victory in a constant struggle against baser emotions, something unnecessary for the sage, who acts out of judgement, not passion. The *chasid* is the ideal type of the halakhic system considered as a code of individual, not social, perfection.⁷⁹
 
 footnotes:
-⁷⁷ Commentary on the Mishnah
-⁷⁸ Yad, De’ot
-⁷⁹ It will be clear that I understand Maimonides in a somewhat broader context than does Aharon Lichtenstein, “Does Jewish Tradition Recognize an Ethic Independent of Halakhah?,” in Menachem Kellner (ed.), Contemporary Jewish Ethics
+⁷⁷ Commentary on the Mishnah, Av. 5:6; Guide of the Perplexed, iii. 53.
+⁷⁸ Yad, De’ot 1:5.
+⁷⁹ It will be clear that I understand Maimonides in a somewhat broader context than does Aharon Lichtenstein, “Does Jewish Tradition Recognize an Ethic Independent of Halakhah?,” in Menachem Kellner (ed.), Contemporary Jewish Ethics (New York: Sanhedrin Press, 1978), 102–23. Lichtenstein understands the chasid in terms of supererogation, but fails, I think, to do justice to Maimonides’ general preference for the chakham over the chasid. On this point see Igerot Harayah, i, nos. 89, 99–100, on the distinction between chakhemei and chasidei umot haolam. For other interpretations see Norman Lamm, “Hechakham Vehachasid Bemishnat Harambam,” in Samuel Belkin Memorial Volume (New York: Yeshiva University, 1981), 11–28; Marvin Fox, “The Doctrine of the Mean in Aristotle and Maimonides: A Comparative Study,” in id., Interpreting Maimonides (Chicago: University of Chicago Press, 1990), 93–123.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 56
@@ -3212,12 +3212,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/56](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/56)
 
 
-Considered in isolation, the saint is greater than the sage. But the halakhic system does not encourage us to consider individuals in isolation. The way of the sage is therefore normative – “We are commanded to walk in these middle ways, which are the good and right ways, as it is said, ‘And you shall walk in his ways’”⁸⁰ 1:6. – while the way of the saint is a concession to human emotion. But there are times, says Maimonides, when the way of the sage is unavailable as an ideal. The sage embodies social virtue. When society is irretrievably degenerate, social virtue is impossible. “If [virtuous men] saw that due to the corruption of the people of the city they would be corrupted through contact with them...and that social intercourse with them would bring about the debasement of their own moral habits, then they withdrew to desolate places where there are no evil men.”⁸¹, 4. In his law-code Maimonides envisages the possibility that all societies at a particular time might be corrupt, “as is the case now.”⁸² 6:1. Compare the closing passages of Maimonides’ Epistle on Martyrdom and his letter to the sages of Lunel. When social perfection is impossible, individual perfection remains. When the times are out of joint, one must live as a saint.
+Considered in isolation, the saint is greater than the sage. But the halakhic system does not encourage us to consider individuals in isolation. The way of the sage is therefore normative – “We are commanded to walk in these middle ways, which are the good and right ways, as it is said, ‘And you shall walk in his ways’”⁸⁰ – while the way of the saint is a concession to human emotion. But there are times, says Maimonides, when the way of the sage is unavailable as an ideal. The sage embodies social virtue. When society is irretrievably degenerate, social virtue is impossible. “If [virtuous men] saw that due to the corruption of the people of the city they would be corrupted through contact with them...and that social intercourse with them would bring about the debasement of their own moral habits, then they withdrew to desolate places where there are no evil men.”⁸¹ In his law-code Maimonides envisages the possibility that all societies at a particular time might be corrupt, “as is the case now.”⁸² When social perfection is impossible, individual perfection remains. When the times are out of joint, one must live as a saint.
 
 footnotes:
-⁸⁰ Yad, De’ot
-⁸¹ Shemoneh Perakim
-⁸² Yad, De’ot
+⁸⁰ Yad, De’ot 1:6.
+⁸¹ Shemoneh Perakim, 4.
+⁸² Yad, De’ot 6:1. Compare the closing passages of Maimonides’ Epistle on Martyrdom and his letter to the sages of Lunel.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 57
@@ -3233,10 +3233,10 @@ We can now assess Charles Liebman’s claim that extremism is a religious norm. 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/58](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%205%3B%20Tradition%20and%20Diversity/r/58)
 
 
-But the ethic of the *chasid* takes precedence over that of the *chakham* only in circumstances that are themselves deviant. Maimonides’ philosophy of halakhah is a compelling statement of moderation as a religious norm. Jewish law is coextensive with the Jewish people. It is the constitution of Jewish society. It is therefore constrained from extremism. So seriously did Maimonides take this fact that he argued that biblical law itself was gradualist and made many concessions to the weaknesses of the Israelites in the wilderness. Every law, even divine law, must reckon with the human situation and must legislate for a real society, even as it aspires to an ideal one.⁸³, iii. 32.
+But the ethic of the *chasid* takes precedence over that of the *chakham* only in circumstances that are themselves deviant. Maimonides’ philosophy of halakhah is a compelling statement of moderation as a religious norm. Jewish law is coextensive with the Jewish people. It is the constitution of Jewish society. It is therefore constrained from extremism. So seriously did Maimonides take this fact that he argued that biblical law itself was gradualist and made many concessions to the weaknesses of the Israelites in the wilderness. Every law, even divine law, must reckon with the human situation and must legislate for a real society, even as it aspires to an ideal one.⁸³
 
 footnotes:
-⁸³ Guide of the Perplexed
+⁸³ Guide of the Perplexed, iii. 32.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 5; Tradition and Diversity 59
@@ -3383,10 +3383,10 @@ Our initial expectation of Orthodox-Reform reconciliation must therefore be low.
 
 
 **HALAKHIC INCLUSIVISM**
-In 1861, Rabbi Jacob Ettlinger, one of the foremost halakhic authorities in Germany, was asked the following question. One who desecrates the Sabbath in public is regarded as having placed himself outside the community. According to some, he is regarded as a non-Jew and it is forbidden to drink his wine. Does this apply to contemporary Jewish transgressors? Ettlinger divides his answer into two sections, legal and factual. The law, he believes, is in accordance with those who rule strictly, that one may not drink the wine of one who publicly breaks the Sabbath. But the facts of contemporary Jewish life call for careful evaluation. “I find it difficult,” he writes, “to know how to judge the Jewish sinners of our time. So far has the plague [of religious laxity] spread that the majority think it permissible to break the Sabbath. Perhaps, then, they are to be treated as one who believes, wrongly, that an act is permitted – who is regarded as almost, but not quite, a deliberate sinner. Some of them recite the Sabbath prayers and *kiddush* [sanctification said over wine], and then proceed to desecrate the Sabbath by doing work that is biblically and rabbinically forbidden.”¹, NS 23.
+In 1861, Rabbi Jacob Ettlinger, one of the foremost halakhic authorities in Germany, was asked the following question. One who desecrates the Sabbath in public is regarded as having placed himself outside the community. According to some, he is regarded as a non-Jew and it is forbidden to drink his wine. Does this apply to contemporary Jewish transgressors? Ettlinger divides his answer into two sections, legal and factual. The law, he believes, is in accordance with those who rule strictly, that one may not drink the wine of one who publicly breaks the Sabbath. But the facts of contemporary Jewish life call for careful evaluation. “I find it difficult,” he writes, “to know how to judge the Jewish sinners of our time. So far has the plague [of religious laxity] spread that the majority think it permissible to break the Sabbath. Perhaps, then, they are to be treated as one who believes, wrongly, that an act is permitted – who is regarded as almost, but not quite, a deliberate sinner. Some of them recite the Sabbath prayers and *kiddush* [sanctification said over wine], and then proceed to desecrate the Sabbath by doing work that is biblically and rabbinically forbidden.”¹
 
 footnotes:
-¹ Binyan Tzion
+¹ Binyan Tzion, NS 23.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 11
@@ -3402,10 +3402,10 @@ The reason why one who publicly desecrates the Sabbath is regarded as an apostat
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/12](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/12)
 
 
-The responsum touches on fundamentals. Judaism is the religion of a particular people. From this, two consequences follow. It is *inclusive* towards Jews, and *pluralist* towards other faiths. All Jews are embraced by the covenant of Sinai. But the covenant is not addressed to other nations, so that there is no equivalent in Judaism of the doctrine of *extra ecclesiam non salus.* One does not have to be a Jew to merit eternal life. These views would suggest a Judaism of extreme religious tolerance. But there are limits. Tradition maintains that there are Jews and non-Jews who have no share in the world to come. For Jews the most obvious exclusion is heresy, denial of one of the fundamentals of Jewish faith.² 3:6–14. For non-Jews, it is denial of monotheism.
+The responsum touches on fundamentals. Judaism is the religion of a particular people. From this, two consequences follow. It is *inclusive* towards Jews, and *pluralist* towards other faiths. All Jews are embraced by the covenant of Sinai. But the covenant is not addressed to other nations, so that there is no equivalent in Judaism of the doctrine of *extra ecclesiam non salus.* One does not have to be a Jew to merit eternal life. These views would suggest a Judaism of extreme religious tolerance. But there are limits. Tradition maintains that there are Jews and non-Jews who have no share in the world to come. For Jews the most obvious exclusion is heresy, denial of one of the fundamentals of Jewish faith.² For non-Jews, it is denial of monotheism.
 
 footnotes:
-² Yad, Teshuvah
+² Yad, Teshuvah 3:6–14.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 13
@@ -3413,14 +3413,14 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/13](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/13)
 
 
-Was it possible to be lenient, even so? It was. As far as non-Jews were concerned, the Talmud had recorded the dictum of Rabbi Jochanan that “the gentiles outside the land [of Israel] are not idolaters. They are merely following their fathers’ customs [*minhag avoteihem beyadeihem*].”³ This principle was used by Rabbenu Gershom,⁴, 24–36. along with other considerations, to defend the medieval Jewish practice of trading with gentiles on their festivals, something which the Mishnah had forbidden.⁵ In relation to Jews, the Talmud had used the concept of “a child brought up by gentiles [*tinok shenishbah*]” to describe a situation in which a Jew might transgress Jewish law without being in a position to know that what he was doing was forbidden.⁶ Maimonides had invoked the idea to rule that Karaites, other than those of the first generation, were not deliberate rebels against rabbinic Judaism. One should not shun them, but instead “draw them with words of peace” so that they repented and returned to the ways of Torah.⁷ 3:3.
+Was it possible to be lenient, even so? It was. As far as non-Jews were concerned, the Talmud had recorded the dictum of Rabbi Jochanan that “the gentiles outside the land [of Israel] are not idolaters. They are merely following their fathers’ customs [*minhag avoteihem beyadeihem*].”³ This principle was used by Rabbenu Gershom,⁴ along with other considerations, to defend the medieval Jewish practice of trading with gentiles on their festivals, something which the Mishnah had forbidden.⁵ In relation to Jews, the Talmud had used the concept of “a child brought up by gentiles [*tinok shenishbah*]” to describe a situation in which a Jew might transgress Jewish law without being in a position to know that what he was doing was forbidden.⁶ Maimonides had invoked the idea to rule that Karaites, other than those of the first generation, were not deliberate rebels against rabbinic Judaism. One should not shun them, but instead “draw them with words of peace” so that they repented and returned to the ways of Torah.⁷
 
 footnotes:
 ³ Chullin 13b.
-⁴ See Katz, Exclusiveness and Tolerance
+⁴ See Katz, Exclusiveness and Tolerance, 24–36.
 ⁵ Mish. Avodah Zarah 1:1.
 ⁶ See Shabbat 68b, Shevuot 5a.
-⁷ Yad, Mamrim
+⁷ Yad, Mamrim 3:3.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 14
@@ -3428,14 +3428,14 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/14](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/14)
 
 
-The strategy in both cases is similar. It involves seeing the heresy concerned as inherited, not chosen. It represents habit, not conviction. It applies to belief systems the idea of duress (*ones*). One who acts under duress lacks the requisite intention. He is not the true author of his acts. So, too, there is a concept of cultural duress. One who is brought up in a tradition of erroneous beliefs is not the true author of those beliefs. In this case, heresy is due to outside influences and cultural conditioning, not to a personal act of rebellion against divine law. Rabbi Ettlinger applies both strategies to the Jewish transgressors of his day. They are acting out of habit and misguided parental influence. They are sinners, but not heretics. They remain within the halakhic community. One may therefore drink their wine. Following this precedent, Rabbi David Zvi Hoffmann ruled that one may count them in a quorum for prayer.⁸, i. 29. Rabbi Joseph Saul Nathansohn, author of the responsa *Shoel Umeshiv,* concurred.⁹ Rabbi Chayyim Ozer Grodzinski included Ettlinger’s reasoning in ruling that Sabbath-breakers might be counted in certain circumstances as valid witnesses.¹⁰, iii. 25. Other authorities, among them Rabbi Abraham Karelitz¹¹ on *Yoreh De’ah* (Bnei Brak: Greineman, 1973), 2:16. and Rabbi Kook,¹², i. 138. ruled that the category of heretic was inapplicable today.
+The strategy in both cases is similar. It involves seeing the heresy concerned as inherited, not chosen. It represents habit, not conviction. It applies to belief systems the idea of duress (*ones*). One who acts under duress lacks the requisite intention. He is not the true author of his acts. So, too, there is a concept of cultural duress. One who is brought up in a tradition of erroneous beliefs is not the true author of those beliefs. In this case, heresy is due to outside influences and cultural conditioning, not to a personal act of rebellion against divine law. Rabbi Ettlinger applies both strategies to the Jewish transgressors of his day. They are acting out of habit and misguided parental influence. They are sinners, but not heretics. They remain within the halakhic community. One may therefore drink their wine. Following this precedent, Rabbi David Zvi Hoffmann ruled that one may count them in a quorum for prayer.⁸ Rabbi Joseph Saul Nathansohn, author of the responsa *Shoel Umeshiv,* concurred.⁹ Rabbi Chayyim Ozer Grodzinski included Ettlinger’s reasoning in ruling that Sabbath-breakers might be counted in certain circumstances as valid witnesses.¹⁰ Other authorities, among them Rabbi Abraham Karelitz¹¹ and Rabbi Kook,¹² ruled that the category of heretic was inapplicable today.
 
 footnotes:
-⁸ Melamed Leho’il
+⁸ Melamed Leho’il, i. 29.
 ⁹ Cited ibid.
-¹⁰ Achi’ezer
-¹¹ Chazon Ish
-¹² Igerot Harayah
+¹⁰ Achi’ezer, iii. 25.
+¹¹ Chazon Ish on Yoreh De’ah (Bnei Brak: Greineman, 1973), 2:16.
+¹² Igerot Harayah, i. 138.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 15
@@ -3460,10 +3460,10 @@ There is a difference between halakhic possibility and halakhic actuality. There
 
 
 **INCLUSIVISM: THE RATIONALE OF COVENANT**
-Here we can only speculate. The halakhic literature, like other legal literature, generally hides its underlying evaluations. It is concerned to demonstrate that its conclusions follow from the antecedent sources, and that apparently conflicting texts neither contradict nor compromise the judgement reached. As Nachum Rabinovitch observes, “The purpose of a responsum is not primarily to explain why the law holds in a particular case. It is rather to prove that no matter how we look at a particular issue, the decision could not be otherwise…. Naturally when it comes to explaining the real motivations for the decision, the responsum may be downright misleading because the positive reasons for the law may not be adequately stressed.”¹³, 1:4 (1979), 18.
+Here we can only speculate. The halakhic literature, like other legal literature, generally hides its underlying evaluations. It is concerned to demonstrate that its conclusions follow from the antecedent sources, and that apparently conflicting texts neither contradict nor compromise the judgement reached. As Nachum Rabinovitch observes, “The purpose of a responsum is not primarily to explain why the law holds in a particular case. It is rather to prove that no matter how we look at a particular issue, the decision could not be otherwise…. Naturally when it comes to explaining the real motivations for the decision, the responsum may be downright misleading because the positive reasons for the law may not be adequately stressed.”¹³
 
 footnotes:
-¹³ Nachum Rabinovitch, “A Halakhic View of the Non-Jew,” L’Eylah
+¹³ Nachum Rabinovitch, “A Halakhic View of the Non-Jew,” L’Eylah, 1:4 (1979), 18.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 18
@@ -3471,12 +3471,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/18](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/18)
 
 
-Let me say immediately what this does *not* imply. Reform thinkers have pointed to it as evidence of the “subjectivity” of halakhic decision making.¹⁴, 13 (1964), 211–19. Conservative ideologists interpret it as evidence of halakhah’s historicity.¹⁵, 28 (1979), 263–82. A halakhic authority, they argue, is the product of his time, environment, and culture, and his rulings reflect the fact. Some Orthodox thinkers have been misrepresented as denying the phenomenon altogether, as if halakhic conclusions followed deductively from textual premisses and there were no “hard cases” in Jewish law.¹⁶ (New York: Ktav, 1977), xiii–xviii, and “Halakhah as an Absolute,” *Judaism*, 29 (1980), 30–37 – have been understood this way. See, e.g., David Singer, “Who Are Today’s Modern Orthodox?,” *Sh’ma*, 13:257 (Sept. 16, 1983), 112–15, and the ensuing debate.
+Let me say immediately what this does *not* imply. Reform thinkers have pointed to it as evidence of the “subjectivity” of halakhic decision making.¹⁴ Conservative ideologists interpret it as evidence of halakhah’s historicity.¹⁵ A halakhic authority, they argue, is the product of his time, environment, and culture, and his rulings reflect the fact. Some Orthodox thinkers have been misrepresented as denying the phenomenon altogether, as if halakhic conclusions followed deductively from textual premisses and there were no “hard cases” in Jewish law.¹⁶
 
 footnotes:
-¹⁴ Eugene B. Borowitz, “Subjectivity and the Halakhic Process,” Judaism
-¹⁵ See, e.g., Robert Gordis, “A Dynamic Halakhah: Principles and Procedures of Jewish Law,” Judaism
-¹⁶ Some of J. David Bleich’s presentations – e.g., his “Introduction: The Methodology of Halakhah,” Contemporary Halakhic Problems
+¹⁴ Eugene B. Borowitz, “Subjectivity and the Halakhic Process,” Judaism, 13 (1964), 211–19.
+¹⁵ See, e.g., Robert Gordis, “A Dynamic Halakhah: Principles and Procedures of Jewish Law,” Judaism, 28 (1979), 263–82.
+¹⁶ Some of J. David Bleich’s presentations – e.g., his “Introduction: The Methodology of Halakhah,” Contemporary Halakhic Problems (New York: Ktav, 1977), xiii–xviii, and “Halakhah as an Absolute,” Judaism, 29 (1980), 30–37 – have been understood this way. See, e.g., David Singer, “Who Are Today’s Modern Orthodox?,” Sh’ma, 13:257 (Sept. 16, 1983), 112–15, and the ensuing debate.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 19
@@ -3500,10 +3500,10 @@ Ronald Dworkin, speaking of law generally, has made the point well:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/21](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/21)
 
 
-Any judge forced to decide a lawsuit will find, if he looks in the appropriate books, records of many arguably similar cases decided over decades or even centuries past by many other judges of different styles and judicial and political philosophies.... Each judge must regard himself, in deciding the new case before him, as a partner in a complex chain enterprise of which these innumerable decisions, structures, conventions, and practices are the history; it is his job to continue that history into the future through what he does today.... So he must determine, according to his own judgement, what the earlier decisions come to, what the point or theme of the practice so far, taken as a whole, really is.¹⁷, 159.
+Any judge forced to decide a lawsuit will find, if he looks in the appropriate books, records of many arguably similar cases decided over decades or even centuries past by many other judges of different styles and judicial and political philosophies.... Each judge must regard himself, in deciding the new case before him, as a partner in a complex chain enterprise of which these innumerable decisions, structures, conventions, and practices are the history; it is his job to continue that history into the future through what he does today.... So he must determine, according to his own judgement, what the earlier decisions come to, what the point or theme of the practice so far, taken as a whole, really is.¹⁷
 
 footnotes:
-¹⁷ Dworkin, A Matter of Principle
+¹⁷ Dworkin, A Matter of Principle, 159.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 22
@@ -3519,10 +3519,10 @@ Applying this to the case in hand, what “point” or “theme” of Judaism, t
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/23](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/23)
 
 
-The first, surely, is this. Halakhah is intrinsically inclusive because its object, *keneset Yisrael,* is a community of birth as well as faith. Michael Wyschogrod puts clearly a proposition that lies at the heart of classic Jewish self-definition. “The foundation of Judaism is the family identity of the Jewish people as the descendants of Abraham, Isaac and Jacob. Whatever else is added to this must be seen as growing out of and related to the basic identity of the Jewish people as the seed of Abraham elected by God through descent from Abraham. This is the crux of the mystery of God’s election.”¹⁸, 57. Wyschogrod draws this conclusion: “The house of Israel is therefore not a voluntary association defined by acceptance or rejection of a set of propositions.”¹⁹
+The first, surely, is this. Halakhah is intrinsically inclusive because its object, *keneset Yisrael,* is a community of birth as well as faith. Michael Wyschogrod puts clearly a proposition that lies at the heart of classic Jewish self-definition. “The foundation of Judaism is the family identity of the Jewish people as the descendants of Abraham, Isaac and Jacob. Whatever else is added to this must be seen as growing out of and related to the basic identity of the Jewish people as the seed of Abraham elected by God through descent from Abraham. This is the crux of the mystery of God’s election.”¹⁸ Wyschogrod draws this conclusion: “The house of Israel is therefore not a voluntary association defined by acceptance or rejection of a set of propositions.”¹⁹
 
 footnotes:
-¹⁸ Michael Wyschogrod, The Body of Faith
+¹⁸ Michael Wyschogrod, The Body of Faith, 57.
 ¹⁹ Ibid., 175.
 
 
@@ -3542,10 +3542,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/25](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/25)
 
 
-Maimonides accordingly wrote that when a person belongs to *klal Yisrael*, the faith-community of Israel, “it is incumbent upon us to love him, to care for him, and to do all for him that God commanded us to do for one another in the way of affection and brotherly sympathy.” He continued: “And this is so even if he were to be guilty of every transgression possible, by reason of power of desire or the mastery of base natural passions. He will receive punishment according to the measure of his perversity, but he will have a portion in the world to come, even though he be one of the transgressors in Israel.”²¹, Sanh., ch. 10, Intro.
+Maimonides accordingly wrote that when a person belongs to *klal Yisrael*, the faith-community of Israel, “it is incumbent upon us to love him, to care for him, and to do all for him that God commanded us to do for one another in the way of affection and brotherly sympathy.” He continued: “And this is so even if he were to be guilty of every transgression possible, by reason of power of desire or the mastery of base natural passions. He will receive punishment according to the measure of his perversity, but he will have a portion in the world to come, even though he be one of the transgressors in Israel.”²¹
 
 footnotes:
-²¹ Maimonides, Commentary on the Mishnah
+²¹ Maimonides, Commentary on the Mishnah, Sanh., ch. 10, Intro.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 26
@@ -3561,10 +3561,10 @@ The principle was put to the test in an acute form in the Middle Ages. At variou
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/27](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/27)
 
 
-The question came to Maimonides in the wake of the invasion of Spain by the Almohades, an aggressive Muslim sect that sought forced conversions to Islam. Maimonides’ family had left Spain for this reason. Of those who remained, some chose to die. Others converted. A rabbi had ruled that the *conversos* were henceforth to be regarded as gentiles. Any Jewish religious act they now did would be not a *mitzvah* but an additional transgression. Maimonides, shocked by this ruling, wrote his *Epistle on Martyrdom* in reply. It remains one of the classic texts of halakhic inclusivism.²², 13–90.
+The question came to Maimonides in the wake of the invasion of Spain by the Almohades, an aggressive Muslim sect that sought forced conversions to Islam. Maimonides’ family had left Spain for this reason. Of those who remained, some chose to die. Others converted. A rabbi had ruled that the *conversos* were henceforth to be regarded as gentiles. Any Jewish religious act they now did would be not a *mitzvah* but an additional transgression. Maimonides, shocked by this ruling, wrote his *Epistle on Martyrdom* in reply. It remains one of the classic texts of halakhic inclusivism.²²
 
 footnotes:
-²² The text is available in English translation in Halkin (trans.), Crisis and Leadership
+²² The text is available in English translation in Halkin (trans.), Crisis and Leadership, 13–90.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 28
@@ -3611,11 +3611,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/32](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/32)
 
 
-Some such perception undoubtedly informs the rulings of Rabbi Ettlinger and others. The weight of Jewish values lay on the side of inclusion. If by a formal halakhic device the person publicly desecrating the Sabbath could be kept within the community, then it should be invoked. But this rationale, though powerful, is not enough. An analogy could not be drawn between idolatry and heresy. Idolatry was a sin. Heresy was a rebellion. One could worship idols and still be counted within the covenantal family. But heresy, wrote Maimonides, was an act of self-exclusion from the family.²⁶, Sanh., ch. 10, Intro. In his code he had written that “the Torah is very solicitous for the lives of Israelites, whether they are righteous or wicked, *since* all Israelites acknowledge God and believe in the essentials of our religion.”²⁷ 13:14. The “since” was crucial. How then could one go further and include secular or liberal Jews, who did not accept “the essentials of our religion,” within the scope of Jewish peoplehood, halakhically conceived?
+Some such perception undoubtedly informs the rulings of Rabbi Ettlinger and others. The weight of Jewish values lay on the side of inclusion. If by a formal halakhic device the person publicly desecrating the Sabbath could be kept within the community, then it should be invoked. But this rationale, though powerful, is not enough. An analogy could not be drawn between idolatry and heresy. Idolatry was a sin. Heresy was a rebellion. One could worship idols and still be counted within the covenantal family. But heresy, wrote Maimonides, was an act of self-exclusion from the family.²⁶ In his code he had written that “the Torah is very solicitous for the lives of Israelites, whether they are righteous or wicked, *since* all Israelites acknowledge God and believe in the essentials of our religion.”²⁷ The “since” was crucial. How then could one go further and include secular or liberal Jews, who did not accept “the essentials of our religion,” within the scope of Jewish peoplehood, halakhically conceived?
 
 footnotes:
-²⁶ Maimonides, Commentary on the Mishnah
-²⁷ Yad, Rotze’ach
+²⁶ Maimonides, Commentary on the Mishnah, Sanh., ch. 10, Intro.
+²⁷ Yad, Rotze’ach 13:14.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 33
@@ -3632,12 +3632,12 @@ It was here that the deeply negative view of contemporary culture taken by a num
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/34](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/34)
 
 
-The Talmud, as we have seen, had used the idea of cultural duress. It had spoken of a *tinok shenishbah*, a child brought up among gentiles and who could not therefore have been expected to know the law. But the concept meant what it said. It spoke of an exceptional occurrence: a child raised outside the Jewish community, lacking all knowledge of Judaism. Rabbi Moses Isserles had defined a *tinok shenishbah* as *eino yode’a mitorat Yisrael kelal,* one who “knows nothing at all of Jewish law.”²⁸ on *Yoreh De’ah* 159:6. The generalization of the concept to a broad spectrum of Jews who knew what Jewish law was and had chosen not to follow it was a radical halakhic stroke. The reasoning of Rabbi Kook and Rabbi Karelitz – an authority broadly within the school of Rabbi Moses Sofer – is illuminating in this context. Kook uses a closely related idea, that of passion considered as duress. The Tosafists²⁹ on Sanhedrin 26b, s.v. *hechashud*; Gittin 41b, s.v. *kofin*. had employed this idea specifically in the case of sexual passion. To apply it to a cultural context is a daring generalization. But this is what Kook does. “The same [reasoning adopted by the Tosafists] applies to the “bad maid,” the mood of the times, who has been permitted by the will of Heaven to exercise sway prior to being totally vanquished, and who has seduced many of our young children with all her many charms to whore after her. They were fully under duress, and God forbid that we judge them as acting voluntarily.”³⁰, i. 138. Kook does not predicate his defence of a rebellious generation on a lack of knowledge of Judaism. He bases it instead on the powerful counter-attractions of the secular culture to which they have been exposed.
+The Talmud, as we have seen, had used the idea of cultural duress. It had spoken of a *tinok shenishbah*, a child brought up among gentiles and who could not therefore have been expected to know the law. But the concept meant what it said. It spoke of an exceptional occurrence: a child raised outside the Jewish community, lacking all knowledge of Judaism. Rabbi Moses Isserles had defined a *tinok shenishbah* as *eino yode’a mitorat Yisrael kelal,* one who “knows nothing at all of Jewish law.”²⁸ The generalization of the concept to a broad spectrum of Jews who knew what Jewish law was and had chosen not to follow it was a radical halakhic stroke. The reasoning of Rabbi Kook and Rabbi Karelitz – an authority broadly within the school of Rabbi Moses Sofer – is illuminating in this context. Kook uses a closely related idea, that of passion considered as duress. The Tosafists²⁹ had employed this idea specifically in the case of sexual passion. To apply it to a cultural context is a daring generalization. But this is what Kook does. “The same [reasoning adopted by the Tosafists] applies to the “bad maid,” the mood of the times, who has been permitted by the will of Heaven to exercise sway prior to being totally vanquished, and who has seduced many of our young children with all her many charms to whore after her. They were fully under duress, and God forbid that we judge them as acting voluntarily.”³⁰ Kook does not predicate his defence of a rebellious generation on a lack of knowledge of Judaism. He bases it instead on the powerful counter-attractions of the secular culture to which they have been exposed.
 
 footnotes:
-²⁸ Rema
-²⁹ Tosafot
-³⁰ Igerot Harayah
+²⁸ Rema on Yoreh De’ah 159:6.
+²⁹ Tosafot on Sanhedrin 26b, s.v. hechashud; Gittin 41b, s.v. kofin.
+³⁰ Igerot Harayah, i. 138.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 35
@@ -3645,14 +3645,14 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/35](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/35)
 
 
-Rabbi Karelitz uses two arguments, one social, the other spiritual, to render the concept of heresy inapplicable in the modern age. The first is this. Jewish law permits one to hate the wrongdoer.³¹ But this is so only after he has rejected rebuke.³² 13:14; *Hagahot Maimoniyot* on Yad, *De’ot* 6:3; *Sefer Hachinukh* (Venice, 1523), 245. Rebuke is impossible nowadays.³³ Therefore, one must love the wrongdoer.³⁴ on *Yoreh De’ah* 2:28. The reasoning is cited here and elsewhere in the name of the Maharam of Lublin, citing his responsum 13. That ruling, however, though it deals with the subject of rebuke, does not make the point advanced by the Chazon Ish. It can, however, be inferred from the sources cited above. This is essentially a sociological argument, based on the demise of traditional structures of religious authority. Though it rests wholly on talmudic and medieval sources, the inference it draws is characteristically modern. Indeed, on the basis of the same sources, a medieval authority had come to precisely the opposite conclusion: in the face of widespread transgression one should redouble one’s efforts to rebuke, even beyond the limits laid down in the Talmud.³⁵ on Beitzah 30a. The Talmud there had formulated the principle “Let Israel go their way. Better that they sin unwittingly than that they sin deliberately.” This placed a limit on rebuke. Under certain circumstances, where one’s words would not be heeded, it was better to be silent than to speak. The medieval authorities debated the precise location of this limit. Ritva, however, in the name of “a distinguished Ashkenazi rabbi,” cites the view that “this principle was intended only for those times. In the present generation, however, when people are lax about many matters, one should rather make a ‘fence around the Torah.’ Even when the transgression is only of rabbinic law, we should protest and impose penalties so that people sin neither unwittingly nor deliberately.” Ritva adds that this seems to him to be correct. Rabbi Karelitz is writing in an age in which coercion and persuasion lack power. The concept of rebellion is intimately related to that of authority. When authority wanes, there ceases to be rebellion as traditionally understood.
+Rabbi Karelitz uses two arguments, one social, the other spiritual, to render the concept of heresy inapplicable in the modern age. The first is this. Jewish law permits one to hate the wrongdoer.³¹ But this is so only after he has rejected rebuke.³² Rebuke is impossible nowadays.³³ Therefore, one must love the wrongdoer.³⁴ This is essentially a sociological argument, based on the demise of traditional structures of religious authority. Though it rests wholly on talmudic and medieval sources, the inference it draws is characteristically modern. Indeed, on the basis of the same sources, a medieval authority had come to precisely the opposite conclusion: in the face of widespread transgression one should redouble one’s efforts to rebuke, even beyond the limits laid down in the Talmud.³⁵ Rabbi Karelitz is writing in an age in which coercion and persuasion lack power. The concept of rebellion is intimately related to that of authority. When authority wanes, there ceases to be rebellion as traditionally understood.
 
 footnotes:
 ³¹ Pesachim 113b.
-³² See Yad, Rotze’ach
+³² See Yad, Rotze’ach 13:14; Hagahot Maimoniyot on Yad, De’ot 6:3; Sefer Hachinukh (Venice, 1523), 245.
 ³³ See Arakhin 16b.
-³⁴ Chazon Ish
-³⁵ Ritva, cited in Shitah Mekubetzet
+³⁴ Chazon Ish on Yoreh De’ah 2:28. The reasoning is cited here and elsewhere in the name of the Maharam of Lublin, citing his responsum 13. That ruling, however, though it deals with the subject of rebuke, does not make the point advanced by the Chazon Ish. It can, however, be inferred from the sources cited above.
+³⁵ Ritva, cited in Shitah Mekubetzet on Beitzah 30a. The Talmud there had formulated the principle “Let Israel go their way. Better that they sin unwittingly than that they sin deliberately.” This placed a limit on rebuke. Under certain circumstances, where one’s words would not be heeded, it was better to be silent than to speak. The medieval authorities debated the precise location of this limit. Ritva, however, in the name of “a distinguished Ashkenazi rabbi,” cites the view that “this principle was intended only for those times. In the present generation, however, when people are lax about many matters, one should rather make a ‘fence around the Torah.’ Even when the transgression is only of rabbinic law, we should protest and impose penalties so that people sin neither unwittingly nor deliberately.” Ritva adds that this seems to him to be correct.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 36
@@ -3660,10 +3660,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/36](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/36)
 
 
-The second argument is the most radical recorded in the literature. The severe punishment meted out to the heretic belonged, he argues, to a world in which divine providence was evident to all. Not only was heresy under such circumstances an unpardonable rebellion, but its punishment was perceived by the community as contributing to its own welfare. People knew that a community which left heretics unpunished would itself be punished by sword and pestilence. Nowadays, however, the ways of providence are hidden. Far from contributing to social order, the punishment of heretics would seem, to the majority of Jews, to be an unwarranted act of destructive authoritarianism. Instead of mending the breach of observance, it would widen it. Therefore we must try instead to draw back unbelievers not through punitive sanction but through “the bonds of love.”³⁶ on *Yoreh De’ah* 2:16.
+The second argument is the most radical recorded in the literature. The severe punishment meted out to the heretic belonged, he argues, to a world in which divine providence was evident to all. Not only was heresy under such circumstances an unpardonable rebellion, but its punishment was perceived by the community as contributing to its own welfare. People knew that a community which left heretics unpunished would itself be punished by sword and pestilence. Nowadays, however, the ways of providence are hidden. Far from contributing to social order, the punishment of heretics would seem, to the majority of Jews, to be an unwarranted act of destructive authoritarianism. Instead of mending the breach of observance, it would widen it. Therefore we must try instead to draw back unbelievers not through punitive sanction but through “the bonds of love.”³⁶
 
 footnotes:
-³⁶ Chazon Ish
+³⁶ Chazon Ish on Yoreh De’ah 2:16.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 37
@@ -3682,11 +3682,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/38](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/38)
 
 
-The rulings of Rabbis Ettlinger, Kook, and Karelitz reveal a finely honed insight into what in a secular context would be called the sociology of knowledge. The religious beliefs of Orthodoxy were no longer objectified in the structures of Jewish social reality. In the traditional situation, “the world as defined by the religious institution in question was *the* world, maintained not just by the mundane powers of the society and the instruments of social control, but much more fundamentally maintained by the ‘common sense’ of the members of that society.”³⁸, 134. See also Peter L. Berger and Thomas Luckmann, *The Social Construction of Reality* (London: Pelican, 1987). Heresy in such an environment is necessarily deviant, a rebellion against a self-evident world order. But emancipation had broken the congruence between Jewish belief and external reality. Tradition lost “the quality of self-evident intersubjective plausibility.”³⁹, 151. As Ettlinger and Hoffmann put it: how could Sabbath-breaking be evidence of a denial of faith when most Jews regarded it as permitted? As Kook and Karelitz argued, in the contemporary cultural context heresy itself could no longer be regarded as culpable, even if it remained heresy. The leniency of these rulings is directly related to the seriousness with which Orthodoxy took the assault of modernity. Those like Samson Raphael Hirsch who were more inclined to take modernity in their stride were, as we shall see in the next chapter, dramatically less sympathetic to doctrinal deviance.
+The rulings of Rabbis Ettlinger, Kook, and Karelitz reveal a finely honed insight into what in a secular context would be called the sociology of knowledge. The religious beliefs of Orthodoxy were no longer objectified in the structures of Jewish social reality. In the traditional situation, “the world as defined by the religious institution in question was *the* world, maintained not just by the mundane powers of the society and the instruments of social control, but much more fundamentally maintained by the ‘common sense’ of the members of that society.”³⁸ Heresy in such an environment is necessarily deviant, a rebellion against a self-evident world order. But emancipation had broken the congruence between Jewish belief and external reality. Tradition lost “the quality of self-evident intersubjective plausibility.”³⁹ As Ettlinger and Hoffmann put it: how could Sabbath-breaking be evidence of a denial of faith when most Jews regarded it as permitted? As Kook and Karelitz argued, in the contemporary cultural context heresy itself could no longer be regarded as culpable, even if it remained heresy. The leniency of these rulings is directly related to the seriousness with which Orthodoxy took the assault of modernity. Those like Samson Raphael Hirsch who were more inclined to take modernity in their stride were, as we shall see in the next chapter, dramatically less sympathetic to doctrinal deviance.
 
 footnotes:
-³⁸ Berger, The Sacred Canopy
-³⁹ Berger, The Sacred Canopy
+³⁸ Berger, The Sacred Canopy, 134. See also Peter L. Berger and Thomas Luckmann, The Social Construction of Reality (London: Pelican, 1987).
+³⁹ Berger, The Sacred Canopy, 151.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 39
@@ -3695,10 +3695,10 @@ footnotes:
 
 
 **INCLUSIVITY AND THE DESIRE TO BE INCLUDED**
-So behind halakhic inclusivism lay covenantal consciousness on the one hand, sociological insight on the other. But these two factors might not have been enough without the presence of a third, perhaps the hardest to define halakhically. It was noted in an earlier chapter that Maimonides, in discussing the law that a court may coerce a husband to grant a divorce, had used a significant phrase: “since he wishes to be a Jew [*rotzeh liheyot miYisrael*] and wishes to fulfil all the commandments.”⁴⁰ 2:20. The disjunction of these two clauses was inconceivable prior to modernity. To wish to be a Jew *was* to wish to fulfil the commands. To cast off the yoke of the commands was to wish to leave the Jewish community. The liberal and secular Jew thus raised a question never before confronted in quite this form. Did the wish to remain a Jew, severed from the desire to keep the traditional commands, carry halakhic significance?
+So behind halakhic inclusivism lay covenantal consciousness on the one hand, sociological insight on the other. But these two factors might not have been enough without the presence of a third, perhaps the hardest to define halakhically. It was noted in an earlier chapter that Maimonides, in discussing the law that a court may coerce a husband to grant a divorce, had used a significant phrase: “since he wishes to be a Jew [*rotzeh liheyot miYisrael*] and wishes to fulfil all the commandments.”⁴⁰ The disjunction of these two clauses was inconceivable prior to modernity. To wish to be a Jew *was* to wish to fulfil the commands. To cast off the yoke of the commands was to wish to leave the Jewish community. The liberal and secular Jew thus raised a question never before confronted in quite this form. Did the wish to remain a Jew, severed from the desire to keep the traditional commands, carry halakhic significance?
 
 footnotes:
-⁴⁰ Yad, Gerushin
+⁴⁰ Yad, Gerushin 2:20.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 40
@@ -3714,11 +3714,11 @@ The authorities so far cited do not refer directly to the issue, though Rabbi Et
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/41](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/41)
 
 
-The Talmudic literature had distinguished between “an apostate with respect to one law” and an “apostate with respect to the whole Torah.”⁴¹ Maimonides’ treatment of the two concepts is theologically masterful. In Jewish law, both had forfeited their share in the world to come. What then was the need for the idea of an “apostate with respect to the whole Torah” if apostasy in respect of a single one of its laws had the same effect? Maimonides’ answer is that they represent two different kinds of rebellion. The apostate with respect to one law – sinning not out of weakness but out of defiance – acts as if part of the Torah has ceased to apply to him. He offends against the ninth principle of faith, that the Torah is eternal. The apostate with respect to the whole Torah, by contrast, may perhaps not commit a single transgression. Instead he is one who “at a time of persecution converts to another religion, allying his fate with theirs, saying, ‘What advantage is it to me to remain part of the people of Israel, seeing that they are humiliated and persecuted? It is better for me to join my destiny to those who have power.’” He offends against the eleventh principle of faith, belief in reward and punishment and the ultimate justice of humanity under providence.⁴² 3:9. See the excellent commentary of Nachum Rabinovitch, *Yad Peshutah*, ad loc. (Jerusalem: Feldheim, 1977), 55–60.
+The Talmudic literature had distinguished between “an apostate with respect to one law” and an “apostate with respect to the whole Torah.”⁴¹ Maimonides’ treatment of the two concepts is theologically masterful. In Jewish law, both had forfeited their share in the world to come. What then was the need for the idea of an “apostate with respect to the whole Torah” if apostasy in respect of a single one of its laws had the same effect? Maimonides’ answer is that they represent two different kinds of rebellion. The apostate with respect to one law – sinning not out of weakness but out of defiance – acts as if part of the Torah has ceased to apply to him. He offends against the ninth principle of faith, that the Torah is eternal. The apostate with respect to the whole Torah, by contrast, may perhaps not commit a single transgression. Instead he is one who “at a time of persecution converts to another religion, allying his fate with theirs, saying, ‘What advantage is it to me to remain part of the people of Israel, seeing that they are humiliated and persecuted? It is better for me to join my destiny to those who have power.’” He offends against the eleventh principle of faith, belief in reward and punishment and the ultimate justice of humanity under providence.⁴²
 
 footnotes:
 ⁴¹ Chullin 5a.
-⁴² Yad, Teshuvah
+⁴² Yad, Teshuvah 3:9. See the excellent commentary of Nachum Rabinovitch, Yad Peshutah, ad loc. (Jerusalem: Feldheim, 1977), 55–60.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 42
@@ -3726,11 +3726,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/42](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/42)
 
 
-Maimonides, in other words, regards desertion of the Jewish people as a religious offence independently of any transgression committed in the process. This is more strikingly evident in his interpretation of another passage. The Talmud speaks of “sectarians, informers, scoffers, those who reject the Torah and deny the resurrection of the dead, and those who separate themselves from the community [*shepirshu midarkhei hatzibur*].⁴³ Rashi is puzzled by the last phrase, for he understands it as a generic description of the preceding cases. To separate oneself from the community is, for Rashi, to be guilty either of a cardinal transgression or of heresy. Maimonides, however, regards it as a quite distinct offence. It refers to one who “even if he does not commit any transgression, none the less separates himself from the congregation of Israel, does not fulfil commands together with them, is indifferent to their distress, does not share in their fasts, and goes his own way as if he were a member of another nation, not theirs.”⁴⁴ 3:11.
+Maimonides, in other words, regards desertion of the Jewish people as a religious offence independently of any transgression committed in the process. This is more strikingly evident in his interpretation of another passage. The Talmud speaks of “sectarians, informers, scoffers, those who reject the Torah and deny the resurrection of the dead, and those who separate themselves from the community [*shepirshu midarkhei hatzibur*].⁴³ Rashi is puzzled by the last phrase, for he understands it as a generic description of the preceding cases. To separate oneself from the community is, for Rashi, to be guilty either of a cardinal transgression or of heresy. Maimonides, however, regards it as a quite distinct offence. It refers to one who “even if he does not commit any transgression, none the less separates himself from the congregation of Israel, does not fulfil commands together with them, is indifferent to their distress, does not share in their fasts, and goes his own way as if he were a member of another nation, not theirs.”⁴⁴
 
 footnotes:
 ⁴³ Rosh Hashanah 17a.
-⁴⁴ Yad, Teshuvah
+⁴⁴ Yad, Teshuvah 3:11.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 43
@@ -3738,10 +3738,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/43](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/43)
 
 
-These negative rulings imply a positive corollary. If leaving the Jewish people, regardless of transgression, is itself a fundamental sin, a determination *not* to leave the Jewish people must in itself be a fundamental virtue. This proposition was never explicitly formulated in the classic literature, but how, prior to modernity, could the question have arisen? To be a Jew was the paradigm of an involuntary state of being. One was born a Jew. One was defined as a Jew by the internal and external reality-- definitions of Jewish minority existence in a Christian or Islamic culture. There was what sociologists call “a total identification of the individual with his socially assigned typifications.”⁴⁵, 108. Being a Jew was an identity, not a role. It was given, not chosen. Virtue presupposes choice. Since Jewish affiliation was not chosen, it was not a virtue but a state.
+These negative rulings imply a positive corollary. If leaving the Jewish people, regardless of transgression, is itself a fundamental sin, a determination *not* to leave the Jewish people must in itself be a fundamental virtue. This proposition was never explicitly formulated in the classic literature, but how, prior to modernity, could the question have arisen? To be a Jew was the paradigm of an involuntary state of being. One was born a Jew. One was defined as a Jew by the internal and external reality-- definitions of Jewish minority existence in a Christian or Islamic culture. There was what sociologists call “a total identification of the individual with his socially assigned typifications.”⁴⁵ Being a Jew was an identity, not a role. It was given, not chosen. Virtue presupposes choice. Since Jewish affiliation was not chosen, it was not a virtue but a state.
 
 footnotes:
-⁴⁵ Berger and Luckmann, The Social Construction of Reality
+⁴⁵ Berger and Luckmann, The Social Construction of Reality, 108.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 44
@@ -3749,11 +3749,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/44](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/44)
 
 
-But Jewish law recognized one instance of choosing to be a Jew, namely, the case of the convert. It is here that identification with the Jewish people emerges as a significant motif in its own right. In a remarkable passage, the Talmud describes the procedure by which the court interviewed a prospective convert. “If at the present time a person wishes to become a proselyte, he is to be asked, “What reason do you have for wishing to become a proselyte? Do you not know that Israel at the present is persecuted and oppressed, despised, harassed, and overcome by afflictions?” If he replies, “I know, and I am unworthy,” he is accepted immediately.”⁴⁶ Conversion, to be sure, also involved acceptance of the commands. But the passage bespeaks a deep awareness that becoming a Jew is, not least, an act of identification with a people and its destiny,⁴⁷, 43–48. and that – given the tragic nature of its history “at the present time” – such an act is a moving gesture of faith. In this the rabbis were doing no more than mirroring the biblical archetype of the convert, Ruth, whose words of affiliation were both national and religious: “Your people shall be my people, and your God my God.”⁴⁸
+But Jewish law recognized one instance of choosing to be a Jew, namely, the case of the convert. It is here that identification with the Jewish people emerges as a significant motif in its own right. In a remarkable passage, the Talmud describes the procedure by which the court interviewed a prospective convert. “If at the present time a person wishes to become a proselyte, he is to be asked, “What reason do you have for wishing to become a proselyte? Do you not know that Israel at the present is persecuted and oppressed, despised, harassed, and overcome by afflictions?” If he replies, “I know, and I am unworthy,” he is accepted immediately.”⁴⁶ Conversion, to be sure, also involved acceptance of the commands. But the passage bespeaks a deep awareness that becoming a Jew is, not least, an act of identification with a people and its destiny,⁴⁷ and that – given the tragic nature of its history “at the present time” – such an act is a moving gesture of faith. In this the rabbis were doing no more than mirroring the biblical archetype of the convert, Ruth, whose words of affiliation were both national and religious: “Your people shall be my people, and your God my God.”⁴⁸
 
 footnotes:
 ⁴⁶ Yevamot 47a.
-⁴⁷ On this see Soloveitchik, Divrei Hagut Veha’arakhah
+⁴⁷ On this see Soloveitchik, Divrei Hagut Veha’arakhah, 43–48.
 ⁴⁸ Ruth 1:16.
 
 
@@ -3762,10 +3762,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/45](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/45)
 
 
-Which brings us to the crucial transformation of Jewish identity under emancipation. To be a Jew, for one born a Jew, is not a matter of *halakhic* choice. But there are situations of cultural crisis when it becomes an *existential* choice. Jews throughout Europe were invited to submerge their identities in a neutral, enveloping secular citizenship. Overwhelmingly they resisted the terms of that transaction. There were periods, it is true, when significant numbers of Jews converted to Christianity, especially in the last decades of the eighteenth century and the first of the nineteenth, especially, too, among the upper strata of wealth and culture. In 1799 a leading Berlin Jewish intellectual, David Friedlander, put forward a general proposal. Jews should join the Protestant church. They would be baptized. But they would not confess Christian dogma in its entirety. They would subscribe only to the religion of nature.⁴⁹, esp. 115–23. That this proposal gained little assent, that the early wave of conversions subsided, and that Jews, liberal or secular, remained Jews and sought ways of expressing their Jewishness, are facts of monumental significance.
+Which brings us to the crucial transformation of Jewish identity under emancipation. To be a Jew, for one born a Jew, is not a matter of *halakhic* choice. But there are situations of cultural crisis when it becomes an *existential* choice. Jews throughout Europe were invited to submerge their identities in a neutral, enveloping secular citizenship. Overwhelmingly they resisted the terms of that transaction. There were periods, it is true, when significant numbers of Jews converted to Christianity, especially in the last decades of the eighteenth century and the first of the nineteenth, especially, too, among the upper strata of wealth and culture. In 1799 a leading Berlin Jewish intellectual, David Friedlander, put forward a general proposal. Jews should join the Protestant church. They would be baptized. But they would not confess Christian dogma in its entirety. They would subscribe only to the religion of nature.⁴⁹ That this proposal gained little assent, that the early wave of conversions subsided, and that Jews, liberal or secular, remained Jews and sought ways of expressing their Jewishness, are facts of monumental significance.
 
 footnotes:
-⁴⁹ See Katz, Out of the Ghetto
+⁴⁹ See Katz, Out of the Ghetto, esp. 115–23.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 46
@@ -3773,12 +3773,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/46](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/46)
 
 
-For the most part, Jews did *not* say, “What advantage is it to me to remain part of the people of Israel, seeing that they are humiliated and persecuted? It is better for me to join my destiny to those who have power.” They declared their willingness *liheyot miYisrael*, to be counted among Israel. The Reform movement, despite its legitimation of assimilatory modes of conduct, was at the same time, in the minds of many of its theorists, a consciously counter-assimilatory force.⁵⁰, 3–74. Secular Zionism, with some exceptions, was even more avowedly particularist: from Moses Hess onwards it displayed a ferocious national pride. Such were the complex interplays of emancipation and antisemitism in the nineteenth century that even assimilatory gestures had dissimilatory consequences. The “Science of Judaism” movement, whose purpose, according to Moritz Steinschneider, was “to give the remains of Judaism a decent burial,”⁵¹ (New York: Schocken, 1972), 307. produced among other things a rise in Jewish historical consciousness which lent impetus to Zionism. The children and grandchildren of assimilated European Jews – among them Martin Buber, Franz Rosenzweig, Gershom Scholem, and Jiri Langer – discovered, in their encounter with the Jews of Eastern Europe, an integrity and vitality that produced further variants of the dialectic between acculturation and Jewish affirmation.⁵² and German Jews,” in Reinharz and Schatzberg (eds.), *The Jewish Response to German Culture*, 195–211.
+For the most part, Jews did *not* say, “What advantage is it to me to remain part of the people of Israel, seeing that they are humiliated and persecuted? It is better for me to join my destiny to those who have power.” They declared their willingness *liheyot miYisrael*, to be counted among Israel. The Reform movement, despite its legitimation of assimilatory modes of conduct, was at the same time, in the minds of many of its theorists, a consciously counter-assimilatory force.⁵⁰ Secular Zionism, with some exceptions, was even more avowedly particularist: from Moses Hess onwards it displayed a ferocious national pride. Such were the complex interplays of emancipation and antisemitism in the nineteenth century that even assimilatory gestures had dissimilatory consequences. The “Science of Judaism” movement, whose purpose, according to Moritz Steinschneider, was “to give the remains of Judaism a decent burial,”⁵¹ produced among other things a rise in Jewish historical consciousness which lent impetus to Zionism. The children and grandchildren of assimilated European Jews – among them Martin Buber, Franz Rosenzweig, Gershom Scholem, and Jiri Langer – discovered, in their encounter with the Jews of Eastern Europe, an integrity and vitality that produced further variants of the dialectic between acculturation and Jewish affirmation.⁵²
 
 footnotes:
-⁵⁰ See id., Jewish Emancipation and Self-Emancipation
-⁵¹ Gershom Scholem, The Messianic Idea in Judaism
-⁵² See, e.g., Shulamit Volkov, “The Dynamics of Dissimilation: Ostjuden
+⁵⁰ See id., Jewish Emancipation and Self-Emancipation, 3–74.
+⁵¹ Gershom Scholem, The Messianic Idea in Judaism (New York: Schocken, 1972), 307.
+⁵² See, e.g., Shulamit Volkov, “The Dynamics of Dissimilation: Ostjuden and German Jews,” in Reinharz and Schatzberg (eds.), The Jewish Response to German Culture, 195–211.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 47
@@ -3802,10 +3802,10 @@ I surveyed several of these approaches in the chapter on Orthodoxy and Jewish pe
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/49](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/49)
 
 
-Perhaps Rabbi Kook went furthest in his distinction between the two components of Jewish consciousness, *nefesh* and *ruach,* “soul” and “spirit” respectively. “The *nefesh* of those Jewish transgressors who, in this pre-messianic era, join themselves lovingly to matters of collective Jewish concern – Eretz Israel and national rebirth – is more developed than the *nefesh* of the wholly pious ones of Israel who do not have the same inner feeling for the collective good and the rebuilding of the people and the land. Those who fear God and keep his commands have, though, a more developed *ruach*.”⁵³ (Jerusalem: Mosad Harav Kook, 1983), 11. Here was inclusivism transfigured into mysticism. But the thrust is unmistakable. There is a sense in which those who identify with Israel’s collective identity, even if they do so on secular premisses, have a religious virtue that many of the religious do not possess. Kook, of course, believed that the paradox would be resolved in a messianic synthesis. The dynamic of Israel’s national renaissance would lead to a new symbiosis. The secularists would give of their *nefesh* to the religious, who in turn would endow the secular with *ruach*, spirituality.
+Perhaps Rabbi Kook went furthest in his distinction between the two components of Jewish consciousness, *nefesh* and *ruach,* “soul” and “spirit” respectively. “The *nefesh* of those Jewish transgressors who, in this pre-messianic era, join themselves lovingly to matters of collective Jewish concern – Eretz Israel and national rebirth – is more developed than the *nefesh* of the wholly pious ones of Israel who do not have the same inner feeling for the collective good and the rebuilding of the people and the land. Those who fear God and keep his commands have, though, a more developed *ruach*.”⁵³ Here was inclusivism transfigured into mysticism. But the thrust is unmistakable. There is a sense in which those who identify with Israel’s collective identity, even if they do so on secular premisses, have a religious virtue that many of the religious do not possess. Kook, of course, believed that the paradox would be resolved in a messianic synthesis. The dynamic of Israel’s national renaissance would lead to a new symbiosis. The secularists would give of their *nefesh* to the religious, who in turn would endow the secular with *ruach*, spirituality.
 
 footnotes:
-⁵³ Abraham Isaac Kook, Arpelei Tohar
+⁵³ Abraham Isaac Kook, Arpelei Tohar (Jerusalem: Mosad Harav Kook, 1983), 11.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 50
@@ -3878,10 +3878,10 @@ Inclusivism, though, is a classic strategy of tradition. It embodies an Orthodox
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/58](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/58)
 
 
-Fackenheim is most famous for his statement that after Auschwitz, “the authentic Jew of today is forbidden to hand Hitler yet another, posthumous victory” by failing to survive as a Jew. Reminding us that according to tradition Torah issued the Jew with 613 commandments, Fackenheim calls this a new, 614th command. It is this that unites the secularist and the religious Jew. Not only does each hear the imperative of Jewish survival, but each hears it in a strikingly similar way. Hitherto the believer was conscious of both *mitzvah* and *metzaveh,* the command and the commander, while the secularist rejected both. Now, however, even the secularist hears a “command” while even the believer finds it impossible to hear the “commander.” The Holocaust resists religious interpretation, and yet from it emerges a kind of fragmentary revelation that the Jewish people must survive, for not to do so would be, as it were, passively to accede to the Final Solution. “It may well be the case,” argues Fackenheim, “that the authentic Jewish agnostic and the authentic Jewish believer are closer today than at any previous time.”⁵⁴ (New York: Schocken, 1978), 19–24.
+Fackenheim is most famous for his statement that after Auschwitz, “the authentic Jew of today is forbidden to hand Hitler yet another, posthumous victory” by failing to survive as a Jew. Reminding us that according to tradition Torah issued the Jew with 613 commandments, Fackenheim calls this a new, 614th command. It is this that unites the secularist and the religious Jew. Not only does each hear the imperative of Jewish survival, but each hears it in a strikingly similar way. Hitherto the believer was conscious of both *mitzvah* and *metzaveh,* the command and the commander, while the secularist rejected both. Now, however, even the secularist hears a “command” while even the believer finds it impossible to hear the “commander.” The Holocaust resists religious interpretation, and yet from it emerges a kind of fragmentary revelation that the Jewish people must survive, for not to do so would be, as it were, passively to accede to the Final Solution. “It may well be the case,” argues Fackenheim, “that the authentic Jewish agnostic and the authentic Jewish believer are closer today than at any previous time.”⁵⁴
 
 footnotes:
-⁵⁴ Emil Fackenheim, The Jewish Return into History: Reflections in the Age of Auschwitz and a New Jerusalem
+⁵⁴ Emil Fackenheim, The Jewish Return into History: Reflections in the Age of Auschwitz and a New Jerusalem (New York: Schocken, 1978), 19–24.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 59
@@ -3889,12 +3889,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/59](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/59)
 
 
-Fackenheim’s understanding of contemporary Jewish unity is based on three premisses. The first is that “a Jew today is one who, except for an historical accident – Hitler’s loss of the war – would have either been murdered or never been born.”⁵⁵, 295. All Jews today share the same defining knowledge of post-Holocaust existence, that of being “an accidental remnant.” Second, religious faith is no longer possible as it was before the Holocaust. Faith in the covenant presupposes “an unbroken historical continuity from past to present.” That continuity has been decisively “ruptured” by the Holocaust in which the covenantal people came face to face with the possibility that it might cease to be.⁵⁶ Third, the secular Jewish response to the Holocaust, especially as evident in the State of Israel, is a defiant commitment to Jewish survival that can only adequately be described as religious: “For this commitment is *ipso facto* testimony that there can be, must be, shall be, no second Auschwitz anywhere; on this testimony and this faith the secular Jew no less than the religious stakes his own life, the lives of his children, and the lives of his children’s children. A secular holiness, side by side with the religious, is becoming manifest in contemporary Jewish existence.”⁵⁷, 54.
+Fackenheim’s understanding of contemporary Jewish unity is based on three premisses. The first is that “a Jew today is one who, except for an historical accident – Hitler’s loss of the war – would have either been murdered or never been born.”⁵⁵ All Jews today share the same defining knowledge of post-Holocaust existence, that of being “an accidental remnant.” Second, religious faith is no longer possible as it was before the Holocaust. Faith in the covenant presupposes “an unbroken historical continuity from past to present.” That continuity has been decisively “ruptured” by the Holocaust in which the covenantal people came face to face with the possibility that it might cease to be.⁵⁶ Third, the secular Jewish response to the Holocaust, especially as evident in the State of Israel, is a defiant commitment to Jewish survival that can only adequately be described as religious: “For this commitment is *ipso facto* testimony that there can be, must be, shall be, no second Auschwitz anywhere; on this testimony and this faith the secular Jew no less than the religious stakes his own life, the lives of his children, and the lives of his children’s children. A secular holiness, side by side with the religious, is becoming manifest in contemporary Jewish existence.”⁵⁷
 
 footnotes:
-⁵⁵ Id., To Mend the World
+⁵⁵ Id., To Mend the World, 295.
 ⁵⁶ Ibid., 260.
-⁵⁷ Id., The Jewish Return into History
+⁵⁷ Id., The Jewish Return into History, 54.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 60
@@ -3910,10 +3910,10 @@ The old dichotomies between secular and religious are therefore inapplicable. Re
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/61](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/61)
 
 
-Irving Greenberg, we recall, builds on these premisses to argue that, after Auschwitz, the covenant itself has become “voluntary.” The covenant called Jews to be witnesses to the divine presence in history. The Holocaust made Jews witnesses to a divine absence in history. “What then happened to the covenant? I submit that its authority was broken but the Jewish people, released from its obligations, chose voluntarily to take it on again.”⁵⁸, 17.
+Irving Greenberg, we recall, builds on these premisses to argue that, after Auschwitz, the covenant itself has become “voluntary.” The covenant called Jews to be witnesses to the divine presence in history. The Holocaust made Jews witnesses to a divine absence in history. “What then happened to the covenant? I submit that its authority was broken but the Jewish people, released from its obligations, chose voluntarily to take it on again.”⁵⁸
 
 footnotes:
-⁵⁸ Irving Greenberg, Voluntary Covenant
+⁵⁸ Irving Greenberg, Voluntary Covenant, 17.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 62
@@ -3940,10 +3940,10 @@ How much of this analysis is or could be shared by Orthodoxy? In one respect, a 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/64](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/64)
 
 
-What Orthodoxy cannot share is the argument that the Holocaust has decisively changed the terms of Jewish existence. Neither theologically nor empirically is this so. Empirically it is refuted by the fact that the same patterns of assimilation and counter-assimilation evident before the Holocaust are evident today. As Arthur Hertzberg has pointed out, “a generational clock has ticked over and over again in the open society. Whether in New York and Philadelphia in 1840, in Paris and Bordeaux in the 1850s, in Budapest around the turn of the century, in Berlin and Vienna in the 1920s, and now in the United States in the 1970s, it tells the same frightening time.”⁶⁰, 1:1 (1981), 48.
+What Orthodoxy cannot share is the argument that the Holocaust has decisively changed the terms of Jewish existence. Neither theologically nor empirically is this so. Empirically it is refuted by the fact that the same patterns of assimilation and counter-assimilation evident before the Holocaust are evident today. As Arthur Hertzberg has pointed out, “a generational clock has ticked over and over again in the open society. Whether in New York and Philadelphia in 1840, in Paris and Bordeaux in the 1850s, in Budapest around the turn of the century, in Berlin and Vienna in the 1920s, and now in the United States in the 1970s, it tells the same frightening time.”⁶⁰
 
 footnotes:
-⁶⁰ Arthur Hertzberg, “The Emancipation: A Reassessment after Two Centuries,” Modern Judaism
+⁶⁰ Arthur Hertzberg, “The Emancipation: A Reassessment after Two Centuries,” Modern Judaism, 1:1 (1981), 48.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 65
@@ -3951,10 +3951,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/65](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/65)
 
 
-The Holocaust has not changed the trends of diaspora Jewish life, its rates of affiliation or attrition. Nor has it changed its institutions and ideologies. As Jacob Neusner has noted: “The twentieth century has produced no important and influential Judaic systems. The Judaisms that flourish today...all took shape in the nineteenth century.”⁶¹, 101. It has been implicit in my argument throughout that the fragmentation of Jewry is best understood in terms of social processes, not historical events, even those as decisive as the Holocaust and the rebirth of Israel. It is a phenomenon of the nineteenth century no less than the twentieth. This is not to deny the significance of Holocaust theology, but to insist that its intellectual force is symbolic rather than explanatory.
+The Holocaust has not changed the trends of diaspora Jewish life, its rates of affiliation or attrition. Nor has it changed its institutions and ideologies. As Jacob Neusner has noted: “The twentieth century has produced no important and influential Judaic systems. The Judaisms that flourish today...all took shape in the nineteenth century.”⁶¹ It has been implicit in my argument throughout that the fragmentation of Jewry is best understood in terms of social processes, not historical events, even those as decisive as the Holocaust and the rebirth of Israel. It is a phenomenon of the nineteenth century no less than the twentieth. This is not to deny the significance of Holocaust theology, but to insist that its intellectual force is symbolic rather than explanatory.
 
 footnotes:
-⁶¹ Jacob Neusner, Understanding Seeking Faith
+⁶¹ Jacob Neusner, Understanding Seeking Faith, 101.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 6; Inclusivism 66
@@ -3986,13 +3986,13 @@ Theologically, too, the argument does injustice to tradition. This is not to den
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/69](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/69)
 
 
-The question was asked by the prophet Ezekiel confronting Babylonian exile.⁶² It was asked again by the sages in the wake of Roman destruction and oppression.⁶³ It was asked again by Judah Halevi and Nachmanides at the beginning of the medieval religious persecutions.⁶⁴, 4:20–3; Nachmanides on Gen. 32:26, Lev. 18:25. It was asked, most searchingly, by Isaac Arama and Don Isaac Abarbanel in the midst of the fifteenth-century Spanish oppression and widespread Jewish conversions to Christianity.⁶⁵. There was a time when the Talmud itself came to the conclusion that “by rights we should issue a decree that we should not marry and have children, and let the children of Abraham come to an end.”⁶⁶
+The question was asked by the prophet Ezekiel confronting Babylonian exile.⁶² It was asked again by the sages in the wake of Roman destruction and oppression.⁶³ It was asked again by Judah Halevi and Nachmanides at the beginning of the medieval religious persecutions.⁶⁴ It was asked, most searchingly, by Isaac Arama and Don Isaac Abarbanel in the midst of the fifteenth-century Spanish oppression and widespread Jewish conversions to Christianity.⁶⁵ There was a time when the Talmud itself came to the conclusion that “by rights we should issue a decree that we should not marry and have children, and let the children of Abraham come to an end.”⁶⁶
 
 footnotes:
 ⁶² Ezek. 20:32–35.
 ⁶³ Sanhedrin 105a – a midrashic amplification of the passage from Ezekiel above.
-⁶⁴ See, e.g., Judah Halevi, Kuzari
-⁶⁵ Akedat Yitzchak, and Isaac Abarbanel on Deut. 29:12–14 in Mirkevet Hamishneh
+⁶⁴ See, e.g., Judah Halevi, Kuzari, 4:20–3; Nachmanides on Gen. 32:26, Lev. 18:25.
+⁶⁵ Akedat Yitzchak, and Isaac Abarbanel on Deut. 29:12–14 in Mirkevet Hamishneh.
 ⁶⁶ Bava Batra 60b.
 
 
@@ -4001,12 +4001,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/70](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%206%3B%20Inclusivism/r/70)
 
 
-On each occasion, however, the terms of the covenant were reaffirmed by those who survived and remained Jews. For it bound not only those who “stand here with us today” but also those who are “not here with us today.”⁶⁷ The covenant was *in*voluntary – such is the thrust of the response from Ezekiel to Abarbanel – and spans all generations. There is, in Isaiah’s phrase, no “bill of divorce.”⁶⁸ There will be moments when a rational theologian will conclude, as Greenberg puts it, that “we are entering a period of silence in theology”;⁶⁹, 16. the Torah itself puts it more strongly: “Many disasters and distresses will come upon them and they will then ask, ‘Have not these disasters come upon us because our God is not among us?’ And I will surely hide my face on that day.”⁷⁰ But this (such is the prophecy) will lead not to a desertion but to a renewal of the covenant.
+On each occasion, however, the terms of the covenant were reaffirmed by those who survived and remained Jews. For it bound not only those who “stand here with us today” but also those who are “not here with us today.”⁶⁷ The covenant was *in*voluntary – such is the thrust of the response from Ezekiel to Abarbanel – and spans all generations. There is, in Isaiah’s phrase, no “bill of divorce.”⁶⁸ There will be moments when a rational theologian will conclude, as Greenberg puts it, that “we are entering a period of silence in theology”;⁶⁹ the Torah itself puts it more strongly: “Many disasters and distresses will come upon them and they will then ask, ‘Have not these disasters come upon us because our God is not among us?’ And I will surely hide my face on that day.”⁷⁰ But this (such is the prophecy) will lead not to a desertion but to a renewal of the covenant.
 
 footnotes:
 ⁶⁷ Deut. 29:13–14.
 ⁶⁸ Isa. 50:1.
-⁶⁹ Greenberg, The Third Great Cycle
+⁶⁹ Greenberg, The Third Great Cycle, 16.
 ⁷⁰ Deut. 31:17–18.
 
 
@@ -4058,10 +4058,10 @@ The previous chapter described the halakhic strategy for preserving Jewish unity
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/3](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/3)
 
 
-John Hick, discussing the relationships between one faith and another, defines three possibilities: exclusivism, inclusivism, and pluralism. Exclusivism is the view that “one particular mode of religious thought and experience (namely one’s own) is alone valid, all others being false.” Inclusivism is the view that “one’s own tradition alone has the whole truth but that this truth is nevertheless partially reflected in other traditions.” Pluralism is the view that “the great world faiths embody different perceptions and conceptions of, and correspondingly different responses to, the Real or the Ultimate.”¹ (London: Macmillan, 1985), 91.
+John Hick, discussing the relationships between one faith and another, defines three possibilities: exclusivism, inclusivism, and pluralism. Exclusivism is the view that “one particular mode of religious thought and experience (namely one’s own) is alone valid, all others being false.” Inclusivism is the view that “one’s own tradition alone has the whole truth but that this truth is nevertheless partially reflected in other traditions.” Pluralism is the view that “the great world faiths embody different perceptions and conceptions of, and correspondingly different responses to, the Real or the Ultimate.”¹
 
 footnotes:
-¹ John Hick, Problems of Religious Pluralism
+¹ John Hick, Problems of Religious Pluralism (London: Macmillan, 1985), 91.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 4
@@ -4069,10 +4069,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/4](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/4)
 
 
-Let me put the distinction more precisely as it concerns Judaism. Inclusivists and exclusivists share the view that there is only one authoritative set of religious truths and imperatives. They hold, in other words, the classic rabbinic position that every Jew is bound by the principles of faith and the rules of halakhah. These are the boundaries of Judaism. But they move on from this starting-point in opposite directions. An *exclusivist* takes rejection of these norms at its face value. Karaites who rejected rabbinic law, *conversos* who out of fear embraced Christianity or Islam, and liberal or secular Jews who broke with halakhah had placed themselves outside the community of faith. They were heretics. They had no share in the world to come. The good deeds and Jewish rituals they performed were not *mitzvot*.² (Jerusalem: Wasserman, 1963), 67. They or their children, at least in some respects, had forfeited their status as Jews.
+Let me put the distinction more precisely as it concerns Judaism. Inclusivists and exclusivists share the view that there is only one authoritative set of religious truths and imperatives. They hold, in other words, the classic rabbinic position that every Jew is bound by the principles of faith and the rules of halakhah. These are the boundaries of Judaism. But they move on from this starting-point in opposite directions. An *exclusivist* takes rejection of these norms at its face value. Karaites who rejected rabbinic law, *conversos* who out of fear embraced Christianity or Islam, and liberal or secular Jews who broke with halakhah had placed themselves outside the community of faith. They were heretics. They had no share in the world to come. The good deeds and Jewish rituals they performed were not *mitzvot*.² They or their children, at least in some respects, had forfeited their status as Jews.
 
 footnotes:
-² See, e.g., Elchanan Wasserman, Kovetz Ma’amarim
+² See, e.g., Elchanan Wasserman, Kovetz Ma’amarim (Jerusalem: Wasserman, 1963), 67.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 5
@@ -4121,13 +4121,13 @@ Inclusivism, then, is compatible with Jewish tradition. Is pluralism?
 
 
 **PLURALISM AND TRADITION**
-Rabbinic Judaism, I have argued, is pluralist in a number of respects. First, it recognizes the validity of at least some other religious traditions. *Chasidei umot haolam*, the pious of the nations of the world, have a share in the world to come.³, Sanhedrin 13:1; Yad, *Melakhim* 8:11. Islam, most authorities agreed, is pure monotheism. Rabbi Menachem Hameiri extended this validation to all nations “who are disciplined in the ways of religions and civilization.”⁴ on Bava Kama 37b–38a; see Katz, *Exclusiveness and Tolerance*, 114–28; Nachum Rabinovitch, “A Halakhic View of the Non-Jew,” 18–23. Maimonides saw both Christianity and Islam as facets of the divine plan of history, in which both religions served to prepare the world for the messianic age.⁵, end of ch. 11 (uncensored eds.). See Lawrence Kaplan, “Maimonides on Christianity and Islam,” *L’Eylah*, 22 (1986), 31–34. Rabbi Kook spoke of the “brotherly love of Esau [Christianity] and Jacob, of Isaac and Ishmael [Islam],” and of Judaism’s respect for religious diversity.⁶, i. 112. To be sure, a Jew is not allowed to abandon Judaism, but non-Jews are not called on to embrace it. There are other equally legitimate ways of serving God.
+Rabbinic Judaism, I have argued, is pluralist in a number of respects. First, it recognizes the validity of at least some other religious traditions. *Chasidei umot haolam*, the pious of the nations of the world, have a share in the world to come.³ Islam, most authorities agreed, is pure monotheism. Rabbi Menachem Hameiri extended this validation to all nations “who are disciplined in the ways of religions and civilization.”⁴ Maimonides saw both Christianity and Islam as facets of the divine plan of history, in which both religions served to prepare the world for the messianic age.⁵ Rabbi Kook spoke of the “brotherly love of Esau [Christianity] and Jacob, of Isaac and Ishmael [Islam],” and of Judaism’s respect for religious diversity.⁶ To be sure, a Jew is not allowed to abandon Judaism, but non-Jews are not called on to embrace it. There are other equally legitimate ways of serving God.
 
 footnotes:
-³ Tosafot
-⁴ Beit Habechirah
-⁵ Yad, Melakhim
-⁶ Igerot Harayah
+³ Tosafot, Sanhedrin 13:1; Yad, Melakhim 8:11.
+⁴ Beit Habechirah on Bava Kama 37b–38a; see Katz, Exclusiveness and Tolerance, 114–28; Nachum Rabinovitch, “A Halakhic View of the Non-Jew,” 18–23.
+⁵ Yad, Melakhim, end of ch. 11 (uncensored eds.). See Lawrence Kaplan, “Maimonides on Christianity and Islam,” L’Eylah, 22 (1986), 31–34.
+⁶ Igerot Harayah, i. 112.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 11
@@ -4148,11 +4148,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/12](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/12)
 
 
-Thirdly, rabbinic Judaism admitted cognitive pluralism. There is more than one way of knowing the world. Rabbi Soloveitchik’s early work, *The Halakhic Mind,* is an essay on this theme.¹⁰ (New York: Seth Press 1986). See Jonathan Sacks, “Rabbi J. B. Soloveitchik’s Early Epistemology,” *Tradition*, 23:3 (1988), 75–87. “Sober epistemological facts,” he writes, “demonstrate the heterogeneity and pluralistic character of the most basic cognitive methods.” The concept of knowledge cannot be dissociated from the *telos* or purpose with which it is sought. Because human purposes are many and various, so are the forms of knowledge. “Systematic knowledge means the understanding and grasping of the universe in consonance with a definite *telos*.... Pluralism asserts...that the object reveals itself in manifold ways to the subject, and that a certain *telos* corresponds to each of these ontical manifestations.”¹¹, 14–16. An artist, a scientist, and a man of faith may see a sunset in different ways because they approach it with different frames of reference.
+Thirdly, rabbinic Judaism admitted cognitive pluralism. There is more than one way of knowing the world. Rabbi Soloveitchik’s early work, *The Halakhic Mind,* is an essay on this theme.¹⁰ “Sober epistemological facts,” he writes, “demonstrate the heterogeneity and pluralistic character of the most basic cognitive methods.” The concept of knowledge cannot be dissociated from the *telos* or purpose with which it is sought. Because human purposes are many and various, so are the forms of knowledge. “Systematic knowledge means the understanding and grasping of the universe in consonance with a definite *telos*.... Pluralism asserts...that the object reveals itself in manifold ways to the subject, and that a certain *telos* corresponds to each of these ontical manifestations.”¹¹ An artist, a scientist, and a man of faith may see a sunset in different ways because they approach it with different frames of reference.
 
 footnotes:
-¹⁰ Joseph Soloveitchik, The Halakhic Mind
-¹¹ Soloveitchik, The Halakhic Mind
+¹⁰ Joseph Soloveitchik, The Halakhic Mind (New York: Seth Press 1986). See Jonathan Sacks, “Rabbi J. B. Soloveitchik’s Early Epistemology,” Tradition, 23:3 (1988), 75–87.
+¹¹ Soloveitchik, The Halakhic Mind, 14–16.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 13
@@ -4160,12 +4160,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/13](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/13)
 
 
-Soloveitchik writes as if cognitive pluralism were a peculiarly modern cultural phenomenon. But classic Jewish thought contains many examples. The biblical narrative of Joseph, for example, is an extraordinarily subtle example of shifting perspectives, in which a single sequence of events is seen now under the aspect of human intention, now under the guidance of an overarching providence. The text relating to the third plague in Egypt – when the Egyptian magicians, unable to produce lice by their magic arts, declare, “It is the finger of God”¹² – is almost a philosophical essay on different ways of understanding the miraculous: as that which is sent by God or that which cannot otherwise be explained. The rabbis, distinguishing between Torah and *chokhmah* (wisdom), recognized an independent domain of secular knowledge.¹³, xv. 55–80. The halakhic system, with its elaborate structure of legal constructs, drew clear lines between empirical and legal facts.¹⁴. Even legal facts could not be disentangled from their purposes. For example, a barrier might be considered a wall by the law of *sukkah* (the temporary dwelling used on the festival of Tabernacles), but not by the law requiring separation of the sexes in the synagogue. Not only divine reality, then, but the world of the senses also was given to plural modes of knowledge.
+Soloveitchik writes as if cognitive pluralism were a peculiarly modern cultural phenomenon. But classic Jewish thought contains many examples. The biblical narrative of Joseph, for example, is an extraordinarily subtle example of shifting perspectives, in which a single sequence of events is seen now under the aspect of human intention, now under the guidance of an overarching providence. The text relating to the third plague in Egypt – when the Egyptian magicians, unable to produce lice by their magic arts, declare, “It is the finger of God”¹² – is almost a philosophical essay on different ways of understanding the miraculous: as that which is sent by God or that which cannot otherwise be explained. The rabbis, distinguishing between Torah and *chokhmah* (wisdom), recognized an independent domain of secular knowledge.¹³ The halakhic system, with its elaborate structure of legal constructs, drew clear lines between empirical and legal facts.¹⁴ Even legal facts could not be disentangled from their purposes. For example, a barrier might be considered a wall by the law of *sukkah* (the temporary dwelling used on the festival of Tabernacles), but not by the law requiring separation of the sexes in the synagogue. Not only divine reality, then, but the world of the senses also was given to plural modes of knowledge.
 
 footnotes:
 ¹² Ex. 8:19.
-¹³ See Entziklopediah Talmudit
-¹⁴ On this see Soloveitchik, Halakhic Man
+¹³ See Entziklopediah Talmudit, xv. 55–80.
+¹⁴ On this see Soloveitchik, Halakhic Man.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 14
@@ -4173,13 +4173,13 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/14](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/14)
 
 
-Fourthly, there was the pluralism of halakhic argument. In any given case there may be only one normative halakhic ruling, but there may be several equally well-founded halakhic opinions. A view which is rejected is not necessarily a view which is false. The schools of Hillel and Shammai both represent “the words of the living God.” “The words of those who prohibit and of those who permit,” said Rabbi Joshua, are “all of them given from one Shepherd.”¹⁵ Rabbinic Judaism recognizes the integrity of “argument for the sake of Heaven.”¹⁶ Rabbi Menachem Hameiri praises intellectual conflict as the means of arriving at truth.¹⁷ on Mish. Avot 5:17. Rabbi Kook goes further and sees conflict as the most complete representation of a truth that is necessarily many-sided.¹⁸, i. 330.
+Fourthly, there was the pluralism of halakhic argument. In any given case there may be only one normative halakhic ruling, but there may be several equally well-founded halakhic opinions. A view which is rejected is not necessarily a view which is false. The schools of Hillel and Shammai both represent “the words of the living God.” “The words of those who prohibit and of those who permit,” said Rabbi Joshua, are “all of them given from one Shepherd.”¹⁵ Rabbinic Judaism recognizes the integrity of “argument for the sake of Heaven.”¹⁶ Rabbi Menachem Hameiri praises intellectual conflict as the means of arriving at truth.¹⁷ Rabbi Kook goes further and sees conflict as the most complete representation of a truth that is necessarily many-sided.¹⁸
 
 footnotes:
 ¹⁵ Chagigah 3b.
 ¹⁶ Mish. Avot 5:17.
-¹⁷ Beit Habechirah
-¹⁸ Kook, Olat Rayah
+¹⁷ Beit Habechirah on Mish. Avot 5:17.
+¹⁸ Kook, Olat Rayah, i. 330.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 15
@@ -4223,10 +4223,10 @@ By the late twentieth century, however, the vision has been succeeded by achieve
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/19](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/19)
 
 
-But even these processes would not explain the emergence of pluralism as an ideology of the late twentieth century without one further factor: the deepening impact of secularization. Modernity privatizes the religious domain. Liberal theologies, accommodating themselves to social and intellectual change, translate statements about external reality into propositions about believers themselves, and propositions about authority into the vocabulary of personal choice. Religious language, instead of describing a given external and objective order, now designates a chosen internal and subjective reality. Once this move is made, pluralism becomes an intellectual possibility. Statements of objective truth clash in a way that statements about subjective perception do not. When religion no longer contests the public domain, coexistence takes the place of conflict. Because ultimate realities have been internalized, religious movements can see their differences as matters of interpretation rather than truth. “The phenomenon called “pluralism” is a social-structural correlate of the secularisation of consciousness.”²⁰, 126.
+But even these processes would not explain the emergence of pluralism as an ideology of the late twentieth century without one further factor: the deepening impact of secularization. Modernity privatizes the religious domain. Liberal theologies, accommodating themselves to social and intellectual change, translate statements about external reality into propositions about believers themselves, and propositions about authority into the vocabulary of personal choice. Religious language, instead of describing a given external and objective order, now designates a chosen internal and subjective reality. Once this move is made, pluralism becomes an intellectual possibility. Statements of objective truth clash in a way that statements about subjective perception do not. When religion no longer contests the public domain, coexistence takes the place of conflict. Because ultimate realities have been internalized, religious movements can see their differences as matters of interpretation rather than truth. “The phenomenon called “pluralism” is a social-structural correlate of the secularisation of consciousness.”²⁰
 
 footnotes:
-²⁰ Berger, The Sacred Canopy
+²⁰ Berger, The Sacred Canopy, 126.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 20
@@ -4234,11 +4234,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/20](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/20)
 
 
-Denominational pluralism, then, is neither a feature of Jewish tradition nor even a first response to modernity. It occurs, argues Peter Berger, when religious authority is demonopolized and different groups have to compete for commitment in an open market.²¹ It is, suggests Bryan Wilson, the result of a crisis of secularization. Inter-denominational co-operation, he writes, “is not in itself a revival of religion, nor a reconversion of society. It is the turning in on itself of institutionalized religion as its hold on the wider social order has diminished.”²², 202.
+Denominational pluralism, then, is neither a feature of Jewish tradition nor even a first response to modernity. It occurs, argues Peter Berger, when religious authority is demonopolized and different groups have to compete for commitment in an open market.²¹ It is, suggests Bryan Wilson, the result of a crisis of secularization. Inter-denominational co-operation, he writes, “is not in itself a revival of religion, nor a reconversion of society. It is the turning in on itself of institutionalized religion as its hold on the wider social order has diminished.”²²
 
 footnotes:
 ²¹ Ibid., 126–53.
-²² Wilson, Religion in Secular Society
+²² Wilson, Religion in Secular Society, 202.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 21
@@ -4263,10 +4263,10 @@ Necessarily, then, Orthodoxy cannot subscribe to pluralism in the contemporary s
 
 
 **HALAKHIC ARGUMENT, HALAKHIC DECISION**
-The argument is this.²³; Reuven Kimmelman, “Judaism and Pluralism,” *Modern Judaism*, 7:2 (1987), 131–50; Jacob Petuchowski, “Plural Models within the Halakhah,” in Bulka (ed.), *Dimensions of Orthodox Judaism*, 149–61, and Walter Wurzburger, “Plural Models and the Authority of Halakhah,” ibid. 162–74; David Dishon, *Tarbut Hamachloket Beyisrael* (Tel Aviv: Schocken, 1984); David Hartman, “Halakhah as a Ground for Creating a Shared Spiritual Language,” in his *Joy and Responsibility* (Jerusalem: Ben-Zvi Posner, 1978), 130–61. Liberal Judaism differs from Orthodoxy in its practices. To a greater or lesser extent it will permit what halakhah forbids. In the early pre-pluralist stage of its ideological development, this fact was explained by arguing that sections of the halakhah had become inapplicable to the present moment. The new dispensation was not seen as *halakhic* behaviour. Its legitimation lay elsewhere. Pluralism, however, seeks to re-traditionalize it *as* halakhic behaviour of a kind. It belongs to a halakhah which is answerable – and which, it is argued, was always answerable – to personal autonomy (Reform) or the ethics of the age (Conservative). Clearly, though, this is not halakhic behaviour as Orthodoxy understands the term. The conflict must be explained. But this is simple (so the pluralist contends) given what we know of the traditional pluralism of halakhic argument. The differences between liberal and Orthodox halakhah are exactly akin to those between the schools of Hillel and Shammai, or the other arguments of which the Talmud is full. These and those are the words of the living God. Halakhah itself is pluralist.
+The argument is this.²³ Liberal Judaism differs from Orthodoxy in its practices. To a greater or lesser extent it will permit what halakhah forbids. In the early pre-pluralist stage of its ideological development, this fact was explained by arguing that sections of the halakhah had become inapplicable to the present moment. The new dispensation was not seen as *halakhic* behaviour. Its legitimation lay elsewhere. Pluralism, however, seeks to re-traditionalize it *as* halakhic behaviour of a kind. It belongs to a halakhah which is answerable – and which, it is argued, was always answerable – to personal autonomy (Reform) or the ethics of the age (Conservative). Clearly, though, this is not halakhic behaviour as Orthodoxy understands the term. The conflict must be explained. But this is simple (so the pluralist contends) given what we know of the traditional pluralism of halakhic argument. The differences between liberal and Orthodox halakhah are exactly akin to those between the schools of Hillel and Shammai, or the other arguments of which the Talmud is full. These and those are the words of the living God. Halakhah itself is pluralist.
 
 footnotes:
-²³ On Jewish pluralism see Greenberg, Toward a Principled Pluralism
+²³ On Jewish pluralism see Greenberg, Toward a Principled Pluralism; Reuven Kimmelman, “Judaism and Pluralism,” Modern Judaism, 7:2 (1987), 131–50; Jacob Petuchowski, “Plural Models within the Halakhah,” in Bulka (ed.), Dimensions of Orthodox Judaism, 149–61, and Walter Wurzburger, “Plural Models and the Authority of Halakhah,” ibid. 162–74; David Dishon, Tarbut Hamachloket Beyisrael (Tel Aviv: Schocken, 1984); David Hartman, “Halakhah as a Ground for Creating a Shared Spiritual Language,” in his Joy and Responsibility (Jerusalem: Ben-Zvi Posner, 1978), 130–61.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 24
@@ -4274,13 +4274,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/24](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/24)
 
 
-The argument itself is specious. It involves confusing halakhic argument with halakhic decision. The schools of Hillel and Shammai each interpret the words of the living God, but the law follows Hillel. One can, to be sure, discern a genuine difference of opinion throughout the rabbinic literature between realists and positivists, between those who see halakhic argument as converging on the truth and those who see it eventuating in a decision.²⁴, Chagigah 2:9, however, suggests that halakhic controversy arose between the two schools only because the disciples did not sufficiently attend on their masters. On this view, controversy is not intrinsic to the halakhic process but instead represents a failure in the transmission of tradition.
-The realist view – realist meant here in a Platonic sense, that halakhah corresponds to truth – is suggested by Nachmanides in his remarks to the effect that the spirit of God is always present among the judges of Israel (Commentary on Deut. 17:11, 19:19). However, Nachmanides’ way of putting it, that “the Holy One, blessed be he, assents to the verdict” of the human court, is consistent with positivism and the view that the binding power of halakhah is a matter not of truth but authority.
-One talmudic passage, Rosh Hashanah 24b–25b, adopts an explicitly positivist stance. The date of the new moon is determined by the decision of the court even if it is in error. See also the interesting distinction made by Rabbi Akiva Eger in *Gilyon Hashas* on Makkot 5a between situations where obligations are created by acts, and those where they are created by decisions of the court. See also below in the present chapter, on the case of the rebellious elder.
-For further discussion, from different perspectives, see Norman Lamm and Aaron Kirschenbaum, “Freedom and Constraint in the Jewish Judicial Process,” *Cardozo Law Review*, 1 (1979), 99–133; Yochanan Silman, “Hikba’uyot Halakhtiot Bein Nominalizm Verealizm: Lyunim Bephilosophiah Shel Hahalakhah,” *Dinei Yisrael*, 12 (1985), 249–66; H. Ben Menahem, “Is There Always One Uniquely Correct Answer to a Legal Question in the Talmud?” *Jewish Law Annual*, 6 (1986), 164–75; Bernard Jackson, “Jewish Law or Jewish Laws,” ibid., 8 (1989), 15–34. For the former, rejected opinions are false. For the latter, they may be true but non-normative. But for both, halakhic argument converges on a single authoritative ruling. Halakhic argument may be pluralist. Halakhic practice is not.
+The argument itself is specious. It involves confusing halakhic argument with halakhic decision. The schools of Hillel and Shammai each interpret the words of the living God, but the law follows Hillel. One can, to be sure, discern a genuine difference of opinion throughout the rabbinic literature between realists and positivists, between those who see halakhic argument as converging on the truth and those who see it eventuating in a decision.²⁴ For the former, rejected opinions are false. For the latter, they may be true but non-normative. But for both, halakhic argument converges on a single authoritative ruling. Halakhic argument may be pluralist. Halakhic practice is not.
 
 footnotes:
-²⁴ The view that the schools of Hillel and Shammai both represented “the words of the living God” suggests positivism, namely, that both are true but that one must make a decision between them. Tosafot
+²⁴ The view that the schools of Hillel and Shammai both represented “the words of the living God” suggests positivism, namely, that both are true but that one must make a decision between them. Tosafot, Chagigah 2:9, however, suggests that halakhic controversy arose between the two schools only because the disciples did not sufficiently attend on their masters. On this view, controversy is not intrinsic to the halakhic process but instead represents a failure in the transmission of tradition. The realist view – realist meant here in a Platonic sense, that halakhah corresponds to truth – is suggested by Nachmanides in his remarks to the effect that the spirit of God is always present among the judges of Israel (Commentary on Deut. 17:11, 19:19). However, Nachmanides’ way of putting it, that “the Holy One, blessed be he, assents to the verdict” of the human court, is consistent with positivism and the view that the binding power of halakhah is a matter not of truth but authority. One talmudic passage, Rosh Hashanah 24b–25b, adopts an explicitly positivist stance. The date of the new moon is determined by the decision of the court even if it is in error. See also the interesting distinction made by Rabbi Akiva Eger in Gilyon Hashas on Makkot 5a between situations where obligations are created by acts, and those where they are created by decisions of the court. See also below in the present chapter, on the case of the rebellious elder. For further discussion, from different perspectives, see Norman Lamm and Aaron Kirschenbaum, “Freedom and Constraint in the Jewish Judicial Process,” Cardozo Law Review, 1 (1979), 99–133; Yochanan Silman, “Hikba’uyot Halakhtiot Bein Nominalizm Verealizm: Lyunim Bephilosophiah Shel Hahalakhah,” Dinei Yisrael, 12 (1985), 249–66; H. Ben Menahem, “Is There Always One Uniquely Correct Answer to a Legal Question in the Talmud?” Jewish Law Annual, 6 (1986), 164–75; Bernard Jackson, “Jewish Law or Jewish Laws,” ibid., 8 (1989), 15–34.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 25
@@ -4288,15 +4285,15 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/25](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/25)
 
 
-There were, of course, divergences in practice. As early as the talmudic period, Jews in Palestine and Babylon had distinctive customs.²⁵ (Vienna, 1878). From these emerged the different Ashkenazi and Sephardi traditions.²⁶ (Oxford: Oxford University Press, 1958). There were numerous minor local differences.²⁷ These flowed from the absence of a central supreme halakhic authority. “So long as the Great Sanhedrin was in existence,” writes Maimonides, “there were no controversies in Israel.... After the Great Sanhedrin ceased, disputes multiplied in Israel, one declaring “unclean” and giving a reason for his ruling, another declaring “clean” and giving a reason for his ruling.”²⁸ 1:4. In the post-Gaonic period, no single authority was regarded as having global jurisdiction.²⁹ Rabbinic decrees and enactments could have only local force. But the system retained its coherence through defined limits of legal procedure, argument, and decision. There was consensus on fundamental issues of substance, on what were the authoritative halakhic texts, methods of argumentation, and limits of judicial autonomy. A ruling could be adjudged simply wrong if it ignored agreed precedent.³⁰, *Yoreh De’ah* 242:31. See *Entziklopediah Talmudit*, ix. 333–9; Nachum Rabinovitch, *Hadar Itamar* (Jerusalem: Mosad Harav Kook, 1972), 1–10. Halakhic practice was not pluralist. Rather, it resembled a legal system in which certain domains were delegated to local legislatures. To call liberal norms that accord weight to personal autonomy or the ethics of the age “halakhah” is to equivocate between local variations in a single legal system and two different legal systems altogether.
+There were, of course, divergences in practice. As early as the talmudic period, Jews in Palestine and Babylon had distinctive customs.²⁵ From these emerged the different Ashkenazi and Sephardi traditions.²⁶ There were numerous minor local differences.²⁷ These flowed from the absence of a central supreme halakhic authority. “So long as the Great Sanhedrin was in existence,” writes Maimonides, “there were no controversies in Israel.... After the Great Sanhedrin ceased, disputes multiplied in Israel, one declaring “unclean” and giving a reason for his ruling, another declaring “clean” and giving a reason for his ruling.”²⁸ In the post-Gaonic period, no single authority was regarded as having global jurisdiction.²⁹ Rabbinic decrees and enactments could have only local force. But the system retained its coherence through defined limits of legal procedure, argument, and decision. There was consensus on fundamental issues of substance, on what were the authoritative halakhic texts, methods of argumentation, and limits of judicial autonomy. A ruling could be adjudged simply wrong if it ignored agreed precedent.³⁰ Halakhic practice was not pluralist. Rather, it resembled a legal system in which certain domains were delegated to local legislatures. To call liberal norms that accord weight to personal autonomy or the ethics of the age “halakhah” is to equivocate between local variations in a single legal system and two different legal systems altogether.
 
 footnotes:
-²⁵ Joel Mueller, Chiluf Minhagim Bein Benei Bavel Livenei Eretz Yisrael
-²⁶ H. J. Zimmels, Ashkenazim and Sephardim
+²⁵ Joel Mueller, Chiluf Minhagim Bein Benei Bavel Livenei Eretz Yisrael (Vienna, 1878).
+²⁶ H. J. Zimmels, Ashkenazim and Sephardim (Oxford: Oxford University Press, 1958).
 ²⁷ For examples from the early rabbinic period see Shabbat 130a; Pesachim 50b–51a, 55b–56a.
-²⁸ Yad, Mamrim
+²⁸ Yad, Mamrim 1:4.
 ²⁹ See Yad, Intro.
-³⁰ Shulchan Arukh
+³⁰ Shulchan Arukh, Yoreh De’ah 242:31. See Entziklopediah Talmudit, ix. 333–9; Nachum Rabinovitch, Hadar Itamar (Jerusalem: Mosad Harav Kook, 1972), 1–10.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 26
@@ -4304,13 +4301,13 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/26](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/26)
 
 
-Where then does the argument gain its plausibility? By the secularization of the idea of halakhah. Halakhah is law, binding on the Jewish people in its totality. But when religious law loses its coercive power, as happened to Jewish law during emancipation, it loses the institutional context that made its character as law self-evident. Traditional behaviour comes to seem expressive of less formal commitments: private ethical persuasion,³¹, 4:1 (1984), 47. For Borowitz, halakhah represents a “resource” for the modern Jew, not law. or historically endorsed habit,³², custom, growing through the experience of human beings and interpreted by them in response to particular conditions in human history”: Louis Jacobs, *A Jewish Theology* (London: Darton, Longman and Todd, 1973), 224. or even a code of social belonging.³³, 30 (1958), 90. This is his version of Mordecai Kaplan’s position that instead of Jewish law, we should speak of Jewish “folkways.” Each of these can be overridden as law cannot. Each admits of pluralism as law does not. Halakhah becomes “tradition,” which is to say the sacred past rather than the commanding present.³⁴ (New Haven, CT: Yale University Press, 1984). Halakhic pluralism is, in short, a symptom of the secularization of religious behaviour. This is why it is self-evidently plausible to modern consciousness and at the same time necessarily incompatible with Orthodoxy. For Orthodoxy is the refusal to transform Jewish law from the revealed constitution of the covenant into a self-defined code of personal autonomy or an evolving historical process.
+Where then does the argument gain its plausibility? By the secularization of the idea of halakhah. Halakhah is law, binding on the Jewish people in its totality. But when religious law loses its coercive power, as happened to Jewish law during emancipation, it loses the institutional context that made its character as law self-evident. Traditional behaviour comes to seem expressive of less formal commitments: private ethical persuasion,³¹ or historically endorsed habit,³² or even a code of social belonging.³³ Each of these can be overridden as law cannot. Each admits of pluralism as law does not. Halakhah becomes “tradition,” which is to say the sacred past rather than the commanding present.³⁴ Halakhic pluralism is, in short, a symptom of the secularization of religious behaviour. This is why it is self-evidently plausible to modern consciousness and at the same time necessarily incompatible with Orthodoxy. For Orthodoxy is the refusal to transform Jewish law from the revealed constitution of the covenant into a self-defined code of personal autonomy or an evolving historical process.
 
 footnotes:
-³¹ Thus, the Reform theologian Eugene Borowitz writes, “I do not see how, even in principle, Jewish law can be imposed on such a Jewish self. Rather, with autonomy essential to selfhood, I avidly espouse a pluralism of thought and action stemming from Jewish commitment”: “The Autonomous Jewish Self,” Modern Judaism
-³² “Yes, it is true, in a sense, that the whole of Torah is minhag
-³³ Thus Jack J. Cohen, a Reconstructionist, calls halakhah the repository of “the mind and character of the Jewish people”: “Halakhah and the Life of Holiness,” Rabbinical Assembly Annual
-³⁴ See Jaroslav Pelikan, The Vindication of Tradition
+³¹ Thus, the Reform theologian Eugene Borowitz writes, “I do not see how, even in principle, Jewish law can be imposed on such a Jewish self. Rather, with autonomy essential to selfhood, I avidly espouse a pluralism of thought and action stemming from Jewish commitment”: “The Autonomous Jewish Self,” Modern Judaism, 4:1 (1984), 47. For Borowitz, halakhah represents a “resource” for the modern Jew, not law.
+³² “Yes, it is true, in a sense, that the whole of Torah is minhag, custom, growing through the experience of human beings and interpreted by them in response to particular conditions in human history”: Louis Jacobs, A Jewish Theology (London: Darton, Longman and Todd, 1973), 224.
+³³ Thus Jack J. Cohen, a Reconstructionist, calls halakhah the repository of “the mind and character of the Jewish people”: “Halakhah and the Life of Holiness,” Rabbinical Assembly Annual, 30 (1958), 90. This is his version of Mordecai Kaplan’s position that instead of Jewish law, we should speak of Jewish “folkways.”
+³⁴ See Jaroslav Pelikan, The Vindication of Tradition (New Haven, CT: Yale University Press, 1984).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 27
@@ -4327,10 +4324,10 @@ Pluralism, then, proposes a mode of Jewish unity acceptable to modern consciousn
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/28](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/28)
 
 
-We are left with the traditional alternative, inclusivism. But we are now faced with a critical problem. Inclusivism proposes a mode of Jewish unity acceptable to traditional consciousness. But this threatens to make it *ipso facto* unacceptable to liberalism. The reason is this. From the point of view of a liberal Jew, inclusivism has a benefit and a price. The benefit is that it allows Orthodoxy to relate to him or her in a spirit of kinship and shared fate. The price is that this happens through a deliberate and systematic conflict of interpretations.³⁵ (Tel Aviv: Am Oved, 1975), 178–93; *Hayahadut Vehatarbut Hachilonit* (Tel Aviv: Hakibbutz Hame’uchad, 1981), 110–42; “Two Neo-Orthodox Responses to Secularization.” Reform Jews, for example, will see their willingness to drive on the Sabbath, eat non-kosher food, or appoint a woman cantor as part of a principled understanding of Judaism. Orthodox Jews, if they are inclusivist, will see such willingness as a culturally conditioned error. Inclusivism involves a refusal to accept the self-evaluation of those outside tradition. This is its strategic crux.
+We are left with the traditional alternative, inclusivism. But we are now faced with a critical problem. Inclusivism proposes a mode of Jewish unity acceptable to traditional consciousness. But this threatens to make it *ipso facto* unacceptable to liberalism. The reason is this. From the point of view of a liberal Jew, inclusivism has a benefit and a price. The benefit is that it allows Orthodoxy to relate to him or her in a spirit of kinship and shared fate. The price is that this happens through a deliberate and systematic conflict of interpretations.³⁵ Reform Jews, for example, will see their willingness to drive on the Sabbath, eat non-kosher food, or appoint a woman cantor as part of a principled understanding of Judaism. Orthodox Jews, if they are inclusivist, will see such willingness as a culturally conditioned error. Inclusivism involves a refusal to accept the self-evaluation of those outside tradition. This is its strategic crux.
 
 footnotes:
-³⁵ The point has been made frequently by Eliezer Schweid in his writings on Kook. See, e.g., his Hayehudi Haboded Vehayahadut
+³⁵ The point has been made frequently by Eliezer Schweid in his writings on Kook. See, e.g., his Hayehudi Haboded Vehayahadut (Tel Aviv: Am Oved, 1975), 178–93; Hayahadut Vehatarbut Hachilonit (Tel Aviv: Hakibbutz Hame’uchad, 1981), 110–42; “Two Neo-Orthodox Responses to Secularization.”
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 29
@@ -4346,10 +4343,10 @@ Attaching no significance to liberal Jews’ description of their own actions an
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/30](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/30)
 
 
-The Reform Jew seeks no less than a pluralist approach to Judaism, one that will concede the legitimacy of alternative interpretations of halakhah and the fundamentals of faith. But Judaism, as classically conceived, admits of pluralism in this sense only in respect of other faiths. This, then, generates the tragic paradox that Orthodoxy can only accede to the Reform Jew’s request at the cost of seeing Reform as another religion altogether. Some Orthodox authorities have indeed suggested just this. In response to the Reform rabbinate’s demand for official recognition in Israel, they have argued that it should be granted on the basis that Reform, like the Samaritans and Karaites, is sufficiently distinct from Judaism to constitute a separate religious community.³⁶, 21 (1986), 31–6. The same suggestion has been reported in the name of the former Ashkenazi chief rabbi of Israel, Shlomo Goren. Reform would then be recognized, like Christianity and Islam, as a religion explicitly independent of Judaism. This would formalize a total and probably irreparable schism. Pluralism, *when translated into the categories of tradition,* achieves a result directly opposite to that sought by the liberal Jew.
+The Reform Jew seeks no less than a pluralist approach to Judaism, one that will concede the legitimacy of alternative interpretations of halakhah and the fundamentals of faith. But Judaism, as classically conceived, admits of pluralism in this sense only in respect of other faiths. This, then, generates the tragic paradox that Orthodoxy can only accede to the Reform Jew’s request at the cost of seeing Reform as another religion altogether. Some Orthodox authorities have indeed suggested just this. In response to the Reform rabbinate’s demand for official recognition in Israel, they have argued that it should be granted on the basis that Reform, like the Samaritans and Karaites, is sufficiently distinct from Judaism to constitute a separate religious community.³⁶ Reform would then be recognized, like Christianity and Islam, as a religion explicitly independent of Judaism. This would formalize a total and probably irreparable schism. Pluralism, *when translated into the categories of tradition,* achieves a result directly opposite to that sought by the liberal Jew.
 
 footnotes:
-³⁶ J. David Bleich, “Parameters and Limits of Communal Unity from the Perspective of Jewish Law,” L’Eylah
+³⁶ J. David Bleich, “Parameters and Limits of Communal Unity from the Perspective of Jewish Law,” L’Eylah, 21 (1986), 31–6. The same suggestion has been reported in the name of the former Ashkenazi chief rabbi of Israel, Shlomo Goren.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 31
@@ -4382,11 +4379,11 @@ Is the problem insuperable? What is happening in this confrontation? Is it that 
 
 
 **THE MODERN SELF**
-In traditional societies, the individual is identified by his or her membership of a variety of social groups and by occupancy of a set of roles. In a stable and long-standing culture, these roles – of spouse, parent, child, occupation, social class, and so forth – carry with them established duties and responsibilities. The scope for individual choice, sometimes even with respect to marriage partner,³⁷ (New York: Plenum Press, 1985). is relatively circumscribed. As Michael Oakeshott has pointed out, in such traditional communities “the moral life does not spring from the consciousness of possible alternative ways of behaving.” Instead, “we acquire habits of conduct in the same way as we acquire our native language.”³⁸, 2:2 (1948), 69. The self is largely defined by society.
+In traditional societies, the individual is identified by his or her membership of a variety of social groups and by occupancy of a set of roles. In a stable and long-standing culture, these roles – of spouse, parent, child, occupation, social class, and so forth – carry with them established duties and responsibilities. The scope for individual choice, sometimes even with respect to marriage partner,³⁷ is relatively circumscribed. As Michael Oakeshott has pointed out, in such traditional communities “the moral life does not spring from the consciousness of possible alternative ways of behaving.” Instead, “we acquire habits of conduct in the same way as we acquire our native language.”³⁸ The self is largely defined by society.
 
 footnotes:
-³⁷ See Egon Meyer, Love and Tradition
-³⁸ Michael Oakeshott, “The Tower of Babel,” Cambridge Journal
+³⁷ See Egon Meyer, Love and Tradition (New York: Plenum Press, 1985).
+³⁸ Michael Oakeshott, “The Tower of Babel,” Cambridge Journal, 2:2 (1948), 69.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 35
@@ -4394,10 +4391,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/35](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/35)
 
 
-By contrast, the individual in the contemporary urban setting typically occupies a series of roles that are experienced as not given but chosen. Nor are they definitive of personal identity. Sociologists have observed that modern identities are peculiarly “open-ended, transitory, liable to ongoing change.”³⁹, 74. As a result, “biography is...apprehended both as a migration through different social worlds and as the successive realization of a number of possible identities.”⁴⁰ Religious or ideological commitments too become forms of role of which we may choose several, successively or simultaneously. No longer universes we inhabit, they become positions we adopt. Life-worlds become lifestyles. The self is distanced from its social roles.
+By contrast, the individual in the contemporary urban setting typically occupies a series of roles that are experienced as not given but chosen. Nor are they definitive of personal identity. Sociologists have observed that modern identities are peculiarly “open-ended, transitory, liable to ongoing change.”³⁹ As a result, “biography is...apprehended both as a migration through different social worlds and as the successive realization of a number of possible identities.”⁴⁰ Religious or ideological commitments too become forms of role of which we may choose several, successively or simultaneously. No longer universes we inhabit, they become positions we adopt. Life-worlds become lifestyles. The self is distanced from its social roles.
 
 footnotes:
-³⁹ Berger, Berger, and Kellner, The Homeless Mind
+³⁹ Berger, Berger, and Kellner, The Homeless Mind, 74.
 ⁴⁰ Ibid., 73.
 
 
@@ -4406,10 +4403,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/36](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/36)
 
 
-As the social world becomes pluralized and fragmented, self, not society, becomes the main bearer of reality. But the modern self, unlike its traditional counterpart, has no specific content. Little is given to it by way of birth, culture, or preordained role. In Erving Goffman’s sociology, for example, the self becomes a mere peg on which various roles are hung. In Jean-Paul Sartre’s existentialism, the self has no “essence” and is, instead, the perpetual awareness of possibilities. “This democratised self which has no necessary social content and no necessary social identity can then be anything, can assume any role or take any point of view, because it *is* in and for itself nothing.”⁴¹, 30. The self is “deinstitutionalized.”
+As the social world becomes pluralized and fragmented, self, not society, becomes the main bearer of reality. But the modern self, unlike its traditional counterpart, has no specific content. Little is given to it by way of birth, culture, or preordained role. In Erving Goffman’s sociology, for example, the self becomes a mere peg on which various roles are hung. In Jean-Paul Sartre’s existentialism, the self has no “essence” and is, instead, the perpetual awareness of possibilities. “This democratised self which has no necessary social content and no necessary social identity can then be anything, can assume any role or take any point of view, because it *is* in and for itself nothing.”⁴¹ The self is “deinstitutionalized.”
 
 footnotes:
-⁴¹ MacIntyre, After Virtue
+⁴¹ MacIntyre, After Virtue, 30.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 37
@@ -4428,10 +4425,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/38](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/38)
 
 
-Or consider an example directly relevant to the transformation we are considering. In a scintillating essay, the sociologist Peter Berger discusses “the obsolescence of the concept of honour.”⁴³, II (1970), 339–47; repr. in Michael Sandel (ed.), *Liberalism and its Critics* (Oxford: Blackwell, 1984), 149–58, and in Berger, Berger, and Kellner, *The Homeless Mind*, 78–89. The notion of *honour,* and the closely associated one of chivalry, belong in the main to stable and hierarchical societies in which the individual is defined by preordained roles. Honour has to do with the conduct owed to a person in respect of a position. The concept which has supplanted it, *dignity,* belongs to an era in which the individual self is seen as something apart from its various enactments. Dignity has to do with conduct owed to a person as such. “The concept of honour,” Berger writes, “implies that identity is essentially, or at least importantly, linked to institutional roles. The modern concept of dignity, by contrast, implies that identity is essentially independent of institutional roles.” The idea of honour is simply inapplicable to a world in which the language of ethics has become detached from the fulfilment of socially established roles.
+Or consider an example directly relevant to the transformation we are considering. In a scintillating essay, the sociologist Peter Berger discusses “the obsolescence of the concept of honour.”⁴³ The notion of *honour,* and the closely associated one of chivalry, belong in the main to stable and hierarchical societies in which the individual is defined by preordained roles. Honour has to do with the conduct owed to a person in respect of a position. The concept which has supplanted it, *dignity,* belongs to an era in which the individual self is seen as something apart from its various enactments. Dignity has to do with conduct owed to a person as such. “The concept of honour,” Berger writes, “implies that identity is essentially, or at least importantly, linked to institutional roles. The modern concept of dignity, by contrast, implies that identity is essentially independent of institutional roles.” The idea of honour is simply inapplicable to a world in which the language of ethics has become detached from the fulfilment of socially established roles.
 
 footnotes:
-⁴³ Peter Berger, “On the Obsolescence of the Concept of Honour,” European Journal of Sociology
+⁴³ Peter Berger, “On the Obsolescence of the Concept of Honour,” European Journal of Sociology, II (1970), 339–47; repr. in Michael Sandel (ed.), Liberalism and its Critics (Oxford: Blackwell, 1984), 149–58, and in Berger, Berger, and Kellner, The Homeless Mind, 78–89.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 39
@@ -4439,10 +4436,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/39](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/39)
 
 
-Alasdair MacIntyre has noted that it is this deinstitutionalized self that lies at the heart of contemporary moral philosophy. “It is in this capacity of the self to evade any necessary identification with any particular contingent state of affairs that some modern philosophers, both analytical and existentialist, have seen the essence of moral agency.” The self of modern moral theory stands apart from any particular tradition. “To be a moral agent is, on this view, precisely to be able to stand back from any and every situation in which one is involved...and to pass judgement on it from a purely universal and abstract point of view that is detached from all social particularity.”⁴⁴, 30. The weight given in contemporary moral philosophy to individual freedom, authenticity, and rights is thus the product of a particular social transformation and of that detraditionalized entity, the modern self.
+Alasdair MacIntyre has noted that it is this deinstitutionalized self that lies at the heart of contemporary moral philosophy. “It is in this capacity of the self to evade any necessary identification with any particular contingent state of affairs that some modern philosophers, both analytical and existentialist, have seen the essence of moral agency.” The self of modern moral theory stands apart from any particular tradition. “To be a moral agent is, on this view, precisely to be able to stand back from any and every situation in which one is involved...and to pass judgement on it from a purely universal and abstract point of view that is detached from all social particularity.”⁴⁴ The weight given in contemporary moral philosophy to individual freedom, authenticity, and rights is thus the product of a particular social transformation and of that detraditionalized entity, the modern self.
 
 footnotes:
-⁴⁴ MacIntyre, After Virtue
+⁴⁴ MacIntyre, After Virtue, 30.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 40
@@ -4492,14 +4489,12 @@ So modernity and Jewish tradition seem to conflict in their deepest assumptions 
 
 
 **THE AUTONOMOUS SELF AND JUDAISM**
-Perhaps the simplest way of indicating the revolution of consciousness involved is to note that *authenticity,* in the twentieth-century sense of genuinely doing that which is right in one’s own eyes, is the central existentialist virtue⁴⁵ (London: Pelican Books, 1973), 135–72. and the archetypal biblical vice.⁴⁶ The word “authentic” originally meant “genuine,” “authoritative,” or “justified.” Recently it has come to mean something like “that with which we genuinely identify.” The transition between the two is simple to trace. An authentic da Vinci is one which he himself painted, as opposed to a counterfeit, fake, or forged da Vinci. Authentic, in this sense, means really proceeding from its author. The transformation comes when we perceive ethics, or Judaism, as bearing the same relationship to the self as a painting to its painter, namely: a free creation, essentially unpredictable, whose authentication lies in its trueness to self.⁴⁷ and *predicative* adjectives; see his “Good and Evil,” *Analysis*, 17 (1956), 33–42. “Yellow” is a predicative adjective, for the sentence “That is a yellow bird” can be analysed into “That is a bird and it is yellow.” But the adjective “good” in the sentence “He is a good cricketer” cannot be analysed into “He is a cricketer and he is good.” “Good” in this sense is attributive. Bernard Williams calls an attributive adjective one that is “logically glued to the substantive it qualifies”: *Morality: An Introduction to Ethics* (Harmondsworth: Penguin Books, 1973), 54.
-One of the problems with the word “authentic” is whether it is predicative or attributive. Is the phrase “an authentic Jew” analysable into two distinctive and separate components – being a Jew and being, independently, authentic – or is “authentic” attributive? Is the meaning of authenticity determined by the meaning of Judaism?
-The issue addressed in the text is the slow transition from attributive to predicative authenticity, from an authenticity determined by objective criteria to one determined by trueness to self. This, as I argue, is part of a wider cultural process in which personal identity, and with it the key terms of ethics, shifts from determination by roles to free-standing selfhood. See Alasdair MacIntyre, *A Short History of Ethics* (London: Routledge and Kegan Paul, 1967), 84–109.
+Perhaps the simplest way of indicating the revolution of consciousness involved is to note that *authenticity,* in the twentieth-century sense of genuinely doing that which is right in one’s own eyes, is the central existentialist virtue⁴⁵ and the archetypal biblical vice.⁴⁶ The word “authentic” originally meant “genuine,” “authoritative,” or “justified.” Recently it has come to mean something like “that with which we genuinely identify.” The transition between the two is simple to trace. An authentic da Vinci is one which he himself painted, as opposed to a counterfeit, fake, or forged da Vinci. Authentic, in this sense, means really proceeding from its author. The transformation comes when we perceive ethics, or Judaism, as bearing the same relationship to the self as a painting to its painter, namely: a free creation, essentially unpredictable, whose authentication lies in its trueness to self.⁴⁷
 
 footnotes:
-⁴⁵ See John Macquarrie, Existentialism
+⁴⁵ See John Macquarrie, Existentialism (London: Pelican Books, 1973), 135–72.
 ⁴⁶ Deut. 12:8; Judg. 17:6, 21:25.
-⁴⁷ The point can be put more philosophically. Peter Geach distinguishes between attributive
+⁴⁷ The point can be put more philosophically. Peter Geach distinguishes between attributive and predicative adjectives; see his “Good and Evil,” Analysis, 17 (1956), 33–42. “Yellow” is a predicative adjective, for the sentence “That is a yellow bird” can be analysed into “That is a bird and it is yellow.” But the adjective “good” in the sentence “He is a good cricketer” cannot be analysed into “He is a cricketer and he is good.” “Good” in this sense is attributive. Bernard Williams calls an attributive adjective one that is “logically glued to the substantive it qualifies”: Morality: An Introduction to Ethics (Harmondsworth: Penguin Books, 1973), 54. One of the problems with the word “authentic” is whether it is predicative or attributive. Is the phrase “an authentic Jew” analysable into two distinctive and separate components – being a Jew and being, independently, authentic – or is “authentic” attributive? Is the meaning of authenticity determined by the meaning of Judaism? The issue addressed in the text is the slow transition from attributive to predicative authenticity, from an authenticity determined by objective criteria to one determined by trueness to self. This, as I argue, is part of a wider cultural process in which personal identity, and with it the key terms of ethics, shifts from determination by roles to free-standing selfhood. See Alasdair MacIntyre, A Short History of Ethics (London: Routledge and Kegan Paul, 1967), 84–109.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 46
@@ -4515,10 +4510,10 @@ In the Bible, the supreme virtue is to do that which is right “in the eyes of 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/47](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/47)
 
 
-Certainly, neither art nor ethics nor liberal Judaism moves in unmediated freedom. But we face a Copernican revolution none the less. This is evident when we consider the work of the most distinguished contemporary liberal Jewish theologian, Eugene Borowitz.⁴⁸ (Philadelphia: Westminster Press, 1968), 177–213, and *Choices in Modern Jewish Thought* (New York: Behrman House, 1983), 243–72. Borowitz wishes to give an account of “the autonomous Jewish self” that is at the same time close to tradition. Autonomy, he argues, “makes sense only in terms of the self’s actualization of God’s will since God is the source and standard of its own being.” Moreover, the contemporary Jewish self has a “direct, primary, ethnic form.” It is “structured by an utterly elemental participation in the Jewish historical experience of God.” The Jew is bound to a particular community, and this rules out extremes of individualism. Aiming, too, at a unified life, the Jew cannot value spontaneity over all else. “Form, habit, institution and structure have a necessary role to play.”
+Certainly, neither art nor ethics nor liberal Judaism moves in unmediated freedom. But we face a Copernican revolution none the less. This is evident when we consider the work of the most distinguished contemporary liberal Jewish theologian, Eugene Borowitz.⁴⁸ Borowitz wishes to give an account of “the autonomous Jewish self” that is at the same time close to tradition. Autonomy, he argues, “makes sense only in terms of the self’s actualization of God’s will since God is the source and standard of its own being.” Moreover, the contemporary Jewish self has a “direct, primary, ethnic form.” It is “structured by an utterly elemental participation in the Jewish historical experience of God.” The Jew is bound to a particular community, and this rules out extremes of individualism. Aiming, too, at a unified life, the Jew cannot value spontaneity over all else. “Form, habit, institution and structure have a necessary role to play.”
 
 footnotes:
-⁴⁸ Most of the quotations below are drawn from his most complete presentation thus far: Borowitz, “The Autonomous Jewish Self.” Some are drawn from his other presentations of the same subject: A New Jewish Theology in the Making
+⁴⁸ Most of the quotations below are drawn from his most complete presentation thus far: Borowitz, “The Autonomous Jewish Self.” Some are drawn from his other presentations of the same subject: A New Jewish Theology in the Making (Philadelphia: Westminster Press, 1968), 177–213, and Choices in Modern Jewish Thought (New York: Behrman House, 1983), 243–72.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 48
@@ -4551,12 +4546,12 @@ Borowitz’s philosophy is a lucid example of how tradition is transformed when 
 
 
 **INTEGRITY AND FUNCTION**
-At first sight the answer must be an overwhelming No. Firstly, the idea is utterly destructive of halakhah. A system of law cannot admit into itself the systematic right to disengage from it. Secondly, the intellectual world of halakhah is at odds with the mode of consciousness in which integrity in this modern sense figures as a virtue. As law, halakhah presupposes a congruence between self and society. As divine law it presupposes an even deeper congruence between self and the source of the commands. “Authenticity” as the priority of the individual over social or divine imperative is, in this context, not integrity but rebellion. Halakhic man, writes Rabbi Soloveitchik, finds authenticity precisely in obeying the command. It “seems to him as though he discovered the norm in his innermost self, as though it were not just a commandment that had been imposed upon him but an existential law of his very being.”⁴⁹, 65. There will, surely, be moments when he faces a command to which he cannot assent. But then, like Abraham at the binding of Isaac, faith reigns. Man acknowledges his finitude in the presence of the Infinite. He experiences the “victory of defeat.” Man, says Rabbi Soloveitchik, “defeats himself by accepting norms that the intellect cannot assimilate into its normative system.”⁵⁰, 17:2 (1978), 37. This is an idea almost impossible to make compelling to a modern sensibility, but it cannot be edited out of the tradition.⁵¹ (New York: Free Press, 1985) is an attempt to do so. My argument is that the attempt must fail.
+At first sight the answer must be an overwhelming No. Firstly, the idea is utterly destructive of halakhah. A system of law cannot admit into itself the systematic right to disengage from it. Secondly, the intellectual world of halakhah is at odds with the mode of consciousness in which integrity in this modern sense figures as a virtue. As law, halakhah presupposes a congruence between self and society. As divine law it presupposes an even deeper congruence between self and the source of the commands. “Authenticity” as the priority of the individual over social or divine imperative is, in this context, not integrity but rebellion. Halakhic man, writes Rabbi Soloveitchik, finds authenticity precisely in obeying the command. It “seems to him as though he discovered the norm in his innermost self, as though it were not just a commandment that had been imposed upon him but an existential law of his very being.”⁴⁹ There will, surely, be moments when he faces a command to which he cannot assent. But then, like Abraham at the binding of Isaac, faith reigns. Man acknowledges his finitude in the presence of the Infinite. He experiences the “victory of defeat.” Man, says Rabbi Soloveitchik, “defeats himself by accepting norms that the intellect cannot assimilate into its normative system.”⁵⁰ This is an idea almost impossible to make compelling to a modern sensibility, but it cannot be edited out of the tradition.⁵¹
 
 footnotes:
-⁴⁹ Soloveitchik, Halakhic Man
-⁵⁰ Id., “Majesty and Humility,” Tradition
-⁵¹ David Hartman’s A Living Covenant: The Innovative Spirit in Traditional Judaism
+⁴⁹ Soloveitchik, Halakhic Man, 65.
+⁵⁰ Id., “Majesty and Humility,” Tradition, 17:2 (1978), 37.
+⁵¹ David Hartman’s A Living Covenant: The Innovative Spirit in Traditional Judaism (New York: Free Press, 1985) is an attempt to do so. My argument is that the attempt must fail.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 52
@@ -4564,10 +4559,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/52](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/52)
 
 
-This is not to say that a benign attitude to liberal Judaism is impossible from the perspective of Orthodoxy. It is possible. But not in terms of integrity. Orthodoxy might, for example, draw a distinction between liberal Jewish theology and practice. Thus one observer has noted that “the bulk of American Jews regard Reform rabbis...as having a function which Orthodox and Conservative rabbis cannot and need not have as long as there are Reform rabbis, namely the sanctifying of life-cycle events which are halakhically invalid but which the community feels, albeit reluctantly, it must approve.” Intermarriage is a good example. No Judaism, halakhic or otherwise, can sanction marriages between Jews and non-Jews without threatening traditional Jewish continuity at its foundations. Such, however, is the rate of intermarriage in highly acculturated Jewish communities that exclusion of the outmarried can equally be perceived as a demographic disaster. In this conflict between *de jure* norm and *de facto* reality, “the Reform rabbi...serves the larger Jewish community by sanctifying non-halakhic but communally sanctioned behaviour.”⁵², 16 (Jan. 1970), 44.
+This is not to say that a benign attitude to liberal Judaism is impossible from the perspective of Orthodoxy. It is possible. But not in terms of integrity. Orthodoxy might, for example, draw a distinction between liberal Jewish theology and practice. Thus one observer has noted that “the bulk of American Jews regard Reform rabbis...as having a function which Orthodox and Conservative rabbis cannot and need not have as long as there are Reform rabbis, namely the sanctifying of life-cycle events which are halakhically invalid but which the community feels, albeit reluctantly, it must approve.” Intermarriage is a good example. No Judaism, halakhic or otherwise, can sanction marriages between Jews and non-Jews without threatening traditional Jewish continuity at its foundations. Such, however, is the rate of intermarriage in highly acculturated Jewish communities that exclusion of the outmarried can equally be perceived as a demographic disaster. In this conflict between *de jure* norm and *de facto* reality, “the Reform rabbi...serves the larger Jewish community by sanctifying non-halakhic but communally sanctioned behaviour.”⁵²
 
 footnotes:
-⁵² Norman Mirsky, “Mixed Marriage and the Reform Rabbinate,” Midstream
+⁵² Norman Mirsky, “Mixed Marriage and the Reform Rabbinate,” Midstream, 16 (Jan. 1970), 44.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 53
@@ -4575,10 +4570,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/53](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/53)
 
 
-In principle, Orthodoxy might concede that the existence of Reform has beneficial consequences even while dissenting completely from its ideology. This is no paradox. No clearer precedent exists than Maimonides’ attitude to Christianity. On the one hand, few Jewish thinkers have taken a more negative view of Christian theology than did Maimonides. On the other hand, few were more positive in their estimate of the consequences of Christianity. Because of it, “the messianic hope, the Torah, and the commandments have become familiar topics of conversation among the inhabitants of distant isles.”⁵³ 11 (uncensored eds.). See Lawrence Kaplan, “Maimonides and Christianity and Islam.” The analogy is invidious, but the point is clear. Historical or sociological function is one thing, respect for integrity another.
+In principle, Orthodoxy might concede that the existence of Reform has beneficial consequences even while dissenting completely from its ideology. This is no paradox. No clearer precedent exists than Maimonides’ attitude to Christianity. On the one hand, few Jewish thinkers have taken a more negative view of Christian theology than did Maimonides. On the other hand, few were more positive in their estimate of the consequences of Christianity. Because of it, “the messianic hope, the Torah, and the commandments have become familiar topics of conversation among the inhabitants of distant isles.”⁵³ The analogy is invidious, but the point is clear. Historical or sociological function is one thing, respect for integrity another.
 
 footnotes:
-⁵³ Yad, Melakhim
+⁵³ Yad, Melakhim 11 (uncensored eds.). See Lawrence Kaplan, “Maimonides and Christianity and Islam.”
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 54
@@ -4606,10 +4601,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/56](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/56)
 
 
-Thus far halakhah. But aggadah, the realm of value and theory, presents a more subtle picture. The paradigm of principled defiance was the case of the “rebellious elder.” This was a qualified judge who dissented from a ruling of the supreme court and gave a contrary ruling in accordance with his own reading of the law. Biblical law prescribed capital punishment in such a case, albeit hedged with qualifications.⁵⁵ 3:4–7. Aggadically, however, how was such a rebel to be regarded? Was the supreme court the legislator of truth, so that a rebellious elder was guilty of obstinate error? Or was the issue the quite different one of authority? On this interpretation, the rebel may have been as justified in his ruling as the court, perhaps more so. He is punished not because he is wrong, but because he refuses to accept the authority of the majority verdict.
+Thus far halakhah. But aggadah, the realm of value and theory, presents a more subtle picture. The paradigm of principled defiance was the case of the “rebellious elder.” This was a qualified judge who dissented from a ruling of the supreme court and gave a contrary ruling in accordance with his own reading of the law. Biblical law prescribed capital punishment in such a case, albeit hedged with qualifications.⁵⁵ Aggadically, however, how was such a rebel to be regarded? Was the supreme court the legislator of truth, so that a rebellious elder was guilty of obstinate error? Or was the issue the quite different one of authority? On this interpretation, the rebel may have been as justified in his ruling as the court, perhaps more so. He is punished not because he is wrong, but because he refuses to accept the authority of the majority verdict.
 
 footnotes:
-⁵⁵ Deut. 17:12; Yad, Mamrim
+⁵⁵ Deut. 17:12; Yad, Mamrim 3:4–7.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 57
@@ -4617,12 +4612,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/57](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/57)
 
 
-There were certainly those, such as Nachmanides, whose writings suggest the idea that providence attends the deliberations of a Jewish court, so that its verdicts are always true.⁵⁶ on Deut. 17:11; 19:19. See also Judah Halevi, *Kuzari*, 3:41. But there were those, Maimonides among them, who saw the law of the rebel as a matter of judicial authority alone. “Even though he [the rebellious elder] judges and they judge, he has received traditions and they have received traditions, none the less the Torah has ascribed honour [i.e. authority] to them. If the court wishes to forgo its honour and leave him be, it may not do so, so as not to multiply disputes in Israel.”⁵⁷ 3:4; see also *Guide of the Perplexed*, iii. 41. Nachmanides, too, seems to accept this idea. One is obliged to accept the ruling of a court even if one is convinced that it is wrong, because otherwise “disputes would multiply and the one Torah would become many Torahs.”⁵⁸ on Deut. 17:11.
+There were certainly those, such as Nachmanides, whose writings suggest the idea that providence attends the deliberations of a Jewish court, so that its verdicts are always true.⁵⁶ But there were those, Maimonides among them, who saw the law of the rebel as a matter of judicial authority alone. “Even though he [the rebellious elder] judges and they judge, he has received traditions and they have received traditions, none the less the Torah has ascribed honour [i.e. authority] to them. If the court wishes to forgo its honour and leave him be, it may not do so, so as not to multiply disputes in Israel.”⁵⁷ Nachmanides, too, seems to accept this idea. One is obliged to accept the ruling of a court even if one is convinced that it is wrong, because otherwise “disputes would multiply and the one Torah would become many Torahs.”⁵⁸
 
 footnotes:
-⁵⁶ Commentary
-⁵⁷ Yad, Mamrim
-⁵⁸ Commentary
+⁵⁶ Commentary on Deut. 17:11; 19:19. See also Judah Halevi, Kuzari, 3:41.
+⁵⁷ Yad, Mamrim 3:4; see also Guide of the Perplexed, iii. 41.
+⁵⁸ Commentary on Deut. 17:11.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 58
@@ -4630,13 +4625,13 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/58](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/58)
 
 
-This opens the way to a potentially tragic dilemma for the individual judge. What if he is certain – on the basis of his received tradition itself – that the majority are wrong? On the one hand, the Torah has given authority to the majority consensus and commanded that it be obeyed.⁵⁹ On the other hand, Judaism does not allow the individual to transgress what he knows to be the law merely because others have commanded him to do so. There is no “agent for wrongdoing,” no defence that one was merely obeying orders. “When the words of the master conflict with the words of the pupil, whose words are to be obeyed?” the Talmud asks, rhetorically.⁶⁰ When the word of God conflicts with the word of man, the word of God must take precedence. All authority recognized by halakhah, including that of a king over his subjects⁶¹ 3:9. On this subject much has been written. See, e.g., Moshe Greenberg, “Rabbinic Reflections on Defying Illegal Orders: Amasa, Abner and Joab,” in Kellner (ed.), *Contemporary Jewish Ethics*, 211–20. and a parent over his child,⁶², 6:12. is qualified by this: that it does not take precedence over the authority of the divine word. Here then is a judge who believes the divine word indicates one course of action, while the court believes it indicates another. How shall he act?
+This opens the way to a potentially tragic dilemma for the individual judge. What if he is certain – on the basis of his received tradition itself – that the majority are wrong? On the one hand, the Torah has given authority to the majority consensus and commanded that it be obeyed.⁵⁹ On the other hand, Judaism does not allow the individual to transgress what he knows to be the law merely because others have commanded him to do so. There is no “agent for wrongdoing,” no defence that one was merely obeying orders. “When the words of the master conflict with the words of the pupil, whose words are to be obeyed?” the Talmud asks, rhetorically.⁶⁰ When the word of God conflicts with the word of man, the word of God must take precedence. All authority recognized by halakhah, including that of a king over his subjects⁶¹ and a parent over his child,⁶² is qualified by this: that it does not take precedence over the authority of the divine word. Here then is a judge who believes the divine word indicates one course of action, while the court believes it indicates another. How shall he act?
 
 footnotes:
 ⁵⁹ Deut. 17:11.
 ⁶⁰ Kiddushin 42b.
-⁶¹ Yad, Melakhim
-⁶² Yad, Mamrim
+⁶¹ Yad, Melakhim 3:9. On this subject much has been written. See, e.g., Moshe Greenberg, “Rabbinic Reflections on Defying Illegal Orders: Amasa, Abner and Joab,” in Kellner (ed.), Contemporary Jewish Ethics, 211–20.
+⁶² Yad, Mamrim, 6:12.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 59
@@ -4710,10 +4705,10 @@ footnotes:
 
 
 **THE PARADOX OF INTEGRITY**
-None of these sources endorses the idea of an autonomous “conscience.”⁶⁸ (New York: Ktav, 1981), 313–28. Akavia, Rabbi Eliezer, and the rebellious elder do not act on the basis of moral intuition. They act on the basis of the tradition as they received or interpreted it. But it is the structure of the conflict that concerns us. At an aggadic level, their principled dissent is accorded an unmistakable ethical dignity. We admire their courage in defence of conviction. The literature invites us to. At the same time we recognize that there is no alternative to their exclusion from the community if halakhic authority is to remain. The conflict is not between right and wrong but between two kinds of right: individual and collective. Akavia and Rabbi Eliezer act rightly from the point of view of individual ideal. Their opponents act rightly from the point of view of social morality. There is no ethical resolution to this conflict. But there is a practical one. They are excommunicated. Halakhah is the constitution of a community, not a code of individual perfection. In a conflict between the integrity of the individual and the integrity of the legal system, the latter must win, even if Heaven aligns itself with the former.
+None of these sources endorses the idea of an autonomous “conscience.”⁶⁸ Akavia, Rabbi Eliezer, and the rebellious elder do not act on the basis of moral intuition. They act on the basis of the tradition as they received or interpreted it. But it is the structure of the conflict that concerns us. At an aggadic level, their principled dissent is accorded an unmistakable ethical dignity. We admire their courage in defence of conviction. The literature invites us to. At the same time we recognize that there is no alternative to their exclusion from the community if halakhic authority is to remain. The conflict is not between right and wrong but between two kinds of right: individual and collective. Akavia and Rabbi Eliezer act rightly from the point of view of individual ideal. Their opponents act rightly from the point of view of social morality. There is no ethical resolution to this conflict. But there is a practical one. They are excommunicated. Halakhah is the constitution of a community, not a code of individual perfection. In a conflict between the integrity of the individual and the integrity of the legal system, the latter must win, even if Heaven aligns itself with the former.
 
 footnotes:
-⁶⁸ Michael Wyschogrod has explored the issue of conscience as such in his “Judaism and Conscience,” in Asher Finkel and Lawrence Frizzel (eds.), Standing before God
+⁶⁸ Michael Wyschogrod has explored the issue of conscience as such in his “Judaism and Conscience,” in Asher Finkel and Lawrence Frizzel (eds.), Standing before God (New York: Ktav, 1981), 313–28.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 67
@@ -4737,11 +4732,11 @@ Historically, this was in fact the case. Inclusivism was adopted by those halakh
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/69](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/69)
 
 
-Samson Raphael Hirsch took a positive view of emancipation and secular culture. He was educated at a secular high school and went to university. In his student days at the University of Bonn he had been a close friend of Abraham Geiger, the future Reform leader. Initially they had formed a preaching society together.⁶⁹, 116–24; Rosenbloom, *Tradition in an Age of Reform*, 61–5. Hirsch none the less became the most zealous and unyielding critic of Reform in nineteenth-century Jewry. He was the leading spirit of Orthodox secession, the refusal to participate with Reform representatives in joint communal organizations, arguing that “the enforced unity of the community...is nothing but an empty, meaningless form.”⁷⁰, 202.
+Samson Raphael Hirsch took a positive view of emancipation and secular culture. He was educated at a secular high school and went to university. In his student days at the University of Bonn he had been a close friend of Abraham Geiger, the future Reform leader. Initially they had formed a preaching society together.⁶⁹ Hirsch none the less became the most zealous and unyielding critic of Reform in nineteenth-century Jewry. He was the leading spirit of Orthodox secession, the refusal to participate with Reform representatives in joint communal organizations, arguing that “the enforced unity of the community...is nothing but an empty, meaningless form.”⁷⁰
 
 footnotes:
-⁶⁹ Liberles, Religious Conflict in Social Context
-⁷⁰ Liberles, Religious Conflict in Social Context
+⁶⁹ Liberles, Religious Conflict in Social Context, 116–24; Rosenbloom, Tradition in an Age of Reform, 61–5.
+⁷⁰ Liberles, Religious Conflict in Social Context, 202.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 70
@@ -4749,11 +4744,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/70](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%207%3B%20A%20Collision%20of%20Consciousness/r/70)
 
 
-Rabbi Zvi Hirsch Chajes (1805–55), an outstanding Orthodox rabbinic scholar, was deeply sympathetic to the Enlightenment. He was one of the few traditionalist rabbis of his day to obtain a university doctorate,⁷¹, v. 327. and he was in close contact with other Enlightenment enthusiasts like Nachman Krochmal and Rabbi Solomon Judah Rapoport. But in his *Minchat Kenaot* (1849), a response to the radical Reform conferences of the 1840s, he made the most extreme exclusivist proposal of the nineteenth century. He argued that Reform Jews, or at least their leaders, be formally declared total gentiles like the Samaritans. It should be forbidden to marry them, mix socially with them, or mourn them.⁷² (2 vols.; Jerusalem: Divrei Hachomim, 1958), 975–1031.
+Rabbi Zvi Hirsch Chajes (1805–55), an outstanding Orthodox rabbinic scholar, was deeply sympathetic to the Enlightenment. He was one of the few traditionalist rabbis of his day to obtain a university doctorate,⁷¹ and he was in close contact with other Enlightenment enthusiasts like Nachman Krochmal and Rabbi Solomon Judah Rapoport. But in his *Minchat Kenaot* (1849), a response to the radical Reform conferences of the 1840s, he made the most extreme exclusivist proposal of the nineteenth century. He argued that Reform Jews, or at least their leaders, be formally declared total gentiles like the Samaritans. It should be forbidden to marry them, mix socially with them, or mourn them.⁷²
 
 footnotes:
-⁷¹ See Encyclopaedia Judaica
-⁷² Z. H. Chajes, Kol Sifrei Maharatz Chayes
+⁷¹ See Encyclopaedia Judaica, v. 327.
+⁷² Z. H. Chajes, Kol Sifrei Maharatz Chayes (2 vols.; Jerusalem: Divrei Hachomim, 1958), 975–1031.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 7; A Collision of Consciousness 71
@@ -4829,10 +4824,10 @@ Differences of a larger order, between Jews and early Christians, Rabbanites and
 
 
 **ROSENZWEIG AND FACKENHEIM**
-One possibility of what one might call a non-denominational non-Orthodoxy is suggested by the thought of one of the most profound twentieth-century Jewish thinkers, Franz Rosenzweig (1886–1929). Born to highly assimilated parents in Kassel, Germany, Rosenzweig came to the brink of conversion to Christianity. What diverted him from this course was an experience of Orthodoxy in Berlin, and he was led further back towards tradition by his encounter, during the First World War, with Eastern European Jewry.¹ [1921], trans. William Hallo (London: Routledge and Kegan Paul for the Littman Library, 1971). The best introduction to his life and work is N. N. Glatzer, *Franz Rosenzweig: His Life and Thought* (New York: Schocken, 1961). A book of essays has recently been published: Paul Mendes-Flohr (ed.), *The Philosophy of Franz Rosenzweig* (Hanover, NH: University Press of New England, 1988). See esp. the essay by Ernst Simon, “Rosenzweig: Recollections of a Disciple,” ibid. 202–13.
+One possibility of what one might call a non-denominational non-Orthodoxy is suggested by the thought of one of the most profound twentieth-century Jewish thinkers, Franz Rosenzweig (1886–1929). Born to highly assimilated parents in Kassel, Germany, Rosenzweig came to the brink of conversion to Christianity. What diverted him from this course was an experience of Orthodoxy in Berlin, and he was led further back towards tradition by his encounter, during the First World War, with Eastern European Jewry.¹
 
 footnotes:
-¹ Franz Rosenzweig’s major work is The Star of Redemption
+¹ Franz Rosenzweig’s major work is The Star of Redemption [1921], trans. William Hallo (London: Routledge and Kegan Paul for the Littman Library, 1971). The best introduction to his life and work is N. N. Glatzer, Franz Rosenzweig: His Life and Thought (New York: Schocken, 1961). A book of essays has recently been published: Paul Mendes-Flohr (ed.), The Philosophy of Franz Rosenzweig (Hanover, NH: University Press of New England, 1988). See esp. the essay by Ernst Simon, “Rosenzweig: Recollections of a Disciple,” ibid. 202–13.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 6
@@ -4840,10 +4835,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/6](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/6)
 
 
-Rosenzweig died young and never completed his full “return” to tradition. Nor was this his exact intention. The twentieth-century European Jew was, he argued, a child of his time and could not escape his cultural situation as heir to post-Enlightenment thought. As he put it in his speech at the opening of his new house of learning, the Frankfurt *Freies Jüdisches Lehrhaus*, the Jew returning to tradition “must not give up anything, renounce anything,” but should instead “lead everything back to Judaism.”², 231. He must find his way back without ceasing to be a “modern” Jew. Part of this was relatively straight-forward, though revolutionary enough for someone of Rosenzweig’s background and time. The texts of the Jewish heritage were no longer to be considered part of a discarded past. They were to be studied as the resources through which the Jew defines his present. But learning was one thing, doing was another. It was here that Rosenzweig confronted the central problem of Jewish modernity. Was it possible to find room for the idea of halakhah? The past might be studied, even experienced, but did it still have the power to command?
+Rosenzweig died young and never completed his full “return” to tradition. Nor was this his exact intention. The twentieth-century European Jew was, he argued, a child of his time and could not escape his cultural situation as heir to post-Enlightenment thought. As he put it in his speech at the opening of his new house of learning, the Frankfurt *Freies Jüdisches Lehrhaus*, the Jew returning to tradition “must not give up anything, renounce anything,” but should instead “lead everything back to Judaism.”² He must find his way back without ceasing to be a “modern” Jew. Part of this was relatively straight-forward, though revolutionary enough for someone of Rosenzweig’s background and time. The texts of the Jewish heritage were no longer to be considered part of a discarded past. They were to be studied as the resources through which the Jew defines his present. But learning was one thing, doing was another. It was here that Rosenzweig confronted the central problem of Jewish modernity. Was it possible to find room for the idea of halakhah? The past might be studied, even experienced, but did it still have the power to command?
 
 footnotes:
-² Glatzer, Franz Rosenzweig
+² Glatzer, Franz Rosenzweig, 231.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 7
@@ -4851,10 +4846,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/7](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/7)
 
 
-Rosenzweig’s colleague, Martin Buber, thought not. Revelation, for Buber, did not have propositional content. It did not yield *law.* Law was universal. Revelation was immediate and specific. It was, in the phrase he coined, an “I-Thou” encounter. Rosenzweig challenged Buber in an open letter, published as *The Builders: Concerning Jewish Law*.³, ed. N. N. Glatzer (New York: Schocken, 1955), 72–92. Law, he argued, lay at the heart of Judaism. One could not translate it out and still be faithful to Judaism’s historic character. It was no longer possible to treat the law as if it were given and self- evident, but it was still possible to experience it in its inwardness, to have an I-Thou experience of halakhah. But this could only come about by trying to keep it. The law “cannot be known like knowledge, but can only be done.”⁴
+Rosenzweig’s colleague, Martin Buber, thought not. Revelation, for Buber, did not have propositional content. It did not yield *law.* Law was universal. Revelation was immediate and specific. It was, in the phrase he coined, an “I-Thou” encounter. Rosenzweig challenged Buber in an open letter, published as *The Builders: Concerning Jewish Law*.³ Law, he argued, lay at the heart of Judaism. One could not translate it out and still be faithful to Judaism’s historic character. It was no longer possible to treat the law as if it were given and self- evident, but it was still possible to experience it in its inwardness, to have an I-Thou experience of halakhah. But this could only come about by trying to keep it. The law “cannot be known like knowledge, but can only be done.”⁴
 
 footnotes:
-³ Franz Rosenzweig, On Jewish Learning
+³ Franz Rosenzweig, On Jewish Learning, ed. N. N. Glatzer (New York: Schocken, 1955), 72–92.
 ⁴ Ibid., 82.
 
 
@@ -4885,10 +4880,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/10](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/10)
 
 
-A very similar position, philosophically more explicit, was advanced by Emil Fackenheim in an essay written in 1938, though published only recently. Fackenheim is the most impressive of the post-Holocaust liberal theologians. His thought, as we saw in an earlier chapter, is consciously incompatible with tradition in its insistence that the Holocaust represents a “hermeneutic rupture,” an unbridgeable abyss, between the Jewish past and the Jewish present. But shortly before leaving Nazi Germany, Fackenheim addressed himself to the question posed by Rosenzweig. Can the contemporary Jew, without sacrificing his contemporariness, confront Jewish law? His paper “Our Position toward Halakhah” gives an answer in the affirmative.⁷, ed. Michael Morgan (Detroit: Wayne State University Press, 1987), 21–25. See Fackenheim’s own comments on the article, ibid. 8. Fackenheim’s most recent statement still adheres to this position. See his *What Is Judaism?* (New York: Collier, 1987), 145–46.
+A very similar position, philosophically more explicit, was advanced by Emil Fackenheim in an essay written in 1938, though published only recently. Fackenheim is the most impressive of the post-Holocaust liberal theologians. His thought, as we saw in an earlier chapter, is consciously incompatible with tradition in its insistence that the Holocaust represents a “hermeneutic rupture,” an unbridgeable abyss, between the Jewish past and the Jewish present. But shortly before leaving Nazi Germany, Fackenheim addressed himself to the question posed by Rosenzweig. Can the contemporary Jew, without sacrificing his contemporariness, confront Jewish law? His paper “Our Position toward Halakhah” gives an answer in the affirmative.⁷
 
 footnotes:
-⁷ In The Jewish Thought of Emil Fackenheim: A Reader
+⁷ In The Jewish Thought of Emil Fackenheim: A Reader, ed. Michael Morgan (Detroit: Wayne State University Press, 1987), 21–25. See Fackenheim’s own comments on the article, ibid. 8. Fackenheim’s most recent statement still adheres to this position. See his What Is Judaism? (New York: Collier, 1987), 145–46.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 11
@@ -4928,10 +4923,10 @@ How then does the thought of Rosenzweig and Fackenheim bear on the subject at ha
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/15](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/15)
 
 
-Their solution to the contradiction between divine command and human autonomy is philosophically close to the position taken by many Orthodox thinkers, among them Rabbi Soloveitchik in *Halakhic Man*. In hearing the command, the Jew “does not experience any consciousness of compulsion accompanying the norm. Rather, it seems to him as though he discovered the norm in his innermost self, as though it was not just a commandment that had been imposed upon him, but an existential law of his very being.”⁸, 64–65. Two things, however, differentiate Rosenzweig and Fackenheim from Soloveitchik. The first is that what for Soloveitchik is already a state of mind is for them an aspiration, an end-point to be reached. Soloveitchik speaks from within a traditional consciousness. Rosenzweig and Fackenheim see that frame of mind as not yet theirs, though they wish as far as possible to make it so.
+Their solution to the contradiction between divine command and human autonomy is philosophically close to the position taken by many Orthodox thinkers, among them Rabbi Soloveitchik in *Halakhic Man*. In hearing the command, the Jew “does not experience any consciousness of compulsion accompanying the norm. Rather, it seems to him as though he discovered the norm in his innermost self, as though it was not just a commandment that had been imposed upon him, but an existential law of his very being.”⁸ Two things, however, differentiate Rosenzweig and Fackenheim from Soloveitchik. The first is that what for Soloveitchik is already a state of mind is for them an aspiration, an end-point to be reached. Soloveitchik speaks from within a traditional consciousness. Rosenzweig and Fackenheim see that frame of mind as not yet theirs, though they wish as far as possible to make it so.
 
 footnotes:
-⁸ Soloveitchik, Halakhic Man
+⁸ Soloveitchik, Halakhic Man, 64–65.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 16
@@ -4947,10 +4942,10 @@ The second, and more obviously significant, is that Rosenzweig and Fackenheim bo
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/17](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/17)
 
 
-So Rosenzweig and Fackenheim did not restate Orthodoxy. They did something conceptually more interesting. They reformulated liberal Judaism into a not-yet-Orthodoxy. Taking as their contemporary starting-point the detraditionalized self, they outlined a way in which such a self might attempt the road back to revelation and halakhah. They gave an account of what it would be for modern consciousness to, as it were, stand in the presence of tradition. This is a project whose religious integrity Orthodoxy should not find impossible, or even difficult, to recognize.⁹, 127; Eliezer Berkovits, *Major Themes in Modern Philosophies of Judaism* (New York: Ktav, 1974), 37–38; David Miller, “Traditionalism and Estrangement,” in Phillip Longworth (ed.), *Confrontations with Judaism* (London: Blond, 1967), 209–11. For it addresses the very issue which Orthodoxy itself must address, albeit from the opposite perspective.
+So Rosenzweig and Fackenheim did not restate Orthodoxy. They did something conceptually more interesting. They reformulated liberal Judaism into a not-yet-Orthodoxy. Taking as their contemporary starting-point the detraditionalized self, they outlined a way in which such a self might attempt the road back to revelation and halakhah. They gave an account of what it would be for modern consciousness to, as it were, stand in the presence of tradition. This is a project whose religious integrity Orthodoxy should not find impossible, or even difficult, to recognize.⁹ For it addresses the very issue which Orthodoxy itself must address, albeit from the opposite perspective.
 
 footnotes:
-⁹ See, e.g., the tributes paid to Rosenzweig by Orthodox writers: Schwab, The History of Orthodox Jewry in Germany
+⁹ See, e.g., the tributes paid to Rosenzweig by Orthodox writers: Schwab, The History of Orthodox Jewry in Germany, 127; Eliezer Berkovits, Major Themes in Modern Philosophies of Judaism (New York: Ktav, 1974), 37–38; David Miller, “Traditionalism and Estrangement,” in Phillip Longworth (ed.), Confrontations with Judaism (London: Blond, 1967), 209–11.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 18
@@ -4958,12 +4953,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/18](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/18)
 
 
-The alienation of the majority of contemporary Jews from tradition is a fact with which Orthodoxy has had to reckon. Though the covenant is not “voluntary,” any contemporary Jewish thinker must find room for the fact that halakhic observance, even Jewish identification, in open societies is experienced as voluntary to a degree unknown in the pre-modern *kehillah.* “It is much more probable today than ever before that a Jew who remains faithful to the covenant...is acting out of conscience instead of social conformity.”¹⁰ The gap between the real and the ideal, the contemporary Jew and traditional Judaism, has been bridged in twentieth-century Orthodox thought in essentially the same way as Rosenzweig and Fackenheim proposed, namely by invoking the idea of *teshuvah* or “return.” *Teshuvah* occupies a central place in the thought of both Rabbi Soloveitchik¹¹. and Rabbi Kook,¹². and in both it carries a wider, more biblical resonance than it had in rabbinic thought. *Teshuvah* is not simply or even primarily repentance for transgression. It is a return of the alienated self to tradition.
+The alienation of the majority of contemporary Jews from tradition is a fact with which Orthodoxy has had to reckon. Though the covenant is not “voluntary,” any contemporary Jewish thinker must find room for the fact that halakhic observance, even Jewish identification, in open societies is experienced as voluntary to a degree unknown in the pre-modern *kehillah.* “It is much more probable today than ever before that a Jew who remains faithful to the covenant...is acting out of conscience instead of social conformity.”¹⁰ The gap between the real and the ideal, the contemporary Jew and traditional Judaism, has been bridged in twentieth-century Orthodox thought in essentially the same way as Rosenzweig and Fackenheim proposed, namely by invoking the idea of *teshuvah* or “return.” *Teshuvah* occupies a central place in the thought of both Rabbi Soloveitchik¹¹ and Rabbi Kook,¹² and in both it carries a wider, more biblical resonance than it had in rabbinic thought. *Teshuvah* is not simply or even primarily repentance for transgression. It is a return of the alienated self to tradition.
 
 footnotes:
 ¹⁰ Wyschogrod, “Judaism and Conscience,” 326.
-¹¹ Soloveitchik, Al Hateshuvah
-¹² Kook, Orot Hateshuvah
+¹¹ Soloveitchik, Al Hateshuvah.
+¹² Kook, Orot Hateshuvah.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 19
@@ -4979,11 +4974,11 @@ Rosenzweig and Fackenheim provide the basis for a not-yet-Orthodoxy which does n
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/20](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/20)
 
 
-Such a philosophy, if adopted, would not alter the *fact* of the widespread abandonment of halakhah, but would prevent its *institutionalization* into separate movements and denominations. Why, then, has this route not been taken?¹³ (New York: Simon and Schuster, 1981), 159–61. Clearly, it has not answered to the ideological commitments of many Reform and Conservative leaders. For them, the encounter with post-Enlightenment philosophical, political, and historical thought has been decisive.¹⁴, 243–72. In their view, Judaism is not an absolute, presently experienced in the midst of a relativizing culture. Rather, contemporary culture yields its own absolutes (the autonomous self, or the ethics of the age), against which tradition must be seen as relative.
+Such a philosophy, if adopted, would not alter the *fact* of the widespread abandonment of halakhah, but would prevent its *institutionalization* into separate movements and denominations. Why, then, has this route not been taken?¹³ Clearly, it has not answered to the ideological commitments of many Reform and Conservative leaders. For them, the encounter with post-Enlightenment philosophical, political, and historical thought has been decisive.¹⁴ In their view, Judaism is not an absolute, presently experienced in the midst of a relativizing culture. Rather, contemporary culture yields its own absolutes (the autonomous self, or the ethics of the age), against which tradition must be seen as relative.
 
 footnotes:
-¹³ It is, however, advocated in Dennis Prager and Joseph Telushkin’s popular work, The Nine Questions People Ask about Judaism
-¹⁴ See, e.g., Borowitz, Choices in Modern Jewish Thought
+¹³ It is, however, advocated in Dennis Prager and Joseph Telushkin’s popular work, The Nine Questions People Ask about Judaism (New York: Simon and Schuster, 1981), 159–61.
+¹⁴ See, e.g., Borowitz, Choices in Modern Jewish Thought, 243–72.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 21
@@ -5000,12 +4995,12 @@ Inexorably, too, the pressures of social integration in the West seemed to call 
 
 
 **HIRSCHENSOHN AND KOOK**
-So was another, this time from the opposite direction – from that of the halakhic community itself. Jewish law could and can be seen from two perspectives, each of which has ample representation in the early and medieval rabbinic literature. It could be understood as the divine will, through obedience to which an *individual* achieves perfection. Or it could be understood as the divine constitution of a covenantal people, through which a *nation* achieves sanctification. For a prolonged period, between the first and nineteenth centuries CE, the differences between these two conceptions was neither pronounced nor critical. Both motifs, for example, are present in the philosophical writings of Moses Maimonides. On the one hand, for Maimonides, the commandments are social and political in intent. They shape, directly or obliquely and through the course of time, a society built on virtue and truth.¹⁵, ii. 40, iii. 27–49. On the other hand, their performance, if accompanied by intense meditative concentration, brings about a wholly personal union between the human mind and God.¹⁶ Halakhah, then, was both private and public. At Sinai, said the sages, a covenant was enacted with the people as a whole and with each individual separately.¹⁷, Sotah 8:10–11.
+So was another, this time from the opposite direction – from that of the halakhic community itself. Jewish law could and can be seen from two perspectives, each of which has ample representation in the early and medieval rabbinic literature. It could be understood as the divine will, through obedience to which an *individual* achieves perfection. Or it could be understood as the divine constitution of a covenantal people, through which a *nation* achieves sanctification. For a prolonged period, between the first and nineteenth centuries CE, the differences between these two conceptions was neither pronounced nor critical. Both motifs, for example, are present in the philosophical writings of Moses Maimonides. On the one hand, for Maimonides, the commandments are social and political in intent. They shape, directly or obliquely and through the course of time, a society built on virtue and truth.¹⁵ On the other hand, their performance, if accompanied by intense meditative concentration, brings about a wholly personal union between the human mind and God.¹⁶ Halakhah, then, was both private and public. At Sinai, said the sages, a covenant was enacted with the people as a whole and with each individual separately.¹⁷
 
 footnotes:
-¹⁵ Guide of the Perplexed
+¹⁵ Guide of the Perplexed, ii. 40, iii. 27–49.
 ¹⁶ Ibid., iii. 51.
-¹⁷ See Tosafot
+¹⁷ See Tosafot, Sotah 8:10–11.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 23
@@ -5013,10 +5008,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/23](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/23)
 
 
-So long as Jewish law retained its primacy over Jewish life, these two ideas were not in conflict. But with modernity, they split asunder. Halakhah now became the code not of a people but of a section of it, namely those who adhered to Orthodoxy. What then became of the idea of halakhah as the constitution of a nation? As we saw in the chapters on Orthodoxy, a marked divergence of views was possible. There were those, spanning the spectrum from Samson Raphael Hirsch to the disciples of Rabbi Moses Sofer, who emphasized the priority of Torah over peoplehood and who were willing, as a result, to secede from the wider Jewish community. But there were others who attached greater weight to the Jewish people as an indivisible nation,¹⁸, 14: “My son, most people think that the Torah comes first, but I tell you that Israel comes first”: *Tana Devei Eliyahu*, ed. M. Friedmann (Jerusalem: Bonberger and Wahrman, 1960, 71). and as a result saw Torah and halakhah as inseparable from the collective life of Jews.
+So long as Jewish law retained its primacy over Jewish life, these two ideas were not in conflict. But with modernity, they split asunder. Halakhah now became the code not of a people but of a section of it, namely those who adhered to Orthodoxy. What then became of the idea of halakhah as the constitution of a nation? As we saw in the chapters on Orthodoxy, a marked divergence of views was possible. There were those, spanning the spectrum from Samson Raphael Hirsch to the disciples of Rabbi Moses Sofer, who emphasized the priority of Torah over peoplehood and who were willing, as a result, to secede from the wider Jewish community. But there were others who attached greater weight to the Jewish people as an indivisible nation,¹⁸ and as a result saw Torah and halakhah as inseparable from the collective life of Jews.
 
 footnotes:
-¹⁸ See Tana Devei Eliyahu
+¹⁸ See Tana Devei Eliyahu, 14: “My son, most people think that the Torah comes first, but I tell you that Israel comes first”: Tana Devei Eliyahu, ed. M. Friedmann (Jerusalem: Bonberger and Wahrman, 1960, 71).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 24
@@ -5032,10 +5027,10 @@ The natural focus of their thoughts was the land of Israel. In the diaspora, as 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/25](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/25)
 
 
-In the early decades of the twentieth century this line of thought was explored by Rabbi Chaim Hirschensohn.¹⁹. Torah, for him, was essentially covenantal: the agreement of the Israelites, binding on their descendants, to be governed by divine law. It was this that constituted Jewry as a nation. Other nations had been forged through race or territory. Jewry had not, for it accepted converts from other races and had lived out most of its history in dispersion. The connection between Torah and peoplehood was axiomatic. An emergent Jewish state must necessarily, then, have a distinctive constitution. Other states were governed by a social contract, an agreement between their members. Israel was governed by a divine covenant, an agreement between the people and God. But this in turn demanded that the covenant be viable. It must be a code by which most of its members could live. The restrictive legislation by which the sages had protected biblical law was now counter-productive. It was effective for a people suffering the onslaught of Greek and Roman power. But it was ill-suited to a population celebrating, after eighteen hundred years, a return to free national life. Hirschensohn was a committed halakhist, deeply opposed to Reform Judaism. But he believed that the halakhic system itself contained both the mandate and the flexibility to adapt to modernity. In particular, he defended democracy and the participation of women in elective government on halakhic grounds.
+In the early decades of the twentieth century this line of thought was explored by Rabbi Chaim Hirschensohn.¹⁹ Torah, for him, was essentially covenantal: the agreement of the Israelites, binding on their descendants, to be governed by divine law. It was this that constituted Jewry as a nation. Other nations had been forged through race or territory. Jewry had not, for it accepted converts from other races and had lived out most of its history in dispersion. The connection between Torah and peoplehood was axiomatic. An emergent Jewish state must necessarily, then, have a distinctive constitution. Other states were governed by a social contract, an agreement between their members. Israel was governed by a divine covenant, an agreement between the people and God. But this in turn demanded that the covenant be viable. It must be a code by which most of its members could live. The restrictive legislation by which the sages had protected biblical law was now counter-productive. It was effective for a people suffering the onslaught of Greek and Roman power. But it was ill-suited to a population celebrating, after eighteen hundred years, a return to free national life. Hirschensohn was a committed halakhist, deeply opposed to Reform Judaism. But he believed that the halakhic system itself contained both the mandate and the flexibility to adapt to modernity. In particular, he defended democracy and the participation of women in elective government on halakhic grounds.
 
 footnotes:
-¹⁹ Hirschensohn’s thought is well summarized in Schweid, Demokratiah Vehalakhah
+¹⁹ Hirschensohn’s thought is well summarized in Schweid, Demokratiah Vehalakhah.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 26
@@ -5043,10 +5038,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/26](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/26)
 
 
-A similar approach has more recently been argued by Yeshayahu Leibowitz and Eliezer Berkovits. Leibowitz, while convinced of the immutability of halakhah in relationships between man and God and man and man, believes that development is possible and necessary in the case of relationships between man and state. There is, he maintains, a distinction between laws which bring institutions into existence and those which merely regulate pre-existing practices. The Jewish laws of prayer created the possibility of prayer, but the Jewish laws of slavery did not create slavery. Halakhah in its social and political dimension took institutions already extant and proceeded to regulate and transform them. It must do so now in the context of a Jewish state. Halakhic innovation was necessary because rabbinic Judaism, which gave Torah law its systematic exposition, reached its full flowering after the demise of Jewish sovereignty with the destruction of the Second Temple. Rabbinic law takes for granted the absence of Jewish responsibility for an economy and a defence force. Even the code of government contained in Maimonides’ “Laws of Kings” is a theoretical construction, never tested against the exigencies of political power. The observance of Jewish law in the State of Israel is, Leibowitz argued, currently predicated on the fact that many of its essential services will be performed by non-observant or secular Jews, who are thus cast into the role of gentiles. But this means that halakhah currently fails its own test of universalizability, namely that it should be capable of being fulfilled by all Jews simultaneously.²⁰, *Umedinat Yisrael* (Jerusalem: Schocken, 1979); id., *Emunah*, *Historiah, Ve’arakhim* (Jerusalem: Academon, 1982).
+A similar approach has more recently been argued by Yeshayahu Leibowitz and Eliezer Berkovits. Leibowitz, while convinced of the immutability of halakhah in relationships between man and God and man and man, believes that development is possible and necessary in the case of relationships between man and state. There is, he maintains, a distinction between laws which bring institutions into existence and those which merely regulate pre-existing practices. The Jewish laws of prayer created the possibility of prayer, but the Jewish laws of slavery did not create slavery. Halakhah in its social and political dimension took institutions already extant and proceeded to regulate and transform them. It must do so now in the context of a Jewish state. Halakhic innovation was necessary because rabbinic Judaism, which gave Torah law its systematic exposition, reached its full flowering after the demise of Jewish sovereignty with the destruction of the Second Temple. Rabbinic law takes for granted the absence of Jewish responsibility for an economy and a defence force. Even the code of government contained in Maimonides’ “Laws of Kings” is a theoretical construction, never tested against the exigencies of political power. The observance of Jewish law in the State of Israel is, Leibowitz argued, currently predicated on the fact that many of its essential services will be performed by non-observant or secular Jews, who are thus cast into the role of gentiles. But this means that halakhah currently fails its own test of universalizability, namely that it should be capable of being fulfilled by all Jews simultaneously.²⁰
 
 footnotes:
-²⁰ Yeshayahu Leibowitz, Yahadut, Am Yehudi
+²⁰ Yeshayahu Leibowitz, Yahadut, Am Yehudi, Umedinat Yisrael (Jerusalem: Schocken, 1979); id., Emunah, Historiah, Ve’arakhim (Jerusalem: Academon, 1982).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 27
@@ -5054,10 +5049,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/27](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/27)
 
 
-Eliezer Berkovits draws a somewhat different distinction. For him the central feature of Jewish law is its conception of a dual Torah. The written law, recorded in the Pentateuch, is timeless and universal. The oral law is time-specific and particular. Its task is to translate Torah into the immediacies of a given situation. The essence of the oral law is that it is not written down. It could not be, because the rulings appropriate to one generation may not be relevant to the next. In exile, both Jewish law and Jewish life had been frozen into stasis. One of the symptoms of this was that the oral law had been written down, codified, and thus deprived of its essential responsiveness to change. Jews had now returned to Israel, but halakhah remained in exile. Berkovits argued the case for a recovery of the flexibility that oral law had once had in the hands of its early practitioners. In particular, he emphasized the role of reason and ethics in the judicial process. Considerations of justice and Jewish unity, he argued, should now lead halakhists to reconsider the role of women in religious life, to adjust the laws of marriage so that a woman could not be held captive by a husband who refused to grant her a divorce, and to liberalize the laws of conversion.²¹ (New York: Sanhedrin, 1976); id., *Hahalakhah, Kochah Vetafkidah* (Jerusalem: Mosad Harav Kook, 1981); id., *Not in Heaven*; id., *Jewish Women in Time and Torah* (Hoboken, NJ: Ktav, 1990).
+Eliezer Berkovits draws a somewhat different distinction. For him the central feature of Jewish law is its conception of a dual Torah. The written law, recorded in the Pentateuch, is timeless and universal. The oral law is time-specific and particular. Its task is to translate Torah into the immediacies of a given situation. The essence of the oral law is that it is not written down. It could not be, because the rulings appropriate to one generation may not be relevant to the next. In exile, both Jewish law and Jewish life had been frozen into stasis. One of the symptoms of this was that the oral law had been written down, codified, and thus deprived of its essential responsiveness to change. Jews had now returned to Israel, but halakhah remained in exile. Berkovits argued the case for a recovery of the flexibility that oral law had once had in the hands of its early practitioners. In particular, he emphasized the role of reason and ethics in the judicial process. Considerations of justice and Jewish unity, he argued, should now lead halakhists to reconsider the role of women in religious life, to adjust the laws of marriage so that a woman could not be held captive by a husband who refused to grant her a divorce, and to liberalize the laws of conversion.²¹
 
 footnotes:
-²¹ Eliezer Berkovits, Crisis and Faith
+²¹ Eliezer Berkovits, Crisis and Faith (New York: Sanhedrin, 1976); id., Hahalakhah, Kochah Vetafkidah (Jerusalem: Mosad Harav Kook, 1981); id., Not in Heaven; id., Jewish Women in Time and Torah (Hoboken, NJ: Ktav, 1990).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 28
@@ -5065,10 +5060,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/28](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/28)
 
 
-Each of these approaches was, in effect, an attempt to move beyond “Orthodoxy,” as the religion of a minority, to Torah, as the effective law of an entire nation. In a very different way from Rosenzweig and Fackenheim’s, these thinkers were likewise engaged in a battle against the *de facto* denominalization of Jewish life. They too failed. In part, doubtless, this was because their proposals were too radical. They involved stretching halakhah to its limits and beyond. The weight of precedent was against them. With the end of the Sanhedrin, the compilation of the Mishnah, the closure of the Talmud, and the absence of a body with formal and global legal authority, Jewish law had evolved in an increasingly conservative direction. New legislation or reinterpretation of the scope envisaged by Hirschensohn, Leibowitz, and Berkovits was almost certainly fated to be deemed *ultra vires.* Some thinkers, most notably Rabbi Judah Leib Maimon, vested their hopes in a reconstitution of the Sanhedrin in the new state, a project which Maimonides had intimated was possible.²² (Jerusalem: Mosad Harav Kook, 1951). But this would have required wide-spread consensus, and it was not forthcoming.
+Each of these approaches was, in effect, an attempt to move beyond “Orthodoxy,” as the religion of a minority, to Torah, as the effective law of an entire nation. In a very different way from Rosenzweig and Fackenheim’s, these thinkers were likewise engaged in a battle against the *de facto* denominalization of Jewish life. They too failed. In part, doubtless, this was because their proposals were too radical. They involved stretching halakhah to its limits and beyond. The weight of precedent was against them. With the end of the Sanhedrin, the compilation of the Mishnah, the closure of the Talmud, and the absence of a body with formal and global legal authority, Jewish law had evolved in an increasingly conservative direction. New legislation or reinterpretation of the scope envisaged by Hirschensohn, Leibowitz, and Berkovits was almost certainly fated to be deemed *ultra vires.* Some thinkers, most notably Rabbi Judah Leib Maimon, vested their hopes in a reconstitution of the Sanhedrin in the new state, a project which Maimonides had intimated was possible.²² But this would have required wide-spread consensus, and it was not forthcoming.
 
 footnotes:
-²² J. L. Maimon, Chidush Sanhedrin Bimedinatenu Hamechudeshet
+²² J. L. Maimon, Chidush Sanhedrin Bimedinatenu Hamechudeshet (Jerusalem: Mosad Harav Kook, 1951).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 29
@@ -5076,17 +5071,17 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/29](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/29)
 
 
-But in part, the failure of Hirschensohn and others to secure support for their proposals was due to the same fragmenting forces that left Rosenzweig, too, a lonely figure. Secularization has divided Jews in Israel no less than in the diaspora, perhaps more so. So long as halakhah was the lived, enforced code of the Jewish people, there were considerations, recognized by the halakhah itself, rendering it responsive to crises in Jewish life. There were rulings based on the principle of the economic viability of Judaism, “the Torah treats protectively the money of Israel.”²³, xi, s.v. *Hatorah chasah al mammonam shel Yisrael*, 240–45. There were others based on the need to maintain peaceful relations with the majority population: the halakhic principles of “the ways of peace” and “the avoidance of animosity.”²⁴, vol. i, s.v. *Eivah*, 228–30, and vol. vii, s.v. *Darkhei shalom*, 716–24. There were limits imposed on martyrdom at times when it seemed as if the leadership of the Jewish community might choose on religious grounds to die rather than to live.²⁵ (Oxford: Oxford University Press, 1965). There were limits to the divisive impact of religious teachings and sanctions in the face of non-observance of Jewish law. The Talmud had established rules of tactical silence. “Just as it is a command to say that which will be heeded, so it is a command not to say that which will not be heeded” was one.²⁶ “Let Israel go their way: better that they sin unwittingly than knowingly” was another.²⁷ Halakhic authorities had to consider carefully the effects of the imposition of punishments such as excommunication. Should they still be implemented if they might have the effect of driving the offender to apostasy, or, as the rabbis called it, *tarbut ra’ah*, “bad ways”? Rabbi Moses Isserles ruled that they should;²⁸, *Yoreh De’ah* 334:1. others disagreed;²⁹ on *Yoreh De’ah* 334:1; *Chatam Sofer* on *Yoreh De’ah*, 322; *Pachad Yitzchak*, s.v. “Gilui Arayot”; Zvi Hirsch Chajes, *Darkhei Hora’ah*, ch. 6, in his *Kol Sifrei*, 269–80, and *Minchat Kenaot*, ibid. 1021–27. Rabbi David ibn Abi Zimra (Radbaz) concluded that the court had to weigh the consequences in each instance.³⁰, i. 187.
+But in part, the failure of Hirschensohn and others to secure support for their proposals was due to the same fragmenting forces that left Rosenzweig, too, a lonely figure. Secularization has divided Jews in Israel no less than in the diaspora, perhaps more so. So long as halakhah was the lived, enforced code of the Jewish people, there were considerations, recognized by the halakhah itself, rendering it responsive to crises in Jewish life. There were rulings based on the principle of the economic viability of Judaism, “the Torah treats protectively the money of Israel.”²³ There were others based on the need to maintain peaceful relations with the majority population: the halakhic principles of “the ways of peace” and “the avoidance of animosity.”²⁴ There were limits imposed on martyrdom at times when it seemed as if the leadership of the Jewish community might choose on religious grounds to die rather than to live.²⁵ There were limits to the divisive impact of religious teachings and sanctions in the face of non-observance of Jewish law. The Talmud had established rules of tactical silence. “Just as it is a command to say that which will be heeded, so it is a command not to say that which will not be heeded” was one.²⁶ “Let Israel go their way: better that they sin unwittingly than knowingly” was another.²⁷ Halakhic authorities had to consider carefully the effects of the imposition of punishments such as excommunication. Should they still be implemented if they might have the effect of driving the offender to apostasy, or, as the rabbis called it, *tarbut ra’ah*, “bad ways”? Rabbi Moses Isserles ruled that they should;²⁸ others disagreed;²⁹ Rabbi David ibn Abi Zimra (Radbaz) concluded that the court had to weigh the consequences in each instance.³⁰
 
 footnotes:
-²³ See Entziklopediah Talmudit
-²⁴ For a survey of these principles and their application see Entziklopediah Talmudit
-²⁵ Sanhedrin 74a. See also David Daube, Collaboration with Tyranny in Rabbinic Law
+²³ See Entziklopediah Talmudit, xi, s.v. Hatorah chasah al mammonam shel Yisrael, 240–45.
+²⁴ For a survey of these principles and their application see Entziklopediah Talmudit, vol. i, s.v. Eivah, 228–30, and vol. vii, s.v. Darkhei shalom, 716–24.
+²⁵ Sanhedrin 74a. See also David Daube, Collaboration with Tyranny in Rabbinic Law (Oxford: Oxford University Press, 1965).
 ²⁶ Yevamot 65b.
 ²⁷ Beitzah 30a, Shabbat 148b.
-²⁸ Shulchan Arukh
-²⁹ See Turei Zahav
-³⁰ Radbaz
+²⁸ Shulchan Arukh, Yoreh De’ah 334:1.
+²⁹ See Turei Zahav on Yoreh De’ah 334:1; Chatam Sofer on Yoreh De’ah, 322; Pachad Yitzchak, s.v. “Gilui Arayot”; Zvi Hirsch Chajes, Darkhei Hora’ah, ch. 6, in his Kol Sifrei, 269–80, and Minchat Kenaot, ibid. 1021–27.
+³⁰ Radbaz, i. 187.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 30
@@ -5102,10 +5097,10 @@ Each of these principles had the effect of moderating halakhic rulings to preemp
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/31](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/31)
 
 
-What has emerged in Israel in recent years is not a convergence but a confrontation between secular and religious publics.³¹; Charles Liebman (ed.), *Religious and Secular: Conflict and Accommodation between Jews in Israel* (Jerusalem: Keter, 1990). For a secular reaction see Uri Huppert, *Back to the Ghetto* (New York: Prometheus, 1988). The Orthodox voice that has gained most power has not been that of religious Zionism with its vision of societal harmony under the sovereignty of Jewish law. Instead it has been that of groups who explicitly see Orthodoxy as one sectional interest among others. Orthodoxy as a whole has moved towards more sectarian forms of organization and thought, and to adversarial stances towards secular culture and non-Orthodox Jewry. The dynamic of division and denomination, once introduced into Jewish life, is tenacious and self-reinforcing. Orthodoxy is driven to define itself increasingly as a movement of resistance, while those outside are progressively convinced that halakhah does not speak to their situation.
+What has emerged in Israel in recent years is not a convergence but a confrontation between secular and religious publics.³¹ The Orthodox voice that has gained most power has not been that of religious Zionism with its vision of societal harmony under the sovereignty of Jewish law. Instead it has been that of groups who explicitly see Orthodoxy as one sectional interest among others. Orthodoxy as a whole has moved towards more sectarian forms of organization and thought, and to adversarial stances towards secular culture and non-Orthodox Jewry. The dynamic of division and denomination, once introduced into Jewish life, is tenacious and self-reinforcing. Orthodoxy is driven to define itself increasingly as a movement of resistance, while those outside are progressively convinced that halakhah does not speak to their situation.
 
 footnotes:
-³¹ See Liebman and Don-Yehiya, Religion and Politics in Israel
+³¹ See Liebman and Don-Yehiya, Religion and Politics in Israel; Charles Liebman (ed.), Religious and Secular: Conflict and Accommodation between Jews in Israel (Jerusalem: Keter, 1990). For a secular reaction see Uri Huppert, Back to the Ghetto (New York: Prometheus, 1988).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 32
@@ -5121,10 +5116,10 @@ The most complex, haunting response to the crisis of halakhah and modernity was 
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/33](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/33)
 
 
-Sometimes, when there is a need for a [temporary] transgression of the words of Torah and the generation lacks a figure who can show the [halakhic] way, the result comes about instead by rebellion [*hitpartzut*]. It is none the less preferable that it should happen by unwitting transgression. This is the basis for the principle “Better that they sin unwittingly than that they sin knowingly.” Only when prophecy exists in Israel is it possible to remedy the situation by a temporary ruling [*hora’at sha’ah*], so that the result occurs through permission and the open fulfilment of a religious command [*bederekh heter umitzvah begalui*]. When the light of prophecy is screened, the remedy [*tikun*] comes about through rebellion, which grieves the heart in itself, but gladdens it by its ultimate result.³², 15.
+Sometimes, when there is a need for a [temporary] transgression of the words of Torah and the generation lacks a figure who can show the [halakhic] way, the result comes about instead by rebellion [*hitpartzut*]. It is none the less preferable that it should happen by unwitting transgression. This is the basis for the principle “Better that they sin unwittingly than that they sin knowingly.” Only when prophecy exists in Israel is it possible to remedy the situation by a temporary ruling [*hora’at sha’ah*], so that the result occurs through permission and the open fulfilment of a religious command [*bederekh heter umitzvah begalui*]. When the light of prophecy is screened, the remedy [*tikun*] comes about through rebellion, which grieves the heart in itself, but gladdens it by its ultimate result.³²
 
 footnotes:
-³² Kook, Arpelei Tohar
+³² Kook, Arpelei Tohar, 15.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 34
@@ -5132,10 +5127,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/34](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/34)
 
 
-These are remarkable sentiments; indeed, for an Orthodox thinker, they are unique.³³, but gladdens it *because of its inner essence*.” On this version, rebellion against halakhah might possess an inner sanctity. The antinomian potential of this remark is obvious, and the text was amended by the editors when the work was republished. See Binyamin Ish-Shalom, *Harav Kook: Bein Ratzionalizm Lemistikah* (Tel Aviv: Am Oved, 1990), 190–91 and 321, n. 115. On antinomian Jewish mysticism see Scholem, *The Messianic Idea in Judaism*, 78–141. They embody Kook’s conviction that Divine providence was at work in the changes being brought about by secularists; above all, the Jewish rebirth in the land of Israel. Yet they precisely pose the alternatives. How are halakhists to respond to a situation where Jewish law and life have drifted apart?
+These are remarkable sentiments; indeed, for an Orthodox thinker, they are unique.³³ They embody Kook’s conviction that Divine providence was at work in the changes being brought about by secularists; above all, the Jewish rebirth in the land of Israel. Yet they precisely pose the alternatives. How are halakhists to respond to a situation where Jewish law and life have drifted apart?
 
 footnotes:
-³³ In fact, in their original version they were more radical still. The last sentence in the quotation, for example, originally read: “When the light of prophecy is screened, the remedy comes about through rebellion, which grieves the heart because of its external form
+³³ In fact, in their original version they were more radical still. The last sentence in the quotation, for example, originally read: “When the light of prophecy is screened, the remedy comes about through rebellion, which grieves the heart because of its external form, but gladdens it because of its inner essence.” On this version, rebellion against halakhah might possess an inner sanctity. The antinomian potential of this remark is obvious, and the text was amended by the editors when the work was republished. See Binyamin Ish-Shalom, Harav Kook: Bein Ratzionalizm Lemistikah (Tel Aviv: Am Oved, 1990), 190–91 and 321, n. 115. On antinomian Jewish mysticism see Scholem, The Messianic Idea in Judaism, 78–141.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 35
@@ -5160,10 +5155,10 @@ Rabbi Kook leaves us with short-term pessimism and long-term optimism. The two w
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/37](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/37)
 
 
-Two problems dominate all others: divorce and conversion. In Jewish law the requirements of *get*, a bill of divorce, are highly exacting, demanding great halakhic expertise. Already in the 1840s, however, German Reform was beginning to abandon the religious procedure of *get* altogether in favour of accepting a civil divorce as sufficient. Samuel Holdheim had argued that, with emancipation, “whatever has reference to interhuman relationships of a political, legal and civil character” was no longer the province of biblical or rabbinic law. Instead the rabbinic principle that “the law of the land is law” was to be applied.³⁴, 121–23. The entire structure of Jewish family law was to be dismantled. This became accepted practice in the American Reform movement.
+Two problems dominate all others: divorce and conversion. In Jewish law the requirements of *get*, a bill of divorce, are highly exacting, demanding great halakhic expertise. Already in the 1840s, however, German Reform was beginning to abandon the religious procedure of *get* altogether in favour of accepting a civil divorce as sufficient. Samuel Holdheim had argued that, with emancipation, “whatever has reference to interhuman relationships of a political, legal and civil character” was no longer the province of biblical or rabbinic law. Instead the rabbinic principle that “the law of the land is law” was to be applied.³⁴ The entire structure of Jewish family law was to be dismantled. This became accepted practice in the American Reform movement.
 
 footnotes:
-³⁴ Graff, Separation of Church and State
+³⁴ Graff, Separation of Church and State, 121–23.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 38
@@ -5187,12 +5182,12 @@ The Reform abandonment of halakhic divorce thus creates a halakhic fact of illeg
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/40](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/40)
 
 
-The second reason is the rising incidence of divorce itself. The Jewish community had traditionally been known for the stability of its marriages. In recent decades, however, the national divorce rate in America and other Western countries has risen sharply, and the Jewish pattern has more closely approximated the national norm (though still below it). By 1971, for example, the National Jewish Population Survey discovered that among the 25- to 29-year-old group, 15 per cent of all households were separated or divorced.³⁵ (London: Jews’ College Publications, 1986), 197. This, combined with the fact that non-Orthodox groups constitute a majority of American Jews, has led Irving Greenberg to estimate that there will be 100,000–200,000 *mamzerim* in America by the year 2000.³⁶ The figure has been challenged by the sociologist Steven M. Cohen as an overestimate,³⁷, 12:1 (1987), 11–17. but even he projects two thousand cases a year. The problem is qualitative as well as quantitative. Each case represents a potential tragedy. Each, too, adds to the likelihood of a complete schism between Orthodoxy and Reform, for it brings nearer the point at which, formally or informally, marriage across the divide will become precarious.
+The second reason is the rising incidence of divorce itself. The Jewish community had traditionally been known for the stability of its marriages. In recent decades, however, the national divorce rate in America and other Western countries has risen sharply, and the Jewish pattern has more closely approximated the national norm (though still below it). By 1971, for example, the National Jewish Population Survey discovered that among the 25- to 29-year-old group, 15 per cent of all households were separated or divorced.³⁵ This, combined with the fact that non-Orthodox groups constitute a majority of American Jews, has led Irving Greenberg to estimate that there will be 100,000–200,000 *mamzerim* in America by the year 2000.³⁶ The figure has been challenged by the sociologist Steven M. Cohen as an overestimate,³⁷ but even he projects two thousand cases a year. The problem is qualitative as well as quantitative. Each case represents a potential tragedy. Each, too, adds to the likelihood of a complete schism between Orthodoxy and Reform, for it brings nearer the point at which, formally or informally, marriage across the divide will become precarious.
 
 footnotes:
-³⁵ Samuel C. Heilman, “The Jewish Family Today: An Overview,” in Jonathan Sacks (ed.), Tradition and Transition
+³⁵ Samuel C. Heilman, “The Jewish Family Today: An Overview,” in Jonathan Sacks (ed.), Tradition and Transition (London: Jews’ College Publications, 1986), 197.
 ³⁶ Greenberg, One Jewish People?
-³⁷ Steven M. Cohen, “The One in 2000 Controversy,” Moment
+³⁷ Steven M. Cohen, “The One in 2000 Controversy,” Moment, 12:1 (1987), 11–17.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 41
@@ -5200,13 +5195,13 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/41](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/41)
 
 
-The second problem – that of conversion, or more generally “Who is a Jew?” – arises thus. According to Jewish law, to be a Jew is to be born of a Jewish mother. A halakhic procedure is necessary only for one who *becomes* a Jew, namely, a convert. The halakhic criteria of conversion are straightforward: immersion in a *mikveh,* circumcision for males, and *kabalat hamitzvot*, acceptance of the commands.³⁸ 13–14; *Shulchan Arukh*, *Yoreh De’ah* 268. The problem, however, arises with non-Orthodox conversions. In American Reform, for example, these often involve neither immersion nor circumcision. Even when both are undertaken, there is the question of acceptance of the commands. Since Reform denies the binding character of Jewish law, and even Conservative Judaism rejects some of its tenets, this will be questionable in most cases.³⁹, 3:26; *Igerot Mosheh*, *Yoreh De’ah*, i. 157, 160. In addition, the conversion procedures must be undergone in the presence of a court of law. One composed of non-Orthodox rabbis who dissent from fundamental principles of Jewish faith would not be halakhically recognized.⁴⁰ for Non-Orthodox Conversion,” *Tradition*, 23:2 (1988), 88–95. Finally, conversion must represent the acceptance of Judaism for its own sake, not for ulterior motive.⁴¹, *Yoreh De’ah* 268:12. Since many conversions outside Orthodoxy are prompted by prospective marriage to a Jewish partner, this too constitutes an obstacle to their recognition.
+The second problem – that of conversion, or more generally “Who is a Jew?” – arises thus. According to Jewish law, to be a Jew is to be born of a Jewish mother. A halakhic procedure is necessary only for one who *becomes* a Jew, namely, a convert. The halakhic criteria of conversion are straightforward: immersion in a *mikveh,* circumcision for males, and *kabalat hamitzvot*, acceptance of the commands.³⁸ The problem, however, arises with non-Orthodox conversions. In American Reform, for example, these often involve neither immersion nor circumcision. Even when both are undertaken, there is the question of acceptance of the commands. Since Reform denies the binding character of Jewish law, and even Conservative Judaism rejects some of its tenets, this will be questionable in most cases.³⁹ In addition, the conversion procedures must be undergone in the presence of a court of law. One composed of non-Orthodox rabbis who dissent from fundamental principles of Jewish faith would not be halakhically recognized.⁴⁰ Finally, conversion must represent the acceptance of Judaism for its own sake, not for ulterior motive.⁴¹ Since many conversions outside Orthodoxy are prompted by prospective marriage to a Jewish partner, this too constitutes an obstacle to their recognition.
 
 footnotes:
-³⁸ Yad, Isurei Bi’ah
-³⁹ See Achi’ezer
-⁴⁰ See J. David Bleich, “Permitting Use of a Mikveh
-⁴¹ Shulchan Arukh
+³⁸ Yad, Isurei Bi’ah 13–14; Shulchan Arukh, Yoreh De’ah 268.
+³⁹ See Achi’ezer, 3:26; Igerot Mosheh, Yoreh De’ah, i. 157, 160.
+⁴⁰ See J. David Bleich, “Permitting Use of a Mikveh for Non-Orthodox Conversion,” Tradition, 23:2 (1988), 88–95.
+⁴¹ Shulchan Arukh, Yoreh De’ah 268:12.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 42
@@ -5214,10 +5209,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/42](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/42)
 
 
-As with divorce, the problem is of long standing, but its impact is relatively recent. The key factor here is intermarriage between Jews and non-Jews. Intermarriage rates in American Jewry had been estimated as no more than 1 per cent in the 1920s. By the 1980s they had risen sharply. Rates varied from city to city, and according to age-group and educational background, but they converged on the figure of one in three. By 1991 a survey revealed that half of those married below the age of 30 had outmarried. Attitudes to intermarriage were also changing. The 1975 Boston survey revealed that acceptance of the phenomenon was growing rapidly; it had lost its taboo for the young. Those who married out were no longer inclined to see this as their exit from Judaism. They wished still to be identified as Jews.⁴², 23 (1987), 23–27. This posed a formidable problem for Reform, who were suffering most from the attrition.
+As with divorce, the problem is of long standing, but its impact is relatively recent. The key factor here is intermarriage between Jews and non-Jews. Intermarriage rates in American Jewry had been estimated as no more than 1 per cent in the 1920s. By the 1980s they had risen sharply. Rates varied from city to city, and according to age-group and educational background, but they converged on the figure of one in three. By 1991 a survey revealed that half of those married below the age of 30 had outmarried. Attitudes to intermarriage were also changing. The 1975 Boston survey revealed that acceptance of the phenomenon was growing rapidly; it had lost its taboo for the young. Those who married out were no longer inclined to see this as their exit from Judaism. They wished still to be identified as Jews.⁴² This posed a formidable problem for Reform, who were suffering most from the attrition.
 
 footnotes:
-⁴² The statistical evidence is surveyed in Jonathan Sacks, “Towards 2000: The American Experience,” L’Eylah
+⁴² The statistical evidence is surveyed in Jonathan Sacks, “Towards 2000: The American Experience,” L’Eylah, 23 (1987), 23–27.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 43
@@ -5225,10 +5220,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/43](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/43)
 
 
-A series of radical policies emerged. The requirements for conversion of the non-Jewish spouse were scaled down. An active outreach policy was developed towards the outmarried. What, though, of the cases where the non-Jewish partner is unwilling to convert? Although officially discouraged, some 40 per cent of Reform rabbis will officiate at mixed marriages where there has been no conversion of the non-Jewish partner. A further 30 per cent will not do so themselves, but will refer the couple to a rabbi who will.⁴³, 44.
+A series of radical policies emerged. The requirements for conversion of the non-Jewish spouse were scaled down. An active outreach policy was developed towards the outmarried. What, though, of the cases where the non-Jewish partner is unwilling to convert? Although officially discouraged, some 40 per cent of Reform rabbis will officiate at mixed marriages where there has been no conversion of the non-Jewish partner. A further 30 per cent will not do so themselves, but will refer the couple to a rabbi who will.⁴³
 
 footnotes:
-⁴³ Bulka, The Coming Cataclysm
+⁴³ Bulka, The Coming Cataclysm, 44.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 44
@@ -5236,10 +5231,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/44](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/44)
 
 
-The problem then arose as to the status of the children of such marriages. In 1983, the Reform rabbinate ratified its commitment to the principle of patrilineal Jewish identity, whereby a child is presumed Jewish if either of its parents is Jewish, the presumption being established by “timely and appropriate acts of identification with the Jewish faith and people.” This came close to an official acceptance of intermarriage, for even where the non-Jewish mother did not convert, the children could still be considered Jewish if they so chose. More even than in the case of divorce, the numerical impact of these policies is vast. Their tragic potential, too, is immense, for it means that by now some hundreds of thousands of individuals who have received Reform conversions or patrilineal Jewish identity, or are the children of women who have, consider themselves Jewish and halakhically are not.⁴⁴, 23:3 (1988), 60–74; and see below in the text.
+The problem then arose as to the status of the children of such marriages. In 1983, the Reform rabbinate ratified its commitment to the principle of patrilineal Jewish identity, whereby a child is presumed Jewish if either of its parents is Jewish, the presumption being established by “timely and appropriate acts of identification with the Jewish faith and people.” This came close to an official acceptance of intermarriage, for even where the non-Jewish mother did not convert, the children could still be considered Jewish if they so chose. More even than in the case of divorce, the numerical impact of these policies is vast. Their tragic potential, too, is immense, for it means that by now some hundreds of thousands of individuals who have received Reform conversions or patrilineal Jewish identity, or are the children of women who have, consider themselves Jewish and halakhically are not.⁴⁴
 
 footnotes:
-⁴⁴ To be sure, Jewish status is not quite as sharply either-or as the argument in the text suggests. See Lichtenstein, “Brother Daniel and the Jewish Fraternity”; Moshe Yeres, “Burial of Non-Halakhic Converts,” Tradition
+⁴⁴ To be sure, Jewish status is not quite as sharply either-or as the argument in the text suggests. See Lichtenstein, “Brother Daniel and the Jewish Fraternity”; Moshe Yeres, “Burial of Non-Halakhic Converts,” Tradition, 23:3 (1988), 60–74; and see below in the text.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 45
@@ -5247,11 +5242,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/45](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/45)
 
 
-It is over Reform policies on personal status more than any other issue that religious schism threatens Jewry. Jewish history records two precedents illustrative of the course of conflict. One is the tension between the schools of Hillel and Shammai, during which, according to the Talmud, “disputes multiplied and the Torah became like two Torahs.”⁴⁵ The Mishnah none the less records that “though one school prohibited and the other permitted, the schools of Hillel and Shammai did not refrain from marrying one another.”⁴⁶ on Yevamot 1:10. See, however, Yevamot 14a–b, Y. Yevamot 1:6, where several different explanations are given as to why the two schools intermarried despite the fact that they upheld different laws in relation to mamzerut. They are (1) that both schools in practice followed the ruling of the school of Hillel; (2) that divine intervention brought it about that neither school married individuals forbidden to them by their own rules; (3) that the two schools kept one another informed about disputed cases. A final breach was avoided.
+It is over Reform policies on personal status more than any other issue that religious schism threatens Jewry. Jewish history records two precedents illustrative of the course of conflict. One is the tension between the schools of Hillel and Shammai, during which, according to the Talmud, “disputes multiplied and the Torah became like two Torahs.”⁴⁵ The Mishnah none the less records that “though one school prohibited and the other permitted, the schools of Hillel and Shammai did not refrain from marrying one another.”⁴⁶ A final breach was avoided.
 
 footnotes:
 ⁴⁵ Sanhedrin 88b.
-⁴⁶ Mish. Eduyot 4:8; Yevamot 1:4; Tosafot
+⁴⁶ Mish. Eduyot 4:8; Yevamot 1:4; Tosafot on Yevamot 1:10. See, however, Yevamot 14a–b, Y. Yevamot 1:6, where several different explanations are given as to why the two schools intermarried despite the fact that they upheld different laws in relation to mamzerut. They are (1) that both schools in practice followed the ruling of the school of Hillel; (2) that divine intervention brought it about that neither school married individuals forbidden to them by their own rules; (3) that the two schools kept one another informed about disputed cases.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 46
@@ -5259,10 +5254,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/46](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/46)
 
 
-The other is the separation of Judaism and Christianity. In a recent scholarly study, Professor Lawrence Schiffman has shown that the earliest Christians were regarded by the rabbis as apostates but still Jews. “The ultimate parting of the ways for Judaism and Christianity took place when the adherents to Christianity no longer conformed to the halakhic definitions of a Jew.”⁴⁷ (Hoboken, NJ: Ktav, 1985), 77. When gentiles could become Christians without the halakhic requirements for conversion, the rabbis stopped seeing the members of the new sect as deviant Jews and started seeing them as members of a different and alien religious community. The rift was complete and final.
+The other is the separation of Judaism and Christianity. In a recent scholarly study, Professor Lawrence Schiffman has shown that the earliest Christians were regarded by the rabbis as apostates but still Jews. “The ultimate parting of the ways for Judaism and Christianity took place when the adherents to Christianity no longer conformed to the halakhic definitions of a Jew.”⁴⁷ When gentiles could become Christians without the halakhic requirements for conversion, the rabbis stopped seeing the members of the new sect as deviant Jews and started seeing them as members of a different and alien religious community. The rift was complete and final.
 
 footnotes:
-⁴⁷ Lawrence H. Schiffman, Who Was a Jew? Rabbinic and Halakhic Perspectives on the Jewish-Christian Schism
+⁴⁷ Lawrence H. Schiffman, Who Was a Jew? Rabbinic and Halakhic Perspectives on the Jewish-Christian Schism (Hoboken, NJ: Ktav, 1985), 77.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 47
@@ -5303,10 +5298,10 @@ How, then, are these crises likely to be resolved? The problem of divorce and il
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/51](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/51)
 
 
-The late Rabbi Moses Feinstein, the leading halakhic authority of his generation, delivered a ruling in 1956 which at a stroke dissolved the problem of the status of children of Reform second marriages.⁴⁸, vol. i, no. 76. See also nos. 75, 77. Reform marriages, he ruled, were not halakhically valid. Therefore they needed no valid divorce. It followed that children from remarriages were not *mamzerim.*
+The late Rabbi Moses Feinstein, the leading halakhic authority of his generation, delivered a ruling in 1956 which at a stroke dissolved the problem of the status of children of Reform second marriages.⁴⁸ Reform marriages, he ruled, were not halakhically valid. Therefore they needed no valid divorce. It followed that children from remarriages were not *mamzerim.*
 
 footnotes:
-⁴⁸ Igerot Mosheh
+⁴⁸ Igerot Mosheh, vol. i, no. 76. See also nos. 75, 77.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 52
@@ -5330,10 +5325,10 @@ Its formal structure is typical of the inclusivist strategy. It includes individ
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/54](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/54)
 
 
-The ruling scandalized many, though not all, of the non-Orthodox rabbinate. Some, like Eugene Borowitz, recognized its beneficial consequence in removing one of the major barriers across the religious divide. Others, however, were affronted, for it proposed to view Reform marriages as halakhically non-existent. One leading Conservative theologian described the responsum as “politics masquerading as religion.” Another declared that the cure was more harmful than the malady.⁴⁹, 8 (1989), 289–99. The ruling met the fate of all inclusivist strategies when they encounter pluralist consciousness. It was held to be a denial of Reform’s authenticity and self-evaluation. Indeed it was, for this is how the inclusivist avoids schism.
+The ruling scandalized many, though not all, of the non-Orthodox rabbinate. Some, like Eugene Borowitz, recognized its beneficial consequence in removing one of the major barriers across the religious divide. Others, however, were affronted, for it proposed to view Reform marriages as halakhically non-existent. One leading Conservative theologian described the responsum as “politics masquerading as religion.” Another declared that the cure was more harmful than the malady.⁴⁹ The ruling met the fate of all inclusivist strategies when they encounter pluralist consciousness. It was held to be a denial of Reform’s authenticity and self-evaluation. Indeed it was, for this is how the inclusivist avoids schism.
 
 footnotes:
-⁴⁹ David Novak, “A Response to the Recent Proposal of Rabbi Dr. Sidney Brichto,” Jewish Law Annual
+⁴⁹ David Novak, “A Response to the Recent Proposal of Rabbi Dr. Sidney Brichto,” Jewish Law Annual, 8 (1989), 289–99.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 55
@@ -5357,10 +5352,10 @@ How then should one proceed when two incommensurate worlds conflict? The answer,
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/57](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/57)
 
 
-To be sure, it implied Orthodox non-recognition of the Reform rabbinate. But the Reform rabbinate does not seek to derive its legitimacy from Orthodox recognition. Its self-definition is unaffected, and on its own principles, self-definition is pluralism’s supreme value and human right. Reform protests against the ruling are therefore misconceived. Judging decisions by their consequences, not by their intent or inner logic, would remove much of the pain of confrontation. This is not to say that the end justifies or legitimates the means. It does not. The Jewish tradition is concerned with consequences,⁵⁰ 2:4). The positive consequences outweigh the negative. but not to the point of making them the sole criterion of action. None the less, the recognition that even approaches with which one fundamentally disagrees may have results that one can welcome is a route to partial reconciliation. When total reconciliation is impossible, this is not an insignificant achievement.
+To be sure, it implied Orthodox non-recognition of the Reform rabbinate. But the Reform rabbinate does not seek to derive its legitimacy from Orthodox recognition. Its self-definition is unaffected, and on its own principles, self-definition is pluralism’s supreme value and human right. Reform protests against the ruling are therefore misconceived. Judging decisions by their consequences, not by their intent or inner logic, would remove much of the pain of confrontation. This is not to say that the end justifies or legitimates the means. It does not. The Jewish tradition is concerned with consequences,⁵⁰ but not to the point of making them the sole criterion of action. None the less, the recognition that even approaches with which one fundamentally disagrees may have results that one can welcome is a route to partial reconciliation. When total reconciliation is impossible, this is not an insignificant achievement.
 
 footnotes:
-⁵⁰ The most famous example is the logic behind the rule that saving a life overrides the laws of the Sabbath: “Let one Sabbath be broken in order that many be kept in the future” (Yoma 85b). Consequentialism also underlies Maimonides’ explanation of the rule that the court may order the temporary suspension of a biblical law in order to restore the rule of biblical law generally. It is, he writes, like amputating a limb in order to save a life (Yad, Mamrim
+⁵⁰ The most famous example is the logic behind the rule that saving a life overrides the laws of the Sabbath: “Let one Sabbath be broken in order that many be kept in the future” (Yoma 85b). Consequentialism also underlies Maimonides’ explanation of the rule that the court may order the temporary suspension of a biblical law in order to restore the rule of biblical law generally. It is, he writes, like amputating a limb in order to save a life (Yad, Mamrim 2:4). The positive consequences outweigh the negative.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 58
@@ -5368,10 +5363,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/58](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/58)
 
 
-The problem of conversion and patrilineal status is less easily resolved. There have been calls by Reform, Conservative, and Orthodox religious leaders for a reversal of the American Reform rabbinate’s decision on patrilineal descent and for a unified conversion procedure and court.⁵¹, 11:5 (1986), 58–61; Bulka, *The Coming Cataclysm*; Norman Lamm, “Seventy Faces,” *Moment*, 11:6 (1986), 23–28; Haskel Lookstein, “Mending the Rift: A Proposal,” *Moment*, 11:3 (1986), 58–61. A similar proposal was made in England by the Liberal Rabbi Sidney Brichto, “Halakhah with Humility,” *Jewish Chronicle*, Oct. 2, 1987, 29. For responses to Brichto’s proposal see the articles by Louis Jacobs, Moshe Zemer, Berel Berkovits, and David Novak in *Jewish Law Annual*, 8 (1989), 253–99. It is hard to see how either will become possible. Compelling institutional logic led American Reform to its policy of accommodation towards mixed marriages. Now that these comprise one in two marriages involving young American Jews, a more stringent policy would cause massive depletions in Reform’s numbers.
+The problem of conversion and patrilineal status is less easily resolved. There have been calls by Reform, Conservative, and Orthodox religious leaders for a reversal of the American Reform rabbinate’s decision on patrilineal descent and for a unified conversion procedure and court.⁵¹ It is hard to see how either will become possible. Compelling institutional logic led American Reform to its policy of accommodation towards mixed marriages. Now that these comprise one in two marriages involving young American Jews, a more stringent policy would cause massive depletions in Reform’s numbers.
 
 footnotes:
-⁵¹ See Petuchowski, “Plural Models within the Halakhah”; Robert Gordis, “To Move Forward, Take One Step Back,” Moment
+⁵¹ See Petuchowski, “Plural Models within the Halakhah”; Robert Gordis, “To Move Forward, Take One Step Back,” Moment, 11:5 (1986), 58–61; Bulka, The Coming Cataclysm; Norman Lamm, “Seventy Faces,” Moment, 11:6 (1986), 23–28; Haskel Lookstein, “Mending the Rift: A Proposal,” Moment, 11:3 (1986), 58–61. A similar proposal was made in England by the Liberal Rabbi Sidney Brichto, “Halakhah with Humility,” Jewish Chronicle, Oct. 2, 1987, 29. For responses to Brichto’s proposal see the articles by Louis Jacobs, Moshe Zemer, Berel Berkovits, and David Novak in Jewish Law Annual, 8 (1989), 253–99.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 59
@@ -5379,16 +5374,16 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/59](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/59)
 
 
-A unified conversion procedure, quite apart from the problems it would raise as to the composition of the rabbinical court, would be shipwrecked on the rock of the requirement, on the part of the convert, for “acceptance of the commands.” It is difficult, perhaps impossible, to envisage a criterion that would simultaneously satisfy Reform and Orthodox interpretations of that phrase. Admittedly there have been thinkers, notably Eliezer Berkovits, who have advocated extreme leniency.⁵², 106–12. The condition itself is left vague in the halakhic literature. Historically and currently, different rabbinic courts have adopted different policies.⁵³, vol. i, no. 23; and see also the fuller exposition, ibid., vol. iii, no. 29. On the general history of conversion policies in Judaism see William G. Braude, *Jewish Proselytizing* (Providence, RI: Brown University, 1941); Bernard Bamberger, *Proselytism in the Talmud* (New York, 1968); Joseph R. Rosenbloom, *Conversion to Judaism* (Cincinnati: Hebrew Union College Press, 1978). Some, most notably the Israeli rabbinate, have been less demanding than others,⁵⁴ (Israel, 1989) (no publisher or author’s name given). while some, the Sephardi Syrian community, for example, have at times refused to accept converts at all.⁵⁵, 23:2 (1988), 22–25. The Talmud, in a famous passage, records a series of instances in which Hillel accepted as converts individuals whom Shammai had driven away.⁵⁶ Hillel, according to Rashi and the Tosafists,⁵⁷; *Tosafot* on Yevamot 109b, s.v. ra’ah. relied on his own judgement that they would eventually accept the whole of Jewish law even if they did not do so now. On this basis Rabbi Joseph Caro ruled that conversion, in such doubtful cases, was left to the discretion of the court.⁵⁸ on *Tur*, *Yoreh De’ah* 268, and see *Aseh Lekha Rav*, vol. i, no. 23. In theory, then, grounds for leniency exist.
+A unified conversion procedure, quite apart from the problems it would raise as to the composition of the rabbinical court, would be shipwrecked on the rock of the requirement, on the part of the convert, for “acceptance of the commands.” It is difficult, perhaps impossible, to envisage a criterion that would simultaneously satisfy Reform and Orthodox interpretations of that phrase. Admittedly there have been thinkers, notably Eliezer Berkovits, who have advocated extreme leniency.⁵² The condition itself is left vague in the halakhic literature. Historically and currently, different rabbinic courts have adopted different policies.⁵³ Some, most notably the Israeli rabbinate, have been less demanding than others,⁵⁴ while some, the Sephardi Syrian community, for example, have at times refused to accept converts at all.⁵⁵ The Talmud, in a famous passage, records a series of instances in which Hillel accepted as converts individuals whom Shammai had driven away.⁵⁶ Hillel, according to Rashi and the Tosafists,⁵⁷ relied on his own judgement that they would eventually accept the whole of Jewish law even if they did not do so now. On this basis Rabbi Joseph Caro ruled that conversion, in such doubtful cases, was left to the discretion of the court.⁵⁸ In theory, then, grounds for leniency exist.
 
 footnotes:
-⁵² Berkovits, Not in Heaven
-⁵³ See Aseh Lekha Rav
-⁵⁴ This, though, has not been without controversy. See Sha’arurit Hagiyurim Hamezuyafim
-⁵⁵ See S. Zevulun Lieberman, “A Sephardic Ban on Converts,” Tradition
+⁵² Berkovits, Not in Heaven, 106–12.
+⁵³ See Aseh Lekha Rav, vol. i, no. 23; and see also the fuller exposition, ibid., vol. iii, no. 29. On the general history of conversion policies in Judaism see William G. Braude, Jewish Proselytizing (Providence, RI: Brown University, 1941); Bernard Bamberger, Proselytism in the Talmud (New York, 1968); Joseph R. Rosenbloom, Conversion to Judaism (Cincinnati: Hebrew Union College Press, 1978).
+⁵⁴ This, though, has not been without controversy. See Sha’arurit Hagiyurim Hamezuyafim (Israel, 1989) (no publisher or author’s name given).
+⁵⁵ See S. Zevulun Lieberman, “A Sephardic Ban on Converts,” Tradition, 23:2 (1988), 22–25.
 ⁵⁶ Shabbat 31a.
-⁵⁷ Rashi on Shabbat 31a, s.v. gayereih
-⁵⁸ Beit Yosef
+⁵⁷ Rashi on Shabbat 31a, s.v. gayereih; Tosafot on Yevamot 109b, s.v. ra’ah.
+⁵⁸ Beit Yosef on Tur, Yoreh De’ah 268, and see Aseh Lekha Rav, vol. i, no. 23.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 60
@@ -5396,10 +5391,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/60](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/60)
 
 
-But this discretion accorded to rabbinic courts requires that each case be treated in its context. Is there a sincere desire to accept Judaism for its own sake? Are there grounds for the belief that the convert will ultimately accept its religious obligations? If not, conversion is not a benefit conferred by the court but a liability. As the Talmud puts it, joining the Jewish people involves heavy duties and participation in what has often been a tragic fate, neither of which can be lightly undertaken. For the sake of the individual concerned, the court must act responsibly and with integrity, unmoved by demographic or institutional policy. Courts in Israel have taken into account the fact that a convert who lives there will be surrounded by a Jewish culture and society in which halakhic norms govern major sectors of public life. Precisely this is absent in the diaspora situation where the problem of Reform conversions arises. There neither the public secular culture nor the values of liberal Judaism are supportive of halakhic practice. The same argument – defining “acceptance of the commands” in terms of an anticipated future – militates in favour of a more open policy in Israel and a more restrictive one in the diaspora. Grounds for leniency cannot be transferred from one context to another.⁵⁹, 8 (1989), 269–88.
+But this discretion accorded to rabbinic courts requires that each case be treated in its context. Is there a sincere desire to accept Judaism for its own sake? Are there grounds for the belief that the convert will ultimately accept its religious obligations? If not, conversion is not a benefit conferred by the court but a liability. As the Talmud puts it, joining the Jewish people involves heavy duties and participation in what has often been a tragic fate, neither of which can be lightly undertaken. For the sake of the individual concerned, the court must act responsibly and with integrity, unmoved by demographic or institutional policy. Courts in Israel have taken into account the fact that a convert who lives there will be surrounded by a Jewish culture and society in which halakhic norms govern major sectors of public life. Precisely this is absent in the diaspora situation where the problem of Reform conversions arises. There neither the public secular culture nor the values of liberal Judaism are supportive of halakhic practice. The same argument – defining “acceptance of the commands” in terms of an anticipated future – militates in favour of a more open policy in Israel and a more restrictive one in the diaspora. Grounds for leniency cannot be transferred from one context to another.⁵⁹
 
 footnotes:
-⁵⁹ See, e.g., Berel Berkovits, “Comments on Rabbi Dr. Brichto and Rabbi Dr. Jacobs,” Jewish Law Annual
+⁵⁹ See, e.g., Berel Berkovits, “Comments on Rabbi Dr. Brichto and Rabbi Dr. Jacobs,” Jewish Law Annual, 8 (1989), 269–88.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 61
@@ -5407,10 +5402,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/61](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/61)
 
 
-The most important single step to avoid schismatic confrontation would be, instead, to remove the question of “Who is a Jew?” from Israel’s political agenda. This has been advocated by, among others, Lord Jakobovits and Rabbis J. David Bleich and Nachum Rabinovitch.⁶⁰ (London: Vallentine, Mitchell, 1977), 215–17; Nachum Rabinovitch, “On Religion and Politics in Israel,” in Jonathan Sacks (ed.), *Orthodoxy Confronts Modernity* (New York: Ktav, 1991), 123–35; Bleich, “Parameters and Limits of Communal Unity.” Jewish status, as a halakhic issue, is beyond the competence of Israel’s secular parliament and agencies to determine. It is to be decided by rabbinic courts alone. The Law of Return could then be amended to apply to born Jews only, with the further stipulation that “state officials, without in any way passing judgement on matters of halakhah,” might consider “even technically invalid conversions as evidence of a convert’s sincere desire to identify with the aspirations and common destiny of the citizens of the State of Israel.”⁶¹
+The most important single step to avoid schismatic confrontation would be, instead, to remove the question of “Who is a Jew?” from Israel’s political agenda. This has been advocated by, among others, Lord Jakobovits and Rabbis J. David Bleich and Nachum Rabinovitch.⁶⁰ Jewish status, as a halakhic issue, is beyond the competence of Israel’s secular parliament and agencies to determine. It is to be decided by rabbinic courts alone. The Law of Return could then be amended to apply to born Jews only, with the further stipulation that “state officials, without in any way passing judgement on matters of halakhah,” might consider “even technically invalid conversions as evidence of a convert’s sincere desire to identify with the aspirations and common destiny of the citizens of the State of Israel.”⁶¹
 
 footnotes:
-⁶⁰ See Immanuel Jakobovits, The Timely and the Timeless
+⁶⁰ See Immanuel Jakobovits, The Timely and the Timeless (London: Vallentine, Mitchell, 1977), 215–17; Nachum Rabinovitch, “On Religion and Politics in Israel,” in Jonathan Sacks (ed.), Orthodoxy Confronts Modernity (New York: Ktav, 1991), 123–35; Bleich, “Parameters and Limits of Communal Unity.”
 ⁶¹ Bleich, “Parameters and Limits of Communal Unity,” 36.
 
 
@@ -5419,11 +5414,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/62](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/62)
 
 
-This would not amount to a solution of the problem, but to a decision to let it remain unresolved. Perhaps at present it is insoluble. It may be that contemporary Jewry is in the not unprecedented situation whereby the Jewish status of particular groups is for a time in doubt, as occurred in the case of the Samaritans, Idumeans, early Jewish Christians, and Karaites. At times there were half-converts, variously described as “God-fearers,” “devout ones,” or “worshippers of God,” who appear to have accepted some of Judaism’s laws and tenets but not others.⁶², 42–43, 51 and the literature cited there. Josephus speaks of Greeks who accepted Judaism but who, “lacking the necessary endurance, have again seceded.”⁶³, 2:123, quoted ibid. 48. At such times there is no single answer, agreeable to all sides, to the question “Who is a Jew?”
+This would not amount to a solution of the problem, but to a decision to let it remain unresolved. Perhaps at present it is insoluble. It may be that contemporary Jewry is in the not unprecedented situation whereby the Jewish status of particular groups is for a time in doubt, as occurred in the case of the Samaritans, Idumeans, early Jewish Christians, and Karaites. At times there were half-converts, variously described as “God-fearers,” “devout ones,” or “worshippers of God,” who appear to have accepted some of Judaism’s laws and tenets but not others.⁶² Josephus speaks of Greeks who accepted Judaism but who, “lacking the necessary endurance, have again seceded.”⁶³ At such times there is no single answer, agreeable to all sides, to the question “Who is a Jew?”
 
 footnotes:
-⁶² See Rosenbloom, Conversion to Judaism
-⁶³ Josephus, Against Apion
+⁶² See Rosenbloom, Conversion to Judaism, 42–43, 51 and the literature cited there.
+⁶³ Josephus, Against Apion, 2:123, quoted ibid. 48.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 63
@@ -5431,10 +5426,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/63](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/63)
 
 
-In the context of a legal exposition,⁶⁴ 13:14–16. Maimonides writes that during the reign of David and Solomon no converts were officially accepted, the presumption being that applicants were driven by ulterior motives. None the less, many were unofficially converted by *hedyotot*, “laymen.” The supreme court held open the possibility that these conversions might be valid, “neither driving them [the converts] away since they had immersed themselves, nor drawing them close,” until the course of time proved their sincerity or lack of it. Here then was an instance where the Jewish status of certain individuals was indeterminate and only became clarified by their subsequent behaviour.
+In the context of a legal exposition,⁶⁴ Maimonides writes that during the reign of David and Solomon no converts were officially accepted, the presumption being that applicants were driven by ulterior motives. None the less, many were unofficially converted by *hedyotot*, “laymen.” The supreme court held open the possibility that these conversions might be valid, “neither driving them [the converts] away since they had immersed themselves, nor drawing them close,” until the course of time proved their sincerity or lack of it. Here then was an instance where the Jewish status of certain individuals was indeterminate and only became clarified by their subsequent behaviour.
 
 footnotes:
-⁶⁴ Yad, Isurei Bi’ah
+⁶⁴ Yad, Isurei Bi’ah 13:14–16.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 64
@@ -5442,10 +5437,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/64](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/64)
 
 
-For the foreseeable future, therefore, it may be that the problem of patrilineal Jews and non-Orthodox converts will simply be dealt with on a case-by-case basis when such individuals seek Orthodox recognition.⁶⁵ (Hoboken, NJ: Ktav, 1987); Nachum Rabinovitch, “Kol Yisrael Arevin Zeh Bazeh,” *Techumin*, II (1991), 41–72. Nor is it necessarily the case that a non-Orthodox conversion has no Jewish significance even though it lacks halakhic validity. I noted Rabbi Bleich’s suggestion that such conversions might be taken, by the Law of Return, as prima-facie evidence of identification with the State of Israel and its citizens. In respect of the laws of burial, some halakhists have suggested that a non-Orthodox convert is not to be classed as a non-Jew.⁶⁶ One writer has suggested a distinction between *shem Yisrael* and *kedushat Yisrael*, roughly speaking, between “intermediate Jewish identity” and full halakhic status.⁶⁷
+For the foreseeable future, therefore, it may be that the problem of patrilineal Jews and non-Orthodox converts will simply be dealt with on a case-by-case basis when such individuals seek Orthodox recognition.⁶⁵ Nor is it necessarily the case that a non-Orthodox conversion has no Jewish significance even though it lacks halakhic validity. I noted Rabbi Bleich’s suggestion that such conversions might be taken, by the Law of Return, as prima-facie evidence of identification with the State of Israel and its citizens. In respect of the laws of burial, some halakhists have suggested that a non-Orthodox convert is not to be classed as a non-Jew.⁶⁶ One writer has suggested a distinction between *shem Yisrael* and *kedushat Yisrael*, roughly speaking, between “intermediate Jewish identity” and full halakhic status.⁶⁷
 
 footnotes:
-⁶⁵ One option recently explored by halakhists is the conversion of children, while still minors, born to mothers whose Jewish status is not halakhically recognized. See Jack Simcha Cohen, Intermarriage and Conversion: A Halakhic Solution
+⁶⁵ One option recently explored by halakhists is the conversion of children, while still minors, born to mothers whose Jewish status is not halakhically recognized. See Jack Simcha Cohen, Intermarriage and Conversion: A Halakhic Solution (Hoboken, NJ: Ktav, 1987); Nachum Rabinovitch, “Kol Yisrael Arevin Zeh Bazeh,” Techumin, II (1991), 41–72.
 ⁶⁶ The literature is surveyed in Yeres, “Burial of Non-Halakhic Converts.”
 ⁶⁷ See ibid., 73 n. 44.
 
@@ -5455,10 +5450,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/65](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/65)
 
 
-Indeed, Rabbi Joseph Soloveitchik has related conversion to the broader issue of Jewish identity in modern times.⁶⁸, 9–56. The process of conversion has two elements, best summarized in the words of Ruth to Naomi, “Your people shall be my people and your God my God.” Jewry is a people defined by a religion. Therefore to become a Jew involves both an acceptance of the commandments and an identification with a people. According to the Talmud, a prospective convert is instructed on both counts. He or she is told of Israel’s history (“persecuted and oppressed, despised, harassed, and overcome by afflictions”) and informed of its commands. These represent the two covenants, of Exodus and Sinai, or fate and destiny, which together constitute Jewish existence. The two elements of the conversion process themselves reflect this duality. The act of circumcision symbolizes entry into a people (the covenant of fate) while immersion signifies acceptance of the commands (the covenant of destiny). Rabbi Soloveitchik argues that today Jewry is united by a sense of shared fate, but not yet by a collective religious destiny. Following his analysis through to its conclusion, one might say that the gesture implicit in a non-Orthodox conversion – a desire formally to be included within the Jewish people – is not without its positive significance even though it may possess no halakhic validity.
+Indeed, Rabbi Joseph Soloveitchik has related conversion to the broader issue of Jewish identity in modern times.⁶⁸ The process of conversion has two elements, best summarized in the words of Ruth to Naomi, “Your people shall be my people and your God my God.” Jewry is a people defined by a religion. Therefore to become a Jew involves both an acceptance of the commandments and an identification with a people. According to the Talmud, a prospective convert is instructed on both counts. He or she is told of Israel’s history (“persecuted and oppressed, despised, harassed, and overcome by afflictions”) and informed of its commands. These represent the two covenants, of Exodus and Sinai, or fate and destiny, which together constitute Jewish existence. The two elements of the conversion process themselves reflect this duality. The act of circumcision symbolizes entry into a people (the covenant of fate) while immersion signifies acceptance of the commands (the covenant of destiny). Rabbi Soloveitchik argues that today Jewry is united by a sense of shared fate, but not yet by a collective religious destiny. Following his analysis through to its conclusion, one might say that the gesture implicit in a non-Orthodox conversion – a desire formally to be included within the Jewish people – is not without its positive significance even though it may possess no halakhic validity.
 
 footnotes:
-⁶⁸ Soloveitchik, Divrei Hagut Veha’arakhah
+⁶⁸ Soloveitchik, Divrei Hagut Veha’arakhah, 9–56.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 66
@@ -5466,10 +5461,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/66](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/66)
 
 
-Nor is this an academic speculation only. No clearer demonstration could have been provided than this: that there were few Jews worldwide who were not moved and enthralled by the recent immigration to Israel of the Jews of Russia and Ethiopia, despite the fact that in both cases, for different reasons, there were considerable doubts about their halakhic status as Jews. The sense of Jewish peoplehood is sometimes wider, deeper, and stronger than the parameters of halakhah would suggest.⁶⁹, 12 (1992), 98. Rabbi Feinstein writes: “Even if according to law [the Jews of Ethiopia] are not Jews, none the less *since they regard themselves as Jews and are willing to make self-sacrifices for their Judaism*,” they are to be saved as Jews even though they require conversion.
+Nor is this an academic speculation only. No clearer demonstration could have been provided than this: that there were few Jews worldwide who were not moved and enthralled by the recent immigration to Israel of the Jews of Russia and Ethiopia, despite the fact that in both cases, for different reasons, there were considerable doubts about their halakhic status as Jews. The sense of Jewish peoplehood is sometimes wider, deeper, and stronger than the parameters of halakhah would suggest.⁶⁹
 
 footnotes:
-⁶⁹ See esp. the responsum of Moshe Feinstein published in Techumin
+⁶⁹ See esp. the responsum of Moshe Feinstein published in Techumin, 12 (1992), 98. Rabbi Feinstein writes: “Even if according to law [the Jews of Ethiopia] are not Jews, none the less since they regard themselves as Jews and are willing to make self-sacrifices for their Judaism,” they are to be saved as Jews even though they require conversion.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 67
@@ -5486,11 +5481,11 @@ What emerges from the developments surveyed in this chapter is a not unremarkabl
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/68](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/68)
 
 
-On the other hand, on the edge of the abyss, Jews did *not* proceed to schism. Rabbi Feinstein might, on grounds of halakhic principle or policy, have ruled that the children of Reform second marriages were *mamzerim.* Orthodox parties in Israel might have pressed to its conclusion their claim for an amendment to the Law of Return. Above all, Orthodoxy might have taken the route contemplated by Rabbis Moses Sofer⁷⁰, vi. 39. and Zvi Hirsch Chajes,⁷¹, 975–1031. that of declaring Reform Jews to be non-Jews with whom it was forbidden to marry or mix. That none of these occurred testifies to the continuing power over the Jewish imagination of the idea of “one people.”
+On the other hand, on the edge of the abyss, Jews did *not* proceed to schism. Rabbi Feinstein might, on grounds of halakhic principle or policy, have ruled that the children of Reform second marriages were *mamzerim.* Orthodox parties in Israel might have pressed to its conclusion their claim for an amendment to the Law of Return. Above all, Orthodoxy might have taken the route contemplated by Rabbis Moses Sofer⁷⁰ and Zvi Hirsch Chajes,⁷¹ that of declaring Reform Jews to be non-Jews with whom it was forbidden to marry or mix. That none of these occurred testifies to the continuing power over the Jewish imagination of the idea of “one people.”
 
 footnotes:
-⁷⁰ See Chatam Sofer
-⁷¹ Chajes, Kol Sifrei
+⁷⁰ See Chatam Sofer, vi. 39.
+⁷¹ Chajes, Kol Sifrei, 975–1031.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 8; Schism? 69
@@ -5498,10 +5493,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/69](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%208%3B%20Schism%3F/r/69)
 
 
-Rabbi Kook, playing on the talmudic saying that the messiah would come to a generation that was either wholly righteous or wholly wicked, once asked what could be said of his own unique generation, which was *both* wholly righteous *and* wholly wicked.⁷² (Jerusalem: Mosad Harav Kook, 1967), 108. Today’s Jewry is both uncompromisingly divided and unprecedentedly united: divided by religious difference, but united by a powerful sense – reinforced by the Holocaust and the State of Israel – of a shared history, fate, and responsibility. In this tense equilibrium between opposing forces, Jewry faces its as yet uncertain future.
+Rabbi Kook, playing on the talmudic saying that the messiah would come to a generation that was either wholly righteous or wholly wicked, once asked what could be said of his own unique generation, which was *both* wholly righteous *and* wholly wicked.⁷² Today’s Jewry is both uncompromisingly divided and unprecedentedly united: divided by religious difference, but united by a powerful sense – reinforced by the Holocaust and the State of Israel – of a shared history, fate, and responsibility. In this tense equilibrium between opposing forces, Jewry faces its as yet uncertain future.
 
 footnotes:
-⁷² Abraham Isaac Kook, Eder Hayakar Ve’ikvei Hatzon
+⁷² Abraham Isaac Kook, Eder Hayakar Ve’ikvei Hatzon (Jerusalem: Mosad Harav Kook, 1967), 108.
 
 
 
@@ -5552,11 +5547,11 @@ Admittedly, these clashes paint an exaggerated picture. For the most part, relig
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/6](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/6)
 
 
-There were and are more moderate views on both sides. But the nature of the state forces the argument into political and cultural conflict. In the diaspora, different groups of Jews can coexist without their lives impinging on one another. In a Jewish state, when all groups are party to the political process, a direct contest can hardly be avoided. For what is at stake is the character of the public domain, and given the nature of the ideologies in contention, the state cannot be neutral between them. Each specific case raises issues of global principle, between religious coercion and individual freedom as the secularists see it, or between the Jewish character of the state and secularization as the religious see it. For both sides a war of cultures is already in progress. A survey in Jerusalem in 1988 revealed that while 23 per cent of those questioned saw the city’s most serious problem as Jewish-Arab relations, 58 per cent identified it as the religious-secular divide between Jews.¹, xi. In Yeshayahu Leibowitz’s judgement, “Perhaps we will reluctantly arrive at a separation into two nations...each going its historic way imbued by intense hatred [of the other].”², 40.
+There were and are more moderate views on both sides. But the nature of the state forces the argument into political and cultural conflict. In the diaspora, different groups of Jews can coexist without their lives impinging on one another. In a Jewish state, when all groups are party to the political process, a direct contest can hardly be avoided. For what is at stake is the character of the public domain, and given the nature of the ideologies in contention, the state cannot be neutral between them. Each specific case raises issues of global principle, between religious coercion and individual freedom as the secularists see it, or between the Jewish character of the state and secularization as the religious see it. For both sides a war of cultures is already in progress. A survey in Jerusalem in 1988 revealed that while 23 per cent of those questioned saw the city’s most serious problem as Jewish-Arab relations, 58 per cent identified it as the religious-secular divide between Jews.¹ In Yeshayahu Leibowitz’s judgement, “Perhaps we will reluctantly arrive at a separation into two nations...each going its historic way imbued by intense hatred [of the other].”²
 
 footnotes:
-¹ Liebman, Religious and Secular
-² Quoted in Huppert, Back to the Ghetto
+¹ Liebman, Religious and Secular, xi.
+² Quoted in Huppert, Back to the Ghetto, 40.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 7
@@ -5564,10 +5559,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/7](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/7)
 
 
-The second line of fracture lies between Israel and the diaspora. Here too the argument has escalated in recent years, though its roots lie in the nineteenth century. One strand within Zionist thought, itself composed of many shades and nuances, has always been that the diaspora is scheduled for extinction. Jews survived in exile, albeit tenuously, so long as social and religious forces preserved them as a people apart. That no longer applies in the free and open societies of the west. Diaspora Jewish survival is threatened whether the surrounding environment is benign or malign. If the former, it is endangered by assimilation; if the latter, then by antisemitism. In different hands the argument becomes by turns sociological (attrition by intermarriage), cultural (the impossibility of an authentic Jewish creativity in a non-Jewish milieu), or political (the vulnerability of Jews as a minority). What these have in common, though, is clear: *shelilat hagolah,* a “negation of the diaspora” as a viable locus of Jewish continuity.³.
+The second line of fracture lies between Israel and the diaspora. Here too the argument has escalated in recent years, though its roots lie in the nineteenth century. One strand within Zionist thought, itself composed of many shades and nuances, has always been that the diaspora is scheduled for extinction. Jews survived in exile, albeit tenuously, so long as social and religious forces preserved them as a people apart. That no longer applies in the free and open societies of the west. Diaspora Jewish survival is threatened whether the surrounding environment is benign or malign. If the former, it is endangered by assimilation; if the latter, then by antisemitism. In different hands the argument becomes by turns sociological (attrition by intermarriage), cultural (the impossibility of an authentic Jewish creativity in a non-Jewish milieu), or political (the vulnerability of Jews as a minority). What these have in common, though, is clear: *shelilat hagolah,* a “negation of the diaspora” as a viable locus of Jewish continuity.³
 
 footnotes:
-³ See Eisen, Galut
+³ See Eisen, Galut.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 8
@@ -5575,12 +5570,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/8](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/8)
 
 
-The argument on the other side is more complex. There is the religious anti-Zionist case that the State of Israel represents a presumptuous, premature return to sovereignty before the messianic age. There is the secular anti-Zionist proposition that statehood is a betrayal of the Jews’ historic role as exemplary exiles, iconoclasts of nationalism and power.⁴ There is the case, mounted with vigour by Jacob Neusner, that America rivals Israel as a place of Jewish freedom, security, and intellectual fertility.⁵ (Lanham, MD: University Press of America, 1989). And there is the view, argued by Arthur Koestler and Georges Friedmann, that the two Jewries are simply drifting apart, the diaspora into individual assimilation, Israel into collective assimilation.⁶ (London: Macmillan, 1949); Georges Friedmann, *The End of the Jewish People?* (London: Hutchinson, 1967). Inevitably, as Israel develops its autonomous culture, and as Jewries elsewhere become more integrated into their surrounding societies, each will have less in common with the other until they are no longer recognizable as a single people.
+The argument on the other side is more complex. There is the religious anti-Zionist case that the State of Israel represents a presumptuous, premature return to sovereignty before the messianic age. There is the secular anti-Zionist proposition that statehood is a betrayal of the Jews’ historic role as exemplary exiles, iconoclasts of nationalism and power.⁴ There is the case, mounted with vigour by Jacob Neusner, that America rivals Israel as a place of Jewish freedom, security, and intellectual fertility.⁵ And there is the view, argued by Arthur Koestler and Georges Friedmann, that the two Jewries are simply drifting apart, the diaspora into individual assimilation, Israel into collective assimilation.⁶ Inevitably, as Israel develops its autonomous culture, and as Jewries elsewhere become more integrated into their surrounding societies, each will have less in common with the other until they are no longer recognizable as a single people.
 
 footnotes:
 ⁴ This is the case argued consistently by George Steiner.
-⁵ Jacob Neusner, Who, Where and What Is Israel?
-⁶ Arthur Koestler, Promise and Fulfilment
+⁵ Jacob Neusner, Who, Where and What Is Israel? (Lanham, MD: University Press of America, 1989).
+⁶ Arthur Koestler, Promise and Fulfilment (London: Macmillan, 1949); Georges Friedmann, The End of the Jewish People? (London: Hutchinson, 1967).
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 9
@@ -5588,10 +5583,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/9](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/9)
 
 
-David Vital’s recent analysis is simpler still. The interests of Israel and American Jewry cannot forever coincide. This of itself will force them apart. The process, he claims, has already begun. His conclusion is that “the Jewish world...is now coming apart. Where there was once a single, if certainly a scattered and far from monolithic people – indeed a nation – there is now a sort of archipelago of discrete islands composed of rather shaky communities of all qualities, shapes, and sizes, in which the Island of Israel, as it were, is fated increasingly to be in a class by itself.”⁷, 147.
+David Vital’s recent analysis is simpler still. The interests of Israel and American Jewry cannot forever coincide. This of itself will force them apart. The process, he claims, has already begun. His conclusion is that “the Jewish world...is now coming apart. Where there was once a single, if certainly a scattered and far from monolithic people – indeed a nation – there is now a sort of archipelago of discrete islands composed of rather shaky communities of all qualities, shapes, and sizes, in which the Island of Israel, as it were, is fated increasingly to be in a class by itself.”⁷
 
 footnotes:
-⁷ Vital, The Future of the Jews
+⁷ Vital, The Future of the Jews, 147.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 10
@@ -5599,10 +5594,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/10](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/10)
 
 
-It is not my concern here to analyse these other conflicts. I have done so elsewhere.⁸ (Northvale, NJ: Jason Aronson, 1991); theologically in *Crisis and Covenant*. The question before us in this final chapter is simply this: Given that Jewish unity is a value for many Jews, what sort of value is it? Not, surely, a unity of culture, for there is no common cultural denominator between the Jews of Cochin, Cincinnati, Manchester, and Madrid. Nor is it a unity of interests, for, David Vital’s analysis notwithstanding, Jews have shown themselves capable of *sacrifice* of interest for the sake of threatened Jewries elsewhere. It is not a unity of race, as the merest glance at arriving Russian and Ethiopian Jews in Ben-Gurion airport will demonstrate. Nor is it a political unity, for Jews outside Israel live under a variety of governments, none of them Jewish. Unity is, as it always was, a *religious* value: a fact of covenant, a mutual commitment and faith. That it has become problematic should therefore occasion no surprise. It is a symptom of the tenuous hold of religion over the modern Jewish mind. But that it remains as a value is perhaps the most telling evidence that Jewry has not yet abandoned its religious roots. Habits of thought, senses of obligation, and gestures of action can persist long after the beliefs which gave them cogency have lost their hold. The concept of Jewry as “one people” is a religious idea; surviving in a secular age, it is in need of resuscitation.
+It is not my concern here to analyse these other conflicts. I have done so elsewhere.⁸ The question before us in this final chapter is simply this: Given that Jewish unity is a value for many Jews, what sort of value is it? Not, surely, a unity of culture, for there is no common cultural denominator between the Jews of Cochin, Cincinnati, Manchester, and Madrid. Nor is it a unity of interests, for, David Vital’s analysis notwithstanding, Jews have shown themselves capable of *sacrifice* of interest for the sake of threatened Jewries elsewhere. It is not a unity of race, as the merest glance at arriving Russian and Ethiopian Jews in Ben-Gurion airport will demonstrate. Nor is it a political unity, for Jews outside Israel live under a variety of governments, none of them Jewish. Unity is, as it always was, a *religious* value: a fact of covenant, a mutual commitment and faith. That it has become problematic should therefore occasion no surprise. It is a symptom of the tenuous hold of religion over the modern Jewish mind. But that it remains as a value is perhaps the most telling evidence that Jewry has not yet abandoned its religious roots. Habits of thought, senses of obligation, and gestures of action can persist long after the beliefs which gave them cogency have lost their hold. The concept of Jewry as “one people” is a religious idea; surviving in a secular age, it is in need of resuscitation.
 
 footnotes:
-⁸ Sociologically in my Arguments for the Sake of Heaven
+⁸ Sociologically in my Arguments for the Sake of Heaven (Northvale, NJ: Jason Aronson, 1991); theologically in Crisis and Covenant.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 11
@@ -5774,10 +5769,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/30](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/30)
 
 
-The idea of an accidental remnant dominates prophetic thought. Israel suffers grievously for its sins. The people are scattered, threshed, beaten, refined. But those who, bruised and injured, return represent the people as a whole. Rabbinic midrash, and later Nachmanides, describe this history in an image drawn from Genesis.¹⁵ on Gen. 32:26. Israel in its trials of survival is Jacob wrestling with the angel. Jacob must struggle with an adversary through the long night until the dawn of redemption breaks. He is tenacious; he survives. But afterwards, he limps. The persecutions, crusades, inquisitions, and pogroms all leave their mark. Yet “Jacob returns whole.”
+The idea of an accidental remnant dominates prophetic thought. Israel suffers grievously for its sins. The people are scattered, threshed, beaten, refined. But those who, bruised and injured, return represent the people as a whole. Rabbinic midrash, and later Nachmanides, describe this history in an image drawn from Genesis.¹⁵ Israel in its trials of survival is Jacob wrestling with the angel. Jacob must struggle with an adversary through the long night until the dawn of redemption breaks. He is tenacious; he survives. But afterwards, he limps. The persecutions, crusades, inquisitions, and pogroms all leave their mark. Yet “Jacob returns whole.”
 
 footnotes:
-¹⁵ Genesis Rabbah 77:4; Commentary
+¹⁵ Genesis Rabbah 77:4; Commentary on Gen. 32:26.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 31
@@ -5796,10 +5791,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/32](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/32)
 
 
-This view might seem to run against the argument of Genesis, that all of Israel is chosen and cannot be unchosen. But at this point we notice a curious omission. The prophets frequently had recourse to metaphors drawn from the Pentateuch. In a process known to rabbinic tradition as *midrash,* described by modern scholars as “inner biblical exegesis,” the later literature of Judaism is an extended process of reinterpretation of themes already present in the Mosaic books.¹⁷ (Oxford: Clarendon Press, 1985). In the present instance, a perfect metaphor for the idea of a chosen remnant lay directly at hand, in the narratives of Genesis. For not all the children of the patriarchs were children of the covenant. Surely, then, those who vanished through Israel’s catastrophes and attritions were Ishmaels and Esaus, whilst those who survived were the true Isaac and Jacob. In fact, however, the prophets systematically *avoided* this image: a telling indication of how deeply Genesis argues against it. After Jacob, no child of Israel lies outside the covenant. When the prophets search for a metaphor of Israel’s infidelity they find it, instead, in Sodom and Gomorrah,¹⁸ or the rebellious generation of the wilderness.¹⁹ But both comparisons invite consolation, for Abraham prayed on behalf of Sodom, and the children of those who perished in the wilderness were destined to enter the land. Thus the covenant survived its first crisis. The inclusive interpretation of “one people” was preserved.
+This view might seem to run against the argument of Genesis, that all of Israel is chosen and cannot be unchosen. But at this point we notice a curious omission. The prophets frequently had recourse to metaphors drawn from the Pentateuch. In a process known to rabbinic tradition as *midrash,* described by modern scholars as “inner biblical exegesis,” the later literature of Judaism is an extended process of reinterpretation of themes already present in the Mosaic books.¹⁷ In the present instance, a perfect metaphor for the idea of a chosen remnant lay directly at hand, in the narratives of Genesis. For not all the children of the patriarchs were children of the covenant. Surely, then, those who vanished through Israel’s catastrophes and attritions were Ishmaels and Esaus, whilst those who survived were the true Isaac and Jacob. In fact, however, the prophets systematically *avoided* this image: a telling indication of how deeply Genesis argues against it. After Jacob, no child of Israel lies outside the covenant. When the prophets search for a metaphor of Israel’s infidelity they find it, instead, in Sodom and Gomorrah,¹⁸ or the rebellious generation of the wilderness.¹⁹ But both comparisons invite consolation, for Abraham prayed on behalf of Sodom, and the children of those who perished in the wilderness were destined to enter the land. Thus the covenant survived its first crisis. The inclusive interpretation of “one people” was preserved.
 
 footnotes:
-¹⁷ Michael Fishbane, Biblical Interpretation in Ancient Israel
+¹⁷ Michael Fishbane, Biblical Interpretation in Ancient Israel (Oxford: Clarendon Press, 1985).
 ¹⁸ See, e.g., Isa. 1:9–10, 3:9; Jer. 23:14, 49:18; Ezek. 16:46–56; Amos 4:11; Lam. 4:6.
 ¹⁹ Ezek. 20:30–38.
 
@@ -5810,10 +5805,10 @@ footnotes:
 
 
 **AGAINST COVENANTAL DUALISM**
-But the *exclusivist* concept of a saving or righteous remnant, a “true Israel” amongst the mixed multitude, appeared with disruptive force during the second covenantal crisis: the long period of internal strife from the Maccabean revolt in the second century BCE to the destruction of the Temple and the collapse of the Bar Kochba rebellion in 135 CE. A fundamental dualism between the saved and the condemned appears in the apocalyptic writings, the documents of the Qumran sect, and the literature of the Gnostics. In the Dead Sea Scrolls it takes the form of a cosmic struggle between the “children of light” and the “children of darkness.” Dan Jacobson sums up the tendency thus: “One can guess that at all times during the historic periods covered by these texts, particular groups must have cherished the belief that they were in fact more chosen than others among the chosen people.... In all these [early post-biblical] texts one finds sects which believed passionately that they represent the worthy remnant of which the prophetic literature of their ancestors had spoken: a small, truly chosen group surviving precariously but decisively within a counterfeit Israel, a nation composed of sinful leaders, evil priests and misled masses.”²⁰ (London: Seeker and Warburg, 1982), 123.
+But the *exclusivist* concept of a saving or righteous remnant, a “true Israel” amongst the mixed multitude, appeared with disruptive force during the second covenantal crisis: the long period of internal strife from the Maccabean revolt in the second century BCE to the destruction of the Temple and the collapse of the Bar Kochba rebellion in 135 CE. A fundamental dualism between the saved and the condemned appears in the apocalyptic writings, the documents of the Qumran sect, and the literature of the Gnostics. In the Dead Sea Scrolls it takes the form of a cosmic struggle between the “children of light” and the “children of darkness.” Dan Jacobson sums up the tendency thus: “One can guess that at all times during the historic periods covered by these texts, particular groups must have cherished the belief that they were in fact more chosen than others among the chosen people.... In all these [early post-biblical] texts one finds sects which believed passionately that they represent the worthy remnant of which the prophetic literature of their ancestors had spoken: a small, truly chosen group surviving precariously but decisively within a counterfeit Israel, a nation composed of sinful leaders, evil priests and misled masses.”²⁰
 
 footnotes:
-²⁰ Dan Jacobson, The Story of the Stories
+²⁰ Dan Jacobson, The Story of the Stories (London: Seeker and Warburg, 1982), 123.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 34
@@ -5821,10 +5816,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/34](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/34)
 
 
-One development in particular was to have fateful consequences. For the metaphor so conspicuously avoided by the prophets finally made its devastating appearance. Not all Jews are children of the covenant. “Not all who are descended from Israel are Israel. Nor because they are his descendants are they all Abraham’s children.” The proof? Ishmael was not chosen, though he was Abraham’s child. Nor was Esau, though he was born to Isaac and Rebecca. God is free to choose and unchoose. Prophetic texts – including Isaiah’s “only a remnant will return” – are reinterpreted to show that not all Israel will be saved. “It is not the natural children who are God’s children, but it is the children of the promise who are regarded as Abraham’s offspring.”²¹ (London: SCM Press, 1991), 155–79. Not every Jew is chosen. The author of these words was Paul, architect of a Christian theology which deemed that the covenant between God and his people was now broken. Torah as law had been repealed. A new Israel had been elected to replace the old. Those within Jewry who did not accept the new dispensation were unsaved. No doctrine has cost more Jewish lives. Pauline theology demonstrates to the full how remote from and catastrophic to Judaism is the doctrine of a second choice, a new election.
+One development in particular was to have fateful consequences. For the metaphor so conspicuously avoided by the prophets finally made its devastating appearance. Not all Jews are children of the covenant. “Not all who are descended from Israel are Israel. Nor because they are his descendants are they all Abraham’s children.” The proof? Ishmael was not chosen, though he was Abraham’s child. Nor was Esau, though he was born to Isaac and Rebecca. God is free to choose and unchoose. Prophetic texts – including Isaiah’s “only a remnant will return” – are reinterpreted to show that not all Israel will be saved. “It is not the natural children who are God’s children, but it is the children of the promise who are regarded as Abraham’s offspring.”²¹ Not every Jew is chosen. The author of these words was Paul, architect of a Christian theology which deemed that the covenant between God and his people was now broken. Torah as law had been repealed. A new Israel had been elected to replace the old. Those within Jewry who did not accept the new dispensation were unsaved. No doctrine has cost more Jewish lives. Pauline theology demonstrates to the full how remote from and catastrophic to Judaism is the doctrine of a second choice, a new election.
 
 footnotes:
-²¹ Rom. 9. On modern interpretations of this passage, see Hyam Maccoby, Paul and Hellenism
+²¹ Rom. 9. On modern interpretations of this passage, see Hyam Maccoby, Paul and Hellenism (London: SCM Press, 1991), 155–79.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 35
@@ -5840,11 +5835,11 @@ What, then, was the response of the Pharisees and the emergent rabbinic mainstre
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/36](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/36)
 
 
-Jews still had a faith, of course. But a faith community is not a people. It is not the *family* of Abraham, the *children* of Israel. One *becomes* a member of a community of faith but one is *born* a Jew. It was at this point that the sages articulated an idea implicit in the covenant from the beginning but which had not, until now, needed to be spelled out. Israel is, according to the *Mekhilta Derabbi Shimon bar Yochai*, “a single body and a single soul…when one is smitten, all feel pain.”²² on Ex. 19:6. They are united not by the institutions of monarchy or the Temple but by the covenant itself. In the famous principle set out in the *Sifra*, “All Israel are sureties for one another.”²³ on Lev. 26:37. The covenant is more than a series of vertical commitments linking individual Jews with God. It is also a set of horizontal bonds linking Jews with one another in collective responsibility. Thus the concept of nationhood survived the collapse of Israel’s central institutions and the dispersion of its population. It rested on Torah as the constitution of a people.
+Jews still had a faith, of course. But a faith community is not a people. It is not the *family* of Abraham, the *children* of Israel. One *becomes* a member of a community of faith but one is *born* a Jew. It was at this point that the sages articulated an idea implicit in the covenant from the beginning but which had not, until now, needed to be spelled out. Israel is, according to the *Mekhilta Derabbi Shimon bar Yochai*, “a single body and a single soul…when one is smitten, all feel pain.”²² They are united not by the institutions of monarchy or the Temple but by the covenant itself. In the famous principle set out in the *Sifra*, “All Israel are sureties for one another.”²³ The covenant is more than a series of vertical commitments linking individual Jews with God. It is also a set of horizontal bonds linking Jews with one another in collective responsibility. Thus the concept of nationhood survived the collapse of Israel’s central institutions and the dispersion of its population. It rested on Torah as the constitution of a people.
 
 footnotes:
-²² Mekhilta Derabbi Shimon bar Yochai
-²³ Sifra
+²² Mekhilta Derabbi Shimon bar Yochai on Ex. 19:6.
+²³ Sifra on Lev. 26:37.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 37
@@ -5865,14 +5860,14 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/38](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/38)
 
 
-Admittedly, not everyone agreed. Commenting on a classic “chosen remnant” text – Jeremiah’s prophecy that God will take “one of you from every town and two from every clan and bring you to Zion” – Resh Lakish declared that the verse was to be understood literally. Only the righteous few would survive. But Rabbi Jochanan dissented. Instead, Jeremiah meant that one individual would, by his merits, save a whole town, and two an entire clan.²⁷ On the phrase “You are sons of the Lord your God,” Rabbi Judah said, “When you behave as sons you are called sons; when you do not behave as sons you are not called sons.” Chosenness is thus conditional. It must be earned and can be undone. But Rabbi Meir demurred. “In either case [however Israel behaves] you are called sons.”²⁸ Chosenness is ontological, written into Israel’s being. Rabbi Meir’s and Rabbi Jochanan’s view prevailed. “Even though they [the Jews] are impure, the divine presence is among them,” affirmed the *Sifra.*²⁹ on Lev. 16:16. “Even though they have sinned, they are called Israel,” said Rav.³⁰ This last aggadic statement was to have halakhic ramifications. Even an apostate – so ruled Rabbenu Gershom and Rashi – remains a Jew.³¹, 67–81; Blidstein, “Who Was Not a Jew?”
+Admittedly, not everyone agreed. Commenting on a classic “chosen remnant” text – Jeremiah’s prophecy that God will take “one of you from every town and two from every clan and bring you to Zion” – Resh Lakish declared that the verse was to be understood literally. Only the righteous few would survive. But Rabbi Jochanan dissented. Instead, Jeremiah meant that one individual would, by his merits, save a whole town, and two an entire clan.²⁷ On the phrase “You are sons of the Lord your God,” Rabbi Judah said, “When you behave as sons you are called sons; when you do not behave as sons you are not called sons.” Chosenness is thus conditional. It must be earned and can be undone. But Rabbi Meir demurred. “In either case [however Israel behaves] you are called sons.”²⁸ Chosenness is ontological, written into Israel’s being. Rabbi Meir’s and Rabbi Jochanan’s view prevailed. “Even though they [the Jews] are impure, the divine presence is among them,” affirmed the *Sifra.*²⁹ “Even though they have sinned, they are called Israel,” said Rav.³⁰ This last aggadic statement was to have halakhic ramifications. Even an apostate – so ruled Rabbenu Gershom and Rashi – remains a Jew.³¹
 
 footnotes:
 ²⁷ Sanhedrin 111a.
 ²⁸ Kiddushin 36a.
-²⁹ Sifra
+²⁹ Sifra on Lev. 16:16.
 ³⁰ Sanhedrin 44a.
-³¹ For a history of these rulings see Katz, Exclusiveness and Tolerance
+³¹ For a history of these rulings see Katz, Exclusiveness and Tolerance, 67–81; Blidstein, “Who Was Not a Jew?”
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 39
@@ -5895,10 +5890,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/40](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/40)
 
 
-There is, however, one fully developed instance of the “chosen remnant” theory in the rabbinic literature. It occurs in Maimonides’ *Epistle to Yemen* of 1172. The Jewish community of Yemen was under threat of forced conversion to Islam. Some of its members had succumbed. Those who had not were anxious and confused. They turned to Maimonides for advice. His reply is a monument of reassurance. “As it is impossible for God to cease to exist, so is our destruction and disappearance from the world unthinkable.” What then of the Jews who have yielded to threats and converted? Maimonides here advances an idea that will strengthen the resistance of those who have not. The repeated persecutions of Jews, he says, are trials “designed to purify and test us, so that only the saints and the pious men of the pure and undefiled lineage of Jacob will adhere to our religion and remain within the fold.” God has promised that the children of those who stood at Sinai would have faith until the end of time. “Consequently, let everyone know who spurns the religion that was revealed at that theophany, that he is not an offspring of the folk that witnessed it.”³⁷, 102–3.
+There is, however, one fully developed instance of the “chosen remnant” theory in the rabbinic literature. It occurs in Maimonides’ *Epistle to Yemen* of 1172. The Jewish community of Yemen was under threat of forced conversion to Islam. Some of its members had succumbed. Those who had not were anxious and confused. They turned to Maimonides for advice. His reply is a monument of reassurance. “As it is impossible for God to cease to exist, so is our destruction and disappearance from the world unthinkable.” What then of the Jews who have yielded to threats and converted? Maimonides here advances an idea that will strengthen the resistance of those who have not. The repeated persecutions of Jews, he says, are trials “designed to purify and test us, so that only the saints and the pious men of the pure and undefiled lineage of Jacob will adhere to our religion and remain within the fold.” God has promised that the children of those who stood at Sinai would have faith until the end of time. “Consequently, let everyone know who spurns the religion that was revealed at that theophany, that he is not an offspring of the folk that witnessed it.”³⁷
 
 footnotes:
-³⁷ Translation taken from Halkin, Crisis and Leadership
+³⁷ Translation taken from Halkin, Crisis and Leadership, 102–3.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 41
@@ -5906,10 +5901,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/41](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/41)
 
 
-Here, unmistakably, is theological Darwinism: the survival of the religiously fittest. Those who convert to Islam are not now, nor ever were, true Jews. But we cannot separate the statement from its context. For Maimonides himself, in another context – the *Epistle on Martyrdom –* had delivered the most powerful of all statements of inclusivism. There he had declared the *conversos* to be true Jews. The religious deeds they did in secret would be doubly rewarded. The difference between the two epistles is simple. There he addresses those who have converted; here he speaks to those who have not. Isidore Twersky is surely correct in his judgement that *“she’erit hapeleitah* [the surviving remnant] is a consolatory concept but it is not an ideology which one consciously and resignedly embraces *ab initio.*”³⁸ (New York: Arno Press, 1980), 350.
+Here, unmistakably, is theological Darwinism: the survival of the religiously fittest. Those who convert to Islam are not now, nor ever were, true Jews. But we cannot separate the statement from its context. For Maimonides himself, in another context – the *Epistle on Martyrdom –* had delivered the most powerful of all statements of inclusivism. There he had declared the *conversos* to be true Jews. The religious deeds they did in secret would be doubly rewarded. The difference between the two epistles is simple. There he addresses those who have converted; here he speaks to those who have not. Isidore Twersky is surely correct in his judgement that *“she’erit hapeleitah* [the surviving remnant] is a consolatory concept but it is not an ideology which one consciously and resignedly embraces *ab initio.*”³⁸
 
 footnotes:
-³⁸ Isidore Twersky, “Survival, Normalcy, Modernity,” in Moshe Davis (ed.), Zionism in Transition
+³⁸ Isidore Twersky, “Survival, Normalcy, Modernity,” in Moshe Davis (ed.), Zionism in Transition (New York: Arno Press, 1980), 350.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 42
@@ -5926,10 +5921,10 @@ Against a sectarian dualism which divided Israel into the saved and the condemne
 
 
 **THE THIRD CRISIS**
-This faith disintegrated in modernity. Michael Wyschogrod reports that Martin Buber once declared that *keneset Yisrael*, the Jewish people as a single entity, no longer existed. They were too fragmented, too divided over fundamentals. *Keneset Yisrael* had “come to an end sometime around the Enlightenment, which undermined classical Jewish self-understanding. From then on, the concept of the Jewish people as one entity standing before God was problematic.”³⁹, 239.
+This faith disintegrated in modernity. Michael Wyschogrod reports that Martin Buber once declared that *keneset Yisrael*, the Jewish people as a single entity, no longer existed. They were too fragmented, too divided over fundamentals. *Keneset Yisrael* had “come to an end sometime around the Enlightenment, which undermined classical Jewish self-understanding. From then on, the concept of the Jewish people as one entity standing before God was problematic.”³⁹
 
 footnotes:
-³⁹ Wyschogrod, The Body of Faith
+³⁹ Wyschogrod, The Body of Faith, 239.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 44
@@ -5945,10 +5940,10 @@ In a sense, Buber was right. The many Jewish visions of the nineteenth century w
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/45](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/45)
 
 
-The language of Jews in the nineteenth and early twentieth centuries has no precedent since Second Temple times. Quite apart from the Jew-hating literature of such lapsed or ex-Jews as Ludwig Borne, Karl Marx, Walter Rathenau, and Fritz Mauthner,⁴⁰ (Baltimore, MD: Johns Hopkins University Press, 1986). even the writings of affirming Jews is dualistic, built on oppositional stereotypes between “good” and “bad” Jews. The enlightened Jews of Germany in the 1830s, embarrassed by their Yiddish-speaking brothers, said that they “create a sense of disgust in their correligionists.”⁴¹ By the 1880s, as Jews from the East began to enter Germany, a Jewish newspaper could write, “The Russian Jews have multiplied in Germany like frogs.” They “evoke the justified German hatred for the Jews.”⁴²
+The language of Jews in the nineteenth and early twentieth centuries has no precedent since Second Temple times. Quite apart from the Jew-hating literature of such lapsed or ex-Jews as Ludwig Borne, Karl Marx, Walter Rathenau, and Fritz Mauthner,⁴⁰ even the writings of affirming Jews is dualistic, built on oppositional stereotypes between “good” and “bad” Jews. The enlightened Jews of Germany in the 1830s, embarrassed by their Yiddish-speaking brothers, said that they “create a sense of disgust in their correligionists.”⁴¹ By the 1880s, as Jews from the East began to enter Germany, a Jewish newspaper could write, “The Russian Jews have multiplied in Germany like frogs.” They “evoke the justified German hatred for the Jews.”⁴²
 
 footnotes:
-⁴⁰ See Sander Gilman, Jewish Self-Hatred
+⁴⁰ See Sander Gilman, Jewish Self-Hatred (Baltimore, MD: Johns Hopkins University Press, 1986).
 ⁴¹ Ibid., 160–61.
 ⁴² Ibid., 284.
 
@@ -5958,12 +5953,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/46](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/46)
 
 
-The most virulent rhetoric came from the secular Zionists. In 1905 Jabotinsky outlined his plan for a new “Hebrew” identity that would negate what he called the *yid* of exile. The *yid* is “ugly, sickly, and lacks decorum.” He is “trodden on and easily frightened,” “despised by all,” and has “accepted submission.”⁴³ (New York: Schocken, 1984), 4. Earlier, Theodor Herzl had drawn a yet more savage caricature. *Mauschel*, the exilic Jew, is “a distortion of human character, unspeakably mean and repellent.” He “feels miserable fear,” is “impudent and arrogant,” and pursues “only his own dirty business.” It is, added Herzl, “as if in a dark moment of our history some mean strain intruded into and was mixed with our unfortunate nation.”⁴⁴, 239. The racist slurs of pre-state Zionism led Yechezkel Kaufmann, himself an ardent Zionist, to accuse the movement of a “vocabulary of abuse” that was “paralleled only in overtly antisemitic literature of the worst kind.”⁴⁵ (London: Macmillan, 1970), 117–30.
+The most virulent rhetoric came from the secular Zionists. In 1905 Jabotinsky outlined his plan for a new “Hebrew” identity that would negate what he called the *yid* of exile. The *yid* is “ugly, sickly, and lacks decorum.” He is “trodden on and easily frightened,” “despised by all,” and has “accepted submission.”⁴³ Earlier, Theodor Herzl had drawn a yet more savage caricature. *Mauschel*, the exilic Jew, is “a distortion of human character, unspeakably mean and repellent.” He “feels miserable fear,” is “impudent and arrogant,” and pursues “only his own dirty business.” It is, added Herzl, “as if in a dark moment of our history some mean strain intruded into and was mixed with our unfortunate nation.”⁴⁴ The racist slurs of pre-state Zionism led Yechezkel Kaufmann, himself an ardent Zionist, to accuse the movement of a “vocabulary of abuse” that was “paralleled only in overtly antisemitic literature of the worst kind.”⁴⁵
 
 footnotes:
-⁴³ Quoted in Amnon Rubinstein, The Zionist Dream Revisited
-⁴⁴ Quoted in Gilman, Jewish Self-Hatred
-⁴⁵ Yechezkel Kaufman, “The Ruin of the Soul,” in Michael Selzer (ed.), Zionism Reconsidered
+⁴³ Quoted in Amnon Rubinstein, The Zionist Dream Revisited (New York: Schocken, 1984), 4.
+⁴⁴ Quoted in Gilman, Jewish Self-Hatred, 239.
+⁴⁵ Yechezkel Kaufman, “The Ruin of the Soul,” in Michael Selzer (ed.), Zionism Reconsidered (London: Macmillan, 1970), 117–30.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 47
@@ -5971,12 +5966,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/47](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/47)
 
 
-Seen in the full perspective of Nazism and anti-Zionist Islamic fundamentalism, the fact that Jews could use such language about each other is little less than shocking. Clearly there were extenuating factors. In an age of antisemitism, Jews had internalized gentile perceptions of the Jew to devastating effect. What is therefore doubly chilling is that the vocabulary persists today. A recent survey of the *charedi* (Orthodox pietist) press in Israel, for example, revealed a sharp dualism between “Jews” and “Israelis” (secular Jews). “Israelis” were seen as Jewish gentiles, even antisemites. One newspaper spoke of a conflict between the “sons of the light of Torah” against the “sons of secular darkness.” Another asked, “Which is worse, Zionism or Nazism?,” and answered, “The Nazis burned the bodies of the community of Israel and the Zionists burned the souls of the community of Israel, and one who leads another to sin is worse than one who murders.”⁴⁶ Press and Secular Society,” in Liebman (ed.), *Religious and Secular,* 21–44. A parallel survey of the secular press disclosed equally brutal stereotypes. *Charedim* are “evil, primitive, mindlessly brainwashed.” They are bent on extortion, opposed to democracy; they are embodiments of “khomeinization” or fanatical religious rule.⁴⁷, 45–66. One recent book, Uri Huppert’s *Back to the Ghetto,* portrays Israeli religious groups as totalitarian enemies of a free society.⁴⁸, 40.
+Seen in the full perspective of Nazism and anti-Zionist Islamic fundamentalism, the fact that Jews could use such language about each other is little less than shocking. Clearly there were extenuating factors. In an age of antisemitism, Jews had internalized gentile perceptions of the Jew to devastating effect. What is therefore doubly chilling is that the vocabulary persists today. A recent survey of the *charedi* (Orthodox pietist) press in Israel, for example, revealed a sharp dualism between “Jews” and “Israelis” (secular Jews). “Israelis” were seen as Jewish gentiles, even antisemites. One newspaper spoke of a conflict between the “sons of the light of Torah” against the “sons of secular darkness.” Another asked, “Which is worse, Zionism or Nazism?,” and answered, “The Nazis burned the bodies of the community of Israel and the Zionists burned the souls of the community of Israel, and one who leads another to sin is worse than one who murders.”⁴⁶ A parallel survey of the secular press disclosed equally brutal stereotypes. *Charedim* are “evil, primitive, mindlessly brainwashed.” They are bent on extortion, opposed to democracy; they are embodiments of “khomeinization” or fanatical religious rule.⁴⁷ One recent book, Uri Huppert’s *Back to the Ghetto,* portrays Israeli religious groups as totalitarian enemies of a free society.⁴⁸
 
 footnotes:
-⁴⁶ Amnon Levi, “The Haredi
-⁴⁷ Samuel Heilman, “Religious Jewry in the Secular Press: Aftermath of the 1988 Elections,” in Liebman (ed.), Religious and Secular
-⁴⁸ Huppert, Back to the Ghetto
+⁴⁶ Amnon Levi, “The Haredi Press and Secular Society,” in Liebman (ed.), Religious and Secular, 21–44.
+⁴⁷ Samuel Heilman, “Religious Jewry in the Secular Press: Aftermath of the 1988 Elections,” in Liebman (ed.), Religious and Secular, 45–66.
+⁴⁸ Huppert, Back to the Ghetto, 40.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 48
@@ -6008,10 +6003,10 @@ The idea of “one people” is a religious commitment that cannot be given cohe
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/51](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/51)
 
 
-But the paradox of modern Jewry is that religion, which historically united Jews, today divides them. The axiom on which Judaism was predicated was the inseparability of Torah and the people Israel. But they have become separated. That was a possibility uncontemplated in the rabbinic literature.⁴⁹, Gate 29. There might be individual secessions from halakhah, even large-scale defections as in Spain and Portugal in Inquisition times. But these were conscious departures. All concerned knew that a line had been crossed, an exit taken. That a majority of Jews might define themselves as Jews without reference to religious belief or halakhic practice would have seemed, until a century ago, a contradiction in terms.
+But the paradox of modern Jewry is that religion, which historically united Jews, today divides them. The axiom on which Judaism was predicated was the inseparability of Torah and the people Israel. But they have become separated. That was a possibility uncontemplated in the rabbinic literature.⁴⁹ There might be individual secessions from halakhah, even large-scale defections as in Spain and Portugal in Inquisition times. But these were conscious departures. All concerned knew that a line had been crossed, an exit taken. That a majority of Jews might define themselves as Jews without reference to religious belief or halakhic practice would have seemed, until a century ago, a contradiction in terms.
 
 footnotes:
-⁴⁹ See Akedat Yitzchak
+⁴⁹ See Akedat Yitzchak, Gate 29.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 52
@@ -6087,11 +6082,11 @@ Inclusivism is not another name for Modern Orthodoxy. Modern Orthodoxy is a stat
 
 
 **INCLUSIVIST IMPERATIVES**
-What, then, would an inclusivist advocate in the present? Firstly, a deep sensitivity to the language in which we speak of other Jews. The Jewish tradition attached the highest significance to speech. God spoke and the universe was: the world was created by words. Human beings, too, create or destroy social worlds with words. Language, for Judaism, is the medium of revelation. Indeed, the Targum translates the phrase in the second chapter of Genesis, “and man became a living soul,” as “and man became a speaking soul.”⁵⁴ on Gen. 2:7. For Jewish consciousness, words are life. In this context we can understand the rabbinic insistence that *lashon hara,* evil speech, is tantamount to the three cardinal sins of murder, immorality, and idolatry combined.⁵⁵ 7:3.
+What, then, would an inclusivist advocate in the present? Firstly, a deep sensitivity to the language in which we speak of other Jews. The Jewish tradition attached the highest significance to speech. God spoke and the universe was: the world was created by words. Human beings, too, create or destroy social worlds with words. Language, for Judaism, is the medium of revelation. Indeed, the Targum translates the phrase in the second chapter of Genesis, “and man became a living soul,” as “and man became a speaking soul.”⁵⁴ For Jewish consciousness, words are life. In this context we can understand the rabbinic insistence that *lashon hara,* evil speech, is tantamount to the three cardinal sins of murder, immorality, and idolatry combined.⁵⁵
 
 footnotes:
-⁵⁴ Targum Onkelos
-⁵⁵ Y. Pe’ah 1:1; Yad, De’ot
+⁵⁴ Targum Onkelos on Gen. 2:7.
+⁵⁵ Y. Pe’ah 1:1; Yad, De’ot 7:3.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 60
@@ -6099,12 +6094,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/60](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/60)
 
 
-We may not speak of other Jews except in the language of love and respect. Rabbinic tradition taught collective solidarity and the prophetic obligation to speak well (*lelamed zekhut*) of the congregation of Israel. When Moses declared of the Israelites, “They will not believe in me,” God, according to the Talmud, replied, “They are believers, the children of believers, but you ultimately will not believe.”⁵⁶ The Talmud states that when God said to Hosea, “Your children have sinned,” he should not have agreed, but instead should have said, “They are Your children, the children of your favoured ones.… Be compassionate to them.”⁵⁷ Rabbi Shimon bar Yochai taught: Even when a generation curses its father and does not bless its mother [when it rejects God and Jewish tradition], “slander not a servant to his master.”⁵⁸, 554–64. There is a covenantal obligation to search out and articulate the good in fellow Jews. To be sure, Jewish law recognizes exceptions to the rule against “evil speech.” Heresy is one. But the inclusivist, by insisting that non-believing Jews today are *tinokot shenishbu,* has ruled out this clause in almost all cases.
+We may not speak of other Jews except in the language of love and respect. Rabbinic tradition taught collective solidarity and the prophetic obligation to speak well (*lelamed zekhut*) of the congregation of Israel. When Moses declared of the Israelites, “They will not believe in me,” God, according to the Talmud, replied, “They are believers, the children of believers, but you ultimately will not believe.”⁵⁶ The Talmud states that when God said to Hosea, “Your children have sinned,” he should not have agreed, but instead should have said, “They are Your children, the children of your favoured ones.… Be compassionate to them.”⁵⁷ Rabbi Shimon bar Yochai taught: Even when a generation curses its father and does not bless its mother [when it rejects God and Jewish tradition], “slander not a servant to his master.”⁵⁸ There is a covenantal obligation to search out and articulate the good in fellow Jews. To be sure, Jewish law recognizes exceptions to the rule against “evil speech.” Heresy is one. But the inclusivist, by insisting that non-believing Jews today are *tinokot shenishbu,* has ruled out this clause in almost all cases.
 
 footnotes:
 ⁵⁶ Shabbat 97a; Exodus Rabbah 3:12.
 ⁵⁷ Pesachim 87a.
-⁵⁸ Ibid. 87b. See also Song of Songs Rabbah 1:6. On the general theme see Urbach, The Sages
+⁵⁸ Ibid. 87b. See also Song of Songs Rabbah 1:6. On the general theme see Urbach, The Sages, 554–64.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 61
@@ -6112,14 +6107,14 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/61](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/61)
 
 
-There is, admittedly, a biblical obligation to reprove wrongdoing.⁵⁹ But according to many authorities it does not apply when it is certain that reproof will not be heeded.⁶⁰, Shabbat 55a, s.v. *Ve’af al gav; Hagahot Maimoniyot* on Yad, *De’ot* 6, n. 3. According to talmudic principle it does not apply when a person, originally acting in ignorance, is likely to continue to transgress, now knowingly.⁶¹ There were mishnaic teachers who maintained that the whole institution of reproof was at times impossible to sustain. A generation might be unworthy: either it lacked the will to respond to criticism or it lacked individuals who could administer criticism persuasively.⁶² In any event, rules Maimonides, reproof must be delivered “gently and tenderly” and must not put the other person to shame.⁶³ 6:8. To be sure, there are circumstances in which, according to Maimonides, one is allowed to put others to shame. But this presumably only applies if there is reason to suppose that such a strategy will be effective in securing repentance. See the literature cited in Sacks, “Rabbinic Conceptions of Responsibility for Others,” 304–78.
+There is, admittedly, a biblical obligation to reprove wrongdoing.⁵⁹ But according to many authorities it does not apply when it is certain that reproof will not be heeded.⁶⁰ According to talmudic principle it does not apply when a person, originally acting in ignorance, is likely to continue to transgress, now knowingly.⁶¹ There were mishnaic teachers who maintained that the whole institution of reproof was at times impossible to sustain. A generation might be unworthy: either it lacked the will to respond to criticism or it lacked individuals who could administer criticism persuasively.⁶² In any event, rules Maimonides, reproof must be delivered “gently and tenderly” and must not put the other person to shame.⁶³
 
 footnotes:
 ⁵⁹ Lev. 19:17. On the subject generally see Jonathan Sacks, “Rabbinic Conceptions of Responsibility for Others: A Study of the Command of Rebuke and the Idea of Mutual Suretyship,” Ph.D. thesis (University of London, 1982).
-⁶⁰ Tosafot
+⁶⁰ Tosafot, Shabbat 55a, s.v. Ve’af al gav; Hagahot Maimoniyot on Yad, De’ot 6, n. 3.
 ⁶¹ Beitzah 30a, Shabbat 148b.
 ⁶² Arakhin 16b.
-⁶³ Yad, De’ot
+⁶³ Yad, De’ot 6:8. To be sure, there are circumstances in which, according to Maimonides, one is allowed to put others to shame. But this presumably only applies if there is reason to suppose that such a strategy will be effective in securing repentance. See the literature cited in Sacks, “Rabbinic Conceptions of Responsibility for Others,” 304–78.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 62
@@ -6127,12 +6122,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/62](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/62)
 
 
-Secondly, the inclusivist would not seek to use coercive means to bring Jews back to tradition. Admittedly, the halakhic system recognizes coercion. Maimonides speaks of the messianic king using it to enforce religious law.⁶⁴ 11:4. But its valid use implies underlying public assent. In the one passage in which the rabbis suggested that the commandments were given to Israel against their will (according to which God suspended Mount Sinai over the Israelites and told them that if they did not assent, they would die) Rav Acha bar Yaakov responded: “This constitutes a strong objection to the Torah.”⁶⁵ Rabbi Abraham Karelitz argued that at the present time coercive punishments would be seen by a secular population as unwarranted. They would therefore not improve but worsen the religious environment.⁶⁶ on *Yoreh De’ah* 2:16.
+Secondly, the inclusivist would not seek to use coercive means to bring Jews back to tradition. Admittedly, the halakhic system recognizes coercion. Maimonides speaks of the messianic king using it to enforce religious law.⁶⁴ But its valid use implies underlying public assent. In the one passage in which the rabbis suggested that the commandments were given to Israel against their will (according to which God suspended Mount Sinai over the Israelites and told them that if they did not assent, they would die) Rav Acha bar Yaakov responded: “This constitutes a strong objection to the Torah.”⁶⁵ Rabbi Abraham Karelitz argued that at the present time coercive punishments would be seen by a secular population as unwarranted. They would therefore not improve but worsen the religious environment.⁶⁶
 
 footnotes:
-⁶⁴ Yad, Melakhim
+⁶⁴ Yad, Melakhim 11:4.
 ⁶⁵ Shabbat 88b.
-⁶⁶ Chazon Ish
+⁶⁶ Chazon Ish on Yoreh De’ah 2:16.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 63
@@ -6140,14 +6135,14 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/63](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/63)
 
 
-In the Middle Ages, Gersonides contrasted Torah with the laws of the nations in that while the Torah invites assent, the laws of other faiths “do not conform to equity and wisdom...so that people only obey them because of compulsion, fear, and the threat of punishment and not because of their essence.”⁶⁷ In the nineteenth century Samson Raphael Hirsch welcomed an age of religious freedom.⁶⁸, Letter 18: “I rejoice that the scales hang free, held by God alone, and that only intellectual efforts mutually balance each other, but that no temporal power can interpose the sword to check the freedom of the swinging.” Hirsch believed that a free society would lead to the purification of religion. More recently, Rabbi Nachum Rabinovitch has argued that the sages “perceived in every reduction of the power of coercion a step forward in preparing the world for the Heavenly kingdom.” The whole thrust of Judaism is, he suggests, of a gradual society-wide education towards the uncoerced acceptance of halakhah.⁶⁹ (Ma’aleh Adumim: Ma’aliot, 1988), 8–42; for an abridged English trans. see “The Torah Way,” in Shubert Spero and Yitzchak Pessin (eds.), *Religious Zionism after Forty Years of Statehood* (Jerusalem: WZO, 1989), 277–308. The inclusivist, sensitive to these arguments, seeks to draw Jews back not by legislative or political means but by “words of peace”⁷⁰ 3:3. and “cords of love.”⁷¹ on *Yoreh De’ah* 2:16.
+In the Middle Ages, Gersonides contrasted Torah with the laws of the nations in that while the Torah invites assent, the laws of other faiths “do not conform to equity and wisdom...so that people only obey them because of compulsion, fear, and the threat of punishment and not because of their essence.”⁶⁷ In the nineteenth century Samson Raphael Hirsch welcomed an age of religious freedom.⁶⁸ More recently, Rabbi Nachum Rabinovitch has argued that the sages “perceived in every reduction of the power of coercion a step forward in preparing the world for the Heavenly kingdom.” The whole thrust of Judaism is, he suggests, of a gradual society-wide education towards the uncoerced acceptance of halakhah.⁶⁹ The inclusivist, sensitive to these arguments, seeks to draw Jews back not by legislative or political means but by “words of peace”⁷⁰ and “cords of love.”⁷¹
 
 footnotes:
 ⁶⁷ Gersonides on Isa. 42:1–4.
-⁶⁸ Hirsch, Nineteen Letters
-⁶⁹ Nachum Rabinovitch, “Darkhah shel Torah,” in B. Brenner, O. Kapach, and Z. Shimshoni (eds.), Ma’alei Asor
-⁷⁰ Yad, Mamrim
-⁷¹ Chazon Ish
+⁶⁸ Hirsch, Nineteen Letters, Letter 18: “I rejoice that the scales hang free, held by God alone, and that only intellectual efforts mutually balance each other, but that no temporal power can interpose the sword to check the freedom of the swinging.” Hirsch believed that a free society would lead to the purification of religion.
+⁶⁹ Nachum Rabinovitch, “Darkhah shel Torah,” in B. Brenner, O. Kapach, and Z. Shimshoni (eds.), Ma’alei Asor (Ma’aleh Adumim: Ma’aliot, 1988), 8–42; for an abridged English trans. see “The Torah Way,” in Shubert Spero and Yitzchak Pessin (eds.), Religious Zionism after Forty Years of Statehood (Jerusalem: WZO, 1989), 277–308.
+⁷⁰ Yad, Mamrim 3:3.
+⁷¹ Chazon Ish on Yoreh De’ah 2:16.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 64
@@ -6155,10 +6150,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/64](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/64)
 
 
-Thirdly, the inclusivist understands the supreme importance Judaism attaches to education. For it is through constant study that Torah is transformed from external law to internalized command. Knowing that Torah is a law not of nature but of revelation, he is aware that acceptance of it does not come naturally.⁷² (New York: Schocken, 1977), 167–74. God seeks not only the deed, but also the heart. But that means an informed heart and instructed emotion. The inclusivist recognizes that education must speak to the cultural situation of the student; as the Bible puts it, it must answer the questions asked by the child. He knows that “learning leads to doing,” that education is Judaism’s classic alternative to coercion, and that secular culture can only be confronted – as it was by the sages in Greek and Roman times – by an intensification of Jewish learning.
+Thirdly, the inclusivist understands the supreme importance Judaism attaches to education. For it is through constant study that Torah is transformed from external law to internalized command. Knowing that Torah is a law not of nature but of revelation, he is aware that acceptance of it does not come naturally.⁷² God seeks not only the deed, but also the heart. But that means an informed heart and instructed emotion. The inclusivist recognizes that education must speak to the cultural situation of the student; as the Bible puts it, it must answer the questions asked by the child. He knows that “learning leads to doing,” that education is Judaism’s classic alternative to coercion, and that secular culture can only be confronted – as it was by the sages in Greek and Roman times – by an intensification of Jewish learning.
 
 footnotes:
-⁷² See Cynthia Ozick, “On Living in the Gentile World,” in Nahum Glatzer (ed.), Modern Jewish Thought
+⁷² See Cynthia Ozick, “On Living in the Gentile World,” in Nahum Glatzer (ed.), Modern Jewish Thought (New York: Schocken, 1977), 167–74.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 65
@@ -6166,12 +6161,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/65](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/65)
 
 
-Above all, he believes that only through universal Jewish education can Jews satisfy the first requirement of a people: that its members share a language of discourse.⁷³, 130–61. He agrees with Alasdair MacIntyre’s statement: “An educated community can exist only where there is some large degree of shared background beliefs and attitudes, informed by widespread reading of a common body of texts which are accorded a canonical status within that particular community” and when there is also “an established tradition of interpretative understanding of how those texts are to be read and construed.”⁷⁴ (London: Institute of Education, 1987), 15–36. Throughout their dispersion Jews were linked by texts. Heine called the Torah the “portable fatherland” of the Jews. It was their shared territory, their central point of reference. Their arguments and speculations were all couched in the form of concentric commentaries to its words. Without the acquisition of a shared textual heritage it is difficult to see how Jews can begin to communicate as “one people with one language.”⁷⁵ (June 1990), 34–39; Paul Mendes-Flohr, *Divided Passions* (Detroit: Wayne State University Press, 1991), 413–23.
+Above all, he believes that only through universal Jewish education can Jews satisfy the first requirement of a people: that its members share a language of discourse.⁷³ He agrees with Alasdair MacIntyre’s statement: “An educated community can exist only where there is some large degree of shared background beliefs and attitudes, informed by widespread reading of a common body of texts which are accorded a canonical status within that particular community” and when there is also “an established tradition of interpretative understanding of how those texts are to be read and construed.”⁷⁴ Throughout their dispersion Jews were linked by texts. Heine called the Torah the “portable fatherland” of the Jews. It was their shared territory, their central point of reference. Their arguments and speculations were all couched in the form of concentric commentaries to its words. Without the acquisition of a shared textual heritage it is difficult to see how Jews can begin to communicate as “one people with one language.”⁷⁵
 
 footnotes:
-⁷³ See Hartman, “Halakhah as a Ground for Creating a Shared Spiritual Language,” in his Joy and Responsibility
-⁷⁴ Alasdair MacIntyre, “The Idea of an Educated Public,” in Graham Haydon (ed.), Education and Values
-⁷⁵ On the general state of Jewish literacy see Ruth Wisse, “The Hebrew Imperative,” Commentary
+⁷³ See Hartman, “Halakhah as a Ground for Creating a Shared Spiritual Language,” in his Joy and Responsibility, 130–61.
+⁷⁴ Alasdair MacIntyre, “The Idea of an Educated Public,” in Graham Haydon (ed.), Education and Values (London: Institute of Education, 1987), 15–36.
+⁷⁵ On the general state of Jewish literacy see Ruth Wisse, “The Hebrew Imperative,” Commentary (June 1990), 34–39; Paul Mendes-Flohr, Divided Passions (Detroit: Wayne State University Press, 1991), 413–23.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 66
@@ -6179,14 +6174,14 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/66](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/66)
 
 
-Fourthly, while not advocating halakhic change along the lines argued by Rabbi Chaim Hirschensohn or Eliezer Berkovits, the inclusivist seeks to apply halakhah to its widest possible constituency. To the extent that precedent and consensus allow, the inclusivist is mindful of the metahalakhic principles recorded in the Talmud: that Jewish law should, as far as possible, not be beyond the reach of the poor; that it should be sensitive to the needs and rights of women; and that it should not bar the way to religious return.⁷⁶ etc. He recalls one of Maimonides’ principles of rabbinic authority, that it be used “to bring the many back to religion or to save the many from stumbling in other transgressions.”⁷⁷ 2:4. Where judicial discretion is available, he uses it to “open the doors to those who wish to perform *mitzvot*,” ⁷⁸, 581*.* and to preempt Jews being driven away from Judaism (*tarbut ra’ah*). ⁷⁹, 1021–27. He seeks to create an environment in which Jews will bring their problems to halakhah rather than to some other system for solution, and he is mindful of Maimonides’ statement that “the ordinances of the Torah were meant to bring upon the world not vengeance, but mercy, loving-kindness, and peace.”⁸⁰ 2:3.
+Fourthly, while not advocating halakhic change along the lines argued by Rabbi Chaim Hirschensohn or Eliezer Berkovits, the inclusivist seeks to apply halakhah to its widest possible constituency. To the extent that precedent and consensus allow, the inclusivist is mindful of the metahalakhic principles recorded in the Talmud: that Jewish law should, as far as possible, not be beyond the reach of the poor; that it should be sensitive to the needs and rights of women; and that it should not bar the way to religious return.⁷⁶ He recalls one of Maimonides’ principles of rabbinic authority, that it be used “to bring the many back to religion or to save the many from stumbling in other transgressions.”⁷⁷ Where judicial discretion is available, he uses it to “open the doors to those who wish to perform *mitzvot*,” ⁷⁸ and to preempt Jews being driven away from Judaism (*tarbut ra’ah*). ⁷⁹ He seeks to create an environment in which Jews will bring their problems to halakhah rather than to some other system for solution, and he is mindful of Maimonides’ statement that “the ordinances of the Torah were meant to bring upon the world not vengeance, but mercy, loving-kindness, and peace.”⁸⁰
 
 footnotes:
-⁷⁶ I.e., the principles of hatorah chasah al mamonam shel Yisrael, hefsed merubah; mishum agunah; shakdu chakhamim al takanat benot Yisrael; takanat hashavim,
-⁷⁷ Yad, Mamrim
-⁷⁸ Rashba
-⁷⁹ See the summary of positions in Chajes, Kol Sifrei
-⁸⁰ Yad, Shabbat
+⁷⁶ I.e., the principles of hatorah chasah al mamonam shel Yisrael, hefsed merubah; mishum agunah; shakdu chakhamim al takanat benot Yisrael; takanat hashavim, etc.
+⁷⁷ Yad, Mamrim 2:4.
+⁷⁸ Rashba, 581.
+⁷⁹ See the summary of positions in Chajes, Kol Sifrei, 1021–27.
+⁸⁰ Yad, Shabbat 2:3.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 67
@@ -6194,12 +6189,12 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/67](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/67)
 
 
-Fifthly, the inclusivist seeks a nuanced understanding of secular and liberal Jews. He refuses a dualism that divides Jewry into unmixed categories of good and evil. He is aware that there are some authorities who maintain that even the good deeds of those who reject halakhah have no religious value.⁸¹, “the fulfilment of the commands does not require intention,” this applies only to the specific intention to fulfil a particular command (*kavanah peratit*). For an act to count as the fulfilment of a command, it must none the less be accompanied by the general intention (*kavanah kelalit*) which comes from religious belief. If this belief is lacking, the act lacks halakhic significance as religious behaviour. See Chajes, *Kol Sifrei*, 1012. A similar conclusion was arrived at independently by Rabbi Elchanan Wasserman (*Kovetz Ma’amarim*, 67). Wasserman invokes the halakhic category of *mitasek*, where the agent is unaware of the nature of his act, to characterize the religious behaviour of Jews who deny the fundamentals of faith. None the less, he interprets this as applying to heretics in the past, not to the Jews of today. In so doing, he relies on the general inclusivist argument that secular and liberal Jews are not to be judged as deliberate rebels but as unwitting (*shogeg*) or coerced (*anus*)⁸² products of their environment. Or he maintains the distinction argued by Rabbi Isaac Reines, that halakhic intent is required only for commands between man and God, not for those between man and man.⁸³ (Pietroków, 1913), 19.
+Fifthly, the inclusivist seeks a nuanced understanding of secular and liberal Jews. He refuses a dualism that divides Jewry into unmixed categories of good and evil. He is aware that there are some authorities who maintain that even the good deeds of those who reject halakhah have no religious value.⁸¹ None the less, he interprets this as applying to heretics in the past, not to the Jews of today. In so doing, he relies on the general inclusivist argument that secular and liberal Jews are not to be judged as deliberate rebels but as unwitting (*shogeg*) or coerced (*anus*)⁸² products of their environment. Or he maintains the distinction argued by Rabbi Isaac Reines, that halakhic intent is required only for commands between man and God, not for those between man and man.⁸³
 
 footnotes:
-⁸¹ Rabbi Zvi Hirsch Chajes argues that even though we have a rule that mitzvot ein tzerikhot kavanah
+⁸¹ Rabbi Zvi Hirsch Chajes argues that even though we have a rule that mitzvot ein tzerikhot kavanah, “the fulfilment of the commands does not require intention,” this applies only to the specific intention to fulfil a particular command (kavanah peratit). For an act to count as the fulfilment of a command, it must none the less be accompanied by the general intention (kavanah kelalit) which comes from religious belief. If this belief is lacking, the act lacks halakhic significance as religious behaviour. See Chajes, Kol Sifrei, 1012. A similar conclusion was arrived at independently by Rabbi Elchanan Wasserman (Kovetz Ma’amarim, 67). Wasserman invokes the halakhic category of mitasek, where the agent is unaware of the nature of his act, to characterize the religious behaviour of Jews who deny the fundamentals of faith.
 ⁸² See in this context Radbaz, 1258.
-⁸³ Isaac Reines, Shenei Hame’orot
+⁸³ Isaac Reines, Shenei Hame’orot (Pietroków, 1913), 19.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 68
@@ -6207,11 +6202,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/68](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/68)
 
 
-More strongly still, the inclusivist follows the argument of Maimonides in the *Epistle on Martyrdom.* There Maimonides invokes the talmudic principle that “the Holy One, blessed be he, does not withhold the reward of any creature”⁸⁴ to show that Jews who, under duress, convert to Islam still gain merit by performing Torah commandments. Maimonides cites aggadic texts which show that God recompenses the greatest wrongdoers – Esau, Ahab, Eglon, Nebuchadnezzar – for the smallest good deed they do. “If these well-known heretics were generously rewarded for the little good that they did, is it conceivable that God will not reward the Jews who despite the exigencies of forced conversion perform commandments secretly?” ⁸⁵, 23. Maimonides goes further. Even one who could escape religious persecution but chooses not to is still rewarded for his good deeds. “If he fulfils a precept, God will reward him doubly, because he acted for God only, and not to show off or be accepted as an observant individual.”⁸⁶
+More strongly still, the inclusivist follows the argument of Maimonides in the *Epistle on Martyrdom.* There Maimonides invokes the talmudic principle that “the Holy One, blessed be he, does not withhold the reward of any creature”⁸⁴ to show that Jews who, under duress, convert to Islam still gain merit by performing Torah commandments. Maimonides cites aggadic texts which show that God recompenses the greatest wrongdoers – Esau, Ahab, Eglon, Nebuchadnezzar – for the smallest good deed they do. “If these well-known heretics were generously rewarded for the little good that they did, is it conceivable that God will not reward the Jews who despite the exigencies of forced conversion perform commandments secretly?” ⁸⁵ Maimonides goes further. Even one who could escape religious persecution but chooses not to is still rewarded for his good deeds. “If he fulfils a precept, God will reward him doubly, because he acted for God only, and not to show off or be accepted as an observant individual.”⁸⁶
 
 footnotes:
 ⁸⁴ Pesachim 118a, Nazir 23b, Bava Kama 38b, Horayot 10b.
-⁸⁵ Trans. in Halkin, Crisis and Leadership
+⁸⁵ Trans. in Halkin, Crisis and Leadership, 23.
 ⁸⁶ Ibid., 33.
 
 
@@ -6220,11 +6215,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/69](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/69)
 
 
-With these principles in mind, the inclusivist shares the judgement of Rabbi Abraham Kook that secular Zionists and Israelis are engaged in fulfilling the command of “settling the land” which the sages and Nachmanides regarded as “equal to all the other commands combined.”⁸⁷ on. “Re’eh,” 80; Nachmanides, *Hasagot* on Maimonides, *Sefer Hamitzvot*, positive command 4; see also his commentary on Lev. 18:25. On Kook see Yaron, *Mishnato shel Harav Kook*, 231–84. He respects the fact that most Jews worldwide retain a high commitment to charity, another act to which the sages attached the highest value. To this he adds Maimonides’ comment that one who performs even a single precept, for its own sake and out of love, is promised a share in the world to come.⁸⁸, Makkot 3:17.
+With these principles in mind, the inclusivist shares the judgement of Rabbi Abraham Kook that secular Zionists and Israelis are engaged in fulfilling the command of “settling the land” which the sages and Nachmanides regarded as “equal to all the other commands combined.”⁸⁷ He respects the fact that most Jews worldwide retain a high commitment to charity, another act to which the sages attached the highest value. To this he adds Maimonides’ comment that one who performs even a single precept, for its own sake and out of love, is promised a share in the world to come.⁸⁸
 
 footnotes:
-⁸⁷ Sifre
-⁸⁸ Maimonides, Commentary on the Mishnah
+⁸⁷ Sifre on. “Re’eh,” 80; Nachmanides, Hasagot on Maimonides, Sefer Hamitzvot, positive command 4; see also his commentary on Lev. 18:25. On Kook see Yaron, Mishnato shel Harav Kook, 231–84.
+⁸⁸ Maimonides, Commentary on the Mishnah, Makkot 3:17.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 70
@@ -6232,10 +6227,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/70](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/70)
 
 
-The inclusivist attaches positive significance to the fact that liberal Judaisms have played their part in keeping alive for many Jews the values of Jewish identity, faith, and practice. These are not identity, faith, and practice as he understands them, but he recalls Maimonides’ ruling that even Christianity and Islam had served “to prepare the whole world to worship God with one accord” by spreading knowledge of the messianic age, the Torah, and the commandments, even though these were not as Judaism understood them.⁸⁹ 11. The passage is censored in standard printed editions. An English translation is given in Isidore Twersky (ed.), *A Maimonides Reader* (New York: Behrman House, 1972), 226–27. How much more does this apply to movements which have served to retain Jews within Jewry who might otherwise have drifted into another faith or no faith at all.
+The inclusivist attaches positive significance to the fact that liberal Judaisms have played their part in keeping alive for many Jews the values of Jewish identity, faith, and practice. These are not identity, faith, and practice as he understands them, but he recalls Maimonides’ ruling that even Christianity and Islam had served “to prepare the whole world to worship God with one accord” by spreading knowledge of the messianic age, the Torah, and the commandments, even though these were not as Judaism understood them.⁸⁹ How much more does this apply to movements which have served to retain Jews within Jewry who might otherwise have drifted into another faith or no faith at all.
 
 footnotes:
-⁸⁹ Yad, Melakhim
+⁸⁹ Yad, Melakhim 11. The passage is censored in standard printed editions. An English translation is given in Isidore Twersky (ed.), A Maimonides Reader (New York: Behrman House, 1972), 226–27.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 71
@@ -6251,10 +6246,10 @@ Sixthly, believing as he does in divine providence, the inclusivist strives to r
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/72](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/72)
 
 
-Each of these groups, while dissenting from tradition, none the less gave new life to some aspect of tradition. Secular Zionism reminded Jews that political activity, not only passivity, was part of Judaism. Indeed, Maimonides had written to the sages of Marseilles that Jerusalem had fallen because the Jews of the time neglected “the art of martial defence and government.”⁹⁰, 465. Other secularists and liberals revived the Hebrew language, the Jewish national idea, and the prophetic passion for social justice. Some strove to reach a new “hearing” of the biblical text. Others renewed interest in rabbinic aggadah and in medieval Jewish thought and poetry. Where such movements did not exist, Jews estranged from tradition either passively abandoned Judaism altogether or actively joined secular revolutionary causes.
+Each of these groups, while dissenting from tradition, none the less gave new life to some aspect of tradition. Secular Zionism reminded Jews that political activity, not only passivity, was part of Judaism. Indeed, Maimonides had written to the sages of Marseilles that Jerusalem had fallen because the Jews of the time neglected “the art of martial defence and government.”⁹⁰ Other secularists and liberals revived the Hebrew language, the Jewish national idea, and the prophetic passion for social justice. Some strove to reach a new “hearing” of the biblical text. Others renewed interest in rabbinic aggadah and in medieval Jewish thought and poetry. Where such movements did not exist, Jews estranged from tradition either passively abandoned Judaism altogether or actively joined secular revolutionary causes.
 
 footnotes:
-⁹⁰ English version in Twersky, A Maimonides Reader
+⁹⁰ English version in Twersky, A Maimonides Reader, 465.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 73
@@ -6262,10 +6257,10 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/73](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/73)
 
 
-Even on the most negative view, that the new forms of Jewishness hastened the flight from tradition, none the less they kept alive the future possibility of return. Nathan Glazer, an acute critic of the secularization of Jewish life, noted that the mere fact that Jews had remained Jews meant that “the Jewish religious tradition is not just a subject for scholars but is capable now and then of finding expression in life. And even if it finds no expression in one generation or another, the commitment to remain related to it still exists. Dead in one, two, or three generations, it may come to life in the fourth.”⁹¹, 2nd ed. (Chicago: University of Chicago Press, 1972), 144. Glazer wrote those words in 1957. Since then the religious return of thousands of children of the fourth generation has proved the accuracy of his insight. In short, even as the inclusivist is pained by the fragmentation of Jews and Judaism, he recognizes its part in the divine design. He says, with Rabbi Akiva, “This too was for good.”⁹² In retrospect, halakhic Judaism might say to its opponents what the biblical Joseph said to his brothers: “You intended to harm me, but God intended it for good to accomplish what is now being done, the saving of many lives.”⁹³
+Even on the most negative view, that the new forms of Jewishness hastened the flight from tradition, none the less they kept alive the future possibility of return. Nathan Glazer, an acute critic of the secularization of Jewish life, noted that the mere fact that Jews had remained Jews meant that “the Jewish religious tradition is not just a subject for scholars but is capable now and then of finding expression in life. And even if it finds no expression in one generation or another, the commitment to remain related to it still exists. Dead in one, two, or three generations, it may come to life in the fourth.”⁹¹ Glazer wrote those words in 1957. Since then the religious return of thousands of children of the fourth generation has proved the accuracy of his insight. In short, even as the inclusivist is pained by the fragmentation of Jews and Judaism, he recognizes its part in the divine design. He says, with Rabbi Akiva, “This too was for good.”⁹² In retrospect, halakhic Judaism might say to its opponents what the biblical Joseph said to his brothers: “You intended to harm me, but God intended it for good to accomplish what is now being done, the saving of many lives.”⁹³
 
 footnotes:
-⁹¹ Nathan Glazer, American Judaism
+⁹¹ Nathan Glazer, American Judaism, 2nd ed. (Chicago: University of Chicago Press, 1972), 144.
 ⁹² Berakhot 60b–61a.
 ⁹³ Gen. 50:20.
 
@@ -6315,11 +6310,11 @@ But he recalls with pain that during the same period the great inclusivists were
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/79](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/79)
 
 
-While respecting the deep integrity and halakhic provenance of such a view, the inclusivist defends his own position. He is obeying one of Judaism’s most famous imperatives, Hillel’s advice to “love peace, pursue peace, love people and bring them close to Torah.” He recalls Maimonides’ responsum on the Karaites, where he rules that one should behave towards them with respect, humility, honesty, and peace so long as they do not speak disrespectfully of Israel’s past and present sages.⁹⁴ ed. J. Blau (Jerusalem: Mekitze Nirdamim, 1958), 449. He heeds Maimonides’ statement that “it is not right to alienate, scorn, and hate people who desecrate the Sabbath. It is our duty to befriend them and encourage them to fulfil the commandments.⁹⁵, end.
+While respecting the deep integrity and halakhic provenance of such a view, the inclusivist defends his own position. He is obeying one of Judaism’s most famous imperatives, Hillel’s advice to “love peace, pursue peace, love people and bring them close to Torah.” He recalls Maimonides’ responsum on the Karaites, where he rules that one should behave towards them with respect, humility, honesty, and peace so long as they do not speak disrespectfully of Israel’s past and present sages.⁹⁴ He heeds Maimonides’ statement that “it is not right to alienate, scorn, and hate people who desecrate the Sabbath. It is our duty to befriend them and encourage them to fulfil the commandments.⁹⁵
 
 footnotes:
-⁹⁴ Maimonides, Responsa,
-⁹⁵ Maimonides, Epistle on Martyrdom
+⁹⁴ Maimonides, Responsa, ed. J. Blau (Jerusalem: Mekitze Nirdamim, 1958), 449.
+⁹⁵ Maimonides, Epistle on Martyrdom, end.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 80
@@ -6327,11 +6322,11 @@ footnotes:
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/80](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/80)
 
 
-The inclusivist adds that, historically, the fears of contagion by association proved unjustified. The Hasidic movement did not break with halakhah. The Judaisms of Rabbis Hildesheimer, Reines, Kook, and others did not degenerate into secularism or reform. Indeed, in an instructive responsum, the fifteenth-century halakhist Rabbi Elijah Mizrachi ruled that one should allow Karaites to enter Jewish schools. Despite the fact that he had forbidden Jews to marry Karaites, Mizrachi insisted that their admission to the academies raised standards even among the Jewish students, and that the misplaced zeal which had led rabbis to exclude them had had a catastrophic effect on both sides.⁹⁶ 57. I am indebted for this reference to Nachum Rabinovitch, “Kol Yisrael Arevin Zeh Bazeh” – a superlative example, incidentally, of halakhic inclusivism. That view surely applies today. Rabbi Yechiel Weinberg requested those opposed to efforts to draw marginal Jews back to Judaism to recall that those who engaged in such efforts were also driven by the same love and reverence for Torah.⁹⁷, iii, 93, end. It is that effort of understanding that the inclusivist calls for from his Orthodox critics. He does not ask exclusivists to become inclusivists. He merely asks them not to destroy what he is labouring to build.
+The inclusivist adds that, historically, the fears of contagion by association proved unjustified. The Hasidic movement did not break with halakhah. The Judaisms of Rabbis Hildesheimer, Reines, Kook, and others did not degenerate into secularism or reform. Indeed, in an instructive responsum, the fifteenth-century halakhist Rabbi Elijah Mizrachi ruled that one should allow Karaites to enter Jewish schools. Despite the fact that he had forbidden Jews to marry Karaites, Mizrachi insisted that their admission to the academies raised standards even among the Jewish students, and that the misplaced zeal which had led rabbis to exclude them had had a catastrophic effect on both sides.⁹⁶ That view surely applies today. Rabbi Yechiel Weinberg requested those opposed to efforts to draw marginal Jews back to Judaism to recall that those who engaged in such efforts were also driven by the same love and reverence for Torah.⁹⁷ It is that effort of understanding that the inclusivist calls for from his Orthodox critics. He does not ask exclusivists to become inclusivists. He merely asks them not to destroy what he is labouring to build.
 
 footnotes:
-⁹⁶ Rabbi Elijah Mizrachi, Responsa,
-⁹⁷ Seridei Esh
+⁹⁶ Rabbi Elijah Mizrachi, Responsa, 57. I am indebted for this reference to Nachum Rabinovitch, “Kol Yisrael Arevin Zeh Bazeh” – a superlative example, incidentally, of halakhic inclusivism.
+⁹⁷ Seridei Esh, iii, 93, end.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 81
@@ -6347,10 +6342,10 @@ Ninthly, the inclusivist calls on all Jews to respect the sanctity of the Jewish
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/82](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/82)
 
 
-Each Jew must know this: that those others of his people with whom he disagrees carry with them the indivisible history of generations of Jews who survived the slings and arrows of outrageous fortune and yet chose to remain Jews. Every Jew is heir to a succession of tragedies and deliverances, trials and affirmations, unparalleled by any other nation. The Talmud rules that we must rise in respect for age, whether the elderly is wise or unwise, because the mere personal accumulation of history accords dignity to its possessor.⁹⁸ 6:9. That, metaphorically if not halakhically, applies to the Jewish people as a whole. Every Jew today who, after the tragedy of the Holocaust, the attacks on the State of Israel, and the ravages of assimilation, chooses to stay a Jew and have Jewish children is making a momentous affirmation that may not be dishonoured. Even if we must sometimes reject the beliefs and deeds of an individual Jew, none the less he or she is a fragment of the *shekhinah*, the divine presence which dwells in the midst of Jews wherever and whatever they are. For the inclusivist believes with perfect faith that the covenant binds all Jews to one another, and that a Jew who remains attached to the chosen people cannot be unchosen.
+Each Jew must know this: that those others of his people with whom he disagrees carry with them the indivisible history of generations of Jews who survived the slings and arrows of outrageous fortune and yet chose to remain Jews. Every Jew is heir to a succession of tragedies and deliverances, trials and affirmations, unparalleled by any other nation. The Talmud rules that we must rise in respect for age, whether the elderly is wise or unwise, because the mere personal accumulation of history accords dignity to its possessor.⁹⁸ That, metaphorically if not halakhically, applies to the Jewish people as a whole. Every Jew today who, after the tragedy of the Holocaust, the attacks on the State of Israel, and the ravages of assimilation, chooses to stay a Jew and have Jewish children is making a momentous affirmation that may not be dishonoured. Even if we must sometimes reject the beliefs and deeds of an individual Jew, none the less he or she is a fragment of the *shekhinah*, the divine presence which dwells in the midst of Jews wherever and whatever they are. For the inclusivist believes with perfect faith that the covenant binds all Jews to one another, and that a Jew who remains attached to the chosen people cannot be unchosen.
 
 footnotes:
-⁹⁸ Kiddushin 33a; Yad, Talmud Torah
+⁹⁸ Kiddushin 33a; Yad, Talmud Torah 6:9.
 
 
 ###### One People? Tradition, Modernity, and Jewish Unity, Chapter 9; The Future of a People 83
@@ -6382,10 +6377,10 @@ And yet, among many Jews of all kinds there is a genuine desire for unity even i
 [https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/86](https://torahapp.org/share/book/One%20People%3F%20Tradition%2C%20Modernity%2C%20and%20Jewish%20Unity/s/Chapter%209%3B%20The%20Future%20of%20a%20People/r/86)
 
 
-The primal scene of Jewish history is of the Israelites in the wilderness, fractious, rebellious, engaged in endless diversions, yet none the less slowly journeying towards the fulfilment of the covenantal promise. No image seems to me more descriptive of contemporary Jewry. There is no agreement on the route. But unmistakably, Jews are returning: some to a faith, others to a way of life, some to a place, others to a sense of peoplehood. For eighteen hundred years of dispersion, Jews prayed for freedom, the ingathering of exiles, the restoration of sovereignty, and the rebuilding of Jerusalem. Today they have them. If faith implies anything – faith in God, or the Jewish people, or the covenant that binds one to the other as a “kingdom of priests and a holy nation” – it implies this: that Jews having come thus far will not now disintegrate, so advanced along the journey which Abraham began nearly four thousand years ago. The inclusivist faith is that Jews, divided by where they stand, are united by what they are travelling towards,⁹⁹, 112–18. Leibowitz argues persuasively that Jewish unity is not a fact but a task of Torah. the destination which alone gives meaning to Jewish history: the promised union of Torah, the Jewish people, the land of Israel, and God.
+The primal scene of Jewish history is of the Israelites in the wilderness, fractious, rebellious, engaged in endless diversions, yet none the less slowly journeying towards the fulfilment of the covenantal promise. No image seems to me more descriptive of contemporary Jewry. There is no agreement on the route. But unmistakably, Jews are returning: some to a faith, others to a way of life, some to a place, others to a sense of peoplehood. For eighteen hundred years of dispersion, Jews prayed for freedom, the ingathering of exiles, the restoration of sovereignty, and the rebuilding of Jerusalem. Today they have them. If faith implies anything – faith in God, or the Jewish people, or the covenant that binds one to the other as a “kingdom of priests and a holy nation” – it implies this: that Jews having come thus far will not now disintegrate, so advanced along the journey which Abraham began nearly four thousand years ago. The inclusivist faith is that Jews, divided by where they stand, are united by what they are travelling towards,⁹⁹ the destination which alone gives meaning to Jewish history: the promised union of Torah, the Jewish people, the land of Israel, and God.
 
 footnotes:
-⁹⁹ See Yeshayahu Leibowitz, Emunah, Historiah, Ve’arakhim
+⁹⁹ See Yeshayahu Leibowitz, Emunah, Historiah, Ve’arakhim, 112–18. Leibowitz argues persuasively that Jewish unity is not a fact but a task of Torah.
 
 
 

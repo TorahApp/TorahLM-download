@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Teshuvot Maharshal, Lublin, 1574 (Segments: 473, License: Public Domain)
 
-Version (En): Sefaria Responsa Anthology (Segments: 432)
+Version (En): The Responsa of Solomon Luria, by Simon Hurwitz, N.Y., 1938; Sefaria Responsa Anthology (Segments: 432)
 
 
 ## Teshuva 1
@@ -1526,7 +1526,7 @@ Meshullam II
 Moses I 
 Jekuthiel I 
 Kalonymus I 
-Moses ha-Zaken II¹; Moses emigrated to Germany with King Charles in 1089, from Lucca, Italy.
+Moses ha-Zaken II¹
 Hananeel Ithiel II Kalonymus II Jekuthiel of Speyer II 
 Meshullam ha-Gadol III 
 Elijah ha-Zaken¹⁷ 
@@ -1568,7 +1568,7 @@ The brothers of Eliezer of Metz were Meir, and David of Wurzburg. The latter's s
 Their contemporaries were Joel ben Isaac ha-Levi and Eliezer ben Joel ha-Levi.
 
 footnotes:
-¹ Author of Emat Noroteka
+¹ Author of Emat Noroteka; Moses emigrated to Germany with King Charles in 1089, from Lucca, Italy.
 ¹⁷ Author of Azharot Emet Yehegeh Hiki.
 ¹⁸ Author of Azharot Atah Hinhaltah
 ¹⁹ Not lineal descendant.

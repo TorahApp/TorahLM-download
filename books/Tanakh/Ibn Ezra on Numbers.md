@@ -32,13 +32,13 @@ Version (En): Ibn Ezra's commentary on the Pentateuch, tran. and annot. by H. No
 **בשם** אשר פקודי רום ותחת חבר. החל לפרש על הפשט ספר וידבר **במדבר סיני.** להודיע כי לא עלה משה אל הר סיני אחר היות הכבוד באהל מועד:
 
 
-In the name of God who counted those numbered above¹. and below;²I begin to explain according to the plain meaningthe Torah portion which begins with *va-yedabber*.³ (spoke). IN THE WILDERNESS. This verse⁴. informs us that Moses did not go up to Mount Sinai⁵ since God’s glory was now present in the tent of meeting.⁶
+In the name of God who counted those numbered above¹ and below;²I begin to explain according to the plain meaningthe Torah portion which begins with *va-yedabber*.³ IN THE WILDERNESS. This verse⁴ informs us that Moses did not go up to Mount Sinai⁵ since God’s glory was now present in the tent of meeting.⁶
 
 footnotes:
-¹ The stars. See Ps. 147:4, He counteth the number of the stars
+¹ The stars. See Ps. 147:4, He counteth the number of the stars.
 ² Israel.
-³ The Book of Numbers begins with the word va-yedabber
-⁴ Which states that the Lord spoke unto Moses in the wilderness of Sinai, in the tent of meeting
+³ The Book of Numbers begins with the word va-yedabber (spoke).
+⁴ Which states that the Lord spoke unto Moses in the wilderness of Sinai, in the tent of meeting.
 ⁵ For revelation.
 ⁶ Otherwise, what follows would have been told to Moses on Mount Sinai.
 
@@ -51,10 +51,10 @@ footnotes:
 **באחד לחדש השני.** לתקן את הדגלים ואיך יסעו ואיך יחנו בעבור המקדש כי בעשרים לחדש השני נסעו:
 
 
-ON THE FIRST DAY OF THE SECOND MONTH. To tell him to arrange the standards and to instruct him how the Israelites were to journey and how they were to camp with reference to the tabernacle,⁷ (with reference to the tabernacle) to *be’evre ha-mishkan* (on the sides of the tabernacle). for they journeyed on the twentieth day of the second month.⁸
+ON THE FIRST DAY OF THE SECOND MONTH. To tell him to arrange the standards and to instruct him how the Israelites were to journey and how they were to camp with reference to the tabernacle,⁷ for they journeyed on the twentieth day of the second month.⁸
 
 footnotes:
-⁷ Filwarg suggests emending ba’avur ha-mishkan
+⁷ Filwarg suggests emending ba’avur ha-mishkan (with reference to the tabernacle) to be’evre ha-mishkan (on the sides of the tabernacle).
 ⁸ Hence it was necessary to inform Moses of these things prior to their journey.
 
 
@@ -69,10 +69,10 @@ footnotes:
 **שאו את ראש.** כמו כי תשא ושם מפורש:
 
 
-TAKE YE THE SUM. *Se’u et rosh bene yisra’el* (take ye the sum of all the congregation of the children of Israel) is similar to *ki tissa et rosh bene yisra’el* (when thou takest the sum of the children of Israel) (Ex. 30:12). I have explained its meaning there.⁹ literally means: when you lift up the head. One who takes a census writes the particulars after the sum, which he writes at the top of the page. Thus when Scripture speaks of raising up the head, it means take up the sum.
+TAKE YE THE SUM. *Se’u et rosh bene yisra’el* (take ye the sum of all the congregation of the children of Israel) is similar to *ki tissa et rosh bene yisra’el* (when thou takest the sum of the children of Israel) (Ex. 30:12). I have explained its meaning there.⁹
 
 footnotes:
-⁹ See I.E. on Exodus, (Vol. 2, p. 631). I.E. explains that ki tissa et rosh
+⁹ See I.E. on Exodus, (Vol. 2, p. 631). I.E. explains that ki tissa et rosh literally means: when you lift up the head. One who takes a census writes the particulars after the sum, which he writes at the top of the page. Thus when Scripture speaks of raising up the head, it means take up the sum.
 
 
 ###### Ibn Ezra on Numbers 1:2:2
@@ -83,10 +83,10 @@ footnotes:
 **לבית אבותם.** כי משפחת האם אינה קרואה משפחה:
 
 
-BY THEIR FAMILIES BY THEIR FATHER’S HOUSES. For pedigree is not determined by the mother.¹⁰ with *by their fathers’ houses*.
+BY THEIR FAMILIES BY THEIR FATHER’S HOUSES. For pedigree is not determined by the mother.¹⁰
 
 footnotes:
-¹⁰ Hence Scripture qualified by their families
+¹⁰ Hence Scripture qualified by their families with by their fathers’ houses.
 
 
 ###### Ibn Ezra on Numbers 1:2:3
@@ -97,10 +97,10 @@ footnotes:
 **לגלגלותם.** פירשתיו:
 
 
-BY THEIR POLLS. I have already explained the meaning of *gulgelotam* (their polls).¹¹ (their polls) literally means their skulls. In his short commentary (S.C.) on Exodus, I.E. explains that the word *gulgolet* means a head. The head is so called because it is round. Compare, *galgal* (wheel, i.e., a round object). See I.E. on Ex. 16:16 (S.C.).
+BY THEIR POLLS. I have already explained the meaning of *gulgelotam* (their polls).¹¹
 
 footnotes:
-¹¹ The word gulgelotam
+¹¹ The word gulgelotam (their polls) literally means their skulls. In his short commentary (S.C.) on Exodus, I.E. explains that the word gulgolet means a head. The head is so called because it is round. Compare, galgal (wheel, i.e., a round object). See I.E. on Ex. 16:16 (S.C.).
 
 
 
@@ -131,10 +131,10 @@ footnotes:
 **איש ראש.** דרך קצרה והראוי להיות איש איש:
 
 
-EVERY ONE HEAD OF HIS FATHERS’ HOUSE. *Ish rosh le-vet avotav* (every one head of his fathers’ house) is an abridged phrase. The text should have read, *ish ish rosh le-vet avotav* (every one head of his fathers’ house).¹³ (a man of every tribe). Hence, in keeping with the rules of parallelism, the second part of the verse should read, *ish ish rosh le-vet avotav hu*) (every one head of his father’s house).
+EVERY ONE HEAD OF HIS FATHERS’ HOUSE. *Ish rosh le-vet avotav* (every one head of his fathers’ house) is an abridged phrase. The text should have read, *ish ish rosh le-vet avotav* (every one head of his fathers’ house).¹³
 
 footnotes:
-¹³ The first part of the verse reads, ish ish la-matteh
+¹³ The first part of the verse reads, ish ish la-matteh (a man of every tribe). Hence, in keeping with the rules of parallelism, the second part of the verse should read, ish ish rosh le-vet avotav hu) (every one head of his father’s house).
 
 
 
@@ -219,10 +219,10 @@ footnotes:
 **ראשי אלפי ישראל.** כל אחד ראש על כל אלפי השבט כי יש שר לאלף:
 
 
-THEY WERE THE HEADS OF THE THOUSANDS OF ISRAEL. Each one was a leader over all the thousands that comprised a tribe, for there was also a chief over one thousand.²⁷ (chief). See Ex. 18:21, *sarei alafim* (rulers over thousands). Also see I Sam. 17:8, *sar ha-elef* (the captain of their thousand). Each one listed in verses 5-15 was the head of all the captains of the thousands of their respective tribes.
+THEY WERE THE HEADS OF THE THOUSANDS OF ISRAEL. Each one was a leader over all the thousands that comprised a tribe, for there was also a chief over one thousand.²⁷
 
 footnotes:
-²⁷ The tribes were divided into units of thousands. Each of these units was headed by a sar
+²⁷ The tribes were divided into units of thousands. Each of these units was headed by a sar (chief). See Ex. 18:21, sarei alafim (rulers over thousands). Also see I Sam. 17:8, sar ha-elef (the captain of their thousand). Each one listed in verses 5-15 was the head of all the captains of the thousands of their respective tribes.
 
 
 
@@ -261,11 +261,11 @@ THAT ARE POINTED OUT BY NAME. *Nikkevu* means that are pointed out. Compare, *yi
 **ויתילדו.** בקשו מתי נולדו בעבור חשבון כ' שנה אז נכתבו תולדתם:
 
 
-AND THEY DECLARED THEIR PEDIGREES. They were asked for their birth dates,²⁸ (and they declared their pedigrees). I.E. translates this as: they gave their birth dates. for only those from twenty and above were to be counted. Their progeny were then recorded.²⁹. 38 reads, “Or, their progeny were recorded.” According to this interpretation, *va-yityalledu* means: and they declared their children.
+AND THEY DECLARED THEIR PEDIGREES. They were asked for their birth dates,²⁸ for only those from twenty and above were to be counted. Their progeny were then recorded.²⁹
 
 footnotes:
-²⁸ The Biblical text reads, va-yityalledu
-²⁹ See verse 2. Vat. Ebr
+²⁸ The Biblical text reads, va-yityalledu (and they declared their pedigrees). I.E. translates this as: they gave their birth dates.
+²⁹ See verse 2. Vat. Ebr. 38 reads, “Or, their progeny were recorded.” According to this interpretation, va-yityalledu means: and they declared their children.
 
 
 
@@ -279,10 +279,10 @@ footnotes:
 **ויפקדם.** משה שהוא העיקר והחל מראובן כי הוא הבכור ואחריו שמעון הנולד אחריו ואחריו גד בכור שפחת לאה והנה דגל ראובן ואחר כך דגל יהודה ואחר כך דגל אפרים ואחר כך דגל דן והחונים על כל דגל ודגל כאשר הם בחנוכת המזבח ודע כי אחר שהיו כל השבטים שנים עשר שיצא לוי והיו ליוסף בנים שנים ורוחות העולם ארבע הנה לכל רוח שלשה והנה יש ללאה חמשה בנים יחסר האחד ויהיו לה שני דגלים השלימו הדגל עם בכור שפחתה ושמוהו עם דגל ראובן שהוא גם בכור והדגל השני ליהודה והחונים עליו אחיו הקטנים ממנו ולרחל דגל בפני עצמה ואפרים מקום יוסף הוא קודם מנשה כדברי יעקב והדגל הרביעי לשפחת רחל שהוא הבכור שלה ואחריו אשר ואם הוא קטן בשנים מנפתלי בעבור היות הדגל לבן שפחת רחל שם זאת המעלה לבן שפחת לאה ואם תסתכל היטב אז תדע כי הראש הוא הדרום והזנב הוא הצפון ולא אוכל לפרש על כן ראובן בדרום כי הוא הראש ודן בצפון ודע כי לא היו גבורים בשבטים כשבט יהודה הנמשל לגור אריה וכשבט דן הנמשל כן בדברי משה על כן היו הם בראשונה ובאחרונה. והזכיר לגלגלותם בראובן גם בשמעון להורות על האחרים כי הכתוב אחז דרך קצרה:
 
 
-SO DID HE NUMBER THEM. The reference is to Moses,³⁰ (so did he count them) is in the singular. Hence I.E.’s comment. who was the most important.³¹ Scripture begins³² with Reuben,³³ as he was the first-born. Simeon is next³⁴ because he was born after Reuben. Gad the first-born of Leah’s handmaid,³⁵ follows. We thus have Reuben’s standard.³⁶ Next³⁷ comes the standard of Judah,³⁸ followed by the standard of Ephraim³⁹ and the standard of Dan.⁴⁰ Those who camped around each standard did so in the same manner in which they offered the sacrifices dedicating the altar. Note, there were twelve tribes,⁴¹ for Levi was not counted and Joseph’s two sons were. Now the world has four sides.⁴² Behold, three tribes camped on each one of the four sides.⁴³ Now Leah had five sons,⁴⁴ for one of her six sons⁴⁵ was not counted. She had two standards.⁴⁶ They [Moses and Aaron] completed one of her standards⁴⁷ with [Gad] the first-born of her handmaid.⁴⁸ They placed Gad with the standard of Reuben, who was also a first-born. Judah made up the second standard [of Leah]. His younger brothers camped with him.⁴⁹ Rachel had a standard of her own.⁵⁰ Ephraim was in place of Joseph. He preceded Manasseh, in keeping with the words of Jacob.⁵¹ The fourth standard was that of Rachel’s handmaid. It was led by [Dan] her first-born.⁵² Asher followed⁵³ even though he was younger than Naphtali.⁵⁴ The son of Leah’s handmaid⁵⁵ was so honored because the standard belonged to Rachel’s handmaid.⁵⁶ If you look carefully into things, you will know that the south is the head and the north the tail.⁵⁷ I cannot explain the aforementioned.⁵⁸ Reuben was therefore placed in the south⁵⁹ because he was the head.⁶⁰ Dan was placed in the north.⁶¹ Observe, there was no one among the tribes comparable in might to Judah, who was compared to a lion’s whelp (Gen. 49:9),⁶² and to the tribe of Dan, who is likewise compared to a lion by Moses.⁶³ These tribes were thus first and last.⁶⁴ Scripture mentions *by their polls* (le-gulgelotam) with regard to Reuben⁶⁵ and also with regard to Simeon⁶⁶ to show that it was the same case with the other tribes,⁶⁷ for Scripture was being brief.
+SO DID HE NUMBER THEM. The reference is to Moses,³⁰ who was the most important.³¹ Scripture begins³² with Reuben,³³ as he was the first-born. Simeon is next³⁴ because he was born after Reuben. Gad the first-born of Leah’s handmaid,³⁵ follows. We thus have Reuben’s standard.³⁶ Next³⁷ comes the standard of Judah,³⁸ followed by the standard of Ephraim³⁹ and the standard of Dan.⁴⁰ Those who camped around each standard did so in the same manner in which they offered the sacrifices dedicating the altar. Note, there were twelve tribes,⁴¹ for Levi was not counted and Joseph’s two sons were. Now the world has four sides.⁴² Behold, three tribes camped on each one of the four sides.⁴³ Now Leah had five sons,⁴⁴ for one of her six sons⁴⁵ was not counted. She had two standards.⁴⁶ They [Moses and Aaron] completed one of her standards⁴⁷ with [Gad] the first-born of her handmaid.⁴⁸ They placed Gad with the standard of Reuben, who was also a first-born. Judah made up the second standard [of Leah]. His younger brothers camped with him.⁴⁹ Rachel had a standard of her own.⁵⁰ Ephraim was in place of Joseph. He preceded Manasseh, in keeping with the words of Jacob.⁵¹ The fourth standard was that of Rachel’s handmaid. It was led by [Dan] her first-born.⁵² Asher followed⁵³ even though he was younger than Naphtali.⁵⁴ The son of Leah’s handmaid⁵⁵ was so honored because the standard belonged to Rachel’s handmaid.⁵⁶ If you look carefully into things, you will know that the south is the head and the north the tail.⁵⁷ I cannot explain the aforementioned.⁵⁸ Reuben was therefore placed in the south⁵⁹ because he was the head.⁶⁰ Dan was placed in the north.⁶¹ Observe, there was no one among the tribes comparable in might to Judah, who was compared to a lion’s whelp (Gen. 49:9),⁶² and to the tribe of Dan, who is likewise compared to a lion by Moses.⁶³ These tribes were thus first and last.⁶⁴ Scripture mentions *by their polls* (le-gulgelotam) with regard to Reuben⁶⁵ and also with regard to Simeon⁶⁶ to show that it was the same case with the other tribes,⁶⁷ for Scripture was being brief.
 
 footnotes:
-³⁰ Va-yifkedem
+³⁰ Va-yifkedem (so did he count them) is in the singular. Hence I.E.’s comment.
 ³¹ Actually Aaron and the heads of the tribes also participated in counting the people (see verse 44). However, Scripture here mentions only Moses, because he was the most important.
 ³² The count.
 ³³ Verse 20.
@@ -352,10 +352,10 @@ footnotes:
 **התפקדו.** משני בנינים. כי הוא בנין התפעל ועם בנין שלא נקרא שם פועלו:
 
 
-WERE NOT NUMBERED AMONG THEM. The word *hotpakdu* (were not numbered) is of two forms. It is both a *hitpa’el* and a *hofal*.⁷¹ and *tav* placed in front of the root is the sign of the *hitpa’el*. The *kamatz katan* placed beneath the *heh* is the sign of the *hofal*.
+WERE NOT NUMBERED AMONG THEM. The word *hotpakdu* (were not numbered) is of two forms. It is both a *hitpa’el* and a *hofal*.⁷¹
 
 footnotes:
-⁷¹ The heh
+⁷¹ The heh and tav placed in front of the root is the sign of the hitpa’el. The kamatz katan placed beneath the heh is the sign of the hofal.
 
 
 
@@ -383,10 +383,10 @@ footnotes:
 **ואת ראשם לא תשא.** כללם כאשר פירשתי:
 
 
-NEITHER SHALT THOU TAKE THE SUM OF THEM. Their total number, as I have explained.⁷³ (neither shalt thou take the sum of them). This literally means *neither shalt thou lift up their heads*. I.E. earlier noted that *to lift up the head* means to write the total sum at the top of a page. See I.E.’s comment on verse 2.
+NEITHER SHALT THOU TAKE THE SUM OF THEM. Their total number, as I have explained.⁷³
 
 footnotes:
-⁷³ Scriptures reads, ve-et rosham lo tissa
+⁷³ Scriptures reads, ve-et rosham lo tissa (neither shalt thou take the sum of them). This literally means neither shalt thou lift up their heads. I.E. earlier noted that to lift up the head means to write the total sum at the top of a page. See I.E.’s comment on verse 2.
 
 
 
@@ -414,10 +414,10 @@ footnotes:
 **משכן העדת.** הוא אהל מועד והמשכן לארון ששם העדות:
 
 
-THE TABERNACLE OF THE TESTIMONY. The reference is to the tent of meeting and the tabernacle of the ark, which contains the testimony.⁷⁵) (Weiser). *Vat. Ebr*. 38 reads: The tabernacle of testimony refers to the ark wherein the testimonies are (that is, the tablets on which the ten commandments were written).
+THE TABERNACLE OF THE TESTIMONY. The reference is to the tent of meeting and the tabernacle of the ark, which contains the testimony.⁷⁵
 
 footnotes:
-⁷⁵ The tent of meeting was called the tabernacle of testimony because it served as a tabernacle for the ark, which contained the tables of testimony (luchot ha-edut
+⁷⁵ The tent of meeting was called the tabernacle of testimony because it served as a tabernacle for the ark, which contained the tables of testimony (luchot ha-edut) (Weiser). Vat. Ebr. 38 reads: The tabernacle of testimony refers to the ark wherein the testimonies are (that is, the tablets on which the ten commandments were written).
 
 
 ###### Ibn Ezra on Numbers 1:50:3
@@ -428,10 +428,10 @@ footnotes:
 **ועל כל כליו.** כמנורה והשלחן והמזבחות:
 
 
-AND OVER ALL THE FURNITURE⁷⁶, which means articles, utensils, or vessels. This is the way I.E. interprets the term. THEREOF. Such as the menorah, the table, and the altars.
+AND OVER ALL THE FURNITURE⁷⁶ THEREOF. Such as the menorah, the table, and the altars.
 
 footnotes:
-⁷⁶ The Hebrew reads kelim
+⁷⁶ The Hebrew reads kelim, which means articles, utensils, or vessels. This is the way I.E. interprets the term.
 
 
 ###### Ibn Ezra on Numbers 1:50:4
@@ -481,10 +481,10 @@ AND WHEN THE TABERNACLE SETTETH FORWARD, THE LEVITES SHALL TAKE IT DOWN. They sh
 **והזר.** מבני לוי ואם הוא ישראל **יומת** ובית דין ימיתוהו:
 
 
-AND THE COMMON MAN.⁷⁸ is a stranger. Hence I.E.’s interpretation. A person who is not a Levite, even if he is an Israelite. SHALL BE PUT TO DEATH. A law court shall put him to death.
+AND THE COMMON MAN.⁷⁸ A person who is not a Levite, even if he is an Israelite. SHALL BE PUT TO DEATH. A law court shall put him to death.
 
 footnotes:
-⁷⁸ The literal meaning of zar
+⁷⁸ The literal meaning of zar is a stranger. Hence I.E.’s interpretation.
 
 
 
@@ -498,10 +498,10 @@ footnotes:
 וטעם **וחנו בני ישראל.** כשיחנו בני ישראל:
 
 
-[AND THE CHILDREN OF ISRAEL SHALL PITCH.] Its meaning is, “when” the children of Israel shall pitch.⁷⁹. However, the command to set up standards had not yet been given. Hence I.E.’s interpretation
+[AND THE CHILDREN OF ISRAEL SHALL PITCH.] Its meaning is, “when” the children of Israel shall pitch.⁷⁹
 
 footnotes:
-⁷⁹ The verse reads, And the children of Israel shall pitch…every man with his own standard
+⁷⁹ The verse reads, And the children of Israel shall pitch…every man with his own standard. However, the command to set up standards had not yet been given. Hence I.E.’s interpretation
 
 
 ###### Ibn Ezra on Numbers 1:52:2
@@ -512,10 +512,10 @@ footnotes:
 **איש על מחנהו.** הטעם כל שבט:
 
 
-EVERY MAN WITH HIS OWN CAMP. The meaning of every man is each tribe.⁸⁰ in our verse is each and every man.
+EVERY MAN WITH HIS OWN CAMP. The meaning of every man is each tribe.⁸⁰
 
 footnotes:
-⁸⁰ According to I.E. the meaning of ish
+⁸⁰ According to I.E. the meaning of ish in our verse is each and every man.
 
 
 ###### Ibn Ezra on Numbers 1:52:3
@@ -540,11 +540,11 @@ footnotes:
 **והלוים יחנו סביב.** פי' הכתוב למעלה למה יחנו סביב שלא יקרב אל המשכן אחד מעדת בני ישראל וימות וזה טעם ולא יהיה קצף כעוזא שנגע בארון ושם כתוב ויחר אף ה' בעוזא:
 
 
-BUT THE LEVITES SHALL PITCH ROUND ABOUT THE TABERNACLE OF TESTIMONY. Our verse explains why the earlier verse⁸¹ stated that the Levites were to encamp round about the tabernacle:⁸² (v. 50). Our verse explains why the earlier verse stated that the Levites were to encamp round about the tabernacle.” so that no one from the congregation of Israel should draw close to the tabernacle and die. This is the meaning of *that there be no wrath upon…the children of Israel*, as there was in the case of Uzzah, who touched the ark.
+BUT THE LEVITES SHALL PITCH ROUND ABOUT THE TABERNACLE OF TESTIMONY. Our verse explains why the earlier verse⁸¹ stated that the Levites were to encamp round about the tabernacle:⁸² so that no one from the congregation of Israel should draw close to the tabernacle and die. This is the meaning of *that there be no wrath upon…the children of Israel*, as there was in the case of Uzzah, who touched the ark.
 
 footnotes:
 ⁸¹ Verse 50.
-⁸² Krinsky’s edition of I.E. reads, “The explanation of and shall encamp round about
+⁸² Krinsky’s edition of I.E. reads, “The explanation of and shall encamp round about (v. 50). Our verse explains why the earlier verse stated that the Levites were to encamp round about the tabernacle.”
 
 
 ###### Ibn Ezra on Numbers 1:53:2
@@ -555,14 +555,14 @@ footnotes:
 וטעם **על עדת בני ישראל.** אחד מעדתם וכן ויקבר בערי גלעד עיר בן אתונות ורבים כמוהם:
 
 
-Scripture there states, *And the anger of the Lord was kindled against Uzzah* (II Sam. 6:7). The meaning of *upon the congregation of the children of Israel* is, upon anyone from the children of Israel.⁸³ It is similar to *and was buried in the cities of Gilead*⁸⁴ (Jud. 12:7)⁸⁵, for Jephthah was not buried in all the cities of Gilead. and *Even upon a colt the foal of asses*⁸⁶ (Zech. 9:9).⁸⁷. There are many such cases.
+Scripture there states, *And the anger of the Lord was kindled against Uzzah* (II Sam. 6:7). The meaning of *upon the congregation of the children of Israel* is, upon anyone from the children of Israel.⁸³ It is similar to *and was buried in the cities of Gilead*⁸⁴ (Jud. 12:7)⁸⁵ and *Even upon a colt the foal of asses*⁸⁶ (Zech. 9:9).⁸⁷ There are many such cases.
 
 footnotes:
 ⁸³ For God would not punish all of Israel for the acts of one person.
 ⁸⁴ Translated literally.
-⁸⁵ The meaning of which is, And was buried in one of the cities of Gilead
+⁸⁵ The meaning of which is, And was buried in one of the cities of Gilead, for Jephthah was not buried in all the cities of Gilead.
 ⁸⁶ Translated literally.
-⁸⁷ Its meaning is, Even upon a colt the foal of an ass
+⁸⁷ Its meaning is, Even upon a colt the foal of an ass.
 
 
 ###### Ibn Ezra on Numbers 1:53:3
@@ -622,11 +622,11 @@ footnotes:
 **באתת.** סימנים היו בכל דגל ודגל וקדמונינו אמרו שהיה בדגל ראובן צורת אדם מכח דרש דודאים ובדגל יהודה צורת אריה כי בו המשילו יעקב ובדגל אפרים צורת שור מטעם בכור שור ובדגל דן צורת נשר עד שידמו לכרובים שראה יחזקאל הנביא:
 
 
-ACCORDING TO THE ENSIGNS. There were signs upon each and every standard. The ancients³ said that the banner of Reuben had the form of a person on it.⁴ 2:6. Their statement is based on a midrashic interpretation concerning the mandrakes found by Reuben.⁵ The ancients also tell us that there was an image of a lion on the standard of Judah, for Jacob had compared Judah to a lion.⁶ They also tell us that the banner of Ephraim⁷ had the image of an ox upon it, in keeping with the verse, *His firstling bullock* (Deut. 33:17). The flag of Dan had the image of an eagle. Thus the banners were similar to the cherubim which the prophet Ezekiel saw.⁸
+ACCORDING TO THE ENSIGNS. There were signs upon each and every standard. The ancients³ said that the banner of Reuben had the form of a person on it.⁴ Their statement is based on a midrashic interpretation concerning the mandrakes found by Reuben.⁵ The ancients also tell us that there was an image of a lion on the standard of Judah, for Jacob had compared Judah to a lion.⁶ They also tell us that the banner of Ephraim⁷ had the image of an ox upon it, in keeping with the verse, *His firstling bullock* (Deut. 33:17). The flag of Dan had the image of an eagle. Thus the banners were similar to the cherubim which the prophet Ezekiel saw.⁸
 
 footnotes:
 ³ The Talmudic sages.
-⁴ See Ba-Midbar Rabbah
+⁴ See Ba-Midbar Rabbah 2:6.
 ⁵ The mandrakes have the appearance of a person. See I.E. on Gen. 30:14.
 ⁶ See Gen. 49:9.
 ⁷ The son of Joseph.
@@ -641,10 +641,10 @@ footnotes:
 **מנגד.** רחוק:
 
 
-A GOOD WAY OFF. The word *mi-neged* means a good way off.⁹ literally means opposite. Hence I.E.’s comment.
+A GOOD WAY OFF. The word *mi-neged* means a good way off.⁹
 
 footnotes:
-⁹ The word neged
+⁹ The word neged literally means opposite. Hence I.E.’s comment.
 
 
 
@@ -658,10 +658,10 @@ footnotes:
 **קדמה מזרחה.** תחלת מזרח:
 
 
-ON THE EAST SIDE TOWARD THE SUNRISING. The beginning of the east.¹⁰. This literally means toward the east. According to I.E., *kedemah mizrachah* is a technical term for the beginning of the east, i.e., northeast. See I.E. on Ex. 27:9 and the notes thereto (Vol. 2, pp. 581-2).
+ON THE EAST SIDE TOWARD THE SUNRISING. The beginning of the east.¹⁰
 
 footnotes:
-¹⁰ Our verse reads, kedemah mizrachah
+¹⁰ Our verse reads, kedemah mizrachah. This literally means toward the east. According to I.E., kedemah mizrachah is a technical term for the beginning of the east, i.e., northeast. See I.E. on Ex. 27:9 and the notes thereto (Vol. 2, pp. 581-2).
 
 
 
@@ -675,11 +675,11 @@ footnotes:
 **ופקודיהם.** או ופקודיו. אין הפרש ביניהם:
 
 
-AND HIS HOST (*U-FEKUDEHEM*). Scripture could have read *u-fekudav* (and his host).¹¹ There is no difference between the two terms.¹² literally means and their host. *U-fekudav* means and his host. I.E. indicates that Scripture employs the singular for the plural, as the Bible uses collective nouns.
+AND HIS HOST (*U-FEKUDEHEM*). Scripture could have read *u-fekudav* (and his host).¹¹ There is no difference between the two terms.¹²
 
 footnotes:
 ¹¹ As it does in verse 8.
-¹² U-fekudehem
+¹² U-fekudehem literally means and their host. U-fekudav means and his host. I.E. indicates that Scripture employs the singular for the plural, as the Bible uses collective nouns.
 
 
 
@@ -693,10 +693,10 @@ footnotes:
 **והחונים עליו.** כמו עמו והם אחריו וקודם השלישי:
 
 
-AND THOSE THAT PITCH NEXT UNTO HIM. *Ve-hachonim alav* means those that pitch with him.¹³ literally means on him. Thus the literal meaning of *ve-hachonim alav* (and those that pitch next unto him) is, and those that pitch upon him. Hence I.E.’s comment that *alav* means with him. Issachar was behind Judah and in front of Zebulun who was third.
+AND THOSE THAT PITCH NEXT UNTO HIM. *Ve-hachonim alav* means those that pitch with him.¹³ Issachar was behind Judah and in front of Zebulun who was third.
 
 footnotes:
-¹³ Alav
+¹³ Alav literally means on him. Thus the literal meaning of ve-hachonim alav (and those that pitch next unto him) is, and those that pitch upon him. Hence I.E.’s comment that alav means with him.
 
 
 
@@ -710,10 +710,10 @@ footnotes:
 **ראשונה יסעו.** הם יסעו בתחלה:
 
 
-THEY SHALL SET FORTH FIRST. The meaning of *rishonah yissa’u* is, they shall set forth first.¹⁴ should be read as if written *ba-rishonah yissa’u*. (Krinsky).
+THEY SHALL SET FORTH FIRST. The meaning of *rishonah yissa’u* is, they shall set forth first.¹⁴
 
 footnotes:
-¹⁴ In other words, rishonah yissa’u
+¹⁴ In other words, rishonah yissa’u should be read as if written ba-rishonah yissa’u. (Krinsky).
 
 
 
@@ -774,10 +774,10 @@ footnotes:
 **כאשר יחנו כן יסעו.** שב אל המחנות שהם ישראל לא אל מחנה הלוים כי יחנה דגל יהודה למזרח כי הגרשוני שהוא למערב המקדש ומררי בצפון יחדו יסעו:
 
 
-AS THEY ENCAMP, SO SHALL THEY SET FORWARD. The reference is to *the camps*, which refers to the camp of the Israelites. It¹⁹. does not refer to the camp of the Levites. The Gershonites, who pitched on the west²⁰ of the sanctuary, and the Merarites on the north²¹ journeyed together,²² after the camp of Judah who pitched on the east.²³
+AS THEY ENCAMP, SO SHALL THEY SET FORWARD. The reference is to *the camps*, which refers to the camp of the Israelites. It¹⁹ does not refer to the camp of the Levites. The Gershonites, who pitched on the west²⁰ of the sanctuary, and the Merarites on the north²¹ journeyed together,²² after the camp of Judah who pitched on the east.²³
 
 footnotes:
-¹⁹ As they set encamp, so shall they set forward
+¹⁹ As they set encamp, so shall they set forward.
 ²⁰ Num. 3:23.
 ²¹ Num. 3:35.
 ²² Num. 10:17. Unlike the way they camped.
@@ -792,11 +792,11 @@ footnotes:
 **על ידו.** פאה ומקום וכן יד הירדן ויד תהיה לך:
 
 
-EVERY MAN IN HIS PLACE. The meaning of *al yado* (in his place) is, in his corner and place.²⁴ literally means his hand. Hence I.E.’s comment. The same applies to *yad ha-yarden* (by the side of the Jordan) (Num. 13:29) and *ve-yad tiheyah lekha* (and thou shalt have a paddle) (Deut. 23:13).²⁵, literally hand, is to be rendered as place in both of these verses.
+EVERY MAN IN HIS PLACE. The meaning of *al yado* (in his place) is, in his corner and place.²⁴ The same applies to *yad ha-yarden* (by the side of the Jordan) (Num. 13:29) and *ve-yad tiheyah lekha* (and thou shalt have a paddle) (Deut. 23:13).²⁵
 
 footnotes:
-²⁴ The word yado
-²⁵ The word yad
+²⁴ The word yado literally means his hand. Hence I.E.’s comment.
+²⁵ The word yad, literally hand, is to be rendered as place in both of these verses.
 
 
 
@@ -885,10 +885,10 @@ footnotes:
 **המשחים.** בשמן המשחה. שהיו כהנים גדולים:
 
 
-THE PRIESTS THAT WERE ANOINTED. With the anointing oil, for they were high priests.⁸) gave the sons of Aaron the status of high priests.
+THE PRIESTS THAT WERE ANOINTED. With the anointing oil, for they were high priests.⁸
 
 footnotes:
-⁸ Being anointed with the anointing oil (shemen ha-mishkhah
+⁸ Being anointed with the anointing oil (shemen ha-mishkhah) gave the sons of Aaron the status of high priests.
 
 
 ###### Ibn Ezra on Numbers 3:3:2
@@ -899,10 +899,10 @@ footnotes:
 ולא הניחו בנים גדולים או קטנים על כן חסר ממספר הלוים כי הגדולים יתכן שיולידו:
 
 
-[AND THEY HAD NO CHILDREN.]⁹ appears in verse 4, but I.E. comments upon it here. They did not leave behind any grown or small children. Therefore the Levites were lacking in number,¹⁰ for it is possible for the grown children to beget children.¹¹
+[AND THEY HAD NO CHILDREN.]⁹ They did not leave behind any grown or small children. Therefore the Levites were lacking in number,¹⁰ for it is possible for the grown children to beget children.¹¹
 
 footnotes:
-⁹ And they had no children
+⁹ And they had no children appears in verse 4, but I.E. comments upon it here.
 ¹⁰ For the other tribes increased in number from the first census. The tribe of Levi did not do so due to the loss of Nadab and Abihu.
 ¹¹ Hence Scripture tells us that Nadab and Abihu did not have any.
 
@@ -918,10 +918,10 @@ footnotes:
 **על פני.** פירשתיו:
 
 
-IN THE PRESENCE OF. I have previously explained the meaning of *al pene* (in the presence of).¹² means in the presence of. The literal meaning of *al pene* is, upon the face of.
+IN THE PRESENCE OF. I have previously explained the meaning of *al pene* (in the presence of).¹²
 
 footnotes:
-¹² See I.E. on Gen. 11:28 (Vol. 1, p. 146). There I.E. explains that al pene
+¹² See I.E. on Gen. 11:28 (Vol. 1, p. 146). There I.E. explains that al pene means in the presence of. The literal meaning of al pene is, upon the face of.
 
 
 
@@ -935,11 +935,11 @@ footnotes:
 **לפני אהרן הכהן.** שהוא נגיד השבט. ופירוש והעמדת הוא ושרתו וכן חי ה' אשר עמדתי לפניו:
 
 
-BEFORE AARON THE PRIEST. Who was the prince of the tribe. The meaning of *ve-ha’amadt* (and set them)¹³ is, *that they may minister. As the Lord liveth, before whom I stand* (amadti) (II Kings 5:16) is similar.¹⁴.
+BEFORE AARON THE PRIEST. Who was the prince of the tribe. The meaning of *ve-ha’amadt* (and set them)¹³ is, *that they may minister. As the Lord liveth, before whom I stand* (amadti) (II Kings 5:16) is similar.¹⁴
 
 footnotes:
 ¹³ Literally, and stand them up.
-¹⁴ Its meaning is, As the Lord liveth, before whom I minister
+¹⁴ Its meaning is, As the Lord liveth, before whom I minister.
 
 
 
@@ -981,10 +981,10 @@ AND THE CHARGE OF THE CHILDREN OF ISRAEL. They will make sure that an Israelite 
 **נתונים.** לעולם או הם ובניהם העובדים תחתם:
 
 
-THEY ARE WHOLLY GIVEN UNTO HIM. Forever. Or to them and their descendants who take their place.¹⁵ (wholly given). This literally means, given given. I.E.’s first interpretation is that the repetition of the tern *netunim* indicates forever. His second interpretation is that the first *netunim* refers to them, and the second to their children.
+THEY ARE WHOLLY GIVEN UNTO HIM. Forever. Or to them and their descendants who take their place.¹⁵
 
 footnotes:
-¹⁵ The Hebrew reads, netunim netunim
+¹⁵ The Hebrew reads, netunim netunim (wholly given). This literally means, given given. I.E.’s first interpretation is that the repetition of the tern netunim indicates forever. His second interpretation is that the first netunim refers to them, and the second to their children.
 
 
 ###### Ibn Ezra on Numbers 3:9:2
@@ -1020,10 +1020,10 @@ FROM THE CHILDREN OF ISRAEL. To be separated from the children of Israel.
 **ואת אהרן ואת בניו.** ובכלל בניו בני בניו תפקדם לתת פקודה לכל אחד והם ישמרו את כהנתם שלא יבואו לידי פסולות:
 
 
-AND THOU SHALT APPOINT AARON AND HIS SONS. *His sons* includes the sons of his sons. The meaning of *and thou shalt appoint* (tifkod) is, you shall appoint each one of them.¹⁶ can meant to count. Hence I.E.’s comment. The meaning of *that they may keep their priesthood* is that they not do anything that will disqualify them from being priests.
+AND THOU SHALT APPOINT AARON AND HIS SONS. *His sons* includes the sons of his sons. The meaning of *and thou shalt appoint* (tifkod) is, you shall appoint each one of them.¹⁶ The meaning of *that they may keep their priesthood* is that they not do anything that will disqualify them from being priests.
 
 footnotes:
-¹⁶ Tifkod
+¹⁶ Tifkod can meant to count. Hence I.E.’s comment.
 
 
 ###### Ibn Ezra on Numbers 3:10:2
@@ -1138,10 +1138,10 @@ footnotes:
 **מבן חדש ומעלה.** עד שוב המחבר' או על קרוב מהמקום הראשון זה אל זה והמשכיל יבין:
 
 
-FROM A MONTH OLD AND UPWARD. Until the sun and moon are once again in conjunction,²⁷) (Rabbi Joseph Tov Elem). or until the moon returns to its approximate place of departure²⁸ and its original position and its present place are near each other.²⁹ The intelligent person will understand this.³⁰
+FROM A MONTH OLD AND UPWARD. Until the sun and moon are once again in conjunction,²⁷ or until the moon returns to its approximate place of departure²⁸ and its original position and its present place are near each other.²⁹ The intelligent person will understand this.³⁰
 
 footnotes:
-²⁷ If the child was born on the New Moon (rosh chodesh
+²⁷ If the child was born on the New Moon (rosh chodesh) (Rabbi Joseph Tov Elem).
 ²⁸ If the child was born at any other time of the month.
 ²⁹ For when a child is not born on a New Moon, it is very difficult to visually determine when he is exactly a month old.
 ³⁰ That a complete lunar cycle has astrological significance.
@@ -1192,11 +1192,11 @@ footnotes:
 **אחרי המשכן.** כמו אחורי וכן אחור וקדם:
 
 
-BEHIND THE TABERNACLE. *Achare* (behind) means the same as *achore* (behind).³³ literally means after. Thus *achare ha-mishkan* literally means after the tabernacle. Hence I.E.’s comment. Compare, *achor va-kedem* (behind and before) (Ps. 139:5).³⁴ means behind, for *kedem* means front.
+BEHIND THE TABERNACLE. *Achare* (behind) means the same as *achore* (behind).³³ Compare, *achor va-kedem* (behind and before) (Ps. 139:5).³⁴
 
 footnotes:
-³³ Achare
-³⁴ We thus see that the word achor
+³³ Achare literally means after. Thus achare ha-mishkan literally means after the tabernacle. Hence I.E.’s comment.
+³⁴ We thus see that the word achor means behind, for kedem means front.
 
 
 ###### Ibn Ezra on Numbers 3:23:2
@@ -1207,10 +1207,10 @@ footnotes:
 **ימה.** בעבור שהוא הים הגדול הספרדי בארץ ישראל לפאת מערב:
 
 
-WESTWARD. The term employed for westward is *yamah* because the great Spanish sea³⁵. lies west of the Land of Israel.
+WESTWARD. The term employed for westward is *yamah* because the great Spanish sea³⁵ lies west of the Land of Israel.
 
 footnotes:
-³⁵ The Mediterranean. The Hebrew word for sea is yam
+³⁵ The Mediterranean. The Hebrew word for sea is yam.
 
 
 
@@ -1325,10 +1325,10 @@ footnotes:
 **משמרת הקדש.** הוא הארון ונקרא קדש כנגד המשכן כאשר פירשתי:
 
 
-KEEPERS OF THE CHARGE OF THE HOLY.⁴². J.P.S. renders it as the sanctuary. The reference is to the ark. The ark, as I have previously explained,⁴³ is referred to as the holy, in contrast to the tabernacle.
+KEEPERS OF THE CHARGE OF THE HOLY.⁴² The reference is to the ark. The ark, as I have previously explained,⁴³ is referred to as the holy, in contrast to the tabernacle.
 
 footnotes:
-⁴² Hebrew, ha-kodesh
+⁴² Hebrew, ha-kodesh. J.P.S. renders it as the sanctuary.
 ⁴³ See I.E. on Lev. 6:23.
 
 
@@ -1343,14 +1343,14 @@ footnotes:
 **תימנה.** ובעבור שבני קהת נכבדים מכל בני לוי הושם קהת בימין כי הוא נכבד מהשמאל ומהאחור ואין אחר מזרח נכבד ממנו ובעבור שהיה גרשון בכור לוי יש לו מעלה גדולה על מררי כי הוא נושא את הקדש כנגד משא מררי על כן חנה גרשון במערב כמו דגל אפרים ומררי בצפון כדגל דן שהוא בכור השפחה והנה הקהתים מצד דגל ראובן על כן התחבר קרח עם דתן ואבירם ועוד אפרשנו:
 
 
-SOUTHWARD. Kohath was placed at the right⁴⁴ because he was the most important of all the sons of Levi, and the right is more important than the left⁴⁵ or the back.⁴⁶ There is no side, with the exception of the east,⁴⁷ more important. Gershon had an advantage over Merari, for Gershon was the first-born of Levi. Hence he carried that which was holy,⁴⁸ that is above it. See Num. 4:25. in contrast to what Merari carried.⁴⁹ Gershon⁵⁰ therefore camped on the west,⁵¹ like the standard of Ephraim.⁵² Merari camped on the north⁵³ like Dan,⁵⁴ who was the son of the handmaid. Now the Kohathites camped next to the banner of Reuben. Korah⁵⁵ therefore joined with Dathan and Abiram.⁵⁶ I will explain this later.
+SOUTHWARD. Kohath was placed at the right⁴⁴ because he was the most important of all the sons of Levi, and the right is more important than the left⁴⁵ or the back.⁴⁶ There is no side, with the exception of the east,⁴⁷ more important. Gershon had an advantage over Merari, for Gershon was the first-born of Levi. Hence he carried that which was holy,⁴⁸ in contrast to what Merari carried.⁴⁹ Gershon⁵⁰ therefore camped on the west,⁵¹ like the standard of Ephraim.⁵² Merari camped on the north⁵³ like Dan,⁵⁴ who was the son of the handmaid. Now the Kohathites camped next to the banner of Reuben. Korah⁵⁵ therefore joined with Dathan and Abiram.⁵⁶ I will explain this later.
 
 footnotes:
 ⁴⁴ The south when one faces east.
 ⁴⁵ The north when one faces east.
 ⁴⁶ The west.
 ⁴⁷ Where Moses and Aaron encamped.
-⁴⁸ Gershon carried the covering of the tabernacle, the tent of meeting, its covering, and the covering of tachash
+⁴⁸ Gershon carried the covering of the tabernacle, the tent of meeting, its covering, and the covering of tachash that is above it. See Num. 4:25.
 ⁴⁹ For the burden of Merari, see verse 36.
 ⁵⁰ The first-born of Levi.
 ⁵¹ Verse 23.
@@ -1414,12 +1414,12 @@ AND ALL THAT PERTAINETH TO THE SERVICE THEREOF. Its cords.
 **ונשיא נשיאי הלוי.** שהם שלשה גם מלת נשיאי הלוי מושכת עצמה ואחרת עמה כמו לא רבים יחכמו וכן הוא נשיאי פקודת שומרי משמרת הקודש והטעם כי אלו שלשה פקידים על השומרים שהם הלוים:
 
 
-PRINCE OF THE PRINCES OF THE LEVITES. There were three princes of Levi.⁵⁹ The term *nesi’e* (princes) in the phrase *nesi’e ha-levi* (princes of Levi) applies to the word *levi* and also to another word.⁶⁰ (having the oversight of) in the second part of our verse. It is like the word *lo* (not) in *It is not the great that are wise* (Job 32:9).⁶¹. According to I.E. the word *lo* is carried over to the second half of the sentence, which is to interpreted, and the aged do not (*lo*) discern judgment. The second part of our verse is to be interpreted as if written *the princes having the oversight of them that keep the charge of the sanctuary*.⁶² Its meaning is that these three princes had oversight over the keepers of the charge of the sanctuary, who were Levites.
+PRINCE OF THE PRINCES OF THE LEVITES. There were three princes of Levi.⁵⁹ The term *nesi’e* (princes) in the phrase *nesi’e ha-levi* (princes of Levi) applies to the word *levi* and also to another word.⁶⁰ It is like the word *lo* (not) in *It is not the great that are wise* (Job 32:9).⁶¹ The second part of our verse is to be interpreted as if written *the princes having the oversight of them that keep the charge of the sanctuary*.⁶² Its meaning is that these three princes had oversight over the keepers of the charge of the sanctuary, who were Levites.
 
 footnotes:
 ⁵⁹ See verses 24, 30, and 35.
-⁶⁰ It also applies to the word pekudat
-⁶¹ The second part of Job 32:9 literally reads, and the aged discern judgment
+⁶⁰ It also applies to the word pekudat (having the oversight of) in the second part of our verse.
+⁶¹ The second part of Job 32:9 literally reads, and the aged discern judgment. According to I.E. the word lo is carried over to the second half of the sentence, which is to interpreted, and the aged do not (lo) discern judgment.
 ⁶² I.E. interprets our verse as if written, Eleazar the son of Aaron the priest being prince of the princes of the Levites, the princes having the oversight of them that keep the charge of the sanctuary.
 
 
@@ -1451,10 +1451,10 @@ footnotes:
 **קדמה מזרחה.** הוא מזרחה שמש במקום התחברות העגלות והנה במזרח אהל משה ואהל אהרן ואהל בניו ובני בניו וכל ביתם:
 
 
-EASTWARD…TOWARD THE SUNRISING. *Mizrachah* means toward the sunrising. It refers to the place where the circles⁶⁴ (wagons). *Vat. Ebr*. 38 reads, *agulot* (circles). It isn’t clear what I.E. is referring to. Meijler suggests that the reference is to where the heaven and earth appear to touch, i.e., the horizon. For other interpretations, see Weiser and Krinsky. come together. Observe, the tent of Moses, the tent of Aaron, and the tent of his children and his children’s children and all their entire households were in the east.⁶⁵
+EASTWARD…TOWARD THE SUNRISING. *Mizrachah* means toward the sunrising. It refers to the place where the circles⁶⁴ come together. Observe, the tent of Moses, the tent of Aaron, and the tent of his children and his children’s children and all their entire households were in the east.⁶⁵
 
 footnotes:
-⁶⁴ Hebrew, agalot
+⁶⁴ Hebrew, agalot (wagons). Vat. Ebr. 38 reads, agulot (circles). It isn’t clear what I.E. is referring to. Meijler suggests that the reference is to where the heaven and earth appear to touch, i.e., the horizon. For other interpretations, see Weiser and Krinsky.
 ⁶⁵ The east is the most important side. See I.E. on verse 47.
 
 
@@ -1483,13 +1483,13 @@ footnotes:
 **שנים ועשרים אלף.** מכלל וכשאתה מחבר הפרטים תמצא שיותירו שלש מאות ויש אומרים כי הכתוב אחז דרך קצרה להזכיר האלפים ועזב המאות וזה לא יתכן בעבור מספר העודפים שהם פחותים משלש מאות והאמת דברי הקבלה אין בכור מפקיע בכור ויהיה פירוש הפסוק כל פקודי הלוים חוץ מהבכורים. ויהודה הפרסי דקדק להביא ראיה מהמספר כי בכורי הלוים הם חלק משלשה ושבעים מלוים וכשאתה לוקח במספר הזה מפקודי ישראל ואחר כן תקח כמספר פקודי הלוים הבאים לצבא כנגד פקודי הלוים מבן חדש יהיו קרובים ולא אמר כלום כי ישראל נפקדו מבן עשרים שנה ואין קצב אחרת והלוים נפקדו מבן שלשים ועד בן חמישים ויש ביניהם הפרש גדול רק נסמוך על דברי הקבלה:
 
 
-WERE TWENTY AND TWO THOUSAND. In all. When you add up the figures you will find that they come to three hundred above the figure given in Scripture.⁶⁷ Some say that Scripture is being brief and mentions only the thousands and neglects the hundreds.⁶⁸ However, this cannot be the case. Scripture mentions less than three hundred over and above a round number.⁶⁹ The truth is in accordance with tradition which states that a first-born does not free a first-born.⁷⁰ 4a. In other words, there were 300 first-born who were Levites. These 300 did not free Israelites from the necessity of redemption, because they had to free themselves. The meaning of our verse thus is, all that were numbered of the Levites with the exception of the first-born [were twenty and two thousand]. Judah the Persian⁷¹ calculated to prove, from the number that the first-born of the Levites were one seventy-third of the Levites.⁷² He went on to say that if you divide the number of Israelites⁷³ by seventy-three,⁷⁴ and take the number of Levites who came to serve in the tabernacle⁷⁵ rather than the number of Levites age one month and above,⁷⁶ then the number will be close.⁷⁷ However, all this is nothing. The Israelites were counted from twenty and above. No other fixed unit was used.⁷⁸ However, the Levites were counted from twenty to fifty. There is a large difference between them.⁷⁹ We will rely only on tradition.⁸⁰
+WERE TWENTY AND TWO THOUSAND. In all. When you add up the figures you will find that they come to three hundred above the figure given in Scripture.⁶⁷ Some say that Scripture is being brief and mentions only the thousands and neglects the hundreds.⁶⁸ However, this cannot be the case. Scripture mentions less than three hundred over and above a round number.⁶⁹ The truth is in accordance with tradition which states that a first-born does not free a first-born.⁷⁰ The meaning of our verse thus is, all that were numbered of the Levites with the exception of the first-born [were twenty and two thousand]. Judah the Persian⁷¹ calculated to prove, from the number that the first-born of the Levites were one seventy-third of the Levites.⁷² He went on to say that if you divide the number of Israelites⁷³ by seventy-three,⁷⁴ and take the number of Levites who came to serve in the tabernacle⁷⁵ rather than the number of Levites age one month and above,⁷⁶ then the number will be close.⁷⁷ However, all this is nothing. The Israelites were counted from twenty and above. No other fixed unit was used.⁷⁸ However, the Levites were counted from twenty to fifty. There is a large difference between them.⁷⁹ We will rely only on tradition.⁸⁰
 
 footnotes:
 ⁶⁷ 7,500 Gershonites (v. 22), 8,600 Kohathites (v. 28), 6,200 Merarites (v. 34). This comes to 22,300.
 ⁶⁸ In other words, 22,000 is a round number.
 ⁶⁹ In listing the first-born, Scripture gives their number as 22,273 (v. 43). We thus see that Scripture does not employ round numbers in our chapter.
-⁷⁰ See Bekhorot
+⁷⁰ See Bekhorot 4a. In other words, there were 300 first-born who were Levites. These 300 did not free Israelites from the necessity of redemption, because they had to free themselves.
 ⁷¹ An early Karaite scholar. See I.E. on Ex. 12:2 (Vol. 2, p. 203).
 ⁷² 22,000 divided by 300 comes to 73 and a fraction.
 ⁷³ There were 603,550 Israelites (2:32).
@@ -1513,10 +1513,10 @@ footnotes:
 **פקוד כל בכור זכר.** הנה זכר שם התאר:
 
 
-NUMBER ALL THE FIRST-BORN MALES. Note that males is an adjective.⁸¹) qualifies first-born.
+NUMBER ALL THE FIRST-BORN MALES. Note that males is an adjective.⁸¹
 
 footnotes:
-⁸¹ Males (zakhor
+⁸¹ Males (zakhor) qualifies first-born.
 
 
 
@@ -1548,13 +1548,13 @@ footnotes:
 **קח את הלוים.** פעם אחרת כאילו אמר כאשר תקח את הלוים יהיו העודפים פדיום ונסמכה מלת פדויי אל המספר וכמוהו רבים יש מכחישים אמרו מזה נלמוד כי פדיון כל בכור חמשה שקלים ואינו ראיה כי זאת מצוה בפני עצמה והאמת דברי קבלה:
 
 
-TAKE THE LEVITES. A second time.⁸⁴ It is as if it stated, when you take the Levites, then those who are over and above will be redeemed.⁸⁵ The word *peduye* (redemption of) is connected to the number.⁸⁶. Now a word is usually not in the construct with a number. We thus say, *shene chakahamim* (two wise men), not *chakhme shenaim* (wise men of two) (Filwarg). Hence I.E.’s comment. There are many other such instances. The disputers say⁸⁷ (there are those who dispute). This is a term usually applied to Karaites. However, in view of the fact that what the alleged disputers say is not in contradiction to tradition, it is hard to understand why I.E. refers to them as disputers. Indeed, Motot suggests changing the reading to *yesh mefareshim* (some interpret), and *Vat. Ebr*. 38 reads, *Some say*. Meijler suggest that the disputers also brought proof from this that (contrary to *halakha*) the first-born of Levites require redemption, for the first-born of the Levites did not exempt the first-born of Israel for all time. that here we learn that the redemption price of every first-born is five shekels. However, there is no proof here,⁸⁸ for this commandment stands by itself.⁸⁹ The truth is in keeping with tradition.⁹⁰
+TAKE THE LEVITES. A second time.⁸⁴ It is as if it stated, when you take the Levites, then those who are over and above will be redeemed.⁸⁵ The word *peduye* (redemption of) is connected to the number.⁸⁶ There are many other such instances. The disputers say⁸⁷ that here we learn that the redemption price of every first-born is five shekels. However, there is no proof here,⁸⁸ for this commandment stands by itself.⁸⁹ The truth is in keeping with tradition.⁹⁰
 
 footnotes:
 ⁸⁴ In other words, Scripture repeats itself, for it has already told us in verse 41 that God told Moses to take the Levites.
 ⁸⁵ In other words, take the Levites should be interpreted, when you take the Levites. Furthermore, when you take the Levites is connected to verse 46.
-⁸⁶ Our text reads, peduye ha-sheloshah
-⁸⁷ Hebrew, yesh makhhishim
+⁸⁶ Our text reads, peduye ha-sheloshah. Now a word is usually not in the construct with a number. We thus say, shene chakahamim (two wise men), not chakhme shenaim (wise men of two) (Filwarg). Hence I.E.’s comment.
+⁸⁷ Hebrew, yesh makhhishim (there are those who dispute). This is a term usually applied to Karaites. However, in view of the fact that what the alleged disputers say is not in contradiction to tradition, it is hard to understand why I.E. refers to them as disputers. Indeed, Motot suggests changing the reading to yesh mefareshim (some interpret), and Vat. Ebr. 38 reads, Some say. Meijler suggest that the disputers also brought proof from this that (contrary to halakha) the first-born of Levites require redemption, for the first-born of the Levites did not exempt the first-born of Israel for all time.
 ⁸⁸ That the redemption money for a first-born is five shekalim for all time.
 ⁸⁹ Our text deals with a specific case; one cannot derive a law for all times from it.
 ⁹⁰ That the redemption money is five shekalim. However, we do not derive it from our chapter.
@@ -1571,11 +1571,11 @@ footnotes:
 **הפדיום.** במ"ם תחת נו"ן כמו גרשון:
 
 
-REDEMPTION. *Pidyom* (redemption) is spelled with a *mem* in place of a *nun*.⁹¹. Compare, Gershon.⁹² has been substituted for a *mem*. See I.E. on verse 17.
+REDEMPTION. *Pidyom* (redemption) is spelled with a *mem* in place of a *nun*.⁹¹ Compare, Gershon.⁹²
 
 footnotes:
-⁹¹ For the Hebrew word for redemption is pidyon
-⁹² Here a nun
+⁹¹ For the Hebrew word for redemption is pidyon.
+⁹² Here a nun has been substituted for a mem. See I.E. on verse 17.
 
 
 
@@ -1609,10 +1609,10 @@ footnotes:
 **מבן שלשים שנה.** קרוב מארבע' שבועות:
 
 
-FROM THIRTY YEARS OLD AND UPWARD. Close to four weeks.² is related to the word *sheva* (seven). Hence I.E. believes that *shavu’a* can also refer to seven years. Thus “four weeks” would equal 28 years. According to I.E. there is a mystical significance to the number seven. See I.E. on Gen. 8:5 (Vol. 1, p. 114, n. 16) and the notes thereto. Also see *The Secret of the Torah*, a translation and annotation of Ibn Ezra’s *Yesod Morah* by H. Norman Strickman (Jason Aaronson, NJ, 1995, p. 125).
+FROM THIRTY YEARS OLD AND UPWARD. Close to four weeks.²
 
 footnotes:
-² The Hebrew word for week is shavu’a. Shavu’a
+² The Hebrew word for week is shavu’a. Shavu’a is related to the word sheva (seven). Hence I.E. believes that shavu’a can also refer to seven years. Thus “four weeks” would equal 28 years. According to I.E. there is a mystical significance to the number seven. See I.E. on Gen. 8:5 (Vol. 1, p. 114, n. 16) and the notes thereto. Also see The Secret of the Torah, a translation and annotation of Ibn Ezra’s Yesod Morah by H. Norman Strickman (Jason Aaronson, NJ, 1995, p. 125).
 
 
 ###### Ibn Ezra on Numbers 4:3:2
@@ -1662,10 +1662,10 @@ ABOUT THE MOST HOLY THINGS. The reference is to the ark.
 **פרכת המסך.** שתסוך על הארון:
 
 
-THE VEIL OF THE SCREEN. Which covers the ark.³. This literally means the screen which covers. I.E. explains that the screen is so called because it covers the ark. See Ex. 40:3.
+THE VEIL OF THE SCREEN. Which covers the ark.³
 
 footnotes:
-³ The Hebrew reads, parokhet ha-masakh
+³ The Hebrew reads, parokhet ha-masakh. This literally means the screen which covers. I.E. explains that the screen is so called because it covers the ark. See Ex. 40:3.
 
 
 
@@ -1679,13 +1679,13 @@ footnotes:
 **ונתנו עליו.** על המסך ויש אומרים כי ישוב עליו אל מלת את שהוא את פרכת וכמוהו ותצפנו:
 
 
-AND SHALL PUT THEREON. On the cover.⁴ (and put thereon). However, *parokhet* is feminine. Thus our text should read *aleha* rather then *alav*. Hence I.E. notes than *alav* refers to the word *masakh* (covering/screen). Others say that the word *alav* (thereon) refers to the word *et* (v. 5), which precedes *parokhet* (the veil).⁵ (the sign of the accusative) serves both the masculine and the feminine. Hence I.E. believes that either a masculine or a feminine proportional pronoun may follow a word which has *et* in front of it (Filwarg). Thus the word *alav* can refer to *et parokhet*. *Va-titzpeno* (and hid him)⁶ (Josh. 2:6) is similar.⁷, for the reference is to the two spies sent by Joshua. Now *hid him* is preceded by *et shene ha-anashim* (the two men). However, since the word *et* is used both with the singular and the plural, a singular or a plural may follow a phrase preceded by *et*.
+AND SHALL PUT THEREON. On the cover.⁴ Others say that the word *alav* (thereon) refers to the word *et* (v. 5), which precedes *parokhet* (the veil).⁵ *Va-titzpeno* (and hid him)⁶ (Josh. 2:6) is similar.⁷
 
 footnotes:
-⁴ Our verse reads, ve-natenu alav
-⁵ The word et
+⁴ Our verse reads, ve-natenu alav (and put thereon). However, parokhet is feminine. Thus our text should read aleha rather then alav. Hence I.E. notes than alav refers to the word masakh (covering/screen).
+⁵ The word et (the sign of the accusative) serves both the masculine and the feminine. Hence I.E. believes that either a masculine or a feminine proportional pronoun may follow a word which has et in front of it (Filwarg). Thus the word alav can refer to et parokhet.
 ⁶ Translated literally. See next note.
-⁷ The text should have read, and hid them
+⁷ The text should have read, and hid them, for the reference is to the two spies sent by Joshua. Now hid him is preceded by et shene ha-anashim (the two men). However, since the word et is used both with the singular and the plural, a singular or a plural may follow a phrase preceded by et.
 
 
 ###### Ibn Ezra on Numbers 4:6:2
@@ -1707,10 +1707,10 @@ AND SHALL SPREAD OVER IT A CLOTH ALL OF BLUE. *Kelil tekhelet* means all of blue
 **מלמעלה.** י"א על כסוי עור תחש והנכון בעיני שפירושו וכבר פרשו בגד כליל תכלת מלמעלה לפרכת המסך ואם לדרך כבוד יתכן גם הראשון ועור תחש מפני הגשם והאבק:
 
 
-OVER IT. Some say, over the covering of *tachash* (sealskin). However, it appears to me that its meaning is, and they had already spread a cloth all of blue over the screen covering.⁸ (and shall spread) is a pluperfect and is to be rendered, and they had already spread. According to this interpretation, the blue cover was placed on the ark, and the *tachash* (sealskin) covering was placed over the blue covering. If the blue cover was used in order to glorify the ark, then the first interpretation appears correct.⁹ The *tachash* covering served to protect [the ark] from the rain and the dust.¹⁰
+OVER IT. Some say, over the covering of *tachash* (sealskin). However, it appears to me that its meaning is, and they had already spread a cloth all of blue over the screen covering.⁸ If the blue cover was used in order to glorify the ark, then the first interpretation appears correct.⁹ The *tachash* covering served to protect [the ark] from the rain and the dust.¹⁰
 
 footnotes:
-⁸ In other words, u-fareshu
+⁸ In other words, u-fareshu (and shall spread) is a pluperfect and is to be rendered, and they had already spread. According to this interpretation, the blue cover was placed on the ark, and the tachash (sealskin) covering was placed over the blue covering.
 ⁹ Blue is a royal color. Hence it stands to reason that if it was placed on the ark, it should be visible.
 ¹⁰ Unlike the blue covering, which served as a decoration.
 
@@ -1723,11 +1723,11 @@ footnotes:
 **ושמו בדיו.** הנה יסירום עד שיכסו הארון ויש אומרים שמו בדיו על כתפות הנושאים:
 
 
-AND SHALL SET THE STAVES THEREOF. Note, they removed the staves until the ark was covered.¹¹ Some say that they shall set the staves upon the shoulders of the bearers.¹² is, they shall set the staves upon the bearers of the ark. Thus our verse does not imply that the staves were ever removed from the ark. See *Tosafot Yoma* 72a.
+AND SHALL SET THE STAVES THEREOF. Note, they removed the staves until the ark was covered.¹¹ Some say that they shall set the staves upon the shoulders of the bearers.¹²
 
 footnotes:
 ¹¹ According to Ex. 25:15 the staves were never to be removed from the ark. I.E. believes that the staves were momentarily removed while the ark was being covered. Hence Scripture states, and shall set the staves thereof (back in place).
-¹² In other words, the meaning of and they shall set the staves thereof
+¹² In other words, the meaning of and they shall set the staves thereof is, they shall set the staves upon the bearers of the ark. Thus our verse does not imply that the staves were ever removed from the ark. See Tosafot Yoma 72a.
 
 
 
@@ -1760,11 +1760,11 @@ footnotes:
 **בגד תולעת שני.** והנה על השולחן שני בגדים והמכסה וכן על הארון מסך ובגד תכלת ומכסה ועל המנורה בגד ומכסה:
 
 
-A CLOTH OF SCARLET. Look. There were two cloth coverings¹⁶ plus a covering of skin upon the table. There were similarly a screen covering,¹⁷ (v. 5). a blue cloth covering, and a covering of skin over the ark.¹⁸ A cloth covering and a cover of skin were over the menorah.¹⁹
+A CLOTH OF SCARLET. Look. There were two cloth coverings¹⁶ plus a covering of skin upon the table. There were similarly a screen covering,¹⁷ a blue cloth covering, and a covering of skin over the ark.¹⁸ A cloth covering and a cover of skin were over the menorah.¹⁹
 
 footnotes:
 ¹⁶ One of blue (v. 7) and one of scarlet (v. 8).
-¹⁷ The parokhot ha-masakh
+¹⁷ The parokhot ha-masakh (v. 5).
 ¹⁸ Verse 6.
 ¹⁹ Verses 9 and 10.
 
@@ -1798,11 +1798,11 @@ footnotes:
 **ועל מזבח הזהב.** בגד (צ"ל אחד) אחר ומכסה לכסות את הקודש שהוא הארון והשולחן והמנורה והמזבחות וכל כלי השרת כמו סכינים וכפות וקערות:
 
 
-AND UPON THE GOLDEN ALTAR THEY SHALL SPREAD. Another cloth²². Some emend to one cloth (*beged echad*) (Filwarg). and a covering.²³ (sealskin).[15.] OF COVERING THE HOLY FURNITURE, AND ALL THE HOLY VESSELS.²⁴ The ark, the table, the menorah, the altars, and all the utensils of ministry such as the knives, the spoons, and the plates.
+AND UPON THE GOLDEN ALTAR THEY SHALL SPREAD. Another cloth²² and a covering.²³[15.] OF COVERING THE HOLY FURNITURE, AND ALL THE HOLY VESSELS.²⁴ The ark, the table, the menorah, the altars, and all the utensils of ministry such as the knives, the spoons, and the plates.
 
 footnotes:
-²² Hebrew, beged acher
-²³ The reference is to a covering of tachash
+²² Hebrew, beged acher. Some emend to one cloth (beged echad) (Filwarg).
+²³ The reference is to a covering of tachash (sealskin).
 ²⁴ I.E.’s comment is misplaced. It belongs in verse 15.
 
 
@@ -1817,10 +1817,10 @@ footnotes:
 **ודשנו.** הסרת הדשן מעל המזבח:
 
 
-AND THEY SHALL TAKE AWAY THE ASHES. It means, and they shall take away the ashes from the altar.²⁵ means ashes. Thus *ve-dishenu* literally means, and they shall ash. This might be taken to mean, and they shall put on ashes. Hence I.E.’s interpretation that *ve-dishenu* means, and they shall remove the ashes.
+AND THEY SHALL TAKE AWAY THE ASHES. It means, and they shall take away the ashes from the altar.²⁵
 
 footnotes:
-²⁵ The word deshen
+²⁵ The word deshen means ashes. Thus ve-dishenu literally means, and they shall ash. This might be taken to mean, and they shall put on ashes. Hence I.E.’s interpretation that ve-dishenu means, and they shall remove the ashes.
 
 
 
@@ -1834,10 +1834,10 @@ footnotes:
 **משא בני קהת באהל מועד.** כי האהל והמשכן הם לא ישאוהו:
 
 
-THESE THINGS ARE THE BURDEN OF THE SONS OF KOHATH IN THE TENT OF MEETING. For they did not carry the tent and the tabernacle.²⁶, because they did not do any carrying.
+THESE THINGS ARE THE BURDEN OF THE SONS OF KOHATH IN THE TENT OF MEETING. For they did not carry the tent and the tabernacle.²⁶
 
 footnotes:
-²⁶ Scripture states, These things are the burden
+²⁶ Scripture states, These things are the burden, because they did not do any carrying.
 
 
 
@@ -1865,10 +1865,10 @@ footnotes:
 **שמן המאור.** יש אומרים כי הוא היה נושא שמן המאור לילה אחד וכן את מנחת התמיד והנכון בעיני שהוא פקיד עליה לתת שמן המאור וטעם הכלי וכן כלי שמן המשחה וכלי הקטורת לבני הקהתים:
 
 
-THE OIL FOR THE LIGHT. Some say that Eleazar carried oil for one night’s light and similarly the continual meal offering.²⁸ 10:13. Eleazar carried oil for the lighting in his right hand and the sweet incense in his left hand, while the continual meal offering hung from his arm. However, I believe that Eleazar was in charge of giving *the oil for the light*, that is, of the utensil containing the oil for the light, and similarly the vessel containing the anointing oil and the vessel containing the sweet incense, to the children of Kohath.
+THE OIL FOR THE LIGHT. Some say that Eleazar carried oil for one night’s light and similarly the continual meal offering.²⁸ However, I believe that Eleazar was in charge of giving *the oil for the light*, that is, of the utensil containing the oil for the light, and similarly the vessel containing the anointing oil and the vessel containing the sweet incense, to the children of Kohath.
 
 footnotes:
-²⁸ The daily continual meal offering. See Yerushalmi, Sabbath
+²⁸ The daily continual meal offering. See Yerushalmi, Sabbath 10:13. Eleazar carried oil for the lighting in his right hand and the sweet incense in his left hand, while the continual meal offering hung from his arm.
 
 
 ###### Ibn Ezra on Numbers 4:16:3
@@ -1946,10 +1946,10 @@ AND NOT DIE. By excision. The meaning of our verse is that the family of the Koh
 **ושמו אותם.** הארון והשולחן והמנורה והמזבחות:
 
 
-AND APPOINT THEM.³⁰, which literally means, and put them. This can be interpreted as referring to the *kohanim*. Hence I.E.’s interpretation. The ark, the table, the menorah, and the altars.
+AND APPOINT THEM.³⁰ The ark, the table, the menorah, and the altars.
 
 footnotes:
-³⁰ Hebrew, ve-samu otam
+³⁰ Hebrew, ve-samu otam, which literally means, and put them. This can be interpreted as referring to the kohanim. Hence I.E.’s interpretation.
 
 
 ###### Ibn Ezra on Numbers 4:19:4
@@ -1985,11 +1985,11 @@ AND TO HIS BURDEN. To be carried on the shoulder.
 **ולא יבואו.** הקהתים אל אהל מועד לראות כבלע את הקדש והטעם כאשר יוסר בנינו יוסר מסך הפרכת ונגלה הארון ויש אומרים כי כבלע כמו ככסות והטעם כאשר יכסו הארון לשאת אותו וזה טעם קרוב מהראשון והנה שתים אזהרות שלא יגעו בקדש כי אם בבדים ישאוהו ולא יראו הקדש:
 
 
-BUT THEY SHALL NOT GO IN. The Kohathites shall not go in to the tent of meeting to see the holy things as they are being covered. The meaning of *ke-vala et ha-kodesh* (the holy things as they are being covered) is, when the structure is taken down, the veil of the curtain is removed and the ark is revealed.³¹ is, when the holy (i.e., the tabernacle) is taken down. Others say that the meaning of *ke-vala* is, when they are being covered. Thus the meaning of *ke-vala et ha-kodesh* is, when they cover the ark in order to carry it.³² means when it is covered. The word *bala* means swallowed. Thus *ke-vala* literally means when he swallows, i.e., when he covers. This interpretation is more plausible than the first one. Now there are two prohibitions. One, not to touch the holy vessels-they are to be carried only by staves. Two, the Kohathites shall not see the holy things.
+BUT THEY SHALL NOT GO IN. The Kohathites shall not go in to the tent of meeting to see the holy things as they are being covered. The meaning of *ke-vala et ha-kodesh* (the holy things as they are being covered) is, when the structure is taken down, the veil of the curtain is removed and the ark is revealed.³¹ Others say that the meaning of *ke-vala* is, when they are being covered. Thus the meaning of *ke-vala et ha-kodesh* is, when they cover the ark in order to carry it.³² This interpretation is more plausible than the first one. Now there are two prohibitions. One, not to touch the holy vessels-they are to be carried only by staves. Two, the Kohathites shall not see the holy things.
 
 footnotes:
-³¹ According to I.E. the meaning of the holy things as they are being covered
-³² In other words, ke-vala
+³¹ According to I.E. the meaning of the holy things as they are being covered is, when the holy (i.e., the tabernacle) is taken down.
+³² In other words, ke-vala means when it is covered. The word bala means swallowed. Thus ke-vala literally means when he swallows, i.e., when he covers.
 
 
 
@@ -2003,11 +2003,11 @@ footnotes:
 **נשא.** שם הפעל כמו זכור את יום השבת וטעם **נשא.** שא:
 
 
-TAKE THE SUM. *Naso* (take the sum) is an infinitive. It is like *zakhor* (remember) in *Remember the sabbath day, to keep it holy* (Ex. 20:8).³³ The meaning of *naso* is, take the sum.³⁴ is an infinitive, it has the meaning of an imperative. The same applies to *zakhor*.
+TAKE THE SUM. *Naso* (take the sum) is an infinitive. It is like *zakhor* (remember) in *Remember the sabbath day, to keep it holy* (Ex. 20:8).³³ The meaning of *naso* is, take the sum.³⁴
 
 footnotes:
 ³³ Which is an infinitive too.
-³⁴ In other words, even though naso
+³⁴ In other words, even though naso is an infinitive, it has the meaning of an imperative. The same applies to zakhor.
 
 
 ###### Ibn Ezra on Numbers 4:22:2
@@ -2043,12 +2043,12 @@ IN SERVING. To put up the tabernacle, to make the showbread, to slaughter, and t
 **ולמשא.** שם הפועל וכמוהו ולמסע את המחנות כי משקלי שמות הפעלים משתנים:
 
 
-AND IN BEARING BURDENS. *Le-massa*³⁵. (bearing burdens) is an infinitive. Similarly *le-massa*³⁶. (causing to set forward) in *and for causing the camps to set forward* (Num. 10:2). The forms of verbs change.³⁷ in our verse is vocalized *kamatz, pattach*. *Le-massa* in Num. 10:2 is vocalized *pattach, pattach*. Hence I.E.’s comment.
+AND IN BEARING BURDENS. *Le-massa*³⁵ (bearing burdens) is an infinitive. Similarly *le-massa*³⁶ (causing to set forward) in *and for causing the camps to set forward* (Num. 10:2). The forms of verbs change.³⁷
 
 footnotes:
-³⁵ From the root nun, sin, alef
-³⁶ From the root nun, sin, ayin
-³⁷ Le-massa
+³⁵ From the root nun, sin, alef.
+³⁶ From the root nun, sin, ayin.
+³⁷ Le-massa in our verse is vocalized kamatz, pattach. Le-massa in Num. 10:2 is vocalized pattach, pattach. Hence I.E.’s comment.
 
 
 
@@ -2105,11 +2105,11 @@ AND WHATSOEVER THERE MAY BE TO DO WITH THEM. The instruments of service, or the 
 **בני מררי.** לא הזכיר לשאת שמותם כי הפרשה דבקה:
 
 
-AS FOR THE SONS OF MERARI. Scripture does not mention that they were counted, for this section⁴⁰ is connected to the one above.⁴¹ in verse 22 also applies here.
+AS FOR THE SONS OF MERARI. Scripture does not mention that they were counted, for this section⁴⁰ is connected to the one above.⁴¹
 
 footnotes:
 ⁴⁰ Verses 29-37.
-⁴¹ Verses 21-28. Thus the command Take the sum of
+⁴¹ Verses 21-28. Thus the command Take the sum of in verse 22 also applies here.
 
 
 
@@ -2123,10 +2123,10 @@ footnotes:
 **עבדת עבדה.** כאשר פרשתי והנה טעם כל הפקודים שהיו מבן ל' שנה:
 
 
-THE WORK OF SERVICE. This is to be understood as I have already explained.⁴² applies to the carrying of the tent and the tabernacle, which was the work assigned to the sons of Gershon and Merari, while the term *the work of bearing burdens* refers to the work done by the sons of Kohath (Weiser). Now the meaning of *All those that were numbered* (v. 46) is, all those from thirty years old that were numbered.⁴³
+THE WORK OF SERVICE. This is to be understood as I have already explained.⁴² Now the meaning of *All those that were numbered* (v. 46) is, all those from thirty years old that were numbered.⁴³
 
 footnotes:
-⁴² In his comments on verse 15, I.E. hints that the term work of service
+⁴² In his comments on verse 15, I.E. hints that the term work of service applies to the carrying of the tent and the tabernacle, which was the work assigned to the sons of Gershon and Merari, while the term the work of bearing burdens refers to the work done by the sons of Kohath (Weiser).
 ⁴³ In other words, our verse is a continuation of verse 46.
 
 
@@ -2152,10 +2152,10 @@ EVERY ONE. The reference is to Gershon, Kohath, and Merari.
 **על עבדתו ועל משאו.** על כן ופקדיו. ונסמכו פרשת וישלחו מן המחנה בעבור היות השכינה בתוך המחנות בנסעם ובחנותם:
 
 
-TO HIS SERVICE, AND TO HIS BURDEN. Hence *and his numbered*⁴⁴. The singular *u-fekudav* is employed because the terms which precede it (*avodato*, his service, and *masa’o*, his burden) are i n the singular. It should be noted that J.P.S. renders *u-fekudav* as *they were also numbered*. follows. The section *put out of the camp every leper, and every one that hath an issue, and whosoever is unclean by the dead* (Num. 5:2) follows, because God’s presence was in the camps of Israel when they journeyed and when they rested.⁴⁵
+TO HIS SERVICE, AND TO HIS BURDEN. Hence *and his numbered*⁴⁴ follows. The section *put out of the camp every leper, and every one that hath an issue, and whosoever is unclean by the dead* (Num. 5:2) follows, because God’s presence was in the camps of Israel when they journeyed and when they rested.⁴⁵
 
 footnotes:
-⁴⁴ Hebrew, u-fekudav
+⁴⁴ Hebrew, u-fekudav. The singular u-fekudav is employed because the terms which precede it (avodato, his service, and masa’o, his burden) are i n the singular. It should be noted that J.P.S. renders u-fekudav as they were also numbered.
 ⁴⁵ Hence all those who were unclean had to leave the camp.
 
 
@@ -2173,11 +2173,11 @@ footnotes:
 **כל צרוע וכל זב וכל טמא לנפש.** אלה הם מטומאת שבעה והם מטמאים אחרים על כן לא יצא בעל קרי מחוץ למחנה ואין יד במחנה לצאת חוץ רק כל אחד חופר באהלו כמנהג כל המחנות כלן כי תינוקים יש ביניהם. ופרשת כי תצא מחנה על מחנה קטן ידבר שאין שם אשה והארון ביניהם ואין (ס"א והם) סובבים כי במחנה ישראל השכינה באמצע ועוד אפרשנו במקומו:
 
 
-EVERY LEPER, AND EVERY ONE THAT HATH AN ISSUE,¹. A *zav* or a *zavah* is a person who has an abnormal discharge from the genital organs. AND WHOSOEVER IS UNCLEAN BY THE DEAD. These are states of uncleanliness that last for seven days. They also render others unclean.² and the *zavah*, see Lev. 15:1-28. For the uncleanliness of those who come into contact with the dead, see Num. 19:1- 22. Therefore a person who had a seminal omission does not leave the camp.³ Similarly, no place was setaside outside the camp⁴ for the performing of bodily functions.⁵ On the contrary, each person dug in his own tent⁶ as is the custom with all the camps, for there were children among them.⁷ Now the section which opens with *When thou goest forth in camp against thine enemies* (Deut. 23:10) speaks of a small camp wherein there are no women, and the ark is among them and they do not surround the ark.⁸ [They have to leave the camp],⁹ for God’s presence is in the center of any Israelite camp. I will explain this in its proper place.¹⁰
+EVERY LEPER, AND EVERY ONE THAT HATH AN ISSUE,¹ AND WHOSOEVER IS UNCLEAN BY THE DEAD. These are states of uncleanliness that last for seven days. They also render others unclean.² Therefore a person who had a seminal omission does not leave the camp.³ Similarly, no place was setaside outside the camp⁴ for the performing of bodily functions.⁵ On the contrary, each person dug in his own tent⁶ as is the custom with all the camps, for there were children among them.⁷ Now the section which opens with *When thou goest forth in camp against thine enemies* (Deut. 23:10) speaks of a small camp wherein there are no women, and the ark is among them and they do not surround the ark.⁸ [They have to leave the camp],⁹ for God’s presence is in the center of any Israelite camp. I will explain this in its proper place.¹⁰
 
 footnotes:
-¹ Hebrew, zav
-² For the uncleanliness of the zav
+¹ Hebrew, zav. A zav or a zavah is a person who has an abnormal discharge from the genital organs.
+² For the uncleanliness of the zav and the zavah, see Lev. 15:1-28. For the uncleanliness of those who come into contact with the dead, see Num. 19:1- 22.
 ³ The camp discussed in our chapter, i.e., the camp of the entire people of Israel. I.E. comments thus because one who has a seminal mission is obligated to leave a camp of soldiers who go to war. See Deut. 23:10-14.
 ⁴ See note 3.
 ⁵ As there was in the case of a camp of soldiers. See Deut. 23:10-14.
@@ -2219,7 +2219,7 @@ footnotes:
 **ויעשו כן.** מיד קודם שנסעו והטמאים בנסעם יסעו בין דגל אפרים לדגל דן על דרך סברא כי לא פורש. ונסמכה פרשת איש או אשה כי הצרעת והזוב יבואו בעבור מעל. וטעם להזכיר זאת הפרשה פעם אחרת להזכיר ואם אין לאיש גואל:
 
 
-AND THE CHILDREN OF ISRAEL DID SO. Immediately, before they journeyed. When the unclean journeyed, they journeyed between the standard of Ephraim¹⁵ and the standard of Dan.¹⁶ The aforementioned is based on logic,¹⁷ for this is not explained in Scripture. The section that begins with *When a man or woman* [*shall commit any sin that men commit, to commit a trespass against the Lord*]¹⁸ follows the previous chapter¹⁹ because leprosy and unclean issue²⁰. are brought about by trespassing against the Lord.²¹ 16b. The reason this section is repeated²² is that the Torah wants to mention *but if the man have no kinsman* (v. 8).²³
+AND THE CHILDREN OF ISRAEL DID SO. Immediately, before they journeyed. When the unclean journeyed, they journeyed between the standard of Ephraim¹⁵ and the standard of Dan.¹⁶ The aforementioned is based on logic,¹⁷ for this is not explained in Scripture. The section that begins with *When a man or woman* [*shall commit any sin that men commit, to commit a trespass against the Lord*]¹⁸ follows the previous chapter¹⁹ because leprosy and unclean issue²⁰ are brought about by trespassing against the Lord.²¹ The reason this section is repeated²² is that the Torah wants to mention *but if the man have no kinsman* (v. 8).²³
 
 footnotes:
 ¹⁵ The standard of Ephraim journeyed in front of the standard of Dan.
@@ -2227,8 +2227,8 @@ footnotes:
 ¹⁷ For it is hard to believe that the unclean traveled outside of the standards and were thus exposed to danger.
 ¹⁸ Verses 6-10.
 ¹⁹ Verses 1-4.
-²⁰ Hebrew, zav
-²¹ They are punishments for sin. See Arakin
+²⁰ Hebrew, zav.
+²¹ They are punishments for sin. See Arakin 16b.
 ²² The material in verses 5-10 repeats what has already been stated in Lev. 5:20-26.
 ²³ This law is not mentioned in Lev 5:20-26.
 
@@ -2255,10 +2255,10 @@ THEN THEY SHALL CONFESS. Whichever one it be, a man or a woman.
 **בראשו.** כאשר הוא. לא פחות ממנו:
 
 
-IN FULL. *Be-rosho* (in full) means as it is, not less than it is.²⁴ literally means at its head, or at first. Hence I.E.’s comment.
+IN FULL. *Be-rosho* (in full) means as it is, not less than it is.²⁴
 
 footnotes:
-²⁴ Be-rosho
+²⁴ Be-rosho literally means at its head, or at first. Hence I.E.’s comment.
 
 
 ###### Ibn Ezra on Numbers 5:7:3
@@ -2269,11 +2269,11 @@ footnotes:
 **וחמישתו יוסף עליו.** אם הוא מתודה מעצמו ואם יש עדים עליו יוסף שני חמישיות ומעתיקי הדת אמרו חומש החומש ודעתם רחבה מדעתנו:
 
 
-AND ADD UNTO IT THE FIFTH PART. If he confesses on his own. However, if there are witnesses then he shall add two fifths. Those who transmitted the law²⁵ say a fifth of a fifth.²⁶ 108a. See Rashi on Lev. 5:24, “If he denies the fifth (i.e., he asserts that he has repaid both capital and fifth, but has not really paid the latter, for which a claim is now made against him) and takes an oath that he has paid it but afterwards admits the claim, then he must now bring (pay) a fifth in addition to this fifth (a fifth of the original fifth which now become the *keren* (capital) in addition to it).” (Rosenbaum and Silbermann translation). Their minds are greater than ours.
+AND ADD UNTO IT THE FIFTH PART. If he confesses on his own. However, if there are witnesses then he shall add two fifths. Those who transmitted the law²⁵ say a fifth of a fifth.²⁶ Their minds are greater than ours.
 
 footnotes:
 ²⁵ The Talmudic sages.
-²⁶ See Baba Kamma
+²⁶ See Baba Kamma 108a. See Rashi on Lev. 5:24, “If he denies the fifth (i.e., he asserts that he has repaid both capital and fifth, but has not really paid the latter, for which a claim is now made against him) and takes an oath that he has paid it but afterwards admits the claim, then he must now bring (pay) a fifth in addition to this fifth (a fifth of the original fifth which now become the keren (capital) in addition to it).” (Rosenbaum and Silbermann translation).
 
 
 
@@ -2336,10 +2336,10 @@ footnotes:
 **תשטה.** תסור מהדרך הישרה וכן שטה מעליו ועבור:
 
 
-IF ANY MAN’S WIFE GO ASIDE. *Tisteh* means will go aside from the right way.³¹ means to go aside. Here, to go aside from the right path. Similarly *seteh* (go aside) in *Go aside from it* (Prov. 4:15).
+IF ANY MAN’S WIFE GO ASIDE. *Tisteh* means will go aside from the right way.³¹ Similarly *seteh* (go aside) in *Go aside from it* (Prov. 4:15).
 
 footnotes:
-³¹ In other words, the word tisteh
+³¹ In other words, the word tisteh means to go aside. Here, to go aside from the right path.
 
 
 
@@ -2393,11 +2393,11 @@ NEITHER SHE BE TAKEN IN THE ACT. By witnesses, men or women, so that she be susp
 **ועבר עליו.** לשון זכר וכן רוח גדולה וחזק מאד:
 
 
-AND THE SPIRIT OF JEALOUSY COME UPON HIM. *Ru’ach* (spirit) is masculine here.³⁴ (come upon), the verb governing *ru’ach*, is masculine. Similarly *ru’ach* (wind) in *and a great and strong wind* (I Kings 19:11).³⁵ (strong), one of the verbs governing *ru’ach*, is masculine.
+AND THE SPIRIT OF JEALOUSY COME UPON HIM. *Ru’ach* (spirit) is masculine here.³⁴ Similarly *ru’ach* (wind) in *and a great and strong wind* (I Kings 19:11).³⁵
 
 footnotes:
-³⁴ Avar
-³⁵ Here too chazak
+³⁴ Avar (come upon), the verb governing ru’ach, is masculine.
+³⁵ Here too chazak (strong), one of the verbs governing ru’ach, is masculine.
 
 
 ###### Ibn Ezra on Numbers 5:14:2
@@ -2433,10 +2433,10 @@ BRING. Against her will.
 **עליה.** עמה או בעבורה:
 
 
-FOR HER. *Aleha* (for her) means with her or because of her.³⁶ is, upon her. Hence I.E.’s comment.
+FOR HER. *Aleha* (for her) means with her or because of her.³⁶
 
 footnotes:
-³⁶ The usual meaning of aleha
+³⁶ The usual meaning of aleha is, upon her. Hence I.E.’s comment.
 
 
 ###### Ibn Ezra on Numbers 5:15:3
@@ -2447,10 +2447,10 @@ footnotes:
 **קמח שעורים.** אמרו רבותינו היא עשתה מעשה בהמה תביא מאכל בהמה ומנחת הנדבה היא סולת חטים לזכרון לטוב. וזאת המנחה מזכרת עון אם היה שם על כן היא גרוע להיותה שעורים בלא שמן ובלא לבונה:
 
 
-BARLEY MEAL. Our rabbis said, she acted like a beast, let her bring the food of a beast.³⁷ 2:1. A free-will meal offering consists of pure wheat flower so that the celebrant will be remembered for good. However, this meal offering recalls a sin, if a sin was committed. Hence it is an inferior offering and consists of barley without oil and without frankincense.
+BARLEY MEAL. Our rabbis said, she acted like a beast, let her bring the food of a beast.³⁷ A free-will meal offering consists of pure wheat flower so that the celebrant will be remembered for good. However, this meal offering recalls a sin, if a sin was committed. Hence it is an inferior offering and consists of barley without oil and without frankincense.
 
 footnotes:
-³⁷ Mishnah, Sotah
+³⁷ Mishnah, Sotah 2:1.
 
 
 
@@ -2464,11 +2464,11 @@ footnotes:
 **והקריב אתה.** המנחה:
 
 
-AND THE PRIEST SHALL BRING HER NEAR. *Her*³⁸. refers to the meal offering.³⁹ literally means her. However, it also means it.
+AND THE PRIEST SHALL BRING HER NEAR. *Her*³⁸ refers to the meal offering.³⁹
 
 footnotes:
-³⁸ Hebrew, otah
-³⁹ Not the woman. The word otah
+³⁸ Hebrew, otah.
+³⁹ Not the woman. The word otah literally means her. However, it also means it.
 
 
 ###### Ibn Ezra on Numbers 5:16:2
@@ -2479,10 +2479,10 @@ footnotes:
 **והעמידה לפני ה'.** לפני המזבח:
 
 
-AND SET HER⁴⁰ is to make the woman stand before the Lord. BEFORE THE LORD. Before the altar.
+AND SET HER⁴⁰ BEFORE THE LORD. Before the altar.
 
 footnotes:
-⁴⁰ The meal offering. I.E. explains our verse in this way because verse 18 tells us that the kohen
+⁴⁰ The meal offering. I.E. explains our verse in this way because verse 18 tells us that the kohen is to make the woman stand before the Lord.
 
 
 
@@ -2510,11 +2510,11 @@ footnotes:
 **בקרקע.** ידוע תחת הקרקע:
 
 
-ON THE FLOOR OF THE TABERNACLE. The reference is to the well-known floor.⁴² (dust) has a definite article before it, a *heh* with a *segol* beneath it. Hence I.E.’s comment. The word *afar* (dust) has a definite article before it. It refers to the earth which is beneath the floor.⁴³ (in the dust) refers to the earth which is beneath the floor of a certain spot in the tabernacle. See Mishnah *Sotah* 2:2.
+ON THE FLOOR OF THE TABERNACLE. The reference is to the well-known floor.⁴² The word *afar* (dust) has a definite article before it. It refers to the earth which is beneath the floor.⁴³
 
 footnotes:
-⁴² The word afar
-⁴³ In other words, be-afar
+⁴² The word afar (dust) has a definite article before it, a heh with a segol beneath it. Hence I.E.’s comment.
+⁴³ In other words, be-afar (in the dust) refers to the earth which is beneath the floor of a certain spot in the tabernacle. See Mishnah Sotah 2:2.
 
 
 
@@ -2528,10 +2528,10 @@ footnotes:
 **ופרע את ראש האשה.** יגלה ולפי דעתי יוציא פרע ראשה שהיה מכוסה:
 
 
-AND LET THE HAIR OF THE WOMAN’S HEAD GO LOOSE. *Para* (go loose) means he shall uncover.⁴⁴. However, I believe that it means he shall take out the hair of the woman, which was covered, and let it go loose.
+AND LET THE HAIR OF THE WOMAN’S HEAD GO LOOSE. *Para* (go loose) means he shall uncover.⁴⁴ However, I believe that it means he shall take out the hair of the woman, which was covered, and let it go loose.
 
 footnotes:
-⁴⁴ According to this opinion the meaning of our verse is, and he shall uncover (u-fara) the hair of the woman
+⁴⁴ According to this opinion the meaning of our verse is, and he shall uncover (u-fara) the hair of the woman.
 
 
 ###### Ibn Ezra on Numbers 5:18:2
@@ -2542,12 +2542,12 @@ footnotes:
 **מי המרים.** לפי דעתי שמלת מי סמוך ומלת המרים תאר השם אם כן סודו ידוע גם יתכן שנקראו על שם סופם כמו ובגדי ערומים תפשיט והעד ובאו בה המים המאררים למרים להורות כי האלות הנקראות המאררים ישימו המים מרים אחר היותם מתוקים:
 
 
-THE WATER OF BITTERNESS. It is my opinion that the word *me* (water) is in the construct⁴⁵ and the word *ha-marim* is an adjective.⁴⁶ If so, then its secret is known.⁴⁷ is short for *me ha-sammim ha-marim* (the water containing the bitter ingredient). See *Sotah* 20a. It is also possible that the waters were so called because of their ultimate taste.⁴⁸ Compare, *And stripped the naked of their clothing* (Job 22:6).⁴⁹ *And the water that causeth the curse shall enter into her and become bitter* (v. 24) is proof of this, for this verse indicates that the *oaths*,⁵⁰ which *they that cause the curses*⁵¹ refers to, will make the sweet waters bitter.
+THE WATER OF BITTERNESS. It is my opinion that the word *me* (water) is in the construct⁴⁵ and the word *ha-marim* is an adjective.⁴⁶ If so, then its secret is known.⁴⁷ It is also possible that the waters were so called because of their ultimate taste.⁴⁸ Compare, *And stripped the naked of their clothing* (Job 22:6).⁴⁹ *And the water that causeth the curse shall enter into her and become bitter* (v. 24) is proof of this, for this verse indicates that the *oaths*,⁵⁰ which *they that cause the curses*⁵¹ refers to, will make the sweet waters bitter.
 
 footnotes:
 ⁴⁵ With a missing word.
 ⁴⁶ Describing the missing word.
-⁴⁷ We know what word is missing. According to I.E. the phrase me ha- marim
+⁴⁷ We know what word is missing. According to I.E. the phrase me ha- marim is short for me ha-sammim ha-marim (the water containing the bitter ingredient). See Sotah 20a.
 ⁴⁸ The waters were not yet bitter. They only turned bitter at the end. Hence I.E. explains that they are called the bitter waters because they were ultimately bitter.
 ⁴⁹ One cannot strip a naked person. Thus what Scripture means is that the one who was ultimately naked was stripped.
 ⁵⁰ Mentioned in verse 19. The waters turned bitter after the oaths were dissolved in it.
@@ -2562,10 +2562,10 @@ footnotes:
 ומלת **המאררים.** מהבנין הכבד כמו אשר אררה ה':
 
 
-The word *ha-me’arerim* (that causeth the curse) is a *pi’el*. It is like the word *erarah* (cursed) in *which the Lord hath cursed* (Gen. 5:29).⁵². The root *alef, resh, resh* usually comes in the *kal*. Hence I.E.’s comment.
+The word *ha-me’arerim* (that causeth the curse) is a *pi’el*. It is like the word *erarah* (cursed) in *which the Lord hath cursed* (Gen. 5:29).⁵²
 
 footnotes:
-⁵² It too is a pi’el
+⁵² It too is a pi’el. The root alef, resh, resh usually comes in the kal. Hence I.E.’s comment.
 
 
 
@@ -2590,10 +2590,10 @@ footnotes:
 **אם לא שכב איש אתך.** הטעם איש אחר בחזקה:
 
 
-IF NO MAN HAVE LAIN WITH THEE. Its meaning is, if another man has not forced himself upon you.⁵³ cannot be taken literally because we are dealing with a married women. Hence I.E.’s comment.
+IF NO MAN HAVE LAIN WITH THEE. Its meaning is, if another man has not forced himself upon you.⁵³
 
 footnotes:
-⁵³ If no man have lain with thee
+⁵³ If no man have lain with thee cannot be taken literally because we are dealing with a married women. Hence I.E.’s comment.
 
 
 ###### Ibn Ezra on Numbers 5:19:3
@@ -2604,11 +2604,11 @@ footnotes:
 **ואם לא שטית.** ברצונך ודקדוק שטית טומאה כמו לא תבנה אתהן גזית:
 
 
-AND IF THOU HAST NOT GONE ASIDE. Willingly. *Satit* means you have gone aside and committed an unclean act.⁵⁴ is short for *satit tume’ah*. It is similar to *thou shalt not build it of hewn stones* (Ex. 20:25).⁵⁵. I.E. believes that this is short for: you shall not build a hewn structure out of them. See I.E. on Ex. 20:25 and the notes thereto (Vol. 2, p. 443-4).
+AND IF THOU HAST NOT GONE ASIDE. Willingly. *Satit* means you have gone aside and committed an unclean act.⁵⁴ It is similar to *thou shalt not build it of hewn stones* (Ex. 20:25).⁵⁵
 
 footnotes:
-⁵⁴ In other words, satit
-⁵⁵ Ex. 20:25 literally reads, you shall not build them uncut stones
+⁵⁴ In other words, satit is short for satit tume’ah.
+⁵⁵ Ex. 20:25 literally reads, you shall not build them uncut stones. I.E. believes that this is short for: you shall not build a hewn structure out of them. See I.E. on Ex. 20:25 and the notes thereto (Vol. 2, p. 443-4).
 
 
 ###### Ibn Ezra on Numbers 5:19:4
@@ -2619,11 +2619,11 @@ footnotes:
 **הנקי.** תהיה נקייה כמו ומות בהר ויתכן להיות והשביע הראשון בשם והשני באלה כאשר הוא מפורש:
 
 
-BE THOU FREE. The meaning of *hinnaki* is, be thou free.⁵⁶ is an imperative. It literally means free yourself. However, it cannot mean that here, for it is not in the power of the woman to free herself. Hence *hinnaki* must be taken as an imperfect rather than as an imperative, even though it has the form of the latter. It is similar to *and die in the mount* (Deut. 32:50).⁵⁷ (and die), an imperative, must be interpreted as if written *ve-tamut* (and you will die), for the time of one’s natural death is not in one’s hands. See I.E. on Gen. 1:22 and the notes thereto (Vol. 1, p. 42). It is possible that the first time Scripture says, *and the priest shall cause her to swear*⁵⁸ means, and the priest shall cause her to swear by invoking God’s name. The second time this phrase is used⁵⁹ it means, as Scripture notes,⁶⁰ via the curses.
+BE THOU FREE. The meaning of *hinnaki* is, be thou free.⁵⁶ It is similar to *and die in the mount* (Deut. 32:50).⁵⁷ It is possible that the first time Scripture says, *and the priest shall cause her to swear*⁵⁸ means, and the priest shall cause her to swear by invoking God’s name. The second time this phrase is used⁵⁹ it means, as Scripture notes,⁶⁰ via the curses.
 
 footnotes:
-⁵⁶ Hinnaki
-⁵⁷ U-mot
+⁵⁶ Hinnaki is an imperative. It literally means free yourself. However, it cannot mean that here, for it is not in the power of the woman to free herself. Hence hinnaki must be taken as an imperfect rather than as an imperative, even though it has the form of the latter.
+⁵⁷ U-mot (and die), an imperative, must be interpreted as if written ve-tamut (and you will die), for the time of one’s natural death is not in one’s hands. See I.E. on Gen. 1:22 and the notes thereto (Vol. 1, p. 42).
 ⁵⁸ That is, in our verse.
 ⁵⁹ That is, in verse 21.
 ⁶⁰ In verse 21.
@@ -2671,12 +2671,12 @@ footnotes:
 **ולנפיל.** נפתח הלמ"ד להורות על חסרון ה"א הבנין וכן לשמיד:
 
 
-TO FALL AWAY. The *lamed* of *lanpil* (to fall away) is vocalized with a *pattach* because the *heh* of the form⁶³. is missing.⁶⁴ is short for *le-hanpil*. The same is true of the word *lashmid* (to destroy) (Is. 23:11).⁶⁵ is short for *le-hashmid*.
+TO FALL AWAY. The *lamed* of *lanpil* (to fall away) is vocalized with a *pattach* because the *heh* of the form⁶³ is missing.⁶⁴ The same is true of the word *lashmid* (to destroy) (Is. 23:11).⁶⁵
 
 footnotes:
-⁶³ The hifil
-⁶⁴ Lanpil
-⁶⁵ Lashmid
+⁶³ The hifil.
+⁶⁴ Lanpil is short for le-hanpil.
+⁶⁵ Lashmid is short for le-hashmid.
 
 
 ###### Ibn Ezra on Numbers 5:22:2
@@ -2687,10 +2687,10 @@ footnotes:
 **אמן.** פעמים חזוק:
 
 
-AMEN, AMEN. The word amen is repeated for emphasis.⁶⁶ says.
+AMEN, AMEN. The word amen is repeated for emphasis.⁶⁶
 
 footnotes:
-⁶⁶ To indicate that the woman fully agrees with what the kohen
+⁶⁶ To indicate that the woman fully agrees with what the kohen says.
 
 
 
@@ -2704,10 +2704,10 @@ footnotes:
 וטעם **בספר.** שהיה להם ספר ידוע באלות:
 
 
-[IN A SCROLL.] They had a specific scroll for curses.⁶⁷ (in a book). *Ba-sefer* literally means in the book. Hence I.E.’s comment.
+[IN A SCROLL.] They had a specific scroll for curses.⁶⁷
 
 footnotes:
-⁶⁷ According to I.E. they had a special book which was used for this ritual. Our verse reads ba-sefer
+⁶⁷ According to I.E. they had a special book which was used for this ritual. Our verse reads ba-sefer (in a book). Ba-sefer literally means in the book. Hence I.E.’s comment.
 
 
 
@@ -2721,10 +2721,10 @@ footnotes:
 **אזכרתה.** מה שיהיה לה לזכרון לטוב או לרע כפי מעשיה:
 
 
-THE MEMORIAL-PART THEREOF.⁶⁸. This literally means her memorial. Hence I.E.’s comment. That which served as her memorial, for good or bad in accordance with her deeds.
+THE MEMORIAL-PART THEREOF.⁶⁸ That which served as her memorial, for good or bad in accordance with her deeds.
 
 footnotes:
-⁶⁸ The Hebrew reads azkaratah
+⁶⁸ The Hebrew reads azkaratah. This literally means her memorial. Hence I.E.’s comment.
 
 
 
@@ -2738,11 +2738,11 @@ footnotes:
 **ותמעל מעל.** כאשר פירשתי דבר מכוסה:
 
 
-AND HAVE ACTED UNFAITHFULLY. *Va-timal ma’al* (and have acted unfaithfully) is to be understood here as I have explained.⁶⁹ It refers to something covered.⁷⁰ means to remove a cover (*me’il*), to uncover that which should remain covered. *Va-time’ol ma’al* thus means, and have committed an act of treachery.
+AND HAVE ACTED UNFAITHFULLY. *Va-timal ma’al* (and have acted unfaithfully) is to be understood here as I have explained.⁶⁹ It refers to something covered.⁷⁰
 
 footnotes:
 ⁶⁹ See I.E. on Lev. 5:15.
-⁷⁰ According to I.E. on Lev. 5:15, the phrase li-me’ol ma’al
+⁷⁰ According to I.E. on Lev. 5:15, the phrase li-me’ol ma’al means to remove a cover (me’il), to uncover that which should remain covered. Va-time’ol ma’al thus means, and have committed an act of treachery.
 
 
 
@@ -2805,10 +2805,10 @@ footnotes:
 **יפלא.** יפריש או יעשה דבר פלא כי רוב העולם הולכים אחר תאותם:
 
 
-SHALL CLEARLY UTTER A VOW. The word *yafli* means to set aside. On the other hand, it might mean doing something out of the ordinary,¹ is related to the word *pele* (wonder). for most people follow their lusts.²
+SHALL CLEARLY UTTER A VOW. The word *yafli* means to set aside. On the other hand, it might mean doing something out of the ordinary,¹ for most people follow their lusts.²
 
 footnotes:
-¹ The word yafli
+¹ The word yafli is related to the word pele (wonder).
 ² But this person took an oath to separate himself from the pleasure of drinking. Hence what he did was wondrous.
 
 
@@ -2820,10 +2820,10 @@ footnotes:
 **נדר נזיר.** פירוש נדר להיות נזיר כי נזיר הוא תאר השם:
 
 
-THE VOW OF A NAZIRITE. *Neder nazir* means an oath to be a Nazirite, for the word *nazir* (Nazirite) is an adjective.³ modifies the person who takes the oath, for according to I.E. the meaning of *neder nazir* is to be a Nazirite person. See Weiser. The word *ve-yenazeru* (that they separate) (Lev. 22:13) is related to it.
+THE VOW OF A NAZIRITE. *Neder nazir* means an oath to be a Nazirite, for the word *nazir* (Nazirite) is an adjective.³ The word *ve-yenazeru* (that they separate) (Lev. 22:13) is related to it.
 
 footnotes:
-³ Nazir
+³ Nazir modifies the person who takes the oath, for according to I.E. the meaning of neder nazir is to be a Nazirite person. See Weiser.
 
 
 ###### Ibn Ezra on Numbers 6:2:3
@@ -2834,11 +2834,11 @@ footnotes:
 **נזיר** מגזירת וינזרו שירחיק מהתאות ועשה זה לעבודת השם כי היין משחית הדעת ועבודת השם ובפרשת כי תצא מחנה ארמוז לך סוד:
 
 
-[TO CONSECRATE HIMSELF UNTO THE LORD.]⁴. This literally means to separate himself unto the Lord. Hence I.E.’s comment. To distance himself from lust. He does this in order to serve God, for wine destroys reason and the proper service of God.⁵ means to separate (himself from wine) in order to serve God. I will hint at a secret in the chapter that opens with *When thou goest forth in camp against thine enemies* (Deut. 23:10).
+[TO CONSECRATE HIMSELF UNTO THE LORD.]⁴ To distance himself from lust. He does this in order to serve God, for wine destroys reason and the proper service of God.⁵ I will hint at a secret in the chapter that opens with *When thou goest forth in camp against thine enemies* (Deut. 23:10).
 
 footnotes:
-⁴ The Hebrew reads, le-hazir la-Adonai
-⁵ Thus le-nazir la-Adonai
+⁴ The Hebrew reads, le-hazir la-Adonai. This literally means to separate himself unto the Lord. Hence I.E.’s comment.
+⁵ Thus le-nazir la-Adonai means to separate (himself from wine) in order to serve God.
 
 
 
@@ -2852,10 +2852,10 @@ footnotes:
 וטעם **מיין ושכר.** אם נדר להיותו נזיר וקדוש מיין ושכר יזיר על דעת המעתיקים ששכר גדול מהתירוש ואחרים אמרו שכר ממש כל דבר שישתכר האדם ממנו:
 
 
-[HE SHALL ABSTAIN FROM WINE AND STRONG DRINK.] Its meaning is, if he took a vow to be a Nazirite and holy, then he shall separate himself from wine and strong drink. According to the transmitters of tradition, *shekhar* (strong drink) is aged wine.⁶ refers to old wine while *yayin* refers to young wine. See Targum and Rashi. Others say that *shekhar* is to be taken literally; it refers to any drink that intoxicates a person.
+[HE SHALL ABSTAIN FROM WINE AND STRONG DRINK.] Its meaning is, if he took a vow to be a Nazirite and holy, then he shall separate himself from wine and strong drink. According to the transmitters of tradition, *shekhar* (strong drink) is aged wine.⁶ Others say that *shekhar* is to be taken literally; it refers to any drink that intoxicates a person.
 
 footnotes:
-⁶ In other words, shekhar
+⁶ In other words, shekhar refers to old wine while yayin refers to young wine. See Targum and Rashi.
 
 
 ###### Ibn Ezra on Numbers 6:3:2
@@ -2900,11 +2900,11 @@ footnotes:
 **מחרצנים.** אין לו ריע וכן זג והמפרשים אמרו חרצנים חצונים וזג פנימי' ואחרים הפכו הפירוש ויהיה פירוש מחרצנים דבק עם מכל אשר יעשה כל מה שיעשה מאלה שניהם:
 
 
-PRESSED GRAPES. The word *chartzannim* (pressed grapes) is not found anywhere else in Scripture. The same applies to the word *zag* (grape-stone). The commentaries tells us that *chartzannim* refers to the outer skin of the grape and *zag* to the pits. Others say the reverse.¹² 34b. According to these interpretations, *me-chartzannim* (from the pressed grapes)¹³ (from the pressed grapes even to the grape-stone). is connected to *nothing that is made of the grape-vine*. The meaning of our verse is that the Nazirite shall eat nothing made from the grapevine, that is, from these two things.¹⁴
+PRESSED GRAPES. The word *chartzannim* (pressed grapes) is not found anywhere else in Scripture. The same applies to the word *zag* (grape-stone). The commentaries tells us that *chartzannim* refers to the outer skin of the grape and *zag* to the pits. Others say the reverse.¹² According to these interpretations, *me-chartzannim* (from the pressed grapes)¹³ is connected to *nothing that is made of the grape-vine*. The meaning of our verse is that the Nazirite shall eat nothing made from the grapevine, that is, from these two things.¹⁴
 
 footnotes:
-¹² See Nazir
-¹³ That is, me-chartzannim ad zag
+¹² See Nazir 34b.
+¹³ That is, me-chartzannim ad zag (from the pressed grapes even to the grape-stone).
 ¹⁴ The outer skin and the pit of the grape.
 
 
@@ -2919,10 +2919,10 @@ footnotes:
 **גדל פרע.** שם הפעל מהכבד. והטעם **גדל.** יגדל:
 
 
-HE SHALL LET THE LOCKS OF THE HAIR OF HIS HEAD GROW LONG. The word *gaddel* (grow) is a *pi’el* infinitive.¹⁵). The meaning of *gaddel* is, he shall grow.
+HE SHALL LET THE LOCKS OF THE HAIR OF HIS HEAD GROW LONG. The word *gaddel* (grow) is a *pi’el* infinitive.¹⁵ The meaning of *gaddel* is, he shall grow.
 
 footnotes:
-¹⁵ Scripture employs an infinitive with the meaning of a third person imperfect (yegaddel
+¹⁵ Scripture employs an infinitive with the meaning of a third person imperfect (yegaddel).
 
 
 
@@ -2936,10 +2936,10 @@ footnotes:
 **הזירו.** שם הפעל מהכבד:
 
 
-THAT HE CONSECRATETH. The word *hazziro* (that he consecrateth) is a *hifil* infinitive.¹⁶.
+THAT HE CONSECRATETH. The word *hazziro* (that he consecrateth) is a *hifil* infinitive.¹⁶
 
 footnotes:
-¹⁶ It is not a perfect; if it were, it would be vocalized hiziro
+¹⁶ It is not a perfect; if it were, it would be vocalized hiziro.
 
 
 ###### Ibn Ezra on Numbers 6:6:2
@@ -2950,11 +2950,11 @@ footnotes:
 **על נפש מת.** תאר לנפש או יחסר גוף:
 
 
-A DEAD BODY.¹⁷. The word *met* (dead) is an adjective describing body (*nefesh*). On the other hand, the word *guf* (body) is missing from our text.¹⁸ is describing the word *guf*. Our verse reads, *nefesh met*.
+A DEAD BODY.¹⁷ The word *met* (dead) is an adjective describing body (*nefesh*). On the other hand, the word *guf* (body) is missing from our text.¹⁸
 
 footnotes:
-¹⁷ Hebrew, nefesh met
-¹⁸ In this case, the word met
+¹⁷ Hebrew, nefesh met.
+¹⁸ In this case, the word met is describing the word guf. Our verse reads, nefesh met.
 
 
 
@@ -2968,12 +2968,12 @@ footnotes:
 **לאביו ולאמו.** ואף כי לאשתו ולבתו ולאחרים ויש אומרים כי מלת נזיר מגזרת נזר והעד כי נזר אלהיו על ראשו ואיננו רחוק ודע כי כל בני אדם עבדי תאות העולם והמלך באמת שיש לו נזר ועטרת מלכות בראשו כל מי שהוא חפשי מן התאות:
 
 
-FOR HIS FATHER, OR FOR HIS MOTHER. And certainly not for his wife, his daughter, and others. Some say that the word *nazir* (Nazirite) is related to the word *nezer* (crown). *Because his consecration* (nezer) *unto God is upon his head*¹⁹) his God is upon his head.” is proof of this. This interpretation is not farfetched.²⁰. Note that most people are slaves to worldly lusts. The true king, the one who has a crown, the one who wears the royal diadem, is the person who is free from this lust.²¹, the one who wears the crown.
+FOR HIS FATHER, OR FOR HIS MOTHER. And certainly not for his wife, his daughter, and others. Some say that the word *nazir* (Nazirite) is related to the word *nezer* (crown). *Because his consecration* (nezer) *unto God is upon his head*¹⁹ is proof of this. This interpretation is not farfetched.²⁰ Note that most people are slaves to worldly lusts. The true king, the one who has a crown, the one who wears the royal diadem, is the person who is free from this lust.²¹
 
 footnotes:
-¹⁹ I.E. renders this clause, “Because the crown of (nezer
-²⁰ It is not aggadic
-²¹ Hence the term nazir
+¹⁹ I.E. renders this clause, “Because the crown of (nezer) his God is upon his head.”
+²⁰ It is not aggadic.
+²¹ Hence the term nazir, the one who wears the crown.
 
 
 
@@ -2987,11 +2987,11 @@ footnotes:
 **בפתע פתאום.** שניהם קרובים בטעם וכן אדמת עפר:
 
 
-VERY SUDDENLY. The words *peta* and *pitom*²² as very suddenly. According to I.E. the literal meaning of *peto pitom* is suddenly, suddenly. are close in meaning. The same applies to *admat afar* (dust of the earth) (Dan. 12:2).²³ and *afar* mean the same. See I.E. on Gen. 8:11 (Vol. 1, p. 115.
+VERY SUDDENLY. The words *peta* and *pitom*²² are close in meaning. The same applies to *admat afar* (dust of the earth) (Dan. 12:2).²³
 
 footnotes:
-²² J.P.S. renders peta pitom
-²³ For adamah
+²² J.P.S. renders peta pitom as very suddenly. According to I.E. the literal meaning of peto pitom is suddenly, suddenly.
+²³ For adamah and afar mean the same. See I.E. on Gen. 8:11 (Vol. 1, p. 115.
 
 
 ###### Ibn Ezra on Numbers 6:9:2
@@ -3002,10 +3002,10 @@ footnotes:
 **וטמא.** המת יטמאנו:
 
 
-AND HE DEFILE. The corpse will defile him.²⁴ does not mean and the Nazirite will defile himself, but that the corpse will defile the Nazirite.
+AND HE DEFILE. The corpse will defile him.²⁴
 
 footnotes:
-²⁴ In other words, and he defile his consecrated head
+²⁴ In other words, and he defile his consecrated head does not mean and the Nazirite will defile himself, but that the corpse will defile the Nazirite.
 
 
 ###### Ibn Ezra on Numbers 6:9:3
@@ -3016,11 +3016,11 @@ footnotes:
 **ביום טהרתו.** במי נדה כי הוא טמא מת:
 
 
-IN THE DAY OF HIS CLEANSING. By the waters of purification,²⁵ for he was defiled by a corpse.²⁶.
+IN THE DAY OF HIS CLEANSING. By the waters of purification,²⁵ for he was defiled by a corpse.²⁶
 
 footnotes:
 ²⁵ See Num. 19:1-22.
-²⁶ Ibid
+²⁶ Ibid.
 
 
 
@@ -3034,10 +3034,10 @@ footnotes:
 **אחד לחטאת ואחד לעולה.** והסוד שהוא שאמרו חז"ל ושכר עבירה עבירה:
 
 
-ONE FOR A SIN-OFFERING AND THE OTHER FOR A BURNT-OFFERING. Its secret was explained by the sages. They said that the reward of sin is sin.²⁷ 4:2. I.E.’s point is that the Nazirite must have been guilty of some sin for uncleanliness to have befallen him during his period of Naziriteship (Filwarg).
+ONE FOR A SIN-OFFERING AND THE OTHER FOR A BURNT-OFFERING. Its secret was explained by the sages. They said that the reward of sin is sin.²⁷
 
 footnotes:
-²⁷ Abot
+²⁷ Abot 4:2. I.E.’s point is that the Nazirite must have been guilty of some sin for uncleanliness to have befallen him during his period of Naziriteship (Filwarg).
 
 
 ###### Ibn Ezra on Numbers 6:11:2
@@ -3048,12 +3048,12 @@ footnotes:
 **על הנפש.** הוא על נפש מת כמו ושרט לנפש ואילו היה שחטא על נפשו לא היה השם מצוה אותו שיחזור לחטאתו:
 
 
-FOR THAT HE SINNED BY REASON OF THE BODY.²⁸. J.P.S. renders it as dead. The reference is to a dead body. Compare the word *nefesh* (body) in *Ye shall not make any cuttings in your flesh for a body* (Lev. 19:28).²⁹. J.P.S. renders it as the dead. If the sin referred to a sin committed against his very own body,³⁰ 19:a; *Nedarim* 10:2. then Scripture would not command him to return to his sin.³¹
+FOR THAT HE SINNED BY REASON OF THE BODY.²⁸ The reference is to a dead body. Compare the word *nefesh* (body) in *Ye shall not make any cuttings in your flesh for a body* (Lev. 19:28).²⁹ If the sin referred to a sin committed against his very own body,³⁰ then Scripture would not command him to return to his sin.³¹
 
 footnotes:
-²⁸ Hebrew, nefesh
-²⁹ Hebrew, la-nefesh
-³⁰ According to Rabbi Eleazar Ha-Kappar, the Nazirite sins by abstaining from wine. See Nazir
+²⁸ Hebrew, nefesh. J.P.S. renders it as dead.
+²⁹ Hebrew, la-nefesh. J.P.S. renders it as the dead.
+³⁰ According to Rabbi Eleazar Ha-Kappar, the Nazirite sins by abstaining from wine. See Nazir 19:a; Nedarim 10:2.
 ³¹ To start the days of his Nazirite term anew (v. 12).
 
 
@@ -3096,12 +3096,12 @@ BECAUSE HIS CONSECRATION WAS DEFILED. For he vowed to be a Nazirite for a fixed 
 **מלאת.** שם הפועל מבעלי האל"ף על מנהג בעלי הה"א באחרונה וכמוהו לבלתי קראת לנו:
 
 
-FULFILLED. *Melot* (fulfilled) is an infinitive. Its final root letter is an *alef*.³³. It is conjugated like a word that has a *heh* as a final root letter.³⁴. Words that end in an *alef* end in an *o* in the infinitive. Thus the infinitive of *mem, lamed, alef* should be *melo*. It is like the word *kero’ot* (call)³⁵, but whose infinitive form follows the paradigm of a word ending in a *heh*. in *that thou didst call us* (Jud. 8:1).
+FULFILLED. *Melot* (fulfilled) is an infinitive. Its final root letter is an *alef*.³³ It is conjugated like a word that has a *heh* as a final root letter.³⁴ It is like the word *kero’ot* (call)³⁵ in *that thou didst call us* (Jud. 8:1).
 
 footnotes:
-³³ Its root is mem, lamed, alef
-³⁴ Hence the ending ot
-³⁵ Which comes from the root kof, resh, alef
+³³ Its root is mem, lamed, alef.
+³⁴ Hence the ending ot. Words that end in an alef end in an o in the infinitive. Thus the infinitive of mem, lamed, alef should be melo.
+³⁵ Which comes from the root kof, resh, alef, but whose infinitive form follows the paradigm of a word ending in a heh.
 
 
 ###### Ibn Ezra on Numbers 6:13:2
@@ -3112,13 +3112,13 @@ footnotes:
 **יביא אותו.** יביא נפשו כמו וירעו הרועים אותם או יביא הכהן אותו בצווי בעל כרחו להקריב את קרבנו:
 
 
-HE SHALL BRING IT.³⁶. *Oto* can mean him or it. I.E. renders our phrase, he shall bring him. *Yavi oto* (he shall bring it) means he³⁷ shall bring himself.³⁸ (him) here has the meaning of himself. Compare, *but the shepherds fed themselves* (Ezek. 34:8).³⁹). However, in order to makes sense of the verse we must render *otam* as themselves. Similarly, *oto* (him) in our verse is to be rendered as himself. Or *yavi oto* means that the *kohen* shall bring him⁴⁰ against his will by commanding that he be forced to bring his sacrifice.
+HE SHALL BRING IT.³⁶ *Yavi oto* (he shall bring it) means he³⁷ shall bring himself.³⁸ Compare, *but the shepherds fed themselves* (Ezek. 34:8).³⁹ Or *yavi oto* means that the *kohen* shall bring him⁴⁰ against his will by commanding that he be forced to bring his sacrifice.
 
 footnotes:
-³⁶ Hebrew, oto
+³⁶ Hebrew, oto. Oto can mean him or it. I.E. renders our phrase, he shall bring him.
 ³⁷ The Nazirite.
-³⁸ In other words, oto
-³⁹ Hebrew, otam. Literally, them (otam
+³⁸ In other words, oto (him) here has the meaning of himself.
+³⁹ Hebrew, otam. Literally, them (otam). However, in order to makes sense of the verse we must render otam as themselves. Similarly, oto (him) in our verse is to be rendered as himself.
 ⁴⁰ The Nazirite if he refuses to bring his offering.
 
 
@@ -3193,10 +3193,10 @@ footnotes:
 **שער.** על שני משקלים:
 
 
-THE HAIR OF. The Hebrew word for *hair of* is vocalized in two ways.⁴⁵ (*sheva, pattach*) in our verse, and *sa’ar* (*pattach, pattach*) in Is. 7:20.
+THE HAIR OF. The Hebrew word for *hair of* is vocalized in two ways.⁴⁵
 
 footnotes:
-⁴⁵ Se’ar
+⁴⁵ Se’ar (sheva, pattach) in our verse, and sa’ar (pattach, pattach) in Is. 7:20.
 
 
 
@@ -3210,11 +3210,11 @@ footnotes:
 **בשלה.** פירוש והיא בשלה:
 
 
-WHEN IT IS SODDEN. The meaning of *beshelah* (when it is sodden) is, and it⁴⁶ is sodden.⁴⁷. This literally means the shoulder cooked. Hence I.E.’s comment.
+WHEN IT IS SODDEN. The meaning of *beshelah* (when it is sodden) is, and it⁴⁶ is sodden.⁴⁷
 
 footnotes:
 ⁴⁶ The shoulder.
-⁴⁷ Our verse reads, ha-zero’ah beshelah
+⁴⁷ Our verse reads, ha-zero’ah beshelah. This literally means the shoulder cooked. Hence I.E.’s comment.
 
 
 ###### Ibn Ezra on Numbers 6:19:2
@@ -3225,12 +3225,12 @@ footnotes:
 **התגלחו את נזרו.** הנה אות כי קדש הוא שב אל הזרוע כי הוא עיקר או ישוב הוא על המונף כלו:
 
 
-AFTER HE HATH SHAVEN HIS CONSECRATED HEAD. This is a sign that the *kodesh hu* (this is holy) (v. 20) refers to the word *shoulder*,⁴⁸ for that is the main organ that is being waved. On the other hand, the word *hu* (this)⁴⁹. may refer to all that is waved.⁵⁰ is a singular. Thus *kodesh hu* refers to all that is being waved.
+AFTER HE HATH SHAVEN HIS CONSECRATED HEAD. This is a sign that the *kodesh hu* (this is holy) (v. 20) refers to the word *shoulder*,⁴⁸ for that is the main organ that is being waved. On the other hand, the word *hu* (this)⁴⁹ may refer to all that is waved.⁵⁰
 
 footnotes:
 ⁴⁸ In our verse.
-⁴⁹ In kodesh hu
-⁵⁰ Even though hu
+⁴⁹ In kodesh hu.
+⁵⁰ Even though hu is a singular. Thus kodesh hu refers to all that is being waved.
 
 
 
@@ -3244,21 +3244,21 @@ footnotes:
 וטעם **מלבד אשר תשיג ידו.** חיוב שיתן כפי ממונו גם כפי ימי הנדר אם רבים אם מעטים ונסמכה פרשת ברכת כהנים לפרשת נזיר כאשר השלים תורת הנזיר שהוא קדוש הזכיר תורת כהנים שהם קדושים והמכחישים אמרו כי זאת הברכה היה הכהן מברך לכל מביא מנחה ונסמכה בעבור על פי אשר תשיג יד הנודר והאמת כמו שהעתיקו חז"ל והעד וישא אהרן את ידיו אל העם ויברכם ביום השמיני ונכתבה זאת הפרשה שהשם צוה בהקמת המשכן שיברך אהרן את העם ושם כתיב נשיאות כפים כי הכפים כידים רק ידים כללים:
 
 
-[BESIDE THAT FOR WHICH HIS MEANS SUFFICE.] It means that he is obligated to give in accordance with his wealth. He is also obligated to give in accordance with the days of his vow, whether they are few or whether they are many.⁵¹ The chapter dealing with the blessings of the *kohanim*⁵² follows the chapter dealing with the Nazirite because, after concluding the laws of the Nazirite who is holy, Scripture mentions the laws of the *kohanim* who are holy. Those who contradict Rabbinic tradition⁵³ say that the *kohen* used this blessing to bless all who brought a gift. They claim that the blessing of the *kohanim* follows the law of the Nazirite because the latter concludes with “beside that which the means of the celebrant suffice.”⁵⁴. However, the truth is in keeping with the tradition of our sages of blessed memory.⁵⁵ *And Aaron lifted up his hands toward the people, and blessed them* (Lev. 9:22)⁵⁶ on the eighth day⁵⁷ is proof of this. This portion⁵⁸ was written because God commanded Aaron to bless the people when the tabernacle was erected. Scripture there⁵⁹ mentions, *nesi’at kappayim* (the lifting of the hands),⁶⁰. for the word *kappayim* means the same as *yadayim* (hands).⁶¹ (lifted up his hands). According to I.E. this means the same as *va-yissa et kapav*. Thus Lev. 9:22 refers to what the rabbis call *nisi’at kappayim*, that is, the blessing given by the *kohanim*. However, the term *yadayim* is a more general term.⁶² technically refers to the fingers and their sockets (Weiser).
+[BESIDE THAT FOR WHICH HIS MEANS SUFFICE.] It means that he is obligated to give in accordance with his wealth. He is also obligated to give in accordance with the days of his vow, whether they are few or whether they are many.⁵¹ The chapter dealing with the blessings of the *kohanim*⁵² follows the chapter dealing with the Nazirite because, after concluding the laws of the Nazirite who is holy, Scripture mentions the laws of the *kohanim* who are holy. Those who contradict Rabbinic tradition⁵³ say that the *kohen* used this blessing to bless all who brought a gift. They claim that the blessing of the *kohanim* follows the law of the Nazirite because the latter concludes with “beside that which the means of the celebrant suffice.”⁵⁴ However, the truth is in keeping with the tradition of our sages of blessed memory.⁵⁵ *And Aaron lifted up his hands toward the people, and blessed them* (Lev. 9:22)⁵⁶ on the eighth day⁵⁷ is proof of this. This portion⁵⁸ was written because God commanded Aaron to bless the people when the tabernacle was erected. Scripture there⁵⁹ mentions, *nesi’at kappayim* (the lifting of the hands),⁶⁰ for the word *kappayim* means the same as *yadayim* (hands).⁶¹ However, the term *yadayim* is a more general term.⁶²
 
 footnotes:
 ⁵¹ The additional offerings brought by the Nazirite are contingent upon the length of his vow; the longer the vow period, the more sacrifices to be brought.
 ⁵² Verses 22-26.
 ⁵³ The Karaites.
-⁵⁴ I.E.’s paraphrase of beside that for which his means suffice
+⁵⁴ I.E.’s paraphrase of beside that for which his means suffice.
 ⁵⁵ The rabbis teach that this is a blessing to be given to all of Israel. This is so even though it is written in the singular.
 ⁵⁶ We thus see that Aaron blessed all of Israel. I.E. assumes that the reference is to the blessing mentioned in verses 24-26.
 ⁵⁷ Of consecration when the tabernacle was dedicated.
 ⁵⁸ Verses 24-26.
 ⁵⁹ In Lev. 9:22.
-⁶⁰ The Rabbinic term for the blessing given by the kohanim
-⁶¹ Lev. 9:22 reads: Va-yissa et yadav
-⁶² It takes in the entire hand, while kappayim
+⁶⁰ The Rabbinic term for the blessing given by the kohanim.
+⁶¹ Lev. 9:22 reads: Va-yissa et yadav (lifted up his hands). According to I.E. this means the same as va-yissa et kapav. Thus Lev. 9:22 refers to what the rabbis call nisi’at kappayim, that is, the blessing given by the kohanim.
+⁶² It takes in the entire hand, while kappayim technically refers to the fingers and their sockets (Weiser).
 
 
 
@@ -3311,10 +3311,10 @@ THE LORD MAKE HIS FACE TO SHINE UPON THEE. Its meaning is the same as *In the li
 ואם בקשת אותו בעת צרה הוא **יחנך** גם יתכן היות ויחנך ויתן לך בקשתך כטעם חנוני אתם אשר חנן אלהים מגזרת חנן:
 
 
-[AND BE GRACIOUS TO THEE.] If you make a request of God in a time of trouble, may He be gracious to you. *Ve-yechunekka* (and be gracious to thee) is similar to *channuni* (have pity) in *have pity upon me, O ye* (Job. 19:21) and *chanan* (graciously given) in *The children whom God hath graciously given* (Gen. 33:5).⁶⁴. *Ve-yechunekka* comes from the same root as *chanan*.⁶⁵
+[AND BE GRACIOUS TO THEE.] If you make a request of God in a time of trouble, may He be gracious to you. *Ve-yechunekka* (and be gracious to thee) is similar to *channuni* (have pity) in *have pity upon me, O ye* (Job. 19:21) and *chanan* (graciously given) in *The children whom God hath graciously given* (Gen. 33:5).⁶⁴ *Ve-yechunekka* comes from the same root as *chanan*.⁶⁵
 
 footnotes:
-⁶⁴ According to I.E. this should be rendered, The children whom God out His pity hath given
+⁶⁴ According to I.E. this should be rendered, The children whom God out His pity hath given.
 ⁶⁵ Which I.E. renders, to have pity. See I.E. on Ex. 22:26 (Vol. 2, p. 490).
 
 
@@ -3357,11 +3357,11 @@ AND GIVE THEE PEACE. Its meaning is similar to, *no evil* — from stones, from 
 **ושמו את שמי.** כטעם לשום שמו שם שיהיו מקודשים בשם או טעמו כאשר יזכירו שמי עליהם כי בכל אחד מהשלשה פסוקים השם הנכבד והנורא:
 
 
-SO SHALL THEY PUT MY NAME. Its meaning is similar to *to set His name there* (Deut. 14:24),⁶⁷ that is, the children of Israel be sanctified by God’s name. Or it means that when they shall mention My name over the children of Israel [I will bless them], for God’s revered and awe-inspiring name is found in each one of the three verses.⁶⁸ refers to.
+SO SHALL THEY PUT MY NAME. Its meaning is similar to *to set His name there* (Deut. 14:24),⁶⁷ that is, the children of Israel be sanctified by God’s name. Or it means that when they shall mention My name over the children of Israel [I will bless them], for God’s revered and awe-inspiring name is found in each one of the three verses.⁶⁸
 
 footnotes:
 ⁶⁷ It means that “the place” will be sanctified because it shall be called by God’s name.
-⁶⁸ Hence this is what So shall they put My name upon the children of Israel
+⁶⁸ Hence this is what So shall they put My name upon the children of Israel refers to.
 
 
 ###### Ibn Ezra on Numbers 6:27:2
@@ -3372,13 +3372,13 @@ footnotes:
 **ואני אברכם.** ויתכן היות מ"ם אברכם סימן הכהנים המברכים או יהיה סימן לישראל והטעם אם הם יברכום אני אברכם והטעם שאקיים ברכתם לפי דעתי שמ"ם אברכם סימן לכלם כהנים וישראלים:
 
 
-AND I WILL BLESS THEM. It is possible that the *mem*⁶⁹ of *va-avarekhem* is a pronominal suffix meaning them. of *avarekhem* (I will bless them) refers to the *kohanim* who utter the blessing. It means they will bless Israel, and I will bless those who bless.⁷⁰ is: the *kohanim* shall bless Israel and I will bless the *kohanim*. It is also possible that the *mem* of *avarekhem* refers to Israel.⁷¹ means and I will bless Israel. Its meaning is, if the *kohanim* bless Israel, then I will bless Israel; that is, I will fulfill the blessing of the *kohanim*. In my opinion, the *mem* of *avarekhem* refers to all of them, the *kohanim* and the Israelites.⁷² is, I will bless both Israel and the *kohanim*.
+AND I WILL BLESS THEM. It is possible that the *mem*⁶⁹ of *avarekhem* (I will bless them) refers to the *kohanim* who utter the blessing. It means they will bless Israel, and I will bless those who bless.⁷⁰ It is also possible that the *mem* of *avarekhem* refers to Israel.⁷¹ Its meaning is, if the *kohanim* bless Israel, then I will bless Israel; that is, I will fulfill the blessing of the *kohanim*. In my opinion, the *mem* of *avarekhem* refers to all of them, the *kohanim* and the Israelites.⁷²
 
 footnotes:
-⁶⁹ The mem
-⁷⁰ In other words, the meaning of So shall they put My name upon the children of Israel, and I will bless them
-⁷¹ Thus and I will bless them
-⁷² Thus the meaning of and I will bless them
+⁶⁹ The mem of va-avarekhem is a pronominal suffix meaning them.
+⁷⁰ In other words, the meaning of So shall they put My name upon the children of Israel, and I will bless them is: the kohanim shall bless Israel and I will bless the kohanim.
+⁷¹ Thus and I will bless them means and I will bless Israel.
+⁷² Thus the meaning of and I will bless them is, I will bless both Israel and the kohanim.
 
 
 
@@ -3395,14 +3395,14 @@ footnotes:
 וטעם **ויהי ביום כלות משה.** אחר ברכת כהנים כי כן היה כי ביום שנשא אהרן את ידיו אל העם ויברכם החלה חנוכת המזבח ופסוק ויהי ביום כלות משה להקים את המשכן לעד על דברי המעתיקים כי היה סותרו ומקימו וחוזר לסותרו ולהקימו כל ז' ימי המלואים להרגיל' כי טעם ויקדש אותם בהזאת הדם בשבעת ימי המלואים:
 
 
-[AND IT CAME TO PASS ON THE DAY THAT MOSES HAD MADE AN END OF SETTING UP THE TABERNACLE.] Moses made an end to the setting up of the tabernacle after the blessing of the *kohanim*,¹ blessed Israel. See Num. 6:24-26; Lev. 9:22. as this was how events unfolded.² at the end of chapter 6. On the day that Aaron lifted up his hands toward the people and blessed them,³ the dedication of the tabernacle began.⁴ The verse *And it came to pass on the day that Moses had made an end of setting up the tabernacle* is proof of the words of our sages, that Moses took the tabernacle down, raised it up and took it down again, and erected it again throughout the seven days of dedication to train the *kohanim*.⁵ indicates that the tabernacle had been set up and taken down a number of times. See I.E. on Ex. 40:2 and the notes thereto (Vol. 2, p. 754). It should be noted that I.E. there rejects the opinion that Moses erected and took down the tabernacle during the seven days of dedication. For the meaning of *and sanctified them* is that he sanctified them [the furniture, the altar, and the vessels] by the sprinkling of the blood⁶ during the seven days of dedication.⁷
+[AND IT CAME TO PASS ON THE DAY THAT MOSES HAD MADE AN END OF SETTING UP THE TABERNACLE.] Moses made an end to the setting up of the tabernacle after the blessing of the *kohanim*,¹ as this was how events unfolded.² On the day that Aaron lifted up his hands toward the people and blessed them,³ the dedication of the tabernacle began.⁴ The verse *And it came to pass on the day that Moses had made an end of setting up the tabernacle* is proof of the words of our sages, that Moses took the tabernacle down, raised it up and took it down again, and erected it again throughout the seven days of dedication to train the *kohanim*.⁵ For the meaning of *and sanctified them* is that he sanctified them [the furniture, the altar, and the vessels] by the sprinkling of the blood⁶ during the seven days of dedication.⁷
 
 footnotes:
-¹ After the kohanim
-² Chapter 7 follows the blessing of the kohanim
+¹ After the kohanim blessed Israel. See Num. 6:24-26; Lev. 9:22.
+² Chapter 7 follows the blessing of the kohanim at the end of chapter 6.
 ³ Lev. 9:22.
 ⁴ Our verse.
-⁵ According to the rabbis, had made an end of setting up the tabernacle
+⁵ According to the rabbis, had made an end of setting up the tabernacle indicates that the tabernacle had been set up and taken down a number of times. See I.E. on Ex. 40:2 and the notes thereto (Vol. 2, p. 754). It should be noted that I.E. there rejects the opinion that Moses erected and took down the tabernacle during the seven days of dedication.
 ⁶ See Ex. 29:21; Ex. 29:35-7; Lev. 8:30.
 ⁷ When the tabernacle was set up and taken down.
 
@@ -3415,10 +3415,10 @@ footnotes:
 **ואת המזבח ואת כל כליו.** דבק עם ביום כלות משה להקים את המשכן והטעם שהקים המזבח במקומו:
 
 
-AND THE ALTAR AND ALL THE VESSELS THEREOF. This is connected to *on the day that Moses had made an end of setting up the tabernacle*.⁸ also applies to *and the altar*. It means that he set the altar up in its place.
+AND THE ALTAR AND ALL THE VESSELS THEREOF. This is connected to *on the day that Moses had made an end of setting up the tabernacle*.⁸ It means that he set the altar up in its place.
 
 footnotes:
-⁸ In other words, And it came to pass on the day that Moses had made an end of setting up the tabernacle
+⁸ In other words, And it came to pass on the day that Moses had made an end of setting up the tabernacle also applies to and the altar.
 
 
 ###### Ibn Ezra on Numbers 7:1:3
@@ -3440,11 +3440,10 @@ AND ALL THE VESSELS THEREOF, AND HAD ANOINTED THEM. With the anointing oil
 **ויקדש אותם.** בדם והזכיר המזבח בעבור החנוכה:
 
 
-AND SANCTIFIED THEM. With blood. Scripture mentions the altar because of its dedication.⁹, the altar is included in *the furniture thereof*. Hence I.E. points out the altar is singled out for special mention because it had a special dedication. 
-According to I.E. sex is one of the things that creates a barrier between man and God (*Yesod Mora*, chapter 7, pp. 107 and 108). The Nazirite is an individual who takes a vow to abstain from wine and haircutting. I.E. connects wine and hair to sexuality. He believes that most sexual taboos are violated because the transgressor has imbibed wine. As to the prohibition of cutting the hair, I.E. writes, “A woman who does not fix her hair does not seek to engage in sexual relationships” (Num. 5:31). He similarly notes that the Torah states that “a razor shall not come upon the head of a Nazirite so that he does not make himself attractive to women.” (*Yesod Mora*, p. 62).
+AND SANCTIFIED THEM. With blood. Scripture mentions the altar because of its dedication.⁹
 
 footnotes:
-⁹ Prima facie
+⁹ Prima facie, the altar is included in the furniture thereof. Hence I.E. points out the altar is singled out for special mention because it had a special dedication. According to I.E. sex is one of the things that creates a barrier between man and God (Yesod Mora, chapter 7, pp. 107 and 108). The Nazirite is an individual who takes a vow to abstain from wine and haircutting. I.E. connects wine and hair to sexuality. He believes that most sexual taboos are violated because the transgressor has imbibed wine. As to the prohibition of cutting the hair, I.E. writes, “A woman who does not fix her hair does not seek to engage in sexual relationships” (Num. 5:31). He similarly notes that the Torah states that “a razor shall not come upon the head of a Nazirite so that he does not make himself attractive to women.” (Yesod Mora, p. 62).
 
 
 
@@ -3475,10 +3474,10 @@ footnotes:
 **צב.** כמו ובצבים ובפרדים מין ממיני השוורים המושכים את העגלות ויש אומרים שהוא כטעם מלאות יותר מדאי מגזרת ואת בטנך צבה בדרך רחוקה:
 
 
-COVERED. The word *tzav* (covered) here is similar to the word *tzabbim* (Utters) in *and in litters, and upon mules* (Is. 66:20). The reference is to a type of ox that pulls wagons.¹¹ (covered wagons) means wagons pulled by a *tzav*. This commentary renders Is. 66:20, *and upon oxen and mules*. Others say that *eglot tzav* (covered wagons) refers to a wagon that is overloaded and that *tzav* is connected to the word *tzavah* (swell) (Num. 5:21). However, this is farfetched.
+COVERED. The word *tzav* (covered) here is similar to the word *tzabbim* (Utters) in *and in litters, and upon mules* (Is. 66:20). The reference is to a type of ox that pulls wagons.¹¹ Others say that *eglot tzav* (covered wagons) refers to a wagon that is overloaded and that *tzav* is connected to the word *tzavah* (swell) (Num. 5:21). However, this is farfetched.
 
 footnotes:
-¹¹ According to this interpretation, here eglot tzav
+¹¹ According to this interpretation, here eglot tzav (covered wagons) means wagons pulled by a tzav. This commentary renders Is. 66:20, and upon oxen and mules.
 
 
 ###### Ibn Ezra on Numbers 7:3:2
@@ -3489,16 +3488,16 @@ footnotes:
 כבר בארתי בספר מאזנים שמ"ם שנים עשר דבק ומוכרת והטעם שנים ועשר ונסמך אל עשר לקצר כמו שלש עשרה וכן שלש אלה ובאה מלת שני עשר בחסרון מ"ם דרך קצרה:
 
 
-[AND TWELVE OXEN.] I have already explained in my work *Moznayim*¹² that the *mem* in *shenem asar* (twelve) remains both in the absolute¹³). and in the construct.¹⁴ (twelve). When a word ending in a *mem* is connected to another word, the *mem* is dropped. Hence I.E.’s comment. The meaning of *shenem asar* (twelve) is two (*shenayim*) and ten (*eser*).¹⁵ is short for *shenayim ve-asar*, Hence the change in the vowel, *shenem* rather than *shenayim*. The word *shenem* is connected to *aser* for purposes of brevity. The same applies to *shelosh elleh* (these three) (Ex. 21:11).¹⁶ is in the construct with *elleh*. Otherwise the phrase would be written *shalosh elleh*. See I.E. on Ex. 21:11 (Vol. 2, p. 464). The phrase *shene asar* (twelve)¹⁷ without the *mem* is an abridged form.¹⁸ is short for *shenem asar*.
+[AND TWELVE OXEN.] I have already explained in my work *Moznayim*¹² that the *mem* in *shenem asar* (twelve) remains both in the absolute¹³ and in the construct.¹⁴ The meaning of *shenem asar* (twelve) is two (*shenayim*) and ten (*eser*).¹⁵ The word *shenem* is connected to *aser* for purposes of brevity. The same applies to *shelosh elleh* (these three) (Ex. 21:11).¹⁶ The phrase *shene asar* (twelve)¹⁷ without the *mem* is an abridged form.¹⁸
 
 footnotes:
 ¹² A work on grammar.
-¹³ That is, in the word two (shenayim
-¹⁴ In the phrase shenem asar
-¹⁵ In other words, shenem asar
-¹⁶ Shelosh
+¹³ That is, in the word two (shenayim).
+¹⁴ In the phrase shenem asar (twelve). When a word ending in a mem is connected to another word, the mem is dropped. Hence I.E.’s comment.
+¹⁵ In other words, shenem asar is short for shenayim ve-asar, Hence the change in the vowel, shenem rather than shenayim.
+¹⁶ Shelosh is in the construct with elleh. Otherwise the phrase would be written shalosh elleh. See I.E. on Ex. 21:11 (Vol. 2, p. 464).
 ¹⁷ This is the form used in our verse.
-¹⁸ Shene asar
+¹⁸ Shene asar is short for shenem asar.
 
 
 ###### Ibn Ezra on Numbers 7:3:3
@@ -3509,10 +3508,10 @@ footnotes:
 **על שני הנשאים.** כמו לשני.
 
 
-FOR EVERY TWO OF THE PRINCES. *Al shene ha-nesi’im* means for every two of the princes.¹⁹ usually means on. I.E. points out that here it means for.
+FOR EVERY TWO OF THE PRINCES. *Al shene ha-nesi’im* means for every two of the princes.¹⁹
 
 footnotes:
-¹⁹ The word al
+¹⁹ The word al usually means on. I.E. points out that here it means for.
 
 
 ###### Ibn Ezra on Numbers 7:3:4
@@ -3523,11 +3522,11 @@ footnotes:
 אמר הכתוב וקרבנו כי כבר הזכיר המקריב והוי"ו יש לו טעם כאומר וזה קרבנו ואמר בשני הקריב את קרבנו כי כן דרך המקרא כמו ויאמר יצחק אל אברהם אביו ויאמר אבי בעבור שארכו לו הדברים וכן ויאמר המלך אחשורוש ויאמר לאסתר המלכה ולא הזכיר ביתר הנשיאים הקריב כי אחז דרך קצרה וכן לגלגלותם במספר ראובן ושמעון לבדם וכן רבים:
 
 
-[13. AND HIS OFFERING.] Scripture reads, *and his offering* because Scripture had already stated, *And he that presented* [*his offering*] (v. 12). The *vav* of *ve-korbano* (and his offering) means, and this was his offering. Scripture writes with regard to the second day, *hikriv et korbano* (he offered his offering)²⁰. There is no reason to say he offered his offering. Scripture should have read, he offered. (v. 18), for this is the style of Scripture. Compare, *And Isaac spoke unto Abraham his father, and said: ‘My father*’ (Gen. 22:7). The word father is repeated because Scripture is being lengthy. *Then spoke the king Ahasuerus and said unto Esther the queen* (Esth. 7:5) is also similar.²¹ and *spoke*). Scripture does not mention the term *hikriv* (he presented) with regard to the other princes,²² for Scripture wanted to be brief. Similarly the term *le-gulgelotam* (by their poles) is used only in the numbering of Reuben²³ and Simeon.²⁴ There are many such examples.²⁵
+[13. AND HIS OFFERING.] Scripture reads, *and his offering* because Scripture had already stated, *And he that presented* [*his offering*] (v. 12). The *vav* of *ve-korbano* (and his offering) means, and this was his offering. Scripture writes with regard to the second day, *hikriv et korbano* (he offered his offering)²⁰ (v. 18), for this is the style of Scripture. Compare, *And Isaac spoke unto Abraham his father, and said: ‘My father*’ (Gen. 22:7). The word father is repeated because Scripture is being lengthy. *Then spoke the king Ahasuerus and said unto Esther the queen* (Esth. 7:5) is also similar.²¹ Scripture does not mention the term *hikriv* (he presented) with regard to the other princes,²² for Scripture wanted to be brief. Similarly the term *le-gulgelotam* (by their poles) is used only in the numbering of Reuben²³ and Simeon.²⁴ There are many such examples.²⁵
 
 footnotes:
-²⁰ Translated literally. J.P.S. renders, he presented for his offering
-²¹ Here too Scripture employs a lengthy style (said
+²⁰ Translated literally. J.P.S. renders, he presented for his offering. There is no reason to say he offered his offering. Scripture should have read, he offered.
+²¹ Here too Scripture employs a lengthy style (said and spoke).
 ²² It is used only in regard to the offering of Nethanel the son of Zuar.
 ²³ Num. 1:20.
 ²⁴ Num. 1:22. Also see I.E. on 1:19.
@@ -3585,12 +3584,12 @@ footnotes:
 **בקר שנים.** גם הם פרים זכרים וטעמו מין הבקר והעד וכל בקר זבח השלמים עשרים וארבעה פרים:
 
 
-TWO OXEN. These were also male bullocks.³⁴ The meaning of *bakar* (oxen) is, from the kind of cattle.³⁵ (two oxen) literally means two of the kind of cattle, the reference being to two bulls. *And all the oxen for the sacrifice of peace-offerings twenty and four bullocks* (v. 88) is proof of this.³⁶ refers to bullocks.
+TWO OXEN. These were also male bullocks.³⁴ The meaning of *bakar* (oxen) is, from the kind of cattle.³⁵ *And all the oxen for the sacrifice of peace-offerings twenty and four bullocks* (v. 88) is proof of this.³⁶
 
 footnotes:
 ³⁴ They were of the same sex and kind as the young bullock.
-³⁵ Thus bakar shenayim
-³⁶ That bakar
+³⁵ Thus bakar shenayim (two oxen) literally means two of the kind of cattle, the reference being to two bulls.
+³⁶ That bakar refers to bullocks.
 
 
 
@@ -3604,18 +3603,18 @@ footnotes:
 **ביום עשתי עשר יום.** כבר בארתי בספר מאזנים למה השתנה זה המספר וטעם **עשתי.** כמו עשתנותיו מה שיולידו מחשבותיו כאילו העשר הוליד והוא סוד גדול. ויאמר רבי יונה הספרדי כי פירושו על שתי עשר והטעם החשבון שהוא קודם ממנו והנה טעה שתי טעיות גדולות. האחד כי חשבון שנים עשר הוא על אחד עשר הפך דבורו והעד הנאמן מבן עשרים שנה ומעלה. והטעות השנית כי אילו היה על שתי היה ראוי שיאמר עשני עשר ולא עשתי עשר כי עשתי לשון נקבה רק עשתי מלה אחת:
 
 
-ON THE ELEVENTH DAY. I have already explained in my work *moznayim* why this number³⁷ (eleven). differs [from the other numbers].³⁸ (2) *asar*; 13, *sheloshah* (3) *asar* (10); etc. However, the word for eleven in our verse is *ashte asar* and not *ahad* (1) *asar* (10). The word *ashte* in (*ashte asar*, eleven) is similar to the word *eshtonotav* (his thoughts) (Ps. 146:4). It (*ashte*) refers to that which a person’s thoughts give birth to. The number ten, as it were begets [eleven, etc.]. This is a great secret.³⁹, p. 163). Rabbi Jonah the Sephardi⁴⁰ says that *ashte asar* is short for *al shete asar*. Its meaning is, the number that precedes twelve.⁴¹ means eleven. Now Rabbi Jonah made two great mistakes. One, contrary to his words, the number twelve is beyond (*al*) the number eleven.⁴² means above, not before. Hence if *ashte asar* is short for *al shetem asar*, then its meaning is, not before 12 but beyond 12. *From twenty years old and upward* (va-ma’alah) (Num. 1:3) is proof of the aforementioned.⁴³ and *al* come from the same root. We thus see that *al* means upward or beyond, not before. His second mistake is that if the word *ashte* is short for *al shete*, then the text should have read *ashne asar*,⁴⁴. not *ashte asar*. For *ashte* is in the feminine.⁴⁵ is short for *shetem asar*. *Shetem asar* is feminine. Now *yom* is masculine. Why would Scripture employ a feminine? *Ashte* is therefore one word.
+ON THE ELEVENTH DAY. I have already explained in my work *moznayim* why this number³⁷ differs [from the other numbers].³⁸ The word *ashte* in (*ashte asar*, eleven) is similar to the word *eshtonotav* (his thoughts) (Ps. 146:4). It (*ashte*) refers to that which a person’s thoughts give birth to. The number ten, as it were begets [eleven, etc.]. This is a great secret.³⁹ Rabbi Jonah the Sephardi⁴⁰ says that *ashte asar* is short for *al shete asar*. Its meaning is, the number that precedes twelve.⁴¹ Now Rabbi Jonah made two great mistakes. One, contrary to his words, the number twelve is beyond (*al*) the number eleven.⁴² *From twenty years old and upward* (va-ma’alah) (Num. 1:3) is proof of the aforementioned.⁴³ His second mistake is that if the word *ashte* is short for *al shete*, then the text should have read *ashne asar*,⁴⁴ not *ashte asar*. For *ashte* is in the feminine.⁴⁵ *Ashte* is therefore one word.
 
 footnotes:
-³⁷ Ashte asar
-³⁸ All the other teens are written by adding the one number to ten. For example, 12 is written shenem
-³⁹ According to I.E., “Ten is the foundation of all sums, for all sums that follow ten are made up of a part or parts of ten, or come into being by doubling ten, multiplying ten, or a combination of the two” (The Secret of the Torah
+³⁷ Ashte asar (eleven).
+³⁸ All the other teens are written by adding the one number to ten. For example, 12 is written shenem (2) asar; 13, sheloshah (3) asar (10); etc. However, the word for eleven in our verse is ashte asar and not ahad (1) asar (10).
+³⁹ According to I.E., “Ten is the foundation of all sums, for all sums that follow ten are made up of a part or parts of ten, or come into being by doubling ten, multiplying ten, or a combination of the two” (The Secret of the Torah, p. 163).
 ⁴⁰ Jonah ibn Janach, the eleventh-century grammarian.
-⁴¹ In other words, ashte asar
-⁴² In other words, the word al
-⁴³ Va-ma’alah
-⁴⁴ Because the word for 12 is shenem asar
-⁴⁵ According to Rabbi Jonah, ashte
+⁴¹ In other words, ashte asar means eleven.
+⁴² In other words, the word al means above, not before. Hence if ashte asar is short for al shetem asar, then its meaning is, not before 12 but beyond 12.
+⁴³ Va-ma’alah and al come from the same root. We thus see that al means upward or beyond, not before.
+⁴⁴ Because the word for 12 is shenem asar.
+⁴⁵ According to Rabbi Jonah, ashte is short for shetem asar. Shetem asar is feminine. Now yom is masculine. Why would Scripture employ a feminine?
 
 
 
@@ -3629,13 +3628,13 @@ footnotes:
 וטעם **ובבא משה.** יתכן שתחלת הדבור שהוא ויקרא אל משה היה כאשר נשלמה החנוכה וכל המדקדקים אמרו כי מדבר אליו מבנין התפעל והתי"ו מובלע ולפי דעתי שהוא שם הפועל כמו הנה לא ידעתי דבר והמ"ם תחת מן למשפט הלשון:
 
 
-[AND WHEN MOSES WENT IN.] It is likely that the beginning of God’s word to Moses [in the tabernacle], which is what *And the Lord called unto Moses* (Lev. 1:1) refers to, was uttered when the dedication of the tabernacle was completed. All the grammarians say that the word *middabber* (speaking) in *speaking unto him* is a *hitpa’el*⁴⁶ with the *tav* swallowed.⁴⁷. In other words, *middabber* is short for *mitdabber*. However, in my opinion *middadbber* is an infinitive. It is similar to the word *dabber* (speak)⁴⁸ in *behold, I cannot speak* (Jer. 1:5). The *mem* prefixed to *middabber* is in place of the word *min*, as is the rule in the Hebrew language.⁴⁹ placed in front of a word has the meaning of from. I.E. renders *va-yishma et ha-kol middabber elav* (then he heard the voice speaking unto him) as, then he heard the voice of the One who spoke to him.
+[AND WHEN MOSES WENT IN.] It is likely that the beginning of God’s word to Moses [in the tabernacle], which is what *And the Lord called unto Moses* (Lev. 1:1) refers to, was uttered when the dedication of the tabernacle was completed. All the grammarians say that the word *middabber* (speaking) in *speaking unto him* is a *hitpa’el*⁴⁶ with the *tav* swallowed.⁴⁷ However, in my opinion *middadbber* is an infinitive. It is similar to the word *dabber* (speak)⁴⁸ in *behold, I cannot speak* (Jer. 1:5). The *mem* prefixed to *middabber* is in place of the word *min*, as is the rule in the Hebrew language.⁴⁹
 
 footnotes:
 ⁴⁶ So too Rashi.
-⁴⁷ By the dallet
+⁴⁷ By the dallet. In other words, middabber is short for mitdabber.
 ⁴⁸ Which is an infinitive.
-⁴⁹ A mem
+⁴⁹ A mem placed in front of a word has the meaning of from. I.E. renders va-yishma et ha-kol middabber elav (then he heard the voice speaking unto him) as, then he heard the voice of the One who spoke to him.
 
 
 ###### Ibn Ezra on Numbers 7:89:2
@@ -3695,12 +3694,12 @@ footnotes:
 **אל מול פני המנורה.** פירוש והאיר אל עבר פניה והנה מלת האיר יוצאה כמו תאיר נרי ואין כן יאירו והארץ האירה ונסמכה זאת הפרשה להורות כי הדבור יהיה גם בלילה כי שם יהיה הנר דלוק ולא יכבה:
 
 
-IN FRONT OF THE CANDLESTICK. This explains *to give light* (he’ir) *over against it* (Ex. 25:37).² is, shall give light in front of the candlestick. Now the word *he’ir* (give light)³ is transitive. It is similar to the word *ta’ir* (dost light) in *For Thou dost light my light* (Ps. 18:29). However, this is not the case with the word *ya’iru* (shall give light)⁴ (shall give light) is intransitive and means shall shine, not shall shine upon. I.E. renders our clause, *shall shine in front of the candlestick*. and the word *he’irah* (did shine) in *and the earth did shine* (Ezek. 43:2). This section⁵ follows⁶ in order to teach that God’s word also came at night, for the light was to burn in the tabernacle and was not to be extinguished.
+IN FRONT OF THE CANDLESTICK. This explains *to give light* (he’ir) *over against it* (Ex. 25:37).² Now the word *he’ir* (give light)³ is transitive. It is similar to the word *ta’ir* (dost light) in *For Thou dost light my light* (Ps. 18:29). However, this is not the case with the word *ya’iru* (shall give light)⁴ and the word *he’irah* (did shine) in *and the earth did shine* (Ezek. 43:2). This section⁵ follows⁶ in order to teach that God’s word also came at night, for the light was to burn in the tabernacle and was not to be extinguished.
 
 footnotes:
-² In other words, the meaning of to give light over against it
+² In other words, the meaning of to give light over against it is, shall give light in front of the candlestick.
 ³ In Ex. 25:37.
-⁴ In our verse. According to I.E., ya’iru
+⁴ In our verse. According to I.E., ya’iru (shall give light) is intransitive and means shall shine, not shall shine upon. I.E. renders our clause, shall shine in front of the candlestick.
 ⁵ Verses 1-4.
 ⁶ The statement telling us that God spoke to Moses in the tent of meeting.
 
@@ -3730,10 +3729,10 @@ footnotes:
 **מקשה.** פירשתיו:
 
 
-BEATEN. I have already explained the meaning of *mikshah* (beaten).⁸ means equal” (I.E. on Ex. 25:31, Vol. 2, p. 547). According to I.E. the various parts of the menorah were of equal size.
+BEATEN. I have already explained the meaning of *mikshah* (beaten).⁸
 
 footnotes:
-⁸ “Mikshah
+⁸ “Mikshah means equal” (I.E. on Ex. 25:31, Vol. 2, p. 547). According to I.E. the various parts of the menorah were of equal size.
 
 
 ###### Ibn Ezra on Numbers 8:4:3
@@ -3822,12 +3821,12 @@ footnotes:
 **מי חטאת.** כמו תחטאני או טעמו כחטאת הקרבן:
 
 
-THE WATER OF PURIFICATION. *Chattat* (purification)¹⁶ usually means sin. Hence I.E.’s comment. here is similar to the word *techatteni* (purify me) (Ps. 51:9).¹⁷ Or it is possible that the *me chattat* (the water of purification) was similar to a sin offering (*korban chattat*).¹⁸ (the water of purification) means sin water, water which serves as a sin offering. In other words, the water atones for sin.
+THE WATER OF PURIFICATION. *Chattat* (purification)¹⁶ here is similar to the word *techatteni* (purify me) (Ps. 51:9).¹⁷ Or it is possible that the *me chattat* (the water of purification) was similar to a sin offering (*korban chattat*).¹⁸
 
 footnotes:
-¹⁶ The word chattat
+¹⁶ The word chattat usually means sin. Hence I.E.’s comment.
 ¹⁷ Translated according to I.E.
-¹⁸ In this case, me chattat
+¹⁸ In this case, me chattat (the water of purification) means sin water, water which serves as a sin offering. In other words, the water atones for sin.
 
 
 ###### Ibn Ezra on Numbers 8:7:2
@@ -3838,12 +3837,12 @@ footnotes:
 **הזה עליהם.** אמר רבי משה שפ"א הפעל נו"ן כמו הכה תכה ונכון הוא:
 
 
-SPRINKLE…UPON THEM. Rabbi Moses¹⁹ says that the first root letter of *hazzeh* (sprinkle) is a *nun*.²⁰ is *nun, zayin, heh*. Compare, *hakkeh*²¹ (and of *takkeh*) is *nun, kof, heh*. Thus *hazzeh* is like *hakkeh*. They are both in the *hifil* and they both come from a root that opens with a *nun*. *takkeh* (thou shalt surely smite) (Deut. 13:16). Rabbi Moses is correct.
+SPRINKLE…UPON THEM. Rabbi Moses¹⁹ says that the first root letter of *hazzeh* (sprinkle) is a *nun*.²⁰ Compare, *hakkeh*²¹ *takkeh* (thou shalt surely smite) (Deut. 13:16). Rabbi Moses is correct.
 
 footnotes:
 ¹⁹ Moses ibn Gikatilla, an 11th-century Spanish philologist and Bible commentator.
-²⁰ In other words, the root of hazzeh
-²¹ The root of hakkeh
+²⁰ In other words, the root of hazzeh is nun, zayin, heh.
+²¹ The root of hakkeh (and of takkeh) is nun, kof, heh. Thus hazzeh is like hakkeh. They are both in the hifil and they both come from a root that opens with a nun.
 
 
 ###### Ibn Ezra on Numbers 8:7:3
@@ -3854,11 +3853,11 @@ footnotes:
 **והעבירו תער על כל בשרם.** וכבר העבירו תער אמרו המעתיקים אפילו הזקן ולא הפאה:
 
 
-AND LET THEM CAUSE A RAZOR TO PASS OVER ALL THEIR FLESH. Its meaning is, and they have already caused a razor to pass over their flesh.²² (and let them cause to pass) is a pluperfect. I.E. comments thus because the shaving of the body preceded the sprinkling. The sages said²³ 40-41. even the beard,²⁴ but not the corner of the beard.²⁵
+AND LET THEM CAUSE A RAZOR TO PASS OVER ALL THEIR FLESH. Its meaning is, and they have already caused a razor to pass over their flesh.²² The sages said²³ even the beard,²⁴ but not the corner of the beard.²⁵
 
 footnotes:
-²² In other words, ve-he’eviru
-²³ See Nazir
+²² In other words, ve-he’eviru (and let them cause to pass) is a pluperfect. I.E. comments thus because the shaving of the body preceded the sprinkling.
+²³ See Nazir 40-41.
 ²⁴ See Lev. 14:9.
 ²⁵ See Lev. 21:5.
 
@@ -3885,12 +3884,12 @@ footnotes:
 **והטהרו.** מבנין התפעל והתי"ו מובלע וכן המתקדשים והמטהרים:
 
 
-[AND CLEANSE THEMSELVES.] The word *ve-hitteharu* (and cleanse themselves) is a *hitpa’el*.²⁷ in it. The *tav* of the *hitpa’el* is swallowed.²⁸. Compare, *ha-mitkaddeshim ve-ha-mittaharim*²⁹ is in the *hitpa’el* and does not have a *tav* in it, for its *tav* is swallowed by its *tet*. (They that sanctify themselves and purify themselves) (Is. 66:17).
+[AND CLEANSE THEMSELVES.] The word *ve-hitteharu* (and cleanse themselves) is a *hitpa’el*.²⁷ The *tav* of the *hitpa’el* is swallowed.²⁸ Compare, *ha-mitkaddeshim ve-ha-mittaharim*²⁹ (They that sanctify themselves and purify themselves) (Is. 66:17).
 
 footnotes:
-²⁷ Even though it does not have a tav
-²⁸ By the tet
-²⁹ Mittaharim
+²⁷ Even though it does not have a tav in it.
+²⁸ By the tet.
+²⁹ Mittaharim is in the hitpa’el and does not have a tav in it, for its tav is swallowed by its tet.
 
 
 
@@ -3904,10 +3903,10 @@ footnotes:
 **פר בן בקר.** קטן:
 
 
-A YOUNG BULLOCK. The term *ben bakar* indicates a young bullock.³⁰) *ben bakar* (the son of cattle). I.E. points out that this should be interpreted as a bull, a young bovine.
+A YOUNG BULLOCK. The term *ben bakar* indicates a young bullock.³⁰
 
 footnotes:
-³⁰ The Hebrew literally reads, a bull (par
+³⁰ The Hebrew literally reads, a bull (par) ben bakar (the son of cattle). I.E. points out that this should be interpreted as a bull, a young bovine.
 
 
 ###### Ibn Ezra on Numbers 8:8:2
@@ -3929,13 +3928,13 @@ FINE FLOUR. Three-tenth parts (of an *efah*) as is the law.
 **תקח לחטאת.** בציווי כי הם יקחו והטעם יתנו כמו ויקחו לי תרומה או יקחו עמם כמו ויקחו להם איש שה לבית אבות:
 
 
-SHALT THOU TAKE. By issuing a command, for the Levites shall take.³¹ (the Levites) *take a young bullock*. Thus it is the Levites who do the taking. The meaning of *Then let them take* (ve-lakechu) is, then let them give.³² means shalt thou offer. Compare, *ve-yikechu li terumah* (that they take for Me an offering).³³) to Me an offering. We thus see that the Hebrew word *yikkach* (to take) sometimes has the meaning of to give. On the other hand, the meaning of *Then let them take* might be that they shall take with them.³⁴ (then let them take) has its usual meaning. Compare, *they shall take* (ve-yikechu) *to them every man a lamb, according to their fathers’ houses* (Ex. 12:3).
+SHALT THOU TAKE. By issuing a command, for the Levites shall take.³¹ The meaning of *Then let them take* (ve-lakechu) is, then let them give.³² Compare, *ve-yikechu li terumah* (that they take for Me an offering).³³ On the other hand, the meaning of *Then let them take* might be that they shall take with them.³⁴ Compare, *they shall take* (ve-yikechu) *to them every man a lamb, according to their fathers’ houses* (Ex. 12:3).
 
 footnotes:
-³¹ Our verse opens by saying, Then let them
-³² In other words, shalt thou take
-³³ Literally, that they give (ve-yikechu
-³⁴ In this case, ve-lakechu
+³¹ Our verse opens by saying, Then let them (the Levites) take a young bullock. Thus it is the Levites who do the taking.
+³² In other words, shalt thou take means shalt thou offer.
+³³ Literally, that they give (ve-yikechu) to Me an offering. We thus see that the Hebrew word yikkach (to take) sometimes has the meaning of to give.
+³⁴ In this case, ve-lakechu (then let them take) has its usual meaning.
 
 
 
@@ -3949,10 +3948,10 @@ footnotes:
 **לפני ה'.** והטעם כאשר תקריבם לפני האהל יסמכו בני הלוים את ידם על ראש כל אחד מהפרים ורבים כן:
 
 
-BEFORE THE LORD. Its meaning is, when you present the Levites before the tent, the Levites shall lay their hands upon the head of each one of the bullocks.³⁵ (upon the heads of the bullocks). This literally reads, upon the head of the bullocks. I.E. interprets this to mean upon the head of each one of the bullocks. There are many similar instances in Scripture.
+BEFORE THE LORD. Its meaning is, when you present the Levites before the tent, the Levites shall lay their hands upon the head of each one of the bullocks.³⁵ There are many similar instances in Scripture.
 
 footnotes:
-³⁵ Our verse reads, al rosh ha-parim
+³⁵ Our verse reads, al rosh ha-parim (upon the heads of the bullocks). This literally reads, upon the head of the bullocks. I.E. interprets this to mean upon the head of each one of the bullocks.
 
 
 
@@ -3995,10 +3994,10 @@ footnotes:
 **והנפת.** בצווי כמו יעשה להם:
 
 
-AND OFFER THEM FOR A WAVE-OFFERING. Via your command. Compare, *And offer thou* (v. 12).³⁸. 38. The *Mikra’ot Gedolot* reads, and whatsoever there may be to do with them (Num. 4:26). However, this appears to be an error. See Filwarg.
+AND OFFER THEM FOR A WAVE-OFFERING. Via your command. Compare, *And offer thou* (v. 12).³⁸
 
 footnotes:
-³⁸ So Vat. Ebr
+³⁸ So Vat. Ebr. 38. The Mikra’ot Gedolot reads, and whatsoever there may be to do with them (Num. 4:26). However, this appears to be an error. See Filwarg.
 
 
 
@@ -4054,17 +4053,17 @@ AND OFFER THEM. Via your command.
 **כי נתונים נתונים.** הם ובניהם ישראל נתנום לי ואני לקחתי אותם לי והטעם קבלתים ולא נתנום בעבור פדיון פטרת כל רחם. ופטרת ופטר שתי לשונות כמו צדקה וצדק או על משקל אחר:
 
 
-FOR THEY ARE WHOLLY GIVEN UNTO ME. They, and their children, are given unto Me.⁴⁰ (for they are wholly given unto Me). I.E. believes that the first *netunim* refers to the Levites and the second to the children of the Levites. The Israelites gave them to Me⁴¹ *and I took them unto Me*;⁴². that is, I accepted them. Why are they given [unto Me]?⁴³. 38. The printed texts apparently read, they are not given (unto me). This is an obvious error. In order to redeem all that openeth the womb. The word *pitrat* (openeth) and *peter* (openeth)⁴⁴ (that openeth the womb). The Book of Exodus refers to the first-born as *peter…rechem* (openeth the womb) (Ex. 13:2). are two different words.⁴⁵ Compare, *tzedek* (righteousness) and *tzedakah* (righteousness).⁴⁶ refers to any act of righteousness. *Tzedakah* in rabbinic literature refers to a gift of charity. Or they might be the same word in two paradigms.⁴⁷ and *pitrat*.
+FOR THEY ARE WHOLLY GIVEN UNTO ME. They, and their children, are given unto Me.⁴⁰ The Israelites gave them to Me⁴¹ *and I took them unto Me*;⁴² that is, I accepted them. Why are they given [unto Me]?⁴³ In order to redeem all that openeth the womb. The word *pitrat* (openeth) and *peter* (openeth)⁴⁴ are two different words.⁴⁵ Compare, *tzedek* (righteousness) and *tzedakah* (righteousness).⁴⁶ Or they might be the same word in two paradigms.⁴⁷
 
 footnotes:
-⁴⁰ The Hebrew reads, ki netunim, netunim li
+⁴⁰ The Hebrew reads, ki netunim, netunim li (for they are wholly given unto Me). I.E. believes that the first netunim refers to the Levites and the second to the children of the Levites.
 ⁴¹ See verses 9 and 10.
-⁴² “And I took them unto Me” is I.E.’s paraphrase of have I taken them unto Me
-⁴³ So Vat. Ebr
-⁴⁴ Our verse refers to the first born as pitrat…ṙechem
+⁴² “And I took them unto Me” is I.E.’s paraphrase of have I taken them unto Me.
+⁴³ So Vat. Ebr. 38. The printed texts apparently read, they are not given (unto me). This is an obvious error.
+⁴⁴ Our verse refers to the first born as pitrat…ṙechem (that openeth the womb). The Book of Exodus refers to the first-born as peter…rechem (openeth the womb) (Ex. 13:2).
 ⁴⁵ There is a difference in nuance between these two words. However, I.E. does not explain how they differ. For another interpretation, see Filwarg.
-⁴⁶ Tzedek
-⁴⁷ In other words, there is no difference between peter
+⁴⁶ Tzedek refers to any act of righteousness. Tzedakah in rabbinic literature refers to a gift of charity.
+⁴⁷ In other words, there is no difference between peter and pitrat.
 
 
 
@@ -4156,14 +4155,14 @@ THUS DID MOSES AND AARON. Moses by command, Aaron by waving them, and Israel by 
 **ויכפר עליהם.** וכבר כפר עליהם ויש אומרים כי בתחלה התחטאו ואחר כן סמכו ידיהם על הפרים ואיננו רחוק ואם כן יהיה פירוש והעמדת את הלוים וכבר העמדתם בתחלה:
 
 
-AND AARON MADE ATONEMENT FOR THEM. And Aaron had already made atonement for them.⁵³ is a pluperfect that means had made atonement. Others say that the Levites first purified themselves and afterwards laid their hands on the bullocks.⁵⁴ This interpretation is not far off the mark.⁵⁵ (and made atonement). If this is so, then the meaning of *And thou shalt set the Levites* (v. 13) is: and you have already set the Levites⁵⁶ at the beginning.⁵⁷ (had atoned) is not a pluperfect.
+AND AARON MADE ATONEMENT FOR THEM. And Aaron had already made atonement for them.⁵³ Others say that the Levites first purified themselves and afterwards laid their hands on the bullocks.⁵⁴ This interpretation is not far off the mark.⁵⁵ If this is so, then the meaning of *And thou shalt set the Levites* (v. 13) is: and you have already set the Levites⁵⁶ at the beginning.⁵⁷
 
 footnotes:
-⁵³ Before Aaron offered them as a sacred gift before the Lord. Thus va-yekhapper
+⁵³ Before Aaron offered them as a sacred gift before the Lord. Thus va-yekhapper is a pluperfect that means had made atonement.
 ⁵⁴ After which Aaron offered them for a wave offering and made atonement for them (Krinsky).
-⁵⁵ For it is based on a literal interpretation of va-yekhapper
+⁵⁵ For it is based on a literal interpretation of va-yekhapper (and made atonement).
 ⁵⁶ The atonement ritual was the final act in the cleansing ritual of the Levites.
-⁵⁷ That is, before Aaron made atoonement fot them. Thus our verse does not contradict verse 13. In this case, va-yekhapper
+⁵⁷ That is, before Aaron made atoonement fot them. Thus our verse does not contradict verse 13. In this case, va-yekhapper (had atoned) is not a pluperfect.
 
 
 
@@ -4194,12 +4193,12 @@ footnotes:
 **זאת אשר ללוים.** והטעם זאת הקצבה ואין מבן שלשים שנה מכחיש זה הפסוק כי מבן שלשים שנה הוא לעבודת משא ומבן חמש ועשרים לעבודת האהל:
 
 
-THIS IS THAT WHICH PERTAINETH UNTO THE LEVITES. Its meaning is, this is the set time of service which pertains to the Levites.⁵⁹ (this is) is short for *zot ha-kitzvah* (the set time of service). The verse reading *from thirty years and upward* (Num. 4:23)⁶⁰. does not contradict our verse,⁶¹ 24a, they begin their studies at the age of 25 and their service at the age of 30. See Rashi. for *from thirty years and upward* refers to the service of bearing burdens (Num. 4:24), while our verse, which reads *from twenty and five years all and upward*, refers to the service in the work of the tent of meeting.
+THIS IS THAT WHICH PERTAINETH UNTO THE LEVITES. Its meaning is, this is the set time of service which pertains to the Levites.⁵⁹ The verse reading *from thirty years and upward* (Num. 4:23)⁶⁰ does not contradict our verse,⁶¹ for *from thirty years and upward* refers to the service of bearing burdens (Num. 4:24), while our verse, which reads *from twenty and five years all and upward*, refers to the service in the work of the tent of meeting.
 
 footnotes:
-⁵⁹ In other words, zot
-⁶⁰ Num. 4:23 gives as the age of all that enter…to do service in the tent of meeting
-⁶¹ According to Hullin
+⁵⁹ In other words, zot (this is) is short for zot ha-kitzvah (the set time of service).
+⁶⁰ Num. 4:23 gives as the age of all that enter…to do service in the tent of meeting.
+⁶¹ According to Hullin 24a, they begin their studies at the age of 25 and their service at the age of 30. See Rashi.
 
 
 ###### Ibn Ezra on Numbers 8:24:2
@@ -4210,10 +4209,10 @@ footnotes:
 וטעם **לצבא.** להמנות עם צבא העובדים:
 
 
-The meaning of *li-tzeva* (to perform the service) is, to be counted among the host of workers.⁶² means a host. Hence I.E.’s interpretation.
+The meaning of *li-tzeva* (to perform the service) is, to be counted among the host of workers.⁶²
 
 footnotes:
-⁶² The word tzava
+⁶² The word tzava means a host. Hence I.E.’s interpretation.
 
 
 
@@ -4296,10 +4295,10 @@ STAY YE. At the opening of the tent of meeting.
 **או בדרך רחוקה.** אין לחפש כי כבר העתיקי חז"ל כמה היא הרחוקה:
 
 
-IN A JOURNEY AFAR OFF. We do not have to search for the meaning of this phrase, for our sages have already transmitted to us the meaning of *afar off*.¹. 9:2, *afar off* means outside of the threshold of the temple courtyard. For other opinions see *Pes*. 9:2.
+IN A JOURNEY AFAR OFF. We do not have to search for the meaning of this phrase, for our sages have already transmitted to us the meaning of *afar off*.¹
 
 footnotes:
-¹ According to the Mishnah, Pes
+¹ According to the Mishnah, Pes. 9:2, afar off means outside of the threshold of the temple courtyard. For other opinions see Pes. 9:2.
 
 
 ###### Ibn Ezra on Numbers 9:10:2
@@ -4335,10 +4334,10 @@ OR OF YOUR GENERATIONS. This refers to both a person who is unclean by reason of
 **ובדרך לא היה.** או בדרך וכן ומכה אביו ואמו:
 
 
-AND IS NOT ON A JOURNEY. *U-ve-derekh* (and on a journey) is to be rendered, or is on a journey.² of *u-ve-derekh* is to be rendered “or,” not “and.” I.E. comments thus because he believes that the law of being far off did not apply in the wilderness (I.E. on verse 10). Hence he reads our verse as follows: But the man that is unclean in the wilderness, and is on a journey in future generations. So Filwarg. For additional interpretations see Krinsky and Avi Ezri. *U-makkeh aviv ve-immo* (and he that smiteth his father, or his mother)³ (Ex. 21:15) is similar.⁴
+AND IS NOT ON A JOURNEY. *U-ve-derekh* (and on a journey) is to be rendered, or is on a journey.² *U-makkeh aviv ve-immo* (and he that smiteth his father, or his mother)³ (Ex. 21:15) is similar.⁴
 
 footnotes:
-² In other words, the vav
+² In other words, the vav of u-ve-derekh is to be rendered “or,” not “and.” I.E. comments thus because he believes that the law of being far off did not apply in the wilderness (I.E. on verse 10). Hence he reads our verse as follows: But the man that is unclean in the wilderness, and is on a journey in future generations. So Filwarg. For additional interpretations see Krinsky and Avi Ezri.
 ³ Literally, and he that smiteth his father and his mother.
 ⁴ In that its meaning is, and he that smiteth his father, or his mother.
 
@@ -4386,10 +4385,10 @@ footnotes:
 **וביום הקים את המשכן.** החל לספור מסעי ישראל הוצרך להזכיר הענן שחנה על המשכן כי בחנותו יחנו ובנסעם יסעו:
 
 
-AND ON THE DAY THAT THE TABERNACLE WAS REARED UP. Scripture begins to count the journeys of Israel. It was thus compelled to make mention of the cloud that rested on the tabernacle, for when it camped they camped and when it journeyed⁸. 38. Our texts read, *when they journeyed, they journeyed*. they journeyed.
+AND ON THE DAY THAT THE TABERNACLE WAS REARED UP. Scripture begins to count the journeys of Israel. It was thus compelled to make mention of the cloud that rested on the tabernacle, for when it camped they camped and when it journeyed⁸ they journeyed.
 
 footnotes:
-⁸ So Vat. Ebr
+⁸ So Vat. Ebr. 38. Our texts read, when they journeyed, they journeyed.
 
 
 ###### Ibn Ezra on Numbers 9:15:2
@@ -4400,10 +4399,10 @@ footnotes:
 **לאהל העדות.** על אהל ורבים כן:
 
 
-EVEN THE TENT OF THE TESTIMONY. *Le-ohel* (even the tent) is to be rendered, on the tent.⁹ usually has the meaning of to. Hence I.E.’s comment. I.E. renders our verse, the cloud covered the tabernacle, on the tent of the testimony. There are many such instances in Scripture.
+EVEN THE TENT OF THE TESTIMONY. *Le-ohel* (even the tent) is to be rendered, on the tent.⁹ There are many such instances in Scripture.
 
 footnotes:
-⁹ The lamed
+⁹ The lamed usually has the meaning of to. Hence I.E.’s comment. I.E. renders our verse, the cloud covered the tabernacle, on the tent of the testimony.
 
 
 
@@ -4449,13 +4448,13 @@ footnotes:
 **או יומם ולילה.** הנה פעמים יסעו בלילה ויש אומרים כי פירושו יומם ולילה כמשמעו והוא הנכון בעיני והעד או יומם:
 
 
-OR IF IT CONTINUED BY DAY AND BY NIGHT. They thus occasionally journeyed at night.¹² (by day and by night) is to be rendered, by day *or* by night. Our verse reads as follows: or if it (the cloud) continued by day or by night, when the cloud was taken up they journeyed. In other words, sometimes the cloud stayed over the tabernacle during the day and was taken up at the beginning of the night. Thus Israel at times took up their journey at night. Others say that *yomam va-laylah* (by day and by night) is to be interpreted literally.¹³ of *yomam va-laylah* is to be translated literally. Thus *yomam va-laylah* means by day *and* by night. Therefore what the verse is telling us is that the cloud continued on the tabernacle a day and a night and was taken up in the morning, and then Israel journeyed. The verse thus teaches that Israel journeyed in the morning, not at night. This interpretation appears correct to me. The term *yomayim* (two days) (v. 22)¹⁴. 38. See also Filwarg. The printed texts have *yomam*. is proof that this interpretation is correct.¹⁵ follows *yomam va-laylah*. *Yomayim* refers to two days and two nights. Hence *yomam va-laylah* must refer to a day and a night.
+OR IF IT CONTINUED BY DAY AND BY NIGHT. They thus occasionally journeyed at night.¹² Others say that *yomam va-laylah* (by day and by night) is to be interpreted literally.¹³ This interpretation appears correct to me. The term *yomayim* (two days) (v. 22)¹⁴ is proof that this interpretation is correct.¹⁵
 
 footnotes:
-¹² This means that yomam va-laylah
-¹³ In other words, the vav
-¹⁴ So Vat. Ebr
-¹⁵ The term yomayim
+¹² This means that yomam va-laylah (by day and by night) is to be rendered, by day or by night. Our verse reads as follows: or if it (the cloud) continued by day or by night, when the cloud was taken up they journeyed. In other words, sometimes the cloud stayed over the tabernacle during the day and was taken up at the beginning of the night. Thus Israel at times took up their journey at night.
+¹³ In other words, the vav of yomam va-laylah is to be translated literally. Thus yomam va-laylah means by day and by night. Therefore what the verse is telling us is that the cloud continued on the tabernacle a day and a night and was taken up in the morning, and then Israel journeyed. The verse thus teaches that Israel journeyed in the morning, not at night.
+¹⁴ So Vat. Ebr. 38. See also Filwarg. The printed texts have yomam.
+¹⁵ The term yomayim follows yomam va-laylah. Yomayim refers to two days and two nights. Hence yomam va-laylah must refer to a day and a night.
 
 
 
@@ -4503,10 +4502,10 @@ AT THE COMMANDMENT OF THE LORD THEY ENCAMPED. This is stated at the end of the c
 **חצוצרת.** שם הפועל בחסרון הצד"י בקריאה ואם הוא כתוב:
 
 
-MAKE THEE TWO TRUMPETS OF SILVER. *Chatzotzerot* (trumpets) is a noun. In its verbal form, one of the *tzadis* is not pronounced even though it is written.¹ (did blow) in I Chron. 15:24. *Machtzerim* is spelled with two *tzadis*. However, only one of them is pronounced.
+MAKE THEE TWO TRUMPETS OF SILVER. *Chatzotzerot* (trumpets) is a noun. In its verbal form, one of the *tzadis* is not pronounced even though it is written.¹
 
 footnotes:
-¹ See machtzerim
+¹ See machtzerim (did blow) in I Chron. 15:24. Machtzerim is spelled with two tzadis. However, only one of them is pronounced.
 
 
 ###### Ibn Ezra on Numbers 10:2:2
@@ -4534,15 +4533,15 @@ footnotes:
 **ותקעו בהן.** התוקעים כמו ויאמר ליוסף אשר ילדה אותה ללוי והנה הטעם אם יתקעו בשתיהן יתחברו הנשיאים והעדה:
 
 
-AND WHEN THEY SHALL BLOW WITH THEM. And when the trumpeters shall blow with them.³ It is similar to *and he said to Joseph*⁴ (Gen. 48:1) *and whom she bore to Levi* (Num. 26:59).⁵ Now its meaning is,⁶ if they blow both trumpets,⁷. then the princes and the congregation shall gather.⁸.
+AND WHEN THEY SHALL BLOW WITH THEM. And when the trumpeters shall blow with them.³ It is similar to *and he said to Joseph*⁴ (Gen. 48:1) *and whom she bore to Levi* (Num. 26:59).⁵ Now its meaning is,⁶ if they blow both trumpets,⁷ then the princes and the congregation shall gather.⁸
 
 footnotes:
 ³ The subject of “and when they shall blow” is not in the text. Hence I.E.’s comment.
 ⁴ Translated literally.
 ⁵ See I.E. on Gen. 48:1 (Vol. 1, p. 412) and the notes thereto. See also I.E. on Num. 26:58.
 ⁶ The meaning of our verse.
-⁷ I.E.’s paraphrase of with them
-⁸ I.E.’s interpretation of all the congregation
+⁷ I.E.’s paraphrase of with them.
+⁸ I.E.’s interpretation of all the congregation.
 
 
 
@@ -4556,13 +4555,13 @@ footnotes:
 **ואם באחת יתקעו.** פירוש בחצוצרה אחת יבואו הנשיאים לבדם ואם היתה תרועה יסע דגל מחנה יהודה אף על פי שהענן על המשכן ולפי דעת רבים שענן אחר הוא הנוסע לפניהם:
 
 
-AND IF THEY BLOW BUT WITH ONE. This means if they blow with one trumpet, then the princes alone shall come. If a *tru’ah* (an alarm)⁹ is a wavering sound. sounds, then the standard of Judah shall journey, even though the cloud is upon the tabernacle.¹⁰ In the opinion of many, another cloud¹¹ journeyed before the Israelites.¹².
+AND IF THEY BLOW BUT WITH ONE. This means if they blow with one trumpet, then the princes alone shall come. If a *tru’ah* (an alarm)⁹ sounds, then the standard of Judah shall journey, even though the cloud is upon the tabernacle.¹⁰ In the opinion of many, another cloud¹¹ journeyed before the Israelites.¹²
 
 footnotes:
-⁹ According to tradition a tru’ah
+⁹ According to tradition a tru’ah is a wavering sound.
 ¹⁰ And thus could not as yet lead Israel, for the tabernacle was dismantled after the tribe of Judah started their journey. See verse 17. I.E. points this out because, according to Num. 14:14, Israel was led by a cloud. See next note.
 ¹¹ Aside from the one that rested on the tabernacle.
-¹² For Num. 14:14 clearly states, And Thou goest before them, in a pillar of cloud
+¹² For Num. 14:14 clearly states, And Thou goest before them, in a pillar of cloud.
 
 
 
@@ -4593,11 +4592,11 @@ footnotes:
 **תרועה שנית.** שיסע דגל ראובן ולא יתקעו עוד כי הקהתים ועמם הכהנים התוקעים נוסעים קודם דגל אפרים:
 
 
-AN ALARM THE SECOND TIME. So that the standard of Reuben will take up its journey. They did not blow the trumpets again,¹⁴ for the family of Kohath and with them the *kohanim* who blew the trumpets journeyed before the standard of Ephraim.¹⁵ journeyed between the standard of Reuben and the standard of Ephraim. Thus when it came time for Ephraim to journey, the *kohanim* had already journeyed and were not in a position to sound the trumpets.
+AN ALARM THE SECOND TIME. So that the standard of Reuben will take up its journey. They did not blow the trumpets again,¹⁴ for the family of Kohath and with them the *kohanim* who blew the trumpets journeyed before the standard of Ephraim.¹⁵
 
 footnotes:
 ¹⁴ After the tribe of Reuben journeyed.
-¹⁵ The kohanim
+¹⁵ The kohanim journeyed between the standard of Reuben and the standard of Ephraim. Thus when it came time for Ephraim to journey, the kohanim had already journeyed and were not in a position to sound the trumpets.
 
 
 ###### Ibn Ezra on Numbers 10:6:2
@@ -4625,13 +4624,13 @@ footnotes:
 **והיו לכם לחקת עולם.** כי המחנות נוסעים להלחם הלא תראה דברי משה בנסוע הארון והנה פירוש זאת החוקה שתעשו כן שיריעו הכהנים בחצוצרות בלכתם למלחמה להלחם אל ארץ אויביהם וכן כי יבא אויב בארצכם ותבואו למלחמה עמו:
 
 
-AND THEY SHALL BE TO YOU FOR A STATUTE FOR EVER. The camps now journeyed to battle.¹⁷ Is this not Moses’ words¹⁸ when the ark journeyed?¹⁹ Note that Scripture explains this statute.²⁰ refers to. It says that Israel shall do the following: The *kohanim* shall sound the alarm upon trumpets when Israel goes forth to war, to battle in the land of their enemies, and similarly if an enemy enters their land and Israel goes forth to fight them.
+AND THEY SHALL BE TO YOU FOR A STATUTE FOR EVER. The camps now journeyed to battle.¹⁷ Is this not Moses’ words¹⁸ when the ark journeyed?¹⁹ Note that Scripture explains this statute.²⁰ It says that Israel shall do the following: The *kohanim* shall sound the alarm upon trumpets when Israel goes forth to war, to battle in the land of their enemies, and similarly if an enemy enters their land and Israel goes forth to fight them.
 
 footnotes:
 ¹⁷ Israel now journeyed to Canaan where they were going to engage the Canaanites.
 ¹⁸ Which allude to war.
 ¹⁹ See verses 35 and 36.
-²⁰ Scripture explains what a statute for ever
+²⁰ Scripture explains what a statute for ever refers to.
 
 
 
@@ -4645,10 +4644,10 @@ footnotes:
 **ונזכרתם.** כי עשיתם מה שצוה לכם השם הנכבד גם התרועה זכר לנפשו' לצעוק לשם:
 
 
-AND YE SHALL BE REMEMBERED. For you have done what God the glorious commanded you do. The alarm (*tru’ah*) also serves as a reminder to the people to cry out to God.²¹.
+AND YE SHALL BE REMEMBERED. For you have done what God the glorious commanded you do. The alarm (*tru’ah*) also serves as a reminder to the people to cry out to God.²¹
 
 footnotes:
-²¹ An additional reason for sounding the tru’ah
+²¹ An additional reason for sounding the tru’ah.
 
 
 
@@ -4662,12 +4661,12 @@ footnotes:
 **וביום שמחתכם ובמועדיכם.** ששבתם מארץ אויב או נצחתם האויב הבא עליכם. וקבעתם יום שמחה כימי פורים ושבעת ימי חזקי"ה (ס"א חנוכה) שמחה. רק המעתיקים פירשו וביום שמחתכם שבת והתקיעה שישמעו ישראל וידעו כי העולות יקריבו ויכונו לבם לשם:
 
 
-ALSO IN THE DAY OF YOUR GLADNESS, AND IN YOUR APPOINTED SEASONS. When you return from the land of your enemies, or you defeat the enemy who attacks you²² and you establish a day of rejoicing, such as the days of Purim or the seven days of rejoicing in the days of Hezekiah.²³ However, our transmitters of tradition explained that the day of your gladness refers to the Sabbath.²⁴ on this verse. The trumpets were sounded²⁵ so that Israel would hear that the burnt offerings were being offered and that they should direct their hearts to God.
+ALSO IN THE DAY OF YOUR GLADNESS, AND IN YOUR APPOINTED SEASONS. When you return from the land of your enemies, or you defeat the enemy who attacks you²² and you establish a day of rejoicing, such as the days of Purim or the seven days of rejoicing in the days of Hezekiah.²³ However, our transmitters of tradition explained that the day of your gladness refers to the Sabbath.²⁴ The trumpets were sounded²⁵ so that Israel would hear that the burnt offerings were being offered and that they should direct their hearts to God.
 
 footnotes:
 ²² In your own land.
 ²³ See II Chron. 30:23. Some manuscripts read Chanukah. In this case, the text should be emended to read, the eight days of Chanukah (Krinsky).
-²⁴ See Sifre
+²⁴ See Sifre on this verse.
 ²⁵ Over the burnt offerings and sacrifices.
 
 
@@ -4802,7 +4801,7 @@ THUS WERE THE JOURNEYINGS OF THE CHILDREN OF ISRAEL. Its meaning is, thus did th
 מצאנו שצפורה היא בת רעואל כי כן כתוב ויתן את צפרה בתו ועוד להשקות צאן אביהן אל רעואל אביהן והנה חובב הוא בן רעואל והנה הוא אחי צפורה ולפי שקול הדעת הוא יתרו בעבור חנותנו במדבר ואמר על דבר יתרו כאשר בא אל המדבר אשר הוא חנה שם ואם יטעון טוען כי הכתוב אמר על יתרו חותן משה יש להשיב כי דרך המקרא לקרוא אבי הנערה ואחיה חותן והעד לחובב בן רעואל המדיני חותן משה וכבר נתברר שחובב אחי צפורה וקראו חותן משה ואם אמר אין חותן משה דבק עם חובב רק עם רעואל התשובה מבני חובב חותן משה ורבים אמרו שחובב הוא יתרו והוא אבי צפורה ורעואל היה זקנה ואמר הכתוב אל רעואל אביהן כאשר אמר יעקב אלהי אבי אברהם ואמר הכתוב בתו כאשר אמר על בלשצר שהוא בן נבוכדנצר והוא בן בנו וחכמינו אמרו שבעה שמות היו לו ליתרו ושבעים פנים לתורה:
 
 
-[29. AND MOSES SAID UNTO HOBAB, THE SON OF REUEL.] We find Scripture telling us that Zipporah was the daughter of Reuel, for it is written, *and he* [Reuel] *gave Moses Zipporah his daughter* (Ex. 2:21). Furthermore, Scripture states, *to water their father’s flock*³² (Ex. 2:16), *and to Reuel their*³³ *father* (Ex. 2:18). Now Hobab was the son of Reuel.³⁴ Thus Hobab³⁵ was the brother of Zipporah.³⁶ According to a rational analysis of Scripture, Hobab is to be identified with Jethro, because the Torah states, *as thou* [Hobab] *knowest how we are to encamp in the wilderness* (v. 31) and it states with regard to Jethro when he came to the wilderness, *into the wilderness where he was encamped* (Ex. 18:5). Should one disagree³⁷ and argue that Scripture refers to Jethro as *choten mosheh* (Moses’ father-in-law) (Ex. 18:1), then one can respond that it is the way of Scripture to refer to the father and the brother of a young woman by the term *choten* (father-in-law).³⁸ means a father or brother-in-law. *Unto Hobab, the son of Reuel…choten mosheh* (Moses’ father-in-law)³⁹ is proof of the aforementioned. For it has already been made clear to you that Hobab was the brother of Zipporah, and Scripture calls him *choten mosheh* (Moses’ father-in-law). Should one argue that *choten mosheh* (Moses’ father-in-law) is not connected to Hobab but to Reuel, then the response is, Scripture explicitly states *Hobab choten mosheh* (the father-in-law of Moses) (Jud. 4:11). Many say that Hobab and Jethro are one and the same. They maintain that Jethro/Hobab was the father of Zipporah and that Reuel was the grandfather of Zipporah. They argue that Scripture says, *to Reuel their father* (Ex. 2:18)⁴⁰ in the same manner that Jacob said, *O God of my father Abraham* (Gen. 32:10).⁴¹ Scripture similarly refers to Zipporah as Reuel’s daughter in the same manner that it refers to Belshazzar as Nebuchadnezzar’s son,⁴² when in fact he was Nebuchadnezzar’s grandson. Our sages say that Jethro had seven names.⁴³ 1. There are seventy faces to the Torah.⁴⁴, a late aggadic Midrash on the alphabet composed sometime between 700-900 C.E. Some manuscripts read, there are seven faces to the Torah. According to the rabbis, Jethro, Hobab, and Reuel are one and the same person (see Rashi on Ex. 18:1 where he quotes all seven names). Hence I.E.’s comment.
+[29. AND MOSES SAID UNTO HOBAB, THE SON OF REUEL.] We find Scripture telling us that Zipporah was the daughter of Reuel, for it is written, *and he* [Reuel] *gave Moses Zipporah his daughter* (Ex. 2:21). Furthermore, Scripture states, *to water their father’s flock*³² (Ex. 2:16), *and to Reuel their*³³ *father* (Ex. 2:18). Now Hobab was the son of Reuel.³⁴ Thus Hobab³⁵ was the brother of Zipporah.³⁶ According to a rational analysis of Scripture, Hobab is to be identified with Jethro, because the Torah states, *as thou* [Hobab] *knowest how we are to encamp in the wilderness* (v. 31) and it states with regard to Jethro when he came to the wilderness, *into the wilderness where he was encamped* (Ex. 18:5). Should one disagree³⁷ and argue that Scripture refers to Jethro as *choten mosheh* (Moses’ father-in-law) (Ex. 18:1), then one can respond that it is the way of Scripture to refer to the father and the brother of a young woman by the term *choten* (father-in-law).³⁸ *Unto Hobab, the son of Reuel…choten mosheh* (Moses’ father-in-law)³⁹ is proof of the aforementioned. For it has already been made clear to you that Hobab was the brother of Zipporah, and Scripture calls him *choten mosheh* (Moses’ father-in-law). Should one argue that *choten mosheh* (Moses’ father-in-law) is not connected to Hobab but to Reuel, then the response is, Scripture explicitly states *Hobab choten mosheh* (the father-in-law of Moses) (Jud. 4:11). Many say that Hobab and Jethro are one and the same. They maintain that Jethro/Hobab was the father of Zipporah and that Reuel was the grandfather of Zipporah. They argue that Scripture says, *to Reuel their father* (Ex. 2:18)⁴⁰ in the same manner that Jacob said, *O God of my father Abraham* (Gen. 32:10).⁴¹ Scripture similarly refers to Zipporah as Reuel’s daughter in the same manner that it refers to Belshazzar as Nebuchadnezzar’s son,⁴² when in fact he was Nebuchadnezzar’s grandson. Our sages say that Jethro had seven names.⁴³ There are seventy faces to the Torah.⁴⁴
 
 footnotes:
 ³² The reference is to Reuel’s daughters, that is, Zipporah and her sisters.
@@ -4811,13 +4810,13 @@ footnotes:
 ³⁵ The son of Reuel.
 ³⁶ The daughter of Reuel.
 ³⁷ With the identification of Hobab with Jethro.
-³⁸ Thus according to I.E. the word choten
+³⁸ Thus according to I.E. the word choten means a father or brother-in-law.
 ³⁹ Our verse.
 ⁴⁰ The father of Zipporah and her sister.
 ⁴¹ Isaac, not Abraham, was Jacob’s father. Thus father is used for grandfather. Similarly, in Ex. 2:18 father refers to grandfather.
 ⁴² See Dan. 5:2; 18:22.
-⁴³ Mekhilta,Va-yishma Yitro
-⁴⁴ A quote from Otiyyot de-Rabbi Akiva
+⁴³ Mekhilta,Va-yishma Yitro 1.
+⁴⁴ A quote from Otiyyot de-Rabbi Akiva, a late aggadic Midrash on the alphabet composed sometime between 700-900 C.E. Some manuscripts read, there are seven faces to the Torah. According to the rabbis, Jethro, Hobab, and Reuel are one and the same person (see Rashi on Ex. 18:1 where he quotes all seven names). Hence I.E.’s comment.
 
 
 
@@ -4831,11 +4830,11 @@ footnotes:
 **אל ארצי.** שאדור שם היום ושם נולדתי:
 
 
-TO MINE OWN LAND, AND TO MY KINDRED.⁴⁵. This literally means my birthplace. Where I was born and where I live unto this very day.⁴⁶.
+TO MINE OWN LAND, AND TO MY KINDRED.⁴⁵ Where I was born and where I live unto this very day.⁴⁶
 
 footnotes:
-⁴⁵ The Hebrew reads moladti
-⁴⁶ I.E.’s interpretation of mine own land
+⁴⁵ The Hebrew reads moladti. This literally means my birthplace.
+⁴⁶ I.E.’s interpretation of mine own land.
 
 
 
@@ -4849,10 +4848,10 @@ footnotes:
 **אל נא.** כמו עתה וכן כל נא שבמקרא והוא הפוך בלשון ישמעאל:
 
 
-LEAVE US NOT, I PRAY THEE. The word *na* (I pray thee) means now. The same applies to the word *na* in all of Scripture. The opposite is the case in Arabic.⁴⁷ or *malan*. See I.E. on Gen. 12:11 (Vol. 1, p. 154).
+LEAVE US NOT, I PRAY THEE. The word *na* (I pray thee) means now. The same applies to the word *na* in all of Scripture. The opposite is the case in Arabic.⁴⁷
 
 footnotes:
-⁴⁷ In Arabic the word for now is an
+⁴⁷ In Arabic the word for now is an or malan. See I.E. on Gen. 12:11 (Vol. 1, p. 154).
 
 
 ###### Ibn Ezra on Numbers 10:31:2
@@ -4863,10 +4862,10 @@ footnotes:
 **כי על כן ידעת.** כמו כי על כן לא נתתיה לשלה והטעם הואיל וידעת חנותינו שידעת המקום שחנינו שם:
 
 
-FORASMUCH AS THOU KNOWEST. *Ki al ken* (forasmuch) here means the same as *ki al ken* in *forasmuch as I gave her not to Shelah my son* (Gen. 38:26). Since (*ki al ken*)⁴⁸ is since. you know the place where we encamped, come with us.
+FORASMUCH AS THOU KNOWEST. *Ki al ken* (forasmuch) here means the same as *ki al ken* in *forasmuch as I gave her not to Shelah my son* (Gen. 38:26). Since (*ki al ken*)⁴⁸ you know the place where we encamped, come with us.
 
 footnotes:
-⁴⁸ Thus the meaning of ki al ken
+⁴⁸ Thus the meaning of ki al ken is since.
 
 
 ###### Ibn Ezra on Numbers 10:31:3
@@ -4877,10 +4876,10 @@ footnotes:
 **לכה אתנו והיית לנו לעינים.** להראות הדרך ורבים אומרים כי והיית לשון עבר רמז על העצה שנתן למשה שהראה לו מה שלא ידע וזה טעם לעינים:
 
 
-AND THOU SHALT BE TO US INSTEAD OF EYES. You will show us the way.⁴⁹ is a metaphor for a guide (Weiser). Many say that *ve-hayita* (and thou shalt be) is to be taken as a perfect⁵⁰ and alludes to the advice which Jethro gave Moses.⁵¹ He showed Moses what Moses did not know. They say this is what eyes refers to.
+AND THOU SHALT BE TO US INSTEAD OF EYES. You will show us the way.⁴⁹ Many say that *ve-hayita* (and thou shalt be) is to be taken as a perfect⁵⁰ and alludes to the advice which Jethro gave Moses.⁵¹ He showed Moses what Moses did not know. They say this is what eyes refers to.
 
 footnotes:
-⁴⁹ Eyes
+⁴⁹ Eyes is a metaphor for a guide (Weiser).
 ⁵⁰ Even though it is technically an imperfect.
 ⁵¹ With regard to the appointment of judges, see Ex. 18:21-23.
 
@@ -4911,7 +4910,7 @@ footnotes:
 לפי דעתי שהמסע הראשון לבדו לא היה כשאר המסעות והפסוק שאמר ונסעו הקהתים אחר נסוע שני הדגלים בכל המסעים חוץ מזה כי הארון היה נוסע לפניהם וזה היה שלשת ימים בלבד וזה טעם דרך שלשת ימים וכמוהו וילכו שלשת ימים במדבר איתם אין פירושו שהלכו ביום אחד מהלך שלשה ימים ויש אומרים שהלכו מהלך שלשה ימים ביום אחד ויש אומרים שהלכו מהלך שלשה ימים כנגד המסעים שנסעו בצאתם ממצרים והארון היה רחוק מהם דרך שלשה ימים וזה טעם וישכן הענן במדבר פארן ויפרשו ויסעו בראשונה כי על פי משה נסעו כי הענן נסע מיד וזה לא יתכן כי משה לא יסור מהארון והעד ויהי בנסוע הארון ויאמר משה ובנחה יאמר והנכון בעיני אשר אמרתי. וטעם וישכן הענן במדבר פארן שם כלל לתבערה שהוא קברות התאוה ולחצרות ורתמה ומסעים רבים והעד שלא הזכיר הכתוב בפרשת אלה מסעי במדבר פארן ועוד אפרשנו:
 
 
-[33. AND THEY SET FORWARD FROM THE MOUNT OF THE LORD THREE DAYS’ JOURNEY.] In my opinion the first journey was unlike the rest of the journeys. The verse which states, *and the Kohathites…set forward* (v. 21) after the two standards journeyed refers to all the other journeys except this one, for⁵⁴ the ark journeyed before the camp of the Israelites.⁵⁵ However, this was the case for only three days. This is the meaning of *three days* (v. 33). Similarly, *And they went three days’ journey in the wilderness of Etham* (Num. 33:8) does not mean that they traveled a three days journey in one day.⁵⁶ Others say⁵⁷ that they traveled a three-day journey in one day.⁵⁸ Others say that they traveled a journey of three days corresponding to the journeys when they left Egypt,⁵⁹ and the ark was a three-day distance from them.⁶⁰. This is the meaning of *and the cloud abode in the wilderness of Paran* (v. 12).⁶¹ They explain that *And they took their first journey* (v. 13), means that they journeyed by the command of Moses, for the cloud traveled immediately.⁶² However, this is not so, for Moses did not distance himself from the ark, as proved by *And it came to pass, when the ark set forward* (v. 35) *And when it rested* (v. 36). What I said above appears correct to me.⁶³ *Paran*, in *and the cloud abode in the wilderness of Paran* (v. 12), is a general name for Taberah,⁶⁴ which is the same as Kibroth-hattaavah (v. 34), Hazeroth (Num. 33:17), Rithmah (Num. 33:18), and many other journeys.⁶⁵ The fact that Scripture does not mention the wilderness of Paran in the Torah portion *Elleh Mase* (these are the stages)⁶⁶ is proof of this. I will explain this later.⁶⁷
+[33. AND THEY SET FORWARD FROM THE MOUNT OF THE LORD THREE DAYS’ JOURNEY.] In my opinion the first journey was unlike the rest of the journeys. The verse which states, *and the Kohathites…set forward* (v. 21) after the two standards journeyed refers to all the other journeys except this one, for⁵⁴ the ark journeyed before the camp of the Israelites.⁵⁵ However, this was the case for only three days. This is the meaning of *three days* (v. 33). Similarly, *And they went three days’ journey in the wilderness of Etham* (Num. 33:8) does not mean that they traveled a three days journey in one day.⁵⁶ Others say⁵⁷ that they traveled a three-day journey in one day.⁵⁸ Others say that they traveled a journey of three days corresponding to the journeys when they left Egypt,⁵⁹ and the ark was a three-day distance from them.⁶⁰ This is the meaning of *and the cloud abode in the wilderness of Paran* (v. 12).⁶¹ They explain that *And they took their first journey* (v. 13), means that they journeyed by the command of Moses, for the cloud traveled immediately.⁶² However, this is not so, for Moses did not distance himself from the ark, as proved by *And it came to pass, when the ark set forward* (v. 35) *And when it rested* (v. 36). What I said above appears correct to me.⁶³ *Paran*, in *and the cloud abode in the wilderness of Paran* (v. 12), is a general name for Taberah,⁶⁴ which is the same as Kibroth-hattaavah (v. 34), Hazeroth (Num. 33:17), Rithmah (Num. 33:18), and many other journeys.⁶⁵ The fact that Scripture does not mention the wilderness of Paran in the Torah portion *Elleh Mase* (these are the stages)⁶⁶ is proof of this. I will explain this later.⁶⁷
 
 footnotes:
 ⁵⁴ During the first journey.
@@ -4920,7 +4919,7 @@ footnotes:
 ⁵⁷ That the meaning of our verse is.
 ⁵⁸ This is the opinion of Rashi.
 ⁵⁹ When Israel crossed the Sea of Reeds, they journeyed for three days (Ex. 15:22). They similarly journeyed for three days when they left the wilderness of Sinai.
-⁶⁰ This is how others interpret, And the ark of the covenant…went before them three days’ journey to seek out a resting-place for them
+⁶⁰ This is how others interpret, And the ark of the covenant…went before them three days’ journey to seek out a resting-place for them.
 ⁶¹ According to this interpretation Paran is three days’ journey from Sinai. The ark traveled three days’ distance from Israel and rested in the wilderness of Paran. When the ark rested, Israel began its journey.
 ⁶² With the ark. In other words, the cloud which led Israel was with the ark, not with the camp of Israel.
 ⁶³ That the first journey was different from all other journeys (Weiser). Or, that the ark did not travel a three days’ journey from the camp but that it journeyed in front of the camp (Krinsky).
@@ -4977,12 +4976,12 @@ RISE UP, O LORD. As people do when they rise up to battle.
 מלת **משנאיך.** מהבנין הכבד הנוסף והנו"ן קל להקל על הלשון:
 
 
-[THEM THAT HATE THEE.] The word *mesanekha* (them that hate Thee) is a *pi’el*.⁶⁹. *Pi’el* is referred to as the heavy conjugation. There is apparently an error in our texts and manuscripts. The *nun*⁷⁰. does not receive a *dagesh*⁷¹ receives a *dagesh*. Hence I.E.’s comment. in order to simplify the enunciation of the word.
+[THEM THAT HATE THEE.] The word *mesanekha* (them that hate Thee) is a *pi’el*.⁶⁹ The *nun*⁷⁰ does not receive a *dagesh*⁷¹ in order to simplify the enunciation of the word.
 
 footnotes:
-⁶⁹ The term used by I.E. is the heavy added conjugation. I.E. usually uses this phrase to describe a hifil
-⁷⁰ Of mesanekha
-⁷¹ The middle root letter of words in the pi’el
+⁶⁹ The term used by I.E. is the heavy added conjugation. I.E. usually uses this phrase to describe a hifil. Pi’el is referred to as the heavy conjugation. There is apparently an error in our texts and manuscripts.
+⁷⁰ Of mesanekha.
+⁷¹ The middle root letter of words in the pi’el receives a dagesh. Hence I.E.’s comment.
 
 
 ###### Ibn Ezra on Numbers 10:35:4
@@ -5011,12 +5010,12 @@ footnotes:
 **ובנחה.** בנוח הארון ונכתב בה"א כמו ה"א אהלה כי אותיות אהו"י מתחלפים:
 
 
-AND WHEN IT RESTED. When the ark rested. *U-venucho* (when it rested) is spelled with a *heh*⁷⁴. The pronominal suffix *o* is usually spelled with a *vav*. Hence I.E.’s comment. in the same way that the word *oholo* (his tent) (Gen. 13:3) is,⁷⁵ ends in a *heh* and not, as expected, in a *vav*. for the letters *alef, heh, vav, yod* interchange.⁷⁶ was substituted for a *vav* in *oholo* and *u-venucho*.
+AND WHEN IT RESTED. When the ark rested. *U-venucho* (when it rested) is spelled with a *heh*⁷⁴ in the same way that the word *oholo* (his tent) (Gen. 13:3) is,⁷⁵ for the letters *alef, heh, vav, yod* interchange.⁷⁶
 
 footnotes:
-⁷⁴ Rather than a vav
-⁷⁵ Oholo
-⁷⁶ In other words, a heh
+⁷⁴ Rather than a vav. The pronominal suffix o is usually spelled with a vav. Hence I.E.’s comment.
+⁷⁵ Oholo ends in a heh and not, as expected, in a vav.
+⁷⁶ In other words, a heh was substituted for a vav in oholo and u-venucho.
 
 
 ###### Ibn Ezra on Numbers 10:36:2
@@ -5027,14 +5026,14 @@ footnotes:
 **שובה ה'.** אמר רבי יהודה המדקדק הראשון כי כל שב שטעמו מגזרת תשובה הוא פועל עומד ולא יוצא בבנין הקל רק אם היה טעמו בשלוה והשקט כמו בשובה ונחת תושעון כן שובה ה' רבבות אלפי ישראל שיניח' ולא ירגזו' מאויב. ודע כי רבבה מגזרת רב והטעם כמו רבבה כצמח השדה נתתיך ויתכן שנקרא עשרת אלפים כן בעבור היותו מספר רב על כן נסמכה מלת רבבות לאלפי ומשה התפלל שיניח וישקיט השם כל ישראל ואם הם רבים:
 
 
-RETURN, O LORD. Rabbi Judah, the first grammarian, says that every time the word *shav* in the *kal* conjugation is related in meaning to *teshuvah* (return), it is intransitive, not transitive.⁷⁷ has the meaning of return, it is intransitive. However, when it means peace and quiet, as in *in sitting still* (be-shuvah) *and rest shall ye be saved* (Is. 30:15), and similarly in *Return* (shuvah), *O Lord, unto the ten thousands of the families of Israel*,⁷⁸ it means that God will give them rest and they will not be disturbed by any enemy.⁷⁹), O Lord, unto the ten thousands of the families of Israel. Note, the word *revavah* (ten thousand) comes from the same root as the word *rav* (many). *Revavah* in our verse is similar to the word *revavah* (increase) in *I cause thee to increase* (Ezek. 16:7). It is possible that ten thousand is called a *revavah* because it is a great number. The word *revavah*⁸⁰. is therefore connected to the word *alfe* (thousands).⁸¹). Moses prayed that God would grant rest and quiet to all of Israel, though they be many.
+RETURN, O LORD. Rabbi Judah, the first grammarian, says that every time the word *shav* in the *kal* conjugation is related in meaning to *teshuvah* (return), it is intransitive, not transitive.⁷⁷ However, when it means peace and quiet, as in *in sitting still* (be-shuvah) *and rest shall ye be saved* (Is. 30:15), and similarly in *Return* (shuvah), *O Lord, unto the ten thousands of the families of Israel*,⁷⁸ it means that God will give them rest and they will not be disturbed by any enemy.⁷⁹ Note, the word *revavah* (ten thousand) comes from the same root as the word *rav* (many). *Revavah* in our verse is similar to the word *revavah* (increase) in *I cause thee to increase* (Ezek. 16:7). It is possible that ten thousand is called a *revavah* because it is a great number. The word *revavah*⁸⁰ is therefore connected to the word *alfe* (thousands).⁸¹ Moses prayed that God would grant rest and quiet to all of Israel, though they be many.
 
 footnotes:
-⁷⁷ In other words, whenever the word shav
+⁷⁷ In other words, whenever the word shav has the meaning of return, it is intransitive.
 ⁷⁸ Then it is transitive.
-⁷⁹ According to I.E. our clause should be rendered, give rest (shuvah
-⁸⁰ In its plural form revevot
-⁸¹ Thus I.E. renders our clause, Give rest, O Lord, unto the many thousands of Israel (revevot alfe yisra’el
+⁷⁹ According to I.E. our clause should be rendered, give rest (shuvah), O Lord, unto the ten thousands of the families of Israel.
+⁸⁰ In its plural form revevot.
+⁸¹ Thus I.E. renders our clause, Give rest, O Lord, unto the many thousands of Israel (revevot alfe yisra’el).
 
 
 
@@ -5051,12 +5050,12 @@ footnotes:
 **ויהי העם.** נסמכה זו הפרשה כי אחר שנסע הארון מהר סיני חנו בקברות התאוה והנה ספר מה שאירע שם:
 
 
-AND THE PEOPLE. This chapter is connected to the one before,¹ because the Israelites camped in *kibroth-hatta’avah*², the name of the place as quoted in verse 3. See I.E. on Num. 10:31. after the ark journeyed from Sinai. Scripture now tells what happened there.³.
+AND THE PEOPLE. This chapter is connected to the one before,¹ because the Israelites camped in *kibroth-hatta’avah*² after the ark journeyed from Sinai. Scripture now tells what happened there.³
 
 footnotes:
 ¹ Which deals with the journey of the ark.
-² Which, according to I.E., is the same as taverah
-³ At kibroth-hatta’avah
+² Which, according to I.E., is the same as taverah, the name of the place as quoted in verse 3. See I.E. on Num. 10:31.
+³ At kibroth-hatta’avah.
 
 
 ###### Ibn Ezra on Numbers 11:1:2
@@ -5067,11 +5066,11 @@ footnotes:
 **כמתאוננים.** מגזרת און וכן מחשבות אונך:
 
 
-AS MURMURERS. *Mitonenim* (murmurers) is related to the word *aven* (evil).⁴. *Onekh* (evil) in *thy evil* (onekh) *thoughts* (Jer. 4:14) is similar.⁵ (and the people were as murmurers) as: and the people uttered evil words.
+AS MURMURERS. *Mitonenim* (murmurers) is related to the word *aven* (evil).⁴ *Onekh* (evil) in *thy evil* (onekh) *thoughts* (Jer. 4:14) is similar.⁵
 
 footnotes:
-⁴ Both words come from the root alef, vav, nun
-⁵ I.E. renders va-yehi ha-am ke-mitoninim
+⁴ Both words come from the root alef, vav, nun.
+⁵ I.E. renders va-yehi ha-am ke-mitoninim (and the people were as murmurers) as: and the people uttered evil words.
 
 
 ###### Ibn Ezra on Numbers 11:1:3
@@ -5093,11 +5092,11 @@ footnotes:
 **ותאכל.** מלעיל כמו ויאמר ובמוכרח מלרע הפך הלשון רק כן מצאנו:
 
 
-AND DEVOURED. *Va-tokhal* (and devoured) is penultimately accented. Compare, *va-yomer* (and he said) (Gen. 14:19).⁶ However, when it ends a clause,⁷) or at the end of a verse (*sof pasuk*). then it is ultimately accented. The latter is contrary to the laws of Hebrew grammar,⁸ but we find it to be so.
+AND DEVOURED. *Va-tokhal* (and devoured) is penultimately accented. Compare, *va-yomer* (and he said) (Gen. 14:19).⁶ However, when it ends a clause,⁷ then it is ultimately accented. The latter is contrary to the laws of Hebrew grammar,⁸ but we find it to be so.
 
 footnotes:
 ⁶ When this word comes at the beginning of a clause, it is penultimately accented.
-⁷ When it comes in the middle of a verse (at an etnachta
+⁷ When it comes in the middle of a verse (at an etnachta) or at the end of a verse (sof pasuk).
 ⁸ For the change of accent indicates a change in tense (Weiser).
 
 
@@ -5112,10 +5111,10 @@ footnotes:
 **ויצעק העם אל משה.** בפיוס:
 
 
-AND THE PEOPLE CRIED UNTO MOSES. In a conciliatory manner.⁹ (cried) literally means screamed. Hence I.E.’s comment.
+AND THE PEOPLE CRIED UNTO MOSES. In a conciliatory manner.⁹
 
 footnotes:
-⁹ The word va-yitzaku
+⁹ The word va-yitzaku (cried) literally means screamed. Hence I.E.’s comment.
 
 
 ###### Ibn Ezra on Numbers 11:2:2
@@ -5126,10 +5125,10 @@ footnotes:
 **ותשקע האש.** כטעם ותכבה ואין לו אחר:
 
 
-AND THE FIRE ABATED. *Va-tishka* (abated) means extinguished. The word is not used again in Scripture¹⁰ means to sink. This root is used in the sense of extinguished only here. with this meaning.
+AND THE FIRE ABATED. *Va-tishka* (abated) means extinguished. The word is not used again in Scripture¹⁰ with this meaning.
 
 footnotes:
-¹⁰ The root shaka
+¹⁰ The root shaka means to sink. This root is used in the sense of extinguished only here.
 
 
 
@@ -5160,13 +5159,13 @@ footnotes:
 **והאספסף.** שנאספו אל ישראל ואינם מהם והם ערב רב והמלה כפולה כמו סחרחר חמרמרו:
 
 
-AND THE MIXED MULTITUDE. Who were gathered unto the children of Israel but were not of Israelite stock. The *asafsuf* (the mixed multitude) refers to the *erev rav* (the mixed multitude).¹² The word is constructed by doubling two root letters.¹³. Compare, *secharchar*¹⁴, doubling the *chet* and *resh*. (fluttereth) (Ps. 38:11) and *chamarmaru*¹⁵, doubling the *mem* and *resh*. (burn) (Lam. 1:20).
+AND THE MIXED MULTITUDE. Who were gathered unto the children of Israel but were not of Israelite stock. The *asafsuf* (the mixed multitude) refers to the *erev rav* (the mixed multitude).¹² The word is constructed by doubling two root letters.¹³ Compare, *secharchar*¹⁴ (fluttereth) (Ps. 38:11) and *chamarmaru*¹⁵ (burn) (Lam. 1:20).
 
 footnotes:
 ¹² Mentioned in Ex. 12:38.
-¹³ Its two final root letters, samekh, feh
-¹⁴ From the root samekh, chet, resh
-¹⁵ From the root chet, mem, resh
+¹³ Its two final root letters, samekh, feh.
+¹⁴ From the root samekh, chet, resh, doubling the chet and resh.
+¹⁵ From the root chet, mem, resh, doubling the mem and resh.
 
 
 ###### Ibn Ezra on Numbers 11:4:2
@@ -5188,10 +5187,10 @@ AND…WEPT. After they lusted.
 **גם בני ישראל.** עמם:
 
 
-THE CHILDREN OF ISRAEL…ON THEIR PART. With them.¹⁶ (and the children of Israel also wept on their part). I.E. interprets *va-yashuvu va- yivku* as referring to the mixed multitude. He reads our verse as follows: And the mixed multitude that was among them fell a-lusting, and after lusting turned and wept, also the children of Israel with them. I.E.’s point is that the mixed multitude caused Israel to weep and ask for meat (Krinsky).
+THE CHILDREN OF ISRAEL…ON THEIR PART. With them.¹⁶
 
 footnotes:
-¹⁶ The Hebrew reads, va-yashuvu va-yivku gam bene yisra’el
+¹⁶ The Hebrew reads, va-yashuvu va-yivku gam bene yisra’el (and the children of Israel also wept on their part). I.E. interprets va-yashuvu va- yivku as referring to the mixed multitude. He reads our verse as follows: And the mixed multitude that was among them fell a-lusting, and after lusting turned and wept, also the children of Israel with them. I.E.’s point is that the mixed multitude caused Israel to weep and ask for meat (Krinsky).
 
 
 
@@ -5230,11 +5229,11 @@ FOR NOUGHT. Cheaply, as if we got it for nothing.
 **הקשואים.** באל"ף תחת ה"א מקשה כמו ועמי תלואים ורבים כן:
 
 
-THE CUCUMBERS. An *alef* has been substituted for a *heh* in the word *kishu’im* (cucumbers), for *kishu’im* is related to the word *mikshah* (cucumber) (Is. 1:8).¹⁸ is spelled with a *heh*. Compare, *telu’im* (suspense) in *And My people are in suspense about returning to Me* (Hos. 11:7).¹⁹ is spelled with an *alef*. However, it comes from the root *tav, lamed, heh*, and should read *teluyim*. Thus here too an *alef* has been substituted for a *heh*. There are many such instances.
+THE CUCUMBERS. An *alef* has been substituted for a *heh* in the word *kishu’im* (cucumbers), for *kishu’im* is related to the word *mikshah* (cucumber) (Is. 1:8).¹⁸ Compare, *telu’im* (suspense) in *And My people are in suspense about returning to Me* (Hos. 11:7).¹⁹ There are many such instances.
 
 footnotes:
-¹⁸ Mikshah
-¹⁹ Telu’im
+¹⁸ Mikshah is spelled with a heh.
+¹⁹ Telu’im is spelled with an alef. However, it comes from the root tav, lamed, heh, and should read teluyim. Thus here too an alef has been substituted for a heh.
 
 
 ###### Ibn Ezra on Numbers 11:5:4
@@ -5245,10 +5244,10 @@ footnotes:
 **אבטיחים.** ידוע מלשון קדר ואין לו ריע במקרא:
 
 
-MELONS. We can ascertain the meaning of *avatichim* (melons) from Arabic.²⁰. It has no cognate in Scripture.²¹
+MELONS. We can ascertain the meaning of *avatichim* (melons) from Arabic.²⁰ It has no cognate in Scripture.²¹
 
 footnotes:
-²⁰ The Arabic word for melon is batikha
+²⁰ The Arabic word for melon is batikha.
 ²¹ Literally, no neighbor in Scripture.
 
 
@@ -5260,14 +5259,14 @@ footnotes:
 **חציר.** הירקות שהם עשב השדה וכן המצמיח הרים חציר והנה הוא שם כלל והמתרגם ארמי אמר שהוא שם פרט גם הוא נכון:
 
 
-AND THE LEEKS. The word *chatzir* (leeks) refers to vegetables,²² (literally, greens). which are the grass of the field.²³ means grass. However, people do not eat grass. Hence I.E.’s comment. Compare, *Who maketh the mountains to spring with grass* (chatzir) (Ps. 147:8). *Chatzir* is thus an all-inclusive noun.²⁴ However, the Aramaic translation²⁵ says that it refers to a specific kind.²⁶ by the term *kerate* (leeks). It too is correct.
+AND THE LEEKS. The word *chatzir* (leeks) refers to vegetables,²² which are the grass of the field.²³ Compare, *Who maketh the mountains to spring with grass* (chatzir) (Ps. 147:8). *Chatzir* is thus an all-inclusive noun.²⁴ However, the Aramaic translation²⁵ says that it refers to a specific kind.²⁶ It too is correct.
 
 footnotes:
-²² Hebrew, yerakot
-²³ Chatzir
+²² Hebrew, yerakot (literally, greens).
+²³ Chatzir means grass. However, people do not eat grass. Hence I.E.’s comment.
 ²⁴ It refers to all types of greens.
 ²⁵ Onkelos.
-²⁶ Onkelos renders chatzir
+²⁶ Onkelos renders chatzir by the term kerate (leeks).
 
 
 ###### Ibn Ezra on Numbers 11:5:6
@@ -5278,11 +5277,11 @@ footnotes:
 **הבצלים והשומים.** ידועים והם קרובים בלשון קדר:
 
 
-AND THE ONIONS, AND THE GARLIC. The meaning *be-tzalim* (onions) and *shumim* (garlic) is known.²⁷ They have similar names in Arabic.²⁸ and *tumeh*.
+AND THE ONIONS, AND THE GARLIC. The meaning *be-tzalim* (onions) and *shumim* (garlic) is known.²⁷ They have similar names in Arabic.²⁸
 
 footnotes:
 ²⁷ I.E. could find no synonyms for these words. Hence his comment that everybody knows what they mean.
-²⁸ Basal
+²⁸ Basal and tumeh.
 
 
 
@@ -5296,10 +5295,10 @@ footnotes:
 **נפשנו יבשה.** היא הנפש המתאוה הנטועה בכבד:
 
 
-BUT NOW OUR SOUL IS DRIED AWAY. The reference is to the lusting soul, which is implanted in the liver.²⁹, page 96. According to I.E. there are three souls in the body, *neshamah, ru’ach*, and *nefesh*. The *neshamah* (rational soul) is manifested in the brain; the *ru’ach* (spirit) is located in the heart; and the *nefesh* (the lusting soul), the part of the psyche that desires food and sex, is in the liver.
+BUT NOW OUR SOUL IS DRIED AWAY. The reference is to the lusting soul, which is implanted in the liver.²⁹
 
 footnotes:
-²⁹ See The Secret of the Torah
+²⁹ See The Secret of the Torah, page 96. According to I.E. there are three souls in the body, neshamah, ru’ach, and nefesh. The neshamah (rational soul) is manifested in the brain; the ru’ach (spirit) is located in the heart; and the nefesh (the lusting soul), the part of the psyche that desires food and sex, is in the liver.
 
 
 ###### Ibn Ezra on Numbers 11:6:2
@@ -5352,11 +5351,11 @@ footnotes:
 **כזרע גד.** סמוך כמו נטע שעשועים:
 
 
-LIKE CORIANDER SEED. *Zera* (seed) is in the construct.³² rather than with a *segol* beneath the *zayin*. It is like the word *neta* (plant of)³³ rather than with a *segol* beneath the *nun*. in *the plant of His delight* (Is. 5:7).
+LIKE CORIANDER SEED. *Zera* (seed) is in the construct.³² It is like the word *neta* (plant of)³³ in *the plant of His delight* (Is. 5:7).
 
 footnotes:
-³² Hence it is vocalized with a sheva
-³³ Which is vocalized with a sheva
+³² Hence it is vocalized with a sheva rather than with a segol beneath the zayin.
+³³ Which is vocalized with a sheva rather than with a segol beneath the nun.
 
 
 ###### Ibn Ezra on Numbers 11:7:3
@@ -5384,10 +5383,10 @@ footnotes:
 **שטו העם.** מגזרת משוט בארץ וזה יורה כי לא היה נופל זה עם זה רק מפוזר ומפורד:
 
 
-THE PEOPLE WENT ABOUT. The word *shatu* (went about) is related to the word *shut*³⁵. (going to and fro) in *From going to and fro* (mi-shut) *in the earth* (Job 1:7). This shows that the individual pieces of manna did not fall in one place³⁶ but were spread and scattered.
+THE PEOPLE WENT ABOUT. The word *shatu* (went about) is related to the word *shut*³⁵ (going to and fro) in *From going to and fro* (mi-shut) *in the earth* (Job 1:7). This shows that the individual pieces of manna did not fall in one place³⁶ but were spread and scattered.
 
 footnotes:
-³⁵ From the root shin, vav, tet
+³⁵ From the root shin, vav, tet.
 ³⁶ Literally, together. It did not fall in one large pile but evenly over some distance.
 
 
@@ -5399,10 +5398,10 @@ footnotes:
 **ברחים.** של היד ולא יתכן להפריד זה השם כי משנים יהיו הרחים:
 
 
-IN MILLS. Operated by hand. The word *rechayim* (mills) does not come in the singular,³⁷ is in the plural. However, it also refers to the singular, that is, to a mill as in our verse, for *rechayim* (mills) is parallel to *medochah* (mortar), which is singular. for a mill consists of two parts.³⁸
+IN MILLS. Operated by hand. The word *rechayim* (mills) does not come in the singular,³⁷ for a mill consists of two parts.³⁸
 
 footnotes:
-³⁷ The word rechayim
+³⁷ The word rechayim is in the plural. However, it also refers to the singular, that is, to a mill as in our verse, for rechayim (mills) is parallel to medochah (mortar), which is singular.
 ³⁸ An upper and a lower stone.
 
 
@@ -5414,12 +5413,12 @@ footnotes:
 **במדוכה.** עץ או אבן שידוכו בה גם יתכן שיעשו עוגות מאשר ידוכו:
 
 
-IN MORTARS. A vessel made out of wood or stone. It is called a *medocha* (mortars)³⁹ because they pound in it.⁴⁰ comes from the root *dalet, caf, heh*, which means to crush. It was also possible to make cakes from what they pounded.⁴¹. I.E. notes that this should be interpreted, and seethed it in pots, *or* made cakes of it.
+IN MORTARS. A vessel made out of wood or stone. It is called a *medocha* (mortars)³⁹ because they pound in it.⁴⁰ It was also possible to make cakes from what they pounded.⁴¹
 
 footnotes:
 ³⁹ Literally, a mortar. See previous note.
-⁴⁰ The word medocha
-⁴¹ In addition to cooking it. Scripture reads, and seethed it in pots, and made cakes of it
+⁴⁰ The word medocha comes from the root dalet, caf, heh, which means to crush.
+⁴¹ In addition to cooking it. Scripture reads, and seethed it in pots, and made cakes of it. I.E. notes that this should be interpreted, and seethed it in pots, or made cakes of it.
 
 
 ###### Ibn Ezra on Numbers 11:8:4
@@ -5444,14 +5443,14 @@ footnotes:
 **לשד.** י"א כי הלמ"ד נוסף כלמ"ד שלאנן ושלו והיה ראוי להיות השמן מלרע בעבור שהוא תאר השם והנכון בעיני שהלמ"ד לשד שורש כמו נהפך לשדי והוא הפך בחרבוני קיץ והיא הלחה הנכבדת העולה למעלה מכל שמן ויהיה השמן מלעיל כמשמעו:
 
 
-A CAKE. Some say that the *lamed* of *leshad* (cake) is superfluous.⁴³ (breast). According to this interpretation, *leshad ha-shamen* means breast of the oil. See *Sifre* on Num. 11:8. “Just as the suckling imbibes, so to speak, every possible flavor with the mother-milk, so the Israelites found all flavors in the manna” (translated by Rosenbaum Silbermann, Num. p. 54). So too Rashi, “Our Rabbis explained it as meaning breasts.” It is similar to the *lamed* of *shalanan* (at ease)⁴⁴. in *at ease and quiet* (Job 21:23). The word *ha-shamen* (with oil) should have been ultimately accented⁴⁵ is ultimately accented. When the word *shemen* or *shamen* is a noun, it is penultimately accented; when an adjective, it is ultimately accented. because⁴⁶ the word *shamen* (oil) is an adjective.⁴⁷. However, I believe that the *lamed* of *leshad* is a root letter. The word *leshad* is similar to the word *leshadi* (my sap) in *My sap was turned* (Ps. 32:4). *My* (leshadi) *sap* stands in contrast to *the droughts* (charvone) in *the droughts of summer* (*Ibid*.)*. Leshad* refers to the finest part of the oil that floats on top of all oil. In this case, the word *ha-shamen* is penultimately vocalized in accordance with the meaning of the word.⁴⁸
+A CAKE. Some say that the *lamed* of *leshad* (cake) is superfluous.⁴³ It is similar to the *lamed* of *shalanan* (at ease)⁴⁴ in *at ease and quiet* (Job 21:23). The word *ha-shamen* (with oil) should have been ultimately accented⁴⁵ because⁴⁶ the word *shamen* (oil) is an adjective.⁴⁷ However, I believe that the *lamed* of *leshad* is a root letter. The word *leshad* is similar to the word *leshadi* (my sap) in *My sap was turned* (Ps. 32:4). *My* (leshadi) *sap* stands in contrast to *the droughts* (charvone) in *the droughts of summer* (*Ibid*.)*. Leshad* refers to the finest part of the oil that floats on top of all oil. In this case, the word *ha-shamen* is penultimately vocalized in accordance with the meaning of the word.⁴⁸
 
 footnotes:
-⁴³ The basic word is shad
-⁴⁴ The basic word being sha’anan
-⁴⁵ However, ha-shamen
+⁴³ The basic word is shad (breast). According to this interpretation, leshad ha-shamen means breast of the oil. See Sifre on Num. 11:8. “Just as the suckling imbibes, so to speak, every possible flavor with the mother-milk, so the Israelites found all flavors in the manna” (translated by Rosenbaum  Silbermann, Num. p. 54). So too Rashi, “Our Rabbis explained it as meaning breasts.”
+⁴⁴ The basic word being sha’anan.
+⁴⁵ However, ha-shamen is ultimately accented. When the word shemen or shamen is a noun, it is penultimately accented; when an adjective, it is ultimately accented.
 ⁴⁶ According to this interpretation.
-⁴⁷ Describing leshad
+⁴⁷ Describing leshad.
 ⁴⁸ For the word is a noun.
 
 
@@ -5488,11 +5487,11 @@ EVERY MAN AT THE DOOR OF HIS TENT. In public.
 **ובעיני משה רע.** פעל עבר או תחסר מלת היה:
 
 
-AND MOSES WAS DISPLEASED. The word *ra* (displeased) is a perfect.⁴⁹ On the other hand, the word *hayah* (was) might be missing in our text.⁵⁰. The latter literally means: and in the eyes of Moses displeased. I.E. suggests that our verse be interpreted as if it read, *u-ve’ene moshe hayah ra* (and it was displeasing in the eyes of Moses). In this case, our verse is a continuous present.
+AND MOSES WAS DISPLEASED. The word *ra* (displeased) is a perfect.⁴⁹ On the other hand, the word *hayah* (was) might be missing in our text.⁵⁰
 
 footnotes:
 ⁴⁹ And also a present form. Here it is a past.
-⁵⁰ Our verse reads, u-ve’ene moshe ra
+⁵⁰ Our verse reads, u-ve’ene moshe ra. The latter literally means: and in the eyes of Moses displeased. I.E. suggests that our verse be interpreted as if it read, u-ve’ene moshe hayah ra (and it was displeasing in the eyes of Moses). In this case, our verse is a continuous present.
 
 
 
@@ -5534,12 +5533,12 @@ footnotes:
 ומלת **מצתי** חסרת אל"ף ורבים כמוה כי אין תימה לחסרון המלך יהו"א:
 
 
-The word *matzati*⁵³. (found) is missing an *alef*.⁵⁴. There are many such instances. There is nothing to wonder about when king *Yehu*⁵⁵, or *alef* is dropped. These letters spell the name Yehu, who was a king of Judah. I.E. employs the king’s name as a mnemonic device. is missing.
+The word *matzati*⁵³ (found) is missing an *alef*.⁵⁴ There are many such instances. There is nothing to wonder about when king *Yehu*⁵⁵ is missing.
 
 footnotes:
-⁵³ From the root mem, tzadi, alef
-⁵⁴ That is, it is spelled here without an alef
-⁵⁵ That is, when either a yod, heh, vav
+⁵³ From the root mem, tzadi, alef.
+⁵⁴ That is, it is spelled here without an alef.
+⁵⁵ That is, when either a yod, heh, vav, or alef is dropped. These letters spell the name Yehu, who was a king of Judah. I.E. employs the king’s name as a mnemonic device.
 
 
 
@@ -5578,10 +5577,10 @@ footnotes:
 **שאהו.** עד בואו אל האדמה:
 
 
-CARRY THEM. Until they come to the land.⁵⁷. This literally means, carry them…upon the land. Hence I.E. points out that the word *al* here means unto, and *al ha-adamah* is to be rendered as *unto the land*.
+CARRY THEM. Until they come to the land.⁵⁷
 
 footnotes:
-⁵⁷ Scripture reads, sa’eh…al ha-adamah
+⁵⁷ Scripture reads, sa’eh…al ha-adamah. This literally means, carry them…upon the land. Hence I.E. points out that the word al here means unto, and al ha-adamah is to be rendered as unto the land.
 
 
 
@@ -5595,13 +5594,13 @@ footnotes:
 **מאין.** במ"ם שם מקום ובלא מ"ם כמו לא ונמצא מלת הן אתם מאין:
 
 
-WHENCE.⁵⁸. When the word *ayin* has a *mem* prefixed to it,⁵⁹ it means from which place. When *ayin* appears without a *mem* prefixed to it, it means no.⁶⁰ We also find the following clause, *Behold, ye are nothing* (me-ayin) (Is. 41:24).⁶¹ has the meaning of nothing even though it has a *mem* prefixed to it.
+WHENCE.⁵⁸ When the word *ayin* has a *mem* prefixed to it,⁵⁹ it means from which place. When *ayin* appears without a *mem* prefixed to it, it means no.⁶⁰ We also find the following clause, *Behold, ye are nothing* (me-ayin) (Is. 41:24).⁶¹
 
 footnotes:
-⁵⁸ Hebrew, me-ayin
+⁵⁸ Hebrew, me-ayin.
 ⁵⁹ As in our verse.
 ⁶⁰ Or nothing.
-⁶¹ In this case, me-ayin
+⁶¹ In this case, me-ayin has the meaning of nothing even though it has a mem prefixed to it.
 
 
 
@@ -5615,12 +5614,12 @@ footnotes:
 **כי כבד.** פעל עבר כמו כי זקן יצחק או יחסר הוא:
 
 
-BECAUSE IT IS TOO HEAVY FOR ME. The word *kaved* (heavy) is a verb in the perfect.⁶² Compare, *zaken* (was old) in *And it came to pass, that when Isaac was old* (Gen. 27:1).⁶³ can be a perfect or a present form. In Gen. 27:1, it is a perfect. On the other hand, the word *hu* (it) might be missing from our text.⁶⁴. In this case, *khaved* is a present.
+BECAUSE IT IS TOO HEAVY FOR ME. The word *kaved* (heavy) is a verb in the perfect.⁶² Compare, *zaken* (was old) in *And it came to pass, that when Isaac was old* (Gen. 27:1).⁶³ On the other hand, the word *hu* (it) might be missing from our text.⁶⁴
 
 footnotes:
 ⁶² And also a present. In our case, it is a past.
-⁶³ The word zaken
-⁶⁴ In other words, our text should be read as if written ki khaved hu mi-menni
+⁶³ The word zaken can be a perfect or a present form. In Gen. 27:1, it is a perfect.
+⁶⁴ In other words, our text should be read as if written ki khaved hu mi-menni. In this case, khaved is a present.
 
 
 
@@ -5634,11 +5633,11 @@ footnotes:
 **את.** לשון זכר ונקבה כמו לך גם בך ועמך ואתך ואתה לשון זכר לבדו:
 
 
-THOU. The word *at* (Thou) is used for both males and females.⁶⁵ (thou) is usually used when addressing a female. Hence I.E.’s comment. It is like *lakh* (to you), *bakh* (in you), *immakh* (with you), and *ittakh* (with you).⁶⁶) and end of a Biblical verse. However, *attah* (you) is only used for males.
+THOU. The word *at* (Thou) is used for both males and females.⁶⁵ It is like *lakh* (to you), *bakh* (in you), *immakh* (with you), and *ittakh* (with you).⁶⁶ However, *attah* (you) is only used for males.
 
 footnotes:
-⁶⁵ The word at
-⁶⁶ These words are used for both masculine and feminine in the middle (at an etnachta
+⁶⁵ The word at (thou) is usually used when addressing a female. Hence I.E.’s comment.
+⁶⁶ These words are used for both masculine and feminine in the middle (at an etnachta) and end of a Biblical verse.
 
 
 ###### Ibn Ezra on Numbers 11:15:2
@@ -5677,12 +5676,12 @@ footnotes:
 **אספה לי.** מלה זרה ויתכן שהיתה כן בעבור אות הגרון וכן ערכה לפני התיצבה:
 
 
-GATHER UNTO ME. The word *esfah* (gather) is irregular.⁶⁸ of *esfah* is vocalized with a *segol*. However, it should have been vocalized with a short *kamatz*. Compare, *zokhrah* (Neh. 5:19). It is possible that this is so because of the guttural.⁶⁹ of *esfah*. *Erkhah* (set in order) in *Set thy words in order before me, stand forth* ((Job 33:5) is similar.⁷⁰ in *erkhah* is vocalized with a *segol* rather than with a *kamatz katan*.
+GATHER UNTO ME. The word *esfah* (gather) is irregular.⁶⁸ It is possible that this is so because of the guttural.⁶⁹ *Erkhah* (set in order) in *Set thy words in order before me, stand forth* ((Job 33:5) is similar.⁷⁰
 
 footnotes:
-⁶⁸ The alef
-⁶⁹ The alef
-⁷⁰ The alef
+⁶⁸ The alef of esfah is vocalized with a segol. However, it should have been vocalized with a short kamatz. Compare, zokhrah (Neh. 5:19).
+⁶⁹ The alef of esfah.
+⁷⁰ The alef in erkhah is vocalized with a segol rather than with a kamatz katan.
 
 
 ###### Ibn Ezra on Numbers 11:16:2
@@ -5693,10 +5692,10 @@ footnotes:
 **ושוטריו.** כי יש זקנים שבאו בימים ואינם ראוים להיות שוטרים גם יש שוטרים ואינם זקנים:
 
 
-AND OFFICERS. For there are elders who are advanced in age but are unfit to be officers. There are also officers who are not elders.⁷¹ is the elders of the people who also serve as officers.
+AND OFFICERS. For there are elders who are advanced in age but are unfit to be officers. There are also officers who are not elders.⁷¹
 
 footnotes:
-⁷¹ According to I.E. the meaning of the elders of the people and the officers
+⁷¹ According to I.E. the meaning of the elders of the people and the officers is the elders of the people who also serve as officers.
 
 
 
@@ -5735,10 +5734,10 @@ AND SPEAK WITH THEE THERE. When you hear the voice they will also hear.
 **ואצלתי.** כטעם אקח מאשר אצלך ודע כי הרוח כמו החכמה ואם תנתן מחכמת ראובן לשמעון לא תחסר חכמת ראובן רק נשארה כאשר היא והמשל בנר:
 
 
-AND I WILL TAKE OF THE SPIRIT. The meaning of *ve-atzalti* (and I will take of the spirit) is, I will take from that which you possess.⁷³ means near, or in one’s possession. Note that spirit⁷⁴ means wisdom. If some of the wisdom of Reuben is given to Simeon, Reuben’s wisdom is not diminished. It remains as is.⁷⁵ Let the light of a candle serve as an example.⁷⁶
+AND I WILL TAKE OF THE SPIRIT. The meaning of *ve-atzalti* (and I will take of the spirit) is, I will take from that which you possess.⁷³ Note that spirit⁷⁴ means wisdom. If some of the wisdom of Reuben is given to Simeon, Reuben’s wisdom is not diminished. It remains as is.⁷⁵ Let the light of a candle serve as an example.⁷⁶
 
 footnotes:
-⁷³ Etzel
+⁷³ Etzel means near, or in one’s possession.
 ⁷⁴ Here.
 ⁷⁵ Thus Moses’ wisdom was not diminished by having some of it imparted to Joshua.
 ⁷⁶ A candle’s light is not diminished if it is used to light another candle.
@@ -5755,11 +5754,11 @@ footnotes:
 **התקדשו.** נמצא לשבח ולגנאי לשון התקדש וכן היקדש שהוא לשון טומאה:
 
 
-SANCTIFY YOURSELVES.⁷⁷. Words from the root of *kodesh* (to sanctify) are found in the positive and the negative.⁷⁸ (sanctify yourself) in our verse has a negative connotation. See Rashi, who explains the word to mean “prepare yourselves to receive punishment” (Rosenbaum and Silbermann translation). *Ha-yikdash* (Haggai 2:12), which means *shall it be unclean*, is similar.
+SANCTIFY YOURSELVES.⁷⁷ Words from the root of *kodesh* (to sanctify) are found in the positive and the negative.⁷⁸ *Ha-yikdash* (Haggai 2:12), which means *shall it be unclean*, is similar.
 
 footnotes:
-⁷⁷ Hebrew, hitkaddeshu
-⁷⁸ According to I.E. the word hitkaddeshu
+⁷⁷ Hebrew, hitkaddeshu.
+⁷⁸ According to I.E. the word hitkaddeshu (sanctify yourself) in our verse has a negative connotation. See Rashi, who explains the word to mean “prepare yourselves to receive punishment” (Rosenbaum and Silbermann translation).
 
 
 
@@ -5833,10 +5832,10 @@ footnotes:
 וטעם **מאפכם.** כי הריח באף ויצא הריח ממנ' ולא ימצא:
 
 
-[AT YOUR NOSTRILS.]⁸⁶ (at your nostrils) literally means from your nostrils. Hence I.E.’s comments. The sense of smell is located in the nose. The sense of smell will depart from your nostrils, and will not be found there.⁸⁷
+[AT YOUR NOSTRILS.]⁸⁶ The sense of smell is located in the nose. The sense of smell will depart from your nostrils, and will not be found there.⁸⁷
 
 footnotes:
-⁸⁶ Me-appekhem
+⁸⁶ Me-appekhem (at your nostrils) literally means from your nostrils. Hence I.E.’s comments.
 ⁸⁷ In other words, you will lose your sense of smell and will no longer enjoy the taste of meat.
 
 
@@ -5848,12 +5847,12 @@ footnotes:
 **לזרא.** באל"ף תחת ה"א כמו קראן לי מרא כי אותיות אהו"י מתחלפין וטעם **לזרא.** הוא דבר זר נתעב לתולדת שלא הרגיל אדם בו:
 
 
-AND IT BE LOATHSOME. The word *le-zara* is spelled with an *alef*⁸⁸ in place of the *heh*. Compare, *mara* in *call me Mara*⁸⁹ in place of a *heh* at the end of the word. (Ruth 1:20), for the letters *alef, heh, vav, yod* interchange. The word *zara* (loathsome) refers to something which is strange⁹⁰. and abhorrent to the nature of a person who is not used to it.
+AND IT BE LOATHSOME. The word *le-zara* is spelled with an *alef*⁸⁸ in place of the *heh*. Compare, *mara* in *call me Mara*⁸⁹ (Ruth 1:20), for the letters *alef, heh, vav, yod* interchange. The word *zara* (loathsome) refers to something which is strange⁹⁰ and abhorrent to the nature of a person who is not used to it.
 
 footnotes:
 ⁸⁸ At the end of the word.
-⁸⁹ Which has an alef
-⁹⁰ The Hebrew word for strange is zar
+⁸⁹ Which has an alef in place of a heh at the end of the word.
+⁹⁰ The Hebrew word for strange is zar.
 
 
 
@@ -5867,14 +5866,14 @@ footnotes:
 **שש מאות אלף רגלי.** ואין צורך להזכיר הפחותים. ורבים פירשו זאת הפרשה לטעמים רבים יש אומרים כי משה אמר מה שיאמרו לו ישראל בעת שישאלו מה הוא הבשר והתשובה שיאמר להם אין לכם צורך לשאול **היד ה' תקצר.** ולא אדע למה הצרה הזאת רק הדבר כמשמעו כי משה לא ידע כי השם יחדש אות או מופת כי אם להצדיק נביאו כאשר אפרש:
 
 
-SIX HUNDRED THOUSAND MEN ON FOOT. There is no need to mention the lesser ones.⁹¹ Many interpret this section in various ways.⁹² Some say that Moses paraphrased what the children of Israel would say to him. When they would ask, what sort of meat,⁹³ Moses would answer them, you have no need to ask,⁹⁴ for *is the Lord’s hand waxed short*?⁹⁵ has been detached from the verse and opens a new comment on verse 23. However, this is an error. See Meijler.I do not know why we must suffer in this manner.⁹⁶ The text must be interpreted according to its plain meaning. Moses did not know that God would create a sign or a miracle.⁹⁷ He thought, as I will explain, that he would do so only to justify his prophet.⁹⁸
+SIX HUNDRED THOUSAND MEN ON FOOT. There is no need to mention the lesser ones.⁹¹ Many interpret this section in various ways.⁹² Some say that Moses paraphrased what the children of Israel would say to him. When they would ask, what sort of meat,⁹³ Moses would answer them, you have no need to ask,⁹⁴ for *is the Lord’s hand waxed short*?⁹⁵I do not know why we must suffer in this manner.⁹⁶ The text must be interpreted according to its plain meaning. Moses did not know that God would create a sign or a miracle.⁹⁷ He thought, as I will explain, that he would do so only to justify his prophet.⁹⁸
 
 footnotes:
 ⁹¹ Those under the age of twenty. If these were included then the number would be much higher. Or the reference is to the 3,550 Israelites above the number of 600,000, for the Israelites numbered 600,350 (Num. 2:32).
 ⁹² The commentaries were bothered by Moses apparently doubting the ability of God to provide meat for all of the Israelites.
 ⁹³ In other words, verses 21 and 22 are Moses’ paraphrase of what the people would tell him when he told them that God would provide meat for them.
 ⁹⁴ See verse 23.
-⁹⁵ In some of the printed editions as well as in the Vatican manuscript, is the Lord’s hand waxed short
+⁹⁵ In some of the printed editions as well as in the Vatican manuscript, is the Lord’s hand waxed short has been detached from the verse and opens a new comment on verse 23. However, this is an error. See Meijler.
 ⁹⁶ Of seeing the meaning of verses 21 and 22 perverted.
 ⁹⁷ To satisfy the people’s craving for meat.
 ⁹⁸ When the prophet is challenged, as in the case of the rebellion of Korach. See Num. 16.
@@ -5891,11 +5890,11 @@ footnotes:
 **ומצא להם.** כדברי המתרגם ארמית ומה נכבד דרש קדמונינו במלת ישחט על הבהמה ויאסף על הדג:
 
 
-WILL THEY SUFFICE THEM. *U-matza la-hem* (will they suffice them) is to be interpreted as in the Aramaic translation.⁹⁹ as, will they suffice them. The literal meaning of *u-matza la-hem* is: and he will find them. Hence I.E.’s comment. How precious is the interpretation of our ancients to the effect that the word *yishachet* (be slain) applies to cattle, and *ya’asef* (be gathered) refers to fish.¹⁰⁰) but fish do not. See *Hullin* 27b.
+WILL THEY SUFFICE THEM. *U-matza la-hem* (will they suffice them) is to be interpreted as in the Aramaic translation.⁹⁹ How precious is the interpretation of our ancients to the effect that the word *yishachet* (be slain) applies to cattle, and *ya’asef* (be gathered) refers to fish.¹⁰⁰
 
 footnotes:
-⁹⁹ Onkelos renders u-matza la-hem
-¹⁰⁰ Scripture speaks of slaughtering sheep and gathering fish. According to the rabbis this verse teaches us that cattle require ritual slaughter (shechitah
+⁹⁹ Onkelos renders u-matza la-hem as, will they suffice them. The literal meaning of u-matza la-hem is: and he will find them. Hence I.E.’s comment.
+¹⁰⁰ Scripture speaks of slaughtering sheep and gathering fish. According to the rabbis this verse teaches us that cattle require ritual slaughter (shechitah) but fish do not. See Hullin 27b.
 
 
 
@@ -5909,11 +5908,11 @@ footnotes:
 **היקרך.** כמו ויקר מקרה:
 
 
-WHETHER MY WORD SHALL COME TO PASS, The word *ha-yikrekha*¹⁰¹. (shall come to pass) is similar to *va-yiker mikrehah*¹⁰². (and her hap was) (Ruth 2:3).
+WHETHER MY WORD SHALL COME TO PASS, The word *ha-yikrekha*¹⁰¹ (shall come to pass) is similar to *va-yiker mikrehah*¹⁰² (and her hap was) (Ruth 2:3).
 
 footnotes:
-¹⁰¹ From the root kof, resh, heh
-¹⁰² Both words come from the root kof, resh, heh
+¹⁰¹ From the root kof, resh, heh.
+¹⁰² Both words come from the root kof, resh, heh.
 
 
 
@@ -5941,10 +5940,10 @@ AND MOSES WENT OUT. From the tent of meeting.
 **ויאצל.** על דעתי מהבנין הכבד הנוסף:
 
 
-AND TOOK OF THE SPIRIT. In my opinion, the word *va-yatzel* (and took of the spirit) is a *hifil*.¹⁰³).
+AND TOOK OF THE SPIRIT. In my opinion, the word *va-yatzel* (and took of the spirit) is a *hifil*.¹⁰³
 
 footnotes:
-¹⁰³ Thus the meaning of our clause is: He caused some of the spirit that was upon him to move (va-yatzel
+¹⁰³ Thus the meaning of our clause is: He caused some of the spirit that was upon him to move (va-yatzel).
 
 
 ###### Ibn Ezra on Numbers 11:25:2
@@ -5955,10 +5954,10 @@ footnotes:
 וי"ו **ויתנבאו** כפ"א רפה בלשון ישמעאל:
 
 
-[AND THEY PROPHESIED.] The *vav* of *va-yitnabbe’u* (and they prophesied) is like an unaspirated *fa* in Arabic.¹⁰⁴ usually introduces a new clause. Here it does not. Hence I.E. points out that sometimes the conversive *vav* merely serves as a conjunction, like the *fa* in Arabic.
+[AND THEY PROPHESIED.] The *vav* of *va-yitnabbe’u* (and they prophesied) is like an unaspirated *fa* in Arabic.¹⁰⁴
 
 footnotes:
-¹⁰⁴ A verb that begins with a conversive vav
+¹⁰⁴ A verb that begins with a conversive vav usually introduces a new clause. Here it does not. Hence I.E. points out that sometimes the conversive vav merely serves as a conjunction, like the fa in Arabic.
 
 
 ###### Ibn Ezra on Numbers 11:25:3
@@ -5969,17 +5968,17 @@ footnotes:
 **ולא יספו.** פעם שנית וכן קול גדול ולא יסף ולא יסף עוד לדעתה ואין מדקדוק הלשון להיותו מגזרת פן תספו בכל חטאתם אמרו חכמים ז"ל שלקח משה מכל שבט ששה והנה שנים ושבעים ובעבור שאמר לו השם שבעים איש הניח השנים וזה נכון:
 
 
-BUT THY DID SO NO MORE.¹⁰⁵. A second time.¹⁰⁶ is, they did not add. Hence I.E. points out that this term is an idiom meaning they did not repeat it. The same applies to the phrase *ve-lo yasaf* (and it went on no more) in *with a great voice, and it went on no more*¹⁰⁷ (Deut. 5:19) and *ve-lo yasaf* (now more) in *and he knew her again no more*¹⁰⁸ (Gen. 38:26). According to the rules of Hebrew grammar, the word *yasaf* is not related to the word *tissafu* (swept away)¹⁰⁹ comes from the root *yod, samekh, peh*, while the root of *tissafu* comes from the root *samekh, peh, heh*. If our word came from the latter root, it would have read *safu* not *yasefu*. in *lest ye be swept away in all their sins* (Num. 16:26).¹¹⁰ Our sages of blessed memory say that Moses took six men from each tribe. Their number thus came to seventy-two. However, Moses dropped the two¹¹¹ because God told him to gather seventy men.¹¹². 17a. This is correct.
+BUT THY DID SO NO MORE.¹⁰⁵ A second time.¹⁰⁶ The same applies to the phrase *ve-lo yasaf* (and it went on no more) in *with a great voice, and it went on no more*¹⁰⁷ (Deut. 5:19) and *ve-lo yasaf* (now more) in *and he knew her again no more*¹⁰⁸ (Gen. 38:26). According to the rules of Hebrew grammar, the word *yasaf* is not related to the word *tissafu* (swept away)¹⁰⁹ in *lest ye be swept away in all their sins* (Num. 16:26).¹¹⁰ Our sages of blessed memory say that Moses took six men from each tribe. Their number thus came to seventy-two. However, Moses dropped the two¹¹¹ because God told him to gather seventy men.¹¹² This is correct.
 
 footnotes:
-¹⁰⁵ Hebrew, ve-lo yasaf
-¹⁰⁶ The literal meaning of lo yasefu
+¹⁰⁵ Hebrew, ve-lo yasaf.
+¹⁰⁶ The literal meaning of lo yasefu is, they did not add. Hence I.E. points out that this term is an idiom meaning they did not repeat it.
 ¹⁰⁷ It did not repeat itself.
 ¹⁰⁸ Its meaning is, he knew her not a second time.
-¹⁰⁹ For the word yasefu
+¹⁰⁹ For the word yasefu comes from the root yod, samekh, peh, while the root of tissafu comes from the root samekh, peh, heh. If our word came from the latter root, it would have read safu not yasefu.
 ¹¹⁰ If it were, then the meaning of our phrase would be: but they were not destroyed.
 ¹¹¹ Eldad and Medad.
-¹¹² San
+¹¹² San. 17a.
 
 
 
@@ -6042,17 +6041,17 @@ footnotes:
 **מבחוריו.** יש אומרים שפירושו מבחרותו והטעם שלא אמר כדברי זקן ויש מדביקים מבחוריו עם משרת משה והטעם ששרת אותו מיום שהיה בחור וזה איננו נכון כי זה המעשה היה בשנה השנית והנכון בעיני שהוא מבחוריו הוא מהמובחרים לשרת משה כי אחרים יש עמו ודע כי מלת בחור בלשון רבים פעם תשתנה ופעם לא תשתנה וכן מלת סריס אולי הם שני משקלים:
 
 
-FROM HIS YOUTH UP. Some say that the meaning of *mi-bechurav* (from his youth up) is, from his youth. It means that he did not speak as an elder speaks.¹¹⁷ Others connect *mi-bechurav* (from his youth up) to *mesharet mosheh* (the minister of Moses);¹¹⁸, meaning the minister of Moses from his (Joshua’s) youth on. this means the one who served Moses from the time of his youth.¹¹⁹ However, this is incorrect, for this event occurred in the second year.¹²⁰ In my opinion, the word *mi-bechurav* means from the chosen. It means that he was one of those chosen to serve Moses, for there were others with him.¹²¹ Note that the word *bachur* (youth, or chosen) sometimes changes in the plural and sometimes does not.¹²² (Ps. 78:31) and at other times with a *sheva* as in our verse (*bechurav*, rather than *bachurav*). The same applies to the word *saris* (officer).¹²³ is both *sarisim* (Esth. 2:21) and *serisim* (Gen. 40:7). It is also possible that they belong to two different paradigms.¹²⁴ comes from the singular *bachur* (vocalized *pattach, shurik*), *bechurav* from the singular *bachur* (vocalized *kamatz, shurik*). Similarly *sarism*, and *serisim*. According to rules of Hebrew grammar, in the former form the *kamatz* changes to a *sheva* in the plural. Compare, *davar, devarim*. However, in the latter case the *pattach* is maintained in the plural form.
+FROM HIS YOUTH UP. Some say that the meaning of *mi-bechurav* (from his youth up) is, from his youth. It means that he did not speak as an elder speaks.¹¹⁷ Others connect *mi-bechurav* (from his youth up) to *mesharet mosheh* (the minister of Moses);¹¹⁸ this means the one who served Moses from the time of his youth.¹¹⁹ However, this is incorrect, for this event occurred in the second year.¹²⁰ In my opinion, the word *mi-bechurav* means from the chosen. It means that he was one of those chosen to serve Moses, for there were others with him.¹²¹ Note that the word *bachur* (youth, or chosen) sometimes changes in the plural and sometimes does not.¹²² The same applies to the word *saris* (officer).¹²³ It is also possible that they belong to two different paradigms.¹²⁴
 
 footnotes:
 ¹¹⁷ He spoke as a youth speaks.
-¹¹⁸ They read our text as follows: mesharet mosheh mi-bechurav
+¹¹⁸ They read our text as follows: mesharet mosheh mi-bechurav, meaning the minister of Moses from his (Joshua’s) youth on.
 ¹¹⁹ So Onkelos and Rashbam.
 ¹²⁰ Following the Exodus. However, Scripture nowhere tells us that Joshua served Moses before this date.
 ¹²¹ According to I.E. our clause should be interpreted: And Joshua the son of Nun, the minister of Moses, one of his chosen, answered and said.
-¹²² In the plural the word is at times vocalized with a pattach
-¹²³ The plural of saris
-¹²⁴ Bachurav
+¹²² In the plural the word is at times vocalized with a pattach (Ps. 78:31) and at other times with a sheva as in our verse (bechurav, rather than bachurav).
+¹²³ The plural of saris is both sarisim (Esth. 2:21) and serisim (Gen. 40:7).
+¹²⁴ Bachurav comes from the singular bachur (vocalized pattach, shurik), bechurav from the singular bachur (vocalized kamatz, shurik). Similarly sarism, and serisim. According to rules of Hebrew grammar, in the former form the kamatz changes to a sheva in the plural. Compare, davar, devarim. However, in the latter case the pattach is maintained in the plural form.
 
 
 ###### Ibn Ezra on Numbers 11:28:2
@@ -6063,12 +6062,12 @@ footnotes:
 **כלאם.** נפתח הלמ"ד בעבור אות הגרון הבא אחריו:
 
 
-SHUT THEM IN. The *lamed* of *kela’em* (shut them in) is vocalized with a *pattach*¹²⁵. There is either a scribal error or I.E. refers to a *pattach* here by the term *kamatz*. He occasionally does so in his long commentary on Exodus. because a guttural¹²⁶. follows it.¹²⁷.
+SHUT THEM IN. The *lamed* of *kela’em* (shut them in) is vocalized with a *pattach*¹²⁵ because a guttural¹²⁶ follows it.¹²⁷
 
 footnotes:
-¹²⁵ That is, a kamatz
-¹²⁶ An alef
-¹²⁷ Compare, kara’em, shelachem
+¹²⁵ That is, a kamatz. There is either a scribal error or I.E. refers to a pattach here by the term kamatz. He occasionally does so in his long commentary on Exodus.
+¹²⁶ An alef.
+¹²⁷ Compare, kara’em, shelachem.
 
 
 
@@ -6082,12 +6081,12 @@ footnotes:
 ונפתחה ה"א **המקנא.** והיה ראוי להיותו בשו"א ובפת"ח ובעבור היותו תחת המ"ם שוא נע ושני שואים נעים לא יתחברו לעולם:
 
 
-[ART THOU JEALOUS.] The *heh* of *ha-mekanne* (art thou jealous) is vocalized with a *pattach*. However, it should have been vocalized with a *sheva* and *a pattach*.¹²⁸, for the *heh* of *ha-mekanneh* is an interrogative *heh*, and interrogative *hehs* are vocalized with a *chataf pattach*. It was so vocalized because the *mem* has a *sheva na*¹²⁹. beneath it and two *sheva nas*¹³⁰ beneath an interrogative *heh* is a *sheva na*. are never joined together.
+[ART THOU JEALOUS.] The *heh* of *ha-mekanne* (art thou jealous) is vocalized with a *pattach*. However, it should have been vocalized with a *sheva* and *a pattach*.¹²⁸ It was so vocalized because the *mem* has a *sheva na*¹²⁹ beneath it and two *sheva nas*¹³⁰ are never joined together.
 
 footnotes:
-¹²⁸ A chataf pattach
-¹²⁹ A vocative sheva
-¹³⁰ The sheva
+¹²⁸ A chataf pattach, for the heh of ha-mekanneh is an interrogative heh, and interrogative hehs are vocalized with a chataf pattach.
+¹²⁹ A vocative sheva.
+¹³⁰ The sheva beneath an interrogative heh is a sheva na.
 
 
 ###### Ibn Ezra on Numbers 11:29:2
@@ -6098,10 +6097,10 @@ footnotes:
 ומלת **מי יתן.** כשואל חפץ בדבר כאומר מי יתן לי זאת השאלה והחפץ:
 
 
-[WOULD THAT.] *Mi yitten*¹³¹ literally means who will give. Hence I.E.’s comment. (would that) is an expression of desire here. It is like saying, who will grant me this request and desire?
+[WOULD THAT.] *Mi yitten*¹³¹ (would that) is an expression of desire here. It is like saying, who will grant me this request and desire?
 
 footnotes:
-¹³¹ Mi yitten
+¹³¹ Mi yitten literally means who will give. Hence I.E.’s comment.
 
 
 
@@ -6157,14 +6156,14 @@ footnotes:
 וטעם **ויגז.** שהיו בשפת הים רבים כחול והנה גזז מהם ומלת ויגז מפעלי הכפל כמו ויחם בשר הילד:
 
 
-Scripture reads, *and cut*,¹³⁴ because the quail on the shore of the sea¹³⁵. were as numerous as the [grains of] sand. Thus God cut off some of the quail from them.¹³⁶ *Va-yagaz* comes from a double root.¹³⁷. It is like the word *va-yacham*¹³⁸. (waxed warm) in *and the flesh of the child waxed warm* (II Kings 4:34).
+Scripture reads, *and cut*,¹³⁴ because the quail on the shore of the sea¹³⁵ were as numerous as the [grains of] sand. Thus God cut off some of the quail from them.¹³⁶ *Va-yagaz* comes from a double root.¹³⁷ It is like the word *va-yacham*¹³⁸ (waxed warm) in *and the flesh of the child waxed warm* (II Kings 4:34).
 
 footnotes:
 ¹³⁴ According to I.E. our verse reads, and cut quails from the sea. Hence his comments.
-¹³⁵ I.E.’s interpretation of from the sea
+¹³⁵ I.E.’s interpretation of from the sea.
 ¹³⁶ God cut off a portion of the quail that were at the seashore and sent them to the camp of the Israelites.
-¹³⁷ Its root is gimel, zayin, zayin
-¹³⁸ From the root chet, mem, mem
+¹³⁷ Its root is gimel, zayin, zayin.
+¹³⁸ From the root chet, mem, mem.
 
 
 ###### Ibn Ezra on Numbers 11:31:4
@@ -6206,10 +6205,10 @@ footnotes:
 **וישטחו.** כמו ויפרשו וכן שטחתי אליך כפי ואם הם שני בנינים:
 
 
-AND THEY SPREAD. *Va-yishtechu* means, and they spread. *Shittachti* (I have spread) in *I have spread forth my hands unto Thee* (Ps. 88:10) is similar even though they belong to two different forms.¹⁴¹ is a *kal* and *shittachti* (I have spread) is a *pi’el*.
+AND THEY SPREAD. *Va-yishtechu* means, and they spread. *Shittachti* (I have spread) in *I have spread forth my hands unto Thee* (Ps. 88:10) is similar even though they belong to two different forms.¹⁴¹
 
 footnotes:
-¹⁴¹ Va-yishtechu
+¹⁴¹ Va-yishtechu is a kal and shittachti (I have spread) is a pi’el.
 
 
 
@@ -6223,10 +6222,10 @@ footnotes:
 **מכה רבה.** דבר היה:
 
 
-WITH A VERY GREAT PLAGUE. It was the plague of murrain.¹⁴².
+WITH A VERY GREAT PLAGUE. It was the plague of murrain.¹⁴²
 
 footnotes:
-¹⁴² Hebrew, dever
+¹⁴² Hebrew, dever.
 
 
 
@@ -6307,10 +6306,10 @@ footnotes:
 **ותדבר מרים.** היא דברה גם אהרן הסכים או החריש על כן נענש:
 
 
-AND MIRIAM…SPOKE. Miriam spoke. Aaron agreed or was silent.¹ is to be interpreted: And Miriam spoke against Moses, and Aaron remained silent (or agreed). I.E. interprets thus because our verse reads, *va-tedabber miriam ve-aharon*.
+AND MIRIAM…SPOKE. Miriam spoke. Aaron agreed or was silent.¹.
 
 footnotes:
-¹ In other words, And Miriam and Aaron spoke against Moses
+¹ In other words, And Miriam and Aaron spoke against Moses is to be interpreted: And Miriam spoke against Moses, and Aaron remained silent (or agreed). I.E. interprets thus because our verse reads, va-tedabber miriam ve-aharon
 
 
 ###### Ibn Ezra on Numbers 12:1:2
@@ -6321,19 +6320,19 @@ footnotes:
 וטעם **ותדבר.** עם בי"ת דרך גנאי כמו וידבר העם באלהים גם ימצא לשבח גם בדרך נבואה. יש אומרים כי משה מלך על כוש ולקח כושית והמתרגם אמר שפירתא וטעמו לשון כבוד כאשר יקראו הישמעאלים לזפת הלבן גם אנחנו נקרא העור סגי נהור. והנה לא יתכן שנקרא שם שהוא לשבח להפכו לגנאי ויש אומרים כי כוש בן ימיני הוא שאול וכן הלא כבני כושיים וכבר פירשתיו והישר בעיני שזו הכושית היא צפורה כי היא מדינית ומדינים הם ישמעאלים והם דרים באהלים וכן כתוב ירגזון יריעות ארץ מדין ובעבור חום השמש אין להם לבן כלל וצפורה היתה שחורה ודומה לכושית:
 
 
-Now *va-tedabber* is in the feminine. Thus our verse is to be rendered, And Miriam spoke, and Aaron. If both spoke, then our text should have read, *va-yedabberu miriam ve-aharon*. Hence he was also punished.*Va-tedabber* (spoke) is followed by a *bet*² (And Miriam and Aaron spoke against Moses). and has a negative connotation. It is similar to *va-yedabber ha-am be-Elohim* (And the people spoke against God) (Num. 21:5). The verb *dabber* (spoke) followed by a *bet* is also found with a positive connotation.³ (adabberah): *Peace be within thee* (bakh) (Ps. 122:8). It also appears in prophetic statements.⁴ (II Sam. 23:2). Some say that Moses was king of Cush⁵ and took a Cushite woman.⁶ on *Shemot* 168; 247. Onkelos renders Cushite, beautiful.⁷ (the Cushite woman) as the beautiful women (*ittetah shappirtah*). According to Onkelos, Cushite is an honorific term. The Arabs similarly call pitch white. We too refer to a blind person by the term *sege nahor* (rich of light).⁸ 58a. But it is illogical⁹ to turn a positive name into a negative one.¹⁰ Some say that *Cush the Benjaminite* (Ps. 7:1) refers to Saul.¹¹. See Rashi and I.E. on Ps. 7:1. They say the same with regard to *Are ye not as the children of the Ethiopians* (Khushiyyim) *unto Me* (Amos 9:7).¹² I have already explained this.¹³I believe that the Cushite woman is to be identified with Zipporah, for Zipporah was a Midianite.¹⁴ The Midianites are Ishmaelites¹⁵ and they live in tents.¹⁶ Scripture similarly writes: *The curtains*¹⁷ *of the land of Midian do tremble* (Hab. 3:7). Because of the sun¹⁸ they do not have any whiteness at all. Zipporah was black and was like a Cushite.
+Now *va-tedabber* is in the feminine. Thus our verse is to be rendered, And Miriam spoke, and Aaron. If both spoke, then our text should have read, *va-yedabberu miriam ve-aharon*. Hence he was also punished.*Va-tedabber* (spoke) is followed by a *bet*² and has a negative connotation. It is similar to *va-yedabber ha-am be-Elohim* (And the people spoke against God) (Num. 21:5). The verb *dabber* (spoke) followed by a *bet* is also found with a positive connotation.³ It also appears in prophetic statements.⁴ Some say that Moses was king of Cush⁵ and took a Cushite woman.⁶ Onkelos renders Cushite, beautiful.⁷ According to Onkelos, Cushite is an honorific term. The Arabs similarly call pitch white. We too refer to a blind person by the term *sege nahor* (rich of light).⁸ But it is illogical⁹ to turn a positive name into a negative one.¹⁰ Some say that *Cush the Benjaminite* (Ps. 7:1) refers to Saul.¹¹ They say the same with regard to *Are ye not as the children of the Ethiopians* (Khushiyyim) *unto Me* (Amos 9:7).¹² I have already explained this.¹³I believe that the Cushite woman is to be identified with Zipporah, for Zipporah was a Midianite.¹⁴ The Midianites are Ishmaelites¹⁵ and they live in tents.¹⁶ Scripture similarly writes: *The curtains*¹⁷ *of the land of Midian do tremble* (Hab. 3:7). Because of the sun¹⁸ they do not have any whiteness at all. Zipporah was black and was like a Cushite.
 
 footnotes:
-² As it is in our verse, which reads, va-tedabber miriam ve-aharon be-mosheh
-³ Compare, I will now say
-⁴ Compare, The spirit of the Lord spoke by me
+² As it is in our verse, which reads, va-tedabber miriam ve-aharon be-mosheh (And Miriam and Aaron spoke against Moses).
+³ Compare, I will now say (adabberah): Peace be within thee (bakh) (Ps. 122:8).
+⁴ Compare, The spirit of the Lord spoke by me (II Sam. 23:2).
 ⁵ Ethiopia.
-⁶ See Yalkut Shimoni
-⁷ Onkelos renders ha-ishah ha-cushit
-⁸ See Berachot
+⁶ See Yalkut Shimoni on Shemot 168; 247.
+⁷ Onkelos renders ha-ishah ha-cushit (the Cushite woman) as the beautiful women (ittetah shappirtah).
+⁸ See Berachot 58a.
 ⁹ However, see Rashi, who explains Zipporah “was called a Cushite because of her beauty. This is similar to the case of a man who calls his beautiful son Cushi so that the evil eye will not harm him.” I.E. apparently did not believe in the evil eye. Hence he did not accept Rashi’s interpretation.
 ¹⁰ When something has a negative connotation we employ a euphemism. However, we do not refer to something positive by a negative term. Hence there is no reason to refer to a beautiful woman as a Cushite.
-¹¹ They believe that Saul was very handsome and hence was called cush
+¹¹ They believe that Saul was very handsome and hence was called cush. See Rashi and I.E. on Ps. 7:1.
 ¹² They say that its meaning is: Are ye not as beautiful children unto me.
 ¹³ See I.E. on Amos 9:7, where he explains this verse to mean: You are acting like Cushites in that you do not serve me.
 ¹⁴ See Ex. 2:15-21.
@@ -6351,11 +6350,11 @@ footnotes:
 וטעם **כי אשה כשית לקח.** זה הדבור שדברה מרים ומה נכבד דברי קדמונינו שאמרו על הזקנים אשריהם ואוי לנשיהם והנה חשדו משה כי לא נמנע לשכב עם צפורה רק בעבור שאיננה יפה:
 
 
-[FOR HE HAD MARRIED A CUSHITE WOMAN.] These are the words that Miriam spoke. How precious are the words of the ancients who said with regard to the elders, “Happy are they, but woe to their wives.”¹⁹ 17b; *Sifre, Devarim* 99; and *Yalkut Shimoni, Devarim* 738. They suspected that Moses refrained from sleeping with Zipporah only because she was not beautiful.²⁰ is to be understood as: because he refrained from sleeping with her because she was a Cushite.
+[FOR HE HAD MARRIED A CUSHITE WOMAN.] These are the words that Miriam spoke. How precious are the words of the ancients who said with regard to the elders, “Happy are they, but woe to their wives.”¹⁹ They suspected that Moses refrained from sleeping with Zipporah only because she was not beautiful.²⁰
 
 footnotes:
-¹⁹ According to the rabbis, Zipporah complained that Moses ceased having sexual relations with her ever since he was chosen to receive Divine revelation. The rabbis say that Miriam spoke on behalf of Zipporah and argued that she too was a prophetess and yet did not abstain from relations with her husband. See Mo’ed Katan
-²⁰ And not because he was a prophet. According to I.E., because of the Cushite woman whom he had married
+¹⁹ According to the rabbis, Zipporah complained that Moses ceased having sexual relations with her ever since he was chosen to receive Divine revelation. The rabbis say that Miriam spoke on behalf of Zipporah and argued that she too was a prophetess and yet did not abstain from relations with her husband. See Mo’ed Katan 17b; Sifre, Devarim 99; and Yalkut Shimoni, Devarim 738.
+²⁰ And not because he was a prophet. According to I.E., because of the Cushite woman whom he had married is to be understood as: because he refrained from sleeping with her because she was a Cushite.
 
 
 
@@ -6380,13 +6379,13 @@ AND THEY SAID: HATH THE LORD INDEED SPOKEN ONLY WITH MOSES? Miriam offered proof
 **הרק אך.** והאחד יספיק רק הוא דרך צחות כמו המבלי אין קברים:
 
 
-ONLY WITH. Scripture reads, *ha-rak akh*.²¹ means only; so does *akh*. Thus our clause, which reads *ha-rak akh be-mosheh dibber Adonai*, literally reads: Hath the Lord spoken only only with Moses. Hence I.E.’s comment. One term²² or *akh*. Our text should have read, *ha-rak be-mosheh*, or *ha-akh be-mosheh*. would have sufficed. However, Scripture is employing elegant language.²³ Compare, *ha-mi-mi-beli en kevarim* (because there were no graves) (Ex. 14:11).²⁴ and *en* mean the same thing. See I.E. on Ex. 14:11 (Vol. 2, p. 277).
+ONLY WITH. Scripture reads, *ha-rak akh*.²¹ One term²² would have sufficed. However, Scripture is employing elegant language.²³ Compare, *ha-mi-mi-beli en kevarim* (because there were no graves) (Ex. 14:11).²⁴
 
 footnotes:
-²¹ Rak
-²² Rak
+²¹ Rak means only; so does akh. Thus our clause, which reads ha-rak akh be-mosheh dibber Adonai, literally reads: Hath the Lord spoken only only with Moses. Hence I.E.’s comment.
+²² Rak or akh. Our text should have read, ha-rak be-mosheh, or ha-akh be-mosheh.
 ²³ It is considered poetic to repeat certain words in certain contexts.
-²⁴ Beli
+²⁴ Beli and en mean the same thing. See I.E. on Ex. 14:11 (Vol. 2, p. 277).
 
 
 ###### Ibn Ezra on Numbers 12:2:3
@@ -6414,12 +6413,12 @@ footnotes:
 **ענו מאד.** במשקל שלו והטעם שלא בקש גדולה על אחיו:
 
 
-WAS VERY MEEK. The word *anav*²⁶. (meek) is similar to the word *shalev*²⁷. (at peace) (Job 16:12).²⁸. In both words a *vav* has been substituted for a *heh*. Its meaning is that Moses did not seek honor over his brother.²⁹
+WAS VERY MEEK. The word *anav*²⁶ (meek) is similar to the word *shalev*²⁷ (at peace) (Job 16:12).²⁸ Its meaning is that Moses did not seek honor over his brother.²⁹
 
 footnotes:
-²⁶ From the root ayin, nun, heh
-²⁷ From the root shin, lamed, heh
-²⁸ Both words come from roots that end in a heh
+²⁶ From the root ayin, nun, heh.
+²⁷ From the root shin, lamed, heh.
+²⁸ Both words come from roots that end in a heh. In both words a vav has been substituted for a heh.
 ²⁹ Contrary to what Miriam had implied in verse 2, Moses did not consider himself superior to Aaron.
 
 
@@ -6434,11 +6433,11 @@ footnotes:
 **פתאום.** המ"ם נוסף כמ"ם שלשום והוא מגזרת פתי דבר שלא עלה על לב:
 
 
-SUDDENLY. The *mem* of *pitom* (suddenly) is superfluous. It is like the mem of *shilshom* (three days ago).³⁰ of which is superfluous. *Pitom* is related to *peti* (a thoughtless one) (Prov. 9:4). It refers to something that one did not think of.³¹ is a person who does not anticipate the consequences of his acts. Similarly, the word *pitom* (suddenly) means unanticipated.
+SUDDENLY. The *mem* of *pitom* (suddenly) is superfluous. It is like the mem of *shilshom* (three days ago).³⁰ *Pitom* is related to *peti* (a thoughtless one) (Prov. 9:4). It refers to something that one did not think of.³¹
 
 footnotes:
-³⁰ The mem
-³¹ According to I.E. a peti
+³⁰ The mem of which is superfluous.
+³¹ According to I.E. a peti is a person who does not anticipate the consequences of his acts. Similarly, the word pitom (suddenly) means unanticipated.
 
 
 ###### Ibn Ezra on Numbers 12:4:2
@@ -6449,10 +6448,10 @@ footnotes:
 **צאו שלשתכם ויצאו שלשתם.** כל אחד מאהלו והנה דרך כלל ואחר כן פרט וירד ה' בעמוד ענן ויקרא אהרן ומרים ומשה שומע:
 
 
-COME OUT YE THREE UNTO THE TENT OF MEETING. Each one from his tent. Scripture first speaks generally.³² is a general statement. It then goes into detail, namely, *And the Lord came down in a pillar of cloud…and called Aaron and Miriam* (v. 5), and Moses heard.³³
+COME OUT YE THREE UNTO THE TENT OF MEETING. Each one from his tent. Scripture first speaks generally.³² It then goes into detail, namely, *And the Lord came down in a pillar of cloud…and called Aaron and Miriam* (v. 5), and Moses heard.³³
 
 footnotes:
-³² In other words, Come out ye three unto the tent of meeting
+³² In other words, Come out ye three unto the tent of meeting is a general statement.
 ³³ What God told Aaron and Miriam.
 
 
@@ -6481,10 +6480,10 @@ footnotes:
 **נביאכם.** מי שיהיה מכם נביא ה':
 
 
-A PROPHET AMONG YOU. If there be a prophet of God among you.³⁵, which literally means your prophet. In this case, our verse reads, if your prophet will be. However, this reading makes no sense within the context of our verse. Hence I.E. maintains that *im yiheyeh nevi’akhem* be rendered, if there be a prophet among you.
+A PROPHET AMONG YOU. If there be a prophet of God among you.³⁵
 
 footnotes:
-³⁵ The Hebrew reads, nevi’akhem
+³⁵ The Hebrew reads, nevi’akhem, which literally means your prophet. In this case, our verse reads, if your prophet will be. However, this reading makes no sense within the context of our verse. Hence I.E. maintains that im yiheyeh nevi’akhem be rendered, if there be a prophet among you.
 
 
 ###### Ibn Ezra on Numbers 12:6:3
@@ -6495,14 +6494,14 @@ footnotes:
 **במראה.** פירושו אם היה נביאכם שהוא נביא ה' כמו והנבואה עודד הנביא האהלה שרה אמו כסאך אלהים עולם:
 
 
-IN A VISION The meaning of *im yiheyeh nevi’akhem Adonai*³⁶ (if there be a prophet among you, I the Lord) is, if there be a prophet, one who is a prophet of God among you.³⁷ should be read as if written *nevi’akhem nevi Adonai*. Compare, *ve-hanevu’ah oded ha-navi*³⁸ (even the prophecy, prophecy of Oded the prophet), for the word *nevu’ah* has a definite article prefixed to it and thus cannot be in the construct with *oded*. See I.E. on Gen. 2:9 (Vol. 1, p. 54). (even the prophecy of Oded the prophet (II Chron. 15:8); and *ha-ohelah sarah immo* (his mother Sarah’s tent) (Gen. 24:67);³⁹ (the tent, tent of Sarah his mother). See I.E. on Gen. 24:67 (Vol. 1, p. 243). and *kisakha Elohim olam*⁴⁰ (Thy Throne, Throne of God for ever). See I.E. on Gen. 24:67 (Vol. 1, p. 243). (Thy throne given of God is for ever) (Ps. 45:7).
+IN A VISION The meaning of *im yiheyeh nevi’akhem Adonai*³⁶ (if there be a prophet among you, I the Lord) is, if there be a prophet, one who is a prophet of God among you.³⁷ Compare, *ve-hanevu’ah oded ha-navi*³⁸ (even the prophecy of Oded the prophet (II Chron. 15:8); and *ha-ohelah sarah immo* (his mother Sarah’s tent) (Gen. 24:67);³⁹ and *kisakha Elohim olam*⁴⁰ (Thy throne given of God is for ever) (Ps. 45:7).
 
 footnotes:
 ³⁶ This literally reads, if they will be your prophet Lord.
-³⁷ In other words, nevi’akhem Adonai
-³⁸ According to I.E. this should be read as if written, ve-ha-nevu’ah nevu’ot oded ha-navi
-³⁹ According to I.E. this is to be read as if written, ha-ohelah ohel sarah immo
-⁴⁰ According to I.E. this should be read as if written, kisakha kisse Elohim olam
+³⁷ In other words, nevi’akhem Adonai should be read as if written nevi’akhem nevi Adonai.
+³⁸ According to I.E. this should be read as if written, ve-ha-nevu’ah nevu’ot oded ha-navi (even the prophecy, prophecy of Oded the prophet), for the word nevu’ah has a definite article prefixed to it and thus cannot be in the construct with oded. See I.E. on Gen. 2:9 (Vol. 1, p. 54).
+³⁹ According to I.E. this is to be read as if written, ha-ohelah ohel sarah immo (the tent, tent of Sarah his mother). See I.E. on Gen. 24:67 (Vol. 1, p. 243).
+⁴⁰ According to I.E. this should be read as if written, kisakha kisse Elohim olam (Thy Throne, Throne of God for ever). See I.E. on Gen. 24:67 (Vol. 1, p. 243).
 
 
 ###### Ibn Ezra on Numbers 12:6:4
@@ -6524,10 +6523,10 @@ IN A VISION. In the visions of the night.
 **בחלום אדבר בו.** כפול כדרך הנבואות:
 
 
-I DO SPEAK WITH HIM IN A DREAM. Scripture repeats itself as is its style in prophecies.⁴¹ repeats *I…do make myself known unto him in a vision*.
+I DO SPEAK WITH HIM IN A DREAM. Scripture repeats itself as is its style in prophecies.⁴¹
 
 footnotes:
-⁴¹ I do speak with him in a dream
+⁴¹ I do speak with him in a dream repeats I…do make myself known unto him in a vision.
 
 
 
@@ -6569,10 +6568,10 @@ footnotes:
 **במראה ולא בחידות.** הטעם שאראה לו הדבור כאשר הוא כצורת המשכן:
 
 
-EVEN MANIFESTLY, AND NOT IN DARK SPEECHES. This means I illustrate my word to him as I did when I commanded the erection of the tabernacle.⁴³.
+EVEN MANIFESTLY, AND NOT IN DARK SPEECHES. This means I illustrate my word to him as I did when I commanded the erection of the tabernacle.⁴³
 
 footnotes:
-⁴³ See Ex. 25:40, And see that thou make them after their pattern, which is being shown thee in the mount
+⁴³ See Ex. 25:40, And see that thou make them after their pattern, which is being shown thee in the mount.
 
 
 ###### Ibn Ezra on Numbers 12:8:3
@@ -6594,11 +6593,11 @@ AND NOT IN DARK SPEECHES. Compare, *A great eagle* (*…Came unto Lebanon, And t
 **ותמונת ה' יביט.** כטעם הראני נא את כבודך או שהוא בהקיץ:
 
 
-AND THE SIMILITUDE OF THE LORD DOTH HE BEHOLD. As in the case of *Show me, I pray Thee, Thy glory* (Ex. 33:18).⁴⁴ Or its meaning is⁴⁵. that God communicates with Moses when Moses is awake.
+AND THE SIMILITUDE OF THE LORD DOTH HE BEHOLD. As in the case of *Show me, I pray Thee, Thy glory* (Ex. 33:18).⁴⁴ Or its meaning is⁴⁵ that God communicates with Moses when Moses is awake.
 
 footnotes:
 ⁴⁴ And God responded, as it were, by showing Moses His back.
-⁴⁵ The meaning of and the similitude of the Lord doth he behold
+⁴⁵ The meaning of and the similitude of the Lord doth he behold.
 
 
 
@@ -6643,12 +6642,12 @@ footnotes:
 **והנה מצורעת.** תחסר מלת היא כמו כאשר קאה:
 
 
-AND…BEHOLD, MIRIAM WAS LEPROUS. *Ve-hinneh metzora’at*⁴⁸ is to be rendered, and behold, “she” [Miriam] was leprous.⁴⁹ is to be read as if written, *ve-hinneh hi metzora’at*. Compare, *ka’asher ka’ah*⁵⁰, for *ka’asher ka’ah* means as spit out. (as it vomited out) (Lev. 18:28).
+AND…BEHOLD, MIRIAM WAS LEPROUS. *Ve-hinneh metzora’at*⁴⁸ is to be rendered, and behold, “she” [Miriam] was leprous.⁴⁹ Compare, *ka’asher ka’ah*⁵⁰ (as it vomited out) (Lev. 18:28).
 
 footnotes:
 ⁴⁸ Which literally means, and behold, leprous.
-⁴⁹ In other words, ve-hinneh metzora’at
-⁵⁰ Which is to be read as if written, ka’asher hi ka’ah
+⁴⁹ In other words, ve-hinneh metzora’at is to be read as if written, ve-hinneh hi metzora’at.
+⁵⁰ Which is to be read as if written, ka’asher hi ka’ah, for ka’asher ka’ah means as spit out.
 
 
 
@@ -6662,10 +6661,10 @@ footnotes:
 **בי אדני.** פירשתיו:
 
 
-OH MY LORD. I have already explained the meaning of *bi adoni* (Oh my lord).⁵¹ is an expression introducing a request, or the phase of *bi adoni* is short for: upon me (*bi*), my lord, is the sin. See I.E. on Gen. 43:20 (Vol. 1, p. 392); and Ex. 4:10 (Vol. 2, p. 99).
+OH MY LORD. I have already explained the meaning of *bi adoni* (Oh my lord).⁵¹
 
 footnotes:
-⁵¹ Bi
+⁵¹ Bi is an expression introducing a request, or the phase of bi adoni is short for: upon me (bi), my lord, is the sin. See I.E. on Gen. 43:20 (Vol. 1, p. 392); and Ex. 4:10 (Vol. 2, p. 99).
 
 
 ###### Ibn Ezra on Numbers 12:11:2
@@ -6676,10 +6675,10 @@ footnotes:
 **אל נא.** אל עתה:
 
 
-LAY NOT, I PRAY THEE. The meaning of *al na*⁵² means now. Hence his comment. (…not, I pray thee) is, now, do not.⁵³
+LAY NOT, I PRAY THEE. The meaning of *al na*⁵² (…not, I pray thee) is, now, do not.⁵³
 
 footnotes:
-⁵² According to I.E. the word na
+⁵² According to I.E. the word na means now. Hence his comment.
 ⁵³ According to I.E. our verse should be rendered: oh my lord, do not now lay sin upon us.
 
 
@@ -6691,13 +6690,13 @@ footnotes:
 **נואלנו.** מבנין נפעל ואין לו ריע כי אם נואלו שרי צאן ויש אומרים שהוא הפוך מאולת קשורה וטעמו ידוע:
 
 
-WE HAVE DONE FOOLISHLY. The word *no’alnu* (we have done foolishly) is a *nifal*. It has no cognate⁵⁴ does not appear in Scripture with the meaning of foolishness except when it is in the *nifal* form. It has a different meaning in the *hifil*. See Filwarg. except for the word *no’alu* (are become fools)⁵⁵ forms. See Jer. 5:4 (Filwarg). in *The princes of Zoan are become fools* (Is. 19:13). Some say that the root of *no’alnu*⁵⁶ comes from the root *yod, alef, lamed*. was formed by inverting the root *ivvelet*⁵⁷ (*yod*), *lamed*. (foolishness). Compare, *Foolishness is bound up* (Prov. 22:15) (in the heart of a child). The meaning of *no’alnu* is known.⁵⁸
+WE HAVE DONE FOOLISHLY. The word *no’alnu* (we have done foolishly) is a *nifal*. It has no cognate⁵⁴ except for the word *no’alu* (are become fools)⁵⁵ in *The princes of Zoan are become fools* (Is. 19:13). Some say that the root of *no’alnu*⁵⁶ was formed by inverting the root *ivvelet*⁵⁷ (foolishness). Compare, *Foolishness is bound up* (Prov. 22:15) (in the heart of a child). The meaning of *no’alnu* is known.⁵⁸
 
 footnotes:
-⁵⁴ That is, the root yod, alef, lamed
-⁵⁵ And similar nifal
-⁵⁶ No’alnu
-⁵⁷ From the root alef, vav
+⁵⁴ That is, the root yod, alef, lamed does not appear in Scripture with the meaning of foolishness except when it is in the nifal form. It has a different meaning in the hifil. See Filwarg.
+⁵⁵ And similar nifal forms. See Jer. 5:4 (Filwarg).
+⁵⁶ No’alnu comes from the root yod, alef, lamed.
+⁵⁷ From the root alef, vav (yod), lamed.
 ⁵⁸ Its meaning is, we have done foolishly.
 
 
@@ -6712,11 +6711,11 @@ footnotes:
 **אל נא תהי כמת.** אל עתה תהיה אחותינו כנפל המת כאשר יצא מבטן אמו נאכל חצי בשרו וכן בשר המצורע ואין צורך לתיקון סופרים:
 
 
-LET HER NOT, I PRAY, BE AS ONE DEAD. Let our sister not now be as a stillborn child, half of whose flesh is consumed when it comes out of its mother’s womb. The same is true of the flesh of a leper.⁵⁹ There is no need for a scribal emendation.⁶⁰ should be read as if written our mother’s womb, and “half of his flesh” as if it read half our flesh, for Scripture employed the third rather than the first person plural because it wanted to avoid using non-flattering language regarding Moses and Aaron. See *Sifre debe Rav, Be-Ha’alotekha* 105. Also see Rashi on our verse. I.E. apparently believes that the Midrash was of the opinion that the scribes changed the original text of the Torah from the first person to the third person. He disagrees and maintains that there is no need to change the reading when interpreting our verse.
+LET HER NOT, I PRAY, BE AS ONE DEAD. Let our sister not now be as a stillborn child, half of whose flesh is consumed when it comes out of its mother’s womb. The same is true of the flesh of a leper.⁵⁹ There is no need for a scribal emendation.⁶⁰
 
 footnotes:
 ⁵⁹ Hence Moses compared Miriam to a stillborn child.
-⁶⁰ According to the Midrash, His mothers womb
+⁶⁰ According to the Midrash, His mothers womb should be read as if written our mother’s womb, and “half of his flesh” as if it read half our flesh, for Scripture employed the third rather than the first person plural because it wanted to avoid using non-flattering language regarding Moses and Aaron. See Sifre debe Rav, Be-Ha’alotekha 105. Also see Rashi on our verse. I.E. apparently believes that the Midrash was of the opinion that the scribes changed the original text of the Torah from the first person to the third person. He disagrees and maintains that there is no need to change the reading when interpreting our verse.
 
 
 
@@ -6741,10 +6740,10 @@ AND MOSES CRIED. This shows that Moses was pained because of what happened to hi
 **אל.** אתה שיש הגבורה בידך עתה רפא עתה לה על כן השיב השם ואביה ואילו אביה כעס עליה וירק בפניה הלא תכלם לראות פניו שבעת ימים:
 
 
-O GOD. You who hold the power in Your hands,⁶¹. According to I.E. this name alludes to God’s power. heal her now. God therefore answered him as follows: If her father was angry at her and spat in her face, would she not hide in shame from seeing his face for seven days?
+O GOD. You who hold the power in Your hands,⁶¹ heal her now. God therefore answered him as follows: If her father was angry at her and spat in her face, would she not hide in shame from seeing his face for seven days?
 
 footnotes:
-⁶¹ The term used for God in our verse is El
+⁶¹ The term used for God in our verse is El. According to I.E. this name alludes to God’s power.
 
 
 
@@ -6825,12 +6824,12 @@ footnotes:
 וטעם **אנשים.** שהם ידועים גבורים וכן כלם אנשים וחזקת והיית לאיש כי איש היה:
 
 
-The meaning of *men* is, men known for their might. The same applies to *all of them men*⁴ (v. 3) and to *be thou* [Solomon] *strong and show thyself a man*⁵ is: and show thyself to be a man of valor. (I Kings 2:2), for he [Solomon] was a man.⁶ cannot be taken literally.
+The meaning of *men* is, men known for their might. The same applies to *all of them men*⁴ (v. 3) and to *be thou* [Solomon] *strong and show thyself a man*⁵ (I Kings 2:2), for he [Solomon] was a man.⁶
 
 footnotes:
 ⁴ Its meaning is, all of them were men known for their might.
-⁵ The meaning of and show thyself a man
-⁶ Thus and show thyself to be man
+⁵ The meaning of and show thyself a man is: and show thyself to be a man of valor.
+⁶ Thus and show thyself to be man cannot be taken literally.
 
 
 ###### Ibn Ezra on Numbers 13:2:3
@@ -6841,10 +6840,10 @@ footnotes:
 **ויתורו.** ויחפשו וכן ולא תתורו:
 
 
-THAT THEY MAY SPY OUT. The meaning of *ve-yaturu* (that they may spy out) is that they may search out. Compare, *ve-lo taturu*⁷ as: and you shall not search out after what your eyes see. (and that ye go not about) (Num. 15:39).
+THAT THEY MAY SPY OUT. The meaning of *ve-yaturu* (that they may spy out) is that they may search out. Compare, *ve-lo taturu*⁷ (and that ye go not about) (Num. 15:39).
 
 footnotes:
-⁷ I.E. renders ve-lo taturu
+⁷ I.E. renders ve-lo taturu as: and you shall not search out after what your eyes see.
 
 
 ###### Ibn Ezra on Numbers 13:2:4
@@ -6855,14 +6854,14 @@ footnotes:
 **כל נשיא בהם.** כל אחד הוא נשיא בהם או תהיה מלת אחד מושכת עצמה ואחרת עמה וכן ושנים אנשים שרי גדודים היו בן שאול ורבים כן:
 
 
-EVERY ONE A PRINCE AMONG THEM. *Kol nasi ba-hem*⁸ is to be interpreted: each one was a prince among them.⁹ is short for *kol ehad hu nasi be-hem*. On the other hand, the word *ehad* mentioned earlier in our verse also applies here.¹⁰ is not missing in our text, and *kol echad nasi ba-hem* is not short for *kol echad hu nasi ba-hem*. There doesn’t seem to be much of a difference between the two interpretations offered by I.E. See Filwarg and Krinsky. Compare, *And two men, captains of bands, were* [captains of] *the son of Saul*¹¹ (II Sam. 4:2).¹² (sare) *bands, were captains of the son of Saul*, for *captains of* (sare) is to be read as if written twice. There are many such examples.¹³
+EVERY ONE A PRINCE AMONG THEM. *Kol nasi ba-hem*⁸ is to be interpreted: each one was a prince among them.⁹ On the other hand, the word *ehad* mentioned earlier in our verse also applies here.¹⁰ Compare, *And two men, captains of bands, were* [captains of] *the son of Saul*¹¹ (II Sam. 4:2).¹² There are many such examples.¹³
 
 footnotes:
 ⁸ Literally, every prince among them. Hence I.E.’s comment.
-⁹ In other words, kol nasi ba-hem
-¹⁰ Thus the word ehad
+⁹ In other words, kol nasi ba-hem is short for kol ehad hu nasi be-hem.
+¹⁰ Thus the word ehad is not missing in our text, and kol echad nasi ba-hem is not short for kol echad hu nasi ba-hem. There doesn’t seem to be much of a difference between the two interpretations offered by I.E. See Filwarg and Krinsky.
 ¹¹ Translated literally.
-¹² This verse is to be interpreted: And two men, captains of
+¹² This verse is to be interpreted: And two men, captains of (sare) bands, were captains of the son of Saul, for captains of (sare) is to be read as if written twice.
 ¹³ Where a word in a verse is to be read as if written twice in a verse. See I.E. on Gen. 6: 13 (Vol. 1., p. 100, note 36).
 
 
@@ -6877,10 +6876,10 @@ footnotes:
 וטעם **אלה שמות האנשים.** אחר שאמר ואלה שמותם להודיע כי כן היה שמותם לעולם ולא השתנו כמו הושע:
 
 
-[THESE ARE THE NAMES OF THE MEN.] The reason that Scripture states, *these are the names of the men*, after earlier stating, *And these were their names* (v. 4),¹⁴ after And *these were their names* appears redundant. Hence I.E. comment. is to teach us that, unlike Hoshea,¹⁵ their names were never changed.
+[THESE ARE THE NAMES OF THE MEN.] The reason that Scripture states, *these are the names of the men*, after earlier stating, *And these were their names* (v. 4),¹⁴ is to teach us that, unlike Hoshea,¹⁵ their names were never changed.
 
 footnotes:
-¹⁴ These are the names of the men
+¹⁴ These are the names of the men after And these were their names appears redundant. Hence I.E. comment.
 ¹⁵ Whose name was changed to Joshua (v. 16).
 
 
@@ -6895,16 +6894,16 @@ footnotes:
 **עלו זה בנגב.** עלו זה הדרך בנגב וידוע כי מצרים הוא נגב ארץ ישראל כאשר פירשתי בספר דניאל והראיה כי רוחב מצרים פחות משלשים מעלות ורוחב ירושלים שלשים ושלש ומדבר פארן בנגב ארץ מצרים והנה פירוש בנגב אינו נגב המחנה רק פירושו בנגב של ארץ כנען והעד בחברון שהוא ליהודה והכתוב אמר יהודה יעמוד על גבולו מנגב:
 
 
-GET YOU UP HERE INTO THE SOUTH. Get you up this way in the south.¹⁶ is to be rendered: get you up this way i n the south (of the land of Canaan). The literal meaning of *alu zeh ba-negev* is: get you up this into the south. Hence I.E.’s comment. It is known that Egypt is south of the land of Israel, as I have explained in the Book of Daniel.¹⁷ The following is proof of this. Egypt is less than thirty degrees north of the equator.¹⁸, a term referring to the distance of a plane to the equator. Jerusalem is thirty-three degrees north of the equator.¹⁹ The desert of Paran²⁰ is south of the land of Canaan.²¹ Observe that the meaning of *in the South*²². is not south of the camp²³ but in the south of the land of Canaan. Proof of the aforementioned is that Scripture tells us concerning Hebron, which belonged to the tribe of Judah, *Judah shall abide in his border on the south* (Josh. 18:5).²⁴
+GET YOU UP HERE INTO THE SOUTH. Get you up this way in the south.¹⁶ It is known that Egypt is south of the land of Israel, as I have explained in the Book of Daniel.¹⁷ The following is proof of this. Egypt is less than thirty degrees north of the equator.¹⁸ Jerusalem is thirty-three degrees north of the equator.¹⁹ The desert of Paran²⁰ is south of the land of Canaan.²¹ Observe that the meaning of *in the South*²² is not south of the camp²³ but in the south of the land of Canaan. Proof of the aforementioned is that Scripture tells us concerning Hebron, which belonged to the tribe of Judah, *Judah shall abide in his border on the south* (Josh. 18:5).²⁴
 
 footnotes:
-¹⁶ In other words, alu zeh ba-negev
+¹⁶ In other words, alu zeh ba-negev is to be rendered: get you up this way i n the south (of the land of Canaan). The literal meaning of alu zeh ba-negev is: get you up this into the south. Hence I.E.’s comment.
 ¹⁷ See I.E. on Dan. 11:5.
-¹⁸ Hebrew, rochav
+¹⁸ Hebrew, rochav, a term referring to the distance of a plane to the equator.
 ¹⁹ See above.
 ²⁰ Where Israel was encamped when Moses sent out the spies.
 ²¹ The text reads, south of the land of Egypt. Paran was the place where Israel was when it sent out the spies. Geographically speaking, Paran is not south of Egypt. It is north of Egypt and lies between Egypt and Canaan. Hence a number of commentaries suggest emending the text to read, the wilderness of Paran is south of the land of Israel, or the wilderness of Paran is north of the land of Egypt. See Filwarg, Weiser, Krinsky, and Meijler.
-²² Hebrew, ba-negev
+²² Hebrew, ba-negev.
 ²³ For taking a road south of the camp would lead them back into Egypt, as Paran is north of Egypt.
 ²⁴ We thus see that the south (the Negev) is a district in the Land of Israel.
 
@@ -6920,10 +6919,10 @@ footnotes:
 **וראיתם את הארץ מה היא.** ומה העם:
 
 
-AND SEE THE LAND, WHAT IT IS. And the people, what is it?²⁵ (what is it) is carried over from *ha-aretz* (and the land) to *ha-am* (the people). Thus our text is to be read as if written, *et ha-aretz mah hi vet ha-am ma hu* (the land, what it is and the people what is it,) i.e., what is their nature.
+AND SEE THE LAND, WHAT IT IS. And the people, what is it?²⁵
 
 footnotes:
-²⁵ In other words, the term ma hi
+²⁵ In other words, the term ma hi (what is it) is carried over from ha-aretz (and the land) to ha-am (the people). Thus our text is to be read as if written, et ha-aretz mah hi vet ha-am ma hu (the land, what it is and the people what is it,) i.e., what is their nature.
 
 
 ###### Ibn Ezra on Numbers 13:18:2
@@ -6982,10 +6981,10 @@ WHETHER IT IS FAT. In producing wheat.
 אמרו חז"ל כי טעם **ויבא.** על כלב בן יפנה כי כל אחד הלך לצד אחר:
 
 
-[AND CAME UNTO HEBRON.] Our sages of blessed memory said that *and came* refers to Caleb the son of Jephunneh,²⁸ 34b. Also see Rashi. *And came* (va-yavo) is in the singular. Hence the rabbinic interpretation. for each one of the men went to a different part of the country.²⁹
+[AND CAME UNTO HEBRON.] Our sages of blessed memory said that *and came* refers to Caleb the son of Jephunneh,²⁸ for each one of the men went to a different part of the country.²⁹
 
 footnotes:
-²⁸ Sotah
+²⁸ Sotah 34b. Also see Rashi. And came (va-yavo) is in the singular. Hence the rabbinic interpretation.
 ²⁹ Hence Caleb could visit Hebron by himself.
 
 
@@ -6997,14 +6996,14 @@ footnotes:
 **צען מצרים.** שם מדינה סמוכה אל מצרים וכן מבית לחם יהודה ויש אומרים שפירושו מגזרת אהל בל יצען בדרך רחוקה:
 
 
-ZOAN IN EGYPT. Zoan is the name of a city in Egypt.³⁰ literally, Zoan Egypt. Now a proper name does not come in the construct. Hence I.E. points out that here it does, contrary to the rule. According to I.E. *tzo’an mitzrayim* is short for *tzo’an shel mitzrayim*, Zoan of Egypt. *Of Beth-lehem Judah*³¹ (Ruth 1:1)³² is similar.³³ Some say that the word *tzo’an* (Zoan) is connected to the word *yitzan* (be removed) in *A tent that shall not be removed* (Is. 33:20).³⁴ as meaning the establishment of Egypt However, this is farfetched.
+ZOAN IN EGYPT. Zoan is the name of a city in Egypt.³⁰ *Of Beth-lehem Judah*³¹ (Ruth 1:1)³² is similar.³³ Some say that the word *tzo’an* (Zoan) is connected to the word *yitzan* (be removed) in *A tent that shall not be removed* (Is. 33:20).³⁴ However, this is farfetched.
 
 footnotes:
-³⁰ Our verse reads, tzo’an mitzrayim
+³⁰ Our verse reads, tzo’an mitzrayim literally, Zoan Egypt. Now a proper name does not come in the construct. Hence I.E. points out that here it does, contrary to the rule. According to I.E. tzo’an mitzrayim is short for tzo’an shel mitzrayim, Zoan of Egypt.
 ³¹ Translated literally.
 ³² The meaning of which is Beth-lehem of Judah.
 ³³ Here too two common nouns are in the construct, for Beth-lehem Judah is short for Beth-lehem of Judah.
-³⁴ These commentaries interpret tzo’an mitzrayim
+³⁴ These commentaries interpret tzo’an mitzrayim as meaning the establishment of Egypt
 
 
 ###### Ibn Ezra on Numbers 13:22:3
@@ -7047,12 +7046,12 @@ footnotes:
 **קרא.** הקורא כמו אשר ילדה אותה ללוי:
 
 
-WAS CALLED. *Kara* (was called) is to be rendered, someone called.³⁷ Compare, *whom she bore to Levi*³⁸ (Num. 26:59).³⁹ has to be rendered whom somebody bore.
+WAS CALLED. *Kara* (was called) is to be rendered, someone called.³⁷ Compare, *whom she bore to Levi*³⁸ (Num. 26:59).³⁹
 
 footnotes:
 ³⁷ Our verse literally reads, called that place Nahal Eshcol. Scripture omits the subject. Hence I.E. says that “called” is short for “the caller called,” that is, someone called.
 ³⁸ Translated literally.
-³⁹ Here too Scripture does not identify the subject. Thus who she bore
+³⁹ Here too Scripture does not identify the subject. Thus who she bore has to be rendered whom somebody bore.
 
 
 
@@ -7137,10 +7136,10 @@ AND CALEB STILLED THE PEOPLE. Rabbi Jonah the grammarian says that the meaning o
 **ויוציאו דבת הארץ.** דבר שלא היה ואין כן ויבא יוסף כי ויבא הפך ויוציאו:
 
 
-AND THEY SPREAD AN EVIL REPORT OF THE LAND. *Va-yotzi’u dibbat ha-aretz* (and they spread an evil report) means: and they spread a lie. This is not the meaning of *va-yave yosef et dibbatam ra* (and Joseph brought evil report of them) (Gen. 37:2), for *va-yave* (brought) is the reverse of *va-yotzi* (and they spread).⁴² follows *va- yave*, it refers to the truth. When it follows *va-yotzi*, it refers to a lie.
+AND THEY SPREAD AN EVIL REPORT OF THE LAND. *Va-yotzi’u dibbat ha-aretz* (and they spread an evil report) means: and they spread a lie. This is not the meaning of *va-yave yosef et dibbatam ra* (and Joseph brought evil report of them) (Gen. 37:2), for *va-yave* (brought) is the reverse of *va-yotzi* (and they spread).⁴²
 
 footnotes:
-⁴² For there the report was true. In other words, when dibbatam
+⁴² For there the report was true. In other words, when dibbatam follows va- yave, it refers to the truth. When it follows va-yotzi, it refers to a lie.
 
 
 ###### Ibn Ezra on Numbers 13:32:2
@@ -7151,11 +7150,11 @@ footnotes:
 **דבה** מפעלי הכפל מגזרת דובב שפתי ישנים ובמקומו פירשתיו:
 
 
-EVIL REPORT. The word *dibbah* (evil report) comes from a double root.⁴³, even though it is spelled *dalet, bet, heh*, which, *prima facie*, appears to be its root. It comes from the same root as the word *dovev* (moving gently) in *Moving gently the lips of those that are asleep* (Cant. 7:10). I have explained it in its place.⁴⁴ means to speak. It is possible the word *dibbah* is similar.” In other words, both *dovev* and *dibbah* refer to speech.
+EVIL REPORT. The word *dibbah* (evil report) comes from a double root.⁴³ It comes from the same root as the word *dovev* (moving gently) in *Moving gently the lips of those that are asleep* (Cant. 7:10). I have explained it in its place.⁴⁴
 
 footnotes:
-⁴³ Its root is dalet, bet, bet
-⁴⁴ Compare, I.E. on Cant. 7:10, “Dovev
+⁴³ Its root is dalet, bet, bet, even though it is spelled dalet, bet, heh, which, prima facie, appears to be its root.
+⁴⁴ Compare, I.E. on Cant. 7:10, “Dovev means to speak. It is possible the word dibbah is similar.” In other words, both dovev and dibbah refer to speech.
 
 
 ###### Ibn Ezra on Numbers 13:32:3
@@ -7177,10 +7176,10 @@ EATETH UP THE INHABITANTS THEREOF. For its air is bad.
 **אנשי מדות.** כל איש הוא איש מדה רק טעמו מדות גדולות יותר מהכל וכן אנשי לבב ורבים כמו הם:
 
 
-MEN OF GREAT STATURE.⁴⁵ (literally, men of measurements). Hence I.E.’s comments. Every man is a man of measurements. *Anshe middot* means men of great measurement, men whose measurements are greater than everyone else’s. The same applies to the phrase *anshe levav* (men of heart)⁴⁶ (Job. 34:34).⁴⁷ There are many other instances similar to the above.
+MEN OF GREAT STATURE.⁴⁵ Every man is a man of measurements. *Anshe middot* means men of great measurement, men whose measurements are greater than everyone else’s. The same applies to the phrase *anshe levav* (men of heart)⁴⁶ (Job. 34:34).⁴⁷ There are many other instances similar to the above.
 
 footnotes:
-⁴⁵ Hebrew, anshe middot
+⁴⁵ Hebrew, anshe middot (literally, men of measurements). Hence I.E.’s comments.
 ⁴⁶ Translated literally.
 ⁴⁷ Its meaning is, men of great hearts, i.e., men of great intelligence.
 
@@ -7196,10 +7195,10 @@ footnotes:
 **הנפילים.** פירשתיו:
 
 
-THE NEPHILIM. I have already explained this term.⁴⁸) at their huge stature).” See I.E. on Gen. 6:4 (Vol. 1, p. 96).
+THE NEPHILIM. I have already explained this term.⁴⁸
 
 footnotes:
-⁴⁸ The Nephilim “were so named because anyone who saw them lost heart (she-yippol lev ha-ro’eh otam
+⁴⁸ The Nephilim “were so named because anyone who saw them lost heart (she-yippol lev ha-ro’eh otam) at their huge stature).” See I.E. on Gen. 6:4 (Vol. 1, p. 96).
 
 
 ###### Ibn Ezra on Numbers 13:33:2
@@ -7210,13 +7209,13 @@ footnotes:
 **מן הנפילים.** טעמו וגם אחרי כן אשר יבואו ושם מפורש:
 
 
-OF THE NEPHILIM. Its meaning⁴⁹ is that they were of the Nephilim, who *were in the earth in those days, and also after that when…came in* (Gen 6:4).⁵⁰. Thus the Nephilim were descended from the “sons of God.” I have explained it⁵¹. there.⁵² refers to after the flood. See I.E. on Gen. 6:4 (Vol. 1, p. 96).
+OF THE NEPHILIM. Its meaning⁴⁹ is that they were of the Nephilim, who *were in the earth in those days, and also after that when…came in* (Gen 6:4).⁵⁰ I have explained it⁵¹ there.⁵²
 
 footnotes:
 ⁴⁹ The meaning of the Nephilim, the sons of Anak, who came of the Nephilim.
-⁵⁰ The entire verse reads, The Nephilim were in the earth in those days, and also after that, when the sons of God came in unto the daughters of men, and they bore children to them
-⁵¹ The meaning of and also after that
-⁵² And also after that
+⁵⁰ The entire verse reads, The Nephilim were in the earth in those days, and also after that, when the sons of God came in unto the daughters of men, and they bore children to them. Thus the Nephilim were descended from the “sons of God.”
+⁵¹ The meaning of and also after that.
+⁵² And also after that refers to after the flood. See I.E. on Gen. 6:4 (Vol. 1, p. 96).
 
 
 
@@ -7251,10 +7250,10 @@ footnotes:
 **וילונו.** מבנין נפעל מהפעלים השניים הנראים לנפעל שלם:
 
 
-MURMURED. *Va-yillonu* (murmured) is a *nifal*. It is an *ayin vav*.³. When conjugated in the *nifal* it looks like a whole root.
+MURMURED. *Va-yillonu* (murmured) is a *nifal*. It is an *ayin vav*.³ When conjugated in the *nifal* it looks like a whole root.
 
 footnotes:
-³ Its root is lamed, vav, nun
+³ Its root is lamed, vav, nun.
 
 
 
@@ -7268,11 +7267,11 @@ footnotes:
 **שוב מצרימה.** שם הפועל כמו לא אוכל קום ומלך אלקום עמו:
 
 
-TO RETURN INTO EGYPT. *Shuv* (to return) is an infinitive.⁴ can also be an imperative. Hence I.E.’s comment. It is like the word *kum* (to stand)⁵ can also be an imperative. in *I am not able to stand* (Lam. 1:14) and *kum* (rising up) in *And the king, against whom there is no rising up* (Prov. 30:31).
+TO RETURN INTO EGYPT. *Shuv* (to return) is an infinitive.⁴ It is like the word *kum* (to stand)⁵ in *I am not able to stand* (Lam. 1:14) and *kum* (rising up) in *And the king, against whom there is no rising up* (Prov. 30:31).
 
 footnotes:
-⁴ Shuv
-⁵ Which is an infinitive, even though the word kum
+⁴ Shuv can also be an imperative. Hence I.E.’s comment.
+⁵ Which is an infinitive, even though the word kum can also be an imperative.
 
 
 
@@ -7377,10 +7376,10 @@ footnotes:
 וטעם **בקרבו.** לשון שהיו בתחלה לב אחד לטוב:
 
 
-Scripture employs the singular *be-kirbo* (among them)¹¹ (among them) literally means among him. because at first they were united to do good.
+Scripture employs the singular *be-kirbo* (among them)¹¹ because at first they were united to do good.
 
 footnotes:
-¹¹ The word be-kirbo
+¹¹ The word be-kirbo (among them) literally means among him.
 
 
 
@@ -7394,12 +7393,12 @@ footnotes:
 **ושמעו מצרים כי העלית.** טעמו ואשר העלית ואחר שאמר ושמעו ואמרו אל יושב הארץ הזאת היא ארץ כנען פירש מה שמעו על כן פעם אחרת שמעו כי אתה ה' כבודך בקרב העם הזה:
 
 
-WHEN THE EGYPTIANS SHALL HEAR–FOR THOU BROUGHTEST UP THIS PEOPLE. The meaning of *ki he’elita* (for thou broughtest up) is: that you brought up.¹² is to be interpreted as if written *asher he’elita*. In other words, the *ki* (for) in our verse is to be rendered *asher* (that). After Scripture states, *When the Egyptians shall hear* (ve-shame’u)…they *will say to the inhabitants of this land*, the reference being to the land of Canaan, it goes on to explain¹³ what the Egyptians heard. Scripture therefore repeats the word *shame’u* (have heard) and states they *have heard* (shame’u) *that Thou Lord* [Thy glory] *art in the midst of this people* (v. 14).¹⁴ in verse 14 picks up the thought which was interrupted by *they will say to the inhabitants of the land*.
+WHEN THE EGYPTIANS SHALL HEAR–FOR THOU BROUGHTEST UP THIS PEOPLE. The meaning of *ki he’elita* (for thou broughtest up) is: that you brought up.¹² After Scripture states, *When the Egyptians shall hear* (ve-shame’u)…they *will say to the inhabitants of this land*, the reference being to the land of Canaan, it goes on to explain¹³ what the Egyptians heard. Scripture therefore repeats the word *shame’u* (have heard) and states they *have heard* (shame’u) *that Thou Lord* [Thy glory] *art in the midst of this people* (v. 14).¹⁴
 
 footnotes:
-¹² Ki he’elita
+¹² Ki he’elita is to be interpreted as if written asher he’elita. In other words, the ki (for) in our verse is to be rendered asher (that).
 ¹³ In verse 14.
-¹⁴ In other words, the word shame’u
+¹⁴ In other words, the word shame’u in verse 14 picks up the thought which was interrupted by they will say to the inhabitants of the land.
 
 
 
@@ -7424,16 +7423,16 @@ ART SEEN FACE TO FACE. The reference is to the glory which the elders saw (Ex. 2
 **נראה.** פעל עבר וטעמו נראת אתה ה' וכן ונאשאר אני וכן כי אומלל אני בעבור היות הלמ"ד בפת"ח גדול:
 
 
-ART SEEN. The word *nirah* (seen) is a verb in the perfect.¹⁵ The meaning of *attah Adonai nirah* is, Thou Lord were seen.¹⁶) is combined with the third person perfect (*nirah*) we follow the pronoun. *Ve-nishar*¹⁷ is a third person perfect. *ani* (and I was left) (Ezek. 9: 8) is similar.¹⁸ So is *ki umlal*¹⁹ is a third person perfect. *ani*²⁰ is a first person pronoun. (for I languish away) (Ps. 6:3), because the *lamed* of *umlal* is vocalized with a *pattach*.²¹ indicates that *umlal* is a third person perfect. However, see I.E. on Psalms 6:3.
+ART SEEN. The word *nirah* (seen) is a verb in the perfect.¹⁵ The meaning of *attah Adonai nirah* is, Thou Lord were seen.¹⁶ *Ve-nishar*¹⁷ *ani* (and I was left) (Ezek. 9: 8) is similar.¹⁸ So is *ki umlal*¹⁹ *ani*²⁰ (for I languish away) (Ps. 6:3), because the *lamed* of *umlal* is vocalized with a *pattach*.²¹
 
 footnotes:
 ¹⁵ It is a third person perfect. Its meaning is, he was seen.
-¹⁶ When a second person pronoun (attah
-¹⁷ Nishar
+¹⁶ When a second person pronoun (attah) is combined with the third person perfect (nirah) we follow the pronoun.
+¹⁷ Nishar is a third person perfect.
 ¹⁸ In that we have an anomalous combination of a pronoun and a verb.
-¹⁹ Umlal
-²⁰ Ani
-²¹ The pattach
+¹⁹ Umlal is a third person perfect.
+²⁰ Ani is a first person pronoun.
+²¹ The pattach indicates that umlal is a third person perfect. However, see I.E. on Psalms 6:3.
 
 
 ###### Ibn Ezra on Numbers 14:14:3
@@ -7475,10 +7474,10 @@ footnotes:
 **יכלת.** שם כמו עד יבושת המים ואיננו לשון מדה כדרך הדרש:
 
 
-ABLE. The word *yekholet* (able) is a noun. It is similar to the word *yevoshet* (dried up) in *until the waters were dried up* (Gen. 8:7). It does not mean a measure as in the midrashic interpretation.²³ to the word *yakhil* (held a measure). See Kings I 7:26. According to Krinsky the reference is to *Midrash Tanhumah* on our verse.
+ABLE. The word *yekholet* (able) is a noun. It is similar to the word *yevoshet* (dried up) in *until the waters were dried up* (Gen. 8:7). It does not mean a measure as in the midrashic interpretation.²³
 
 footnotes:
-²³ A Midrash connects the word yekholet
+²³ A Midrash connects the word yekholet to the word yakhil (held a measure). See Kings I 7:26. According to Krinsky the reference is to Midrash Tanhumah on our verse.
 
 
 ###### Ibn Ezra on Numbers 14:16:2
@@ -7506,10 +7505,10 @@ footnotes:
 **יגדל נא.** קרוב מאריכות אפים כי כל מי שהוא ארך אפים יש לו כח גדול לשבור כעסו והעד כאשר דברת שאתה ארך אפים ואלה המדות פירשתים בפרשת כי תשא:
 
 
-LET THE POWER OF THE LORD BE GREAT. *Let the* power…be *great* connotes being slow to anger, for all who are long-suffering have the great power to break their anger. *As Thou hast spoken*, that you are slow to anger²⁵ (v. 17): *The Lord is slow to anger* (v. 18). is proof of this. I have explained these attributes²⁶ in the Torah portion *Ki Tissa*.
+LET THE POWER OF THE LORD BE GREAT. *Let the* power…be *great* connotes being slow to anger, for all who are long-suffering have the great power to break their anger. *As Thou hast spoken*, that you are slow to anger²⁵ is proof of this. I have explained these attributes²⁶ in the Torah portion *Ki Tissa*.
 
 footnotes:
-²⁵ I.E.’s paraphrase of As Thou hast spoken, saying
+²⁵ I.E.’s paraphrase of As Thou hast spoken, saying (v. 17): The Lord is slow to anger (v. 18).
 ²⁶ The attributes mentioned in verse 18.
 
 
@@ -7524,11 +7523,11 @@ footnotes:
 **סלח נא.** אחר שמצאנו שאמר אם יראו את הארץ אחר סלחתי כדברך ידענו כי מלת סלח נא אריכות אף וכן ונסלח לו עד שיעשה תשובה שלימה:
 
 
-PARDON, I PRAY THEE. Since we find Scripture saying *surely they shall not see the land* (v. 23) after *salachti ke-devarekha* (I have pardoned according to thy word) (v. 20), we learn that the term *salach* (pardon) refers to being slow to anger.²⁷ meant full pardon, then (he people would have been permitted to enter the land. Similarly, the meaning of *ve-nislach lo* (and he shall be forgiven) (Num 15:28) is [the punishment shall be held in abeyance] until he fully repents.²⁸ in all cases means that punishment is not meted out immediately but is delayed. In the case of Num. 15:28, a sacrifice delays punishment and the person is pardoned if he truly repents.
+PARDON, I PRAY THEE. Since we find Scripture saying *surely they shall not see the land* (v. 23) after *salachti ke-devarekha* (I have pardoned according to thy word) (v. 20), we learn that the term *salach* (pardon) refers to being slow to anger.²⁷ Similarly, the meaning of *ve-nislach lo* (and he shall be forgiven) (Num 15:28) is [the punishment shall be held in abeyance] until he fully repents.²⁸
 
 footnotes:
-²⁷ If salach
-²⁸ Salach
+²⁷ If salach meant full pardon, then (he people would have been permitted to enter the land.
+²⁸ Salach in all cases means that punishment is not meted out immediately but is delayed. In the case of Num. 15:28, a sacrifice delays punishment and the person is pardoned if he truly repents.
 
 
 ###### Ibn Ezra on Numbers 14:19:2
@@ -7539,10 +7538,10 @@ footnotes:
 **כגודל חסדך.** בעבור חסדך הגדול:
 
 
-ACCORDING UNTO THE GREATNESS OF THY LOVINGKINDNESS. The meaning of *ke-godel chasdekha* (according to the greatness of Thy lovingkindness) is: because of Thy great lovingkindness.²⁹ usually has the meaning of like or according. Hence I.E.’s comment that here it means because of.
+ACCORDING UNTO THE GREATNESS OF THY LOVINGKINDNESS. The meaning of *ke-godel chasdekha* (according to the greatness of Thy lovingkindness) is: because of Thy great lovingkindness.²⁹
 
 footnotes:
-²⁹ The kof
+²⁹ The kof usually has the meaning of like or according. Hence I.E.’s comment that here it means because of.
 
 
 ###### Ibn Ezra on Numbers 14:19:3
@@ -7564,11 +7563,11 @@ AND ACCORDING AS THOU HAST FORGIVEN. The word *nasata* (Thou hast forgiven) is s
 **ועד הנה.** עד המקום הזה או מיום שיצאו ממצרים ועד זה היום כי יש הנה שם המקום כמו באו הנה הלילה גם סימן זמן כמו ולא ראיתיו עד הנה וכבר פירשתיו:
 
 
-EVEN UNTIL NOW. Until this place or from the day that they left Egypt until this very day, for the word *hennah* (now) can refer to a place or to a specific time. Compare, *there came men in hither* (hennah) (Josh. 2:2) and, *and I have not seen him until now* (hennah) (Gen. 44:28).³⁰ I have already explained this term.³¹ in Gen 44:28 refers to time.
+EVEN UNTIL NOW. Until this place or from the day that they left Egypt until this very day, for the word *hennah* (now) can refer to a place or to a specific time. Compare, *there came men in hither* (hennah) (Josh. 2:2) and, *and I have not seen him until now* (hennah) (Gen. 44:28).³⁰ I have already explained this term.³¹
 
 footnotes:
 ³⁰ Translated literally.
-³¹ That hennah
+³¹ That hennah in Gen 44:28 refers to time.
 
 
 
@@ -7582,10 +7581,10 @@ footnotes:
 **חי אני.** טעמו כאשר אני חי כן יהיה דברי קיים:
 
 
-AS I LIVE. It means as I live, so shall My word come to pass.³² is short for, As I live, so shall my word come to pass.
+AS I LIVE. It means as I live, so shall My word come to pass.³²
 
 footnotes:
-³² In other words, As I live
+³² In other words, As I live is short for, As I live, so shall my word come to pass.
 
 
 ###### Ibn Ezra on Numbers 14:21:2
@@ -7596,11 +7595,11 @@ footnotes:
 **וימלא.** וכאשר מלא כבודי את כל הארץ והקרוב שהוא לעתיד וטעמו זה אעשה כדי שיודע כבודי בעולם:
 
 
-SHALL BE FILLED WITH THE GLORY. As My glory fills the earth.³³ (shall be filled) is to be taken as a present. Thus the meaning of our clause is, and all the earth is filled with the glory of the Lord. However, it most probably refers to the future.³⁴ is an imperfect. Its meaning is, I shall do this so that my glory shall be known in the world.³⁵
+SHALL BE FILLED WITH THE GLORY. As My glory fills the earth.³³ However, it most probably refers to the future.³⁴ Its meaning is, I shall do this so that my glory shall be known in the world.³⁵
 
 footnotes:
-³³ In other words, yimmale
-³⁴ For yimmale
+³³ In other words, yimmale (shall be filled) is to be taken as a present. Thus the meaning of our clause is, and all the earth is filled with the glory of the Lord.
+³⁴ For yimmale is an imperfect.
 ³⁵ According to this interpretation the meaning of our clause is: and all the earth shall be filled with the glory of the Lord.
 
 
@@ -7649,13 +7648,13 @@ footnotes:
 **ועבדי כלב.** הזכירו לבדו בעבור ויהס כלב והלוים והכהנים אינם בכלל השבועה כי לא הלך מהם נשיא מרגל ועוד לכל פקודיכם לכל מספרכם אף על פי שלא היו הכהנים גם הלוים הם רבים:
 
 
-BUT MY SERVANT CALEB. Caleb alone³⁸, and Levites are not mentioned in this verse even though they entered the land. is mentioned because he *stilled the people* (Num. 13:30). The Levites and the *kohanim* are not included in the oath,³⁹ for no prince from among them went to spy out the land. Furthermore, Scripture states, *all that were numbered of you, according to your whole number* (v. 29).⁴⁰ and the Levites were not among those numbered (Num. 1:49), God’s decree did not apply to them. Now even though there were no *kohanim* there,⁴¹ I.E. means few *kohanim*, for Aaron and his sons were there. there were in reality many Levites there.⁴²
+BUT MY SERVANT CALEB. Caleb alone³⁸ is mentioned because he *stilled the people* (Num. 13:30). The Levites and the *kohanim* are not included in the oath,³⁹ for no prince from among them went to spy out the land. Furthermore, Scripture states, *all that were numbered of you, according to your whole number* (v. 29).⁴⁰ Now even though there were no *kohanim* there,⁴¹ there were in reality many Levites there.⁴²
 
 footnotes:
-³⁸ Joshua, the kohanim
+³⁸ Joshua, the kohanim, and Levites are not mentioned in this verse even though they entered the land.
 ³⁹ Mentioned in verses 21-23.
-⁴⁰ Scripture explicitly states that God’s decree was limited to those who were numbered. Since the kohanim
-⁴¹ Thus there was no reason to exclude them in verse 29. By no kohanim
+⁴⁰ Scripture explicitly states that God’s decree was limited to those who were numbered. Since the kohanim and the Levites were not among those numbered (Num. 1:49), God’s decree did not apply to them.
+⁴¹ Thus there was no reason to exclude them in verse 29. By no kohanim I.E. means few kohanim, for Aaron and his sons were there.
 ⁴² There were 8,580 Levites above the age of 30. See Num. 4:47,48. Hence Scripture excludes them in verse 29.
 
 
@@ -7692,11 +7691,11 @@ AND HATH FOLLOWED ME FULLY. He did not he but pursued my word and confirmed it b
 **והעמלקי והכנעני.** הוא האמורי כי כל אמורי הוא כנעני ולא חשש הכתוב להפרישו בעבור העמלקי שהוא מבני שם וכנען שהוא אבי האמורי מבני חם וכן וירד העמלקי והכנעני והעד ויצא האמורי ולא הזכיר העמלקי כי האמורי הוא העיקר:
 
 
-NOW THE AMALEKITE AND THE CANAANITE. The Canaanite refers to the Amorite, for every Amorite is a Canaanite.⁴³ Scripture does not bother to mention the Amorite by name because the other nation mentioned is the Amalekite, who is of the children of Shem.⁴⁴. However, when it speaks of one of the Canaanite nations along with a non-Canaanite nation, it does not mention its specific name but uses its general name. On the other hand, Canaan, who is the father of the Amorite,⁴⁵ is of the children of Ham.⁴⁶ *Then the Amalekite and the Canaanite…came down* (Num. 14:45) is similar.⁴⁷ *And the Amorites…came out* (Deut. 1:44)⁴⁸ is proof of this. Scripture does not mention the Amalekite in the aforementioned verse, as the Amorite was the more important.⁴⁹
+NOW THE AMALEKITE AND THE CANAANITE. The Canaanite refers to the Amorite, for every Amorite is a Canaanite.⁴³ Scripture does not bother to mention the Amorite by name because the other nation mentioned is the Amalekite, who is of the children of Shem.⁴⁴ On the other hand, Canaan, who is the father of the Amorite,⁴⁵ is of the children of Ham.⁴⁶ *Then the Amalekite and the Canaanite…came down* (Num. 14:45) is similar.⁴⁷ *And the Amorites…came out* (Deut. 1:44)⁴⁸ is proof of this. Scripture does not mention the Amalekite in the aforementioned verse, as the Amorite was the more important.⁴⁹
 
 footnotes:
 ⁴³ The Amorites are descended from Canaan. See Gen. 10:16.
-⁴⁴ Scripture distinguishes between the Canaanite nations when it speaks of the Canaanites per se
+⁴⁴ Scripture distinguishes between the Canaanite nations when it speaks of the Canaanites per se. However, when it speaks of one of the Canaanite nations along with a non-Canaanite nation, it does not mention its specific name but uses its general name.
 ⁴⁵ Hence the term Canaanite includes the Amorites.
 ⁴⁶ The Canaanite is mentioned by name and not called the Hammite because Ham had other sons.
 ⁴⁷ There too the reference is to the Amorite.
@@ -7786,10 +7785,10 @@ footnotes:
 **ופגריכם.** שהם אתם:
 
 
-YOUR CARCASSES.⁵⁴. Literally, and your carcasses, you. Hence I.E.’s comment that the aforementioned is to be interpreted, and your carcasses, namely, you. In other words, Scripture is being explicit. Namely, you.
+YOUR CARCASSES.⁵⁴ Namely, you.
 
 footnotes:
-⁵⁴ Hebrew, u-figrekhem attem
+⁵⁴ Hebrew, u-figrekhem attem. Literally, and your carcasses, you. Hence I.E.’s comment that the aforementioned is to be interpreted, and your carcasses, namely, you. In other words, Scripture is being explicit.
 
 
 
@@ -7803,10 +7802,10 @@ footnotes:
 **יהיו רועים.** כי מנהג הרועה שלא יעמוד וינוח במקום והעד כאהל רעי:
 
 
-SHALL BE WANDERERS.⁵⁵. Literally, will shepherd. Hence I.E.’s comment. For it is the way of shepherds not to remain and rest in one place.⁵⁶ *My habitation is plucked up and carried away from me As a shepherd’s tent* (Is. 38:12) is proof of this.
+SHALL BE WANDERERS.⁵⁵ For it is the way of shepherds not to remain and rest in one place.⁵⁶ *My habitation is plucked up and carried away from me As a shepherd’s tent* (Is. 38:12) is proof of this.
 
 footnotes:
-⁵⁵ Hebrew, yiheyu ro’im
+⁵⁵ Hebrew, yiheyu ro’im. Literally, will shepherd. Hence I.E.’s comment.
 ⁵⁶ Thus “shall shepherd” means shall wander.
 
 
@@ -7846,12 +7845,12 @@ footnotes:
 **את תנואתי.** אניא דברי או מי יניאני והטעם שישבור את שבועתי כמו ואם הניא:
 
 
-MY DISPLEASURE.⁵⁸. I.E. renders this as my breaking. Hence his comments. I will break my word.⁵⁹. 38 reads: If I will break My word. In this case, the reference is to God’s oath, which He took not to bring the generation that left Egypt into Canaan. In view of the belief of I.E. that God is unchangeable (see his comments on Gen. 6:6, Vol. 1, p. 96), the reading of *Vat. Ebr*. 38 appears correct. Or, it means⁶⁰, My breaking. who shall break Me; that is, who shall break My oath.⁶¹ Compare, *But if her father break* (heni) *her* (Num 30:6).
+MY DISPLEASURE.⁵⁸ I will break my word.⁵⁹ Or, it means⁶⁰ who shall break Me; that is, who shall break My oath.⁶¹ Compare, *But if her father break* (heni) *her* (Num 30:6).
 
 footnotes:
-⁵⁸ Hebrew, tenu’ati
-⁵⁹ My promise to bring the generation that left Egypt to Canaan. See Ex. 6:8. Vat. Ebr
-⁶⁰ The meaning of tenu’ati
+⁵⁸ Hebrew, tenu’ati. I.E. renders this as my breaking. Hence his comments.
+⁵⁹ My promise to bring the generation that left Egypt to Canaan. See Ex. 6:8. Vat. Ebr. 38 reads: If I will break My word. In this case, the reference is to God’s oath, which He took not to bring the generation that left Egypt into Canaan. In view of the belief of I.E. that God is unchangeable (see his comments on Gen. 6:6, Vol. 1, p. 96), the reading of Vat. Ebr. 38 appears correct.
+⁶⁰ The meaning of tenu’ati, My breaking.
 ⁶¹ The oath which I took not to allow you to enter the land of Canaan.
 
 
@@ -7882,10 +7881,10 @@ footnotes:
 **במדבר הזה.** יתום קץ כל אחד ששם קץ כל אחד:
 
 
-IN THIS WILDERNESS. The time set for each one shall come to an end, for God has set a specific time for everyone’s death.⁶⁵ (in this wilderness they shall be consumed). *Ba-midbar ha-zeh yittamu* literally means, in this wilderness they shall be finished. I.E. interprets this to mean their time shall be finished; that is, the time allotted for their lives shall come to an end.
+IN THIS WILDERNESS. The time set for each one shall come to an end, for God has set a specific time for everyone’s death.⁶⁵
 
 footnotes:
-⁶⁵ The Hebrew verse reads, ba-midbar ha-zeh yittamu
+⁶⁵ The Hebrew verse reads, ba-midbar ha-zeh yittamu (in this wilderness they shall be consumed). Ba-midbar ha-zeh yittamu literally means, in this wilderness they shall be finished. I.E. interprets this to mean their time shall be finished; that is, the time allotted for their lives shall come to an end.
 
 
 ###### Ibn Ezra on Numbers 14:35:3
@@ -7927,10 +7926,10 @@ And…MADE ALL THE CONGREGATION TO MURMUR AGAINST HIM. *Va-yillonu* (and made to
 **וימתו.** כמו מתו:
 
 
-DIED. *Va-yamutu* (died) is to interpreted as if written *metu* (died).⁶⁷ (died) means and they died. Like all verbs with a conversive *vav*, it usually opens a new clause. However, the context indicates that verse 37 does not open a new clause. Hence I.E.’s comment.
+DIED. *Va-yamutu* (died) is to interpreted as if written *metu* (died).⁶⁷
 
 footnotes:
-⁶⁷ Va-yamutu
+⁶⁷ Va-yamutu (died) means and they died. Like all verbs with a conversive vav, it usually opens a new clause. However, the context indicates that verse 37 does not open a new clause. Hence I.E.’s comment.
 
 
 ###### Ibn Ezra on Numbers 14:37:2
@@ -7989,10 +7988,10 @@ SEEING IT SHALL NOT PROSPER. The ascent of the mountain will not prosper. Or, th
 **כי על כן שבתם.** הואיל ושבתם כמו כי על כן לא נתתיה:
 
 
-FORASMUCH AS YE ARE TURNED BACK. *Ki al ken shavtem* (forasmuch as ye are turned back) means, since you turned back.⁷⁰ means since. The literal meaning of *ki al ken* is “for on yes.” Hence I.E.’s comment. Compare, *since* (ki al ken) *I gave her not* (Gen. 38:26).
+FORASMUCH AS YE ARE TURNED BACK. *Ki al ken shavtem* (forasmuch as ye are turned back) means, since you turned back.⁷⁰ Compare, *since* (ki al ken) *I gave her not* (Gen. 38:26).
 
 footnotes:
-⁷⁰ In other words, ki al ken
+⁷⁰ In other words, ki al ken means since. The literal meaning of ki al ken is “for on yes.” Hence I.E.’s comment.
 
 
 
@@ -8020,14 +8019,14 @@ BUT THEY PRESUMED TO GO UP. *Va-yapilu* (but they presumed) is related to the wo
 **ויכתום.** אמר רבי משה הכהן הספרדי ז"ל כי היה ראוי להיותו ויכיתום וכן וידביקו גם המה והנכון בעיני שהוא מפעלי הכפל והיא מלה זרה:
 
 
-AND BEAT THEM DOWN. Rabbi Moses the Spaniard, of blessed memory, says that our text⁷¹ (and beat them down). should have read *va-yakkitum* (and beat them down).⁷² from the root *nun, kaf, tav*. Rabbi Moses is only commenting on the irregularity of *va-yakketum*. The meaning remains the same. *Va-yadbeku* (followed hard) in *even they also followed hard after them* (I Sam. 14:22) is similar.⁷³ rather than *va-yadbeku*, for the word is in the *hifil*. However, I believe that *va-yakketum* (and beat them down) comes from a double root⁷⁴. and is an irregular word.⁷⁵.
+AND BEAT THEM DOWN. Rabbi Moses the Spaniard, of blessed memory, says that our text⁷¹ should have read *va-yakkitum* (and beat them down).⁷² *Va-yadbeku* (followed hard) in *even they also followed hard after them* (I Sam. 14:22) is similar.⁷³ However, I believe that *va-yakketum* (and beat them down) comes from a double root⁷⁴ and is an irregular word.⁷⁵
 
 footnotes:
-⁷¹ Which reads va-yakketum
-⁷² For the word is a hifil
-⁷³ Here too the reading should be va-yadbiku
-⁷⁴ The root kaf, tav, tav
-⁷⁵ For the word should have read va-yakkitum
+⁷¹ Which reads va-yakketum (and beat them down).
+⁷² For the word is a hifil from the root nun, kaf, tav. Rabbi Moses is only commenting on the irregularity of va-yakketum. The meaning remains the same.
+⁷³ Here too the reading should be va-yadbiku rather than va-yadbeku, for the word is in the hifil.
+⁷⁴ The root kaf, tav, tav.
+⁷⁵ For the word should have read va-yakkitum.
 
 
 ###### Ibn Ezra on Numbers 14:45:2
@@ -8038,10 +8037,10 @@ footnotes:
 **עד החרמה.** שם מקום ויש אומרים עד שהחרימום:
 
 
-EVEN UNTO HORMAH. Hormah is the name of a place. Others say that the meaning of *even unto Hormah* is, until they destroyed them.⁷⁶ means destruction, and *even unto Hormah* means even unto destruction.
+EVEN UNTO HORMAH. Hormah is the name of a place. Others say that the meaning of *even unto Hormah* is, until they destroyed them.⁷⁶
 
 footnotes:
-⁷⁶ In other words, hormah
+⁷⁶ In other words, hormah means destruction, and even unto Hormah means even unto destruction.
 
 
 
@@ -8058,7 +8057,7 @@ footnotes:
 **כי תבואו אל ארץ מושבתיכם.** נסמכה זאת הפרשה בעבור שנחלשו ויתאבלו לנחם הבנים להודיעם כי יבאו אל הארץ והנכון בעבור שנשאו קול כל העדה (וחטאו) ונסלח להם בעבור תפלת משה אמר וכי תשגו והעד ונסלח להם והוצרך להזכיר משפט מנחות כל עולה וזבח ובסוף והנפש אשר תעשה ביד רמה רמז למעשיהם והזכיר דבר המקושש כי עשה ביד רמה ומרוב חמלת השם על ישראל שם הציצית לזכר שלא יעשה האדם ביד רמה או שלא ישכח:
 
 
-WHEN YE ARE COME INTO THE LAND OF YOUR HABITATIONS. This chapter follows [the one dealing with the spies] in order to console the children by informing them that they would enter the land, for the Israelites grew weak and mourned.¹ However, the real reason that this chapter follows the one dealing with the spies, is because all the congregation shouted and sinned.² God forgave their sin because of the prayer of Moses.³ Scripture says, *And when ye shall err* (15:22).⁴ *And they shall be forgiven* (15:25) is proof of this.⁵ Scripture found it necessary to mention the law of the meal offering and of all burnt offerings and sacrifices.⁶ At the end,⁷ it states, *But the soul that doeth aught with a high hand* (v. 30). The latter alludes to Israel’s deeds.⁸ Scripture mentions the gatherer of wood (verses 32-34)⁹ because he acted with a high hand. God designated the fringes as a sign¹⁰ because of His great pity on Israel, so that a person will not act with a high hand or¹¹ forget.¹² issues. Thus in regard to the law concerning fringes, I.E. notes it is possible that Biblical rules require that the corners of garments be left unwoven so that their threads hang down to form fringes. He further notes that the law of fringes applies to pants. However, he then goes on to say that this interpretation is of no consequence, for the rabbis say that the fringes are specially prepared threads which are placed on the corner of any garment having four corners. Therefore pants are not included in the law of fringes.
+WHEN YE ARE COME INTO THE LAND OF YOUR HABITATIONS. This chapter follows [the one dealing with the spies] in order to console the children by informing them that they would enter the land, for the Israelites grew weak and mourned.¹ However, the real reason that this chapter follows the one dealing with the spies, is because all the congregation shouted and sinned.² God forgave their sin because of the prayer of Moses.³ Scripture says, *And when ye shall err* (15:22).⁴ *And they shall be forgiven* (15:25) is proof of this.⁵ Scripture found it necessary to mention the law of the meal offering and of all burnt offerings and sacrifices.⁶ At the end,⁷ it states, *But the soul that doeth aught with a high hand* (v. 30). The latter alludes to Israel’s deeds.⁸ Scripture mentions the gatherer of wood (verses 32-34)⁹ because he acted with a high hand. God designated the fringes as a sign¹⁰ because of His great pity on Israel, so that a person will not act with a high hand or¹¹ forget.¹²
 
 footnotes:
 ¹ See Num. 14:39. This interpretation is found in Rashi.
@@ -8072,7 +8071,7 @@ footnotes:
 ⁹ After the sin offering.
 ¹⁰ Of the commandments.
 ¹¹ Deliberately violate God’s commandments.
-¹² Any of God’s commands. While I.E. maintains an independent position regarding Biblical interpretations, he always defers to the sages of the Talmud on halakhic
+¹² Any of God’s commands. While I.E. maintains an independent position regarding Biblical interpretations, he always defers to the sages of the Talmud on halakhic issues. Thus in regard to the law concerning fringes, I.E. notes it is possible that Biblical rules require that the corners of garments be left unwoven so that their threads hang down to form fringes. He further notes that the law of fringes applies to pants. However, he then goes on to say that this interpretation is of no consequence, for the rabbis say that the fringes are specially prepared threads which are placed on the corner of any garment having four corners. Therefore pants are not included in the law of fringes.
 
 
 
@@ -8086,11 +8085,11 @@ footnotes:
 **לפלא.** לפרש וכן והפלה ה' ואם הוא בה"א כי אותיות אהו"י מתחלפות:
 
 
-CLEARLY UTTERED. *Le-fale* (clearly uttered) means to separate.¹³ (in fulfillment of a vow clearly uttered) is to be rendered, in fulfillment of a vow set aside. Similarly the word *ve-hiflah* (shall make a division) in *And the Lord shall make a division* (Ex. 9:4). This is so even though *ve-hiflah* is spelled with a *heh*,¹⁴ is spelled with an *alef*. for the letters *alef, heh, vav, yod* interchange.9.¹⁵
+CLEARLY UTTERED. *Le-fale* (clearly uttered) means to separate.¹³ Similarly the word *ve-hiflah* (shall make a division) in *And the Lord shall make a division* (Ex. 9:4). This is so even though *ve-hiflah* is spelled with a *heh*,¹⁴ for the letters *alef, heh, vav, yod* interchange.9.¹⁵
 
 footnotes:
-¹³ According to I.E., le-fale neder
-¹⁴ And le-fale
+¹³ According to I.E., le-fale neder (in fulfillment of a vow clearly uttered) is to be rendered, in fulfillment of a vow set aside.
+¹⁴ And le-fale is spelled with an alef.
 ¹⁵ The printed texts have verse 9. However, the reference appears to be to verse 4, for verse 8 speaks of the herd while verse 3 speaks of the herd and the flock. Furthermore, verse 4 speaks of a tenth of an ephah and verse 9 does not.
 
 
@@ -8122,18 +8121,17 @@ footnotes:
 **שה כבשים.** או עזים וכן פירש בסוף לכבש האחד או אם הקריב איל תהא מנחתו כפלים כי הכבש הוא קטן. ולא הזכיר עם בן הבקר נדבה והזכיר שלמים בעבור שלא הזכירו בתחלה ומשפט הכל אחד:
 
 
-THE HE-LAMBS. Or the kids.¹⁷ Furthermore, I.E. goes on to say, “Scripture similarly states at the end, *for each lamb*.” We do not find the phrase *for each lamb* in any of the following verses. Filwarg suggests that the heading verse 11 is an error and should be eliminated and that our note is a continuation of the previous one. It should read as follows:
-[Verse 4.] A MEAL-OFFERING OF…FINE FLOUR. A tenth of an ephah for each one of the flock, (that is) he-lambs or kids. Scripture similarly states at the end (of the verse), *for each lamb* (v. 5). See note 15. Scripture similarly states later, *for each lamb*.¹⁸ If the celebrant offers a ram, then his meal offering is doubled,¹⁹ for a lamb is a small animal. Scripture does not mention the free-will offering²⁰. along with the bullock.²¹ It mentions the peace offering²². [with the bullock] because it did not mention it above.²³ They all have one law.²⁴ (vow) mentioned in verses 3 and 8 and the *nedavah* (free-will offering) mentioned in verse 3 all have one law. They are considered as *shelamim* (peace offerings). See Lev. 7:16-20 (Weiser).
+THE HE-LAMBS. Or the kids.¹⁷ Scripture similarly states later, *for each lamb*.¹⁸ If the celebrant offers a ram, then his meal offering is doubled,¹⁹ for a lamb is a small animal. Scripture does not mention the free-will offering²⁰ along with the bullock.²¹ It mentions the peace offering²² [with the bullock] because it did not mention it above.²³ They all have one law.²⁴
 
 footnotes:
-¹⁷ This comment as it stands appears very difficult. First of all, what is I.E. adding to the Scriptural text, which reads: for each of the he-lambs, or of the kids?
+¹⁷ This comment as it stands appears very difficult. First of all, what is I.E. adding to the Scriptural text, which reads: for each of the he-lambs, or of the kids? Furthermore, I.E. goes on to say, “Scripture similarly states at the end, for each lamb.” We do not find the phrase for each lamb in any of the following verses. Filwarg suggests that the heading verse 11 is an error and should be eliminated and that our note is a continuation of the previous one. It should read as follows: [Verse 4.] A MEAL-OFFERING OF…FINE FLOUR. A tenth of an ephah for each one of the flock, (that is) he-lambs or kids. Scripture similarly states at the end (of the verse), for each lamb (v. 5). See note 15.
 ¹⁸ We thus see that the term flock refers to lambs (and by extension also to kids).
 ¹⁹ Verse 6.
-²⁰ Hebrew, nedavah
+²⁰ Hebrew, nedavah.
 ²¹ In verse 8. It does so in verse 3. Hence I.E.’s comment.
-²² Hebrew, shelamim
+²² Hebrew, shelamim.
 ²³ In verse 3.
-²⁴ The neder
+²⁴ The neder (vow) mentioned in verses 3 and 8 and the nedavah (free-will offering) mentioned in verse 3 all have one law. They are considered as shelamim (peace offerings). See Lev. 7:16-20 (Weiser).
 
 
 
@@ -8161,10 +8159,10 @@ footnotes:
 **או אשר בתוככם.** היום:
 
 
-OR WHOSOEVER MAY BE AMONG YOU. Today.²⁵ should be interpreted as: or whosoever be among you today or throughout your generations.
+OR WHOSOEVER MAY BE AMONG YOU. Today.²⁵
 
 footnotes:
-²⁵ According to I.E., or whosoever may be among you, throughout your generations
+²⁵ According to I.E., or whosoever may be among you, throughout your generations should be interpreted as: or whosoever be among you today or throughout your generations.
 
 
 
@@ -8178,15 +8176,15 @@ footnotes:
 **הקהל.** יש אומרים כי זה הה"א הוא לקריאה ולפי דעתי שאין סימן קריאה בלשון הקדש והעד הארבעה והאחד מהם משה משה רק זה הה"א הוא ה"א הדעת וסימן הקריאה איננו:
 
 
-AS FOR THE CONGREGATION. Some say that the *heh* prefixed to the word *kahal* (congregation) is the sign of the vocative.²⁶), there shall be one statute both for you, and for the stranger. However, I believe that there is no vocative letter in the holy tongue. The four instances²⁷ are proof of this.²⁸, otherwise why repeat the common noun. One of them is *Moses, Moses*.²⁹ as an example because he is expounding the Book of Numbers, and Moses is the central human character. On the contrary, this *heh*³⁰ prefixed to *kahal*. is the sign of the definite object.³¹ is, the congregation. It is not a sign of the vocative.
+AS FOR THE CONGREGATION. Some say that the *heh* prefixed to the word *kahal* (congregation) is the sign of the vocative.²⁶ However, I believe that there is no vocative letter in the holy tongue. The four instances²⁷ are proof of this.²⁸ One of them is *Moses, Moses*.²⁹ On the contrary, this *heh*³⁰ is the sign of the definite object.³¹ It is not a sign of the vocative.
 
 footnotes:
-²⁶ According to this interpretation our verse reads: O congregation (ha-kahal
+²⁶ According to this interpretation our verse reads: O congregation (ha-kahal), there shall be one statute both for you, and for the stranger.
 ²⁷ Where a common noun is repeated. They are: Moses, Moses (Ex. 3:4); Abraham, Abraham (Gen. 22:11); Jacob, Jacob (Gen. 46:2); Samuel, Samuel (I Sam. 3:1).
-²⁸ That there is no vocative heh
-²⁹ Ex. 3:4. I.E. probably quotes Moses, Moses
-³⁰ The heh
-³¹ Thus the meaning of ha-kahal
+²⁸ That there is no vocative heh, otherwise why repeat the common noun.
+²⁹ Ex. 3:4. I.E. probably quotes Moses, Moses as an example because he is expounding the Book of Numbers, and Moses is the central human character.
+³⁰ The heh prefixed to kahal.
+³¹ Thus the meaning of ha-kahal is, the congregation.
 
 
 ###### Ibn Ezra on Numbers 15:15:2
@@ -8197,10 +8195,10 @@ footnotes:
 **ככם כגר.** כבר ביארתי משפט הכפי"ן בהתחברם:
 
 
-AS YE ARE, SO SHALL THE STRANGER BE. I have already explained the rule governing two *kafs* joined together.³² are affixed to two words following each other it indicates an abridged clause. Thus our verse, which states *ka-khem ka-ger* (as you are, so shall the stranger be) is to be interpreted: as you are, so shall the stranger be; as the stranger is, so shall you be. See I.E. on Gen. 44:18 (Vol. 1, p. 396).
+AS YE ARE, SO SHALL THE STRANGER BE. I have already explained the rule governing two *kafs* joined together.³²
 
 footnotes:
-³² According to I.E. when two kafs
+³² According to I.E. when two kafs are affixed to two words following each other it indicates an abridged clause. Thus our verse, which states ka-khem ka-ger (as you are, so shall the stranger be) is to be interpreted: as you are, so shall the stranger be; as the stranger is, so shall you be. See I.E. on Gen. 44:18 (Vol. 1, p. 396).
 
 
 
@@ -8214,14 +8212,14 @@ footnotes:
 וטעם **תורה אחת.** לבד מהעולות כי העולות הם בחיוב חקה ועוד אמר השם כאשר תביאו מנחה על העולה מהסלת כן תתנו גם מעריסותיכם ואין צורך להזכיר מה שקבלו קדמונינו ז"ל כי הם שתים חלה ותרומה ושיעורן לפי שכל דבריהם אמת וזולתם הבל הנה שעור נוסף בין שעשו בשגגה מה שצוו שלא לעשות ובין שלא עשו בשגגה מה שצוו לעשות:
 
 
-[ONE LAW.] Its meaning is, one law aside from the burnt offerings, for the burnt offerings are obligated by statute.³³ (statute) refers to. Verse 15 states, *there shall be one statute* (chukkah) *both for you, and for the stranger that sojourneth with you*. Verse 16 states, *One law* (Torah) *and one ordinance shall be both for you, and for the stranger. Prima facie*, Scripture is redundant. Hence I.E. comments that verse 15 deals with that which is obligatory, namely, the burnt offering (for it concludes the law mentioned in verse 14, which deals with sacrifices), and verse 16 deals with all the other commandments, for it speaks of Torah (Filwarg). God also says,³⁴ as you bring a meal offering of fine flour along with the burnt offering, thus shall you do with your dough.³⁵ follows the law of the meal offering. There is no need to mention what our ancients, of blessed memory, received by tradition, namely, that one is obligated to set aside two offerings, a portion of the dough³⁶. and a portion of the grain,³⁷. In other words, one has to set aside a portion from the dough, even though he has already set aside a portion from the grain out of which this very dough was made (Filwarg). and their amount.³⁸ Their words are true. Everything else is nonsense.
+[ONE LAW.] Its meaning is, one law aside from the burnt offerings, for the burnt offerings are obligated by statute.³³ God also says,³⁴ as you bring a meal offering of fine flour along with the burnt offering, thus shall you do with your dough.³⁵ There is no need to mention what our ancients, of blessed memory, received by tradition, namely, that one is obligated to set aside two offerings, a portion of the dough³⁶ and a portion of the grain,³⁷ and their amount.³⁸ Their words are true. Everything else is nonsense.
 
 footnotes:
-³³ For that is what the word chukkah
+³³ For that is what the word chukkah (statute) refers to. Verse 15 states, there shall be one statute (chukkah) both for you, and for the stranger that sojourneth with you. Verse 16 states, One law (Torah) and one ordinance shall be both for you, and for the stranger. Prima facie, Scripture is redundant. Hence I.E. comments that verse 15 deals with that which is obligatory, namely, the burnt offering (for it concludes the law mentioned in verse 14, which deals with sacrifices), and verse 16 deals with all the other commandments, for it speaks of Torah (Filwarg).
 ³⁴ In verses 19-21.
-³⁵ One must set aside a portion of one’s dough as a gift unto God. Hence the law of hallah
-³⁶ Hallah
-³⁷ Terumah
+³⁵ One must set aside a portion of one’s dough as a gift unto God. Hence the law of hallah follows the law of the meal offering.
+³⁶ Hallah.
+³⁷ Terumah. In other words, one has to set aside a portion from the dough, even though he has already set aside a portion from the grain out of which this very dough was made (Filwarg).
 ³⁸ How much one has to set aside.
 
 
@@ -8253,11 +8251,11 @@ footnotes:
 **וחטאתם.** היא השעיר ובעבור שהוא סמוך אל עזים הוא קטן והעתיד הפך:
 
 
-AND THEIR SIN-OFFERING. The reference is to the he-goat.⁴⁰ refers to the bullock, *and their sin-offering before the Lord* refers to the he-goat. A *sei’r izzim* (he-goat) refers to a young goat because the word *se’ir* (he-goat) is connected to *izzim* (goats). The reverse is the case with the term *atud* (he-goat).⁴¹. 38. An *atud* is a mature goat. Some texts read *atid* (the future) in place of *atud* (he-goat). However, the latter is practically impossible to explain. See Filwarg.
+AND THEIR SIN-OFFERING. The reference is to the he-goat.⁴⁰ A *sei’r izzim* (he-goat) refers to a young goat because the word *se’ir* (he-goat) is connected to *izzim* (goats). The reverse is the case with the term *atud* (he-goat).⁴¹
 
 footnotes:
-⁴⁰ An offering made by fire unto the Lord
-⁴¹ So Vat. Ebr
+⁴⁰ An offering made by fire unto the Lord refers to the bullock, and their sin-offering before the Lord refers to the he-goat.
+⁴¹ So Vat. Ebr. 38. An atud is a mature goat. Some texts read atid (the future) in place of atud (he-goat). However, the latter is practically impossible to explain. See Filwarg.
 
 
 
@@ -8290,11 +8288,11 @@ footnotes:
 **תורה אחת.** כזאת תורת החטאת:
 
 
-ONE LAW.⁴⁵. This is similar to *This is the law of* (torat) *the sin-offering* (Lev. 6:18).⁴⁶ (law) (rather than *mitzvat, chukkat, mishpat*) is used with regard to the rules of the sacrifices (Filwarg).
+ONE LAW.⁴⁵ This is similar to *This is the law of* (torat) *the sin-offering* (Lev. 6:18).⁴⁶
 
 footnotes:
-⁴⁵ Hebrew, torah achat
-⁴⁶ The word torah
+⁴⁵ Hebrew, torah achat.
+⁴⁶ The word torah (law) (rather than mitzvat, chukkat, mishpat) is used with regard to the rules of the sacrifices (Filwarg).
 
 
 
@@ -8388,10 +8386,10 @@ HIS INIQUITY SHALL BE UPON HIM. Compare, *his blood shall be upon him* (Ezek. 33
 **במדבר.** לפי דעתי שהוא מדבר סיני וכבר הזכרתי למה נסמכה הפרשה גם יתכן שעשה המקושש ביד רמה והזהירוהו ולא הועיל. יש אומרים ויקריבו אותו ליל ראשון:
 
 
-IN THE WILDERNESS. I believe that the reference is to the wilderness of Sinai.⁵¹ (wilderness) has the direct article (*ba*) prefixed to it. The reference is thus to “the” wilderness, which I.E. is certain must refer to Sinai. I have already mentioned⁵² why this chapter follows the incident of the spies.⁵³ It is also possible that the gatherer of wood acted with a high hand⁵⁴ and they warned him,⁵⁵ but to no avail.⁵⁶[33. BROUGHT HIM.] Some say they brought him in on Saturday night.⁵⁷
+IN THE WILDERNESS. I believe that the reference is to the wilderness of Sinai.⁵¹ I have already mentioned⁵² why this chapter follows the incident of the spies.⁵³ It is also possible that the gatherer of wood acted with a high hand⁵⁴ and they warned him,⁵⁵ but to no avail.⁵⁶[33. BROUGHT HIM.] Some say they brought him in on Saturday night.⁵⁷
 
 footnotes:
-⁵¹ For the word midbar
+⁵¹ For the word midbar (wilderness) has the direct article (ba) prefixed to it. The reference is thus to “the” wilderness, which I.E. is certain must refer to Sinai.
 ⁵² See I.E. on verse 2.
 ⁵³ Even though this incident preceded the sending of the spies, for the sending of the spies took place after Israel journeyed from Sinai.
 ⁵⁴ He deliberately violated God’s law.
@@ -8411,11 +8409,11 @@ footnotes:
 **במשמר.** בפתחות הבי"ת מקום היה ידוע:
 
 
-IN WARD. *Ba-mishmar* (in ward) is vocalized with a *pattach*.⁵⁸ of *ba-mishmar* (in ward) is vocalized with a *pattach*. It refers to a specific place.⁵⁹ is the sign of the direct object.
+IN WARD. *Ba-mishmar* (in ward) is vocalized with a *pattach*.⁵⁸ It refers to a specific place.⁵⁹
 
 footnotes:
-⁵⁸ What I.E. means is that the bet
-⁵⁹ For the preposition ba
+⁵⁸ What I.E. means is that the bet of ba-mishmar (in ward) is vocalized with a pattach.
+⁵⁹ For the preposition ba is the sign of the direct object.
 
 
 ###### Ibn Ezra on Numbers 15:34:2
@@ -8457,10 +8455,10 @@ AS THE LORD COMMANDED. Death by stoning.
 **ועשו להם ציצית.** יתכן על שני פירושים האחד שיעשו ציצית כמו בציצית ראשי והם החוטים היוצאים שאינם ארוגים:
 
 
-THAT THEY MAKE THEM…FRINGES.⁶¹. It is possible to interpret this in two ways. One, that they make fringes (*tzitzit*) like those in *by the fringes* (be-tzitzit)⁶² *of my head* (Ezek. 8:3),⁶³ the reference in our verse being to threads that are not woven.⁶⁴
+THAT THEY MAKE THEM…FRINGES.⁶¹ It is possible to interpret this in two ways. One, that they make fringes (*tzitzit*) like those in *by the fringes* (be-tzitzit)⁶² *of my head* (Ezek. 8:3),⁶³ the reference in our verse being to threads that are not woven.⁶⁴
 
 footnotes:
-⁶¹ Hebrew, tzitzit
+⁶¹ Hebrew, tzitzit.
 ⁶² That is, the hair.
 ⁶³ The second interpretation is given in the next verse.
 ⁶⁴ According to this interpretation the threads at the corner are not to be woven but are left unfinished, like the hair upon the head. These unfinished threads are to serve as fringes.
@@ -8504,7 +8502,7 @@ A THREAD OF BLUE. Upon the fringes. The reason the thread was blue is that blue 
 **והיה לכם לציצת.** והנה ישוב הפתיל להיותו בקצה כמו הציצית. והפירוש השני כאשר העתיקו חז"ל ובעבור שיש עדים נאמנים על הפירוש השני בטל הראשון והם העתיקו כי זאת המצוה עם בגד שיש לו ארבע כנפים והציצית הם הגדילים ועוד אפרשנו. והנה מצוה על כל מי שיש לו בגד בארבע כנפים שיתכסה בו ביום תמיד ולא יסירנו מעליו למען יזכרו והמתפללים בטלית בשעת התפלה יעשו זה בעבור שיקראו בקריאת שמע והיה לכם לציצית ועשו להם ציצית רק לפי דעתי יותר הוא חייב להתעטף בציצית בשאר השעות משעת התפלה למען יזכור ולא ישגה ולא יעשה עבירה בכל שעה כי בשעת התפלה לא יעשה עבירה:
 
 
-AND IT SHALL BE UNTO YOU FOR A FRINGE. The thread at the end was like the fringe.⁶⁸ The other interpretation is the one which the rabbis of blessed memory transmitted.⁶⁹ Now the first interpretation is nullified in view of the fact that there are true witnesses⁷⁰ to the second explanation. The rabbis transmitted to us the law that this commandment applies to a garment that has four corners and that the tzitzit are fringes.⁷¹ I will explain this law later.⁷² Now this commandment states that everyone who has a four-cornered garment shall always cover himself with it during the day. He shall not remove it so that he remembers⁷³. 38. *Mikro’ot Gedolot* reads, so that they remember. the commandments. Those who pray with a *tallit* during the time of prayers do so because they read in the *shema*,⁷⁴ is part of the morning and evening prayers. It consists of Deut. 6:4-9; Deut. 11:13-21; Num. 15:37-41. *And it shall be unto you for a fringe* (v. 39) and *that they make them throughout their generations fringes* (v. 38). However, I believe that one is more obligated to enwrap oneself in fringes when he is not at prayer than during the time of prayer, so that he remembers the commandments and does not err and trespass during the other hours of the day, for in the hour of prayer he will not sin.⁷⁵, p. 79.
+AND IT SHALL BE UNTO YOU FOR A FRINGE. The thread at the end was like the fringe.⁶⁸ The other interpretation is the one which the rabbis of blessed memory transmitted.⁶⁹ Now the first interpretation is nullified in view of the fact that there are true witnesses⁷⁰ to the second explanation. The rabbis transmitted to us the law that this commandment applies to a garment that has four corners and that the tzitzit are fringes.⁷¹ I will explain this law later.⁷² Now this commandment states that everyone who has a four-cornered garment shall always cover himself with it during the day. He shall not remove it so that he remembers⁷³ the commandments. Those who pray with a *tallit* during the time of prayers do so because they read in the *shema*,⁷⁴ *And it shall be unto you for a fringe* (v. 39) and *that they make them throughout their generations fringes* (v. 38). However, I believe that one is more obligated to enwrap oneself in fringes when he is not at prayer than during the time of prayer, so that he remembers the commandments and does not err and trespass during the other hours of the day, for in the hour of prayer he will not sin.⁷⁵
 
 footnotes:
 ⁶⁸ The blue thread that was placed on the edge of the garment was to resemble one of the loose hanging threads.
@@ -8512,9 +8510,9 @@ footnotes:
 ⁷⁰ Jewish practice throughout the ages.
 ⁷¹ Hanging from but not part of the garment.
 ⁷² The reference apparently is to I.E.’s commentary on Deut. 22:11.
-⁷³ So Vat. Ebr
-⁷⁴ The shema
-⁷⁵ “Now, the person who envelops himself in a tallit [during prayer] does not fully observe the commandment. In reality, one is obligated to wear fringes the entire day, for when a person is in the market and his eyes wander, his heart lusts after what his eyes see much more than it does during prayer.” See The Secret of the Torah
+⁷³ So Vat. Ebr. 38. Mikro’ot Gedolot reads, so that they remember.
+⁷⁴ The shema is part of the morning and evening prayers. It consists of Deut. 6:4-9; Deut. 11:13-21; Num. 15:37-41.
+⁷⁵ “Now, the person who envelops himself in a tallit [during prayer] does not fully observe the commandment. In reality, one is obligated to wear fringes the entire day, for when a person is in the market and his eyes wander, his heart lusts after what his eyes see much more than it does during prayer.” See The Secret of the Torah, p. 79.
 
 
 ###### Ibn Ezra on Numbers 15:39:2
@@ -8561,10 +8559,10 @@ AFTER WHICH YE USE TO GO ASTRAY. For one who follows his desires goes astray fro
 וטעם **למען תזכרו.** וכבר אמר וזכרתם את כל מצות ה'. שאם תזכרו תהיו קדושים ולא תתגאלו בתאות הלב המטנפת הרוח המשכלת:
 
 
-THAT YE MAY REMEMBER. Scripture has previously stated, *and remember all the commandments of the Lord* (v. 39).⁷⁶. The meaning of our verse is: if you remember the commandments of God, you will be holy and you will not defile yourselves with the lusts of the heart which defile the rational soul.⁷⁷
+THAT YE MAY REMEMBER. Scripture has previously stated, *and remember all the commandments of the Lord* (v. 39).⁷⁶ The meaning of our verse is: if you remember the commandments of God, you will be holy and you will not defile yourselves with the lusts of the heart which defile the rational soul.⁷⁷
 
 footnotes:
-⁷⁶ Hence why repeat itself and state in our verse that ye may remember
+⁷⁶ Hence why repeat itself and state in our verse that ye may remember.
 ⁷⁷ Hence our verse does not repeat verse 39.
 
 
@@ -8599,7 +8597,7 @@ footnotes:
 **ויקח קרח.** זה הדבר היה במדבר סיני כאשר נתחלפו הבכורים ונבדלו הלוים כי חשבו ישראל שמשה אדונינו עשה מדעתו לתת גדולה לאחיו גם לבני קהת שהם קרובים אליו ולכל בני לוי שהם ממשפחתו והלוים קשרו עליו בעבור היותם נתונים לאהרן ולבניו וקשר דתן ואבירם בעבור שהסיר הבכורה מראובן אביהם ונתנה ליוסף אולי חשדוהו בעבור יהושע משרתו גם קרח בכור היה כי כן כתוב. ודגל ראובן חונה בנגב וקרח בנגב המשכן כי הוא מבני קהת ואלה נשיאי העדה היו בכורים והם היו מקריבים את העולות על כן לקחו מחתות והראיה על זה הפירוש מופת המטה שראו כל ישראל כי השם בחר שבט לוי תחת הבכורים על כן כתוב ותכל תלונתם כי התלונה על זה היתה. גם אמר משה כי לא מלבי בעבור שחשדוהו כי מלבו עשה ועוד לא ה' שלחני בשליחות הזה כי כבר האמינו בו כל ישראל ועוד ראיה גמורה כי כל העדה כלם קדושים וזה רמז לבכורים שהם קדושים כי כן כתוב קדש לי כל בכור והם היו הכהנים הנגשים אל ה' והם עיקר כל העדה:
 
 
-NOW KORAH, THE SON OF IZHAR…TOOK. This event occurred in the wilderness of Sinai when the first-born were set aside¹ and the Levites were placed in their stead.² Israel thought that our master Moses acted out of his own will in giving his brother an elevated position. They suspected that he acted similarly towards the sons of Kohath, who were his relatives, and to all the sons of Levi who were of his family. The Levites rebelled against Moses because they were subservient to Aaron and his sons. Dathan and Abiram rebelled because Moses³ removed the birthright from Reuben their forefather, and gave it to Joseph. It is also possible that they suspected that Moses favored the tribe of Joseph because Joshua was his assistant.⁴ Korah too was a first-born, as Scripture clearly states.⁵ The banner of Reuben camped in the south.⁶ So did Korah, for he was a Kohathite.⁷ The princes of the congregation were first-born. They offered the burnt offering. They therefore took the fire pans. The miracle of the staff,⁸ which demonstrated to all of Israel that God chose the Levites in place of the first-born, is proof that this explanation is correct.⁹ Hence Scripture reads, *that there may be made an end of their murmurings against Me* (Num. 17:25), for the murmuring was an account of this.¹⁰ Moses also said, *that I have not done them of mine own mind* (v. 28). He said the aforementioned because Israel had come to believe that he had acted on his own. Furthermore, Moses said, *then the Lord hath not sent me* (v. 29) in this thing,¹¹ take the place of the first-born and the Levites be subservient to the *kohanim*. because Israel had come to believe in him.¹². It does not appear in the verse. Here is another rigorous proof: *seeing all the congregation are holy* (v. 3). The aforementioned alludes to the first-born who are holy, for Scripture states, *Sanctify unto Me all the first-born* (Ex. 13:2). The first-born were the priests *that come near to the Lord* (Ex. 19:22). They were the most important ones of the congregation.
+NOW KORAH, THE SON OF IZHAR…TOOK. This event occurred in the wilderness of Sinai when the first-born were set aside¹ and the Levites were placed in their stead.² Israel thought that our master Moses acted out of his own will in giving his brother an elevated position. They suspected that he acted similarly towards the sons of Kohath, who were his relatives, and to all the sons of Levi who were of his family. The Levites rebelled against Moses because they were subservient to Aaron and his sons. Dathan and Abiram rebelled because Moses³ removed the birthright from Reuben their forefather, and gave it to Joseph. It is also possible that they suspected that Moses favored the tribe of Joseph because Joshua was his assistant.⁴ Korah too was a first-born, as Scripture clearly states.⁵ The banner of Reuben camped in the south.⁶ So did Korah, for he was a Kohathite.⁷ The princes of the congregation were first-born. They offered the burnt offering. They therefore took the fire pans. The miracle of the staff,⁸ which demonstrated to all of Israel that God chose the Levites in place of the first-born, is proof that this explanation is correct.⁹ Hence Scripture reads, *that there may be made an end of their murmurings against Me* (Num. 17:25), for the murmuring was an account of this.¹⁰ Moses also said, *that I have not done them of mine own mind* (v. 28). He said the aforementioned because Israel had come to believe that he had acted on his own. Furthermore, Moses said, *then the Lord hath not sent me* (v. 29) in this thing,¹¹ because Israel had come to believe in him.¹² Here is another rigorous proof: *seeing all the congregation are holy* (v. 3). The aforementioned alludes to the first-born who are holy, for Scripture states, *Sanctify unto Me all the first-born* (Ex. 13:2). The first-born were the priests *that come near to the Lord* (Ex. 19:22). They were the most important ones of the congregation.
 
 footnotes:
 ¹ From serving as priests.
@@ -8612,8 +8610,8 @@ footnotes:
 ⁸ The blossoming of the staff of Levi. See Num. 17:23.
 ⁹ That the rebellion was triggered by the rejection of the first-born, for otherwise why demonstrate that God chose the Levites.
 ¹⁰ The substitution of the Levites for the first-born.
-¹¹ To have the kohanim
-¹² That Moses acted in accordance with God’s command in all other things. “In this thing” is part of I.E.’s interpretation of the Lord hath not sent me
+¹¹ To have the kohanim take the place of the first-born and the Levites be subservient to the kohanim.
+¹² That Moses acted in accordance with God’s command in all other things. “In this thing” is part of I.E.’s interpretation of the Lord hath not sent me. It does not appear in the verse.
 
 
 ###### Ibn Ezra on Numbers 16:1:2
@@ -8624,14 +8622,14 @@ footnotes:
 **ויקח קרח.** אנשים דרך קצרה כמו חמור לחם ורבים ככה ויאמר ר' יונה כי פירוש ויקח לקח לקום על משהו:
 
 
-NOW KORAH…TOOK. This is short for, now Korah took men.¹³ Compare, *an ass bread*¹⁴ (I Sam. 16:20).¹⁵ is short for an ass carrying bread. There are many such instances in Scripture.¹⁶ Rabbi Jonah says that the meaning of *Now Korah took* is now Korah took himself to rise against Moses.¹⁷ (v. 1) to *and they rose up* (v. 2).
+NOW KORAH…TOOK. This is short for, now Korah took men.¹³ Compare, *an ass bread*¹⁴ (I Sam. 16:20).¹⁵ There are many such instances in Scripture.¹⁶ Rabbi Jonah says that the meaning of *Now Korah took* is now Korah took himself to rise against Moses.¹⁷
 
 footnotes:
 ¹³ The word men is not in the Hebrew text. Hence I.E.’s comment.
 ¹⁴ Translated literally.
-¹⁵ An ass bread
+¹⁵ An ass bread is short for an ass carrying bread.
 ¹⁶ Where a word is left out of the text.
-¹⁷ Rabbi Jonah connects Now Korah…took
+¹⁷ Rabbi Jonah connects Now Korah…took (v. 1) to and they rose up (v. 2).
 
 
 
@@ -8645,10 +8643,10 @@ footnotes:
 **לפני משה.** שלא קמו בסתר ויש הפרש בין לפני ובין מפני:
 
 
-IN THE FACE OF MOSES. They did not rise up in secret. There is a difference between *li-fene* (in the face of) and *mi-pene* (before the face of) (Gen. 3:8).¹⁸ is the respectful form. Compare, *mi-pene sevah takkum* (thou that rise up before the hoary head) (Lev. 19:32).
+IN THE FACE OF MOSES. They did not rise up in secret. There is a difference between *li-fene* (in the face of) and *mi-pene* (before the face of) (Gen. 3:8).¹⁸
 
 footnotes:
-¹⁸ Mi-pene
+¹⁸ Mi-pene is the respectful form. Compare, mi-pene sevah takkum (thou that rise up before the hoary head) (Lev. 19:32).
 
 
 ###### Ibn Ezra on Numbers 16:2:2
@@ -8690,10 +8688,10 @@ footnotes:
 **רב לכם.** כמו די לכם והטעם שתפשתם החלק הרב:
 
 
-YE TAKE TOO MUCH UPON YOU. Enough for you. ²³ is, a lot to you. Its meaning is, you have grabbed the greater portion.
+YE TAKE TOO MUCH UPON YOU. Enough for you. ²³ Its meaning is, you have grabbed the greater portion.
 
 footnotes:
-²³ The literal meaning of rav lakhem
+²³ The literal meaning of rav lakhem is, a lot to you.
 
 
 ###### Ibn Ezra on Numbers 16:3:2
@@ -8744,10 +8742,10 @@ WHEREFORE THEN LIFT YE UP YOURSELVES ABOVE THE ASSEMBLY OF THE LORD? For Aaron t
 **ויפול על פניו.** ברצונו ויש אומרים כדרך הנבואות:
 
 
-HE FELL UPON HIS FACE. Willingly. Other say, like prophets when they receive a prophecy.²⁶ means he fell into a prophetic trance. See Num. 24:4.
+HE FELL UPON HIS FACE. Willingly. Other say, like prophets when they receive a prophecy.²⁶
 
 footnotes:
-²⁶ In other words, he fell upon his face
+²⁶ In other words, he fell upon his face means he fell into a prophetic trance. See Num. 24:4.
 
 
 
@@ -8786,10 +8784,10 @@ AND WHO IS HOLY. In his tribe to be *kohen gadol*.
 **זאת.** הבחינה:
 
 
-THIS. Test.²⁷. According to I.E. this is short for this test do.
+THIS. Test.²⁷
 
 footnotes:
-²⁷ Our verse reads, This do
+²⁷ Our verse reads, This do. According to I.E. this is short for this test do.
 
 
 
@@ -8803,11 +8801,11 @@ footnotes:
 **רב לכם בני לוי.** וזה פירושו שאמר להם המעט ואמר הכתוב ויאמר משה אל קרח כי הדבור הראשון עם קרח ועם כל עדתו וזה עם הלוים:
 
 
-YE TAKE TOO MUCH UPON YOU, YE SONS OF LEVI. The meaning of our clause is found in the following words of Moses: *Is it but a small thing unto you* (v. 9).²⁸. Scripture says, *And Moses said unto Korah* (v. 8),²⁹ [Moses] *spoke unto Korah*. Thus *And Moses said unto Korah* appears redundant. Hence I.E.’s comment. for the first statement³⁰ was addressed to Korah and to all of his company. However, this one was addressed to the Levites.
+YE TAKE TOO MUCH UPON YOU, YE SONS OF LEVI. The meaning of our clause is found in the following words of Moses: *Is it but a small thing unto you* (v. 9).²⁸ Scripture says, *And Moses said unto Korah* (v. 8),²⁹ for the first statement³⁰ was addressed to Korah and to all of his company. However, this one was addressed to the Levites.
 
 footnotes:
-²⁸ Verses 9 and 10 explain what Moses meant by ye take too much upon you
-²⁹ Verse 5 reads, And he
+²⁸ Verses 9 and 10 explain what Moses meant by ye take too much upon you.
+²⁹ Verse 5 reads, And he [Moses] spoke unto Korah. Thus And Moses said unto Korah appears redundant. Hence I.E.’s comment.
 ³⁰ Verse 5.
 
 
@@ -8822,10 +8820,10 @@ footnotes:
 **המעט.** הדבר מעט הוא אצלכם:
 
 
-IS IT BUT A SMALL THING UNTO YOU.³¹ literally, is it small from you. Hence I.E.’s comment. This means is it but a small thing unto you.
+IS IT BUT A SMALL THING UNTO YOU.³¹ This means is it but a small thing unto you.
 
 footnotes:
-³¹ Hebrew, ha-me’at mi-kem
+³¹ Hebrew, ha-me’at mi-kem literally, is it small from you. Hence I.E.’s comment.
 
 
 ###### Ibn Ezra on Numbers 16:9:2
@@ -8850,10 +8848,10 @@ BEFORE THE CONGREGATION TO MINISTER UNTO THEM. When they bring their burnt offer
 **ויקרב אותך.** וכאשר הקריב אותך ואחיך בקשתם גם כהונה:
 
 
-AND THAT HE HATH BROUGHT THEE NEAR. And when he has brought you and your brothers near, will you seek the priesthood also?³² prefixed to *va-yakrev* is not to be rendered *and* but rather as *when*.
+AND THAT HE HATH BROUGHT THEE NEAR. And when he has brought you and your brothers near, will you seek the priesthood also?³²
 
 footnotes:
-³² That is, and now that he has brought you and your brothers near Him, you also seek the priesthood? In other words, the vav
+³² That is, and now that he has brought you and your brothers near Him, you also seek the priesthood? In other words, the vav prefixed to va-yakrev is not to be rendered and but rather as when.
 
 
 
@@ -8867,15 +8865,15 @@ footnotes:
 **לכן.** על כן קשרתם אתה וכל עדתך שאתם נועדים על השם והטעם כמו ורוזנים נוסדו יחד על ה' ועל משיחו שעשו וועד להריב עם השם וכן בהצותם על ה' וי"א כי ה"א הנועדים נוסף:
 
 
-THEREFORE. Therefore you and your whole congregation that art gathered together, rebel against the Lord.³³ means against the Lord, and is to be interpreted as rebel against the Lord. The literal meaning of *al Adonai* is on the Lord. Thus the literal meaning of our verse is: Therefore you and your whole congregation that are gathered together on the Lord (*al ha-Adonai*). Hence, I.E.’s comment. Its meaning is similar to *And the rulers take counsel together, Against the Lord*,³⁴ (literally on the Lord). However, its meaning is against the Lord. *and against His anointed*³⁵ (literally, and on His anointed). However, its meaning is, *and against His anointed*. (Ps. 2:2). They gathered in order to fight with God. *When they strove against the Lord*³⁶. (Num. 26:9) is similar.³⁷ has the meaning of against. Some say that the *heh* prefixed to *no’adim* (gathered together) is superfluous.³⁸ (that art gathered together) is to be read *no’adim* (gathered together). If the *heh* is not superfluous, then our verse is to be interpreted, *Therefore thou and all thy company that are gathered together* (ha-no’adim) *against the Lord*. If the *heh* is superfluous, then our verse reads: Therefore thou and all thy company are gathered (*no’adim*) together against the Lord.
+THEREFORE. Therefore you and your whole congregation that art gathered together, rebel against the Lord.³³ Its meaning is similar to *And the rulers take counsel together, Against the Lord*,³⁴ *and against His anointed*³⁵ (Ps. 2:2). They gathered in order to fight with God. *When they strove against the Lord*³⁶ (Num. 26:9) is similar.³⁷ Some say that the *heh* prefixed to *no’adim* (gathered together) is superfluous.³⁸
 
 footnotes:
-³³ In other words, al Adonai
-³⁴ Hebrew, al Adonai
-³⁵ Hebrew, ve-al meshicho
-³⁶ Hebrew, al Adonai
-³⁷ Here too al
-³⁸ In other words, the word ha-no’adim
+³³ In other words, al Adonai means against the Lord, and is to be interpreted as rebel against the Lord. The literal meaning of al Adonai is on the Lord. Thus the literal meaning of our verse is: Therefore you and your whole congregation that are gathered together on the Lord (al ha-Adonai). Hence, I.E.’s comment.
+³⁴ Hebrew, al Adonai (literally on the Lord). However, its meaning is against the Lord.
+³⁵ Hebrew, ve-al meshicho (literally, and on His anointed). However, its meaning is, and against His anointed.
+³⁶ Hebrew, al Adonai.
+³⁷ Here too al has the meaning of against.
+³⁸ In other words, the word ha-no’adim (that art gathered together) is to be read no’adim (gathered together). If the heh is not superfluous, then our verse is to be interpreted, Therefore thou and all thy company that are gathered together (ha-no’adim) against the Lord. If the heh is superfluous, then our verse reads: Therefore thou and all thy company are gathered (no’adim) together against the Lord.
 
 
 ###### Ibn Ezra on Numbers 16:11:2
@@ -8900,10 +8898,10 @@ AND AS TO AARON, WHAT IS HE. What is his sin, what did he do?
 **לא נעלה.** יתכן שהיה אהל מועד בתוך המחנה במקום גבוה על כן מלת העלו מסביב או מי שילך לעבודת השם או אל המקום הנבחר יקרא עולה:
 
 
-WE WILL NOT COME UP. It is possible that the tent of meeting was on a high place in the middle of the camp.³⁹ is to be taken literally. Scripture therefore says, *Get you up from about* (v. 24). On the other hand, one who goes to serve God or to the chosen place is said to go up.
+WE WILL NOT COME UP. It is possible that the tent of meeting was on a high place in the middle of the camp.³⁹ Scripture therefore says, *Get you up from about* (v. 24). On the other hand, one who goes to serve God or to the chosen place is said to go up.
 
 footnotes:
-³⁹ In other words, We will not come up
+³⁹ In other words, We will not come up is to be taken literally.
 
 
 
@@ -8917,10 +8915,10 @@ footnotes:
 **המעט.** הדבר קל כי העליתנו מארץ זבת חלב ודבש כי מצרים בנגב ארץ ישראל והבא ממצרים לארץ כנען באמת הוא עולה:
 
 
-IS IT A SMALL THING. Is it a small thing that thou hast brought us up out of a land flowing with milk and honey?Scripture reads, *brought us up*, because Egypt is south of the Land of Israel, and one who comes from Egypt to the land of Canaan is in truth going up.⁴⁰ is to be taken literally.
+IS IT A SMALL THING. Is it a small thing that thou hast brought us up out of a land flowing with milk and honey?Scripture reads, *brought us up*, because Egypt is south of the Land of Israel, and one who comes from Egypt to the land of Canaan is in truth going up.⁴⁰
 
 footnotes:
-⁴⁰ Here, brought us up
+⁴⁰ Here, brought us up is to be taken literally.
 
 
 ###### Ibn Ezra on Numbers 16:13:2
@@ -8942,10 +8940,10 @@ BUT THOU MUST NEEDS MAKE THYSELF ALSO A PRINCE OVER US. You brought us out of Eg
 **גם השתרר.** גם שררות רבות אתה ואחיך:
 
 
-MUST NEEDS MAKE THYSELF A PRINCE OVER US. You and your brother also seek additional positions of power over us.⁴¹ (but thou must needs make thyself also a prince over us). The latter literally reads: That you want to rule over us, also to rule. I.E. interprets this as follows: that you want to rule over us, and you also want additional rulership.
+MUST NEEDS MAKE THYSELF A PRINCE OVER US. You and your brother also seek additional positions of power over us.⁴¹
 
 footnotes:
-⁴¹ Our clause reads, ki tistarer alenu gam histarer
+⁴¹ Our clause reads, ki tistarer alenu gam histarer (but thou must needs make thyself also a prince over us). The latter literally reads: That you want to rule over us, also to rule. I.E. interprets this as follows: that you want to rule over us, and you also want additional rulership.
 
 
 
@@ -8975,14 +8973,14 @@ footnotes:
 **העיני האנשים ההם.** טעמו תרצה לנקר עיני האנשים ההם רמז ליוצאים ממצרים כאילו אמר תרצה לנקר העינים שלא תראינה כי זה שעשית לנו נראה הוא לעינים ודרך משל לומר סגורות הן עיני פלוני על כן לא יראה על כן לא נעלה ויש אומרים התרצה להחשיך העינים שלא תראינה כלומר אחיזת עינים אתה עושה לנו לא נעלה ויש אומרים אילו היית מנקר עינינו לא נעלה ואמר האנשים ההם על דרך בני אדם חסרי דעת שלא ירצו לדבר על נפשם בגנאי והנכון בעיני שמלת האנשים ההם רמז לזקנים שהיו עם משה כי כן כתוב וילכו אחריו זקני ישראל:
 
 
-WILT THOU PUT OUT THE EYES OF THESE MEN? Its meaning is: you want to put out the eyes of these men. This alludes to those who left Egypt. It is as if Korah said, you want to put out their eyes so that they do not see. But what you did is visible to the eyes. Therefore we will not come up. It is metaphoric to say so and so’s eyes are closed and he therefore cannot see.⁴⁵ is not to be taken literally. Others say its meaning⁴⁶? is: Do you want to darken the eyes so that they do not see? In other words, you are fooling us. We will not come up.⁴⁷, this interpretation seems to be identical to the one above. Hence Filwarg suggests that this interpretation is that *We will not go up* means we will not go up to the Land of Israel. In other words, Korah said you are fooling us, for you have no intention of bringing us to the Land of Israel. Others say its meaning⁴⁸? is: even if you put out our eyes we will not go up. Korah said *of these men* because he spoke in the manner of the unintelligent, who do not want to say anything negative about themselves.⁴⁹ refers to Korah himself. According to this interpretation the meaning of *wilt thou put out the eyes of these men* is, will you put out my eyes? However, I believe that *of these men* alludes to the elders who were with Moses, for Scripture clearly states, *and the elders of Israel followed him* (v. 25).
+WILT THOU PUT OUT THE EYES OF THESE MEN? Its meaning is: you want to put out the eyes of these men. This alludes to those who left Egypt. It is as if Korah said, you want to put out their eyes so that they do not see. But what you did is visible to the eyes. Therefore we will not come up. It is metaphoric to say so and so’s eyes are closed and he therefore cannot see.⁴⁵ Others say its meaning⁴⁶ is: Do you want to darken the eyes so that they do not see? In other words, you are fooling us. We will not come up.⁴⁷ Others say its meaning⁴⁸ is: even if you put out our eyes we will not go up. Korah said *of these men* because he spoke in the manner of the unintelligent, who do not want to say anything negative about themselves.⁴⁹ However, I believe that *of these men* alludes to the elders who were with Moses, for Scripture clearly states, *and the elders of Israel followed him* (v. 25).
 
 footnotes:
-⁴⁵ Even when the subject’s eyes are open. Similarly, wilt Thou put out the eyes of these men
-⁴⁶ The meaning of Wilt thou put out the eyes of these men
-⁴⁷ Prima facie
-⁴⁸ The meaning of Wilt thou put out the eyes of these men
-⁴⁹ In other words, of these men
+⁴⁵ Even when the subject’s eyes are open. Similarly, wilt Thou put out the eyes of these men is not to be taken literally.
+⁴⁶ The meaning of Wilt thou put out the eyes of these men?
+⁴⁷ Prima facie, this interpretation seems to be identical to the one above. Hence Filwarg suggests that this interpretation is that We will not go up means we will not go up to the Land of Israel. In other words, Korah said you are fooling us, for you have no intention of bringing us to the Land of Israel.
+⁴⁸ The meaning of Wilt thou put out the eyes of these men?
+⁴⁹ In other words, of these men refers to Korah himself. According to this interpretation the meaning of wilt thou put out the eyes of these men is, will you put out my eyes?
 
 
 
@@ -8996,10 +8994,10 @@ footnotes:
 **ויחר.** זה הדבור כבר פירשתיו כי העולה והמנחה מארכת האף על הרשעים ודתן ואבירם היו אנשים גדולים והקריבו מנחה קודם זה המעשה וזה טעם אל תפן אל מנחתם ופנה אלי כי לא נשאתי חמור אחד מהם:
 
 
-AND MOSES WAS VERY WROTH. With what Korah said.⁵⁰ (and Moses was very wroth). The latter literally reads, and to Moses it was wroth very much. I.E. suggest that this be interpreted, *va-yichar le-mosheh zeh ha-dibbur me’od* (and Moses was very wroth at this statement).I have already explained that the burnt offering and the meal offering put off the punishment of the wicked. Dathan and Abiram were important men and offered meal offerings before this event. This is the meaning of *Respect not their offering* and turn to me, for I have not placed a burden upon one ass of their asses.
+AND MOSES WAS VERY WROTH. With what Korah said.⁵⁰I have already explained that the burnt offering and the meal offering put off the punishment of the wicked. Dathan and Abiram were important men and offered meal offerings before this event. This is the meaning of *Respect not their offering* and turn to me, for I have not placed a burden upon one ass of their asses.
 
 footnotes:
-⁵⁰ Our verse reads, va-yichar le-mosheh me’od
+⁵⁰ Our verse reads, va-yichar le-mosheh me’od (and Moses was very wroth). The latter literally reads, and to Moses it was wroth very much. I.E. suggest that this be interpreted, va-yichar le-mosheh zeh ha-dibbur me’od (and Moses was very wroth at this statement).
 
 
 ###### Ibn Ezra on Numbers 16:15:2
@@ -9010,10 +9008,10 @@ footnotes:
 ופירוש נשאתי ששמתי משא עליו:
 
 
-[I HAVE NOT TAKEN ONE ASS FROM THEM.] I have not placed a burden upon one of their asses.⁵¹ (taken) as laden.
+[I HAVE NOT TAKEN ONE ASS FROM THEM.] I have not placed a burden upon one of their asses.⁵¹
 
 footnotes:
-⁵¹ I.E. renders nasati
+⁵¹ I.E. renders nasati (taken) as laden.
 
 
 ###### Ibn Ezra on Numbers 16:15:3
@@ -9115,11 +9113,11 @@ AND THEY FELL UPON THEIR FACES. To pray.
 וטעם **אל.** מורה שיש לו כח לכלותם כרגע והוא אלהי הרוחות והטעם פי' אל כי יוכל לכלותם כי הרוחות בידו הם:
 
 
-[O GOD.] The term *El* (God) indicates that God has the power to destroy them in a moment.⁵⁷ is mighty. See I.E. on Ex. 3:15. God is *the God of the spirits*. This⁵⁸. explains the term *El*, for God can destroy them because their spirits are in His hand.
+[O GOD.] The term *El* (God) indicates that God has the power to destroy them in a moment.⁵⁷ God is *the God of the spirits*. This⁵⁸ explains the term *El*, for God can destroy them because their spirits are in His hand.
 
 footnotes:
-⁵⁷ The meaning of El
-⁵⁸ The phrase the God of the spirits
+⁵⁷ The meaning of El is mighty. See I.E. on Ex. 3:15.
+⁵⁸ The phrase the God of the spirits.
 
 
 ###### Ibn Ezra on Numbers 16:22:3
@@ -9130,10 +9128,10 @@ footnotes:
 **האיש אחד יחטא.** הוא קרח שהקהיל על משה ועל אהרן כל העדה וי"א כי טעם אלהי הרוחות כי בידו כח לחפש הרוחות כי הוא אלהיהם והוא ידע כי האחד שהוא קרח חטא לבדו וגם אם החטיא אחרים. והנכון בעיני כי טעם הבדלו מתוך העדה הזאת הם קרח וכל עדתו ואש יצאה ואכלתם וכלתם כרגע:
 
 
-SHALL ONE MAN SIN. The reference⁵⁹. is to *Korah*, who assembled all of the congregation against Moses and Aaron. There are those who say that the meaning of *O God, the God of the spirits* is: God has the power to investigate human souls, for He is their God. God knows that one man, namely, Korah alone, sinned. He also knows if he [Korah] caused the others to sin.I believe that *Separate yourselves from among this congregation* refers to Korah and his congregation.⁶⁰ A fire went out and devoured and destroyed them in one moment.
+SHALL ONE MAN SIN. The reference⁵⁹ is to *Korah*, who assembled all of the congregation against Moses and Aaron. There are those who say that the meaning of *O God, the God of the spirits* is: God has the power to investigate human souls, for He is their God. God knows that one man, namely, Korah alone, sinned. He also knows if he [Korah] caused the others to sin.I believe that *Separate yourselves from among this congregation* refers to Korah and his congregation.⁶⁰ A fire went out and devoured and destroyed them in one moment.
 
 footnotes:
-⁵⁹ One man
+⁵⁹ One man.
 ⁶⁰ In other words, the congregation spoken of is Korah’s congregation, not the congregation of Israel.
 
 
@@ -9195,10 +9193,10 @@ AND TOUCH NOTHING OF THEIRS. For if one comes to save their money they will go d
 **בכל חטאתם.** בעבור רב חטאתם:
 
 
-IN ALL THEIR SINS. Because of all their sins.⁶⁵ before the word *be-khol* (in all) is to be rendered because. Thus *be-khol chatotam* (in all their sins) means because of all their sins.
+IN ALL THEIR SINS. Because of all their sins.⁶⁵
 
 footnotes:
-⁶⁵ In other words, the bet
+⁶⁵ In other words, the bet before the word be-khol (in all) is to be rendered because. Thus be-khol chatotam (in all their sins) means because of all their sins.
 
 
 
@@ -9237,14 +9235,14 @@ AND THEIR LITTLE ONES. Male and female minors.
 **לעשות את כל המעשים.** להחליף הבכורים בלוים ודע כי דבר גדול היה ומכעיס לאשר איננו מאמין להסיר הבכורים מכהונתם ולהשיב המעלה למשפחת משה לבדו וכל זה הי' בעבור מעשה העגל כי ויעלו עולות ויגשו שלמים הבכורים העלום כי הם היו לבדם הכהנים ובני לוי הרגו עובדי העגל ויש בכאן שאלה ותשובתם בפרשת וילך משה:
 
 
-TO DO ALL THESE WORKS. To have the Levites take the place of the first-born. Note, it is a major and grievous act to the one who does not believe that God ordered the first-born to be removed from their position as *kohanim* and to have this status conferred only upon the family of Moses. All of this was done⁶⁶ because of the incident of the golden calf, because *and offered burnt-offerings, and brought peace-offerings* (Ex. 32:6) speaks of the first-born who offered these sacrifices, for they alone were the *kohanim*. Also, the sons of Levi⁶⁷ killed those who served the calf.⁶⁸. There is a question here.⁶⁹ Its answer is found in the Torah portion which opens with the words *va-yelekh mosheh* (Deut. 31:1).⁷⁰.
+TO DO ALL THESE WORKS. To have the Levites take the place of the first-born. Note, it is a major and grievous act to the one who does not believe that God ordered the first-born to be removed from their position as *kohanim* and to have this status conferred only upon the family of Moses. All of this was done⁶⁶ because of the incident of the golden calf, because *and offered burnt-offerings, and brought peace-offerings* (Ex. 32:6) speaks of the first-born who offered these sacrifices, for they alone were the *kohanim*. Also, the sons of Levi⁶⁷ killed those who served the calf.⁶⁸ There is a question here.⁶⁹ Its answer is found in the Torah portion which opens with the words *va-yelekh mosheh* (Deut. 31:1).⁷⁰
 
 footnotes:
 ⁶⁶ The first-born were removed and the Levites substituted in their place.
 ⁶⁷ Alone.
-⁶⁸ The first-born did not join Moses in extirpating the worshippers of the calf. Thus the first-born showed themselves unfit to be kohanim
+⁶⁸ The first-born did not join Moses in extirpating the worshippers of the calf. Thus the first-born showed themselves unfit to be kohanim.
 ⁶⁹ It isn’t clear what the question is. I believe it to be the issue of God changing His mind. According to medieval Jewish philosophy, God and His mind are one. Thus God’s mind is immutable. This being the case, how could He change His mind regarding the fitness of the first-born to serve as priests?
-⁷⁰ I.E. there explains that God does not change. It is people who do. See I.E. on Deut. 31:16. Here I.E. is probably hinting that it wasn’t God who changed His mind but rather the first-born who changed by becoming unfit to serve as kohanim
+⁷⁰ I.E. there explains that God does not change. It is people who do. See I.E. on Deut. 31:16. Here I.E. is probably hinting that it wasn’t God who changed His mind but rather the first-born who changed by becoming unfit to serve as kohanim.
 
 
 
@@ -9258,13 +9256,13 @@ footnotes:
 **בריאה.** י"א שהיא תורה על המצא מה שלא היה וכבר פירשתי שאין המלה רק מגזרת וברא אתהן וכבר נבקעו מדינות רבות וירדו הדרים בהן שאולה והנה פירושה כטעם גזרה:
 
 
-BUT IF THE LORD MAKE A NEW THING. Some say that the word *beri’ah* (a new thing) refers to the bringing forth of something that was never in existence.I have already explained that the word *beri’ah* is related to the word *u-vara* (hack) in *and hack them* (Ezek. 23:47).⁷¹ Many cities⁷². have been split open, and those who dwelt in them have gone down to the pit.⁷³ The meaning of *bara* is to cut.⁷⁴ (But if the Lord make a new thing) should be interpreted, but if God shall certainly split. An alternative interpretation of I.E. is: The meaning of *bara* is to decree. According to this interpretation I.E. renders *ve-im beri’ah yivra Adonai* (but if the Lord make a new thing) as, but if God shall decree.
+BUT IF THE LORD MAKE A NEW THING. Some say that the word *beri’ah* (a new thing) refers to the bringing forth of something that was never in existence.I have already explained that the word *beri’ah* is related to the word *u-vara* (hack) in *and hack them* (Ezek. 23:47).⁷¹ Many cities⁷² have been split open, and those who dwelt in them have gone down to the pit.⁷³ The meaning of *bara* is to cut.⁷⁴
 
 footnotes:
 ⁷¹ See I.E. on Gen. 1:1 (Vol. 1, pp. 22,23).
-⁷² Or countries. The text reads medinot
+⁷² Or countries. The text reads medinot.
 ⁷³ The reference is apparently to earthquakes.
-⁷⁴ Thus according to I.E., ve-im beri’ah yivra Adonai
+⁷⁴ Thus according to I.E., ve-im beri’ah yivra Adonai (But if the Lord make a new thing) should be interpreted, but if God shall certainly split. An alternative interpretation of I.E. is: The meaning of bara is to decree. According to this interpretation I.E. renders ve-im beri’ah yivra Adonai (but if the Lord make a new thing) as, but if God shall decree.
 
 
 ###### Ibn Ezra on Numbers 16:30:2
@@ -9275,15 +9273,15 @@ footnotes:
 **ופצתה האדמה את פיה.** כמו ופתחה וכן יפצה פיהו וכבר רמזתי בעבור היות נשמת האדם העליונה תיכונה תדבר על הגבוהים ממנה כדרך ארמונה שהוא הגוף וכן על השפלים ממנה והטעם להבין השומעים:
 
 
-AND THE GROUND OPEN HER MOUTH. The word *u-fatzetah* means and opened. Compare, *yiftzeh* (doth open) in *doth open his mouth* (Job 35:16).I have already hinted⁷⁵ that man’s highest soul,⁷⁶, which is a feminine noun. which comes from the intermediary world,⁷⁷ employs human language when speaking of things above her,⁷⁸ for the body is its palace.⁷⁹ It similarly employs human language when speaking of things below her.⁸⁰. It does so in order that people understand her.
+AND THE GROUND OPEN HER MOUTH. The word *u-fatzetah* means and opened. Compare, *yiftzeh* (doth open) in *doth open his mouth* (Job 35:16).I have already hinted⁷⁵ that man’s highest soul,⁷⁶ which comes from the intermediary world,⁷⁷ employs human language when speaking of things above her,⁷⁸ for the body is its palace.⁷⁹ It similarly employs human language when speaking of things below her.⁸⁰ It does so in order that people understand her.
 
 footnotes:
 ⁷⁵ See I.E. on Gen. 1:26 (Vol. 1, p. 45).
-⁷⁶ The rational soul. See I.E. on Gen. 1:1 (Vol. 1, p. 25). I.E. believes that man has three souls, a vegetable, an animal and a rational soul. I.E. refers to the soul as “her” for the Hebrew word for soul is neshamah
+⁷⁶ The rational soul. See I.E. on Gen. 1:1 (Vol. 1, p. 25). I.E. believes that man has three souls, a vegetable, an animal and a rational soul. I.E. refers to the soul as “her” for the Hebrew word for soul is neshamah, which is a feminine noun.
 ⁷⁷ For the three worlds, see I.E. on Ex. 3:15 (Vol. 2, pp. 86-90).
 ⁷⁸ Such as when speaking of God.
 ⁷⁹ Here on earth. Hence it must employ corporeal metaphors. It is philosophically significant that I.E. refers to the body as a palace for the soul.
-⁸⁰ Such as the earth. Hence Scripture reads, and the ground open her mouth
+⁸⁰ Such as the earth. Hence Scripture reads, and the ground open her mouth.
 
 
 
@@ -9308,11 +9306,11 @@ AND THEIR HOUSEHOLDS. This is a general term for their wives, [grown] children, 
 **ואת כל הרכוש.** שהיה לכלם:
 
 
-AND THEIR GOODS.⁸¹ Which all of them possessed.⁸² is short for all the goods which they possessed.
+AND THEIR GOODS.⁸¹ Which all of them possessed.⁸²
 
 footnotes:
 ⁸¹ Literally, the goods.
-⁸² In other words, the goods
+⁸² In other words, the goods is short for all the goods which they possessed.
 
 
 
@@ -9326,10 +9324,10 @@ footnotes:
 **וירדו הם.** הטעם כאשר ירדו נסתמה הארץ ולא נראו:
 
 
-SO THEY…WENT DOWN. Its meaning is: when they went down, the earth closed and they were not seen.⁸³, this verse repeats verse 32. Hence I.E.’s comment.
+SO THEY…WENT DOWN. Its meaning is: when they went down, the earth closed and they were not seen.⁸³
 
 footnotes:
-⁸³ Prima facie
+⁸³ Prima facie, this verse repeats verse 32. Hence I.E.’s comment.
 
 
 ###### Ibn Ezra on Numbers 16:33:2
@@ -9340,10 +9338,10 @@ footnotes:
 **ותכס עליהם.** הארץ בעצמה:
 
 
-AND THE EARTH CLOSED UPON THEM. The earth itself.⁸⁴ (and closed upon then) literally means and covered. Our clause thus reads, and the earth covered them. Hence *va-yekhas* may be taken as transitive. In this case, it means that the earth covered them with something. Hence I.E. points out that *va-yekhas* is intransitive.
+AND THE EARTH CLOSED UPON THEM. The earth itself.⁸⁴
 
 footnotes:
-⁸⁴ The verb va-tekhas
+⁸⁴ The verb va-tekhas (and closed upon then) literally means and covered. Our clause thus reads, and the earth covered them. Hence va-yekhas may be taken as transitive. In this case, it means that the earth covered them with something. Hence I.E. points out that va-yekhas is intransitive.
 
 
 ###### Ibn Ezra on Numbers 16:33:3
@@ -9371,10 +9369,10 @@ footnotes:
 **לקולם.** בעבור קולם:
 
 
-AT THE CRY OF THEM. Because of their cry.⁸⁶ prefixed to *kolam* (their voice) means because of. The *lamed* usually means to.
+AT THE CRY OF THEM. Because of their cry.⁸⁶
 
 footnotes:
-⁸⁶ In other words, the lamed
+⁸⁶ In other words, the lamed prefixed to kolam (their voice) means because of. The lamed usually means to.
 
 
 
@@ -9388,17 +9386,17 @@ footnotes:
 ה"א **החמשים** מושכת עצמה ואחרת עמה. י"א כי קרח מהנבלעים היה והראיה ותבלע אותם ואת קרח וי"א כי נשרף היה והעד ואת קרח במות העדה באכול האש וחז"ל אמרו כי נשרף ונבלע ולפי דעתי שלא נבקע רק מקום דתן ואבירם כי לא נזכר וקרח היה עומד עם מחתתו עם אהרן ועם נשיאי העדה מקריבי הקטרה ופירוש הפסוק ואת קרח איננה דבק עם ותבלע אותם רק עם במות העדה ואם יטעון טוען ויאמר למה לא הזכיר קרח עם השרופים התשובה כי אחר שהזכיר הכתוב שנשרפה עדתו שבאה לעזרה אין צורך להזכיר קרח כי מקל וחומר יודע הדבר וכמוהו מרכבות פרעה וחילו ולא הזכיר בשירה פרעה שטבע ובאמת טבע כי כן כתוב ונער פרעה וחילו והעד הנאמן כי קרח היה מהשרופים ולא יהיה כקרח וכעדתו:
 
 
-[AND FIFTY MEN.] The *heh* of *ha-chamishim* (the fifty) is to be read as if written twice.⁸⁷ (and…fifty men). Our text, which reads *ha-chamishim u-matayim*, should be read as if written, *ha-chamishim ve-ha-matayim* (and…the two hundred and fifty men). The latter is the correct grammatical construction. Hence I.E.’s comment. Some say that Korah was among the ones who were swallowed. They offer as proof, *And the earth opened her mouth, and swallowed them up together with Korah* (Num. 26:10). Others say that Korah was burned. They offer, *with Korah, when that company died; what time the fire devoured* (*Ibid*.) as proof. Our sages say that Korah was burned and swallowed.⁸⁸I believe that only the place of Dathan and Abiram split open,⁸⁹ for no other place is mentioned.⁹⁰ Korah was standing with his fire-pan with Aaron and the leaders of the congregation who were offering incense.⁹¹ *With Korah* (Num. 26:10) is not connected to *and swallowed them up* (*Ibid*.) but rather to *when that company died* (*Ibid*.). This is the way the aforementioned verse is to be interpreted. If someone should argue and say, “Why isn’t Korah mentioned among those who were burned?” the answer is: once Scripture mentions that Korah’s company, which came to his aid, was burned, it is not necessary to mention Korah. For we know this by arguing from a minor to a major premise.⁹² *Pharaoh’s chariots and his host hath He cast into the sea* (Ex. 15:4) is similar.⁹³ Moses does not mention in the song⁹⁴ is stated. that Pharaoh drowned. The truth is that Pharaoh drowned, for Scripture explicitly states, *But overthrew Pharaoh and his host in the Red Sea* (Ps. 136:15). The verse *that he fare not as Korah, and as his company* (Num. 17:5) is proof that Korah was among those who were burned.⁹⁵
+[AND FIFTY MEN.] The *heh* of *ha-chamishim* (the fifty) is to be read as if written twice.⁸⁷ Some say that Korah was among the ones who were swallowed. They offer as proof, *And the earth opened her mouth, and swallowed them up together with Korah* (Num. 26:10). Others say that Korah was burned. They offer, *with Korah, when that company died; what time the fire devoured* (*Ibid*.) as proof. Our sages say that Korah was burned and swallowed.⁸⁸I believe that only the place of Dathan and Abiram split open,⁸⁹ for no other place is mentioned.⁹⁰ Korah was standing with his fire-pan with Aaron and the leaders of the congregation who were offering incense.⁹¹ *With Korah* (Num. 26:10) is not connected to *and swallowed them up* (*Ibid*.) but rather to *when that company died* (*Ibid*.). This is the way the aforementioned verse is to be interpreted. If someone should argue and say, “Why isn’t Korah mentioned among those who were burned?” the answer is: once Scripture mentions that Korah’s company, which came to his aid, was burned, it is not necessary to mention Korah. For we know this by arguing from a minor to a major premise.⁹² *Pharaoh’s chariots and his host hath He cast into the sea* (Ex. 15:4) is similar.⁹³ Moses does not mention in the song⁹⁴ that Pharaoh drowned. The truth is that Pharaoh drowned, for Scripture explicitly states, *But overthrew Pharaoh and his host in the Red Sea* (Ps. 136:15). The verse *that he fare not as Korah, and as his company* (Num. 17:5) is proof that Korah was among those who were burned.⁹⁵
 
 footnotes:
-⁸⁷ It is also to be placed in front of the word u-matayim
+⁸⁷ It is also to be placed in front of the word u-matayim (and…fifty men). Our text, which reads ha-chamishim u-matayim, should be read as if written, ha-chamishim ve-ha-matayim (and…the two hundred and fifty men). The latter is the correct grammatical construction. Hence I.E.’s comment.
 ⁸⁸ San. 110:a.
 ⁸⁹ Thus it was only Dathan and Abiram and their families who were swallowed by the ground.
 ⁹⁰ Scripture does not mention that any other place split open.
 ⁹¹ And were consumed by fire.
 ⁹² If Korah’s followers were burned, then Korah certainly was.
 ⁹³ In that by employing a similar argument, we learn from this verse that Pharaoh died.
-⁹⁴ The song of Moses wherein Pharaoh’s chariots and his host hath He cast into the sea
+⁹⁴ The song of Moses wherein Pharaoh’s chariots and his host hath He cast into the sea is stated.
 ⁹⁵ For the term company refers to the 250 men who were consumed by fire.
 
 
@@ -9441,10 +9439,10 @@ FOR THEY ARE BECOME HOLY. The fire-pans are holy because they [*Korah and his co
 **את מחתות החטאים.** פי' המחתות:
 
 
-EVEN THE FIRE-PANS OF THESE MEN WHO HAVE SINNED. This explains *the fire-pans* (v. 2).¹ in verse 2 refers to the fire-pans of *these men who have sinned*.
+EVEN THE FIRE-PANS OF THESE MEN WHO HAVE SINNED. This explains *the fire-pans* (v. 2).¹
 
 footnotes:
-¹ The fire-pans
+¹ The fire-pans in verse 2 refers to the fire-pans of these men who have sinned.
 
 
 ###### Ibn Ezra on Numbers 17:3:2
@@ -9455,10 +9453,10 @@ footnotes:
 **ועשו אותם.** האומנים:
 
 
-AND LET THEM BE MADE.² (literally, and they shall make them). The reference is to the workers.³
+AND LET THEM BE MADE.² The reference is to the workers.³
 
 footnotes:
-² Hebrew, ve-asu otam
+² Hebrew, ve-asu otam (literally, and they shall make them).
 ³ In other words, and they shall make them means and the workers shall make them.
 
 
@@ -9470,10 +9468,10 @@ footnotes:
 **רקועי פחים.** כמו וירקעו את פחי הזהב:
 
 
-BEATEN PLATES. Compare, *And they did beat* (ve-yerakke’u) *the gold into thin plates* (Ex. 39:3).⁴ (beaten) in our verse is similar in meaning to *va-yerakke’u* (and they did beat).
+BEATEN PLATES. Compare, *And they did beat* (ve-yerakke’u) *the gold into thin plates* (Ex. 39:3).⁴
 
 footnotes:
-⁴ In other words, the word reku’e
+⁴ In other words, the word reku’e (beaten) in our verse is similar in meaning to va-yerakke’u (and they did beat).
 
 
 ###### Ibn Ezra on Numbers 17:3:4
@@ -9484,10 +9482,10 @@ footnotes:
 ופי' **כי קדשו** כי הקריבום לפני ה':
 
 
-[FOR THEY ARE BECOME HOLY.] *Because they were offered before the Lord* explains *for they are become holy*.⁵ they are become holy. I.E. believes this should be interpreted as if written, for they are become holy *because* they were offered before the Lord.
+[FOR THEY ARE BECOME HOLY.] *Because they were offered before the Lord* explains *for they are become holy*.⁵
 
 footnotes:
-⁵ Our verse literally reads, because they were offered before the Lord and
+⁵ Our verse literally reads, because they were offered before the Lord and they are become holy. I.E. believes this should be interpreted as if written, for they are become holy because they were offered before the Lord.
 
 
 ###### Ibn Ezra on Numbers 17:3:5
@@ -9532,10 +9530,10 @@ footnotes:
 **כאשר דבר ה' ביד משה לו.** לאהרן וי"א כי לו שב אל קרח והוא רחוק בעיני:
 
 
-AS THE LORD SPOKE UNTO HIM BY THE HAND OF MOSES. *Unto him* (lo) refers to Aaron. Others say that *unto him* refers to Korah.⁸. 110a. However, I believe the latter to be farfetched.
+AS THE LORD SPOKE UNTO HIM BY THE HAND OF MOSES. *Unto him* (lo) refers to Aaron. Others say that *unto him* refers to Korah.⁸ However, I believe the latter to be farfetched.
 
 footnotes:
-⁸ See San
+⁸ See San. 110a.
 
 
 
@@ -9549,10 +9547,10 @@ footnotes:
 **ממחרת.** זה היום כי לעולם הוא סמוך:
 
 
-ON THE MORROW. Of this day, for *mochorat* (morrow) is always connected to the previous day.⁹ (morrow) can refer to a morrow in the far future.
+ON THE MORROW. Of this day, for *mochorat* (morrow) is always connected to the previous day.⁹
 
 footnotes:
-⁹ In other words, it always refers to the next morrow. I.E. comments thus, for the word machar
+⁹ In other words, it always refers to the next morrow. I.E. comments thus, for the word machar (morrow) can refer to a morrow in the far future.
 
 
 ###### Ibn Ezra on Numbers 17:6:2
@@ -9583,12 +9581,12 @@ footnotes:
 **בהקהל העדה.** כל קהלה ואחריה על היא למריבה:
 
 
-WHEN THE CONGREGATION WAS ASSEMBLED.¹⁴. Whenever the word *kehillah* (assembly)¹⁵. is followed by the word *al* (on),¹⁶ (when the congregation was assembled against Moses and against Aaron). The word *al* usually means on, not against. Hence I.E.’s comment. it refers to an assembly for the sake of quarreling.
+WHEN THE CONGREGATION WAS ASSEMBLED.¹⁴ Whenever the word *kehillah* (assembly)¹⁵ is followed by the word *al* (on),¹⁶ it refers to an assembly for the sake of quarreling.
 
 footnotes:
-¹⁴ Hebrew, be-hikkahel
-¹⁵ That is, a word from the root kof, heh, lamed
-¹⁶ As it does in our verse, which reads, be-hikkahel ha-edah al mosheh ve-al aaron
+¹⁴ Hebrew, be-hikkahel.
+¹⁵ That is, a word from the root kof, heh, lamed.
+¹⁶ As it does in our verse, which reads, be-hikkahel ha-edah al mosheh ve-al aaron (when the congregation was assembled against Moses and against Aaron). The word al usually means on, not against. Hence I.E.’s comment.
 
 
 
@@ -9616,10 +9614,10 @@ AND MOSES AND AARON CAME. Because they saw that God’s glory appeared.
 **הרמו.** שישבו במקום המרומם במחנה הלויה והוא האהל כאשר פירשתי במלת העלו:
 
 
-GET YOU UP. For they sat in the tabernacle, which was on the high ground in the camp of the Levites, as I explained in my comments on *Get you up* (Num. 16:24).¹⁷ (Get you up) as, remove yourself from the high place. He cites Num. 16:24, but he actually made his comments on 16:12.
+GET YOU UP. For they sat in the tabernacle, which was on the high ground in the camp of the Levites, as I explained in my comments on *Get you up* (Num. 16:24).¹⁷
 
 footnotes:
-¹⁷ I.E. apparently renders herommu
+¹⁷ I.E. apparently renders herommu (Get you up) as, remove yourself from the high place. He cites Num. 16:24, but he actually made his comments on 16:12.
 
 
 ###### Ibn Ezra on Numbers 17:10:2
@@ -9644,10 +9642,10 @@ AND THEY FELL UPON THEIR FACES. To pray.
 **את המחתה.** הידועה:
 
 
-TAKE THY FIRE-PAN. The reference is to a specific fire-pan.¹⁸ (fire-pan) has the definite article *ha* prefixed to it. The literal meaning of *kach et ha-machtah* is, take the fire-pan. According to I.E. *the fire-pan* in our verse means the specific fire-pan used to offer incense (Krinsky).
+TAKE THY FIRE-PAN. The reference is to a specific fire-pan.¹⁸
 
 footnotes:
-¹⁸ Hence the word machtah
+¹⁸ Hence the word machtah (fire-pan) has the definite article ha prefixed to it. The literal meaning of kach et ha-machtah is, take the fire-pan. According to I.E. the fire-pan in our verse means the specific fire-pan used to offer incense (Krinsky).
 
 
 ###### Ibn Ezra on Numbers 17:11:2
@@ -9658,10 +9656,10 @@ footnotes:
 **ושים קטרת.** ולא אמר הקטרת והמשכיל יבין:
 
 
-AND LAY INCENSE THEREON. Scripture does not say, and lay “the” incense on.¹⁹ (incense), it refers to another incense. The intelligent will understand.²⁰
+AND LAY INCENSE THEREON. Scripture does not say, and lay “the” incense on.¹⁹ The intelligent will understand.²⁰
 
 footnotes:
-¹⁹ “The” incense would refer to the incense usually burned in the tabernacle. Since the definite article is not prefaced to ketroret
+¹⁹ “The” incense would refer to the incense usually burned in the tabernacle. Since the definite article is not prefaced to ketroret (incense), it refers to another incense.
 ²⁰ The difference between the two types of incense. Some of the commentators on I.E. believe that he was of the opinion that the incense used by Moses to stop the plague had the power to clean the air of pollutants that caused the plague (Krinsky, Filwarg).
 
 
@@ -9673,13 +9671,13 @@ footnotes:
 **והולך.** לשון צווי כמו הושב את אביך ושרשו כמו הוליכי וטעמו הובילי כמו ילך עמך:
 
 
-AND CARRY. The word *holekh* (and carry) is an imperative.²¹ looks like a *kal* participle. In this case the word would mean goes or walks. However, the context negates such a rendering. Hence I.E.’s comment. It is similar to the word *hoshev* (make to dwell)²² imperative. in *make thy father…to dwell* (Gen. 47:6). *Holekh* comes from the same root as *helikhi* (take away) (Ex. 2:9).²³. It means bring,²⁴ means: and bring (and carry) the fire-pan quickly to the congregation. the idea being it²⁵ should go with you.
+AND CARRY. The word *holekh* (and carry) is an imperative.²¹ It is similar to the word *hoshev* (make to dwell)²² in *make thy father…to dwell* (Gen. 47:6). *Holekh* comes from the same root as *helikhi* (take away) (Ex. 2:9).²³ It means bring,²⁴ the idea being it²⁵ should go with you.
 
 footnotes:
-²¹ In the hifil. Holekh
-²² A hifil
-²³ Its root is yod, lamed, kaf
-²⁴ Ve-holekh meherah el ha-edah
+²¹ In the hifil. Holekh looks like a kal participle. In this case the word would mean goes or walks. However, the context negates such a rendering. Hence I.E.’s comment.
+²² A hifil imperative.
+²³ Its root is yod, lamed, kaf.
+²⁴ Ve-holekh meherah el ha-edah means: and bring (and carry) the fire-pan quickly to the congregation.
 ²⁵ The incense-bearing fire-pan.
 
 
@@ -9694,11 +9692,11 @@ footnotes:
 וטעם **וישב אהרן.** דבק עם הפרשה הבאה ואם נפסקה וכבר הראיתיך רבות כהנה וכהנה וכאשר שב אהרן ונעצרה המגפה דבר השם:
 
 
-[AND AARON RETURNED.] *And Aaron returned* is connected to the section that follows,²⁶ even though it is separated.²⁷, verse 16 starts a new section. I have already given you many such examples.²⁸ When Aaron returned and the plague was stayed, God spoke.²⁹
+[AND AARON RETURNED.] *And Aaron returned* is connected to the section that follows,²⁶ even though it is separated.²⁷ I have already given you many such examples.²⁸ When Aaron returned and the plague was stayed, God spoke.²⁹
 
 footnotes:
 ²⁶ Verse 15 is connected to verse 16.
-²⁷ According to the masorah
+²⁷ According to the masorah, verse 16 starts a new section.
 ²⁸ Where verses that are in different section are connected. See I.E. on Gen. 1:9.
 ²⁹ This is the meaning of verses 15 and 16.
 
@@ -9765,10 +9763,10 @@ footnotes:
 **אשר אועד לכם.** תמיד:
 
 
-WHERE I MEET WITH YOU. Permanently.³⁶).
+WHERE I MEET WITH YOU. Permanently.³⁶
 
 footnotes:
-³⁶ Scripture uses the future form (ivva’ed
+³⁶ Scripture uses the future form (ivva’ed).
 
 
 
@@ -9782,11 +9780,11 @@ footnotes:
 **והשכותי.** מפעלי הכפל כמו והתמותי (טמאתך) מגזרת וחמת המלך שככה וטעם **והשכותי.** כדרך בני אדם למצוא מנוחה ומטה לוי בתוך השנים עשר והנה יוסף במטה אחד:
 
 
-I WILL MAKE TO CEASE. The word *ve-hashikkoti* (I will make to cease) comes from a double root.³⁷. It is similar to the word *ve-hatimmoti*³⁸. Both words are *hifils*. (and I will consume) in *and I will consume thy filthiness from out of thee* (Ezek. 22:15). It is related to the word *shakhakhah* (assuaged) in *then was the king’s wrath assuaged* (Esth. 7:10).*Ve-hashikkoti* (I will make to cease) means I [God] will find rest.³⁹ Scripture employs human language.⁴⁰ The rod of Levi was among the twelve. Behold, the tribe of Joseph was represented by one rod.⁴¹
+I WILL MAKE TO CEASE. The word *ve-hashikkoti* (I will make to cease) comes from a double root.³⁷ It is similar to the word *ve-hatimmoti*³⁸ (and I will consume) in *and I will consume thy filthiness from out of thee* (Ezek. 22:15). It is related to the word *shakhakhah* (assuaged) in *then was the king’s wrath assuaged* (Esth. 7:10).*Ve-hashikkoti* (I will make to cease) means I [God] will find rest.³⁹ Scripture employs human language.⁴⁰ The rod of Levi was among the twelve. Behold, the tribe of Joseph was represented by one rod.⁴¹
 
 footnotes:
-³⁷ Its root is shin, kaf, kaf
-³⁸ From the root tav, mem, mem
+³⁷ Its root is shin, kaf, kaf.
+³⁸ From the root tav, mem, mem. Both words are hifils.
 ³⁹ According to I.E. our clause reads: I will find rest from the murmuring of the children of Israel.
 ⁴⁰ When a person is greatly bothered he says, I seek rest from those who trouble me.
 ⁴¹ The tribe of Joseph was divided into Manasseh and Ephraim. These are usually counted as two separate tribes. However, here they are not. Otherwise there would have been thirteen rods.
@@ -9916,12 +9914,12 @@ THE INIQUITY OF YOUR PRIESTHOOD. If you do not keep the laws of the priesthood, 
 **שבט אביך.** הוא לוי וחז"ל פירשוהו כמשמעו ולפי דעתי מה שפירשתיו כאילו אמר מטה לוי שהוא שבט אביך:
 
 
-THE TRIBE OF THY FATHER. The reference is to Levi.³ is to be understood as the tribe of Levi, the tribe of your patriarch Levi. Our sages say that *the tribe of thy father* is to be taken at face value.⁴ However, I believe that it is to be explained in keeping with my earlier interpretation. Our verse is to be read as if written, the tribe of Levi which is the tribe of your father.⁵ is to be read as if written, *matteh levi she-hu shevet avikha*.
+THE TRIBE OF THY FATHER. The reference is to Levi.³ Our sages say that *the tribe of thy father* is to be taken at face value.⁴ However, I believe that it is to be explained in keeping with my earlier interpretation. Our verse is to be read as if written, the tribe of Levi which is the tribe of your father.⁵
 
 footnotes:
-³ In other words, the tribe of Levi, the tribe of thy father
+³ In other words, the tribe of Levi, the tribe of thy father is to be understood as the tribe of Levi, the tribe of your patriarch Levi.
 ⁴ The reference being to Amram.
-⁵ Matteh levi shevet avikha
+⁵ Matteh levi shevet avikha is to be read as if written, matteh levi she-hu shevet avikha.
 
 
 ###### Ibn Ezra on Numbers 18:2:2
@@ -9932,10 +9930,10 @@ footnotes:
 **וילוו.** כמו ונספחו וכן ילוה אישי והנה הלוים נלוים בשמם:
 
 
-THAT THEY MAY BE JOINED. The meaning of *ve-yillavu* is similar to *ve-nispechu* (and they shall join) (Is. 14:1). So too the word *yillaveh* (be joined) in *Now this time will my husband be joined* (Gen. 29:34). Look, the Levites are joined by their names.⁶. Their name indicates that they have joined Aaron. Some editions read, *ke-shemam*. In this case I.E. reads: The Levites are joined [to Aaron] as their names [indicate].
+THAT THEY MAY BE JOINED. The meaning of *ve-yillavu* is similar to *ve-nispechu* (and they shall join) (Is. 14:1). So too the word *yillaveh* (be joined) in *Now this time will my husband be joined* (Gen. 29:34). Look, the Levites are joined by their names.⁶
 
 footnotes:
-⁶ Hebrew, bi-shemam
+⁶ Hebrew, bi-shemam. Their name indicates that they have joined Aaron. Some editions read, ke-shemam. In this case I.E. reads: The Levites are joined [to Aaron] as their names [indicate].
 
 
 ###### Ibn Ezra on Numbers 18:2:3
@@ -9960,11 +9958,11 @@ THOU AND THY SONS WITH THEE. You and your sons, and not the Levites, shall abide
 **גם הם גם אתם.** דרך המקרא כן כמו משל בנו גם אתה גם בנך והטעם כי זה כמו זה:
 
 
-NEITHER THEY, NOR YE.⁷ (literally, also they, also you). It is the way of Scripture to speak in this manner.⁸). Compare, *Rule thou over us, also you, also thy son*⁹ (Jud. 8:22). That means this one is like this one.¹⁰
+NEITHER THEY, NOR YE.⁷ It is the way of Scripture to speak in this manner.⁸ Compare, *Rule thou over us, also you, also thy son*⁹ (Jud. 8:22). That means this one is like this one.¹⁰
 
 footnotes:
-⁷ Hebrew, gam hem, gam attem
-⁸ To say also…also… (gam… gam…
+⁷ Hebrew, gam hem, gam attem (literally, also they, also you).
+⁸ To say also…also… (gam… gam…).
 ⁹ Translated literally.
 ¹⁰ In other words, the same law applies to them and to you.
 
@@ -9994,10 +9992,10 @@ footnotes:
 **עבודת מתנה.** והזר מהכהנים אפי' לוי ועולת שמואל שהוא לוי איננה טענה כי היא היתה הוראת שעה כמעשה גדעון:
 
 
-AS A SERVICE OF GIFT. And someone who is a common man in regard to the priesthood even if he be a Levite [shall be put to death]. The burnt offering of Samuel, who was a Levi, is no argument¹¹ may offer a burnt offering, for Samuel offered a burnt offering. See I Sam. 7:9. for it was a temporary ruling, as was the case of Gideon.¹²
+AS A SERVICE OF GIFT. And someone who is a common man in regard to the priesthood even if he be a Levite [shall be put to death]. The burnt offering of Samuel, who was a Levi, is no argument¹¹ for it was a temporary ruling, as was the case of Gideon.¹²
 
 footnotes:
-¹¹ That a person who is not a kohen
+¹¹ That a person who is not a kohen may offer a burnt offering, for Samuel offered a burnt offering. See I Sam. 7:9.
 ¹² Gideon, who was from the tribe of Manasseh, was commanded by God’s angel to personally offer a burnt offering. See Jud. 6:26.
 
 
@@ -10012,11 +10010,11 @@ footnotes:
 **למשחה.** פירשתיו:
 
 
-FOR A CONSECRATED PORTION.¹³. I have already explained this.¹⁴ means for greatness.
+FOR A CONSECRATED PORTION.¹³ I have already explained this.¹⁴
 
 footnotes:
-¹³ Hebrew, le-moshchah
-¹⁴ According to one of I.E.’s interpretations in Lev. 7:35, the word le-moshchah
+¹³ Hebrew, le-moshchah.
+¹⁴ According to one of I.E.’s interpretations in Lev. 7:35, the word le-moshchah means for greatness.
 
 
 
@@ -10044,13 +10042,13 @@ footnotes:
 **מן האש.** כל מה שיקדישו ממנו כי אשה כמו אש והה"א נוסף:
 
 
-RESERVED FROM THE FIRE.¹⁶. Of all that they sanctify,¹⁷ for *isheh* (fire-offering)¹⁸ and *esh* (fire) mean the same,¹⁹ (esh) means reserved from the fire offerings. the *heh* of *isheh* being superfluous.
+RESERVED FROM THE FIRE.¹⁶ Of all that they sanctify,¹⁷ for *isheh* (fire-offering)¹⁸ and *esh* (fire) mean the same,¹⁹ the *heh* of *isheh* being superfluous.
 
 footnotes:
-¹⁶ Hebrew, esh
+¹⁶ Hebrew, esh.
 ¹⁷ That they offer on the altar.
 ¹⁸ A common term for a sacrifice.
-¹⁹ Thus reserved from the fire
+¹⁹ Thus reserved from the fire (esh) means reserved from the fire offerings.
 
 
 ###### Ibn Ezra on Numbers 18:9:3
@@ -10061,12 +10059,12 @@ footnotes:
 **לכל מנחתם.** אחר אשר יקדיש האזכרה ממנה ואמורי החטאת והאשם:
 
 
-AND EVERY MEAL-OFFERING OF THEIRS. After they sanctify the memorial part thereof.²⁰. The latter refers to the portion of the meal offering offered on the altar. See Lev. 2:2. [AND EVERY SIN-OFFERING OF THEIRS, AND EVERY GUILT-OFFERING OF THEIRS.] After they offer the designated organs of the sin offering and the guilt offering.²¹ WHICH THEY MAY RENDER²² (literally, which they return).
+AND EVERY MEAL-OFFERING OF THEIRS. After they sanctify the memorial part thereof.²⁰ [AND EVERY SIN-OFFERING OF THEIRS, AND EVERY GUILT-OFFERING OF THEIRS.] After they offer the designated organs of the sin offering and the guilt offering.²¹ WHICH THEY MAY RENDER²²
 
 footnotes:
-²⁰ Hebrew, azkarah
+²⁰ Hebrew, azkarah. The latter refers to the portion of the meal offering offered on the altar. See Lev. 2:2.
 ²¹ On the altar.
-²² Hebrew, yashivu
+²² Hebrew, yashivu (literally, which they return).
 
 
 ###### Ibn Ezra on Numbers 18:9:4
@@ -10077,11 +10075,11 @@ footnotes:
 **אשר ישיבו לי.** פי' כי תמעול מעל והנה המנחה והחטאת ואשם קדש קדשים כנגד השלמים:
 
 
-UNTO ME. The reference is to a trespass.²³). See Lev. 5:15. Now the meal offering, the sin offering, and the guilt offering are holier than the peace offerings.²⁴), are mentioned in our verse, which speaks of the more holy sacrifices.
+UNTO ME. The reference is to a trespass.²³ Now the meal offering, the sin offering, and the guilt offering are holier than the peace offerings.²⁴
 
 footnotes:
-²³ Money paid in restitution for the unauthorized use of sacred property (me’ilah
-²⁴ Thus they, not the peace offerings (shelamim
+²³ Money paid in restitution for the unauthorized use of sacred property (me’ilah). See Lev. 5:15.
+²⁴ Thus they, not the peace offerings (shelamim), are mentioned in our verse, which speaks of the more holy sacrifices.
 
 
 
@@ -10112,13 +10110,13 @@ footnotes:
 **מתנם.** בחסרון תי"ו כמו הולך (נ"א עובר) בשוק אצל פנה שהוא פנתה או הם שני משקלים:
 
 
-THEIR GIFT. A *tav* is missing in the word *mattanam* (their gift).²⁶. Thus the word for *their gift* should be *mattanatam* rather than *mattanam*. *Mattanam* is similar to the word *pinnah* (corner), which has the meaning of *pinnatah* (her corner) in *Passing*²⁷. Some texts have *holekhat* (going). However, Prov. 7:8 reads *over*. *through the street near her corner* (Prov. 7:8).²⁸ is analogous to *mattanam* in that it is a feminine noun, but it is connected to the pronominal suffix as if it were masculine. On the other hand, we may be dealing with two forms.²⁹ and *mattnah*). *Mattanam* is the word *mattan* plus the pronominal suffix.
+THEIR GIFT. A *tav* is missing in the word *mattanam* (their gift).²⁶ *Mattanam* is similar to the word *pinnah* (corner), which has the meaning of *pinnatah* (her corner) in *Passing*²⁷ *through the street near her corner* (Prov. 7:8).²⁸ On the other hand, we may be dealing with two forms.²⁹
 
 footnotes:
-²⁶ The usual Hebrew word for gift is mattanah
-²⁷ Reading over
-²⁸ In other words, pinnah
-²⁹ For the word gift (mattan
+²⁶ The usual Hebrew word for gift is mattanah. Thus the word for their gift should be mattanatam rather than mattanam.
+²⁷ Reading over. Some texts have holekhat (going). However, Prov. 7:8 reads over.
+²⁸ In other words, pinnah is analogous to mattanam in that it is a feminine noun, but it is connected to the pronominal suffix as if it were masculine.
+²⁹ For the word gift (mattan and mattnah). Mattanam is the word mattan plus the pronominal suffix.
 
 
 
@@ -10132,11 +10130,11 @@ footnotes:
 **חלב יצהר.** הנכבד והמוטב שהוא הקצף כי יצהר מענין צהור ושרשו צהר והוא חלב שמן זית:
 
 
-ALL THE BEST OF THE OIL. *Chelev* (the best) means the most precious, the best. The reference is to the cream of the oil,³⁰ for the word *yitzhar* (oil) means light.³¹. Others read *nahor*. Both mean light. Its root is *tzadi, heh, resh*.³² The reference is to the fat of the olive oil.
+ALL THE BEST OF THE OIL. *Chelev* (the best) means the most precious, the best. The reference is to the cream of the oil,³⁰ for the word *yitzhar* (oil) means light.³¹ Its root is *tzadi, heh, resh*.³² The reference is to the fat of the olive oil.
 
 footnotes:
 ³⁰ The top of the oil.
-³¹ Hebrew, tzahor
+³¹ Hebrew, tzahor. Others read nahor. Both mean light.
 ³² The same root as the one for light.
 
 
@@ -10165,12 +10163,12 @@ footnotes:
 וטעם **כל טהור בביתך יאכלנו.** להזהיר על אלה החלבים כי כל טהור בביתך יאכל אותו על חזה התנופה ועל שוק התרומה ומה שיחרים הישראלי שלא יאכלנו כי הוא לשם ואתה תאכלנו:
 
 
-[EVERY ONE THAT IS CLEAN IN THY HOUSE MAY EAT THEREOF.] This verse warns that only the clean in your house may eat of fat things³⁴ and of the breast of waving³⁵ and the thigh of heaving³⁶. and also everything dedicated³⁷ by an Israelite. The Israelite shall not eat of the latter, for it belongs to God. You [the *kohen*] may eat of it.
+[EVERY ONE THAT IS CLEAN IN THY HOUSE MAY EAT THEREOF.] This verse warns that only the clean in your house may eat of fat things³⁴ and of the breast of waving³⁵ and the thigh of heaving³⁶ and also everything dedicated³⁷ by an Israelite. The Israelite shall not eat of the latter, for it belongs to God. You [the *kohen*] may eat of it.
 
 footnotes:
 ³⁴ Mentioned in verse 12.
 ³⁵ See Lev. 7:34.
-³⁶ Ibid
+³⁶ Ibid.
 ³⁷ Anything set aside for God.
 
 
@@ -10185,10 +10183,10 @@ footnotes:
 **אך פדה תפדה.** פירוש תקח פדיונו וכן בכור הבהמה הטמאה תפדה:
 
 
-SHALT THOU SURELY REDEEM. You shall accept the redemption money of the first-born. You shall similarly accept the redemption of the first-born of the unclean beast.³⁸.
+SHALT THOU SURELY REDEEM. You shall accept the redemption money of the first-born. You shall similarly accept the redemption of the first-born of the unclean beast.³⁸
 
 footnotes:
-³⁸ See Ex. 13:13 And every firstling of an ass thou shalt redeem with a lamb
+³⁸ See Ex. 13:13 And every firstling of an ass thou shalt redeem with a lamb.
 
 
 
@@ -10219,10 +10217,10 @@ footnotes:
 **לא תפדה כי קדש הם.** לא תקח פדיונם ורבים פירשו שפדה לישראל והפך זה כל הבכור שאמר תאכלנו והסימן לכהן מי שהוא חייב לאכלו:
 
 
-THOU SHALT NOT REDEEM. For *they are holy*. You shall not accept their redemption money. Many say that the word redeem⁴⁰ refers to the Israelite. He shall not buy back the animal from the *kohen*. See Filwarg and Weiser. refers to the Israelites. However,⁴¹ the reverse is true for the word *tokhelunu* (thou shalt eat it) (Deut. 15:20), in which the prefix thou refers to the *kohen*, for *Thou shalt eat it* refers to the one who is obligated to eat it.
+THOU SHALT NOT REDEEM. For *they are holy*. You shall not accept their redemption money. Many say that the word redeem⁴⁰ refers to the Israelites. However,⁴¹ the reverse is true for the word *tokhelunu* (thou shalt eat it) (Deut. 15:20), in which the prefix thou refers to the *kohen*, for *Thou shalt eat it* refers to the one who is obligated to eat it.
 
 footnotes:
-⁴⁰ That is, the statement thou shalt not redeem
+⁴⁰ That is, the statement thou shalt not redeem refers to the Israelite. He shall not buy back the animal from the kohen. See Filwarg and Weiser.
 ⁴¹ This is either a continuation of the previous opinion or I.E.’s comment upon it.
 
 
@@ -10237,12 +10235,12 @@ footnotes:
 **ברית מלח.** ברית כרותה מגזירת ארץ פרי למלחה ומקום המלח כמו נכרת שלא יעלה בו צמח כלל וכן גפרית ומלח:
 
 
-COVENANT OF SALT. A “cut covenant.”⁴² The word *melach* (salt) is related to the word *melechah* (salt)⁴³ in *A fruitful land turned into salt* (Ps. 107:34). A salted place is said to be cut off, for nothing grows there. Compare, *brimstone, and salt*⁴⁴. (Deut. 29:22).
+COVENANT OF SALT. A “cut covenant.”⁴² The word *melach* (salt) is related to the word *melechah* (salt)⁴³ in *A fruitful land turned into salt* (Ps. 107:34). A salted place is said to be cut off, for nothing grows there. Compare, *brimstone, and salt*⁴⁴ (Deut. 29:22).
 
 footnotes:
 ⁴² The Biblical term for making a covenant is, to cut a covenant. Hence I.E.’s note that a salt covenant is a variant of a cut covenant.
 ⁴³ In that both words have the meaning of cut.
-⁴⁴ The verse reads: brimstone, and salt, and a burning, that it is not sown, nor beareth, nor any grass groweth
+⁴⁴ The verse reads: brimstone, and salt, and a burning, that it is not sown, nor beareth, nor any grass groweth.
 
 
 
@@ -10287,12 +10285,12 @@ footnotes:
 **ועבד הלוי הוא.** בעצמו ויש אומרים כי הוא פעול ואיננו נכון כי את עבודת אהל מועד הוא הפעול:
 
 
-BUT THE LEVITES ALONE SHALL DO THE SERVICE.⁴⁶) shall do the service of the tent of meeting. Hence the interpretations which follow. The word *hu* means himself. Others say that *hu* is the object.⁴⁷ as it. It maintains that *But the Levites he* (hu) *shall do the service of the tent of meeting* should be interpreted: But the Levites shall do the service of it (*hu*), namely, the tent of meeting (Weiser). Filwarg claims that *hu* refers to the *kohen*. In this case, *But the Levites he* (hu) *shall do the service of the tent of meeting* should be interpreted: But the Levites shall do the service of him (the *kohen*) and of the tent of meeting. However, this is incorrect, for the service of the tent of meeting is the object.⁴⁸ (shall do the service).
+BUT THE LEVITES ALONE SHALL DO THE SERVICE.⁴⁶ The word *hu* means himself. Others say that *hu* is the object.⁴⁷ However, this is incorrect, for the service of the tent of meeting is the object.⁴⁸
 
 footnotes:
-⁴⁶ Our clause literally reads, But the Levites he (hu
-⁴⁷ This interpretation renders hu
-⁴⁸ Of ve-avad
+⁴⁶ Our clause literally reads, But the Levites he (hu) shall do the service of the tent of meeting. Hence the interpretations which follow.
+⁴⁷ This interpretation renders hu as it. It maintains that But the Levites he (hu) shall do the service of the tent of meeting should be interpreted: But the Levites shall do the service of it (hu), namely, the tent of meeting (Weiser). Filwarg claims that hu refers to the kohen. In this case, But the Levites he (hu) shall do the service of the tent of meeting should be interpreted: But the Levites shall do the service of him (the kohen) and of the tent of meeting.
+⁴⁸ Of ve-avad (shall do the service).
 
 
 ###### Ibn Ezra on Numbers 18:23:2
@@ -10334,10 +10332,10 @@ footnotes:
 **וכמלאה.** פירשתיו:
 
 
-AND AS THE FULNESS. I have already explained the meaning of the word *mele’ah* (fullness).⁵⁰ as referring to wine.
+AND AS THE FULNESS. I have already explained the meaning of the word *mele’ah* (fullness).⁵⁰
 
 footnotes:
-⁵⁰ See I.E. on Ex. 22:25, where he explains mele’ah
+⁵⁰ See I.E. on Ex. 22:25, where he explains mele’ah as referring to wine.
 
 
 
@@ -10351,10 +10349,10 @@ footnotes:
 **מכל חלבו.** מהטוב שבו וכן ואכלו את חלב הארץ:
 
 
-OF ALL THE BEST THEREOF.⁵¹). Hence I.E.’s explanation. The meaning of *mi-kol chelbo* is, of all the best thereof. *And ye shall eat the fat* (chelev) *of the land* (Gen. 45:18) is similar.⁵²
+OF ALL THE BEST THEREOF.⁵¹ The meaning of *mi-kol chelbo* is, of all the best thereof. *And ye shall eat the fat* (chelev) *of the land* (Gen. 45:18) is similar.⁵²
 
 footnotes:
-⁵¹ Literally, of all the fat thereof (chelbo
+⁵¹ Literally, of all the fat thereof (chelbo). Hence I.E.’s explanation.
 ⁵² Its meaning is, And you shall eat of the best of the land.
 
 
@@ -10366,10 +10364,10 @@ footnotes:
 **את מקדשו.** כי המעשר הוא הקדש:
 
 
-EVEN THE HALLOWED PART THEREOF. For the tenth part thereof is the holy part.⁵³ refers to its tithe.
+EVEN THE HALLOWED PART THEREOF. For the tenth part thereof is the holy part.⁵³
 
 footnotes:
-⁵³ Thus the hallowed part thereof
+⁵³ Thus the hallowed part thereof refers to its tithe.
 
 
 
@@ -10383,7 +10381,7 @@ footnotes:
 וטעם **בהרימכם את חלבו.** וכבר הזכיר הכתוב זה לדבק אחריו ואכלתם אותו והטעם שהוא אסור לכם לאכול ממנו עד שתרימו חלבו ממנו ואחר שיחשב לכם אז תאכלוהו בכל מקום טהור:
 
 
-[WHEN YE SET APART THE BEST THEREOF.] This has already been mentioned by Scripture.⁵⁴ It is repeated in order to connect it to that which follows. Its meaning is, you⁵⁵ are prohibited to eat of it⁵⁶ until you set apart the best thereof,⁵⁷ and afterwards it⁵⁸ shall be counted [as the grain of the threshing floor] and you⁵⁹ may eat it in every clean place.⁶⁰ as in every clean place. However, according to the *halakha* the Levite may eat the remaining tithe even in a cemetery. See Rashi.
+[WHEN YE SET APART THE BEST THEREOF.] This has already been mentioned by Scripture.⁵⁴ It is repeated in order to connect it to that which follows. Its meaning is, you⁵⁵ are prohibited to eat of it⁵⁶ until you set apart the best thereof,⁵⁷ and afterwards it⁵⁸ shall be counted [as the grain of the threshing floor] and you⁵⁹ may eat it in every clean place.⁶⁰
 
 footnotes:
 ⁵⁴ In the previous verse.
@@ -10392,7 +10390,7 @@ footnotes:
 ⁵⁷ A tenth thereof.
 ⁵⁸ The remainder.
 ⁵⁹ The Levites.
-⁶⁰ I.E. interprets every place
+⁶⁰ I.E. interprets every place as in every clean place. However, according to the halakha the Levite may eat the remaining tithe even in a cemetery. See Rashi.
 
 
 
@@ -10406,12 +10404,12 @@ footnotes:
 **ולא תשאו עליו חטא.** טעמו כאשר תרימו לא תשאו עליו חטא ובתתכם מקדשו ממנו יהיו קדשי בני ישראל שמורים ואם לא תעשו כן תשאו חטא שעברתם על המצוה וחללתם קדשי בני ישראל בעבור שאכלתם אתם מקדשו:
 
 
-AND YE SHALL BEAR NO SIN BY REASON OF IT. This means when you set apart the best of it⁶¹ you shall bear no sin through it.⁶² Furthermore, when you give the hallowed part thereof,⁶³. the sacred donations of the children of Israel will be preserved.⁶⁴ However, if you do not offer to tithe, then you will bear a sin, for you will have trespassed the commandment and profaned the holy things of the children of Israel because you ate its holy part.
+AND YE SHALL BEAR NO SIN BY REASON OF IT. This means when you set apart the best of it⁶¹ you shall bear no sin through it.⁶² Furthermore, when you give the hallowed part thereof,⁶³ the sacred donations of the children of Israel will be preserved.⁶⁴ However, if you do not offer to tithe, then you will bear a sin, for you will have trespassed the commandment and profaned the holy things of the children of Israel because you ate its holy part.
 
 footnotes:
 ⁶¹ A tenth of the tithe.
 ⁶² By not tithing (Rashi).
-⁶³ To the kohen
+⁶³ To the kohen.
 ⁶⁴ The tithes which the children of Israel gave to the Levites will not be desecrated.
 
 
@@ -10429,13 +10427,13 @@ footnotes:
 **זאת חקת.** גם זאת הפרשה במדבר סיני נאמרה כאשר צוה השם וישלחו מן המחנה ובפסח היו טמאי מתים. ונסמכה זאת הפרשה בעבור שהיא לכהן:
 
 
-THIS IS THE STATUTE. This chapter was also¹ stated at Sinai. It was given when God commanded *that they put out of the camp…whosoever is unclean by the dead* (Num. 5:2). There were also people who were unclean by coming into contact with a dead body when Passover² arrived (Num. 9:6). This chapter is placed here³ because it relates to the *kohen*.⁴ played a major role in the ritual of the red heifer.
+THIS IS THE STATUTE. This chapter was also¹ stated at Sinai. It was given when God commanded *that they put out of the camp…whosoever is unclean by the dead* (Num. 5:2). There were also people who were unclean by coming into contact with a dead body when Passover² arrived (Num. 9:6). This chapter is placed here³ because it relates to the *kohen*.⁴
 
 footnotes:
 ¹ Like the incident of Korah. See I.E. on Num 16:1.
 ² Celebrated by Israel in the second year after the Exodus.
 ³ Following the laws dealing with the tithes.
-⁴ The kohen
+⁴ The kohen played a major role in the ritual of the red heifer.
 
 
 ###### Ibn Ezra on Numbers 19:2:2
@@ -10446,10 +10444,10 @@ footnotes:
 **פרה אדמה תמימה.** שלא תהיה קטנה. אמר הגאון כי מי נדה כמו הדבש שיזיק לבעל המרה האדומה ויועיל לבעל הלחה ואין צורך:
 
 
-A RED HEIFER, FAULTLESS. The heifer is not to be small.⁵ (cow), not of an *eglah* (heifer). The Gaon⁶ says that *the water of sprinkling* (v. 13)⁷ is similar to honey, which is injurious to the one who has red bile⁸ but stimulates the one who has phlegm.⁹ However, there is no need for this interpretation.
+A RED HEIFER, FAULTLESS. The heifer is not to be small.⁵ The Gaon⁶ says that *the water of sprinkling* (v. 13)⁷ is similar to honey, which is injurious to the one who has red bile⁸ but stimulates the one who has phlegm.⁹ However, there is no need for this interpretation.
 
 footnotes:
-⁵ For the Bible speaks of a parah
+⁵ For the Bible speaks of a parah (cow), not of an eglah (heifer).
 ⁶ Rabbi Saadiah Gaon.
 ⁷ Which cleansed the unclean but made the clean unclean.
 ⁸ In medieval medicine red bile was believed to cause a volatile nature. See I.E. on Ex. 23:25 (Vol. 2, p. 516).
@@ -10467,10 +10465,10 @@ footnotes:
 **והוציא אותה.** המוציא או בצווי וכן ושחט כי הוא לא ישחטנה והעד לפניו:
 
 
-AND SHE SHALL BE BROUGHT FORTH. Someone shall bring her forth.¹⁰ is: and he shall bring her forth. However, since Eleazar did not actually slaughter the cow, I.E. believes that he did not bring it out. Hence his comment. Or it means he shall have her brought forth by his command.¹¹ The same applies to *ve-shachat* (and she shall be slain),¹² for Eleazar did not slaughter the heifer. The word *le-fanav* (before his face) proves the latter.¹³
+AND SHE SHALL BE BROUGHT FORTH. Someone shall bring her forth.¹⁰ Or it means he shall have her brought forth by his command.¹¹ The same applies to *ve-shachat* (and she shall be slain),¹² for Eleazar did not slaughter the heifer. The word *le-fanav* (before his face) proves the latter.¹³
 
 footnotes:
-¹⁰ The literal meaning of ve-hotzi otah
+¹⁰ The literal meaning of ve-hotzi otah is: and he shall bring her forth. However, since Eleazar did not actually slaughter the cow, I.E. believes that he did not bring it out. Hence his comment.
 ¹¹ In other words, it means he shall command that it be brought out.
 ¹² Which literally means: and he shall slaughter it.
 ¹³ If Eleazar did the slaughtering, then what point would there be for Scripture to say “and he [Eleazar] shall slaughter it before his [Eleazar’s] face.”
@@ -10487,10 +10485,10 @@ footnotes:
 **ושרף את הפרה.** השורף והעד לעיניו:
 
 
-AND THE HEIFER SHALL BE BURNT IN HIS SIGHT. *Ve-saraf et ha-parah* (and the heifer shall be burnt)¹⁴ is: and he shall burn the cow. is to be rendered, and someone shall burn the heifer. The term *le’enav* (in his sight)¹⁵ proves the latter interpretation.
+AND THE HEIFER SHALL BE BURNT IN HIS SIGHT. *Ve-saraf et ha-parah* (and the heifer shall be burnt)¹⁴ is to be rendered, and someone shall burn the heifer. The term *le’enav* (in his sight)¹⁵ proves the latter interpretation.
 
 footnotes:
-¹⁴ The literal meaning of ve-saraf et ha-parah
+¹⁴ The literal meaning of ve-saraf et ha-parah is: and he shall burn the cow.
 ¹⁵ Eleazar’s sight.
 
 
@@ -10523,10 +10521,10 @@ footnotes:
 **וכבס בגדיו.** הכהן השורף:
 
 
-THEN THE PRIEST SHALL WASH HIS CLOTHES. The *kohen* who burns it.¹⁸, the reference is to the cow. However, in view of the fact that the latter is stated in the next verse, some say that the reference is to the cedar. See Filwarg and Krinsky.
+THEN THE PRIEST SHALL WASH HIS CLOTHES. The *kohen* who burns it.¹⁸
 
 footnotes:
-¹⁸ Prima facie
+¹⁸ Prima facie, the reference is to the cow. However, in view of the fact that the latter is stated in the next verse, some say that the reference is to the cedar. See Filwarg and Krinsky.
 
 
 ###### Ibn Ezra on Numbers 19:7:2
@@ -10537,11 +10535,11 @@ footnotes:
 **וטמא הכהן.** וכבר ישב טמא ויש אומרי' שיהיה טמא עד הערב שלא יאכל מן הקדשים:
 
 
-AND THE PRIEST SHALL BE UNCLEAN. The meaning of *ve-tame ha-kohen* (and the priest shall be unclean) is, and the *kohen* has already been unclean,¹⁹ has been made unclean by performing the ritual. According to this interpretation the *vav* prefixed to *ve-tame* means “and.” Hence the meaning of *ve-tame ha-kohen* is: and the *kohen* was unclean. or, as some say, the *kohen* shall be unclean.²⁰ is a future form meaning: and he shall be unclean. The *vav* is a conversive *vav*. *Until the even* refers to the eating of sacred food.
+AND THE PRIEST SHALL BE UNCLEAN. The meaning of *ve-tame ha-kohen* (and the priest shall be unclean) is, and the *kohen* has already been unclean,¹⁹ or, as some say, the *kohen* shall be unclean.²⁰ *Until the even* refers to the eating of sacred food.
 
 footnotes:
-¹⁹ The kohen
-²⁰ In this case ve-tame
+¹⁹ The kohen has been made unclean by performing the ritual. According to this interpretation the vav prefixed to ve-tame means “and.” Hence the meaning of ve-tame ha-kohen is: and the kohen was unclean.
+²⁰ In this case ve-tame is a future form meaning: and he shall be unclean. The vav is a conversive vav.
 
 
 
@@ -10555,10 +10553,10 @@ footnotes:
 **איש טהור.** איננו הכהן השורף:
 
 
-A MAN THAT IS CLEAN. The reference is not to the *kohen* who burns the cow.²¹ does this (Krinsky). According to the *Sifre* on this verse, any clean person, even if not a *kohen*, may gather the ashes of the red cow. However, I.E. seems to believe that this task was assigned to a *kohen*.
+A MAN THAT IS CLEAN. The reference is not to the *kohen* who burns the cow.²¹
 
 footnotes:
-²¹ Another kohen
+²¹ Another kohen does this (Krinsky). According to the Sifre on this verse, any clean person, even if not a kohen, may gather the ashes of the red cow. However, I.E. seems to believe that this task was assigned to a kohen.
 
 
 ###### Ibn Ezra on Numbers 19:9:2
@@ -10569,11 +10567,11 @@ footnotes:
 **למי נדה.** פירושו רחוק כמו מנדיכם:
 
 
-A WATER OF SPRINKLING. The meaning of *niddah* (sprinkling) is distance.²² (water of sprinkling) means the water of the distant, i.e., the water to be used to purify the distant. Compare, *me-naddekhem*²³ comes from the same root as *niddah*. When one hates another person, he keeps his distance from him. (that hate you) (Is. 66:5).
+A WATER OF SPRINKLING. The meaning of *niddah* (sprinkling) is distance.²² Compare, *me-naddekhem*²³ (that hate you) (Is. 66:5).
 
 footnotes:
-²² The person who is unclean is distanced from the sanctuary. Thus me-niddah
-²³ Me-naddekhem
+²² The person who is unclean is distanced from the sanctuary. Thus me-niddah (water of sprinkling) means the water of the distant, i.e., the water to be used to purify the distant.
+²³ Me-naddekhem comes from the same root as niddah. When one hates another person, he keeps his distance from him.
 
 
 
@@ -10640,11 +10638,11 @@ MAN’S…BODY. Not the body of an animal.
 **וטמא.** יהיה טמא והוא פועל עתיד כי הוי"ו השיבו ועל דעתי שהוא פועל עבר:
 
 
-SHALL BE UNCLEAN. The meaning of *ve-tame* is, shall be unclean. It is a future form, for the *vav* changes the verb²⁶, a third person perfect. from a perfect to an imperfect. However, I believe that *ve-tame* is in the past tense.²⁷ being conjunctive. Thus the meaning of *ve-tame* is: and he was unclean. The import of our verse thus is: and after being unclean for seven days he shall purify himself. See I.E. on verse 7 and the notes thereto.
+SHALL BE UNCLEAN. The meaning of *ve-tame* is, shall be unclean. It is a future form, for the *vav* changes the verb²⁶ from a perfect to an imperfect. However, I believe that *ve-tame* is in the past tense.²⁷
 
 footnotes:
-²⁶ Tame
-²⁷ Its vav
+²⁶ Tame, a third person perfect.
+²⁷ Its vav being conjunctive. Thus the meaning of ve-tame is: and he was unclean. The import of our verse thus is: and after being unclean for seven days he shall purify himself. See I.E. on verse 7 and the notes thereto.
 
 
 
@@ -10658,11 +10656,11 @@ footnotes:
 **יתחטא בו.** יסור חטאו בו או כמו תחטאני באזוב ואטהר וידוע כי בסוד החשבון השלישי כמו השביעי:
 
 
-THE SAME SHALL PURIFY HIMSELF THEREWITH. The meaning of *hu yitchate vo* (the same shall purify himself therewith) is, he shall remove his sin therewith.²⁸ means sin. Hence I.E.’s interpretation. On the other hand, the word *yitchate* (shall purify himself) is similar to the word *techatteni* (purge me) in *Purge me with hyssop, and I shall be clean* (Ps. 51:9).²⁹ means purify. Those who are acquainted with the secret of numbers know that the number three is like the number seven.³⁰
+THE SAME SHALL PURIFY HIMSELF THEREWITH. The meaning of *hu yitchate vo* (the same shall purify himself therewith) is, he shall remove his sin therewith.²⁸ On the other hand, the word *yitchate* (shall purify himself) is similar to the word *techatteni* (purge me) in *Purge me with hyssop, and I shall be clean* (Ps. 51:9).²⁹ Those who are acquainted with the secret of numbers know that the number three is like the number seven.³⁰
 
 footnotes:
-²⁸ That is, by undergoing this ritual he will remove the potentiality of entering the sanctuary in a state of impurity and thus sinning. The word chet
-²⁹ In other words, yitchatta
+²⁸ That is, by undergoing this ritual he will remove the potentiality of entering the sanctuary in a state of impurity and thus sinning. The word chet means sin. Hence I.E.’s interpretation.
+²⁹ In other words, yitchatta means purify.
 ³⁰ The number seven has mystical significance in that seven days make up a lunar quarter. The number three is close to half of the number 7. See I.E. on Gen. 34:25 and the notes thereto (Vol. 1, p. 330).
 
 
@@ -10691,10 +10689,10 @@ footnotes:
 **לא זורק עליו.** על המים:
 
 
-WAS NOT DASHED. The word *zorak* (dashed) refers to the water.³² is singular and *me* (water of) is plural.
+WAS NOT DASHED. The word *zorak* (dashed) refers to the water.³²
 
 footnotes:
-³² Even though zorak
+³² Even though zorak is singular and me (water of) is plural.
 
 
 ###### Ibn Ezra on Numbers 19:13:3
@@ -10753,10 +10751,10 @@ footnotes:
 **צמיד פתיל.** שנים פתילים:
 
 
-COVERING CLOSE-BOUND. Two coverings.³⁶ (close bound). According to I.E. each one of these terms refers to a covering. The *tzamid* goes over the opening, while the petil goes round about the above covering and the rim of the utensil (Krinsky). Others claim that I.E. believes that the cover is made of two parts. See Krinsky, Filwarg, and Weiser.
+COVERING CLOSE-BOUND. Two coverings.³⁶
 
 footnotes:
-³⁶ Scripture reads, tzamid, petil
+³⁶ Scripture reads, tzamid, petil (close bound). According to I.E. each one of these terms refers to a covering. The tzamid goes over the opening, while the petil goes round about the above covering and the rim of the utensil (Krinsky). Others claim that I.E. believes that the cover is made of two parts. See Krinsky, Filwarg, and Weiser.
 
 
 
@@ -10784,10 +10782,10 @@ OR A GRAVE. Of a human being.
 ו. **לקחו לטמא.** הנה פירוש איך יתחטא:
 
 
-AND FOR THE UNCLEAN THEY SHALL TAKE. See, Scripture explains how one who comes into contact with the dead shall purge himself.³⁷. However, it did not describe the procedure. Now it does.
+AND FOR THE UNCLEAN THEY SHALL TAKE. See, Scripture explains how one who comes into contact with the dead shall purge himself.³⁷
 
 footnotes:
-³⁷ Earlier, in verse 12, Scripture had said, the same shall purify himself therewith
+³⁷ Earlier, in verse 12, Scripture had said, the same shall purify himself therewith. However, it did not describe the procedure. Now it does.
 
 
 
@@ -10801,10 +10799,10 @@ footnotes:
 **איש טהור.** והקרוב להיותו כהן:
 
 
-A CLEAN PERSON. The reference is most probably to a *kohen*.³⁸ are acquainted with the laws of purification.
+A CLEAN PERSON. The reference is most probably to a *kohen*.³⁸
 
 footnotes:
-³⁸ For kohanim
+³⁸ For kohanim are acquainted with the laws of purification.
 
 
 
@@ -10892,10 +10890,10 @@ footnotes:
 וטעם **ויבאו בני ישראל כל העדה.** בעבור שמתו דור המדבר ועתה באו הבאים אל ארץ כנען:
 
 
-[AND THE CHILDREN OF ISRAEL, EVEN THE WHOLE CONGREGATION, CAME.] Scripture states this because the generation that left Egypt died in the wilderness and they who were entering Canaan came to the desert of Zin.³ appears to be unnecessary. I.E. says that it refers to those about to enter Canaan. They are now the complete congregation, for none of them need die in the wilderness. Rashi comments similarly.
+[AND THE CHILDREN OF ISRAEL, EVEN THE WHOLE CONGREGATION, CAME.] Scripture states this because the generation that left Egypt died in the wilderness and they who were entering Canaan came to the desert of Zin.³
 
 footnotes:
-³ The phrase even the whole congregation
+³ The phrase even the whole congregation appears to be unnecessary. I.E. says that it refers to those about to enter Canaan. They are now the complete congregation, for none of them need die in the wilderness. Rashi comments similarly.
 
 
 ###### Ibn Ezra on Numbers 20:1:3
@@ -10906,11 +10904,11 @@ footnotes:
 **וישב העם בקדש.** בעבור שישבו שם ימים רבים כי כן כתיב:
 
 
-AND THE PEOPLE ABODE IN KADESH. For they dwelt there for many days.⁴, because they dwelt there for many days. The latter is clearly stated in Scripture.⁵.
+AND THE PEOPLE ABODE IN KADESH. For they dwelt there for many days.⁴ The latter is clearly stated in Scripture.⁵
 
 footnotes:
-⁴ Scripture states, and the people abode in Kadesh
-⁵ See Deut. 1:46, So ye abode in Kadesh many days
+⁴ Scripture states, and the people abode in Kadesh, because they dwelt there for many days.
+⁵ See Deut. 1:46, So ye abode in Kadesh many days.
 
 
 
@@ -10964,10 +10962,10 @@ WHEN OUR BRETHREN PERISHED. *Bi-geva* (when…perished) is an infinitive. It is 
 **אחינו.** הם דור המדבר שמתו והם עבדי השם:
 
 
-OUR BRETHREN. The generation that died in the desert. They were servants of the Lord.⁸. Why add, *before the Lord*? According to I.E., *before the Lord* indicates that they worshipped the Lord.
+OUR BRETHREN. The generation that died in the desert. They were servants of the Lord.⁸
 
 footnotes:
-⁸ Scripture states, our brethren perished
+⁸ Scripture states, our brethren perished. Why add, before the Lord? According to I.E., before the Lord indicates that they worshipped the Lord.
 
 
 
@@ -11026,11 +11024,11 @@ footnotes:
 **ויבא משה ואהרן מפני הקהל.** כדמות בורחים:
 
 
-AND MOSES AND AARON WENT¹¹ FROM THE PRESENCE OF THE ASSEMBLY. Like those who flee.¹² (mi-pene) *of the assembly*. I.E. believes that the latter indicates that they fled.
+AND MOSES AND AARON WENT¹¹ FROM THE PRESENCE OF THE ASSEMBLY. Like those who flee.¹²
 
 footnotes:
 ¹¹ Hebrew, va-yavo’u. This literally means, and they came.
-¹² Our verse is to be rendered, And Moses and Aaron fled from the presence of the assembly. I.E. interprets thus because Scripture reads, from the presence
+¹² Our verse is to be rendered, And Moses and Aaron fled from the presence of the assembly. I.E. interprets thus because Scripture reads, from the presence (mi-pene) of the assembly. I.E. believes that the latter indicates that they fled.
 
 
 ###### Ibn Ezra on Numbers 20:6:2
@@ -11055,34 +11053,34 @@ AND FELL UPON THEIR FACES. To pray. Other interpret, to prophetically inquire of
 **קח את המטה.** יש בכאן פירושים רבים יש בדברי יחיד בעבור שאמר לישראל שמעו נא המורים והם בני אברהם יצחק ויעקב ואילו היה כן למה אמר להם עוד ממרים הייתם ואחרים אמרו כי מלת ודברתם כמו והכיתם וכמוהו ותדבר את כל זרע המלוכה ואין זה נכון כי המלה מגזרת דבר או מן ידבר עמים תחתנו והנה פי' ותדבר כמו ותאבד וכן בספר השני והנה פירוש ודברתם אל הסלע ואבדתם ועוד אם כן הפירוש למה נענש משה גם הם השיבו בעבור שהכה פעמים אם כן למה נענש אהרן ויאמר רבי משה הדרשן ז"ל הספרדי יש אותות נעשות בדבור ויש בפועל ודבור כמו מלת אלישע והשם צוה שיקח המטה להכות בסלע כמשפט הצור והוסיף מלת ודברתם להוציא המים במכה ובדבור ובעבור שהכעיסו ישראל אמר להם המן הסלע הזה נוציא לכם מים והיתה דעתו כי אין יכולת בנו להוציא מים מהסלע כי אם בכח השם והנה לא פירש דבורו היטב וחשבו אנשים בלבם כי דבורו שלא יוכל השם להוציא מים מן הסלע וזה טעם אשר לא קדשתם אותי והביא ראיה מדברי המשורר שאמר כי המרו את רוחו ויבטא בשפתיו והנה החטא היה בבטואו לא במכה גם זה איננו נכון כי משה אמר זה ולמה נענש אהרן ועוד כי אין במעשה זכר דבור והראיה שהביא איננה ראי' כי אין פי' כי המרו את רוחו כי אם אל השם וכן כתוב והמה מרו ועצבו את רוח קדשו וזה פירוש ויקציפו על מי מריבה והטעם שהקציפו השם וכן כתוב המה מי מריבה אשר רבו בני ישראל על ה' וירע למשה בעבורם כי המרו את רוח השם ויגזור על משה שלא יכנס לארץ. ואחרים אמרו כי הדבור אל הסלע שאיננו שומע איננה כי אם במכה ואם כן למה נענש משה. ואחרים אמרו בעבור שלא אמרו שירה כמו עלי באר ענו לה וזה טעם אשר לא קדשתם והאחרים אמרו כי השם צוה שידברו והם לא דברו רק הכה משה על כן נענשו שניהם ונאמר להם מעלתם מריתם לא האמנתם לא קדשתם. ואנשי שקול הדעת אמרו שלא יתכן שיהיה שליח השם ימיר דבור השם ואם הוא המיר איך נאמין בתורתו גם אלה לא דברו נכונה כי אילו היה מחליף במצוה מיד היה נענש כי הנה נענש על דבר שאינו מצוה לעולם ולא תורה לישראל ולא נעשה בזדון רק בשגגה בעבור שהכעיסוהו ישראל וכן אמר גם בי התאנף ה' בגללכם ואחרים אמרו כי ישראל אמרו שיוציא מסלע אחר וראיתם המן הסלע הזה ומשה פחד להחליף דבור השם ובעבור שלא האמין להוציא מים מן הסלע שאמרו על כן נענש וזה טעם לא האמנתם בי גם זה הפירוש איננו נכון כי הכתוב אמר מריתם את פי והנה לא מרו. והפירוש הנכון בעיני אגלנו ברמיזות דע כי כאשר ידע החלק את הכל ידבק בכל ויחדש בכל אותות ומופתים ואמת כי השם אמר למשה ולאהרן ודברתם ולא דברו בעבור מריבת העם עם משה והנה החלק חלק והכה הסלע ולא יצאו מים עד שהכהו פעם שנית והנה לא קדשו השם ומרו ומעלו בשגגה גם יוכל המפרש לפרש ויבטא בשפתיו על משה כי על כן נענש כי לא היה ראוי שידבר דבר עד שימלא שליחות השם גם יהיה דרש קדמונינו ז"ל כי החטא היה בעבור שאמר שמעו נא המורים ורמזו זה הסוד:
 
 
-TAKE THE ROD. Many interpretations are offered for this incident.¹³ There is an individual opinion that Moses sinned because he said to Israel, who are the children of Abraham, Isaac, and Jacob: *Hear now, ye rebels* (v. 10). However, if this were the case why did he again say,¹⁴ *ye have been rebellious against the Lord* (Deut. 9:7). Others say that the word *ve-dibbartem* (and speak ye) has the meaning, and ye shall strike. It is similar to the word *va-tedabber* (and destroyed) in *and destroyed all the seed royal* (II Chron. 22:10). However, this is incorrect, for *va-tedabber* is related to the word *dever* (destruction) or to the word *yadber* (he subdueth) in *He subdueth peoples under us* (Ps. 47:4). *Va-tedabber*¹⁵ thus means, and destroyed. Indeed, it so reads in the other book.¹⁶ (va-te’abbed) *all the seed royal* (II Kings 11:1). The meaning of *ve-dibbartem el ha-sela* (and speak ye unto the rock) thus is,¹⁷ and ye shall destroy the rock.¹⁸ Furthermore, if this is the meaning of the word,¹⁹ means, and you shall strike. why was Moses punished? The above commentaries answer, because he hit the rock twice. However, if this is the case why was Aaron punished?²⁰ Rabbi Moses Ha-Kohen the Spaniard, of blessed memory, says that some signs²¹ are performed by word of mouth, others by action and speech, as in the case of the salt²² (the incident of). which Elisha cast into the water.²³ (Elisha) *went forth unto the spring of the waters, and cast salt therein, and said, Thus saith the Lord: I have healed these waters; there shall be not be from thence any more death or miscarrying*, (II Kings 2:21). God commanded Moses to take the staff and strike the rock as he did in the case of the rock [at Horeb].²⁴ He added the word *ve-dibbartem* (and speak ye)²⁵ so that the water would flow via the speech and the blow. Because Israel angered him, Moses said, are we to bring you forth water from the rock? What Moses meant²⁶? was, we do not have the power to bring water out of the rock. We can only do so by the power of God. Now Moses did not make himself clear. People thought what he said was that God cannot bring water out of the rock. This is the meaning of *because ye sanctified Me not in the midst of the children of Israel* (Deut. 32:51). Rabbi Moses offered proof from the words of the poet who said, *For they embittered his spirit, And he spoke rashly with his lip* (Ps. 106:33). The sin was thus in his expressing, not by striking [the rock]. However, this too is incorrect, for Moses said, *are we to bring you forth water out of this rock* (v. 10). Why was Aaron punished?²⁷ Furthermore, no speech is mentioned in the Torah’s description of the act of striking the rock.²⁸ The proof offered²⁹ by Rabbi Moses is no proof because the meaning of *For they embittered his spirit* is that they embittered God’s spirit. Scripture similarly writes, *But they rebelled, and grieved His holy spirit* (Is. 63:10). This is the meaning of *They angered Him also at the waters of Meribah* (Ps. 106:32). It means they angered God.³⁰ Scripture similarly states, *These are the waters of Meribah, where the children of Israel strove with the Lord* (Num. 20:13).³¹, refers to God. Scripture says, *And it went ill with Moses because of them* (Ps. 106:32) because they embittered God’s spirit, and He decreed that Moses not enter the land.³² Others say that the meaning of speak to the rock can only mean strike the rock, for a rock cannot hear.³³ Now if this is so, why was Moses punished?³⁴ Some say that Moses and Aaron were punished because they did not sing a song of praise³⁵ as in *Spring up, O well-sing ye unto it* (Num. 21:17). They say that this is the meaning of *because ye sanctified Me not* (Deut. 32:51).³⁶ Others say that God commanded Moses and Aaron to speak to the rock, but they did not speak to it. On the contrary, Moses struck the rock.³⁷ Therefore they were both punished and they were told, *ye trespassed* (Deut. 32:51); *ye rebelled* (v. 24); *ye believed not in Me* (v. 12), and *ye sanctified Me not* (Deut. 32:52). Those who are guided by reason³⁸ say that it is impossible that a messenger of God would alter God’s word.³⁹ If Moses transformed God’s word, how can we believe his Torah?⁴⁰ However, the aforementioned⁴¹ also spoke incorrectly, for if Moses had altered a commandment he would have been punished immediately.⁴² Look, Moses was punished with regard to something which was not an eternal commandment and not a law given to Israel. Nor did he knowingly violate God’s command. He only did so inadvertently because Israel angered him. Moses clearly said, *Also the Lord was angry with me for your sakes* (Deut. 1:*37)*.⁴³ Others say that Israel told Moses⁴⁴ to bring water out of a different rock.⁴⁵ They offer *this rock* as proof (v. 10).⁴⁶? implies that we cannot bring water out of this rock, but we can out of another, that is, the rock about which God commanded us. However, Moses was afraid to alter God’s word.⁴⁷ Moses was punished because he did not believe that he would be able to bring forth water from the rock that Israel chose. He was therefore punished.⁴⁸ This is the meaning of *ye believed not in Me* (v. 12). This interpretation is also incorrect, for Scripture states, *ye rebelled against My word* (v. 24). However, they did not rebel.⁴⁹I will reveal in hints the explanation which appears correct to me. Know, when the part⁵⁰ knows the All,⁵¹ he cleaves to the All and creates signs and wonders with the help of the All.⁵² Now it is true that God told Moses and Aaron, *speak ye unto the rock*. They did not speak to the rock because the people were quarreling with Moses. The “part” thus remained a “part.”⁵³ He struck the rock, and water did not come out of it⁵⁴ until he struck it a second time.⁵⁵ Moses and Aaron thus did not sanctify God’s name. They inadvertently rebelled and trespassed. It is also possible to explain that *And he spoke rashly with his lips* (Ps. 106:33) refers to Moses.⁵⁶ It was unseemly for Moses to say anything⁵⁷, etc. (v. 10). before fulfilling God’s command. Moses was therefore punished. The midrashic interpretation of our ancients, of blessed memory, who said that Moses sinned because he said, *Hear now, ye rebels* (v. 10) is also in keeping with this interpretation. The rabbis hint at this secret.
+TAKE THE ROD. Many interpretations are offered for this incident.¹³ There is an individual opinion that Moses sinned because he said to Israel, who are the children of Abraham, Isaac, and Jacob: *Hear now, ye rebels* (v. 10). However, if this were the case why did he again say,¹⁴ *ye have been rebellious against the Lord* (Deut. 9:7). Others say that the word *ve-dibbartem* (and speak ye) has the meaning, and ye shall strike. It is similar to the word *va-tedabber* (and destroyed) in *and destroyed all the seed royal* (II Chron. 22:10). However, this is incorrect, for *va-tedabber* is related to the word *dever* (destruction) or to the word *yadber* (he subdueth) in *He subdueth peoples under us* (Ps. 47:4). *Va-tedabber*¹⁵ thus means, and destroyed. Indeed, it so reads in the other book.¹⁶ The meaning of *ve-dibbartem el ha-sela* (and speak ye unto the rock) thus is,¹⁷ and ye shall destroy the rock.¹⁸ Furthermore, if this is the meaning of the word,¹⁹ why was Moses punished? The above commentaries answer, because he hit the rock twice. However, if this is the case why was Aaron punished?²⁰ Rabbi Moses Ha-Kohen the Spaniard, of blessed memory, says that some signs²¹ are performed by word of mouth, others by action and speech, as in the case of the salt²² which Elisha cast into the water.²³ God commanded Moses to take the staff and strike the rock as he did in the case of the rock [at Horeb].²⁴ He added the word *ve-dibbartem* (and speak ye)²⁵ so that the water would flow via the speech and the blow. Because Israel angered him, Moses said, are we to bring you forth water from the rock? What Moses meant²⁶ was, we do not have the power to bring water out of the rock. We can only do so by the power of God. Now Moses did not make himself clear. People thought what he said was that God cannot bring water out of the rock. This is the meaning of *because ye sanctified Me not in the midst of the children of Israel* (Deut. 32:51). Rabbi Moses offered proof from the words of the poet who said, *For they embittered his spirit, And he spoke rashly with his lip* (Ps. 106:33). The sin was thus in his expressing, not by striking [the rock]. However, this too is incorrect, for Moses said, *are we to bring you forth water out of this rock* (v. 10). Why was Aaron punished?²⁷ Furthermore, no speech is mentioned in the Torah’s description of the act of striking the rock.²⁸ The proof offered²⁹ by Rabbi Moses is no proof because the meaning of *For they embittered his spirit* is that they embittered God’s spirit. Scripture similarly writes, *But they rebelled, and grieved His holy spirit* (Is. 63:10). This is the meaning of *They angered Him also at the waters of Meribah* (Ps. 106:32). It means they angered God.³⁰ Scripture similarly states, *These are the waters of Meribah, where the children of Israel strove with the Lord* (Num. 20:13).³¹ Scripture says, *And it went ill with Moses because of them* (Ps. 106:32) because they embittered God’s spirit, and He decreed that Moses not enter the land.³² Others say that the meaning of speak to the rock can only mean strike the rock, for a rock cannot hear.³³ Now if this is so, why was Moses punished?³⁴ Some say that Moses and Aaron were punished because they did not sing a song of praise³⁵ as in *Spring up, O well-sing ye unto it* (Num. 21:17). They say that this is the meaning of *because ye sanctified Me not* (Deut. 32:51).³⁶ Others say that God commanded Moses and Aaron to speak to the rock, but they did not speak to it. On the contrary, Moses struck the rock.³⁷ Therefore they were both punished and they were told, *ye trespassed* (Deut. 32:51); *ye rebelled* (v. 24); *ye believed not in Me* (v. 12), and *ye sanctified Me not* (Deut. 32:52). Those who are guided by reason³⁸ say that it is impossible that a messenger of God would alter God’s word.³⁹ If Moses transformed God’s word, how can we believe his Torah?⁴⁰ However, the aforementioned⁴¹ also spoke incorrectly, for if Moses had altered a commandment he would have been punished immediately.⁴² Look, Moses was punished with regard to something which was not an eternal commandment and not a law given to Israel. Nor did he knowingly violate God’s command. He only did so inadvertently because Israel angered him. Moses clearly said, *Also the Lord was angry with me for your sakes* (Deut. 1:*37)*.⁴³ Others say that Israel told Moses⁴⁴ to bring water out of a different rock.⁴⁵ They offer *this rock* as proof (v. 10).⁴⁶ However, Moses was afraid to alter God’s word.⁴⁷ Moses was punished because he did not believe that he would be able to bring forth water from the rock that Israel chose. He was therefore punished.⁴⁸ This is the meaning of *ye believed not in Me* (v. 12). This interpretation is also incorrect, for Scripture states, *ye rebelled against My word* (v. 24). However, they did not rebel.⁴⁹I will reveal in hints the explanation which appears correct to me. Know, when the part⁵⁰ knows the All,⁵¹ he cleaves to the All and creates signs and wonders with the help of the All.⁵² Now it is true that God told Moses and Aaron, *speak ye unto the rock*. They did not speak to the rock because the people were quarreling with Moses. The “part” thus remained a “part.”⁵³ He struck the rock, and water did not come out of it⁵⁴ until he struck it a second time.⁵⁵ Moses and Aaron thus did not sanctify God’s name. They inadvertently rebelled and trespassed. It is also possible to explain that *And he spoke rashly with his lips* (Ps. 106:33) refers to Moses.⁵⁶ It was unseemly for Moses to say anything⁵⁷ before fulfilling God’s command. Moses was therefore punished. The midrashic interpretation of our ancients, of blessed memory, who said that Moses sinned because he said, *Hear now, ye rebels* (v. 10) is also in keeping with this interpretation. The rabbis hint at this secret.
 
 footnotes:
 ¹³ The sin of Moses and Aaron.
 ¹⁴ After being punished.
 ¹⁵ In II Chron. 22:10.
-¹⁶ Its parallel in the Book of Kings. We read there, and destroyed
+¹⁶ Its parallel in the Book of Kings. We read there, and destroyed (va-te’abbed) all the seed royal (II Kings 11:1).
 ¹⁷ According to this interpretation.
 ¹⁸ Not, and you shall hit the rock.
-¹⁹ If ve-dibbartem
+¹⁹ If ve-dibbartem means, and you shall strike.
 ²⁰ Aaron did not strike the rock.
 ²¹ Miracles.
-²² Some editions read millat
-²³ And he
+²² Some editions read millat (the incident of).
+²³ And he (Elisha) went forth unto the spring of the waters, and cast salt therein, and said, Thus saith the Lord: I have healed these waters; there shall be not be from thence any more death or miscarrying, (II Kings 2:21).
 ²⁴ See Ex. 17:6.
 ²⁵ In our case.
-²⁶ By are we to bring you forth water out of the rock
+²⁶ By are we to bring you forth water out of the rock?
 ²⁷ If Moses didn’t make himself understood.
 ²⁸ Thus a verbal pronouncement was not part of this event.
 ²⁹ From Ps. 106:33.
 ³⁰ In other words, “him” refers to God, not to Moses.
-³¹ Thus “him” in they angered Him also at the waters of Meribah
+³¹ Thus “him” in they angered Him also at the waters of Meribah, refers to God.
 ³² I.E.’s interpretation of Ps. 106:32.
 ³³ I.E. appears to be referring to Rashbam. It should be noted that Rashbam answers I.E.’s question.
 ³⁴ He did what he was instructed to, viz., to strike the rock.
 ³⁵ Unto the Lord for giving them water.
 ³⁶ Its meaning is, you did not sing a song of praise to me.
-³⁷ This is the opinion of Rashi. See Rashi on verse 11.His interpretation is in keeping with the literal meaning of the text.
+³⁷ This is the opinion of Rashi. See Rashi on verse 11. His interpretation is in keeping with the literal meaning of the text.
 ³⁸ And do not take Scripture literally when it is opposes reason.
 ³⁹ If God told Moses to speak to the rock, then Moses would not strike the rock.
 ⁴⁰ What assurance do we have that Moses did not alter the Torah?
@@ -11091,7 +11089,7 @@ footnotes:
 ⁴³ Which shows that he was not punished for deliberately violating God’s command.
 ⁴⁴ The text does not state this. These commentaries assume it.
 ⁴⁵ Than the one he was commanded to speak to.
-⁴⁶ Are we to bring you forth water out of this rock
+⁴⁶ Are we to bring you forth water out of this rock? implies that we cannot bring water out of this rock, but we can out of another, that is, the rock about which God commanded us.
 ⁴⁷ For this was not the rock he was commanded to strike.
 ⁴⁸ For not striking the rock chosen by Israel.
 ⁴⁹ For they struck the rock which God commanded them to strike.
@@ -11102,7 +11100,7 @@ footnotes:
 ⁵⁴ Because he was not cleaving unto God.
 ⁵⁵ His anger having been assuaged, Moses now cleaved unto God (Krinsky). This explanation is difficult. If Moses’ anger was assuaged, why didn’t he now speak to the rock?
 ⁵⁶ And not to God as previously explained.
-⁵⁷ Such as Hear now, ye rebels
+⁵⁷ Such as Hear now, ye rebels, etc. (v. 10).
 
 
 ###### Ibn Ezra on Numbers 20:8:2
@@ -11113,10 +11111,10 @@ footnotes:
 **אל הסלע.** שהודעתיך או הנמצא סמוך למחנה:
 
 
-UNTO THE ROCK. Which I pointed out to you or which is found close to the camp.⁵⁸ rock and not of *a* rock.
+UNTO THE ROCK. Which I pointed out to you or which is found close to the camp.⁵⁸
 
 footnotes:
-⁵⁸ Hence Scripture speaks of the
+⁵⁸ Hence Scripture speaks of the rock and not of a rock.
 
 
 ###### Ibn Ezra on Numbers 20:8:3
@@ -11127,11 +11125,11 @@ footnotes:
 **ונתן מימיו.** בעבור מימיו טעו רבים ואמרו כי זה הסלע הוא הצור ואלה עורי לב כי הצור הוא בחורב וזה הסלע היה בקצה ארץ אדום כי בקדש היה גם יתכן לפרש מימיו המים שאתן בו:
 
 
-THAT IT GIVE FORTH ITS WATER. Many erred and said that the rock is to be identified with the stone [at Horeb]⁵⁹ because Scripture reads, *its* water.⁶⁰ water indicates that the stone had already produced water. See Bahya and *Da’at zekenim mi-ba’ale ha-tosafot*. However, they cannot think straight. The stone was in Horeb and this rock was at the border of the land of Edom, for it was in Kadesh.⁶¹ It is also possible to interpret *its water* as meaning, the water which I will place in it.
+THAT IT GIVE FORTH ITS WATER. Many erred and said that the rock is to be identified with the stone [at Horeb]⁵⁹ because Scripture reads, *its* water.⁶⁰ However, they cannot think straight. The stone was in Horeb and this rock was at the border of the land of Edom, for it was in Kadesh.⁶¹ It is also possible to interpret *its water* as meaning, the water which I will place in it.
 
 footnotes:
 ⁵⁹ Ex. 17:6.
-⁶⁰ Rather than water. These commentaries assume that its
+⁶⁰ Rather than water. These commentaries assume that its water indicates that the stone had already produced water. See Bahya and Da’at zekenim mi-ba’ale ha-tosafot.
 ⁶¹ See verses 1 and 14.
 
 
@@ -11192,10 +11190,10 @@ BECAUSE YE BELIEVED NOT IN ME. This alludes to the secret at which I hinted, i.e
 **ויקדש בם.** במשה ואהרן כטעם בקרובי אקדש:
 
 
-AND HE WAS SANCTIFIED IN THEM. Through Moses and Aaron.⁶⁴ (in them) does not refer to the water. Our verse has the same meaning as *Through them that are nigh unto Me I will be sanctified* (Lev. 10:3).⁶⁵
+AND HE WAS SANCTIFIED IN THEM. Through Moses and Aaron.⁶⁴ Our verse has the same meaning as *Through them that are nigh unto Me I will be sanctified* (Lev. 10:3).⁶⁵
 
 footnotes:
-⁶⁴ In other words, the term bam
+⁶⁴ In other words, the term bam (in them) does not refer to the water.
 ⁶⁵ God is sanctified when he punishes the righteous. See Rashi.
 
 
@@ -11260,12 +11258,12 @@ footnotes:
 **וישלח מלאך.** כמשמעו וכן הכתוב אומר ומלאך פניו הושיעם ורבים פירשוהו על משה כי מצאו ויאמר חגי מלאך ה' ואין זאת דעתי:
 
 
-AND SENT AN ANGEL.⁷¹. The word *malakh* can be rendered as messenger or angel. Hence I.E.’s comment. This is to be taken literally. Scripture similarly states, *And the angel of His presence saved them* (Is. 63:9). Many said that the reference is to Moses⁷² for they found *Then spoke Haggai the Lord’s messenger* (malakh)⁷³. (Haggai 1:13). However, this is not my opinion.
+AND SENT AN ANGEL.⁷¹ This is to be taken literally. Scripture similarly states, *And the angel of His presence saved them* (Is. 63:9). Many said that the reference is to Moses⁷² for they found *Then spoke Haggai the Lord’s messenger* (malakh)⁷³ (Haggai 1:13). However, this is not my opinion.
 
 footnotes:
-⁷¹ Hebrew, malakh
+⁷¹ Hebrew, malakh. The word malakh can be rendered as messenger or angel. Hence I.E.’s comment.
 ⁷² See Rashi.
-⁷³ We thus see that Scripture refers to a prophet by the term malakh
+⁷³ We thus see that Scripture refers to a prophet by the term malakh.
 
 
 
@@ -11338,11 +11336,11 @@ footnotes:
 **יאסף אהרן.** כמו ומות כהר שיתקן עצמו למות ויעלה אל ההר:
 
 
-AARON SHALL BE GATHERED UNTO HIS PEOPLE. This is similar to *and die in the mount* (Deut. 32:50).⁷⁶ It means that Aaron should prepare himself to die, and go up the mountain.⁷⁷ means Aaron shall go and be gathered to his people.
+AARON SHALL BE GATHERED UNTO HIS PEOPLE. This is similar to *and die in the mount* (Deut. 32:50).⁷⁶ It means that Aaron should prepare himself to die, and go up the mountain.⁷⁷
 
 footnotes:
 ⁷⁶ The meaning of which is: and prepare yourself to die, for it is not in one’s hand to determine the moment of death. See I.E. on Gen. 1:26 (Vol. 1, p. 47).
-⁷⁷ Aaron shall be gathered unto his people
+⁷⁷ Aaron shall be gathered unto his people means Aaron shall go and be gathered to his people.
 
 
 ###### Ibn Ezra on Numbers 20:24:2
@@ -11364,10 +11362,10 @@ YE HAVE REBELLED. I have explained this.
 **למי מריבה.** כמו במי מריבה שם המקום או בעבור מי מריבה:
 
 
-AT THE WATERS OF MERIBAH. *Le-me merivah* means at the waters of Meribah.⁷⁸ prefixed to a word means to. Thus *le-me meribah* might be taken to mean to the water of Meribah. Hence I.E.’s comment. It is the name of a place. Or *le-me merivah* means because of the waters of Meribah.⁷⁹
+AT THE WATERS OF MERIBAH. *Le-me merivah* means at the waters of Meribah.⁷⁸ It is the name of a place. Or *le-me merivah* means because of the waters of Meribah.⁷⁹
 
 footnotes:
-⁷⁸ A lamed
+⁷⁸ A lamed prefixed to a word means to. Thus le-me meribah might be taken to mean to the water of Meribah. Hence I.E.’s comment.
 ⁷⁹ See previous note.
 
 
@@ -11422,10 +11420,10 @@ footnotes:
 **ויראו כל העדה.** כאשר ראו זה המאורע שאירע בכו שלשים יום:
 
 
-AND WHEN ALL THE CONGREGATION SAW. When they saw the event which occurred, they wept for thirty days.⁸² all the congregation saw.
+AND WHEN ALL THE CONGREGATION SAW. When they saw the event which occurred, they wept for thirty days.⁸²
 
 footnotes:
-⁸² In other words, And all the congregation saw (the literal interpretation of the verse) is to be rendered, And when
+⁸² In other words, And all the congregation saw (the literal interpretation of the verse) is to be rendered, And when all the congregation saw.
 
 
 ###### Ibn Ezra on Numbers 20:29:2
@@ -11436,10 +11434,10 @@ footnotes:
 ומלת **גויעה.** פירשתיו:
 
 
-[DIED.] I have already explained the meaning of the term.⁸³ refers to a death wherein the soul leaves the body in a moment without pain and delay.”
+[DIED.] I have already explained the meaning of the term.⁸³
 
 footnotes:
-⁸³ See I.E. on Gen. 25:8 (Vol. 1, p. 245): “Gava
+⁸³ See I.E. on Gen. 25:8 (Vol. 1, p. 245): “Gava refers to a death wherein the soul leaves the body in a moment without pain and delay.”
 
 
 
@@ -11456,17 +11454,17 @@ footnotes:
 **וישמע הכנעני מלך ערד.** אמרו הקדמונים שהוא סיחון ונקרא הכנעני כי כל אמורי כנעני ורבים אמרו כי זאת הפרשה יהושע כתבה והראיה מלך ערד אחד ומצאו שבני יהודה קראו שם המקום חרמה ולא אמרו כלום כי אותו המקום יקרא בתחלה צפת וזה מלך ערד והאמת שני מקומות ורבים במקרא כמו הם ומלך ערד על פשוטו הוא מעבר לירדן מזרחה ונסמכה זאת הפרשה למות אהרן כי הכתוב ספר מה שאירע בהר ההר קודם נסעם משם והעד וישמע הכנעני מלך ערד ואחריו ויסעו מהר ההר ואם תבקש מה שמע הנה מפורש:
 
 
-AND THE CANAANITE, THE KING OF ARAD. The ancients¹ said he² 3a: “Sihon, Arad, and Canaan are one and the same.” is Sihon. He is called a Canaanite, for all Amorites are Canaanites.³ Many say that Joshua wrote this section.⁴ *The king of Arad, one* (Josh. 12:14) is proof of this.⁵ They also found that Scripture states that the children of Judah called the name of the place Hormah.⁶ However, they are wrong, for that place⁷ was originally called Zephath⁸. while the place spoken of in our verse was ruled by the king of Arad.⁹ In reality they are two places.¹⁰ There are many such instances in Scripture.¹¹ According to the plain meaning of the text the king of Arad ruled over the eastern bank of the Jordan.¹² This portion¹³ was connected to the death of Aaron, because Scripture relates what happened on Mount Hor¹⁴ before they [Israel] journeyed from there. *And the Canaanite, the king of Arad… heard…and they journeyed from mount Hor* (v. 4) is proof of this.¹⁵ If you want to find what the king of Arad heard, observe, it is clearly stated.¹⁶ (v. 1).
+AND THE CANAANITE, THE KING OF ARAD. The ancients¹ said he² is Sihon. He is called a Canaanite, for all Amorites are Canaanites.³ Many say that Joshua wrote this section.⁴ *The king of Arad, one* (Josh. 12:14) is proof of this.⁵ They also found that Scripture states that the children of Judah called the name of the place Hormah.⁶ However, they are wrong, for that place⁷ was originally called Zephath⁸ while the place spoken of in our verse was ruled by the king of Arad.⁹ In reality they are two places.¹⁰ There are many such instances in Scripture.¹¹ According to the plain meaning of the text the king of Arad ruled over the eastern bank of the Jordan.¹² This portion¹³ was connected to the death of Aaron, because Scripture relates what happened on Mount Hor¹⁴ before they [Israel] journeyed from there. *And the Canaanite, the king of Arad… heard…and they journeyed from mount Hor* (v. 4) is proof of this.¹⁵ If you want to find what the king of Arad heard, observe, it is clearly stated.¹⁶
 
 footnotes:
 ¹ The sages of the Talmud.
-² The king of Arad. See Rosh Ha-Shanah
+² The king of Arad. See Rosh Ha-Shanah 3a: “Sihon, Arad, and Canaan are one and the same.”
 ³ Sihon was king of the Amorites. See verse 21.
 ⁴ Verses 1-3.
 ⁵ Josh. 12 lists the kings that Joshua smote. The king of Arad is included in this list. It thus appears that it was Joshua, not Moses, who defeated the king of Arad.
 ⁶ In the days of Joshua. See Josh. 12:14.
 ⁷ The Hormah spoken of in Josh. 12:14.
-⁸ See Jud. 1:17: And Judah went with Simeon his brother, and they smote the Canaanites that inhabited Zephath, and utterly destroyed it. And the name of the city was called Hormah
+⁸ See Jud. 1:17: And Judah went with Simeon his brother, and they smote the Canaanites that inhabited Zephath, and utterly destroyed it. And the name of the city was called Hormah.
 ⁹ It was always called Arad.
 ¹⁰ The Hormah mentioned in our verse is not to be identified with the Hormah in Josh. 12:14.
 ¹¹ Of two places having the same name.
@@ -11474,7 +11472,7 @@ footnotes:
 ¹³ Verses 1-3.
 ¹⁴ The place of Aaron’s death.
 ¹⁵ That the king of Arad fought Israel at Mount Hor.
-¹⁶ The king heard that Israel came by the way of Atharim
+¹⁶ The king heard that Israel came by the way of Atharim (v. 1).
 
 
 ###### Ibn Ezra on Numbers 21:1:2
@@ -11485,10 +11483,10 @@ footnotes:
 **כי בא ישראל דרך האתרים.** האתרים י"א כי האל"ף נוסף והטעם התרים את הארץ וכן אל"ף אזרועך:
 
 
-THAT ISRAEL CAME BY THE WAY OF ATHARIM. Some say that the *alef* of *atharim* is superfluous. They say that the meaning of *ha-atharim* is, those who spy. The *alef of ezro’akha* (your arm) is similar.¹⁷ is, your arm (*zero’akha*). The reference is probably to Jer. 32:21. However, the text there reads *ezro’a*.
+THAT ISRAEL CAME BY THE WAY OF ATHARIM. Some say that the *alef* of *atharim* is superfluous. They say that the meaning of *ha-atharim* is, those who spy. The *alef of ezro’akha* (your arm) is similar.¹⁷
 
 footnotes:
-¹⁷ For the meaning of ezro’akha
+¹⁷ For the meaning of ezro’akha is, your arm (zero’akha). The reference is probably to Jer. 32:21. However, the text there reads ezro’a.
 
 
 
@@ -11519,11 +11517,11 @@ footnotes:
 **הקלקל.** כמו קל הקל והמלה כפולה ורבים כמו הם:
 
 
-THIS LIGHT BREAD. The word *ha-kelokel* (this light) means the very light. The word is formed by doubling the word *kal*.¹⁹ is an intensified form. Hence the meaning very light. There are many similar instances in Scripture.²⁰ (very red), *shecharhar* (very black).
+THIS LIGHT BREAD. The word *ha-kelokel* (this light) means the very light. The word is formed by doubling the word *kal*.¹⁹ There are many similar instances in Scripture.²⁰
 
 footnotes:
-¹⁹ Kelokel
-²⁰ Compare, adamdam
+¹⁹ Kelokel is an intensified form. Hence the meaning very light.
+²⁰ Compare, adamdam (very red), shecharhar (very black).
 
 
 
@@ -11662,15 +11660,15 @@ footnotes:
 **את והב בסופה.** מלחמות היו בימים הקדמונים במקומות הנזכרים ושם והב איננו לשון הקדש וכן ופסי ושתי ויזתא גם ושני או פירוש ושני הוי"ו לחבור וכל זה למה שלא נמצא וי"ו שרש בראש המלה רק מלת ווי העמודים רק תמצא תחת יו"ד כמו ולד ופירוש המתרגם ארמי ידוע:
 
 
-VAHEB IN SUPHAH. There were wars in these mentioned places in ancient times. The word Vaheb is not Hebrew. Neither is Vophsi (Num. 13:14), Vashti (Esth. 1:9), Vaizatha (Esth. 9:9), and also Vashni (I Chron. 6:13). It is possible that the *vav* of Vashni is a connective.⁴⁰ is, and *sheni* (*sheni* being a Hebrew name). I say all this⁴¹ because we do not find the *vav* to be a root letter at the beginning of a word⁴² to be a first root letter. except in the word *vave* (hooks) in *the hooks of the pillars* (Ex. 27:10). It is found⁴³ only in place of a *yod*. Compare, *valed* (child) (II Sam. 6:23).⁴⁴. The explanation of the Aramaic translation is known.⁴⁵ (Suphah) as *yama de-suf* (the sea of reeds).
+VAHEB IN SUPHAH. There were wars in these mentioned places in ancient times. The word Vaheb is not Hebrew. Neither is Vophsi (Num. 13:14), Vashti (Esth. 1:9), Vaizatha (Esth. 9:9), and also Vashni (I Chron. 6:13). It is possible that the *vav* of Vashni is a connective.⁴⁰ I say all this⁴¹ because we do not find the *vav* to be a root letter at the beginning of a word⁴² except in the word *vave* (hooks) in *the hooks of the pillars* (Ex. 27:10). It is found⁴³ only in place of a *yod*. Compare, *valed* (child) (II Sam. 6:23).⁴⁴ The explanation of the Aramaic translation is known.⁴⁵
 
 footnotes:
-⁴⁰ In this case, the meaning of Vashni
+⁴⁰ In this case, the meaning of Vashni is, and sheni (sheni being a Hebrew name).
 ⁴¹ That these words are not Hebrew.
-⁴² In other words, we do not find the vav
+⁴² In other words, we do not find the vav to be a first root letter.
 ⁴³ As a first root letter.
-⁴⁴ Which comes from the root yod, lamed, dalet
-⁴⁵ Onkelos renders sufah
+⁴⁴ Which comes from the root yod, lamed, dalet.
+⁴⁵ Onkelos renders sufah (Suphah) as yama de-suf (the sea of reeds).
 
 
 
@@ -11684,12 +11682,12 @@ footnotes:
 **ואשד הנחלים.** י"א שהוא בלשון ארמית וסוף דבר כל אלה שמות מקומות:
 
 
-AND THE SLOPE OF THE VALLEYS. Some say that the word *eshed* (slope) is Aramaic.⁴⁶ means pouring or spilling in Aramaic. The end of the matter is: all of these⁴⁷ are names of places.⁴⁸ is the name of a place.
+AND THE SLOPE OF THE VALLEYS. Some say that the word *eshed* (slope) is Aramaic.⁴⁶ The end of the matter is: all of these⁴⁷ are names of places.⁴⁸
 
 footnotes:
-⁴⁶ Rashi claims that the word eshed
+⁴⁶ Rashi claims that the word eshed means pouring or spilling in Aramaic.
 ⁴⁷ Vaheb, Suphah, Eshed, etc.
-⁴⁸ In other words, eshed
+⁴⁸ In other words, eshed is the name of a place.
 
 
 ###### Ibn Ezra on Numbers 21:15:2
@@ -11715,16 +11713,16 @@ footnotes:
 **ונשען לגבול מואב.** זהו והוא יושב ממלי ומשם נסעו ישראל אל המקום הנקרא באר כי ה"א בארה תחת אל כה"א מצרימה וזאת הבאר גם היא היתה פלא ואיננה הבאר הנקרא באר מרים לפי דעתי רק היה המקום שצוה משה וחפרוהו שרי ישראל במשענותם ומיד נבקעו מים:
 
 
-AND LEANETH UPON THE BORDER OF MOAB. This is what *and they*⁵¹ *abide over against me*⁵² (Num. 22:5) refers to. Israel journeyed from there⁵³ to a place called *be’er*, for the *heh* of *be’erah* (to Beer) is in place of the word *el* (to). It is like the *heh* of *mitzraymah* (to Egypt) (Gen. 12 :10).⁵⁴. This well⁵⁵ was also⁵⁶ the result of a miracle. I believe that it is not the well which is called Miriam’s well.⁵⁷ 9a. On the contrary, it refers to a place that Moses commanded to be dug. The princes of Israel dug it with their staffs, and water immediately gushed forth.
+AND LEANETH UPON THE BORDER OF MOAB. This is what *and they*⁵¹ *abide over against me*⁵² (Num. 22:5) refers to. Israel journeyed from there⁵³ to a place called *be’er*, for the *heh* of *be’erah* (to Beer) is in place of the word *el* (to). It is like the *heh* of *mitzraymah* (to Egypt) (Gen. 12 :10).⁵⁴ This well⁵⁵ was also⁵⁶ the result of a miracle. I believe that it is not the well which is called Miriam’s well.⁵⁷ On the contrary, it refers to a place that Moses commanded to be dug. The princes of Israel dug it with their staffs, and water immediately gushed forth.
 
 footnotes:
 ⁵¹ Israel.
 ⁵² This was said by the king of the Moabites.
 ⁵³ The border of Moab.
-⁵⁴ Which is in place of the word el
+⁵⁴ Which is in place of the word el.
 ⁵⁵ Spoken of in verse 16.
 ⁵⁶ Like the manna, the waters of Marah, and the like.
-⁵⁷ Contrary to the opinion of the rabbis. See Ta’anit
+⁵⁷ Contrary to the opinion of the rabbis. See Ta’anit 9a.
 
 
 
@@ -11767,10 +11765,10 @@ footnotes:
 **כרוה נדיבי העם.** כפול כמשפט:
 
 
-WHICH THE NOBLES OF THE PEOPLE DELVED. Scripture repeats itself,⁶⁰ repeats *which the princes digged*. as is its style.
+WHICH THE NOBLES OF THE PEOPLE DELVED. Scripture repeats itself,⁶⁰ as is its style.
 
 footnotes:
-⁶⁰ Which the nobles…delved
+⁶⁰ Which the nobles…delved repeats which the princes digged.
 
 
 ###### Ibn Ezra on Numbers 21:18:2
@@ -11781,11 +11779,11 @@ footnotes:
 **במחוקק.** ע"י מחוקקים כמו לבי לחוקקי ישראל וזו הבאר היתה במדבר רחוק מהיישוב ומזה המדבר נסעו אל מתנה ומשם אל נחליאל ודע כי אשד הנחלים והמדבר הנקרא באר ומתנה ונחליאל כולם מקומות ויש להם שם כלל והוא עלמון דבלתימה כי כן כתוב בפרשת אלה מסעי או אלה שמות מקומות עברו עליהם במסע אחר והרי העברים לפני נבו הוא הבמות והגיא אשר בשדה מואב והעד שאמר הכתוב כי מהגיא נסעו אל ערבות מואב בעבר לירדן ירחו וכתיב כי מהר העברים נסעו אל ערבות מואב על ירדן ירחו ועוד ונשב בגיא מול בית פעור עת שהתחננתי ובמקום אחר עלה אל הר העברים הר נבו גם ויקבוד אותו בגיא ושם כתוב ויעל משה מערבות מואב אל הר נבו והנה הגיא הוא ראש הפסגה ושם מת משה ואין צורך להוליכו אחר מותו:
 
 
-WITH THE SCEPTRE. The meaning of *bi-mechokek* (with the sceptre) is, by the governors.⁶¹ means by. The *bet* usually has the meaning of in. Hence I.E.’s comment. Compare, *My heart is toward the governors* (chokeke) *of Israel* (Jud. 5:9). This well was in the wilderness, far from an inhabited place. From this wilderness Israel journeyed to Mattanah. From Mattanah they journeyed to Nahaliel. Note that *eshed ha-nehalim* (the slope of the valleys) and the wilderness which is called Beer and Mattanah and Nahaliel are all names of places. They are also referred to by a general name, *viz.*, *Almon-diblathiam* (Num. 33:46), which is found in the Torah portion *Ve-Elleh Mase* (*Ibid.*).⁶² (the slope of the valleys), Beer, Mattanah, and Nahaliel are not mentioned there. *Almon-diblathiam* is. Hence I.E.’s comment. On the other hand, it is also possible that these are the names of places that the Israelites passed over in another journey.⁶³ The mountains of Abarim in front of Nebo (Num. 33:47) are to be identified with Bamoth and the valley that is in the field of Moab (v. 20). The following is proof of this. Scripture states that Israel journeyed from the valley⁶⁴ to the plains of Moab by the Jordan at Jericho (Num. 22:1).⁶⁵ It also states that Israel journeyed from the mountains of Abarim to the plains of Moab beyond the Jordon at Jericho (Num. 33:48). It further states, *So we abode in the valley*⁶⁶ *over against Beth-peor* (Deut. 3:29) at the time that I [Moses] pleaded [with God].⁶⁷ Scripture elsewhere states, *Get thee up into this mountain of Abarim, unto mount Nebo* (Deut. 32:49).⁶⁸ Scripture also states, *and he was buried in the valley* (Deut. 34:6). The Torah there states, *And Moses went up from the plains of Moab unto mount Nebo* to the top of Pisgah (Deut. 34:1). The valley was thus at the top of Pisgah. Moses died there, and there was no need to move him after his death.⁶⁹
+WITH THE SCEPTRE. The meaning of *bi-mechokek* (with the sceptre) is, by the governors.⁶¹ Compare, *My heart is toward the governors* (chokeke) *of Israel* (Jud. 5:9). This well was in the wilderness, far from an inhabited place. From this wilderness Israel journeyed to Mattanah. From Mattanah they journeyed to Nahaliel. Note that *eshed ha-nehalim* (the slope of the valleys) and the wilderness which is called Beer and Mattanah and Nahaliel are all names of places. They are also referred to by a general name, *viz.*, *Almon-diblathiam* (Num. 33:46), which is found in the Torah portion *Ve-Elleh Mase* (*Ibid.*).⁶² On the other hand, it is also possible that these are the names of places that the Israelites passed over in another journey.⁶³ The mountains of Abarim in front of Nebo (Num. 33:47) are to be identified with Bamoth and the valley that is in the field of Moab (v. 20). The following is proof of this. Scripture states that Israel journeyed from the valley⁶⁴ to the plains of Moab by the Jordan at Jericho (Num. 22:1).⁶⁵ It also states that Israel journeyed from the mountains of Abarim to the plains of Moab beyond the Jordon at Jericho (Num. 33:48). It further states, *So we abode in the valley*⁶⁶ *over against Beth-peor* (Deut. 3:29) at the time that I [Moses] pleaded [with God].⁶⁷ Scripture elsewhere states, *Get thee up into this mountain of Abarim, unto mount Nebo* (Deut. 32:49).⁶⁸ Scripture also states, *and he was buried in the valley* (Deut. 34:6). The Torah there states, *And Moses went up from the plains of Moab unto mount Nebo* to the top of Pisgah (Deut. 34:1). The valley was thus at the top of Pisgah. Moses died there, and there was no need to move him after his death.⁶⁹
 
 footnotes:
-⁶¹ The bet of bi-mechokek
-⁶² Which records the journeys of the children of Israel in the wilderness. Eshed ha-nehalim
+⁶¹ The bet of bi-mechokek means by. The bet usually has the meaning of in. Hence I.E.’s comment.
+⁶² Which records the journeys of the children of Israel in the wilderness. Eshed ha-nehalim (the slope of the valleys), Beer, Mattanah, and Nahaliel are not mentioned there. Almon-diblathiam is. Hence I.E.’s comment.
 ⁶³ Hence they are not recorded in Num. 33:46.
 ⁶⁴ That is in the field of Moab (v. 10).
 ⁶⁵ I.E. connects Num. 22:1 to Num. 21:10.
@@ -11806,10 +11804,10 @@ footnotes:
 **ונשקפה.** לשון נקבה על הגיא:
 
 
-WHICH LOOKETH DOWN. *Ve-nishkafah* (which looketh down) is in the feminine. It refers to the valley.⁷⁰ (valley) can be masculine or feminine.
+WHICH LOOKETH DOWN. *Ve-nishkafah* (which looketh down) is in the feminine. It refers to the valley.⁷⁰
 
 footnotes:
-⁷⁰ The word guy
+⁷⁰ The word guy (valley) can be masculine or feminine.
 
 
 ###### Ibn Ezra on Numbers 21:20:2
@@ -11834,10 +11832,10 @@ UPON THE DESERT. The word *yeshimon* (desert) means a wasteland (*shemamah*). *A
 **יהצה.** אל יהץ:
 
 
-TO JAHAZ. *Yahtzah* means to Jahaz.⁷¹ at the end of the word is in place of the preposition to.
+TO JAHAZ. *Yahtzah* means to Jahaz.⁷¹
 
 footnotes:
-⁷¹ The heh
+⁷¹ The heh at the end of the word is in place of the preposition to.
 
 
 
@@ -11919,10 +11917,10 @@ footnotes:
 **המושלים.** הבודאים משלים מלבם:
 
 
-THEY THAT SPEAK IN PARABLES. Who invent parables on their own.⁸¹ (they that speak in parables) is the parablers.
+THEY THAT SPEAK IN PARABLES. Who invent parables on their own.⁸¹
 
 footnotes:
-⁸¹ The literal meaning of ha-moshelim
+⁸¹ The literal meaning of ha-moshelim (they that speak in parables) is the parablers.
 
 
 ###### Ibn Ezra on Numbers 21:27:2
@@ -11983,10 +11981,10 @@ footnotes:
 **להבה.** הטעם כפול כמשפט:
 
 
-A FLAME. The idea is repeated in accord with poetic style.⁸³repeats *For a fire…*
+A FLAME. The idea is repeated in accord with poetic style.⁸³
 
 footnotes:
-⁸³ A flame…
+⁸³ A flame…repeats For a fire…
 
 
 ###### Ibn Ezra on Numbers 21:28:3
@@ -12008,10 +12006,10 @@ FROM THE CITY OF SIHON. From the city that today belongs to Sihon.
 **ער מואב.** שם מקום סמוך כמו מבית לחם יהודה:
 
 
-AR OF MOAB. Ar is the name of a place. It is in Moab.⁸⁴. Compare, Beth-lehem Judah⁸⁵ (Ruth 1:1).
+AR OF MOAB. Ar is the name of a place. It is in Moab.⁸⁴ Compare, Beth-lehem Judah⁸⁵ (Ruth 1:1).
 
 footnotes:
-⁸⁴ The Hebrew reads ar mo’av
+⁸⁴ The Hebrew reads ar mo’av.
 ⁸⁵ Translated literally. See I.E. on Num. 13:22.
 
 
@@ -12065,17 +12063,17 @@ FUGITIVES. Those who flee. Fugitives that run from the sword.
 **ונירם.** דברי משה והמ"ם סימן מלך אמורי וגדודיו ולו שני פירושים. האחד מגזירת ניר ותהיה מלת ונירם מושכת עצמה ואחרת עמה כמו והנבואה עודד הנביא וכן הוא ונירם אבד ניר חשבון ותהיה מלת ונירם כמו בתוך האהלי הערכך וכן הוא והניר שלהם אבד שהוא ניר חשבון. והפירוש השני שתהיה מלת ונירם מגזרת ירה ויור אשר יריתי והטעם כאשר ירינו אותם אבד חשבון:
 
 
-WE HAVE SHOT THEM. These are the words of Moses.⁸⁷ The *mem* of *va-niram*⁸⁸ (we shot at them) refers to the king of the Amorites and his troops. It has two interpretations. One, that *va-niram* is related to the word *nir* (kingship). It⁸⁹. is to be read as if written twice.⁹⁰ (we have shot at them—Heshbon is perished), is to be read, *va-niram avad nir cheshbon* (and their king, the king of Heshbon, was destroyed). It is like *even the prophecy, Oded the prophet* (II Chron. 15:8).⁹¹ Our verse means, and their king the king of Heshbon was destroyed. *Va-niram* is similar to the word *ha-oholi* (my tent) in *in the midst of my tent* (Josh. 7:21), and to *ha-erkekha* (thy valuation) (Lev. 27:23).⁹² beneath the *vav* is the sign of the direct object. In other words, *va-niram* is short for *ve-ha-niram*. Thus *va-niram* is similar to *ha-oholi* and *ha-erkekha* in that both words are written with the direct object even though they have suffixes. Words with suffixes usually do not come with the direct object. Hence I.E.’s comment. *Va-niram avad cheshbon* (we have shot at them—Heshbon is perished) means, their king, that is, the king of Heshbon, perished. Second, that *va-niram* is related to *yereh va-yor* (shoot; and he shot) (II Kings 13:17) and *yariti* (cast)⁹³ (Gen. 31:51). It means,⁹⁴ (we have shot at them–Heshbon is perished). when we shot them Heshbon was destroyed.
+WE HAVE SHOT THEM. These are the words of Moses.⁸⁷ The *mem* of *va-niram*⁸⁸ (we shot at them) refers to the king of the Amorites and his troops. It has two interpretations. One, that *va-niram* is related to the word *nir* (kingship). It⁸⁹ is to be read as if written twice.⁹⁰ It is like *even the prophecy, Oded the prophet* (II Chron. 15:8).⁹¹ Our verse means, and their king the king of Heshbon was destroyed. *Va-niram* is similar to the word *ha-oholi* (my tent) in *in the midst of my tent* (Josh. 7:21), and to *ha-erkekha* (thy valuation) (Lev. 27:23).⁹² *Va-niram avad cheshbon* (we have shot at them—Heshbon is perished) means, their king, that is, the king of Heshbon, perished. Second, that *va-niram* is related to *yereh va-yor* (shoot; and he shot) (II Kings 13:17) and *yariti* (cast)⁹³ (Gen. 31:51). It means,⁹⁴ when we shot them Heshbon was destroyed.
 
 footnotes:
 ⁸⁷ Until now Scripture records what the poets said. Now it records the comments of Moses.
 ⁸⁸ A pronominal suffix meaning them.
-⁸⁹ The word nir
-⁹⁰ Our verse, which reads va-niram avad cheshbon
+⁸⁹ The word nir.
+⁹⁰ Our verse, which reads va-niram avad cheshbon (we have shot at them—Heshbon is perished), is to be read, va-niram avad nir cheshbon (and their king, the king of Heshbon, was destroyed).
 ⁹¹ Which is to be read as if written, even the prophecy, the prophecy of Oded the prophet. See I.E. on Gen. 6:13 (Vol. 1, p. 100) and the notes thereto.
-⁹² The pattach
+⁹² The pattach beneath the vav is the sign of the direct object. In other words, va-niram is short for ve-ha-niram. Thus va-niram is similar to ha-oholi and ha-erkekha in that both words are written with the direct object even though they have suffixes. Words with suffixes usually do not come with the direct object. Hence I.E.’s comment.
 ⁹³ Translated literally.
-⁹⁴ Va-niram avad heshbon
+⁹⁴ Va-niram avad heshbon (we have shot at them–Heshbon is perished).
 
 
 ###### Ibn Ezra on Numbers 21:30:2
@@ -12086,18 +12084,18 @@ footnotes:
 **ונשים.** מפעלי הכפל והחיר"ק תחת קמ"ץ קטן כמו ויסב אלהים את העם ויאמר רבי משה הכהן כי הדגשות לחסרון האל"ף כאל"ף מלפנו מבהמות ארץ מגזרת תאשם שומרון וי"א כי חשבון היתה עיר סיחון לעולם וטעם בואו חשבון דברי המושלים למואבים הבאים בשבי אל חשבון כי אש יצאה מחשבון משל למחנות סיחון וכאשר ירינום דברי המושלים על לשון המואבים חשבנו כי תאבד חשבון ונעשה שממה כל הארץ עד נופח או הם דברי משה הדרשן:
 
 
-AND WE HAVE LAID WASTE. *Va-nashim* comes from a double root.⁹⁵. It comes from the root *shin, mem, mem*. The *chirik* is in place of a short *kamatz*.⁹⁶. In other words, the word should have been vocalized *va-nashem*. Compare, *va-yasev* (led about) in *But God led the people about* (Ex. 13:18).⁹⁷. Rabbi Moses Ha-Kohen says that the *dagesh* in the *shin* of *va-nashim* compensates for a missing *alef*.⁹⁸ comes from the root *alef, shin, mem* (guilty). Compare, *Who teacheth us more than the beasts of the earth* (Job. 35:11) wherein an *alef* is missing in the word *mallefenu* (teacheth us).⁹⁹. The word *va-nashim* is related to the word *tesham*¹⁰⁰. (shall bear her guilt) in *Samaria shall bear her guilt* (Hos. 14:1). Some say that Heshbon was always the city of Sihon.¹⁰¹ In this case, *Come ye to Heshbon* (v. 27) is the line that the poets directed at the Moabites who came as captive to Heshbon. And *for a fire is gone out of Heshbon* is a metaphor for the army of Sihon. When the poets speak on behalf of the Moabites, they say, we thought that Heshbon will be destroyed¹⁰² and the entire land will be laid waste even unto Nophah. Or these¹⁰³ (v. 30). are the words of Moses.
+AND WE HAVE LAID WASTE. *Va-nashim* comes from a double root.⁹⁵ The *chirik* is in place of a short *kamatz*.⁹⁶ Compare, *va-yasev* (led about) in *But God led the people about* (Ex. 13:18).⁹⁷ Rabbi Moses Ha-Kohen says that the *dagesh* in the *shin* of *va-nashim* compensates for a missing *alef*.⁹⁸ Compare, *Who teacheth us more than the beasts of the earth* (Job. 35:11) wherein an *alef* is missing in the word *mallefenu* (teacheth us).⁹⁹ The word *va-nashim* is related to the word *tesham*¹⁰⁰ (shall bear her guilt) in *Samaria shall bear her guilt* (Hos. 14:1). Some say that Heshbon was always the city of Sihon.¹⁰¹ In this case, *Come ye to Heshbon* (v. 27) is the line that the poets directed at the Moabites who came as captive to Heshbon. And *for a fire is gone out of Heshbon* is a metaphor for the army of Sihon. When the poets speak on behalf of the Moabites, they say, we thought that Heshbon will be destroyed¹⁰² and the entire land will be laid waste even unto Nophah. Or these¹⁰³ are the words of Moses.
 
 footnotes:
-⁹⁵ Even though it is spelled with one mem
-⁹⁶ A tzere
-⁹⁷ Which is vocalized with a tzere
-⁹⁸ According to Rabbi Moses, va-nashim
-⁹⁹ Which comes from the root alef, lamed, peh
-¹⁰⁰ In other words, it comes from the root alef, shin, mem
+⁹⁵ Even though it is spelled with one mem. It comes from the root shin, mem, mem.
+⁹⁶ A tzere. In other words, the word should have been vocalized va-nashem.
+⁹⁷ Which is vocalized with a tzere.
+⁹⁸ According to Rabbi Moses, va-nashim comes from the root alef, shin, mem (guilty).
+⁹⁹ Which comes from the root alef, lamed, peh.
+¹⁰⁰ In other words, it comes from the root alef, shin, mem.
 ¹⁰¹ See I.E. on verses 26-28.
 ¹⁰² They interpret our verse as follows: We (the Moabites) shot at them. W e thought Heshbon is perished…even unto Nophah.
-¹⁰³ We have shot at them…unto Nophah
+¹⁰³ We have shot at them…unto Nophah (v. 30).
 
 
 
@@ -12111,10 +12109,10 @@ footnotes:
 **ויפנו.** פירשתיו:
 
 
-AND THEY TURNED. I have already explained its meaning.¹⁰⁴ (and they turned). See I.E. on Ex. 10:6 (Vol. 2, p. 186). I.E. explains there that *va-yifnu* means, and they faced.
+AND THEY TURNED. I have already explained its meaning.¹⁰⁴
 
 footnotes:
-¹⁰⁴ The meaning of va-yifnu
+¹⁰⁴ The meaning of va-yifnu (and they turned). See I.E. on Ex. 10:6 (Vol. 2, p. 186). I.E. explains there that va-yifnu means, and they faced.
 
 
 ###### Ibn Ezra on Numbers 21:33:2
@@ -12125,10 +12123,10 @@ footnotes:
 **אדרעי.** אל אדרעי דרך קצרה:
 
 
-EDREI. To Edrei. Scripture is being brief.¹⁰⁵ (to).
+EDREI. To Edrei. Scripture is being brief.¹⁰⁵
 
 footnotes:
-¹⁰⁵ In omitting the preposition el
+¹⁰⁵ In omitting the preposition el (to).
 
 
 
@@ -12142,10 +12140,10 @@ footnotes:
 **השאיר לו.** אחד מישראל:
 
 
-NONE LEFT HIM REMAINING. No one of the Israelites.¹⁰⁶) him [Og] no remainder. Since the first part of the verse is in the plural, our clause should have read, until they left (*hishiru*) him no remainder. Hence I.E.’s comment.
+NONE LEFT HIM REMAINING. No one of the Israelites.¹⁰⁶
 
 footnotes:
-¹⁰⁶ The verse literally reads, until he left (hishir
+¹⁰⁶ The verse literally reads, until he left (hishir) him [Og] no remainder. Since the first part of the verse is in the plural, our clause should have read, until they left (hishiru) him no remainder. Hence I.E.’s comment.
 
 
 
@@ -12162,11 +12160,11 @@ footnotes:
 **לאמורי.** בקמצות הלמ"ד והטעם לידוע שהוא סיחון ועוג ולא הי' במלכי כנען גדולים כאלה והעד אשר כגובה ארזים גבהו:
 
 
-TO THE AMORITES. The *lamed* prefixed to the word *emori* (Amorite) is vocalized with a *kamatz*.¹ so vocalized indicates the definite article. Its reference is to the famous Amorites Sihon and Og. There were no kings among the Canaanites as great as they. *Whose height was like the height of the cedars* (Amos 2:9) is proof of this.² [Sihon and Og] *before them, Whose height was like the height of the cedars* (Amos 2:9).
+TO THE AMORITES. The *lamed* prefixed to the word *emori* (Amorite) is vocalized with a *kamatz*.¹ Its reference is to the famous Amorites Sihon and Og. There were no kings among the Canaanites as great as they. *Whose height was like the height of the cedars* (Amos 2:9) is proof of this.²
 
 footnotes:
-¹ A lamed
-² The entire verse reads: Yet I destroyed the Amorite
+¹ A lamed so vocalized indicates the definite article.
+² The entire verse reads: Yet I destroyed the Amorite [Sihon and Og] before them, Whose height was like the height of the cedars (Amos 2:9).
 
 
 
@@ -12191,10 +12189,10 @@ AND MOAB WAS SORE AFRAID. *Va-yagar* means was afraid. *Guru lakhem* (be ye afra
 **ויקץ.** כמו הפוך וכמוהו נעלה ביהודה ונקיצנה:
 
 
-AND MOAB WAS OVERCOME WITH DREAD. *Va-yakatz* (overcome with dread) has the same meaning as a similarly spelled word whose letters are inverted.³ is spelled *vav, yod, tzadi, kof. Va-yakatz* is spelled *vav, yod, kof, tzadi*. *U-nekitzennah* (and vex it) in *Let us go up against Judah, and vex it* (Is. 7:6) is similar.
+AND MOAB WAS OVERCOME WITH DREAD. *Va-yakatz* (overcome with dread) has the same meaning as a similarly spelled word whose letters are inverted.³ *U-nekitzennah* (and vex it) in *Let us go up against Judah, and vex it* (Is. 7:6) is similar.
 
 footnotes:
-³ Va-yatzak. Va-yatzak
+³ Va-yatzak. Va-yatzak is spelled vav, yod, tzadi, kof. Va-yakatz is spelled vav, yod, kof, tzadi.
 
 
 
@@ -12222,10 +12220,10 @@ footnotes:
 **ילחכו כלחוך.** שנים בנינים:
 
 
-NOW WILL THIS MULTITUDE LICK UP…AS THE OX LICKETH UP. *Yelachakhu* (will…lick up) and *ki-lechokh* (as…licketh up) are two different conjugations.⁵ (will…lick up) is in the *pi’el. Ki-lechokh* (as…licketh up) is a *kal*. Both words come from the root *lamed, chet, caf*.
+NOW WILL THIS MULTITUDE LICK UP…AS THE OX LICKETH UP. *Yelachakhu* (will…lick up) and *ki-lechokh* (as…licketh up) are two different conjugations.⁵
 
 footnotes:
-⁵ Yelachakhu
+⁵ Yelachakhu (will…lick up) is in the pi’el. Ki-lechokh (as…licketh up) is a kal. Both words come from the root lamed, chet, caf.
 
 
 
@@ -12239,10 +12237,10 @@ footnotes:
 **פתורה.** כמו מצרימה אל פתור:
 
 
-TO PETHOR. *Pethorah* means to Pethor.⁶ at the end of the word is in place of the preposition to. Compare, *mitzrayemah* (to Egypt) (Gen. 37:25).
+TO PETHOR. *Pethorah* means to Pethor.⁶ Compare, *mitzrayemah* (to Egypt) (Gen. 37:25).
 
 footnotes:
-⁶ The heh
+⁶ The heh at the end of the word is in place of the preposition to.
 
 
 ###### Ibn Ezra on Numbers 22:5:2
@@ -12253,14 +12251,14 @@ footnotes:
 **ארץ בני עמו.** והם ארמים וכן מפתור ארם נהרים ובדרש שבלעם הוא בלע כי זה ארמי ואם בעבור בעור אביו הנה בן אחשורוש קודם אחשורוש רק הם שנים:
 
 
-TO THE LAND OF THE CHILDREN OF HIS PEOPLE. Who were Arameans. Scripture similarly states, *from Pethor of Aram-naharaim* (Deut. 23:5). The midrash⁷. 105a. Also see *Targum Jonathan* on Gen. 36:32. identifies Balaam with Bela.⁸ [However, the identification is untenable] because Balaam was an Aramean. If we identify Balaam with Bela because of Beor his father,⁹. then, lo and behold, the son of Ahasuerus¹⁰ lived before Ahasuerus.¹¹ 1:1), King Ahasuerus mentioned in the Book of Esther had a son called Darius. There was also a King Darius who lived before Ahasuerus mentioned in the book of Esther. If every Darius in the Bible is one and the same person, then Darius son of Ahasuerus lived before Ahasuerus his father. See I.E. on Dan. 9:1 and Esth. 1:1. They¹² are definitely two different people.
+TO THE LAND OF THE CHILDREN OF HIS PEOPLE. Who were Arameans. Scripture similarly states, *from Pethor of Aram-naharaim* (Deut. 23:5). The midrash⁷ identifies Balaam with Bela.⁸ [However, the identification is untenable] because Balaam was an Aramean. If we identify Balaam with Bela because of Beor his father,⁹ then, lo and behold, the son of Ahasuerus¹⁰ lived before Ahasuerus.¹¹ They¹² are definitely two different people.
 
 footnotes:
-⁷ See San
+⁷ See San. 105a. Also see Targum Jonathan on Gen. 36:32.
 ⁸ An Edomite king mentioned in Gen. 36:32.
-⁹ Both Bela and Balaam had a father called be’or
+⁹ Both Bela and Balaam had a father called be’or.
 ¹⁰ Darius. See Dan. 9:1.
-¹¹ Esth. 1:1. I.E.’s point is that names alone cannot serve to identify historical figures, for more than one person have the same name. According to the midrash (Esther Rabbah
+¹¹ Esth. 1:1. I.E.’s point is that names alone cannot serve to identify historical figures, for more than one person have the same name. According to the midrash (Esther Rabbah 1:1), King Ahasuerus mentioned in the Book of Esther had a son called Darius. There was also a King Darius who lived before Ahasuerus mentioned in the book of Esther. If every Darius in the Bible is one and the same person, then Darius son of Ahasuerus lived before Ahasuerus his father. See I.E. on Dan. 9:1 and Esth. 1:1.
 ¹² Bela and Balaam.
 
 
@@ -12300,13 +12298,13 @@ footnotes:
 **ארה לי.** לשון צווי מפעלי הכפל בחסרון אות הכפל וכן קבה לי והנה קוב על משקל שמור וקבה לי בחסרון הה"א על דרך משקל שכב רכב צלח:
 
 
-CURSE ME. The word *arah* (curse) is an imperative. It comes from a double root with one of the double letters missing. The same is true of with the word *kavah* (curse) in curse me (v. 18). The word *kov* (curse) is vocalized according to the paradigm of *shemor* (keep).¹⁴. *Kavah*¹⁵ is an elongated form of *kav*. in *kavah li* (curse me) minus the *heh*¹⁶. follows the paradigm of *shechav* (lie), *rekhav* (ride), and *tzelach* (rested on).¹⁷.
+CURSE ME. The word *arah* (curse) is an imperative. It comes from a double root with one of the double letters missing. The same is true of with the word *kavah* (curse) in curse me (v. 18). The word *kov* (curse) is vocalized according to the paradigm of *shemor* (keep).¹⁴ *Kavah*¹⁵ in *kavah li* (curse me) minus the *heh*¹⁶ follows the paradigm of *shechav* (lie), *rekhav* (ride), and *tzelach* (rested on).¹⁷
 
 footnotes:
-¹⁴ It is vocalized with a cholam
-¹⁵ Kavah
-¹⁶ Pronounced kav
-¹⁷ They are all vocalized with a pattach
+¹⁴ It is vocalized with a cholam.
+¹⁵ Kavah is an elongated form of kav.
+¹⁶ Pronounced kav.
+¹⁷ They are all vocalized with a pattach.
 
 
 ###### Ibn Ezra on Numbers 22:6:2
@@ -12317,13 +12315,13 @@ footnotes:
 **נכה בו.** שם הפועל ואין טענה בעבור היותו בה"א כי הנה כמוהו לכלה הפשע:
 
 
-THAT WE MAY SMITE THEM. *Nakkeh* (that we may smite them)¹⁸. is an infinitive. The fact that it ends in a *heh* is no argument against the latter,¹⁹ changes to a *tav* in the infinitive in words ending in a *heh*. Thus our word should have read *le-nakkot*. Hence I.E.’s comment. for the word *le-khalle*²⁰. (to finish), in *to finish the transgression* (Dan. 9:24) is similar.²¹ rather than the more usual form *le-khallot*.
+THAT WE MAY SMITE THEM. *Nakkeh* (that we may smite them)¹⁸ is an infinitive. The fact that it ends in a *heh* is no argument against the latter,¹⁹ for the word *le-khalle*²⁰ (to finish), in *to finish the transgression* (Dan. 9:24) is similar.²¹
 
 footnotes:
-¹⁸ From the root nun, caf, heh
-¹⁹ The heh
-²⁰ From the root caf, lamed, heh
-²¹ It too is an infinitive, and Scripture employs the form le-khalle
+¹⁸ From the root nun, caf, heh.
+¹⁹ The heh changes to a tav in the infinitive in words ending in a heh. Thus our word should have read le-nakkot. Hence I.E.’s comment.
+²⁰ From the root caf, lamed, heh.
+²¹ It too is an infinitive, and Scripture employs the form le-khalle rather than the more usual form le-khallot.
 
 
 ###### Ibn Ezra on Numbers 22:6:3
@@ -12334,13 +12332,13 @@ footnotes:
 **יואר.** הוי"ו הנח הנעלם תחת הדגש שהוא תחת אות הכפל כמו על כמון יושב ולא היה כמוהו מאותו בנין בעבור אות הגרון כמשפט:
 
 
-IS CURSED. The silent *vav of yu’ar* (is cursed) is in place of a *dagesh*, which is in place of the missing double letter.²² is *alef, resh, resh. Yu’ar* is spelled with only one *resh*. Compare, *yusav*²³ and *yu’ar* are both *pu’als*. (turned about)²⁴ comes from the root *samekh, bet, bet*. In I.E.’s version of Scripture, unlike our versions, it does not have a *dagesh*. in *turned about upon the cummin* (Is. 28:27). There is no other word like it in this form, because of the rules concerning gutturals.²⁵. A guttural according to the rules of grammar does not receive a *dagesh*.
+IS CURSED. The silent *vav of yu’ar* (is cursed) is in place of a *dagesh*, which is in place of the missing double letter.²² Compare, *yusav*²³ (turned about)²⁴ in *turned about upon the cummin* (Is. 28:27). There is no other word like it in this form, because of the rules concerning gutturals.²⁵
 
 footnotes:
-²² The root of yu’ar
-²³ Yusav
-²⁴ Yusav
-²⁵ The alef
+²² The root of yu’ar is alef, resh, resh. Yu’ar is spelled with only one resh.
+²³ Yusav and yu’ar are both pu’als.
+²⁴ Yusav comes from the root samekh, bet, bet. In I.E.’s version of Scripture, unlike our versions, it does not have a dagesh.
+²⁵ The alef. A guttural according to the rules of grammar does not receive a dagesh.
 
 
 
@@ -12368,11 +12366,11 @@ footnotes:
 **וקסמים בידם.** אמר רבי שמואל הנגיד הספרדי ז"ל שטעמו ודמי הקסמים וראיתי מבידם ולא אמר כלום רק הוא כמשמעו וספר הכתוב ששלח אל קוסם קוסמים כמוהו ועוד שלא יוכל להתעכב לאמר לא אמצא יום נבחר ושעה נבחרת ללכת ולקוב כי הם אנשי אומנותו והעד שפירושו כאשר הוא שאמר הכתוב בימינו היה הקסם:
 
 
-WITH THE REWARDS OF DIVINATION IN THEIR HAND. Rabbi Samuel Ha-Nagid the Sephardi, of blessed memory, said that the meaning of *u-kesamim* (with the reward of divination)²⁷ is payment for divination. He offers as proof the word *be-yadam* (in their hand).²⁸ refers to the money which they brought with them for the divination. However, he says nothing. *U-kesamim be-yadam* is to be taken literally.²⁹ Scripture tells us that Balak sent diviners like himself to the diviner [Balaam]. Furthermore, Balaam would not be able to tarry, saying, “I can not find a propitious day, and a propitious hour to go and curse,” for the messengers were members of his guild. *In his right hand is the instrument of divination*³⁰ (ha-kesom) (Ez. 21:27) is proof that *u-kesamim be-yadam* is to be taken literally.³¹
+WITH THE REWARDS OF DIVINATION IN THEIR HAND. Rabbi Samuel Ha-Nagid the Sephardi, of blessed memory, said that the meaning of *u-kesamim* (with the reward of divination)²⁷ is payment for divination. He offers as proof the word *be-yadam* (in their hand).²⁸ However, he says nothing. *U-kesamim be-yadam* is to be taken literally.²⁹ Scripture tells us that Balak sent diviners like himself to the diviner [Balaam]. Furthermore, Balaam would not be able to tarry, saying, “I can not find a propitious day, and a propitious hour to go and curse,” for the messengers were members of his guild. *In his right hand is the instrument of divination*³⁰ (ha-kesom) (Ez. 21:27) is proof that *u-kesamim be-yadam* is to be taken literally.³¹
 
 footnotes:
 ²⁷ Balaam was the diviner, not the messengers sent to him. Hence Rabbi Samuel’s interpretation.
-²⁸ Rabbi Samuel believed that in their hand
+²⁸ Rabbi Samuel believed that in their hand refers to the money which they brought with them for the divination.
 ²⁹ It refers to instruments of divination.
 ³⁰ Translated literally.
 ³¹ For the verse shows that instruments of divination were held in the hand.
@@ -12418,11 +12416,11 @@ footnotes:
 **מי האנשים האלה.** פתחון ותחלת דבור כמו אי הבל אחיך והנה הוא כחש והשם אמר לו קול דמי אחיך:
 
 
-WHAT MEN ARE THESE. This was a way of opening and starting a conversation.³⁴ It is similar to *Where is Abel thy brother* (Gen. 4:9). Now Cain denied [knowledge of Abel’s whereabouts]. However, God told him, *the voice of thy brother’s blood crieth out unto Me* (Gen. 4 :10).³⁵ was merely a way of starting a conversation.
+WHAT MEN ARE THESE. This was a way of opening and starting a conversation.³⁴ It is similar to *Where is Abel thy brother* (Gen. 4:9). Now Cain denied [knowledge of Abel’s whereabouts]. However, God told him, *the voice of thy brother’s blood crieth out unto Me* (Gen. 4 :10).³⁵
 
 footnotes:
 ³⁴ God knew who the men were.
-³⁵ Thus God knew where Abel was. Hence, Where is Abel thy brother
+³⁵ Thus God knew where Abel was. Hence, Where is Abel thy brother was merely a way of starting a conversation.
 
 
 
@@ -12450,15 +12448,15 @@ FOR THEY ARE BLESSED. Its meaning is, you cannot curse them, for I have blessed 
 **שרי בלק.** ולא הזכיר זקני מדין כי בלק הוא העיקר והוא השולח אליו אמר ר' משה הכהן הספרדי ז"ל כי אף על פי שסימן הפועל ביו"ד לא יתכן להיותו כי אם בנו"ן כמו הלהרגני לא יאמר הלהרגי והנה שכח לתתי להלך עמכם לא אבה יבמי ור' יונה המדקדק אמר כי היו"ד נוסף ואיננו נכון:
 
 
-THE PRINCES OF BALAK. Scripture does not mention the elders of Midian,³⁶ for Balak was the protagonist and he sent the messengers to Balaam. Rabbi Moses Ha-Kohen the Spaniard, of blessed memory, says that even though the *yod* is the sign of the object³⁷ (give me). it can only come with a *nun*.³⁸ has to be added to the verb in order to indicate the object. Compare, *ha-lehorgeni* (thinkest thou to kill me) (Ex. 2:14). It does not read *ha-lehorgi*. However, he forgot *le-titti* (to give me) in *to give me leave to go with you* [our verse] and *yabbemi* (perform the duty of a husband’s brother unto me) in *he will not perform the duty of a husband’s brother unto me* (Deut. 25:7).³⁹ alone. Rabbi Jonah the grammarian says that the *yod* of *le-titti*⁴⁰ means the same as *la-tet*. It means to give, not to give me. is superfluous, but what he says is incorrect.⁴¹ does not mean that the object (me) is missing.
+THE PRINCES OF BALAK. Scripture does not mention the elders of Midian,³⁶ for Balak was the protagonist and he sent the messengers to Balaam. Rabbi Moses Ha-Kohen the Spaniard, of blessed memory, says that even though the *yod* is the sign of the object³⁷ it can only come with a *nun*.³⁸ Compare, *ha-lehorgeni* (thinkest thou to kill me) (Ex. 2:14). It does not read *ha-lehorgi*. However, he forgot *le-titti* (to give me) in *to give me leave to go with you* [our verse] and *yabbemi* (perform the duty of a husband’s brother unto me) in *he will not perform the duty of a husband’s brother unto me* (Deut. 25:7).³⁹ Rabbi Jonah the grammarian says that the *yod* of *le-titti*⁴⁰ is superfluous, but what he says is incorrect.⁴¹
 
 footnotes:
 ³⁶ See verse 4 and 7.
-³⁷ When suffixed to a verb, as in titti
-³⁸ That is, the suffix ni
-³⁹ In both of these words the object is indicated by the yod
-⁴⁰ In other words, le-titti
-⁴¹ For the absence of the nun
+³⁷ When suffixed to a verb, as in titti (give me).
+³⁸ That is, the suffix ni has to be added to the verb in order to indicate the object.
+³⁹ In both of these words the object is indicated by the yod alone.
+⁴⁰ In other words, le-titti means the same as la-tet. It means to give, not to give me.
+⁴¹ For the absence of the nun does not mean that the object (me) is missing.
 
 
 
@@ -12489,12 +12487,12 @@ footnotes:
 **רבים.** כמשמעו או גדולים כמו על כל רב ביתו קרית מלך רב והוא דוד כי כן תקרא קרית חנה דוד:
 
 
-MORE. The word *rabbim* (more) is to be taken literally,⁴³ or it is to be rendered as great.⁴⁴). Compare, *to all the officers* (rav) *of his house* (Esth. 1:8)⁴⁵. and *The city*⁴⁶ *of the great king* (rav) (Ps. 48:3), that is, David, for the city was called *the city where David encamped* (Is. 29:1).
+MORE. The word *rabbim* (more) is to be taken literally,⁴³ or it is to be rendered as great.⁴⁴ Compare, *to all the officers* (rav) *of his house* (Esth. 1:8)⁴⁵ and *The city*⁴⁶ *of the great king* (rav) (Ps. 48:3), that is, David, for the city was called *the city where David encamped* (Is. 29:1).
 
 footnotes:
 ⁴³ It is to be rendered as more.
-⁴⁴ In this case, our term is to be rendered as great princes (sarim rabbim
-⁴⁵ I.E. renders this as to all the great of his house
+⁴⁴ In this case, our term is to be rendered as great princes (sarim rabbim).
+⁴⁵ I.E. renders this as to all the great of his house.
 ⁴⁶ The reference is to Jerusalem.
 
 
@@ -12537,11 +12535,11 @@ footnotes:
 **מלא ביתו.** ביתו מלא וכן מלא כל הארץ כבודו כי רבים טעו שחשבו כי כבוד השם הוא מלא העולם כטעם לה' הארץ ומלואה:
 
 
-HIS HOUSE FULL. *Melo beto* means his house full.⁴⁸ *Melo khol ha-aretz kevodo* (the whole earth is full of His glory) (Is. 6:3) is similar. Many err who thought that the meaning of the latter is that the contents of the earth is God’s glory,⁴⁹). However, this interpretation is incorrect, for God’s glory consists of much more than the contents of the earth. as in *the earth is the Lord’s, and the fulness thereof* (Ps. 24:1).
+HIS HOUSE FULL. *Melo beto* means his house full.⁴⁸ *Melo khol ha-aretz kevodo* (the whole earth is full of His glory) (Is. 6:3) is similar. Many err who thought that the meaning of the latter is that the contents of the earth is God’s glory,⁴⁹ as in *the earth is the Lord’s, and the fulness thereof* (Ps. 24:1).
 
 footnotes:
 ⁴⁸ And not the fullness of his house.
-⁴⁹ They interpreted the verse (Is. 6:3) to mean that God’s glory consists of the contents of the earth (melo khol ha-aretz
+⁴⁹ They interpreted the verse (Is. 6:3) to mean that God’s glory consists of the contents of the earth (melo khol ha-aretz). However, this interpretation is incorrect, for God’s glory consists of much more than the contents of the earth.
 
 
 ###### Ibn Ezra on Numbers 22:18:2
@@ -12552,14 +12550,14 @@ footnotes:
 **קטנה או גדולה.** תאר השם ויחסר מקום השם וכן ועשיר יענה עזות ומאכלו בריאה:
 
 
-SMALL OR GREAT. The words *ketannah* (small) and *gedolah* (great) are adjectives. However, the nouns⁵⁰ are missing. *But the rich man answers impudent*⁵¹ (Prov. 18:23)⁵² is short for, but the rich answers impudent words. Thus here too the noun which the adjective modifies is missing. and, *and his food fat*⁵³ (Hab. 1:16)⁵⁴ is short for, And his food a fat lamb. See I.E. on Hab. 1:16. are similar.
+SMALL OR GREAT. The words *ketannah* (small) and *gedolah* (great) are adjectives. However, the nouns⁵⁰ are missing. *But the rich man answers impudent*⁵¹ (Prov. 18:23)⁵² and, *and his food fat*⁵³ (Hab. 1:16)⁵⁴ are similar.
 
 footnotes:
 ⁵⁰ Which they modify.
 ⁵¹ Translated literally.
-⁵² But the rich man answers impudent
+⁵² But the rich man answers impudent is short for, but the rich answers impudent words. Thus here too the noun which the adjective modifies is missing.
 ⁵³ Translated literally.
-⁵⁴ And his food fat
+⁵⁴ And his food fat is short for, And his food a fat lamb. See I.E. on Hab. 1:16.
 
 
 
@@ -12573,10 +12571,10 @@ footnotes:
 **בזה.** במקום הזה אמר הגאון ז"ל אם יטעון טוען ויאמר אחר שאמר השם לא תלך עמהם איך אמר קום לך אתם יש להשיב כי השם לא רצה שילך עם האנשים הראשונים עד שיבואו שרים נכבדים מהם ולפי דעתי אין צורך רק טעמו כטעם שלח לך אנשים כי השם אמר לישראל עלה רש והם לא האמינו רק אמרו נשלחה אנשים לפנינו אז שאל משה את השם ואמר לו שלח לך אנשים ואחר שאמר השם לבלעם לא תאור את העם מה צורך היה לו לומר ואדעה מה יוסף ה' דבר רק חשב בלבו מחשבה רעה והשם אמר לו לך עם האנשים רק השמר לך שלא תדבר רק מה שאומר לך והעד על פירושי ויחר אף אלהים כי הולך הוא:
 
 
-HERE.⁵⁵, literally means in this. Hence I.E.’s comment. In this place. The Gaon, of blessed memory,⁵⁶ says: Should someone argue and say, “How could God tell Balaam rise up, *go with them* (v. 20) after telling him *Thou shalt not go with them* (12)?”⁵⁷ Then we can answer him that God did not want Balaam to go with these messengers but to wait until Balak sent messengers more honorable than they. However, I believe that there is no need for the Gaon’s interpretation. Its meaning is similar to God telling Israel, *Send thou men* (Num. 13:2) and *go up, take possession* (Deut. 1:21). Israel did not believe.⁵⁸ On the contrary, they said, *Let us send men before us* (Deut. 1:22). Moses then asked God.⁵⁹ God told him, *Send thou men* (Num. 13:2).⁶⁰ Now after God told Balaam, *thou shalt not curse the people* (v. 12), what need did Balaam have to say, *that I may know what the Lord will speak unto me more* (v. 19)? Balaam had an evil thought in his heart. God told him go with the men, but take care that you do not say anything save that which I will tell you. *And God’s anger was kindled because he went* (v. 22) is proof that my explanation is correct.⁶¹
+HERE.⁵⁵ In this place. The Gaon, of blessed memory,⁵⁶ says: Should someone argue and say, “How could God tell Balaam rise up, *go with them* (v. 20) after telling him *Thou shalt not go with them* (12)?”⁵⁷ Then we can answer him that God did not want Balaam to go with these messengers but to wait until Balak sent messengers more honorable than they. However, I believe that there is no need for the Gaon’s interpretation. Its meaning is similar to God telling Israel, *Send thou men* (Num. 13:2) and *go up, take possession* (Deut. 1:21). Israel did not believe.⁵⁸ On the contrary, they said, *Let us send men before us* (Deut. 1:22). Moses then asked God.⁵⁹ God told him, *Send thou men* (Num. 13:2).⁶⁰ Now after God told Balaam, *thou shalt not curse the people* (v. 12), what need did Balaam have to say, *that I may know what the Lord will speak unto me more* (v. 19)? Balaam had an evil thought in his heart. God told him go with the men, but take care that you do not say anything save that which I will tell you. *And God’s anger was kindled because he went* (v. 22) is proof that my explanation is correct.⁶¹
 
 footnotes:
-⁵⁵ Hebrew, ba-zeh
+⁵⁵ Hebrew, ba-zeh, literally means in this. Hence I.E.’s comment.
 ⁵⁶ Rabbi Saadiah Gaon.
 ⁵⁷ According to the medieval Jewish philosophers, God does not change His mind.
 ⁵⁸ That they could conquer the Canaanites without first spying out the land.
@@ -12662,11 +12660,11 @@ footnotes:
 **במשעול הכרמים.** פירושו כפי מקומו כדברי המתרגם ארמית כי אין ריע לו:
 
 
-IN A HOLLOW WAY BETWEEN THE VINEYARDS. The word *mishol* (hollow way) is to be interpreted according to its context, for it is not found again in Scripture.⁶⁷ It should be explained as the Aramaic translation renders it.⁶⁸ as *be-shevil* (in a path).
+IN A HOLLOW WAY BETWEEN THE VINEYARDS. The word *mishol* (hollow way) is to be interpreted according to its context, for it is not found again in Scripture.⁶⁷ It should be explained as the Aramaic translation renders it.⁶⁸
 
 footnotes:
 ⁶⁷ Hence we do not know its exact meaning.
-⁶⁸ Onkelos renders be-mishol
+⁶⁸ Onkelos renders be-mishol as be-shevil (in a path).
 
 
 
@@ -12680,10 +12678,10 @@ footnotes:
 **ותלחץ אל הקיר.** היא לחצה עצמה:
 
 
-AND SHE THRUST HERSELF UNTO THE WALL. *Va-tillachetz* is to be rendered, and she thrust herself.⁶⁹ is, and she was thrust. Hence I.E.’s comment.
+AND SHE THRUST HERSELF UNTO THE WALL. *Va-tillachetz* is to be rendered, and she thrust herself.⁶⁹
 
 footnotes:
-⁶⁹ The literal meaning of va-tillachetz
+⁶⁹ The literal meaning of va-tillachetz is, and she was thrust. Hence I.E.’s comment.
 
 
 ###### Ibn Ezra on Numbers 22:25:2
@@ -12725,12 +12723,12 @@ footnotes:
 **ויפתח ה'.** אחז"ל שי' דברים נבראו בערב שבת בין השמשות ולפי דעתי שהטעם שגזר השם לחדש באותות האלה שהם חוץ לתולדות ויאמר הגאון כי לא דברה האתון ורב שמואל בן חפני תפסו ורב שמואל הספרדי בעל השירים חשב להציל הנתפס ודע כי אנשי שקול הדעת הוצרכו להוציא הדברים ממשמעם כי אמדו שהשם לא יחדש אות בעולם לשנות המנהג שברא רק להצדיק נביאו ולא אמרו אמת כי הנה חנניה מישאל ועזריה נעשה להם אות ולא היו נביאים ויש מהם אומרים כי בלעם נביא היה והאמת כי נבואתו היתה בעבור כבוד ישראל כי קוסם היה וכן קראו הכתוב ויש אומרים כי היה יודע דעת עליונים לקבל כחם למטה בצורות וזה טעם ואשר תאור יואר והנכון בעיני כי היה יודע מזלות ובעת ראותו במזל של שום אדם שהגיע עת רעתו היה מקלל אותו ובבא הרעה אל המקולל יחשבו הרואים והשומעים הנמצאים כי בעבור קללתו באה הרעה והעד שדבר במרמה עם שרי בלק וזה טעם לא אוכל לעבור את פי ה' אלהי כי אין יכולת בנוצר לשנות מעשה היוצר או גזרתו והסוד כי החלק לא ישנה החלק רק גזירות הכל תשנה גזירת החלק ולא אוכל לגלות זה הסוד כי עמוק הוא והישר כי האתון דברה ואם תבין סוד מלאכי אברהם גם יעקב אז תבין האמת:
 
 
-AND THE LORD OPENED THE MOUTH OF THE ASS. The rabbis, of blessed memory, said that ten things were created on Sabbath eve at twilight.⁷² 5:6. I believe that this means that God specifically decreed the creation of these miraculous phenomena,⁷³ 5:6. for they are beyond the laws of nature.⁷⁴ 5:6. The Gaon⁷⁵ says that the ass did not speak. Rabbi Samuel the son of Hofni attacked the Gaon.⁷⁶ However, Rabbi Samuel the Spanish poet tried to save the one who was attacked.⁷⁷ Note, the rationalists had a need for a non-literal interpretation of our text, for they said that God would not create signs in the world to change the laws which he created.⁷⁸ He would do so only to justify his prophet.⁷⁹ However, they did not speak the truth, for, look, a miracle was done for Hananiah, Mishael, and Azariah, who were not prophets.⁸⁰ Some of them⁸¹ say that Balaam was a prophet.⁸² However, the truth is that his prophecy⁸³ was because of Israel’s glory, for Balaam was a diviner. Indeed, this is how Scripture refers to him.⁸⁴ (Josh. 13:22). Some say that Balaam knew the mind of the heavenly beings and was able to channel them by images that he made.⁸⁵ This is the meaning of *and he whom thou cursest is cursed* (v. 6). However, it appears to me that Balaam was an astrologer. When Balaam saw in the star of a given person that an evil time had befallen him, he would curse him. When evil befell the one whom he cursed, then those who witnessed and heard the imprecation thought that the evil came because of Balaam’s curse. The fact that Balaam spoke with guile to the lords of Balak is proof of this.⁸⁶ The meaning of *I can not go beyond the word of the Lord my God* (v. 18) is, it is not in the hand of any created being to change a deed or a decree of God. The secret is, the part⁸⁷ can not change a part.⁸⁸ It is only the decree of the All⁸⁹ which can change the decree of the part.⁹⁰ I cannot reveal this secret for it is very deep. The correct interpretation is, the ass spoke. If you understand the secret of the angels of Abraham⁹¹ and of Jacob,⁹² then you will understand the truth.⁹³
+AND THE LORD OPENED THE MOUTH OF THE ASS. The rabbis, of blessed memory, said that ten things were created on Sabbath eve at twilight.⁷² I believe that this means that God specifically decreed the creation of these miraculous phenomena,⁷³ for they are beyond the laws of nature.⁷⁴ The Gaon⁷⁵ says that the ass did not speak. Rabbi Samuel the son of Hofni attacked the Gaon.⁷⁶ However, Rabbi Samuel the Spanish poet tried to save the one who was attacked.⁷⁷ Note, the rationalists had a need for a non-literal interpretation of our text, for they said that God would not create signs in the world to change the laws which he created.⁷⁸ He would do so only to justify his prophet.⁷⁹ However, they did not speak the truth, for, look, a miracle was done for Hananiah, Mishael, and Azariah, who were not prophets.⁸⁰ Some of them⁸¹ say that Balaam was a prophet.⁸² However, the truth is that his prophecy⁸³ was because of Israel’s glory, for Balaam was a diviner. Indeed, this is how Scripture refers to him.⁸⁴ Some say that Balaam knew the mind of the heavenly beings and was able to channel them by images that he made.⁸⁵ This is the meaning of *and he whom thou cursest is cursed* (v. 6). However, it appears to me that Balaam was an astrologer. When Balaam saw in the star of a given person that an evil time had befallen him, he would curse him. When evil befell the one whom he cursed, then those who witnessed and heard the imprecation thought that the evil came because of Balaam’s curse. The fact that Balaam spoke with guile to the lords of Balak is proof of this.⁸⁶ The meaning of *I can not go beyond the word of the Lord my God* (v. 18) is, it is not in the hand of any created being to change a deed or a decree of God. The secret is, the part⁸⁷ can not change a part.⁸⁸ It is only the decree of the All⁸⁹ which can change the decree of the part.⁹⁰ I cannot reveal this secret for it is very deep. The correct interpretation is, the ass spoke. If you understand the secret of the angels of Abraham⁹¹ and of Jacob,⁹² then you will understand the truth.⁹³
 
 footnotes:
-⁷² Among them the mouth of Balaam’s ass. See Abot
-⁷³ Mentioned in Abot
-⁷⁴ In other words, these miraculous phenomena, one of which was the mouth of Balaam’s ass, were not actually created on Sabbath eve at twilight. God decreed that they come into being at their proper time. Maimonides makes a similar point in his commentary on Abot
+⁷² Among them the mouth of Balaam’s ass. See Abot 5:6.
+⁷³ Mentioned in Abot 5:6.
+⁷⁴ In other words, these miraculous phenomena, one of which was the mouth of Balaam’s ass, were not actually created on Sabbath eve at twilight. God decreed that they come into being at their proper time. Maimonides makes a similar point in his commentary on Abot 5:6.
 ⁷⁵ Rabbi Saadiah Gaon.
 ⁷⁶ For saying this.
 ⁷⁷ Rabbi Samuel the Spanish tried to defend Rabbi Saadiah Gaon.
@@ -12740,7 +12738,7 @@ footnotes:
 ⁸¹ The rationalists.
 ⁸² Hence God suspended the laws of nature for him.
 ⁸³ God’s appearance to Balaam.
-⁸⁴ Balaam…the soothsayer
+⁸⁴ Balaam…the soothsayer (Josh. 13:22).
 ⁸⁵ Balaam made images which had the power to manipulate the heavenly powers.
 ⁸⁶ First he told them that he couldn’t curse Israel. Then he hinted that he could.
 ⁸⁷ A human being. A human being is part of creation.
@@ -12771,10 +12769,10 @@ footnotes:
 **רגלים.** פירשתיו:
 
 
-TIMES. I have already explained the meaning of the term *regalim* (times).⁹⁴ means a foot. Hence I.E.’s comment.
+TIMES. I have already explained the meaning of the term *regalim* (times).⁹⁴
 
 footnotes:
-⁹⁴ It means times. See I.E.’s short commentary on Ex. 23:14. The word regel
+⁹⁴ It means times. See I.E.’s short commentary on Ex. 23:14. The word regel means a foot. Hence I.E.’s comment.
 
 
 
@@ -12850,10 +12848,10 @@ footnotes:
 **וישתחו לאפיו.** פירשתיו:
 
 
-AND BOWED HIS HEAD.¹⁰¹, literally, his nostrils. According to I.E. our phrase should be rendered, and he bowed with his nostrils. I have already explained its meaning.¹⁰²
+AND BOWED HIS HEAD.¹⁰¹ I have already explained its meaning.¹⁰²
 
 footnotes:
-¹⁰¹ Hebrew, appav
+¹⁰¹ Hebrew, appav, literally, his nostrils. According to I.E. our phrase should be rendered, and he bowed with his nostrils.
 ¹⁰² The nostrils protrude from the face and touch the ground when one bows. See I.E. on Gen. 19 and the notes thereto (Vol. 1, p. 202).
 
 
@@ -12868,17 +12866,17 @@ footnotes:
 **כי ירט.** הטעם עוות וכן על ידי רשעים ירטני שהוא מן רטה שאילו היה מן ירט היה ראוי להיות כמו יעטני ואם הם שני שרשים וכמוהו מעיל צדקה יעטני שהוא על משקל אשר יעצני כמו עוטה אור:
 
 
-BECAUSE THY WAY IS CONTRARY UNTO ME. The meaning of *yarat* (contrary) is perverse.¹⁰³ The word *yirteni* (twists me) in *And twists me by the hands of the wicked*¹⁰⁴ (Job 16:11), which comes from the root *resh, tet, heh*, is similar.¹⁰⁵ comes from the root *resh, tet, heh*. If *yirteni* comes from the root *yod, resh, tet*, then it should be vocalized like *ye’atani*¹⁰⁶ (He hath covered me) (Is. 61:10).¹⁰⁷. *Yarat* and *yirteni* have similar meanings even though they come from two different roots.¹⁰⁸ is *yod, resh, tet* and *yirteni* comes from *resh, tet, heh*. We find the same to be the case with the word *ye’atani* (*Ibid*.), which is vocalized like the word *ye’atzani* (given me counsel) (Ps. 16:7).¹⁰⁹ comes from the root *yod, ayin, tet*. *Ye’atani* is similar in meaning to *oteh* (coverest)¹¹⁰. in (Who coverest Thyself with light) (Ps. 104:2).¹¹¹
+BECAUSE THY WAY IS CONTRARY UNTO ME. The meaning of *yarat* (contrary) is perverse.¹⁰³ The word *yirteni* (twists me) in *And twists me by the hands of the wicked*¹⁰⁴ (Job 16:11), which comes from the root *resh, tet, heh*, is similar.¹⁰⁵ If *yirteni* comes from the root *yod, resh, tet*, then it should be vocalized like *ye’atani*¹⁰⁶ (He hath covered me) (Is. 61:10).¹⁰⁷ *Yarat* and *yirteni* have similar meanings even though they come from two different roots.¹⁰⁸ We find the same to be the case with the word *ye’atani* (*Ibid*.), which is vocalized like the word *ye’atzani* (given me counsel) (Ps. 16:7).¹⁰⁹ *Ye’atani* is similar in meaning to *oteh* (coverest)¹¹⁰ in (Who coverest Thyself with light) (Ps. 104:2).¹¹¹
 
 footnotes:
 ¹⁰³ I.E. renders our clause, because the way [you have chosen] is perverse in my sight.
 ¹⁰⁴ Translated according to I.E.
-¹⁰⁵ Thus yarat
+¹⁰⁵ Thus yarat comes from the root resh, tet, heh.
 ¹⁰⁶ In meaning.
-¹⁰⁷ Yeratani
-¹⁰⁸ The root of yarat
-¹⁰⁹ Ye’atani
-¹¹⁰ From the root ayin, tet, heh
+¹⁰⁷ Yeratani.
+¹⁰⁸ The root of yarat is yod, resh, tet and yirteni comes from resh, tet, heh.
+¹⁰⁹ Ye’atani comes from the root yod, ayin, tet.
+¹¹⁰ From the root ayin, tet, heh.
 ¹¹¹ Both of these words come from different roots but have a similar meaning.
 
 
@@ -12893,12 +12891,12 @@ footnotes:
 **ותראני האתון.** בקמץ גדול תחת קטן שהיה ראוי להיות ותראני ורבים כן אולי יתחלק לטעמים רבים ופה הוא כמו לולי ומלת גם לעד שמתה האתון אחר שדברה:
 
 
-AND THE ASS SAW ME. *Va-tirani* is spelled with a *pattach*¹¹². However, this appears to be an error. See Filwarg. in place of a *tzere*. It should have been vocalized *va-tireni*.¹¹³ There are many such cases.¹¹⁴ in place of *yireni*.
+AND THE ASS SAW ME. *Va-tirani* is spelled with a *pattach*¹¹² in place of a *tzere*. It should have been vocalized *va-tireni*.¹¹³ There are many such cases.¹¹⁴
 
 footnotes:
-¹¹² I.E. reads a long kamatz
+¹¹² I.E. reads a long kamatz. However, this appears to be an error. See Filwarg.
 ¹¹³ See I.E. on Ex. 14:11 (Vol. 2, p. 277) and the notes thereto.
-¹¹⁴ See Ex. 33:20, which employs yirani
+¹¹⁴ See Ex. 33:20, which employs yirani in place of yireni.
 
 
 ###### Ibn Ezra on Numbers 22:33:2
@@ -12909,11 +12907,11 @@ footnotes:
 **ואותה החייתי.** דרך קצרה וכן הטעם כאשר הרגתיה הרגתיך או הרגתיך לבדך ואותה החייתי:
 
 
-UNLESS. The word *ulai* (unless) has many meanings. Here it means unless. The word *even*¹¹⁵, literally, also. is evidence that the ass died after she spoke.¹¹⁶ you implies that he killed the ass.
+UNLESS. The word *ulai* (unless) has many meanings. Here it means unless. The word *even*¹¹⁵ is evidence that the ass died after she spoke.¹¹⁶
 
 footnotes:
-¹¹⁵ Hebrew, gam
-¹¹⁶ I would have slain also
+¹¹⁵ Hebrew, gam, literally, also.
+¹¹⁶ I would have slain also you implies that he killed the ass.
 
 
 ###### Ibn Ezra on Numbers 22:33:3
@@ -12924,12 +12922,12 @@ footnotes:
 וטעם **ואותה החייתי.** כי בן אדם בראותו המלאך ימות והעד ותנצל נפשי ודבר מנוח לעד אף כי הבהמה שאין לה שום שותפות עם רוח המלאך כבן אדם:
 
 
-AND SAVED HER ALIVE. Scripture is being brief. Its¹¹⁷. meaning is, as I killed her I would have killed you, or I would have killed you and left her alive.¹¹⁸ is short for, I would have killed you and left her alive. The above is explained by the following.¹¹⁹ implies that the ass died. The question arises, “Why?” When a person sees an angel, he dies. *And my life is preserved* (Gen. 32:1),¹²⁰ and the words of Manoah¹²¹ are proof. How much more so the case of a beast that has nothing in common with the spirit of an angel as a human being does.
+AND SAVED HER ALIVE. Scripture is being brief. Its¹¹⁷ meaning is, as I killed her I would have killed you, or I would have killed you and left her alive.¹¹⁸ The above is explained by the following.¹¹⁹ When a person sees an angel, he dies. *And my life is preserved* (Gen. 32:1),¹²⁰ and the words of Manoah¹²¹ are proof. How much more so the case of a beast that has nothing in common with the spirit of an angel as a human being does.
 
 footnotes:
-¹¹⁷ The meaning of surely now I had even slain thee, and saved her alive
-¹¹⁸ And saved her alive
-¹¹⁹ And saved her alive
+¹¹⁷ The meaning of surely now I had even slain thee, and saved her alive.
+¹¹⁸ And saved her alive is short for, I would have killed you and left her alive.
+¹¹⁹ And saved her alive implies that the ass died. The question arises, “Why?”
 ¹²⁰ Stated by Jacob with reference to seeing an angel.
 ¹²¹ Manoah saw an angel and was afraid that he would die. See Jud. 13:22.
 
@@ -13079,12 +13077,12 @@ footnotes:
 **יקרה.** מגזרת לקראתי:
 
 
-WILL COME. *Yikkareh* (will come) is derived from *li-kerati* (to meet me).¹² means will meet me. AND WHATSOEVER¹³. HE SHOWETH ME. The word *devar* is connected to *mah*.¹⁴ is connected by hyphen to *yareni* (He showeth me), for the word *devar* is in the construct. If the word were in the absolute it would be vocalized *davar*. Thus our text should be read, *u-devar-mah yareni* (And whatsoever He showeth me), rather than *u-devar mah-yareni*. (And a thing of, what will He show me).
+WILL COME. *Yikkareh* (will come) is derived from *li-kerati* (to meet me).¹² AND WHATSOEVER¹³ HE SHOWETH ME. The word *devar* is connected to *mah*.¹⁴. (And a thing of, what will He show me).
 
 footnotes:
-¹² Thus yikkareh
-¹³ Hebrew, devar mah
-¹⁴ Even though the word mah
+¹² Thus yikkareh means will meet me.
+¹³ Hebrew, devar mah.
+¹⁴ Even though the word mah is connected by hyphen to yareni (He showeth me), for the word devar is in the construct. If the word were in the absolute it would be vocalized davar. Thus our text should be read, u-devar-mah yareni (And whatsoever He showeth me), rather than u-devar mah-yareni
 
 
 ###### Ibn Ezra on Numbers 23:3:2
@@ -13106,19 +13104,19 @@ The term *devar* means “thing of.” *Mah* literally means what.
 **וילך שפי.** דברי המתרגם ארמית ידועים שהוא לבדו והנה שפי לבדו גם הוא בלי אח ואחרים אמרו כי הוא כמו נכאה לכב מגזרת ושפו עצמותיו והנכון בעיני שהוא מגזרת קול על שפיים וימצא ביו"ד גם באל"ף כמלת פתאים והטעם שהלך אל שפי ותחסר מלת אל כמו ויבא ירושלים וכן נסעו העם חצרות ורבים כן והנה הוא מנחש בלכתו כי כן כתוב ולא הלך כפעם בפעם לקראת נחשים והנה גם פה רמזתי לך סוד חתום:
 
 
-AND HE WENT TO A BARE HEIGHT. The manner in which the Aramaic translator renders *shefi* (bare) is known. He translates *shefi* as alone.¹⁵ Now *shefi* is alone; it is also without a brother.¹⁶ Other say that the word *shefi* means *broken in heart* (Ps. 109:16).¹⁷ They say that the word *shefi* is related to *shuppu* (corrode) in *and his bones corrode* (Job 33:21). However, I believe that the word *shefi* is related to *shefayim* (high hills) in *upon the high hills is heard* (Jer. 3:20). The word is found spelled both with a *yod*¹⁸ and with an *alef*.¹⁹. We find the same thing with the word *peta’im* (simple) (Prov. 1:4).²⁰, and other times with a *yod*. The meaning of *va-elekh shefi* (and he went to a bare height) is, he went to a high hill. The word *el* (to) has been omitted from the phrase.²¹. Our texts reads *va-elekh shefi*, which literally means, and he went to high place. Hence I.E.’s comment. We find the same in *va-yavo yerushalayim* (and he came to Jerusalem)²² (and he came to Jerusalem), for the literal meaning of *va-yavo yerushalayim* is, and he came Jerusalem. (I Kings 3:15) and in *nase’u ha-am hazerot* (the people journeyed unto Hazeroth)²³ (the people journeyed unto Hazeroth), for *nase’u ha-am hazerot* means the people journeyed Hazeroth. (Num. 11:35). There are many such instances.²⁴ has to be added to the text. Observe, Balaam was divining²⁵ when he went,²⁶ for Scripture clearly states, *he went not, as at other times*²⁷ *to meet with enchantments*²⁸ (Num. 24:1). See, I have given you a hint regarding a sealed secret.²⁹
+AND HE WENT TO A BARE HEIGHT. The manner in which the Aramaic translator renders *shefi* (bare) is known. He translates *shefi* as alone.¹⁵ Now *shefi* is alone; it is also without a brother.¹⁶ Other say that the word *shefi* means *broken in heart* (Ps. 109:16).¹⁷ They say that the word *shefi* is related to *shuppu* (corrode) in *and his bones corrode* (Job 33:21). However, I believe that the word *shefi* is related to *shefayim* (high hills) in *upon the high hills is heard* (Jer. 3:20). The word is found spelled both with a *yod*¹⁸ and with an *alef*.¹⁹ We find the same thing with the word *peta’im* (simple) (Prov. 1:4).²⁰ The meaning of *va-elekh shefi* (and he went to a bare height) is, he went to a high hill. The word *el* (to) has been omitted from the phrase.²¹ We find the same in *va-yavo yerushalayim* (and he came to Jerusalem)²² (I Kings 3:15) and in *nase’u ha-am hazerot* (the people journeyed unto Hazeroth)²³ (Num. 11:35). There are many such instances.²⁴ Observe, Balaam was divining²⁵ when he went,²⁶ for Scripture clearly states, *he went not, as at other times*²⁷ *to meet with enchantments*²⁸ (Num. 24:1). See, I have given you a hint regarding a sealed secret.²⁹
 
 footnotes:
 ¹⁵ Onkelos renders our clause, and he went alone.
 ¹⁶ That is, it is not found again in Scripture.
 ¹⁷ These commentaries render our clause: And he went with a broken heart.
 ¹⁸ In Job 33:21.
-¹⁹ Is. 49:9. See I.E. on Is. 49:9. It should be pointed out that our texts of Is. 49:9 do not spell the word with an alef
-²⁰ It is sometimes spelled with an alef
-²¹ Our text should be read as if written va-elekh el shefi
-²² This should be read as if written va-yavo el yerushalayim
-²³ This should be read as if written nase’u ha-am el hazerot
-²⁴ Where the preposition el
+¹⁹ Is. 49:9. See I.E. on Is. 49:9. It should be pointed out that our texts of Is. 49:9 do not spell the word with an alef.
+²⁰ It is sometimes spelled with an alef, and other times with a yod.
+²¹ Our text should be read as if written va-elekh el shefi. Our texts reads va-elekh shefi, which literally means, and he went to high place. Hence I.E.’s comment.
+²² This should be read as if written va-yavo el yerushalayim (and he came to Jerusalem), for the literal meaning of va-yavo yerushalayim is, and he came Jerusalem.
+²³ This should be read as if written nase’u ha-am el hazerot (the people journeyed unto Hazeroth), for nase’u ha-am hazerot means the people journeyed Hazeroth.
+²⁴ Where the preposition el has to be added to the text.
 ²⁵ I.E. does not describe the divination which Balaam employed. He may have cast lots, read the entrails of sacrificed animals, interpreted clouds, or the like.
 ²⁶ To the mountain.
 ²⁷ Which implies that until then he divined.
@@ -13168,10 +13166,10 @@ footnotes:
 **מהררי קדם.** מזרח:
 
 
-FROM THE MOUNTAINS OF THE EAST. The word *kedem* means east.³² can also mean old.
+FROM THE MOUNTAINS OF THE EAST. The word *kedem* means east.³²
 
 footnotes:
-³² The word kedem
+³² The word kedem can also mean old.
 
 
 ###### Ibn Ezra on Numbers 23:7:3
@@ -13196,14 +13194,14 @@ footnotes:
 **זועמה ישראל.** הטעם כפול כמשפט שהוא דרך לדבר טעם אחד במלות משונו' וישנוהו לחזוק והיתה ראויה מלת זועמה להיותה על משקל זכרה לי אלהי רק כאשר נפתח העי"ן בעבור היותו מן הגרון היה היה בינו ובין הזי"ן חול"ם תחת קמץ חטף:
 
 
-EXECRATE ISRAEL. Scripture repeats itself ³⁴ repeats *Come curse me Jacob*. as is its custom. Its manner is to employ different words to express the same thought. It repeats itself for emphasis. The word *zo’amah* (execrate)³⁵ is vocalized with a *cholam*. should have been vocalized like the word *zokhrah* (remember)³⁶ is vocalized with a short *kamatz*. in *Remember unto me, O my God* (Neh. 5:19). However, since the *ayin*³⁷. was vocalized with a *pattach*³⁸. because it is a guttural, a *cholam* rather than a short *kamatz* was placed between it and the *zayin*.
+EXECRATE ISRAEL. Scripture repeats itself ³⁴ as is its custom. Its manner is to employ different words to express the same thought. It repeats itself for emphasis. The word *zo’amah* (execrate)³⁵ should have been vocalized like the word *zokhrah* (remember)³⁶ in *Remember unto me, O my God* (Neh. 5:19). However, since the *ayin*³⁷ was vocalized with a *pattach*³⁸ because it is a guttural, a *cholam* rather than a short *kamatz* was placed between it and the *zayin*.
 
 footnotes:
-³⁴ And come execrate Israel
-³⁵ Zo’amah
-³⁶ Zokrah
-³⁷ Of zo’amah
-³⁸ Rather than with a sheva
+³⁴ And come execrate Israel repeats Come curse me Jacob.
+³⁵ Zo’amah is vocalized with a cholam.
+³⁶ Zokrah is vocalized with a short kamatz.
+³⁷ Of zo’amah.
+³⁸ Rather than with a sheva.
 
 
 
@@ -13217,16 +13215,16 @@ footnotes:
 **מה אקוב לא קבה אל.** כטעם קללה והה"א תחת וי"ו כה"א אהלה וכן ה"א כי פרעה אהרן והמלה מפעלי הכפל והשלמה קבבו כמו סבבו ואם היא מלה זרה:
 
 
-HOW SHALL I CURSE, WHOM GOD HATH NOT CURSED. The word *kabboh* means to curse. Its *heh* is in place of a *vav*.³⁹ rather than *kabbo*. The latter is the usual form. Hence I.E.’s comment. It is like the *heh* in *oholoh*⁴⁰ rather than the more usual *oholo*. (his tent) (Gen. 12:8) and the *heh* in *fera’oh*⁴¹. (let them loose) in *for Aaron had let them loose* (Ex. 32:25). *Kabboh* comes from a double root.⁴². Its full form⁴³ is *kavevo* (they curse him). Compare, *savevo*⁴⁴. Both double root letters are present in *savevu*. (they surrounded him) although it is irregular.⁴⁵ is not found in Scripture (Krinsky). The form used is *sevavuhu* (I Kings 5:17). For other interpretations see Filwarg and Meijler.
+HOW SHALL I CURSE, WHOM GOD HATH NOT CURSED. The word *kabboh* means to curse. Its *heh* is in place of a *vav*.³⁹ It is like the *heh* in *oholoh*⁴⁰ (his tent) (Gen. 12:8) and the *heh* in *fera’oh*⁴¹ (let them loose) in *for Aaron had let them loose* (Ex. 32:25). *Kabboh* comes from a double root.⁴² Its full form⁴³ is *kavevo* (they curse him). Compare, *savevo*⁴⁴ (they surrounded him) although it is irregular.⁴⁵
 
 footnotes:
-³⁹ The word is spelled kabboh
-⁴⁰ The word is written oholoh
-⁴¹ Rather than fe’aro
-⁴² Its root is kaf, bet, bet
+³⁹ The word is spelled kabboh rather than kabbo. The latter is the usual form. Hence I.E.’s comment.
+⁴⁰ The word is written oholoh rather than the more usual oholo.
+⁴¹ Rather than fe’aro.
+⁴² Its root is kaf, bet, bet.
 ⁴³ In the perfect.
-⁴⁴ From the root samekh, bet, bet
-⁴⁵ The word savevo
+⁴⁴ From the root samekh, bet, bet. Both double root letters are present in savevu.
+⁴⁵ The word savevo is not found in Scripture (Krinsky). The form used is sevavuhu (I Kings 5:17). For other interpretations see Filwarg and Meijler.
 
 
 ###### Ibn Ezra on Numbers 23:8:2
@@ -13254,13 +13252,13 @@ footnotes:
 **כי מראש צורים אראנו.** כי על השפי היה והוא גבוה והעד על השפי שהוא כפירושי ולא הלך כפעם בפעם לקראת נחשים וישת אל המדבר פניו ולא אל שפי גם יתכן להיות מראש צורים משל לגזירות היורדות מהעליונים כי ראה בחכמתו שתעמוד זאת האומה לבד' ולא תתערב עם אחרות מתגברת עליה לעזוב תורתה כאשר עשו כל האומות:
 
 
-FOR FROM THE TOP OF THE ROCKS I SEE HIM. Balaam said this because he was high up on the hill. He went not, as at other times, to meet with enchantments. *But he set his face toward the wilderness* (Num. 24:1)⁴⁷ and not toward the high place⁴⁸ is proof that my interpretation of *shefi*⁴⁹ is correct.⁵⁰ (wilderness), which is a flat area, with *sefi*. Thus *sefi* must refer to an elevated area. It is also likely that *from the top of the rocks* is a parable symbolizing the decrees that come down from heaven. For Balaam in his wisdom⁵¹ saw that this nation would stand alone and not intermingle with other nations that would overpower her and try to force her to give up God’s Torah, as the nations did.
+FOR FROM THE TOP OF THE ROCKS I SEE HIM. Balaam said this because he was high up on the hill. He went not, as at other times, to meet with enchantments. *But he set his face toward the wilderness* (Num. 24:1)⁴⁷ and not toward the high place⁴⁸ is proof that my interpretation of *shefi*⁴⁹ is correct.⁵⁰ It is also likely that *from the top of the rocks* is a parable symbolizing the decrees that come down from heaven. For Balaam in his wisdom⁵¹ saw that this nation would stand alone and not intermingle with other nations that would overpower her and try to force her to give up God’s Torah, as the nations did.
 
 footnotes:
 ⁴⁷ I.E. assumes that the wilderness is a flat area.
 ⁴⁸ Which he previously faced.
 ⁴⁹ See I.E. on verse 3.
-⁵⁰ For Scripture contrasts midbar
+⁵⁰ For Scripture contrasts midbar (wilderness), which is a flat area, with sefi. Thus sefi must refer to an elevated area.
 ⁵¹ Which came to him from on high.
 
 
@@ -13311,10 +13309,10 @@ THE DUST OF JACOB. Its meaning is: Jacob is as numerous as the dust of the earth
 **ומספר את רבע ישראל.** דגל ישראל. דגל אחד כטעם אפס קצהו תראה וכלו לא תראה:
 
 
-OR NUMBERED THE STOCK OF ISRAEL? One standard.⁵³ (stock) as a quarter. The camp of Israel was divided into four standards (Num 2:1-31). Thus a quarter of Israel was one standard. It means the same as *thou shalt see but the utmost part of them, and shalt not see them all* (v. 13).⁵⁴
+OR NUMBERED THE STOCK OF ISRAEL? One standard.⁵³ It means the same as *thou shalt see but the utmost part of them, and shalt not see them all* (v. 13).⁵⁴
 
 footnotes:
-⁵³ I.E. interprets rova
+⁵³ I.E. interprets rova (stock) as a quarter. The camp of Israel was divided into four standards (Num 2:1-31). Thus a quarter of Israel was one standard.
 ⁵⁴ The idea of our verse is, who can count even part of Israel.
 
 
@@ -13326,14 +13324,14 @@ footnotes:
 ויפה פירש המתרגם ארמית מלת ישרים וטעם לפי דעתי שהתאוה למות ותהיה אחריתו כאחרית ישראל שהם חלק השם ולא חלק כוכבים כי הוא היה קוסם ויש אומרים שמלת ותהי אחריתי כפולה בטעם והוא היה מתאוה שימות מות ישרים כמו הישרים של ישראל בעבור דעתו כי בחרב ימות והגאון אמר כי מי מנה הוא השם והטעם אתה שתוכל למנות עפר יעקב המת נפשי מות ישרים אם כן מה טעם ומספר את רובע ישראל ולפי דעת רבים שפירושו כמו ארחי ורבעי זרית שהוא כענין רבצי ויפרשו עפר יעקב על עת נסעו:
 
 
-[LET ME DIE THE DEATH OF THE RIGHTEOUS, AND LET MINE END BE LIKE HIS!] The Aramaic translator beautifully explained the meaning of *yesharim* (the righteous).⁵⁵ as the honest.I believe that Balaam wanted to die. He wanted his end to be like the end of Israel, who are God’s portion and are not ruled by the stars, for he was a magician.⁵⁶ Others say that *mine end* repeats *let me die*. Balaam wanted to die like the righteous of Israel, for he knew that he would die by the sword.⁵⁷ The Gaon⁵⁸ says that *Who hath counted* refers to God. Our verse means: You who are able to count the dust of Jacob, give me the death of the righteous. However, if this is so, then what meaning is there to *Or numbered the stock of Israel*?⁵⁹ after saying, *You who are able to count the dust of Israel*. Many explain that *rova* (the stock of) is similar in meaning to *rivi*, which means my lying down. Compare, *Thou measurest my going about and my lying down* (rivi) (Ps. 139:3). They explain that the *dust of Jacob* refers to the time that Jacob journeys.⁶⁰
+[LET ME DIE THE DEATH OF THE RIGHTEOUS, AND LET MINE END BE LIKE HIS!] The Aramaic translator beautifully explained the meaning of *yesharim* (the righteous).⁵⁵I believe that Balaam wanted to die. He wanted his end to be like the end of Israel, who are God’s portion and are not ruled by the stars, for he was a magician.⁵⁶ Others say that *mine end* repeats *let me die*. Balaam wanted to die like the righteous of Israel, for he knew that he would die by the sword.⁵⁷ The Gaon⁵⁸ says that *Who hath counted* refers to God. Our verse means: You who are able to count the dust of Jacob, give me the death of the righteous. However, if this is so, then what meaning is there to *Or numbered the stock of Israel*?⁵⁹ Many explain that *rova* (the stock of) is similar in meaning to *rivi*, which means my lying down. Compare, *Thou measurest my going about and my lying down* (rivi) (Ps. 139:3). They explain that the *dust of Jacob* refers to the time that Jacob journeys.⁶⁰
 
 footnotes:
-⁵⁵ Onkelos renders yesharim
+⁵⁵ Onkelos renders yesharim as the honest.
 ⁵⁶ According to this interpretation Balaam made two requests: to die the death of the righteous and to be granted a share in the world to come.
 ⁵⁷ According to this interpretation Balaam had one request, to die the death of Israel. The Bible merely repeats itself.
 ⁵⁸ Rabbi Saadiah Gaon.
-⁵⁹ For Balaam would not say to God, You who are able to count a standard of Israel
+⁵⁹ For Balaam would not say to God, You who are able to count a standard of Israel after saying, You who are able to count the dust of Israel.
 ⁶⁰ They interpret our verse as follows: Who can count Israel when Israel camps; Who can count Israel when Israel journeys.
 
 
@@ -13348,13 +13346,13 @@ footnotes:
 משפט הלשון להקדים שם הפועל בלשון עבר ועתיד ובצווי הדבר הפוך ויש מלות זרות כמו ברכת ברך ובא בא (ושטף ועבר):
 
 
-[THOU HAST BLESSED THEM ALTOGETHER.] It is normal usage to place the infinitive first in the perfect and then the imperfect.⁶¹ The reverse is true in the imperative.⁶² However, there are irregular phrases such as *u-verakhta barekh*⁶³) comes last. (thou hast blessed them altogether) (Num. 24:10); *and yava vo*⁶⁴) comes last. (and he shall come on) in *and he shall come on, and overflow, as he passeth through* (Dan. 11:1).
+[THOU HAST BLESSED THEM ALTOGETHER.] It is normal usage to place the infinitive first in the perfect and then the imperfect.⁶¹ The reverse is true in the imperative.⁶² However, there are irregular phrases such as *u-verakhta barekh*⁶³ (thou hast blessed them altogether) (Num. 24:10); *and yava vo*⁶⁴ (and he shall come on) in *and he shall come on, and overflow, as he passeth through* (Dan. 11:1).
 
 footnotes:
 ⁶¹ When Scripture wants to emphasize a point, it repeats the verb. It does so by placing the infinitive form first and then the appropriate verb next. See Gen. 31:30; Ex. 19:5; and Jud. 15:2.
 ⁶² In the imperative the infinitive comes first and the imperative second. See Is. 6:9.
-⁶³ Here the infinitive (barekh
-⁶⁴ Here too the infinitive (vo
+⁶³ Here the infinitive (barekh) comes last.
+⁶⁴ Here too the infinitive (vo) comes last.
 
 
 
@@ -13379,16 +13377,16 @@ BUT THE UTMOST. The meaning of *efes katzehu* is, but the utmost.
 **וקבנו.** מלה זרה ולפי הדקדוק כי הצווי כעתיד ואין ביניהם רק הסימן ירדפהו ירדפנו ירדפוהו אויב ירדפו ובאה זו המלה מורכבת עם נו"ן ובחול"ם ולפי דעת רבי יהודה המדקדק הראשון שהוא מן שורש קבן א"כ לא יתכן להיותה צווי כי ימצא כן מהבנין הקל אולי תהיה שם הפועל על משקל ומשמרו את השבועה:
 
 
-AND CURSE ME THEM. *Ve-kovno* (and curse them) is irregular.⁶⁵, for that is the rule when a *nun vav* is used to indicate the pronoun. According to the rules of grammar the imperative is the same as the imperfect.⁶⁶ The only difference between them is the prefix.⁶⁷ Compare, *yirdefehu* (he shall pursue him); *yirdefenu* (he shall pursue him); *yirdefuhu* (they shall pursue him); and *yirdefo* (shall pursue him⁶⁸ is represented by a *cholam* only when a *heh vav* or a *nun vav* is not used to indicate the pronoun.) in *The enemy shall pursue him* (Hos. 8:3).⁶⁹ However, *kovno* comes with a *nun* vocalized with a *cholam* joined to the root. According to Rabbi Judah, the first grammarian, the word *kovno* comes from the root *kof, bet, nun*.⁷⁰ is not a sign of the pronoun. The word *kovno* is similar to *yirdefo*; i.e., the pronoun is represented by a *cholam*. If this is the case, then *kovno* cannot be an imperative, for we do not find such a vocalization in the *kal*.⁷¹ signified by a *vav* (Filwarg). Perhaps *kovno* is an infinitive vocalized like the word *shomro* (keep) in *and because He would keep the oath* (Deut. 7:8).
+AND CURSE ME THEM. *Ve-kovno* (and curse them) is irregular.⁶⁵ According to the rules of grammar the imperative is the same as the imperfect.⁶⁶ The only difference between them is the prefix.⁶⁷ Compare, *yirdefehu* (he shall pursue him); *yirdefenu* (he shall pursue him); *yirdefuhu* (they shall pursue him); and *yirdefo* (shall pursue him⁶⁸) in *The enemy shall pursue him* (Hos. 8:3).⁶⁹ However, *kovno* comes with a *nun* vocalized with a *cholam* joined to the root. According to Rabbi Judah, the first grammarian, the word *kovno* comes from the root *kof, bet, nun*.⁷⁰ If this is the case, then *kovno* cannot be an imperative, for we do not find such a vocalization in the *kal*.⁷¹ Perhaps *kovno* is an infinitive vocalized like the word *shomro* (keep) in *and because He would keep the oath* (Deut. 7:8).
 
 footnotes:
-⁶⁵ The word should have read ve-kavnu
+⁶⁵ The word should have read ve-kavnu, for that is the rule when a nun vav is used to indicate the pronoun.
 ⁶⁶ It is vocalized similarly.
 ⁶⁷ A prefix is placed before the verb in the imperfect.
-⁶⁸ The pronoun him
+⁶⁸ The pronoun him is represented by a cholam only when a heh vav or a nun vav is not used to indicate the pronoun.
 ⁶⁹ These are examples of verbs in the imperfect combined with the pronoun.
-⁷⁰ Thus the nun
-⁷¹ We do not find the imperative combined with the pronoun him
+⁷⁰ Thus the nun is not a sign of the pronoun. The word kovno is similar to yirdefo; i.e., the pronoun is represented by a cholam.
+⁷¹ We do not find the imperative combined with the pronoun him signified by a vav (Filwarg).
 
 
 
@@ -13413,12 +13411,12 @@ AND HE TOOK UP HIS PARABLE. The reference is to *like the lofty horns of the wil
 **האזינה עדי.** מגזרת עד וכן לא שבתם עדי והטעם כפול. וי"ו בנו בעור נוסף כמו למעינו מים:
 
 
-GIVE EAR UNTO ME. The word *adai* (unto me) is related to the word *ad* (unto). The word *adai* (unto Me) in *Yet have ye not returned unto Me* (Amos 4:6) is similar. Scripture repeats itself.⁷² The *vav* in *beno tzippor* (son of Zippor) is superfluous.⁷³ means son of, not his son. It is similar to the *vav* of *le-mayeno* (a fountain) in *into a fountain of waters* (Ps. 114:8).⁷⁴ in this verse means a fountain of, not a fountain.
+GIVE EAR UNTO ME. The word *adai* (unto me) is related to the word *ad* (unto). The word *adai* (unto Me) in *Yet have ye not returned unto Me* (Amos 4:6) is similar. Scripture repeats itself.⁷² The *vav* in *beno tzippor* (son of Zippor) is superfluous.⁷³ It is similar to the *vav* of *le-mayeno* (a fountain) in *into a fountain of waters* (Ps. 114:8).⁷⁴
 
 footnotes:
 ⁷² The second part of the last clause repeats its first part.
-⁷³ Here beno
-⁷⁴ Le-mayeno
+⁷³ Here beno means son of, not his son.
+⁷⁴ Le-mayeno in this verse means a fountain of, not a fountain.
 
 
 ###### Ibn Ezra on Numbers 23:18:3
@@ -13474,11 +13472,11 @@ OR WHEN HE HATH SPOKEN. A word.
 **הנה ברך לקחתי.** שם הפועל כמו שם:
 
 
-BEHOLD, I AM BIDDEN TO BLESS. *Barekh* (to bless)⁷⁷ is an infinitive. It has the same meaning as a noun.⁷⁸) with the meaning of a noun (*borakhah*). The meaning of our clause is, I have taken a blessing; i.e., God has given me a blessing.
+BEHOLD, I AM BIDDEN TO BLESS. *Barekh* (to bless)⁷⁷ is an infinitive. It has the same meaning as a noun.⁷⁸
 
 footnotes:
 ⁷⁷ Literally, blessing.
-⁷⁸ Scripture employs an infinitive (barekh
+⁷⁸ Scripture employs an infinitive (barekh) with the meaning of a noun (borakhah). The meaning of our clause is, I have taken a blessing; i.e., God has given me a blessing.
 
 
 ###### Ibn Ezra on Numbers 23:20:2
@@ -13534,11 +13532,11 @@ footnotes:
 **ותרועת מלך בו.** במחנה ישראל וזה ותקעתם תרועה:
 
 
-AND THE SHOUTING FOR⁸⁴. THE KING IS AMONG THEM. In the camp of Israel. The reference is to *and when ye blow an alarm* (tru’ah) (Num. 10:5).⁸⁵). The word used for shouting in our verse is *tru’at*. Hence I.E.’s comment.
+AND THE SHOUTING FOR⁸⁴ THE KING IS AMONG THEM. In the camp of Israel. The reference is to *and when ye blow an alarm* (tru’ah) (Num. 10:5).⁸⁵
 
 footnotes:
-⁸⁴ Hebrew, tru’at
-⁸⁵ Shouting refers to the sounding of the shofar in honor of God (tru’at.
+⁸⁴ Hebrew, tru’at.
+⁸⁵ Shouting refers to the sounding of the shofar in honor of God (tru’at.). The word used for shouting in our verse is tru’at. Hence I.E.’s comment.
 
 
 
@@ -13563,15 +13561,15 @@ GOD WHO BROUGHT THEM FORTH OUT OF EGYPT. This God who brought them out of Egypt 
 **כתועפת.** כמו קרני ראם ופירוש תועפות תוקף וכן ותועפות הרים לו גם יתכן היות פירושו וקרני הרים וכסף תועפות לך פירושו וכסף תועפות הרים ואמר לו כמו ותרועת מלך בו והטעם שזה האל שם תוקף לישראל וכל זה בעבור שהוא דבוק בשם ולא יבקש כי אם מאתו כי אין להם צורך למנחש וקוסם:
 
 
-LIKE THE LOFTY HORNS OF THE WILD-OX. *Ke-to’afot re’em* (like the lofty horns of the wild-ox) is similar to *karne re’em* (the horns of the wild-ox) (Deut. 33:17).⁸⁶ refers to an animal. The meaning of *to’afot is*, the might of.⁸⁷ *To’afot* (the heights of) in *The heights of the mountain are His also* (Ps. 95:4) is similar.⁸⁸ It is also possible that the meaning⁸⁹ of *ve-to’afot harim lo* (the heights of the mountains are His) is, the horns of the mountains are also His.⁹⁰. The meaning of *ve-kehsef to’afot lakh* (and precious silver unto thee) (Job 22:25) is, and silver, as mighty as the mountains.⁹¹ is short for *to’afot harim* (might of the mountains). Scripture reads *lo* (to him). [It means to them.] Compare, *and the shouting for the King is among them* (v. 21). It means that this God made Israel strong. God did all this for them because Israel cleaves to God and does not seek anything from anyone but the Lord, for they have no need for an enchanter and a diviner.
+LIKE THE LOFTY HORNS OF THE WILD-OX. *Ke-to’afot re’em* (like the lofty horns of the wild-ox) is similar to *karne re’em* (the horns of the wild-ox) (Deut. 33:17).⁸⁶ The meaning of *to’afot is*, the might of.⁸⁷ *To’afot* (the heights of) in *The heights of the mountain are His also* (Ps. 95:4) is similar.⁸⁸ It is also possible that the meaning⁸⁹ of *ve-to’afot harim lo* (the heights of the mountains are His) is, the horns of the mountains are also His.⁹⁰ The meaning of *ve-kehsef to’afot lakh* (and precious silver unto thee) (Job 22:25) is, and silver, as mighty as the mountains.⁹¹ Scripture reads *lo* (to him). [It means to them.] Compare, *and the shouting for the King is among them* (v. 21). It means that this God made Israel strong. God did all this for them because Israel cleaves to God and does not seek anything from anyone but the Lord, for they have no need for an enchanter and a diviner.
 
 footnotes:
-⁸⁶ In other words, re’em
+⁸⁶ In other words, re’em refers to an animal.
 ⁸⁷ The horns represent the might of the animal.
 ⁸⁸ According to I.E., Ps. 95:4 should be rendered: the might of the mountain are also His.
 ⁸⁹ The literal meaning of.
-⁹⁰ Horns representing might. There is no difference in meaning between the two interpretations. They only differ with regard to the literal meaning of to’afot
-⁹¹ See I.E. on Job 22:25. To’afot
+⁹⁰ Horns representing might. There is no difference in meaning between the two interpretations. They only differ with regard to the literal meaning of to’afot.
+⁹¹ See I.E. on Job 22:25. To’afot is short for to’afot harim (might of the mountains).
 
 
 
@@ -13585,10 +13583,10 @@ footnotes:
 **כעת יאמר ליעקב.** כעת הזאת והטעם בכל עת יאמר להם בלי דעת נחוש:
 
 
-NOW IT IS SAID OF JACOB. *Ka-et* (now) is to be rendered, like this time.⁹² is, like a time. I.E. explains that this means like this time. Its meaning is: at all times it will be told to them without the assistance of an enchanter.⁹³
+NOW IT IS SAID OF JACOB. *Ka-et* (now) is to be rendered, like this time.⁹² Its meaning is: at all times it will be told to them without the assistance of an enchanter.⁹³
 
 footnotes:
-⁹² The literal meaning of ka-et
+⁹² The literal meaning of ka-et is, like a time. I.E. explains that this means like this time.
 ⁹³ What God will do.
 
 
@@ -13667,11 +13665,11 @@ footnotes:
 **וקבתו לי.** מפעלי הכפל כמו וסבותי אני:
 
 
-THAT THOU MAYEST CURSE ME THEM. *Ve-kabbota* (that thou mayest curse) comes from a double root.¹⁰³. Compare, *ve-sabboti ani* (therefore I turned) (Eccles. 2:20).¹⁰⁴ comes from the root *samekh, bet, bet*.
+THAT THOU MAYEST CURSE ME THEM. *Ve-kabbota* (that thou mayest curse) comes from a double root.¹⁰³ Compare, *ve-sabboti ani* (therefore I turned) (Eccles. 2:20).¹⁰⁴
 
 footnotes:
-¹⁰³ Its root is kof, bet, bet
-¹⁰⁴ Sabboti
+¹⁰³ Its root is kof, bet, bet.
+¹⁰⁴ Sabboti comes from the root samekh, bet, bet.
 
 
 
@@ -13734,10 +13732,10 @@ footnotes:
 **וישא משלו.** הטעם שנשא קול במשלו והמשל כנחלים נטיו:
 
 
-AND HE TOOK UP HIS PARABLE.³, literally, and he lifted up his parable and said. Hence I.E.’s comment. This means he lifted up his voice and uttered his parable. The parable was, *As valleys stretched out*⁴ (v. 6).
+AND HE TOOK UP HIS PARABLE.³ This means he lifted up his voice and uttered his parable. The parable was, *As valleys stretched out*⁴ (v. 6).
 
 footnotes:
-³ Hebrew, va-yissa meshalo va-yomar
+³ Hebrew, va-yissa meshalo va-yomar, literally, and he lifted up his parable and said. Hence I.E.’s comment.
 ⁴ The parable ends with verse 9. What comes before is a description, not a parable.
 
 
@@ -13763,11 +13761,11 @@ footnotes:
 **שתם העין.** אין לו אח רק פירושו כפי מקומו הפך סתום וי"א כי עין אחד היתה לבלעם וזה דרך דרש:
 
 
-WHOSE EYE IS OPENED. The word *shetum* (opened) has no brother.⁶ It can be interpreted only in context. *Shetum* is the opposite of *setum* (shut).⁷ means whose eye is opened. Some say that Balaam had only one eye.⁸ However, this is a midrashic interpretation.
+WHOSE EYE IS OPENED. The word *shetum* (opened) has no brother.⁶ It can be interpreted only in context. *Shetum* is the opposite of *setum* (shut).⁷ Some say that Balaam had only one eye.⁸ However, this is a midrashic interpretation.
 
 footnotes:
 ⁶ It does not occur elsewhere in Scripture.
-⁷ Thus shetum ha-ayin
+⁷ Thus shetum ha-ayin means whose eye is opened.
 ⁸ See Rashi.
 
 
@@ -13782,10 +13780,10 @@ footnotes:
 **נפל.** כמו תרדמה נפלה על אברם:
 
 
-FALLEN DOWN. Compare, *a deep sleep fell upon Abram* (Gen. 15:12).⁹ means fallen down in sleep.
+FALLEN DOWN. Compare, *a deep sleep fell upon Abram* (Gen. 15:12).⁹
 
 footnotes:
-⁹ In other words, fallen down
+⁹ In other words, fallen down means fallen down in sleep.
 
 
 ###### Ibn Ezra on Numbers 24:4:2
@@ -13824,11 +13822,11 @@ HOW GOODLY. *Tovu* (goodly) is a verb in the perfect. It is similar to *oru* (ar
 **נטיו.** דגשות הטי"ת להתבלע נו"ן נטה כי יש נחלים שינטו כה וכה ועליהם אילנים:
 
 
-STRETCHED OUT. The *tet* of *nittayu* (stretched out) rceives a *dagesh* to compensate for the *nun* of *natah* (stretched),¹⁰ comes from the root *nun, tet, heh*. which is swallowed.¹¹ is a *nifal*. Its *nun* is the *nun* of the *nifal* form, not the *nun* of the root. If the *nun* of the root were present, the word would read *nintayu*. Scripture reads *stretched out* because there are rivers that turn here and there and have trees over them.
+STRETCHED OUT. The *tet* of *nittayu* (stretched out) rceives a *dagesh* to compensate for the *nun* of *natah* (stretched),¹⁰ which is swallowed.¹¹ Scripture reads *stretched out* because there are rivers that turn here and there and have trees over them.
 
 footnotes:
-¹⁰ In other words, nittayu
-¹¹ Nittayu
+¹⁰ In other words, nittayu comes from the root nun, tet, heh.
+¹¹ Nittayu is a nifal. Its nun is the nun of the nifal form, not the nun of the root. If the nun of the root were present, the word would read nintayu.
 
 
 ###### Ibn Ezra on Numbers 24:6:2
@@ -13839,10 +13837,10 @@ footnotes:
 **כאהלים.** כמו מר ואהלות והנה דמה האהלים כנחלים נטיו:
 
 
-AS ALOES. *Ahalim* (aloes) is similar to the word *ahalot* (aloes) in *myrrh, and aloes* (Ps. 45:9).¹² (aloes) is in the masculine and *ahalot* (aloes) in the feminine. Note, Balaam compares the tents¹³ to stretched-out rivers.¹⁴
+AS ALOES. *Ahalim* (aloes) is similar to the word *ahalot* (aloes) in *myrrh, and aloes* (Ps. 45:9).¹² Note, Balaam compares the tents¹³ to stretched-out rivers.¹⁴
 
 footnotes:
-¹² Even though ahalim
+¹² Even though ahalim (aloes) is in the masculine and ahalot (aloes) in the feminine.
 ¹³ Of Israel.
 ¹⁴ Next to which cedar and aloe trees are planted.
 
@@ -13872,11 +13870,11 @@ footnotes:
 **יזל מים.** הנה מים לשון יחיד כמו מי נדה לא זורק עליו:
 
 
-WATER SHALL FLOW. Look, *mayim* is in the singular.¹⁶ is a plural form. The word *yizzal* (shall flow), which modifies *mayim* (water), is in the singular. Hence I.E. comment. Compare, *the water of* (mai) *sprinkling was not dashed* (zorak)¹⁷, which modifies *mayim*, is in the singular. See I.E. on Gen. 1:1 (Vol. 1, p. 31). *against him* (Num. 19:13).
+WATER SHALL FLOW. Look, *mayim* is in the singular.¹⁶ Compare, *the water of* (mai) *sprinkling was not dashed* (zorak)¹⁷ *against him* (Num. 19:13).
 
 footnotes:
-¹⁶ Even though mayim
-¹⁷ Zorak
+¹⁶ Even though mayim is a plural form. The word yizzal (shall flow), which modifies mayim (water), is in the singular. Hence I.E. comment.
+¹⁷ Zorak, which modifies mayim, is in the singular. See I.E. on Gen. 1:1 (Vol. 1, p. 31).
 
 
 ###### Ibn Ezra on Numbers 24:7:2
@@ -13923,16 +13921,16 @@ AND HIS KING SHALL BE HIGHER THAN AGAG. This is a prophecy regarding Saul, Israe
 **אל מוציאו.** והטעם כי האל המוציאו ממצרים שם כח לו כתועפות ראם ואל יטעון טוען בעבור מ"ם אל מוציאם ויחשוב כי מלת לו סימן לשם כי כן משפט הלשון כמו תכו לרגליך ישא מדברותיך עד אנה ינאצוני העם הזה ורבים כן:
 
 
-GOD WHO BROUGHT HIM FORTH. The meaning of our verse is: the God who brought him [Israel] out of Egypt made him as powerful as the lofty horns of the wild-ox. Let not the one who would dispute this claim that the word him¹⁸ (him) in the clause *Is for him like the lofty horns of the wild-ox*. refers to God, because Scripture earlier used the plural form *motzi’am* (brought them forth) when it stated, *God who brought them forth* (Num. 23:22).¹⁹) like the lofty horns of the wild-ox. Our verse reads: God who brought him out of Egypt, for him (*lo*) like the lofty horns of the wild-ox. Now, just as the word *lo* (him) in the first verse applies to God, so must the word *lo* (him) in the second verse apply to God. For such is the style of Scripture.²⁰ in Num. 23:22 applies to Israel and similarly in our verse. Compare, *And they*²¹ *sit at Thy feet; he*²² *receives* (yissa) *Thy words* (Deut. 33:3); and *How long will this* (ha-zeh)²³ (this) is in the singular. *people despise Me* (yena’atzuni)²⁴ (will despise me). (Num. 14:11). There are many such instances.
+GOD WHO BROUGHT HIM FORTH. The meaning of our verse is: the God who brought him [Israel] out of Egypt made him as powerful as the lofty horns of the wild-ox. Let not the one who would dispute this claim that the word him¹⁸ refers to God, because Scripture earlier used the plural form *motzi’am* (brought them forth) when it stated, *God who brought them forth* (Num. 23:22).¹⁹ For such is the style of Scripture.²⁰ Compare, *And they*²¹ *sit at Thy feet; he*²² *receives* (yissa) *Thy words* (Deut. 33:3); and *How long will this* (ha-zeh)²³ *people despise Me* (yena’atzuni)²⁴ (Num. 14:11). There are many such instances.
 
 footnotes:
-¹⁸ The reference is to the word lo
-¹⁹ Num. 23:22 literally reads: God who brought them forth out of Egypt, for Him (lo
-²⁰ To refer to the nation of Israel both in the singular and in the plural in one verse. Thus the word lo
+¹⁸ The reference is to the word lo (him) in the clause Is for him like the lofty horns of the wild-ox.
+¹⁹ Num. 23:22 literally reads: God who brought them forth out of Egypt, for Him (lo) like the lofty horns of the wild-ox. Our verse reads: God who brought him out of Egypt, for him (lo) like the lofty horns of the wild-ox. Now, just as the word lo (him) in the first verse applies to God, so must the word lo (him) in the second verse apply to God.
+²⁰ To refer to the nation of Israel both in the singular and in the plural in one verse. Thus the word lo in Num. 23:22 applies to Israel and similarly in our verse.
 ²¹ Israel.
 ²² Israel; translated literally.
-²³ Zeh
-²⁴ Yena’atzuni
+²³ Zeh (this) is in the singular.
+²⁴ Yena’atzuni (will despise me).
 
 
 ###### Ibn Ezra on Numbers 24:8:2
@@ -13954,13 +13952,13 @@ HE SHALL EAT UP THE NATIONS THAT ARE HIS ADVERSARIES. The reference is to the ki
 **ועצמותיהם יגרם.** ישבר הגרם שהוא העצם וכן מלת עצמו וככה מסעף פארה לא תפאר:
 
 
-AND SHALL BREAK THEIR BONES IN PIECES. *Garem* means a bone. *Yigarem* means he shall break their bones.²⁵ means a bone. The verb formed from this root means to break a bone. The word *itzemo*²⁶ (bone). (hath broken his bones) (Jer. 50:17) is similar. So too is the word *mesa’ef*²⁷ (bough). (shall lop) in *Shall lop the boughs with terror* (Is. 10:33) and *tefa’er*²⁸ (bough). (go over the boughs) in *thou shalt not go over the boughs* (Deut. 24 :20).²⁹
+AND SHALL BREAK THEIR BONES IN PIECES. *Garem* means a bone. *Yigarem* means he shall break their bones.²⁵ The word *itzemo*²⁶ (hath broken his bones) (Jer. 50:17) is similar. So too is the word *mesa’ef*²⁷ (shall lop) in *Shall lop the boughs with terror* (Is. 10:33) and *tefa’er*²⁸ (go over the boughs) in *thou shalt not go over the boughs* (Deut. 24 :20).²⁹
 
 footnotes:
-²⁵ Garem
-²⁶ A verb related to the noun etzem
-²⁷ A verb related to the word se’if
-²⁸ A verb related to the noun pe’er
+²⁵ Garem means a bone. The verb formed from this root means to break a bone.
+²⁶ A verb related to the noun etzem (bone).
+²⁷ A verb related to the word se’if (bough).
+²⁸ A verb related to the noun pe’er (bough).
 ²⁹ All of these verbs mean to destroy whatever their noun roots refer to.
 
 
@@ -13972,12 +13970,12 @@ footnotes:
 **וחציו ימחץ.** כל חץ מחציו ימחץ וכן וצדיקים ככפיר יבטח בנות צעדה וכן מברכיך ברוך כל אחד ממברכיך יהיה ברוך וכן אורריך:
 
 
-AND PIERCE THEM THROUGH WITH HIS ARROWS. Each one of his arrows shall pierce.³⁰ (arrows) is in the plural, and *yimchatz* (pierce), the verb which governs it, is in the singular. Hence I.E.’s comment. So too, *But the righteous are secure as a young lion* (Prov. 28:1);³¹ (the righteous) is in the plural while *yivtach* (is secure) is in the singular. *Its branches run over the wall* (Gen. 49:22); *Blessed be every one that blesseth thee* (v. 9).³² (blessed be) is in the singular; *me-varekhekha* (they that bless thee) is in the plural. Similarly, *korerekha* is in the plural, and *arur* is in the singular. The latter means, everyone that blesses you wil be blessed. So too, *and cursed be everyone that curseth thee* (*Ibid*.).
+AND PIERCE THEM THROUGH WITH HIS ARROWS. Each one of his arrows shall pierce.³⁰ So too, *But the righteous are secure as a young lion* (Prov. 28:1);³¹ *Its branches run over the wall* (Gen. 49:22); *Blessed be every one that blesseth thee* (v. 9).³² The latter means, everyone that blesses you wil be blessed. So too, *and cursed be everyone that curseth thee* (*Ibid*.).
 
 footnotes:
-³⁰ According to I.E. when a verb in the singular governs a noun in the plural, the verb refers to each one within the plural (see Vol. 1, p. XVII). In our verse the word chitzav
-³¹ It means that each one of the righteous is secure as a young lion, for tzadikim
-³² Barukh
+³⁰ According to I.E. when a verb in the singular governs a noun in the plural, the verb refers to each one within the plural (see Vol. 1, p. XVII). In our verse the word chitzav (arrows) is in the plural, and yimchatz (pierce), the verb which governs it, is in the singular. Hence I.E.’s comment.
+³¹ It means that each one of the righteous is secure as a young lion, for tzadikim (the righteous) is in the plural while yivtach (is secure) is in the singular.
+³² Barukh (blessed be) is in the singular; me-varekhekha (they that bless thee) is in the plural. Similarly, korerekha is in the plural, and arur is in the singular.
 
 
 
@@ -14033,10 +14031,10 @@ AND HE SMOTE HIS HANDS TOGETHER. *Va-yispok* (and he smote) is similar to *safek
 **לכה איעצך.** י"א הטעם על בנות מואב וזה דבר רחוק בעבור שאמר באחרית הימים והנכון בעיני שהוא כמשמעו אתן לך עצה שתדע מה תעשה כי זה העם כן יעשה לעמך:
 
 
-AND I WILL ANNOUNCE³⁴, literally, I will advise thee. TO THEE. Some say that its meaning is: I will advise you with regard to the daughters of Moab. However, this is far-fetched, for Scripture says, *in the end of days*.³⁵ I believe that we should take it according to its plain meaning; namely, I will advise you, so that you know what you should do, for this people will do this to your people.³⁶
+AND I WILL ANNOUNCE³⁴ TO THEE. Some say that its meaning is: I will advise you with regard to the daughters of Moab. However, this is far-fetched, for Scripture says, *in the end of days*.³⁵ I believe that we should take it according to its plain meaning; namely, I will advise you, so that you know what you should do, for this people will do this to your people.³⁶
 
 footnotes:
-³⁴ Hebrew, iyatzekha
+³⁴ Hebrew, iyatzekha, literally, I will advise thee.
 ³⁵ So it cannot refer to an event that was to happen soon.
 ³⁶ In the end of days.
 
@@ -14077,10 +14075,10 @@ I SEE HIM, BUT NOT NOW. It appears to me that this prophecy refers to King David
 **אשורנו ולא קרוב.** הטעם כפול והמשל הוא כוכב ושבט:
 
 
-I BEHOLD HIM, BUT NOT NIGH. Scripture repeats itself.³⁷ repeats, *I see him, but not now*. The star and the sceptre are the parable.
+I BEHOLD HIM, BUT NOT NIGH. Scripture repeats itself.³⁷ The star and the sceptre are the parable.
 
 footnotes:
-³⁷ I behold him, but not nigh
+³⁷ I behold him, but not nigh repeats, I see him, but not now.
 
 
 ###### Ibn Ezra on Numbers 24:17:3
@@ -14105,12 +14103,12 @@ footnotes:
 **וקם שבט.** מלכות והנכון בעיני כי מלת דרך שיראה בדרכו כטעם הכוכבים ממסילותם ורבים פירשוהו על המשיח והקדמונים אמרו סנחריב בלבל הגוים והנה מואב ועמלק ואשור ועוד למה השלים וענו עבר רק היה ראוי להיות דרך כוכב בסוף משלו וחסירי דעת יחשבו כי המפרש דרך כוכב על דוד הוא מכחש ביאת המשיח חלילה חלילה כי המשיח מבואר היטב בנבואת דניאל כאשר פירשתי שהזכיר עמידת מלכי יון וקום החשמונים ועמידת בית שני ושני המצור והגליות והישועה זה אחר זה ואין צורך לנביא בעולם עם דברי משה שהוא העיקר אם יהיה נדחך בקצה השמים ושב ה' אלהיך את שבותך:
 
 
-AND A SCEPTRE³⁹ (a rod). Hence I.E.’s comment. SHALL ARISE. The reference is to a royal sceptre.I believe that *shall step* means that the star shall be seen making its way, as in *The stars in their courses* (Jud. 5:20). Many explained that the reference is to the messiah. The ancients said that Sanherib⁴⁰ mixed up the nations.⁴¹ 54a. However, note that Scripture speaks of Moab, Amalek, and Asshur.⁴² Furthermore, why does Balaam conclude with *and shall afflict Eber* (v. 24)?⁴³ On the contrary, Balaam should have ended his parable with *There shall step forth a star out of Jacob*.⁴⁴ Those who lack intelligence think that anyone who explains that *There shall step forth a star* refers to King David denies the coming of the messiah.⁴⁵ Far be it, far be it, for the messiah is clearly stated in the prophecy of Daniel. I have already explained that Daniel first mentions the coming into existence of the Greek kings⁴⁶ and the arising of the Hasmoneans. He mentions the existence of the second temple, the years of the siege, the exile, and the salvation. He notes these things in order. There is no conceivable need for another prophet,⁴⁷ since we have the words of Moses, who is the most important prophet: *If any of thine that are dispersed be in the uttermost parts of heaven… the Lord thy God will bring thee* (Deut. 30:4,5).⁴⁸
+AND A SCEPTRE³⁹ SHALL ARISE. The reference is to a royal sceptre.I believe that *shall step* means that the star shall be seen making its way, as in *The stars in their courses* (Jud. 5:20). Many explained that the reference is to the messiah. The ancients said that Sanherib⁴⁰ mixed up the nations.⁴¹ However, note that Scripture speaks of Moab, Amalek, and Asshur.⁴² Furthermore, why does Balaam conclude with *and shall afflict Eber* (v. 24)?⁴³ On the contrary, Balaam should have ended his parable with *There shall step forth a star out of Jacob*.⁴⁴ Those who lack intelligence think that anyone who explains that *There shall step forth a star* refers to King David denies the coming of the messiah.⁴⁵ Far be it, far be it, for the messiah is clearly stated in the prophecy of Daniel. I have already explained that Daniel first mentions the coming into existence of the Greek kings⁴⁶ and the arising of the Hasmoneans. He mentions the existence of the second temple, the years of the siege, the exile, and the salvation. He notes these things in order. There is no conceivable need for another prophet,⁴⁷ since we have the words of Moses, who is the most important prophet: *If any of thine that are dispersed be in the uttermost parts of heaven… the Lord thy God will bring thee* (Deut. 30:4,5).⁴⁸
 
 footnotes:
-³⁹ Hebrew, shevet
+³⁹ Hebrew, shevet (a rod). Hence I.E.’s comment.
 ⁴⁰ An Assyrian king who lived in the eighth century.
-⁴¹ See Yoma
+⁴¹ See Yoma 54a.
 ⁴² Thus our verse deals with the pre-Sanherib period. Therefore it cannot pertain to the messiah.
 ⁴³ Eber refers to the Israelites. If Balaam’s prophecy refers to the messiah, why does he conclude with the affliction of Israel? Israel will not be afflicted in the messianic era.
 ⁴⁴ For that is what will take place in the messianic era after Israel is afflicted.
@@ -14156,7 +14154,7 @@ footnotes:
 **בני שת.** כמו בני אדם כי הוא העיקר כי נח מבני בניו היה ויאמר היצחקי כי פירשו על בני עמון גם מואב והטעם כפול גם אמר שהוא מגזרת וחשפי שת רמז לבנות לוט והוא רחוק בעיני כי השת הוא האחור שהוא כמו היסוד כמו כי השתות יהרסון ורבים פירשו כל בני שת מגזרת כי השתות והטעם כי יהרום המדינות ואיננו רחוק:
 
 
-THE SONS OF SETH. People. Seth was the most important son of Adam, for Noah was descended from him. Yitzchaki⁵¹ says that the reference is to the Amonites and the Moabites, and that Scripture repeats itself.⁵² He also says that the word Seth is derived from the word *shet* (buttocks) in *and with buttocks uncovered* (Is. 20:4) and that it alludes to the daughters⁵³ of Lot.⁵⁴ However, this appears to me to be farfetched, for *shet* refers to the backside,⁵⁵ which is the foundation of the body.⁵⁶ is foundation, not buttock. Compare, *ki ha-shatot yeharesun* (When the foundations are destroyed) (Ps. 11:3). Many others have explained that the word *shet* (Seth) in *all the sons of Seth*, is related to the word *ha-shatot* (foundations) in *When the foundations are destroyed*. It means that the cities will be destroyed.⁵⁷ (and break down all the sons of Seth) means: and will break down all foundations. This interpretation is not far-fetched.
+THE SONS OF SETH. People. Seth was the most important son of Adam, for Noah was descended from him. Yitzchaki⁵¹ says that the reference is to the Amonites and the Moabites, and that Scripture repeats itself.⁵² He also says that the word Seth is derived from the word *shet* (buttocks) in *and with buttocks uncovered* (Is. 20:4) and that it alludes to the daughters⁵³ of Lot.⁵⁴ However, this appears to me to be farfetched, for *shet* refers to the backside,⁵⁵ which is the foundation of the body.⁵⁶ Compare, *ki ha-shatot yeharesun* (When the foundations are destroyed) (Ps. 11:3). Many others have explained that the word *shet* (Seth) in *all the sons of Seth*, is related to the word *ha-shatot* (foundations) in *When the foundations are destroyed*. It means that the cities will be destroyed.⁵⁷ This interpretation is not far-fetched.
 
 footnotes:
 ⁵¹ See I.E. on Gen. 36:31 and the notes thereto.
@@ -14164,8 +14162,8 @@ footnotes:
 ⁵³ The ancestresses of the Moabites and the Ammonites. See Gen. 19:37,38.
 ⁵⁴ Their father, whose nakedness his daughters uncovered. See Gen. 19:30-38.
 ⁵⁵ While Lot’s daughters uncovered his front. The point is, Scripture would not allude to intercourse by employing the phrase “uncovering the buttocks.”
-⁵⁶ In other words, the basic meaning of shet
-⁵⁷ According to this interpretation, ve-karkar kol bene shet
+⁵⁶ In other words, the basic meaning of shet is foundation, not buttock.
+⁵⁷ According to this interpretation, ve-karkar kol bene shet (and break down all the sons of Seth) means: and will break down all foundations.
 
 
 
@@ -14179,12 +14177,12 @@ footnotes:
 **והיה אדום ירשה.** מגזרת ואם לא תורישו והוא שם במשקל קח לך לבנה והוא תחת תאר השם כמו והיתה הארץ שממה ויודע כי גברה יד דוד על אדום והר שעיר:
 
 
-AND EDOM SHALL BE A POSSESSION. The word *yereshah* (possession) is related to the word *torishu* (drive out)⁵⁸ destroy. See I.E. on Ex. 15:9. in *But if ye will not drive out* (Num. 33:55).⁵⁹ (And Edom shall be a possession) as, and Edom shall be destroyed. *Yereshah* is a noun vocalized according to the pattern of the word *levenah* (tile) in *take thee a tile* (Ezek. 4:1). It is in place of an adjective. Compare the word *shemamah* (desolation) in *and it shall be a desolation* (Is. 17:9).⁶⁰) in place of an adjective (*shomemah*). We know that David’s hand overpowered Edom⁶¹ and Mount Seir.⁶²
+AND EDOM SHALL BE A POSSESSION. The word *yereshah* (possession) is related to the word *torishu* (drive out)⁵⁸ in *But if ye will not drive out* (Num. 33:55).⁵⁹ *Yereshah* is a noun vocalized according to the pattern of the word *levenah* (tile) in *take thee a tile* (Ezek. 4:1). It is in place of an adjective. Compare the word *shemamah* (desolation) in *and it shall be a desolation* (Is. 17:9).⁶⁰ We know that David’s hand overpowered Edom⁶¹ and Mount Seir.⁶²
 
 footnotes:
-⁵⁸ I.E. renders torishu
-⁵⁹ I.E. renders ve-hayah edom yereshah
-⁶⁰ Here too Scripture employs a noun (shemamah
+⁵⁸ I.E. renders torishu destroy. See I.E. on Ex. 15:9.
+⁵⁹ I.E. renders ve-hayah edom yereshah (And Edom shall be a possession) as, and Edom shall be destroyed.
+⁶⁰ Here too Scripture employs a noun (shemamah) in place of an adjective (shomemah).
 ⁶¹ See II Sam. 8:14.
 ⁶² Edom’s abode.
 
@@ -14200,10 +14198,10 @@ footnotes:
 **וירד מיעקב.** יקום רודה מיעקב:
 
 
-AND OUT OF JACOB SHALL ONE HAVE DOMINION.⁶³, literally, and a ruler from Jacob. Hence I.E.’s comment. A ruler shall arise out of Jacob.
+AND OUT OF JACOB SHALL ONE HAVE DOMINION.⁶³ A ruler shall arise out of Jacob.
 
 footnotes:
-⁶³ Hebrew, ve-yerd mi-ya’akov
+⁶³ Hebrew, ve-yerd mi-ya’akov, literally, and a ruler from Jacob. Hence I.E.’s comment.
 
 
 ###### Ibn Ezra on Numbers 24:19:2
@@ -14214,10 +14212,10 @@ footnotes:
 **והאביד שריד מעיר.** מכל עיר והטעם מאדום וזה היה יואב כי כן כתוב עד הכרת כל זכר באדום:
 
 
-AND SHALL DESTROY THE REMNANT FROM THE CITY. From every city.⁶⁴) is short for from every city. Its meaning is, from Edom. The reference is to Joab, for Scripture clearly states, *and had smitten every male in Edom* (I Kings 11:15).
+AND SHALL DESTROY THE REMNANT FROM THE CITY. From every city.⁶⁴ Its meaning is, from Edom. The reference is to Joab, for Scripture clearly states, *and had smitten every male in Edom* (I Kings 11:15).
 
 footnotes:
-⁶⁴ From city (me-ir
+⁶⁴ From city (me-ir) is short for from every city.
 
 
 
@@ -14250,13 +14248,13 @@ footnotes:
 **וירא את הקיני.** משפחת יתרו וכתוב המה הקינים וחבר הקיני והמשל ושים בסלע קנך. והטעם כפול כי אילו היה מושבך גבוה כקן העוף לא יצילך:
 
 
-AND HE LOOKED ON THE KENITE.⁶⁸ The family of Jethro. Scripture writes, *These are the Kenites* (I Chron. 2:55) and *Now Heber the Kenite* (Jud. 4:11).⁶⁹. This shows that the Kenites are descended from Moses’ father-in-law. *And though thy nest be set in the rock* is the parable.⁷⁰ The latter repeats the preceding clause.⁷¹ repeats *Though firm be thy dwelling place*. Its meaning is, though your dwelling place be as high as the nest of a bird, it will not save you.
+AND HE LOOKED ON THE KENITE.⁶⁸ The family of Jethro. Scripture writes, *These are the Kenites* (I Chron. 2:55) and *Now Heber the Kenite* (Jud. 4:11).⁶⁹ *And though thy nest be set in the rock* is the parable.⁷⁰ The latter repeats the preceding clause.⁷¹ Its meaning is, though your dwelling place be as high as the nest of a bird, it will not save you.
 
 footnotes:
 ⁶⁸ The father-in-law of Moses.
-⁶⁹ The verse reads, Now Heber the Kenite had severed himself from the Kenites, even from the children of Hobab the father-in-law of Moses
+⁶⁹ The verse reads, Now Heber the Kenite had severed himself from the Kenites, even from the children of Hobab the father-in-law of Moses. This shows that the Kenites are descended from Moses’ father-in-law.
 ⁷⁰ Mentioned earlier in the verse.
-⁷¹ And though thy nest be set in the rock
+⁷¹ And though thy nest be set in the rock repeats Though firm be thy dwelling place.
 
 
 
@@ -14270,10 +14268,10 @@ footnotes:
 **לבער קין.** כמו ושבה והיתה לבער וכן כאשר יבער הגלל ובערת הרע וקין הוא הקיני:
 
 
-KAIN SHALL BE WASTED. *Le-va’er* (wasted) is similar to the word *le-va’er* (eaten up) in *it shall again be eaten up* (Is. 6:13); and *yeva’er* (sweepeth) in *as a man sweepeth away dung* (I Kings 14:10); and *u-vi’arta* (so shalt thou put away) in *So shalt thou put away the evil from thee* (Deut. 13:6).⁷² means to destroy. Kain and the Kenite are one and the same.
+KAIN SHALL BE WASTED. *Le-va’er* (wasted) is similar to the word *le-va’er* (eaten up) in *it shall again be eaten up* (Is. 6:13); and *yeva’er* (sweepeth) in *as a man sweepeth away dung* (I Kings 14:10); and *u-vi’arta* (so shalt thou put away) in *So shalt thou put away the evil from thee* (Deut. 13:6).⁷² Kain and the Kenite are one and the same.
 
 footnotes:
-⁷² In other words, le-va’er
+⁷² In other words, le-va’er means to destroy.
 
 
 ###### Ibn Ezra on Numbers 24:22:2
@@ -14301,10 +14299,10 @@ footnotes:
 **וישא משלו ויאמר.** הוא וצים מיד כאשר הזכיר שאשור ישבה הקיני אמר גם יבא עת שיעונה אשור ועבר עמו והטעם העברים שישבה אשור כי הקינים היו דרים עם ישראל ופירוש המתרגם ארמית ידוע רק אין מנהג הכתוב להזכיר עבר בלא נהר. יש מפרשים וצים לשון רבים מגזרת וצי אדיר וי"א שפירושו כמו ופגשו ציים את איים כי דמם לציים שישום אדם מראותם:
 
 
-AND HE TOOK UP HIS PARABLE, AND SAID. The reference is to *But ships shall come from the coast of Kittim* (v. 24). When Balaam mentioned that the Kenite would be carried away captive, he also said that a time would come when Asshur would be afflicted and Eber along with him. The latter refers to the Hebrews that Asshur carried away captive, for the Kenites lived with the Israelites. The interpretation of the Aramaic translation is well known.⁷⁴ (Eber) by *ever perat* (the other side of the Euphrates). However, it is not the practice of Scripture to mention the word *ever* without the word *nahar* (river) following it.⁷⁵ Some explain that *tzim* (ships) is a plural. It is related to the word *tzi* (ship) in gallant ship (Is. 33:21). Others say that the word *tzim* is related to the word *tziyim* (wild-cats) *in And the wild-cats shall meet with the jackals* (Is. 34:14). Balaam compared the Kittim to wild-cats because people will be gripped by fear when they appear.⁷⁶
+AND HE TOOK UP HIS PARABLE, AND SAID. The reference is to *But ships shall come from the coast of Kittim* (v. 24). When Balaam mentioned that the Kenite would be carried away captive, he also said that a time would come when Asshur would be afflicted and Eber along with him. The latter refers to the Hebrews that Asshur carried away captive, for the Kenites lived with the Israelites. The interpretation of the Aramaic translation is well known.⁷⁴ However, it is not the practice of Scripture to mention the word *ever* without the word *nahar* (river) following it.⁷⁵ Some explain that *tzim* (ships) is a plural. It is related to the word *tzi* (ship) in gallant ship (Is. 33:21). Others say that the word *tzim* is related to the word *tziyim* (wild-cats) *in And the wild-cats shall meet with the jackals* (Is. 34:14). Balaam compared the Kittim to wild-cats because people will be gripped by fear when they appear.⁷⁶
 
 footnotes:
-⁷⁴ Onkelos renders ever
+⁷⁴ Onkelos renders ever (Eber) by ever perat (the other side of the Euphrates).
 ⁷⁵ When referring to the other side of the Euphrates.
 ⁷⁶ These commentators explain our verse as follows: wild-cats shall come from the land of Kittim.
 
@@ -14334,10 +14332,10 @@ footnotes:
 **וכתים.** מבני יון כי כן כתוב ויתכן להיות רמז למלכות יון וכבר ביארתי בספר דניאל כי מלכות יון וכתים אחת היא והיא החיה השלישית בראיות:
 
 
-OF KITTIM. They are descended from Javin, for the latter is clearly stated in Scripture (Gen. 10:4). It is also possible that Scripture alludes to the kingdom of the Greeks. I have already explained in the Book of Daniel, that the kingdom of the Greeks and that of the Kittim are one and the same.⁷⁸ instead of *kittim*. *Aram* stands for the Romans. See I.E. on Dan. 2:39. There is clear proof that it is the third beast.⁷⁹
+OF KITTIM. They are descended from Javin, for the latter is clearly stated in Scripture (Gen. 10:4). It is also possible that Scripture alludes to the kingdom of the Greeks. I have already explained in the Book of Daniel, that the kingdom of the Greeks and that of the Kittim are one and the same.⁷⁸ There is clear proof that it is the third beast.⁷⁹
 
 footnotes:
-⁷⁸ See I.E. on Dan. 2:39. Some texts read aram
+⁷⁸ See I.E. on Dan. 2:39. Some texts read aram instead of kittim. Aram stands for the Romans. See I.E. on Dan. 2:39.
 ⁷⁹ See Dan. 7:6.
 
 
@@ -14420,10 +14418,10 @@ footnotes:
 **וישתחוו.** ישראל ובנות מואב:
 
 
-AND BOWED DOWN. Israel and the daughters of Moab.³ (va-yokhal), *and bowed down* (va-yishtachavu). *Va-yokhal* is in the singular. *Va-yishtachavu* is in the plural. Hence I.E.’s comment.
+AND BOWED DOWN. Israel and the daughters of Moab.³
 
 footnotes:
-³ Our verse reads: And the people did eat
+³ Our verse reads: And the people did eat (va-yokhal), and bowed down (va-yishtachavu). Va-yokhal is in the singular. Va-yishtachavu is in the plural. Hence I.E.’s comment.
 
 
 
@@ -14466,12 +14464,12 @@ footnotes:
 **והוקע אותם.** כמו ויוקיעם בהר כדברי המתרגם ארמית והעד נגד השמש והטעם בפרהסיא כמו לעיני השמש הזאת:
 
 
-AND HANG THEM. *Ve-hoka otam* (and hang them) is similar to *va-yaki’um* (and they hanged them) in *and they hanged them in the mountain* (II Sam. 21:9). It is to be understood in accordance with the words of the Aramaic translation.⁶: execute those who are guilty of a capital crime. However, I.E.’s reference might be to Targum Jonathan, who renders *ve-hiki’um, u-tzelovinun* as, and hang them (Krinsky). However, it should also be noted that *u-tzelovinun* can also be rendered, and crucify them. The proof text is, *In the face of the sun*.⁷ The meaning of *in the face of the sun* is, in public. Compare, *in the sight of this sun* (II Sam. 12:11).⁸. The next verse continues, *but I will do this thing before all Israel, and before the sun*.
+AND HANG THEM. *Ve-hoka otam* (and hang them) is similar to *va-yaki’um* (and they hanged them) in *and they hanged them in the mountain* (II Sam. 21:9). It is to be understood in accordance with the words of the Aramaic translation.⁶ The proof text is, *In the face of the sun*.⁷ The meaning of *in the face of the sun* is, in public. Compare, *in the sight of this sun* (II Sam. 12:11).⁸
 
 footnotes:
-⁶ Onkelos renders u-ketol de-chayyav ketol
+⁶ Onkelos renders u-ketol de-chayyav ketol: execute those who are guilty of a capital crime. However, I.E.’s reference might be to Targum Jonathan, who renders ve-hiki’um, u-tzelovinun as, and hang them (Krinsky). However, it should also be noted that u-tzelovinun can also be rendered, and crucify them.
 ⁷ That the reference is to public execution. For they were hung in the mountain so that all in the vicinity could see them executed.
-⁸ The entire clause reads, and he shall lie with thy wives in the sight of this sun
+⁸ The entire clause reads, and he shall lie with thy wives in the sight of this sun. The next verse continues, but I will do this thing before all Israel, and before the sun.
 
 
 
@@ -14485,11 +14483,11 @@ footnotes:
 **הרגו איש את אנשיו.** הטעם מאיזה שבט יהיו וידוע כי הרגו ואם לא הזכיר הכתוב:
 
 
-SLAY YE EVERY ONE HIS MEN. From whatever tribe they may be. It is known that they slew,⁹. even though Scripture does not mention this.¹⁰.
+SLAY YE EVERY ONE HIS MEN. From whatever tribe they may be. It is known that they slew,⁹ even though Scripture does not mention this.¹⁰
 
 footnotes:
-⁹ Those who worshipped pe’or
-¹⁰ That the judges slew those who worshipped pe’or
+⁹ Those who worshipped pe’or.
+¹⁰ That the judges slew those who worshipped pe’or.
 
 
 
@@ -14528,11 +14526,11 @@ WHILE THEY WERE WEEPING. Praying to God.
 **וירא פינחס.** כאשר ראה פינחס כן קם מתוך העדה שהיתה בחצר אהל מועד ויש בכאן שאלה ויתכן להשיב שכבר נצמד זמרי בעדים:
 
 
-AND WHEN PHINEHAS…SAW. When Phinehas saw this, he rose up from the midst of the congregation, which was in the courtyard of the tent of meeting. There is a question here.¹¹ (Weiser). It is possible to answer that Zimri (v. 14) was joined¹². in the presence of witnesses.
+AND WHEN PHINEHAS…SAW. When Phinehas saw this, he rose up from the midst of the congregation, which was in the courtyard of the tent of meeting. There is a question here.¹¹ It is possible to answer that Zimri (v. 14) was joined¹² in the presence of witnesses.
 
 footnotes:
-¹¹ Why did Phinehas kill Zimri? Scripture does not tell us that Zimri worshipped pe’or
-¹² With Cozbi in the worship of pe’or
+¹¹ Why did Phinehas kill Zimri? Scripture does not tell us that Zimri worshipped pe’or (Weiser).
+¹² With Cozbi in the worship of pe’or.
 
 
 
@@ -14546,10 +14544,10 @@ footnotes:
 **אל הקבה.** כמו אל האהל וכן קרוב בלשון קדר ואם יש מעט הפרש בין צורת האהל והקבה:
 
 
-INTO THE CHAMBER. *El ha-kubbah* (into the chamber) means into the tent. The word has a similar meaning in Arabic, although there is a difference in shape between an *ohel* (tent) and a *kubbah* (chamber).¹³ and the Arabic *kubbah*.
+INTO THE CHAMBER. *El ha-kubbah* (into the chamber) means into the tent. The word has a similar meaning in Arabic, although there is a difference in shape between an *ohel* (tent) and a *kubbah* (chamber).¹³
 
 footnotes:
-¹³ Between what the Hebrews refer to as an ohel
+¹³ Between what the Hebrews refer to as an ohel and the Arabic kubbah.
 
 
 ###### Ibn Ezra on Numbers 25:8:2
@@ -14560,10 +14558,10 @@ footnotes:
 **וידקור.** כמו ודקרני בה:
 
 
-AND THRUST. *Va-yidkor* (and thrust) is similar to *ve-dokreni* (thrust me) in *and thrust me through therewith* (I Sam. 31:4).¹⁴ means and he thrust.
+AND THRUST. *Va-yidkor* (and thrust) is similar to *ve-dokreni* (thrust me) in *and thrust me through therewith* (I Sam. 31:4).¹⁴
 
 footnotes:
-¹⁴ In other words, va-yidkor
+¹⁴ In other words, va-yidkor means and he thrust.
 
 
 ###### Ibn Ezra on Numbers 25:8:3
@@ -14574,11 +14572,11 @@ footnotes:
 **אל קבתה.** בקובה שהיתה שם עם אחי זמרי. וי"א כי קבתה מגזרת הזרוע והלחיים והקבה וגם יש דרך דרש שנעשו י' נסים לפינחס רק הכתוב לא הזכירם:
 
 
-THROUGH HER BELLY. *El kovatah* (through her belly) means in the chamber, that is, in the chamber where she was with Zimri’s brothers. Others say that the word that *kovatah* is related to is the word *kevah* (maw) in *the shoulder, and the two cheeks, and the maw* (Deut. 18:3).¹⁵ means her belly. There is also a midrashic statement to the effect that ten miracles were performed for Phinehas.¹⁶ and *Tanchuma* on our Torah portion list 12 miracles. However, Scripture does not mention them.
+THROUGH HER BELLY. *El kovatah* (through her belly) means in the chamber, that is, in the chamber where she was with Zimri’s brothers. Others say that the word that *kovatah* is related to is the word *kevah* (maw) in *the shoulder, and the two cheeks, and the maw* (Deut. 18:3).¹⁵ There is also a midrashic statement to the effect that ten miracles were performed for Phinehas.¹⁶ However, Scripture does not mention them.
 
 footnotes:
-¹⁵ In other words, kovatah
-¹⁶ The Sifre
+¹⁵ In other words, kovatah means her belly.
+¹⁶ The Sifre and Tanchuma on our Torah portion list 12 miracles.
 
 
 
@@ -14592,11 +14590,11 @@ footnotes:
 **בקנאו.** קל הנו"ן להקל על הלשון והטעם כי הוא קנא כקונו וכתוב על השם כי הוא אל קנא בע"א:
 
 
-IN THAT HE WAS VERY JEALOUS FOR MY SAKE AMONG THEM. There is no *dagesh* in the *nun* of *be-kano* (in that he was very jealous) in order to simplify enunciation.¹⁷ is in the *pi’el*. The middle root letters in the *pi’el* receive a *dagesh*. Hence I.E.’s comment. It means that Phinehas was jealous like his creator.¹⁸. 38 reads: He acted jealously in My place. Scripture tells us that God is *a jealous God* (Ex. 20:5) when it comes to idolatry.
+IN THAT HE WAS VERY JEALOUS FOR MY SAKE AMONG THEM. There is no *dagesh* in the *nun* of *be-kano* (in that he was very jealous) in order to simplify enunciation.¹⁷ It means that Phinehas was jealous like his creator.¹⁸ Scripture tells us that God is *a jealous God* (Ex. 20:5) when it comes to idolatry.
 
 footnotes:
-¹⁷ Kano
-¹⁸ Vat. Ebr
+¹⁷ Kano is in the pi’el. The middle root letters in the pi’el receive a dagesh. Hence I.E.’s comment.
+¹⁸ Vat. Ebr. 38 reads: He acted jealously in My place.
 
 
 ###### Ibn Ezra on Numbers 25:11:2
@@ -14621,11 +14619,11 @@ footnotes:
 **את בריתי שלום.** טעמו את בריתי ברית שלום כמו כסאך אלהים ורבים כן והטעם שלא יגור מאחי זמרי כי הוא נשיא בית אב ושכרו שתהיה לו ולזרעו אחריו ברית כהונת עולם ונצח כי הכהנים הגדולים היו מבני פינחס ויתכן שהיו בנים אחרים לאלעזר:
 
 
-MY COVENANT OF PEACE. The meaning of *beriti shalom* (My covenant of peace) is:¹⁹ is: My covenant peace. “Of” is not in the Hebrew text. Hence I.E.’s comment. My covenant, a covenant of peace.²⁰ should be read as if written *beriti, berit shalom*. Compare, *Thy throne God*²¹ (Ps. 45:7).²² There are many such cases.²³ Its meaning is that Phinehas should not fear the brothers of Zimri for Zimri²⁴ was a prince of a father’s house (v. 14). Phinehas was rewarded with the covenant of priesthood for himself and his seed forever, for all the high priests were descendants of Phinehas. It is possible that Eleazar²⁵ had other sons.²⁶
+MY COVENANT OF PEACE. The meaning of *beriti shalom* (My covenant of peace) is:¹⁹ My covenant, a covenant of peace.²⁰ Compare, *Thy throne God*²¹ (Ps. 45:7).²² There are many such cases.²³ Its meaning is that Phinehas should not fear the brothers of Zimri for Zimri²⁴ was a prince of a father’s house (v. 14). Phinehas was rewarded with the covenant of priesthood for himself and his seed forever, for all the high priests were descendants of Phinehas. It is possible that Eleazar²⁵ had other sons.²⁶
 
 footnotes:
-¹⁹ The literal meaning of beriti shalom
-²⁰ In other words, beriti shalom
+¹⁹ The literal meaning of beriti shalom is: My covenant peace. “Of” is not in the Hebrew text. Hence I.E.’s comment.
+²⁰ In other words, beriti shalom should be read as if written beriti, berit shalom.
 ²¹ Translated literally.
 ²² Which should be read as if written, Thy throne, throne of God. See I.E. on Num. 12:6.
 ²³ Where a word is missing in the Biblical text and has to be supplied by the reader.
@@ -14645,11 +14643,11 @@ footnotes:
 ומלת **אחריו.** לאות שמת ואינו אליהו כלל וכבר פירשתיו כי נגיד היה עליהם וגם שהיה בימי פילגש בגבעה:
 
 
-The word *acharav* (after him) (v. 13)²⁷ is proof that Phinehas died and is in no way to be identified with Elijah.²⁸ on the Torah portion, *Phinehas*. I have already explained it.²⁹ Phinehas *was ruler over them* [Israel] (I Chron. 9:20). He was alive during the incident of the concubine from Gibeah.³⁰
+The word *acharav* (after him) (v. 13)²⁷ is proof that Phinehas died and is in no way to be identified with Elijah.²⁸ I have already explained it.²⁹ Phinehas *was ruler over them* [Israel] (I Chron. 9:20). He was alive during the incident of the concubine from Gibeah.³⁰
 
 footnotes:
 ²⁷ The phrase “after him” means after his death.
-²⁸ Who did not die. Some of the rabbis believe that Phinehas is Elijah. See Yalkut Shimoni
+²⁸ Who did not die. Some of the rabbis believe that Phinehas is Elijah. See Yalkut Shimoni on the Torah portion, Phinehas.
 ²⁹ See Jud. 20:28.
 ³⁰ See Judges, chapters 19-21. These citations, which occurred before the story of Elijah, prove that Phinehas could not be Elijah.
 
@@ -14662,13 +14660,13 @@ footnotes:
 **אשר קנא לאלהיו.** מאהבתו את השם גם עשה טובה לישראל ודרך דרש האב כפר ובניו יכפרו:
 
 
-BECAUSE HE WAS JEALOUS FOR HIS GOD. He acted out of his love for God. He also did good for Israel.³¹. According to the midrashic interpretation, the father³² atoned and the children³³ will atone.³⁴ and *because he…made atonement for the children of Israel*.
+BECAUSE HE WAS JEALOUS FOR HIS GOD. He acted out of his love for God. He also did good for Israel.³¹ According to the midrashic interpretation, the father³² atoned and the children³³ will atone.³⁴
 
 footnotes:
-³¹ I.E.’s paraphrase of and made atonement for the children of Israel
+³¹ I.E.’s paraphrase of and made atonement for the children of Israel.
 ³² Phinehas.
 ³³ Phinehas’s descendants.
-³⁴ Hence the connection between an everlasting priesthood
+³⁴ Hence the connection between an everlasting priesthood and because he…made atonement for the children of Israel.
 
 
 
@@ -14682,11 +14680,11 @@ footnotes:
 **אשר הכה את המדינית.** עם ורבים כן:
 
 
-WHO WAS SLAIN WITH THE MIDIANITISH WOMAN. *Et ha-midyanit* is to be rendered, with the Midianitish woman.³⁵ here means with. There are many such instances.³⁶ has the meaning of with. See I.E. on Ex. 1:1 (Vol. 2, p. 3).
+WHO WAS SLAIN WITH THE MIDIANITISH WOMAN. *Et ha-midyanit* is to be rendered, with the Midianitish woman.³⁵ There are many such instances.³⁶
 
 footnotes:
-³⁵ In other words, et
-³⁶ Where et
+³⁵ In other words, et here means with.
+³⁶ Where et has the meaning of with. See I.E. on Ex. 1:1 (Vol. 2, p. 3).
 
 
 ###### Ibn Ezra on Numbers 25:14:2
@@ -14729,11 +14727,11 @@ ZUR. Zur was one of the kings of Midian. Note, each of the five kings of Midian 
 **צרור.** שם הפועל כמו זכור את יום השבת:
 
 
-HARASS. *Tzaror* (harass) is an infinitive.³⁹. An imperative is vocalized with a *sheva*. It is like the word *zakhor*⁴⁰ rather than with a *sheva*. (remember) in *Remember the sabbath day, to keep it holy*.
+HARASS. *Tzaror* (harass) is an infinitive.³⁹ It is like the word *zakhor*⁴⁰ (remember) in *Remember the sabbath day, to keep it holy*.
 
 footnotes:
-³⁹ It is vocalized with a kamatz
-⁴⁰ Which is also vocalized with a kamatz
+³⁹ It is vocalized with a kamatz. An imperative is vocalized with a sheva.
+⁴⁰ Which is also vocalized with a kamatz rather than with a sheva.
 
 
 
@@ -14747,10 +14745,10 @@ footnotes:
 **כי צוררים הם לכם.** כי הצרו לכם:
 
 
-FOR THEY HARASS YOU. *Ki tzorerim*⁴¹ is a present form. However, Scripture tells of what the Midianites did to the Israelites. Hence I.E.’s comment. *hem lakhem* (for they harass you) is to be rendered: for they harassed you.
+FOR THEY HARASS YOU. *Ki tzorerim*⁴¹ *hem lakhem* (for they harass you) is to be rendered: for they harassed you.
 
 footnotes:
-⁴¹ Tzorerim
+⁴¹ Tzorerim is a present form. However, Scripture tells of what the Midianites did to the Israelites. Hence I.E.’s comment.
 
 
 ###### Ibn Ezra on Numbers 25:18:2
@@ -14761,10 +14759,10 @@ footnotes:
 **בנכליהם.** במחשבתם הרעה מגזרת ויתנכלו אותו:
 
 
-BY THEIR WILES. *Be-nikhlehem* (by their wiles) means by their evil thoughts. *Be-nikhlehem* is related to the word *va-yitnakkelu* (they conspired) in *they conspired against him* (Gen. 37:18).⁴².
+BY THEIR WILES. *Be-nikhlehem* (by their wiles) means by their evil thoughts. *Be-nikhlehem* is related to the word *va-yitnakkelu* (they conspired) in *they conspired against him* (Gen. 37:18).⁴²
 
 footnotes:
-⁴² Both words come from the same root, nun, kaf, lamed
+⁴² Both words come from the same root, nun, kaf, lamed.
 
 
 ###### Ibn Ezra on Numbers 25:18:3
@@ -14841,11 +14839,11 @@ footnotes:
 **אתם.** כמו דברו לשלום:
 
 
-WITH THEM. *Otam* (with them)⁸ means them. Scripture should have read *ittam* (with them). Hence I.E.’s comment. is similar to *dabbero* (speak…unto him) in *speak peaceably unto him* (Gen. 37:4).⁹ is irregular, for it is a compound of *dabber* (speak) and *oto* (him). *Dabbero* literally means speak him. We thus sees that Scripture employs the term “him” with the meaning of “with him.” The same applies to the term *otam* (them). Scripture occasionally employs it with the meaning of “with them.”
+WITH THEM. *Otam* (with them)⁸ is similar to *dabbero* (speak…unto him) in *speak peaceably unto him* (Gen. 37:4).⁹
 
 footnotes:
-⁸ Otam
-⁹ Dabbero
+⁸ Otam means them. Scripture should have read ittam (with them). Hence I.E.’s comment.
+⁹ Dabbero is irregular, for it is a compound of dabber (speak) and oto (him). Dabbero literally means speak him. We thus sees that Scripture employs the term “him” with the meaning of “with him.” The same applies to the term otam (them). Scripture occasionally employs it with the meaning of “with them.”
 
 
 
@@ -14859,10 +14857,10 @@ footnotes:
 **מבן עשרים שנה.** והטעם שנשאו את חשבונם כאשר צוה ה' את משה:
 
 
-FROM TWENTY YEARS OLD AND UPWARD. This means that they took the sum of the people¹⁰ is short for: they took up the sum of the people from twenty years old and up. as God commanded Moses.
+FROM TWENTY YEARS OLD AND UPWARD. This means that they took the sum of the people¹⁰ as God commanded Moses.
 
 footnotes:
-¹⁰ In other words, From twenty years old and upward
+¹⁰ In other words, From twenty years old and upward is short for: they took up the sum of the people from twenty years old and up.
 
 
 ###### Ibn Ezra on Numbers 26:4:2
@@ -14891,10 +14889,10 @@ footnotes:
 **אשר הצו.** כטעם כי ינצו אנשים:
 
 
-WHO STROVE. The word *hitzu* (strove) is similar in meaning to the word *yinnatzu* (strive) in *And if men strive together* (Ex. 21:22).¹³ means strove.
+WHO STROVE. The word *hitzu* (strove) is similar in meaning to the word *yinnatzu* (strive) in *And if men strive together* (Ex. 21:22).¹³
 
 footnotes:
-¹³ In other words, hitzu
+¹³ In other words, hitzu means strove.
 
 
 
@@ -14922,12 +14920,12 @@ footnotes:
 **ויהיו לנס.** כמו ויהיו לאות לבני ישראל:
 
 
-AND THEY BECAME A SIGN.¹⁵. Compare, *that they may be a sign*¹⁶. *unto the children of Israel* (Num. 17:3).¹⁷ here means a sign. The word *nes* can mean banner or miracle. Hence I.E.’s comment.
+AND THEY BECAME A SIGN.¹⁵ Compare, *that they may be a sign*¹⁶ *unto the children of Israel* (Num. 17:3).¹⁷
 
 footnotes:
-¹⁵ Hebrew, nes
-¹⁶ Hebrew, ot
-¹⁷ In other words, nes
+¹⁵ Hebrew, nes.
+¹⁶ Hebrew, ot.
+¹⁷ In other words, nes here means a sign. The word nes can mean banner or miracle. Hence I.E.’s comment.
 
 
 
@@ -14962,23 +14960,23 @@ footnotes:
 **הימיני.** אל תבקש דקדוק בשמות וכן מן פוני ומן לשפופם השופמי לימנה משפחת הימנה ואיננו הימיני כמו מן בריעה בריעי וחגי ושוני חסר יו"ד היחס או זה יו"ד היחס ושל השם חסר והוא הנכון ואחר ראובן שמעון וגד החונים עליו רק מנשה קודם אפרים ובמדבר סיני הפוך והנכון שזה בעבור מספרם כי בני אפרים יוסיפו על בני מנשה במדבר סיני שמונת אלפים ושלשת מאות ובערבות מואב יוסיפו בני מנשה על בני אפרים עשרים אלף ומאתים וכן זכר למשפחות חמשה בנים לבנימין והם בכר וגרא ונעמן וראש וארד:
 
 
-THE JAMINITES. Do not seek grammatical consistency in names. Compare, *puvvah*²³ and *puni* (Punites) (v. 23).²⁴ rather than *puni* to be used for a member of Puvvah’s family. From *shefufam*²⁵ Scripture derives *shufami* (v. 39).²⁶ to be used. Scripture also reads: *of yimnah* (Imnah), *the family of yimnah* (v. 44), not *ha-yemini*²⁷. as it does in the case of *bri’ah*²⁸ and *beri’iy* (Beriites)²⁹ (v. 44); *Chaggi*³⁰ and *shuni* were sons of Gad. Scripture refers to members of their family by the terms *chaggi* and *shuni* rather than *chaggi’iy* or *shuni’iy*. and *shuni* (v. 15) lacking the *yod* gentile.³¹ On the other hand, the *yod* of *chaggi* and *shuni* might be the *yod* gentile and the *yod* of the proper name³² of the names of *chaggi* and *shuni*. is missing. The latter is correct. After Reuben, Scripture lists Simeon and Gad, who pitched next to Reuben.³³ However, Manasseh is mentioned before Ephraim.³⁴ The order is reversed in the wilderness of Sinai.³⁵ It appears that this is due to their number, for the sons of Ephraim were more numerous than the sons of Manasseh in the wilderness of Sinai by eight thousand and three hundred,³⁶., 35). and in the plains of Moab the sons of Manasseh numbered more than the sons of Ephraim by twenty thousand and two hundred.³⁷ No mention is made of the family of the following five sons of Benjamin: Becher, Gera, Naaman, Rosh, and Ard.³⁸
+THE JAMINITES. Do not seek grammatical consistency in names. Compare, *puvvah*²³ and *puni* (Punites) (v. 23).²⁴ From *shefufam*²⁵ Scripture derives *shufami* (v. 39).²⁶ Scripture also reads: *of yimnah* (Imnah), *the family of yimnah* (v. 44), not *ha-yemini*²⁷ as it does in the case of *bri’ah*²⁸ and *beri’iy* (Beriites)²⁹ (v. 44); *Chaggi*³⁰ and *shuni* (v. 15) lacking the *yod* gentile.³¹ On the other hand, the *yod* of *chaggi* and *shuni* might be the *yod* gentile and the *yod* of the proper name³² is missing. The latter is correct. After Reuben, Scripture lists Simeon and Gad, who pitched next to Reuben.³³ However, Manasseh is mentioned before Ephraim.³⁴ The order is reversed in the wilderness of Sinai.³⁵ It appears that this is due to their number, for the sons of Ephraim were more numerous than the sons of Manasseh in the wilderness of Sinai by eight thousand and three hundred,³⁶ and in the plains of Moab the sons of Manasseh numbered more than the sons of Ephraim by twenty thousand and two hundred.³⁷ No mention is made of the family of the following five sons of Benjamin: Becher, Gera, Naaman, Rosh, and Ard.³⁸
 
 footnotes:
 ²³ Puvvah the son of Issachar.
-²⁴ We would expect puvvi
+²⁴ We would expect puvvi rather than puni to be used for a member of Puvvah’s family.
 ²⁵ The son of Benjamin.
-²⁶ As the term for a member of his family. However, we would expect the term shefufami
-²⁷ Which is the correct grammatical form for a member of the family of yimnah
+²⁶ As the term for a member of his family. However, we would expect the term shefufami to be used.
+²⁷ Which is the correct grammatical form for a member of the family of yimnah.
 ²⁸ The son of Asher.
 ²⁹ The family of Beriah.
-³⁰ Chaggi
+³⁰ Chaggi and shuni were sons of Gad. Scripture refers to members of their family by the terms chaggi and shuni rather than chaggi’iy or shuni’iy.
 ³¹ These terms are thus irregular.
-³² The yod
+³² The yod of the names of chaggi and shuni.
 ³³ And similarly the other tribes. In other words, Scripture does not list the tribes in the order of their births but by their banners. See Num. 10:11-28.
 ³⁴ In verses 28-34.
 ³⁵ In Num. 1:32-35.
-³⁶ Hence they were there mentioned first. At the census taken in the wilderness of Sinai, Ephraim numbered 40,500 (Num. 1:33) and Manasseh numbered 32,200 (Ibid
+³⁶ Hence they were there mentioned first. At the census taken in the wilderness of Sinai, Ephraim numbered 40,500 (Num. 1:33) and Manasseh numbered 32,200 (Ibid., 35).
 ³⁷ Hence they were mentioned first. See verses 34 and 37.
 ³⁸ See Gen. 46:21.
 
@@ -15034,10 +15032,10 @@ footnotes:
 **אלה משפחות דן למשפחותם.** כי חושים נחלק למשפחות רבות:
 
 
-THESE ARE THE FAMILIES OF DAN AFTER THEIR FAMILIES. For *hushim* was divided into many families.⁵⁰ follows *of Shuham* (also called Hushim).
+THESE ARE THE FAMILIES OF DAN AFTER THEIR FAMILIES. For *hushim* was divided into many families.⁵⁰
 
 footnotes:
-⁵⁰ Hence the family of the Shuhamites
+⁵⁰ Hence the family of the Shuhamites follows of Shuham (also called Hushim).
 
 
 
@@ -15082,14 +15080,14 @@ footnotes:
 **לגרשון.** החל מהבכור והזכיר בנו שהוא לבני ולא הזכיר שמעי ויתכן שלא היו לו בנים או היו לו ומתו בלא בנים. ואחר כן הזכיר החברוני שהוא בן קהת ולא הזכיר עוזיאל ואחר כן בני מררי ושב להזכיר בני יצהר ואחר כן בני עמרם ואיחר אותם בעבור שיבאר מה שאירע לבני בן עמרם:
 
 
-OF GERSHON. Scripture opens with the first-born.⁵² It mentions Gershon’s son Libni. It does not mention Shimei.⁵³ It is possible that he had no children. On the other hand, Shimei might have had children and they died childless. Scripture then mentions the children of Hebron the son of Kohath.⁵⁴ It does not name Uzziel.⁵⁵ It then mentions the sons of Merari⁵⁶. Mahli and Mushi were sons of Merari. See Ex. 6:19. and goes back and refers to the sons of Itzhar.⁵⁷ Then it mentions the sons of Amram.⁵⁸ Scripture places them last⁵⁹ because it goes on to explain what happened to the grandsons of Amram.⁶⁰
+OF GERSHON. Scripture opens with the first-born.⁵² It mentions Gershon’s son Libni. It does not mention Shimei.⁵³ It is possible that he had no children. On the other hand, Shimei might have had children and they died childless. Scripture then mentions the children of Hebron the son of Kohath.⁵⁴ It does not name Uzziel.⁵⁵ It then mentions the sons of Merari⁵⁶ and goes back and refers to the sons of Itzhar.⁵⁷ Then it mentions the sons of Amram.⁵⁸ Scripture places them last⁵⁹ because it goes on to explain what happened to the grandsons of Amram.⁶⁰
 
 footnotes:
 ⁵² Of Levi. See Gen. 46:11.
 ⁵³ Gershon’s other son. See Ex. 6:17.
 ⁵⁴ Ex. 6:18.
 ⁵⁵ Son of Kohath. See Ex. 6:18.
-⁵⁶ The family of the Mahlites, the family of the Mushites
+⁵⁶ The family of the Mahlites, the family of the Mushites. Mahli and Mushi were sons of Merari. See Ex. 6:19.
 ⁵⁷ The Korahites. See Num. 16:1.
 ⁵⁸ Amram was Kohath’s first-born. See Ex. 6:18.
 ⁵⁹ Even though Amram was born before Hebron and Izhar.
@@ -15148,10 +15146,10 @@ footnotes:
 **ובאלה לא היה איש.** זה הפסוק שב אל פקודי ישראל:
 
 
-BUT AMONG THESE THERE WAS NOT A MAN. This verse refers to the number of the children of Israel.⁷⁰ refers to the number of the children of Israel.
+BUT AMONG THESE THERE WAS NOT A MAN. This verse refers to the number of the children of Israel.⁷⁰
 
 footnotes:
-⁷⁰ The term these
+⁷⁰ The term these refers to the number of the children of Israel.
 
 
 
@@ -15219,10 +15217,10 @@ footnotes:
 **כי אין לו בן.** בעבור שאין לו בן:
 
 
-BECAUSE HE HAD NO SON. *Ki en lo ben* is to be rendered, because he had no son.⁵ in our verse is because. *Ki* has a number of meanings. Hence I.E.’s comments.
+BECAUSE HE HAD NO SON. *Ki en lo ben* is to be rendered, because he had no son.⁵
 
 footnotes:
-⁵ In other words, the meaning of ki
+⁵ In other words, the meaning of ki in our verse is because. Ki has a number of meanings. Hence I.E.’s comments.
 
 
 
@@ -15236,11 +15234,11 @@ footnotes:
 **כן.** אמת או הדבר כן:
 
 
-RIGHT. *Ken* means true.⁶). Or, the thing is so.⁷) as the daughters of Zelophehad speak.
+RIGHT. *Ken* means true.⁶ Or, the thing is so.⁷
 
 footnotes:
-⁶ According to this interpretation our clause reads: The daughters of Zelophehad speak the truth (ken
-⁷ According this interpretation our clause reads: The facts are (ken
+⁶ According to this interpretation our clause reads: The daughters of Zelophehad speak the truth (ken).
+⁷ According this interpretation our clause reads: The facts are (ken) as the daughters of Zelophehad speak.
 
 
 ###### Ibn Ezra on Numbers 27:7:2
@@ -15307,10 +15305,10 @@ footnotes:
 **וירש אותה.** הנחלה וכבר פירשתי דרך חז"ל בפסוק לעם נכרי. ולדעת הנחלו' אם יירש האב או האם את הבן ומה שתירש אשתו צריכים אנחנו לקבלה:
 
 
-AND HE SHALL POSSESS IT. The inheritance. I have already explained the approach of the rabbis in my comments on *unto a foreign people* (Ex. 21:8).⁹. The rabbis render this, and he (the husband) shall inherit her (*otah*). According to the rabbis our verse teaches that a man inherits his wife’s property but a woman does not inherit her husband’s property. See *Baba Batra* 111b and I.E.’s short commentary on Ex. 21:8. We need rabbinic tradition to know the laws of inheritance with regard to whether a father or a mother inherits a son’s property or what a woman inherits.
+AND HE SHALL POSSESS IT. The inheritance. I have already explained the approach of the rabbis in my comments on *unto a foreign people* (Ex. 21:8).⁹ We need rabbinic tradition to know the laws of inheritance with regard to whether a father or a mother inherits a son’s property or what a woman inherits.
 
 footnotes:
-⁹ Our verse reads, ve-yarash otah
+⁹ Our verse reads, ve-yarash otah. The rabbis render this, and he (the husband) shall inherit her (otah). According to the rabbis our verse teaches that a man inherits his wife’s property but a woman does not inherit her husband’s property. See Baba Batra 111b and I.E.’s short commentary on Ex. 21:8.
 
 
 
@@ -15371,10 +15369,10 @@ footnotes:
 וטעם **יפקד.** מגזרת פקיד:
 
 
-[SET.] The word *yifkod* (set) is related to the word *pakid* (official).¹⁴ means let Him appoint a leader.
+[SET.] The word *yifkod* (set) is related to the word *pakid* (official).¹⁴
 
 footnotes:
-¹⁴ Thus yifkod
+¹⁴ Thus yifkod means let Him appoint a leader.
 
 
 
@@ -15399,10 +15397,10 @@ WHO MAY GO OUT BEFORE THEM. In war.
 **ואשר יוציאם.** ע"י אחר:
 
 
-WHO MAY LEAD THEM OUT. *Va-asher yotzi’em* (who may lead them out) means who will direct someone else to lead them out.¹⁵ is a *hifil*. It literally means shall cause them to go out. Hence I.E.’s comment.
+WHO MAY LEAD THEM OUT. *Va-asher yotzi’em* (who may lead them out) means who will direct someone else to lead them out.¹⁵
 
 footnotes:
-¹⁵ The verse reads va-asher yotzi’em. Yotzi’em
+¹⁵ The verse reads va-asher yotzi’em. Yotzi’em is a hifil. It literally means shall cause them to go out. Hence I.E.’s comment.
 
 
 
@@ -15416,10 +15414,10 @@ footnotes:
 **אשר רוח בו.** וכל איש חי יש בו רוח רק הטעם כמו וחזקת והיית לאיש:
 
 
-IN WHOM IS SPIRIT. Now all living persons have spirit in them.¹⁶? Its meaning can only be similar to that of *be thou strong therefore, and show thyself a man* (I Kings 2:2).¹⁷
+IN WHOM IS SPIRIT. Now all living persons have spirit in them.¹⁶ Its meaning can only be similar to that of *be thou strong therefore, and show thyself a man* (I Kings 2:2).¹⁷
 
 footnotes:
-¹⁶ Why then does Scripture say, a man in whom is spirit
+¹⁶ Why then does Scripture say, a man in whom is spirit?
 ¹⁷ Solomon was a man. What point was there in telling him show thyself a man? Thus show thyself a man means show thyself to be a man of valor.
 
 
@@ -15473,11 +15471,11 @@ THAT…MAY HEARKEN. For Israel already believes in you. When they see that you h
 **על פיו יצאו.** על פי אלעזר במשפט האורים וי"א על פי משפט האורים והראשון ישר בעיני:
 
 
-AT HIS WORD SHALL THEY GO OUT. Upon the word of Eleazar by the judgment of the Urim.¹⁹ (at his word) refers to Eleazar’s word. Others say, in accordance to the judgment of the Urim.²⁰ (at his word) refers to the Urim. For the Urim see Ex. 28:30 and I.E.’s comment on Ex. 28:5 (Vol. 2, pp. 591-598). The first interpretation appears correct to me.
+AT HIS WORD SHALL THEY GO OUT. Upon the word of Eleazar by the judgment of the Urim.¹⁹ Others say, in accordance to the judgment of the Urim.²⁰ The first interpretation appears correct to me.
 
 footnotes:
-¹⁹ In others words, al piv
-²⁰ According to this interpretation, al piv
+¹⁹ In others words, al piv (at his word) refers to Eleazar’s word.
+²⁰ According to this interpretation, al piv (at his word) refers to the Urim. For the Urim see Ex. 28:30 and I.E.’s comment on Ex. 28:5 (Vol. 2, pp. 591-598).
 
 
 ###### Ibn Ezra on Numbers 27:21:2
@@ -15538,10 +15536,10 @@ footnotes:
 **לחמי.** פירשתיו:
 
 
-MY FOOD. I have previously explained the meaning of the term *lechem* (food).¹ can refer to bread, meat, or fruit. See I.E. on Ex. 16:4 (Vol. 2, p. 316).
+MY FOOD. I have previously explained the meaning of the term *lechem* (food).¹
 
 footnotes:
-¹ In his comments on Ex. 16:4, I.E. explains that the term lechem
+¹ In his comments on Ex. 16:4, I.E. explains that the term lechem can refer to bread, meat, or fruit. See I.E. on Ex. 16:4 (Vol. 2, p. 316).
 
 
 ###### Ibn Ezra on Numbers 28:2:2
@@ -15552,10 +15550,10 @@ footnotes:
 **לאשי.** פירשתיו. והטעם לחם לאשי לריח ניחוחי:
 
 
-MADE BY FIRE. I have previously explained the meaning of *le-ishai* (made by fire).² means a burnt offering. Thus *le-ishai* means for my burnt offerings. The meaning of *lachmi le-ishai re’ach nicho’ach* (My food…made by fire, of a sweet savour unto Me) is, food for my fire, for a sweet savour unto Me.
+MADE BY FIRE. I have previously explained the meaning of *le-ishai* (made by fire).² The meaning of *lachmi le-ishai re’ach nicho’ach* (My food…made by fire, of a sweet savour unto Me) is, food for my fire, for a sweet savour unto Me.
 
 footnotes:
-² According to I.E. the word isheh
+² According to I.E. the word isheh means a burnt offering. Thus le-ishai means for my burnt offerings.
 
 
 ###### Ibn Ezra on Numbers 28:2:3
@@ -15580,11 +15578,11 @@ IN ITS DUE SEASON. It shall not be bought before the morning, nor delayed after 
 **את הכבש אחד.** אמר רבי משה הכהן הספרדי כי הוא דרך קצרה והטעם את הכבש כבש א' ועל דעתי שאות ה"א מושך עצמו ואחר עמו וכבש הראיתיך רבים כן:
 
 
-THE ONE LAMB. Rabbi Moses Ha-Kohen the Spaniard says that our verse is abridged. It should be read as if written *ha-keves, keves echad* (the lamb, one lamb).³ (the one lamb). A word with the direct object prefixed to it cannot be in the construct. Our verse reads, the lamb one in the morning. This is incorrect syntax. Hence Rabbi Moses’ interpretation. However, I believe that the *heh* of *keves* is to be read as if written twice.⁴. I have already shown you many such cases.⁵
+THE ONE LAMB. Rabbi Moses Ha-Kohen the Spaniard says that our verse is abridged. It should be read as if written *ha-keves, keves echad* (the lamb, one lamb).³ However, I believe that the *heh* of *keves* is to be read as if written twice.⁴ I have already shown you many such cases.⁵
 
 footnotes:
-³ Our verse reads, et ha-keves echad
-⁴ Our verse is to be read as if written, et ha-keves, keves echad ba-boker
+³ Our verse reads, et ha-keves echad (the one lamb). A word with the direct object prefixed to it cannot be in the construct. Our verse reads, the lamb one in the morning. This is incorrect syntax. Hence Rabbi Moses’ interpretation.
+⁴ Our verse is to be read as if written, et ha-keves, keves echad ba-boker.
 ⁵ Where a letter is to be read as if written twice.
 
 
@@ -15619,12 +15617,12 @@ footnotes:
 **הסך נסך שכר.** נו"ן השורש מובלע בסמ"ך ומן הפירוש נסמוך על דברי הקדמונים ז"ל:
 
 
-SHALT THOU POUR OUT A DRINK-OFFERING OF STRONG DRINK. The stem *nun*¹⁰, the root of *hassekh* (shalt thou pour out). is swallowed by the *samekh*.¹¹ (shalt thou pour out). Hence the *dagesh* in the *samekh*. We will rely on the words of our sages of blessed memory as to its meaning.¹² (strong drink). According to the sages it refers to undiluted wine. In ancient times wine for drinking was mixed with water.
+SHALT THOU POUR OUT A DRINK-OFFERING OF STRONG DRINK. The stem *nun*¹⁰ is swallowed by the *samekh*.¹¹ We will rely on the words of our sages of blessed memory as to its meaning.¹²
 
 footnotes:
-¹⁰ Of the root nun, samekh, caf
-¹¹ In the word hassekh
-¹² We will rely on the sages concerning what Scripture means by the term nesekh
+¹⁰ Of the root nun, samekh, caf, the root of hassekh (shalt thou pour out).
+¹¹ In the word hassekh (shalt thou pour out). Hence the dagesh in the samekh.
+¹² We will rely on the sages concerning what Scripture means by the term nesekh (strong drink). According to the sages it refers to undiluted wine. In ancient times wine for drinking was mixed with water.
 
 
 
@@ -15638,13 +15636,13 @@ footnotes:
 **בשבתו.** שב אל יום השבת אע"פ שנמצא כל שומר שבת מחללו והטעם כל שבת ושבת כמו יום ביומו:
 
 
-OF EVERY SABBATH. The *vav* suffixed to the word *shabbat*¹³ in the word *shabbato* (every Sabbath). refers to the day of Sabbath.¹⁴ is feminine. Thus Scripture should have used the term *shabbatah* if the reference was to every Sabbath. Hence I.E.’s comment that the *vav* refers to the word *yom* in verse 9, which is masculine. Thus according to I.E. we should render *shabbato* (every Sabbath) as every Sabbath day. This is so even though we find the word *me-challelo*¹⁵. (from profaning it¹⁶ as masculine.) in *Every one that keepeth the sabbath from profaning it* (Is. 56:6). The meaning of *be-shabbato* (of every Sabbath) is, *every sabbath and sabbath*. Compare, *yom be-yomo* (daily) (Ex. 5:13).
+OF EVERY SABBATH. The *vav* suffixed to the word *shabbat*¹³ refers to the day of Sabbath.¹⁴ This is so even though we find the word *me-challelo*¹⁵ (from profaning it¹⁶) in *Every one that keepeth the sabbath from profaning it* (Is. 56:6). The meaning of *be-shabbato* (of every Sabbath) is, *every sabbath and sabbath*. Compare, *yom be-yomo* (daily) (Ex. 5:13).
 
 footnotes:
-¹³ The reference is to the vav
-¹⁴ Shabbat
-¹⁵ Rather than mechallelah
-¹⁶ The reference is to the Sabbath. We thus see that Scripture treats shabbat
+¹³ The reference is to the vav in the word shabbato (every Sabbath).
+¹⁴ Shabbat is feminine. Thus Scripture should have used the term shabbatah if the reference was to every Sabbath. Hence I.E.’s comment that the vav refers to the word yom in verse 9, which is masculine. Thus according to I.E. we should render shabbato (every Sabbath) as every Sabbath day.
+¹⁵ Rather than mechallelah.
+¹⁶ The reference is to the Sabbath. We thus see that Scripture treats shabbat as masculine.
 
 
 ###### Ibn Ezra on Numbers 28:10:2
@@ -15672,16 +15670,16 @@ footnotes:
 **ובראשי חדשיכם.** אמר רבי משה הכהן הספרדי נ"ע שפירושו חדש ניסן כי כן כתוב ראשון הוא לכם ואחר כן אמר זאת עולת חדש בחדשו שיעשו כן בכל חדש על כן הוסיף לחדשי השנה ופירושו נכון הוא ואע"פ שיש לטעון על יו"ד ובראשי חדשיכם רק בעבור שמצאנו הנה חדש מחר ישר דבורו:
 
 
-AND IN YOUR NEW MOONS. Rabbi Moses Ha-Kohen the Spaniard, who rests in paradise, says that *u-ve-roshe chodshekhem*¹⁸ (and in your new moons) refers to the new moon of Nisan, for Scripture clearly states, *it shall be the first month of the year to you* (Ex. 12:2).¹⁹ Scripture then goes on to say, *This is the burnt-offering of every new moon* (v. 14), that is, they shall offer this burnt offering²⁰ on every new moon. The Torah therefore adds, *throughout the months of the year* (*Ibid.*).²¹ Rabbi Moses’ interpretation is correct. He is right even though the *yod* in *u-ve-roshe chodshekhem* (and in your new moons) argues against his interpretation.²² is a plural. Hence *roshe chodshekhem* seems to mean the many first days of the month. If the reference was to the new moon of Nisan, then Scripture should have read *u-ve-rosh chodshekem* (and on the first day of your months). However, the fact that we find *hinneh chodesh machar*²³. (Behold, tomorrow is the new moon) (I Sam. 20:5) shows that what he says is correct.²⁴. This implies that an ordinary new moon is called *chodesh*, and the new moon of Nisan *rosh chodesh*. Otherwise Samuel would have referred to the new moon by the phrase *rosh chodesh*.
+AND IN YOUR NEW MOONS. Rabbi Moses Ha-Kohen the Spaniard, who rests in paradise, says that *u-ve-roshe chodshekhem*¹⁸ (and in your new moons) refers to the new moon of Nisan, for Scripture clearly states, *it shall be the first month of the year to you* (Ex. 12:2).¹⁹ Scripture then goes on to say, *This is the burnt-offering of every new moon* (v. 14), that is, they shall offer this burnt offering²⁰ on every new moon. The Torah therefore adds, *throughout the months of the year* (*Ibid.*).²¹ Rabbi Moses’ interpretation is correct. He is right even though the *yod* in *u-ve-roshe chodshekhem* (and in your new moons) argues against his interpretation.²² However, the fact that we find *hinneh chodesh machar*²³ (Behold, tomorrow is the new moon) (I Sam. 20:5) shows that what he says is correct.²⁴
 
 footnotes:
 ¹⁸ Literally, and in the first of your months. Hence Rabbi Moses’ interpretation.
 ¹⁹ Hence the first of your months (see previous note) refers to the first month of the year, i.e., the new moon of Nisan.
 ²⁰ The same burnt offering that was offered on the new moon of Nisan.
 ²¹ A similar burnt offering shall be offered on the new moons throughout the year.
-²² Roshe
-²³ Not hinneh rosh chodesh machar
-²⁴ The Book of Samuel refers to the new moon as chodesh
+²² Roshe is a plural. Hence roshe chodshekhem seems to mean the many first days of the month. If the reference was to the new moon of Nisan, then Scripture should have read u-ve-rosh chodshekem (and on the first day of your months).
+²³ Not hinneh rosh chodesh machar.
+²⁴ The Book of Samuel refers to the new moon as chodesh. This implies that an ordinary new moon is called chodesh, and the new moon of Nisan rosh chodesh. Otherwise Samuel would have referred to the new moon by the phrase rosh chodesh.
 
 
 
@@ -15695,15 +15693,15 @@ footnotes:
 **בחדשו.** כמו שבת בשבתו ולא יתכן בו על דרך הפשט פי' אחר כי אין בפסוק זכר לירח ועוד כי לא מצאנו זאת המלה כי אם מהבנין הכבד הדגוש והנה הדל"ת רפה:
 
 
-OF EVERY NEW MOON. *Chodesh be-chodsho* (of every new moon) is similar²⁵ to *shabbat be-shabbato* (of every sabbath) (Num. 28 :10).²⁶ is every new moon. According to the plain meaning of the text there is no possibility of interpreting it any other way,²⁷ to mean when it (the moon) renews itself. for there is no mention of the moon in our verse.²⁸ to mean new and *chodesh be-chodsho* to mean as when it renews itself, then the subject (the word moon) is missing from the text. Furthermore, we only find the Hebrew form for the verb new in the *pi’el*, which has a *dagesh* placed in it.²⁹, not *chodesh be-chodsho*. However, here³⁰. the *dalet* has no *dagesh* in it.
+OF EVERY NEW MOON. *Chodesh be-chodsho* (of every new moon) is similar²⁵ to *shabbat be-shabbato* (of every sabbath) (Num. 28 :10).²⁶ According to the plain meaning of the text there is no possibility of interpreting it any other way,²⁷ for there is no mention of the moon in our verse.²⁸ Furthermore, we only find the Hebrew form for the verb new in the *pi’el*, which has a *dagesh* placed in it.²⁹ However, here³⁰ the *dalet* has no *dagesh* in it.
 
 footnotes:
 ²⁵ In meaning.
-²⁶ In other words, the meaning of chodesh be-chodsho
-²⁷ Some interpreted chodesh be-chodsho
-²⁸ If we take chodesh
-²⁹ In other words, if our text intended to say “when it renews itself” the text would have read, chodesh be-chiddusho
-³⁰ In chodesh be-chodsho
+²⁶ In other words, the meaning of chodesh be-chodsho is every new moon.
+²⁷ Some interpreted chodesh be-chodsho to mean when it (the moon) renews itself.
+²⁸ If we take chodesh to mean new and chodesh be-chodsho to mean as when it renews itself, then the subject (the word moon) is missing from the text.
+²⁹ In other words, if our text intended to say “when it renews itself” the text would have read, chodesh be-chiddusho, not chodesh be-chodsho.
+³⁰ In chodesh be-chodsho.
 
 
 
@@ -15717,14 +15715,14 @@ footnotes:
 **ושעיר עזים אחד לחטאת לה'.** כמו אשר עלה עליו הגורל לה' ועשהו חטאת. ודע כי חטאת עם למ"ד בלשון הקדש אין החטאת דבק כי אם בחוטא הלא תראה וחטאתי לאבי והנה זה הפך הדרש רק יש לו סוד:
 
 
-AND ONE HE-GOAT FOR A SIN-OFFERING UNTO THE LORD. Compare, *upon which the lot fell for the Lord, and offer him for a sin-offering* (Lev. 16:9).³¹ Note, in Hebrew the sin is connected to the sinner whenever the word *chattat* is followed by a *lamed*.³² prefaced to a word sometimes means of. Compare, *mizmor le-david* (a psalm of David). Thus the phrase *chattat la-Adonai* might be taken to mean a sin of God. Therefore I.E. points out that its meaning is, an offering to God to atone for a sin. Can’t you see that Scripture reads, *ve-chatati le-avi* ³³ literally means I will sin to my father. (I shall bear the blame to my father) (Gen. 44:32). Look, this is contrary to the midrashic interpretation.³⁴ (for a sin-offering unto the Lord), which literally states, for a sin offering for the Lord, means that the sin offering is offered on behalf of God for diminishing the size of the moon. See *Shavu’ot* 9a. However, the midrashic interpretation has a secret meaning.³⁵ he indicates that the sin offering is to avert the unfavorable consequences which come about when the moon is full. See Meijler on this verse.
+AND ONE HE-GOAT FOR A SIN-OFFERING UNTO THE LORD. Compare, *upon which the lot fell for the Lord, and offer him for a sin-offering* (Lev. 16:9).³¹ Note, in Hebrew the sin is connected to the sinner whenever the word *chattat* is followed by a *lamed*.³² Can’t you see that Scripture reads, *ve-chatati le-avi* ³³ (I shall bear the blame to my father) (Gen. 44:32). Look, this is contrary to the midrashic interpretation.³⁴ However, the midrashic interpretation has a secret meaning.³⁵
 
 footnotes:
 ³¹ Our verse literally reads for a “sin” unto the Lord. Lev. 16:9 teaches us that in our context “sin” stands for, a sin offering.
-³² The lamed
-³³ Ve-chatati le-avi
-³⁴ According to the midrash, le-chattat la-Adonai
-³⁵ I.E. does not give us its secret meaning. However, in his Yesod Ha-Ibbur
+³² The lamed prefaced to a word sometimes means of. Compare, mizmor le-david (a psalm of David). Thus the phrase chattat la-Adonai might be taken to mean a sin of God. Therefore I.E. points out that its meaning is, an offering to God to atone for a sin.
+³³ Ve-chatati le-avi literally means I will sin to my father.
+³⁴ According to the midrash, le-chattat la-Adonai (for a sin-offering unto the Lord), which literally states, for a sin offering for the Lord, means that the sin offering is offered on behalf of God for diminishing the size of the moon. See Shavu’ot 9a.
+³⁵ I.E. does not give us its secret meaning. However, in his Yesod Ha-Ibbur he indicates that the sin offering is to avert the unfavorable consequences which come about when the moon is full. See Meijler on this verse.
 
 
 
@@ -15756,12 +15754,12 @@ footnotes:
 **ושעיר חטאת.** כמו שעיר עזים והוא דרך קצרה והנה לא הזכיר עולות בשבעת ימי הפסח כאשר לא הזכיר עולת התנופה ואנו צריכין לקבלה כי פסוק שבת בשבתו אמר על עולת התמיד:
 
 
-AND ONE HE-GOAT FOR A SIN-OFFERING. *U-se’ir chattat echad* (and he-goat for a sin-offering) is the same as *u-se’ir izzim echad le-chattat*³⁸ (and one he-goat for a sin-offering). Our verse is abridged.³⁹ is short for *se’ir izzim*. Observe, Scripture does not mention the Sabbath burnt offering⁴⁰. 38. Also see Krinsky and Meijler. The printed texts omit the word Sabbath. which is to be brought during the seven days of Passover. It similarly omits⁴¹ the burnt offering which accompanied the waved sheaf.⁴² We need tradition.⁴³ For the verse (v. 10) tells us that [the burnt offering] *of every sabbath* shall follow the daily burnt offering.⁴⁴
+AND ONE HE-GOAT FOR A SIN-OFFERING. *U-se’ir chattat echad* (and he-goat for a sin-offering) is the same as *u-se’ir izzim echad le-chattat*³⁸ (and one he-goat for a sin-offering). Our verse is abridged.³⁹ Observe, Scripture does not mention the Sabbath burnt offering⁴⁰ which is to be brought during the seven days of Passover. It similarly omits⁴¹ the burnt offering which accompanied the waved sheaf.⁴² We need tradition.⁴³ For the verse (v. 10) tells us that [the burnt offering] *of every sabbath* shall follow the daily burnt offering.⁴⁴
 
 footnotes:
 ³⁸ This is the phrase normally used for a he-goat offering. See verses 15 and 30 in our chapter and verses 5, 11, 16, and 25 in chapter 29.
-³⁹ Se’ir
-⁴⁰ So Vat. Ebr
+³⁹ Se’ir is short for se’ir izzim.
+⁴⁰ So Vat. Ebr. 38. Also see Krinsky and Meijler. The printed texts omit the word Sabbath.
 ⁴¹ From the Passover offerings.
 ⁴² On the second day of Passover. See Lev. 23:9-14.
 ⁴³ As to when the Sabbath offering is to be brought on a Sabbath during the week of Passover (Meijler).
@@ -15779,10 +15777,10 @@ footnotes:
 **בהקריבכם מנחה חדשה.** לחם התנופה הוא העיקר ועמו שבעה כבשים ופר בן בקר ואילים שני' ושני כבשי שלמים והעולה הנזכרת בפרשה הזאת היא חובת היום והעד על דבריהם כי לא באר בשבת ובמועד דבר כלל רק הזכיר בחג המצות וסכות ויום העשור והקרבתם אשה לה' ולא אמר כמה המספר וכן ביום תרועה ולא הזכיר עולת חדש ועולת התמיד ומנחתה היא העולה הראשונה:
 
 
-WHEN YE BRING A NEW MEAL-OFFERING UNTO THE LORD. The two waveloaves⁴⁵. See Lev. 23:17-21. were the main offerings.⁴⁶ The seven lambs, one young bullock, two rams and two lambs of peace offering⁴⁷ were brought along with it. The burnt offering mentioned in our chapter⁴⁸ refers to the obligatory sacrifice of the festival day.⁴⁹ The fact that Scripture does not state⁵⁰ anything at all⁵¹ about the Sabbath and festivals, but only mentions *And ye shall bring an offering made by fire* without telling us the number of sacrificial animals for the festival of unleavened bread (Lev. 23:8), and Sukkot (Lev. 23:36), and the holiday celebrated on the tenth day of Tishri (Lev. 23:27) is proof of the words of our sages.⁵² The same is true for the day of the shofar sounding.⁵³ Scripture does not mention the new moon burnt offering.⁵⁴ *And the continual burnt-offering and the meal-offering thereof* (Num. 29:6) refers to the first burnt offering.⁵⁵
+WHEN YE BRING A NEW MEAL-OFFERING UNTO THE LORD. The two waveloaves⁴⁵ were the main offerings.⁴⁶ The seven lambs, one young bullock, two rams and two lambs of peace offering⁴⁷ were brought along with it. The burnt offering mentioned in our chapter⁴⁸ refers to the obligatory sacrifice of the festival day.⁴⁹ The fact that Scripture does not state⁵⁰ anything at all⁵¹ about the Sabbath and festivals, but only mentions *And ye shall bring an offering made by fire* without telling us the number of sacrificial animals for the festival of unleavened bread (Lev. 23:8), and Sukkot (Lev. 23:36), and the holiday celebrated on the tenth day of Tishri (Lev. 23:27) is proof of the words of our sages.⁵² The same is true for the day of the shofar sounding.⁵³ Scripture does not mention the new moon burnt offering.⁵⁴ *And the continual burnt-offering and the meal-offering thereof* (Num. 29:6) refers to the first burnt offering.⁵⁵
 
 footnotes:
-⁴⁵ Which were offered on Shavu’ot
+⁴⁵ Which were offered on Shavu’ot. See Lev. 23:17-21.
 ⁴⁶ In contradistinction to the sacrifices that were brought along with them.
 ⁴⁷ Mentioned in Lev. 23:17-21.
 ⁴⁸ In verses 27-31.
@@ -15809,15 +15807,15 @@ footnotes:
 **יום תרועה.** מצוה להריע כי אילו היה זה הדיבור על עולת היום למה לא הזכיר בשאר המועדים ועוד כי כל העולות צוה לתקוע ולא להריע:
 
 
-IT IS A DAY OF BLOWING THE HORN.¹. Literally, a day of *tru’ah*. I.E.’s interpretation of *yom tru’ah* is, a day of sounding a *tru’ah*. It is a commandment to sound a *tru’ah*.² is a wavering blast. If this statement referred to the burnt offering offered on this day,³ then why is it not mentioned with regard to the other festivals?⁴ was to the sound to be played over the burnt offerings on the festivals cited in Num. 10:10, then the Torah should have mentioned the sounding of the *tru’ah* with regard to the other festivals. Furthermore, the Torah tells us to sound a *teki’ah*⁵ over the burnt offerings, not a *tru’ah*.⁶. If the reference was to the sound played over the burnt offerings, the Torah would have spoken of a *teki’ah*.
+IT IS A DAY OF BLOWING THE HORN.¹ It is a commandment to sound a *tru’ah*.² If this statement referred to the burnt offering offered on this day,³ then why is it not mentioned with regard to the other festivals?⁴ Furthermore, the Torah tells us to sound a *teki’ah*⁵ over the burnt offerings, not a *tru’ah*.⁶
 
 footnotes:
-¹ Hebrew, yom tru’ah
-² A tru’ah
+¹ Hebrew, yom tru’ah. Literally, a day of tru’ah. I.E.’s interpretation of yom tru’ah is, a day of sounding a tru’ah.
+² A tru’ah is a wavering blast.
 ³ The Torah tells us to sound the trumpets over the special burnt offerings that were offered on the festivals. See Num. 10:10.
-⁴ If the reference of yom tru’ah
+⁴ If the reference of yom tru’ah was to the sound to be played over the burnt offerings on the festivals cited in Num. 10:10, then the Torah should have mentioned the sounding of the tru’ah with regard to the other festivals.
 ⁵ A steady blast.
-⁶ Our verse speaks of a tru’ah
+⁶ Our verse speaks of a tru’ah. If the reference was to the sound played over the burnt offerings, the Torah would have spoken of a teki’ah.
 
 
 
@@ -15831,19 +15829,19 @@ footnotes:
 **פר בן בקר אחד.** של צבור וכן איל אחד ואינם פר כהן גדול והאיל שלו ולפי דעתי כי האיל הנזכר בפרשת אחרי מות שלקח מן העם איננו זה כי על אילו ואיל העם נאמר ועשה את עולתו ואת עולת העם והעד שיש תוספת שבעת כבשים גם זה שעיר עזים אחד לחטאת איננו משעיר הגורלות על כן כתוב מלבד חטאת הכפורים הנכתבת בפרשת אחרי מות:
 
 
-ONE YOUNG BULLOCK. Brought by the congregation. The same applies to one ram. The reference is not to the bullock and ram offered by the *kohen gadol* (high priest).⁷I believe that the ram mentioned in the Torah portion *Achare mot,*⁸ which the *kohen* took from the people,⁹ is not the ram mentioned in our verse, for Scripture says, with regard to the high priest’s ram and the ram of the people, *and offer his burnt-offering and the burnt-offering of the people* (Lev. 16:24).¹⁰ (the burnt offering of the people). The fact that there are seven additional lambs¹¹ is proof of this.¹² in our chapter was accompanied by seven lambs, while the ram spoken of in Leviticus was not so accompanied. The one he-goat for a sin offering¹³ is not to be identified with one of the he-goats chosen by lot.¹⁴ Scripture therefore states,¹⁵ *beside the sin-offering of atonement* (v. 11) mentioned in the Torah portion *Achare mot*.¹⁶ (v. 11) is, beside the sin offering (the he-goat) mentioned in the Torah portion *Achare mot*.
+ONE YOUNG BULLOCK. Brought by the congregation. The same applies to one ram. The reference is not to the bullock and ram offered by the *kohen gadol* (high priest).⁷I believe that the ram mentioned in the Torah portion *Achare mot,*⁸ which the *kohen* took from the people,⁹ is not the ram mentioned in our verse, for Scripture says, with regard to the high priest’s ram and the ram of the people, *and offer his burnt-offering and the burnt-offering of the people* (Lev. 16:24).¹⁰ The fact that there are seven additional lambs¹¹ is proof of this.¹² The one he-goat for a sin offering¹³ is not to be identified with one of the he-goats chosen by lot.¹⁴ Scripture therefore states,¹⁵ *beside the sin-offering of atonement* (v. 11) mentioned in the Torah portion *Achare mot*.¹⁶
 
 footnotes:
 ⁷ See Lev. 16:3. These came from the high priest’s personal property.
 ⁸ Lev. 16:5.
 ⁹ To offer as a sacrifice.
-¹⁰ The Torah does not designate the ram in our verse as an olat ha’am
+¹⁰ The Torah does not designate the ram in our verse as an olat ha’am (the burnt offering of the people).
 ¹¹ Offered along with the bullock and ram spoken of in our verse.
-¹² That the ram spoken of in our verse is not to be identified with the ram spoken of in Lev. 16. For the ram offered by the kohen
+¹² That the ram spoken of in our verse is not to be identified with the ram spoken of in Lev. 16. For the ram offered by the kohen in our chapter was accompanied by seven lambs, while the ram spoken of in Leviticus was not so accompanied.
 ¹³ Spoken of in verse 11.
 ¹⁴ Mentioned in Lev. 16:6-9.
 ¹⁵ With regard to the he-goat.
-¹⁶ Lev. 16:9. In other words, the meaning of beside the sin-offering of atonement
+¹⁶ Lev. 16:9. In other words, the meaning of beside the sin-offering of atonement (v. 11) is, beside the sin offering (the he-goat) mentioned in the Torah portion Achare mot.
 
 
 
@@ -15938,11 +15936,11 @@ UNTO THE LORD. He mentions God’s name. He vows as follows: If this comes to pa
 **השבע.** שם הפועל ובא עם שם וכמוהו רבים:
 
 
-SWEARETH. *Hishavah* (sweareth) is an infinitive. It is connected to a noun.¹⁰ (and shall cause him to be thoroughly healed) (Ex. 21:19). Hence I.E.’s comment. There are many such cases.¹¹ (when the judges judged) (Ruth 1:1).
+SWEARETH. *Hishavah* (sweareth) is an infinitive. It is connected to a noun.¹⁰ There are many such cases.¹¹
 
 footnotes:
-¹⁰ When an infinitive is connected to a word, that word is usually a verb. Compare, ve-rappo yerrape
-¹¹ Compare, shefot ha-shofetim
+¹⁰ When an infinitive is connected to a word, that word is usually a verb. Compare, ve-rappo yerrape (and shall cause him to be thoroughly healed) (Ex. 21:19). Hence I.E.’s comment.
+¹¹ Compare, shefot ha-shofetim (when the judges judged) (Ruth 1:1).
 
 
 ###### Ibn Ezra on Numbers 30:3:3
@@ -15971,12 +15969,12 @@ footnotes:
 **ואסרה אסר.** או אסרה איסר. ואסרה ממשקל אחר ואיננו כמו אסר:
 
 
-AND BINDETH HERSELF BY A BOND. Or bindeth herself by a bond.¹⁴ of *ve-aserah* means or, not and.[5.] HER BOND. *Essarah* (her bond) belongs to a different form.¹⁵. It is not the same as *issar* (bond).¹⁶ has a *dagesh* in the *samekh*. In other words, *esar* and *issar* come from the same root but belong to different forms.
+AND BINDETH HERSELF BY A BOND. Or bindeth herself by a bond.¹⁴[5.] HER BOND. *Essarah* (her bond) belongs to a different form.¹⁵ It is not the same as *issar* (bond).¹⁶
 
 footnotes:
-¹⁴ The vav
-¹⁵ From issar
-¹⁶ For issar
+¹⁴ The vav of ve-aserah means or, not and.
+¹⁵ From issar.
+¹⁶ For issar has a dagesh in the samekh. In other words, esar and issar come from the same root but belong to different forms.
 
 
 
@@ -16089,10 +16087,10 @@ footnotes:
 **והקים.** כבר הקים ואחר כן פירש איך הקים אותם בעבור שהחריש ביום שמעו:
 
 
-THEN HE CAUSETH ALL HER VOWS TO STAND. He has already caused all of her vows to stand.²⁰ means: has already caused, rather than: and he will cause. Scripture then explains how he caused her vows to stand, namely, because he held his peace in the day that he heard them.
+THEN HE CAUSETH ALL HER VOWS TO STAND. He has already caused all of her vows to stand.²⁰ Scripture then explains how he caused her vows to stand, namely, because he held his peace in the day that he heard them.
 
 footnotes:
-²⁰ In other words, ve-hekim
+²⁰ In other words, ve-hekim means: has already caused, rather than: and he will cause.
 
 
 
@@ -16148,10 +16146,10 @@ BETWEEN A FATHER AND HIS DAUGHTER. If she has not reached adulthood. Hence Scrip
 **החלצו.** חגרו חלוציכם:
 
 
-ARM YE MEN. The meaning of *hechaletzu* (arm ye men) is, gird your men of war.¹. 38 reads gird your loins. See Job 38:3 and Is. 5:27. The word *hechaletzu* can also be rendered as strip. Hence I.E.’s comment (Meijler).
+ARM YE MEN. The meaning of *hechaletzu* (arm ye men) is, gird your men of war.¹
 
 footnotes:
-¹ Gird a sword upon your men of war (Krinsky). Or, gird the loins of your men of war. Vat. Ebr
+¹ Gird a sword upon your men of war (Krinsky). Or, gird the loins of your men of war. Vat. Ebr. 38 reads gird your loins. See Job 38:3 and Is. 5:27. The word hechaletzu can also be rendered as strip. Hence I.E.’s comment (Meijler).
 
 
 ###### Ibn Ezra on Numbers 31:3:2
@@ -16162,10 +16160,10 @@ footnotes:
 **נקמת ה'.** היא נקמת בני ישראל בעבור עבודת כוכבים:
 
 
-TO EXECUTE THE LORD’S VENGEANCE. The reference is to Israel’s vengeance². However, verse 3 states, *to execute the Lord’s vengeance on Midian*. Hence I.E.’s comment. because they were enticed³ into worshipping idols.
+TO EXECUTE THE LORD’S VENGEANCE. The reference is to Israel’s vengeance² because they were enticed³ into worshipping idols.
 
 footnotes:
-² Verse 2 says, Avenge the children of Israel of the Midianites
+² Verse 2 says, Avenge the children of Israel of the Midianites. However, verse 3 states, to execute the Lord’s vengeance on Midian. Hence I.E.’s comment.
 ³ By the Midianites. See Num. 25:6 and Num. 31:15,16.
 
 
@@ -16180,10 +16178,10 @@ footnotes:
 **וימסרו.** כמו וינתנו וקרוב ממנו למסור מעל בה':
 
 
-SO WERE DELIVERED. *Va-yimasseru* means and they were delivered. The word *li-mesor*⁴ (to revolt so as to break faith). (to deliver) (v. 16) is close in meaning to it.
+SO WERE DELIVERED. *Va-yimasseru* means and they were delivered. The word *li-mesor*⁴ (to deliver) (v. 16) is close in meaning to it.
 
 footnotes:
-⁴ Translated literally. Verse 16 reads, li-mesor ma’al
+⁴ Translated literally. Verse 16 reads, li-mesor ma’al (to revolt so as to break faith).
 
 
 
@@ -16242,11 +16240,11 @@ footnotes:
 **בלעם בן בעור.** י"א אחר ששב אל מקומו בא אל מדין כאשר שמע המגפה שהיתה בישראל בעצתו שב לקחת ממון מזקני מדין:
 
 
-BALAAM ALSO THE SON OF BEOR. Some say that after Balaam returned to his place,⁷ he went back to Midian as soon as he learned of the plague that struck Israel because of his advice. He came back to receive money from the elders of Midian.⁸. 106a.
+BALAAM ALSO THE SON OF BEOR. Some say that after Balaam returned to his place,⁷ he went back to Midian as soon as he learned of the plague that struck Israel because of his advice. He came back to receive money from the elders of Midian.⁸
 
 footnotes:
 ⁷ Num. 24:25.
-⁸ See San
+⁸ See San. 106a.
 
 
 
@@ -16274,11 +16272,11 @@ AND ALL THEIR GOODS. The word *chelam* (their goods) is a general term. It refer
 **ואת כל עריהם במושבותם.** כלל ופרט:
 
 
-AND ALL THEIR CITIES IN THE PLACES WHEREIN THEY DWELT. An all-inclusive term⁹ followed by a limiting term.¹⁰ (the places wherein they dwelt).
+AND ALL THEIR CITIES IN THE PLACES WHEREIN THEY DWELT. An all-inclusive term⁹ followed by a limiting term.¹⁰
 
 footnotes:
 ⁹ Their cities.
-¹⁰ Their moshvotam
+¹⁰ Their moshvotam (the places wherein they dwelt).
 
 
 ###### Ibn Ezra on Numbers 31:10:2
@@ -16289,10 +16287,10 @@ footnotes:
 **טירותם.** ארמוני המלכים:
 
 
-AND ALL THEIR ENCAMPMENTS. *Tirotam* (their encampments) means the palaces of the kings.¹¹ means their palaces.
+AND ALL THEIR ENCAMPMENTS. *Tirotam* (their encampments) means the palaces of the kings.¹¹
 
 footnotes:
-¹¹ In other words, tirotam
+¹¹ In other words, tirotam means their palaces.
 
 
 
@@ -16345,11 +16343,11 @@ THE SPOIL. *Shalal* (spoil) refers to garments.
 **על פקודי החיל.** מגזרת יפקוד ה' כמו פקידי החיל וכן מלת קרואי כמו קריאי:
 
 
-WITH THE OFFICERS OF THE HOST. The word *pekudai* (officers of) is related to the word *yifkod* (set) in *Let the Lord…set* (Num. 27 :16).¹² (the officers of the host) are those who are set over the host. It¹³. is similar to *pekide he-chayil*.¹⁴ Similarly, the word *keru’e* (the elect of) (Num. 1:16) means the same as *keri’e* (the elect of) (Num. 16:2).
+WITH THE OFFICERS OF THE HOST. The word *pekudai* (officers of) is related to the word *yifkod* (set) in *Let the Lord…set* (Num. 27 :16).¹² It¹³ is similar to *pekide he-chayil*.¹⁴ Similarly, the word *keru’e* (the elect of) (Num. 1:16) means the same as *keri’e* (the elect of) (Num. 16:2).
 
 footnotes:
-¹² The pekudai he-chayil
-¹³ Pekudai he-chayil
+¹² The pekudai he-chayil (the officers of the host) are those who are set over the host.
+¹³ Pekudai he-chayil.
 ¹⁴ So Vat. Ebr. 38.
 
 
@@ -16378,11 +16376,11 @@ footnotes:
 **החייתם כל נקבה.** הטעם אפי' אחת וכן אין כל ויתכן להיות כמשמעו כי כל נקבה החיו ורבים כן:
 
 
-HAVE YE SAVED ALL THE WOMEN ALIVE. The meaning of *kol nekevah* (all the women) is, even one woman.¹⁶ (all) sometimes means a part of. *En kol* (had nothing)¹⁷ does not always mean all things. (II Sam. 12:3)¹⁸ is similar. It is also possible that *have ye saved all the women alive* is to be taken literally, for they kept all the females alive. There are many such instances.¹⁹
+HAVE YE SAVED ALL THE WOMEN ALIVE. The meaning of *kol nekevah* (all the women) is, even one woman.¹⁶ *En kol* (had nothing)¹⁷ (II Sam. 12:3)¹⁸ is similar. It is also possible that *have ye saved all the women alive* is to be taken literally, for they kept all the females alive. There are many such instances.¹⁹
 
 footnotes:
-¹⁶ In other words, the word kol
-¹⁷ It does not mean did not have anything, for he had a lamb. We thus see that the word kol
+¹⁶ In other words, the word kol (all) sometimes means a part of.
+¹⁷ It does not mean did not have anything, for he had a lamb. We thus see that the word kol does not always mean all things.
 ¹⁸ The reference is to a poor person who had only a lamb.
 ¹⁹ Where a rhetorical question is raised.
 
@@ -16429,19 +16427,19 @@ footnotes:
 **וכל מעשה עזים.** כאשר פירשתי. והנה הבגד בעבור שנגע בחלל הוא טמא הטעם ועמכם כל בגד עד שתתחטאו או תהיה מלת תתחטאו יוצאה וכן והתאויתם לכם כי הגבול הוא הפעול:
 
 
-AND ALL WORK OF GOATS’ HAIR.²¹. Literally, goats’ work. Hence I.E.’s comments. This is to be interpreted in accordance with my earlier explanation.²² (goats) is to be rendered as goats’ hair.” In other words, “goats’ work” means a garment made out of goats’ hair. Observe, the garment²³ is unclean because it touched a corpse. The meaning of our verse is, the garments shall be with you²⁴ (and as to every garment) is, and with you all garments. I.E. reads our verse as follows: And all garments taken in spoil…[shall be with you outside of the camp] until you are purified. I.E. interprets thus because *titchate’u* is in the *hitpa’el*. Words in the *hitpa’el* are reflexive. until you are purified.²⁵ (ye shall purify) as if written *ad she-titchatu’e* (until you are purified). On the other hand, *titchate’u* (ye shall purify) might be transitive.²⁶ means ye shall purify, i.e., the garments. *Ve-hitavvitem*²⁷. *lakhem* (and ye shall mark out) (Num. 34:10) is similar,²⁸. for *gevul* (line)²⁹ is the object.³⁰ (and ye shall mark out) is transitive.
+AND ALL WORK OF GOATS’ HAIR.²¹ This is to be interpreted in accordance with my earlier explanation.²² Observe, the garment²³ is unclean because it touched a corpse. The meaning of our verse is, the garments shall be with you²⁴ until you are purified.²⁵ On the other hand, *titchate’u* (ye shall purify) might be transitive.²⁶ *Ve-hitavvitem*²⁷ *lakhem* (and ye shall mark out) (Num. 34:10) is similar,²⁸ for *gevul* (line)²⁹ is the object.³⁰
 
 footnotes:
-²¹ Hebrew, ma’aseh izzim
-²² See I.E. on Ex. 25:4 (Vol. 2, p. 534) “Izzim
+²¹ Hebrew, ma’aseh izzim. Literally, goats’ work. Hence I.E.’s comments.
+²² See I.E. on Ex. 25:4 (Vol. 2, p. 534) “Izzim (goats) is to be rendered as goats’ hair.” In other words, “goats’ work” means a garment made out of goats’ hair.
 ²³ Mentioned in our verse.
-²⁴ In other words, the meaning of ve-khol beged
-²⁵ I.E. interprets titchate’u
-²⁶ In other words, titchate’u
-²⁷ It too is in the hitpa’el
-²⁸ For it too is transitive even though it is in the hitpa’el
+²⁴ In other words, the meaning of ve-khol beged (and as to every garment) is, and with you all garments. I.E. reads our verse as follows: And all garments taken in spoil…[shall be with you outside of the camp] until you are purified. I.E. interprets thus because titchate’u is in the hitpa’el. Words in the hitpa’el are reflexive.
+²⁵ I.E. interprets titchate’u (ye shall purify) as if written ad she-titchatu’e (until you are purified).
+²⁶ In other words, titchate’u means ye shall purify, i.e., the garments.
+²⁷ It too is in the hitpa’el.
+²⁸ For it too is transitive even though it is in the hitpa’el.
 ²⁹ Which follows “and ye shall mark out.”
-³⁰ Hence ve-hitavvitem
+³⁰ Hence ve-hitavvitem (and ye shall mark out) is transitive.
 
 
 
@@ -16491,13 +16489,13 @@ footnotes:
 **אך במי נדה יתחטא.** היה נראה לנו כי הוא מי אפר הפרה כמו מי נדה לא זורק עליו וחז"ל אמרו כי טעמו בשיעור המים שתרחץ בהם האשה הנדה ודעתם רחבה מדעתינו:
 
 
-NEVERTHELESS IT SHALL BE PURIFIED WITH THE WATER OF SPRINKLING.³⁵. It would have appeared to us that the reference is to the mixture of the water and tahe ashes of the cow,³⁶ as in *because the water of sprinkling*³⁷. *was not dashed against him* (Num. 19:13). However, our wise men of blessed memory say that its meaning is, in the amount of water in which a menstruant bathes.³⁸ 75b. Their mind is much greater than our minds.
+NEVERTHELESS IT SHALL BE PURIFIED WITH THE WATER OF SPRINKLING.³⁵ It would have appeared to us that the reference is to the mixture of the water and tahe ashes of the cow,³⁶ as in *because the water of sprinkling*³⁷ *was not dashed against him* (Num. 19:13). However, our wise men of blessed memory say that its meaning is, in the amount of water in which a menstruant bathes.³⁸ Their mind is much greater than our minds.
 
 footnotes:
-³⁵ Hebrew, me niddah
+³⁵ Hebrew, me niddah.
 ³⁶ The red heifer.
-³⁷ Hebrew, me-niddah
-³⁸ The utensils are to be immersed in a pool of water which is fit for a menstruant to purify herself. See Avodah Zara
+³⁷ Hebrew, me-niddah.
+³⁸ The utensils are to be immersed in a pool of water which is fit for a menstruant to purify herself. See Avodah Zara 75b.
 
 
 
@@ -16536,11 +16534,11 @@ OF THE PREY. *Malko’ach* (the prey) refers to the cattle.
 **השבי.** האדם ותחסר מלת ו' כמו שמש ירח:
 
 
-THAT WAS TAKEN. *Ha-shevi* (that was taken) refers to humans. A *vav* is missing,⁴⁰ (the prey that was taken). I.E. says that this should be read as if written *malko’ach ve-ha-shevi* (the cattle and human captives). as in *shemesh yare’ach* (sun moon)⁴¹ (the sun and the moon). (Hab. 3:11).
+THAT WAS TAKEN. *Ha-shevi* (that was taken) refers to humans. A *vav* is missing,⁴⁰ as in *shemesh yare’ach* (sun moon)⁴¹ (Hab. 3:11).
 
 footnotes:
-⁴⁰ Our verse reads, malko’ach shevi
-⁴¹ Translated literally. This is to be read as if written, shemesh ve-yare’ach
+⁴⁰ Our verse reads, malko’ach shevi (the prey that was taken). I.E. says that this should be read as if written malko’ach ve-ha-shevi (the cattle and human captives).
+⁴¹ Translated literally. This is to be read as if written, shemesh ve-yare’ach (the sun and the moon).
 
 
 ###### Ibn Ezra on Numbers 31:26:4
@@ -16585,10 +16583,10 @@ footnotes:
 **אחד נפש.** כמו נפש אחד:
 
 
-ONE SOUL. *Echad nefesh* means the same as *nefesh echad* (one soul).⁴⁴ is the usual form. Hence I.E.’s comment.
+ONE SOUL. *Echad nefesh* means the same as *nefesh echad* (one soul).⁴⁴
 
 footnotes:
-⁴⁴ Nefesh echad
+⁴⁴ Nefesh echad is the usual form. Hence I.E.’s comment.
 
 
 
@@ -16602,12 +16600,12 @@ footnotes:
 **אחד אחוז.** כמו והאחוז אחוז ושניהם דבקים כאשר פירשתי:
 
 
-ONE DRAWN. *Achuz* (drawn) is similar to *ve-ha’achuz achuz* (and proportionally) (I Chron. 24:6).⁴⁵, slightly different from what I.E. quotes. As I have explained,⁴⁶ they are connected.⁴⁷ is to be interpreted as one word (Filwarg). Some interpret: verse 28 and 30 are connected to each other. See Weiser.
+ONE DRAWN. *Achuz* (drawn) is similar to *ve-ha’achuz achuz* (and proportionally) (I Chron. 24:6).⁴⁵ As I have explained,⁴⁶ they are connected.⁴⁷
 
 footnotes:
-⁴⁵ The reading in I Chron. 24:6 is ve-achuz achuz
+⁴⁵ The reading in I Chron. 24:6 is ve-achuz achuz, slightly different from what I.E. quotes.
 ⁴⁶ It isn’t clear where.
-⁴⁷ Ve-achuz achuz
+⁴⁷ Ve-achuz achuz is to be interpreted as one word (Filwarg). Some interpret: verse 28 and 30 are connected to each other. See Weiser.
 
 
 ###### Ibn Ezra on Numbers 31:30:2
@@ -16618,10 +16616,10 @@ footnotes:
 **מכל הבהמה.** כמו גמלים והנה לא לקח אלעזר מהם חלק אולי היו מעטים ועל כן לא נזכר המספר שהביאו ולא המספר שלקחו הלוים:
 
 
-EVEN OF ALL THE CATTLE. Camels.⁴⁸ seems to add something new. Since cattle, flock, asses are clearly mentioned in our verse, I.E. reasons that *even of all the cattle* refers to camels. Look, Eleazar did not take a portion from them.⁴⁹ Perhaps they were few. Hence neither the number which they brought nor the amount which the Levites took is mentioned.⁵⁰
+EVEN OF ALL THE CATTLE. Camels.⁴⁸ Look, Eleazar did not take a portion from them.⁴⁹ Perhaps they were few. Hence neither the number which they brought nor the amount which the Levites took is mentioned.⁵⁰
 
 footnotes:
-⁴⁸ Even all the cattle
+⁴⁸ Even all the cattle seems to add something new. Since cattle, flock, asses are clearly mentioned in our verse, I.E. reasons that even of all the cattle refers to camels.
 ⁴⁹ The camels.
 ⁵⁰ In our verse.
 
@@ -16637,15 +16635,15 @@ footnotes:
 **יתר הבז.** חוץ מאשר אכלו על כן אמר יתר והזכיר מספרם כי היה מספר רב ולא שמענו שלל כמוהו גם כן הזכיר המכס כי גם הוא רב ומלת מכם מפועלי הכפל על משקל וממר ליולדתו והוא מגזרת תכסו על השה והטעם חלק:
 
 
-OVER AND ABOVE THE BOOTY.⁵¹ Aside from what they consumed. Scripture therefore reads *yeter* (above).⁵² The Torah mentions the amount of spoil because it consisted of a vast number. We never heard of a similar amount of spoil.⁵³ Scripture also mentions the tribute,⁵⁴ for it too was very great. The word *mekhes* (tribute) (v. 37) comes from a double root.⁵⁵. It is vocalized like the word *memer* (bitterness)⁵⁶. in *and bitterness to her that bore him* (Prov. 17:25). *Mekhes* is related to the word *takhossu* (ye shall make your count) in *ye shall make your count for the lamb* (Ex. 12:4). The meaning of *mekhes* (tribute) is a portion.
+OVER AND ABOVE THE BOOTY.⁵¹ Aside from what they consumed. Scripture therefore reads *yeter* (above).⁵² The Torah mentions the amount of spoil because it consisted of a vast number. We never heard of a similar amount of spoil.⁵³ Scripture also mentions the tribute,⁵⁴ for it too was very great. The word *mekhes* (tribute) (v. 37) comes from a double root.⁵⁵ It is vocalized like the word *memer* (bitterness)⁵⁶ in *and bitterness to her that bore him* (Prov. 17:25). *Mekhes* is related to the word *takhossu* (ye shall make your count) in *ye shall make your count for the lamb* (Ex. 12:4). The meaning of *mekhes* (tribute) is a portion.
 
 footnotes:
 ⁵¹ Literally, the remnant of the booty.
 ⁵² Literally, the remnant of. See previous note.
 ⁵³ In Scripture.
 ⁵⁴ Given unto the Lord. See verses 37-41.
-⁵⁵ Its root is kaf, samekh, samekh
-⁵⁶ It is vocalized with two segols
+⁵⁵ Its root is kaf, samekh, samekh.
+⁵⁶ It is vocalized with two segols.
 
 
 
@@ -16659,11 +16657,11 @@ footnotes:
 ואמר **מן האדם ומן הבהמה.** שם כלל:
 
 
-[BOTH OF MAN AND OF BEAST.] Scripture states *both of man and of beast*. Man⁵⁷. It takes in males and females, adults and children. and beast⁵⁸. It takes in cattle, asses, and camels. are general terms.
+[BOTH OF MAN AND OF BEAST.] Scripture states *both of man and of beast*. Man⁵⁷ and beast⁵⁸ are general terms.
 
 footnotes:
-⁵⁷ Hebrew, adam
-⁵⁸ Hebrew, behemah
+⁵⁷ Hebrew, adam. It takes in males and females, adults and children.
+⁵⁸ Hebrew, behemah. It takes in cattle, asses, and camels.
 
 
 
@@ -16677,10 +16675,10 @@ footnotes:
 **הפקדים.** פירשתיו:
 
 
-THE OFFICERS⁵⁹.. I have already explained this term.⁶⁰
+THE OFFICERS⁵⁹. I have already explained this term.⁶⁰
 
 footnotes:
-⁵⁹ Hebrew, ha-pekudim
+⁵⁹ Hebrew, ha-pekudim.
 ⁶⁰ See I.E.’s comment on verse 14.
 
 
@@ -16716,10 +16714,10 @@ footnotes:
 **ונקרב.** במחשבה או בפה:
 
 
-AND WE HAVE BROUGHT. In thought or by mouth.⁶⁶ (and we brought) is a perfect. Hence its meaning must be, we dedicated.
+AND WE HAVE BROUGHT. In thought or by mouth.⁶⁶
 
 footnotes:
-⁶⁶ The verb va-nakrev
+⁶⁶ The verb va-nakrev (and we brought) is a perfect. Hence its meaning must be, we dedicated.
 
 
 ###### Ibn Ezra on Numbers 31:50:2
@@ -16786,10 +16784,10 @@ footnotes:
 **וכומז.** כחביריו:
 
 
-GIRDLES. *Kumaz* (girdles) is similar to its neighboring objects.⁷¹ is a type of ornament.
+GIRDLES. *Kumaz* (girdles) is similar to its neighboring objects.⁷¹
 
 footnotes:
-⁷¹ According to I.E., kumaz
+⁷¹ According to I.E., kumaz is a type of ornament.
 
 
 
@@ -16803,10 +16801,10 @@ footnotes:
 **כל כלי מעשה.** הגיד הכ' שלא היה בהם כלי שבור:
 
 
-EVEN ALL THE WROUGHT JEWELS.⁷². I.E. renders this as articles fit for use. Scripture tells us that there was no broken object among them.
+EVEN ALL THE WROUGHT JEWELS.⁷² Scripture tells us that there was no broken object among them.
 
 footnotes:
-⁷² Hebrew, keli ma’aseh
+⁷² Hebrew, keli ma’aseh. I.E. renders this as articles fit for use.
 
 
 
@@ -16882,17 +16880,17 @@ footnotes:
 **ויאמרו יותן.** אמר ויאמרו פעם אחרת בעבור שארכו הדברים י"א כי את הוא פעול יותן ולא אדע למה זה כי הנה כתוב נעתם ארץ. יחלק הארץ ולא נשא אותם הארץ אשר הוא בא שמה בקרבו:
 
 
-AND THEY SAID…LET THIS LAND BE GIVEN. Scripture repeats, *and they said* because they spoke at length.³). Our verse reads, *va-yomeru* (and they said). The latter is superfluous. Hence I.E.’s comment. Some say that the word *et* is the object of *yuttan* (be given).⁴ (let…[the] land be given). Now *eretz* is feminine. Thus our verse should read, *tuttan et ha-aretz*. Hence this opinion. I do not know why.⁵ Look, Scripture reads: *netam eretz*⁶ is masculine. We thus see that Scripture at times treats *eretz* as masculine. (the land is burnt up) (Is. 9:18); *yechalek ha-aretz*⁷ is masculine. (the land shall be divided) (Num. 26:55);⁸. I.E. omits the *et* in his quote. *ve-lo nasa otom ha-aretz*⁹ is masculine. (and the land was not able to bear them) (Gen. 13:6); and *asher hu va shammah be-kirbo*¹⁰ is masculine and refers to the land previously mentioned in the verse. See I.E. on Deut. 31:16. (whither they go to be among them) (Deut. 31:16).
+AND THEY SAID…LET THIS LAND BE GIVEN. Scripture repeats, *and they said* because they spoke at length.³ Some say that the word *et* is the object of *yuttan* (be given).⁴ I do not know why.⁵ Look, Scripture reads: *netam eretz*⁶ (the land is burnt up) (Is. 9:18); *yechalek ha-aretz*⁷ (the land shall be divided) (Num. 26:55);⁸ *ve-lo nasa otom ha-aretz*⁹ (and the land was not able to bear them) (Gen. 13:6); and *asher hu va shammah be-kirbo*¹⁰ (whither they go to be among them) (Deut. 31:16).
 
 footnotes:
-³ Verse 2 tells us that the children of Gad and the children of Reuben spoke (va-yomeru
-⁴ Our verse reads, yuttan et ha-aretz
+³ Verse 2 tells us that the children of Gad and the children of Reuben spoke (va-yomeru). Our verse reads, va-yomeru (and they said). The latter is superfluous. Hence I.E.’s comment.
+⁴ Our verse reads, yuttan et ha-aretz (let…[the] land be given). Now eretz is feminine. Thus our verse should read, tuttan et ha-aretz. Hence this opinion.
 ⁵ These commentaries have to go to such extreme length.
-⁶ Netem
-⁷ Yechalek
-⁸ The reading in Num. 26:55 is, yechalek et ha-aretz
-⁹ Nasa
-¹⁰ Be-kirbo
+⁶ Netem is masculine. We thus see that Scripture at times treats eretz as masculine.
+⁷ Yechalek is masculine.
+⁸ The reading in Num. 26:55 is, yechalek et ha-aretz. I.E. omits the et in his quote.
+⁹ Nasa is masculine.
+¹⁰ Be-kirbo is masculine and refers to the land previously mentioned in the verse. See I.E. on Deut. 31:16.
 
 
 
@@ -16920,11 +16918,11 @@ YE TURN AWAY. *Teniyun* (ye turn away) means you break.
 **ויעלו עד נחל אשכול.** כי העולים מצפון הלכו לנגב:
 
 
-FOR WHEN THEY WENT UP UNTO THE VALLEY OF ESHCOL. For those who went up¹¹. According to I.E. this implies going north. to the north, went to the south.¹² to the north, for I.E. occasionally uses the *mem* to mean to. *Vat. Ebr*. 38 reads: They went from the south to the north.
+FOR WHEN THEY WENT UP UNTO THE VALLEY OF ESHCOL. For those who went up¹¹ to the north, went to the south.¹²
 
 footnotes:
-¹¹ Scripture reads, and they went up
-¹² They went north from Kadesh-barnea, where they were camped, to the south of Israel. See I.E. on Num. 13:17. Note that we have rendered mi-tzafon
+¹¹ Scripture reads, and they went up. According to I.E. this implies going north.
+¹² They went north from Kadesh-barnea, where they were camped, to the south of Israel. See I.E. on Num. 13:17. Note that we have rendered mi-tzafon to the north, for I.E. occasionally uses the mem to mean to. Vat. Ebr. 38 reads: They went from the south to the north.
 
 
 
@@ -16938,12 +16936,12 @@ footnotes:
 **לא מלאו.** קל הלמ"ד והוא מהבנין הכבד מלא קרנך שמן לא השלימו מה שהתחילו:
 
 
-THEY HAVE NOT WHOLLY FOLLOWED ME. There is no *dagesh* in the *lamed* of *mile’u* (wholly followed). *Mile’u* is a *pi’el*.¹³ in it. Compare, *malle* (fill)¹⁴ is a *pi’el* and has a *dagesh* in it. See I.E.’s comments on verse 12. in *fill thy horn with oil* (I Sam. 16:1). They did not complete what they started.¹⁵ (because they have not wholly followed me).
+THEY HAVE NOT WHOLLY FOLLOWED ME. There is no *dagesh* in the *lamed* of *mile’u* (wholly followed). *Mile’u* is a *pi’el*.¹³ Compare, *malle* (fill)¹⁴ in *fill thy horn with oil* (I Sam. 16:1). They did not complete what they started.¹⁵
 
 footnotes:
-¹³ And therefore should have a dagesh
-¹⁴ Malle
-¹⁵ The meaning of lo mile’u acharai
+¹³ And therefore should have a dagesh in it.
+¹⁴ Malle is a pi’el and has a dagesh in it. See I.E.’s comments on verse 12.
+¹⁵ The meaning of lo mile’u acharai (because they have not wholly followed me).
 
 
 
@@ -16957,11 +16955,11 @@ footnotes:
 **כלב בן יפנה.** בתחלה כאשר דבר השם ומלת מלאו כמו בקשו נפשי שלחו באש מקדשך:
 
 
-CALEB THE SON OF JEPHUNNEH. Caleb is mentioned first, as in the case of God’s oath.¹⁶ The word *mile’u* (wholly followed) is similar to the word *bikshu* (have sought) in *have sought after my soul* (Ps. 44:5) and *shilchu* (they have set) in *They have set Thy sanctuary on fire* (Ps. 74:7).¹⁷ and *shilchu* are *pi’els* but, contrary to the rule, do not have a *dagesh* in them.
+CALEB THE SON OF JEPHUNNEH. Caleb is mentioned first, as in the case of God’s oath.¹⁶ The word *mile’u* (wholly followed) is similar to the word *bikshu* (have sought) in *have sought after my soul* (Ps. 44:5) and *shilchu* (they have set) in *They have set Thy sanctuary on fire* (Ps. 74:7).¹⁷
 
 footnotes:
 ¹⁶ God mentioned Caleb before Joshua. See Num. 14:30. and I.E.’s comments thereto.
-¹⁷ Both bikshu
+¹⁷ Both bikshu and shilchu are pi’els but, contrary to the rule, do not have a dagesh in them.
 
 
 
@@ -17006,13 +17004,13 @@ footnotes:
 **לספות.** כמו להוסיף רק הוא משרש אחר וכמוהו ספו על זבחיכם כי לא מצאנו בבעלי היו"ד מזה השרש בבנין הקל חסר יו"ד:
 
 
-TO AUGMENT. *Li-sepot* (to augment) means the same as *le-hosif* (to add). However, it comes from a different root.²⁰ comes from the root *samekh, peh, heh*. *Hosif* comes from the root *yod, samekh, peh*. The word *sofu* (add) in *Add…unto your sacrifices* (Jer. 7:21) is similar,²¹; i.e., it comes from the root *samekh, peh, heh*. for we do not find this root²². among the stems that begin with a *yod* and drop the *yod* in the *kal*.²³.
+TO AUGMENT. *Li-sepot* (to augment) means the same as *le-hosif* (to add). However, it comes from a different root.²⁰ The word *sofu* (add) in *Add…unto your sacrifices* (Jer. 7:21) is similar,²¹ for we do not find this root²² among the stems that begin with a *yod* and drop the *yod* in the *kal*.²³
 
 footnotes:
-²⁰ Li-sepot
-²¹ To li-sepot
-²² The root yod, samekh, heh
-²³ Hence its root must be samekh, peh, heh
+²⁰ Li-sepot comes from the root samekh, peh, heh. Hosif comes from the root yod, samekh, peh.
+²¹ To li-sepot; i.e., it comes from the root samekh, peh, heh.
+²² The root yod, samekh, heh.
+²³ Hence its root must be samekh, peh, heh.
 
 
 
@@ -17057,11 +17055,11 @@ READY. The word *chushim* (ready) is vocalized like the word *mulim* (circumcise
 **והלאה.** נמצא על מקום ועל זמן והטעם ולמעלה:
 
 
-AND FORWARD. The word *ve-hale’ah* (and forward) is used with regard to both place²⁵ (me-hale’ah) *Migdal-eder*. and time.²⁶ (ve-hale’ah). The meaning of *ve-hale’ah* is, and above.²⁷
+AND FORWARD. The word *ve-hale’ah* (and forward) is used with regard to both place²⁵ and time.²⁶ The meaning of *ve-hale’ah* is, and above.²⁷
 
 footnotes:
-²⁵ See Gen. 35:21: And Israel journeyed, and spread his tent beyond
-²⁶ See Lev. 22:27. But from the eighth day and thenceforth
+²⁵ See Gen. 35:21: And Israel journeyed, and spread his tent beyond (me-hale’ah) Migdal-eder.
+²⁶ See Lev. 22:27. But from the eighth day and thenceforth (ve-hale’ah).
 ²⁷ That is, forward.
 
 
@@ -17076,10 +17074,10 @@ footnotes:
 **עד הורישו.** השם:
 
 
-UNTIL HE HATH DRIVEN OUT. God.²⁸ (He hath driven out) refers to God.
+UNTIL HE HATH DRIVEN OUT. God.²⁸
 
 footnotes:
-²⁸ Horisho
+²⁸ Horisho (He hath driven out) refers to God.
 
 
 
@@ -17093,13 +17091,13 @@ footnotes:
 **לפני ה'.** כי שם הארון. לפני ה' כאשר פירשתי כי לעולם הוא לשבח:
 
 
-BEFORE THE LORD. For the ark was there.²⁹ *Before the Lord* is to be taken as I have explained,³⁰ means before the divine glory which is upon the cherubim. for the phrase³¹. is always used in a positive sense.³² (before the Lord) literally means before the Lord’s face. This can be taken in a negative sense, that is, to anger God. See I.E. on the word *li-fene* in Gen. 11:28 (Vol. 1, p. 146).
+BEFORE THE LORD. For the ark was there.²⁹ *Before the Lord* is to be taken as I have explained,³⁰ for the phrase³¹ is always used in a positive sense.³²
 
 footnotes:
 ²⁹ Among the people.
-³⁰ See I.E. on Ex. 16:34 (Vol. 2, p. 332). Before the Lord
-³¹ Li-fene Adonai
-³² The word li-fene Adonai
+³⁰ See I.E. on Ex. 16:34 (Vol. 2, p. 332). Before the Lord means before the divine glory which is upon the cherubim.
+³¹ Li-fene Adonai.
+³² The word li-fene Adonai (before the Lord) literally means before the Lord’s face. This can be taken in a negative sense, that is, to anger God. See I.E. on the word li-fene in Gen. 11:28 (Vol. 1, p. 146).
 
 
 
@@ -17113,11 +17111,11 @@ footnotes:
 אל"ף **לצאנכם.** נוסף כמו והאזניחו נהרות:
 
 
-FOR YOUR SHEEP. The *alef* in *tzonakhem* (your sheep) is superfluous.³³. It is like the *alef* in *he’eznichu* (become foul) in *and the rivers shall become foul* (Is. 19:6).³⁴.
+FOR YOUR SHEEP. The *alef* in *tzonakhem* (your sheep) is superfluous.³³ It is like the *alef* in *he’eznichu* (become foul) in *and the rivers shall become foul* (Is. 19:6).³⁴
 
 footnotes:
-³³ The usual form of the word is tzonkhem
-³⁴ Which is superfluous. The usual form is hiznichu
+³³ The usual form of the word is tzonkhem.
+³⁴ Which is superfluous. The usual form is hiznichu.
 
 
 
@@ -17131,11 +17129,11 @@ footnotes:
 **כל חלוץ צבא.** כמו הארון הברית והטעם כל חלוץ חלוץ צבא:
 
 
-EVERY MAN THAT IS ARMED FOR WAR. *Kol chalutz tzava* (every man that is armed for war) is similar to *ha-aron ha-berit*³⁵ has a *heh*, the definite article, prefixed to it. Such a word cannot be in the construct. Hence our phrase reads, the ark, the covenant. This should be read as if written, the ark, ark of the covenant. See I.E. on Gen. 2:9 (Vol. 1, p. 54, and the notes thereto). (the ark of the covenant) (Josh. 3:14). Its meaning is, *every man armed, armed for war*.³⁶ was apparently vocalized with a *kamatz*. This being the case, the verse read, armed, war. Hence I.E. suggests that our verse be read as if written, armed, armed for war (Motot). It should be noted that in our versions of Scripture the word *chalutz* is vocalized with a *chataf pattach* and is in the construct with *tzava*. It thus reads, armed for war.
+EVERY MAN THAT IS ARMED FOR WAR. *Kol chalutz tzava* (every man that is armed for war) is similar to *ha-aron ha-berit*³⁵ (the ark of the covenant) (Josh. 3:14). Its meaning is, *every man armed, armed for war*.³⁶
 
 footnotes:
-³⁵ Ha-aron
-³⁶ In I.E.’s edition of the Pentateuch the word chalutz
+³⁵ Ha-aron has a heh, the definite article, prefixed to it. Such a word cannot be in the construct. Hence our phrase reads, the ark, the covenant. This should be read as if written, the ark, ark of the covenant. See I.E. on Gen. 2:9 (Vol. 1, p. 54, and the notes thereto).
+³⁶ In I.E.’s edition of the Pentateuch the word chalutz was apparently vocalized with a kamatz. This being the case, the verse read, armed, war. Hence I.E. suggests that our verse be read as if written, armed, armed for war (Motot). It should be noted that in our versions of Scripture the word chalutz is vocalized with a chataf pattach and is in the construct with tzava. It thus reads, armed for war.
 
 
 
@@ -17149,12 +17147,12 @@ footnotes:
 **ונתתם.** תתנו להם והוי"ו כפ"א רפה בל' ישמעאל כי כן משפט הלשון:
 
 
-THEN YE SHALL GIVE THEM. The meaning of *u-netattem la-hem* is, you shall give them.³⁷ prefixed to *netattem* does not mean and. It is placed there for emphasis and is not to be translated. The *vav* is like the Arabic *fa*,³⁸ for such is the rule of the language.³⁹.
+THEN YE SHALL GIVE THEM. The meaning of *u-netattem la-hem* is, you shall give them.³⁷ The *vav* is like the Arabic *fa*,³⁸ for such is the rule of the language.³⁹
 
 footnotes:
-³⁷ In other words, the vav
+³⁷ In other words, the vav prefixed to netattem does not mean and. It is placed there for emphasis and is not to be translated.
 ³⁸ See I.E. On Gen. 1:2, (Vol. 1, p. 30).
-³⁹ To employ a non-translatable yod
+³⁹ To employ a non-translatable yod.
 
 
 
@@ -17168,13 +17166,13 @@ footnotes:
 **ונאחזו בתככם.** חלק להם כבוד כי הטעם אם לא יעברו חלוצים תוליכום עמהם בעל כרחם ונאחזו או אם יתנחמו ונאחזו בתוככם ובאת זו המלה כמשפט בעלי היו"ד כי אותיות אהו"י מתחלפים:
 
 
-THEY SHALL HAVE POSSESSIONS AMONG YOU. He gave them respect,⁴⁰ for the meaning of our verse is, if they⁴¹ will not go armed before you, then you shall force them to go with you and they shall have possessions among you.⁴² Or, if they change their minds, then they shall have possessions among you. The word *ve-nochazu* (they shall have possessions) follows the rules of a root that has a *yod* as its first letter,⁴³ is vocalized as if it came from the root *yod, chet zayin*, when in reality its root is *alef, chet, zayin*. for the letters *alef, heh, vav*, and *yod* interchange.
+THEY SHALL HAVE POSSESSIONS AMONG YOU. He gave them respect,⁴⁰ for the meaning of our verse is, if they⁴¹ will not go armed before you, then you shall force them to go with you and they shall have possessions among you.⁴² Or, if they change their minds, then they shall have possessions among you. The word *ve-nochazu* (they shall have possessions) follows the rules of a root that has a *yod* as its first letter,⁴³ for the letters *alef, heh, vav*, and *yod* interchange.
 
 footnotes:
 ⁴⁰ He spoke to them with respect.
 ⁴¹ The tribes of Reuben and Gad and the half tribe of Manasseh.
 ⁴² Our verse says this in a diplomatic way.
-⁴³ Ve-nochazu
+⁴³ Ve-nochazu is vocalized as if it came from the root yod, chet zayin, when in reality its root is alef, chet, zayin.
 
 
 
@@ -17233,10 +17231,10 @@ footnotes:
 **מוסבות.** אלה הערים הוסבו שמותם וכן שבמה:
 
 
-THEIR NAMES BEING CHANGED. These cities had their names changed.⁴⁶ (their names being changed) is not the name of a city. The same applies to Sibmah.⁴⁷
+THEIR NAMES BEING CHANGED. These cities had their names changed.⁴⁶ The same applies to Sibmah.⁴⁷
 
 footnotes:
-⁴⁶ In other words, musabbot shem
+⁴⁶ In other words, musabbot shem (their names being changed) is not the name of a city.
 ⁴⁷ Its name was also changed.
 
 
@@ -17251,10 +17249,10 @@ footnotes:
 **ויורש.** יש אומרים כי מכיר חי היה ולפי דעתי שמלת ויורש שבה אל הגבור שהיה במשפחה:
 
 
-AND DISPOSSESSED. Some say that Machir was alive.⁴⁸ (and [he] dispossessed) applies. These commentaries interpret thus because verse 40 states, *And Moses gave Gilead unto Machir*. The latter is taken literally. However, I believe that *and dispossessed*⁴⁹ refers to the warrior that was in the family.⁵⁰
+AND DISPOSSESSED. Some say that Machir was alive.⁴⁸ However, I believe that *and dispossessed*⁴⁹ refers to the warrior that was in the family.⁵⁰
 
 footnotes:
-⁴⁸ That Machir the son of Manasseh was still alive, and that it is he to whom va-yoresh
+⁴⁸ That Machir the son of Manasseh was still alive, and that it is he to whom va-yoresh (and [he] dispossessed) applies. These commentaries interpret thus because verse 40 states, And Moses gave Gilead unto Machir. The latter is taken literally.
 ⁴⁹ Literally, and he dispossessed.
 ⁵⁰ One of Machir’s descendants was a great warrior. He dispossessed the Amorites.
 
@@ -17288,15 +17286,15 @@ footnotes:
 **ויאיר בן מנשה.** הוא ממשפחת יהודה כי כן כתוב כי חצרון לקח בת מכיר בן מנשה והוליד ממנה שגוב ושגוב הוליד את יאיר שהיו לו הערים בערי הגלעד ונקרא על שם משפחת אמו גם יש כהנים שנקראו על שם בני ברזילי הגלעדי כי כן כתוב ואין פה מקום לשאול איך לקח יאיר נחלה עם שבט אחר כי ארץ כנען היא הנחלקת ולא ארץ האמורי שהיא מעבר לירדן מזרחה כי יש אמורי בארץ כנען והוא היה התקיף מכל שבעה גוים:
 
 
-AND JAIR THE SON OF MANASSEH. Jair was from the family of Judah.⁵³ This is explicitly stated.⁵⁴ For Hezron⁵⁵ took the daughter of Machir the son of Manasseh, and she bore him Segub. Segub begot Jair,⁵⁶ who had cities among the cities of Gilead.⁵⁷. Jair is called after his mother’s family. There were also *kohanim* who were called after the name of the children of Barzillai the Gileadite.⁵⁸. The latter is clearly stated in Scripture.⁵⁹ This is no reason to ask: How did Jair⁶⁰ inherit among another tribe,⁶¹ for it was the land of Canaan that was divided,⁶² not the land of the Amorites that was on the eastern side of the Jordan,⁶³ for⁶⁴ there were Amorites in the land of Canaan⁶⁵ and they were the mightiest of the seven nations.
+AND JAIR THE SON OF MANASSEH. Jair was from the family of Judah.⁵³ This is explicitly stated.⁵⁴ For Hezron⁵⁵ took the daughter of Machir the son of Manasseh, and she bore him Segub. Segub begot Jair,⁵⁶ who had cities among the cities of Gilead.⁵⁷ Jair is called after his mother’s family. There were also *kohanim* who were called after the name of the children of Barzillai the Gileadite.⁵⁸ The latter is clearly stated in Scripture.⁵⁹ This is no reason to ask: How did Jair⁶⁰ inherit among another tribe,⁶¹ for it was the land of Canaan that was divided,⁶² not the land of the Amorites that was on the eastern side of the Jordan,⁶³ for⁶⁴ there were Amorites in the land of Canaan⁶⁵ and they were the mightiest of the seven nations.
 
 footnotes:
 ⁵³ From the tribe of Judah. This raises the question: Why does Scripture identify him as a son of Manasseh?
 ⁵⁴ In Scripture.
 ⁵⁵ The son of Judah.
 ⁵⁶ See I Chron. 2:1-22.
-⁵⁷ Ibid
-⁵⁸ The children of Barzillai were not kohanim
+⁵⁷ Ibid.
+⁵⁸ The children of Barzillai were not kohanim.
 ⁵⁹ See Ezra 2:61.
 ⁶⁰ Who was from the tribe of Judah.
 ⁶¹ Manasseh. Each tribe was allocated a portion by lot. Only members of the tribe received a portion in the land belonging to the tribe. The question thus arises, by what right did Jair receive a part of the land within the area allocated to Manasseh.
@@ -17417,10 +17415,10 @@ footnotes:
 **וישב.** רמז לענן או לישראל:
 
 
-AND TURNED BACK. This alludes to the cloud⁹ (and they journeyed) is in the plural. *Va-yashav* (and turned back) is in the singular. Thus our verse may be rendered: and they journeyed and it turned back. Hence I.E.’s interpretation. or to Israel.¹⁰
+AND TURNED BACK. This alludes to the cloud⁹ or to Israel.¹⁰
 
 footnotes:
-⁹ Which accompanied Israel. Va-yisu
+⁹ Which accompanied Israel. Va-yisu (and they journeyed) is in the plural. Va-yashav (and turned back) is in the singular. Thus our verse may be rendered: and they journeyed and it turned back. Hence I.E.’s interpretation.
 ¹⁰ According to this interpretation Scripture refers to Israel in the singular.
 
 
@@ -17435,11 +17433,11 @@ footnotes:
 **מפני החירות.** ופי החירות מקום אחד הוא והפה בפנים:
 
 
-FROM PENE-HAHIROTH. Pene-hahirot and Pi-hahiroth¹¹ refers to the same place. The mouth is in the face.¹² means mouth of; *pene* face of. Hence the names Pi-hahiroth and Pene-hahiroth for the same place.
+FROM PENE-HAHIROTH. Pene-hahirot and Pi-hahiroth¹¹ refers to the same place. The mouth is in the face.¹²
 
 footnotes:
 ¹¹ See Ex. 14:2.
-¹² Pi
+¹² Pi means mouth of; pene face of. Hence the names Pi-hahiroth and Pene-hahiroth for the same place.
 
 
 ###### Ibn Ezra on Numbers 33:8:2
@@ -17597,11 +17595,11 @@ THEIR HIGH PLACES. *Bamotam* means their high places. Compare, *bamate aretz* (t
 **והתנחלתם.** כמו והתאויתם והפעול הארץ:
 
 
-AND YE SHALL INHERIT THE LAND. *Ve-hitnachaltem* (and ye shall inherit) is similar to *ve-hitavvitem* (and ye shall mark out) (Num. 34 :10).²³ and are transitive. Most verbs in the *hitpa’el* are intransitive. Hence I.E.’s comment. *Ha-aretz* (the land) is the object.²⁴ is transitive.
+AND YE SHALL INHERIT THE LAND. *Ve-hitnachaltem* (and ye shall inherit) is similar to *ve-hitavvitem* (and ye shall mark out) (Num. 34 :10).²³ *Ha-aretz* (the land) is the object.²⁴
 
 footnotes:
-²³ Both verbs are in the hitpa’el
-²⁴ In other words, ve-hitnachaltem
+²³ Both verbs are in the hitpa’el and are transitive. Most verbs in the hitpa’el are intransitive. Hence I.E.’s comment.
+²⁴ In other words, ve-hitnachaltem is transitive.
 
 
 ###### Ibn Ezra on Numbers 33:54:2
@@ -17643,12 +17641,12 @@ footnotes:
 **ולצנינם.** פירושו לפי מקומו כמו ולשוטט בצדיכם שהם מכות בשוט או קוצים חדים כמו צנים פחים והנה עוד פי' להם גבול נחלתם שהם חייבים להוריש משם יושב הארץ:
 
 
-AND AS PRICKS. The word *tzeninim* (pricks) is to be explained according to its context. It means the same as *u-leshotet be-tziddekhem* (a scourge in your sides) (Josh. 23:13), which²⁷ refers to a blow delivered by a whip.²⁸. Thus *ve-litzninim be-tziddekhem* (and as pricks in your sides) means, and lashes in their sides. On the other hand, the word *tzeninim* (pricks) might refer to sharp thorns, as in *Thorns* (tzinnim) *and snares in the way of the froward* (Prov. 22:5).²⁹ (and for pricks in your sides) means, and for thorns in their sides. Observe, Scripture further explains³⁰ the borders of their inheritance from which they are obligated to expel the inhabitants of the land.
+AND AS PRICKS. The word *tzeninim* (pricks) is to be explained according to its context. It means the same as *u-leshotet be-tziddekhem* (a scourge in your sides) (Josh. 23:13), which²⁷ refers to a blow delivered by a whip.²⁸ On the other hand, the word *tzeninim* (pricks) might refer to sharp thorns, as in *Thorns* (tzinnim) *and snares in the way of the froward* (Prov. 22:5).²⁹ Observe, Scripture further explains³⁰ the borders of their inheritance from which they are obligated to expel the inhabitants of the land.
 
 footnotes:
 ²⁷ According to its context. See Weiser.
-²⁸ So too the word tzeninim
-²⁹ In this case, ve-litzninim be-tziddekhem
+²⁸ So too the word tzeninim. Thus ve-litzninim be-tziddekhem (and as pricks in your sides) means, and lashes in their sides.
+²⁹ In this case, ve-litzninim be-tziddekhem (and for pricks in your sides) means, and for thorns in their sides.
 ³⁰ In chapter 34.
 
 
@@ -17666,10 +17664,10 @@ footnotes:
 **אל הארץ כנען.** כמו והנבואה עודד הנביא הנבואה נבואת עודד הנביא והטעם **אל הארץ.** ארץ כנען:
 
 
-INTO THE LAND OF CANAAN. *Ha-aretz kena’an* (the land of Canaan) is similar to *ve-hanevu’ah oded ha-navi* (even the prophecy of Oded the prophet) (II Chron. 15:8), the meaning of which is, the prophecy, prophecy of Oded the prophet. The meaning of our clause is, the land, land of Canaan.¹ has the definite article prefixed to it. According to the rules of Hebrew grammar, a word with the definite article cannot be in the construct. The literal meaning of *ha-aretz kena’an* (the land of Canaan) thus is, the land Canaan. Hence I.E.’s comment that our verse be read as if written, *ha-aretz, eretz kena’an. Ve-hanevu’ah oded ha-navi* (even the prophecy of Oded the prophet) (II Chron. 15:8) is, for similar reasons, to be read, *ve-hanevu’ah nevu’at oded ha-navi*. See I.E. on Gen. 2:9 (Vol. 1, p. 54).
+INTO THE LAND OF CANAAN. *Ha-aretz kena’an* (the land of Canaan) is similar to *ve-hanevu’ah oded ha-navi* (even the prophecy of Oded the prophet) (II Chron. 15:8), the meaning of which is, the prophecy, prophecy of Oded the prophet. The meaning of our clause is, the land, land of Canaan.¹
 
 footnotes:
-¹ Ha-aretz
+¹ Ha-aretz has the definite article prefixed to it. According to the rules of Hebrew grammar, a word with the definite article cannot be in the construct. The literal meaning of ha-aretz kena’an (the land of Canaan) thus is, the land Canaan. Hence I.E.’s comment that our verse be read as if written, ha-aretz, eretz kena’an. Ve-hanevu’ah oded ha-navi (even the prophecy of Oded the prophet) (II Chron. 15:8) is, for similar reasons, to be read, ve-hanevu’ah nevu’at oded ha-navi. See I.E. on Gen. 2:9 (Vol. 1, p. 54).
 
 
 
@@ -17701,10 +17699,10 @@ footnotes:
 **נחלה מצרים.** אל נחל מצרים ואיננו היאור:
 
 
-UNTO THE BROOK OF EGYPT. *Nachlah mitzrayim* means unto the brook of Egypt.⁴ suffixed to *nachlah* is in place of the preposition *el* (unto). It does not refer to the Nile.
+UNTO THE BROOK OF EGYPT. *Nachlah mitzrayim* means unto the brook of Egypt.⁴ It does not refer to the Nile.
 
 footnotes:
-⁴ For the heh
+⁴ For the heh suffixed to nachlah is in place of the preposition el (unto).
 
 
 
@@ -17718,11 +17716,11 @@ footnotes:
 **הים הגדול.** הספרדי והטעם גבול מערב נחלתכם והיה הים הגדול והוא הגבול בעצמו:
 
 
-THE GREAT SEA. The Spanish sea.⁵ The meaning of our verse is: And the Great Sea shall be your western border.⁶. This should be rendered, and for the western border not, and the sea. The word *yam* can mean either the sea or the west. Hence I.E.’s comment. The Great Sea itself shall serve as the border.⁷
+THE GREAT SEA. The Spanish sea.⁵ The meaning of our verse is: And the Great Sea shall be your western border.⁶ The Great Sea itself shall serve as the border.⁷
 
 footnotes:
 ⁵ I.E.’s term for the Mediterranean Sea.
-⁶ Our verse reads, u-gavel yam
+⁶ Our verse reads, u-gavel yam. This should be rendered, and for the western border not, and the sea. The word yam can mean either the sea or the west. Hence I.E.’s comment.
 ⁷ Our verse literally reads, and the border on the west, ye shall have the Great Sea, and a border. I.E. renders this, you shall have the Great Sea itself serve as your border on the west
 
 
@@ -17737,12 +17735,12 @@ footnotes:
 ואל"ף **והתאויתם.** תחת וי"ו והתוית תיו ואם הם ב' בנינים:
 
 
-AND YE SHALL MARK OUT. The *alef* in *ve-hitavvitem* (and ye shall mark out) is in place of a *vav*.⁸. 38 reads, in place of a *tav*. The root of *ve-hitavvitem* appears to be *alef, vav, heh*. This root means to desire. *And you shall desire* appears out of place here. Hence I.E.’s suggestion that *ve-hitavvitem* comes from the root *tav, vav, heh*, which means to mark out. *And you shall mark out* fits in well within the context of our verse. Compare, *ve-hitvita*⁹. *tav* (and set a mark) (Ezek. 9:4). This is so, even though the forms differ.¹⁰ is in the *hitpa’el* while *ve-hitvita* is a *hif’il*.
+AND YE SHALL MARK OUT. The *alef* in *ve-hitavvitem* (and ye shall mark out) is in place of a *vav*.⁸ Compare, *ve-hitvita*⁹ *tav* (and set a mark) (Ezek. 9:4). This is so, even though the forms differ.¹⁰
 
 footnotes:
-⁸ Vat. Ebr
-⁹ Which comes from the root tav, vav, heh
-¹⁰ Ve-hitavvitem
+⁸ Vat. Ebr. 38 reads, in place of a tav. The root of ve-hitavvitem appears to be alef, vav, heh. This root means to desire. And you shall desire appears out of place here. Hence I.E.’s suggestion that ve-hitavvitem comes from the root tav, vav, heh, which means to mark out. And you shall mark out fits in well within the context of our verse.
+⁹ Which comes from the root tav, vav, heh.
+¹⁰ Ve-hitavvitem is in the hitpa’el while ve-hitvita is a hif’il.
 
 
 ###### Ibn Ezra on Numbers 34:10:2
@@ -17805,11 +17803,11 @@ footnotes:
 **ינחלו.** פעל יוצא לשנים פעולים וכן ונחלתנו על דעת המדקדקים:
 
 
-SHALL TAKE POSSESSION. *Yinchalu* (shall take possession) is a causative.¹⁵. According to I. E. the word *yinchalu* here should be rendered, shall cause you to take possession, rather than shall take possession. The same applies to the word *u-nechaltanu* (and take us for Thine inheritance) (Ex. 34:9)¹⁶ (and take us for Thine inheritance) should be rendered, you will cause us to inherit. See I.E.’s short commentary on Ex. 34:9. in the opinion of the grammarians.
+SHALL TAKE POSSESSION. *Yinchalu* (shall take possession) is a causative.¹⁵ The same applies to the word *u-nechaltanu* (and take us for Thine inheritance) (Ex. 34:9)¹⁶ in the opinion of the grammarians.
 
 footnotes:
-¹⁵ Even though it is a kal
-¹⁶ According to I.E., u-nechaltanu
+¹⁵ Even though it is a kal. According to I. E. the word yinchalu here should be rendered, shall cause you to take possession, rather than shall take possession.
+¹⁶ According to I.E., u-nechaltanu (and take us for Thine inheritance) should be rendered, you will cause us to inherit. See I.E.’s short commentary on Ex. 34:9.
 
 
 ###### Ibn Ezra on Numbers 34:17:2
@@ -17844,10 +17842,10 @@ footnotes:
 **פדהאל.** אם נעלם הה"א הם שתי מלות שוות בטעם כי הה"א איננה מהאותיות המשך:
 
 
-PEDAHEL. If the *heh* in Pedahel is silent then we have two words each with its own meaning,²⁵ is silent only when it comes at the end of a word. It is not silent when it comes in the middle of a word. Since the *heh* in the name Pedahel is silent we must interpret it as two words, *padah el* (God redeemed). I.E.’s point is that while many of the Hebrew names containing God’s name are partially abbreviated, this is not the case with Pedahel. for the *heh* is not an implied letter.²⁶
+PEDAHEL. If the *heh* in Pedahel is silent then we have two words each with its own meaning,²⁵ for the *heh* is not an implied letter.²⁶
 
 footnotes:
-²⁵ The heh
+²⁵ The heh is silent only when it comes at the end of a word. It is not silent when it comes in the middle of a word. Since the heh in the name Pedahel is silent we must interpret it as two words, padah el (God redeemed). I.E.’s point is that while many of the Hebrew names containing God’s name are partially abbreviated, this is not the case with Pedahel.
 ²⁶ In the middle of a word. See I.E. on Ex. 3:15 (Vol. 2, p. 85).
 
 
@@ -17882,10 +17880,10 @@ footnotes:
 **ארצה כנען.** ידוע גם זאת הפרשה דבקה:
 
 
-INTO THE LAND OF CANAAN. The meaning of *artzah kena’an* (into the land of Canaan) is known.² of *artzah* is in place of the preposition *el*. Thus *artzah kena’an* means into the land of Canaan. This chapter, like others,³ is connected.⁴
+INTO THE LAND OF CANAAN. The meaning of *artzah kena’an* (into the land of Canaan) is known.² This chapter, like others,³ is connected.⁴
 
 footnotes:
-² The heh
+² The heh of artzah is in place of the preposition el. Thus artzah kena’an means into the land of Canaan.
 ³ Like other chapters which I.E. had previously pointed out.
 ⁴ To the chapter which precedes it.
 
@@ -17901,10 +17899,10 @@ footnotes:
 **והקריתם.** מגזרת קריה:
 
 
-THEN YE SHALL APPOINT YOU CITIES. The word *ve-hikritem* (then shall ye appoint you) is related to the word *kiryah* (cities).⁵, a wall. *Kiryah* is thus a walled city. *Ve-hikritem lakhem arim* thus means, and you shall build walled cities.
+THEN YE SHALL APPOINT YOU CITIES. The word *ve-hikritem* (then shall ye appoint you) is related to the word *kiryah* (cities).⁵
 
 footnotes:
-⁵ From the word kir
+⁵ From the word kir, a wall. Kiryah is thus a walled city. Ve-hikritem lakhem arim thus means, and you shall build walled cities.
 
 
 
@@ -17936,10 +17934,10 @@ footnotes:
 **בפגעו בו.** בשבר הפ"ה כמו בשברי לכם כי שמות הפועלים ישתנו:
 
 
-WHEN HE MEETETH HIM. The *feh* of *bi-figo* (when he meeteth him) is vocalized with a *chirik*⁸. Compare *shomoro, kotvo*, etc. like the word *shivri* (I break) in *when I break* (Lev. 26:26), for vocalization changes in the infinitive.⁹
+WHEN HE MEETETH HIM. The *feh* of *bi-figo* (when he meeteth him) is vocalized with a *chirik*⁸ like the word *shivri* (I break) in *when I break* (Lev. 26:26), for vocalization changes in the infinitive.⁹
 
 footnotes:
-⁸ In place of a short kamatz
+⁸ In place of a short kamatz. Compare shomoro, kotvo, etc.
 ⁹ Not all infinitives follow the same vocalization.
 
 
@@ -17996,10 +17994,10 @@ footnotes:
 **בפתע.** כמו פתאום:
 
 
-SUDDENLY. The meaning of *be-feta* is suddenly.¹². Hence I.E.’s comment.
+SUDDENLY. The meaning of *be-feta* is suddenly.¹²
 
 footnotes:
-¹² The usual word for suddenly is pitom
+¹² The usual word for suddenly is pitom. Hence I.E.’s comment.
 
 
 
@@ -18038,12 +18036,12 @@ AND HE WAS NOT HIS ENEMY. He had no intention of seeking his harm.
 **עד מות.** יש אומר עד מות עד חפוש וכמוהו תמות חכמה ולא אמרו כלום כי עמכם תמות חכמה הוא כמשמעו וגם כן עד מות הכהן הגדול כי הוא יכפר בעד ישראל וזה המאורע אירע בימיו:
 
 
-THEREIN UNTIL THE DEATH OF THE HIGH PRIEST. Some say that the meaning of *until the death of* is, until the investigation of.¹³ They compare it to *And wisdom shall die with you* (Job. 12:2).¹⁴ However, what they say is worthless. For *And wisdom shall die with you* means exactly what it says,¹⁵ means shall die, not shall search out. as does *until the death of the high priest*.¹⁶ For the high priest atones on behalf of Israel, and this incident happened during his lifetime.¹⁷
+THEREIN UNTIL THE DEATH OF THE HIGH PRIEST. Some say that the meaning of *until the death of* is, until the investigation of.¹³ They compare it to *And wisdom shall die with you* (Job. 12:2).¹⁴ However, what they say is worthless. For *And wisdom shall die with you* means exactly what it says,¹⁵ as does *until the death of the high priest*.¹⁶ For the high priest atones on behalf of Israel, and this incident happened during his lifetime.¹⁷
 
 footnotes:
 ¹³ Until the high priest investigates the death of the victim. For other interpretations see Filwarg.
 ¹⁴ They render this, and with you is wisdom searched out.
-¹⁵ Tamut
+¹⁵ Tamut means shall die, not shall search out.
 ¹⁶ Which is to be taken literally.
 ¹⁷ Hence the murderer shall remain in the city of exile to remind the high priest of his failing. The high priest’s piety should have prevented the murder (see Rashi). Or, the murderer shall remain in exile to remind the high priest to pray constantly that God forgive Israel for the bloodshed in its midst.
 
@@ -18059,11 +18057,11 @@ footnotes:
 **את גבול.** מן גבול כמו כצאתי את העיר:
 
 
-THE BORDER OF HIS CITY. *Et gevul* means beyond¹⁸ the border.¹⁹ is usually not translated. Hence I.E. points out that here it means from. Compare, *et ha-ir* (out of the city) in *as I am gone out of the city* (Ex. 9:29).
+THE BORDER OF HIS CITY. *Et gevul* means beyond¹⁸ the border.¹⁹ Compare, *et ha-ir* (out of the city) in *as I am gone out of the city* (Ex. 9:29).
 
 footnotes:
 ¹⁸ Literally, from.
-¹⁹ The word et
+¹⁹ The word et is usually not translated. Hence I.E. points out that here it means from.
 
 
 
@@ -18105,11 +18103,11 @@ SO YE SHALL NOT POLLUTE. Do evil in secret.
 **שופכו.** פועל כמו ובא גואלו:
 
 
-SHED IT. *Shofkho* (shed it) is a verb.²¹ (shedder) and the word *shelo* (its) Compare *go’alo* (his redeemer)²² (redeems) and *shelo* (him) (translated according to I.E.). in *then shall his redeemer…come* (Lev. 25:25).
+SHED IT. *Shofkho* (shed it) is a verb.²¹ Compare *go’alo* (his redeemer)²² in *then shall his redeemer…come* (Lev. 25:25).
 
 footnotes:
-²¹ Not a noun. It is made up of the verb shofekh
-²² Which is a verb made up of the word go’el
+²¹ Not a noun. It is made up of the verb shofekh (shedder) and the word shelo (its)
+²² Which is a verb made up of the word go’el (redeems) and shelo (him) (translated according to I.E.).
 
 
 
@@ -18123,13 +18121,13 @@ footnotes:
 **ולא תטמא.** החנופה את הארץ או הוא ציווי בעבור כי אני שוכן בתוכם ולא לכבוד הארץ רק לכבוד בני ישראל על כן אמר שוכן בתוך בני ישראל:
 
 
-AND THOU SHALT NOT DEFILE²³. *Titamme* can be rendered either as you shall defile or it shall defile. Hence the interpretations which follow. THE LAND. The pollution shall not defile the land.²⁴, it shall not defile. Or it is a command.²⁵, you shall not defile. The land shall not be polluted because I dwell among them.²⁶. I do not dwell there out of respect for the land but out of respect for the children of Israel. Therefore Scripture says, *I the Lord dwell in the midst of the children of Israel* (v. 34).
+AND THOU SHALT NOT DEFILE²³ THE LAND. The pollution shall not defile the land.²⁴ Or it is a command.²⁵ The land shall not be polluted because I dwell among them.²⁶ I do not dwell there out of respect for the land but out of respect for the children of Israel. Therefore Scripture says, *I the Lord dwell in the midst of the children of Israel* (v. 34).
 
 footnotes:
-²³ Hebrew, titamme
-²⁴ This interpretation renders ve-lo titamme
-²⁵ This interpretation renders ve-lo titamme
-²⁶ I.E.’s paraphrase of the Lord dwells in the midst of the children of Israel
+²³ Hebrew, titamme. Titamme can be rendered either as you shall defile or it shall defile. Hence the interpretations which follow.
+²⁴ This interpretation renders ve-lo titamme, it shall not defile.
+²⁵ This interpretation renders ve-lo titamme, you shall not defile.
+²⁶ I.E.’s paraphrase of the Lord dwells in the midst of the children of Israel.
 
 
 
@@ -18160,10 +18158,10 @@ footnotes:
 **ראשי אבות.** הם הנשיאים:
 
 
-THE HEADS OF THE FATHERS’ HOUSES. The reference is to the princes.² (v. 1).
+THE HEADS OF THE FATHERS’ HOUSES. The reference is to the princes.²
 
 footnotes:
-² Of the tribes. Hence Scripture reads, before the princes, the heads of the fathers’ houses of the children of Israel
+² Of the tribes. Hence Scripture reads, before the princes, the heads of the fathers’ houses of the children of Israel (v. 1).
 
 
 
@@ -18177,10 +18175,10 @@ footnotes:
 **ואם יהיה היובל.** ואפילו שיהיה היובל לא נקוה לשוב הנחלה אלינו רק תהיה תמיד נוספת על נחלת המטה:
 
 
-AND WHEN THE JUBILEE…SHALL BE. Even if the jubilee shall be,³ (and when the jubilee shall be), and even if the jubilee shall be. we have no hope of the inheritance returning to us, for it shall be added to the inheritance of the tribe.⁴
+AND WHEN THE JUBILEE…SHALL BE. Even if the jubilee shall be,³ we have no hope of the inheritance returning to us, for it shall be added to the inheritance of the tribe.⁴
 
 footnotes:
-³ I.E. renders ve-im yiheyah ha-yovel
+³ I.E. renders ve-im yiheyah ha-yovel (and when the jubilee shall be), and even if the jubilee shall be.
 ⁴ Into which they married.
 
 
@@ -18209,11 +18207,11 @@ THE TRIBE OF THE SONS OF JOSEPH SPEAKETH RIGHT. For the heads of the fathers’ 
 וטעם **תסב.** שפעם תסוב מפה ומפה (ס"א תסוב מכה וכה) בין הם בין אחרים:
 
 
-[SO SHALL NO INHERITANCE OF THE CHILDREN OF ISRAEL REMOVE FROM TRIBE TO TRIBE.] The meaning of *tissov* (remove) is, shall not turn⁵ comes from the root *samekh, bet, bet*, meaning to turn. from here to there,⁶ (from here and from here) to *mi-po le-po* (from here to there) (Filwarg). be it from them⁷ or from others.⁸
+[SO SHALL NO INHERITANCE OF THE CHILDREN OF ISRAEL REMOVE FROM TRIBE TO TRIBE.] The meaning of *tissov* (remove) is, shall not turn⁵ from here to there,⁶ be it from them⁷ or from others.⁸
 
 footnotes:
-⁵ Shall not move around. Tissov
-⁶ Emending mi-po u-mi-po
+⁵ Shall not move around. Tissov comes from the root samekh, bet, bet, meaning to turn.
+⁶ Emending mi-po u-mi-po (from here and from here) to mi-po le-po (from here to there) (Filwarg).
 ⁷ The tribe of Joseph, who argued their case before Moses.
 ⁸ Any other tribe.
 

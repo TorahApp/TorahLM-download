@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Kedushat Levi - Munkatch 1939 (Segments: 1482, License: Public Domain)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 847)
+Version (En): Kedushat Levi translated by Rb. Eliyahu Munk; Sefaria Community Translation; Rabbi Mike Feuer, Jerusalem Anthology (Segments: 847)
 
 
 ## Letters of Approbation

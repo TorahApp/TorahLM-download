@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sefer ha-tashbetz, Lemberg, 1891 (Segments: 3136, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 11)
+Version (En): Sefaria Responsa Anthology; Sefaria Community Translation (Segments: 11)
 
 # Sefer HaTashbetz — part 1 of 2
 

@@ -46,11 +46,11 @@ On the Rectification of the Harm Incurred on Account of the Opinions of Those Wh
 ראינו המתרחקים מחכמה זו, מתחלקים לשלשה חלקים, החלק הראשון, הם אותם שיתרחקו ממנה לאמרם כי אין הכרח להאמין בנעלם התורה לסבות רבות, אם לחשבם הדברים בפשוטן ובנעלם אין להם חפץ, כי מי יכריחם להאמין בעשר ספירות ושאר חלקים אשר לחכמה זו.
 
 
-Those who shun this science¹ the word medieval Jews used for “science,” as in *ḥokhmat ha-refuah,* the “science of medicine.” It was Cordovero’s conviction, and that of some of his contemporaries, that Kabbalah could provide a “scientific” key by means of which it would be possible to understand the secrets of the universe. See David Ruderman, *Kabbalah, Magic and Science: The Cultural Universe of a Sixteenth Century Jewish Physician* (Cambridge: Harvard University Press, 1988), p. 139. Though I have translated *ḥokhmah* as “science,” it should be understood in the sense of “knowledge.” An alternative translation would be “gnosis.” [of Kabbalah] can be divided into three classes. The first [class comprises] those who shun it because they think that there is no need to believe [in the existence] of an esoteric meaning of Torah. There are a number of reasons [for their opinion]. Some believe that the words [of the Torah] must be understood literally. Hence they have no desire [to comprehend] the esoteric. Who, indeed, can force them to believe in the ten sefirot² (New York: Paulist Press, 1983), pp. 33-37. and the other aspects of this science?
+Those who shun this science¹ [of Kabbalah] can be divided into three classes. The first [class comprises] those who shun it because they think that there is no need to believe [in the existence] of an esoteric meaning of Torah. There are a number of reasons [for their opinion]. Some believe that the words [of the Torah] must be understood literally. Hence they have no desire [to comprehend] the esoteric. Who, indeed, can force them to believe in the ten sefirot² and the other aspects of this science?
 
 footnotes:
-¹ Cordovero consistently refers to Kabbalah as ḥokhmah,
-² Kabbalists believe that God, insofar as He can be perceived by human beings, is to be comprehended as a dynamic system of ten sefirot, which are emanated from a source, Eyn Sof, which is utterly beyond human comprehension. For a description of this system, see Daniel Matt, Zohar: the Book of Enlightenment
+¹ Cordovero consistently refers to Kabbalah as ḥokhmah, the word medieval Jews used for “science,” as in ḥokhmat ha-refuah, the “science of medicine.” It was Cordovero’s conviction, and that of some of his contemporaries, that Kabbalah could provide a “scientific” key by means of which it would be possible to understand the secrets of the universe. See David Ruderman, Kabbalah, Magic and Science: The Cultural Universe of a Sixteenth Century Jewish Physician (Cambridge: Harvard University Press, 1988), p. 139. Though I have translated ḥokhmah as “science,” it should be understood in the sense of “knowledge.” An alternative translation would be “gnosis.”
+² Kabbalists believe that God, insofar as He can be perceived by human beings, is to be comprehended as a dynamic system of ten sefirot, which are emanated from a source, Eyn Sof, which is utterly beyond human comprehension. For a description of this system, see Daniel Matt, Zohar: the Book of Enlightenment (New York: Paulist Press, 1983), pp. 33-37.
 
 
 ###### Ohr Ne'erav, PART I 1:2
@@ -61,13 +61,13 @@ footnotes:
 ואין רצונם להאמין אלא באחדות הנפלא. וכאשר יגיעם קצת מחכמה זו, ומה גם בשמעם אין סוף וצורת התורה, יפערו פיהם לבלי חק בדופי המשכילים, וכמעט יהיו בעיניהם ככופרים. ויש אשר ישים נפשו בכפו, ויתכסה בשלמה זו וישלים פחיתות נפשו בסברה זו בלי שיאמינהו בלבו אמונה שלימה, ויש שתתקיים אמונה זו בלבו באמת ובלבב שלם: והנה, בהרחקת בעלי סברות אלו כמעט אסור משום הלעיטהו (ב״ק סט.), אבל ראוי לחוש על כבוד תורתינו להקהות שיניו ולבטל דעתו.
 
 
-Furthermore, they have no desire to transcend their belief in [God’s] wondrous unity.³ When some aspect of this discipline comes before them, whether it concerns Eyn Sof⁴ or the form of the Torah,⁵. On this concept, see Gershom Scholem, “The Meaning of the Torah in Jewish Mysticism,” in his *On the Kabbalah and Its Symbolism* (New York: Schocken, 1969), pp. 32-86. they begin to denounce the enlightened [Kabbalists], who appear to them as little short of heretics.⁶ (New Haven: Yale University Press, 1988), pp. 1-2. Some of them take up this argument—to the deficiency of their souls—without believing it entirely. Others sincerely believe it to be true. To argue against such people is nearly forbidden because of the embitterment [it causes]. Nonetheless the honor of the Torah must be upheld and this opinion must be refuted.
+Furthermore, they have no desire to transcend their belief in [God’s] wondrous unity.³ When some aspect of this discipline comes before them, whether it concerns Eyn Sof⁴ or the form of the Torah,⁵ they begin to denounce the enlightened [Kabbalists], who appear to them as little short of heretics.⁶ Some of them take up this argument—to the deficiency of their souls—without believing it entirely. Others sincerely believe it to be true. To argue against such people is nearly forbidden because of the embitterment [it causes]. Nonetheless the honor of the Torah must be upheld and this opinion must be refuted.
 
 footnotes:
 ³ Professor Elliot Wolfson has pointed out to me in a personal communication that the reference at this point might be to philosophers who reject the doctrine of the sefirot because they do not wish to transcend their belief in God’s wondrous unity. Isaac of Acre, a thirteenth-century Kabbalist, made a similar critique of the philosophers.
 ⁴ Eyn Sof (lit. “Without End”) is what Kabbalists call God in His aspect prior to the emanation and beyond human comprehension.
-⁵ Ẓurat ha-torah
-⁶ Though little now remains of it, there apparently existed a large literature denouncing Kabbalah as heresy. Such denunciations seem to have been the impetus for Cordovero’s remarks here. See Moshe Idel, Kabbalah: New Perspectives
+⁵ Ẓurat ha-torah. On this concept, see Gershom Scholem, “The Meaning of the Torah in Jewish Mysticism,” in his On the Kabbalah and Its Symbolism (New York: Schocken, 1969), pp. 32-86.
+⁶ Though little now remains of it, there apparently existed a large literature denouncing Kabbalah as heresy. Such denunciations seem to have been the impetus for Cordovero’s remarks here. See Moshe Idel, Kabbalah: New Perspectives (New Haven: Yale University Press, 1988), pp. 1-2.
 
 
 ###### Ohr Ne'erav, PART I 1:3
@@ -93,11 +93,11 @@ footnotes:
 והנה הכסיל לא יחפוץ בדברים הנעלמים הצריכים תבונה לדלותם, כאומרו (משלי כ, ה) ואיש תבונה ידלנה, "כי אם בהתגלות לבו", פירוש, בדברים הנגלים שהם לבוש אל הנעלמים, והם הנראים לכאורה פשוטן של דברים. והם לכאורה נגלים אל הלב, ולא אל לבות המשכילים, אלא אל לבות הכסילים שכמותו, וזהו שאמר, בהתגלות לבו, פירוש גלוי דעתו הקצר:
 
 
-The fool, then, has no desire [to comprehend] the hidden things which require understanding to discover. Thus [Solomon] said, *A man of understanding can draw them out* (Prov. 20:5).⁹ (singular), whereas Cordovero wrote *tevunot* (plural). This inaccuracy is probably the result of his citing the verse from memory. [The fool] only [desires] *to air his thoughts* [with regard to] the revealed matters which serve as a garment [concealing] the esoteric aspects and which appear to constitute the plain meaning of the subject.¹⁰ in pt. I, chap. 2. These matters are indeed revealed to the heart, but they are not [revealed] to the hearts of the enlightened—only to the hearts of fools like him. This is the meaning of *to air his thoughts*: It refers to his limited mental capacity.
+The fool, then, has no desire [to comprehend] the hidden things which require understanding to discover. Thus [Solomon] said, *A man of understanding can draw them out* (Prov. 20:5).⁹ [The fool] only [desires] *to air his thoughts* [with regard to] the revealed matters which serve as a garment [concealing] the esoteric aspects and which appear to constitute the plain meaning of the subject.¹⁰ These matters are indeed revealed to the heart, but they are not [revealed] to the hearts of the enlightened—only to the hearts of fools like him. This is the meaning of *to air his thoughts*: It refers to his limited mental capacity.
 
 footnotes:
-⁹ The Masoretic text of the Bible reads tevunah
-¹⁰ The Zohar III, 152a, reacts furiously against such people. Cordovero cites this passage in extenso
+⁹ The Masoretic text of the Bible reads tevunah (singular), whereas Cordovero wrote tevunot (plural). This inaccuracy is probably the result of his citing the verse from memory.
+¹⁰ The Zohar III, 152a, reacts furiously against such people. Cordovero cites this passage in extenso in pt. I, chap. 2.
 
 
 ###### Ohr Ne'erav, PART I 1:5
@@ -108,10 +108,10 @@ footnotes:
 ועל אלו וכיוצא בהם אמר הרשב״י ע״ה בתקונים תקונא מ״ג וזה לשונו,
 
 
-Of these men and their like, Rabbi Simeon bar Yoḥai, peace upon him, said in the *Tikkunim* [no. 43]:¹¹ is a collection of Zoharic writings which constitute a commentary to the portion *Bereshit*. See Gershom Scholem, *Kabbalah* (New York: Quadrangle, 1974), pp. 218-219.
+Of these men and their like, Rabbi Simeon bar Yoḥai, peace upon him, said in the *Tikkunim* [no. 43]:¹¹
 
 footnotes:
-¹¹ P. 82a. Tikkunei Zohar
+¹¹ P. 82a. Tikkunei Zohar is a collection of Zoharic writings which constitute a commentary to the portion Bereshit. See Gershom Scholem, Kabbalah (New York: Quadrangle, 1974), pp. 218-219.
 
 
 ###### Ohr Ne'erav, PART I 1:6
@@ -224,10 +224,10 @@ It were better for him had he never been created in the world, and had he never 
 ומה שיש לי לדקדק במאמר זה הוא:
 
 
-There are several points to be made with regard to this passage.¹³ (New Haven: Yale University Press, 1989), p. 75.
+There are several points to be made with regard to this passage.¹³
 
 footnotes:
-¹³ The posing of questions concerning the passage to be discussed is characteristic of Cordovero’s method of textual exposition. Earlier examples of this methodology may be found in the writings of two fifteenth-century philosophers and Biblical exegetes, Isaac Abravanel and Isaac Arama. See Marc Saperstein, Jewish Preaching, 1200-1800: An Anthology
+¹³ The posing of questions concerning the passage to be discussed is characteristic of Cordovero’s method of textual exposition. Earlier examples of this methodology may be found in the writings of two fifteenth-century philosophers and Biblical exegetes, Isaac Abravanel and Isaac Arama. See Marc Saperstein, Jewish Preaching, 1200-1800: An Anthology (New Haven: Yale University Press, 1989), p. 75.
 
 
 ###### Ohr Ne'erav, PART I 1:16
@@ -382,10 +382,10 @@ footnotes:
 ונודע היות נהר סוד וא״ו ומשך וא״ו, ונודע שהתפארת שהוא הוא״ו השפע מסתלק ממנו ולא כל כך, ולכן לא שייך ביה יובש ממש אלא חורב, שיש בו לחות קצת אבל לא מים, וביסוד שהוא למטה שם שייך יובש, וזהו שאמר, ונהר יחרב – מצד התפארת, ויבש – מצד היסוד:
 
 
-It is known that “river” signifies the mystery and continuity of *vav*.²⁰ is the third letter of the Tetragrammaton, the four-letter Name of God (*Yod Heh Vav Heh*). It is sefirotically identified with Tiferet. It is also known that [in this manner] emanation is removed from [the sefirah] Tiferet,²¹ which is [identified with] *vav,* though [it is] not completely [removed]. Thus [Tiferet] does not experience an absolute dryness but rather one in which there still remains some moisture, though no water. In [the sefirah] Yesod,²² which is below [Tiferet], there may be [absolute] dryness. That is why [the passage] states *the river dries up*—from the perspective of Tiferet—*and is parched*—from the perspective of Yesod.
+It is known that “river” signifies the mystery and continuity of *vav*.²⁰ It is also known that [in this manner] emanation is removed from [the sefirah] Tiferet,²¹ which is [identified with] *vav,* though [it is] not completely [removed]. Thus [Tiferet] does not experience an absolute dryness but rather one in which there still remains some moisture, though no water. In [the sefirah] Yesod,²² which is below [Tiferet], there may be [absolute] dryness. That is why [the passage] states *the river dries up*—from the perspective of Tiferet—*and is parched*—from the perspective of Yesod.
 
 footnotes:
-²⁰ Vav
+²⁰ Vav is the third letter of the Tetragrammaton, the four-letter Name of God (Yod Heh Vav Heh). It is sefirotically identified with Tiferet.
 ²¹ Tiferet emerges in Kabbalistic literature as central in the sefirotic system. Its union with Malkhut is crucial to the sustained emanation of divine energy to create and maintain the universe.
 ²² Yesod’s position in Kabbalistic literature is essentially that of a conduit for emanation between Tiferet and Malkhut.
 
@@ -413,10 +413,10 @@ footnotes:
 או ירצה תאר יבש, והיינו ויהי יוסף יפה תאר, ויפה מראה "ברא" היינו הת״ת, שהוא ברא עלאה, וכדפירש הרשב״י פעמים רבות. "אלהים" מלכות. ואז בהיות היובש הזה, "את השמים ואת הארץ" דהיינו היחוד, צווחין יחודא ואין קול ואין עונה כאשר נבאר בס״ד, והיינו והארץ דהיינו נהר וים יחרב ויבש, וזהו "היתה תהו ובהו" כאשר נבאר:
 
 
-Alternatively it is possible that [the word *br’syt* can be rearranged] as *t’r ybs* (“dry form”) as in [the verse] *Joseph was well formed* [*t’r*] *and handsome* (Gen. 39:6). *Created* [in the verse would thus] refer to Tiferet, which “created” on high.²⁵ p. 217. And, as Rabbi Simeon bar Yoḥai explained many times, ‘Elohim signifies Malkhut. Therefore heaven and earth,²⁶ experiencing this dryness, together cry out the unification [of the Shema] and *there is no voice in response,* as we will explain with God’s help. Thus [returning to the verse] *and the earth,* which refers to *the river and the sea will be dry and parched, was formless and void,* as we will explain.
+Alternatively it is possible that [the word *br’syt* can be rearranged] as *t’r ybs* (“dry form”) as in [the verse] *Joseph was well formed* [*t’r*] *and handsome* (Gen. 39:6). *Created* [in the verse would thus] refer to Tiferet, which “created” on high.²⁵ And, as Rabbi Simeon bar Yoḥai explained many times, ‘Elohim signifies Malkhut. Therefore heaven and earth,²⁶ experiencing this dryness, together cry out the unification [of the Shema] and *there is no voice in response,* as we will explain with God’s help. Thus [returning to the verse] *and the earth,* which refers to *the river and the sea will be dry and parched, was formless and void,* as we will explain.
 
 footnotes:
-²⁵ From the union of Tiferet and Malkhut, all souls are created. Cf. Matt, Zohar,
+²⁵ From the union of Tiferet and Malkhut, all souls are created. Cf. Matt, Zohar, p. 217.
 ²⁶ Tiferet and Malkhut.
 
 
@@ -442,10 +442,10 @@ footnotes:
 ועם כל זה לא קשיא, כי חוטא אחד יאבד טובה הרבה. והנה דקדק באמרו "שמע ישראל" דהיינו ת״ת ומלכות את השמים ואת הארץ, והיינו ייחודא ממש, והכוונה, כי אפילו יבאו ליחד שלכאורה הוא תיקון הפרוד, עם כל זה אי אפשר לתקן, כל שכן בתפילה. וזהו שדקדק באמרו, את השמים ואת הארץ דהיינו יחודא, ועם כל זה ואין קול דהיינו קב״ה, ואין עונה דהיינו שכינתיה. וזהו שאמר, "והארץ היתה תהו ובהו", והארץ – קב״ה ושכינתיה, היתה – תהו ובהו, דהיינו יחרב ויבש. ומפני שזה דוחק גדול לומר כי אפילו שיבואו לתקן וליחד לא יתקנו, הכריח הענין מן הכתוב באמרו אז יקראנני וכו׳‎ , משמע שממש קראן שמע ישראל, דקראן להו לגבייהו ולא אענה ח״ו.
 
 
-If [you were to say] that all this is no problem, seeing that one sinner can destroy much good, nonetheless [the passage] carefully stated *Hear, O Israel,* referring to Tiferet and Malkhut. *Heaven and earth* indicates an actual unification. Thus the passage would mean that even if they came to perform a unification,²⁸ “[I do this] for the sake of the unification of the Holy One, blessed be He, and His Shekhinah.” In an early Kabbalistic text, the spiritual intention of the Shema prayer specifically refers to the unification of the ten sefirot. See Idel, *Kabbalah,* p. 55. Cf. nn. 12 and 19 above. [an action] which seemingly rectifies the [sefirotic] separation, this [rectification] is nonetheless impossible to accomplish, particularly through prayer. This is why *heaven and earth* was specifically mentioned, for it signifies unification. Despite this there is *no voice,* referring to the Holy One, blessed be He,²⁹ and *no answer,* referring to His Shekhinah.³⁰ This is why [Scripture] states, *The earth was formless and void. The earth*—the Holy One, blessed be He, and His Shekhinah—*was formless and void,* or, in other words, *dry and parched*. Since it might seem farfetched to say that they would not succeed if they come to effect a reparation and unification, he proved the matter from the verse, *Then they will call upon Me [and I will not answer]*. This indicates that they actually recited *Hear, O Israel,* calling upon them, [Tiferet and Malkhut, to unify,] and [the result was that] *I will not answer—God* forbid.
+If [you were to say] that all this is no problem, seeing that one sinner can destroy much good, nonetheless [the passage] carefully stated *Hear, O Israel,* referring to Tiferet and Malkhut. *Heaven and earth* indicates an actual unification. Thus the passage would mean that even if they came to perform a unification,²⁸ [an action] which seemingly rectifies the [sefirotic] separation, this [rectification] is nonetheless impossible to accomplish, particularly through prayer. This is why *heaven and earth* was specifically mentioned, for it signifies unification. Despite this there is *no voice,* referring to the Holy One, blessed be He,²⁹ and *no answer,* referring to His Shekhinah.³⁰ This is why [Scripture] states, *The earth was formless and void. The earth*—the Holy One, blessed be He, and His Shekhinah—*was formless and void,* or, in other words, *dry and parched*. Since it might seem farfetched to say that they would not succeed if they come to effect a reparation and unification, he proved the matter from the verse, *Then they will call upon Me [and I will not answer]*. This indicates that they actually recited *Hear, O Israel,* calling upon them, [Tiferet and Malkhut, to unify,] and [the result was that] *I will not answer—God* forbid.
 
 footnotes:
-²⁸ The purpose of prayer for the Kabbalists is to achieve the unification of Tiferet and Malkhut so as to ensure an unimpeded flow of divine emanation. To this day, many Jews preface the recitation of blessings with the phrase le-shem yiḥud kudsha brikh hu u-shekhintei
+²⁸ The purpose of prayer for the Kabbalists is to achieve the unification of Tiferet and Malkhut so as to ensure an unimpeded flow of divine emanation. To this day, many Jews preface the recitation of blessings with the phrase le-shem yiḥud kudsha brikh hu u-shekhintei “[I do this] for the sake of the unification of the Holy One, blessed be He, and His Shekhinah.” In an early Kabbalistic text, the spiritual intention of the Shema prayer specifically refers to the unification of the ten sefirot. See Idel, Kabbalah, p. 55. Cf. nn. 12 and 19 above.
 ²⁹ Tiferet.
 ³⁰ Malkhut.
 
@@ -472,10 +472,10 @@ footnotes:
 דלעיל מניה כתיב (משלי א, כ) חכמות בחוץ וכו׳‎, דהיינו סודות הנעלמים בתורתינו הקדושה. והיא אומרת, "עד מתי פתים תאהבו פתי", ירצה, אתם נמשכים אחר הפשט, ואתם מפתים את עצמכם בפתיות, ותאהבון פתי זה חלק שהם מאמינים בתורה שאין בה אלא פשט. "ולצים לצון" וכו׳‎ זה כגון מנשה וכו׳‎ שהיה דורש וכו׳‎ (סנהדרין צט).
 
 
-The preceding verse states, *Wisdom [cries out] in the streets* (Prov. 1:20). This verse refers to the recondite secrets of our holy Torah. [Wisdom] states, *How long will you simple ones love simplicity?* (Prov. 1:22). In other words, you who follow after the simple meaning³². This refers to the simple, literal meaning of a given text. deceive yourselves with your love of simplicity—the part of the Torah you do believe in—which contains nothing beyond the simple meaning. *And scoffers [be eager] to scoff*. This has reference to [King] Manasseh [son of Hezekiah], who would expound [difficult *haggadot* and say, “Did Moses have only to write *The sister of Lotan was Timna* (Gen. 36:22)]?”³³
+The preceding verse states, *Wisdom [cries out] in the streets* (Prov. 1:20). This verse refers to the recondite secrets of our holy Torah. [Wisdom] states, *How long will you simple ones love simplicity?* (Prov. 1:22). In other words, you who follow after the simple meaning³² deceive yourselves with your love of simplicity—the part of the Torah you do believe in—which contains nothing beyond the simple meaning. *And scoffers [be eager] to scoff*. This has reference to [King] Manasseh [son of Hezekiah], who would expound [difficult *haggadot* and say, “Did Moses have only to write *The sister of Lotan was Timna* (Gen. 36:22)]?”³³
 
 footnotes:
-³² Peshat
+³² Peshat. This refers to the simple, literal meaning of a given text.
 ³³ Sanhedrin 99b.
 
 
@@ -517,13 +517,13 @@ footnotes:
 ווי ליה טב ליה דלא אברי, אחר שפוגם למעלה: ולא יוליף וכו׳‎, כי מה שלומד התורה שבכתב ותורה שבעל פה הוא אוחז בת״ת ובמלכות, ומסלק מהם סוד י״ה, הרי ממש בעסק תורתו מפסיד ומפריד, והתורה אליו עבירה. ובלי ספק עליו נאמר, (תהלים נ, טז) ולרשע אמר אלהים וגו׳‎: דאתחשיב ליה וכו׳‎, הענין כי יש תהו ובהו טוב, ותהו ובהו בקליפה. תהו היינו חכמה, שהוא דבר תוהא מקום תמיהה. בהו, דבר המלביש את התהו, דהיינו הבינה. והנה, על ידי שתים אלו בטול התהו והבהו שהם הקליפות, ולכן כל מי שמסלק שתי מדות אלו ומשליט אלו החיצונות, זה ודאי כאלו חזר עלמא לתהו ובהו, כי העולם שבו משכן תהו ובהו דקוב״ה זה מסלקן ומשליט החיצונות, הרי העולם מתלבש בקליפה שהיא התהו והבהו הקודם. וזה שאמר, "והארץ היתה תהו ובהו" כי אין שפע התהו ובהו העליון, כדפירשתי.
 
 
-“Woe to him. It were better for him had he never been created,” since he has caused harm on high, “and had never taught,” for through his “study” of the written and oral Torah he takes Tiferet and Malkhut and removes from them the mystery of *yod* and *heh*. Thus in his very Torah study he causes loss and division, so that the study becomes a sin. It is doubtless concerning him that [the verse] states, *And to the wicked God says* (Ps. 50:16), for it is considered as if he [had returned the world to *formlessness and void*]. In truth there *exists formlessness and void* [on the side of] good and *formlessness and void* of the *kelipah*.³⁸ is the Kabbalistic term for the forces of evil, which are organized in a “counter-sefirotic” system of their own. *“*Formlessness” (*tohu*) signifies [the sefirah] Ḥokhmah, which is a place of astonishment (*toheh*). “Void” (*bohu*) is that which clothes the formlessness. It signifies [the sefirah] Binah.³⁹ By means of these [two sefirot] the *formlessness and void* of the *kelipah* are nullified. Thus everyone who removes these two [sefirotic] qualities and causes the “outer ones” to prevail can surely [be considered] as if [he had caused] the world to return to *formlessness and void*. He removes the world which is the dwelling place of the *formlessness and void*⁴⁰ of the Holy One, blessed be He, and causes the “outer ones”⁴¹. to rule. Thus the world is clothed in the *kelipah,* which constitutes the primordial *formlessness and void*. This is why [Scripture] states, *And the earth was formless and void,* for there was no emanation from the supernal *formlessness and void,* as I have explained.
+“Woe to him. It were better for him had he never been created,” since he has caused harm on high, “and had never taught,” for through his “study” of the written and oral Torah he takes Tiferet and Malkhut and removes from them the mystery of *yod* and *heh*. Thus in his very Torah study he causes loss and division, so that the study becomes a sin. It is doubtless concerning him that [the verse] states, *And to the wicked God says* (Ps. 50:16), for it is considered as if he [had returned the world to *formlessness and void*]. In truth there *exists formlessness and void* [on the side of] good and *formlessness and void* of the *kelipah*.³⁸ *“*Formlessness” (*tohu*) signifies [the sefirah] Ḥokhmah, which is a place of astonishment (*toheh*). “Void” (*bohu*) is that which clothes the formlessness. It signifies [the sefirah] Binah.³⁹ By means of these [two sefirot] the *formlessness and void* of the *kelipah* are nullified. Thus everyone who removes these two [sefirotic] qualities and causes the “outer ones” to prevail can surely [be considered] as if [he had caused] the world to return to *formlessness and void*. He removes the world which is the dwelling place of the *formlessness and void*⁴⁰ of the Holy One, blessed be He, and causes the “outer ones”⁴¹ to rule. Thus the world is clothed in the *kelipah,* which constitutes the primordial *formlessness and void*. This is why [Scripture] states, *And the earth was formless and void,* for there was no emanation from the supernal *formlessness and void,* as I have explained.
 
 footnotes:
-³⁸ Kelipah
+³⁸ Kelipah is the Kabbalistic term for the forces of evil, which are organized in a “counter-sefirotic” system of their own.
 ³⁹ Binah is the “mother” of the seven “lower” sefirot.
 ⁴⁰ I.e., Ḥokhmah and Binah.
-⁴¹ I.e., the kelipah
+⁴¹ I.e., the kelipah.
 
 
 ###### Ohr Ne'erav, PART I 1:38
@@ -534,13 +534,13 @@ footnotes:
 הנה פגם זה הוא בסוד י״ה, דהיינו חכמה וקבלה שהוא מסלק. "וגרים עניות" היינו במקום העושר הנשפע מהתפארת, שהוא סוד הנהר הנזכר לעילא, "ואורך גלות" היינו סוד אזלו מים מני ים. "ושכינתא אזלא בגלותא", והענין כמו שפירש רבי שמעון בן יוחאי ע״ה במקום אחר, כי סוד והארץ היתה תהו ובהו היינו אחר שנחרב הבית הראשון ושני, ויאמר אלהים יהי אור זהו סוד הגאולה העתידה, ופירשתי עניינו בספר אור יקר בחלק א׳‎ בשער א׳‎,
 
 
-This defect, therefore, is the mystery of *yod heh,*⁴² which refers to wisdom and Kabbalah.⁴³ This he removes, causing “poverty” in place of the “riches” emanating from Tiferet, which is the mystery of the river mentioned previously. “Length of exile” is the mystery of the “waters” left the “sea” [signifying that] the Shekhinah left for exile.⁴⁴ This was explained by Rabbi Simeon bar Yoḥai, peace upon him, in another place. [He stated] that the mystery of *the earth was formless and void* [refers to the period] after the destruction of the First and Second Temples. *And God said, “Let there be light*” (Gen. 1:3)—this [refers] to the mystery of the future redemption. I dealt with this matter in my book, *Or Yakar*.⁴⁵ vol. 1 (Jerusalem, 1965), pt. I, sec. 1. The relevant passage is Zohar I, 25b.
+This defect, therefore, is the mystery of *yod heh,*⁴² which refers to wisdom and Kabbalah.⁴³ This he removes, causing “poverty” in place of the “riches” emanating from Tiferet, which is the mystery of the river mentioned previously. “Length of exile” is the mystery of the “waters” left the “sea” [signifying that] the Shekhinah left for exile.⁴⁴ This was explained by Rabbi Simeon bar Yoḥai, peace upon him, in another place. [He stated] that the mystery of *the earth was formless and void* [refers to the period] after the destruction of the First and Second Temples. *And God said, “Let there be light*” (Gen. 1:3)—this [refers] to the mystery of the future redemption. I dealt with this matter in my book, *Or Yakar*.⁴⁵
 
 footnotes:
 ⁴² The first two letters of the Tetragrammaton. Cf. n. 18 above.
 ⁴³ Ḥokhmah and Binah. Cf. n. 33 above.
 ⁴⁴ See n. 23 above.
-⁴⁵ Moses Cordovero, Or Yakar,
+⁴⁵ Moses Cordovero, Or Yakar, vol. 1 (Jerusalem, 1965), pt. I, sec. 1. The relevant passage is Zohar I, 25b.
 
 
 ###### Ohr Ne'erav, PART I 1:39
@@ -835,10 +835,10 @@ footnotes:
 חכימין דאינון עבדוי דמלכא עלאה, אנון דקיימו בטורא דסיני, לא מסתכלין אלא בנשמתא,
 
 
-The wise, who worship the Most High King, those who stood at Mount Sinai,⁴ Jews, whether alive at the time or not, participated in the revelation at Sinai. See Shemot Rabbah 28:6. The Zohar III, 179b, states: “One who strives to study Torah—it is as if he stood all the day on Mount Sinai and received the Torah.” The implication of the Zohar’s statement is that no one is truly worthy to be called a Jew unless he knows Kabbalah. look only at the soul,⁵ which is the most essential thing of all.
+The wise, who worship the Most High King, those who stood at Mount Sinai,⁴ look only at the soul,⁵ which is the most essential thing of all.
 
 footnotes:
-⁴ According to rabbinic tradition, all
+⁴ According to rabbinic tradition, all Jews, whether alive at the time or not, participated in the revelation at Sinai. See Shemot Rabbah 28:6. The Zohar III, 179b, states: “One who strives to study Torah—it is as if he stood all the day on Mount Sinai and received the Torah.” The implication of the Zohar’s statement is that no one is truly worthy to be called a Jew unless he knows Kabbalah.
 ⁵ This refers to Kabbalah.
 
 
@@ -1054,12 +1054,12 @@ Now, brethren, explain to me how a person who has never beheld the soul [of the 
 וה׳‎ הוא אלהים חיים ומלך עולם, דן את הדין ומזכה את הזכאי ומחייב את החייב, ונותן לאיש כדרכו, ואין לנו להכחיש דברי חז״ל במדרש משלי, ששואלים לאדם צפית במרכבה, צפית בשעור קומה שלו וכו׳‎, והעתק לשונו הנה יכבד עלינו הענין. ועוד באר הענין הזה הרשב״י ע״ה בזהר בפרשה הנ״ל דף קמ״ט ע״ש:
 
 
-The Lord, the living God and eternal King, sits in judgment to clear the innocent and declare the culprit guilty. *He apportions to man according to his ways* (Jer. 17:10). The words of our sages, their memory be a blessing, cannot be denied. [They stated] in Midrash Mishlei:⁹ (Jerusalem, 1968), p. 16. The relevant section of the midrash reads as follows: “One comes [to divine judgment] who has studied Talmud. The Holy One, blessed be He, says to him: My son, since you have occupied yourself in Talmud, have you gazed upon the *Merkavah?* Have you looked … upon My Throne of Glory?… What is the measurement of My palm? What is the measurement of the toes of My feet?” For Cordovero, the importance of this particular midrash is that it implies that Talmudic learning is not in itself sufficient. Cf. Burton Visotsky, *Midrash Mishle* (New York, 1990), p. 84. “They ask a man [on the Day of Judgment], ‘Have you gazed upon the *Merkavah*?¹⁰ Have you beheld my *Shi’ur Koma?*”¹¹) in the literature of early Jewish mysticism. See Scholem, *Kabbalah,* pp. 16-18; M. S. Cohen, *The Shiur Qomah* (Lanham, Md.: University Press of America, 1983); P. Schaefer, *Synopse zur Hekhalot Literatur* (Tuebingen, 1981); Yosef Dan, *Ha-Mistikah ha-’Ivrit ha-Kedumah* (Tel-Aviv: Misrad ha-Bittaḥon, 1989). Copying this [entire] passage would be too cumbersome. Rabbi Simeon bar Yoḥai, peace upon him, also dealt with this matter in the Zohar, same section, page 149.¹² Read it there.
+The Lord, the living God and eternal King, sits in judgment to clear the innocent and declare the culprit guilty. *He apportions to man according to his ways* (Jer. 17:10). The words of our sages, their memory be a blessing, cannot be denied. [They stated] in Midrash Mishlei:⁹ “They ask a man [on the Day of Judgment], ‘Have you gazed upon the *Merkavah*?¹⁰ Have you beheld my *Shi’ur Koma?*”¹¹ Copying this [entire] passage would be too cumbersome. Rabbi Simeon bar Yoḥai, peace upon him, also dealt with this matter in the Zohar, same section, page 149.¹² Read it there.
 
 footnotes:
-⁹ Midrash Shoḥer Tov ‘al Mishlei
+⁹ Midrash Shoḥer Tov ‘al Mishlei (Jerusalem, 1968), p. 16. The relevant section of the midrash reads as follows: “One comes [to divine judgment] who has studied Talmud. The Holy One, blessed be He, says to him: My son, since you have occupied yourself in Talmud, have you gazed upon the Merkavah? Have you looked … upon My Throne of Glory?… What is the measurement of My palm? What is the measurement of the toes of My feet?” For Cordovero, the importance of this particular midrash is that it implies that Talmudic learning is not in itself sufficient. Cf. Burton Visotsky, Midrash Mishle (New York, 1990), p. 84.
 ¹⁰ The divine vehicle described in Ezekiel 1. In rabbinic literature, the term came to refer to esoteric doctrine. See Mishnah, Ḥagigah 3:1.
-¹¹ Literally “Measurement of the Body.” It refers to the fantastic measurements ascribed to the body of the divine “Glory” (kavod
+¹¹ Literally “Measurement of the Body.” It refers to the fantastic measurements ascribed to the body of the divine “Glory” (kavod) in the literature of early Jewish mysticism. See Scholem, Kabbalah, pp. 16-18; M. S. Cohen, The Shiur Qomah (Lanham, Md.: University Press of America, 1983); P. Schaefer, Synopse zur Hekhalot Literatur (Tuebingen, 1981); Yosef Dan, Ha-Mistikah ha-’Ivrit ha-Kedumah (Tel-Aviv: Misrad ha-Bittaḥon, 1989).
 ¹² Zohar III, 149: “He who says that this story of the Torah comes to indicate [the significance] of that story alone, let his spirit deflate! For if this were so, it would not be the lofty Torah, the Torah of truth.”
 
 
@@ -1099,11 +1099,11 @@ footnotes:
 ויש מי שידמה שצריך להקדים אליו חכמת התכונה, ושאר הדעות המניעות אותו מן הדרך הישר, וכן יקדש עצמו ויורה היתר לעצמו, כי עדיין לא נתמלא כריסו לחם ובשר מהגמרא, עד שהעני הזה כל ימיו לא יספיקוהו ללמוד קצת ממנו, כל שכן שימלא בטנו כדי שיאכל מהחכמה הזאת על השבע, ובזה העני נפטר לבית עולמו באין חכמה: ויש עוד כמה בחינות יפלו תחת סוגי שני אלו שבארנו.
 
 
-There are also those who imagine that before pursuing [Kabbalah], they must first master the science of astronomy.³ 1.34, states that prior to commencing the study of the “divine science,” one must first have trained in logic, mathematics, and the natural sciences. In his “Epistle Dedicatory” to the *Guide,* Maimonides spoke specifically of astronomy as one of the sciences preparing the reader to understand the secrets of the Torah. Cf. Harry A. Wolfson, *Studies in the History of Philosophy and Religion,* vol. 1 (Cambridge, Mass., 1973), pp. 516-517. They have other notions which keep them from [following] the straight path. They sanctimoniously give themselves the excuse that their bellies are not yet full of the bread and meat of the Gemara.⁴ Hilkhot Yesodei ha-Torah 4:13. For these poor people, their entire lives will not be sufficient to learn even a bit of [Gemara], let alone to fill their bellies so that they could partake of this science and be sated. Thus the poor people go to their eternal rest bereft of wisdom. There are a number of other cases which fall under these two categories which we have dealt with.
+There are also those who imagine that before pursuing [Kabbalah], they must first master the science of astronomy.³ They have other notions which keep them from [following] the straight path. They sanctimoniously give themselves the excuse that their bellies are not yet full of the bread and meat of the Gemara.⁴ For these poor people, their entire lives will not be sufficient to learn even a bit of [Gemara], let alone to fill their bellies so that they could partake of this science and be sated. Thus the poor people go to their eternal rest bereft of wisdom. There are a number of other cases which fall under these two categories which we have dealt with.
 
 footnotes:
-³ Maimonides, in Guide of the Perplexed
-⁴ Cf. Maimonides, Mishneh Torah,
+³ Maimonides, in Guide of the Perplexed 1.34, states that prior to commencing the study of the “divine science,” one must first have trained in logic, mathematics, and the natural sciences. In his “Epistle Dedicatory” to the Guide, Maimonides spoke specifically of astronomy as one of the sciences preparing the reader to understand the secrets of the Torah. Cf. Harry A. Wolfson, Studies in the History of Philosophy and Religion, vol. 1 (Cambridge, Mass., 1973), pp. 516-517.
+⁴ Cf. Maimonides, Mishneh Torah, Hilkhot Yesodei ha-Torah 4:13.
 
 
 ###### Ohr Ne'erav, PART I 3:4
@@ -1139,11 +1139,11 @@ Similarly, King David, peace upon him, stated, *You, God, are my portion, I have
 ויש כת שלישית שיתרחקו מן החכמה הזאת, לאמרם כי קרוב אדם לטעות בדברים אלה, ואפשר לבא לידי חטא וליפול באחד מן הטעיות הנוגעים במקום גבוה. והנה הכת הזאת כונתם רצויה ומעשיהם אינם רצויים. הן אמת צדקו באמרם כי קרוב האדם אל הטעות בדברים הנעלמים, אבל עם כל זה לא יאשם, וכן פירשו רבותינו ז״ל בספר הבהיר (אות ס״ח) וזו לשונו,
 
 
-There is a third group which shuns this science on the grounds that man is liable to err in such matters and possibly come to sin, falling into one of the errors which appertain to this lofty area. The intentions of this group are certainly good. However their actions are not acceptable.¹ 1.Ha-Levi begins his work with a description of a dream of the king of the Khazars in which an angel informs him that his way of thinking is indeed pleasing to the Creator but not his way of acting. They are indeed correct when they say that man is liable to err in these recondite matters. Nonetheless, [even if one does err] he will not incur sin. This was explained by our sages, their memory be a blessing, in the Book *Bahir*.² chap. 68.
+There is a third group which shuns this science on the grounds that man is liable to err in such matters and possibly come to sin, falling into one of the errors which appertain to this lofty area. The intentions of this group are certainly good. However their actions are not acceptable.¹ They are indeed correct when they say that man is liable to err in these recondite matters. Nonetheless, [even if one does err] he will not incur sin. This was explained by our sages, their memory be a blessing, in the Book *Bahir*.²
 
 footnotes:
-¹ Cf. Judah ha-Levi, Kuzari
-² Bahir,
+¹ Cf. Judah ha-Levi, Kuzari 1.Ha-Levi begins his work with a description of a dream of the king of the Khazars in which an angel informs him that his way of thinking is indeed pleasing to the Creator but not his way of acting.
+² Bahir, chap. 68.
 
 
 ###### Ohr Ne'erav, PART I 4:2
@@ -1363,10 +1363,10 @@ footnotes:
 לזה פירש אלא כל המפנה לבו וכו׳‎, ירצה, כי אין הכונה מפנה לבו מעסקי העולם הזה המדומה ח״ו, שאם כן פשיטא שיש שכר לעובד אלהים על לא עבדו, והעוסק במרכבה עובד אלהים והעוסק בענייני העוה״ז לא עבדו,
 
 
-For this reason, [Rabbi Reḥumai] explained, “Now everyone who removes himself …” The intention is not that he removes himself from the concerns of this illusory world, for it is clear that there is a greater reward for one who serves God than [for] one who does not serve Him. One who is occupied with the [Account of the] Chariot is serving God; one who is occupied with affairs of this world has not served Him.⁸ 3.51. There Maimonides justifies the system of commandments as a whole by stating that they train a person to occupy himself with God rather than with things of this world.
+For this reason, [Rabbi Reḥumai] explained, “Now everyone who removes himself …” The intention is not that he removes himself from the concerns of this illusory world, for it is clear that there is a greater reward for one who serves God than [for] one who does not serve Him. One who is occupied with the [Account of the] Chariot is serving God; one who is occupied with affairs of this world has not served Him.⁸
 
 footnotes:
-⁸ Cf. Maimonides, Guide of the Perplexed
+⁸ Cf. Maimonides, Guide of the Perplexed 3.51. There Maimonides justifies the system of commandments as a whole by stating that they train a person to occupy himself with God rather than with things of this world.
 
 
 ###### Ohr Ne'erav, PART I 4:21
@@ -1414,10 +1414,10 @@ Thus if we were to say that “prayer” retains its [plain] meaning, it would b
 אלא השתא דפירש תפלה וכו׳‎ כדפירשנו מאי שגיונות מאי משמעותא, ותירץ דהיינו הך כדכתיב באהבתה תשגה תמיד, איזהו חלק תורה שיש בה בהכרח שגיאה הוי אימא זו מרכבה, כמה דאת אמר באהבתה תשגה תמיד, ופירושו באהבת התורה תשגה.
 
 
-However, now that he has explicated *a prayer,* as we have explained concerning the meaning of *shigeonot,* his answer is that it is the same case as in the verse, *With her love you will continually be infatuated*. If this refers to a portion of the Torah which necessarily [leads to] error, I would say that it must be the [Account of the] Chariot, so that one might say *With her love you will continually err,*¹¹ in the sense of “error” and not “infatuation.” meaning that because of love of the Torah you will err.
+However, now that he has explicated *a prayer,* as we have explained concerning the meaning of *shigeonot,* his answer is that it is the same case as in the verse, *With her love you will continually be infatuated*. If this refers to a portion of the Torah which necessarily [leads to] error, I would say that it must be the [Account of the] Chariot, so that one might say *With her love you will continually err,*¹¹ meaning that because of love of the Torah you will err.
 
 footnotes:
-¹¹ This reinterpretation of Prov. 5:19 understands the word tishgeh
+¹¹ This reinterpretation of Prov. 5:19 understands the word tishgeh in the sense of “error” and not “infatuation.”
 
 
 ###### Ohr Ne'erav, PART I 4:25
@@ -1439,10 +1439,10 @@ footnotes:
 ואל תשיבני מאלישע מכמה טעמי, חדא מינות שאני, כי ח״ו אש היא עד אבדון תאכל. שנית, שכבר פירשו חוץ מאלישע אחר שמכיר את קונו וכו׳‎ (חגיגה טו.):
 
 
-Do not [attempt] to refute me [with the case of] Elisha [ben Avuya].¹², “the Other One.” In Tosefta, Ḥagigah 2:3, his heresy is traced to the fact that he was one of four rabbis who entered *Pardes* (understood as the study of esoteric lore), out of which only R. Akiva emerged unscathed. There are several reasons why [this case is] not [relevant]. First of all, there we are dealing with heresy, God forbid. *It is a fire which consumes down to Abaddon* (Job 31:12). Secondly, he has already explained [that it has to be other] than Elisha “the Other One” in that [in this case the one who “errs”] recognizes his master …
+Do not [attempt] to refute me [with the case of] Elisha [ben Avuya].¹² There are several reasons why [this case is] not [relevant]. First of all, there we are dealing with heresy, God forbid. *It is a fire which consumes down to Abaddon* (Job 31:12). Secondly, he has already explained [that it has to be other] than Elisha “the Other One” in that [in this case the one who “errs”] recognizes his master …
 
 footnotes:
-¹² Elisha ben Avuya was a rabbinic sage and the teacher of R. Meir. According to several rabbinic sources, he became a heretic and was referred to as Aḥer
+¹² Elisha ben Avuya was a rabbinic sage and the teacher of R. Meir. According to several rabbinic sources, he became a heretic and was referred to as Aḥer, “the Other One.” In Tosefta, Ḥagigah 2:3, his heresy is traced to the fact that he was one of four rabbis who entered Pardes (understood as the study of esoteric lore), out of which only R. Akiva emerged unscathed.
 
 
 ###### Ohr Ne'erav, PART I 4:27
@@ -1453,11 +1453,11 @@ footnotes:
 ויש במאמר הזה לי דרך אחרת פירשתי קצתו בפירוש רעיא מהימנא, דהתם תנינן דתהלה במלכות, ובתקונים אמר, תפלה במלכות גבי בעשרה מיני תלים דאתמר ספר תלים, ולא פליגי, דתהלה ותפלה במלכות, והיא על שתי בחינות, כשהאדם צריך להתפלל על צרתו וצרכו נקראת תפלה מפני שהיא המכנסת תפלתן של ישראל למעלה, והיא ההתפלה כדפירשתי שם ובכמה דוכתי: וכשנעשה לאדם נס וצריך לומר הלל אז היא תהלה, בסוד הנס שהוא מהיסוד המיחדה עם הת״ת הנקראת הלל, ומשם היא נקראת תהלה, והוא מלשון אור, שנא׳‎ (איוב כט, ג) בהלו נרו עלי ראשי, שהיא מביאה החיים לאדם על ידי הנס שהוא היסוד מעץ החיים שהוא התפארת, שהוא יונק החיים מהבינה הנקראת תהלה גם כן שהיא ארץ החיים, וממנה החיים מכח החכמה, כאמרו, החכמה תחיה בעליה:
 
 
-My way of explaining this passage is different. Some of it I have dealt with in the commentary on *Ra’ya Mehemna,* where it is taught that “psalm” (*tehillah*) refers to Malkhut.¹³ In the *Tikkunim* it states that “prayer” refers to Malkhut with reference to the ten types of praise of which the Book of Psalms is composed.¹⁴ 2b. Cf. Zohar I, 23b. Cf. also n. 4 above. There is no contradiction [here] since “psalm” and “prayer” refer to Malkhut in its two aspects. When one prays out of distress and need, then [Malkhut] is called “prayer,” since [in this instance] she bears the prayers of Israel on high. That is the essence of “prayer,” as is explained in that place and elsewhere. When a miracle is wrought for a man and he feels a need to say words of praise, then [Malkhut] is a “psalm” in the mystery of the miracle, which stems from Yesod [and] which brings her to union with Tiferet, which is called “praise” (*hallel*). Hence she is called “psalm” (*tehillah*), from the word “light,” as it is written, *When his lamp shone* (*be-hillo*) *upon my head* (Job 29:3). For she brings life to man through the miracle which is Yesod [stemming from] the “Tree of Life,” which is Tiferet, which [in turn] derives life from Binah, which is [also] called “psalm.” [Binah] is also [called] the *land of the living* (Ps. 142:6). Life [comes] from [Binah] through the force of Ḥokhmah, as it is written, *Wisdom* (*ḥokhmah*) *will give life to him who possesses it* (Eccles. 7:12).
+My way of explaining this passage is different. Some of it I have dealt with in the commentary on *Ra’ya Mehemna,* where it is taught that “psalm” (*tehillah*) refers to Malkhut.¹³ In the *Tikkunim* it states that “prayer” refers to Malkhut with reference to the ten types of praise of which the Book of Psalms is composed.¹⁴ There is no contradiction [here] since “psalm” and “prayer” refer to Malkhut in its two aspects. When one prays out of distress and need, then [Malkhut] is called “prayer,” since [in this instance] she bears the prayers of Israel on high. That is the essence of “prayer,” as is explained in that place and elsewhere. When a miracle is wrought for a man and he feels a need to say words of praise, then [Malkhut] is a “psalm” in the mystery of the miracle, which stems from Yesod [and] which brings her to union with Tiferet, which is called “praise” (*hallel*). Hence she is called “psalm” (*tehillah*), from the word “light,” as it is written, *When his lamp shone* (*be-hillo*) *upon my head* (Job 29:3). For she brings life to man through the miracle which is Yesod [stemming from] the “Tree of Life,” which is Tiferet, which [in turn] derives life from Binah, which is [also] called “psalm.” [Binah] is also [called] the *land of the living* (Ps. 142:6). Life [comes] from [Binah] through the force of Ḥokhmah, as it is written, *Wisdom* (*ḥokhmah*) *will give life to him who possesses it* (Eccles. 7:12).
 
 footnotes:
 ¹³ Zohar III, 227b. Cf. also III, 101a.
-¹⁴ Tikkunei Zohar,
+¹⁴ Tikkunei Zohar, 2b. Cf. Zohar I, 23b. Cf. also n. 4 above.
 
 
 ###### Ohr Ne'erav, PART I 4:28
@@ -1493,10 +1493,10 @@ Thus [the passage] states: “It should rather state, *a psalm,*” as [Habakkuk
 והענין, כי המתפללים הם על שני דרכים, האחד על דרך עבדים המשמשים את הרב על מנת לקבל פרס, והיינו שתפלתן על דרך הפשט בהנאותם מן העולם הזה, ולאלו היא תפלה למטה לבקש מאל אכלם. אמנם יש בנים שכל כוונתם בתפלתם ליחד המלכות עם התפארת, דהיינו סוד תהלה כדפירשתי לסלקה אל סוד ההלל, והיינו שמניחים בתפלתם עניני העולם הזה ועוסקים במעשה מרכבה, דהיינו סוד יאהדונה״י שיחוד קודשא ב״ה בשכינתיה נקרא מעשה מרכבה, והיינו תהלה:
 
 
-The significance of this [passage] is that there are two ways to approach prayer. The first [way] is that of “slaves who serve their master in order to receive a reward” (Avot 1:3). Thus their prayer [is meant] according to the literal meaning with regard to their enjoyment [of the pleasures] of this world. To such [worshippers], prayer [consists] of asking God for their sustenance in the lower [world]. However, there are children [of God] whose entire purpose in prayer is to unify Malkhut with Tiferet. This is the mystery of “psalm” which he interpreted as partaking of the mystery of “praise” (*hallel*). Thus, through their prayer they abandon the matters of this world and occupy themselves with the Account of the Chariot, which is the mystery [of the divine name] *Y’HDOVNHY*.¹⁶ (New Haven, 1988), pp. 96-123. Concerning this particular divine name, see Mark Verman, “The Development of *Yihudim* in Spanish Kabbalah,” *Jerusalem Studies in Jewish Thought* 8 (1989): 25-42. For the union of the Holy One, blessed be He, and His Shekhinah is termed the Account of the Chariot, which is [equivalent to] “psalm.”
+The significance of this [passage] is that there are two ways to approach prayer. The first [way] is that of “slaves who serve their master in order to receive a reward” (Avot 1:3). Thus their prayer [is meant] according to the literal meaning with regard to their enjoyment [of the pleasures] of this world. To such [worshippers], prayer [consists] of asking God for their sustenance in the lower [world]. However, there are children [of God] whose entire purpose in prayer is to unify Malkhut with Tiferet. This is the mystery of “psalm” which he interpreted as partaking of the mystery of “praise” (*hallel*). Thus, through their prayer they abandon the matters of this world and occupy themselves with the Account of the Chariot, which is the mystery [of the divine name] *Y’HDOVNHY*.¹⁶ For the union of the Holy One, blessed be He, and His Shekhinah is termed the Account of the Chariot, which is [equivalent to] “psalm.”
 
 footnotes:
-¹⁶ This is a combination of the two divine names, YHVH and ADoNaY. On the Kabbalistic use of divine names, see Moshe Idel, Kabbalah: New Perspectives
+¹⁶ This is a combination of the two divine names, YHVH and ADoNaY. On the Kabbalistic use of divine names, see Moshe Idel, Kabbalah: New Perspectives (New Haven, 1988), pp. 96-123. Concerning this particular divine name, see Mark Verman, “The Development of Yihudim in Spanish Kabbalah,” Jerusalem Studies in Jewish Thought 8 (1989): 25-42.
 
 
 ###### Ohr Ne'erav, PART I 4:31
@@ -1518,10 +1518,10 @@ footnotes:
 ובספר הבהיר עוד זה לשונו,
 
 
-This is also found in the Book *Bahir*.¹⁷ chap. 150. Cf. Gittin 43a.
+This is also found in the Book *Bahir*.¹⁷
 
 footnotes:
-¹⁷ Bahir,
+¹⁷ Bahir, chap. 150. Cf. Gittin 43a.
 
 
 ###### Ohr Ne'erav, PART I 4:33
@@ -2187,14 +2187,14 @@ We learn from this passage that even if the harm [caused by] error is great, it 
 מה שאין כן אילן סרק שאינו עושה פירות, והטעם, כי הקליפה אינה עושה פירות, וכן זה שלומד בטעות ושגיאה הנה מזה חוייב לנטות הלמוד ההוא אחר החצונים, ואינו עושה פירות כחיצונים ממש. וכן הם סביב הנחל, כי הנחל הוא היסוד מקום הרזים, כי או״ר ר״ז אקרי והכי סליק, והיינו אור הנגנז לצדיקים, והיינו סוד ה׳‎ ליריאיו ובריתו, והיינו יסוד סוד יה. והכלל, כי סבב הנחל הזה שהיא קליפה דקה, שעליה נאמר "ונגה לו סביב", והיינו ערלה שאינה נכרתת אלא היא בפריעה כמבואר, והוא סיוע וגדר וכסות אל האילן העושה פירות, ולכן ערבי נחל הם סביב לנחל ושם נהנים. וכן אלו הטועים כיוצא בזה הם עושים אילנות שם, וקב״ה חדי בהו שסוף סוף תועלת ונוי אל הנחל היות בו ערבים כזה והם נאגדים בלולב.
 
 
-This is not the case with the barren tree, which does not bear fruit. The reason is that the *kelipah*² (lit. “shell”) refers to those demonic forces which both stand in opposition to the sefirotic realm of holiness and derive their life-energy from it. does not bear fruit. Thus [also] one who studies mistakenly necessarily inclines that study after the “outside” ones. Like the “outside” ones, he bears no fruit. They also surround the stream. The “stream” is Yesod, the locus of mysteries,³ 27 (1987): 189-215, esp. pp. 205-215; idem, “Circumcision and the Divine Name,” *Jewish Quarterly Review* 78 (1987): 77-112, esp. 100-101, 103-106. for “light” (*‘or*) is [the numeric equivalent of] “mystery” (*raz*) This “light,” which is stored away for the righteous,⁴ departs, [for] *the secret of the Lord is to those who fear Him and His covenant* (Ps. 25:14). [*Covenant*] is Yesod, the secret of [the divine name] Yah.⁵ In sum, [these] surround this stream [and] constitute a thin covering (*kelipah*), about which is written, *a brightness was round about it* (Ezek. 1:4). This constitutes the foreskin, which had been split and pulled down but not cut off, as has been explained.⁶) of the mucous membrane. Without both operations, a Jewish circumcision is considered incomplete. The “brightness” is a reference to the *kelipah* called *nogah* (“brightness”), which occupies an intermediate position between the realms of the sefirot and the *kelipah*. It constitutes an aid, border, and covering for the tree that bears fruit. Thus the *willows of the stream* surround the stream, and there they benefit. Just so, those who err [in their study] form trees there in which the Holy One, blessed be He, rejoices, for ultimately these willows are useful and beautify the stream. They are bound together in the lulav.⁷
+This is not the case with the barren tree, which does not bear fruit. The reason is that the *kelipah*² does not bear fruit. Thus [also] one who studies mistakenly necessarily inclines that study after the “outside” ones. Like the “outside” ones, he bears no fruit. They also surround the stream. The “stream” is Yesod, the locus of mysteries,³ for “light” (*‘or*) is [the numeric equivalent of] “mystery” (*raz*) This “light,” which is stored away for the righteous,⁴ departs, [for] *the secret of the Lord is to those who fear Him and His covenant* (Ps. 25:14). [*Covenant*] is Yesod, the secret of [the divine name] Yah.⁵ In sum, [these] surround this stream [and] constitute a thin covering (*kelipah*), about which is written, *a brightness was round about it* (Ezek. 1:4). This constitutes the foreskin, which had been split and pulled down but not cut off, as has been explained.⁶ It constitutes an aid, border, and covering for the tree that bears fruit. Thus the *willows of the stream* surround the stream, and there they benefit. Just so, those who err [in their study] form trees there in which the Holy One, blessed be He, rejoices, for ultimately these willows are useful and beautify the stream. They are bound together in the lulav.⁷
 
 footnotes:
-² The kelipah
-³ On the sefirah Yesod as “locus of mysteries,” see Elliot Wolfson, “Circumcision, Vision of God and Textual Interpretation: From Midrashic Trope to Mystical Symbol”, History of Religions
+² The kelipah (lit. “shell”) refers to those demonic forces which both stand in opposition to the sefirotic realm of holiness and derive their life-energy from it.
+³ On the sefirah Yesod as “locus of mysteries,” see Elliot Wolfson, “Circumcision, Vision of God and Textual Interpretation: From Midrashic Trope to Mystical Symbol”, History of Religions 27 (1987): 189-215, esp. pp. 205-215; idem, “Circumcision and the Divine Name,” Jewish Quarterly Review 78 (1987): 77-112, esp. 100-101, 103-106.
 ⁴ Cf. Zohar I, 31b-32a; II, 148b-149a.
 ⁵ See Wolfson, “Circumcision and the Divine Name.”
-⁶ In a ritual circumcision, there are two parts to the operation, the removal of the foreskin and the tearing (periah
+⁶ In a ritual circumcision, there are two parts to the operation, the removal of the foreskin and the tearing (periah) of the mucous membrane. Without both operations, a Jewish circumcision is considered incomplete. The “brightness” is a reference to the kelipah called nogah (“brightness”), which occupies an intermediate position between the realms of the sefirot and the kelipah.
 ⁷ On the festival of Sukkot, the prayer ritual utilizes “four species”—the etrog (citron), lulav (palm branch), hadas (myrtle), and ‘aravah (willow). The willow was considered the least important of the four, but nonetheless was needed for the set to be complete. See Lev. 23:40.
 
 
@@ -2264,11 +2264,11 @@ footnotes:
 הא׳‎, שלא ראו אור הפלפול מימיהם ולא נגה אורו עליהם וקלקלו השורה, ואחזו להם דרך הנמשל בחכמה הזו עד שקרובים לטעות לדמות להם גשמות בדברים העליונים: וקרה להם ענין זה מפני שלא שמשו כל צרכם ונמשכו אחר פשוטי המאמרים, וחשבו להם כי הדברים אינם על דרך משל ולא ירדו לעומק הסברא, עד שזה גרם שרבים מהמעיינים הראויים אליה רחקו עצמם ממנה ופרקו עולה, למאסם הדרך שאחזו בה העוסקים האלה ומצאו משל בפיהם כי אין החכמה הזאת צריכה פלפול וקושיות, ולהם סוגרו בעדם שער ההבנה והלכו בחשך:
 
 
-1. Never in their lives have they seen the light of *pilpul*.² a methodology of Talmud study which sought to resolve difficulties and contradictions in the text, real or apparent, through the use of conceptual and casuistic analysis. On *pilpul* as practiced in Cordovero’s era, see Chaim Zalman Dimitrovsky, “On the Pilpulistic Method” [Hebrew], *Salo Wittmayer Baron Jubilee Volume* (Jerusalem, 1974), Hebrew sec., pp. 111-182. They have deviated from the [straight] path and have taken up the way of the nonallegorical understanding of this science until they are nigh to the error of imagining physicality in heavenly beings.³ Hilkhot Yesodei ha-Torah, chaps. 1-2. This [error] has befallen them because they have not been sufficiently prepared [by their studies] and have [thus] followed the plain meaning of statements, thinking that they were not allegories. They did not get to the bottom of the matter. This has caused many students who are worthy [of studying Kabbalah] to distance themselves from it and overthrow its yoke, despising the way taken by these devotees. The slogan in the mouth [of this group] is that this science has no need of *pilpul* and questions. Thus they have closed the gates of understanding for themselves and walk in darkness.
+1. Never in their lives have they seen the light of *pilpul*.² They have deviated from the [straight] path and have taken up the way of the nonallegorical understanding of this science until they are nigh to the error of imagining physicality in heavenly beings.³ This [error] has befallen them because they have not been sufficiently prepared [by their studies] and have [thus] followed the plain meaning of statements, thinking that they were not allegories. They did not get to the bottom of the matter. This has caused many students who are worthy [of studying Kabbalah] to distance themselves from it and overthrow its yoke, despising the way taken by these devotees. The slogan in the mouth [of this group] is that this science has no need of *pilpul* and questions. Thus they have closed the gates of understanding for themselves and walk in darkness.
 
 footnotes:
-² Pilpul is
-³ On this issue, see Maimonides, Mishneh Torah,
+² Pilpul is a methodology of Talmud study which sought to resolve difficulties and contradictions in the text, real or apparent, through the use of conceptual and casuistic analysis. On pilpul as practiced in Cordovero’s era, see Chaim Zalman Dimitrovsky, “On the Pilpulistic Method” [Hebrew], Salo Wittmayer Baron Jubilee Volume (Jerusalem, 1974), Hebrew sec., pp. 111-182.
+³ On this issue, see Maimonides, Mishneh Torah, Hilkhot Yesodei ha-Torah, chaps. 1-2.
 
 
 ###### Ohr Ne'erav, PART I 6:4
@@ -2279,10 +2279,10 @@ footnotes:
 הב׳‎, כי מפורסם בתקונים (ת״ז בהקדמה א) היות סדר המדרגות בחכמת תורתנו הקדושה מארי מקרא, ואחרי כן מארי משנה, ואחרי כן מארי קבלה, והם עלה להם אל מארי קבלה בלי סולם ודרך המעלות.
 
 
-2. It is well known from the *Tikkunim* that the order of progress in the science of our holy Torah is to master Scripture, then to master Mishnah, and then to master Kabbalah.⁴ introduction, lb. [Nonetheless, this group] has [seemingly] advanced to the mastery of Kabbalah without [previously having mastered] the ladder and the way of [progressive] steps.
+2. It is well known from the *Tikkunim* that the order of progress in the science of our holy Torah is to master Scripture, then to master Mishnah, and then to master Kabbalah.⁴ [Nonetheless, this group] has [seemingly] advanced to the mastery of Kabbalah without [previously having mastered] the ladder and the way of [progressive] steps.
 
 footnotes:
-⁴ Tikkunei Zohar,
+⁴ Tikkunei Zohar, introduction, lb.
 
 
 ###### Ohr Ne'erav, PART I 6:5
@@ -2351,10 +2351,10 @@ Let them be bound, let them be made dumb, let them be silenced.
 יתפרכן יתחרשן היך מה דאת אמר או מי ישום אלם או חרש, ואומר והנה אנחנו מאלמים אלומים בתוך השדה,
 
 
-Let them be bound: [As] it states, *Behold, we were binding sheaves in the field* (Gen. 37:7).⁶ (Jerusalem: Wahrman, 1965), vol. 1, p. 3. Let them be made dumb: This is as you might say, *who makes a man dumb or deaf* (Exod. 4:11).
+Let them be bound: [As] it states, *Behold, we were binding sheaves in the field* (Gen. 37:7).⁶ Let them be made dumb: This is as you might say, *who makes a man dumb or deaf* (Exod. 4:11).
 
 footnotes:
-⁶ In Cordovero’s citation, this verse was not in its proper order. I have restored the text according to J. Theodor and Ch. Albeck, Midrash Bereshit Rabbah
+⁶ In Cordovero’s citation, this verse was not in its proper order. I have restored the text according to J. Theodor and Ch. Albeck, Midrash Bereshit Rabbah (Jerusalem: Wahrman, 1965), vol. 1, p. 3.
 
 
 ###### Ohr Ne'erav, PART I 6:11
@@ -2486,10 +2486,10 @@ What is written afterwards?
 ולא לבוזין את מוראך" עכ״ל:
 
 
-[To them] and not to those who despise Your majesty.⁷ (Constantinople, 5272 [1512]), which Cordovero apparently used.
+[To them] and not to those who despise Your majesty.⁷
 
 footnotes:
-⁷ The last sentence is not contained in the standard edition of Bereshit Rabbah. It is to be found, however, in the editio princeps
+⁷ The last sentence is not contained in the standard edition of Bereshit Rabbah. It is to be found, however, in the editio princeps (Constantinople, 5272 [1512]), which Cordovero apparently used.
 
 
 ###### Ohr Ne'erav, PART I 6:23
@@ -2511,10 +2511,10 @@ Now [this passage] specifically deals with this group which exchanges its glory 
 והכת הרצויה, הם אותם האוחזים להם דרך הישר, שיש להם חלק במקרא וחלק בגמרא והוראותיה שהם אצלינו כמשנה, וחלק בחכמה זו, ולומדים אותה לשמה ליכנס בסודותיה לדעת את קונם, להשיג המעלה הנפלאת בהשגה האמתית בידיעת התורה, ולהתפלל לפני קונם ליחד במצותיו קב״ה ושכינתיה, והיא העבודה הרצויה לפני בורא כל. ובזה ידעתי נאמנה כי ילך לבטח דרכו וכי ישכב לא יפחד, ונאמן בעל מלאכתו להודיעו מה שלא קדמהו זולתו בתורה האלהית, כי כל נשמה יש לה חלק מיוחד בתורה, לא היה אדם שהשיג את כלה בלי שיור זולתי משה רבינו ע״ה, וגם (תנחומא מסעי ד׳‎) הודיעו הקדוש ברוך הוא בכללותיה ופרטותיהם בשם חכמי הדעות ותלמידיהם העתידים לדרוש אותה, אליעזר בני אומר עגלה בת שנתה
 
 
-The worthy group consists of those who take the straight path and have a portion [in the mastery] of Scripture, a portion in Gemara and its laws, which we consider to be Mishnah, and a portion of this science [of Kabbalah].⁸ Hilkhot Talmud Torah 1:11-12. They study it for its own sake in order to enter into its mysteries, to know their Master, and to achieve a wondrous level in the true acquisition of knowledge of the Torah. [They also study it in order] to pray before their Master and to unify, through their [performance of] His commandments, the Holy One, blessed be He, and His Shekhinah.⁹ This is the preferred [method of] worshipping the Creator of all. I know truly that [such a person] will go on his way with security. When he lies down, he will not fear, for his Master will faithfully inform him [of matters] in the divine Torah that none who preceded him had attained. For each soul has a special portion in the Torah. There is no man who attained a limitless [knowledge] of all of it with the exception of Moses our rabbi, peace upon him. Moreover, the Holy One, blessed be He, did not inform even him [of the entire Torah] in its generalities and specifics [and] in the name of the sages [holding various] opinions and of their students who were to expound it, as, for example, “*Eleazar, my son, says, a yearling calf*.”¹⁰
+The worthy group consists of those who take the straight path and have a portion [in the mastery] of Scripture, a portion in Gemara and its laws, which we consider to be Mishnah, and a portion of this science [of Kabbalah].⁸ They study it for its own sake in order to enter into its mysteries, to know their Master, and to achieve a wondrous level in the true acquisition of knowledge of the Torah. [They also study it in order] to pray before their Master and to unify, through their [performance of] His commandments, the Holy One, blessed be He, and His Shekhinah.⁹ This is the preferred [method of] worshipping the Creator of all. I know truly that [such a person] will go on his way with security. When he lies down, he will not fear, for his Master will faithfully inform him [of matters] in the divine Torah that none who preceded him had attained. For each soul has a special portion in the Torah. There is no man who attained a limitless [knowledge] of all of it with the exception of Moses our rabbi, peace upon him. Moreover, the Holy One, blessed be He, did not inform even him [of the entire Torah] in its generalities and specifics [and] in the name of the sages [holding various] opinions and of their students who were to expound it, as, for example, “*Eleazar, my son, says, a yearling calf*.”¹⁰
 
 footnotes:
-⁸ On the tripartite division of study, see Maimonides, Misbneh Torah,
+⁸ On the tripartite division of study, see Maimonides, Misbneh Torah, Hilkhot Talmud Torah 1:11-12.
 ⁹ This is a reference to the union of the sefirot Tiferet and Malkhut, which is a central image in Kabbalah.
 ¹⁰ Cf. Mishnah, Parah 1:1. In the Mishnah, the text reads “Rabbi Eleazar said” and not “Eleazar, my son, says.”
 
@@ -2580,11 +2580,11 @@ The foundation of foundations and the pillar of the sciences is to know that the
 עכ״ל לכוונותינו. ואין ספק היות כונת הרב כי בכלל המצוה הזו הוא להשיג סדר הנמצאים ממנו כפי השגת האדם. וראיה לדבר זה אריכות לשונו בביאור הענין כל שני הפרקים, וכן כלל בלשונו הקצר באמרו לידע שיש שם מצוי ראשון והוא ממציא כל הנמצאים, ירצה, כי בכלל מצוה זו צריך לידע גם כן סדר המצאת הנמצאים. וכן דייק לישנא דקרא, אנכי ה׳‎ אלהיך, ירצה גם כן צריך שתשיג ממני ה׳‎ עד אלהיך, פירוש, עד ההשגחה בך, שהוא מראש הנמצאים עד מציאות האדם השפל. ובזה אין ספק כי איך אפשר לפרש מלת לידע היות הכונה להאמין מציאות האלהות, שאם כן הוה ליה למימר מצות עשה להאמין שיש שם אלוה, ולא אמר כן אלא לידע שיש וכו׳‎, משמע שצריך ידיעה ממש והשגת האלהות כפי כח דעת האנושי: וכן אמר הכתוב (ד״ה א׳‎ כח ט׳‎), "דע את אלהי אביך ועבדהו", הורה כי לעבוד כראוי צריך ידיעה בו, והיינו ידיעת ספירותיו והנהגתו בהם וייחודו בהם, והיינו העבודה הנכונה יחוד קוב״ה ושכינתיה, וזהו שדקדק "ועבדהו" פירוש, ועבד- ה״ו דהיינו קוב״ה ושכינתיה,
 
 
-We need cite no farther. There can be no doubt that the intention of Rabbi [Moses] was to include in this commandment [the command] to understand the order of being [stemming] from Him [as far as] human understanding [can comprehend]. This can be proven from the length of his explanation of this matter, [which encompasses] two entire paragraphs.¹ Hilkhot Yesodei ha-Torah 2:2, 12. Cf. *Guide of the Perplexed,* introduction and 3.28. It is also included in his brief statement. When he said, “to know that there exists a First Cause which brought into being all that exists,” [he indicated that] one needs to know as well the order of the bringing of the existents into being. He also specified the scriptural verse *I am the Lord your God,* meaning, “you must ascertain concerning Me, the Lord, [that I am] your God.” This refers to Providence, which [extends] from the highest beings to the creation of lowly man. There is no doubt about this, for how is it possible to understand the word *to know* [except to assert] that it indicates belief in the existence of God? This being so, he should have stated, “[It is] a positive commandment to believe that God exists.” [However,] he did not state this, but rather [utilized the wording] *to know that there exists*. Evidently, [then, this commandment] requires the acquisition of actual knowledge concerning God according to the power of the human intellect. Thus Scripture states, *Know the God of your father and serve Him* (I Chron. 28:9). [This verse] teaches that in order to serve [God] properly one needs [to acquire] knowledge concerning Him—that is, knowledge of His sefirot, His conduct with them, and His unification with them.² [Hebrew] (Jerusalem: Mossad Bialik, 1986), chap. 2. That is proper worship, [which causes] the unification of the Holy One, blessed be He, and His Shekhinah. That is why [the verse] specifies *and serve him* (*va-’avadahu*), which signifies *and serve hu* [i.e., *heh vav,* indicating] the Holy One, blessed be He, and His Shekhinah.
+We need cite no farther. There can be no doubt that the intention of Rabbi [Moses] was to include in this commandment [the command] to understand the order of being [stemming] from Him [as far as] human understanding [can comprehend]. This can be proven from the length of his explanation of this matter, [which encompasses] two entire paragraphs.¹ It is also included in his brief statement. When he said, “to know that there exists a First Cause which brought into being all that exists,” [he indicated that] one needs to know as well the order of the bringing of the existents into being. He also specified the scriptural verse *I am the Lord your God,* meaning, “you must ascertain concerning Me, the Lord, [that I am] your God.” This refers to Providence, which [extends] from the highest beings to the creation of lowly man. There is no doubt about this, for how is it possible to understand the word *to know* [except to assert] that it indicates belief in the existence of God? This being so, he should have stated, “[It is] a positive commandment to believe that God exists.” [However,] he did not state this, but rather [utilized the wording] *to know that there exists*. Evidently, [then, this commandment] requires the acquisition of actual knowledge concerning God according to the power of the human intellect. Thus Scripture states, *Know the God of your father and serve Him* (I Chron. 28:9). [This verse] teaches that in order to serve [God] properly one needs [to acquire] knowledge concerning Him—that is, knowledge of His sefirot, His conduct with them, and His unification with them.² That is proper worship, [which causes] the unification of the Holy One, blessed be He, and His Shekhinah. That is why [the verse] specifies *and serve him* (*va-’avadahu*), which signifies *and serve hu* [i.e., *heh vav,* indicating] the Holy One, blessed be He, and His Shekhinah.
 
 footnotes:
-¹ Maimonides, Mishneh Torah,
-² The nature of God’s relationship with the sefirot was the subject of debate among Kabbalists. Was God co-extensive with the sefirot, or did they constitute instruments which He utilized? In his analysis of this problem, Cordovero tended to hedge his bets somewhat. See Yosef Ben-Shlomo, The Mystical Theology of Moses Cordovero
+¹ Maimonides, Mishneh Torah, Hilkhot Yesodei ha-Torah 2:2, 12. Cf. Guide of the Perplexed, introduction and 3.28.
+² The nature of God’s relationship with the sefirot was the subject of debate among Kabbalists. Was God co-extensive with the sefirot, or did they constitute instruments which He utilized? In his analysis of this problem, Cordovero tended to hedge his bets somewhat. See Yosef Ben-Shlomo, The Mystical Theology of Moses Cordovero [Hebrew] (Jerusalem: Mossad Bialik, 1986), chap. 2.
 
 
 ###### Ohr Ne'erav, PART II 1:4
@@ -2634,11 +2634,11 @@ Now these reparations [cannot come about] except through the persistent study of
 וקרוב לדבר זה כוונת הקודמים אלא שלא דרכו סדר הנהגתו בספירות אלא בגלגלים כפי ידיעתם: וכן פירש הרמב״ם עצמו בפרק הנזכר ואמר,
 
 
-The intent of our [non-Kabbalist] predecessors is [partially] correct and near to this subject, except that they did not take the path of the sefirot [but rather dealt with God’s] providence over the spheres according to their understanding.⁵ 1.16, stated that “In matters metaphysical, oftentimes the true masters of Cabala will be found to agree with the philosophers.” Cited in Harry A. Wolfson, *The Philosophy of Spinoza* (Cambridge, Mass.: Harvard University Press, 1934), vol. 1, p. 17. Rabbi Moses ben Maimon himself stated this in the previously mentioned chapter.⁶ Hilkhot Yesodei ha-Torah 1:5.
+The intent of our [non-Kabbalist] predecessors is [partially] correct and near to this subject, except that they did not take the path of the sefirot [but rather dealt with God’s] providence over the spheres according to their understanding.⁵ Rabbi Moses ben Maimon himself stated this in the previously mentioned chapter.⁶
 
 footnotes:
-⁵ Cordovero, in Elimah Rabbati
-⁶ Maimonides, Mishneh Torah,
+⁵ Cordovero, in Elimah Rabbati 1.16, stated that “In matters metaphysical, oftentimes the true masters of Cabala will be found to agree with the philosophers.” Cited in Harry A. Wolfson, The Philosophy of Spinoza (Cambridge, Mass.: Harvard University Press, 1934), vol. 1, p. 17.
+⁶ Maimonides, Mishneh Torah, Hilkhot Yesodei ha-Torah 1:5.
 
 
 ###### Ohr Ne'erav, PART II 1:8
@@ -2682,10 +2682,10 @@ Beside this there are other commandments which cannot be properly fulfilled with
 והנה העני חושב כי האלוה הוא זקן כאמרו (דניאל ז׳‎), "ועתיק יומין יתיב", ויש בו שערות לבנות מרוב זקנותו כדכתיב שער רישיה כעמר נקי, והוא יושב על כסא נפלא של עץ מתנוצץ לכמה נצוצות כדכתיב כורסייא שביבין די נור, ומראהו כאש כדכתיב כי ה׳‎ אלהיך אש אוכלה וגו׳‎, וכיוצא בזה מן הדמיונות שהפתי חושב בדעתו עד שיגשים האלוה והוא נופל באחד מן הפחתים המאבדים האמונה ולא יוסיף יראתו אלא כפי דמיונו:
 
 
-The poor man thinks that God is an old man, as it is written, *the ancient of days sits,* that he has white hair because of His great age, as it is written, *the hair of his head like pure wool*; and [that] He sits on a marvelous throne of fire which gives off flashes, as it is written, *His throne was fiery flames* (Dan. 7:9). [He thinks that] His appearance is similar to fire, as it is written, *For the Lord your God is a consuming* *fire* (Deut. 4:24, 9:3). There are other, similar fantasies which the fool believes in his mind, so that he anthropomorphizes God and [thus] falls into one of the traps which destroy [one’s] faith. His fear [of God] increases only on account of his imagination.¹ Hilkhot Yesodei ha-Torah 1:9; idem, *Guide of the Perplexed* 2.13 ff.
+The poor man thinks that God is an old man, as it is written, *the ancient of days sits,* that he has white hair because of His great age, as it is written, *the hair of his head like pure wool*; and [that] He sits on a marvelous throne of fire which gives off flashes, as it is written, *His throne was fiery flames* (Dan. 7:9). [He thinks that] His appearance is similar to fire, as it is written, *For the Lord your God is a consuming* *fire* (Deut. 4:24, 9:3). There are other, similar fantasies which the fool believes in his mind, so that he anthropomorphizes God and [thus] falls into one of the traps which destroy [one’s] faith. His fear [of God] increases only on account of his imagination.¹
 
 footnotes:
-¹ Cf. Maimonides, Mishneh Torah,
+¹ Cf. Maimonides, Mishneh Torah, Hilkhot Yesodei ha-Torah 1:9; idem, Guide of the Perplexed 2.13 ff.
 
 
 ###### Ohr Ne'erav, PART II 2:3
@@ -2696,11 +2696,11 @@ footnotes:
 אבל המשכיל החכם ידע אחדותו והיותו משולל מגדרי הגוף ולא יתייחסו אליו חלילה וחס, ואפילו אחד ממשרתיו הקטנים לא יתיחסו אליהם ענינים אלו, כי הגלגל התשיעי אפיסת הגשם, וכן מזה יפלא וישתומם ויאמר וכי מי אני כגרגיר חרדל בתוך גלגל הירח, והוא כגרגיר חרדל בתוך הגלגל השני, וכן גלגל שני וכן מה שבתוכו בתוך גלגל שלישי, וכן כולם זה בתוך זה וכלם גרגיר חרדל בתוך שאר הרקיעים המתבארים בפרקי מעשה בראשית אשר לרבותינו ז״ל, וכלם כגרגר חרדל בתוך אותם הרקיעים המתבארים בפרקי מרכבה אשר לרבותינו ז״ל.
 
 
-In contradistinction [to this fool], the enlightened sage will know God’s unity and complete separation from bodily categories. He would not, God forbid, ascribe these to Him. He would not even ascribe such things to the least of His attendants, for the ninth sphere marks the cessation of corporeality. He would be amazed and astonished [at this fool] and say, “Who am I? I am as a mustard seed in relation to the sphere of the moon, and that is as a mustard seed in relation to the second sphere. This is also the relationship of the second sphere and all it contains in relation to the third sphere. This [is the relationship] of all of them—one inside the other—like a mustard seed in relation to the rest of the firmaments, as is explained in the chapters on the Account of Creation [composed] by our rabbis, their memory be a blessing.²; it is entirely likely that the reference here is to a genre of literature rather than a specific text. For a listing of works of this nature dealing with creation, such as *Baraita de-Ma’aseh Bereshit,* see Scholem, *Kabbalah,* p. 375. And all of these are like a mustard seed in relation to the firmaments described in the Chapters of the [Account of the] Chariot [composed] by our rabbis, their memory be a blessing.”³ is the medieval name for *Heikhalot Rabbati*. See Scholem, *Kabbalah,* p. 374. For an English translation of portions of this work, see David Blumenthal, *Understanding Jewish Mysticism* (New York: Ktav, 1978), vol. 1, pp. 56-90.
+In contradistinction [to this fool], the enlightened sage will know God’s unity and complete separation from bodily categories. He would not, God forbid, ascribe these to Him. He would not even ascribe such things to the least of His attendants, for the ninth sphere marks the cessation of corporeality. He would be amazed and astonished [at this fool] and say, “Who am I? I am as a mustard seed in relation to the sphere of the moon, and that is as a mustard seed in relation to the second sphere. This is also the relationship of the second sphere and all it contains in relation to the third sphere. This [is the relationship] of all of them—one inside the other—like a mustard seed in relation to the rest of the firmaments, as is explained in the chapters on the Account of Creation [composed] by our rabbis, their memory be a blessing.² And all of these are like a mustard seed in relation to the firmaments described in the Chapters of the [Account of the] Chariot [composed] by our rabbis, their memory be a blessing.”³
 
 footnotes:
-² I have not been able to identify a composition entitled Pirkei Ma’aseh Bereshit
-³ Pirkei Heikhalot
+² I have not been able to identify a composition entitled Pirkei Ma’aseh Bereshit; it is entirely likely that the reference here is to a genre of literature rather than a specific text. For a listing of works of this nature dealing with creation, such as Baraita de-Ma’aseh Bereshit, see Scholem, Kabbalah, p. 375.
+³ Pirkei Heikhalot is the medieval name for Heikhalot Rabbati. See Scholem, Kabbalah, p. 374. For an English translation of portions of this work, see David Blumenthal, Understanding Jewish Mysticism (New York: Ktav, 1978), vol. 1, pp. 56-90.
 
 
 ###### Ohr Ne'erav, PART II 2:4
@@ -2711,10 +2711,10 @@ footnotes:
 ומשם יוסיף אומץ ביראתו וימציא עצמו שפל ואפל, ויאמר בלבו וכי מי אני לפני המשרתים האלה הגדולים אשר לבוראי, עד יפחד מרוממותו תכלית הפחד, ובזה יוסיף אהבה גדולה בנפשו וימות באחדותו. וגם נפשו לו לשלל בזכרו אומרו אהבתי אתכם אמר ה׳‎. והנה בזה ישלים מצות האהבה והיראה, ובלא זה לא יוכל להשלים עצמו במצות אלו. וכיוצא בהם פירשו בזהר פרשת בראשית (הקדמת הזהר ח״א דף י״א ע״ב):
 
 
-From this [realization], his fear [of God] will strengthen. He will feel himself to be lowly and obscure, and will say to himself, “Who am I before these great servants of my Creator?” Thus he will utterly fear [God’s] majesty. With this, great love [of God] will be added to his soul, and he will die in communion [with God].⁴ see Scholem, *Kabbalah,* pp. 174-176. Cf. Idel, *Kabbalah,* pp. 35 ff. His soul, too, will be negated when he remembers [God’s] statement: *I loved you, says the Lord* (Mal. 1:2). Thus he will perfect the commandment of love and fear [of God]. Without this, he will be unable to perfect himself [in the observance] of these commandments. In the Zohar, section Bereshit, similar things are explained.⁵
+From this [realization], his fear [of God] will strengthen. He will feel himself to be lowly and obscure, and will say to himself, “Who am I before these great servants of my Creator?” Thus he will utterly fear [God’s] majesty. With this, great love [of God] will be added to his soul, and he will die in communion [with God].⁴ His soul, too, will be negated when he remembers [God’s] statement: *I loved you, says the Lord* (Mal. 1:2). Thus he will perfect the commandment of love and fear [of God]. Without this, he will be unable to perfect himself [in the observance] of these commandments. In the Zohar, section Bereshit, similar things are explained.⁵
 
 footnotes:
-⁴ On devekut,
+⁴ On devekut, see Scholem, Kabbalah, pp. 174-176. Cf. Idel, Kabbalah, pp. 35 ff.
 ⁵ Cf. Zohar I, 11b-12a.
 
 
@@ -2757,10 +2757,10 @@ On the Manner and Time of Study
 ראיתי ענין זה מתחלק אל שלשה חלקים: האחד בהכנת עצמו להיותו ראוי ליכנס אל ההיכל הזה. והן אמת אין ראוי לכל הבא למלא את ידו, ללבוש את בגדי השרד לשרת בקדש יבא וילבש ח״ו, אלא ראוי ראשונה להפשיט מעליו קליפת הגאוה הגסה המונעת אותו מלהשיג האמת, ויכוין לבו לשמים כדי שלא יכשל, ולא ימנה חלקו מהכת החוטאת שספרנו בחלק א׳‎ בפרק ו׳‎:
 
 
-I have seen fit to divide this subject into three parts. The first concerns a person’s preparation in order to be worthy to enter the palace.¹ 3.51. For it is improper for anyone “who comes to fill his hands … and dress in the priestly vestments to serve in the place of holiness” [cf. Exod. 29:29] to come and dress himself, God forbid. On the contrary, it is fitting for him to first strip from himself the shell of gross pride which prevents him from attaining the truth. He should [then] direct his heart to heaven [to pray] that he should not fail and be counted among the sinners referred to in chapter 6 of part I.
+I have seen fit to divide this subject into three parts. The first concerns a person’s preparation in order to be worthy to enter the palace.¹ For it is improper for anyone “who comes to fill his hands … and dress in the priestly vestments to serve in the place of holiness” [cf. Exod. 29:29] to come and dress himself, God forbid. On the contrary, it is fitting for him to first strip from himself the shell of gross pride which prevents him from attaining the truth. He should [then] direct his heart to heaven [to pray] that he should not fail and be counted among the sinners referred to in chapter 6 of part I.
 
 footnotes:
-¹ Cf. Maimonides, Guide of the Perplexed
+¹ Cf. Maimonides, Guide of the Perplexed 3.51.
 
 
 ###### Ohr Ne'erav, PART III 1:3
@@ -2782,10 +2782,10 @@ Secondly, he must be accustomed to engaging in profound *pilpul* so that he migh
 שלישית ידבק עצמו למלא כריסו בדיני הגמרא ופירוש המצות על דרך הפשט בפירוש הרמב״ם ביד החזקה:
 
 
-Thirdly, he must apply himself to fill his belly with [the study of] the laws of the Gemara and the explanation of the commandments on the literal level in the work of Rabbi Moses ben Maimon, the *Yad*.² is to Maimonides’ *Mishneh Torah*. In his introduction to that work, Maimonides states that one of the reasons he wrote it was to allow Jews to fulfill their obligation of Torah study in a relatively short time so as to enable them to study philosophical issues. Cordovero here seems to take up this notion and transfer it to the study of Kabbalah.
+Thirdly, he must apply himself to fill his belly with [the study of] the laws of the Gemara and the explanation of the commandments on the literal level in the work of Rabbi Moses ben Maimon, the *Yad*.²
 
 footnotes:
-² The reference
+² The reference is to Maimonides’ Mishneh Torah. In his introduction to that work, Maimonides states that one of the reasons he wrote it was to allow Jews to fulfill their obligation of Torah study in a relatively short time so as to enable them to study philosophical issues. Cordovero here seems to take up this notion and transfer it to the study of Kabbalah.
 
 
 ###### Ohr Ne'erav, PART III 1:5
@@ -2796,10 +2796,10 @@ footnotes:
 רביעית ידריך עצמו גם במקרא הן רב הן מעט, כדי שיהיה שלם במקרא ומשנה ובידיעה נכונה ואל יכשל, ולא יהיה מהכת הטועה שפירשנו בפרק ו׳‎:
 
 
-Fourthly, he should also guide himself [in the study of] Scripture, whether [it be] much or little, in order to complete [his mastery of] Scripture, Mishnah, and correct knowledge.³ Hilkhot Talmud Torah 1:11-12. [Then] he will not fail and be [counted with] the erring group I discussed in [part I] chapter 6.
+Fourthly, he should also guide himself [in the study of] Scripture, whether [it be] much or little, in order to complete [his mastery of] Scripture, Mishnah, and correct knowledge.³ [Then] he will not fail and be [counted with] the erring group I discussed in [part I] chapter 6.
 
 footnotes:
-³ Cf. Mishneh Torah,
+³ Cf. Mishneh Torah, Hilkhot Talmud Torah 1:11-12.
 
 
 ###### Ohr Ne'erav, PART III 1:6
@@ -2849,11 +2849,11 @@ footnotes:
 עוד צריך להגיעו לפחות לשנת העשרים כדי שיגיע לפחות לחצי ימי הבינה, ואף אם יש שפירשו עד שיגיע האדם לשנת הארבעים אין דעתינו מסכמת בזה עמהם, והרבה עשו כדעתינו והצליחו.
 
 
-Also, [the student] has to have reached at least [his] twentieth year in order to have achieved at least half the age of “understanding.”⁶ Cordovero indicates that he himself was introduced to the study of Kabbalah at the age of twenty. Though some have stated [that this study should not be undertaken] until he reaches his fortieth year,⁷ 5 (1980): 1-20 (Hebrew pagination). we disagree. Many have acted in accordance with our opinion and succeeded.
+Also, [the student] has to have reached at least [his] twentieth year in order to have achieved at least half the age of “understanding.”⁶ Though some have stated [that this study should not be undertaken] until he reaches his fortieth year,⁷ we disagree. Many have acted in accordance with our opinion and succeeded.
 
 footnotes:
-⁶ In his introduction to Pardes Rimmonim,
-⁷ On the notion that Kabbalah study should not be commenced prior to the age of forty, see Moshe Idel, “On the History of the Interdiction Against the Study of Kabbalah Before the Age of Forty” [Hebrew], AJS Review
+⁶ In his introduction to Pardes Rimmonim, Cordovero indicates that he himself was introduced to the study of Kabbalah at the age of twenty.
+⁷ On the notion that Kabbalah study should not be commenced prior to the age of forty, see Moshe Idel, “On the History of the Interdiction Against the Study of Kabbalah Before the Age of Forty” [Hebrew], AJS Review 5 (1980): 1-20 (Hebrew pagination).
 
 
 ###### Ohr Ne'erav, PART III 1:10
@@ -2878,11 +2878,11 @@ footnotes:
 השלישי בזמן הראוי ללמוד. ודאי כי בכל יום נקל אל האדם ללמוד, אמנם הזמנים היותר מוכנים להשכיל בעומק הן בלילות ארוכות מחצות ואילך, או ביומא דשבתא דיומא גרים, וכן בערב שבת מחצות ואילך, ובימים טובים, ומה גם בעצרת כי זה נסיתי פעמים רבות ומצאתיו יום הצלחה דרך פלא, וביומי סוכות בסכה כי שם יש הצלחה גדולה. ושעות אלה הנזכרות הן מנוסות אצלי ודרך נסיון אני מדבר:
 
 
-The third [division] concerns the proper time for learning. It is certainly easy for a person to study throughout the day. However, the optimum time for gaining profound wisdom is the long night, from midnight on,⁹ (New York: Schocken, 1965), pp. 118-157, and Elliot Horowitz, “Coffee, Coffeehouses and the Nocturnal Rituals of Early Modern Jewry,” *AJS Review* 14 (1989): 17-46. or on the Sabbath day, which is [itself] a factor. Thus also the eve of the Sabbath commencing at noontime and on holidays, particularly on ‘Aẓeret.¹⁰. I have tried this many times and found it to be a marvelously successful day. Also, there is great success [in studying] on Sukkot in the sukkah. These times [I have] mentioned I have tried. I am speaking from experience.
+The third [division] concerns the proper time for learning. It is certainly easy for a person to study throughout the day. However, the optimum time for gaining profound wisdom is the long night, from midnight on,⁹ or on the Sabbath day, which is [itself] a factor. Thus also the eve of the Sabbath commencing at noontime and on holidays, particularly on ‘Aẓeret.¹⁰ I have tried this many times and found it to be a marvelously successful day. Also, there is great success [in studying] on Sukkot in the sukkah. These times [I have] mentioned I have tried. I am speaking from experience.
 
 footnotes:
-⁹ On the phenomenon of midnight prayer in Kabbalah, see among other texts, Zohar II, 195b-196b, 205a; III, 23a, 171b-172a, 302a. Cf. also Scholem, “Tradition and New Creation in the Ritual of the Kabbalists,” On the Kabbalah and Its Symbolism
-¹⁰ ‘Aẓeret refers to the festival of Shavuot. Cf. Mishnah, Rosh ha-Shanah 1:2, Ḥagigah 2:4. Cf. Yehuda Liebes, “Ha-Mashiaḥ shel ha-Zohar,” for a discussion of the Zoharic traditions concerning the preparation of the Shekhinah for her marriage with the Holy One, one of the bases of the custom of tikkun leyl shavuot
+⁹ On the phenomenon of midnight prayer in Kabbalah, see among other texts, Zohar II, 195b-196b, 205a; III, 23a, 171b-172a, 302a. Cf. also Scholem, “Tradition and New Creation in the Ritual of the Kabbalists,” On the Kabbalah and Its Symbolism (New York: Schocken, 1965), pp. 118-157, and Elliot Horowitz, “Coffee, Coffeehouses and the Nocturnal Rituals of Early Modern Jewry,” AJS Review 14 (1989): 17-46.
+¹⁰ ‘Aẓeret refers to the festival of Shavuot. Cf. Mishnah, Rosh ha-Shanah 1:2, Ḥagigah 2:4. Cf. Yehuda Liebes, “Ha-Mashiaḥ shel ha-Zohar,” for a discussion of the Zoharic traditions concerning the preparation of the Shekhinah for her marriage with the Holy One, one of the bases of the custom of tikkun leyl shavuot.
 
 
 ###### Ohr Ne'erav, PART III 2:1
@@ -2926,11 +2926,11 @@ Modesty is most important. [The student] should say, “Who am I? What is my lif
 וקרוב בעיני שצריך גם להצטרף אל שלש אלה הדאגה מזמן הנעורים הפגום, וגם החרטה מהפעולות החולפות שהם מסך קצת מבדיל. ובפירוש אמרו בספר התקונים כי העבירה קליפה אל השכל מהשכיל בנעלם, וכאשר תתעלם מן המשכיל ההלכה יעסוק במצות שהן מימין ואז ישיג הסוד, עד כאן כונתם במלות שונות. ומה שהורגלנו ולמדנו שם, כי בזמן שיקיים האדם מצוה או כיוצא לעסוק בנסתר אז מתגלה המסופק.
 
 
-I almost believe that one must add to these three [qualities] regret for one’s spoiled youth¹. and for the various activities which constitute a divisive barrier [to esoteric knowledge]. In the book of *Tikkunim* they stated explicitly that sin is a shell [which prevents] the intellect from comprehending the esoteric.². [Thus] when a halakhah escapes the enlightened [Kabbalist], he must occupy himself with the commandments, which are from the right [side],³ and then he will grasp the mystery. This is the essence of their statement. We have learned from this and are accustomed [to the practice] that when one fulfills a commandment and then goes to pursue the esoteric, that which had been difficult becomes revealed.
+I almost believe that one must add to these three [qualities] regret for one’s spoiled youth¹ and for the various activities which constitute a divisive barrier [to esoteric knowledge]. In the book of *Tikkunim* they stated explicitly that sin is a shell [which prevents] the intellect from comprehending the esoteric.² [Thus] when a halakhah escapes the enlightened [Kabbalist], he must occupy himself with the commandments, which are from the right [side],³ and then he will grasp the mystery. This is the essence of their statement. We have learned from this and are accustomed [to the practice] that when one fulfills a commandment and then goes to pursue the esoteric, that which had been difficult becomes revealed.
 
 footnotes:
-¹ Cordovero states this regret with regard to himself in his introduction to Pardes Rimmonim
-² Tikkunei Zohar
+¹ Cordovero states this regret with regard to himself in his introduction to Pardes Rimmonim.
+² Tikkunei Zohar.
 ³ The reference is to the “right side” of the sefirotic structure, which is the side of mercy and holiness.
 
 
@@ -2942,11 +2942,11 @@ footnotes:
 עוד יתמיד האדם בלב נשבר להתודות על העון ובודאי מועיל נגד הקליפה: ואל קצת הדברים מצאנו מבואר בפרשת נשא בריש האדרא זו לשונו,
 
 
-Also, a man should continually confess [his] sins with a broken heart. This certainly helps overcome the *kelipah*.⁴ We have found a discussion of some of these matters [in the Zohar,] section Naso at the beginning of the *‘Idra*⁵ see Yehuda Liebes, “Ha-Mashiaḥ shel ha-Zohar,” *The Messianic Idea in Jewish Thought* (Jerusalem, 1977), pp. 87-236. (Zohar III, 127b-128a).
+Also, a man should continually confess [his] sins with a broken heart. This certainly helps overcome the *kelipah*.⁴ We have found a discussion of some of these matters [in the Zohar,] section Naso at the beginning of the *‘Idra*⁵ (Zohar III, 127b-128a).
 
 footnotes:
 ⁴ A reference to the forces of evil.
-⁵ For an interesting analysis of the ‘Idra,
+⁵ For an interesting analysis of the ‘Idra, see Yehuda Liebes, “Ha-Mashiaḥ shel ha-Zohar,” The Messianic Idea in Jewish Thought (Jerusalem, 1977), pp. 87-236.
 
 
 ###### Ohr Ne'erav, PART III 2:6
@@ -3098,10 +3098,10 @@ Rabbi Simeon rejoiced and said: “*O Lord, I have heard your report and am afra
 והנה מתוך המאמר הזה מבואר כי צריך יראה גדולה אל החכמה הזאת, ומה גם בהיותו עוסק בשעור קומה, וגם צריך אהבה. ושמעתי כי הקדמונים היו נוהגים לישב על גבי קרקע כשהיו מלמדים חכמה זו לתלמידים כדי להכניעם ולאיימם, והכי מוכח בסודות הזקן ושעריו:
 
 
-From this passage it is clear that one requires great fear [of God to pursue] this science, particularly when one deals with the *shi’ur komah.⁹ lit. the “measurement of [God’s] body,” see Scholem, Kabbalah,* pp. 16-18. One also requires love [of God]. I have heard that the ancients used to sit upon the earth when teaching this science to students in order to make them [feel] humility and awe. This is proven in “The Secret of the Beard and Its Hair.”¹⁰
+From this passage it is clear that one requires great fear [of God to pursue] this science, particularly when one deals with the *shi’ur komah.⁹* One also requires love [of God]. I have heard that the ancients used to sit upon the earth when teaching this science to students in order to make them [feel] humility and awe. This is proven in “The Secret of the Beard and Its Hair.”¹⁰
 
 footnotes:
-⁹ On shi’ur komah,
+⁹ On shi’ur komah, lit. the “measurement of [God’s] body,” see Scholem, Kabbalah, pp. 16-18.
 ¹⁰ Zohar III, 59b.
 
 
@@ -3161,10 +3161,10 @@ footnotes:
 שלא ילמודו אלא ממי שנהג במדות הקודמות אלינו מריש ועד כען, לאפוקי כת הטועות או כת החוטאת שלא ילמד מהם, כי אני מבטיחו שלא ימצא בידם כלל, וקרוב הוא לבא אל הסכנה הרבה והיא סכנת האמונות הנשחתות, כאשר ראינו רבים טועים בדברים רבים, והיה סבת זה להם המשכם אחר הכתות הנזכר:
 
 
-[The first is] that they should not study except with one who has conducted himself according to the principles I have outlined up to this point. This excludes [members of] the “erring” and “sinning” groups.³ pp. 159-163. One should not learn from them, for I guarantee that [this science] will not be found among them at all. Moreover, [the student] would be [placing himself] in grave danger of losing his faith, for we have seen many men erring in many [of these] matters because they followed [the opinions of] these groups.
+[The first is] that they should not study except with one who has conducted himself according to the principles I have outlined up to this point. This excludes [members of] the “erring” and “sinning” groups.³ One should not learn from them, for I guarantee that [this science] will not be found among them at all. Moreover, [the student] would be [placing himself] in grave danger of losing his faith, for we have seen many men erring in many [of these] matters because they followed [the opinions of] these groups.
 
 footnotes:
-³ These are some different sections of the Zohar. For a complete listing of these sections, see Scholem, Major Trends,
+³ These are some different sections of the Zohar. For a complete listing of these sections, see Scholem, Major Trends, pp. 159-163.
 
 
 ###### Ohr Ne'erav, PART III 3:4
@@ -3197,16 +3197,16 @@ The same [caveat] applies to some authors who compose their books with riddles a
 אמנם הספרים שידבק בהם האדם להשגיח בהם, הם, חבורי הרשב״י ע״ה כמו הזהר והתקונים ורעיא מהימנא ושה״ש וסבא וינוקא. ומהקודמים אליו, ספר יצירה, וספר הבהיר, ומדרש רות, ומדרש איכה מהזהר. ומהמאוחרים, מדרש מגלת אסתר מהזהר. וגם ספר מעין החכמה, ופרקי מרכבה, ופרקי מעשה בראשית, וכיוצא, וקצת פקודין הנמצאים להרשב״י ע״ה. בהם ידבק האדם לאהבה ויצליח בחכמה זו, ובתנאי שיעמיק בהם בעיון נמרץ ואז ימצא מבואר רוב מה שנמצא בספרי המפרשים האחרונים ולא יצטרך אליהם, ולא ח״ו כונתנו לפסול אלא לבחור אל המעיין הדרך הקצרה עם היותה ארוכה:
 
 
-These are the books which one should stick to; [reading] them is praiseworthy. They are the compositions of Rabbi Simeon bar Yoḥai, peace upon him, such as the Zohar, the *Tikkunim, Ra’aya Mehemna, Shir ha-Shirim, Sabba,* and *Yanuka*.³ pp. 159-163. [Of the books of Rabbi Simeon’s] predecessors, [one can find] Sefer *Yeẓirah*,⁴ was attributed to the patriarch Abraham. Cf. Scholem, *Kabbalah,* pp. 23-30. the *Bahir*,⁵ was attributed to R. Neḥunya b. ha-Kanah. Cf. Scholem, *Kabbalah,* pp. 312-316. Midrash Ruth and Midrash Lamentations from the Zohar.⁶ From [his] successors [one can find] the Midrash of the Scroll of Esther from the Zohar.⁷ p. 219. Also [there is] the book *Ma’ayan ha-Ḥokhmah,* the Chapters of the Chariot, the Chapters of the Account of Creation, and similar works,⁸ which I have been unable to identify, are texts of *Merkavah* mysticism. Cf. Scholem, *Kabbalah,* pp. 373-376. The work referred to as *Ma’ayan ha-Ḥokhmah* might be either the introduction to the magical text *Shimmushei Torah,* published by Jellinek in *Bet ha-Midrasch* 1, pp. 58-65, or, perhaps, one of the texts of the *‘Iyyun* circle. [as well as] a few minor works of Rabbi Simeon bar Yoḥai, peace upon him. [The student] should stick with these works lovingly, and he will [then] succeed in [mastering] this science on condition that he delve deeply into them and [devote to them] exceptional study. He will then find explanations for most of what is to be found in the books of the latter commentators, which he need not consult. It is not our intention to declare these [latter works] unfit, God forbid, but rather to indicate for the [would-be] student the path which is short, though it seems to be long.⁹ attributed to R. Ḥayyim Vital and printed at the beginning of *Etz Ḥayyim* and *Sefer Oẓrot Ḥayyim*. It states that the founders of Kabbalah, from R. Abraham b. David to Nahmanides, received true Kabbalah from the revelation of the prophet Elijah. However, the Kabbalistic works after Nahmanides, according to the fragment, should not be read, since they were based on human intellect and were not received either from earlier authorities or from heavenly beings (*‘elyonim*). Cf. Elliot Wolfson, “By Way of Truth,” p. 105, n. 6.
+These are the books which one should stick to; [reading] them is praiseworthy. They are the compositions of Rabbi Simeon bar Yoḥai, peace upon him, such as the Zohar, the *Tikkunim, Ra’aya Mehemna, Shir ha-Shirim, Sabba,* and *Yanuka*.³ [Of the books of Rabbi Simeon’s] predecessors, [one can find] Sefer *Yeẓirah*,⁴ the *Bahir*,⁵ Midrash Ruth and Midrash Lamentations from the Zohar.⁶ From [his] successors [one can find] the Midrash of the Scroll of Esther from the Zohar.⁷ Also [there is] the book *Ma’ayan ha-Ḥokhmah,* the Chapters of the Chariot, the Chapters of the Account of Creation, and similar works,⁸ [as well as] a few minor works of Rabbi Simeon bar Yoḥai, peace upon him. [The student] should stick with these works lovingly, and he will [then] succeed in [mastering] this science on condition that he delve deeply into them and [devote to them] exceptional study. He will then find explanations for most of what is to be found in the books of the latter commentators, which he need not consult. It is not our intention to declare these [latter works] unfit, God forbid, but rather to indicate for the [would-be] student the path which is short, though it seems to be long.⁹
 
 footnotes:
-³ These are some different sections of the Zohar. For a complete listing of these sections, see Scholem, Major Trends,
-⁴ Sefer Yeẓirah
-⁵ Sefer ha-Bahir
+³ These are some different sections of the Zohar. For a complete listing of these sections, see Scholem, Major Trends, pp. 159-163.
+⁴ Sefer Yeẓirah was attributed to the patriarch Abraham. Cf. Scholem, Kabbalah, pp. 23-30.
+⁵ Sefer ha-Bahir was attributed to R. Neḥunya b. ha-Kanah. Cf. Scholem, Kabbalah, pp. 312-316.
 ⁶ It is noteworthy that Cordovero considers these two works, normally associated with the Zoharic literature, to have emanated from a time prior to that of Rabbi Simeon bar Yoḥai, putative author of the Zohar.
-⁷ To date, no section of the Zohar proper dealing with Esther has been found. Cf. Scholem, Kabbalah,
-⁸ These texts, with the exception of Ma’ayan ha-Ḥokhmah,
-⁹ A similar tendency to disregard later Kabbalistic works can be found in a passage from the introduction to Sha’ar ha-Hakdamot,
+⁷ To date, no section of the Zohar proper dealing with Esther has been found. Cf. Scholem, Kabbalah, p. 219.
+⁸ These texts, with the exception of Ma’ayan ha-Ḥokhmah, which I have been unable to identify, are texts of Merkavah mysticism. Cf. Scholem, Kabbalah, pp. 373-376. The work referred to as Ma’ayan ha-Ḥokhmah might be either the introduction to the magical text Shimmushei Torah, published by Jellinek in Bet ha-Midrasch 1, pp. 58-65, or, perhaps, one of the texts of the ‘Iyyun circle.
+⁹ A similar tendency to disregard later Kabbalistic works can be found in a passage from the introduction to Sha’ar ha-Hakdamot, attributed to R. Ḥayyim Vital and printed at the beginning of Etz Ḥayyim and Sefer Oẓrot Ḥayyim. It states that the founders of Kabbalah, from R. Abraham b. David to Nahmanides, received true Kabbalah from the revelation of the prophet Elijah. However, the Kabbalistic works after Nahmanides, according to the fragment, should not be read, since they were based on human intellect and were not received either from earlier authorities or from heavenly beings (‘elyonim). Cf. Elliot Wolfson, “By Way of Truth,” p. 105, n. 6.
 
 
 ###### Ohr Ne'erav, PART III 3:7
@@ -3276,10 +3276,10 @@ It occurs to those who succeed in this science, that when they search these trea
 צריך שלא ילמדה אלא לעובד ה׳‎ בנקיות ובטהרה. והכי איתא בתקונים זו לשונו,
 
 
-One may not teach [this science] except to a person who serves God in cleanliness and purity. The following is found in the *Tikkunim*:¹. It is found in *Zohar Hadash* (ed. Margaliot), 94b.
+One may not teach [this science] except to a person who serves God in cleanliness and purity. The following is found in the *Tikkunim*:¹
 
 footnotes:
-¹ This passage is not to be found in the Tikkunei Zohar
+¹ This passage is not to be found in the Tikkunei Zohar. It is found in Zohar Hadash (ed. Margaliot), 94b.
 
 
 ###### Ohr Ne'erav, PART III 4:3
@@ -3863,10 +3863,10 @@ footnotes:
 ואחר שרצון האלוה בהם ורצונם ודבקותם בו, הם להם מדרגה ראשונה בקדושה, ואחרי כן בזה מסתלקין אל התפארת, כי כן הדרך מצד בחירתו בהם הם דבקים בשכינה, שהיא הבוחרת לצרכה ולזווגה עם בעלה, כאמרו והייתם לי סגולה וכו׳‎, ואחרי כן בהיותם מתדבקים בה הם דבקים בתפארת, כאמרו ואתם הדבקים בה׳‎ אלהיכם שהם תפארת ועטרת,
 
 
-Since the divine will desires them, and their will and “clinging” are directed toward Him, these [sefirot] constitute the first level of holiness for [Israel]. Afterwards in this manner [Israel] rises to [the level of] Tiferet, for such is the way from the perspective of His having chosen them. They cling to the Shekhinah, which chooses [them] for its needs and in order to unite herself with her husband, as [Scripture] states, *You shall be My own treasure* (Exod. 19:5). Afterwards, as they cling to her, they are [also] clinging to Tiferet, as [Scripture] states, *You who cleaved to the Lord your God* (Deut. *4:4),* referring to Tiferet and ‘Ateret.¹⁰ and 16:31.
+Since the divine will desires them, and their will and “clinging” are directed toward Him, these [sefirot] constitute the first level of holiness for [Israel]. Afterwards in this manner [Israel] rises to [the level of] Tiferet, for such is the way from the perspective of His having chosen them. They cling to the Shekhinah, which chooses [them] for its needs and in order to unite herself with her husband, as [Scripture] states, *You shall be My own treasure* (Exod. 19:5). Afterwards, as they cling to her, they are [also] clinging to Tiferet, as [Scripture] states, *You who cleaved to the Lord your God* (Deut. *4:4),* referring to Tiferet and ‘Ateret.¹⁰
 
 footnotes:
-¹⁰ ‘Ateret is closely connected with Tiferet in the following verses: Isa. 62:3, Jer. 13:18, Prov. 4:9
+¹⁰ ‘Ateret is closely connected with Tiferet in the following verses: Isa. 62:3, Jer. 13:18, Prov. 4:9 and 16:31.
 
 
 ###### Ohr Ne'erav, PART III 5:32
@@ -4047,10 +4047,10 @@ footnotes:
 משקר בכתובים דכתיב ויקם עדות ביעקב וכו׳‎, ואין ספק היות הכונה יעקב המלכות, כי יש חלוק בין ישראל ליעקב כדפירשנו בספר פרדס. ולפי שאמר ויקם עדות ביעקב כי אין ראוי לקימת העדות אלא במה שהוא יעקב, אם כן המכניס זולתם פוגם, דהיינו המלמד בני לילית שפחה בישא.
 
 
-“He falsifies the Hagiographa,” as [Scripture] states, *He established a decree in Jacob* (Ps. 78:5). There is no doubt that “Jacob” refers to Malkhut, for there is a difference between “Jacob” and “Israel,” as I explained in the book *Pardes* [*Rimmonim*].¹⁷ sec 23, chap. 10, s.v. *ya’akov*. The sefirotic meaning of “Israel” is Tiferet. Cf. Zohar I, 148b. Since [Scripture] states *He established a decree in Jacob*,” it means that none is worthy of fulfilling the “decree” except for that which is “Jacob.” If this is so, then he who brings in “others” causes harm, referring to him who teaches the children of Lilith, the evil maidservant.
+“He falsifies the Hagiographa,” as [Scripture] states, *He established a decree in Jacob* (Ps. 78:5). There is no doubt that “Jacob” refers to Malkhut, for there is a difference between “Jacob” and “Israel,” as I explained in the book *Pardes* [*Rimmonim*].¹⁷ Since [Scripture] states *He established a decree in Jacob*,” it means that none is worthy of fulfilling the “decree” except for that which is “Jacob.” If this is so, then he who brings in “others” causes harm, referring to him who teaches the children of Lilith, the evil maidservant.
 
 footnotes:
-¹⁷ Pardes Rimmonim,
+¹⁷ Pardes Rimmonim, sec 23, chap. 10, s.v. ya’akov. The sefirotic meaning of “Israel” is Tiferet. Cf. Zohar I, 148b.
 
 
 ###### Ohr Ne'erav, PART III 5:47
@@ -4103,10 +4103,10 @@ On the Superiority of This Science to the Other Portions of Our Holy Torah
 סופר ממעלת החכמה הזו בזהר בסוף האדרא בפרשת נשא (זהר ח״ג קמד.) זו לשונו,
 
 
-The superiority of this science was related in the Zohar at the end of the ‘Idra¹ literally means “threshing floor.” It is the title of one of the most significant sections of the Zohar in which esoteric secrets of Torah are revealed. For a full discussion of the significance of the term, see Matt, *Zohar,* p. 278, and Yehuda Liebes, *Perakim be-Millon Sefer ha-Zohar* (Jerusalem, 1982), pp. 93-107. in section Naso.²
+The superiority of this science was related in the Zohar at the end of the ‘Idra¹ in section Naso.²
 
 footnotes:
-¹ ‘Idra
+¹ ‘Idra literally means “threshing floor.” It is the title of one of the most significant sections of the Zohar in which esoteric secrets of Torah are revealed. For a full discussion of the significance of the term, see Matt, Zohar, p. 278, and Yehuda Liebes, Perakim be-Millon Sefer ha-Zohar (Jerusalem, 1982), pp. 93-107.
 ² Zohar III, p. 144a.
 
 
@@ -4140,10 +4140,10 @@ It was taught: Rabbi Simeon cried, raised his voice, and said: “Woe.” With t
 ב׳‎, שנתבשר בבשורה זו שנתדבקו נפשותם למעלה ומתו בנשיקה, וזה לא יקרה בלמוד שאר חלקי תורתנו הקדושה אלא מתוך חכמה זו שהיא עסק האלקות ודאי שיש בה דבקות גדול, שאין ספק שלפי העסק שיעסוק האדם בעולם השפל כן ידבק נפשו בעולם העליון. והנה מן הפעולות בלתי הגונות נלמד אל הפועל הישר, להבחין חלק העבודה המשובחת על שאר חלקי העבודה.
 
 
-2. That he was informed that their souls had cleaved to higher [worlds] and that they died with a “kiss.”³ 3.51. This would not have occurred through the study of the other portions of our holy Torah; only from [the study] of this science, which deals with divinity. [This subject] possesses great [power with respect to] cleaving [to higher worlds]. There is no doubt that a man’s soul will cleave in the upper world according to his occupations in the lowly world. From [man’s] unworthy actions we can learn concerning worthy actions in order to differentiate the superior portion of [divine] service from the remaining portions of service.
+2. That he was informed that their souls had cleaved to higher [worlds] and that they died with a “kiss.”³ This would not have occurred through the study of the other portions of our holy Torah; only from [the study] of this science, which deals with divinity. [This subject] possesses great [power with respect to] cleaving [to higher worlds]. There is no doubt that a man’s soul will cleave in the upper world according to his occupations in the lowly world. From [man’s] unworthy actions we can learn concerning worthy actions in order to differentiate the superior portion of [divine] service from the remaining portions of service.
 
 footnotes:
-³ Death by a divine “kiss” was considered the best possible way to die. Baba Batra 17a. Cf. Maimonides, Guide of the Perplexed
+³ Death by a divine “kiss” was considered the best possible way to die. Baba Batra 17a. Cf. Maimonides, Guide of the Perplexed 3.51.
 
 
 ###### Ohr Ne'erav, PART IV 1:5
@@ -4154,11 +4154,11 @@ footnotes:
 הנה בהיות האדם נותן אל לבו להטות אל הדרך המעוקל, נאמר עליו, "וכארח איש ימציאנו", הכונה, בא ליטמא פותחין לו ומטמאין אותו, וכן בארח הישר לפי דרכו נוהגים אותו, כי תתעלה העבודה על העבודה חלק על חלק כגבוה שמים על הארץ. ולכן העוסק באלהיות אין ספק שיהיה דבק יותר מהיותו עוסק בשאר חלקי התורה, עם היות התורה כלה אלהית וכלה שמותיו ית׳‎:
 
 
-[Thus] when a man makes up his mind to turn to the crooked path, it is said of him, *He pays a man according to his actions* (34:11). This means that if one comes to contract impurity, they open the gates [of impurity] for him and make him impure.⁴ [It happens] similarly for [one who chooses] the straight path: they lead him according to his path. Thus [one] service [of God] is superior to another, one portion superior to another, just as heaven is higher than the earth. Thus one who is occupied with divinity will doubtless cling more [to God] than [would have been the case] had he occupied himself with the other portions of the Torah, even though the Torah is entirely divine and consists entirely of His names, may He be blessed.⁵ pp. 32 ff. Cf. also Moshe Idel, “Tefisat ha-Torah be-Safrut ha-Hekhalot ve-Gilguleha ba-*Kabbalah,” Jerusalem Studies in Jewish Thought* 1 (1981): 23-84.
+[Thus] when a man makes up his mind to turn to the crooked path, it is said of him, *He pays a man according to his actions* (34:11). This means that if one comes to contract impurity, they open the gates [of impurity] for him and make him impure.⁴ [It happens] similarly for [one who chooses] the straight path: they lead him according to his path. Thus [one] service [of God] is superior to another, one portion superior to another, just as heaven is higher than the earth. Thus one who is occupied with divinity will doubtless cling more [to God] than [would have been the case] had he occupied himself with the other portions of the Torah, even though the Torah is entirely divine and consists entirely of His names, may He be blessed.⁵
 
 footnotes:
 ⁴ Cf. Shabbat 104a, Yoma 38b.
-⁵ Zohar I, 11a. Cf. Scholem, On the Kabbalah and Its Symbolism,
+⁵ Zohar I, 11a. Cf. Scholem, On the Kabbalah and Its Symbolism, pp. 32 ff. Cf. also Moshe Idel, “Tefisat ha-Torah be-Safrut ha-Hekhalot ve-Gilguleha ba-Kabbalah,” Jerusalem Studies in Jewish Thought 1 (1981): 23-84.
 
 
 ###### Ohr Ne'erav, PART IV 1:6
@@ -4194,11 +4194,11 @@ footnotes:
 ה׳‎, יורה גם על מעלת העוסקים בחכמה הזאת על בני גילם חלק רב, כי הרי בזמן הרשב״י ע״ה היו כמה וכמה מהתנאים והחסידים ועם כל זה נתעלו הם על בני דורם שעור רב, באמרו, שבעה אנן עיני ה׳‎, הכונה היותם מרכבה אל שבע מדות עליונות, וזה שהשיבוהו שרבי שמעון היה השביעי העולה על הכל ומשפיע בכל. וגם נתבאר ממעלתו בפרשת בראשית (הקדמת הזהר יא), וזה ודאי נתעלה אחר שנשקע בעסק החכמה, וכמעט שעזב דרכי הלימוד הפשטי עם שהיה נותן חלק גדול בעסקו בלי ספק:
 
 
-5. [The passage] also teaches the great superiority of those who engage in this science over their colleagues. For in the time of Rabbi Simeon bar Yoḥai, peace upon him, there were a number of tannaim⁷ and pious people. Nonetheless [Rabbi Simeon and his colleagues] were superior to the others in their generation by far. [Thus] he said, “We seven are the eyes of God.”⁸ pp. 284-285. This refers to their constituting a foundation for the seven higher sefirot. He informed him that Rabbi Simeon was the seventh, who rose above all and influenced all. [Rabbi Simeon’s] eminence was also explained in [Zohar] section Bereshit. He was certainly exalted after he had plunged into the pursuit of [this] science and had abandoned almost completely the ways of exoteric learning, though without doubt he devoted a large proportion of his activity to it.
+5. [The passage] also teaches the great superiority of those who engage in this science over their colleagues. For in the time of Rabbi Simeon bar Yoḥai, peace upon him, there were a number of tannaim⁷ and pious people. Nonetheless [Rabbi Simeon and his colleagues] were superior to the others in their generation by far. [Thus] he said, “We seven are the eyes of God.”⁸ This refers to their constituting a foundation for the seven higher sefirot. He informed him that Rabbi Simeon was the seventh, who rose above all and influenced all. [Rabbi Simeon’s] eminence was also explained in [Zohar] section Bereshit. He was certainly exalted after he had plunged into the pursuit of [this] science and had abandoned almost completely the ways of exoteric learning, though without doubt he devoted a large proportion of his activity to it.
 
 footnotes:
 ⁷ The tannaim were the rabbis of the Mishnah, among whose number R. Simeon b. Yoḥai was counted.
-⁸ This is another continuation of the ‘Idra. The “seven” refers to R. Simeon and his colleagues, and contains as well an allusion to the divine power which sustains the earth. Cf. Matt, Zohar,
+⁸ This is another continuation of the ‘Idra. The “seven” refers to R. Simeon and his colleagues, and contains as well an allusion to the divine power which sustains the earth. Cf. Matt, Zohar, pp. 284-285.
 
 
 ###### Ohr Ne'erav, PART IV 1:9
@@ -4245,10 +4245,10 @@ Our intention is that one who has pure eyes should also grasp this branch of sci
 אחר שנמשכנו דרך הפשט להרחיב במעלת חכמה זו, נמשיך עתה עוד דרך נעלם. נתבאר בזהר שיר השירים (זהר חדש דף ס״א ע״ד.) זו לשונו,
 
 
-Having expatiated on the eminence of this science following an exoteric method, we will continue [in the realm of] the esoteric. In the Zohar on the Song of Songs¹ 61d. we find:
+Having expatiated on the eminence of this science following an exoteric method, we will continue [in the realm of] the esoteric. In the Zohar on the Song of Songs¹ we find:
 
 footnotes:
-¹ Zohar Ḥadash
+¹ Zohar Ḥadash 61d.
 
 
 ###### Ohr Ne'erav, PART IV 2:2
@@ -4325,13 +4325,13 @@ All these [angelic] beings come and praise this fact that He revealed on earth t
 ומתוכו מתבאר כי שבח שמשבחים מלאכי השרת להקב״ה אינו על שאר חלקי התורה כלל ועיקר, אלא על סוד השם לבד. ועוד אין ספק כי העוסק בסוד השם גורם שבח הקב״ה מפי מלאכיו, מה שאינו גורם העוסק בשאר חלקי התורה: ונתבאר בתקונים פעמים אין מספר כי מעלת בעלי קבלה גדולה על בעלי מקרא ובעלי משנה חלק רב. ומתבאר במקומות מחולפים כי מארי מקרא להם מדרגה בסוד העשיה, ומארי משנה בסוד היצירה, ומארי קבלה בסוד הבריאה. והענין, כי כפי עסק האדם בעולם הזה כן הסתלקות המשכת שפעו מלמעלה, ולכן להיות סוד המקרא בסוד לבוש תחתון אל התורה והם ספורי המעשים לכן המשכתו לבד ממקום העשיה, והעוסק במשנה להיות ששה סדרי משנה פירוש העלם התורה הגופנית ויוצא ממנה על צד הדרש, והם בסוד היצירה כמבואר שם, ולכן הוא ממשיך שפעו מלמעלה מהעשיה דהיינו היצירה לבד. ובעלי קבלה הם מסתלקים יותר בסוד הלבוש הפנימי נשמה המתלבשת במצות, והיינו סוד הבריאה. וענין זה לא יוכל המשכיל לעמוד על תוכן הענין אם לא יקדם אליו העיון בספר פרדס בשער אבי״ע כי שם הארכנו בס״ד:
 
 
-From this [passage], it becomes clear that the praise which the ministering angels give to the Holy One, blessed be He, does not concern the other portions of the Torah at all, but rather only the mystery of the Name. Moreover, there is no doubt that one who is occupied with the mystery of the Name causes praise of the Holy One, blessed be He, from the mouths of His angels. This is not caused by one who occupies himself with the other portions of the Torah. It was made clear innumerable times in the *Tikkunim* that the eminence of the masters of Kabbalah is much greater [than that] of the masters of Scripture and of Mishnah. It is clear from several sources that the masters of Scripture have an eminence in the mystery of the [World of] “Making,”² the lowest of the four sefirotic “worlds,” on a par with Scripture, the most elementary form of Judaic learning. [that] the masters of Mishnah [have an eminence] in the mystery of the [World of] “Formation,”³ the next in the hierarchy of “worlds.” and [that] the masters of Kabbalah [have an eminence] in the mystery of the [World of] “Creation.”⁴ the next higher “world.” On the nomenclature of these “worlds,” cf. Isa. 43:7: “Everyone that is called by My name, for My glory have I created him; I have formed him; I have made him.” This means that the control of the flow of emanation from above to a person [is regulated] according to his occupation in this world. Thus, since the mystery of Scripture inheres in the mystery of the lowest garment of Torah—the stories—[the master of Scripture’s] flow of emanation derives solely from the place of “Making.” One who occupies himself with Mishnah—that is, the six Orders of Mishnah, consisting of a commentary on the concealed [matters] in the physical Torah and similar matters of [scriptural] exposition—partakes of the mystery of “Formation,” as is made clear there. Therefore he derives his flow [of emanation] from the [World] above that of “Making,” which is “Formation.” The masters of Kabbalah receive more [emanation] from the mystery of the innermost garment, the soul [of Torah] that clothes itself in the commandments, which is the secret of the [World of] “Creation.” [Even] the enlightened will be unable to comprehend this matter unless he first examines the book *Pardes [Rimmonim]* in the section Abya.⁵ sec. 16. In that place, we have [discussed this matter] at length with God’s help.
+From this [passage], it becomes clear that the praise which the ministering angels give to the Holy One, blessed be He, does not concern the other portions of the Torah at all, but rather only the mystery of the Name. Moreover, there is no doubt that one who is occupied with the mystery of the Name causes praise of the Holy One, blessed be He, from the mouths of His angels. This is not caused by one who occupies himself with the other portions of the Torah. It was made clear innumerable times in the *Tikkunim* that the eminence of the masters of Kabbalah is much greater [than that] of the masters of Scripture and of Mishnah. It is clear from several sources that the masters of Scripture have an eminence in the mystery of the [World of] “Making,”² [that] the masters of Mishnah [have an eminence] in the mystery of the [World of] “Formation,”³ and [that] the masters of Kabbalah [have an eminence] in the mystery of the [World of] “Creation.”⁴ This means that the control of the flow of emanation from above to a person [is regulated] according to his occupation in this world. Thus, since the mystery of Scripture inheres in the mystery of the lowest garment of Torah—the stories—[the master of Scripture’s] flow of emanation derives solely from the place of “Making.” One who occupies himself with Mishnah—that is, the six Orders of Mishnah, consisting of a commentary on the concealed [matters] in the physical Torah and similar matters of [scriptural] exposition—partakes of the mystery of “Formation,” as is made clear there. Therefore he derives his flow [of emanation] from the [World] above that of “Making,” which is “Formation.” The masters of Kabbalah receive more [emanation] from the mystery of the innermost garment, the soul [of Torah] that clothes itself in the commandments, which is the secret of the [World of] “Creation.” [Even] the enlightened will be unable to comprehend this matter unless he first examines the book *Pardes [Rimmonim]* in the section Abya.⁵ In that place, we have [discussed this matter] at length with God’s help.
 
 footnotes:
-² ‘Olam ha-’Assiyah,
-³ ‘Olam ha-Yeẓirah,
-⁴ ‘Olam ha-Beriyyah,
-⁵ Pardes Rimmonim,
+² ‘Olam ha-’Assiyah, the lowest of the four sefirotic “worlds,” on a par with Scripture, the most elementary form of Judaic learning.
+³ ‘Olam ha-Yeẓirah, the next in the hierarchy of “worlds.”
+⁴ ‘Olam ha-Beriyyah, the next higher “world.” On the nomenclature of these “worlds,” cf. Isa. 43:7: “Everyone that is called by My name, for My glory have I created him; I have formed him; I have made him.”
+⁵ Pardes Rimmonim, sec. 16.
 
 
 ###### Ohr Ne'erav, PART IV 2:9
@@ -4358,11 +4358,11 @@ footnotes:
 ועוד לו מעלה על זאת כפי שעור עבודתו שיגיע אל מעלת נשמת האצילות, וסוד זה הוא סוד ההמשכה הנזכר למעלה, כפי שעור נשמתו כן שעור המשכתו כמבואר בספר פרדס בשער הנשמה ושער הכונה יעויין שם:
 
 
-There is yet another advantage on top of this. According to the amount of [the master of Kabbalah’s] labor he may attain the level of soul [deriving from the World of] Emanation.⁹ This is the mystery of the “continuation” which was mentioned above. According to the capacity of [the Kabbalist’s] soul is the measure of his “continuation,” as is made clear in the book *Pardes [Rimmonim]* in the sections on “soul”¹⁰ sec. 31. and “intention.”¹¹ Study these.
+There is yet another advantage on top of this. According to the amount of [the master of Kabbalah’s] labor he may attain the level of soul [deriving from the World of] Emanation.⁹ This is the mystery of the “continuation” which was mentioned above. According to the capacity of [the Kabbalist’s] soul is the measure of his “continuation,” as is made clear in the book *Pardes [Rimmonim]* in the sections on “soul”¹⁰ and “intention.”¹¹ Study these.
 
 footnotes:
 ⁹ The highest of the four sefirotic “worlds.”
-¹⁰ Cordovero, Pardes Rimmonim,
+¹⁰ Cordovero, Pardes Rimmonim, sec. 31.
 ¹¹ Ibid., sec. 32. “Intention” refers to the consciousness that the action one is about to undertake is done for the sake of fulfilling a divine commandment.
 
 
@@ -5053,11 +5053,11 @@ Said Rabbi Simeon: It is as if [it referred to] the fear of the Shekhinah. In th
 אלא רוחא דקודשא אמר על אנון דרא בתראה דגזר יהושע, ואתגלייא בהו גלויא דרשימא קדישא דשמיה דקב״ה, דאלין אחידן ביה בוא״ו, ואילין אתחזיאו למירת ארעא, כמה דאת אמר
 
 
-The Holy Spirit said concerning the last generation which Joshua circumcised,³ among whom was revealed the revelation of the holy sign of the Name of the Holy One, blessed be He. For those clung to Him through the letter *vav*⁴ symbolized the sefirah Yesod, which Kabbalists connected with circumcision. Cf. Elliot Wolfson, “Letter Symbolism and Anthropomorphic Imagery in the Zohar,” *Jerusalem Studies in Jewish Thought* 8 (1989): 172. and are worthy to inherit the land, as it is said:
+The Holy Spirit said concerning the last generation which Joshua circumcised,³ among whom was revealed the revelation of the holy sign of the Name of the Holy One, blessed be He. For those clung to Him through the letter *vav*⁴ and are worthy to inherit the land, as it is said:
 
 footnotes:
 ³ Cf. Josh. 5:2-9.
-⁴ The letter vav
+⁴ The letter vav symbolized the sefirah Yesod, which Kabbalists connected with circumcision. Cf. Elliot Wolfson, “Letter Symbolism and Anthropomorphic Imagery in the Zohar,” Jerusalem Studies in Jewish Thought 8 (1989): 172.
 
 
 ###### Ohr Ne'erav, PART V 2:9
@@ -5181,10 +5181,10 @@ footnotes:
 הסגולה השמינית, היא מה שנסיתיו אני וזולתי בענין הגרושים, שהיינו מתגרשים השדה עם האלהי כמהר״ר שלמה בן אלקביץ הלוי נר״ו לעסוק בפסוקי התורה פתאום בלי עיון, והיו הדברים מתחדשים דברים שאי אפשר להאמין ענין זה אלא מי שראה או נסה הענין פעמים רבות, ומתנות שקבלתי בגרושים ובאו לחלקי בחמלת ה׳‎ עלי אעתיק אותם בקונטרס בפני עצמו, ונחלק אותם סימנים אחד לאחד בס״ד:
 
 
-The eighth virtue [of Kabbalah] concerns that which I myself have experienced, especially in the matter of “exiles.”⁶ (Venice, ca. 1602). For we would “exile” ourselves to the field with the divine Rabbi Solomon ben Alkabetz⁷ the Levite, may God preserve him, to occupy ourselves with the verses of the Torah extemporaneously without study in depth. [Then] many times matters were innovated which no one could understand unless he saw or experienced the matter. The gifts which I received in the “exiles” and which came into my portion through God’s grace to me I will write down in a separate composition, dividing them into chapters one by one with God’s help.
+The eighth virtue [of Kabbalah] concerns that which I myself have experienced, especially in the matter of “exiles.”⁶ For we would “exile” ourselves to the field with the divine Rabbi Solomon ben Alkabetz⁷ the Levite, may God preserve him, to occupy ourselves with the verses of the Torah extemporaneously without study in depth. [Then] many times matters were innovated which no one could understand unless he saw or experienced the matter. The gifts which I received in the “exiles” and which came into my portion through God’s grace to me I will write down in a separate composition, dividing them into chapters one by one with God’s help.
 
 footnotes:
-⁶ Cordovero wrote a book containing the Kabbalistic interpretations which were revealed to him during these “exiles.” It was published as Sefer Gerushin
+⁶ Cordovero wrote a book containing the Kabbalistic interpretations which were revealed to him during these “exiles.” It was published as Sefer Gerushin (Venice, ca. 1602).
 ⁷ Solomon ha-Levi Alkabetz (ca. 1505-1584) was Cordovero’s brother-in-law and his teacher in Kabbalah.
 
 
@@ -5207,10 +5207,10 @@ The ninth virtue [of Kabbalah] is something I have also seen through experience.
 הסגולה העשירית והיא מה שבחנתיה וניסיתיה, כי מאן דלא עאלו בקיימא קדישא לא ישלטו בחכמה הזאת. ואף אם יאמרו וידברו בספירות, לא ידעו ולא יבינו בחשכה יתהלכו, ואין בכחם להשכיל אפילו מן הדברים הפשוטים כלל, מה שאין כן בפשט שכבר נמצא מהם מי שידע לעיין ההלכה כפי העיון הפשטי, וזה מן הטעם שהזכרנו בלי ספק.
 
 
-The tenth virtue [of Kabbalah] is something that I have tested and experienced. [It is] that he who has not entered into the holy covenant will never master this science.⁸ (New York, 1944). Cf. also Elliot Wolfson, “Circumcision and the Divine Name,” pp. 103-106. Even if they speak of and discourse upon the sefirot, they do not know and do not understand. They walk in darkness. They have no power to understand at all, even the simple things. This is not the case with the simple meaning, for there are already some of them who can study Halakhah according to its simple meaning. This is doubtless because of the reason I have mentioned.
+The tenth virtue [of Kabbalah] is something that I have tested and experienced. [It is] that he who has not entered into the holy covenant will never master this science.⁸ Even if they speak of and discourse upon the sefirot, they do not know and do not understand. They walk in darkness. They have no power to understand at all, even the simple things. This is not the case with the simple meaning, for there are already some of them who can study Halakhah according to its simple meaning. This is doubtless because of the reason I have mentioned.
 
 footnotes:
-⁸ This refers to the phenomenon of Christian Hebraists encountering the Kabbalah and appropriating it for Christian theological purposes. Cf. Joseph L. Blau, The Christian Interpretation of the Cabala in the Renaissance
+⁸ This refers to the phenomenon of Christian Hebraists encountering the Kabbalah and appropriating it for Christian theological purposes. Cf. Joseph L. Blau, The Christian Interpretation of the Cabala in the Renaissance (New York, 1944). Cf. also Elliot Wolfson, “Circumcision and the Divine Name,” pp. 103-106.
 
 
 ###### Ohr Ne'erav, PART V 2:22
@@ -5311,12 +5311,12 @@ footnotes:
 ולא יתיחס זה אל המדות בלבד אלא גם אל הדברים הנמשכים מהם, כלם כלולים מעשר, וגם המדות בעצמם כללותם עשר מעשר, ואין להוסיף ולא לגרוע ח״ו. ואף אם נאמר כלולים משש קצוות וארבע מדות וכיוצא, הכונה אל היותם מתגלות בסוד ארבעה או כיוצא, אבל כללותם לעולם עשר. והטעם האמתי המפורסם בארו דוד המלך ע״ה באמרו, רבות עשית עתה ה׳‎ אלהי נפלאותיך ומחשבותיך אלינו. ותנן התם, שלשה כתרים הם, וידוע היות הכתרים מיוחדים, לנשיא, ולכהן גדול, ולמלך. ולעלוי יראתם הוצרכנו בהנהגת האומה, לסגן, ומשנה, ואב בית דין. ותחתיהם שלשה עדרי צאן צבאות ישראל, והן, משמרות כהונה, ושרי החילים הרודים בעם, והסנהדרין. וכלם עיניהם ולבם לכתר שם טוב קהלת יעקב, העולה היא למעלה בסיועם של אלה, לפאר ליוצרם עך כל מה שברא, כי זה כל האדם. הנה הראיתיך בעיניך צורך המספר השלם הזה, מגיד מראשית אחרית:
 
 
-This [number] is not to be connected to the [divine] “qualities” alone, but rather [also] to the things which derive from them. All of them are included in the ten. The “qualities” themselves have as their sum ten from ten. One may not add or subtract, God forbid. Even if we were to say that [the ten] are the sum of the six directions and the four qualities,³ 1:5. and so on, the intention is that they reveal themselves in the mystery of four, and the like. However, their sum is always ten. The true and apparent reason for this was explained by King David, peace upon him, when he said, *You, O Lord my God, have done many things; the wonders You have devised for us* (Ps. 40:6). [In the Mishnah] it is taught, “There are three crowns.”⁴ It is known that the crowns are reserved for the president [of the Sanhedrin], the high priest, and the king. Because of the awesomeness of their majesty, it was necessary to have, [respectively,] a deputy [high priest], a viceroy, and a vice-president⁵ lit. “father of the court.” of the court for the administration of the nation. Under these [officials] are three flocks of sheep: the hosts of Israel, the watches of the priesthood, the officers who direct the people and the Sanhedrin. All of them have their eyes and their hearts on “the crown of a good name”⁶ [from] the congregation of Jacob,⁷ which rises upward with their help to glorify their Maker for His creation, *for that is the entire [duty of] man* (Eccles. 12:13). Behold, I have shown [in front of] your very eyes the need for this complete number, *which tells its end from [its] beginning* (cf. Isa. 46:10).
+This [number] is not to be connected to the [divine] “qualities” alone, but rather [also] to the things which derive from them. All of them are included in the ten. The “qualities” themselves have as their sum ten from ten. One may not add or subtract, God forbid. Even if we were to say that [the ten] are the sum of the six directions and the four qualities,³ and so on, the intention is that they reveal themselves in the mystery of four, and the like. However, their sum is always ten. The true and apparent reason for this was explained by King David, peace upon him, when he said, *You, O Lord my God, have done many things; the wonders You have devised for us* (Ps. 40:6). [In the Mishnah] it is taught, “There are three crowns.”⁴ It is known that the crowns are reserved for the president [of the Sanhedrin], the high priest, and the king. Because of the awesomeness of their majesty, it was necessary to have, [respectively,] a deputy [high priest], a viceroy, and a vice-president⁵ of the court for the administration of the nation. Under these [officials] are three flocks of sheep: the hosts of Israel, the watches of the priesthood, the officers who direct the people and the Sanhedrin. All of them have their eyes and their hearts on “the crown of a good name”⁶ [from] the congregation of Jacob,⁷ which rises upward with their help to glorify their Maker for His creation, *for that is the entire [duty of] man* (Eccles. 12:13). Behold, I have shown [in front of] your very eyes the need for this complete number, *which tells its end from [its] beginning* (cf. Isa. 46:10).
 
 footnotes:
-³ Cf. Sefer Yeẓirah
+³ Cf. Sefer Yeẓirah 1:5.
 ⁴ Mishnah, Avot 4:17.
-⁵ Av bet din,
+⁵ Av bet din, lit. “father of the court.”
 ⁶ Mishnah, Avot 4:17.
 ⁷ A reference to the sefirah Malkhut.
 
@@ -5345,10 +5345,10 @@ footnotes:
 (שער ג׳‎) ד׳‎. צריך שידע שאין האין סוף הכתר כאשר חשבו רבים, אלא האין סוף סבה אל הכתר והכתר עלול מהאין סוף שהוא עלת העלות. וגם צריך שידע שהאין סוף הוא סבה ראשונה אל כל הנמצאים שאין סבה למעלה ממנה, והכתר מסובב ראשון ממנה, ומהכתר נמשך השתלשלות שאר העלולים. ובזה לא יכחיש היות הכתר ממנין הספירות כאשר חשבו רבים אלא הוא במנין העשר, וזה בערך הנאצלים עצמם, אמנם בבחינת כללות הנאצלים מעשר אין הכתר מתגלה בהם לרוממותו אלא הם נכללות מהדעת במקום הכתר:
 
 
-[Sec. 3] 4. [The beginner] must know that Eyn Sof is not [identical with] Keter, as many have thought. Eyn Sof is, rather, the cause of Keter, and Keter is derived from Eyn Sof, which is the Cause of Causes. He must also know that Eyn Sof is the First Cause of all that exists, for there is no cause above it. Keter is the first derivative of it. From Keter goes forth the process of the rest of emanation. This does not contradict [the fact] that Keter is counted among the sefirot, as many have thought. It is counted among the ten and is considered in importance [similar to] the emanated [sefirot] themselves. Indeed, from the standpoint of the generality of the ten emanated [sefirot], Keter is not revealed among them due to its loftiness. However, [in that case] they [maintain the “tenness” of the sefirot by] including Da’at in place of Keter.¹¹ pp. 107 ff.
+[Sec. 3] 4. [The beginner] must know that Eyn Sof is not [identical with] Keter, as many have thought. Eyn Sof is, rather, the cause of Keter, and Keter is derived from Eyn Sof, which is the Cause of Causes. He must also know that Eyn Sof is the First Cause of all that exists, for there is no cause above it. Keter is the first derivative of it. From Keter goes forth the process of the rest of emanation. This does not contradict [the fact] that Keter is counted among the sefirot, as many have thought. It is counted among the ten and is considered in importance [similar to] the emanated [sefirot] themselves. Indeed, from the standpoint of the generality of the ten emanated [sefirot], Keter is not revealed among them due to its loftiness. However, [in that case] they [maintain the “tenness” of the sefirot by] including Da’at in place of Keter.¹¹
 
 footnotes:
-¹¹ On the complementary sefirah, Da’at, see Scholem, Kabbalah,
+¹¹ On the complementary sefirah, Da’at, see Scholem, Kabbalah, pp. 107 ff.
 
 
 ###### Ohr Ne'erav, PART VI 1:9
@@ -5359,10 +5359,10 @@ footnotes:
 ה׳‎. צריך שידע שאין הדעת הנזכר ספירה בפני עצמה ח״ו, אלא היא בחינת שש קצוות המתמצעים למעלה בספירות הראשונות, והוא סוד וא״ו הנסתרת בכתר וחכמה ובינה, ועל ידי הדעת הנזכר יסוד החכמה והבינה כאשר יתבאר, והוא מציאות הספירות הנאצלות למטה, לא ספירה בפני עצמה כאשר חשבו רבים:
 
 
-5. [The beginner] needs to know that the aforementioned Da’at is not itself a sefirah, God forbid. It is, rather, an aspect of the six “directions” which are centered above among the first sefirot. It is the mystery of the *vav* which is hidden in Keter, Ḥokhmah, and Binah, as will be explained. It is the essence of the sefirot emanated below¹² is six. This symbolizes the six sefirot emanated after Keter, Ḥokhmah, and Binah, which were present in essence in the higher sefirot. and not a sefirah itself, as many have thought.
+5. [The beginner] needs to know that the aforementioned Da’at is not itself a sefirah, God forbid. It is, rather, an aspect of the six “directions” which are centered above among the first sefirot. It is the mystery of the *vav* which is hidden in Keter, Ḥokhmah, and Binah, as will be explained. It is the essence of the sefirot emanated below¹² and not a sefirah itself, as many have thought.
 
 footnotes:
-¹² The numerical equivalent of the Hebrew letter vav
+¹² The numerical equivalent of the Hebrew letter vav is six. This symbolizes the six sefirot emanated after Keter, Ḥokhmah, and Binah, which were present in essence in the higher sefirot.
 
 
 ###### Ohr Ne'erav, PART VI 1:10
@@ -5401,10 +5401,10 @@ footnotes:
 (שער ה) ז׳‎, צריך שידע עוד כי קודם אצילות המדות הנזכרות היו המדות נעלמות בו תכלית העלם ויחוד שלא יצדק בהם ציור ונקודה כלל אלא הם מתאחדות בו, ואחר כך האציל ממנו נקודה אחת אצילות אחת והיא הכתר, והיא נקראת אין לרוב דקותה ואדיקותה במקורה שלא ישפט בו היש, וממנה נאצלה בגלוי שני נקודה שנית והיא החכמה, ונקראת יש שהיא תחלת הגלוי תחלת הישות, והיא נקראת י״ש מאי״ן. ומפני שהיא תחלת הישות לא יש בעצם, הוצרך אל נקודה שלישית אל גלוי הנמצאות, והיא הבינה, והיא גלוי הנמצאות. והחכמה ראשית ההויה, והבינה סוף ההויה, כי תחלת המצא ההויות מהחכמה הנקראת ראשית, וסוף העלמם ביובל העליון כנודע.
 
 
-[Sec. 5] 7. [The beginner] must also know that before the emanation of the aforementioned qualities, these qualities were utterly hidden within Him in the greatest possible unity. It is not appropriate [to ascribe to them] any image or point at all. They were, rather, united in Him. Afterward He emanated one point from Himself. [This] one emanation is Keter, which is called ‘Ayin (“Nothingness”) on account of its great transparency and closeness to its source, such that being (*yesh*) cannot be posited of it. From [Keter] a second point was emanated in a second revelation. It is Ḥokhmah, and it is called “being” because it is the beginning of revelation and being. It is called “being from nothingness” (*yesh me-’ayin*). Because it is the beginning of being and not being itself, it required a third point for the revelation of existents. That is [the sefirah] Binah, which [constitutes] the revelation of the existents. Ḥokhmah is the beginning of existence, and Binah is the end of existence, since the beginning of the founding of existence comes from Ḥokhmah, which is called “Beginning” (*re’shit*).¹⁵) is the fear of God.” The end of their concealment is in the supernal Jubilee,¹⁶ as is known.
+[Sec. 5] 7. [The beginner] must also know that before the emanation of the aforementioned qualities, these qualities were utterly hidden within Him in the greatest possible unity. It is not appropriate [to ascribe to them] any image or point at all. They were, rather, united in Him. Afterward He emanated one point from Himself. [This] one emanation is Keter, which is called ‘Ayin (“Nothingness”) on account of its great transparency and closeness to its source, such that being (*yesh*) cannot be posited of it. From [Keter] a second point was emanated in a second revelation. It is Ḥokhmah, and it is called “being” because it is the beginning of revelation and being. It is called “being from nothingness” (*yesh me-’ayin*). Because it is the beginning of being and not being itself, it required a third point for the revelation of existents. That is [the sefirah] Binah, which [constitutes] the revelation of the existents. Ḥokhmah is the beginning of existence, and Binah is the end of existence, since the beginning of the founding of existence comes from Ḥokhmah, which is called “Beginning” (*re’shit*).¹⁵ The end of their concealment is in the supernal Jubilee,¹⁶ as is known.
 
 footnotes:
-¹⁵ Cf. Ps. 111:10: “The beginning of wisdom (re’shit ḥokhmah
+¹⁵ Cf. Ps. 111:10: “The beginning of wisdom (re’shit ḥokhmah) is the fear of God.”
 ¹⁶ A reference to the sefirah Binah.
 
 
@@ -5438,10 +5438,10 @@ Accordingly, the order of emanation [occurred] in one of three ways, all of whic
 (שער ו׳‎) ח׳‎, צריך שידע עוד כי הסדר היותר מפורסם ומוסכם בין המקובלים לציור הספירות הוא, כח״ב כעין סגולתא, ותחתיהן גדולה גבורה ת״ת כעין סגול, ועוד נצח הוד יסוד סגול שני, ומלכות תחתיהם באמצע.
 
 
-[Sec. 6] 8. [The beginner] must also know that the most popular and agreed-upon way among Kabbalists to describe the sefirot is the following: Keter, Ḥokhmah, and Binah [forming] the likeness of a triangle.¹ the triangular-shaped Hebrew vowel. In this case, the *segol* is an inverted one with one dot on top and two on the bottom. The upper point would refer to Keter, and the other two to Ḥokhmah and Binah respectively. Under them, Gedulah, Gevurah, and Tiferet [forming] the likeness of a triangle. Also, Neẓaḥ, Hod, and Yesod [forming] a second triangle. Malkhut is centered under them.
+[Sec. 6] 8. [The beginner] must also know that the most popular and agreed-upon way among Kabbalists to describe the sefirot is the following: Keter, Ḥokhmah, and Binah [forming] the likeness of a triangle.¹ Under them, Gedulah, Gevurah, and Tiferet [forming] the likeness of a triangle. Also, Neẓaḥ, Hod, and Yesod [forming] a second triangle. Malkhut is centered under them.
 
 footnotes:
-¹ Literally a segol,
+¹ Literally a segol, the triangular-shaped Hebrew vowel. In this case, the segol is an inverted one with one dot on top and two on the bottom. The upper point would refer to Keter, and the other two to Ḥokhmah and Binah respectively.
 
 
 ###### Ohr Ne'erav, PART VI 2:2
@@ -5478,11 +5478,11 @@ footnotes:
 י׳‎, צריך עוד שידע כי הספירות האלה אינם בעלי מקום ח״ו, עם היות שנצייר להם צורה לשכך האזן, אלא האמת הוא כי האין סוף מקום לספירותיו, והכתר מקום לתשע ספירות והחכמה מקום לשמנה, והבינה מקום לשבע, וכן כלם. והמלכות מקום לבריאה, והבריאה מקום ליצירה, והיצירה מקום לעשיה עד הגיע הדבר אל נקודת הארץ שהיא בתוך גלגל יסוד המים, ויסוד המים בתוך גלגל יסוד הרוח, ויסוד הרוח בתוך גלגל האש, וארבעה יסודות אלו בתוך הגלגלים. וכן כל עלול מוקף מעלתו, עד סיום המדרגות:
 
 
-10. [The beginner] must also know that these sefirot have no [physical] location, God forbid, though we ascribe form to them in order [to render them] intelligible. However, the truth is that Eyn Sof is the locus for its [ten emanated] sefirot, and Keter is the locus of nine sefirot, and Ḥokhmah is the locus of eight [sefirot], and Binah is the locus of seven [sefirot], and so on for them all. Malkhut is the locus for the [World of] Creation; the [World of] Creation is the locus for the [world of] Formation], [and] the [World of] Formation is the locus of [the World of] Making⁴ pp. 118-119. until the [emanation] reaches the earth, which is enclosed in the sphere of the element of water. The element of water is inside the sphere of the element of air, and the element of air is inside the sphere of the element of fire. These four elements are inside the spheres, with each product surrounded by its cause until the finish of the degrees.⁵ Hilkhot Yesodei ha-Torah 4:1-5.
+10. [The beginner] must also know that these sefirot have no [physical] location, God forbid, though we ascribe form to them in order [to render them] intelligible. However, the truth is that Eyn Sof is the locus for its [ten emanated] sefirot, and Keter is the locus of nine sefirot, and Ḥokhmah is the locus of eight [sefirot], and Binah is the locus of seven [sefirot], and so on for them all. Malkhut is the locus for the [World of] Creation; the [World of] Creation is the locus for the [world of] Formation], [and] the [World of] Formation is the locus of [the World of] Making⁴ until the [emanation] reaches the earth, which is enclosed in the sphere of the element of water. The element of water is inside the sphere of the element of air, and the element of air is inside the sphere of the element of fire. These four elements are inside the spheres, with each product surrounded by its cause until the finish of the degrees.⁵
 
 footnotes:
-⁴ On these “worlds,” see Scholem, Kabbalah,
-⁵ Cf. Maimonides, Mishneh Torah,
+⁴ On these “worlds,” see Scholem, Kabbalah, pp. 118-119.
+⁵ Cf. Maimonides, Mishneh Torah, Hilkhot Yesodei ha-Torah 4:1-5.
 
 
 ###### Ohr Ne'erav, PART VI 2:5
@@ -5616,10 +5616,10 @@ This is a great matter which contains within itself [the secret] of a wondrous e
 י״ח, עוד צריך שידע כי אין ראוי למעיין לחקור בשלש ראשונות במהותם, מפני שהם שכל וחכמה ובינה, ואין ראוי לחקור במהות העצם הנעלם הממציא כל נמצא, ולהיות שהוא ורצונו וחכמתו ובינתו אחד, והם מדות צודקות בעצמותו אין ראוי לחקור. אמנם מחסד וגבורה ולמטה גם אם נחקור בהם אין עון, כי הם מדות נאצלות לנהל התחתונים, והמרבה לחקור בהם הרי זה זריז ונשכר. ועל כזה נאמר שלח תשלח את האם שהיא בינה, ואת הבנים תקח לך לחקור ולדרוש, וכן כי שאל נא לימים ראשונים:
 
 
-18. [The beginner] must also know that it is not proper for a student [of Kabbalah] to inquire as to the essence of the three first [sefirot], which constitute intellect, wisdom, and understanding.¹ i.e., “intellect.” It is furthermore improper to investigate the hidden force which created all that exists.² Since He, His will and wisdom and understanding are one, and they are true qualities of His essence, it is not proper to inquire [into it]. However, from Ḥesed and Gevurah and below, there is no sin in investigating them, for they are qualities which have been emanated in order to direct the lower beings. One who increases his investigation into them is called industrious and will be rewarded. Similar to this [case] is that which is written, *You shall surely send forth the mother*—which is Binah³— *and the sons*⁴ *you will take for yourself* (Deut. 22:7), to inquire and investigate. Thus also, *inquire now as to the first days* (Deut. 4:32).
+18. [The beginner] must also know that it is not proper for a student [of Kabbalah] to inquire as to the essence of the three first [sefirot], which constitute intellect, wisdom, and understanding.¹ It is furthermore improper to investigate the hidden force which created all that exists.² Since He, His will and wisdom and understanding are one, and they are true qualities of His essence, it is not proper to inquire [into it]. However, from Ḥesed and Gevurah and below, there is no sin in investigating them, for they are qualities which have been emanated in order to direct the lower beings. One who increases his investigation into them is called industrious and will be rewarded. Similar to this [case] is that which is written, *You shall surely send forth the mother*—which is Binah³— *and the sons*⁴ *you will take for yourself* (Deut. 22:7), to inquire and investigate. Thus also, *inquire now as to the first days* (Deut. 4:32).
 
 footnotes:
-¹ In this enumeration, Keter is referred to as sekhel,
+¹ In this enumeration, Keter is referred to as sekhel, i.e., “intellect.”
 ² This is a reference to Keter and Eyn Sof.
 ³ Binah, linked with Ḥokhmah, is the “mother” of all the lower sefirot.
 ⁴ The seven lower sefirot.
@@ -5633,10 +5633,10 @@ footnotes:
 י״ט, צריך עוד שידע כי פעולות החסד הם רבות, אך נזכור מה שיאות הנה אל המעיין. א׳‎, חסד כשמה, להועיל לאדם ולהטיבו, עוד לבטל כח החצונים המקטרגים ומקנטרים לאדם. ומפעולות המדה הזו גם כל הדברים שהם בלובן כמו האבנים שגוונם לבן שסגולתם לחסד. ומפעולותיה האהבה, ועם היות התעוררות האהבה מן השמאל עם כל זה עיקרה ותכליתה בימין, כדכתיב אהבת עולם אהבתיך על כן משכתיך חסד. ומפעולותיה להמשיך האדם לחכמה, וזה בכח החכמה אשר עליה מימין. ומפעולותיה, לכלול עמה הגבורה לפעול דין שיש בו חסד במקצת, כענין טביעת המצריים בים. ויש במדה זו ע״ב גשרים, והרמז אליהם ע״ב שמות שבפסוקי ויס״ע ויב״א וי״ט:
 
 
-19. [The beginner] must also know that the activities of Ḥesed are manifold. Nonetheless, we will mention some which will presently be made [understandable] to the reader. (1) Ḥesed (“Mercy”) is, as its name implies, to help and succor man. It also [serves] to nullify the power of the Outside Ones⁵. who accuse and vex man. Among the activities of this quality are also all the matters having to do with whiteness, like the stones whose color is white and whose virtues [derive from] Ḥesed. Among its actions is love. Despite the fact that the arousal of love is from the Left side,⁶ its major thrust and goal are contained in the Right side,⁷ as is written, *I have loved you with an eternal love, therefore I have drawn you with mercy* (*ḥesed*) (Jer. 31:2). Among its actions, it draws a man to wisdom through the power of Ḥokhmah, which is above it on the right side. Among its actions it can include Gevurah within itself to execute Judgment, in which there is a small [admixture of] Mercy, as [in the case of] the drowning of the Egyptians in the Sea. This quality [of Ḥesed] possesses seventy-two bridges. This is hinted at in the seventy-two names contained in the verses *he journeyed … he came … he pitched…* (Exod. 14:19-21).⁸
+19. [The beginner] must also know that the activities of Ḥesed are manifold. Nonetheless, we will mention some which will presently be made [understandable] to the reader. (1) Ḥesed (“Mercy”) is, as its name implies, to help and succor man. It also [serves] to nullify the power of the Outside Ones⁵ who accuse and vex man. Among the activities of this quality are also all the matters having to do with whiteness, like the stones whose color is white and whose virtues [derive from] Ḥesed. Among its actions is love. Despite the fact that the arousal of love is from the Left side,⁶ its major thrust and goal are contained in the Right side,⁷ as is written, *I have loved you with an eternal love, therefore I have drawn you with mercy* (*ḥesed*) (Jer. 31:2). Among its actions, it draws a man to wisdom through the power of Ḥokhmah, which is above it on the right side. Among its actions it can include Gevurah within itself to execute Judgment, in which there is a small [admixture of] Mercy, as [in the case of] the drowning of the Egyptians in the Sea. This quality [of Ḥesed] possesses seventy-two bridges. This is hinted at in the seventy-two names contained in the verses *he journeyed … he came … he pitched…* (Exod. 14:19-21).⁸
 
 footnotes:
-⁵ The forces of the kelipah
+⁵ The forces of the kelipah.
 ⁶ I.e., that of Gevurah.
 ⁷ I.e., that of Gedulah or Ḥesed.
 ⁸ Ḥesed equals 72 in gematria.
@@ -5675,12 +5675,12 @@ footnotes:
 כ״ב, בענין היחוד הזה הנזכר, צריך שידע המעיין כי לא ימצא אלא בחכמה ובינה שהם מכונים איש ואשה אבא ואימא. וכמו שהיחוד והזיווג הגשמי לא ימצא בין הזכר והנקבה אם לא על ידי אמצעי שהוא ברית המעור, כן למעלה יתיחדו שתי מדות אלו על ידי סוד הדעת הקדום שהוא מתמצע בין אבא ואימא, ומציאותו בנתיב לא ידעו עיט. והנמצא מן היחוד הזה הוא קיום הספירות וחדושם, שהם מתחדשות תמיד על ידי שרשם השקוע בעמקי הבינה והחכמה. וגם ימשך אל סוד הנשמה אשר מבינה, וזה יתבאר בתקונים בס״ד. וגם ימשך העטרה אשר מעטרת האם אל הבנים בעת חתונתם, כדכתיב צאינה וראינה בנות ציון כו׳‎. ואולם כל יחוד צריך התעוררות תחתון, והתעוררות הבינה הוא מהמלכות כדפירש הרשב״י ע״ה:
 
 
-22. In the matter of the aforementioned union, the reader must know that, aside from Ḥokhmah and Binah, which are called “Husband” and “Wife,” “Father” and “Mother,” and [whose union] is similar to physical union and mating, there is not to be found [union] between male and female except through the intermediation of the covenant of pudenda.¹⁰ Thus on high these two qualities [Ḥokhmah and Binah] unite in the mystery of the primordial Da’at,¹¹ which is in the middle between “Father” and “Mother.” Its existence is in *the path which the bird of prey does not know* (Job 28:7). The result of this union is the existence and renewal of the sefirot, which are continually renewed through their root, which is sunk in the depths of Binah and Ḥokhmah and also continues in the mystery of the soul, which is from Binah. This will be explained in the *Tikkunim,* with God’s help.¹². Likewise the crown with which the Mother crowned the children on the day of their wedding comes [from this], as it is written, *Go out and see, O daughters of Zion* (Song of Songs 3:11). However, all union requires an arousal from below, and the arousal of Binah [stems] from Malkhut, as Rabbi Simeon bar Yoḥai, peace upon him, explained.
+22. In the matter of the aforementioned union, the reader must know that, aside from Ḥokhmah and Binah, which are called “Husband” and “Wife,” “Father” and “Mother,” and [whose union] is similar to physical union and mating, there is not to be found [union] between male and female except through the intermediation of the covenant of pudenda.¹⁰ Thus on high these two qualities [Ḥokhmah and Binah] unite in the mystery of the primordial Da’at,¹¹ which is in the middle between “Father” and “Mother.” Its existence is in *the path which the bird of prey does not know* (Job 28:7). The result of this union is the existence and renewal of the sefirot, which are continually renewed through their root, which is sunk in the depths of Binah and Ḥokhmah and also continues in the mystery of the soul, which is from Binah. This will be explained in the *Tikkunim,* with God’s help.¹² Likewise the crown with which the Mother crowned the children on the day of their wedding comes [from this], as it is written, *Go out and see, O daughters of Zion* (Song of Songs 3:11). However, all union requires an arousal from below, and the arousal of Binah [stems] from Malkhut, as Rabbi Simeon bar Yoḥai, peace upon him, explained.
 
 footnotes:
 ¹⁰ The generative power of human beings is thought of as an earthly counterpart to the acts of sefirotic generation described.
 ¹¹ Thus Da’at is an intermediary factor between Ḥokhmah and Binah.
-¹² I have been unable to identify the source in Tikkunei Zohar
+¹² I have been unable to identify the source in Tikkunei Zohar.
 
 
 ###### Ohr Ne'erav, PART VI 3:6
@@ -5848,10 +5848,10 @@ footnotes:
 גוון הת״ת למעלה יחסו לו הספיר בפשיטת הדעת, ובבחינתו הנגלית בהכרעה הוא כולל חוון וסומק והיינו הירוק כחלמון ביצה באמת. והנה הת״ת כולל גוון החסד והגבורה באחד משנים, או למעלה מהם בסוד הדעת הכולל אותם בשרשם, או בבחינתה למטה והיינו תערובת האודם והלובן. ועוד לו גוון ארגמן שהוא כלל חמש גוונים, והם סוד, אוריא״ל רפא״ל גבריא״ל מיכא״ל נוריא״ל:
 
 
-The color of Tiferet [was described] above. They ascribed to it [the color] sapphire in the extension of Da’at. In its revealed aspect of determination, it includes white and red—that is, the green of an egg yolk, in truth. Now Tiferet includes the color[s] of Ḥesed and Gevurah in one of two [manners]. It is either above them in the mystery of Da’at, which includes them in their roots or in its lower aspect, that is, the mixture of red and white. It also possesses the color purple, which includes five colors. They are the mystery [of the angels] Uriel, Refael, Gavriel, Mikhael, and Nuriel.⁵ refers in an acrostic to the five angels mentioned (note that Uriel begins with an *alef*).
+The color of Tiferet [was described] above. They ascribed to it [the color] sapphire in the extension of Da’at. In its revealed aspect of determination, it includes white and red—that is, the green of an egg yolk, in truth. Now Tiferet includes the color[s] of Ḥesed and Gevurah in one of two [manners]. It is either above them in the mystery of Da’at, which includes them in their roots or in its lower aspect, that is, the mixture of red and white. It also possesses the color purple, which includes five colors. They are the mystery [of the angels] Uriel, Refael, Gavriel, Mikhael, and Nuriel.⁵
 
 footnotes:
-⁵ The Hebrew word for “purple,” argaman,
+⁵ The Hebrew word for “purple,” argaman, refers in an acrostic to the five angels mentioned (note that Uriel begins with an alef).
 
 
 ###### Ohr Ne'erav, PART VI 4:7
@@ -5906,10 +5906,10 @@ Malkhut contains all the colors. Sometimes it possesses the color black, sometim
 (שער י״ב), ל״ד, גם אל החכמה מציאיות וענינים נקראים נתיבות והם ל״ב, ומציאותם עשר ספירות יחד וי״ב גבולי אלכסון, ושבע מדות להנהגה מיוחדת שיש להן, ושלשה ראשונות עליונות להנהגה משובחת ממנה. ואל הנתיבות האלה שמות מונחים ידועים ומבוארים, וכנגדם ל״ב אלהים שבפרשת בראשית, ועל ידם חותם בראשית:
 
 
-[Sec. 12] 34. Ḥokhmah also possesses aspects [of itself] which are called “pathways.” There are thirty-two of them.⁶ 1:1. Their existence consists of the ten sefirot together and the twelve borders of diagonals and the seven qualities for special providence which they possess and the three first [sefirot], which are higher for a greater [form of] providence than the previous one. These “pathways” have names given [them] which are known and explained. They correspond to the thirty-two [mentions of the name] Elohim in the section Bereshit. The seal of Genesis is at their hand.
+[Sec. 12] 34. Ḥokhmah also possesses aspects [of itself] which are called “pathways.” There are thirty-two of them.⁶ Their existence consists of the ten sefirot together and the twelve borders of diagonals and the seven qualities for special providence which they possess and the three first [sefirot], which are higher for a greater [form of] providence than the previous one. These “pathways” have names given [them] which are known and explained. They correspond to the thirty-two [mentions of the name] Elohim in the section Bereshit. The seal of Genesis is at their hand.
 
 footnotes:
-⁶ Cf. Sefer Yeẓirah
+⁶ Cf. Sefer Yeẓirah 1:1.
 
 
 ###### Ohr Ne'erav, PART VI 4:12
@@ -5967,10 +5967,10 @@ Similarly the Qualities possess existence [in terms of] ten and seven and five a
 (שער ט״ו), ל״ז, כמו שאור הספירות מתפשט ומתאצל ממעלה למטה בדרך אור ישר, כתר, חכמה, בינה, גדולה, גבורה, ת״ת, נצח, הוד, יסוד, מלכות. כן האור אחרי רדתו אל מצב מעמדו חוזר ומתפשט ממטה למעלה כתר במלכות, וחכמה ביסוד, ובינה בהוד, וחסד בנצח, וגבורה בת״ת, ות״ת בגבורה, ונצח בחסד, והוד בבינה, ויסוד בחכמה, ומלכות בכתר. וזה סוד אור חוזר ממטה למעלה והוא סוד אור מהופך שמכה במראה וחוזר אל מקור. וענין זה ימצא גם בחכמה עם המלכות, בסוד ההנהגה המיוחדת לתשע מדות בעלוי הכתר. ומחסד עד היסוד בהנהגת השש קצוות לבד והמזגתם יחד, וממדה למדה צנור עולה ויורד. ובמדה עצמה קצתה ממטה למעלה וקצתה ממעלה למטה:
 
 
-[Sec. 15] 37. Just as the light of the sefirot spreads out and emanates directly from above to below like [natural] light, [from] Keter [to] Ḥokhmah, Binah, Gedulah, Gevurah, Tiferet, Neẓaḥ, Hod, Yesod, [and] Malkhut, so the light, after it descends to its [proper] place, returns and spreads from below to above: Keter in Malkhut, and Ḥokhmah in Yesod, and Binah in Hod, and Ḥesed in Neẓaḥ, and Gevurah in Tiferet, and Tiferet in Gevurah, and Neẓaḥ in Ḥesed, and Hod in Binah, and Yesod in Ḥokhmah, and Malkhut in Keter. This is the mystery of the light which returns from below to above. It is the secret of the reversed light which strikes the mirror and returns to its source. This matter may also be seen with [the sefirot between] Ḥokhmah and Malkhut in the mystery of the special providence [exercised] over [these] nine [sefirotic] qualities in the elevation of Keter. [It also may be seen in the sefirot] from Ḥesed to Yesod in the conduct of the six “directions”¹ 1:5. by themselves and mixed together. Between each [sefirotic] quality there is a connection which goes [both] up and down. Within the quality itself there is a part [going] from bottom to top, and [another] part [going] from top to bottom.
+[Sec. 15] 37. Just as the light of the sefirot spreads out and emanates directly from above to below like [natural] light, [from] Keter [to] Ḥokhmah, Binah, Gedulah, Gevurah, Tiferet, Neẓaḥ, Hod, Yesod, [and] Malkhut, so the light, after it descends to its [proper] place, returns and spreads from below to above: Keter in Malkhut, and Ḥokhmah in Yesod, and Binah in Hod, and Ḥesed in Neẓaḥ, and Gevurah in Tiferet, and Tiferet in Gevurah, and Neẓaḥ in Ḥesed, and Hod in Binah, and Yesod in Ḥokhmah, and Malkhut in Keter. This is the mystery of the light which returns from below to above. It is the secret of the reversed light which strikes the mirror and returns to its source. This matter may also be seen with [the sefirot between] Ḥokhmah and Malkhut in the mystery of the special providence [exercised] over [these] nine [sefirotic] qualities in the elevation of Keter. [It also may be seen in the sefirot] from Ḥesed to Yesod in the conduct of the six “directions”¹ by themselves and mixed together. Between each [sefirotic] quality there is a connection which goes [both] up and down. Within the quality itself there is a part [going] from bottom to top, and [another] part [going] from top to bottom.
 
 footnotes:
-¹ The six “directions” (North, South, East, West, Up, and Down) refer to the six sefirot between Gedulah and Yesod. Cf. Sefer Yeẓirah
+¹ The six “directions” (North, South, East, West, Up, and Down) refer to the six sefirot between Gedulah and Yesod. Cf. Sefer Yeẓirah 1:5.
 
 
 ###### Ohr Ne'erav, PART VI 5:2
@@ -5981,10 +5981,10 @@ footnotes:
 (שער ט״ז), ל״ח, עוד צריך לדעת כי מציאות הנמצאות מאתו עד נקודה התחתונה נחלק לארבעה חלקים.
 
 
-[Sec. 16] 38. [The beginner] must also know that [all] existents which stem from Him until the lowest point are divided into four divisions.² (York Beach, Maine: Samuel Weiser, 1990), p. 42, table 7.
+[Sec. 16] 38. [The beginner] must also know that [all] existents which stem from Him until the lowest point are divided into four divisions.²
 
 footnotes:
-² For a convenient schematization of these four divisions, see Aryeh Kaplan, Sefer Yezirah: The Book of Creation
+² For a convenient schematization of these four divisions, see Aryeh Kaplan, Sefer Yezirah: The Book of Creation (York Beach, Maine: Samuel Weiser, 1990), p. 42, table 7.
 
 
 ###### Ohr Ne'erav, PART VI 5:3
@@ -5995,10 +5995,10 @@ footnotes:
 החלק האחד, חלק אצילות והם עשר ספירות נאצלות, ואור אין סוף מתפשט בהן. והחלק השני, מציאות כסא הכבוד, והוא הנקרא בריאה, ואור הספירות מתפשט בה והם הנקראות ספירות דבריאה, לא הכסא אלא האור שהיא מעשר ספירות, ואור אין סוף מתלבש בהם על ידי האור הנאצל. החלק השלישי, מציאות עשר כתות מלאכים שהם ההיכלות, ואור עשר ספירות מתפשט גם בהם על ידי אור עשר ספירות שבבריאה, וזה נקרא יצירה, ועל ידי ספירות המתפשטות בהם נקראות עשר ספירות דיצירה, ואור אין סוף מתלבש על ידי האור הנאצל. החלק הרביעי, הוא מציאות הרקיעים וכל עולם השפל הגשמי, והוא הנקרא עשיה והם עשר רקיעים ואור הספירות מתפשט בהם, והם נקראים עשר ספירות דעשיה, דהיינו התפשטות הקדושה בתוך החומר הגשמי שבה שליטת החיצונים,
 
 
-The first division is that of “Emanation.” It consists of the ten emanated sefirot among which the light of Eyn Sof spreads. The second division is the realm of the Throne of Glory, which is called “Creation.” The light of the sefirot [of Emanation] spreads in it. The [sefirot of this division] are called the sefirot of Creation, not [those of] the “throne.” However, the light is that of the ten sefirot, while the light of Eyn Sof is garbed in them through the emanated light. The third division is the realm of the ten classes of angels who constitute the “Palaces.”³) of the angelic realm. On the early Jewish “Palace” literature, see Gershom Scholem, *Jewish Gnosticism, Merkabah Mysticism and the Talmudic Tradition* (New York: Jewish Theological Seminary, 1965). The light of the ten sefirot spreads also among them through the light of the ten sefirot of Creation. This [division] is called “Formation,” and the sefirot which spread among them are called the ten sefirot of Formation. The light of Eyn Sof is garbed [within them] in the emanated [sefirotic] light. The fourth division is the realm of the firmaments and all the lowly material world. (This division] is called “Making.” It consists of ten firmaments. The light of the sefirot spreads among them, and they are called the ten sefirot of Making, which consists of the spreading of holiness in the midst of the material matter in which the “outside” ones rule.
+The first division is that of “Emanation.” It consists of the ten emanated sefirot among which the light of Eyn Sof spreads. The second division is the realm of the Throne of Glory, which is called “Creation.” The light of the sefirot [of Emanation] spreads in it. The [sefirot of this division] are called the sefirot of Creation, not [those of] the “throne.” However, the light is that of the ten sefirot, while the light of Eyn Sof is garbed in them through the emanated light. The third division is the realm of the ten classes of angels who constitute the “Palaces.”³ The light of the ten sefirot spreads also among them through the light of the ten sefirot of Creation. This [division] is called “Formation,” and the sefirot which spread among them are called the ten sefirot of Formation. The light of Eyn Sof is garbed [within them] in the emanated [sefirotic] light. The fourth division is the realm of the firmaments and all the lowly material world. (This division] is called “Making.” It consists of ten firmaments. The light of the sefirot spreads among them, and they are called the ten sefirot of Making, which consists of the spreading of holiness in the midst of the material matter in which the “outside” ones rule.
 
 footnotes:
-³ The reference is to the “Palaces” (Heikhalot
+³ The reference is to the “Palaces” (Heikhalot) of the angelic realm. On the early Jewish “Palace” literature, see Gershom Scholem, Jewish Gnosticism, Merkabah Mysticism and the Talmudic Tradition (New York: Jewish Theological Seminary, 1965).
 
 
 ###### Ohr Ne'erav, PART VI 5:4
@@ -6054,11 +6054,11 @@ footnotes:
 (שער י״ח), מ׳‎, עוד צריך לדעת כי המלכות והת״ת אצילותם מרום המעלות יחד. ותחלתם מחכמה, וזהו סוד, "דו פרצופין נבראו", אלא שבחכמה הם ו׳‎ על ד׳‎ כסדר מילואה של יו״ד שבשם. ומתאצלים ובאים בבינה ד׳‎ על ו׳‎, ובבינה על ידי חסד נפרדת המלכות מהתפארת, ונשארת המלכות בחכמה שבבינה, ומתאצל התפארת. ואחר כך ויבן ה׳‎ אלהים – בינה, את הצלע – מלכות, אשר לקח מן האדם – חכמה, ויביאה אל האדם – תפארת. ועדיין אין זה סוד המעוט אבל היתה המלכות למטה מהתפארת, שניהם יונקים הדין מן הגבורה מהבינה, וכן החסד מן הגדולה מהבינה, והתפארת מכרעת המלכות אל צד החסד שכן הוא מטה כלפי חסד, ואז היא קטרגה ואמרה אי אפשר כו׳‎, מפני שהיתה כונתה שתהיה המלכות פועלת הדין ות״ת פועלת החסד, ולא יכריע התפארת את המלכות לצד החסד, ואז נאמר לה לכי ומעטי את עצמך וגרעו אורה, ומה שהיתה במדרגה שביעית ירדה במדרגה עשירית, מפני מעוט זכותה:
 
 
-[Sec. 18] 40. [The beginner] must also know that the emanation of Malkhut and Tiferet in union stems from the height of the degrees beginning from Ḥokhmah. This is the mystery of the dual face¹² in which they were created. However, within Ḥokhmah they constitute the *vav* prior to the *daled* in the order of the completion of the [spelling of] *yod* in the [divine] Name.¹³ is spelled out with three letters: *yod, vav,* and *daled*. They emanate and come in to Binah as *daled* before *vav*. In Binah, through Ḥesed, Malkhut is separated from Tiferet and Malkhut remains in Ḥokhmah-within-Binah. Tiferet emanates, and afterwards *And the Lord built* (*banah*), Binah, *the rib,* Malkhut, *which he took from the man,* Ḥokhmah, *and brought it to the man,* Tiferet (Gen. 2:22). *And there was still not [a help meet for him]* (Gen. 2:20)—this is the mystery of diminution.¹⁴ However, Malkhut was below Tiferet, with both of them deriving sustenance from [the side of] Judgment from Gevurah and Binah. Similarly, Ḥesed [derived its sustenance] from Gedulah and Binah. Tiferet forced Malkhut to the side of Mercy, for he is “below” relative to Mercy. Then [Malkhut] criticized and said, “It is impossible,” since her intention was that Malkhut should work [in the sphere of] Judgment and Tiferet in Mercy, and that Tiferet would not force Malkhut to the side of Mercy. Then we say to her, “Go and diminish yourself.” Thus they subtracted from its light, and whereas previously she had been at the seventh rung, she descended to the tenth [rung] because of the diminution of her merit.
+[Sec. 18] 40. [The beginner] must also know that the emanation of Malkhut and Tiferet in union stems from the height of the degrees beginning from Ḥokhmah. This is the mystery of the dual face¹² in which they were created. However, within Ḥokhmah they constitute the *vav* prior to the *daled* in the order of the completion of the [spelling of] *yod* in the [divine] Name.¹³ They emanate and come in to Binah as *daled* before *vav*. In Binah, through Ḥesed, Malkhut is separated from Tiferet and Malkhut remains in Ḥokhmah-within-Binah. Tiferet emanates, and afterwards *And the Lord built* (*banah*), Binah, *the rib,* Malkhut, *which he took from the man,* Ḥokhmah, *and brought it to the man,* Tiferet (Gen. 2:22). *And there was still not [a help meet for him]* (Gen. 2:20)—this is the mystery of diminution.¹⁴ However, Malkhut was below Tiferet, with both of them deriving sustenance from [the side of] Judgment from Gevurah and Binah. Similarly, Ḥesed [derived its sustenance] from Gedulah and Binah. Tiferet forced Malkhut to the side of Mercy, for he is “below” relative to Mercy. Then [Malkhut] criticized and said, “It is impossible,” since her intention was that Malkhut should work [in the sphere of] Judgment and Tiferet in Mercy, and that Tiferet would not force Malkhut to the side of Mercy. Then we say to her, “Go and diminish yourself.” Thus they subtracted from its light, and whereas previously she had been at the seventh rung, she descended to the tenth [rung] because of the diminution of her merit.
 
 footnotes:
 ¹² I.e. a hermaphrodite. Cf. Eruvin 18a, Bereshit Rabbah 8:1.
-¹³ The word yod
+¹³ The word yod is spelled out with three letters: yod, vav, and daled.
 ¹⁴ The reference is to the diminution of the moon. Cf. Bereshit Rabbah 6:3. The moon is a symbol of the sefirah Malkhut.
 
 
@@ -6070,21 +6070,21 @@ footnotes:
 (שער י״ט), מ״א, עוד צריך לדעת כי עם היות השמות שאינם נמחקים רבים והם עשר שמות עשר ספירות, יש שם אחד הכולל עשר ספירות והוא שם בן ארבע יהו״ה. והכונה, י׳‎ בחכמה, ה׳‎ בבינה, ו׳‎ כולל שית ספירן, ה׳‎ בתראה מלכות. ואין סוף נעלם בכתר, ואתפשט נהוריה בארבע אתוון אלין, מיו״ד לה״א, ומה״א לוא״ו, ומוא״ו לה״א אחרונה. ואולם שם זה יתמלא בעשר אותיות לרמוז לזה והם, יו״ד ה״א וא״ו ה״א. ונקודות השם גם כן יורה על עשר ספירות כזה, יהו״ה חולם כתר, על קמץ תפארת, שלש מכאן הם חכמה בינה חסד, ושלש מכאן הם נצח הוד יסוד, נקודת קמץ בגבורה, האותיות עצמם מלכות. ויתמלא לרמוז לסוד עשר גם ביודי״ן כזה, יו״ד ה״י וי״ו ה״י, ושם זה בחכמה שבכתר, ושם מלא אלפי״ן בחכמה ממש: ואולם אחר שהספירות כל אחת כלולה מעשר גם שם בן ארבע נמצא בכל אחת מהן והוא, יהו״ה כלו קמוץ – בכתר, יהו״ה כלו פתח – בחכמה, יהו״ה כלו בצירי – בבינה, יהו״ה כלו בסגול – בחסד, יהו״ה כלו בשבא – בגבורה, יהו״ה כלו בחולם – בתפארת, יהו״ה כלו בחירק – בנצח, יהו״ה כלו בשורק – בהוד, יהו״ה כלו בשורק – ביסוד, המלכות בשם אותיות פשוטות מפני שהיא כלולה מכלם ופועלת כפי השפעת כל ספירה וספירה עליה, ולפיכך נקודתה כפי יניקתה:
 
 
-[Sec. 19] 41. [The beginner] must also know that while the [divine] names which may not be erased¹⁵ are numerous, and while there are ten names [corresponding to] the ten sefirot, there exists one general name for all the sefirot. It is the four-letter name YDVD. The meaning is that Y = Ḥokhmah, H = Binah, V includes six sefirot,¹⁶ is six. The six sefirot are those from Gedulah to Hod. and the final H = Malkhut. Eyn Sof disappears into Keter, and its light spreads in these four letters from *yod* to *heh,* and from *heh* to *vav,* and from *vav* to the final *heh*. However, this name will become full with ten letters to hint at this. These [letters are] *yod, heh, vav, heh*.¹⁷ The punctuation of the Name also indicates the ten sefirot in this manner: YODEVADE. The *ḥolem*¹⁸ [indicates] Keter, the *kamaẓ*¹⁹ sound. [indicates] Tiferet, the first [*segol*]²⁰ sound. [indicates] Ḥokhmah, Binah, Ḥesed, and the last [*segol*] indicates Neẓaḥ, Hod, Yesod. The dot in the *kamaḥ* [hints] at Gevurah, and the letters themselves are Malkhut. [Thus the Name is] expanded to hint at the mystery of Ten. [This is] also [true concerning] the *yods* in this manner: YOD HY VYV HY. This name is [contained] in Ḥokhmah-within-Keter. The expanded name with *‘alef*s is within the actual Ḥokhmah. However, since each of the sefirot contains the ten [sefirot], the four[-lettered] Name is found in each of them. Thus YAHAVAHA, [voweled] entirely with *kamaẓ* is in Keter, YADAVADA, [voweled] entirely with *pataḥ,*²¹ sound. is in Ḥokhmah, YEDEVEDE, [voweled] entirely with *ẓere,*²² sound. is in Binah, YEDEVEDE, [voweled] entirely with *segol,* is in Ḥesed. YIDIVIDI, [voweled] entirely with *shva,*²³ or else no sound. is in Gevurah, YODOVODO, [voweled] entirely with *ḥolem,*²⁴. is in Tiferet YIDIVIDI, [voweled] entirely with *ḥirik,*²⁵ sound. is in Neẓaḥ, YUDUVUDU, [voweled] entirely with *shuruk,*²⁶ sound. is in Hod, YUDUD, [voweled] entirely in *shuruk,* is in Yesod. Malkhut [goes] with the Name of the plain [unvoweled] letters since she is made up of all of the [sefirot] and acts according to the influence of each and every sefirah upon it. Therefore she is voweled according to her [source of] sustenance.
+[Sec. 19] 41. [The beginner] must also know that while the [divine] names which may not be erased¹⁵ are numerous, and while there are ten names [corresponding to] the ten sefirot, there exists one general name for all the sefirot. It is the four-letter name YDVD. The meaning is that Y = Ḥokhmah, H = Binah, V includes six sefirot,¹⁶ and the final H = Malkhut. Eyn Sof disappears into Keter, and its light spreads in these four letters from *yod* to *heh,* and from *heh* to *vav,* and from *vav* to the final *heh*. However, this name will become full with ten letters to hint at this. These [letters are] *yod, heh, vav, heh*.¹⁷ The punctuation of the Name also indicates the ten sefirot in this manner: YODEVADE. The *ḥolem*¹⁸ [indicates] Keter, the *kamaẓ*¹⁹ [indicates] Tiferet, the first [*segol*]²⁰ [indicates] Ḥokhmah, Binah, Ḥesed, and the last [*segol*] indicates Neẓaḥ, Hod, Yesod. The dot in the *kamaḥ* [hints] at Gevurah, and the letters themselves are Malkhut. [Thus the Name is] expanded to hint at the mystery of Ten. [This is] also [true concerning] the *yods* in this manner: YOD HY VYV HY. This name is [contained] in Ḥokhmah-within-Keter. The expanded name with *‘alef*s is within the actual Ḥokhmah. However, since each of the sefirot contains the ten [sefirot], the four[-lettered] Name is found in each of them. Thus YAHAVAHA, [voweled] entirely with *kamaẓ* is in Keter, YADAVADA, [voweled] entirely with *pataḥ,*²¹ is in Ḥokhmah, YEDEVEDE, [voweled] entirely with *ẓere,*²² is in Binah, YEDEVEDE, [voweled] entirely with *segol,* is in Ḥesed. YIDIVIDI, [voweled] entirely with *shva,*²³ is in Gevurah, YODOVODO, [voweled] entirely with *ḥolem,*²⁴ is in Tiferet YIDIVIDI, [voweled] entirely with *ḥirik,*²⁵ is in Neẓaḥ, YUDUVUDU, [voweled] entirely with *shuruk,*²⁶ is in Hod, YUDUD, [voweled] entirely in *shuruk,* is in Yesod. Malkhut [goes] with the Name of the plain [unvoweled] letters since she is made up of all of the [sefirot] and acts according to the influence of each and every sefirah upon it. Therefore she is voweled according to her [source of] sustenance.
 
 footnotes:
 ¹⁵ Cf. Sifrei on Deuteronomy, piska 61, on Deut. 12:4. Cf. also Shevuot 35a.
-¹⁶ The numerical value of vav
+¹⁶ The numerical value of vav is six. The six sefirot are those from Gedulah to Hod.
 ¹⁷ The letters are spelled out in full, thus equaling ten. Cf. n. 13 above.
 ¹⁸ Hebrew vowel with the o sound.
-¹⁹ Hebrew vowel with the a
-²⁰ Hebrew vowel with the e
-²¹ Hebrew vowel with the a
-²² Hebrew vowel with the e
-²³ Hebrew vowel signifying either a short e
-²⁴ I.e., o
-²⁵ Hebrew vowel with the e
-²⁶ Hebrew vowel with the u
+¹⁹ Hebrew vowel with the a sound.
+²⁰ Hebrew vowel with the e sound.
+²¹ Hebrew vowel with the a sound.
+²² Hebrew vowel with the e sound.
+²³ Hebrew vowel signifying either a short e or else no sound.
+²⁴ I.e., o.
+²⁵ Hebrew vowel with the e sound.
+²⁶ Hebrew vowel with the u sound.
 
 
 ###### Ohr Ne'erav, PART VI 5:9
@@ -6110,10 +6110,10 @@ footnotes:
 ואל החכמה – י״ה, ושם זה מורה על שתוף חכמה ובינה יחד. ושם הבינה – יהו״ה מורה על השפעת הדין והרחמים מן הבינה, וגם יורה על שנאצל ממנה התפארת הנקראת יהו״ה, והמלכות הנקראת אלהים: ושם החסד – א״ל, ושם זה יורה על התפשטות החסד מחכמה, וגם יורה בצורת האלף כלולות שלשה קוים בחסד, דהיינו חסד וגבורה בשני יודי״ן, ותפארת ו׳‎ שעורה דתרווייהו באמצע, וגם יורה היותה כוללת היחוד וגורמת אליו, כי הוי״ו תפארת, ומלכות ויסוד נכללים ביו״ד תתאה, ושלש ראשונות מאירים שם ביו״ד עילאה, ול׳‎ יורה על הבינה השופעת להדיא על הכל:
 
 
-Ḥokhmah’s [Name] is Yah. This Name indicates the cooperation of Ḥokhmah and Binah together. The name of Binah is YIHEVID, which indicates the influence of Judgment and Mercy from Binah and also indicates [the fact that] Tiferet, which is called YDVD, emanated from her. Malkhut is called Elokim. The Name for Ḥesed is El. This Name indicates the spreading of Ḥesed from Ḥokhmah and also indicates in the form of the *‘alef* the completion of the three branches in Ḥesed, which are Ḥesed and Gevurah in the two *yods,* and Tiferet [in the] *vav*.²⁹ (N) is thus seen as a combination of two *yods* and a *vav*. The measure of both of them is in the center. It also indicates that it encompasses the unity and causes it, for the *vav* [indicates] Tiferet and Malkhut and Yesod, [which] are included in the lower *yod*. The three first [sefirot] shine there in the upper *yod. Lamed* indicates Binah, which influences directly over all.
+Ḥokhmah’s [Name] is Yah. This Name indicates the cooperation of Ḥokhmah and Binah together. The name of Binah is YIHEVID, which indicates the influence of Judgment and Mercy from Binah and also indicates [the fact that] Tiferet, which is called YDVD, emanated from her. Malkhut is called Elokim. The Name for Ḥesed is El. This Name indicates the spreading of Ḥesed from Ḥokhmah and also indicates in the form of the *‘alef* the completion of the three branches in Ḥesed, which are Ḥesed and Gevurah in the two *yods,* and Tiferet [in the] *vav*.²⁹ The measure of both of them is in the center. It also indicates that it encompasses the unity and causes it, for the *vav* [indicates] Tiferet and Malkhut and Yesod, [which] are included in the lower *yod*. The three first [sefirot] shine there in the upper *yod. Lamed* indicates Binah, which influences directly over all.
 
 footnotes:
-²⁹ Alef
+²⁹ Alef (N) is thus seen as a combination of two yods and a vav.
 
 
 ###### Ohr Ne'erav, PART VI 5:11
@@ -6124,10 +6124,10 @@ footnotes:
 ושם הגבורה – אלהים, ושם זה יורה על בינה הנקראת מ״י, עם שלשה אבות הנקראים אל״ה. וגם שם זה ימצא בגבורה ובבינה ובמלכות והכל רומז אל שלשה אלה מקומות הדין:
 
 
-The [divine] Name for Gevurah is ‘Elohim. This name indicates Binah, which is called “Who,” [along] with the three Patriarchs,³⁰ has created *these*.” The implication is that Binah begot the three sefirotic “patriarchs.” who are called “Those” (eleh). This Name may be found in Gevurah and in Binah and in Malkhut. It is all a hint at “those” three, [which are] places of Judgment.
+The [divine] Name for Gevurah is ‘Elohim. This name indicates Binah, which is called “Who,” [along] with the three Patriarchs,³⁰ who are called “Those” (eleh). This Name may be found in Gevurah and in Binah and in Malkhut. It is all a hint at “those” three, [which are] places of Judgment.
 
 footnotes:
-³⁰ The three sefirot, Gedulah, Gevurah, and Tiferet, are identified with the three patriarchs, Abraham, Isaac, and Jacob. Cf. Isa. 40:26: “See who
+³⁰ The three sefirot, Gedulah, Gevurah, and Tiferet, are identified with the three patriarchs, Abraham, Isaac, and Jacob. Cf. Isa. 40:26: “See who has created these.” The implication is that Binah begot the three sefirotic “patriarchs.”
 
 
 ###### Ohr Ne'erav, PART VI 5:12
@@ -6185,10 +6185,10 @@ In Malkhut the [divine] Name Adonai indicates many matters which are explained [
 ואל התפארת שם של כ״ב היוצא מיברכך כו׳‎. ואל הנצח שם בן כ״ב אחר. ואל ההוד, שם היוצא מפסוק את ה׳‎ אלהיך תירא כו׳‎. ואל היסוד י״ב הויות של שם בן ארבע. ואל המלכות שם מטטרון. ובאור שמות אלו פירשתי בארוכה בספר פרדס:
 
 
-Tiferet possesses the Name of twenty-two [letters] which comes out from *May the Lord bless you* (Num. 6:24). Neẓaḥ has another Name of twenty-two [letters]. Hod has a Name which stems from the verse *You will fear the Lord your God* (Deut. 6:13, 10:20). Yesod possesses twelve permutations of the four[-letter] Name. Malkhut has the Name Metatron.¹ pp. 377-381. I have explained the meaning of these Names at length in the book *Pardes [Rimmonim]*.
+Tiferet possesses the Name of twenty-two [letters] which comes out from *May the Lord bless you* (Num. 6:24). Neẓaḥ has another Name of twenty-two [letters]. Hod has a Name which stems from the verse *You will fear the Lord your God* (Deut. 6:13, 10:20). Yesod possesses twelve permutations of the four[-letter] Name. Malkhut has the Name Metatron.¹ I have explained the meaning of these Names at length in the book *Pardes [Rimmonim]*.
 
 footnotes:
-¹ On the angel Metatron, see Scholem, Kabbalah,
+¹ On the angel Metatron, see Scholem, Kabbalah, pp. 377-381.
 
 
 ###### Ohr Ne'erav, PART VI 6:3
@@ -6210,10 +6210,10 @@ The sefirot also possess appellations which serve as a garment [concealing] the 
 (שער כ״ב), מ״ד, עוד צריך לדעת כי יש ביכולת הצדיקים להיותם מרכבה אל המדות בסוד המשכת נשמתם ופעולתם בעולם הזה, ונטייתם אל אחד מהצדדים ואחת המדות, כענין אברהם איש החסד, ויצחק איש הגבורה, ויעקב בעל התפארת, ומשה בעל הנצח, ואהרן בעל ההוד. ועוד לדרך אחר, אהרן איש החסד, משה איש הדעת הנעלם בתפארת, יוסף בעל היסוד, וכן פלטי בן ליש, וכן בועז, וכן שלמה, יחס לשלמה בסוד הדעת במציאותו הכלול ביסוד, ורבים כאלה, ובו דוד בעל המלכות, וכן רוב המלכים הצדיקים, וענין זה הארכנו בספר פרדס בס״ד:
 
 
-[Sec. 22] 44. [The beginner] must also know that the righteous have the power to constitute a chariot for the Qualities in the mystery of the continuity of their souls and actions in this world and their orientation to one of the [divine] aspects and one of the qualities. Thus Abraham [was termed] a man of Ḥesed, Isaac a man of Gevurah, and Jacob the master of Tiferet; Moses was the master of Neẓaḥ, and Aaron the master of Hod. [There are] more [correspondences] in a different manner: Aaron [could be considered] a man of Ḥesed; Moses the man of Da’at, which is subumed within Tiferet² pp. 107 ff.; Joseph [was] master of Yesod, and thus [also] Palti ben Laish and Boaz and Solomon. Solomon relates to the mystery of Da’at in its general existence in Yesod. There are many similar [correspondences] in which David is the master of Malkhut and thus most of the righteous kings. We have dealt with this matter at length in the book *Pardes [Rimmonim],* with God’s help.
+[Sec. 22] 44. [The beginner] must also know that the righteous have the power to constitute a chariot for the Qualities in the mystery of the continuity of their souls and actions in this world and their orientation to one of the [divine] aspects and one of the qualities. Thus Abraham [was termed] a man of Ḥesed, Isaac a man of Gevurah, and Jacob the master of Tiferet; Moses was the master of Neẓaḥ, and Aaron the master of Hod. [There are] more [correspondences] in a different manner: Aaron [could be considered] a man of Ḥesed; Moses the man of Da’at, which is subumed within Tiferet²; Joseph [was] master of Yesod, and thus [also] Palti ben Laish and Boaz and Solomon. Solomon relates to the mystery of Da’at in its general existence in Yesod. There are many similar [correspondences] in which David is the master of Malkhut and thus most of the righteous kings. We have dealt with this matter at length in the book *Pardes [Rimmonim],* with God’s help.
 
 footnotes:
-² On the position of Da’at within the sefirotic system, see Scholem, Kabbalah,
+² On the position of Da’at within the sefirotic system, see Scholem, Kabbalah, pp. 107 ff.
 
 
 ###### Ohr Ne'erav, PART VI 6:5
@@ -6266,11 +6266,11 @@ A Brief Explanation of Some [Divine] Appellations
 והם אלו, ישמע חכם ויוסף לקח כי הקצור בזה לא ישביע נפש שוקקה רק התחלה קלה, להורות דרכי לשוננו המקודש שכלו רומז בעליונים, והארכנו בספר פרדס:
 
 
-These are [Names] that *a wise man will hear and increase knowledge* (Prov. 1:5). Brevity in this [subject] will not satisfy the yearning soul. [It constitutes] but a modest beginning to teach the ways of our sanctified language, which in its entirety hints at upper [forces].¹ We have expatiated [on this] in the book *Pardes [Rimmonim]*.² sec. 23.
+These are [Names] that *a wise man will hear and increase knowledge* (Prov. 1:5). Brevity in this [subject] will not satisfy the yearning soul. [It constitutes] but a modest beginning to teach the ways of our sanctified language, which in its entirety hints at upper [forces].¹ We have expatiated [on this] in the book *Pardes [Rimmonim]*.²
 
 footnotes:
 ¹ Cf. Naḥmanides, who stated, in the introduction to his commentary on the Torah, that the Torah in its entirety is a divine Name.
-² Pardes Rimmonim,
+² Pardes Rimmonim, sec. 23.
 
 
 
@@ -6980,10 +6980,10 @@ footnotes:
 אמה – תפארת, כוללת ו׳‎ טפחים, ו׳‎ ספירות:
 
 
-*Amah* (“Cubit”). Tiferet inclusive of six *tefaḥim,*⁴ is a unit of measure., six sefirot.
+*Amah* (“Cubit”). Tiferet inclusive of six *tefaḥim,*⁴, six sefirot.
 
 footnotes:
-⁴ The tefaḥ
+⁴ The tefaḥ is a unit of measure.
 
 
 ###### Ohr Ne'erav, PART VII, Letter Alef 65
@@ -7649,10 +7649,10 @@ The “word” is in Malkhut from the side of its being above.
 ביצה – מלכות. ויש שפירשו בו שעורא רב״א דיו״ד עלאה חכמה: וכזית – שעורא זוטא דיו״ד תתאה מלכות:
 
 
-*Beẓah* (“Egg”). Malkhut. There are those who have explained that the great measure [Egg]⁶ is a measure of bulk. It is a larger unit than the *zayit*. refers to the upper *yod,* Ḥokhmah, and the smaller measure of an Olive refers to the lower *yod,* Malkhut.
+*Beẓah* (“Egg”). Malkhut. There are those who have explained that the great measure [Egg]⁶ refers to the upper *yod,* Ḥokhmah, and the smaller measure of an Olive refers to the lower *yod,* Malkhut.
 
 footnotes:
-⁶ The beẓah
+⁶ The beẓah is a measure of bulk. It is a larger unit than the zayit.
 
 
 ###### Ohr Ne'erav, PART VII, Letter Bet 16
@@ -8628,10 +8628,10 @@ footnotes:
 ושט – כחות תחת המלכות נקראים אישים:
 
 
-*Veset* (“Period”). The powers under Malkhut which are called *Ishim.*¹³ Hilkhot Yesodei ha-Torah 2:7.
+*Veset* (“Period”). The powers under Malkhut which are called *Ishim.*¹³
 
 footnotes:
-¹³ Ishim is the lowest order of angels. Cf. Maimonides, Mishneh Torah
+¹³ Ishim is the lowest order of angels. Cf. Maimonides, Mishneh Torah Hilkhot Yesodei ha-Torah 2:7.
 
 
 
@@ -10097,10 +10097,10 @@ footnotes:
 כבודי – בינה, והכל בסוד ל״ב נתיבות:
 
 
-*Kevodi* (“My Glory”). Binah and all is in the mystery of the thirty-two paths.²¹ 1:1.
+*Kevodi* (“My Glory”). Binah and all is in the mystery of the thirty-two paths.²¹
 
 footnotes:
-²¹ Cf. Sefer Yeḥirah
+²¹ Cf. Sefer Yeḥirah 1:1.
 
 
 ###### Ohr Ne'erav, PART VII, Letter Kaf 4
@@ -15494,10 +15494,10 @@ The book
 מתוק לנפש ומרפא לעצם מהדעות הזרות המתוארות למתרחקים מחכמת האמתי זה השער לה' לזכות אח"כ לכספ' אור יקר הוא המאור הגדול בפי' הזוהר:
 
 
-[The book] is sweet for the soul and a healing for the bone, [a remedy] against the strange opinions described [therein] of those who distance themselves from the science of truth. *This is the gate of the Lord* (Ps. 118:20) in order that [we may] merit afterwards [the printing of] the book *‘Or Yakar,*¹ was not published until the twentieth century (Jerusalem, 1965 et seq.). which is the great light concerning the commentary of the Zohar.
+[The book] is sweet for the soul and a healing for the bone, [a remedy] against the strange opinions described [therein] of those who distance themselves from the science of truth. *This is the gate of the Lord* (Ps. 118:20) in order that [we may] merit afterwards [the printing of] the book *‘Or Yakar,*¹ which is the great light concerning the commentary of the Zohar.
 
 footnotes:
-¹ Cordovero’s commentary on the Zohar, Or Yakar,
+¹ Cordovero’s commentary on the Zohar, Or Yakar, was not published until the twentieth century (Jerusalem, 1965 et seq.).
 
 
 ###### Ohr Ne'erav, Appendix The Introductory Material 1:6
@@ -15508,10 +15508,10 @@ footnotes:
 והחלק הששי מהחבור הזה הוא קצור משובח ומפואר מההקדמות שבאר הרב זצ"ל בארוכה בימי בבחרותו בספר **פרדס רמונים** שלו:
 
 
-The sixth section of this book is a glorious and praiseworthy abbreviation of the opinions which the rabbi, may his righteous memory be a blessing, dealt with at length in his youth in his book *Pardes Rimmonim*.² at the age of twenty-seven.
+The sixth section of this book is a glorious and praiseworthy abbreviation of the opinions which the rabbi, may his righteous memory be a blessing, dealt with at length in his youth in his book *Pardes Rimmonim*.²
 
 footnotes:
-² Cordovero completed Pardes Rimmonim
+² Cordovero completed Pardes Rimmonim at the age of twenty-seven.
 
 
 ###### Ohr Ne'erav, Appendix The Introductory Material 2:1
@@ -15533,10 +15533,10 @@ footnotes:
 אמר הצעיר משה בסולה
 
 
-Said the young man, Moses Bassola:¹ as well as Moses Cordovero’s ethical treatise *Tomer Devorah* (Venice, 1589).
+Said the young man, Moses Bassola:¹
 
 footnotes:
-¹ Bassola was a sixteenth-century Kabbalist, originally from Safed, who settled in Italy and collaborated with Gedaliah Cordovero on the publication of Or Ne’erav
+¹ Bassola was a sixteenth-century Kabbalist, originally from Safed, who settled in Italy and collaborated with Gedaliah Cordovero on the publication of Or Ne’erav as well as Moses Cordovero’s ethical treatise Tomer Devorah (Venice, 1589).
 
 
 ###### Ohr Ne'erav, Appendix The Introductory Material 2:3
@@ -15597,10 +15597,10 @@ These are the words which Moses Bassola spoke when he saw [this] composition and
 כל ישראל יש להם חלק בעולם הנשמות החשובות חצובות מתחת כסא עושה ארץ בכחו ובתבונתו נטה שמים. וזאת הברכה אשר ברך משה איש האלדים את בני ישראל לטהר רעיונים ולשית בטחות חכמה לאור באור החיים ונעלמה מעיני כל חי. עד עת בא החכם בנו יצ"ו והוציא חמה ממקומה להאיר לארץ ולדרים באור חברוהו שרים. קראוהו נדיבי העם טעמו וראו מתקו וערכו. וכל איש ישאנו בחשקו בחיקו:
 
 
-All Israel has a place in the world of worthy souls which are cut out from under the throne⁴ 24a. of Him who made the earth with His power and understanding, who *stretched forth the heavens* (Isa.44:24). *This is the blessing with which Moses, the man of God,*⁵ *blessed the children of Israel* (Deut. 33:1) in order to purify their thoughts and to securely establish wisdom, and *to be enlightened with the light of the living* (Job 33:30). [However,] it was hidden from the eyes of the living until his son the sage,⁶ may his Rock and Redeemer protect him, came and brought forth the sun from its place to bring light to the earth and those who dwell [there]. It is a treatise which princes have written. The benefactors of the people have said of it: Taste and see its sweetness and its worth. Every man should bear it in his desire and his bosom.
+All Israel has a place in the world of worthy souls which are cut out from under the throne⁴ of Him who made the earth with His power and understanding, who *stretched forth the heavens* (Isa.44:24). *This is the blessing with which Moses, the man of God,*⁵ *blessed the children of Israel* (Deut. 33:1) in order to purify their thoughts and to securely establish wisdom, and *to be enlightened with the light of the living* (Job 33:30). [However,] it was hidden from the eyes of the living until his son the sage,⁶ may his Rock and Redeemer protect him, came and brought forth the sun from its place to bring light to the earth and those who dwell [there]. It is a treatise which princes have written. The benefactors of the people have said of it: Taste and see its sweetness and its worth. Every man should bear it in his desire and his bosom.
 
 footnotes:
-⁴ Cf. Zohar Ḥadash
+⁴ Cf. Zohar Ḥadash 24a.
 ⁵ A reference to Moses Cordovero.
 ⁶ A reference to Gedaliah Cordovero.
 
@@ -15646,10 +15646,10 @@ To praise and extol Him who formed abundances
 ונטע בחכמה שלחיו **בפרדס**
 
 
-And planted with wisdom His messengers in the Garden⁷.
+And planted with wisdom His messengers in the Garden⁷
 
 footnotes:
-⁷ A reference to Cordovero’s Pardes Rimmonim
+⁷ A reference to Cordovero’s Pardes Rimmonim.
 
 
 ###### Ohr Ne'erav, Appendix The Introductory Material 2:12
@@ -15949,10 +15949,10 @@ footnotes:
 והואיל ואתא לידן נימא ביה מלתא כי אחרי שהרב אבא מרי ז"ל הסביר פנים שלא נאמר בברכת קדושת ה' של ימים נוראים רק ג' ובכן כדעת החכם החסיד אחי אמי הרשב"א הלוי זצ"ל הכריע אחר כך לומר ג"כ ובכן יתקדש וכו' כפי הנוסח המפורסם שכן מצא לו סמוכות במאמר מהזוהר וגם זה מן ההשמטות שראוי להגיה בפירוש התפלה הנז'.
 
 
-Since [the opportunity] has come to our hands, I will say that after my teacher and father the rabbi, may his memory be a blessing, explained the reasons why we do not recite more than three “and therefores” in the blessings of the holiness of God during the Days of Awe,²). according to the opinion of my mother’s brother, the sage and pious rabbi Solomon ha-Levi Alkabetz,³ he subsequently decided to say as well, “And therefore may it be sanctified,” etc., according to the well-known version, for he found support [for this] in a section of the Zohar. This is also one of the omissions which should be inserted in the commentary.
+Since [the opportunity] has come to our hands, I will say that after my teacher and father the rabbi, may his memory be a blessing, explained the reasons why we do not recite more than three “and therefores” in the blessings of the holiness of God during the Days of Awe,² according to the opinion of my mother’s brother, the sage and pious rabbi Solomon ha-Levi Alkabetz,³ he subsequently decided to say as well, “And therefore may it be sanctified,” etc., according to the well-known version, for he found support [for this] in a section of the Zohar. This is also one of the omissions which should be inserted in the commentary.
 
 footnotes:
-² In the High Holiday liturgy, the three paragraphs after the Kedushah begin with the words “and therefore” (uvekhen
+² In the High Holiday liturgy, the three paragraphs after the Kedushah begin with the words “and therefore” (uvekhen).
 ³ Moses Cordovero’s brother-in-law and teacher (ca. 1505-1584).
 
 

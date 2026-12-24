@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Chavot Yair, Lemberg, 1896 (Segments: 2599, License: Public Domain)
 
-Version (En): Sefaria Community Translation (Segments: 27)
+Version (En): Sefaria Responsa Anthology; YU Torah miTzion Beit Midrash; Sefaria Community Translation (Segments: 27)
 
 
 ## Teshuva 1

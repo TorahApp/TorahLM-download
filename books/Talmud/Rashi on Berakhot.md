@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 3138, License: Public Domain)
 
-Version (En): [fr] (Segments: 148)
+Version (En): Sefaria Community Translation; Nelly Altenburger (Segments: 147)
 
 
 ## Daf 2a
@@ -23010,9 +23010,6 @@ He doesn't learn Gemara, the Gemara is explaining the Mishnah, and the rabbis wo
 
 
 עד עשרה – כלומר וכן ז' וכן ח' לשתי חבורות וכן ט' לשתי חבורות או לשלשה עד עשרה אבל אם היו עשרה חלה עליהן הזכרת השם ואם יחלקו לא יהיה שם הזכרה אין נחלקין עד שיהיו שם עשרים:
-
-
-Jusqu'à dix — c’est-à-dire que de même pour sept, de même pour huit : on peut les diviser en deux groupes ; de même neuf : en deux groupes ou en trois, tant qu’on n’atteint pas dix. Mais s’ils sont dix, la mention du Nom divin (Hazkarat HaShem) s’applique à eux ; et s’ils se divisent, il n’y aura pas de mention du Nom. Ils ne peuvent donc être divisés que s’il y a vingt personnes.
 
 
 
